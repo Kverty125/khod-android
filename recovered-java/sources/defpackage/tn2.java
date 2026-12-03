@@ -1,0 +1,25 @@
+package defpackage;
+
+import java.util.concurrent.CancellationException;
+
+/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: loaded from: classes.dex */
+public final class tn2 {
+    public static final tn2 b;
+    public static final tn2 c;
+    public final CancellationException a;
+
+    static {
+        if (lr2.f) {
+            c = null;
+            b = null;
+        } else {
+            c = new tn2(null);
+            b = new tn2(null);
+        }
+    }
+
+    public tn2(CancellationException cancellationException) {
+        this.a = cancellationException;
+    }
+}

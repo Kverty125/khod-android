@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="appearance_arrow_colors">
+        <item>Цвет стиля (по умолчанию)</item>
+        <item>Голубой</item>
+        <item>Пурпурный</item>
+        <item>Белый</item>
+    </string-array>
+    <string-array name="appearance_fonts">
+        <item>По умолчанию</item>
+        <item>Жирный</item>
+        <item>Узкий</item>
+        <item>Моноширинный</item>
+    </string-array>
+    <string-array name="appearance_preview_backgrounds">
+        <item>Зелёная доска (Chess.com)</item>
+        <item>Коричневая доска (Lichess)</item>
+        <item>Светлый</item>
+        <item>Тёмный</item>
+    </string-array>
+    <string-array name="appearance_themes">
+        <item>Тёмная (по умолчанию)</item>
+        <item>Светлая</item>
+        <item>Высокий контраст</item>
+    </string-array>
+    <string-array name="draughts_rules_choices">
+        <item>Автоматически</item>
+        <item>Международные (бразильские)</item>
+        <item>Американские</item>
+        <item>Русские</item>
+        <item>Испанские</item>
+        <item>Турецкие</item>
+        <item>Итальянские</item>
+        <item>Чешские</item>
+        <item>Тайские</item>
+    </string-array>
+    <string-array name="draughts_style_descriptions">
+        <item>Лучший ход, который движок находит на выбранном уровне.</item>
+        <item>Занимает центр и пространство, сохраняет шашки на доске и избегает ничьих.</item>
+        <item>Держит последний ряд и прочную структуру, меняется при перевесе и защищает проигранные окончания на большой дороге.</item>
+        <item>Выбирает ходы почти не хуже лучшего, при которых естественные ответы соперника попадают под комбинацию, проверенную более глубоким анализом.</item>
+        <item>Выбирает среди хороших ходов, как живой игрок, не отдавая шашек.</item>
+    </string-array>
+    <string-array name="draughts_styles">
+        <item>Обычный</item>
+        <item>Атакующий</item>
+        <item>Защитный</item>
+        <item>Ловушки</item>
+        <item>Человеческий</item>
+    </string-array>
+    <string-array name="fb_praise">
+        <item>Отлично!</item>
+        <item>Хороший ход!</item>
+        <item>Превосходно!</item>
+        <item>Хорошо сыграно!</item>
+    </string-array>
+    <string-array name="library_filters">
+        <item>Все</item>
+        <item>Избранные</item>
+        <item>Неполные партии</item>
+        <item>Дубликаты</item>
+    </string-array>
+    <string-array name="library_outcomes">
+        <item>Любой результат</item>
+        <item>Победили белые</item>
+        <item>Победили чёрные</item>
+        <item>Ничья</item>
+        <item>Не окончена</item>
+        <item>Я выиграл</item>
+        <item>Я проиграл</item>
+    </string-array>
+    <string-array name="library_periods">
+        <item>Любая дата</item>
+        <item>Последние 7 дней</item>
+        <item>Последние 30 дней</item>
+        <item>Последний год</item>
+    </string-array>
+    <string-array name="library_platform_choices">
+        <item>Lichess: партии пользователя</item>
+        <item>Lichess: одна партия по ссылке</item>
+        <item>Chess.com: последний месяц пользователя</item>
+    </string-array>
+    <string-array name="lichess_orientations">
+        <item>Автоматически</item>
+        <item>Белые внизу</item>
+        <item>Чёрные внизу</item>
+    </string-array>
+    <string-array name="my_colors">
+        <item>Автоматически</item>
+        <item>Белые</item>
+        <item>Чёрные</item>
+    </string-array>
+    <string-array name="native_piece_names">
+        <item>Пешка</item>
+        <item>Конь</item>
+        <item>Слон</item>
+        <item>Ладья</item>
+        <item>Ферзь</item>
+        <item>Король</item>
+        <item>Шашка</item>
+        <item>Дамка</item>
+    </string-array>
+    <string-array name="notation_modes">
+        <item>SAN (Nf3)</item>
+        <item>UCI (g1f3)</item>
+    </string-array>
+    <string-array name="style_modes">
+        <item>Стандарт</item>
+        <item>Агрессивный</item>
+        <item>Защитный</item>
+        <item>Разменный</item>
+        <item>Человеческий</item>
+        <item>Безумный</item>
+        <item>Ловушки</item>
+    </string-array>
+    <string-array name="teacher_levels">
+        <item>Выключен</item>
+        <item>Только подсказки</item>
+        <item>Помощь в партии</item>
+        <item>Обучение</item>
+    </string-array>
+</resources>

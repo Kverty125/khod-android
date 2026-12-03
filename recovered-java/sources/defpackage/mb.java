@@ -1,0 +1,54 @@
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: loaded from: classes.dex */
+public final class mb {
+    public final int a;
+    public final long b;
+
+    public mb(long j, int i) {
+        if (i == 0) {
+            e40.ss("Null status");
+            throw null;
+        }
+        this.a = i;
+        this.b = j;
+    }
+
+    public final boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof mb)) {
+            return false;
+        }
+        mb mbVar = (mb) obj;
+        return ow1.b(this.a, mbVar.a) && this.b == mbVar.b;
+    }
+
+    public final int hashCode() {
+        int iA2 = (ow1.a2(this.a) ^ 1000003) * 1000003;
+        long j = this.b;
+        return iA2 ^ ((int) ((j >>> 32) ^ j));
+    }
+
+    public final String toString() {
+        String str;
+        StringBuilder sb = new StringBuilder("BackendResponse{status=");
+        int i = this.a;
+        if (i == 1) {
+            str = "OK";
+        } else if (i == 2) {
+            str = "TRANSIENT_ERROR";
+        } else if (i != 3) {
+            str = i != 4 ? "null" : "INVALID_PAYLOAD";
+        } else {
+            str = "FATAL_ERROR";
+        }
+        sb.append(str);
+        sb.append(", nextRequestWaitMillis=");
+        sb.append(this.b);
+        sb.append("}");
+        return sb.toString();
+    }
+}

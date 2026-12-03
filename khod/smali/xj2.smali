@@ -1,0 +1,290 @@
+.class public final Lxj2;
+.super Lpj2;
+.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+
+
+# instance fields
+.field public final b:Lo70;
+
+.field public final c:Lb32;
+
+.field public final d:Lq90;
+
+
+# direct methods
+.method public constructor <init>(Lo70;Lb32;Lq90;)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x2
+
+    .line 2
+    invoke-direct {p0, v0}, Lpj2;-><init>(I)V
+
+    .line 3
+    .line 4
+    .line 5
+    iput-object p2, p0, Lxj2;->c:Lb32;
+
+    .line 6
+    .line 7
+    iput-object p1, p0, Lxj2;->b:Lo70;
+
+    .line 8
+    .line 9
+    iput-object p3, p0, Lxj2;->d:Lq90;
+
+    .line 10
+    .line 11
+    iget-boolean p0, p1, Lo70;->b:Z
+
+    .line 12
+    .line 13
+    if-nez p0, :cond_0
+
+    .line 14
+    .line 15
+    return-void
+
+    .line 16
+    :cond_0
+    const-string p0, "Best-effort write calls cannot pass methods that should auto-resolve missing features."
+
+    .line 17
+    .line 18
+    invoke-static {p0}, Le40;->qq(Ljava/lang/String;)V
+
+    .line 19
+    .line 20
+    .line 21
+    const/4 p0, 0x0
+
+    .line 22
+    throw p0
+.end method
+
+
+# virtual methods
+.method public final a(Ljj2;)Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lxj2;->b:Lo70;
+
+    .line 2
+    .line 3
+    iget-boolean p0, p0, Lo70;->b:Z
+
+    .line 4
+    .line 5
+    return p0
+.end method
+
+.method public final b(Ljj2;)[Lnf0;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lxj2;->b:Lo70;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lo70;->a:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    check-cast p0, [Lnf0;
+
+    .line 6
+    .line 7
+    return-object p0
+.end method
+
+.method public final c(Lcom/google/android/gms/common/api/Status;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lxj2;->d:Lq90;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p1, Lcom/google/android/gms/common/api/Status;->e:Landroid/app/PendingIntent;
+
+    .line 7
+    .line 8
+    if-eqz v0, :cond_0
+
+    .line 9
+    .line 10
+    new-instance v0, Lzp0;
+
+    .line 11
+    .line 12
+    invoke-direct {v0, p1}, La4;-><init>(Lcom/google/android/gms/common/api/Status;)V
+
+    .line 13
+    .line 14
+    .line 15
+    goto :goto_0
+
+    .line 16
+    :cond_0
+    new-instance v0, La4;
+
+    .line 17
+    .line 18
+    invoke-direct {v0, p1}, La4;-><init>(Lcom/google/android/gms/common/api/Status;)V
+
+    .line 19
+    .line 20
+    .line 21
+    :goto_0
+    iget-object p0, p0, Lxj2;->c:Lb32;
+
+    .line 22
+    .line 23
+    invoke-virtual {p0, v0}, Lb32;->a(Ljava/lang/Exception;)V
+
+    .line 24
+    .line 25
+    .line 26
+    return-void
+.end method
+
+.method public final d(Ljava/lang/RuntimeException;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lxj2;->c:Lb32;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Lb32;->a(Ljava/lang/Exception;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final e(Ljj2;)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lxj2;->c:Lb32;
+
+    .line 2
+    .line 3
+    :try_start_0
+    iget-object v1, p0, Lxj2;->b:Lo70;
+
+    .line 4
+    .line 5
+    iget-object p1, p1, Ljj2;->b:Lcom/google/android/gms/common/internal/a;
+
+    .line 6
+    .line 7
+    invoke-virtual {v1, p1, v0}, Lo70;->a(Lcom/google/android/gms/common/internal/a;Lb32;)V
+    :try_end_0
+    .catch Landroid/os/DeadObjectException; {:try_start_0 .. :try_end_0} :catch_2
+    .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+
+    .line 11
+    :catch_0
+    move-exception p0
+
+    .line 12
+    invoke-virtual {v0, p0}, Lb32;->a(Ljava/lang/Exception;)V
+
+    .line 13
+    .line 14
+    .line 15
+    return-void
+
+    .line 16
+    :catch_1
+    move-exception p1
+
+    .line 17
+    invoke-static {p1}, Lpj2;->g(Landroid/os/RemoteException;)Lcom/google/android/gms/common/api/Status;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object p1
+
+    .line 21
+    invoke-virtual {p0, p1}, Lxj2;->c(Lcom/google/android/gms/common/api/Status;)V
+
+    .line 22
+    .line 23
+    .line 24
+    return-void
+
+    .line 25
+    :catch_2
+    move-exception p0
+
+    .line 26
+    throw p0
+.end method
+
+.method public final f(Lp01;Z)V
+    .locals 1
+
+    .line 1
+    invoke-static {p2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p2
+
+    .line 5
+    iget-object v0, p1, Lp01;->d:Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    check-cast v0, Ljava/util/Map;
+
+    .line 8
+    .line 9
+    iget-object p0, p0, Lxj2;->c:Lb32;
+
+    .line 10
+    .line 11
+    invoke-interface {v0, p0, p2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 12
+    .line 13
+    .line 14
+    iget-object p2, p0, Lb32;->a:Lcs2;
+
+    .line 15
+    .line 16
+    new-instance v0, Lv50;
+
+    .line 17
+    .line 18
+    invoke-direct {v0, p1, p0}, Lv50;-><init>(Lp01;Lb32;)V
+
+    .line 19
+    .line 20
+    .line 21
+    invoke-virtual {p2, v0}, Lcs2;->a(Lmc1;)V
+
+    .line 22
+    .line 23
+    .line 24
+    return-void
+.end method

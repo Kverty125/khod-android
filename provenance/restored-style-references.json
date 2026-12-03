@@ -1,0 +1,56 @@
+[
+  {
+    "style": "Base.V7.Theme.AppCompat",
+    "attribute": "dividerHorizontal",
+    "reference": "@drawable/abc_list_divider_mtrl_alpha",
+    "id": "0x7f08004d"
+  },
+  {
+    "style": "Base.V7.Theme.AppCompat",
+    "attribute": "dividerVertical",
+    "reference": "@drawable/abc_list_divider_mtrl_alpha",
+    "id": "0x7f08004d"
+  },
+  {
+    "style": "Base.V7.Theme.AppCompat",
+    "attribute": "panelBackground",
+    "reference": "@drawable/abc_menu_hardkey_panel_mtrl_mult",
+    "id": "0x7f080058"
+  },
+  {
+    "style": "Base.V7.Theme.AppCompat.Light",
+    "attribute": "dividerHorizontal",
+    "reference": "@drawable/abc_list_divider_mtrl_alpha",
+    "id": "0x7f08004d"
+  },
+  {
+    "style": "Base.V7.Theme.AppCompat.Light",
+    "attribute": "dividerVertical",
+    "reference": "@drawable/abc_list_divider_mtrl_alpha",
+    "id": "0x7f08004d"
+  },
+  {
+    "style": "Base.V7.Theme.AppCompat.Light",
+    "attribute": "panelBackground",
+    "reference": "@drawable/abc_menu_hardkey_panel_mtrl_mult",
+    "id": "0x7f080058"
+  },
+  {
+    "style": "Base.Widget.AppCompat.ActivityChooserView",
+    "attribute": "android:background",
+    "reference": "@drawable/abc_ab_share_pack_mtrl_alpha",
+    "id": "0x7f080028"
+  },
+  {
+    "style": "Base.Widget.AppCompat.CompoundButton.Switch",
+    "attribute": "track",
+    "reference": "@drawable/abc_switch_track_mtrl_alpha",
+    "id": "0x7f08006a"
+  },
+  {
+    "style": "Base.Widget.AppCompat.SearchView",
+    "attribute": "commitIcon",
+    "reference": "@drawable/abc_ic_commit_search_api_mtrl_alpha",
+    "id": "0x7f080040"
+  }
+]

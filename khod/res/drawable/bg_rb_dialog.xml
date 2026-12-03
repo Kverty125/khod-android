@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset android:insetLeft="20.0dp" android:insetRight="20.0dp" android:insetTop="24.0dp" android:insetBottom="24.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <shape android:shape="rectangle">
+        <solid android:color="@color/rb_card" />
+        <corners android:radius="28.0dp" />
+    </shape>
+</inset>

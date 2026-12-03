@@ -1,0 +1,31 @@
+{
+  "package": "com.chess.assistant",
+  "version": "2.2.7",
+  "apks": [
+    {
+      "file": "base.apk",
+      "size": 7970677,
+      "sha256": "cce3eb6f01e2e547a3b9107bc3bea3dc53f907001b296793ca2dde5ce53efae9"
+    },
+    {
+      "file": "split_config.arm64_v8a.apk",
+      "size": 10777924,
+      "sha256": "39c24541574a09b498b3fce7148e30f59dabd871131b05ca447d575443f3cbdc"
+    },
+    {
+      "file": "split_config.en.apk",
+      "size": 37074,
+      "sha256": "898b3f8cb7cd169695259709ba140010b2e172230d90d38c3047b046753c5584"
+    },
+    {
+      "file": "split_config.ru.apk",
+      "size": 454866,
+      "sha256": "cdcabb47d6f2ac397e4425e0f81390870c2446656b816e5ebaa11d37dc37ed87"
+    },
+    {
+      "file": "split_config.xxhdpi.apk",
+      "size": 48954,
+      "sha256": "731b0c621e733df380864f1b46377d0838e9632dc59bbf98831601a1623645e1"
+    }
+  ]
+}

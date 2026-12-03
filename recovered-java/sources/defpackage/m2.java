@@ -1,0 +1,32 @@
+package defpackage;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: loaded from: classes.dex */
+public final class m2 {
+    public static final m2 c;
+    public static final m2 d;
+    public static final m2 e;
+    public static final /* synthetic */ m2[] f;
+
+    static {
+        m2 m2Var = new m2("ADD", 0);
+        c = m2Var;
+        m2 m2Var2 = new m2("MERGE", 1);
+        d = m2Var2;
+        m2 m2Var3 = new m2("SAME", 2);
+        e = m2Var3;
+        m2[] m2VarArr = {m2Var, m2Var2, m2Var3};
+        f = m2VarArr;
+        oy.ll(m2VarArr);
+    }
+
+    public static m2 valueOf(String str) {
+        return (m2) Enum.valueOf(m2.class, str);
+    }
+
+    public static m2[] values() {
+        return (m2[]) f.clone();
+    }
+}

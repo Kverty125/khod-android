@@ -1,0 +1,15 @@
+tools/
+signing/
+dist/
+reports/
+.verification/
+khod/build/
+khod/dist/
+__pycache__/
+*.pyc
+*.jks
+*.keystore
+*.p12
+*.pfx
+.env
+.env.*

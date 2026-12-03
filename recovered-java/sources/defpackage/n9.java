@@ -1,0 +1,41 @@
+package defpackage;
+
+import android.content.Context;
+import android.view.View;
+import android.view.WindowManager;
+
+/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: loaded from: classes.dex */
+public final /* synthetic */ class n9 implements uj0 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ WindowManager d;
+    public final /* synthetic */ View e;
+    public final /* synthetic */ Context f;
+
+    public /* synthetic */ n9(WindowManager windowManager, View view, Context context, byte b) {
+        this.c = b;
+        this.d = windowManager;
+        this.e = view;
+        this.f = context;
+    }
+
+    @Override // defpackage.uj0
+    public final Object a() {
+        byte b = this.c;
+        da2 da2Var = da2.a;
+        Context context = this.f;
+        View view = this.e;
+        WindowManager windowManager = this.d;
+        switch (b) {
+            case 0:
+                q9 q9Var = q9.a;
+                q9.b(windowManager, view, context);
+                break;
+            default:
+                q9 q9Var2 = q9.a;
+                q9.b(windowManager, view, context);
+                break;
+        }
+        return da2Var;
+    }
+}

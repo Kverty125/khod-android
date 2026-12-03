@@ -1,0 +1,15 @@
+package defpackage;
+
+import java.util.concurrent.CancellationException;
+
+/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: loaded from: classes.dex */
+public interface gr extends gt1 {
+    public static final fr a = fr.a;
+
+    Object ii();
+
+    void kk(CancellationException cancellationException);
+
+    Object mm(bz bzVar);
+}

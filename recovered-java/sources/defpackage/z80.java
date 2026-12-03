@@ -1,0 +1,11 @@
+package defpackage;
+
+import android.view.View;
+
+/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class z80 {
+    public static void a(View view, float f, float f2) {
+        view.drawableHotspotChanged(f, f2);
+    }
+}
