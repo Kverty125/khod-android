@@ -1,0 +1,8 @@
+{
+  "file": "khod-1.0.1-arm64.apk",
+  "bytes": 20217323,
+  "sha256": "f4c26e6fbcd5bee354fc008d7c0ab6bd7b395c66d1867a770a042dc31fa9e1b7",
+  "version": "1.0.1",
+  "versionCode": 3,
+  "runtime_test": "overlay fix not yet checked on phone"
+}

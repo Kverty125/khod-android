@@ -1269,6 +1269,7 @@ public final class R {
     }
 
     public static final class drawable {
+        public static final int khod_overlay_icon = 0x7f0801b5;
         public static final int khod_internal_avd_hide_password__0 = 0x7f080000;
         public static final int khod_internal_avd_hide_password__1 = 0x7f080001;
         public static final int khod_internal_avd_hide_password__2 = 0x7f080002;

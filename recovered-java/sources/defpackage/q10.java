@@ -117,7 +117,7 @@ public final class q10 extends View {
         paint7.setColor(-1);
         this.tt = paint7;
         try {
-            Drawable drawable = contextThemeWrapper2.getDrawable(R.mipmap.ic_launcher_round);
+            Drawable drawable = contextThemeWrapper2.getDrawable(R.drawable.khod_overlay_icon);
             yp1Var = drawable != null ? drawable.mutate() : null;
         } catch (Throwable th) {
             yp1Var = new yp1(th);

@@ -239,7 +239,7 @@ public final class a00 implements gl1 {
         linearLayout3.setGravity(16);
         ImageView imageView = new ImageView((ContextThemeWrapper) this.c);
         try {
-            Drawable drawable = ((ContextThemeWrapper) this.c).getDrawable(R.mipmap.ic_launcher_round);
+            Drawable drawable = ((ContextThemeWrapper) this.c).getDrawable(R.drawable.khod_overlay_icon);
             yp1Var = drawable != null ? drawable.mutate() : null;
         } catch (Throwable th) {
             yp1Var = new yp1(th);

@@ -12,7 +12,7 @@ def check(condition, message):
 
 def main():
     (ROOT / 'reports').mkdir(exist_ok=True)
-    apk = ROOT / 'dist/khod-1.0.0-arm64.apk'
+    apk = ROOT / 'dist/khod-1.0.1-arm64.apk'
     with zipfile.ZipFile(apk) as built:
         check(built.testzip() is None, 'APK ZIP integrity')
         names = set(built.namelist())
@@ -93,6 +93,14 @@ def main():
     check('Все функции доступны бесплатно' in paywall and 'Lxf;' not in paywall, 'Paywall not removed')
     update = method('zh0.smali','public final a()V')
     check('return-void' in update and 'invoke-' not in update, 'Legacy forced update still active')
+    overlay=ET.parse(verify_dir/'res/drawable/khod_overlay_icon.xml').getroot()
+    check(overlay.tag=='vector','Overlay must not be adaptive-icon')
+    check(overlay.find('path') is not None,'Overlay background missing')
+    overlay_id=new_resources[('drawable','khod_overlay_icon')]
+    for cls in ['q10', 'a00']:
+        text=(verify_dir/'smali'/(cls+'.smali')).read_text()
+        check(overlay_id in text,'Overlay constructor resource missing: '+cls)
+        check('0x7f0f0004' not in text,'Adaptive launcher icon still used by overlay: '+cls)
     with (ROOT / 'reports/signature-verification.txt').open('w') as log:
         subprocess.run(['java','-jar',str(ROOT/'tools/uber-apk-signer.jar'),'-a',str(apk),'--onlyVerify'],check=True,stdout=log,stderr=subprocess.STDOUT)
     signature_log = (ROOT / 'reports/signature-verification.txt').read_text()

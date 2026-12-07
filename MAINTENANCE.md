@@ -105,3 +105,11 @@ python3 scripts/verify.py
 
 Эти команды не адаптируют неизвестную новую версию автоматически.
 Для обновления установленного «Ход» требуется прежний ключ подписи.
+
+
+### Overlay 1.0.1
+
+Плавающая кнопка и панель переключены с ic_launcher_round на отдельный vector
+khod_overlay_icon, без AdaptiveIconDrawable. Старый circular Canvas clip сохранён,
+маски лаунчера не участвуют. Launcher/adaptive/mipmap и ресурсы payload не менялись.
+Конструкторы: q10, a00. provenance/overlay-fix.json содержит ID и хеш APK.

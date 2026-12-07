@@ -43,7 +43,7 @@ def main():
     candidates = list(signed.glob('*-signed.apk'))
     if len(candidates) != 1:
         raise SystemExit('Expected one signed APK: ' + str(candidates))
-    final = dist / 'khod-1.0.0-arm64.apk'
+    final = dist / 'khod-1.0.1-arm64.apk'
     shutil.copy2(candidates[0], final)
     record = {'file': final.name, 'bytes': final.stat().st_size,
               'sha256': hashlib.sha256(final.read_bytes()).hexdigest()}
