@@ -12,19 +12,19 @@ public final class ql0 implements Comparator {
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:59:0x020a, code lost:
-    
+
         if (r4 == null) goto L65;
      */
     /* JADX WARN: Code restructure failed: missing block: B:63:0x0213, code lost:
-    
+
         if (r4 != false) goto L64;
      */
     /* JADX WARN: Code restructure failed: missing block: B:64:0x0215, code lost:
-    
+
         return -1;
      */
     /* JADX WARN: Code restructure failed: missing block: B:85:?, code lost:
-    
+
         return 1;
      */
     @Override // java.util.Comparator

@@ -533,20 +533,20 @@ public class SideSheetBehavior<V extends View> extends c20 implements q11 {
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:14:0x002b, code lost:
-    
+
         if (r1.nn(r0, r3.getTop()) != false) goto L24;
      */
     /* JADX WARN: Code restructure failed: missing block: B:23:0x0049, code lost:
-    
+
         if (r3 != false) goto L24;
      */
     /* JADX WARN: Code restructure failed: missing block: B:24:0x004b, code lost:
-    
+
         ww(2);
         r2.e.a(r4);
      */
     /* JADX WARN: Code restructure failed: missing block: B:25:0x0054, code lost:
-    
+
         return;
      */
     /*

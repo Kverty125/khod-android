@@ -18,73 +18,73 @@ public final /* synthetic */ class b8 implements Runnable {
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:201:?, code lost:
-    
+
         return;
      */
     /* JADX WARN: Code restructure failed: missing block: B:202:?, code lost:
-    
+
         return;
      */
     /* JADX WARN: Code restructure failed: missing block: B:203:?, code lost:
-    
+
         return;
      */
     /* JADX WARN: Code restructure failed: missing block: B:205:?, code lost:
-    
+
         return;
      */
     /* JADX WARN: Code restructure failed: missing block: B:207:?, code lost:
-    
+
         return;
      */
     /* JADX WARN: Code restructure failed: missing block: B:209:?, code lost:
-    
+
         return;
      */
     /* JADX WARN: Code restructure failed: missing block: B:42:0x00cf, code lost:
-    
+
         r2 = (defpackage.se1) r0.c;
         r0 = ((java.lang.Number) r0.d).intValue();
         r3 = r1.tt;
      */
     /* JADX WARN: Code restructure failed: missing block: B:43:0x00dd, code lost:
-    
+
         if (r3 == null) goto L49;
      */
     /* JADX WARN: Code restructure failed: missing block: B:46:0x00e2, code lost:
-    
+
         r3.setFlipped(r0 == 1);
      */
     /* JADX WARN: Code restructure failed: missing block: B:47:0x00eb, code lost:
-    
+
         if (r1.O(r2, r2.c) == true) goto L201;
      */
     /* JADX WARN: Code restructure failed: missing block: B:48:0x00ed, code lost:
-    
+
         r1.Y(com.aero.khod.R.string.rb_drill_failed);
      */
     /* JADX WARN: Code restructure failed: missing block: B:49:0x00f4, code lost:
-    
+
         defpackage.yq0.d2("board");
      */
     /* JADX WARN: Code restructure failed: missing block: B:50:0x00f9, code lost:
-    
+
         throw null;
      */
     /* JADX WARN: Code restructure failed: missing block: B:52:0x0100, code lost:
-    
+
         if (r2.equals("new") == true) goto L53;
      */
     /* JADX WARN: Code restructure failed: missing block: B:55:0x0113, code lost:
-    
+
         if (r2.equals("exercises") == true) goto L56;
      */
     /* JADX WARN: Code restructure failed: missing block: B:58:0x0123, code lost:
-    
+
         if (r2.equals("dailyChallenge") == true) goto L59;
      */
     /* JADX WARN: Code restructure failed: missing block: B:61:0x0153, code lost:
-    
+
         if (r2.equals("mistakes") == true) goto L62;
      */
     /* JADX WARN: Failed to clean up code after switch over string restore

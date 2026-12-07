@@ -206,7 +206,7 @@ public final /* synthetic */ class io implements Runnable {
             final cd cdVar = new cd(fdVar, p9VarIi, new w(captureService, p9VarIi), new ep(captureService, fdVar, (byte) 0));
             textView.setOnTouchListener(new View.OnTouchListener() { // from class: bd
                 /* JADX WARN: Code restructure failed: missing block: B:13:0x0022, code lost:
-                
+
                     if (r4 != 3) goto L14;
                  */
                 @Override // android.view.View.OnTouchListener

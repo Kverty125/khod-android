@@ -1079,7 +1079,7 @@ public final class nw implements ru {
     /* JADX WARN: Code duplicated, block: B:79:0x010c A[ADDED_TO_REGION, REMOVE, SYNTHETIC] */
     /* JADX WARN: Code duplicated, block: B:85:0x00ec A[SYNTHETIC] */
     /* JADX WARN: Code restructure failed: missing block: B:34:0x00a5, code lost:
-    
+
         if (r11 <= 1.05f) goto L37;
      */
     /* JADX WARN: Multi-variable type inference failed */
@@ -4771,7 +4771,7 @@ public final class nw implements ru {
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:56:0x010b, code lost:
-    
+
         if (defpackage.e02.an("KQRBNP", r32[((java.lang.Number) r1.get(0)).intValue()]) != false) goto L57;
      */
     /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */

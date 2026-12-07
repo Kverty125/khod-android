@@ -257,7 +257,7 @@ public final class m5 extends y4 implements r21, LayoutInflater.Factory2 {
     /* JADX WARN: Code duplicated, block: B:89:0x01bb  */
     /* JADX WARN: Code duplicated, block: B:98:? A[RETURN, SYNTHETIC] */
     /* JADX WARN: Code restructure failed: missing block: B:76:0x015e, code lost:
-    
+
         if (r6.getCount() > 0) goto L77;
      */
     /*
@@ -613,7 +613,7 @@ public final class m5 extends y4 implements r21, LayoutInflater.Factory2 {
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:19:0x0044, code lost:
-    
+
         if (r6.h() != false) goto L20;
      */
     @Override // defpackage.r21

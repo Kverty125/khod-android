@@ -1998,59 +1998,59 @@ public final class ChessAccessibilityService extends AccessibilityService {
     /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
     /* JADX WARN: Code duplicated, block: B:54:0x00ac A[RETURN] */
     /* JADX WARN: Code restructure failed: missing block: B:19:0x003c, code lost:
-    
+
         if (r5.equals("chessforall") == false) goto L54;
      */
     /* JADX WARN: Code restructure failed: missing block: B:22:0x0046, code lost:
-    
+
         if (r5.equals("gamovation") == false) goto L54;
      */
     /* JADX WARN: Code restructure failed: missing block: B:32:0x0067, code lost:
-    
+
         if (r5.equals("splend") == false) goto L54;
      */
     /* JADX WARN: Code restructure failed: missing block: B:35:0x006e, code lost:
-    
+
         if (r5.equals("jeroen") != false) goto L36;
      */
     /* JADX WARN: Code restructure failed: missing block: B:36:0x0070, code lost:
-    
+
         r4 = defpackage.j2.a;
      */
     /* JADX WARN: Code restructure failed: missing block: B:37:0x0076, code lost:
-    
+
         if (r5.equals("jeroen") == false) goto L39;
      */
     /* JADX WARN: Code restructure failed: missing block: B:38:0x0078, code lost:
-    
+
         r4 = "jwtc.android.chess";
      */
     /* JADX WARN: Code restructure failed: missing block: B:40:0x007f, code lost:
-    
+
         if (r5.equals("chessforall") == false) goto L42;
      */
     /* JADX WARN: Code restructure failed: missing block: B:41:0x0081, code lost:
-    
+
         r4 = "mkisly.chess";
      */
     /* JADX WARN: Code restructure failed: missing block: B:42:0x0084, code lost:
-    
+
         r4 = null;
      */
     /* JADX WARN: Code restructure failed: missing block: B:44:0x0089, code lost:
-    
+
         return r6.equals(r4);
      */
     /* JADX WARN: Code restructure failed: missing block: B:50:0x00a1, code lost:
-    
+
         if (r5.equals("aifactory") == false) goto L54;
      */
     /* JADX WARN: Code restructure failed: missing block: B:53:0x00aa, code lost:
-    
+
         if (r5.equals("chessprince") == false) goto L54;
      */
     /* JADX WARN: Code restructure failed: missing block: B:56:0x00b5, code lost:
-    
+
         return r6.equals(defpackage.fw.c(r5));
      */
     /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */

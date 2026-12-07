@@ -69,71 +69,71 @@ public abstract class yz1 {
 
     /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
     /* JADX WARN: Code restructure failed: missing block: B:12:0x003c, code lost:
-    
+
         if (r4.equals("redmi") == false) goto L56;
      */
     /* JADX WARN: Code restructure failed: missing block: B:15:0x0046, code lost:
-    
+
         if (r4.equals("honor") == false) goto L56;
      */
     /* JADX WARN: Code restructure failed: missing block: B:18:0x0050, code lost:
-    
+
         if (r4.equals("vivo") == false) goto L56;
      */
     /* JADX WARN: Code restructure failed: missing block: B:21:0x005a, code lost:
-    
+
         if (r4.equals("poco") != false) goto L40;
      */
     /* JADX WARN: Code restructure failed: missing block: B:24:0x0061, code lost:
-    
+
         if (r4.equals("oppo") == false) goto L56;
      */
     /* JADX WARN: Code restructure failed: missing block: B:27:0x006b, code lost:
-    
+
         if (r4.equals("itel") != false) goto L28;
      */
     /* JADX WARN: Code restructure failed: missing block: B:29:0x007a, code lost:
-    
+
         return defpackage.r40.b3(new android.content.ComponentName("com.transsion.phonemaster", "com.cyin.himgr.autostart.AutoStartActivity"));
      */
     /* JADX WARN: Code restructure failed: missing block: B:31:0x0081, code lost:
-    
+
         if (r4.equals("iqoo") != false) goto L32;
      */
     /* JADX WARN: Code restructure failed: missing block: B:33:0x009d, code lost:
-    
+
         return defpackage.uy.h3(new android.content.ComponentName("com.vivo.permissionmanager", "com.vivo.permissionmanager.activity.BgStartUpManagerActivity"), new android.content.ComponentName("com.iqoo.secure", "com.iqoo.secure.ui.phoneoptimize.AddWhiteListActivity"));
      */
     /* JADX WARN: Code restructure failed: missing block: B:39:0x00ba, code lost:
-    
+
         if (r4.equals("xiaomi") != false) goto L40;
      */
     /* JADX WARN: Code restructure failed: missing block: B:41:0x00c9, code lost:
-    
+
         return defpackage.r40.b3(new android.content.ComponentName("com.miui.securitycenter", "com.miui.permcenter.autostart.AutoStartManagementActivity"));
      */
     /* JADX WARN: Code restructure failed: missing block: B:43:0x00d0, code lost:
-    
+
         if (r4.equals("realme") != false) goto L44;
      */
     /* JADX WARN: Code restructure failed: missing block: B:45:0x00fc, code lost:
-    
+
         return defpackage.uy.h3(new android.content.ComponentName("com.coloros.safecenter", "com.coloros.safecenter.permission.startup.StartupAppListActivity"), new android.content.ComponentName("com.coloros.safecenter", "com.coloros.safecenter.startupapp.StartupAppListActivity"), new android.content.ComponentName("com.oplus.safecenter", "com.oplus.safecenter.permission.startup.StartupAppListActivity"), new android.content.ComponentName("com.oppo.safe", "com.oppo.safe.permission.startup.StartupAppListActivity"));
      */
     /* JADX WARN: Code restructure failed: missing block: B:47:0x0103, code lost:
-    
+
         if (r4.equals("huawei") != false) goto L48;
      */
     /* JADX WARN: Code restructure failed: missing block: B:49:0x011d, code lost:
-    
+
         return defpackage.uy.h3(new android.content.ComponentName("com.huawei.systemmanager", "com.huawei.systemmanager.startupmgr.ui.StartupNormalAppListActivity"), new android.content.ComponentName("com.huawei.systemmanager", "com.huawei.systemmanager.optimize.process.ProtectActivity"));
      */
     /* JADX WARN: Code restructure failed: missing block: B:6:0x0028, code lost:
-    
+
         if (r4.equals("infinix") == false) goto L56;
      */
     /* JADX WARN: Code restructure failed: missing block: B:9:0x0032, code lost:
-    
+
         if (r4.equals("tecno") == false) goto L56;
      */
     /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
@@ -528,35 +528,35 @@ public abstract class yz1 {
      binds: [B:75:0x0130, B:67:0x011b, B:62:0x010a, B:51:0x00e0, B:42:0x00bb, B:36:0x00a6, B:30:0x0090, B:26:0x0082] A[DONT_GENERATE, DONT_INLINE]] */
     /* JADX WARN: Code duplicated, block: B:88:0x015c A[LOOP:1: B:13:0x0041->B:88:0x015c, LOOP_END] */
     /* JADX WARN: Code restructure failed: missing block: B:116:0x01db, code lost:
-    
+
         if (r9.d != defpackage.yh1.d) goto L189;
      */
     /* JADX WARN: Code restructure failed: missing block: B:121:0x01eb, code lost:
-    
+
         if (r10.isEmpty() == false) goto L189;
      */
     /* JADX WARN: Code restructure failed: missing block: B:126:0x01fa, code lost:
-    
+
         if (r2.b >= 1) goto L189;
      */
     /* JADX WARN: Code restructure failed: missing block: B:134:0x0217, code lost:
-    
+
         if (r6 >= 4) goto L189;
      */
     /* JADX WARN: Code restructure failed: missing block: B:139:0x0227, code lost:
-    
+
         if (r2.a2 >= r2.a3) goto L189;
      */
     /* JADX WARN: Code restructure failed: missing block: B:167:0x02e3, code lost:
-    
+
         if (r9 <= 2) goto L189;
      */
     /* JADX WARN: Code restructure failed: missing block: B:174:0x0302, code lost:
-    
+
         if ((r4.d(defpackage.qh1.jj) | r4.d(defpackage.qh1.pp)) == 0) goto L189;
      */
     /* JADX WARN: Code restructure failed: missing block: B:188:0x032f, code lost:
-    
+
         if (r6 >= 5) goto L189;
      */
     /*

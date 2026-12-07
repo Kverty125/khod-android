@@ -4341,208 +4341,208 @@ public final class ch0 {
     /* JADX WARN: Code duplicated, block: B:375:0x0886  */
     /* JADX WARN: Code duplicated, block: B:377:0x0896  */
     /* JADX WARN: Code restructure failed: missing block: B:100:0x024f, code lost:
-    
+
         r24 = r24 + r11[r9];
         r8[r9] = r24;
         r9 = r9 + 1;
      */
     /* JADX WARN: Code restructure failed: missing block: B:101:0x0258, code lost:
-    
+
         r9 = r8[r2 - 1];
         r11 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:102:0x025d, code lost:
-    
+
         if (r11 >= r2) goto L429;
      */
     /* JADX WARN: Code restructure failed: missing block: B:103:0x025f, code lost:
-    
+
         r8[r11] = r8[r11] / r9;
         r11 = r11 + 1;
      */
     /* JADX WARN: Code restructure failed: missing block: B:104:0x0268, code lost:
-    
+
         r11 = 256;
         r9 = new double[256];
         r10 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:105:0x026d, code lost:
-    
+
         if (r10 >= 256) goto L430;
      */
     /* JADX WARN: Code restructure failed: missing block: B:106:0x026f, code lost:
-    
+
         r9[r10] = r6.e();
         r10 = r10 + 1;
      */
     /* JADX WARN: Code restructure failed: missing block: B:107:0x0278, code lost:
-    
+
         r10 = new int[256];
         r15 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:108:0x027b, code lost:
-    
+
         r21 = r6;
      */
     /* JADX WARN: Code restructure failed: missing block: B:109:0x027d, code lost:
-    
+
         if (r15 >= r11) goto L431;
      */
     /* JADX WARN: Code restructure failed: missing block: B:110:0x027f, code lost:
-    
+
         r11 = 0;
         r6 = r2;
      */
     /* JADX WARN: Code restructure failed: missing block: B:111:0x0281, code lost:
-    
+
         if (r11 >= r6) goto L433;
      */
     /* JADX WARN: Code restructure failed: missing block: B:112:0x0283, code lost:
-    
+
         r24 = (r11 + r6) >>> 1;
      */
     /* JADX WARN: Code restructure failed: missing block: B:113:0x028d, code lost:
-    
+
         if (r8[r24] > r9[r15]) goto L432;
      */
     /* JADX WARN: Code restructure failed: missing block: B:114:0x028f, code lost:
-    
+
         r11 = r24 + 1;
      */
     /* JADX WARN: Code restructure failed: missing block: B:115:0x0292, code lost:
-    
+
         r6 = r24;
      */
     /* JADX WARN: Code restructure failed: missing block: B:116:0x0295, code lost:
-    
+
         r10[r15] = r11;
         r15 = r15 + 1;
         r6 = r21;
         r11 = 256;
      */
     /* JADX WARN: Code restructure failed: missing block: B:117:0x029e, code lost:
-    
+
         r2 = r1.size();
         r6 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:118:0x02a3, code lost:
-    
+
         if (r6 >= r2) goto L438;
      */
     /* JADX WARN: Code restructure failed: missing block: B:119:0x02a5, code lost:
-    
+
         r8 = 0;
         r9 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:121:0x02a9, code lost:
-    
+
         if (r8 >= 256) goto L439;
      */
     /* JADX WARN: Code restructure failed: missing block: B:123:0x02ad, code lost:
-    
+
         if (r10[r8] != r6) goto L441;
      */
     /* JADX WARN: Code restructure failed: missing block: B:124:0x02af, code lost:
-    
+
         r9 = r9 + 1;
      */
     /* JADX WARN: Code restructure failed: missing block: B:125:0x02b1, code lost:
-    
+
         r8 = r8 + 1;
      */
     /* JADX WARN: Code restructure failed: missing block: B:126:0x02b4, code lost:
-    
+
         if (r9 == 0) goto L202;
      */
     /* JADX WARN: Code restructure failed: missing block: B:127:0x02b6, code lost:
-    
+
         r8 = new int[r9];
         r11 = 0;
         r15 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:129:0x02be, code lost:
-    
+
         if (r11 >= 256) goto L442;
      */
     /* JADX WARN: Code restructure failed: missing block: B:131:0x02c2, code lost:
-    
+
         if (r10[r11] != r6) goto L444;
      */
     /* JADX WARN: Code restructure failed: missing block: B:132:0x02c4, code lost:
-    
+
         r8[r15] = r11;
         r15 = r15 + 1;
      */
     /* JADX WARN: Code restructure failed: missing block: B:133:0x02c9, code lost:
-    
+
         r11 = r11 + 1;
      */
     /* JADX WARN: Code restructure failed: missing block: B:134:0x02cc, code lost:
-    
+
         r2 = ((defpackage.tf2) r1.get(r6)).a;
         r11 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:136:0x02d6, code lost:
-    
+
         if (r11 >= 2) goto L445;
      */
     /* JADX WARN: Code restructure failed: missing block: B:137:0x02d8, code lost:
-    
+
         r15 = r2.f[r11];
         r25 = r1;
      */
     /* JADX WARN: Code restructure failed: missing block: B:138:0x02df, code lost:
-    
+
         if (r15.length != 0) goto L140;
      */
     /* JADX WARN: Code restructure failed: missing block: B:139:0x02e1, code lost:
-    
+
         r39 = r6;
         r31 = r10;
         r32 = r11;
      */
     /* JADX WARN: Code restructure failed: missing block: B:141:0x02ed, code lost:
-    
+
         if (r2.b != 0) goto L143;
      */
     /* JADX WARN: Code restructure failed: missing block: B:142:0x02ef, code lost:
-    
+
         r26 = r11;
      */
     /* JADX WARN: Code restructure failed: missing block: B:143:0x02f2, code lost:
-    
+
         r26 = 1 - r11;
      */
     /* JADX WARN: Code restructure failed: missing block: B:144:0x02f6, code lost:
-    
+
         r1 = r2.e[r11];
      */
     /* JADX WARN: Code restructure failed: missing block: B:145:0x02fa, code lost:
-    
+
         monitor-enter(r1);
      */
     /* JADX WARN: Code restructure failed: missing block: B:147:0x02fd, code lost:
-    
+
         r2 = r1.d;
         r2 = new byte[r9 * r2];
      */
     /* JADX WARN: Code restructure failed: missing block: B:148:0x0305, code lost:
-    
+
         if (r2 != 0) goto L151;
      */
     /* JADX WARN: Code restructure failed: missing block: B:149:0x0307, code lost:
-    
+
         monitor-exit(r1);
      */
     /* JADX WARN: Code restructure failed: missing block: B:150:0x0308, code lost:
-    
+
         r28 = r2;
         r39 = r6;
         r31 = r10;
         r32 = r11;
      */
     /* JADX WARN: Code restructure failed: missing block: B:151:0x0312, code lost:
-    
+
         r1.a();
         r28 = r2;
         r2 = r1.ss;
@@ -4551,53 +4551,53 @@ public final class ch0 {
         r2 = new boolean[r9];
      */
     /* JADX WARN: Code restructure failed: missing block: B:152:0x0324, code lost:
-    
+
         if (r2 == null) goto L160;
      */
     /* JADX WARN: Code restructure failed: missing block: B:153:0x0326, code lost:
-    
+
         r10 = r1.rr;
         r10 = r10 / (r10 + 1.0d);
         r33 = r2;
         r2 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:154:0x0333, code lost:
-    
+
         if (r2 >= r9) goto L449;
      */
     /* JADX WARN: Code restructure failed: missing block: B:156:0x033b, code lost:
-    
+
         if (r21.e() >= r10) goto L158;
      */
     /* JADX WARN: Code restructure failed: missing block: B:157:0x033d, code lost:
-    
+
         r34 = true;
      */
     /* JADX WARN: Code restructure failed: missing block: B:158:0x0340, code lost:
-    
+
         r34 = false;
      */
     /* JADX WARN: Code restructure failed: missing block: B:159:0x0342, code lost:
-    
+
         r33[r2] = r34;
         r2 = r2 + 1;
      */
     /* JADX WARN: Code restructure failed: missing block: B:160:0x0347, code lost:
-    
+
         r33 = r2;
      */
     /* JADX WARN: Code restructure failed: missing block: B:161:0x034d, code lost:
-    
+
         r2 = new int[r9];
         r10 = r1.d;
         r11 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:162:0x0352, code lost:
-    
+
         if (r11 >= r10) goto L452;
      */
     /* JADX WARN: Code restructure failed: missing block: B:163:0x0354, code lost:
-    
+
         r34 = r2;
         r2 = r1.kk[r11].length;
         r2 = r1.mm[r11];
@@ -4608,11 +4608,11 @@ public final class ch0 {
         r6 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:164:0x036e, code lost:
-    
+
         if (r6 >= r9) goto L453;
      */
     /* JADX WARN: Code restructure failed: missing block: B:165:0x0370, code lost:
-    
+
         r40 = r34[r6];
         r41 = r6;
         r6 = r2.length;
@@ -4622,49 +4622,49 @@ public final class ch0 {
         r43 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:166:0x037c, code lost:
-    
+
         if (r2 >= r6) goto L454;
      */
     /* JADX WARN: Code restructure failed: missing block: B:167:0x037e, code lost:
-    
+
         r46 = r2;
         r47 = r1.e[(r11 * 6) + r42[r46]] + r38[r2[(r46 * r2) + r40]];
      */
     /* JADX WARN: Code restructure failed: missing block: B:168:0x0394, code lost:
-    
+
         r49 = 1.0d - r21.e();
      */
     /* JADX WARN: Code restructure failed: missing block: B:169:0x039c, code lost:
-    
+
         if (r49 >= 1.0d) goto L458;
      */
     /* JADX WARN: Code restructure failed: missing block: B:170:0x039e, code lost:
-    
+
         r2 = r10;
         r51 = r11;
         r10 = (0.0d - (java.lang.Math.log(-java.lang.Math.log(r49)) * 1.0d)) + r47;
      */
     /* JADX WARN: Code restructure failed: missing block: B:171:0x03b0, code lost:
-    
+
         if (r46 == 0) goto L174;
      */
     /* JADX WARN: Code restructure failed: missing block: B:173:0x03b4, code lost:
-    
+
         if (r10 <= r44) goto L456;
      */
     /* JADX WARN: Code restructure failed: missing block: B:174:0x03b6, code lost:
-    
+
         r44 = r10;
         r43 = r46;
      */
     /* JADX WARN: Code restructure failed: missing block: B:175:0x03ba, code lost:
-    
+
         r10 = r2;
         r2 = r46 + 1;
         r11 = r51;
      */
     /* JADX WARN: Code restructure failed: missing block: B:176:0x03c2, code lost:
-    
+
         r51 = r11;
         r28[(r1.d * r41) + r51] = (byte) r42[r43];
         r34[r41] = r2[(r43 * r2) + r40];
@@ -4674,88 +4674,88 @@ public final class ch0 {
         r11 = r51;
      */
     /* JADX WARN: Code restructure failed: missing block: B:177:0x03e0, code lost:
-    
+
         r2 = r34;
         r11 = r37;
         r6 = r39;
      */
     /* JADX WARN: Code restructure failed: missing block: B:178:0x03e8, code lost:
-    
+
         r39 = r6;
      */
     /* JADX WARN: Code restructure failed: missing block: B:179:0x03ea, code lost:
-    
+
         if (r2 == null) goto L189;
      */
     /* JADX WARN: Code restructure failed: missing block: B:180:0x03ec, code lost:
-    
+
         r2 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:181:0x03ed, code lost:
-    
+
         if (r2 >= r9) goto L459;
      */
     /* JADX WARN: Code restructure failed: missing block: B:183:0x03f1, code lost:
-    
+
         if (r33[r2] == false) goto L460;
      */
     /* JADX WARN: Code restructure failed: missing block: B:184:0x03f3, code lost:
-    
+
         r6 = r1.d;
         r10 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:185:0x03f6, code lost:
-    
+
         if (r10 >= r6) goto L461;
      */
     /* JADX WARN: Code restructure failed: missing block: B:186:0x03f8, code lost:
-    
+
         r29 = r2;
         r28[(r1.d * r2) + r10] = (byte) r2[r10];
      */
     /* JADX WARN: Code restructure failed: missing block: B:187:0x0403, code lost:
-    
+
         r10 = r10 + 1;
         r2 = r29;
      */
     /* JADX WARN: Code restructure failed: missing block: B:188:0x0408, code lost:
-    
+
         r2 = r2 + 1;
      */
     /* JADX WARN: Code restructure failed: missing block: B:189:0x040d, code lost:
-    
+
         monitor-exit(r1);
      */
     /* JADX WARN: Code restructure failed: missing block: B:190:0x040e, code lost:
-    
+
         r1 = r15.length;
         r2 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:191:0x0410, code lost:
-    
+
         if (r2 >= r1) goto L447;
      */
     /* JADX WARN: Code restructure failed: missing block: B:192:0x0412, code lost:
-    
+
         r6 = defpackage.v30.e[r26];
         r10 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:193:0x0417, code lost:
-    
+
         if (r10 >= r9) goto L448;
      */
     /* JADX WARN: Code restructure failed: missing block: B:194:0x0419, code lost:
-    
+
         r13[(r8[r10] * r4) + r15[r2]] = (byte) r6[r28[(r15.length * r10) + r2]];
         r10 = r10 + 1;
         r1 = r1;
      */
     /* JADX WARN: Code restructure failed: missing block: B:195:0x0431, code lost:
-    
+
         r2 = r2 + 1;
      */
     /* JADX WARN: Code restructure failed: missing block: B:196:0x0434, code lost:
-    
+
         r11 = r32 + 1;
         r1 = r25;
         r2 = r2;
@@ -4763,254 +4763,254 @@ public final class ch0 {
         r6 = r39;
      */
     /* JADX WARN: Code restructure failed: missing block: B:203:0x044e, code lost:
-    
+
         r6 = r6 + 1;
         r2 = r2;
         r1 = r1;
         r10 = r10;
      */
     /* JADX WARN: Code restructure failed: missing block: B:204:0x0458, code lost:
-    
+
         r1 = new defpackage.bg(r13, 256, r4);
      */
     /* JADX WARN: Code restructure failed: missing block: B:205:0x045f, code lost:
-    
+
         r2 = r1.a;
         r4 = new double[r12];
         r6 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:206:0x0464, code lost:
-    
+
         if (r6 >= r12) goto L389;
      */
     /* JADX WARN: Code restructure failed: missing block: B:207:0x0466, code lost:
-    
+
         r4[r6] = ((defpackage.kh0) r53.ll.get(r6)).b.size();
         r6 = r6 + 1;
      */
     /* JADX WARN: Code restructure failed: missing block: B:208:0x047a, code lost:
-    
+
         r6 = new double[r12][];
         r8 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:209:0x047d, code lost:
-    
+
         r9 = 12;
      */
     /* JADX WARN: Code restructure failed: missing block: B:210:0x047f, code lost:
-    
+
         if (r8 >= r12) goto L390;
      */
     /* JADX WARN: Code restructure failed: missing block: B:211:0x0481, code lost:
-    
+
         r6[r8] = new double[12];
         r8 = r8 + 1;
      */
     /* JADX WARN: Code restructure failed: missing block: B:212:0x0488, code lost:
-    
+
         r8 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:213:0x0489, code lost:
-    
+
         if (r8 >= r2) goto L391;
      */
     /* JADX WARN: Code restructure failed: missing block: B:214:0x048b, code lost:
-    
+
         r10 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:215:0x048c, code lost:
-    
+
         if (r10 >= r12) goto L392;
      */
     /* JADX WARN: Code restructure failed: missing block: B:216:0x048e, code lost:
-    
+
         r11 = r6[r10];
         r13 = ((byte[]) r1.c)[(r1.b * r8) + r10] - 1;
         r11[r13] = r11[r13] + 1.0d;
         r10 = r10 + 1;
      */
     /* JADX WARN: Code restructure failed: missing block: B:217:0x04a5, code lost:
-    
+
         r8 = r8 + 1;
      */
     /* JADX WARN: Code restructure failed: missing block: B:218:0x04a8, code lost:
-    
+
         r8 = new double[r12][];
         r10 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:219:0x04ab, code lost:
-    
+
         if (r10 >= r12) goto L393;
      */
     /* JADX WARN: Code restructure failed: missing block: B:220:0x04ad, code lost:
-    
+
         r11 = new double[r9];
         r13 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:221:0x04b0, code lost:
-    
+
         if (r13 >= r9) goto L394;
      */
     /* JADX WARN: Code restructure failed: missing block: B:222:0x04b2, code lost:
-    
+
         r11[r13] = r6[r10][r13] / ((double) r2);
         r13 = r13 + 1;
         r10 = r10;
         r9 = 12;
      */
     /* JADX WARN: Code restructure failed: missing block: B:223:0x04c2, code lost:
-    
+
         r15 = r10;
         r8[r15] = r11;
         r10 = r15 + 1;
         r9 = 12;
      */
     /* JADX WARN: Code restructure failed: missing block: B:224:0x04ca, code lost:
-    
+
         r9 = f(r8, r4);
         r24 = c(r8, r4);
         r6 = new java.util.LinkedHashMap();
         r11 = 1;
      */
     /* JADX WARN: Code restructure failed: missing block: B:226:0x04db, code lost:
-    
+
         if (r11 >= 13) goto L395;
      */
     /* JADX WARN: Code restructure failed: missing block: B:227:0x04dd, code lost:
-    
+
         r20 = r11 - 1;
         r26 = r8;
         r27 = r9;
      */
     /* JADX WARN: Code restructure failed: missing block: B:228:0x04f2, code lost:
-    
+
         if (r53.uu.contains(new defpackage.v42(r20 / 6, r20 % 6)) != false) goto L288;
      */
     /* JADX WARN: Code restructure failed: missing block: B:229:0x04f4, code lost:
-    
+
         r8 = new double[r2];
         r9 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:230:0x04f7, code lost:
-    
+
         if (r9 >= r2) goto L398;
      */
     /* JADX WARN: Code restructure failed: missing block: B:231:0x04f9, code lost:
-    
+
         r29 = 0.0d;
         r10 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:232:0x04fc, code lost:
-    
+
         if (r10 >= r12) goto L399;
      */
     /* JADX WARN: Code restructure failed: missing block: B:234:0x0508, code lost:
-    
+
         if (((byte[]) r1.c)[(r1.b * r9) + r10] != r11) goto L401;
      */
     /* JADX WARN: Code restructure failed: missing block: B:235:0x050a, code lost:
-    
+
         r29 = r29 + r4[r10];
      */
     /* JADX WARN: Code restructure failed: missing block: B:236:0x050e, code lost:
-    
+
         r10 = r10 + 1;
      */
     /* JADX WARN: Code restructure failed: missing block: B:237:0x0511, code lost:
-    
+
         r8[r9] = r29;
         r9 = r9 + 1;
      */
     /* JADX WARN: Code restructure failed: missing block: B:238:0x0516, code lost:
-    
+
         r9 = new double[r2];
         r10 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:239:0x0519, code lost:
-    
+
         if (r10 >= r2) goto L402;
      */
     /* JADX WARN: Code restructure failed: missing block: B:240:0x051b, code lost:
-    
+
         r9[r10] = r21.e();
         r10 = r10 + 1;
      */
     /* JADX WARN: Code restructure failed: missing block: B:241:0x0524, code lost:
-    
+
         r10 = new int[r2];
         r13 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:242:0x0527, code lost:
-    
+
         if (r13 >= r2) goto L403;
      */
     /* JADX WARN: Code restructure failed: missing block: B:243:0x0529, code lost:
-    
+
         r29 = r8[r13];
      */
     /* JADX WARN: Code restructure failed: missing block: B:244:0x052d, code lost:
-    
+
         if (r29 <= 0.0d) goto L257;
      */
     /* JADX WARN: Code restructure failed: missing block: B:245:0x052f, code lost:
-    
+
         r31 = r9[r13] * r29;
         r29 = 0.0d;
         r15 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:246:0x0536, code lost:
-    
+
         r20 = r8;
      */
     /* JADX WARN: Code restructure failed: missing block: B:247:0x0538, code lost:
-    
+
         if (r15 >= r12) goto L406;
      */
     /* JADX WARN: Code restructure failed: missing block: B:249:0x0546, code lost:
-    
+
         if (((byte[]) r1.c)[(r1.b * r13) + r15] != r11) goto L251;
      */
     /* JADX WARN: Code restructure failed: missing block: B:250:0x0548, code lost:
-    
+
         r33 = r4[r15];
      */
     /* JADX WARN: Code restructure failed: missing block: B:251:0x054b, code lost:
-    
+
         r33 = 0.0d;
      */
     /* JADX WARN: Code restructure failed: missing block: B:252:0x054d, code lost:
-    
+
         r29 = r29 + r33;
      */
     /* JADX WARN: Code restructure failed: missing block: B:253:0x0551, code lost:
-    
+
         if (r29 > r31) goto L407;
      */
     /* JADX WARN: Code restructure failed: missing block: B:254:0x0553, code lost:
-    
+
         r15 = r15 + 1;
         r8 = r20;
      */
     /* JADX WARN: Code restructure failed: missing block: B:255:0x0558, code lost:
-    
+
         r15 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:256:0x0559, code lost:
-    
+
         r10[r13] = r15;
      */
     /* JADX WARN: Code restructure failed: missing block: B:257:0x055c, code lost:
-    
+
         r20 = r8;
         r10[r13] = r12;
      */
     /* JADX WARN: Code restructure failed: missing block: B:258:0x0560, code lost:
-    
+
         r13 = r13 + 1;
         r8 = r20;
      */
     /* JADX WARN: Code restructure failed: missing block: B:259:0x0565, code lost:
-    
+
         r8 = new java.util.LinkedHashSet(defpackage.x01.g3(r2));
         defpackage.y8.is(r10, r8);
         r8 = defpackage.ty.A(defpackage.ty.K(r8)).iterator();
@@ -5018,55 +5018,55 @@ public final class ch0 {
         r31 = 0.0d;
      */
     /* JADX WARN: Code restructure failed: missing block: B:261:0x0585, code lost:
-    
+
         if (r8.hasNext() == false) goto L408;
      */
     /* JADX WARN: Code restructure failed: missing block: B:262:0x0587, code lost:
-    
+
         r9 = ((java.lang.Number) r8.next()).intValue();
         r13 = new double[r12][];
         r15 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:263:0x0594, code lost:
-    
+
         r20 = r8;
         r33 = r10;
      */
     /* JADX WARN: Code restructure failed: missing block: B:264:0x0598, code lost:
-    
+
         if (r15 >= r12) goto L409;
      */
     /* JADX WARN: Code restructure failed: missing block: B:265:0x059a, code lost:
-    
+
         r13[r15] = new double[12];
         r15 = r15 + 1;
         r8 = r20;
         r10 = r33;
      */
     /* JADX WARN: Code restructure failed: missing block: B:266:0x05a7, code lost:
-    
+
         r8 = 0;
         r10 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:267:0x05a9, code lost:
-    
+
         if (r8 >= r2) goto L410;
      */
     /* JADX WARN: Code restructure failed: missing block: B:269:0x05ad, code lost:
-    
+
         if (r33[r8] != r9) goto L411;
      */
     /* JADX WARN: Code restructure failed: missing block: B:270:0x05af, code lost:
-    
+
         r10 = r10 + 1;
         r15 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:271:0x05b2, code lost:
-    
+
         if (r15 >= r12) goto L412;
      */
     /* JADX WARN: Code restructure failed: missing block: B:272:0x05b4, code lost:
-    
+
         r34 = r13[r15];
         r35 = r8;
         r8 = ((byte[]) r1.c)[(r1.b * r35) + r15] - 1;
@@ -5075,43 +5075,43 @@ public final class ch0 {
         r8 = r35;
      */
     /* JADX WARN: Code restructure failed: missing block: B:273:0x05d2, code lost:
-    
+
         r8 = r8 + 1;
      */
     /* JADX WARN: Code restructure failed: missing block: B:274:0x05d7, code lost:
-    
+
         r8 = new double[r12][];
         r9 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:275:0x05da, code lost:
-    
+
         if (r9 >= r12) goto L413;
      */
     /* JADX WARN: Code restructure failed: missing block: B:276:0x05dc, code lost:
-    
+
         r34 = r1;
         r1 = new double[12];
         r1 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:277:0x05e5, code lost:
-    
+
         if (r1 >= 12) goto L414;
      */
     /* JADX WARN: Code restructure failed: missing block: B:278:0x05e7, code lost:
-    
+
         r1[r1] = ((r26[r9][r1] * 2.0d) + r13[r9][r1]) / (((double) r10) + 2.0d);
         r1 = r1 + 1;
         r14 = r14;
         r13 = r13;
      */
     /* JADX WARN: Code restructure failed: missing block: B:279:0x0607, code lost:
-    
+
         r8[r9] = r1;
         r9 = r9 + 1;
         r1 = r34;
      */
     /* JADX WARN: Code restructure failed: missing block: B:280:0x060e, code lost:
-    
+
         r9 = ((double) r10) / ((double) r2);
         r29 = (f(r8, r4) * r9) + r29;
         r31 = (c(r8, r4) * r9) + r31;
@@ -5120,7 +5120,7 @@ public final class ch0 {
         r14 = r14;
      */
     /* JADX WARN: Code restructure failed: missing block: B:281:0x0629, code lost:
-    
+
         r34 = r1;
         r33 = r10;
         r36 = r14;
@@ -5128,34 +5128,34 @@ public final class ch0 {
         r8 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:282:0x0631, code lost:
-    
+
         if (r1 >= r2) goto L415;
      */
     /* JADX WARN: Code restructure failed: missing block: B:284:0x0635, code lost:
-    
+
         if (r33[r1] != r12) goto L417;
      */
     /* JADX WARN: Code restructure failed: missing block: B:285:0x0637, code lost:
-    
+
         r8 = r8 + 1;
      */
     /* JADX WARN: Code restructure failed: missing block: B:286:0x0639, code lost:
-    
+
         r1 = r1 + 1;
      */
     /* JADX WARN: Code restructure failed: missing block: B:287:0x063c, code lost:
-    
+
         r13 = r27 - r29;
         r29 = 0.5d * (((double) r8) / ((double) r2));
         r6.put(java.lang.Integer.valueOf(r11), new defpackage.x42(r13 - r29, (r24 - r31) - r29));
      */
     /* JADX WARN: Code restructure failed: missing block: B:288:0x0658, code lost:
-    
+
         r34 = r1;
         r36 = r14;
      */
     /* JADX WARN: Code restructure failed: missing block: B:289:0x065c, code lost:
-    
+
         r11 = r11 + 1;
         r8 = r26;
         r9 = r27;
@@ -5163,101 +5163,101 @@ public final class ch0 {
         r14 = r36;
      */
     /* JADX WARN: Code restructure failed: missing block: B:290:0x0668, code lost:
-    
+
         r36 = r14;
      */
     /* JADX WARN: Code restructure failed: missing block: B:291:0x066e, code lost:
-    
+
         if (r6.isEmpty() == false) goto L293;
      */
     /* JADX WARN: Code restructure failed: missing block: B:292:0x0670, code lost:
-    
+
         r1 = new defpackage.yg1(null, null);
      */
     /* JADX WARN: Code restructure failed: missing block: B:293:0x0679, code lost:
-    
+
         r1 = r6.entrySet().iterator();
         r2 = -1;
         r8 = Double.NEGATIVE_INFINITY;
      */
     /* JADX WARN: Code restructure failed: missing block: B:295:0x0688, code lost:
-    
+
         if (r1.hasNext() == false) goto L418;
      */
     /* JADX WARN: Code restructure failed: missing block: B:296:0x068a, code lost:
-    
+
         r4 = (java.util.Map.Entry) r1.next();
         r6 = ((java.lang.Number) r4.getKey()).intValue();
         r4 = (defpackage.x42) r4.getValue();
      */
     /* JADX WARN: Code restructure failed: missing block: B:297:0x06a6, code lost:
-    
+
         if (r3.equals("risco") == false) goto L299;
      */
     /* JADX WARN: Code restructure failed: missing block: B:298:0x06a8, code lost:
-    
+
         r10 = r4.a;
      */
     /* JADX WARN: Code restructure failed: missing block: B:299:0x06ab, code lost:
-    
+
         r10 = r4.b;
      */
     /* JADX WARN: Code restructure failed: missing block: B:300:0x06ad, code lost:
-    
+
         if (r2 < 0) goto L419;
      */
     /* JADX WARN: Code restructure failed: missing block: B:302:0x06b1, code lost:
-    
+
         if (r10 <= r8) goto L422;
      */
     /* JADX WARN: Code restructure failed: missing block: B:303:0x06b3, code lost:
-    
+
         r2 = r6;
         r8 = r10;
      */
     /* JADX WARN: Code restructure failed: missing block: B:305:0x06bf, code lost:
-    
+
         if (r8 <= 1.0E-6d) goto L307;
      */
     /* JADX WARN: Code restructure failed: missing block: B:306:0x06c1, code lost:
-    
+
         r2 = r2 - 1;
         r4 = new defpackage.v42(r2 / 6, r2 % 6);
      */
     /* JADX WARN: Code restructure failed: missing block: B:307:0x06cd, code lost:
-    
+
         r4 = null;
      */
     /* JADX WARN: Code restructure failed: missing block: B:308:0x06ce, code lost:
-    
+
         r1 = new defpackage.yg1(r4, java.lang.Double.valueOf(r8));
      */
     /* JADX WARN: Code restructure failed: missing block: B:309:0x06d7, code lost:
-    
+
         defpackage.m40.qq("probabilities do not sum to 1");
      */
     /* JADX WARN: Code restructure failed: missing block: B:310:0x06dd, code lost:
-    
+
         return null;
      */
     /* JADX WARN: Code restructure failed: missing block: B:311:0x06de, code lost:
-    
+
         defpackage.m40.b(defpackage.uj0.mm(r2, r15, "p must have n = ", " entries, has "));
      */
     /* JADX WARN: Code restructure failed: missing block: B:312:0x06eb, code lost:
-    
+
         return null;
      */
     /* JADX WARN: Code restructure failed: missing block: B:73:0x01a4, code lost:
-    
+
         if (r3.equals("risco") != false) goto L77;
      */
     /* JADX WARN: Code restructure failed: missing block: B:76:0x01ad, code lost:
-    
+
         if (r3.equals("ganho") != false) goto L77;
      */
     /* JADX WARN: Code restructure failed: missing block: B:77:0x01af, code lost:
-    
+
         r1.getClass();
         r6 = new defpackage.v1(((((long) r13) * 131) + 3) % 4294967295L);
         r1 = r53.d;
@@ -5269,100 +5269,100 @@ public final class ch0 {
         r13 = new byte[r4 << 8];
      */
     /* JADX WARN: Code restructure failed: missing block: B:78:0x01e2, code lost:
-    
+
         if (r1.isEmpty() == false) goto L80;
      */
     /* JADX WARN: Code restructure failed: missing block: B:79:0x01e4, code lost:
-    
+
         r1 = new defpackage.bg(r13, 256, r4);
         r21 = r6;
         r22 = r8;
      */
     /* JADX WARN: Code restructure failed: missing block: B:80:0x01ef, code lost:
-    
+
         r15 = r1.size();
         r11 = new double[r15];
         r10 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:81:0x01f6, code lost:
-    
+
         if (r10 >= r15) goto L424;
      */
     /* JADX WARN: Code restructure failed: missing block: B:82:0x01f8, code lost:
-    
+
         r11[r10] = ((defpackage.tf2) r1.get(r10)).b;
         r10 = r10 + 1;
         r8 = r8;
      */
     /* JADX WARN: Code restructure failed: missing block: B:83:0x020b, code lost:
-    
+
         r22 = r8;
         r8 = defpackage.j91.b(r11, 0, r15);
         r2 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:84:0x0213, code lost:
-    
+
         if (r2 >= r15) goto L425;
      */
     /* JADX WARN: Code restructure failed: missing block: B:85:0x0215, code lost:
-    
+
         r11[r2] = r11[r2] / r8;
         r2 = r2 + 1;
      */
     /* JADX WARN: Code restructure failed: missing block: B:86:0x021e, code lost:
-    
+
         r2 = r1.size();
      */
     /* JADX WARN: Code restructure failed: missing block: B:87:0x0222, code lost:
-    
+
         if (r2 <= 0) goto L311;
      */
     /* JADX WARN: Code restructure failed: missing block: B:88:0x0224, code lost:
-    
+
         if (r15 != r2) goto L311;
      */
     /* JADX WARN: Code restructure failed: missing block: B:89:0x0226, code lost:
-    
+
         r9 = 0.0d;
         r8 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:90:0x0229, code lost:
-    
+
         if (r8 >= r15) goto L426;
      */
     /* JADX WARN: Code restructure failed: missing block: B:91:0x022b, code lost:
-    
+
         r24 = r11[r8];
      */
     /* JADX WARN: Code restructure failed: missing block: B:92:0x022f, code lost:
-    
+
         if (r24 < 0.0d) goto L427;
      */
     /* JADX WARN: Code restructure failed: missing block: B:93:0x0231, code lost:
-    
+
         r9 = r9 + r24;
         r8 = r8 + 1;
      */
     /* JADX WARN: Code restructure failed: missing block: B:94:0x0236, code lost:
-    
+
         defpackage.m40.qq("probabilities are not non-negative");
      */
     /* JADX WARN: Code restructure failed: missing block: B:95:0x023b, code lost:
-    
+
         return null;
      */
     /* JADX WARN: Code restructure failed: missing block: B:97:0x0246, code lost:
-    
+
         if (java.lang.Math.abs(r9 - 1.0d) > 1.4901161193847656E-8d) goto L309;
      */
     /* JADX WARN: Code restructure failed: missing block: B:98:0x0248, code lost:
-    
+
         r8 = new double[r2];
         r24 = 0.0d;
         r9 = 0;
      */
     /* JADX WARN: Code restructure failed: missing block: B:99:0x024d, code lost:
-    
+
         if (r9 >= r2) goto L428;
      */
     /*

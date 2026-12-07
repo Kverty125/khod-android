@@ -530,21 +530,21 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:15:0x0030, code lost:
-    
+
         if (r3 != false) goto L16;
      */
     /* JADX WARN: Code restructure failed: missing block: B:16:0x0032, code lost:
-    
+
         c3(2);
         d3(r4, true);
         r2.a1.a(r4);
      */
     /* JADX WARN: Code restructure failed: missing block: B:17:0x003f, code lost:
-    
+
         return;
      */
     /* JADX WARN: Code restructure failed: missing block: B:6:0x0012, code lost:
-    
+
         if (r1.nn(r3.getLeft(), r0) != false) goto L16;
      */
     /*
