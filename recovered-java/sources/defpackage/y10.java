@@ -131,7 +131,7 @@ public final class y10 extends View {
         paint8.setColor(-1);
         this.zz = paint8;
         try {
-            Drawable drawable = contextThemeWrapper2.getDrawable(R.mipmap.ic_launcher_round);
+            Drawable drawable = contextThemeWrapper2.getDrawable(R.drawable.khod_overlay_icon);
             or1Var = drawable != null ? drawable.mutate() : null;
         } catch (Throwable th) {
             or1Var = new or1(th);

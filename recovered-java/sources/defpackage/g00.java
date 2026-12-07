@@ -241,7 +241,7 @@ public final class g00 implements vm1 {
         linearLayout3.setGravity(16);
         ImageView imageView = new ImageView((ContextThemeWrapper) this.c);
         try {
-            Drawable drawable = ((ContextThemeWrapper) this.c).getDrawable(R.mipmap.ic_launcher_round);
+            Drawable drawable = ((ContextThemeWrapper) this.c).getDrawable(R.drawable.khod_overlay_icon);
             or1Var = drawable != null ? drawable.mutate() : null;
         } catch (Throwable th) {
             or1Var = new or1(th);
@@ -1071,7 +1071,7 @@ public final class g00 implements vm1 {
             } else {
                 z = false;
             }
-            arrayList.add(new fg1(R.drawable.lc_crop, R.string.rb_s_crop, "rb.ov.crop", z, false, new rk0(this) { // from class: xf1
+            arrayList.add(new fg1(R.drawable.lc_crop, R.string.rb_s_crop, "rb.ov.crop", false, false, new rk0(this) { // from class: xf1
                 public final /* synthetic */ g00 d;
 
                 {

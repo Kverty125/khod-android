@@ -1,0 +1,16 @@
+{
+  "version": "1.1.1",
+  "versionCode": 4,
+  "resource_id": "0x7f0801b6",
+  "classes": [
+    "y10",
+    "g00"
+  ],
+  "cause": "AdaptiveIconDrawable masked again by circular Canvas clip",
+  "fix": "dedicated opaque-background vector, no adaptive mask; keep launcher icon unchanged",
+  "file": "khod-1.1.1-arm64.apk",
+  "bytes": 20344473,
+  "sha256": "4458b66c3e8ad7d21ba40c78df723582d4f44077c421e2507e1790ba31daa664",
+  "runtime_test": "user confirmed 1.1.0 overall functioning; new fixes await phone check",
+  "crop_action_highlight": "selected=false; crop data/callback preserved"
+}

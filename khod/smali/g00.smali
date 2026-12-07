@@ -2021,7 +2021,7 @@
 
     .line 140
     .line 141
-    const v11, 0x7f0f0004
+    const v11, 0x7f0801b6
 
     .line 142
     .line 143
@@ -3665,6 +3665,9 @@
     .line 986
     .line 987
     const-string v21, "rb.ov.crop"
+
+    # Crop is a one-shot action, not an enabled-mode toggle.
+    const/16 v22, 0x0
 
     .line 988
     .line 989
