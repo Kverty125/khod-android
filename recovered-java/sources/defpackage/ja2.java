@@ -1,27 +1,17 @@
 package defpackage;
 
-import java.io.Serializable;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ja2 implements Serializable {
-    public i2 c;
-    public Object d;
+public final class ja2 {
+    public final boolean equals(Object obj) {
+        return this == obj || (obj instanceof ja2);
+    }
 
-    public final Object a() {
-        Object obj = this.d;
-        if (obj != uq1.jj) {
-            return obj;
-        }
-        i2 i2Var = this.c;
-        i2Var.getClass();
-        Object objA = i2Var.a();
-        this.d = objA;
-        this.c = null;
-        return objA;
+    public final int hashCode() {
+        return 1406602101;
     }
 
     public final String toString() {
-        return this.d != uq1.jj ? String.valueOf(a()) : "Lazy value not initialized yet.";
+        return "TrapperTuning(deceptionWeight=0.5, fallWeight=100.0, maxGainWeight=0.05, trapPressureWeight=1.0, noTrapPressureWeight=0.5, noTrapLossWeight=1.0, minEvCp=0.0, verifiedTrapCp=80.0, temperatureScale=1.0, horizonOffset=0, shallowMultiPv=4, baits=2, pressureCandidates=1, clearHash=false, verifiedLoss=true, verifiedBaitBonus=30.0, trapOnlyUpToStrength=6, greedyReplies=2, greedyWeight=2.0, book=true, bookDropCp=30.0)";
     }
 }

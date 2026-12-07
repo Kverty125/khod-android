@@ -6,7 +6,7 @@ import android.view.accessibility.AccessibilityNodeInfo;
 import com.google.android.material.button.MaterialButton;
 import com.google.android.material.button.MaterialButtonToggleGroup;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class od extends d0 {
     public final /* synthetic */ byte d;
@@ -33,7 +33,7 @@ public final class od extends d0 {
             case 1:
                 AccessibilityNodeInfo accessibilityNodeInfo2 = f3Var.a;
                 accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, accessibilityNodeInfo2);
-                if (((qi) obj).ll) {
+                if (((wi) obj).ll) {
                     f3Var.a(1048576);
                     accessibilityNodeInfo2.setDismissable(true);
                 } else {
@@ -74,13 +74,13 @@ public final class od extends d0 {
                 if (i != 1048576) {
                     return super.g(view, i, bundle);
                 }
-                ((gw1) ((td) obj)).a(3);
+                ((xx1) ((td) obj)).a(3);
                 return true;
             case 1:
                 if (i == 1048576) {
-                    qi qiVar = (qi) obj;
-                    if (qiVar.ll) {
-                        qiVar.cancel();
+                    wi wiVar = (wi) obj;
+                    if (wiVar.ll) {
+                        wiVar.cancel();
                         return true;
                     }
                 }

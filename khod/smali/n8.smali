@@ -1,6 +1,6 @@
 .class public final synthetic Ln8;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
 .implements Ljava/util/concurrent/Executor;
@@ -51,7 +51,7 @@
 
     .line 10
     :pswitch_0
-    invoke-static {}, Lo8;->e1()Lo8;
+    invoke-static {}, Lo8;->i3()Lo8;
 
     .line 11
     .line 12
@@ -59,11 +59,11 @@
     move-result-object p0
 
     .line 14
-    iget-object p0, p0, Lo8;->oo:Li50;
+    iget-object p0, p0, Lo8;->ll:Lq50;
 
     .line 15
     .line 16
-    iget-object p0, p0, Li50;->pp:Ljava/util/concurrent/ExecutorService;
+    iget-object p0, p0, Lq50;->mm:Ljava/util/concurrent/ExecutorService;
 
     .line 17
     .line 18

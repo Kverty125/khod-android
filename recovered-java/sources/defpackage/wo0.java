@@ -1,44 +1,39 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class wo0 {
-    public final String a;
-    public final String b;
-    public final boolean c;
-    public final int d;
+public final /* synthetic */ class wo0 implements Runnable {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ bp0 d;
 
-    public wo0(int i, String str, String str2, boolean z) {
-        this.a = str;
-        this.b = str2;
-        this.c = z;
-        this.d = i;
+    public /* synthetic */ wo0(bp0 bp0Var, byte b) {
+        this.c = b;
+        this.d = bp0Var;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.c;
+        bp0 bp0Var = this.d;
+        switch (b) {
+            case 0:
+                bp0Var.kk();
+                break;
+            case 1:
+                bp0Var.kk();
+                break;
+            case 2:
+                bp0Var.kk();
+                break;
+            case 3:
+                bp0Var.kk();
+                break;
+            case 4:
+                bp0Var.kk();
+                break;
+            default:
+                bp0Var.kk();
+                break;
         }
-        if (!(obj instanceof wo0)) {
-            return false;
-        }
-        wo0 wo0Var = (wo0) obj;
-        return jq0.b(this.a, wo0Var.a) && jq0.b(this.b, wo0Var.b) && this.c == wo0Var.c && this.d == wo0Var.d;
-    }
-
-    public final int hashCode() {
-        String str = this.a;
-        int iHashCode = (str == null ? 0 : str.hashCode()) * 31;
-        String str2 = this.b;
-        return Integer.hashCode(this.d) + ow1.f((iHashCode + (str2 != null ? str2.hashCode() : 0)) * 31, 31, this.c);
-    }
-
-    public final String toString() {
-        StringBuilder sbSs = in0.ss("RuleNode(id=", this.a, ", text=", this.b, ", visible=");
-        sbSs.append(this.c);
-        sbSs.append(", parent=");
-        sbSs.append(this.d);
-        sbSs.append(")");
-        return sbSs.toString();
     }
 }

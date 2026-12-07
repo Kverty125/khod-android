@@ -1,51 +1,44 @@
 package defpackage;
 
-import java.nio.charset.Charset;
-import java.util.Arrays;
-import java.util.Collections;
-import java.util.HashSet;
-import java.util.Set;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class nj {
-    public static final String c;
-    public static final Set d;
+    public static final nj c;
+    public static final nj d;
     public static final nj e;
-    public final String a;
-    public final String b;
+    public static final nj f;
+    public static final nj g;
+    public static final nj h;
+    public static final nj ii;
+    public static final /* synthetic */ nj[] jj;
 
     static {
-        String strRr = jq0.rr("hts/frbslgiggolai.o/0clgbthfra=snpoo", "tp:/ieaeogn.ogepscmvc/o/ac?omtjo_rt3");
-        c = strRr;
-        jq0.rr("hts/frbslgigp.ogepscmv/ieo/eaybtho", "tp:/ieaeogn-agolai.o/1frlglgc/aclg");
-        jq0.rr("AzSCki82AwsLzKd5O8zo", "IayckHiZRO1EFl1aGoK");
-        d = Collections.unmodifiableSet(new HashSet(Arrays.asList(new gb0("proto"), new gb0("json"))));
-        e = new nj(strRr, null);
+        nj njVar = new nj("STOCKFISH", 0);
+        c = njVar;
+        nj njVar2 = new nj("UCI_ELO", 1);
+        d = njVar2;
+        nj njVar3 = new nj("SKILL_LEVEL", 2);
+        e = njVar3;
+        nj njVar4 = new nj("MAIA", 3);
+        f = njVar4;
+        nj njVar5 = new nj("NODE_LEVELS", 4);
+        g = njVar5;
+        nj njVar6 = new nj("FIXED", 5);
+        h = njVar6;
+        nj njVar7 = new nj("WEAK", 6);
+        ii = njVar7;
+        nj[] njVarArr = {njVar, njVar2, njVar3, njVar4, njVar5, njVar6, njVar7};
+        jj = njVarArr;
+        r40.qq(njVarArr);
     }
 
-    public nj(String str, String str2) {
-        this.a = str;
-        this.b = str2;
+    public static nj valueOf(String str) {
+        return (nj) Enum.valueOf(nj.class, str);
     }
 
-    public static nj a(byte[] bArr) {
-        String str = new String(bArr, Charset.forName("UTF-8"));
-        if (!str.startsWith("1$")) {
-            e40.qq("Version marker missing from extras");
-            return null;
-        }
-        String[] strArrSplit = str.substring(2).split("\\Q\\\\E", 2);
-        if (strArrSplit.length != 2) {
-            e40.qq("Extra is not a valid encoded LegacyFlgDestination");
-            return null;
-        }
-        String str2 = strArrSplit[0];
-        if (str2.isEmpty()) {
-            e40.qq("Missing endpoint in CCTDestination extras");
-            return null;
-        }
-        String str3 = strArrSplit[1];
-        return new nj(str2, str3.isEmpty() ? null : str3);
+    public static nj[] values() {
+        return (nj[]) jj.clone();
     }
 }

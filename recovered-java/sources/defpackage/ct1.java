@@ -1,13 +1,17 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class ct1 extends rk0 implements jk0 {
-    public static final ct1 jj = new ct1(2, et1.class, "createSegment", "createSegment(JLkotlinx/coroutines/sync/SemaphoreSegment;)Lkotlinx/coroutines/sync/SemaphoreSegment;", 1);
+public final class ct1 {
+    public final boolean equals(Object obj) {
+        return this == obj || (obj instanceof ct1);
+    }
 
-    @Override // defpackage.jk0
-    public final Object g(Object obj, Object obj2) {
-        int i = et1.a;
-        return new ft1(((Number) obj).longValue(), (ft1) obj2, 0);
+    public final int hashCode() {
+        return 977534976;
+    }
+
+    public final String toString() {
+        return "SameLimits(min=2.0, k=0.25, max=5.0)";
     }
 }

@@ -1,454 +1,406 @@
 .class public final Lkr;
-.super Lat1;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final g:Lxi;
+.field public final a:I
 
-.field public final synthetic h:Ljava/util/concurrent/atomic/AtomicReferenceArray;
+.field public final b:I
+
+.field public final c:I
+
+.field public final d:I
+
+.field public final e:I
+
+.field public final f:I
+
+.field public final g:I
 
 
 # direct methods
-.method public constructor <init>(JLkr;Lxi;I)V
+.method public constructor <init>(IIIIIII)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2, p3, p5}, Lat1;-><init>(JLat1;I)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    iput-object p4, p0, Lkr;->g:Lxi;
+    iput p1, p0, Lkr;->a:I
 
     .line 5
     .line 6
-    new-instance p1, Ljava/util/concurrent/atomic/AtomicReferenceArray;
+    iput p2, p0, Lkr;->b:I
 
     .line 7
     .line 8
-    sget p2, Lzi;->b:I
+    iput p3, p0, Lkr;->c:I
 
     .line 9
     .line 10
-    shl-int/lit8 p2, p2, 0x1
+    iput p4, p0, Lkr;->d:I
 
     .line 11
     .line 12
-    invoke-direct {p1, p2}, Ljava/util/concurrent/atomic/AtomicReferenceArray;-><init>(I)V
+    iput p5, p0, Lkr;->e:I
 
     .line 13
     .line 14
-    .line 15
-    iput-object p1, p0, Lkr;->h:Ljava/util/concurrent/atomic/AtomicReferenceArray;
+    iput p6, p0, Lkr;->f:I
 
+    .line 15
     .line 16
+    iput p7, p0, Lkr;->g:I
+
     .line 17
+    .line 18
     return-void
 .end method
 
 
 # virtual methods
-.method public final f()I
-    .locals 0
-
-    .line 1
-    sget p0, Lzi;->b:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final g(ILe20;)V
+.method public final equals(Ljava/lang/Object;)Z
     .locals 4
 
     .line 1
-    sget p2, Lzi;->b:I
-
-    .line 2
-    .line 3
-    if-lt p1, p2, :cond_0
-
-    .line 4
-    .line 5
     const/4 v0, 0x1
 
-    .line 6
-    goto :goto_0
+    .line 2
+    if-ne p0, p1, :cond_0
 
-    .line 7
+    .line 3
+    .line 4
+    return v0
+
+    .line 5
     :cond_0
-    const/4 v0, 0x0
+    instance-of v1, p1, Lkr;
+
+    .line 6
+    .line 7
+    const/4 v2, 0x0
 
     .line 8
-    :goto_0
-    if-eqz v0, :cond_1
+    if-nez v1, :cond_1
 
     .line 9
     .line 10
-    sub-int/2addr p1, p2
+    return v2
 
     .line 11
     :cond_1
-    shl-int/lit8 p2, p1, 0x1
+    check-cast p1, Lkr;
 
     .line 12
     .line 13
-    iget-object v1, p0, Lkr;->h:Ljava/util/concurrent/atomic/AtomicReferenceArray;
+    iget v1, p0, Lkr;->a:I
 
     .line 14
     .line 15
-    invoke-virtual {v1, p2}, Ljava/util/concurrent/atomic/AtomicReferenceArray;->get(I)Ljava/lang/Object;
+    iget v3, p1, Lkr;->a:I
 
     .line 16
     .line 17
+    if-eq v1, v3, :cond_2
+
     .line 18
-    :cond_2
-    invoke-virtual {p0, p1}, Lkr;->kk(I)Ljava/lang/Object;
-
     .line 19
-    .line 20
-    .line 21
-    move-result-object p2
+    return v2
 
+    .line 20
+    :cond_2
+    iget v1, p0, Lkr;->b:I
+
+    .line 21
     .line 22
-    instance-of v1, p2, Lrd2;
+    iget v3, p1, Lkr;->b:I
 
     .line 23
     .line 24
-    iget-object v2, p0, Lkr;->g:Lxi;
+    if-eq v1, v3, :cond_3
 
     .line 25
     .line 26
-    const/4 v3, 0x0
+    return v2
 
     .line 27
-    if-nez v1, :cond_4
+    :cond_3
+    iget v1, p0, Lkr;->c:I
 
     .line 28
     .line 29
-    instance-of v1, p2, Lsd2;
+    iget v3, p1, Lkr;->c:I
 
     .line 30
     .line 31
-    if-nez v1, :cond_4
+    if-eq v1, v3, :cond_4
 
     .line 32
     .line 33
-    sget-object v1, Lzi;->jj:Lon;
+    return v2
 
     .line 34
+    :cond_4
+    iget v1, p0, Lkr;->d:I
+
     .line 35
-    if-eq p2, v1, :cond_3
-
     .line 36
+    iget v3, p1, Lkr;->d:I
+
     .line 37
-    sget-object v1, Lzi;->kk:Lon;
-
     .line 38
-    .line 39
-    if-eq p2, v1, :cond_3
+    if-eq v1, v3, :cond_5
 
+    .line 39
     .line 40
+    return v2
+
     .line 41
-    sget-object v1, Lzi;->g:Lon;
+    :cond_5
+    iget v1, p0, Lkr;->e:I
 
     .line 42
     .line 43
-    if-eq p2, v1, :cond_2
+    iget v3, p1, Lkr;->e:I
 
     .line 44
     .line 45
-    sget-object v1, Lzi;->f:Lon;
+    if-eq v1, v3, :cond_6
 
     .line 46
     .line 47
-    if-eq p2, v1, :cond_2
+    return v2
 
     .line 48
+    :cond_6
+    iget v1, p0, Lkr;->f:I
+
     .line 49
-    sget-object p0, Lzi;->ii:Lon;
-
     .line 50
+    iget v3, p1, Lkr;->f:I
+
     .line 51
-    if-eq p2, p0, :cond_6
-
     .line 52
-    .line 53
-    sget-object p0, Lzi;->d:Lon;
+    if-eq v1, v3, :cond_7
 
+    .line 53
     .line 54
+    return v2
+
     .line 55
-    if-eq p2, p0, :cond_6
+    :cond_7
+    iget p0, p0, Lkr;->g:I
 
     .line 56
     .line 57
-    sget-object p0, Lzi;->ll:Lon;
+    iget p1, p1, Lkr;->g:I
 
     .line 58
     .line 59
-    if-eq p2, p0, :cond_6
+    if-eq p0, p1, :cond_8
 
     .line 60
     .line 61
-    const-string p0, "unexpected state: "
+    return v2
 
     .line 62
-    .line 63
-    invoke-static {p2, p0}, Le40;->ll(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 64
-    .line 65
-    .line 66
-    return-void
-
-    .line 67
-    :cond_3
-    invoke-virtual {p0, p1, v3}, Lkr;->mm(ILjava/lang/Object;)V
-
-    .line 68
-    .line 69
-    .line 70
-    if-eqz v0, :cond_6
-
-    .line 71
-    .line 72
-    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 73
-    .line 74
-    .line 75
-    return-void
-
-    .line 76
-    :cond_4
-    if-eqz v0, :cond_5
-
-    .line 77
-    .line 78
-    sget-object v1, Lzi;->jj:Lon;
-
-    .line 79
-    .line 80
-    goto :goto_1
-
-    .line 81
-    :cond_5
-    sget-object v1, Lzi;->kk:Lon;
-
-    .line 82
-    .line 83
-    :goto_1
-    invoke-virtual {p0, p1, p2, v1}, Lkr;->jj(ILjava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 84
-    .line 85
-    .line 86
-    move-result p2
-
-    .line 87
-    if-eqz p2, :cond_2
-
-    .line 88
-    .line 89
-    invoke-virtual {p0, p1, v3}, Lkr;->mm(ILjava/lang/Object;)V
-
-    .line 90
-    .line 91
-    .line 92
-    xor-int/lit8 p2, v0, 0x1
-
-    .line 93
-    .line 94
-    invoke-virtual {p0, p1, p2}, Lkr;->ll(IZ)V
-
-    .line 95
-    .line 96
-    .line 97
-    if-eqz v0, :cond_6
-
-    .line 98
-    .line 99
-    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 100
-    .line 101
-    .line 102
-    :cond_6
-    return-void
+    :cond_8
+    return v0
 .end method
 
-.method public final jj(ILjava/lang/Object;Ljava/lang/Object;)Z
+.method public final hashCode()I
     .locals 3
 
     .line 1
-    const/4 v0, 0x1
+    iget v0, p0, Lkr;->a:I
 
     .line 2
-    shl-int/2addr p1, v0
-
     .line 3
-    add-int/2addr p1, v0
+    invoke-static {v0}, Ljava/lang/Integer;->hashCode(I)I
 
     .line 4
-    :cond_0
-    iget-object v1, p0, Lkr;->h:Ljava/util/concurrent/atomic/AtomicReferenceArray;
-
     .line 5
     .line 6
-    invoke-virtual {v1, p1, p2, p3}, Ljava/util/concurrent/atomic/AtomicReferenceArray;->compareAndSet(ILjava/lang/Object;Ljava/lang/Object;)Z
+    move-result v0
 
     .line 7
+    const/16 v1, 0x1f
+
     .line 8
     .line 9
-    move-result v2
+    mul-int/2addr v0, v1
 
     .line 10
-    if-eqz v2, :cond_1
+    iget v2, p0, Lkr;->b:I
 
     .line 11
     .line 12
-    return v0
+    invoke-static {v2, v0, v1}, Luj0;->d(III)I
 
     .line 13
-    :cond_1
-    invoke-virtual {v1, p1}, Ljava/util/concurrent/atomic/AtomicReferenceArray;->get(I)Ljava/lang/Object;
-
     .line 14
     .line 15
+    move-result v0
+
     .line 16
-    move-result-object v1
+    iget v2, p0, Lkr;->c:I
 
     .line 17
-    if-eq v1, p2, :cond_0
-
     .line 18
-    .line 19
-    const/4 p0, 0x0
+    invoke-static {v2, v0, v1}, Luj0;->d(III)I
 
+    .line 19
     .line 20
+    .line 21
+    move-result v0
+
+    .line 22
+    iget v2, p0, Lkr;->d:I
+
+    .line 23
+    .line 24
+    invoke-static {v2, v0, v1}, Luj0;->d(III)I
+
+    .line 25
+    .line 26
+    .line 27
+    move-result v0
+
+    .line 28
+    iget v2, p0, Lkr;->e:I
+
+    .line 29
+    .line 30
+    invoke-static {v2, v0, v1}, Luj0;->d(III)I
+
+    .line 31
+    .line 32
+    .line 33
+    move-result v0
+
+    .line 34
+    iget v2, p0, Lkr;->f:I
+
+    .line 35
+    .line 36
+    invoke-static {v2, v0, v1}, Luj0;->d(III)I
+
+    .line 37
+    .line 38
+    .line 39
+    move-result v0
+
+    .line 40
+    iget p0, p0, Lkr;->g:I
+
+    .line 41
+    .line 42
+    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
+
+    .line 43
+    .line 44
+    .line 45
+    move-result p0
+
+    .line 46
+    add-int/2addr p0, v0
+
+    .line 47
     return p0
 .end method
 
-.method public final kk(I)Ljava/lang/Object;
-    .locals 0
+.method public final toString()Ljava/lang/String;
+    .locals 5
 
     .line 1
-    shl-int/lit8 p1, p1, 0x1
+    const-string v0, ", ratingBefore="
 
     .line 2
     .line 3
-    add-int/lit8 p1, p1, 0x1
+    const-string v1, ", ratingAfter="
 
     .line 4
     .line 5
-    iget-object p0, p0, Lkr;->h:Ljava/util/concurrent/atomic/AtomicReferenceArray;
+    const-string v2, "ChallengeOutcome(xp="
 
     .line 6
     .line 7
-    invoke-virtual {p0, p1}, Ljava/util/concurrent/atomic/AtomicReferenceArray;->get(I)Ljava/lang/Object;
+    iget v3, p0, Lkr;->a:I
 
     .line 8
     .line 9
+    iget v4, p0, Lkr;->b:I
+
     .line 10
-    move-result-object p0
-
     .line 11
-    return-object p0
-.end method
-
-.method public final ll(IZ)V
-    .locals 4
-
-    .line 1
-    if-eqz p2, :cond_0
-
-    .line 2
-    .line 3
-    iget-object p2, p0, Lkr;->g:Lxi;
-
-    .line 4
-    .line 5
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 6
-    .line 7
-    .line 8
-    sget v0, Lzi;->b:I
-
-    .line 9
-    .line 10
-    int-to-long v0, v0
-
-    .line 11
-    iget-wide v2, p0, Lat1;->d:J
+    invoke-static {v2, v3, v0, v4, v1}, Luj0;->rr(Ljava/lang/String;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 12
     .line 13
-    mul-long/2addr v2, v0
-
     .line 14
-    int-to-long v0, p1
+    move-result-object v0
 
     .line 15
-    add-long/2addr v2, v0
+    const-string v1, ", levelBefore="
 
     .line 16
-    invoke-virtual {p2, v2, v3}, Lxi;->c1(J)V
-
     .line 17
+    const-string v2, ", levelAfter="
+
     .line 18
     .line 19
-    :cond_0
-    invoke-virtual {p0}, Lat1;->h()V
+    iget v3, p0, Lkr;->c:I
 
     .line 20
     .line 21
+    iget v4, p0, Lkr;->d:I
+
     .line 22
-    return-void
-.end method
+    .line 23
+    invoke-static {v0, v3, v1, v4, v2}, Lfy1;->uu(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
 
-.method public final mm(ILjava/lang/Object;)V
-    .locals 0
+    .line 24
+    .line 25
+    .line 26
+    const-string v1, ", totalLevelBefore="
 
-    .line 1
-    shl-int/lit8 p1, p1, 0x1
+    .line 27
+    .line 28
+    const-string v2, ", totalLevelAfter="
 
-    .line 2
-    .line 3
-    iget-object p0, p0, Lkr;->h:Ljava/util/concurrent/atomic/AtomicReferenceArray;
+    .line 29
+    .line 30
+    iget v3, p0, Lkr;->e:I
 
-    .line 4
-    .line 5
-    invoke-virtual {p0, p1, p2}, Ljava/util/concurrent/atomic/AtomicReferenceArray;->set(ILjava/lang/Object;)V
+    .line 31
+    .line 32
+    iget v4, p0, Lkr;->f:I
 
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
+    .line 33
+    .line 34
+    invoke-static {v0, v3, v1, v4, v2}, Lfy1;->uu(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
 
-.method public final nn(ILon;)V
-    .locals 0
+    .line 35
+    .line 36
+    .line 37
+    const-string v1, ")"
 
-    .line 1
-    shl-int/lit8 p1, p1, 0x1
+    .line 38
+    .line 39
+    iget p0, p0, Lkr;->g:I
 
-    .line 2
-    .line 3
-    add-int/lit8 p1, p1, 0x1
+    .line 40
+    .line 41
+    invoke-static {v0, p0, v1}, Luj0;->pp(Ljava/lang/StringBuilder;ILjava/lang/String;)Ljava/lang/String;
 
-    .line 4
-    .line 5
-    iget-object p0, p0, Lkr;->h:Ljava/util/concurrent/atomic/AtomicReferenceArray;
+    .line 42
+    .line 43
+    .line 44
+    move-result-object p0
 
-    .line 6
-    .line 7
-    invoke-virtual {p0, p1, p2}, Ljava/util/concurrent/atomic/AtomicReferenceArray;->set(ILjava/lang/Object;)V
-
-    .line 8
-    .line 9
-    .line 10
-    return-void
+    .line 45
+    return-object p0
 .end method

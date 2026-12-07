@@ -1,17 +1,17 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ka implements j81 {
+public final class ka implements k91 {
     public static final ka a = new ka();
-    public static final zf0 b = zf0.a("networkType");
-    public static final zf0 c = zf0.a("mobileSubtype");
+    public static final lg0 b = lg0.a("networkType");
+    public static final lg0 c = lg0.a("mobileSubtype");
 
-    @Override // defpackage.eb0
+    @Override // defpackage.nb0
     public final void a(Object obj, Object obj2) {
-        t61 t61Var = (t61) obj;
-        k81 k81Var = (k81) obj2;
-        k81Var.a(b, ((xb) t61Var).a);
-        k81Var.a(c, ((xb) t61Var).b);
+        u71 u71Var = (u71) obj;
+        l91 l91Var = (l91) obj2;
+        l91Var.a(b, ((xb) u71Var).a);
+        l91Var.a(c, ((xb) u71Var).b);
     }
 }

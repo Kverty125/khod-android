@@ -3,10 +3,11 @@ package defpackage;
 import android.content.Context;
 import android.view.View;
 import android.view.WindowManager;
+import org.json.JSONException;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class n9 implements uj0 {
+public final /* synthetic */ class n9 implements gk0 {
     public final /* synthetic */ byte c;
     public final /* synthetic */ WindowManager d;
     public final /* synthetic */ View e;
@@ -19,10 +20,10 @@ public final /* synthetic */ class n9 implements uj0 {
         this.f = context;
     }
 
-    @Override // defpackage.uj0
-    public final Object a() {
+    @Override // defpackage.gk0
+    public final Object a() throws JSONException {
         byte b = this.c;
-        da2 da2Var = da2.a;
+        zb2 zb2Var = zb2.a;
         Context context = this.f;
         View view = this.e;
         WindowManager windowManager = this.d;
@@ -36,6 +37,6 @@ public final /* synthetic */ class n9 implements uj0 {
                 q9.b(windowManager, view, context);
                 break;
         }
-        return da2Var;
+        return zb2Var;
     }
 }

@@ -21,16 +21,16 @@ import java.util.Arrays;
 import java.util.Collection;
 import java.util.HashMap;
 import java.util.Iterator;
+import java.util.LinkedHashMap;
 import java.util.List;
-import java.util.Map;
 import java.util.Set;
 import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class w implements uj0 {
+public final /* synthetic */ class w implements gk0 {
     public final /* synthetic */ byte c;
     public final /* synthetic */ Object d;
 
@@ -46,11 +46,11 @@ public final /* synthetic */ class w implements uj0 {
     /* JADX WARN: Type inference failed for: r8v0 */
     /* JADX WARN: Type inference failed for: r8v11 */
     /* JADX WARN: Type inference failed for: r8v12, types: [java.util.List] */
-    /* JADX WARN: Type inference failed for: r8v13, types: [za0] */
+    /* JADX WARN: Type inference failed for: r8v13, types: [ib0] */
     /* JADX WARN: Type inference failed for: r8v14, types: [java.util.ArrayList] */
-    @Override // defpackage.uj0
+    @Override // defpackage.gk0
     public final Object a() throws JSONException, NoSuchAlgorithmException, IOException {
-        Iterable iterableB2;
+        Iterable iterableB1;
         byte b = this.c;
         byte b2 = 13;
         byte b3 = 2;
@@ -63,16 +63,16 @@ public final /* synthetic */ class w implements uj0 {
                 x xVar = (x) obj;
                 JSONObject jSONObjectPut = new JSONObject().put("id", xVar.a);
                 List list = xVar.c;
-                ArrayList arrayList2 = new ArrayList(py.no(list, 10));
+                ArrayList arrayList2 = new ArrayList(vy.j1(list, 10));
                 Iterator it = list.iterator();
                 while (it.hasNext()) {
-                    arrayList2.add(f92.a1((z) it.next()));
+                    arrayList2.add(gn2.a0((z) it.next()));
                 }
                 JSONObject jSONObjectPut2 = jSONObjectPut.put("items", new JSONArray((Collection) arrayList2));
                 jSONObjectPut2.getClass();
                 StringBuilder sb = new StringBuilder();
-                gy1.g2(sb, jSONObjectPut2);
-                byte[] bytes = sb.toString().getBytes(mr.a);
+                km2.f1(sb, jSONObjectPut2);
+                byte[] bytes = sb.toString().getBytes(xr.a);
                 bytes.getClass();
                 byte[] bArrDigest = MessageDigest.getInstance("SHA-256").digest(bytes);
                 bArrDigest.getClass();
@@ -94,65 +94,65 @@ public final /* synthetic */ class w implements uj0 {
             case 1:
                 int i3 = BackupActivity.b3;
                 ((BackupActivity) obj).finish();
-                return da2.a;
+                return zb2.a;
             case 2:
                 xf xfVar = (xf) obj;
                 xfVar.qq = null;
                 xfVar.rr = null;
-                return da2.a;
+                return zb2.a;
             case 3:
-                ((xg) obj).a();
-                return da2.a;
+                ((ah) obj).a();
+                return zb2.a;
             case 4:
-                ((uj) ((p5) obj).d).a();
-                return da2.a;
+                ((ck) ((p5) obj).d).a();
+                return zb2.a;
             case 5:
-                return CaptureService.at((p9) obj);
+                return CaptureService.so((p9) obj);
             case 6:
-                return j52.ii.c((MainActivity) ((il) obj).a);
+                return g72.ii.c((MainActivity) ((sl) obj).a);
             case 7:
-                return j52.ii.c(((ls) obj).a);
+                return g72.ii.c(((vs) obj).a);
             case 8:
-                gw gwVar = (gw) obj;
+                mw mwVar = (mw) obj;
                 float[][] fArr = new float[2][];
                 for (int i4 = 0; i4 < 2; i4++) {
-                    float[] fArr2 = gwVar.kk[i4];
-                    dq0 dq0VarD2 = lr.d2(0, 64);
+                    float[] fArr2 = mwVar.kk[i4];
+                    sq0 sq0VarG1 = v41.g1(0, 64);
                     ArrayList arrayList3 = new ArrayList();
-                    Iterator it2 = dq0VarD2.iterator();
+                    Iterator it2 = sq0VarG1.iterator();
                     while (true) {
-                        cq0 cq0Var = (cq0) it2;
-                        if (cq0Var.e) {
-                            Object next = cq0Var.next();
+                        rq0 rq0Var = (rq0) it2;
+                        if (rq0Var.e) {
+                            Object next = rq0Var.next();
                             int iIntValue = ((Number) next).intValue();
-                            if (ow1.e(iIntValue, 8, iIntValue / 8, 2) == i4 && gwVar.e[iIntValue] == null && !gwVar.f[iIntValue] && !gwVar.g.contains(Integer.valueOf(iIntValue))) {
+                            if (uj0.e(iIntValue, 8, iIntValue / 8, 2) == i4 && mwVar.e[iIntValue] == null && !mwVar.f[iIntValue] && !mwVar.g.contains(Integer.valueOf(iIntValue))) {
                                 arrayList3.add(next);
                             }
                         } else {
                             if (arrayList3.isEmpty()) {
-                                dq0 dq0VarD3 = lr.d2(0, 64);
+                                sq0 sq0VarG2 = v41.g1(0, 64);
                                 arrayList3 = new ArrayList();
-                                Iterator it3 = dq0VarD3.iterator();
+                                Iterator it3 = sq0VarG2.iterator();
                                 while (true) {
-                                    cq0 cq0Var2 = (cq0) it3;
-                                    if (cq0Var2.e) {
-                                        Object next2 = cq0Var2.next();
+                                    rq0 rq0Var2 = (rq0) it3;
+                                    if (rq0Var2.e) {
+                                        Object next2 = rq0Var2.next();
                                         int iIntValue2 = ((Number) next2).intValue();
-                                        if (ow1.e(iIntValue2, 8, iIntValue2 / 8, 2) == i4) {
+                                        if (uj0.e(iIntValue2, 8, iIntValue2 / 8, 2) == i4) {
                                             arrayList3.add(next2);
                                         }
                                     }
                                 }
                             }
-                            List listI = ny.I(arrayList3, new fw(gwVar, fArr2, r10));
-                            List listK = ny.K(listI, Math.max(1, listI.size() / 2));
-                            int size = listK.size();
+                            List listB = ty.B(arrayList3, new lw(mwVar, fArr2, r10));
+                            List listE = ty.E(listB, Math.max(1, listB.size() / 2));
+                            int size = listE.size();
                             float[] fArr3 = new float[size];
                             float[] fArr4 = new float[768];
                             for (int i5 = 0; i5 < 768; i5++) {
-                                int size2 = listK.size();
+                                int size2 = listE.size();
                                 for (int i6 = 0; i6 < size2; i6++) {
-                                    fArr3[i6] = gwVar.b[((Number) listK.get(i6)).intValue()][i5];
+                                    fArr3[i6] = mwVar.b[((Number) listE.get(i6)).intValue()][i5];
                                 }
                                 if (size > 1) {
                                     Arrays.sort(fArr3);
@@ -167,47 +167,47 @@ public final /* synthetic */ class w implements uj0 {
             case 9:
                 return ((Iterable) obj).iterator();
             case 10:
-                ((qi) obj).dismiss();
-                return da2.a;
+                ((wi) obj).dismiss();
+                return zb2.a;
             case 11:
-                return Boolean.valueOf(((m01) ((p5) obj).f).b);
+                return Boolean.valueOf(((e11) ((p5) obj).f).b);
             case 12:
-                qd0 qd0Var = (qd0) obj;
-                ArrayList arrayList4 = qd0.d;
+                ce0 ce0Var = (ce0) obj;
+                ArrayList arrayList4 = ce0.d;
                 ArrayList arrayList5 = new ArrayList();
                 int size3 = arrayList4.size();
                 while (i < size3) {
                     Object obj2 = arrayList4.get(i);
                     i++;
                     String str = (String) obj2;
-                    InputStream inputStream = (InputStream) qd0Var.a.h(str);
+                    InputStream inputStream = (InputStream) ce0Var.a.h(str);
                     if (inputStream != null) {
-                        qo1 qo1Var = nd0.mm;
-                        iterableB2 = lr.b2(new w(inputStream, b2), str);
+                        gq1 gq1Var = zd0.mm;
+                        iterableB1 = xq0.b1(new w(inputStream, b2), str);
                     } else {
-                        iterableB2 = za0.c;
+                        iterableB1 = ib0.c;
                     }
-                    ty.we(arrayList5, iterableB2);
+                    az.go(arrayList5, iterableB1);
                 }
                 return arrayList5;
             case 13:
                 return (InputStream) obj;
             case 14:
-                byte[] bytes2 = ((n31) obj).e.getBytes(mr.a);
+                byte[] bytes2 = ((f41) obj).e.getBytes(xr.a);
                 bytes2.getClass();
                 return new ByteArrayInputStream(bytes2);
             case 15:
                 ((Process) obj).destroy();
-                return da2.a;
+                return zb2.a;
             case 16:
-                ef0 ef0Var = (ef0) obj;
-                ef0Var.e.g(null, ab0.c);
-                ef0Var.h.g(null, za0.c);
-                return da2.a;
+                qf0 qf0Var = (qf0) obj;
+                qf0Var.e.g(null, jb0.c);
+                qf0Var.h.g(null, ib0.c);
+                return zb2.a;
             case 17:
-                q31 q31Var = q31.a;
-                MainActivity mainActivity = ((zh0) obj).a;
-                q31.a(mainActivity, "forced_update", new nf1("state", "open_store"));
+                i41 i41Var = i41.a;
+                MainActivity mainActivity = ((ki0) obj).a;
+                i41.a(mainActivity, "forced_update", new yg1("state", "open_store"));
                 try {
                     try {
                         mainActivity.startActivity(new Intent("android.intent.action.VIEW", Uri.parse("market://details?id=com.chess.assistant")));
@@ -217,25 +217,25 @@ public final /* synthetic */ class w implements uj0 {
                     break;
                 } catch (Throwable unused2) {
                 }
-                return da2.a;
+                return zb2.a;
             case 18:
                 l4 l4Var = (l4) obj;
-                q31 q31Var2 = q31.a;
-                q31.a(l4Var, "theme", new nf1[0]);
-                d41.i1(l4Var);
-                return da2.a;
+                i41 i41Var2 = i41.a;
+                i41.a(l4Var, "theme", new yg1[0]);
+                ho1.c0(l4Var);
+                return zb2.a;
             case 19:
-                return Boolean.valueOf(!((Boolean) ((uj0) obj).a()).booleanValue());
+                return Boolean.valueOf(!((Boolean) ((gk0) obj).a()).booleanValue());
             case 20:
-                Map map = MainActivity.D;
-                ((xx0) ((oi1) obj).d).a();
-                return da2.a;
+                LinkedHashMap linkedHashMap = MainActivity.J;
+                ((my0) ((oh2) obj).d).a();
+                return zb2.a;
             case 21:
-                String str2 = ((t51) obj).d;
+                String str2 = ((l61) obj).d;
                 if (str2 != null) {
-                    List listA3 = oy.a3("libstockfish.so", "libstockfish_dotprod.so");
-                    ArrayList arrayList6 = new ArrayList(py.no(listA3, 10));
-                    Iterator it4 = listA3.iterator();
+                    List listH3 = uy.h3("libstockfish.so", "libstockfish_dotprod.so");
+                    ArrayList arrayList6 = new ArrayList(vy.j1(listH3, 10));
+                    Iterator it4 = listH3.iterator();
                     while (it4.hasNext()) {
                         arrayList6.add(new File(str2, (String) it4.next()));
                     }
@@ -251,13 +251,13 @@ public final /* synthetic */ class w implements uj0 {
                     }
                 }
                 if (arrayList == 0) {
-                    arrayList = za0.c;
+                    arrayList = ib0.c;
                 }
                 MessageDigest messageDigest = MessageDigest.getInstance("SHA-256");
                 for (File file : arrayList) {
                     String name = file.getName();
                     name.getClass();
-                    byte[] bytes3 = name.getBytes(mr.a);
+                    byte[] bytes3 = name.getBytes(xr.a);
                     bytes3.getClass();
                     messageDigest.update(bytes3);
                     FileInputStream fileInputStream = new FileInputStream(file);
@@ -274,7 +274,7 @@ public final /* synthetic */ class w implements uj0 {
                         try {
                             throw th;
                         } catch (Throwable th2) {
-                            sh2.kk(fileInputStream, th);
+                            wr.h(fileInputStream, th);
                             throw th2;
                         }
                     }
@@ -292,86 +292,86 @@ public final /* synthetic */ class w implements uj0 {
                     sb3.append((CharSequence) String.format("%02x", Arrays.copyOf(new Object[]{Byte.valueOf(b5)}, 1)));
                 }
                 sb3.append((CharSequence) "");
-                return ow1.oo("Stockfish:", sb3.toString(), ":native-review-v1");
+                return fy1.mm("Stockfish:", sb3.toString(), ":native-review-v1");
             case 22:
                 ((Runnable) obj).run();
-                return da2.a;
+                return zb2.a;
             case 23:
-                return Integer.valueOf(((fq1) obj).c);
+                return Integer.valueOf(((vr1) obj).c);
             case 24:
-                bz1 bz1Var = ((dd1) obj).a;
-                if (bz1Var == null) {
-                    return ab0.c;
+                z02 z02Var = ((he1) obj).a;
+                if (z02Var == null) {
+                    return jb0.c;
                 }
-                HashMap map2 = new HashMap();
-                BufferedReader bufferedReader = new BufferedReader(new InputStreamReader((InputStream) bz1Var.a(), mr.a), 8192);
+                HashMap map = new HashMap();
+                BufferedReader bufferedReader = new BufferedReader(new InputStreamReader((InputStream) z02Var.a(), xr.a), 8192);
                 try {
                     int i10 = 0;
-                    for (Object obj4 : (n00) lr.zz(bufferedReader)) {
+                    for (Object obj4 : (t00) ho1.tt(bufferedReader)) {
                         int i11 = i10 + 1;
                         if (i10 < 0) {
-                            oy.go();
+                            uy.j0();
                             throw null;
                         }
-                        String strP = my1.P((String) obj4, '\r');
-                        if (strP.length() != 0 && !strP.startsWith("#")) {
-                            List listZ = my1.z(strP, new char[]{'\t'}, 0, 6);
-                            if (listZ.size() != 2) {
-                                throw new IllegalArgumentException(("en_passant.tsv:" + i11 + ": " + listZ.size() + " fields instead of 2").toString());
+                        String strN = e02.N((String) obj4, '\r');
+                        if (strN.length() != 0 && !strN.startsWith("#")) {
+                            List listX = e02.x(strN, new char[]{'\t'}, 0, 6);
+                            if (listX.size() != 2) {
+                                throw new IllegalArgumentException(("en_passant.tsv:" + i11 + ": " + listX.size() + " fields instead of 2").toString());
                             }
-                            Set<String> setU = ny.U(my1.z((CharSequence) listZ.get(1), new char[]{','}, 0, 6));
-                            if (!setU.isEmpty()) {
-                                if (!setU.isEmpty()) {
-                                    for (String str3 : setU) {
-                                        if (!jq0.b(str3, "-") && !dd1.d.e(str3)) {
+                            Set<String> setO = ty.O(e02.x((CharSequence) listX.get(1), new char[]{','}, 0, 6));
+                            if (!setO.isEmpty()) {
+                                if (!setO.isEmpty()) {
+                                    for (String str3 : setO) {
+                                        if (!yq0.a(str3, "-") && !he1.d.e(str3)) {
                                         }
                                     }
                                 }
-                                if (map2.put(listZ.get(0), setU) != null) {
+                                if (map.put(listX.get(0), setO) != null) {
                                     throw new IllegalArgumentException(("en_passant.tsv:" + i11 + ": key twice").toString());
                                 }
                             }
-                            throw new IllegalArgumentException(("en_passant.tsv:" + i11 + ": bad states '" + listZ.get(1) + "'").toString());
+                            throw new IllegalArgumentException(("en_passant.tsv:" + i11 + ": bad states '" + listX.get(1) + "'").toString());
                         }
                         i10 = i11;
                     }
                     bufferedReader.close();
-                    return map2;
+                    return map;
                 } catch (Throwable th3) {
                     try {
                         throw th3;
                     } catch (Throwable th4) {
-                        sh2.kk(bufferedReader, th3);
+                        wr.h(bufferedReader, th3);
                         throw th4;
                     }
                 }
             case 25:
-                InputStream inputStream2 = (InputStream) ((il1) obj).a.a();
+                InputStream inputStream2 = (InputStream) ((ym1) obj).a.a();
                 if (inputStream2 == null) {
-                    return za0.c;
+                    return ib0.c;
                 }
-                BufferedReader bufferedReader2 = new BufferedReader(new InputStreamReader(inputStream2, mr.a), 8192);
+                BufferedReader bufferedReader2 = new BufferedReader(new InputStreamReader(inputStream2, xr.a), 8192);
                 try {
-                    List listH2 = qt1.h2(new pg0(new lg0(lr.zz(bufferedReader2), new x81((byte) 23)), false, new x81((byte) 29)));
+                    List listH1 = hv1.h1(new bh0(new xg0(ho1.tt(bufferedReader2), new y91((byte) 24)), false, new jv1(r10)));
                     bufferedReader2.close();
-                    return listH2;
+                    return listH1;
                 } catch (Throwable th5) {
                     try {
                         throw th5;
                     } catch (Throwable th6) {
-                        sh2.kk(bufferedReader2, th5);
+                        wr.h(bufferedReader2, th5);
                         throw th6;
                     }
                 }
             case 26:
                 return (CharSequence) obj;
             case 27:
-                Object objH = ((du1) obj).h(Integer.valueOf(R.string.draughts_level_scale));
+                Object objH = ((uv1) obj).h(Integer.valueOf(R.string.draughts_level_scale));
                 objH.getClass();
                 return (CharSequence) objH;
             case 28:
-                oy.kk((e20) obj);
-                return da2.a;
+                y80.uu((m20) obj);
+                return zb2.a;
             default:
                 return new vv((String) obj, b3);
         }

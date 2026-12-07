@@ -1,23 +1,35 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class nm extends n10 {
-    public ok1 f;
-    public /* synthetic */ Object g;
-    public final /* synthetic */ om h;
-    public int ii;
+public final class nm {
+    public static final nm c;
+    public static final nm d;
+    public static final nm e;
+    public static final nm f;
+    public static final /* synthetic */ nm[] g;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public nm(om omVar, n10 n10Var) {
-        super(n10Var);
-        this.h = omVar;
+    static {
+        nm nmVar = new nm("DONE", 0);
+        c = nmVar;
+        nm nmVar2 = new nm("DROP", 1);
+        d = nmVar2;
+        nm nmVar3 = new nm("POSTPONE", 2);
+        e = nmVar3;
+        nm nmVar4 = new nm("RETRY", 3);
+        f = nmVar4;
+        nm[] nmVarArr = {nmVar, nmVar2, nmVar3, nmVar4};
+        g = nmVarArr;
+        r40.qq(nmVarArr);
     }
 
-    @Override // defpackage.gd
-    public final Object kk(Object obj) {
-        this.g = obj;
-        this.ii |= Integer.MIN_VALUE;
-        return this.h.b(null, this);
+    public static nm valueOf(String str) {
+        return (nm) Enum.valueOf(nm.class, str);
+    }
+
+    public static nm[] values() {
+        return (nm[]) g.clone();
     }
 }

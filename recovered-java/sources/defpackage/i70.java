@@ -1,95 +1,67 @@
 package defpackage;
 
-import java.io.File;
-import java.util.List;
-import java.util.Set;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class i70 {
-    public final g01 a;
-    public c80 b;
-    public e80 c;
+public final class i70 implements ih0 {
+    public final /* synthetic */ byte a = 0;
+    public final /* synthetic */ Object b;
+    public final /* synthetic */ Object c;
 
-    public i70(File file) {
-        file = (!file.exists() || file.length() <= 0) ? null : file;
-        this.a = file != null ? new g01(file) : null;
+    public i70(j70 j70Var, cq1 cq1Var, ih0 ih0Var) {
+        this.b = cq1Var;
+        this.c = ih0Var;
     }
 
-    public final nf1 a(d80 d80Var, b80 b80Var, w70 w70Var, g80 g80Var) {
-        t70 t70Var;
-        d80 d80VarKk;
-        b80 b80VarMm;
-        b80 b80VarMm2;
-        e80 e80Var = d80Var.a;
-        w70Var.getClass();
-        w70 w70Var2 = w70.MAXIMUM;
-        if (w70Var == w70Var2 && g80Var == g80.e) {
-            List list = g01.e;
-            if (j40.h1(e80Var)) {
-                return null;
-            }
+    /* JADX WARN: Code duplicated, block: B:11:0x002a  */
+    @Override // defpackage.ih0
+    public final Object b(Object obj, t10 t10Var) {
+        h70 h70Var;
+        byte b = this.a;
+        zb2 zb2Var = zb2.a;
+        Object obj2 = this.c;
+        Object obj3 = this.b;
+        switch (b) {
+            case 0:
+                cq1 cq1Var = (cq1) obj3;
+                if (t10Var instanceof h70) {
+                    h70Var = (h70) t10Var;
+                    int i = h70Var.h;
+                    if ((i & Integer.MIN_VALUE) != 0) {
+                        h70Var.h = i - Integer.MIN_VALUE;
+                    } else {
+                        h70Var = new h70(this, t10Var);
+                    }
+                } else {
+                    h70Var = new h70(this, t10Var);
+                }
+                Object obj4 = h70Var.f;
+                int i2 = h70Var.h;
+                if (i2 != 0) {
+                    if (i2 == 1) {
+                        jk2.h3(obj4);
+                        return zb2Var;
+                    }
+                    m40.f("call to 'resume' before 'invoke' with coroutine");
+                    return null;
+                }
+                jk2.h3(obj4);
+                Object obj5 = cq1Var.c;
+                if (obj5 != jk2.f && yq0.a(obj5, obj)) {
+                    return zb2Var;
+                }
+                cq1Var.c = obj;
+                h70Var.h = 1;
+                Object objB = ((ih0) obj2).b(obj, h70Var);
+                w20 w20Var = w20.c;
+                return objB == w20Var ? w20Var : zb2Var;
+            default:
+                ((rd1) obj3).b((uh2) obj2, (g10) obj);
+                return zb2Var;
         }
-        c80 c80VarB = b(e80Var);
-        if (w70Var != w70Var2 || g80Var != g80.e || (t70Var = (t70) c80VarB.c.get(new nf1(w70Var, 0))) == null || (b80VarMm = t70Var.mm((d80VarKk = d80Var.kk(b80Var)))) == null || (b80VarMm2 = t70Var.mm(d80VarKk.kk(b80VarMm))) == null) {
-            return null;
-        }
-        return new nf1(b80VarMm, b80VarMm2);
     }
 
-    public final c80 b(e80 e80Var) {
-        c80 c80Var = this.b;
-        if (c80Var != null) {
-            if (!jq0.b(this.c, e80Var)) {
-                c80Var = null;
-            }
-            if (c80Var != null) {
-                return c80Var;
-            }
-        }
-        c80 c80Var2 = new c80(e80Var);
-        this.b = c80Var2;
-        this.c = e80Var;
-        return c80Var2;
-    }
-
-    public final b80 c(d80 d80Var, List list, w70 w70Var, long j, Set set) {
-        g01 g01Var;
-        b80 b80VarA;
-        e80 e80Var = d80Var.a;
-        list.getClass();
-        w70Var.getClass();
-        if (w70Var == w70.MAXIMUM) {
-            List list2 = g01.e;
-            if (j40.h1(e80Var) && (g01Var = this.a) != null && (b80VarA = g01Var.a(d80Var, j)) != null) {
-                if (set != null && !set.contains(b80VarA.a())) {
-                    b80VarA = null;
-                }
-                if (b80VarA != null) {
-                    return b80VarA;
-                }
-            }
-        }
-        return b(e80Var).b(d80Var, list, w70Var, j, set);
-    }
-
-    public final b80 d(d80 d80Var, List list, w70 w70Var, g80 g80Var, long j, Set set) {
-        g01 g01Var;
-        b80 b80VarA;
-        e80 e80Var = d80Var.a;
-        list.getClass();
-        w70Var.getClass();
-        if (w70Var == w70.MAXIMUM && g80Var == g80.e) {
-            List list2 = g01.e;
-            if (j40.h1(e80Var) && (g01Var = this.a) != null && (b80VarA = g01Var.a(d80Var, j)) != null) {
-                if (set != null && !set.contains(b80VarA.a())) {
-                    b80VarA = null;
-                }
-                if (b80VarA != null) {
-                    return b80VarA;
-                }
-            }
-        }
-        return b(e80Var).e(d80Var, list, w70Var, g80Var, j, set);
+    public i70(rd1 rd1Var, uh2 uh2Var) {
+        this.b = rd1Var;
+        this.c = uh2Var;
     }
 }

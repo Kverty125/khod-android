@@ -1,9 +1,9 @@
 .class public final Ls9;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
-.implements Ldl1;
+.implements Lsm1;
 
 
 # instance fields
@@ -33,7 +33,7 @@
     .locals 0
 
     .line 1
-    const-class p0, Ldl1;
+    const-class p0, Lsm1;
 
     .line 2
     .line 3
@@ -48,7 +48,7 @@
 
     .line 2
     .line 3
-    instance-of v0, p1, Ldl1;
+    instance-of v0, p1, Lsm1;
 
     .line 4
     .line 5
@@ -56,7 +56,7 @@
 
     .line 6
     .line 7
-    check-cast p1, Ldl1;
+    check-cast p1, Lsm1;
 
     .line 8
     .line 9
@@ -64,7 +64,7 @@
 
     .line 10
     .line 11
-    invoke-interface {p1}, Ldl1;->tag()I
+    invoke-interface {p1}, Lsm1;->tag()I
 
     .line 12
     .line 13
@@ -76,11 +76,11 @@
 
     .line 16
     .line 17
-    sget-object p0, Lcl1;->c:Lcl1;
+    sget-object p0, Lrm1;->c:Lrm1;
 
     .line 18
     .line 19
-    invoke-interface {p1}, Ldl1;->intEncoding()Lcl1;
+    invoke-interface {p1}, Lsm1;->intEncoding()Lrm1;
 
     .line 20
     .line 21
@@ -130,7 +130,7 @@
     xor-int/2addr p0, v0
 
     .line 7
-    sget-object v0, Lcl1;->c:Lcl1;
+    sget-object v0, Lrm1;->c:Lrm1;
 
     .line 8
     .line 9
@@ -156,11 +156,11 @@
     return p0
 .end method
 
-.method public final intEncoding()Lcl1;
+.method public final intEncoding()Lrm1;
     .locals 0
 
     .line 1
-    sget-object p0, Lcl1;->c:Lcl1;
+    sget-object p0, Lrm1;->c:Lrm1;
 
     .line 2
     .line 3
@@ -213,7 +213,7 @@
     .line 16
     .line 17
     .line 18
-    sget-object p0, Lcl1;->c:Lcl1;
+    sget-object p0, Lrm1;->c:Lrm1;
 
     .line 19
     .line 20

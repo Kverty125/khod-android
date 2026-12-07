@@ -1,40 +1,32 @@
 package defpackage;
 
-import java.util.Iterator;
-import java.util.List;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class qi1 {
-    public final String a;
-    public final List b;
+    public final lw0 a;
+    public final int b;
 
-    public qi1(String str, List list) {
-        this.a = str;
-        this.b = list;
+    public qi1(lw0 lw0Var, int i) {
+        this.a = lw0Var;
+        this.b = i;
     }
 
-    public final li1 a(String str) {
-        Object next;
-        boolean zEquals;
-        Iterator it = this.b.iterator();
-        while (it.hasNext()) {
-            next = it.next();
-            li1 li1Var = (li1) next;
-            li1Var.getClass();
-            boolean z = li1Var.f;
-            String str2 = li1Var.a;
-            if (z) {
-                str2.getClass();
-                zEquals = str.startsWith(str2) && str.length() > str2.length() && str.length() <= 96;
-            } else {
-                zEquals = str.equals(str2);
-            }
-            if (zEquals) {
-                return (li1) next;
-            }
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        next = null;
-        return (li1) next;
+        if (!(obj instanceof qi1)) {
+            return false;
+        }
+        qi1 qi1Var = (qi1) obj;
+        return this.a.equals(qi1Var.a) && this.b == qi1Var.b;
+    }
+
+    public final int hashCode() {
+        return Integer.hashCode(this.b) + (this.a.hashCode() * 31);
+    }
+
+    public final String toString() {
+        return "PlayedMove(move=" + this.a + ", side=" + this.b + ")";
     }
 }

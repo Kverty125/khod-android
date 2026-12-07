@@ -20,9 +20,9 @@ import java.util.ArrayList;
 import org.xmlpull.v1.XmlPullParser;
 import org.xmlpull.v1.XmlPullParserException;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class s3 extends kb2 implements Animatable {
+public final class s3 extends fd2 implements Animatable {
     public final Context e;
     public so f = null;
     public ArrayList g = null;
@@ -33,7 +33,7 @@ public final class s3 extends kb2 implements Animatable {
         this.e = context;
     }
 
-    @Override // defpackage.kb2, android.graphics.drawable.Drawable
+    @Override // defpackage.fd2, android.graphics.drawable.Drawable
     public final void applyTheme(Resources.Theme theme) {
         Drawable drawable = this.c;
         if (drawable != null) {
@@ -131,31 +131,31 @@ public final class s3 extends kb2 implements Animatable {
             if (eventType == 2) {
                 String name = xmlPullParser.getName();
                 if ("animated-vector".equals(name)) {
-                    TypedArray typedArrayB1 = gy1.b1(resources, theme, attributeSet, lr.e);
-                    int resourceId = typedArrayB1.getResourceId(0, 0);
+                    TypedArray typedArrayD0 = r40.d0(resources, theme, attributeSet, wr.e);
+                    int resourceId = typedArrayD0.getResourceId(0, 0);
                     if (resourceId != 0) {
-                        tb2 tb2Var = new tb2();
-                        ThreadLocal threadLocal = tp1.a;
-                        tb2Var.c = resources.getDrawable(resourceId, theme);
-                        new sb2(tb2Var.c.getConstantState());
-                        tb2Var.h = false;
-                        tb2Var.setCallback(this.h);
-                        tb2 tb2Var2 = q3Var.a;
-                        if (tb2Var2 != null) {
-                            tb2Var2.setCallback(null);
+                        od2 od2Var = new od2();
+                        ThreadLocal threadLocal = jr1.a;
+                        od2Var.c = resources.getDrawable(resourceId, theme);
+                        new nd2(od2Var.c.getConstantState());
+                        od2Var.h = false;
+                        od2Var.setCallback(this.h);
+                        od2 od2Var2 = q3Var.a;
+                        if (od2Var2 != null) {
+                            od2Var2.setCallback(null);
                         }
-                        q3Var.a = tb2Var;
+                        q3Var.a = od2Var;
                     }
-                    typedArrayB1.recycle();
+                    typedArrayD0.recycle();
                 } else if ("target".equals(name)) {
-                    TypedArray typedArrayObtainAttributes = resources.obtainAttributes(attributeSet, lr.f);
+                    TypedArray typedArrayObtainAttributes = resources.obtainAttributes(attributeSet, wr.f);
                     String string = typedArrayObtainAttributes.getString(0);
                     int resourceId2 = typedArrayObtainAttributes.getResourceId(1, 0);
                     if (resourceId2 != 0) {
                         Context context = this.e;
                         if (context == null) {
                             typedArrayObtainAttributes.recycle();
-                            e40.f("Context can't be null when inflating animators");
+                            m40.f("Context can't be null when inflating animators");
                             return;
                         }
                         Animator animatorLoadAnimator = AnimatorInflater.loadAnimator(context, resourceId2);
@@ -219,7 +219,7 @@ public final class s3 extends kb2 implements Animatable {
         }
     }
 
-    @Override // defpackage.kb2, android.graphics.drawable.Drawable
+    @Override // defpackage.fd2, android.graphics.drawable.Drawable
     public final boolean onLevelChange(int i) {
         Drawable drawable = this.c;
         return drawable != null ? drawable.setLevel(i) : this.d.a.setLevel(i);

@@ -1,37 +1,37 @@
 .class public final Lza2;
-.super Ljava/lang/Exception;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final c:I
+.field public final a:I
+
+.field public final b:D
+
+.field public final c:Lk3;
 
 
 # direct methods
-.method public constructor <init>(I)V
-    .locals 1
+.method public constructor <init>(IDLk3;Lzl0;)V
+    .locals 0
 
     .line 1
-    const-string v0, "HTTP "
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-static {v0, p1}, Lin0;->nn(Ljava/lang/String;I)Ljava/lang/String;
-
     .line 4
+    iput p1, p0, Lza2;->a:I
+
     .line 5
     .line 6
-    move-result-object v0
+    iput-wide p2, p0, Lza2;->b:D
 
     .line 7
-    invoke-direct {p0, v0}, Ljava/lang/Exception;-><init>(Ljava/lang/String;)V
-
     .line 8
+    iput-object p4, p0, Lza2;->c:Lk3;
+
     .line 9
     .line 10
-    iput p1, p0, Lza2;->c:I
-
-    .line 11
-    .line 12
     return-void
 .end method

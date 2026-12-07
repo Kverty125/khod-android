@@ -1,25 +1,37 @@
 package defpackage;
 
-import android.view.MenuItem;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class h21 implements MenuItem.OnActionExpandListener {
-    public final MenuItem.OnActionExpandListener a;
-    public final /* synthetic */ i21 b;
+public abstract /* synthetic */ class h21 {
+    public static final /* synthetic */ int[] a;
 
-    public h21(i21 i21Var, MenuItem.OnActionExpandListener onActionExpandListener) {
-        this.b = i21Var;
-        this.a = onActionExpandListener;
-    }
-
-    @Override // android.view.MenuItem.OnActionExpandListener
-    public final boolean onMenuItemActionCollapse(MenuItem menuItem) {
-        return this.a.onMenuItemActionCollapse(this.b.f(menuItem));
-    }
-
-    @Override // android.view.MenuItem.OnActionExpandListener
-    public final boolean onMenuItemActionExpand(MenuItem menuItem) {
-        return this.a.onMenuItemActionExpand(this.b.f(menuItem));
+    static {
+        int[] iArr = new int[yh1.values().length];
+        try {
+            yh1 yh1Var = yh1.d;
+            iArr[0] = 1;
+        } catch (NoSuchFieldError unused) {
+        }
+        try {
+            yh1 yh1Var2 = yh1.d;
+            iArr[1] = 2;
+        } catch (NoSuchFieldError unused2) {
+        }
+        try {
+            yh1 yh1Var3 = yh1.d;
+            iArr[2] = 3;
+        } catch (NoSuchFieldError unused3) {
+        }
+        try {
+            yh1 yh1Var4 = yh1.d;
+            iArr[3] = 4;
+        } catch (NoSuchFieldError unused4) {
+        }
+        try {
+            yh1 yh1Var5 = yh1.d;
+            iArr[4] = 5;
+        } catch (NoSuchFieldError unused5) {
+        }
+        a = iArr;
     }
 }

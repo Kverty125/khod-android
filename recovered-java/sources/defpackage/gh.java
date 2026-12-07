@@ -1,21 +1,30 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class gh {
-    public final float a;
-    public final float b;
-    public final float c;
-    public final int d;
-    public final int e;
-    public final boolean f;
+    public static final gh c;
+    public static final gh d;
+    public static final gh e;
+    public static final /* synthetic */ gh[] f;
 
-    public gh(float f, float f2, float f3, int i, int i2, boolean z) {
-        this.a = f;
-        this.b = f2;
-        this.c = f3;
-        this.d = i;
-        this.e = i2;
-        this.f = z;
+    static {
+        gh ghVar = new gh("ON_MOVE", 0);
+        c = ghVar;
+        gh ghVar2 = new gh("ON_UNDO_MOVE", 1);
+        d = ghVar2;
+        gh ghVar3 = new gh("ON_LOAD", 2);
+        e = ghVar3;
+        f = new gh[]{ghVar, ghVar2, ghVar3};
+    }
+
+    public static gh valueOf(String str) {
+        return (gh) Enum.valueOf(gh.class, str);
+    }
+
+    public static gh[] values() {
+        return (gh[]) f.clone();
     }
 }

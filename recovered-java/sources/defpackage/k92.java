@@ -1,81 +1,79 @@
 package defpackage;
 
-import java.nio.ByteBuffer;
+import android.widget.TextView;
+import com.aero.khod.R;
+import com.chess.assistant.play.TrainingActivity;
+import java.io.InputStream;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class k92 {
-    public static final ThreadLocal d = new ThreadLocal();
-    public final int a;
-    public final c22 b;
-    public volatile int c = 0;
+public final /* synthetic */ class k92 implements rk0 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ TrainingActivity d;
 
-    public k92(c22 c22Var, int i) {
-        this.b = c22Var;
-        this.a = i;
+    public /* synthetic */ k92(v20 v20Var, TrainingActivity trainingActivity) {
+        this.c = (byte) 2;
+        this.d = trainingActivity;
     }
 
-    public final int a(int i) {
-        w21 w21VarB = b();
-        int iA = w21VarB.a(16);
-        if (iA == 0) {
-            return 0;
+    @Override // defpackage.rk0
+    public final Object h(Object obj) {
+        sd2 sd2Var;
+        Object or1Var;
+        byte b = this.c;
+        zb2 zb2Var = zb2.a;
+        TrainingActivity trainingActivity = this.d;
+        switch (b) {
+            case 0:
+                lw0 lw0Var = (lw0) obj;
+                int i = TrainingActivity.e2;
+                lw0Var.getClass();
+                TrainingActivity trainingActivity2 = this.d;
+                v92 v92Var = trainingActivity2.c3;
+                if (v92Var != null) {
+                    String str = lw0Var.a;
+                    str.getClass();
+                    if (v92Var.h.contains(str)) {
+                        sd2Var = sd2.c;
+                    } else {
+                        sd2Var = str.equals(v92Var.ii) ? sd2.d : sd2.e;
+                    }
+                    if (sd2Var != sd2.e) {
+                        trainingActivity2.ww(v92Var, lw0Var, sd2Var, false);
+                    } else {
+                        trainingActivity2.d2 = true;
+                        TextView textView = trainingActivity2.b0;
+                        if (textView == null) {
+                            yq0.d2("feedback");
+                            throw null;
+                        }
+                        textView.setText(trainingActivity2.getString(R.string.train_checking));
+                        wr.vv(bb2.ss(trainingActivity2), null, new qc(trainingActivity2, v92Var, lw0Var, (s10) null, (byte) 12), 3);
+                    }
+                }
+                return zb2Var;
+            case 1:
+                int iIntValue = ((Integer) obj).intValue();
+                di diVar = trainingActivity.a2;
+                if (diVar != null) {
+                    diVar.c(iIntValue);
+                    return zb2Var;
+                }
+                yq0.d2("input");
+                throw null;
+            default:
+                try {
+                    or1Var = trainingActivity.getAssets().open((String) obj);
+                    break;
+                } catch (Throwable th) {
+                    or1Var = new or1(th);
+                }
+                return (InputStream) (or1Var instanceof or1 ? null : or1Var);
         }
-        ByteBuffer byteBuffer = (ByteBuffer) w21VarB.f;
-        int i2 = iA + w21VarB.c;
-        return byteBuffer.getInt(byteBuffer.getInt(i2) + i2 + 4 + (i << 2));
     }
 
-    public final w21 b() {
-        ThreadLocal threadLocal = d;
-        w21 w21Var = (w21) threadLocal.get();
-        if (w21Var == null) {
-            w21Var = new w21();
-            threadLocal.set(w21Var);
-        }
-        x21 x21Var = (x21) this.b.c;
-        int iA = x21Var.a(6);
-        if (iA != 0) {
-            int i = iA + x21Var.c;
-            int i2 = ((ByteBuffer) x21Var.f).getInt(i) + i + 4 + (this.a << 2);
-            int i3 = ((ByteBuffer) x21Var.f).getInt(i2) + i2;
-            ByteBuffer byteBuffer = (ByteBuffer) x21Var.f;
-            w21Var.f = byteBuffer;
-            if (byteBuffer != null) {
-                w21Var.c = i3;
-                int i4 = i3 - byteBuffer.getInt(i3);
-                w21Var.d = i4;
-                w21Var.e = ((ByteBuffer) w21Var.f).getShort(i4);
-                return w21Var;
-            }
-            w21Var.c = 0;
-            w21Var.d = 0;
-            w21Var.e = 0;
-        }
-        return w21Var;
-    }
-
-    public final String toString() {
-        int i;
-        StringBuilder sb = new StringBuilder();
-        sb.append(super.toString());
-        sb.append(", id:");
-        w21 w21VarB = b();
-        int iA = w21VarB.a(4);
-        sb.append(Integer.toHexString(iA != 0 ? ((ByteBuffer) w21VarB.f).getInt(iA + w21VarB.c) : 0));
-        sb.append(", codepoints:");
-        w21 w21VarB2 = b();
-        int iA2 = w21VarB2.a(16);
-        if (iA2 != 0) {
-            int i2 = iA2 + w21VarB2.c;
-            i = ((ByteBuffer) w21VarB2.f).getInt(((ByteBuffer) w21VarB2.f).getInt(i2) + i2);
-        } else {
-            i = 0;
-        }
-        for (int i3 = 0; i3 < i; i3++) {
-            sb.append(Integer.toHexString(a(i3)));
-            sb.append(" ");
-        }
-        return sb.toString();
+    public /* synthetic */ k92(TrainingActivity trainingActivity, byte b) {
+        this.c = b;
+        this.d = trainingActivity;
     }
 }

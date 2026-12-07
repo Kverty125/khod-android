@@ -1,38 +1,55 @@
 package defpackage;
 
-import android.util.SparseArray;
-
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class nl1 {
-    public static final nl1 c;
-    public static final /* synthetic */ nl1[] d;
+    public final String a;
+    public final String b;
+    public final String c;
+    public final String d;
+    public final long e;
+    public final String f;
+    public final long g;
 
-    static {
-        nl1 nl1Var = new nl1("DEFAULT", 0);
-        c = nl1Var;
-        nl1 nl1Var2 = new nl1("UNMETERED_ONLY", 1);
-        nl1 nl1Var3 = new nl1("UNMETERED_OR_DAILY", 2);
-        nl1 nl1Var4 = new nl1("FAST_IF_RADIO_AWAKE", 3);
-        nl1 nl1Var5 = new nl1("NEVER", 4);
-        nl1 nl1Var6 = new nl1("UNRECOGNIZED", 5);
-        d = new nl1[]{nl1Var, nl1Var2, nl1Var3, nl1Var4, nl1Var5, nl1Var6};
-        SparseArray sparseArray = new SparseArray();
-        sparseArray.put(0, nl1Var);
-        sparseArray.put(1, nl1Var2);
-        sparseArray.put(2, nl1Var3);
-        sparseArray.put(3, nl1Var4);
-        sparseArray.put(4, nl1Var5);
-        sparseArray.put(-1, nl1Var6);
+    public nl1(String str, String str2, String str3, String str4, long j, String str5, long j2) {
+        str.getClass();
+        str2.getClass();
+        str3.getClass();
+        str4.getClass();
+        str5.getClass();
+        this.a = str;
+        this.b = str2;
+        this.c = str3;
+        this.d = str4;
+        this.e = j;
+        this.f = str5;
+        this.g = j2;
     }
 
-    public static nl1 valueOf(String str) {
-        return (nl1) Enum.valueOf(nl1.class, str);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof nl1)) {
+            return false;
+        }
+        nl1 nl1Var = (nl1) obj;
+        return yq0.a(this.a, nl1Var.a) && yq0.a(this.b, nl1Var.b) && yq0.a(this.c, nl1Var.c) && yq0.a(this.d, nl1Var.d) && this.e == nl1Var.e && yq0.a(this.f, nl1Var.f) && this.g == nl1Var.g;
     }
 
-    public static nl1[] values() {
-        return (nl1[]) d.clone();
+    public final int hashCode() {
+        return Long.hashCode(this.g) + uj0.f(uj0.h(this.e, uj0.f(uj0.f(uj0.f(this.a.hashCode() * 31, 31, this.b), 31, this.c), 31, this.d), 31), 31, this.f);
+    }
+
+    public final String toString() {
+        StringBuilder sbSs = uj0.ss("Entry(productId=", this.a, ", basePlanId=", this.b, ", formattedPrice=");
+        uj0.vv(sbSs, this.c, ", billingPeriodIso=", this.d, ", priceMicros=");
+        sbSs.append(this.e);
+        sbSs.append(", currencyCode=");
+        sbSs.append(this.f);
+        sbSs.append(", savedAt=");
+        sbSs.append(this.g);
+        sbSs.append(")");
+        return sbSs.toString();
     }
 }

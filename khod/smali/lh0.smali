@@ -1,19 +1,21 @@
 .class public final Llh0;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final a:Lca0;
+.field public final a:I
 
-.field public b:Z
+.field public final b:Ljava/util/List;
 
-.field public final c:Lo40;
+.field public final c:C
+
+.field public final d:D
 
 
 # direct methods
-.method public constructor <init>(Lca0;)V
-    .locals 1
+.method public constructor <init>(ILjava/util/List;CD)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -21,29 +23,21 @@
     .line 2
     .line 3
     .line 4
-    const/4 v0, 0x0
+    iput p1, p0, Llh0;->a:I
 
     .line 5
-    iput-boolean v0, p0, Llh0;->b:Z
-
     .line 6
+    iput-object p2, p0, Llh0;->b:Ljava/util/List;
+
     .line 7
-    new-instance v0, Lo40;
-
     .line 8
-    .line 9
-    invoke-direct {v0}, Lo40;-><init>()V
+    iput-char p3, p0, Llh0;->c:C
 
+    .line 9
     .line 10
+    iput-wide p4, p0, Llh0;->d:D
+
     .line 11
     .line 12
-    iput-object v0, p0, Llh0;->c:Lo40;
-
-    .line 13
-    .line 14
-    iput-object p1, p0, Llh0;->a:Lca0;
-
-    .line 15
-    .line 16
     return-void
 .end method

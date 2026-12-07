@@ -1,535 +1,314 @@
 .class public final La02;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final a:I
+.field public final c:Lbm1;
 
-.field public final b:Z
+.field public final d:Lbz1;
 
-.field public final c:Z
-
-.field public final d:Z
-
-.field public final e:I
+.field public final e:Z
 
 .field public final f:I
 
-.field public final g:Z
-
-.field public final h:Z
-
-.field public final ii:Z
-
-.field public final jj:I
-
 
 # direct methods
-.method public constructor <init>(IZZZIIZZZI)V
+.method public constructor <init>(Lbm1;Lbz1;ZI)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
     .line 4
-    iput p1, p0, La02;->a:I
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 5
     .line 6
-    iput-boolean p2, p0, La02;->b:Z
-
     .line 7
-    .line 8
-    iput-boolean p3, p0, La02;->c:Z
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 8
     .line 9
     .line 10
-    iput-boolean p4, p0, La02;->d:Z
+    iput-object p1, p0, La02;->c:Lbm1;
 
     .line 11
     .line 12
-    iput p5, p0, La02;->e:I
+    iput-object p2, p0, La02;->d:Lbz1;
 
     .line 13
     .line 14
-    iput p6, p0, La02;->f:I
+    iput-boolean p3, p0, La02;->e:Z
 
     .line 15
     .line 16
-    iput-boolean p7, p0, La02;->g:Z
+    iput p4, p0, La02;->f:I
 
     .line 17
     .line 18
-    iput-boolean p8, p0, La02;->h:Z
-
-    .line 19
-    .line 20
-    iput-boolean p9, p0, La02;->ii:Z
-
-    .line 21
-    .line 22
-    iput p10, p0, La02;->jj:I
-
-    .line 23
-    .line 24
     return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 2
+.method public final run()V
+    .locals 6
 
     .line 1
-    if-eq p0, p1, :cond_1
+    iget-boolean v0, p0, La02;->e:Z
 
     .line 2
     .line 3
-    instance-of v0, p1, La02;
+    iget-object v1, p0, La02;->c:Lbm1;
 
     .line 4
     .line 5
+    iget-object v2, p0, La02;->d:Lbz1;
+
+    .line 6
+    .line 7
     if-eqz v0, :cond_0
 
-    .line 6
-    .line 7
-    check-cast p1, La02;
-
     .line 8
     .line 9
-    iget v0, p0, La02;->a:I
-
-    .line 10
-    .line 11
-    iget v1, p1, La02;->a:I
-
-    .line 12
-    .line 13
-    if-ne v0, v1, :cond_0
-
-    .line 14
-    .line 15
-    iget-boolean v0, p0, La02;->b:Z
-
-    .line 16
-    .line 17
-    iget-boolean v1, p1, La02;->b:Z
-
-    .line 18
-    .line 19
-    if-ne v0, v1, :cond_0
-
-    .line 20
-    .line 21
-    iget-boolean v0, p0, La02;->c:Z
-
-    .line 22
-    .line 23
-    iget-boolean v1, p1, La02;->c:Z
-
-    .line 24
-    .line 25
-    if-ne v0, v1, :cond_0
-
-    .line 26
-    .line 27
-    iget-boolean v0, p0, La02;->d:Z
-
-    .line 28
-    .line 29
-    iget-boolean v1, p1, La02;->d:Z
-
-    .line 30
-    .line 31
-    if-ne v0, v1, :cond_0
-
-    .line 32
-    .line 33
-    iget v0, p0, La02;->e:I
-
-    .line 34
-    .line 35
-    iget v1, p1, La02;->e:I
-
-    .line 36
-    .line 37
-    if-ne v0, v1, :cond_0
-
-    .line 38
-    .line 39
     iget v0, p0, La02;->f:I
 
-    .line 40
-    .line 41
-    iget v1, p1, La02;->f:I
+    .line 10
+    .line 11
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    .line 42
-    .line 43
-    if-ne v0, v1, :cond_0
+    .line 12
+    .line 13
+    .line 14
+    iget-object v2, v2, Lbz1;->a:Ljh2;
 
-    .line 44
-    .line 45
-    iget-boolean v0, p0, La02;->g:Z
+    .line 15
+    .line 16
+    iget-object v2, v2, Ljh2;->a:Ljava/lang/String;
 
-    .line 46
-    .line 47
-    iget-boolean v1, p1, La02;->g:Z
+    .line 17
+    .line 18
+    iget-object v3, v1, Lbm1;->kk:Ljava/lang/Object;
 
-    .line 48
-    .line 49
-    if-ne v0, v1, :cond_0
+    .line 19
+    .line 20
+    monitor-enter v3
 
-    .line 50
-    .line 51
-    iget-boolean v0, p0, La02;->h:Z
+    .line 21
+    :try_start_0
+    invoke-virtual {v1, v2}, Lbm1;->b(Ljava/lang/String;)Lbi2;
 
-    .line 52
-    .line 53
-    iget-boolean v1, p1, La02;->h:Z
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v1
 
-    .line 54
-    .line 55
-    if-ne v0, v1, :cond_0
+    .line 25
+    monitor-exit v3
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 56
-    .line 57
-    iget-boolean v0, p0, La02;->ii:Z
+    .line 26
+    invoke-static {v1, v0}, Lbm1;->d(Lbi2;I)Z
 
-    .line 58
-    .line 59
-    iget-boolean v1, p1, La02;->ii:Z
+    .line 27
+    .line 28
+    .line 29
+    goto :goto_1
 
-    .line 60
-    .line 61
-    if-ne v0, v1, :cond_0
+    .line 30
+    :goto_0
+    :try_start_1
+    monitor-exit v3
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 62
-    .line 63
-    iget p0, p0, La02;->jj:I
+    .line 31
+    throw p0
 
-    .line 64
-    .line 65
-    iget p1, p1, La02;->jj:I
+    .line 32
+    :catchall_0
+    move-exception p0
 
-    .line 66
-    .line 67
-    if-eq p0, p1, :cond_1
+    .line 33
+    goto :goto_0
 
-    .line 68
-    .line 69
+    .line 34
     :cond_0
-    const/4 p0, 0x0
+    iget v0, p0, La02;->f:I
 
-    .line 70
-    return p0
+    .line 35
+    .line 36
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    .line 71
+    .line 37
+    .line 38
+    .line 39
+    iget-object v3, v2, Lbz1;->a:Ljh2;
+
+    .line 40
+    .line 41
+    iget-object v3, v3, Ljh2;->a:Ljava/lang/String;
+
+    .line 42
+    .line 43
+    iget-object v4, v1, Lbm1;->kk:Ljava/lang/Object;
+
+    .line 44
+    .line 45
+    monitor-enter v4
+
+    .line 46
+    :try_start_2
+    iget-object v5, v1, Lbm1;->f:Ljava/util/HashMap;
+
+    .line 47
+    .line 48
+    invoke-virtual {v5, v3}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 49
+    .line 50
+    .line 51
+    move-result-object v5
+
+    .line 52
+    if-eqz v5, :cond_1
+
+    .line 53
+    .line 54
+    invoke-static {}, Lxx0;->c()Lxx0;
+
+    .line 55
+    .line 56
+    .line 57
+    move-result-object v0
+
+    .line 58
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 59
+    .line 60
+    .line 61
+    monitor-exit v4
+
+    .line 62
+    goto :goto_1
+
+    .line 63
     :cond_1
-    const/4 p0, 0x1
-
-    .line 72
-    return p0
-.end method
-
-.method public final hashCode()I
-    .locals 3
-
-    .line 1
-    iget v0, p0, La02;->a:I
-
-    .line 2
-    .line 3
-    invoke-static {v0}, Ljava/lang/Integer;->hashCode(I)I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    const/16 v1, 0x1f
-
-    .line 8
-    .line 9
-    mul-int/2addr v0, v1
-
-    .line 10
-    iget-boolean v2, p0, La02;->b:Z
-
-    .line 11
-    .line 12
-    invoke-static {v0, v1, v2}, Low1;->f(IIZ)I
-
-    .line 13
-    .line 14
-    .line 15
-    move-result v0
-
-    .line 16
-    iget-boolean v2, p0, La02;->c:Z
-
-    .line 17
-    .line 18
-    invoke-static {v0, v1, v2}, Low1;->f(IIZ)I
-
-    .line 19
-    .line 20
-    .line 21
-    move-result v0
-
-    .line 22
-    iget-boolean v2, p0, La02;->d:Z
-
-    .line 23
-    .line 24
-    invoke-static {v0, v1, v2}, Low1;->f(IIZ)I
-
-    .line 25
-    .line 26
-    .line 27
-    move-result v0
-
-    .line 28
-    iget v2, p0, La02;->e:I
-
-    .line 29
-    .line 30
-    invoke-static {v2, v0, v1}, Lin0;->d(III)I
-
-    .line 31
-    .line 32
-    .line 33
-    move-result v0
-
-    .line 34
-    iget v2, p0, La02;->f:I
-
-    .line 35
-    .line 36
-    invoke-static {v2, v0, v1}, Lin0;->d(III)I
-
-    .line 37
-    .line 38
-    .line 39
-    move-result v0
-
-    .line 40
-    iget-boolean v2, p0, La02;->g:Z
-
-    .line 41
-    .line 42
-    invoke-static {v0, v1, v2}, Low1;->f(IIZ)I
-
-    .line 43
-    .line 44
-    .line 45
-    move-result v0
-
-    .line 46
-    iget-boolean v2, p0, La02;->h:Z
-
-    .line 47
-    .line 48
-    invoke-static {v0, v1, v2}, Low1;->f(IIZ)I
-
-    .line 49
-    .line 50
-    .line 51
-    move-result v0
-
-    .line 52
-    iget-boolean v2, p0, La02;->ii:Z
-
-    .line 53
-    .line 54
-    invoke-static {v0, v1, v2}, Low1;->f(IIZ)I
-
-    .line 55
-    .line 56
-    .line 57
-    move-result v0
-
-    .line 58
-    iget p0, p0, La02;->jj:I
-
-    .line 59
-    .line 60
-    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
-
-    .line 61
-    .line 62
-    .line 63
-    move-result p0
-
-    .line 64
-    add-int/2addr p0, v0
-
-    .line 65
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 5
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "Thrust(rankGain="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget v1, p0, La02;->a:I
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    const-string v1, ", intoEnemyHalf="
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    iget-boolean v1, p0, La02;->b:Z
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    .line 21
-    .line 22
-    .line 23
-    const-string v1, ", retreat="
-
-    .line 24
-    .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 26
-    .line 27
-    .line 28
-    const-string v1, ", pawnStorm="
-
-    .line 29
-    .line 30
-    const-string v2, ", weakSquareAttackersGained="
-
-    .line 31
-    .line 32
-    iget-boolean v3, p0, La02;->c:Z
-
-    .line 33
-    .line 34
-    iget-boolean v4, p0, La02;->d:Z
-
-    .line 35
-    .line 36
-    invoke-static {v0, v3, v1, v4, v2}, Low1;->xx(Ljava/lang/StringBuilder;ZLjava/lang/String;ZLjava/lang/String;)V
-
-    .line 37
-    .line 38
-    .line 39
-    const-string v1, ", weakSquareAttackers="
-
-    .line 40
-    .line 41
-    const-string v2, ", shelterPawn="
-
-    .line 42
-    .line 43
-    iget v3, p0, La02;->e:I
-
-    .line 44
-    .line 45
-    iget v4, p0, La02;->f:I
-
-    .line 46
-    .line 47
-    invoke-static {v0, v3, v1, v4, v2}, Low1;->ww(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
-
-    .line 48
-    .line 49
-    .line 50
-    const-string v1, ", fromAttacked="
-
-    .line 51
-    .line 52
-    const-string v2, ", lever="
-
-    .line 53
-    .line 54
-    iget-boolean v3, p0, La02;->g:Z
-
-    .line 55
-    .line 56
-    iget-boolean v4, p0, La02;->h:Z
-
-    .line 57
-    .line 58
-    invoke-static {v0, v3, v1, v4, v2}, Low1;->xx(Ljava/lang/StringBuilder;ZLjava/lang/String;ZLjava/lang/String;)V
-
-    .line 59
-    .line 60
-    .line 61
-    iget-boolean v1, p0, La02;->ii:Z
-
-    .line 62
-    .line 63
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+    iget-object v5, v1, Lbm1;->h:Ljava/util/HashMap;
 
     .line 64
     .line 65
+    invoke-virtual {v5, v3}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 66
-    const-string v1, ", kingZoneAttackersGained="
-
     .line 67
     .line 68
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object v5
 
     .line 69
+    check-cast v5, Ljava/util/Set;
+
     .line 70
     .line 71
-    iget p0, p0, La02;->jj:I
+    if-eqz v5, :cond_2
 
     .line 72
     .line 73
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-interface {v5, v2}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
 
     .line 74
     .line 75
     .line 76
-    const-string p0, ")"
+    move-result v2
 
     .line 77
-    .line 78
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    if-eqz v2, :cond_2
 
+    .line 78
     .line 79
+    invoke-virtual {v1, v3}, Lbm1;->b(Ljava/lang/String;)Lbi2;
+
     .line 80
     .line 81
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
     .line 82
+    move-result-object v1
+
     .line 83
+    monitor-exit v4
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_1
+
     .line 84
-    move-result-object p0
+    invoke-static {v1, v0}, Lbm1;->d(Lbi2;I)Z
 
     .line 85
-    return-object p0
+    .line 86
+    .line 87
+    goto :goto_1
+
+    .line 88
+    :cond_2
+    :try_start_3
+    monitor-exit v4
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_1
+
+    .line 89
+    :goto_1
+    invoke-static {}, Lxx0;->c()Lxx0;
+
+    .line 90
+    .line 91
+    .line 92
+    move-result-object v0
+
+    .line 93
+    const-string v1, "StopWorkRunnable"
+
+    .line 94
+    .line 95
+    invoke-static {v1}, Lxx0;->d(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 96
+    .line 97
+    .line 98
+    iget-object p0, p0, La02;->d:Lbz1;
+
+    .line 99
+    .line 100
+    iget-object p0, p0, Lbz1;->a:Ljh2;
+
+    .line 101
+    .line 102
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 103
+    .line 104
+    .line 105
+    return-void
+
+    .line 106
+    :goto_2
+    :try_start_4
+    monitor-exit v4
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_1
+
+    .line 107
+    throw p0
+
+    .line 108
+    :catchall_1
+    move-exception p0
+
+    .line 109
+    goto :goto_2
 .end method

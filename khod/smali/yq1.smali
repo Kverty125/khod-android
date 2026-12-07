@@ -1,177 +1,291 @@
-.class public final Lyq1;
-.super Liq0;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public Lyq1;
+.super Landroid/app/Fragment;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lyq1$a;
+    }
+.end annotation
+
+
+# static fields
+.field public static final synthetic d:I
+
+
+# instance fields
+.field public c:Ly61;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Landroid/app/Fragment;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
 
 
 # virtual methods
-.method public final qq(Liv1;FF)V
-    .locals 4
+.method public final a(Lau0;)V
+    .locals 2
 
     .line 1
-    mul-float/2addr p3, p2
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 2
-    const/high16 p0, 0x43340000    # 180.0f
+    .line 3
+    const/16 v1, 0x1d
 
+    .line 4
+    .line 5
+    if-ge v0, v1, :cond_0
+
+    .line 6
+    .line 7
+    invoke-virtual {p0}, Landroid/app/Fragment;->getActivity()Landroid/app/Activity;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p0
+
+    .line 11
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 12
+    .line 13
+    .line 14
+    invoke-static {p0, p1}, Lwq1;->a(Landroid/app/Activity;Lau0;)V
+
+    .line 15
+    .line 16
+    .line 17
+    :cond_0
+    return-void
+.end method
+
+.method public final onActivityCreated(Landroid/os/Bundle;)V
+    .locals 0
+
+    .line 1
+    invoke-super {p0, p1}, Landroid/app/Fragment;->onActivityCreated(Landroid/os/Bundle;)V
+
+    .line 2
     .line 3
     .line 4
-    const/high16 p2, 0x42b40000    # 90.0f
+    sget-object p1, Lau0;->ON_CREATE:Lau0;
 
     .line 5
     .line 6
-    invoke-virtual {p1, p3, p0, p2}, Liv1;->d(FFF)V
+    invoke-virtual {p0, p1}, Lyq1;->a(Lau0;)V
 
     .line 7
     .line 8
     .line 9
-    const/high16 v0, 0x40000000    # 2.0f
+    return-void
+.end method
+
+.method public final onDestroy()V
+    .locals 1
+
+    .line 1
+    invoke-super {p0}, Landroid/app/Fragment;->onDestroy()V
+
+    .line 2
+    .line 3
+    .line 4
+    sget-object v0, Lau0;->ON_DESTROY:Lau0;
+
+    .line 5
+    .line 6
+    invoke-virtual {p0, v0}, Lyq1;->a(Lau0;)V
+
+    .line 7
+    .line 8
+    .line 9
+    const/4 v0, 0x0
 
     .line 10
-    .line 11
-    mul-float/2addr p3, v0
+    iput-object v0, p0, Lyq1;->c:Ly61;
 
+    .line 11
     .line 12
-    new-instance v1, Lev1;
+    return-void
+.end method
+
+.method public final onPause()V
+    .locals 1
+
+    .line 1
+    invoke-super {p0}, Landroid/app/Fragment;->onPause()V
+
+    .line 2
+    .line 3
+    .line 4
+    sget-object v0, Lau0;->ON_PAUSE:Lau0;
+
+    .line 5
+    .line 6
+    invoke-virtual {p0, v0}, Lyq1;->a(Lau0;)V
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public final onResume()V
+    .locals 1
+
+    .line 1
+    invoke-super {p0}, Landroid/app/Fragment;->onResume()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lyq1;->c:Ly61;
+
+    .line 5
+    .line 6
+    if-eqz v0, :cond_0
+
+    .line 7
+    .line 8
+    iget-object v0, v0, Ly61;->c:Ljava/lang/Object;
+
+    .line 9
+    .line 10
+    check-cast v0, Lxl1;
+
+    .line 11
+    .line 12
+    invoke-virtual {v0}, Lxl1;->b()V
 
     .line 13
     .line 14
-    const/4 v2, 0x0
-
     .line 15
-    invoke-direct {v1, v2, v2, p3, p3}, Lev1;-><init>(FFFF)V
+    :cond_0
+    sget-object v0, Lau0;->ON_RESUME:Lau0;
 
     .line 16
     .line 17
+    invoke-virtual {p0, v0}, Lyq1;->a(Lau0;)V
+
     .line 18
-    iput p0, v1, Lev1;->f:F
+    .line 19
+    .line 20
+    return-void
+.end method
+
+.method public final onStart()V
+    .locals 3
+
+    .line 1
+    invoke-super {p0}, Landroid/app/Fragment;->onStart()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lyq1;->c:Ly61;
+
+    .line 5
+    .line 6
+    if-eqz v0, :cond_0
+
+    .line 7
+    .line 8
+    iget-object v0, v0, Ly61;->c:Ljava/lang/Object;
+
+    .line 9
+    .line 10
+    check-cast v0, Lxl1;
+
+    .line 11
+    .line 12
+    iget v1, v0, Lxl1;->c:I
+
+    .line 13
+    .line 14
+    const/4 v2, 0x1
+
+    .line 15
+    add-int/2addr v1, v2
+
+    .line 16
+    iput v1, v0, Lxl1;->c:I
+
+    .line 17
+    .line 18
+    if-ne v1, v2, :cond_0
 
     .line 19
     .line 20
-    iput p2, v1, Lev1;->g:F
+    iget-boolean v1, v0, Lxl1;->f:Z
 
     .line 21
     .line 22
-    iget-object p2, p1, Liv1;->f:Ljava/util/ArrayList;
+    if-eqz v1, :cond_0
 
     .line 23
     .line 24
-    invoke-virtual {p2, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    iget-object v1, v0, Lxl1;->h:Lku0;
 
     .line 25
     .line 26
+    sget-object v2, Lau0;->ON_START:Lau0;
+
     .line 27
-    new-instance p2, Lcv1;
-
     .line 28
-    .line 29
-    invoke-direct {p2, v1}, Lcv1;-><init>(Lev1;)V
+    invoke-virtual {v1, v2}, Lku0;->d(Lau0;)V
 
+    .line 29
     .line 30
     .line 31
+    const/4 v1, 0x0
+
     .line 32
-    invoke-virtual {p1, p0}, Liv1;->a(F)V
+    iput-boolean v1, v0, Lxl1;->f:Z
 
     .line 33
     .line 34
+    :cond_0
+    sget-object v0, Lau0;->ON_START:Lau0;
+
     .line 35
-    iget-object p0, p1, Liv1;->g:Ljava/util/ArrayList;
-
     .line 36
-    .line 37
-    invoke-virtual {p0, p2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {p0, v0}, Lyq1;->a(Lau0;)V
 
+    .line 37
     .line 38
     .line 39
-    .line 40
-    const/high16 p0, 0x43870000    # 270.0f
+    return-void
+.end method
 
-    .line 41
-    .line 42
-    iput p0, p1, Liv1;->d:F
+.method public final onStop()V
+    .locals 1
 
-    .line 43
-    .line 44
-    add-float p0, v2, p3
+    .line 1
+    invoke-super {p0}, Landroid/app/Fragment;->onStop()V
 
-    .line 45
-    .line 46
-    const/high16 p2, 0x3f000000    # 0.5f
+    .line 2
+    .line 3
+    .line 4
+    sget-object v0, Lau0;->ON_STOP:Lau0;
 
-    .line 47
-    .line 48
-    mul-float/2addr p0, p2
+    .line 5
+    .line 6
+    invoke-virtual {p0, v0}, Lyq1;->a(Lau0;)V
 
-    .line 49
-    sub-float/2addr p3, v2
-
-    .line 50
-    div-float/2addr p3, v0
-
-    .line 51
-    const-wide v0, 0x4070e00000000000L    # 270.0
-
-    .line 52
-    .line 53
-    .line 54
-    .line 55
-    .line 56
-    invoke-static {v0, v1}, Ljava/lang/Math;->toRadians(D)D
-
-    .line 57
-    .line 58
-    .line 59
-    move-result-wide v2
-
-    .line 60
-    invoke-static {v2, v3}, Ljava/lang/Math;->cos(D)D
-
-    .line 61
-    .line 62
-    .line 63
-    move-result-wide v2
-
-    .line 64
-    double-to-float p2, v2
-
-    .line 65
-    mul-float/2addr p2, p3
-
-    .line 66
-    add-float/2addr p2, p0
-
-    .line 67
-    iput p2, p1, Liv1;->b:F
-
-    .line 68
-    .line 69
-    invoke-static {v0, v1}, Ljava/lang/Math;->toRadians(D)D
-
-    .line 70
-    .line 71
-    .line 72
-    move-result-wide v0
-
-    .line 73
-    invoke-static {v0, v1}, Ljava/lang/Math;->sin(D)D
-
-    .line 74
-    .line 75
-    .line 76
-    move-result-wide v0
-
-    .line 77
-    double-to-float p2, v0
-
-    .line 78
-    mul-float/2addr p3, p2
-
-    .line 79
-    add-float/2addr p3, p0
-
-    .line 80
-    iput p3, p1, Liv1;->c:F
-
-    .line 81
-    .line 82
+    .line 7
+    .line 8
+    .line 9
     return-void
 .end method

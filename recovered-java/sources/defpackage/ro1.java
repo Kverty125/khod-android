@@ -1,23 +1,35 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public enum ro1 {
-    /* JADX INFO: Fake field, exist only in values array */
-    EF6("IGNORE_CASE"),
-    /* JADX INFO: Fake field, exist only in values array */
-    EF16("MULTILINE"),
-    /* JADX INFO: Fake field, exist only in values array */
-    EF26("LITERAL"),
-    /* JADX INFO: Fake field, exist only in values array */
-    EF34("UNIX_LINES"),
-    /* JADX INFO: Fake field, exist only in values array */
-    EF42("COMMENTS"),
-    /* JADX INFO: Fake field, exist only in values array */
-    EF52("DOT_MATCHES_ALL"),
-    /* JADX INFO: Fake field, exist only in values array */
-    EF62("CANON_EQ");
+public final class ro1 {
+    public static final ro1 c;
+    public static final ro1 d;
+    public static final ro1 e;
+    public static final ro1 f;
+    public static final /* synthetic */ ro1[] g;
 
-    ro1(String str) {
+    static {
+        ro1 ro1Var = new ro1("NONE", 0);
+        c = ro1Var;
+        ro1 ro1Var2 = new ro1("ARMED", 1);
+        d = ro1Var2;
+        ro1 ro1Var3 = new ro1("TAPPED", 2);
+        e = ro1Var3;
+        ro1 ro1Var4 = new ro1("DONE", 3);
+        f = ro1Var4;
+        ro1[] ro1VarArr = {ro1Var, ro1Var2, ro1Var3, ro1Var4};
+        g = ro1VarArr;
+        r40.qq(ro1VarArr);
+    }
+
+    public static ro1 valueOf(String str) {
+        return (ro1) Enum.valueOf(ro1.class, str);
+    }
+
+    public static ro1[] values() {
+        return (ro1[]) g.clone();
     }
 }

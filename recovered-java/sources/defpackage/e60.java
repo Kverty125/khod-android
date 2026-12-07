@@ -1,63 +1,64 @@
 package defpackage;
 
-import java.util.List;
-import java.util.Map;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX WARN: Enum visitor error
+jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r1v2 e60[], still in use, count: 1, list:
+  (r1v2 e60[]) from 0x001e: CONSTRUCTOR (r1v2 e60[]) A[MD:(java.lang.Enum[]):void (m), WRAPPED] (LINE:31) call: hd0.<init>(java.lang.Enum[]):void type: CONSTRUCTOR
+    at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
+    at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
+    at jadx.core.utils.InsnRemover.lambda$unbindInsns$1(InsnRemover.java:101)
+    at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+    at jadx.core.utils.InsnRemover.unbindInsns(InsnRemover.java:100)
+    at jadx.core.utils.InsnRemover.removeAllAndUnbind(InsnRemover.java:257)
+    at jadx.core.dex.visitors.EnumVisitor.convertToEnum(EnumVisitor.java:187)
+    at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:102)
+ */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class e60 {
-    public final String a;
-    public final String b;
-    public final int c;
-    public final int d;
-    public final float e;
-    public final List f;
-    public final Map g;
-    public final String h;
-    public final String ii;
+    f("classic"),
+    /* JADX INFO: Fake field, exist only in values array */
+    EF19("feedback");
 
-    public e60(String str, String str2, int i, int i2, float f, List list, Map map, String str3, String str4) {
-        str.getClass();
-        map.getClass();
-        str3.getClass();
-        str4.getClass();
-        this.a = str;
-        this.b = str2;
-        this.c = i;
-        this.d = i2;
-        this.e = f;
-        this.f = list;
-        this.g = map;
-        this.h = str3;
-        this.ii = str4;
+    public static final z90 d;
+    public static final e60 e;
+    public static final /* synthetic */ hd0 h;
+    public final String c;
+
+    static {
+        e60 e60Var = f;
+        h = new hd0(e60VarArr);
+        d = new z90();
+        e = e60Var;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    public e60(String str) {
+        super(str, i);
+        this.c = str;
+    }
+
+    public static e60 valueOf(String str) {
+        return (e60) Enum.valueOf(e60.class, str);
+    }
+
+    public static e60[] values() {
+        return (e60[]) g.clone();
+    }
+
+    public final d60 a(int i) {
+        if (i == 0) {
+            return d60.c;
         }
-        if (!(obj instanceof e60)) {
-            return false;
+        e60 e60Var = f;
+        if (i == 1) {
+            return this == e60Var ? d60.d : d60.e;
         }
-        e60 e60Var = (e60) obj;
-        return jq0.b(this.a, e60Var.a) && this.b.equals(e60Var.b) && this.c == e60Var.c && this.d == e60Var.d && Float.compare(this.e, e60Var.e) == 0 && this.f.equals(e60Var.f) && jq0.b(this.g, e60Var.g) && jq0.b(this.h, e60Var.h) && jq0.b(this.ii, e60Var.ii);
-    }
-
-    public final int hashCode() {
-        return this.ii.hashCode() + in0.f((this.g.hashCode() + in0.g((Float.hashCode(this.e) + in0.d(this.d, in0.d(this.c, in0.f(this.a.hashCode() * 31, 31, this.b), 31), 31)) * 31, 31, this.f)) * 31, 31, this.h);
-    }
-
-    public final String toString() {
-        StringBuilder sbSs = in0.ss("DiagSnapshot(platform=", this.a, ", pkg=", this.b, ", screenW=");
-        ow1.ww(sbSs, this.c, ", screenH=", this.d, ", density=");
-        sbSs.append(this.e);
-        sbSs.append(", nodes=");
-        sbSs.append(this.f);
-        sbSs.append(", state=");
-        sbSs.append(this.g);
-        sbSs.append(", screenClass=");
-        sbSs.append(this.h);
-        sbSs.append(", windowClass=");
-        return ow1.rr(sbSs, this.ii, ")");
+        if (i == 2) {
+            return d60.f;
+        }
+        if (i == 3 || i == 4) {
+            return this == e60Var ? d60.f : d60.e;
+        }
+        return d60.g;
     }
 }

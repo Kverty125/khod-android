@@ -1,91 +1,60 @@
-.class public final synthetic Lct1;
-.super Lrk0;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Ljk0;
-
-
-# static fields
-.field public static final jj:Lct1;
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 6
-
-    .line 1
-    new-instance v0, Lct1;
-
-    .line 2
-    .line 3
-    const-string v4, "createSegment(JLkotlinx/coroutines/sync/SemaphoreSegment;)Lkotlinx/coroutines/sync/SemaphoreSegment;"
-
-    .line 4
-    .line 5
-    const/4 v5, 0x1
-
-    .line 6
-    const/4 v1, 0x2
-
-    .line 7
-    const-class v2, Let1;
-
-    .line 8
-    .line 9
-    const-string v3, "createSegment"
-
-    .line 10
-    .line 11
-    invoke-direct/range {v0 .. v5}, Lrk0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
-
-    .line 12
-    .line 13
-    .line 14
-    sput-object v0, Lct1;->jj:Lct1;
-
-    .line 15
-    .line 16
-    return-void
-.end method
+.class public final Lct1;
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # virtual methods
-.method public final g(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 2
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 1
 
     .line 1
-    check-cast p1, Ljava/lang/Number;
+    const/4 v0, 0x1
 
     .line 2
+    if-ne p0, p1, :cond_0
+
     .line 3
-    invoke-virtual {p1}, Ljava/lang/Number;->longValue()J
-
     .line 4
-    .line 5
-    .line 6
-    move-result-wide p0
+    return v0
 
+    .line 5
+    :cond_0
+    instance-of p0, p1, Lct1;
+
+    .line 6
     .line 7
-    check-cast p2, Lft1;
+    if-nez p0, :cond_1
 
     .line 8
     .line 9
-    sget v0, Let1;->a:I
+    const/4 p0, 0x0
 
     .line 10
+    return p0
+
     .line 11
-    new-instance v0, Lft1;
+    :cond_1
+    return v0
+.end method
 
-    .line 12
-    .line 13
-    const/4 v1, 0x0
+.method public final hashCode()I
+    .locals 0
 
-    .line 14
-    invoke-direct {v0, p0, p1, p2, v1}, Lft1;-><init>(JLft1;I)V
+    .line 1
+    const/high16 p0, 0x3a440000
 
-    .line 15
-    .line 16
-    .line 17
-    return-object v0
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "SameLimits(min=2.0, k=0.25, max=5.0)"
+
+    .line 2
+    .line 3
+    return-object p0
 .end method

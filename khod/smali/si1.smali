@@ -1,125 +1,109 @@
-.class public final synthetic Lsi1;
+.class public final Lsi1;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Landroid/content/DialogInterface$OnClickListener;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final synthetic c:Lio1;
-
-.field public final synthetic d:Landroid/app/Activity;
-
-.field public final synthetic e:I
-
-.field public final synthetic f:Loy0;
+.field public a:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(Lio1;Landroid/app/Activity;ILoy0;)V
+.method public constructor <init>(I)V
+    .locals 0
+
+    .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-boolean p1, p0, Lsi1;->a:Z
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Z)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-boolean p1, p0, Lsi1;->a:Z
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lsi1;->c:Lio1;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 4
     .line 5
     .line 6
-    iput-object p2, p0, Lsi1;->d:Landroid/app/Activity;
-
-    .line 7
-    .line 8
-    iput p3, p0, Lsi1;->e:I
-
-    .line 9
-    .line 10
-    iput-object p4, p0, Lsi1;->f:Loy0;
-
-    .line 11
-    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/content/DialogInterface;I)V
+.method public final a()V
     .locals 1
 
     .line 1
-    const/4 p1, 0x1
+    const/4 v0, 0x0
 
     .line 2
-    iget-object p2, p0, Lsi1;->c:Lio1;
+    iput-boolean v0, p0, Lsi1;->a:Z
 
     .line 3
     .line 4
-    iput-boolean p1, p2, Lio1;->c:Z
+    return-void
+.end method
 
+.method public final b(Ljava/lang/String;ZZ)Z
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Lsi1;->a:Z
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
     .line 5
+    if-eqz p3, :cond_0
+
     .line 6
-    sget-object p1, Lq31;->a:Lq31;
-
     .line 7
-    .line 8
-    iget p1, p0, Lsi1;->e:I
+    invoke-static {p1}, Lti1;->a(Ljava/lang/String;)Ljava/lang/Boolean;
 
+    .line 8
     .line 9
     .line 10
-    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    move-result-object p1
 
     .line 11
+    if-eqz p1, :cond_0
+
     .line 12
     .line 13
-    move-result-object p1
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
 
     .line 14
-    new-instance p2, Lnf1;
-
     .line 15
     .line 16
-    const-string v0, "analyses"
+    move-result p1
 
     .line 17
+    if-eq p1, p2, :cond_0
+
     .line 18
-    invoke-direct {p2, v0, p1}, Lnf1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
-
     .line 19
+    const/4 p1, 0x1
+
     .line 20
+    iput-boolean p1, p0, Lsi1;->a:Z
+
     .line 21
-    filled-new-array {p2}, [Lnf1;
-
     .line 22
+    return p1
+
     .line 23
+    :cond_0
+    const/4 p0, 0x0
+
     .line 24
-    move-result-object p1
-
-    .line 25
-    iget-object p2, p0, Lsi1;->d:Landroid/app/Activity;
-
-    .line 26
-    .line 27
-    const-string v0, "success_offer_click"
-
-    .line 28
-    .line 29
-    invoke-static {p2, v0, p1}, Lq31;->a(Landroid/content/Context;Ljava/lang/String;[Lnf1;)V
-
-    .line 30
-    .line 31
-    .line 32
-    iget-object p0, p0, Lsi1;->f:Loy0;
-
-    .line 33
-    .line 34
-    invoke-virtual {p0}, Loy0;->a()Ljava/lang/Object;
-
-    .line 35
-    .line 36
-    .line 37
-    return-void
+    return p0
 .end method

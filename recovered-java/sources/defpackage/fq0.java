@@ -1,20 +1,19 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class fq0 implements gq0 {
-    public final fk0 c;
+public final class fq0 {
+    public final v5 a;
+    public final int b;
+    public final double c;
+    public final double d;
+    public final String e;
 
-    public fq0(fk0 fk0Var) {
-        this.c = fk0Var;
-    }
-
-    @Override // defpackage.gq0
-    public final void d(Throwable th) {
-        this.c.h(th);
-    }
-
-    public final String toString() {
-        return "InternalCompletionHandler.UserSupplied[" + this.c.getClass().getSimpleName() + '@' + j40.ss(this) + ']';
+    public fq0(v5 v5Var, int i, double d, double d2, String str) {
+        this.a = v5Var;
+        this.b = i;
+        this.c = d;
+        this.d = d2;
+        this.e = str;
     }
 }

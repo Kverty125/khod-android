@@ -1,48 +1,71 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import android.view.MotionEvent;
+import android.view.View;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class u42 {
-    public final String a;
-    public final String b;
-    public final c42 c;
-    public final String d;
+    public final int a;
+    public long b;
+    public int c;
+    public int d;
+    public long e;
+    public float f;
+    public float g;
+    public yg1 h;
 
-    public u42(String str, String str2, c42 c42Var, String str3) {
-        this.a = str;
-        this.b = str2;
-        this.c = c42Var;
-        this.d = str3;
+    public u42(int i) {
+        this.a = i;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    public final s42 a(MotionEvent motionEvent, View view, long j) {
+        Object or1Var;
+        int i;
+        int actionMasked = motionEvent.getActionMasked();
+        if (actionMasked == 0) {
+            this.e = j;
+            this.f = motionEvent.getRawX();
+            this.g = motionEvent.getRawY();
+            try {
+                or1Var = qj2.xx(view, (int) motionEvent.getRawX(), (int) motionEvent.getRawY());
+            } catch (Throwable th) {
+                or1Var = new or1(th);
+            }
+            if (or1Var instanceof or1) {
+                or1Var = null;
+            }
+            this.h = (yg1) or1Var;
+            return null;
         }
-        if (!(obj instanceof u42)) {
-            return false;
+        if (actionMasked == 1) {
+            yg1 yg1Var = this.h;
+            if (yg1Var != null) {
+                Object obj = yg1Var.c;
+                this.h = null;
+                if (j - this.e <= 500) {
+                    float fAbs = Math.abs(motionEvent.getRawX() - this.f);
+                    float f = this.a;
+                    if (fAbs <= f && Math.abs(motionEvent.getRawY() - this.g) <= f && this.b != 0 && (i = this.c) < 40) {
+                        this.c = i + 1;
+                        if (yq0.a(obj, "none")) {
+                            this.d++;
+                        }
+                        int[] iArr = new int[2];
+                        view.getLocationOnScreen(iArr);
+                        float f2 = this.f - iArr[0];
+                        int width = view.getWidth();
+                        int iJj = width <= 0 ? 0 : v41.jj((int) ((f2 * 100.0f) / width), 0, 99);
+                        float f3 = this.g - iArr[1];
+                        int height = view.getHeight();
+                        return new s42(iJj, height > 0 ? v41.jj((int) ((f3 * 100.0f) / height), 0, 99) : 0, (String) obj, (String) yg1Var.d, (int) ((j - this.b) / 1000));
+                    }
+                }
+            }
+        } else if (actionMasked == 3 || actionMasked == 5) {
+            this.h = null;
+            return null;
         }
-        u42 u42Var = (u42) obj;
-        return jq0.b(this.a, u42Var.a) && jq0.b(this.b, u42Var.b) && this.c == u42Var.c && jq0.b(this.d, u42Var.d);
-    }
-
-    public final int hashCode() {
-        String str = this.a;
-        int iHashCode = (str == null ? 0 : str.hashCode()) * 31;
-        String str2 = this.b;
-        int iHashCode2 = (iHashCode + (str2 == null ? 0 : str2.hashCode())) * 31;
-        c42 c42Var = this.c;
-        int iHashCode3 = (iHashCode2 + (c42Var == null ? 0 : c42Var.hashCode())) * 31;
-        String str3 = this.d;
-        return iHashCode3 + (str3 != null ? str3.hashCode() : 0);
-    }
-
-    public final String toString() {
-        StringBuilder sbSs = in0.ss("Chance(move=", this.a, ", captureOn=", this.b, ", kind=");
-        sbSs.append(this.c);
-        sbSs.append(", style=");
-        sbSs.append(this.d);
-        sbSs.append(")");
-        return sbSs.toString();
+        return null;
     }
 }

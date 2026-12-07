@@ -1,39 +1,38 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import android.content.pm.PackageManager;
+import java.util.LinkedHashMap;
+import java.util.Map;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class q70 {
-    public final b80 a;
-    public final int b;
-    public final int c;
-    public final long d;
-    public final long e;
+public abstract class q70 {
+    public static final LinkedHashMap a;
 
-    public q70(b80 b80Var, int i, int i2, long j, long j2) {
-        this.a = b80Var;
-        this.b = i;
-        this.c = i2;
-        this.d = j;
-        this.e = j2;
+    static {
+        yg1[] yg1VarArr = {new yg1("pl.lukok.draughts", "lk"), new yg1("com.gamovation.quickcheckers", "qc"), new yg1("com.alignit.checkers", "al"), new yg1("com.miniclip.checkers", "mc"), new yg1("mkisly.checkers.damas.brazilian", "mk"), new yg1("air.br.com.damas.mobile", "bd"), new yg1("checkers.online.play.draughts.game.damas.dame", "oo"), new yg1("com.damasbrasileiras.pro", "db"), new yg1("draughts.checkers.dama.damas", "dd"), new yg1("com.han.checkers", "hn"), new yg1("ts.zac.br.dm", "zc"), new yg1("com.donkeycat.checkers", "dk"), new yg1("com.watermelonlab.draughtsonline", "wm"), new yg1("st.ows.checkers", "ow"), new yg1("net.elvista.checkers", "ev"), new yg1("com.dimcoms.checkers", "dc")};
+        LinkedHashMap linkedHashMap = new LinkedHashMap(x01.g3(16));
+        x01.i2(yg1VarArr, linkedHashMap);
+        a = linkedHashMap;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    public static String a(PackageManager packageManager) {
+        Object or1Var;
+        LinkedHashMap linkedHashMap = new LinkedHashMap();
+        for (Map.Entry entry : a.entrySet()) {
+            try {
+                or1Var = packageManager.getPackageInfo((String) entry.getKey(), 0);
+            } catch (Throwable th) {
+                or1Var = new or1(th);
+            }
+            if (!(or1Var instanceof or1)) {
+                linkedHashMap.put(entry.getKey(), entry.getValue());
+            }
         }
-        if (!(obj instanceof q70)) {
-            return false;
+        String strAs = ty.as(linkedHashMap.values(), ",", null, null, null, 62);
+        if (strAs.length() == 0) {
+            strAs = "none";
         }
-        q70 q70Var = (q70) obj;
-        return jq0.b(this.a, q70Var.a) && this.b == q70Var.b && this.c == q70Var.c && this.d == q70Var.d && this.e == q70Var.e;
-    }
-
-    public final int hashCode() {
-        b80 b80Var = this.a;
-        return Long.hashCode(this.e) + in0.h(this.d, in0.d(this.c, in0.d(this.b, (b80Var == null ? 0 : b80Var.hashCode()) * 31, 31), 31), 31);
-    }
-
-    public final String toString() {
-        return "Result(move=" + this.a + ", score=" + this.b + ", depth=" + this.c + ", nodes=" + this.d + ", millis=" + this.e + ")";
+        return e02.F(strAs, 48);
     }
 }

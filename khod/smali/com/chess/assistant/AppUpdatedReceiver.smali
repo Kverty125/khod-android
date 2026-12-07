@@ -1,6 +1,6 @@
 .class public final Lcom/chess/assistant/AppUpdatedReceiver;
 .super Landroid/content/BroadcastReceiver;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # direct methods
@@ -44,7 +44,7 @@
 
     .line 12
     .line 13
-    invoke-static {p0, p2}, Ljq0;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p0, p2}, Lyq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 14
     .line 15
@@ -79,11 +79,11 @@
     move-result-object p0
 
     .line 30
-    new-instance v1, Lj02;
+    new-instance v1, Lh22;
 
     .line 31
     .line 32
-    invoke-direct {v1, p1}, Lj02;-><init>(Landroid/content/Context;)V
+    invoke-direct {v1, p1}, Lh22;-><init>(Landroid/content/Context;)V
 
     .line 33
     .line 34
@@ -134,7 +134,7 @@
 
     .line 56
     .line 57
-    invoke-virtual {v1}, Lj02;->d()Z
+    invoke-virtual {v1}, Lh22;->e()Z
 
     .line 58
     .line 59
@@ -146,7 +146,7 @@
 
     .line 62
     .line 63
-    invoke-virtual {v1}, Lj02;->c()Z
+    invoke-virtual {v1}, Lh22;->c()Z
 
     .line 64
     .line 65
@@ -226,19 +226,19 @@
 
     .line 102
     :cond_0
-    new-instance v2, Lj02;
+    new-instance v2, Lh22;
 
     .line 103
     .line 104
     const/4 v4, 0x0
 
     .line 105
-    invoke-direct {v2, p2, v4}, Lj02;-><init>(Landroid/content/SharedPreferences;Lp30;)V
+    invoke-direct {v2, p2, v4, v4}, Lh22;-><init>(Landroid/content/SharedPreferences;Lx30;Lx30;)V
 
     .line 106
     .line 107
     .line 108
-    invoke-virtual {v2}, Lj02;->b()Ljava/lang/String;
+    invoke-virtual {v2}, Lh22;->b()Ljava/lang/String;
 
     .line 109
     .line 110
@@ -416,11 +416,11 @@
     move-result-object p0
 
     .line 195
-    new-instance v1, Lo71;
+    new-instance v1, Lp81;
 
     .line 196
     .line 197
-    invoke-direct {v1, p1, v2}, Lo71;-><init>(Landroid/content/Context;Ljava/lang/String;)V
+    invoke-direct {v1, p1, v2}, Lp81;-><init>(Landroid/content/Context;Ljava/lang/String;)V
 
     .line 198
     .line 199
@@ -430,7 +430,7 @@
     .line 201
     .line 202
     .line 203
-    iget-object v4, v1, Lo71;->tt:Landroid/app/Notification;
+    iget-object v4, v1, Lp81;->tt:Landroid/app/Notification;
 
     .line 204
     .line 205
@@ -438,7 +438,7 @@
 
     .line 206
     .line 207
-    const v2, 0x7f120511
+    const v2, 0x7f120523
 
     .line 208
     .line 209
@@ -451,7 +451,7 @@
     move-result-object v2
 
     .line 214
-    invoke-static {v2}, Lo71;->b(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+    invoke-static {v2}, Lp81;->c(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
 
     .line 215
     .line 216
@@ -459,11 +459,11 @@
     move-result-object v2
 
     .line 218
-    iput-object v2, v1, Lo71;->e:Ljava/lang/CharSequence;
+    iput-object v2, v1, Lp81;->e:Ljava/lang/CharSequence;
 
     .line 219
     .line 220
-    const v2, 0x7f12050f
+    const v2, 0x7f120521
 
     .line 221
     .line 222
@@ -476,7 +476,7 @@
     move-result-object v4
 
     .line 227
-    invoke-static {v4}, Lo71;->b(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+    invoke-static {v4}, Lp81;->c(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
 
     .line 228
     .line 229
@@ -484,15 +484,15 @@
     move-result-object v4
 
     .line 231
-    iput-object v4, v1, Lo71;->f:Ljava/lang/CharSequence;
+    iput-object v4, v1, Lp81;->f:Ljava/lang/CharSequence;
 
     .line 232
     .line 233
-    new-instance v4, Ln71;
+    new-instance v4, Lo81;
 
     .line 234
     .line 235
-    invoke-direct {v4, v0}, Ln71;-><init>(B)V
+    invoke-direct {v4, v0}, Lo81;-><init>(B)V
 
     .line 236
     .line 237
@@ -505,7 +505,7 @@
     move-result-object p1
 
     .line 242
-    invoke-static {p1}, Lo71;->b(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+    invoke-static {p1}, Lp81;->c(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
 
     .line 243
     .line 244
@@ -513,16 +513,16 @@
     move-result-object p1
 
     .line 246
-    iput-object p1, v4, Ln71;->f:Ljava/lang/Object;
+    iput-object p1, v4, Lo81;->f:Ljava/lang/Object;
 
     .line 247
     .line 248
-    invoke-virtual {v1, v4}, Lo71;->d(Ld81;)V
+    invoke-virtual {v1, v4}, Lp81;->e(Le91;)V
 
     .line 249
     .line 250
     .line 251
-    iput-object p0, v1, Lo71;->g:Landroid/app/PendingIntent;
+    iput-object p0, v1, Lp81;->g:Landroid/app/PendingIntent;
 
     .line 252
     .line 253
@@ -530,12 +530,12 @@
 
     .line 254
     .line 255
-    invoke-virtual {v1, p0}, Lo71;->c(I)V
+    invoke-virtual {v1, p0}, Lp81;->d(I)V
 
     .line 256
     .line 257
     .line 258
-    invoke-virtual {v1}, Lo71;->a()Landroid/app/Notification;
+    invoke-virtual {v1}, Lp81;->b()Landroid/app/Notification;
 
     .line 259
     .line 260

@@ -1,33 +1,12 @@
-.class public abstract Llo2;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final Llo2;
+.super Ljava/lang/Throwable;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# static fields
-.field public static final a:Lwk1;
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 1
+# virtual methods
+.method public final fillInStackTrace()Ljava/lang/Throwable;
+    .locals 0
 
     .line 1
-    new-instance v0, Lwk1;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    sput-object v0, Llo2;->a:Lwk1;
-
-    .line 7
-    .line 8
-    sget v0, Lao2;->a:I
-
-    .line 9
-    .line 10
-    return-void
+    return-object p0
 .end method

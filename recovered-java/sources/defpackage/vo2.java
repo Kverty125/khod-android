@@ -1,25 +1,33 @@
 package defpackage;
 
-import java.nio.ByteBuffer;
-import java.nio.charset.Charset;
+import java.util.concurrent.TimeoutException;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class vo2 {
-    public static final Charset a = Charset.forName("UTF-8");
-    public static final byte[] b;
+public final class vo2 {
+    public final /* synthetic */ h10 a;
+    public final /* synthetic */ Runnable b;
+    public final /* synthetic */ yo2 c;
+    public final /* synthetic */ byte d;
 
-    static {
-        Charset.forName("ISO-8859-1");
-        byte[] bArr = new byte[0];
-        b = bArr;
-        ByteBuffer.wrap(bArr);
+    /* JADX WARN: Multi-variable type inference failed */
+    public vo2(yo2 yo2Var, int i, h10 h10Var, Runnable runnable) {
+        this.d = i;
+        this.a = h10Var;
+        this.b = runnable;
+        this.c = yo2Var;
     }
 
-    public static int a(int i, byte[] bArr, int i2, int i3) {
-        for (int i4 = i2; i4 < i2 + i3; i4++) {
-            i = (i * 31) + bArr[i4];
+    public final void a(Throwable th) {
+        boolean z = th instanceof TimeoutException;
+        yo2 yo2Var = this.c;
+        if (z) {
+            yo2Var.c3(102, 28, ip2.ss);
+            wn2.h("BillingClientTesting");
+        } else {
+            yo2Var.c3(95, 28, ip2.ss);
+            wn2.h("BillingClientTesting");
         }
-        return i;
+        this.b.run();
     }
 }

@@ -2,7 +2,7 @@ package defpackage;
 
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class o {
     public final String a;
@@ -10,7 +10,7 @@ public final class o {
 
     public o(String str) {
         this.a = str;
-        this.b = za0.c;
+        this.b = ib0.c;
     }
 
     public final boolean equals(Object obj) {
@@ -21,7 +21,7 @@ public final class o {
             return false;
         }
         o oVar = (o) obj;
-        return jq0.b(this.a, oVar.a) && jq0.b(this.b, oVar.b);
+        return yq0.a(this.a, oVar.a) && yq0.a(this.b, oVar.b);
     }
 
     public final int hashCode() {

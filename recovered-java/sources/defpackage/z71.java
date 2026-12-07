@@ -1,16 +1,25 @@
 package defpackage;
 
-import android.app.Notification;
-import android.net.Uri;
+import android.net.ConnectivityManager;
+import android.net.NetworkCapabilities;
+import android.net.NetworkInfo;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class z71 {
-    public static Notification.MessagingStyle.Message a(CharSequence charSequence, long j, CharSequence charSequence2) {
-        return new Notification.MessagingStyle.Message(charSequence, j, charSequence2);
-    }
+    public static final String a = xx0.d("NetworkStateTracker");
 
-    public static Notification.MessagingStyle.Message b(Notification.MessagingStyle.Message message, String str, Uri uri) {
-        return message.setData(str, uri);
+    public static final x71 a(ConnectivityManager connectivityManager) {
+        boolean zB;
+        connectivityManager.getClass();
+        NetworkInfo activeNetworkInfo = connectivityManager.getActiveNetworkInfo();
+        boolean z = activeNetworkInfo != null && activeNetworkInfo.isConnected();
+        try {
+            NetworkCapabilities networkCapabilitiesA = p71.a(connectivityManager, q71.a(connectivityManager));
+            zB = networkCapabilitiesA != null ? p71.b(networkCapabilitiesA, 16) : false;
+        } catch (SecurityException e) {
+            xx0.c().b(a, "Unable to validate active network", e);
+        }
+        return new x71(z, zB, connectivityManager.isActiveNetworkMetered(), (activeNetworkInfo == null || activeNetworkInfo.isRoaming()) ? false : true);
     }
 }

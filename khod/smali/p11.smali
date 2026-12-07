@@ -1,113 +1,131 @@
-.class public abstract synthetic Lp11;
+.class public abstract Lp11;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# static fields
-.field public static final synthetic a:[I
+# instance fields
+.field public final a:Landroid/view/animation/PathInterpolator;
+
+.field public final b:Landroid/view/View;
+
+.field public final c:I
+
+.field public final d:I
+
+.field public final e:I
+
+.field public f:Ldc;
 
 
 # direct methods
-.method static constructor <clinit>()V
+.method public constructor <init>(Landroid/view/View;)V
     .locals 4
 
     .line 1
-    invoke-static {}, Lng1;->values()[Lng1;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    move-result-object v0
+    new-instance v0, Landroid/view/animation/PathInterpolator;
 
     .line 5
-    array-length v0, v0
-
     .line 6
-    new-array v0, v0, [I
+    const/4 v1, 0x0
 
     .line 7
-    .line 8
-    const/4 v1, 0x1
+    const/high16 v2, 0x3f800000    # 1.0f
 
+    .line 8
     .line 9
-    :try_start_0
-    sget-object v2, Lng1;->d:Lng1;
+    const v3, 0x3dcccccd    # 0.1f
 
     .line 10
     .line 11
-    const/4 v2, 0x0
-
     .line 12
-    aput v1, v0, v2
-    :try_end_0
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
+    invoke-direct {v0, v3, v3, v1, v2}, Landroid/view/animation/PathInterpolator;-><init>(FFFF)V
 
     .line 13
     .line 14
-    :catch_0
-    const/4 v2, 0x2
-
     .line 15
-    :try_start_1
-    sget-object v3, Lng1;->d:Lng1;
+    iput-object v0, p0, Lp11;->a:Landroid/view/animation/PathInterpolator;
 
     .line 16
     .line 17
-    aput v2, v0, v1
-    :try_end_1
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
+    iput-object p1, p0, Lp11;->b:Landroid/view/View;
 
     .line 18
     .line 19
-    :catch_1
-    const/4 v1, 0x3
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     .line 20
-    :try_start_2
-    sget-object v3, Lng1;->d:Lng1;
-
     .line 21
     .line 22
-    aput v1, v0, v2
-    :try_end_2
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
+    move-result-object p1
 
     .line 23
+    const v0, 0x7f0403a9
+
     .line 24
-    :catch_2
-    const/4 v2, 0x4
-
     .line 25
-    :try_start_3
-    sget-object v3, Lng1;->d:Lng1;
-
     .line 26
+    const/16 v1, 0x12c
+
     .line 27
-    aput v2, v0, v1
-    :try_end_3
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_3 .. :try_end_3} :catch_3
-
     .line 28
-    .line 29
-    :catch_3
-    :try_start_4
-    sget-object v1, Lng1;->d:Lng1;
+    invoke-static {p1, v0, v1}, Lbb2;->b1(Landroid/content/Context;II)I
 
+    .line 29
     .line 30
     .line 31
-    const/4 v1, 0x5
+    move-result v0
 
     .line 32
-    aput v1, v0, v2
-    :try_end_4
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_4 .. :try_end_4} :catch_4
+    iput v0, p0, Lp11;->c:I
 
     .line 33
     .line 34
-    :catch_4
-    sput-object v0, Lp11;->a:[I
+    const v0, 0x7f0403ae
 
     .line 35
     .line 36
+    .line 37
+    const/16 v1, 0x96
+
+    .line 38
+    .line 39
+    invoke-static {p1, v0, v1}, Lbb2;->b1(Landroid/content/Context;II)I
+
+    .line 40
+    .line 41
+    .line 42
+    move-result v0
+
+    .line 43
+    iput v0, p0, Lp11;->d:I
+
+    .line 44
+    .line 45
+    const v0, 0x7f0403ad
+
+    .line 46
+    .line 47
+    .line 48
+    const/16 v1, 0x64
+
+    .line 49
+    .line 50
+    invoke-static {p1, v0, v1}, Lbb2;->b1(Landroid/content/Context;II)I
+
+    .line 51
+    .line 52
+    .line 53
+    move-result p1
+
+    .line 54
+    iput p1, p0, Lp11;->e:I
+
+    .line 55
+    .line 56
     return-void
 .end method

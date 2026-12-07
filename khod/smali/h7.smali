@@ -1,6 +1,6 @@
 .class public Lh7;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # static fields
@@ -16,7 +16,7 @@
 
 .field public static final g:[Ljava/lang/String;
 
-.field public static final h:Lwv1;
+.field public static final h:Lnx1;
 
 
 # instance fields
@@ -140,19 +140,19 @@
 
     .line 58
     .line 59
-    new-instance v0, Lwv1;
+    new-instance v0, Lnx1;
 
     .line 60
     .line 61
     const/4 v1, 0x0
 
     .line 62
-    invoke-direct {v0, v1}, Lwv1;-><init>(I)V
+    invoke-direct {v0, v1}, Lnx1;-><init>(I)V
 
     .line 63
     .line 64
     .line 65
-    sput-object v0, Lh7;->h:Lwv1;
+    sput-object v0, Lh7;->h:Lnx1;
 
     .line 66
     .line 67
@@ -273,11 +273,11 @@
     .locals 2
 
     .line 1
-    sget-object v0, Lh7;->h:Lwv1;
+    sget-object v0, Lh7;->h:Lnx1;
 
     .line 2
     .line 3
-    invoke-virtual {v0, p2}, Lwv1;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p2}, Lnx1;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -357,7 +357,7 @@
     move-result-object v1
 
     .line 40
-    invoke-virtual {v0, p2, v1}, Lwv1;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p2, v1}, Lnx1;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 41
     .line 42

@@ -1,338 +1,233 @@
-.class public final Lnj;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final enum Lnj;
+.super Ljava/lang/Enum;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # static fields
-.field public static final c:Ljava/lang/String;
+.field public static final enum c:Lnj;
 
-.field public static final d:Ljava/util/Set;
+.field public static final enum d:Lnj;
 
-.field public static final e:Lnj;
+.field public static final enum e:Lnj;
 
+.field public static final enum f:Lnj;
 
-# instance fields
-.field public final a:Ljava/lang/String;
+.field public static final enum g:Lnj;
 
-.field public final b:Ljava/lang/String;
+.field public static final enum h:Lnj;
+
+.field public static final enum ii:Lnj;
+
+.field public static final synthetic jj:[Lnj;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 5
+    .locals 9
 
     .line 1
-    const-string v0, "hts/frbslgiggolai.o/0clgbthfra=snpoo"
+    new-instance v0, Lnj;
 
     .line 2
     .line 3
-    const-string v1, "tp:/ieaeogn.ogepscmvc/o/ac?omtjo_rt3"
+    const-string v1, "STOCKFISH"
 
     .line 4
     .line 5
-    invoke-static {v0, v1}, Ljq0;->rr(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object v0
-
-    .line 9
-    sput-object v0, Lnj;->c:Ljava/lang/String;
-
-    .line 10
-    .line 11
-    const-string v1, "hts/frbslgigp.ogepscmv/ieo/eaybtho"
-
-    .line 12
-    .line 13
-    const-string v2, "tp:/ieaeogn-agolai.o/1frlglgc/aclg"
-
-    .line 14
-    .line 15
-    invoke-static {v1, v2}, Ljq0;->rr(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    .line 16
-    .line 17
-    .line 18
-    const-string v1, "AzSCki82AwsLzKd5O8zo"
-
-    .line 19
-    .line 20
-    const-string v2, "IayckHiZRO1EFl1aGoK"
-
-    .line 21
-    .line 22
-    invoke-static {v1, v2}, Ljq0;->rr(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    .line 23
-    .line 24
-    .line 25
-    new-instance v1, Ljava/util/HashSet;
-
-    .line 26
-    .line 27
-    new-instance v2, Lgb0;
-
-    .line 28
-    .line 29
-    const-string v3, "proto"
-
-    .line 30
-    .line 31
-    invoke-direct {v2, v3}, Lgb0;-><init>(Ljava/lang/String;)V
-
-    .line 32
-    .line 33
-    .line 34
-    new-instance v3, Lgb0;
-
-    .line 35
-    .line 36
-    const-string v4, "json"
-
-    .line 37
-    .line 38
-    invoke-direct {v3, v4}, Lgb0;-><init>(Ljava/lang/String;)V
-
-    .line 39
-    .line 40
-    .line 41
-    filled-new-array {v2, v3}, [Lgb0;
-
-    .line 42
-    .line 43
-    .line 44
-    move-result-object v2
-
-    .line 45
-    invoke-static {v2}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
-
-    .line 46
-    .line 47
-    .line 48
-    move-result-object v2
-
-    .line 49
-    invoke-direct {v1, v2}, Ljava/util/HashSet;-><init>(Ljava/util/Collection;)V
-
-    .line 50
-    .line 51
-    .line 52
-    invoke-static {v1}, Ljava/util/Collections;->unmodifiableSet(Ljava/util/Set;)Ljava/util/Set;
-
-    .line 53
-    .line 54
-    .line 55
-    move-result-object v1
-
-    .line 56
-    sput-object v1, Lnj;->d:Ljava/util/Set;
-
-    .line 57
-    .line 58
-    new-instance v1, Lnj;
-
-    .line 59
-    .line 60
     const/4 v2, 0x0
 
-    .line 61
-    invoke-direct {v1, v0, v2}, Lnj;-><init>(Ljava/lang/String;Ljava/lang/String;)V
-
-    .line 62
-    .line 63
-    .line 64
-    sput-object v1, Lnj;->e:Lnj;
-
-    .line 65
-    .line 66
-    return-void
-.end method
-
-.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lnj;->a:Ljava/lang/String;
-
-    .line 5
     .line 6
-    iput-object p2, p0, Lnj;->b:Ljava/lang/String;
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 7
     .line 8
-    return-void
-.end method
-
-.method public static a([B)Lnj;
-    .locals 4
-
-    .line 1
-    new-instance v0, Ljava/lang/String;
-
-    .line 2
-    .line 3
-    const-string v1, "UTF-8"
-
-    .line 4
-    .line 5
-    invoke-static {v1}, Ljava/nio/charset/Charset;->forName(Ljava/lang/String;)Ljava/nio/charset/Charset;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object v1
-
     .line 9
-    invoke-direct {v0, p0, v1}, Ljava/lang/String;-><init>([BLjava/nio/charset/Charset;)V
+    sput-object v0, Lnj;->c:Lnj;
 
     .line 10
     .line 11
+    new-instance v1, Lnj;
+
     .line 12
-    const-string p0, "1$"
-
     .line 13
+    const-string v2, "UCI_ELO"
+
     .line 14
-    invoke-virtual {v0, p0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
-
     .line 15
+    const/4 v3, 0x1
+
     .line 16
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 17
-    move-result p0
-
     .line 18
-    const/4 v1, 0x0
-
     .line 19
-    if-eqz p0, :cond_3
+    sput-object v1, Lnj;->d:Lnj;
 
     .line 20
     .line 21
-    const/4 p0, 0x2
+    new-instance v2, Lnj;
 
     .line 22
-    invoke-virtual {v0, p0}, Ljava/lang/String;->substring(I)Ljava/lang/String;
-
     .line 23
+    const-string v3, "SKILL_LEVEL"
+
     .line 24
     .line 25
-    move-result-object v0
+    const/4 v4, 0x2
 
     .line 26
-    const-string v2, "\\Q\\\\E"
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 27
     .line 28
-    invoke-virtual {v0, v2, p0}, Ljava/lang/String;->split(Ljava/lang/String;I)[Ljava/lang/String;
-
     .line 29
+    sput-object v2, Lnj;->e:Lnj;
+
     .line 30
     .line 31
-    move-result-object v0
+    new-instance v3, Lnj;
 
     .line 32
-    array-length v2, v0
-
     .line 33
-    if-ne v2, p0, :cond_2
+    const-string v4, "MAIA"
 
     .line 34
     .line 35
-    const/4 p0, 0x0
+    const/4 v5, 0x3
 
     .line 36
-    aget-object p0, v0, p0
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 37
     .line 38
-    invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
-
     .line 39
+    sput-object v3, Lnj;->f:Lnj;
+
     .line 40
     .line 41
-    move-result v2
+    new-instance v4, Lnj;
 
     .line 42
-    if-nez v2, :cond_1
-
     .line 43
-    .line 44
-    const/4 v2, 0x1
+    const-string v5, "NODE_LEVELS"
 
+    .line 44
     .line 45
-    aget-object v0, v0, v2
+    const/4 v6, 0x4
 
     .line 46
-    .line 47
-    new-instance v2, Lnj;
+    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 47
     .line 48
     .line 49
-    invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
+    sput-object v4, Lnj;->g:Lnj;
 
     .line 50
     .line 51
-    .line 52
-    move-result v3
+    new-instance v5, Lnj;
 
+    .line 52
     .line 53
-    if-nez v3, :cond_0
+    const-string v6, "FIXED"
 
     .line 54
     .line 55
-    move-object v1, v0
+    const/4 v7, 0x5
 
     .line 56
-    :cond_0
-    invoke-direct {v2, p0, v1}, Lnj;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v5, v6, v7}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 57
     .line 58
     .line 59
-    return-object v2
+    sput-object v5, Lnj;->h:Lnj;
 
     .line 60
-    :cond_1
-    const-string p0, "Missing endpoint in CCTDestination extras"
-
     .line 61
-    .line 62
-    invoke-static {p0}, Le40;->qq(Ljava/lang/String;)V
+    new-instance v6, Lnj;
 
+    .line 62
     .line 63
+    const-string v7, "WEAK"
+
     .line 64
     .line 65
-    return-object v1
+    const/4 v8, 0x6
 
     .line 66
-    :cond_2
-    const-string p0, "Extra is not a valid encoded LegacyFlgDestination"
+    invoke-direct {v6, v7, v8}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 67
     .line 68
-    invoke-static {p0}, Le40;->qq(Ljava/lang/String;)V
-
     .line 69
+    sput-object v6, Lnj;->ii:Lnj;
+
     .line 70
     .line 71
-    return-object v1
+    filled-new-array/range {v0 .. v6}, [Lnj;
 
     .line 72
-    :cond_3
-    const-string p0, "Version marker missing from extras"
-
     .line 73
     .line 74
-    invoke-static {p0}, Le40;->qq(Ljava/lang/String;)V
+    move-result-object v0
 
     .line 75
+    sput-object v0, Lnj;->jj:[Lnj;
+
     .line 76
     .line 77
-    return-object v1
+    invoke-static {v0}, Lr40;->qq([Ljava/lang/Enum;)Lhd0;
+
+    .line 78
+    .line 79
+    .line 80
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lnj;
+    .locals 1
+
+    .line 1
+    const-class v0, Lnj;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Lnj;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[Lnj;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lnj;->jj:[Lnj;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lnj;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

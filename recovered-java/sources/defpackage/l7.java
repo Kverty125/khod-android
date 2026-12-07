@@ -20,7 +20,7 @@ import java.util.concurrent.Executors;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class l7 {
     public static final Handler a = new Handler(Looper.getMainLooper());
@@ -38,7 +38,7 @@ public abstract class l7 {
         String str2;
         byte[] byteArray;
         Bitmap bitmap;
-        Object yp1Var;
+        Object or1Var;
         HttpURLConnection httpURLConnectionC = c("https://play.google.com/store/apps/details?id=" + str + "&hl=en&gl=US");
         if (httpURLConnectionC != null) {
             try {
@@ -47,7 +47,7 @@ public abstract class l7 {
                     try {
                         inputStream.getClass();
                         StringBuilder sb = new StringBuilder();
-                        InputStreamReader inputStreamReader = new InputStreamReader(inputStream, mr.a);
+                        InputStreamReader inputStreamReader = new InputStreamReader(inputStream, xr.a);
                         char[] cArr = new char[8192];
                         while (sb.length() < 2500000 && (i = inputStreamReader.read(cArr)) >= 0) {
                             sb.append(cArr, 0, i);
@@ -62,7 +62,7 @@ public abstract class l7 {
                         try {
                             throw th;
                         } catch (Throwable th2) {
-                            sh2.kk(inputStream, th);
+                            wr.h(inputStream, th);
                             throw th2;
                         }
                     }
@@ -89,17 +89,17 @@ public abstract class l7 {
             patternCompile.getClass();
             Matcher matcher = patternCompile.matcher(string);
             matcher.getClass();
-            u01 u01VarQq = r80.qq(matcher, 0, string);
+            m11 m11VarPp = bb2.pp(matcher, 0, string);
             int i2 = 1;
-            if (u01VarQq != null) {
+            if (m11VarPp != null) {
                 Pattern patternCompile2 = Pattern.compile("content=[\"']([^\"']+)[\"']", 66);
                 patternCompile2.getClass();
-                String strGroup = u01VarQq.a.group();
+                String strGroup = m11VarPp.a.group();
                 strGroup.getClass();
                 Matcher matcher2 = patternCompile2.matcher(strGroup);
                 matcher2.getClass();
-                u01 u01VarQq2 = r80.qq(matcher2, 0, strGroup);
-                if (u01VarQq2 == null || (str2 = (String) ((t01) u01VarQq2.a()).get(1)) == null || !str2.startsWith("https://play-lh.googleusercontent.com/")) {
+                m11 m11VarPp2 = bb2.pp(matcher2, 0, strGroup);
+                if (m11VarPp2 == null || (str2 = (String) ((l11) m11VarPp2.a()).get(1)) == null || !str2.startsWith("https://play-lh.googleusercontent.com/")) {
                     str2 = null;
                 }
             } else {
@@ -133,7 +133,7 @@ public abstract class l7 {
                                 try {
                                     throw th4;
                                 } catch (Throwable th5) {
-                                    sh2.kk(inputStream2, th4);
+                                    wr.h(inputStream2, th4);
                                     throw th5;
                                 }
                             }
@@ -172,18 +172,18 @@ public abstract class l7 {
                                 try {
                                     break;
                                 } catch (Throwable th7) {
-                                    yp1Var = new yp1(th7);
+                                    or1Var = new or1(th7);
                                 }
                             }
                         }
                         int length = byteArray.length;
                         BitmapFactory.Options options2 = new BitmapFactory.Options();
                         options2.inSampleSize = i2;
-                        yp1Var = BitmapFactory.decodeByteArray(byteArray, 0, length, options2);
-                        if (yp1Var instanceof yp1) {
-                            yp1Var = null;
+                        or1Var = BitmapFactory.decodeByteArray(byteArray, 0, length, options2);
+                        if (or1Var instanceof or1) {
+                            or1Var = null;
                         }
-                        bitmap = (Bitmap) yp1Var;
+                        bitmap = (Bitmap) or1Var;
                     }
                     if (bitmap != null) {
                         try {
@@ -195,7 +195,7 @@ public abstract class l7 {
                                 try {
                                     throw th8;
                                 } catch (Throwable th9) {
-                                    sh2.kk(fileOutputStream, th8);
+                                    wr.h(fileOutputStream, th8);
                                     throw th9;
                                 }
                             }
@@ -216,7 +216,7 @@ public abstract class l7 {
     }
 
     public static HttpURLConnection c(String str) {
-        Object yp1Var;
+        Object or1Var;
         try {
             URLConnection uRLConnectionOpenConnection = new URL(str).openConnection();
             uRLConnectionOpenConnection.getClass();
@@ -224,12 +224,12 @@ public abstract class l7 {
             httpURLConnection.setConnectTimeout(15000);
             httpURLConnection.setReadTimeout(15000);
             httpURLConnection.setRequestProperty("User-Agent", "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Mobile Safari/537.36");
-            yp1Var = httpURLConnection;
+            or1Var = httpURLConnection;
         } catch (Throwable th) {
-            yp1Var = new yp1(th);
+            or1Var = new or1(th);
         }
-        boolean z = yp1Var instanceof yp1;
-        Object obj = yp1Var;
+        boolean z = or1Var instanceof or1;
+        Object obj = or1Var;
         if (z) {
             obj = null;
         }

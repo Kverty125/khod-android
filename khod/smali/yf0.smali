@@ -1,83 +1,69 @@
-.class public abstract synthetic Lyf0;
+.class public final Lyf0;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # static fields
-.field public static final synthetic a:[I
+.field public static final f:Lgq1;
+
+
+# instance fields
+.field public final a:Lpg;
+
+.field public final b:Ls90;
+
+.field public final c:Lrk0;
+
+.field public d:I
+
+.field public e:J
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 4
+    .locals 2
 
     .line 1
-    invoke-static {}, Lyc;->values()[Lyc;
+    new-instance v0, Lgq1;
+
+    .line 2
+    .line 3
+    const-string v1, "^[a-h][1-8][a-h][1-8][qrbn]?$"
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Lgq1;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    sput-object v0, Lyf0;->f:Lgq1;
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+.method public constructor <init>(Lpg;Ls90;Lrk0;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    move-result-object v0
+    iput-object p1, p0, Lyf0;->a:Lpg;
 
     .line 5
-    array-length v0, v0
-
     .line 6
-    new-array v0, v0, [I
+    iput-object p2, p0, Lyf0;->b:Ls90;
 
     .line 7
     .line 8
-    const/4 v1, 0x1
+    iput-object p3, p0, Lyf0;->c:Lrk0;
 
     .line 9
-    :try_start_0
-    sget-object v2, Lyc;->c:Lyc;
-
     .line 10
-    .line 11
-    const/4 v2, 0x0
-
-    .line 12
-    aput v1, v0, v2
-    :try_end_0
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 13
-    .line 14
-    :catch_0
-    const/4 v2, 0x2
-
-    .line 15
-    :try_start_1
-    sget-object v3, Lyc;->c:Lyc;
-
-    .line 16
-    .line 17
-    aput v2, v0, v1
-    :try_end_1
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
-
-    .line 18
-    .line 19
-    :catch_1
-    :try_start_2
-    sget-object v1, Lyc;->c:Lyc;
-
-    .line 20
-    .line 21
-    const/4 v1, 0x3
-
-    .line 22
-    aput v1, v0, v2
-    :try_end_2
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
-
-    .line 23
-    .line 24
-    :catch_2
-    sput-object v0, Lyf0;->a:[I
-
-    .line 25
-    .line 26
     return-void
 .end method

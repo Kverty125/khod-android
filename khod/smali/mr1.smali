@@ -1,60 +1,25 @@
 .class public final Lmr1;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 1
+# instance fields
+.field public final a:Ljava/util/ArrayList;
+
+
+# direct methods
+.method public constructor <init>(Ljava/util/ArrayList;)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    if-ne p0, p1, :cond_0
-
     .line 3
     .line 4
-    return v0
+    iput-object p1, p0, Lmr1;->a:Ljava/util/ArrayList;
 
     .line 5
-    :cond_0
-    instance-of p0, p1, Lmr1;
-
     .line 6
-    .line 7
-    if-nez p0, :cond_1
-
-    .line 8
-    .line 9
-    const/4 p0, 0x0
-
-    .line 10
-    return p0
-
-    .line 11
-    :cond_1
-    return v0
-.end method
-
-.method public final hashCode()I
-    .locals 0
-
-    .line 1
-    const/high16 p0, 0x3a440000
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 0
-
-    .line 1
-    const-string p0, "SameLimits(min=2.0, k=0.25, max=5.0)"
-
-    .line 2
-    .line 3
-    return-object p0
+    return-void
 .end method

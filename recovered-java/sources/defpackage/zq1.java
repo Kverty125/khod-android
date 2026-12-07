@@ -1,36 +1,20 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
-/* JADX INFO: loaded from: classes.dex */
-public final class zq1 {
-    public int a;
-    public int b;
-    public int c;
-    public int d;
-    public int e;
-    public int f;
-    public boolean g;
-    public boolean h;
+import android.os.Process;
 
-    public final void a(int i, int i2) {
-        this.c = i;
-        this.d = i2;
-        this.h = true;
-        if (this.g) {
-            if (i2 != Integer.MIN_VALUE) {
-                this.a = i2;
-            }
-            if (i != Integer.MIN_VALUE) {
-                this.b = i;
-                return;
-            }
-            return;
-        }
-        if (i != Integer.MIN_VALUE) {
-            this.a = i;
-        }
-        if (i2 != Integer.MIN_VALUE) {
-            this.b = i2;
-        }
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: loaded from: classes.dex */
+public final class zq1 extends Thread {
+    public final byte c;
+
+    public zq1(Runnable runnable) {
+        super(runnable, "fonts-androidx");
+        this.c = (byte) 10;
+    }
+
+    @Override // java.lang.Thread, java.lang.Runnable
+    public final void run() {
+        Process.setThreadPriority(this.c);
+        super.run();
     }
 }

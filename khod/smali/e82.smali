@@ -1,241 +1,270 @@
 .class public final Le82;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final a:Landroid/util/AtomicFile;
+.field public final a:I
+
+.field public final b:Ld82;
+
+.field public final c:Z
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;)V
-    .locals 2
+.method public synthetic constructor <init>(ILd82;)V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    sget-object v0, Ld82;->c:Ld82;
 
     .line 2
     .line 3
+    if-eq p2, v0, :cond_0
+
     .line 4
-    new-instance v0, Ljava/io/File;
-
     .line 5
-    .line 6
-    invoke-virtual {p1}, Landroid/content/Context;->getFilesDir()Ljava/io/File;
+    sget-object v0, Ld82;->e:Ld82;
 
+    .line 6
     .line 7
+    if-eq p2, v0, :cond_0
+
     .line 8
     .line 9
-    move-result-object p1
+    const/4 v0, 0x0
 
     .line 10
-    const-string v1, "native-games"
+    goto :goto_0
 
     .line 11
+    :cond_0
+    const/4 v0, 0x1
+
     .line 12
-    invoke-direct {v0, p1, v1}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
+    :goto_0
+    invoke-direct {p0, p1, p2, v0}, Le82;-><init>(ILd82;Z)V
 
     .line 13
     .line 14
     .line 15
-    invoke-virtual {v0}, Ljava/io/File;->mkdirs()Z
+    return-void
+.end method
+
+.method public constructor <init>(ILd82;Z)V
+    .locals 0
+
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 16
-    .line 17
-    .line 18
-    new-instance p1, Ljava/io/File;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 19
-    .line 20
-    const-string v1, "training.state"
+    iput p1, p0, Le82;->a:I
 
-    .line 21
-    .line 22
-    invoke-direct {p1, v0, v1}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
+    iput-object p2, p0, Le82;->b:Ld82;
 
-    .line 23
-    .line 24
-    .line 25
-    new-instance v0, Landroid/util/AtomicFile;
+    iput-boolean p3, p0, Le82;->c:Z
 
-    .line 26
-    .line 27
-    invoke-direct {v0, p1}, Landroid/util/AtomicFile;-><init>(Ljava/io/File;)V
-
-    .line 28
-    .line 29
-    .line 30
-    iput-object v0, p0, Le82;->a:Landroid/util/AtomicFile;
-
-    .line 31
-    .line 32
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Ljava/util/Map;
-    .locals 3
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
 
     .line 1
-    :try_start_0
-    sget-object v0, Luq1;->h:Luq1;
+    if-eq p0, p1, :cond_1
 
     .line 2
     .line 3
-    iget-object p0, p0, Le82;->a:Landroid/util/AtomicFile;
+    instance-of v0, p1, Le82;
 
     .line 4
     .line 5
-    invoke-virtual {p0}, Landroid/util/AtomicFile;->readFully()[B
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 10
-    .line 11
-    .line 12
-    sget-object v1, Lmr;->a:Ljava/nio/charset/Charset;
-
-    .line 13
-    .line 14
-    new-instance v2, Ljava/lang/String;
-
-    .line 15
-    .line 16
-    invoke-direct {v2, p0, v1}, Ljava/lang/String;-><init>([BLjava/nio/charset/Charset;)V
-
-    .line 17
-    .line 18
-    .line 19
-    invoke-virtual {v0, v2}, Luq1;->xx(Ljava/lang/String;)Ljava/util/Map;
-
-    .line 20
-    .line 21
-    .line 22
-    move-result-object p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 23
-    goto :goto_0
-
-    .line 24
-    :catchall_0
-    move-exception p0
-
-    .line 25
-    new-instance v0, Lyp1;
-
-    .line 26
-    .line 27
-    invoke-direct {v0, p0}, Lyp1;-><init>(Ljava/lang/Throwable;)V
-
-    .line 28
-    .line 29
-    .line 30
-    move-object p0, v0
-
-    .line 31
-    :goto_0
-    nop
-
-    .line 32
-    instance-of v0, p0, Lyp1;
-
-    .line 33
-    .line 34
     if-eqz v0, :cond_0
 
-    .line 35
-    .line 36
-    sget-object p0, Lab0;->c:Lab0;
+    .line 6
+    .line 7
+    check-cast p1, Le82;
 
-    .line 37
-    .line 38
+    .line 8
+    .line 9
+    iget v0, p0, Le82;->a:I
+
+    .line 10
+    .line 11
+    iget v1, p1, Le82;->a:I
+
+    .line 12
+    .line 13
+    if-ne v0, v1, :cond_0
+
+    .line 14
+    .line 15
+    iget-object v0, p0, Le82;->b:Ld82;
+
+    .line 16
+    .line 17
+    iget-object v1, p1, Le82;->b:Ld82;
+
+    .line 18
+    .line 19
+    if-ne v0, v1, :cond_0
+
+    .line 20
+    .line 21
+    iget-boolean p0, p0, Le82;->c:Z
+
+    .line 22
+    .line 23
+    iget-boolean p1, p1, Le82;->c:Z
+
+    .line 24
+    .line 25
+    if-eq p0, p1, :cond_1
+
+    .line 26
+    .line 27
     :cond_0
-    check-cast p0, Ljava/util/Map;
+    const/4 p0, 0x0
 
-    .line 39
-    .line 40
-    return-object p0
+    .line 28
+    return p0
+
+    .line 29
+    :cond_1
+    const/4 p0, 0x1
+
+    .line 30
+    return p0
 .end method
 
-.method public final b(Ljava/util/LinkedHashMap;)V
-    .locals 1
+.method public final hashCode()I
+    .locals 2
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget v0, p0, Le82;->a:I
 
     .line 2
     .line 3
-    .line 4
-    invoke-static {p1}, Luq1;->b0(Ljava/util/LinkedHashMap;)Ljava/lang/String;
+    invoke-static {v0}, Ljava/lang/Integer;->hashCode(I)I
 
+    .line 4
     .line 5
     .line 6
+    move-result v0
+
     .line 7
-    move-result-object p1
+    mul-int/lit8 v0, v0, 0x1f
 
     .line 8
-    sget-object v0, Lmr;->a:Ljava/nio/charset/Charset;
+    .line 9
+    iget-object v1, p0, Le82;->b:Ld82;
+
+    .line 10
+    .line 11
+    invoke-virtual {v1}, Ljava/lang/Object;->hashCode()I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v1
+
+    .line 15
+    add-int/2addr v1, v0
+
+    .line 16
+    mul-int/lit8 v1, v1, 0x1f
+
+    .line 17
+    .line 18
+    iget-boolean p0, p0, Le82;->c:Z
+
+    .line 19
+    .line 20
+    invoke-static {p0}, Ljava/lang/Boolean;->hashCode(Z)I
+
+    .line 21
+    .line 22
+    .line 23
+    move-result p0
+
+    .line 24
+    add-int/2addr p0, v1
+
+    .line 25
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "ThreatMark(square="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget v1, p0, Le82;->a:I
 
     .line 9
     .line 10
-    invoke-virtual {p1, v0}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     .line 11
     .line 12
     .line 13
-    move-result-object p1
+    const-string v1, ", kind="
 
     .line 14
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 16
     .line 17
-    iget-object p0, p0, Le82;->a:Landroid/util/AtomicFile;
-
     .line 18
-    .line 19
-    invoke-virtual {p0}, Landroid/util/AtomicFile;->startWrite()Ljava/io/FileOutputStream;
+    iget-object v1, p0, Le82;->b:Ld82;
 
+    .line 19
     .line 20
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
     .line 21
     .line 22
-    move-result-object v0
-
     .line 23
-    :try_start_0
-    invoke-virtual {v0, p1}, Ljava/io/FileOutputStream;->write([B)V
+    const-string v1, ", defended="
 
     .line 24
     .line 25
-    .line 26
-    invoke-virtual {p0, v0}, Landroid/util/AtomicFile;->finishWrite(Ljava/io/FileOutputStream;)V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 26
     .line 27
     .line 28
-    .line 29
-    return-void
+    const-string v1, ")"
 
+    .line 29
     .line 30
-    :catch_0
-    move-exception p1
+    iget-boolean p0, p0, Le82;->c:Z
 
     .line 31
-    invoke-virtual {p0, v0}, Landroid/util/AtomicFile;->failWrite(Ljava/io/FileOutputStream;)V
-
     .line 32
+    invoke-static {v0, p0, v1}, Lfy1;->qq(Ljava/lang/StringBuilder;ZLjava/lang/String;)Ljava/lang/String;
+
     .line 33
     .line 34
-    throw p1
+    .line 35
+    move-result-object p0
+
+    .line 36
+    return-object p0
 .end method

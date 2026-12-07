@@ -1,19 +1,19 @@
 .class public final synthetic Ljd1;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
-.implements Luj0;
+.implements Lrk0;
 
 
 # instance fields
 .field public final synthetic c:B
 
-.field public final synthetic d:Lcom/chess/assistant/home/OpeningsActivity;
+.field public final synthetic d:Lod1;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/chess/assistant/home/OpeningsActivity;B)V
+.method public synthetic constructor <init>(Lod1;B)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Ljd1;->d:Lcom/chess/assistant/home/OpeningsActivity;
+    iput-object p1, p0, Ljd1;->d:Lod1;
 
     .line 4
     .line 5
@@ -35,133 +35,211 @@
 
 
 # virtual methods
-.method public final a()Ljava/lang/Object;
-    .locals 1
+.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 4
 
     .line 1
     iget-byte v0, p0, Ljd1;->c:B
 
     .line 2
     .line 3
-    iget-object p0, p0, Ljd1;->d:Lcom/chess/assistant/home/OpeningsActivity;
+    sget-object v1, Lzb2;->a:Lzb2;
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
+    const/4 v2, 0x0
 
     .line 6
+    iget-object p0, p0, Ljd1;->d:Lod1;
+
     .line 7
     .line 8
-    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
+    check-cast p1, Ldc;
 
     .line 9
     .line 10
-    .line 11
-    sget-object p0, Lda2;->a:Lda2;
+    packed-switch v0, :pswitch_data_0
 
+    .line 11
     .line 12
     .line 13
-    return-object p0
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 14
-    :pswitch_0
-    sget v0, Lcom/chess/assistant/home/OpeningsActivity;->b1:I
-
     .line 15
     .line 16
-    invoke-virtual {p0}, Landroid/content/Context;->getAssets()Landroid/content/res/AssetManager;
+    iget-object p1, p0, Lod1;->c:Lid1;
 
     .line 17
     .line 18
-    .line 19
-    move-result-object p0
+    if-nez p1, :cond_2
 
+    .line 19
     .line 20
-    const-string v0, "openings/transpositions.tsv"
+    iget-object p0, p0, Lod1;->b:Lq8;
 
     .line 21
     .line 22
-    invoke-virtual {p0, v0}, Landroid/content/res/AssetManager;->open(Ljava/lang/String;)Ljava/io/InputStream;
+    invoke-virtual {p0}, Lq8;->b()I
 
     .line 23
     .line 24
     .line 25
-    move-result-object p0
+    move-result p1
 
     .line 26
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {p0, p1}, Ljava/util/AbstractList;->listIterator(I)Ljava/util/ListIterator;
 
     .line 27
     .line 28
     .line 29
-    return-object p0
+    move-result-object p0
 
     .line 30
-    :pswitch_1
-    sget v0, Lcom/chess/assistant/home/OpeningsActivity;->b1:I
+    :cond_0
+    invoke-interface {p0}, Ljava/util/ListIterator;->hasPrevious()Z
 
     .line 31
     .line 32
-    invoke-virtual {p0}, Landroid/content/Context;->getAssets()Landroid/content/res/AssetManager;
-
     .line 33
-    .line 34
-    .line 35
-    move-result-object p0
+    move-result p1
 
+    .line 34
+    if-eqz p1, :cond_1
+
+    .line 35
     .line 36
-    const-string v0, "openings/lines.tsv"
+    invoke-interface {p0}, Ljava/util/ListIterator;->previous()Ljava/lang/Object;
 
     .line 37
     .line 38
-    invoke-virtual {p0, v0}, Landroid/content/res/AssetManager;->open(Ljava/lang/String;)Ljava/io/InputStream;
-
     .line 39
+    move-result-object p1
+
     .line 40
+    move-object v0, p1
+
     .line 41
-    move-result-object p0
+    check-cast v0, Lid1;
 
     .line 42
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 43
+    iget-boolean v0, v0, Lid1;->a:Z
+
     .line 44
     .line 45
-    return-object p0
+    if-eqz v0, :cond_0
 
     .line 46
-    :pswitch_2
-    sget v0, Lcom/chess/assistant/home/OpeningsActivity;->b1:I
-
     .line 47
+    move-object v2, p1
+
     .line 48
-    new-instance v0, Landroid/widget/LinearLayout;
+    :cond_1
+    check-cast v2, Lid1;
 
     .line 49
     .line 50
-    invoke-direct {v0, p0}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
+    :cond_2
+    return-object v1
 
     .line 51
+    :pswitch_0
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 52
     .line 53
-    const/4 p0, 0x1
-
     .line 54
-    invoke-virtual {v0, p0}, Landroid/widget/LinearLayout;->setOrientation(I)V
+    iget-object p1, p0, Lod1;->b:Lq8;
 
     .line 55
     .line 56
-    .line 57
-    return-object v0
+    invoke-virtual {p1}, Lq8;->b()I
 
+    .line 57
     .line 58
+    .line 59
+    move-result v0
+
+    .line 60
+    invoke-virtual {p1, v0}, Ljava/util/AbstractList;->listIterator(I)Ljava/util/ListIterator;
+
+    .line 61
+    .line 62
+    .line 63
+    move-result-object p1
+
+    .line 64
+    :cond_3
+    invoke-interface {p1}, Ljava/util/ListIterator;->hasPrevious()Z
+
+    .line 65
+    .line 66
+    .line 67
+    move-result v0
+
+    .line 68
+    if-eqz v0, :cond_4
+
+    .line 69
+    .line 70
+    invoke-interface {p1}, Ljava/util/ListIterator;->previous()Ljava/lang/Object;
+
+    .line 71
+    .line 72
+    .line 73
+    move-result-object v0
+
+    .line 74
+    move-object v3, v0
+
+    .line 75
+    check-cast v3, Lid1;
+
+    .line 76
+    .line 77
+    iget-boolean v3, v3, Lid1;->a:Z
+
+    .line 78
+    .line 79
+    if-eqz v3, :cond_3
+
+    .line 80
+    .line 81
+    move-object v2, v0
+
+    .line 82
+    :cond_4
+    check-cast v2, Lid1;
+
+    .line 83
+    .line 84
+    iget-object p1, p0, Lod1;->c:Lid1;
+
+    .line 85
+    .line 86
+    if-eqz p1, :cond_5
+
+    .line 87
+    .line 88
+    invoke-virtual {p0}, Lod1;->b()V
+
+    .line 89
+    .line 90
+    .line 91
+    :cond_5
+    iput-object v2, p0, Lod1;->c:Lid1;
+
+    .line 92
+    .line 93
+    return-object v1
+
+    .line 94
     nop
 
-    .line 59
+    .line 95
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

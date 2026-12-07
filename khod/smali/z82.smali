@@ -1,91 +1,129 @@
-.class public final synthetic Lz82;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final Lz82;
+.super Lg;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
-# interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lz82;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # instance fields
-.field public final synthetic a:La92;
+.field public e:I
 
-.field public final synthetic b:Landroid/animation/ValueAnimator;
+.field public f:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(La92;Landroid/animation/ValueAnimator;)V
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    new-instance v0, Lf;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x6
+
+    .line 4
+    invoke-direct {v0, v1}, Lf;-><init>(B)V
+
+    .line 5
+    .line 6
+    .line 7
+    sput-object v0, Lz82;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, p1, p2}, Lg;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lz82;->a:La92;
+    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
 
     .line 5
     .line 6
-    iput-object p2, p0, Lz82;->b:Landroid/animation/ValueAnimator;
-
     .line 7
+    move-result p2
+
     .line 8
+    iput p2, p0, Lz82;->e:I
+
+    .line 9
+    .line 10
+    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
+
+    .line 11
+    .line 12
+    .line 13
+    move-result p1
+
+    .line 14
+    if-eqz p1, :cond_0
+
+    .line 15
+    .line 16
+    const/4 p1, 0x1
+
+    .line 17
+    goto :goto_0
+
+    .line 18
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 19
+    :goto_0
+    iput-boolean p1, p0, Lz82;->f:Z
+
+    .line 20
+    .line 21
     return-void
 .end method
 
 
 # virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
-    .locals 4
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 0
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-super {p0, p1, p2}, Lg;->writeToParcel(Landroid/os/Parcel;I)V
 
     .line 2
     .line 3
     .line 4
-    iget-object p1, p0, Lz82;->b:Landroid/animation/ValueAnimator;
+    iget p2, p0, Lz82;->e:I
 
     .line 5
     .line 6
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getCurrentPlayTime()J
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
 
     .line 7
     .line 8
     .line 9
-    move-result-wide v0
+    iget-boolean p0, p0, Lz82;->f:Z
 
     .line 10
-    const-wide/16 v2, 0x1b58
-
     .line 11
+    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
+
     .line 12
-    rem-long/2addr v0, v2
-
     .line 13
-    long-to-float p1, v0
-
     .line 14
-    const v0, 0x45dac000    # 7000.0f
-
-    .line 15
-    .line 16
-    .line 17
-    div-float/2addr p1, v0
-
-    .line 18
-    iget-object p0, p0, Lz82;->a:La92;
-
-    .line 19
-    .line 20
-    iput p1, p0, La92;->d3:F
-
-    .line 21
-    .line 22
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
-
-    .line 23
-    .line 24
-    .line 25
     return-void
 .end method

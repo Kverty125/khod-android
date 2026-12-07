@@ -1,15 +1,43 @@
 package defpackage;
 
-import com.aero.khod.R;
-import java.util.List;
+import android.view.View;
+import android.view.accessibility.AccessibilityManager;
+import com.google.android.material.behavior.HideBottomViewOnScrollBehavior;
+import com.google.android.material.behavior.HideViewOnScrollBehavior;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class fo0 {
-    public static final List a;
+public final /* synthetic */ class fo0 implements AccessibilityManager.TouchExplorationStateChangeListener {
+    public final /* synthetic */ byte a;
+    public final /* synthetic */ View b;
+    public final /* synthetic */ c20 c;
 
-    static {
-        oy.a3("help_appearance", "backup", "plans", "classroom", "reminder", "theme", "about", "discord");
-        a = oy.a3(new eo0("help_appearance", R.string.native_settings, R.string.r9_tip_help, R.drawable.ic_settings), new eo0("reminder", R.string.reminder_settings_title, R.string.reminder_settings_tip, R.drawable.ic_hint), new eo0("about", R.string.help_about, R.string.r9_tip_about, R.drawable.ic_hint), new eo0("discord", R.string.community_discord_link, R.string.community_discord_text, R.drawable.ic_discord));
+    public /* synthetic */ fo0(c20 c20Var, View view, byte b) {
+        this.a = b;
+        this.c = c20Var;
+        this.b = view;
+    }
+
+    @Override // android.view.accessibility.AccessibilityManager.TouchExplorationStateChangeListener
+    public final void onTouchExplorationStateChanged(boolean z) {
+        byte b = this.a;
+        View view = this.b;
+        c20 c20Var = this.c;
+        switch (b) {
+            case 0:
+                HideBottomViewOnScrollBehavior hideBottomViewOnScrollBehavior = (HideBottomViewOnScrollBehavior) c20Var;
+                if (z && hideBottomViewOnScrollBehavior.jj == 1) {
+                    hideBottomViewOnScrollBehavior.vv(view);
+                    break;
+                }
+                break;
+            default:
+                HideViewOnScrollBehavior hideViewOnScrollBehavior = (HideViewOnScrollBehavior) c20Var;
+                if (z && hideViewOnScrollBehavior.jj == 1) {
+                    hideViewOnScrollBehavior.ww(view);
+                    break;
+                }
+                break;
+        }
     }
 }

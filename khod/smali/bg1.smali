@@ -1,749 +1,355 @@
-.class public final Lbg1;
+.class public final synthetic Lbg1;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Lrk0;
 
 
 # instance fields
-.field public a:Ljava/lang/CharSequence;
+.field public final synthetic c:B
 
-.field public b:Landroidx/core/graphics/drawable/IconCompat;
+.field public final synthetic d:Lg00;
 
-.field public c:Ljava/lang/String;
+.field public final synthetic e:Ljava/lang/Object;
 
-.field public d:Ljava/lang/String;
-
-.field public e:Z
-
-.field public f:Z
+.field public final synthetic f:Z
 
 
 # direct methods
-.method public static a(Landroid/os/Bundle;)Lbg1;
-    .locals 6
+.method public synthetic constructor <init>(Lg00;Ljava/lang/Object;ZB)V
+    .locals 0
 
     .line 1
-    const-string v0, "icon"
+    iput-byte p4, p0, Lbg1;->c:B
 
     .line 2
     .line 3
-    invoke-virtual {p0, v0}, Landroid/os/Bundle;->getBundle(Ljava/lang/String;)Landroid/os/Bundle;
+    iput-object p1, p0, Lbg1;->d:Lg00;
 
     .line 4
     .line 5
-    .line 6
-    move-result-object v0
+    iput-object p2, p0, Lbg1;->e:Ljava/lang/Object;
 
+    .line 6
     .line 7
-    const-string v1, "name"
+    iput-boolean p3, p0, Lbg1;->f:Z
 
     .line 8
     .line 9
-    invoke-virtual {p0, v1}, Landroid/os/Bundle;->getCharSequence(Ljava/lang/String;)Ljava/lang/CharSequence;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 10
     .line 11
     .line 12
-    move-result-object v1
-
-    .line 13
-    if-eqz v0, :cond_0
-
-    .line 14
-    .line 15
-    invoke-static {v0}, Landroidx/core/graphics/drawable/IconCompat;->a(Landroid/os/Bundle;)Landroidx/core/graphics/drawable/IconCompat;
-
-    .line 16
-    .line 17
-    .line 18
-    move-result-object v0
-
-    .line 19
-    goto :goto_0
-
-    .line 20
-    :cond_0
-    const/4 v0, 0x0
-
-    .line 21
-    :goto_0
-    const-string v2, "uri"
-
-    .line 22
-    .line 23
-    invoke-virtual {p0, v2}, Landroid/os/BaseBundle;->getString(Ljava/lang/String;)Ljava/lang/String;
-
-    .line 24
-    .line 25
-    .line 26
-    move-result-object v2
-
-    .line 27
-    const-string v3, "key"
-
-    .line 28
-    .line 29
-    invoke-virtual {p0, v3}, Landroid/os/BaseBundle;->getString(Ljava/lang/String;)Ljava/lang/String;
-
-    .line 30
-    .line 31
-    .line 32
-    move-result-object v3
-
-    .line 33
-    const-string v4, "isBot"
-
-    .line 34
-    .line 35
-    invoke-virtual {p0, v4}, Landroid/os/BaseBundle;->getBoolean(Ljava/lang/String;)Z
-
-    .line 36
-    .line 37
-    .line 38
-    move-result v4
-
-    .line 39
-    const-string v5, "isImportant"
-
-    .line 40
-    .line 41
-    invoke-virtual {p0, v5}, Landroid/os/BaseBundle;->getBoolean(Ljava/lang/String;)Z
-
-    .line 42
-    .line 43
-    .line 44
-    move-result p0
-
-    .line 45
-    new-instance v5, Lbg1;
-
-    .line 46
-    .line 47
-    invoke-direct {v5}, Ljava/lang/Object;-><init>()V
-
-    .line 48
-    .line 49
-    .line 50
-    iput-object v1, v5, Lbg1;->a:Ljava/lang/CharSequence;
-
-    .line 51
-    .line 52
-    iput-object v0, v5, Lbg1;->b:Landroidx/core/graphics/drawable/IconCompat;
-
-    .line 53
-    .line 54
-    iput-object v2, v5, Lbg1;->c:Ljava/lang/String;
-
-    .line 55
-    .line 56
-    iput-object v3, v5, Lbg1;->d:Ljava/lang/String;
-
-    .line 57
-    .line 58
-    iput-boolean v4, v5, Lbg1;->e:Z
-
-    .line 59
-    .line 60
-    iput-boolean p0, v5, Lbg1;->f:Z
-
-    .line 61
-    .line 62
-    return-object v5
+    return-void
 .end method
 
 
 # virtual methods
-.method public final b()Landroid/os/Bundle;
-    .locals 6
+.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 11
 
     .line 1
-    new-instance v0, Landroid/os/Bundle;
+    iget-byte v0, p0, Lbg1;->c:B
 
     .line 2
     .line 3
-    invoke-direct {v0}, Landroid/os/Bundle;-><init>()V
+    sget-object v1, Lzb2;->a:Lzb2;
 
     .line 4
     .line 5
+    iget-boolean v2, p0, Lbg1;->f:Z
+
     .line 6
-    const-string v1, "name"
-
     .line 7
+    iget-object v3, p0, Lbg1;->e:Ljava/lang/Object;
+
     .line 8
-    iget-object v2, p0, Lbg1;->a:Ljava/lang/CharSequence;
-
     .line 9
-    .line 10
-    invoke-virtual {v0, v1, v2}, Landroid/os/Bundle;->putCharSequence(Ljava/lang/String;Ljava/lang/CharSequence;)V
+    iget-object p0, p0, Lbg1;->d:Lg00;
 
+    .line 10
     .line 11
+    packed-switch v0, :pswitch_data_0
+
     .line 12
     .line 13
-    iget-object v1, p0, Lbg1;->b:Landroidx/core/graphics/drawable/IconCompat;
-
     .line 14
-    .line 15
-    const/4 v2, 0x0
+    check-cast v3, Lgi;
 
+    .line 15
     .line 16
-    if-eqz v1, :cond_2
+    check-cast p1, Landroid/view/View;
 
     .line 17
     .line 18
-    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 19
     .line 20
     .line 21
-    new-instance v3, Landroid/os/Bundle;
+    sget-object p1, Li41;->a:Li41;
 
     .line 22
     .line 23
-    invoke-direct {v3}, Landroid/os/Bundle;-><init>()V
+    invoke-static {}, Li41;->e()V
 
     .line 24
     .line 25
     .line 26
-    iget v4, v1, Landroidx/core/graphics/drawable/IconCompat;->a:I
+    sget-object p1, Lhi;->a:Ljava/util/List;
 
     .line 27
     .line 28
-    const-string v5, "obj"
+    iget-object p0, p0, Lg00;->e:Ljava/lang/Object;
 
     .line 29
     .line 30
-    packed-switch v4, :pswitch_data_0
+    check-cast p0, Landroid/content/SharedPreferences;
 
     .line 31
     .line 32
-    .line 33
-    :pswitch_0
-    const-string p0, "Invalid icon"
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 33
     .line 34
     .line 35
-    invoke-static {p0}, Le40;->qq(Ljava/lang/String;)V
+    xor-int/lit8 v2, v2, 0x1
 
     .line 36
     .line 37
+    invoke-static {p0, v3, v2}, Lhi;->f(Landroid/content/SharedPreferences;Lgi;Z)V
+
     .line 38
-    return-object v2
-
     .line 39
-    :pswitch_1
-    iget-object v2, v1, Landroidx/core/graphics/drawable/IconCompat;->b:Ljava/lang/Object;
-
     .line 40
+    return-object v1
+
     .line 41
-    check-cast v2, [B
+    :pswitch_0
+    check-cast v3, Lm62;
 
     .line 42
     .line 43
-    invoke-virtual {v3, v5, v2}, Landroid/os/Bundle;->putByteArray(Ljava/lang/String;[B)V
+    check-cast p1, Landroid/view/View;
 
     .line 44
     .line 45
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 46
-    goto :goto_0
-
     .line 47
-    :pswitch_2
-    iget-object v2, v1, Landroidx/core/graphics/drawable/IconCompat;->b:Ljava/lang/Object;
-
     .line 48
+    iget-boolean p1, v3, Lm62;->b:Z
+
     .line 49
-    check-cast v2, Ljava/lang/String;
-
     .line 50
-    .line 51
-    invoke-virtual {v3, v5, v2}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+    xor-int/lit8 p1, p1, 0x1
 
+    .line 51
     .line 52
+    const-string v0, "hideSuggestions"
+
     .line 53
     .line 54
-    goto :goto_0
+    invoke-virtual {p0, v0, p1, v2}, Lg00;->h(Ljava/lang/String;ZZ)V
 
     .line 55
-    :pswitch_3
-    iget-object v2, v1, Landroidx/core/graphics/drawable/IconCompat;->b:Ljava/lang/Object;
-
     .line 56
     .line 57
-    check-cast v2, Landroid/graphics/Bitmap;
+    return-object v1
 
     .line 58
-    .line 59
-    invoke-virtual {v3, v5, v2}, Landroid/os/Bundle;->putParcelable(Ljava/lang/String;Landroid/os/Parcelable;)V
+    :pswitch_1
+    check-cast v3, Lm62;
 
+    .line 59
     .line 60
+    check-cast p1, Landroid/view/View;
+
     .line 61
     .line 62
-    goto :goto_0
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 63
-    :pswitch_4
-    iget-object v2, v1, Landroidx/core/graphics/drawable/IconCompat;->b:Ljava/lang/Object;
-
     .line 64
     .line 65
-    check-cast v2, Landroid/os/Parcelable;
+    iget-boolean p1, v3, Lm62;->e:Z
 
     .line 66
     .line 67
-    invoke-virtual {v3, v5, v2}, Landroid/os/Bundle;->putParcelable(Ljava/lang/String;Landroid/os/Parcelable;)V
+    xor-int/lit8 p1, p1, 0x1
 
     .line 68
     .line 69
+    const-string v0, "analyzeMoves"
+
     .line 70
-    :goto_0
-    const-string v2, "type"
-
     .line 71
-    .line 72
-    iget v4, v1, Landroidx/core/graphics/drawable/IconCompat;->a:I
+    invoke-virtual {p0, v0, p1, v2}, Lg00;->h(Ljava/lang/String;ZZ)V
 
+    .line 72
     .line 73
     .line 74
-    invoke-virtual {v3, v2, v4}, Landroid/os/BaseBundle;->putInt(Ljava/lang/String;I)V
+    return-object v1
 
     .line 75
+    :pswitch_2
+    check-cast v3, Lm62;
+
     .line 76
     .line 77
-    const-string v2, "int1"
+    check-cast p1, Landroid/view/View;
 
     .line 78
     .line 79
-    iget v4, v1, Landroidx/core/graphics/drawable/IconCompat;->e:I
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 80
     .line 81
-    invoke-virtual {v3, v2, v4}, Landroid/os/BaseBundle;->putInt(Ljava/lang/String;I)V
-
     .line 82
+    iget-object v0, p0, Lg00;->d:Ljava/lang/Object;
+
     .line 83
     .line 84
-    const-string v2, "int2"
+    check-cast v0, Loh2;
 
     .line 85
     .line 86
-    iget v4, v1, Landroidx/core/graphics/drawable/IconCompat;->f:I
+    iget-object v4, p0, Lg00;->c:Ljava/lang/Object;
 
     .line 87
     .line 88
-    invoke-virtual {v3, v2, v4}, Landroid/os/BaseBundle;->putInt(Ljava/lang/String;I)V
+    move-object v6, v4
 
     .line 89
+    check-cast v6, Landroid/view/ContextThemeWrapper;
+
     .line 90
     .line 91
-    const-string v2, "string1"
+    invoke-virtual {v0}, Loh2;->f()Z
 
     .line 92
     .line 93
-    iget-object v4, v1, Landroidx/core/graphics/drawable/IconCompat;->jj:Ljava/lang/String;
-
     .line 94
+    move-result v4
+
     .line 95
-    invoke-virtual {v3, v2, v4}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+    const-string v7, "autoPlay"
 
     .line 96
     .line 97
+    if-nez v4, :cond_0
+
     .line 98
-    iget-object v2, v1, Landroidx/core/graphics/drawable/IconCompat;->g:Landroid/content/res/ColorStateList;
-
     .line 99
+    sget-object v5, Li41;->a:Li41;
+
     .line 100
-    if-eqz v2, :cond_0
-
     .line 101
-    .line 102
-    const-string v4, "tint_list"
+    sget-object v8, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
 
+    .line 102
     .line 103
+    const/4 v9, 0x0
+
     .line 104
-    invoke-virtual {v3, v4, v2}, Landroid/os/Bundle;->putParcelable(Ljava/lang/String;Landroid/os/Parcelable;)V
+    const/16 v10, 0x10
 
     .line 105
     .line 106
-    .line 107
-    :cond_0
-    iget-object v1, v1, Landroidx/core/graphics/drawable/IconCompat;->h:Landroid/graphics/PorterDuff$Mode;
+    invoke-static/range {v5 .. v10}, Li41;->c(Li41;Landroid/content/Context;Ljava/lang/String;Ljava/lang/Object;II)V
 
+    .line 107
     .line 108
     .line 109
-    sget-object v2, Landroidx/core/graphics/drawable/IconCompat;->kk:Landroid/graphics/PorterDuff$Mode;
+    const p0, 0x7f12058e
 
     .line 110
     .line 111
-    if-eq v1, v2, :cond_1
-
     .line 112
-    .line 113
-    const-string v2, "tint_mode"
+    invoke-virtual {v6, p0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
+    .line 113
     .line 114
     .line 115
-    invoke-virtual {v1}, Ljava/lang/Enum;->name()Ljava/lang/String;
+    move-result-object p0
 
     .line 116
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 117
     .line 118
-    move-result-object v1
-
     .line 119
-    invoke-virtual {v3, v2, v1}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v0, p1, p0}, Loh2;->ii(Landroid/view/View;Ljava/lang/String;)V
 
     .line 120
     .line 121
     .line 122
-    :cond_1
-    move-object v2, v3
+    goto :goto_0
 
     .line 123
-    :cond_2
-    const-string v1, "icon"
+    :cond_0
+    iget-boolean p1, v3, Lm62;->c:Z
 
     .line 124
     .line 125
-    invoke-virtual {v0, v1, v2}, Landroid/os/Bundle;->putBundle(Ljava/lang/String;Landroid/os/Bundle;)V
+    xor-int/lit8 p1, p1, 0x1
 
     .line 126
     .line 127
-    .line 128
-    const-string v1, "uri"
+    invoke-virtual {p0, v7, p1, v2}, Lg00;->h(Ljava/lang/String;ZZ)V
 
+    .line 128
     .line 129
     .line 130
-    iget-object v2, p0, Lbg1;->c:Ljava/lang/String;
+    :goto_0
+    return-object v1
 
     .line 131
-    .line 132
-    invoke-virtual {v0, v1, v2}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+    :pswitch_3
+    check-cast v3, Lm62;
 
+    .line 132
     .line 133
+    check-cast p1, Landroid/view/View;
+
     .line 134
     .line 135
-    const-string v1, "key"
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 136
     .line 137
-    iget-object v2, p0, Lbg1;->d:Ljava/lang/String;
-
     .line 138
-    .line 139
-    invoke-virtual {v0, v1, v2}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+    iget-boolean p1, v3, Lm62;->a:Z
 
+    .line 139
     .line 140
+    xor-int/lit8 p1, p1, 0x1
+
     .line 141
     .line 142
-    const-string v1, "isBot"
+    const-string v0, "showArrows"
 
     .line 143
     .line 144
-    iget-boolean v2, p0, Lbg1;->e:Z
+    invoke-virtual {p0, v0, p1, v2}, Lg00;->h(Ljava/lang/String;ZZ)V
 
     .line 145
     .line 146
-    invoke-virtual {v0, v1, v2}, Landroid/os/BaseBundle;->putBoolean(Ljava/lang/String;Z)V
-
     .line 147
+    return-object v1
+
     .line 148
+    nop
+
     .line 149
-    const-string v1, "isImportant"
-
-    .line 150
-    .line 151
-    iget-boolean p0, p0, Lbg1;->f:Z
-
-    .line 152
-    .line 153
-    invoke-virtual {v0, v1, p0}, Landroid/os/BaseBundle;->putBoolean(Ljava/lang/String;Z)V
-
-    .line 154
-    .line 155
-    .line 156
-    return-object v0
-
-    .line 157
     :pswitch_data_0
-    .packed-switch -0x1
-        :pswitch_4
-        :pswitch_0
+    .packed-switch 0x0
         :pswitch_3
         :pswitch_2
         :pswitch_1
-        :pswitch_2
-        :pswitch_3
-        :pswitch_2
+        :pswitch_0
     .end packed-switch
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 3
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    if-nez p1, :cond_0
-
-    .line 3
-    .line 4
-    return v0
-
-    .line 5
-    :cond_0
-    instance-of v1, p1, Lbg1;
-
-    .line 6
-    .line 7
-    if-nez v1, :cond_1
-
-    .line 8
-    .line 9
-    return v0
-
-    .line 10
-    :cond_1
-    check-cast p1, Lbg1;
-
-    .line 11
-    .line 12
-    iget-object v1, p0, Lbg1;->d:Ljava/lang/String;
-
-    .line 13
-    .line 14
-    iget-object v2, p1, Lbg1;->d:Ljava/lang/String;
-
-    .line 15
-    .line 16
-    if-nez v1, :cond_3
-
-    .line 17
-    .line 18
-    if-nez v2, :cond_3
-
-    .line 19
-    .line 20
-    iget-object v1, p0, Lbg1;->a:Ljava/lang/CharSequence;
-
-    .line 21
-    .line 22
-    invoke-static {v1}, Ljava/util/Objects;->toString(Ljava/lang/Object;)Ljava/lang/String;
-
-    .line 23
-    .line 24
-    .line 25
-    move-result-object v1
-
-    .line 26
-    iget-object v2, p1, Lbg1;->a:Ljava/lang/CharSequence;
-
-    .line 27
-    .line 28
-    invoke-static {v2}, Ljava/util/Objects;->toString(Ljava/lang/Object;)Ljava/lang/String;
-
-    .line 29
-    .line 30
-    .line 31
-    move-result-object v2
-
-    .line 32
-    invoke-static {v1, v2}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 33
-    .line 34
-    .line 35
-    move-result v1
-
-    .line 36
-    if-eqz v1, :cond_2
-
-    .line 37
-    .line 38
-    iget-object v1, p0, Lbg1;->c:Ljava/lang/String;
-
-    .line 39
-    .line 40
-    iget-object v2, p1, Lbg1;->c:Ljava/lang/String;
-
-    .line 41
-    .line 42
-    invoke-static {v1, v2}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 43
-    .line 44
-    .line 45
-    move-result v1
-
-    .line 46
-    if-eqz v1, :cond_2
-
-    .line 47
-    .line 48
-    iget-boolean v1, p0, Lbg1;->e:Z
-
-    .line 49
-    .line 50
-    invoke-static {v1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    .line 51
-    .line 52
-    .line 53
-    move-result-object v1
-
-    .line 54
-    iget-boolean v2, p1, Lbg1;->e:Z
-
-    .line 55
-    .line 56
-    invoke-static {v2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    .line 57
-    .line 58
-    .line 59
-    move-result-object v2
-
-    .line 60
-    invoke-virtual {v1, v2}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    .line 61
-    .line 62
-    .line 63
-    move-result v1
-
-    .line 64
-    if-eqz v1, :cond_2
-
-    .line 65
-    .line 66
-    iget-boolean p0, p0, Lbg1;->f:Z
-
-    .line 67
-    .line 68
-    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    .line 69
-    .line 70
-    .line 71
-    move-result-object p0
-
-    .line 72
-    iget-boolean p1, p1, Lbg1;->f:Z
-
-    .line 73
-    .line 74
-    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    .line 75
-    .line 76
-    .line 77
-    move-result-object p1
-
-    .line 78
-    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    .line 79
-    .line 80
-    .line 81
-    move-result p0
-
-    .line 82
-    if-eqz p0, :cond_2
-
-    .line 83
-    .line 84
-    const/4 p0, 0x1
-
-    .line 85
-    return p0
-
-    .line 86
-    :cond_2
-    return v0
-
-    .line 87
-    :cond_3
-    invoke-static {v1, v2}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 88
-    .line 89
-    .line 90
-    move-result p0
-
-    .line 91
-    return p0
-.end method
-
-.method public final hashCode()I
-    .locals 3
-
-    .line 1
-    iget-object v0, p0, Lbg1;->d:Ljava/lang/String;
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
-
-    .line 6
-    .line 7
-    .line 8
-    move-result p0
-
-    .line 9
-    return p0
-
-    .line 10
-    :cond_0
-    iget-object v0, p0, Lbg1;->a:Ljava/lang/CharSequence;
-
-    .line 11
-    .line 12
-    iget-object v1, p0, Lbg1;->c:Ljava/lang/String;
-
-    .line 13
-    .line 14
-    iget-boolean v2, p0, Lbg1;->e:Z
-
-    .line 15
-    .line 16
-    invoke-static {v2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object v2
-
-    .line 20
-    iget-boolean p0, p0, Lbg1;->f:Z
-
-    .line 21
-    .line 22
-    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    .line 23
-    .line 24
-    .line 25
-    move-result-object p0
-
-    .line 26
-    filled-new-array {v0, v1, v2, p0}, [Ljava/lang/Object;
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-object p0
-
-    .line 30
-    invoke-static {p0}, Ljava/util/Objects;->hash([Ljava/lang/Object;)I
-
-    .line 31
-    .line 32
-    .line 33
-    move-result p0
-
-    .line 34
-    return p0
 .end method

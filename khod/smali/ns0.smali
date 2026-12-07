@@ -1,161 +1,104 @@
-.class public final synthetic Lns0;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Landroid/content/DialogInterface$OnClickListener;
+.class public final Lns0;
+.super Ljava/io/OutputStream;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final synthetic c:B
-
-.field public final synthetic d:Lcom/chess/assistant/play/LibraryActivity;
-
-.field public final synthetic e:Lss0;
-
-
-# direct methods
-.method public synthetic constructor <init>(Lcom/chess/assistant/play/LibraryActivity;Lss0;B)V
-    .locals 0
-
-    .line 1
-    iput-byte p3, p0, Lns0;->c:B
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Lns0;->d:Lcom/chess/assistant/play/LibraryActivity;
-
-    .line 4
-    .line 5
-    iput-object p2, p0, Lns0;->e:Lss0;
-
-    .line 6
-    .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 8
-    .line 9
-    .line 10
-    return-void
-.end method
+.field public c:J
 
 
 # virtual methods
-.method public final onClick(Landroid/content/DialogInterface;I)V
+.method public final write(I)V
     .locals 4
 
+    .line 28
+    iget-wide v0, p0, Lns0;->c:J
+
+    const-wide/16 v2, 0x1
+
+    add-long/2addr v0, v2
+
+    iput-wide v0, p0, Lns0;->c:J
+
+    return-void
+.end method
+
+.method public final write([B)V
+    .locals 4
+
+    .line 27
+    iget-wide v0, p0, Lns0;->c:J
+
+    array-length p1, p1
+
+    int-to-long v2, p1
+
+    add-long/2addr v0, v2
+
+    iput-wide v0, p0, Lns0;->c:J
+
+    return-void
+.end method
+
+.method public final write([BII)V
+    .locals 2
+
     .line 1
-    iget-byte p1, p0, Lns0;->c:B
+    if-ltz p2, :cond_0
 
     .line 2
     .line 3
-    const/4 p2, 0x3
+    array-length v0, p1
 
     .line 4
-    const/16 v0, 0xd
+    if-gt p2, v0, :cond_0
 
     .line 5
     .line 6
-    const/4 v1, 0x0
+    if-ltz p3, :cond_0
 
     .line 7
-    iget-object v2, p0, Lns0;->e:Lss0;
-
     .line 8
+    add-int/2addr p2, p3
+
     .line 9
-    iget-object p0, p0, Lns0;->d:Lcom/chess/assistant/play/LibraryActivity;
+    array-length p1, p1
 
     .line 10
-    .line 11
-    packed-switch p1, :pswitch_data_0
+    if-gt p2, p1, :cond_0
 
+    .line 11
     .line 12
+    if-ltz p2, :cond_0
+
     .line 13
     .line 14
-    iget-object p1, v2, Lss0;->a:Ljava/util/ArrayList;
+    iget-wide p1, p0, Lns0;->c:J
 
     .line 15
     .line 16
-    iget-object v2, v2, Lss0;->b:Ljava/util/ArrayList;
+    int-to-long v0, p3
 
     .line 17
+    add-long/2addr p1, v0
+
     .line 18
-    invoke-static {p1, v2}, Lny;->y(Ljava/util/Collection;Ljava/lang/Iterable;)Ljava/util/ArrayList;
+    iput-wide p1, p0, Lns0;->c:J
 
     .line 19
     .line 20
+    return-void
+
     .line 21
-    move-result-object p1
+    :cond_0
+    new-instance p0, Ljava/lang/IndexOutOfBoundsException;
 
     .line 22
-    sget v2, Lcom/chess/assistant/play/LibraryActivity;->f3:I
-
     .line 23
-    .line 24
-    invoke-static {p0}, Liq0;->ss(Ltt0;)Lnt0;
+    invoke-direct {p0}, Ljava/lang/IndexOutOfBoundsException;-><init>()V
 
+    .line 24
     .line 25
     .line 26
-    .line 27
-    move-result-object v2
-
-    .line 28
-    new-instance v3, Lfe;
-
-    .line 29
-    .line 30
-    invoke-direct {v3, p0, p1, v1, v0}, Lfe;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lm10;B)V
-
-    .line 31
-    .line 32
-    .line 33
-    invoke-static {v2, v1, v3, p2}, Lsh2;->b1(Ln20;Li20;Ljk0;I)Lhx1;
-
-    .line 34
-    .line 35
-    .line 36
-    return-void
-
-    .line 37
-    :pswitch_0
-    iget-object p1, v2, Lss0;->a:Ljava/util/ArrayList;
-
-    .line 38
-    .line 39
-    sget v2, Lcom/chess/assistant/play/LibraryActivity;->f3:I
-
-    .line 40
-    .line 41
-    invoke-static {p0}, Liq0;->ss(Ltt0;)Lnt0;
-
-    .line 42
-    .line 43
-    .line 44
-    move-result-object v2
-
-    .line 45
-    new-instance v3, Lfe;
-
-    .line 46
-    .line 47
-    invoke-direct {v3, p0, p1, v1, v0}, Lfe;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lm10;B)V
-
-    .line 48
-    .line 49
-    .line 50
-    invoke-static {v2, v1, v3, p2}, Lsh2;->b1(Ln20;Li20;Ljk0;I)Lhx1;
-
-    .line 51
-    .line 52
-    .line 53
-    return-void
-
-    .line 54
-    nop
-
-    .line 55
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    throw p0
 .end method

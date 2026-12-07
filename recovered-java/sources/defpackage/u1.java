@@ -19,7 +19,7 @@ import androidx.core.widget.NestedScrollView;
 import com.aero.khod.R;
 import java.lang.ref.WeakReference;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class u1 {
     public final Context a;
@@ -62,7 +62,7 @@ public final class u1 {
         s1 s1Var = new s1();
         s1Var.a = new WeakReference(w1Var);
         this.b0 = s1Var;
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(null, nm1.e, R.attr.alertDialogStyle, 0);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(null, do1.e, R.attr.alertDialogStyle, 0);
         this.zz = typedArrayObtainStyledAttributes.getResourceId(0, 0);
         typedArrayObtainStyledAttributes.getResourceId(2, 0);
         this.a0 = typedArrayObtainStyledAttributes.getResourceId(4, 0);
@@ -121,7 +121,7 @@ public final class u1 {
             this.mm = charSequence;
             this.nn = messageObtainMessage;
         } else if (i != -1) {
-            e40.qq("Button does not exist");
+            m40.qq("Button does not exist");
         } else {
             this.jj = charSequence;
             this.kk = messageObtainMessage;

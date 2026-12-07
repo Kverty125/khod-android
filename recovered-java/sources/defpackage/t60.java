@@ -1,56 +1,36 @@
 package defpackage;
 
-import android.content.Context;
+import java.util.concurrent.Executor;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class t60 {
-    public static final qo1 a = new qo1("[\\s\\p{Z}\\p{Cc}]+");
-    public static final qo1 b = new qo1("[\u061c\u200e\u200f\u202a-\u202e\u2066-\u2069]");
+public final class t60 implements Executor {
+    public static final t60 c;
+    public static final /* synthetic */ t60[] d;
 
-    public static String a(String str) {
-        if (str == null) {
-            return null;
-        }
-        CharSequence charSequenceSubSequence = "";
-        String string = my1.M(a.f(b.f(str, ""), " ")).toString();
-        if (string == null) {
-            return null;
-        }
-        String strH = my1.H(string, 40);
-        int length = strH.length() - 1;
-        if (length >= 0) {
-            while (true) {
-                int i = length - 1;
-                char cCharAt = strH.charAt(length);
-                if (!lr.xx(cCharAt) && !Character.isHighSurrogate(cCharAt)) {
-                    charSequenceSubSequence = strH.subSequence(0, length + 1);
-                    break;
-                }
-                if (i < 0) {
-                    break;
-                }
-                length = i;
-            }
-        }
-        String string2 = charSequenceSubSequence.toString();
-        if (string2 == null || string2.length() <= 0) {
-            return null;
-        }
-        return string2;
+    static {
+        t60 t60Var = new t60("INSTANCE", 0);
+        c = t60Var;
+        d = new t60[]{t60Var};
     }
 
-    public static String b(Context context) {
-        context.getClass();
-        return context.getSharedPreferences("display_name", 0).getString("name", null);
+    public static t60 valueOf(String str) {
+        return (t60) Enum.valueOf(t60.class, str);
     }
 
-    public static void c(Context context, String str) {
-        context.getClass();
-        context.getSharedPreferences("display_name", 0).edit().putString("name", a(str)).putBoolean("first_prompt_pending", false).apply();
+    public static t60[] values() {
+        return (t60[]) d.clone();
     }
 
-    public static void d(Context context, boolean z) {
-        context.getSharedPreferences("display_name", 0).edit().putBoolean("rank_opt_out", z).apply();
+    @Override // java.util.concurrent.Executor
+    public final void execute(Runnable runnable) {
+        runnable.run();
+    }
+
+    @Override // java.lang.Enum
+    public final String toString() {
+        return "DirectExecutor";
     }
 }

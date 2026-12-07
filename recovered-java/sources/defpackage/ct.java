@@ -1,26 +1,22 @@
 package defpackage;
 
-import android.content.Context;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ct extends n10 {
-    public Context f;
-    public ip0 g;
-    public /* synthetic */ Object h;
-    public final /* synthetic */ et ii;
-    public int jj;
+public final class ct extends t10 {
+    public /* synthetic */ Object f;
+    public final /* synthetic */ rn0 g;
+    public int h;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ct(et etVar, n10 n10Var) {
-        super(n10Var);
-        this.ii = etVar;
+    public ct(rn0 rn0Var, t10 t10Var) {
+        super(t10Var);
+        this.g = rn0Var;
     }
 
     @Override // defpackage.gd
     public final Object kk(Object obj) {
-        this.h = obj;
-        this.jj |= Integer.MIN_VALUE;
-        return this.ii.b(null, this);
+        this.f = obj;
+        this.h |= Integer.MIN_VALUE;
+        return this.g.pp(null, this);
     }
 }

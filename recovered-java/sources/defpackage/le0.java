@@ -1,180 +1,161 @@
 package defpackage;
 
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.Iterator;
+import android.content.Context;
+import com.aero.khod.R;
 import java.util.List;
+import java.util.concurrent.CancellationException;
+import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class le0 {
-    public final nd0 a;
-    public final vv0 b;
-    public final int c;
-    public final int d;
-    public int e;
-    public int f;
-    public int g;
+public final class le0 extends f32 implements vk0 {
+    public final /* synthetic */ byte g = 0;
     public boolean h;
+    public final /* synthetic */ long ii;
+    public final /* synthetic */ String jj;
+    public final /* synthetic */ Object kk;
+    public final /* synthetic */ Object ll;
+    public final /* synthetic */ Object mm;
 
-    public le0(nd0 nd0Var) {
-        nd0Var.getClass();
-        this.a = nd0Var;
-        vv0 vv0VarA = nd0Var.a();
-        this.b = vv0VarA;
-        this.c = vv0VarA.a().size();
-        this.d = vv0VarA.ii();
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public le0(re0 re0Var, c40 c40Var, Context context, long j, String str, s10 s10Var) {
+        super(2, s10Var);
+        this.kk = re0Var;
+        this.ll = c40Var;
+        this.mm = context;
+        this.ii = j;
+        this.jj = str;
     }
 
-    public final ke0 a(String str) {
-        boolean zB;
-        b80 b80VarKk;
-        str.getClass();
-        if (c()) {
-            return ke0.f;
+    @Override // defpackage.vk0
+    public final Object g(Object obj, Object obj2) {
+        byte b = this.g;
+        zb2 zb2Var = zb2.a;
+        v20 v20Var = (v20) obj;
+        s10 s10Var = (s10) obj2;
+        switch (b) {
+            case 0:
+                break;
         }
-        vv0 vv0Var = this.b;
-        List listE = vv0Var.e();
-        if (!listE.isEmpty()) {
-            Iterator it = listE.iterator();
-            while (it.hasNext()) {
-                if (jq0.b(((wv0) it.next()).a, str)) {
-                    nd0 nd0Var = this.a;
-                    List list = nd0Var.ii;
-                    List list2 = nd0Var.ii;
-                    String str2 = (String) list.get(this.e);
-                    if (str.equals(str2)) {
-                        zB = true;
-                    } else {
-                        zB = false;
-                        if (vv0Var instanceof tv0) {
-                            tv0 tv0Var = (tv0) vv0Var;
-                            b80 b80VarKk2 = tv0Var.kk(str);
-                            if (b80VarKk2 != null && (b80VarKk = tv0Var.kk(str2)) != null) {
-                                zB = Arrays.equals(tv0Var.mm().kk(b80VarKk2).b, tv0Var.mm().kk(b80VarKk).b);
-                            }
-                        } else if (vv0Var instanceof ov0) {
-                            ov0 ov0Var = (ov0) vv0Var;
-                            if (ov0Var.g(str)) {
-                                xv0 result = ov0Var.getResult();
-                                zB = jq0.b(result != null ? result.b : null, "checkmate");
-                                ov0Var.f();
-                            }
-                        }
+        return ((le0) jj(s10Var, v20Var)).kk(zb2Var);
+    }
+
+    @Override // defpackage.gd
+    public final s10 jj(s10 s10Var, Object obj) {
+        byte b = this.g;
+        Object obj2 = this.mm;
+        Object obj3 = this.ll;
+        Object obj4 = this.kk;
+        switch (b) {
+            case 0:
+                return new le0((re0) obj4, (c40) obj3, (Context) obj2, this.ii, this.jj, s10Var);
+            default:
+                return new le0((u22) obj4, this.ii, this.jj, (JSONObject) obj3, (String) obj2, s10Var);
+        }
+    }
+
+    @Override // defpackage.gd
+    public final Object kk(Object obj) throws Throwable {
+        Object objE3;
+        Integer num;
+        Object objG0;
+        byte b = this.g;
+        zb2 zb2Var = zb2.a;
+        Object obj2 = this.mm;
+        w20 w20Var = w20.c;
+        Object obj3 = this.kk;
+        Object obj4 = this.ll;
+        switch (b) {
+            case 0:
+                c40 c40Var = (c40) obj4;
+                boolean z = this.h;
+                if (!z) {
+                    jk2.h3(obj);
+                    x40 x40Var = y60.b;
+                    j40 j40Var = new j40((Context) obj2, this.ii, c40Var, this.jj, (s10) null);
+                    this.h = true;
+                    objE3 = wr.e3(x40Var, j40Var, this);
+                    if (objE3 == w20Var) {
+                        return w20Var;
                     }
-                    if (!zB) {
-                        this.f++;
-                        return ke0.c;
-                    }
-                    if (!vv0Var.g(str)) {
-                        e40.f("Check failed.");
+                } else {
+                    if (!z) {
+                        m40.f("call to 'resume' before 'invoke' with coroutine");
                         return null;
                     }
-                    this.e++;
-                    if (vv0Var instanceof ov0) {
-                        xv0 result2 = ((ov0) vv0Var).getResult();
-                        if (jq0.b(result2 != null ? result2.b : null, "checkmate")) {
-                            this.e = list2.size();
+                    jk2.h3(obj);
+                    objE3 = obj;
+                }
+                Object obj5 = ((pr1) objE3).c;
+                a40 a40Var = (a40) (obj5 instanceof or1 ? null : obj5);
+                re0 re0Var = (re0) obj3;
+                boolean z2 = a40Var != null;
+                int iIntValue = (a40Var == null || (num = a40Var.d) == null) ? 0 : num.intValue();
+                int i = a40Var != null ? a40Var.b : 0;
+                long j = c40Var.b;
+                yg1 yg1Var = new yg1("target", "daily_result");
+                yg1 yg1Var2 = new yg1("ok", Boolean.valueOf(z2));
+                yg1 yg1Var3 = new yg1("rank", Integer.valueOf(v41.jj(iIntValue, 0, 999999)));
+                yg1 yg1Var4 = new yg1("total", Integer.valueOf(v41.jj(i, 0, 999999)));
+                if (j < 0) {
+                    j = 0;
+                }
+                long j2 = (j + 500) / 1000;
+                if (j2 > 3600) {
+                    j2 = 3600;
+                }
+                re0Var.ss(uy.h3(yg1Var, yg1Var2, yg1Var3, yg1Var4, new yg1("sec", Integer.valueOf((int) j2))));
+                return zb2Var;
+            default:
+                JSONObject jSONObject = (JSONObject) obj4;
+                u22 u22Var = (u22) obj3;
+                boolean z3 = this.h;
+                try {
+                    if (!z3) {
+                        jk2.h3(obj);
+                        ph2 ph2Var = u22Var.d;
+                        JSONObject jSONObjectPut = new JSONObject().put("seq", this.ii).put("emoji", this.jj);
+                        this.h = true;
+                        objG0 = ph2Var.g0("reactions", jSONObjectPut, this);
+                        if (objG0 == w20Var) {
+                            return w20Var;
                         }
-                    }
-                    if (this.e < list2.size()) {
-                        if (!vv0Var.g((String) list2.get(this.e))) {
-                            e40.h("Scripted reply ", list2.get(this.e), " is illegal");
+                    } else {
+                        if (!z3) {
+                            m40.f("call to 'resume' before 'invoke' with coroutine");
                             return null;
                         }
-                        this.e++;
+                        jk2.h3(obj);
+                        objG0 = obj;
                     }
-                    return c() ? ke0.f : ke0.e;
+                    String strOptString = ((JSONObject) objG0).optString("emoji", "");
+                    if (et.b(jSONObject, "player").equals(strOptString)) {
+                        return zb2Var;
+                    }
+                    strOptString.getClass();
+                    et.c(jSONObject, "player", strOptString);
+                    u22Var.h();
+                    return zb2Var;
+                } catch (CancellationException e) {
+                    throw e;
+                } catch (Exception e2) {
+                    List list = et.a;
+                    et.c(jSONObject, "player", (String) obj2);
+                    u22Var.h();
+                    xs xsVar = e2 instanceof xs ? (xs) e2 : null;
+                    u22Var.d(yq0.a(xsVar != null ? xsVar.c : null, "rate_limit") ? R.string.chat_rate_error : R.string.chat_connection_error);
+                    return zb2Var;
                 }
-            }
-        }
-        return ke0.d;
-    }
-
-    public final boolean b() {
-        return c() && this.f == 0 && this.g == 0 && !this.h;
-    }
-
-    public final boolean c() {
-        return this.e >= this.a.ii.size();
-    }
-
-    public final Integer d() {
-        Object next;
-        if (!c()) {
-            this.g++;
-            Iterator it = this.b.e().iterator();
-            do {
-                if (!it.hasNext()) {
-                    next = null;
-                    break;
-                }
-                next = it.next();
-            } while (!jq0.b(((wv0) next).a, this.a.ii.get(this.e)));
-            wv0 wv0Var = (wv0) next;
-            if (wv0Var != null) {
-                return Integer.valueOf(wv0Var.a());
-            }
-        }
-        return null;
-    }
-
-    public final void e(int i, int i2, int i3) {
-        if (this.e != 0 || this.f != 0 || this.g != 0) {
-            e40.qq("only a fresh try can be resumed");
-            return;
-        }
-        nd0 nd0Var = this.a;
-        List list = nd0Var.ii;
-        List list2 = nd0Var.ii;
-        int iLl = lr.ll(i, 0, list.size());
-        while (true) {
-            int i4 = this.e;
-            if (i4 >= iLl) {
-                if (i2 < 0) {
-                    i2 = 0;
-                }
-                this.f = i2;
-                if (i3 < 0) {
-                    i3 = 0;
-                }
-                this.g = i3;
-                return;
-            }
-            if (!this.b.g((String) list2.get(i4))) {
-                e40.h("Solution move ", list2.get(this.e), " is illegal");
-                return;
-            }
-            this.e++;
         }
     }
 
-    public final ArrayList f() {
-        Object next;
-        this.h = true;
-        ArrayList arrayList = new ArrayList();
-        while (!c()) {
-            String str = (String) this.a.ii.get(this.e);
-            vv0 vv0Var = this.b;
-            Iterator it = vv0Var.e().iterator();
-            do {
-                if (!it.hasNext()) {
-                    next = null;
-                    break;
-                }
-                next = it.next();
-            } while (!jq0.b(((wv0) next).a, str));
-            wv0 wv0Var = (wv0) next;
-            if (wv0Var == null) {
-                break;
-            }
-            arrayList.add(wv0Var.c);
-            if (!vv0Var.g(str)) {
-                e40.f("Check failed.");
-                return null;
-            }
-            this.e++;
-        }
-        return arrayList;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public le0(u22 u22Var, long j, String str, JSONObject jSONObject, String str2, s10 s10Var) {
+        super(2, s10Var);
+        this.kk = u22Var;
+        this.ii = j;
+        this.jj = str;
+        this.ll = jSONObject;
+        this.mm = str2;
     }
 }

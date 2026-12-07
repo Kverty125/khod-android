@@ -1,6 +1,6 @@
 .class public abstract synthetic Le0;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # direct methods
@@ -171,7 +171,7 @@
     return-object v0
 .end method
 
-.method public static bridge synthetic jj(Lcom/chess/assistant/MainActivity;)Ljava/lang/String;
+.method public static bridge synthetic jj(Landroid/content/ContextWrapper;)Ljava/lang/String;
     .locals 0
 
     .line 1
@@ -186,7 +186,19 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic kk(Landroid/app/Activity;Lip1$a;)V
+.method public static bridge synthetic kk(Lio0;Ljava/util/List;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/view/View;->setSystemGestureExclusionRects(Ljava/util/List;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic ll(Landroid/app/Activity;Lyq1$a;)V
     .locals 0
 
     .line 1
@@ -198,7 +210,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic ll(Landroid/view/Window;)V
+.method public static bridge synthetic mm(Landroid/view/Window;)V
     .locals 1
 
     .line 1
@@ -213,7 +225,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic mm(Landroid/view/WindowInsets$Builder;Landroid/graphics/Insets;)V
+.method public static bridge synthetic nn(Landroid/view/WindowInsets$Builder;Landroid/graphics/Insets;)V
     .locals 0
 
     .line 1
@@ -225,14 +237,14 @@
     return-void
 .end method
 
-.method public static bridge synthetic nn(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;)V
+.method public static bridge synthetic oo(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;)V
     .locals 7
 
     .line 1
     const/4 v5, 0x0
 
     .line 2
-    const v6, 0x7f1305f0
+    const v6, 0x7f1305f1
 
     .line 3
     .line 4
@@ -260,7 +272,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic oo(Landroid/content/Context;Landroid/content/Intent;Ljava/util/concurrent/ExecutorService;Landroid/content/ServiceConnection;)Z
+.method public static bridge synthetic pp(Landroid/content/Context;Landroid/content/Intent;Ljava/util/concurrent/ExecutorService;Landroid/content/ServiceConnection;)Z
     .locals 1
 
     .line 1
@@ -278,7 +290,7 @@
     return p0
 .end method
 
-.method public static bridge synthetic pp(Landroid/graphics/drawable/Drawable;)Z
+.method public static bridge synthetic qq(Landroid/graphics/drawable/Drawable;)Z
     .locals 0
 
     .line 1
@@ -289,7 +301,7 @@
     return p0
 .end method
 
-.method public static bridge synthetic qq(Landroid/widget/TextView;)Z
+.method public static bridge synthetic rr(Landroid/widget/TextView;)Z
     .locals 0
 
     .line 1
@@ -304,7 +316,7 @@
     return p0
 .end method
 
-.method public static bridge synthetic rr(Landroid/graphics/Insets;)I
+.method public static bridge synthetic ss(Landroid/graphics/Insets;)I
     .locals 0
 
     .line 1
@@ -315,7 +327,7 @@
     return p0
 .end method
 
-.method public static bridge synthetic ss()Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
+.method public static bridge synthetic tt()Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
     .locals 1
 
     .line 1
@@ -326,7 +338,7 @@
     return-object v0
 .end method
 
-.method public static bridge synthetic tt(Landroid/view/Window;)V
+.method public static bridge synthetic uu(Landroid/view/Window;)V
     .locals 1
 
     .line 1
@@ -338,18 +350,6 @@
     .line 3
     .line 4
     .line 5
-    return-void
-.end method
-
-.method public static bridge synthetic uu(Landroid/view/WindowInsets$Builder;Landroid/graphics/Insets;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/view/WindowInsets$Builder;->setStableInsets(Landroid/graphics/Insets;)Landroid/view/WindowInsets$Builder;
-
-    .line 2
-    .line 3
-    .line 4
     return-void
 .end method
 

@@ -1,16 +1,16 @@
 .class public final Lzb;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final a:Lhy;
+.field public final a:Lny;
 
 .field public final b:Ljava/util/HashMap;
 
 
 # direct methods
-.method public constructor <init>(Lhy;Ljava/util/HashMap;)V
+.method public constructor <init>(Lny;Ljava/util/HashMap;)V
     .locals 0
 
     .line 1
@@ -19,7 +19,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lzb;->a:Lhy;
+    iput-object p1, p0, Lzb;->a:Lny;
 
     .line 5
     .line 6
@@ -32,15 +32,15 @@
 
 
 # virtual methods
-.method public final a(Lzj1;JI)J
+.method public final a(Lol1;JI)J
     .locals 8
 
     .line 1
-    iget-object v0, p0, Lzb;->a:Lhy;
+    iget-object v0, p0, Lzb;->a:Lny;
 
     .line 2
     .line 3
-    invoke-interface {v0}, Lhy;->b()J
+    invoke-interface {v0}, Lny;->b()J
 
     .line 4
     .line 5
@@ -208,11 +208,11 @@
 
     .line 8
     .line 9
-    iget-object v0, p0, Lzb;->a:Lhy;
+    iget-object v0, p0, Lzb;->a:Lny;
 
     .line 10
     .line 11
-    iget-object v1, p1, Lzb;->a:Lhy;
+    iget-object v1, p1, Lzb;->a:Lny;
 
     .line 12
     .line 13
@@ -266,7 +266,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lzb;->a:Lhy;
+    iget-object v0, p0, Lzb;->a:Lny;
 
     .line 2
     .line 3
@@ -324,7 +324,7 @@
     .line 6
     .line 7
     .line 8
-    iget-object v1, p0, Lzb;->a:Lhy;
+    iget-object v1, p0, Lzb;->a:Lny;
 
     .line 9
     .line 10

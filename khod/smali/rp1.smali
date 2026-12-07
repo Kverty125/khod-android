@@ -1,57 +1,111 @@
 .class public final Lrp1;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Lg;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lrp1;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # instance fields
-.field public final a:Landroid/content/res/ColorStateList;
-
-.field public final b:Landroid/content/res/Configuration;
-
-.field public final c:I
+.field public e:Landroid/os/Parcelable;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/res/ColorStateList;Landroid/content/res/Configuration;Landroid/content/res/Resources$Theme;)V
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    new-instance v0, Lf;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x4
+
+    .line 4
+    invoke-direct {v0, v1}, Lf;-><init>(B)V
+
+    .line 5
+    .line 6
+    .line 7
+    sput-object v0, Lrp1;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, p1, p2}, Lg;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lrp1;->a:Landroid/content/res/ColorStateList;
+    if-nez p2, :cond_0
 
     .line 5
     .line 6
-    iput-object p2, p0, Lrp1;->b:Landroid/content/res/Configuration;
+    const-class p2, Lip1;
 
     .line 7
     .line 8
-    if-nez p3, :cond_0
+    invoke-virtual {p2}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
 
     .line 9
     .line 10
-    const/4 p1, 0x0
-
     .line 11
-    goto :goto_0
+    move-result-object p2
 
     .line 12
     :cond_0
-    invoke-virtual {p3}, Landroid/content/res/Resources$Theme;->hashCode()I
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->readParcelable(Ljava/lang/ClassLoader;)Landroid/os/Parcelable;
 
     .line 13
     .line 14
     .line 15
-    move-result p1
+    move-result-object p1
 
     .line 16
-    :goto_0
-    iput p1, p0, Lrp1;->c:I
+    iput-object p1, p0, Lrp1;->e:Landroid/os/Parcelable;
 
     .line 17
     .line 18
+    return-void
+.end method
+
+
+# virtual methods
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 0
+
+    .line 1
+    invoke-super {p0, p1, p2}, Lg;->writeToParcel(Landroid/os/Parcel;I)V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lrp1;->e:Landroid/os/Parcelable;
+
+    .line 5
+    .line 6
+    const/4 p2, 0x0
+
+    .line 7
+    invoke-virtual {p1, p0, p2}, Landroid/os/Parcel;->writeParcelable(Landroid/os/Parcelable;I)V
+
+    .line 8
+    .line 9
+    .line 10
     return-void
 .end method

@@ -1,43 +1,50 @@
 package defpackage;
 
-import android.content.Context;
-import android.graphics.Color;
-import com.aero.khod.R;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class r90 {
-    public final boolean a;
-    public final int b;
-    public final int c;
+    public final String a;
+    public final String b;
+    public final Double c;
     public final int d;
-    public final float e;
+    public final long e;
 
-    public r90(Context context) {
-        boolean zC0 = iq0.c0(context.getTheme(), R.attr.elevationOverlayEnabled, false);
-        int iLl = jq0.ll(context, R.attr.elevationOverlayColor);
-        int iLl2 = jq0.ll(context, R.attr.elevationOverlayAccentColor);
-        int iLl3 = jq0.ll(context, R.attr.colorSurface);
-        float f = context.getResources().getDisplayMetrics().density;
-        this.a = zC0;
-        this.b = iLl;
-        this.c = iLl2;
-        this.d = iLl3;
-        this.e = f;
+    public r90(String str, String str2, Double d, int i, long j) {
+        str.getClass();
+        this.a = str;
+        this.b = str2;
+        this.c = d;
+        this.d = i;
+        this.e = j;
     }
 
-    public final int a(float f, int i) {
-        int i2;
-        if (!this.a || wy.e(i, 255) != this.d) {
-            return i;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        float f2 = this.e;
-        float fMin = (f2 <= 0.0f || f <= 0.0f) ? 0.0f : Math.min(((((float) Math.log1p(f / f2)) * 4.5f) + 2.0f) / 100.0f, 1.0f);
-        int iAlpha = Color.alpha(i);
-        int iOo = jq0.oo(wy.e(i, 255), this.b, fMin);
-        if (fMin > 0.0f && (i2 = this.c) != 0) {
-            iOo = wy.c(wy.e(i2, 5), iOo);
+        if (!(obj instanceof r90)) {
+            return false;
         }
-        return wy.e(iOo, iAlpha);
+        r90 r90Var = (r90) obj;
+        return yq0.a(this.a, r90Var.a) && yq0.a(this.b, r90Var.b) && yq0.a(this.c, r90Var.c) && this.d == r90Var.d && this.e == r90Var.e;
+    }
+
+    public final int hashCode() {
+        int iHashCode = this.a.hashCode() * 31;
+        String str = this.b;
+        int iHashCode2 = (iHashCode + (str == null ? 0 : str.hashCode())) * 31;
+        Double d = this.c;
+        return Long.hashCode(this.e) + uj0.d(this.d, (iHashCode2 + (d != null ? d.hashCode() : 0)) * 31, 31);
+    }
+
+    public final String toString() {
+        StringBuilder sbSs = uj0.ss("Found(move=", this.a, ", scoreType=", this.b, ", scoreValue=");
+        sbSs.append(this.c);
+        sbSs.append(", depth=");
+        sbSs.append(this.d);
+        sbSs.append(", nodes=");
+        sbSs.append(this.e);
+        sbSs.append(")");
+        return sbSs.toString();
     }
 }

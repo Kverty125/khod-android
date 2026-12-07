@@ -20,7 +20,7 @@ import android.widget.Spinner;
 import android.widget.SpinnerAdapter;
 import android.widget.ThemedSpinnerAdapter;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class o6 extends Spinner {
     public static final int[] kk = {R.attr.spinnerMode};
@@ -44,14 +44,14 @@ public final class o6 extends Spinner {
         SpinnerAdapter spinnerAdapter;
         super(context, attributeSet, com.aero.khod.R.attr.spinnerStyle);
         this.jj = new Rect();
-        a62.a(this, getContext());
-        int[] iArr = nm1.uu;
-        rf2 rf2VarD3 = rf2.d3(com.aero.khod.R.attr.spinnerStyle, 0, context, attributeSet, iArr);
-        TypedArray typedArray = (TypedArray) rf2VarD3.e;
+        x72.a(this, getContext());
+        int[] iArr = do1.uu;
+        ph2 ph2VarE2 = ph2.e2(com.aero.khod.R.attr.spinnerStyle, 0, context, attributeSet, iArr);
+        TypedArray typedArray = (TypedArray) ph2VarE2.e;
         this.c = new l1(this);
         int resourceId = typedArray.getResourceId(4, 0);
         if (resourceId != 0) {
-            this.d = new l10(context, resourceId);
+            this.d = new r10(context, resourceId);
         } else {
             this.d = context;
         }
@@ -72,11 +72,11 @@ public final class o6 extends Spinner {
                     h6Var.e = typedArray.getString(2);
                 } else if (i == 1) {
                     l6 l6Var = new l6(this, this.d, attributeSet);
-                    rf2 rf2VarD4 = rf2.d3(com.aero.khod.R.attr.spinnerStyle, 0, this.d, attributeSet, iArr);
-                    this.ii = ((TypedArray) rf2VarD4.e).getLayoutDimension(3, -2);
-                    l6Var.g(rf2VarD4.zz(1));
+                    ph2 ph2VarE3 = ph2.e2(com.aero.khod.R.attr.spinnerStyle, 0, this.d, attributeSet, iArr);
+                    this.ii = ((TypedArray) ph2VarE3.e).getLayoutDimension(3, -2);
+                    l6Var.g(ph2VarE3.a2(1));
                     l6Var.b0 = typedArray.getString(2);
-                    rf2VarD4.f0();
+                    ph2VarE3.f3();
                     this.h = l6Var;
                     this.e = new e6(this, this, l6Var);
                 }
@@ -86,7 +86,7 @@ public final class o6 extends Spinner {
                     arrayAdapter.setDropDownViewResource(com.aero.khod.R.layout.support_simple_spinner_dropdown_item);
                     setAdapter((SpinnerAdapter) arrayAdapter);
                 }
-                rf2VarD3.f0();
+                ph2VarE2.f3();
                 this.g = true;
                 spinnerAdapter = this.f;
                 if (spinnerAdapter != null) {
@@ -114,11 +114,11 @@ public final class o6 extends Spinner {
             h6Var2.e = typedArray.getString(2);
         } else if (i == 1) {
             l6 l6Var2 = new l6(this, this.d, attributeSet);
-            rf2 rf2VarD5 = rf2.d3(com.aero.khod.R.attr.spinnerStyle, 0, this.d, attributeSet, iArr);
-            this.ii = ((TypedArray) rf2VarD5.e).getLayoutDimension(3, -2);
-            l6Var2.g(rf2VarD5.zz(1));
+            ph2 ph2VarE4 = ph2.e2(com.aero.khod.R.attr.spinnerStyle, 0, this.d, attributeSet, iArr);
+            this.ii = ((TypedArray) ph2VarE4.e).getLayoutDimension(3, -2);
+            l6Var2.g(ph2VarE4.a2(1));
             l6Var2.b0 = typedArray.getString(2);
-            rf2VarD5.f0();
+            ph2VarE4.f3();
             this.h = l6Var2;
             this.e = new e6(this, this, l6Var2);
         }
@@ -128,7 +128,7 @@ public final class o6 extends Spinner {
             arrayAdapter2.setDropDownViewResource(com.aero.khod.R.layout.support_simple_spinner_dropdown_item);
             setAdapter((SpinnerAdapter) arrayAdapter2);
         }
-        rf2VarD3.f0();
+        ph2VarE2.f3();
         this.g = true;
         spinnerAdapter = this.f;
         if (spinnerAdapter != null) {
@@ -379,7 +379,7 @@ public final class o6 extends Spinner {
 
     @Override // android.widget.Spinner
     public void setPopupBackgroundResource(int i) {
-        setPopupBackgroundDrawable(iq0.rr(getPopupContext(), i));
+        setPopupBackgroundDrawable(yq0.pp(getPopupContext(), i));
     }
 
     @Override // android.widget.Spinner

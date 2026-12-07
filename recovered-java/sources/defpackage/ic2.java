@@ -1,72 +1,47 @@
 package defpackage;
 
-import android.content.res.ColorStateList;
-import android.graphics.PorterDuff;
-import android.graphics.Rect;
-import android.os.Build;
-import android.view.View;
-import android.view.WindowInsets;
-import com.aero.khod.R;
+import android.database.sqlite.SQLiteDatabase;
+import java.util.ArrayList;
+import java.util.HashMap;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class ic2 {
-    public static void a(WindowInsets windowInsets, View view) {
-        View.OnApplyWindowInsetsListener onApplyWindowInsetsListener = (View.OnApplyWindowInsetsListener) view.getTag(R.id.tag_window_insets_animation_callback);
-        if (onApplyWindowInsetsListener != null) {
-            onApplyWindowInsetsListener.onApplyWindowInsets(view, windowInsets);
+public final /* synthetic */ class ic2 implements n32 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ vs1 d;
+
+    public /* synthetic */ ic2(vs1 vs1Var, byte b) {
+        this.c = b;
+        this.d = vs1Var;
+    }
+
+    @Override // defpackage.n32
+    public final Object d() {
+        byte b = this.c;
+        vs1 vs1Var = this.d;
+        switch (b) {
+            case 0:
+                vs1Var.getClass();
+                int i = my.e;
+                a42 a42Var = new a42();
+                a42Var.c = null;
+                a42Var.d = new ArrayList();
+                a42Var.e = null;
+                a42Var.f = "";
+                HashMap map = new HashMap();
+                SQLiteDatabase sQLiteDatabaseA = vs1Var.a();
+                sQLiteDatabaseA.beginTransaction();
+                try {
+                    my myVar = (my) vs1.nn(sQLiteDatabaseA.rawQuery("SELECT log_source, reason, events_dropped_count FROM log_event_dropped", new String[0]), new i50((Object) vs1Var, (Object) map, (Object) a42Var, (byte) 4));
+                    sQLiteDatabaseA.setTransactionSuccessful();
+                    return myVar;
+                } finally {
+                    sQLiteDatabaseA.endTransaction();
+                }
+            default:
+                Integer num = (Integer) vs1Var.f(new as1(vs1Var, vs1Var.d.b() - vs1Var.f.d));
+                num.getClass();
+                return num;
         }
-    }
-
-    public static ze2 b(View view, ze2 ze2Var, Rect rect) {
-        WindowInsets windowInsetsF = ze2Var.f();
-        if (windowInsetsF != null) {
-            return ze2.g(view.computeSystemWindowInsets(windowInsetsF, rect), view);
-        }
-        rect.setEmpty();
-        return ze2Var;
-    }
-
-    public static ColorStateList c(View view) {
-        return view.getBackgroundTintList();
-    }
-
-    public static PorterDuff.Mode d(View view) {
-        return view.getBackgroundTintMode();
-    }
-
-    public static float e(View view) {
-        return view.getZ();
-    }
-
-    public static void f(View view, ColorStateList colorStateList) {
-        view.setBackgroundTintList(colorStateList);
-    }
-
-    public static void g(View view, PorterDuff.Mode mode) {
-        view.setBackgroundTintMode(mode);
-    }
-
-    public static void h(View view, float f) {
-        view.setElevation(f);
-    }
-
-    public static void ii(View view, dc1 dc1Var) {
-        hc2 hc2Var = dc1Var != null ? new hc2(view, dc1Var) : null;
-        if (Build.VERSION.SDK_INT < 30) {
-            view.setTag(R.id.tag_on_apply_window_listener, hc2Var);
-        }
-        if (view.getTag(R.id.tag_compat_insets_dispatch) != null) {
-            return;
-        }
-        if (hc2Var != null) {
-            view.setOnApplyWindowInsetsListener(hc2Var);
-        } else {
-            view.setOnApplyWindowInsetsListener((View.OnApplyWindowInsetsListener) view.getTag(R.id.tag_window_insets_animation_callback));
-        }
-    }
-
-    public static void jj(View view) {
-        view.stopNestedScroll();
     }
 }

@@ -1,69 +1,493 @@
 .class public final Lms;
-.super Ln10;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Lf32;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Lvk0;
 
 
 # instance fields
-.field public synthetic f:Ljava/lang/Object;
+.field public g:Ljava/io/File;
 
-.field public final synthetic g:Lcom/chess/assistant/chat/ChatCheckWorker;
+.field public h:B
 
-.field public h:I
+.field public final synthetic ii:Lsl;
+
+.field public final synthetic jj:Lyp1;
+
+.field public final synthetic kk:Landroid/widget/ImageView;
+
+.field public final synthetic ll:Ljs;
+
+.field public final synthetic mm:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(Lcom/chess/assistant/chat/ChatCheckWorker;Ln10;)V
+.method public constructor <init>(Lsl;Lyp1;Landroid/widget/ImageView;Ljs;Ljava/lang/String;Ls10;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lms;->g:Lcom/chess/assistant/chat/ChatCheckWorker;
+    iput-object p1, p0, Lms;->ii:Lsl;
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, Ln10;-><init>(Lm10;)V
+    iput-object p2, p0, Lms;->jj:Lyp1;
 
     .line 4
     .line 5
+    iput-object p3, p0, Lms;->kk:Landroid/widget/ImageView;
+
     .line 6
+    .line 7
+    iput-object p4, p0, Lms;->ll:Ljs;
+
+    .line 8
+    .line 9
+    iput-object p5, p0, Lms;->mm:Ljava/lang/String;
+
+    .line 10
+    .line 11
+    const/4 p1, 0x2
+
+    .line 12
+    invoke-direct {p0, p1, p6}, Lf32;-><init>(ILs10;)V
+
+    .line 13
+    .line 14
+    .line 15
     return-void
 .end method
 
 
 # virtual methods
-.method public final kk(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+.method public final g(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
 
     .line 1
-    iput-object p1, p0, Lms;->f:Ljava/lang/Object;
+    check-cast p1, Lv20;
 
     .line 2
     .line 3
-    iget p1, p0, Lms;->h:I
+    check-cast p2, Ls10;
 
     .line 4
     .line 5
-    const/high16 v0, -0x80000000
+    invoke-virtual {p0, p2, p1}, Lms;->jj(Ls10;Ljava/lang/Object;)Ls10;
 
     .line 6
     .line 7
-    or-int/2addr p1, v0
+    .line 8
+    move-result-object p0
+
+    .line 9
+    check-cast p0, Lms;
+
+    .line 10
+    .line 11
+    sget-object p1, Lzb2;->a:Lzb2;
+
+    .line 12
+    .line 13
+    invoke-virtual {p0, p1}, Lms;->kk(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p0
+
+    .line 17
+    return-object p0
+.end method
+
+.method public final jj(Ls10;Ljava/lang/Object;)Ls10;
+    .locals 7
+
+    .line 1
+    new-instance v0, Lms;
+
+    .line 2
+    .line 3
+    iget-object v4, p0, Lms;->ll:Ljs;
+
+    .line 4
+    .line 5
+    iget-object v5, p0, Lms;->mm:Ljava/lang/String;
+
+    .line 6
+    .line 7
+    iget-object v1, p0, Lms;->ii:Lsl;
 
     .line 8
-    iput p1, p0, Lms;->h:I
+    .line 9
+    iget-object v2, p0, Lms;->jj:Lyp1;
+
+    .line 10
+    .line 11
+    iget-object v3, p0, Lms;->kk:Landroid/widget/ImageView;
+
+    .line 12
+    .line 13
+    move-object v6, p1
+
+    .line 14
+    invoke-direct/range {v0 .. v6}, Lms;-><init>(Lsl;Lyp1;Landroid/widget/ImageView;Ljs;Ljava/lang/String;Ls10;)V
+
+    .line 15
+    .line 16
+    .line 17
+    return-object v0
+.end method
+
+.method public final kk(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 10
+
+    .line 1
+    iget-byte v0, p0, Lms;->h:B
+
+    .line 2
+    .line 3
+    const/4 v1, 0x2
+
+    .line 4
+    const/4 v2, 0x1
+
+    .line 5
+    const/4 v7, 0x0
+
+    .line 6
+    iget-object v6, p0, Lms;->ii:Lsl;
+
+    .line 7
+    .line 8
+    sget-object v9, Lw20;->c:Lw20;
 
     .line 9
     .line 10
-    iget-object p1, p0, Lms;->g:Lcom/chess/assistant/chat/ChatCheckWorker;
+    if-eqz v0, :cond_2
 
     .line 11
     .line 12
-    invoke-virtual {p1, p0}, Lcom/chess/assistant/chat/ChatCheckWorker;->f(Ln10;)Ljava/lang/Object;
+    if-eq v0, v2, :cond_1
 
     .line 13
     .line 14
+    if-ne v0, v1, :cond_0
+
     .line 15
+    .line 16
+    iget-object v0, p0, Lms;->g:Ljava/io/File;
+
+    .line 17
+    .line 18
+    invoke-static {p1}, Ljk2;->h3(Ljava/lang/Object;)V
+
+    .line 19
+    .line 20
+    .line 21
+    goto :goto_1
+
+    .line 22
+    :cond_0
+    const-string p0, "call to \'resume\' before \'invoke\' with coroutine"
+
+    .line 23
+    .line 24
+    invoke-static {p0}, Lm40;->f(Ljava/lang/String;)V
+
+    .line 25
+    .line 26
+    .line 27
+    const/4 p0, 0x0
+
+    .line 28
+    return-object p0
+
+    .line 29
+    :cond_1
+    invoke-static {p1}, Ljk2;->h3(Ljava/lang/Object;)V
+
+    .line 30
+    .line 31
+    .line 32
+    goto :goto_0
+
+    .line 33
+    :cond_2
+    invoke-static {p1}, Ljk2;->h3(Ljava/lang/Object;)V
+
+    .line 34
+    .line 35
+    .line 36
+    iget-object p1, v6, Lsl;->g:Ljava/lang/Object;
+
+    .line 37
+    .line 38
+    check-cast p1, Lag;
+
+    .line 39
+    .line 40
+    new-instance v0, Ldf;
+
+    .line 41
+    .line 42
+    iget-object v3, p0, Lms;->ll:Ljs;
+
+    .line 43
+    .line 44
+    const/4 v4, 0x3
+
+    .line 45
+    invoke-direct {v0, v6, v3, v7, v4}, Ldf;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ls10;B)V
+
+    .line 46
+    .line 47
+    .line 48
+    iput-byte v2, p0, Lms;->h:B
+
+    .line 49
+    .line 50
+    invoke-virtual {p1, v0, p0}, Lag;->tt(Ldf;Lt10;)Ljava/lang/Object;
+
+    .line 51
+    .line 52
+    .line 53
+    move-result-object p1
+
+    .line 54
+    if-eq p1, v9, :cond_3
+
+    .line 55
+    .line 56
+    :goto_0
+    move-object v5, p1
+
+    .line 57
+    check-cast v5, Ljava/io/File;
+
+    .line 58
+    .line 59
+    if-eqz v5, :cond_5
+
+    .line 60
+    .line 61
+    sget-object p1, Ly60;->b:Lx40;
+
+    .line 62
+    .line 63
+    new-instance v3, Lu9;
+
+    .line 64
+    .line 65
+    const/4 v8, 0x3
+
+    .line 66
+    iget-object v4, p0, Lms;->mm:Ljava/lang/String;
+
+    .line 67
+    .line 68
+    invoke-direct/range {v3 .. v8}, Lu9;-><init>(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;Ls10;B)V
+
+    .line 69
+    .line 70
+    .line 71
+    iput-object v5, p0, Lms;->g:Ljava/io/File;
+
+    .line 72
+    .line 73
+    iput-byte v1, p0, Lms;->h:B
+
+    .line 74
+    .line 75
+    invoke-static {p1, v3, p0}, Lwr;->e3(Lq20;Lvk0;Ls10;)Ljava/lang/Object;
+
+    .line 76
+    .line 77
+    .line 78
+    move-result-object p1
+
+    .line 79
+    if-ne p1, v9, :cond_4
+
+    .line 80
+    .line 81
+    :cond_3
+    return-object v9
+
+    .line 82
+    :cond_4
+    move-object v0, v5
+
+    .line 83
+    :goto_1
+    move-object v7, p1
+
+    .line 84
+    check-cast v7, Landroid/graphics/Bitmap;
+
+    .line 85
+    .line 86
+    move-object v5, v0
+
+    .line 87
+    :cond_5
+    iget-object p1, p0, Lms;->jj:Lyp1;
+
+    .line 88
+    .line 89
+    iput-boolean v2, p1, Lyp1;->c:Z
+
+    .line 90
+    .line 91
+    iget-object p0, p0, Lms;->kk:Landroid/widget/ImageView;
+
+    .line 92
+    .line 93
+    if-eqz v7, :cond_6
+
+    .line 94
+    .line 95
+    invoke-virtual {p0, v7}, Landroid/widget/ImageView;->setImageBitmap(Landroid/graphics/Bitmap;)V
+
+    .line 96
+    .line 97
+    .line 98
+    goto :goto_2
+
+    .line 99
+    :cond_6
+    sget-object p1, Landroid/widget/ImageView$ScaleType;->CENTER_INSIDE:Landroid/widget/ImageView$ScaleType;
+
+    .line 100
+    .line 101
+    invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setScaleType(Landroid/widget/ImageView$ScaleType;)V
+
+    .line 102
+    .line 103
+    .line 104
+    const p1, 0x7f0800b7
+
+    .line 105
+    .line 106
+    .line 107
+    invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setImageResource(I)V
+
+    .line 108
+    .line 109
+    .line 110
+    iget-object p1, v6, Lsl;->a:Ljava/lang/Object;
+
+    .line 111
+    .line 112
+    check-cast p1, Lcom/chess/assistant/MainActivity;
+
+    .line 113
+    .line 114
+    const v0, 0x7f0603e8
+
+    .line 115
+    .line 116
+    .line 117
+    invoke-virtual {p1, v0}, Landroid/content/Context;->getColor(I)I
+
+    .line 118
+    .line 119
+    .line 120
+    move-result p1
+
+    .line 121
+    invoke-static {p1}, Landroid/content/res/ColorStateList;->valueOf(I)Landroid/content/res/ColorStateList;
+
+    .line 122
+    .line 123
+    .line 124
+    move-result-object p1
+
+    .line 125
+    invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setImageTintList(Landroid/content/res/ColorStateList;)V
+
+    .line 126
+    .line 127
+    .line 128
+    if-eqz v5, :cond_7
+
+    .line 129
+    .line 130
+    iget-object p0, v6, Lsl;->e:Ljava/lang/Object;
+
+    .line 131
+    .line 132
+    check-cast p0, Lo32;
+
+    .line 133
+    .line 134
+    invoke-virtual {p0}, Lo32;->a()Ljava/lang/Object;
+
+    .line 135
+    .line 136
+    .line 137
     move-result-object p0
 
-    .line 16
+    .line 138
+    check-cast p0, Lg72;
+
+    .line 139
+    .line 140
+    new-instance p1, Lyg1;
+
+    .line 141
+    .line 142
+    const-string v0, "kind"
+
+    .line 143
+    .line 144
+    const-string v1, "image"
+
+    .line 145
+    .line 146
+    invoke-direct {p1, v0, v1}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    .line 147
+    .line 148
+    .line 149
+    new-instance v0, Lyg1;
+
+    .line 150
+    .line 151
+    const-string v1, "reason"
+
+    .line 152
+    .line 153
+    const-string v2, "server"
+
+    .line 154
+    .line 155
+    invoke-direct {v0, v1, v2}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    .line 156
+    .line 157
+    .line 158
+    filled-new-array {p1, v0}, [Lyg1;
+
+    .line 159
+    .line 160
+    .line 161
+    move-result-object p1
+
+    .line 162
+    const-string v0, "chat_attach_fail_load"
+
+    .line 163
+    .line 164
+    invoke-virtual {p0, v0, p1}, Lg72;->d(Ljava/lang/String;[Lyg1;)V
+
+    .line 165
+    .line 166
+    .line 167
+    :cond_7
+    :goto_2
+    sget-object p0, Lzb2;->a:Lzb2;
+
+    .line 168
+    .line 169
     return-object p0
 .end method

@@ -1,145 +1,130 @@
-.class public final enum Luq0;
-.super Ljava/lang/Enum;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final Luq0;
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Lvq0;
 
 
-# static fields
-.field public static final enum c:Luq0;
-
-.field public static final enum d:Luq0;
-
-.field public static final enum e:Luq0;
-
-.field public static final synthetic f:[Luq0;
+# instance fields
+.field public final c:Lrk0;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 5
+.method public constructor <init>(Lrk0;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Luq0;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const-string v1, "POSITION"
+    .line 4
+    iput-object p1, p0, Luq0;->c:Lrk0;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final d(Ljava/lang/Throwable;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Luq0;->c:Lrk0;
+
+    .line 2
+    .line 3
+    invoke-interface {p0, p1}, Lrk0;->h(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 4
     .line 5
-    const/4 v2, 0x0
+    .line 6
+    return-void
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "InternalCompletionHandler.UserSupplied["
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 7
     .line 8
+    iget-object v1, p0, Luq0;->c:Lrk0;
+
     .line 9
-    sput-object v0, Luq0;->c:Luq0;
-
     .line 10
-    .line 11
-    new-instance v1, Luq0;
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 11
     .line 12
     .line 13
-    const-string v2, "EXERCISE"
+    move-result-object v1
 
     .line 14
+    invoke-virtual {v1}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
+
     .line 15
-    const/4 v3, 0x1
-
     .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 17
-    .line 18
-    .line 19
-    sput-object v1, Luq0;->d:Luq0;
+    move-result-object v1
 
+    .line 18
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 19
     .line 20
     .line 21
-    new-instance v2, Luq0;
+    const/16 v1, 0x40
 
     .line 22
     .line 23
-    const-string v3, "GAME"
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
     .line 24
     .line 25
-    const/4 v4, 0x2
-
     .line 26
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    invoke-static {p0}, Lr40;->ww(Ljava/lang/Object;)Ljava/lang/String;
 
     .line 27
     .line 28
     .line 29
-    sput-object v2, Luq0;->e:Luq0;
+    move-result-object p0
 
     .line 30
-    .line 31
-    filled-new-array {v0, v1, v2}, [Luq0;
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 31
     .line 32
     .line 33
-    .line 34
-    move-result-object v0
+    const/16 p0, 0x5d
 
+    .line 34
     .line 35
-    sput-object v0, Luq0;->f:[Luq0;
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
     .line 36
     .line 37
-    invoke-static {v0}, Loy;->ll([Ljava/lang/Enum;)Lvc0;
-
     .line 38
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
     .line 39
     .line 40
-    return-void
-.end method
-
-.method public static valueOf(Ljava/lang/String;)Luq0;
-    .locals 1
-
-    .line 1
-    const-class v0, Luq0;
-
-    .line 2
-    .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
-
-    .line 4
-    .line 5
-    .line 6
+    .line 41
     move-result-object p0
 
-    .line 7
-    check-cast p0, Luq0;
-
-    .line 8
-    .line 9
+    .line 42
     return-object p0
-.end method
-
-.method public static values()[Luq0;
-    .locals 1
-
-    .line 1
-    sget-object v0, Luq0;->f:[Luq0;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    check-cast v0, [Luq0;
-
-    .line 8
-    .line 9
-    return-object v0
 .end method

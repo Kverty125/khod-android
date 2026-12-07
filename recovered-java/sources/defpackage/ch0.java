@@ -1,131 +1,6337 @@
 package defpackage;
 
+import java.io.Serializable;
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.HashMap;
-import java.util.HashSet;
+import java.util.Iterator;
 import java.util.LinkedHashMap;
+import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
+import java.util.TreeSet;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ch0 {
-    public final byte[] a;
-    public ch0 a0;
-    public Map a1;
-    public Set a2;
-    public Set a3;
-    public final double[] b;
-    public List b0;
-    public nf1 b1;
-    public final jm c;
-    public final cb2 d;
-    public final l30 e;
-    public final int[] f;
-    public final u82 g;
-    public final int h;
-    public final boolean ii;
-    public final boolean jj;
-    public List kk;
-    public List ll;
-    public int mm;
-    public LinkedHashMap nn;
-    public Map oo;
-    public int pp;
-    public int qq;
-    public boolean rr;
-    public Map ss;
-    public Set tt;
-    public Set uu;
-    public Boolean vv;
-    public Set ww;
-    public k30 xx;
-    public Set yy;
-    public nf1 zz;
+    public static final ch0 a = new ch0();
+    public static final Map b = x01.h1(new yg1(2, new int[]{4}), new yg1(3, new int[]{4}), new yg1(4, new int[]{2, 3}));
+    public static final double[][] c;
 
-    public ch0(byte[] bArr, double[] dArr, jm jmVar, cb2 cb2Var, l30 l30Var, int[] iArr, u82 u82Var, int i, boolean z, boolean z2) {
-        cb2Var.getClass();
-        l30Var.getClass();
-        u82Var.getClass();
-        this.a = bArr;
-        this.b = dArr;
-        this.c = jmVar;
-        this.d = cb2Var;
-        this.e = l30Var;
-        this.f = iArr;
-        this.g = u82Var;
-        this.h = i;
-        this.ii = z;
-        this.jj = z2;
-        za0 za0Var = za0.c;
-        this.kk = za0Var;
-        this.ll = za0Var;
-        this.nn = new LinkedHashMap();
-        ab0 ab0Var = ab0.c;
-        this.oo = ab0Var;
-        this.ss = ab0Var;
-        cb0 cb0Var = cb0.c;
-        this.tt = cb0Var;
-        this.uu = cb0Var;
-        this.ww = cb0Var;
-        this.yy = cb0Var;
-        this.a1 = ab0Var;
-        this.a2 = cb0Var;
-        this.a3 = cb0Var;
-        this.b0 = za0Var;
-    }
-
-    public final ch0 a() {
-        ch0 ch0VarB = b();
-        List<yg0> list = this.ll;
-        ArrayList arrayList = new ArrayList(py.no(list, 10));
-        for (yg0 yg0Var : list) {
-            arrayList.add(new yg0(yg0Var.a, yg0Var.b, yg0Var.c, yg0Var.d));
+    static {
+        double[][] dArr = new double[12][];
+        int i = 0;
+        while (i < 12) {
+            double[] dArr2 = new double[12];
+            int i2 = 0;
+            while (i2 < 12) {
+                dArr2[i2] = i == i2 ? 0.0d : 1.0d;
+                i2++;
+            }
+            dArr[i] = dArr2;
+            i++;
         }
-        ch0VarB.ll = arrayList;
-        ch0VarB.oo = new HashMap(this.oo);
-        ch0VarB.kk = new ArrayList(this.kk);
-        ch0VarB.nn = new LinkedHashMap(this.nn);
-        ch0VarB.ss = new HashMap(this.ss);
-        ch0VarB.tt = new HashSet(this.tt);
-        ch0VarB.uu = new HashSet(this.uu);
-        HashSet hashSet = new HashSet(this.ww);
-        hashSet.addAll(this.yy);
-        ch0VarB.ww = hashSet;
-        ch0VarB.a1 = new HashMap(this.a1);
-        ch0VarB.a2 = new HashSet(this.a2);
-        ch0VarB.a3 = new HashSet(this.a3);
-        ch0VarB.xx = null;
-        ch0VarB.zz = null;
-        ch0VarB.a0 = null;
-        return ch0VarB;
+        for (int i3 = 0; i3 < 2; i3++) {
+            for (Map.Entry entry : b.entrySet()) {
+                int iIntValue = ((Number) entry.getKey()).intValue();
+                for (int i4 : (int[]) entry.getValue()) {
+                    int[][] iArr = v30.a;
+                    int i5 = v30.e[i3][iIntValue] - 1;
+                    int[][] iArr2 = v30.a;
+                    int i6 = v30.e[i3][i4] - 1;
+                    dArr[i5][i6] = 2.0d;
+                    dArr[i6][i5] = 2.0d;
+                }
+            }
+        }
+        c = dArr;
     }
 
-    public final ch0 b() {
-        ch0 ch0Var = new ch0(this.a, this.b, this.c, this.d, this.e, this.f, this.g, this.h, this.ii, this.jj);
-        ch0Var.kk = this.kk;
-        ch0Var.ll = this.ll;
-        ch0Var.mm = this.mm;
-        ch0Var.nn = this.nn;
-        ch0Var.oo = this.oo;
-        ch0Var.pp = this.pp;
-        ch0Var.qq = this.qq;
-        ch0Var.rr = this.rr;
-        ch0Var.ss = this.ss;
-        ch0Var.tt = this.tt;
-        ch0Var.uu = this.uu;
-        ch0Var.vv = this.vv;
-        ch0Var.ww = this.ww;
-        ch0Var.xx = this.xx;
-        ch0Var.yy = this.yy;
-        ch0Var.zz = this.zz;
-        ch0Var.a0 = this.a0;
-        ch0Var.a1 = this.a1;
-        ch0Var.a2 = this.a2;
-        ch0Var.a3 = this.a3;
-        ch0Var.b0 = this.b0;
-        ch0Var.b1 = this.b1;
-        return ch0Var;
+    public static double[] a(Map map, int i, double[] dArr) {
+        double[] dArr2 = (double[]) map.get(Integer.valueOf(i));
+        if (dArr2 == null) {
+            dArr2 = new double[dArr.length];
+        }
+        int length = dArr.length;
+        double[] dArr3 = new double[length];
+        for (int i2 = 0; i2 < length; i2++) {
+            dArr3[i2] = dArr2[i2] + dArr[i2];
+        }
+        return dArr3;
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public static yg1 b(oh0 oh0Var, sm smVar) {
+        int i;
+        String str;
+        int i2;
+        double d;
+        Iterator it;
+        String str2;
+        boolean z;
+        Character ch;
+        sm smVarA;
+        ArrayList arrayList;
+        sm smVarH0 = smVar;
+        oh0Var.getClass();
+        String str3 = (String) ii(oh0Var).a;
+        byte[] bArr = oh0Var.a;
+        int i3 = 64;
+        if (str3.length() != 64) {
+            m40.qq("expected 64 symbols");
+            return null;
+        }
+        if (smVarH0.c == null) {
+            smVarH0 = ks1.h0(smVarH0, bArr);
+        }
+        float[] fArrH2 = yz1.h2(bArr);
+        int i4 = 0;
+        sm smVar2 = smVarH0;
+        int i5 = 0;
+        while (true) {
+            int i6 = 10;
+            if (i5 >= 12) {
+                int i7 = i4;
+                sm smVarA2 = sm.a(smVar2, null, null, null, 0, "calibrada", 0, null, null, 991);
+                List list = smVarA2.b;
+                ArrayList arrayList2 = new ArrayList();
+                for (Object obj : list) {
+                    g41 g41Var = (g41) obj;
+                    if (g41Var.h && g41Var.c >= 0.5d) {
+                        arrayList2.add(obj);
+                    }
+                }
+                ArrayList arrayList3 = new ArrayList(vy.j1(arrayList2, 10));
+                int size = arrayList2.size();
+                int i8 = i7;
+                while (i8 < size) {
+                    Object obj2 = arrayList2.get(i8);
+                    i8++;
+                    arrayList3.add(Character.valueOf(((g41) obj2).a));
+                }
+                List<Character> listB = ty.B(ty.O(arrayList3), new o2((byte) 13));
+                LinkedHashMap linkedHashMap = new LinkedHashMap();
+                for (Character ch2 : listB) {
+                    char cCharValue = ch2.charValue();
+                    ArrayList arrayList4 = new ArrayList();
+                    int size2 = arrayList2.size();
+                    while (i7 < size2) {
+                        Object obj3 = arrayList2.get(i7);
+                        i7++;
+                        if (((g41) obj3).a == cCharValue) {
+                            arrayList4.add(obj3);
+                        }
+                    }
+                    ArrayList arrayList5 = new ArrayList(vy.j1(arrayList4, 10));
+                    int size3 = arrayList4.size();
+                    int i9 = 0;
+                    while (i9 < size3) {
+                        Object obj4 = arrayList4.get(i9);
+                        i9++;
+                        arrayList5.add(Integer.valueOf(((g41) obj4).b));
+                    }
+                    linkedHashMap.put(ch2, ty.A(ty.O(arrayList5)));
+                    i7 = 0;
+                }
+                ArrayList arrayList6 = new ArrayList();
+                for (Object obj5 : list) {
+                    if (!((g41) obj5).h) {
+                        arrayList6.add(obj5);
+                    }
+                }
+                ArrayList arrayList7 = new ArrayList(vy.j1(arrayList6, 10));
+                int size4 = arrayList6.size();
+                int i10 = 0;
+                while (i10 < size4) {
+                    Object obj6 = arrayList6.get(i10);
+                    i10++;
+                    arrayList7.add(Character.valueOf(((g41) obj6).a));
+                }
+                List listB2 = ty.B(ty.O(arrayList7), new o2((byte) 14));
+                arrayList2.size();
+                ty.as(listB, "", null, null, null, 62);
+                StringBuilder sb = new StringBuilder();
+                for (int i11 = 0; i11 < 12; i11++) {
+                    char cCharAt = "PNBRQKpnbrqk".charAt(i11);
+                    if (!listB.contains(Character.valueOf(cCharAt))) {
+                        sb.append(cCharAt);
+                    }
+                }
+                ty.as(listB2, "", null, null, null, 62);
+                ty.as(smVarA2.e, "", null, null, null, 62);
+                return new yg1(smVarA2, new rn0());
+            }
+            char cCharAt2 = "PNBRQKpnbrqk".charAt(i5);
+            int i12 = i4;
+            sm smVarA3 = smVar2;
+            while (i12 < 2) {
+                sq0 sq0VarG1 = v41.g1(i4, i3);
+                ArrayList arrayList8 = new ArrayList();
+                Iterator it2 = sq0VarG1.iterator();
+                while (true) {
+                    rq0 rq0Var = (rq0) it2;
+                    if (!rq0Var.e) {
+                        break;
+                    }
+                    Object next = rq0Var.next();
+                    int iIntValue = ((Number) next).intValue();
+                    if (str3.charAt(iIntValue) == cCharAt2 && uj0.e(iIntValue, 8, iIntValue / 8, 2) == i12) {
+                        arrayList8.add(next);
+                    }
+                }
+                if (arrayList8.isEmpty()) {
+                    i = i5;
+                    str = str3;
+                    i2 = i4;
+                } else {
+                    ArrayList arrayList9 = new ArrayList(vy.j1(arrayList8, i6));
+                    int size5 = arrayList8.size();
+                    for (int i13 = i4; i13 < size5; i13++) {
+                        arrayList9.add(ks1.f0(smVarA3, fArrH2, 3072 * ((Number) arrayList8.get(i13)).intValue(), i12, cCharAt2, "confirmada"));
+                    }
+                    sq0 sq0VarH1 = uy.h1(arrayList9);
+                    ArrayList arrayList10 = new ArrayList();
+                    Iterator it3 = sq0VarH1.iterator();
+                    while (true) {
+                        rq0 rq0Var2 = (rq0) it3;
+                        if (!rq0Var2.e) {
+                            break;
+                        }
+                        Object next2 = rq0Var2.next();
+                        ArrayList arrayList11 = arrayList9;
+                        if (((g41) arrayList9.get(((Number) next2).intValue())).b() >= 12.0d) {
+                            arrayList10.add(next2);
+                        }
+                        arrayList9 = arrayList11;
+                    }
+                    ArrayList arrayList12 = arrayList9;
+                    yg1 yg1Var = null;
+                    if (arrayList10.isEmpty()) {
+                        int i14 = smVarA3.g + 1;
+                        Double d2 = smVarA3.h;
+                        double dDoubleValue = d2 != null ? d2.doubleValue() : Double.POSITIVE_INFINITY;
+                        Iterator it4 = arrayList12.iterator();
+                        if (!it4.hasNext()) {
+                            m40.kk();
+                            return null;
+                        }
+                        double dMin = ((g41) it4.next()).g;
+                        while (it4.hasNext()) {
+                            dMin = Math.min(dMin, ((g41) it4.next()).g);
+                            smVarA3 = smVarA3;
+                        }
+                        i = i5;
+                        str = str3;
+                        smVarA3 = sm.a(smVarA3, null, null, null, 0, null, i14, Double.valueOf(Math.min(dDoubleValue, dMin)), null, 831);
+                        i2 = 0;
+                    } else {
+                        if (arrayList10.size() > 2) {
+                            hc hcVar = smVarA3.c;
+                            if (hcVar == null) {
+                                m40.f("Required value was null.");
+                                return null;
+                            }
+                            float[] fArrJ0 = ks1.j0(hcVar, i12);
+                            double[] dArr = new double[arrayList10.size()];
+                            int size6 = arrayList10.size();
+                            for (int i15 = 0; i15 < size6; i15++) {
+                                int size7 = arrayList10.size();
+                                int i16 = 0;
+                                double dG0 = 0.0d;
+                                while (i16 < size7) {
+                                    if (i16 != i15) {
+                                        arrayList = arrayList12;
+                                        dG0 = ks1.g0((g41) arrayList.get(((Number) arrayList10.get(i15)).intValue()), (g41) arrayList.get(((Number) arrayList10.get(i16)).intValue()), fArrJ0) + dG0;
+                                    } else {
+                                        arrayList = arrayList12;
+                                    }
+                                    i16++;
+                                    arrayList12 = arrayList;
+                                    i5 = i5;
+                                }
+                                dArr[i15] = dG0;
+                            }
+                            i = i5;
+                            List listB3 = ty.B(uy.h1(arrayList10), new cm((Object) dArr, (byte) 3));
+                            ArrayList arrayList13 = new ArrayList(vy.j1(listB3, 10));
+                            Iterator it5 = listB3.iterator();
+                            while (it5.hasNext()) {
+                                arrayList13.add(Integer.valueOf(((Number) arrayList10.get(((Number) it5.next()).intValue())).intValue()));
+                            }
+                            arrayList10 = arrayList13;
+                        } else {
+                            i = i5;
+                        }
+                        Iterator it6 = ty.E(arrayList10, 1).iterator();
+                        sm smVarA4 = smVarA3;
+                        while (it6.hasNext()) {
+                            int iIntValue2 = ((Number) arrayList8.get(((Number) it6.next()).intValue())).intValue() * 3072;
+                            if (!e02.an(".PNBRQKpnbrqk", cCharAt2)) {
+                                m40.qq("invalid class");
+                                return yg1Var;
+                            }
+                            int i17 = smVarA4.d;
+                            if (cCharAt2 == '.') {
+                                smVarA = sm.a(smVarA4, null, null, null, i17, null, 0, null, null, 1015);
+                            } else {
+                                g41 g41VarF0 = ks1.f0(smVarA4, fArrH2, iIntValue2, i12, cCharAt2, "confirmada");
+                                double d3 = g41VarF0.g;
+                                if (g41VarF0.b() < 12.0d) {
+                                    int i18 = smVarA4.g + 1;
+                                    Double d4 = smVarA4.h;
+                                    smVarA = sm.a(smVarA4, null, null, null, i17, null, i18, Double.valueOf(Math.min(d4 != null ? d4.doubleValue() : Double.POSITIVE_INFINITY, d3)), new js0(false, "mascara_pequena", cCharAt2, yg1Var), 567);
+                                } else {
+                                    float[] fArr = new float[3072];
+                                    ks1.f(smVarA4, fArrH2, iIntValue2, i12, fArr);
+                                    double d5 = 1.0d;
+                                    double dMax = Math.max(d3, 1.0d) * 0.05d;
+                                    ArrayList arrayList14 = new ArrayList(smVarA4.b);
+                                    int size8 = arrayList14.size();
+                                    int size9 = 0;
+                                    while (true) {
+                                        if (size9 >= size8) {
+                                            d = d5;
+                                            size9 = -1;
+                                            break;
+                                        }
+                                        d = d5;
+                                        g41 g41Var2 = (g41) arrayList14.get(size9);
+                                        if (g41Var2.b == i12 && g41Var2.a == cCharAt2 && ks1.g0(g41VarF0, g41Var2, fArr) <= dMax) {
+                                            break;
+                                        }
+                                        size9++;
+                                        d5 = d;
+                                    }
+                                    if (size9 >= 0) {
+                                        g41 g41Var3 = (g41) arrayList14.get(size9);
+                                        g41Var3.getClass();
+                                        arrayList14.set(size9, g41.a(g41Var3, Math.min(3.0d, g41Var3.c + d), "confirmada", false, 4));
+                                    } else {
+                                        arrayList14.add(g41VarF0);
+                                        size9 = arrayList14.size() - 1;
+                                    }
+                                    hc hcVar2 = smVarA4.c;
+                                    if (hcVar2 == null) {
+                                        m40.f("call observeBoard first");
+                                        return null;
+                                    }
+                                    g41 g41Var4 = (g41) arrayList14.get(size9);
+                                    float[] fArrJ1 = ks1.j0(hcVar2, g41Var4.b);
+                                    double dMax2 = Math.max(g41Var4.g, d) * 0.05d;
+                                    ArrayList arrayList15 = new ArrayList();
+                                    int size10 = arrayList14.size();
+                                    int i19 = 0;
+                                    while (i19 < size10) {
+                                        Iterator it7 = it6;
+                                        g41 g41Var5 = (g41) arrayList14.get(i19);
+                                        g41Var5.getClass();
+                                        if (i19 == size9 || ks1.g0(g41Var4, g41Var5, fArrJ1) <= dMax2) {
+                                            arrayList15.add(Integer.valueOf(i19));
+                                        }
+                                        i19++;
+                                        it6 = it7;
+                                    }
+                                    it = it6;
+                                    LinkedHashMap linkedHashMap2 = new LinkedHashMap();
+                                    Iterator it8 = arrayList15.iterator();
+                                    it8.getClass();
+                                    while (it8.hasNext()) {
+                                        Object next3 = it8.next();
+                                        next3.getClass();
+                                        int iIntValue3 = ((Number) next3).intValue();
+                                        Character chValueOf = Character.valueOf(((g41) arrayList14.get(iIntValue3)).a);
+                                        Double d6 = (Double) linkedHashMap2.get(Character.valueOf(((g41) arrayList14.get(iIntValue3)).a));
+                                        linkedHashMap2.put(chValueOf, Double.valueOf((d6 != null ? d6.doubleValue() : 0.0d) + ((g41) arrayList14.get(iIntValue3)).c));
+                                        it8 = it8;
+                                        str3 = str3;
+                                    }
+                                    str2 = str3;
+                                    if (linkedHashMap2.size() <= 1) {
+                                        Set setKeySet = linkedHashMap2.keySet();
+                                        setKeySet.getClass();
+                                        ch = (Character) ty.be(setKeySet);
+                                        z = false;
+                                    } else {
+                                        Set setEntrySet = linkedHashMap2.entrySet();
+                                        setEntrySet.getClass();
+                                        List listB4 = ty.B(setEntrySet, new o2((byte) 12));
+                                        if (((Number) ((Map.Entry) listB4.get(0)).getValue()).doubleValue() > ((Number) ((Map.Entry) listB4.get(1)).getValue()).doubleValue() + 1.0E-9d) {
+                                            z = false;
+                                            ch = (Character) ((Map.Entry) listB4.get(0)).getKey();
+                                        } else {
+                                            z = false;
+                                            ch = null;
+                                        }
+                                    }
+                                    Iterator it9 = arrayList15.iterator();
+                                    it9.getClass();
+                                    while (it9.hasNext()) {
+                                        Object next4 = it9.next();
+                                        next4.getClass();
+                                        int iIntValue4 = ((Number) next4).intValue();
+                                        arrayList14.set(iIntValue4, g41.a((g41) arrayList14.get(iIntValue4), 0.0d, null, (ch == null || ((g41) arrayList14.get(iIntValue4)).a != ch.charValue()) ? z : true, 3));
+                                    }
+                                    smVarA4 = sm.a(smVarA4, null, arrayList14, null, i17, "aprendendo", 0, null, new js0(true, null, cCharAt2, Integer.valueOf(size9)), 725);
+                                }
+                                str3 = str2;
+                                it6 = it;
+                                yg1Var = null;
+                            }
+                            it = it6;
+                            str2 = str3;
+                            smVarA4 = smVarA;
+                            str3 = str2;
+                            it6 = it;
+                            yg1Var = null;
+                        }
+                        str = str3;
+                        i2 = 0;
+                        smVarA3 = smVarA4;
+                    }
+                }
+                i12++;
+                i5 = i;
+                i3 = 64;
+                i6 = 10;
+                i4 = i2;
+                str3 = str;
+            }
+            i5++;
+            smVar2 = smVarA3;
+            str3 = str3;
+            i3 = 64;
+        }
+    }
+
+    public static double c(double[][] dArr, double[] dArr2) {
+        int length = dArr.length;
+        double[] dArr3 = new double[length];
+        double[] dArr4 = new double[12];
+        for (int i = 0; i < length; i++) {
+            for (int i2 = 0; i2 < 12; i2++) {
+                double d = dArr[i][i2];
+                dArr4[i2] = Math.log(v41.h(d, 1.0E-12d, 1.0d)) * d;
+            }
+            dArr3[i] = dArr2[i] * (-j91.b(dArr4, 0, 12));
+        }
+        return j91.b(dArr3, 0, length);
+    }
+
+    /* JADX WARN: Code duplicated, block: B:100:0x02b0 A[LOOP:25: B:99:0x02ae->B:100:0x02b0, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:104:0x02d1  */
+    /* JADX WARN: Code duplicated, block: B:105:0x02d7  */
+    /* JADX WARN: Code duplicated, block: B:114:0x031a  */
+    /* JADX WARN: Code duplicated, block: B:118:0x0330  */
+    /* JADX WARN: Code duplicated, block: B:120:0x033c A[LOOP:27: B:119:0x033a->B:120:0x033c, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:124:0x0349  */
+    /* JADX WARN: Code duplicated, block: B:126:0x0351  */
+    /* JADX WARN: Code duplicated, block: B:130:0x035a  */
+    /* JADX WARN: Code duplicated, block: B:133:0x036f  */
+    /* JADX WARN: Code duplicated, block: B:139:0x0399 A[LOOP:31: B:138:0x0397->B:139:0x0399, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:142:0x03a8  */
+    /* JADX WARN: Code duplicated, block: B:145:0x03d9  */
+    /* JADX WARN: Code duplicated, block: B:147:0x03df  */
+    /* JADX WARN: Code duplicated, block: B:150:0x03e7 A[LOOP:34: B:148:0x03e4->B:150:0x03e7, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:156:0x040a A[LOOP:35: B:154:0x0407->B:156:0x040a, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:160:0x0432 A[LOOP:36: B:159:0x0430->B:160:0x0432, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:163:0x0441  */
+    /* JADX WARN: Code duplicated, block: B:165:0x044b A[LOOP:38: B:164:0x0449->B:165:0x044b, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:169:0x0462  */
+    /* JADX WARN: Code duplicated, block: B:171:0x0468  */
+    /* JADX WARN: Code duplicated, block: B:173:0x0475  */
+    /* JADX WARN: Code duplicated, block: B:175:0x047f A[LOOP:41: B:174:0x047d->B:175:0x047f, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:180:0x0498  */
+    /* JADX WARN: Code duplicated, block: B:183:0x04a6  */
+    /* JADX WARN: Code duplicated, block: B:186:0x04b7  */
+    /* JADX WARN: Code duplicated, block: B:188:0x04be A[LOOP:43: B:187:0x04bc->B:188:0x04be, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:192:0x04d7 A[LOOP:44: B:191:0x04d5->B:192:0x04d7, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:196:0x051f  */
+    /* JADX WARN: Code duplicated, block: B:198:0x0524 A[LOOP:45: B:197:0x0522->B:198:0x0524, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:201:0x0531  */
+    /* JADX WARN: Code duplicated, block: B:203:0x053e A[LOOP:46: B:202:0x053c->B:203:0x053e, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:207:0x054e A[LOOP:47: B:205:0x054a->B:207:0x054e, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:210:0x058e  */
+    /* JADX WARN: Code duplicated, block: B:212:0x0593  */
+    /* JADX WARN: Code duplicated, block: B:225:0x05fa  */
+    /* JADX WARN: Code duplicated, block: B:228:0x060f  */
+    /* JADX WARN: Code duplicated, block: B:230:0x0613  */
+    /* JADX WARN: Code duplicated, block: B:233:0x061c A[LOOP:50: B:232:0x061a->B:233:0x061c, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:236:0x0629  */
+    /* JADX WARN: Code duplicated, block: B:238:0x0639  */
+    /* JADX WARN: Code duplicated, block: B:240:0x063c A[LOOP:52: B:239:0x063a->B:240:0x063c, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:244:0x0672  */
+    /* JADX WARN: Code duplicated, block: B:246:0x067a A[LOOP:54: B:245:0x0678->B:246:0x067a, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:250:0x0697  */
+    /* JADX WARN: Code duplicated, block: B:252:0x069d  */
+    /* JADX WARN: Code duplicated, block: B:253:0x069f  */
+    /* JADX WARN: Code duplicated, block: B:257:0x06aa  */
+    /* JADX WARN: Code duplicated, block: B:259:0x06b0  */
+    /* JADX WARN: Code duplicated, block: B:260:0x06b2  */
+    /* JADX WARN: Code duplicated, block: B:264:0x06bb  */
+    /* JADX WARN: Code duplicated, block: B:268:0x06c2  */
+    /* JADX WARN: Code duplicated, block: B:272:0x06ee  */
+    /* JADX WARN: Code duplicated, block: B:273:0x06f0  */
+    /* JADX WARN: Code duplicated, block: B:276:0x06f8  */
+    /* JADX WARN: Code duplicated, block: B:278:0x06fc  */
+    /* JADX WARN: Code duplicated, block: B:280:0x0705  */
+    /* JADX WARN: Code duplicated, block: B:282:0x0709  */
+    /* JADX WARN: Code duplicated, block: B:284:0x0711 A[DONT_INVERT] */
+    /* JADX WARN: Code duplicated, block: B:285:0x0713  */
+    /* JADX WARN: Code duplicated, block: B:288:0x0764  */
+    /* JADX WARN: Code duplicated, block: B:292:0x077b A[LOOP:58: B:267:0x06c0->B:292:0x077b, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:293:0x077f A[LOOP:57: B:263:0x06b9->B:293:0x077f, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:296:0x0789  */
+    /* JADX WARN: Code duplicated, block: B:297:0x078f  */
+    /* JADX WARN: Code duplicated, block: B:300:0x07a6  */
+    /* JADX WARN: Code duplicated, block: B:302:0x07a9  */
+    /* JADX WARN: Code duplicated, block: B:304:0x07ae  */
+    /* JADX WARN: Code duplicated, block: B:306:0x07b6  */
+    /* JADX WARN: Code duplicated, block: B:309:0x07bd  */
+    /* JADX WARN: Code duplicated, block: B:313:0x07c7 A[LOOP:61: B:312:0x07c5->B:313:0x07c7, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:316:0x07dc A[LOOP:62: B:315:0x07da->B:316:0x07dc, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:320:0x07ee  */
+    /* JADX WARN: Code duplicated, block: B:322:0x07f1 A[DONT_INVERT] */
+    /* JADX WARN: Code duplicated, block: B:323:0x07f3  */
+    /* JADX WARN: Code duplicated, block: B:325:0x0807 A[PHI: r18 r34
+      0x0807: PHI (r18v14 double[]) = (r18v11 double[]), (r18v15 double[]) binds: [B:328:0x0855, B:324:0x0805] A[DONT_GENERATE, DONT_INLINE]
+      0x0807: PHI (r34v5 int) = (r34v2 int), (r34v6 int) binds: [B:328:0x0855, B:324:0x0805] A[DONT_GENERATE, DONT_INLINE]] */
+    /* JADX WARN: Code duplicated, block: B:326:0x0809 A[PHI: r18 r34
+      0x0809: PHI (r18v12 double[]) = (r18v11 double[]), (r18v15 double[]) binds: [B:328:0x0855, B:324:0x0805] A[DONT_GENERATE, DONT_INLINE]
+      0x0809: PHI (r34v3 int) = (r34v2 int), (r34v6 int) binds: [B:328:0x0855, B:324:0x0805] A[DONT_GENERATE, DONT_INLINE]] */
+    /* JADX WARN: Code duplicated, block: B:327:0x080b  */
+    /* JADX WARN: Code duplicated, block: B:333:0x0868  */
+    /* JADX WARN: Code duplicated, block: B:337:0x086f  */
+    /* JADX WARN: Code duplicated, block: B:341:0x087c A[LOOP:67: B:340:0x087a->B:341:0x087c, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:343:0x088f A[LOOP:66: B:336:0x086d->B:343:0x088f, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:344:0x0892 A[LOOP:65: B:332:0x0866->B:344:0x0892, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:348:0x089a  */
+    /* JADX WARN: Code duplicated, block: B:34:0x00f7  */
+    /* JADX WARN: Code duplicated, block: B:352:0x08a1  */
+    /* JADX WARN: Code duplicated, block: B:356:0x08c5 A[EDGE_INSN: B:356:0x08c5->B:360:0x08ce BREAK  A[LOOP:68: B:347:0x0898->B:358:0x08ca]] */
+    /* JADX WARN: Code duplicated, block: B:357:0x08c7 A[LOOP:69: B:351:0x089f->B:357:0x08c7, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:358:0x08ca A[LOOP:68: B:347:0x0898->B:358:0x08ca, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:362:0x08d3 A[LOOP:70: B:361:0x08d1->B:362:0x08d3, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:365:0x08e3  */
+    /* JADX WARN: Code duplicated, block: B:366:0x08eb  */
+    /* JADX WARN: Code duplicated, block: B:369:0x08f3  */
+    /* JADX WARN: Code duplicated, block: B:36:0x010b  */
+    /* JADX WARN: Code duplicated, block: B:372:0x0908  */
+    /* JADX WARN: Code duplicated, block: B:378:0x0930  */
+    /* JADX WARN: Code duplicated, block: B:380:0x093a  */
+    /* JADX WARN: Code duplicated, block: B:382:0x0946  */
+    /* JADX WARN: Code duplicated, block: B:384:0x0952  */
+    /* JADX WARN: Code duplicated, block: B:387:0x0993  */
+    /* JADX WARN: Code duplicated, block: B:389:0x099f  */
+    /* JADX WARN: Code duplicated, block: B:392:0x09ac  */
+    /* JADX WARN: Code duplicated, block: B:394:0x09b1  */
+    /* JADX WARN: Code duplicated, block: B:396:0x09bb  */
+    /* JADX WARN: Code duplicated, block: B:397:0x09be  */
+    /* JADX WARN: Code duplicated, block: B:39:0x011a A[LOOP:0: B:37:0x0117->B:39:0x011a, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:400:0x09da  */
+    /* JADX WARN: Code duplicated, block: B:401:0x09dd  */
+    /* JADX WARN: Code duplicated, block: B:403:0x09e1 A[ADDED_TO_REGION] */
+    /* JADX WARN: Code duplicated, block: B:404:0x09e3  */
+    /* JADX WARN: Code duplicated, block: B:406:0x09e7 A[ADDED_TO_REGION] */
+    /* JADX WARN: Code duplicated, block: B:411:0x09f5  */
+    /* JADX WARN: Code duplicated, block: B:419:0x0a37  */
+    /* JADX WARN: Code duplicated, block: B:421:0x0a42  */
+    /* JADX WARN: Code duplicated, block: B:423:0x0a4c  */
+    /* JADX WARN: Code duplicated, block: B:427:0x0a55  */
+    /* JADX WARN: Code duplicated, block: B:429:0x0a61  */
+    /* JADX WARN: Code duplicated, block: B:42:0x0126  */
+    /* JADX WARN: Code duplicated, block: B:432:0x0a67  */
+    /* JADX WARN: Code duplicated, block: B:434:0x0a6f  */
+    /* JADX WARN: Code duplicated, block: B:435:0x0a86  */
+    /* JADX WARN: Code duplicated, block: B:437:0x0a8d  */
+    /* JADX WARN: Code duplicated, block: B:438:0x0a92  */
+    /* JADX WARN: Code duplicated, block: B:43:0x0143  */
+    /* JADX WARN: Code duplicated, block: B:441:0x0aa0  */
+    /* JADX WARN: Code duplicated, block: B:443:0x0aba A[LOOP:83: B:442:0x0ab8->B:443:0x0aba, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:449:0x0ae9  */
+    /* JADX WARN: Code duplicated, block: B:451:0x0af1 A[LOOP:1: B:447:0x0ae3->B:451:0x0af1, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:456:0x0b11  */
+    /* JADX WARN: Code duplicated, block: B:459:0x0b25  */
+    /* JADX WARN: Code duplicated, block: B:45:0x0155 A[LOOP:12: B:44:0x0153->B:45:0x0155, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:466:0x0b54 A[LOOP:4: B:464:0x0b4e->B:466:0x0b54, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:470:0x0b87  */
+    /* JADX WARN: Code duplicated, block: B:472:0x0ba8  */
+    /* JADX WARN: Code duplicated, block: B:473:0x0bad  */
+    /* JADX WARN: Code duplicated, block: B:476:0x0bbd  */
+    /* JADX WARN: Code duplicated, block: B:479:0x0bce  */
+    /* JADX WARN: Code duplicated, block: B:486:0x0be9 A[DONT_INVERT] */
+    /* JADX WARN: Code duplicated, block: B:487:0x0beb  */
+    /* JADX WARN: Code duplicated, block: B:489:0x0bfa A[LOOP:7: B:488:0x0bf8->B:489:0x0bfa, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:48:0x015d A[LOOP:13: B:47:0x015b->B:48:0x015d, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:492:0x0c06 A[LOOP:8: B:491:0x0c04->B:492:0x0c06, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:496:0x0c12 A[LOOP:9: B:494:0x0c0e->B:496:0x0c12, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:499:0x0c1c A[LOOP:10: B:498:0x0c1a->B:499:0x0c1c, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:502:0x0c39  */
+    /* JADX WARN: Code duplicated, block: B:505:0x0c53  */
+    /* JADX WARN: Code duplicated, block: B:512:0x0c74  */
+    /* JADX WARN: Code duplicated, block: B:515:0x0c7d  */
+    /* JADX WARN: Code duplicated, block: B:51:0x016a  */
+    /* JADX WARN: Code duplicated, block: B:522:0x0b07 A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:525:0x0b3a A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:527:0x0b1e A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:53:0x0174  */
+    /* JADX WARN: Code duplicated, block: B:556:0x020f A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:55:0x018f  */
+    /* JADX WARN: Code duplicated, block: B:576:0x0352 A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:579:0x037e A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:57:0x0197  */
+    /* JADX WARN: Code duplicated, block: B:581:0x0368 A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:587:0x03fc A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:603:0x0587 A[EDGE_INSN: B:603:0x0587->B:208:0x0587 BREAK  A[LOOP:47: B:205:0x054a->B:207:0x054e], SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:60:0x019d  */
+    /* JADX WARN: Code duplicated, block: B:621:0x0783 A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:622:0x06bf A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:623:0x0783 A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:624:0x06c6 A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:630:0x07be A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:633:0x0897 A[EDGE_INSN: B:633:0x0897->B:346:0x0897 BREAK  A[LOOP:63: B:318:0x07ea->B:342:0x0887, LOOP_LABEL: LOOP:63: B:318:0x07ea->B:342:0x0887], SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:634:0x0897 A[EDGE_INSN: B:634:0x0897->B:346:0x0897 BREAK  A[LOOP:63: B:318:0x07ea->B:342:0x0887, LOOP_LABEL: LOOP:63: B:318:0x07ea->B:342:0x0887], SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:635:0x0895 A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:642:0x08cd A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:643:0x089e A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:644:0x08a5 A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:645:0x08cd A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:649:0x0917 A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:651:0x0901 A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:658:0x09ff A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:662:0x09eb A[ADDED_TO_REGION, REMOVE, SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:664:0x0a98 A[EDGE_INSN: B:664:0x0a98->B:439:0x0a98 BREAK  A[LOOP:79: B:417:0x0a33->B:436:0x0a88], SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:669:0x0a4d A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:672:0x0a62 A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:79:0x020e  */
+    /* JADX WARN: Code duplicated, block: B:83:0x0234  */
+    /* JADX WARN: Code duplicated, block: B:88:0x0255 A[LOOP:20: B:87:0x0253->B:88:0x0255, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:92:0x026a  */
+    /* JADX WARN: Code duplicated, block: B:94:0x0276  */
+    /* JADX WARN: Code duplicated, block: B:96:0x0281  */
+    /* JADX WARN: Code duplicated, block: B:98:0x02a6  */
+    /* JADX WARN: Instruction removed from duplicated block: B:118:0x0330, please report this as an issue */
+    /* JADX WARN: Instruction removed from duplicated block: B:441:0x0aa0, please report this as an issue */
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Type inference failed for: r11v9 */
+    /* JADX WARN: Type inference failed for: r25v1 */
+    /* JADX WARN: Type inference failed for: r25v2, types: [java.lang.Throwable, oh0] */
+    /* JADX WARN: Type inference failed for: r25v3 */
+    /* JADX WARN: Type inference failed for: r51v0 */
+    /* JADX WARN: Type inference failed for: r51v1 */
+    /* JADX WARN: Type inference failed for: r51v2 */
+    /* JADX WARN: Type inference failed for: r51v3 */
+    /* JADX WARN: Type inference failed for: r51v4 */
+    /* JADX WARN: Type inference failed for: r6v13 */
+    /* JADX WARN: Type inference failed for: r6v14 */
+    /* JADX WARN: Type inference failed for: r6v15 */
+    /* JADX WARN: Type inference failed for: r6v18 */
+    /* JADX WARN: Type inference failed for: r6v23 */
+    /* JADX WARN: Type inference failed for: r6v24 */
+    /* JADX WARN: Type inference failed for: r6v27 */
+    /* JADX WARN: Type inference failed for: r6v30 */
+    /* JADX WARN: Type inference failed for: r6v35 */
+    /* JADX WARN: Type inference failed for: r6v38 */
+    /* JADX WARN: Type inference failed for: r6v39 */
+    /* JADX WARN: Type inference failed for: r6v40, types: [int[]] */
+    /* JADX WARN: Type inference failed for: r6v58 */
+    /* JADX WARN: Type inference failed for: r6v59, types: [int[]] */
+    /* JADX WARN: Type inference failed for: r6v60 */
+    /* JADX WARN: Type inference failed for: r6v74 */
+    /* JADX WARN: Type inference failed for: r6v75 */
+    /* JADX WARN: Type inference failed for: r6v76 */
+    /* JADX WARN: Type inference failed for: r6v77 */
+    /* JADX WARN: Type inference failed for: r6v78 */
+    /* JADX WARN: Type inference failed for: r6v79 */
+    /* JADX WARN: Type inference failed for: r6v80 */
+    /* JADX WARN: Type inference failed for: r6v81 */
+    /* JADX WARN: Type inference failed for: r6v82 */
+    /* JADX WARN: Type inference failed for: r7v30, types: [int] */
+    public static oh0 d(byte[] bArr, double[] dArr, t30 t30Var, sm smVar, xc2 xc2Var, ArrayList arrayList, qa2 qa2Var) {
+        ?? r25;
+        List listA;
+        int[] iArrJ;
+        int length;
+        int i;
+        int[] iArr;
+        int i2;
+        sm smVarH0;
+        int length2;
+        int i3;
+        int i4;
+        float f;
+        float[] fArr;
+        int i5;
+        int i6;
+        int i7;
+        int i8;
+        sm smVar2;
+        hc hcVar;
+        String str;
+        ArrayList<int[]> arrayList2;
+        int i9;
+        float[] fArr2;
+        int[] iArr2;
+        int i10;
+        int i11;
+        int i12;
+        int[][] iArr3;
+        int i13;
+        float[] fArrH2;
+        ArrayList arrayList3;
+        float[][] fArr3;
+        int i14;
+        int length3;
+        int i15;
+        int[][] iArr4;
+        int i16;
+        sm smVar3;
+        float[][] fArr4;
+        int[] iArr5;
+        float[][] fArr5;
+        int i17;
+        double[] dArr2;
+        int[][] iArr6;
+        int i18;
+        int[] iArr7;
+        int i19;
+        double[] dArr3;
+        int[][] iArr8;
+        ArrayList arrayList4;
+        int[] iArr9;
+        double d;
+        double[] dArr4;
+        int i20;
+        double d2;
+        double d3;
+        double d4;
+        double d5;
+        ?? r6;
+        boolean z;
+        boolean z2;
+        double d6;
+        boolean z3;
+        int i21;
+        ?? r7;
+        List[] listArr;
+        int i22;
+        ArrayList arrayList5;
+        int i23;
+        ?? r51;
+        float[][] fArr6;
+        char c2;
+        ArrayList arrayList6;
+        int i24;
+        yn0 yn0Var;
+        char c3;
+        int i25;
+        int size;
+        double[][] dArr5;
+        int i26;
+        ?? r8;
+        List[] listArr2;
+        List[] listArr3;
+        double[][] dArr6;
+        int i27;
+        int size2;
+        int i28;
+        int i29;
+        int i30;
+        int i31;
+        double d7;
+        double d8;
+        double[] dArr7;
+        int size3;
+        double[] dArr8;
+        int i32;
+        ?? r9;
+        List[] listArr4;
+        float[] fArr7;
+        float[] fArr8;
+        double d9;
+        int i33;
+        ?? r10;
+        int i34;
+        int i35;
+        int i36;
+        double dMax;
+        int i37;
+        int i38;
+        int i39;
+        int i40;
+        int i41;
+        int i42;
+        boolean z4;
+        boolean z5;
+        ArrayList arrayList7;
+        Iterator it;
+        rq0 rq0Var;
+        Object next;
+        ?? r11;
+        int i43;
+        int i44;
+        int i45;
+        int i46;
+        double[] dArrH1;
+        int i47;
+        double[] dArrH2;
+        int i48;
+        boolean[] zArr;
+        int i49;
+        double[] dArr9;
+        int i50;
+        int[] iArr10;
+        int i51;
+        int i52;
+        int i53;
+        int i54;
+        int i55;
+        boolean[] zArr2;
+        int i56;
+        double[] dArr10;
+        double dC0;
+        float[] fArr9;
+        int i57;
+        boolean z6;
+        double d10;
+        int i58;
+        double[] dArr11;
+        double[] dArr12;
+        int i59;
+        double[] dArr13;
+        int i60;
+        boolean[] zArr3;
+        int i61;
+        boolean[] zArr4;
+        int i62;
+        int i63;
+        ?? r12;
+        int i64;
+        double[] dArrH3;
+        double[] dArrH4;
+        boolean z7;
+        int i65;
+        int i66;
+        double[] dArr14;
+        boolean[] zArr5;
+        double dC1;
+        float[] fArr10;
+        char c4;
+        boolean z8;
+        boolean z9;
+        int length4;
+        double[] dArr15;
+        int i67;
+        int i68;
+        int[] iArr11;
+        int i69;
+        hc hcVar2;
+        p5 p5VarD;
+        int i70;
+        float[] fArr11;
+        int i71;
+        float[] fArr12;
+        boolean[] zArrG;
+        int i72;
+        float[] fArr13;
+        int i73;
+        int i74;
+        int i75;
+        int i76;
+        float[] fArr14;
+        int[] iArr12;
+        double[] dArr16;
+        int i77;
+        int i78;
+        float[] fArr15;
+        int length5;
+        int i79;
+        float[] fArr16;
+        int i80;
+        int i81;
+        float[] fArr17;
+        int i82;
+        float[] fArr18;
+        int length6;
+        int i83;
+        float f2;
+        int i84;
+        int i85;
+        int i86;
+        int length7;
+        int i87;
+        float fG0;
+        int length8;
+        int[] iArr13;
+        int i88;
+        g41 g41VarF0;
+        float[] fArr19;
+        float[] fArr20;
+        float[][] fArr21;
+        int i89;
+        int i90;
+        float fMax;
+        int i91;
+        int i92;
+        ArrayList arrayList8;
+        Iterator it2;
+        rq0 rq0Var2;
+        Object next2;
+        int i93;
+        int i94;
+        int size4;
+        int i95;
+        int i96;
+        float f3;
+        int i97;
+        int size5;
+        int i98;
+        int i99;
+        int[] iArr14;
+        int i100;
+        int[] iArr15;
+        int i101;
+        int length9;
+        float f4;
+        int i102;
+        int i103;
+        float fG1;
+        int i104;
+        int length10;
+        int[] iArr16;
+        int i105;
+        int i106;
+        int i107;
+        int iE;
+        int i108;
+        int i109;
+        int i110;
+        int i111;
+        int i112;
+        int i113;
+        int i114;
+        int i115;
+        int i116;
+        ArrayList arrayList9;
+        int i117;
+        List[] listArr5;
+        int i118;
+        LinkedHashMap linkedHashMap;
+        ?? r13;
+        ArrayList arrayList10;
+        a42 a42Var;
+        int[] iArr17;
+        int i119;
+        int iJ;
+        float[] fArr22;
+        int i120;
+        float[] fArr23;
+        int i121;
+        int i122;
+        int[] iArr18;
+        int i123;
+        g41 g41Var;
+        Double d11;
+        double dDoubleValue;
+        ArrayList arrayList11;
+        Iterator it3;
+        rq0 rq0Var3;
+        Object next3;
+        int i124;
+        t30Var.getClass();
+        xc2Var.getClass();
+        qa2Var.getClass();
+        sm smVarH1 = ks1.h0(smVar == null ? ks1.tt() : smVar, bArr);
+        hc hcVar3 = smVarH1.c;
+        double d12 = 0.5d;
+        String str2 = "call observeBoard first";
+        int i125 = 8;
+        int i126 = 3;
+        int i127 = 2;
+        int i128 = 64;
+        if (arrayList == null) {
+            if (dArr != null) {
+                sq0 sq0VarG1 = v41.g1(0, 64);
+                ArrayList arrayList12 = new ArrayList();
+                Iterator it4 = sq0VarG1.iterator();
+                while (true) {
+                    rq0 rq0Var4 = (rq0) it4;
+                    if (!rq0Var4.e) {
+                        break;
+                    }
+                    Object next4 = rq0Var4.next();
+                    if (dArr[((Number) next4).intValue() * 13] < 0.5d) {
+                        arrayList12.add(next4);
+                    }
+                }
+                listA = arrayList12;
+            } else {
+                if (hcVar3 == null) {
+                    m40.f("call observeBoard first");
+                    return null;
+                }
+                float[] fArrH3 = yz1.h2(bArr);
+                float[] fArr24 = new float[64];
+                float[] fArr25 = new float[3072];
+                d12 = 0.5d;
+                float[] fArr26 = new float[3];
+                float f5 = (float) hcVar3.f;
+                int i129 = 0;
+                while (i129 < i128) {
+                    int i130 = i129 * 3072;
+                    yz1.kk(i130, 0, fArrH3, fArr26);
+                    int iE2 = uj0.e(i129, i125, i129 / 8, i127);
+                    int i131 = i126;
+                    for (int i132 = 0; i132 < 3072; i132++) {
+                        fArr25[i132] = fArr26[i132 % 3] + hcVar3.b[(iE2 * 3072) + i132];
+                    }
+                    fArr24[i129] = yz1.c2(fArrH3, i130, fArr25, 6, 26, 6, 26) / f5;
+                    i129++;
+                    i126 = i131;
+                    i125 = 8;
+                    i127 = 2;
+                    i128 = 64;
+                }
+                i126 = i126;
+                r25 = 0;
+                sq0 sq0VarG2 = v41.g1(0, i128);
+                ArrayList arrayList13 = new ArrayList();
+                Iterator it5 = sq0VarG2.iterator();
+                while (true) {
+                    rq0 rq0Var5 = (rq0) it5;
+                    if (!rq0Var5.e) {
+                        break;
+                    }
+                    Object next5 = rq0Var5.next();
+                    if (fArr24[((Number) next5).intValue()] >= 1.5d) {
+                        arrayList13.add(next5);
+                    }
+                }
+                listA = arrayList13;
+            }
+            if (listA.isEmpty()) {
+                return new oh0(bArr, dArr, smVar, xc2Var, t30Var, null, qa2Var, 0, false, false);
+            }
+            iArrJ = ty.J(listA);
+            length = iArrJ.length;
+            iArr = new int[64];
+            i2 = 0;
+            for (i = 64; i2 < i; i = 64) {
+                iArr[i2] = -1;
+                i2++;
+            }
+            if (length == 0) {
+                c3 = 1;
+                ib0 ib0Var = ib0.c;
+                yn0Var = new yn0(ib0Var, iArr, ib0Var, ib0Var, false, false, 0);
+                smVar2 = smVarH1;
+                hcVar = hcVar3;
+                i3 = -1;
+                f = Float.POSITIVE_INFINITY;
+            } else {
+                smVarH0 = ks1.h0(smVarH1, bArr);
+                length2 = iArrJ.length;
+                i3 = -1;
+                i4 = length2 * length2;
+                f = Float.POSITIVE_INFINITY;
+                fArr = new float[i4];
+                i6 = 6;
+                for (i5 = 0; i5 < i4; i5++) {
+                    fArr[i5] = Float.POSITIVE_INFINITY;
+                }
+                for (i7 = 0; i7 < length2; i7++) {
+                    fArr[(i7 * length2) + i7] = 0.0f;
+                }
+                i8 = 0;
+                while (i8 < length2) {
+                    int i133 = iArrJ[i8] * 12288;
+                    int i134 = i8 + 1;
+                    i106 = i134;
+                    while (i106 < length2) {
+                        int i135 = iArrJ[i8];
+                        sm smVar4 = smVarH1;
+                        hc hcVar4 = hcVar3;
+                        i107 = 2;
+                        iE = uj0.e(i135, 8, i135 / 8, 2);
+                        i108 = iArrJ[i106];
+                        String str3 = str2;
+                        if (iE == uj0.e(i108, 8, i108 / 8, 2)) {
+                            int i136 = i108 * 12288;
+                            i111 = 2704;
+                            i112 = -1;
+                            while (i112 < i107) {
+                                i113 = -1;
+                                while (true) {
+                                    i114 = i112;
+                                    if (i113 < i107) {
+                                        int i137 = i8;
+                                        i115 = 6;
+                                        i116 = 0;
+                                        while (true) {
+                                            if (i115 >= 58 || i116 >= i111) {
+                                                break;
+                                            }
+                                            int i138 = i115;
+                                            int i139 = 6;
+                                            for (int i140 = 58; i139 < i140; i140 = 58) {
+                                                int i141 = (((i138 << 6) + i139) * 3) + i133;
+                                                int i142 = ((i139 + i113 + ((i138 + i114) << 6)) * 3) + i136;
+                                                int i143 = i139;
+                                                int iAbs = Math.abs((bArr[i141] & 255) - (bArr[i142] & 255));
+                                                int i144 = i116;
+                                                int iAbs2 = Math.abs((bArr[i141 + 1] & 255) - (bArr[i142 + 1] & 255));
+                                                if (iAbs2 > iAbs) {
+                                                    iAbs = iAbs2;
+                                                }
+                                                int iAbs3 = Math.abs((bArr[i141 + 2] & 255) - (bArr[i142 + 2] & 255));
+                                                if (iAbs3 > iAbs) {
+                                                    iAbs = iAbs3;
+                                                }
+                                                i116 = iAbs > 40 ? i144 + 1 : i144;
+                                                i139 = i143 + 1;
+                                            }
+                                            i115 = i138 + 1;
+                                        }
+                                        if (i116 < i111) {
+                                            i111 = i116;
+                                        }
+                                        i113++;
+                                        i112 = i114;
+                                        i8 = i137;
+                                        i107 = 2;
+                                    }
+                                }
+                                i112 = i114 + 1;
+                                i107 = 2;
+                            }
+                            i109 = i8;
+                            i110 = i106;
+                            float f6 = (float) (((double) i111) / 2704.0d);
+                            fArr[(i109 * length2) + i110] = f6;
+                            fArr[(i110 * length2) + i109] = f6;
+                        } else {
+                            i109 = i8;
+                            i110 = i106;
+                        }
+                        i106 = i110 + 1;
+                        str2 = str3;
+                        i8 = i109;
+                        smVarH1 = smVar4;
+                        hcVar3 = hcVar4;
+                    }
+                    i8 = i134;
+                }
+                smVar2 = smVarH1;
+                hcVar = hcVar3;
+                str = str2;
+                arrayList2 = new ArrayList();
+                for (i9 = 0; i9 < length; i9++) {
+                    arrayList2.add(new int[]{i9});
+                }
+                fArr2 = new float[length * length];
+                while (arrayList2.size() > 1) {
+                    size4 = arrayList2.size();
+                    i95 = -1;
+                    i96 = -1;
+                    f3 = Float.POSITIVE_INFINITY;
+                    i97 = 0;
+                    while (i97 < size4) {
+                        int i145 = i97 + 1;
+                        size5 = arrayList2.size();
+                        int i146 = size4;
+                        i98 = i145;
+                        while (i98 < size5) {
+                            Object obj = arrayList2.get(i97);
+                            obj.getClass();
+                            i99 = i97;
+                            iArr14 = (int[]) obj;
+                            Object obj2 = arrayList2.get(i98);
+                            obj2.getClass();
+                            i100 = i98;
+                            iArr15 = (int[]) obj2;
+                            i101 = i95;
+                            length9 = iArr14.length;
+                            f4 = f3;
+                            i102 = 0;
+                            i103 = 0;
+                            while (i102 < length9) {
+                                i104 = iArr14[i102];
+                                int i147 = i102;
+                                length10 = iArr15.length;
+                                iArr16 = iArr15;
+                                i105 = 0;
+                                while (i105 < length10) {
+                                    fArr2[i103] = fArr[(i104 * length) + iArr16[i105]];
+                                    i105++;
+                                    i103++;
+                                }
+                                i102 = i147 + 1;
+                                iArr15 = iArr16;
+                            }
+                            fG1 = yz1.g0(fArr2, 0, i103) / i103;
+                            if (fG1 < f4) {
+                                f3 = fG1;
+                                i95 = i99;
+                                i96 = i100;
+                            } else {
+                                i95 = i101;
+                                f3 = f4;
+                            }
+                            i98 = i100 + 1;
+                            i97 = i99;
+                        }
+                        i97 = i145;
+                        size4 = i146;
+                    }
+                    if (i95 < 0 || f3 > 0.025f) {
+                        break;
+                    }
+                    Object obj3 = arrayList2.get(i95);
+                    obj3.getClass();
+                    int[] iArr19 = (int[]) obj3;
+                    Object obj4 = arrayList2.get(i96);
+                    obj4.getClass();
+                    int[] iArr20 = (int[]) obj4;
+                    int length11 = iArr19.length;
+                    int length12 = iArr20.length;
+                    int[] iArrCopyOf = Arrays.copyOf(iArr19, length11 + length12);
+                    System.arraycopy(iArr20, 0, iArrCopyOf, length11, length12);
+                    arrayList2.set(i95, iArrCopyOf);
+                    arrayList2.remove(i96);
+                }
+                if (arrayList2.size() > 1) {
+                    zy.j3(arrayList2, new ql0((byte) 7));
+                }
+                iArr2 = new int[length];
+                i10 = 0;
+                for (int[] iArr21 : arrayList2) {
+                    int i148 = i10 + 1;
+                    for (int i149 : iArr21) {
+                        iArr2[i149] = i10;
+                    }
+                    i10 = i148;
+                }
+                i12 = 0;
+                for (i11 = 0; i11 < length; i11++) {
+                    i93 = iArr2[i11] + 1;
+                    if (i93 > i12) {
+                        i12 = i93;
+                    }
+                }
+                iArr3 = new int[i12][];
+                for (i13 = 0; i13 < i12; i13++) {
+                    sq0 sq0VarG3 = v41.g1(0, length);
+                    arrayList8 = new ArrayList();
+                    it2 = sq0VarG3.iterator();
+                    while (true) {
+                        rq0Var2 = (rq0) it2;
+                        if (rq0Var2.e) {
+                            next2 = rq0Var2.next();
+                            if (iArr2[((Number) next2).intValue()] == i13) {
+                                arrayList8.add(next2);
+                            }
+                        }
+                    }
+                    iArr3[i13] = ty.J(arrayList8);
+                }
+                fArrH2 = yz1.h2(bArr);
+                arrayList3 = new ArrayList(length);
+                fArr3 = new float[length][];
+                i14 = 0;
+                while (i14 < length) {
+                    fArr3[i14] = new float[i126];
+                    i14++;
+                    i126 = 3;
+                }
+                length3 = iArrJ.length;
+                i15 = 0;
+                while (i15 < length3) {
+                    int i150 = iArrJ[i15];
+                    int[][] iArr22 = iArr3;
+                    int i151 = length;
+                    g41VarF0 = ks1.f0(smVarH0, fArrH2, i150 * 3072, uj0.e(i150, 8, i150 / 8, 2), 'P', "tmp");
+                    sm smVar5 = smVarH0;
+                    fArr19 = g41VarF0.e;
+                    arrayList3.add(fArr19);
+                    fArr20 = new float[3];
+                    fArr21 = fArr3;
+                    int i152 = length3;
+                    i89 = 0;
+                    for (i90 = 0; i90 < 1024; i90++) {
+                        if (fArr19[i90] > 0.5f) {
+                            int i153 = i89 + 1;
+                            for (i92 = 0; i92 < 3; i92++) {
+                                fArr20[i92] = fArr20[i92] + g41VarF0.f[(i90 * 3) + i92];
+                            }
+                            i89 = i153;
+                        }
+                    }
+                    fMax = Math.max(i89, 1.0f);
+                    for (i91 = 0; i91 < 3; i91++) {
+                        fArr21[i15][i91] = fArr20[i91] / fMax;
+                    }
+                    i15++;
+                    iArr3 = iArr22;
+                    fArr3 = fArr21;
+                    length3 = i152;
+                    smVarH0 = smVar5;
+                    length = i151;
+                }
+                iArr4 = iArr3;
+                i16 = length;
+                smVar3 = smVarH0;
+                fArr4 = fArr3;
+                iArr5 = new int[i12];
+                fArr5 = new float[i12][];
+                for (i17 = 0; i17 < i12; i17++) {
+                    fArr5[i17] = new float[3];
+                }
+                dArr2 = new double[i12];
+                iArr6 = new int[i12][];
+                i18 = 0;
+                while (i18 < i12) {
+                    length8 = iArr4[i18].length;
+                    iArr13 = new int[length8];
+                    int[] iArr23 = iArr5;
+                    for (i88 = 0; i88 < length8; i88++) {
+                        iArr13[i88] = iArrJ[iArr4[i18][i88]];
+                    }
+                    iArr6[i18] = iArr13;
+                    i18++;
+                    iArr5 = iArr23;
+                }
+                iArr7 = iArr5;
+                i19 = 0;
+                while (i19 < i12) {
+                    iArr12 = iArr4[i19];
+                    if (iArr12.length > 2) {
+                        fArr18 = new float[iArr12.length];
+                        length6 = iArr12.length;
+                        i83 = -1;
+                        f2 = Float.POSITIVE_INFINITY;
+                        i84 = 0;
+                        while (i84 < length6) {
+                            i85 = iArr12[i84];
+                            i86 = i84;
+                            length7 = iArr12.length;
+                            double[] dArr17 = dArr2;
+                            for (i87 = 0; i87 < length7; i87++) {
+                                fArr18[i87] = fArr[(i85 * i16) + iArr12[i87]];
+                            }
+                            fG0 = yz1.g0(fArr18, 0, iArr12.length);
+                            if (i83 >= 0 || fG0 < f2) {
+                                f2 = fG0;
+                                i83 = i86;
+                            }
+                            i84 = i86 + 1;
+                            dArr2 = dArr17;
+                        }
+                        dArr16 = dArr2;
+                        i77 = iArr12[i83];
+                    } else {
+                        dArr16 = dArr2;
+                        i77 = iArr12[0];
+                    }
+                    iArr7[i19] = i77;
+                    i78 = 3;
+                    fArr15 = new float[3];
+                    length5 = iArr12.length;
+                    i79 = 0;
+                    while (i79 < length5) {
+                        i81 = iArr12[i79];
+                        fArr17 = fArr15;
+                        i82 = 0;
+                        while (i82 < i78) {
+                            fArr17[i82] = fArr17[i82] + fArr4[i81][i82];
+                            i82++;
+                            i78 = 3;
+                        }
+                        i79++;
+                        fArr15 = fArr17;
+                        i78 = 3;
+                    }
+                    fArr16 = fArr15;
+                    i80 = 0;
+                    while (i80 < i78) {
+                        fArr5[i19][i80] = fArr16[i80] / iArr12.length;
+                        i80++;
+                        i78 = 3;
+                    }
+                    float[] fArr27 = fArr5[i19];
+                    double d13 = fArr27[0];
+                    double[] dArr18 = y80.b;
+                    dArr16[i19] = (((double) fArr27[2]) * dArr18[2]) + (((double) fArr27[1]) * dArr18[1]) + (d13 * dArr18[0]);
+                    i19++;
+                    dArr2 = dArr16;
+                    iArr6 = iArr6;
+                }
+                dArr3 = dArr2;
+                iArr8 = iArr6;
+                arrayList4 = new ArrayList();
+                if (i12 > 1) {
+                    iArr11 = new int[i12];
+                    for (i69 = 0; i69 < i12; i69++) {
+                        iArr11[i69] = iArrJ[iArr7[i69]];
+                    }
+                    hcVar2 = smVar3.c;
+                    if (hcVar2 != null) {
+                        m40.f(str);
+                        return r25;
+                    }
+                    p5VarD = xq0.d(hcVar2, bArr);
+                    i70 = i12 << 6;
+                    fArr11 = new float[i70];
+                    d = 1.0d;
+                    for (i71 = 0; i71 < i70; i71++) {
+                        fArr11[i71] = Float.POSITIVE_INFINITY;
+                    }
+                    fArr12 = new float[i12];
+                    zArrG = ks1.G(smVar3, p5VarD, iArrJ);
+                    i72 = 0;
+                    while (true) {
+                        iArr9 = iArrJ;
+                        if (i72 < i12) {
+                            break;
+                        }
+                        float[] fArr28 = (float[]) p5VarD.b;
+                        int i154 = iArr11[i72];
+                        sm smVar6 = smVar3;
+                        float[] fArr29 = fArr12;
+                        g41 g41VarF1 = ks1.f0(smVar6, fArr28, i154 * 3072, uj0.e(i154, 8, i154 / 8, 2), 'P', "tmp");
+                        fArr29[i72] = g41VarF1.b();
+                        ks1.yy(g41VarF1, p5VarD, zArrG, fArr11, i72 << 6);
+                        i72++;
+                        fArr12 = fArr29;
+                        iArrJ = iArr9;
+                        smVar3 = smVar6;
+                        iArr11 = iArr11;
+                    }
+                    fArr13 = fArr12;
+                    int[] iArr24 = iArr11;
+                    i73 = 0;
+                    while (i73 < i12) {
+                        i74 = i73 + 1;
+                        i75 = i74;
+                        while (i75 < i12) {
+                            if (fArr13[i73] >= 12.0d || fArr13[i75] < 12.0d) {
+                                i76 = i74;
+                                fArr14 = fArr11;
+                            } else {
+                                fArr14 = fArr11;
+                                double dMax2 = Math.max(y80.b2(fArr11, i73 << 6, iArr8[i75]), y80.b2(fArr11, i75 << 6, iArr8[i73]));
+                                int i155 = iArr24[i73];
+                                i76 = i74;
+                                int iE3 = uj0.e(i155, 8, i155 / 8, 2);
+                                int i156 = iArr24[i75];
+                                double d14 = iE3 == uj0.e(i156, 8, i156 / 8, 2) ? 0.3d : d12;
+                                if (Math.abs(dMax2) <= Double.MAX_VALUE && dMax2 <= d14) {
+                                    arrayList4.add(new dt1(1.0d - (dMax2 / d14), i73, i75));
+                                }
+                            }
+                            i75++;
+                            i74 = i76;
+                            fArr11 = fArr14;
+                        }
+                        i73 = i74;
+                        fArr11 = fArr11;
+                    }
+                } else {
+                    iArr9 = iArrJ;
+                    d = 1.0d;
+                }
+                dArr4 = new double[i12];
+                for (i20 = 0; i20 < i12; i20++) {
+                    dArr4[i20] = iArr4[i20].length;
+                }
+                if (dArr != null) {
+                    i58 = 64;
+                    d2 = 0.19999999999999996d;
+                    dArr11 = new double[64];
+                    d3 = 25.0d;
+                    dArr12 = new double[12];
+                    i59 = 0;
+                    while (i59 < i58) {
+                        for (i68 = 0; i68 < 12; i68++) {
+                            dArr12[i68] = dArr[(i59 * 13) + 1 + i68] + 1.0E-6d;
+                        }
+                        dArr11[i59] = yz1.f3(dArr12, 0, i6) / yz1.f3(dArr12, 0, 12);
+                        i59++;
+                        i58 = 64;
+                        i6 = 6;
+                    }
+                    d4 = 0.8d;
+                    dArr13 = new double[i12];
+                    for (i60 = 0; i60 < i12; i60++) {
+                        length4 = iArr8[i60].length;
+                        dArr15 = new double[length4];
+                        for (i67 = 0; i67 < length4; i67++) {
+                            dArr15[i67] = dArr11[iArr8[i60][i67]];
+                        }
+                        dArr13[i60] = yz1.f3(dArr15, 0, length4) / ((double) length4);
+                    }
+                    zArr3 = new boolean[i12];
+                    for (i61 = 0; i61 < i12; i61++) {
+                        if (dArr13[i61] >= 0.8d) {
+                            z9 = true;
+                        } else {
+                            z9 = false;
+                        }
+                        zArr3[i61] = z9;
+                    }
+                    zArr4 = new boolean[i12];
+                    for (i62 = 0; i62 < i12; i62++) {
+                        if (dArr13[i62] <= 0.19999999999999996d) {
+                            z8 = true;
+                        } else {
+                            z8 = false;
+                        }
+                        zArr4[i62] = z8;
+                    }
+                    i63 = 0;
+                    while (true) {
+                        if (i63 >= i12) {
+                            if (zArr3[i63]) {
+                                i64 = 0;
+                                while (true) {
+                                    if (i64 < i12) {
+                                        if (zArr4[i64]) {
+                                            dArrH3 = y80.h1(fArr5, dArr4, zArr3);
+                                            dArrH4 = y80.h1(fArr5, dArr4, zArr4);
+                                            if (y80.c0(dArrH3[0] - dArrH4[0], dArrH3[1] - dArrH4[1], dArrH3[2] - dArrH4[2]) >= 25.0d) {
+                                                z7 = true;
+                                            } else {
+                                                z7 = false;
+                                            }
+                                            r12 = new int[i12];
+                                            i65 = 0;
+                                            while (i65 < i12) {
+                                                if (zArr3[i65]) {
+                                                    i66 = i65;
+                                                    dArr14 = dArr13;
+                                                    zArr5 = zArr3;
+                                                } else {
+                                                    if (zArr4[i65]) {
+                                                        i66 = i65;
+                                                        dArr14 = dArr13;
+                                                        zArr5 = zArr3;
+                                                    } else {
+                                                        if (z7) {
+                                                            float[] fArr30 = fArr5[i65];
+                                                            i66 = i65;
+                                                            dArr14 = dArr13;
+                                                            zArr5 = zArr3;
+                                                            dC1 = y80.c0(((double) fArr30[0]) - dArrH3[0], ((double) fArr30[1]) - dArrH3[1], ((double) fArr30[2]) - dArrH3[2]);
+                                                            fArr10 = fArr5[i66];
+                                                            if (dC1 <= y80.c0(((double) fArr10[0]) - dArrH4[0], ((double) fArr10[1]) - dArrH4[1], ((double) fArr10[2]) - dArrH4[2])) {
+                                                            }
+                                                        } else {
+                                                            i66 = i65;
+                                                            dArr14 = dArr13;
+                                                            zArr5 = zArr3;
+                                                            if (dArr14[i66] >= d12) {
+                                                            }
+                                                        }
+                                                        r12[i66] = c4;
+                                                        i65 = i66 + 1;
+                                                        dArr13 = dArr14;
+                                                        zArr3 = zArr5;
+                                                    }
+                                                    c4 = 1;
+                                                    r12[i66] = c4;
+                                                    i65 = i66 + 1;
+                                                    dArr13 = dArr14;
+                                                    zArr3 = zArr5;
+                                                }
+                                                c4 = 0;
+                                                r12[i66] = c4;
+                                                i65 = i66 + 1;
+                                                dArr13 = dArr14;
+                                                zArr3 = zArr5;
+                                            }
+                                            break;
+                                        }
+                                        i64++;
+                                    }
+                                }
+                            } else {
+                                i63++;
+                            }
+                        }
+                        r12 = r25;
+                        break;
+                    }
+                    if (r12 != 0) {
+                        d5 = 0.19999999999999996d;
+                        z = true;
+                        z2 = true;
+                        r6 = r12;
+                    }
+                    if (r6 == 0) {
+                        if (i12 >= 2) {
+                            i43 = 0;
+                            i44 = 0;
+                            for (i45 = 1; i45 < i12; i45++) {
+                                d10 = dArr3[i45];
+                                if (d10 > dArr3[i43]) {
+                                    i43 = i45;
+                                }
+                                if (d10 < dArr3[i44]) {
+                                    i44 = i45;
+                                }
+                            }
+                            dArrH1 = new double[3];
+                            i47 = 0;
+                            while (i47 < 3) {
+                                dArrH1[i47] = fArr5[i43][i47];
+                                i47++;
+                                d5 = d5;
+                            }
+                            d6 = d5;
+                            dArrH2 = new double[3];
+                            i48 = 0;
+                            for (i46 = 3; i48 < i46; i46 = 3) {
+                                dArrH2[i48] = fArr5[i44][i48];
+                                i48++;
+                            }
+                            zArr = new boolean[i12];
+                            i49 = 0;
+                            loop63: while (true) {
+                                if (i49 < 12) {
+                                    dArr9 = dArrH1;
+                                    break;
+                                }
+                                i53 = 0;
+                                while (i53 < i12) {
+                                    if (i49 == 0) {
+                                        i57 = i49;
+                                        dArr10 = dArrH1;
+                                        if (y80.c1(fArr5[i53], dArrH1) <= y80.c1(fArr5[i53], dArrH2)) {
+                                            z6 = true;
+                                        } else {
+                                            z6 = false;
+                                        }
+                                    } else {
+                                        float[] fArr31 = fArr5[i53];
+                                        dArr10 = dArrH1;
+                                        dC0 = y80.c0(((double) fArr31[0]) - dArr10[0], ((double) fArr31[1]) - dArr10[1], ((double) fArr31[2]) - dArr10[2]);
+                                        fArr9 = fArr5[i53];
+                                        i57 = i49;
+                                        if (dC0 <= y80.c0(((double) fArr9[0]) - dArrH2[0], ((double) fArr9[1]) - dArrH2[1], ((double) fArr9[2]) - dArrH2[2])) {
+                                            z6 = true;
+                                        } else {
+                                            z6 = false;
+                                        }
+                                    }
+                                    zArr[i53] = z6;
+                                    i53++;
+                                    dArrH1 = dArr10;
+                                    i49 = i57;
+                                }
+                                int i157 = i49;
+                                dArr9 = dArrH1;
+                                i54 = 0;
+                                while (true) {
+                                    if (i54 >= i12) {
+                                        break loop63;
+                                    }
+                                    if (!zArr[i54]) {
+                                        break;
+                                    }
+                                    i54++;
+                                }
+                                i55 = 0;
+                                while (true) {
+                                    if (i55 < i12) {
+                                        break loop63;
+                                    }
+                                    if (zArr[i55]) {
+                                        break;
+                                    }
+                                    i55++;
+                                }
+                                dArrH1 = y80.h1(fArr5, dArr4, zArr);
+                                zArr2 = new boolean[i12];
+                                for (i56 = 0; i56 < i12; i56++) {
+                                    zArr2[i56] = !zArr[i56];
+                                }
+                                dArrH2 = y80.h1(fArr5, dArr4, zArr2);
+                                i49 = i157 + 1;
+                            }
+                            i50 = 0;
+                            while (true) {
+                                if (i50 >= i12) {
+                                    if (zArr[i50]) {
+                                        i52 = 0;
+                                        while (true) {
+                                            if (i52 >= i12) {
+                                                if (zArr[i52]) {
+                                                    i52++;
+                                                } else if (y80.c0(dArr9[0] - dArrH2[0], dArr9[1] - dArrH2[1], dArr9[2] - dArrH2[2]) > d3) {
+                                                    z = true;
+                                                    break;
+                                                }
+                                            }
+                                        }
+                                    } else {
+                                        i50++;
+                                    }
+                                }
+                                z = false;
+                                break;
+                            }
+                            iArr10 = new int[i12];
+                            for (i51 = 0; i51 < i12; i51++) {
+                                iArr10[i51] = !zArr[i51] ? 1 : 0;
+                            }
+                            r11 = iArr10;
+                        } else {
+                            d6 = d5;
+                            i21 = 2;
+                            z3 = false;
+                            r7 = new int[i12];
+                        }
+                        listArr = new List[i21];
+                        i22 = 0;
+                        while (i22 < i21) {
+                            sq0 sq0VarG4 = v41.g1(0, i12);
+                            arrayList7 = new ArrayList();
+                            it = sq0VarG4.iterator();
+                            while (true) {
+                                rq0Var = (rq0) it;
+                                if (rq0Var.e) {
+                                    next = rq0Var.next();
+                                    if (r7[((Number) next).intValue()] == i22) {
+                                        arrayList7.add(next);
+                                    }
+                                }
+                            }
+                            listArr[i22] = arrayList7;
+                            i22++;
+                            i21 = 2;
+                        }
+                        arrayList5 = new ArrayList();
+                        i23 = 0;
+                        if (listArr[0].isEmpty()) {
+                            r51 = r7;
+                            fArr6 = fArr5;
+                            c2 = 1;
+                        } else {
+                            c2 = 1;
+                            if (!listArr[1].isEmpty()) {
+                                size = listArr[0].size();
+                                dArr5 = new double[size][];
+                                i26 = 0;
+                                listArr2 = listArr;
+                                r8 = r7;
+                                while (i26 < size) {
+                                    size3 = listArr2[c2].size();
+                                    dArr8 = new double[size3];
+                                    i32 = i23;
+                                    listArr4 = listArr2;
+                                    r9 = r8;
+                                    while (i32 < size3) {
+                                        List[] listArr6 = listArr4;
+                                        Object obj5 = arrayList3.get(iArr7[((Number) listArr6[i23].get(i26)).intValue()]);
+                                        obj5.getClass();
+                                        fArr7 = (float[]) obj5;
+                                        Object obj6 = arrayList3.get(iArr7[((Number) listArr6[1].get(i32)).intValue()]);
+                                        obj6.getClass();
+                                        fArr8 = (float[]) obj6;
+                                        ArrayList arrayList14 = arrayList3;
+                                        d9 = 0.0d;
+                                        i33 = -2;
+                                        r10 = r9;
+                                        while (true) {
+                                            if (i33 < 3) {
+                                                i35 = i33;
+                                                ?? r52 = r10;
+                                                float[][] fArr32 = fArr5;
+                                                i36 = -2;
+                                                dMax = d9;
+                                                for (i34 = 3; i36 < i34; i34 = 3) {
+                                                    i37 = i36;
+                                                    double[][] dArr19 = dArr5;
+                                                    int i158 = i26;
+                                                    i38 = 0;
+                                                    i39 = 0;
+                                                    i40 = 0;
+                                                    while (i39 < 32) {
+                                                        i41 = i38;
+                                                        for (i42 = 0; i42 < 32; i42++) {
+                                                            if (fArr7[(i39 << 5) + i42] > 0.5f) {
+                                                                z4 = true;
+                                                            } else {
+                                                                z4 = false;
+                                                            }
+                                                            if (fArr8[(((((i39 - i35) % 32) + 32) % 32) << 5) + ((((i42 - i37) % 32) + 32) % 32)] > 0.5f) {
+                                                                z5 = true;
+                                                            } else {
+                                                                z5 = false;
+                                                            }
+                                                            if (z4 || z5) {
+                                                                i41++;
+                                                            }
+                                                            if (!z4 && z5) {
+                                                                i40++;
+                                                            }
+                                                        }
+                                                        i39++;
+                                                        i38 = i41;
+                                                    }
+                                                    if (i38 != 0) {
+                                                        dMax = Math.max(dMax, ((double) i40) / ((double) i38));
+                                                    }
+                                                    i36 = i37 + 1;
+                                                    dArr5 = dArr19;
+                                                    i26 = i158;
+                                                }
+                                                i33 = i35 + 1;
+                                                d9 = dMax;
+                                                fArr5 = fArr32;
+                                                r10 = r52;
+                                            }
+                                        }
+                                        dArr8[i32] = d9;
+                                        i32++;
+                                        arrayList3 = arrayList14;
+                                        listArr4 = listArr6;
+                                        i23 = 0;
+                                        r9 = r10;
+                                    }
+                                    int i159 = i26;
+                                    dArr5[i159] = dArr8;
+                                    i26 = i159 + 1;
+                                    c2 = 1;
+                                    i23 = 0;
+                                    listArr2 = listArr4;
+                                    r8 = r9;
+                                }
+                                listArr3 = listArr2;
+                                r51 = r8;
+                                fArr6 = fArr5;
+                                dArr6 = dArr5;
+                                i27 = 0;
+                                while (true) {
+                                    c2 = 1;
+                                    if (i27 < size) {
+                                        break;
+                                    }
+                                    size2 = listArr3[1].size();
+                                    i29 = 0;
+                                    for (i28 = 1; i28 < size2; i28++) {
+                                        dArr7 = dArr6[i27];
+                                        if (dArr7[i28] > dArr7[i29]) {
+                                            i29 = i28;
+                                        }
+                                    }
+                                    i31 = 0;
+                                    for (i30 = 1; i30 < size; i30++) {
+                                        if (dArr6[i30][i29] > dArr6[i31][i29]) {
+                                            i31 = i30;
+                                        }
+                                    }
+                                    if (i31 == i27) {
+                                        d8 = dArr6[i27][i29];
+                                        if (d8 >= d4) {
+                                            d7 = d;
+                                            arrayList5.add(new mx1(Math.min(d7, (((d8 - d4) * d12) / d6) + d12), i27, i29));
+                                        } else {
+                                            d7 = d;
+                                        }
+                                    } else {
+                                        d7 = d;
+                                    }
+                                    i27++;
+                                    d = d7;
+                                }
+                            } else {
+                                r51 = r7;
+                                fArr6 = fArr5;
+                            }
+                        }
+                        arrayList6 = new ArrayList(i12);
+                        for (i24 = 0; i24 < i12; i24++) {
+                            int[] iArr25 = iArr8[i24];
+                            ?? r14 = r51[i24];
+                            int i160 = iArr9[iArr7[i24]];
+                            float[] fArr33 = fArr6[i24];
+                            double d15 = dArr3[i24];
+                            arrayList6.add(new vn0(iArr25, r14, i160, fArr33));
+                            for (int i161 : iArr8[i24]) {
+                                iArr[i161] = i24;
+                            }
+                        }
+                        c3 = c2;
+                        yn0Var = new yn0(arrayList6, iArr, arrayList5, arrayList4, z3, z2, i12);
+                    } else {
+                        d6 = d5;
+                        r11 = r6;
+                    }
+                    z3 = z;
+                    i21 = 2;
+                    r7 = r11;
+                    listArr = new List[i21];
+                    i22 = 0;
+                    while (i22 < i21) {
+                        sq0 sq0VarG5 = v41.g1(0, i12);
+                        arrayList7 = new ArrayList();
+                        it = sq0VarG5.iterator();
+                        while (true) {
+                            rq0Var = (rq0) it;
+                            if (rq0Var.e) {
+                                next = rq0Var.next();
+                                if (r7[((Number) next).intValue()] == i22) {
+                                    arrayList7.add(next);
+                                }
+                            }
+                        }
+                        listArr[i22] = arrayList7;
+                        i22++;
+                        i21 = 2;
+                    }
+                    arrayList5 = new ArrayList();
+                    i23 = 0;
+                    if (listArr[0].isEmpty()) {
+                        c2 = 1;
+                        if (!listArr[1].isEmpty()) {
+                            size = listArr[0].size();
+                            dArr5 = new double[size][];
+                            i26 = 0;
+                            listArr2 = listArr;
+                            r8 = r7;
+                            while (i26 < size) {
+                                size3 = listArr2[c2].size();
+                                dArr8 = new double[size3];
+                                i32 = i23;
+                                listArr4 = listArr2;
+                                r9 = r8;
+                                while (i32 < size3) {
+                                    List[] listArr7 = listArr4;
+                                    Object obj7 = arrayList3.get(iArr7[((Number) listArr7[i23].get(i26)).intValue()]);
+                                    obj7.getClass();
+                                    fArr7 = (float[]) obj7;
+                                    Object obj8 = arrayList3.get(iArr7[((Number) listArr7[1].get(i32)).intValue()]);
+                                    obj8.getClass();
+                                    fArr8 = (float[]) obj8;
+                                    ArrayList arrayList15 = arrayList3;
+                                    d9 = 0.0d;
+                                    i33 = -2;
+                                    r10 = r9;
+                                    while (true) {
+                                        if (i33 < 3) {
+                                            i35 = i33;
+                                            ?? r53 = r10;
+                                            float[][] fArr34 = fArr5;
+                                            i36 = -2;
+                                            dMax = d9;
+                                            while (i36 < i34) {
+                                                i37 = i36;
+                                                double[][] dArr110 = dArr5;
+                                                int i1510 = i26;
+                                                i38 = 0;
+                                                i39 = 0;
+                                                i40 = 0;
+                                                while (i39 < 32) {
+                                                    i41 = i38;
+                                                    while (i42 < 32) {
+                                                        if (fArr7[(i39 << 5) + i42] > 0.5f) {
+                                                            z4 = true;
+                                                        } else {
+                                                            z4 = false;
+                                                        }
+                                                        if (fArr8[(((((i39 - i35) % 32) + 32) % 32) << 5) + ((((i42 - i37) % 32) + 32) % 32)] > 0.5f) {
+                                                            z5 = true;
+                                                        } else {
+                                                            z5 = false;
+                                                        }
+                                                        if (z4) {
+                                                            i41++;
+                                                        } else {
+                                                            i41++;
+                                                        }
+                                                        if (!z4) {
+                                                        }
+                                                    }
+                                                    i39++;
+                                                    i38 = i41;
+                                                }
+                                                if (i38 != 0) {
+                                                    dMax = Math.max(dMax, ((double) i40) / ((double) i38));
+                                                }
+                                                i36 = i37 + 1;
+                                                dArr5 = dArr110;
+                                                i26 = i1510;
+                                            }
+                                            i33 = i35 + 1;
+                                            d9 = dMax;
+                                            fArr5 = fArr34;
+                                            r10 = r53;
+                                        }
+                                    }
+                                    dArr8[i32] = d9;
+                                    i32++;
+                                    arrayList3 = arrayList15;
+                                    listArr4 = listArr7;
+                                    i23 = 0;
+                                    r9 = r10;
+                                }
+                                int i1511 = i26;
+                                dArr5[i1511] = dArr8;
+                                i26 = i1511 + 1;
+                                c2 = 1;
+                                i23 = 0;
+                                listArr2 = listArr4;
+                                r8 = r9;
+                            }
+                            listArr3 = listArr2;
+                            r51 = r8;
+                            fArr6 = fArr5;
+                            dArr6 = dArr5;
+                            i27 = 0;
+                            while (true) {
+                                c2 = 1;
+                                if (i27 < size) {
+                                    break;
+                                    break;
+                                }
+                                size2 = listArr3[1].size();
+                                i29 = 0;
+                                while (i28 < size2) {
+                                    dArr7 = dArr6[i27];
+                                    if (dArr7[i28] > dArr7[i29]) {
+                                        i29 = i28;
+                                    }
+                                }
+                                i31 = 0;
+                                while (i30 < size) {
+                                    if (dArr6[i30][i29] > dArr6[i31][i29]) {
+                                        i31 = i30;
+                                    }
+                                }
+                                if (i31 == i27) {
+                                    d8 = dArr6[i27][i29];
+                                    if (d8 >= d4) {
+                                        d7 = d;
+                                        arrayList5.add(new mx1(Math.min(d7, (((d8 - d4) * d12) / d6) + d12), i27, i29));
+                                    } else {
+                                        d7 = d;
+                                    }
+                                } else {
+                                    d7 = d;
+                                }
+                                i27++;
+                                d = d7;
+                            }
+                        } else {
+                            r51 = r7;
+                            fArr6 = fArr5;
+                        }
+                    } else {
+                        r51 = r7;
+                        fArr6 = fArr5;
+                        c2 = 1;
+                    }
+                    arrayList6 = new ArrayList(i12);
+                    while (i24 < i12) {
+                        int[] iArr26 = iArr8[i24];
+                        ?? r15 = r51[i24];
+                        int i162 = iArr9[iArr7[i24]];
+                        float[] fArr35 = fArr6[i24];
+                        double d16 = dArr3[i24];
+                        arrayList6.add(new vn0(iArr26, r15, i162, fArr35));
+                        while (i25 < r6) {
+                            iArr[i161] = i24;
+                        }
+                    }
+                    c3 = c2;
+                    yn0Var = new yn0(arrayList6, iArr, arrayList5, arrayList4, z3, z2, i12);
+                } else {
+                    arrayList4 = arrayList4;
+                    d2 = 0.19999999999999996d;
+                    d3 = 25.0d;
+                    d4 = 0.8d;
+                }
+                d5 = d2;
+                r6 = r25;
+                z = false;
+                z2 = false;
+                if (r6 == 0) {
+                    if (i12 >= 2) {
+                        i43 = 0;
+                        i44 = 0;
+                        while (i45 < i12) {
+                            d10 = dArr3[i45];
+                            if (d10 > dArr3[i43]) {
+                                i43 = i45;
+                            }
+                            if (d10 < dArr3[i44]) {
+                                i44 = i45;
+                            }
+                        }
+                        dArrH1 = new double[3];
+                        i47 = 0;
+                        while (i47 < 3) {
+                            dArrH1[i47] = fArr5[i43][i47];
+                            i47++;
+                            d5 = d5;
+                        }
+                        d6 = d5;
+                        dArrH2 = new double[3];
+                        i48 = 0;
+                        while (i48 < i46) {
+                            dArrH2[i48] = fArr5[i44][i48];
+                            i48++;
+                        }
+                        zArr = new boolean[i12];
+                        i49 = 0;
+                        loop63: while (true) {
+                            if (i49 < 12) {
+                                dArr9 = dArrH1;
+                                break;
+                            }
+                            i53 = 0;
+                            while (i53 < i12) {
+                                if (i49 == 0) {
+                                    i57 = i49;
+                                    dArr10 = dArrH1;
+                                    if (y80.c1(fArr5[i53], dArrH1) <= y80.c1(fArr5[i53], dArrH2)) {
+                                        z6 = true;
+                                    } else {
+                                        z6 = false;
+                                    }
+                                } else {
+                                    float[] fArr36 = fArr5[i53];
+                                    dArr10 = dArrH1;
+                                    dC0 = y80.c0(((double) fArr36[0]) - dArr10[0], ((double) fArr36[1]) - dArr10[1], ((double) fArr36[2]) - dArr10[2]);
+                                    fArr9 = fArr5[i53];
+                                    i57 = i49;
+                                    if (dC0 <= y80.c0(((double) fArr9[0]) - dArrH2[0], ((double) fArr9[1]) - dArrH2[1], ((double) fArr9[2]) - dArrH2[2])) {
+                                        z6 = true;
+                                    } else {
+                                        z6 = false;
+                                    }
+                                }
+                                zArr[i53] = z6;
+                                i53++;
+                                dArrH1 = dArr10;
+                                i49 = i57;
+                            }
+                            int i1512 = i49;
+                            dArr9 = dArrH1;
+                            i54 = 0;
+                            while (true) {
+                                if (i54 >= i12) {
+                                    break loop63;
+                                    break loop63;
+                                }
+                                if (!zArr[i54]) {
+                                    break;
+                                }
+                                i54++;
+                            }
+                            i55 = 0;
+                            while (true) {
+                                if (i55 < i12) {
+                                    break loop63;
+                                    break loop63;
+                                }
+                                if (zArr[i55]) {
+                                    break;
+                                }
+                                i55++;
+                            }
+                            dArrH1 = y80.h1(fArr5, dArr4, zArr);
+                            zArr2 = new boolean[i12];
+                            while (i56 < i12) {
+                                zArr2[i56] = !zArr[i56];
+                            }
+                            dArrH2 = y80.h1(fArr5, dArr4, zArr2);
+                            i49 = i1512 + 1;
+                        }
+                        i50 = 0;
+                        while (true) {
+                            if (i50 >= i12) {
+                                if (zArr[i50]) {
+                                    i52 = 0;
+                                    while (true) {
+                                        if (i52 >= i12) {
+                                            if (zArr[i52]) {
+                                                if (y80.c0(dArr9[0] - dArrH2[0], dArr9[1] - dArrH2[1], dArr9[2] - dArrH2[2]) > d3) {
+                                                    z = true;
+                                                    break;
+                                                }
+                                            } else {
+                                                i52++;
+                                            }
+                                        }
+                                    }
+                                } else {
+                                    i50++;
+                                }
+                            }
+                            z = false;
+                            break;
+                        }
+                        iArr10 = new int[i12];
+                        while (i51 < i12) {
+                            iArr10[i51] = !zArr[i51] ? 1 : 0;
+                        }
+                        r11 = iArr10;
+                    } else {
+                        d6 = d5;
+                        i21 = 2;
+                        z3 = false;
+                        r7 = new int[i12];
+                    }
+                    listArr = new List[i21];
+                    i22 = 0;
+                    while (i22 < i21) {
+                        sq0 sq0VarG6 = v41.g1(0, i12);
+                        arrayList7 = new ArrayList();
+                        it = sq0VarG6.iterator();
+                        while (true) {
+                            rq0Var = (rq0) it;
+                            if (rq0Var.e) {
+                                next = rq0Var.next();
+                                if (r7[((Number) next).intValue()] == i22) {
+                                    arrayList7.add(next);
+                                }
+                            }
+                        }
+                        listArr[i22] = arrayList7;
+                        i22++;
+                        i21 = 2;
+                    }
+                    arrayList5 = new ArrayList();
+                    i23 = 0;
+                    if (listArr[0].isEmpty()) {
+                        c2 = 1;
+                        if (!listArr[1].isEmpty()) {
+                            size = listArr[0].size();
+                            dArr5 = new double[size][];
+                            i26 = 0;
+                            listArr2 = listArr;
+                            r8 = r7;
+                            while (i26 < size) {
+                                size3 = listArr2[c2].size();
+                                dArr8 = new double[size3];
+                                i32 = i23;
+                                listArr4 = listArr2;
+                                r9 = r8;
+                                while (i32 < size3) {
+                                    List[] listArr8 = listArr4;
+                                    Object obj9 = arrayList3.get(iArr7[((Number) listArr8[i23].get(i26)).intValue()]);
+                                    obj9.getClass();
+                                    fArr7 = (float[]) obj9;
+                                    Object obj10 = arrayList3.get(iArr7[((Number) listArr8[1].get(i32)).intValue()]);
+                                    obj10.getClass();
+                                    fArr8 = (float[]) obj10;
+                                    ArrayList arrayList16 = arrayList3;
+                                    d9 = 0.0d;
+                                    i33 = -2;
+                                    r10 = r9;
+                                    while (true) {
+                                        if (i33 < 3) {
+                                            i35 = i33;
+                                            ?? r54 = r10;
+                                            float[][] fArr37 = fArr5;
+                                            i36 = -2;
+                                            dMax = d9;
+                                            while (i36 < i34) {
+                                                i37 = i36;
+                                                double[][] dArr111 = dArr5;
+                                                int i1513 = i26;
+                                                i38 = 0;
+                                                i39 = 0;
+                                                i40 = 0;
+                                                while (i39 < 32) {
+                                                    i41 = i38;
+                                                    while (i42 < 32) {
+                                                        if (fArr7[(i39 << 5) + i42] > 0.5f) {
+                                                            z4 = true;
+                                                        } else {
+                                                            z4 = false;
+                                                        }
+                                                        if (fArr8[(((((i39 - i35) % 32) + 32) % 32) << 5) + ((((i42 - i37) % 32) + 32) % 32)] > 0.5f) {
+                                                            z5 = true;
+                                                        } else {
+                                                            z5 = false;
+                                                        }
+                                                        if (z4) {
+                                                            i41++;
+                                                        } else {
+                                                            i41++;
+                                                        }
+                                                        if (!z4) {
+                                                        }
+                                                    }
+                                                    i39++;
+                                                    i38 = i41;
+                                                }
+                                                if (i38 != 0) {
+                                                    dMax = Math.max(dMax, ((double) i40) / ((double) i38));
+                                                }
+                                                i36 = i37 + 1;
+                                                dArr5 = dArr111;
+                                                i26 = i1513;
+                                            }
+                                            i33 = i35 + 1;
+                                            d9 = dMax;
+                                            fArr5 = fArr37;
+                                            r10 = r54;
+                                        }
+                                    }
+                                    dArr8[i32] = d9;
+                                    i32++;
+                                    arrayList3 = arrayList16;
+                                    listArr4 = listArr8;
+                                    i23 = 0;
+                                    r9 = r10;
+                                }
+                                int i1514 = i26;
+                                dArr5[i1514] = dArr8;
+                                i26 = i1514 + 1;
+                                c2 = 1;
+                                i23 = 0;
+                                listArr2 = listArr4;
+                                r8 = r9;
+                            }
+                            listArr3 = listArr2;
+                            r51 = r8;
+                            fArr6 = fArr5;
+                            dArr6 = dArr5;
+                            i27 = 0;
+                            while (true) {
+                                c2 = 1;
+                                if (i27 < size) {
+                                    break;
+                                    break;
+                                }
+                                size2 = listArr3[1].size();
+                                i29 = 0;
+                                while (i28 < size2) {
+                                    dArr7 = dArr6[i27];
+                                    if (dArr7[i28] > dArr7[i29]) {
+                                        i29 = i28;
+                                    }
+                                }
+                                i31 = 0;
+                                while (i30 < size) {
+                                    if (dArr6[i30][i29] > dArr6[i31][i29]) {
+                                        i31 = i30;
+                                    }
+                                }
+                                if (i31 == i27) {
+                                    d8 = dArr6[i27][i29];
+                                    if (d8 >= d4) {
+                                        d7 = d;
+                                        arrayList5.add(new mx1(Math.min(d7, (((d8 - d4) * d12) / d6) + d12), i27, i29));
+                                    } else {
+                                        d7 = d;
+                                    }
+                                } else {
+                                    d7 = d;
+                                }
+                                i27++;
+                                d = d7;
+                            }
+                        } else {
+                            r51 = r7;
+                            fArr6 = fArr5;
+                        }
+                    } else {
+                        r51 = r7;
+                        fArr6 = fArr5;
+                        c2 = 1;
+                    }
+                    arrayList6 = new ArrayList(i12);
+                    while (i24 < i12) {
+                        int[] iArr27 = iArr8[i24];
+                        ?? r16 = r51[i24];
+                        int i163 = iArr9[iArr7[i24]];
+                        float[] fArr38 = fArr6[i24];
+                        double d17 = dArr3[i24];
+                        arrayList6.add(new vn0(iArr27, r16, i163, fArr38));
+                        while (i25 < r6) {
+                            iArr[i161] = i24;
+                        }
+                    }
+                    c3 = c2;
+                    yn0Var = new yn0(arrayList6, iArr, arrayList5, arrayList4, z3, z2, i12);
+                } else {
+                    d6 = d5;
+                    r11 = r6;
+                }
+                z3 = z;
+                i21 = 2;
+                r7 = r11;
+                listArr = new List[i21];
+                i22 = 0;
+                while (i22 < i21) {
+                    sq0 sq0VarG7 = v41.g1(0, i12);
+                    arrayList7 = new ArrayList();
+                    it = sq0VarG7.iterator();
+                    while (true) {
+                        rq0Var = (rq0) it;
+                        if (rq0Var.e) {
+                            next = rq0Var.next();
+                            if (r7[((Number) next).intValue()] == i22) {
+                                arrayList7.add(next);
+                            }
+                        }
+                    }
+                    listArr[i22] = arrayList7;
+                    i22++;
+                    i21 = 2;
+                }
+                arrayList5 = new ArrayList();
+                i23 = 0;
+                if (listArr[0].isEmpty()) {
+                    c2 = 1;
+                    if (!listArr[1].isEmpty()) {
+                        size = listArr[0].size();
+                        dArr5 = new double[size][];
+                        i26 = 0;
+                        listArr2 = listArr;
+                        r8 = r7;
+                        while (i26 < size) {
+                            size3 = listArr2[c2].size();
+                            dArr8 = new double[size3];
+                            i32 = i23;
+                            listArr4 = listArr2;
+                            r9 = r8;
+                            while (i32 < size3) {
+                                List[] listArr9 = listArr4;
+                                Object obj11 = arrayList3.get(iArr7[((Number) listArr9[i23].get(i26)).intValue()]);
+                                obj11.getClass();
+                                fArr7 = (float[]) obj11;
+                                Object obj12 = arrayList3.get(iArr7[((Number) listArr9[1].get(i32)).intValue()]);
+                                obj12.getClass();
+                                fArr8 = (float[]) obj12;
+                                ArrayList arrayList17 = arrayList3;
+                                d9 = 0.0d;
+                                i33 = -2;
+                                r10 = r9;
+                                while (true) {
+                                    if (i33 < 3) {
+                                        i35 = i33;
+                                        ?? r55 = r10;
+                                        float[][] fArr39 = fArr5;
+                                        i36 = -2;
+                                        dMax = d9;
+                                        while (i36 < i34) {
+                                            i37 = i36;
+                                            double[][] dArr112 = dArr5;
+                                            int i1515 = i26;
+                                            i38 = 0;
+                                            i39 = 0;
+                                            i40 = 0;
+                                            while (i39 < 32) {
+                                                i41 = i38;
+                                                while (i42 < 32) {
+                                                    if (fArr7[(i39 << 5) + i42] > 0.5f) {
+                                                        z4 = true;
+                                                    } else {
+                                                        z4 = false;
+                                                    }
+                                                    if (fArr8[(((((i39 - i35) % 32) + 32) % 32) << 5) + ((((i42 - i37) % 32) + 32) % 32)] > 0.5f) {
+                                                        z5 = true;
+                                                    } else {
+                                                        z5 = false;
+                                                    }
+                                                    if (z4) {
+                                                        i41++;
+                                                    } else {
+                                                        i41++;
+                                                    }
+                                                    if (!z4) {
+                                                    }
+                                                }
+                                                i39++;
+                                                i38 = i41;
+                                            }
+                                            if (i38 != 0) {
+                                                dMax = Math.max(dMax, ((double) i40) / ((double) i38));
+                                            }
+                                            i36 = i37 + 1;
+                                            dArr5 = dArr112;
+                                            i26 = i1515;
+                                        }
+                                        i33 = i35 + 1;
+                                        d9 = dMax;
+                                        fArr5 = fArr39;
+                                        r10 = r55;
+                                    }
+                                }
+                                dArr8[i32] = d9;
+                                i32++;
+                                arrayList3 = arrayList17;
+                                listArr4 = listArr9;
+                                i23 = 0;
+                                r9 = r10;
+                            }
+                            int i1516 = i26;
+                            dArr5[i1516] = dArr8;
+                            i26 = i1516 + 1;
+                            c2 = 1;
+                            i23 = 0;
+                            listArr2 = listArr4;
+                            r8 = r9;
+                        }
+                        listArr3 = listArr2;
+                        r51 = r8;
+                        fArr6 = fArr5;
+                        dArr6 = dArr5;
+                        i27 = 0;
+                        while (true) {
+                            c2 = 1;
+                            if (i27 < size) {
+                                break;
+                                break;
+                            }
+                            size2 = listArr3[1].size();
+                            i29 = 0;
+                            while (i28 < size2) {
+                                dArr7 = dArr6[i27];
+                                if (dArr7[i28] > dArr7[i29]) {
+                                    i29 = i28;
+                                }
+                            }
+                            i31 = 0;
+                            while (i30 < size) {
+                                if (dArr6[i30][i29] > dArr6[i31][i29]) {
+                                    i31 = i30;
+                                }
+                            }
+                            if (i31 == i27) {
+                                d8 = dArr6[i27][i29];
+                                if (d8 >= d4) {
+                                    d7 = d;
+                                    arrayList5.add(new mx1(Math.min(d7, (((d8 - d4) * d12) / d6) + d12), i27, i29));
+                                } else {
+                                    d7 = d;
+                                }
+                            } else {
+                                d7 = d;
+                            }
+                            i27++;
+                            d = d7;
+                        }
+                    } else {
+                        r51 = r7;
+                        fArr6 = fArr5;
+                    }
+                } else {
+                    r51 = r7;
+                    fArr6 = fArr5;
+                    c2 = 1;
+                }
+                arrayList6 = new ArrayList(i12);
+                while (i24 < i12) {
+                    int[] iArr28 = iArr8[i24];
+                    ?? r17 = r51[i24];
+                    int i164 = iArr9[iArr7[i24]];
+                    float[] fArr310 = fArr6[i24];
+                    double d18 = dArr3[i24];
+                    arrayList6.add(new vn0(iArr28, r17, i164, fArr310));
+                    while (i25 < r6) {
+                        iArr[i161] = i24;
+                    }
+                }
+                c3 = c2;
+                yn0Var = new yn0(arrayList6, iArr, arrayList5, arrayList4, z3, z2, i12);
+            }
+            List list = yn0Var.a;
+            arrayList9 = new ArrayList(vy.j1(list, 10));
+            i117 = 0;
+            for (Object obj13 : list) {
+                i124 = i117 + 1;
+                if (i117 >= 0) {
+                    uy.j0();
+                    throw r25;
+                }
+                vn0 vn0Var = (vn0) obj13;
+                arrayList9.add(new kh0(i117, y8.as(vn0Var.a), vn0Var.b, vn0Var.c));
+                i117 = i124;
+            }
+            listArr5 = new List[2];
+            for (i118 = 0; i118 < 2; i118++) {
+                sq0 sq0VarH1 = uy.h1(arrayList9);
+                arrayList11 = new ArrayList();
+                it3 = sq0VarH1.iterator();
+                while (true) {
+                    rq0Var3 = (rq0) it3;
+                    if (rq0Var3.e) {
+                        next3 = rq0Var3.next();
+                        if (((kh0) arrayList9.get(((Number) next3).intValue())).c == i118) {
+                            arrayList11.add(next3);
+                        }
+                    }
+                }
+                listArr5[i118] = arrayList11;
+            }
+            linkedHashMap = new LinkedHashMap();
+            for (mx1 mx1Var : yn0Var.b) {
+                linkedHashMap.put(new yg1(listArr5[0].get(mx1Var.a), listArr5[c3].get(mx1Var.b)), Double.valueOf(mx1Var.c));
+            }
+            for (dt1 dt1Var : yn0Var.c) {
+                yg1 yg1Var = new yg1(Integer.valueOf(dt1Var.a), Integer.valueOf(dt1Var.b));
+                double d19 = dt1Var.c;
+                d11 = (Double) linkedHashMap.get(yg1Var);
+                if (d11 != null) {
+                    dDoubleValue = d11.doubleValue();
+                } else {
+                    dDoubleValue = 0.0d;
+                }
+                linkedHashMap.put(yg1Var, Double.valueOf(Math.max(d19, dDoubleValue)));
+            }
+            if (smVar != null) {
+                List list2 = smVar.b;
+                arrayList10 = new ArrayList();
+                for (Object obj14 : list2) {
+                    g41Var = (g41) obj14;
+                    if (!g41Var.h && g41Var.c >= d12) {
+                        arrayList10.add(obj14);
+                    }
+                }
+                if (arrayList10.isEmpty()) {
+                    r13 = r25;
+                } else {
+                    if (hcVar == null) {
+                        String strSo = m02.so("?", 64);
+                        float[] fArr40 = new float[64];
+                        fArr22 = new float[64];
+                        for (i120 = 0; i120 < 64; i120++) {
+                            fArr22[i120] = f;
+                        }
+                        float[] fArr41 = new float[64];
+                        fArr23 = new float[64];
+                        for (i121 = 0; i121 < 64; i121++) {
+                            fArr23[i121] = 1.0f;
+                        }
+                        for (i122 = 0; i122 < 832; i122++) {
+                        }
+                        boolean[] zArr6 = new boolean[64];
+                        iArr18 = new int[64];
+                        for (i123 = 0; i123 < 64; i123++) {
+                            iArr18[i123] = i3;
+                        }
+                        a42Var = new a42(strSo, fArr40, fArr22, fArr41, fArr23, zArr6, iArr18, new boolean[64]);
+                    } else {
+                        tl tlVarLl = xq0.ll(smVar2);
+                        a42Var = (a42) tlVarLl.c(bArr, false, ((hc) tlVarLl.b).a).b;
+                    }
+                    iArr17 = new int[64];
+                    for (i119 = 0; i119 < 64; i119++) {
+                        char cCharAt = ((String) a42Var.c).charAt(i119);
+                        if (((boolean[]) a42Var.f)[i119] || cCharAt == '?' || cCharAt == '.') {
+                            iJ = 0;
+                        } else {
+                            iJ = e02.j(".PNBRQKpnbrqk", cCharAt, 0, 6);
+                        }
+                        iArr17[i119] = iJ;
+                    }
+                    r13 = iArr17;
+                }
+            } else {
+                r13 = r25;
+            }
+            oh0 oh0Var = new oh0(bArr, dArr, smVar, xc2Var, t30Var, r13, qa2Var, yn0Var.f, yn0Var.d, yn0Var.e);
+            oh0Var.kk = listA;
+            oh0Var.ll = arrayList9;
+            oh0Var.mm = arrayList9.size();
+            oh0Var.nn = linkedHashMap;
+            return oh0Var;
+        }
+        listA = ty.A(arrayList);
+        r25 = 0;
+        if (listA.isEmpty()) {
+            return new oh0(bArr, dArr, smVar, xc2Var, t30Var, null, qa2Var, 0, false, false);
+        }
+        iArrJ = ty.J(listA);
+        length = iArrJ.length;
+        iArr = new int[64];
+        i2 = 0;
+        while (i2 < i) {
+            iArr[i2] = -1;
+            i2++;
+        }
+        if (length == 0) {
+            c3 = 1;
+            ib0 ib0Var2 = ib0.c;
+            yn0Var = new yn0(ib0Var2, iArr, ib0Var2, ib0Var2, false, false, 0);
+            smVar2 = smVarH1;
+            hcVar = hcVar3;
+            i3 = -1;
+            f = Float.POSITIVE_INFINITY;
+        } else {
+            smVarH0 = ks1.h0(smVarH1, bArr);
+            length2 = iArrJ.length;
+            i3 = -1;
+            i4 = length2 * length2;
+            f = Float.POSITIVE_INFINITY;
+            fArr = new float[i4];
+            i6 = 6;
+            while (i5 < i4) {
+                fArr[i5] = Float.POSITIVE_INFINITY;
+            }
+            while (i7 < length2) {
+                fArr[(i7 * length2) + i7] = 0.0f;
+            }
+            i8 = 0;
+            while (i8 < length2) {
+                int i1310 = iArrJ[i8] * 12288;
+                int i1311 = i8 + 1;
+                i106 = i1311;
+                while (i106 < length2) {
+                    int i1312 = iArrJ[i8];
+                    sm smVar7 = smVarH1;
+                    hc hcVar5 = hcVar3;
+                    i107 = 2;
+                    iE = uj0.e(i1312, 8, i1312 / 8, 2);
+                    i108 = iArrJ[i106];
+                    String str4 = str2;
+                    if (iE == uj0.e(i108, 8, i108 / 8, 2)) {
+                        int i1313 = i108 * 12288;
+                        i111 = 2704;
+                        i112 = -1;
+                        while (i112 < i107) {
+                            i113 = -1;
+                            while (true) {
+                                i114 = i112;
+                                if (i113 < i107) {
+                                    int i1314 = i8;
+                                    i115 = 6;
+                                    i116 = 0;
+                                    while (true) {
+                                        if (i115 >= 58) {
+                                            break;
+                                        }
+                                        break;
+                                        break;
+                                        i115 = i138 + 1;
+                                    }
+                                    if (i116 < i111) {
+                                        i111 = i116;
+                                    }
+                                    i113++;
+                                    i112 = i114;
+                                    i8 = i1314;
+                                    i107 = 2;
+                                }
+                            }
+                            i112 = i114 + 1;
+                            i107 = 2;
+                        }
+                        i109 = i8;
+                        i110 = i106;
+                        float f7 = (float) (((double) i111) / 2704.0d);
+                        fArr[(i109 * length2) + i110] = f7;
+                        fArr[(i110 * length2) + i109] = f7;
+                    } else {
+                        i109 = i8;
+                        i110 = i106;
+                    }
+                    i106 = i110 + 1;
+                    str2 = str4;
+                    i8 = i109;
+                    smVarH1 = smVar7;
+                    hcVar3 = hcVar5;
+                }
+                i8 = i1311;
+            }
+            smVar2 = smVarH1;
+            hcVar = hcVar3;
+            str = str2;
+            arrayList2 = new ArrayList();
+            while (i9 < length) {
+                arrayList2.add(new int[]{i9});
+            }
+            fArr2 = new float[length * length];
+            while (arrayList2.size() > 1) {
+                size4 = arrayList2.size();
+                i95 = -1;
+                i96 = -1;
+                f3 = Float.POSITIVE_INFINITY;
+                i97 = 0;
+                while (i97 < size4) {
+                    int i1410 = i97 + 1;
+                    size5 = arrayList2.size();
+                    int i1411 = size4;
+                    i98 = i1410;
+                    while (i98 < size5) {
+                        Object obj15 = arrayList2.get(i97);
+                        obj15.getClass();
+                        i99 = i97;
+                        iArr14 = (int[]) obj15;
+                        Object obj16 = arrayList2.get(i98);
+                        obj16.getClass();
+                        i100 = i98;
+                        iArr15 = (int[]) obj16;
+                        i101 = i95;
+                        length9 = iArr14.length;
+                        f4 = f3;
+                        i102 = 0;
+                        i103 = 0;
+                        while (i102 < length9) {
+                            i104 = iArr14[i102];
+                            int i1412 = i102;
+                            length10 = iArr15.length;
+                            iArr16 = iArr15;
+                            i105 = 0;
+                            while (i105 < length10) {
+                                fArr2[i103] = fArr[(i104 * length) + iArr16[i105]];
+                                i105++;
+                                i103++;
+                            }
+                            i102 = i1412 + 1;
+                            iArr15 = iArr16;
+                        }
+                        fG1 = yz1.g0(fArr2, 0, i103) / i103;
+                        if (fG1 < f4) {
+                            f3 = fG1;
+                            i95 = i99;
+                            i96 = i100;
+                        } else {
+                            i95 = i101;
+                            f3 = f4;
+                        }
+                        i98 = i100 + 1;
+                        i97 = i99;
+                    }
+                    i97 = i1410;
+                    size4 = i1411;
+                }
+                if (i95 < 0) {
+                    break;
+                }
+                break;
+                break;
+            }
+            if (arrayList2.size() > 1) {
+                zy.j3(arrayList2, new ql0((byte) 7));
+            }
+            iArr2 = new int[length];
+            i10 = 0;
+            while (r0.hasNext()) {
+                int i1413 = i10 + 1;
+                while (i94 < r9) {
+                    iArr2[i149] = i10;
+                }
+                i10 = i1413;
+            }
+            i12 = 0;
+            while (i11 < length) {
+                i93 = iArr2[i11] + 1;
+                if (i93 > i12) {
+                    i12 = i93;
+                }
+            }
+            iArr3 = new int[i12][];
+            while (i13 < i12) {
+                sq0 sq0VarG8 = v41.g1(0, length);
+                arrayList8 = new ArrayList();
+                it2 = sq0VarG8.iterator();
+                while (true) {
+                    rq0Var2 = (rq0) it2;
+                    if (rq0Var2.e) {
+                        next2 = rq0Var2.next();
+                        if (iArr2[((Number) next2).intValue()] == i13) {
+                            arrayList8.add(next2);
+                        }
+                    }
+                }
+                iArr3[i13] = ty.J(arrayList8);
+            }
+            fArrH2 = yz1.h2(bArr);
+            arrayList3 = new ArrayList(length);
+            fArr3 = new float[length][];
+            i14 = 0;
+            while (i14 < length) {
+                fArr3[i14] = new float[i126];
+                i14++;
+                i126 = 3;
+            }
+            length3 = iArrJ.length;
+            i15 = 0;
+            while (i15 < length3) {
+                int i1517 = iArrJ[i15];
+                int[][] iArr29 = iArr3;
+                int i1518 = length;
+                g41VarF0 = ks1.f0(smVarH0, fArrH2, i1517 * 3072, uj0.e(i1517, 8, i1517 / 8, 2), 'P', "tmp");
+                sm smVar8 = smVarH0;
+                fArr19 = g41VarF0.e;
+                arrayList3.add(fArr19);
+                fArr20 = new float[3];
+                fArr21 = fArr3;
+                int i1519 = length3;
+                i89 = 0;
+                while (i90 < 1024) {
+                    if (fArr19[i90] > 0.5f) {
+                        int i1520 = i89 + 1;
+                        while (i92 < 3) {
+                            fArr20[i92] = fArr20[i92] + g41VarF0.f[(i90 * 3) + i92];
+                        }
+                        i89 = i1520;
+                    }
+                }
+                fMax = Math.max(i89, 1.0f);
+                while (i91 < 3) {
+                    fArr21[i15][i91] = fArr20[i91] / fMax;
+                }
+                i15++;
+                iArr3 = iArr29;
+                fArr3 = fArr21;
+                length3 = i1519;
+                smVarH0 = smVar8;
+                length = i1518;
+            }
+            iArr4 = iArr3;
+            i16 = length;
+            smVar3 = smVarH0;
+            fArr4 = fArr3;
+            iArr5 = new int[i12];
+            fArr5 = new float[i12][];
+            while (i17 < i12) {
+                fArr5[i17] = new float[3];
+            }
+            dArr2 = new double[i12];
+            iArr6 = new int[i12][];
+            i18 = 0;
+            while (i18 < i12) {
+                length8 = iArr4[i18].length;
+                iArr13 = new int[length8];
+                int[] iArr210 = iArr5;
+                while (i88 < length8) {
+                    iArr13[i88] = iArrJ[iArr4[i18][i88]];
+                }
+                iArr6[i18] = iArr13;
+                i18++;
+                iArr5 = iArr210;
+            }
+            iArr7 = iArr5;
+            i19 = 0;
+            while (i19 < i12) {
+                iArr12 = iArr4[i19];
+                if (iArr12.length > 2) {
+                    fArr18 = new float[iArr12.length];
+                    length6 = iArr12.length;
+                    i83 = -1;
+                    f2 = Float.POSITIVE_INFINITY;
+                    i84 = 0;
+                    while (i84 < length6) {
+                        i85 = iArr12[i84];
+                        i86 = i84;
+                        length7 = iArr12.length;
+                        double[] dArr113 = dArr2;
+                        while (i87 < length7) {
+                            fArr18[i87] = fArr[(i85 * i16) + iArr12[i87]];
+                        }
+                        fG0 = yz1.g0(fArr18, 0, iArr12.length);
+                        if (i83 >= 0) {
+                            f2 = fG0;
+                            i83 = i86;
+                        } else {
+                            f2 = fG0;
+                            i83 = i86;
+                        }
+                        i84 = i86 + 1;
+                        dArr2 = dArr113;
+                    }
+                    dArr16 = dArr2;
+                    i77 = iArr12[i83];
+                } else {
+                    dArr16 = dArr2;
+                    i77 = iArr12[0];
+                }
+                iArr7[i19] = i77;
+                i78 = 3;
+                fArr15 = new float[3];
+                length5 = iArr12.length;
+                i79 = 0;
+                while (i79 < length5) {
+                    i81 = iArr12[i79];
+                    fArr17 = fArr15;
+                    i82 = 0;
+                    while (i82 < i78) {
+                        fArr17[i82] = fArr17[i82] + fArr4[i81][i82];
+                        i82++;
+                        i78 = 3;
+                    }
+                    i79++;
+                    fArr15 = fArr17;
+                    i78 = 3;
+                }
+                fArr16 = fArr15;
+                i80 = 0;
+                while (i80 < i78) {
+                    fArr5[i19][i80] = fArr16[i80] / iArr12.length;
+                    i80++;
+                    i78 = 3;
+                }
+                float[] fArr210 = fArr5[i19];
+                double d110 = fArr210[0];
+                double[] dArr114 = y80.b;
+                dArr16[i19] = (((double) fArr210[2]) * dArr114[2]) + (((double) fArr210[1]) * dArr114[1]) + (d110 * dArr114[0]);
+                i19++;
+                dArr2 = dArr16;
+                iArr6 = iArr6;
+            }
+            dArr3 = dArr2;
+            iArr8 = iArr6;
+            arrayList4 = new ArrayList();
+            if (i12 > 1) {
+                iArr11 = new int[i12];
+                while (i69 < i12) {
+                    iArr11[i69] = iArrJ[iArr7[i69]];
+                }
+                hcVar2 = smVar3.c;
+                if (hcVar2 != null) {
+                    m40.f(str);
+                    return r25;
+                }
+                p5VarD = xq0.d(hcVar2, bArr);
+                i70 = i12 << 6;
+                fArr11 = new float[i70];
+                d = 1.0d;
+                while (i71 < i70) {
+                    fArr11[i71] = Float.POSITIVE_INFINITY;
+                }
+                fArr12 = new float[i12];
+                zArrG = ks1.G(smVar3, p5VarD, iArrJ);
+                i72 = 0;
+                while (true) {
+                    iArr9 = iArrJ;
+                    if (i72 < i12) {
+                        break;
+                        break;
+                    }
+                    float[] fArr211 = (float[]) p5VarD.b;
+                    int i1521 = iArr11[i72];
+                    sm smVar9 = smVar3;
+                    float[] fArr212 = fArr12;
+                    g41 g41VarF2 = ks1.f0(smVar9, fArr211, i1521 * 3072, uj0.e(i1521, 8, i1521 / 8, 2), 'P', "tmp");
+                    fArr212[i72] = g41VarF2.b();
+                    ks1.yy(g41VarF2, p5VarD, zArrG, fArr11, i72 << 6);
+                    i72++;
+                    fArr12 = fArr212;
+                    iArrJ = iArr9;
+                    smVar3 = smVar9;
+                    iArr11 = iArr11;
+                }
+                fArr13 = fArr12;
+                int[] iArr211 = iArr11;
+                i73 = 0;
+                while (i73 < i12) {
+                    i74 = i73 + 1;
+                    i75 = i74;
+                    while (i75 < i12) {
+                        if (fArr13[i73] >= 12.0d) {
+                            i76 = i74;
+                            fArr14 = fArr11;
+                        } else {
+                            i76 = i74;
+                            fArr14 = fArr11;
+                        }
+                        i75++;
+                        i74 = i76;
+                        fArr11 = fArr14;
+                    }
+                    i73 = i74;
+                    fArr11 = fArr11;
+                }
+            } else {
+                iArr9 = iArrJ;
+                d = 1.0d;
+            }
+            dArr4 = new double[i12];
+            while (i20 < i12) {
+                dArr4[i20] = iArr4[i20].length;
+            }
+            if (dArr != null) {
+                i58 = 64;
+                d2 = 0.19999999999999996d;
+                dArr11 = new double[64];
+                d3 = 25.0d;
+                dArr12 = new double[12];
+                i59 = 0;
+                while (i59 < i58) {
+                    while (i68 < 12) {
+                        dArr12[i68] = dArr[(i59 * 13) + 1 + i68] + 1.0E-6d;
+                    }
+                    dArr11[i59] = yz1.f3(dArr12, 0, i6) / yz1.f3(dArr12, 0, 12);
+                    i59++;
+                    i58 = 64;
+                    i6 = 6;
+                }
+                d4 = 0.8d;
+                dArr13 = new double[i12];
+                while (i60 < i12) {
+                    length4 = iArr8[i60].length;
+                    dArr15 = new double[length4];
+                    while (i67 < length4) {
+                        dArr15[i67] = dArr11[iArr8[i60][i67]];
+                    }
+                    dArr13[i60] = yz1.f3(dArr15, 0, length4) / ((double) length4);
+                }
+                zArr3 = new boolean[i12];
+                while (i61 < i12) {
+                    if (dArr13[i61] >= 0.8d) {
+                        z9 = true;
+                    } else {
+                        z9 = false;
+                    }
+                    zArr3[i61] = z9;
+                }
+                zArr4 = new boolean[i12];
+                while (i62 < i12) {
+                    if (dArr13[i62] <= 0.19999999999999996d) {
+                        z8 = true;
+                    } else {
+                        z8 = false;
+                    }
+                    zArr4[i62] = z8;
+                }
+                i63 = 0;
+                while (true) {
+                    if (i63 >= i12) {
+                        if (zArr3[i63]) {
+                            i64 = 0;
+                            while (true) {
+                                if (i64 < i12) {
+                                    if (zArr4[i64]) {
+                                        dArrH3 = y80.h1(fArr5, dArr4, zArr3);
+                                        dArrH4 = y80.h1(fArr5, dArr4, zArr4);
+                                        if (y80.c0(dArrH3[0] - dArrH4[0], dArrH3[1] - dArrH4[1], dArrH3[2] - dArrH4[2]) >= 25.0d) {
+                                            z7 = true;
+                                        } else {
+                                            z7 = false;
+                                        }
+                                        r12 = new int[i12];
+                                        i65 = 0;
+                                        while (i65 < i12) {
+                                            if (zArr3[i65]) {
+                                                i66 = i65;
+                                                dArr14 = dArr13;
+                                                zArr5 = zArr3;
+                                            } else {
+                                                if (zArr4[i65]) {
+                                                    i66 = i65;
+                                                    dArr14 = dArr13;
+                                                    zArr5 = zArr3;
+                                                } else {
+                                                    if (z7) {
+                                                        float[] fArr311 = fArr5[i65];
+                                                        i66 = i65;
+                                                        dArr14 = dArr13;
+                                                        zArr5 = zArr3;
+                                                        dC1 = y80.c0(((double) fArr311[0]) - dArrH3[0], ((double) fArr311[1]) - dArrH3[1], ((double) fArr311[2]) - dArrH3[2]);
+                                                        fArr10 = fArr5[i66];
+                                                        if (dC1 <= y80.c0(((double) fArr10[0]) - dArrH4[0], ((double) fArr10[1]) - dArrH4[1], ((double) fArr10[2]) - dArrH4[2])) {
+                                                        }
+                                                    } else {
+                                                        i66 = i65;
+                                                        dArr14 = dArr13;
+                                                        zArr5 = zArr3;
+                                                        if (dArr14[i66] >= d12) {
+                                                        }
+                                                    }
+                                                    r12[i66] = c4;
+                                                    i65 = i66 + 1;
+                                                    dArr13 = dArr14;
+                                                    zArr3 = zArr5;
+                                                }
+                                                c4 = 1;
+                                                r12[i66] = c4;
+                                                i65 = i66 + 1;
+                                                dArr13 = dArr14;
+                                                zArr3 = zArr5;
+                                            }
+                                            c4 = 0;
+                                            r12[i66] = c4;
+                                            i65 = i66 + 1;
+                                            dArr13 = dArr14;
+                                            zArr3 = zArr5;
+                                        }
+                                        break;
+                                        break;
+                                    }
+                                    i64++;
+                                }
+                            }
+                        } else {
+                            i63++;
+                        }
+                    }
+                    r12 = r25;
+                    break;
+                }
+                if (r12 != 0) {
+                    d5 = 0.19999999999999996d;
+                    z = true;
+                    z2 = true;
+                    r6 = r12;
+                }
+                if (r6 == 0) {
+                    if (i12 >= 2) {
+                        i43 = 0;
+                        i44 = 0;
+                        while (i45 < i12) {
+                            d10 = dArr3[i45];
+                            if (d10 > dArr3[i43]) {
+                                i43 = i45;
+                            }
+                            if (d10 < dArr3[i44]) {
+                                i44 = i45;
+                            }
+                        }
+                        dArrH1 = new double[3];
+                        i47 = 0;
+                        while (i47 < 3) {
+                            dArrH1[i47] = fArr5[i43][i47];
+                            i47++;
+                            d5 = d5;
+                        }
+                        d6 = d5;
+                        dArrH2 = new double[3];
+                        i48 = 0;
+                        while (i48 < i46) {
+                            dArrH2[i48] = fArr5[i44][i48];
+                            i48++;
+                        }
+                        zArr = new boolean[i12];
+                        i49 = 0;
+                        loop63: while (true) {
+                            if (i49 < 12) {
+                                dArr9 = dArrH1;
+                                break;
+                            }
+                            i53 = 0;
+                            while (i53 < i12) {
+                                if (i49 == 0) {
+                                    i57 = i49;
+                                    dArr10 = dArrH1;
+                                    if (y80.c1(fArr5[i53], dArrH1) <= y80.c1(fArr5[i53], dArrH2)) {
+                                        z6 = true;
+                                    } else {
+                                        z6 = false;
+                                    }
+                                } else {
+                                    float[] fArr312 = fArr5[i53];
+                                    dArr10 = dArrH1;
+                                    dC0 = y80.c0(((double) fArr312[0]) - dArr10[0], ((double) fArr312[1]) - dArr10[1], ((double) fArr312[2]) - dArr10[2]);
+                                    fArr9 = fArr5[i53];
+                                    i57 = i49;
+                                    if (dC0 <= y80.c0(((double) fArr9[0]) - dArrH2[0], ((double) fArr9[1]) - dArrH2[1], ((double) fArr9[2]) - dArrH2[2])) {
+                                        z6 = true;
+                                    } else {
+                                        z6 = false;
+                                    }
+                                }
+                                zArr[i53] = z6;
+                                i53++;
+                                dArrH1 = dArr10;
+                                i49 = i57;
+                            }
+                            int i15110 = i49;
+                            dArr9 = dArrH1;
+                            i54 = 0;
+                            while (true) {
+                                if (i54 >= i12) {
+                                    break loop63;
+                                    break loop63;
+                                }
+                                if (!zArr[i54]) {
+                                    break;
+                                }
+                                i54++;
+                            }
+                            i55 = 0;
+                            while (true) {
+                                if (i55 < i12) {
+                                    break loop63;
+                                    break loop63;
+                                }
+                                if (zArr[i55]) {
+                                    break;
+                                }
+                                i55++;
+                            }
+                            dArrH1 = y80.h1(fArr5, dArr4, zArr);
+                            zArr2 = new boolean[i12];
+                            while (i56 < i12) {
+                                zArr2[i56] = !zArr[i56];
+                            }
+                            dArrH2 = y80.h1(fArr5, dArr4, zArr2);
+                            i49 = i15110 + 1;
+                        }
+                        i50 = 0;
+                        while (true) {
+                            if (i50 >= i12) {
+                                if (zArr[i50]) {
+                                    i52 = 0;
+                                    while (true) {
+                                        if (i52 >= i12) {
+                                            if (zArr[i52]) {
+                                                if (y80.c0(dArr9[0] - dArrH2[0], dArr9[1] - dArrH2[1], dArr9[2] - dArrH2[2]) > d3) {
+                                                    z = true;
+                                                    break;
+                                                }
+                                            } else {
+                                                i52++;
+                                            }
+                                        }
+                                    }
+                                } else {
+                                    i50++;
+                                }
+                            }
+                            z = false;
+                            break;
+                        }
+                        iArr10 = new int[i12];
+                        while (i51 < i12) {
+                            iArr10[i51] = !zArr[i51] ? 1 : 0;
+                        }
+                        r11 = iArr10;
+                    } else {
+                        d6 = d5;
+                        i21 = 2;
+                        z3 = false;
+                        r7 = new int[i12];
+                    }
+                    listArr = new List[i21];
+                    i22 = 0;
+                    while (i22 < i21) {
+                        sq0 sq0VarG9 = v41.g1(0, i12);
+                        arrayList7 = new ArrayList();
+                        it = sq0VarG9.iterator();
+                        while (true) {
+                            rq0Var = (rq0) it;
+                            if (rq0Var.e) {
+                                next = rq0Var.next();
+                                if (r7[((Number) next).intValue()] == i22) {
+                                    arrayList7.add(next);
+                                }
+                            }
+                        }
+                        listArr[i22] = arrayList7;
+                        i22++;
+                        i21 = 2;
+                    }
+                    arrayList5 = new ArrayList();
+                    i23 = 0;
+                    if (listArr[0].isEmpty()) {
+                        c2 = 1;
+                        if (!listArr[1].isEmpty()) {
+                            size = listArr[0].size();
+                            dArr5 = new double[size][];
+                            i26 = 0;
+                            listArr2 = listArr;
+                            r8 = r7;
+                            while (i26 < size) {
+                                size3 = listArr2[c2].size();
+                                dArr8 = new double[size3];
+                                i32 = i23;
+                                listArr4 = listArr2;
+                                r9 = r8;
+                                while (i32 < size3) {
+                                    List[] listArr10 = listArr4;
+                                    Object obj17 = arrayList3.get(iArr7[((Number) listArr10[i23].get(i26)).intValue()]);
+                                    obj17.getClass();
+                                    fArr7 = (float[]) obj17;
+                                    Object obj18 = arrayList3.get(iArr7[((Number) listArr10[1].get(i32)).intValue()]);
+                                    obj18.getClass();
+                                    fArr8 = (float[]) obj18;
+                                    ArrayList arrayList18 = arrayList3;
+                                    d9 = 0.0d;
+                                    i33 = -2;
+                                    r10 = r9;
+                                    while (true) {
+                                        if (i33 < 3) {
+                                            i35 = i33;
+                                            ?? r56 = r10;
+                                            float[][] fArr313 = fArr5;
+                                            i36 = -2;
+                                            dMax = d9;
+                                            while (i36 < i34) {
+                                                i37 = i36;
+                                                double[][] dArr115 = dArr5;
+                                                int i15111 = i26;
+                                                i38 = 0;
+                                                i39 = 0;
+                                                i40 = 0;
+                                                while (i39 < 32) {
+                                                    i41 = i38;
+                                                    while (i42 < 32) {
+                                                        if (fArr7[(i39 << 5) + i42] > 0.5f) {
+                                                            z4 = true;
+                                                        } else {
+                                                            z4 = false;
+                                                        }
+                                                        if (fArr8[(((((i39 - i35) % 32) + 32) % 32) << 5) + ((((i42 - i37) % 32) + 32) % 32)] > 0.5f) {
+                                                            z5 = true;
+                                                        } else {
+                                                            z5 = false;
+                                                        }
+                                                        if (z4) {
+                                                            i41++;
+                                                        } else {
+                                                            i41++;
+                                                        }
+                                                        if (!z4) {
+                                                        }
+                                                    }
+                                                    i39++;
+                                                    i38 = i41;
+                                                }
+                                                if (i38 != 0) {
+                                                    dMax = Math.max(dMax, ((double) i40) / ((double) i38));
+                                                }
+                                                i36 = i37 + 1;
+                                                dArr5 = dArr115;
+                                                i26 = i15111;
+                                            }
+                                            i33 = i35 + 1;
+                                            d9 = dMax;
+                                            fArr5 = fArr313;
+                                            r10 = r56;
+                                        }
+                                    }
+                                    dArr8[i32] = d9;
+                                    i32++;
+                                    arrayList3 = arrayList18;
+                                    listArr4 = listArr10;
+                                    i23 = 0;
+                                    r9 = r10;
+                                }
+                                int i15112 = i26;
+                                dArr5[i15112] = dArr8;
+                                i26 = i15112 + 1;
+                                c2 = 1;
+                                i23 = 0;
+                                listArr2 = listArr4;
+                                r8 = r9;
+                            }
+                            listArr3 = listArr2;
+                            r51 = r8;
+                            fArr6 = fArr5;
+                            dArr6 = dArr5;
+                            i27 = 0;
+                            while (true) {
+                                c2 = 1;
+                                if (i27 < size) {
+                                    break;
+                                    break;
+                                }
+                                size2 = listArr3[1].size();
+                                i29 = 0;
+                                while (i28 < size2) {
+                                    dArr7 = dArr6[i27];
+                                    if (dArr7[i28] > dArr7[i29]) {
+                                        i29 = i28;
+                                    }
+                                }
+                                i31 = 0;
+                                while (i30 < size) {
+                                    if (dArr6[i30][i29] > dArr6[i31][i29]) {
+                                        i31 = i30;
+                                    }
+                                }
+                                if (i31 == i27) {
+                                    d8 = dArr6[i27][i29];
+                                    if (d8 >= d4) {
+                                        d7 = d;
+                                        arrayList5.add(new mx1(Math.min(d7, (((d8 - d4) * d12) / d6) + d12), i27, i29));
+                                    } else {
+                                        d7 = d;
+                                    }
+                                } else {
+                                    d7 = d;
+                                }
+                                i27++;
+                                d = d7;
+                            }
+                        } else {
+                            r51 = r7;
+                            fArr6 = fArr5;
+                        }
+                    } else {
+                        r51 = r7;
+                        fArr6 = fArr5;
+                        c2 = 1;
+                    }
+                    arrayList6 = new ArrayList(i12);
+                    while (i24 < i12) {
+                        int[] iArr212 = iArr8[i24];
+                        ?? r18 = r51[i24];
+                        int i165 = iArr9[iArr7[i24]];
+                        float[] fArr314 = fArr6[i24];
+                        double d111 = dArr3[i24];
+                        arrayList6.add(new vn0(iArr212, r18, i165, fArr314));
+                        while (i25 < r6) {
+                            iArr[i161] = i24;
+                        }
+                    }
+                    c3 = c2;
+                    yn0Var = new yn0(arrayList6, iArr, arrayList5, arrayList4, z3, z2, i12);
+                } else {
+                    d6 = d5;
+                    r11 = r6;
+                }
+                z3 = z;
+                i21 = 2;
+                r7 = r11;
+                listArr = new List[i21];
+                i22 = 0;
+                while (i22 < i21) {
+                    sq0 sq0VarG10 = v41.g1(0, i12);
+                    arrayList7 = new ArrayList();
+                    it = sq0VarG10.iterator();
+                    while (true) {
+                        rq0Var = (rq0) it;
+                        if (rq0Var.e) {
+                            next = rq0Var.next();
+                            if (r7[((Number) next).intValue()] == i22) {
+                                arrayList7.add(next);
+                            }
+                        }
+                    }
+                    listArr[i22] = arrayList7;
+                    i22++;
+                    i21 = 2;
+                }
+                arrayList5 = new ArrayList();
+                i23 = 0;
+                if (listArr[0].isEmpty()) {
+                    c2 = 1;
+                    if (!listArr[1].isEmpty()) {
+                        size = listArr[0].size();
+                        dArr5 = new double[size][];
+                        i26 = 0;
+                        listArr2 = listArr;
+                        r8 = r7;
+                        while (i26 < size) {
+                            size3 = listArr2[c2].size();
+                            dArr8 = new double[size3];
+                            i32 = i23;
+                            listArr4 = listArr2;
+                            r9 = r8;
+                            while (i32 < size3) {
+                                List[] listArr11 = listArr4;
+                                Object obj19 = arrayList3.get(iArr7[((Number) listArr11[i23].get(i26)).intValue()]);
+                                obj19.getClass();
+                                fArr7 = (float[]) obj19;
+                                Object obj110 = arrayList3.get(iArr7[((Number) listArr11[1].get(i32)).intValue()]);
+                                obj110.getClass();
+                                fArr8 = (float[]) obj110;
+                                ArrayList arrayList19 = arrayList3;
+                                d9 = 0.0d;
+                                i33 = -2;
+                                r10 = r9;
+                                while (true) {
+                                    if (i33 < 3) {
+                                        i35 = i33;
+                                        ?? r57 = r10;
+                                        float[][] fArr315 = fArr5;
+                                        i36 = -2;
+                                        dMax = d9;
+                                        while (i36 < i34) {
+                                            i37 = i36;
+                                            double[][] dArr116 = dArr5;
+                                            int i15113 = i26;
+                                            i38 = 0;
+                                            i39 = 0;
+                                            i40 = 0;
+                                            while (i39 < 32) {
+                                                i41 = i38;
+                                                while (i42 < 32) {
+                                                    if (fArr7[(i39 << 5) + i42] > 0.5f) {
+                                                        z4 = true;
+                                                    } else {
+                                                        z4 = false;
+                                                    }
+                                                    if (fArr8[(((((i39 - i35) % 32) + 32) % 32) << 5) + ((((i42 - i37) % 32) + 32) % 32)] > 0.5f) {
+                                                        z5 = true;
+                                                    } else {
+                                                        z5 = false;
+                                                    }
+                                                    if (z4) {
+                                                        i41++;
+                                                    } else {
+                                                        i41++;
+                                                    }
+                                                    if (!z4) {
+                                                    }
+                                                }
+                                                i39++;
+                                                i38 = i41;
+                                            }
+                                            if (i38 != 0) {
+                                                dMax = Math.max(dMax, ((double) i40) / ((double) i38));
+                                            }
+                                            i36 = i37 + 1;
+                                            dArr5 = dArr116;
+                                            i26 = i15113;
+                                        }
+                                        i33 = i35 + 1;
+                                        d9 = dMax;
+                                        fArr5 = fArr315;
+                                        r10 = r57;
+                                    }
+                                }
+                                dArr8[i32] = d9;
+                                i32++;
+                                arrayList3 = arrayList19;
+                                listArr4 = listArr11;
+                                i23 = 0;
+                                r9 = r10;
+                            }
+                            int i15114 = i26;
+                            dArr5[i15114] = dArr8;
+                            i26 = i15114 + 1;
+                            c2 = 1;
+                            i23 = 0;
+                            listArr2 = listArr4;
+                            r8 = r9;
+                        }
+                        listArr3 = listArr2;
+                        r51 = r8;
+                        fArr6 = fArr5;
+                        dArr6 = dArr5;
+                        i27 = 0;
+                        while (true) {
+                            c2 = 1;
+                            if (i27 < size) {
+                                break;
+                                break;
+                            }
+                            size2 = listArr3[1].size();
+                            i29 = 0;
+                            while (i28 < size2) {
+                                dArr7 = dArr6[i27];
+                                if (dArr7[i28] > dArr7[i29]) {
+                                    i29 = i28;
+                                }
+                            }
+                            i31 = 0;
+                            while (i30 < size) {
+                                if (dArr6[i30][i29] > dArr6[i31][i29]) {
+                                    i31 = i30;
+                                }
+                            }
+                            if (i31 == i27) {
+                                d8 = dArr6[i27][i29];
+                                if (d8 >= d4) {
+                                    d7 = d;
+                                    arrayList5.add(new mx1(Math.min(d7, (((d8 - d4) * d12) / d6) + d12), i27, i29));
+                                } else {
+                                    d7 = d;
+                                }
+                            } else {
+                                d7 = d;
+                            }
+                            i27++;
+                            d = d7;
+                        }
+                    } else {
+                        r51 = r7;
+                        fArr6 = fArr5;
+                    }
+                } else {
+                    r51 = r7;
+                    fArr6 = fArr5;
+                    c2 = 1;
+                }
+                arrayList6 = new ArrayList(i12);
+                while (i24 < i12) {
+                    int[] iArr213 = iArr8[i24];
+                    ?? r19 = r51[i24];
+                    int i166 = iArr9[iArr7[i24]];
+                    float[] fArr316 = fArr6[i24];
+                    double d112 = dArr3[i24];
+                    arrayList6.add(new vn0(iArr213, r19, i166, fArr316));
+                    while (i25 < r6) {
+                        iArr[i161] = i24;
+                    }
+                }
+                c3 = c2;
+                yn0Var = new yn0(arrayList6, iArr, arrayList5, arrayList4, z3, z2, i12);
+            } else {
+                arrayList4 = arrayList4;
+                d2 = 0.19999999999999996d;
+                d3 = 25.0d;
+                d4 = 0.8d;
+            }
+            d5 = d2;
+            r6 = r25;
+            z = false;
+            z2 = false;
+            if (r6 == 0) {
+                if (i12 >= 2) {
+                    i43 = 0;
+                    i44 = 0;
+                    while (i45 < i12) {
+                        d10 = dArr3[i45];
+                        if (d10 > dArr3[i43]) {
+                            i43 = i45;
+                        }
+                        if (d10 < dArr3[i44]) {
+                            i44 = i45;
+                        }
+                    }
+                    dArrH1 = new double[3];
+                    i47 = 0;
+                    while (i47 < 3) {
+                        dArrH1[i47] = fArr5[i43][i47];
+                        i47++;
+                        d5 = d5;
+                    }
+                    d6 = d5;
+                    dArrH2 = new double[3];
+                    i48 = 0;
+                    while (i48 < i46) {
+                        dArrH2[i48] = fArr5[i44][i48];
+                        i48++;
+                    }
+                    zArr = new boolean[i12];
+                    i49 = 0;
+                    loop63: while (true) {
+                        if (i49 < 12) {
+                            dArr9 = dArrH1;
+                            break;
+                        }
+                        i53 = 0;
+                        while (i53 < i12) {
+                            if (i49 == 0) {
+                                i57 = i49;
+                                dArr10 = dArrH1;
+                                if (y80.c1(fArr5[i53], dArrH1) <= y80.c1(fArr5[i53], dArrH2)) {
+                                    z6 = true;
+                                } else {
+                                    z6 = false;
+                                }
+                            } else {
+                                float[] fArr317 = fArr5[i53];
+                                dArr10 = dArrH1;
+                                dC0 = y80.c0(((double) fArr317[0]) - dArr10[0], ((double) fArr317[1]) - dArr10[1], ((double) fArr317[2]) - dArr10[2]);
+                                fArr9 = fArr5[i53];
+                                i57 = i49;
+                                if (dC0 <= y80.c0(((double) fArr9[0]) - dArrH2[0], ((double) fArr9[1]) - dArrH2[1], ((double) fArr9[2]) - dArrH2[2])) {
+                                    z6 = true;
+                                } else {
+                                    z6 = false;
+                                }
+                            }
+                            zArr[i53] = z6;
+                            i53++;
+                            dArrH1 = dArr10;
+                            i49 = i57;
+                        }
+                        int i15115 = i49;
+                        dArr9 = dArrH1;
+                        i54 = 0;
+                        while (true) {
+                            if (i54 >= i12) {
+                                break loop63;
+                                break loop63;
+                            }
+                            if (!zArr[i54]) {
+                                break;
+                            }
+                            i54++;
+                        }
+                        i55 = 0;
+                        while (true) {
+                            if (i55 < i12) {
+                                break loop63;
+                                break loop63;
+                            }
+                            if (zArr[i55]) {
+                                break;
+                            }
+                            i55++;
+                        }
+                        dArrH1 = y80.h1(fArr5, dArr4, zArr);
+                        zArr2 = new boolean[i12];
+                        while (i56 < i12) {
+                            zArr2[i56] = !zArr[i56];
+                        }
+                        dArrH2 = y80.h1(fArr5, dArr4, zArr2);
+                        i49 = i15115 + 1;
+                    }
+                    i50 = 0;
+                    while (true) {
+                        if (i50 >= i12) {
+                            if (zArr[i50]) {
+                                i52 = 0;
+                                while (true) {
+                                    if (i52 >= i12) {
+                                        if (zArr[i52]) {
+                                            if (y80.c0(dArr9[0] - dArrH2[0], dArr9[1] - dArrH2[1], dArr9[2] - dArrH2[2]) > d3) {
+                                                z = true;
+                                                break;
+                                            }
+                                        } else {
+                                            i52++;
+                                        }
+                                    }
+                                }
+                            } else {
+                                i50++;
+                            }
+                        }
+                        z = false;
+                        break;
+                    }
+                    iArr10 = new int[i12];
+                    while (i51 < i12) {
+                        iArr10[i51] = !zArr[i51] ? 1 : 0;
+                    }
+                    r11 = iArr10;
+                } else {
+                    d6 = d5;
+                    i21 = 2;
+                    z3 = false;
+                    r7 = new int[i12];
+                }
+                listArr = new List[i21];
+                i22 = 0;
+                while (i22 < i21) {
+                    sq0 sq0VarG11 = v41.g1(0, i12);
+                    arrayList7 = new ArrayList();
+                    it = sq0VarG11.iterator();
+                    while (true) {
+                        rq0Var = (rq0) it;
+                        if (rq0Var.e) {
+                            next = rq0Var.next();
+                            if (r7[((Number) next).intValue()] == i22) {
+                                arrayList7.add(next);
+                            }
+                        }
+                    }
+                    listArr[i22] = arrayList7;
+                    i22++;
+                    i21 = 2;
+                }
+                arrayList5 = new ArrayList();
+                i23 = 0;
+                if (listArr[0].isEmpty()) {
+                    c2 = 1;
+                    if (!listArr[1].isEmpty()) {
+                        size = listArr[0].size();
+                        dArr5 = new double[size][];
+                        i26 = 0;
+                        listArr2 = listArr;
+                        r8 = r7;
+                        while (i26 < size) {
+                            size3 = listArr2[c2].size();
+                            dArr8 = new double[size3];
+                            i32 = i23;
+                            listArr4 = listArr2;
+                            r9 = r8;
+                            while (i32 < size3) {
+                                List[] listArr12 = listArr4;
+                                Object obj111 = arrayList3.get(iArr7[((Number) listArr12[i23].get(i26)).intValue()]);
+                                obj111.getClass();
+                                fArr7 = (float[]) obj111;
+                                Object obj112 = arrayList3.get(iArr7[((Number) listArr12[1].get(i32)).intValue()]);
+                                obj112.getClass();
+                                fArr8 = (float[]) obj112;
+                                ArrayList arrayList110 = arrayList3;
+                                d9 = 0.0d;
+                                i33 = -2;
+                                r10 = r9;
+                                while (true) {
+                                    if (i33 < 3) {
+                                        i35 = i33;
+                                        ?? r58 = r10;
+                                        float[][] fArr318 = fArr5;
+                                        i36 = -2;
+                                        dMax = d9;
+                                        while (i36 < i34) {
+                                            i37 = i36;
+                                            double[][] dArr117 = dArr5;
+                                            int i15116 = i26;
+                                            i38 = 0;
+                                            i39 = 0;
+                                            i40 = 0;
+                                            while (i39 < 32) {
+                                                i41 = i38;
+                                                while (i42 < 32) {
+                                                    if (fArr7[(i39 << 5) + i42] > 0.5f) {
+                                                        z4 = true;
+                                                    } else {
+                                                        z4 = false;
+                                                    }
+                                                    if (fArr8[(((((i39 - i35) % 32) + 32) % 32) << 5) + ((((i42 - i37) % 32) + 32) % 32)] > 0.5f) {
+                                                        z5 = true;
+                                                    } else {
+                                                        z5 = false;
+                                                    }
+                                                    if (z4) {
+                                                        i41++;
+                                                    } else {
+                                                        i41++;
+                                                    }
+                                                    if (!z4) {
+                                                    }
+                                                }
+                                                i39++;
+                                                i38 = i41;
+                                            }
+                                            if (i38 != 0) {
+                                                dMax = Math.max(dMax, ((double) i40) / ((double) i38));
+                                            }
+                                            i36 = i37 + 1;
+                                            dArr5 = dArr117;
+                                            i26 = i15116;
+                                        }
+                                        i33 = i35 + 1;
+                                        d9 = dMax;
+                                        fArr5 = fArr318;
+                                        r10 = r58;
+                                    }
+                                }
+                                dArr8[i32] = d9;
+                                i32++;
+                                arrayList3 = arrayList110;
+                                listArr4 = listArr12;
+                                i23 = 0;
+                                r9 = r10;
+                            }
+                            int i15117 = i26;
+                            dArr5[i15117] = dArr8;
+                            i26 = i15117 + 1;
+                            c2 = 1;
+                            i23 = 0;
+                            listArr2 = listArr4;
+                            r8 = r9;
+                        }
+                        listArr3 = listArr2;
+                        r51 = r8;
+                        fArr6 = fArr5;
+                        dArr6 = dArr5;
+                        i27 = 0;
+                        while (true) {
+                            c2 = 1;
+                            if (i27 < size) {
+                                break;
+                                break;
+                            }
+                            size2 = listArr3[1].size();
+                            i29 = 0;
+                            while (i28 < size2) {
+                                dArr7 = dArr6[i27];
+                                if (dArr7[i28] > dArr7[i29]) {
+                                    i29 = i28;
+                                }
+                            }
+                            i31 = 0;
+                            while (i30 < size) {
+                                if (dArr6[i30][i29] > dArr6[i31][i29]) {
+                                    i31 = i30;
+                                }
+                            }
+                            if (i31 == i27) {
+                                d8 = dArr6[i27][i29];
+                                if (d8 >= d4) {
+                                    d7 = d;
+                                    arrayList5.add(new mx1(Math.min(d7, (((d8 - d4) * d12) / d6) + d12), i27, i29));
+                                } else {
+                                    d7 = d;
+                                }
+                            } else {
+                                d7 = d;
+                            }
+                            i27++;
+                            d = d7;
+                        }
+                    } else {
+                        r51 = r7;
+                        fArr6 = fArr5;
+                    }
+                } else {
+                    r51 = r7;
+                    fArr6 = fArr5;
+                    c2 = 1;
+                }
+                arrayList6 = new ArrayList(i12);
+                while (i24 < i12) {
+                    int[] iArr214 = iArr8[i24];
+                    ?? r110 = r51[i24];
+                    int i167 = iArr9[iArr7[i24]];
+                    float[] fArr319 = fArr6[i24];
+                    double d113 = dArr3[i24];
+                    arrayList6.add(new vn0(iArr214, r110, i167, fArr319));
+                    while (i25 < r6) {
+                        iArr[i161] = i24;
+                    }
+                }
+                c3 = c2;
+                yn0Var = new yn0(arrayList6, iArr, arrayList5, arrayList4, z3, z2, i12);
+            } else {
+                d6 = d5;
+                r11 = r6;
+            }
+            z3 = z;
+            i21 = 2;
+            r7 = r11;
+            listArr = new List[i21];
+            i22 = 0;
+            while (i22 < i21) {
+                sq0 sq0VarG12 = v41.g1(0, i12);
+                arrayList7 = new ArrayList();
+                it = sq0VarG12.iterator();
+                while (true) {
+                    rq0Var = (rq0) it;
+                    if (rq0Var.e) {
+                        next = rq0Var.next();
+                        if (r7[((Number) next).intValue()] == i22) {
+                            arrayList7.add(next);
+                        }
+                    }
+                }
+                listArr[i22] = arrayList7;
+                i22++;
+                i21 = 2;
+            }
+            arrayList5 = new ArrayList();
+            i23 = 0;
+            if (listArr[0].isEmpty()) {
+                c2 = 1;
+                if (!listArr[1].isEmpty()) {
+                    size = listArr[0].size();
+                    dArr5 = new double[size][];
+                    i26 = 0;
+                    listArr2 = listArr;
+                    r8 = r7;
+                    while (i26 < size) {
+                        size3 = listArr2[c2].size();
+                        dArr8 = new double[size3];
+                        i32 = i23;
+                        listArr4 = listArr2;
+                        r9 = r8;
+                        while (i32 < size3) {
+                            List[] listArr13 = listArr4;
+                            Object obj113 = arrayList3.get(iArr7[((Number) listArr13[i23].get(i26)).intValue()]);
+                            obj113.getClass();
+                            fArr7 = (float[]) obj113;
+                            Object obj114 = arrayList3.get(iArr7[((Number) listArr13[1].get(i32)).intValue()]);
+                            obj114.getClass();
+                            fArr8 = (float[]) obj114;
+                            ArrayList arrayList111 = arrayList3;
+                            d9 = 0.0d;
+                            i33 = -2;
+                            r10 = r9;
+                            while (true) {
+                                if (i33 < 3) {
+                                    i35 = i33;
+                                    ?? r59 = r10;
+                                    float[][] fArr3110 = fArr5;
+                                    i36 = -2;
+                                    dMax = d9;
+                                    while (i36 < i34) {
+                                        i37 = i36;
+                                        double[][] dArr118 = dArr5;
+                                        int i15118 = i26;
+                                        i38 = 0;
+                                        i39 = 0;
+                                        i40 = 0;
+                                        while (i39 < 32) {
+                                            i41 = i38;
+                                            while (i42 < 32) {
+                                                if (fArr7[(i39 << 5) + i42] > 0.5f) {
+                                                    z4 = true;
+                                                } else {
+                                                    z4 = false;
+                                                }
+                                                if (fArr8[(((((i39 - i35) % 32) + 32) % 32) << 5) + ((((i42 - i37) % 32) + 32) % 32)] > 0.5f) {
+                                                    z5 = true;
+                                                } else {
+                                                    z5 = false;
+                                                }
+                                                if (z4) {
+                                                    i41++;
+                                                } else {
+                                                    i41++;
+                                                }
+                                                if (!z4) {
+                                                }
+                                            }
+                                            i39++;
+                                            i38 = i41;
+                                        }
+                                        if (i38 != 0) {
+                                            dMax = Math.max(dMax, ((double) i40) / ((double) i38));
+                                        }
+                                        i36 = i37 + 1;
+                                        dArr5 = dArr118;
+                                        i26 = i15118;
+                                    }
+                                    i33 = i35 + 1;
+                                    d9 = dMax;
+                                    fArr5 = fArr3110;
+                                    r10 = r59;
+                                }
+                            }
+                            dArr8[i32] = d9;
+                            i32++;
+                            arrayList3 = arrayList111;
+                            listArr4 = listArr13;
+                            i23 = 0;
+                            r9 = r10;
+                        }
+                        int i15119 = i26;
+                        dArr5[i15119] = dArr8;
+                        i26 = i15119 + 1;
+                        c2 = 1;
+                        i23 = 0;
+                        listArr2 = listArr4;
+                        r8 = r9;
+                    }
+                    listArr3 = listArr2;
+                    r51 = r8;
+                    fArr6 = fArr5;
+                    dArr6 = dArr5;
+                    i27 = 0;
+                    while (true) {
+                        c2 = 1;
+                        if (i27 < size) {
+                            break;
+                            break;
+                        }
+                        size2 = listArr3[1].size();
+                        i29 = 0;
+                        while (i28 < size2) {
+                            dArr7 = dArr6[i27];
+                            if (dArr7[i28] > dArr7[i29]) {
+                                i29 = i28;
+                            }
+                        }
+                        i31 = 0;
+                        while (i30 < size) {
+                            if (dArr6[i30][i29] > dArr6[i31][i29]) {
+                                i31 = i30;
+                            }
+                        }
+                        if (i31 == i27) {
+                            d8 = dArr6[i27][i29];
+                            if (d8 >= d4) {
+                                d7 = d;
+                                arrayList5.add(new mx1(Math.min(d7, (((d8 - d4) * d12) / d6) + d12), i27, i29));
+                            } else {
+                                d7 = d;
+                            }
+                        } else {
+                            d7 = d;
+                        }
+                        i27++;
+                        d = d7;
+                    }
+                } else {
+                    r51 = r7;
+                    fArr6 = fArr5;
+                }
+            } else {
+                r51 = r7;
+                fArr6 = fArr5;
+                c2 = 1;
+            }
+            arrayList6 = new ArrayList(i12);
+            while (i24 < i12) {
+                int[] iArr215 = iArr8[i24];
+                ?? r111 = r51[i24];
+                int i168 = iArr9[iArr7[i24]];
+                float[] fArr3111 = fArr6[i24];
+                double d114 = dArr3[i24];
+                arrayList6.add(new vn0(iArr215, r111, i168, fArr3111));
+                while (i25 < r6) {
+                    iArr[i161] = i24;
+                }
+            }
+            c3 = c2;
+            yn0Var = new yn0(arrayList6, iArr, arrayList5, arrayList4, z3, z2, i12);
+        }
+        List list3 = yn0Var.a;
+        arrayList9 = new ArrayList(vy.j1(list3, 10));
+        i117 = 0;
+        while (r0.hasNext()) {
+            i124 = i117 + 1;
+            if (i117 >= 0) {
+                uy.j0();
+                throw r25;
+            }
+            vn0 vn0Var2 = (vn0) obj13;
+            arrayList9.add(new kh0(i117, y8.as(vn0Var2.a), vn0Var2.b, vn0Var2.c));
+            i117 = i124;
+        }
+        listArr5 = new List[2];
+        while (i118 < 2) {
+            sq0 sq0VarH2 = uy.h1(arrayList9);
+            arrayList11 = new ArrayList();
+            it3 = sq0VarH2.iterator();
+            while (true) {
+                rq0Var3 = (rq0) it3;
+                if (rq0Var3.e) {
+                    next3 = rq0Var3.next();
+                    if (((kh0) arrayList9.get(((Number) next3).intValue())).c == i118) {
+                        arrayList11.add(next3);
+                    }
+                }
+            }
+            listArr5[i118] = arrayList11;
+        }
+        linkedHashMap = new LinkedHashMap();
+        while (r2.hasNext()) {
+            linkedHashMap.put(new yg1(listArr5[0].get(mx1Var.a), listArr5[c3].get(mx1Var.b)), Double.valueOf(mx1Var.c));
+        }
+        while (r0.hasNext()) {
+            yg1 yg1Var2 = new yg1(Integer.valueOf(dt1Var.a), Integer.valueOf(dt1Var.b));
+            double d115 = dt1Var.c;
+            d11 = (Double) linkedHashMap.get(yg1Var2);
+            if (d11 != null) {
+                dDoubleValue = d11.doubleValue();
+            } else {
+                dDoubleValue = 0.0d;
+            }
+            linkedHashMap.put(yg1Var2, Double.valueOf(Math.max(d115, dDoubleValue)));
+        }
+        if (smVar != null) {
+            List list4 = smVar.b;
+            arrayList10 = new ArrayList();
+            while (r0.hasNext()) {
+                g41Var = (g41) obj14;
+                if (!g41Var.h) {
+                }
+            }
+            if (arrayList10.isEmpty()) {
+                if (hcVar == null) {
+                    String strSo2 = m02.so("?", 64);
+                    float[] fArr42 = new float[64];
+                    fArr22 = new float[64];
+                    while (i120 < 64) {
+                        fArr22[i120] = f;
+                    }
+                    float[] fArr43 = new float[64];
+                    fArr23 = new float[64];
+                    while (i121 < 64) {
+                        fArr23[i121] = 1.0f;
+                    }
+                    while (i122 < 832) {
+                    }
+                    boolean[] zArr7 = new boolean[64];
+                    iArr18 = new int[64];
+                    while (i123 < 64) {
+                        iArr18[i123] = i3;
+                    }
+                    a42Var = new a42(strSo2, fArr42, fArr22, fArr43, fArr23, zArr7, iArr18, new boolean[64]);
+                } else {
+                    tl tlVarLl2 = xq0.ll(smVar2);
+                    a42Var = (a42) tlVarLl2.c(bArr, false, ((hc) tlVarLl2.b).a).b;
+                }
+                iArr17 = new int[64];
+                while (i119 < 64) {
+                    char cCharAt2 = ((String) a42Var.c).charAt(i119);
+                    if (((boolean[]) a42Var.f)[i119]) {
+                        iJ = 0;
+                    } else {
+                        iJ = 0;
+                    }
+                    iArr17[i119] = iJ;
+                }
+                r13 = iArr17;
+            } else {
+                r13 = r25;
+            }
+        } else {
+            r13 = r25;
+        }
+        oh0 oh0Var2 = new oh0(bArr, dArr, smVar, xc2Var, t30Var, r13, qa2Var, yn0Var.f, yn0Var.d, yn0Var.e);
+        oh0Var2.kk = listA;
+        oh0Var2.ll = arrayList9;
+        oh0Var2.mm = arrayList9.size();
+        oh0Var2.nn = linkedHashMap;
+        return oh0Var2;
+    }
+
+    public static boolean e(oh0 oh0Var, s30 s30Var) {
+        oh0Var.getClass();
+        xc2 xc2Var = oh0Var.d;
+        if (s30Var.a) {
+            double d = s30Var.b;
+            xc2Var.getClass();
+            if (d >= 0.97d && s30Var.ii <= 0) {
+                int size = oh0Var.ll.size();
+                for (int i = 0; i < size; i++) {
+                    int[] iArr = (int[]) b.get(Integer.valueOf(Math.floorMod(s30Var.c[i] - 1, 6)));
+                    if (iArr != null) {
+                        double[] dArr = s30Var.d[i];
+                        double[] dArr2 = new double[6];
+                        int i2 = 0;
+                        while (i2 < 6) {
+                            int i3 = i2 + 1;
+                            dArr2[i2] = dArr[i3] + dArr[i2 + 7];
+                            i2 = i3;
+                        }
+                        double d2 = 0.0d;
+                        for (int i4 : iArr) {
+                            d2 += dArr2[i4];
+                        }
+                        if (d2 <= 0.010000000000000009d) {
+                        }
+                    }
+                }
+                return true;
+            }
+        }
+        return false;
+    }
+
+    public static double f(double[][] dArr, double[] dArr2) {
+        int length = dArr.length;
+        double[] dArr3 = new double[length];
+        for (int i = 0; i < length; i++) {
+            double d = Double.POSITIVE_INFINITY;
+            for (int i2 = 0; i2 < 12; i2++) {
+                double d2 = 0.0d;
+                for (int i3 = 0; i3 < 12; i3++) {
+                    d2 += dArr[i][i3] * c[i2][i3];
+                }
+                if (d2 < d) {
+                    d = d2;
+                }
+            }
+            dArr3[i] = dArr2[i] * d;
+        }
+        return j91.b(dArr3, 0, length);
+    }
+
+    public static int g(oh0 oh0Var, v70 v70Var) {
+        oh0Var.getClass();
+        v70Var.getClass();
+        ArrayList arrayList = (ArrayList) v70Var.c;
+        ArrayList arrayList2 = new ArrayList();
+        int size = arrayList.size();
+        int size2 = 0;
+        int i = 0;
+        while (i < size) {
+            Object obj = arrayList.get(i);
+            i++;
+            double d = ((lh0) obj).d;
+            oh0Var.d.getClass();
+            if (d < 0.95d) {
+                arrayList2.add(obj);
+            }
+        }
+        int size3 = arrayList2.size();
+        int i2 = 0;
+        while (i2 < size3) {
+            Object obj2 = arrayList2.get(i2);
+            i2++;
+            size2 += ((lh0) obj2).b.size();
+        }
+        return size2;
+    }
+
+    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
+    /* JADX WARN: Code duplicated, block: B:367:0x0860 A[ADDED_TO_REGION] */
+    /* JADX WARN: Code duplicated, block: B:371:0x0879  */
+    /* JADX WARN: Code duplicated, block: B:373:0x087d  */
+    /* JADX WARN: Code duplicated, block: B:375:0x0886  */
+    /* JADX WARN: Code duplicated, block: B:377:0x0896  */
+    /* JADX WARN: Code restructure failed: missing block: B:100:0x024f, code lost:
+    
+        r24 = r24 + r11[r9];
+        r8[r9] = r24;
+        r9 = r9 + 1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:101:0x0258, code lost:
+    
+        r9 = r8[r2 - 1];
+        r11 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:102:0x025d, code lost:
+    
+        if (r11 >= r2) goto L429;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:103:0x025f, code lost:
+    
+        r8[r11] = r8[r11] / r9;
+        r11 = r11 + 1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:104:0x0268, code lost:
+    
+        r11 = 256;
+        r9 = new double[256];
+        r10 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:105:0x026d, code lost:
+    
+        if (r10 >= 256) goto L430;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:106:0x026f, code lost:
+    
+        r9[r10] = r6.e();
+        r10 = r10 + 1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:107:0x0278, code lost:
+    
+        r10 = new int[256];
+        r15 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:108:0x027b, code lost:
+    
+        r21 = r6;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:109:0x027d, code lost:
+    
+        if (r15 >= r11) goto L431;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:110:0x027f, code lost:
+    
+        r11 = 0;
+        r6 = r2;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:111:0x0281, code lost:
+    
+        if (r11 >= r6) goto L433;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:112:0x0283, code lost:
+    
+        r24 = (r11 + r6) >>> 1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:113:0x028d, code lost:
+    
+        if (r8[r24] > r9[r15]) goto L432;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:114:0x028f, code lost:
+    
+        r11 = r24 + 1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:115:0x0292, code lost:
+    
+        r6 = r24;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:116:0x0295, code lost:
+    
+        r10[r15] = r11;
+        r15 = r15 + 1;
+        r6 = r21;
+        r11 = 256;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:117:0x029e, code lost:
+    
+        r2 = r1.size();
+        r6 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:118:0x02a3, code lost:
+    
+        if (r6 >= r2) goto L438;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:119:0x02a5, code lost:
+    
+        r8 = 0;
+        r9 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:121:0x02a9, code lost:
+    
+        if (r8 >= 256) goto L439;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:123:0x02ad, code lost:
+    
+        if (r10[r8] != r6) goto L441;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:124:0x02af, code lost:
+    
+        r9 = r9 + 1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:125:0x02b1, code lost:
+    
+        r8 = r8 + 1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:126:0x02b4, code lost:
+    
+        if (r9 == 0) goto L202;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:127:0x02b6, code lost:
+    
+        r8 = new int[r9];
+        r11 = 0;
+        r15 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:129:0x02be, code lost:
+    
+        if (r11 >= 256) goto L442;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:131:0x02c2, code lost:
+    
+        if (r10[r11] != r6) goto L444;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:132:0x02c4, code lost:
+    
+        r8[r15] = r11;
+        r15 = r15 + 1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:133:0x02c9, code lost:
+    
+        r11 = r11 + 1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:134:0x02cc, code lost:
+    
+        r2 = ((defpackage.tf2) r1.get(r6)).a;
+        r11 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:136:0x02d6, code lost:
+    
+        if (r11 >= 2) goto L445;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:137:0x02d8, code lost:
+    
+        r15 = r2.f[r11];
+        r25 = r1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:138:0x02df, code lost:
+    
+        if (r15.length != 0) goto L140;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:139:0x02e1, code lost:
+    
+        r39 = r6;
+        r31 = r10;
+        r32 = r11;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:141:0x02ed, code lost:
+    
+        if (r2.b != 0) goto L143;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:142:0x02ef, code lost:
+    
+        r26 = r11;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:143:0x02f2, code lost:
+    
+        r26 = 1 - r11;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:144:0x02f6, code lost:
+    
+        r1 = r2.e[r11];
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:145:0x02fa, code lost:
+    
+        monitor-enter(r1);
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:147:0x02fd, code lost:
+    
+        r2 = r1.d;
+        r2 = new byte[r9 * r2];
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:148:0x0305, code lost:
+    
+        if (r2 != 0) goto L151;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:149:0x0307, code lost:
+    
+        monitor-exit(r1);
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:150:0x0308, code lost:
+    
+        r28 = r2;
+        r39 = r6;
+        r31 = r10;
+        r32 = r11;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:151:0x0312, code lost:
+    
+        r1.a();
+        r28 = r2;
+        r2 = r1.ss;
+        r2.getClass();
+        r2 = r1.oo;
+        r2 = new boolean[r9];
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:152:0x0324, code lost:
+    
+        if (r2 == null) goto L160;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:153:0x0326, code lost:
+    
+        r10 = r1.rr;
+        r10 = r10 / (r10 + 1.0d);
+        r33 = r2;
+        r2 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:154:0x0333, code lost:
+    
+        if (r2 >= r9) goto L449;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:156:0x033b, code lost:
+    
+        if (r21.e() >= r10) goto L158;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:157:0x033d, code lost:
+    
+        r34 = true;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:158:0x0340, code lost:
+    
+        r34 = false;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:159:0x0342, code lost:
+    
+        r33[r2] = r34;
+        r2 = r2 + 1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:160:0x0347, code lost:
+    
+        r33 = r2;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:161:0x034d, code lost:
+    
+        r2 = new int[r9];
+        r10 = r1.d;
+        r11 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:162:0x0352, code lost:
+    
+        if (r11 >= r10) goto L452;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:163:0x0354, code lost:
+    
+        r34 = r2;
+        r2 = r1.kk[r11].length;
+        r2 = r1.mm[r11];
+        r2 = r1.jj[r11];
+        r37 = r11 + 1;
+        r38 = r2[r37];
+        r39 = r6;
+        r6 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:164:0x036e, code lost:
+    
+        if (r6 >= r9) goto L453;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:165:0x0370, code lost:
+    
+        r40 = r34[r6];
+        r41 = r6;
+        r6 = r2.length;
+        r42 = r2;
+        r44 = 0.0d;
+        r2 = 0;
+        r43 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:166:0x037c, code lost:
+    
+        if (r2 >= r6) goto L454;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:167:0x037e, code lost:
+    
+        r46 = r2;
+        r47 = r1.e[(r11 * 6) + r42[r46]] + r38[r2[(r46 * r2) + r40]];
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:168:0x0394, code lost:
+    
+        r49 = 1.0d - r21.e();
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:169:0x039c, code lost:
+    
+        if (r49 >= 1.0d) goto L458;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:170:0x039e, code lost:
+    
+        r2 = r10;
+        r51 = r11;
+        r10 = (0.0d - (java.lang.Math.log(-java.lang.Math.log(r49)) * 1.0d)) + r47;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:171:0x03b0, code lost:
+    
+        if (r46 == 0) goto L174;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:173:0x03b4, code lost:
+    
+        if (r10 <= r44) goto L456;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:174:0x03b6, code lost:
+    
+        r44 = r10;
+        r43 = r46;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:175:0x03ba, code lost:
+    
+        r10 = r2;
+        r2 = r46 + 1;
+        r11 = r51;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:176:0x03c2, code lost:
+    
+        r51 = r11;
+        r28[(r1.d * r41) + r51] = (byte) r42[r43];
+        r34[r41] = r2[(r43 * r2) + r40];
+        r6 = r41 + 1;
+        r10 = r10;
+        r2 = r42;
+        r11 = r51;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:177:0x03e0, code lost:
+    
+        r2 = r34;
+        r11 = r37;
+        r6 = r39;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:178:0x03e8, code lost:
+    
+        r39 = r6;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:179:0x03ea, code lost:
+    
+        if (r2 == null) goto L189;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:180:0x03ec, code lost:
+    
+        r2 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:181:0x03ed, code lost:
+    
+        if (r2 >= r9) goto L459;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:183:0x03f1, code lost:
+    
+        if (r33[r2] == false) goto L460;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:184:0x03f3, code lost:
+    
+        r6 = r1.d;
+        r10 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:185:0x03f6, code lost:
+    
+        if (r10 >= r6) goto L461;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:186:0x03f8, code lost:
+    
+        r29 = r2;
+        r28[(r1.d * r2) + r10] = (byte) r2[r10];
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:187:0x0403, code lost:
+    
+        r10 = r10 + 1;
+        r2 = r29;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:188:0x0408, code lost:
+    
+        r2 = r2 + 1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:189:0x040d, code lost:
+    
+        monitor-exit(r1);
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:190:0x040e, code lost:
+    
+        r1 = r15.length;
+        r2 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:191:0x0410, code lost:
+    
+        if (r2 >= r1) goto L447;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:192:0x0412, code lost:
+    
+        r6 = defpackage.v30.e[r26];
+        r10 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:193:0x0417, code lost:
+    
+        if (r10 >= r9) goto L448;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:194:0x0419, code lost:
+    
+        r13[(r8[r10] * r4) + r15[r2]] = (byte) r6[r28[(r15.length * r10) + r2]];
+        r10 = r10 + 1;
+        r1 = r1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:195:0x0431, code lost:
+    
+        r2 = r2 + 1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:196:0x0434, code lost:
+    
+        r11 = r32 + 1;
+        r1 = r25;
+        r2 = r2;
+        r10 = r31;
+        r6 = r39;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:203:0x044e, code lost:
+    
+        r6 = r6 + 1;
+        r2 = r2;
+        r1 = r1;
+        r10 = r10;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:204:0x0458, code lost:
+    
+        r1 = new defpackage.bg(r13, 256, r4);
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:205:0x045f, code lost:
+    
+        r2 = r1.a;
+        r4 = new double[r12];
+        r6 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:206:0x0464, code lost:
+    
+        if (r6 >= r12) goto L389;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:207:0x0466, code lost:
+    
+        r4[r6] = ((defpackage.kh0) r53.ll.get(r6)).b.size();
+        r6 = r6 + 1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:208:0x047a, code lost:
+    
+        r6 = new double[r12][];
+        r8 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:209:0x047d, code lost:
+    
+        r9 = 12;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:210:0x047f, code lost:
+    
+        if (r8 >= r12) goto L390;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:211:0x0481, code lost:
+    
+        r6[r8] = new double[12];
+        r8 = r8 + 1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:212:0x0488, code lost:
+    
+        r8 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:213:0x0489, code lost:
+    
+        if (r8 >= r2) goto L391;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:214:0x048b, code lost:
+    
+        r10 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:215:0x048c, code lost:
+    
+        if (r10 >= r12) goto L392;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:216:0x048e, code lost:
+    
+        r11 = r6[r10];
+        r13 = ((byte[]) r1.c)[(r1.b * r8) + r10] - 1;
+        r11[r13] = r11[r13] + 1.0d;
+        r10 = r10 + 1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:217:0x04a5, code lost:
+    
+        r8 = r8 + 1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:218:0x04a8, code lost:
+    
+        r8 = new double[r12][];
+        r10 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:219:0x04ab, code lost:
+    
+        if (r10 >= r12) goto L393;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:220:0x04ad, code lost:
+    
+        r11 = new double[r9];
+        r13 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:221:0x04b0, code lost:
+    
+        if (r13 >= r9) goto L394;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:222:0x04b2, code lost:
+    
+        r11[r13] = r6[r10][r13] / ((double) r2);
+        r13 = r13 + 1;
+        r10 = r10;
+        r9 = 12;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:223:0x04c2, code lost:
+    
+        r15 = r10;
+        r8[r15] = r11;
+        r10 = r15 + 1;
+        r9 = 12;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:224:0x04ca, code lost:
+    
+        r9 = f(r8, r4);
+        r24 = c(r8, r4);
+        r6 = new java.util.LinkedHashMap();
+        r11 = 1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:226:0x04db, code lost:
+    
+        if (r11 >= 13) goto L395;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:227:0x04dd, code lost:
+    
+        r20 = r11 - 1;
+        r26 = r8;
+        r27 = r9;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:228:0x04f2, code lost:
+    
+        if (r53.uu.contains(new defpackage.v42(r20 / 6, r20 % 6)) != false) goto L288;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:229:0x04f4, code lost:
+    
+        r8 = new double[r2];
+        r9 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:230:0x04f7, code lost:
+    
+        if (r9 >= r2) goto L398;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:231:0x04f9, code lost:
+    
+        r29 = 0.0d;
+        r10 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:232:0x04fc, code lost:
+    
+        if (r10 >= r12) goto L399;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:234:0x0508, code lost:
+    
+        if (((byte[]) r1.c)[(r1.b * r9) + r10] != r11) goto L401;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:235:0x050a, code lost:
+    
+        r29 = r29 + r4[r10];
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:236:0x050e, code lost:
+    
+        r10 = r10 + 1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:237:0x0511, code lost:
+    
+        r8[r9] = r29;
+        r9 = r9 + 1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:238:0x0516, code lost:
+    
+        r9 = new double[r2];
+        r10 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:239:0x0519, code lost:
+    
+        if (r10 >= r2) goto L402;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:240:0x051b, code lost:
+    
+        r9[r10] = r21.e();
+        r10 = r10 + 1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:241:0x0524, code lost:
+    
+        r10 = new int[r2];
+        r13 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:242:0x0527, code lost:
+    
+        if (r13 >= r2) goto L403;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:243:0x0529, code lost:
+    
+        r29 = r8[r13];
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:244:0x052d, code lost:
+    
+        if (r29 <= 0.0d) goto L257;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:245:0x052f, code lost:
+    
+        r31 = r9[r13] * r29;
+        r29 = 0.0d;
+        r15 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:246:0x0536, code lost:
+    
+        r20 = r8;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:247:0x0538, code lost:
+    
+        if (r15 >= r12) goto L406;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:249:0x0546, code lost:
+    
+        if (((byte[]) r1.c)[(r1.b * r13) + r15] != r11) goto L251;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:250:0x0548, code lost:
+    
+        r33 = r4[r15];
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:251:0x054b, code lost:
+    
+        r33 = 0.0d;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:252:0x054d, code lost:
+    
+        r29 = r29 + r33;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:253:0x0551, code lost:
+    
+        if (r29 > r31) goto L407;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:254:0x0553, code lost:
+    
+        r15 = r15 + 1;
+        r8 = r20;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:255:0x0558, code lost:
+    
+        r15 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:256:0x0559, code lost:
+    
+        r10[r13] = r15;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:257:0x055c, code lost:
+    
+        r20 = r8;
+        r10[r13] = r12;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:258:0x0560, code lost:
+    
+        r13 = r13 + 1;
+        r8 = r20;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:259:0x0565, code lost:
+    
+        r8 = new java.util.LinkedHashSet(defpackage.x01.g3(r2));
+        defpackage.y8.is(r10, r8);
+        r8 = defpackage.ty.A(defpackage.ty.K(r8)).iterator();
+        r29 = 0.0d;
+        r31 = 0.0d;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:261:0x0585, code lost:
+    
+        if (r8.hasNext() == false) goto L408;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:262:0x0587, code lost:
+    
+        r9 = ((java.lang.Number) r8.next()).intValue();
+        r13 = new double[r12][];
+        r15 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:263:0x0594, code lost:
+    
+        r20 = r8;
+        r33 = r10;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:264:0x0598, code lost:
+    
+        if (r15 >= r12) goto L409;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:265:0x059a, code lost:
+    
+        r13[r15] = new double[12];
+        r15 = r15 + 1;
+        r8 = r20;
+        r10 = r33;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:266:0x05a7, code lost:
+    
+        r8 = 0;
+        r10 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:267:0x05a9, code lost:
+    
+        if (r8 >= r2) goto L410;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:269:0x05ad, code lost:
+    
+        if (r33[r8] != r9) goto L411;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:270:0x05af, code lost:
+    
+        r10 = r10 + 1;
+        r15 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:271:0x05b2, code lost:
+    
+        if (r15 >= r12) goto L412;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:272:0x05b4, code lost:
+    
+        r34 = r13[r15];
+        r35 = r8;
+        r8 = ((byte[]) r1.c)[(r1.b * r35) + r15] - 1;
+        r34[r8] = r34[r8] + 1.0d;
+        r15 = r15 + 1;
+        r8 = r35;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:273:0x05d2, code lost:
+    
+        r8 = r8 + 1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:274:0x05d7, code lost:
+    
+        r8 = new double[r12][];
+        r9 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:275:0x05da, code lost:
+    
+        if (r9 >= r12) goto L413;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:276:0x05dc, code lost:
+    
+        r34 = r1;
+        r1 = new double[12];
+        r1 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:277:0x05e5, code lost:
+    
+        if (r1 >= 12) goto L414;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:278:0x05e7, code lost:
+    
+        r1[r1] = ((r26[r9][r1] * 2.0d) + r13[r9][r1]) / (((double) r10) + 2.0d);
+        r1 = r1 + 1;
+        r14 = r14;
+        r13 = r13;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:279:0x0607, code lost:
+    
+        r8[r9] = r1;
+        r9 = r9 + 1;
+        r1 = r34;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:280:0x060e, code lost:
+    
+        r9 = ((double) r10) / ((double) r2);
+        r29 = (f(r8, r4) * r9) + r29;
+        r31 = (c(r8, r4) * r9) + r31;
+        r8 = r20;
+        r10 = r33;
+        r14 = r14;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:281:0x0629, code lost:
+    
+        r34 = r1;
+        r33 = r10;
+        r36 = r14;
+        r1 = 0;
+        r8 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:282:0x0631, code lost:
+    
+        if (r1 >= r2) goto L415;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:284:0x0635, code lost:
+    
+        if (r33[r1] != r12) goto L417;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:285:0x0637, code lost:
+    
+        r8 = r8 + 1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:286:0x0639, code lost:
+    
+        r1 = r1 + 1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:287:0x063c, code lost:
+    
+        r13 = r27 - r29;
+        r29 = 0.5d * (((double) r8) / ((double) r2));
+        r6.put(java.lang.Integer.valueOf(r11), new defpackage.x42(r13 - r29, (r24 - r31) - r29));
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:288:0x0658, code lost:
+    
+        r34 = r1;
+        r36 = r14;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:289:0x065c, code lost:
+    
+        r11 = r11 + 1;
+        r8 = r26;
+        r9 = r27;
+        r1 = r34;
+        r14 = r36;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:290:0x0668, code lost:
+    
+        r36 = r14;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:291:0x066e, code lost:
+    
+        if (r6.isEmpty() == false) goto L293;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:292:0x0670, code lost:
+    
+        r1 = new defpackage.yg1(null, null);
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:293:0x0679, code lost:
+    
+        r1 = r6.entrySet().iterator();
+        r2 = -1;
+        r8 = Double.NEGATIVE_INFINITY;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:295:0x0688, code lost:
+    
+        if (r1.hasNext() == false) goto L418;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:296:0x068a, code lost:
+    
+        r4 = (java.util.Map.Entry) r1.next();
+        r6 = ((java.lang.Number) r4.getKey()).intValue();
+        r4 = (defpackage.x42) r4.getValue();
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:297:0x06a6, code lost:
+    
+        if (r3.equals("risco") == false) goto L299;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:298:0x06a8, code lost:
+    
+        r10 = r4.a;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:299:0x06ab, code lost:
+    
+        r10 = r4.b;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:300:0x06ad, code lost:
+    
+        if (r2 < 0) goto L419;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:302:0x06b1, code lost:
+    
+        if (r10 <= r8) goto L422;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:303:0x06b3, code lost:
+    
+        r2 = r6;
+        r8 = r10;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:305:0x06bf, code lost:
+    
+        if (r8 <= 1.0E-6d) goto L307;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:306:0x06c1, code lost:
+    
+        r2 = r2 - 1;
+        r4 = new defpackage.v42(r2 / 6, r2 % 6);
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:307:0x06cd, code lost:
+    
+        r4 = null;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:308:0x06ce, code lost:
+    
+        r1 = new defpackage.yg1(r4, java.lang.Double.valueOf(r8));
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:309:0x06d7, code lost:
+    
+        defpackage.m40.qq("probabilities do not sum to 1");
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:310:0x06dd, code lost:
+    
+        return null;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:311:0x06de, code lost:
+    
+        defpackage.m40.b(defpackage.uj0.mm(r2, r15, "p must have n = ", " entries, has "));
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:312:0x06eb, code lost:
+    
+        return null;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:73:0x01a4, code lost:
+    
+        if (r3.equals("risco") != false) goto L77;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:76:0x01ad, code lost:
+    
+        if (r3.equals("ganho") != false) goto L77;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:77:0x01af, code lost:
+    
+        r1.getClass();
+        r6 = new defpackage.v1(((((long) r13) * 131) + 3) % 4294967295L);
+        r1 = r53.d;
+        r12 = r53.ll.size();
+        r13 = defpackage.v30.a;
+        r1.getClass();
+        r1 = r4.ll;
+        r4 = r4.c.length;
+        r13 = new byte[r4 << 8];
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:78:0x01e2, code lost:
+    
+        if (r1.isEmpty() == false) goto L80;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:79:0x01e4, code lost:
+    
+        r1 = new defpackage.bg(r13, 256, r4);
+        r21 = r6;
+        r22 = r8;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:80:0x01ef, code lost:
+    
+        r15 = r1.size();
+        r11 = new double[r15];
+        r10 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:81:0x01f6, code lost:
+    
+        if (r10 >= r15) goto L424;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:82:0x01f8, code lost:
+    
+        r11[r10] = ((defpackage.tf2) r1.get(r10)).b;
+        r10 = r10 + 1;
+        r8 = r8;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:83:0x020b, code lost:
+    
+        r22 = r8;
+        r8 = defpackage.j91.b(r11, 0, r15);
+        r2 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:84:0x0213, code lost:
+    
+        if (r2 >= r15) goto L425;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:85:0x0215, code lost:
+    
+        r11[r2] = r11[r2] / r8;
+        r2 = r2 + 1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:86:0x021e, code lost:
+    
+        r2 = r1.size();
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:87:0x0222, code lost:
+    
+        if (r2 <= 0) goto L311;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:88:0x0224, code lost:
+    
+        if (r15 != r2) goto L311;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:89:0x0226, code lost:
+    
+        r9 = 0.0d;
+        r8 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:90:0x0229, code lost:
+    
+        if (r8 >= r15) goto L426;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:91:0x022b, code lost:
+    
+        r24 = r11[r8];
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:92:0x022f, code lost:
+    
+        if (r24 < 0.0d) goto L427;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:93:0x0231, code lost:
+    
+        r9 = r9 + r24;
+        r8 = r8 + 1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:94:0x0236, code lost:
+    
+        defpackage.m40.qq("probabilities are not non-negative");
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:95:0x023b, code lost:
+    
+        return null;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:97:0x0246, code lost:
+    
+        if (java.lang.Math.abs(r9 - 1.0d) > 1.4901161193847656E-8d) goto L309;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:98:0x0248, code lost:
+    
+        r8 = new double[r2];
+        r24 = 0.0d;
+        r9 = 0;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:99:0x024d, code lost:
+    
+        if (r9 >= r2) goto L428;
+     */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public static defpackage.nh0 h(defpackage.ch0 r52, defpackage.oh0 r53, boolean r54, defpackage.v42 r55, int r56) {
+        /*
+            Method dump skipped, instruction units count: 2294
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.ch0.h(ch0, oh0, boolean, v42, int):nh0");
+    }
+
+    public static v70 ii(oh0 oh0Var) {
+        oh0Var.getClass();
+        s30 s30VarJj = jj(oh0Var);
+        boolean z = s30VarJj.a;
+        char[] cArr = new char[64];
+        for (int i = 0; i < 64; i++) {
+            cArr[i] = '.';
+        }
+        ArrayList arrayList = new ArrayList();
+        Iterator it = oh0Var.ll.iterator();
+        int i2 = 0;
+        while (true) {
+            if (!it.hasNext()) {
+                String str = new String(cArr);
+                int i3 = s30VarJj.f;
+                v70 v70Var = new v70();
+                v70Var.a = str;
+                v70Var.c = arrayList;
+                v70Var.b = z;
+                return v70Var;
+            }
+            int i4 = i2 + 1;
+            kh0 kh0Var = (kh0) it.next();
+            int i5 = s30VarJj.c[i2];
+            double[] dArr = s30VarJj.d[i2];
+            Iterator it2 = kh0Var.b.iterator();
+            while (it2.hasNext()) {
+                cArr[((Number) it2.next()).intValue()] = ".PNBRQKpnbrqk".charAt(i5);
+            }
+            int i6 = 0;
+            int i7 = 1;
+            while (i7 < 12) {
+                int i8 = i7 + 1;
+                if (dArr[i8] > dArr[i6 + 1]) {
+                    i6 = i7;
+                }
+                i7 = i8;
+            }
+            int i9 = i6 != 0 ? 0 : 1;
+            for (int i10 = 0; i10 < 12; i10++) {
+                if (i10 != i6 && dArr[i10 + 1] > dArr[i9 + 1]) {
+                    i9 = i10;
+                }
+            }
+            int i11 = i6 + 1;
+            if (i11 == i5) {
+                i11 = i9 + 1;
+            }
+            int i12 = kh0Var.a;
+            List list = kh0Var.b;
+            char cCharAt = ".PNBRQKpnbrqk".charAt(i5);
+            if (z) {
+                int i13 = s30VarJj.jj[i2];
+            }
+            double d = dArr[i5];
+            ".PNBRQKpnbrqk".charAt(i11);
+            double d2 = dArr[i11];
+            double d3 = s30VarJj.g[i2];
+            double d4 = s30VarJj.h[i2];
+            arrayList.add(new lh0(i12, list, cCharAt, d));
+            i2 = i4;
+        }
+    }
+
+    public static s30 jj(oh0 oh0Var) {
+        Object objB2;
+        int i;
+        int i2;
+        double d;
+        int i3;
+        s30 s30Var;
+        int i4;
+        int i5;
+        double[][] dArr;
+        int[] iArr;
+        int i6;
+        double[] dArr2;
+        int i7;
+        oh0Var.getClass();
+        s30 s30Var2 = oh0Var.xx;
+        if (s30Var2 != null) {
+            return s30Var2;
+        }
+        List<kh0> list = oh0Var.ll;
+        if (list.isEmpty()) {
+            s30 s30VarA0 = wr.a0(0);
+            oh0Var.xx = s30VarA0;
+            return s30VarA0;
+        }
+        HashMap map = new HashMap();
+        int i8 = 0;
+        for (Object obj : list) {
+            int i9 = i8 + 1;
+            if (i8 < 0) {
+                uy.j0();
+                throw null;
+            }
+            map.put(Integer.valueOf(((kh0) obj).a), Integer.valueOf(i8));
+            i8 = i9;
+        }
+        HashMap map2 = new HashMap();
+        for (Map.Entry entry : oh0Var.oo.entrySet()) {
+            int iIntValue = ((Number) entry.getKey()).intValue();
+            double[] dArr3 = (double[]) entry.getValue();
+            Integer num = (Integer) map.get(Integer.valueOf(iIntValue));
+            if (num != null) {
+                map2.put(Integer.valueOf(num.intValue()), dArr3);
+            }
+        }
+        ArrayList arrayList = new ArrayList();
+        for (Map.Entry entry2 : oh0Var.nn.entrySet()) {
+            yg1 yg1Var = (yg1) entry2.getKey();
+            double dDoubleValue = ((Number) entry2.getValue()).doubleValue();
+            Integer num2 = (Integer) map.get(yg1Var.c);
+            Integer num3 = (Integer) map.get(yg1Var.d);
+            if (num2 != null && num3 != null) {
+                arrayList.add(new xn0(dDoubleValue, num2.intValue(), num3.intValue()));
+            }
+        }
+        p30 p30Var = oh0Var.d.b;
+        p30 p30Var2 = new p30(p30Var.a, p30Var.b, p30Var.c, oh0Var.jj ? 0.99d : 0.92d, p30Var.e, p30Var.f, p30Var.g, p30Var.h, p30Var.ii, p30Var.jj, p30Var.kk, p30Var.ll, p30Var.mm, p30Var.nn, p30Var.oo, p30Var.pp);
+        Set setO = ty.O(oh0Var.kk);
+        int[] iArr2 = v30.d;
+        iArr2.getClass();
+        int length = iArr2.length;
+        if (length == 0) {
+            objB2 = lb0.c;
+        } else if (length != 1) {
+            LinkedHashSet linkedHashSet = new LinkedHashSet(x01.g3(iArr2.length));
+            y8.is(iArr2, linkedHashSet);
+            objB2 = linkedHashSet;
+        } else {
+            objB2 = ho1.b2(Integer.valueOf(iArr2[0]));
+        }
+        boolean z = setO.equals(objB2) && !oh0Var.rr;
+        HashMap map3 = new HashMap();
+        for (Map.Entry entry3 : oh0Var.ss.entrySet()) {
+            int iIntValue2 = ((Number) entry3.getKey()).intValue();
+            double[] dArr4 = (double[]) entry3.getValue();
+            Integer num4 = (Integer) map.get(Integer.valueOf(iIntValue2));
+            if (num4 != null) {
+                map3.put(Integer.valueOf(num4.intValue()), dArr4);
+            }
+        }
+        LinkedHashSet linkedHashSetD3 = sv1.d3(oh0Var.tt, oh0Var.ww);
+        ArrayList arrayList2 = new ArrayList();
+        Iterator it = linkedHashSetD3.iterator();
+        while (it.hasNext()) {
+            Integer num5 = (Integer) map.get(Integer.valueOf(((Number) it.next()).intValue()));
+            if (num5 != null) {
+                arrayList2.add(num5);
+            }
+        }
+        int[] iArrJ = ty.J(arrayList2);
+        int[][] iArr3 = v30.a;
+        ArrayList arrayList3 = new ArrayList(vy.j1(list, 10));
+        for (kh0 kh0Var : list) {
+            arrayList3.add(new o30(ty.J(kh0Var.b), kh0Var.c));
+        }
+        double[] dArr5 = oh0Var.b;
+        t30 t30Var = oh0Var.e;
+        int[] iArr4 = oh0Var.f;
+        int[][] iArr5 = v30.e;
+        t30Var.getClass();
+        int size = arrayList3.size();
+        if (dArr5 != null && dArr5.length != 832) {
+            m40.qq("probs must have 64 x 13 values");
+            return null;
+        }
+        sq0 sq0VarG1 = v41.g1(0, size);
+        ArrayList arrayList4 = new ArrayList();
+        Iterator it2 = sq0VarG1.iterator();
+        while (true) {
+            rq0 rq0Var = (rq0) it2;
+            if (!rq0Var.e) {
+                break;
+            }
+            Object next = rq0Var.next();
+            if (((o30) arrayList3.get(((Number) next).intValue())).b == 0) {
+                arrayList4.add(next);
+            }
+        }
+        sq0 sq0VarG2 = v41.g1(0, size);
+        ArrayList arrayList5 = new ArrayList();
+        Iterator it3 = sq0VarG2.iterator();
+        while (true) {
+            rq0 rq0Var2 = (rq0) it3;
+            if (!rq0Var2.e) {
+                break;
+            }
+            Object next2 = rq0Var2.next();
+            if (((o30) arrayList3.get(((Number) next2).intValue())).b == 1) {
+                arrayList5.add(next2);
+            }
+        }
+        double d2 = p30Var2.d;
+        double[] dArr6 = {Math.log(d2), Math.log(1.0d - d2)};
+        double[] dArr7 = {-0.6931471805599453d, -0.6931471805599453d};
+        double[] dArr8 = new double[size * 12];
+        int i10 = 1;
+        int i11 = 0;
+        while (true) {
+            i = 13;
+            if (i11 >= size) {
+                break;
+            }
+            if (dArr5 != null) {
+                int[] iArr6 = ((o30) arrayList3.get(i11)).a;
+                int length2 = iArr6.length;
+                dArr2 = dArr5;
+                double[] dArr9 = new double[12];
+                double[] dArr10 = new double[12];
+                int length3 = iArr6.length;
+                int i12 = 0;
+                while (i12 < length3) {
+                    int i13 = iArr6[i12];
+                    int i14 = length3;
+                    int i15 = i12;
+                    for (int i16 = 0; i16 < 12; i16++) {
+                        dArr10[i16] = dArr2[(i13 * 13) + 1 + i16] + 0.001d;
+                    }
+                    double dB = j91.b(dArr10, 0, 12);
+                    int i17 = 0;
+                    for (int i18 = 12; i17 < i18; i18 = 12) {
+                        dArr9[i17] = Math.log(dArr10[i17] / dB) + dArr9[i17];
+                        i17++;
+                    }
+                    i12 = i15 + 1;
+                    length3 = i14;
+                }
+                int i19 = 0;
+                while (true) {
+                    if (i19 >= 12) {
+                        break;
+                    }
+                    dArr9[i19] = dArr9[i19] / ((double) length2);
+                    i19++;
+                }
+                int i20 = 0;
+                for (i7 = 12; i20 < i7; i7 = 12) {
+                    int i21 = (i11 * 12) + i20;
+                    dArr8[i21] = (p30Var2.b * dArr9[i20]) + dArr8[i21];
+                    i20++;
+                }
+            } else {
+                dArr2 = dArr5;
+            }
+            if (iArr4 != null) {
+                int[] iArr7 = ((o30) arrayList3.get(i11)).a;
+                int iMin = Math.min(3, iArr7.length);
+                int i22 = 0;
+                while (i22 < iMin) {
+                    int i23 = iArr4[iArr7[i22]];
+                    ArrayList arrayList6 = arrayList3;
+                    if (i23 >= i10) {
+                        int i24 = ((i11 * 12) + i23) - 1;
+                        dArr8[i24] = dArr8[i24] + p30Var2.c;
+                    }
+                    i22++;
+                    iArr7 = iArr7;
+                    arrayList3 = arrayList6;
+                    i10 = 1;
+                }
+            }
+            i11++;
+            map3 = map3;
+            dArr5 = dArr2;
+            arrayList3 = arrayList3;
+            t30Var = t30Var;
+            i10 = 1;
+        }
+        ArrayList arrayList7 = arrayList3;
+        t30 t30Var2 = t30Var;
+        for (Map.Entry entry4 : map3.entrySet()) {
+            int iIntValue3 = ((Number) entry4.getKey()).intValue();
+            double[] dArr11 = (double[]) entry4.getValue();
+            if (iIntValue3 >= 0 && iIntValue3 < size) {
+                for (int i25 = 0; i25 < 12; i25++) {
+                    int i26 = (iIntValue3 * 12) + i25;
+                    dArr8[i26] = dArr8[i26] + dArr11[i25];
+                }
+            }
+        }
+        double[] dArr12 = new double[size * 6];
+        for (Map.Entry entry5 : map2.entrySet()) {
+            int iIntValue4 = ((Number) entry5.getKey()).intValue();
+            double[] dArr13 = (double[]) entry5.getValue();
+            if (iIntValue4 >= 0 && iIntValue4 < size) {
+                for (int i27 = 0; i27 < 6; i27++) {
+                    int i28 = (iIntValue4 * 6) + i27;
+                    dArr12[i28] = dArr12[i28] + dArr13[i27];
+                }
+            }
+        }
+        ArrayList arrayList8 = new ArrayList();
+        int size2 = arrayList.size();
+        int i29 = 0;
+        while (i29 < size2) {
+            Object obj2 = arrayList.get(i29);
+            i29++;
+            xn0 xn0Var = (xn0) obj2;
+            int i30 = xn0Var.a;
+            if (i30 >= 0 && i30 < size && (i6 = xn0Var.b) >= 0 && i6 < size && i30 != i6) {
+                arrayList8.add(xn0Var);
+            }
+        }
+        final n30 n30Var = new n30(arrayList7, t30Var2, p30Var2, dArr8, dArr12, arrayList8, dArr6, dArr7, z, iArrJ);
+        boolean z2 = !arrayList8.isEmpty() && p30Var2.g > 0.0d;
+        int i31 = 0;
+        while (true) {
+            i2 = n30Var.kk;
+            if (i31 >= i2) {
+                break;
+            }
+            int i32 = 0;
+            while (true) {
+                if (i32 < 2) {
+                    int i33 = 0;
+                    for (int i34 = 2; i33 < i34; i34 = 2) {
+                        n30Var.c(i31, i32, i33);
+                        i33++;
+                    }
+                    i32++;
+                }
+            }
+            i31++;
+        }
+        final List listB = r30.b(4, new ry(n30Var, z2, (byte) 1));
+        ArrayList arrayList9 = new ArrayList(vy.j1(listB, 10));
+        Iterator it4 = listB.iterator();
+        while (it4.hasNext()) {
+            arrayList9.add(((m30) it4.next()).a);
+        }
+        ArrayList arrayList10 = new ArrayList(arrayList9);
+        double[] dArr14 = new double[arrayList10.size()];
+        Iterator it5 = arrayList10.iterator();
+        it5.getClass();
+        int i35 = 0;
+        while (it5.hasNext()) {
+            Object next3 = it5.next();
+            next3.getClass();
+            double d3 = ((cp0) next3).a;
+            if (Math.abs(d3) <= Double.MAX_VALUE) {
+                dArr14[i35] = d3;
+                i35++;
+            }
+        }
+        final double dA = i35 > 0 ? j91.a(dArr14, i35) : Double.NEGATIVE_INFINITY;
+        if (Math.abs(dA) <= Double.MAX_VALUE && p30Var2.kk > 0) {
+            Object obj3 = r30.a;
+            Iterator it6 = r30.b(listB.size(), new rk0() { // from class: j30
+                /* JADX WARN: Code duplicated, block: B:53:0x0232  */
+                @Override // defpackage.rk0
+                public final Object h(Object obj4) throws Throwable {
+                    n30 n30Var2;
+                    int i36;
+                    ArrayList arrayList11;
+                    LinkedHashMap linkedHashMap;
+                    double d4;
+                    double d5;
+                    boolean z3;
+                    int iIntValue5 = ((Integer) obj4).intValue();
+                    List list2 = listB;
+                    cp0 cp0Var = ((m30) list2.get(iIntValue5)).a;
+                    v1 v1Var = ((m30) list2.get(iIntValue5)).b;
+                    n30 n30Var3 = n30Var;
+                    int i37 = n30Var3.kk;
+                    p30 p30Var3 = n30Var3.c;
+                    double d6 = cp0Var.a;
+                    if (Math.abs(d6) <= Double.MAX_VALUE) {
+                        double d7 = p30Var3.oo;
+                        byte b2 = p30Var3.kk;
+                        double d8 = dA;
+                        if (d6 >= d8 - d7) {
+                            int i38 = cp0Var.b;
+                            int i39 = cp0Var.c;
+                            ArrayList arrayList12 = new ArrayList();
+                            LinkedHashMap linkedHashMap2 = new LinkedHashMap();
+                            int[] iArr8 = n30Var3.jj;
+                            TreeSet treeSet = new TreeSet();
+                            y8.is(iArr8, treeSet);
+                            int[] iArrJ2 = ty.J(treeSet);
+                            ArrayList arrayList13 = new ArrayList();
+                            ArrayList arrayList14 = new ArrayList(iArrJ2.length);
+                            int length4 = iArrJ2.length;
+                            int i40 = 0;
+                            while (i40 < length4) {
+                                arrayList14.add(new int[]{iArrJ2[i40]});
+                                i40++;
+                                n30Var3 = n30Var3;
+                            }
+                            double[] dArrD = n30.d(n30Var3, linkedHashMap2, arrayList12, i38, i39, v1Var, arrayList14);
+                            int length5 = iArrJ2.length;
+                            n30 n30Var4 = n30Var3;
+                            int i41 = 0;
+                            while (i41 < length5) {
+                                int i42 = i41;
+                                arrayList13.add(new h30(dArrD[i42], iArrJ2[i42]));
+                                i41 = i42 + 1;
+                                arrayList12 = arrayList12;
+                                linkedHashMap2 = linkedHashMap2;
+                                i38 = i38;
+                            }
+                            LinkedHashMap linkedHashMap3 = linkedHashMap2;
+                            ArrayList arrayList15 = arrayList12;
+                            int i43 = i38;
+                            if (b2 < 2 || iArrJ2.length < 2) {
+                                n30Var2 = n30Var4;
+                                i36 = i43;
+                                arrayList11 = arrayList15;
+                                linkedHashMap = linkedHashMap3;
+                                d4 = d6;
+                            } else {
+                                List listE = ty.E(ty.B(arrayList13, new mz(new a8((byte) 14), (byte) 2)), 3);
+                                ArrayList arrayList16 = new ArrayList(vy.j1(listE, 10));
+                                Iterator it7 = listE.iterator();
+                                while (it7.hasNext()) {
+                                    arrayList16.add(Integer.valueOf(((h30) it7.next()).b));
+                                }
+                                ArrayList arrayList17 = new ArrayList();
+                                int size3 = arrayList16.size();
+                                int i44 = 0;
+                                while (i44 < size3) {
+                                    int i45 = i44 + 1;
+                                    int size4 = arrayList16.size();
+                                    int i46 = i45;
+                                    while (i46 < size4) {
+                                        arrayList17.add(new int[]{Math.min(((Number) arrayList16.get(i44)).intValue(), ((Number) arrayList16.get(i46)).intValue()), Math.max(((Number) arrayList16.get(i44)).intValue(), ((Number) arrayList16.get(i46)).intValue())});
+                                        i46++;
+                                        size4 = size4;
+                                        size3 = size3;
+                                        i44 = i44;
+                                    }
+                                    i44 = i45;
+                                }
+                                linkedHashMap = linkedHashMap3;
+                                i36 = i43;
+                                n30Var2 = n30Var4;
+                                arrayList11 = arrayList15;
+                                d4 = d6;
+                                n30.d(n30Var2, linkedHashMap, arrayList11, i36, i39, v1Var, arrayList17);
+                            }
+                            ArrayList arrayList18 = new ArrayList();
+                            for (Object obj5 : linkedHashMap.values()) {
+                                obj5.getClass();
+                                arrayList18.add(arrayList11.get(((Number) obj5).intValue()));
+                            }
+                            arrayList18.add(cp0Var);
+                            Iterator it8 = arrayList18.iterator();
+                            it8.getClass();
+                            cp0 cp0Var2 = cp0Var;
+                            boolean z4 = true;
+                            while (true) {
+                                d5 = cp0Var2.a;
+                                if (!it8.hasNext()) {
+                                    break;
+                                }
+                                Object next4 = it8.next();
+                                next4.getClass();
+                                n30 n30Var5 = n30Var2;
+                                cp0 cp0Var3 = (cp0) next4;
+                                ArrayList arrayList19 = arrayList11;
+                                int i47 = i36;
+                                if (z4 || cp0Var3.a > d5) {
+                                    z4 = false;
+                                    cp0Var2 = cp0Var3;
+                                }
+                                i36 = i47;
+                                n30Var2 = n30Var5;
+                                arrayList11 = arrayList19;
+                            }
+                            n30 n30Var6 = n30Var2;
+                            ArrayList arrayList20 = arrayList11;
+                            int i48 = i36;
+                            double[] dArr15 = new double[arrayList18.size()];
+                            Iterator it9 = arrayList18.iterator();
+                            it9.getClass();
+                            int i49 = 0;
+                            while (it9.hasNext()) {
+                                Object next5 = it9.next();
+                                next5.getClass();
+                                int i50 = i39;
+                                v1 v1Var2 = v1Var;
+                                double d9 = ((cp0) next5).a;
+                                if (Math.abs(d9) <= Double.MAX_VALUE) {
+                                    dArr15[i49] = d9;
+                                    i49++;
+                                }
+                                v1Var = v1Var2;
+                                i39 = i50;
+                            }
+                            int i51 = i39;
+                            v1 v1Var3 = v1Var;
+                            double dA2 = j91.a(dArr15, i49);
+                            if (Math.abs(d5) <= Double.MAX_VALUE) {
+                                k00[] k00VarArr = cp0Var2.e;
+                                if (Math.max((int) k00VarArr[0].g, (int) k00VarArr[1].g) <= 0) {
+                                    z3 = false;
+                                } else {
+                                    z3 = true;
+                                }
+                            } else {
+                                z3 = true;
+                            }
+                            if (!z3) {
+                                int length6 = iArrJ2.length;
+                                double d10 = p30Var3.ll;
+                                z3 = length6 != 0 ? Math.exp(d5 - dA2) < d10 : Math.exp(d4 - d8) < d10;
+                            }
+                            if (!z3) {
+                                return arrayList20;
+                            }
+                            sq0 sq0VarG3 = v41.g1(0, i37);
+                            ArrayList arrayList21 = new ArrayList();
+                            Iterator it10 = sq0VarG3.iterator();
+                            while (true) {
+                                rq0 rq0Var3 = (rq0) it10;
+                                if (!rq0Var3.e) {
+                                    break;
+                                }
+                                Object next6 = rq0Var3.next();
+                                if (!linkedHashMap.containsKey(Long.valueOf(((Number) next6).intValue() + 1))) {
+                                    arrayList21.add(next6);
+                                }
+                            }
+                            Integer num6 = p30Var3.pp;
+                            List listE2 = arrayList21;
+                            if (num6 != null) {
+                                int iIntValue6 = num6.intValue();
+                                int size5 = arrayList21.size();
+                                listE2 = arrayList21;
+                                if (iIntValue6 < size5) {
+                                    double[] dArr16 = new double[i37];
+                                    for (int i52 = 0; i52 < i37; i52++) {
+                                        dArr16[i52] = 1.0d;
+                                    }
+                                    for (int i53 = 0; i53 < 2; i53++) {
+                                        int[] iArr9 = cp0Var.f[i53];
+                                        if (iArr9.length != 0) {
+                                            double[] dArrC = cp0Var.e[i53].c();
+                                            int length7 = iArr9.length;
+                                            for (int i54 = 0; i54 < length7; i54++) {
+                                                int i55 = i54 * 6;
+                                                double d11 = dArrC[i55];
+                                                for (int i56 = 1; i56 < 6; i56++) {
+                                                    double d12 = dArrC[i55 + i56];
+                                                    if (d12 > d11) {
+                                                        d11 = d12;
+                                                    }
+                                                }
+                                                dArr16[iArr9[i54]] = d11;
+                                            }
+                                        }
+                                    }
+                                    listE2 = ty.E(ty.B(arrayList21, new mz(new jk(dArr16, (byte) 3), (byte) 1)), num6.intValue());
+                                }
+                            }
+                            ArrayList arrayList22 = new ArrayList(vy.j1(listE2, 10));
+                            Iterator it11 = listE2.iterator();
+                            while (it11.hasNext()) {
+                                arrayList22.add(new int[]{((Number) it11.next()).intValue()});
+                            }
+                            double[] dArrD2 = n30.d(n30Var6, linkedHashMap, arrayList20, i48, i51, v1Var3, arrayList22);
+                            int size6 = listE2.size();
+                            int i57 = 0;
+                            List list3 = listE2;
+                            while (i57 < size6) {
+                                arrayList13.add(new h30(dArrD2[i57], ((Number) list3.get(i57)).intValue()));
+                                i57++;
+                                list3 = list3;
+                            }
+                            if (b2 < 2 || arrayList13.isEmpty()) {
+                                return arrayList20;
+                            }
+                            List listB2 = ty.B(arrayList13, new mz(new a8((byte) 14), (byte) 2));
+                            List listE3 = ty.E(listB2, p30Var3.mm);
+                            ArrayList arrayList23 = new ArrayList(vy.j1(listE3, 10));
+                            Iterator it12 = listE3.iterator();
+                            while (it12.hasNext()) {
+                                arrayList23.add(Integer.valueOf(((h30) it12.next()).b));
+                            }
+                            double d13 = ((h30) listB2.get(0)).a;
+                            cp0 cp0Var4 = null;
+                            for (Map.Entry entry6 : linkedHashMap.entrySet()) {
+                                long jLongValue = ((Number) entry6.getKey()).longValue();
+                                int iIntValue7 = ((Number) entry6.getValue()).intValue();
+                                if (jLongValue < 256) {
+                                    Object obj6 = arrayList20.get(iIntValue7);
+                                    obj6.getClass();
+                                    cp0 cp0Var5 = (cp0) obj6;
+                                    if (cp0Var4 == null || cp0Var5.a > cp0Var4.a) {
+                                        cp0Var4 = cp0Var5;
+                                    }
+                                }
+                            }
+                            cp0Var4.getClass();
+                            k00[] k00VarArr2 = cp0Var4.e;
+                            if (Math.max((int) k00VarArr2[0].g, (int) k00VarArr2[1].g) <= 0 && d13 >= d4 + 3.0d) {
+                                return arrayList20;
+                            }
+                            int i58 = 0;
+                            ArrayList arrayList24 = new ArrayList();
+                            int size7 = arrayList23.size();
+                            while (true) {
+                                int i59 = i58;
+                                if (i59 >= size7) {
+                                    n30.d(n30Var6, linkedHashMap, arrayList20, i48, i51, v1Var3, arrayList24);
+                                    return arrayList20;
+                                }
+                                i58 = i59 + 1;
+                                int size8 = arrayList23.size();
+                                for (int i60 = i58; i60 < size8; i60++) {
+                                    arrayList24.add(new int[]{Math.min(((Number) arrayList23.get(i59)).intValue(), ((Number) arrayList23.get(i60)).intValue()), Math.max(((Number) arrayList23.get(i59)).intValue(), ((Number) arrayList23.get(i60)).intValue())});
+                                }
+                            }
+                        }
+                    }
+                    return ib0.c;
+                }
+            }).iterator();
+            while (it6.hasNext()) {
+                arrayList10.addAll((List) it6.next());
+            }
+        }
+        int size3 = arrayList10.size();
+        double[] dArr15 = new double[size3];
+        for (int i36 = 0; i36 < size3; i36++) {
+            dArr15[i36] = ((cp0) arrayList10.get(i36)).a;
+        }
+        boolean z3 = false;
+        for (int i37 = 0; i37 < size3; i37++) {
+            if (Math.abs(dArr15[i37]) <= Double.MAX_VALUE) {
+                z3 = true;
+            }
+        }
+        if (z3) {
+            double[] dArr16 = new double[size3];
+            int i38 = 0;
+            for (int i39 = 0; i39 < size3; i39++) {
+                double d4 = dArr15[i39];
+                if (Math.abs(d4) <= Double.MAX_VALUE) {
+                    dArr16[i38] = d4;
+                    i38++;
+                }
+            }
+            double dA2 = j91.a(dArr16, i38);
+            double[] dArr17 = new double[size3];
+            for (int i40 = 0; i40 < size3; i40++) {
+                dArr17[i40] = Math.abs(dArr15[i40]) <= Double.MAX_VALUE ? Math.exp(dArr15[i40] - dA2) : 0.0d;
+            }
+            double[][] dArr18 = new double[2][];
+            int i41 = 0;
+            for (int i42 = 2; i41 < i42; i42 = 2) {
+                dArr18[i41] = new double[i42];
+                i41++;
+            }
+            int size4 = arrayList10.size();
+            for (int i43 = 0; i43 < size4; i43++) {
+                double[] dArr19 = dArr18[((cp0) arrayList10.get(i43)).b];
+                int i44 = ((cp0) arrayList10.get(i43)).c;
+                dArr19[i44] = dArr19[i44] + dArr17[i43];
+            }
+            int i45 = 0;
+            for (int i46 = 1; i46 < size3; i46++) {
+                if (dArr17[i46] > dArr17[i45]) {
+                    i45 = i46;
+                }
+            }
+            cp0 cp0Var = (cp0) arrayList10.get(i45);
+            ArrayList arrayList11 = new ArrayList();
+            for (int i47 = 0; i47 < 2; i47++) {
+                if (cp0Var.f[i47].length != 0) {
+                    final k00 k00Var = cp0Var.e[i47];
+                    final byte b2 = 0;
+                    arrayList11.add(new gk0() { // from class: i30
+                        @Override // defpackage.gk0
+                        public final Object a() {
+                            byte b3 = b2;
+                            zb2 zb2Var = zb2.a;
+                            k00 k00Var2 = k00Var;
+                            switch (b3) {
+                                case 0:
+                                    k00Var2.b();
+                                    break;
+                                default:
+                                    k00Var2.c();
+                                    break;
+                            }
+                            return zb2Var;
+                        }
+                    });
+                }
+            }
+            int size5 = arrayList10.size();
+            int i48 = 0;
+            while (true) {
+                d = 1.0E-4d;
+                if (i48 >= size5) {
+                    break;
+                }
+                if (dArr17[i48] >= 1.0E-4d) {
+                    cp0 cp0Var2 = (cp0) arrayList10.get(i48);
+                    int i49 = 0;
+                    while (i49 < 2) {
+                        if (cp0Var2.f[i49].length != 0) {
+                            final k00 k00Var2 = cp0Var2.e[i49];
+                            final byte b3 = 1;
+                            arrayList11.add(new gk0() { // from class: i30
+                                @Override // defpackage.gk0
+                                public final Object a() {
+                                    byte b4 = b3;
+                                    zb2 zb2Var = zb2.a;
+                                    k00 k00Var3 = k00Var2;
+                                    switch (b4) {
+                                        case 0:
+                                            k00Var3.b();
+                                            break;
+                                        default:
+                                            k00Var3.c();
+                                            break;
+                                    }
+                                    return zb2Var;
+                                }
+                            });
+                        }
+                        i49++;
+                        i45 = i45;
+                        dArr18 = dArr18;
+                    }
+                }
+                i48++;
+                i45 = i45;
+                dArr18 = dArr18;
+            }
+            double[][] dArr20 = dArr18;
+            int i50 = i45;
+            Object obj4 = r30.a;
+            r30.a(arrayList11.size(), new k30(arrayList11, (byte) 0));
+            int[] iArr8 = new int[i2];
+            int[] iArr9 = new int[i2];
+            double dExp = 1.0d;
+            int i51 = 0;
+            while (i51 < 2) {
+                int[][] iArr10 = cp0Var.f;
+                k00[] k00VarArr = cp0Var.e;
+                int[] iArr11 = iArr10[i51];
+                if (iArr11.length == 0) {
+                    iArr = iArr8;
+                } else {
+                    int i52 = cp0Var.b == 0 ? i51 : 1 - i51;
+                    n70 n70VarB = k00VarArr[i51].b();
+                    int length4 = iArr11.length;
+                    iArr = iArr8;
+                    int i53 = 0;
+                    while (i53 < length4) {
+                        int i54 = i53;
+                        iArr[iArr11[i53]] = iArr5[i52][((int[]) n70VarB.b)[i54]];
+                        iArr9[iArr11[i54]] = i52;
+                        i53 = i54 + 1;
+                    }
+                    dExp *= Math.exp(n70VarB.a - k00VarArr[i51].ii);
+                }
+                i51++;
+                d = d;
+                iArr8 = iArr;
+                iArr9 = iArr9;
+            }
+            int[] iArr12 = iArr8;
+            int[] iArr13 = iArr9;
+            double d5 = d;
+            double d6 = dArr17[i50] * dExp;
+            double[][] dArr21 = new double[i2][];
+            int i55 = 0;
+            while (i55 < i2) {
+                dArr21[i55] = new double[i];
+                i55++;
+                i = 13;
+            }
+            ArrayList arrayList12 = new ArrayList();
+            int size6 = arrayList10.size();
+            int i56 = 0;
+            double d7 = 0.0d;
+            while (i56 < size6) {
+                double d8 = dArr17[i56];
+                if (d8 >= d5) {
+                    dArr = dArr21;
+                    cp0 cp0Var3 = (cp0) arrayList10.get(i56);
+                    arrayList12.add(new tf2(cp0Var3, d8));
+                    d7 += d8;
+                    int i57 = 0;
+                    while (i57 < 2) {
+                        int[] iArr14 = cp0Var3.f[i57];
+                        int i58 = i57;
+                        if (iArr14.length != 0) {
+                            int i59 = cp0Var3.b == 0 ? i58 : 1 - i58;
+                            double[] dArrC = cp0Var3.e[i58].c();
+                            int length5 = iArr14.length;
+                            int i60 = 0;
+                            while (i60 < length5) {
+                                int i61 = length5;
+                                int i62 = i60;
+                                for (int i63 = 0; i63 < 6; i63++) {
+                                    double[] dArr22 = dArr[iArr14[i62]];
+                                    int i64 = iArr5[i59][i63];
+                                    dArr22[i64] = (dArrC[(i62 * 6) + i63] * d8) + dArr22[i64];
+                                }
+                                i60 = i62 + 1;
+                                length5 = i61;
+                            }
+                        }
+                        i57 = i58 + 1;
+                        cp0Var3 = cp0Var3;
+                    }
+                } else {
+                    dArr = dArr21;
+                }
+                i56++;
+                size6 = size6;
+                dArr21 = dArr;
+                arrayList12 = arrayList12;
+            }
+            double[][] dArr23 = dArr21;
+            ArrayList arrayList13 = arrayList12;
+            double d9 = 1.0E-12d;
+            double dMax = Math.max(d7, 1.0E-12d);
+            for (int i65 = 0; i65 < i2; i65++) {
+                for (int i66 = 0; i66 < 13; i66++) {
+                    double[] dArr24 = dArr23[i65];
+                    dArr24[i66] = dArr24[i66] / dMax;
+                }
+            }
+            double[] dArr25 = new double[i2];
+            double[] dArr26 = new double[i2];
+            double[] dArr27 = new double[12];
+            double[] dArr28 = new double[12];
+            int i67 = 0;
+            while (i67 < i2) {
+                int i68 = 0;
+                while (i68 < 12) {
+                    int i69 = i68 + 1;
+                    dArr27[i68] = dArr23[i67][i69];
+                    i68 = i69;
+                }
+                double[] dArr29 = dArr25;
+                int i70 = i2;
+                double dMax2 = Math.max(j91.b(dArr27, 0, 12), d9);
+                for (int i71 = 0; i71 < 12; i71++) {
+                    dArr27[i71] = dArr27[i71] / dMax2;
+                }
+                int i72 = 0;
+                for (int i73 = 0; i73 < 12; i73++) {
+                    double d10 = dArr27[i73];
+                    if (d10 > d9) {
+                        dArr28[i72] = Math.log(d10) * d10;
+                        i72++;
+                    }
+                }
+                dArr29[i67] = -j91.b(dArr28, 0, i72);
+                int i74 = iArr12[i67];
+                int iFloorMod = Math.floorMod(i74 - 1, 6);
+                double d11 = 0.0d;
+                for (int i75 = 1; i75 < 13; i75++) {
+                    if (i75 != i74 && (i5 = (i4 = i75 - 1) % 6) != iFloorMod) {
+                        double d12 = dArr27[i4];
+                        t30 t30Var3 = n30Var.b;
+                        t30Var3.getClass();
+                        d11 = ((1.0d - t30Var3.d[(iFloorMod * 6) + i5]) * d12) + d11;
+                    }
+                }
+                int i76 = 1;
+                double d13 = 0.0d;
+                for (int i77 = 13; i76 < i77; i77 = 13) {
+                    if (i76 != i74) {
+                        int i78 = i76 - 1;
+                        if (i78 % 6 == iFloorMod) {
+                            d13 += dArr27[i78];
+                        }
+                    }
+                    i76++;
+                }
+                dArr26[i67] = d11 + d13;
+                i67++;
+                i2 = i70;
+                dArr25 = dArr29;
+                d9 = 1.0E-12d;
+            }
+            double[] dArr30 = dArr25;
+            k00[] k00VarArr2 = cp0Var.e;
+            i3 = 0;
+            int iMax = Math.max((int) k00VarArr2[0].g, (int) k00VarArr2[1].g);
+            int i79 = cp0Var.b;
+            int i80 = cp0Var.c;
+            double[] dArr31 = dArr20[0];
+            double d14 = dArr31[0];
+            double d15 = dArr31[1];
+            double[] dArr32 = dArr20[1];
+            double d16 = dArr32[0];
+            double d17 = dArr32[1];
+            s30Var = new s30(true, d6, dArr20, iArr12, dArr23, i79, i80, dArr30, dArr26, new double[]{d14 + d15, d16 + d17}, new double[]{d14 + d16, d15 + d17}, iMax, iArr13, cp0Var.d, arrayList13);
+        } else {
+            s30Var = wr.a0(i2);
+            i3 = 0;
+        }
+        oh0Var.xx = s30Var;
+        int[] iArr15 = s30Var.kk;
+        ArrayList arrayList14 = new ArrayList(iArr15.length);
+        int length6 = iArr15.length;
+        for (int i81 = i3; i81 < length6; i81++) {
+            arrayList14.add(Integer.valueOf(((kh0) list.get(iArr15[i81])).a));
+        }
+        oh0Var.yy = ty.O(arrayList14);
+        return s30Var;
+    }
+
+    public static xh2 kk(v70 v70Var, v70 v70Var2, Set set) {
+        v70Var.getClass();
+        ArrayList arrayList = (ArrayList) v70Var.c;
+        int iG3 = x01.g3(vy.j1(arrayList, 10));
+        if (iG3 < 16) {
+            iG3 = 16;
+        }
+        LinkedHashMap linkedHashMap = new LinkedHashMap(iG3);
+        int size = arrayList.size();
+        int i = 0;
+        while (i < size) {
+            Object obj = arrayList.get(i);
+            i++;
+            linkedHashMap.put(Integer.valueOf(((lh0) obj).a), obj);
+        }
+        ArrayList arrayList2 = new ArrayList();
+        LinkedHashSet linkedHashSet = new LinkedHashSet();
+        ArrayList arrayList3 = (ArrayList) v70Var2.c;
+        int size2 = arrayList3.size();
+        int i2 = 0;
+        while (true) {
+            if (i2 >= size2) {
+                return new xh2((Object) ty.B(arrayList2, y80.jj(new iy((byte) 12), new iy((byte) 13))), (Serializable) linkedHashSet);
+            }
+            Object obj2 = arrayList3.get(i2);
+            i2++;
+            lh0 lh0Var = (lh0) obj2;
+            int i3 = lh0Var.a;
+            char c2 = lh0Var.c;
+            if (!set.contains(Integer.valueOf(i3))) {
+                lh0 lh0Var2 = (lh0) linkedHashMap.get(Integer.valueOf(i3));
+                boolean z = lh0Var2 == null || lh0Var2.c != c2;
+                boolean z2 = lh0Var2 != null && lh0Var2.d < 0.95d && 0.95d <= lh0Var.d;
+                if (z || z2) {
+                    Iterator it = lh0Var.b.iterator();
+                    while (it.hasNext()) {
+                        arrayList2.add(new yg1(Integer.valueOf(((Number) it.next()).intValue()), Character.valueOf(c2)));
+                    }
+                    linkedHashSet.add(Integer.valueOf(i3));
+                }
+            }
+        }
     }
 }

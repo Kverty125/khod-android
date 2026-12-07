@@ -1,29 +1,34 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class pf1 {
-    public static final pf1 c;
-    public static final pf1 d;
-    public static final /* synthetic */ pf1[] e;
+    public final String a;
+    public final String b;
+    public final boolean c;
 
-    static {
-        pf1 pf1Var = new pf1("PLANS", 0);
-        c = pf1Var;
-        pf1 pf1Var2 = new pf1("NOTHING_TO_BUY", 1);
-        d = pf1Var2;
-        pf1[] pf1VarArr = {pf1Var, pf1Var2};
-        e = pf1VarArr;
-        oy.ll(pf1VarArr);
+    public pf1(String str, String str2, boolean z) {
+        this.a = str;
+        this.b = str2;
+        this.c = z;
     }
 
-    public static pf1 valueOf(String str) {
-        return (pf1) Enum.valueOf(pf1.class, str);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof pf1)) {
+            return false;
+        }
+        pf1 pf1Var = (pf1) obj;
+        return this.a.equals(pf1Var.a) && this.b.equals(pf1Var.b) && this.c == pf1Var.c;
     }
 
-    public static pf1[] values() {
-        return (pf1[]) e.clone();
+    public final int hashCode() {
+        return Boolean.hashCode(this.c) + uj0.f(this.a.hashCode() * 31, 31, this.b);
+    }
+
+    public final String toString() {
+        return fy1.qq(uj0.ss("Entry(pkg=", this.a, ", label=", this.b, ", chessLike="), this.c, ")");
     }
 }

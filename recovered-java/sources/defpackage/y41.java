@@ -1,54 +1,93 @@
 package defpackage;
 
-import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class y41 implements vm, rd2 {
-    public final wm c;
-    public final /* synthetic */ z41 d;
+public final class y41 {
+    public final String a;
+    public final String b;
+    public final double c;
+    public final double d;
+    public final Double e;
+    public final boolean f;
+    public final boolean g;
+    public final Double h;
+    public final Double ii;
+    public final Integer jj;
+    public final Integer kk;
+    public final int ll;
+    public final boolean mm;
+    public final boolean nn;
 
-    public y41(z41 z41Var, wm wmVar) {
-        this.d = z41Var;
-        this.c = wmVar;
+    public y41(String str, String str2, double d, double d2, Double d3, boolean z, boolean z2, Double d4, Double d5, Integer num, Integer num2, int i, boolean z3, boolean z4) {
+        str.getClass();
+        str2.getClass();
+        this.a = str;
+        this.b = str2;
+        this.c = d;
+        this.d = d2;
+        this.e = d3;
+        this.f = z;
+        this.g = z2;
+        this.h = d4;
+        this.ii = d5;
+        this.jj = num;
+        this.kk = num2;
+        this.ll = i;
+        this.mm = z3;
+        this.nn = z4;
     }
 
-    @Override // defpackage.rd2
-    public final void a(at1 at1Var, int i) {
-        this.c.a(at1Var, i);
-    }
-
-    @Override // defpackage.m10
-    public final e20 d() {
-        return this.c.g;
-    }
-
-    @Override // defpackage.m10
-    public final void e(Object obj) {
-        this.c.e(obj);
-    }
-
-    @Override // defpackage.vm
-    public final void nn(Object obj) {
-        this.c.nn(obj);
-    }
-
-    @Override // defpackage.vm
-    public final void oo(Object obj, fk0 fk0Var) {
-        AtomicReferenceFieldUpdater atomicReferenceFieldUpdater = z41.ii;
-        z41 z41Var = this.d;
-        atomicReferenceFieldUpdater.set(z41Var, null);
-        this.c.oo(da2.a, new x41(z41Var, this, (byte) 0));
-    }
-
-    @Override // defpackage.vm
-    public final on pp(Object obj, fk0 fk0Var) {
-        z41 z41Var = this.d;
-        x41 x41Var = new x41(z41Var, this, (byte) 1);
-        on onVarPp = this.c.pp((da2) obj, x41Var);
-        if (onVarPp != null) {
-            z41.ii.set(z41Var, null);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        return onVarPp;
+        if (!(obj instanceof y41)) {
+            return false;
+        }
+        y41 y41Var = (y41) obj;
+        return yq0.a(this.a, y41Var.a) && yq0.a(this.b, y41Var.b) && Double.compare(this.c, y41Var.c) == 0 && Double.compare(this.d, y41Var.d) == 0 && yq0.a(this.e, y41Var.e) && this.f == y41Var.f && this.g == y41Var.g && yq0.a(this.h, y41Var.h) && yq0.a(this.ii, y41Var.ii) && yq0.a(this.jj, y41Var.jj) && yq0.a(this.kk, y41Var.kk) && this.ll == y41Var.ll && this.mm == y41Var.mm && this.nn == y41Var.nn;
+    }
+
+    public final int hashCode() {
+        int iD = fy1.d(this.d, fy1.d(this.c, uj0.f(this.a.hashCode() * 31, 31, this.b), 31), 31);
+        Double d = this.e;
+        int iE = fy1.e(fy1.e((iD + (d == null ? 0 : d.hashCode())) * 31, 31, this.f), 31, this.g);
+        Double d2 = this.h;
+        int iHashCode = (iE + (d2 == null ? 0 : d2.hashCode())) * 31;
+        Double d3 = this.ii;
+        int iHashCode2 = (iHashCode + (d3 == null ? 0 : d3.hashCode())) * 31;
+        Integer num = this.jj;
+        int iHashCode3 = (iHashCode2 + (num == null ? 0 : num.hashCode())) * 31;
+        Integer num2 = this.kk;
+        return Boolean.hashCode(this.nn) + fy1.e(uj0.d(this.ll, (iHashCode3 + (num2 != null ? num2.hashCode() : 0)) * 31, 31), 31, this.mm);
+    }
+
+    public final String toString() {
+        StringBuilder sbSs = uj0.ss("Input(played=", this.a, ", best=", this.b, ", epBefore=");
+        sbSs.append(this.c);
+        sbSs.append(", epAfter=");
+        sbSs.append(this.d);
+        sbSs.append(", secondBestGap=");
+        sbSs.append(this.e);
+        sbSs.append(", sacrifice=");
+        sbSs.append(this.f);
+        sbSs.append(", book=");
+        sbSs.append(this.g);
+        sbSs.append(", cpBefore=");
+        sbSs.append(this.h);
+        sbSs.append(", cpAfter=");
+        sbSs.append(this.ii);
+        sbSs.append(", mateBefore=");
+        sbSs.append(this.jj);
+        sbSs.append(", mateAfter=");
+        sbSs.append(this.kk);
+        sbSs.append(", materialLoss=");
+        sbSs.append(this.ll);
+        sbSs.append(", allowsMate=");
+        sbSs.append(this.mm);
+        sbSs.append(", lostMate=");
+        sbSs.append(this.nn);
+        sbSs.append(")");
+        return sbSs.toString();
     }
 }

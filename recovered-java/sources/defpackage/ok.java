@@ -1,100 +1,195 @@
 package defpackage;
 
-import java.nio.ByteBuffer;
-import java.nio.ByteOrder;
-import java.util.HashMap;
+import android.app.Activity;
+import android.content.SharedPreferences;
+import android.widget.Spinner;
+import android.widget.TextView;
+import com.aero.khod.R;
+import com.chess.assistant.CaptureService;
+import com.chess.assistant.MainActivity;
+import com.chess.assistant.classroom.ClassroomActivity;
+import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Locale;
+import java.util.Map;
+import java.util.concurrent.ConcurrentHashMap;
+import java.util.concurrent.atomic.AtomicBoolean;
+import java.util.concurrent.atomic.AtomicInteger;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class ok {
-    public static final cb2 a;
+public final /* synthetic */ class ok implements rk0 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ Object d;
+    public final /* synthetic */ Object e;
+    public final /* synthetic */ Object f;
 
-    static {
-        h30 h30Var = h30.qq;
-        a = new cb2();
+    public /* synthetic */ ok(k80 k80Var, l80 l80Var, String str) {
+        this.c = (byte) 6;
+        this.d = k80Var;
+        this.f = l80Var;
+        this.e = str;
     }
 
-    public static oi1 a(byte[] bArr) {
-        byte[] bArr2 = l30.e;
-        int i = 12;
-        if (bArr.length < 12) {
-            throw new m30(ow1.mm(bArr.length, "tables file too short: ", " bytes, the header needs 12"));
-        }
-        int length = l30.e.length;
-        for (int i2 = 0; i2 < length; i2++) {
-            if (bArr[i2] != l30.e[i2]) {
-                throw new m30("bad magic: not a SLTAB001 tables file");
-            }
-        }
-        ByteBuffer byteBufferOrder = ByteBuffer.wrap(bArr).order(ByteOrder.LITTLE_ENDIAN);
-        int i3 = 8;
-        int i4 = byteBufferOrder.getInt(8);
-        List list = l30.f;
-        if (i4 != list.size()) {
-            throw new m30(in0.mm(list.size(), i4, "expected ", " arrays, the header says "));
-        }
-        HashMap map = new HashMap();
-        int i5 = 0;
-        while (i5 < i4) {
-            int i6 = i + 12;
-            if (i6 > bArr.length) {
-                throw new m30(in0.nn("tables file cut short in the header of array #", i5));
-            }
-            int i7 = 0;
-            while (i7 < i3 && bArr[i + i7] != 0) {
-                i7++;
-            }
-            String str = new String(bArr, i, i7, mr.b);
-            int[] iArr = (int[]) l30.g.get(str);
-            if (iArr == null) {
-                throw new m30("unknown array name '" + str + "' (array #" + i5 + ")");
-            }
-            if (map.containsKey(str)) {
-                throw new m30(ow1.oo("array '", str, "' appears twice"));
-            }
-            int i8 = byteBufferOrder.getInt(i + 8);
-            if (i8 != iArr.length) {
-                throw new m30("array '" + str + "' has " + i8 + " dimensions, expected " + iArr.length);
-            }
-            int i9 = (i8 << 2) + i6;
-            if (i9 > bArr.length) {
-                throw new m30(ow1.oo("tables file cut short in the shape of '", str, "'"));
-            }
-            int i10 = 1;
-            int i11 = 0;
-            while (i11 < i8) {
-                int i12 = byteBufferOrder.getInt(i6 + (i11 << 2));
-                int i13 = i6;
-                int i14 = iArr[i11];
-                if (i12 != i14) {
-                    throw new m30("array '" + str + "' dimension " + i11 + " is " + i12 + ", expected " + i14);
+    /* JADX WARN: Code duplicated, block: B:14:0x0089  */
+    /* JADX WARN: Code duplicated, block: B:8:0x0049  */
+    @Override // defpackage.rk0
+    public final Object h(Object obj) {
+        switch (this.c) {
+            case 0:
+                wk wkVar = (wk) this.d;
+                String str = (String) this.e;
+                byte[][] bArr = (byte[][]) this.f;
+                byte[] bArr2 = (byte[]) obj;
+                bArr2.getClass();
+                wkVar.c3(new a9(wkVar, str, bArr, bArr2, (byte) 3));
+                return zb2.a;
+            case 1:
+                AtomicBoolean atomicBoolean = (AtomicBoolean) this.d;
+                AtomicInteger atomicInteger = (AtomicInteger) this.e;
+                CaptureService captureService = (CaptureService) this.f;
+                boolean zBooleanValue = ((Boolean) obj).booleanValue();
+                boolean z = CaptureService.M5;
+                if (zBooleanValue) {
+                    atomicBoolean.set(true);
                 }
-                i10 *= i12;
-                i11++;
-                i6 = i13;
-            }
-            if (((long) i9) + (((long) i10) << 2) > bArr.length) {
-                throw new m30(ow1.oo("tables file cut short in the data of '", str, "'"));
-            }
-            double[] dArr = new double[i10];
-            for (int i15 = 0; i15 < i10; i15++) {
-                dArr[i15] = byteBufferOrder.getFloat((i15 << 2) + i9);
-            }
-            map.put(str, dArr);
-            i5++;
-            i = i9 + (i10 << 2);
-            i3 = 8;
+                if (atomicInteger.decrementAndGet() == 0) {
+                    captureService.p1(atomicBoolean.get());
+                }
+                return zb2.a;
+            case 2:
+                rk0 rk0Var = (rk0) this.d;
+                CaptureService captureService2 = (CaptureService) this.e;
+                yg1 yg1Var = (yg1) this.f;
+                if (((Boolean) obj).booleanValue()) {
+                    captureService2.u.postDelayed(new v4(yg1Var, rk0Var, (byte) 14), 450L);
+                } else {
+                    boolean z2 = CaptureService.M5;
+                    rk0Var.h(Boolean.FALSE);
+                }
+                return zb2.a;
+            case 3:
+                ClassroomActivity classroomActivity = (ClassroomActivity) this.d;
+                String str2 = (String) this.e;
+                String str3 = ((t02) this.f).a;
+                boolean zBooleanValue2 = ((Boolean) obj).booleanValue();
+                int i = ClassroomActivity.d0;
+                try {
+                    k62 k62Var = classroomActivity.a3;
+                    classroomActivity.f0(zBooleanValue2 ? k62Var.f(str2, str3) : k62Var.kk(str2, str3));
+                    break;
+                } catch (ms1 e) {
+                    classroomActivity.d1(ClassroomActivity.e2(e.c));
+                } catch (IllegalArgumentException unused) {
+                    classroomActivity.d1(R.string.classroom_err_generic);
+                }
+                classroomActivity.e0();
+                return zb2.a;
+            case 4:
+                Activity activity = (Activity) this.d;
+                cq1 cq1Var = (cq1) this.e;
+                cq1 cq1Var2 = (cq1) this.f;
+                ((String) obj).getClass();
+                if (activity.isDestroyed()) {
+                    ConcurrentHashMap concurrentHashMap = bc0.a;
+                    Object obj2 = cq1Var.c;
+                    if (obj2 == null) {
+                        yq0.d2("listener");
+                        throw null;
+                    }
+                    bc0.e.remove((rk0) obj2);
+                } else if (!activity.isFinishing()) {
+                    Object obj3 = cq1Var2.c;
+                    if (obj3 == null) {
+                        yq0.d2("build");
+                        throw null;
+                    }
+                    ((gk0) obj3).a();
+                }
+                return zb2.a;
+            case 5:
+                i92 i92Var = (i92) this.d;
+                re0 re0Var = (re0) this.e;
+                ir irVar = (ir) this.f;
+                SharedPreferences.Editor editor = (SharedPreferences.Editor) obj;
+                editor.getClass();
+                if (i92Var != null) {
+                    nr nrVarD = re0Var.d();
+                    hr hrVar = irVar.b;
+                    nrVarD.getClass();
+                    hrVar.getClass();
+                    String strName = hrVar.name();
+                    Locale locale = Locale.ROOT;
+                    locale.getClass();
+                    String lowerCase = strName.toLowerCase(locale);
+                    lowerCase.getClass();
+                    editor.putString("level_".concat(lowerCase), i92Var.a + "|" + i92Var.b + "|" + i92Var.c);
+                }
+                return zb2.a;
+            case 6:
+                k80 k80Var = (k80) this.d;
+                l80 l80Var = (l80) this.f;
+                String str4 = (String) this.e;
+                int iIntValue = ((Integer) obj).intValue();
+                String str5 = Math.abs(k80Var.b[iIntValue]) == 2 ? "K" : "";
+                Map map = rm0.a;
+                return fy1.xx(str5, rm0.h(iIntValue, l80Var, str4));
+            case 7:
+                MainActivity mainActivity = (MainActivity) this.d;
+                String str6 = (String) this.e;
+                fl0 fl0Var = (fl0) this.f;
+                String str7 = (String) obj;
+                str7.getClass();
+                el0 el0VarIi = il0.ii(str6, fl0Var, str7);
+                LinkedHashMap linkedHashMap = MainActivity.J;
+                return str7.concat(mainActivity.j1(el0VarIi) ? "+" : "-");
+            case 8:
+                Spinner spinner = (Spinner) this.d;
+                cq1 cq1Var3 = (cq1) this.e;
+                TextView textView = (TextView) this.f;
+                Integer num = (Integer) obj;
+                spinner.setSelection(num.intValue());
+                ((rk0) cq1Var3.c).h(num);
+                Object selectedItem = spinner.getSelectedItem();
+                String string = selectedItem != null ? selectedItem.toString() : null;
+                textView.setText(string != null ? string : "");
+                return zb2.a;
+            case 9:
+                List list = (List) this.d;
+                bd1 bd1Var = (bd1) this.e;
+                cb1 cb1Var = (cb1) this.f;
+                int iIntValue2 = ((Integer) obj).intValue();
+                zb2 zb2Var = zb2.a;
+                int iIntValue3 = ((Number) list.get(iIntValue2)).intValue();
+                if (iIntValue3 > 1) {
+                    if (!bd1Var.a3().nn(bd1Var.a, "level_" + iIntValue3)) {
+                        cb1Var.h(Integer.valueOf(iIntValue3));
+                    }
+                } else {
+                    cb1Var.h(Integer.valueOf(iIntValue3));
+                }
+                return zb2Var;
+            default:
+                List list2 = (List) this.d;
+                bd1 bd1Var2 = (bd1) this.e;
+                cb1 cb1Var2 = (cb1) this.f;
+                int iIntValue4 = ((Integer) obj).intValue();
+                zb2 zb2Var2 = zb2.a;
+                if (yq0.a(list2.get(iIntValue4), "default")) {
+                    cb1Var2.h(list2.get(iIntValue4));
+                } else {
+                    if (!bd1Var2.a3().nn(bd1Var2.a, "style_" + list2.get(iIntValue4))) {
+                        cb1Var2.h(list2.get(iIntValue4));
+                    }
+                }
+                return zb2Var2;
         }
-        if (i != bArr.length) {
-            throw new m30((bArr.length - i) + " unexpected bytes after the last array");
-        }
-        l30 l30Var = new l30((double[]) f01.e0(map, "logL"), (double[]) f01.e0(map, "logC"), (double[]) f01.e0(map, "U"), (double[]) f01.e0(map, "p4"), (double[]) f01.e0(map, "p10"), (double[]) f01.e0(map, "mediana"));
-        cb2 cb2Var = a;
-        cb2Var.getClass();
-        oi1 oi1Var = new oi1();
-        oi1Var.c = l30Var;
-        oi1Var.d = cb2Var;
-        return oi1Var;
+    }
+
+    public /* synthetic */ ok(Object obj, Object obj2, Object obj3, byte b) {
+        this.c = b;
+        this.d = obj;
+        this.e = obj2;
+        this.f = obj3;
     }
 }

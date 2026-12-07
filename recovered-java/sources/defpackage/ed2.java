@@ -1,61 +1,51 @@
 package defpackage;
 
-import android.view.View;
-import android.view.animation.BaseInterpolator;
 import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ed2 {
-    public BaseInterpolator c;
-    public r80 d;
-    public boolean e;
-    public long b = -1;
-    public final dd2 f = new dd2(this);
-    public final ArrayList a = new ArrayList();
+public abstract class ed2 {
+    public static final double[] a;
+    public static final int[] b;
+    public static final int[] c;
+    public static final int d;
 
-    public final void a() {
-        if (this.e) {
-            ArrayList arrayList = this.a;
-            int size = arrayList.size();
-            int i = 0;
-            while (i < size) {
-                Object obj = arrayList.get(i);
-                i++;
-                ((cd2) obj).b();
-            }
-            this.e = false;
-        }
-    }
-
-    public final void b() {
-        View view;
-        if (this.e) {
-            return;
-        }
-        ArrayList arrayList = this.a;
-        int size = arrayList.size();
+    static {
+        ArrayList arrayList = new ArrayList();
+        ArrayList arrayList2 = new ArrayList();
+        ArrayList arrayList3 = new ArrayList();
+        Double dValueOf = Double.valueOf(1.0d);
+        arrayList.add(dValueOf);
         int i = 0;
-        while (i < size) {
-            Object obj = arrayList.get(i);
-            i++;
-            cd2 cd2Var = (cd2) obj;
-            long j = this.b;
-            if (j >= 0) {
-                cd2Var.c(j);
-            }
-            BaseInterpolator baseInterpolator = this.c;
-            if (baseInterpolator != null && (view = (View) cd2Var.a.get()) != null) {
-                view.animate().setInterpolator(baseInterpolator);
-            }
-            if (this.d != null) {
-                cd2Var.d(this.f);
-            }
-            View view2 = (View) cd2Var.a.get();
-            if (view2 != null) {
-                view2.animate().start();
+        arrayList2.add(0);
+        arrayList3.add(0);
+        for (int i2 = -2; i2 < 3; i2++) {
+            for (int i3 = -2; i3 < 3; i3++) {
+                if (i2 != 0 || i3 != 0) {
+                    arrayList.add(dValueOf);
+                    arrayList2.add(Integer.valueOf(i2));
+                    arrayList3.add(Integer.valueOf(i3));
+                }
             }
         }
-        this.e = true;
+        arrayList.add(Double.valueOf(0.92d));
+        arrayList2.add(0);
+        arrayList3.add(0);
+        arrayList.add(Double.valueOf(1.08d));
+        arrayList2.add(0);
+        arrayList3.add(0);
+        double[] dArr = new double[arrayList.size()];
+        int size = arrayList.size();
+        int i4 = 0;
+        while (i4 < size) {
+            Object obj = arrayList.get(i4);
+            i4++;
+            dArr[i] = ((Number) obj).doubleValue();
+            i++;
+        }
+        a = dArr;
+        b = ty.J(arrayList2);
+        c = ty.J(arrayList3);
+        d = arrayList.size();
     }
 }

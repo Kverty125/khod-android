@@ -1,22 +1,15 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class y70 {
-    public final int a;
+    public final i80 a;
     public final int b;
-    public final int c;
-    public final int d;
 
-    public y70(int i, int i2, int i3, int i4) {
-        this.a = i;
-        this.b = i2;
-        this.c = i3;
-        this.d = i4;
-        if (i3 < 0 || i3 >= 129 || i4 < 0 || i4 >= 129) {
-            e40.qq("Failed requirement.");
-            throw null;
-        }
+    public y70(i80 i80Var, int i) {
+        i80Var.getClass();
+        this.a = i80Var;
+        this.b = i;
     }
 
     public final boolean equals(Object obj) {
@@ -27,19 +20,14 @@ public final class y70 {
             return false;
         }
         y70 y70Var = (y70) obj;
-        return this.a == y70Var.a && this.b == y70Var.b && this.c == y70Var.c && this.d == y70Var.d;
+        return yq0.a(this.a, y70Var.a) && this.b == y70Var.b;
     }
 
     public final int hashCode() {
-        return Integer.hashCode(this.d) + in0.d(this.c, in0.d(this.b, Integer.hashCode(this.a) * 31, 31), 31);
+        return Integer.hashCode(this.b) + (this.a.hashCode() * 31);
     }
 
     public final String toString() {
-        StringBuilder sbRr = in0.rr("DraughtsMeasure(before=", this.a, ", after=", this.b, ", beforeDepth=");
-        sbRr.append(this.c);
-        sbRr.append(", afterDepth=");
-        sbRr.append(this.d);
-        sbRr.append(")");
-        return sbRr.toString();
+        return "Scored(move=" + this.a + ", score=" + this.b + ")";
     }
 }

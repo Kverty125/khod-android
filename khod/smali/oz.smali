@@ -1,33 +1,31 @@
-.class public final synthetic Loz;
+.class public final Loz;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
-.implements Luj0;
+.implements Ls10;
 
 
-# instance fields
-.field public final synthetic c:B
-
-.field public final synthetic d:Landroidx/activity/ComponentActivity;
+# static fields
+.field public static final c:Loz;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroidx/activity/ComponentActivity;B)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    iput-byte p2, p0, Loz;->c:B
+    new-instance v0, Loz;
 
     .line 2
     .line 3
-    iput-object p1, p0, Loz;->d:Landroidx/activity/ComponentActivity;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 6
+    sput-object v0, Loz;->c:Loz;
+
     .line 7
     .line 8
     return-void
@@ -35,202 +33,53 @@
 
 
 # virtual methods
-.method public final a()Ljava/lang/Object;
-    .locals 4
+.method public final d()Lm20;
+    .locals 1
 
     .line 1
-    iget-byte v0, p0, Loz;->c:B
+    new-instance p0, Ljava/lang/IllegalStateException;
 
     .line 2
     .line 3
-    iget-object p0, p0, Loz;->d:Landroidx/activity/ComponentActivity;
+    const-string v0, "This continuation is already complete"
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
+    invoke-direct {p0, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
     .line 6
     .line 7
     .line 8
-    sget v0, Landroidx/activity/ComponentActivity;->uu:I
+    throw p0
+.end method
 
-    .line 9
-    .line 10
-    invoke-virtual {p0}, Landroidx/activity/ComponentActivity;->reportFullyDrawn()V
+.method public final e(Ljava/lang/Object;)V
+    .locals 0
 
-    .line 11
-    .line 12
-    .line 13
-    sget-object p0, Lda2;->a:Lda2;
+    .line 1
+    new-instance p0, Ljava/lang/IllegalStateException;
 
-    .line 14
-    .line 15
+    .line 2
+    .line 3
+    const-string p1, "This continuation is already complete"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "This continuation is already complete"
+
+    .line 2
+    .line 3
     return-object p0
-
-    .line 16
-    :pswitch_0
-    sget v0, Landroidx/activity/ComponentActivity;->uu:I
-
-    .line 17
-    .line 18
-    new-instance v0, Lkc1;
-
-    .line 19
-    .line 20
-    new-instance v1, Lmz;
-
-    .line 21
-    .line 22
-    const/4 v2, 0x1
-
-    .line 23
-    invoke-direct {v1, p0, v2}, Lmz;-><init>(Landroidx/activity/ComponentActivity;B)V
-
-    .line 24
-    .line 25
-    .line 26
-    invoke-direct {v0, v1}, Lkc1;-><init>(Ljava/lang/Runnable;)V
-
-    .line 27
-    .line 28
-    .line 29
-    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    .line 30
-    .line 31
-    const/16 v2, 0x21
-
-    .line 32
-    .line 33
-    if-lt v1, v2, :cond_1
-
-    .line 34
-    .line 35
-    invoke-static {}, Landroid/os/Looper;->myLooper()Landroid/os/Looper;
-
-    .line 36
-    .line 37
-    .line 38
-    move-result-object v1
-
-    .line 39
-    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
-
-    .line 40
-    .line 41
-    .line 42
-    move-result-object v2
-
-    .line 43
-    invoke-static {v1, v2}, Ljq0;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 44
-    .line 45
-    .line 46
-    move-result v1
-
-    .line 47
-    if-nez v1, :cond_0
-
-    .line 48
-    .line 49
-    new-instance v1, Landroid/os/Handler;
-
-    .line 50
-    .line 51
-    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
-
-    .line 52
-    .line 53
-    .line 54
-    move-result-object v2
-
-    .line 55
-    invoke-direct {v1, v2}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
-
-    .line 56
-    .line 57
-    .line 58
-    new-instance v2, Lv4;
-
-    .line 59
-    .line 60
-    const/16 v3, 0x11
-
-    .line 61
-    .line 62
-    invoke-direct {v2, p0, v0, v3}, Lv4;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
-
-    .line 63
-    .line 64
-    .line 65
-    invoke-virtual {v1, v2}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
-
-    .line 66
-    .line 67
-    .line 68
-    goto :goto_0
-
-    .line 69
-    :cond_0
-    iget-object v1, p0, Landroidx/activity/ComponentActivity;->c:Lvt0;
-
-    .line 70
-    .line 71
-    new-instance v2, Lnz;
-
-    .line 72
-    .line 73
-    invoke-direct {v2, v0, p0}, Lnz;-><init>(Lkc1;Landroidx/activity/ComponentActivity;)V
-
-    .line 74
-    .line 75
-    .line 76
-    invoke-virtual {v1, v2}, Lvt0;->a(Lst0;)V
-
-    .line 77
-    .line 78
-    .line 79
-    :cond_1
-    :goto_0
-    return-object v0
-
-    .line 80
-    :pswitch_1
-    new-instance v0, Ltj0;
-
-    .line 81
-    .line 82
-    iget-object v1, p0, Landroidx/activity/ComponentActivity;->h:Ltz;
-
-    .line 83
-    .line 84
-    new-instance v2, Loz;
-
-    .line 85
-    .line 86
-    const/4 v3, 0x2
-
-    .line 87
-    invoke-direct {v2, p0, v3}, Loz;-><init>(Landroidx/activity/ComponentActivity;B)V
-
-    .line 88
-    .line 89
-    .line 90
-    invoke-direct {v0, v1, v2}, Ltj0;-><init>(Ljava/util/concurrent/Executor;Loz;)V
-
-    .line 91
-    .line 92
-    .line 93
-    return-object v0
-
-    .line 94
-    nop
-
-    .line 95
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

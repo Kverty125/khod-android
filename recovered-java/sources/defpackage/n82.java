@@ -1,17 +1,32 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class n82 {
-    public final boolean equals(Object obj) {
-        return this == obj || (obj instanceof n82);
+public final class n82 extends ut1 implements Runnable {
+    public final short g;
+
+    /* JADX WARN: Illegal instructions before constructor call */
+    /* JADX WARN: Type inference failed for: r2v1, types: [int, short] */
+    public n82(long j, t10 t10Var) {
+        m20 m20Var = t10Var.d;
+        m20Var.getClass();
+        super(t10Var, m20Var);
+        this.g = (int) j;
     }
 
-    public final int hashCode() {
-        return 1406602101;
+    @Override // defpackage.jj, defpackage.vr0
+    public final String d2() {
+        StringBuilder sb = new StringBuilder(super.d2());
+        sb.append("(timeMillis=");
+        sb.append(this.g);
+        sb.append(')');
+        return sb.toString();
     }
 
-    public final String toString() {
-        return "TrapperTuning(deceptionWeight=0.5, fallWeight=100.0, maxGainWeight=0.05, trapPressureWeight=1.0, noTrapPressureWeight=0.5, noTrapLossWeight=1.0, minEvCp=0.0, verifiedTrapCp=80.0, temperatureScale=1.0, horizonOffset=0, shallowMultiPv=4, baits=2, pressureCandidates=1, clearHash=false, verifiedLoss=true, verifiedBaitBonus=30.0, trapOnlyUpToStrength=6, greedyReplies=2, greedyWeight=2.0, book=true, bookDropCp=30.0)";
+    @Override // java.lang.Runnable
+    public final void run() {
+        long j = this.g;
+        yq0.nn(this.e);
+        tt(new m82("Timed out waiting for " + j + " ms", this));
     }
 }

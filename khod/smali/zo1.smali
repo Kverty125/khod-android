@@ -1,24 +1,27 @@
 .class public final Lzo1;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Landroid/view/animation/Interpolator;
 
 
 # instance fields
-.field public final a:Lyw0;
+.field public final synthetic a:B
 
 
 # direct methods
-.method public constructor <init>(Lyw0;)V
+.method public synthetic constructor <init>(B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p1, p0, Lzo1;->a:B
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lzo1;->a:Lyw0;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 4
     .line 5
     .line 6
     return-void
@@ -26,48 +29,36 @@
 
 
 # virtual methods
-.method public final toString()Ljava/lang/String;
-    .locals 2
+.method public final getInterpolation(F)F
+    .locals 1
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    iget-byte p0, p0, Lzo1;->a:B
 
     .line 2
     .line 3
-    const-string v1, "Removed["
+    const/high16 p0, 0x3f800000    # 1.0f
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    sub-float/2addr p1, p0
 
     .line 6
+    mul-float v0, p1, p1
+
     .line 7
     .line 8
-    iget-object p0, p0, Lzo1;->a:Lyw0;
+    mul-float/2addr v0, p1
 
     .line 9
+    mul-float/2addr v0, p1
+
     .line 10
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    mul-float/2addr v0, p1
 
     .line 11
+    add-float/2addr v0, p0
+
     .line 12
-    .line 13
-    const/16 p0, 0x5d
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object p0
-
-    .line 22
-    return-object p0
+    return v0
 .end method

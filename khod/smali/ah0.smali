@@ -1,59 +1,271 @@
 .class public final Lah0;
-.super Ln10;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Ljava/util/Iterator;
+.implements Lcs0;
 
 
 # instance fields
-.field public f:Lwg0;
+.field public final c:Ljava/util/Iterator;
 
-.field public g:Lok1;
+.field public d:I
 
-.field public h:Lui;
+.field public e:Ljava/lang/Object;
 
-.field public ii:Z
-
-.field public synthetic jj:Ljava/lang/Object;
-
-.field public kk:I
+.field public final synthetic f:Lbh0;
 
 
-# virtual methods
-.method public final kk(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+# direct methods
+.method public constructor <init>(Lbh0;)V
+    .locals 0
 
     .line 1
-    iput-object p1, p0, Lah0;->jj:Ljava/lang/Object;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iget p1, p0, Lah0;->kk:I
-
     .line 4
+    iput-object p1, p0, Lah0;->f:Lbh0;
+
     .line 5
-    const/high16 v0, -0x80000000
-
     .line 6
-    .line 7
-    or-int/2addr p1, v0
+    iget-object p1, p1, Lbh0;->a:Lfv1;
 
+    .line 7
     .line 8
-    iput p1, p0, Lah0;->kk:I
+    invoke-interface {p1}, Lfv1;->iterator()Ljava/util/Iterator;
 
     .line 9
     .line 10
-    const/4 p1, 0x0
-
     .line 11
-    const/4 v0, 0x0
+    move-result-object p1
 
     .line 12
-    invoke-static {p1, p1, v0, p0}, Lf92;->tt(Lwg0;Lok1;ZLn10;)Ljava/lang/Object;
+    iput-object p1, p0, Lah0;->c:Ljava/util/Iterator;
 
     .line 13
     .line 14
+    const/4 p1, -0x1
+
     .line 15
-    move-result-object p0
+    iput p1, p0, Lah0;->d:I
 
     .line 16
+    .line 17
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()V
+    .locals 3
+
+    .line 1
+    :cond_0
+    iget-object v0, p0, Lah0;->c:Ljava/util/Iterator;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v1
+
+    .line 7
+    if-eqz v1, :cond_1
+
+    .line 8
+    .line 9
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v0
+
+    .line 13
+    iget-object v1, p0, Lah0;->f:Lbh0;
+
+    .line 14
+    .line 15
+    iget-object v2, v1, Lbh0;->c:Lrk0;
+
+    .line 16
+    .line 17
+    invoke-interface {v2, v0}, Lrk0;->h(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object v2
+
+    .line 21
+    check-cast v2, Ljava/lang/Boolean;
+
+    .line 22
+    .line 23
+    invoke-virtual {v2}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 24
+    .line 25
+    .line 26
+    move-result v2
+
+    .line 27
+    iget-boolean v1, v1, Lbh0;->b:Z
+
+    .line 28
+    .line 29
+    if-ne v2, v1, :cond_0
+
+    .line 30
+    .line 31
+    iput-object v0, p0, Lah0;->e:Ljava/lang/Object;
+
+    .line 32
+    .line 33
+    const/4 v0, 0x1
+
+    .line 34
+    iput v0, p0, Lah0;->d:I
+
+    .line 35
+    .line 36
+    return-void
+
+    .line 37
+    :cond_1
+    const/4 v0, 0x0
+
+    .line 38
+    iput v0, p0, Lah0;->d:I
+
+    .line 39
+    .line 40
+    return-void
+.end method
+
+.method public final hasNext()Z
+    .locals 2
+
+    .line 1
+    iget v0, p0, Lah0;->d:I
+
+    .line 2
+    .line 3
+    const/4 v1, -0x1
+
+    .line 4
+    if-ne v0, v1, :cond_0
+
+    .line 5
+    .line 6
+    invoke-virtual {p0}, Lah0;->a()V
+
+    .line 7
+    .line 8
+    .line 9
+    :cond_0
+    iget p0, p0, Lah0;->d:I
+
+    .line 10
+    .line 11
+    const/4 v0, 0x1
+
+    .line 12
+    if-ne p0, v0, :cond_1
+
+    .line 13
+    .line 14
+    return v0
+
+    .line 15
+    :cond_1
+    const/4 p0, 0x0
+
+    .line 16
+    return p0
+.end method
+
+.method public final next()Ljava/lang/Object;
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lah0;->d:I
+
+    .line 2
+    .line 3
+    const/4 v1, -0x1
+
+    .line 4
+    if-ne v0, v1, :cond_0
+
+    .line 5
+    .line 6
+    invoke-virtual {p0}, Lah0;->a()V
+
+    .line 7
+    .line 8
+    .line 9
+    :cond_0
+    iget v0, p0, Lah0;->d:I
+
+    .line 10
+    .line 11
+    if-eqz v0, :cond_1
+
+    .line 12
+    .line 13
+    iget-object v0, p0, Lah0;->e:Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    const/4 v2, 0x0
+
+    .line 16
+    iput-object v2, p0, Lah0;->e:Ljava/lang/Object;
+
+    .line 17
+    .line 18
+    iput v1, p0, Lah0;->d:I
+
+    .line 19
+    .line 20
+    return-object v0
+
+    .line 21
+    :cond_1
+    invoke-static {}, Lm40;->kk()V
+
+    .line 22
+    .line 23
+    .line 24
+    const/4 p0, 0x0
+
+    .line 25
     return-object p0
+.end method
+
+.method public final remove()V
+    .locals 1
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string v0, "Operation is not supported for read-only collection"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
 .end method

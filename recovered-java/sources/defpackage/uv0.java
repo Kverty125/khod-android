@@ -1,28 +1,42 @@
 package defpackage;
 
-import java.util.Iterator;
-import java.util.List;
+import android.content.Context;
+import androidx.work.WorkerParameters;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class uv0 {
-    public static final List a = oy.a3(e80.qq, e80.pp, e80.rr, e80.ss, e80.tt, e80.vv, e80.ww, e80.xx, e80.yy);
+    public final Context c;
+    public final WorkerParameters d;
+    public volatile int e = -256;
+    public boolean f;
 
-    public static e80 a(String str) {
-        Object next;
-        str.getClass();
-        Iterator it = a.iterator();
-        do {
-            if (!it.hasNext()) {
-                next = null;
-                break;
-            }
-            next = it.next();
-        } while (!jq0.b(((e80) next).a, str));
-        if (next != null) {
-            return (e80) next;
+    public uv0(Context context, WorkerParameters workerParameters) {
+        if (context == null) {
+            m40.qq("Application Context is null");
+            throw null;
         }
-        e40.qq("Unknown draughts rule");
-        return null;
+        if (workerParameters == null) {
+            m40.qq("WorkerParameters is null");
+            throw null;
+        }
+        this.c = context;
+        this.d = workerParameters;
+    }
+
+    public pv0 a() {
+        tv1 tv1Var = new tv1();
+        tv1Var.kk(new IllegalStateException("Expedited WorkRequests require a ListenableWorker to provide an implementation for `getForegroundInfoAsync()`"));
+        return tv1Var;
+    }
+
+    public void c() {
+    }
+
+    public abstract tv1 d();
+
+    public final void e(int i) {
+        this.e = i;
+        c();
     }
 }

@@ -1,6 +1,6 @@
 .class public final Lod;
 .super Ld0;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
@@ -229,11 +229,11 @@
     .line 88
     .line 89
     .line 90
-    check-cast v3, Lqi;
+    check-cast v3, Lwi;
 
     .line 91
     .line 92
-    iget-boolean p0, v3, Lqi;->ll:Z
+    iget-boolean p0, v3, Lwi;->ll:Z
 
     .line 93
     .line 94
@@ -334,11 +334,11 @@
 
     .line 17
     .line 18
-    check-cast v2, Lqi;
+    check-cast v2, Lwi;
 
     .line 19
     .line 20
-    iget-boolean v0, v2, Lqi;->ll:Z
+    iget-boolean v0, v2, Lwi;->ll:Z
 
     .line 21
     .line 22
@@ -346,7 +346,7 @@
 
     .line 23
     .line 24
-    invoke-virtual {v2}, Lqi;->cancel()V
+    invoke-virtual {v2}, Lwi;->cancel()V
 
     .line 25
     .line 26
@@ -376,7 +376,7 @@
 
     .line 36
     .line 37
-    check-cast v2, Lgw1;
+    check-cast v2, Lxx1;
 
     .line 38
     .line 39

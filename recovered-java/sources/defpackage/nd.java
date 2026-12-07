@@ -2,9 +2,9 @@ package defpackage;
 
 import android.view.View;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class nd implements dc1 {
+public final class nd implements hd1 {
     public final /* synthetic */ td c;
 
     public /* synthetic */ nd(td tdVar) {
@@ -18,14 +18,14 @@ public final class nd implements dc1 {
         this.c.a(0);
     }
 
-    @Override // defpackage.dc1
-    public final ze2 e(View view, ze2 ze2Var) {
-        int iA = ze2Var.a();
+    @Override // defpackage.hd1
+    public final xg2 e(View view, xg2 xg2Var) {
+        int iA = xg2Var.a();
         td tdVar = this.c;
         tdVar.nn = iA;
-        tdVar.oo = ze2Var.b();
-        tdVar.pp = ze2Var.c();
+        tdVar.oo = xg2Var.b();
+        tdVar.pp = xg2Var.c();
         tdVar.g();
-        return ze2Var;
+        return xg2Var;
     }
 }

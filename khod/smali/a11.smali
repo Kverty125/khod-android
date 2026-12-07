@@ -1,157 +1,123 @@
-.class public final La11;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Landroid/window/OnBackAnimationCallback;
+.class public final enum La11;
+.super Ljava/lang/Enum;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# instance fields
-.field public final synthetic a:Ly01;
+# static fields
+.field public static final enum c:La11;
 
-.field public final synthetic b:Lb11;
+.field public static final enum d:La11;
+
+.field public static final synthetic e:[La11;
 
 
 # direct methods
-.method public constructor <init>(Lb11;Ly01;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 4
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, La11;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, La11;->b:Lb11;
-
-    .line 5
-    .line 6
-    iput-object p2, p0, La11;->a:Ly01;
-
-    .line 7
-    .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final onBackCancelled()V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, La11;->b:Lb11;
-
-    .line 2
-    .line 3
-    iget-object v0, v0, Lz01;->a:Landroid/window/OnBackInvokedCallback;
+    const-string v1, "TAP"
 
     .line 4
     .line 5
-    if-eqz v0, :cond_0
+    const/4 v2, 0x0
 
     .line 6
-    .line 7
-    iget-object p0, p0, La11;->a:Ly01;
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 7
     .line 8
     .line 9
-    invoke-interface {p0}, Ly01;->d()V
+    sput-object v0, La11;->c:La11;
 
     .line 10
     .line 11
+    new-instance v1, La11;
+
     .line 12
-    :cond_0
-    return-void
-.end method
-
-.method public final onBackInvoked()V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, La11;->a:Ly01;
-
-    .line 2
-    .line 3
-    invoke-interface {p0}, Ly01;->a()V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final onBackProgressed(Landroid/window/BackEvent;)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, La11;->b:Lb11;
-
-    .line 2
-    .line 3
-    iget-object v0, v0, Lz01;->a:Landroid/window/OnBackInvokedCallback;
-
-    .line 4
-    .line 5
-    if-eqz v0, :cond_0
-
-    .line 6
-    .line 7
-    new-instance v0, Ldc;
-
-    .line 8
-    .line 9
-    invoke-direct {v0, p1}, Ldc;-><init>(Landroid/window/BackEvent;)V
-
-    .line 10
-    .line 11
-    .line 12
-    iget-object p0, p0, La11;->a:Ly01;
-
     .line 13
-    .line 14
-    invoke-interface {p0, v0}, Ly01;->b(Ldc;)V
+    const-string v2, "CORRECTED"
 
+    .line 14
     .line 15
+    const/4 v3, 0x1
+
     .line 16
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 17
-    :cond_0
+    .line 18
+    .line 19
+    sput-object v1, La11;->d:La11;
+
+    .line 20
+    .line 21
+    filled-new-array {v0, v1}, [La11;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v0
+
+    .line 25
+    sput-object v0, La11;->e:[La11;
+
+    .line 26
+    .line 27
+    invoke-static {v0}, Lr40;->qq([Ljava/lang/Enum;)Lhd0;
+
+    .line 28
+    .line 29
+    .line 30
     return-void
 .end method
 
-.method public final onBackStarted(Landroid/window/BackEvent;)V
+.method public static valueOf(Ljava/lang/String;)La11;
     .locals 1
 
     .line 1
-    iget-object v0, p0, La11;->b:Lb11;
+    const-class v0, La11;
 
     .line 2
     .line 3
-    iget-object v0, v0, Lz01;->a:Landroid/window/OnBackInvokedCallback;
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
     .line 4
     .line 5
-    if-eqz v0, :cond_0
-
     .line 6
+    move-result-object p0
+
     .line 7
-    new-instance v0, Ldc;
+    check-cast p0, La11;
 
     .line 8
     .line 9
-    invoke-direct {v0, p1}, Ldc;-><init>(Landroid/window/BackEvent;)V
+    return-object p0
+.end method
 
-    .line 10
-    .line 11
-    .line 12
-    iget-object p0, p0, La11;->a:Ly01;
+.method public static values()[La11;
+    .locals 1
 
-    .line 13
-    .line 14
-    invoke-interface {p0, v0}, Ly01;->c(Ldc;)V
+    .line 1
+    sget-object v0, La11;->e:[La11;
 
-    .line 15
-    .line 16
-    .line 17
-    :cond_0
-    return-void
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [La11;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

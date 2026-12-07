@@ -4,12 +4,12 @@ import android.view.MotionEvent;
 import android.view.View;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import com.google.android.material.behavior.SwipeDismissBehavior;
+import defpackage.a42;
 import defpackage.ag;
-import defpackage.c22;
 import defpackage.pd;
 import defpackage.sd;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public class BaseTransientBottomBar$Behavior extends SwipeDismissBehavior<View> {
     public final ag ii;
@@ -22,17 +22,17 @@ public class BaseTransientBottomBar$Behavior extends SwipeDismissBehavior<View> 
         this.ii = agVar;
     }
 
-    @Override // com.google.android.material.behavior.SwipeDismissBehavior, defpackage.u10
+    @Override // com.google.android.material.behavior.SwipeDismissBehavior, defpackage.c20
     public final boolean jj(CoordinatorLayout coordinatorLayout, View view, MotionEvent motionEvent) {
         ag agVar = this.ii;
         agVar.getClass();
         int actionMasked = motionEvent.getActionMasked();
         if (actionMasked != 0) {
             if (actionMasked == 1 || actionMasked == 3) {
-                c22.mm().yy((pd) agVar.d);
+                a42.mm().yy((pd) agVar.d);
             }
         } else if (coordinatorLayout.nn(view, (int) motionEvent.getX(), (int) motionEvent.getY())) {
-            c22.mm().vv((pd) agVar.d);
+            a42.mm().vv((pd) agVar.d);
         }
         return super.jj(coordinatorLayout, view, motionEvent);
     }

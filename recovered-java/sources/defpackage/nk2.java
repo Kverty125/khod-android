@@ -1,80 +1,51 @@
 package defpackage;
 
-import java.util.ListIterator;
+import android.os.Bundle;
+import android.os.IInterface;
+import java.util.Objects;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class nk2 extends gi2 implements ListIterator {
-    public final int d;
-    public int e;
-    public final uk2 f;
+public final class nk2 extends hk2 implements IInterface {
+    public final z42 b;
+    public final /* synthetic */ pk2 c;
+    public final /* synthetic */ byte d;
+    public final bl2 e;
+    public final /* synthetic */ pk2 f;
+
+    /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
+    public nk2(pk2 pk2Var, z42 z42Var, byte b) {
+        this(pk2Var, z42Var, (char) 0);
+        this.d = b;
+        switch (b) {
+            case 1:
+                Objects.requireNonNull(pk2Var);
+                this.f = pk2Var;
+                this(pk2Var, z42Var, (char) 0);
+                this.e = new bl2("OnWarmUpIntegrityTokenCallback");
+                break;
+            default:
+                Objects.requireNonNull(pk2Var);
+                this.f = pk2Var;
+                this.e = new bl2("OnRequestIntegrityTokenCallback");
+                break;
+        }
+    }
+
+    public final void h(Bundle bundle) {
+        this.c.e.c(this.b);
+    }
+
+    public final void ii(Bundle bundle) {
+        this.c.e.c(this.b);
+    }
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public nk2(uk2 uk2Var, int i) {
-        super((byte) 1);
-        int size = uk2Var.size();
-        if (i < 0 || i > size) {
-            e40.mm(rm1.me(i, size, "index"));
-            throw null;
-        }
-        this.d = size;
-        this.e = i;
-        this.f = uk2Var;
-    }
-
-    public final Object a(int i) {
-        return this.f.get(i);
-    }
-
-    @Override // java.util.ListIterator
-    public final void add(Object obj) {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.Iterator, java.util.ListIterator
-    public final boolean hasNext() {
-        return this.e < this.d;
-    }
-
-    @Override // java.util.ListIterator
-    public final boolean hasPrevious() {
-        return this.e > 0;
-    }
-
-    @Override // java.util.Iterator, java.util.ListIterator
-    public final Object next() {
-        if (!hasNext()) {
-            e40.kk();
-            return null;
-        }
-        int i = this.e;
-        this.e = i + 1;
-        return a(i);
-    }
-
-    @Override // java.util.ListIterator
-    public final int nextIndex() {
-        return this.e;
-    }
-
-    @Override // java.util.ListIterator
-    public final Object previous() {
-        if (!hasPrevious()) {
-            e40.kk();
-            return null;
-        }
-        int i = this.e - 1;
-        this.e = i;
-        return a(i);
-    }
-
-    @Override // java.util.ListIterator
-    public final int previousIndex() {
-        return this.e - 1;
-    }
-
-    @Override // java.util.ListIterator
-    public final void set(Object obj) {
-        throw new UnsupportedOperationException();
+    public nk2(pk2 pk2Var, z42 z42Var, char c) {
+        super((byte) 0);
+        Objects.requireNonNull(pk2Var);
+        this.c = pk2Var;
+        attachInterface(this, "com.google.android.play.core.integrity.protocol.IExpressIntegrityServiceCallback");
+        this.b = z42Var;
     }
 }

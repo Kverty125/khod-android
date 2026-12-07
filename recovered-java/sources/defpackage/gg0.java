@@ -1,37 +1,23 @@
 package defpackage;
 
-import java.io.File;
+import android.os.SystemClock;
+import com.chess.assistant.play.FeedbackStudyActivity;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class gg0 extends fg0 {
-    public boolean b;
-    public File[] c;
-    public int d;
-    public boolean e;
+public final /* synthetic */ class gg0 implements gk0 {
+    public final /* synthetic */ int c;
+    public final /* synthetic */ FeedbackStudyActivity d;
+    public final /* synthetic */ long e;
 
-    @Override // defpackage.kg0
-    public final File a() {
-        boolean z = this.e;
-        File file = this.a;
-        if (!z && this.c == null) {
-            File[] fileArrListFiles = file.listFiles();
-            this.c = fileArrListFiles;
-            if (fileArrListFiles == null) {
-                this.e = true;
-            }
-        }
-        File[] fileArr = this.c;
-        if (fileArr == null || this.d >= fileArr.length) {
-            if (this.b) {
-                return null;
-            }
-            this.b = true;
-            return file;
-        }
-        fileArr.getClass();
-        int i = this.d;
-        this.d = i + 1;
-        return fileArr[i];
+    public /* synthetic */ gg0(int i, FeedbackStudyActivity feedbackStudyActivity, long j) {
+        this.c = i;
+        this.d = feedbackStudyActivity;
+        this.e = j;
+    }
+
+    @Override // defpackage.gk0
+    public final Object a() {
+        return Boolean.valueOf(this.c == this.d.a3 && SystemClock.elapsedRealtime() - this.e < 12000);
     }
 }

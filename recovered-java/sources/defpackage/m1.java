@@ -3,22 +3,22 @@ package defpackage;
 import android.graphics.RectF;
 import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class m1 implements b20 {
-    public final b20 a;
+public final class m1 implements j20 {
+    public final j20 a;
     public final float b;
 
-    public m1(float f, b20 b20Var) {
-        while (b20Var instanceof m1) {
-            b20Var = ((m1) b20Var).a;
-            f += ((m1) b20Var).b;
+    public m1(float f, j20 j20Var) {
+        while (j20Var instanceof m1) {
+            j20Var = ((m1) j20Var).a;
+            f += ((m1) j20Var).b;
         }
-        this.a = b20Var;
+        this.a = j20Var;
         this.b = f;
     }
 
-    @Override // defpackage.b20
+    @Override // defpackage.j20
     public final float a(RectF rectF) {
         return Math.max(0.0f, this.a.a(rectF) + this.b);
     }

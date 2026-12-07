@@ -1,6 +1,6 @@
 .class public final synthetic Ln1;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -67,15 +67,15 @@
 
     .line 7
     :pswitch_0
-    sget-boolean p0, Lcom/chess/assistant/CaptureService;->y5:Z
+    sget-boolean p0, Lcom/chess/assistant/CaptureService;->M5:Z
 
     .line 8
     .line 9
-    sget-object p0, Lcom/chess/assistant/ChessAccessibilityService;->c3:Lcom/chess/assistant/ChessAccessibilityService;
+    sget-object p0, Lcom/chess/assistant/ChessAccessibilityService;->d2:Lcom/chess/assistant/ChessAccessibilityService;
 
     .line 10
     .line 11
-    invoke-static {}, Luq1;->to()V
+    invoke-static {}, Lks1;->g1()V
 
     .line 12
     .line 13
@@ -84,22 +84,22 @@
 
     .line 15
     :pswitch_1
-    sget-boolean p0, Lcom/chess/assistant/CaptureService;->y5:Z
+    sget-boolean p0, Lcom/chess/assistant/CaptureService;->M5:Z
 
     .line 16
     .line 17
-    sget-object p0, Lcom/chess/assistant/ChessAccessibilityService;->c3:Lcom/chess/assistant/ChessAccessibilityService;
+    sget-object p0, Lcom/chess/assistant/ChessAccessibilityService;->d2:Lcom/chess/assistant/ChessAccessibilityService;
 
     .line 18
     .line 19
     const/4 p0, 0x0
 
     .line 20
-    sput-boolean p0, Lcom/chess/assistant/ChessAccessibilityService;->d1:Z
+    sput-boolean p0, Lcom/chess/assistant/ChessAccessibilityService;->e0:Z
 
     .line 21
     .line 22
-    sget-object p0, Lcom/chess/assistant/ChessAccessibilityService;->c3:Lcom/chess/assistant/ChessAccessibilityService;
+    sget-object p0, Lcom/chess/assistant/ChessAccessibilityService;->d2:Lcom/chess/assistant/ChessAccessibilityService;
 
     .line 23
     .line 24
@@ -119,7 +119,7 @@
 
     .line 31
     .line 32
-    sget-boolean v1, Lcom/chess/assistant/ChessAccessibilityService;->d1:Z
+    sget-boolean v1, Lcom/chess/assistant/ChessAccessibilityService;->e0:Z
 
     .line 33
     .line 34

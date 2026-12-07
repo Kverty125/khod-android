@@ -1,21 +1,21 @@
 .class public final synthetic Lbb1;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
-.implements Lfk0;
+.implements Lrk0;
 
 
 # instance fields
 .field public final synthetic c:B
 
-.field public final synthetic d:Landroid/content/SharedPreferences;
+.field public final synthetic d:Lbd1;
 
-.field public final synthetic e:Z
+.field public final synthetic e:Lvl0;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroid/content/SharedPreferences;ZB)V
+.method public synthetic constructor <init>(Lbd1;Lvl0;B)V
     .locals 0
 
     .line 1
@@ -23,11 +23,11 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lbb1;->d:Landroid/content/SharedPreferences;
+    iput-object p1, p0, Lbb1;->d:Lbd1;
 
     .line 4
     .line 5
-    iput-boolean p2, p0, Lbb1;->e:Z
+    iput-object p2, p0, Lbb1;->e:Lvl0;
 
     .line 6
     .line 7
@@ -42,162 +42,90 @@
 
 # virtual methods
 .method public final h(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 7
+    .locals 3
 
     .line 1
     iget-byte v0, p0, Lbb1;->c:B
 
     .line 2
     .line 3
-    sget-object v1, Lda2;->a:Lda2;
+    sget-object v1, Lzb2;->a:Lzb2;
 
     .line 4
     .line 5
-    const-string v2, "0"
+    iget-object v2, p0, Lbb1;->e:Lvl0;
 
     .line 6
     .line 7
-    const-string v3, "1"
+    iget-object p0, p0, Lbb1;->d:Lbd1;
 
     .line 8
     .line 9
-    const-string v4, "resumable"
+    check-cast p1, Ljava/lang/Exception;
 
     .line 10
     .line 11
-    const-string v5, "last"
+    packed-switch v0, :pswitch_data_0
 
     .line 12
     .line 13
-    iget-boolean v6, p0, Lbb1;->e:Z
-
     .line 14
-    .line 15
-    iget-object p0, p0, Lbb1;->d:Landroid/content/SharedPreferences;
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 15
     .line 16
     .line 17
-    check-cast p1, Ljava/lang/String;
+    iget-object v0, v2, Lvl0;->b:Ljava/lang/String;
 
     .line 18
     .line 19
-    packed-switch v0, :pswitch_data_0
+    invoke-virtual {p0, p1, v0}, Lbd1;->A(Ljava/lang/Exception;Ljava/lang/String;)V
 
     .line 20
     .line 21
     .line 22
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 23
-    .line 24
-    .line 25
-    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
-
-    .line 26
-    .line 27
-    .line 28
-    move-result-object p0
-
-    .line 29
-    invoke-interface {p0, v5, p1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
-
-    .line 30
-    .line 31
-    .line 32
-    move-result-object p0
-
-    .line 33
-    if-eqz v6, :cond_0
-
-    .line 34
-    .line 35
-    move-object v2, v3
-
-    .line 36
-    :cond_0
-    invoke-virtual {v2, p1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    .line 37
-    .line 38
-    .line 39
-    move-result-object p1
-
-    .line 40
-    invoke-interface {p0, v4, p1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
-
-    .line 41
-    .line 42
-    .line 43
-    move-result-object p0
-
-    .line 44
-    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
-
-    .line 45
-    .line 46
-    .line 47
     return-object v1
 
-    .line 48
+    .line 23
     :pswitch_0
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    .line 49
-    .line 50
-    .line 51
-    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+    .line 24
+    .line 25
+    .line 26
+    iget-object v0, v2, Lvl0;->b:Ljava/lang/String;
 
-    .line 52
-    .line 53
-    .line 54
-    move-result-object p0
+    .line 27
+    .line 28
+    invoke-virtual {p0, p1, v0}, Lbd1;->A(Ljava/lang/Exception;Ljava/lang/String;)V
 
-    .line 55
-    invoke-interface {p0, v5, p1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
-
-    .line 56
-    .line 57
-    .line 58
-    move-result-object p0
-
-    .line 59
-    if-eqz v6, :cond_1
-
-    .line 60
-    .line 61
-    move-object v2, v3
-
-    .line 62
-    :cond_1
-    invoke-virtual {v2, p1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    .line 63
-    .line 64
-    .line 65
-    move-result-object p1
-
-    .line 66
-    invoke-interface {p0, v4, p1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
-
-    .line 67
-    .line 68
-    .line 69
-    move-result-object p0
-
-    .line 70
-    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
-
-    .line 71
-    .line 72
-    .line 73
+    .line 29
+    .line 30
+    .line 31
     return-object v1
 
-    .line 74
-    nop
+    .line 32
+    :pswitch_1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    .line 75
+    .line 33
+    .line 34
+    .line 35
+    iget-object v0, v2, Lvl0;->b:Ljava/lang/String;
+
+    .line 36
+    .line 37
+    invoke-virtual {p0, p1, v0}, Lbd1;->A(Ljava/lang/Exception;Ljava/lang/String;)V
+
+    .line 38
+    .line 39
+    .line 40
+    return-object v1
+
+    .line 41
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

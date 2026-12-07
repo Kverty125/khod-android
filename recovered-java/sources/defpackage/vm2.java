@@ -1,45 +1,53 @@
 package defpackage;
 
-import java.lang.reflect.Field;
-import java.security.PrivilegedExceptionAction;
-import sun.misc.Unsafe;
+import java.util.Objects;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class vm2 implements PrivilegedExceptionAction {
-    public final /* synthetic */ byte a;
+public final class vm2 extends tm2 {
+    public static final vm2 ii = new vm2(0, new Object[0]);
+    public final transient Object[] g;
+    public final transient int h;
 
-    @Override // java.security.PrivilegedExceptionAction
-    public final Object run() throws IllegalAccessException {
-        int i = 0;
-        switch (this.a) {
-            case 0:
-                Unsafe unsafe = sm2.h;
-                Field[] declaredFields = Unsafe.class.getDeclaredFields();
-                int length = declaredFields.length;
-                while (i < length) {
-                    Field field = declaredFields[i];
-                    field.setAccessible(true);
-                    Object obj = field.get(null);
-                    if (Unsafe.class.isInstance(obj)) {
-                        return (Unsafe) Unsafe.class.cast(obj);
-                    }
-                    i++;
-                }
-                throw new NoSuchFieldError("the Unsafe");
-            default:
-                Field[] declaredFields2 = Unsafe.class.getDeclaredFields();
-                int length2 = declaredFields2.length;
-                while (i < length2) {
-                    Field field2 = declaredFields2[i];
-                    field2.setAccessible(true);
-                    Object obj2 = field2.get(null);
-                    if (Unsafe.class.isInstance(obj2)) {
-                        return (Unsafe) Unsafe.class.cast(obj2);
-                    }
-                    i++;
-                }
-                return null;
-        }
+    public vm2(int i, Object[] objArr) {
+        super((byte) 1);
+        this.g = objArr;
+        this.h = i;
+    }
+
+    @Override // defpackage.yj2
+    public final Object[] f() {
+        return this.g;
+    }
+
+    @Override // defpackage.yj2
+    public final int g() {
+        return 0;
+    }
+
+    @Override // java.util.List
+    public final Object get(int i) {
+        wr.h1(i, this.h);
+        Object obj = this.g[i];
+        Objects.requireNonNull(obj);
+        return obj;
+    }
+
+    @Override // defpackage.yj2
+    public final int h() {
+        return this.h;
+    }
+
+    @Override // defpackage.tm2, defpackage.yj2
+    public final int ii(Object[] objArr) {
+        Object[] objArr2 = this.g;
+        int i = this.h;
+        System.arraycopy(objArr2, 0, objArr, 0, i);
+        return i;
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final int size() {
+        return this.h;
     }
 }

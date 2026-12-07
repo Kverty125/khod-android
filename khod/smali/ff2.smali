@@ -1,105 +1,47 @@
 .class public abstract Lff2;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # static fields
-.field public static final synthetic a:I
+.field public static a:Z
+
+.field public static b:Ljava/lang/reflect/Method;
+
+.field public static final c:Z
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 1
+    .locals 2
 
     .line 1
-    const-string v0, "WorkConstraintsTracker"
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 2
     .line 3
-    invoke-static {v0}, Lix0;->d(Ljava/lang/String;)Ljava/lang/String;
+    const/16 v1, 0x1b
 
     .line 4
     .line 5
-    .line 6
-    return-void
-.end method
+    if-lt v0, v1, :cond_0
 
-.method public static final a(Lsb1;Lwf2;Lld0;Lnc1;)Lzq0;
-    .locals 7
-
-    .line 1
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 5
     .line 6
     .line 7
-    invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    const/4 v0, 0x1
 
     .line 8
+    goto :goto_0
+
     .line 9
+    :cond_0
+    const/4 v0, 0x0
+
     .line 10
-    new-instance v0, Lzq0;
+    :goto_0
+    sput-boolean v0, Lff2;->c:Z
 
     .line 11
     .line 12
-    invoke-direct {v0}, Lzq0;-><init>()V
-
-    .line 13
-    .line 14
-    .line 15
-    invoke-static {p2, v0}, Ljq0;->vv(Lc20;Le20;)Le20;
-
-    .line 16
-    .line 17
-    .line 18
-    move-result-object p2
-
-    .line 19
-    invoke-static {p2}, Lf92;->a(Le20;)Lk10;
-
-    .line 20
-    .line 21
-    .line 22
-    move-result-object p2
-
-    .line 23
-    new-instance v1, Lqc;
-
-    .line 24
-    .line 25
-    const/16 v6, 0xe
-
-    .line 26
-    .line 27
-    const/4 v5, 0x0
-
-    .line 28
-    move-object v2, p0
-
-    .line 29
-    move-object v3, p1
-
-    .line 30
-    move-object v4, p3
-
-    .line 31
-    invoke-direct/range {v1 .. v6}, Lqc;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Lm10;B)V
-
-    .line 32
-    .line 33
-    .line 34
-    const/4 p0, 0x3
-
-    .line 35
-    invoke-static {p2, v5, v1, p0}, Lsh2;->b1(Ln20;Li20;Ljk0;I)Lhx1;
-
-    .line 36
-    .line 37
-    .line 38
-    return-object v0
+    return-void
 .end method

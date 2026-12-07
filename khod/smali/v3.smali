@@ -1,6 +1,6 @@
 .class public final Lv3;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # static fields
@@ -8,7 +8,7 @@
 
 
 # instance fields
-.field public final a:Lwv1;
+.field public final a:Lnx1;
 
 .field public final b:Ljava/util/ArrayList;
 
@@ -16,13 +16,13 @@
 
 .field public final d:Ly;
 
-.field public final e:Lv50;
+.field public final e:Lc60;
 
 .field public f:Z
 
 .field public g:F
 
-.field public h:Lzf2;
+.field public h:Lxh2;
 
 
 # direct methods
@@ -46,7 +46,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lv50;)V
+.method public constructor <init>(Lc60;)V
     .locals 3
 
     .line 1
@@ -55,19 +55,19 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lwv1;
+    new-instance v0, Lnx1;
 
     .line 5
     .line 6
     const/4 v1, 0x0
 
     .line 7
-    invoke-direct {v0, v1}, Lwv1;-><init>(I)V
+    invoke-direct {v0, v1}, Lnx1;-><init>(I)V
 
     .line 8
     .line 9
     .line 10
-    iput-object v0, p0, Lv3;->a:Lwv1;
+    iput-object v0, p0, Lv3;->a:Lnx1;
 
     .line 11
     .line 12
@@ -128,7 +128,7 @@
 
     .line 40
     .line 41
-    iput-object p1, p0, Lv3;->e:Lv50;
+    iput-object p1, p0, Lv3;->e:Lc60;
 
     .line 42
     .line 43
@@ -159,19 +159,19 @@
 
     .line 10
     .line 11
-    new-instance v2, Lv50;
+    new-instance v2, Lc60;
 
     .line 12
     .line 13
     const/4 v3, 0x2
 
     .line 14
-    invoke-direct {v2, v3}, Lv50;-><init>(B)V
+    invoke-direct {v2, v3}, Lc60;-><init>(B)V
 
     .line 15
     .line 16
     .line 17
-    invoke-direct {v1, v2}, Lv3;-><init>(Lv50;)V
+    invoke-direct {v1, v2}, Lv3;-><init>(Lc60;)V
 
     .line 18
     .line 19

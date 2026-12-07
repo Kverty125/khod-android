@@ -12,19 +12,19 @@ import java.util.concurrent.locks.LockSupport;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class tt implements av0 {
+public abstract class tt implements pv0 {
     public static final boolean f = Boolean.parseBoolean(System.getProperty("guava.concurrent.generate_cancellation_cause", "false"));
     public static final Logger g = Logger.getLogger(tt.class.getName());
-    public static final iq0 h;
+    public static final yq0 h;
     public static final Object ii;
     public volatile Object c;
     public volatile oo d;
     public volatile ss e;
 
     static {
-        iq0 rrVar;
+        yq0 rrVar;
         try {
             rrVar = new pp(AtomicReferenceFieldUpdater.newUpdater(ss.class, Thread.class, "a"), AtomicReferenceFieldUpdater.newUpdater(ss.class, ss.class, "b"), AtomicReferenceFieldUpdater.newUpdater(tt.class, ss.class, "e"), AtomicReferenceFieldUpdater.newUpdater(tt.class, oo.class, "d"), AtomicReferenceFieldUpdater.newUpdater(tt.class, Object.class, "c"));
             th = null;
@@ -45,7 +45,7 @@ public abstract class tt implements av0 {
         oo ooVar3 = null;
         while (true) {
             ss ssVar = ttVar.e;
-            if (h.h(ttVar, ssVar, ss.c)) {
+            if (h.d(ttVar, ssVar, ss.c)) {
                 while (ssVar != null) {
                     Thread thread = ssVar.a;
                     if (thread != null) {
@@ -56,7 +56,7 @@ public abstract class tt implements av0 {
                 }
                 do {
                     ooVar = ttVar.d;
-                } while (!h.f(ttVar, ooVar, oo.d));
+                } while (!h.b(ttVar, ooVar, oo.d));
                 while (true) {
                     ooVar2 = ooVar3;
                     ooVar3 = ooVar;
@@ -73,7 +73,7 @@ public abstract class tt implements av0 {
                         qq qqVar = (qq) runnable;
                         ttVar = qqVar.c;
                         if (ttVar.c == qqVar) {
-                            if (h.g(ttVar, qqVar, g(qqVar.d))) {
+                            if (h.c(ttVar, qqVar, g(qqVar.d))) {
                             }
                         } else {
                             continue;
@@ -112,10 +112,10 @@ public abstract class tt implements av0 {
         return obj;
     }
 
-    public static Object g(av0 av0Var) {
+    public static Object g(pv0 pv0Var) {
         Object obj;
-        if (av0Var instanceof tt) {
-            Object obj2 = ((tt) av0Var).c;
+        if (pv0Var instanceof tt) {
+            Object obj2 = ((tt) pv0Var).c;
             if (!(obj2 instanceof ll)) {
                 return obj2;
             }
@@ -125,7 +125,7 @@ public abstract class tt implements av0 {
             }
             return obj2;
         }
-        boolean zIsCancelled = av0Var.isCancelled();
+        boolean zIsCancelled = pv0Var.isCancelled();
         boolean z = true;
         if ((!f) && zIsCancelled) {
             return ll.d;
@@ -134,7 +134,7 @@ public abstract class tt implements av0 {
         while (true) {
             try {
                 try {
-                    obj = av0Var.get();
+                    obj = pv0Var.get();
                     break;
                 } catch (InterruptedException unused) {
                     z2 = z;
@@ -148,7 +148,7 @@ public abstract class tt implements av0 {
                 if (zIsCancelled) {
                     return new ll(false, e);
                 }
-                return new nn(new IllegalArgumentException("get() threw CancellationException, despite reporting isCancelled() == false: " + av0Var, e));
+                return new nn(new IllegalArgumentException("get() threw CancellationException, despite reporting isCancelled() == false: " + pv0Var, e));
             } catch (ExecutionException e2) {
                 return new nn(e2.getCause());
             } catch (Throwable th2) {
@@ -161,7 +161,7 @@ public abstract class tt implements av0 {
         return obj == null ? ii : obj;
     }
 
-    @Override // defpackage.av0
+    @Override // defpackage.pv0
     public final void a(Runnable runnable, Executor executor) {
         executor.getClass();
         oo ooVar = this.d;
@@ -170,7 +170,7 @@ public abstract class tt implements av0 {
             oo ooVar3 = new oo(runnable, executor);
             do {
                 ooVar3.c = ooVar;
-                if (h.f(this, ooVar, ooVar3)) {
+                if (h.b(this, ooVar, ooVar3)) {
                     return;
                 } else {
                     ooVar = this.d;
@@ -233,17 +233,17 @@ public abstract class tt implements av0 {
         }
         boolean z2 = false;
         while (true) {
-            if (h.g(this, obj, llVar)) {
+            if (h.c(this, obj, llVar)) {
                 d(this);
                 if (!(obj instanceof qq)) {
                     break;
                 }
-                av0 av0Var = ((qq) obj).d;
-                if (!(av0Var instanceof tt)) {
-                    av0Var.cancel(z);
+                pv0 pv0Var = ((qq) obj).d;
+                if (!(pv0Var instanceof tt)) {
+                    pv0Var.cancel(z);
                     break;
                 }
-                this = (tt) av0Var;
+                this = (tt) pv0Var;
                 obj = this.c;
                 if (!(obj == null) && !(obj instanceof qq)) {
                     break;
@@ -278,9 +278,9 @@ public abstract class tt implements av0 {
                 ss ssVar3 = new ss();
                 z = true;
                 while (true) {
-                    iq0 iq0Var = h;
-                    iq0Var.a2(ssVar3, ssVar2);
-                    if (iq0Var.h(this, ssVar2, ssVar3)) {
+                    yq0 yq0Var = h;
+                    yq0Var.a0(ssVar3, ssVar2);
+                    if (yq0Var.d(this, ssVar2, ssVar3)) {
                         do {
                             LockSupport.parkNanos(this, nanos);
                             if (Thread.interrupted()) {
@@ -340,7 +340,7 @@ public abstract class tt implements av0 {
         if (isDone()) {
             throw new TimeoutException(strConcat.concat(" but future completed as timeout expired"));
         }
-        throw new TimeoutException(ow1.oo(strConcat, " for ", string));
+        throw new TimeoutException(fy1.mm(strConcat, " for ", string));
     }
 
     /* JADX WARN: Multi-variable type inference failed */
@@ -348,8 +348,8 @@ public abstract class tt implements av0 {
         Object obj = this.c;
         if (obj instanceof qq) {
             StringBuilder sb = new StringBuilder("setFuture=[");
-            av0 av0Var = ((qq) obj).d;
-            return ow1.rr(sb, av0Var == this ? "this future" : String.valueOf(av0Var), "]");
+            pv0 pv0Var = ((qq) obj).d;
+            return fy1.pp(sb, pv0Var == this ? "this future" : String.valueOf(pv0Var), "]");
         }
         if (!(this instanceof ScheduledFuture)) {
             return null;
@@ -371,7 +371,7 @@ public abstract class tt implements av0 {
                         ssVar3.b = ssVar4;
                         if (ssVar3.a == null) {
                         }
-                    } else if (h.h(this, ssVar2, ssVar4)) {
+                    } else if (h.d(this, ssVar2, ssVar4)) {
                     }
                     ssVar2 = ssVar4;
                 }
@@ -434,9 +434,9 @@ public abstract class tt implements av0 {
             if (ssVar2 != ssVar) {
                 ss ssVar3 = new ss();
                 do {
-                    iq0 iq0Var = h;
-                    iq0Var.a2(ssVar3, ssVar2);
-                    if (iq0Var.h(this, ssVar2, ssVar3)) {
+                    yq0 yq0Var = h;
+                    yq0Var.a0(ssVar3, ssVar2);
+                    if (yq0Var.d(this, ssVar2, ssVar3)) {
                         do {
                             LockSupport.park(this);
                             if (!Thread.interrupted()) {

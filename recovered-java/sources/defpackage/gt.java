@@ -1,58 +1,122 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import android.database.Cursor;
+import android.database.sqlite.SQLiteDatabase;
+import android.view.View;
+import android.widget.LinearLayout;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.ListIterator;
+import java.util.Map;
+import java.util.Set;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class gt {
-    public final int a;
-    public final int b;
-    public final Character c;
-    public final boolean d;
+public final /* synthetic */ class gt implements i0, ts1, n32 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ Object d;
+    public final /* synthetic */ Object e;
 
-    public gt(int i, int i2, Character ch, boolean z) {
-        this.a = i;
-        this.b = i2;
-        this.c = ch;
-        this.d = z;
+    public /* synthetic */ gt(Object obj, Object obj2, byte b) {
+        this.c = b;
+        this.d = obj;
+        this.e = obj2;
     }
 
-    public final String a() {
-        String strValueOf;
-        String strC0 = oy.c0(this.a);
-        String strC1 = oy.c0(this.b);
-        Character ch = this.c;
-        if (ch == null || (strValueOf = String.valueOf(ch.charValue())) == null) {
-            strValueOf = "";
+    @Override // defpackage.ts1
+    public final Object apply(Object obj) {
+        vs1 vs1Var = (vs1) this.d;
+        bc bcVar = (bc) this.e;
+        SQLiteDatabase sQLiteDatabase = (SQLiteDatabase) obj;
+        sb sbVar = vs1Var.f;
+        ArrayList arrayListG = vs1Var.g(sQLiteDatabase, bcVar, sbVar.b);
+        for (ol1 ol1Var : ol1.values()) {
+            if (ol1Var != bcVar.c) {
+                int size = sbVar.b - arrayListG.size();
+                if (size <= 0) {
+                    break;
+                }
+                ph2 ph2VarA = bc.a();
+                ph2VarA.g3(bcVar.a);
+                if (ol1Var == null) {
+                    m40.ss("Null priority");
+                    return null;
+                }
+                ph2VarA.f = ol1Var;
+                ph2VarA.e = bcVar.b;
+                arrayListG.addAll(vs1Var.g(sQLiteDatabase, ph2VarA.nn(), size));
+            }
         }
-        return ow1.oo(strC0, strC1, strValueOf);
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+        HashMap map = new HashMap();
+        StringBuilder sb = new StringBuilder("event_id IN (");
+        for (int i = 0; i < arrayListG.size(); i++) {
+            sb.append(((yb) arrayListG.get(i)).a);
+            if (i < arrayListG.size() - 1) {
+                sb.append(',');
+            }
         }
-        if (!(obj instanceof gt)) {
-            return false;
+        sb.append(')');
+        Cursor cursorQuery = sQLiteDatabase.query("event_metadata", new String[]{"event_id", "name", "value"}, sb.toString(), null, null, null, null);
+        while (cursorQuery.moveToNext()) {
+            try {
+                long j = cursorQuery.getLong(0);
+                Set hashSet = (Set) map.get(Long.valueOf(j));
+                if (hashSet == null) {
+                    hashSet = new HashSet();
+                    map.put(Long.valueOf(j), hashSet);
+                }
+                hashSet.add(new us1(cursorQuery.getString(1), cursorQuery.getString(2)));
+            } catch (Throwable th) {
+                cursorQuery.close();
+                throw th;
+            }
         }
-        gt gtVar = (gt) obj;
-        return this.a == gtVar.a && this.b == gtVar.b && jq0.b(this.c, gtVar.c) && this.d == gtVar.d;
+        cursorQuery.close();
+        ListIterator listIterator = arrayListG.listIterator();
+        while (listIterator.hasNext()) {
+            yb ybVar = (yb) listIterator.next();
+            long j2 = ybVar.a;
+            if (map.containsKey(Long.valueOf(j2))) {
+                p5 p5VarC = ybVar.c.c();
+                for (us1 us1Var : (Set) map.get(Long.valueOf(j2))) {
+                    p5VarC.a(us1Var.a, us1Var.b);
+                }
+                listIterator.set(new yb(j2, ybVar.b, p5VarC.c()));
+            }
+        }
+        return arrayListG;
     }
 
-    public final int hashCode() {
-        int iD = in0.d(this.b, Integer.hashCode(this.a) * 31, 31);
-        Character ch = this.c;
-        return Boolean.hashCode(this.d) + ((iD + (ch == null ? 0 : ch.hashCode())) * 31);
+    @Override // defpackage.i0
+    public final boolean c(View view) {
+        ft ftVar = (ft) this.d;
+        LinearLayout linearLayout = (LinearLayout) this.e;
+        view.getClass();
+        ftVar.onClick(linearLayout);
+        return true;
     }
 
-    public final String toString() {
-        StringBuilder sbRr = in0.rr("Chess960Move(from=", this.a, ", to=", this.b, ", promotion=");
-        sbRr.append(this.c);
-        sbRr.append(", castle=");
-        sbRr.append(this.d);
-        sbRr.append(")");
-        return sbRr.toString();
-    }
-
-    public /* synthetic */ gt(int i, int i2, Character ch, int i3) {
-        this(i, i2, (i3 & 4) != 0 ? null : ch, false);
+    @Override // defpackage.n32
+    public final Object d() {
+        byte b = this.c;
+        Object obj = this.e;
+        sl slVar = (sl) this.d;
+        switch (b) {
+            case 2:
+                Iterable iterable = (Iterable) obj;
+                vs1 vs1Var = (vs1) slVar.c;
+                vs1Var.getClass();
+                if (iterable.iterator().hasNext()) {
+                    vs1Var.a().compileStatement("DELETE FROM events WHERE _id in ".concat(vs1.mm(iterable))).execute();
+                }
+                break;
+            default:
+                for (Map.Entry entry : ((HashMap) obj).entrySet()) {
+                    ((vs1) slVar.ii).h(((Integer) entry.getValue()).intValue(), sx0.ii, (String) entry.getKey());
+                }
+                break;
+        }
+        return null;
     }
 }

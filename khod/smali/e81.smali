@@ -1,20 +1,31 @@
-.class public abstract Le81;
+.class public final Le81;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+
+# instance fields
+.field public final a:[J
+
+.field public final b:[I
 
 
 # direct methods
-.method public static a(Landroid/app/Notification$Action$Builder;)V
-    .locals 1
+.method public constructor <init>([J[I)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-virtual {p0, v0}, Landroid/app/Notification$Action$Builder;->setAuthenticationRequired(Z)Landroid/app/Notification$Action$Builder;
-
     .line 3
     .line 4
+    iput-object p1, p0, Le81;->a:[J
+
     .line 5
+    .line 6
+    iput-object p2, p0, Le81;->b:[I
+
+    .line 7
+    .line 8
     return-void
 .end method

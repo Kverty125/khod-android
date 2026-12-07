@@ -1,27 +1,54 @@
 package defpackage;
 
-import java.util.List;
+import com.aero.khod.R;
+import com.chess.assistant.MainActivity;
+import com.google.android.material.bottomsheet.BottomSheetBehavior;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class yz0 {
-    public final List a;
-    public final ub0 b;
-    public final String c;
-    public final String d;
-    public final Double e;
-    public final boolean f;
-    public final ng g;
-    public final long h;
+public final class yz0 extends id1 {
+    public final /* synthetic */ byte d;
+    public final /* synthetic */ MainActivity e;
 
-    public yz0(List list, ub0 ub0Var, String str, String str2, Double d, boolean z, ng ngVar, long j) {
-        this.a = list;
-        this.b = ub0Var;
-        this.c = str;
-        this.d = str2;
-        this.e = d;
-        this.f = z;
-        this.g = ngVar;
-        this.h = j;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ yz0(MainActivity mainActivity, byte b) {
+        super(false);
+        this.d = b;
+        this.e = mainActivity;
+    }
+
+    @Override // defpackage.id1
+    public final void a() {
+        byte b = this.d;
+        MainActivity mainActivity = this.e;
+        switch (b) {
+            case 0:
+                BottomSheetBehavior bottomSheetBehavior = mainActivity.c1;
+                if (bottomSheetBehavior == null) {
+                    yq0.d2("sheetBehavior");
+                    throw null;
+                }
+                if (bottomSheetBehavior.d3 != 4) {
+                    bottomSheetBehavior.c2(4);
+                    return;
+                }
+                bd1 bd1Var = mainActivity.C;
+                if (bd1Var == null || bd1Var.rr == null || bd1Var.f1() == zh.GAME) {
+                    mainActivity.g1().uu.ll(mainActivity.r() == fl0.e ? R.id.btnGameDraughts : R.id.btnGameChess, true);
+                    return;
+                } else {
+                    bd1Var.d2();
+                    return;
+                }
+            default:
+                BottomSheetBehavior bottomSheetBehavior2 = mainActivity.c1;
+                if (bottomSheetBehavior2 != null) {
+                    bottomSheetBehavior2.c2(4);
+                    return;
+                } else {
+                    yq0.d2("sheetBehavior");
+                    throw null;
+                }
+        }
     }
 }

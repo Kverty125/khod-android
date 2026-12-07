@@ -1,27 +1,15 @@
 package defpackage;
 
-import android.content.Context;
-import android.graphics.drawable.ColorDrawable;
+import java.util.HashMap;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ym1 extends ColorDrawable {
-    public final /* synthetic */ Context a;
+public final class ym1 {
+    public final de0 a;
+    public final o32 b = new o32(new w((Object) this, (byte) 25));
+    public final HashMap c = new HashMap();
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ym1(Context context, int i) {
-        super(i);
-        this.a = context;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getIntrinsicHeight() {
-        Context context = this.a;
-        context.getClass();
-        int i = (int) ((1.0f * context.getResources().getDisplayMetrics().density) + 0.5f);
-        if (i < 1) {
-            return 1;
-        }
-        return i;
+    public ym1(de0 de0Var) {
+        this.a = de0Var;
     }
 }

@@ -1,19 +1,26 @@
 package defpackage;
 
-import android.app.Notification;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class w71 {
-    public static Notification.MessagingStyle a(Notification.MessagingStyle messagingStyle, Notification.MessagingStyle.Message message) {
-        return messagingStyle.addMessage(message);
+public final class w71 extends w00 {
+    static {
+        xx0.d("NetworkNotRoamingCtrlr");
     }
 
-    public static Notification.MessagingStyle b(CharSequence charSequence) {
-        return new Notification.MessagingStyle(charSequence);
+    @Override // defpackage.w00
+    public final int a() {
+        return 7;
     }
 
-    public static Notification.MessagingStyle c(Notification.MessagingStyle messagingStyle, CharSequence charSequence) {
-        return messagingStyle.setConversationTitle(charSequence);
+    @Override // defpackage.w00
+    public final boolean b(uh2 uh2Var) {
+        return uh2Var.jj.a == 4;
+    }
+
+    @Override // defpackage.w00
+    public final boolean c(Object obj) {
+        x71 x71Var = (x71) obj;
+        x71Var.getClass();
+        return (x71Var.a && x71Var.d) ? false : true;
     }
 }

@@ -1,17 +1,17 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class j0 {
     public final String a;
-    public final mu b;
+    public final tu b;
     public final Character c;
     public final boolean d;
     public final String e;
 
-    public j0(String str, mu muVar, Character ch, boolean z, String str2) {
+    public j0(String str, tu tuVar, Character ch, boolean z, String str2) {
         this.a = str;
-        this.b = muVar;
+        this.b = tuVar;
         this.c = ch;
         this.d = z;
         this.e = str2;
@@ -25,15 +25,15 @@ public final class j0 {
             return false;
         }
         j0 j0Var = (j0) obj;
-        return this.a.equals(j0Var.a) && this.b.equals(j0Var.b) && jq0.b(this.c, j0Var.c) && this.d == j0Var.d && jq0.b(this.e, j0Var.e);
+        return this.a.equals(j0Var.a) && this.b.equals(j0Var.b) && yq0.a(this.c, j0Var.c) && this.d == j0Var.d && yq0.a(this.e, j0Var.e);
     }
 
     public final int hashCode() {
         int iHashCode = (this.b.hashCode() + (((this.a.hashCode() * 31) + 45) * 31)) * 31;
         Character ch = this.c;
-        int iF = ow1.f((iHashCode + (ch == null ? 0 : ch.hashCode())) * 31, 31, this.d);
+        int iE = fy1.e((iHashCode + (ch == null ? 0 : ch.hashCode())) * 31, 31, this.d);
         String str = this.e;
-        return iF + (str != null ? str.hashCode() : 0);
+        return iE + (str != null ? str.hashCode() : 0);
     }
 
     public final String toString() {
@@ -46,6 +46,6 @@ public final class j0 {
         sb.append(", finished=");
         sb.append(this.d);
         sb.append(", selectedSquare=");
-        return ow1.rr(sb, this.e, ")");
+        return fy1.pp(sb, this.e, ")");
     }
 }

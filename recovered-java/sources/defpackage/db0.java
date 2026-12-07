@@ -1,45 +1,45 @@
 package defpackage;
 
-import java.util.Arrays;
+import android.app.Activity;
+import android.app.Application;
+import android.os.Bundle;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class db0 {
-    public final gb0 a;
-    public final byte[] b;
-
-    public db0(gb0 gb0Var, byte[] bArr) {
-        if (gb0Var == null) {
-            e40.ss("encoding is null");
-            throw null;
-        }
-        if (bArr == null) {
-            e40.ss("bytes is null");
-            throw null;
-        }
-        this.a = gb0Var;
-        this.b = bArr;
+public abstract class db0 implements Application.ActivityLifecycleCallbacks {
+    @Override // android.app.Application.ActivityLifecycleCallbacks
+    public void onActivityCreated(Activity activity, Bundle bundle) {
+        activity.getClass();
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof db0)) {
-            return false;
-        }
-        db0 db0Var = (db0) obj;
-        if (this.a.equals(db0Var.a)) {
-            return Arrays.equals(this.b, db0Var.b);
-        }
-        return false;
+    @Override // android.app.Application.ActivityLifecycleCallbacks
+    public void onActivityDestroyed(Activity activity) {
+        activity.getClass();
     }
 
-    public final int hashCode() {
-        return ((this.a.hashCode() ^ 1000003) * 1000003) ^ Arrays.hashCode(this.b);
+    @Override // android.app.Application.ActivityLifecycleCallbacks
+    public void onActivityPaused(Activity activity) {
+        activity.getClass();
     }
 
-    public final String toString() {
-        return "EncodedPayload{encoding=" + this.a + ", bytes=[...]}";
+    @Override // android.app.Application.ActivityLifecycleCallbacks
+    public void onActivityResumed(Activity activity) {
+        activity.getClass();
+    }
+
+    @Override // android.app.Application.ActivityLifecycleCallbacks
+    public void onActivitySaveInstanceState(Activity activity, Bundle bundle) {
+        activity.getClass();
+        bundle.getClass();
+    }
+
+    @Override // android.app.Application.ActivityLifecycleCallbacks
+    public void onActivityStarted(Activity activity) {
+        activity.getClass();
+    }
+
+    @Override // android.app.Application.ActivityLifecycleCallbacks
+    public void onActivityStopped(Activity activity) {
+        activity.getClass();
     }
 }

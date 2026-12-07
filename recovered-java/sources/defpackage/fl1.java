@@ -1,34 +1,24 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class fl1 implements hb2 {
-    public boolean a = false;
-    public boolean b = false;
-    public zf0 c;
-    public final el1 d;
+public enum fl1 {
+    /* JADX INFO: Fake field, exist only in values array */
+    EF0("off"),
+    d("bad_fen"),
+    e("terminal"),
+    f("not_forced"),
+    g("no_candidate"),
+    h("bad_in_r"),
+    ii("stage2"),
+    jj("structure"),
+    kk("mate"),
+    ll("aborted"),
+    mm("budget");
 
-    public fl1(el1 el1Var) {
-        this.d = el1Var;
-    }
+    public final String c;
 
-    @Override // defpackage.hb2
-    public final hb2 b(String str) {
-        if (this.a) {
-            throw new hb0("Cannot encode a second value in the ValueEncoderContext");
-        }
-        this.a = true;
-        this.d.e(this.c, str, this.b);
-        return this;
-    }
-
-    @Override // defpackage.hb2
-    public final hb2 c(boolean z) {
-        if (this.a) {
-            throw new hb0("Cannot encode a second value in the ValueEncoderContext");
-        }
-        this.a = true;
-        this.d.b(this.c, z ? 1 : 0, this.b);
-        return this;
+    fl1(String str) {
+        this.c = str;
     }
 }

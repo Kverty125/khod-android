@@ -1,6 +1,6 @@
 .class public Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton$ExtendedFloatingActionButtonBehavior;
-.super Lu10;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Lc20;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # annotations
@@ -9,7 +9,7 @@
         "<T:",
         "Ljava/lang/Object;",
         ">",
-        "Lu10;"
+        "Lc20;"
     }
 .end annotation
 
@@ -33,7 +33,7 @@
     .line 2
     .line 3
     .line 4
-    sget-object p0, Lmm1;->c:[I
+    sget-object p0, Lco1;->c:[I
 
     .line 5
     .line 6
@@ -87,11 +87,11 @@
     throw p0
 .end method
 
-.method public final g(Lx10;)V
+.method public final g(Lf20;)V
     .locals 0
 
     .line 1
-    iget p0, p1, Lx10;->h:I
+    iget p0, p1, Lf20;->h:I
 
     .line 2
     .line 3
@@ -103,7 +103,7 @@
 
     .line 6
     .line 7
-    iput p0, p1, Lx10;->h:I
+    iput p0, p1, Lf20;->h:I
 
     .line 8
     .line 9

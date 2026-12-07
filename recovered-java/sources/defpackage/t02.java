@@ -1,32 +1,58 @@
 package defpackage;
 
-import java.util.List;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class t02 extends n10 {
-    public boolean f;
-    public boolean g;
-    public z41 h;
-    public String ii;
-    public List jj;
-    public int kk;
-    public int ll;
-    public boolean mm;
-    public /* synthetic */ Object nn;
-    public final /* synthetic */ w02 oo;
-    public int pp;
+public final class t02 {
+    public final String a;
+    public final String b;
+    public final long c;
+    public final String d;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public t02(w02 w02Var, n10 n10Var) {
-        super(n10Var);
-        this.oo = w02Var;
+    public t02(long j, String str, String str2, String str3) {
+        str2.getClass();
+        this.a = str;
+        this.b = str2;
+        this.c = j;
+        this.d = str3;
+        if (ey.a.e(str)) {
+            int length = e02.K(str2).toString().length();
+            if (1 <= length && length < 41) {
+                for (int i = 0; i < str2.length(); i++) {
+                    if (!Character.isISOControl(str2.charAt(i))) {
+                    }
+                }
+                if (str3.length() <= 200) {
+                    return;
+                }
+            }
+            m40.qq("Bad name");
+            throw null;
+        }
+        m40.qq("Failed requirement.");
+        throw null;
     }
 
-    @Override // defpackage.gd
-    public final Object kk(Object obj) {
-        this.nn = obj;
-        this.pp |= Integer.MIN_VALUE;
-        return this.oo.f(false, this);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof t02)) {
+            return false;
+        }
+        t02 t02Var = (t02) obj;
+        return this.a.equals(t02Var.a) && yq0.a(this.b, t02Var.b) && this.c == t02Var.c && this.d.equals(t02Var.d);
+    }
+
+    public final int hashCode() {
+        return this.d.hashCode() + uj0.h(this.c, uj0.f(this.a.hashCode() * 31, 31, this.b), 31);
+    }
+
+    public final String toString() {
+        StringBuilder sbSs = uj0.ss("Student(id=", this.a, ", name=", this.b, ", createdAt=");
+        sbSs.append(this.c);
+        sbSs.append(", note=");
+        sbSs.append(this.d);
+        sbSs.append(")");
+        return sbSs.toString();
     }
 }

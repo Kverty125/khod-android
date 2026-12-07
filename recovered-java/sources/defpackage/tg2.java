@@ -1,32 +1,23 @@
 package defpackage;
 
-import java.util.List;
+import android.view.WindowInsets;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class tg2 {
-    public final zg2 a;
-    public final List b;
-    public final List c;
-    public final String d;
-    public final uj0 e;
+public final class tg2 extends sg2 {
+    public static final xg2 ss = xg2.g(WindowInsets.CONSUMED, null);
 
-    public /* synthetic */ tg2(zg2 zg2Var, List list, List list2, ea1 ea1Var, int i) {
-        this(zg2Var, list, (i & 4) != 0 ? za0.c : list2, (String) null, (i & 16) != 0 ? null : ea1Var);
+    public tg2(xg2 xg2Var, WindowInsets windowInsets) {
+        super(xg2Var, windowInsets);
     }
 
-    public final tg2 a(uj0 uj0Var) {
-        uj0 uj0Var2 = this.e;
-        return new tg2(this.a, this.b, this.c, this.d, uj0Var2 == null ? uj0Var : new r32((Object) uj0Var2, (Object) uj0Var, (byte) 4));
+    @Override // defpackage.sg2, defpackage.ng2, defpackage.ug2
+    public lq0 f(int i) {
+        return lq0.d(this.c.getInsets(wg2.a(i)));
     }
 
-    public tg2(zg2 zg2Var, List list, List list2, String str, uj0 uj0Var) {
-        list.getClass();
-        list2.getClass();
-        this.a = zg2Var;
-        this.b = list;
-        this.c = list2;
-        this.d = str;
-        this.e = uj0Var;
+    @Override // defpackage.sg2, defpackage.ng2, defpackage.ug2
+    public lq0 g(int i) {
+        return lq0.d(this.c.getInsetsIgnoringVisibility(wg2.a(i)));
     }
 }

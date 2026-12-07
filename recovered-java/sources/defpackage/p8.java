@@ -4,9 +4,9 @@ import java.util.Arrays;
 import java.util.Collection;
 import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class p8 implements Collection, nr0 {
+public final class p8 implements Collection, cs0 {
     public final Object[] c;
 
     public p8(Object[] objArr) {
@@ -112,6 +112,6 @@ public final class p8 implements Collection, nr0 {
     @Override // java.util.Collection
     public final Object[] toArray(Object[] objArr) {
         objArr.getClass();
-        return gy1.f2(this, objArr);
+        return yz1.be(this, objArr);
     }
 }

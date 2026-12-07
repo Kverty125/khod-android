@@ -1,46 +1,38 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class d60 {
-    public final int a;
-    public final int b;
-    public final int c;
-    public final int d;
-    public final String e;
-    public final String f;
-    public final String g;
+    public static final d60 c;
+    public static final d60 d;
+    public static final d60 e;
+    public static final d60 f;
+    public static final d60 g;
+    public static final /* synthetic */ d60[] h;
 
-    public d60(int i, int i2, int i3, int i4, String str, String str2, String str3) {
-        str2.getClass();
-        this.a = i;
-        this.b = i2;
-        this.c = i3;
-        this.d = i4;
-        this.e = str;
-        this.f = str2;
-        this.g = str3;
+    static {
+        d60 d60Var = new d60("GREEN", 0);
+        c = d60Var;
+        d60 d60Var2 = new d60("ORANGE", 1);
+        d = d60Var2;
+        d60 d60Var3 = new d60("YELLOW", 2);
+        e = d60Var3;
+        d60 d60Var4 = new d60("RED", 3);
+        f = d60Var4;
+        d60 d60Var5 = new d60("NEUTRAL", 4);
+        g = d60Var5;
+        d60[] d60VarArr = {d60Var, d60Var2, d60Var3, d60Var4, d60Var5};
+        h = d60VarArr;
+        r40.qq(d60VarArr);
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof d60)) {
-            return false;
-        }
-        d60 d60Var = (d60) obj;
-        return this.a == d60Var.a && this.b == d60Var.b && this.c == d60Var.c && this.d == d60Var.d && this.e.equals(d60Var.e) && jq0.b(this.f, d60Var.f) && this.g.equals(d60Var.g);
+    public static d60 valueOf(String str) {
+        return (d60) Enum.valueOf(d60.class, str);
     }
 
-    public final int hashCode() {
-        return this.g.hashCode() + in0.f(in0.f(in0.d(this.d, in0.d(this.c, in0.d(this.b, Integer.hashCode(this.a) * 31, 31), 31), 31), 31, this.e), 31, this.f);
-    }
-
-    public final String toString() {
-        StringBuilder sbRr = in0.rr("DiagNode(left=", this.a, ", top=", this.b, ", right=");
-        ow1.ww(sbRr, this.c, ", bottom=", this.d, ", cls=");
-        in0.vv(sbRr, this.e, ", label=", this.f, ", id=");
-        return ow1.rr(sbRr, this.g, ")");
+    public static d60[] values() {
+        return (d60[]) h.clone();
     }
 }

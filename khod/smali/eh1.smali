@@ -1,111 +1,110 @@
-.class public final synthetic Leh1;
+.class public final Leh1;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
-.implements Luj0;
+.implements Ljava/util/Comparator;
 
 
 # instance fields
-.field public final synthetic c:B
-
-.field public final synthetic d:Lfh1;
-
-.field public final synthetic e:Lsn;
+.field public final synthetic a:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(Lfh1;Lsn;B)V
+.method public constructor <init>(Z)V
     .locals 0
 
     .line 1
-    iput-byte p3, p0, Leh1;->c:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Leh1;->d:Lfh1;
-
     .line 4
+    iput-boolean p1, p0, Leh1;->a:Z
+
     .line 5
-    iput-object p2, p0, Leh1;->e:Lsn;
-
     .line 6
-    .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 8
-    .line 9
-    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Ljava/lang/Object;
-    .locals 3
+.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
+    .locals 2
 
     .line 1
-    iget-byte v0, p0, Leh1;->c:B
+    check-cast p1, Lze;
 
     .line 2
     .line 3
-    sget-object v1, Lda2;->a:Lda2;
+    iget-boolean p1, p1, Lze;->e:Z
 
     .line 4
     .line 5
-    iget-object v2, p0, Leh1;->e:Lsn;
+    const/4 v0, 0x1
 
     .line 6
+    const/4 v1, 0x0
+
     .line 7
-    iget-object p0, p0, Leh1;->d:Lfh1;
+    iget-boolean p0, p0, Leh1;->a:Z
 
     .line 8
     .line 9
-    packed-switch v0, :pswitch_data_0
+    if-ne p1, p0, :cond_0
 
     .line 10
     .line 11
+    move p1, v1
+
     .line 12
-    invoke-virtual {p0}, Lfh1;->c()V
+    goto :goto_0
 
     .line 13
-    .line 14
-    .line 15
-    const-string p0, "black"
+    :cond_0
+    move p1, v0
 
+    .line 14
+    :goto_0
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 15
     .line 16
     .line 17
-    invoke-virtual {v2, p0}, Lsn;->h(Ljava/lang/Object;)Ljava/lang/Object;
+    move-result-object p1
 
     .line 18
+    check-cast p2, Lze;
+
     .line 19
     .line 20
-    return-object v1
+    iget-boolean p2, p2, Lze;->e:Z
 
     .line 21
-    :pswitch_0
-    invoke-virtual {p0}, Lfh1;->c()V
-
     .line 22
+    if-ne p2, p0, :cond_1
+
     .line 23
     .line 24
-    const-string p0, "white"
+    move v0, v1
 
     .line 25
-    .line 26
-    invoke-virtual {v2, p0}, Lsn;->h(Ljava/lang/Object;)Ljava/lang/Object;
+    :cond_1
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
+    .line 26
     .line 27
     .line 28
+    move-result-object p0
+
     .line 29
-    return-object v1
+    invoke-interface {p1, p0}, Ljava/lang/Comparable;->compareTo(Ljava/lang/Object;)I
 
     .line 30
-    nop
-
     .line 31
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 32
+    move-result p0
+
+    .line 33
+    return p0
 .end method

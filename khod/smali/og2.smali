@@ -1,98 +1,184 @@
-.class public abstract synthetic Log2;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public Log2;
+.super Lng2;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# static fields
-.field public static final synthetic a:[I
+# instance fields
+.field public nn:Llq0;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 5
+.method public constructor <init>(Lxg2;Landroid/view/WindowInsets;)V
+    .locals 0
 
     .line 1
-    invoke-static {}, Lng1;->values()[Lng1;
+    invoke-direct {p0, p1, p2}, Lng2;-><init>(Lxg2;Landroid/view/WindowInsets;)V
 
     .line 2
     .line 3
     .line 4
-    move-result-object v0
+    const/4 p1, 0x0
 
     .line 5
-    array-length v0, v0
+    iput-object p1, p0, Log2;->nn:Llq0;
 
     .line 6
-    new-array v0, v0, [I
+    .line 7
+    return-void
+.end method
+
+
+# virtual methods
+.method public b()Lxg2;
+    .locals 1
+
+    .line 1
+    iget-object p0, p0, Lng2;->c:Landroid/view/WindowInsets;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Landroid/view/WindowInsets;->consumeStableInsets()Landroid/view/WindowInsets;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
 
     .line 7
+    const/4 v0, 0x0
+
     .line 8
-    const/4 v1, 0x1
+    invoke-static {p0, v0}, Lxg2;->g(Landroid/view/WindowInsets;Landroid/view/View;)Lxg2;
 
     .line 9
-    const/4 v2, 0x4
-
     .line 10
-    :try_start_0
-    sget-object v3, Lng1;->d:Lng1;
+    .line 11
+    move-result-object p0
+
+    .line 12
+    return-object p0
+.end method
+
+.method public c()Lxg2;
+    .locals 1
+
+    .line 1
+    iget-object p0, p0, Lng2;->c:Landroid/view/WindowInsets;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Landroid/view/WindowInsets;->consumeSystemWindowInsets()Landroid/view/WindowInsets;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    const/4 v0, 0x0
+
+    .line 8
+    invoke-static {p0, v0}, Lxg2;->g(Landroid/view/WindowInsets;Landroid/view/View;)Lxg2;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object p0
+
+    .line 12
+    return-object p0
+.end method
+
+.method public final ii()Llq0;
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Log2;->nn:Llq0;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    iget-object v0, p0, Lng2;->c:Landroid/view/WindowInsets;
+
+    .line 6
+    .line 7
+    invoke-virtual {v0}, Landroid/view/WindowInsets;->getStableInsetLeft()I
+
+    .line 8
+    .line 9
+    .line 10
+    move-result v1
 
     .line 11
-    .line 12
-    aput v1, v0, v2
-    :try_end_0
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
+    invoke-virtual {v0}, Landroid/view/WindowInsets;->getStableInsetTop()I
 
+    .line 12
     .line 13
     .line 14
-    :catch_0
-    const/4 v3, 0x2
+    move-result v2
 
     .line 15
-    :try_start_1
-    sget-object v4, Lng1;->d:Lng1;
+    invoke-virtual {v0}, Landroid/view/WindowInsets;->getStableInsetRight()I
 
     .line 16
     .line 17
-    aput v3, v0, v1
-    :try_end_1
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
-
     .line 18
+    move-result v3
+
     .line 19
-    :catch_1
-    :try_start_2
-    sget-object v1, Lng1;->d:Lng1;
+    invoke-virtual {v0}, Landroid/view/WindowInsets;->getStableInsetBottom()I
 
     .line 20
     .line 21
-    const/4 v1, 0x3
-
     .line 22
-    aput v1, v0, v3
-    :try_end_2
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
+    move-result v0
 
     .line 23
-    .line 24
-    :catch_2
-    :try_start_3
-    sget-object v1, Lng1;->d:Lng1;
+    invoke-static {v1, v2, v3, v0}, Llq0;->c(IIII)Llq0;
 
+    .line 24
     .line 25
     .line 26
-    const/4 v1, 0x0
+    move-result-object v0
 
     .line 27
-    aput v2, v0, v1
-    :try_end_3
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_3 .. :try_end_3} :catch_3
+    iput-object v0, p0, Log2;->nn:Llq0;
 
     .line 28
     .line 29
-    :catch_3
-    sput-object v0, Log2;->a:[I
+    :cond_0
+    return-object v0
+.end method
 
-    .line 30
-    .line 31
+.method public nn()Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lng2;->c:Landroid/view/WindowInsets;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Landroid/view/WindowInsets;->isConsumed()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public rr(Llq0;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Log2;->nn:Llq0;
+
+    .line 2
+    .line 3
     return-void
 .end method

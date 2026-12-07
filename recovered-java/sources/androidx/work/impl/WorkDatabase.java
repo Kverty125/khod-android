@@ -2,24 +2,24 @@ package androidx.work.impl;
 
 import android.database.Cursor;
 import android.os.Looper;
-import defpackage.ab0;
-import defpackage.c22;
-import defpackage.cb0;
-import defpackage.e12;
-import defpackage.e40;
-import defpackage.g12;
-import defpackage.h40;
-import defpackage.jq0;
-import defpackage.lj0;
-import defpackage.n50;
-import defpackage.nq0;
-import defpackage.oi1;
-import defpackage.qf2;
-import defpackage.rf2;
+import defpackage.a42;
+import defpackage.ak1;
+import defpackage.c32;
+import defpackage.c60;
+import defpackage.cr0;
+import defpackage.e32;
+import defpackage.ib0;
+import defpackage.jb0;
+import defpackage.lb0;
+import defpackage.m40;
+import defpackage.oh2;
+import defpackage.p40;
+import defpackage.ph2;
 import defpackage.v50;
-import defpackage.xf2;
-import defpackage.za0;
-import defpackage.zf2;
+import defpackage.vh2;
+import defpackage.xh2;
+import defpackage.xj0;
+import defpackage.yq0;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.LinkedHashMap;
@@ -30,16 +30,16 @@ import java.util.concurrent.Callable;
 import java.util.concurrent.Executor;
 import java.util.concurrent.locks.ReentrantReadWriteLock;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class WorkDatabase {
-    public volatile lj0 a;
+    public volatile xj0 a;
     public Executor b;
-    public e12 c;
+    public c32 c;
     public boolean e;
     public ArrayList f;
     public final LinkedHashMap jj;
-    public final nq0 d = d();
+    public final cr0 d = d();
     public final LinkedHashMap g = new LinkedHashMap();
     public final ReentrantReadWriteLock h = new ReentrantReadWriteLock();
     public final ThreadLocal ii = new ThreadLocal();
@@ -49,19 +49,19 @@ public abstract class WorkDatabase {
         this.jj = new LinkedHashMap();
     }
 
-    public static Object qq(Class cls, e12 e12Var) {
-        if (cls.isInstance(e12Var)) {
-            return e12Var;
+    public static Object qq(Class cls, c32 c32Var) {
+        if (cls.isInstance(c32Var)) {
+            return c32Var;
         }
-        if (e12Var instanceof n50) {
-            return qq(cls, ((n50) e12Var).a());
+        if (c32Var instanceof v50) {
+            return qq(cls, ((v50) c32Var).a());
         }
         return null;
     }
 
     public final void a() {
         if (!this.e && Looper.getMainLooper().getThread() == Thread.currentThread()) {
-            e40.f("Cannot access database on the main thread since it may potentially lock the UI for a long period of time.");
+            m40.f("Cannot access database on the main thread since it may potentially lock the UI for a long period of time.");
         }
     }
 
@@ -69,47 +69,47 @@ public abstract class WorkDatabase {
         if (h().kk().mm() || this.ii.get() == null) {
             return;
         }
-        e40.f("Cannot access database on a different coroutine context inherited from a suspending transaction.");
+        m40.f("Cannot access database on a different coroutine context inherited from a suspending transaction.");
     }
 
     public final void c() {
         a();
         a();
-        lj0 lj0VarKk = h().kk();
-        this.d.c(lj0VarKk);
-        if (lj0VarKk.nn()) {
-            lj0VarKk.e();
+        xj0 xj0VarKk = h().kk();
+        this.d.c(xj0VarKk);
+        if (xj0VarKk.nn()) {
+            xj0VarKk.e();
         } else {
-            lj0VarKk.a();
+            xj0VarKk.a();
         }
     }
 
-    public abstract nq0 d();
+    public abstract cr0 d();
 
-    public abstract e12 e(h40 h40Var);
+    public abstract c32 e(p40 p40Var);
 
-    public abstract v50 f();
+    public abstract c60 f();
 
     public List g(LinkedHashMap linkedHashMap) {
         linkedHashMap.getClass();
-        return za0.c;
+        return ib0.c;
     }
 
-    public final e12 h() {
-        e12 e12Var = this.c;
-        if (e12Var != null) {
-            return e12Var;
+    public final c32 h() {
+        c32 c32Var = this.c;
+        if (c32Var != null) {
+            return c32Var;
         }
-        jq0.c3("internalOpenHelper");
+        yq0.d2("internalOpenHelper");
         throw null;
     }
 
     public Set ii() {
-        return cb0.c;
+        return lb0.c;
     }
 
     public Map jj() {
-        return ab0.c;
+        return jb0.c;
     }
 
     public final void kk() {
@@ -117,24 +117,24 @@ public abstract class WorkDatabase {
         if (h().kk().mm()) {
             return;
         }
-        nq0 nq0Var = this.d;
-        if (nq0Var.e.compareAndSet(false, true)) {
-            Executor executor = nq0Var.a.b;
+        cr0 cr0Var = this.d;
+        if (cr0Var.e.compareAndSet(false, true)) {
+            Executor executor = cr0Var.a.b;
             if (executor != null) {
-                executor.execute(nq0Var.ll);
+                executor.execute(cr0Var.ll);
             } else {
-                jq0.c3("internalQueryExecutor");
+                yq0.d2("internalQueryExecutor");
                 throw null;
             }
         }
     }
 
-    public abstract oi1 ll();
+    public abstract ak1 ll();
 
-    public final Cursor mm(g12 g12Var) {
+    public final Cursor mm(e32 e32Var) {
         a();
         b();
-        return h().kk().oo(g12Var);
+        return h().kk().oo(e32Var);
     }
 
     public final Object nn(Callable callable) {
@@ -152,13 +152,13 @@ public abstract class WorkDatabase {
         h().kk().pp();
     }
 
-    public abstract c22 pp();
+    public abstract a42 pp();
 
-    public abstract qf2 rr();
+    public abstract oh2 rr();
 
-    public abstract rf2 ss();
+    public abstract ph2 ss();
 
-    public abstract xf2 tt();
+    public abstract vh2 tt();
 
-    public abstract zf2 uu();
+    public abstract xh2 uu();
 }

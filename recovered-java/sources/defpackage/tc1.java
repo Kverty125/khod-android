@@ -1,59 +1,43 @@
 package defpackage;
 
-import android.view.View;
-import android.view.ViewTreeObserver;
+import android.widget.SeekBar;
+import android.widget.TextView;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class tc1 implements ViewTreeObserver.OnPreDrawListener, View.OnAttachStateChangeListener {
-    public final View c;
-    public ViewTreeObserver d;
-    public final Runnable e;
+public final class tc1 implements SeekBar.OnSeekBarChangeListener {
+    public final /* synthetic */ TextView a;
+    public final /* synthetic */ cq1 b;
+    public final /* synthetic */ bd1 c;
+    public final /* synthetic */ yp1 d;
 
-    public tc1(View view, Runnable runnable) {
-        this.c = view;
-        this.d = view.getViewTreeObserver();
-        this.e = runnable;
+    public tc1(TextView textView, cq1 cq1Var, bd1 bd1Var, yp1 yp1Var) {
+        this.a = textView;
+        this.b = cq1Var;
+        this.c = bd1Var;
+        this.d = yp1Var;
     }
 
-    public static void a(View view, Runnable runnable) {
-        if (view == null) {
-            e40.ss("view == null");
+    @Override // android.widget.SeekBar.OnSeekBarChangeListener
+    public final void onProgressChanged(SeekBar seekBar, int i, boolean z) {
+        bd1 bd1Var = this.c;
+        cq1 cq1Var = this.b;
+        if (z && bd1.g2(cq1Var, bd1Var, this.d, seekBar, i)) {
             return;
         }
-        tc1 tc1Var = new tc1(view, runnable);
-        view.getViewTreeObserver().addOnPreDrawListener(tc1Var);
-        view.addOnAttachStateChangeListener(tc1Var);
+        int i2 = i + 1;
+        String str = (String) cq1Var.c;
+        str.getClass();
+        this.a.setText(bd1.h2(bd1Var, false, i2, str.equals("draughts") ? 10 : 20));
     }
 
-    @Override // android.view.ViewTreeObserver.OnPreDrawListener
-    public final boolean onPreDraw() {
-        boolean zIsAlive = this.d.isAlive();
-        View view = this.c;
-        if (zIsAlive) {
-            this.d.removeOnPreDrawListener(this);
-        } else {
-            view.getViewTreeObserver().removeOnPreDrawListener(this);
-        }
-        view.removeOnAttachStateChangeListener(this);
-        this.e.run();
-        return true;
+    @Override // android.widget.SeekBar.OnSeekBarChangeListener
+    public final void onStartTrackingTouch(SeekBar seekBar) {
+        this.d.c = false;
     }
 
-    @Override // android.view.View.OnAttachStateChangeListener
-    public final void onViewAttachedToWindow(View view) {
-        this.d = view.getViewTreeObserver();
-    }
-
-    @Override // android.view.View.OnAttachStateChangeListener
-    public final void onViewDetachedFromWindow(View view) {
-        boolean zIsAlive = this.d.isAlive();
-        View view2 = this.c;
-        if (zIsAlive) {
-            this.d.removeOnPreDrawListener(this);
-        } else {
-            view2.getViewTreeObserver().removeOnPreDrawListener(this);
-        }
-        view2.removeOnAttachStateChangeListener(this);
+    @Override // android.widget.SeekBar.OnSeekBarChangeListener
+    public final void onStopTrackingTouch(SeekBar seekBar) {
+        this.d.c = false;
     }
 }

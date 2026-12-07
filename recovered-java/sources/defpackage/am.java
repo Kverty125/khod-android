@@ -1,56 +1,29 @@
 package defpackage;
 
-import com.chess.assistant.play.StudyTreeActivity;
-import java.util.List;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class am implements fk0 {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ String d;
+public final class am {
+    public final zl a;
+    public final int b;
+    public final char c;
+    public final int d;
+    public final int[] e;
+    public final int[] f;
+    public final boolean g;
 
-    public /* synthetic */ am(String str, byte b) {
-        this.c = b;
-        this.d = str;
+    public /* synthetic */ am(zl zlVar, int i, char c, int i2, int[] iArr, int[] iArr2, boolean z, int i3) {
+        this(zlVar, (i3 & 2) != 0 ? -1 : i, (i3 & 4) != 0 ? '.' : c, (i3 & 8) != 0 ? 0 : i2, (i3 & 16) != 0 ? new int[0] : iArr, (i3 & 32) != 0 ? new int[0] : iArr2, (i3 & 64) != 0 ? false : z);
     }
 
-    @Override // defpackage.fk0
-    public final Object h(Object obj) {
-        List list;
-        List list2;
-        byte b = this.c;
-        String str = this.d;
-        switch (b) {
-            case 0:
-                m12 m12Var = (m12) obj;
-                m12Var.getClass();
-                tg1 tg1Var = (tg1) m12Var.a.get(str);
-                List list3 = za0.c;
-                if (tg1Var == null || (list = tg1Var.c) == null) {
-                    list = list3;
-                }
-                if (tg1Var != null && (list2 = tg1Var.d) != null) {
-                    list3 = list2;
-                }
-                return new nf1(list, list3);
-            case 1:
-                m41 m41Var = (m41) obj;
-                m41Var.getClass();
-                String str2 = m41Var.a;
-                String strC = o42.a.c(str, str2);
-                if (strC != null) {
-                    str2 = strC;
-                }
-                return str2 + " " + f92.d3(m41Var.b) + "%";
-            case 2:
-                jl0 jl0Var = (jl0) obj;
-                jl0Var.getClass();
-                return Boolean.valueOf(jq0.b(jl0Var.b, str));
-            default:
-                o82 o82Var = (o82) obj;
-                int i = StudyTreeActivity.d2;
-                o82Var.getClass();
-                return o82.a(o82Var, null, null, this.d, null, 27);
-        }
+    public am(zl zlVar, int i, char c, int i2, int[] iArr, int[] iArr2, boolean z) {
+        iArr.getClass();
+        iArr2.getClass();
+        this.a = zlVar;
+        this.b = i;
+        this.c = c;
+        this.d = i2;
+        this.e = iArr;
+        this.f = iArr2;
+        this.g = z;
     }
 }

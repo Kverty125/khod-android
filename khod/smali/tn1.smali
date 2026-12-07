@@ -1,158 +1,90 @@
-.class public Ltn1;
-.super Landroid/view/ViewGroup$MarginLayoutParams;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final synthetic Ltn1;
+.super Ldl0;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Lrk0;
 
 
-# instance fields
-.field public a:Lfo1;
-
-.field public final b:Landroid/graphics/Rect;
-
-.field public c:Z
-
-.field public d:Z
+# static fields
+.field public static final jj:Ltn1;
 
 
 # direct methods
-.method public constructor <init>(II)V
-    .locals 0
-
-    .line 18
-    invoke-direct {p0, p1, p2}, Landroid/view/ViewGroup$MarginLayoutParams;-><init>(II)V
-
-    .line 19
-    new-instance p1, Landroid/graphics/Rect;
-
-    invoke-direct {p1}, Landroid/graphics/Rect;-><init>()V
-
-    iput-object p1, p0, Ltn1;->b:Landroid/graphics/Rect;
-
-    const/4 p1, 0x1
-
-    .line 20
-    iput-boolean p1, p0, Ltn1;->c:Z
-
-    const/4 p1, 0x0
-
-    .line 21
-    iput-boolean p1, p0, Ltn1;->d:Z
-
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    invoke-direct {p0, p1, p2}, Landroid/view/ViewGroup$MarginLayoutParams;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    new-instance v0, Ltn1;
 
     .line 2
     .line 3
-    .line 4
-    new-instance p1, Landroid/graphics/Rect;
+    const-string v4, "read$red(I)Z"
 
+    .line 4
     .line 5
+    const/4 v5, 0x0
+
     .line 6
-    invoke-direct {p1}, Landroid/graphics/Rect;-><init>()V
+    const/4 v1, 0x1
 
     .line 7
+    const-class v2, Lxq0;
+
     .line 8
     .line 9
-    iput-object p1, p0, Ltn1;->b:Landroid/graphics/Rect;
+    const-string v3, "red"
 
     .line 10
     .line 11
-    const/4 p1, 0x1
+    invoke-direct/range {v0 .. v5}, Ldl0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
 
     .line 12
-    iput-boolean p1, p0, Ltn1;->c:Z
+    .line 13
+    .line 14
+    sput-object v0, Ltn1;->jj:Ltn1;
+
+    .line 15
+    .line 16
+    return-void
+.end method
+
+
+# virtual methods
+.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p1, Ljava/lang/Number;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    const/4 p1, 0x2
+
+    .line 8
+    invoke-static {p0, p1}, Lpq0;->d2(II)Z
+
+    .line 9
+    .line 10
+    .line 11
+    move-result p0
+
+    .line 12
+    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     .line 13
     .line 14
-    const/4 p1, 0x0
-
     .line 15
-    iput-boolean p1, p0, Ltn1;->d:Z
+    move-result-object p0
 
     .line 16
-    .line 17
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/view/ViewGroup$LayoutParams;)V
-    .locals 0
-
-    .line 26
-    invoke-direct {p0, p1}, Landroid/view/ViewGroup$MarginLayoutParams;-><init>(Landroid/view/ViewGroup$LayoutParams;)V
-
-    .line 27
-    new-instance p1, Landroid/graphics/Rect;
-
-    invoke-direct {p1}, Landroid/graphics/Rect;-><init>()V
-
-    iput-object p1, p0, Ltn1;->b:Landroid/graphics/Rect;
-
-    const/4 p1, 0x1
-
-    .line 28
-    iput-boolean p1, p0, Ltn1;->c:Z
-
-    const/4 p1, 0x0
-
-    .line 29
-    iput-boolean p1, p0, Ltn1;->d:Z
-
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/view/ViewGroup$MarginLayoutParams;)V
-    .locals 0
-
-    .line 22
-    invoke-direct {p0, p1}, Landroid/view/ViewGroup$MarginLayoutParams;-><init>(Landroid/view/ViewGroup$MarginLayoutParams;)V
-
-    .line 23
-    new-instance p1, Landroid/graphics/Rect;
-
-    invoke-direct {p1}, Landroid/graphics/Rect;-><init>()V
-
-    iput-object p1, p0, Ltn1;->b:Landroid/graphics/Rect;
-
-    const/4 p1, 0x1
-
-    .line 24
-    iput-boolean p1, p0, Ltn1;->c:Z
-
-    const/4 p1, 0x0
-
-    .line 25
-    iput-boolean p1, p0, Ltn1;->d:Z
-
-    return-void
-.end method
-
-.method public constructor <init>(Ltn1;)V
-    .locals 0
-
-    .line 30
-    invoke-direct {p0, p1}, Landroid/view/ViewGroup$MarginLayoutParams;-><init>(Landroid/view/ViewGroup$LayoutParams;)V
-
-    .line 31
-    new-instance p1, Landroid/graphics/Rect;
-
-    invoke-direct {p1}, Landroid/graphics/Rect;-><init>()V
-
-    iput-object p1, p0, Ltn1;->b:Landroid/graphics/Rect;
-
-    const/4 p1, 0x1
-
-    .line 32
-    iput-boolean p1, p0, Ltn1;->c:Z
-
-    const/4 p1, 0x0
-
-    .line 33
-    iput-boolean p1, p0, Ltn1;->d:Z
-
-    return-void
+    return-object p0
 .end method

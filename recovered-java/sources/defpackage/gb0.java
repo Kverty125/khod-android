@@ -1,34 +1,40 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
-/* JADX INFO: loaded from: classes.dex */
-public final class gb0 {
-    public final String a;
+import java.io.Serializable;
 
-    public gb0(String str) {
-        if (str != null) {
-            this.a = str;
-        } else {
-            e40.ss("name is null");
-            throw null;
-        }
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: loaded from: classes.dex */
+public final class gb0 implements m20, Serializable {
+    public static final gb0 c = new gb0();
+
+    @Override // defpackage.m20
+    public final Object f(Object obj, vk0 vk0Var) {
+        return obj;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof gb0)) {
-            return false;
-        }
-        return this.a.equals(((gb0) obj).a);
+    @Override // defpackage.m20
+    public final m20 g(m20 m20Var) {
+        m20Var.getClass();
+        return m20Var;
+    }
+
+    @Override // defpackage.m20
+    public final k20 h(l20 l20Var) {
+        l20Var.getClass();
+        return null;
     }
 
     public final int hashCode() {
-        return this.a.hashCode() ^ 1000003;
+        return 0;
+    }
+
+    @Override // defpackage.m20
+    public final m20 ll(l20 l20Var) {
+        l20Var.getClass();
+        return this;
     }
 
     public final String toString() {
-        return ow1.rr(new StringBuilder("Encoding{name=\""), this.a, "\"}");
+        return "EmptyCoroutineContext";
     }
 }

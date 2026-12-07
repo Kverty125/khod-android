@@ -1,142 +1,255 @@
 .class public final synthetic Luo;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
-.implements Landroid/view/View$OnLayoutChangeListener;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final synthetic c:B
 
-.field public final synthetic b:Ljava/lang/Object;
+.field public final synthetic d:Landroid/content/ContextWrapper;
+
+.field public final synthetic e:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;B)V
+.method public synthetic constructor <init>(Landroid/content/ContextWrapper;ZB)V
     .locals 0
 
-    .line 1
-    iput-byte p2, p0, Luo;->a:B
+    .line 12
+    iput-byte p3, p0, Luo;->c:B
 
-    .line 2
-    .line 3
-    iput-object p1, p0, Luo;->b:Ljava/lang/Object;
+    iput-object p1, p0, Luo;->d:Landroid/content/ContextWrapper;
 
-    .line 4
-    .line 5
+    iput-boolean p2, p0, Luo;->e:Z
+
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    return-void
+.end method
+
+.method public synthetic constructor <init>(ZLcom/chess/assistant/CaptureService;)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    iput-byte v0, p0, Luo;->c:B
+
+    .line 3
+    .line 4
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 5
     .line 6
     .line 7
+    iput-boolean p1, p0, Luo;->e:Z
+
     .line 8
+    .line 9
+    iput-object p2, p0, Luo;->d:Landroid/content/ContextWrapper;
+
+    .line 10
+    .line 11
     return-void
 .end method
 
 
 # virtual methods
-.method public final onLayoutChange(Landroid/view/View;IIIIIIII)V
-    .locals 1
+.method public final run()V
+    .locals 5
 
     .line 1
-    iget-byte v0, p0, Luo;->a:B
+    iget-byte v0, p0, Luo;->c:B
 
     .line 2
     .line 3
-    iget-object p0, p0, Luo;->b:Ljava/lang/Object;
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
-
     .line 6
+    iget-object v0, p0, Luo;->d:Landroid/content/ContextWrapper;
+
     .line 7
     .line 8
-    check-cast p0, Lcom/google/android/material/carousel/CarouselLayoutManager;
+    check-cast v0, Lcom/chess/assistant/MainActivity;
 
     .line 9
     .line 10
-    sub-int/2addr p4, p2
+    iget-boolean p0, p0, Luo;->e:Z
 
     .line 11
-    sub-int/2addr p8, p6
-
     .line 12
-    if-ne p4, p8, :cond_0
+    sget-object v1, Lcom/chess/assistant/MainActivity;->J:Ljava/util/LinkedHashMap;
 
     .line 13
     .line 14
-    sub-int/2addr p5, p3
+    invoke-virtual {v0, p0}, Lcom/chess/assistant/MainActivity;->b0(Z)V
 
     .line 15
-    sub-int/2addr p9, p7
-
     .line 16
-    if-eq p5, p9, :cond_1
-
     .line 17
+    return-void
+
     .line 18
-    :cond_0
-    new-instance p2, Ly;
+    :pswitch_0
+    iget-object v0, p0, Luo;->d:Landroid/content/ContextWrapper;
 
     .line 19
     .line 20
-    const/16 p3, 0x8
+    check-cast v0, Lcom/chess/assistant/CaptureService;
 
     .line 21
     .line 22
-    invoke-direct {p2, p0, p3}, Ly;-><init>(Ljava/lang/Object;B)V
+    iget-boolean p0, p0, Luo;->e:Z
 
     .line 23
     .line 24
-    .line 25
-    invoke-virtual {p1, p2}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+    iget-object v0, v0, Lcom/chess/assistant/CaptureService;->u4:Lsg1;
 
+    .line 25
     .line 26
+    if-eqz v0, :cond_0
+
     .line 27
     .line 28
-    :cond_1
-    return-void
+    invoke-virtual {v0, p0}, Lsg1;->setTurbo(Z)V
 
     .line 29
-    :pswitch_0
-    check-cast p0, Lcom/chess/assistant/CaptureService;
-
     .line 30
     .line 31
-    sget-boolean p2, Lcom/chess/assistant/CaptureService;->y5:Z
+    :cond_0
+    return-void
 
     .line 32
-    .line 33
-    sub-int/2addr p5, p3
+    :pswitch_1
+    iget-boolean v0, p0, Luo;->e:Z
 
+    .line 33
     .line 34
-    sub-int/2addr p9, p7
+    iget-object p0, p0, Luo;->d:Landroid/content/ContextWrapper;
 
     .line 35
-    if-eq p5, p9, :cond_2
-
     .line 36
-    .line 37
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    check-cast p0, Lcom/chess/assistant/CaptureService;
 
+    .line 37
     .line 38
+    sget-boolean v1, Lcom/chess/assistant/CaptureService;->M5:Z
+
     .line 39
     .line 40
-    invoke-virtual {p0, p1}, Lcom/chess/assistant/CaptureService;->V(Landroid/view/View;)V
+    sget-object v1, Lcom/chess/assistant/ChessAccessibilityService;->d2:Lcom/chess/assistant/ChessAccessibilityService;
 
     .line 41
     .line 42
-    .line 43
-    :cond_2
-    return-void
+    if-eqz v0, :cond_1
 
+    .line 43
     .line 44
-    nop
+    invoke-virtual {p0}, Lcom/chess/assistant/CaptureService;->on()Z
 
     .line 45
+    .line 46
+    .line 47
+    move-result p0
+
+    .line 48
+    if-nez p0, :cond_1
+
+    .line 49
+    .line 50
+    const/4 p0, 0x1
+
+    .line 51
+    goto :goto_0
+
+    .line 52
+    :cond_1
+    const/4 p0, 0x0
+
+    .line 53
+    :goto_0
+    sput-boolean p0, Lcom/chess/assistant/ChessAccessibilityService;->e0:Z
+
+    .line 54
+    .line 55
+    sget-object p0, Lcom/chess/assistant/ChessAccessibilityService;->d2:Lcom/chess/assistant/ChessAccessibilityService;
+
+    .line 56
+    .line 57
+    if-eqz p0, :cond_3
+
+    .line 58
+    .line 59
+    invoke-virtual {p0}, Landroid/accessibilityservice/AccessibilityService;->getServiceInfo()Landroid/accessibilityservice/AccessibilityServiceInfo;
+
+    .line 60
+    .line 61
+    .line 62
+    move-result-object v0
+
+    .line 63
+    if-eqz v0, :cond_3
+
+    .line 64
+    .line 65
+    sget-boolean v1, Lcom/chess/assistant/ChessAccessibilityService;->e0:Z
+
+    .line 66
+    .line 67
+    if-eqz v1, :cond_2
+
+    .line 68
+    .line 69
+    const-wide/16 v1, 0x0
+
+    .line 70
+    .line 71
+    goto :goto_1
+
+    .line 72
+    :cond_2
+    const-wide/16 v1, 0x64
+
+    .line 73
+    .line 74
+    :goto_1
+    iget-wide v3, v0, Landroid/accessibilityservice/AccessibilityServiceInfo;->notificationTimeout:J
+
+    .line 75
+    .line 76
+    cmp-long v3, v3, v1
+
+    .line 77
+    .line 78
+    if-eqz v3, :cond_3
+
+    .line 79
+    .line 80
+    iput-wide v1, v0, Landroid/accessibilityservice/AccessibilityServiceInfo;->notificationTimeout:J
+
+    .line 81
+    .line 82
+    invoke-virtual {p0, v0}, Landroid/accessibilityservice/AccessibilityService;->setServiceInfo(Landroid/accessibilityservice/AccessibilityServiceInfo;)V
+
+    .line 83
+    .line 84
+    .line 85
+    :cond_3
+    return-void
+
+    .line 86
+    nop
+
+    .line 87
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

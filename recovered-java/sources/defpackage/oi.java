@@ -1,46 +1,24 @@
 package defpackage;
 
 import android.view.View;
-import com.chess.assistant.MainActivity;
+import com.google.android.material.bottomsheet.BottomSheetBehavior;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class oi extends li {
-    public final /* synthetic */ byte a;
-    public final /* synthetic */ Object b;
+public final class oi implements Runnable {
+    public final /* synthetic */ View c;
+    public final /* synthetic */ byte d;
+    public final /* synthetic */ BottomSheetBehavior e;
 
-    public /* synthetic */ oi(Object obj, byte b) {
-        this.a = b;
-        this.b = obj;
+    /* JADX WARN: Multi-variable type inference failed */
+    public oi(BottomSheetBehavior bottomSheetBehavior, View view, int i) {
+        this.e = bottomSheetBehavior;
+        this.c = view;
+        this.d = i;
     }
 
-    private final void d(View view) {
-    }
-
-    @Override // defpackage.li
-    public final void b(View view) {
-        switch (this.a) {
-            case 0:
-                break;
-            default:
-                MainActivity.A((MainActivity) this.b);
-                break;
-        }
-    }
-
-    @Override // defpackage.li
-    public final void c(View view, int i) {
-        byte b = this.a;
-        Object obj = this.b;
-        switch (b) {
-            case 0:
-                if (i == 5) {
-                    ((qi) obj).cancel();
-                }
-                break;
-            default:
-                MainActivity.A((MainActivity) obj);
-                break;
-        }
+    @Override // java.lang.Runnable
+    public final void run() {
+        this.e.d1(this.c, this.d, false);
     }
 }

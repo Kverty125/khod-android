@@ -10,15 +10,12 @@ import android.view.ViewParent;
 import android.view.ViewPropertyAnimator;
 import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.LinearLayout;
-import android.widget.ScrollView;
-import java.util.Collection;
-import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class fd extends LinearLayout {
     public int c;
-    public fk0 d;
+    public rk0 d;
     public CharSequence e;
     public final float f;
     public final float g;
@@ -78,7 +75,7 @@ public final class fd extends LinearLayout {
         return this.c;
     }
 
-    public final fk0 getOnClose() {
+    public final rk0 getOnClose() {
         return this.d;
     }
 
@@ -107,114 +104,104 @@ public final class fd extends LinearLayout {
     @Override // android.view.ViewGroup
     /*
         Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
     */
-    public final boolean onInterceptTouchEvent(MotionEvent motionEvent) {
-        dd ddVar;
-        float rawY;
-        float fAbs;
-        float f;
-        float f2;
-        cq0 cq0Var;
-        motionEvent.getClass();
-        if (this.d != null) {
-            int actionMasked = motionEvent.getActionMasked();
-            if (actionMasked == 0) {
-                a(motionEvent);
-                return false;
-            }
-            dd ddVar2 = null;
-            if (actionMasked != 1) {
-                if (actionMasked == 2) {
-                    c(motionEvent);
-                    if (Math.abs(motionEvent.getRawY() - this.jj) > Math.abs(motionEvent.getRawX() - this.ii)) {
-                        Iterable iterableD2 = lr.d2(0, getChildCount());
-                        if ((iterableD2 instanceof Collection) && ((Collection) iterableD2).isEmpty()) {
-                            ddVar = this.kk;
-                            if (ddVar == null) {
-                                float rawX = motionEvent.getRawX() - this.ii;
-                                rawY = motionEvent.getRawY() - this.jj;
-                                fAbs = Math.abs(rawX);
-                                f = this.g;
-                                if (fAbs > f) {
-                                    f2 = -rawY;
-                                    if (f2 > f) {
-                                        ddVar2 = dd.e;
-                                    }
-                                } else {
-                                    f2 = -rawY;
-                                    if (f2 > f) {
-                                        ddVar2 = dd.e;
-                                    }
-                                }
-                                this.kk = ddVar2;
-                                ddVar = ddVar2;
-                            }
-                            if (ddVar != null) {
-                                return true;
-                            }
-                        } else {
-                            Iterator it = iterableD2.iterator();
-                            do {
-                                cq0Var = (cq0) it;
-                                if (!cq0Var.e) {
-                                    ddVar = this.kk;
-                                    if (ddVar == null) {
-                                        float rawX2 = motionEvent.getRawX() - this.ii;
-                                        rawY = motionEvent.getRawY() - this.jj;
-                                        fAbs = Math.abs(rawX2);
-                                        f = this.g;
-                                        if (fAbs > f || Math.abs(rawX2) <= Math.abs(rawY)) {
-                                            f2 = -rawY;
-                                            if (f2 > f && f2 >= Math.abs(rawX2)) {
-                                                ddVar2 = dd.e;
-                                            }
-                                        } else {
-                                            ddVar2 = dd.d;
-                                        }
-                                        this.kk = ddVar2;
-                                        ddVar = ddVar2;
-                                    }
-                                    if (ddVar != null) {
-                                        return true;
-                                    }
-                                }
-                            } while (!(getChildAt(cq0Var.nextInt()) instanceof ScrollView));
-                        }
-                    } else {
-                        ddVar = this.kk;
-                        if (ddVar == null) {
-                            float rawX3 = motionEvent.getRawX() - this.ii;
-                            rawY = motionEvent.getRawY() - this.jj;
-                            fAbs = Math.abs(rawX3);
-                            f = this.g;
-                            if (fAbs > f) {
-                                f2 = -rawY;
-                                if (f2 > f) {
-                                    ddVar2 = dd.e;
-                                }
-                            } else {
-                                f2 = -rawY;
-                                if (f2 > f) {
-                                    ddVar2 = dd.e;
-                                }
-                            }
-                            this.kk = ddVar2;
-                            ddVar = ddVar2;
-                        }
-                        if (ddVar != null) {
-                            return true;
-                        }
-                    }
-                }
-            }
-            VelocityTracker velocityTracker = this.ll;
-            if (velocityTracker != null) {
-                velocityTracker.recycle();
-            }
-            this.ll = null;
-            return false;
-        }
-        return false;
+    public final boolean onInterceptTouchEvent(android.view.MotionEvent r8) {
+        /*
+            r7 = this;
+            r8.getClass()
+            rk0 r0 = r7.d
+            r1 = 0
+            if (r0 == 0) goto La4
+            int r0 = r8.getActionMasked()
+            if (r0 == 0) goto Laf
+            r2 = 0
+            r3 = 1
+            if (r0 == r3) goto La5
+            r4 = 2
+            if (r0 == r4) goto L1a
+            r8 = 3
+            if (r0 == r8) goto La5
+            goto La4
+        L1a:
+            r7.c(r8)
+            float r0 = r8.getRawY()
+            float r4 = r7.jj
+            float r0 = r0 - r4
+            float r0 = java.lang.Math.abs(r0)
+            float r4 = r8.getRawX()
+            float r5 = r7.ii
+            float r4 = r4 - r5
+            float r4 = java.lang.Math.abs(r4)
+            int r0 = (r0 > r4 ? 1 : (r0 == r4 ? 0 : -1))
+            if (r0 <= 0) goto L64
+            int r0 = r7.getChildCount()
+            sq0 r0 = defpackage.v41.g1(r1, r0)
+            boolean r4 = r0 instanceof java.util.Collection
+            if (r4 == 0) goto L4c
+            r4 = r0
+            java.util.Collection r4 = (java.util.Collection) r4
+            boolean r4 = r4.isEmpty()
+            if (r4 != 0) goto L64
+        L4c:
+            java.util.Iterator r0 = r0.iterator()
+        L50:
+            r4 = r0
+            rq0 r4 = (defpackage.rq0) r4
+            boolean r5 = r4.e
+            if (r5 == 0) goto L64
+            int r4 = r4.nextInt()
+            android.view.View r4 = r7.getChildAt(r4)
+            boolean r4 = r4 instanceof android.widget.ScrollView
+            if (r4 == 0) goto L50
+            goto La4
+        L64:
+            dd r0 = r7.kk
+            if (r0 != 0) goto La1
+            float r0 = r8.getRawX()
+            float r4 = r7.ii
+            float r0 = r0 - r4
+            float r8 = r8.getRawY()
+            float r4 = r7.jj
+            float r8 = r8 - r4
+            float r4 = java.lang.Math.abs(r0)
+            float r5 = r7.g
+            int r4 = (r4 > r5 ? 1 : (r4 == r5 ? 0 : -1))
+            if (r4 <= 0) goto L8f
+            float r4 = java.lang.Math.abs(r0)
+            float r6 = java.lang.Math.abs(r8)
+            int r4 = (r4 > r6 ? 1 : (r4 == r6 ? 0 : -1))
+            if (r4 <= 0) goto L8f
+            dd r2 = defpackage.dd.d
+            goto L9e
+        L8f:
+            float r8 = -r8
+            int r4 = (r8 > r5 ? 1 : (r8 == r5 ? 0 : -1))
+            if (r4 <= 0) goto L9e
+            float r0 = java.lang.Math.abs(r0)
+            int r8 = (r8 > r0 ? 1 : (r8 == r0 ? 0 : -1))
+            if (r8 < 0) goto L9e
+            dd r2 = defpackage.dd.e
+        L9e:
+            r7.kk = r2
+            r0 = r2
+        La1:
+            if (r0 == 0) goto La4
+            return r3
+        La4:
+            return r1
+        La5:
+            android.view.VelocityTracker r8 = r7.ll
+            if (r8 == 0) goto Lac
+            r8.recycle()
+        Lac:
+            r7.ll = r2
+            return r1
+        Laf:
+            r7.a(r8)
+            return r1
+        */
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.fd.onInterceptTouchEvent(android.view.MotionEvent):boolean");
     }
 
     @Override // android.widget.LinearLayout, android.view.View
@@ -286,7 +273,7 @@ public final class fd extends LinearLayout {
                 float f3 = this.h;
                 if (iOrdinal2 != 0) {
                     if (iOrdinal2 != 1) {
-                        e40.oo();
+                        m40.oo();
                         return false;
                     }
                     float f4 = -rawY;
@@ -302,7 +289,7 @@ public final class fd extends LinearLayout {
                             duration.translationX(((24.0f * f) + getWidth()) * (fSignum != 0.0f ? fSignum : 1.0f));
                         } else {
                             if (iOrdinal == 1) {
-                                e40.oo();
+                                m40.oo();
                                 return false;
                             }
                             duration.translationY((-getHeight()) - (20.0f * f));
@@ -322,7 +309,7 @@ public final class fd extends LinearLayout {
                         duration.translationX(((24.0f * f) + getWidth()) * (fSignum2 != 0.0f ? fSignum2 : 1.0f));
                     } else {
                         if (iOrdinal == 1) {
-                            e40.oo();
+                            m40.oo();
                             return false;
                         }
                         duration.translationY((-getHeight()) - (20.0f * f));
@@ -381,7 +368,7 @@ public final class fd extends LinearLayout {
             if (i != -1) {
                 if (i != 1) {
                     if (i != 2) {
-                        e40.oo();
+                        m40.oo();
                         return false;
                     }
                     if (rawY2 > 0.0f) {
@@ -393,7 +380,7 @@ public final class fd extends LinearLayout {
                     if (height2 < 1) {
                         height2 = 1;
                     }
-                    setAlpha(1.0f - lr.kk(fAbs / height2, 0.0f, 0.8f));
+                    setAlpha(1.0f - v41.ii(fAbs / height2, 0.0f, 0.8f));
                     return true;
                 }
                 setTranslationX(rawX2);
@@ -402,7 +389,7 @@ public final class fd extends LinearLayout {
                 if (width2 < 1) {
                     width2 = 1;
                 }
-                setAlpha(1.0f - lr.kk(fAbs2 / width2, 0.0f, 0.8f));
+                setAlpha(1.0f - v41.ii(fAbs2 / width2, 0.0f, 0.8f));
             }
         }
         return true;
@@ -410,14 +397,14 @@ public final class fd extends LinearLayout {
 
     @Override // android.view.View
     public final boolean performAccessibilityAction(int i, Bundle bundle) {
-        fk0 fk0Var;
-        if (i != 1048576 || (fk0Var = this.d) == null) {
+        rk0 rk0Var;
+        if (i != 1048576 || (rk0Var = this.d) == null) {
             return super.performAccessibilityAction(i, bundle);
         }
-        if (fk0Var == null) {
+        if (rk0Var == null) {
             return true;
         }
-        fk0Var.h("a11y");
+        rk0Var.h("a11y");
         return true;
     }
 
@@ -429,7 +416,7 @@ public final class fd extends LinearLayout {
         this.c = i;
     }
 
-    public final void setOnClose(fk0 fk0Var) {
-        this.d = fk0Var;
+    public final void setOnClose(rk0 rk0Var) {
+        this.d = rk0Var;
     }
 }

@@ -1,6 +1,6 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class te {
     public final String a;
@@ -29,15 +29,15 @@ public final class te {
     }
 
     public final int hashCode() {
-        return Boolean.hashCode(this.e) + in0.d(this.d, in0.f(in0.f(this.a.hashCode() * 31, 31, this.b), 31, this.c), 31);
+        return Boolean.hashCode(this.e) + uj0.d(this.d, uj0.f(uj0.f(this.a.hashCode() * 31, 31, this.b), 31, this.c), 31);
     }
 
     public final String toString() {
-        StringBuilder sbSs = in0.ss("ComebackPlan(offerToken=", this.a, ", introPrice=", this.b, ", regularPrice=");
+        StringBuilder sbSs = uj0.ss("ComebackPlan(offerToken=", this.a, ", introPrice=", this.b, ", regularPrice=");
         sbSs.append(this.c);
         sbSs.append(", percentOff=");
         sbSs.append(this.d);
         sbSs.append(", firstMonthOnly=");
-        return ow1.ss(sbSs, this.e, ")");
+        return fy1.qq(sbSs, this.e, ")");
     }
 }

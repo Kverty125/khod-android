@@ -1,25 +1,22 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class h70 {
-    public double[] a = new double[0];
-    public double[] b = new double[0];
-    public final double[][] c;
-    public double[] d;
-    public int[] e;
-    public long[] f;
-    public byte[] g;
+public final class h70 extends t10 {
+    public /* synthetic */ Object f;
+    public final /* synthetic */ i70 g;
+    public int h;
 
-    public h70() {
-        double[][] dArr = new double[6][];
-        for (int i = 0; i < 6; i++) {
-            dArr[i] = new double[0];
-        }
-        this.c = dArr;
-        this.d = new double[0];
-        this.e = new int[0];
-        this.f = new long[0];
-        this.g = new byte[0];
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public h70(i70 i70Var, t10 t10Var) {
+        super(t10Var);
+        this.g = i70Var;
+    }
+
+    @Override // defpackage.gd
+    public final Object kk(Object obj) {
+        this.f = obj;
+        this.h |= Integer.MIN_VALUE;
+        return this.g.b(null, this);
     }
 }

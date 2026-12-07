@@ -1,77 +1,108 @@
 package defpackage;
 
 import java.util.ArrayList;
-import java.util.LinkedHashMap;
+import java.util.Iterator;
 import java.util.List;
-import java.util.Set;
-import java.util.TreeMap;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ce0 extends h12 implements jk0 {
-    public final /* synthetic */ fe0 g;
-    public final /* synthetic */ long h;
+public final class ce0 {
+    public static final List c = uy.h3("study/chess_traps.tsv", "study/chess_tactics.tsv", "study/chess_endgames.tsv");
+    public static final ArrayList d;
+    public final rk0 a;
+    public final o32 b = new o32(new w((Object) this, (byte) 12));
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ce0(fe0 fe0Var, long j, m10 m10Var) {
-        super(2, m10Var);
-        this.g = fe0Var;
-        this.h = j;
-    }
-
-    @Override // defpackage.jk0
-    public final Object g(Object obj, Object obj2) {
-        return ((ce0) jj((m10) obj2, (n20) obj)).kk(da2.a);
-    }
-
-    @Override // defpackage.gd
-    public final m10 jj(m10 m10Var, Object obj) {
-        return new ce0(this.g, this.h, m10Var);
-    }
-
-    @Override // defpackage.gd
-    public final Object kk(Object obj) throws Throwable {
-        Integer numA;
-        int iIntValue;
-        int i;
-        iq0.d2(obj);
-        List list = (List) ((il1) this.g.b2.a()).b.a();
-        ArrayList arrayList = new ArrayList();
-        for (Object obj2 : list) {
-            hl1 hl1Var = (hl1) obj2;
-            if (hl1Var.e.contains("daily") && (numA = hl1Var.a()) != null && 1 <= (iIntValue = numA.intValue()) && iIntValue < 6 && 1000 <= (i = hl1Var.d) && i < 2001) {
-                arrayList.add(obj2);
-            }
+    static {
+        List list = jw0.a;
+        ArrayList arrayList = new ArrayList(vy.j1(list, 10));
+        Iterator it = list.iterator();
+        while (it.hasNext()) {
+            arrayList.add("study/draughts_" + ((l80) it.next()).a + ".tsv");
         }
-        LinkedHashMap linkedHashMap = new LinkedHashMap();
-        int size = arrayList.size();
-        int i2 = 0;
-        while (i2 < size) {
-            Object obj3 = arrayList.get(i2);
-            i2++;
-            Integer numA2 = ((hl1) obj3).a();
-            numA2.getClass();
-            Object arrayList2 = linkedHashMap.get(numA2);
-            if (arrayList2 == null) {
-                arrayList2 = new ArrayList();
-                linkedHashMap.put(numA2, arrayList2);
-            }
-            ((List) arrayList2).add(obj3);
-        }
-        TreeMap treeMap = new TreeMap(linkedHashMap);
-        if (treeMap.isEmpty()) {
+        d = ty.r(c, arrayList);
+    }
+
+    public ce0(rk0 rk0Var) {
+        this.a = rk0Var;
+    }
+
+    public static zd0 b(ArrayList arrayList, final ue0 ue0Var, long j, String str) {
+        ue0Var.getClass();
+        Object obj = null;
+        if (arrayList.isEmpty()) {
             return null;
         }
-        Set setKeySet = treeMap.keySet();
-        setKeySet.getClass();
-        List listQ = ny.Q(setKeySet);
-        long size2 = listQ.size();
-        long j = this.h;
-        Object objE0 = f01.e0(treeMap, listQ.get((int) Math.floorMod(j, size2)));
-        objE0.getClass();
-        List listI = ny.I((Iterable) objE0, new nd1((byte) 12));
-        long j2 = (j * (-7046029254386353131L)) + 2685821657736338717L;
-        long j3 = (j2 ^ (j2 >>> 33)) * (-49064778989728563L);
-        return (hl1) listI.get((int) Math.floorMod(j3 ^ (j3 >>> 29), listI.size()));
+        final byte b = 0;
+        final byte b2 = 1;
+        List listB = ty.B(arrayList, y80.jj(new ii((Object) ty.O(ue0Var.a(j)), (byte) 8), new rk0() { // from class: be0
+            @Override // defpackage.rk0
+            public final Object h(Object obj2) {
+                byte b3 = b;
+                ue0 ue0Var2 = ue0Var;
+                zd0 zd0Var = (zd0) obj2;
+                switch (b3) {
+                    case 0:
+                        zd0Var.getClass();
+                        return Boolean.valueOf(ue0Var2.a.containsKey(zd0Var.a));
+                    default:
+                        zd0Var.getClass();
+                        String str2 = zd0Var.a;
+                        ue0Var2.getClass();
+                        str2.getClass();
+                        se0 se0Var = (se0) ue0Var2.a.get(str2);
+                        return Boolean.valueOf((se0Var != null ? se0Var.f : 0) > 0);
+                }
+            }
+        }, new rk0() { // from class: be0
+            @Override // defpackage.rk0
+            public final Object h(Object obj2) {
+                byte b3 = b2;
+                ue0 ue0Var2 = ue0Var;
+                zd0 zd0Var = (zd0) obj2;
+                switch (b3) {
+                    case 0:
+                        zd0Var.getClass();
+                        return Boolean.valueOf(ue0Var2.a.containsKey(zd0Var.a));
+                    default:
+                        zd0Var.getClass();
+                        String str2 = zd0Var.a;
+                        ue0Var2.getClass();
+                        str2.getClass();
+                        se0 se0Var = (se0) ue0Var2.a.get(str2);
+                        return Boolean.valueOf((se0Var != null ? se0Var.f : 0) > 0);
+                }
+            }
+        }));
+        for (Object obj2 : listB) {
+            if (!yq0.a(((zd0) obj2).a, str)) {
+                obj = obj2;
+                break;
+            }
+        }
+        zd0 zd0Var = (zd0) obj;
+        return zd0Var == null ? (zd0) ty.or(listB) : zd0Var;
+    }
+
+    public static ArrayList c(ArrayList arrayList, String str, String str2, ae0 ae0Var, Integer num) {
+        ArrayList arrayList2 = new ArrayList();
+        int size = arrayList.size();
+        int i = 0;
+        while (i < size) {
+            Object obj = arrayList.get(i);
+            i++;
+            zd0 zd0Var = (zd0) obj;
+            if (yq0.a(zd0Var.b, str) && (str2 == null || yq0.a(zd0Var.c, str2))) {
+                if (ae0Var == null || zd0Var.d == ae0Var) {
+                    if (num == null || zd0Var.f == num.intValue()) {
+                        arrayList2.add(obj);
+                    }
+                }
+            }
+        }
+        return arrayList2;
+    }
+
+    public final List a() {
+        return (List) this.b.a();
     }
 }

@@ -1,61 +1,46 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class lt0 {
-    private static final /* synthetic */ lt0[] $VALUES;
-    public static final jt0 Companion;
-    public static final lt0 ON_ANY;
-    public static final lt0 ON_CREATE;
-    public static final lt0 ON_DESTROY;
-    public static final lt0 ON_PAUSE;
-    public static final lt0 ON_RESUME;
-    public static final lt0 ON_START;
-    public static final lt0 ON_STOP;
+    public String a;
+    public Double b;
+    public Double c;
+    public int d;
+    public long e;
+    public Boolean f;
+    public int g;
 
-    static {
-        lt0 lt0Var = new lt0("ON_CREATE", 0);
-        ON_CREATE = lt0Var;
-        lt0 lt0Var2 = new lt0("ON_START", 1);
-        ON_START = lt0Var2;
-        lt0 lt0Var3 = new lt0("ON_RESUME", 2);
-        ON_RESUME = lt0Var3;
-        lt0 lt0Var4 = new lt0("ON_PAUSE", 3);
-        ON_PAUSE = lt0Var4;
-        lt0 lt0Var5 = new lt0("ON_STOP", 4);
-        ON_STOP = lt0Var5;
-        lt0 lt0Var6 = new lt0("ON_DESTROY", 5);
-        ON_DESTROY = lt0Var6;
-        lt0 lt0Var7 = new lt0("ON_ANY", 6);
-        ON_ANY = lt0Var7;
-        $VALUES = new lt0[]{lt0Var, lt0Var2, lt0Var3, lt0Var4, lt0Var5, lt0Var6, lt0Var7};
-        Companion = new jt0();
-    }
-
-    public static lt0 valueOf(String str) {
-        return (lt0) Enum.valueOf(lt0.class, str);
-    }
-
-    public static lt0[] values() {
-        return (lt0[]) $VALUES.clone();
-    }
-
-    public final mt0 a() {
-        switch (kt0.a[ordinal()]) {
-            case 1:
-            case 2:
-                return mt0.e;
-            case 3:
-            case 4:
-                return mt0.f;
-            case 5:
-                return mt0.g;
-            case 6:
-                return mt0.c;
-            default:
-                throw new IllegalArgumentException(this + " has no target state");
+    public final Boolean a(String str, boolean z, Double d, Double d2, long j) {
+        Double d3 = this.b;
+        Double d4 = this.c;
+        if (!str.equals(this.a)) {
+            this.e = Long.MIN_VALUE;
+        } else if (d3 != null && d4 != null && d != null && d2 != null) {
+            if (d.doubleValue() > d3.doubleValue() + 0.05d || d2.doubleValue() > d4.doubleValue() + 0.05d) {
+                this.e = j + 1500;
+                this.g++;
+            } else if (j < this.e) {
+                this.g++;
+            } else {
+                boolean z2 = d.doubleValue() < d3.doubleValue() - 0.05d;
+                boolean z3 = d2.doubleValue() < d4.doubleValue() - 0.05d;
+                if (z2 != z3) {
+                    if (!z3) {
+                        z = !z;
+                    }
+                    int i = this.d;
+                    int iMax = z ? Math.max(i, 0) + 1 : Math.min(i, 0) - 1;
+                    this.d = iMax;
+                    if (Math.abs(iMax) >= 2) {
+                        this.f = Boolean.valueOf(this.d > 0);
+                    }
+                }
+            }
         }
+        this.a = str;
+        this.b = d;
+        this.c = d2;
+        return this.f;
     }
 }

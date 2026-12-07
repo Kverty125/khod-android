@@ -1,38 +1,29 @@
 package defpackage;
 
-import android.view.View;
-import android.widget.LinearLayout;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class pp0 implements View.OnLongClickListener {
-    public final /* synthetic */ byte a;
-    public final /* synthetic */ LinearLayout b;
-    public final /* synthetic */ CharSequence c;
+public final class pp0 {
+    public static final pp0 c;
+    public static final pp0 d;
+    public static final /* synthetic */ pp0[] e;
 
-    public /* synthetic */ pp0(LinearLayout linearLayout, CharSequence charSequence, byte b) {
-        this.a = b;
-        this.b = linearLayout;
-        this.c = charSequence;
+    static {
+        pp0 pp0Var = new pp0("ADDED", 0);
+        c = pp0Var;
+        pp0 pp0Var2 = new pp0("ALREADY_HERE", 1);
+        d = pp0Var2;
+        pp0[] pp0VarArr = {pp0Var, pp0Var2};
+        e = pp0VarArr;
+        r40.qq(pp0VarArr);
     }
 
-    @Override // android.view.View.OnLongClickListener
-    public final boolean onLongClick(View view) {
-        byte b = this.a;
-        CharSequence charSequence = this.c;
-        LinearLayout linearLayout = this.b;
-        switch (b) {
-            case 0:
-                View childAt = linearLayout.getChildAt(1);
-                childAt.getClass();
-                d41.g0(childAt, charSequence);
-                break;
-            default:
-                View childAt2 = linearLayout.getChildAt(linearLayout.getChildCount() - 1);
-                childAt2.getClass();
-                d41.g0(childAt2, charSequence);
-                break;
-        }
-        return true;
+    public static pp0 valueOf(String str) {
+        return (pp0) Enum.valueOf(pp0.class, str);
+    }
+
+    public static pp0[] values() {
+        return (pp0[]) e.clone();
     }
 }

@@ -6,7 +6,7 @@ import android.graphics.Typeface;
 import android.widget.TextView;
 import androidx.work.impl.foreground.SystemForegroundService;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class r6 implements Runnable {
     public final /* synthetic */ byte c;
@@ -32,7 +32,7 @@ public final class r6 implements Runnable {
                 ((TextView) obj).setTypeface((Typeface) obj2, i);
                 break;
             case 1:
-                ((s12) obj).a((Intent) obj2, i);
+                ((q32) obj).a((Intent) obj2, i);
                 break;
             default:
                 ((SystemForegroundService) obj2).g.notify(i, (Notification) obj);

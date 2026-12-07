@@ -1,127 +1,112 @@
 package defpackage;
 
-import java.util.Iterator;
-import java.util.List;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class t41 {
-    public final List a;
-    public final int b;
+    public final boolean a;
+    public final int a0;
+    public final boolean a1;
+    public final boolean b;
     public final boolean c;
-    public final long d;
+    public final boolean d;
     public final boolean e;
-    public final short f;
-    public final ou0 g;
+    public final boolean f;
+    public final boolean g;
+    public final boolean h;
+    public final int ii;
+    public final int jj;
+    public final int kk;
+    public final int ll;
+    public final int mm;
+    public final int nn;
+    public final boolean oo;
+    public final boolean pp;
+    public final boolean qq;
+    public final boolean rr;
+    public final boolean ss;
+    public final boolean tt;
+    public final boolean uu;
+    public final yh1 vv;
+    public final yh1 ww;
+    public final boolean xx;
+    public final boolean yy;
+    public final boolean zz;
 
-    /* JADX WARN: Type inference failed for: r1v10, types: [int, short] */
-    public t41(List list) {
-        boolean z;
-        long j;
-        this.a = list;
-        Iterator it = list.iterator();
-        if (!it.hasNext()) {
-            e40.kk();
-            throw null;
-        }
-        int iD3 = j40.d3((String) it.next());
-        while (it.hasNext()) {
-            int iD4 = j40.d3((String) it.next());
-            if (iD3 < iD4) {
-                iD3 = iD4;
-            }
-        }
-        this.b = iD3;
-        List list2 = this.a;
-        int i = 0;
-        if (!list2.isEmpty()) {
-            Iterator it2 = list2.iterator();
-            while (true) {
-                if (!it2.hasNext()) {
-                    z = false;
-                    break;
-                }
-                String str = (String) it2.next();
-                str.getClass();
-                if (!str.equals("default") && !str.equals("trapper")) {
-                    z = true;
-                    break;
-                }
-            }
-        } else {
-            z = false;
-            break;
-        }
-        this.c = z;
-        Iterator it3 = this.a.iterator();
-        if (!it3.hasNext()) {
-            e40.kk();
-            throw null;
-        }
-        String str2 = (String) it3.next();
-        str2.getClass();
-        long j2 = 3000;
-        long j3 = str2.equals("crazy") ? 3000L : str2.equals("trapper") ? 1500L : 0L;
-        loop2: while (true) {
-            j = j3;
-            do {
-                if (!it3.hasNext()) {
-                    break loop2;
-                }
-                String str3 = (String) it3.next();
-                str3.getClass();
-                j3 = str3.equals("crazy") ? 3000L : str3.equals("trapper") ? 1500L : 0L;
-            } while (j >= j3);
-        }
-        this.d = j;
-        this.e = this.a.contains("trader");
-        List list3 = this.a;
-        if (!list3.isEmpty()) {
-            Iterator it4 = list3.iterator();
-            while (it4.hasNext()) {
-                if (!jq0.b((String) it4.next(), "default") && (i = i + 1) < 0) {
-                    oy.j3();
-                    throw null;
-                }
-            }
-        }
-        if (i == 0) {
-            j2 = 0;
-        } else if (i != 1) {
-            j2 = 4500;
-        }
-        this.f = (int) j2;
-        ou0 ou0VarIi = oy.ii();
-        if (this.d > 0) {
-            ou0VarIi.add(s41.c);
-        }
-        if (this.a.contains("trapper")) {
-            ou0VarIi.add(s41.d);
-        }
-        if (this.e) {
-            ou0VarIi.add(s41.e);
-        }
-        if (this.c) {
-            ou0VarIi.add(s41.f);
-        }
-        List list4 = this.a;
-        if (!list4.isEmpty()) {
-            Iterator it5 = list4.iterator();
-            while (it5.hasNext()) {
-                if (!jq0.b((String) it5.next(), "trapper")) {
-                    ou0VarIi.add(s41.g);
-                    break;
-                }
-            }
-        }
-        this.g = oy.b(ou0VarIi);
+    public t41(boolean z, boolean z2, boolean z3, boolean z4, boolean z5, boolean z6, boolean z7, boolean z8, int i, int i2, int i3, int i4, int i5, int i6, boolean z9, boolean z10, boolean z11, boolean z12, boolean z13, boolean z14, boolean z15, yh1 yh1Var, yh1 yh1Var2, boolean z16, boolean z17, boolean z18, int i7, boolean z19) {
+        yh1Var2.getClass();
+        this.a = z;
+        this.b = z2;
+        this.c = z3;
+        this.d = z4;
+        this.e = z5;
+        this.f = z6;
+        this.g = z7;
+        this.h = z8;
+        this.ii = i;
+        this.jj = i2;
+        this.kk = i3;
+        this.ll = i4;
+        this.mm = i5;
+        this.nn = i6;
+        this.oo = z9;
+        this.pp = z10;
+        this.qq = z11;
+        this.rr = z12;
+        this.ss = z13;
+        this.tt = z14;
+        this.uu = z15;
+        this.vv = yh1Var;
+        this.ww = yh1Var2;
+        this.xx = z16;
+        this.yy = z17;
+        this.zz = z18;
+        this.a0 = i7;
+        this.a1 = z19;
     }
 
-    public final String a() {
-        return (String) ny.i(this.a);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof t41)) {
+            return false;
+        }
+        t41 t41Var = (t41) obj;
+        return this.a == t41Var.a && this.b == t41Var.b && this.c == t41Var.c && this.d == t41Var.d && this.e == t41Var.e && this.f == t41Var.f && this.g == t41Var.g && this.h == t41Var.h && this.ii == t41Var.ii && this.jj == t41Var.jj && this.kk == t41Var.kk && this.ll == t41Var.ll && this.mm == t41Var.mm && this.nn == t41Var.nn && this.oo == t41Var.oo && this.pp == t41Var.pp && this.qq == t41Var.qq && this.rr == t41Var.rr && this.ss == t41Var.ss && this.tt == t41Var.tt && this.uu == t41Var.uu && this.vv == t41Var.vv && this.ww == t41Var.ww && this.xx == t41Var.xx && this.yy == t41Var.yy && this.zz == t41Var.zz && this.a0 == t41Var.a0 && this.a1 == t41Var.a1;
+    }
+
+    public final int hashCode() {
+        return Boolean.hashCode(this.a1) + uj0.d(this.a0, fy1.e(fy1.e(fy1.e((this.ww.hashCode() + ((this.vv.hashCode() + fy1.e(fy1.e(fy1.e(fy1.e(fy1.e(fy1.e(fy1.e(uj0.d(this.nn, uj0.d(this.mm, uj0.d(this.ll, uj0.d(this.kk, uj0.d(this.jj, uj0.d(this.ii, fy1.e(fy1.e(fy1.e(fy1.e(fy1.e(fy1.e(fy1.e(Boolean.hashCode(this.a) * 31, 31, this.b), 31, this.c), 31, this.d), 31, this.e), 31, this.f), 31, this.g), 31, this.h), 31), 31), 31), 31), 31), 31), 31, this.oo), 31, this.pp), 31, this.qq), 31, this.rr), 31, this.ss), 31, this.tt), 31, this.uu)) * 31)) * 31, 31, this.xx), 31, this.yy), 31, this.zz), 31);
     }
 
     public final String toString() {
-        return ny.o(this.a, "+", null, null, null, 62);
+        StringBuilder sb = new StringBuilder("MoveFeatures(isCapture=");
+        sb.append(this.a);
+        sb.append(", isCheck=");
+        sb.append(this.b);
+        sb.append(", isMate=");
+        fy1.vv(sb, this.c, ", isCastle=", this.d, ", isPromotion=");
+        fy1.vv(sb, this.e, ", isPawnMove=", this.f, ", isKingMove=");
+        fy1.vv(sb, this.g, ", isQueenMove=", this.h, ", centerGain=");
+        fy1.uu(sb, this.ii, ", enemyKingDistanceGain=", this.jj, ", ownKingDistanceGain=");
+        fy1.uu(sb, this.kk, ", captureValue=", this.ll, ", ownMaterialLoss=");
+        fy1.uu(sb, this.mm, ", enemyMaterialLoss=", this.nn, ", developmentMove=");
+        fy1.vv(sb, this.oo, ", earlyQueenPenalty=", this.pp, ", createsPawnWeakness=");
+        fy1.vv(sb, this.qq, ", isPawnTrade=", this.rr, ", isQueenTrade=");
+        fy1.vv(sb, this.ss, ", isCentralPawnCapture=", this.tt, ", forcesKingMove=");
+        sb.append(this.uu);
+        sb.append(", capturedPieceType=");
+        sb.append(this.vv);
+        sb.append(", movedPieceType=");
+        sb.append(this.ww);
+        sb.append(", opensFileNearEnemyKing=");
+        sb.append(this.xx);
+        sb.append(", isKingZonePieceSac=");
+        fy1.vv(sb, this.yy, ", isExchangeSacrifice=", this.zz, ", tradeThreatsCreated=");
+        sb.append(this.a0);
+        sb.append(", isEqualTrade=");
+        sb.append(this.a1);
+        sb.append(")");
+        return sb.toString();
     }
 }

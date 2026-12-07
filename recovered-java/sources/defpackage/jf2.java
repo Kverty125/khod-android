@@ -1,40 +1,72 @@
 package defpackage;
 
-import android.content.Context;
-import java.util.UUID;
+import java.util.Map;
+import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class jf2 implements Runnable {
-    public final /* synthetic */ cu1 c;
-    public final /* synthetic */ UUID d;
-    public final /* synthetic */ ai0 e;
-    public final /* synthetic */ Context f;
-    public final /* synthetic */ kf2 g;
+public final class jf2 {
+    public final ph a;
+    public final int[] b;
+    public final Set c;
+    public final Set d;
+    public final Set e;
+    public final boolean f;
+    public final boolean[] g;
+    public final Map h;
+    public final Set ii;
+    public final boolean jj;
 
-    public jf2(kf2 kf2Var, cu1 cu1Var, UUID uuid, ai0 ai0Var, Context context) {
-        this.g = kf2Var;
-        this.c = cu1Var;
-        this.d = uuid;
-        this.e = ai0Var;
-        this.f = context;
+    /* JADX WARN: Multi-variable type inference failed */
+    public jf2(ph phVar, int[] iArr, Set set, Set set2, Set set3, int i, boolean[] zArr, float[] fArr, Map map, Set set4, boolean z) {
+        this.a = phVar;
+        this.b = iArr;
+        this.c = set;
+        this.d = set2;
+        this.e = set3;
+        this.f = i;
+        this.g = zArr;
+        this.h = map;
+        this.ii = set4;
+        this.jj = z;
+        int length = iArr.length;
+        int i2 = phVar.f;
+        if (length == i2 * i2) {
+            return;
+        }
+        m40.qq("Failed requirement.");
+        throw null;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        try {
-            if (!(this.c.c instanceof ll)) {
-                String string = this.d.toString();
-                wf2 wf2VarIi = this.g.c.ii(string);
-                if (wf2VarIi == null || in0.a(wf2VarIi.b)) {
-                    throw new IllegalStateException("Calls to setForegroundAsync() must complete before a ListenableWorker signals completion of work by returning an instance of Result.");
-                }
-                this.g.b.g(string, this.e);
-                this.f.startService(v12.a(this.f, sh2.rr(wf2VarIi), this.e));
+    public final String a() {
+        char c;
+        StringBuilder sb = new StringBuilder();
+        int[] iArr = this.b;
+        int length = iArr.length;
+        for (int i = 0; i < length; i++) {
+            if (i > 0 && i % this.a.f == 0) {
+                sb.append('/');
             }
-            this.c.jj(null);
-        } catch (Throwable th) {
-            this.c.kk(th);
+            if (this.e.contains(Integer.valueOf(i))) {
+                c = '#';
+            } else if (this.c.contains(Integer.valueOf(i))) {
+                c = '?';
+            } else if (this.d.contains(Integer.valueOf(i))) {
+                c = '*';
+            } else {
+                int i2 = iArr[i];
+                if (i2 == -2) {
+                    c = 'B';
+                } else if (i2 == -1) {
+                    c = 'b';
+                } else if (i2 != 1) {
+                    c = i2 != 2 ? '.' : 'W';
+                } else {
+                    c = 'w';
+                }
+            }
+            sb.append(c);
         }
+        return sb.toString();
     }
 }

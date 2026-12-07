@@ -1,37 +1,222 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.nio.charset.Charset;
+import java.util.AbstractList;
+import java.util.Arrays;
+import java.util.Collection;
+import java.util.RandomAccess;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class oq2 extends oo2 {
-    private static final oq2 zzb;
-    private int zzd;
-    private boolean zze;
-    private boolean zzf;
+public final class oq2 extends yp2 implements RandomAccess, pq2 {
+    public static final int[] f;
+    public static final oq2 g;
+    public int[] d;
+    public int e;
 
     static {
-        oq2 oq2Var = new oq2();
-        zzb = oq2Var;
-        oo2.f(oq2.class, oq2Var);
+        int[] iArr = new int[0];
+        f = iArr;
+        g = new oq2(iArr, 0, false);
     }
 
-    @Override // defpackage.oo2
-    public final Object jj(int i) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
+    public oq2(int[] iArr, int i, boolean z) {
+        super(z);
+        this.d = iArr;
+        this.e = i;
+    }
+
+    @Override // defpackage.qq2
+    public final /* bridge */ /* synthetic */ qq2 a(int i) {
+        if (i >= this.e) {
+            return new oq2(i == 0 ? f : Arrays.copyOf(this.d, i), this.e, true);
         }
-        if (i2 == 2) {
-            return new mp2(zzb, "\u0004\u0002\u0000\u0001\u0001\u0002\u0002\u0000\u0000\u0000\u0001ဇ\u0000\u0002ဇ\u0001", new Object[]{"zzd", "zze", "zzf"});
+        throw new IllegalArgumentException();
+    }
+
+    @Override // java.util.AbstractList, java.util.List
+    public final void add(int i, Object obj) {
+        int i2;
+        int iIntValue = ((Integer) obj).intValue();
+        b();
+        if (i < 0 || i > (i2 = this.e)) {
+            m40.mm(uj0.mm(i, this.e, "Index:", ", Size:"));
+            return;
         }
-        if (i2 == 3) {
-            return new oq2();
+        int i3 = i + 1;
+        int[] iArr = this.d;
+        int length = iArr.length;
+        if (i2 < length) {
+            System.arraycopy(iArr, i, iArr, i3, i2 - i);
+        } else {
+            int[] iArr2 = new int[Math.max(((length * 3) / 2) + 1, 10)];
+            System.arraycopy(this.d, 0, iArr2, 0, i);
+            System.arraycopy(this.d, i, iArr2, i3, this.e - i);
+            this.d = iArr2;
         }
-        if (i2 == 4) {
-            return new nn2(zzb);
+        this.d[i] = iIntValue;
+        this.e++;
+        ((AbstractList) this).modCount++;
+    }
+
+    @Override // defpackage.yp2, java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final boolean addAll(Collection collection) {
+        b();
+        Charset charset = uq2.a;
+        collection.getClass();
+        if (!(collection instanceof oq2)) {
+            return super.addAll(collection);
         }
-        if (i2 == 5) {
-            return zzb;
+        oq2 oq2Var = (oq2) collection;
+        int i = oq2Var.e;
+        if (i == 0) {
+            return false;
         }
-        throw null;
+        int i2 = this.e;
+        if (Integer.MAX_VALUE - i2 < i) {
+            throw new OutOfMemoryError();
+        }
+        int i3 = i2 + i;
+        int[] iArrCopyOf = this.d;
+        if (i3 > iArrCopyOf.length) {
+            iArrCopyOf = Arrays.copyOf(iArrCopyOf, i3);
+            this.d = iArrCopyOf;
+        }
+        System.arraycopy(oq2Var.d, 0, iArrCopyOf, this.e, oq2Var.e);
+        this.e = i3;
+        ((AbstractList) this).modCount++;
+        return true;
+    }
+
+    public final int c(int i) {
+        e(i);
+        return this.d[i];
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final boolean contains(Object obj) {
+        return indexOf(obj) != -1;
+    }
+
+    public final void d(int i) {
+        b();
+        int i2 = this.e;
+        int[] iArr = this.d;
+        int length = iArr.length;
+        if (i2 == length) {
+            iArr = new int[Math.max(((length * 3) / 2) + 1, 10)];
+            System.arraycopy(this.d, 0, iArr, 0, this.e);
+            this.d = iArr;
+        }
+        int i3 = this.e;
+        this.e = i3 + 1;
+        iArr[i3] = i;
+    }
+
+    public final void e(int i) {
+        if (i < 0 || i >= this.e) {
+            m40.mm(uj0.mm(i, this.e, "Index:", ", Size:"));
+        }
+    }
+
+    @Override // defpackage.yp2, java.util.AbstractList, java.util.Collection, java.util.List
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof oq2)) {
+            return super.equals(obj);
+        }
+        oq2 oq2Var = (oq2) obj;
+        if (this.e != oq2Var.e) {
+            return false;
+        }
+        int[] iArr = oq2Var.d;
+        for (int i = 0; i < this.e; i++) {
+            if (this.d[i] != iArr[i]) {
+                return false;
+            }
+        }
+        return true;
+    }
+
+    @Override // java.util.AbstractList, java.util.List
+    public final /* synthetic */ Object get(int i) {
+        e(i);
+        return Integer.valueOf(this.d[i]);
+    }
+
+    @Override // defpackage.yp2, java.util.AbstractList, java.util.Collection, java.util.List
+    public final int hashCode() {
+        int i = 1;
+        for (int i2 = 0; i2 < this.e; i2++) {
+            i = (i * 31) + this.d[i2];
+        }
+        return i;
+    }
+
+    @Override // java.util.AbstractList, java.util.List
+    public final int indexOf(Object obj) {
+        if (!(obj instanceof Integer)) {
+            return -1;
+        }
+        int iIntValue = ((Integer) obj).intValue();
+        int i = this.e;
+        for (int i2 = 0; i2 < i; i2++) {
+            if (this.d[i2] == iIntValue) {
+                return i2;
+            }
+        }
+        return -1;
+    }
+
+    @Override // defpackage.yp2, java.util.AbstractList, java.util.List
+    public final /* bridge */ /* synthetic */ Object remove(int i) {
+        b();
+        e(i);
+        int[] iArr = this.d;
+        int i2 = iArr[i];
+        int i3 = this.e;
+        if (i < i3 - 1) {
+            System.arraycopy(iArr, i + 1, iArr, i, (i3 - i) - 1);
+        }
+        this.e--;
+        ((AbstractList) this).modCount++;
+        return Integer.valueOf(i2);
+    }
+
+    @Override // java.util.AbstractList
+    public final void removeRange(int i, int i2) {
+        b();
+        if (i2 < i) {
+            m40.mm("toIndex < fromIndex");
+            return;
+        }
+        int[] iArr = this.d;
+        System.arraycopy(iArr, i2, iArr, i, this.e - i2);
+        this.e -= i2 - i;
+        ((AbstractList) this).modCount++;
+    }
+
+    @Override // java.util.AbstractList, java.util.List
+    public final /* bridge */ /* synthetic */ Object set(int i, Object obj) {
+        int iIntValue = ((Integer) obj).intValue();
+        b();
+        e(i);
+        int[] iArr = this.d;
+        int i2 = iArr[i];
+        iArr[i] = iIntValue;
+        return Integer.valueOf(i2);
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final int size() {
+        return this.e;
+    }
+
+    @Override // java.util.AbstractList, java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final /* bridge */ /* synthetic */ boolean add(Object obj) {
+        d(((Integer) obj).intValue());
+        return true;
     }
 }

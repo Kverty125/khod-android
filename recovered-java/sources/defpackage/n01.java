@@ -1,32 +1,36 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import androidx.coordinatorlayout.widget.CoordinatorLayout;
+import com.chess.assistant.MainActivity;
+import java.util.WeakHashMap;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class n01 {
-    public static final n01 c;
-    public static final n01 d;
-    public static final n01 e;
-    public static final /* synthetic */ n01[] f;
+public final class n01 extends wx1 {
+    public final /* synthetic */ MainActivity a;
+    public final /* synthetic */ xx1 b;
 
-    static {
-        n01 n01Var = new n01("FINISHED", 0);
-        c = n01Var;
-        n01 n01Var2 = new n01("STOPPED", 1);
-        d = n01Var2;
-        n01 n01Var3 = new n01("ENGINE_FAILED", 2);
-        e = n01Var3;
-        n01[] n01VarArr = {n01Var, n01Var2, n01Var3};
-        f = n01VarArr;
-        oy.ll(n01VarArr);
+    public n01(MainActivity mainActivity, xx1 xx1Var) {
+        this.a = mainActivity;
+        this.b = xx1Var;
     }
 
-    public static n01 valueOf(String str) {
-        return (n01) Enum.valueOf(n01.class, str);
-    }
-
-    public static n01[] values() {
-        return (n01[]) f.clone();
+    @Override // defpackage.wx1
+    public final void a(td tdVar) {
+        MainActivity mainActivity = this.a;
+        if (mainActivity.at == this.b) {
+            mainActivity.on = 0;
+            if (mainActivity.isFinishing() || mainActivity.isDestroyed()) {
+                return;
+            }
+            k0 k0Var = mainActivity.a1;
+            if (k0Var == null) {
+                yq0.d2("binding");
+                throw null;
+            }
+            CoordinatorLayout coordinatorLayout = k0Var.a;
+            WeakHashMap weakHashMap = le2.a;
+            be2.c(coordinatorLayout);
+        }
     }
 }

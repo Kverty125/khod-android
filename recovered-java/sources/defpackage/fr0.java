@@ -1,47 +1,55 @@
 package defpackage;
 
-import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class fr0 extends t9 {
-    public final cr0 b;
-    public yw0 c;
-    public final /* synthetic */ gr0 d;
-    public final /* synthetic */ kp0 e;
+public final class fr0 {
+    public final String a;
+    public final String b;
+    public final String c;
+    public final String d;
+    public final int e;
+    public final int f;
+    public final int g;
+    public final boolean h;
 
-    public fr0(cr0 cr0Var, gr0 gr0Var, kp0 kp0Var) {
-        this.d = gr0Var;
-        this.e = kp0Var;
-        this.b = cr0Var;
+    public fr0(String str, String str2, String str3, String str4, int i, int i2, int i3, boolean z) {
+        str.getClass();
+        str2.getClass();
+        str3.getClass();
+        str4.getClass();
+        this.a = str;
+        this.b = str2;
+        this.c = str3;
+        this.d = str4;
+        this.e = i;
+        this.f = i2;
+        this.g = i3;
+        this.h = z;
     }
 
-    @Override // defpackage.t9
-    public final void a(Object obj, Object obj2) {
-        yw0 yw0Var = (yw0) obj;
-        boolean z = obj2 == null;
-        cr0 cr0Var = this.b;
-        yw0 yw0Var2 = z ? cr0Var : this.c;
-        if (yw0Var2 != null) {
-            AtomicReferenceFieldUpdater atomicReferenceFieldUpdater = yw0.c;
-            while (!atomicReferenceFieldUpdater.compareAndSet(yw0Var, this, yw0Var2)) {
-                if (atomicReferenceFieldUpdater.get(yw0Var) != this) {
-                    return;
-                }
-            }
-            if (z) {
-                yw0 yw0Var3 = this.c;
-                yw0Var3.getClass();
-                cr0Var.g(yw0Var3);
-            }
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (!(obj instanceof fr0)) {
+            return false;
+        }
+        fr0 fr0Var = (fr0) obj;
+        return yq0.a(this.a, fr0Var.a) && yq0.a(this.b, fr0Var.b) && yq0.a(this.c, fr0Var.c) && yq0.a(this.d, fr0Var.d) && this.e == fr0Var.e && this.f == fr0Var.f && this.g == fr0Var.g && this.h == fr0Var.h;
     }
 
-    @Override // defpackage.t9
-    public final on c(Object obj) {
-        if (this.d.b2() == this.e) {
-            return null;
-        }
-        return iq0.e;
+    public final int hashCode() {
+        return Boolean.hashCode(this.h) + uj0.d(this.g, uj0.d(this.f, uj0.d(this.e, uj0.f(uj0.f(uj0.f(this.a.hashCode() * 31, 31, this.b), 31, this.c), 31, this.d), 31), 31), 31);
+    }
+
+    public final String toString() {
+        StringBuilder sbSs = uj0.ss("ItemLine(itemId=", this.a, ", title=", this.b, ", theme=");
+        uj0.vv(sbSs, this.c, ", kind=", this.d, ", done=");
+        fy1.uu(sbSs, this.e, ", tries=", this.f, ", studentsWithMistakes=");
+        sbSs.append(this.g);
+        sbSs.append(", recurring=");
+        sbSs.append(this.h);
+        sbSs.append(")");
+        return sbSs.toString();
     }
 }

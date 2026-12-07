@@ -1,39 +1,40 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.Iterator;
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ck1 {
     public final String a;
-    public final byte b;
-    public final byte c;
-    public final short d;
+    public final List b;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r1v1, types: [int, short] */
-    public ck1(int i, int i2, long j, String str) {
-        str.getClass();
+    public ck1(String str, List list) {
         this.a = str;
-        this.b = i;
-        this.c = i2;
-        this.d = (int) j;
+        this.b = list;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    public final xj1 a(String str) {
+        Object next;
+        boolean zEquals;
+        Iterator it = this.b.iterator();
+        while (it.hasNext()) {
+            next = it.next();
+            xj1 xj1Var = (xj1) next;
+            xj1Var.getClass();
+            boolean z = xj1Var.f;
+            String str2 = xj1Var.a;
+            if (z) {
+                str2.getClass();
+                zEquals = str.startsWith(str2) && str.length() > str2.length() && str.length() <= 96;
+            } else {
+                zEquals = str.equals(str2);
+            }
+            if (zEquals) {
+                return (xj1) next;
+            }
         }
-        if (!(obj instanceof ck1)) {
-            return false;
-        }
-        ck1 ck1Var = (ck1) obj;
-        return jq0.b(this.a, ck1Var.a) && this.b == ck1Var.b && this.c == ck1Var.c && ((long) this.d) == ((long) ck1Var.d);
-    }
-
-    public final int hashCode() {
-        return Long.hashCode(this.d) + in0.d(this.c, in0.d(this.b, this.a.hashCode() * 31, 31), 31);
-    }
-
-    public final String toString() {
-        return "ProbeRequest(fen=" + this.a + ", depth=" + ((int) this.b) + ", multiPv=" + ((int) this.c) + ", timeoutMs=" + this.d + ")";
+        next = null;
+        return (xj1) next;
     }
 }

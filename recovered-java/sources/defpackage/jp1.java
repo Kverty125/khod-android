@@ -1,20 +1,50 @@
 package defpackage;
 
-import android.os.Process;
+import android.content.Context;
+import android.graphics.Rect;
+import android.util.AttributeSet;
+import android.view.ViewGroup;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class jp1 extends Thread {
-    public final byte c;
+public class jp1 extends ViewGroup.MarginLayoutParams {
+    public vp1 a;
+    public final Rect b;
+    public boolean c;
+    public boolean d;
 
-    public jp1(Runnable runnable) {
-        super(runnable, "fonts-androidx");
-        this.c = (byte) 10;
+    public jp1(Context context, AttributeSet attributeSet) {
+        super(context, attributeSet);
+        this.b = new Rect();
+        this.c = true;
+        this.d = false;
     }
 
-    @Override // java.lang.Thread, java.lang.Runnable
-    public final void run() {
-        Process.setThreadPriority(this.c);
-        super.run();
+    public jp1(int i, int i2) {
+        super(i, i2);
+        this.b = new Rect();
+        this.c = true;
+        this.d = false;
+    }
+
+    public jp1(ViewGroup.MarginLayoutParams marginLayoutParams) {
+        super(marginLayoutParams);
+        this.b = new Rect();
+        this.c = true;
+        this.d = false;
+    }
+
+    public jp1(ViewGroup.LayoutParams layoutParams) {
+        super(layoutParams);
+        this.b = new Rect();
+        this.c = true;
+        this.d = false;
+    }
+
+    public jp1(jp1 jp1Var) {
+        super((ViewGroup.LayoutParams) jp1Var);
+        this.b = new Rect();
+        this.c = true;
+        this.d = false;
     }
 }

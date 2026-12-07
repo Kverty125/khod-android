@@ -1,356 +1,401 @@
-.class public final enum Llt0;
-.super Ljava/lang/Enum;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final Llt0;
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# static fields
-.field private static final synthetic $VALUES:[Llt0;
+# instance fields
+.field public a:Ljava/lang/String;
 
-.field public static final Companion:Ljt0;
+.field public b:Ljava/lang/Double;
 
-.field public static final enum ON_ANY:Llt0;
+.field public c:Ljava/lang/Double;
 
-.field public static final enum ON_CREATE:Llt0;
+.field public d:I
 
-.field public static final enum ON_DESTROY:Llt0;
+.field public e:J
 
-.field public static final enum ON_PAUSE:Llt0;
+.field public f:Ljava/lang/Boolean;
 
-.field public static final enum ON_RESUME:Llt0;
-
-.field public static final enum ON_START:Llt0;
-
-.field public static final enum ON_STOP:Llt0;
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 9
-
-    .line 1
-    new-instance v0, Llt0;
-
-    .line 2
-    .line 3
-    const-string v1, "ON_CREATE"
-
-    .line 4
-    .line 5
-    const/4 v2, 0x0
-
-    .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 7
-    .line 8
-    .line 9
-    sput-object v0, Llt0;->ON_CREATE:Llt0;
-
-    .line 10
-    .line 11
-    new-instance v1, Llt0;
-
-    .line 12
-    .line 13
-    const-string v2, "ON_START"
-
-    .line 14
-    .line 15
-    const/4 v3, 0x1
-
-    .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 17
-    .line 18
-    .line 19
-    sput-object v1, Llt0;->ON_START:Llt0;
-
-    .line 20
-    .line 21
-    new-instance v2, Llt0;
-
-    .line 22
-    .line 23
-    const-string v3, "ON_RESUME"
-
-    .line 24
-    .line 25
-    const/4 v4, 0x2
-
-    .line 26
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 27
-    .line 28
-    .line 29
-    sput-object v2, Llt0;->ON_RESUME:Llt0;
-
-    .line 30
-    .line 31
-    new-instance v3, Llt0;
-
-    .line 32
-    .line 33
-    const-string v4, "ON_PAUSE"
-
-    .line 34
-    .line 35
-    const/4 v5, 0x3
-
-    .line 36
-    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 37
-    .line 38
-    .line 39
-    sput-object v3, Llt0;->ON_PAUSE:Llt0;
-
-    .line 40
-    .line 41
-    new-instance v4, Llt0;
-
-    .line 42
-    .line 43
-    const-string v5, "ON_STOP"
-
-    .line 44
-    .line 45
-    const/4 v6, 0x4
-
-    .line 46
-    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 47
-    .line 48
-    .line 49
-    sput-object v4, Llt0;->ON_STOP:Llt0;
-
-    .line 50
-    .line 51
-    new-instance v5, Llt0;
-
-    .line 52
-    .line 53
-    const-string v6, "ON_DESTROY"
-
-    .line 54
-    .line 55
-    const/4 v7, 0x5
-
-    .line 56
-    invoke-direct {v5, v6, v7}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 57
-    .line 58
-    .line 59
-    sput-object v5, Llt0;->ON_DESTROY:Llt0;
-
-    .line 60
-    .line 61
-    new-instance v6, Llt0;
-
-    .line 62
-    .line 63
-    const-string v7, "ON_ANY"
-
-    .line 64
-    .line 65
-    const/4 v8, 0x6
-
-    .line 66
-    invoke-direct {v6, v7, v8}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 67
-    .line 68
-    .line 69
-    sput-object v6, Llt0;->ON_ANY:Llt0;
-
-    .line 70
-    .line 71
-    filled-new-array/range {v0 .. v6}, [Llt0;
-
-    .line 72
-    .line 73
-    .line 74
-    move-result-object v0
-
-    .line 75
-    sput-object v0, Llt0;->$VALUES:[Llt0;
-
-    .line 76
-    .line 77
-    new-instance v0, Ljt0;
-
-    .line 78
-    .line 79
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    .line 80
-    .line 81
-    .line 82
-    sput-object v0, Llt0;->Companion:Ljt0;
-
-    .line 83
-    .line 84
-    return-void
-.end method
-
-.method public static valueOf(Ljava/lang/String;)Llt0;
-    .locals 1
-
-    .line 1
-    const-class v0, Llt0;
-
-    .line 2
-    .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    check-cast p0, Llt0;
-
-    .line 8
-    .line 9
-    return-object p0
-.end method
-
-.method public static values()[Llt0;
-    .locals 1
-
-    .line 1
-    sget-object v0, Llt0;->$VALUES:[Llt0;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, [Ljava/lang/Object;->clone()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    check-cast v0, [Llt0;
-
-    .line 8
-    .line 9
-    return-object v0
-.end method
+.field public g:I
 
 
 # virtual methods
-.method public final a()Lmt0;
-    .locals 2
+.method public final a(Ljava/lang/String;ZLjava/lang/Double;Ljava/lang/Double;J)Ljava/lang/Boolean;
+    .locals 11
 
     .line 1
-    sget-object v0, Lkt0;->a:[I
+    move-object v0, p4
 
     .line 2
-    .line 3
-    invoke-virtual {p0}, Ljava/lang/Enum;->ordinal()I
+    iget-object v1, p0, Llt0;->b:Ljava/lang/Double;
 
+    .line 3
     .line 4
+    iget-object v2, p0, Llt0;->c:Ljava/lang/Double;
+
     .line 5
     .line 6
-    move-result v1
+    iget-object v3, p0, Llt0;->a:Ljava/lang/String;
 
     .line 7
-    aget v0, v0, v1
-
     .line 8
-    .line 9
-    packed-switch v0, :pswitch_data_0
+    invoke-virtual {p1, v3}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
+    .line 9
     .line 10
     .line 11
+    move-result v3
+
     .line 12
-    new-instance v0, Ljava/lang/IllegalArgumentException;
+    if-nez v3, :cond_0
 
     .line 13
     .line 14
-    new-instance v1, Ljava/lang/StringBuilder;
+    const-wide/high16 v1, -0x8000000000000000L
 
     .line 15
     .line 16
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+    iput-wide v1, p0, Llt0;->e:J
 
     .line 17
     .line 18
-    .line 19
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    goto/16 :goto_4
 
+    .line 19
     .line 20
+    :cond_0
+    if-eqz v1, :cond_9
+
     .line 21
     .line 22
-    const-string p0, " has no target state"
+    if-eqz v2, :cond_9
 
     .line 23
     .line 24
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    if-eqz p3, :cond_9
 
     .line 25
     .line 26
-    .line 27
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    if-eqz v0, :cond_9
 
+    .line 27
     .line 28
+    invoke-virtual {p3}, Ljava/lang/Double;->doubleValue()D
+
     .line 29
     .line 30
-    move-result-object p0
-
     .line 31
-    invoke-direct {v0, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    move-result-wide v3
 
     .line 32
+    invoke-virtual {v1}, Ljava/lang/Double;->doubleValue()D
+
     .line 33
     .line 34
-    throw v0
-
     .line 35
-    :pswitch_0
-    sget-object p0, Lmt0;->c:Lmt0;
+    move-result-wide v5
 
     .line 36
+    const-wide v7, 0x3fa999999999999aL    # 0.05
+
     .line 37
-    return-object p0
-
     .line 38
-    :pswitch_1
-    sget-object p0, Lmt0;->g:Lmt0;
-
     .line 39
     .line 40
-    return-object p0
-
     .line 41
-    :pswitch_2
-    sget-object p0, Lmt0;->f:Lmt0;
+    add-double/2addr v5, v7
 
     .line 42
-    .line 43
-    return-object p0
+    cmpl-double v3, v3, v5
 
+    .line 43
     .line 44
-    :pswitch_3
-    sget-object p0, Lmt0;->e:Lmt0;
+    const/4 v4, 0x1
 
     .line 45
-    .line 46
-    return-object p0
+    if-gtz v3, :cond_8
 
+    .line 46
     .line 47
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_3
-        :pswitch_3
-        :pswitch_2
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    invoke-virtual {p4}, Ljava/lang/Double;->doubleValue()D
+
+    .line 48
+    .line 49
+    .line 50
+    move-result-wide v5
+
+    .line 51
+    invoke-virtual {v2}, Ljava/lang/Double;->doubleValue()D
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-wide v9
+
+    .line 55
+    add-double/2addr v9, v7
+
+    .line 56
+    cmpl-double v3, v5, v9
+
+    .line 57
+    .line 58
+    if-gtz v3, :cond_8
+
+    .line 59
+    .line 60
+    iget-wide v5, p0, Llt0;->e:J
+
+    .line 61
+    .line 62
+    cmp-long v3, p5, v5
+
+    .line 63
+    .line 64
+    if-gez v3, :cond_1
+
+    .line 65
+    .line 66
+    iget p2, p0, Llt0;->g:I
+
+    .line 67
+    .line 68
+    add-int/2addr p2, v4
+
+    .line 69
+    iput p2, p0, Llt0;->g:I
+
+    .line 70
+    .line 71
+    goto :goto_4
+
+    .line 72
+    :cond_1
+    invoke-virtual {p3}, Ljava/lang/Double;->doubleValue()D
+
+    .line 73
+    .line 74
+    .line 75
+    move-result-wide v5
+
+    .line 76
+    invoke-virtual {v1}, Ljava/lang/Double;->doubleValue()D
+
+    .line 77
+    .line 78
+    .line 79
+    move-result-wide v9
+
+    .line 80
+    sub-double/2addr v9, v7
+
+    .line 81
+    cmpg-double v1, v5, v9
+
+    .line 82
+    .line 83
+    const/4 v3, 0x0
+
+    .line 84
+    if-gez v1, :cond_2
+
+    .line 85
+    .line 86
+    move v1, v4
+
+    .line 87
+    goto :goto_0
+
+    .line 88
+    :cond_2
+    move v1, v3
+
+    .line 89
+    :goto_0
+    invoke-virtual {p4}, Ljava/lang/Double;->doubleValue()D
+
+    .line 90
+    .line 91
+    .line 92
+    move-result-wide v5
+
+    .line 93
+    invoke-virtual {v2}, Ljava/lang/Double;->doubleValue()D
+
+    .line 94
+    .line 95
+    .line 96
+    move-result-wide v9
+
+    .line 97
+    sub-double/2addr v9, v7
+
+    .line 98
+    cmpg-double v2, v5, v9
+
+    .line 99
+    .line 100
+    if-gez v2, :cond_3
+
+    .line 101
+    .line 102
+    move v2, v4
+
+    .line 103
+    goto :goto_1
+
+    .line 104
+    :cond_3
+    move v2, v3
+
+    .line 105
+    :goto_1
+    if-eq v1, v2, :cond_9
+
+    .line 106
+    .line 107
+    if-nez v2, :cond_5
+
+    .line 108
+    .line 109
+    if-nez p2, :cond_4
+
+    .line 110
+    .line 111
+    move p2, v4
+
+    .line 112
+    goto :goto_2
+
+    .line 113
+    :cond_4
+    move p2, v3
+
+    .line 114
+    :cond_5
+    :goto_2
+    iget v1, p0, Llt0;->d:I
+
+    .line 115
+    .line 116
+    if-eqz p2, :cond_6
+
+    .line 117
+    .line 118
+    invoke-static {v1, v3}, Ljava/lang/Math;->max(II)I
+
+    .line 119
+    .line 120
+    .line 121
+    move-result p2
+
+    .line 122
+    add-int/2addr p2, v4
+
+    .line 123
+    goto :goto_3
+
+    .line 124
+    :cond_6
+    invoke-static {v1, v3}, Ljava/lang/Math;->min(II)I
+
+    .line 125
+    .line 126
+    .line 127
+    move-result p2
+
+    .line 128
+    sub-int/2addr p2, v4
+
+    .line 129
+    :goto_3
+    iput p2, p0, Llt0;->d:I
+
+    .line 130
+    .line 131
+    invoke-static {p2}, Ljava/lang/Math;->abs(I)I
+
+    .line 132
+    .line 133
+    .line 134
+    move-result p2
+
+    .line 135
+    const/4 v1, 0x2
+
+    .line 136
+    if-lt p2, v1, :cond_9
+
+    .line 137
+    .line 138
+    iget p2, p0, Llt0;->d:I
+
+    .line 139
+    .line 140
+    if-gtz p2, :cond_7
+
+    .line 141
+    .line 142
+    move v4, v3
+
+    .line 143
+    :cond_7
+    invoke-static {v4}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 144
+    .line 145
+    .line 146
+    move-result-object p2
+
+    .line 147
+    iput-object p2, p0, Llt0;->f:Ljava/lang/Boolean;
+
+    .line 148
+    .line 149
+    goto :goto_4
+
+    .line 150
+    :cond_8
+    const-wide/16 v1, 0x5dc
+
+    .line 151
+    .line 152
+    add-long v1, p5, v1
+
+    .line 153
+    .line 154
+    iput-wide v1, p0, Llt0;->e:J
+
+    .line 155
+    .line 156
+    iget p2, p0, Llt0;->g:I
+
+    .line 157
+    .line 158
+    add-int/2addr p2, v4
+
+    .line 159
+    iput p2, p0, Llt0;->g:I
+
+    .line 160
+    .line 161
+    :cond_9
+    :goto_4
+    iput-object p1, p0, Llt0;->a:Ljava/lang/String;
+
+    .line 162
+    .line 163
+    iput-object p3, p0, Llt0;->b:Ljava/lang/Double;
+
+    .line 164
+    .line 165
+    iput-object v0, p0, Llt0;->c:Ljava/lang/Double;
+
+    .line 166
+    .line 167
+    iget-object p0, p0, Llt0;->f:Ljava/lang/Boolean;
+
+    .line 168
+    .line 169
+    return-object p0
 .end method

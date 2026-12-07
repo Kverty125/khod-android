@@ -1,406 +1,447 @@
 .class public final Lbr;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Landroid/view/View$OnAttachStateChangeListener;
 
 
 # instance fields
-.field public final a:I
+.field public final synthetic c:B
 
-.field public final b:I
-
-.field public final c:I
-
-.field public final d:I
-
-.field public final e:I
-
-.field public final f:I
-
-.field public final g:I
+.field public final synthetic d:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(IIIIIII)V
+.method public synthetic constructor <init>(Ljava/lang/Object;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p2, p0, Lbr;->c:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lbr;->d:Ljava/lang/Object;
+
     .line 4
-    iput p1, p0, Lbr;->a:I
-
     .line 5
-    .line 6
-    iput p2, p0, Lbr;->b:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    iput p3, p0, Lbr;->c:I
+    return-void
+.end method
 
-    .line 9
-    .line 10
-    iput p4, p0, Lbr;->d:I
+.method private final a(Landroid/view/View;)V
+    .locals 0
 
-    .line 11
-    .line 12
-    iput p5, p0, Lbr;->e:I
+    .line 1
+    return-void
+.end method
 
-    .line 13
-    .line 14
-    iput p6, p0, Lbr;->f:I
+.method private final b(Landroid/view/View;)V
+    .locals 0
 
-    .line 15
-    .line 16
-    iput p7, p0, Lbr;->g:I
+    .line 1
+    return-void
+.end method
 
-    .line 17
-    .line 18
+.method private final c(Landroid/view/View;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method private final d(Landroid/view/View;)V
+    .locals 0
+
+    .line 1
     return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 4
+.method public final onViewAttachedToWindow(Landroid/view/View;)V
+    .locals 2
 
     .line 1
-    const/4 v0, 0x1
+    iget-byte v0, p0, Lbr;->c:B
 
     .line 2
-    if-ne p0, p1, :cond_0
-
     .line 3
-    .line 4
-    return v0
+    iget-object p0, p0, Lbr;->d:Ljava/lang/Object;
 
+    .line 4
     .line 5
-    :cond_0
-    instance-of v1, p1, Lbr;
+    packed-switch v0, :pswitch_data_0
 
     .line 6
     .line 7
-    const/4 v2, 0x0
-
     .line 8
-    if-nez v1, :cond_1
+    return-void
 
     .line 9
+    :pswitch_0
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 10
-    return v2
-
     .line 11
-    :cond_1
-    check-cast p1, Lbr;
-
     .line 12
+    check-cast p0, Loh2;
+
     .line 13
-    iget v1, p0, Lbr;->a:I
-
     .line 14
-    .line 15
-    iget v3, p1, Lbr;->a:I
+    invoke-virtual {p0, p1}, Loh2;->kk(Landroid/view/View;)V
 
+    .line 15
     .line 16
     .line 17
-    if-eq v1, v3, :cond_2
+    :pswitch_1
+    return-void
 
     .line 18
+    :pswitch_2
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 19
-    return v2
-
     .line 20
-    :cond_2
-    iget v1, p0, Lbr;->b:I
-
     .line 21
+    check-cast p0, Llc0;
+
     .line 22
-    iget v3, p1, Lbr;->b:I
-
     .line 23
+    iget-object p1, p0, Llc0;->a:Ll4;
+
     .line 24
-    if-eq v1, v3, :cond_3
-
     .line 25
-    .line 26
-    return v2
+    const-string v0, "developer_chat"
 
+    .line 26
     .line 27
-    :cond_3
-    iget v1, p0, Lbr;->c:I
+    const/4 v1, 0x0
 
     .line 28
-    .line 29
-    iget v3, p1, Lbr;->c:I
+    invoke-virtual {p1, v0, v1}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
 
+    .line 29
     .line 30
     .line 31
-    if-eq v1, v3, :cond_4
+    move-result-object p1
 
     .line 32
-    .line 33
-    return v2
+    iget-object v0, p0, Llc0;->g:Ljava/lang/Object;
 
+    .line 33
     .line 34
-    :cond_4
-    iget v1, p0, Lbr;->d:I
+    check-cast v0, Lwn;
 
     .line 35
     .line 36
-    iget v3, p1, Lbr;->d:I
+    invoke-interface {p1, v0}, Landroid/content/SharedPreferences;->registerOnSharedPreferenceChangeListener(Landroid/content/SharedPreferences$OnSharedPreferenceChangeListener;)V
 
     .line 37
     .line 38
-    if-eq v1, v3, :cond_5
-
     .line 39
+    invoke-virtual {p0}, Llc0;->c()V
+
     .line 40
-    return v2
-
     .line 41
-    :cond_5
-    iget v1, p0, Lbr;->e:I
-
     .line 42
+    :pswitch_3
+    return-void
+
     .line 43
-    iget v3, p1, Lbr;->e:I
-
-    .line 44
-    .line 45
-    if-eq v1, v3, :cond_6
-
-    .line 46
-    .line 47
-    return v2
-
-    .line 48
-    :cond_6
-    iget v1, p0, Lbr;->f:I
-
-    .line 49
-    .line 50
-    iget v3, p1, Lbr;->f:I
-
-    .line 51
-    .line 52
-    if-eq v1, v3, :cond_7
-
-    .line 53
-    .line 54
-    return v2
-
-    .line 55
-    :cond_7
-    iget p0, p0, Lbr;->g:I
-
-    .line 56
-    .line 57
-    iget p1, p1, Lbr;->g:I
-
-    .line 58
-    .line 59
-    if-eq p0, p1, :cond_8
-
-    .line 60
-    .line 61
-    return v2
-
-    .line 62
-    :cond_8
-    return v0
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method
 
-.method public final hashCode()I
+.method public final onViewDetachedFromWindow(Landroid/view/View;)V
     .locals 3
 
     .line 1
-    iget v0, p0, Lbr;->a:I
+    iget-byte v0, p0, Lbr;->c:B
 
     .line 2
     .line 3
-    invoke-static {v0}, Ljava/lang/Integer;->hashCode(I)I
+    const/4 v1, 0x0
 
     .line 4
+    iget-object v2, p0, Lbr;->d:Ljava/lang/Object;
+
     .line 5
     .line 6
-    move-result v0
+    packed-switch v0, :pswitch_data_0
 
     .line 7
-    const/16 v1, 0x1f
-
     .line 8
     .line 9
-    mul-int/2addr v0, v1
+    check-cast v2, Laz1;
 
     .line 10
-    iget v2, p0, Lbr;->b:I
-
     .line 11
-    .line 12
-    invoke-static {v2, v0, v1}, Lin0;->d(III)I
+    iget-object v0, v2, Laz1;->rr:Landroid/view/ViewTreeObserver;
 
+    .line 12
     .line 13
+    if-eqz v0, :cond_1
+
     .line 14
     .line 15
-    move-result v0
+    invoke-virtual {v0}, Landroid/view/ViewTreeObserver;->isAlive()Z
 
     .line 16
-    iget v2, p0, Lbr;->c:I
-
     .line 17
     .line 18
-    invoke-static {v2, v0, v1}, Lin0;->d(III)I
+    move-result v0
 
     .line 19
+    if-nez v0, :cond_0
+
     .line 20
     .line 21
-    move-result v0
+    invoke-virtual {p1}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
 
     .line 22
-    iget v2, p0, Lbr;->d:I
-
     .line 23
     .line 24
-    invoke-static {v2, v0, v1}, Lin0;->d(III)I
-
-    .line 25
-    .line 26
-    .line 27
-    move-result v0
-
-    .line 28
-    iget v2, p0, Lbr;->e:I
-
-    .line 29
-    .line 30
-    invoke-static {v2, v0, v1}, Lin0;->d(III)I
-
-    .line 31
-    .line 32
-    .line 33
-    move-result v0
-
-    .line 34
-    iget v2, p0, Lbr;->f:I
-
-    .line 35
-    .line 36
-    invoke-static {v2, v0, v1}, Lin0;->d(III)I
-
-    .line 37
-    .line 38
-    .line 39
-    move-result v0
-
-    .line 40
-    iget p0, p0, Lbr;->g:I
-
-    .line 41
-    .line 42
-    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
-
-    .line 43
-    .line 44
-    .line 45
-    move-result p0
-
-    .line 46
-    add-int/2addr p0, v0
-
-    .line 47
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 5
-
-    .line 1
-    const-string v0, ", ratingBefore="
-
-    .line 2
-    .line 3
-    const-string v1, ", ratingAfter="
-
-    .line 4
-    .line 5
-    const-string v2, "ChallengeOutcome(xp="
-
-    .line 6
-    .line 7
-    iget v3, p0, Lbr;->a:I
-
-    .line 8
-    .line 9
-    iget v4, p0, Lbr;->b:I
-
-    .line 10
-    .line 11
-    invoke-static {v2, v3, v0, v4, v1}, Lin0;->rr(Ljava/lang/String;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 12
-    .line 13
-    .line 14
     move-result-object v0
 
-    .line 15
-    const-string v1, ", levelBefore="
-
-    .line 16
-    .line 17
-    const-string v2, ", levelAfter="
-
-    .line 18
-    .line 19
-    iget v3, p0, Lbr;->c:I
-
-    .line 20
-    .line 21
-    iget v4, p0, Lbr;->d:I
-
-    .line 22
-    .line 23
-    invoke-static {v0, v3, v1, v4, v2}, Low1;->ww(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
-
-    .line 24
     .line 25
+    iput-object v0, v2, Laz1;->rr:Landroid/view/ViewTreeObserver;
+
     .line 26
-    const-string v1, ", totalLevelBefore="
-
     .line 27
+    :cond_0
+    iget-object v0, v2, Laz1;->rr:Landroid/view/ViewTreeObserver;
+
     .line 28
-    const-string v2, ", totalLevelAfter="
-
     .line 29
+    iget-object v1, v2, Laz1;->ll:Lf6;
+
     .line 30
-    iget v3, p0, Lbr;->e:I
-
     .line 31
-    .line 32
-    iget v4, p0, Lbr;->f:I
+    invoke-virtual {v0, v1}, Landroid/view/ViewTreeObserver;->removeGlobalOnLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
 
+    .line 32
     .line 33
     .line 34
-    invoke-static {v0, v3, v1, v4, v2}, Low1;->ww(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
+    :cond_1
+    invoke-virtual {p1, p0}, Landroid/view/View;->removeOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
 
     .line 35
     .line 36
     .line 37
-    const-string v1, ")"
+    return-void
 
     .line 38
-    .line 39
-    iget p0, p0, Lbr;->g:I
+    :pswitch_0
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 39
     .line 40
     .line 41
-    invoke-static {v0, p0, v1}, Lin0;->pp(Ljava/lang/StringBuilder;ILjava/lang/String;)Ljava/lang/String;
+    check-cast v2, Loh2;
 
     .line 42
     .line 43
+    invoke-virtual {v2}, Loh2;->ll()V
+
     .line 44
+    .line 45
+    .line 46
+    return-void
+
+    .line 47
+    :pswitch_1
+    check-cast v2, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;
+
+    .line 48
+    .line 49
+    iget-object p0, v2, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;->c:Lfo0;
+
+    .line 50
+    .line 51
+    if-eqz p0, :cond_2
+
+    .line 52
+    .line 53
+    iget-object p1, v2, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;->b:Landroid/view/accessibility/AccessibilityManager;
+
+    .line 54
+    .line 55
+    if-eqz p1, :cond_2
+
+    .line 56
+    .line 57
+    invoke-virtual {p1, p0}, Landroid/view/accessibility/AccessibilityManager;->removeTouchExplorationStateChangeListener(Landroid/view/accessibility/AccessibilityManager$TouchExplorationStateChangeListener;)Z
+
+    .line 58
+    .line 59
+    .line 60
+    iput-object v1, v2, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;->c:Lfo0;
+
+    .line 61
+    .line 62
+    :cond_2
+    return-void
+
+    .line 63
+    :pswitch_2
+    check-cast v2, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;
+
+    .line 64
+    .line 65
+    iget-object p0, v2, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->h:Lfo0;
+
+    .line 66
+    .line 67
+    if-eqz p0, :cond_3
+
+    .line 68
+    .line 69
+    iget-object p1, v2, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->g:Landroid/view/accessibility/AccessibilityManager;
+
+    .line 70
+    .line 71
+    if-eqz p1, :cond_3
+
+    .line 72
+    .line 73
+    invoke-virtual {p1, p0}, Landroid/view/accessibility/AccessibilityManager;->removeTouchExplorationStateChangeListener(Landroid/view/accessibility/AccessibilityManager$TouchExplorationStateChangeListener;)Z
+
+    .line 74
+    .line 75
+    .line 76
+    iput-object v1, v2, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->h:Lfo0;
+
+    .line 77
+    .line 78
+    :cond_3
+    return-void
+
+    .line 79
+    :pswitch_3
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 80
+    .line 81
+    .line 82
+    check-cast v2, Llc0;
+
+    .line 83
+    .line 84
+    iget-object p0, v2, Llc0;->a:Ll4;
+
+    .line 85
+    .line 86
+    const-string p1, "developer_chat"
+
+    .line 87
+    .line 88
+    const/4 v0, 0x0
+
+    .line 89
+    invoke-virtual {p0, p1, v0}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+
+    .line 90
+    .line 91
+    .line 92
     move-result-object p0
 
-    .line 45
-    return-object p0
+    .line 93
+    iget-object p1, v2, Llc0;->g:Ljava/lang/Object;
+
+    .line 94
+    .line 95
+    check-cast p1, Lwn;
+
+    .line 96
+    .line 97
+    invoke-interface {p0, p1}, Landroid/content/SharedPreferences;->unregisterOnSharedPreferenceChangeListener(Landroid/content/SharedPreferences$OnSharedPreferenceChangeListener;)V
+
+    .line 98
+    .line 99
+    .line 100
+    return-void
+
+    .line 101
+    :pswitch_4
+    check-cast v2, Ler;
+
+    .line 102
+    .line 103
+    iget-object v0, v2, Ler;->a0:Landroid/view/ViewTreeObserver;
+
+    .line 104
+    .line 105
+    if-eqz v0, :cond_5
+
+    .line 106
+    .line 107
+    invoke-virtual {v0}, Landroid/view/ViewTreeObserver;->isAlive()Z
+
+    .line 108
+    .line 109
+    .line 110
+    move-result v0
+
+    .line 111
+    if-nez v0, :cond_4
+
+    .line 112
+    .line 113
+    invoke-virtual {p1}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
+
+    .line 114
+    .line 115
+    .line 116
+    move-result-object v0
+
+    .line 117
+    iput-object v0, v2, Ler;->a0:Landroid/view/ViewTreeObserver;
+
+    .line 118
+    .line 119
+    :cond_4
+    iget-object v0, v2, Ler;->a0:Landroid/view/ViewTreeObserver;
+
+    .line 120
+    .line 121
+    iget-object v1, v2, Ler;->ll:Lf6;
+
+    .line 122
+    .line 123
+    invoke-virtual {v0, v1}, Landroid/view/ViewTreeObserver;->removeGlobalOnLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
+
+    .line 124
+    .line 125
+    .line 126
+    :cond_5
+    invoke-virtual {p1, p0}, Landroid/view/View;->removeOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
+
+    .line 127
+    .line 128
+    .line 129
+    return-void
+
+    .line 130
+    nop
+
+    .line 131
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

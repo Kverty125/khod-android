@@ -1,35 +1,45 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class sq0 {
-    public static final sq0 c;
-    public static final sq0 d;
-    public static final sq0 e;
-    public static final sq0 f;
-    public static final /* synthetic */ sq0[] g;
+public final class sq0 extends qq0 {
+    public static final sq0 f = new sq0(1, 0, 1);
 
-    static {
-        sq0 sq0Var = new sq0("WRONG", 0);
-        c = sq0Var;
-        sq0 sq0Var2 = new sq0("ILLEGAL", 1);
-        d = sq0Var2;
-        sq0 sq0Var3 = new sq0("CONTINUE", 2);
-        e = sq0Var3;
-        sq0 sq0Var4 = new sq0("SOLVED", 3);
-        f = sq0Var4;
-        sq0[] sq0VarArr = {sq0Var, sq0Var2, sq0Var3, sq0Var4};
-        g = sq0VarArr;
-        oy.ll(sq0VarArr);
+    public final Comparable b() {
+        return Integer.valueOf(this.d);
     }
 
-    public static sq0 valueOf(String str) {
-        return (sq0) Enum.valueOf(sq0.class, str);
+    public final Comparable c() {
+        return Integer.valueOf(this.c);
     }
 
-    public static sq0[] values() {
-        return (sq0[]) g.clone();
+    @Override // defpackage.qq0
+    public final boolean equals(Object obj) {
+        if (!(obj instanceof sq0)) {
+            return false;
+        }
+        if (isEmpty() && ((sq0) obj).isEmpty()) {
+            return true;
+        }
+        sq0 sq0Var = (sq0) obj;
+        return this.c == sq0Var.c && this.d == sq0Var.d;
+    }
+
+    @Override // defpackage.qq0
+    public final int hashCode() {
+        if (isEmpty()) {
+            return -1;
+        }
+        return (this.c * 31) + this.d;
+    }
+
+    @Override // defpackage.qq0
+    public final boolean isEmpty() {
+        return this.c > this.d;
+    }
+
+    @Override // defpackage.qq0
+    public final String toString() {
+        return this.c + ".." + this.d;
     }
 }

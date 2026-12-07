@@ -1,882 +1,753 @@
 package defpackage;
 
-import android.content.ActivityNotFoundException;
-import android.content.ComponentName;
 import android.content.Context;
-import android.content.Intent;
-import android.content.pm.ActivityInfo;
-import android.content.pm.PackageManager;
-import android.content.pm.ResolveInfo;
 import android.content.res.Resources;
+import android.content.res.TypedArray;
+import android.content.res.XmlResourceParser;
+import android.graphics.Canvas;
 import android.graphics.drawable.Drawable;
-import android.os.Build;
-import android.os.Bundle;
-import android.os.Parcelable;
+import android.util.AttributeSet;
 import android.util.Log;
-import android.util.SparseArray;
-import android.view.KeyCharacterMap;
-import android.view.KeyEvent;
-import android.view.Menu;
-import android.view.MenuItem;
-import android.view.SubMenu;
+import android.util.Xml;
+import android.view.ContextThemeWrapper;
+import android.view.Gravity;
 import android.view.View;
-import android.view.ViewConfiguration;
-import java.lang.ref.WeakReference;
+import android.view.ViewGroup;
+import android.widget.LinearLayout;
+import com.aero.khod.R;
+import com.google.android.material.button.MaterialButton;
+import com.google.android.material.button.MaterialButtonToggleGroup;
+import java.io.IOException;
 import java.util.ArrayList;
-import java.util.List;
-import java.util.concurrent.CopyOnWriteArrayList;
+import java.util.Collections;
+import java.util.TreeMap;
+import org.xmlpull.v1.XmlPullParserException;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public class b21 implements Menu {
-    public static final int[] yy = {1, 4, 5, 3, 2, 0};
-    public final Context a;
-    public final Resources b;
-    public boolean c;
-    public final boolean d;
-    public z11 e;
-    public final ArrayList f;
-    public final ArrayList g;
-    public boolean h;
-    public final ArrayList ii;
-    public final ArrayList jj;
-    public boolean kk;
-    public CharSequence mm;
-    public Drawable nn;
-    public View oo;
-    public e21 vv;
-    public boolean xx;
-    public boolean ll = false;
-    public boolean pp = false;
-    public boolean qq = false;
-    public boolean rr = false;
-    public boolean ss = false;
-    public final ArrayList tt = new ArrayList();
-    public final CopyOnWriteArrayList uu = new CopyOnWriteArrayList();
-    public boolean ww = false;
+public abstract class b21 extends LinearLayout {
+    public static final Object nn = null;
+    public int c;
+    public final ArrayList d;
+    public final ag e;
+    public final mz f;
+    public Integer[] g;
+    public gz1 h;
+    public iz1 ii;
+    public int jj;
+    public kz1 kk;
+    public boolean ll;
+    public final ArrayList mm;
 
-    public b21(Context context) {
-        boolean zQq;
-        boolean z = false;
-        this.a = context;
-        Resources resources = context.getResources();
-        this.b = resources;
-        this.f = new ArrayList();
-        this.g = new ArrayList();
-        this.h = true;
-        this.ii = new ArrayList();
-        this.jj = new ArrayList();
-        this.kk = true;
-        if (resources.getConfiguration().keyboard != 1) {
-            ViewConfiguration viewConfiguration = ViewConfiguration.get(context);
-            if (Build.VERSION.SDK_INT >= 28) {
-                zQq = h50.qq(viewConfiguration);
-            } else {
-                Resources resources2 = context.getResources();
-                int identifier = resources2.getIdentifier("config_showMenuShortcutsWhenKeyboardPresent", "bool", "android");
-                zQq = identifier != 0 && resources2.getBoolean(identifier);
-            }
-            if (zQq) {
-                z = true;
-            }
-        }
-        this.d = z;
-    }
-
-    public final e21 a(int i, int i2, int i3, CharSequence charSequence) {
-        int i4;
-        int i5 = ((-65536) & i3) >> 16;
-        if (i5 < 0 || i5 >= 6) {
-            e40.qq("order does not contain a valid category.");
-            return null;
-        }
-        int i6 = (yy[i5] << 16) | (65535 & i3);
-        e21 e21Var = new e21(this, i, i2, i3, i6, charSequence, this.ll ? 1 : 0);
-        ArrayList arrayList = this.f;
-        for (int size = arrayList.size() - 1; size >= 0; size--) {
-            if (((e21) arrayList.get(size)).d <= i6) {
-                i4 = size + 1;
-                arrayList.add(i4, e21Var);
-                pp(true);
-                return e21Var;
-            }
-        }
-        i4 = 0;
-        arrayList.add(i4, e21Var);
-        pp(true);
-        return e21Var;
-    }
-
-    @Override // android.view.Menu
-    public final MenuItem add(int i) {
-        return a(0, 0, 0, this.b.getString(i));
-    }
-
-    @Override // android.view.Menu
-    public final int addIntentOptions(int i, int i2, int i3, ComponentName componentName, Intent[] intentArr, Intent intent, int i4, MenuItem[] menuItemArr) {
-        int i5;
-        PackageManager packageManager = this.a.getPackageManager();
-        List<ResolveInfo> listQueryIntentActivityOptions = packageManager.queryIntentActivityOptions(componentName, intentArr, intent, 0);
-        int size = listQueryIntentActivityOptions != null ? listQueryIntentActivityOptions.size() : 0;
-        if ((i4 & 1) == 0) {
-            removeGroup(i);
-        }
-        for (int i6 = 0; i6 < size; i6++) {
-            ResolveInfo resolveInfo = listQueryIntentActivityOptions.get(i6);
-            int i7 = resolveInfo.specificIndex;
-            Intent intent2 = new Intent(i7 < 0 ? intent : intentArr[i7]);
-            ActivityInfo activityInfo = resolveInfo.activityInfo;
-            intent2.setComponent(new ComponentName(activityInfo.applicationInfo.packageName, activityInfo.name));
-            e21 e21VarA = a(i, i2, i3, resolveInfo.loadLabel(packageManager));
-            e21VarA.setIcon(resolveInfo.loadIcon(packageManager));
-            e21VarA.g = intent2;
-            if (menuItemArr != null && (i5 = resolveInfo.specificIndex) >= 0) {
-                menuItemArr[i5] = e21VarA;
-            }
-        }
-        return size;
-    }
-
-    @Override // android.view.Menu
-    public final SubMenu addSubMenu(int i, int i2, int i3, CharSequence charSequence) {
-        e21 e21VarA = a(i, i2, i3, charSequence);
-        i02 i02Var = new i02(this.a, this, e21VarA);
-        e21VarA.oo = i02Var;
-        i02Var.setHeaderTitle(e21VarA.e);
-        return i02Var;
-    }
-
-    public final void b(r21 r21Var, Context context) {
-        this.uu.add(new WeakReference(r21Var));
-        r21Var.ii(context, this);
-        this.kk = true;
-    }
-
-    public final void c(boolean z) {
-        if (this.ss) {
-            return;
-        }
-        this.ss = true;
-        CopyOnWriteArrayList<WeakReference> copyOnWriteArrayList = this.uu;
-        for (WeakReference weakReference : copyOnWriteArrayList) {
-            r21 r21Var = (r21) weakReference.get();
-            if (r21Var == null) {
-                copyOnWriteArrayList.remove(weakReference);
-            } else {
-                r21Var.a(this, z);
-            }
-        }
-        this.ss = false;
-    }
-
-    @Override // android.view.Menu
-    public final void clear() {
-        e21 e21Var = this.vv;
-        if (e21Var != null) {
-            d(e21Var);
-        }
-        this.f.clear();
-        pp(true);
-    }
-
-    public final void clearHeader() {
-        this.nn = null;
-        this.mm = null;
-        this.oo = null;
-        pp(false);
-    }
-
-    @Override // android.view.Menu
-    public final void close() {
-        c(true);
-    }
-
-    public boolean d(e21 e21Var) {
-        CopyOnWriteArrayList<WeakReference> copyOnWriteArrayList = this.uu;
-        boolean zC = false;
-        if (!copyOnWriteArrayList.isEmpty() && this.vv == e21Var) {
-            ww();
-            for (WeakReference weakReference : copyOnWriteArrayList) {
-                r21 r21Var = (r21) weakReference.get();
-                if (r21Var != null) {
-                    zC = r21Var.c(e21Var);
-                    if (zC) {
-                        break;
+    public b21(Context context, AttributeSet attributeSet) {
+        gz1 gz1VarB;
+        super(ho1.c3(context, attributeSet, R.attr.materialButtonToggleGroupStyle, R.style.Widget_Material3_MaterialButtonGroup), attributeSet, R.attr.materialButtonToggleGroupStyle);
+        this.c = 0;
+        this.d = new ArrayList();
+        MaterialButtonToggleGroup materialButtonToggleGroup = (MaterialButtonToggleGroup) this;
+        this.e = new ag((Object) materialButtonToggleGroup, (byte) 28);
+        this.f = new mz(materialButtonToggleGroup, (byte) 3);
+        this.ll = true;
+        this.mm = new ArrayList();
+        Context context2 = getContext();
+        jk2.jj(context2, attributeSet, R.attr.materialButtonToggleGroupStyle, R.style.Widget_Material3_MaterialButtonGroup);
+        int[] iArr = co1.h;
+        jk2.kk(context2, attributeSet, iArr, R.attr.materialButtonToggleGroupStyle, R.style.Widget_Material3_MaterialButtonGroup, new int[0]);
+        TypedArray typedArrayObtainStyledAttributes = context2.obtainStyledAttributes(attributeSet, iArr, R.attr.materialButtonToggleGroupStyle, R.style.Widget_Material3_MaterialButtonGroup);
+        if (typedArrayObtainStyledAttributes.hasValue(2)) {
+            int resourceId = typedArrayObtainStyledAttributes.getResourceId(2, 0);
+            kz1 kz1Var = null;
+            if (resourceId != 0 && context2.getResources().getResourceTypeName(resourceId).equals("xml")) {
+                try {
+                    XmlResourceParser xml = context2.getResources().getXml(resourceId);
+                    try {
+                        kz1 kz1Var2 = new kz1();
+                        kz1Var2.c = new int[10][];
+                        kz1Var2.d = new y61[10];
+                        AttributeSet attributeSetAsAttributeSet = Xml.asAttributeSet(xml);
+                        while (true) {
+                            int next = xml.next();
+                            if (next == 2) {
+                                if (xml.getName().equals("selector")) {
+                                    kz1Var2.a(context2, xml, attributeSetAsAttributeSet, context2.getTheme());
+                                }
+                                xml.close();
+                                kz1Var = kz1Var2;
+                                break;
+                            }
+                            if (next == 1) {
+                                throw new XmlPullParserException("No start tag found");
+                            }
+                        }
+                    } catch (Throwable th) {
+                        if (xml == null) {
+                            throw th;
+                        }
+                        try {
+                            xml.close();
+                            throw th;
+                        } catch (Throwable th2) {
+                            th.addSuppressed(th2);
+                            throw th;
+                        }
                     }
-                } else {
-                    copyOnWriteArrayList.remove(weakReference);
+                } catch (Resources.NotFoundException | IOException | XmlPullParserException unused) {
                 }
             }
-            vv();
-            if (zC) {
-                this.vv = null;
+            this.kk = kz1Var;
+        }
+        if (typedArrayObtainStyledAttributes.hasValue(6)) {
+            iz1 iz1VarE = iz1.e(context2, typedArrayObtainStyledAttributes, 6);
+            this.ii = iz1VarE;
+            if (iz1VarE == null) {
+                int resourceId2 = typedArrayObtainStyledAttributes.getResourceId(6, 0);
+                int resourceId3 = typedArrayObtainStyledAttributes.getResourceId(7, 0);
+                h hVar = new h(0.0f);
+                ContextThemeWrapper contextThemeWrapper = new ContextThemeWrapper(context2, resourceId2);
+                if (resourceId3 != 0) {
+                    contextThemeWrapper.getTheme().applyStyle(resourceId3, true);
+                }
+                this.ii = new hz1(qw1.f(contextThemeWrapper.obtainStyledAttributes(co1.rr), hVar).a()).b();
             }
         }
-        return zC;
-    }
-
-    public boolean e(b21 b21Var, MenuItem menuItem) {
-        z11 z11Var = this.e;
-        return z11Var != null && z11Var.c(b21Var, menuItem);
-    }
-
-    public boolean f(e21 e21Var) {
-        CopyOnWriteArrayList<WeakReference> copyOnWriteArrayList = this.uu;
-        boolean zF = false;
-        if (copyOnWriteArrayList.isEmpty()) {
-            return false;
-        }
-        ww();
-        for (WeakReference weakReference : copyOnWriteArrayList) {
-            r21 r21Var = (r21) weakReference.get();
-            if (r21Var != null) {
-                zF = r21Var.f(e21Var);
-                if (zF) {
-                    break;
+        if (typedArrayObtainStyledAttributes.hasValue(3)) {
+            h hVar2 = new h(0.0f);
+            int resourceId4 = typedArrayObtainStyledAttributes.getResourceId(3, 0);
+            if (resourceId4 != 0 && context2.getResources().getResourceTypeName(resourceId4).equals("xml")) {
+                try {
+                    XmlResourceParser xml2 = context2.getResources().getXml(resourceId4);
+                    try {
+                        gz1VarB = new gz1();
+                        AttributeSet attributeSetAsAttributeSet2 = Xml.asAttributeSet(xml2);
+                        while (true) {
+                            int next2 = xml2.next();
+                            if (next2 == 2) {
+                                if (xml2.getName().equals("selector")) {
+                                    gz1VarB.d(context2, xml2, attributeSetAsAttributeSet2, context2.getTheme());
+                                }
+                                xml2.close();
+                                break;
+                            } else if (next2 == 1) {
+                                throw new XmlPullParserException("No start tag found");
+                            }
+                        }
+                    } catch (Throwable th3) {
+                        if (xml2 == null) {
+                            throw th3;
+                        }
+                        try {
+                            xml2.close();
+                            throw th3;
+                        } catch (Throwable th4) {
+                            th3.addSuppressed(th4);
+                            throw th3;
+                        }
+                    }
+                } catch (Resources.NotFoundException | IOException | XmlPullParserException unused2) {
+                    gz1VarB = gz1.b(hVar2);
                 }
             } else {
-                copyOnWriteArrayList.remove(weakReference);
+                gz1VarB = gz1.b(qw1.g(typedArrayObtainStyledAttributes, 3, hVar2));
             }
+            this.h = gz1VarB;
         }
-        vv();
-        if (zF) {
-            this.vv = e21Var;
-        }
-        return zF;
+        this.jj = typedArrayObtainStyledAttributes.getDimensionPixelSize(1, 0);
+        setChildrenDrawingOrderEnabled(true);
+        setEnabled(typedArrayObtainStyledAttributes.getBoolean(0, true));
+        setOverflowMode(typedArrayObtainStyledAttributes.getInt(5, 0));
+        getResources().getDimensionPixelOffset(R.dimen.m3_btn_group_overflow_item_icon_horizontal_padding);
+        typedArrayObtainStyledAttributes.recycle();
     }
 
-    @Override // android.view.Menu
-    public final MenuItem findItem(int i) {
-        MenuItem menuItemFindItem;
-        ArrayList arrayList = this.f;
-        int size = arrayList.size();
-        for (int i2 = 0; i2 < size; i2++) {
-            e21 e21Var = (e21) arrayList.get(i2);
-            if (e21Var.a == i) {
-                return e21Var;
-            }
-            if (e21Var.hasSubMenu() && (menuItemFindItem = e21Var.oo.findItem(i)) != null) {
-                return menuItemFindItem;
-            }
-        }
-        return null;
+    public static LinearLayout.LayoutParams d(View view) {
+        ViewGroup.LayoutParams layoutParams = view.getLayoutParams();
+        return layoutParams instanceof LinearLayout.LayoutParams ? (LinearLayout.LayoutParams) layoutParams : new a21(layoutParams.width, layoutParams.height);
     }
 
-    public final e21 g(int i, KeyEvent keyEvent) {
-        ArrayList arrayList = this.tt;
-        arrayList.clear();
-        h(arrayList, i, keyEvent);
-        if (arrayList.isEmpty()) {
-            return null;
+    public static a21 f(ViewGroup.LayoutParams layoutParams) {
+        if (layoutParams instanceof LinearLayout.LayoutParams) {
+            return new a21((LinearLayout.LayoutParams) layoutParams);
         }
-        int metaState = keyEvent.getMetaState();
-        KeyCharacterMap.KeyData keyData = new KeyCharacterMap.KeyData();
-        keyEvent.getKeyData(keyData);
-        int size = arrayList.size();
-        if (size == 1) {
-            return (e21) arrayList.get(0);
-        }
-        boolean zNn = nn();
-        for (int i2 = 0; i2 < size; i2++) {
-            e21 e21Var = (e21) arrayList.get(i2);
-            char c = zNn ? e21Var.jj : e21Var.h;
-            char[] cArr = keyData.meta;
-            if ((c == cArr[0] && (metaState & 2) == 0) || ((c == cArr[2] && (metaState & 2) != 0) || (zNn && c == '\b' && i == 67))) {
-                return e21Var;
-            }
-        }
-        return null;
+        return layoutParams instanceof ViewGroup.MarginLayoutParams ? new a21((ViewGroup.MarginLayoutParams) layoutParams) : new a21(layoutParams);
     }
 
-    @Override // android.view.Menu
-    public final MenuItem getItem(int i) {
-        return (MenuItem) this.f.get(i);
+    private int getFirstVisibleChildIndex() {
+        int childCount = getChildCount();
+        for (int i = 0; i < childCount; i++) {
+            if (ii(i)) {
+                return i;
+            }
+        }
+        return -1;
     }
 
-    public final void h(ArrayList arrayList, int i, KeyEvent keyEvent) {
-        char c;
-        int i2;
-        boolean zNn = nn();
-        int modifiers = keyEvent.getModifiers();
-        KeyCharacterMap.KeyData keyData = new KeyCharacterMap.KeyData();
-        if (keyEvent.getKeyData(keyData) || i == 67) {
-            ArrayList arrayList2 = this.f;
-            int size = arrayList2.size();
-            for (int i3 = 0; i3 < size; i3++) {
-                e21 e21Var = (e21) arrayList2.get(i3);
-                if (e21Var.hasSubMenu()) {
-                    e21Var.oo.h(arrayList, i, keyEvent);
-                }
-                if (zNn) {
-                    c = e21Var.jj;
-                    i2 = e21Var.kk;
-                } else {
-                    c = e21Var.h;
-                    i2 = e21Var.ii;
-                }
-                if ((modifiers & 69647) == (i2 & 69647) && c != 0) {
-                    char[] cArr = keyData.meta;
-                    if ((c == cArr[0] || c == cArr[2] || (zNn && c == '\b' && i == 67)) && e21Var.isEnabled()) {
-                        arrayList.add(e21Var);
-                    }
-                }
+    private int getLastVisibleChildIndex() {
+        for (int childCount = getChildCount() - 1; childCount >= 0; childCount--) {
+            if (ii(childCount)) {
+                return childCount;
             }
+        }
+        return -1;
+    }
+
+    private void setGeneratedIdIfNeeded(MaterialButton materialButton) {
+        if (materialButton.getId() == -1) {
+            materialButton.setId(View.generateViewId());
         }
     }
 
-    @Override // android.view.Menu
-    public final boolean hasVisibleItems() {
-        if (this.xx) {
-            return true;
-        }
-        ArrayList arrayList = this.f;
-        int size = arrayList.size();
-        for (int i = 0; i < size; i++) {
-            if (((e21) arrayList.get(i)).isVisible()) {
-                return true;
-            }
-        }
-        return false;
-    }
-
-    public final void ii() {
-        ArrayList arrayListLl = ll();
-        if (this.kk) {
-            CopyOnWriteArrayList<WeakReference> copyOnWriteArrayList = this.uu;
-            boolean zKk = false;
-            for (WeakReference weakReference : copyOnWriteArrayList) {
-                r21 r21Var = (r21) weakReference.get();
-                if (r21Var == null) {
-                    copyOnWriteArrayList.remove(weakReference);
-                } else {
-                    zKk |= r21Var.kk();
-                }
-            }
-            ArrayList arrayList = this.ii;
-            ArrayList arrayList2 = this.jj;
-            if (zKk) {
-                arrayList.clear();
-                arrayList2.clear();
-                int size = arrayListLl.size();
-                for (int i = 0; i < size; i++) {
-                    e21 e21Var = (e21) arrayListLl.get(i);
-                    if ((e21Var.xx & 32) == 32) {
-                        arrayList.add(e21Var);
+    public final void a() {
+        int iMin;
+        int firstVisibleChildIndex = getFirstVisibleChildIndex();
+        if (firstVisibleChildIndex != -1) {
+            for (int i = firstVisibleChildIndex + 1; i < getChildCount(); i++) {
+                View childAt = getChildAt(i);
+                View childAt2 = getChildAt(i - 1);
+                if ((childAt instanceof MaterialButton) && (childAt2 instanceof MaterialButton)) {
+                    MaterialButton materialButton = (MaterialButton) childAt;
+                    MaterialButton materialButton2 = (MaterialButton) childAt2;
+                    if (this.jj <= 0) {
+                        iMin = Math.min(materialButton.getStrokeWidth(), materialButton2.getStrokeWidth());
+                        materialButton.setShouldDrawSurfaceColorStroke(true);
+                        materialButton2.setShouldDrawSurfaceColorStroke(true);
                     } else {
-                        arrayList2.add(e21Var);
+                        materialButton.setShouldDrawSurfaceColorStroke(false);
+                        materialButton2.setShouldDrawSurfaceColorStroke(false);
+                        iMin = 0;
                     }
+                } else {
+                    iMin = 0;
                 }
-            } else {
-                arrayList.clear();
-                arrayList2.clear();
-                arrayList2.addAll(ll());
+                LinearLayout.LayoutParams layoutParamsD = d(childAt);
+                if (getOrientation() == 0) {
+                    layoutParamsD.setMarginEnd(0);
+                    layoutParamsD.setMarginStart(this.jj - iMin);
+                    layoutParamsD.topMargin = 0;
+                } else {
+                    layoutParamsD.bottomMargin = 0;
+                    layoutParamsD.topMargin = this.jj - iMin;
+                    layoutParamsD.setMarginStart(0);
+                }
+                childAt.setLayoutParams(layoutParamsD);
             }
-            this.kk = false;
-        }
-    }
-
-    @Override // android.view.Menu
-    public final boolean isShortcutKey(int i, KeyEvent keyEvent) {
-        return g(i, keyEvent) != null;
-    }
-
-    public String jj() {
-        return "android:menu:actionviewstates";
-    }
-
-    public b21 kk() {
-        return this;
-    }
-
-    public final ArrayList ll() {
-        boolean z = this.h;
-        ArrayList arrayList = this.g;
-        if (!z) {
-            return arrayList;
-        }
-        arrayList.clear();
-        ArrayList arrayList2 = this.f;
-        int size = arrayList2.size();
-        for (int i = 0; i < size; i++) {
-            e21 e21Var = (e21) arrayList2.get(i);
-            if (e21Var.isVisible()) {
-                arrayList.add(e21Var);
-            }
-        }
-        this.h = false;
-        this.kk = true;
-        return arrayList;
-    }
-
-    public boolean mm() {
-        return this.ww;
-    }
-
-    public boolean nn() {
-        return this.c;
-    }
-
-    public boolean oo() {
-        return this.d;
-    }
-
-    @Override // android.view.Menu
-    public final boolean performIdentifierAction(int i, int i2) {
-        return qq(findItem(i), null, i2);
-    }
-
-    @Override // android.view.Menu
-    public final boolean performShortcut(int i, KeyEvent keyEvent, int i2) {
-        e21 e21VarG = g(i, keyEvent);
-        boolean zQq = e21VarG != null ? qq(e21VarG, null, i2) : false;
-        if ((i2 & 2) != 0) {
-            c(true);
-        }
-        return zQq;
-    }
-
-    public final void pp(boolean z) {
-        if (this.pp) {
-            this.qq = true;
-            if (z) {
-                this.rr = true;
+            if (getChildCount() == 0 || firstVisibleChildIndex == -1) {
                 return;
             }
-            return;
-        }
-        if (z) {
-            this.h = true;
-            this.kk = true;
-        }
-        CopyOnWriteArrayList<WeakReference> copyOnWriteArrayList = this.uu;
-        if (copyOnWriteArrayList.isEmpty()) {
-            return;
-        }
-        ww();
-        for (WeakReference weakReference : copyOnWriteArrayList) {
-            r21 r21Var = (r21) weakReference.get();
-            if (r21Var == null) {
-                copyOnWriteArrayList.remove(weakReference);
+            LinearLayout.LayoutParams layoutParamsD2 = d((MaterialButton) getChildAt(firstVisibleChildIndex));
+            if (getOrientation() == 1) {
+                layoutParamsD2.topMargin = 0;
+                layoutParamsD2.bottomMargin = 0;
             } else {
-                r21Var.g();
+                layoutParamsD2.setMarginEnd(0);
+                layoutParamsD2.setMarginStart(0);
+                layoutParamsD2.leftMargin = 0;
+                layoutParamsD2.rightMargin = 0;
             }
         }
-        vv();
     }
 
-    /* JADX WARN: Code duplicated, block: B:22:0x003c  */
-    /* JADX WARN: Code duplicated, block: B:29:0x004d  */
-    /* JADX WARN: Code duplicated, block: B:32:0x0054  */
-    /* JADX WARN: Code duplicated, block: B:34:0x005b  */
-    /* JADX WARN: Code duplicated, block: B:35:0x005f  */
-    /* JADX WARN: Code duplicated, block: B:41:0x006e  */
-    /* JADX WARN: Code duplicated, block: B:43:0x0072  */
-    /* JADX WARN: Code duplicated, block: B:46:0x007b  */
-    /* JADX WARN: Code duplicated, block: B:49:0x008d  */
-    /* JADX WARN: Code duplicated, block: B:52:0x009a A[DONT_INVERT] */
-    /* JADX WARN: Code duplicated, block: B:53:0x009c  */
-    /* JADX WARN: Code duplicated, block: B:57:0x00aa  */
-    /* JADX WARN: Code duplicated, block: B:64:0x00c6  */
-    /* JADX WARN: Code duplicated, block: B:70:0x00bc A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:71:0x00b8 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:72:0x00be A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:74:0x00a4 A[SYNTHETIC] */
-    public final boolean qq(MenuItem menuItem, r21 r21Var, int i) {
-        f21 f21Var;
-        boolean zExpandActionView;
-        f21 f21Var2;
-        boolean z;
-        i02 i02Var;
-        CopyOnWriteArrayList<WeakReference> copyOnWriteArrayList;
-        r21 r21Var2;
-        e21 e21Var = (e21) menuItem;
-        boolean zJj = false;
-        if (e21Var == null || !e21Var.isEnabled()) {
-            return false;
+    @Override // android.view.ViewGroup
+    public void addView(View view, int i, ViewGroup.LayoutParams layoutParams) {
+        if (!(view instanceof MaterialButton)) {
+            Log.e("MButtonGroup", "Child views must be of type MaterialButton.");
+            return;
         }
-        b21 b21Var = e21Var.nn;
-        MenuItem.OnMenuItemClickListener onMenuItemClickListener = e21Var.pp;
-        if ((onMenuItemClickListener == null || !onMenuItemClickListener.onMenuItemClick(e21Var)) && !b21Var.e(b21Var, e21Var)) {
-            Intent intent = e21Var.g;
-            if (intent != null) {
-                try {
-                    b21Var.a.startActivity(intent);
-                } catch (ActivityNotFoundException e) {
-                    Log.e("MenuItemImpl", "Can't find activity to handle intent; ignoring", e);
-                    f21Var = e21Var.a0;
-                    if (f21Var == null) {
-                    }
-                    zExpandActionView = false;
-                    f21Var2 = e21Var.a0;
-                    if (f21Var2 == null) {
-                        z = false;
-                    } else {
-                        z = false;
-                    }
-                    if (e21Var.e()) {
-                        zExpandActionView |= e21Var.expandActionView();
-                        if (zExpandActionView) {
-                            c(true);
-                        }
-                    } else if (e21Var.hasSubMenu()) {
-                        if ((i & 4) == 0) {
-                            c(false);
-                        }
-                        if (!e21Var.hasSubMenu()) {
-                            i02 i02Var2 = new i02(this.a, this, e21Var);
-                            e21Var.oo = i02Var2;
-                            i02Var2.setHeaderTitle(e21Var.e);
-                        }
-                        i02Var = e21Var.oo;
-                        if (z) {
-                            f21Var2.b.onPrepareSubMenu(i02Var);
-                        }
-                        copyOnWriteArrayList = this.uu;
-                        if (!copyOnWriteArrayList.isEmpty()) {
-                            if (r21Var != null) {
-                            }
-                            for (WeakReference weakReference : copyOnWriteArrayList) {
-                                r21Var2 = (r21) weakReference.get();
-                                if (r21Var2 == null) {
-                                    copyOnWriteArrayList.remove(weakReference);
-                                } else if (!zJj) {
-                                    zJj = r21Var2.jj(i02Var);
-                                }
-                            }
-                        }
-                        zExpandActionView |= zJj;
-                        if (!zExpandActionView) {
-                            c(true);
-                        }
-                    } else {
-                        if ((i & 4) == 0) {
-                            c(false);
-                        }
-                        if (!e21Var.hasSubMenu()) {
-                            i02 i02Var3 = new i02(this.a, this, e21Var);
-                            e21Var.oo = i02Var3;
-                            i02Var3.setHeaderTitle(e21Var.e);
-                        }
-                        i02Var = e21Var.oo;
-                        if (z) {
-                            f21Var2.b.onPrepareSubMenu(i02Var);
-                        }
-                        copyOnWriteArrayList = this.uu;
-                        if (!copyOnWriteArrayList.isEmpty()) {
-                            zJj = r21Var != null ? r21Var.jj(i02Var) : false;
-                            while (r8.hasNext()) {
-                                r21Var2 = (r21) weakReference.get();
-                                if (r21Var2 == null) {
-                                    copyOnWriteArrayList.remove(weakReference);
-                                } else if (!zJj) {
-                                    zJj = r21Var2.jj(i02Var);
-                                }
-                            }
-                        }
-                        zExpandActionView |= zJj;
-                        if (!zExpandActionView) {
-                            c(true);
-                        }
-                    }
-                    return zExpandActionView;
-                }
-                zExpandActionView = true;
-            } else {
-                f21Var = e21Var.a0;
-                if (f21Var == null && f21Var.b.onPerformDefaultAction()) {
-                    zExpandActionView = true;
-                } else {
-                    zExpandActionView = false;
-                }
-            }
+        jj();
+        this.ll = true;
+        int iIndexOfChild = indexOfChild(null);
+        if (iIndexOfChild < 0 || i != -1) {
+            super.addView(view, i, layoutParams);
         } else {
-            zExpandActionView = true;
+            super.addView(view, iIndexOfChild, layoutParams);
         }
-        f21Var2 = e21Var.a0;
-        if (f21Var2 == null && f21Var2.b.hasSubMenu()) {
-            z = true;
-        } else {
-            z = false;
-        }
-        if (e21Var.e()) {
-            zExpandActionView |= e21Var.expandActionView();
-            if (zExpandActionView) {
-                c(true);
-            }
-        } else if (e21Var.hasSubMenu() || z) {
-            if ((i & 4) == 0) {
-                c(false);
-            }
-            if (!e21Var.hasSubMenu()) {
-                i02 i02Var4 = new i02(this.a, this, e21Var);
-                e21Var.oo = i02Var4;
-                i02Var4.setHeaderTitle(e21Var.e);
-            }
-            i02Var = e21Var.oo;
-            if (z) {
-                f21Var2.b.onPrepareSubMenu(i02Var);
-            }
-            copyOnWriteArrayList = this.uu;
-            if (!copyOnWriteArrayList.isEmpty()) {
-                if (r21Var != null) {
-                }
-                while (r8.hasNext()) {
-                    r21Var2 = (r21) weakReference.get();
-                    if (r21Var2 == null) {
-                        copyOnWriteArrayList.remove(weakReference);
-                    } else if (!zJj) {
-                        zJj = r21Var2.jj(i02Var);
-                    }
-                }
-            }
-            zExpandActionView |= zJj;
-            if (!zExpandActionView) {
-                c(true);
-            }
-        } else if ((i & 1) == 0) {
-            c(true);
-        }
-        return zExpandActionView;
+        MaterialButton materialButton = (MaterialButton) view;
+        setGeneratedIdIfNeeded(materialButton);
+        materialButton.setOnPressedChangeListenerInternal(this.e);
+        this.d.add(materialButton.getShapeAppearance());
+        materialButton.setEnabled(isEnabled());
     }
 
-    @Override // android.view.Menu
-    public final void removeGroup(int i) {
-        ArrayList arrayList = this.f;
-        int size = arrayList.size();
-        int i2 = 0;
-        int i3 = 0;
+    public final void b() {
+        int firstVisibleChildIndex = getFirstVisibleChildIndex();
+        int lastVisibleChildIndex = getLastVisibleChildIndex();
+        if (firstVisibleChildIndex == -1 || this.kk == null) {
+            return;
+        }
+        if (this.c != 2) {
+            c(firstVisibleChildIndex, lastVisibleChildIndex);
+            return;
+        }
+        int i = 0;
         while (true) {
-            if (i3 >= size) {
-                i3 = -1;
+            ArrayList arrayList = this.mm;
+            if (i >= arrayList.size()) {
+                return;
+            }
+            c(((Integer) arrayList.get(i)).intValue(), (i == arrayList.size() + (-1) ? getChildCount() : ((Integer) arrayList.get(i + 1)).intValue()) - 1);
+            i++;
+        }
+    }
+
+    public final void c(int i, int i2) {
+        float fMax;
+        if (i == i2) {
+            ((MaterialButton) getChildAt(i)).setWidthChangeDirection(z11.c);
+            return;
+        }
+        int iMin = Integer.MAX_VALUE;
+        int i3 = i;
+        while (i3 <= i2) {
+            if (ii(i3)) {
+                ((MaterialButton) getChildAt(i3)).setWidthChangeDirection(i3 == i ? z11.e : i3 == i2 ? z11.d : z11.f);
+                int iMin2 = 0;
+                if (ii(i3) && this.kk != null) {
+                    MaterialButton materialButton = (MaterialButton) getChildAt(i3);
+                    kz1 kz1Var = this.kk;
+                    int width = materialButton.getWidth();
+                    int i4 = -width;
+                    for (int i5 = 0; i5 < kz1Var.a; i5++) {
+                        jz1 jz1Var = (jz1) kz1Var.d[i5].c;
+                        int i6 = jz1Var.b;
+                        float f = jz1Var.a;
+                        if (i6 == 2) {
+                            fMax = Math.max(i4, f);
+                        } else {
+                            if (i6 == 1) {
+                                fMax = Math.max(i4, width * f);
+                            }
+                        }
+                        i4 = (int) fMax;
+                    }
+                    int iMax = Math.max(0, i4);
+                    MaterialButton materialButtonH = h(i3);
+                    int allowedWidthDecrease = materialButtonH == null ? 0 : materialButtonH.getAllowedWidthDecrease();
+                    MaterialButton materialButtonG = g(i3);
+                    iMin2 = Math.min(iMax, allowedWidthDecrease + (materialButtonG != null ? materialButtonG.getAllowedWidthDecrease() : 0));
+                }
+                if (i3 != i && i3 != i2) {
+                    iMin2 /= 2;
+                }
+                iMin = Math.min(iMin, iMin2);
+            }
+            i3++;
+        }
+        while (i <= i2) {
+            if (ii(i)) {
+                MaterialButton materialButton2 = (MaterialButton) getChildAt(i);
+                materialButton2.setSizeChange(this.kk);
+                materialButton2.setWidthChangeMax(iMin << 1);
+            }
+            i++;
+        }
+    }
+
+    @Override // android.widget.LinearLayout, android.view.ViewGroup
+    public final boolean checkLayoutParams(ViewGroup.LayoutParams layoutParams) {
+        return layoutParams instanceof a21;
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        TreeMap treeMap = new TreeMap(this.f);
+        int childCount = getChildCount();
+        for (int i = 0; i < childCount; i++) {
+            treeMap.put((MaterialButton) getChildAt(i), Integer.valueOf(i));
+        }
+        this.g = (Integer[]) treeMap.values().toArray(new Integer[0]);
+        super.dispatchDraw(canvas);
+    }
+
+    @Override // android.widget.LinearLayout, android.view.ViewGroup
+    /* JADX INFO: renamed from: e, reason: merged with bridge method [inline-methods] */
+    public final a21 generateLayoutParams(AttributeSet attributeSet) {
+        Context context = getContext();
+        a21 a21Var = new a21(context, attributeSet);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, co1.ii);
+        typedArrayObtainStyledAttributes.getDrawable(0);
+        typedArrayObtainStyledAttributes.getText(1);
+        typedArrayObtainStyledAttributes.recycle();
+        return a21Var;
+    }
+
+    public final MaterialButton g(int i) {
+        int childCount = getChildCount();
+        int i2 = i + 1;
+        while (true) {
+            if (i2 >= childCount) {
+                i2 = -1;
                 break;
-            } else if (((e21) arrayList.get(i3)).b == i) {
+            }
+            if (ii(i2)) {
                 break;
-            } else {
+            }
+            i2++;
+        }
+        ArrayList arrayList = this.mm;
+        if (!arrayList.isEmpty()) {
+            int i3 = 0;
+            while (i3 < arrayList.size()) {
+                int iIntValue = ((Integer) arrayList.get(i3)).intValue();
+                int iIntValue2 = i3 == arrayList.size() + (-1) ? childCount - 1 : ((Integer) arrayList.get(i3 + 1)).intValue() - 1;
+                if (i >= iIntValue && i <= iIntValue2 && (i2 < iIntValue || i2 > iIntValue2)) {
+                    return null;
+                }
                 i3++;
             }
         }
-        if (i3 >= 0) {
-            int size2 = arrayList.size() - i3;
-            while (true) {
-                int i4 = i2 + 1;
-                if (i2 >= size2 || ((e21) arrayList.get(i3)).b != i) {
-                    break;
-                }
-                if (i3 >= 0 && i3 < arrayList.size()) {
-                    arrayList.remove(i3);
-                }
-                i2 = i4;
+        if (i2 == -1) {
+            return null;
+        }
+        return (MaterialButton) getChildAt(i2);
+    }
+
+    @Override // android.widget.LinearLayout, android.view.ViewGroup
+    public final ViewGroup.LayoutParams generateDefaultLayoutParams() {
+        return new a21(-2, -2);
+    }
+
+    public kz1 getButtonSizeChange() {
+        return this.kk;
+    }
+
+    @Override // android.view.ViewGroup
+    public final int getChildDrawingOrder(int i, int i2) {
+        Integer[] numArr = this.g;
+        return (numArr == null || i2 >= numArr.length) ? i2 : numArr[i2].intValue();
+    }
+
+    public j20 getInnerCornerSize() {
+        return this.h.b;
+    }
+
+    public gz1 getInnerCornerSizeStateList() {
+        return this.h;
+    }
+
+    public Drawable getOverflowButtonIcon() {
+        throw null;
+    }
+
+    public int getOverflowMode() {
+        return this.c;
+    }
+
+    public qw1 getShapeAppearance() {
+        iz1 iz1Var = this.ii;
+        if (iz1Var == null) {
+            return null;
+        }
+        return iz1Var.f();
+    }
+
+    public int getSpacing() {
+        return this.jj;
+    }
+
+    public iz1 getStateListShapeAppearance() {
+        return this.ii;
+    }
+
+    public final MaterialButton h(int i) {
+        int childCount = getChildCount();
+        int i2 = i - 1;
+        while (true) {
+            if (i2 < 0) {
+                i2 = -1;
+                break;
             }
-            pp(true);
+            if (ii(i2)) {
+                break;
+            }
+            i2--;
+        }
+        ArrayList arrayList = this.mm;
+        if (!arrayList.isEmpty()) {
+            int i3 = 0;
+            while (i3 < arrayList.size()) {
+                int iIntValue = ((Integer) arrayList.get(i3)).intValue();
+                int iIntValue2 = i3 == arrayList.size() + (-1) ? childCount : ((Integer) arrayList.get(i3 + 1)).intValue();
+                if (i >= iIntValue && i < iIntValue2 && (i2 < iIntValue || i2 >= iIntValue2)) {
+                    return null;
+                }
+                i3++;
+            }
+        }
+        if (i2 == -1) {
+            return null;
+        }
+        return (MaterialButton) getChildAt(i2);
+    }
+
+    public final boolean ii(int i) {
+        return getChildAt(i).getVisibility() != 8;
+    }
+
+    public final void jj() {
+        for (int i = 0; i < getChildCount(); i++) {
+            MaterialButton materialButton = (MaterialButton) getChildAt(i);
+            LinearLayout.LayoutParams layoutParams = materialButton.b0;
+            if (layoutParams != null) {
+                materialButton.setLayoutParams(layoutParams);
+                materialButton.b0 = null;
+                materialButton.a1 = -2.1474836E9f;
+            }
         }
     }
 
-    @Override // android.view.Menu
-    public final void removeItem(int i) {
-        ArrayList arrayList = this.f;
-        int size = arrayList.size();
-        int i2 = 0;
-        while (true) {
-            if (i2 >= size) {
-                i2 = -1;
-                break;
-            } else if (((e21) arrayList.get(i2)).a == i) {
-                break;
-            } else {
+    public final void kk() {
+        int i;
+        if (!(this.h == null && this.ii == null) && this.ll) {
+            this.ll = false;
+            int childCount = getChildCount();
+            int firstVisibleChildIndex = getFirstVisibleChildIndex();
+            int lastVisibleChildIndex = getLastVisibleChildIndex();
+            int i2 = 0;
+            while (i2 < childCount) {
+                MaterialButton materialButton = (MaterialButton) getChildAt(i2);
+                if (materialButton.getVisibility() != 8) {
+                    boolean z = i2 == firstVisibleChildIndex;
+                    boolean z2 = i2 == lastVisibleChildIndex;
+                    ow1 ow1Var = this.ii;
+                    ArrayList arrayList = this.d;
+                    if (ow1Var == null || (!z && !z2)) {
+                        ow1Var = (ow1) arrayList.get(i2);
+                    }
+                    hz1 hz1Var = !(ow1Var instanceof iz1) ? new hz1((qw1) arrayList.get(i2)) : ((iz1) ow1Var).h();
+                    boolean z3 = getOrientation() == 0;
+                    boolean z4 = getLayoutDirection() == 1;
+                    if (z3) {
+                        i = z ? 5 : 0;
+                        if (z2) {
+                            i |= 10;
+                        }
+                        if (z4) {
+                            i = ((i & 10) >> 1) | ((i & 5) << 1);
+                        }
+                    } else {
+                        i = z ? 3 : 0;
+                        if (z2) {
+                            i |= 12;
+                        }
+                    }
+                    int i3 = ~i;
+                    gz1 gz1Var = this.h;
+                    if ((i3 | 1) == i3) {
+                        hz1Var.e = gz1Var;
+                    }
+                    if ((i3 | 2) == i3) {
+                        hz1Var.f = gz1Var;
+                    }
+                    if ((i3 | 4) == i3) {
+                        hz1Var.g = gz1Var;
+                    }
+                    if ((i3 | 8) == i3) {
+                        hz1Var.h = gz1Var;
+                    }
+                    iz1 iz1VarB = hz1Var.b();
+                    boolean zD = iz1VarB.d();
+                    iz1 iz1VarF = iz1VarB;
+                    if (!zD) {
+                        iz1VarF = iz1VarB.f();
+                    }
+                    materialButton.setShapeAppearance(iz1VarF);
+                }
                 i2++;
             }
         }
-        if (i2 < 0 || i2 >= arrayList.size()) {
-            return;
-        }
-        arrayList.remove(i2);
-        pp(true);
     }
 
-    public final void rr(r21 r21Var) {
-        CopyOnWriteArrayList<WeakReference> copyOnWriteArrayList = this.uu;
-        for (WeakReference weakReference : copyOnWriteArrayList) {
-            r21 r21Var2 = (r21) weakReference.get();
-            if (r21Var2 == null || r21Var2 == r21Var) {
-                copyOnWriteArrayList.remove(weakReference);
-            }
+    @Override // android.widget.LinearLayout, android.view.ViewGroup, android.view.View
+    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
+        super.onLayout(z, i, i2, i3, i4);
+        if (z) {
+            jj();
+            b();
         }
     }
 
-    @Override // android.view.Menu
-    public final void setGroupCheckable(int i, boolean z, boolean z2) {
-        ArrayList arrayList = this.f;
-        int size = arrayList.size();
-        for (int i2 = 0; i2 < size; i2++) {
-            e21 e21Var = (e21) arrayList.get(i2);
-            if (e21Var.b == i) {
-                e21Var.xx = (e21Var.xx & (-5)) | (z2 ? 4 : 0);
-                e21Var.setCheckable(z);
-            }
-        }
-    }
-
-    @Override // android.view.Menu
-    public void setGroupDividerEnabled(boolean z) {
-        this.ww = z;
-    }
-
-    @Override // android.view.Menu
-    public final void setGroupEnabled(int i, boolean z) {
-        ArrayList arrayList = this.f;
-        int size = arrayList.size();
-        for (int i2 = 0; i2 < size; i2++) {
-            e21 e21Var = (e21) arrayList.get(i2);
-            if (e21Var.b == i) {
-                e21Var.setEnabled(z);
-            }
-        }
-    }
-
-    @Override // android.view.Menu
-    public final void setGroupVisible(int i, boolean z) {
-        ArrayList arrayList = this.f;
-        int size = arrayList.size();
-        boolean z2 = false;
-        for (int i2 = 0; i2 < size; i2++) {
-            e21 e21Var = (e21) arrayList.get(i2);
-            if (e21Var.b == i) {
-                int i3 = e21Var.xx;
-                int i4 = (i3 & (-9)) | (z ? 0 : 8);
-                e21Var.xx = i4;
-                if (i3 != i4) {
-                    z2 = true;
-                }
-            }
-        }
-        if (z2) {
-            pp(true);
-        }
-    }
-
-    @Override // android.view.Menu
-    public void setQwertyMode(boolean z) {
-        this.c = z;
-        pp(false);
-    }
-
-    @Override // android.view.Menu
-    public final int size() {
-        return this.f.size();
-    }
-
-    public final void ss(Bundle bundle) {
-        MenuItem menuItemFindItem;
-        if (bundle != null) {
-            SparseArray<Parcelable> sparseParcelableArray = bundle.getSparseParcelableArray(jj());
-            int size = this.f.size();
-            for (int i = 0; i < size; i++) {
-                MenuItem item = getItem(i);
-                View actionView = item.getActionView();
-                if (actionView != null && actionView.getId() != -1) {
-                    actionView.restoreHierarchyState(sparseParcelableArray);
-                }
-                if (item.hasSubMenu()) {
-                    ((i02) item.getSubMenu()).ss(bundle);
-                }
-            }
-            int i2 = bundle.getInt("android:menu:expandedactionview");
-            if (i2 <= 0 || (menuItemFindItem = findItem(i2)) == null) {
+    @Override // android.widget.LinearLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        int paddingBottom;
+        a();
+        if (this.c != 2) {
+            paddingBottom = 0;
+        } else {
+            if (getOrientation() == 1) {
+                m40.qq("The wrap overflow mode is not compatible to the vertical orientation.");
                 return;
             }
-            menuItemFindItem.expandActionView();
-        }
-    }
-
-    public final void tt(Bundle bundle) {
-        int size = this.f.size();
-        SparseArray<? extends Parcelable> sparseArray = null;
-        for (int i = 0; i < size; i++) {
-            MenuItem item = getItem(i);
-            View actionView = item.getActionView();
-            if (actionView != null && actionView.getId() != -1) {
-                if (sparseArray == null) {
-                    sparseArray = new SparseArray<>();
+            if (View.MeasureSpec.getMode(i) == Integer.MIN_VALUE) {
+                m40.qq("The wrap overflow mode is not compatible with wrap_content layout width.");
+                return;
+            }
+            ArrayList arrayList = this.mm;
+            arrayList.clear();
+            int size = View.MeasureSpec.getSize(i);
+            ArrayList arrayList2 = new ArrayList();
+            ArrayList arrayList3 = new ArrayList();
+            int i3 = 0;
+            int iMax = 0;
+            int i4 = 0;
+            for (int i5 = 0; i5 < getChildCount(); i5++) {
+                if (ii(i5)) {
+                    View view = (MaterialButton) getChildAt(i5);
+                    measureChild(view, i, i2);
+                    int measuredWidth = view.getMeasuredWidth();
+                    int measuredHeight = view.getMeasuredHeight();
+                    if (measuredWidth > 0) {
+                        LinearLayout.LayoutParams layoutParamsD = d(view);
+                        if (i3 + measuredWidth + (arrayList2.isEmpty() ? 0 : this.jj) > size || arrayList2.isEmpty()) {
+                            if (!arrayList2.isEmpty()) {
+                                arrayList3.add(Integer.valueOf(i3));
+                            }
+                            i4 += iMax + (arrayList.isEmpty() ? 0 : this.jj);
+                            arrayList.add(Integer.valueOf(i5));
+                            layoutParamsD.setMarginStart(-i3);
+                            arrayList2.clear();
+                            i3 = 0;
+                            iMax = 0;
+                        }
+                        i3 += measuredWidth + (i3 == 0 ? 0 : this.jj);
+                        iMax = Math.max(iMax, measuredHeight);
+                        arrayList2.add(Integer.valueOf(i5));
+                        layoutParamsD.topMargin += i4;
+                        view.setLayoutParams(layoutParamsD);
+                    }
                 }
-                actionView.saveHierarchyState(sparseArray);
-                if (item.isActionViewExpanded()) {
-                    bundle.putInt("android:menu:expandedactionview", item.getItemId());
+            }
+            arrayList3.add(Integer.valueOf(i3));
+            int iIntValue = ((Integer) Collections.max(arrayList3)).intValue();
+            int i6 = 0;
+            for (int i7 = 0; i7 < arrayList.size(); i7++) {
+                int iIntValue2 = ((Integer) arrayList.get(i7)).intValue();
+                int iIntValue3 = ((Integer) arrayList3.get(i7)).intValue();
+                MaterialButton materialButton = (MaterialButton) getChildAt(iIntValue2);
+                LinearLayout.LayoutParams layoutParamsD2 = d(materialButton);
+                int i8 = layoutParamsD2.gravity & 8388615;
+                int absoluteGravity = Gravity.getAbsoluteGravity(i8, getLayoutDirection());
+                int i9 = iIntValue - iIntValue3;
+                if (i8 != 8388611) {
+                    if (absoluteGravity == 1) {
+                        i9 /= 2;
+                    }
+                    layoutParamsD2.setMarginStart((layoutParamsD2.getMarginStart() + i9) - i6);
+                    materialButton.setLayoutParams(layoutParamsD2);
+                    i6 = i9;
                 }
             }
-            if (item.hasSubMenu()) {
-                ((i02) item.getSubMenu()).tt(bundle);
-            }
+            paddingBottom = getPaddingBottom() + getPaddingTop() + i4 + iMax;
         }
-        if (sparseArray != null) {
-            bundle.putSparseParcelableArray(jj(), sparseArray);
-        }
-    }
-
-    public final void uu(int i, CharSequence charSequence, int i2, Drawable drawable, View view) {
-        if (view != null) {
-            this.oo = view;
-            this.mm = null;
-            this.nn = null;
-        } else {
-            if (i > 0) {
-                this.mm = this.b.getText(i);
-            } else if (charSequence != null) {
-                this.mm = charSequence;
-            }
-            if (i2 > 0) {
-                this.nn = this.a.getDrawable(i2);
-            } else if (drawable != null) {
-                this.nn = drawable;
-            }
-            this.oo = null;
-        }
-        pp(false);
-    }
-
-    public final void vv() {
-        this.pp = false;
-        if (this.qq) {
-            this.qq = false;
-            pp(this.rr);
-        }
-    }
-
-    public final void ww() {
-        if (this.pp) {
+        kk();
+        super.onMeasure(i, i2);
+        if (this.c != 2 || paddingBottom == getMeasuredHeight()) {
             return;
         }
-        this.pp = true;
-        this.qq = false;
-        this.rr = false;
+        setMeasuredDimension(getMeasuredWidth(), paddingBottom);
     }
 
-    @Override // android.view.Menu
-    public final MenuItem add(CharSequence charSequence) {
-        return a(0, 0, 0, charSequence);
+    @Override // android.view.ViewGroup
+    public final void onViewRemoved(View view) {
+        super.onViewRemoved(view);
+        if (view instanceof MaterialButton) {
+            ((MaterialButton) view).setOnPressedChangeListenerInternal(null);
+        }
+        int iIndexOfChild = indexOfChild(view);
+        if (iIndexOfChild >= 0) {
+            this.d.remove(iIndexOfChild);
+        }
+        this.ll = true;
+        kk();
+        jj();
+        a();
     }
 
-    @Override // android.view.Menu
-    public final MenuItem add(int i, int i2, int i3, CharSequence charSequence) {
-        return a(i, i2, i3, charSequence);
+    public void setButtonSizeChange(kz1 kz1Var) {
+        if (this.kk != kz1Var) {
+            this.kk = kz1Var;
+            b();
+            requestLayout();
+            invalidate();
+        }
     }
 
-    @Override // android.view.Menu
-    public final MenuItem add(int i, int i2, int i3, int i4) {
-        return a(i, i2, i3, this.b.getString(i4));
+    @Override // android.view.View
+    public void setEnabled(boolean z) {
+        super.setEnabled(z);
+        for (int i = 0; i < getChildCount(); i++) {
+            ((MaterialButton) getChildAt(i)).setEnabled(z);
+        }
     }
 
-    @Override // android.view.Menu
-    public final SubMenu addSubMenu(int i) {
-        return addSubMenu(0, 0, 0, this.b.getString(i));
+    public void setInnerCornerSize(j20 j20Var) {
+        this.h = gz1.b(j20Var);
+        this.ll = true;
+        kk();
+        invalidate();
     }
 
-    @Override // android.view.Menu
-    public final SubMenu addSubMenu(CharSequence charSequence) {
-        return addSubMenu(0, 0, 0, charSequence);
+    public void setInnerCornerSizeStateList(gz1 gz1Var) {
+        this.h = gz1Var;
+        this.ll = true;
+        kk();
+        invalidate();
     }
 
-    @Override // android.view.Menu
-    public final SubMenu addSubMenu(int i, int i2, int i3, int i4) {
-        return addSubMenu(i, i2, i3, this.b.getString(i4));
+    @Override // android.widget.LinearLayout
+    public void setOrientation(int i) {
+        if (getOrientation() != i) {
+            this.ll = true;
+        }
+        super.setOrientation(i);
+    }
+
+    public void setOverflowButtonIcon(Drawable drawable) {
+        throw null;
+    }
+
+    public void setOverflowButtonIconResource(int i) {
+        throw null;
+    }
+
+    public void setOverflowMode(int i) {
+        if (this.c != i) {
+            this.c = i;
+            requestLayout();
+            invalidate();
+        }
+    }
+
+    public void setShapeAppearance(qw1 qw1Var) {
+        this.ii = new hz1(qw1Var).b();
+        this.ll = true;
+        kk();
+        invalidate();
+    }
+
+    public void setSpacing(int i) {
+        this.jj = i;
+        invalidate();
+        requestLayout();
+    }
+
+    public void setStateListShapeAppearance(iz1 iz1Var) {
+        this.ii = iz1Var;
+        this.ll = true;
+        kk();
+        invalidate();
+    }
+
+    @Override // android.widget.LinearLayout, android.view.ViewGroup
+    public final /* bridge */ /* synthetic */ ViewGroup.LayoutParams generateLayoutParams(ViewGroup.LayoutParams layoutParams) {
+        return f(layoutParams);
+    }
+
+    @Override // android.widget.LinearLayout, android.view.ViewGroup
+    public final LinearLayout.LayoutParams generateDefaultLayoutParams() {
+        return new a21(-2, -2);
+    }
+
+    @Override // android.widget.LinearLayout, android.view.ViewGroup
+    public final /* bridge */ /* synthetic */ LinearLayout.LayoutParams generateLayoutParams(ViewGroup.LayoutParams layoutParams) {
+        return f(layoutParams);
     }
 }

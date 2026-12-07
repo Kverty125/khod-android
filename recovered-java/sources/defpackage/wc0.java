@@ -1,42 +1,29 @@
 package defpackage;
 
-import android.app.Activity;
-import android.app.AlertDialog;
-import android.app.Dialog;
-import android.app.DialogFragment;
-import android.content.DialogInterface;
-import android.os.Bundle;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public class wc0 extends DialogFragment {
-    public AlertDialog c;
-    public DialogInterface.OnCancelListener d;
-    public AlertDialog e;
+public final class wc0 {
+    public static final wc0 c;
+    public static final wc0 d;
+    public static final /* synthetic */ wc0[] e;
 
-    @Override // android.app.DialogFragment, android.content.DialogInterface.OnCancelListener
-    public final void onCancel(DialogInterface dialogInterface) {
-        DialogInterface.OnCancelListener onCancelListener = this.d;
-        if (onCancelListener != null) {
-            onCancelListener.onCancel(dialogInterface);
-        }
+    static {
+        wc0 wc0Var = new wc0("PLAY", 0);
+        c = wc0Var;
+        wc0 wc0Var2 = new wc0("ANALYZE", 1);
+        d = wc0Var2;
+        wc0[] wc0VarArr = {wc0Var, wc0Var2};
+        e = wc0VarArr;
+        r40.qq(wc0VarArr);
     }
 
-    @Override // android.app.DialogFragment
-    public final Dialog onCreateDialog(Bundle bundle) {
-        AlertDialog alertDialog = this.c;
-        if (alertDialog != null) {
-            return alertDialog;
-        }
-        setShowsDialog(false);
-        AlertDialog alertDialog2 = this.e;
-        if (alertDialog2 != null) {
-            return alertDialog2;
-        }
-        Activity activity = getActivity();
-        j40.e(activity);
-        AlertDialog alertDialogCreate = new AlertDialog.Builder(activity).create();
-        this.e = alertDialogCreate;
-        return alertDialogCreate;
+    public static wc0 valueOf(String str) {
+        return (wc0) Enum.valueOf(wc0.class, str);
+    }
+
+    public static wc0[] values() {
+        return (wc0[]) e.clone();
     }
 }

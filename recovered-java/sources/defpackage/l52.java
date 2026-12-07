@@ -1,32 +1,43 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class l52 {
-    public final int a;
-    public final long b;
+public abstract /* synthetic */ class l52 {
+    public static final /* synthetic */ int[] a;
 
-    public l52(long j, int i) {
-        this.a = i;
-        this.b = j;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    static {
+        int[] iArr = new int[g52.values().length];
+        try {
+            iArr[0] = 1;
+        } catch (NoSuchFieldError unused) {
         }
-        if (!(obj instanceof l52)) {
-            return false;
+        try {
+            iArr[1] = 2;
+        } catch (NoSuchFieldError unused2) {
         }
-        l52 l52Var = (l52) obj;
-        return this.a == l52Var.a && this.b == l52Var.b;
-    }
-
-    public final int hashCode() {
-        return Long.hashCode(this.b) + (Integer.hashCode(this.a) * 31);
-    }
-
-    public final String toString() {
-        return "Reply(status=" + this.a + ", serverDate=" + this.b + ")";
+        try {
+            iArr[2] = 3;
+        } catch (NoSuchFieldError unused3) {
+        }
+        try {
+            iArr[3] = 4;
+        } catch (NoSuchFieldError unused4) {
+        }
+        int[] iArr2 = new int[ul0.values().length];
+        try {
+            iArr2[0] = 1;
+        } catch (NoSuchFieldError unused5) {
+        }
+        try {
+            ul0 ul0Var = ul0.c;
+            iArr2[1] = 2;
+        } catch (NoSuchFieldError unused6) {
+        }
+        try {
+            ul0 ul0Var2 = ul0.c;
+            iArr2[2] = 3;
+        } catch (NoSuchFieldError unused7) {
+        }
+        a = iArr2;
     }
 }

@@ -1,17 +1,17 @@
 .class public final synthetic Lt3;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
 .implements Landroid/animation/ValueAnimator$DurationScaleChangeListener;
 
 
 # instance fields
-.field public final synthetic a:Lzf2;
+.field public final synthetic a:Lxh2;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lzf2;)V
+.method public synthetic constructor <init>(Lxh2;)V
     .locals 0
 
     .line 1
@@ -20,7 +20,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lt3;->a:Lzf2;
+    iput-object p1, p0, Lt3;->a:Lxh2;
 
     .line 5
     .line 6
@@ -33,11 +33,11 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lt3;->a:Lzf2;
+    iget-object p0, p0, Lt3;->a:Lxh2;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lzf2;->e:Ljava/lang/Object;
+    iget-object p0, p0, Lxh2;->d:Ljava/lang/Object;
 
     .line 4
     .line 5

@@ -1,63 +1,17 @@
 .class public abstract Ld90;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-
-# static fields
-.field public static final a:Ljava/lang/reflect/Field;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public static a(Landroid/graphics/Outline;Landroid/graphics/Path;)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x0
+    invoke-virtual {p0, p1}, Landroid/graphics/Outline;->setConvexPath(Landroid/graphics/Path;)V
 
     .line 2
-    :try_start_0
-    const-class v1, Landroid/widget/AbsListView;
-
     .line 3
     .line 4
-    const-string v2, "mIsChildViewEnabled"
-
-    .line 5
-    .line 6
-    invoke-virtual {v1, v2}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
-
-    .line 7
-    .line 8
-    .line 9
-    move-result-object v0
-
-    .line 10
-    const/4 v1, 0x1
-
-    .line 11
-    invoke-virtual {v0, v1}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
-    :try_end_0
-    .catch Ljava/lang/NoSuchFieldException; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 12
-    .line 13
-    .line 14
-    goto :goto_0
-
-    .line 15
-    :catch_0
-    move-exception v1
-
-    .line 16
-    invoke-virtual {v1}, Ljava/lang/Throwable;->printStackTrace()V
-
-    .line 17
-    .line 18
-    .line 19
-    :goto_0
-    sput-object v0, Ld90;->a:Ljava/lang/reflect/Field;
-
-    .line 20
-    .line 21
     return-void
 .end method

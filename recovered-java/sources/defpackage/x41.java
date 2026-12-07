@@ -1,32 +1,29 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import android.graphics.Paint;
+import android.graphics.Typeface;
+import java.util.Set;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class x41 extends rr0 implements fk0 {
-    public final /* synthetic */ byte d;
-    public final /* synthetic */ z41 e;
+public abstract class x41 {
+    public static final Set a = sv1.e1("brilliant", "great", "best", "excellent", "good", "inaccuracy", "mistake", "missed", "blunder");
+    public static final Set b = sv1.e1("brilliant", "great", "inaccuracy", "mistake", "missed", "blunder");
+    public static final Paint c = new Paint(1);
+    public static final Paint d;
+    public static final Paint e;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ x41(z41 z41Var, y41 y41Var, byte b) {
-        super(1);
-        this.d = b;
-        this.e = z41Var;
-    }
-
-    @Override // defpackage.fk0
-    public final Object h(Object obj) {
-        byte b = this.d;
-        da2 da2Var = da2.a;
-        z41 z41Var = this.e;
-        switch (b) {
-            case 0:
-                z41Var.d(null);
-                break;
-            default:
-                z41.ii.set(z41Var, null);
-                z41Var.d(null);
-                break;
-        }
-        return da2Var;
+    static {
+        Paint paint = new Paint(1);
+        paint.setStyle(Paint.Style.STROKE);
+        paint.setStrokeCap(Paint.Cap.ROUND);
+        paint.setStrokeJoin(Paint.Join.ROUND);
+        paint.setColor(-1);
+        d = paint;
+        Paint paint2 = new Paint(1);
+        paint2.setTypeface(Typeface.DEFAULT_BOLD);
+        paint2.setTextAlign(Paint.Align.CENTER);
+        paint2.setColor(-1);
+        e = paint2;
     }
 }

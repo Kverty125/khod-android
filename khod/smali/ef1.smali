@@ -1,37 +1,32 @@
 .class public final Lef1;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final a:Landroid/graphics/RectF;
+.field public final a:Ljava/util/List;
 
-.field public final b:Lqq1;
+.field public final b:Ljava/util/List;
 
 
 # direct methods
-.method public constructor <init>(Landroid/graphics/RectF;Lqq1;)V
+.method public constructor <init>(Ljava/util/List;Ljava/util/List;)V
     .locals 0
 
     .line 1
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lef1;->a:Ljava/util/List;
 
     .line 5
     .line 6
+    iput-object p2, p0, Lef1;->b:Ljava/util/List;
+
     .line 7
-    iput-object p1, p0, Lef1;->a:Landroid/graphics/RectF;
-
     .line 8
-    .line 9
-    iput-object p2, p0, Lef1;->b:Lqq1;
-
-    .line 10
-    .line 11
     return-void
 .end method
 
@@ -57,11 +52,11 @@
 
     .line 8
     .line 9
-    iget-object v0, p0, Lef1;->a:Landroid/graphics/RectF;
+    iget-object v0, p0, Lef1;->a:Ljava/util/List;
 
     .line 10
     .line 11
-    iget-object v1, p1, Lef1;->a:Landroid/graphics/RectF;
+    iget-object v1, p1, Lef1;->a:Ljava/util/List;
 
     .line 12
     .line 13
@@ -77,29 +72,37 @@
 
     .line 18
     .line 19
-    iget-object p0, p0, Lef1;->b:Lqq1;
+    iget-object p0, p0, Lef1;->b:Ljava/util/List;
 
     .line 20
     .line 21
-    iget-object p1, p1, Lef1;->b:Lqq1;
+    iget-object p1, p1, Lef1;->b:Ljava/util/List;
 
     .line 22
     .line 23
-    if-eq p0, p1, :cond_1
+    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     .line 24
     .line 25
+    .line 26
+    move-result p0
+
+    .line 27
+    if-nez p0, :cond_1
+
+    .line 28
+    .line 29
     :cond_0
     const/4 p0, 0x0
 
-    .line 26
+    .line 30
     return p0
 
-    .line 27
+    .line 31
     :cond_1
     const/4 p0, 0x1
 
-    .line 28
+    .line 32
     return p0
 .end method
 
@@ -107,11 +110,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lef1;->a:Landroid/graphics/RectF;
+    iget-object v0, p0, Lef1;->a:Ljava/util/List;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Landroid/graphics/RectF;->hashCode()I
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
 
     .line 4
     .line 5
@@ -123,7 +126,7 @@
 
     .line 8
     .line 9
-    iget-object p0, p0, Lef1;->b:Lqq1;
+    iget-object p0, p0, Lef1;->b:Ljava/util/List;
 
     .line 10
     .line 11
@@ -149,7 +152,7 @@
 
     .line 2
     .line 3
-    const-string v1, "RiskCell(cell="
+    const-string v1, "OpportunityNotice(loose="
 
     .line 4
     .line 5
@@ -158,7 +161,7 @@
     .line 6
     .line 7
     .line 8
-    iget-object v1, p0, Lef1;->a:Landroid/graphics/RectF;
+    iget-object v1, p0, Lef1;->a:Ljava/util/List;
 
     .line 9
     .line 10
@@ -167,7 +170,7 @@
     .line 11
     .line 12
     .line 13
-    const-string v1, ", kind="
+    const-string v1, ", captures="
 
     .line 14
     .line 15
@@ -176,7 +179,7 @@
     .line 16
     .line 17
     .line 18
-    iget-object p0, p0, Lef1;->b:Lqq1;
+    iget-object p0, p0, Lef1;->b:Ljava/util/List;
 
     .line 19
     .line 20

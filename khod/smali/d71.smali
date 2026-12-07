@@ -1,31 +1,11 @@
-.class public final Ld71;
+.class public interface abstract Ld71;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Lc71;
 
 
-# instance fields
-.field public final a:[J
-
-.field public final b:[I
-
-
-# direct methods
-.method public constructor <init>([J[I)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Ld71;->a:[J
-
-    .line 5
-    .line 6
-    iput-object p2, p0, Ld71;->b:[I
-
-    .line 7
-    .line 8
-    return-void
+# virtual methods
+.method public abstract d(Landroid/view/View;IIIII[I)V
 .end method

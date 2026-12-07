@@ -1,43 +1,71 @@
 package defpackage;
 
-import com.chess.assistant.play.LibraryActivity;
+import java.util.Date;
+import java.util.HashMap;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class zr0 implements uj0 {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ LibraryActivity d;
+public final class zr0 implements ob0 {
+    public static final xr0 f;
+    public static final xr0 g;
+    public final HashMap a;
+    public final HashMap b;
+    public final wr0 c;
+    public boolean d;
+    public static final wr0 e = new wr0((byte) 0);
+    public static final yr0 h = new yr0();
 
-    public /* synthetic */ zr0(LibraryActivity libraryActivity, byte b) {
-        this.c = b;
-        this.d = libraryActivity;
+    /* JADX WARN: Type inference failed for: r0v1, types: [xr0] */
+    /* JADX WARN: Type inference failed for: r0v2, types: [xr0] */
+    static {
+        final byte b = 0;
+        f = new bd2() { // from class: xr0
+            @Override // defpackage.nb0
+            public final void a(Object obj, Object obj2) {
+                switch (b) {
+                    case 0:
+                        ((cd2) obj2).b((String) obj);
+                        break;
+                    default:
+                        ((cd2) obj2).c(((Boolean) obj).booleanValue());
+                        break;
+                }
+            }
+        };
+        final byte b2 = 1;
+        g = new bd2() { // from class: xr0
+            @Override // defpackage.nb0
+            public final void a(Object obj, Object obj2) {
+                switch (b2) {
+                    case 0:
+                        ((cd2) obj2).b((String) obj);
+                        break;
+                    default:
+                        ((cd2) obj2).c(((Boolean) obj).booleanValue());
+                        break;
+                }
+            }
+        };
     }
 
-    /* JADX WARN: Code duplicated, block: B:33:0x01a2  */
-    /* JADX WARN: Code duplicated, block: B:34:0x01a5  */
-    /* JADX WARN: Code duplicated, block: B:36:0x01a8  */
-    /*  JADX ERROR: JadxRuntimeException in pass: IfRegionVisitor
-        jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r10v5 java.lang.Object, still in use, count: 2, list:
-          (r10v5 java.lang.Object) from 0x019e: PHI (r10 I:??) = (r10v2 java.lang.Object), (r10v5 java.lang.Object) binds: [B:30:0x019d, B:75:0x019e] A[DONT_GENERATE, DONT_INLINE]
-          (r10v5 java.lang.Object) from 0x0192: CHECK_CAST (kh1) (r10v5 java.lang.Object)
-        	at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
-        	at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
-        	at jadx.core.utils.InsnRemover.unbindInsn(InsnRemover.java:93)
-        	at jadx.core.dex.visitors.regions.TernaryMod.makeTernaryInsn(TernaryMod.java:132)
-        	at jadx.core.dex.visitors.regions.TernaryMod.processRegion(TernaryMod.java:67)
-        	at jadx.core.dex.visitors.regions.TernaryMod.enterRegion(TernaryMod.java:50)
-        	at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverseInternal(DepthRegionTraversal.java:96)
-        	at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverse(DepthRegionTraversal.java:27)
-        	at jadx.core.dex.visitors.regions.TernaryMod.process(TernaryMod.java:36)
-        	at jadx.core.dex.visitors.regions.IfRegionVisitor.process(IfRegionVisitor.java:44)
-        	at jadx.core.dex.visitors.regions.IfRegionVisitor.visit(IfRegionVisitor.java:30)
-        */
-    @Override // defpackage.uj0
-    public final java.lang.Object a() {
-        /*
-            Method dump skipped, instruction units count: 676
-            To view this dump add '--comments-level debug' option
-        */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.zr0.a():java.lang.Object");
+    public zr0() {
+        HashMap map = new HashMap();
+        this.a = map;
+        HashMap map2 = new HashMap();
+        this.b = map2;
+        this.c = e;
+        this.d = false;
+        map2.put(String.class, f);
+        map.remove(String.class);
+        map2.put(Boolean.class, g);
+        map.remove(Boolean.class);
+        map2.put(Date.class, h);
+        map.remove(Date.class);
+    }
+
+    public final ob0 a(Class cls, k91 k91Var) {
+        this.a.put(cls, k91Var);
+        this.b.remove(cls);
+        return this;
     }
 }

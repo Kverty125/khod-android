@@ -1,44 +1,52 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import android.view.KeyEvent;
+import android.view.View;
+import android.widget.FrameLayout;
+import androidx.coordinatorlayout.widget.CoordinatorLayout;
+import com.chess.assistant.MainActivity;
+import java.util.WeakHashMap;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class zo0 {
-    public static final zo0 c;
-    public static final zo0 d;
-    public static final zo0 e;
-    public static final zo0 f;
-    public static final zo0 g;
-    public static final zo0 h;
-    public static final zo0 ii;
-    public static final /* synthetic */ zo0[] jj;
+public final /* synthetic */ class zo0 implements View.OnLayoutChangeListener {
+    public final /* synthetic */ byte a;
+    public final /* synthetic */ KeyEvent.Callback b;
+    public final /* synthetic */ Object c;
 
-    static {
-        zo0 zo0Var = new zo0("SAME", 0);
-        c = zo0Var;
-        zo0 zo0Var2 = new zo0("NEW", 1);
-        d = zo0Var2;
-        zo0 zo0Var3 = new zo0("WAITING", 2);
-        e = zo0Var3;
-        zo0 zo0Var4 = new zo0("DOUBT", 3);
-        f = zo0Var4;
-        zo0 zo0Var5 = new zo0("COVER", 4);
-        g = zo0Var5;
-        zo0 zo0Var6 = new zo0("ILLEGAL", 5);
-        h = zo0Var6;
-        zo0 zo0Var7 = new zo0("OTHER", 6);
-        ii = zo0Var7;
-        zo0[] zo0VarArr = {zo0Var, zo0Var2, zo0Var3, zo0Var4, zo0Var5, zo0Var6, zo0Var7};
-        jj = zo0VarArr;
-        oy.ll(zo0VarArr);
+    public /* synthetic */ zo0(KeyEvent.Callback callback, Object obj, byte b) {
+        this.a = b;
+        this.b = callback;
+        this.c = obj;
     }
 
-    public static zo0 valueOf(String str) {
-        return (zo0) Enum.valueOf(zo0.class, str);
-    }
-
-    public static zo0[] values() {
-        return (zo0[]) jj.clone();
+    @Override // android.view.View.OnLayoutChangeListener
+    public final void onLayoutChange(View view, int i, int i2, int i3, int i4, int i5, int i6, int i7, int i8) {
+        byte b = this.a;
+        Object obj = this.c;
+        KeyEvent.Callback callback = this.b;
+        switch (b) {
+            case 0:
+                bp0.c((FrameLayout) callback, (bp0) obj);
+                return;
+            case 1:
+                bp0.c((FrameLayout) callback, (bp0) obj);
+                return;
+            default:
+                MainActivity mainActivity = (MainActivity) callback;
+                if (mainActivity.at != ((xx1) obj) || mainActivity.on == view.getHeight()) {
+                    return;
+                }
+                mainActivity.on = view.getHeight();
+                k0 k0Var = mainActivity.a1;
+                if (k0Var == null) {
+                    yq0.d2("binding");
+                    throw null;
+                }
+                CoordinatorLayout coordinatorLayout = k0Var.a;
+                WeakHashMap weakHashMap = le2.a;
+                be2.c(coordinatorLayout);
+                return;
+        }
     }
 }

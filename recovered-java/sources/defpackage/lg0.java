@@ -1,43 +1,39 @@
 package defpackage;
 
-import java.io.File;
-import java.util.Iterator;
+import java.util.Collections;
+import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class lg0 implements ot1 {
-    public final /* synthetic */ byte a;
-    public final Object b;
-    public final Object c;
+public final class lg0 {
+    public final String a;
+    public final Map b;
 
-    public lg0(ot1 ot1Var, fk0 fk0Var) {
-        this.a = (byte) 2;
-        ot1Var.getClass();
-        this.b = ot1Var;
-        this.c = fk0Var;
+    public lg0(String str, Map map) {
+        this.a = str;
+        this.b = map;
     }
 
-    @Override // defpackage.ot1
-    public final Iterator iterator() {
-        switch (this.a) {
-            case 0:
-                return new jg0(this);
-            case 1:
-                return new pm0(this);
-            default:
-                return new f82(this);
+    public static lg0 a(String str) {
+        return new lg0(str, Collections.EMPTY_MAP);
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (!(obj instanceof lg0)) {
+            return false;
+        }
+        lg0 lg0Var = (lg0) obj;
+        return this.a.equals(lg0Var.a) && this.b.equals(lg0Var.b);
     }
 
-    public lg0(File file) {
-        this.a = (byte) 0;
-        this.b = file;
-        this.c = mg0.c;
+    public final int hashCode() {
+        return this.b.hashCode() + (this.a.hashCode() * 31);
     }
 
-    public lg0(uj0 uj0Var, fk0 fk0Var) {
-        this.a = (byte) 1;
-        this.b = uj0Var;
-        this.c = fk0Var;
+    public final String toString() {
+        return "FieldDescriptor{name=" + this.a + ", properties=" + this.b.values() + "}";
     }
 }

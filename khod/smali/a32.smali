@@ -1,34 +1,54 @@
-.class public abstract La32;
+.class public final La32;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public c:J
+.field public final a:Landroid/content/Context;
 
-.field public d:Lih1;
+.field public final b:Ljava/lang/String;
+
+.field public final c:Lv5;
+
+.field public final d:Z
+
+.field public final e:Z
 
 
 # direct methods
-.method public constructor <init>(JLih1;)V
+.method public constructor <init>(Landroid/content/Context;Ljava/lang/String;Lv5;ZZ)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
     .line 4
-    iput-wide p1, p0, La32;->c:J
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
     .line 6
-    iput-object p3, p0, La32;->d:Lih1;
-
     .line 7
+    iput-object p1, p0, La32;->a:Landroid/content/Context;
+
     .line 8
+    .line 9
+    iput-object p2, p0, La32;->b:Ljava/lang/String;
+
+    .line 10
+    .line 11
+    iput-object p3, p0, La32;->c:Lv5;
+
+    .line 12
+    .line 13
+    iput-boolean p4, p0, La32;->d:Z
+
+    .line 14
+    .line 15
+    iput-boolean p5, p0, La32;->e:Z
+
+    .line 16
+    .line 17
     return-void
 .end method

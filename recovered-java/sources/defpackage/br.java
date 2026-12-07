@@ -1,45 +1,108 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import android.view.View;
+import android.view.ViewTreeObserver;
+import android.view.accessibility.AccessibilityManager;
+import com.google.android.material.behavior.HideBottomViewOnScrollBehavior;
+import com.google.android.material.behavior.HideViewOnScrollBehavior;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class br {
-    public final int a;
-    public final int b;
-    public final int c;
-    public final int d;
-    public final int e;
-    public final int f;
-    public final int g;
+public final class br implements View.OnAttachStateChangeListener {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ Object d;
 
-    public br(int i, int i2, int i3, int i4, int i5, int i6, int i7) {
-        this.a = i;
-        this.b = i2;
-        this.c = i3;
-        this.d = i4;
-        this.e = i5;
-        this.f = i6;
-        this.g = i7;
+    public /* synthetic */ br(Object obj, byte b) {
+        this.c = b;
+        this.d = obj;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    private final void a(View view) {
+    }
+
+    private final void b(View view) {
+    }
+
+    private final void c(View view) {
+    }
+
+    private final void d(View view) {
+    }
+
+    @Override // android.view.View.OnAttachStateChangeListener
+    public final void onViewAttachedToWindow(View view) {
+        byte b = this.c;
+        Object obj = this.d;
+        switch (b) {
+            case 1:
+                view.getClass();
+                lc0 lc0Var = (lc0) obj;
+                lc0Var.a.getSharedPreferences("developer_chat", 0).registerOnSharedPreferenceChangeListener((wn) lc0Var.g);
+                lc0Var.c();
+                break;
+            case 4:
+                view.getClass();
+                ((oh2) obj).kk(view);
+                break;
         }
-        if (!(obj instanceof br)) {
-            return false;
+    }
+
+    @Override // android.view.View.OnAttachStateChangeListener
+    public final void onViewDetachedFromWindow(View view) {
+        AccessibilityManager accessibilityManager;
+        AccessibilityManager accessibilityManager2;
+        byte b = this.c;
+        Object obj = this.d;
+        switch (b) {
+            case 0:
+                er erVar = (er) obj;
+                ViewTreeObserver viewTreeObserver = erVar.a0;
+                if (viewTreeObserver != null) {
+                    if (!viewTreeObserver.isAlive()) {
+                        erVar.a0 = view.getViewTreeObserver();
+                    }
+                    erVar.a0.removeGlobalOnLayoutListener(erVar.ll);
+                }
+                view.removeOnAttachStateChangeListener(this);
+                break;
+            case 1:
+                view.getClass();
+                lc0 lc0Var = (lc0) obj;
+                lc0Var.a.getSharedPreferences("developer_chat", 0).unregisterOnSharedPreferenceChangeListener((wn) lc0Var.g);
+                break;
+            case 2:
+                HideBottomViewOnScrollBehavior hideBottomViewOnScrollBehavior = (HideBottomViewOnScrollBehavior) obj;
+                fo0 fo0Var = hideBottomViewOnScrollBehavior.h;
+                if (fo0Var != null && (accessibilityManager = hideBottomViewOnScrollBehavior.g) != null) {
+                    accessibilityManager.removeTouchExplorationStateChangeListener(fo0Var);
+                    hideBottomViewOnScrollBehavior.h = null;
+                    break;
+                }
+                break;
+            case 3:
+                HideViewOnScrollBehavior hideViewOnScrollBehavior = (HideViewOnScrollBehavior) obj;
+                fo0 fo0Var2 = hideViewOnScrollBehavior.c;
+                if (fo0Var2 != null && (accessibilityManager2 = hideViewOnScrollBehavior.b) != null) {
+                    accessibilityManager2.removeTouchExplorationStateChangeListener(fo0Var2);
+                    hideViewOnScrollBehavior.c = null;
+                    break;
+                }
+                break;
+            case 4:
+                view.getClass();
+                ((oh2) obj).ll();
+                break;
+            default:
+                az1 az1Var = (az1) obj;
+                ViewTreeObserver viewTreeObserver2 = az1Var.rr;
+                if (viewTreeObserver2 != null) {
+                    if (!viewTreeObserver2.isAlive()) {
+                        az1Var.rr = view.getViewTreeObserver();
+                    }
+                    az1Var.rr.removeGlobalOnLayoutListener(az1Var.ll);
+                }
+                view.removeOnAttachStateChangeListener(this);
+                break;
         }
-        br brVar = (br) obj;
-        return this.a == brVar.a && this.b == brVar.b && this.c == brVar.c && this.d == brVar.d && this.e == brVar.e && this.f == brVar.f && this.g == brVar.g;
-    }
-
-    public final int hashCode() {
-        return Integer.hashCode(this.g) + in0.d(this.f, in0.d(this.e, in0.d(this.d, in0.d(this.c, in0.d(this.b, Integer.hashCode(this.a) * 31, 31), 31), 31), 31), 31);
-    }
-
-    public final String toString() {
-        StringBuilder sbRr = in0.rr("ChallengeOutcome(xp=", this.a, ", ratingBefore=", this.b, ", ratingAfter=");
-        ow1.ww(sbRr, this.c, ", levelBefore=", this.d, ", levelAfter=");
-        ow1.ww(sbRr, this.e, ", totalLevelBefore=", this.f, ", totalLevelAfter=");
-        return in0.pp(sbRr, this.g, ")");
     }
 }

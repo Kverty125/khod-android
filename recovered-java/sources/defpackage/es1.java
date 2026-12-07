@@ -1,36 +1,110 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.Arrays;
+import java.util.Iterator;
+import java.util.RandomAccess;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public class es1 extends jj implements p20 {
-    public final m10 f;
+public final class es1 extends yy implements RandomAccess {
+    public final Object[] c;
+    public final int d;
+    public int e;
+    public int f;
 
-    public es1(m10 m10Var, e20 e20Var) {
-        super(e20Var, true);
-        this.f = m10Var;
-    }
-
-    @Override // defpackage.p20
-    public final p20 c() {
-        m10 m10Var = this.f;
-        if (m10Var instanceof p20) {
-            return (p20) m10Var;
+    public es1(int i, Object[] objArr) {
+        this.c = objArr;
+        if (i < 0) {
+            m40.b(uj0.nn("ring buffer filled size should not be negative but it is ", i));
+            throw null;
         }
-        return null;
+        if (i <= objArr.length) {
+            this.d = objArr.length;
+            this.f = i;
+            return;
+        }
+        throw new IllegalArgumentException(("ring buffer filled size: " + i + " cannot be larger than the buffer size: " + objArr.length).toString());
     }
 
-    @Override // defpackage.gr0
-    public final boolean d0() {
-        return true;
+    @Override // defpackage.yy
+    public final int b() {
+        return this.f;
     }
 
-    @Override // defpackage.gr0
-    public void rr(Object obj) {
-        lk2.b3(f92.zz(this.f), hl2.b0(obj));
+    public final void c(int i) {
+        if (i < 0) {
+            m40.b(uj0.nn("n shouldn't be negative but it is ", i));
+            return;
+        }
+        if (i > this.f) {
+            throw new IllegalArgumentException(("n shouldn't be greater than the buffer size: n = " + i + ", size = " + this.f).toString());
+        }
+        if (i > 0) {
+            int i2 = this.e;
+            int i3 = this.d;
+            int i4 = (i2 + i) % i3;
+            Object[] objArr = this.c;
+            if (i2 > i4) {
+                Arrays.fill(objArr, i2, i3, (Object) null);
+                Arrays.fill(objArr, 0, i4, (Object) null);
+            } else {
+                Arrays.fill(objArr, i2, i4, (Object) null);
+            }
+            this.e = i4;
+            this.f -= i;
+        }
     }
 
-    @Override // defpackage.gr0
-    public void ss(Object obj) {
-        this.f.e(hl2.b0(obj));
+    @Override // java.util.List
+    public final Object get(int i) {
+        int i2 = this.f;
+        if (i < 0 || i >= i2) {
+            m40.mm(uj0.mm(i, i2, "index: ", ", size: "));
+            return null;
+        }
+        return this.c[(this.e + i) % this.d];
+    }
+
+    @Override // defpackage.yy, java.util.List, java.util.Collection, java.lang.Iterable
+    public final Iterator iterator() {
+        return new ds1(this);
+    }
+
+    @Override // defpackage.yy, java.util.List, java.util.Collection
+    public final Object[] toArray(Object[] objArr) {
+        Object[] objArr2;
+        objArr.getClass();
+        int length = objArr.length;
+        int i = this.f;
+        if (length < i) {
+            objArr = Arrays.copyOf(objArr, i);
+        }
+        int i2 = this.f;
+        int i3 = this.e;
+        int i4 = 0;
+        int i5 = 0;
+        while (true) {
+            objArr2 = this.c;
+            if (i5 >= i2 || i3 >= this.d) {
+                break;
+            }
+            objArr[i5] = objArr2[i3];
+            i5++;
+            i3++;
+        }
+        while (i5 < i2) {
+            objArr[i5] = objArr2[i4];
+            i5++;
+            i4++;
+        }
+        if (i2 < objArr.length) {
+            objArr[i2] = null;
+        }
+        return objArr;
+    }
+
+    @Override // defpackage.yy, java.util.List, java.util.Collection
+    public final Object[] toArray() {
+        return toArray(new Object[b()]);
     }
 }

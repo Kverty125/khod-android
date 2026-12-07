@@ -1,14 +1,22 @@
 .class public final Lam0;
-.super Lem0;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final a:Ljava/lang/String;
+.field public final a:Lcm0;
+
+.field public final b:Ljava/util/ArrayList;
+
+.field public final c:Ljava/util/List;
+
+.field public final d:Ljava/util/ArrayList;
+
+.field public final e:Ljava/util/List;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;)V
+.method public constructor <init>(Ljava/lang/String;Lcm0;Ljava/util/ArrayList;Ljava/util/List;Ljava/util/ArrayList;Ljava/util/List;)V
     .locals 0
 
     .line 1
@@ -22,118 +30,117 @@
     .line 5
     .line 6
     .line 7
-    iput-object p1, p0, Lam0;->a:Ljava/lang/String;
+    iput-object p2, p0, Lam0;->a:Lcm0;
 
     .line 8
     .line 9
+    iput-object p3, p0, Lam0;->b:Ljava/util/ArrayList;
+
+    .line 10
+    .line 11
+    iput-object p4, p0, Lam0;->c:Ljava/util/List;
+
+    .line 12
+    .line 13
+    iput-object p5, p0, Lam0;->d:Ljava/util/ArrayList;
+
+    .line 14
+    .line 15
+    iput-object p6, p0, Lam0;->e:Ljava/util/List;
+
+    .line 16
+    .line 17
     return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 3
+.method public final a()I
+    .locals 4
 
     .line 1
-    const/4 v0, 0x1
+    iget-object p0, p0, Lam0;->b:Ljava/util/ArrayList;
 
     .line 2
-    if-ne p0, p1, :cond_0
-
     .line 3
+    invoke-virtual {p0}, Ljava/util/ArrayList;->isEmpty()Z
+
     .line 4
-    return v0
-
     .line 5
-    :cond_0
-    instance-of v1, p1, Lam0;
-
     .line 6
+    move-result v0
+
     .line 7
-    const/4 v2, 0x0
+    const/4 v1, 0x0
 
     .line 8
-    if-nez v1, :cond_1
+    if-eqz v0, :cond_0
 
     .line 9
     .line 10
-    return v2
+    return v1
 
     .line 11
-    :cond_1
-    check-cast p1, Lam0;
+    :cond_0
+    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
 
     .line 12
     .line 13
-    iget-object p0, p0, Lam0;->a:Ljava/lang/String;
-
     .line 14
+    move-result v0
+
     .line 15
-    iget-object p1, p1, Lam0;->a:Ljava/lang/String;
+    move v2, v1
 
     .line 16
-    .line 17
-    invoke-static {p0, p1}, Ljq0;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    :cond_1
+    if-ge v2, v0, :cond_2
 
+    .line 17
     .line 18
+    invoke-virtual {p0, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
     .line 19
     .line 20
-    move-result p0
-
     .line 21
-    if-nez p0, :cond_2
+    move-result-object v3
 
     .line 22
+    add-int/lit8 v2, v2, 0x1
+
     .line 23
-    return v2
-
     .line 24
+    check-cast v3, Lbm0;
+
+    .line 25
+    .line 26
+    iget-object v3, v3, Lbm0;->d:Ljava/lang/Double;
+
+    .line 27
+    .line 28
+    if-eqz v3, :cond_1
+
+    .line 29
+    .line 30
+    add-int/lit8 v1, v1, 0x1
+
+    .line 31
+    .line 32
+    if-gez v1, :cond_1
+
+    .line 33
+    .line 34
+    invoke-static {}, Luy;->i3()V
+
+    .line 35
+    .line 36
+    .line 37
+    const/4 p0, 0x0
+
+    .line 38
+    throw p0
+
+    .line 39
     :cond_2
-    return v0
-.end method
-
-.method public final hashCode()I
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lam0;->a:Ljava/lang/String;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    .line 1
-    const-string v0, "Comment(text="
-
-    .line 2
-    .line 3
-    const-string v1, ")"
-
-    .line 4
-    .line 5
-    iget-object p0, p0, Lam0;->a:Ljava/lang/String;
-
-    .line 6
-    .line 7
-    invoke-static {v0, p0, v1}, Low1;->oo(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object p0
-
-    .line 11
-    return-object p0
+    return v1
 .end method

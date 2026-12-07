@@ -1,19 +1,50 @@
 package defpackage;
 
-import java.lang.annotation.Retention;
-import java.lang.annotation.RetentionPolicy;
+import com.chess.assistant.play.LibraryActivity;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-@Retention(RetentionPolicy.RUNTIME)
-public @interface i40 {
-    String c() default "";
+public final /* synthetic */ class i40 implements gk0 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ wi d;
+    public final /* synthetic */ gk0 e;
 
-    String f() default "";
+    public /* synthetic */ i40(wi wiVar, gk0 gk0Var, byte b) {
+        this.c = b;
+        this.d = wiVar;
+        this.e = gk0Var;
+    }
 
-    int[] l() default {};
-
-    String m() default "";
-
-    int v() default 2;
+    @Override // defpackage.gk0
+    public final Object a() {
+        byte b = this.c;
+        zb2 zb2Var = zb2.a;
+        gk0 gk0Var = this.e;
+        wi wiVar = this.d;
+        switch (b) {
+            case 0:
+                wiVar.dismiss();
+                gk0Var.a();
+                break;
+            case 1:
+                int i = LibraryActivity.f3;
+                wiVar.dismiss();
+                gk0Var.a();
+                break;
+            case 2:
+                int i2 = LibraryActivity.f3;
+                wiVar.dismiss();
+                gk0Var.a();
+                break;
+            case 3:
+                wiVar.dismiss();
+                gk0Var.a();
+                break;
+            default:
+                wiVar.dismiss();
+                gk0Var.a();
+                break;
+        }
+        return zb2Var;
+    }
 }

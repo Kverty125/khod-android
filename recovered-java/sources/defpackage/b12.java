@@ -1,52 +1,40 @@
 package defpackage;
 
-import android.content.res.ColorStateList;
-import android.graphics.PorterDuff;
-import android.view.MenuItem;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public interface b12 extends MenuItem {
-    b12 a(f21 f21Var);
+public final class b12 {
+    public final d12 a;
+    public final byte b;
+    public final String c;
+    public final String d;
 
-    f21 b();
+    /* JADX WARN: Multi-variable type inference failed */
+    public b12(d12 d12Var, int i, String str, String str2) {
+        d12Var.getClass();
+        this.a = d12Var;
+        this.b = i;
+        this.c = str;
+        this.d = str2;
+    }
 
-    @Override // android.view.MenuItem
-    int getAlphabeticModifiers();
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof b12)) {
+            return false;
+        }
+        b12 b12Var = (b12) obj;
+        return this.a == b12Var.a && this.b == b12Var.b && this.c.equals(b12Var.c) && yq0.a(this.d, b12Var.d);
+    }
 
-    @Override // android.view.MenuItem
-    CharSequence getContentDescription();
+    public final int hashCode() {
+        int iF = uj0.f(uj0.d(this.b, this.a.hashCode() * 31, 31), 31, this.c);
+        String str = this.d;
+        return iF + (str == null ? 0 : str.hashCode());
+    }
 
-    @Override // android.view.MenuItem
-    ColorStateList getIconTintList();
-
-    @Override // android.view.MenuItem
-    PorterDuff.Mode getIconTintMode();
-
-    @Override // android.view.MenuItem
-    int getNumericModifiers();
-
-    @Override // android.view.MenuItem
-    CharSequence getTooltipText();
-
-    @Override // android.view.MenuItem
-    MenuItem setAlphabeticShortcut(char c, int i);
-
-    @Override // android.view.MenuItem
-    b12 setContentDescription(CharSequence charSequence);
-
-    @Override // android.view.MenuItem
-    MenuItem setIconTintList(ColorStateList colorStateList);
-
-    @Override // android.view.MenuItem
-    MenuItem setIconTintMode(PorterDuff.Mode mode);
-
-    @Override // android.view.MenuItem
-    MenuItem setNumericShortcut(char c, int i);
-
-    @Override // android.view.MenuItem
-    MenuItem setShortcut(char c, char c2, int i, int i2);
-
-    @Override // android.view.MenuItem
-    b12 setTooltipText(CharSequence charSequence);
+    public final String toString() {
+        return "StudyHint(id=" + this.a + ", priority=" + ((int) this.b) + ", subject=" + this.c + ", move=" + this.d + ")";
+    }
 }

@@ -1,20 +1,24 @@
 .class public final Ltk;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final a:I
+.field public final a:Ljava/util/List;
 
-.field public final b:C
+.field public final b:Lpl;
 
-.field public final c:Lsk;
+.field public final c:Lrl;
 
-.field public final d:Z
+.field public final d:I
+
+.field public final e:I
+
+.field public final f:Z
 
 
 # direct methods
-.method public constructor <init>(ICLsk;Z)V
+.method public constructor <init>(Ljava/util/List;Lpl;Lrl;IIZ)V
     .locals 0
 
     .line 1
@@ -23,21 +27,29 @@
     .line 2
     .line 3
     .line 4
-    iput p1, p0, Ltk;->a:I
+    iput-object p1, p0, Ltk;->a:Ljava/util/List;
 
     .line 5
     .line 6
-    iput-char p2, p0, Ltk;->b:C
+    iput-object p2, p0, Ltk;->b:Lpl;
 
     .line 7
     .line 8
-    iput-object p3, p0, Ltk;->c:Lsk;
+    iput-object p3, p0, Ltk;->c:Lrl;
 
     .line 9
     .line 10
-    iput-boolean p4, p0, Ltk;->d:Z
+    iput p4, p0, Ltk;->d:I
 
     .line 11
     .line 12
+    iput p5, p0, Ltk;->e:I
+
+    .line 13
+    .line 14
+    iput-boolean p6, p0, Ltk;->f:Z
+
+    .line 15
+    .line 16
     return-void
 .end method

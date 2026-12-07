@@ -1,75 +1,228 @@
-.class public final synthetic Li52;
-.super Lrk0;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Luj0;
+.class public final Li52;
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# static fields
-.field public static final jj:Li52;
+# instance fields
+.field public final a:I
+
+.field public final b:I
+
+.field public final c:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 6
+.method public constructor <init>(III)V
+    .locals 0
 
     .line 1
-    new-instance v0, Li52;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const-string v4, "elapsedRealtime()J"
-
     .line 4
-    .line 5
-    const/4 v5, 0x0
+    iput p1, p0, Li52;->a:I
 
+    .line 5
     .line 6
-    const/4 v1, 0x0
+    iput p2, p0, Li52;->b:I
 
     .line 7
-    const-class v2, Landroid/os/SystemClock;
-
     .line 8
+    iput p3, p0, Li52;->c:I
+
     .line 9
-    const-string v3, "elapsedRealtime"
-
     .line 10
-    .line 11
-    invoke-direct/range {v0 .. v5}, Lrk0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
-
-    .line 12
-    .line 13
-    .line 14
-    sput-object v0, Li52;->jj:Li52;
-
-    .line 15
-    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Ljava/lang/Object;
-    .locals 2
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
 
     .line 1
-    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+    const/4 v0, 0x1
 
     .line 2
+    if-ne p0, p1, :cond_0
+
     .line 3
     .line 4
-    move-result-wide v0
+    return v0
 
     .line 5
-    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    :cond_0
+    instance-of v1, p1, Li52;
 
     .line 6
     .line 7
+    const/4 v2, 0x0
+
     .line 8
-    move-result-object p0
+    if-nez v1, :cond_1
 
     .line 9
+    .line 10
+    return v2
+
+    .line 11
+    :cond_1
+    check-cast p1, Li52;
+
+    .line 12
+    .line 13
+    iget v1, p0, Li52;->a:I
+
+    .line 14
+    .line 15
+    iget v3, p1, Li52;->a:I
+
+    .line 16
+    .line 17
+    if-eq v1, v3, :cond_2
+
+    .line 18
+    .line 19
+    return v2
+
+    .line 20
+    :cond_2
+    iget v1, p0, Li52;->b:I
+
+    .line 21
+    .line 22
+    iget v3, p1, Li52;->b:I
+
+    .line 23
+    .line 24
+    if-eq v1, v3, :cond_3
+
+    .line 25
+    .line 26
+    return v2
+
+    .line 27
+    :cond_3
+    iget p0, p0, Li52;->c:I
+
+    .line 28
+    .line 29
+    iget p1, p1, Li52;->c:I
+
+    .line 30
+    .line 31
+    if-eq p0, p1, :cond_4
+
+    .line 32
+    .line 33
+    return v2
+
+    .line 34
+    :cond_4
+    return v0
+.end method
+
+.method public final hashCode()I
+    .locals 3
+
+    .line 1
+    iget v0, p0, Li52;->a:I
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Ljava/lang/Integer;->hashCode(I)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    const/16 v1, 0x1f
+
+    .line 8
+    .line 9
+    mul-int/2addr v0, v1
+
+    .line 10
+    iget v2, p0, Li52;->b:I
+
+    .line 11
+    .line 12
+    invoke-static {v2, v0, v1}, Luj0;->d(III)I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v0
+
+    .line 16
+    iget p0, p0, Li52;->c:I
+
+    .line 17
+    .line 18
+    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
+
+    .line 19
+    .line 20
+    .line 21
+    move-result p0
+
+    .line 22
+    add-int/2addr p0, v0
+
+    .line 23
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 5
+
+    .line 1
+    const-string v0, ", muted="
+
+    .line 2
+    .line 3
+    const-string v1, ", button="
+
+    .line 4
+    .line 5
+    const-string v2, "Colors(text="
+
+    .line 6
+    .line 7
+    iget v3, p0, Li52;->a:I
+
+    .line 8
+    .line 9
+    iget v4, p0, Li52;->b:I
+
+    .line 10
+    .line 11
+    invoke-static {v2, v3, v0, v4, v1}, Luj0;->rr(Ljava/lang/String;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v0
+
+    .line 15
+    const-string v1, ")"
+
+    .line 16
+    .line 17
+    iget p0, p0, Li52;->c:I
+
+    .line 18
+    .line 19
+    invoke-static {v0, p0, v1}, Luj0;->pp(Ljava/lang/StringBuilder;ILjava/lang/String;)Ljava/lang/String;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object p0
+
+    .line 23
     return-object p0
 .end method

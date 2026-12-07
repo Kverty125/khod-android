@@ -1,129 +1,86 @@
-.class public final Lge2;
-.super Lhe2;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-
-# instance fields
-.field public final e:Landroid/view/WindowInsetsAnimation;
+.class public abstract Lge2;
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/WindowInsetsAnimation;)V
-    .locals 4
+.method public static a(Landroid/view/View;)Ljava/lang/CharSequence;
+    .locals 0
 
     .line 1
-    const/4 v0, 0x0
+    invoke-virtual {p0}, Landroid/view/View;->getAccessibilityPaneTitle()Ljava/lang/CharSequence;
 
     .line 2
-    const-wide/16 v1, 0x0
-
     .line 3
     .line 4
-    const/4 v3, 0x0
+    move-result-object p0
 
     .line 5
-    invoke-direct {p0, v3, v0, v1, v2}, Lhe2;-><init>(ILandroid/view/animation/Interpolator;J)V
+    return-object p0
+.end method
 
-    .line 6
-    .line 7
-    .line 8
-    iput-object p1, p0, Lge2;->e:Landroid/view/WindowInsetsAnimation;
+.method public static b(Landroid/view/View;)Z
+    .locals 0
 
-    .line 9
-    .line 10
+    .line 1
+    invoke-virtual {p0}, Landroid/view/View;->isAccessibilityHeading()Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public static c(Landroid/view/View;)Z
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/View;->isScreenReaderFocusable()Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public static d(Landroid/view/View;Z)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/view/View;->setAccessibilityHeading(Z)V
+
+    .line 2
+    .line 3
+    .line 4
     return-void
 .end method
 
-
-# virtual methods
-.method public final a()F
+.method public static e(Landroid/view/View;Ljava/lang/CharSequence;)V
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lge2;->e:Landroid/view/WindowInsetsAnimation;
+    invoke-virtual {p0, p1}, Landroid/view/View;->setAccessibilityPaneTitle(Ljava/lang/CharSequence;)V
 
     .line 2
     .line 3
-    invoke-static {p0}, Lwt1;->a(Landroid/view/WindowInsetsAnimation;)F
-
     .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    return p0
+    return-void
 .end method
 
-.method public final b()J
-    .locals 2
-
-    .line 1
-    iget-object p0, p0, Lge2;->e:Landroid/view/WindowInsetsAnimation;
-
-    .line 2
-    .line 3
-    invoke-static {p0}, Lwt1;->d(Landroid/view/WindowInsetsAnimation;)J
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-wide v0
-
-    .line 7
-    return-wide v0
-.end method
-
-.method public final c()F
+.method public static f(Landroid/view/View;Z)V
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lge2;->e:Landroid/view/WindowInsetsAnimation;
+    invoke-virtual {p0, p1}, Landroid/view/View;->setScreenReaderFocusable(Z)V
 
     .line 2
     .line 3
-    invoke-static {p0}, Lwt1;->ss(Landroid/view/WindowInsetsAnimation;)F
-
     .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    return p0
-.end method
-
-.method public final d()I
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lge2;->e:Landroid/view/WindowInsetsAnimation;
-
-    .line 2
-    .line 3
-    invoke-static {p0}, Lwt1;->c(Landroid/view/WindowInsetsAnimation;)I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    return p0
-.end method
-
-.method public final e(F)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lge2;->e:Landroid/view/WindowInsetsAnimation;
-
-    .line 2
-    .line 3
-    invoke-static {p0, p1}, Lwt1;->qq(Landroid/view/WindowInsetsAnimation;F)V
-
-    .line 4
-    .line 5
-    .line 6
     return-void
 .end method

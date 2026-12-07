@@ -1564,6 +1564,9 @@
         <item name="materialButtonStyle">@style/Widget.ChessAssistant.Button</item>
         <item name="textAppearanceButton">@style/TextAppearance.ChessAssistant.Button</item>
     </style>
+    <style name="Theme.ChessAssistant.ForcedUpdate" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
     <style name="Theme.ChessAssistant.Play" parent="@style/Theme.ChessAssistant">
         <item name="android:colorBackgroundFloating">@color/bg_card_elevated</item>
         <item name="colorBackgroundFloating">@color/bg_card_elevated</item>

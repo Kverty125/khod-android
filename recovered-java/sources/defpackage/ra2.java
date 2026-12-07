@@ -1,26 +1,41 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
-/* JADX INFO: loaded from: classes.dex */
-public final class ra2 implements ua2 {
-    public final int a;
+import java.io.Serializable;
 
-    public ra2(int i) {
-        this.a = i;
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: loaded from: classes.dex */
+public final class ra2 implements Serializable {
+    public final Object c;
+    public final Object d;
+    public final Object e;
+
+    public ra2(Object obj, Object obj2, Object obj3) {
+        this.c = obj;
+        this.d = obj2;
+        this.e = obj3;
     }
 
     public final boolean equals(Object obj) {
         if (this == obj) {
             return true;
         }
-        return (obj instanceof ra2) && this.a == ((ra2) obj).a;
+        if (!(obj instanceof ra2)) {
+            return false;
+        }
+        ra2 ra2Var = (ra2) obj;
+        return yq0.a(this.c, ra2Var.c) && yq0.a(this.d, ra2Var.d) && yq0.a(this.e, ra2Var.e);
     }
 
     public final int hashCode() {
-        return Integer.hashCode(this.a);
+        Object obj = this.c;
+        int iHashCode = (obj == null ? 0 : obj.hashCode()) * 31;
+        Object obj2 = this.d;
+        int iHashCode2 = (iHashCode + (obj2 == null ? 0 : obj2.hashCode())) * 31;
+        Object obj3 = this.e;
+        return iHashCode2 + (obj3 != null ? obj3.hashCode() : 0);
     }
 
     public final String toString() {
-        return ow1.mm(this.a, "Error(code=", ")");
+        return "(" + this.c + ", " + this.d + ", " + this.e + ')';
     }
 }

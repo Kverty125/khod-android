@@ -1,356 +1,306 @@
 package defpackage;
 
-import java.nio.ByteBuffer;
-import java.nio.ByteOrder;
 import java.util.ArrayList;
-import java.util.HashMap;
+import java.util.Collection;
 import java.util.Iterator;
-import java.util.Set;
-import org.tensorflow.lite.a;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class um0 {
-    public final kn a;
-    public String b;
-    public kh c;
-    public nf1 d;
-    public Boolean e;
-    public int f;
-    public kh h;
-    public float g = 1.0f;
-    public String ii = "";
+    public final String a;
+    public final List b;
 
-    public um0(kn knVar) {
-        this.a = knVar;
+    public um0(String str, List list) {
+        this.a = str;
+        this.b = list;
     }
 
-    /* JADX WARN: Code duplicated, block: B:189:0x03fc  */
-    /* JADX WARN: Code duplicated, block: B:190:0x03fe  */
-    /* JADX WARN: Code duplicated, block: B:194:0x0409  */
-    /* JADX WARN: Code duplicated, block: B:220:0x0479  */
-    /* JADX WARN: Code duplicated, block: B:25:0x008c  */
-    public final pd2 a(is1 is1Var, s20 s20Var, int i, boolean z) {
-        int i2;
-        float[] fArr;
-        int i3;
-        int i4;
-        int[] iArr;
-        Boolean bool;
-        int i5;
-        int i6;
-        int i7;
-        s20Var.getClass();
-        this.h = null;
-        this.ii = "";
-        this.f = 0;
-        this.g = 1.0f;
-        hv0 hv0Var = (hv0) this.a.a();
-        if (hv0Var != null) {
-            kh khVarD2 = this.c;
-            if (khVarD2 == null || khVarD2.f != i || !jq0.b(this.d, new nf1(Integer.valueOf(is1Var.a), Integer.valueOf(is1Var.b))) || (!q90.ll(is1Var, khVarD2) && !q90.N(is1Var, khVarD2))) {
-                khVarD2 = z ? q90.d2(is1Var) : q90.d1(is1Var, i);
-                if (khVarD2 != null) {
-                    float f = khVarD2.d;
-                    if (khVarD2.f == i && khVarD2.e == null && Math.abs(khVarD2.c - f) <= f * 0.12f) {
-                        this.c = khVarD2;
-                        this.d = new nf1(Integer.valueOf(is1Var.a), Integer.valueOf(is1Var.b));
-                    } else {
-                        khVarD2 = null;
+    public static um0 b(um0 um0Var, List list) {
+        String str = um0Var.a;
+        um0Var.getClass();
+        list.getClass();
+        return new um0(str, list);
+    }
+
+    public static List c(List list, List list2, int i, vk0 vk0Var) {
+        int i2 = 0;
+        while (i2 < list2.size() && ((Number) list2.get(i2)).intValue() == 0) {
+            i++;
+            i2++;
+        }
+        if (i2 == list2.size()) {
+            return (List) vk0Var.g(list, Integer.valueOf(i));
+        }
+        int iIntValue = ((Number) list2.get(i2)).intValue();
+        ka2 ka2Var = (ka2) list.get(i);
+        ArrayList arrayListL = ty.L(ka2Var.e);
+        int i3 = iIntValue - 1;
+        arrayListL.set(i3, c((List) arrayListL.get(i3), ty.we(list2, i2 + 1), 1, vk0Var));
+        if (((Collection) arrayListL.get(i3)).isEmpty()) {
+            m40.qq("Failed requirement.");
+            return null;
+        }
+        ArrayList arrayList = new ArrayList(list);
+        arrayList.set(i, ka2.a(ka2Var, null, null, null, arrayListL, 15));
+        return arrayList;
+    }
+
+    public static final void ll(kw0 kw0Var, List list, int i) {
+        if (i > 32 || list.isEmpty()) {
+            m40.qq("Failed requirement.");
+            return;
+        }
+        Iterator it = list.iterator();
+        int i2 = 0;
+        while (it.hasNext()) {
+            ka2 ka2Var = (ka2) it.next();
+            if (ka2Var.b.size() <= 8) {
+                List list2 = ka2Var.b;
+                if (list2 == null || !list2.isEmpty()) {
+                    Iterator it2 = list2.iterator();
+                    while (it2.hasNext()) {
+                        int iIntValue = ((Number) it2.next()).intValue();
+                        if (iIntValue < 0 || iIntValue >= 256) {
+                        }
                     }
-                } else {
-                    khVarD2 = null;
+                }
+                String str = ka2Var.c;
+                if ((str != null ? str.length() : 0) <= 8192) {
+                    String str2 = ka2Var.d;
+                    if ((str2 != null ? str2.length() : 0) <= 8192) {
+                        Iterator it3 = ka2Var.e.iterator();
+                        while (it3.hasNext()) {
+                            ll(kw0Var, (List) it3.next(), i + 1);
+                        }
+                        if (!kw0Var.g(ka2Var.a)) {
+                            m40.qq("Illegal move in a variation");
+                            return;
+                        }
+                        i2++;
+                    }
+                }
+                m40.qq("Failed requirement.");
+                return;
+            }
+            m40.qq("Failed requirement.");
+            return;
+        }
+        for (int i3 = 0; i3 < i2; i3++) {
+            kw0Var.f();
+        }
+    }
+
+    public final List a(List list) {
+        list.getClass();
+        yg1 yg1VarF = f(list);
+        if (yg1VarF != null) {
+            ka2 ka2Var = (ka2) ty.is(((Number) yg1VarF.d).intValue(), (List) yg1VarF.c);
+            if (ka2Var != null) {
+                List listB3 = r40.b3(ka2Var);
+                List list2 = ka2Var.e;
+                ArrayList arrayList = new ArrayList(vy.j1(list2, 10));
+                Iterator it = list2.iterator();
+                while (it.hasNext()) {
+                    arrayList.add((ka2) ty.or((List) it.next()));
+                }
+                return ty.r(listB3, arrayList);
+            }
+        }
+        return ib0.c;
+    }
+
+    public final ArrayList d() {
+        List list = this.b;
+        ArrayList arrayList = new ArrayList(vy.j1(list, 10));
+        Iterator it = list.iterator();
+        while (it.hasNext()) {
+            arrayList.add(((ka2) it.next()).a);
+        }
+        return arrayList;
+    }
+
+    public final boolean e(List list) {
+        list.getClass();
+        if (!list.isEmpty()) {
+            Iterator it = list.iterator();
+            while (it.hasNext()) {
+                if (((Number) it.next()).intValue() != 0) {
+                    return false;
                 }
             }
-            if (khVarD2 != null) {
-                this.h = khVarD2;
-                if (khVarD2.e == null && khVarD2.a >= -3.0d && khVarD2.b >= -3.0d && khVarD2.d() <= ((double) is1Var.a) + 3.0d && khVarD2.c() <= ((double) is1Var.b) + 3.0d) {
-                    kh khVar = khVarD2;
-                    byte[] bArrSs = gy1.ss(is1Var, Math.max(0.0d, khVarD2.a), Math.max(0.0d, khVarD2.b), Math.min(is1Var.a, khVarD2.d()), Math.min(is1Var.b, khVarD2.c()), hv0Var.c.b, i, i);
-                    if (bArrSs == null) {
-                        return null;
-                    }
-                    int i8 = i * i;
-                    synchronized (hv0Var.e) {
-                        i2 = 2;
-                        if (hv0Var.f) {
-                            fArr = null;
-                        } else {
-                            try {
-                                int i9 = hv0Var.c.b;
-                                if (bArrSs.length != i8 * i9 * i9 * 3) {
-                                    throw new IllegalArgumentException("Failed requirement.");
-                                }
-                                hv0Var.d.ll(new int[]{i8, i9, i9, 3});
-                                hv0Var.d.a();
-                                int length = bArrSs.length;
-                                if (hv0Var.g == 1) {
-                                    length <<= 2;
-                                }
-                                ByteBuffer byteBufferOrder = ByteBuffer.allocateDirect(length).order(ByteOrder.nativeOrder());
-                                int iA2 = ow1.a2(hv0Var.g);
-                                float f2 = 255.0f;
-                                if (iA2 == 0) {
-                                    for (byte b : bArrSs) {
-                                        byteBufferOrder.putFloat((b & 255) / 255.0f);
-                                    }
-                                } else if (iA2 == 2) {
-                                    for (byte b2 : bArrSs) {
-                                        byteBufferOrder.put((byte) lr.ll(Math.round(((b2 & 255) / 255.0f) / hv0Var.h) + hv0Var.ii, 0, 255));
-                                    }
-                                } else {
-                                    if (iA2 != 7) {
-                                        throw new IllegalStateException("input type ".concat(ow1.a3(hv0Var.g)).toString());
-                                    }
-                                    int length2 = bArrSs.length;
-                                    int i10 = 0;
-                                    while (i10 < length2) {
-                                        byteBufferOrder.put((byte) lr.ll(Math.round(((bArrSs[i10] & 255) / f2) / hv0Var.h) + hv0Var.ii, -128, 127));
-                                        i10++;
-                                        f2 = f2;
-                                    }
-                                }
-                                byteBufferOrder.rewind();
-                                int length3 = hv0Var.c.a.length() * i8;
-                                ByteBuffer byteBufferOrder2 = ByteBuffer.allocateDirect(hv0Var.jj == 1 ? length3 << 2 : length3).order(ByteOrder.nativeOrder());
-                                a aVar = hv0Var.d;
-                                aVar.getClass();
-                                HashMap map = new HashMap();
-                                map.put(0, byteBufferOrder2);
-                                aVar.mm(new Object[]{byteBufferOrder}, map);
-                                byteBufferOrder2.rewind();
-                                fArr = new float[length3];
-                                int iA3 = ow1.a2(hv0Var.jj);
-                                if (iA3 == 0) {
-                                    for (int i11 = 0; i11 < length3; i11++) {
-                                        fArr[i11] = byteBufferOrder2.getFloat();
-                                    }
-                                } else if (iA3 == 2) {
-                                    for (int i12 = 0; i12 < length3; i12++) {
-                                        fArr[i12] = ((byteBufferOrder2.get() & 255) - hv0Var.ll) * hv0Var.kk;
-                                    }
-                                } else {
-                                    if (iA3 != 7) {
-                                        throw new IllegalStateException(("output type " + ow1.a3(hv0Var.jj)).toString());
-                                    }
-                                    for (int i13 = 0; i13 < length3; i13++) {
-                                        fArr[i13] = (byteBufferOrder2.get() - hv0Var.ll) * hv0Var.kk;
-                                    }
-                                }
-                            } catch (RuntimeException unused) {
-                                fArr = null;
-                            }
-                        }
-                    }
-                    if (fArr == null) {
-                        return null;
-                    }
-                    String str = hv0Var.c.a;
-                    if (str.length() < 5) {
-                        return null;
-                    }
-                    int length4 = str.length();
-                    int iL = my1.l(str, 'M', 0, 6);
-                    int iL2 = my1.l(str, 'K', 0, 6);
-                    int iL3 = my1.l(str, 'm', 0, 6);
-                    int iL4 = my1.l(str, 'k', 0, 6);
-                    if (iL < 0 || iL2 < 0 || iL3 < 0 || iL4 < 0) {
-                        return null;
-                    }
-                    int[] iArr2 = new int[i8];
-                    float[] fArr2 = new float[i8];
-                    float f3 = 1.0f;
-                    int i14 = 0;
-                    while (true) {
-                        i3 = i2;
-                        if (i14 >= i8) {
-                            break;
-                        }
-                        int i15 = 0;
-                        for (int i16 = 1; i16 < length4; i16++) {
-                            int i17 = i14 * length4;
-                            if (fArr[i17 + i16] > fArr[i17 + i15]) {
-                                i15 = i16;
-                            }
-                        }
-                        float f4 = fArr[(i14 * length4) + i15];
-                        iArr2[i14] = i15;
-                        fArr2[i14] = f4;
-                        if (f4 < f3) {
-                            f3 = f4;
-                        }
-                        i14++;
-                        i2 = i3;
-                    }
-                    this.g = f3;
-                    StringBuilder sb = new StringBuilder(i8);
-                    for (int i18 = 0; i18 < i8; i18++) {
-                        sb.append(str.charAt(iArr2[i18]));
-                    }
-                    this.ii = sb.toString();
-                    Set setC = s20Var.a() ? cb0.c : s20Var.c(khVar);
-                    dq0 dq0VarD2 = lr.d2(0, i8);
-                    ArrayList arrayList = new ArrayList();
-                    Iterator it = dq0VarD2.iterator();
-                    while (true) {
-                        cq0 cq0Var = (cq0) it;
-                        if (!cq0Var.e) {
-                            break;
-                        }
-                        Object next = cq0Var.next();
-                        if (fArr2[((Number) next).intValue()] < 0.95f) {
-                            arrayList.add(next);
-                        }
-                    }
-                    Set setU = ny.U(arrayList);
-                    Iterator it2 = setC.iterator();
-                    while (it2.hasNext()) {
-                        iArr2[((Number) it2.next()).intValue()] = 0;
-                    }
-                    if (setU.isEmpty()) {
-                        i4 = 0;
-                    } else {
-                        Iterator it3 = setU.iterator();
-                        i4 = 0;
-                        while (it3.hasNext()) {
-                            if (!setC.contains(Integer.valueOf(((Number) it3.next()).intValue())) && (i4 = i4 + 1) < 0) {
-                                oy.j3();
-                                throw null;
-                            }
-                        }
-                    }
-                    this.f = i4;
-                    int i19 = z ? i3 : i == 8 ? 3 : 4;
-                    int i20 = z ? i << 1 : (i19 * i) / 2;
-                    int i21 = 0;
-                    int i22 = 0;
-                    int i23 = 0;
-                    while (true) {
-                        if (i21 >= i8) {
-                            iArr = iArr2;
-                            if (i22 != i20 || i23 != i20) {
-                                break;
-                            }
-                            bool = Boolean.FALSE;
-                            break;
-                        }
-                        int i24 = i21;
-                        int i25 = i24 / i;
-                        iArr = iArr2;
-                        int i26 = iArr[i24];
-                        if (i26 != iL2 && i26 != iL4) {
-                            if (i26 != iL) {
-                                if (i26 != iL3) {
-                                    continue;
-                                } else if (i25 < i19) {
-                                    i23++;
-                                }
-                                i21 = i24 + 1;
-                                iArr2 = iArr;
-                            } else if (i25 >= i - i19) {
-                                i22++;
-                                i21 = i24 + 1;
-                                iArr2 = iArr;
-                            }
-                        }
-                        bool = null;
-                        break;
-                    }
-                    if (bool == null) {
-                        bool = this.e;
-                    }
-                    if (bool == null) {
-                        return null;
-                    }
-                    this.e = bool;
-                    int[] iArr3 = new int[i8];
-                    for (int i27 = 0; i27 < i8; i27++) {
-                        if (!setC.contains(Integer.valueOf(i27))) {
-                            int i28 = iArr[i27];
-                            if (i28 != iL) {
-                                i7 = -2;
-                                if (i28 == iL2) {
-                                    if (bool.booleanValue()) {
-                                        i7 = i3;
-                                    }
-                                } else if (i28 == iL3) {
-                                    if (bool.booleanValue()) {
-                                        i7 = -1;
-                                    } else {
-                                        i7 = 1;
-                                    }
-                                } else if (i28 != iL4) {
-                                    i7 = 0;
-                                } else if (!bool.booleanValue()) {
-                                    i7 = i3;
-                                }
-                            } else if (bool.booleanValue()) {
-                                i7 = 1;
-                            } else {
-                                i7 = -1;
-                            }
-                            iArr3[i27] = i7;
-                        }
-                    }
-                    dq0 dq0VarD3 = lr.d2(0, i8);
-                    ArrayList arrayList2 = new ArrayList();
-                    Iterator it4 = dq0VarD3.iterator();
-                    while (true) {
-                        cq0 cq0Var2 = (cq0) it4;
-                        if (!cq0Var2.e) {
-                            break;
-                        }
-                        Object next2 = cq0Var2.next();
-                        if (iArr3[((Number) next2).intValue()] != 0) {
-                            arrayList2.add(next2);
-                        }
-                    }
-                    if (arrayList2.isEmpty()) {
-                        i5 = 0;
-                    } else {
-                        if (arrayList2.isEmpty()) {
-                            i6 = 0;
-                        } else {
-                            int size = arrayList2.size();
-                            i6 = 0;
-                            int i29 = 0;
-                            while (i29 < size) {
-                                Object obj = arrayList2.get(i29);
-                                i29++;
-                                int iIntValue = ((Number) obj).intValue();
-                                if (ow1.e(iIntValue, i, iIntValue / i, i3) == 0 && (i6 = i6 + 1) < 0) {
-                                    oy.j3();
-                                    throw null;
-                                }
-                                i3 = 2;
-                            }
-                        }
-                        if ((i6 << 1) >= arrayList2.size()) {
-                            i5 = 0;
-                        } else {
-                            i5 = 1;
-                        }
-                    }
-                    Set setE1 = bu1.e1(setU, setC);
-                    cb0 cb0Var = cb0.c;
-                    return new pd2(khVar, iArr3, setE1, cb0Var, setC, i5, new boolean[]{true, true}, new float[i8], ab0.c, cb0Var, z);
+        }
+        return list.size() <= this.b.size();
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof um0)) {
+            return false;
+        }
+        um0 um0Var = (um0) obj;
+        return yq0.a(this.a, um0Var.a) && this.b.equals(um0Var.b);
+    }
+
+    public final yg1 f(List list) {
+        Iterator it = list.iterator();
+        List list2 = this.b;
+        int i = 0;
+        while (it.hasNext()) {
+            int iIntValue = ((Number) it.next()).intValue();
+            ka2 ka2Var = (ka2) ty.is(i, list2);
+            if (ka2Var == null) {
+                return null;
+            }
+            if (iIntValue == 0) {
+                i++;
+            } else {
+                list2 = (List) ty.is(iIntValue - 1, ka2Var.e);
+                if (list2 == null) {
+                    return null;
                 }
+                i = 1;
+            }
+        }
+        return new yg1(list2, Integer.valueOf(i));
+    }
+
+    public final ArrayList g(List list) {
+        list.getClass();
+        ArrayList arrayList = new ArrayList();
+        int size = list.size();
+        int i = 0;
+        while (i < size) {
+            i++;
+            ka2 ka2VarH = h(ty.E(list, i));
+            if (ka2VarH == null) {
+                return null;
+            }
+            arrayList.add(ka2VarH.a);
+        }
+        return arrayList;
+    }
+
+    public final ka2 h(List list) {
+        yg1 yg1VarF;
+        list.getClass();
+        if (list.isEmpty() || (yg1VarF = f(ty.he(list))) == null) {
+            return null;
+        }
+        ka2 ka2Var = (ka2) ty.is(((Number) yg1VarF.d).intValue(), (List) yg1VarF.c);
+        if (ka2Var == null) {
+            return null;
+        }
+        if (((Number) ty.i(list)).intValue() == 0) {
+            return ka2Var;
+        }
+        List list2 = (List) ty.is(((Number) ty.i(list)).intValue() - 1, ka2Var.e);
+        if (list2 != null) {
+            return (ka2) ty.or(list2);
+        }
+        return null;
+    }
+
+    public final int hashCode() {
+        String str = this.a;
+        return this.b.hashCode() + ((str == null ? 0 : str.hashCode()) * 31);
+    }
+
+    public final yg1 ii(String str, List list) {
+        list.getClass();
+        str.getClass();
+        Iterator it = a(list).iterator();
+        int i = 0;
+        while (true) {
+            if (!it.hasNext()) {
+                i = -1;
+                break;
+            }
+            if (yq0.a(((ka2) it.next()).a, str)) {
+                break;
+            }
+            i++;
+        }
+        Integer numValueOf = Integer.valueOf(i);
+        if (i < 0) {
+            numValueOf = null;
+        }
+        if (numValueOf != null) {
+            return new yg1(this, ty.s(list, Integer.valueOf(numValueOf.intValue())));
+        }
+        yg1 yg1VarF = f(list);
+        if (yg1VarF != null) {
+            List list2 = (List) yg1VarF.c;
+            int iIntValue = ((Number) yg1VarF.d).intValue();
+            int size = list2.size();
+            List list3 = this.b;
+            byte b = 1;
+            if (iIntValue < size) {
+                return new yg1(b(this, c(list3, list, 0, new fm0(str, (byte) 2))), ty.s(list, Integer.valueOf(((ka2) list2.get(iIntValue)).e.size() + 1)));
+            }
+            if (!e(list)) {
+                return new yg1(b(this, c(list3, list, 0, new fm0(str, b))), ty.s(list, 0));
             }
         }
         return null;
     }
 
-    public final void b(String str) {
-        if (str.equals(this.b)) {
+    public final um0 jj(List list, final rk0 rk0Var) {
+        list.getClass();
+        if (list.isEmpty()) {
+            m40.qq("Failed requirement.");
+            return null;
+        }
+        final int iIntValue = ((Number) ty.i(list)).intValue();
+        return b(this, c(this.b, ty.he(list), 0, new vk0() { // from class: tm0
+            @Override // defpackage.vk0
+            public final Object g(Object obj, Object obj2) {
+                List list2 = (List) obj;
+                int iIntValue2 = ((Integer) obj2).intValue();
+                list2.getClass();
+                ArrayList arrayList = new ArrayList(list2);
+                int i = iIntValue;
+                rk0 rk0Var2 = rk0Var;
+                if (i == 0) {
+                    arrayList.set(iIntValue2, ka2.a((ka2) rk0Var2.h(arrayList.get(iIntValue2)), ((ka2) arrayList.get(iIntValue2)).a, null, null, null, 30));
+                    return arrayList;
+                }
+                ArrayList arrayListL = ty.L(((ka2) arrayList.get(iIntValue2)).e);
+                int i2 = i - 1;
+                List list3 = (List) arrayListL.get(i2);
+                arrayListL.set(i2, ty.r(r40.b3(ka2.a((ka2) rk0Var2.h(ty.or(list3)), ((ka2) ty.or(list3)).a, null, null, null, 30)), ty.we(list3, 1)));
+                arrayList.set(iIntValue2, ka2.a((ka2) arrayList.get(iIntValue2), null, null, null, arrayListL, 15));
+                return arrayList;
+            }
+        }));
+    }
+
+    public final void kk(vl0 vl0Var) {
+        vl0Var.getClass();
+        if (!d().equals(vl0Var.e)) {
+            m40.qq("Annotated line differs from the game");
             return;
         }
-        this.c = null;
-        this.d = null;
-        this.e = null;
-        this.f = 0;
-        this.g = 1.0f;
-        this.h = null;
-        this.ii = "";
-        this.b = str;
+        List list = this.b;
+        if (gn2.g(list) > 20000) {
+            m40.qq("Failed requirement.");
+            return;
+        }
+        kw0 kw0VarC = vl0.a(vl0Var, null, ib0.c, 0, 0, 0, null, null, 0L, null, null, null, null, null, 0L, null, null, null, null, 0, 4151279).c();
+        String str = this.a;
+        if ((str != null ? str.length() : 0) > 8192) {
+            m40.qq("Failed requirement.");
+        } else {
+            if (list.isEmpty()) {
+                return;
+            }
+            ll(kw0VarC, list, 0);
+        }
+    }
+
+    public final String toString() {
+        return "GameTree(intro=" + this.a + ", line=" + this.b + ")";
     }
 }

@@ -1,62 +1,47 @@
-.class public final synthetic La52;
+.class public abstract La52;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Landroid/speech/tts/TextToSpeech$OnInitListener;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# instance fields
-.field public final synthetic a:Lf52;
+# static fields
+.field public static final a:Lbr1;
+
+.field public static final b:Lx4;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lf52;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lbr1;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, La52;->a:Lf52;
-
-    .line 5
-    .line 6
-    return-void
-.end method
-
-
-# virtual methods
-.method public final onInit(I)V
-    .locals 3
-
-    .line 1
-    iget-object p0, p0, La52;->a:Lf52;
-
-    .line 2
-    .line 3
-    iget-object v0, p0, Lf52;->d:Landroid/os/Handler;
+    invoke-direct {v0}, Lbr1;-><init>()V
 
     .line 4
     .line 5
-    new-instance v1, Lop;
-
     .line 6
+    sput-object v0, La52;->a:Lbr1;
+
     .line 7
-    const/4 v2, 0x4
-
     .line 8
-    invoke-direct {v1, p0, p1, v2}, Lop;-><init>(Ljava/lang/Object;IB)V
+    new-instance v0, Lx4;
 
     .line 9
     .line 10
+    const/4 v1, 0x2
+
     .line 11
-    invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    invoke-direct {v0, v1}, Lx4;-><init>(B)V
 
     .line 12
     .line 13
     .line 14
+    sput-object v0, La52;->b:Lx4;
+
+    .line 15
+    .line 16
     return-void
 .end method

@@ -1,17 +1,44 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
-/* JADX INFO: loaded from: classes.dex */
-public final class qg2 {
-    public final double a;
-    public final boolean b;
-    public final String c;
-    public final String d;
+import android.view.DisplayCutout;
+import android.view.WindowInsets;
+import java.util.Objects;
 
-    public qg2(double d, boolean z, String str, String str2) {
-        this.a = d;
-        this.b = z;
-        this.c = str;
-        this.d = str2;
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: loaded from: classes.dex */
+public class qg2 extends og2 {
+    public qg2(xg2 xg2Var, WindowInsets windowInsets) {
+        super(xg2Var, windowInsets);
+    }
+
+    @Override // defpackage.ug2
+    public xg2 a() {
+        return xg2.g(this.c.consumeDisplayCutout(), null);
+    }
+
+    @Override // defpackage.ug2
+    public z60 e() {
+        DisplayCutout displayCutout = this.c.getDisplayCutout();
+        if (displayCutout == null) {
+            return null;
+        }
+        return new z60(displayCutout);
+    }
+
+    @Override // defpackage.ng2, defpackage.ug2
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof qg2)) {
+            return false;
+        }
+        qg2 qg2Var = (qg2) obj;
+        return Objects.equals(this.c, qg2Var.c) && Objects.equals(this.g, qg2Var.g) && ng2.zz(this.h, qg2Var.h);
+    }
+
+    @Override // defpackage.ug2
+    public int hashCode() {
+        return this.c.hashCode();
     }
 }

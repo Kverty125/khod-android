@@ -1,51 +1,44 @@
 package defpackage;
 
-import android.content.Context;
-import android.util.AtomicFile;
-import java.io.File;
-import java.io.FileOutputStream;
-import java.util.LinkedHashMap;
-import java.util.Map;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class e82 {
-    public final AtomicFile a;
+    public final int a;
+    public final d82 b;
+    public final boolean c;
 
-    public e82(Context context) {
-        File file = new File(context.getFilesDir(), "native-games");
-        file.mkdirs();
-        this.a = new AtomicFile(new File(file, "training.state"));
+    public /* synthetic */ e82(int i, d82 d82Var) {
+        this(i, d82Var, d82Var == d82.c || d82Var == d82.e);
     }
 
-    public final Map a() {
-        Object yp1Var;
-        try {
-            uq1 uq1Var = uq1.h;
-            byte[] fully = this.a.readFully();
-            fully.getClass();
-            yp1Var = uq1Var.xx(new String(fully, mr.a));
-        } catch (Throwable th) {
-            yp1Var = new yp1(th);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        if (yp1Var instanceof yp1) {
-            yp1Var = ab0.c;
+        if (!(obj instanceof e82)) {
+            return false;
         }
-        return (Map) yp1Var;
+        e82 e82Var = (e82) obj;
+        return this.a == e82Var.a && this.b == e82Var.b && this.c == e82Var.c;
     }
 
-    public final void b(LinkedHashMap linkedHashMap) throws Exception {
-        linkedHashMap.getClass();
-        byte[] bytes = uq1.b0(linkedHashMap).getBytes(mr.a);
-        bytes.getClass();
-        AtomicFile atomicFile = this.a;
-        FileOutputStream fileOutputStreamStartWrite = atomicFile.startWrite();
-        try {
-            fileOutputStreamStartWrite.write(bytes);
-            atomicFile.finishWrite(fileOutputStreamStartWrite);
-        } catch (Exception e) {
-            atomicFile.failWrite(fileOutputStreamStartWrite);
-            throw e;
-        }
+    public final int hashCode() {
+        return Boolean.hashCode(this.c) + ((this.b.hashCode() + (Integer.hashCode(this.a) * 31)) * 31);
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("ThreatMark(square=");
+        sb.append(this.a);
+        sb.append(", kind=");
+        sb.append(this.b);
+        sb.append(", defended=");
+        return fy1.qq(sb, this.c, ")");
+    }
+
+    public e82(int i, d82 d82Var, boolean z) {
+        d82Var.getClass();
+        this.a = i;
+        this.b = d82Var;
+        this.c = z;
     }
 }

@@ -1,105 +1,244 @@
-.class public final synthetic Lc52;
+.class public abstract Lc52;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# instance fields
-.field public final synthetic c:B
+# static fields
+.field public static final a:Ljava/lang/String;
 
-.field public final synthetic d:Lf52;
+.field public static final b:J
+
+.field public static final c:I
+
+.field public static final d:I
+
+.field public static final e:J
+
+.field public static final f:Lz90;
+
+.field public static final g:Lsi1;
+
+.field public static final h:Lsi1;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lf52;B)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 8
 
     .line 1
-    iput-byte p2, p0, Lc52;->c:B
+    const-string v0, "kotlinx.coroutines.scheduler.default.name"
 
     .line 2
     .line 3
-    iput-object p1, p0, Lc52;->d:Lf52;
+    sget v1, Lg42;->a:I
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    :try_start_0
+    invoke-static {v0}, Ljava/lang/System;->getProperty(Ljava/lang/String;)Ljava/lang/String;
 
     .line 6
     .line 7
     .line 8
-    return-void
-.end method
+    move-result-object v0
+    :try_end_0
+    .catch Ljava/lang/SecurityException; {:try_start_0 .. :try_end_0} :catch_0
 
-
-# virtual methods
-.method public final run()V
-    .locals 2
-
-    .line 1
-    iget-byte v0, p0, Lc52;->c:B
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    iget-object p0, p0, Lc52;->d:Lf52;
-
-    .line 5
-    .line 6
-    packed-switch v0, :pswitch_data_0
-
-    .line 7
-    .line 8
     .line 9
-    invoke-virtual {p0}, Lf52;->d()V
+    goto :goto_0
 
     .line 10
-    .line 11
-    .line 12
-    invoke-virtual {p0, v1}, Lf52;->a(Z)V
+    :catch_0
+    const/4 v0, 0x0
 
+    .line 11
+    :goto_0
+    if-nez v0, :cond_0
+
+    .line 12
     .line 13
+    const-string v0, "DefaultDispatcher"
+
     .line 14
     .line 15
-    return-void
+    :cond_0
+    sput-object v0, Lc52;->a:Ljava/lang/String;
 
     .line 16
-    :pswitch_0
-    const/4 v0, 0x1
-
     .line 17
-    invoke-virtual {p0, v0}, Lf52;->a(Z)V
+    const-wide/16 v4, 0x1
 
     .line 18
     .line 19
+    const-wide v6, 0x7fffffffffffffffL
+
     .line 20
-    return-void
-
     .line 21
-    :pswitch_1
-    invoke-virtual {p0}, Lf52;->d()V
-
     .line 22
     .line 23
     .line 24
-    invoke-virtual {p0, v1}, Lf52;->a(Z)V
+    const-string v1, "kotlinx.coroutines.scheduler.resolution.ns"
 
     .line 25
     .line 26
+    const-wide/32 v2, 0x186a0
+
     .line 27
-    return-void
-
     .line 28
-    nop
-
     .line 29
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    invoke-static/range {v1 .. v7}, Lv41;->e2(Ljava/lang/String;JJJ)J
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-wide v0
+
+    .line 33
+    sput-wide v0, Lc52;->b:J
+
+    .line 34
+    .line 35
+    sget v0, Lg42;->a:I
+
+    .line 36
+    .line 37
+    const/4 v1, 0x2
+
+    .line 38
+    if-ge v0, v1, :cond_1
+
+    .line 39
+    .line 40
+    move v0, v1
+
+    .line 41
+    :cond_1
+    const/16 v1, 0x8
+
+    .line 42
+    .line 43
+    const-string v2, "kotlinx.coroutines.scheduler.core.pool.size"
+
+    .line 44
+    .line 45
+    invoke-static {v0, v1, v2}, Lv41;->e3(IILjava/lang/String;)I
+
+    .line 46
+    .line 47
+    .line 48
+    move-result v0
+
+    .line 49
+    sput v0, Lc52;->c:I
+
+    .line 50
+    .line 51
+    const v0, 0x1ffffe
+
+    .line 52
+    .line 53
+    .line 54
+    const/4 v1, 0x4
+
+    .line 55
+    const-string v2, "kotlinx.coroutines.scheduler.max.pool.size"
+
+    .line 56
+    .line 57
+    invoke-static {v0, v1, v2}, Lv41;->e3(IILjava/lang/String;)I
+
+    .line 58
+    .line 59
+    .line 60
+    move-result v0
+
+    .line 61
+    sput v0, Lc52;->d:I
+
+    .line 62
+    .line 63
+    const-wide/16 v4, 0x1
+
+    .line 64
+    .line 65
+    const-wide v6, 0x7fffffffffffffffL
+
+    .line 66
+    .line 67
+    .line 68
+    .line 69
+    .line 70
+    const-string v1, "kotlinx.coroutines.scheduler.keep.alive.sec"
+
+    .line 71
+    .line 72
+    const-wide/16 v2, 0x3c
+
+    .line 73
+    .line 74
+    invoke-static/range {v1 .. v7}, Lv41;->e2(Ljava/lang/String;JJJ)J
+
+    .line 75
+    .line 76
+    .line 77
+    move-result-wide v0
+
+    .line 78
+    sget-object v2, Ljava/util/concurrent/TimeUnit;->SECONDS:Ljava/util/concurrent/TimeUnit;
+
+    .line 79
+    .line 80
+    invoke-virtual {v2, v0, v1}, Ljava/util/concurrent/TimeUnit;->toNanos(J)J
+
+    .line 81
+    .line 82
+    .line 83
+    move-result-wide v0
+
+    .line 84
+    sput-wide v0, Lc52;->e:J
+
+    .line 85
+    .line 86
+    sget-object v0, Lz90;->jj:Lz90;
+
+    .line 87
+    .line 88
+    sput-object v0, Lc52;->f:Lz90;
+
+    .line 89
+    .line 90
+    new-instance v0, Lsi1;
+
+    .line 91
+    .line 92
+    const/4 v1, 0x0
+
+    .line 93
+    invoke-direct {v0, v1}, Lsi1;-><init>(I)V
+
+    .line 94
+    .line 95
+    .line 96
+    sput-object v0, Lc52;->g:Lsi1;
+
+    .line 97
+    .line 98
+    new-instance v0, Lsi1;
+
+    .line 99
+    .line 100
+    const/4 v1, 0x1
+
+    .line 101
+    invoke-direct {v0, v1}, Lsi1;-><init>(I)V
+
+    .line 102
+    .line 103
+    .line 104
+    sput-object v0, Lc52;->h:Lsi1;
+
+    .line 105
+    .line 106
+    return-void
 .end method

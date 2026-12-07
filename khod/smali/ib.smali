@@ -1,6 +1,6 @@
 .class public final Lib;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
@@ -97,7 +97,7 @@
     div-float/2addr p1, p0
 
     .line 33
-    invoke-static {p1, v3, v6}, Lyu0;->b(FFF)F
+    invoke-static {p1, v3, v6}, Lnv0;->b(FFF)F
 
     .line 34
     .line 35
@@ -131,7 +131,7 @@
     div-float/2addr p1, p0
 
     .line 46
-    invoke-static {p1, v3, v6}, Lyu0;->b(FFF)F
+    invoke-static {p1, v3, v6}, Lnv0;->b(FFF)F
 
     .line 47
     .line 48

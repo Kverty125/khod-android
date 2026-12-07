@@ -1,23 +1,19 @@
 .class public final Lqk1;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Ljk2;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final a:Ljava/lang/String;
+.field public final ll:Ljava/lang/String;
 
-.field public final b:J
+.field public final mm:Z
 
-.field public final c:Ljava/lang/String;
-
-.field public final d:Ljava/lang/String;
-
-.field public final e:I
+.field public final nn:Z
 
 
 # direct methods
-.method public constructor <init>(Lorg/json/JSONObject;)V
-    .locals 2
+.method public constructor <init>(Ljava/lang/String;ZZ)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -25,94 +21,222 @@
     .line 2
     .line 3
     .line 4
-    const-string v0, "billingPeriod"
+    iput-object p1, p0, Lqk1;->ll:Ljava/lang/String;
 
     .line 5
     .line 6
-    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+    iput-boolean p2, p0, Lqk1;->mm:Z
 
     .line 7
     .line 8
+    iput-boolean p3, p0, Lqk1;->nn:Z
+
     .line 9
-    move-result-object v0
+    .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
+
+    .line 1
+    if-eq p0, p1, :cond_1
+
+    .line 2
+    .line 3
+    instance-of v0, p1, Lqk1;
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    check-cast p1, Lqk1;
+
+    .line 8
+    .line 9
+    iget-object v0, p0, Lqk1;->ll:Ljava/lang/String;
 
     .line 10
-    iput-object v0, p0, Lqk1;->d:Ljava/lang/String;
+    .line 11
+    iget-object v1, p1, Lqk1;->ll:Ljava/lang/String;
+
+    .line 12
+    .line 13
+    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v0
+
+    .line 17
+    if-eqz v0, :cond_0
+
+    .line 18
+    .line 19
+    iget-boolean v0, p0, Lqk1;->mm:Z
+
+    .line 20
+    .line 21
+    iget-boolean v1, p1, Lqk1;->mm:Z
+
+    .line 22
+    .line 23
+    if-ne v0, v1, :cond_0
+
+    .line 24
+    .line 25
+    iget-boolean p0, p0, Lqk1;->nn:Z
+
+    .line 26
+    .line 27
+    iget-boolean p1, p1, Lqk1;->nn:Z
+
+    .line 28
+    .line 29
+    if-eq p0, p1, :cond_1
+
+    .line 30
+    .line 31
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 32
+    return p0
+
+    .line 33
+    :cond_1
+    const/4 p0, 0x1
+
+    .line 34
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lqk1;->ll:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    const/16 v1, 0x1f
+
+    .line 8
+    .line 9
+    mul-int/2addr v0, v1
+
+    .line 10
+    iget-boolean v2, p0, Lqk1;->mm:Z
 
     .line 11
     .line 12
-    const-string v0, "priceCurrencyCode"
+    invoke-static {v0, v1, v2}, Lfy1;->e(IIZ)I
 
     .line 13
     .line 14
-    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
-
     .line 15
-    .line 16
-    .line 17
-    move-result-object v0
+    move-result v0
 
+    .line 16
+    iget-boolean p0, p0, Lqk1;->nn:Z
+
+    .line 17
     .line 18
-    iput-object v0, p0, Lqk1;->c:Ljava/lang/String;
+    invoke-static {p0}, Ljava/lang/Boolean;->hashCode(Z)I
 
     .line 19
     .line 20
-    const-string v0, "formattedPrice"
+    .line 21
+    move-result p0
+
+    .line 22
+    add-int/2addr p0, v0
+
+    .line 23
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "Missed(answer="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object v1, p0, Lqk1;->ll:Ljava/lang/String;
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 11
+    .line 12
+    .line 13
+    const-string v1, ", legal="
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    iget-boolean v1, p0, Lqk1;->mm:Z
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
     .line 21
     .line 22
-    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
-
     .line 23
+    const-string v1, ", performed="
+
     .line 24
     .line 25
-    move-result-object v0
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 26
-    iput-object v0, p0, Lqk1;->a:Ljava/lang/String;
-
     .line 27
     .line 28
-    const-string v0, "priceAmountMicros"
+    const-string v1, ")"
 
     .line 29
     .line 30
-    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->optLong(Ljava/lang/String;)J
+    iget-boolean p0, p0, Lqk1;->nn:Z
 
     .line 31
     .line 32
+    invoke-static {v0, p0, v1}, Lfy1;->qq(Ljava/lang/StringBuilder;ZLjava/lang/String;)Ljava/lang/String;
+
     .line 33
-    move-result-wide v0
-
     .line 34
-    iput-wide v0, p0, Lqk1;->b:J
-
     .line 35
+    move-result-object p0
+
     .line 36
-    const-string v0, "recurrenceMode"
-
-    .line 37
-    .line 38
-    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->optInt(Ljava/lang/String;)I
-
-    .line 39
-    .line 40
-    .line 41
-    const-string v0, "billingCycleCount"
-
-    .line 42
-    .line 43
-    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->optInt(Ljava/lang/String;)I
-
-    .line 44
-    .line 45
-    .line 46
-    move-result p1
-
-    .line 47
-    iput p1, p0, Lqk1;->e:I
-
-    .line 48
-    .line 49
-    return-void
+    return-object p0
 .end method

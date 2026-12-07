@@ -1,85 +1,68 @@
 package defpackage;
 
-import java.util.ConcurrentModificationException;
-import java.util.Map;
+import android.widget.SeekBar;
+import android.widget.Toast;
+import com.aero.khod.R;
+import com.chess.assistant.MainActivity;
+import java.util.LinkedHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class a01 implements Map.Entry, nr0 {
-    public final c01 c;
-    public final int d;
-    public final int e;
+public final class a01 implements SeekBar.OnSeekBarChangeListener {
+    public final /* synthetic */ MainActivity a;
 
-    public a01(c01 c01Var, int i) {
-        c01Var.getClass();
-        this.c = c01Var;
-        this.d = i;
-        this.e = c01Var.jj;
+    public a01(MainActivity mainActivity) {
+        this.a = mainActivity;
     }
 
-    public final void a() {
-        if (this.c.jj != this.e) {
-            throw new ConcurrentModificationException("The backing map has been modified after this entry was obtained.");
-        }
-    }
-
-    @Override // java.util.Map.Entry
-    public final boolean equals(Object obj) {
-        if (!(obj instanceof Map.Entry)) {
-            return false;
-        }
-        Map.Entry entry = (Map.Entry) obj;
-        return jq0.b(entry.getKey(), getKey()) && jq0.b(entry.getValue(), getValue());
-    }
-
-    @Override // java.util.Map.Entry
-    public final Object getKey() {
-        a();
-        return this.c.c[this.d];
-    }
-
-    @Override // java.util.Map.Entry
-    public final Object getValue() {
-        a();
-        Object[] objArr = this.c.d;
-        objArr.getClass();
-        return objArr[this.d];
-    }
-
-    @Override // java.util.Map.Entry
-    public final int hashCode() {
-        Object key = getKey();
-        int iHashCode = key != null ? key.hashCode() : 0;
-        Object value = getValue();
-        return iHashCode ^ (value != null ? value.hashCode() : 0);
-    }
-
-    @Override // java.util.Map.Entry
-    public final Object setValue(Object obj) {
-        a();
-        c01 c01Var = this.c;
-        c01Var.c();
-        Object[] objArr = c01Var.d;
-        if (objArr == null) {
-            int length = c01Var.c.length;
-            if (length < 0) {
-                e40.qq("capacity must be non-negative.");
-                return null;
+    @Override // android.widget.SeekBar.OnSeekBarChangeListener
+    public final void onProgressChanged(SeekBar seekBar, int i, boolean z) {
+        MainActivity mainActivity = this.a;
+        if (z) {
+            LinkedHashMap linkedHashMap = MainActivity.J;
+            if (!mainActivity.g0() && i > 6) {
+                if (seekBar != null) {
+                    seekBar.setProgress(6);
+                }
+                if (mainActivity.d2) {
+                    return;
+                }
+                i41.c(i41.a, mainActivity, "depth", Integer.valueOf(i), 0, 16);
+                mainActivity.n0();
+                mainActivity.d2 = true;
+                return;
             }
-            objArr = new Object[length];
-            c01Var.d = objArr;
         }
-        int i = this.d;
-        Object obj2 = objArr[i];
-        objArr[i] = obj;
-        return obj2;
+        k0 k0Var = mainActivity.a1;
+        if (k0Var == null) {
+            yq0.d2("binding");
+            throw null;
+        }
+        k0Var.h3.setText(String.valueOf(i));
+        k0 k0Var2 = mainActivity.a1;
+        if (k0Var2 == null) {
+            yq0.d2("binding");
+            throw null;
+        }
+        le2.rr(k0Var2.c0, String.valueOf(i));
+        mainActivity.P0(i);
+        if (!z || i <= 12 || mainActivity.d3) {
+            return;
+        }
+        mainActivity.d3 = true;
+        Toast.makeText(mainActivity, R.string.depth_high_warning, 1).show();
     }
 
-    public final String toString() {
-        StringBuilder sb = new StringBuilder();
-        sb.append(getKey());
-        sb.append('=');
-        sb.append(getValue());
-        return sb.toString();
+    @Override // android.widget.SeekBar.OnSeekBarChangeListener
+    public final void onStartTrackingTouch(SeekBar seekBar) {
+        MainActivity mainActivity = this.a;
+        mainActivity.d2 = false;
+        mainActivity.d3 = false;
+    }
+
+    @Override // android.widget.SeekBar.OnSeekBarChangeListener
+    public final void onStopTrackingTouch(SeekBar seekBar) {
+        LinkedHashMap linkedHashMap = MainActivity.J;
+        this.a.A();
     }
 }

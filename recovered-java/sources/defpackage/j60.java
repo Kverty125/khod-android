@@ -1,45 +1,28 @@
 package defpackage;
 
-import android.app.Dialog;
-import android.view.View;
+import java.util.TreeMap;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class j60 extends hl2 {
-    public final /* synthetic */ byte ss = 1;
-    public final /* synthetic */ ji0 tt;
+public final class j60 {
+    public final String a;
+    public final String b;
+    public final long c;
+    public long d = 0;
+    public int e;
+    public final int f;
+    public final int g;
+    public int[] h;
+    public final TreeMap ii;
 
-    public j60(k60 k60Var, j60 j60Var) {
-        this.tt = k60Var;
-    }
-
-    @Override // defpackage.hl2
-    public final View ww(int i) {
-        byte b = this.ss;
-        ji0 ji0Var = this.tt;
-        switch (b) {
-            case 0:
-                Dialog dialog = ((k60) ji0Var).h0;
-                if (dialog != null) {
-                    return dialog.findViewById(i);
-                }
-                return null;
-            default:
-                throw new IllegalStateException("Fragment " + ji0Var + " does not have a view");
-        }
-    }
-
-    @Override // defpackage.hl2
-    public final boolean xx() {
-        switch (this.ss) {
-            case 0:
-                return ((k60) this.tt).i0;
-            default:
-                return false;
-        }
-    }
-
-    public j60(ji0 ji0Var) {
-        this.tt = ji0Var;
+    public j60(String str, String str2, long j, int i, int i2, int i3, int[] iArr, TreeMap treeMap) {
+        this.a = str;
+        this.b = str2;
+        this.c = j;
+        this.e = i;
+        this.f = i2;
+        this.g = i3;
+        this.h = iArr;
+        this.ii = treeMap;
     }
 }

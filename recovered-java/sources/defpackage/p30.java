@@ -1,57 +1,73 @@
 package defpackage;
 
-import android.content.Context;
-import java.util.concurrent.LinkedBlockingDeque;
-import java.util.concurrent.ThreadPoolExecutor;
-import java.util.concurrent.TimeUnit;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class p30 implements ca0 {
-    public Context a;
+public final class p30 {
+    public static final p30 qq;
+    public final double a;
+    public final double b;
+    public final double c;
+    public final double d;
+    public final double e;
+    public final double f;
+    public final double g;
+    public final double h;
+    public final byte ii;
+    public final double jj;
+    public final byte kk;
+    public final double ll;
+    public final byte mm;
+    public final double nn;
+    public final double oo;
+    public final Integer pp;
 
-    public /* synthetic */ p30(Context context, boolean z) {
-        this.a = context;
+    static {
+        new p30(65535);
+        qq = new p30(32767);
     }
 
-    @Override // defpackage.ca0
-    public final void a(iq0 iq0Var) {
-        yp ypVar = new yp("EmojiCompatInitializer", (byte) 1);
-        ThreadPoolExecutor threadPoolExecutor = new ThreadPoolExecutor(0, 1, 15L, TimeUnit.SECONDS, new LinkedBlockingDeque(), ypVar);
-        threadPoolExecutor.allowCoreThreadTimeOut(true);
-        threadPoolExecutor.execute(new g9((Object) this, (Object) iq0Var, (Object) threadPoolExecutor, (byte) 10));
+    public /* synthetic */ p30(int i) {
+        this(0.7d, 1.0d, 4.0d, 0.92d, 0.1d, 9.0d, 1.0d, 0.97d, 6, 0.05d, 2, 0.97d, 5, 0.05d, 4.6d, (i & 32768) != 0 ? null : 12);
     }
 
-    public final q30 b() {
-        Context context = this.a;
-        if (context == null) {
-            throw new IllegalStateException(Context.class.getCanonicalName() + " must be set");
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        q30 q30Var = new q30();
-        q30Var.c = e70.a(lr.g);
-        r0 r0Var = new r0(context);
-        q30Var.d = r0Var;
-        byte b = 0;
-        q30Var.e = e70.a(new zf2((Object) r0Var, (Object) new u20(r0Var, b), (byte) 6));
-        r0 r0Var2 = q30Var.d;
-        q30Var.f = new u20(r0Var2, (byte) 2);
-        gl1 gl1VarA = e70.a(new v50(q30Var.f, e70.a(new u20(r0Var2, (byte) 1)), (byte) 8));
-        q30Var.g = gl1VarA;
-        qr1 qr1Var = new qr1();
-        r0 r0Var3 = q30Var.d;
-        rf2 rf2Var = new rf2((Object) r0Var3, (Object) gl1VarA, (Object) qr1Var, (byte) 23);
-        gl1 gl1Var = q30Var.c;
-        gl1 gl1Var2 = q30Var.e;
-        a00 a00Var = new a00(gl1Var, gl1Var2, rf2Var, gl1VarA, gl1VarA);
-        tb tbVar = new tb();
-        tbVar.c = r0Var3;
-        tbVar.d = gl1Var2;
-        tbVar.e = gl1VarA;
-        tbVar.f = rf2Var;
-        tbVar.g = gl1Var;
-        tbVar.h = gl1VarA;
-        tbVar.ii = gl1VarA;
-        q30Var.h = e70.a(new i82(a00Var, tbVar, new c22(gl1Var, gl1VarA, rf2Var, gl1VarA), b));
-        return q30Var;
+        if (!(obj instanceof p30)) {
+            return false;
+        }
+        p30 p30Var = (p30) obj;
+        return Double.compare(this.a, p30Var.a) == 0 && Double.compare(this.b, p30Var.b) == 0 && Double.compare(this.c, p30Var.c) == 0 && Double.compare(this.d, p30Var.d) == 0 && Double.compare(this.e, p30Var.e) == 0 && Double.compare(this.f, p30Var.f) == 0 && Double.compare(this.g, p30Var.g) == 0 && Double.compare(this.h, p30Var.h) == 0 && this.ii == p30Var.ii && Double.compare(this.jj, p30Var.jj) == 0 && this.kk == p30Var.kk && Double.compare(this.ll, p30Var.ll) == 0 && this.mm == p30Var.mm && Double.compare(this.nn, p30Var.nn) == 0 && Double.compare(this.oo, p30Var.oo) == 0 && yq0.a(this.pp, p30Var.pp);
+    }
+
+    public final int hashCode() {
+        int iD = fy1.d(this.oo, fy1.d(this.nn, uj0.d(this.mm, fy1.d(this.ll, uj0.d(this.kk, fy1.d(this.jj, uj0.d(this.ii, fy1.d(this.h, fy1.d(this.g, fy1.d(this.f, fy1.d(this.e, fy1.d(this.d, fy1.d(this.c, fy1.d(this.b, Double.hashCode(this.a) * 31, 31), 31), 31), 31), 31), 31), 31), 31), 31), 31), 31), 31), 31), 31);
+        Integer num = this.pp;
+        return iD + (num == null ? 0 : num.hashCode());
+    }
+
+    public final String toString() {
+        return "CriptoLimits(wLogic=" + this.a + ", wImage=" + this.b + ", wMold=" + this.c + ", pLightWhite=" + this.d + ", epsAnswer=" + this.e + ", bonusInitial=" + this.f + ", lambdaPair=" + this.g + ", stop=" + this.h + ", cap=" + ((int) this.ii) + ", pFlip=" + this.jj + ", maxFlips=" + ((int) this.kk) + ", flipPBase=" + this.ll + ", flipPairsTop=" + ((int) this.mm) + ", epsTouch=" + this.nn + ", flipHypCutoff=" + this.oo + ", flipBMax=" + this.pp + ")";
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public p30(double d, double d2, double d3, double d4, double d5, double d6, double d7, double d8, int i, double d9, int i2, double d10, int i3, double d11, double d12, Integer num) {
+        this.a = d;
+        this.b = d2;
+        this.c = d3;
+        this.d = d4;
+        this.e = d5;
+        this.f = d6;
+        this.g = d7;
+        this.h = d8;
+        this.ii = i;
+        this.jj = d9;
+        this.kk = i2;
+        this.ll = d10;
+        this.mm = i3;
+        this.nn = d11;
+        this.oo = d12;
+        this.pp = num;
     }
 }

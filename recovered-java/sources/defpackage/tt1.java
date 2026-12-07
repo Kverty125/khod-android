@@ -1,53 +1,110 @@
 package defpackage;
 
-import android.view.View;
-import com.google.android.material.behavior.SwipeDismissBehavior;
+import android.content.Context;
+import android.database.sqlite.SQLiteDatabase;
+import android.database.sqlite.SQLiteOpenHelper;
+import java.util.Arrays;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class tt1 implements Runnable {
-    public final /* synthetic */ byte c = 1;
+public final class tt1 extends SQLiteOpenHelper {
+    public static final String e = "INSERT INTO global_log_event_state VALUES (" + System.currentTimeMillis() + ")";
+    public static final byte f = 5;
+    public static final List g = Arrays.asList(new st1((byte) 0), new st1((byte) 1), new st1((byte) 2), new st1((byte) 3), new st1((byte) 4));
+    public final int c;
     public boolean d;
-    public final Object e;
-    public final Object f;
 
-    public tt1(vt0 vt0Var, lt0 lt0Var) {
-        lt0Var.getClass();
-        this.e = vt0Var;
-        this.f = lt0Var;
+    public tt1(int i, Context context, String str) {
+        super(context, str, (SQLiteDatabase.CursorFactory) null, i);
+        this.d = false;
+        this.c = i;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        nd ndVar;
-        byte b = this.c;
-        Object obj = this.f;
-        Object obj2 = this.e;
-        switch (b) {
-            case 0:
-                if (!this.d) {
-                    ((vt0) obj2).d((lt0) obj);
-                    this.d = true;
-                }
-                break;
-            default:
-                View view = (View) obj2;
-                SwipeDismissBehavior swipeDismissBehavior = (SwipeDismissBehavior) obj;
-                sc2 sc2Var = swipeDismissBehavior.a;
-                if (sc2Var != null && sc2Var.f()) {
-                    view.postOnAnimation(this);
+    public static void a(SQLiteDatabase sQLiteDatabase, int i, int i2) {
+        List list = g;
+        if (i2 > list.size()) {
+            StringBuilder sbRr = uj0.rr("Migration from ", i, " to ", i2, " was requested, but cannot be performed. Only ");
+            sbRr.append(list.size());
+            sbRr.append(" migrations are provided");
+            throw new IllegalArgumentException(sbRr.toString());
+        }
+        while (i < i2) {
+            switch (((st1) list.get(i)).a) {
+                case 0:
+                    sQLiteDatabase.execSQL("CREATE TABLE events (_id INTEGER PRIMARY KEY, context_id INTEGER NOT NULL, transport_name TEXT NOT NULL, timestamp_ms INTEGER NOT NULL, uptime_ms INTEGER NOT NULL, payload BLOB NOT NULL, code INTEGER, num_attempts INTEGER NOT NULL,FOREIGN KEY (context_id) REFERENCES transport_contexts(_id) ON DELETE CASCADE)");
+                    sQLiteDatabase.execSQL("CREATE TABLE event_metadata (_id INTEGER PRIMARY KEY, event_id INTEGER NOT NULL, name TEXT NOT NULL, value TEXT NOT NULL,FOREIGN KEY (event_id) REFERENCES events(_id) ON DELETE CASCADE)");
+                    sQLiteDatabase.execSQL("CREATE TABLE transport_contexts (_id INTEGER PRIMARY KEY, backend_name TEXT NOT NULL, priority INTEGER NOT NULL, next_request_ms INTEGER NOT NULL)");
+                    sQLiteDatabase.execSQL("CREATE INDEX events_backend_id on events(context_id)");
+                    sQLiteDatabase.execSQL("CREATE UNIQUE INDEX contexts_backend_priority on transport_contexts(backend_name, priority)");
                     break;
-                } else if (this.d && (ndVar = swipeDismissBehavior.b) != null) {
-                    ndVar.a(view);
+                case 1:
+                    sQLiteDatabase.execSQL("ALTER TABLE transport_contexts ADD COLUMN extras BLOB");
+                    sQLiteDatabase.execSQL("CREATE UNIQUE INDEX contexts_backend_priority_extras on transport_contexts(backend_name, priority, extras)");
+                    sQLiteDatabase.execSQL("DROP INDEX contexts_backend_priority");
                     break;
-                }
-                break;
+                case 2:
+                    sQLiteDatabase.execSQL("ALTER TABLE events ADD COLUMN payload_encoding TEXT");
+                    break;
+                case 3:
+                    sQLiteDatabase.execSQL("ALTER TABLE events ADD COLUMN inline BOOLEAN NOT NULL DEFAULT 1");
+                    sQLiteDatabase.execSQL("DROP TABLE IF EXISTS event_payloads");
+                    sQLiteDatabase.execSQL("CREATE TABLE event_payloads (sequence_num INTEGER NOT NULL, event_id INTEGER NOT NULL, bytes BLOB NOT NULL,FOREIGN KEY (event_id) REFERENCES events(_id) ON DELETE CASCADE,PRIMARY KEY (sequence_num, event_id))");
+                    break;
+                default:
+                    sQLiteDatabase.execSQL("DROP TABLE IF EXISTS log_event_dropped");
+                    sQLiteDatabase.execSQL("DROP TABLE IF EXISTS global_log_event_state");
+                    sQLiteDatabase.execSQL("CREATE TABLE log_event_dropped (log_source VARCHAR(45) NOT NULL,reason INTEGER NOT NULL,events_dropped_count BIGINT NOT NULL,PRIMARY KEY(log_source, reason))");
+                    sQLiteDatabase.execSQL("CREATE TABLE global_log_event_state (last_metrics_upload_ms BIGINT PRIMARY KEY)");
+                    sQLiteDatabase.execSQL(e);
+                    break;
+            }
+            i++;
         }
     }
 
-    public tt1(SwipeDismissBehavior swipeDismissBehavior, View view, boolean z) {
-        this.f = swipeDismissBehavior;
-        this.e = view;
-        this.d = z;
+    @Override // android.database.sqlite.SQLiteOpenHelper
+    public final void onConfigure(SQLiteDatabase sQLiteDatabase) {
+        this.d = true;
+        sQLiteDatabase.rawQuery("PRAGMA busy_timeout=0;", new String[0]).close();
+        sQLiteDatabase.setForeignKeyConstraintsEnabled(true);
+    }
+
+    @Override // android.database.sqlite.SQLiteOpenHelper
+    public final void onCreate(SQLiteDatabase sQLiteDatabase) {
+        if (!this.d) {
+            onConfigure(sQLiteDatabase);
+        }
+        a(sQLiteDatabase, 0, this.c);
+    }
+
+    @Override // android.database.sqlite.SQLiteOpenHelper
+    public final void onDowngrade(SQLiteDatabase sQLiteDatabase, int i, int i2) {
+        sQLiteDatabase.execSQL("DROP TABLE events");
+        sQLiteDatabase.execSQL("DROP TABLE event_metadata");
+        sQLiteDatabase.execSQL("DROP TABLE transport_contexts");
+        sQLiteDatabase.execSQL("DROP TABLE IF EXISTS event_payloads");
+        sQLiteDatabase.execSQL("DROP TABLE IF EXISTS log_event_dropped");
+        sQLiteDatabase.execSQL("DROP TABLE IF EXISTS global_log_event_state");
+        if (!this.d) {
+            onConfigure(sQLiteDatabase);
+        }
+        a(sQLiteDatabase, 0, i2);
+    }
+
+    @Override // android.database.sqlite.SQLiteOpenHelper
+    public final void onOpen(SQLiteDatabase sQLiteDatabase) {
+        if (this.d) {
+            return;
+        }
+        onConfigure(sQLiteDatabase);
+    }
+
+    @Override // android.database.sqlite.SQLiteOpenHelper
+    public final void onUpgrade(SQLiteDatabase sQLiteDatabase, int i, int i2) {
+        if (!this.d) {
+            onConfigure(sQLiteDatabase);
+        }
+        a(sQLiteDatabase, i, i2);
     }
 }

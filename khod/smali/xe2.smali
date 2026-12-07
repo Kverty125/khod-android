@@ -1,205 +1,274 @@
-.class public abstract Lxe2;
+.class public final Lxe2;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+
+# instance fields
+.field public final a:Ljava/lang/ref/WeakReference;
 
 
 # direct methods
-.method public static a(I)I
-    .locals 4
+.method public constructor <init>(Landroid/view/View;)V
+    .locals 1
 
     .line 1
-    const/4 v0, 0x0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    const/4 v1, 0x1
-
     .line 3
-    move v2, v1
-
     .line 4
-    :goto_0
-    const/16 v3, 0x200
+    new-instance v0, Ljava/lang/ref/WeakReference;
 
     .line 5
     .line 6
-    if-gt v2, v3, :cond_8
+    invoke-direct {v0, p1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
 
     .line 7
     .line 8
-    and-int v3, p0, v2
-
     .line 9
+    iput-object v0, p0, Lxe2;->a:Ljava/lang/ref/WeakReference;
+
     .line 10
-    if-eqz v3, :cond_7
-
     .line 11
-    .line 12
-    if-eq v2, v1, :cond_6
+    return-void
+.end method
 
+
+# virtual methods
+.method public final a(F)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lxe2;->a:Ljava/lang/ref/WeakReference;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Landroid/view/View;
+
+    .line 8
+    .line 9
+    if-eqz p0, :cond_0
+
+    .line 10
+    .line 11
+    invoke-virtual {p0}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
+
+    .line 12
     .line 13
     .line 14
-    const/4 v3, 0x2
+    move-result-object p0
 
     .line 15
-    if-eq v2, v3, :cond_5
+    invoke-virtual {p0, p1}, Landroid/view/ViewPropertyAnimator;->alpha(F)Landroid/view/ViewPropertyAnimator;
 
     .line 16
     .line 17
-    const/4 v3, 0x4
+    .line 18
+    :cond_0
+    return-void
+.end method
+
+.method public final b()V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lxe2;->a:Ljava/lang/ref/WeakReference;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Landroid/view/View;
+
+    .line 8
+    .line 9
+    if-eqz p0, :cond_0
+
+    .line 10
+    .line 11
+    invoke-virtual {p0}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p0
+
+    .line 15
+    invoke-virtual {p0}, Landroid/view/ViewPropertyAnimator;->cancel()V
+
+    .line 16
+    .line 17
+    .line 18
+    :cond_0
+    return-void
+.end method
+
+.method public final c(J)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lxe2;->a:Ljava/lang/ref/WeakReference;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Landroid/view/View;
+
+    .line 8
+    .line 9
+    if-eqz p0, :cond_0
+
+    .line 10
+    .line 11
+    invoke-virtual {p0}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p0
+
+    .line 15
+    invoke-virtual {p0, p1, p2}, Landroid/view/ViewPropertyAnimator;->setDuration(J)Landroid/view/ViewPropertyAnimator;
+
+    .line 16
+    .line 17
+    .line 18
+    :cond_0
+    return-void
+.end method
+
+.method public final d(Laf2;)V
+    .locals 2
+
+    .line 1
+    iget-object p0, p0, Lxe2;->a:Ljava/lang/ref/WeakReference;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Landroid/view/View;
+
+    .line 8
+    .line 9
+    if-eqz p0, :cond_1
+
+    .line 10
+    .line 11
+    if-eqz p1, :cond_0
+
+    .line 12
+    .line 13
+    invoke-virtual {p0}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v0
+
+    .line 17
+    new-instance v1, Lso;
 
     .line 18
-    if-eq v2, v3, :cond_4
-
     .line 19
-    .line 20
-    const/16 v3, 0x8
+    invoke-direct {v1, p1, p0}, Lso;-><init>(Laf2;Landroid/view/View;)V
 
+    .line 20
     .line 21
     .line 22
-    if-eq v2, v3, :cond_3
+    invoke-virtual {v0, v1}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
 
     .line 23
     .line 24
-    const/16 v3, 0x10
-
     .line 25
+    return-void
+
     .line 26
-    if-eq v2, v3, :cond_2
+    :cond_0
+    invoke-virtual {p0}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
 
     .line 27
     .line 28
-    const/16 v3, 0x20
-
     .line 29
+    move-result-object p0
+
     .line 30
-    if-eq v2, v3, :cond_1
+    const/4 p1, 0x0
 
     .line 31
-    .line 32
-    const/16 v3, 0x40
+    invoke-virtual {p0, p1}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
 
+    .line 32
     .line 33
     .line 34
-    if-eq v2, v3, :cond_0
-
-    .line 35
-    .line 36
-    const/16 v3, 0x80
-
-    .line 37
-    .line 38
-    if-ne v2, v3, :cond_7
-
-    .line 39
-    .line 40
-    invoke-static {}, Lwt1;->a3()I
-
-    .line 41
-    .line 42
-    .line 43
-    move-result v3
-
-    .line 44
-    :goto_1
-    or-int/2addr v0, v3
-
-    .line 45
-    goto :goto_2
-
-    .line 46
-    :cond_0
-    invoke-static {}, Lwt1;->a2()I
-
-    .line 47
-    .line 48
-    .line 49
-    move-result v3
-
-    .line 50
-    goto :goto_1
-
-    .line 51
     :cond_1
-    invoke-static {}, Lwt1;->a1()I
+    return-void
+.end method
 
-    .line 52
-    .line 53
-    .line 54
-    move-result v3
+.method public final e(F)V
+    .locals 0
 
-    .line 55
-    goto :goto_1
+    .line 1
+    iget-object p0, p0, Lxe2;->a:Ljava/lang/ref/WeakReference;
 
-    .line 56
-    :cond_2
-    invoke-static {}, Lwt1;->a0()I
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
 
-    .line 57
-    .line 58
-    .line 59
-    move-result v3
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
 
-    .line 60
-    goto :goto_1
+    .line 7
+    check-cast p0, Landroid/view/View;
 
-    .line 61
-    :cond_3
-    invoke-static {}, Lwt1;->zz()I
+    .line 8
+    .line 9
+    if-eqz p0, :cond_0
 
-    .line 62
-    .line 63
-    .line 64
-    move-result v3
+    .line 10
+    .line 11
+    invoke-virtual {p0}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
 
-    .line 65
-    goto :goto_1
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p0
 
-    .line 66
-    :cond_4
-    invoke-static {}, Lwt1;->yy()I
+    .line 15
+    invoke-virtual {p0, p1}, Landroid/view/ViewPropertyAnimator;->translationY(F)Landroid/view/ViewPropertyAnimator;
 
-    .line 67
-    .line 68
-    .line 69
-    move-result v3
-
-    .line 70
-    goto :goto_1
-
-    .line 71
-    :cond_5
-    invoke-static {}, Lwt1;->tt()I
-
-    .line 72
-    .line 73
-    .line 74
-    move-result v3
-
-    .line 75
-    goto :goto_1
-
-    .line 76
-    :cond_6
-    invoke-static {}, Lwt1;->b()I
-
-    .line 77
-    .line 78
-    .line 79
-    move-result v3
-
-    .line 80
-    goto :goto_1
-
-    .line 81
-    :cond_7
-    :goto_2
-    shl-int/lit8 v2, v2, 0x1
-
-    .line 82
-    .line 83
-    goto :goto_0
-
-    .line 84
-    :cond_8
-    return v0
+    .line 16
+    .line 17
+    .line 18
+    :cond_0
+    return-void
 .end method

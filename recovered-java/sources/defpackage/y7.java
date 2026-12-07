@@ -17,11 +17,12 @@ import com.chess.assistant.MainActivity;
 import com.chess.assistant.play.NativeGameActivity;
 import java.lang.ref.WeakReference;
 import java.util.HashSet;
+import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.Set;
 import java.util.WeakHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final /* synthetic */ class y7 implements View.OnClickListener {
     public final /* synthetic */ byte c;
@@ -38,7 +39,7 @@ public final /* synthetic */ class y7 implements View.OnClickListener {
     @Override // android.view.View.OnClickListener
     public final void onClick(View view) {
         int i;
-        su1 su1Var;
+        jw1 jw1Var;
         byte b = this.c;
         byte b2 = 4;
         Object[] objArr = 0;
@@ -54,16 +55,16 @@ public final /* synthetic */ class y7 implements View.OnClickListener {
                 textView.setText(b3 != 0 ? "▴" : "▾");
                 break;
             case 1:
-                il ilVar = (il) obj2;
-                yr yrVar = (yr) obj;
-                if (((HashSet) ilVar.f).add((String) yrVar.b)) {
-                    sh2.b1(iq0.ss((MainActivity) ilVar.a), null, new fe((Object) ilVar, (Object) yrVar, (m10) (objArr == true ? 1 : 0), b2), 3);
+                sl slVar = (sl) obj2;
+                js jsVar = (js) obj;
+                if (((HashSet) slVar.f).add((String) jsVar.b)) {
+                    wr.vv(bb2.ss((MainActivity) slVar.a), null, new fe((Object) slVar, (Object) jsVar, (s10) (objArr == true ? 1 : 0), b2), 3);
                 }
                 break;
             case 2:
                 LinearLayout linearLayout2 = (LinearLayout) obj2;
-                s50 s50Var = (s50) obj;
-                WeakHashMap weakHashMap = of0.a;
+                z50 z50Var = (z50) obj;
+                WeakHashMap weakHashMap = ag0.a;
                 ViewParent parent = linearLayout2.getParent();
                 LinearLayout linearLayout3 = parent instanceof LinearLayout ? (LinearLayout) parent : null;
                 if (linearLayout3 != null) {
@@ -73,7 +74,7 @@ public final /* synthetic */ class y7 implements View.OnClickListener {
                         weakHashMap.remove(linearLayout2);
                         Set setEntrySet = weakHashMap.entrySet();
                         setEntrySet.getClass();
-                        for (Object obj3 : ny.Q(setEntrySet)) {
+                        for (Object obj3 : ty.K(setEntrySet)) {
                             obj3.getClass();
                             Map.Entry entry = (Map.Entry) obj3;
                             View view3 = (View) entry.getKey();
@@ -85,11 +86,11 @@ public final /* synthetic */ class y7 implements View.OnClickListener {
                         }
                         Context context = linearLayout2.getContext();
                         context.getClass();
-                        r50 r50Var = new r50(context, s50Var);
+                        y50 y50Var = new y50(context, z50Var);
                         int iIndexOfChild = linearLayout3.indexOfChild(linearLayout2);
                         if (iIndexOfChild >= 0) {
                             Context context2 = linearLayout2.getContext();
-                            int iOrdinal = s50Var.ordinal();
+                            int iOrdinal = z50Var.ordinal();
                             if (iOrdinal == 0) {
                                 i = R.string.r9_tip_warnings;
                             } else if (iOrdinal == 1) {
@@ -101,17 +102,17 @@ public final /* synthetic */ class y7 implements View.OnClickListener {
                             } else if (iOrdinal == 4) {
                                 i = R.string.show_arrows_hint;
                             } else if (iOrdinal != 5) {
-                                e40.oo();
+                                m40.oo();
                             } else {
                                 i = R.string.auto_play_hint;
                             }
                             String string = context2.getString(i);
                             string.getClass();
-                            r50Var.setContentDescription(string);
-                            r50Var.setImportantForAccessibility(1);
-                            linearLayout3.addView(r50Var, iIndexOfChild + 1, new LinearLayout.LayoutParams(-1, (int) (24.0f * linearLayout2.getResources().getDisplayMetrics().density)));
-                            r50Var.announceForAccessibility(string);
-                            weakHashMap.put(linearLayout2, new WeakReference(r50Var));
+                            y50Var.setContentDescription(string);
+                            y50Var.setImportantForAccessibility(1);
+                            linearLayout3.addView(y50Var, iIndexOfChild + 1, new LinearLayout.LayoutParams(-1, (int) (24.0f * linearLayout2.getResources().getDisplayMetrics().density)));
+                            y50Var.announceForAccessibility(string);
+                            weakHashMap.put(linearLayout2, new WeakReference(y50Var));
                         }
                     } else {
                         linearLayout3.removeView(view2);
@@ -120,39 +121,39 @@ public final /* synthetic */ class y7 implements View.OnClickListener {
                 }
                 break;
             case 3:
-                no0 no0Var = (no0) obj2;
-                zb0 zb0Var = (zb0) obj;
-                boolean z = no0Var == ((no0) zb0Var.h);
+                ap0 ap0Var = (ap0) obj2;
+                lc0 lc0Var = (lc0) obj;
+                boolean z = ap0Var == ((ap0) lc0Var.h);
                 if (!z) {
-                    zb0Var.h = no0Var;
-                    zb0Var.a();
+                    lc0Var.h = ap0Var;
+                    lc0Var.a();
                 }
-                ((jk0) zb0Var.b).g(no0Var, Boolean.valueOf(z));
+                ((vk0) lc0Var.b).g(ap0Var, Boolean.valueOf(z));
                 break;
             case 4:
-                d41.g0((FrameLayout) obj2, (CharSequence) obj);
+                jk2.g2((FrameLayout) obj2, (CharSequence) obj);
                 break;
             case 5:
                 View view5 = (View) obj2;
                 view5.getClass();
-                d41.g0(view5, (CharSequence) ((uj0) obj).a());
+                jk2.g2(view5, (CharSequence) ((gk0) obj).a());
                 break;
             case 6:
                 MainActivity mainActivity = (MainActivity) obj2;
-                Map map = MainActivity.D;
-                q31 q31Var = q31.a;
-                q31.a(mainActivity, "help", new nf1("from", "help_video"));
-                AlertDialog alertDialog = (AlertDialog) ((mo1) obj).c;
+                LinkedHashMap linkedHashMap = MainActivity.J;
+                i41 i41Var = i41.a;
+                i41.a(mainActivity, "help", new yg1("from", "help_video"));
+                AlertDialog alertDialog = (AlertDialog) ((cq1) obj).c;
                 if (alertDialog != null) {
                     alertDialog.dismiss();
                 }
                 mainActivity.up = SystemClock.elapsedRealtime();
-                mainActivity.g1().c("a11y_tutorial", new nf1("opened_settings", Boolean.FALSE));
+                mainActivity.g3().d("a11y_tutorial", new yg1("opened_settings", Boolean.FALSE));
                 float f = mainActivity.getResources().getDisplayMetrics().density;
-                LinearLayout linearLayoutKk = in0.kk(mainActivity, 1);
+                LinearLayout linearLayoutKk = uj0.kk(mainActivity, 1);
                 int i2 = (int) (20.0f * f);
                 linearLayoutKk.setPadding(i2, (int) (8.0f * f), i2, 0);
-                MainActivity.H(linearLayoutKk, mainActivity, f, R.string.accessibility_visual_watch);
+                MainActivity.N(linearLayoutKk, mainActivity, f, R.string.accessibility_visual_watch);
                 int i3 = mainActivity.getResources().getDisplayMetrics().widthPixels - ((int) (40.0f * f));
                 if (i3 < 1) {
                     i3 = 1;
@@ -161,50 +162,50 @@ public final /* synthetic */ class y7 implements View.OnClickListener {
                 if (iMin < 1) {
                     iMin = 1;
                 }
-                a92 a92Var = new a92(mainActivity);
-                a92Var.setLayoutParams(new LinearLayout.LayoutParams(-1, iMin));
-                a92Var.setContentDescription(mainActivity.getString(R.string.accessibility_tutorial_title));
-                linearLayoutKk.addView(a92Var);
-                MainActivity.H(linearLayoutKk, mainActivity, f, R.string.accessibility_visual_only);
-                if (Build.VERSION.SDK_INT >= 33 && !zs1.c(mainActivity)) {
-                    MainActivity.H(linearLayoutKk, mainActivity, f, R.string.a11y_restricted_hint);
+                wa2 wa2Var = new wa2(mainActivity);
+                wa2Var.setLayoutParams(new LinearLayout.LayoutParams(-1, iMin));
+                wa2Var.setContentDescription(mainActivity.getString(R.string.accessibility_tutorial_title));
+                linearLayoutKk.addView(wa2Var);
+                MainActivity.N(linearLayoutKk, mainActivity, f, R.string.accessibility_visual_only);
+                if (Build.VERSION.SDK_INT >= 33 && !pu1.c(mainActivity)) {
+                    MainActivity.N(linearLayoutKk, mainActivity, f, R.string.a11y_restricted_hint);
                 }
                 AlertDialog.Builder title = new AlertDialog.Builder(mainActivity).setTitle(R.string.accessibility_tutorial_title);
                 ScrollView scrollView = new ScrollView(mainActivity);
                 scrollView.addView(linearLayoutKk);
-                title.setView(scrollView).setPositiveButton(R.string.accessibility_dialog_enable, new by0(mainActivity, b3)).setNegativeButton(R.string.close, (DialogInterface.OnClickListener) null).show();
+                title.setView(scrollView).setPositiveButton(R.string.accessibility_dialog_enable, new ry0(mainActivity, b3)).setNegativeButton(R.string.close, (DialogInterface.OnClickListener) null).show();
                 break;
             case 7:
-                Map map2 = MainActivity.D;
-                ((MainActivity) obj2).me((String) obj);
+                LinkedHashMap linkedHashMap2 = MainActivity.J;
+                ((MainActivity) obj2).is((String) obj);
                 break;
             case 8:
                 MainActivity mainActivity2 = (MainActivity) obj2;
-                sk0 sk0Var = (sk0) obj;
-                Map map3 = MainActivity.D;
-                q31 q31Var2 = q31.a;
-                q31.a(mainActivity2, "app_install", new nf1("app", sk0Var.a));
-                mainActivity2.we(sk0Var);
+                el0 el0Var = (el0) obj;
+                LinkedHashMap linkedHashMap3 = MainActivity.J;
+                i41 i41Var2 = i41.a;
+                i41.a(mainActivity2, "app_install", new yg1("app", el0Var.a));
+                mainActivity2.an(el0Var);
                 break;
             case 9:
                 MainActivity mainActivity3 = (MainActivity) obj2;
-                Map map4 = MainActivity.D;
-                qo1 qo1Var = uk1.a;
+                LinkedHashMap linkedHashMap4 = MainActivity.J;
+                gq1 gq1Var = jm1.a;
                 mainActivity3.getApplicationContext().getSharedPreferences("profile", 0).edit().putInt("uploadDisclosureAccepted", 1).apply();
-                ((qi) obj).dismiss();
-                MainActivity.d0(mainActivity3, 1);
-                oo0 oo0Var = mainActivity3.n;
-                if (oo0Var != null && (su1Var = oo0Var.d3) != null) {
-                    su1Var.h();
+                ((wi) obj).dismiss();
+                MainActivity.d1(mainActivity3, 1);
+                bp0 bp0Var = mainActivity3.n;
+                if (bp0Var != null && (jw1Var = bp0Var.d3) != null) {
+                    jw1Var.ii();
                     break;
                 }
                 break;
             case 10:
-                a00 a00Var = (a00) obj;
-                fk0 fk0Var = ((ue1) obj2).f;
+                g00 g00Var = (g00) obj;
+                rk0 rk0Var = ((fg1) obj2).f;
                 view.getClass();
-                fk0Var.h(view);
-                ((FrameLayout) a00Var.g).post(new qe1(a00Var, b3));
+                rk0Var.h(view);
+                ((FrameLayout) g00Var.g).post(new cg1(g00Var, b3));
                 break;
             case 11:
                 TextView textView2 = (TextView) obj;
@@ -214,20 +215,20 @@ public final /* synthetic */ class y7 implements View.OnClickListener {
                 textView3.setText(b3 != 0 ? R.string.accessibility_visual_hide_details : R.string.accessibility_visual_details);
                 break;
             case 12:
-                bh1 bh1Var = (bh1) obj2;
-                MainActivity mainActivity4 = bh1Var.a;
-                Intent intentPutExtra = new Intent(bh1Var.b, (Class<?>) NativeGameActivity.class).putExtra("homeAction", "new");
+                mi1 mi1Var = (mi1) obj2;
+                MainActivity mainActivity4 = mi1Var.a;
+                Intent intentPutExtra = new Intent(mi1Var.b, (Class<?>) NativeGameActivity.class).putExtra("homeAction", "new");
                 intentPutExtra.getClass();
                 intentPutExtra.putExtra("homeKind", (String) obj);
                 mainActivity4.startActivity(intentPutExtra);
                 break;
             case 13:
                 ((View.OnClickListener) obj).onClick(view);
-                ((gw1) obj2).a(1);
+                ((xx1) obj2).a(1);
                 break;
             default:
                 ((AlertDialog) obj2).dismiss();
-                ((xx0) obj).a();
+                ((my0) obj).a();
                 break;
         }
     }

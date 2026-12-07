@@ -1,14 +1,17 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class po1 extends rk0 implements fk0 {
-    public static final po1 jj = new po1(1, u01.class, "next", "next()Lkotlin/text/MatchResult;", 0);
+public final class po1 implements cz1, hh0 {
+    public final /* synthetic */ ez1 a;
 
-    @Override // defpackage.fk0
-    public final Object h(Object obj) {
-        u01 u01Var = (u01) obj;
-        u01Var.getClass();
-        return u01Var.c();
+    public po1(ez1 ez1Var) {
+        this.a = ez1Var;
+    }
+
+    @Override // defpackage.hh0
+    public final Object a(ih0 ih0Var, s10 s10Var) throws Throwable {
+        this.a.a(ih0Var, s10Var);
+        return w20.c;
     }
 }

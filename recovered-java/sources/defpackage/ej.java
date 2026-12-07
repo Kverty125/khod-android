@@ -1,32 +1,17 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ej {
-    public final String a;
-    public final long b;
+public final /* synthetic */ class ej extends dl0 implements vk0 {
+    public static final ej jj = new ej(2, fj.class, "createSegment", "createSegment(JLkotlinx/coroutines/channels/ChannelSegment;)Lkotlinx/coroutines/channels/ChannelSegment;", 1);
 
-    public ej(long j, String str) {
-        this.a = str;
-        this.b = j;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof ej)) {
-            return false;
-        }
-        ej ejVar = (ej) obj;
-        return this.a.equals(ejVar.a) && this.b == ejVar.b;
-    }
-
-    public final int hashCode() {
-        return Long.hashCode(this.b) + (this.a.hashCode() * 31);
-    }
-
-    public final String toString() {
-        return "Go(command=" + this.a + ", stopAfterMs=" + this.b + ")";
+    @Override // defpackage.vk0
+    public final Object g(Object obj, Object obj2) {
+        long jLongValue = ((Number) obj).longValue();
+        vr vrVar = (vr) obj2;
+        vr vrVar2 = fj.a;
+        dj djVar = vrVar.g;
+        djVar.getClass();
+        return new vr(jLongValue, vrVar, djVar, 0);
     }
 }

@@ -1,19 +1,28 @@
 package defpackage;
 
+import android.content.BroadcastReceiver;
 import android.content.Context;
+import android.content.Intent;
+import androidx.work.impl.background.systemalarm.SystemAlarmService;
+import java.util.Objects;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class x00 {
-    public final int a;
-    public final sb1 b;
+public abstract class x00 extends BroadcastReceiver {
+    public static final /* synthetic */ int a = 0;
 
     static {
-        ix0.d("ConstraintsCmdHandler");
+        xx0.d("ConstraintProxy");
     }
 
-    public x00(Context context, ap1 ap1Var, int i, s12 s12Var) {
-        this.a = i;
-        this.b = new sb1(s12Var.g.jj);
+    @Override // android.content.BroadcastReceiver
+    public final void onReceive(Context context, Intent intent) {
+        xx0 xx0VarC = xx0.c();
+        Objects.toString(intent);
+        xx0VarC.getClass();
+        String str = kz.h;
+        Intent intent2 = new Intent(context, (Class<?>) SystemAlarmService.class);
+        intent2.setAction("ACTION_CONSTRAINTS_CHANGED");
+        context.startService(intent2);
     }
 }

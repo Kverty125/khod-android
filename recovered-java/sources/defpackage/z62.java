@@ -1,27 +1,32 @@
 package defpackage;
 
-import android.view.View;
-import android.window.OnBackInvokedCallback;
-import android.window.OnBackInvokedDispatcher;
-import java.util.Objects;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class z62 {
-    public static OnBackInvokedDispatcher a(View view) {
-        return view.findOnBackInvokedDispatcher();
+public final /* synthetic */ class z62 implements Runnable {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ c72 d;
+
+    public /* synthetic */ z62(c72 c72Var, byte b) {
+        this.c = b;
+        this.d = c72Var;
     }
 
-    public static OnBackInvokedCallback b(Runnable runnable) {
-        Objects.requireNonNull(runnable);
-        return new e5(runnable, (byte) 4);
-    }
-
-    public static void c(Object obj, Object obj2) {
-        ((OnBackInvokedDispatcher) obj).registerOnBackInvokedCallback(1000000, (OnBackInvokedCallback) obj2);
-    }
-
-    public static void d(Object obj, Object obj2) {
-        ((OnBackInvokedDispatcher) obj).unregisterOnBackInvokedCallback((OnBackInvokedCallback) obj2);
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.c;
+        c72 c72Var = this.d;
+        switch (b) {
+            case 0:
+                c72Var.d();
+                c72Var.a(false);
+                break;
+            case 1:
+                c72Var.a(true);
+                break;
+            default:
+                c72Var.d();
+                c72Var.a(false);
+                break;
+        }
     }
 }

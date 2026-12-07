@@ -1,33 +1,32 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.Arrays;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class qh {
-    public final byte a;
-    public final int b;
+    public final int a;
+    public final int[] b;
     public final int c;
     public final int d;
-    public final int e;
-    public final float f;
-    public final int g;
-    public final int h;
-    public final int ii;
-    public final int jj;
-    public final String kk;
+    public final Float e;
+    public final String f;
+    public final Integer g;
+    public final String h;
+    public final String ii;
+    public final String jj;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    public qh(int i, int i2, int i3, int i4, int i5, float f, int i6, int i7, int i8, int i9, String str) {
+    public qh(int i, int[] iArr, int i2, int i3, Float f, String str, Integer num, String str2, String str3, String str4) {
         this.a = i;
-        this.b = i2;
-        this.c = i3;
-        this.d = i4;
-        this.e = i5;
-        this.f = f;
-        this.g = i6;
-        this.h = i7;
-        this.ii = i8;
-        this.jj = i9;
-        this.kk = str;
+        this.b = iArr;
+        this.c = i2;
+        this.d = i3;
+        this.e = f;
+        this.f = str;
+        this.g = num;
+        this.h = str2;
+        this.ii = str3;
+        this.jj = str4;
     }
 
     public final boolean equals(Object obj) {
@@ -38,24 +37,45 @@ public final class qh {
             return false;
         }
         qh qhVar = (qh) obj;
-        return this.a == qhVar.a && this.b == qhVar.b && this.c == qhVar.c && this.d == qhVar.d && this.e == qhVar.e && Float.compare(this.f, qhVar.f) == 0 && this.g == qhVar.g && this.h == qhVar.h && this.ii == qhVar.ii && this.jj == qhVar.jj && jq0.b(this.kk, qhVar.kk);
+        return this.a == qhVar.a && yq0.a(this.b, qhVar.b) && this.c == qhVar.c && this.d == qhVar.d && yq0.a(this.e, qhVar.e) && yq0.a(this.f, qhVar.f) && yq0.a(this.g, qhVar.g) && yq0.a(this.h, qhVar.h) && yq0.a(this.ii, qhVar.ii) && yq0.a(this.jj, qhVar.jj);
     }
 
     public final int hashCode() {
-        int iD = in0.d(this.jj, in0.d(this.ii, in0.d(this.h, in0.d(this.g, (Float.hashCode(this.f) + in0.d(this.e, in0.d(this.d, in0.d(this.c, in0.d(this.b, Integer.hashCode(this.a) * 31, 31), 31), 31), 31)) * 31, 31), 31), 31), 31);
-        String str = this.kk;
-        return iD + (str == null ? 0 : str.hashCode());
+        int iD = uj0.d(this.d, uj0.d(this.c, (Arrays.hashCode(this.b) + (Integer.hashCode(this.a) * 31)) * 31, 31), 31);
+        Float f = this.e;
+        int iHashCode = (iD + (f == null ? 0 : f.hashCode())) * 31;
+        String str = this.f;
+        int iHashCode2 = (iHashCode + (str == null ? 0 : str.hashCode())) * 31;
+        Integer num = this.g;
+        int iHashCode3 = (iHashCode2 + (num == null ? 0 : num.hashCode())) * 31;
+        String str2 = this.h;
+        int iHashCode4 = (iHashCode3 + (str2 == null ? 0 : str2.hashCode())) * 29791;
+        String str3 = this.ii;
+        int iHashCode5 = (iHashCode4 + (str3 == null ? 0 : str3.hashCode())) * 31;
+        String str4 = this.jj;
+        return iHashCode5 + (str4 != null ? str4.hashCode() : 0);
     }
 
     public final String toString() {
-        StringBuilder sbRr = in0.rr("PieceSet(id=", this.a, ", whiteFill=", this.b, ", blackFill=");
-        ow1.ww(sbRr, this.c, ", whiteLine=", this.d, ", blackLine=");
-        sbRr.append(this.e);
-        sbRr.append(", lineScale=");
-        sbRr.append(this.f);
-        sbRr.append(", whiteRing=");
-        ow1.ww(sbRr, this.g, ", blackRing=", this.h, ", whiteCrown=");
-        ow1.ww(sbRr, this.ii, ", blackCrown=", this.jj, ", art=");
-        return ow1.rr(sbRr, this.kk, ")");
+        String string = Arrays.toString(this.b);
+        StringBuilder sb = new StringBuilder("BoardImageMeta(boardSize=");
+        sb.append(this.a);
+        sb.append(", board=");
+        sb.append(string);
+        sb.append(", cropWidth=");
+        fy1.uu(sb, this.c, ", cropHeight=", this.d, ", minConfidence=");
+        sb.append(this.e);
+        sb.append(", squares=");
+        sb.append(this.f);
+        sb.append(", unsure=");
+        sb.append(this.g);
+        sb.append(", source=");
+        sb.append(this.h);
+        sb.append(", theme=null, pieceSet=null, fen=");
+        sb.append(this.ii);
+        sb.append(", orientation=");
+        sb.append(this.jj);
+        sb.append(")");
+        return sb.toString();
     }
 }

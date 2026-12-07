@@ -1,101 +1,196 @@
-.class public final Lg50;
+.class public abstract synthetic Lg50;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Ljava/util/concurrent/ThreadFactory;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# instance fields
-.field public final a:Ljava/util/concurrent/atomic/AtomicInteger;
+# static fields
+.field public static final synthetic a:[I
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 2
+.method static constructor <clinit>()V
+    .locals 3
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-static {}, Lau0;->values()[Lau0;
 
     .line 2
     .line 3
     .line 4
-    new-instance v0, Ljava/util/concurrent/atomic/AtomicInteger;
+    move-result-object v0
 
     .line 5
+    array-length v0, v0
+
     .line 6
-    const/4 v1, 0x0
-
-    .line 7
-    invoke-direct {v0, v1}, Ljava/util/concurrent/atomic/AtomicInteger;-><init>(I)V
-
-    .line 8
-    .line 9
-    .line 10
-    iput-object v0, p0, Lg50;->a:Ljava/util/concurrent/atomic/AtomicInteger;
-
-    .line 11
-    .line 12
-    return-void
-.end method
-
-
-# virtual methods
-.method public final newThread(Ljava/lang/Runnable;)Ljava/lang/Thread;
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/Thread;
-
-    .line 2
-    .line 3
-    invoke-direct {v0, p1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
-
-    .line 4
-    .line 5
-    .line 6
-    new-instance p1, Ljava/lang/StringBuilder;
+    new-array v0, v0, [I
 
     .line 7
     .line 8
-    const-string v1, "arch_disk_io_"
+    :try_start_0
+    sget-object v1, Lau0;->ON_CREATE:Lau0;
 
     .line 9
     .line 10
-    invoke-direct {p1, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
     .line 11
     .line 12
     .line 13
-    iget-object p0, p0, Lg50;->a:Ljava/util/concurrent/atomic/AtomicInteger;
+    move-result v1
 
     .line 14
+    const/4 v2, 0x1
+
     .line 15
-    invoke-virtual {p0}, Ljava/util/concurrent/atomic/AtomicInteger;->getAndIncrement()I
+    aput v2, v0, v1
+    :try_end_0
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 16
     .line 17
-    .line 18
-    move-result p0
+    :catch_0
+    :try_start_1
+    sget-object v1, Lau0;->ON_START:Lau0;
 
+    .line 18
     .line 19
-    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
     .line 20
     .line 21
     .line 22
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result v1
 
     .line 23
-    .line 24
-    .line 25
-    move-result-object p0
+    const/4 v2, 0x2
 
+    .line 24
+    aput v2, v0, v1
+    :try_end_1
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
+
+    .line 25
     .line 26
-    invoke-virtual {v0, p0}, Ljava/lang/Thread;->setName(Ljava/lang/String;)V
+    :catch_1
+    :try_start_2
+    sget-object v1, Lau0;->ON_RESUME:Lau0;
 
     .line 27
     .line 28
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
     .line 29
-    return-object v0
+    .line 30
+    .line 31
+    move-result v1
+
+    .line 32
+    const/4 v2, 0x3
+
+    .line 33
+    aput v2, v0, v1
+    :try_end_2
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
+
+    .line 34
+    .line 35
+    :catch_2
+    :try_start_3
+    sget-object v1, Lau0;->ON_PAUSE:Lau0;
+
+    .line 36
+    .line 37
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 38
+    .line 39
+    .line 40
+    move-result v1
+
+    .line 41
+    const/4 v2, 0x4
+
+    .line 42
+    aput v2, v0, v1
+    :try_end_3
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_3 .. :try_end_3} :catch_3
+
+    .line 43
+    .line 44
+    :catch_3
+    :try_start_4
+    sget-object v1, Lau0;->ON_STOP:Lau0;
+
+    .line 45
+    .line 46
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 47
+    .line 48
+    .line 49
+    move-result v1
+
+    .line 50
+    const/4 v2, 0x5
+
+    .line 51
+    aput v2, v0, v1
+    :try_end_4
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_4 .. :try_end_4} :catch_4
+
+    .line 52
+    .line 53
+    :catch_4
+    :try_start_5
+    sget-object v1, Lau0;->ON_DESTROY:Lau0;
+
+    .line 54
+    .line 55
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 56
+    .line 57
+    .line 58
+    move-result v1
+
+    .line 59
+    const/4 v2, 0x6
+
+    .line 60
+    aput v2, v0, v1
+    :try_end_5
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_5 .. :try_end_5} :catch_5
+
+    .line 61
+    .line 62
+    :catch_5
+    :try_start_6
+    sget-object v1, Lau0;->ON_ANY:Lau0;
+
+    .line 63
+    .line 64
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 65
+    .line 66
+    .line 67
+    move-result v1
+
+    .line 68
+    const/4 v2, 0x7
+
+    .line 69
+    aput v2, v0, v1
+    :try_end_6
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_6 .. :try_end_6} :catch_6
+
+    .line 70
+    .line 71
+    :catch_6
+    sput-object v0, Lg50;->a:[I
+
+    .line 72
+    .line 73
+    return-void
 .end method

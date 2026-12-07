@@ -1,81 +1,94 @@
 package defpackage;
 
-import android.view.View;
-import android.widget.LinearLayout;
-import android.widget.Spinner;
+import android.widget.HorizontalScrollView;
 import android.widget.TextView;
-import com.google.android.material.switchmaterial.SwitchMaterial;
-import java.util.LinkedHashMap;
+import com.aero.khod.R;
+import java.util.concurrent.TimeUnit;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class ca1 implements fk0 {
-    public final /* synthetic */ byte c = 1;
-    public final /* synthetic */ ko1 d;
-    public final /* synthetic */ LinearLayout e;
-    public final /* synthetic */ Spinner f;
-    public final /* synthetic */ View g;
-    public final /* synthetic */ LinearLayout h;
-    public final /* synthetic */ LinkedHashMap ii;
-    public final /* synthetic */ TextView jj;
-    public final /* synthetic */ xb1 kk;
-    public final /* synthetic */ SwitchMaterial ll;
-    public final /* synthetic */ TextView mm;
-    public final /* synthetic */ mo1 nn;
-    public final /* synthetic */ SwitchMaterial oo;
-    public final /* synthetic */ Spinner pp;
+public final /* synthetic */ class ca1 implements Runnable {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ bd1 d;
 
-    public /* synthetic */ ca1(ko1 ko1Var, LinearLayout linearLayout, Spinner spinner, View view, LinearLayout linearLayout2, LinkedHashMap linkedHashMap, TextView textView, xb1 xb1Var, SwitchMaterial switchMaterial, TextView textView2, mo1 mo1Var, SwitchMaterial switchMaterial2, Spinner spinner2) {
-        this.d = ko1Var;
-        this.e = linearLayout;
-        this.f = spinner;
-        this.g = view;
-        this.h = linearLayout2;
-        this.ii = linkedHashMap;
-        this.jj = textView;
-        this.kk = xb1Var;
-        this.ll = switchMaterial;
-        this.mm = textView2;
-        this.nn = mo1Var;
-        this.oo = switchMaterial2;
-        this.pp = spinner2;
+    public /* synthetic */ ca1(bd1 bd1Var, byte b) {
+        this.c = b;
+        this.d = bd1Var;
     }
 
-    @Override // defpackage.fk0
-    public final Object h(Object obj) {
+    @Override // java.lang.Runnable
+    public final void run() throws Throwable {
         byte b = this.c;
-        da2 da2Var = da2.a;
+        bd1 bd1Var = this.d;
         switch (b) {
             case 0:
-                String str = (String) obj;
-                str.getClass();
-                mo1 mo1Var = this.nn;
-                mo1Var.c = str;
-                xb1.i1(this.e, this.f, this.g, this.h, this.ii, this.jj, this.kk, this.ll, this.mm, mo1Var, this.oo, this.pp, this.d);
-                break;
+                l4 l4Var = bd1Var.a;
+                if (l4Var.isDestroyed() || l4Var.isFinishing()) {
+                    return;
+                }
+                bd1Var.Y(R.string.native_save_failed);
+                return;
+            case 1:
+                try {
+                    bd1Var.f1.awaitTermination(8L, TimeUnit.SECONDS);
+                    break;
+                } catch (Throwable unused) {
+                }
+                try {
+                    ((q2) bd1Var.e3.a()).b();
+                    break;
+                } catch (Throwable unused2) {
+                }
+                try {
+                    bd1Var.b3().c.mm();
+                    return;
+                } catch (Throwable unused3) {
+                    return;
+                }
+            case 2:
+                TextView textView = bd1Var.c2;
+                if (textView == null) {
+                    yq0.d2("successBanner");
+                    throw null;
+                }
+                textView.setVisibility(8);
+                TextView textView2 = bd1Var.c2;
+                if (textView2 != null) {
+                    textView2.setAlpha(1.0f);
+                    return;
+                } else {
+                    yq0.d2("successBanner");
+                    throw null;
+                }
+            case 3:
+                bd1Var.f2(new mz0((byte) 5));
+                return;
+            case 4:
+                HorizontalScrollView horizontalScrollView = bd1Var.zz;
+                if (horizontalScrollView != null) {
+                    horizontalScrollView.fullScroll(66);
+                    return;
+                } else {
+                    yq0.d2("moveScroll");
+                    throw null;
+                }
+            case 5:
+                TextView textView3 = bd1Var.c2;
+                if (textView3 != null) {
+                    textView3.animate().cancel();
+                    TextView textView4 = bd1Var.c2;
+                    if (textView4 != null) {
+                        textView4.animate().alpha(0.0f).setDuration(220L).withEndAction(new ca1(bd1Var, (byte) 2)).start();
+                        return;
+                    } else {
+                        yq0.d2("successBanner");
+                        throw null;
+                    }
+                }
+                return;
             default:
-                int iIntValue = ((Integer) obj).intValue();
-                ko1 ko1Var = this.d;
-                ko1Var.c = iIntValue;
-                xb1.i1(this.e, this.f, this.g, this.h, this.ii, this.jj, this.kk, this.ll, this.mm, this.nn, this.oo, this.pp, ko1Var);
-                break;
+                ic1.setText$lambda$0(bd1Var);
+                return;
         }
-        return da2Var;
-    }
-
-    public /* synthetic */ ca1(mo1 mo1Var, LinearLayout linearLayout, Spinner spinner, View view, LinearLayout linearLayout2, LinkedHashMap linkedHashMap, TextView textView, xb1 xb1Var, SwitchMaterial switchMaterial, TextView textView2, SwitchMaterial switchMaterial2, Spinner spinner2, ko1 ko1Var) {
-        this.nn = mo1Var;
-        this.e = linearLayout;
-        this.f = spinner;
-        this.g = view;
-        this.h = linearLayout2;
-        this.ii = linkedHashMap;
-        this.jj = textView;
-        this.kk = xb1Var;
-        this.ll = switchMaterial;
-        this.mm = textView2;
-        this.oo = switchMaterial2;
-        this.pp = spinner2;
-        this.d = ko1Var;
     }
 }

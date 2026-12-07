@@ -1,17 +1,16 @@
 package defpackage;
 
-import android.graphics.RectF;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ef1 {
-    public final RectF a;
-    public final qq1 b;
+    public final List a;
+    public final List b;
 
-    public ef1(RectF rectF, qq1 qq1Var) {
-        qq1Var.getClass();
-        this.a = rectF;
-        this.b = qq1Var;
+    public ef1(List list, List list2) {
+        this.a = list;
+        this.b = list2;
     }
 
     public final boolean equals(Object obj) {
@@ -22,7 +21,7 @@ public final class ef1 {
             return false;
         }
         ef1 ef1Var = (ef1) obj;
-        return this.a.equals(ef1Var.a) && this.b == ef1Var.b;
+        return this.a.equals(ef1Var.a) && this.b.equals(ef1Var.b);
     }
 
     public final int hashCode() {
@@ -30,6 +29,6 @@ public final class ef1 {
     }
 
     public final String toString() {
-        return "RiskCell(cell=" + this.a + ", kind=" + this.b + ")";
+        return "OpportunityNotice(loose=" + this.a + ", captures=" + this.b + ")";
     }
 }

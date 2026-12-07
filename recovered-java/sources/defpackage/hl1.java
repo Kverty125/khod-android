@@ -1,39 +1,38 @@
 package defpackage;
 
-import java.util.ArrayList;
-import java.util.Iterator;
-import java.util.Set;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class hl1 {
-    public final String a;
-    public final String b;
-    public final ArrayList c;
-    public final int d;
-    public final Set e;
+public final class hl1 extends km2 {
+    public final fl1 g;
+    public final long h;
 
-    public hl1(String str, String str2, ArrayList arrayList, int i, Set set) {
-        str.getClass();
-        str2.getClass();
-        this.a = str;
-        this.b = str2;
-        this.c = arrayList;
-        this.d = i;
-        this.e = set;
+    public hl1(fl1 fl1Var, long j) {
+        fl1Var.getClass();
+        this.g = fl1Var;
+        this.h = j;
     }
 
-    public final Integer a() {
-        Set set = this.e;
-        if (set.isEmpty()) {
-            return null;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        Iterator it = set.iterator();
-        while (it.hasNext()) {
-            if (uy1.be((String) it.next(), "mateIn")) {
-                return Integer.valueOf(this.c.size() / 2);
-            }
+        if (!(obj instanceof hl1)) {
+            return false;
         }
-        return null;
+        hl1 hl1Var = (hl1) obj;
+        return this.g == hl1Var.g && this.h == hl1Var.h;
+    }
+
+    public final int hashCode() {
+        return Long.hashCode(this.h) + (this.g.hashCode() * 31);
+    }
+
+    @Override // defpackage.km2
+    public final long mm() {
+        return this.h;
+    }
+
+    public final String toString() {
+        return "Rejected(reason=" + this.g + ", nodes=" + this.h + ")";
     }
 }

@@ -1,12 +1,12 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
-/* JADX INFO: loaded from: classes.dex */
-public final class l81 extends ji2 {
-    public final byte[] b;
+import android.app.Notification;
+import android.graphics.drawable.Icon;
 
-    public l81(Object obj) {
-        super("com.google.android.gms.dynamic.IObjectWrapper", (byte) 3);
-        this.b = (byte[]) obj;
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class l81 {
+    public static void a(Notification.BigPictureStyle bigPictureStyle, Icon icon) {
+        bigPictureStyle.bigLargeIcon(icon);
     }
 }

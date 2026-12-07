@@ -1,52 +1,38 @@
 package defpackage;
 
-import java.util.Iterator;
+import android.view.View;
+import android.widget.LinearLayout;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class cq0 implements Iterator, nr0 {
-    public final int c;
-    public final int d;
-    public boolean e;
-    public int f;
+public final /* synthetic */ class cq0 implements View.OnLongClickListener {
+    public final /* synthetic */ byte a;
+    public final /* synthetic */ LinearLayout b;
+    public final /* synthetic */ CharSequence c;
 
-    public cq0(int i, int i2, int i3) {
-        this.c = i3;
-        this.d = i2;
-        boolean z = false;
-        if (i3 <= 0 ? i >= i2 : i <= i2) {
-            z = true;
+    public /* synthetic */ cq0(LinearLayout linearLayout, CharSequence charSequence, byte b) {
+        this.a = b;
+        this.b = linearLayout;
+        this.c = charSequence;
+    }
+
+    @Override // android.view.View.OnLongClickListener
+    public final boolean onLongClick(View view) {
+        byte b = this.a;
+        CharSequence charSequence = this.c;
+        LinearLayout linearLayout = this.b;
+        switch (b) {
+            case 0:
+                View childAt = linearLayout.getChildAt(1);
+                childAt.getClass();
+                jk2.g2(childAt, charSequence);
+                break;
+            default:
+                View childAt2 = linearLayout.getChildAt(linearLayout.getChildCount() - 1);
+                childAt2.getClass();
+                jk2.g2(childAt2, charSequence);
+                break;
         }
-        this.e = z;
-        this.f = z ? i : i2;
-    }
-
-    @Override // java.util.Iterator
-    public final boolean hasNext() {
-        return this.e;
-    }
-
-    @Override // java.util.Iterator
-    public final /* bridge */ /* synthetic */ Object next() {
-        return Integer.valueOf(nextInt());
-    }
-
-    public final int nextInt() {
-        int i = this.f;
-        if (i != this.d) {
-            this.f = this.c + i;
-            return i;
-        }
-        if (this.e) {
-            this.e = false;
-            return i;
-        }
-        e40.kk();
-        return 0;
-    }
-
-    @Override // java.util.Iterator
-    public final void remove() {
-        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+        return true;
     }
 }

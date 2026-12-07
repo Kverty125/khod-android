@@ -1,116 +1,69 @@
 package defpackage;
 
-import android.content.ContentResolver;
-import android.content.Context;
-import android.content.res.Resources;
-import android.graphics.Typeface;
-import android.graphics.fonts.Font;
-import android.graphics.fonts.FontFamily;
-import android.graphics.fonts.FontStyle;
-import android.os.ParcelFileDescriptor;
-import java.io.IOException;
-import java.util.List;
+import com.chess.assistant.play.TrainingActivity;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class j92 extends f92 {
-    public static Font h0(FontFamily fontFamily, int i) {
-        FontStyle fontStyle = new FontStyle((i & 1) != 0 ? 700 : 400, (i & 2) != 0 ? 1 : 0);
-        Font font = fontFamily.getFont(0);
-        int iH2 = h2(fontStyle, font.getStyle());
-        for (int i2 = 1; i2 < fontFamily.getSize(); i2++) {
-            Font font2 = fontFamily.getFont(i2);
-            int iH3 = h2(fontStyle, font2.getStyle());
-            if (iH3 < iH2) {
-                font = font2;
-                iH2 = iH3;
-            }
-        }
-        return font;
+public final /* synthetic */ class j92 implements gk0 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ TrainingActivity d;
+
+    public /* synthetic */ j92(TrainingActivity trainingActivity, byte b) {
+        this.c = b;
+        this.d = trainingActivity;
     }
 
-    public static FontFamily h1(uh0[] uh0VarArr, ContentResolver contentResolver) {
-        FontFamily.Builder builder = null;
-        for (uh0 uh0Var : uh0VarArr) {
-            try {
-                ParcelFileDescriptor parcelFileDescriptorOpenFileDescriptor = contentResolver.openFileDescriptor(uh0Var.a, "r", null);
-                if (parcelFileDescriptorOpenFileDescriptor == null) {
-                    if (parcelFileDescriptorOpenFileDescriptor != null) {
-                    }
-                } else {
-                    try {
-                        Font fontBuild = new Font.Builder(parcelFileDescriptorOpenFileDescriptor).setWeight(uh0Var.c).setSlant(uh0Var.d ? 1 : 0).setTtcIndex(uh0Var.b).build();
-                        if (builder == null) {
-                            builder = new FontFamily.Builder(fontBuild);
-                        } else {
-                            builder.addFont(fontBuild);
-                        }
-                    } catch (Throwable th) {
-                        try {
-                            parcelFileDescriptorOpenFileDescriptor.close();
-                        } catch (Throwable th2) {
-                            th.addSuppressed(th2);
-                        }
-                        throw th;
-                    }
-                }
-                parcelFileDescriptorOpenFileDescriptor.close();
-            } catch (IOException unused) {
-            }
-        }
-        if (builder == null) {
-            return null;
-        }
-        return builder.build();
-    }
-
-    public static int h2(FontStyle fontStyle, FontStyle fontStyle2) {
-        return (Math.abs(fontStyle.getWeight() - fontStyle2.getWeight()) / 100) + (fontStyle.getSlant() == fontStyle2.getSlant() ? 0 : 2);
-    }
-
-    @Override // defpackage.f92
-    public final Typeface nn(Context context, rh0 rh0Var, Resources resources, int i) {
-        try {
-            FontFamily.Builder builder = null;
-            for (sh0 sh0Var : rh0Var.a) {
-                try {
-                    Font fontBuild = new Font.Builder(resources, sh0Var.f).setWeight(sh0Var.b).setSlant(sh0Var.c ? 1 : 0).setTtcIndex(sh0Var.e).setFontVariationSettings(sh0Var.d).build();
-                    if (builder == null) {
-                        builder = new FontFamily.Builder(fontBuild);
-                    } else {
-                        builder.addFont(fontBuild);
-                    }
-                } catch (IOException unused) {
-                }
-            }
-            if (builder == null) {
-                return null;
-            }
-            FontFamily fontFamilyBuild = builder.build();
-            return new Typeface.CustomFallbackBuilder(fontFamilyBuild).setStyle(h0(fontFamilyBuild, i).getStyle()).build();
-        } catch (Exception unused2) {
-            return null;
-        }
-    }
-
-    @Override // defpackage.f92
-    public final Typeface pp(Context context, List list, int i) {
-        ContentResolver contentResolver = context.getContentResolver();
-        try {
-            FontFamily fontFamilyH1 = h1((uh0[]) list.get(0), contentResolver);
-            if (fontFamilyH1 == null) {
-                return null;
-            }
-            Typeface.CustomFallbackBuilder customFallbackBuilder = new Typeface.CustomFallbackBuilder(fontFamilyH1);
-            for (int i2 = 1; i2 < list.size(); i2++) {
-                FontFamily fontFamilyH2 = h1((uh0[]) list.get(i2), contentResolver);
-                if (fontFamilyH2 != null) {
-                    customFallbackBuilder.addCustomFallback(fontFamilyH2);
-                }
-            }
-            return customFallbackBuilder.setStyle(h0(fontFamilyH1, i).getStyle()).build();
-        } catch (Exception unused) {
-            return null;
-        }
+    /* JADX WARN: Code duplicated, block: B:144:0x008b A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:147:0x0056 A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:35:0x0085  */
+    /* JADX WARN: Code duplicated, block: B:36:0x0088  */
+    /* JADX WARN: Code duplicated, block: B:61:0x0119  */
+    /* JADX WARN: Code duplicated, block: B:63:0x011d  */
+    /* JADX WARN: Code duplicated, block: B:65:0x012c  */
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Type inference failed for: r10v18 */
+    /* JADX WARN: Type inference failed for: r10v19 */
+    /* JADX WARN: Type inference failed for: r10v20 */
+    /* JADX WARN: Type inference failed for: r10v21 */
+    /* JADX WARN: Type inference failed for: r10v3, types: [int] */
+    /* JADX WARN: Type inference failed for: r10v5, types: [int] */
+    /* JADX WARN: Type inference failed for: r10v6 */
+    /* JADX WARN: Type inference failed for: r10v7, types: [int] */
+    /* JADX WARN: Type inference failed for: r10v8 */
+    /* JADX WARN: Type inference failed for: r10v9, types: [int] */
+    /* JADX WARN: Type inference failed for: r13v0 */
+    /* JADX WARN: Type inference failed for: r13v1, types: [int] */
+    /* JADX WARN: Type inference failed for: r13v3 */
+    /* JADX WARN: Type inference failed for: r14v0 */
+    /* JADX WARN: Type inference failed for: r14v1, types: [int] */
+    /* JADX WARN: Type inference failed for: r14v6, types: [java.lang.Object[], java.lang.String[]] */
+    /* JADX WARN: Type inference failed for: r14v7 */
+    /* JADX WARN: Type inference failed for: r15v2 */
+    /* JADX WARN: Type inference failed for: r15v4, types: [int] */
+    /* JADX WARN: Type inference failed for: r15v5 */
+    /* JADX WARN: Type inference failed for: r9v4, types: [java.util.ArrayList] */
+    /*  JADX ERROR: JadxRuntimeException in pass: IfRegionVisitor
+        jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r11v9 java.lang.Object, still in use, count: 2, list:
+          (r11v9 java.lang.Object) from 0x0081: PHI (r11 I:??) = (r11v6 java.lang.Object), (r11v9 java.lang.Object) binds: [B:32:0x0080, B:150:0x0081] A[DONT_GENERATE, DONT_INLINE]
+          (r11v9 java.lang.Object) from 0x0075: CHECK_CAST (lw0) (r11v9 java.lang.Object)
+            at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
+            at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
+            at jadx.core.utils.InsnRemover.unbindInsn(InsnRemover.java:93)
+            at jadx.core.dex.visitors.regions.TernaryMod.makeTernaryInsn(TernaryMod.java:132)
+            at jadx.core.dex.visitors.regions.TernaryMod.processRegion(TernaryMod.java:67)
+            at jadx.core.dex.visitors.regions.TernaryMod.enterRegion(TernaryMod.java:50)
+            at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverseInternal(DepthRegionTraversal.java:96)
+            at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverse(DepthRegionTraversal.java:27)
+            at jadx.core.dex.visitors.regions.TernaryMod.process(TernaryMod.java:36)
+            at jadx.core.dex.visitors.regions.IfRegionVisitor.process(IfRegionVisitor.java:44)
+            at jadx.core.dex.visitors.regions.IfRegionVisitor.visit(IfRegionVisitor.java:30)
+        */
+    @Override // defpackage.gk0
+    public final java.lang.Object a() {
+        /*
+            Method dump skipped, instruction units count: 786
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.j92.a():java.lang.Object");
     }
 }

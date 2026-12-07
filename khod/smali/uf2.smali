@@ -1,37 +1,35 @@
 .class public abstract Luf2;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-
-# instance fields
-.field public final a:Ljava/util/UUID;
-
-.field public final b:Lwf2;
-
-.field public final c:Ljava/util/LinkedHashSet;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/UUID;Lwf2;Ljava/util/LinkedHashSet;)V
+.method public static a(Landroid/view/Window$Callback;Landroid/view/SearchEvent;)Z
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-interface {p0, p1}, Landroid/view/Window$Callback;->onSearchRequested(Landroid/view/SearchEvent;)Z
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Luf2;->a:Ljava/util/UUID;
+    move-result p0
 
     .line 5
-    .line 6
-    iput-object p2, p0, Luf2;->b:Lwf2;
+    return p0
+.end method
 
-    .line 7
-    .line 8
-    iput-object p3, p0, Luf2;->c:Ljava/util/LinkedHashSet;
+.method public static b(Landroid/view/Window$Callback;Landroid/view/ActionMode$Callback;I)Landroid/view/ActionMode;
+    .locals 0
 
-    .line 9
-    .line 10
-    return-void
+    .line 1
+    invoke-interface {p0, p1, p2}, Landroid/view/Window$Callback;->onWindowStartingActionMode(Landroid/view/ActionMode$Callback;I)Landroid/view/ActionMode;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
 .end method

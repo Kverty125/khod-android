@@ -1,241 +1,29 @@
-.class public abstract Ldd0;
-.super Li20;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final Ldd0;
+.super Lgn2;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # static fields
-.field public static final synthetic h:I
+.field public static final g:Ldd0;
 
 
-# instance fields
-.field public e:J
-
-.field public f:Z
-
-.field public g:Lq8;
-
-
-# virtual methods
-.method public final pp(Z)V
-    .locals 4
-
-    .line 1
-    iget-wide v0, p0, Ldd0;->e:J
-
-    .line 2
-    .line 3
-    if-eqz p1, :cond_0
-
-    .line 4
-    .line 5
-    const-wide v2, 0x100000000L
-
-    .line 6
-    .line 7
-    .line 8
-    .line 9
-    .line 10
-    goto :goto_0
-
-    .line 11
-    :cond_0
-    const-wide/16 v2, 0x1
-
-    .line 12
-    .line 13
-    :goto_0
-    sub-long/2addr v0, v2
-
-    .line 14
-    iput-wide v0, p0, Ldd0;->e:J
-
-    .line 15
-    .line 16
-    const-wide/16 v2, 0x0
-
-    .line 17
-    .line 18
-    cmp-long p1, v0, v2
-
-    .line 19
-    .line 20
-    if-gtz p1, :cond_1
-
-    .line 21
-    .line 22
-    iget-boolean p1, p0, Ldd0;->f:Z
-
-    .line 23
-    .line 24
-    if-eqz p1, :cond_1
-
-    .line 25
-    .line 26
-    invoke-virtual {p0}, Ldd0;->shutdown()V
-
-    .line 27
-    .line 28
-    .line 29
-    :cond_1
-    return-void
-.end method
-
-.method public final qq(Lp60;)V
+# direct methods
+.method static constructor <clinit>()V
     .locals 1
 
     .line 1
-    iget-object v0, p0, Ldd0;->g:Lq8;
+    new-instance v0, Ldd0;
 
     .line 2
     .line 3
-    if-nez v0, :cond_0
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    new-instance v0, Lq8;
-
     .line 6
+    sput-object v0, Ldd0;->g:Ldd0;
+
     .line 7
-    invoke-direct {v0}, Lq8;-><init>()V
-
     .line 8
-    .line 9
-    .line 10
-    iput-object v0, p0, Ldd0;->g:Lq8;
-
-    .line 11
-    .line 12
-    :cond_0
-    invoke-virtual {v0, p1}, Lq8;->addLast(Ljava/lang/Object;)V
-
-    .line 13
-    .line 14
-    .line 15
     return-void
-.end method
-
-.method public final rr(Z)V
-    .locals 4
-
-    .line 1
-    iget-wide v0, p0, Ldd0;->e:J
-
-    .line 2
-    .line 3
-    if-eqz p1, :cond_0
-
-    .line 4
-    .line 5
-    const-wide v2, 0x100000000L
-
-    .line 6
-    .line 7
-    .line 8
-    .line 9
-    .line 10
-    goto :goto_0
-
-    .line 11
-    :cond_0
-    const-wide/16 v2, 0x1
-
-    .line 12
-    .line 13
-    :goto_0
-    add-long/2addr v2, v0
-
-    .line 14
-    iput-wide v2, p0, Ldd0;->e:J
-
-    .line 15
-    .line 16
-    if-nez p1, :cond_1
-
-    .line 17
-    .line 18
-    const/4 p1, 0x1
-
-    .line 19
-    iput-boolean p1, p0, Ldd0;->f:Z
-
-    .line 20
-    .line 21
-    :cond_1
-    return-void
-.end method
-
-.method public abstract shutdown()V
-.end method
-
-.method public abstract ss()J
-.end method
-
-.method public final tt()Z
-    .locals 2
-
-    .line 1
-    iget-object p0, p0, Ldd0;->g:Lq8;
-
-    .line 2
-    .line 3
-    const/4 v0, 0x0
-
-    .line 4
-    if-nez p0, :cond_0
-
-    .line 5
-    .line 6
-    return v0
-
-    .line 7
-    :cond_0
-    invoke-virtual {p0}, Lq8;->isEmpty()Z
-
-    .line 8
-    .line 9
-    .line 10
-    move-result v1
-
-    .line 11
-    if-eqz v1, :cond_1
-
-    .line 12
-    .line 13
-    const/4 p0, 0x0
-
-    .line 14
-    goto :goto_0
-
-    .line 15
-    :cond_1
-    invoke-virtual {p0}, Lq8;->removeFirst()Ljava/lang/Object;
-
-    .line 16
-    .line 17
-    .line 18
-    move-result-object p0
-
-    .line 19
-    :goto_0
-    check-cast p0, Lp60;
-
-    .line 20
-    .line 21
-    if-nez p0, :cond_2
-
-    .line 22
-    .line 23
-    return v0
-
-    .line 24
-    :cond_2
-    invoke-virtual {p0}, Lp60;->run()V
-
-    .line 25
-    .line 26
-    .line 27
-    const/4 p0, 0x1
-
-    .line 28
-    return p0
 .end method

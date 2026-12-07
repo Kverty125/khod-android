@@ -1,255 +1,280 @@
-.class public final enum Lr31;
-.super Ljava/lang/Enum;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final Lr31;
+.super Lc1;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # static fields
-.field public static final enum c:Lr31;
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lr31;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-.field public static final enum d:Lr31;
 
-.field public static final enum e:Lr31;
+# instance fields
+.field public final c:I
 
-.field public static final enum f:Lr31;
+.field public final d:I
 
-.field public static final enum g:Lr31;
+.field public final e:I
 
-.field public static final enum h:Lr31;
+.field public final f:J
 
-.field public static final enum ii:Lr31;
+.field public final g:J
 
-.field public static final enum jj:Lr31;
+.field public final h:Ljava/lang/String;
 
-.field public static final synthetic kk:[Lr31;
+.field public final ii:Ljava/lang/String;
+
+.field public final jj:I
+
+.field public final kk:I
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 10
+    .locals 2
 
     .line 1
-    new-instance v0, Lr31;
+    new-instance v0, Ln0;
 
     .line 2
     .line 3
-    const-string v1, "FORK"
+    const/16 v1, 0xf
 
     .line 4
     .line 5
-    const/4 v2, 0x0
+    invoke-direct {v0, v1}, Ln0;-><init>(B)V
 
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    .line 7
+    .line 8
+    sput-object v0, Lr31;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+.method public constructor <init>(IIIJJLjava/lang/String;Ljava/lang/String;II)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput p1, p0, Lr31;->c:I
+
+    .line 5
+    .line 6
+    iput p2, p0, Lr31;->d:I
 
     .line 7
     .line 8
+    iput p3, p0, Lr31;->e:I
+
     .line 9
-    sput-object v0, Lr31;->c:Lr31;
-
     .line 10
+    iput-wide p4, p0, Lr31;->f:J
+
     .line 11
-    new-instance v1, Lr31;
-
     .line 12
+    iput-wide p6, p0, Lr31;->g:J
+
     .line 13
-    const-string v2, "PIN_KING"
-
     .line 14
-    .line 15
-    const/4 v3, 0x1
+    iput-object p8, p0, Lr31;->h:Ljava/lang/String;
 
+    .line 15
     .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    iput-object p9, p0, Lr31;->ii:Ljava/lang/String;
 
     .line 17
     .line 18
-    .line 19
-    sput-object v1, Lr31;->d:Lr31;
+    iput p10, p0, Lr31;->jj:I
 
+    .line 19
+    .line 20
+    iput p11, p0, Lr31;->kk:I
+
+    .line 21
+    .line 22
+    return-void
+.end method
+
+
+# virtual methods
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 4
+
+    .line 1
+    const/16 p2, 0x4f45
+
+    .line 2
+    .line 3
+    invoke-static {p1, p2}, Lwr;->g3(Landroid/os/Parcel;I)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p2
+
+    .line 7
+    const/4 v0, 0x1
+
+    .line 8
+    const/4 v1, 0x4
+
+    .line 9
+    invoke-static {p1, v0, v1}, Lwr;->g2(Landroid/os/Parcel;II)V
+
+    .line 10
+    .line 11
+    .line 12
+    iget v0, p0, Lr31;->c:I
+
+    .line 13
+    .line 14
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 15
+    .line 16
+    .line 17
+    const/4 v0, 0x2
+
+    .line 18
+    invoke-static {p1, v0, v1}, Lwr;->g2(Landroid/os/Parcel;II)V
+
+    .line 19
     .line 20
     .line 21
-    new-instance v2, Lr31;
+    iget v0, p0, Lr31;->d:I
 
     .line 22
     .line 23
-    const-string v3, "PIN_QUEEN"
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
 
     .line 24
     .line 25
-    const/4 v4, 0x2
-
     .line 26
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    const/4 v0, 0x3
 
     .line 27
+    invoke-static {p1, v0, v1}, Lwr;->g2(Landroid/os/Parcel;II)V
+
     .line 28
     .line 29
-    sput-object v2, Lr31;->e:Lr31;
-
     .line 30
+    iget v0, p0, Lr31;->e:I
+
     .line 31
-    new-instance v3, Lr31;
-
     .line 32
-    .line 33
-    const-string v4, "SKEWER"
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
 
+    .line 33
     .line 34
     .line 35
-    const/4 v5, 0x3
+    const/16 v0, 0x8
 
     .line 36
-    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 37
+    invoke-static {p1, v1, v0}, Lwr;->g2(Landroid/os/Parcel;II)V
+
     .line 38
     .line 39
-    sput-object v3, Lr31;->f:Lr31;
-
     .line 40
+    iget-wide v2, p0, Lr31;->f:J
+
     .line 41
-    new-instance v4, Lr31;
-
     .line 42
-    .line 43
-    const-string v5, "DISCOVERED"
+    invoke-virtual {p1, v2, v3}, Landroid/os/Parcel;->writeLong(J)V
 
+    .line 43
     .line 44
     .line 45
-    const/4 v6, 0x4
+    const/4 v2, 0x5
 
     .line 46
-    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    invoke-static {p1, v2, v0}, Lwr;->g2(Landroid/os/Parcel;II)V
 
     .line 47
     .line 48
     .line 49
-    sput-object v4, Lr31;->g:Lr31;
+    iget-wide v2, p0, Lr31;->g:J
 
     .line 50
     .line 51
-    new-instance v5, Lr31;
+    invoke-virtual {p1, v2, v3}, Landroid/os/Parcel;->writeLong(J)V
 
     .line 52
     .line 53
-    const-string v6, "MATE"
-
     .line 54
+    const/4 v2, 0x6
+
     .line 55
-    const/4 v7, 0x5
+    iget-object v3, p0, Lr31;->h:Ljava/lang/String;
 
     .line 56
-    invoke-direct {v5, v6, v7}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 57
+    invoke-static {p1, v2, v3}, Lwr;->f2(Landroid/os/Parcel;ILjava/lang/String;)V
+
     .line 58
     .line 59
-    sput-object v5, Lr31;->h:Lr31;
-
     .line 60
+    const/4 v2, 0x7
+
     .line 61
-    new-instance v6, Lr31;
+    iget-object v3, p0, Lr31;->ii:Ljava/lang/String;
 
     .line 62
     .line 63
-    const-string v7, "BACK_RANK_MATE"
+    invoke-static {p1, v2, v3}, Lwr;->f2(Landroid/os/Parcel;ILjava/lang/String;)V
 
     .line 64
     .line 65
-    const/4 v8, 0x6
-
     .line 66
-    invoke-direct {v6, v7, v8}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    invoke-static {p1, v0, v1}, Lwr;->g2(Landroid/os/Parcel;II)V
 
     .line 67
     .line 68
     .line 69
-    sput-object v6, Lr31;->ii:Lr31;
+    iget v0, p0, Lr31;->jj:I
 
     .line 70
     .line 71
-    new-instance v7, Lr31;
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
 
     .line 72
     .line 73
-    const-string v8, "WINS_MATERIAL"
-
     .line 74
-    .line 75
-    const/4 v9, 0x7
+    const/16 v0, 0x9
 
+    .line 75
     .line 76
-    invoke-direct {v7, v8, v9}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    invoke-static {p1, v0, v1}, Lwr;->g2(Landroid/os/Parcel;II)V
 
     .line 77
     .line 78
     .line 79
-    sput-object v7, Lr31;->jj:Lr31;
+    iget p0, p0, Lr31;->kk:I
 
     .line 80
     .line 81
-    filled-new-array/range {v0 .. v7}, [Lr31;
+    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
 
     .line 82
     .line 83
     .line 84
-    move-result-object v0
+    invoke-static {p1, p2}, Lwr;->h2(Landroid/os/Parcel;I)V
 
     .line 85
-    sput-object v0, Lr31;->kk:[Lr31;
-
     .line 86
     .line 87
-    invoke-static {v0}, Loy;->ll([Ljava/lang/Enum;)Lvc0;
-
-    .line 88
-    .line 89
-    .line 90
     return-void
-.end method
-
-.method public static valueOf(Ljava/lang/String;)Lr31;
-    .locals 1
-
-    .line 1
-    const-class v0, Lr31;
-
-    .line 2
-    .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    check-cast p0, Lr31;
-
-    .line 8
-    .line 9
-    return-object p0
-.end method
-
-.method public static values()[Lr31;
-    .locals 1
-
-    .line 1
-    sget-object v0, Lr31;->kk:[Lr31;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    check-cast v0, [Lr31;
-
-    .line 8
-    .line 9
-    return-object v0
 .end method

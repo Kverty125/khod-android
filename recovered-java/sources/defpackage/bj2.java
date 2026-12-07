@@ -1,41 +1,9 @@
 package defpackage;
 
-import java.util.Set;
+import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class bj2 {
-    public final String a;
-    public final Set b;
-
-    public bj2(String str, Set set) {
-        this.a = str;
-        this.b = set;
-    }
-
-    public final boolean equals(Object obj) {
-        if (obj == this) {
-            return true;
-        }
-        if (obj instanceof bj2) {
-            bj2 bj2Var = (bj2) obj;
-            String str = bj2Var.a;
-            String str2 = this.a;
-            if (str2 != null ? str2.equals(str) : str == null) {
-                if (this.b.equals(bj2Var.b)) {
-                    return true;
-                }
-            }
-        }
-        return false;
-    }
-
-    public final int hashCode() {
-        String str = this.a;
-        return (((str == null ? 0 : str.hashCode()) ^ 1000003) * 1000003) ^ this.b.hashCode();
-    }
-
-    public final String toString() {
-        return "StandardIntegrityTokenRequest{requestHash=" + this.a + ", verdictOptOut=" + this.b.toString() + "}";
-    }
+public abstract class bj2 {
+    public static final Map a = x01.h1(new yg1("aggressive", uy.h3(new dj2("agr_roques", r40.b3("OPPOSITE_CASTLING"), uy.h3("ATTACK_CONTAINED", "STORM_STARTED", "FILE_OPEN_AT_KING", "HEAVY_ON_KING_FILE")), new dj2("agr_fechado", r40.b3("CLOSED_CENTRE"), uy.h3("STORM_STARTED", "FILE_OPEN_AT_KING", "HEAVY_ON_KING_FILE", "ATTACK_RIPE")), new dj2("agr_reicentro", r40.b3("THEIR_KING_CENTRE"), uy.h3("PAWN_TENSION", "CENTRE_OPENED", "HEAVY_ON_KING_FILE", "ATTACK_RIPE")), new dj2("agr_iqp", r40.b3("IQP_US"), uy.h3("OUTPOST_OCCUPIED", "ATTACK_RIPE", "IQP_ADVANCED")), new dj2("agr_final", r40.b3("ENDGAME"), uy.h3("ROOK_7TH", "KING_ACTIVE", "PASSER_US", "PASSER_ADVANCED")))), new yg1("trapper", uy.h3(new dj2("arm_tensao", r40.b3("OPENING"), uy.h3("DEVELOPED", "CASTLED", "PAWN_TENSION")), new dj2("arm_perpetuo", r40.b3("BEHIND"), uy.h3("WORST_IMPROVED", "FILE_OPEN_AT_KING", "HEAVY_ON_KING_FILE")), new dj2("arm_ruptura", uy.h3("ENDGAME", "BEHIND"), uy.h3("WORST_IMPROVED", "PAWN_TENSION", "PASSER_US", "PASSER_ADVANCED")))), new yg1("defensive", uy.h3(new dj2("def_iqp", r40.b3("IQP_THEM"), uy.h3("IQP_BLOCKADED", "ATTACK_CONTAINED", "PIECES_TRADED", "ENDGAME_REACHED")), new dj2("def_solida", r40.b3("OPENING"), uy.h3("DEVELOPED", "CASTLED", "PAWN_TENSION")), new dj2("def_cadeia", r40.b3("CLOSED_CENTRE"), uy.h3("CASTLED", "PAWN_TENSION", "ATTACK_CONTAINED")), new dj2("def_roques", r40.b3("OPPOSITE_CASTLING"), uy.h3("ATTACK_CONTAINED", "STORM_STARTED", "FILE_OPEN_AT_KING")), new dj2("def_final", uy.h3("ENDGAME", "BEHIND"), uy.h3("KING_ACTIVE", "BLOCKADE", "WORST_IMPROVED")))), new yg1("crazy", uy.h3(new dj2("lou_roques", r40.b3("OPPOSITE_CASTLING"), uy.h3("STORM_STARTED", "FILE_OPEN_AT_KING", "HEAVY_ON_KING_FILE")), new dj2("lou_reicentro", r40.b3("THEIR_KING_CENTRE"), uy.h3("PAWN_TENSION", "CENTRE_OPENED", "HEAVY_ON_KING_FILE")), new dj2("lou_fechado", r40.b3("CLOSED_CENTRE"), uy.h3("PAWN_TENSION", "STORM_STARTED", "FILE_OPEN_AT_KING")), new dj2("lou_gambito", uy.h3("OPENING", "PAWN_DOWN"), uy.h3("DEVELOPED", "CASTLED", "FILE_OPEN_AT_KING", "HEAVY_ON_KING_FILE")), new dj2("lou_final", r40.b3("ENDGAME"), uy.h3("KING_ACTIVE", "PASSER_US", "PASSER_ADVANCED")))), new yg1("trader", uy.h3(new dj2("tro_carlsbad", r40.b3("CARLSBAD"), uy.h3("MINORITY_STARTED", "QUEENS_OFF", "PIECES_TRADED", "ENDGAME_REACHED")), new dj2("tro_iqp", r40.b3("IQP_THEM"), uy.h3("IQP_BLOCKADED", "QUEENS_OFF", "PIECES_TRADED", "ENDGAME_REACHED")), new dj2("tro_vantagem", r40.b3("AHEAD"), uy.h3("QUEENS_OFF", "PIECES_TRADED", "ENDGAME_REACHED", "PASSER_US")), new dj2("tro_final", r40.b3("ENDGAME"), uy.h3("KING_ACTIVE", "PASSER_US", "PASSER_ADVANCED")), new dj2("tro_fechado", r40.b3("CLOSED_CENTRE"), uy.h3("BAD_BISHOP_GONE", "PIECES_TRADED", "ENDGAME_REACHED")))), new yg1("human", uy.h3(new dj2("hum_sistema", r40.b3("OPENING"), uy.h3("DEVELOPED", "CASTLED", "WORST_IMPROVED")), new dj2("hum_vantagem", r40.b3("AHEAD"), uy.h3("ATTACK_CONTAINED", "PIECES_TRADED", "ENDGAME_REACHED")), new dj2("hum_pior", r40.b3("BEHIND"), uy.h3("ATTACK_CONTAINED", "WORST_IMPROVED", "BLOCKADE")))), new yg1("default", uy.h3(new dj2("pad_abertura", r40.b3("OPENING"), uy.h3("SPACE_EQUAL", "DEVELOPED", "CASTLED")), new dj2("pad_reicentro", r40.b3("THEIR_KING_CENTRE"), uy.h3("CASTLED", "PAWN_TENSION", "CENTRE_OPENED", "HEAVY_ON_KING_FILE")), new dj2("pad_iqp", r40.b3("IQP_US"), uy.h3("WORST_IMPROVED", "OUTPOST_OCCUPIED", "IQP_ADVANCED")), new dj2("pad_fechado", r40.b3("CLOSED_CENTRE"), uy.h3("OUTPOST_OCCUPIED", "WORST_IMPROVED", "PAWN_TENSION")), new dj2("pad_final", r40.b3("ENDGAME"), uy.h3("KING_ACTIVE", "WORST_IMPROVED", "PASSER_US", "PASSER_ADVANCED")))));
 }

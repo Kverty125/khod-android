@@ -5,9 +5,9 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.ListIterator;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class yy implements List, Collection, nr0 {
+public abstract class yy implements List, Collection, cs0 {
     @Override // java.util.List
     public final void add(int i, Object obj) {
         throw new UnsupportedOperationException("Operation is not supported for read-only collection");
@@ -32,7 +32,7 @@ public abstract class yy implements List, Collection, nr0 {
         }
         Iterator<E> it = iterator();
         while (it.hasNext()) {
-            if (jq0.b(it.next(), obj)) {
+            if (yq0.a(it.next(), obj)) {
                 return true;
             }
         }
@@ -67,7 +67,7 @@ public abstract class yy implements List, Collection, nr0 {
             Iterator it = collection.iterator();
             Iterator<E> it2 = iterator();
             while (it2.hasNext()) {
-                if (!jq0.b(it2.next(), it.next())) {
+                if (!yq0.a(it2.next(), it.next())) {
                 }
             }
             return true;
@@ -91,7 +91,7 @@ public abstract class yy implements List, Collection, nr0 {
         Iterator it = iterator();
         int i = 0;
         while (it.hasNext()) {
-            if (jq0.b(it.next(), obj)) {
+            if (yq0.a(it.next(), obj)) {
                 return i;
             }
             i++;
@@ -113,7 +113,7 @@ public abstract class yy implements List, Collection, nr0 {
     public int lastIndexOf(Object obj) {
         ListIterator listIterator = listIterator(size());
         while (listIterator.hasPrevious()) {
-            if (jq0.b(listIterator.previous(), obj)) {
+            if (yq0.a(listIterator.previous(), obj)) {
                 return listIterator.nextIndex();
             }
         }
@@ -158,11 +158,11 @@ public abstract class yy implements List, Collection, nr0 {
     @Override // java.util.List, java.util.Collection
     public Object[] toArray(Object[] objArr) {
         objArr.getClass();
-        return gy1.f2(this, objArr);
+        return yz1.be(this, objArr);
     }
 
     public final String toString() {
-        return ny.o(this, ", ", "[", "]", new ii((Object) this, (byte) 0), 24);
+        return ty.as(this, ", ", "[", "]", new ii((Object) this, (byte) 0), 24);
     }
 
     @Override // java.util.List
@@ -187,6 +187,6 @@ public abstract class yy implements List, Collection, nr0 {
 
     @Override // java.util.List, java.util.Collection
     public Object[] toArray() {
-        return gy1.f1(this);
+        return yz1.an(this);
     }
 }

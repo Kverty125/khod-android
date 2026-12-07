@@ -1,175 +1,157 @@
 .class public final Ls11;
-.super Landroid/graphics/drawable/Drawable$ConstantState;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Landroid/window/OnBackAnimationCallback;
 
 
 # instance fields
-.field public a:Lxu1;
+.field public final synthetic a:Lq11;
 
-.field public b:Lr90;
-
-.field public c:Landroid/content/res/ColorStateList;
-
-.field public d:Landroid/content/res/ColorStateList;
-
-.field public e:Landroid/content/res/ColorStateList;
-
-.field public f:Landroid/graphics/PorterDuff$Mode;
-
-.field public g:Landroid/graphics/Rect;
-
-.field public h:F
-
-.field public ii:F
-
-.field public jj:F
-
-.field public kk:I
-
-.field public ll:F
-
-.field public mm:F
-
-.field public nn:I
-
-.field public oo:I
-
-.field public pp:Landroid/graphics/Paint$Style;
+.field public final synthetic b:Lt11;
 
 
 # direct methods
-.method public constructor <init>(Lxu1;)V
-    .locals 2
+.method public constructor <init>(Lt11;Lq11;)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Landroid/graphics/drawable/Drawable$ConstantState;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    const/4 v0, 0x0
+    iput-object p1, p0, Ls11;->b:Lt11;
 
     .line 5
-    iput-object v0, p0, Ls11;->c:Landroid/content/res/ColorStateList;
-
     .line 6
+    iput-object p2, p0, Ls11;->a:Lq11;
+
     .line 7
-    iput-object v0, p0, Ls11;->d:Landroid/content/res/ColorStateList;
-
     .line 8
-    .line 9
-    iput-object v0, p0, Ls11;->e:Landroid/content/res/ColorStateList;
-
-    .line 10
-    .line 11
-    sget-object v1, Landroid/graphics/PorterDuff$Mode;->SRC_IN:Landroid/graphics/PorterDuff$Mode;
-
-    .line 12
-    .line 13
-    iput-object v1, p0, Ls11;->f:Landroid/graphics/PorterDuff$Mode;
-
-    .line 14
-    .line 15
-    iput-object v0, p0, Ls11;->g:Landroid/graphics/Rect;
-
-    .line 16
-    .line 17
-    const/high16 v1, 0x3f800000    # 1.0f
-
-    .line 18
-    .line 19
-    iput v1, p0, Ls11;->h:F
-
-    .line 20
-    .line 21
-    iput v1, p0, Ls11;->ii:F
-
-    .line 22
-    .line 23
-    const/16 v1, 0xff
-
-    .line 24
-    .line 25
-    iput v1, p0, Ls11;->kk:I
-
-    .line 26
-    .line 27
-    const/4 v1, 0x0
-
-    .line 28
-    iput v1, p0, Ls11;->ll:F
-
-    .line 29
-    .line 30
-    iput v1, p0, Ls11;->mm:F
-
-    .line 31
-    .line 32
-    const/4 v1, 0x0
-
-    .line 33
-    iput v1, p0, Ls11;->nn:I
-
-    .line 34
-    .line 35
-    iput v1, p0, Ls11;->oo:I
-
-    .line 36
-    .line 37
-    sget-object v1, Landroid/graphics/Paint$Style;->FILL_AND_STROKE:Landroid/graphics/Paint$Style;
-
-    .line 38
-    .line 39
-    iput-object v1, p0, Ls11;->pp:Landroid/graphics/Paint$Style;
-
-    .line 40
-    .line 41
-    iput-object p1, p0, Ls11;->a:Lxu1;
-
-    .line 42
-    .line 43
-    iput-object v0, p0, Ls11;->b:Lr90;
-
-    .line 44
-    .line 45
     return-void
 .end method
 
 
 # virtual methods
-.method public final getChangingConfigurations()I
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final newDrawable()Landroid/graphics/drawable/Drawable;
+.method public final onBackCancelled()V
     .locals 1
 
     .line 1
-    new-instance v0, Lu11;
+    iget-object v0, p0, Ls11;->b:Lt11;
 
     .line 2
     .line 3
-    invoke-direct {v0, p0}, Lu11;-><init>(Ls11;)V
+    iget-object v0, v0, Lr11;->a:Landroid/window/OnBackInvokedCallback;
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    iget-object p0, p0, Ls11;->a:Lq11;
+
+    .line 8
+    .line 9
+    invoke-interface {p0}, Lq11;->d()V
+
+    .line 10
+    .line 11
+    .line 12
+    :cond_0
+    return-void
+.end method
+
+.method public final onBackInvoked()V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Ls11;->a:Lq11;
+
+    .line 2
+    .line 3
+    invoke-interface {p0}, Lq11;->a()V
 
     .line 4
     .line 5
     .line 6
-    const/4 p0, 0x1
+    return-void
+.end method
 
+.method public final onBackProgressed(Landroid/window/BackEvent;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ls11;->b:Lt11;
+
+    .line 2
+    .line 3
+    iget-object v0, v0, Lr11;->a:Landroid/window/OnBackInvokedCallback;
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
     .line 7
-    iput-boolean p0, v0, Lu11;->h:Z
+    new-instance v0, Ldc;
 
     .line 8
     .line 9
-    iput-boolean p0, v0, Lu11;->ii:Z
+    invoke-direct {v0, p1}, Ldc;-><init>(Landroid/window/BackEvent;)V
 
     .line 10
     .line 11
-    return-object v0
+    .line 12
+    iget-object p0, p0, Ls11;->a:Lq11;
+
+    .line 13
+    .line 14
+    invoke-interface {p0, v0}, Lq11;->b(Ldc;)V
+
+    .line 15
+    .line 16
+    .line 17
+    :cond_0
+    return-void
+.end method
+
+.method public final onBackStarted(Landroid/window/BackEvent;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ls11;->b:Lt11;
+
+    .line 2
+    .line 3
+    iget-object v0, v0, Lr11;->a:Landroid/window/OnBackInvokedCallback;
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    new-instance v0, Ldc;
+
+    .line 8
+    .line 9
+    invoke-direct {v0, p1}, Ldc;-><init>(Landroid/window/BackEvent;)V
+
+    .line 10
+    .line 11
+    .line 12
+    iget-object p0, p0, Ls11;->a:Lq11;
+
+    .line 13
+    .line 14
+    invoke-interface {p0, v0}, Lq11;->c(Ldc;)V
+
+    .line 15
+    .line 16
+    .line 17
+    :cond_0
+    return-void
 .end method

@@ -4,15 +4,15 @@ import android.content.Context;
 import android.util.AttributeSet;
 import android.view.View;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
-import defpackage.u10;
+import defpackage.c20;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public class SearchView$Behavior extends u10 {
+public class SearchView$Behavior extends c20 {
     public SearchView$Behavior() {
     }
 
-    @Override // defpackage.u10
+    @Override // defpackage.c20
     public final boolean h(CoordinatorLayout coordinatorLayout, View view, View view2) {
         throw new ClassCastException();
     }

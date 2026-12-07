@@ -1,97 +1,232 @@
 .class public final Llm2;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Lqm2;
+
+
+# static fields
+.field public static final e:Ljava/lang/Object;
 
 
 # instance fields
-.field public final c:Lmn2;
+.field public volatile c:Lqm2;
 
-.field public final d:Lkn2;
+.field public volatile d:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Lmn2;Lkn2;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Ljava/lang/Object;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Llm2;->c:Lmn2;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
+    .line 4
     .line 5
     .line 6
-    iput-object p2, p0, Llm2;->d:Lkn2;
+    sput-object v0, Llm2;->e:Ljava/lang/Object;
 
     .line 7
     .line 8
     return-void
 .end method
 
-
-# virtual methods
-.method public final run()V
-    .locals 3
+.method public static a(Lqm2;)Lqm2;
+    .locals 2
 
     .line 1
-    iget-object v0, p0, Llm2;->c:Lmn2;
+    instance-of v0, p0, Llm2;
 
     .line 2
     .line 3
-    iget-object v0, v0, Lum2;->c:Ljava/lang/Object;
+    if-eqz v0, :cond_0
 
     .line 4
     .line 5
-    if-ne v0, p0, :cond_0
+    return-object p0
 
     .line 6
+    :cond_0
+    new-instance v0, Llm2;
+
     .line 7
-    iget-object v0, p0, Llm2;->d:Lkn2;
-
     .line 8
-    .line 9
-    iget-object v1, p0, Llm2;->c:Lmn2;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
+    .line 9
     .line 10
     .line 11
-    invoke-static {v0}, Lmn2;->h(Lkn2;)Ljava/lang/Object;
+    sget-object v1, Llm2;->e:Ljava/lang/Object;
 
     .line 12
     .line 13
-    .line 14
-    move-result-object v0
+    iput-object v1, v0, Llm2;->d:Ljava/lang/Object;
 
+    .line 14
     .line 15
-    sget-object v2, Lum2;->ii:Llk2;
+    iput-object p0, v0, Llm2;->c:Lqm2;
 
     .line 16
     .line 17
-    invoke-virtual {v2, v1, p0, v0}, Llk2;->g1(Lum2;Ljava/lang/Object;Ljava/lang/Object;)Z
+    return-object v0
+.end method
 
+
+# virtual methods
+.method public final ii()Ljava/lang/Object;
+    .locals 5
+
+    .line 1
+    const-string v0, "Scoped provider was invoked recursively returning different results: "
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Llm2;->d:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    sget-object v2, Llm2;->e:Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    if-ne v1, v2, :cond_2
+
+    .line 8
+    .line 9
+    monitor-enter p0
+
+    .line 10
+    :try_start_0
+    iget-object v1, p0, Llm2;->d:Ljava/lang/Object;
+
+    .line 11
+    .line 12
+    if-ne v1, v2, :cond_1
+
+    .line 13
+    .line 14
+    iget-object v1, p0, Llm2;->c:Lqm2;
+
+    .line 15
+    .line 16
+    invoke-interface {v1}, Lqm2;->ii()Ljava/lang/Object;
+
+    .line 17
     .line 18
     .line 19
+    move-result-object v1
+
     .line 20
-    move-result v0
+    iget-object v3, p0, Llm2;->d:Ljava/lang/Object;
 
     .line 21
-    if-eqz v0, :cond_0
-
     .line 22
+    if-eq v3, v2, :cond_0
+
     .line 23
-    iget-object p0, p0, Llm2;->c:Lmn2;
-
     .line 24
-    .line 25
-    invoke-static {p0}, Lmn2;->jj(Lmn2;)V
+    if-eq v3, v1, :cond_0
 
+    .line 25
     .line 26
+    new-instance v2, Ljava/lang/IllegalStateException;
+
     .line 27
     .line 28
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    .line 29
+    .line 30
+    invoke-direct {v4, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 31
+    .line 32
+    .line 33
+    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 34
+    .line 35
+    .line 36
+    const-string v0, " & "
+
+    .line 37
+    .line 38
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 39
+    .line 40
+    .line 41
+    invoke-virtual {v4, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 42
+    .line 43
+    .line 44
+    const-string v0, ". This is likely due to a circular dependency."
+
+    .line 45
+    .line 46
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 47
+    .line 48
+    .line 49
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object v0
+
+    .line 53
+    invoke-direct {v2, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 54
+    .line 55
+    .line 56
+    throw v2
+
+    .line 57
     :cond_0
-    return-void
+    iput-object v1, p0, Llm2;->d:Ljava/lang/Object;
+
+    .line 58
+    .line 59
+    const/4 v0, 0x0
+
+    .line 60
+    iput-object v0, p0, Llm2;->c:Lqm2;
+
+    .line 61
+    .line 62
+    :cond_1
+    monitor-exit p0
+
+    .line 63
+    return-object v1
+
+    .line 64
+    :goto_0
+    monitor-exit p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 65
+    throw v0
+
+    .line 66
+    :catchall_0
+    move-exception v0
+
+    .line 67
+    goto :goto_0
+
+    .line 68
+    :cond_2
+    return-object v1
 .end method

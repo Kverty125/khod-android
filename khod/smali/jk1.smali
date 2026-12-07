@@ -1,275 +1,200 @@
-.class public final Ljk1;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final enum Ljk1;
+.super Ljava/lang/Enum;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # static fields
-.field public static final e:Ljava/util/HashMap;
+.field public static final enum c:Ljk1;
 
+.field public static final enum d:Ljk1;
 
-# instance fields
-.field public final a:Z
+.field public static final enum e:Ljk1;
 
-.field public final b:Ljava/io/File;
+.field public static final enum f:Ljk1;
 
-.field public final c:Ljava/util/concurrent/locks/Lock;
+.field public static final enum g:Ljk1;
 
-.field public d:Ljava/nio/channels/FileChannel;
+.field public static final synthetic h:[Ljk1;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 1
+    .locals 8
 
     .line 1
-    new-instance v0, Ljava/util/HashMap;
+    new-instance v0, Ljk1;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+    const-string v1, "SHOW"
 
     .line 4
     .line 5
+    const/4 v2, 0x0
+
     .line 6
-    sput-object v0, Ljk1;->e:Ljava/util/HashMap;
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 7
-    .line 8
-    return-void
-.end method
-
-.method public constructor <init>(Ljava/lang/String;Ljava/io/File;Z)V
-    .locals 1
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 5
-    .line 6
-    .line 7
-    iput-boolean p3, p0, Ljk1;->a:Z
-
     .line 8
     .line 9
-    new-instance p3, Ljava/io/File;
+    sput-object v0, Ljk1;->c:Ljk1;
 
     .line 10
     .line 11
-    const-string v0, ".lck"
+    new-instance v1, Ljk1;
 
     .line 12
     .line 13
-    invoke-virtual {p1, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    const-string v2, "BLOCKED"
 
     .line 14
     .line 15
+    const/4 v3, 0x1
+
     .line 16
-    move-result-object p1
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 17
-    invoke-direct {p3, p2, p1}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
-
     .line 18
     .line 19
+    new-instance v2, Ljk1;
+
     .line 20
-    iput-object p3, p0, Ljk1;->b:Ljava/io/File;
-
     .line 21
+    const-string v3, "ALREADY_SHOWN"
+
     .line 22
-    invoke-virtual {p3}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
-
     .line 23
+    const/4 v4, 0x2
+
     .line 24
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 25
-    move-result-object p1
-
     .line 26
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 27
+    sput-object v2, Ljk1;->d:Ljk1;
+
     .line 28
     .line 29
-    sget-object p2, Ljk1;->e:Ljava/util/HashMap;
+    new-instance v3, Ljk1;
 
     .line 30
     .line 31
-    monitor-enter p2
+    const-string v4, "NOT_PENDING"
 
     .line 32
-    :try_start_0
-    invoke-virtual {p2, p1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
     .line 33
+    const/4 v5, 0x3
+
     .line 34
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 35
-    move-result-object p3
-
     .line 36
-    if-nez p3, :cond_0
-
     .line 37
+    sput-object v3, Ljk1;->e:Ljk1;
+
     .line 38
-    new-instance p3, Ljava/util/concurrent/locks/ReentrantLock;
-
     .line 39
-    .line 40
-    invoke-direct {p3}, Ljava/util/concurrent/locks/ReentrantLock;-><init>()V
+    new-instance v4, Ljk1;
 
+    .line 40
     .line 41
+    const-string v5, "PREMIUM"
+
     .line 42
     .line 43
-    invoke-virtual {p2, p1, p3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    const/4 v6, 0x4
 
     .line 44
+    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 45
     .line 46
-    :cond_0
-    check-cast p3, Ljava/util/concurrent/locks/Lock;
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
     .line 47
-    .line 48
-    monitor-exit p2
+    sput-object v4, Ljk1;->f:Ljk1;
 
+    .line 48
     .line 49
-    iput-object p3, p0, Ljk1;->c:Ljava/util/concurrent/locks/Lock;
+    new-instance v5, Ljk1;
 
     .line 50
     .line 51
-    return-void
+    const-string v6, "TRIAL"
 
     .line 52
-    :catchall_0
-    move-exception p0
-
     .line 53
-    monitor-exit p2
+    const/4 v7, 0x5
 
     .line 54
-    throw p0
-.end method
+    invoke-direct {v5, v6, v7}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 55
+    .line 56
+    .line 57
+    sput-object v5, Ljk1;->g:Ljk1;
 
-# virtual methods
-.method public final a(Z)V
-    .locals 2
+    .line 58
+    .line 59
+    filled-new-array/range {v0 .. v5}, [Ljk1;
 
-    .line 1
-    iget-object v0, p0, Ljk1;->b:Ljava/io/File;
+    .line 60
+    .line 61
+    .line 62
+    move-result-object v0
 
-    .line 2
-    .line 3
-    iget-object v1, p0, Ljk1;->c:Ljava/util/concurrent/locks/Lock;
+    .line 63
+    sput-object v0, Ljk1;->h:[Ljk1;
 
-    .line 4
-    .line 5
-    invoke-interface {v1}, Ljava/util/concurrent/locks/Lock;->lock()V
-
-    .line 6
-    .line 7
-    .line 8
-    if-eqz p1, :cond_1
-
-    .line 9
-    .line 10
-    :try_start_0
-    invoke-virtual {v0}, Ljava/io/File;->getParentFile()Ljava/io/File;
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object p1
-
-    .line 14
-    if-eqz p1, :cond_0
-
-    .line 15
-    .line 16
-    invoke-virtual {p1}, Ljava/io/File;->mkdirs()Z
-
-    .line 17
-    .line 18
-    .line 19
-    :cond_0
-    new-instance p1, Ljava/io/FileOutputStream;
-
-    .line 20
-    .line 21
-    invoke-direct {p1, v0}, Ljava/io/FileOutputStream;-><init>(Ljava/io/File;)V
-
-    .line 22
-    .line 23
-    .line 24
-    invoke-virtual {p1}, Ljava/io/FileOutputStream;->getChannel()Ljava/nio/channels/FileChannel;
-
-    .line 25
-    .line 26
-    .line 27
-    move-result-object p1
-
-    .line 28
-    invoke-virtual {p1}, Ljava/nio/channels/FileChannel;->lock()Ljava/nio/channels/FileLock;
-
-    .line 29
-    .line 30
-    .line 31
-    iput-object p1, p0, Ljk1;->d:Ljava/nio/channels/FileChannel;
-    :try_end_0
-    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 32
-    .line 33
-    return-void
-
-    .line 34
-    :catch_0
-    const/4 p1, 0x0
-
-    .line 35
-    iput-object p1, p0, Ljk1;->d:Ljava/nio/channels/FileChannel;
-
-    .line 36
-    .line 37
-    :cond_1
+    .line 64
+    .line 65
     return-void
 .end method
 
-.method public final b()V
+.method public static valueOf(Ljava/lang/String;)Ljk1;
     .locals 1
 
     .line 1
-    :try_start_0
-    iget-object v0, p0, Ljk1;->d:Ljava/nio/channels/FileChannel;
+    const-class v0, Ljk1;
 
     .line 2
     .line 3
-    if-eqz v0, :cond_0
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
     .line 4
     .line 5
-    invoke-virtual {v0}, Ljava/nio/channels/spi/AbstractInterruptibleChannel;->close()V
-    :try_end_0
-    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
-
     .line 6
+    move-result-object p0
+
     .line 7
+    check-cast p0, Ljk1;
+
     .line 8
-    :catch_0
-    :cond_0
-    iget-object p0, p0, Ljk1;->c:Ljava/util/concurrent/locks/Lock;
-
     .line 9
-    .line 10
-    invoke-interface {p0}, Ljava/util/concurrent/locks/Lock;->unlock()V
+    return-object p0
+.end method
 
-    .line 11
-    .line 12
-    .line 13
-    return-void
+.method public static values()[Ljk1;
+    .locals 1
+
+    .line 1
+    sget-object v0, Ljk1;->h:[Ljk1;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Ljk1;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

@@ -1,147 +1,57 @@
 package defpackage;
 
-import android.app.Dialog;
-import android.content.Context;
-import android.os.Build;
-import android.os.Bundle;
 import android.view.View;
-import android.view.ViewGroup;
 import android.view.Window;
-import android.window.OnBackInvokedDispatcher;
-import com.aero.khod.R;
+import androidx.activity.ComponentActivity;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public class vz extends Dialog implements tt0, wr1 {
-    public vt0 c;
-    public final o70 d;
-    public final kc1 e;
+public final /* synthetic */ class vz implements fu0 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ Object d;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public vz(Context context, int i) {
-        super(context, i);
-        context.getClass();
-        this.d = new o70(this);
-        this.e = new kc1(new y((Object) this, (byte) 11));
+    public /* synthetic */ vz(Object obj, byte b) {
+        this.c = b;
+        this.d = obj;
     }
 
-    public static final void c(vz vzVar) {
-        super.onBackPressed();
-    }
-
-    @Override // defpackage.wr1
-    public final r4 a() {
-        return (r4) this.d.c;
-    }
-
-    @Override // android.app.Dialog
-    public void addContentView(View view, ViewGroup.LayoutParams layoutParams) {
-        view.getClass();
-        b();
-        super.addContentView(view, layoutParams);
-    }
-
-    public final void b() {
-        Window window = getWindow();
-        window.getClass();
-        View decorView = window.getDecorView();
-        decorView.getClass();
-        decorView.setTag(R.id.view_tree_lifecycle_owner, this);
-        Window window2 = getWindow();
-        window2.getClass();
-        View decorView2 = window2.getDecorView();
-        decorView2.getClass();
-        decorView2.setTag(R.id.view_tree_on_back_pressed_dispatcher_owner, this);
-        Window window3 = getWindow();
-        window3.getClass();
-        View decorView3 = window3.getDecorView();
-        decorView3.getClass();
-        decorView3.setTag(R.id.view_tree_saved_state_registry_owner, this);
-    }
-
-    @Override // defpackage.tt0
-    public final vt0 e() {
-        vt0 vt0Var = this.c;
-        if (vt0Var != null) {
-            return vt0Var;
+    @Override // defpackage.fu0
+    public final void g(iu0 iu0Var, au0 au0Var) {
+        Window window;
+        View viewPeekDecorView;
+        byte b = this.c;
+        Object obj = this.d;
+        switch (b) {
+            case 0:
+                ComponentActivity componentActivity = (ComponentActivity) obj;
+                int i = ComponentActivity.uu;
+                if (au0Var == au0.ON_STOP && (window = componentActivity.getWindow()) != null && (viewPeekDecorView = window.peekDecorView()) != null) {
+                    viewPeekDecorView.cancelPendingInputEvents();
+                    break;
+                }
+                break;
+            case 1:
+                ComponentActivity componentActivity2 = (ComponentActivity) obj;
+                int i2 = ComponentActivity.uu;
+                if (au0Var == au0.ON_DESTROY) {
+                    componentActivity2.d.b = null;
+                    if (!componentActivity2.isChangingConfigurations()) {
+                        componentActivity2.d().a();
+                    }
+                    a00 a00Var = componentActivity2.h;
+                    ComponentActivity componentActivity3 = a00Var.f;
+                    componentActivity3.getWindow().getDecorView().removeCallbacks(a00Var);
+                    componentActivity3.getWindow().getDecorView().getViewTreeObserver().removeOnDrawListener(a00Var);
+                }
+                break;
+            default:
+                r4 r4Var = (r4) obj;
+                if (au0Var == au0.ON_START) {
+                    r4Var.e = true;
+                } else if (au0Var == au0.ON_STOP) {
+                    r4Var.e = false;
+                }
+                break;
         }
-        vt0 vt0Var2 = new vt0(this);
-        this.c = vt0Var2;
-        return vt0Var2;
-    }
-
-    @Override // android.app.Dialog
-    public final void onBackPressed() {
-        this.e.c();
-    }
-
-    @Override // android.app.Dialog
-    public void onCreate(Bundle bundle) {
-        super.onCreate(bundle);
-        if (Build.VERSION.SDK_INT >= 33) {
-            OnBackInvokedDispatcher onBackInvokedDispatcher = getOnBackInvokedDispatcher();
-            onBackInvokedDispatcher.getClass();
-            kc1 kc1Var = this.e;
-            kc1Var.e = onBackInvokedDispatcher;
-            kc1Var.d(kc1Var.g);
-        }
-        this.d.d(bundle);
-        vt0 vt0Var = this.c;
-        if (vt0Var == null) {
-            vt0Var = new vt0(this);
-            this.c = vt0Var;
-        }
-        vt0Var.d(lt0.ON_CREATE);
-    }
-
-    @Override // android.app.Dialog
-    public final Bundle onSaveInstanceState() {
-        Bundle bundleOnSaveInstanceState = super.onSaveInstanceState();
-        bundleOnSaveInstanceState.getClass();
-        this.d.e(bundleOnSaveInstanceState);
-        return bundleOnSaveInstanceState;
-    }
-
-    @Override // android.app.Dialog
-    public void onStart() {
-        super.onStart();
-        vt0 vt0Var = this.c;
-        if (vt0Var == null) {
-            vt0Var = new vt0(this);
-            this.c = vt0Var;
-        }
-        vt0Var.d(lt0.ON_RESUME);
-    }
-
-    @Override // android.app.Dialog
-    public void onStop() {
-        vt0 vt0Var = this.c;
-        if (vt0Var == null) {
-            vt0Var = new vt0(this);
-            this.c = vt0Var;
-        }
-        vt0Var.d(lt0.ON_DESTROY);
-        this.c = null;
-        super.onStop();
-    }
-
-    @Override // android.app.Dialog
-    public void setContentView(View view) {
-        view.getClass();
-        b();
-        super.setContentView(view);
-    }
-
-    @Override // android.app.Dialog
-    public void setContentView(int i) {
-        b();
-        super.setContentView(i);
-    }
-
-    @Override // android.app.Dialog
-    public void setContentView(View view, ViewGroup.LayoutParams layoutParams) {
-        view.getClass();
-        b();
-        super.setContentView(view, layoutParams);
     }
 }

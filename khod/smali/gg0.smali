@@ -1,129 +1,111 @@
-.class public final Lgg0;
-.super Lfg0;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final synthetic Lgg0;
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Lgk0;
 
 
 # instance fields
-.field public b:Z
+.field public final synthetic c:I
 
-.field public c:[Ljava/io/File;
+.field public final synthetic d:Lcom/chess/assistant/play/FeedbackStudyActivity;
 
-.field public d:I
-
-.field public e:Z
+.field public final synthetic e:J
 
 
-# virtual methods
-.method public final a()Ljava/io/File;
-    .locals 5
+# direct methods
+.method public synthetic constructor <init>(ILcom/chess/assistant/play/FeedbackStudyActivity;J)V
+    .locals 0
 
     .line 1
-    iget-boolean v0, p0, Lgg0;->e:Z
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iget-object v1, p0, Lkg0;->a:Ljava/io/File;
-
     .line 4
-    .line 5
-    const/4 v2, 0x1
+    iput p1, p0, Lgg0;->c:I
 
+    .line 5
     .line 6
-    if-nez v0, :cond_0
+    iput-object p2, p0, Lgg0;->d:Lcom/chess/assistant/play/FeedbackStudyActivity;
 
     .line 7
     .line 8
-    iget-object v0, p0, Lgg0;->c:[Ljava/io/File;
+    iput-wide p3, p0, Lgg0;->e:J
 
     .line 9
     .line 10
-    if-nez v0, :cond_0
+    return-void
+.end method
 
+
+# virtual methods
+.method public final a()Ljava/lang/Object;
+    .locals 4
+
+    .line 1
+    iget v0, p0, Lgg0;->c:I
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lgg0;->d:Lcom/chess/assistant/play/FeedbackStudyActivity;
+
+    .line 4
+    .line 5
+    iget-wide v2, p0, Lgg0;->e:J
+
+    .line 6
+    .line 7
+    iget p0, v1, Lcom/chess/assistant/play/FeedbackStudyActivity;->a3:I
+
+    .line 8
+    .line 9
+    if-ne v0, p0, :cond_0
+
+    .line 10
     .line 11
-    .line 12
-    invoke-virtual {v1}, Ljava/io/File;->listFiles()[Ljava/io/File;
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
+    .line 12
     .line 13
     .line 14
+    move-result-wide v0
+
     .line 15
-    move-result-object v0
+    sub-long/2addr v0, v2
 
     .line 16
-    iput-object v0, p0, Lgg0;->c:[Ljava/io/File;
+    const-wide/16 v2, 0x2ee0
 
     .line 17
     .line 18
-    if-nez v0, :cond_0
+    cmp-long p0, v0, v2
 
     .line 19
     .line 20
-    iput-boolean v2, p0, Lgg0;->e:Z
+    if-gez p0, :cond_0
 
     .line 21
     .line 22
-    :cond_0
-    iget-object v0, p0, Lgg0;->c:[Ljava/io/File;
+    const/4 p0, 0x1
 
     .line 23
+    goto :goto_0
+
     .line 24
-    if-eqz v0, :cond_1
-
-    .line 25
-    .line 26
-    iget v3, p0, Lgg0;->d:I
-
-    .line 27
-    .line 28
-    array-length v4, v0
-
-    .line 29
-    if-ge v3, v4, :cond_1
-
-    .line 30
-    .line 31
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 32
-    .line 33
-    .line 34
-    iget v1, p0, Lgg0;->d:I
-
-    .line 35
-    .line 36
-    add-int/lit8 v2, v1, 0x1
-
-    .line 37
-    .line 38
-    iput v2, p0, Lgg0;->d:I
-
-    .line 39
-    .line 40
-    aget-object p0, v0, v1
-
-    .line 41
-    .line 42
-    return-object p0
-
-    .line 43
-    :cond_1
-    iget-boolean v0, p0, Lgg0;->b:Z
-
-    .line 44
-    .line 45
-    if-nez v0, :cond_2
-
-    .line 46
-    .line 47
-    iput-boolean v2, p0, Lgg0;->b:Z
-
-    .line 48
-    .line 49
-    return-object v1
-
-    .line 50
-    :cond_2
+    :cond_0
     const/4 p0, 0x0
 
-    .line 51
+    .line 25
+    :goto_0
+    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object p0
+
+    .line 29
     return-object p0
 .end method

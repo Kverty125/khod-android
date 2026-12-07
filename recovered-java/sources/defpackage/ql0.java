@@ -1,29 +1,46 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.Comparator;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ql0 {
-    public static final ql0 c;
-    public static final ql0 d;
-    public static final /* synthetic */ ql0[] e;
+public final class ql0 implements Comparator {
+    public final /* synthetic */ byte a;
 
-    static {
-        ql0 ql0Var = new ql0("CHESS_CENTIPAWNS", 0);
-        c = ql0Var;
-        ql0 ql0Var2 = new ql0("DRAUGHTS_MEN", 1);
-        d = ql0Var2;
-        ql0[] ql0VarArr = {ql0Var, ql0Var2};
-        e = ql0VarArr;
-        oy.ll(ql0VarArr);
+    public /* synthetic */ ql0(byte b) {
+        this.a = b;
     }
 
-    public static ql0 valueOf(String str) {
-        return (ql0) Enum.valueOf(ql0.class, str);
+    /* JADX WARN: Code restructure failed: missing block: B:59:0x020a, code lost:
+    
+        if (r4 == null) goto L65;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:63:0x0213, code lost:
+    
+        if (r4 != false) goto L64;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:64:0x0215, code lost:
+    
+        return -1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:85:?, code lost:
+    
+        return 1;
+     */
+    @Override // java.util.Comparator
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final int compare(java.lang.Object r5, java.lang.Object r6) {
+        /*
+            Method dump skipped, instruction units count: 742
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.ql0.compare(java.lang.Object, java.lang.Object):int");
     }
 
-    public static ql0[] values() {
-        return (ql0[]) e.clone();
+    public /* synthetic */ ql0(bx0 bx0Var, byte b) {
+        this.a = b;
     }
 }

@@ -1,21 +1,32 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class hh {
-    public final float a;
-    public final float b;
-    public final float c;
-    public final float d;
-    public final float e;
-    public final jh f;
+    public final py1 a;
+    public final py1 b;
 
-    public hh(float f, float f2, float f3, float f4, float f5, jh jhVar) {
-        this.a = f;
-        this.b = f2;
-        this.c = f3;
-        this.d = f4;
-        this.e = f5;
-        this.f = jhVar;
+    public hh(py1 py1Var, py1 py1Var2) {
+        this.a = py1Var;
+        this.b = py1Var2;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof hh)) {
+            return false;
+        }
+        hh hhVar = (hh) obj;
+        return this.a == hhVar.a && this.b == hhVar.b;
+    }
+
+    public final int hashCode() {
+        return this.b.hashCode() + (this.a.hashCode() * 31);
+    }
+
+    public final String toString() {
+        return "Pin(pinned=" + this.a + ", pinner=" + this.b + ")";
     }
 }

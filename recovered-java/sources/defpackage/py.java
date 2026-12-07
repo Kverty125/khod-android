@@ -1,12 +1,8 @@
 package defpackage;
 
-import java.util.Collection;
+import java.util.NoSuchElementException;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class py extends oy {
-    public static int no(Iterable iterable, int i) {
-        iterable.getClass();
-        return iterable instanceof Collection ? ((Collection) iterable).size() : i;
-    }
+public final class py extends NoSuchElementException {
 }

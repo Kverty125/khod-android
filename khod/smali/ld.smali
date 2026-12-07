@@ -1,6 +1,6 @@
 .class public final Lld;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
 .implements Landroid/os/Handler$Callback;
@@ -352,7 +352,7 @@
     move-result-object v4
 
     .line 172
-    instance-of v5, v4, Lx10;
+    instance-of v5, v4, Lf20;
 
     .line 173
     .line 174
@@ -360,7 +360,7 @@
 
     .line 175
     .line 176
-    check-cast v4, Lx10;
+    check-cast v4, Lf20;
 
     .line 177
     .line 178
@@ -403,7 +403,7 @@
 
     .line 198
     .line 199
-    iget-object v6, v4, Lx10;->a:Lu10;
+    iget-object v6, v4, Lf20;->a:Lc20;
 
     .line 200
     .line 201
@@ -415,17 +415,17 @@
 
     .line 204
     .line 205
-    invoke-virtual {v6}, Lu10;->ii()V
+    invoke-virtual {v6}, Lc20;->ii()V
 
     .line 206
     .line 207
     .line 208
     :cond_6
-    iput-object v5, v4, Lx10;->a:Lu10;
+    iput-object v5, v4, Lf20;->a:Lc20;
 
     .line 209
     .line 210
-    iput-boolean v2, v4, Lx10;->b:Z
+    iput-boolean v2, v4, Lf20;->b:Z
 
     .line 211
     .line 212
@@ -446,7 +446,7 @@
 
     .line 219
     .line 220
-    iput v5, v4, Lx10;->g:I
+    iput v5, v4, Lf20;->g:I
 
     .line 221
     .line 222

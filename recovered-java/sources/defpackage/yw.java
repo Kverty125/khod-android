@@ -1,66 +1,65 @@
 package defpackage;
 
-import java.util.ArrayList;
-import java.util.List;
+import java.util.HashMap;
+import java.util.LinkedHashMap;
+import java.util.Map;
+import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class yw {
-    public final String a;
-    public final String b;
-    public final List c;
+    public final ph a;
+    public final char[] b;
+    public final Boolean c;
+    public final Set d;
+    public final Map e;
+    public final boolean f;
+    public final Map g;
+    public final Character h;
+    public final Integer ii;
+    public final Map jj;
 
-    public yw(String str, String str2, List list) {
-        str2.getClass();
-        this.a = str;
-        this.b = str2;
-        this.c = list;
-        if (!wx.a.e(str)) {
-            e40.qq("Failed requirement.");
-            throw null;
-        }
-        int length = my1.M(str2).toString().length();
-        if (1 <= length && length < 41) {
-            for (int i = 0; i < str2.length(); i++) {
-                if (!Character.isISOControl(str2.charAt(i))) {
+    /* JADX WARN: Illegal instructions before constructor call */
+    public /* synthetic */ yw(ph phVar, char[] cArr, Boolean bool, Set set, LinkedHashMap linkedHashMap, HashMap map, Character ch, HashMap map2, int i) {
+        Set set2 = (i & 8) != 0 ? lb0.c : set;
+        LinkedHashMap linkedHashMap2 = (i & 16) != 0 ? null : linkedHashMap;
+        boolean z = (i & 32) == 0;
+        int i2 = i & 64;
+        jb0 jb0Var = jb0.c;
+        this(phVar, cArr, bool, set2, linkedHashMap2, z, i2 != 0 ? jb0Var : map, (i & 128) != 0 ? null : ch, null, (i & 512) != 0 ? jb0Var : map2);
+    }
+
+    public final boolean a() {
+        if (!this.f) {
+            for (char c : this.b) {
+                if (c != '?' && c != '#') {
                 }
             }
-            if (list.size() > 60 || ny.U(list).size() != list.size()) {
-                e40.qq("Failed requirement.");
-                throw null;
-            }
-            return;
-        }
-        e40.qq("Bad name");
-        throw null;
-    }
-
-    public static yw a(yw ywVar, ArrayList arrayList) {
-        String str = ywVar.a;
-        String str2 = ywVar.b;
-        str2.getClass();
-        return new yw(str, str2, arrayList);
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
             return true;
         }
-        if (!(obj instanceof yw)) {
-            return false;
+        return false;
+    }
+
+    public yw(ph phVar, char[] cArr, Boolean bool, Set set, Map map, boolean z, Map map2, Character ch, Integer num, Map map3) {
+        phVar.getClass();
+        cArr.getClass();
+        set.getClass();
+        map2.getClass();
+        map3.getClass();
+        this.a = phVar;
+        this.b = cArr;
+        this.c = bool;
+        this.d = set;
+        this.e = map;
+        this.f = z;
+        this.g = map2;
+        this.h = ch;
+        this.ii = num;
+        this.jj = map3;
+        if (cArr.length == 64) {
+            return;
         }
-        yw ywVar = (yw) obj;
-        return this.a.equals(ywVar.a) && jq0.b(this.b, ywVar.b) && this.c.equals(ywVar.c);
-    }
-
-    public final int hashCode() {
-        return this.c.hashCode() + in0.f(this.a.hashCode() * 31, 31, this.b);
-    }
-
-    public final String toString() {
-        StringBuilder sbSs = in0.ss("ClassGroup(id=", this.a, ", name=", this.b, ", studentIds=");
-        sbSs.append(this.c);
-        sbSs.append(")");
-        return sbSs.toString();
+        m40.qq("Failed requirement.");
+        throw null;
     }
 }

@@ -1,16 +1,16 @@
 .class public final Lqe;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final a:Lsk1;
+.field public final a:Lhm1;
 
 .field public final b:Ljava/lang/String;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lv50;)V
+.method public synthetic constructor <init>(Lc60;)V
     .locals 1
 
     .line 1
@@ -19,19 +19,19 @@
     .line 2
     .line 3
     .line 4
-    iget-object v0, p1, Lv50;->d:Ljava/lang/Object;
+    iget-object v0, p1, Lc60;->c:Ljava/lang/Object;
 
     .line 5
     .line 6
-    check-cast v0, Lsk1;
+    check-cast v0, Lhm1;
 
     .line 7
     .line 8
-    iput-object v0, p0, Lqe;->a:Lsk1;
+    iput-object v0, p0, Lqe;->a:Lhm1;
 
     .line 9
     .line 10
-    iget-object p1, p1, Lv50;->e:Ljava/lang/Object;
+    iget-object p1, p1, Lc60;->d:Ljava/lang/Object;
 
     .line 11
     .line 12

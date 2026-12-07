@@ -24,28 +24,28 @@ import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Method;
 import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class l4 extends ComponentActivity implements o4 {
     public m5 a0;
     public boolean xx;
     public boolean yy;
-    public final ag vv = new ag((Object) new li0(this), (byte) 20);
-    public final vt0 ww = new vt0(this);
+    public final ag vv = new ag((Object) new wi0(this), (byte) 20);
+    public final ku0 ww = new ku0(this);
     public boolean zz = true;
 
     public l4() {
         final byte b = 1;
-        ((r4) this.f.c).e("android:support:lifecycle", new qz(this, b));
+        ((r4) this.f.c).e("android:support:lifecycle", new wz(this, b));
         final byte b2 = 0;
-        this.ll.add(new b10(this) { // from class: ki0
+        this.ll.add(new h10(this) { // from class: vi0
             public final /* synthetic */ l4 b;
 
             {
                 this.b = this;
             }
 
-            @Override // defpackage.b10
+            @Override // defpackage.h10
             public final void accept(Object obj) {
                 byte b3 = b2;
                 l4 l4Var = this.b;
@@ -59,14 +59,14 @@ public abstract class l4 extends ComponentActivity implements o4 {
                 }
             }
         });
-        this.nn.add(new b10(this) { // from class: ki0
+        this.nn.add(new h10(this) { // from class: vi0
             public final /* synthetic */ l4 b;
 
             {
                 this.b = this;
             }
 
-            @Override // defpackage.b10
+            @Override // defpackage.h10
             public final void accept(Object obj) {
                 byte b3 = b;
                 l4 l4Var = this.b;
@@ -80,23 +80,23 @@ public abstract class l4 extends ComponentActivity implements o4 {
                 }
             }
         });
-        f(new rz(this, b));
+        f(new xz(this, b));
         ((r4) this.f.c).e("androidx:appcompat", new j4(this));
         f(new k4(this));
     }
 
-    public static boolean oo(wi0 wi0Var) {
+    public static boolean oo(hj0 hj0Var) {
         boolean zOo = false;
-        for (ji0 ji0Var : wi0Var.c.ll()) {
-            if (ji0Var != null) {
-                li0 li0Var = ji0Var.uu;
-                if ((li0Var == null ? null : li0Var.ww) != null) {
-                    zOo |= oo(ji0Var.g());
+        for (ui0 ui0Var : hj0Var.c.ll()) {
+            if (ui0Var != null) {
+                wi0 wi0Var = ui0Var.uu;
+                if ((wi0Var == null ? null : wi0Var.vv) != null) {
+                    zOo |= oo(ui0Var.g());
                 }
-                if (ji0Var.d1.c.compareTo(mt0.f) >= 0) {
-                    vt0 vt0Var = ji0Var.d1;
-                    vt0Var.c("setCurrentState");
-                    vt0Var.e(mt0.e);
+                if (ui0Var.d1.c.compareTo(bu0.f) >= 0) {
+                    ku0 ku0Var = ui0Var.d1;
+                    ku0Var.c("setCurrentState");
+                    ku0Var.e(bu0.e);
                     zOo = true;
                 }
             }
@@ -151,7 +151,7 @@ public abstract class l4 extends ComponentActivity implements o4 {
         Configuration configuration;
         Configuration configuration2;
         Configuration configuration3;
-        l10 l10Var;
+        r10 r10Var;
         Resources.Theme theme;
         Method method;
         float f;
@@ -206,34 +206,34 @@ public abstract class l4 extends ComponentActivity implements o4 {
         if (y4.a(context) && y4.a(context)) {
             if (Build.VERSION.SDK_INT < 33) {
                 synchronized (y4.kk) {
-                    ow0 ow0Var = y4.e;
-                    ow0 ow0VarA = y4.f;
-                    if (ow0Var == null) {
-                        if (ow0VarA == null) {
-                            ow0VarA = ow0.a(j40.i0(context));
-                            y4.f = ow0VarA;
+                    dx0 dx0Var = y4.e;
+                    dx0 dx0VarA = y4.f;
+                    if (dx0Var == null) {
+                        if (dx0VarA == null) {
+                            dx0VarA = dx0.a(r40.e3(context));
+                            y4.f = dx0VarA;
                         }
-                        if (!ow0VarA.a.a.isEmpty()) {
+                        if (!dx0VarA.a.a.isEmpty()) {
                             y4.e = y4.f;
                         }
-                    } else if (!ow0Var.equals(ow0VarA)) {
-                        ow0 ow0Var2 = y4.e;
-                        y4.f = ow0Var2;
-                        j40.h0(context, ow0Var2.a.a.toLanguageTags());
+                    } else if (!dx0Var.equals(dx0VarA)) {
+                        dx0 dx0Var2 = y4.e;
+                        y4.f = dx0Var2;
+                        r40.d3(context, dx0Var2.a.a.toLanguageTags());
                     }
                 }
             } else if (!y4.h) {
                 y4.c.execute(new s4(context, (byte) 0));
             }
         }
-        ow0 ow0VarOo = m5.oo(context);
+        dx0 dx0VarOo = m5.oo(context);
         if (context instanceof ContextThemeWrapper) {
             try {
-                ((ContextThemeWrapper) context).applyOverrideConfiguration(m5.ss(context, iA1, ow0VarOo, null, false));
+                ((ContextThemeWrapper) context).applyOverrideConfiguration(m5.ss(context, iA1, dx0VarOo, null, false));
             } catch (IllegalStateException unused) {
-                if (context instanceof l10) {
+                if (context instanceof r10) {
                     try {
-                        ((l10) context).a(m5.ss(context, iA1, ow0VarOo, null, false));
+                        ((r10) context).a(m5.ss(context, iA1, dx0VarOo, null, false));
                     } catch (IllegalStateException unused2) {
                         if (m5.j0) {
                             Configuration configuration4 = new Configuration();
@@ -356,31 +356,31 @@ public abstract class l4 extends ComponentActivity implements o4 {
                                     }
                                 }
                             }
-                            Configuration configurationSs = m5.ss(context, iA1, ow0VarOo, configuration3, true);
-                            l10Var = new l10(context, com.aero.khod.R.style.Theme_AppCompat_Empty);
-                            l10Var.a(configurationSs);
+                            Configuration configurationSs = m5.ss(context, iA1, dx0VarOo, configuration3, true);
+                            r10Var = new r10(context, com.aero.khod.R.style.Theme_AppCompat_Empty);
+                            r10Var.a(configurationSs);
                             try {
                                 if (context.getTheme() != null) {
-                                    theme = l10Var.getTheme();
+                                    theme = r10Var.getTheme();
                                     if (Build.VERSION.SDK_INT >= 29) {
                                         r7.c(theme);
                                     } else {
-                                        synchronized (iq0.f) {
-                                            if (!iq0.h) {
+                                        synchronized (yq0.c) {
+                                            if (!yq0.e) {
                                                 try {
                                                     Method declaredMethod = Resources.Theme.class.getDeclaredMethod("rebase", null);
-                                                    iq0.g = declaredMethod;
+                                                    yq0.d = declaredMethod;
                                                     declaredMethod.setAccessible(true);
                                                 } catch (NoSuchMethodException unused3) {
                                                 }
-                                                iq0.h = true;
+                                                yq0.e = true;
                                             }
-                                            method = iq0.g;
+                                            method = yq0.d;
                                             if (method != null) {
                                                 try {
                                                     method.invoke(theme, null);
                                                 } catch (IllegalAccessException | InvocationTargetException unused4) {
-                                                    iq0.g = null;
+                                                    yq0.d = null;
                                                 }
                                             }
                                         }
@@ -388,7 +388,7 @@ public abstract class l4 extends ComponentActivity implements o4 {
                                 }
                             } catch (NullPointerException unused5) {
                             }
-                            context = l10Var;
+                            context = r10Var;
                         }
                     }
                 } else if (m5.j0) {
@@ -512,33 +512,33 @@ public abstract class l4 extends ComponentActivity implements o4 {
                     } else {
                         configuration3 = null;
                     }
-                    Configuration configurationSs2 = m5.ss(context, iA1, ow0VarOo, configuration3, true);
-                    l10Var = new l10(context, com.aero.khod.R.style.Theme_AppCompat_Empty);
-                    l10Var.a(configurationSs2);
+                    Configuration configurationSs2 = m5.ss(context, iA1, dx0VarOo, configuration3, true);
+                    r10Var = new r10(context, com.aero.khod.R.style.Theme_AppCompat_Empty);
+                    r10Var.a(configurationSs2);
                     if (context.getTheme() != null) {
-                        theme = l10Var.getTheme();
+                        theme = r10Var.getTheme();
                         if (Build.VERSION.SDK_INT >= 29) {
                             r7.c(theme);
                         } else {
-                            synchronized (iq0.f) {
-                                if (!iq0.h) {
+                            synchronized (yq0.c) {
+                                if (!yq0.e) {
                                     Method declaredMethod2 = Resources.Theme.class.getDeclaredMethod("rebase", null);
-                                    iq0.g = declaredMethod2;
+                                    yq0.d = declaredMethod2;
                                     declaredMethod2.setAccessible(true);
-                                    iq0.h = true;
+                                    yq0.e = true;
                                 }
-                                method = iq0.g;
+                                method = yq0.d;
                                 if (method != null) {
                                     method.invoke(theme, null);
                                 }
                             }
                         }
                     }
-                    context = l10Var;
+                    context = r10Var;
                 }
             }
-        } else if (context instanceof l10) {
-            ((l10) context).a(m5.ss(context, iA1, ow0VarOo, null, false));
+        } else if (context instanceof r10) {
+            ((r10) context).a(m5.ss(context, iA1, dx0VarOo, null, false));
         } else if (m5.j0) {
             Configuration configuration6 = new Configuration();
             configuration6.uiMode = -1;
@@ -660,29 +660,29 @@ public abstract class l4 extends ComponentActivity implements o4 {
             } else {
                 configuration3 = null;
             }
-            Configuration configurationSs3 = m5.ss(context, iA1, ow0VarOo, configuration3, true);
-            l10Var = new l10(context, com.aero.khod.R.style.Theme_AppCompat_Empty);
-            l10Var.a(configurationSs3);
+            Configuration configurationSs3 = m5.ss(context, iA1, dx0VarOo, configuration3, true);
+            r10Var = new r10(context, com.aero.khod.R.style.Theme_AppCompat_Empty);
+            r10Var.a(configurationSs3);
             if (context.getTheme() != null) {
-                theme = l10Var.getTheme();
+                theme = r10Var.getTheme();
                 if (Build.VERSION.SDK_INT >= 29) {
                     r7.c(theme);
                 } else {
-                    synchronized (iq0.f) {
-                        if (!iq0.h) {
+                    synchronized (yq0.c) {
+                        if (!yq0.e) {
                             Method declaredMethod3 = Resources.Theme.class.getDeclaredMethod("rebase", null);
-                            iq0.g = declaredMethod3;
+                            yq0.d = declaredMethod3;
                             declaredMethod3.setAccessible(true);
-                            iq0.h = true;
+                            yq0.e = true;
                         }
-                        method = iq0.g;
+                        method = yq0.d;
                         if (method != null) {
                             method.invoke(theme, null);
                         }
                     }
                 }
             }
-            context = l10Var;
+            context = r10Var;
         }
         super.attachBaseContext(context);
     }
@@ -756,24 +756,24 @@ public abstract class l4 extends ComponentActivity implements o4 {
         printWriter.print(" mStopped=");
         printWriter.print(this.zz);
         if (getApplication() != null) {
-            mw1 mw1Var = ((mv0) new sb1(d(), (yc2) mv0.c).rr(mv0.class)).b;
-            if (mw1Var.e > 0) {
+            dy1 dy1Var = ((bw0) new y61(d(), (te2) bw0.c).rr(bw0.class)).b;
+            if (dy1Var.e > 0) {
                 printWriter.print(str3);
                 printWriter.println("Loaders:");
-                if (mw1Var.e > 0) {
-                    if (mw1Var.d[0] != null) {
-                        e40.a();
+                if (dy1Var.e > 0) {
+                    if (dy1Var.d[0] != null) {
+                        m40.a();
                         return;
                     }
                     printWriter.print(str3);
                     printWriter.print("  #");
-                    printWriter.print(mw1Var.c[0]);
+                    printWriter.print(dy1Var.c[0]);
                     printWriter.print(": ");
                     throw null;
                 }
             }
         }
-        ((li0) this.vv.d).vv.uu(str, fileDescriptor, printWriter, strArr);
+        ((wi0) this.vv.d).uu.uu(str, fileDescriptor, printWriter, strArr);
     }
 
     @Override // android.app.Activity
@@ -786,19 +786,19 @@ public abstract class l4 extends ComponentActivity implements o4 {
     @Override // android.app.Activity
     public final MenuInflater getMenuInflater() {
         m5 m5Var = (m5) mm();
-        a12 a12Var = m5Var.qq;
-        if (a12Var == null) {
+        y22 y22Var = m5Var.qq;
+        if (y22Var == null) {
             m5Var.zz();
-            be2 be2Var = m5Var.pp;
-            a12Var = new a12(be2Var != null ? be2Var.b() : m5Var.mm);
-            m5Var.qq = a12Var;
+            zf2 zf2Var = m5Var.pp;
+            y22Var = new y22(zf2Var != null ? zf2Var.b() : m5Var.mm);
+            m5Var.qq = y22Var;
         }
-        return a12Var;
+        return y22Var;
     }
 
     @Override // android.view.ContextThemeWrapper, android.content.ContextWrapper, android.content.Context
     public final Resources getResources() {
-        int i = ub2.a;
+        int i = pd2.a;
         return super.getResources();
     }
 
@@ -850,20 +850,20 @@ public abstract class l4 extends ComponentActivity implements o4 {
         m5 m5Var = (m5) mm();
         if (m5Var.b2 && m5Var.a0) {
             m5Var.zz();
-            be2 be2Var = m5Var.pp;
-            if (be2Var != null) {
-                be2Var.e(be2Var.a.getResources().getBoolean(com.aero.khod.R.bool.abc_action_bar_embed_tabs));
+            zf2 zf2Var = m5Var.pp;
+            if (zf2Var != null) {
+                zf2Var.e(zf2Var.a.getResources().getBoolean(com.aero.khod.R.bool.abc_action_bar_embed_tabs));
             }
         }
         q5 q5VarA = q5.a();
         Context context = m5Var.mm;
         synchronized (q5VarA) {
-            qp1 qp1Var = q5VarA.a;
-            synchronized (qp1Var) {
+            gr1 gr1Var = q5VarA.a;
+            synchronized (gr1Var) {
                 try {
-                    jx0 jx0Var = (jx0) qp1Var.b.get(context);
-                    if (jx0Var != null) {
-                        jx0Var.a();
+                    yx0 yx0Var = (yx0) gr1Var.b.get(context);
+                    if (yx0Var != null) {
+                        yx0Var.a();
                     }
                 } catch (Throwable th) {
                     throw th;
@@ -881,17 +881,17 @@ public abstract class l4 extends ComponentActivity implements o4 {
     @Override // androidx.activity.ComponentActivity, android.app.Activity
     public void onCreate(Bundle bundle) {
         super.onCreate(bundle);
-        this.ww.d(lt0.ON_CREATE);
-        wi0 wi0Var = ((li0) this.vv.d).vv;
-        wi0Var.b0 = false;
-        wi0Var.b1 = false;
-        wi0Var.c3.g = false;
-        wi0Var.tt(1);
+        this.ww.d(au0.ON_CREATE);
+        hj0 hj0Var = ((wi0) this.vv.d).uu;
+        hj0Var.b0 = false;
+        hj0Var.b1 = false;
+        hj0Var.c3.g = false;
+        hj0Var.tt(1);
     }
 
     @Override // android.app.Activity, android.view.LayoutInflater.Factory
     public final View onCreateView(String str, Context context, AttributeSet attributeSet) {
-        View viewOnCreateView = ((li0) this.vv.d).vv.f.onCreateView(null, str, context, attributeSet);
+        View viewOnCreateView = ((wi0) this.vv.d).uu.f.onCreateView(null, str, context, attributeSet);
         return viewOnCreateView == null ? super.onCreateView(str, context, attributeSet) : viewOnCreateView;
     }
 
@@ -903,43 +903,43 @@ public abstract class l4 extends ComponentActivity implements o4 {
 
     @Override // androidx.activity.ComponentActivity, android.app.Activity, android.view.Window.Callback
     public final boolean onMenuItemSelected(int i, MenuItem menuItem) {
-        Intent intentZz;
+        Intent intentYy;
         if (!qq(i, menuItem)) {
             m5 m5Var = (m5) mm();
             m5Var.zz();
-            be2 be2Var = m5Var.pp;
-            if (menuItem.getItemId() != 16908332 || be2Var == null || (((g72) be2Var.e).b & 4) == 0 || (intentZz = d41.zz(this)) == null) {
+            zf2 zf2Var = m5Var.pp;
+            if (menuItem.getItemId() != 16908332 || zf2Var == null || (((c92) zf2Var.e).b & 4) == 0 || (intentYy = jk2.yy(this)) == null) {
                 return false;
             }
-            if (!shouldUpRecreateTask(intentZz)) {
-                navigateUpTo(intentZz);
+            if (!shouldUpRecreateTask(intentYy)) {
+                navigateUpTo(intentYy);
                 return true;
             }
             ArrayList arrayList = new ArrayList();
-            Intent intentZz2 = d41.zz(this);
-            if (intentZz2 == null) {
-                intentZz2 = d41.zz(this);
+            Intent intentYy2 = jk2.yy(this);
+            if (intentYy2 == null) {
+                intentYy2 = jk2.yy(this);
             }
-            if (intentZz2 != null) {
-                ComponentName component = intentZz2.getComponent();
+            if (intentYy2 != null) {
+                ComponentName component = intentYy2.getComponent();
                 if (component == null) {
-                    component = intentZz2.resolveActivity(getPackageManager());
+                    component = intentYy2.resolveActivity(getPackageManager());
                 }
                 int size = arrayList.size();
                 try {
-                    Intent intentA0 = d41.a0(this, component);
-                    while (intentA0 != null) {
-                        arrayList.add(size, intentA0);
-                        intentA0 = d41.a0(this, intentA0.getComponent());
+                    Intent intentZz = jk2.zz(this, component);
+                    while (intentZz != null) {
+                        arrayList.add(size, intentZz);
+                        intentZz = jk2.zz(this, intentZz.getComponent());
                     }
-                    arrayList.add(intentZz2);
+                    arrayList.add(intentYy2);
                 } catch (PackageManager.NameNotFoundException e) {
                     Log.e("TaskStackBuilder", "Bad ComponentName while traversing activity parent metadata");
                     throw new IllegalArgumentException(e);
                 }
             }
             if (arrayList.isEmpty()) {
-                e40.f("No intents added to TaskStackBuilder; cannot startActivities");
+                m40.f("No intents added to TaskStackBuilder; cannot startActivities");
                 return false;
             }
             Intent[] intentArr = (Intent[]) arrayList.toArray(new Intent[0]);
@@ -958,8 +958,8 @@ public abstract class l4 extends ComponentActivity implements o4 {
     public void onPause() {
         super.onPause();
         this.yy = false;
-        ((li0) this.vv.d).vv.tt(5);
-        this.ww.d(lt0.ON_PAUSE);
+        ((wi0) this.vv.d).uu.tt(5);
+        this.ww.d(au0.ON_PAUSE);
     }
 
     @Override // android.app.Activity
@@ -973,9 +973,9 @@ public abstract class l4 extends ComponentActivity implements o4 {
         rr();
         m5 m5Var = (m5) mm();
         m5Var.zz();
-        be2 be2Var = m5Var.pp;
-        if (be2Var != null) {
-            be2Var.tt = true;
+        zf2 zf2Var = m5Var.pp;
+        if (zf2Var != null) {
+            zf2Var.tt = true;
         }
     }
 
@@ -991,7 +991,7 @@ public abstract class l4 extends ComponentActivity implements o4 {
         agVar.qq();
         super.onResume();
         this.yy = true;
-        ((li0) agVar.d).vv.xx(true);
+        ((wi0) agVar.d).uu.xx(true);
     }
 
     @Override // android.app.Activity
@@ -1010,12 +1010,12 @@ public abstract class l4 extends ComponentActivity implements o4 {
         tt();
         m5 m5Var = (m5) mm();
         m5Var.zz();
-        be2 be2Var = m5Var.pp;
-        if (be2Var != null) {
-            be2Var.tt = false;
-            ed2 ed2Var = be2Var.ss;
-            if (ed2Var != null) {
-                ed2Var.a();
+        zf2 zf2Var = m5Var.pp;
+        if (zf2Var != null) {
+            zf2Var.tt = false;
+            ze2 ze2Var = zf2Var.ss;
+            if (ze2Var != null) {
+                ze2Var.a();
             }
         }
     }
@@ -1036,8 +1036,8 @@ public abstract class l4 extends ComponentActivity implements o4 {
 
     public final void pp() {
         super.onDestroy();
-        ((li0) this.vv.d).vv.kk();
-        this.ww.d(lt0.ON_DESTROY);
+        ((wi0) this.vv.d).uu.kk();
+        this.ww.d(au0.ON_DESTROY);
     }
 
     public final boolean qq(int i, MenuItem menuItem) {
@@ -1045,19 +1045,19 @@ public abstract class l4 extends ComponentActivity implements o4 {
             return true;
         }
         if (i == 6) {
-            return ((li0) this.vv.d).vv.ii();
+            return ((wi0) this.vv.d).uu.ii();
         }
         return false;
     }
 
     public final void rr() {
         super.onPostResume();
-        this.ww.d(lt0.ON_RESUME);
-        wi0 wi0Var = ((li0) this.vv.d).vv;
-        wi0Var.b0 = false;
-        wi0Var.b1 = false;
-        wi0Var.c3.g = false;
-        wi0Var.tt(7);
+        this.ww.d(au0.ON_RESUME);
+        hj0 hj0Var = ((wi0) this.vv.d).uu;
+        hj0Var.b0 = false;
+        hj0Var.b1 = false;
+        hj0Var.c3.g = false;
+        hj0Var.tt(7);
     }
 
     @Override // androidx.activity.ComponentActivity, android.app.Activity
@@ -1075,24 +1075,24 @@ public abstract class l4 extends ComponentActivity implements o4 {
     public final void ss() {
         ag agVar = this.vv;
         agVar.qq();
-        li0 li0Var = (li0) agVar.d;
+        wi0 wi0Var = (wi0) agVar.d;
         super.onStart();
         this.zz = false;
         if (!this.xx) {
             this.xx = true;
-            wi0 wi0Var = li0Var.vv;
-            wi0Var.b0 = false;
-            wi0Var.b1 = false;
-            wi0Var.c3.g = false;
-            wi0Var.tt(4);
+            hj0 hj0Var = wi0Var.uu;
+            hj0Var.b0 = false;
+            hj0Var.b1 = false;
+            hj0Var.c3.g = false;
+            hj0Var.tt(4);
         }
-        li0Var.vv.xx(true);
-        this.ww.d(lt0.ON_START);
-        wi0 wi0Var2 = li0Var.vv;
-        wi0Var2.b0 = false;
-        wi0Var2.b1 = false;
-        wi0Var2.c3.g = false;
-        wi0Var2.tt(5);
+        wi0Var.uu.xx(true);
+        this.ww.d(au0.ON_START);
+        hj0 hj0Var2 = wi0Var.uu;
+        hj0Var2.b0 = false;
+        hj0Var2.b1 = false;
+        hj0Var2.c3.g = false;
+        hj0Var2.tt(5);
     }
 
     public final void tt() {
@@ -1101,12 +1101,12 @@ public abstract class l4 extends ComponentActivity implements o4 {
         this.zz = true;
         do {
             agVar = this.vv;
-        } while (oo(((li0) agVar.d).vv));
-        wi0 wi0Var = ((li0) agVar.d).vv;
-        wi0Var.b1 = true;
-        wi0Var.c3.g = true;
-        wi0Var.tt(4);
-        this.ww.d(lt0.ON_STOP);
+        } while (oo(((wi0) agVar.d).uu));
+        hj0 hj0Var = ((wi0) agVar.d).uu;
+        hj0Var.b1 = true;
+        hj0Var.c3.g = true;
+        hj0Var.tt(4);
+        this.ww.d(au0.ON_STOP);
     }
 
     @Override // androidx.activity.ComponentActivity, android.app.Activity
@@ -1123,7 +1123,7 @@ public abstract class l4 extends ComponentActivity implements o4 {
 
     @Override // android.app.Activity, android.view.LayoutInflater.Factory2
     public final View onCreateView(View view, String str, Context context, AttributeSet attributeSet) {
-        View viewOnCreateView = ((li0) this.vv.d).vv.f.onCreateView(view, str, context, attributeSet);
+        View viewOnCreateView = ((wi0) this.vv.d).uu.f.onCreateView(view, str, context, attributeSet);
         return viewOnCreateView == null ? super.onCreateView(view, str, context, attributeSet) : viewOnCreateView;
     }
 }

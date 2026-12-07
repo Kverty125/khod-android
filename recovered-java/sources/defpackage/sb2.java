@@ -1,46 +1,33 @@
 package defpackage;
 
-import android.content.res.Resources;
-import android.graphics.drawable.Drawable;
-import android.graphics.drawable.VectorDrawable;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class sb2 extends Drawable.ConstantState {
-    public final Drawable.ConstantState a;
+public final class sb2 {
+    public final String a;
+    public final long b;
 
-    public sb2(Drawable.ConstantState constantState) {
-        this.a = constantState;
+    public sb2(String str) {
+        long jNanoTime = System.nanoTime();
+        this.a = str;
+        this.b = jNanoTime;
     }
 
-    @Override // android.graphics.drawable.Drawable.ConstantState
-    public final boolean canApplyTheme() {
-        return this.a.canApplyTheme();
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof sb2)) {
+            return false;
+        }
+        sb2 sb2Var = (sb2) obj;
+        return this.a.equals(sb2Var.a) && this.b == sb2Var.b;
     }
 
-    @Override // android.graphics.drawable.Drawable.ConstantState
-    public int getChangingConfigurations() {
-        return this.a.getChangingConfigurations();
+    public final int hashCode() {
+        return Long.hashCode(this.b) + (this.a.hashCode() * 31);
     }
 
-    @Override // android.graphics.drawable.Drawable.ConstantState
-    public final Drawable newDrawable() {
-        tb2 tb2Var = new tb2();
-        tb2Var.c = (VectorDrawable) this.a.newDrawable();
-        return tb2Var;
-    }
-
-    @Override // android.graphics.drawable.Drawable.ConstantState
-    public final Drawable newDrawable(Resources resources) {
-        tb2 tb2Var = new tb2();
-        tb2Var.c = (VectorDrawable) this.a.newDrawable(resources);
-        return tb2Var;
-    }
-
-    @Override // android.graphics.drawable.Drawable.ConstantState
-    public final Drawable newDrawable(Resources resources, Resources.Theme theme) {
-        tb2 tb2Var = new tb2();
-        tb2Var.c = (VectorDrawable) this.a.newDrawable(resources, theme);
-        return tb2Var;
+    public final String toString() {
+        return "Screen(name=" + this.a + ", since=" + this.b + ")";
     }
 }

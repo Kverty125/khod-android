@@ -1,38 +1,39 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class rl1 {
-    public static final rl1 c;
-    public static final rl1 d;
-    public static final rl1 e;
-    public static final rl1 f;
-    public static final rl1 g;
-    public static final /* synthetic */ rl1[] h;
+    public final String a;
+    public final byte b;
+    public final byte c;
+    public final short d;
 
-    static {
-        rl1 rl1Var = new rl1("POINT", 0);
-        c = rl1Var;
-        rl1 rl1Var2 = new rl1("XRAY", 1);
-        d = rl1Var2;
-        rl1 rl1Var3 = new rl1("LIMIT", 2);
-        e = rl1Var3;
-        rl1 rl1Var4 = new rl1("READY", 3);
-        f = rl1Var4;
-        rl1 rl1Var5 = new rl1("UNREAD", 4);
-        g = rl1Var5;
-        rl1[] rl1VarArr = {rl1Var, rl1Var2, rl1Var3, rl1Var4, rl1Var5};
-        h = rl1VarArr;
-        oy.ll(rl1VarArr);
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Type inference failed for: r1v1, types: [int, short] */
+    public rl1(int i, int i2, long j, String str) {
+        str.getClass();
+        this.a = str;
+        this.b = i;
+        this.c = i2;
+        this.d = (int) j;
     }
 
-    public static rl1 valueOf(String str) {
-        return (rl1) Enum.valueOf(rl1.class, str);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof rl1)) {
+            return false;
+        }
+        rl1 rl1Var = (rl1) obj;
+        return yq0.a(this.a, rl1Var.a) && this.b == rl1Var.b && this.c == rl1Var.c && ((long) this.d) == ((long) rl1Var.d);
     }
 
-    public static rl1[] values() {
-        return (rl1[]) h.clone();
+    public final int hashCode() {
+        return Long.hashCode(this.d) + uj0.d(this.c, uj0.d(this.b, this.a.hashCode() * 31, 31), 31);
+    }
+
+    public final String toString() {
+        return "ProbeRequest(fen=" + this.a + ", depth=" + ((int) this.b) + ", multiPv=" + ((int) this.c) + ", timeoutMs=" + this.d + ")";
     }
 }

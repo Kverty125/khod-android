@@ -1,73 +1,84 @@
-.class public abstract Ljc2;
+.class public final synthetic Ljc2;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Ln32;
+
+
+# instance fields
+.field public final synthetic c:Lsl;
+
+.field public final synthetic d:Lbc;
+
+.field public final synthetic e:I
 
 
 # direct methods
-.method public static a(Landroid/view/View;)Lze2;
-    .locals 2
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/View;->getRootWindowInsets()Landroid/view/WindowInsets;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    const/4 v1, 0x0
-
-    .line 6
-    if-nez v0, :cond_0
-
-    .line 7
-    .line 8
-    return-object v1
-
-    .line 9
-    :cond_0
-    invoke-static {v0, v1}, Lze2;->g(Landroid/view/WindowInsets;Landroid/view/View;)Lze2;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object v0
-
-    .line 13
-    iget-object v1, v0, Lze2;->a:Lwe2;
-
-    .line 14
-    .line 15
-    invoke-virtual {v1, v0}, Lwe2;->qq(Lze2;)V
-
-    .line 16
-    .line 17
-    .line 18
-    invoke-virtual {p0}, Landroid/view/View;->getRootView()Landroid/view/View;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object p0
-
-    .line 22
-    invoke-virtual {v1, p0}, Lwe2;->d(Landroid/view/View;)V
-
-    .line 23
-    .line 24
-    .line 25
-    return-object v0
-.end method
-
-.method public static b(Landroid/view/View;II)V
+.method public synthetic constructor <init>(Lsl;Lbc;I)V
     .locals 0
 
     .line 1
-    invoke-virtual {p0, p1, p2}, Landroid/view/View;->setScrollIndicators(II)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
+    iput-object p1, p0, Ljc2;->c:Lsl;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Ljc2;->d:Lbc;
+
+    .line 7
+    .line 8
+    iput p3, p0, Ljc2;->e:I
+
+    .line 9
+    .line 10
     return-void
+.end method
+
+
+# virtual methods
+.method public final d()Ljava/lang/Object;
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Ljc2;->c:Lsl;
+
+    .line 2
+    .line 3
+    iget-object v0, v0, Lsl;->d:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    check-cast v0, Lph2;
+
+    .line 6
+    .line 7
+    iget v1, p0, Ljc2;->e:I
+
+    .line 8
+    .line 9
+    add-int/lit8 v1, v1, 0x1
+
+    .line 10
+    .line 11
+    const/4 v2, 0x0
+
+    .line 12
+    iget-object p0, p0, Ljc2;->d:Lbc;
+
+    .line 13
+    .line 14
+    invoke-virtual {v0, p0, v1, v2}, Lph2;->g2(Lbc;IZ)V
+
+    .line 15
+    .line 16
+    .line 17
+    const/4 p0, 0x0
+
+    .line 18
+    return-object p0
 .end method

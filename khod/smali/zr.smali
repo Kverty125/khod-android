@@ -1,81 +1,79 @@
 .class public final Lzr;
-.super Ln10;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public f:Lyr;
+.field public final synthetic c:B
 
-.field public g:Ljava/io/File;
-
-.field public h:Z
-
-.field public synthetic ii:Ljava/lang/Object;
-
-.field public final synthetic jj:Lil;
-
-.field public kk:I
+.field public final synthetic d:Ljava/net/HttpURLConnection;
 
 
 # direct methods
-.method public constructor <init>(Lil;Ln10;)V
+.method public synthetic constructor <init>(Ljava/net/HttpURLConnection;B)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lzr;->jj:Lil;
+    iput-byte p2, p0, Lzr;->c:B
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, Ln10;-><init>(Lm10;)V
+    iput-object p1, p0, Lzr;->d:Ljava/net/HttpURLConnection;
 
     .line 4
     .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 6
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final kk(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 2
+.method public final run()V
+    .locals 1
 
     .line 1
-    iput-object p1, p0, Lzr;->ii:Ljava/lang/Object;
+    iget-byte v0, p0, Lzr;->c:B
 
     .line 2
     .line 3
-    iget p1, p0, Lzr;->kk:I
+    iget-object p0, p0, Lzr;->d:Ljava/net/HttpURLConnection;
 
     .line 4
     .line 5
-    const/high16 v0, -0x80000000
+    packed-switch v0, :pswitch_data_0
 
     .line 6
     .line 7
-    or-int/2addr p1, v0
-
     .line 8
-    iput p1, p0, Lzr;->kk:I
+    invoke-virtual {p0}, Ljava/net/HttpURLConnection;->disconnect()V
 
     .line 9
     .line 10
-    const/4 p1, 0x0
-
     .line 11
-    const/4 v0, 0x0
+    return-void
 
     .line 12
-    iget-object v1, p0, Lzr;->jj:Lil;
+    :pswitch_0
+    invoke-virtual {p0}, Ljava/net/HttpURLConnection;->disconnect()V
 
     .line 13
     .line 14
-    invoke-virtual {v1, p1, v0, p0}, Lil;->a(Lyr;ZLn10;)Ljava/lang/Object;
-
     .line 15
-    .line 16
-    .line 17
-    move-result-object p0
+    return-void
 
-    .line 18
-    return-object p0
+    .line 16
+    nop
+
+    .line 17
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

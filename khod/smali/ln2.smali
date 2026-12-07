@@ -1,50 +1,118 @@
 .class public final Lln2;
-.super Ljava/util/concurrent/TimeoutException;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Ljava/util/concurrent/ThreadFactory;
 
 
-# virtual methods
-.method public final declared-synchronized fillInStackTrace()Ljava/lang/Throwable;
+# instance fields
+.field public final a:Ljava/util/concurrent/ThreadFactory;
+
+.field public final b:Ljava/util/concurrent/atomic/AtomicInteger;
+
+
+# direct methods
+.method public constructor <init>(Lje;)V
     .locals 1
 
     .line 1
-    monitor-enter p0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    const/4 v0, 0x0
-
     .line 3
-    :try_start_0
-    new-array v0, v0, [Ljava/lang/StackTraceElement;
+    .line 4
+    invoke-static {}, Ljava/util/concurrent/Executors;->defaultThreadFactory()Ljava/util/concurrent/ThreadFactory;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p1
+
+    .line 8
+    iput-object p1, p0, Lln2;->a:Ljava/util/concurrent/ThreadFactory;
+
+    .line 9
+    .line 10
+    new-instance p1, Ljava/util/concurrent/atomic/AtomicInteger;
+
+    .line 11
+    .line 12
+    const/4 v0, 0x1
+
+    .line 13
+    invoke-direct {p1, v0}, Ljava/util/concurrent/atomic/AtomicInteger;-><init>(I)V
+
+    .line 14
+    .line 15
+    .line 16
+    iput-object p1, p0, Lln2;->b:Ljava/util/concurrent/atomic/AtomicInteger;
+
+    .line 17
+    .line 18
+    return-void
+.end method
+
+
+# virtual methods
+.method public final newThread(Ljava/lang/Runnable;)Ljava/lang/Thread;
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lln2;->a:Ljava/util/concurrent/ThreadFactory;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1}, Ljava/util/concurrent/ThreadFactory;->newThread(Ljava/lang/Runnable;)Ljava/lang/Thread;
 
     .line 4
     .line 5
-    invoke-virtual {p0, v0}, Ljava/lang/Throwable;->setStackTrace([Ljava/lang/StackTraceElement;)V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
     .line 6
-    .line 7
-    .line 8
-    monitor-exit p0
+    move-result-object p1
 
+    .line 7
+    iget-object p0, p0, Lln2;->b:Ljava/util/concurrent/atomic/AtomicInteger;
+
+    .line 8
     .line 9
-    return-object p0
+    invoke-virtual {p0}, Ljava/util/concurrent/atomic/AtomicInteger;->getAndIncrement()I
 
     .line 10
-    :goto_0
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
     .line 11
-    throw v0
-
     .line 12
-    :catchall_0
-    move-exception v0
+    move-result p0
 
     .line 13
-    goto :goto_0
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 14
+    .line 15
+    const-string v1, "PlayBillingLibrary-"
+
+    .line 16
+    .line 17
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 18
+    .line 19
+    .line 20
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 21
+    .line 22
+    .line 23
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object p0
+
+    .line 27
+    invoke-virtual {p1, p0}, Ljava/lang/Thread;->setName(Ljava/lang/String;)V
+
+    .line 28
+    .line 29
+    .line 30
+    return-object p1
 .end method

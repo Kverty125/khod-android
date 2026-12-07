@@ -1,6 +1,6 @@
 .class public final synthetic Lc8;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
 .implements Landroid/widget/CompoundButton$OnCheckedChangeListener;
@@ -9,9 +9,9 @@
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lio1;
+.field public final synthetic b:Lyp1;
 
-.field public final synthetic c:Lmo1;
+.field public final synthetic c:Lcq1;
 
 .field public final synthetic d:Landroid/widget/TextView;
 
@@ -29,9 +29,9 @@
 
 .field public final synthetic kk:Landroid/widget/TextView;
 
-.field public final synthetic ll:Lmo1;
+.field public final synthetic ll:Lcq1;
 
-.field public final synthetic mm:Lhf1;
+.field public final synthetic mm:Lsg1;
 
 .field public final synthetic nn:Lg8;
 
@@ -39,7 +39,7 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(Lio1;Lmo1;Landroid/widget/TextView;Lcom/chess/assistant/MainActivity;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/TextView;Lmo1;Lhf1;Lg8;Landroid/widget/Spinner;B)V
+.method public synthetic constructor <init>(Lyp1;Lcq1;Landroid/widget/TextView;Lcom/chess/assistant/MainActivity;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/TextView;Lcq1;Lsg1;Lg8;Landroid/widget/Spinner;B)V
     .locals 1
 
     .line 1
@@ -51,11 +51,11 @@
 
     .line 4
     .line 5
-    iput-object p1, p0, Lc8;->b:Lio1;
+    iput-object p1, p0, Lc8;->b:Lyp1;
 
     .line 6
     .line 7
-    iput-object p2, p0, Lc8;->c:Lmo1;
+    iput-object p2, p0, Lc8;->c:Lcq1;
 
     .line 8
     .line 9
@@ -91,11 +91,11 @@
 
     .line 24
     .line 25
-    iput-object p11, p0, Lc8;->ll:Lmo1;
+    iput-object p11, p0, Lc8;->ll:Lcq1;
 
     .line 26
     .line 27
-    iput-object p12, p0, Lc8;->mm:Lhf1;
+    iput-object p12, p0, Lc8;->mm:Lsg1;
 
     .line 28
     .line 29
@@ -137,11 +137,11 @@
 
     .line 8
     .line 9
-    iget-object v4, v0, Lc8;->mm:Lhf1;
+    iget-object v4, v0, Lc8;->mm:Lsg1;
 
     .line 10
     .line 11
-    iget-object v5, v0, Lc8;->b:Lio1;
+    iget-object v5, v0, Lc8;->b:Lyp1;
 
     .line 12
     .line 13
@@ -155,7 +155,7 @@
     .line 17
     .line 18
     .line 19
-    iget-boolean v1, v5, Lio1;->c:Z
+    iget-boolean v1, v5, Lyp1;->c:Z
 
     .line 20
     .line 21
@@ -163,18 +163,18 @@
 
     .line 22
     .line 23
-    iget-object v7, v0, Lc8;->c:Lmo1;
+    iget-object v7, v0, Lc8;->c:Lcq1;
 
     .line 24
     .line 25
-    iget-object v1, v7, Lmo1;->c:Ljava/lang/Object;
+    iget-object v1, v7, Lcq1;->c:Ljava/lang/Object;
 
     .line 26
     .line 27
     move-object v8, v1
 
     .line 28
-    check-cast v8, Lje1;
+    check-cast v8, Ltf1;
 
     .line 29
     .line 30
@@ -232,7 +232,7 @@
 
     .line 53
     .line 54
-    invoke-static/range {v8 .. v22}, Lje1;->b(Lje1;IIIIZZZIIIZZZI)Lje1;
+    invoke-static/range {v8 .. v22}, Ltf1;->b(Ltf1;IIIIZZZIIIZZZI)Ltf1;
 
     .line 55
     .line 56
@@ -240,7 +240,7 @@
     move-result-object v1
 
     .line 58
-    invoke-virtual {v1}, Lje1;->f()Lje1;
+    invoke-virtual {v1}, Ltf1;->f()Ltf1;
 
     .line 59
     .line 60
@@ -248,7 +248,7 @@
     move-result-object v1
 
     .line 62
-    iput-object v1, v7, Lmo1;->c:Ljava/lang/Object;
+    iput-object v1, v7, Lcq1;->c:Ljava/lang/Object;
 
     .line 63
     .line 64
@@ -284,16 +284,16 @@
 
     .line 79
     .line 80
-    iget-object v14, v0, Lc8;->ll:Lmo1;
+    iget-object v14, v0, Lc8;->ll:Lcq1;
 
     .line 81
     .line 82
-    invoke-static/range {v5 .. v14}, Lrm1;->f3(Landroid/widget/TextView;Landroid/content/Context;Lmo1;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/TextView;Lmo1;)V
+    invoke-static/range {v5 .. v14}, Lyz1;->j2(Landroid/widget/TextView;Landroid/content/Context;Lcq1;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/TextView;Lcq1;)V
 
     .line 83
     .line 84
     .line 85
-    invoke-static {v4, v7, v3, v2, v14}, Lrm1;->g2(Lhf1;Lmo1;Lg8;Landroid/widget/Spinner;Lmo1;)V
+    invoke-static {v4, v7, v3, v2, v14}, Lyz1;->go(Lsg1;Lcq1;Lg8;Landroid/widget/Spinner;Lcq1;)V
 
     .line 86
     .line 87
@@ -308,7 +308,7 @@
     .line 90
     .line 91
     .line 92
-    iget-boolean v1, v5, Lio1;->c:Z
+    iget-boolean v1, v5, Lyp1;->c:Z
 
     .line 93
     .line 94
@@ -316,18 +316,18 @@
 
     .line 95
     .line 96
-    iget-object v7, v0, Lc8;->c:Lmo1;
+    iget-object v7, v0, Lc8;->c:Lcq1;
 
     .line 97
     .line 98
-    iget-object v1, v7, Lmo1;->c:Ljava/lang/Object;
+    iget-object v1, v7, Lcq1;->c:Ljava/lang/Object;
 
     .line 99
     .line 100
     move-object v15, v1
 
     .line 101
-    check-cast v15, Lje1;
+    check-cast v15, Ltf1;
 
     .line 102
     .line 103
@@ -392,7 +392,7 @@
 
     .line 133
     .line 134
-    invoke-static/range {v15 .. v29}, Lje1;->b(Lje1;IIIIZZZIIIZZZI)Lje1;
+    invoke-static/range {v15 .. v29}, Ltf1;->b(Ltf1;IIIIZZZIIIZZZI)Ltf1;
 
     .line 135
     .line 136
@@ -400,7 +400,7 @@
     move-result-object v1
 
     .line 138
-    invoke-virtual {v1}, Lje1;->f()Lje1;
+    invoke-virtual {v1}, Ltf1;->f()Ltf1;
 
     .line 139
     .line 140
@@ -408,7 +408,7 @@
     move-result-object v1
 
     .line 142
-    iput-object v1, v7, Lmo1;->c:Ljava/lang/Object;
+    iput-object v1, v7, Lcq1;->c:Ljava/lang/Object;
 
     .line 143
     .line 144
@@ -444,16 +444,16 @@
 
     .line 159
     .line 160
-    iget-object v14, v0, Lc8;->ll:Lmo1;
+    iget-object v14, v0, Lc8;->ll:Lcq1;
 
     .line 161
     .line 162
-    invoke-static/range {v5 .. v14}, Lrm1;->f3(Landroid/widget/TextView;Landroid/content/Context;Lmo1;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/TextView;Lmo1;)V
+    invoke-static/range {v5 .. v14}, Lyz1;->j2(Landroid/widget/TextView;Landroid/content/Context;Lcq1;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/TextView;Lcq1;)V
 
     .line 163
     .line 164
     .line 165
-    invoke-static {v4, v7, v3, v2, v14}, Lrm1;->g2(Lhf1;Lmo1;Lg8;Landroid/widget/Spinner;Lmo1;)V
+    invoke-static {v4, v7, v3, v2, v14}, Lyz1;->go(Lsg1;Lcq1;Lg8;Landroid/widget/Spinner;Lcq1;)V
 
     .line 166
     .line 167
@@ -468,7 +468,7 @@
     .line 170
     .line 171
     .line 172
-    iget-boolean v1, v5, Lio1;->c:Z
+    iget-boolean v1, v5, Lyp1;->c:Z
 
     .line 173
     .line 174
@@ -476,18 +476,18 @@
 
     .line 175
     .line 176
-    iget-object v7, v0, Lc8;->c:Lmo1;
+    iget-object v7, v0, Lc8;->c:Lcq1;
 
     .line 177
     .line 178
-    iget-object v1, v7, Lmo1;->c:Ljava/lang/Object;
+    iget-object v1, v7, Lcq1;->c:Ljava/lang/Object;
 
     .line 179
     .line 180
     move-object v15, v1
 
     .line 181
-    check-cast v15, Lje1;
+    check-cast v15, Ltf1;
 
     .line 182
     .line 183
@@ -552,7 +552,7 @@
 
     .line 213
     .line 214
-    invoke-static/range {v15 .. v29}, Lje1;->b(Lje1;IIIIZZZIIIZZZI)Lje1;
+    invoke-static/range {v15 .. v29}, Ltf1;->b(Ltf1;IIIIZZZIIIZZZI)Ltf1;
 
     .line 215
     .line 216
@@ -560,7 +560,7 @@
     move-result-object v1
 
     .line 218
-    invoke-virtual {v1}, Lje1;->f()Lje1;
+    invoke-virtual {v1}, Ltf1;->f()Ltf1;
 
     .line 219
     .line 220
@@ -568,7 +568,7 @@
     move-result-object v1
 
     .line 222
-    iput-object v1, v7, Lmo1;->c:Ljava/lang/Object;
+    iput-object v1, v7, Lcq1;->c:Ljava/lang/Object;
 
     .line 223
     .line 224
@@ -604,16 +604,16 @@
 
     .line 239
     .line 240
-    iget-object v14, v0, Lc8;->ll:Lmo1;
+    iget-object v14, v0, Lc8;->ll:Lcq1;
 
     .line 241
     .line 242
-    invoke-static/range {v5 .. v14}, Lrm1;->f3(Landroid/widget/TextView;Landroid/content/Context;Lmo1;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/TextView;Lmo1;)V
+    invoke-static/range {v5 .. v14}, Lyz1;->j2(Landroid/widget/TextView;Landroid/content/Context;Lcq1;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/TextView;Lcq1;)V
 
     .line 243
     .line 244
     .line 245
-    invoke-static {v4, v7, v3, v2, v14}, Lrm1;->g2(Lhf1;Lmo1;Lg8;Landroid/widget/Spinner;Lmo1;)V
+    invoke-static {v4, v7, v3, v2, v14}, Lyz1;->go(Lsg1;Lcq1;Lg8;Landroid/widget/Spinner;Lcq1;)V
 
     .line 246
     .line 247
@@ -628,7 +628,7 @@
     .line 250
     .line 251
     .line 252
-    iget-boolean v1, v5, Lio1;->c:Z
+    iget-boolean v1, v5, Lyp1;->c:Z
 
     .line 253
     .line 254
@@ -636,18 +636,18 @@
 
     .line 255
     .line 256
-    iget-object v7, v0, Lc8;->c:Lmo1;
+    iget-object v7, v0, Lc8;->c:Lcq1;
 
     .line 257
     .line 258
-    iget-object v1, v7, Lmo1;->c:Ljava/lang/Object;
+    iget-object v1, v7, Lcq1;->c:Ljava/lang/Object;
 
     .line 259
     .line 260
     move-object v15, v1
 
     .line 261
-    check-cast v15, Lje1;
+    check-cast v15, Ltf1;
 
     .line 262
     .line 263
@@ -712,7 +712,7 @@
 
     .line 293
     .line 294
-    invoke-static/range {v15 .. v29}, Lje1;->b(Lje1;IIIIZZZIIIZZZI)Lje1;
+    invoke-static/range {v15 .. v29}, Ltf1;->b(Ltf1;IIIIZZZIIIZZZI)Ltf1;
 
     .line 295
     .line 296
@@ -720,7 +720,7 @@
     move-result-object v1
 
     .line 298
-    invoke-virtual {v1}, Lje1;->f()Lje1;
+    invoke-virtual {v1}, Ltf1;->f()Ltf1;
 
     .line 299
     .line 300
@@ -728,7 +728,7 @@
     move-result-object v1
 
     .line 302
-    iput-object v1, v7, Lmo1;->c:Ljava/lang/Object;
+    iput-object v1, v7, Lcq1;->c:Ljava/lang/Object;
 
     .line 303
     .line 304
@@ -764,16 +764,16 @@
 
     .line 319
     .line 320
-    iget-object v14, v0, Lc8;->ll:Lmo1;
+    iget-object v14, v0, Lc8;->ll:Lcq1;
 
     .line 321
     .line 322
-    invoke-static/range {v5 .. v14}, Lrm1;->f3(Landroid/widget/TextView;Landroid/content/Context;Lmo1;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/TextView;Lmo1;)V
+    invoke-static/range {v5 .. v14}, Lyz1;->j2(Landroid/widget/TextView;Landroid/content/Context;Lcq1;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/TextView;Lcq1;)V
 
     .line 323
     .line 324
     .line 325
-    invoke-static {v4, v7, v3, v2, v14}, Lrm1;->g2(Lhf1;Lmo1;Lg8;Landroid/widget/Spinner;Lmo1;)V
+    invoke-static {v4, v7, v3, v2, v14}, Lyz1;->go(Lsg1;Lcq1;Lg8;Landroid/widget/Spinner;Lcq1;)V
 
     .line 326
     .line 327
@@ -788,7 +788,7 @@
     .line 330
     .line 331
     .line 332
-    iget-boolean v1, v5, Lio1;->c:Z
+    iget-boolean v1, v5, Lyp1;->c:Z
 
     .line 333
     .line 334
@@ -796,18 +796,18 @@
 
     .line 335
     .line 336
-    iget-object v7, v0, Lc8;->c:Lmo1;
+    iget-object v7, v0, Lc8;->c:Lcq1;
 
     .line 337
     .line 338
-    iget-object v1, v7, Lmo1;->c:Ljava/lang/Object;
+    iget-object v1, v7, Lcq1;->c:Ljava/lang/Object;
 
     .line 339
     .line 340
     move-object v15, v1
 
     .line 341
-    check-cast v15, Lje1;
+    check-cast v15, Ltf1;
 
     .line 342
     .line 343
@@ -872,7 +872,7 @@
 
     .line 373
     .line 374
-    invoke-static/range {v15 .. v29}, Lje1;->b(Lje1;IIIIZZZIIIZZZI)Lje1;
+    invoke-static/range {v15 .. v29}, Ltf1;->b(Ltf1;IIIIZZZIIIZZZI)Ltf1;
 
     .line 375
     .line 376
@@ -880,7 +880,7 @@
     move-result-object v1
 
     .line 378
-    invoke-virtual {v1}, Lje1;->f()Lje1;
+    invoke-virtual {v1}, Ltf1;->f()Ltf1;
 
     .line 379
     .line 380
@@ -888,7 +888,7 @@
     move-result-object v1
 
     .line 382
-    iput-object v1, v7, Lmo1;->c:Ljava/lang/Object;
+    iput-object v1, v7, Lcq1;->c:Ljava/lang/Object;
 
     .line 383
     .line 384
@@ -924,16 +924,16 @@
 
     .line 399
     .line 400
-    iget-object v14, v0, Lc8;->ll:Lmo1;
+    iget-object v14, v0, Lc8;->ll:Lcq1;
 
     .line 401
     .line 402
-    invoke-static/range {v5 .. v14}, Lrm1;->f3(Landroid/widget/TextView;Landroid/content/Context;Lmo1;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/TextView;Lmo1;)V
+    invoke-static/range {v5 .. v14}, Lyz1;->j2(Landroid/widget/TextView;Landroid/content/Context;Lcq1;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/TextView;Lcq1;)V
 
     .line 403
     .line 404
     .line 405
-    invoke-static {v4, v7, v3, v2, v14}, Lrm1;->g2(Lhf1;Lmo1;Lg8;Landroid/widget/Spinner;Lmo1;)V
+    invoke-static {v4, v7, v3, v2, v14}, Lyz1;->go(Lsg1;Lcq1;Lg8;Landroid/widget/Spinner;Lcq1;)V
 
     .line 406
     .line 407
@@ -948,7 +948,7 @@
     .line 410
     .line 411
     .line 412
-    iget-boolean v1, v5, Lio1;->c:Z
+    iget-boolean v1, v5, Lyp1;->c:Z
 
     .line 413
     .line 414
@@ -956,18 +956,18 @@
 
     .line 415
     .line 416
-    iget-object v7, v0, Lc8;->c:Lmo1;
+    iget-object v7, v0, Lc8;->c:Lcq1;
 
     .line 417
     .line 418
-    iget-object v1, v7, Lmo1;->c:Ljava/lang/Object;
+    iget-object v1, v7, Lcq1;->c:Ljava/lang/Object;
 
     .line 419
     .line 420
     move-object v15, v1
 
     .line 421
-    check-cast v15, Lje1;
+    check-cast v15, Ltf1;
 
     .line 422
     .line 423
@@ -1032,7 +1032,7 @@
 
     .line 453
     .line 454
-    invoke-static/range {v15 .. v29}, Lje1;->b(Lje1;IIIIZZZIIIZZZI)Lje1;
+    invoke-static/range {v15 .. v29}, Ltf1;->b(Ltf1;IIIIZZZIIIZZZI)Ltf1;
 
     .line 455
     .line 456
@@ -1040,7 +1040,7 @@
     move-result-object v1
 
     .line 458
-    invoke-virtual {v1}, Lje1;->f()Lje1;
+    invoke-virtual {v1}, Ltf1;->f()Ltf1;
 
     .line 459
     .line 460
@@ -1048,7 +1048,7 @@
     move-result-object v1
 
     .line 462
-    iput-object v1, v7, Lmo1;->c:Ljava/lang/Object;
+    iput-object v1, v7, Lcq1;->c:Ljava/lang/Object;
 
     .line 463
     .line 464
@@ -1084,16 +1084,16 @@
 
     .line 479
     .line 480
-    iget-object v14, v0, Lc8;->ll:Lmo1;
+    iget-object v14, v0, Lc8;->ll:Lcq1;
 
     .line 481
     .line 482
-    invoke-static/range {v5 .. v14}, Lrm1;->f3(Landroid/widget/TextView;Landroid/content/Context;Lmo1;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/TextView;Lmo1;)V
+    invoke-static/range {v5 .. v14}, Lyz1;->j2(Landroid/widget/TextView;Landroid/content/Context;Lcq1;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/TextView;Lcq1;)V
 
     .line 483
     .line 484
     .line 485
-    invoke-static {v4, v7, v3, v2, v14}, Lrm1;->g2(Lhf1;Lmo1;Lg8;Landroid/widget/Spinner;Lmo1;)V
+    invoke-static {v4, v7, v3, v2, v14}, Lyz1;->go(Lsg1;Lcq1;Lg8;Landroid/widget/Spinner;Lcq1;)V
 
     .line 486
     .line 487

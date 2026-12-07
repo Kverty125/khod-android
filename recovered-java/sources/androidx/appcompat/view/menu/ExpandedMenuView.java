@@ -7,40 +7,40 @@ import android.util.AttributeSet;
 import android.view.View;
 import android.widget.AdapterView;
 import android.widget.ListView;
-import defpackage.a21;
-import defpackage.b21;
-import defpackage.e21;
-import defpackage.rf2;
+import defpackage.l31;
+import defpackage.ph2;
+import defpackage.s21;
 import defpackage.t21;
+import defpackage.w21;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ExpandedMenuView extends ListView implements a21, t21, AdapterView.OnItemClickListener {
+public final class ExpandedMenuView extends ListView implements s21, l31, AdapterView.OnItemClickListener {
     public static final int[] d = {R.attr.background, R.attr.divider};
-    public b21 c;
+    public t21 c;
 
     public ExpandedMenuView(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
         setOnItemClickListener(this);
-        rf2 rf2VarD3 = rf2.d3(R.attr.listViewStyle, 0, context, attributeSet, d);
-        TypedArray typedArray = (TypedArray) rf2VarD3.e;
+        ph2 ph2VarE2 = ph2.e2(R.attr.listViewStyle, 0, context, attributeSet, d);
+        TypedArray typedArray = (TypedArray) ph2VarE2.e;
         if (typedArray.hasValue(0)) {
-            setBackgroundDrawable(rf2VarD3.zz(0));
+            setBackgroundDrawable(ph2VarE2.a2(0));
         }
         if (typedArray.hasValue(1)) {
-            setDivider(rf2VarD3.zz(1));
+            setDivider(ph2VarE2.a2(1));
         }
-        rf2VarD3.f0();
+        ph2VarE2.f3();
     }
 
-    @Override // defpackage.a21
-    public final boolean a(e21 e21Var) {
-        return this.c.qq(e21Var, null, 0);
+    @Override // defpackage.s21
+    public final boolean a(w21 w21Var) {
+        return this.c.qq(w21Var, null, 0);
     }
 
-    @Override // defpackage.t21
-    public final void b(b21 b21Var) {
-        this.c = b21Var;
+    @Override // defpackage.l31
+    public final void b(t21 t21Var) {
+        this.c = t21Var;
     }
 
     public int getWindowAnimations() {
@@ -55,6 +55,6 @@ public final class ExpandedMenuView extends ListView implements a21, t21, Adapte
 
     @Override // android.widget.AdapterView.OnItemClickListener
     public final void onItemClick(AdapterView adapterView, View view, int i, long j) {
-        a((e21) getAdapter().getItem(i));
+        a((w21) getAdapter().getItem(i));
     }
 }

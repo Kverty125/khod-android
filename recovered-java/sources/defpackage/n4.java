@@ -11,7 +11,7 @@ import android.view.accessibility.AccessibilityEvent;
 import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.Button;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public class n4 extends Button implements kb {
     public final l1 c;
@@ -21,8 +21,8 @@ public class n4 extends Button implements kb {
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public n4(Context context, AttributeSet attributeSet, int i) {
         super(context, attributeSet, i);
-        t62.a(context);
-        a62.a(this, getContext());
+        p82.a(context);
+        x72.a(this, getContext());
         l1 l1Var = new l1(this);
         this.c = l1Var;
         l1Var.kk(attributeSet, i);
@@ -58,7 +58,7 @@ public class n4 extends Button implements kb {
 
     @Override // android.widget.TextView
     public int getAutoSizeMaxTextSize() {
-        if (ld2.c) {
+        if (ff2.c) {
             return super.getAutoSizeMaxTextSize();
         }
         v6 v6Var = this.d;
@@ -70,7 +70,7 @@ public class n4 extends Button implements kb {
 
     @Override // android.widget.TextView
     public int getAutoSizeMinTextSize() {
-        if (ld2.c) {
+        if (ff2.c) {
             return super.getAutoSizeMinTextSize();
         }
         v6 v6Var = this.d;
@@ -82,7 +82,7 @@ public class n4 extends Button implements kb {
 
     @Override // android.widget.TextView
     public int getAutoSizeStepGranularity() {
-        if (ld2.c) {
+        if (ff2.c) {
             return super.getAutoSizeStepGranularity();
         }
         v6 v6Var = this.d;
@@ -94,7 +94,7 @@ public class n4 extends Button implements kb {
 
     @Override // android.widget.TextView
     public int[] getAutoSizeTextAvailableSizes() {
-        if (ld2.c) {
+        if (ff2.c) {
             return super.getAutoSizeTextAvailableSizes();
         }
         v6 v6Var = this.d;
@@ -103,7 +103,7 @@ public class n4 extends Button implements kb {
 
     @Override // android.widget.TextView
     public int getAutoSizeTextType() {
-        if (ld2.c) {
+        if (ff2.c) {
             return super.getAutoSizeTextType() == 1 ? 1 : 0;
         }
         v6 v6Var = this.d;
@@ -115,7 +115,7 @@ public class n4 extends Button implements kb {
 
     @Override // android.widget.TextView
     public ActionMode.Callback getCustomSelectionActionModeCallback() {
-        return j40.on(super.getCustomSelectionActionModeCallback());
+        return yz1.of(super.getCustomSelectionActionModeCallback());
     }
 
     public ColorStateList getSupportBackgroundTintList() {
@@ -158,7 +158,7 @@ public class n4 extends Button implements kb {
     public void onLayout(boolean z, int i, int i2, int i3, int i4) {
         super.onLayout(z, i, i2, i3, i4);
         v6 v6Var = this.d;
-        if (v6Var == null || ld2.c) {
+        if (v6Var == null || ff2.c) {
             return;
         }
         v6Var.ii.a();
@@ -170,7 +170,7 @@ public class n4 extends Button implements kb {
         v6 v6Var = this.d;
         if (v6Var != null) {
             e7 e7Var = v6Var.ii;
-            if (ld2.c || !e7Var.e()) {
+            if (ff2.c || !e7Var.e()) {
                 return;
             }
             e7Var.a();
@@ -185,7 +185,7 @@ public class n4 extends Button implements kb {
 
     @Override // android.widget.TextView, defpackage.kb
     public final void setAutoSizeTextTypeUniformWithConfiguration(int i, int i2, int i3, int i4) {
-        if (ld2.c) {
+        if (ff2.c) {
             super.setAutoSizeTextTypeUniformWithConfiguration(i, i2, i3, i4);
             return;
         }
@@ -197,7 +197,7 @@ public class n4 extends Button implements kb {
 
     @Override // android.widget.TextView
     public final void setAutoSizeTextTypeUniformWithPresetSizes(int[] iArr, int i) {
-        if (ld2.c) {
+        if (ff2.c) {
             super.setAutoSizeTextTypeUniformWithPresetSizes(iArr, i);
             return;
         }
@@ -209,7 +209,7 @@ public class n4 extends Button implements kb {
 
     @Override // android.widget.TextView
     public void setAutoSizeTextTypeWithDefaults(int i) {
-        if (ld2.c) {
+        if (ff2.c) {
             super.setAutoSizeTextTypeWithDefaults(i);
             return;
         }
@@ -239,7 +239,7 @@ public class n4 extends Button implements kb {
 
     @Override // android.widget.TextView
     public void setCustomSelectionActionModeCallback(ActionMode.Callback callback) {
-        super.setCustomSelectionActionModeCallback(j40.he(callback, this));
+        super.setCustomSelectionActionModeCallback(yz1.l(callback, this));
     }
 
     public void setEmojiCompatEnabled(boolean z) {
@@ -295,7 +295,7 @@ public class n4 extends Button implements kb {
 
     @Override // android.widget.TextView
     public void setTextSize(int i, float f) {
-        boolean z = ld2.c;
+        boolean z = ff2.c;
         if (z) {
             super.setTextSize(i, f);
             return;

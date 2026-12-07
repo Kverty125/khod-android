@@ -1,170 +1,343 @@
 package defpackage;
 
-import android.content.SharedPreferences;
-import android.content.pm.PackageManager;
-import java.text.Normalizer;
+import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStream;
+import java.io.InputStreamReader;
 import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.Iterator;
 import java.util.List;
-import java.util.Locale;
-import java.util.Set;
-import java.util.regex.Pattern;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class ge1 {
-    public static volatile String a;
-    public static final qo1 b = new qo1("[A-Za-z0-9._]{1,200}");
-    public static final ArrayList c;
-    public static final qo1 d;
-    public static final qo1 e;
+public final class ge1 {
+    public static final gq1 e = new gq1("[A-Ea-e](\\d\\d?)?");
+    public static final gq1 f = new gq1("[a-h][1-8][a-h][1-8][qrbn]?");
+    public static final gq1 g = new gq1("[A-E]\\d\\d");
+    public final gk0 a;
+    public final gk0 b;
+    public final o32 c;
+    public final o32 d;
 
-    static {
-        List listA3 = oy.a3("chess", "xadrez", "ajedrez", "echecs", "scacchi", "szachy", "satranc", "lichess", "schaak", "schaken", "schack", "schach", "шахмат", "шахи", "шахов", "الشطرنج", "شطرنج", "象棋", "チェス", "체스", "σκακι", "שחמט", "หมากรุก", "co vua");
-        ArrayList arrayList = new ArrayList(py.no(listA3, 10));
-        Iterator it = listA3.iterator();
-        while (it.hasNext()) {
-            arrayList.add(a((String) it.next()));
-        }
-        c = arrayList;
-        d = new qo1("(?<![a-z0-9])(catur|sakk|skak|shakhmaty|shaxmat)(?![a-z0-9])");
-        e = new qo1("schachtel|schachte(?![a-z])");
-    }
+    public ge1(gk0 gk0Var, gk0 gk0Var2) {
+        this.a = gk0Var;
+        this.b = gk0Var2;
+        final byte b = 0;
+        this.c = new o32(new gk0(this) { // from class: fe1
+            public final /* synthetic */ ge1 d;
 
-    public static String a(String str) {
-        str.getClass();
-        Locale locale = Locale.ROOT;
-        String strNormalize = Normalizer.normalize(in0.qq(locale, str, locale), Normalizer.Form.NFD);
-        strNormalize.getClass();
-        Pattern patternCompile = Pattern.compile("\\p{Mn}+");
-        patternCompile.getClass();
-        String strReplaceAll = patternCompile.matcher(strNormalize).replaceAll("");
-        strReplaceAll.getClass();
-        return strReplaceAll;
-    }
-
-    public static Set b() {
-        String str = a;
-        Set setC2 = null;
-        if (str != null) {
-            if (c(str)) {
-                str = null;
+            {
+                this.d = this;
             }
-            if (str != null) {
-                setC2 = lr.c2(str);
-            }
-        }
-        return setC2 == null ? cb0.c : setC2;
-    }
 
-    public static boolean c(String str) {
-        if (str == null) {
-            return false;
-        }
-        String strV = my1.v(my1.v("com.aero.khod", ".debug"), ".local");
-        return str.equals("com.aero.khod") || str.equals(strV) || str.equals(strV.concat(".debug")) || str.equals(strV.concat(".local"));
-    }
-
-    public static String d(PackageManager packageManager, String str) {
-        Object yp1Var;
-        if (str == null) {
-            return null;
-        }
-        try {
-            yp1Var = packageManager.getApplicationLabel(packageManager.getApplicationInfo(str, 0)).toString();
-        } catch (Throwable th) {
-            yp1Var = new yp1(th);
-        }
-        if (yp1Var instanceof yp1) {
-            yp1Var = null;
-        }
-        String str2 = (String) yp1Var;
-        if (str2 == null || my1.o(str2)) {
-            return null;
-        }
-        return str2;
-    }
-
-    public static void e(SharedPreferences sharedPreferences) {
-        sharedPreferences.getClass();
-        String str = null;
-        if (sharedPreferences.contains("otherChessPackage")) {
-            String string = sharedPreferences.getString("otherChessPackage", null);
-            if (string != null && jj(string)) {
-                str = string;
-            }
-        } else {
-            Set<String> stringSet = sharedPreferences.getStringSet("otherChessPackages", null);
-            if (stringSet == null) {
-                stringSet = cb0.c;
-            }
-            ArrayList arrayList = new ArrayList();
-            for (Object obj : stringSet) {
-                if (jj((String) obj)) {
-                    arrayList.add(obj);
+            @Override // defpackage.gk0
+            public final Object a() throws IOException {
+                char c;
+                byte b2 = b;
+                int i = 3;
+                char c2 = '\t';
+                char c3 = '\r';
+                int i2 = 2;
+                ge1 ge1Var = this.d;
+                int i3 = 6;
+                int i4 = 1;
+                switch (b2) {
+                    case 0:
+                        char c4 = ' ';
+                        gk0 gk0Var3 = ge1Var.a;
+                        ArrayList arrayList = new ArrayList(4096);
+                        BufferedReader bufferedReader = new BufferedReader(new InputStreamReader((InputStream) gk0Var3.a(), xr.a), 8192);
+                        try {
+                            int i5 = 0;
+                            for (Object obj : (t00) ho1.tt(bufferedReader)) {
+                                int i6 = i5 + 1;
+                                if (i5 < 0) {
+                                    uy.j0();
+                                    throw null;
+                                }
+                                String strN = e02.N((String) obj, '\r');
+                                if (strN.length() != 0 && !strN.startsWith("#")) {
+                                    List listX = e02.x(strN, new char[]{'\t'}, 0, 6);
+                                    if (listX.size() != 4) {
+                                        throw new IllegalArgumentException(("lines.tsv:" + i6 + ": " + listX.size() + " fields instead of 4").toString());
+                                    }
+                                    if (!ge1.g.e((CharSequence) listX.get(0)) || e02.m((CharSequence) listX.get(1))) {
+                                        throw new IllegalArgumentException(("lines.tsv:" + i6 + ": bad ECO or name").toString());
+                                    }
+                                    List listX2 = e02.x((CharSequence) listX.get(2), new char[]{c4}, 0, 6);
+                                    if (!listX2.isEmpty()) {
+                                        if (!listX2.isEmpty()) {
+                                            Iterator it = listX2.iterator();
+                                            while (it.hasNext()) {
+                                                if (ge1.f.e((String) it.next())) {
+                                                }
+                                            }
+                                        }
+                                        if (((String) listX.get(3)).length() <= 2 || ((String) listX.get(3)).charAt(((String) listX.get(3)).length() - 2) != (c = c4)) {
+                                            throw new IllegalArgumentException(("lines.tsv:" + i6 + ": bad key").toString());
+                                        }
+                                        arrayList.add(new se1(arrayList.size(), (String) listX.get(0), (String) listX.get(1), (String) listX.get(3), listX2));
+                                    }
+                                    throw new IllegalArgumentException(("lines.tsv:" + i6 + ": bad moves").toString());
+                                }
+                                c = c4;
+                                i5 = i6;
+                                c4 = c;
+                            }
+                            bufferedReader.close();
+                            return arrayList;
+                        } catch (Throwable th) {
+                            try {
+                                throw th;
+                            } catch (Throwable th2) {
+                                wr.h(bufferedReader, th);
+                                throw th2;
+                            }
+                        }
+                    default:
+                        gk0 gk0Var4 = ge1Var.b;
+                        HashMap map = new HashMap();
+                        BufferedReader bufferedReader2 = new BufferedReader(new InputStreamReader((InputStream) gk0Var4.a(), xr.a), 8192);
+                        try {
+                            int i7 = 0;
+                            for (Object obj2 : (t00) ho1.tt(bufferedReader2)) {
+                                int i8 = i7 + 1;
+                                if (i7 < 0) {
+                                    uy.j0();
+                                    throw null;
+                                }
+                                char[] cArr = new char[i4];
+                                cArr[0] = c3;
+                                String strN2 = e02.N((String) obj2, cArr);
+                                if (strN2.length() != 0 && !strN2.startsWith("#")) {
+                                    char[] cArr2 = new char[i4];
+                                    cArr2[0] = c2;
+                                    List listX3 = e02.x(strN2, cArr2, 0, i3);
+                                    if (listX3.size() != i) {
+                                        throw new IllegalArgumentException(("transpositions.tsv:" + i8 + ": " + listX3.size() + " fields instead of 3").toString());
+                                    }
+                                    Integer num = l02.to((String) listX3.get(i4));
+                                    if (num == null || num.intValue() <= 0) {
+                                        throw new IllegalArgumentException(("transpositions.tsv:" + i8 + ": bad ply").toString());
+                                    }
+                                    CharSequence charSequence = (CharSequence) listX3.get(i2);
+                                    char[] cArr3 = new char[i4];
+                                    cArr3[0] = '|';
+                                    List<String> listX4 = e02.x(charSequence, cArr3, 0, i3);
+                                    ArrayList arrayList2 = new ArrayList(vy.j1(listX4, 10));
+                                    for (String str : listX4) {
+                                        char[] cArr4 = new char[i4];
+                                        cArr4[0] = ' ';
+                                        arrayList2.add(e02.x(str, cArr4, 0, i3));
+                                    }
+                                    if (arrayList2.size() >= 2) {
+                                        if (!arrayList2.isEmpty()) {
+                                            int size = arrayList2.size();
+                                            int i9 = 0;
+                                            while (i9 < size) {
+                                                Object obj3 = arrayList2.get(i9);
+                                                i9++;
+                                                List list = (List) obj3;
+                                                if (list == null || !list.isEmpty()) {
+                                                    Iterator it2 = list.iterator();
+                                                    while (it2.hasNext()) {
+                                                        if (ge1.f.e((String) it2.next())) {
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                        map.put(listX3.get(0), new fa2(num.intValue(), (String) listX3.get(0), arrayList2));
+                                    }
+                                    throw new IllegalArgumentException(("transpositions.tsv:" + i8 + ": bad orders").toString());
+                                }
+                                i7 = i8;
+                                c2 = c2;
+                                c3 = c3;
+                                i = 3;
+                                i2 = 2;
+                                i3 = 6;
+                                i4 = 1;
+                            }
+                            bufferedReader2.close();
+                            return map;
+                        } catch (Throwable th3) {
+                            try {
+                                throw th3;
+                            } catch (Throwable th4) {
+                                wr.h(bufferedReader2, th3);
+                                throw th4;
+                            }
+                        }
                 }
             }
-            String str2 = (String) ny.G(arrayList);
-            if (str2 != null) {
-                sharedPreferences.edit().putString("otherChessPackage", str2).remove("otherChessPackages").apply();
-                str = str2;
+        });
+        final byte b2 = 1;
+        this.d = new o32(new gk0(this) { // from class: fe1
+            public final /* synthetic */ ge1 d;
+
+            {
+                this.d = this;
             }
-        }
-        a = str;
-    }
 
-    public static ArrayList f(SharedPreferences sharedPreferences) {
-        sharedPreferences.getClass();
-        return g(sharedPreferences.getString("otherChessPinned", null));
-    }
-
-    public static ArrayList g(String str) {
-        if (str == null) {
-            str = "";
-        }
-        int i = 0;
-        List listZ = my1.z(str, new char[]{'\n'}, 0, 6);
-        ArrayList arrayList = new ArrayList(py.no(listZ, 10));
-        Iterator it = listZ.iterator();
-        while (it.hasNext()) {
-            arrayList.add(my1.M((String) it.next()).toString());
-        }
-        ArrayList arrayList2 = new ArrayList();
-        int size = arrayList.size();
-        while (i < size) {
-            Object obj = arrayList.get(i);
-            i++;
-            String str2 = (String) obj;
-            if (str2.length() > 0 && jj(str2)) {
-                arrayList2.add(obj);
+            @Override // defpackage.gk0
+            public final Object a() throws IOException {
+                char c;
+                byte b3 = b2;
+                int i = 3;
+                char c2 = '\t';
+                char c3 = '\r';
+                int i2 = 2;
+                ge1 ge1Var = this.d;
+                int i3 = 6;
+                int i4 = 1;
+                switch (b3) {
+                    case 0:
+                        char c4 = ' ';
+                        gk0 gk0Var3 = ge1Var.a;
+                        ArrayList arrayList = new ArrayList(4096);
+                        BufferedReader bufferedReader = new BufferedReader(new InputStreamReader((InputStream) gk0Var3.a(), xr.a), 8192);
+                        try {
+                            int i5 = 0;
+                            for (Object obj : (t00) ho1.tt(bufferedReader)) {
+                                int i6 = i5 + 1;
+                                if (i5 < 0) {
+                                    uy.j0();
+                                    throw null;
+                                }
+                                String strN = e02.N((String) obj, '\r');
+                                if (strN.length() != 0 && !strN.startsWith("#")) {
+                                    List listX = e02.x(strN, new char[]{'\t'}, 0, 6);
+                                    if (listX.size() != 4) {
+                                        throw new IllegalArgumentException(("lines.tsv:" + i6 + ": " + listX.size() + " fields instead of 4").toString());
+                                    }
+                                    if (!ge1.g.e((CharSequence) listX.get(0)) || e02.m((CharSequence) listX.get(1))) {
+                                        throw new IllegalArgumentException(("lines.tsv:" + i6 + ": bad ECO or name").toString());
+                                    }
+                                    List listX2 = e02.x((CharSequence) listX.get(2), new char[]{c4}, 0, 6);
+                                    if (!listX2.isEmpty()) {
+                                        if (!listX2.isEmpty()) {
+                                            Iterator it = listX2.iterator();
+                                            while (it.hasNext()) {
+                                                if (ge1.f.e((String) it.next())) {
+                                                }
+                                            }
+                                        }
+                                        if (((String) listX.get(3)).length() <= 2 || ((String) listX.get(3)).charAt(((String) listX.get(3)).length() - 2) != (c = c4)) {
+                                            throw new IllegalArgumentException(("lines.tsv:" + i6 + ": bad key").toString());
+                                        }
+                                        arrayList.add(new se1(arrayList.size(), (String) listX.get(0), (String) listX.get(1), (String) listX.get(3), listX2));
+                                    }
+                                    throw new IllegalArgumentException(("lines.tsv:" + i6 + ": bad moves").toString());
+                                }
+                                c = c4;
+                                i5 = i6;
+                                c4 = c;
+                            }
+                            bufferedReader.close();
+                            return arrayList;
+                        } catch (Throwable th) {
+                            try {
+                                throw th;
+                            } catch (Throwable th2) {
+                                wr.h(bufferedReader, th);
+                                throw th2;
+                            }
+                        }
+                    default:
+                        gk0 gk0Var4 = ge1Var.b;
+                        HashMap map = new HashMap();
+                        BufferedReader bufferedReader2 = new BufferedReader(new InputStreamReader((InputStream) gk0Var4.a(), xr.a), 8192);
+                        try {
+                            int i7 = 0;
+                            for (Object obj2 : (t00) ho1.tt(bufferedReader2)) {
+                                int i8 = i7 + 1;
+                                if (i7 < 0) {
+                                    uy.j0();
+                                    throw null;
+                                }
+                                char[] cArr = new char[i4];
+                                cArr[0] = c3;
+                                String strN2 = e02.N((String) obj2, cArr);
+                                if (strN2.length() != 0 && !strN2.startsWith("#")) {
+                                    char[] cArr2 = new char[i4];
+                                    cArr2[0] = c2;
+                                    List listX3 = e02.x(strN2, cArr2, 0, i3);
+                                    if (listX3.size() != i) {
+                                        throw new IllegalArgumentException(("transpositions.tsv:" + i8 + ": " + listX3.size() + " fields instead of 3").toString());
+                                    }
+                                    Integer num = l02.to((String) listX3.get(i4));
+                                    if (num == null || num.intValue() <= 0) {
+                                        throw new IllegalArgumentException(("transpositions.tsv:" + i8 + ": bad ply").toString());
+                                    }
+                                    CharSequence charSequence = (CharSequence) listX3.get(i2);
+                                    char[] cArr3 = new char[i4];
+                                    cArr3[0] = '|';
+                                    List<String> listX4 = e02.x(charSequence, cArr3, 0, i3);
+                                    ArrayList arrayList2 = new ArrayList(vy.j1(listX4, 10));
+                                    for (String str : listX4) {
+                                        char[] cArr4 = new char[i4];
+                                        cArr4[0] = ' ';
+                                        arrayList2.add(e02.x(str, cArr4, 0, i3));
+                                    }
+                                    if (arrayList2.size() >= 2) {
+                                        if (!arrayList2.isEmpty()) {
+                                            int size = arrayList2.size();
+                                            int i9 = 0;
+                                            while (i9 < size) {
+                                                Object obj3 = arrayList2.get(i9);
+                                                i9++;
+                                                List list = (List) obj3;
+                                                if (list == null || !list.isEmpty()) {
+                                                    Iterator it2 = list.iterator();
+                                                    while (it2.hasNext()) {
+                                                        if (ge1.f.e((String) it2.next())) {
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                        map.put(listX3.get(0), new fa2(num.intValue(), (String) listX3.get(0), arrayList2));
+                                    }
+                                    throw new IllegalArgumentException(("transpositions.tsv:" + i8 + ": bad orders").toString());
+                                }
+                                i7 = i8;
+                                c2 = c2;
+                                c3 = c3;
+                                i = 3;
+                                i2 = 2;
+                                i3 = 6;
+                                i4 = 1;
+                            }
+                            bufferedReader2.close();
+                            return map;
+                        } catch (Throwable th3) {
+                            try {
+                                throw th3;
+                            } catch (Throwable th4) {
+                                wr.h(bufferedReader2, th3);
+                                throw th4;
+                            }
+                        }
+                }
             }
-        }
-        return arrayList2;
+        });
     }
 
-    public static String h(String str, String str2) {
-        if (str2 == null || !jj(str2) || wk0.f(str2) != null) {
-            return null;
-        }
-        ArrayList arrayListG = g(str);
-        if (arrayListG.contains(str2)) {
-            return null;
-        }
-        return ny.o(ny.z(arrayListG, str2), "\n", null, null, null, 62);
+    public final List a() {
+        return (List) this.c.a();
     }
 
-    public static void ii(SharedPreferences sharedPreferences, String str) {
-        sharedPreferences.getClass();
-        if (str != null && !jj(str)) {
-            e40.qq("Invalid app package");
-        } else {
-            sharedPreferences.edit().putString("otherChessPackage", str).remove("otherChessPackages").apply();
-            a = str;
-        }
-    }
-
-    public static boolean jj(String str) {
+    public final ArrayList b(String str) {
         str.getClass();
-        return b.e(str) && !c(str);
+        List listA = a();
+        ArrayList arrayList = new ArrayList();
+        for (Object obj : listA) {
+            if (yq0.a(((se1) obj).a(), str)) {
+                arrayList.add(obj);
+            }
+        }
+        return arrayList;
     }
 }

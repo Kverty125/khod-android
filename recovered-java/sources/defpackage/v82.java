@@ -1,41 +1,27 @@
 package defpackage;
 
-import java.io.Serializable;
+import android.view.View;
+import android.window.OnBackInvokedCallback;
+import android.window.OnBackInvokedDispatcher;
+import java.util.Objects;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class v82 implements Serializable {
-    public final Object c;
-    public final Object d;
-    public final Object e;
-
-    public v82(Object obj, Object obj2, Object obj3) {
-        this.c = obj;
-        this.d = obj2;
-        this.e = obj3;
+public abstract class v82 {
+    public static OnBackInvokedDispatcher a(View view) {
+        return view.findOnBackInvokedDispatcher();
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof v82)) {
-            return false;
-        }
-        v82 v82Var = (v82) obj;
-        return jq0.b(this.c, v82Var.c) && jq0.b(this.d, v82Var.d) && jq0.b(this.e, v82Var.e);
+    public static OnBackInvokedCallback b(Runnable runnable) {
+        Objects.requireNonNull(runnable);
+        return new e5(runnable, (byte) 4);
     }
 
-    public final int hashCode() {
-        Object obj = this.c;
-        int iHashCode = (obj == null ? 0 : obj.hashCode()) * 31;
-        Object obj2 = this.d;
-        int iHashCode2 = (iHashCode + (obj2 == null ? 0 : obj2.hashCode())) * 31;
-        Object obj3 = this.e;
-        return iHashCode2 + (obj3 != null ? obj3.hashCode() : 0);
+    public static void c(Object obj, Object obj2) {
+        ((OnBackInvokedDispatcher) obj).registerOnBackInvokedCallback(1000000, (OnBackInvokedCallback) obj2);
     }
 
-    public final String toString() {
-        return "(" + this.c + ", " + this.d + ", " + this.e + ')';
+    public static void d(Object obj, Object obj2) {
+        ((OnBackInvokedDispatcher) obj).unregisterOnBackInvokedCallback((OnBackInvokedCallback) obj2);
     }
 }

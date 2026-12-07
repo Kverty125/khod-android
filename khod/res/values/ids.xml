@@ -126,6 +126,7 @@
     <id name="btnGameChess" />
     <id name="btnGameDraughts" />
     <id name="btnGameOffline" />
+    <id name="btnGuideCard" />
     <id name="btnKeepAliveLater" />
     <id name="btnKeepAliveSettings" />
     <id name="btnMenu" />
@@ -249,6 +250,7 @@
     <id name="group_divider" />
     <id name="grouping" />
     <id name="groups" />
+    <id name="guideCard" />
     <id name="guideline" />
     <id name="header_title" />
     <id name="hidden" />
@@ -645,6 +647,7 @@
     <id name="tvEngineState" />
     <id name="tvFen" />
     <id name="tvFirstSessionCoach" />
+    <id name="tvGuideCard" />
     <id name="tvHideSuggestionsTitle" />
     <id name="tvKeepAliveSteps" />
     <id name="tvKeepAliveTitle" />

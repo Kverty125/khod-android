@@ -1,37 +1,11 @@
 package defpackage;
 
-import android.view.Choreographer;
-import java.util.concurrent.atomic.AtomicBoolean;
+import com.aero.khod.R;
+import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class pm implements fk0 {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ Object d;
-    public final /* synthetic */ Object e;
-
-    public /* synthetic */ pm(Object obj, Object obj2, byte b) {
-        this.c = b;
-        this.d = obj;
-        this.e = obj2;
-    }
-
-    @Override // defpackage.fk0
-    public final Object h(Object obj) {
-        byte b = this.c;
-        da2 da2Var = da2.a;
-        Object obj2 = this.e;
-        Object obj3 = this.d;
-        switch (b) {
-            case 0:
-                if (((AtomicBoolean) obj3).compareAndSet(false, true)) {
-                    ((wm) obj2).e(obj);
-                }
-                break;
-            default:
-                ((Choreographer) obj3).removeFrameCallback((jt1) obj2);
-                break;
-        }
-        return da2Var;
-    }
+public abstract class pm {
+    public static final Map a = x01.h1(new yg1('K', Integer.valueOf(R.string.calib_ask_wk)), new yg1('Q', Integer.valueOf(R.string.calib_ask_wq)), new yg1('R', Integer.valueOf(R.string.calib_ask_wr)), new yg1('B', Integer.valueOf(R.string.calib_ask_wb)), new yg1('N', Integer.valueOf(R.string.calib_ask_wn)), new yg1('P', Integer.valueOf(R.string.calib_ask_wp)), new yg1('k', Integer.valueOf(R.string.calib_ask_bk)), new yg1('q', Integer.valueOf(R.string.calib_ask_bq)), new yg1('r', Integer.valueOf(R.string.calib_ask_br)), new yg1('b', Integer.valueOf(R.string.calib_ask_bb)), new yg1('n', Integer.valueOf(R.string.calib_ask_bn)), new yg1('p', Integer.valueOf(R.string.calib_ask_bp)));
+    public static final Map b = x01.h1(new yg1('K', Integer.valueOf(R.string.calib_piece_wk)), new yg1('Q', Integer.valueOf(R.string.calib_piece_wq)), new yg1('R', Integer.valueOf(R.string.calib_piece_wr)), new yg1('B', Integer.valueOf(R.string.calib_piece_wb)), new yg1('N', Integer.valueOf(R.string.calib_piece_wn)), new yg1('P', Integer.valueOf(R.string.calib_piece_wp)), new yg1('k', Integer.valueOf(R.string.calib_piece_bk)), new yg1('q', Integer.valueOf(R.string.calib_piece_bq)), new yg1('r', Integer.valueOf(R.string.calib_piece_br)), new yg1('b', Integer.valueOf(R.string.calib_piece_bb)), new yg1('n', Integer.valueOf(R.string.calib_piece_bn)), new yg1('p', Integer.valueOf(R.string.calib_piece_bp)));
 }

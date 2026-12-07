@@ -1,167 +1,91 @@
-.class public final enum Lva2;
-.super Ljava/lang/Enum;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final synthetic Lva2;
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
 
 
-# static fields
-.field public static final enum c:Lva2;
+# instance fields
+.field public final synthetic a:Lwa2;
 
-.field public static final enum d:Lva2;
-
-.field public static final enum e:Lva2;
-
-.field public static final enum f:Lva2;
-
-.field public static final synthetic g:[Lva2;
+.field public final synthetic b:Landroid/animation/ValueAnimator;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 6
+.method public synthetic constructor <init>(Lwa2;Landroid/animation/ValueAnimator;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lva2;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const-string v1, "DAILY_LIMIT"
-
     .line 4
-    .line 5
-    const/4 v2, 0x0
+    iput-object p1, p0, Lva2;->a:Lwa2;
 
+    .line 5
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    iput-object p2, p0, Lva2;->b:Landroid/animation/ValueAnimator;
 
     .line 7
     .line 8
-    .line 9
-    sput-object v0, Lva2;->c:Lva2;
-
-    .line 10
-    .line 11
-    new-instance v1, Lva2;
-
-    .line 12
-    .line 13
-    const-string v2, "SYNC_REQUIRED"
-
-    .line 14
-    .line 15
-    const/4 v3, 0x1
-
-    .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 17
-    .line 18
-    .line 19
-    sput-object v1, Lva2;->d:Lva2;
-
-    .line 20
-    .line 21
-    new-instance v2, Lva2;
-
-    .line 22
-    .line 23
-    const-string v3, "UPDATE_REQUIRED"
-
-    .line 24
-    .line 25
-    const/4 v4, 0x2
-
-    .line 26
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 27
-    .line 28
-    .line 29
-    sput-object v2, Lva2;->e:Lva2;
-
-    .line 30
-    .line 31
-    new-instance v3, Lva2;
-
-    .line 32
-    .line 33
-    const-string v4, "INTEGRITY_FAILED"
-
-    .line 34
-    .line 35
-    const/4 v5, 0x3
-
-    .line 36
-    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 37
-    .line 38
-    .line 39
-    sput-object v3, Lva2;->f:Lva2;
-
-    .line 40
-    .line 41
-    filled-new-array {v0, v1, v2, v3}, [Lva2;
-
-    .line 42
-    .line 43
-    .line 44
-    move-result-object v0
-
-    .line 45
-    sput-object v0, Lva2;->g:[Lva2;
-
-    .line 46
-    .line 47
-    invoke-static {v0}, Loy;->ll([Ljava/lang/Enum;)Lvc0;
-
-    .line 48
-    .line 49
-    .line 50
     return-void
 .end method
 
-.method public static valueOf(Ljava/lang/String;)Lva2;
-    .locals 1
+
+# virtual methods
+.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
+    .locals 4
 
     .line 1
-    const-class v0, Lva2;
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
-
     .line 4
+    iget-object p1, p0, Lva2;->b:Landroid/animation/ValueAnimator;
+
     .line 5
     .line 6
-    move-result-object p0
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getCurrentPlayTime()J
 
     .line 7
-    check-cast p0, Lva2;
-
     .line 8
     .line 9
-    return-object p0
-.end method
+    move-result-wide v0
 
-.method public static values()[Lva2;
-    .locals 1
+    .line 10
+    const-wide/16 v2, 0x1b58
 
-    .line 1
-    sget-object v0, Lva2;->g:[Lva2;
+    .line 11
+    .line 12
+    rem-long/2addr v0, v2
 
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+    .line 13
+    long-to-float p1, v0
 
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
+    .line 14
+    const v0, 0x45dac000    # 7000.0f
 
-    .line 7
-    check-cast v0, [Lva2;
+    .line 15
+    .line 16
+    .line 17
+    div-float/2addr p1, v0
 
-    .line 8
-    .line 9
-    return-object v0
+    .line 18
+    iget-object p0, p0, Lva2;->a:Lwa2;
+
+    .line 19
+    .line 20
+    iput p1, p0, Lwa2;->d3:F
+
+    .line 21
+    .line 22
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    .line 23
+    .line 24
+    .line 25
+    return-void
 .end method

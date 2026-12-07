@@ -1,17 +1,59 @@
 .class public final Lyi1;
-.super Ljq0;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final f:Ljava/lang/String;
+.field public a:I
 
-.field public final g:Ljava/lang/String;
+.field public b:I
+
+.field public c:I
+
+.field public d:I
+
+.field public e:I
+
+.field public f:I
+
+.field public g:I
+
+.field public h:I
+
+.field public ii:I
+
+.field public jj:I
+
+.field public kk:I
+
+.field public ll:I
+
+.field public mm:I
+
+.field public nn:I
+
+.field public oo:I
+
+.field public pp:I
+
+.field public qq:I
+
+.field public rr:I
+
+.field public ss:I
+
+.field public tt:I
+
+.field public final uu:[I
+
+.field public final vv:[I
+
+.field public ww:J
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 2
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -19,162 +61,305 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lyi1;->f:Ljava/lang/String;
+    const/4 v0, 0x3
 
     .line 5
-    .line 6
-    iput-object p2, p0, Lyi1;->g:Ljava/lang/String;
+    new-array v1, v0, [I
 
+    .line 6
     .line 7
+    iput-object v1, p0, Lyi1;->uu:[I
+
     .line 8
+    .line 9
+    new-array v0, v0, [I
+
+    .line 10
+    .line 11
+    iput-object v0, p0, Lyi1;->vv:[I
+
+    .line 12
+    .line 13
     return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 2
+.method public final declared-synchronized a()V
+    .locals 3
 
     .line 1
-    if-eq p0, p1, :cond_1
+    monitor-enter p0
 
     .line 2
+    const/4 v0, 0x0
+
     .line 3
-    instance-of v0, p1, Lyi1;
+    :try_start_0
+    iput v0, p0, Lyi1;->a:I
 
     .line 4
     .line 5
-    if-eqz v0, :cond_0
+    iput v0, p0, Lyi1;->b:I
 
     .line 6
     .line 7
-    check-cast p1, Lyi1;
+    iput v0, p0, Lyi1;->c:I
 
     .line 8
     .line 9
-    iget-object v0, p0, Lyi1;->f:Ljava/lang/String;
+    iput v0, p0, Lyi1;->d:I
 
     .line 10
     .line 11
-    iget-object v1, p1, Lyi1;->f:Ljava/lang/String;
+    iput v0, p0, Lyi1;->e:I
 
     .line 12
     .line 13
-    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+    iput v0, p0, Lyi1;->f:I
 
     .line 14
     .line 15
-    .line 16
-    move-result v0
+    iput v0, p0, Lyi1;->g:I
 
+    .line 16
     .line 17
-    if-eqz v0, :cond_0
+    iput v0, p0, Lyi1;->h:I
 
     .line 18
     .line 19
-    iget-object p0, p0, Lyi1;->g:Ljava/lang/String;
+    iput v0, p0, Lyi1;->ii:I
 
     .line 20
     .line 21
-    iget-object p1, p1, Lyi1;->g:Ljava/lang/String;
+    iput v0, p0, Lyi1;->jj:I
 
     .line 22
     .line 23
-    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+    iput v0, p0, Lyi1;->kk:I
 
     .line 24
     .line 25
-    .line 26
-    move-result p0
+    iput v0, p0, Lyi1;->ll:I
 
+    .line 26
     .line 27
-    if-nez p0, :cond_1
+    iput v0, p0, Lyi1;->mm:I
 
     .line 28
     .line 29
-    :cond_0
-    const/4 p0, 0x0
+    iput v0, p0, Lyi1;->nn:I
 
     .line 30
-    return p0
-
     .line 31
-    :cond_1
-    const/4 p0, 0x1
+    iput v0, p0, Lyi1;->oo:I
 
     .line 32
-    return p0
+    .line 33
+    iput v0, p0, Lyi1;->pp:I
+
+    .line 34
+    .line 35
+    iput v0, p0, Lyi1;->qq:I
+
+    .line 36
+    .line 37
+    iput v0, p0, Lyi1;->rr:I
+
+    .line 38
+    .line 39
+    iput v0, p0, Lyi1;->ss:I
+
+    .line 40
+    .line 41
+    iput v0, p0, Lyi1;->tt:I
+
+    .line 42
+    .line 43
+    iget-object v1, p0, Lyi1;->uu:[I
+
+    .line 44
+    .line 45
+    array-length v2, v1
+
+    .line 46
+    invoke-static {v1, v0, v2, v0}, Ljava/util/Arrays;->fill([IIII)V
+
+    .line 47
+    .line 48
+    .line 49
+    iget-object v1, p0, Lyi1;->vv:[I
+
+    .line 50
+    .line 51
+    array-length v2, v1
+
+    .line 52
+    invoke-static {v1, v0, v2, v0}, Ljava/util/Arrays;->fill([IIII)V
+
+    .line 53
+    .line 54
+    .line 55
+    const-wide/16 v0, 0x0
+
+    .line 56
+    .line 57
+    iput-wide v0, p0, Lyi1;->ww:J
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 58
+    .line 59
+    monitor-exit p0
+
+    .line 60
+    return-void
+
+    .line 61
+    :goto_0
+    :try_start_1
+    monitor-exit p0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 62
+    throw v0
+
+    .line 63
+    :catchall_0
+    move-exception v0
+
+    .line 64
+    goto :goto_0
 .end method
 
-.method public final hashCode()I
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lyi1;->f:Ljava/lang/String;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    mul-int/lit8 v0, v0, 0x1f
-
-    .line 8
-    .line 9
-    iget-object p0, p0, Lyi1;->g:Ljava/lang/String;
-
-    .line 10
-    .line 11
-    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
-
-    .line 12
-    .line 13
-    .line 14
-    move-result p0
-
-    .line 15
-    add-int/2addr p0, v0
-
-    .line 16
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
+.method public final declared-synchronized b(Lvk1;)V
     .locals 4
 
     .line 1
-    const-string v0, ", ours="
+    monitor-enter p0
 
     .line 2
+    if-nez p1, :cond_0
+
     .line 3
-    const-string v1, ")"
-
     .line 4
+    :try_start_0
+    iget p1, p0, Lyi1;->c:I
+
     .line 5
-    const-string v2, "Fired(answer="
-
     .line 6
+    add-int/lit8 p1, p1, 0x1
+
     .line 7
-    iget-object v3, p0, Lyi1;->f:Ljava/lang/String;
-
     .line 8
-    .line 9
-    iget-object p0, p0, Lyi1;->g:Ljava/lang/String;
+    iput p1, p0, Lyi1;->c:I
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    .line 9
     .line 10
+    monitor-exit p0
+
     .line 11
-    invoke-static {v2, v3, v0, p0, v1}, Low1;->qq(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    return-void
 
     .line 12
+    :cond_0
+    :try_start_1
+    iget v0, p0, Lyi1;->a:I
+
     .line 13
     .line 14
-    move-result-object p0
+    add-int/lit8 v0, v0, 0x1
 
     .line 15
-    return-object p0
+    .line 16
+    iput v0, p0, Lyi1;->a:I
+
+    .line 17
+    .line 18
+    iget-wide v0, p0, Lyi1;->ww:J
+
+    .line 19
+    .line 20
+    iget-wide v2, p1, Lvk1;->f:J
+
+    .line 21
+    .line 22
+    add-long/2addr v0, v2
+
+    .line 23
+    iput-wide v0, p0, Lyi1;->ww:J
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 24
+    .line 25
+    monitor-exit p0
+
+    .line 26
+    return-void
+
+    .line 27
+    :goto_0
+    :try_start_2
+    monitor-exit p0
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+
+    .line 28
+    throw p1
+
+    .line 29
+    :catchall_0
+    move-exception p1
+
+    .line 30
+    goto :goto_0
+.end method
+
+.method public final declared-synchronized c()V
+    .locals 1
+
+    .line 1
+    monitor-enter p0
+
+    .line 2
+    :try_start_0
+    iget v0, p0, Lyi1;->b:I
+
+    .line 3
+    .line 4
+    add-int/lit8 v0, v0, 0x1
+
+    .line 5
+    .line 6
+    iput v0, p0, Lyi1;->b:I
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 7
+    .line 8
+    monitor-exit p0
+
+    .line 9
+    return-void
+
+    .line 10
+    :goto_0
+    :try_start_1
+    monitor-exit p0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 11
+    throw v0
+
+    .line 12
+    :catchall_0
+    move-exception v0
+
+    .line 13
+    goto :goto_0
 .end method

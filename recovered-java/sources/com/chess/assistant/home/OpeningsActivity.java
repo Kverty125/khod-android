@@ -7,41 +7,39 @@ import android.widget.LinearLayout;
 import androidx.activity.EdgeToEdge;
 import androidx.core.widget.NestedScrollView;
 import com.aero.khod.R;
-import defpackage.bu1;
-import defpackage.cb0;
-import defpackage.cd1;
-import defpackage.f92;
-import defpackage.fl0;
+import defpackage.bb2;
+import defpackage.de2;
+import defpackage.e61;
+import defpackage.ge1;
 import defpackage.gf;
-import defpackage.hd1;
-import defpackage.hx1;
-import defpackage.ic2;
+import defpackage.ho1;
 import defpackage.ii;
-import defpackage.iq0;
-import defpackage.jd1;
-import defpackage.jl0;
-import defpackage.jq0;
-import defpackage.kd1;
 import defpackage.l4;
-import defpackage.ld1;
-import defpackage.lr;
-import defpackage.m10;
-import defpackage.m51;
-import defpackage.md1;
-import defpackage.nd1;
-import defpackage.nf1;
-import defpackage.ny;
-import defpackage.oy;
-import defpackage.q12;
-import defpackage.q90;
-import defpackage.qc2;
-import defpackage.sh2;
-import defpackage.uq1;
-import defpackage.uy1;
+import defpackage.lb0;
+import defpackage.le2;
+import defpackage.m02;
+import defpackage.mw0;
+import defpackage.o32;
+import defpackage.or1;
+import defpackage.rl0;
+import defpackage.s10;
+import defpackage.se1;
+import defpackage.sv1;
+import defpackage.ty;
+import defpackage.ue1;
+import defpackage.uy;
 import defpackage.v7;
-import defpackage.xv0;
+import defpackage.ve1;
+import defpackage.vl0;
+import defpackage.we1;
+import defpackage.wr;
+import defpackage.xe1;
 import defpackage.y4;
-import defpackage.yp1;
+import defpackage.yc1;
+import defpackage.yg1;
+import defpackage.yq0;
+import defpackage.yy1;
+import defpackage.z90;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Iterator;
@@ -49,17 +47,17 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.WeakHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class OpeningsActivity extends l4 {
     public static final /* synthetic */ int b1 = 0;
     public LinearLayout a1;
     public int a2;
-    public final q12 a3 = new q12(new jd1(this, (byte) 0));
-    public hx1 b0;
+    public final o32 a3 = new o32(new ue1(this, (byte) 0));
+    public yy1 b0;
 
-    public static int xx(ld1 ld1Var) {
-        return f92.d3((ld1Var.c * 100.0d) / ((double) ld1Var.b));
+    public static int xx(we1 we1Var) {
+        return wr.c0((we1Var.c * 100.0d) / ((double) we1Var.b));
     }
 
     @Override // defpackage.l4, android.app.Activity, android.view.ContextThemeWrapper, android.content.ContextWrapper
@@ -85,184 +83,192 @@ public final class OpeningsActivity extends l4 {
         this.a1 = linearLayout;
         nestedScrollView.addView(linearLayout, new FrameLayout.LayoutParams(-1, -2));
         v7 v7Var = new v7(this, (byte) 13);
-        WeakHashMap weakHashMap = qc2.a;
-        ic2.ii(nestedScrollView, v7Var);
+        WeakHashMap weakHashMap = le2.a;
+        de2.ii(nestedScrollView, v7Var);
         LinearLayout linearLayout2 = this.a1;
         if (linearLayout2 == null) {
-            jq0.c3("column");
+            yq0.d2("column");
             throw null;
         }
         String string = getString(R.string.rb_openings_title);
         string.getClass();
-        linearLayout2.addView(q90.K(this, string, new jd1(this, (byte) 3)));
+        linearLayout2.addView(z90.t0(this, string, new ue1(this, (byte) 3)));
         LinearLayout linearLayout3 = this.a1;
         if (linearLayout3 == null) {
-            jq0.c3("column");
+            yq0.d2("column");
             throw null;
         }
-        LinearLayout linearLayoutJ = uq1.J(this, oy.a3(new nf1(getString(R.string.rb_side_white), null), new nf1(getString(R.string.rb_side_black), null)), this.a2, new ii((Object) this, (byte) 17));
-        linearLayoutJ.setTag("rb.openings.side");
-        linearLayout3.addView(linearLayoutJ, uq1.j1(this, 20, 0, 0, 12));
-        linearLayout3.addView(vv(), uq1.j1(this, 4, 0, 0, 12));
+        LinearLayout linearLayoutL = z90.L(this, uy.h3(new yg1(getString(R.string.rb_side_white), null), new yg1(getString(R.string.rb_side_black), null)), this.a2, new ii((Object) this, (byte) 18));
+        linearLayoutL.setTag("rb.openings.side");
+        linearLayout3.addView(linearLayoutL, z90.he(this, 20, 0, 0, 12));
+        linearLayout3.addView(vv(), z90.he(this, 4, 0, 0, 12));
         ww();
         setContentView(nestedScrollView);
     }
 
-    public final md1 uu(int i) {
+    public final xe1 uu(int i) {
+        int i2;
         Object next;
         List list;
         String string;
         Integer num;
-        byte b;
-        int i2;
-        Object yp1Var;
-        Iterable iterableF0;
-        byte b2 = 1;
-        List<hd1> listA = new cd1(new jd1(this, (byte) 1), new jd1(this, (byte) 2)).a();
-        List listB = new m51(this).b();
+        int i3;
+        Object or1Var;
+        Iterable iterableE1;
+        boolean z = true;
+        byte b = 2;
+        List<se1> listA = new ge1(new ue1(this, (byte) 1), new ue1(this, (byte) 2)).a();
+        List listB = new e61(this).b();
         ArrayList arrayList = new ArrayList();
-        for (Object obj : listB) {
-            jl0 jl0Var = (jl0) obj;
-            String str = jl0Var.b;
-            fl0 fl0Var = jl0Var.oo;
-            if (jq0.b(str, "chess") && uy1.be(jl0Var.d, "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w") && !jq0.b(fl0Var.f, "observed")) {
-                Integer num2 = fl0Var.g;
-                String str2 = fl0Var.e;
-                if (num2 != null) {
-                    iterableF0 = lr.c2(num2);
-                } else if (jq0.b(str2, "native") && jq0.b(jl0Var.ii, "computer")) {
-                    iterableF0 = lr.c2(Integer.valueOf(jl0Var.f));
-                } else {
-                    iterableF0 = jq0.b(str2, "native") ? bu1.f0(0, 1) : cb0.c;
-                }
-                Integer num3 = (Integer) ny.F(iterableF0);
-                if (num3 != null && num3.intValue() == i) {
-                    arrayList.add(obj);
-                }
-            }
-        }
-        List listK = ny.K(ny.I(arrayList, new nd1((byte) 0)), 400);
-        LinkedHashMap linkedHashMap = new LinkedHashMap();
-        LinkedHashMap linkedHashMap2 = new LinkedHashMap();
-        Iterator it = listK.iterator();
+        Iterator it = listB.iterator();
         while (true) {
-            hd1 hd1Var = null;
+            i2 = 0;
             if (!it.hasNext()) {
                 break;
             }
-            jl0 jl0Var2 = (jl0) it.next();
-            jl0Var2.getClass();
-            List list2 = jl0Var2.e;
-            xv0 xv0Var = jl0Var2.ll;
-            if (xv0Var == null) {
+            Object next2 = it.next();
+            vl0 vl0Var = (vl0) next2;
+            String str = vl0Var.b;
+            rl0 rl0Var = vl0Var.oo;
+            if (yq0.a(str, "chess") && m02.me(vl0Var.d, "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w") && !yq0.a(rl0Var.f, "observed")) {
+                Integer num2 = rl0Var.g;
+                String str2 = rl0Var.e;
+                if (num2 != null) {
+                    iterableE1 = ho1.b2(num2);
+                } else if (yq0.a(str2, "native") && yq0.a(vl0Var.ii, "computer")) {
+                    iterableE1 = ho1.b2(Integer.valueOf(vl0Var.f));
+                } else {
+                    iterableE1 = yq0.a(str2, "native") ? sv1.e1(0, 1) : lb0.c;
+                }
+                Integer num3 = (Integer) ty.y(iterableE1);
+                if (num3 != null && num3.intValue() == i) {
+                    arrayList.add(next2);
+                }
+            }
+        }
+        List listE = ty.E(ty.B(arrayList, new yc1(b)), 400);
+        LinkedHashMap linkedHashMap = new LinkedHashMap();
+        LinkedHashMap linkedHashMap2 = new LinkedHashMap();
+        Iterator it2 = listE.iterator();
+        while (true) {
+            se1 se1Var = null;
+            if (!it2.hasNext()) {
+                break;
+            }
+            vl0 vl0Var2 = (vl0) it2.next();
+            vl0Var2.getClass();
+            List list2 = vl0Var2.e;
+            mw0 mw0Var = vl0Var2.ll;
+            if (mw0Var == null) {
                 list = list2;
                 try {
-                    yp1Var = jl0.a(jl0Var2, null, null, 0, 0, 0, null, null, 0L, null, null, null, null, null, 0L, null, null, null, null, 0, 4161535).c().getResult();
+                    or1Var = vl0.a(vl0Var2, null, null, 0, 0, 0, null, null, 0L, null, null, null, null, null, 0L, null, null, null, null, 0, 4161535).c().getResult();
                 } catch (Throwable th) {
-                    yp1Var = new yp1(th);
+                    or1Var = new or1(th);
                 }
-                boolean z = yp1Var instanceof yp1;
-                Object obj2 = yp1Var;
-                if (z) {
-                    obj2 = null;
+                boolean z2 = or1Var instanceof or1;
+                Object obj = or1Var;
+                if (z2) {
+                    obj = null;
                 }
-                xv0Var = (xv0) obj2;
+                mw0Var = (mw0) obj;
             } else {
                 list = list2;
             }
-            if (xv0Var != null) {
-                Integer num4 = xv0Var.a;
-                kd1 kd1Var = null;
-                for (hd1 hd1Var2 : listA) {
-                    List list3 = hd1Var2.d;
+            if (mw0Var != null) {
+                Integer num4 = mw0Var.a;
+                ve1 ve1Var = null;
+                for (se1 se1Var2 : listA) {
+                    List list3 = se1Var2.d;
+                    boolean z3 = z;
                     int iMin = Math.min(list3.size(), list.size());
-                    int i3 = 0;
+                    int i4 = i2;
                     while (true) {
-                        if (i3 >= iMin) {
+                        if (i4 >= iMin) {
                             num = num4;
-                            b = b2;
                             list = list;
                             break;
                         }
-                        b = b2;
                         num = num4;
                         list = list;
-                        if (!jq0.b(list3.get(i3), list.get(i3))) {
+                        if (!yq0.a(list3.get(i4), list.get(i4))) {
                             break;
                         }
-                        i3++;
+                        i4++;
                         list = list;
-                        b2 = b;
                         num4 = num;
                     }
-                    if (i3 == list3.size()) {
-                        if (hd1Var == null || list3.size() > hd1Var.d.size()) {
-                            hd1Var = hd1Var2;
+                    if (i4 == list3.size()) {
+                        if (se1Var == null || list3.size() > se1Var.d.size()) {
+                            se1Var = se1Var2;
                         }
-                        b2 = b;
+                        z = z3;
                         num4 = num;
-                    } else if (i3 < list.size() && i3 % 2 == i && i3 >= 2 && (kd1Var == null || i3 > (i2 = kd1Var.b) || (i3 == i2 && list3.size() < kd1Var.a.d.size()))) {
-                        kd1Var = new kd1(hd1Var2, i3);
+                        i2 = 0;
+                    } else if (i4 < list.size() && i4 % 2 == i && i4 >= 2 && (ve1Var == null || i4 > (i3 = ve1Var.b) || (i4 == i3 && list3.size() < ve1Var.a.d.size()))) {
+                        ve1Var = new ve1(se1Var2, i4);
                     }
-                    b2 = b;
+                    z = z3;
                     num4 = num;
+                    i2 = 0;
                 }
                 Integer num5 = num4;
-                byte b3 = b2;
-                if (hd1Var == null || (string = hd1Var.a()) == null) {
+                boolean z4 = z;
+                if (se1Var == null || (string = se1Var.a()) == null) {
                     string = getString(R.string.rb_open_unknown);
                     string.getClass();
                 }
-                Object obj3 = linkedHashMap.get(string);
-                Object obj4 = obj3;
-                if (obj3 == null) {
-                    ld1 ld1Var = new ld1(string);
-                    linkedHashMap.put(string, ld1Var);
-                    obj4 = ld1Var;
+                Object obj2 = linkedHashMap.get(string);
+                Object obj3 = obj2;
+                if (obj2 == null) {
+                    we1 we1Var = new we1(string);
+                    linkedHashMap.put(string, we1Var);
+                    obj3 = we1Var;
                 }
-                ld1 ld1Var2 = (ld1) obj4;
-                ld1Var2.b++;
-                ld1Var2.c = ld1Var2.c + (num5 == null ? 0.5d : num5.intValue() == i ? 1.0d : 0.0d);
+                we1 we1Var2 = (we1) obj3;
+                we1Var2.b++;
+                we1Var2.c = we1Var2.c + (num5 == null ? 0.5d : num5.intValue() == i ? 1.0d : 0.0d);
                 if (num5 != null && num5.intValue() != i) {
-                    ld1Var2.d++;
-                    if (hd1Var != null && kd1Var != null && jq0.b(kd1Var.a.a(), hd1Var.a()) && !linkedHashMap2.containsKey(string)) {
-                        linkedHashMap2.put(string, kd1Var);
+                    we1Var2.d++;
+                    if (se1Var != null && ve1Var != null && yq0.a(ve1Var.a.a(), se1Var.a()) && !linkedHashMap2.containsKey(string)) {
+                        linkedHashMap2.put(string, ve1Var);
                     }
                 }
-                b2 = b3;
+                z = z4;
+                i2 = 0;
             }
         }
         Collection collectionValues = linkedHashMap.values();
         collectionValues.getClass();
-        List listI = ny.I(collectionValues, new nd1(b2));
+        List listB2 = ty.B(collectionValues, new yc1((byte) 3));
         ArrayList arrayList2 = new ArrayList();
-        for (Object obj5 : listI) {
-            ld1 ld1Var3 = (ld1) obj5;
-            if (ld1Var3.b >= 2 && ld1Var3.d > 0 && linkedHashMap2.containsKey(ld1Var3.a)) {
-                arrayList2.add(obj5);
+        for (Object obj4 : listB2) {
+            we1 we1Var3 = (we1) obj4;
+            if (we1Var3.b >= 2 && we1Var3.d > 0 && linkedHashMap2.containsKey(we1Var3.a)) {
+                arrayList2.add(obj4);
             }
         }
-        Iterator it2 = arrayList2.iterator();
-        if (it2.hasNext()) {
-            next = it2.next();
-            if (it2.hasNext()) {
-                ld1 ld1Var4 = (ld1) next;
-                double d = ld1Var4.c / ((double) ld1Var4.b);
+        Iterator it3 = arrayList2.iterator();
+        if (it3.hasNext()) {
+            next = it3.next();
+            if (it3.hasNext()) {
+                we1 we1Var4 = (we1) next;
+                double d = we1Var4.c / ((double) we1Var4.b);
                 do {
-                    Object next2 = it2.next();
-                    ld1 ld1Var5 = (ld1) next2;
-                    double d2 = ld1Var5.c / ((double) ld1Var5.b);
+                    Object next3 = it3.next();
+                    we1 we1Var5 = (we1) next3;
+                    double d2 = we1Var5.c / ((double) we1Var5.b);
                     if (Double.compare(d, d2) > 0) {
-                        next = next2;
+                        next = next3;
                         d = d2;
                     }
-                } while (it2.hasNext());
+                } while (it3.hasNext());
             }
         } else {
             next = null;
         }
-        ld1 ld1Var6 = (ld1) next;
-        return new md1(listI, ld1Var6, ld1Var6 != null ? (kd1) linkedHashMap2.get(ld1Var6.a) : null);
+        we1 we1Var6 = (we1) next;
+        return new xe1(listB2, we1Var6, we1Var6 != null ? (ve1) linkedHashMap2.get(we1Var6.a) : null);
     }
 
     public final LinearLayout vv() {
@@ -270,11 +276,11 @@ public final class OpeningsActivity extends l4 {
     }
 
     public final void ww() {
-        hx1 hx1Var = this.b0;
-        m10 m10Var = null;
-        if (hx1Var != null) {
-            hx1Var.kk(null);
+        yy1 yy1Var = this.b0;
+        s10 s10Var = null;
+        if (yy1Var != null) {
+            yy1Var.kk(null);
         }
-        this.b0 = sh2.b1(iq0.ss(this), null, new gf(this, this.a2, m10Var, (byte) 2), 3);
+        this.b0 = wr.vv(bb2.ss(this), null, new gf(this, this.a2, s10Var, (byte) 2), 3);
     }
 }

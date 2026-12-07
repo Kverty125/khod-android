@@ -1,29 +1,42 @@
 package defpackage;
 
-import android.os.Bundle;
-import com.google.android.gms.common.internal.a;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class fk2 {
-    public Boolean a;
-    public boolean b;
-    public final /* synthetic */ a c;
-    public final int d;
-    public final Bundle e;
-    public final /* synthetic */ a f;
+public final class fk2 implements gk2 {
+    public static final Object e = new Object();
+    public volatile gk2 c;
+    public volatile Object d;
 
-    public fk2(a aVar, int i, Bundle bundle) {
-        this.f = aVar;
-        Boolean bool = Boolean.TRUE;
-        this.c = aVar;
-        this.a = bool;
-        this.b = false;
-        this.d = i;
-        this.e = bundle;
+    public static fk2 b(gk2 gk2Var) {
+        if (gk2Var instanceof fk2) {
+            return (fk2) gk2Var;
+        }
+        fk2 fk2Var = new fk2();
+        fk2Var.d = e;
+        fk2Var.c = gk2Var;
+        return fk2Var;
     }
 
-    public abstract boolean a();
-
-    public abstract void b(f00 f00Var);
+    @Override // defpackage.gk2
+    public final Object a() {
+        Object objA;
+        Object obj = this.d;
+        Object obj2 = e;
+        if (obj != obj2) {
+            return obj;
+        }
+        synchronized (this) {
+            objA = this.d;
+            if (objA == obj2) {
+                objA = this.c.a();
+                Object obj3 = this.d;
+                if (obj3 != obj2 && obj3 != objA) {
+                    throw new IllegalStateException("Scoped provider was invoked recursively returning different results: " + obj3 + " & " + objA + ". This is likely due to a circular dependency.");
+                }
+                this.d = objA;
+                this.c = null;
+            }
+        }
+        return objA;
+    }
 }

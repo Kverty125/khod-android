@@ -1,31 +1,81 @@
 package defpackage;
 
-import android.app.Activity;
-import android.app.FragmentManager;
-import android.os.Build;
+import android.view.View;
+import android.view.ViewGroup;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class gp1 {
-    /* JADX WARN: Multi-variable type inference failed */
-    public static void a(Activity activity, lt0 lt0Var) {
-        vt0 vt0VarE;
-        lt0Var.getClass();
-        if (!(activity instanceof tt0) || (vt0VarE = ((tt0) activity).e()) == null) {
-            return;
-        }
-        vt0VarE.d(lt0Var);
+public final class gp1 {
+    public final /* synthetic */ byte a;
+    public final /* synthetic */ ip1 b;
+
+    public /* synthetic */ gp1(ip1 ip1Var, byte b) {
+        this.a = b;
+        this.b = ip1Var;
     }
 
-    public static void b(Activity activity) {
-        if (Build.VERSION.SDK_INT >= 29) {
-            ip1.a.Companion.getClass();
-            activity.registerActivityLifecycleCallbacks(new ip1.a());
+    public final int a(View view) {
+        int right;
+        int i;
+        switch (this.a) {
+            case 0:
+                jp1 jp1Var = (jp1) view.getLayoutParams();
+                right = view.getRight() + ((jp1) view.getLayoutParams()).b.right;
+                i = ((ViewGroup.MarginLayoutParams) jp1Var).rightMargin;
+                break;
+            default:
+                jp1 jp1Var2 = (jp1) view.getLayoutParams();
+                right = view.getBottom() + ((jp1) view.getLayoutParams()).b.bottom;
+                i = ((ViewGroup.MarginLayoutParams) jp1Var2).bottomMargin;
+                break;
         }
-        FragmentManager fragmentManager = activity.getFragmentManager();
-        if (fragmentManager.findFragmentByTag("androidx.lifecycle.LifecycleDispatcher.report_fragment_tag") == null) {
-            fragmentManager.beginTransaction().add(new ip1(), "androidx.lifecycle.LifecycleDispatcher.report_fragment_tag").commit();
-            fragmentManager.executePendingTransactions();
+        return right + i;
+    }
+
+    public final int b(View view) {
+        int left;
+        int i;
+        switch (this.a) {
+            case 0:
+                jp1 jp1Var = (jp1) view.getLayoutParams();
+                left = view.getLeft() - ((jp1) view.getLayoutParams()).b.left;
+                i = ((ViewGroup.MarginLayoutParams) jp1Var).leftMargin;
+                break;
+            default:
+                jp1 jp1Var2 = (jp1) view.getLayoutParams();
+                left = view.getTop() - ((jp1) view.getLayoutParams()).b.top;
+                i = ((ViewGroup.MarginLayoutParams) jp1Var2).topMargin;
+                break;
+        }
+        return left - i;
+    }
+
+    public final int c() {
+        int i;
+        int iB0;
+        byte b = this.a;
+        ip1 ip1Var = this.b;
+        switch (b) {
+            case 0:
+                i = ip1Var.mm;
+                iB0 = ip1Var.b0();
+                break;
+            default:
+                i = ip1Var.nn;
+                iB0 = ip1Var.a2();
+                break;
+        }
+        return i - iB0;
+    }
+
+    public final int d() {
+        byte b = this.a;
+        ip1 ip1Var = this.b;
+        switch (b) {
+            case 0:
+                return ip1Var.a3();
+            default:
+                return ip1Var.b1();
         }
     }
 }

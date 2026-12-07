@@ -1,58 +1,24 @@
 .class public final Leq0;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Landroid/os/Parcelable;
-
-
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Leq0;",
-            ">;"
-        }
-    .end annotation
-.end field
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final c:Landroid/content/IntentSender;
+.field public final a:D
 
-.field public final d:Landroid/content/Intent;
+.field public final b:Z
 
-.field public final e:I
+.field public final c:D
 
-.field public final f:I
+.field public final d:I
+
+.field public final e:Z
+
+.field public final f:Ljava/lang/String;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Ln0;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x7
-
-    .line 4
-    invoke-direct {v0, v1}, Ln0;-><init>(B)V
-
-    .line 5
-    .line 6
-    .line 7
-    sput-object v0, Leq0;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/content/IntentSender;Landroid/content/Intent;II)V
+.method public constructor <init>(DZDIZLjava/lang/String;)V
     .locals 0
 
     .line 1
@@ -61,81 +27,91 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Leq0;->c:Landroid/content/IntentSender;
+    iput-wide p1, p0, Leq0;->a:D
 
     .line 5
     .line 6
-    iput-object p2, p0, Leq0;->d:Landroid/content/Intent;
+    iput-boolean p3, p0, Leq0;->b:Z
 
     .line 7
     .line 8
-    iput p3, p0, Leq0;->e:I
+    iput-wide p4, p0, Leq0;->c:D
 
     .line 9
     .line 10
-    iput p4, p0, Leq0;->f:I
+    iput p6, p0, Leq0;->d:I
 
     .line 11
     .line 12
+    iput-boolean p7, p0, Leq0;->e:Z
+
+    .line 13
+    .line 14
+    iput-object p8, p0, Leq0;->f:Ljava/lang/String;
+
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final describeContents()I
-    .locals 0
+.method public final a()Z
+    .locals 4
 
     .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 1
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-boolean v0, p0, Leq0;->b:Z
 
     .line 2
     .line 3
+    if-eqz v0, :cond_0
+
     .line 4
-    iget-object v0, p0, Leq0;->c:Landroid/content/IntentSender;
-
     .line 5
-    .line 6
-    invoke-virtual {p1, v0, p2}, Landroid/os/Parcel;->writeParcelable(Landroid/os/Parcelable;I)V
+    iget-boolean v0, p0, Leq0;->e:Z
 
+    .line 6
     .line 7
+    if-eqz v0, :cond_0
+
     .line 8
     .line 9
-    iget-object v0, p0, Leq0;->d:Landroid/content/Intent;
+    iget-wide v0, p0, Leq0;->c:D
 
     .line 10
     .line 11
-    invoke-virtual {p1, v0, p2}, Landroid/os/Parcel;->writeParcelable(Landroid/os/Parcelable;I)V
+    const-wide/high16 v2, 0x3fe0000000000000L    # 0.5
 
     .line 12
     .line 13
+    cmpl-double v0, v0, v2
+
     .line 14
-    iget p2, p0, Leq0;->e:I
-
     .line 15
-    .line 16
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+    if-ltz v0, :cond_0
 
+    .line 16
     .line 17
+    iget p0, p0, Leq0;->d:I
+
     .line 18
     .line 19
-    iget p0, p0, Leq0;->f:I
+    const/4 v0, 0x3
 
     .line 20
-    .line 21
-    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
+    if-lt p0, v0, :cond_0
 
+    .line 21
     .line 22
+    const/4 p0, 0x1
+
     .line 23
+    return p0
+
     .line 24
-    return-void
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 25
+    return p0
 .end method

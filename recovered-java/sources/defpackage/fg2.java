@@ -1,15 +1,41 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
-/* JADX INFO: loaded from: classes.dex */
-public final class fg2 {
-    public final int a;
-    public final byte[] b;
-    public final boolean c;
+import android.view.animation.Interpolator;
 
-    public fg2(int i, byte[] bArr, boolean z) {
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class fg2 {
+    public final int a;
+    public float b;
+    public final Interpolator c;
+    public final short d;
+
+    /* JADX WARN: Type inference failed for: r1v1, types: [int, short] */
+    public fg2(int i, Interpolator interpolator, long j) {
         this.a = i;
-        this.b = bArr;
-        this.c = z;
+        this.c = interpolator;
+        this.d = (int) j;
+    }
+
+    public float a() {
+        return 1.0f;
+    }
+
+    public long b() {
+        return this.d;
+    }
+
+    public float c() {
+        float f = this.b;
+        Interpolator interpolator = this.c;
+        return interpolator != null ? interpolator.getInterpolation(f) : f;
+    }
+
+    public int d() {
+        return this.a;
+    }
+
+    public void e(float f) {
+        this.b = f;
     }
 }

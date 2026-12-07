@@ -2,9 +2,9 @@ package defpackage;
 
 import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ub extends cx0 {
+public final class ub extends rx0 {
     public final long a;
     public final Integer b;
     public final long c;
@@ -27,11 +27,11 @@ public final class ub extends cx0 {
         if (obj == this) {
             return true;
         }
-        if (!(obj instanceof cx0)) {
+        if (!(obj instanceof rx0)) {
             return false;
         }
-        cx0 cx0Var = (cx0) obj;
-        ub ubVar = (ub) cx0Var;
+        rx0 rx0Var = (rx0) obj;
+        ub ubVar = (ub) rx0Var;
         if (this.a != ubVar.a) {
             return false;
         }
@@ -47,7 +47,7 @@ public final class ub extends cx0 {
         if (this.c != ubVar.c) {
             return false;
         }
-        if (!Arrays.equals(this.d, (cx0Var instanceof ub ? (ub) cx0Var : ubVar).d)) {
+        if (!Arrays.equals(this.d, (rx0Var instanceof ub ? (ub) rx0Var : ubVar).d)) {
             return false;
         }
         String str = ubVar.e;

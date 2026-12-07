@@ -1,20 +1,44 @@
 .class public abstract Lbm2;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+
+# static fields
+.field public static final a:I
 
 
 # direct methods
-.method public static a(Landroid/os/StrictMode$VmPolicy$Builder;)Landroid/os/StrictMode$VmPolicy$Builder;
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    invoke-static {p0}, Lgi;->e(Landroid/os/StrictMode$VmPolicy$Builder;)Landroid/os/StrictMode$VmPolicy$Builder;
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 2
     .line 3
-    .line 4
-    move-result-object p0
+    const/16 v1, 0x1f
 
+    .line 4
     .line 5
-    return-object p0
+    if-lt v0, v1, :cond_0
+
+    .line 6
+    .line 7
+    const/high16 v0, 0x2000000
+
+    .line 8
+    .line 9
+    goto :goto_0
+
+    .line 10
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 11
+    :goto_0
+    sput v0, Lbm2;->a:I
+
+    .line 12
+    .line 13
+    return-void
 .end method

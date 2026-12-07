@@ -1,90 +1,68 @@
 package defpackage;
 
-import java.util.List;
-import java.util.Map;
+import android.app.Notification;
+import android.os.Bundle;
+import java.util.UUID;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class e91 implements uj0 {
-    public final /* synthetic */ byte c = 1;
-    public final /* synthetic */ int d;
-    public final /* synthetic */ xb1 e;
-    public final /* synthetic */ String f;
-    public final /* synthetic */ Object g;
-    public final /* synthetic */ Object h;
-    public final /* synthetic */ Object ii;
+public abstract class e91 {
+    public boolean a = false;
+    public Object b;
+    public Object c;
+    public Object d;
 
-    public /* synthetic */ e91(int i, xb1 xb1Var, String str, Integer num, Map map, List list) {
-        this.d = i;
-        this.e = xb1Var;
-        this.f = str;
-        this.g = num;
-        this.h = map;
-        this.ii = list;
+    public void a(Bundle bundle) {
+        if (this.a) {
+            bundle.putCharSequence("android.summaryText", (CharSequence) this.d);
+        }
+        CharSequence charSequence = (CharSequence) this.c;
+        if (charSequence != null) {
+            bundle.putCharSequence("android.title.big", charSequence);
+        }
+        bundle.putString("androidx.core.app.extra.COMPAT_TEMPLATE", e());
     }
 
-    /* JADX WARN: Code duplicated, block: B:100:0x01a1  */
-    /* JADX WARN: Code duplicated, block: B:102:0x01a5  */
-    /* JADX WARN: Code duplicated, block: B:104:0x01b2  */
-    /* JADX WARN: Code duplicated, block: B:105:0x01b9  */
-    /* JADX WARN: Code duplicated, block: B:107:0x01bd  */
-    /* JADX WARN: Code duplicated, block: B:48:0x00bb  */
-    /* JADX WARN: Code duplicated, block: B:50:0x00bf  */
-    /* JADX WARN: Code duplicated, block: B:52:0x00e0  */
-    /* JADX WARN: Code duplicated, block: B:55:0x00ec  */
-    /* JADX WARN: Code duplicated, block: B:58:0x00f8 A[DONT_INVERT] */
-    /* JADX WARN: Code duplicated, block: B:59:0x00fa  */
-    /* JADX WARN: Code duplicated, block: B:60:0x0102  */
-    /* JADX WARN: Code duplicated, block: B:63:0x010b  */
-    /* JADX WARN: Code duplicated, block: B:64:0x011e  */
-    /* JADX WARN: Code duplicated, block: B:66:0x0124  */
-    /* JADX WARN: Code duplicated, block: B:68:0x012a  */
-    /* JADX WARN: Code duplicated, block: B:70:0x0134  */
-    /* JADX WARN: Code duplicated, block: B:72:0x0138  */
-    /* JADX WARN: Code duplicated, block: B:74:0x0146  */
-    /* JADX WARN: Code duplicated, block: B:76:0x014a  */
-    /* JADX WARN: Code duplicated, block: B:78:0x0153  */
-    /* JADX WARN: Code duplicated, block: B:81:0x0160  */
-    /* JADX WARN: Code duplicated, block: B:83:0x0164  */
-    /* JADX WARN: Code duplicated, block: B:85:0x016d  */
-    /* JADX WARN: Code duplicated, block: B:87:0x0175  */
-    /* JADX WARN: Code duplicated, block: B:90:0x017e  */
-    /* JADX WARN: Code duplicated, block: B:92:0x0182  */
-    /* JADX WARN: Code duplicated, block: B:94:0x018a  */
-    /* JADX WARN: Code duplicated, block: B:96:0x0190  */
-    /* JADX WARN: Code duplicated, block: B:97:0x0192  */
-    /* JADX WARN: Code duplicated, block: B:99:0x0195  */
-    /*  JADX ERROR: JadxRuntimeException in pass: IfRegionVisitor
-        jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r9v5 java.lang.Object, still in use, count: 2, list:
-          (r9v5 java.lang.Object) from 0x00b5: PHI (r9 I:??) = (r9v1 java.lang.Object), (r9v5 java.lang.Object) binds: [B:45:0x00b4, B:115:0x00b5] A[DONT_GENERATE, DONT_INLINE]
-          (r9v5 java.lang.Object) from 0x00a9: CHECK_CAST (wv0) (r9v5 java.lang.Object)
-        	at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
-        	at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
-        	at jadx.core.utils.InsnRemover.unbindInsn(InsnRemover.java:93)
-        	at jadx.core.dex.visitors.regions.TernaryMod.makeTernaryInsn(TernaryMod.java:132)
-        	at jadx.core.dex.visitors.regions.TernaryMod.processRegion(TernaryMod.java:67)
-        	at jadx.core.dex.visitors.regions.TernaryMod.enterRegion(TernaryMod.java:50)
-        	at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverseInternal(DepthRegionTraversal.java:96)
-        	at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverse(DepthRegionTraversal.java:27)
-        	at jadx.core.dex.visitors.regions.TernaryMod.process(TernaryMod.java:36)
-        	at jadx.core.dex.visitors.regions.IfRegionVisitor.process(IfRegionVisitor.java:44)
-        	at jadx.core.dex.visitors.regions.IfRegionVisitor.visit(IfRegionVisitor.java:30)
-        */
-    @Override // defpackage.uj0
-    public final java.lang.Object a() {
-        /*
-            Method dump skipped, instruction units count: 464
-            To view this dump add '--comments-level debug' option
-        */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.e91.a():java.lang.Object");
+    public void b(a42 a42Var) {
+        ((Notification.Builder) a42Var.d).setStyle(v81.a());
     }
 
-    public /* synthetic */ e91(int i, xb1 xb1Var, String str, String str2, jl0 jl0Var, String str3) {
-        this.d = i;
-        this.e = xb1Var;
-        this.f = str;
-        this.g = str2;
-        this.ii = jl0Var;
-        this.h = str3;
+    public final sh2 c() {
+        sh2 sh2VarD = d();
+        c10 c10Var = ((uh2) this.c).jj;
+        boolean z = !c10Var.h.isEmpty() || c10Var.d || c10Var.b || c10Var.c;
+        uh2 uh2Var = (uh2) this.c;
+        if (uh2Var.qq) {
+            if (z) {
+                m40.qq("Expedited jobs only support network and storage constraints");
+                return null;
+            }
+            if (uh2Var.g > 0) {
+                m40.qq("Expedited jobs cannot be delayed");
+                return null;
+            }
+        }
+        UUID uuidRandomUUID = UUID.randomUUID();
+        uuidRandomUUID.getClass();
+        this.b = uuidRandomUUID;
+        String string = uuidRandomUUID.toString();
+        string.getClass();
+        uh2 uh2Var2 = (uh2) this.c;
+        this.c = new uh2(string, uh2Var2.b, uh2Var2.c, uh2Var2.d, new o40(uh2Var2.e), new o40(uh2Var2.f), uh2Var2.g, uh2Var2.h, uh2Var2.ii, new c10(uh2Var2.jj), uh2Var2.kk, uh2Var2.ll, uh2Var2.mm, uh2Var2.nn, uh2Var2.oo, uh2Var2.pp, uh2Var2.qq, uh2Var2.rr, uh2Var2.ss, uh2Var2.uu, uh2Var2.vv, uh2Var2.ww, 524288);
+        return sh2VarD;
+    }
+
+    public abstract sh2 d();
+
+    public String e() {
+        return "androidx.core.app.NotificationCompat$BigPictureStyle";
+    }
+
+    public void f(Bundle bundle) {
+        if (bundle.containsKey("android.summaryText")) {
+            this.d = bundle.getCharSequence("android.summaryText");
+            this.a = true;
+        }
+        this.c = bundle.getCharSequence("android.title.big");
     }
 }

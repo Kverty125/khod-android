@@ -1,6 +1,6 @@
 .class public final enum Ls80;
 .super Ljava/lang/Enum;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # static fields
@@ -16,19 +16,21 @@
 
 .field public static final enum h:Ls80;
 
-.field public static final synthetic ii:[Ls80;
+.field public static final enum ii:Ls80;
+
+.field public static final synthetic jj:[Ls80;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 8
+    .locals 9
 
     .line 1
     new-instance v0, Ls80;
 
     .line 2
     .line 3
-    const-string v1, "STALEMATE"
+    const-string v1, "FIND_SHOT"
 
     .line 4
     .line 5
@@ -48,7 +50,7 @@
 
     .line 12
     .line 13
-    const-string v2, "INSUFFICIENT"
+    const-string v2, "SHOT_THREAT"
 
     .line 14
     .line 15
@@ -68,7 +70,7 @@
 
     .line 22
     .line 23
-    const-string v3, "REPETITION"
+    const-string v3, "LOOSE_MAN"
 
     .line 24
     .line 25
@@ -88,7 +90,7 @@
 
     .line 32
     .line 33
-    const-string v4, "MOVE_LIMIT"
+    const-string v4, "MAJORITY"
 
     .line 34
     .line 35
@@ -108,7 +110,7 @@
 
     .line 42
     .line 43
-    const-string v5, "CLAIM_REPETITION"
+    const-string v5, "ALLOWED_SHOT"
 
     .line 44
     .line 45
@@ -128,7 +130,7 @@
 
     .line 52
     .line 53
-    const-string v6, "CLAIM_MOVE_LIMIT"
+    const-string v6, "RUN_TO_CROWN"
 
     .line 54
     .line 55
@@ -144,23 +146,43 @@
 
     .line 60
     .line 61
-    filled-new-array/range {v0 .. v5}, [Ls80;
+    new-instance v6, Ls80;
 
     .line 62
     .line 63
-    .line 64
-    move-result-object v0
+    const-string v7, "LONG_DIAGONAL"
 
+    .line 64
     .line 65
-    sput-object v0, Ls80;->ii:[Ls80;
+    const/4 v8, 0x6
 
     .line 66
-    .line 67
-    invoke-static {v0}, Loy;->ll([Ljava/lang/Enum;)Lvc0;
+    invoke-direct {v6, v7, v8}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 67
     .line 68
     .line 69
+    sput-object v6, Ls80;->ii:Ls80;
+
     .line 70
+    .line 71
+    filled-new-array/range {v0 .. v6}, [Ls80;
+
+    .line 72
+    .line 73
+    .line 74
+    move-result-object v0
+
+    .line 75
+    sput-object v0, Ls80;->jj:[Ls80;
+
+    .line 76
+    .line 77
+    invoke-static {v0}, Lr40;->qq([Ljava/lang/Enum;)Lhd0;
+
+    .line 78
+    .line 79
+    .line 80
     return-void
 .end method
 
@@ -191,7 +213,7 @@
     .locals 1
 
     .line 1
-    sget-object v0, Ls80;->ii:[Ls80;
+    sget-object v0, Ls80;->jj:[Ls80;
 
     .line 2
     .line 3

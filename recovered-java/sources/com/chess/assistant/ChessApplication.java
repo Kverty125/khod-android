@@ -1,19 +1,19 @@
 package com.chess.assistant;
 
 import android.app.Application;
-import defpackage.fn0;
-import defpackage.ju;
+import defpackage.qu;
+import defpackage.rn0;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public class ChessApplication extends Application {
     @Override // android.app.Application
     public final void onCreate() {
         super.onCreate();
         try {
-            fn0.an(this);
+            rn0.an(this);
         } catch (Throwable unused) {
         }
-        registerActivityLifecycleCallbacks(new ju());
+        registerActivityLifecycleCallbacks(new qu());
     }
 }

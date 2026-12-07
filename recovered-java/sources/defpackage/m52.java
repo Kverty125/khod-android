@@ -1,66 +1,77 @@
 package defpackage;
 
+import java.util.ArrayList;
 import java.util.List;
-import org.json.JSONArray;
+import java.util.Locale;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class m52 {
-    public final st1 a;
-    public final n42 b;
-    public int c;
-    public boolean d;
+public abstract class m52 {
+    public static final /* synthetic */ int a = 0;
 
-    public m52(st1 st1Var, n42 n42Var) {
-        h52 h52Var = h52.jj;
-        i52 i52Var = i52.jj;
-        st1Var.getClass();
-        this.a = st1Var;
-        this.b = n42Var;
-        this.c = 12;
+    static {
+        List listH3 = uy.h3("teacher_action_no_cause", "teacher_action_no_line", "teacher_action_no_line_check", "teacher_action_no_alternative", "teacher_action_no_simpler");
+        hd0 hd0Var = ru0.ll;
+        ArrayList arrayList = new ArrayList(vy.j1(hd0Var, 10));
+        vv vvVar = new vv(hd0Var, (byte) 0);
+        while (vvVar.hasNext()) {
+            arrayList.add(c((ru0) vvVar.next()));
+        }
+        ty.r(ty.r(listH3, arrayList), uy.h3("teacher_why_mate_you", "teacher_why_mate_them", "teacher_why_material_you", "teacher_why_material_them", "teacher_why_loss", "teacher_why_takes_you", "teacher_why_takes_them", "teacher_why_pieces_you", "teacher_why_pieces_them", "teacher_fact_attackers", "teacher_fact_defenders", "teacher_fact_see", "teacher_fact_move", "teacher_fact_mobility", "teacher_fact_loss", "teacher_fact_phase_opening", "teacher_fact_phase_middlegame", "teacher_fact_phase_endgame", "teacher_fact_material"));
     }
 
-    public final Boolean a(List list, boolean z) {
-        h52 h52Var = h52.jj;
-        long jLongValue = ((Number) h52Var.a()).longValue();
-        i52 i52Var = i52.jj;
-        long jLongValue2 = ((Number) i52Var.a()).longValue();
-        st1 st1Var = this.a;
-        long jB = st1Var.b(jLongValue, jLongValue2);
-        JSONArray jSONArrayNn = lk2.nn(list, ((Number) h52Var.a()).longValue(), jB);
-        if (jSONArrayNn.length() == 0) {
-            return Boolean.TRUE;
+    public static String a(y52 y52Var) {
+        y52Var.getClass();
+        boolean zMe = m02.me(y52Var.b, "plan:");
+        String str = y52Var.g;
+        if (zMe) {
+            return str == null ? "x6_plan" : str;
         }
-        if (!z) {
-            int i = this.c;
-            if (i <= 0) {
-                return Boolean.TRUE;
-            }
-            this.c = i - 1;
+        return str == null ? y52Var.a.ll : str;
+    }
+
+    public static o b(yq0 yq0Var) {
+        yq0Var.getClass();
+        if (yq0Var instanceof q00) {
+            q00 q00Var = (q00) yq0Var;
+            return new o("bf_brilliant_short", uy.h3(Integer.valueOf(q00Var.f), Integer.valueOf(q00Var.g)));
         }
-        l52 l52Var = (l52) this.b.h(jSONArrayNn);
-        long j = l52Var.b;
-        int i2 = l52Var.a;
-        this.a.a(j, ((Number) h52Var.a()).longValue(), ((Number) i52Var.a()).longValue());
-        if (i2 == 200) {
-            return Boolean.TRUE;
+        if (yq0Var instanceof n00) {
+            n00 n00Var = (n00) yq0Var;
+            return new o(n00Var.g == zd.c ? "teacher_why_mate_you" : "teacher_why_mate_them", r40.b3(Integer.valueOf(n00Var.f)));
         }
-        if (i2 == 400 || i2 == 413) {
-            long jB2 = st1Var.b(((Number) h52Var.a()).longValue(), ((Number) i52Var.a()).longValue());
-            if (i2 == 400 && jB2 != jB && !jq0.b(lk2.nn(list, ((Number) h52Var.a()).longValue(), jB2).toString(), jSONArrayNn.toString())) {
-                return a(list, false);
-            }
-            if (list.size() == 1) {
-                return Boolean.TRUE;
-            }
-            int size = list.size() / 2;
-            if (a(list.subList(0, size), false) != null) {
-                return a(list.subList(size, list.size()), false);
-            }
-        } else if (i2 == 429) {
-            this.d = true;
+        if (yq0Var instanceof o00) {
+            o00 o00Var = (o00) yq0Var;
+            return new o(o00Var.g == zd.c ? "teacher_why_material_you" : "teacher_why_material_them", r40.b3(Integer.valueOf(o00Var.f)));
+        }
+        if (yq0Var instanceof r00) {
+            return new o("teacher_why_loss", r40.b3(Double.valueOf(((double) ((r00) yq0Var).f) / 100.0d)));
+        }
+        if (!(yq0Var instanceof p00)) {
+            m40.oo();
             return null;
         }
-        return null;
+        p00 p00Var = (p00) yq0Var;
+        int i = p00Var.g;
+        int i2 = p00Var.f;
+        zd zdVar = p00Var.h;
+        if (i2 == 0) {
+            return new o(zdVar == zd.c ? "teacher_why_takes_you" : "teacher_why_takes_them", r40.b3(Integer.valueOf(i)));
+        }
+        return new o(zdVar == zd.c ? "teacher_why_pieces_you" : "teacher_why_pieces_them", uy.h3(Integer.valueOf(i2), Integer.valueOf(i)));
+    }
+
+    public static String c(ru0 ru0Var) {
+        ru0Var.getClass();
+        String strName = ru0Var.name();
+        Locale locale = Locale.US;
+        locale.getClass();
+        String lowerCase = strName.toLowerCase(locale);
+        lowerCase.getClass();
+        return "teacher_line_".concat(lowerCase);
+    }
+
+    public static n d(g52 g52Var, r40 r40Var, String str) {
+        return r40Var == null ? new n(g52Var, r40.b3(new o(str)), null, false) : new n(g52Var, r40.b3(new o(c(r40Var.xx()), r40.b3(r40Var.c3()))), r40Var, true);
     }
 }

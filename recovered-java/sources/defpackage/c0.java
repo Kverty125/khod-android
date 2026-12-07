@@ -12,19 +12,19 @@ import java.util.concurrent.locks.LockSupport;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class c0 implements av0 {
+public abstract class c0 implements pv0 {
     public static final boolean f = Boolean.parseBoolean(System.getProperty("guava.concurrent.generate_cancellation_cause", "false"));
     public static final Logger g = Logger.getLogger(c0.class.getName());
-    public static final d41 h;
+    public static final ho1 h;
     public static final Object ii;
     public volatile Object c;
     public volatile b0 d;
     public volatile b3 e;
 
     static {
-        d41 b2Var;
+        ho1 b2Var;
         try {
             b2Var = new b1(AtomicReferenceFieldUpdater.newUpdater(b3.class, Thread.class, "a"), AtomicReferenceFieldUpdater.newUpdater(b3.class, b3.class, "b"), AtomicReferenceFieldUpdater.newUpdater(c0.class, b3.class, "e"), AtomicReferenceFieldUpdater.newUpdater(c0.class, b0.class, "d"), AtomicReferenceFieldUpdater.newUpdater(c0.class, Object.class, "c"));
             th = null;
@@ -46,7 +46,7 @@ public abstract class c0 implements av0 {
         b0 b0Var3;
         do {
             b3Var = c0Var.e;
-        } while (!h.h(c0Var, b3Var, b3.c));
+        } while (!h.e(c0Var, b3Var, b3.c));
         while (true) {
             b0Var = null;
             if (b3Var == null) {
@@ -61,7 +61,7 @@ public abstract class c0 implements av0 {
         }
         do {
             b0Var2 = c0Var.d;
-        } while (!h.f(c0Var, b0Var2, b0.d));
+        } while (!h.c(c0Var, b0Var2, b0.d));
         while (true) {
             b0Var3 = b0Var;
             b0Var = b0Var2;
@@ -124,7 +124,7 @@ public abstract class c0 implements av0 {
         return obj;
     }
 
-    @Override // defpackage.av0
+    @Override // defpackage.pv0
     public final void a(Runnable runnable, Executor executor) {
         executor.getClass();
         b0 b0Var = this.d;
@@ -133,7 +133,7 @@ public abstract class c0 implements av0 {
             b0 b0Var3 = new b0(runnable, executor);
             do {
                 b0Var3.c = b0Var;
-                if (h.f(this, b0Var, b0Var3)) {
+                if (h.c(this, b0Var, b0Var3)) {
                     return;
                 } else {
                     b0Var = this.d;
@@ -174,7 +174,7 @@ public abstract class c0 implements av0 {
         } else {
             a2Var = z ? a2.b : a2.c;
         }
-        if (!h.g(this, obj, a2Var)) {
+        if (!h.d(this, obj, a2Var)) {
             return false;
         }
         d(this);
@@ -198,9 +198,9 @@ public abstract class c0 implements av0 {
             if (b3Var2 != b3Var) {
                 b3 b3Var3 = new b3();
                 while (true) {
-                    d41 d41Var = h;
-                    d41Var.e0(b3Var3, b3Var2);
-                    if (d41Var.h(this, b3Var2, b3Var3)) {
+                    ho1 ho1Var = h;
+                    ho1Var.a0(b3Var3, b3Var2);
+                    if (ho1Var.e(this, b3Var2, b3Var3)) {
                         do {
                             LockSupport.parkNanos(this, nanos);
                             if (Thread.interrupted()) {
@@ -259,7 +259,7 @@ public abstract class c0 implements av0 {
         if (isDone()) {
             throw new TimeoutException(strConcat.concat(" but future completed as timeout expired"));
         }
-        throw new TimeoutException(ow1.oo(strConcat, " for ", string));
+        throw new TimeoutException(fy1.mm(strConcat, " for ", string));
     }
 
     public final void h(b3 b3Var) {
@@ -276,7 +276,7 @@ public abstract class c0 implements av0 {
                         b3Var3.b = b3Var4;
                         if (b3Var3.a == null) {
                         }
-                    } else if (h.h(this, b3Var2, b3Var4)) {
+                    } else if (h.e(this, b3Var2, b3Var4)) {
                     }
                     b3Var2 = b3Var4;
                 }
@@ -343,9 +343,9 @@ public abstract class c0 implements av0 {
             if (b3Var2 != b3Var) {
                 b3 b3Var3 = new b3();
                 do {
-                    d41 d41Var = h;
-                    d41Var.e0(b3Var3, b3Var2);
-                    if (d41Var.h(this, b3Var2, b3Var3)) {
+                    ho1 ho1Var = h;
+                    ho1Var.a0(b3Var3, b3Var2);
+                    if (ho1Var.e(this, b3Var2, b3Var3)) {
                         do {
                             LockSupport.park(this);
                             if (!Thread.interrupted()) {

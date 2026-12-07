@@ -1,13 +1,16 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class g70 {
-    public final double a;
-    public final Object b;
+public final class g70 extends rr0 {
+    public final f70 h;
 
-    public /* synthetic */ g70(Object obj, double d) {
-        this.b = obj;
-        this.a = d;
+    public g70(f70 f70Var) {
+        this.h = f70Var;
+    }
+
+    @Override // defpackage.vq0
+    public final void d(Throwable th) {
+        this.h.a();
     }
 }

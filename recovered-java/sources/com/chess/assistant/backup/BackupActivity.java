@@ -13,27 +13,27 @@ import androidx.activity.EdgeToEdge;
 import com.aero.khod.R;
 import com.chess.assistant.backup.BackupActivity;
 import com.google.android.material.button.MaterialButton;
-import defpackage.aq0;
-import defpackage.e40;
+import defpackage.bb2;
+import defpackage.de2;
 import defpackage.i2;
-import defpackage.ic2;
 import defpackage.ii;
-import defpackage.jq0;
 import defpackage.l4;
-import defpackage.ny;
-import defpackage.oy;
+import defpackage.le2;
+import defpackage.m40;
+import defpackage.or1;
 import defpackage.pc;
 import defpackage.q0;
-import defpackage.q90;
-import defpackage.qc2;
 import defpackage.s0;
 import defpackage.sc;
-import defpackage.sh2;
+import defpackage.ty;
+import defpackage.uy;
 import defpackage.vc;
 import defpackage.w;
+import defpackage.wr;
 import defpackage.y4;
-import defpackage.yp1;
+import defpackage.yq0;
 import defpackage.z0;
+import defpackage.z90;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
@@ -43,7 +43,7 @@ import java.time.format.DateTimeFormatter;
 import java.util.Arrays;
 import java.util.WeakHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class BackupActivity extends l4 {
     public static final /* synthetic */ int b3 = 0;
@@ -67,7 +67,7 @@ public final class BackupActivity extends l4 {
             public final void b(Object obj) {
                 byte b2 = b;
                 BackupActivity backupActivity = this.d;
-                m10 m10Var = null;
+                s10 s10Var = null;
                 byte b4 = 1;
                 Uri uri = (Uri) obj;
                 switch (b2) {
@@ -75,14 +75,14 @@ public final class BackupActivity extends l4 {
                         int i = BackupActivity.b3;
                         if (uri != null) {
                             backupActivity.ww(true);
-                            sh2.b1(iq0.ss(backupActivity), null, new oc(backupActivity, uri, m10Var, (byte) 0), 3);
+                            wr.vv(bb2.ss(backupActivity), null, new oc(backupActivity, uri, s10Var, (byte) 0), 3);
                         }
                         break;
                     default:
                         int i2 = BackupActivity.b3;
                         if (uri != null) {
                             backupActivity.ww(true);
-                            sh2.b1(iq0.ss(backupActivity), null, new oc(backupActivity, uri, m10Var, b4), 3);
+                            wr.vv(bb2.ss(backupActivity), null, new oc(backupActivity, uri, s10Var, b4), 3);
                         }
                         break;
                 }
@@ -100,7 +100,7 @@ public final class BackupActivity extends l4 {
             public final void b(Object obj) {
                 byte b4 = b2;
                 BackupActivity backupActivity = this.d;
-                m10 m10Var = null;
+                s10 s10Var = null;
                 byte b5 = 1;
                 Uri uri = (Uri) obj;
                 switch (b4) {
@@ -108,41 +108,41 @@ public final class BackupActivity extends l4 {
                         int i = BackupActivity.b3;
                         if (uri != null) {
                             backupActivity.ww(true);
-                            sh2.b1(iq0.ss(backupActivity), null, new oc(backupActivity, uri, m10Var, (byte) 0), 3);
+                            wr.vv(bb2.ss(backupActivity), null, new oc(backupActivity, uri, s10Var, (byte) 0), 3);
                         }
                         break;
                     default:
                         int i2 = BackupActivity.b3;
                         if (uri != null) {
                             backupActivity.ww(true);
-                            sh2.b1(iq0.ss(backupActivity), null, new oc(backupActivity, uri, m10Var, b5), 3);
+                            wr.vv(bb2.ss(backupActivity), null, new oc(backupActivity, uri, s10Var, b5), 3);
                         }
                         break;
                 }
             }
-        }, new s0((byte) 1));
+        }, new s0(b2));
     }
 
     public static final void uu(LinearLayout linearLayout, BackupActivity backupActivity, float f, int i, MaterialButton materialButton) {
-        LinearLayout linearLayoutIi = q90.ii(backupActivity);
+        LinearLayout linearLayoutPp = z90.pp(backupActivity);
         String string = backupActivity.getString(i);
         string.getClass();
-        linearLayoutIi.addView(q90.B(backupActivity, string, 14.0f, backupActivity.getColor(R.color.text_secondary), false, 16));
+        linearLayoutPp.addView(z90.Z(backupActivity, string, 14.0f, backupActivity.getColor(R.color.text_secondary), false, 16));
         MaterialButton materialButton2 = backupActivity.a2;
         if (materialButton2 == null) {
-            jq0.c3("exportButton");
+            yq0.d2("exportButton");
             throw null;
         }
         if (materialButton == materialButton2) {
-            linearLayoutIi.addView(q90.B(backupActivity, ny.o(oy.a3(Integer.valueOf(R.string.backup_section_games), Integer.valueOf(R.string.backup_section_analyses), Integer.valueOf(R.string.backup_section_preferences), Integer.valueOf(R.string.backup_section_training), Integer.valueOf(R.string.backup_section_exercise_progress), Integer.valueOf(R.string.classroom_title)), " · ", null, null, new ii(backupActivity, (byte) 2), 30), 12.0f, backupActivity.getColor(R.color.text_secondary), false, 16));
+            linearLayoutPp.addView(z90.Z(backupActivity, ty.as(uy.h3(Integer.valueOf(R.string.backup_section_games), Integer.valueOf(R.string.backup_section_analyses), Integer.valueOf(R.string.backup_section_preferences), Integer.valueOf(R.string.backup_section_training), Integer.valueOf(R.string.backup_section_exercise_progress), Integer.valueOf(R.string.classroom_title)), " · ", null, null, new ii((Object) backupActivity, (byte) 2), 30), 12.0f, backupActivity.getColor(R.color.text_secondary), false, 16));
         }
         LinearLayout.LayoutParams layoutParams = new LinearLayout.LayoutParams(-1, -2);
         int i2 = (int) (12.0f * f);
         layoutParams.topMargin = i2;
-        linearLayoutIi.addView(materialButton, layoutParams);
+        linearLayoutPp.addView(materialButton, layoutParams);
         LinearLayout.LayoutParams layoutParams2 = new LinearLayout.LayoutParams(-1, -2);
         layoutParams2.topMargin = i2;
-        linearLayout.addView(linearLayoutIi, layoutParams2);
+        linearLayout.addView(linearLayoutPp, layoutParams2);
     }
 
     @Override // defpackage.l4, android.app.Activity, android.view.ContextThemeWrapper, android.content.ContextWrapper
@@ -167,44 +167,44 @@ public final class BackupActivity extends l4 {
         linearLayout.setBackgroundColor(getColor(R.color.bg_primary));
         String string = getString(R.string.backup_title);
         string.getClass();
-        linearLayout.addView(q90.D(this, string, new w(this, (byte) 1), null, 24));
+        linearLayout.addView(z90.n0(this, string, new w(this, (byte) 1), null, 24));
         String string2 = getString(R.string.backup_export);
         string2.getClass();
-        this.a2 = q90.or(this, string2, new i2((byte) 13));
+        this.a2 = z90.s(this, string2, new i2((byte) 13));
         String string3 = getString(R.string.backup_restore);
         string3.getClass();
-        this.a3 = q90.F(this, string3, new i2((byte) 14));
+        this.a3 = z90.o0(this, string3, new i2((byte) 14));
         MaterialButton materialButton = this.a2;
         if (materialButton == null) {
-            jq0.c3("exportButton");
+            yq0.d2("exportButton");
             throw null;
         }
         uu(linearLayout, this, f, R.string.an_backup_save_desc, materialButton);
         MaterialButton materialButton2 = this.a3;
         if (materialButton2 == null) {
-            jq0.c3("restoreButton");
+            yq0.d2("restoreButton");
             throw null;
         }
         uu(linearLayout, this, f, R.string.an_backup_restore_desc, materialButton2);
-        TextView textViewB = q90.B(this, "", 15.0f, 0, false, 24);
-        textViewB.setAccessibilityLiveRegion(1);
-        textViewB.setBackground(q90.y(this, 2));
+        TextView textViewZ = z90.Z(this, "", 15.0f, 0, false, 24);
+        textViewZ.setAccessibilityLiveRegion(1);
+        textViewZ.setBackground(z90.V(this, 2));
         int i2 = (int) (14.0f * f);
         int i3 = (int) (12.0f * f);
-        textViewB.setPadding(i2, i3, i2, i3);
-        textViewB.setVisibility(8);
+        textViewZ.setPadding(i2, i3, i2, i3);
+        textViewZ.setVisibility(8);
         final byte b2 = 0;
-        textViewB.addTextChangedListener(new pc(textViewB, (byte) 0));
-        this.a1 = textViewB;
+        textViewZ.addTextChangedListener(new pc(textViewZ, (byte) 0));
+        this.a1 = textViewZ;
         LinearLayout.LayoutParams layoutParams = new LinearLayout.LayoutParams(-1, -2);
         layoutParams.topMargin = i3;
-        linearLayout.addView(textViewB, layoutParams);
+        linearLayout.addView(textViewZ, layoutParams);
         String string4 = getString(R.string.backup_intro);
         string4.getClass();
-        TextView textViewB2 = q90.B(this, string4, 12.0f, getColor(R.color.text_tertiary), false, 16);
+        TextView textViewZ2 = z90.Z(this, string4, 12.0f, getColor(R.color.text_tertiary), false, 16);
         int i4 = (int) (4.0f * f);
-        textViewB2.setPadding(i4, i, i4, 0);
-        linearLayout.addView(textViewB2);
+        textViewZ2.setPadding(i4, i, i4, 0);
+        linearLayout.addView(textViewZ2);
         ScrollView scrollView = new ScrollView(this);
         scrollView.addView(linearLayout);
         scrollView.setFillViewport(true);
@@ -212,14 +212,14 @@ public final class BackupActivity extends l4 {
         EdgeToEdge.enable$default(this, null, null, 3, null);
         FrameLayout frameLayout = new FrameLayout(this);
         frameLayout.addView(scrollView, new FrameLayout.LayoutParams(-1, -1));
-        e40 e40Var = new e40((byte) 20);
-        WeakHashMap weakHashMap = qc2.a;
-        ic2.ii(frameLayout, e40Var);
+        m40 m40Var = new m40((byte) 20);
+        WeakHashMap weakHashMap = le2.a;
+        de2.ii(frameLayout, m40Var);
         setContentView(frameLayout);
-        aq0.rr(this);
+        bb2.tt(this);
         MaterialButton materialButton3 = this.a2;
         if (materialButton3 == null) {
-            jq0.c3("exportButton");
+            yq0.d2("exportButton");
             throw null;
         }
         materialButton3.setOnClickListener(new View.OnClickListener(this) { // from class: jc
@@ -237,16 +237,16 @@ public final class BackupActivity extends l4 {
                     case 0:
                         if (!backupActivity.b0) {
                             z0 z0Var = backupActivity.b1;
-                            qo1 qo1Var = uc.a;
+                            gq1 gq1Var = uc.a;
                             long jCurrentTimeMillis = System.currentTimeMillis();
                             ZoneId zoneIdSystemDefault = ZoneId.systemDefault();
                             zoneIdSystemDefault.getClass();
-                            z0Var.g3(new nf1(ow1.oo("chess-assistant-backup-", DateTimeFormatter.ofPattern("yyyyMMdd-HHmm").withZone(zoneIdSystemDefault).format(Instant.ofEpochMilli(jCurrentTimeMillis)), ".json"), "application/json"));
+                            z0Var.go(new yg1(fy1.mm("chess-assistant-backup-", DateTimeFormatter.ofPattern("yyyyMMdd-HHmm").withZone(zoneIdSystemDefault).format(Instant.ofEpochMilli(jCurrentTimeMillis)), ".json"), "application/json"));
                         }
                         break;
                     default:
                         if (!backupActivity.b0) {
-                            backupActivity.b2.g3(new String[]{"*/*"});
+                            backupActivity.b2.go(new String[]{"*/*"});
                         }
                         break;
                 }
@@ -269,53 +269,53 @@ public final class BackupActivity extends l4 {
                         case 0:
                             if (!backupActivity.b0) {
                                 z0 z0Var = backupActivity.b1;
-                                qo1 qo1Var = uc.a;
+                                gq1 gq1Var = uc.a;
                                 long jCurrentTimeMillis = System.currentTimeMillis();
                                 ZoneId zoneIdSystemDefault = ZoneId.systemDefault();
                                 zoneIdSystemDefault.getClass();
-                                z0Var.g3(new nf1(ow1.oo("chess-assistant-backup-", DateTimeFormatter.ofPattern("yyyyMMdd-HHmm").withZone(zoneIdSystemDefault).format(Instant.ofEpochMilli(jCurrentTimeMillis)), ".json"), "application/json"));
+                                z0Var.go(new yg1(fy1.mm("chess-assistant-backup-", DateTimeFormatter.ofPattern("yyyyMMdd-HHmm").withZone(zoneIdSystemDefault).format(Instant.ofEpochMilli(jCurrentTimeMillis)), ".json"), "application/json"));
                             }
                             break;
                         default:
                             if (!backupActivity.b0) {
-                                backupActivity.b2.g3(new String[]{"*/*"});
+                                backupActivity.b2.go(new String[]{"*/*"});
                             }
                             break;
                     }
                 }
             });
         } else {
-            jq0.c3("restoreButton");
+            yq0.d2("restoreButton");
             throw null;
         }
     }
 
     public final byte[] vv(Uri uri) throws sc, IOException {
-        Object yp1Var;
+        Object or1Var;
         try {
             AssetFileDescriptor assetFileDescriptorOpenAssetFileDescriptor = getContentResolver().openAssetFileDescriptor(uri, "r");
             if (assetFileDescriptorOpenAssetFileDescriptor != null) {
                 try {
-                    yp1Var = Long.valueOf(assetFileDescriptorOpenAssetFileDescriptor.getLength());
+                    or1Var = Long.valueOf(assetFileDescriptorOpenAssetFileDescriptor.getLength());
                     assetFileDescriptorOpenAssetFileDescriptor.close();
                 } catch (Throwable th) {
                     try {
                         throw th;
                     } catch (Throwable th2) {
-                        sh2.kk(assetFileDescriptorOpenAssetFileDescriptor, th);
+                        wr.h(assetFileDescriptorOpenAssetFileDescriptor, th);
                         throw th2;
                     }
                 }
             } else {
-                yp1Var = null;
+                or1Var = null;
             }
         } catch (Throwable th3) {
-            yp1Var = new yp1(th3);
+            or1Var = new or1(th3);
         }
-        if (yp1Var instanceof yp1) {
-            yp1Var = null;
+        if (or1Var instanceof or1) {
+            or1Var = null;
         }
-        Long l = (Long) yp1Var;
+        Long l = (Long) or1Var;
         long jLongValue = l != null ? l.longValue() : -1L;
         if (jLongValue > 67108864) {
             throw new sc(vc.g, "Too large");
@@ -325,7 +325,7 @@ public final class BackupActivity extends l4 {
             byte[] bArr = new byte[i];
             InputStream inputStreamOpenInputStream = getContentResolver().openInputStream(uri);
             if (inputStreamOpenInputStream == null) {
-                e40.f("No input");
+                m40.f("No input");
                 return null;
             }
             int i2 = 0;
@@ -340,7 +340,7 @@ public final class BackupActivity extends l4 {
                     try {
                         throw th4;
                     } catch (Throwable th5) {
-                        sh2.kk(inputStreamOpenInputStream, th4);
+                        wr.h(inputStreamOpenInputStream, th4);
                         throw th5;
                     }
                 }
@@ -356,7 +356,7 @@ public final class BackupActivity extends l4 {
         }
         InputStream inputStreamOpenInputStream2 = getContentResolver().openInputStream(uri);
         if (inputStreamOpenInputStream2 == null) {
-            e40.f("No input");
+            m40.f("No input");
             return null;
         }
         try {
@@ -379,7 +379,7 @@ public final class BackupActivity extends l4 {
             try {
                 throw th6;
             } catch (Throwable th7) {
-                sh2.kk(inputStreamOpenInputStream2, th6);
+                wr.h(inputStreamOpenInputStream2, th6);
                 throw th7;
             }
         }
@@ -389,7 +389,7 @@ public final class BackupActivity extends l4 {
         this.b0 = z;
         MaterialButton materialButton = this.a2;
         if (materialButton == null) {
-            jq0.c3("exportButton");
+            yq0.d2("exportButton");
             throw null;
         }
         boolean z2 = !z;
@@ -398,7 +398,7 @@ public final class BackupActivity extends l4 {
         if (materialButton2 != null) {
             materialButton2.setEnabled(z2);
         } else {
-            jq0.c3("restoreButton");
+            yq0.d2("restoreButton");
             throw null;
         }
     }

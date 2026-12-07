@@ -1,39 +1,33 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class z50 {
-    public final int a;
-    public final boolean b;
-    public final String c;
+    public static final z50 c;
+    public static final z50 d;
+    public static final z50 e;
+    public static final z50 f;
+    public static final /* synthetic */ z50[] g;
 
-    public z50(int i, String str, boolean z) {
-        this.a = i;
-        this.b = z;
-        this.c = str;
+    static {
+        z50 z50Var = new z50("WARNINGS", 0);
+        c = z50Var;
+        z50 z50Var2 = new z50("FORK", 1);
+        d = z50Var2;
+        z50 z50Var3 = new z50("SHIELD", 2);
+        e = z50Var3;
+        z50 z50Var4 = new z50("MATE", 3);
+        f = z50Var4;
+        g = new z50[]{z50Var, z50Var2, z50Var3, z50Var4, new z50("ARROWS", 4), new z50("AUTOPLAY", 5)};
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof z50)) {
-            return false;
-        }
-        z50 z50Var = (z50) obj;
-        return this.a == z50Var.a && this.b == z50Var.b && this.c.equals(z50Var.c);
+    public static z50 valueOf(String str) {
+        return (z50) Enum.valueOf(z50.class, str);
     }
 
-    public final int hashCode() {
-        return this.c.hashCode() + ow1.f(Integer.hashCode(this.a) * 31, 31, this.b);
-    }
-
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("Pressure(availMb=");
-        sb.append(this.a);
-        sb.append(", lowMemory=");
-        sb.append(this.b);
-        sb.append(", importance=");
-        return ow1.rr(sb, this.c, ")");
+    public static z50[] values() {
+        return (z50[]) g.clone();
     }
 }

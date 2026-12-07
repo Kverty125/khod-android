@@ -1,25 +1,18 @@
 .class public final Lna0;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Lf50;
 
 
 # instance fields
-.field public a:B
-
-.field public final b:Ly21;
-
-.field public c:Ly21;
-
-.field public d:Ly21;
-
-.field public e:I
-
-.field public f:I
+.field public final synthetic c:Lku0;
 
 
 # direct methods
-.method public constructor <init>(Ly21;)V
-    .locals 1
+.method public constructor <init>(Landroidx/emoji2/text/EmojiCompatInitializer;Lku0;)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -27,143 +20,95 @@
     .line 2
     .line 3
     .line 4
-    const/4 v0, 0x1
+    iput-object p2, p0, Lna0;->c:Lku0;
 
     .line 5
-    iput-byte v0, p0, Lna0;->a:B
-
     .line 6
-    .line 7
-    iput-object p1, p0, Lna0;->b:Ly21;
-
-    .line 8
-    .line 9
-    iput-object p1, p0, Lna0;->c:Ly21;
-
-    .line 10
-    .line 11
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()V
-    .locals 1
+.method public final f(Liu0;)V
+    .locals 3
 
     .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    iput-byte v0, p0, Lna0;->a:B
-
-    .line 3
-    .line 4
-    iget-object v0, p0, Lna0;->b:Ly21;
-
-    .line 5
-    .line 6
-    iput-object v0, p0, Lna0;->c:Ly21;
-
-    .line 7
-    .line 8
-    const/4 v0, 0x0
-
-    .line 9
-    iput v0, p0, Lna0;->f:I
-
-    .line 10
-    .line 11
-    return-void
-.end method
-
-.method public final b()Z
-    .locals 4
-
-    .line 1
-    iget-object v0, p0, Lna0;->c:Ly21;
+    sget p1, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 2
     .line 3
-    iget-object v0, v0, Ly21;->b:Lk92;
+    const/16 v0, 0x1c
 
     .line 4
     .line 5
-    invoke-virtual {v0}, Lk92;->b()Lw21;
+    if-lt p1, v0, :cond_0
 
     .line 6
     .line 7
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+
     .line 8
-    move-result-object v0
-
     .line 9
-    const/4 v1, 0x6
-
     .line 10
-    invoke-virtual {v0, v1}, Lb01;->a(I)I
+    move-result-object p1
 
     .line 11
+    invoke-static {p1}, Ld00;->a(Landroid/os/Looper;)Landroid/os/Handler;
+
     .line 12
     .line 13
-    move-result v1
-
     .line 14
-    const/4 v2, 0x1
+    move-result-object p1
 
     .line 15
-    if-eqz v1, :cond_0
+    goto :goto_0
 
     .line 16
+    :cond_0
+    new-instance p1, Landroid/os/Handler;
+
     .line 17
-    iget-object v3, v0, Lb01;->f:Ljava/lang/Object;
-
     .line 18
-    .line 19
-    check-cast v3, Ljava/nio/ByteBuffer;
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
 
+    .line 19
     .line 20
     .line 21
-    iget v0, v0, Lb01;->c:I
+    move-result-object v0
 
     .line 22
+    invoke-direct {p1, v0}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+
     .line 23
-    add-int/2addr v1, v0
-
     .line 24
-    invoke-virtual {v3, v1}, Ljava/nio/ByteBuffer;->get(I)B
-
     .line 25
+    :goto_0
+    new-instance v0, Lym;
+
     .line 26
     .line 27
-    move-result v0
+    invoke-direct {v0}, Lym;-><init>()V
 
     .line 28
-    if-eqz v0, :cond_0
-
     .line 29
     .line 30
-    return v2
+    const-wide/16 v1, 0x1f4
 
     .line 31
-    :cond_0
-    iget p0, p0, Lna0;->e:I
-
     .line 32
-    .line 33
-    const v0, 0xfe0f
+    invoke-virtual {p1, v0, v1, v2}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
 
+    .line 33
     .line 34
     .line 35
+    iget-object p1, p0, Lna0;->c:Lku0;
+
     .line 36
-    if-ne p0, v0, :cond_1
-
     .line 37
+    invoke-virtual {p1, p0}, Lku0;->f(Lhu0;)V
+
     .line 38
-    return v2
-
     .line 39
-    :cond_1
-    const/4 p0, 0x0
-
     .line 40
-    return p0
+    return-void
 .end method

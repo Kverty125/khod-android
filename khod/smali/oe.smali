@@ -1,6 +1,6 @@
 .class public final Loe;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
@@ -138,7 +138,7 @@
     goto :goto_1
 .end method
 
-.method public final declared-synchronized b(I)Le92;
+.method public final declared-synchronized b(I)Lab2;
     .locals 9
 
     .line 1
@@ -205,11 +205,11 @@
     move-object v3, v2
 
     .line 31
-    check-cast v3, Ld92;
+    check-cast v3, Lza2;
 
     .line 32
     .line 33
-    iget v3, v3, Ld92;->a:I
+    iget v3, v3, Lza2;->a:I
 
     .line 34
     .line 35
@@ -234,7 +234,7 @@
 
     .line 44
     .line 45
-    invoke-static {v1, v0}, Lpy;->no(Ljava/lang/Iterable;I)I
+    invoke-static {v1, v0}, Lvy;->j1(Ljava/lang/Iterable;I)I
 
     .line 46
     .line 47
@@ -278,11 +278,11 @@
 
     .line 65
     .line 66
-    check-cast v4, Ld92;
+    check-cast v4, Lza2;
 
     .line 67
     .line 68
-    iget-wide v4, v4, Ld92;->b:D
+    iget-wide v4, v4, Lza2;->b:D
 
     .line 69
     .line 70
@@ -338,27 +338,27 @@
 
     .line 94
     .line 95
-    check-cast v4, Ld92;
+    check-cast v4, Lza2;
 
     .line 96
     .line 97
-    iget-object v4, v4, Ld92;->c:Lk3;
+    iget-object v4, v4, Lza2;->c:Lk3;
 
     .line 98
     .line 99
-    sget-object v5, Lh41;->a:Ljava/util/Map;
+    sget-object v5, Lz41;->a:Ljava/util/Map;
 
     .line 100
     .line 101
-    iget-object v5, v4, Lk3;->ii:Lfs1;
+    iget-object v5, v4, Lk3;->ii:Lvt1;
 
     .line 102
     .line 103
-    iget-object v4, v4, Lk3;->jj:Lfs1;
+    iget-object v4, v4, Lk3;->jj:Lvt1;
 
     .line 104
     .line 105
-    invoke-static {v5, v4}, Lh41;->a(Lfs1;Lfs1;)Ljava/lang/Double;
+    invoke-static {v5, v4}, Lz41;->a(Lvt1;Lvt1;)Ljava/lang/Double;
 
     .line 106
     .line 107
@@ -379,7 +379,7 @@
 
     .line 115
     :cond_4
-    invoke-static {p1}, Lh41;->d(Ljava/util/ArrayList;)Ljava/lang/Double;
+    invoke-static {p1}, Lz41;->d(Ljava/util/ArrayList;)Ljava/lang/Double;
 
     .line 116
     .line 117
@@ -402,7 +402,7 @@
     move-result-wide v4
 
     .line 126
-    new-instance v3, Le92;
+    new-instance v3, Lab2;
 
     .line 127
     .line 128
@@ -426,7 +426,7 @@
 
     .line 137
     .line 138
-    invoke-static {v0}, Lny;->me(Ljava/util/List;)D
+    invoke-static {v0}, Lty;->to(Ljava/util/List;)D
 
     .line 139
     .line 140
@@ -454,7 +454,7 @@
     move-result v8
 
     .line 151
-    invoke-direct/range {v3 .. v8}, Le92;-><init>(DILjava/lang/Double;I)V
+    invoke-direct/range {v3 .. v8}, Lab2;-><init>(DILjava/lang/Double;I)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

@@ -1,68 +1,37 @@
 package defpackage;
 
-import java.io.File;
-import java.io.FileOutputStream;
-import java.io.IOException;
-import java.nio.channels.FileChannel;
-import java.util.HashMap;
-import java.util.concurrent.locks.Lock;
-import java.util.concurrent.locks.ReentrantLock;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class jk1 {
-    public static final HashMap e = new HashMap();
-    public final boolean a;
-    public final File b;
-    public final Lock c;
-    public FileChannel d;
+    public static final jk1 c;
+    public static final jk1 d;
+    public static final jk1 e;
+    public static final jk1 f;
+    public static final jk1 g;
+    public static final /* synthetic */ jk1[] h;
 
-    public jk1(String str, File file, boolean z) {
-        Lock lock;
-        str.getClass();
-        this.a = z;
-        File file2 = new File(file, str.concat(".lck"));
-        this.b = file2;
-        String absolutePath = file2.getAbsolutePath();
-        absolutePath.getClass();
-        HashMap map = e;
-        synchronized (map) {
-            Object reentrantLock = map.get(absolutePath);
-            if (reentrantLock == null) {
-                reentrantLock = new ReentrantLock();
-                map.put(absolutePath, reentrantLock);
-            }
-            lock = (Lock) reentrantLock;
-        }
-        this.c = lock;
+    static {
+        jk1 jk1Var = new jk1("SHOW", 0);
+        c = jk1Var;
+        jk1 jk1Var2 = new jk1("BLOCKED", 1);
+        jk1 jk1Var3 = new jk1("ALREADY_SHOWN", 2);
+        d = jk1Var3;
+        jk1 jk1Var4 = new jk1("NOT_PENDING", 3);
+        e = jk1Var4;
+        jk1 jk1Var5 = new jk1("PREMIUM", 4);
+        f = jk1Var5;
+        jk1 jk1Var6 = new jk1("TRIAL", 5);
+        g = jk1Var6;
+        h = new jk1[]{jk1Var, jk1Var2, jk1Var3, jk1Var4, jk1Var5, jk1Var6};
     }
 
-    public final void a(boolean z) {
-        File file = this.b;
-        this.c.lock();
-        if (z) {
-            try {
-                File parentFile = file.getParentFile();
-                if (parentFile != null) {
-                    parentFile.mkdirs();
-                }
-                FileChannel channel = new FileOutputStream(file).getChannel();
-                channel.lock();
-                this.d = channel;
-            } catch (IOException unused) {
-                this.d = null;
-            }
-        }
+    public static jk1 valueOf(String str) {
+        return (jk1) Enum.valueOf(jk1.class, str);
     }
 
-    public final void b() {
-        try {
-            FileChannel fileChannel = this.d;
-            if (fileChannel != null) {
-                fileChannel.close();
-            }
-        } catch (IOException unused) {
-        }
-        this.c.unlock();
+    public static jk1[] values() {
+        return (jk1[]) h.clone();
     }
 }

@@ -1,49 +1,176 @@
 package defpackage;
 
-import java.util.HashMap;
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.List;
+import java.util.Locale;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class ki2 {
-    public static final HashMap a;
-    public static final HashMap b;
+public final class ki2 {
+    public static final List a;
+    public static final List b;
 
     static {
-        HashMap map = new HashMap();
-        a = map;
-        HashMap map2 = new HashMap();
-        b = map2;
-        map.put(-1, "Standard Integrity API is not available.\nStandard Integrity API is not enabled, or the Play Store version might be old.\nRecommended actions:\n1) Make sure to be allowlisted to use Standard Integrity API.\n2) Make sure that Integrity API is enabled in Google Play Console.\n3) Ask the user to update Play Store.\n");
-        map.put(-2, "The Play Store app is either not installed or not the official version.\nAsk the user to install an official and recent version of Play Store.\n");
-        map.put(-3, "Network error: unable to obtain integrity details.\nRecommended actions:\n1) Ask the user to check and enable their network connection.\n2) For a guided user experience to help the user establish a network connection, you can show either the 'GET_INTEGRITY' or 'GET_STRONG_INTEGRITY' dialog.\n");
-        map.put(-5, "PackageManager could not find this app.\nSomething is wrong (possibly an attack). Non-actionable.\n");
-        map.put(-6, "Google Play Services is not available or version is too old.\nRecommended actions:\n1) Ask the user to install or update Play Services.\n2) For a guided user experience that helps the user to enable, install or update Play Services, you can show either the 'GET_INTEGRITY' or 'GET_STRONG_INTEGRITY' dialog.\n");
-        map.put(-7, "The calling app UID (user id) does not match the one from Package Manager.\nSomething is wrong (possibly an attack). Non-actionable.\n");
-        map.put(-8, "The calling app has made too many requests to the API and has been throttled, or your app has exceeded its daily request quota.\nRetry with an exponential backoff. Request an increase to your daily request quota if you're at your daily request limit.\n");
-        map.put(-9, "Binding to the service in the Play Store has failed. This can be due to having an old Play Store version installed on the device.\nAsk the user to update Play Store.\n");
-        map.put(-12, "Unknown internal Google server error.\nRetry with an exponential backoff. Consider filing a bug if fails consistently.\n");
-        map.put(-14, "The Play Store needs to be updated.\nAsk the user to update the Google Play Store.\n");
-        map.put(-15, "Play Services needs to be updated.\nRecommended actions:\n1) Ask the user to update Google Play Services.\n2) For a guided user experience that helps the user to update Play Services, you can show either the 'GET_INTEGRITY' or 'GET_STRONG_INTEGRITY' dialog.\n");
-        map.put(-16, "The provided cloud project number is invalid.\nUse the cloud project number which can be found in Project info in your Google Cloud Console for the cloud project where Play Integrity API is enabled.\n");
-        map.put(-17, "The provided request hash is too long. The request hash length must be less than 500 bytes.\nRetry with a shorter request hash.");
-        map.put(-18, "There is a transient error on the calling device.\nRetry with an exponential backoff.\n");
-        map.put(-19, "The StandardIntegrityTokenProvider is invalid (e.g. it is outdated).\nRequest a new integrity token provider by calling StandardIntegrityManager#prepareIntegrityToken.");
-        map.put(-100, "Unknown error processing integrity request.\nRetry with an exponential backoff. Consider filing a bug if fails consistently.\n");
-        map2.put(-1, "API_NOT_AVAILABLE");
-        map2.put(-3, "NETWORK_ERROR");
-        map2.put(-2, "PLAY_STORE_NOT_FOUND");
-        map2.put(-14, "PLAY_STORE_VERSION_OUTDATED");
-        map2.put(-5, "APP_NOT_INSTALLED");
-        map2.put(-6, "PLAY_SERVICES_NOT_FOUND");
-        map2.put(-15, "PLAY_SERVICES_VERSION_OUTDATED");
-        map2.put(-7, "APP_UID_MISMATCH");
-        map2.put(-8, "TOO_MANY_REQUESTS");
-        map2.put(-9, "CANNOT_BIND_TO_SERVICE");
-        map2.put(-16, "CLOUD_PROJECT_NUMBER_IS_INVALID");
-        map2.put(-17, "REQUEST_HASH_TOO_LONG");
-        map2.put(-12, "GOOGLE_SERVER_UNAVAILABLE");
-        map2.put(-18, "CLIENT_TRANSIENT_ERROR");
-        map2.put(-19, "INTEGRITY_TOKEN_PROVIDER_INVALID");
-        map2.put(-100, "INTERNAL_ERROR");
+        ei2 ei2Var = ei2.c;
+        fj2 fj2Var = new fj2("louco_f17", ei2Var, 92, "x6_lou_p14", new gi2((byte) 11));
+        fj2 fj2Var2 = new fj2("louco_f01", ei2Var, 88, "x6_lou_p2", new gi2((byte) 17));
+        fj2 fj2Var3 = new fj2("louco_f03", ei2Var, 87, "x6_lou_p3", new gi2((byte) 18));
+        fj2 fj2Var4 = new fj2("louco_f05", ei2Var, 80, "x6_lou_p4", new gi2((byte) 19));
+        fj2 fj2Var5 = new fj2("louco_f07", ei2.h, 78, "x6_lou_p6", new gi2((byte) 20));
+        fj2 fj2Var6 = new fj2("louco_f08", ei2Var, 84, "x6_lou_p7", new gi2((byte) 21));
+        fj2 fj2Var7 = new fj2("louco_f11", ei2Var, 76, "x6_lou_p11", new gi2((byte) 12));
+        fj2 fj2Var8 = new fj2("louco_f12", ei2Var, 86, "x6_lou_p5", new gi2((byte) 13));
+        ei2 ei2Var2 = ei2.d;
+        a = uy.h3(fj2Var, fj2Var2, fj2Var3, fj2Var4, fj2Var5, fj2Var6, fj2Var7, fj2Var8, new fj2("louco_f28", ei2Var2, 88, "x6_lou_p4", new gi2((byte) 14)), new fj2("louco_f29", ei2Var2, 82, "x6_lou_p4", new gi2((byte) 15)), new fj2("louco_f38", ei2.g, 55, "x6_lou_p15", new gi2((byte) 16)));
+        ej2 ej2Var = new ej2("louco_f18", ei2.f, 88, "x6_lou_p15", new fi2((byte) 2));
+        ei2 ei2Var3 = ei2.e;
+        b = uy.h3(ej2Var, new ej2("louco_f24", ei2Var3, 72, "x6_lou_p2", new fi2((byte) 3)), new ej2("louco_f23", ei2Var3, 70, "x6_lou_p1", new fi2((byte) 4)));
+    }
+
+    public static int a(wg wgVar, boolean z) {
+        return rn0.e3(wgVar, z) - rn0.e3(wgVar, !z);
+    }
+
+    public static ArrayList b(mj2 mj2Var, xi2 xi2Var) {
+        Object next;
+        wg wgVar = new wg();
+        wgVar.vv(mj2Var.a);
+        ArrayList arrayList = new ArrayList();
+        for (String str : ty.E(xi2Var.b.ii, 6)) {
+            Iterator it = v41.ss(wgVar).iterator();
+            do {
+                if (!it.hasNext()) {
+                    next = null;
+                    break;
+                }
+                next = it.next();
+            } while (!((l41) next).toString().equalsIgnoreCase(str));
+            l41 l41Var = (l41) next;
+            if (l41Var == null) {
+                break;
+            }
+            wgVar.b(l41Var, false);
+            wg wgVar2 = new wg();
+            wgVar2.vv(wgVar.ii());
+            arrayList.add(wgVar2);
+        }
+        return arrayList;
+    }
+
+    public static boolean c(mj2 mj2Var, xi2 xi2Var) {
+        String str;
+        if (!f(mj2Var, xi2Var) || (str = (String) ty.is(1, xi2Var.b.ii)) == null || str.length() < 4) {
+            return false;
+        }
+        String strSubstring = str.substring(2, 4);
+        String strName = xi2Var.ll().name();
+        Locale locale = Locale.US;
+        locale.getClass();
+        String lowerCase = strName.toLowerCase(locale);
+        lowerCase.getClass();
+        if (!strSubstring.equalsIgnoreCase(lowerCase)) {
+            return false;
+        }
+        ArrayList arrayListB = b(mj2Var, xi2Var);
+        boolean z = mj2Var.b;
+        return arrayListB.size() >= 6 && a((wg) ty.i(arrayListB), z) >= a(mj2Var.h, z);
+    }
+
+    public static int d(mj2 mj2Var, xi2 xi2Var) {
+        String str;
+        Object next;
+        wg wgVarB = xi2Var.b();
+        if (wgVarB != null && (str = (String) ty.is(1, xi2Var.b.ii)) != null) {
+            Iterator it = v41.ss(wgVarB).iterator();
+            do {
+                if (!it.hasNext()) {
+                    next = null;
+                    break;
+                }
+                next = it.next();
+            } while (!((l41) next).toString().equalsIgnoreCase(str));
+            l41 l41Var = (l41) next;
+            if (l41Var != null && wgVarB.kk(l41Var.b) != qh1.rr) {
+                wg wgVar = new wg();
+                wgVar.vv(wgVarB.ii());
+                wgVar.b(l41Var, false);
+                rn0 rn0Var = rn0.e;
+                String strIi = wgVar.ii();
+                strIi.getClass();
+                rv rvVarG2 = rn0Var.g2(strIi, Boolean.valueOf(mj2Var.b));
+                if (rvVarG2 != null) {
+                    return rvVarG2.b0 - rvVarG2.b1;
+                }
+            }
+        }
+        return 0;
+    }
+
+    public static String e(xi2 xi2Var) {
+        yg1 yg1VarMm;
+        String strJj = xi2Var.jj();
+        int iIntValue = 0;
+        if (xi2Var.e >= -150.0d && (yg1VarMm = xi2Var.mm()) != null) {
+            iIntValue = ((Number) yg1VarMm.d).intValue();
+        }
+        return "§sac:" + strJj + ":" + iIntValue;
+    }
+
+    public static boolean f(mj2 mj2Var, xi2 xi2Var) {
+        wg wgVarB;
+        if (xi2Var.jj() == null || (wgVarB = xi2Var.b()) == null) {
+            return false;
+        }
+        gq1 gq1Var = ih.a;
+        return ih.b2(wgVarB, xi2Var.ll(), mj2Var.b ? ex1.d : ex1.c) > 0;
+    }
+
+    public static String g(mj2 mj2Var, xi2 xi2Var, py1 py1Var) {
+        ex1 ex1Var;
+        ex1 ex1Var2;
+        Object obj;
+        wg wgVarB = xi2Var.b();
+        if (wgVarB != null) {
+            if (mj2Var.b) {
+                ex1Var = ex1.c;
+                ex1Var2 = ex1.d;
+            } else {
+                ex1Var = ex1.d;
+                ex1Var2 = ex1.c;
+            }
+            ArrayList arrayListOo = vi2.oo(mg.mm[py1Var.ordinal()]);
+            int size = arrayListOo.size();
+            int i = 0;
+            while (true) {
+                if (i >= size) {
+                    obj = null;
+                    break;
+                }
+                obj = arrayListOo.get(i);
+                i++;
+                py1 py1VarE = py1.e(((Number) obj).intValue());
+                if (mj2Var.h.zz(ex1Var, py1VarE) == 0 && wgVarB.zz(ex1Var, py1VarE) != 0 && wgVarB.kk(py1VarE).c != ex1Var2) {
+                    break;
+                }
+            }
+            Integer num = (Integer) obj;
+            if (num != null) {
+                int iIntValue = num.intValue();
+                return uj0.ll((char) ((iIntValue % 8) + 97), (iIntValue / 8) + 1);
+            }
+        }
+        return null;
+    }
+
+    public static boolean h(mj2 mj2Var, xi2 xi2Var, double d, double d2) {
+        if (xi2Var.g() > d || xi2Var.e < d2) {
+            return false;
+        }
+        double dB = mj2Var.b(d);
+        if (dB < 10.0d) {
+            dB = 10.0d;
+        }
+        return mj2Var.a(xi2Var, dB);
     }
 }

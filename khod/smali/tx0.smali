@@ -1,27 +1,29 @@
 .class public final Ltx0;
-.super Llk2;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# static fields
-.field public static final h:Ltx0;
+# instance fields
+.field public final a:J
+
+.field public final b:Lsx0;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(JLsx0;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Ltx0;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    iput-wide p1, p0, Ltx0;->a:J
+
     .line 5
     .line 6
-    sput-object v0, Ltx0;->h:Ltx0;
+    iput-object p3, p0, Ltx0;->b:Lsx0;
 
     .line 7
     .line 8

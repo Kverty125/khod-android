@@ -1,151 +1,148 @@
 .class public final Lzr2;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Lc1;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
-# interfaces
-.implements Lqo0;
-.implements Landroid/os/IInterface;
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lzr2;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # instance fields
-.field public final a:Landroid/os/IBinder;
+.field public c:Landroid/os/Bundle;
+
+.field public d:[Lzf0;
+
+.field public e:I
+
+.field public f:Lm00;
 
 
 # direct methods
-.method public constructor <init>(Landroid/os/IBinder;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Ln0;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lzr2;->a:Landroid/os/IBinder;
+    const/16 v1, 0x16
 
+    .line 4
     .line 5
+    invoke-direct {v0, v1}, Ln0;-><init>(B)V
+
     .line 6
+    .line 7
+    .line 8
+    sput-object v0, Lzr2;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final asBinder()Landroid/os/IBinder;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lzr2;->a:Landroid/os/IBinder;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public final b()Landroid/accounts/Account;
+.method public final writeToParcel(Landroid/os/Parcel;I)V
     .locals 4
 
     .line 1
-    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
+    const/16 v0, 0x4f45
 
     .line 2
     .line 3
+    invoke-static {p1, v0}, Lwr;->g3(Landroid/os/Parcel;I)I
+
     .line 4
-    move-result-object v0
-
     .line 5
-    const-string v1, "com.google.android.gms.common.internal.IAccountAccessor"
-
     .line 6
+    move-result v0
+
     .line 7
-    invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
+    iget-object v1, p0, Lzr2;->c:Landroid/os/Bundle;
 
     .line 8
     .line 9
+    if-eqz v1, :cond_0
+
     .line 10
-    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
-
     .line 11
+    const/4 v2, 0x1
+
     .line 12
+    invoke-static {p1, v2}, Lwr;->g3(Landroid/os/Parcel;I)I
+
     .line 13
-    move-result-object v1
-
     .line 14
-    :try_start_0
-    iget-object p0, p0, Lzr2;->a:Landroid/os/IBinder;
-
     .line 15
+    move-result v2
+
     .line 16
-    const/4 v2, 0x0
+    invoke-virtual {p1, v1}, Landroid/os/Parcel;->writeBundle(Landroid/os/Bundle;)V
 
     .line 17
-    const/4 v3, 0x2
-
     .line 18
-    invoke-interface {p0, v3, v0, v1, v2}, Landroid/os/IBinder;->transact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
-
     .line 19
+    invoke-static {p1, v2}, Lwr;->h2(Landroid/os/Parcel;I)V
+
     .line 20
     .line 21
-    invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
-    :try_end_0
-    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
     .line 22
-    .line 23
-    .line 24
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
+    :cond_0
+    const/4 v1, 0x2
 
+    .line 23
+    iget-object v2, p0, Lzr2;->d:[Lzf0;
+
+    .line 24
     .line 25
+    invoke-static {p1, v1, v2, p2}, Lwr;->f3(Landroid/os/Parcel;I[Landroid/os/Parcelable;I)V
+
     .line 26
     .line 27
-    sget-object p0, Landroid/accounts/Account;->CREATOR:Landroid/os/Parcelable$Creator;
-
     .line 28
-    .line 29
-    invoke-static {v1, p0}, Lwl2;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Landroid/os/Parcelable;
+    iget v1, p0, Lzr2;->e:I
 
+    .line 29
     .line 30
+    const/4 v2, 0x3
+
     .line 31
+    const/4 v3, 0x4
+
     .line 32
-    move-result-object p0
+    invoke-static {p1, v2, v3}, Lwr;->g2(Landroid/os/Parcel;II)V
 
     .line 33
-    check-cast p0, Landroid/accounts/Account;
-
     .line 34
     .line 35
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    invoke-virtual {p1, v1}, Landroid/os/Parcel;->writeInt(I)V
 
     .line 36
     .line 37
     .line 38
-    return-object p0
+    iget-object p0, p0, Lzr2;->f:Lm00;
 
     .line 39
-    :catch_0
-    move-exception p0
-
     .line 40
-    :try_start_1
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    invoke-static {p1, v3, p0, p2}, Lwr;->f1(Landroid/os/Parcel;ILandroid/os/Parcelable;I)V
 
     .line 41
     .line 42
     .line 43
-    throw p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    invoke-static {p1, v0}, Lwr;->h2(Landroid/os/Parcel;I)V
 
     .line 44
-    :catchall_0
-    move-exception p0
-
     .line 45
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
     .line 46
-    .line 47
-    .line 48
-    throw p0
+    return-void
 .end method

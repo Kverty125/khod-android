@@ -1,13 +1,17 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
-/* JADX INFO: loaded from: classes.dex */
-public final class s81 {
-    public final jl0 a;
-    public final v51 b;
+import android.app.Notification;
+import android.app.Person;
+import android.os.Parcelable;
 
-    public s81(jl0 jl0Var, v51 v51Var) {
-        this.a = jl0Var;
-        this.b = v51Var;
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class s81 {
+    public static Notification.Builder a(Notification.Builder builder, Person person) {
+        return builder.addPerson(person);
+    }
+
+    public static Parcelable b(Person person) {
+        return person;
     }
 }

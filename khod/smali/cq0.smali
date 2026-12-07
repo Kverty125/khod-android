@@ -1,199 +1,129 @@
-.class public final Lcq0;
+.class public final synthetic Lcq0;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
-.implements Ljava/util/Iterator;
-.implements Lnr0;
+.implements Landroid/view/View$OnLongClickListener;
 
 
 # instance fields
-.field public final c:I
+.field public final synthetic a:B
 
-.field public final d:I
+.field public final synthetic b:Landroid/widget/LinearLayout;
 
-.field public e:Z
-
-.field public f:I
+.field public final synthetic c:Ljava/lang/CharSequence;
 
 
 # direct methods
-.method public constructor <init>(III)V
-    .locals 2
+.method public synthetic constructor <init>(Landroid/widget/LinearLayout;Ljava/lang/CharSequence;B)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p3, p0, Lcq0;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lcq0;->b:Landroid/widget/LinearLayout;
+
     .line 4
-    iput p3, p0, Lcq0;->c:I
-
     .line 5
+    iput-object p2, p0, Lcq0;->c:Ljava/lang/CharSequence;
+
     .line 6
-    iput p2, p0, Lcq0;->d:I
-
     .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 8
-    const/4 v0, 0x0
-
     .line 9
-    const/4 v1, 0x1
-
     .line 10
-    if-lez p3, :cond_0
-
-    .line 11
-    .line 12
-    if-gt p1, p2, :cond_1
-
-    .line 13
-    .line 14
-    goto :goto_0
-
-    .line 15
-    :cond_0
-    if-lt p1, p2, :cond_1
-
-    .line 16
-    .line 17
-    :goto_0
-    move v0, v1
-
-    .line 18
-    :cond_1
-    iput-boolean v0, p0, Lcq0;->e:Z
-
-    .line 19
-    .line 20
-    if-nez v0, :cond_2
-
-    .line 21
-    .line 22
-    move p1, p2
-
-    .line 23
-    :cond_2
-    iput p1, p0, Lcq0;->f:I
-
-    .line 24
-    .line 25
     return-void
 .end method
 
 
 # virtual methods
-.method public final hasNext()Z
-    .locals 0
-
-    .line 1
-    iget-boolean p0, p0, Lcq0;->e:Z
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final bridge synthetic next()Ljava/lang/Object;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Lcq0;->nextInt()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    return-object p0
-.end method
-
-.method public final nextInt()I
+.method public final onLongClick(Landroid/view/View;)Z
     .locals 2
 
     .line 1
-    iget v0, p0, Lcq0;->f:I
+    iget-byte p1, p0, Lcq0;->a:B
 
     .line 2
     .line 3
-    iget v1, p0, Lcq0;->d:I
+    const/4 v0, 0x1
 
     .line 4
+    iget-object v1, p0, Lcq0;->c:Ljava/lang/CharSequence;
+
     .line 5
-    if-ne v0, v1, :cond_1
-
     .line 6
+    iget-object p0, p0, Lcq0;->b:Landroid/widget/LinearLayout;
+
     .line 7
-    iget-boolean v1, p0, Lcq0;->e:Z
-
     .line 8
-    .line 9
-    if-eqz v1, :cond_0
+    packed-switch p1, :pswitch_data_0
 
+    .line 9
     .line 10
     .line 11
-    const/4 v1, 0x0
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
     .line 12
-    iput-boolean v1, p0, Lcq0;->e:Z
-
     .line 13
     .line 14
-    return v0
+    move-result p1
 
     .line 15
-    :cond_0
-    invoke-static {}, Le40;->kk()V
+    sub-int/2addr p1, v0
 
     .line 16
+    invoke-virtual {p0, p1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
     .line 17
     .line 18
-    const/4 p0, 0x0
-
     .line 19
-    return p0
+    move-result-object p0
 
     .line 20
-    :cond_1
-    iget v1, p0, Lcq0;->c:I
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 21
     .line 22
-    add-int/2addr v1, v0
-
     .line 23
-    iput v1, p0, Lcq0;->f:I
+    invoke-static {p0, v1}, Ljk2;->g2(Landroid/view/View;Ljava/lang/CharSequence;)V
 
     .line 24
     .line 25
+    .line 26
     return v0
-.end method
 
-.method public final remove()V
-    .locals 1
+    .line 27
+    :pswitch_0
+    invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
-    .line 1
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
+    .line 28
+    .line 29
+    .line 30
+    move-result-object p0
 
-    .line 2
-    .line 3
-    const-string v0, "Operation is not supported for read-only collection"
+    .line 31
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    .line 4
-    .line 5
-    invoke-direct {p0, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+    .line 32
+    .line 33
+    .line 34
+    invoke-static {p0, v1}, Ljk2;->g2(Landroid/view/View;Ljava/lang/CharSequence;)V
 
-    .line 6
-    .line 7
-    .line 8
-    throw p0
+    .line 35
+    .line 36
+    .line 37
+    return v0
+
+    .line 38
+    nop
+
+    .line 39
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

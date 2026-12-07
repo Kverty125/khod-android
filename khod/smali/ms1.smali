@@ -1,149 +1,51 @@
 .class public final Lms1;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Ljava/lang/AutoCloseable;
+.super Ljava/lang/IllegalArgumentException;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public c:Z
-
-.field public d:Lhs1;
+.field public final c:Lns1;
 
 
-# virtual methods
-.method public final declared-synchronized a(Lhs1;)V
+# direct methods
+.method public constructor <init>(Lns1;)V
     .locals 1
 
     .line 1
-    monitor-enter p0
+    invoke-virtual {p1}, Ljava/lang/Enum;->name()Ljava/lang/String;
 
     .line 2
-    :try_start_0
-    iget-boolean v0, p0, Lms1;->c:Z
-
     .line 3
     .line 4
-    if-nez v0, :cond_0
+    move-result-object v0
 
     .line 5
-    .line 6
-    if-eqz p1, :cond_2
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 6
     .line 7
     .line 8
-    invoke-static {p1}, Lin0;->xx(Lhs1;)V
+    invoke-direct {p0, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
     .line 9
     .line 10
     .line 11
-    goto :goto_0
+    iput-object p1, p0, Lms1;->c:Lns1;
 
     .line 12
-    :cond_0
-    iget-object v0, p0, Lms1;->d:Lhs1;
-
     .line 13
-    .line 14
-    if-eqz v0, :cond_1
-
-    .line 15
-    .line 16
-    invoke-static {v0}, Lin0;->tt(Lhs1;)V
-
-    .line 17
-    .line 18
-    .line 19
-    :cond_1
-    iput-object p1, p0, Lms1;->d:Lhs1;
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 20
-    .line 21
-    :cond_2
-    :goto_0
-    monitor-exit p0
-
-    .line 22
     return-void
-
-    .line 23
-    :goto_1
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 24
-    throw p1
-
-    .line 25
-    :catchall_0
-    move-exception p1
-
-    .line 26
-    goto :goto_1
 .end method
 
-.method public final declared-synchronized close()V
-    .locals 1
+.method public constructor <init>(Lns1;Ljava/lang/String;)V
+    .locals 0
 
-    .line 1
-    monitor-enter p0
-
-    .line 2
-    const/4 v0, 0x0
-
-    .line 3
-    :try_start_0
-    iput-boolean v0, p0, Lms1;->c:Z
-
-    .line 4
-    .line 5
-    iget-object v0, p0, Lms1;->d:Lhs1;
-
-    .line 6
-    .line 7
-    if-eqz v0, :cond_0
-
-    .line 8
-    .line 9
-    invoke-static {v0}, Lin0;->tt(Lhs1;)V
-
-    .line 10
-    .line 11
-    .line 12
-    :cond_0
-    const/4 v0, 0x0
-
-    .line 13
-    iput-object v0, p0, Lms1;->d:Lhs1;
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 14
-    .line 15
-    monitor-exit p0
+    invoke-direct {p0, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-    .line 16
+    iput-object p1, p0, Lms1;->c:Lns1;
+
     return-void
-
-    .line 17
-    :goto_0
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 18
-    throw v0
-
-    .line 19
-    :catchall_0
-    move-exception v0
-
-    .line 20
-    goto :goto_0
 .end method

@@ -1,32 +1,21 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.concurrent.ThreadFactory;
+import java.util.concurrent.atomic.AtomicInteger;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class h00 extends j40 {
-    public final int e;
-    public final zd f;
+public final class h00 implements ThreadFactory {
+    public final AtomicInteger a = new AtomicInteger(0);
+    public final /* synthetic */ boolean b;
 
-    public h00(int i, zd zdVar) {
-        this.e = i;
-        this.f = zdVar;
+    public h00(boolean z) {
+        this.b = z;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof h00)) {
-            return false;
-        }
-        h00 h00Var = (h00) obj;
-        return this.e == h00Var.e && this.f == h00Var.f;
-    }
-
-    public final int hashCode() {
-        return this.f.hashCode() + (Integer.hashCode(this.e) * 31);
-    }
-
-    public final String toString() {
-        return "Mate(moves=" + this.e + ", side=" + this.f + ")";
+    @Override // java.util.concurrent.ThreadFactory
+    public final Thread newThread(Runnable runnable) {
+        runnable.getClass();
+        return new Thread(runnable, (this.b ? "WM.task-" : "androidx.work-") + this.a.incrementAndGet());
     }
 }

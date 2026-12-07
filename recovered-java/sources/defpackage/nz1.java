@@ -1,106 +1,143 @@
 package defpackage;
 
-import com.aero.khod.R;
-import com.chess.assistant.play.StudyTreeActivity;
-import java.util.ArrayList;
+import java.io.File;
+import java.io.FileOutputStream;
+import java.io.IOException;
+import java.nio.charset.Charset;
+import java.util.Collections;
 import java.util.Iterator;
+import java.util.LinkedHashMap;
 import java.util.List;
-import java.util.Locale;
+import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class nz1 extends h12 implements jk0 {
-    public boolean g;
-    public final /* synthetic */ StudyTreeActivity h;
-    public final /* synthetic */ List ii;
-    public final /* synthetic */ vv0 jj;
-    public final /* synthetic */ int kk;
-    public final /* synthetic */ boolean ll;
+public final /* synthetic */ class nz1 implements gk0 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ Object d;
+    public final /* synthetic */ Object e;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public nz1(StudyTreeActivity studyTreeActivity, List list, vv0 vv0Var, int i, boolean z, m10 m10Var) {
-        super(2, m10Var);
-        this.h = studyTreeActivity;
-        this.ii = list;
-        this.jj = vv0Var;
-        this.kk = i;
-        this.ll = z;
+    public /* synthetic */ nz1(Object obj, Object obj2, byte b) {
+        this.c = b;
+        this.d = obj;
+        this.e = obj2;
     }
 
-    @Override // defpackage.jk0
-    public final Object g(Object obj, Object obj2) {
-        return ((nz1) jj((m10) obj2, (n20) obj)).kk(da2.a);
-    }
-
-    @Override // defpackage.gd
-    public final m10 jj(m10 m10Var, Object obj) {
-        return new nz1(this.h, this.ii, this.jj, this.kk, this.ll, m10Var);
-    }
-
-    @Override // defpackage.gd
-    public final Object kk(Object obj) throws Throwable {
+    /* JADX WARN: Multi-variable type inference failed */
+    @Override // defpackage.gk0
+    public final Object a() throws IOException {
+        String strA;
+        sl1 sl1Var;
+        ql1 ql1VarA;
         Object next;
-        String str;
-        String lowerCase;
-        boolean z = this.g;
-        vv0 vv0Var = this.jj;
-        StudyTreeActivity studyTreeActivity = this.h;
-        if (!z) {
-            iq0.d2(obj);
-            b50 b50Var = r60.a;
-            az azVar = new az(vv0Var, studyTreeActivity, this.kk, this.ll, (m10) null);
-            this.g = true;
-            obj = sh2.e2(b50Var, azVar, this);
-            o20 o20Var = o20.c;
-            if (obj == o20Var) {
-                return o20Var;
-            }
-        } else {
-            if (!z) {
-                e40.f("call to 'resume' before 'invoke' with coroutine");
-                return null;
-            }
-            iq0.d2(obj);
-        }
-        List<String> list = (List) obj;
-        studyTreeActivity.d0 = false;
-        boolean zIsDestroyed = studyTreeActivity.isDestroyed();
-        da2 da2Var = da2.a;
-        if (!zIsDestroyed && jq0.b(studyTreeActivity.b0, this.ii)) {
-            vv0 vv0VarZz = studyTreeActivity.zz(studyTreeActivity.b0);
-            ArrayList arrayList = new ArrayList();
-            for (String str2 : list) {
-                Iterator it = vv0VarZz.e().iterator();
-                do {
-                    if (!it.hasNext()) {
-                        next = null;
-                        break;
-                    }
-                    next = it.next();
-                    str = ((wv0) next).a;
-                    lowerCase = str2.toLowerCase(Locale.ROOT);
-                    lowerCase.getClass();
-                } while (!jq0.b(str, lowerCase));
-                wv0 wv0Var = (wv0) next;
-                if (wv0Var == null) {
-                    break;
+        byte b = this.c;
+        zb2 zb2Var = zb2.a;
+        Object obj = this.e;
+        Object obj2 = this.d;
+        switch (b) {
+            case 0:
+                pz1 pz1Var = (pz1) obj2;
+                ir irVar = (ir) obj;
+                if (irVar.d > 0) {
+                    sq0 sq0Var = jr.a;
+                    strA = jr.a(irVar.b);
+                } else {
+                    strA = irVar.a;
                 }
-                String str3 = wv0Var.a;
-                arrayList.add(new nf1(str3, wv0Var.c));
-                vv0VarZz.g(str3);
-            }
-            studyTreeActivity.a0();
-            if (arrayList.isEmpty()) {
-                studyTreeActivity.b0(R.string.native_failed);
-                return da2Var;
-            }
-            v1 v1Var = new v1(studyTreeActivity);
-            v1Var.mm(R.string.tree_engine);
-            ((r1) v1Var.b).f = ow1.oo(ny.o(arrayList, " ", null, null, new ut1((byte) 7), 30), "\n\n", studyTreeActivity.getString(vv0Var instanceof ov0 ? R.string.tree_engine_chess : R.string.tree_engine_draughts));
-            v1Var.ll(R.string.tree_engine_add, new wh(studyTreeActivity, arrayList, (byte) 14));
-            v1Var.jj(R.string.native_cancel, null);
-            v1Var.nn();
+                pz1Var.h(strA);
+                return zb2Var;
+            case 1:
+                ((k52) obj2).a((g52) obj);
+                return zb2Var;
+            case 2:
+                String str = (String) obj2;
+                tc0 tc0Var = (tc0) obj;
+                if (tc0Var == null || (sl1Var = tc0Var.a) == null || (ql1VarA = sl1Var.a(1)) == null) {
+                    return null;
+                }
+                int[][] iArr = cn1.a;
+                Iterator it = cn1.g(2, str, ql1VarA.c).iterator();
+                while (true) {
+                    if (it.hasNext()) {
+                        next = it.next();
+                        k41 k41Var = (k41) next;
+                        if (k41Var.a != j41.c || k41Var.b != 1 || k41Var.e < 2) {
+                        }
+                    } else {
+                        next = null;
+                    }
+                }
+                k41 k41Var2 = (k41) next;
+                if (k41Var2 == null) {
+                    return null;
+                }
+                py1 py1Var = k41Var2.c;
+                z52 z52Var = z52.w;
+                gq1 gq1Var = ih.a;
+                String strXx = ih.xx(py1Var);
+                z52 z52Var2 = z52.x;
+                String strXx2 = ih.xx(py1Var);
+                Map mapSingletonMap = Collections.singletonMap(n62.c, k41Var2.d.name());
+                mapSingletonMap.getClass();
+                return new y52(z52Var, strXx, (Map) null, (List) null, (o52) null, new y52(z52Var2, strXx2, mapSingletonMap, (List) null, (o52) null, (y52) null, (String) null, (List) null, (List) null, 1016), (String) (null == true ? 1 : 0), (List) (null == true ? 1 : 0), (List) (null == true ? 1 : 0), 988);
+            case 3:
+                s12 s12Var = (s12) obj2;
+                String str2 = (String) obj;
+                str2.getClass();
+                if (s12Var == null) {
+                    return null;
+                }
+                if (s12Var instanceof r12) {
+                    return new y52(z52.Q, ((r12) s12Var).a, (Map) null, (List) null, (o52) null, (y52) null, (String) null, (List) null, (List) null, 1020);
+                }
+                if (s12Var instanceof q12) {
+                    return xq0.a2((q12) s12Var, str2);
+                }
+                m40.oo();
+                return null;
+            case 4:
+                LinkedHashMap linkedHashMap = ((qi2) obj2).mm;
+                r52 r52Var = r52.jj;
+                linkedHashMap.merge((String) obj, 1, new q52());
+                return zb2Var;
+            case 5:
+                String str3 = (String) obj;
+                v1 v1Var = ((g72) obj2).c;
+                v1Var.getClass();
+                int size = v1Var.a;
+                if (size < 0) {
+                    size = v1Var.c().size();
+                    v1Var.a = size;
+                }
+                File file = (File) v1Var.b;
+                String strConcat = str3.concat("\n");
+                Charset charset = xr.a;
+                charset.getClass();
+                FileOutputStream fileOutputStream = new FileOutputStream(file, true);
+                try {
+                    zg0.at(fileOutputStream, strConcat, charset);
+                    fileOutputStream.close();
+                    int i = size + 1;
+                    v1Var.a = i;
+                    if (i > 1000) {
+                        v1Var.oo(ty.F(1000, v1Var.c()));
+                    }
+                    return zb2Var;
+                } catch (Throwable th) {
+                    try {
+                        throw th;
+                    } catch (Throwable th2) {
+                        wr.h(fileOutputStream, th);
+                        throw th2;
+                    }
+                }
+            case 6:
+                ((gk0) obj2).a();
+                ((gk0) obj).a();
+                return zb2Var;
+            default:
+                ((mj2) obj2).e.g = ((kj2) obj).a;
+                return zb2Var;
         }
-        return da2Var;
     }
 }

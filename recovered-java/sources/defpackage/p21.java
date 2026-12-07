@@ -1,45 +1,40 @@
 package defpackage;
 
 import android.content.Context;
-import android.os.Build;
-import android.widget.PopupWindow;
-import java.lang.reflect.Method;
+import android.content.res.TypedArray;
+import android.util.TypedValue;
+import com.aero.khod.R;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class p21 extends xu0 implements d21 {
-    public static final Method b1;
-    public ag b0;
-
-    static {
-        try {
-            if (Build.VERSION.SDK_INT <= 28) {
-                b1 = PopupWindow.class.getDeclaredMethod("setTouchModal", Boolean.TYPE);
+public final class p21 extends z6 {
+    public static int g(Context context, TypedArray typedArray, int... iArr) {
+        int dimensionPixelSize = -1;
+        for (int i = 0; i < iArr.length && dimensionPixelSize < 0; i++) {
+            int i2 = iArr[i];
+            TypedValue typedValue = new TypedValue();
+            if (typedArray.getValue(i2, typedValue) && typedValue.type == 2) {
+                TypedArray typedArrayObtainStyledAttributes = context.getTheme().obtainStyledAttributes(new int[]{typedValue.data});
+                int dimensionPixelSize2 = typedArrayObtainStyledAttributes.getDimensionPixelSize(0, -1);
+                typedArrayObtainStyledAttributes.recycle();
+                dimensionPixelSize = dimensionPixelSize2;
+            } else {
+                dimensionPixelSize = typedArray.getDimensionPixelSize(i2, -1);
             }
-        } catch (NoSuchMethodException unused) {
         }
+        return dimensionPixelSize;
     }
 
-    @Override // defpackage.xu0
-    public final e90 a(Context context, boolean z) {
-        o21 o21Var = new o21(context, z);
-        o21Var.setHoverListener(this);
-        return o21Var;
-    }
-
-    @Override // defpackage.d21
-    public final void ii(b21 b21Var, e21 e21Var) {
-        ag agVar = this.b0;
-        if (agVar != null) {
-            agVar.ii(b21Var, e21Var);
-        }
-    }
-
-    @Override // defpackage.d21
-    public final void jj(b21 b21Var, e21 e21Var) {
-        ag agVar = this.b0;
-        if (agVar != null) {
-            agVar.jj(b21Var, e21Var);
+    @Override // defpackage.z6, android.widget.TextView
+    public final void setTextAppearance(Context context, int i) {
+        super.setTextAppearance(context, i);
+        if (bb2.b0(context.getTheme(), R.attr.textAppearanceLineHeightEnabled, true)) {
+            TypedArray typedArrayObtainStyledAttributes = context.getTheme().obtainStyledAttributes(i, co1.oo);
+            int iG = g(getContext(), typedArrayObtainStyledAttributes, 2, 4);
+            typedArrayObtainStyledAttributes.recycle();
+            if (iG >= 0) {
+                setLineHeight(iG);
+            }
         }
     }
 }

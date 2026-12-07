@@ -1,243 +1,232 @@
-.class public final synthetic Ll70;
+.class public final Ll70;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
-.implements Luj0;
+.implements Lvm1;
+
+
+# static fields
+.field public static final e:Ljava/lang/Object;
 
 
 # instance fields
-.field public final synthetic c:B
+.field public volatile c:Lvm1;
 
-.field public final synthetic d:Luj0;
-
-.field public final synthetic e:J
+.field public volatile d:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(Luj0;JB)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    iput-byte p4, p0, Ll70;->c:B
+    new-instance v0, Ljava/lang/Object;
 
     .line 2
     .line 3
-    iput-object p1, p0, Ll70;->d:Luj0;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    iput-wide p2, p0, Ll70;->e:J
+    .line 6
+    sput-object v0, Ll70;->e:Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public static a(Lvm1;)Lvm1;
+    .locals 2
+
+    .line 1
+    instance-of v0, p0, Ll70;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    return-object p0
 
     .line 6
-    .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    :cond_0
+    new-instance v0, Ll70;
 
+    .line 7
     .line 8
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
     .line 9
     .line 10
-    return-void
+    .line 11
+    sget-object v1, Ll70;->e:Ljava/lang/Object;
+
+    .line 12
+    .line 13
+    iput-object v1, v0, Ll70;->d:Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    iput-object p0, v0, Ll70;->c:Lvm1;
+
+    .line 16
+    .line 17
+    return-object v0
 .end method
 
 
 # virtual methods
-.method public final a()Ljava/lang/Object;
-    .locals 7
+.method public final get()Ljava/lang/Object;
+    .locals 5
 
     .line 1
-    iget-byte v0, p0, Ll70;->c:B
+    iget-object v0, p0, Ll70;->d:Ljava/lang/Object;
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    sget-object v1, Ll70;->e:Ljava/lang/Object;
 
     .line 4
-    const/4 v2, 0x1
-
     .line 5
-    iget-wide v3, p0, Ll70;->e:J
+    if-ne v0, v1, :cond_2
 
     .line 6
     .line 7
-    iget-object p0, p0, Ll70;->d:Luj0;
+    monitor-enter p0
 
     .line 8
-    .line 9
-    packed-switch v0, :pswitch_data_0
+    :try_start_0
+    iget-object v0, p0, Ll70;->d:Ljava/lang/Object;
 
+    .line 9
     .line 10
+    if-ne v0, v1, :cond_1
+
     .line 11
     .line 12
-    invoke-interface {p0}, Luj0;->a()Ljava/lang/Object;
+    iget-object v0, p0, Ll70;->c:Lvm1;
 
     .line 13
     .line 14
+    invoke-interface {v0}, Lvm1;->get()Ljava/lang/Object;
+
     .line 15
-    move-result-object p0
-
     .line 16
-    check-cast p0, Ljava/lang/Boolean;
-
     .line 17
+    move-result-object v0
+
     .line 18
-    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
+    iget-object v2, p0, Ll70;->d:Ljava/lang/Object;
 
     .line 19
     .line 20
-    .line 21
-    move-result p0
+    if-eq v2, v1, :cond_0
 
+    .line 21
     .line 22
-    if-eqz p0, :cond_0
+    if-eq v2, v0, :cond_0
 
     .line 23
     .line 24
-    invoke-static {}, Ljava/lang/System;->nanoTime()J
+    new-instance v1, Ljava/lang/IllegalStateException;
 
     .line 25
     .line 26
-    .line 27
-    move-result-wide v5
+    new-instance v3, Ljava/lang/StringBuilder;
 
+    .line 27
     .line 28
-    sub-long/2addr v5, v3
+    const-string v4, "Scoped provider was invoked recursively returning different results: "
 
     .line 29
-    const-wide/32 v3, 0xf4240
-
     .line 30
+    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
     .line 31
     .line 32
-    div-long/2addr v5, v3
-
     .line 33
-    const-wide/16 v3, 0x1f4
+    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     .line 34
     .line 35
-    cmp-long p0, v5, v3
-
     .line 36
+    const-string v2, " & "
+
     .line 37
-    if-gez p0, :cond_0
-
     .line 38
+    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 39
-    goto :goto_0
-
     .line 40
-    :pswitch_0
-    invoke-interface {p0}, Luj0;->a()Ljava/lang/Object;
-
     .line 41
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
     .line 42
     .line 43
-    move-result-object p0
-
     .line 44
-    check-cast p0, Ljava/lang/Boolean;
+    const-string v0, ". This is likely due to a circular dependency."
 
     .line 45
     .line 46
-    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 47
     .line 48
     .line 49
-    move-result p0
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 50
-    if-eqz p0, :cond_0
-
     .line 51
     .line 52
-    invoke-static {v3, v4}, Lgy1;->d1(J)J
+    move-result-object v0
 
     .line 53
+    invoke-direct {v1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
     .line 54
     .line 55
-    move-result-wide v3
-
     .line 56
-    const-wide/16 v5, 0x5dc
+    throw v1
 
     .line 57
-    .line 58
-    cmp-long p0, v3, v5
+    :cond_0
+    iput-object v0, p0, Ll70;->d:Ljava/lang/Object;
 
+    .line 58
     .line 59
+    const/4 v1, 0x0
+
     .line 60
-    if-gez p0, :cond_0
+    iput-object v1, p0, Ll70;->c:Lvm1;
 
     .line 61
     .line 62
-    goto :goto_0
+    :cond_1
+    monitor-exit p0
 
     .line 63
-    :pswitch_1
-    invoke-interface {p0}, Luj0;->a()Ljava/lang/Object;
+    return-object v0
 
     .line 64
+    :goto_0
+    monitor-exit p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
     .line 65
+    throw v0
+
     .line 66
-    move-result-object p0
+    :catchall_0
+    move-exception v0
 
     .line 67
-    check-cast p0, Ljava/lang/Boolean;
+    goto :goto_0
 
     .line 68
-    .line 69
-    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
-
-    .line 70
-    .line 71
-    .line 72
-    move-result p0
-
-    .line 73
-    if-eqz p0, :cond_0
-
-    .line 74
-    .line 75
-    invoke-static {v3, v4}, Lgy1;->d1(J)J
-
-    .line 76
-    .line 77
-    .line 78
-    move-result-wide v3
-
-    .line 79
-    const-wide/16 v5, 0x190
-
-    .line 80
-    .line 81
-    cmp-long p0, v3, v5
-
-    .line 82
-    .line 83
-    if-gez p0, :cond_0
-
-    .line 84
-    .line 85
-    :goto_0
-    move v1, v2
-
-    .line 86
-    :cond_0
-    invoke-static {v1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    .line 87
-    .line 88
-    .line 89
-    move-result-object p0
-
-    .line 90
-    return-object p0
-
-    .line 91
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    :cond_2
+    return-object v0
 .end method

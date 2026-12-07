@@ -1,39 +1,63 @@
 package defpackage;
 
-import java.util.Collections;
-import java.util.Map;
+import android.os.Parcel;
+import android.os.Parcelable;
+import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class zf0 {
-    public final String a;
-    public final Map b;
+public final class zf0 extends c1 {
+    public static final Parcelable.Creator<zf0> CREATOR = new n0((byte) 19);
+    public final String c;
+    public final int d;
+    public final long e;
+    public final boolean f;
 
-    public zf0(String str, Map map) {
-        this.a = str;
-        this.b = map;
+    public zf0(int i, long j, String str, boolean z) {
+        this.c = str;
+        this.d = i;
+        this.e = j;
+        this.f = z;
     }
 
-    public static zf0 a(String str) {
-        return new zf0(str, Collections.EMPTY_MAP);
+    public final long a() {
+        long j = this.e;
+        return j == -1 ? this.d : j;
     }
 
     public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+        if (obj instanceof zf0) {
+            zf0 zf0Var = (zf0) obj;
+            if (gn2.tt(this.c, zf0Var.c) && a() == zf0Var.a() && this.f == zf0Var.f) {
+                return true;
+            }
         }
-        if (!(obj instanceof zf0)) {
-            return false;
-        }
-        zf0 zf0Var = (zf0) obj;
-        return this.a.equals(zf0Var.a) && this.b.equals(zf0Var.b);
+        return false;
     }
 
     public final int hashCode() {
-        return this.b.hashCode() + (this.a.hashCode() * 31);
+        return Arrays.hashCode(new Object[]{this.c, Long.valueOf(a()), Boolean.valueOf(this.f)});
     }
 
     public final String toString() {
-        return "FieldDescriptor{name=" + this.a + ", properties=" + this.b.values() + "}";
+        ak1 ak1Var = new ak1(this);
+        ak1Var.b(this.c, "name");
+        ak1Var.b(Long.valueOf(a()), "version");
+        ak1Var.b(Boolean.valueOf(this.f), "is_fully_rolled_out");
+        return ak1Var.toString();
+    }
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int iG3 = wr.g3(parcel, 20293);
+        wr.f2(parcel, 1, this.c);
+        wr.g2(parcel, 2, 4);
+        parcel.writeInt(this.d);
+        long jA = a();
+        wr.g2(parcel, 3, 8);
+        parcel.writeLong(jA);
+        wr.g2(parcel, 4, 4);
+        parcel.writeInt(this.f ? 1 : 0);
+        wr.h2(parcel, iG3);
     }
 }

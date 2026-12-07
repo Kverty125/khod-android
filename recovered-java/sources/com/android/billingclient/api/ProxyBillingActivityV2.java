@@ -8,13 +8,13 @@ import android.os.ResultReceiver;
 import android.util.Log;
 import androidx.activity.ComponentActivity;
 import com.android.billingclient.api.ProxyBillingActivityV2;
-import defpackage.eq0;
 import defpackage.q0;
 import defpackage.s0;
-import defpackage.xl2;
+import defpackage.tq0;
+import defpackage.wn2;
 import defpackage.z0;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public class ProxyBillingActivityV2 extends ComponentActivity {
     public ResultReceiver a0;
@@ -30,7 +30,7 @@ public class ProxyBillingActivityV2 extends ComponentActivity {
     public final void onCreate(Bundle bundle) {
         super.onCreate(bundle);
         final byte b = 0;
-        this.vv = ll(new q0(this) { // from class: on2
+        this.vv = ll(new q0(this) { // from class: np2
             public final /* synthetic */ ProxyBillingActivityV2 d;
 
             {
@@ -46,7 +46,7 @@ public class ProxyBillingActivityV2 extends ComponentActivity {
                 switch (b2) {
                     case 0:
                         Intent intent = p0Var.d;
-                        int i = xl2.e(intent, "ProxyBillingActivityV2").a;
+                        int i = wn2.e(intent, "ProxyBillingActivityV2").a;
                         ResultReceiver resultReceiver = proxyBillingActivityV2.zz;
                         if (resultReceiver != null) {
                             resultReceiver.send(i, intent != null ? intent.getExtras() : null);
@@ -58,7 +58,7 @@ public class ProxyBillingActivityV2 extends ComponentActivity {
                         break;
                     case 1:
                         Intent intent2 = p0Var.d;
-                        int i2 = xl2.e(intent2, "ProxyBillingActivityV2").a;
+                        int i2 = wn2.e(intent2, "ProxyBillingActivityV2").a;
                         ResultReceiver resultReceiver2 = proxyBillingActivityV2.a0;
                         if (resultReceiver2 != null) {
                             resultReceiver2.send(i2, intent2 != null ? intent2.getExtras() : null);
@@ -76,12 +76,12 @@ public class ProxyBillingActivityV2 extends ComponentActivity {
                             if (extras == null) {
                                 extras = new Bundle();
                             }
-                            int i4 = xl2.a;
+                            int i4 = wn2.a;
                             Log.isLoggable("ProxyBillingActivityV2", 5);
                             extras.putInt("INTERNAL_LOG_ERROR_REASON", 134);
                             extras.putString("INTERNAL_LOG_ERROR_ADDITIONAL_DETAILS", "External offer flow finished with error resultCode: " + i3);
                         }
-                        int i5 = xl2.e(intent3, "ProxyBillingActivityV2").a;
+                        int i5 = wn2.e(intent3, "ProxyBillingActivityV2").a;
                         ResultReceiver resultReceiver3 = proxyBillingActivityV2.a1;
                         if (resultReceiver3 != null) {
                             resultReceiver3.send(i5, extras);
@@ -101,12 +101,12 @@ public class ProxyBillingActivityV2 extends ComponentActivity {
                             if (extras == null) {
                                 extras = new Bundle();
                             }
-                            int i7 = xl2.a;
+                            int i7 = wn2.a;
                             Log.isLoggable("ProxyBillingActivityV2", 5);
                             extras.putInt("INTERNAL_LOG_ERROR_REASON", 134);
                             extras.putString("INTERNAL_LOG_ERROR_ADDITIONAL_DETAILS", "Launch external link flow finished with error resultCode: " + i6);
                         }
-                        int i8 = xl2.e(intent4, "ProxyBillingActivityV2").a;
+                        int i8 = wn2.e(intent4, "ProxyBillingActivityV2").a;
                         ResultReceiver resultReceiver4 = proxyBillingActivityV2.a2;
                         if (resultReceiver4 != null) {
                             resultReceiver4.send(i8, extras);
@@ -122,7 +122,7 @@ public class ProxyBillingActivityV2 extends ComponentActivity {
             }
         }, new s0((byte) 8));
         final byte b2 = 1;
-        this.ww = ll(new q0(this) { // from class: on2
+        this.ww = ll(new q0(this) { // from class: np2
             public final /* synthetic */ ProxyBillingActivityV2 d;
 
             {
@@ -138,7 +138,7 @@ public class ProxyBillingActivityV2 extends ComponentActivity {
                 switch (b3) {
                     case 0:
                         Intent intent = p0Var.d;
-                        int i = xl2.e(intent, "ProxyBillingActivityV2").a;
+                        int i = wn2.e(intent, "ProxyBillingActivityV2").a;
                         ResultReceiver resultReceiver = proxyBillingActivityV2.zz;
                         if (resultReceiver != null) {
                             resultReceiver.send(i, intent != null ? intent.getExtras() : null);
@@ -150,7 +150,7 @@ public class ProxyBillingActivityV2 extends ComponentActivity {
                         break;
                     case 1:
                         Intent intent2 = p0Var.d;
-                        int i2 = xl2.e(intent2, "ProxyBillingActivityV2").a;
+                        int i2 = wn2.e(intent2, "ProxyBillingActivityV2").a;
                         ResultReceiver resultReceiver2 = proxyBillingActivityV2.a0;
                         if (resultReceiver2 != null) {
                             resultReceiver2.send(i2, intent2 != null ? intent2.getExtras() : null);
@@ -168,12 +168,12 @@ public class ProxyBillingActivityV2 extends ComponentActivity {
                             if (extras == null) {
                                 extras = new Bundle();
                             }
-                            int i4 = xl2.a;
+                            int i4 = wn2.a;
                             Log.isLoggable("ProxyBillingActivityV2", 5);
                             extras.putInt("INTERNAL_LOG_ERROR_REASON", 134);
                             extras.putString("INTERNAL_LOG_ERROR_ADDITIONAL_DETAILS", "External offer flow finished with error resultCode: " + i3);
                         }
-                        int i5 = xl2.e(intent3, "ProxyBillingActivityV2").a;
+                        int i5 = wn2.e(intent3, "ProxyBillingActivityV2").a;
                         ResultReceiver resultReceiver3 = proxyBillingActivityV2.a1;
                         if (resultReceiver3 != null) {
                             resultReceiver3.send(i5, extras);
@@ -193,12 +193,12 @@ public class ProxyBillingActivityV2 extends ComponentActivity {
                             if (extras == null) {
                                 extras = new Bundle();
                             }
-                            int i7 = xl2.a;
+                            int i7 = wn2.a;
                             Log.isLoggable("ProxyBillingActivityV2", 5);
                             extras.putInt("INTERNAL_LOG_ERROR_REASON", 134);
                             extras.putString("INTERNAL_LOG_ERROR_ADDITIONAL_DETAILS", "Launch external link flow finished with error resultCode: " + i6);
                         }
-                        int i8 = xl2.e(intent4, "ProxyBillingActivityV2").a;
+                        int i8 = wn2.e(intent4, "ProxyBillingActivityV2").a;
                         ResultReceiver resultReceiver4 = proxyBillingActivityV2.a2;
                         if (resultReceiver4 != null) {
                             resultReceiver4.send(i8, extras);
@@ -214,7 +214,7 @@ public class ProxyBillingActivityV2 extends ComponentActivity {
             }
         }, new s0((byte) 8));
         final byte b3 = 2;
-        this.xx = ll(new q0(this) { // from class: on2
+        this.xx = ll(new q0(this) { // from class: np2
             public final /* synthetic */ ProxyBillingActivityV2 d;
 
             {
@@ -230,7 +230,7 @@ public class ProxyBillingActivityV2 extends ComponentActivity {
                 switch (b4) {
                     case 0:
                         Intent intent = p0Var.d;
-                        int i = xl2.e(intent, "ProxyBillingActivityV2").a;
+                        int i = wn2.e(intent, "ProxyBillingActivityV2").a;
                         ResultReceiver resultReceiver = proxyBillingActivityV2.zz;
                         if (resultReceiver != null) {
                             resultReceiver.send(i, intent != null ? intent.getExtras() : null);
@@ -242,7 +242,7 @@ public class ProxyBillingActivityV2 extends ComponentActivity {
                         break;
                     case 1:
                         Intent intent2 = p0Var.d;
-                        int i2 = xl2.e(intent2, "ProxyBillingActivityV2").a;
+                        int i2 = wn2.e(intent2, "ProxyBillingActivityV2").a;
                         ResultReceiver resultReceiver2 = proxyBillingActivityV2.a0;
                         if (resultReceiver2 != null) {
                             resultReceiver2.send(i2, intent2 != null ? intent2.getExtras() : null);
@@ -260,12 +260,12 @@ public class ProxyBillingActivityV2 extends ComponentActivity {
                             if (extras == null) {
                                 extras = new Bundle();
                             }
-                            int i4 = xl2.a;
+                            int i4 = wn2.a;
                             Log.isLoggable("ProxyBillingActivityV2", 5);
                             extras.putInt("INTERNAL_LOG_ERROR_REASON", 134);
                             extras.putString("INTERNAL_LOG_ERROR_ADDITIONAL_DETAILS", "External offer flow finished with error resultCode: " + i3);
                         }
-                        int i5 = xl2.e(intent3, "ProxyBillingActivityV2").a;
+                        int i5 = wn2.e(intent3, "ProxyBillingActivityV2").a;
                         ResultReceiver resultReceiver3 = proxyBillingActivityV2.a1;
                         if (resultReceiver3 != null) {
                             resultReceiver3.send(i5, extras);
@@ -285,12 +285,12 @@ public class ProxyBillingActivityV2 extends ComponentActivity {
                             if (extras == null) {
                                 extras = new Bundle();
                             }
-                            int i7 = xl2.a;
+                            int i7 = wn2.a;
                             Log.isLoggable("ProxyBillingActivityV2", 5);
                             extras.putInt("INTERNAL_LOG_ERROR_REASON", 134);
                             extras.putString("INTERNAL_LOG_ERROR_ADDITIONAL_DETAILS", "Launch external link flow finished with error resultCode: " + i6);
                         }
-                        int i8 = xl2.e(intent4, "ProxyBillingActivityV2").a;
+                        int i8 = wn2.e(intent4, "ProxyBillingActivityV2").a;
                         ResultReceiver resultReceiver4 = proxyBillingActivityV2.a2;
                         if (resultReceiver4 != null) {
                             resultReceiver4.send(i8, extras);
@@ -306,7 +306,7 @@ public class ProxyBillingActivityV2 extends ComponentActivity {
             }
         }, new s0((byte) 8));
         final byte b4 = 3;
-        this.yy = ll(new q0(this) { // from class: on2
+        this.yy = ll(new q0(this) { // from class: np2
             public final /* synthetic */ ProxyBillingActivityV2 d;
 
             {
@@ -322,7 +322,7 @@ public class ProxyBillingActivityV2 extends ComponentActivity {
                 switch (b5) {
                     case 0:
                         Intent intent = p0Var.d;
-                        int i = xl2.e(intent, "ProxyBillingActivityV2").a;
+                        int i = wn2.e(intent, "ProxyBillingActivityV2").a;
                         ResultReceiver resultReceiver = proxyBillingActivityV2.zz;
                         if (resultReceiver != null) {
                             resultReceiver.send(i, intent != null ? intent.getExtras() : null);
@@ -334,7 +334,7 @@ public class ProxyBillingActivityV2 extends ComponentActivity {
                         break;
                     case 1:
                         Intent intent2 = p0Var.d;
-                        int i2 = xl2.e(intent2, "ProxyBillingActivityV2").a;
+                        int i2 = wn2.e(intent2, "ProxyBillingActivityV2").a;
                         ResultReceiver resultReceiver2 = proxyBillingActivityV2.a0;
                         if (resultReceiver2 != null) {
                             resultReceiver2.send(i2, intent2 != null ? intent2.getExtras() : null);
@@ -352,12 +352,12 @@ public class ProxyBillingActivityV2 extends ComponentActivity {
                             if (extras == null) {
                                 extras = new Bundle();
                             }
-                            int i4 = xl2.a;
+                            int i4 = wn2.a;
                             Log.isLoggable("ProxyBillingActivityV2", 5);
                             extras.putInt("INTERNAL_LOG_ERROR_REASON", 134);
                             extras.putString("INTERNAL_LOG_ERROR_ADDITIONAL_DETAILS", "External offer flow finished with error resultCode: " + i3);
                         }
-                        int i5 = xl2.e(intent3, "ProxyBillingActivityV2").a;
+                        int i5 = wn2.e(intent3, "ProxyBillingActivityV2").a;
                         ResultReceiver resultReceiver3 = proxyBillingActivityV2.a1;
                         if (resultReceiver3 != null) {
                             resultReceiver3.send(i5, extras);
@@ -377,12 +377,12 @@ public class ProxyBillingActivityV2 extends ComponentActivity {
                             if (extras == null) {
                                 extras = new Bundle();
                             }
-                            int i7 = xl2.a;
+                            int i7 = wn2.a;
                             Log.isLoggable("ProxyBillingActivityV2", 5);
                             extras.putInt("INTERNAL_LOG_ERROR_REASON", 134);
                             extras.putString("INTERNAL_LOG_ERROR_ADDITIONAL_DETAILS", "Launch external link flow finished with error resultCode: " + i6);
                         }
-                        int i8 = xl2.e(intent4, "ProxyBillingActivityV2").a;
+                        int i8 = wn2.e(intent4, "ProxyBillingActivityV2").a;
                         ResultReceiver resultReceiver4 = proxyBillingActivityV2.a2;
                         if (resultReceiver4 != null) {
                             resultReceiver4.send(i8, extras);
@@ -413,7 +413,7 @@ public class ProxyBillingActivityV2 extends ComponentActivity {
             }
             return;
         }
-        xl2.g("ProxyBillingActivityV2", "Launching Play Store billing dialog");
+        wn2.g("ProxyBillingActivityV2", "Launching Play Store billing dialog");
         if (getIntent().hasExtra("ALTERNATIVE_BILLING_ONLY_DIALOG_INTENT")) {
             PendingIntent pendingIntent = (PendingIntent) getIntent().getParcelableExtra("ALTERNATIVE_BILLING_ONLY_DIALOG_INTENT");
             this.zz = (ResultReceiver) getIntent().getParcelableExtra("alternative_billing_only_dialog_result_receiver");
@@ -421,7 +421,7 @@ public class ProxyBillingActivityV2 extends ComponentActivity {
             pendingIntent.getClass();
             IntentSender intentSender = pendingIntent.getIntentSender();
             intentSender.getClass();
-            z0Var.g3(new eq0(intentSender, null, 0, 0));
+            z0Var.go(new tq0(intentSender, null, 0, 0));
             return;
         }
         if (getIntent().hasExtra("external_payment_dialog_pending_intent")) {
@@ -431,7 +431,7 @@ public class ProxyBillingActivityV2 extends ComponentActivity {
             pendingIntent2.getClass();
             IntentSender intentSender2 = pendingIntent2.getIntentSender();
             intentSender2.getClass();
-            z0Var2.g3(new eq0(intentSender2, null, 0, 0));
+            z0Var2.go(new tq0(intentSender2, null, 0, 0));
             return;
         }
         if (getIntent().hasExtra("external_offer_flow_pending_intent")) {
@@ -441,7 +441,7 @@ public class ProxyBillingActivityV2 extends ComponentActivity {
             pendingIntent3.getClass();
             IntentSender intentSender3 = pendingIntent3.getIntentSender();
             intentSender3.getClass();
-            z0Var3.g3(new eq0(intentSender3, null, 0, 0));
+            z0Var3.go(new tq0(intentSender3, null, 0, 0));
             return;
         }
         if (getIntent().hasExtra("launch_external_link_flow_pending_intent")) {
@@ -451,7 +451,7 @@ public class ProxyBillingActivityV2 extends ComponentActivity {
             pendingIntent4.getClass();
             IntentSender intentSender4 = pendingIntent4.getIntentSender();
             intentSender4.getClass();
-            z0Var4.g3(new eq0(intentSender4, null, 0, 0));
+            z0Var4.go(new tq0(intentSender4, null, 0, 0));
         }
     }
 

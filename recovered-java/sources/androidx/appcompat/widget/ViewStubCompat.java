@@ -8,12 +8,12 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.view.ViewParent;
-import defpackage.e40;
-import defpackage.gd2;
-import defpackage.nm1;
+import defpackage.bf2;
+import defpackage.do1;
+import defpackage.m40;
 import java.lang.ref.WeakReference;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ViewStubCompat extends View {
     public int c;
@@ -24,7 +24,7 @@ public final class ViewStubCompat extends View {
     public ViewStubCompat(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, 0);
         this.c = 0;
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, nm1.a0, 0, 0);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, do1.a0, 0, 0);
         this.d = typedArrayObtainStyledAttributes.getResourceId(2, -1);
         this.c = typedArrayObtainStyledAttributes.getResourceId(1, 0);
         setId(typedArrayObtainStyledAttributes.getResourceId(0, -1));
@@ -36,11 +36,11 @@ public final class ViewStubCompat extends View {
     public final View a() {
         ViewParent parent = getParent();
         if (!(parent instanceof ViewGroup)) {
-            e40.f("ViewStub must have a non-null ViewGroup viewParent");
+            m40.f("ViewStub must have a non-null ViewGroup viewParent");
             return null;
         }
         if (this.c == 0) {
-            e40.qq("ViewStub must have a valid layoutResource");
+            m40.qq("ViewStub must have a valid layoutResource");
             return null;
         }
         ViewGroup viewGroup = (ViewGroup) parent;
@@ -102,7 +102,7 @@ public final class ViewStubCompat extends View {
         this.c = i;
     }
 
-    public void setOnInflateListener(gd2 gd2Var) {
+    public void setOnInflateListener(bf2 bf2Var) {
     }
 
     @Override // android.view.View
@@ -114,7 +114,7 @@ public final class ViewStubCompat extends View {
                 view.setVisibility(i);
                 return;
             } else {
-                e40.f("setVisibility called on un-referenced view");
+                m40.f("setVisibility called on un-referenced view");
                 return;
             }
         }

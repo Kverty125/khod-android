@@ -1,17 +1,32 @@
 .class public final Ld10;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Le10;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final a:Landroid/view/ContentInfo$Builder;
+.field public final a:I
+
+.field public final b:Ly61;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/ClipData;I)V
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    const-string v0, "ConstraintsCmdHandler"
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Lxx0;->d(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Lqq1;ILq32;)V
     .locals 0
 
     .line 1
@@ -20,104 +35,30 @@
     .line 2
     .line 3
     .line 4
-    invoke-static {p1, p2}, Lgi;->f(Landroid/content/ClipData;I)Landroid/view/ContentInfo$Builder;
+    iput p3, p0, Ld10;->a:I
 
     .line 5
     .line 6
-    .line 7
-    move-result-object p1
+    iget-object p1, p4, Lq32;->g:Llh2;
 
+    .line 7
     .line 8
-    iput-object p1, p0, Ld10;->a:Landroid/view/ContentInfo$Builder;
+    iget-object p1, p1, Llh2;->jj:La42;
 
     .line 9
     .line 10
-    return-void
-.end method
-
-
-# virtual methods
-.method public final build()Li10;
-    .locals 2
-
-    .line 1
-    new-instance v0, Li10;
-
-    .line 2
-    .line 3
-    new-instance v1, Lg10;
-
-    .line 4
-    .line 5
-    iget-object p0, p0, Ld10;->a:Landroid/view/ContentInfo$Builder;
-
-    .line 6
-    .line 7
-    invoke-static {p0}, Lgi;->g(Landroid/view/ContentInfo$Builder;)Landroid/view/ContentInfo;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object p0
+    new-instance p2, Ly61;
 
     .line 11
-    invoke-direct {v1, p0}, Lg10;-><init>(Landroid/view/ContentInfo;)V
-
     .line 12
+    invoke-direct {p2, p1}, Ly61;-><init>(La42;)V
+
     .line 13
     .line 14
-    invoke-direct {v0, v1}, Li10;-><init>(Lh10;)V
-
     .line 15
+    iput-object p2, p0, Ld10;->b:Ly61;
+
     .line 16
     .line 17
-    return-object v0
-.end method
-
-.method public final d(Landroid/net/Uri;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ld10;->a:Landroid/view/ContentInfo$Builder;
-
-    .line 2
-    .line 3
-    invoke-static {p0, p1}, Lgi;->mm(Landroid/view/ContentInfo$Builder;Landroid/net/Uri;)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final f(I)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ld10;->a:Landroid/view/ContentInfo$Builder;
-
-    .line 2
-    .line 3
-    invoke-static {p0, p1}, Lgi;->ll(Landroid/view/ContentInfo$Builder;I)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final setExtras(Landroid/os/Bundle;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ld10;->a:Landroid/view/ContentInfo$Builder;
-
-    .line 2
-    .line 3
-    invoke-static {p0, p1}, Lgi;->nn(Landroid/view/ContentInfo$Builder;Landroid/os/Bundle;)V
-
-    .line 4
-    .line 5
-    .line 6
     return-void
 .end method

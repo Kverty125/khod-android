@@ -1,43 +1,32 @@
 package defpackage;
 
-import android.accounts.Account;
-import android.os.IBinder;
-import android.os.IInterface;
+import android.os.Bundle;
 import android.os.Parcel;
+import android.os.Parcelable;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class zr2 implements qo0, IInterface {
-    public final IBinder a;
+public final class zr2 extends c1 {
+    public static final Parcelable.Creator<zr2> CREATOR = new n0((byte) 22);
+    public Bundle c;
+    public zf0[] d;
+    public int e;
+    public m00 f;
 
-    public zr2(IBinder iBinder) {
-        this.a = iBinder;
-    }
-
-    @Override // android.os.IInterface
-    public final IBinder asBinder() {
-        return this.a;
-    }
-
-    public final Account b() {
-        Parcel parcelObtain = Parcel.obtain();
-        parcelObtain.writeInterfaceToken("com.google.android.gms.common.internal.IAccountAccessor");
-        Parcel parcelObtain2 = Parcel.obtain();
-        try {
-            try {
-                this.a.transact(2, parcelObtain, parcelObtain2, 0);
-                parcelObtain2.readException();
-                parcelObtain.recycle();
-                Account account = (Account) wl2.a(parcelObtain2, Account.CREATOR);
-                parcelObtain2.recycle();
-                return account;
-            } catch (RuntimeException e) {
-                parcelObtain2.recycle();
-                throw e;
-            }
-        } catch (Throwable th) {
-            parcelObtain.recycle();
-            throw th;
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int iG3 = wr.g3(parcel, 20293);
+        Bundle bundle = this.c;
+        if (bundle != null) {
+            int iG4 = wr.g3(parcel, 1);
+            parcel.writeBundle(bundle);
+            wr.h2(parcel, iG4);
         }
+        wr.f3(parcel, 2, this.d, i);
+        int i2 = this.e;
+        wr.g2(parcel, 3, 4);
+        parcel.writeInt(i2);
+        wr.f1(parcel, 4, this.f, i);
+        wr.h2(parcel, iG3);
     }
 }

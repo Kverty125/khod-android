@@ -1,173 +1,62 @@
 package defpackage;
 
-import android.view.View;
-import android.widget.LinearLayout;
-import android.widget.Spinner;
-import android.widget.TextView;
-import com.google.android.material.button.MaterialButton;
+import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class o91 implements View.OnClickListener {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ ko1 d;
-    public final /* synthetic */ Spinner e;
-    public final /* synthetic */ LinearLayout f;
-    public final /* synthetic */ LinearLayout g;
-    public final /* synthetic */ LinearLayout h;
-    public final /* synthetic */ LinearLayout ii;
-    public final /* synthetic */ TextView jj;
-    public final /* synthetic */ TextView kk;
-    public final /* synthetic */ xb1 ll;
-    public final /* synthetic */ LinearLayout mm;
-    public final /* synthetic */ LinearLayout nn;
-    public final /* synthetic */ MaterialButton oo;
-    public final /* synthetic */ MaterialButton pp;
-    public final /* synthetic */ MaterialButton qq;
-    public final /* synthetic */ MaterialButton rr;
-    public final /* synthetic */ MaterialButton ss;
-    public final /* synthetic */ mo1 tt;
-    public final /* synthetic */ Spinner uu;
+public final class o91 {
+    public final h4 a;
+    public final h4 b;
+    public final h4 c;
+    public final g4 d;
+    public final fo e;
+    public final h4 f;
 
-    public /* synthetic */ o91(ko1 ko1Var, LinearLayout linearLayout, LinearLayout linearLayout2, LinearLayout linearLayout3, LinearLayout linearLayout4, TextView textView, TextView textView2, xb1 xb1Var, LinearLayout linearLayout5, LinearLayout linearLayout6, MaterialButton materialButton, MaterialButton materialButton2, MaterialButton materialButton3, MaterialButton materialButton4, MaterialButton materialButton5, mo1 mo1Var, Spinner spinner, Spinner spinner2, byte b) {
-        this.c = b;
-        this.d = ko1Var;
-        this.f = linearLayout;
-        this.g = linearLayout2;
-        this.h = linearLayout3;
-        this.ii = linearLayout4;
-        this.jj = textView;
-        this.kk = textView2;
-        this.ll = xb1Var;
-        this.mm = linearLayout5;
-        this.nn = linearLayout6;
-        this.oo = materialButton;
-        this.pp = materialButton2;
-        this.qq = materialButton3;
-        this.rr = materialButton4;
-        this.ss = materialButton5;
-        this.tt = mo1Var;
-        this.e = spinner;
-        this.uu = spinner2;
+    public o91(h4 h4Var, h4 h4Var2, h4 h4Var3, g4 g4Var, fo foVar, h4 h4Var4) {
+        this.a = h4Var;
+        this.b = h4Var2;
+        this.c = h4Var3;
+        this.d = g4Var;
+        this.e = foVar;
+        this.f = h4Var4;
     }
 
-    @Override // android.view.View.OnClickListener
-    public final void onClick(View view) {
-        Spinner spinner;
-        MaterialButton materialButton;
-        MaterialButton materialButton2;
-        MaterialButton materialButton3;
-        LinearLayout linearLayout;
-        LinearLayout linearLayout2;
-        LinearLayout linearLayout3;
-        LinearLayout linearLayout4;
-        TextView textView;
-        TextView textView2;
-        xb1 xb1Var;
-        LinearLayout linearLayout5;
-        LinearLayout linearLayout6;
-        MaterialButton materialButton4;
-        int i;
-        int i2;
-        int i3;
-        switch (this.c) {
-            case 0:
-                ko1 ko1Var = this.d;
-                int i4 = ko1Var.c;
-                LinearLayout linearLayout7 = this.f;
-                LinearLayout linearLayout8 = this.g;
-                LinearLayout linearLayout9 = this.h;
-                LinearLayout linearLayout10 = this.ii;
-                TextView textView3 = this.jj;
-                TextView textView4 = this.kk;
-                xb1 xb1Var2 = this.ll;
-                LinearLayout linearLayout11 = this.mm;
-                LinearLayout linearLayout12 = this.nn;
-                MaterialButton materialButton5 = this.oo;
-                MaterialButton materialButton6 = this.pp;
-                MaterialButton materialButton7 = this.qq;
-                MaterialButton materialButton8 = this.rr;
-                MaterialButton materialButton9 = this.ss;
-                mo1 mo1Var = this.tt;
-                Spinner spinner2 = this.e;
-                Spinner spinner3 = this.uu;
-                if (i4 == 1) {
-                    i = 2;
-                    spinner = spinner2;
-                    materialButton = materialButton6;
-                    materialButton2 = materialButton7;
-                    materialButton3 = materialButton8;
-                    linearLayout = linearLayout7;
-                    linearLayout2 = linearLayout8;
-                    linearLayout3 = linearLayout9;
-                    linearLayout4 = linearLayout10;
-                    textView = textView3;
-                    textView2 = textView4;
-                    xb1Var = xb1Var2;
-                    linearLayout5 = linearLayout11;
-                    linearLayout6 = linearLayout12;
-                    materialButton4 = materialButton5;
-                } else {
-                    spinner = spinner2;
-                    materialButton = materialButton6;
-                    materialButton2 = materialButton7;
-                    materialButton3 = materialButton8;
-                    linearLayout = linearLayout7;
-                    linearLayout2 = linearLayout8;
-                    linearLayout3 = linearLayout9;
-                    linearLayout4 = linearLayout10;
-                    textView = textView3;
-                    textView2 = textView4;
-                    xb1Var = xb1Var2;
-                    linearLayout5 = linearLayout11;
-                    linearLayout6 = linearLayout12;
-                    materialButton4 = materialButton5;
-                    i = spinner.getSelectedItemPosition() == 1 ? 4 : 3;
-                }
-                xb1.j2(ko1Var, linearLayout, linearLayout2, linearLayout3, linearLayout4, textView, textView2, xb1Var, linearLayout5, linearLayout6, materialButton4, materialButton, materialButton2, materialButton3, materialButton9, mo1Var, spinner, spinner3, i);
-                break;
-            case 1:
-                ko1 ko1Var2 = this.d;
-                int i5 = ko1Var2.c;
-                Spinner spinner4 = this.e;
-                if (i5 == 4) {
-                    if (spinner4.getSelectedItemPosition() == 1) {
-                        i2 = 2;
-                    } else {
-                        i3 = 3;
-                    }
-                    xb1.j2(ko1Var2, this.f, this.g, this.h, this.ii, this.jj, this.kk, this.ll, this.mm, this.nn, this.oo, this.pp, this.qq, this.rr, this.ss, this.tt, spinner4, this.uu, i3);
-                } else {
-                    i2 = i5 - 1;
-                }
-                i3 = i2;
-                xb1.j2(ko1Var2, this.f, this.g, this.h, this.ii, this.jj, this.kk, this.ll, this.mm, this.nn, this.oo, this.pp, this.qq, this.rr, this.ss, this.tt, spinner4, this.uu, i3);
-                break;
-            default:
-                xb1.j2(this.d, this.f, this.g, this.h, this.ii, this.jj, this.kk, this.ll, this.mm, this.nn, this.oo, this.pp, this.qq, this.rr, this.ss, this.tt, this.e, this.uu, 4);
-                break;
+    public final synchronized n91 a(vl0 vl0Var, n61 n61Var) {
+        String str;
+        rl0 rl0Var;
+        if (((Boolean) this.e.h(vl0Var.a)).booleanValue()) {
+            return null;
         }
-    }
-
-    public /* synthetic */ o91(ko1 ko1Var, Spinner spinner, LinearLayout linearLayout, LinearLayout linearLayout2, LinearLayout linearLayout3, LinearLayout linearLayout4, TextView textView, TextView textView2, xb1 xb1Var, LinearLayout linearLayout5, LinearLayout linearLayout6, MaterialButton materialButton, MaterialButton materialButton2, MaterialButton materialButton3, MaterialButton materialButton4, MaterialButton materialButton5, mo1 mo1Var, Spinner spinner2) {
-        this.c = (byte) 1;
-        this.d = ko1Var;
-        this.e = spinner;
-        this.f = linearLayout;
-        this.g = linearLayout2;
-        this.h = linearLayout3;
-        this.ii = linearLayout4;
-        this.jj = textView;
-        this.kk = textView2;
-        this.ll = xb1Var;
-        this.mm = linearLayout5;
-        this.nn = linearLayout6;
-        this.oo = materialButton;
-        this.pp = materialButton2;
-        this.qq = materialButton3;
-        this.rr = materialButton4;
-        this.ss = materialButton5;
-        this.tt = mo1Var;
-        this.uu = spinner2;
+        vl0 vl0Var2 = (vl0) this.a.h(vl0Var.a);
+        if (vl0Var2 != null) {
+            if (!yq0.a(vl0Var2.b, vl0Var.b) || !yq0.a(vl0Var2.c, vl0Var.c) || !yq0.a(vl0Var2.d, vl0Var.d)) {
+                throw new IllegalArgumentException("Failed requirement.");
+            }
+            if (!ty.E(vl0Var2.e, vl0Var.e.size()).equals(vl0Var.e) && !ty.E(vl0Var.e, vl0Var2.e.size()).equals(vl0Var2.e)) {
+                throw new IllegalArgumentException("Observed snapshot no longer matches the saved game");
+            }
+        }
+        vl0 vl0Var3 = (vl0Var2 == null || vl0Var2.e.size() <= vl0Var.e.size()) ? vl0Var : vl0Var2;
+        vl0 vl0Var4 = (vl0Var2 == null || vl0Var2.qq <= vl0Var3.qq) ? vl0Var3 : vl0Var2;
+        long jMax = Math.max(vl0Var.kk, vl0Var2 != null ? vl0Var2.kk : 0L);
+        rl0 rl0Var2 = vl0Var4.oo;
+        if (vl0Var2 == null || (rl0Var = vl0Var2.oo) == null || (str = rl0Var.f) == null) {
+            str = vl0Var.oo.f;
+        }
+        rl0 rl0VarA = rl0.a(rl0Var2, false, null, null, str, null, 95);
+        sl0 sl0Var = vl0Var4.pp;
+        vl0 vl0VarA = vl0.a(vl0Var3, null, null, 0, 0, 0, null, null, jMax, null, null, null, rl0VarA, sl0Var != null ? sl0Var.a(vl0Var4.e, vl0Var3.e) : null, vl0Var4.qq, null, null, null, null, 0, 4078591);
+        n61 n61VarA = ((n61) this.c.h(vl0VarA)).a(vl0VarA);
+        Iterator it = n61Var.a(vl0VarA).e.iterator();
+        while (it.hasNext()) {
+            n61VarA = n61VarA.e((i61) it.next());
+        }
+        this.b.h(vl0VarA);
+        this.d.g(vl0VarA, n61VarA);
+        if (!((Boolean) this.e.h(vl0Var.a)).booleanValue()) {
+            return new n91(vl0Var2 == null);
+        }
+        this.f.h(vl0Var.a);
+        return null;
     }
 }

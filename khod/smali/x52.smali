@@ -1,201 +1,145 @@
-.class public final Lx52;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final enum Lx52;
+.super Ljava/lang/Enum;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# instance fields
-.field public final a:Z
+# static fields
+.field public static final enum c:Lx52;
 
-.field public final b:D
+.field public static final enum d:Lx52;
+
+.field public static final enum e:Lx52;
+
+.field public static final synthetic f:[Lx52;
 
 
 # direct methods
-.method public constructor <init>(ZD)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 5
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lx52;
 
     .line 2
     .line 3
-    .line 4
-    iput-boolean p1, p0, Lx52;->a:Z
+    const-string v1, "ASK"
 
+    .line 4
     .line 5
+    const/4 v2, 0x0
+
     .line 6
-    iput-wide p2, p0, Lx52;->b:D
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 7
     .line 8
+    .line 9
+    sput-object v0, Lx52;->c:Lx52;
+
+    .line 10
+    .line 11
+    new-instance v1, Lx52;
+
+    .line 12
+    .line 13
+    const-string v2, "REASONS"
+
+    .line 14
+    .line 15
+    const/4 v3, 0x1
+
+    .line 16
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 17
+    .line 18
+    .line 19
+    sput-object v1, Lx52;->d:Lx52;
+
+    .line 20
+    .line 21
+    new-instance v2, Lx52;
+
+    .line 22
+    .line 23
+    const-string v3, "DONE"
+
+    .line 24
+    .line 25
+    const/4 v4, 0x2
+
+    .line 26
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 27
+    .line 28
+    .line 29
+    sput-object v2, Lx52;->e:Lx52;
+
+    .line 30
+    .line 31
+    filled-new-array {v0, v1, v2}, [Lx52;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object v0
+
+    .line 35
+    sput-object v0, Lx52;->f:[Lx52;
+
+    .line 36
+    .line 37
+    invoke-static {v0}, Lr40;->qq([Ljava/lang/Enum;)Lhd0;
+
+    .line 38
+    .line 39
+    .line 40
     return-void
 .end method
 
-
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 2
+.method public static valueOf(Ljava/lang/String;)Lx52;
+    .locals 1
 
     .line 1
-    if-eq p0, p1, :cond_1
+    const-class v0, Lx52;
 
     .line 2
     .line 3
-    instance-of v0, p1, Lx52;
-
-    .line 4
-    .line 5
-    if-eqz v0, :cond_0
-
-    .line 6
-    .line 7
-    check-cast p1, Lx52;
-
-    .line 8
-    .line 9
-    iget-boolean v0, p0, Lx52;->a:Z
-
-    .line 10
-    .line 11
-    iget-boolean v1, p1, Lx52;->a:Z
-
-    .line 12
-    .line 13
-    if-ne v0, v1, :cond_0
-
-    .line 14
-    .line 15
-    iget-wide v0, p0, Lx52;->b:D
-
-    .line 16
-    .line 17
-    iget-wide p0, p1, Lx52;->b:D
-
-    .line 18
-    .line 19
-    invoke-static {v0, v1, p0, p1}, Ljava/lang/Double;->compare(DD)I
-
-    .line 20
-    .line 21
-    .line 22
-    move-result p0
-
-    .line 23
-    if-eqz p0, :cond_1
-
-    .line 24
-    .line 25
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 26
-    return p0
-
-    .line 27
-    :cond_1
-    const/4 p0, 0x1
-
-    .line 28
-    return p0
-.end method
-
-.method public final hashCode()I
-    .locals 3
-
-    .line 1
-    iget-boolean v0, p0, Lx52;->a:Z
-
-    .line 2
-    .line 3
-    invoke-static {v0}, Ljava/lang/Boolean;->hashCode(Z)I
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
     .line 4
     .line 5
     .line 6
-    move-result v0
-
-    .line 7
-    mul-int/lit8 v0, v0, 0x1f
-
-    .line 8
-    .line 9
-    iget-wide v1, p0, Lx52;->b:D
-
-    .line 10
-    .line 11
-    invoke-static {v1, v2}, Ljava/lang/Double;->hashCode(D)I
-
-    .line 12
-    .line 13
-    .line 14
-    move-result p0
-
-    .line 15
-    add-int/2addr p0, v0
-
-    .line 16
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 3
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "ThemeCheck(changed="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-boolean v1, p0, Lx52;->a:Z
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    const-string v1, ", shift="
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    iget-wide v1, p0, Lx52;->b:D
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
-
-    .line 21
-    .line 22
-    .line 23
-    const-string p0, ")"
-
-    .line 24
-    .line 25
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 26
-    .line 27
-    .line 28
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 29
-    .line 30
-    .line 31
     move-result-object p0
 
-    .line 32
+    .line 7
+    check-cast p0, Lx52;
+
+    .line 8
+    .line 9
     return-object p0
+.end method
+
+.method public static values()[Lx52;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lx52;->f:[Lx52;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lx52;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

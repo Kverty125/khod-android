@@ -1,25 +1,30 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class pl0 {
-    public final int a;
-    public final int b;
-    public final nl0 c;
-    public final Double d;
-    public final Double e;
-    public final Double f;
-    public final String g;
+    public final String a;
+    public final String b;
+    public final String c;
+    public final ol0 d;
+    public final Long e;
+    public final boolean f;
+    public final boolean g;
+    public final String h;
+    public final String ii;
 
-    public pl0(int i, int i2, nl0 nl0Var, Double d, Double d2, Double d3, String str) {
-        nl0Var.getClass();
-        this.a = i;
-        this.b = i2;
-        this.c = nl0Var;
-        this.d = d;
-        this.e = d2;
-        this.f = d3;
-        this.g = str;
+    public pl0(String str, String str2, String str3, ol0 ol0Var, Long l, boolean z, boolean z2, String str4, String str5) {
+        str.getClass();
+        ol0Var.getClass();
+        this.a = str;
+        this.b = str2;
+        this.c = str3;
+        this.d = ol0Var;
+        this.e = l;
+        this.f = z;
+        this.g = z2;
+        this.h = str4;
+        this.ii = str5;
     }
 
     public final boolean equals(Object obj) {
@@ -30,31 +35,37 @@ public final class pl0 {
             return false;
         }
         pl0 pl0Var = (pl0) obj;
-        return this.a == pl0Var.a && this.b == pl0Var.b && this.c == pl0Var.c && jq0.b(this.d, pl0Var.d) && jq0.b(this.e, pl0Var.e) && jq0.b(this.f, pl0Var.f) && jq0.b(this.g, pl0Var.g);
+        return yq0.a(this.a, pl0Var.a) && yq0.a(this.b, pl0Var.b) && yq0.a(this.c, pl0Var.c) && this.d == pl0Var.d && yq0.a(this.e, pl0Var.e) && this.f == pl0Var.f && this.g == pl0Var.g && yq0.a(this.h, pl0Var.h) && yq0.a(this.ii, pl0Var.ii);
     }
 
     public final int hashCode() {
-        int iHashCode = (this.c.hashCode() + in0.d(this.b, Integer.hashCode(this.a) * 31, 31)) * 31;
-        Double d = this.d;
-        int iHashCode2 = (iHashCode + (d == null ? 0 : d.hashCode())) * 31;
-        Double d2 = this.e;
-        int iHashCode3 = (iHashCode2 + (d2 == null ? 0 : d2.hashCode())) * 31;
-        Double d3 = this.f;
-        int iHashCode4 = (iHashCode3 + (d3 == null ? 0 : d3.hashCode())) * 31;
-        String str = this.g;
-        return iHashCode4 + (str != null ? str.hashCode() : 0);
+        int iHashCode = this.a.hashCode() * 31;
+        String str = this.b;
+        int iHashCode2 = (iHashCode + (str == null ? 0 : str.hashCode())) * 31;
+        String str2 = this.c;
+        int iHashCode3 = (this.d.hashCode() + ((iHashCode2 + (str2 == null ? 0 : str2.hashCode())) * 31)) * 31;
+        Long l = this.e;
+        int iE = fy1.e(fy1.e((iHashCode3 + (l == null ? 0 : l.hashCode())) * 31, 31, this.f), 31, this.g);
+        String str3 = this.h;
+        int iHashCode4 = (iE + (str3 == null ? 0 : str3.hashCode())) * 31;
+        String str4 = this.ii;
+        return iHashCode4 + (str4 != null ? str4.hashCode() : 0);
     }
 
     public final String toString() {
-        StringBuilder sbRr = in0.rr("Row(ply=", this.a, ", side=", this.b, ", phase=");
-        sbRr.append(this.c);
-        sbRr.append(", loss=");
-        sbRr.append(this.d);
-        sbRr.append(", swing=");
-        sbRr.append(this.e);
-        sbRr.append(", accuracy=");
-        sbRr.append(this.f);
-        sbRr.append(", classification=");
-        return ow1.rr(sbRr, this.g, ")");
+        StringBuilder sbSs = uj0.ss("Query(text=", this.a, ", kind=", this.b, ", rule=");
+        sbSs.append(this.c);
+        sbSs.append(", outcome=");
+        sbSs.append(this.d);
+        sbSs.append(", since=");
+        sbSs.append(this.e);
+        sbSs.append(", favoritesOnly=");
+        sbSs.append(this.f);
+        sbSs.append(", partialOnly=");
+        sbSs.append(this.g);
+        sbSs.append(", theme=");
+        sbSs.append(this.h);
+        sbSs.append(", position=");
+        return fy1.pp(sbSs, this.ii, ")");
     }
 }

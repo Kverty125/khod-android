@@ -1,20 +1,26 @@
 package defpackage;
 
-import android.view.View;
-import android.view.WindowInsets;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class nc2 {
-    public static WindowInsets a(View view, WindowInsets windowInsets) {
-        return view.dispatchApplyWindowInsets(windowInsets);
+public final class nc2 implements qc2 {
+    public final int a;
+
+    public nc2(int i) {
+        this.a = i;
     }
 
-    public static CharSequence b(View view) {
-        return view.getStateDescription();
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        return (obj instanceof nc2) && this.a == ((nc2) obj).a;
     }
 
-    public static void c(View view, CharSequence charSequence) {
-        view.setStateDescription(charSequence);
+    public final int hashCode() {
+        return Integer.hashCode(this.a);
+    }
+
+    public final String toString() {
+        return fy1.kk(this.a, "Error(code=", ")");
     }
 }

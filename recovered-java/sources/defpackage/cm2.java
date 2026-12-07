@@ -1,53 +1,23 @@
 package defpackage;
 
-import java.util.Iterator;
-import java.util.Set;
+import android.content.Context;
+import android.os.Bundle;
+import android.os.Looper;
+import com.google.android.gms.common.internal.a;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class cm2 extends pl2 implements Set {
-    public transient ul2 d;
+public final class cm2 extends a {
+    public final k72 yy;
 
-    @Override // defpackage.pl2
-    public ul2 e() {
-        ul2 ul2Var = this.d;
-        if (ul2Var != null) {
-            return ul2Var;
-        }
-        ul2 ul2VarH = h();
-        this.d = ul2VarH;
-        return ul2VarH;
+    public cm2(Context context, Looper looper, h11 h11Var, k72 k72Var, il2 il2Var, il2 il2Var2) {
+        super(context, looper, 270, h11Var, il2Var, il2Var2);
+        this.yy = k72Var;
     }
 
-    @Override // java.util.Collection, java.util.Set
-    public final boolean equals(Object obj) {
-        if (obj == this || obj == this) {
-            return true;
-        }
-        if (obj instanceof Set) {
-            Set set = (Set) obj;
-            try {
-                return size() == set.size() && containsAll(set);
-            } catch (ClassCastException | NullPointerException unused) {
-            }
-        }
-        return false;
-    }
-
-    public ul2 h() {
-        Object[] array = toArray(pl2.c);
-        rl2 rl2Var = ul2.d;
-        return ul2.ii(array.length, array);
-    }
-
-    @Override // java.util.Collection, java.util.Set
-    public final int hashCode() {
-        Iterator it = iterator();
-        int iHashCode = 0;
-        while (it.hasNext()) {
-            Object next = it.next();
-            iHashCode += next != null ? next.hashCode() : 0;
-        }
-        return iHashCode;
+    @Override // com.google.android.gms.common.internal.a
+    public final Bundle b() {
+        this.yy.getClass();
+        return new Bundle();
     }
 }

@@ -1,79 +1,53 @@
 .class public abstract Lb62;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # static fields
-.field public static final a:Ljava/lang/ThreadLocal;
+.field public static final synthetic a:I
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 1
+    .locals 6
 
     .line 1
-    new-instance v0, Ljava/lang/ThreadLocal;
+    const-string v4, "analyzeMoves"
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/ThreadLocal;-><init>()V
+    const-string v5, "showEval"
 
     .line 4
     .line 5
+    const-string v0, "showArrows"
+
     .line 6
-    sput-object v0, Lb62;->a:Ljava/lang/ThreadLocal;
-
     .line 7
-    .line 8
-    return-void
-.end method
-
-.method public static a()Ldd0;
-    .locals 3
-
-    .line 1
-    sget-object v0, Lb62;->a:Ljava/lang/ThreadLocal;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/ThreadLocal;->get()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v1
-
-    .line 7
-    check-cast v1, Ldd0;
+    const-string v1, "hideSuggestions"
 
     .line 8
     .line 9
-    if-nez v1, :cond_0
+    const-string v2, "autoPlay"
 
     .line 10
     .line 11
-    new-instance v1, Lrg;
+    const-string v3, "endgameBoost"
 
     .line 12
     .line 13
-    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+    filled-new-array/range {v0 .. v5}, [Ljava/lang/String;
 
     .line 14
     .line 15
     .line 16
-    move-result-object v2
+    move-result-object v0
 
     .line 17
-    invoke-direct {v1, v2}, Lrg;-><init>(Ljava/lang/Thread;)V
+    invoke-static {v0}, Lsv1;->e1([Ljava/lang/Object;)Ljava/util/Set;
 
     .line 18
     .line 19
     .line 20
-    invoke-virtual {v0, v1}, Ljava/lang/ThreadLocal;->set(Ljava/lang/Object;)V
-
-    .line 21
-    .line 22
-    .line 23
-    :cond_0
-    return-object v1
+    return-void
 .end method

@@ -1,6 +1,6 @@
 .class public final Lbg;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
@@ -138,7 +138,7 @@
     return-object v0
 .end method
 
-.method public final b(Luj0;Ljava/lang/String;)Z
+.method public final b(Lgk0;Ljava/lang/String;)Z
     .locals 2
 
     .line 1
@@ -200,7 +200,7 @@
 
     .line 28
     .line 29
-    invoke-interface {p1}, Luj0;->a()Ljava/lang/Object;
+    invoke-interface {p1}, Lgk0;->a()Ljava/lang/Object;
 
     .line 30
     .line 31

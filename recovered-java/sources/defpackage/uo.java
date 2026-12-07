@@ -1,39 +1,65 @@
 package defpackage;
 
-import android.view.View;
+import android.accessibilityservice.AccessibilityServiceInfo;
+import android.content.ContextWrapper;
 import com.chess.assistant.CaptureService;
-import com.google.android.material.carousel.CarouselLayoutManager;
+import com.chess.assistant.ChessAccessibilityService;
+import com.chess.assistant.MainActivity;
+import java.util.LinkedHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class uo implements View.OnLayoutChangeListener {
-    public final /* synthetic */ byte a;
-    public final /* synthetic */ Object b;
+public final /* synthetic */ class uo implements Runnable {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ ContextWrapper d;
+    public final /* synthetic */ boolean e;
 
-    public /* synthetic */ uo(Object obj, byte b) {
-        this.a = b;
-        this.b = obj;
+    public /* synthetic */ uo(boolean z, CaptureService captureService) {
+        this.c = (byte) 0;
+        this.e = z;
+        this.d = captureService;
     }
 
-    @Override // android.view.View.OnLayoutChangeListener
-    public final void onLayoutChange(View view, int i, int i2, int i3, int i4, int i5, int i6, int i7, int i8) {
-        byte b = this.a;
-        Object obj = this.b;
-        switch (b) {
+    @Override // java.lang.Runnable
+    public final void run() {
+        AccessibilityServiceInfo serviceInfo;
+        switch (this.c) {
             case 0:
-                CaptureService captureService = (CaptureService) obj;
-                boolean z = CaptureService.y5;
-                if (i4 - i2 != i8 - i6) {
-                    view.getClass();
-                    captureService.V(view);
+                boolean z = this.e;
+                CaptureService captureService = (CaptureService) this.d;
+                boolean z2 = CaptureService.M5;
+                ChessAccessibilityService chessAccessibilityService = ChessAccessibilityService.d2;
+                ChessAccessibilityService.e0 = z && !captureService.on();
+                ChessAccessibilityService chessAccessibilityService2 = ChessAccessibilityService.d2;
+                if (chessAccessibilityService2 != null && (serviceInfo = chessAccessibilityService2.getServiceInfo()) != null) {
+                    long j = ChessAccessibilityService.e0 ? 0L : 100L;
+                    if (serviceInfo.notificationTimeout != j) {
+                        serviceInfo.notificationTimeout = j;
+                        chessAccessibilityService2.setServiceInfo(serviceInfo);
+                    }
+                    break;
+                }
+                break;
+            case 1:
+                CaptureService captureService2 = (CaptureService) this.d;
+                boolean z3 = this.e;
+                sg1 sg1Var = captureService2.u4;
+                if (sg1Var != null) {
+                    sg1Var.setTurbo(z3);
                 }
                 break;
             default:
-                CarouselLayoutManager carouselLayoutManager = (CarouselLayoutManager) obj;
-                if (i3 - i != i7 - i5 || i4 - i2 != i8 - i6) {
-                    view.post(new y((Object) carouselLayoutManager, (byte) 8));
-                }
+                MainActivity mainActivity = (MainActivity) this.d;
+                boolean z4 = this.e;
+                LinkedHashMap linkedHashMap = MainActivity.J;
+                mainActivity.b0(z4);
                 break;
         }
+    }
+
+    public /* synthetic */ uo(ContextWrapper contextWrapper, boolean z, byte b) {
+        this.c = b;
+        this.d = contextWrapper;
+        this.e = z;
     }
 }

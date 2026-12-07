@@ -1,0 +1,56 @@
+[
+  {
+    "file": "h22.smali",
+    "method": "public final d()Z",
+    "role": "receipt state",
+    "original_method_sha256": "bc1bee2f3eca2a17985c8c33766e0c1550b940478f760845c531804918af09c4"
+  },
+  {
+    "file": "h22.smali",
+    "method": "public final e()Z",
+    "role": "local availability; called by CaptureService/MainActivity/receivers",
+    "original_method_sha256": "e848ec96350b767538f73934503248d04dd99539a0fd2470a129acb847e40b29"
+  },
+  {
+    "file": "h22.smali",
+    "method": "public final c()Z",
+    "role": "subscription management",
+    "original_method_sha256": "79551a9c143beb4995cf623a7974d5bac1b6343fbf98910ae30eb5c09dd8ccbe"
+  },
+  {
+    "file": "xf.smali",
+    "method": "public final ss(Z)V",
+    "role": "billing connection",
+    "original_method_sha256": "9a28badb3e1f82188f14b50d17f5595d6533ebcb00067eaeb2ea3345632bd8b7"
+  },
+  {
+    "file": "xf.smali",
+    "method": "public final ii(Lt10;)Ljava/lang/Object;",
+    "role": "product lookup",
+    "original_method_sha256": "72cc6ca75cd41af0dab87379ee664a52c6f001ba7746ee470da1619050c62e3c"
+  },
+  {
+    "file": "xf.smali",
+    "method": "public final pp(Lt10;)Ljava/lang/Object;",
+    "role": "offer lookup",
+    "original_method_sha256": "f765ae014f35ddee8552fbaaed0348a8c990ec61cc1036ba77ec1a436432672b"
+  },
+  {
+    "file": "xf.smali",
+    "method": "public final nn(ZJLt10;)Ljava/lang/Object;",
+    "role": "state callback Rk0/ue contract",
+    "original_method_sha256": "54722f4b4c0cb3ae43c1b2ed3d245b2e5e9aa7fef14ce0252d015640e9de229a"
+  },
+  {
+    "file": "ki0.smali",
+    "method": "public final a()V",
+    "role": "forced_update dialog",
+    "original_method_sha256": "8d807a3891c24aa7fbefda46f145d6ed951f4a62b2a7ddb4e175f0a4923c9b44"
+  },
+  {
+    "file": "com/chess/assistant/MainActivity.smali",
+    "method": "public final Z(Ljava/lang/String;Ljava/util/List;Z)V",
+    "role": "purchase screen",
+    "original_method_sha256": "d45fb97778c33ecb5859f745b57cdce832e8b719a67764917a6324724dfebb57"
+  }
+]

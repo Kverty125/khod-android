@@ -1,18 +1,17 @@
 .class public final Lfn1;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Lrd2;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final c:Lwm;
+.field public final a:Ljava/lang/String;
+
+.field public final b:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(Lwm;)V
-    .locals 0
+.method public synthetic constructor <init>(Lc60;)V
+    .locals 1
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -20,27 +19,29 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lfn1;->c:Lwm;
+    iget-object v0, p1, Lc60;->c:Ljava/lang/Object;
 
     .line 5
     .line 6
-    return-void
-.end method
+    check-cast v0, Ljava/lang/String;
 
+    .line 7
+    .line 8
+    iput-object v0, p0, Lfn1;->a:Ljava/lang/String;
 
-# virtual methods
-.method public final a(Lat1;I)V
-    .locals 0
+    .line 9
+    .line 10
+    iget-object p1, p1, Lc60;->d:Ljava/lang/Object;
 
-    .line 1
-    iget-object p0, p0, Lfn1;->c:Lwm;
+    .line 11
+    .line 12
+    check-cast p1, Ljava/lang/String;
 
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1, p2}, Lwm;->a(Lat1;I)V
+    .line 13
+    .line 14
+    iput-object p1, p0, Lfn1;->b:Ljava/lang/String;
 
-    .line 4
-    .line 5
-    .line 6
+    .line 15
+    .line 16
     return-void
 .end method

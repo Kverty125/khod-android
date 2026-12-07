@@ -5,18 +5,18 @@ import android.util.AttributeSet;
 import android.view.MotionEvent;
 import android.view.View;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 @Deprecated
 public class FabTransformationScrimBehavior extends ExpandableTransformationBehavior {
     public FabTransformationScrimBehavior() {
     }
 
-    @Override // com.google.android.material.transformation.ExpandableBehavior, defpackage.u10
+    @Override // com.google.android.material.transformation.ExpandableBehavior, defpackage.c20
     public final void f(View view) {
     }
 
-    @Override // defpackage.u10
+    @Override // defpackage.c20
     public final boolean uu(View view, MotionEvent motionEvent) {
         return false;
     }

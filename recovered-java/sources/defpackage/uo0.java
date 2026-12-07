@@ -1,32 +1,36 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class uo0 {
-    public static final uo0 c;
-    public static final uo0 d;
-    public static final uo0 e;
-    public static final /* synthetic */ uo0[] f;
+public final /* synthetic */ class uo0 implements gk0 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ bp0 d;
 
-    static {
-        uo0 uo0Var = new uo0("IN_CHECK", 0);
-        c = uo0Var;
-        uo0 uo0Var2 = new uo0("EXPOSES_KING", 1);
-        d = uo0Var2;
-        uo0 uo0Var3 = new uo0("NOT_POSSIBLE", 2);
-        e = uo0Var3;
-        uo0[] uo0VarArr = {uo0Var, uo0Var2, uo0Var3};
-        f = uo0VarArr;
-        oy.ll(uo0VarArr);
+    public /* synthetic */ uo0(bp0 bp0Var, byte b) {
+        this.c = b;
+        this.d = bp0Var;
     }
 
-    public static uo0 valueOf(String str) {
-        return (uo0) Enum.valueOf(uo0.class, str);
-    }
-
-    public static uo0[] values() {
-        return (uo0[]) f.clone();
+    @Override // defpackage.gk0
+    public final Object a() {
+        byte b = this.c;
+        zb2 zb2Var = zb2.a;
+        bp0 bp0Var = this.d;
+        switch (b) {
+            case 0:
+                bp0Var.b.jj.performClick();
+                bp0Var.e.post(new wo0(bp0Var, (byte) 3));
+                break;
+            case 1:
+                bp0Var.c.a();
+                break;
+            case 2:
+                bp0Var.jj(ap0.PLAY);
+                break;
+            default:
+                bp0Var.b.b.mm.performClick();
+                break;
+        }
+        return zb2Var;
     }
 }

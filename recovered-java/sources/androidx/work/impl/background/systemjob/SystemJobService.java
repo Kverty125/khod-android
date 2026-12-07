@@ -5,50 +5,50 @@ import android.app.job.JobParameters;
 import android.app.job.JobService;
 import android.os.Build;
 import android.os.PersistableBundle;
-import defpackage.f22;
-import defpackage.g22;
-import defpackage.h22;
-import defpackage.ix0;
-import defpackage.kd0;
-import defpackage.kx1;
-import defpackage.lf2;
-import defpackage.mk1;
-import defpackage.nf2;
-import defpackage.qf2;
-import defpackage.v50;
-import defpackage.wk1;
+import defpackage.ak1;
+import defpackage.bm1;
+import defpackage.bz1;
+import defpackage.c60;
+import defpackage.d42;
+import defpackage.e42;
+import defpackage.f42;
+import defpackage.jh2;
+import defpackage.lh2;
+import defpackage.lm1;
+import defpackage.wd0;
+import defpackage.xx0;
 import java.util.Arrays;
 import java.util.HashMap;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public class SystemJobService extends JobService implements kd0 {
-    public static final String g = ix0.d("SystemJobService");
-    public nf2 c;
+public class SystemJobService extends JobService implements wd0 {
+    public static final String g = xx0.d("SystemJobService");
+    public lh2 c;
     public final HashMap d = new HashMap();
-    public final qf2 e = new qf2();
-    public v50 f;
+    public final c60 e = new c60((byte) 9);
+    public ak1 f;
 
-    public static lf2 a(JobParameters jobParameters) {
+    public static jh2 a(JobParameters jobParameters) {
         try {
             PersistableBundle extras = jobParameters.getExtras();
             if (extras == null || !extras.containsKey("EXTRA_WORK_SPEC_ID")) {
                 return null;
             }
-            return new lf2(extras.getString("EXTRA_WORK_SPEC_ID"), extras.getInt("EXTRA_WORK_SPEC_GENERATION"));
+            return new jh2(extras.getString("EXTRA_WORK_SPEC_ID"), extras.getInt("EXTRA_WORK_SPEC_GENERATION"));
         } catch (NullPointerException unused) {
             return null;
         }
     }
 
-    @Override // defpackage.kd0
-    public final void d(lf2 lf2Var, boolean z) {
+    @Override // defpackage.wd0
+    public final void d(jh2 jh2Var, boolean z) {
         JobParameters jobParameters;
-        ix0.c().getClass();
+        xx0.c().getClass();
         synchronized (this.d) {
-            jobParameters = (JobParameters) this.d.remove(lf2Var);
+            jobParameters = (JobParameters) this.d.remove(jh2Var);
         }
-        this.e.mm(lf2Var);
+        this.e.jj(jh2Var);
         if (jobParameters != null) {
             jobFinished(jobParameters, z);
         }
@@ -58,62 +58,62 @@ public class SystemJobService extends JobService implements kd0 {
     public final void onCreate() {
         super.onCreate();
         try {
-            nf2 nf2VarA = nf2.a(getApplicationContext());
-            this.c = nf2VarA;
-            mk1 mk1Var = nf2VarA.f;
-            this.f = new v50(mk1Var, nf2VarA.d);
-            mk1Var.a(this);
+            lh2 lh2VarA = lh2.a(getApplicationContext());
+            this.c = lh2VarA;
+            bm1 bm1Var = lh2VarA.f;
+            this.f = new ak1(bm1Var, lh2VarA.d);
+            bm1Var.a(this);
         } catch (IllegalStateException e) {
             if (!Application.class.equals(getApplication().getClass())) {
                 throw new IllegalStateException("WorkManager needs to be initialized via a ContentProvider#onCreate() or an Application#onCreate().", e);
             }
-            ix0.c().getClass();
+            xx0.c().getClass();
         }
     }
 
     @Override // android.app.Service
     public final void onDestroy() {
         super.onDestroy();
-        nf2 nf2Var = this.c;
-        if (nf2Var != null) {
-            nf2Var.f.f(this);
+        lh2 lh2Var = this.c;
+        if (lh2Var != null) {
+            lh2Var.f.f(this);
         }
     }
 
     @Override // android.app.job.JobService
     public final boolean onStartJob(JobParameters jobParameters) {
         if (this.c == null) {
-            ix0.c().getClass();
+            xx0.c().getClass();
             jobFinished(jobParameters, true);
             return false;
         }
-        lf2 lf2VarA = a(jobParameters);
-        if (lf2VarA == null) {
-            ix0.c().a(g, "WorkSpec id not found!");
+        jh2 jh2VarA = a(jobParameters);
+        if (jh2VarA == null) {
+            xx0.c().a(g, "WorkSpec id not found!");
             return false;
         }
         synchronized (this.d) {
-            if (this.d.containsKey(lf2VarA)) {
-                ix0 ix0VarC = ix0.c();
-                lf2VarA.toString();
-                ix0VarC.getClass();
+            if (this.d.containsKey(jh2VarA)) {
+                xx0 xx0VarC = xx0.c();
+                jh2VarA.toString();
+                xx0VarC.getClass();
                 return false;
             }
-            ix0 ix0VarC2 = ix0.c();
-            lf2VarA.toString();
-            ix0VarC2.getClass();
-            this.d.put(lf2VarA, jobParameters);
-            wk1 wk1Var = new wk1();
-            if (f22.b(jobParameters) != null) {
-                Arrays.asList(f22.b(jobParameters));
+            xx0 xx0VarC2 = xx0.c();
+            jh2VarA.toString();
+            xx0VarC2.getClass();
+            this.d.put(jh2VarA, jobParameters);
+            lm1 lm1Var = new lm1();
+            if (d42.b(jobParameters) != null) {
+                Arrays.asList(d42.b(jobParameters));
             }
-            if (f22.a(jobParameters) != null) {
-                Arrays.asList(f22.a(jobParameters));
+            if (d42.a(jobParameters) != null) {
+                Arrays.asList(d42.a(jobParameters));
             }
             if (Build.VERSION.SDK_INT >= 28) {
-                g22.a(jobParameters);
+                e42.a(jobParameters);
             }
-            this.f.kk(this.e.oo(lf2VarA), wk1Var);
+            this.f.a3(this.e.mm(jh2VarA), lm1Var);
             return true;
         }
     }
@@ -122,31 +122,31 @@ public class SystemJobService extends JobService implements kd0 {
     public final boolean onStopJob(JobParameters jobParameters) {
         boolean zContains;
         if (this.c == null) {
-            ix0.c().getClass();
+            xx0.c().getClass();
             return true;
         }
-        lf2 lf2VarA = a(jobParameters);
-        if (lf2VarA == null) {
-            ix0.c().a(g, "WorkSpec id not found!");
+        jh2 jh2VarA = a(jobParameters);
+        if (jh2VarA == null) {
+            xx0.c().a(g, "WorkSpec id not found!");
             return false;
         }
-        ix0 ix0VarC = ix0.c();
-        lf2VarA.toString();
-        ix0VarC.getClass();
+        xx0 xx0VarC = xx0.c();
+        jh2VarA.toString();
+        xx0VarC.getClass();
         synchronized (this.d) {
-            this.d.remove(lf2VarA);
+            this.d.remove(jh2VarA);
         }
-        kx1 kx1VarMm = this.e.mm(lf2VarA);
-        if (kx1VarMm != null) {
-            int iA = Build.VERSION.SDK_INT >= 31 ? h22.a(jobParameters) : -512;
-            v50 v50Var = this.f;
-            v50Var.getClass();
-            v50Var.ll(kx1VarMm, iA);
+        bz1 bz1VarJj = this.e.jj(jh2VarA);
+        if (bz1VarJj != null) {
+            int iA = Build.VERSION.SDK_INT >= 31 ? f42.a(jobParameters) : -512;
+            ak1 ak1Var = this.f;
+            ak1Var.getClass();
+            ak1Var.b0(bz1VarJj, iA);
         }
-        mk1 mk1Var = this.c.f;
-        String str = lf2VarA.a;
-        synchronized (mk1Var.kk) {
-            zContains = mk1Var.ii.contains(str);
+        bm1 bm1Var = this.c.f;
+        String str = jh2VarA.a;
+        synchronized (bm1Var.kk) {
+            zContains = bm1Var.ii.contains(str);
         }
         return !zContains;
     }

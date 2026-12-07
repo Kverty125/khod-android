@@ -1,281 +1,101 @@
-.class public Lcf2;
-.super Lrm1;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final Lcf2;
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final e:Landroid/view/WindowInsetsController;
+.field public final a:Landroid/widget/LinearLayout;
 
-.field public final f:Landroid/view/Window;
+.field public final b:Landroid/widget/LinearLayout;
+
+.field public final c:Landroid/widget/EditText;
+
+.field public final d:Landroid/widget/ScrollView;
+
+.field public final e:Landroid/widget/Button;
+
+.field public final f:Landroid/widget/TextView;
+
+.field public final g:Landroid/widget/LinearLayout;
+
+.field public final h:Landroid/widget/LinearLayout;
+
+.field public final ii:Landroid/widget/TextView;
+
+.field public final jj:Landroid/widget/Button;
+
+.field public final kk:Landroid/widget/TextView;
+
+.field public final ll:Landroid/view/View;
+
+.field public final mm:Landroid/widget/ImageButton;
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/Window;)V
-    .locals 1
+.method public constructor <init>(Landroid/widget/LinearLayout;Landroid/widget/LinearLayout;Landroid/widget/Button;Landroid/widget/ImageButton;Landroid/widget/EditText;Landroid/widget/ScrollView;Landroid/widget/Button;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/LinearLayout;Landroid/widget/LinearLayout;Landroid/widget/TextView;Landroid/widget/Button;Landroid/widget/TextView;Landroid/view/View;Landroid/widget/ImageButton;Landroid/widget/TextView;Landroid/widget/LinearLayout;)V
+    .locals 0
 
     .line 1
-    invoke-static {p1}, Lwt1;->kk(Landroid/view/Window;)Landroid/view/WindowInsetsController;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 6
-    .line 7
-    .line 8
-    iput-object v0, p0, Lcf2;->e:Landroid/view/WindowInsetsController;
-
-    .line 9
-    .line 10
-    iput-object p1, p0, Lcf2;->f:Landroid/view/Window;
-
-    .line 11
-    .line 12
-    return-void
-.end method
-
-
-# virtual methods
-.method public final e2(Z)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lcf2;->f:Landroid/view/Window;
-
     .line 2
     .line 3
-    if-eqz p1, :cond_1
-
     .line 4
+    iput-object p1, p0, Lcf2;->a:Landroid/widget/LinearLayout;
+
     .line 5
-    if-eqz v0, :cond_0
-
     .line 6
-    .line 7
-    invoke-virtual {v0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
+    iput-object p2, p0, Lcf2;->b:Landroid/widget/LinearLayout;
 
+    .line 7
     .line 8
+    iput-object p5, p0, Lcf2;->c:Landroid/widget/EditText;
+
     .line 9
     .line 10
-    move-result-object p1
+    iput-object p6, p0, Lcf2;->d:Landroid/widget/ScrollView;
 
     .line 11
-    invoke-virtual {p1}, Landroid/view/View;->getSystemUiVisibility()I
-
     .line 12
+    iput-object p7, p0, Lcf2;->e:Landroid/widget/Button;
+
     .line 13
     .line 14
-    move-result v0
+    iput-object p8, p0, Lcf2;->f:Landroid/widget/TextView;
 
     .line 15
-    or-int/lit8 v0, v0, 0x10
-
     .line 16
-    .line 17
-    invoke-virtual {p1, v0}, Landroid/view/View;->setSystemUiVisibility(I)V
+    iput-object p10, p0, Lcf2;->g:Landroid/widget/LinearLayout;
 
+    .line 17
     .line 18
+    iput-object p11, p0, Lcf2;->h:Landroid/widget/LinearLayout;
+
     .line 19
     .line 20
-    :cond_0
-    iget-object p0, p0, Lcf2;->e:Landroid/view/WindowInsetsController;
+    iput-object p12, p0, Lcf2;->ii:Landroid/widget/TextView;
 
     .line 21
     .line 22
-    invoke-static {p0}, Lbf2;->c(Landroid/view/WindowInsetsController;)V
+    iput-object p13, p0, Lcf2;->jj:Landroid/widget/Button;
 
     .line 23
     .line 24
-    .line 25
-    return-void
+    iput-object p14, p0, Lcf2;->kk:Landroid/widget/TextView;
 
+    .line 25
     .line 26
-    :cond_1
-    if-eqz v0, :cond_2
+    iput-object p15, p0, Lcf2;->ll:Landroid/view/View;
 
     .line 27
     .line 28
-    invoke-virtual {v0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
+    move-object/from16 p1, p16
 
     .line 29
     .line 30
+    iput-object p1, p0, Lcf2;->mm:Landroid/widget/ImageButton;
+
     .line 31
-    move-result-object p1
-
     .line 32
-    invoke-virtual {p1}, Landroid/view/View;->getSystemUiVisibility()I
-
-    .line 33
-    .line 34
-    .line 35
-    move-result v0
-
-    .line 36
-    and-int/lit8 v0, v0, -0x11
-
-    .line 37
-    .line 38
-    invoke-virtual {p1, v0}, Landroid/view/View;->setSystemUiVisibility(I)V
-
-    .line 39
-    .line 40
-    .line 41
-    :cond_2
-    iget-object p0, p0, Lcf2;->e:Landroid/view/WindowInsetsController;
-
-    .line 42
-    .line 43
-    invoke-static {p0}, Lbf2;->d(Landroid/view/WindowInsetsController;)V
-
-    .line 44
-    .line 45
-    .line 46
     return-void
-.end method
-
-.method public final e3(Z)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lcf2;->f:Landroid/view/Window;
-
-    .line 2
-    .line 3
-    if-eqz p1, :cond_1
-
-    .line 4
-    .line 5
-    if-eqz v0, :cond_0
-
-    .line 6
-    .line 7
-    invoke-virtual {v0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object p1
-
-    .line 11
-    invoke-virtual {p1}, Landroid/view/View;->getSystemUiVisibility()I
-
-    .line 12
-    .line 13
-    .line 14
-    move-result v0
-
-    .line 15
-    or-int/lit16 v0, v0, 0x2000
-
-    .line 16
-    .line 17
-    invoke-virtual {p1, v0}, Landroid/view/View;->setSystemUiVisibility(I)V
-
-    .line 18
-    .line 19
-    .line 20
-    :cond_0
-    iget-object p0, p0, Lcf2;->e:Landroid/view/WindowInsetsController;
-
-    .line 21
-    .line 22
-    invoke-static {p0}, Lwt1;->rr(Landroid/view/WindowInsetsController;)V
-
-    .line 23
-    .line 24
-    .line 25
-    return-void
-
-    .line 26
-    :cond_1
-    if-eqz v0, :cond_2
-
-    .line 27
-    .line 28
-    invoke-virtual {v0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
-
-    .line 29
-    .line 30
-    .line 31
-    move-result-object p1
-
-    .line 32
-    invoke-virtual {p1}, Landroid/view/View;->getSystemUiVisibility()I
-
-    .line 33
-    .line 34
-    .line 35
-    move-result v0
-
-    .line 36
-    and-int/lit16 v0, v0, -0x2001
-
-    .line 37
-    .line 38
-    invoke-virtual {p1, v0}, Landroid/view/View;->setSystemUiVisibility(I)V
-
-    .line 39
-    .line 40
-    .line 41
-    :cond_2
-    iget-object p0, p0, Lcf2;->e:Landroid/view/WindowInsetsController;
-
-    .line 42
-    .line 43
-    invoke-static {p0}, Lwt1;->ww(Landroid/view/WindowInsetsController;)V
-
-    .line 44
-    .line 45
-    .line 46
-    return-void
-.end method
-
-.method public rr()Z
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lcf2;->e:Landroid/view/WindowInsetsController;
-
-    .line 2
-    .line 3
-    invoke-static {v0}, Lbf2;->e(Landroid/view/WindowInsetsController;)V
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object p0, p0, Lcf2;->e:Landroid/view/WindowInsetsController;
-
-    .line 7
-    .line 8
-    invoke-static {p0}, Lbf2;->a(Landroid/view/WindowInsetsController;)I
-
-    .line 9
-    .line 10
-    .line 11
-    move-result p0
-
-    .line 12
-    and-int/lit8 p0, p0, 0x8
-
-    .line 13
-    .line 14
-    if-eqz p0, :cond_0
-
-    .line 15
-    .line 16
-    const/4 p0, 0x1
-
-    .line 17
-    return p0
-
-    .line 18
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 19
-    return p0
 .end method

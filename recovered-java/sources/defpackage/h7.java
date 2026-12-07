@@ -6,7 +6,7 @@ import android.util.AttributeSet;
 import android.view.View;
 import java.lang.reflect.Constructor;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public class h7 {
     public static final Class[] b = {Context.class, AttributeSet.class};
@@ -15,7 +15,7 @@ public class h7 {
     public static final int[] e = {R.attr.accessibilityPaneTitle};
     public static final int[] f = {R.attr.screenReaderFocusable};
     public static final String[] g = {"android.widget.", "android.view.", "android.webkit."};
-    public static final wv1 h = new wv1(0);
+    public static final nx1 h = new nx1(0);
     public final Object[] a = new Object[2];
 
     public m4 a(Context context, AttributeSet attributeSet) {
@@ -40,8 +40,8 @@ public class h7 {
 
     public final View f(Context context, String str, String str2) {
         String strConcat;
-        wv1 wv1Var = h;
-        Constructor constructor = (Constructor) wv1Var.get(str);
+        nx1 nx1Var = h;
+        Constructor constructor = (Constructor) nx1Var.get(str);
         if (constructor == null) {
             if (str2 != null) {
                 try {
@@ -53,7 +53,7 @@ public class h7 {
                 strConcat = str;
             }
             constructor = Class.forName(strConcat, false, context.getClassLoader()).asSubclass(View.class).getConstructor(b);
-            wv1Var.put(str, constructor);
+            nx1Var.put(str, constructor);
         }
         constructor.setAccessible(true);
         return (View) constructor.newInstance(this.a);

@@ -1,22 +1,14 @@
 package defpackage;
 
-import java.util.List;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class pv {
-    public final int a;
-    public final int b;
-    public final List c;
-    public final boolean d;
-    public final List e;
+    public final boolean a;
+    public final String b;
 
-    public pv(int i, int i2, List list, boolean z, List list2) {
-        this.a = i;
-        this.b = i2;
-        this.c = list;
-        this.d = z;
-        this.e = list2;
+    public pv(boolean z, String str) {
+        this.a = z;
+        this.b = str;
     }
 
     public final boolean equals(Object obj) {
@@ -27,21 +19,16 @@ public final class pv {
             return false;
         }
         pv pvVar = (pv) obj;
-        return this.a == pvVar.a && this.b == pvVar.b && this.c.equals(pvVar.c) && this.d == pvVar.d && this.e.equals(pvVar.e);
+        return this.a == pvVar.a && yq0.a(this.b, pvVar.b);
     }
 
     public final int hashCode() {
-        return this.e.hashCode() + ow1.f(in0.g(in0.d(this.b, Integer.hashCode(this.a) * 31, 31), 31, this.c), 31, this.d);
+        int iHashCode = Boolean.hashCode(this.a) * 31;
+        String str = this.b;
+        return iHashCode + (str == null ? 0 : str.hashCode());
     }
 
     public final String toString() {
-        StringBuilder sbRr = in0.rr("Shield(points=", this.a, ", maxPoints=", this.b, ", holes=");
-        sbRr.append(this.c);
-        sbRr.append(", kingHome=");
-        sbRr.append(this.d);
-        sbRr.append(", advanced=");
-        sbRr.append(this.e);
-        sbRr.append(")");
-        return sbRr.toString();
+        return "ColourComplex(weak=" + this.a + ", colour=" + this.b + ")";
     }
 }

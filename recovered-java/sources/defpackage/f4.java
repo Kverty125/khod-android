@@ -13,7 +13,7 @@ import java.util.ArrayList;
 import java.util.UUID;
 import java.util.regex.Pattern;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class f4 {
     public final File a;
@@ -29,21 +29,21 @@ public final class f4 {
         if (patternCompile.matcher(str).matches()) {
             return new AtomicFile(new File(this.a, str.concat(".txt")));
         }
-        e40.qq("Failed requirement.");
+        m40.qq("Failed requirement.");
         return null;
     }
 
     public final String b(String str) throws Exception {
         str.getClass();
-        byte[] bytes = str.getBytes(mr.a);
+        byte[] bytes = str.getBytes(xr.a);
         bytes.getClass();
         if (bytes.length > 1048576) {
-            e40.qq("Failed requirement.");
+            m40.qq("Failed requirement.");
             return null;
         }
         File file = this.a;
         if (!file.isDirectory() && !file.mkdirs()) {
-            e40.f("Check failed.");
+            m40.f("Check failed.");
             return null;
         }
         String string = UUID.randomUUID().toString();
@@ -60,26 +60,26 @@ public final class f4 {
         }
     }
 
-    public final Object c(String str, Object obj, fk0 fk0Var) {
-        Object yp1Var;
+    public final Object c(String str, Object obj, rk0 rk0Var) {
+        Object or1Var;
         File file = this.a;
         file.mkdirs();
         File file2 = new File(file, str);
         if (file2.isFile()) {
             if (file2.length() <= 8388608) {
                 try {
-                    yp1Var = fk0Var.h(new String(ng0.in(file2), mr.a));
+                    or1Var = rk0Var.h(new String(zg0.j2(file2), xr.a));
                 } catch (Throwable th) {
-                    yp1Var = new yp1(th);
+                    or1Var = new or1(th);
                 }
-                if (zp1.a(yp1Var) == null) {
-                    return yp1Var;
+                if (pr1.a(or1Var) == null) {
+                    return or1Var;
                 }
                 if (file2.length() <= 0) {
                     return obj;
                 }
                 try {
-                    ng0.an(file2, new File(file2.getParentFile(), str.concat(".corrupt")), 4);
+                    zg0.i3(file2, new File(file2.getParentFile(), str.concat(".corrupt")), 4);
                     return obj;
                 } catch (Throwable unused) {
                     return obj;
@@ -88,7 +88,7 @@ public final class f4 {
             File file3 = new File(file2.getParentFile(), str.concat(".large"));
             if (!file3.exists()) {
                 try {
-                    ng0.an(file2, file3, 6);
+                    zg0.i3(file2, file3, 6);
                 } catch (Throwable unused2) {
                 }
             }
@@ -97,7 +97,7 @@ public final class f4 {
     }
 
     public final String d() {
-        Object yp1Var;
+        Object or1Var;
         File file = this.a;
         if (!file.isFile()) {
             return null;
@@ -105,11 +105,11 @@ public final class f4 {
         try {
             byte[] fully = new AtomicFile(file).readFully();
             fully.getClass();
-            yp1Var = new String(fully, mr.a);
+            or1Var = new String(fully, xr.a);
         } catch (Throwable th) {
-            yp1Var = new yp1(th);
+            or1Var = new or1(th);
         }
-        return (String) (yp1Var instanceof yp1 ? null : yp1Var);
+        return (String) (or1Var instanceof or1 ? null : or1Var);
     }
 
     public final File e(String str, String str2) {
@@ -133,7 +133,7 @@ public final class f4 {
                     arrayList.add(file2);
                 }
             }
-            ArrayList arrayList2 = new ArrayList(py.no(arrayList, 10));
+            ArrayList arrayList2 = new ArrayList(vy.j1(arrayList, 10));
             int size = arrayList.size();
             int i2 = 0;
             while (true) {
@@ -188,7 +188,7 @@ public final class f4 {
                 jLongValue += ((z9) obj2).b;
             }
             ArrayList arrayList3 = new ArrayList();
-            for (z9 z9Var : ny.I(arrayList2, new o2((byte) 2))) {
+            for (z9 z9Var : ty.B(arrayList2, new o2((byte) 2))) {
                 if (jLongValue <= 50331648) {
                     break;
                 }
@@ -199,7 +199,7 @@ public final class f4 {
             while (i < size3) {
                 Object obj3 = arrayList3.get(i);
                 i++;
-                ng0.be(new File(file, (String) obj3));
+                zg0.j0(new File(file, (String) obj3));
             }
         }
     }
@@ -208,14 +208,14 @@ public final class f4 {
         str.getClass();
         AtomicFile atomicFileA = a(str);
         if (atomicFileA.getBaseFile().length() > 1048576) {
-            e40.qq("Failed requirement.");
+            m40.qq("Failed requirement.");
             return;
         }
         byte[] fully = atomicFileA.readFully();
         if (fully.length <= 1048576) {
             outputStream.write(fully);
         } else {
-            e40.qq("Failed requirement.");
+            m40.qq("Failed requirement.");
         }
     }
 
@@ -224,12 +224,12 @@ public final class f4 {
         file.mkdirs();
         File file2 = new File(file, str);
         File file3 = new File(file2.getParentFile(), str.concat(".tmp"));
-        byte[] bytes = str2.getBytes(mr.a);
+        byte[] bytes = str2.getBytes(xr.a);
         bytes.getClass();
         if (bytes.length > 8388608) {
-            e40.b(str.concat(" is over the size limit"));
+            m40.b(str.concat(" is over the size limit"));
         } else {
-            ng0.as(file3, bytes);
+            zg0.go(file3, bytes);
             Files.move(file3.toPath(), file2.toPath(), StandardCopyOption.REPLACE_EXISTING, StandardCopyOption.ATOMIC_MOVE);
         }
     }

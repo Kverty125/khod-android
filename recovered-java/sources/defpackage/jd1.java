@@ -1,44 +1,64 @@
 package defpackage;
 
-import android.widget.LinearLayout;
-import com.chess.assistant.home.OpeningsActivity;
-import java.io.IOException;
-import java.io.InputStream;
+import java.util.ListIterator;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class jd1 implements uj0 {
+public final /* synthetic */ class jd1 implements rk0 {
     public final /* synthetic */ byte c;
-    public final /* synthetic */ OpeningsActivity d;
+    public final /* synthetic */ od1 d;
 
-    public /* synthetic */ jd1(OpeningsActivity openingsActivity, byte b) {
+    public /* synthetic */ jd1(od1 od1Var, byte b) {
         this.c = b;
-        this.d = openingsActivity;
+        this.d = od1Var;
     }
 
-    @Override // defpackage.uj0
-    public final Object a() throws IOException {
+    /* JADX WARN: Code duplicated, block: B:22:0x0057  */
+    @Override // defpackage.rk0
+    public final Object h(Object obj) {
         byte b = this.c;
-        OpeningsActivity openingsActivity = this.d;
+        zb2 zb2Var = zb2.a;
+        Object obj2 = null;
+        od1 od1Var = this.d;
+        dc dcVar = (dc) obj;
         switch (b) {
             case 0:
-                int i = OpeningsActivity.b1;
-                LinearLayout linearLayout = new LinearLayout(openingsActivity);
-                linearLayout.setOrientation(1);
-                return linearLayout;
-            case 1:
-                int i2 = OpeningsActivity.b1;
-                InputStream inputStreamOpen = openingsActivity.getAssets().open("openings/lines.tsv");
-                inputStreamOpen.getClass();
-                return inputStreamOpen;
-            case 2:
-                int i3 = OpeningsActivity.b1;
-                InputStream inputStreamOpen2 = openingsActivity.getAssets().open("openings/transpositions.tsv");
-                inputStreamOpen2.getClass();
-                return inputStreamOpen2;
+                dcVar.getClass();
+                q8 q8Var = od1Var.b;
+                ListIterator listIterator = q8Var.listIterator(q8Var.b());
+                while (listIterator.hasPrevious()) {
+                    Object objPrevious = listIterator.previous();
+                    if (((id1) objPrevious).a) {
+                        obj2 = objPrevious;
+                        id1 id1Var = (id1) obj2;
+                        if (od1Var.c != null) {
+                            od1Var.b();
+                        }
+                        od1Var.c = id1Var;
+                        break;
+                    }
+                }
+                id1 id1Var2 = (id1) obj2;
+                if (od1Var.c != null) {
+                    od1Var.b();
+                }
+                od1Var.c = id1Var2;
+                break;
             default:
-                openingsActivity.finish();
-                return da2.a;
+                dcVar.getClass();
+                if (od1Var.c == null) {
+                    q8 q8Var2 = od1Var.b;
+                    ListIterator listIterator2 = q8Var2.listIterator(q8Var2.b());
+                    while (listIterator2.hasPrevious()) {
+                        Object objPrevious2 = listIterator2.previous();
+                        if (((id1) objPrevious2).a) {
+                            obj2 = objPrevious2;
+                            break;
+                        }
+                    }
+                }
+                break;
         }
+        return zb2Var;
     }
 }

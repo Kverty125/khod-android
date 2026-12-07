@@ -1,36 +1,14 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import android.os.SystemClock;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class l01 {
-    public final long a;
-    public final long b;
+public final /* synthetic */ class l01 extends dl0 implements gk0 {
+    public static final l01 jj = new l01(0, SystemClock.class, "elapsedRealtime", "elapsedRealtime()J", 0);
 
-    public l01(long j, long j2) {
-        this.a = j;
-        this.b = j2;
-        if (j < 0 || j2 < 0) {
-            e40.qq("Failed requirement.");
-            throw null;
-        }
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof l01)) {
-            return false;
-        }
-        l01 l01Var = (l01) obj;
-        return this.a == l01Var.a && this.b == l01Var.b;
-    }
-
-    public final int hashCode() {
-        return Long.hashCode(this.b) + (Long.hashCode(this.a) * 31);
-    }
-
-    public final String toString() {
-        return "MatchClock(lightMs=" + this.a + ", darkMs=" + this.b + ")";
+    @Override // defpackage.gk0
+    public final Object a() {
+        return Long.valueOf(SystemClock.elapsedRealtime());
     }
 }

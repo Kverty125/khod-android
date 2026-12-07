@@ -13,25 +13,26 @@ import android.view.ActionMode;
 import android.view.inputmethod.EditorInfo;
 import android.view.inputmethod.InputConnection;
 import android.widget.AutoCompleteTextView;
+import android.widget.EditText;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public class m4 extends AutoCompleteTextView {
     public static final int[] f = {R.attr.popupBackground};
     public final l1 c;
     public final v6 d;
-    public final oi1 e;
+    public final ak1 e;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public m4(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, com.aero.khod.R.attr.autoCompleteTextViewStyle);
-        t62.a(context);
-        a62.a(this, getContext());
-        rf2 rf2VarD3 = rf2.d3(com.aero.khod.R.attr.autoCompleteTextViewStyle, 0, getContext(), attributeSet, f);
-        if (((TypedArray) rf2VarD3.e).hasValue(0)) {
-            setDropDownBackgroundDrawable(rf2VarD3.zz(0));
+        p82.a(context);
+        x72.a(this, getContext());
+        ph2 ph2VarE2 = ph2.e2(com.aero.khod.R.attr.autoCompleteTextViewStyle, 0, getContext(), attributeSet, f);
+        if (((TypedArray) ph2VarE2.e).hasValue(0)) {
+            setDropDownBackgroundDrawable(ph2VarE2.a2(0));
         }
-        rf2VarD3.f0();
+        ph2VarE2.f3();
         l1 l1Var = new l1(this);
         this.c = l1Var;
         l1Var.kk(attributeSet, com.aero.khod.R.attr.autoCompleteTextViewStyle);
@@ -39,9 +40,9 @@ public class m4 extends AutoCompleteTextView {
         this.d = v6Var;
         v6Var.f(attributeSet, com.aero.khod.R.attr.autoCompleteTextViewStyle);
         v6Var.b();
-        oi1 oi1Var = new oi1(this);
-        this.e = oi1Var;
-        oi1Var.xx(attributeSet, com.aero.khod.R.attr.autoCompleteTextViewStyle);
+        ak1 ak1Var = new ak1((EditText) this);
+        this.e = ak1Var;
+        ak1Var.xx(attributeSet, com.aero.khod.R.attr.autoCompleteTextViewStyle);
         KeyListener keyListener = getKeyListener();
         if (keyListener instanceof NumberKeyListener) {
             return;
@@ -50,9 +51,9 @@ public class m4 extends AutoCompleteTextView {
         boolean zIsClickable = super.isClickable();
         boolean zIsLongClickable = super.isLongClickable();
         int inputType = super.getInputType();
-        KeyListener keyListenerTt = oi1Var.tt(keyListener);
-        if (keyListenerTt != keyListener) {
-            super.setKeyListener(keyListenerTt);
+        KeyListener keyListenerSs = ak1Var.ss(keyListener);
+        if (keyListenerSs != keyListener) {
+            super.setKeyListener(keyListenerSs);
             super.setRawInputType(inputType);
             super.setFocusable(zIsFocusable);
             super.setClickable(zIsClickable);
@@ -75,7 +76,7 @@ public class m4 extends AutoCompleteTextView {
 
     @Override // android.widget.TextView
     public ActionMode.Callback getCustomSelectionActionModeCallback() {
-        return j40.on(super.getCustomSelectionActionModeCallback());
+        return yz1.of(super.getCustomSelectionActionModeCallback());
     }
 
     public ColorStateList getSupportBackgroundTintList() {
@@ -105,8 +106,8 @@ public class m4 extends AutoCompleteTextView {
     @Override // android.widget.TextView, android.view.View
     public InputConnection onCreateInputConnection(EditorInfo editorInfo) {
         InputConnection inputConnectionOnCreateInputConnection = super.onCreateInputConnection(editorInfo);
-        aq0.b2(editorInfo, inputConnectionOnCreateInputConnection, this);
-        return this.e.a0(inputConnectionOnCreateInputConnection, editorInfo);
+        xq0.a0(editorInfo, inputConnectionOnCreateInputConnection, this);
+        return this.e.yy(inputConnectionOnCreateInputConnection, editorInfo);
     }
 
     @Override // android.view.View
@@ -147,21 +148,21 @@ public class m4 extends AutoCompleteTextView {
 
     @Override // android.widget.TextView
     public void setCustomSelectionActionModeCallback(ActionMode.Callback callback) {
-        super.setCustomSelectionActionModeCallback(j40.he(callback, this));
+        super.setCustomSelectionActionModeCallback(yz1.l(callback, this));
     }
 
     @Override // android.widget.AutoCompleteTextView
     public void setDropDownBackgroundResource(int i) {
-        setDropDownBackgroundDrawable(iq0.rr(getContext(), i));
+        setDropDownBackgroundDrawable(yq0.pp(getContext(), i));
     }
 
     public void setEmojiCompatEnabled(boolean z) {
-        this.e.c0(z);
+        this.e.a2(z);
     }
 
     @Override // android.widget.TextView
     public void setKeyListener(KeyListener keyListener) {
-        super.setKeyListener(this.e.tt(keyListener));
+        super.setKeyListener(this.e.ss(keyListener));
     }
 
     public void setSupportBackgroundTintList(ColorStateList colorStateList) {

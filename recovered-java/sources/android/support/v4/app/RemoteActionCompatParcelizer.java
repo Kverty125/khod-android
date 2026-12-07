@@ -1,16 +1,16 @@
 package android.support.v4.app;
 
 import androidx.core.app.RemoteActionCompat;
-import defpackage.yb2;
+import defpackage.td2;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class RemoteActionCompatParcelizer extends androidx.core.app.RemoteActionCompatParcelizer {
-    public static RemoteActionCompat read(yb2 yb2Var) {
-        return androidx.core.app.RemoteActionCompatParcelizer.read(yb2Var);
+    public static RemoteActionCompat read(td2 td2Var) {
+        return androidx.core.app.RemoteActionCompatParcelizer.read(td2Var);
     }
 
-    public static void write(RemoteActionCompat remoteActionCompat, yb2 yb2Var) {
-        androidx.core.app.RemoteActionCompatParcelizer.write(remoteActionCompat, yb2Var);
+    public static void write(RemoteActionCompat remoteActionCompat, td2 td2Var) {
+        androidx.core.app.RemoteActionCompatParcelizer.write(remoteActionCompat, td2Var);
     }
 }

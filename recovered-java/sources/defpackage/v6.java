@@ -19,17 +19,17 @@ import android.widget.TextView;
 import java.lang.ref.WeakReference;
 import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class v6 {
     public final TextView a;
-    public u62 b;
-    public u62 c;
-    public u62 d;
-    public u62 e;
-    public u62 f;
-    public u62 g;
-    public u62 h;
+    public q82 b;
+    public q82 c;
+    public q82 d;
+    public q82 e;
+    public q82 f;
+    public q82 g;
+    public q82 h;
     public final e7 ii;
     public int jj = 0;
     public int kk = -1;
@@ -41,7 +41,7 @@ public final class v6 {
         this.ii = new e7(textView);
     }
 
-    public static u62 c(Context context, q5 q5Var, int i) {
+    public static q82 c(Context context, q5 q5Var, int i) {
         ColorStateList colorStateListG;
         synchronized (q5Var) {
             colorStateListG = q5Var.a.g(context, i);
@@ -49,10 +49,10 @@ public final class v6 {
         if (colorStateListG == null) {
             return null;
         }
-        u62 u62Var = new u62();
-        u62Var.d = true;
-        u62Var.a = colorStateListG;
-        return u62Var;
+        q82 q82Var = new q82();
+        q82Var.d = true;
+        q82Var.a = colorStateListG;
+        return q82Var;
     }
 
     public static void h(EditorInfo editorInfo, InputConnection inputConnection, TextView textView) {
@@ -78,16 +78,16 @@ public final class v6 {
         }
         int length = text.length();
         if (i3 < 0 || i2 > length) {
-            r80.c2(editorInfo, null, 0, 0);
+            v41.d2(editorInfo, null, 0, 0);
             return;
         }
         int i4 = editorInfo.inputType & 4095;
         if (i4 == 129 || i4 == 225 || i4 == 18) {
-            r80.c2(editorInfo, null, 0, 0);
+            v41.d2(editorInfo, null, 0, 0);
             return;
         }
         if (length <= 2048) {
-            r80.c2(editorInfo, text, i3, i2);
+            v41.d2(editorInfo, text, i3, i2);
             return;
         }
         int i5 = i2 - i3;
@@ -104,22 +104,22 @@ public final class v6 {
             iMin--;
         }
         int i9 = iMin2 + i6;
-        r80.c2(editorInfo, i6 != i5 ? TextUtils.concat(text.subSequence(i8, i8 + iMin2), text.subSequence(i2, iMin + i2)) : text.subSequence(i8, i9 + iMin + i8), iMin2, i9);
+        v41.d2(editorInfo, i6 != i5 ? TextUtils.concat(text.subSequence(i8, i8 + iMin2), text.subSequence(i2, iMin + i2)) : text.subSequence(i8, i9 + iMin + i8), iMin2, i9);
     }
 
-    public final void a(Drawable drawable, u62 u62Var) {
-        if (drawable == null || u62Var == null) {
+    public final void a(Drawable drawable, q82 q82Var) {
+        if (drawable == null || q82Var == null) {
             return;
         }
         int[] drawableState = this.a.getDrawableState();
         PorterDuff.Mode mode = q5.b;
-        qp1.ii(drawable, u62Var, drawableState);
+        gr1.ii(drawable, q82Var, drawableState);
     }
 
     public final void b() {
-        u62 u62Var = this.b;
+        q82 q82Var = this.b;
         TextView textView = this.a;
-        if (u62Var != null || this.c != null || this.d != null || this.e != null) {
+        if (q82Var != null || this.c != null || this.d != null || this.e != null) {
             Drawable[] compoundDrawables = textView.getCompoundDrawables();
             a(compoundDrawables[0], this.b);
             a(compoundDrawables[1], this.c);
@@ -135,17 +135,17 @@ public final class v6 {
     }
 
     public final ColorStateList d() {
-        u62 u62Var = this.h;
-        if (u62Var != null) {
-            return u62Var.a;
+        q82 q82Var = this.h;
+        if (q82Var != null) {
+            return q82Var.a;
         }
         return null;
     }
 
     public final PorterDuff.Mode e() {
-        u62 u62Var = this.h;
-        if (u62Var != null) {
-            return u62Var.b;
+        q82 q82Var = this.h;
+        if (q82Var != null) {
+            return q82Var.b;
         }
         return null;
     }
@@ -172,10 +172,10 @@ public final class v6 {
         TextView textView = this.a;
         Context context = textView.getContext();
         q5 q5VarA = q5.a();
-        int[] iArr = nm1.h;
-        rf2 rf2VarD3 = rf2.d3(i, 0, context, attributeSet, iArr);
-        qc2.nn(textView, textView.getContext(), iArr, attributeSet, (TypedArray) rf2VarD3.e, i);
-        TypedArray typedArray = (TypedArray) rf2VarD3.e;
+        int[] iArr = do1.h;
+        ph2 ph2VarE2 = ph2.e2(i, 0, context, attributeSet, iArr);
+        le2.nn(textView, textView.getContext(), iArr, attributeSet, (TypedArray) ph2VarE2.e, i);
+        TypedArray typedArray = (TypedArray) ph2VarE2.e;
         int resourceId3 = typedArray.getResourceId(0, -1);
         if (typedArray.hasValue(3)) {
             this.b = c(context, q5VarA, typedArray.getResourceId(3, 0));
@@ -195,12 +195,12 @@ public final class v6 {
         if (typedArray.hasValue(6)) {
             this.g = c(context, q5VarA, typedArray.getResourceId(6, 0));
         }
-        rf2VarD3.f0();
+        ph2VarE2.f3();
         boolean z3 = textView.getTransformationMethod() instanceof PasswordTransformationMethod;
-        int[] iArr2 = nm1.ww;
+        int[] iArr2 = do1.ww;
         if (resourceId3 != -1) {
             TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(resourceId3, iArr2);
-            rf2 rf2Var = new rf2(context, typedArrayObtainStyledAttributes);
+            ph2 ph2Var = new ph2(context, typedArrayObtainStyledAttributes);
             if (z3 || !typedArrayObtainStyledAttributes.hasValue(14)) {
                 z = false;
                 z2 = false;
@@ -208,10 +208,10 @@ public final class v6 {
                 z2 = typedArrayObtainStyledAttributes.getBoolean(14, false);
                 z = true;
             }
-            nn(context, rf2Var);
+            nn(context, ph2Var);
             string2 = typedArrayObtainStyledAttributes.hasValue(15) ? typedArrayObtainStyledAttributes.getString(15) : null;
             string = typedArrayObtainStyledAttributes.hasValue(13) ? typedArrayObtainStyledAttributes.getString(13) : null;
-            rf2Var.f0();
+            ph2Var.f3();
         } else {
             z = false;
             z2 = false;
@@ -219,7 +219,7 @@ public final class v6 {
             string2 = null;
         }
         TypedArray typedArrayObtainStyledAttributes2 = context.obtainStyledAttributes(attributeSet, iArr2, i, 0);
-        rf2 rf2Var2 = new rf2(context, typedArrayObtainStyledAttributes2);
+        ph2 ph2Var2 = new ph2(context, typedArrayObtainStyledAttributes2);
         if (!z3 && typedArrayObtainStyledAttributes2.hasValue(14)) {
             z2 = typedArrayObtainStyledAttributes2.getBoolean(14, false);
             z = true;
@@ -234,8 +234,8 @@ public final class v6 {
         if (Build.VERSION.SDK_INT >= 28 && typedArrayObtainStyledAttributes2.hasValue(0) && typedArrayObtainStyledAttributes2.getDimensionPixelSize(0, -1) == 0) {
             textView.setTextSize(0, 0.0f);
         }
-        nn(context, rf2Var2);
-        rf2Var2.f0();
+        nn(context, ph2Var2);
+        ph2Var2.f3();
         if (!z3 && z) {
             textView.setAllCaps(z4);
         }
@@ -255,10 +255,10 @@ public final class v6 {
         }
         e7 e7Var = this.ii;
         Context context2 = e7Var.jj;
-        int[] iArr3 = nm1.ii;
+        int[] iArr3 = do1.ii;
         TypedArray typedArrayObtainStyledAttributes3 = context2.obtainStyledAttributes(attributeSet, iArr3, i, 0);
         TextView textView2 = e7Var.ii;
-        qc2.nn(textView2, textView2.getContext(), iArr3, attributeSet, typedArrayObtainStyledAttributes3, i);
+        le2.nn(textView2, textView2.getContext(), iArr3, attributeSet, typedArrayObtainStyledAttributes3, i);
         if (typedArrayObtainStyledAttributes3.hasValue(5)) {
             e7Var.a = typedArrayObtainStyledAttributes3.getInt(5, 0);
         }
@@ -300,7 +300,7 @@ public final class v6 {
             }
             e7Var.g();
         }
-        if (ld2.c && e7Var.a != 0) {
+        if (ff2.c && e7Var.a != 0) {
             int[] iArr5 = e7Var.f;
             if (iArr5.length > 0) {
                 if (t6.a(textView) != -1.0f) {
@@ -367,13 +367,13 @@ public final class v6 {
             }
         }
         if (typedArrayObtainStyledAttributes4.hasValue(11)) {
-            if (!typedArrayObtainStyledAttributes4.hasValue(11) || (resourceId = typedArrayObtainStyledAttributes4.getResourceId(11, 0)) == 0 || (colorStateList = r80.rr(context, resourceId)) == null) {
+            if (!typedArrayObtainStyledAttributes4.hasValue(11) || (resourceId = typedArrayObtainStyledAttributes4.getResourceId(11, 0)) == 0 || (colorStateList = v41.uu(context, resourceId)) == null) {
                 colorStateList = typedArrayObtainStyledAttributes4.getColorStateList(11);
             }
             textView.setCompoundDrawableTintList(colorStateList);
         }
         if (typedArrayObtainStyledAttributes4.hasValue(12)) {
-            textView.setCompoundDrawableTintMode(y80.c(typedArrayObtainStyledAttributes4.getInt(12, -1), null));
+            textView.setCompoundDrawableTintMode(f90.c(typedArrayObtainStyledAttributes4.getInt(12, -1), null));
         }
         int dimensionPixelSize2 = typedArrayObtainStyledAttributes4.getDimensionPixelSize(15, -1);
         int dimensionPixelSize3 = typedArrayObtainStyledAttributes4.getDimensionPixelSize(18, -1);
@@ -388,18 +388,18 @@ public final class v6 {
             }
             typedArrayObtainStyledAttributes4.recycle();
             if (dimensionPixelSize2 != -1) {
-                j40.i2(textView, dimensionPixelSize2);
+                yz1.i1(textView, dimensionPixelSize2);
             }
             if (dimensionPixelSize3 != -1) {
-                j40.i3(textView, dimensionPixelSize3);
+                yz1.i2(textView, dimensionPixelSize3);
             }
             if (dimensionPixelSize != -1.0f) {
                 if (i2 == -1) {
-                    j40.j0(textView, (int) dimensionPixelSize);
+                    yz1.i3(textView, (int) dimensionPixelSize);
                 } else if (Build.VERSION.SDK_INT >= 34) {
                     f2.ii(textView, i2, dimensionPixelSize);
                 } else {
-                    j40.j0(textView, Math.round(TypedValue.applyDimension(i2, dimensionPixelSize, textView.getResources().getDisplayMetrics())));
+                    yz1.i3(textView, Math.round(TypedValue.applyDimension(i2, dimensionPixelSize, textView.getResources().getDisplayMetrics())));
                 }
             }
         }
@@ -407,26 +407,26 @@ public final class v6 {
         i2 = -1;
         typedArrayObtainStyledAttributes4.recycle();
         if (dimensionPixelSize2 != -1) {
-            j40.i2(textView, dimensionPixelSize2);
+            yz1.i1(textView, dimensionPixelSize2);
         }
         if (dimensionPixelSize3 != -1) {
-            j40.i3(textView, dimensionPixelSize3);
+            yz1.i2(textView, dimensionPixelSize3);
         }
         if (dimensionPixelSize != -1.0f) {
             if (i2 == -1) {
-                j40.j0(textView, (int) dimensionPixelSize);
+                yz1.i3(textView, (int) dimensionPixelSize);
             } else if (Build.VERSION.SDK_INT >= 34) {
                 f2.ii(textView, i2, dimensionPixelSize);
             } else {
-                j40.j0(textView, Math.round(TypedValue.applyDimension(i2, dimensionPixelSize, textView.getResources().getDisplayMetrics())));
+                yz1.i3(textView, Math.round(TypedValue.applyDimension(i2, dimensionPixelSize, textView.getResources().getDisplayMetrics())));
             }
         }
     }
 
     public final void g(Context context, int i) {
         String string;
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(i, nm1.ww);
-        rf2 rf2Var = new rf2(context, typedArrayObtainStyledAttributes);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(i, do1.ww);
+        ph2 ph2Var = new ph2(context, typedArrayObtainStyledAttributes);
         boolean zHasValue = typedArrayObtainStyledAttributes.hasValue(14);
         TextView textView = this.a;
         if (zHasValue) {
@@ -435,11 +435,11 @@ public final class v6 {
         if (typedArrayObtainStyledAttributes.hasValue(0) && typedArrayObtainStyledAttributes.getDimensionPixelSize(0, -1) == 0) {
             textView.setTextSize(0, 0.0f);
         }
-        nn(context, rf2Var);
+        nn(context, ph2Var);
         if (typedArrayObtainStyledAttributes.hasValue(13) && (string = typedArrayObtainStyledAttributes.getString(13)) != null) {
             t6.d(textView, string);
         }
-        rf2Var.f0();
+        ph2Var.f3();
         Typeface typeface = this.ll;
         if (typeface != null) {
             textView.setTypeface(typeface, this.jj);
@@ -497,7 +497,7 @@ public final class v6 {
                 return;
             }
             if (i != 1) {
-                e40.qq(in0.nn("Unknown auto-size text type: ", i));
+                m40.qq(uj0.nn("Unknown auto-size text type: ", i));
                 return;
             }
             DisplayMetrics displayMetrics = e7Var.jj.getResources().getDisplayMetrics();
@@ -509,43 +509,43 @@ public final class v6 {
     }
 
     public final void ll(ColorStateList colorStateList) {
-        u62 u62Var = this.h;
-        if (u62Var == null) {
-            u62Var = new u62();
-            this.h = u62Var;
+        q82 q82Var = this.h;
+        if (q82Var == null) {
+            q82Var = new q82();
+            this.h = q82Var;
         }
-        u62 u62Var2 = u62Var;
-        u62Var.a = colorStateList;
-        u62Var.d = colorStateList != null;
-        this.b = u62Var2;
-        this.c = u62Var2;
-        this.d = u62Var2;
-        this.e = u62Var2;
-        this.f = u62Var2;
-        this.g = u62Var2;
+        q82 q82Var2 = q82Var;
+        q82Var.a = colorStateList;
+        q82Var.d = colorStateList != null;
+        this.b = q82Var2;
+        this.c = q82Var2;
+        this.d = q82Var2;
+        this.e = q82Var2;
+        this.f = q82Var2;
+        this.g = q82Var2;
     }
 
     public final void mm(PorterDuff.Mode mode) {
-        u62 u62Var = this.h;
-        if (u62Var == null) {
-            u62Var = new u62();
-            this.h = u62Var;
+        q82 q82Var = this.h;
+        if (q82Var == null) {
+            q82Var = new q82();
+            this.h = q82Var;
         }
-        u62 u62Var2 = u62Var;
-        u62Var.b = mode;
-        u62Var.c = mode != null;
-        this.b = u62Var2;
-        this.c = u62Var2;
-        this.d = u62Var2;
-        this.e = u62Var2;
-        this.f = u62Var2;
-        this.g = u62Var2;
+        q82 q82Var2 = q82Var;
+        q82Var.b = mode;
+        q82Var.c = mode != null;
+        this.b = q82Var2;
+        this.c = q82Var2;
+        this.d = q82Var2;
+        this.e = q82Var2;
+        this.f = q82Var2;
+        this.g = q82Var2;
     }
 
-    public final void nn(Context context, rf2 rf2Var) {
+    public final void nn(Context context, ph2 ph2Var) {
         String string;
         int i = this.jj;
-        TypedArray typedArray = (TypedArray) rf2Var.e;
+        TypedArray typedArray = (TypedArray) ph2Var.e;
         this.jj = typedArray.getInt(2, i);
         int i2 = Build.VERSION.SDK_INT;
         if (i2 >= 28) {
@@ -581,12 +581,12 @@ public final class v6 {
         int i7 = this.jj;
         if (!context.isRestricted()) {
             try {
-                Typeface typefaceA1 = rf2Var.a1(i5, this.jj, new q6(this, i6, i7, new WeakReference(this.a)));
-                if (typefaceA1 != null) {
+                Typeface typefaceB0 = ph2Var.b0(i5, this.jj, new q6(this, i6, i7, new WeakReference(this.a)));
+                if (typefaceB0 != null) {
                     if (i2 < 28 || this.kk == -1) {
-                        this.ll = typefaceA1;
+                        this.ll = typefaceB0;
                     } else {
-                        this.ll = u6.a(Typeface.create(typefaceA1, 0), this.kk, (this.jj & 2) != 0);
+                        this.ll = u6.a(Typeface.create(typefaceB0, 0), this.kk, (this.jj & 2) != 0);
                     }
                 }
                 this.mm = this.ll == null;

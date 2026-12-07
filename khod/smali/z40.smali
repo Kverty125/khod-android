@@ -1,317 +1,274 @@
 .class public final Lz40;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Lqt0;
+.super Landroid/animation/AnimatorListenerAdapter;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final synthetic c:B
+.field public final synthetic a:B
 
-.field public final d:Ljava/lang/Object;
+.field public final synthetic b:Lvp1;
 
-.field public final e:Ljava/lang/Object;
+.field public final synthetic c:Landroid/view/ViewGroup;
+
+.field public final synthetic d:Landroid/view/ViewPropertyAnimator;
+
+.field public final synthetic e:Le50;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/Object;)V
-    .locals 2
+.method public constructor <init>(Le50;Lvp1;Landroid/view/ViewGroup;Landroid/view/ViewPropertyAnimator;)V
+    .locals 1
 
-    .line 1
-    const/4 v0, 0x2
+    const/4 v0, 0x1
 
-    .line 2
-    iput-byte v0, p0, Lz40;->c:B
-
-    .line 3
-    .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 5
-    .line 6
-    .line 7
-    iput-object p1, p0, Lz40;->d:Ljava/lang/Object;
-
-    .line 8
-    .line 9
-    sget-object v0, Lcx;->c:Lcx;
-
-    .line 10
-    .line 11
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object p1
-
-    .line 15
-    iget-object v1, v0, Lcx;->a:Ljava/util/HashMap;
+    iput-byte v0, p0, Lz40;->a:B
 
     .line 16
-    .line 17
-    invoke-virtual {v1, p1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    iput-object p1, p0, Lz40;->e:Le50;
 
-    .line 18
-    .line 19
-    .line 20
-    move-result-object v1
+    iput-object p2, p0, Lz40;->b:Lvp1;
 
-    .line 21
-    check-cast v1, Lax;
+    iput-object p3, p0, Lz40;->c:Landroid/view/ViewGroup;
 
-    .line 22
-    .line 23
-    if-nez v1, :cond_0
+    iput-object p4, p0, Lz40;->d:Landroid/view/ViewPropertyAnimator;
 
-    .line 24
-    .line 25
-    const/4 v1, 0x0
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
 
-    .line 26
-    invoke-virtual {v0, p1, v1}, Lcx;->a(Ljava/lang/Class;[Ljava/lang/reflect/Method;)Lax;
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-object v1
-
-    .line 30
-    :cond_0
-    iput-object v1, p0, Lz40;->e:Ljava/lang/Object;
-
-    .line 31
-    .line 32
     return-void
 .end method
 
-.method public synthetic constructor <init>(Ljava/lang/Object;Ljava/lang/Object;B)V
-    .locals 0
+.method public constructor <init>(Le50;Lvp1;Landroid/view/ViewPropertyAnimator;Landroid/view/ViewGroup;)V
+    .locals 1
 
-    .line 33
-    iput-byte p3, p0, Lz40;->c:B
+    .line 1
+    const/4 v0, 0x0
 
-    iput-object p1, p0, Lz40;->d:Ljava/lang/Object;
+    .line 2
+    iput-byte v0, p0, Lz40;->a:B
 
-    iput-object p2, p0, Lz40;->e:Ljava/lang/Object;
+    .line 3
+    .line 4
+    iput-object p1, p0, Lz40;->e:Le50;
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .line 5
+    .line 6
+    iput-object p2, p0, Lz40;->b:Lvp1;
 
+    .line 7
+    .line 8
+    iput-object p3, p0, Lz40;->d:Landroid/view/ViewPropertyAnimator;
+
+    .line 9
+    .line 10
+    iput-object p4, p0, Lz40;->c:Landroid/view/ViewGroup;
+
+    .line 11
+    .line 12
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+
+    .line 13
+    .line 14
+    .line 15
     return-void
 .end method
 
 
 # virtual methods
-.method public final g(Ltt0;Llt0;)V
-    .locals 3
+.method public final onAnimationCancel(Landroid/animation/Animator;)V
+    .locals 1
 
     .line 1
-    iget-byte v0, p0, Lz40;->c:B
+    iget-byte v0, p0, Lz40;->a:B
 
     .line 2
     .line 3
-    iget-object v1, p0, Lz40;->d:Ljava/lang/Object;
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    iget-object v2, p0, Lz40;->e:Ljava/lang/Object;
-
     .line 6
-    .line 7
-    packed-switch v0, :pswitch_data_0
+    invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationCancel(Landroid/animation/Animator;)V
 
+    .line 7
     .line 8
     .line 9
+    return-void
+
     .line 10
-    check-cast v2, Lax;
+    :pswitch_0
+    iget-object p0, p0, Lz40;->c:Landroid/view/ViewGroup;
 
     .line 11
     .line 12
-    iget-object p0, v2, Lax;->a:Ljava/util/HashMap;
+    const/high16 p1, 0x3f800000    # 1.0f
 
     .line 13
     .line 14
-    invoke-virtual {p0, p2}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
 
     .line 15
     .line 16
     .line 17
-    move-result-object v0
+    return-void
 
     .line 18
-    check-cast v0, Ljava/util/List;
+    nop
 
     .line 19
-    .line 20
-    invoke-static {v0, p1, p2, v1}, Lax;->a(Ljava/util/List;Ltt0;Llt0;Ljava/lang/Object;)V
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_0
+    .end packed-switch
+.end method
 
+.method public final onAnimationEnd(Landroid/animation/Animator;)V
+    .locals 4
+
+    .line 1
+    iget-byte p1, p0, Lz40;->a:B
+
+    .line 2
+    .line 3
+    iget-object v0, p0, Lz40;->b:Lvp1;
+
+    .line 4
+    .line 5
+    iget-object v1, p0, Lz40;->e:Le50;
+
+    .line 6
+    .line 7
+    const/4 v2, 0x0
+
+    .line 8
+    iget-object v3, p0, Lz40;->d:Landroid/view/ViewPropertyAnimator;
+
+    .line 9
+    .line 10
+    packed-switch p1, :pswitch_data_0
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-virtual {v3, v2}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
+
+    .line 14
+    .line 15
+    .line 16
+    invoke-virtual {v1, v0}, Lfp1;->c(Lvp1;)V
+
+    .line 17
+    .line 18
+    .line 19
+    iget-object p0, v1, Le50;->oo:Ljava/util/ArrayList;
+
+    .line 20
     .line 21
+    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
+
     .line 22
     .line 23
-    sget-object v0, Llt0;->ON_ANY:Llt0;
-
     .line 24
-    .line 25
-    invoke-virtual {p0, v0}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1}, Le50;->ii()V
 
+    .line 25
     .line 26
     .line 27
+    return-void
+
     .line 28
-    move-result-object p0
+    :pswitch_0
+    invoke-virtual {v3, v2}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
 
     .line 29
-    check-cast p0, Ljava/util/List;
-
     .line 30
     .line 31
-    invoke-static {p0, p1, p2, v1}, Lax;->a(Ljava/util/List;Ltt0;Llt0;Ljava/lang/Object;)V
+    iget-object p0, p0, Lz40;->c:Landroid/view/ViewGroup;
 
     .line 32
     .line 33
-    .line 34
-    return-void
+    const/high16 p1, 0x3f800000    # 1.0f
 
+    .line 34
     .line 35
-    :pswitch_0
-    sget-object p1, Llt0;->ON_START:Llt0;
+    invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
 
     .line 36
     .line 37
-    if-ne p2, p1, :cond_0
-
     .line 38
-    .line 39
-    check-cast v1, Lvt0;
+    invoke-virtual {v1, v0}, Lfp1;->c(Lvp1;)V
 
+    .line 39
     .line 40
     .line 41
-    invoke-virtual {v1, p0}, Lvt0;->f(Lst0;)V
+    iget-object p0, v1, Le50;->qq:Ljava/util/ArrayList;
 
     .line 42
     .line 43
-    .line 44
-    check-cast v2, Lr4;
+    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
 
+    .line 44
     .line 45
     .line 46
-    invoke-virtual {v2}, Lr4;->f()V
+    invoke-virtual {v1}, Le50;->ii()V
 
     .line 47
     .line 48
     .line 49
-    :cond_0
     return-void
 
     .line 50
-    :pswitch_1
-    check-cast v1, Lx40;
+    nop
 
     .line 51
-    .line 52
-    sget-object p0, Ly40;->a:[I
-
-    .line 53
-    .line 54
-    invoke-virtual {p2}, Ljava/lang/Enum;->ordinal()I
-
-    .line 55
-    .line 56
-    .line 57
-    move-result v0
-
-    .line 58
-    aget p0, p0, v0
-
-    .line 59
-    .line 60
-    const/4 v0, 0x3
-
-    .line 61
-    if-eq p0, v0, :cond_3
-
-    .line 62
-    .line 63
-    const/4 v0, 0x4
-
-    .line 64
-    if-eq p0, v0, :cond_2
-
-    .line 65
-    .line 66
-    const/4 v0, 0x6
-
-    .line 67
-    if-eq p0, v0, :cond_1
-
-    .line 68
-    .line 69
-    const/4 v0, 0x7
-
-    .line 70
-    if-ne p0, v0, :cond_4
-
-    .line 71
-    .line 72
-    const-string p0, "ON_ANY must not been send by anybody"
-
-    .line 73
-    .line 74
-    invoke-static {p0}, Le40;->qq(Ljava/lang/String;)V
-
-    .line 75
-    .line 76
-    .line 77
-    goto :goto_1
-
-    .line 78
-    :cond_1
-    invoke-interface {v1, p1}, Lx40;->e(Ltt0;)V
-
-    .line 79
-    .line 80
-    .line 81
-    goto :goto_0
-
-    .line 82
-    :cond_2
-    invoke-interface {v1, p1}, Lx40;->a(Ltt0;)V
-
-    .line 83
-    .line 84
-    .line 85
-    goto :goto_0
-
-    .line 86
-    :cond_3
-    invoke-interface {v1, p1}, Lx40;->f(Ltt0;)V
-
-    .line 87
-    .line 88
-    .line 89
-    :cond_4
-    :goto_0
-    check-cast v2, Lqt0;
-
-    .line 90
-    .line 91
-    if-eqz v2, :cond_5
-
-    .line 92
-    .line 93
-    invoke-interface {v2, p1, p2}, Lqt0;->g(Ltt0;Llt0;)V
-
-    .line 94
-    .line 95
-    .line 96
-    :cond_5
-    :goto_1
-    return-void
-
-    .line 97
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final onAnimationStart(Landroid/animation/Animator;)V
+    .locals 0
+
+    .line 1
+    iget-byte p1, p0, Lz40;->a:B
+
+    .line 2
+    .line 3
+    packed-switch p1, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object p0, p0, Lz40;->e:Le50;
+
+    .line 7
+    .line 8
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
+
+    .line 12
+    :pswitch_0
+    iget-object p0, p0, Lz40;->e:Le50;
+
+    .line 13
+    .line 14
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 15
+    .line 16
+    .line 17
+    return-void
+
+    .line 18
+    nop
+
+    .line 19
+    :pswitch_data_0
+    .packed-switch 0x0
         :pswitch_0
     .end packed-switch
 .end method

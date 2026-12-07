@@ -1,46 +1,56 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import android.view.View;
+import android.widget.TextView;
+import com.chess.assistant.CaptureService;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class op implements Runnable {
-    public final /* synthetic */ byte c;
+public final /* synthetic */ class op implements rk0 {
+    public final /* synthetic */ byte c = 0;
     public final /* synthetic */ int d;
     public final /* synthetic */ Object e;
+    public final /* synthetic */ Object f;
+    public final /* synthetic */ Object g;
 
-    public /* synthetic */ op(int i, hf1 hf1Var) {
-        this.c = (byte) 2;
+    public /* synthetic */ op(vk0 vk0Var, int i, TextView textView, gk0 gk0Var) {
+        this.e = vk0Var;
         this.d = i;
-        this.e = hf1Var;
+        this.f = textView;
+        this.g = gk0Var;
     }
 
-    /*  JADX ERROR: JadxRuntimeException in pass: IfRegionVisitor
-        jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r2v9 java.lang.Object, still in use, count: 2, list:
-          (r2v9 java.lang.Object) from 0x00cd: PHI (r2 I:??) = (r2v6 java.lang.Object), (r2v9 java.lang.Object) binds: [B:40:0x00cc, B:72:0x00cd] A[DONT_GENERATE, DONT_INLINE]
-          (r2v9 java.lang.Object) from 0x00bd: CHECK_CAST (android.speech.tts.Voice) (r2v9 java.lang.Object)
-        	at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
-        	at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
-        	at jadx.core.utils.InsnRemover.unbindInsn(InsnRemover.java:93)
-        	at jadx.core.dex.visitors.regions.TernaryMod.makeTernaryInsn(TernaryMod.java:132)
-        	at jadx.core.dex.visitors.regions.TernaryMod.processRegion(TernaryMod.java:67)
-        	at jadx.core.dex.visitors.regions.TernaryMod.enterRegion(TernaryMod.java:50)
-        	at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverseInternal(DepthRegionTraversal.java:96)
-        	at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverse(DepthRegionTraversal.java:27)
-        	at jadx.core.dex.visitors.regions.TernaryMod.process(TernaryMod.java:36)
-        	at jadx.core.dex.visitors.regions.IfRegionVisitor.process(IfRegionVisitor.java:44)
-        	at jadx.core.dex.visitors.regions.IfRegionVisitor.visit(IfRegionVisitor.java:30)
-        */
-    @Override // java.lang.Runnable
-    public final void run() {
-        /*
-            Method dump skipped, instruction units count: 322
-            To view this dump add '--comments-level debug' option
-        */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.op.run():void");
+    @Override // defpackage.rk0
+    public final Object h(Object obj) {
+        switch (this.c) {
+            case 0:
+                CaptureService captureService = (CaptureService) this.e;
+                mq mqVar = (mq) this.f;
+                int i = this.d;
+                String str = (String) this.g;
+                i22 i22Var = (i22) obj;
+                boolean z = CaptureService.M5;
+                i22Var.getClass();
+                captureService.S0(new qk(captureService, mqVar, i22Var, i, str));
+                break;
+            default:
+                vk0 vk0Var = (vk0) this.e;
+                int i2 = this.d;
+                TextView textView = (TextView) this.f;
+                gk0 gk0Var = (gk0) this.g;
+                View view = (View) obj;
+                view.getClass();
+                vk0Var.g(Integer.valueOf(i2), view);
+                textView.setText((CharSequence) gk0Var.a());
+                break;
+        }
+        return zb2.a;
     }
 
-    public /* synthetic */ op(Object obj, int i, byte b) {
-        this.c = b;
-        this.e = obj;
+    public /* synthetic */ op(CaptureService captureService, mq mqVar, int i, String str) {
+        this.e = captureService;
+        this.f = mqVar;
         this.d = i;
+        this.g = str;
     }
 }

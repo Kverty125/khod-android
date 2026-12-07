@@ -1,122 +1,32 @@
 .class public abstract Lhe2;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-
-# instance fields
-.field public final a:I
-
-.field public b:F
-
-.field public final c:Landroid/view/animation/Interpolator;
-
-.field public final d:S
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # direct methods
-.method public constructor <init>(ILandroid/view/animation/Interpolator;J)V
+.method public static a(Landroid/view/View;)Landroid/view/View$AccessibilityDelegate;
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {p0}, Landroid/view/View;->getAccessibilityDelegate()Landroid/view/View$AccessibilityDelegate;
 
     .line 2
     .line 3
     .line 4
-    iput p1, p0, Lhe2;->a:I
+    move-result-object p0
 
     .line 5
-    .line 6
-    iput-object p2, p0, Lhe2;->c:Landroid/view/animation/Interpolator;
-
-    .line 7
-    .line 8
-    long-to-int p1, p3
-
-    .line 9
-    iput-short p1, p0, Lhe2;->d:S
-
-    .line 10
-    .line 11
-    return-void
+    return-object p0
 .end method
 
-
-# virtual methods
-.method public a()F
+.method public static b(Landroid/view/View;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;II)V
     .locals 0
 
     .line 1
-    const/high16 p0, 0x3f800000    # 1.0f
+    invoke-virtual/range {p0 .. p6}, Landroid/view/View;->saveAttributeDataForStyleable(Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;II)V
 
     .line 2
     .line 3
-    return p0
-.end method
-
-.method public b()J
-    .locals 2
-
-    .line 1
-    iget-short p0, p0, Lhe2;->d:S
-
-    .line 2
-    .line 3
-    int-to-long v0, p0
-
     .line 4
-    return-wide v0
-.end method
-
-.method public c()F
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lhe2;->b:F
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lhe2;->c:Landroid/view/animation/Interpolator;
-
-    .line 4
-    .line 5
-    if-eqz p0, :cond_0
-
-    .line 6
-    .line 7
-    invoke-interface {p0, v0}, Landroid/animation/TimeInterpolator;->getInterpolation(F)F
-
-    .line 8
-    .line 9
-    .line 10
-    move-result p0
-
-    .line 11
-    return p0
-
-    .line 12
-    :cond_0
-    return v0
-.end method
-
-.method public d()I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lhe2;->a:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public e(F)V
-    .locals 0
-
-    .line 1
-    iput p1, p0, Lhe2;->b:F
-
-    .line 2
-    .line 3
     return-void
 .end method

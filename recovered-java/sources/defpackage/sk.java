@@ -1,38 +1,43 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import android.os.SystemClock;
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class sk {
-    public static final sk c;
-    public static final sk d;
-    public static final sk e;
-    public static final sk f;
-    public static final sk g;
-    public static final /* synthetic */ sk[] h;
+    public final int a;
+    public final v10 b;
+    public final xi c;
+    public final List d;
+    public tk e;
+    public boolean f;
+    public boolean g;
+    public boolean h;
+    public boolean ii;
+    public boolean jj;
+    public boolean kk;
+    public int ll;
+    public int mm;
+    public final long nn;
+    public boolean oo;
+    public String pp;
+    public boolean qq;
+    public String rr;
+    public volatile long ss;
 
-    static {
-        sk skVar = new sk("READ", 0);
-        c = skVar;
-        sk skVar2 = new sk("TAPPED", 1);
-        d = skVar2;
-        sk skVar3 = new sk("DEDUCED", 2);
-        e = skVar3;
-        sk skVar4 = new sk("INHERITED", 3);
-        f = skVar4;
-        sk skVar5 = new sk("CORRECTED", 4);
-        g = skVar5;
-        sk[] skVarArr = {skVar, skVar2, skVar3, skVar4, skVar5};
-        h = skVarArr;
-        oy.ll(skVarArr);
-    }
-
-    public static sk valueOf(String str) {
-        return (sk) Enum.valueOf(sk.class, str);
-    }
-
-    public static sk[] values() {
-        return (sk[]) h.clone();
+    public sk(int i, v10 v10Var, xi xiVar, List list, tk tkVar) {
+        v10Var.getClass();
+        xiVar.getClass();
+        list.getClass();
+        tkVar.getClass();
+        this.a = i;
+        this.b = v10Var;
+        this.c = xiVar;
+        this.d = list;
+        this.e = tkVar;
+        this.nn = SystemClock.elapsedRealtime();
+        this.rr = "left";
+        this.ss = SystemClock.elapsedRealtime();
     }
 }

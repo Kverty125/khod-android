@@ -2,36 +2,44 @@ package defpackage;
 
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class i42 {
     public final String a;
-    public final vg b;
-    public final vg c;
-    public final t31 d;
+    public final String b;
+    public final String c;
+    public final List d;
     public final List e;
-    public final nv1 f;
-    public final nv1 g;
-    public final ng1 h;
-    public final boolean ii;
-    public final boolean jj;
 
-    public i42(String str, vg vgVar, vg vgVar2, t31 t31Var, List list) {
-        str.getClass();
+    public i42(String str, String str2, String str3, List list, List list2) {
+        list.getClass();
+        list2.getClass();
         this.a = str;
-        this.b = vgVar;
-        this.c = vgVar2;
-        this.d = t31Var;
-        this.e = list;
-        nv1 nv1Var = vgVar.jj;
-        nv1Var.getClass();
-        this.f = nv1Var;
-        this.g = nv1Var.a();
-        ng1 ng1Var = vgVar.kk(t31Var.a).d;
-        ng1Var.getClass();
-        this.h = ng1Var;
-        qo1 qo1Var = dh.a;
-        this.ii = dh.mm(vgVar, t31Var);
-        this.jj = vgVar.qq();
+        this.b = str2;
+        this.c = str3;
+        this.d = list;
+        this.e = list2;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof i42)) {
+            return false;
+        }
+        i42 i42Var = (i42) obj;
+        if (this.a.equals(i42Var.a) && this.b.equals(i42Var.b) && this.c.equals(i42Var.c) && yq0.a(this.d, i42Var.d)) {
+            return yq0.a(this.e, i42Var.e);
+        }
+        return false;
+    }
+
+    public final int hashCode() {
+        return this.e.hashCode() + uj0.g(uj0.f(uj0.f(this.a.hashCode() * 31, 31, this.b), 31, this.c), 31, this.d);
+    }
+
+    public final String toString() {
+        return "ForeignKey{referenceTable='" + this.a + "', onDelete='" + this.b + " +', onUpdate='" + this.c + "', columnNames=" + this.d + ", referenceColumnNames=" + this.e + '}';
     }
 }

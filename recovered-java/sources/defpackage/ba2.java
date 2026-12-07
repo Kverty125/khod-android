@@ -1,37 +1,30 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.Iterator;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ba2 implements c20, d20 {
-    public static final ba2 c = new ba2();
+public final class ba2 implements Iterator, cs0 {
+    public final Iterator c;
+    public final /* synthetic */ xg0 d;
 
-    @Override // defpackage.e20
-    public final Object f(Object obj, jk0 jk0Var) {
-        return jk0Var.g(obj, this);
+    public ba2(xg0 xg0Var) {
+        this.d = xg0Var;
+        this.c = ((fv1) xg0Var.b).iterator();
     }
 
-    @Override // defpackage.e20
-    public final e20 g(e20 e20Var) {
-        return jq0.vv(this, e20Var);
+    @Override // java.util.Iterator
+    public final boolean hasNext() {
+        return this.c.hasNext();
     }
 
-    @Override // defpackage.c20
-    public final d20 getKey() {
-        return this;
+    @Override // java.util.Iterator
+    public final Object next() {
+        return ((rk0) this.d.c).h(this.c.next());
     }
 
-    @Override // defpackage.e20
-    public final c20 h(d20 d20Var) {
-        d20Var.getClass();
-        if (jq0.b(this, d20Var)) {
-            return this;
-        }
-        return null;
-    }
-
-    @Override // defpackage.e20
-    public final e20 ll(d20 d20Var) {
-        d20Var.getClass();
-        return jq0.b(this, d20Var) ? xa0.c : this;
+    @Override // java.util.Iterator
+    public final void remove() {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
     }
 }

@@ -1,34 +1,56 @@
 package defpackage;
 
-import android.app.job.JobParameters;
-import androidx.work.impl.background.systemjob.SystemJobService;
+import android.content.Context;
+import android.content.SharedPreferences;
+import java.util.Set;
+import java.util.concurrent.ExecutorService;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class h22 {
-    public static int a(JobParameters jobParameters) {
-        int stopReason = jobParameters.getStopReason();
-        String str = SystemJobService.g;
-        switch (stopReason) {
-            case 0:
-            case 1:
-            case 2:
-            case 3:
-            case 4:
-            case 5:
-            case 6:
-            case 7:
-            case 8:
-            case 9:
-            case 10:
-            case 11:
-            case 12:
-            case 13:
-            case 14:
-            case 15:
-                return stopReason;
-            default:
-                return -512;
-        }
+public final class h22 {
+    public static final Set d = ho1.b2("premium_monthly_chess");
+    public final SharedPreferences a;
+    public final x30 b;
+    public final x30 c;
+
+    public h22(Context context) {
+        context.getClass();
+        boolean z = false;
+        SharedPreferences sharedPreferences = context.getApplicationContext().getSharedPreferences("chess_prefs", 0);
+        sharedPreferences.getClass();
+        ExecutorService executorService = ek1.a;
+        Context applicationContext = context.getApplicationContext();
+        applicationContext.getClass();
+        x30 x30Var = new x30(applicationContext, z);
+        s02 s02Var = s02.a;
+        Context applicationContext2 = context.getApplicationContext();
+        applicationContext2.getClass();
+        this(sharedPreferences, x30Var, new x30(applicationContext2, z));
+    }
+
+    public final void a() {
+        this.a.edit().remove("premiumPurchaseData").remove("premiumPurchaseSignature").remove("premiumPurchaseToken").remove("premiumRefreshedAt").putBoolean("isPremium", false).apply();
+    }
+
+    public final String b() {
+        return this.a.getString("username", null);
+    }
+
+    public final boolean c() {
+        return false;
+    }
+
+    public final boolean d() {
+        return true;
+    }
+
+    public final boolean e() {
+        return true;
+    }
+
+    public h22(SharedPreferences sharedPreferences, x30 x30Var, x30 x30Var2) {
+        this.a = sharedPreferences;
+        this.b = x30Var;
+        this.c = x30Var2;
     }
 }

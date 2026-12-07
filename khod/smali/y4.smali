@@ -1,6 +1,6 @@
 .class public abstract Ly4;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # static fields
@@ -8,9 +8,9 @@
 
 .field public static d:I
 
-.field public static e:Low0;
+.field public static e:Ldx0;
 
-.field public static f:Low0;
+.field public static f:Ldx0;
 
 .field public static g:Ljava/lang/Boolean;
 
@@ -64,11 +64,11 @@
     const/4 v0, 0x0
 
     .line 19
-    sput-object v0, Ly4;->e:Low0;
+    sput-object v0, Ly4;->e:Ldx0;
 
     .line 20
     .line 21
-    sput-object v0, Ly4;->f:Low0;
+    sput-object v0, Ly4;->f:Ldx0;
 
     .line 22
     .line 23

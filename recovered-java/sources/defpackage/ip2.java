@@ -1,102 +1,194 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ip2 implements np2 {
-    public final yn2 a;
-    public final qr1 b;
+public abstract class ip2 {
+    public static final cg a;
+    public static final cg b;
+    public static final cg c;
+    public static final cg d;
+    public static final cg e;
+    public static final cg f;
+    public static final cg g;
+    public static final cg h;
+    public static final cg ii;
+    public static final cg jj;
+    public static final cg kk;
+    public static final cg ll;
+    public static final cg mm;
+    public static final cg nn;
+    public static final cg oo;
+    public static final cg pp;
+    public static final cg qq;
+    public static final cg rr;
+    public static final cg ss;
 
-    public ip2(qr1 qr1Var, yn2 yn2Var) {
-        wk1 wk1Var = lo2.a;
-        this.b = qr1Var;
-        this.a = yn2Var;
+    static {
+        bg bgVarA = cg.a();
+        bgVarA.a = 3;
+        bgVarA.c = "Google Play In-app Billing API version is less than 3";
+        bgVarA.a();
+        bg bgVarA2 = cg.a();
+        bgVarA2.a = 3;
+        bgVarA2.c = "Google Play In-app Billing API version is less than 9";
+        a = bgVarA2.a();
+        bg bgVarA3 = cg.a();
+        bgVarA3.a = 3;
+        bgVarA3.c = "Billing service unavailable on device.";
+        b = bgVarA3.a();
+        bg bgVarA4 = cg.a();
+        bgVarA4.a = 2;
+        bgVarA4.c = "Billing service unavailable on device.";
+        c = bgVarA4.a();
+        bg bgVarA5 = cg.a();
+        bgVarA5.a = 5;
+        bgVarA5.c = "Client is already in the process of connecting to billing service.";
+        d = bgVarA5.a();
+        bg bgVarA6 = cg.a();
+        bgVarA6.a = 5;
+        bgVarA6.c = "The list of SKUs can't be empty.";
+        bgVarA6.a();
+        bg bgVarA7 = cg.a();
+        bgVarA7.a = 5;
+        bgVarA7.c = "SKU type can't be empty.";
+        bgVarA7.a();
+        bg bgVarA8 = cg.a();
+        bgVarA8.a = 5;
+        bgVarA8.c = "Product type can't be empty.";
+        e = bgVarA8.a();
+        bg bgVarA9 = cg.a();
+        bgVarA9.a = -2;
+        bgVarA9.c = "Client does not support extra params.";
+        f = bgVarA9.a();
+        bg bgVarA10 = cg.a();
+        bgVarA10.a = 5;
+        bgVarA10.c = "Invalid purchase token.";
+        g = bgVarA10.a();
+        bg bgVarA11 = cg.a();
+        bgVarA11.a = 6;
+        bgVarA11.c = "An internal error occurred.";
+        h = bgVarA11.a();
+        bg bgVarA12 = cg.a();
+        bgVarA12.a = 5;
+        bgVarA12.c = "SKU can't be null.";
+        bgVarA12.a();
+        bg bgVarA13 = cg.a();
+        bgVarA13.a = 0;
+        ii = bgVarA13.a();
+        bg bgVarA14 = cg.a();
+        bgVarA14.a = -1;
+        bgVarA14.c = "Service connection is disconnected.";
+        jj = bgVarA14.a();
+        bg bgVarA15 = cg.a();
+        bgVarA15.a = 2;
+        bgVarA15.c = "Timeout communicating with service.";
+        kk = bgVarA15.a();
+        bg bgVarA16 = cg.a();
+        bgVarA16.a = -2;
+        bgVarA16.c = "Client does not support subscriptions.";
+        ll = bgVarA16.a();
+        bg bgVarA17 = cg.a();
+        bgVarA17.a = -2;
+        bgVarA17.c = "Client does not support subscriptions update.";
+        bgVarA17.a();
+        bg bgVarA18 = cg.a();
+        bgVarA18.a = -2;
+        bgVarA18.c = "Client does not support get purchase history.";
+        bgVarA18.a();
+        bg bgVarA19 = cg.a();
+        bgVarA19.a = -2;
+        bgVarA19.c = "Client does not support price change confirmation.";
+        bgVarA19.a();
+        bg bgVarA20 = cg.a();
+        bgVarA20.a = -2;
+        bgVarA20.c = "Play Store version installed does not support cross selling products.";
+        bgVarA20.a();
+        bg bgVarA21 = cg.a();
+        bgVarA21.a = -2;
+        bgVarA21.c = "Client does not support multi-item purchases.";
+        mm = bgVarA21.a();
+        bg bgVarA22 = cg.a();
+        bgVarA22.a = -2;
+        bgVarA22.c = "Client does not support offer_id_token.";
+        nn = bgVarA22.a();
+        bg bgVarA23 = cg.a();
+        bgVarA23.a = -2;
+        bgVarA23.c = "Client does not support ProductDetails.";
+        oo = bgVarA23.a();
+        bg bgVarA24 = cg.a();
+        bgVarA24.a = -2;
+        bgVarA24.c = "Client does not support in-app messages.";
+        pp = bgVarA24.a();
+        bg bgVarA25 = cg.a();
+        bgVarA25.a = -2;
+        bgVarA25.c = "Client does not support user choice billing.";
+        bgVarA25.a();
+        bg bgVarA26 = cg.a();
+        bgVarA26.a = -2;
+        bgVarA26.c = "Play Store version installed does not support external offer.";
+        bgVarA26.a();
+        bg bgVarA27 = cg.a();
+        bgVarA27.a = -2;
+        bgVarA27.c = "Play Store version installed does not support multi-item purchases with season pass in one cart.";
+        bgVarA27.a();
+        bg bgVarA28 = cg.a();
+        bgVarA28.a = -2;
+        bgVarA28.c = "Play Store version installed does not support querying AutoPay plan purchase.";
+        bgVarA28.a();
+        bg bgVarA29 = cg.a();
+        bgVarA29.a = -2;
+        bgVarA29.c = "Play Store version installed does not support including suspended subscriptions.";
+        bgVarA29.a();
+        bg bgVarA30 = cg.a();
+        bgVarA30.a = 5;
+        bgVarA30.c = "Unknown feature";
+        bgVarA30.a();
+        bg bgVarA31 = cg.a();
+        bgVarA31.a = -2;
+        bgVarA31.c = "Play Store version installed does not support get billing config.";
+        bgVarA31.a();
+        bg bgVarA32 = cg.a();
+        bgVarA32.a = -2;
+        bgVarA32.c = "Query product details with serialized docid is not supported.";
+        bgVarA32.a();
+        bg bgVarA33 = cg.a();
+        bgVarA33.a = -2;
+        bgVarA33.c = "Play Store version installed does not support launching external offer flow.";
+        bgVarA33.a();
+        bg bgVarA34 = cg.a();
+        bgVarA34.a = 4;
+        bgVarA34.c = "Item is unavailable for purchase.";
+        qq = bgVarA34.a();
+        bg bgVarA35 = cg.a();
+        bgVarA35.a = -2;
+        bgVarA35.c = "Query product details with developer specified account is not supported.";
+        bgVarA35.a();
+        bg bgVarA36 = cg.a();
+        bgVarA36.a = -2;
+        bgVarA36.c = "Play Store version installed does not support alternative billing only.";
+        bgVarA36.a();
+        bg bgVarA37 = cg.a();
+        bgVarA37.a = 5;
+        bgVarA37.c = "To use this API you must specify a PurchasesUpdateListener when initializing a BillingClient.";
+        rr = bgVarA37.a();
+        bg bgVarA38 = cg.a();
+        bgVarA38.a = 6;
+        bgVarA38.c = "An error occurred while retrieving billing override.";
+        ss = bgVarA38.a();
+        bg bgVarA39 = cg.a();
+        bgVarA39.a = -2;
+        bgVarA39.c = "Play Store version installed does not support the provided billing program.";
+        bgVarA39.a();
+        bg bgVarA40 = cg.a();
+        bgVarA40.a = -2;
+        bgVarA40.c = "Play Store version installed does not support launching external links.";
+        bgVarA40.a();
     }
 
-    @Override // defpackage.np2
-    public final void a(Object obj) {
-        this.b.getClass();
-        sp2 sp2Var = ((oo2) obj).zzc;
-        if (sp2Var.e) {
-            sp2Var.e = false;
-        }
-        wk1 wk1Var = lo2.a;
-        obj.getClass();
-        throw new ClassCastException();
-    }
-
-    @Override // defpackage.np2
-    public final void b(Object obj, Object obj2) {
-        op2.pp(obj, obj2);
-    }
-
-    @Override // defpackage.np2
-    public final int c(oo2 oo2Var) {
-        sp2 sp2Var = oo2Var.zzc;
-        int i = sp2Var.d;
-        if (i != -1) {
-            return i;
-        }
-        int iWw = 0;
-        for (int i2 = 0; i2 < sp2Var.a; i2++) {
-            int i3 = sp2Var.b[i2] >>> 3;
-            do2 do2Var = (do2) sp2Var.c[i2];
-            int iNn = fo2.nn(8) << 1;
-            int iNn2 = fo2.nn(i3) + fo2.nn(16);
-            int iNn3 = fo2.nn(24);
-            int iE = do2Var.e();
-            iWw += iNn + iNn2 + in0.ww(iE, iE, iNn3);
-        }
-        sp2Var.d = iWw;
-        return iWw;
-    }
-
-    @Override // defpackage.np2
-    public final oo2 d() {
-        yn2 yn2Var = this.a;
-        if (yn2Var instanceof oo2) {
-            return ((oo2) yn2Var).nn();
-        }
-        no2 no2Var = (no2) ((oo2) yn2Var).jj(5);
-        boolean zH = no2Var.d.h();
-        oo2 oo2Var = no2Var.d;
-        if (!zH) {
-            return oo2Var;
-        }
-        oo2Var.getClass();
-        kp2.c.a(oo2Var.getClass()).a(oo2Var);
-        oo2Var.e();
-        return no2Var.d;
-    }
-
-    @Override // defpackage.np2
-    public final int e(oo2 oo2Var) {
-        return oo2Var.zzc.hashCode();
-    }
-
-    @Override // defpackage.np2
-    public final void f(Object obj, byte[] bArr, int i, int i2, ta taVar) {
-        oo2 oo2Var = (oo2) obj;
-        if (oo2Var.zzc == sp2.f) {
-            oo2Var.zzc = sp2.b();
-        }
-        obj.getClass();
-        throw new ClassCastException();
-    }
-
-    @Override // defpackage.np2
-    public final boolean g(oo2 oo2Var, oo2 oo2Var2) {
-        return oo2Var.zzc.equals(oo2Var2.zzc);
-    }
-
-    @Override // defpackage.np2
-    public final void h(Object obj, sb1 sb1Var) {
-        obj.getClass();
-        throw new ClassCastException();
-    }
-
-    @Override // defpackage.np2
-    public final boolean ii(Object obj) {
-        obj.getClass();
-        throw new ClassCastException();
+    public static cg a(String str, int i) {
+        bg bgVarA = cg.a();
+        bgVarA.a = i;
+        bgVarA.c = str;
+        return bgVarA.a();
     }
 }

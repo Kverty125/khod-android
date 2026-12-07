@@ -1,45 +1,38 @@
 package defpackage;
 
-import android.content.res.ColorStateList;
-import android.graphics.Paint;
-import android.graphics.PorterDuff;
-import android.graphics.Rect;
-import android.graphics.drawable.Drawable;
+import android.window.BackEvent;
+import android.window.OnBackAnimationCallback;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class s11 extends Drawable.ConstantState {
-    public xu1 a;
-    public float jj;
-    public ColorStateList c = null;
-    public ColorStateList d = null;
-    public ColorStateList e = null;
-    public PorterDuff.Mode f = PorterDuff.Mode.SRC_IN;
-    public Rect g = null;
-    public float h = 1.0f;
-    public float ii = 1.0f;
-    public int kk = 255;
-    public float ll = 0.0f;
-    public float mm = 0.0f;
-    public int nn = 0;
-    public int oo = 0;
-    public Paint.Style pp = Paint.Style.FILL_AND_STROKE;
-    public r90 b = null;
+public final class s11 implements OnBackAnimationCallback {
+    public final /* synthetic */ q11 a;
+    public final /* synthetic */ t11 b;
 
-    public s11(xu1 xu1Var) {
-        this.a = xu1Var;
+    public s11(t11 t11Var, q11 q11Var) {
+        this.b = t11Var;
+        this.a = q11Var;
     }
 
-    @Override // android.graphics.drawable.Drawable.ConstantState
-    public final int getChangingConfigurations() {
-        return 0;
+    public final void onBackCancelled() {
+        if (this.b.a != null) {
+            this.a.d();
+        }
     }
 
-    @Override // android.graphics.drawable.Drawable.ConstantState
-    public final Drawable newDrawable() {
-        u11 u11Var = new u11(this);
-        u11Var.h = true;
-        u11Var.ii = true;
-        return u11Var;
+    public final void onBackInvoked() {
+        this.a.a();
+    }
+
+    public final void onBackProgressed(BackEvent backEvent) {
+        if (this.b.a != null) {
+            this.a.b(new dc(backEvent));
+        }
+    }
+
+    public final void onBackStarted(BackEvent backEvent) {
+        if (this.b.a != null) {
+            this.a.c(new dc(backEvent));
+        }
     }
 }

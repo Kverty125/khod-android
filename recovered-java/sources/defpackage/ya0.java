@@ -1,55 +1,48 @@
 package defpackage;
 
-import java.util.ListIterator;
-import java.util.NoSuchElementException;
+import android.text.InputFilter;
+import android.text.method.TransformationMethod;
+import android.widget.TextView;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ya0 implements ListIterator, nr0 {
-    public static final ya0 c = new ya0();
+public final class ya0 extends qj2 {
+    public final xa0 ii;
 
-    @Override // java.util.ListIterator
-    public final /* bridge */ /* synthetic */ void add(Object obj) {
-        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    public ya0(TextView textView) {
+        this.ii = new xa0(textView);
     }
 
-    @Override // java.util.ListIterator, java.util.Iterator
-    public final boolean hasNext() {
-        return false;
+    @Override // defpackage.qj2
+    public final boolean a1() {
+        return this.ii.kk;
     }
 
-    @Override // java.util.ListIterator
-    public final boolean hasPrevious() {
-        return false;
+    @Override // defpackage.qj2
+    public final void e0(boolean z) {
+        if (ma0.kk != null) {
+            this.ii.e0(z);
+        }
     }
 
-    @Override // java.util.ListIterator, java.util.Iterator
-    public final Object next() {
-        throw new NoSuchElementException();
+    @Override // defpackage.qj2
+    public final void e1(boolean z) {
+        boolean z2 = ma0.kk != null;
+        xa0 xa0Var = this.ii;
+        if (z2) {
+            xa0Var.e1(z);
+        } else {
+            xa0Var.kk = z;
+        }
     }
 
-    @Override // java.util.ListIterator
-    public final int nextIndex() {
-        return 0;
+    @Override // defpackage.qj2
+    public final TransformationMethod h0(TransformationMethod transformationMethod) {
+        return !(ma0.kk != null) ? transformationMethod : this.ii.h0(transformationMethod);
     }
 
-    @Override // java.util.ListIterator
-    public final Object previous() {
-        throw new NoSuchElementException();
-    }
-
-    @Override // java.util.ListIterator
-    public final int previousIndex() {
-        return -1;
-    }
-
-    @Override // java.util.ListIterator, java.util.Iterator
-    public final void remove() {
-        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
-    }
-
-    @Override // java.util.ListIterator
-    public final /* bridge */ /* synthetic */ void set(Object obj) {
-        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    @Override // defpackage.qj2
+    public final InputFilter[] vv(InputFilter[] inputFilterArr) {
+        return !(ma0.kk != null) ? inputFilterArr : this.ii.vv(inputFilterArr);
     }
 }

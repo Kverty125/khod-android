@@ -1,142 +1,99 @@
-.class public final Lvl2;
+.class public abstract Lvl2;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
-
-# instance fields
-.field public final a:Ljava/lang/Object;
-
-.field public final b:Ljava/lang/Object;
-
-.field public final c:Ljava/lang/Object;
-
-
-# direct methods
-.method public constructor <init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lvl2;->a:Ljava/lang/Object;
-
-    .line 5
-    .line 6
-    iput-object p2, p0, Lvl2;->b:Ljava/lang/Object;
-
-    .line 7
-    .line 8
-    iput-object p3, p0, Lvl2;->c:Ljava/lang/Object;
-
-    .line 9
-    .line 10
-    return-void
-.end method
+# interfaces
+.implements Landroid/content/DialogInterface$OnClickListener;
 
 
 # virtual methods
-.method public final a()Ljava/lang/IllegalArgumentException;
-    .locals 7
+.method public abstract a()V
+.end method
+
+.method public final onClick(Landroid/content/DialogInterface;I)V
+    .locals 3
 
     .line 1
-    new-instance v0, Ljava/lang/IllegalArgumentException;
+    :try_start_0
+    invoke-virtual {p0}, Lvl2;->a()V
+    :try_end_0
+    .catch Landroid/content/ActivityNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 2
     .line 3
-    iget-object v1, p0, Lvl2;->a:Ljava/lang/Object;
-
     .line 4
+    goto :goto_0
+
     .line 5
-    invoke-static {v1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+    :catch_0
+    move-exception p0
 
     .line 6
+    :try_start_1
+    const-string p2, "Failed to start resolution intent."
+
     .line 7
     .line 8
-    move-result-object v2
+    const-string v0, "Failed to start resolution intent. This may occur when resolving Google Play services connection issues on emulators with Google APIs but not Google Play Store."
 
     .line 9
-    iget-object v3, p0, Lvl2;->b:Ljava/lang/Object;
-
     .line 10
-    .line 11
-    invoke-static {v3}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+    sget-object v1, Landroid/os/Build;->FINGERPRINT:Ljava/lang/String;
 
+    .line 11
     .line 12
+    const-string v2, "generic"
+
     .line 13
     .line 14
-    move-result-object v3
+    invoke-virtual {v1, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     .line 15
-    invoke-static {v1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
-
     .line 16
     .line 17
+    move-result v1
+
     .line 18
-    move-result-object v1
+    const/4 v2, 0x1
 
     .line 19
-    iget-object p0, p0, Lvl2;->c:Ljava/lang/Object;
+    if-ne v2, v1, :cond_0
 
     .line 20
     .line 21
-    invoke-static {p0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+    move-object p2, v0
 
     .line 22
+    :cond_0
+    const-string v0, "DialogRedirect"
+
     .line 23
     .line 24
-    move-result-object p0
+    invoke-static {v0, p2, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     .line 25
-    const-string v4, " and "
-
     .line 26
     .line 27
-    const-string v5, "Multiple entries with same key: "
+    :goto_0
+    invoke-interface {p1}, Landroid/content/DialogInterface;->dismiss()V
 
     .line 28
     .line 29
-    const-string v6, "="
-
     .line 30
+    return-void
+
     .line 31
-    invoke-static {v5, v2, v6, v3, v4}, Lin0;->ss(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    :catchall_0
+    move-exception p0
 
     .line 32
+    invoke-interface {p1}, Landroid/content/DialogInterface;->dismiss()V
+
     .line 33
     .line 34
-    move-result-object v2
-
     .line 35
-    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 36
-    .line 37
-    .line 38
-    invoke-virtual {v2, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 39
-    .line 40
-    .line 41
-    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 42
-    .line 43
-    .line 44
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 45
-    .line 46
-    .line 47
-    move-result-object p0
-
-    .line 48
-    invoke-direct {v0, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    .line 49
-    .line 50
-    .line 51
-    return-object v0
+    throw p0
 .end method

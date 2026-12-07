@@ -1,49 +1,77 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import android.content.Context;
+import java.util.Set;
+import java.util.concurrent.ExecutionException;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ii1 {
-    public final hi1 a;
-    public final int b;
-    public final int c;
-    public final int d;
-    public final boolean e;
+    public static final Set c = sv1.e1(-3, -8, -9, -12, -18, -100, -19);
+    public final kk2 a;
+    public volatile sk2 b;
 
-    public ii1(hi1 hi1Var, int i, int i2, int i3, int i4) {
-        i = (i4 & 2) != 0 ? -1 : i;
-        i2 = (i4 & 4) != 0 ? 0 : i2;
-        i3 = (i4 & 8) != 0 ? -1 : i3;
-        boolean z = (i4 & 16) != 0;
-        hi1Var.getClass();
-        this.a = hi1Var;
-        this.b = i;
-        this.c = i2;
-        this.d = i3;
-        this.e = z;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    public ii1(Context context) {
+        uj2 uj2Var;
+        Context applicationContext = context.getApplicationContext();
+        synchronized (jk2.class) {
+            uj2Var = jk2.a;
+            if (uj2Var == null) {
+                Context applicationContext2 = applicationContext.getApplicationContext();
+                uj2Var = new uj2(applicationContext2 != null ? applicationContext2 : applicationContext);
+                jk2.a = uj2Var;
+            }
         }
-        if (!(obj instanceof ii1)) {
-            return false;
+        kk2 kk2Var = (kk2) uj2Var.c.a();
+        kk2Var.getClass();
+        this.a = kk2Var;
+    }
+
+    public final qc2 a(String str) {
+        pc2 pc2Var = pc2.a;
+        try {
+            sk2 sk2VarB = b();
+            c60 c60Var = new c60();
+            dk2 dk2Var = dk2.jj;
+            if (dk2Var != null) {
+                c60Var.d = dk2Var;
+            } else {
+                m40.ss("Null verdictOptOut");
+                c60Var = null;
+            }
+            c60Var.c = str;
+            return new oc2(((rk2) km2.c(sk2VarB.a(c60Var.c()), 30L)).a);
+        } catch (ExecutionException e) {
+            Throwable cause = e.getCause();
+            if (!(cause instanceof zy1)) {
+                return pc2Var;
+            }
+            int i = ((zy1) cause).c.c;
+            if (i == -19) {
+                this.b = null;
+            }
+            return !c.contains(Integer.valueOf(i)) ? new nc2(i) : pc2Var;
+        } catch (Exception unused) {
+            return pc2Var;
         }
-        ii1 ii1Var = (ii1) obj;
-        return this.a == ii1Var.a && this.b == ii1Var.b && this.c == ii1Var.c && this.d == ii1Var.d && this.e == ii1Var.e;
     }
 
-    public final int hashCode() {
-        return Boolean.hashCode(this.e) + in0.d(this.d, in0.d(this.c, in0.d(this.b, this.a.hashCode() * 31, 31), 31), 31);
+    public final synchronized sk2 b() {
+        sk2 sk2Var;
+        sk2Var = this.b;
+        if (sk2Var == null) {
+            Object objC = km2.c(this.a.a(new zk2()), 60L);
+            this.b = (sk2) objC;
+            objC.getClass();
+            sk2Var = (sk2) objC;
+        }
+        return sk2Var;
     }
 
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("PositionIssue(code=");
-        sb.append(this.a);
-        sb.append(", side=");
-        sb.append(this.b);
-        sb.append(", count=");
-        ow1.ww(sb, this.c, ", square=", this.d, ", blocking=");
-        return ow1.ss(sb, this.e, ")");
+    public final void c() {
+        try {
+            b();
+        } catch (Throwable unused) {
+        }
     }
 }

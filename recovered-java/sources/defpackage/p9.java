@@ -9,7 +9,7 @@ import android.view.WindowManager;
 import android.view.WindowMetrics;
 import java.util.LinkedHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class p9 implements WindowManager {
     public final /* synthetic */ WindowManager c;
@@ -27,26 +27,25 @@ public final class p9 implements WindowManager {
         view.getClass();
         layoutParams.getClass();
         q9 q9Var = q9.a;
-        q9.e();
+        q9.f();
         view.setLayoutParams(layoutParams);
         Context context = this.e;
         q9.a(view, context);
-        jl jlVar = q9.b;
+        kq kqVar = q9.b;
         WindowManager windowManager = this.d;
-        byte b = 0;
-        m9 m9Var = new m9(context, new n9(windowManager, view, context, b), new o9(windowManager, view, b), new o9(windowManager, view, (byte) 1));
-        LinkedHashMap linkedHashMap = (LinkedHashMap) jlVar.h;
+        m9 m9Var = new m9(context, new n9(windowManager, view, context, (byte) 0), new o9(windowManager, view, (byte) 0), new o9(windowManager, view, (byte) 1));
+        LinkedHashMap linkedHashMap = (LinkedHashMap) kqVar.h;
         if (linkedHashMap.containsKey(view)) {
-            e40.f("Window already registered");
+            m40.f("Window already registered");
         } else {
-            if (!jlVar.c) {
-                ((a8) jlVar.d).g(view, m9Var);
+            if (!kqVar.c) {
+                ((a8) kqVar.d).g(view, m9Var);
             }
-            boolean z = !jlVar.c;
-            if1 if1Var = new if1();
-            if1Var.a = m9Var;
-            if1Var.b = z;
-            linkedHashMap.put(view, if1Var);
+            boolean z = !kqVar.c;
+            tg1 tg1Var = new tg1();
+            tg1Var.a = m9Var;
+            tg1Var.b = z;
+            linkedHashMap.put(view, tg1Var);
         }
         q9.c.put(view, context);
     }
@@ -74,14 +73,14 @@ public final class p9 implements WindowManager {
     public final void removeView(View view) {
         view.getClass();
         q9 q9Var = q9.a;
-        q9.e();
+        q9.f();
         q9.c.remove(view);
-        jl jlVar = q9.b;
-        if1 if1Var = (if1) ((LinkedHashMap) jlVar.h).remove(view);
-        if (if1Var == null || !if1Var.b) {
+        kq kqVar = q9.b;
+        tg1 tg1Var = (tg1) ((LinkedHashMap) kqVar.h).remove(view);
+        if (tg1Var == null || !tg1Var.b) {
             return;
         }
-        ((a8) jlVar.e).g(view, if1Var.a);
+        ((a8) kqVar.e).g(view, tg1Var.a);
     }
 
     @Override // android.view.WindowManager
@@ -95,7 +94,7 @@ public final class p9 implements WindowManager {
         view.getClass();
         layoutParams.getClass();
         q9 q9Var = q9.a;
-        q9.e();
+        q9.f();
         boolean z = layoutParams instanceof WindowManager.LayoutParams;
         Context context = this.e;
         if (z) {
@@ -104,16 +103,16 @@ public final class p9 implements WindowManager {
             context.getClass();
             layoutParams2.flags = (!context.getSharedPreferences("chess_prefs", 0).getBoolean("hideInRecordings", false) || Build.VERSION.SDK_INT < 34) ? i & (-8193) : i | 8192;
         }
-        jl jlVar = q9.b;
+        kq kqVar = q9.b;
         WindowManager windowManager = this.d;
         m9 m9Var = new m9(context, new n9(windowManager, view, context, (byte) 1), new o9(windowManager, view, (byte) 2), new o9(windowManager, view, (byte) 3));
-        jlVar.getClass();
-        if1 if1Var = (if1) ((LinkedHashMap) jlVar.h).get(view);
-        if (if1Var != null) {
-            if (if1Var.b) {
+        kqVar.getClass();
+        tg1 tg1Var = (tg1) ((LinkedHashMap) kqVar.h).get(view);
+        if (tg1Var != null) {
+            if (tg1Var.b) {
                 windowManager.updateViewLayout(view, layoutParams);
             }
-            if1Var.a = m9Var;
+            tg1Var.a = m9Var;
         }
         view.setLayoutParams(layoutParams);
         q9.c.put(view, context);

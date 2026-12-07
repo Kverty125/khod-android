@@ -1,20 +1,16 @@
 .class public final Lbf0;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final a:Ljava/lang/String;
+.field public final a:[B
 
-.field public final b:Ld80;
-
-.field public final c:Ljava/util/List;
-
-.field public final d:Ljava/util/LinkedHashMap;
+.field public final b:Ljava/util/ArrayList;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Ld80;Ljava/util/List;Ljava/util/LinkedHashMap;)V
+.method public constructor <init>([BLjava/util/ArrayList;)V
     .locals 0
 
     .line 1
@@ -23,91 +19,13 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lbf0;->a:Ljava/lang/String;
+    iput-object p1, p0, Lbf0;->a:[B
 
     .line 5
     .line 6
-    iput-object p2, p0, Lbf0;->b:Ld80;
+    iput-object p2, p0, Lbf0;->b:Ljava/util/ArrayList;
 
     .line 7
     .line 8
-    iput-object p3, p0, Lbf0;->c:Ljava/util/List;
-
-    .line 9
-    .line 10
-    iput-object p4, p0, Lbf0;->d:Ljava/util/LinkedHashMap;
-
-    .line 11
-    .line 12
     return-void
-.end method
-
-
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 1
-
-    .line 1
-    instance-of v0, p1, Lbf0;
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    check-cast p1, Lbf0;
-
-    .line 6
-    .line 7
-    iget-object p1, p1, Lbf0;->a:Ljava/lang/String;
-
-    .line 8
-    .line 9
-    iget-object p0, p0, Lbf0;->a:Ljava/lang/String;
-
-    .line 10
-    .line 11
-    invoke-virtual {p1, p0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    .line 12
-    .line 13
-    .line 14
-    move-result p0
-
-    .line 15
-    if-eqz p0, :cond_0
-
-    .line 16
-    .line 17
-    const/4 p0, 0x1
-
-    .line 18
-    return p0
-
-    .line 19
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 20
-    return p0
-.end method
-
-.method public final hashCode()I
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lbf0;->a:Ljava/lang/String;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    return p0
 .end method

@@ -1,18 +1,18 @@
 .class public final Lpp;
-.super Liq0;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Lyq0;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final oo:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+.field public final f:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
-.field public final pp:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+.field public final g:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
-.field public final qq:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+.field public final h:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
-.field public final rr:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+.field public final ii:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
-.field public final ss:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+.field public final jj:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
 
 # direct methods
@@ -25,23 +25,23 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lpp;->oo:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    iput-object p1, p0, Lpp;->f:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lpp;->pp:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    iput-object p2, p0, Lpp;->g:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
     .line 7
     .line 8
-    iput-object p3, p0, Lpp;->qq:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    iput-object p3, p0, Lpp;->h:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
     .line 9
     .line 10
-    iput-object p4, p0, Lpp;->rr:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    iput-object p4, p0, Lpp;->ii:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
     .line 11
     .line 12
-    iput-object p5, p0, Lpp;->ss:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    iput-object p5, p0, Lpp;->jj:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
     .line 13
     .line 14
@@ -50,11 +50,11 @@
 
 
 # virtual methods
-.method public final a2(Lss;Lss;)V
+.method public final a0(Lss;Lss;)V
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lpp;->pp:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    iget-object p0, p0, Lpp;->g:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
     .line 2
     .line 3
@@ -66,11 +66,11 @@
     return-void
 .end method
 
-.method public final a3(Lss;Ljava/lang/Thread;)V
+.method public final a1(Lss;Ljava/lang/Thread;)V
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lpp;->oo:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    iget-object p0, p0, Lpp;->f:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
     .line 2
     .line 3
@@ -82,12 +82,12 @@
     return-void
 .end method
 
-.method public final f(Ltt;Loo;Loo;)Z
+.method public final b(Ltt;Loo;Loo;)Z
     .locals 2
 
     .line 1
     :cond_0
-    iget-object v0, p0, Lpp;->rr:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    iget-object v0, p0, Lpp;->ii:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
     .line 2
     .line 3
@@ -128,12 +128,12 @@
     return p0
 .end method
 
-.method public final g(Ltt;Ljava/lang/Object;Ljava/lang/Object;)Z
+.method public final c(Ltt;Ljava/lang/Object;Ljava/lang/Object;)Z
     .locals 2
 
     .line 1
     :cond_0
-    iget-object v0, p0, Lpp;->ss:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    iget-object v0, p0, Lpp;->jj:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
     .line 2
     .line 3
@@ -174,12 +174,12 @@
     return p0
 .end method
 
-.method public final h(Ltt;Lss;Lss;)Z
+.method public final d(Ltt;Lss;Lss;)Z
     .locals 2
 
     .line 1
     :cond_0
-    iget-object v0, p0, Lpp;->qq:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    iget-object v0, p0, Lpp;->h:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
     .line 2
     .line 3

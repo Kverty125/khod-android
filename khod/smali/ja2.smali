@@ -1,120 +1,61 @@
 .class public final Lja2;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Ljava/io/Serializable;
-
-
-# instance fields
-.field public c:Li2;
-
-.field public d:Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # virtual methods
-.method public final a()Ljava/lang/Object;
-    .locals 2
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 1
 
     .line 1
-    iget-object v0, p0, Lja2;->d:Ljava/lang/Object;
+    const/4 v0, 0x1
 
     .line 2
-    .line 3
-    sget-object v1, Luq1;->jj:Luq1;
+    if-ne p0, p1, :cond_0
 
+    .line 3
     .line 4
+    return v0
+
     .line 5
-    if-ne v0, v1, :cond_0
+    :cond_0
+    instance-of p0, p1, Lja2;
 
     .line 6
     .line 7
-    iget-object v0, p0, Lja2;->c:Li2;
+    if-nez p0, :cond_1
 
     .line 8
     .line 9
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    const/4 p0, 0x0
 
     .line 10
+    return p0
+
     .line 11
-    .line 12
-    invoke-virtual {v0}, Li2;->a()Ljava/lang/Object;
+    :cond_1
+    return v0
+.end method
 
-    .line 13
-    .line 14
-    .line 15
-    move-result-object v0
+.method public final hashCode()I
+    .locals 0
 
-    .line 16
-    iput-object v0, p0, Lja2;->d:Ljava/lang/Object;
+    .line 1
+    const p0, 0x53d70b75
 
-    .line 17
-    .line 18
-    const/4 v1, 0x0
-
-    .line 19
-    iput-object v1, p0, Lja2;->c:Li2;
-
-    .line 20
-    .line 21
-    :cond_0
-    return-object v0
+    .line 2
+    .line 3
+    .line 4
+    return p0
 .end method
 
 .method public final toString()Ljava/lang/String;
-    .locals 2
+    .locals 0
 
     .line 1
-    iget-object v0, p0, Lja2;->d:Ljava/lang/Object;
+    const-string p0, "TrapperTuning(deceptionWeight=0.5, fallWeight=100.0, maxGainWeight=0.05, trapPressureWeight=1.0, noTrapPressureWeight=0.5, noTrapLossWeight=1.0, minEvCp=0.0, verifiedTrapCp=80.0, temperatureScale=1.0, horizonOffset=0, shallowMultiPv=4, baits=2, pressureCandidates=1, clearHash=false, verifiedLoss=true, verifiedBaitBonus=30.0, trapOnlyUpToStrength=6, greedyReplies=2, greedyWeight=2.0, book=true, bookDropCp=30.0)"
 
     .line 2
     .line 3
-    sget-object v1, Luq1;->jj:Luq1;
-
-    .line 4
-    .line 5
-    if-eq v0, v1, :cond_0
-
-    .line 6
-    .line 7
-    const/4 v0, 0x1
-
-    .line 8
-    goto :goto_0
-
-    .line 9
-    :cond_0
-    const/4 v0, 0x0
-
-    .line 10
-    :goto_0
-    if-eqz v0, :cond_1
-
-    .line 11
-    .line 12
-    invoke-virtual {p0}, Lja2;->a()Ljava/lang/Object;
-
-    .line 13
-    .line 14
-    .line 15
-    move-result-object p0
-
-    .line 16
-    invoke-static {p0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object p0
-
-    .line 20
-    return-object p0
-
-    .line 21
-    :cond_1
-    const-string p0, "Lazy value not initialized yet."
-
-    .line 22
-    .line 23
     return-object p0
 .end method

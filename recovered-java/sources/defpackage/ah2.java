@@ -1,9 +1,59 @@
 package defpackage;
 
-import java.util.Map;
+import android.view.View;
+import android.view.Window;
+import android.view.WindowInsetsController;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class ah2 {
-    public static final Map a = f01.e3(new nf1("aggressive", oy.a3("italian_white", "scotch_white", "ruy_lopez_white", "sicilian_white", "caro_kann_white", "sicilian_black", "italian_black", "kings_indian_black")), new nf1("trapper", oy.a3("italian_white", "ruy_lopez_white", "sicilian_white", "caro_kann_white", "qga_white", "ruy_lopez_black", "sicilian_black", "qgd_black")), new nf1("defensive", oy.a3("london_white", "queens_pawn_white", "italian_white", "qgd_white", "caro_kann_black", "petrov_black", "qgd_black", "slav_black")), new nf1("crazy", oy.a3("scotch_white", "italian_white", "sicilian_white", "kings_gambit_white", "italian_black", "ruy_lopez_black", "sicilian_black", "kings_indian_black")), new nf1("trader", oy.a3("scotch_white", "french_white", "caro_kann_white", "ruy_lopez_white", "qgd_white", "petrov_black", "caro_kann_black", "qgd_black")), new nf1("human", oy.a3("london_white", "queens_pawn_white", "italian_white", "qgd_white", "caro_kann_black", "ruy_lopez_black", "qgd_black", "slav_black")), new nf1("default", oy.a3("italian_white", "scotch_white", "ruy_lopez_white", "qgd_white", "italian_black", "caro_kann_black", "french_black", "qgd_black")));
+public class ah2 extends wr {
+    public final WindowInsetsController ss;
+    public final Window tt;
+
+    public ah2(Window window) {
+        this.ss = window.getInsetsController();
+        this.tt = window;
+    }
+
+    @Override // defpackage.wr
+    public final void c2(boolean z) {
+        Window window = this.tt;
+        if (z) {
+            if (window != null) {
+                View decorView = window.getDecorView();
+                decorView.setSystemUiVisibility(decorView.getSystemUiVisibility() | 16);
+            }
+            this.ss.setSystemBarsAppearance(16, 16);
+            return;
+        }
+        if (window != null) {
+            View decorView2 = window.getDecorView();
+            decorView2.setSystemUiVisibility(decorView2.getSystemUiVisibility() & (-17));
+        }
+        this.ss.setSystemBarsAppearance(0, 16);
+    }
+
+    @Override // defpackage.wr
+    public final void c3(boolean z) {
+        Window window = this.tt;
+        if (z) {
+            if (window != null) {
+                View decorView = window.getDecorView();
+                decorView.setSystemUiVisibility(decorView.getSystemUiVisibility() | 8192);
+            }
+            this.ss.setSystemBarsAppearance(8, 8);
+            return;
+        }
+        if (window != null) {
+            View decorView2 = window.getDecorView();
+            decorView2.setSystemUiVisibility(decorView2.getSystemUiVisibility() & (-8193));
+        }
+        this.ss.setSystemBarsAppearance(0, 8);
+    }
+
+    @Override // defpackage.wr
+    public boolean pp() {
+        this.ss.setSystemBarsAppearance(0, 0);
+        return (this.ss.getSystemBarsAppearance() & 8) != 0;
+    }
 }

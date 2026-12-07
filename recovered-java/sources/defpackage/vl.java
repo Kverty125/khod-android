@@ -1,33 +1,34 @@
 package defpackage;
 
-import java.security.MessageDigest;
 import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.Iterator;
-import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class vl {
-    public static final qo1 a = new qo1("[0-9a-f]{16}\\.cbr");
+public final class vl {
+    public static final byte[] kk = {67, 66, 82, 49};
+    public static final gq1 ll = new gq1("[A-Za-z][A-Za-z0-9_]*(\\.[A-Za-z0-9_]+)+");
+    public final String a;
+    public final int[] b;
+    public final float c;
+    public final float d;
+    public final float e;
+    public final float f;
+    public final String g;
+    public final ArrayList h;
+    public final short[] ii;
+    public final boolean jj;
 
-    public static ArrayList a(ArrayList arrayList) {
-        List listI = ny.I(arrayList, new ul(new o2((byte) 8), (byte) 0));
-        ArrayList arrayList2 = new ArrayList(py.no(listI, 10));
-        Iterator it = listI.iterator();
-        while (it.hasNext()) {
-            arrayList2.add(((tl) it.next()).a);
-        }
-        return arrayList2;
-    }
-
-    public static String b(byte[] bArr) {
-        bArr.getClass();
-        byte[] bArrDigest = MessageDigest.getInstance("SHA-256").digest(bArr);
-        StringBuilder sb = new StringBuilder();
-        for (int i = 0; i < 8; i++) {
-            sb.append(String.format("%02x", Arrays.copyOf(new Object[]{Integer.valueOf(bArrDigest[i] & 255)}, 1)));
-        }
-        return ((Object) sb) + ".cbr";
+    public vl(String str, int[] iArr, float f, float f2, float f3, float f4, String str2, ArrayList arrayList, short[] sArr, boolean z) {
+        str.getClass();
+        this.a = str;
+        this.b = iArr;
+        this.c = f;
+        this.d = f2;
+        this.e = f3;
+        this.f = f4;
+        this.g = str2;
+        this.h = arrayList;
+        this.ii = sArr;
+        this.jj = z;
     }
 }

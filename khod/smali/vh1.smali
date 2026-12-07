@@ -1,277 +1,97 @@
-.class public final synthetic Lvh1;
+.class public final Lvh1;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Landroid/content/DialogInterface$OnShowListener;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final synthetic a:Lmo1;
+.field public final a:I
 
-.field public final synthetic b:Lmo1;
+.field public final b:I
 
-.field public final synthetic c:Ly81;
+.field public final c:[F
 
-.field public final synthetic d:Landroid/widget/TextView;
+.field public final d:I
 
-.field public final synthetic e:Lxb1;
+.field public final e:[F
 
-.field public final synthetic f:Lvv0;
-
-.field public final synthetic g:I
-
-.field public final synthetic h:Lz81;
-
-.field public final synthetic ii:Landroid/widget/Spinner;
+.field public final f:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lmo1;Lmo1;Ly81;Landroid/widget/TextView;Lxb1;Lvv0;ILz81;Landroid/widget/Spinner;)V
+.method public constructor <init>(II[FI[FI)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lvh1;->a:Lmo1;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
     .line 6
-    iput-object p2, p0, Lvh1;->b:Lmo1;
-
     .line 7
+    iput p1, p0, Lvh1;->a:I
+
     .line 8
-    iput-object p3, p0, Lvh1;->c:Ly81;
-
     .line 9
+    iput p2, p0, Lvh1;->b:I
+
     .line 10
-    iput-object p4, p0, Lvh1;->d:Landroid/widget/TextView;
-
     .line 11
+    iput-object p3, p0, Lvh1;->c:[F
+
     .line 12
-    iput-object p5, p0, Lvh1;->e:Lxb1;
-
     .line 13
+    iput p4, p0, Lvh1;->d:I
+
     .line 14
-    iput-object p6, p0, Lvh1;->f:Lvv0;
-
     .line 15
+    iput-object p5, p0, Lvh1;->e:[F
+
     .line 16
-    iput p7, p0, Lvh1;->g:I
-
     .line 17
+    iput p6, p0, Lvh1;->f:I
+
     .line 18
-    iput-object p8, p0, Lvh1;->h:Lz81;
-
     .line 19
-    .line 20
-    iput-object p9, p0, Lvh1;->ii:Landroid/widget/Spinner;
-
-    .line 21
-    .line 22
     return-void
 .end method
 
 
 # virtual methods
-.method public final onShow(Landroid/content/DialogInterface;)V
-    .locals 14
+.method public final a()Z
+    .locals 1
 
     .line 1
-    iget-object v2, p0, Lvh1;->a:Lmo1;
+    const/4 v0, 0x3
 
     .line 2
+    iget p0, p0, Lvh1;->d:I
+
     .line 3
-    iget-object p1, v2, Lmo1;->c:Ljava/lang/Object;
-
     .line 4
-    .line 5
-    check-cast p1, Lw1;
+    if-eq p0, v0, :cond_0
 
+    .line 5
     .line 6
+    const/4 v0, 0x4
+
     .line 7
-    const/4 v0, -0x1
+    if-eq p0, v0, :cond_0
 
     .line 8
-    invoke-virtual {p1, v0}, Lw1;->h(I)Landroid/widget/Button;
-
     .line 9
+    const/4 p0, 0x0
+
     .line 10
+    return p0
+
     .line 11
-    move-result-object p1
+    :cond_0
+    const/4 p0, 0x1
 
     .line 12
-    new-instance v0, Lwh1;
-
-    .line 13
-    .line 14
-    iget-object v1, p0, Lvh1;->b:Lmo1;
-
-    .line 15
-    .line 16
-    iget-object v3, p0, Lvh1;->c:Ly81;
-
-    .line 17
-    .line 18
-    iget-object v4, p0, Lvh1;->d:Landroid/widget/TextView;
-
-    .line 19
-    .line 20
-    iget-object v5, p0, Lvh1;->e:Lxb1;
-
-    .line 21
-    .line 22
-    iget-object v6, p0, Lvh1;->f:Lvv0;
-
-    .line 23
-    .line 24
-    iget v7, p0, Lvh1;->g:I
-
-    .line 25
-    .line 26
-    invoke-direct/range {v0 .. v7}, Lwh1;-><init>(Lmo1;Lmo1;Ly81;Landroid/widget/TextView;Lxb1;Lvv0;I)V
-
-    .line 27
-    .line 28
-    .line 29
-    move-object v3, v5
-
-    .line 30
-    move v5, v7
-
-    .line 31
-    invoke-virtual {p1, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
-
-    .line 32
-    .line 33
-    .line 34
-    iget-object p1, v2, Lmo1;->c:Ljava/lang/Object;
-
-    .line 35
-    .line 36
-    move-object v9, p1
-
-    .line 37
-    check-cast v9, Lw1;
-
-    .line 38
-    .line 39
-    new-instance v8, Lgc0;
-
-    .line 40
-    .line 41
-    const/4 p1, 0x4
-
-    .line 42
-    invoke-direct {v8, v1, p1}, Lgc0;-><init>(Lmo1;B)V
-
-    .line 43
-    .line 44
-    .line 45
-    new-instance v0, Lzh1;
-
-    .line 46
-    .line 47
-    move-object v13, v6
-
-    .line 48
-    move-object v6, v2
-
-    .line 49
-    move-object v2, v4
-
-    .line 50
-    move-object v4, v13
-
-    .line 51
-    invoke-direct/range {v0 .. v6}, Lzh1;-><init>(Lmo1;Landroid/widget/TextView;Lxb1;Lvv0;ILmo1;)V
-
-    .line 52
-    .line 53
-    .line 54
-    move-object v4, v2
-
-    .line 55
-    move-object v2, v6
-
-    .line 56
-    move-object v6, v13
-
-    .line 57
-    iget-object v11, p0, Lvh1;->ii:Landroid/widget/Spinner;
-
-    .line 58
-    .line 59
-    if-nez v11, :cond_0
-
-    .line 60
-    .line 61
-    :goto_0
-    move-object v0, v1
-
-    .line 62
-    move-object v1, v4
-
-    .line 63
-    move v4, v5
-
-    .line 64
-    move-object v5, v2
-
-    .line 65
-    move-object v2, v3
-
-    .line 66
-    move-object v3, v6
-
-    .line 67
-    goto :goto_1
-
-    .line 68
-    :cond_0
-    const/4 p1, -0x3
-
-    .line 69
-    invoke-virtual {v9, p1}, Lw1;->h(I)Landroid/widget/Button;
-
-    .line 70
-    .line 71
-    .line 72
-    move-result-object p1
-
-    .line 73
-    new-instance v7, Lfc0;
-
-    .line 74
-    .line 75
-    iget-object v10, p0, Lvh1;->h:Lz81;
-
-    .line 76
-    .line 77
-    move-object v12, v0
-
-    .line 78
-    invoke-direct/range {v7 .. v12}, Lfc0;-><init>(Luj0;Lw1;Lz81;Landroid/widget/Spinner;Luj0;)V
-
-    .line 79
-    .line 80
-    .line 81
-    invoke-virtual {p1, v7}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
-
-    .line 82
-    .line 83
-    .line 84
-    goto :goto_0
-
-    .line 85
-    :goto_1
-    invoke-static/range {v0 .. v5}, Lhl2;->d0(Lmo1;Landroid/widget/TextView;Lxb1;Lvv0;ILmo1;)V
-
-    .line 86
-    .line 87
-    .line 88
-    return-void
+    return p0
 .end method

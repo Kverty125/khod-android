@@ -1,15 +1,22 @@
-.class public final Lzc2;
+.class public final synthetic Lzc2;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Landroid/content/DialogInterface$OnShowListener;
 
 
 # instance fields
-.field public final a:Ljava/util/LinkedHashMap;
+.field public final synthetic a:Landroid/app/AlertDialog;
+
+.field public final synthetic b:Lad2;
+
+.field public final synthetic c:Lmy0;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 1
+.method public synthetic constructor <init>(Landroid/app/AlertDialog;Lad2;Lmy0;)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -17,86 +24,66 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Ljava/util/LinkedHashMap;
+    iput-object p1, p0, Lzc2;->a:Landroid/app/AlertDialog;
 
     .line 5
     .line 6
-    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
+    iput-object p2, p0, Lzc2;->b:Lad2;
 
     .line 7
     .line 8
-    .line 9
-    iput-object v0, p0, Lzc2;->a:Ljava/util/LinkedHashMap;
+    iput-object p3, p0, Lzc2;->c:Lmy0;
 
+    .line 9
     .line 10
-    .line 11
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()V
-    .locals 2
+.method public final onShow(Landroid/content/DialogInterface;)V
+    .locals 6
 
     .line 1
-    iget-object p0, p0, Lzc2;->a:Ljava/util/LinkedHashMap;
+    const/4 p1, -0x1
 
     .line 2
-    .line 3
-    invoke-virtual {p0}, Ljava/util/LinkedHashMap;->values()Ljava/util/Collection;
+    iget-object v3, p0, Lzc2;->a:Landroid/app/AlertDialog;
 
+    .line 3
     .line 4
+    invoke-virtual {v3, p1}, Landroid/app/AlertDialog;->getButton(I)Landroid/widget/Button;
+
     .line 5
     .line 6
-    move-result-object v0
-
     .line 7
-    invoke-interface {v0}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
+    move-result-object v2
 
     .line 8
+    new-instance v0, Lhp;
+
     .line 9
     .line 10
-    move-result-object v0
+    const/4 v5, 0x4
 
     .line 11
-    :goto_0
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+    iget-object v1, p0, Lzc2;->b:Lad2;
 
     .line 12
     .line 13
-    .line 14
-    move-result v1
+    iget-object v4, p0, Lzc2;->c:Lmy0;
 
+    .line 14
     .line 15
-    if-eqz v1, :cond_0
+    invoke-direct/range {v0 .. v5}, Lhp;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 16
     .line 17
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
     .line 18
+    invoke-virtual {v2, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
     .line 19
     .line 20
-    move-result-object v1
-
     .line 21
-    check-cast v1, Lwc2;
-
-    .line 22
-    .line 23
-    invoke-virtual {v1}, Lwc2;->a()V
-
-    .line 24
-    .line 25
-    .line 26
-    goto :goto_0
-
-    .line 27
-    :cond_0
-    invoke-virtual {p0}, Ljava/util/LinkedHashMap;->clear()V
-
-    .line 28
-    .line 29
-    .line 30
     return-void
 .end method

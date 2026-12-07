@@ -1,192 +1,157 @@
 package defpackage;
 
-import java.util.ArrayList;
-import java.util.Iterator;
-import java.util.List;
-import java.util.Map;
+import android.animation.ValueAnimator;
+import android.view.View;
+import java.io.BufferedReader;
+import java.io.InputStream;
+import java.io.InputStreamReader;
+import java.io.OutputStream;
+import java.net.HttpURLConnection;
+import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class cr {
-    public final Map a;
-    public final List b;
-    public final long c;
-    public final long d;
-    public final int e;
+public final class cr implements Runnable {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ Object d;
+    public final /* synthetic */ Object e;
+    public final /* synthetic */ Object f;
+    public final /* synthetic */ Object g;
 
-    public cr(Map map, List list, long j, long j2, int i) {
-        this.a = map;
-        this.b = list;
-        this.c = j;
-        this.d = j2;
-        this.e = i;
+    public cr(ag agVar, dr drVar, w21 w21Var, t21 t21Var) {
+        this.c = (byte) 0;
+        this.g = agVar;
+        this.d = drVar;
+        this.e = w21Var;
+        this.f = t21Var;
     }
 
-    public static cr a(cr crVar, Map map, List list, long j, long j2, int i, int i2) {
-        if ((i2 & 1) != 0) {
-            map = crVar.a;
-        }
-        Map map2 = map;
-        if ((i2 & 2) != 0) {
-            list = crVar.b;
-        }
-        List list2 = list;
-        if ((i2 & 4) != 0) {
-            j = crVar.c;
-        }
-        long j3 = j;
-        if ((i2 & 8) != 0) {
-            j2 = crVar.d;
-        }
-        long j4 = j2;
-        if ((i2 & 16) != 0) {
-            i = crVar.e;
-        }
-        return new cr(map2, list2, j3, j4, i);
-    }
-
-    public final int b() {
-        int iC = c();
-        if (iC < 0) {
-            iC = 0;
-        }
-        return (int) ((Math.sqrt(((((double) iC) / 25.0d) * 4.0d) + 1.0d) + 1.0d) / 2.0d);
-    }
-
-    public final int c() {
-        Iterator it = this.a.values().iterator();
-        long j = 0;
-        while (it.hasNext()) {
-            j += (long) ((m31) it.next()).c;
-        }
-        return (int) lr.nn(j + ((long) this.e), 0L, 2147483647L);
-    }
-
-    public final m31 d(String str) {
-        str.getClass();
-        m31 m31Var = (m31) this.a.get(str);
-        return m31Var == null ? new m31(800, 0, 0, 0) : m31Var;
-    }
-
-    /* JADX WARN: Code duplicated, block: B:41:0x00ed  */
-    /* JADX WARN: Code duplicated, block: B:42:0x00ef  */
-    /* JADX WARN: Code duplicated, block: B:46:0x0115  */
-    /* JADX WARN: Code duplicated, block: B:52:0x0122 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:54:0x010f A[SYNTHETIC] */
-    public final nf1 e(String str, hl1 hl1Var, dr drVar, long j) {
-        double d;
-        double d2;
-        double d3;
-        int i;
-        ArrayList arrayList;
-        str.getClass();
-        hl1Var.getClass();
-        String str2 = hl1Var.a;
-        m31 m31VarD = d(str);
-        int i2 = m31VarD.b;
-        int i3 = hl1Var.d;
-        int i4 = m31VarD.a;
-        double dPow = 1.0d / (Math.pow(10.0d, ((double) (i3 - i4)) / 400.0d) + 1.0d);
-        dr drVar2 = dr.c;
-        if (drVar == drVar2) {
-            d = 1.0d;
-            d2 = 1.0d;
-        } else {
-            d = 0.0d;
-            d2 = 1.0d;
-        }
-        int iLl = lr.ll((int) (((d - dPow) * ((double) (i2 < 20 ? 60 : 24))) + ((double) i4)), 400, 3000);
-        int iOrdinal = drVar.ordinal();
-        int iD3 = 0;
-        if (iOrdinal == 0) {
-            int iLl2 = lr.ll((i3 - 400) / 100, 0, 30) + 10;
-            if (j <= 0) {
-                iD3 = iLl2;
-            } else {
-                double d4 = iLl2;
-                long jLl = (((long) (lr.ll(i3, 400, 3000) - 400)) * 12) + 12000;
-                if (j <= 0 || jLl <= 0) {
-                    d3 = d2;
-                } else {
-                    double d5 = j / jLl;
-                    if (d5 <= 0.4d) {
-                        d3 = 1.75d;
-                    } else if (d5 < d2) {
-                        d3 = 1.75d - ((d5 - 0.4d) * 1.25d);
-                    } else {
-                        d3 = d5 <= 2.5d ? d2 - ((d5 - d2) * 0.3333333333333333d) : 0.5d;
+    @Override // java.lang.Runnable
+    public final void run() {
+        Object or1Var;
+        byte b = this.c;
+        String strA3 = null;
+        Object obj = this.g;
+        Object obj2 = this.f;
+        Object obj3 = this.e;
+        Object obj4 = this.d;
+        switch (b) {
+            case 0:
+                er erVar = (er) ((ag) obj).d;
+                w21 w21Var = (w21) obj3;
+                dr drVar = (dr) obj4;
+                if (drVar != null) {
+                    erVar.a2 = true;
+                    drVar.b.c(false);
+                    erVar.a2 = false;
+                }
+                if (w21Var.isEnabled() && w21Var.hasSubMenu()) {
+                    ((t21) obj2).qq(w21Var, null, 4);
+                    return;
+                }
+                return;
+            case 1:
+                fn fnVar = (fn) obj4;
+                HttpURLConnection httpURLConnection = (HttpURLConnection) obj3;
+                try {
+                    try {
+                        if (fnVar.uu() instanceof i81) {
+                            JSONObject jSONObject = (JSONObject) obj;
+                            httpURLConnection.setConnectTimeout(6000);
+                            httpURLConnection.setReadTimeout(32000);
+                            httpURLConnection.setInstanceFollowRedirects(false);
+                            httpURLConnection.setUseCaches(false);
+                            httpURLConnection.setRequestProperty("Authorization", "Bearer ".concat(((ph2) obj2).d1()));
+                            if (jSONObject != null) {
+                                httpURLConnection.setRequestMethod("POST");
+                                httpURLConnection.setDoOutput(true);
+                                httpURLConnection.setRequestProperty("Content-Type", "application/json");
+                                OutputStream outputStream = httpURLConnection.getOutputStream();
+                                try {
+                                    String string = jSONObject.toString();
+                                    string.getClass();
+                                    byte[] bytes = string.getBytes(xr.a);
+                                    bytes.getClass();
+                                    outputStream.write(bytes);
+                                    outputStream.close();
+                                } catch (Throwable th) {
+                                    try {
+                                        throw th;
+                                    } catch (Throwable th2) {
+                                        wr.h(outputStream, th);
+                                        throw th2;
+                                    }
+                                }
+                            }
+                            int responseCode = httpURLConnection.getResponseCode();
+                            if (200 > responseCode || responseCode >= 300) {
+                                InputStream errorStream = httpURLConnection.getErrorStream();
+                                if (errorStream != null) {
+                                    BufferedReader bufferedReader = new BufferedReader(new InputStreamReader(errorStream, xr.a), 8192);
+                                    try {
+                                        strA3 = ho1.a3(bufferedReader);
+                                        bufferedReader.close();
+                                    } catch (Throwable th3) {
+                                        try {
+                                            throw th3;
+                                        } catch (Throwable th4) {
+                                            wr.h(bufferedReader, th3);
+                                            throw th4;
+                                        }
+                                    }
+                                }
+                                try {
+                                    if (strA3 == null) {
+                                        strA3 = "";
+                                    }
+                                    or1Var = new JSONObject(strA3).getString("error");
+                                    break;
+                                } catch (Throwable th5) {
+                                    or1Var = new or1(th5);
+                                }
+                                if (or1Var instanceof or1) {
+                                    or1Var = "unavailable";
+                                }
+                                or1Var.getClass();
+                                throw new xs((String) or1Var);
+                            }
+                            InputStream inputStream = httpURLConnection.getInputStream();
+                            inputStream.getClass();
+                            BufferedReader bufferedReader2 = new BufferedReader(new InputStreamReader(inputStream, xr.a), 8192);
+                            try {
+                                JSONObject jSONObject2 = new JSONObject(ho1.a3(bufferedReader2));
+                                bufferedReader2.close();
+                                fnVar.e(jSONObject2);
+                            } catch (Throwable th6) {
+                                try {
+                                    throw th6;
+                                } catch (Throwable th7) {
+                                    wr.h(bufferedReader2, th6);
+                                    throw th7;
+                                }
+                            }
+                        }
+                    } catch (Throwable th8) {
+                        httpURLConnection.disconnect();
+                        throw th8;
                     }
+                } catch (Exception e) {
+                    fnVar.e(new or1(e));
                 }
-                iD3 = f92.d3(d4 * d3);
-            }
-            int iNn = (int) lr.nn(((long) i2) + 1, 0L, 2147483647L);
-            int iNn2 = (int) lr.nn(((long) m31VarD.c) + ((long) iD3), 0L, 2147483647L);
-            long j2 = m31VarD.d;
-            if (drVar == drVar2) {
-                i = 1;
-            } else {
-                i = 0;
-            }
-            m31 m31Var = new m31(iLl, iNn, iNn2, (int) lr.nn(j2 + ((long) i), 0L, 2147483647L));
-            arrayList = new ArrayList();
-            for (Object obj : this.b) {
-                if (!jq0.b((String) obj, str2)) {
-                    arrayList.add(obj);
-                }
-            }
-            cr crVarA = a(this, f01.f1(this.a, new nf1(str, m31Var)), ny.L(3000, ny.z(arrayList, str2)), 0L, 0L, 0, 28);
-            return new nf1(crVarA, new br(iD3, m31VarD.a, iLl, m31VarD.a(), m31Var.a(), b(), crVarA.b()));
+                httpURLConnection.disconnect();
+                return;
+            default:
+                cg2.ii((View) obj4, (gg2) obj3, (h11) obj2);
+                ((ValueAnimator) obj).start();
+                return;
         }
-        if (iOrdinal == 1) {
-            iD3 = 4;
-        } else if (iOrdinal != 2) {
-            e40.oo();
-            return null;
-        }
-        int iNn3 = (int) lr.nn(((long) i2) + 1, 0L, 2147483647L);
-        int iNn4 = (int) lr.nn(((long) m31VarD.c) + ((long) iD3), 0L, 2147483647L);
-        long j3 = m31VarD.d;
-        if (drVar == drVar2) {
-            i = 1;
-        } else {
-            i = 0;
-        }
-        m31 m31Var2 = new m31(iLl, iNn3, iNn4, (int) lr.nn(j3 + ((long) i), 0L, 2147483647L));
-        arrayList = new ArrayList();
-        while (r2.hasNext()) {
-            if (!jq0.b((String) obj, str2)) {
-                arrayList.add(obj);
-            }
-        }
-        cr crVarA2 = a(this, f01.f1(this.a, new nf1(str, m31Var2)), ny.L(3000, ny.z(arrayList, str2)), 0L, 0L, 0, 28);
-        return new nf1(crVarA2, new br(iD3, m31VarD.a, iLl, m31VarD.a(), m31Var2.a(), b(), crVarA2.b()));
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof cr)) {
-            return false;
-        }
-        cr crVar = (cr) obj;
-        return this.a.equals(crVar.a) && this.b.equals(crVar.b) && this.c == crVar.c && this.d == crVar.d && this.e == crVar.e;
-    }
-
-    public final int hashCode() {
-        return Integer.hashCode(this.e) + in0.h(this.d, in0.h(this.c, in0.g(this.a.hashCode() * 31, 31, this.b), 31), 31);
-    }
-
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("ChallengeProgress(modes=");
-        sb.append(this.a);
-        sb.append(", seen=");
-        sb.append(this.b);
-        sb.append(", dailyDay=");
-        sb.append(this.c);
-        sb.append(", dailyMs=");
-        sb.append(this.d);
-        sb.append(", bonus=");
-        return in0.pp(sb, this.e, ")");
+    public /* synthetic */ cr(Object obj, Object obj2, Object obj3, Object obj4, byte b) {
+        this.c = b;
+        this.d = obj;
+        this.e = obj2;
+        this.f = obj3;
+        this.g = obj4;
     }
 }

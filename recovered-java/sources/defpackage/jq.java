@@ -1,47 +1,35 @@
 package defpackage;
 
-import android.os.Handler;
-import android.os.SystemClock;
-import android.view.View;
-import com.chess.assistant.CaptureService;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class jq implements View.OnAttachStateChangeListener {
-    public final /* synthetic */ CaptureService c;
-    public final /* synthetic */ v4 d;
-    public final /* synthetic */ tc e;
+public final class jq {
+    public static final jq c;
+    public static final jq d;
+    public static final jq e;
+    public static final jq f;
+    public static final /* synthetic */ jq[] g;
 
-    public jq(CaptureService captureService, v4 v4Var, tc tcVar) {
-        this.c = captureService;
-        this.d = v4Var;
-        this.e = tcVar;
+    static {
+        jq jqVar = new jq("NONE", 0);
+        c = jqVar;
+        jq jqVar2 = new jq("NO_BOARD", 1);
+        d = jqVar2;
+        jq jqVar3 = new jq("PAUSE", 2);
+        e = jqVar3;
+        jq jqVar4 = new jq("DRAUGHTS_RULE", 3);
+        f = jqVar4;
+        jq[] jqVarArr = {jqVar, jqVar2, jqVar3, jqVar4};
+        g = jqVarArr;
+        r40.qq(jqVarArr);
     }
 
-    @Override // android.view.View.OnAttachStateChangeListener
-    public final void onViewAttachedToWindow(View view) {
-        view.getClass();
-        Handler handler = this.c.q;
-        long jUptimeMillis = SystemClock.uptimeMillis();
-        tc tcVar = this.e;
-        tcVar.c = Long.valueOf(jUptimeMillis + tcVar.b);
-        handler.postDelayed(this.d, tcVar.b);
+    public static jq valueOf(String str) {
+        return (jq) Enum.valueOf(jq.class, str);
     }
 
-    @Override // android.view.View.OnAttachStateChangeListener
-    public final void onViewDetachedFromWindow(View view) {
-        view.getClass();
-        this.c.q.removeCallbacks(this.d);
-        long jUptimeMillis = SystemClock.uptimeMillis();
-        tc tcVar = this.e;
-        Long l = (Long) tcVar.c;
-        if (l != null) {
-            long jLongValue = l.longValue() - jUptimeMillis;
-            if (jLongValue < 0) {
-                jLongValue = 0;
-            }
-            tcVar.b = jLongValue;
-        }
-        tcVar.c = null;
+    public static jq[] values() {
+        return (jq[]) g.clone();
     }
 }

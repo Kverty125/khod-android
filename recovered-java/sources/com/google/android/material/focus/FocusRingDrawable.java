@@ -22,37 +22,37 @@ import android.util.AttributeSet;
 import android.util.StateSet;
 import android.util.TypedValue;
 import android.view.animation.OvershootInterpolator;
-import defpackage.dh0;
-import defpackage.eh0;
+import defpackage.bb2;
+import defpackage.co1;
 import defpackage.h;
-import defpackage.iq0;
-import defpackage.lg1;
-import defpackage.mm1;
-import defpackage.q90;
+import defpackage.m21;
+import defpackage.os1;
+import defpackage.ow1;
+import defpackage.ph0;
+import defpackage.qh0;
+import defpackage.qw1;
 import defpackage.so;
-import defpackage.u11;
-import defpackage.xu1;
-import defpackage.yq1;
-import defpackage.zu1;
+import defpackage.wh1;
+import defpackage.z90;
 import java.io.IOException;
 import java.lang.ref.WeakReference;
 import org.xmlpull.v1.XmlPullParser;
 import org.xmlpull.v1.XmlPullParserException;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public class FocusRingDrawable extends DrawableWrapper {
     public static final ColorDrawable rr = new ColorDrawable(0);
     public static final int[] ss = {R.attr.state_focused, R.attr.state_window_focused};
     public static final OvershootInterpolator tt = new OvershootInterpolator(4.0f);
-    public static final dh0 uu = new dh0("interpolation");
+    public static final ph0 uu = new ph0("interpolation");
     public final Paint c;
     public final RectF d;
     public final Rect e;
     public final Path f;
     public final Path g;
     public final Matrix h;
-    public final lg1 ii;
+    public final wh1 ii;
     public WeakReference jj;
     public float kk;
     public ObjectAnimator ll;
@@ -60,9 +60,9 @@ public class FocusRingDrawable extends DrawableWrapper {
     public boolean nn;
     public boolean oo;
     public boolean pp;
-    public eh0 qq;
+    public qh0 qq;
 
-    public FocusRingDrawable(eh0 eh0Var, Resources resources) {
+    public FocusRingDrawable(qh0 qh0Var, Resources resources) {
         super(null);
         Paint paint = new Paint(1);
         this.c = paint;
@@ -71,14 +71,14 @@ public class FocusRingDrawable extends DrawableWrapper {
         this.f = new Path();
         this.g = new Path();
         this.h = new Matrix();
-        this.ii = lg1.d();
+        this.ii = wh1.d();
         this.kk = -1.0f;
         this.mm = 1.0f;
         this.oo = false;
         this.pp = false;
-        eh0 eh0Var2 = new eh0(eh0Var);
-        this.qq = eh0Var2;
-        Drawable.ConstantState constantState = eh0Var2.a;
+        qh0 qh0Var2 = new qh0(qh0Var);
+        this.qq = qh0Var2;
+        Drawable.ConstantState constantState = qh0Var2.a;
         if (constantState != null) {
             setDrawable(resources != null ? constantState.newDrawable(resources) : constantState.newDrawable());
         }
@@ -129,7 +129,7 @@ public class FocusRingDrawable extends DrawableWrapper {
         }
         WeakReference weakReference = this.jj;
         if (weakReference != null && weakReference.get() != null) {
-            rectF.set(((u11) this.jj.get()).getBounds());
+            rectF.set(((m21) this.jj.get()).getBounds());
             return;
         }
         if (!(getDrawable() instanceof RippleDrawable)) {
@@ -178,22 +178,22 @@ public class FocusRingDrawable extends DrawableWrapper {
     /* JADX WARN: Code duplicated, block: B:22:0x004f  */
     /* JADX WARN: Code duplicated, block: B:29:0x0070  */
     public final void d(Resources.Theme theme) {
-        TypedValue typedValueB3;
-        TypedArray typedArrayObtainStyledAttributes = theme.obtainStyledAttributes(mm1.e);
+        TypedValue typedValueA3;
+        TypedArray typedArrayObtainStyledAttributes = theme.obtainStyledAttributes(co1.e);
         int i = this.qq.d;
-        if (i != Integer.MIN_VALUE && (typedValueB3 = iq0.b3(theme, i)) != null) {
-            eh0 eh0Var = this.qq;
-            eh0Var.c = typedValueB3.data != 0;
-            eh0Var.e = true;
+        if (i != Integer.MIN_VALUE && (typedValueA3 = bb2.a3(theme, i)) != null) {
+            qh0 qh0Var = this.qq;
+            qh0Var.c = typedValueA3.data != 0;
+            qh0Var.e = true;
         }
-        eh0 eh0Var2 = this.qq;
-        if (!eh0Var2.e) {
-            eh0Var2.c = iq0.c0(theme, com.aero.khod.R.attr.focusRingsEnabled, eh0Var2.c);
+        qh0 qh0Var2 = this.qq;
+        if (!qh0Var2.e) {
+            qh0Var2.c = bb2.b0(theme, com.aero.khod.R.attr.focusRingsEnabled, qh0Var2.c);
         }
-        eh0 eh0Var3 = this.qq;
-        if (eh0Var3.c) {
-            int color = eh0Var3.f;
-            int i2 = eh0Var3.g;
+        qh0 qh0Var3 = this.qq;
+        if (qh0Var3.c) {
+            int color = qh0Var3.f;
+            int i2 = qh0Var3.g;
             if (color == Integer.MIN_VALUE) {
                 if (i2 != Integer.MIN_VALUE) {
                     TypedValue typedValue = new TypedValue();
@@ -206,10 +206,10 @@ public class FocusRingDrawable extends DrawableWrapper {
                     color = typedArrayObtainStyledAttributes.getColor(5, -16777216);
                 }
             }
-            eh0Var3.f = color;
-            eh0 eh0Var4 = this.qq;
-            int color2 = eh0Var4.h;
-            int i3 = eh0Var4.ii;
+            qh0Var3.f = color;
+            qh0 qh0Var4 = this.qq;
+            int color2 = qh0Var4.h;
+            int i3 = qh0Var4.ii;
             if (color2 == Integer.MIN_VALUE) {
                 if (i3 != Integer.MIN_VALUE) {
                     TypedValue typedValue2 = new TypedValue();
@@ -222,33 +222,33 @@ public class FocusRingDrawable extends DrawableWrapper {
                     color2 = typedArrayObtainStyledAttributes.getColor(1, -1);
                 }
             }
-            eh0Var4.h = color2;
-            eh0 eh0Var5 = this.qq;
-            eh0Var5.jj = e(eh0Var5.jj, theme, eh0Var5.kk, typedArrayObtainStyledAttributes, 6, com.aero.khod.R.dimen.mtrl_focus_ring_outer_stroke_width);
-            eh0 eh0Var6 = this.qq;
-            eh0Var6.ll = e(eh0Var6.ll, theme, eh0Var6.mm, typedArrayObtainStyledAttributes, 3, com.aero.khod.R.dimen.mtrl_focus_ring_inner_stroke_width);
-            eh0 eh0Var7 = this.qq;
-            eh0Var7.nn = e(eh0Var7.nn, theme, eh0Var7.oo, typedArrayObtainStyledAttributes, 7, 0);
-            eh0 eh0Var8 = this.qq;
-            eh0Var8.pp = e(eh0Var8.pp, theme, eh0Var8.qq, typedArrayObtainStyledAttributes, 4, 0);
+            qh0Var4.h = color2;
+            qh0 qh0Var5 = this.qq;
+            qh0Var5.jj = e(qh0Var5.jj, theme, qh0Var5.kk, typedArrayObtainStyledAttributes, 6, com.aero.khod.R.dimen.mtrl_focus_ring_outer_stroke_width);
+            qh0 qh0Var6 = this.qq;
+            qh0Var6.ll = e(qh0Var6.ll, theme, qh0Var6.mm, typedArrayObtainStyledAttributes, 3, com.aero.khod.R.dimen.mtrl_focus_ring_inner_stroke_width);
+            qh0 qh0Var7 = this.qq;
+            qh0Var7.nn = e(qh0Var7.nn, theme, qh0Var7.oo, typedArrayObtainStyledAttributes, 7, 0);
+            qh0 qh0Var8 = this.qq;
+            qh0Var8.pp = e(qh0Var8.pp, theme, qh0Var8.qq, typedArrayObtainStyledAttributes, 4, 0);
             if (Float.isNaN(this.qq.pp)) {
                 this.qq.pp = 0.0f;
             }
-            eh0 eh0Var9 = this.qq;
-            eh0Var9.rr = e(eh0Var9.rr, theme, eh0Var9.ss, typedArrayObtainStyledAttributes, 2, com.aero.khod.R.dimen.mtrl_focus_ring_inner_stroke_inset);
-            eh0 eh0Var10 = this.qq;
-            int i4 = eh0Var10.uu;
-            int[] iArr = mm1.rr;
+            qh0 qh0Var9 = this.qq;
+            qh0Var9.rr = e(qh0Var9.rr, theme, qh0Var9.ss, typedArrayObtainStyledAttributes, 2, com.aero.khod.R.dimen.mtrl_focus_ring_inner_stroke_inset);
+            qh0 qh0Var10 = this.qq;
+            int i4 = qh0Var10.uu;
+            int[] iArr = co1.rr;
             if (i4 != Integer.MIN_VALUE) {
-                eh0Var10.tt = zu1.f(theme.obtainStyledAttributes(i4, iArr), new h(0.0f)).a();
+                qh0Var10.tt = qw1.f(theme.obtainStyledAttributes(i4, iArr), new h(0.0f)).a();
             } else {
-                int i5 = eh0Var10.vv;
+                int i5 = qh0Var10.vv;
                 if (i5 == Integer.MIN_VALUE) {
                     i5 = com.aero.khod.R.attr.focusRingsShapeAppearance;
                 }
-                TypedValue typedValueB4 = iq0.b3(theme, i5);
-                if (typedValueB4 != null) {
-                    this.qq.tt = zu1.f(theme.obtainStyledAttributes(typedValueB4.resourceId, iArr), new h(0.0f)).a();
+                TypedValue typedValueA4 = bb2.a3(theme, i5);
+                if (typedValueA4 != null) {
+                    this.qq.tt = qw1.f(theme.obtainStyledAttributes(typedValueA4.resourceId, iArr), new h(0.0f)).a();
                 }
             }
         }
@@ -271,34 +271,34 @@ public class FocusRingDrawable extends DrawableWrapper {
         Drawable drawable;
         int radius;
         super.draw(canvas);
-        eh0 eh0Var = this.qq;
-        if (eh0Var.c && this.oo) {
-            float f = eh0Var.pp;
-            float f2 = eh0Var.jj / 2.0f;
+        qh0 qh0Var = this.qq;
+        if (qh0Var.c && this.oo) {
+            float f = qh0Var.pp;
+            float f2 = qh0Var.jj / 2.0f;
             float f3 = this.mm;
             float f4 = (f2 * f3) + f;
-            float f5 = ((eh0Var.ll / 2.0f) * f3) + f + eh0Var.rr;
+            float f5 = ((qh0Var.ll / 2.0f) * f3) + f + qh0Var.rr;
             Path path = this.g;
             if (path.isEmpty()) {
                 WeakReference weakReference = this.jj;
                 if (weakReference == null || weakReference.get() == null) {
                     path = null;
                 } else {
-                    path = ((u11) this.jj.get()).kk;
+                    path = ((m21) this.jj.get()).kk;
                     if (path.isEmpty()) {
                         path = null;
                     }
                 }
             }
             Path path2 = path;
-            eh0 eh0Var2 = this.qq;
+            qh0 qh0Var2 = this.qq;
             if (path2 != null) {
-                b(canvas, path2, f5, eh0Var2.ll, eh0Var2.h);
-                eh0 eh0Var3 = this.qq;
-                b(canvas, path2, f4, eh0Var3.jj, eh0Var3.f);
+                b(canvas, path2, f5, qh0Var2.ll, qh0Var2.h);
+                qh0 qh0Var3 = this.qq;
+                b(canvas, path2, f4, qh0Var3.jj, qh0Var3.f);
                 return;
             }
-            if (Float.isNaN(eh0Var2.nn)) {
+            if (Float.isNaN(qh0Var2.nn)) {
                 fMax = this.kk;
                 if (fMax < 0.0f) {
                     WeakReference weakReference2 = this.jj;
@@ -310,10 +310,10 @@ public class FocusRingDrawable extends DrawableWrapper {
                             fMax = radius;
                         }
                     } else {
-                        u11 u11Var = (u11) this.jj.get();
-                        float fB = u11Var.b(u11Var.d(), u11Var.d.a.c(), u11Var.a3);
+                        m21 m21Var = (m21) this.jj.get();
+                        float fB = m21Var.b(m21Var.d(), m21Var.d.a.c(), m21Var.a3);
                         if (fB >= 0.0f) {
-                            fB *= u11Var.d.ii;
+                            fB *= m21Var.d.ii;
                         }
                         if (fB >= 0.0f) {
                             fMax = Math.max(0.0f, fB - (this.qq.jj / 2.0f));
@@ -331,9 +331,9 @@ public class FocusRingDrawable extends DrawableWrapper {
                 fMax = this.qq.nn;
             }
             float fMax2 = Math.max(0.0f, fMax - (this.qq.jj / 2.0f));
-            eh0 eh0Var4 = this.qq;
-            float f6 = eh0Var4.ll;
-            int i = eh0Var4.h;
+            qh0 qh0Var4 = this.qq;
+            float f6 = qh0Var4.ll;
+            int i = qh0Var4.h;
             RectF rectF = this.d;
             a(rectF);
             rectF.inset(f5, f5);
@@ -342,9 +342,9 @@ public class FocusRingDrawable extends DrawableWrapper {
             paint.setStrokeWidth(f7);
             paint.setColor(i);
             canvas.drawRoundRect(rectF, fMax2, fMax2, paint);
-            eh0 eh0Var5 = this.qq;
-            float f8 = eh0Var5.jj;
-            int i2 = eh0Var5.f;
+            qh0 qh0Var5 = this.qq;
+            float f8 = qh0Var5.jj;
+            int i2 = qh0Var5.f;
             a(rectF);
             rectF.inset(f4, f4);
             paint.setStrokeWidth(f8 * this.mm);
@@ -353,31 +353,31 @@ public class FocusRingDrawable extends DrawableWrapper {
         }
     }
 
-    public final void f(xu1 xu1Var) {
+    public final void f(ow1 ow1Var) {
         RectF rectF = this.d;
         a(rectF);
-        zu1 zu1VarB = xu1Var.b(ss);
-        boolean zH = zu1VarB.h(rectF);
+        qw1 qw1VarB = ow1Var.b(ss);
+        boolean zH = qw1VarB.h(rectF);
         Path path = this.g;
         if (!zH) {
-            this.ii.a(zu1VarB, null, 1.0f, rectF, null, path);
+            this.ii.a(qw1VarB, null, 1.0f, rectF, null, path);
             this.kk = -1.0f;
             return;
         }
-        eh0 eh0Var = this.qq;
-        float f = ((eh0Var.jj / 2.0f) * this.mm) + eh0Var.pp;
+        qh0 qh0Var = this.qq;
+        float f = ((qh0Var.jj / 2.0f) * this.mm) + qh0Var.pp;
         rectF.inset(f, f);
-        this.kk = zu1VarB.e.a(rectF);
+        this.kk = qw1VarB.e.a(rectF);
         path.reset();
     }
 
     @Override // android.graphics.drawable.DrawableWrapper, android.graphics.drawable.Drawable
     public final Drawable.ConstantState getConstantState() {
-        eh0 eh0Var = this.qq;
-        if (eh0Var.a == null) {
+        qh0 qh0Var = this.qq;
+        if (qh0Var.a == null) {
             return null;
         }
-        eh0Var.b = getChangingConfigurations();
+        qh0Var.b = getChangingConfigurations();
         return this.qq;
     }
 
@@ -393,53 +393,53 @@ public class FocusRingDrawable extends DrawableWrapper {
     @Override // android.graphics.drawable.DrawableWrapper, android.graphics.drawable.Drawable
     public final void inflate(Resources resources, XmlPullParser xmlPullParser, AttributeSet attributeSet, Resources.Theme theme) throws XmlPullParserException, IOException {
         super.inflate(resources, xmlPullParser, attributeSet, theme);
-        int[] iArr = mm1.e;
+        int[] iArr = co1.e;
         TypedArray typedArrayObtainStyledAttributes = theme != null ? theme.obtainStyledAttributes(attributeSet, iArr, 0, 0) : resources.obtainAttributes(attributeSet, iArr);
         this.qq.d = c(typedArrayObtainStyledAttributes, 0);
         if (this.qq.d == Integer.MIN_VALUE && typedArrayObtainStyledAttributes.hasValue(0)) {
-            eh0 eh0Var = this.qq;
-            eh0Var.c = typedArrayObtainStyledAttributes.getBoolean(0, eh0Var.c);
+            qh0 qh0Var = this.qq;
+            qh0Var.c = typedArrayObtainStyledAttributes.getBoolean(0, qh0Var.c);
             this.qq.e = true;
         }
         this.qq.g = c(typedArrayObtainStyledAttributes, 5);
-        eh0 eh0Var2 = this.qq;
-        if (eh0Var2.g == Integer.MIN_VALUE) {
-            eh0Var2.f = typedArrayObtainStyledAttributes.getColor(5, Integer.MIN_VALUE);
+        qh0 qh0Var2 = this.qq;
+        if (qh0Var2.g == Integer.MIN_VALUE) {
+            qh0Var2.f = typedArrayObtainStyledAttributes.getColor(5, Integer.MIN_VALUE);
         }
         this.qq.ii = c(typedArrayObtainStyledAttributes, 1);
-        eh0 eh0Var3 = this.qq;
-        if (eh0Var3.ii == Integer.MIN_VALUE) {
-            eh0Var3.h = typedArrayObtainStyledAttributes.getColor(1, Integer.MIN_VALUE);
+        qh0 qh0Var3 = this.qq;
+        if (qh0Var3.ii == Integer.MIN_VALUE) {
+            qh0Var3.h = typedArrayObtainStyledAttributes.getColor(1, Integer.MIN_VALUE);
         }
         this.qq.kk = c(typedArrayObtainStyledAttributes, 6);
-        eh0 eh0Var4 = this.qq;
-        if (eh0Var4.kk == Integer.MIN_VALUE) {
-            eh0Var4.jj = typedArrayObtainStyledAttributes.getDimension(6, Float.NaN);
+        qh0 qh0Var4 = this.qq;
+        if (qh0Var4.kk == Integer.MIN_VALUE) {
+            qh0Var4.jj = typedArrayObtainStyledAttributes.getDimension(6, Float.NaN);
         }
         this.qq.mm = c(typedArrayObtainStyledAttributes, 3);
-        eh0 eh0Var5 = this.qq;
-        if (eh0Var5.mm == Integer.MIN_VALUE) {
-            eh0Var5.ll = typedArrayObtainStyledAttributes.getDimension(3, Float.NaN);
+        qh0 qh0Var5 = this.qq;
+        if (qh0Var5.mm == Integer.MIN_VALUE) {
+            qh0Var5.ll = typedArrayObtainStyledAttributes.getDimension(3, Float.NaN);
         }
         this.qq.mm = c(typedArrayObtainStyledAttributes, 3);
-        eh0 eh0Var6 = this.qq;
-        if (eh0Var6.mm == Integer.MIN_VALUE) {
-            eh0Var6.ll = typedArrayObtainStyledAttributes.getDimension(3, Float.NaN);
+        qh0 qh0Var6 = this.qq;
+        if (qh0Var6.mm == Integer.MIN_VALUE) {
+            qh0Var6.ll = typedArrayObtainStyledAttributes.getDimension(3, Float.NaN);
         }
         this.qq.oo = c(typedArrayObtainStyledAttributes, 7);
-        eh0 eh0Var7 = this.qq;
-        if (eh0Var7.oo == Integer.MIN_VALUE) {
-            eh0Var7.nn = typedArrayObtainStyledAttributes.getDimension(7, Float.NaN);
+        qh0 qh0Var7 = this.qq;
+        if (qh0Var7.oo == Integer.MIN_VALUE) {
+            qh0Var7.nn = typedArrayObtainStyledAttributes.getDimension(7, Float.NaN);
         }
         this.qq.qq = c(typedArrayObtainStyledAttributes, 4);
-        eh0 eh0Var8 = this.qq;
-        if (eh0Var8.qq == Integer.MIN_VALUE) {
-            eh0Var8.pp = typedArrayObtainStyledAttributes.getDimension(4, Float.NaN);
+        qh0 qh0Var8 = this.qq;
+        if (qh0Var8.qq == Integer.MIN_VALUE) {
+            qh0Var8.pp = typedArrayObtainStyledAttributes.getDimension(4, Float.NaN);
         }
         this.qq.ss = c(typedArrayObtainStyledAttributes, 2);
-        eh0 eh0Var9 = this.qq;
-        if (eh0Var9.ss == Integer.MIN_VALUE) {
-            eh0Var9.rr = typedArrayObtainStyledAttributes.getDimension(2, Float.NaN);
+        qh0 qh0Var9 = this.qq;
+        if (qh0Var9.ss == Integer.MIN_VALUE) {
+            qh0Var9.rr = typedArrayObtainStyledAttributes.getDimension(2, Float.NaN);
         }
         this.qq.vv = c(typedArrayObtainStyledAttributes, 8);
         this.qq.uu = typedArrayObtainStyledAttributes.getType(8) == 1 ? typedArrayObtainStyledAttributes.getResourceId(8, Integer.MIN_VALUE) : Integer.MIN_VALUE;
@@ -488,7 +488,7 @@ public class FocusRingDrawable extends DrawableWrapper {
     @Override // android.graphics.drawable.DrawableWrapper, android.graphics.drawable.Drawable
     public final Drawable mutate() {
         if (!this.pp && super.mutate() == this) {
-            this.qq = new eh0(this.qq);
+            this.qq = new qh0(this.qq);
             Drawable drawable = getDrawable();
             if (drawable != null) {
                 this.qq.a = drawable.getConstantState();
@@ -502,48 +502,48 @@ public class FocusRingDrawable extends DrawableWrapper {
     public final void onBoundsChange(Rect rect) {
         float[] cornerRadii;
         float cornerRadius;
-        zu1 zu1Var;
+        qw1 qw1Var;
         super.onBoundsChange(rect);
-        eh0 eh0Var = this.qq;
-        if (eh0Var.c) {
-            xu1 xu1Var = eh0Var.tt;
-            if (xu1Var != null) {
-                f(xu1Var);
+        qh0 qh0Var = this.qq;
+        if (qh0Var.c) {
+            ow1 ow1Var = qh0Var.tt;
+            if (ow1Var != null) {
+                f(ow1Var);
                 return;
             }
             Drawable drawable = getDrawable();
-            xu1 xu1Var2 = null;
+            ow1 ow1Var2 = null;
             if (drawable instanceof ShapeDrawable) {
                 Outline outline = new Outline();
                 ((ShapeDrawable) drawable).getOutline(outline);
                 if (outline.getRadius() > 0.0f) {
-                    yq1 yq1Var = new yq1();
-                    yq1 yq1Var2 = new yq1();
-                    yq1 yq1Var3 = new yq1();
-                    yq1 yq1Var4 = new yq1();
-                    q90 q90Var = new q90();
-                    q90 q90Var2 = new q90();
-                    q90 q90Var3 = new q90();
-                    q90 q90Var4 = new q90();
+                    os1 os1Var = new os1();
+                    os1 os1Var2 = new os1();
+                    os1 os1Var3 = new os1();
+                    os1 os1Var4 = new os1();
+                    z90 z90Var = new z90();
+                    z90 z90Var2 = new z90();
+                    z90 z90Var3 = new z90();
+                    z90 z90Var4 = new z90();
                     float radius = outline.getRadius();
                     h hVar = new h(radius);
                     h hVar2 = new h(radius);
                     h hVar3 = new h(radius);
                     h hVar4 = new h(radius);
-                    zu1Var = new zu1();
-                    zu1Var.a = yq1Var;
-                    zu1Var.b = yq1Var2;
-                    zu1Var.c = yq1Var3;
-                    zu1Var.d = yq1Var4;
-                    zu1Var.e = hVar;
-                    zu1Var.f = hVar2;
-                    zu1Var.g = hVar3;
-                    zu1Var.h = hVar4;
-                    zu1Var.ii = q90Var;
-                    zu1Var.jj = q90Var2;
-                    zu1Var.kk = q90Var3;
-                    zu1Var.ll = q90Var4;
-                    xu1Var2 = zu1Var;
+                    qw1Var = new qw1();
+                    qw1Var.a = os1Var;
+                    qw1Var.b = os1Var2;
+                    qw1Var.c = os1Var3;
+                    qw1Var.d = os1Var4;
+                    qw1Var.e = hVar;
+                    qw1Var.f = hVar2;
+                    qw1Var.g = hVar3;
+                    qw1Var.h = hVar4;
+                    qw1Var.ii = z90Var;
+                    qw1Var.jj = z90Var2;
+                    qw1Var.kk = z90Var3;
+                    qw1Var.ll = z90Var4;
+                    ow1Var2 = qw1Var;
                 }
             } else if (drawable instanceof GradientDrawable) {
                 GradientDrawable gradientDrawable = (GradientDrawable) drawable;
@@ -553,32 +553,32 @@ public class FocusRingDrawable extends DrawableWrapper {
                     cornerRadii = null;
                 }
                 if (cornerRadii != null) {
-                    yq1 yq1Var5 = new yq1();
-                    yq1 yq1Var6 = new yq1();
-                    yq1 yq1Var7 = new yq1();
-                    yq1 yq1Var8 = new yq1();
-                    q90 q90Var5 = new q90();
-                    q90 q90Var6 = new q90();
-                    q90 q90Var7 = new q90();
-                    q90 q90Var8 = new q90();
+                    os1 os1Var5 = new os1();
+                    os1 os1Var6 = new os1();
+                    os1 os1Var7 = new os1();
+                    os1 os1Var8 = new os1();
+                    z90 z90Var5 = new z90();
+                    z90 z90Var6 = new z90();
+                    z90 z90Var7 = new z90();
+                    z90 z90Var8 = new z90();
                     h hVar5 = new h(Math.min(cornerRadii[0], cornerRadii[1]));
                     h hVar6 = new h(Math.min(cornerRadii[2], cornerRadii[3]));
                     h hVar7 = new h(Math.min(cornerRadii[4], cornerRadii[5]));
                     h hVar8 = new h(Math.min(cornerRadii[6], cornerRadii[7]));
-                    zu1Var = new zu1();
-                    zu1Var.a = yq1Var5;
-                    zu1Var.b = yq1Var6;
-                    zu1Var.c = yq1Var7;
-                    zu1Var.d = yq1Var8;
-                    zu1Var.e = hVar5;
-                    zu1Var.f = hVar6;
-                    zu1Var.g = hVar7;
-                    zu1Var.h = hVar8;
-                    zu1Var.ii = q90Var5;
-                    zu1Var.jj = q90Var6;
-                    zu1Var.kk = q90Var7;
-                    zu1Var.ll = q90Var8;
-                    xu1Var2 = zu1Var;
+                    qw1Var = new qw1();
+                    qw1Var.a = os1Var5;
+                    qw1Var.b = os1Var6;
+                    qw1Var.c = os1Var7;
+                    qw1Var.d = os1Var8;
+                    qw1Var.e = hVar5;
+                    qw1Var.f = hVar6;
+                    qw1Var.g = hVar7;
+                    qw1Var.h = hVar8;
+                    qw1Var.ii = z90Var5;
+                    qw1Var.jj = z90Var6;
+                    qw1Var.kk = z90Var7;
+                    qw1Var.ll = z90Var8;
+                    ow1Var2 = qw1Var;
                 } else {
                     try {
                         cornerRadius = gradientDrawable.getCornerRadius();
@@ -586,37 +586,37 @@ public class FocusRingDrawable extends DrawableWrapper {
                         cornerRadius = -1.0f;
                     }
                     if (cornerRadius > 0.0f) {
-                        yq1 yq1Var9 = new yq1();
-                        yq1 yq1Var10 = new yq1();
-                        yq1 yq1Var11 = new yq1();
-                        yq1 yq1Var12 = new yq1();
-                        q90 q90Var9 = new q90();
-                        q90 q90Var10 = new q90();
-                        q90 q90Var11 = new q90();
-                        q90 q90Var12 = new q90();
+                        os1 os1Var9 = new os1();
+                        os1 os1Var10 = new os1();
+                        os1 os1Var11 = new os1();
+                        os1 os1Var12 = new os1();
+                        z90 z90Var9 = new z90();
+                        z90 z90Var10 = new z90();
+                        z90 z90Var11 = new z90();
+                        z90 z90Var12 = new z90();
                         h hVar9 = new h(cornerRadius);
                         h hVar10 = new h(cornerRadius);
                         h hVar11 = new h(cornerRadius);
                         h hVar12 = new h(cornerRadius);
-                        zu1 zu1Var2 = new zu1();
-                        zu1Var2.a = yq1Var9;
-                        zu1Var2.b = yq1Var10;
-                        zu1Var2.c = yq1Var11;
-                        zu1Var2.d = yq1Var12;
-                        zu1Var2.e = hVar9;
-                        zu1Var2.f = hVar10;
-                        zu1Var2.g = hVar11;
-                        zu1Var2.h = hVar12;
-                        zu1Var2.ii = q90Var9;
-                        zu1Var2.jj = q90Var10;
-                        zu1Var2.kk = q90Var11;
-                        zu1Var2.ll = q90Var12;
-                        xu1Var2 = zu1Var2;
+                        qw1 qw1Var2 = new qw1();
+                        qw1Var2.a = os1Var9;
+                        qw1Var2.b = os1Var10;
+                        qw1Var2.c = os1Var11;
+                        qw1Var2.d = os1Var12;
+                        qw1Var2.e = hVar9;
+                        qw1Var2.f = hVar10;
+                        qw1Var2.g = hVar11;
+                        qw1Var2.h = hVar12;
+                        qw1Var2.ii = z90Var9;
+                        qw1Var2.jj = z90Var10;
+                        qw1Var2.kk = z90Var11;
+                        qw1Var2.ll = z90Var12;
+                        ow1Var2 = qw1Var2;
                     }
                 }
             }
-            if (xu1Var2 != null) {
-                f(xu1Var2);
+            if (ow1Var2 != null) {
+                f(ow1Var2);
             } else {
                 this.kk = -1.0f;
                 this.g.reset();
@@ -626,12 +626,12 @@ public class FocusRingDrawable extends DrawableWrapper {
 
     @Override // android.graphics.drawable.DrawableWrapper, android.graphics.drawable.Drawable
     public final boolean onStateChange(int[] iArr) {
-        eh0 eh0Var = this.qq;
-        if (!eh0Var.c) {
+        qh0 qh0Var = this.qq;
+        if (!qh0Var.c) {
             this.oo = false;
             return super.onStateChange(iArr);
         }
-        boolean zStateSetMatches = StateSet.stateSetMatches(eh0Var.xx, iArr);
+        boolean zStateSetMatches = StateSet.stateSetMatches(qh0Var.xx, iArr);
         boolean z = this.oo != zStateSetMatches;
         this.oo = zStateSetMatches;
         if (z && iArr.length > 0 && !this.nn) {
@@ -663,15 +663,15 @@ public class FocusRingDrawable extends DrawableWrapper {
         this.f = new Path();
         this.g = new Path();
         this.h = new Matrix();
-        this.ii = lg1.d();
+        this.ii = wh1.d();
         this.kk = -1.0f;
         this.mm = 1.0f;
         this.oo = false;
         this.pp = false;
-        eh0 eh0Var = new eh0(null);
-        this.qq = eh0Var;
+        qh0 qh0Var = new qh0(null);
+        this.qq = qh0Var;
         if (colorDrawable != null) {
-            eh0Var.a = colorDrawable.getConstantState();
+            qh0Var.a = colorDrawable.getConstantState();
         }
         d(context.getTheme());
     }
@@ -684,12 +684,12 @@ public class FocusRingDrawable extends DrawableWrapper {
         this.f = new Path();
         this.g = new Path();
         this.h = new Matrix();
-        this.ii = lg1.d();
+        this.ii = wh1.d();
         this.kk = -1.0f;
         this.mm = 1.0f;
         this.oo = false;
         this.pp = false;
-        this.qq = new eh0(null);
+        this.qq = new qh0(null);
     }
 
     @Override // android.graphics.drawable.Drawable

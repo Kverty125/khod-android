@@ -1,104 +1,91 @@
 .class public final Lyr0;
-.super Ljava/io/OutputStream;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Lbd2;
 
 
-# instance fields
-.field public c:J
+# static fields
+.field public static final a:Ljava/text/SimpleDateFormat;
 
 
-# virtual methods
-.method public final write(I)V
-    .locals 4
-
-    .line 28
-    iget-wide v0, p0, Lyr0;->c:J
-
-    const-wide/16 v2, 0x1
-
-    add-long/2addr v0, v2
-
-    iput-wide v0, p0, Lyr0;->c:J
-
-    return-void
-.end method
-
-.method public final write([B)V
-    .locals 4
-
-    .line 27
-    iget-wide v0, p0, Lyr0;->c:J
-
-    array-length p1, p1
-
-    int-to-long v2, p1
-
-    add-long/2addr v0, v2
-
-    iput-wide v0, p0, Lyr0;->c:J
-
-    return-void
-.end method
-
-.method public final write([BII)V
-    .locals 2
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
 
     .line 1
-    if-ltz p2, :cond_0
+    new-instance v0, Ljava/text/SimpleDateFormat;
 
     .line 2
     .line 3
-    array-length v0, p1
+    const-string v1, "yyyy-MM-dd\'T\'HH:mm:ss.SSS\'Z\'"
 
     .line 4
-    if-gt p2, v0, :cond_0
-
     .line 5
+    sget-object v2, Ljava/util/Locale;->US:Ljava/util/Locale;
+
     .line 6
-    if-ltz p3, :cond_0
-
     .line 7
+    invoke-direct {v0, v1, v2}, Ljava/text/SimpleDateFormat;-><init>(Ljava/lang/String;Ljava/util/Locale;)V
+
     .line 8
-    add-int/2addr p2, p3
-
     .line 9
-    array-length p1, p1
-
     .line 10
-    if-gt p2, p1, :cond_0
+    sput-object v0, Lyr0;->a:Ljava/text/SimpleDateFormat;
 
     .line 11
     .line 12
-    if-ltz p2, :cond_0
+    const-string v1, "UTC"
 
     .line 13
     .line 14
-    iget-wide p1, p0, Lyr0;->c:J
+    invoke-static {v1}, Ljava/util/TimeZone;->getTimeZone(Ljava/lang/String;)Ljava/util/TimeZone;
 
     .line 15
     .line 16
-    int-to-long v0, p3
-
     .line 17
-    add-long/2addr p1, v0
+    move-result-object v1
 
     .line 18
-    iput-wide p1, p0, Lyr0;->c:J
+    invoke-virtual {v0, v1}, Ljava/text/DateFormat;->setTimeZone(Ljava/util/TimeZone;)V
 
     .line 19
     .line 20
-    return-void
-
     .line 21
-    :cond_0
-    new-instance p0, Ljava/lang/IndexOutOfBoundsException;
+    return-void
+.end method
 
-    .line 22
-    .line 23
-    invoke-direct {p0}, Ljava/lang/IndexOutOfBoundsException;-><init>()V
 
-    .line 24
-    .line 25
-    .line 26
-    throw p0
+# virtual methods
+.method public final a(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    check-cast p1, Ljava/util/Date;
+
+    .line 2
+    .line 3
+    check-cast p2, Lcd2;
+
+    .line 4
+    .line 5
+    sget-object p0, Lyr0;->a:Ljava/text/SimpleDateFormat;
+
+    .line 6
+    .line 7
+    invoke-virtual {p0, p1}, Ljava/text/DateFormat;->format(Ljava/util/Date;)Ljava/lang/String;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p0
+
+    .line 11
+    invoke-interface {p2, p0}, Lcd2;->b(Ljava/lang/String;)Lcd2;
+
+    .line 12
+    .line 13
+    .line 14
+    return-void
 .end method

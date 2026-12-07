@@ -1,6 +1,6 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class cg {
     public int a;
@@ -16,9 +16,9 @@ public final class cg {
 
     public final String toString() {
         int i = this.a;
-        int i2 = xl2.a;
-        jm2 jm2Var = gl2.e;
+        int i2 = wn2.a;
+        io2 io2Var = fn2.e;
         Integer numValueOf = Integer.valueOf(i);
-        return ow1.pp("Response Code: ", (!jm2Var.containsKey(numValueOf) ? gl2.d : (gl2) jm2Var.get(numValueOf)).toString(), ", Debug Message: ", this.c);
+        return fy1.nn("Response Code: ", (!io2Var.containsKey(numValueOf) ? fn2.d : (fn2) io2Var.get(numValueOf)).toString(), ", Debug Message: ", this.c);
     }
 }

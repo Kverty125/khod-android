@@ -1,33 +1,33 @@
-.class public final Lvi0;
+.class public final synthetic Lvi0;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
-.implements Lui0;
+.implements Lh10;
 
 
 # instance fields
-.field public final a:I
+.field public final synthetic a:B
 
-.field public final synthetic b:Lwi0;
+.field public final synthetic b:Ll4;
 
 
 # direct methods
-.method public constructor <init>(Lwi0;I)V
+.method public synthetic constructor <init>(Ll4;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p2, p0, Lvi0;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lvi0;->b:Ll4;
+
     .line 4
-    iput-object p1, p0, Lvi0;->b:Lwi0;
-
     .line 5
-    .line 6
-    iput p2, p0, Lvi0;->a:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
     return-void
@@ -35,67 +35,61 @@
 
 
 # virtual methods
-.method public final a(Ljava/util/ArrayList;Ljava/util/ArrayList;)Z
-    .locals 2
+.method public final accept(Ljava/lang/Object;)V
+    .locals 1
 
     .line 1
-    iget-object v0, p0, Lvi0;->b:Lwi0;
+    iget-byte v0, p0, Lvi0;->a:B
 
     .line 2
     .line 3
-    iget-object v1, v0, Lwi0;->ww:Lji0;
+    iget-object p0, p0, Lvi0;->b:Ll4;
 
     .line 4
     .line 5
-    iget p0, p0, Lvi0;->a:I
+    packed-switch v0, :pswitch_data_0
 
     .line 6
     .line 7
-    if-eqz v1, :cond_0
-
     .line 8
+    check-cast p1, Landroid/content/Intent;
+
     .line 9
-    if-gez p0, :cond_0
-
     .line 10
-    .line 11
-    invoke-virtual {v1}, Lji0;->g()Lwi0;
+    iget-object p0, p0, Ll4;->vv:Lag;
 
+    .line 11
     .line 12
+    invoke-virtual {p0}, Lag;->qq()V
+
     .line 13
     .line 14
-    move-result-object v1
-
     .line 15
-    invoke-virtual {v1}, Lwi0;->c2()Z
+    return-void
 
     .line 16
+    :pswitch_0
+    check-cast p1, Landroid/content/res/Configuration;
+
     .line 17
     .line 18
-    move-result v1
+    iget-object p0, p0, Ll4;->vv:Lag;
 
     .line 19
-    if-eqz v1, :cond_0
-
     .line 20
+    invoke-virtual {p0}, Lag;->qq()V
+
     .line 21
-    const/4 p0, 0x0
-
     .line 22
-    return p0
-
     .line 23
-    :cond_0
-    const/4 v1, 0x1
+    return-void
 
     .line 24
-    invoke-virtual {v0, p1, p2, p0, v1}, Lwi0;->c3(Ljava/util/ArrayList;Ljava/util/ArrayList;II)Z
+    nop
 
     .line 25
-    .line 26
-    .line 27
-    move-result p0
-
-    .line 28
-    return p0
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

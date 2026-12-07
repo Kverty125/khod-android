@@ -1,6 +1,6 @@
 .class public final Lqf;
-.super Ln10;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Lt10;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
@@ -12,7 +12,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lxf;Ln10;)V
+.method public constructor <init>(Lxf;Lt10;)V
     .locals 0
 
     .line 1
@@ -20,7 +20,7 @@
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, Ln10;-><init>(Lm10;)V
+    invoke-direct {p0, p2}, Lt10;-><init>(Ls10;)V
 
     .line 4
     .line 5
@@ -57,7 +57,7 @@
 
     .line 11
     .line 12
-    invoke-virtual {p1, p0}, Lxf;->pp(Ln10;)Ljava/lang/Object;
+    invoke-virtual {p1, p0}, Lxf;->pp(Lt10;)Ljava/lang/Object;
 
     .line 13
     .line 14

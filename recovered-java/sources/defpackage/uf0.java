@@ -1,23 +1,21 @@
 package defpackage;
 
-import android.os.SystemClock;
-import com.chess.assistant.play.FeedbackStudyActivity;
+import java.util.HashMap;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class uf0 implements uj0 {
-    public final /* synthetic */ int c;
-    public final /* synthetic */ FeedbackStudyActivity d;
-    public final /* synthetic */ long e;
+public final class uf0 extends bt1 {
+    public final HashMap g = new HashMap();
 
-    public /* synthetic */ uf0(int i, FeedbackStudyActivity feedbackStudyActivity, long j) {
-        this.c = i;
-        this.d = feedbackStudyActivity;
-        this.e = j;
+    @Override // defpackage.bt1
+    public final ys1 b(Object obj) {
+        return (ys1) this.g.get(obj);
     }
 
-    @Override // defpackage.uj0
-    public final Object a() {
-        return Boolean.valueOf(this.c == this.d.a3 && SystemClock.elapsedRealtime() - this.e < 12000);
+    @Override // defpackage.bt1
+    public final Object c(Object obj) {
+        Object objC = super.c(obj);
+        this.g.remove(obj);
+        return objC;
     }
 }

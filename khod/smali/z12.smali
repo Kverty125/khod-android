@@ -1,27 +1,69 @@
-.class public abstract Lz12;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final synthetic Lz12;
+.super Ldl0;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Lgk0;
+
+
+# static fields
+.field public static final jj:Lz12;
 
 
 # direct methods
-.method public static a(Landroid/app/Service;ILandroid/app/Notification;I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    :try_start_0
-    invoke-virtual {p0, p1, p2, p3}, Landroid/app/Service;->startForeground(ILandroid/app/Notification;I)V
-    :try_end_0
-    .catch Landroid/app/ForegroundServiceStartNotAllowedException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/SecurityException; {:try_start_0 .. :try_end_0} :catch_0
+    new-instance v0, Lz12;
+
+    .line 2
+    .line 3
+    const-string v4, "random()D"
+
+    .line 4
+    .line 5
+    const/4 v5, 0x0
+
+    .line 6
+    const/4 v1, 0x0
+
+    .line 7
+    const-class v2, Ljava/lang/Math;
+
+    .line 8
+    .line 9
+    const-string v3, "random"
+
+    .line 10
+    .line 11
+    invoke-direct/range {v0 .. v5}, Ldl0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    .line 12
+    .line 13
+    .line 14
+    sput-object v0, Lz12;->jj:Lz12;
+
+    .line 15
+    .line 16
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Ljava/lang/Object;
+    .locals 2
+
+    .line 1
+    invoke-static {}, Ljava/lang/Math;->random()D
 
     .line 2
     .line 3
     .line 4
-    return-void
+    move-result-wide v0
 
     .line 5
-    :catch_0
-    invoke-static {}, Lix0;->c()Lix0;
+    invoke-static {v0, v1}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
 
     .line 6
     .line 7
@@ -29,36 +71,5 @@
     move-result-object p0
 
     .line 9
-    sget p1, Landroidx/work/impl/foreground/SystemForegroundService;->h:I
-
-    .line 10
-    .line 11
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 12
-    .line 13
-    .line 14
-    goto :goto_0
-
-    .line 15
-    :catch_1
-    invoke-static {}, Lix0;->c()Lix0;
-
-    .line 16
-    .line 17
-    .line 18
-    move-result-object p0
-
-    .line 19
-    sget p1, Landroidx/work/impl/foreground/SystemForegroundService;->h:I
-
-    .line 20
-    .line 21
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 22
-    .line 23
-    .line 24
-    :goto_0
-    return-void
+    return-object p0
 .end method

@@ -7,9 +7,9 @@ import android.widget.ImageView;
 import android.widget.TextView;
 import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class l8 implements fk0 {
+public final /* synthetic */ class l8 implements rk0 {
     public final /* synthetic */ byte c;
     public final /* synthetic */ Object d;
     public final /* synthetic */ Object e;
@@ -24,10 +24,10 @@ public final /* synthetic */ class l8 implements fk0 {
         this.g = obj4;
     }
 
-    @Override // defpackage.fk0
+    @Override // defpackage.rk0
     public final Object h(Object obj) {
         byte b = this.c;
-        da2 da2Var = da2.a;
+        zb2 zb2Var = zb2.a;
         Object obj2 = this.g;
         Object obj3 = this.f;
         Object obj4 = this.e;
@@ -48,29 +48,29 @@ public final /* synthetic */ class l8 implements fk0 {
                     frameLayout.addView(imageView, new FrameLayout.LayoutParams(-1, -1));
                     frameLayout.removeView(textView);
                 }
-                return da2Var;
+                return zb2Var;
             default:
-                xb1 xb1Var = (xb1) obj5;
-                jl0 jl0Var = (jl0) obj4;
+                bd1 bd1Var = (bd1) obj5;
+                vl0 vl0Var = (vl0) obj4;
                 ArrayList arrayList = (ArrayList) obj3;
-                v51 v51Var = (v51) obj2;
+                n61 n61Var = (n61) obj2;
                 int iIntValue = ((Integer) obj).intValue();
-                jl0 jl0Var2 = xb1Var.rr;
+                vl0 vl0Var2 = bd1Var.rr;
                 Object obj6 = null;
-                if (jl0Var2 == null) {
-                    jq0.c3("record");
+                if (vl0Var2 == null) {
+                    yq0.d2("record");
                     throw null;
                 }
-                if (jq0.b(jl0Var2.a, jl0Var.a) && iIntValue >= 0 && iIntValue < arrayList.size()) {
-                    for (Object obj7 : v51Var.e) {
-                        if (((q51) obj7).a == iIntValue) {
+                if (yq0.a(vl0Var2.a, vl0Var.a) && iIntValue >= 0 && iIntValue < arrayList.size()) {
+                    for (Object obj7 : n61Var.e) {
+                        if (((i61) obj7).a == iIntValue) {
                             obj6 = obj7;
-                            xb1Var.G(jl0Var, iIntValue, (q51) obj6, (String) arrayList.get(iIntValue));
+                            bd1Var.I(vl0Var, iIntValue, (i61) obj6, (String) arrayList.get(iIntValue));
                         }
                     }
-                    xb1Var.G(jl0Var, iIntValue, (q51) obj6, (String) arrayList.get(iIntValue));
+                    bd1Var.I(vl0Var, iIntValue, (i61) obj6, (String) arrayList.get(iIntValue));
                 }
-                return da2Var;
+                return zb2Var;
         }
     }
 }

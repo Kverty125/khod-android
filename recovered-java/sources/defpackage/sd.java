@@ -16,12 +16,12 @@ import android.view.WindowInsets;
 import android.widget.FrameLayout;
 import com.aero.khod.R;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class sd extends FrameLayout {
     public static final rd nn = new rd((byte) 0);
     public td c;
-    public final zu1 d;
+    public final qw1 d;
     public int e;
     public final float f;
     public final float g;
@@ -34,21 +34,21 @@ public abstract class sd extends FrameLayout {
 
     public sd(Context context, AttributeSet attributeSet) {
         Drawable drawable;
-        super(d41.j2(context, attributeSet, 0, 0), attributeSet);
+        super(ho1.c3(context, attributeSet, 0, 0), attributeSet);
         Context context2 = getContext();
-        TypedArray typedArrayObtainStyledAttributes = context2.obtainStyledAttributes(attributeSet, mm1.tt);
+        TypedArray typedArrayObtainStyledAttributes = context2.obtainStyledAttributes(attributeSet, co1.tt);
         if (typedArrayObtainStyledAttributes.hasValue(6)) {
             setElevation(typedArrayObtainStyledAttributes.getDimensionPixelSize(6, 0));
         }
         this.e = typedArrayObtainStyledAttributes.getInt(2, 0);
         if (typedArrayObtainStyledAttributes.hasValue(8) || typedArrayObtainStyledAttributes.hasValue(9)) {
-            this.d = zu1.e(context2, attributeSet, 0, 0).a();
+            this.d = qw1.e(context2, attributeSet, 0, 0).a();
         }
         this.f = typedArrayObtainStyledAttributes.getFloat(3, 1.0f);
-        setBackgroundTintList(rm1.oo(context2, typedArrayObtainStyledAttributes, 4));
+        setBackgroundTintList(km2.ll(context2, typedArrayObtainStyledAttributes, 4));
         int i = typedArrayObtainStyledAttributes.getInt(5, -1);
         PorterDuff.Mode mode = PorterDuff.Mode.SRC_IN;
-        setBackgroundTintMode(aq0.c1(i));
+        setBackgroundTintMode(qj2.b3(i));
         this.g = typedArrayObtainStyledAttributes.getFloat(1, 1.0f);
         this.h = typedArrayObtainStyledAttributes.getDimensionPixelSize(0, -1);
         this.ii = typedArrayObtainStyledAttributes.getDimensionPixelSize(7, -1);
@@ -57,21 +57,21 @@ public abstract class sd extends FrameLayout {
         setOnTouchListener(nn);
         setFocusable(true);
         if (getBackground() == null) {
-            int iOo = jq0.oo(jq0.a1(getContext(), iq0.c2(this, R.attr.colorSurface)), jq0.a1(getContext(), iq0.c2(this, R.attr.colorOnSurface)), getBackgroundOverlayColorAlpha());
-            zu1 zu1Var = this.d;
-            if (zu1Var != null) {
-                hf0 hf0Var = td.xx;
-                u11 u11Var = new u11(zu1Var);
-                u11Var.ll(ColorStateList.valueOf(iOo));
-                drawable = u11Var;
+            int iA2 = qj2.a2(qj2.d2(getContext(), bb2.b2(this, R.attr.colorSurface)), qj2.d2(getContext(), bb2.b2(this, R.attr.colorOnSurface)), getBackgroundOverlayColorAlpha());
+            qw1 qw1Var = this.d;
+            if (qw1Var != null) {
+                tf0 tf0Var = td.xx;
+                m21 m21Var = new m21(qw1Var);
+                m21Var.ll(ColorStateList.valueOf(iA2));
+                drawable = m21Var;
             } else {
                 Resources resources = getResources();
-                hf0 hf0Var2 = td.xx;
+                tf0 tf0Var2 = td.xx;
                 float dimension = resources.getDimension(R.dimen.mtrl_snackbar_background_corner_radius);
                 GradientDrawable gradientDrawable = new GradientDrawable();
                 gradientDrawable.setShape(0);
                 gradientDrawable.setCornerRadius(dimension);
-                gradientDrawable.setColor(iOo);
+                gradientDrawable.setColor(iA2);
                 drawable = gradientDrawable;
             }
             ColorStateList colorStateList = this.jj;
@@ -204,7 +204,7 @@ public abstract class sd extends FrameLayout {
         this.ll = new Rect(marginLayoutParams.leftMargin, marginLayoutParams.topMargin, marginLayoutParams.rightMargin, marginLayoutParams.bottomMargin);
         td tdVar = this.c;
         if (tdVar != null) {
-            hf0 hf0Var = td.xx;
+            tf0 tf0Var = td.xx;
             tdVar.g();
         }
     }

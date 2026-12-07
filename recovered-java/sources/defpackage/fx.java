@@ -1,71 +1,50 @@
 package defpackage;
 
-import com.chess.assistant.classroom.ClassroomActivity;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class fx implements uj0 {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ ClassroomActivity d;
+public final class fx implements dx {
+    public static final Map b;
+    public final Class a;
 
-    public /* synthetic */ fx(ClassroomActivity classroomActivity, byte b) {
-        this.c = b;
-        this.d = classroomActivity;
+    static {
+        List listH3 = uy.h3(gk0.class, rk0.class, vk0.class, wk0.class, xk0.class, sc2.class, mh2.class, yk0.class, zk0.class, al0.class, hk0.class, ik0.class, jk0.class, kk0.class, lk0.class, mk0.class, nk0.class, ok0.class, pk0.class, qk0.class, sk0.class, tk0.class, uk0.class);
+        ArrayList arrayList = new ArrayList(vy.j1(listH3, 10));
+        int i = 0;
+        for (Object obj : listH3) {
+            int i2 = i + 1;
+            if (i < 0) {
+                uy.j0();
+                throw null;
+            }
+            arrayList.add(new yg1((Class) obj, Integer.valueOf(i)));
+            i = i2;
+        }
+        b = x01.i1(arrayList);
     }
 
-    @Override // defpackage.uj0
-    public final Object a() {
-        byte b = this.c;
-        da2 da2Var = da2.a;
-        ClassroomActivity classroomActivity = this.d;
-        switch (b) {
-            case 0:
-                int i = ClassroomActivity.d0;
-                if (!aq0.rr(classroomActivity)) {
-                    classroomActivity.d0();
-                } else {
-                    q31 q31Var = q31.a;
-                    q31.a(classroomActivity, "class_open", new nf1("area", "teacher"));
-                    classroomActivity.b3(kx.g);
-                }
-                break;
-            case 1:
-                int i2 = ClassroomActivity.d0;
-                aq0.rr(classroomActivity);
-                q31 q31Var2 = q31.a;
-                q31.a(classroomActivity, "class_open", new nf1("area", "student"));
-                classroomActivity.b3(kx.e);
-                break;
-            case 2:
-                classroomActivity.c3.g3(new String[]{"*/*"});
-                break;
-            case 3:
-                int i3 = ClassroomActivity.d0;
-                classroomActivity.b3(kx.d);
-                break;
-            case 4:
-                int i4 = ClassroomActivity.d0;
-                classroomActivity.b3(kx.f);
-                break;
-            case 5:
-                int i5 = ClassroomActivity.d0;
-                classroomActivity.b3(kx.b);
-                break;
-            case 6:
-                int i6 = ClassroomActivity.d0;
-                classroomActivity.b3(kx.a);
-                break;
-            case 7:
-                classroomActivity.c3.g3(new String[]{"*/*"});
-                break;
-            case 8:
-                classroomActivity.c3.g3(new String[]{"*/*"});
-                break;
-            default:
-                int i7 = ClassroomActivity.d0;
-                classroomActivity.g().c();
-                break;
-        }
-        return da2Var;
+    public fx(Class cls) {
+        cls.getClass();
+        this.a = cls;
+    }
+
+    @Override // defpackage.dx
+    public final Class a() {
+        return this.a;
+    }
+
+    public final boolean equals(Object obj) {
+        return (obj instanceof fx) && pq0.qq(this).equals(pq0.qq((fx) obj));
+    }
+
+    public final int hashCode() {
+        return pq0.qq(this).hashCode();
+    }
+
+    public final String toString() {
+        return this.a.toString() + " (Kotlin reflection is not available)";
     }
 }

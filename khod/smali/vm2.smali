@@ -1,228 +1,162 @@
-.class public final synthetic Lvm2;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final Lvm2;
+.super Ltm2;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
-# interfaces
-.implements Ljava/security/PrivilegedExceptionAction;
+
+# static fields
+.field public static final ii:Lvm2;
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final transient g:[Ljava/lang/Object;
+
+.field public final transient h:I
 
 
 # direct methods
-.method public synthetic constructor <init>(B)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 3
 
     .line 1
-    iput-byte p1, p0, Lvm2;->a:B
+    new-instance v0, Lvm2;
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v1, 0x0
 
     .line 4
+    new-array v2, v1, [Ljava/lang/Object;
+
     .line 5
     .line 6
+    invoke-direct {v0, v1, v2}, Lvm2;-><init>(I[Ljava/lang/Object;)V
+
+    .line 7
+    .line 8
+    .line 9
+    sput-object v0, Lvm2;->ii:Lvm2;
+
+    .line 10
+    .line 11
+    return-void
+.end method
+
+.method public constructor <init>(I[Ljava/lang/Object;)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    invoke-direct {p0, v0}, Lyj2;-><init>(B)V
+
+    .line 3
+    .line 4
+    .line 5
+    iput-object p2, p0, Lvm2;->g:[Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    iput p1, p0, Lvm2;->h:I
+
+    .line 8
+    .line 9
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()Ljava/lang/Object;
-    .locals 7
+.method public final f()[Ljava/lang/Object;
+    .locals 0
 
     .line 1
-    iget-byte p0, p0, Lvm2;->a:B
+    iget-object p0, p0, Lvm2;->g:[Ljava/lang/Object;
 
     .line 2
     .line 3
-    const/4 v0, 0x0
+    return-object p0
+.end method
+
+.method public final g()I
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final get(I)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lvm2;->h:I
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lwr;->h1(II)V
 
     .line 4
-    const-class v1, Lsun/misc/Unsafe;
-
     .line 5
     .line 6
-    const/4 v2, 0x1
+    iget-object p0, p0, Lvm2;->g:[Ljava/lang/Object;
 
     .line 7
-    const/4 v3, 0x0
-
     .line 8
-    packed-switch p0, :pswitch_data_0
+    aget-object p0, p0, p1
 
     .line 9
     .line 10
-    .line 11
-    invoke-virtual {v1}, Ljava/lang/Class;->getDeclaredFields()[Ljava/lang/reflect/Field;
+    invoke-static {p0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 11
     .line 12
     .line 13
-    .line 14
-    move-result-object p0
-
-    .line 15
-    array-length v4, p0
-
-    .line 16
-    :goto_0
-    if-ge v0, v4, :cond_1
-
-    .line 17
-    .line 18
-    aget-object v5, p0, v0
-
-    .line 19
-    .line 20
-    invoke-virtual {v5, v2}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
-
-    .line 21
-    .line 22
-    .line 23
-    invoke-virtual {v5, v3}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 24
-    .line 25
-    .line 26
-    move-result-object v5
-
-    .line 27
-    invoke-virtual {v1, v5}, Ljava/lang/Class;->isInstance(Ljava/lang/Object;)Z
-
-    .line 28
-    .line 29
-    .line 30
-    move-result v6
-
-    .line 31
-    if-eqz v6, :cond_0
-
-    .line 32
-    .line 33
-    invoke-virtual {v1, v5}, Ljava/lang/Class;->cast(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 34
-    .line 35
-    .line 36
-    move-result-object p0
-
-    .line 37
-    move-object v3, p0
-
-    .line 38
-    check-cast v3, Lsun/misc/Unsafe;
-
-    .line 39
-    .line 40
-    goto :goto_1
-
-    .line 41
-    :cond_0
-    add-int/lit8 v0, v0, 0x1
-
-    .line 42
-    .line 43
-    goto :goto_0
-
-    .line 44
-    :cond_1
-    :goto_1
-    return-object v3
-
-    .line 45
-    :pswitch_0
-    sget-object p0, Lsm2;->h:Lsun/misc/Unsafe;
-
-    .line 46
-    .line 47
-    invoke-virtual {v1}, Ljava/lang/Class;->getDeclaredFields()[Ljava/lang/reflect/Field;
-
-    .line 48
-    .line 49
-    .line 50
-    move-result-object p0
-
-    .line 51
-    array-length v4, p0
-
-    .line 52
-    :goto_2
-    if-ge v0, v4, :cond_3
-
-    .line 53
-    .line 54
-    aget-object v5, p0, v0
-
-    .line 55
-    .line 56
-    invoke-virtual {v5, v2}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
-
-    .line 57
-    .line 58
-    .line 59
-    invoke-virtual {v5, v3}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 60
-    .line 61
-    .line 62
-    move-result-object v5
-
-    .line 63
-    invoke-virtual {v1, v5}, Ljava/lang/Class;->isInstance(Ljava/lang/Object;)Z
-
-    .line 64
-    .line 65
-    .line 66
-    move-result v6
-
-    .line 67
-    if-eqz v6, :cond_2
-
-    .line 68
-    .line 69
-    invoke-virtual {v1, v5}, Ljava/lang/Class;->cast(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 70
-    .line 71
-    .line 72
-    move-result-object p0
-
-    .line 73
-    check-cast p0, Lsun/misc/Unsafe;
-
-    .line 74
-    .line 75
     return-object p0
+.end method
 
-    .line 76
-    :cond_2
-    add-int/lit8 v0, v0, 0x1
+.method public final h()I
+    .locals 0
 
-    .line 77
-    .line 78
-    goto :goto_2
+    .line 1
+    iget p0, p0, Lvm2;->h:I
 
-    .line 79
-    :cond_3
-    new-instance p0, Ljava/lang/NoSuchFieldError;
+    .line 2
+    .line 3
+    return p0
+.end method
 
-    .line 80
-    .line 81
-    const-string v0, "the Unsafe"
+.method public final ii([Ljava/lang/Object;)I
+    .locals 2
 
-    .line 82
-    .line 83
-    invoke-direct {p0, v0}, Ljava/lang/NoSuchFieldError;-><init>(Ljava/lang/String;)V
+    .line 1
+    const/4 v0, 0x0
 
-    .line 84
-    .line 85
-    .line 86
-    throw p0
+    .line 2
+    iget-object v1, p0, Lvm2;->g:[Ljava/lang/Object;
 
-    .line 87
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 3
+    .line 4
+    iget p0, p0, Lvm2;->h:I
+
+    .line 5
+    .line 6
+    invoke-static {v1, v0, p1, v0, p0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    .line 7
+    .line 8
+    .line 9
+    return p0
+.end method
+
+.method public final size()I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lvm2;->h:I
+
+    .line 2
+    .line 3
+    return p0
 .end method

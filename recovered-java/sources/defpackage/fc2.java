@@ -1,37 +1,27 @@
 package defpackage;
 
-import android.os.Build;
-import android.view.View;
-import android.view.ViewTreeObserver;
-import java.util.Map;
-import java.util.WeakHashMap;
+import java.io.Serializable;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class fc2 implements ViewTreeObserver.OnGlobalLayoutListener, View.OnAttachStateChangeListener {
-    public final WeakHashMap c = new WeakHashMap();
+public final class fc2 implements Serializable {
+    public i2 c;
+    public Object d;
 
-    @Override // android.view.ViewTreeObserver.OnGlobalLayoutListener
-    public final void onGlobalLayout() {
-        if (Build.VERSION.SDK_INT < 28) {
-            for (Map.Entry entry : this.c.entrySet()) {
-                View view = (View) entry.getKey();
-                boolean zBooleanValue = ((Boolean) entry.getValue()).booleanValue();
-                boolean z = view.isShown() && view.getWindowVisibility() == 0;
-                if (zBooleanValue != z) {
-                    qc2.jj(view, z ? 16 : 32);
-                    entry.setValue(Boolean.valueOf(z));
-                }
-            }
+    public final Object a() {
+        Object obj = this.d;
+        if (obj != ks1.ii) {
+            return obj;
         }
+        i2 i2Var = this.c;
+        i2Var.getClass();
+        Object objA = i2Var.a();
+        this.d = objA;
+        this.c = null;
+        return objA;
     }
 
-    @Override // android.view.View.OnAttachStateChangeListener
-    public final void onViewAttachedToWindow(View view) {
-        view.getViewTreeObserver().addOnGlobalLayoutListener(this);
-    }
-
-    @Override // android.view.View.OnAttachStateChangeListener
-    public final void onViewDetachedFromWindow(View view) {
+    public final String toString() {
+        return this.d != ks1.ii ? String.valueOf(a()) : "Lazy value not initialized yet.";
     }
 }

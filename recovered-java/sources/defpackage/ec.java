@@ -5,9 +5,9 @@ import java.lang.reflect.Modifier;
 import java.util.ArrayList;
 import java.util.Objects;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ec implements ui0 {
+public final class ec implements fj0 {
     public final ArrayList a;
     public int b;
     public int c;
@@ -23,25 +23,25 @@ public final class ec implements ui0 {
     public ArrayList mm;
     public ArrayList nn;
     public boolean oo;
-    public final wi0 pp;
+    public final hj0 pp;
     public boolean qq;
     public int rr;
 
-    public ec(wi0 wi0Var) {
-        wi0Var.a1();
-        li0 li0Var = wi0Var.tt;
-        if (li0Var != null) {
-            li0Var.tt.getClassLoader();
+    public ec(hj0 hj0Var) {
+        hj0Var.a1();
+        wi0 wi0Var = hj0Var.tt;
+        if (wi0Var != null) {
+            wi0Var.ss.getClassLoader();
         }
         this.a = new ArrayList();
         this.oo = false;
         this.rr = -1;
-        this.pp = wi0Var;
+        this.pp = hj0Var;
     }
 
-    @Override // defpackage.ui0
+    @Override // defpackage.fj0
     public final boolean a(ArrayList arrayList, ArrayList arrayList2) {
-        if (wi0.a3(2)) {
+        if (hj0.a3(2)) {
             toString();
         }
         arrayList.add(this);
@@ -49,39 +49,39 @@ public final class ec implements ui0 {
         if (!this.g) {
             return true;
         }
-        wi0 wi0Var = this.pp;
-        ArrayList arrayList3 = wi0Var.d;
+        hj0 hj0Var = this.pp;
+        ArrayList arrayList3 = hj0Var.d;
         if (arrayList3 == null) {
             arrayList3 = new ArrayList();
-            wi0Var.d = arrayList3;
+            hj0Var.d = arrayList3;
         }
         arrayList3.add(this);
         return true;
     }
 
-    public final void b(gj0 gj0Var) {
-        this.a.add(gj0Var);
-        gj0Var.d = this.b;
-        gj0Var.e = this.c;
-        gj0Var.f = this.d;
-        gj0Var.g = this.e;
+    public final void b(rj0 rj0Var) {
+        this.a.add(rj0Var);
+        rj0Var.d = this.b;
+        rj0Var.e = this.c;
+        rj0Var.f = this.d;
+        rj0Var.g = this.e;
     }
 
     public final void c(int i) {
         if (this.g) {
-            if (wi0.a3(2)) {
+            if (hj0.a3(2)) {
                 toString();
             }
             ArrayList arrayList = this.a;
             int size = arrayList.size();
             for (int i2 = 0; i2 < size; i2++) {
-                gj0 gj0Var = (gj0) arrayList.get(i2);
-                ji0 ji0Var = gj0Var.b;
-                if (ji0Var != null) {
-                    ji0Var.ss += i;
-                    if (wi0.a3(2)) {
-                        Objects.toString(gj0Var.b);
-                        int i3 = gj0Var.b.ss;
+                rj0 rj0Var = (rj0) arrayList.get(i2);
+                ui0 ui0Var = rj0Var.b;
+                if (ui0Var != null) {
+                    ui0Var.ss += i;
+                    if (hj0.a3(2)) {
+                        Objects.toString(rj0Var.b);
+                        int i3 = rj0Var.b.ss;
                     }
                 }
             }
@@ -90,71 +90,71 @@ public final class ec implements ui0 {
 
     public final int d(boolean z) {
         if (this.qq) {
-            e40.f("commit already called");
+            m40.f("commit already called");
             return 0;
         }
-        if (wi0.a3(2)) {
+        if (hj0.a3(2)) {
             toString();
-            PrintWriter printWriter = new PrintWriter(new hx0());
+            PrintWriter printWriter = new PrintWriter(new wx0());
             f("  ", printWriter, true);
             printWriter.close();
         }
         this.qq = true;
         boolean z2 = this.g;
-        wi0 wi0Var = this.pp;
+        hj0 hj0Var = this.pp;
         if (z2) {
-            this.rr = wi0Var.ii.getAndIncrement();
+            this.rr = hj0Var.ii.getAndIncrement();
         } else {
             this.rr = -1;
         }
-        wi0Var.vv(this, z);
+        hj0Var.vv(this, z);
         return this.rr;
     }
 
-    public final void e(int i, ji0 ji0Var, String str) {
-        String str2 = ji0Var.c3;
+    public final void e(int i, ui0 ui0Var, String str) {
+        String str2 = ui0Var.c3;
         if (str2 != null) {
-            fj0.b(ji0Var, str2);
+            qj0.b(ui0Var, str2);
         }
-        Class<?> cls = ji0Var.getClass();
+        Class<?> cls = ui0Var.getClass();
         int modifiers = cls.getModifiers();
         if (cls.isAnonymousClass() || !Modifier.isPublic(modifiers) || (cls.isMemberClass() && !Modifier.isStatic(modifiers))) {
             throw new IllegalStateException("Fragment " + cls.getCanonicalName() + " must be a public static class to be  properly recreated from instance state.");
         }
         if (str != null) {
-            String str3 = ji0Var.zz;
+            String str3 = ui0Var.zz;
             if (str3 != null && !str.equals(str3)) {
                 StringBuilder sb = new StringBuilder("Can't change tag of fragment ");
-                sb.append(ji0Var);
-                String str4 = ji0Var.zz;
+                sb.append(ui0Var);
+                String str4 = ui0Var.zz;
                 sb.append(": was ");
                 sb.append(str4);
                 sb.append(" now ");
                 sb.append(str);
                 throw new IllegalStateException(sb.toString());
             }
-            ji0Var.zz = str;
+            ui0Var.zz = str;
         }
         if (i != 0) {
             if (i == -1) {
-                throw new IllegalArgumentException("Can't add fragment " + ji0Var + " with tag " + str + " to container view with no id");
+                throw new IllegalArgumentException("Can't add fragment " + ui0Var + " with tag " + str + " to container view with no id");
             }
-            int i2 = ji0Var.xx;
+            int i2 = ui0Var.xx;
             if (i2 != 0 && i2 != i) {
                 StringBuilder sb2 = new StringBuilder("Can't change container ID of fragment ");
-                sb2.append(ji0Var);
-                int i3 = ji0Var.xx;
+                sb2.append(ui0Var);
+                int i3 = ui0Var.xx;
                 sb2.append(": was ");
                 sb2.append(i3);
                 sb2.append(" now ");
                 sb2.append(i);
                 throw new IllegalStateException(sb2.toString());
             }
-            ji0Var.xx = i;
-            ji0Var.yy = i;
+            ui0Var.xx = i;
+            ui0Var.yy = i;
         }
-        b(new gj0(1, ji0Var));
-        ji0Var.tt = this.pp;
+        b(new rj0(1, ui0Var));
+        ui0Var.tt = this.pp;
     }
 
     public final void f(String str, PrintWriter printWriter, boolean z) {
@@ -209,8 +209,8 @@ public final class ec implements ui0 {
         printWriter.println("Operations:");
         int size = arrayList.size();
         for (int i = 0; i < size; i++) {
-            gj0 gj0Var = (gj0) arrayList.get(i);
-            switch (gj0Var.a) {
+            rj0 rj0Var = (rj0) arrayList.get(i);
+            switch (rj0Var.a) {
                 case 0:
                     str2 = "NULL";
                     break;
@@ -245,7 +245,7 @@ public final class ec implements ui0 {
                     str2 = "OP_SET_MAX_LIFECYCLE";
                     break;
                 default:
-                    str2 = "cmd=" + gj0Var.a;
+                    str2 = "cmd=" + rj0Var.a;
                     break;
             }
             printWriter.print(str);
@@ -254,21 +254,21 @@ public final class ec implements ui0 {
             printWriter.print(": ");
             printWriter.print(str2);
             printWriter.print(" ");
-            printWriter.println(gj0Var.b);
+            printWriter.println(rj0Var.b);
             if (z) {
-                if (gj0Var.d != 0 || gj0Var.e != 0) {
+                if (rj0Var.d != 0 || rj0Var.e != 0) {
                     printWriter.print(str);
                     printWriter.print("enterAnim=#");
-                    printWriter.print(Integer.toHexString(gj0Var.d));
+                    printWriter.print(Integer.toHexString(rj0Var.d));
                     printWriter.print(" exitAnim=#");
-                    printWriter.println(Integer.toHexString(gj0Var.e));
+                    printWriter.println(Integer.toHexString(rj0Var.e));
                 }
-                if (gj0Var.f != 0 || gj0Var.g != 0) {
+                if (rj0Var.f != 0 || rj0Var.g != 0) {
                     printWriter.print(str);
                     printWriter.print("popEnterAnim=#");
-                    printWriter.print(Integer.toHexString(gj0Var.f));
+                    printWriter.print(Integer.toHexString(rj0Var.f));
                     printWriter.print(" popExitAnim=#");
-                    printWriter.println(Integer.toHexString(gj0Var.g));
+                    printWriter.println(Integer.toHexString(rj0Var.g));
                 }
             }
         }

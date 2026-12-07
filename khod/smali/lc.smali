@@ -1,6 +1,6 @@
 .class public final synthetic Llc;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
 .implements Landroid/content/DialogInterface$OnClickListener;
@@ -11,11 +11,11 @@
 
 .field public final synthetic d:Lcom/chess/assistant/backup/BackupActivity;
 
-.field public final synthetic e:Lvp1;
+.field public final synthetic e:Llr1;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/chess/assistant/backup/BackupActivity;Lvp1;B)V
+.method public synthetic constructor <init>(Lcom/chess/assistant/backup/BackupActivity;Llr1;B)V
     .locals 0
 
     .line 1
@@ -27,7 +27,7 @@
 
     .line 4
     .line 5
-    iput-object p2, p0, Llc;->e:Lvp1;
+    iput-object p2, p0, Llc;->e:Llr1;
 
     .line 6
     .line 7
@@ -64,7 +64,7 @@
 
     .line 9
     .line 10
-    sget-object v4, Ld00;->c:Ld00;
+    sget-object v4, Lj00;->c:Lj00;
 
     .line 11
     .line 12
@@ -77,7 +77,7 @@
     .line 15
     .line 16
     .line 17
-    invoke-static {v2}, Liq0;->ss(Ltt0;)Lnt0;
+    invoke-static {v2}, Lbb2;->ss(Liu0;)Lcu0;
 
     .line 18
     .line 19
@@ -92,19 +92,19 @@
     const/4 v6, 0x0
 
     .line 24
-    iget-object v3, p0, Llc;->e:Lvp1;
+    iget-object v3, p0, Llc;->e:Llr1;
 
     .line 25
     .line 26
     const/4 v5, 0x0
 
     .line 27
-    invoke-direct/range {v1 .. v6}, Lqc;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Lm10;B)V
+    invoke-direct/range {v1 .. v6}, Lqc;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ls10;B)V
 
     .line 28
     .line 29
     .line 30
-    invoke-static {p1, v5, v1, p2}, Lsh2;->b1(Ln20;Li20;Ljk0;I)Lhx1;
+    invoke-static {p1, v5, v1, p2}, Lwr;->vv(Lv20;Lq20;Lvk0;I)Lyy1;
 
     .line 31
     .line 32
@@ -117,11 +117,11 @@
 
     .line 35
     .line 36
-    iget-object v3, p0, Llc;->e:Lvp1;
+    iget-object v3, p0, Llc;->e:Llr1;
 
     .line 37
     .line 38
-    invoke-virtual {v3}, Lvp1;->c()I
+    invoke-virtual {v3}, Llr1;->c()I
 
     .line 39
     .line 40
@@ -133,7 +133,7 @@
 
     .line 43
     .line 44
-    sget-object p1, Ld00;->d:Ld00;
+    sget-object p1, Lj00;->d:Lj00;
 
     .line 45
     .line 46
@@ -145,7 +145,7 @@
 
     .line 48
     :cond_0
-    sget-object p1, Ld00;->c:Ld00;
+    sget-object p1, Lj00;->c:Lj00;
 
     .line 49
     .line 50
@@ -162,7 +162,7 @@
     .line 54
     .line 55
     .line 56
-    invoke-static {v2}, Liq0;->ss(Ltt0;)Lnt0;
+    invoke-static {v2}, Lbb2;->ss(Liu0;)Lcu0;
 
     .line 57
     .line 58
@@ -180,12 +180,12 @@
     const/4 v5, 0x0
 
     .line 64
-    invoke-direct/range {v1 .. v6}, Lqc;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Lm10;B)V
+    invoke-direct/range {v1 .. v6}, Lqc;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ls10;B)V
 
     .line 65
     .line 66
     .line 67
-    invoke-static {p0, v5, v1, p2}, Lsh2;->b1(Ln20;Li20;Ljk0;I)Lhx1;
+    invoke-static {p0, v5, v1, p2}, Lwr;->vv(Lv20;Lq20;Lvk0;I)Lyy1;
 
     .line 68
     .line 69

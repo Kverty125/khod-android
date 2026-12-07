@@ -1,6 +1,29 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.io.Serializable;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class or1 {
+public final class or1 implements Serializable {
+    public final Throwable c;
+
+    public or1(Throwable th) {
+        th.getClass();
+        this.c = th;
+    }
+
+    public final boolean equals(Object obj) {
+        if (obj instanceof or1) {
+            return yq0.a(this.c, ((or1) obj).c);
+        }
+        return false;
+    }
+
+    public final int hashCode() {
+        return this.c.hashCode();
+    }
+
+    public final String toString() {
+        return "Failure(" + this.c + ')';
+    }
 }

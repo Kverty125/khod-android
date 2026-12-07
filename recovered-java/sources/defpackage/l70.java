@@ -1,42 +1,42 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class l70 implements uj0 {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ uj0 d;
-    public final /* synthetic */ long e;
+public final class l70 implements vm1 {
+    public static final Object e = new Object();
+    public volatile vm1 c;
+    public volatile Object d;
 
-    public /* synthetic */ l70(uj0 uj0Var, long j, byte b) {
-        this.c = b;
-        this.d = uj0Var;
-        this.e = j;
+    public static vm1 a(vm1 vm1Var) {
+        if (vm1Var instanceof l70) {
+            return vm1Var;
+        }
+        l70 l70Var = new l70();
+        l70Var.d = e;
+        l70Var.c = vm1Var;
+        return l70Var;
     }
 
-    /* JADX WARN: Code duplicated, block: B:18:0x0054  */
-    @Override // defpackage.uj0
-    public final Object a() {
-        byte b = this.c;
-        boolean z = false;
-        long j = this.e;
-        uj0 uj0Var = this.d;
-        switch (b) {
-            case 0:
-                if (((Boolean) uj0Var.a()).booleanValue() && gy1.d1(j) < 400) {
-                    z = true;
-                }
-                break;
-            case 1:
-                if (((Boolean) uj0Var.a()).booleanValue() && gy1.d1(j) < 1500) {
-                    z = true;
-                }
-                break;
-            default:
-                if (((Boolean) uj0Var.a()).booleanValue() && (System.nanoTime() - j) / 1000000 < 500) {
-                    z = true;
-                }
-                break;
+    @Override // defpackage.vm1
+    public final Object get() {
+        Object obj;
+        Object obj2 = this.d;
+        Object obj3 = e;
+        if (obj2 != obj3) {
+            return obj2;
         }
-        return Boolean.valueOf(z);
+        synchronized (this) {
+            obj = this.d;
+            if (obj == obj3) {
+                obj = this.c.get();
+                Object obj4 = this.d;
+                if (obj4 != obj3 && obj4 != obj) {
+                    throw new IllegalStateException("Scoped provider was invoked recursively returning different results: " + obj4 + " & " + obj + ". This is likely due to a circular dependency.");
+                }
+                this.d = obj;
+                this.c = null;
+            }
+        }
+        return obj;
     }
 }

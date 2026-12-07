@@ -1,6 +1,6 @@
 .class public final synthetic Li7;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
 .implements Ljava/util/concurrent/ThreadFactory;
@@ -49,7 +49,7 @@
 
     .line 8
     .line 9
-    const-string v1, "profile-report"
+    const-string v1, "stripe-billing"
 
     .line 10
     .line 11
@@ -71,7 +71,7 @@
 
     .line 19
     .line 20
-    const-string v1, "premium-check"
+    const-string v1, "profile-report"
 
     .line 21
     .line 22
@@ -93,7 +93,7 @@
 
     .line 30
     .line 31
-    const-string v1, "other-app-icons"
+    const-string v1, "premium-check"
 
     .line 32
     .line 33
@@ -115,7 +115,7 @@
 
     .line 41
     .line 42
-    const-string v1, "offline-restore"
+    const-string v1, "other-app-icons"
 
     .line 43
     .line 44
@@ -137,7 +137,7 @@
 
     .line 52
     .line 53
-    const-string v1, "offline-engine-close"
+    const-string v1, "offline-restore"
 
     .line 54
     .line 55
@@ -159,7 +159,7 @@
 
     .line 63
     .line 64
-    const-string v1, "observed-archive"
+    const-string v1, "offline-engine-close"
 
     .line 65
     .line 66
@@ -181,7 +181,7 @@
 
     .line 74
     .line 75
-    const-string v1, "offline-review-save"
+    const-string v1, "observed-archive"
 
     .line 76
     .line 77
@@ -203,7 +203,7 @@
 
     .line 85
     .line 86
-    const-string v1, "offline-game-save"
+    const-string v1, "offline-review-save"
 
     .line 87
     .line 88
@@ -225,7 +225,7 @@
 
     .line 96
     .line 97
-    const-string v1, "setting-telemetry"
+    const-string v1, "offline-game-save"
 
     .line 98
     .line 99
@@ -243,51 +243,51 @@
 
     .line 106
     :pswitch_8
-    sget p0, Lcom/chess/assistant/play/FeedbackStudyActivity;->e2:I
+    new-instance p0, Ljava/lang/Thread;
 
     .line 107
     .line 108
-    new-instance p0, Ljava/lang/Thread;
+    const-string v1, "setting-telemetry"
 
     .line 109
     .line 110
-    const-string v1, "feedback-study"
+    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
 
     .line 111
     .line 112
-    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
-
     .line 113
-    .line 114
-    .line 115
     invoke-virtual {p0, v0}, Ljava/lang/Thread;->setDaemon(Z)V
 
+    .line 114
+    .line 115
     .line 116
-    .line 117
-    .line 118
-    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setPriority(I)V
-
-    .line 119
-    .line 120
-    .line 121
     return-object p0
 
-    .line 122
+    .line 117
     :pswitch_9
+    sget p0, Lcom/chess/assistant/play/FeedbackStudyActivity;->e2:I
+
+    .line 118
+    .line 119
     new-instance p0, Ljava/lang/Thread;
 
-    .line 123
-    .line 124
-    const-string v1, "engine-download"
+    .line 120
+    .line 121
+    const-string v1, "feedback-study"
 
+    .line 122
+    .line 123
+    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
+
+    .line 124
     .line 125
     .line 126
-    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
+    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setDaemon(Z)V
 
     .line 127
     .line 128
     .line 129
-    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setDaemon(Z)V
+    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setPriority(I)V
 
     .line 130
     .line 131
@@ -300,84 +300,84 @@
 
     .line 134
     .line 135
-    sget-object v1, Lj30;->c:Ljava/util/concurrent/atomic/AtomicInteger;
+    const-string v1, "engine-download"
 
     .line 136
     .line 137
-    invoke-virtual {v1}, Ljava/util/concurrent/atomic/AtomicInteger;->incrementAndGet()I
+    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
 
     .line 138
     .line 139
     .line 140
-    move-result v1
-
-    .line 141
-    const-string v2, "calib-par-"
-
-    .line 142
-    .line 143
-    invoke-static {v2, v1}, Lin0;->nn(Ljava/lang/String;I)Ljava/lang/String;
-
-    .line 144
-    .line 145
-    .line 146
-    move-result-object v1
-
-    .line 147
-    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
-
-    .line 148
-    .line 149
-    .line 150
     invoke-virtual {p0, v0}, Ljava/lang/Thread;->setDaemon(Z)V
 
-    .line 151
-    .line 152
-    .line 153
+    .line 141
+    .line 142
+    .line 143
     return-object p0
 
-    .line 154
+    .line 144
     :pswitch_b
-    sget-boolean p0, Lcom/chess/assistant/CaptureService;->y5:Z
+    new-instance p0, Ljava/lang/Thread;
+
+    .line 145
+    .line 146
+    sget-object v1, Lr30;->c:Ljava/util/concurrent/atomic/AtomicInteger;
+
+    .line 147
+    .line 148
+    invoke-virtual {v1}, Ljava/util/concurrent/atomic/AtomicInteger;->incrementAndGet()I
+
+    .line 149
+    .line 150
+    .line 151
+    move-result v1
+
+    .line 152
+    const-string v2, "calib-par-"
+
+    .line 153
+    .line 154
+    invoke-static {v2, v1}, Luj0;->nn(Ljava/lang/String;I)Ljava/lang/String;
 
     .line 155
     .line 156
-    new-instance p0, Ljava/lang/Thread;
-
     .line 157
+    move-result-object v1
+
     .line 158
-    const-string v1, "draughts-ponder"
+    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
 
     .line 159
     .line 160
-    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
-
     .line 161
-    .line 162
-    .line 163
-    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setPriority(I)V
-
-    .line 164
-    .line 165
-    .line 166
     invoke-virtual {p0, v0}, Ljava/lang/Thread;->setDaemon(Z)V
 
-    .line 167
-    .line 168
-    .line 169
+    .line 162
+    .line 163
+    .line 164
     return-object p0
 
-    .line 170
+    .line 165
     :pswitch_c
+    sget-boolean p0, Lcom/chess/assistant/CaptureService;->M5:Z
+
+    .line 166
+    .line 167
     new-instance p0, Ljava/lang/Thread;
 
-    .line 171
-    .line 172
-    const-string v1, "calib-sync"
+    .line 168
+    .line 169
+    const-string v1, "draughts-ponder"
 
+    .line 170
+    .line 171
+    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
+
+    .line 172
     .line 173
     .line 174
-    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
+    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setPriority(I)V
 
     .line 175
     .line 176
@@ -387,59 +387,59 @@
     .line 178
     .line 179
     .line 180
-    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setPriority(I)V
-
-    .line 181
-    .line 182
-    .line 183
     return-object p0
 
-    .line 184
+    .line 181
     :pswitch_d
     new-instance p0, Ljava/lang/Thread;
 
-    .line 185
-    .line 186
-    const-string v1, "calib-worker"
+    .line 182
+    .line 183
+    const-string v1, "calib-sync"
 
+    .line 184
+    .line 185
+    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
+
+    .line 186
     .line 187
     .line 188
-    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
+    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setDaemon(Z)V
 
     .line 189
     .line 190
     .line 191
-    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setDaemon(Z)V
+    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setPriority(I)V
 
     .line 192
     .line 193
     .line 194
-    const/4 p1, 0x4
-
-    .line 195
-    invoke-virtual {p0, p1}, Ljava/lang/Thread;->setPriority(I)V
-
-    .line 196
-    .line 197
-    .line 198
     return-object p0
 
-    .line 199
+    .line 195
     :pswitch_e
     new-instance p0, Ljava/lang/Thread;
 
-    .line 200
-    .line 201
-    const-string v1, "board-image-encode"
+    .line 196
+    .line 197
+    const-string v1, "calib-worker"
 
-    .line 202
-    .line 203
+    .line 198
+    .line 199
     invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
 
+    .line 200
+    .line 201
+    .line 202
+    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setDaemon(Z)V
+
+    .line 203
     .line 204
     .line 205
+    const/4 p1, 0x4
+
     .line 206
-    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setDaemon(Z)V
+    invoke-virtual {p0, p1}, Ljava/lang/Thread;->setPriority(I)V
 
     .line 207
     .line 208
@@ -452,7 +452,7 @@
 
     .line 211
     .line 212
-    const-string v1, "board-diag"
+    const-string v1, "board-image-encode"
 
     .line 213
     .line 214
@@ -474,7 +474,7 @@
 
     .line 222
     .line 223
-    const-string v1, "app-icons"
+    const-string v1, "board-diag"
 
     .line 224
     .line 225
@@ -491,11 +491,31 @@
     return-object p0
 
     .line 232
-    nop
+    :pswitch_11
+    new-instance p0, Ljava/lang/Thread;
 
     .line 233
+    .line 234
+    const-string v1, "app-icons"
+
+    .line 235
+    .line 236
+    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
+
+    .line 237
+    .line 238
+    .line 239
+    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setDaemon(Z)V
+
+    .line 240
+    .line 241
+    .line 242
+    return-object p0
+
+    .line 243
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_11
         :pswitch_10
         :pswitch_f
         :pswitch_e

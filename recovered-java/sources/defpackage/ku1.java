@@ -1,53 +1,96 @@
 package defpackage;
 
-import android.widget.TextView;
-import com.aero.khod.R;
-import com.chess.assistant.MainActivity;
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class ku1 implements uj0 {
-    public final /* synthetic */ byte c = 1;
-    public final /* synthetic */ k0 d;
-    public final /* synthetic */ su1 e;
-    public final /* synthetic */ Object f;
+public final class ku1 {
+    public final byte a;
+    public final boolean b;
+    public final ArrayList c = new ArrayList();
+    public final ArrayList d = new ArrayList();
+    public int e;
 
-    public /* synthetic */ ku1(k0 k0Var, su1 su1Var, String str) {
-        this.d = k0Var;
-        this.e = su1Var;
-        this.f = str;
+    /* JADX WARN: Multi-variable type inference failed */
+    public ku1(int i, boolean z) {
+        this.a = i;
+        this.b = z;
     }
 
-    @Override // defpackage.uj0
-    public final Object a() {
-        byte b = this.c;
-        da2 da2Var = da2.a;
-        Object obj = this.f;
-        su1 su1Var = this.e;
-        k0 k0Var = this.d;
-        switch (b) {
-            case 0:
-                TextView textView = ((wm1) obj).c;
-                String string = su1Var.d.getString(k0Var.ii.getVisibility() == 0 ? R.string.rb_s_crop_saved : R.string.rb_s_crop_auto);
-                string.getClass();
-                su1.jj(textView, string);
-                break;
-            default:
-                MainActivity mainActivity = su1Var.d;
-                String str = (String) obj;
-                if (k0Var.ii.getVisibility() != 0) {
-                    k0Var.h.performClick();
-                } else {
-                    uq1.rr(mainActivity, str, oy.a3(mainActivity.getString(R.string.rb_s_crop_now), mainActivity.getString(R.string.rb_s_crop_clear)), -1, null, new l2(k0Var, su1Var, (byte) 27), 48);
-                }
-                break;
+    public final boolean a(int i, int i2, String str) {
+        str.getClass();
+        boolean z = this.b;
+        ArrayList arrayList = this.d;
+        ArrayList arrayList2 = this.c;
+        if (z && i == this.e && !arrayList2.isEmpty()) {
+            arrayList2.set(arrayList2.size() - 1, str);
+            arrayList.set(arrayList.size() - 1, Integer.valueOf(i2));
+            return true;
         }
-        return da2Var;
+        if (i <= this.e) {
+            return false;
+        }
+        this.e = i;
+        arrayList2.add(str);
+        arrayList.add(Integer.valueOf(i2));
+        return true;
     }
 
-    public /* synthetic */ ku1(su1 su1Var, wm1 wm1Var, k0 k0Var) {
-        this.e = su1Var;
-        this.f = wm1Var;
-        this.d = k0Var;
+    /* JADX WARN: Multi-variable type inference failed */
+    public final boolean b() {
+        ArrayList arrayList = this.c;
+        int size = arrayList.size();
+        byte b = this.a;
+        if (size >= b) {
+            int i = size - b;
+            int i2 = i + 1;
+            while (true) {
+                ArrayList arrayList2 = this.d;
+                if (i2 >= size) {
+                    List listSubList = arrayList2.subList(i, size);
+                    listSubList.getClass();
+                    if (listSubList.isEmpty()) {
+                        return true;
+                    }
+                    Iterator it = listSubList.iterator();
+                    while (it.hasNext()) {
+                        if (((Integer) it.next()).intValue() < 9000) {
+                            int iIntValue = ((Number) ty.m(listSubList)).intValue();
+                            Iterator it2 = listSubList.iterator();
+                            if (!it2.hasNext()) {
+                                m40.kk();
+                                return false;
+                            }
+                            Comparable comparable = (Comparable) it2.next();
+                            while (it2.hasNext()) {
+                                Comparable comparable2 = (Comparable) it2.next();
+                                if (comparable.compareTo(comparable2) > 0) {
+                                    comparable = comparable2;
+                                }
+                            }
+                            comparable.getClass();
+                            if (iIntValue - ((Number) comparable).intValue() > 25) {
+                                break;
+                            }
+                            return true;
+                        }
+                    }
+                    return true;
+                }
+                if (!yq0.a(arrayList.get(i2), arrayList.get(i))) {
+                    break;
+                }
+                int iIntValue2 = ((Number) arrayList2.get(i2)).intValue();
+                Object obj = arrayList2.get(i2 - 1);
+                obj.getClass();
+                if (iIntValue2 - ((Number) obj).intValue() < -40) {
+                    break;
+                }
+                i2++;
+            }
+        }
+        return false;
     }
 }

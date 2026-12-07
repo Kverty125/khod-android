@@ -5,7 +5,7 @@ import java.util.AbstractList;
 import java.util.Collection;
 import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class q8 extends zz {
     public static final Object[] f = new Object[0];
@@ -18,7 +18,7 @@ public final class q8 extends zz {
         int length;
         int i2 = this.e;
         if (i < 0 || i > i2) {
-            e40.mm(in0.mm(i, i2, "index: ", ", size: "));
+            m40.mm(uj0.mm(i, i2, "index: ", ", size: "));
             return;
         }
         if (i == i2) {
@@ -52,12 +52,12 @@ public final class q8 extends zz {
             Object[] objArr3 = this.d;
             if (length >= i5) {
                 objArr3[i4] = objArr3[i5];
-                y8.h3(objArr3, objArr3, i5, i5 + 1, length + 1);
+                y8.i1(objArr3, objArr3, i5, i5 + 1, length + 1);
             } else {
-                y8.h3(objArr3, objArr3, i5 - 1, i5, objArr3.length);
+                y8.i1(objArr3, objArr3, i5 - 1, i5, objArr3.length);
                 Object[] objArr4 = this.d;
                 objArr4[objArr4.length - 1] = objArr4[0];
-                y8.h3(objArr4, objArr4, 0, 1, length + 1);
+                y8.i1(objArr4, objArr4, 0, 1, length + 1);
             }
             this.d[length] = obj;
             this.c = i4;
@@ -65,12 +65,12 @@ public final class q8 extends zz {
             int iIi2 = ii(i3 + this.c);
             Object[] objArr5 = this.d;
             if (iIi < iIi2) {
-                y8.h3(objArr5, objArr5, iIi + 1, iIi, iIi2);
+                y8.i1(objArr5, objArr5, iIi + 1, iIi, iIi2);
             } else {
-                y8.h3(objArr5, objArr5, 1, 0, iIi2);
+                y8.i1(objArr5, objArr5, 1, 0, iIi2);
                 Object[] objArr6 = this.d;
                 objArr6[0] = objArr6[objArr6.length - 1];
-                y8.h3(objArr6, objArr6, iIi + 1, iIi, objArr6.length - 1);
+                y8.i1(objArr6, objArr6, iIi + 1, iIi, objArr6.length - 1);
             }
             this.d[iIi] = obj;
         }
@@ -82,7 +82,7 @@ public final class q8 extends zz {
         collection.getClass();
         int i2 = this.e;
         if (i < 0 || i > i2) {
-            e40.mm(in0.mm(i, i2, "index: ", ", size: "));
+            m40.mm(uj0.mm(i, i2, "index: ", ", size: "));
             return false;
         }
         if (collection.isEmpty()) {
@@ -102,24 +102,24 @@ public final class q8 extends zz {
             if (iIi2 < iIi) {
                 int i4 = size + iIi;
                 if (i4 <= objArr.length) {
-                    y8.h3(objArr, objArr, i3, iIi2, iIi);
+                    y8.i1(objArr, objArr, i3, iIi2, iIi);
                 } else if (i3 >= objArr.length) {
-                    y8.h3(objArr, objArr, i3 - objArr.length, iIi2, iIi);
+                    y8.i1(objArr, objArr, i3 - objArr.length, iIi2, iIi);
                 } else {
                     int length = iIi - (i4 - objArr.length);
-                    y8.h3(objArr, objArr, 0, length, iIi);
+                    y8.i1(objArr, objArr, 0, length, iIi);
                     Object[] objArr2 = this.d;
-                    y8.h3(objArr2, objArr2, i3, iIi2, length);
+                    y8.i1(objArr2, objArr2, i3, iIi2, length);
                 }
             } else {
-                y8.h3(objArr, objArr, size, 0, iIi);
+                y8.i1(objArr, objArr, size, 0, iIi);
                 Object[] objArr3 = this.d;
                 if (i3 >= objArr3.length) {
-                    y8.h3(objArr3, objArr3, i3 - objArr3.length, iIi2, objArr3.length);
+                    y8.i1(objArr3, objArr3, i3 - objArr3.length, iIi2, objArr3.length);
                 } else {
-                    y8.h3(objArr3, objArr3, 0, objArr3.length - size, objArr3.length);
+                    y8.i1(objArr3, objArr3, 0, objArr3.length - size, objArr3.length);
                     Object[] objArr4 = this.d;
-                    y8.h3(objArr4, objArr4, i3, iIi2, objArr4.length - size);
+                    y8.i1(objArr4, objArr4, i3, iIi2, objArr4.length - size);
                 }
             }
             d(iIi2, collection);
@@ -129,27 +129,27 @@ public final class q8 extends zz {
         int length2 = i5 - size;
         Object[] objArr5 = this.d;
         if (iIi2 < i5) {
-            y8.h3(objArr5, objArr5, length2, i5, objArr5.length);
+            y8.i1(objArr5, objArr5, length2, i5, objArr5.length);
             Object[] objArr6 = this.d;
             if (size >= iIi2) {
-                y8.h3(objArr6, objArr6, objArr6.length - size, 0, iIi2);
+                y8.i1(objArr6, objArr6, objArr6.length - size, 0, iIi2);
             } else {
-                y8.h3(objArr6, objArr6, objArr6.length - size, 0, size);
+                y8.i1(objArr6, objArr6, objArr6.length - size, 0, size);
                 Object[] objArr7 = this.d;
-                y8.h3(objArr7, objArr7, 0, size, iIi2);
+                y8.i1(objArr7, objArr7, 0, size, iIi2);
             }
         } else if (length2 >= 0) {
-            y8.h3(objArr5, objArr5, length2, i5, iIi2);
+            y8.i1(objArr5, objArr5, length2, i5, iIi2);
         } else {
             length2 += objArr5.length;
             int i6 = iIi2 - i5;
             int length3 = objArr5.length - length2;
             if (length3 >= i6) {
-                y8.h3(objArr5, objArr5, length2, i5, iIi2);
+                y8.i1(objArr5, objArr5, length2, i5, iIi2);
             } else {
-                y8.h3(objArr5, objArr5, length2, i5, i5 + length3);
+                y8.i1(objArr5, objArr5, length2, i5, i5 + length3);
                 Object[] objArr8 = this.d;
-                y8.h3(objArr8, objArr8, 0, this.c + length3, iIi2);
+                y8.i1(objArr8, objArr8, 0, this.c + length3, iIi2);
             }
         }
         this.c = length2;
@@ -188,7 +188,7 @@ public final class q8 extends zz {
     public final Object c(int i) {
         int i2 = this.e;
         if (i < 0 || i >= i2) {
-            e40.mm(in0.mm(i, i2, "index: ", ", size: "));
+            m40.mm(uj0.mm(i, i2, "index: ", ", size: "));
             return null;
         }
         if (i == b() - 1) {
@@ -205,13 +205,13 @@ public final class q8 extends zz {
         int i4 = this.c;
         if (i < i3) {
             if (iIi >= i4) {
-                y8.h3(objArr, objArr, i4 + 1, i4, iIi);
+                y8.i1(objArr, objArr, i4 + 1, i4, iIi);
             } else {
-                y8.h3(objArr, objArr, 1, 0, iIi);
+                y8.i1(objArr, objArr, 1, 0, iIi);
                 Object[] objArr2 = this.d;
                 objArr2[0] = objArr2[objArr2.length - 1];
                 int i5 = this.c;
-                y8.h3(objArr2, objArr2, i5 + 1, i5, objArr2.length - 1);
+                y8.i1(objArr2, objArr2, i5 + 1, i5, objArr2.length - 1);
             }
             Object[] objArr3 = this.d;
             int i6 = this.c;
@@ -222,12 +222,12 @@ public final class q8 extends zz {
             Object[] objArr4 = this.d;
             int i7 = iIi + 1;
             if (iIi <= iIi2) {
-                y8.h3(objArr4, objArr4, iIi, i7, iIi2 + 1);
+                y8.i1(objArr4, objArr4, iIi, i7, iIi2 + 1);
             } else {
-                y8.h3(objArr4, objArr4, iIi, i7, objArr4.length);
+                y8.i1(objArr4, objArr4, iIi, i7, objArr4.length);
                 Object[] objArr5 = this.d;
                 objArr5[objArr5.length - 1] = objArr5[0];
-                y8.h3(objArr5, objArr5, 0, 1, iIi2 + 1);
+                y8.i1(objArr5, objArr5, 0, 1, iIi2 + 1);
             }
             this.d[iIi2] = null;
         }
@@ -266,7 +266,7 @@ public final class q8 extends zz {
 
     public final void e(int i) {
         if (i < 0) {
-            e40.f("Deque is too big.");
+            m40.f("Deque is too big.");
             return;
         }
         Object[] objArr = this.d;
@@ -289,11 +289,11 @@ public final class q8 extends zz {
             i2 = i > 2147483639 ? Integer.MAX_VALUE : 2147483639;
         }
         Object[] objArr2 = new Object[i2];
-        y8.h3(objArr, objArr2, 0, this.c, objArr.length);
+        y8.i1(objArr, objArr2, 0, this.c, objArr.length);
         Object[] objArr3 = this.d;
         int length2 = objArr3.length;
         int i3 = this.c;
-        y8.h3(objArr3, objArr2, length2 - i3, 0, i3);
+        y8.i1(objArr3, objArr2, length2 - i3, 0, i3);
         this.c = 0;
         this.d = objArr2;
     }
@@ -317,17 +317,17 @@ public final class q8 extends zz {
         if (i >= 0 && i < iB) {
             return this.d[ii(this.c + i)];
         }
-        e40.mm(in0.mm(i, iB, "index: ", ", size: "));
+        m40.mm(uj0.mm(i, iB, "index: ", ", size: "));
         return null;
     }
 
     public final void h(int i, int i2) {
         Object[] objArr = this.d;
         if (i < i2) {
-            y8.j0(objArr, null, i, i2);
+            y8.j2(objArr, null, i, i2);
         } else {
-            y8.j0(objArr, null, i, objArr.length);
-            y8.j0(this.d, null, 0, i2);
+            y8.j2(objArr, null, i, objArr.length);
+            y8.j2(this.d, null, 0, i2);
         }
     }
 
@@ -343,7 +343,7 @@ public final class q8 extends zz {
         int length = this.c;
         if (length < iIi) {
             while (length < iIi) {
-                if (jq0.b(obj, this.d[length])) {
+                if (yq0.a(obj, this.d[length])) {
                     i = this.c;
                 } else {
                     length++;
@@ -356,14 +356,14 @@ public final class q8 extends zz {
         }
         int length2 = this.d.length;
         while (length < length2) {
-            if (jq0.b(obj, this.d[length])) {
+            if (yq0.a(obj, this.d[length])) {
                 i = this.c;
             } else {
                 length++;
             }
         }
         for (int i2 = 0; i2 < iIi; i2++) {
-            if (jq0.b(obj, this.d[i2])) {
+            if (yq0.a(obj, this.d[i2])) {
                 length = i2 + this.d.length;
                 i = this.c;
             }
@@ -391,7 +391,7 @@ public final class q8 extends zz {
         if (i2 < iIi) {
             length = iIi - 1;
             if (i2 <= length) {
-                while (!jq0.b(obj, this.d[length])) {
+                while (!yq0.a(obj, this.d[length])) {
                     if (length != i2) {
                         length--;
                     }
@@ -410,7 +410,7 @@ public final class q8 extends zz {
                     length = objArr.length - 1;
                     int i3 = this.c;
                     if (i3 <= length) {
-                        while (!jq0.b(obj, this.d[length])) {
+                        while (!yq0.a(obj, this.d[length])) {
                             if (length != i3) {
                                 length--;
                             }
@@ -419,7 +419,7 @@ public final class q8 extends zz {
                     }
                 }
                 return length - i;
-            } while (!jq0.b(obj, objArr[iIi]));
+            } while (!yq0.a(obj, objArr[iIi]));
             length = iIi + this.d.length;
             i = this.c;
             return length - i;
@@ -464,7 +464,7 @@ public final class q8 extends zz {
                     }
                     i++;
                 }
-                y8.j0(objArr, null, iIi, iIi2);
+                y8.j2(objArr, null, iIi, iIi2);
             } else {
                 int length = this.d.length;
                 boolean z2 = false;
@@ -505,7 +505,7 @@ public final class q8 extends zz {
 
     public final Object removeFirst() {
         if (isEmpty()) {
-            e40.tt("ArrayDeque is empty.");
+            m40.tt("ArrayDeque is empty.");
             return null;
         }
         jj();
@@ -520,7 +520,7 @@ public final class q8 extends zz {
 
     public final Object removeLast() {
         if (isEmpty()) {
-            e40.tt("ArrayDeque is empty.");
+            m40.tt("ArrayDeque is empty.");
             return null;
         }
         jj();
@@ -534,7 +534,7 @@ public final class q8 extends zz {
 
     @Override // java.util.AbstractList
     public final void removeRange(int i, int i2) {
-        jq0.f(i, i2, this.e);
+        v41.f(i, i2, this.e);
         int i3 = i2 - i;
         if (i3 == 0) {
             return;
@@ -559,7 +559,7 @@ public final class q8 extends zz {
                 Object[] objArr = this.d;
                 int i7 = iIi2 - iMin;
                 int i8 = iIi - iMin;
-                y8.h3(objArr, objArr, i7 + 1, i8 + 1, i6);
+                y8.i1(objArr, objArr, i7 + 1, i8 + 1, i6);
                 iIi = g(i8);
                 iIi2 = g(i7);
                 i -= iMin;
@@ -580,7 +580,7 @@ public final class q8 extends zz {
                 i2 = Math.min(i9, Math.min(objArr2.length - iIi4, objArr2.length - iIi5));
                 Object[] objArr3 = this.d;
                 int i10 = iIi4 + i2;
-                y8.h3(objArr3, objArr3, iIi5, iIi4, i10);
+                y8.i1(objArr3, objArr3, iIi5, iIi4, i10);
                 iIi4 = ii(i10);
                 iIi5 = ii(iIi5 + i2);
             }
@@ -617,7 +617,7 @@ public final class q8 extends zz {
                     }
                     i++;
                 }
-                y8.j0(objArr, null, iIi, iIi2);
+                y8.j2(objArr, null, iIi, iIi2);
             } else {
                 int length = this.d.length;
                 boolean z2 = false;
@@ -660,7 +660,7 @@ public final class q8 extends zz {
     public final Object set(int i, Object obj) {
         int iB = b();
         if (i < 0 || i >= iB) {
-            e40.mm(in0.mm(i, iB, "index: ", ", size: "));
+            m40.mm(uj0.mm(i, iB, "index: ", ", size: "));
             return null;
         }
         int iIi = ii(this.c + i);
@@ -683,12 +683,12 @@ public final class q8 extends zz {
         int iIi = ii(this.e + this.c);
         int i2 = this.c;
         if (i2 < iIi) {
-            y8.i2(this.d, objArr, i2, iIi, 2);
+            y8.j0(this.d, objArr, i2, iIi, 2);
         } else if (!isEmpty()) {
             Object[] objArr2 = this.d;
-            y8.h3(objArr2, objArr, 0, this.c, objArr2.length);
+            y8.i1(objArr2, objArr, 0, this.c, objArr2.length);
             Object[] objArr3 = this.d;
-            y8.h3(objArr3, objArr, objArr3.length - this.c, 0, iIi);
+            y8.i1(objArr3, objArr, objArr3.length - this.c, 0, iIi);
         }
         int i3 = this.e;
         if (i3 < objArr.length) {

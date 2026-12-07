@@ -6,16 +6,16 @@ import java.util.ConcurrentModificationException;
 import java.util.Iterator;
 import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class x8 implements Collection, Set, nr0 {
+public final class x8 implements Collection, Set, cs0 {
     public int[] c;
     public Object[] d;
     public int e;
 
     public x8(int i) {
-        this.c = sh2.a;
-        this.d = sh2.b;
+        this.c = qj2.a;
+        this.d = qj2.b;
         if (i > 0) {
             this.c = new int[i];
             this.d = new Object[i];
@@ -25,20 +25,20 @@ public final class x8 implements Collection, Set, nr0 {
     @Override // java.util.Collection, java.util.Set
     public final boolean add(Object obj) {
         int i;
-        int iA2;
+        int iUu;
         int i2 = this.e;
         if (obj == null) {
-            iA2 = gy1.a2(this, null, 0);
+            iUu = bb2.uu(this, null, 0);
             i = 0;
         } else {
             int iHashCode = obj.hashCode();
             i = iHashCode;
-            iA2 = gy1.a2(this, obj, iHashCode);
+            iUu = bb2.uu(this, obj, iHashCode);
         }
-        if (iA2 >= 0) {
+        if (iUu >= 0) {
             return false;
         }
-        int i3 = ~iA2;
+        int i3 = ~iUu;
         int[] iArr = this.c;
         if (i2 >= iArr.length) {
             int i4 = 8;
@@ -55,16 +55,16 @@ public final class x8 implements Collection, Set, nr0 {
                 throw new ConcurrentModificationException();
             }
             if (iArr2.length != 0) {
-                y8.h2(0, 0, iArr.length, iArr, iArr2);
-                y8.i2(objArr, this.d, 0, objArr.length, 6);
+                y8.i0(0, 0, iArr.length, iArr, iArr2);
+                y8.j0(objArr, this.d, 0, objArr.length, 6);
             }
         }
         if (i3 < i2) {
             int[] iArr3 = this.c;
             int i5 = i3 + 1;
-            y8.h2(i5, i3, i2, iArr3, iArr3);
+            y8.i0(i5, i3, i2, iArr3, iArr3);
             Object[] objArr2 = this.d;
-            y8.h3(objArr2, objArr2, i5, i3, i2);
+            y8.i1(objArr2, objArr2, i5, i3, i2);
         }
         int i6 = this.e;
         if (i2 == i6) {
@@ -92,8 +92,8 @@ public final class x8 implements Collection, Set, nr0 {
             this.c = iArr2;
             this.d = new Object[size];
             if (i > 0) {
-                y8.h2(0, 0, i, iArr, iArr2);
-                y8.i2(objArr, this.d, 0, this.e, 6);
+                y8.i0(0, 0, i, iArr, iArr2);
+                y8.j0(objArr, this.d, 0, this.e, 6);
             }
         }
         if (this.e != i) {
@@ -119,9 +119,9 @@ public final class x8 implements Collection, Set, nr0 {
         if (iArr.length <= 8 || i2 >= iArr.length / 3) {
             if (i < i3) {
                 int i4 = i + 1;
-                y8.h2(i, i4, i2, iArr, iArr);
+                y8.i0(i, i4, i2, iArr, iArr);
                 Object[] objArr2 = this.d;
-                y8.h3(objArr2, objArr2, i, i4, i2);
+                y8.i1(objArr2, objArr2, i, i4, i2);
             }
             this.d[i3] = null;
         } else {
@@ -130,13 +130,13 @@ public final class x8 implements Collection, Set, nr0 {
             this.c = iArr2;
             this.d = new Object[i5];
             if (i > 0) {
-                y8.h2(0, 0, i, iArr, iArr2);
-                y8.i2(objArr, this.d, 0, i, 6);
+                y8.i0(0, 0, i, iArr, iArr2);
+                y8.j0(objArr, this.d, 0, i, 6);
             }
             if (i < i3) {
                 int i6 = i + 1;
-                y8.h2(i, i6, i2, iArr, this.c);
-                y8.h3(objArr, this.d, i, i6, i2);
+                y8.i0(i, i6, i2, iArr, this.c);
+                y8.i1(objArr, this.d, i, i6, i2);
             }
         }
         if (i2 != this.e) {
@@ -150,8 +150,8 @@ public final class x8 implements Collection, Set, nr0 {
     public final void clear() {
         int i = this.e;
         if (i != 0) {
-            this.c = sh2.a;
-            this.d = sh2.b;
+            this.c = qj2.a;
+            this.d = qj2.b;
             i = 0;
             this.e = 0;
         }
@@ -162,7 +162,7 @@ public final class x8 implements Collection, Set, nr0 {
 
     @Override // java.util.Collection, java.util.Set
     public final boolean contains(Object obj) {
-        return (obj == null ? gy1.a2(this, null, 0) : gy1.a2(this, obj, obj.hashCode())) >= 0;
+        return (obj == null ? bb2.uu(this, null, 0) : bb2.uu(this, obj, obj.hashCode())) >= 0;
     }
 
     @Override // java.util.Collection, java.util.Set
@@ -221,11 +221,11 @@ public final class x8 implements Collection, Set, nr0 {
 
     @Override // java.util.Collection, java.util.Set
     public final boolean remove(Object obj) {
-        int iA2 = obj == null ? gy1.a2(this, null, 0) : gy1.a2(this, obj, obj.hashCode());
-        if (iA2 < 0) {
+        int iUu = obj == null ? bb2.uu(this, null, 0) : bb2.uu(this, obj, obj.hashCode());
+        if (iUu < 0) {
             return false;
         }
-        b(iA2);
+        b(iUu);
         return true;
     }
 
@@ -245,7 +245,7 @@ public final class x8 implements Collection, Set, nr0 {
         collection.getClass();
         boolean z = false;
         for (int i = this.e - 1; -1 < i; i--) {
-            if (!ny.is(collection, this.d[i])) {
+            if (!ty.so(collection, this.d[i])) {
                 b(i);
                 z = true;
             }
@@ -267,7 +267,7 @@ public final class x8 implements Collection, Set, nr0 {
         } else if (objArr.length > i) {
             objArr[i] = null;
         }
-        y8.h3(this.d, objArr, 0, 0, this.e);
+        y8.i1(this.d, objArr, 0, 0, this.e);
         return objArr;
     }
 
@@ -295,6 +295,6 @@ public final class x8 implements Collection, Set, nr0 {
 
     @Override // java.util.Collection, java.util.Set
     public final Object[] toArray() {
-        return y8.i3(this.d, 0, this.e);
+        return y8.j1(this.d, 0, this.e);
     }
 }

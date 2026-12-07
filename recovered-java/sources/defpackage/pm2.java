@@ -1,96 +1,62 @@
 package defpackage;
 
-import android.os.Parcel;
-import android.view.View;
-import com.google.android.material.bottomsheet.BottomSheetBehavior;
-import java.util.HashMap;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class pm2 implements i0 {
-    public final byte c;
-    public final Object d;
+public final class pm2 extends tm2 {
+    public final transient tm2 g;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    public pm2(int i) {
-        this.c = i;
-        this.d = new HashMap();
+    public pm2(tm2 tm2Var) {
+        super((byte) 1);
+        this.g = tm2Var;
     }
 
-    public final synchronized Integer a(String str) {
-        int iIntValue;
-        Integer num = (Integer) ((HashMap) this.d).get(str);
-        if (num != null) {
-            iIntValue = num.intValue();
-        } else {
-            if (((HashMap) this.d).size() >= this.c) {
-                return null;
-            }
-            iIntValue = 0;
+    @Override // defpackage.tm2, java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final boolean contains(Object obj) {
+        return this.g.contains(obj);
+    }
+
+    @Override // java.util.List
+    public final Object get(int i) {
+        tm2 tm2Var = this.g;
+        wr.h1(i, tm2Var.size());
+        return tm2Var.get((tm2Var.size() - 1) - i);
+    }
+
+    @Override // defpackage.tm2, java.util.List
+    public final int indexOf(Object obj) {
+        tm2 tm2Var = this.g;
+        int iLastIndexOf = tm2Var.lastIndexOf(obj);
+        if (iLastIndexOf >= 0) {
+            return (tm2Var.size() - 1) - iLastIndexOf;
         }
-        int i = iIntValue + 1;
-        if (i > 1000000) {
-            i = 1000000;
+        return -1;
+    }
+
+    @Override // defpackage.tm2
+    public final tm2 jj() {
+        return this.g;
+    }
+
+    @Override // defpackage.tm2, java.util.List
+    /* JADX INFO: renamed from: kk */
+    public final tm2 subList(int i, int i2) {
+        tm2 tm2Var = this.g;
+        wr.i0(i, i2, tm2Var.size());
+        return tm2Var.subList(tm2Var.size() - i2, tm2Var.size() - i).jj();
+    }
+
+    @Override // defpackage.tm2, java.util.List
+    public final int lastIndexOf(Object obj) {
+        tm2 tm2Var = this.g;
+        int iIndexOf = tm2Var.indexOf(obj);
+        if (iIndexOf >= 0) {
+            return (tm2Var.size() - 1) - iIndexOf;
         }
-        ((HashMap) this.d).put(str, Integer.valueOf(i));
-        return (i <= 3 || (i & (i + (-1))) == 0) ? Integer.valueOf(i) : null;
+        return -1;
     }
 
-    public final synchronized void b() {
-        ((HashMap) this.d).clear();
-    }
-
-    public final String c(or2 or2Var) {
-        String str;
-        zm2 zm2Var = (zm2) this.d;
-        byte b = this.c;
-        try {
-            if (zm2Var.b3 == null) {
-                throw null;
-            }
-            el2 el2Var = zm2Var.b3;
-            String packageName = zm2Var.b1.getPackageName();
-            if (b == 2) {
-                str = "LAUNCH_BILLING_FLOW";
-            } else if (b == 3) {
-                str = "ACKNOWLEDGE_PURCHASE";
-            } else if (b == 4) {
-                str = "CONSUME_ASYNC";
-            } else if (b != 5) {
-                str = b != 6 ? "QUERY_PRODUCT_DETAILS_ASYNC" : "START_CONNECTION";
-            } else {
-                str = "IS_FEATURE_SUPPORTED";
-            }
-            ym2 ym2Var = new ym2(or2Var);
-            cl2 cl2Var = (cl2) el2Var;
-            Parcel parcelB = cl2Var.b();
-            parcelB.writeString(packageName);
-            parcelB.writeString(str);
-            int i = bl2.a;
-            parcelB.writeStrongBinder(ym2Var);
-            try {
-                cl2Var.a.transact(1, parcelB, null, 1);
-                return "billingOverrideService.getBillingOverride";
-            } finally {
-                parcelB.recycle();
-            }
-        } catch (Exception unused) {
-            zm2Var.c3(95, 28, jn2.ss);
-            xl2.h("BillingClientTesting");
-            or2Var.a(0);
-            return "billingOverrideService.getBillingOverride";
-        }
-    }
-
-    @Override // defpackage.i0
-    public final boolean d(View view) {
-        ((BottomSheetBehavior) this.d).c2(this.c);
-        return true;
-    }
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public /* synthetic */ pm2(int i, Object obj) {
-        this.d = obj;
-        this.c = i;
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final int size() {
+        return this.g.size();
     }
 }

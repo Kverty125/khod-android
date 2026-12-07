@@ -1,29 +1,29 @@
 package androidx.work;
 
-import defpackage.f40;
-import defpackage.g40;
 import defpackage.jq0;
-import defpackage.up0;
+import defpackage.n40;
+import defpackage.o40;
+import defpackage.yq0;
 import java.lang.reflect.Array;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.HashMap;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ArrayCreatingInputMerger extends up0 {
-    @Override // defpackage.up0
-    public final g40 a(ArrayList arrayList) throws Throwable {
+public final class ArrayCreatingInputMerger extends jq0 {
+    @Override // defpackage.jq0
+    public final o40 a(ArrayList arrayList) throws Throwable {
         Object objNewInstance;
-        f40 f40Var = new f40((byte) 0);
+        n40 n40Var = new n40((byte) 0);
         HashMap map = new HashMap();
         int size = arrayList.size();
         int i = 0;
         while (i < size) {
             Object obj = arrayList.get(i);
             i++;
-            Map mapUnmodifiableMap = Collections.unmodifiableMap(((g40) obj).a);
+            Map mapUnmodifiableMap = Collections.unmodifiableMap(((o40) obj).a);
             mapUnmodifiableMap.getClass();
             for (Map.Entry entry : mapUnmodifiableMap.entrySet()) {
                 String str = (String) entry.getKey();
@@ -44,7 +44,7 @@ public final class ArrayCreatingInputMerger extends up0 {
                         System.arraycopy(value, 0, objNewInstance2, length, length2);
                         value = objNewInstance2;
                     } else {
-                        if (!jq0.b(cls2.getComponentType(), cls)) {
+                        if (!yq0.a(cls2.getComponentType(), cls)) {
                             throw new IllegalArgumentException();
                         }
                         int length3 = Array.getLength(obj2);
@@ -63,9 +63,9 @@ public final class ArrayCreatingInputMerger extends up0 {
                 map.put(str, value);
             }
         }
-        f40Var.b(map);
-        g40 g40Var = new g40(f40Var.a);
-        g40.b(g40Var);
-        return g40Var;
+        n40Var.b(map);
+        o40 o40Var = new o40(n40Var.a);
+        o40.b(o40Var);
+        return o40Var;
     }
 }

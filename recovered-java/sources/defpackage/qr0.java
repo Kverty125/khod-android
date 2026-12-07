@@ -1,32 +1,44 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.concurrent.Executor;
+import java.util.concurrent.TimeUnit;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class qr0 extends lr {
-    public final int jj;
-    public final long kk;
+public final class qr0 implements pv0 {
+    public final tv1 c = new tv1();
 
-    public qr0(long j, int i) {
-        this.jj = i;
-        this.kk = j;
+    public qr0(or0 or0Var) {
+        or0Var.c2(false, true, new uq0(new pr0(this, (byte) 0)));
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof qr0)) {
-            return false;
-        }
-        qr0 qr0Var = (qr0) obj;
-        return this.jj == qr0Var.jj && this.kk == qr0Var.kk;
+    @Override // defpackage.pv0
+    public final void a(Runnable runnable, Executor executor) {
+        this.c.a(runnable, executor);
     }
 
-    public final int hashCode() {
-        return Long.hashCode(this.kk) + (Integer.hashCode(this.jj) * 31);
+    @Override // java.util.concurrent.Future
+    public final boolean cancel(boolean z) {
+        return this.c.cancel(z);
     }
 
-    public final String toString() {
-        return "Resume(streak=" + this.jj + ", waitMs=" + this.kk + ")";
+    @Override // java.util.concurrent.Future
+    public final Object get() {
+        return this.c.get();
+    }
+
+    @Override // java.util.concurrent.Future
+    public final boolean isCancelled() {
+        return this.c.c instanceof ll;
+    }
+
+    @Override // java.util.concurrent.Future
+    public final boolean isDone() {
+        return this.c.isDone();
+    }
+
+    @Override // java.util.concurrent.Future
+    public final Object get(long j, TimeUnit timeUnit) {
+        return this.c.get(j, timeUnit);
     }
 }

@@ -1,6 +1,6 @@
 .class public abstract synthetic Ld1;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # direct methods
@@ -319,7 +319,26 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic qq(Lh51;Ljava/lang/String;)V
+.method public static bridge synthetic qq(Landroid/app/ActivityManager;Ljava/lang/String;I)Ljava/util/List;
+    .locals 1
+
+    .line 1
+    const/16 v0, 0x8
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1, p2, v0}, Landroid/app/ActivityManager;->getHistoricalProcessExitReasons(Ljava/lang/String;II)Ljava/util/List;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
+.end method
+
+.method public static bridge synthetic rr(Lz51;Ljava/lang/String;)V
     .locals 0
 
     .line 1
@@ -331,7 +350,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic rr(Lmh1;Ljava/lang/CharSequence;)V
+.method public static bridge synthetic ss(Lwi1;Ljava/lang/CharSequence;)V
     .locals 0
 
     .line 1
@@ -343,7 +362,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic ss(Landroid/graphics/Outline;Landroid/graphics/Path;)V
+.method public static bridge synthetic tt(Landroid/graphics/Outline;Landroid/graphics/Path;)V
     .locals 0
 
     .line 1
@@ -355,7 +374,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic tt(Lcom/chess/assistant/ChessAccessibilityService;Ljava/util/concurrent/ThreadPoolExecutor;Landroid/accessibilityservice/AccessibilityService$TakeScreenshotCallback;)V
+.method public static bridge synthetic uu(Lcom/chess/assistant/ChessAccessibilityService;Ljava/util/concurrent/ThreadPoolExecutor;Landroid/accessibilityservice/AccessibilityService$TakeScreenshotCallback;)V
     .locals 1
 
     .line 1
@@ -370,7 +389,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic uu(Landroid/app/ApplicationExitInfo;)I
+.method public static bridge synthetic vv(Landroid/app/ApplicationExitInfo;)I
     .locals 0
 
     .line 1
@@ -385,7 +404,7 @@
     return p0
 .end method
 
-.method public static bridge synthetic vv(Landroid/app/ApplicationExitInfo;)J
+.method public static bridge synthetic ww(Landroid/app/ApplicationExitInfo;)J
     .locals 2
 
     .line 1
@@ -398,21 +417,6 @@
 
     .line 5
     return-wide v0
-.end method
-
-.method public static bridge synthetic ww(Landroid/view/WindowMetrics;)Landroid/graphics/Rect;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/WindowMetrics;->getBounds()Landroid/graphics/Rect;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
 .end method
 
 .method public static bridge synthetic xx(Landroid/view/WindowManager;)Landroid/view/WindowMetrics;

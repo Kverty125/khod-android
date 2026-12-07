@@ -1,78 +1,43 @@
 package defpackage;
 
-import java.io.DataInputStream;
-import java.io.DataOutputStream;
-import java.io.File;
-import java.io.FileInputStream;
-import java.io.FileOutputStream;
-import java.io.IOException;
-import java.util.Objects;
+import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class vk1 {
-    public final int a;
+    public final String a;
     public final int b;
-    public final long c;
-    public final long d;
+    public final ArrayList c;
+    public final int d;
+    public final ArrayList e;
+    public final long f;
 
-    public vk1(int i, int i2, long j, long j2) {
-        this.a = i;
-        this.b = i2;
-        this.c = j;
-        this.d = j2;
+    public vk1(String str, String str2, int i, ArrayList arrayList, int i2, ArrayList arrayList2, long j) {
+        this.a = str2;
+        this.b = i;
+        this.c = arrayList;
+        this.d = i2;
+        this.e = arrayList2;
+        this.f = j;
     }
 
-    public static vk1 a(File file) throws IOException {
-        DataInputStream dataInputStream = new DataInputStream(new FileInputStream(file));
-        try {
-            vk1 vk1Var = new vk1(dataInputStream.readInt(), dataInputStream.readInt(), dataInputStream.readLong(), dataInputStream.readLong());
-            dataInputStream.close();
-            return vk1Var;
-        } catch (Throwable th) {
-            try {
-                dataInputStream.close();
-                throw th;
-            } catch (Throwable th2) {
-                th.addSuppressed(th2);
-                throw th;
+    public final yk1 a() {
+        return (yk1) ty.or(this.c);
+    }
+
+    public final tk1 b() {
+        Object obj;
+        ArrayList arrayList = this.e;
+        int size = arrayList.size();
+        int i = 0;
+        while (i < size) {
+            obj = arrayList.get(i);
+            i++;
+            if (yq0.a(((tk1) obj).a, a().a)) {
+                return (tk1) obj;
             }
         }
-    }
-
-    public final void b(File file) throws IOException {
-        file.delete();
-        DataOutputStream dataOutputStream = new DataOutputStream(new FileOutputStream(file));
-        try {
-            dataOutputStream.writeInt(this.a);
-            dataOutputStream.writeInt(this.b);
-            dataOutputStream.writeLong(this.c);
-            dataOutputStream.writeLong(this.d);
-            dataOutputStream.close();
-        } catch (Throwable th) {
-            try {
-                dataOutputStream.close();
-            } catch (Throwable th2) {
-                th.addSuppressed(th2);
-            }
-            throw th;
-        }
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (obj != null && (obj instanceof vk1)) {
-            vk1 vk1Var = (vk1) obj;
-            if (this.b == vk1Var.b && this.c == vk1Var.c && this.a == vk1Var.a && this.d == vk1Var.d) {
-                return true;
-            }
-        }
-        return false;
-    }
-
-    public final int hashCode() {
-        return Objects.hash(Integer.valueOf(this.b), Long.valueOf(this.c), Integer.valueOf(this.a), Long.valueOf(this.d));
+        obj = null;
+        return (tk1) obj;
     }
 }

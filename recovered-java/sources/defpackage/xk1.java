@@ -1,142 +1,74 @@
 package defpackage;
 
-import android.content.Context;
-import android.content.pm.PackageManager;
-import android.content.res.AssetFileDescriptor;
-import android.os.Build;
-import java.io.File;
-import java.io.IOException;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class xk1 {
-    public static final op1 a = new op1();
-    public static final Object b = new Object();
-    public static wk1 c = null;
+public final class xk1 {
+    public final wk1 a;
+    public final String b;
+    public final uk1 c;
+    public final int d;
+    public final boolean e;
+    public final boolean f;
+    public final tk1 g;
+    public final String h;
+    public final long ii;
 
-    public static long a(Context context) {
-        PackageManager packageManager = context.getApplicationContext().getPackageManager();
-        return Build.VERSION.SDK_INT >= 33 ? f1.b(packageManager, context).lastUpdateTime : packageManager.getPackageInfo(context.getPackageName(), 0).lastUpdateTime;
+    public /* synthetic */ xk1(wk1 wk1Var, String str, String str2, long j, int i) {
+        this(wk1Var, (i & 2) != 0 ? null : str, null, 0, false, false, null, (i & 128) != 0 ? null : str2, (i & 256) != 0 ? 0L : j);
     }
 
-    public static wk1 b() {
-        wk1 wk1Var = new wk1();
-        c = wk1Var;
-        op1 op1Var = a;
-        op1Var.getClass();
-        if (c0.h.g(op1Var, null, wk1Var)) {
-            c0.d(op1Var);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        return c;
+        if (!(obj instanceof xk1)) {
+            return false;
+        }
+        xk1 xk1Var = (xk1) obj;
+        return this.a == xk1Var.a && yq0.a(this.b, xk1Var.b) && this.c == xk1Var.c && this.d == xk1Var.d && this.e == xk1Var.e && this.f == xk1Var.f && yq0.a(this.g, xk1Var.g) && yq0.a(this.h, xk1Var.h) && this.ii == xk1Var.ii;
     }
 
-    /* JADX WARN: Code duplicated, block: B:17:0x0027  */
-    /* JADX WARN: Code duplicated, block: B:18:0x0029  */
-    public static void c(Context context, boolean z) {
-        boolean z2;
-        int i;
-        vk1 vk1VarA;
-        int i2;
-        AssetFileDescriptor assetFileDescriptorOpenFd;
-        if (z || c == null) {
-            synchronized (b) {
-                if (z) {
-                    int i3 = 0;
-                    assetFileDescriptorOpenFd = context.getAssets().openFd("dexopt/baseline.prof");
-                    if (assetFileDescriptorOpenFd.getLength() > 0) {
-                        z2 = true;
-                    } else {
-                        z2 = false;
-                    }
-                    assetFileDescriptorOpenFd.close();
-                    i = Build.VERSION.SDK_INT;
-                    if (i >= 28) {
-                    }
-                    b();
-                    return;
-                }
-                if (c != null) {
-                    return;
-                }
-                int i4 = 0;
-                try {
-                    assetFileDescriptorOpenFd = context.getAssets().openFd("dexopt/baseline.prof");
-                    try {
-                        if (assetFileDescriptorOpenFd.getLength() > 0) {
-                            z2 = true;
-                        } else {
-                            z2 = false;
-                        }
-                        assetFileDescriptorOpenFd.close();
-                    } catch (Throwable th) {
-                        if (assetFileDescriptorOpenFd == null) {
-                            throw th;
-                        }
-                        try {
-                            assetFileDescriptorOpenFd.close();
-                            throw th;
-                        } catch (Throwable th2) {
-                            th.addSuppressed(th2);
-                            throw th;
-                        }
-                    }
-                } catch (IOException unused) {
-                    z2 = false;
-                }
-                i = Build.VERSION.SDK_INT;
-                if (i >= 28 || i == 30) {
-                    b();
-                    return;
-                }
-                File file = new File(new File("/data/misc/profiles/ref/", context.getPackageName()), "primary.prof");
-                long length = file.length();
-                boolean z3 = file.exists() && length > 0;
-                File file2 = new File(new File("/data/misc/profiles/cur/0/", context.getPackageName()), "primary.prof");
-                long length2 = file2.length();
-                boolean z4 = file2.exists() && length2 > 0;
-                try {
-                    long jA = a(context);
-                    File file3 = new File(context.getFilesDir(), "profileInstalled");
-                    if (file3.exists()) {
-                        try {
-                            vk1VarA = vk1.a(file3);
-                        } catch (IOException unused2) {
-                            b();
-                            return;
-                        }
-                    } else {
-                        vk1VarA = null;
-                    }
-                    if (vk1VarA != null && vk1VarA.c == jA && (i2 = vk1VarA.b) != 2) {
-                        i4 = i2;
-                    } else if (!z2) {
-                        i4 = 327680;
-                    } else if (z3) {
-                        i4 = 1;
-                    } else if (z4) {
-                        i4 = 2;
-                    }
-                    if (z && z4 && i4 != 1) {
-                        i4 = 2;
-                    }
-                    if (vk1VarA != null && vk1VarA.b == 2 && i4 == 1 && length < vk1VarA.d) {
-                        i4 = 3;
-                    }
-                    vk1 vk1Var = new vk1(1, i4, jA, length2);
-                    if (vk1VarA == null || !vk1VarA.equals(vk1Var)) {
-                        try {
-                            vk1Var.b(file3);
-                        } catch (IOException unused3) {
-                        }
-                    }
-                    b();
-                    return;
-                } catch (PackageManager.NameNotFoundException unused4) {
-                    b();
-                    return;
-                }
-                throw th;
-            }
-        }
+    public final int hashCode() {
+        int iHashCode = this.a.hashCode() * 31;
+        String str = this.b;
+        int iHashCode2 = (iHashCode + (str == null ? 0 : str.hashCode())) * 31;
+        uk1 uk1Var = this.c;
+        int iE = fy1.e(fy1.e(uj0.d(this.d, (iHashCode2 + (uk1Var == null ? 0 : uk1Var.hashCode())) * 31, 31), 31, this.e), 31, this.f);
+        tk1 tk1Var = this.g;
+        int iHashCode3 = (iE + (tk1Var == null ? 0 : tk1Var.hashCode())) * 31;
+        String str2 = this.h;
+        return Long.hashCode(this.ii) + ((iHashCode3 + (str2 != null ? str2.hashCode() : 0)) * 31);
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("Observed(kind=");
+        sb.append(this.a);
+        sb.append(", reply=");
+        sb.append(this.b);
+        sb.append(", band=");
+        sb.append(this.c);
+        sb.append(", rank=");
+        sb.append(this.d);
+        sb.append(", inSet=");
+        fy1.vv(sb, this.e, ", top=", this.f, ", answer=");
+        sb.append(this.g);
+        sb.append(", shown=");
+        sb.append(this.h);
+        sb.append(", millis=");
+        sb.append(this.ii);
+        sb.append(")");
+        return sb.toString();
+    }
+
+    public xk1(wk1 wk1Var, String str, uk1 uk1Var, int i, boolean z, boolean z2, tk1 tk1Var, String str2, long j) {
+        this.a = wk1Var;
+        this.b = str;
+        this.c = uk1Var;
+        this.d = i;
+        this.e = z;
+        this.f = z2;
+        this.g = tk1Var;
+        this.h = str2;
+        this.ii = j;
     }
 }

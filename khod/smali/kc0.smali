@@ -1,123 +1,163 @@
-.class public final enum Lkc0;
-.super Ljava/lang/Enum;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final synthetic Lkc0;
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Landroid/content/DialogInterface$OnClickListener;
 
 
-# static fields
-.field public static final enum c:Lkc0;
+# instance fields
+.field public final synthetic c:B
 
-.field public static final enum d:Lkc0;
-
-.field public static final synthetic e:[Lkc0;
+.field public final synthetic d:Lcom/chess/assistant/engines/EngineMatchActivity;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 4
+.method public synthetic constructor <init>(Lcom/chess/assistant/engines/EngineMatchActivity;B)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lkc0;
+    iput-byte p2, p0, Lkc0;->c:B
 
     .line 2
     .line 3
-    const-string v1, "PLAY"
+    iput-object p1, p0, Lkc0;->d:Lcom/chess/assistant/engines/EngineMatchActivity;
 
     .line 4
     .line 5
-    const/4 v2, 0x0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onClick(Landroid/content/DialogInterface;I)V
+    .locals 1
+
+    .line 1
+    iget-byte p1, p0, Lkc0;->c:B
+
+    .line 2
+    .line 3
+    const/4 p2, 0x0
+
+    .line 4
+    const-string v0, "state"
+
+    .line 5
+    .line 6
+    iget-object p0, p0, Lkc0;->d:Lcom/chess/assistant/engines/EngineMatchActivity;
 
     .line 7
     .line 8
-    .line 9
-    sput-object v0, Lkc0;->c:Lkc0;
+    packed-switch p1, :pswitch_data_0
 
+    .line 9
     .line 10
     .line 11
-    new-instance v1, Lkc0;
+    sget p1, Lcom/chess/assistant/engines/EngineMatchActivity;->f0:I
 
     .line 12
     .line 13
-    const-string v2, "ANALYZE"
+    invoke-virtual {p0}, Lcom/chess/assistant/engines/EngineMatchActivity;->uu()Landroid/content/SharedPreferences;
 
     .line 14
     .line 15
-    const/4 v3, 0x1
-
     .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    move-result-object p1
 
     .line 17
+    invoke-interface {p1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
     .line 18
     .line 19
-    sput-object v1, Lkc0;->d:Lkc0;
-
     .line 20
+    move-result-object p1
+
     .line 21
-    filled-new-array {v0, v1}, [Lkc0;
+    invoke-interface {p1, v0}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
     .line 22
     .line 23
     .line 24
-    move-result-object v0
+    move-result-object p1
 
     .line 25
-    sput-object v0, Lkc0;->e:[Lkc0;
+    invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->apply()V
 
     .line 26
     .line 27
-    invoke-static {v0}, Loy;->ll([Ljava/lang/Enum;)Lvc0;
-
     .line 28
+    invoke-virtual {p0, p2}, Lcom/chess/assistant/engines/EngineMatchActivity;->zz(Lj11;)V
+
     .line 29
     .line 30
+    .line 31
     return-void
-.end method
 
-.method public static valueOf(Ljava/lang/String;)Lkc0;
-    .locals 1
+    .line 32
+    :pswitch_0
+    sget p1, Lcom/chess/assistant/engines/EngineMatchActivity;->f0:I
 
-    .line 1
-    const-class v0, Lkc0;
+    .line 33
+    .line 34
+    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
 
-    .line 2
-    .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    .line 35
+    .line 36
+    .line 37
+    return-void
 
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
+    .line 38
+    :pswitch_1
+    sget p1, Lcom/chess/assistant/engines/EngineMatchActivity;->f0:I
 
-    .line 7
-    check-cast p0, Lkc0;
+    .line 39
+    .line 40
+    invoke-virtual {p0}, Lcom/chess/assistant/engines/EngineMatchActivity;->uu()Landroid/content/SharedPreferences;
 
-    .line 8
-    .line 9
-    return-object p0
-.end method
+    .line 41
+    .line 42
+    .line 43
+    move-result-object p1
 
-.method public static values()[Lkc0;
-    .locals 1
+    .line 44
+    invoke-interface {p1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
-    .line 1
-    sget-object v0, Lkc0;->e:[Lkc0;
+    .line 45
+    .line 46
+    .line 47
+    move-result-object p1
 
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+    .line 48
+    invoke-interface {p1, v0}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
+    .line 49
+    .line 50
+    .line 51
+    move-result-object p1
 
-    .line 7
-    check-cast v0, [Lkc0;
+    .line 52
+    invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    .line 8
-    .line 9
-    return-object v0
+    .line 53
+    .line 54
+    .line 55
+    invoke-virtual {p0, p2}, Lcom/chess/assistant/engines/EngineMatchActivity;->zz(Lj11;)V
+
+    .line 56
+    .line 57
+    .line 58
+    return-void
+
+    .line 59
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

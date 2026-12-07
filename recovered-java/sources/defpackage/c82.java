@@ -1,45 +1,97 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Iterator;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class c82 {
-    public final String a;
-    public final int b;
-    public final int c;
-    public final int d;
-    public final int e;
+public abstract class c82 {
+    public static final ju1 a = new ju1(16, 0.75f, true, (byte) 2);
+    public static final d62 b = new d62((byte) 2);
 
-    public c82(String str, int i, int i2, int i3, int i4) {
-        str.getClass();
-        this.a = str;
-        this.b = i;
-        this.c = i2;
-        this.d = i3;
-        this.e = i4;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    /* JADX WARN: Code duplicated, block: B:68:0x0132  */
+    public static List a(k80 k80Var) {
+        Integer num;
+        l80 l80Var = k80Var.a;
+        if (k80Var.ii() && !l80Var.jj) {
+            return ib0.c;
         }
-        if (!(obj instanceof c82)) {
-            return false;
+        int[] iArr = k80Var.b;
+        k80 k80Var2 = new k80(l80Var, Arrays.copyOf(iArr, iArr.length), !k80Var.c);
+        LinkedHashMap linkedHashMap = new LinkedHashMap();
+        List listJj = k80Var2.jj();
+        ArrayList arrayList = new ArrayList();
+        for (Object obj : listJj) {
+            if (((i80) obj).c()) {
+                arrayList.add(obj);
+            }
         }
-        c82 c82Var = (c82) obj;
-        return jq0.b(this.a, c82Var.a) && this.b == c82Var.b && this.c == c82Var.c && this.d == c82Var.d && this.e == c82Var.e;
-    }
-
-    public final int hashCode() {
-        return Integer.hashCode(this.e) + in0.d(this.d, in0.d(this.c, in0.d(this.b, this.a.hashCode() * 31, 31), 31), 31);
-    }
-
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("ThemeProgress(theme=");
-        sb.append(this.a);
-        sb.append(", items=");
-        sb.append(this.b);
-        sb.append(", attempts=");
-        ow1.ww(sb, this.c, ", correct=", this.d, ", mastered=");
-        return in0.pp(sb, this.e, ")");
+        int size = arrayList.size();
+        int i = 0;
+        while (i < size) {
+            Object obj2 = arrayList.get(i);
+            i++;
+            i80 i80Var = (i80) obj2;
+            k80 k80VarKk = k80Var2.kk(i80Var);
+            int[] iArr2 = i80Var.b;
+            int[] iArr3 = k80VarKk.b;
+            int i2 = 0;
+            for (int i3 : iArr2) {
+                i2 += Math.abs(k80Var2.b[i3]) == 2 ? 3 : 1;
+            }
+            List listJj2 = k80VarKk.jj();
+            ArrayList arrayList2 = new ArrayList();
+            for (Object obj3 : listJj2) {
+                if (((i80) obj3).c()) {
+                    arrayList2.add(obj3);
+                }
+            }
+            Iterator it = arrayList2.iterator();
+            if (it.hasNext()) {
+                int i4 = 0;
+                for (int i5 : ((i80) it.next()).b) {
+                    i4 += Math.abs(iArr3[i5]) == 2 ? 3 : 1;
+                }
+                Integer numValueOf = Integer.valueOf(i4);
+                while (it.hasNext()) {
+                    int i6 = 0;
+                    for (int i7 : ((i80) it.next()).b) {
+                        i6 += Math.abs(iArr3[i7]) == 2 ? 3 : 1;
+                    }
+                    Integer numValueOf2 = Integer.valueOf(i6);
+                    if (numValueOf.compareTo(numValueOf2) < 0) {
+                        numValueOf = numValueOf2;
+                    }
+                }
+                num = numValueOf;
+            } else {
+                num = null;
+            }
+            int iIntValue = num != null ? num.intValue() : 0;
+            d82 d82Var = iIntValue == 0 ? d82.d : i2 > iIntValue ? d82.e : d82.c;
+            for (int i8 : iArr2) {
+                Integer numValueOf3 = Integer.valueOf(i8);
+                d82 d82Var2 = (d82) linkedHashMap.get(Integer.valueOf(i8));
+                if (d82Var2 != null) {
+                    d62 d62Var = b;
+                    d62Var.getClass();
+                    if (d62Var.compare(d82Var2, d82Var) < 0) {
+                        d82Var2 = d82Var;
+                    }
+                } else {
+                    d82Var2 = d82Var;
+                }
+                linkedHashMap.put(numValueOf3, d82Var2);
+            }
+        }
+        ArrayList arrayList3 = new ArrayList(linkedHashMap.size());
+        for (Map.Entry entry : linkedHashMap.entrySet()) {
+            arrayList3.add(new e82(((Number) entry.getKey()).intValue(), (d82) entry.getValue()));
+        }
+        return arrayList3;
     }
 }

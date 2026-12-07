@@ -1,22 +1,29 @@
 package defpackage;
 
-import com.aero.khod.R;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public enum no0 {
-    ASSISTANT(R.drawable.lc_knight, R.string.rb_assistant),
-    PLAY(R.drawable.lc_dumbbell, R.string.rb_tab_play),
-    /* JADX INFO: Fake field, exist only in values array */
-    STATS(R.drawable.lc_chart, R.string.rb_tab_stats),
-    CHAT(R.drawable.lc_chat, R.string.chat_tab),
-    SETTINGS(R.drawable.lc_sliders, R.string.rb_tab_settings);
+public final class no0 {
+    public final String a;
+    public final wg b;
+    public final List c;
+    public final String d;
+    public final List e;
+    public final ex1 f;
+    public final ex1 g;
+    public final boolean h;
 
-    public final int c;
-    public final int d;
-
-    no0(int i, int i2) {
-        this.c = i;
-        this.d = i2;
+    public no0(String str, wg wgVar, List list, String str2, List list2) {
+        this.a = str;
+        this.b = wgVar;
+        this.c = list;
+        this.d = str2;
+        this.e = list2;
+        ex1 ex1Var = wgVar.jj;
+        ex1Var.getClass();
+        this.f = ex1Var;
+        this.g = ex1Var.a();
+        this.h = wgVar.qq();
     }
 }

@@ -2,9 +2,9 @@ package defpackage;
 
 import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class b1 extends d41 {
+public final class b1 extends ho1 {
     public final AtomicReferenceFieldUpdater g;
     public final AtomicReferenceFieldUpdater h;
     public final AtomicReferenceFieldUpdater ii;
@@ -19,18 +19,18 @@ public final class b1 extends d41 {
         this.kk = atomicReferenceFieldUpdater5;
     }
 
-    @Override // defpackage.d41
-    public final void e0(b3 b3Var, b3 b3Var2) {
+    @Override // defpackage.ho1
+    public final void a0(b3 b3Var, b3 b3Var2) {
         this.h.lazySet(b3Var, b3Var2);
     }
 
-    @Override // defpackage.d41
-    public final void e1(b3 b3Var, Thread thread) {
+    @Override // defpackage.ho1
+    public final void a1(b3 b3Var, Thread thread) {
         this.g.lazySet(b3Var, thread);
     }
 
-    @Override // defpackage.d41
-    public final boolean f(c0 c0Var, b0 b0Var, b0 b0Var2) {
+    @Override // defpackage.ho1
+    public final boolean c(c0 c0Var, b0 b0Var, b0 b0Var2) {
         AtomicReferenceFieldUpdater atomicReferenceFieldUpdater;
         do {
             atomicReferenceFieldUpdater = this.jj;
@@ -41,8 +41,8 @@ public final class b1 extends d41 {
         return false;
     }
 
-    @Override // defpackage.d41
-    public final boolean g(c0 c0Var, Object obj, Object obj2) {
+    @Override // defpackage.ho1
+    public final boolean d(c0 c0Var, Object obj, Object obj2) {
         AtomicReferenceFieldUpdater atomicReferenceFieldUpdater;
         do {
             atomicReferenceFieldUpdater = this.kk;
@@ -53,8 +53,8 @@ public final class b1 extends d41 {
         return false;
     }
 
-    @Override // defpackage.d41
-    public final boolean h(c0 c0Var, b3 b3Var, b3 b3Var2) {
+    @Override // defpackage.ho1
+    public final boolean e(c0 c0Var, b3 b3Var, b3 b3Var2) {
         AtomicReferenceFieldUpdater atomicReferenceFieldUpdater;
         do {
             atomicReferenceFieldUpdater = this.ii;

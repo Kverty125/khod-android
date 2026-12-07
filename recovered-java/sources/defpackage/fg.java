@@ -3,7 +3,7 @@ package defpackage;
 import java.util.ArrayList;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class fg {
     public final String a;
@@ -28,17 +28,17 @@ public final class fg {
             return false;
         }
         fg fgVar = (fg) obj;
-        return this.a.equals(fgVar.a) && this.b.equals(fgVar.b) && jq0.b(this.c, fgVar.c) && this.d.equals(fgVar.d) && this.e.equals(fgVar.e);
+        return this.a.equals(fgVar.a) && this.b.equals(fgVar.b) && yq0.a(this.c, fgVar.c) && this.d.equals(fgVar.d) && this.e.equals(fgVar.e);
     }
 
     public final int hashCode() {
-        int iF = in0.f(this.a.hashCode() * 31, 31, this.b);
+        int iF = uj0.f(this.a.hashCode() * 31, 31, this.b);
         String str = this.c;
-        return this.e.hashCode() + in0.g((iF + (str == null ? 0 : str.hashCode())) * 31, 31, this.d);
+        return this.e.hashCode() + uj0.g((iF + (str == null ? 0 : str.hashCode())) * 31, 31, this.d);
     }
 
     public final String toString() {
-        StringBuilder sbSs = in0.ss("Offer(basePlanId=", this.a, ", offerToken=", this.b, ", offerId=");
+        StringBuilder sbSs = uj0.ss("Offer(basePlanId=", this.a, ", offerToken=", this.b, ", offerId=");
         sbSs.append(this.c);
         sbSs.append(", tags=");
         sbSs.append(this.d);

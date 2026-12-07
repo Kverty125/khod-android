@@ -1,148 +1,83 @@
 package defpackage;
 
-import android.content.Context;
-import android.content.pm.PackageManager;
-import android.net.ConnectivityManager;
-import android.net.NetworkInfo;
-import android.os.Build;
-import android.telephony.TelephonyManager;
-import android.util.SparseArray;
-import java.net.MalformedURLException;
-import java.net.URL;
-import java.util.Calendar;
-import java.util.HashMap;
-import java.util.Locale;
-import java.util.TimeZone;
+import android.graphics.Canvas;
+import android.graphics.RectF;
+import android.view.View;
+import java.util.ArrayList;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class xq implements g82 {
-    public final ag a;
-    public final ConnectivityManager b;
-    public final Context c;
-    public final URL d;
-    public final hy e;
-    public final hy f;
+public final class xq extends View {
+    public final xk0 c;
+    public List d;
+    public boolean e;
+    public boolean f;
+    public final float g;
+    public final float h;
+    public final float ii;
+    public final RectF jj;
 
-    public xq(Context context, hy hyVar, hy hyVar2) {
-        kr0 kr0Var = new kr0();
-        ga gaVar = ga.a;
-        kr0Var.a(ud.class, gaVar);
-        kr0Var.a(nb.class, gaVar);
-        ja jaVar = ja.a;
-        kr0Var.a(fx0.class, jaVar);
-        kr0Var.a(vb.class, jaVar);
-        ha haVar = ha.a;
-        kr0Var.a(fy.class, haVar);
-        kr0Var.a(ob.class, haVar);
-        fa faVar = fa.a;
-        kr0Var.a(l3.class, faVar);
-        kr0Var.a(lb.class, faVar);
-        ia iaVar = ia.a;
-        kr0Var.a(cx0.class, iaVar);
-        kr0Var.a(ub.class, iaVar);
-        ka kaVar = ka.a;
-        kr0Var.a(t61.class, kaVar);
-        kr0Var.a(xb.class, kaVar);
-        kr0Var.d = true;
-        this.a = new ag((Object) kr0Var, (byte) 25);
-        this.c = context;
-        this.b = (ConnectivityManager) context.getSystemService("connectivity");
-        this.d = b(nj.c);
-        this.e = hyVar2;
-        this.f = hyVar;
+    public xq(bd1 bd1Var, xk0 xk0Var) {
+        super(bd1Var);
+        this.c = xk0Var;
+        this.d = ib0.c;
+        this.e = true;
+        this.f = true;
+        this.g = 18.0f * bd1Var.getResources().getDisplayMetrics().density;
+        this.h = bd1Var.getResources().getDisplayMetrics().density * 8.0f;
+        this.ii = 8.0f * bd1Var.getResources().getDisplayMetrics().density;
+        this.jj = new RectF();
     }
 
-    public static URL b(String str) {
-        try {
-            return new URL(str);
-        } catch (MalformedURLException e) {
-            throw new IllegalArgumentException(ow1.zz("Invalid url: ", str), e);
+    public final ArrayList a() {
+        ArrayList arrayList = new ArrayList();
+        float f = 0.0f;
+        int i = 0;
+        for (Object obj : this.d) {
+            int i2 = i + 1;
+            if (i < 0) {
+                uy.j0();
+                throw null;
+            }
+            char cCharValue = ((Character) obj).charValue();
+            if (i > 0) {
+                f += ((Character) this.d.get(i + (-1))).charValue() == cCharValue ? this.h : (this.g * 0.75f) + (this.ii * 0.25f);
+            }
+            arrayList.add(Float.valueOf(f));
+            i = i2;
+        }
+        return arrayList;
+    }
+
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        canvas.getClass();
+        ArrayList arrayListA = a();
+        float height = getHeight();
+        float f = this.g;
+        float f2 = (height - f) / 2.0f;
+        int i = 0;
+        for (Object obj : this.d) {
+            int i2 = i + 1;
+            if (i < 0) {
+                uy.j0();
+                throw null;
+            }
+            Character ch = (Character) obj;
+            ch.getClass();
+            RectF rectF = this.jj;
+            rectF.set(((Number) arrayListA.get(i)).floatValue(), f2, ((Number) arrayListA.get(i)).floatValue() + f, f2 + f);
+            this.c.ii(canvas, ch, rectF, Boolean.valueOf(this.e));
+            i = i2;
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:23:0x00b0  */
-    /* JADX WARN: Code duplicated, block: B:30:0x010b  */
-    public final rb a(rb rbVar) {
-        int type;
-        int subtype;
-        HashMap map;
-        NetworkInfo activeNetworkInfo = this.b.getActiveNetworkInfo();
-        p5 p5VarC = rbVar.c();
-        int i = Build.VERSION.SDK_INT;
-        HashMap map2 = (HashMap) p5VarC.g;
-        if (map2 == null) {
-            e40.f("Property \"autoMetadata\" has not been set");
-            return null;
-        }
-        map2.put("sdk-version", String.valueOf(i));
-        p5VarC.a("model", Build.MODEL);
-        p5VarC.a("hardware", Build.HARDWARE);
-        p5VarC.a("device", Build.DEVICE);
-        p5VarC.a("product", Build.PRODUCT);
-        p5VarC.a("os-uild", Build.ID);
-        p5VarC.a("manufacturer", Build.MANUFACTURER);
-        p5VarC.a("fingerprint", Build.FINGERPRINT);
-        Calendar.getInstance();
-        long offset = TimeZone.getDefault().getOffset(Calendar.getInstance().getTimeInMillis()) / 1000;
-        HashMap map3 = (HashMap) p5VarC.g;
-        if (map3 == null) {
-            e40.f("Property \"autoMetadata\" has not been set");
-            return null;
-        }
-        map3.put("tz-offset", String.valueOf(offset));
-        int i2 = -1;
-        if (activeNetworkInfo == null) {
-            SparseArray sparseArray = s61.c;
-            type = -1;
-        } else {
-            type = activeNetworkInfo.getType();
-        }
-        HashMap map4 = (HashMap) p5VarC.g;
-        if (map4 == null) {
-            e40.f("Property \"autoMetadata\" has not been set");
-            return null;
-        }
-        map4.put("net-type", String.valueOf(type));
-        if (activeNetworkInfo != null) {
-            subtype = activeNetworkInfo.getSubtype();
-            if (subtype == -1) {
-                SparseArray sparseArray2 = r61.c;
-                subtype = 100;
-            } else if (((r61) r61.c.get(subtype)) == null) {
-            }
-            map = (HashMap) p5VarC.g;
-            if (map != null) {
-                e40.f("Property \"autoMetadata\" has not been set");
-                return null;
-            }
-            map.put("mobile-subtype", String.valueOf(subtype));
-            p5VarC.a("country", Locale.getDefault().getCountry());
-            p5VarC.a("locale", Locale.getDefault().getLanguage());
-            Context context = this.c;
-            p5VarC.a("mcc_mnc", ((TelephonyManager) context.getSystemService("phone")).getSimOperator());
-            try {
-                i2 = context.getPackageManager().getPackageInfo(context.getPackageName(), 0).versionCode;
-            } catch (PackageManager.NameNotFoundException e) {
-                sh2.pp(e, "CctTransportBackend", "Unable to find version code for package");
-            }
-            p5VarC.a("application_build", Integer.toString(i2));
-            return p5VarC.c();
-        }
-        SparseArray sparseArray3 = r61.c;
-        subtype = 0;
-        map = (HashMap) p5VarC.g;
-        if (map != null) {
-            e40.f("Property \"autoMetadata\" has not been set");
-            return null;
-        }
-        map.put("mobile-subtype", String.valueOf(subtype));
-        p5VarC.a("country", Locale.getDefault().getCountry());
-        p5VarC.a("locale", Locale.getDefault().getLanguage());
-        Context context2 = this.c;
-        p5VarC.a("mcc_mnc", ((TelephonyManager) context2.getSystemService("phone")).getSimOperator());
-        i2 = context2.getPackageManager().getPackageInfo(context2.getPackageName(), 0).versionCode;
-        p5VarC.a("application_build", Integer.toString(i2));
-        return p5VarC.c();
+    @Override // android.view.View
+    public final void onMeasure(int i, int i2) {
+        ArrayList arrayListA = a();
+        boolean zIsEmpty = arrayListA.isEmpty();
+        float f = this.g;
+        setMeasuredDimension(((int) (zIsEmpty ? 0.0f : ((Number) ty.i(arrayListA)).floatValue() + f)) + 1, View.resolveSize((int) f, i2));
     }
 }

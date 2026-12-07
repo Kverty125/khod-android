@@ -2,7 +2,7 @@ package defpackage;
 
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class cc {
     public final String a;
@@ -23,12 +23,12 @@ public final class cc {
             return false;
         }
         cc ccVar = (cc) obj;
-        return jq0.b(this.a, ccVar.a) && this.b.equals(ccVar.b) && this.c == ccVar.c;
+        return yq0.a(this.a, ccVar.a) && this.b.equals(ccVar.b) && this.c == ccVar.c;
     }
 
     public final int hashCode() {
         String str = this.a;
-        return Boolean.hashCode(this.c) + in0.g((str == null ? 0 : str.hashCode()) * 31, 31, this.b);
+        return Boolean.hashCode(this.c) + uj0.g((str == null ? 0 : str.hashCode()) * 31, 31, this.b);
     }
 
     public final String toString() {
@@ -37,6 +37,6 @@ public final class cc {
         sb.append(", lines=");
         sb.append(this.b);
         sb.append(", yielded=");
-        return ow1.ss(sb, this.c, ")");
+        return fy1.qq(sb, this.c, ")");
     }
 }

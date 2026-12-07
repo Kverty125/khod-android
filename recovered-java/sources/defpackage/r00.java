@@ -1,28 +1,26 @@
 package defpackage;
 
-import android.content.BroadcastReceiver;
-import android.content.Context;
-import android.content.Intent;
-import androidx.work.impl.background.systemalarm.SystemAlarmService;
-import java.util.Objects;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class r00 extends BroadcastReceiver {
-    public static final /* synthetic */ int a = 0;
+public final class r00 extends yq0 {
+    public final int f;
 
-    static {
-        ix0.d("ConstraintProxy");
+    public r00(int i) {
+        this.f = i;
     }
 
-    @Override // android.content.BroadcastReceiver
-    public final void onReceive(Context context, Intent intent) {
-        ix0 ix0VarC = ix0.c();
-        Objects.toString(intent);
-        ix0VarC.getClass();
-        String str = ez.h;
-        Intent intent2 = new Intent(context, (Class<?>) SystemAlarmService.class);
-        intent2.setAction("ACTION_CONSTRAINTS_CHANGED");
-        context.startService(intent2);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        return (obj instanceof r00) && this.f == ((r00) obj).f;
+    }
+
+    public final int hashCode() {
+        return Integer.hashCode(this.f);
+    }
+
+    public final String toString() {
+        return fy1.kk(this.f, "ScoreLoss(centipawns=", ")");
     }
 }

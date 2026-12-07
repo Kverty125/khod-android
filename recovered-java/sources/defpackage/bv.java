@@ -1,16 +1,17 @@
 package defpackage;
 
-import java.util.LinkedHashSet;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class bv {
-    public final int a;
-    public final LinkedHashSet b;
+    public final String a;
+    public final kt0 b;
+    public final String c;
 
-    public bv(int i, LinkedHashSet linkedHashSet) {
-        this.a = i;
-        this.b = linkedHashSet;
+    public bv(String str, kt0 kt0Var, String str2) {
+        str.getClass();
+        this.a = str;
+        this.b = kt0Var;
+        this.c = str2;
     }
 
     public final boolean equals(Object obj) {
@@ -21,14 +22,21 @@ public final class bv {
             return false;
         }
         bv bvVar = (bv) obj;
-        return this.a == bvVar.a && this.b.equals(bvVar.b);
+        return yq0.a(this.a, bvVar.a) && this.b.equals(bvVar.b) && yq0.a(this.c, bvVar.c);
     }
 
     public final int hashCode() {
-        return this.b.hashCode() + (Integer.hashCode(this.a) * 31);
+        int iHashCode = (this.b.hashCode() + (this.a.hashCode() * 31)) * 31;
+        String str = this.c;
+        return iHashCode + (str == null ? 0 : str.hashCode());
     }
 
     public final String toString() {
-        return "Selection(square=" + this.a + ", markedDestinations=" + this.b + ")";
+        StringBuilder sb = new StringBuilder("Item(text=");
+        sb.append(this.a);
+        sb.append(", box=");
+        sb.append(this.b);
+        sb.append(", id=");
+        return fy1.pp(sb, this.c, ")");
     }
 }

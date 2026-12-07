@@ -1,65 +1,35 @@
 package defpackage;
 
-import android.animation.AnimatorSet;
-import android.animation.ObjectAnimator;
-import android.content.res.Resources;
-import android.util.Property;
-import android.view.View;
-import android.view.ViewGroup;
-import com.aero.khod.R;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class c11 extends x01 {
-    public final float g;
-    public final float h;
+public final class c11 {
+    public static final c11 c;
+    public static final c11 d;
+    public static final c11 e;
+    public static final c11 f;
+    public static final /* synthetic */ c11[] g;
 
-    public c11(View view) {
-        super(view);
-        Resources resources = view.getResources();
-        this.g = resources.getDimension(R.dimen.m3_back_progress_bottom_container_max_scale_x_distance);
-        this.h = resources.getDimension(R.dimen.m3_back_progress_bottom_container_max_scale_y_distance);
+    static {
+        c11 c11Var = new c11("DANGER", 0);
+        c = c11Var;
+        c11 c11Var2 = new c11("CHANCE", 1);
+        d = c11Var2;
+        c11 c11Var3 = new c11("PLAN", 2);
+        e = c11Var3;
+        c11 c11Var4 = new c11("STYLE", 3);
+        f = c11Var4;
+        c11[] c11VarArr = {c11Var, c11Var2, c11Var3, c11Var4};
+        g = c11VarArr;
+        r40.qq(c11VarArr);
     }
 
-    public final AnimatorSet a() {
-        AnimatorSet animatorSet = new AnimatorSet();
-        View view = this.b;
-        animatorSet.playTogether(ObjectAnimator.ofFloat(view, (Property<View, Float>) View.SCALE_X, 1.0f), ObjectAnimator.ofFloat(view, (Property<View, Float>) View.SCALE_Y, 1.0f));
-        if (view instanceof ViewGroup) {
-            ViewGroup viewGroup = (ViewGroup) view;
-            for (int i = 0; i < viewGroup.getChildCount(); i++) {
-                animatorSet.playTogether(ObjectAnimator.ofFloat(viewGroup.getChildAt(i), (Property<View, Float>) View.SCALE_Y, 1.0f));
-            }
-        }
-        animatorSet.setInterpolator(new hf0((byte) 1));
-        return animatorSet;
+    public static c11 valueOf(String str) {
+        return (c11) Enum.valueOf(c11.class, str);
     }
 
-    public final void b(float f) {
-        float interpolation = this.a.getInterpolation(f);
-        View view = this.b;
-        float width = view.getWidth();
-        float height = view.getHeight();
-        if (width <= 0.0f || height <= 0.0f) {
-            return;
-        }
-        float f2 = this.g / width;
-        float f3 = this.h / height;
-        float fA = 1.0f - w3.a(0.0f, f2, interpolation);
-        float fA2 = 1.0f - w3.a(0.0f, f3, interpolation);
-        if (Float.isNaN(fA) || Float.isNaN(fA2)) {
-            return;
-        }
-        view.setScaleX(fA);
-        view.setPivotY(height);
-        view.setScaleY(fA2);
-        if (view instanceof ViewGroup) {
-            ViewGroup viewGroup = (ViewGroup) view;
-            for (int i = 0; i < viewGroup.getChildCount(); i++) {
-                View childAt = viewGroup.getChildAt(i);
-                childAt.setPivotY(-childAt.getTop());
-                childAt.setScaleY(fA2 != 0.0f ? fA / fA2 : 1.0f);
-            }
-        }
+    public static c11[] values() {
+        return (c11[]) g.clone();
     }
 }

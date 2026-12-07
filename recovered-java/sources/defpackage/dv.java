@@ -1,12 +1,45 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class dv extends rk0 implements fk0 {
-    public static final dv jj = new dv(1, lr.class, "isUpperCase", "isUpperCase(C)Z", 1);
+public final class dv implements fv {
+    public final Integer a;
+    public final boolean b;
+    public final String c;
 
-    @Override // defpackage.fk0
-    public final Object h(Object obj) {
-        return Boolean.valueOf(Character.isUpperCase(((Character) obj).charValue()));
+    public dv(Integer num, boolean z, String str) {
+        this.a = num;
+        this.b = z;
+        this.c = str;
+    }
+
+    @Override // defpackage.fv
+    public final Integer a() {
+        return this.a;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof dv)) {
+            return false;
+        }
+        dv dvVar = (dv) obj;
+        return yq0.a(this.a, dvVar.a) && this.b == dvVar.b && this.c.equals(dvVar.c);
+    }
+
+    public final int hashCode() {
+        Integer num = this.a;
+        return this.c.hashCode() + fy1.e((num == null ? 0 : num.hashCode()) * 31, 31, this.b);
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("Move(number=");
+        sb.append(this.a);
+        sb.append(", white=");
+        sb.append(this.b);
+        sb.append(", san=");
+        return fy1.pp(sb, this.c, ")");
     }
 }

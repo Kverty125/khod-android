@@ -2,80 +2,62 @@ package defpackage;
 
 import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public class bq0 implements Iterable, nr0 {
-    public final int c;
-    public final int d;
-    public final int e;
+public final class bq0 implements Iterator, cs0 {
+    public final /* synthetic */ byte c = 0;
+    public int d;
+    public final Iterator e;
 
-    public bq0(int i, int i2, int i3) {
-        if (i3 == 0) {
-            e40.qq("Step must be non-zero.");
-            throw null;
-        }
-        if (i3 == Integer.MIN_VALUE) {
-            e40.qq("Step must be greater than Int.MIN_VALUE to avoid overflow on negation.");
-            throw null;
-        }
-        this.c = i;
-        this.d = sh2.ss(i, i2, i3);
-        this.e = i3;
+    public bq0(r42 r42Var) {
+        this.d = r42Var.b;
+        this.e = r42Var.a.iterator();
     }
 
-    public boolean equals(Object obj) {
-        if (!(obj instanceof bq0)) {
-            return false;
+    @Override // java.util.Iterator
+    public final boolean hasNext() {
+        switch (this.c) {
+            case 0:
+                return this.e.hasNext();
+            default:
+                return this.d > 0 && this.e.hasNext();
         }
-        if (isEmpty() && ((bq0) obj).isEmpty()) {
-            return true;
-        }
-        bq0 bq0Var = (bq0) obj;
-        return this.c == bq0Var.c && this.d == bq0Var.d && this.e == bq0Var.e;
     }
 
-    public int hashCode() {
-        if (isEmpty()) {
-            return -1;
+    @Override // java.util.Iterator
+    public final Object next() {
+        switch (this.c) {
+            case 0:
+                int i = this.d;
+                this.d = i + 1;
+                if (i >= 0) {
+                    return new zp0(i, this.e.next());
+                }
+                uy.j0();
+                throw null;
+            default:
+                int i2 = this.d;
+                if (i2 != 0) {
+                    this.d = i2 - 1;
+                    return this.e.next();
+                }
+                m40.kk();
+                return null;
         }
-        return (((this.c * 31) + this.d) * 31) + this.e;
     }
 
-    public boolean isEmpty() {
-        int i = this.d;
-        int i2 = this.e;
-        int i3 = this.c;
-        if (i2 > 0) {
-            return i3 > i;
+    @Override // java.util.Iterator
+    public final void remove() {
+        switch (this.c) {
+            case 0:
+                throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+            default:
+                throw new UnsupportedOperationException("Operation is not supported for read-only collection");
         }
-        return i3 < i;
     }
 
-    @Override // java.lang.Iterable
-    public final Iterator iterator() {
-        return new cq0(this.c, this.d, this.e);
-    }
-
-    public String toString() {
-        StringBuilder sb;
-        int i = this.d;
-        int i2 = this.e;
-        int i3 = this.c;
-        if (i2 > 0) {
-            sb = new StringBuilder();
-            sb.append(i3);
-            sb.append("..");
-            sb.append(i);
-            sb.append(" step ");
-            sb.append(i2);
-        } else {
-            sb = new StringBuilder();
-            sb.append(i3);
-            sb.append(" downTo ");
-            sb.append(i);
-            sb.append(" step ");
-            sb.append(-i2);
-        }
-        return sb.toString();
+    public bq0(Iterator it) {
+        it.getClass();
+        this.e = it;
     }
 }

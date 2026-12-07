@@ -1,31 +1,31 @@
-.class public final Ls81;
+.class public abstract Ls81;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-
-# instance fields
-.field public final a:Ljl0;
-
-.field public final b:Lv51;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # direct methods
-.method public constructor <init>(Ljl0;Lv51;)V
+.method public static a(Landroid/app/Notification$Builder;Landroid/app/Person;)Landroid/app/Notification$Builder;
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {p0, p1}, Landroid/app/Notification$Builder;->addPerson(Landroid/app/Person;)Landroid/app/Notification$Builder;
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Ls81;->a:Ljl0;
+    move-result-object p0
 
     .line 5
-    .line 6
-    iput-object p2, p0, Ls81;->b:Lv51;
+    return-object p0
+.end method
 
-    .line 7
-    .line 8
-    return-void
+.method public static b(Landroid/app/Person;)Landroid/os/Parcelable;
+    .locals 0
+
+    .line 1
+    check-cast p0, Landroid/os/Parcelable;
+
+    .line 2
+    .line 3
+    return-object p0
 .end method

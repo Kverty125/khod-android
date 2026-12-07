@@ -1,40 +1,23 @@
 package defpackage;
 
-import java.util.Iterator;
+import java.util.HashMap;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class hm2 extends cm2 {
-    public final transient jm2 e;
-    public final transient im2 f;
+public abstract class hm2 {
+    public static final HashMap a;
+    public static final HashMap b;
 
-    public hm2(jm2 jm2Var, im2 im2Var) {
-        this.e = jm2Var;
-        this.f = im2Var;
-    }
-
-    @Override // defpackage.pl2
-    public final int b(Object[] objArr) {
-        return this.f.b(objArr);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final boolean contains(Object obj) {
-        return this.e.get(obj) != null;
-    }
-
-    @Override // defpackage.cm2, defpackage.pl2
-    public final ul2 e() {
-        return this.f;
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.Set
-    public final /* synthetic */ Iterator iterator() {
-        return this.f.listIterator(0);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final int size() {
-        return this.e.h;
+    static {
+        HashMap map = new HashMap();
+        a = map;
+        HashMap map2 = new HashMap();
+        b = map2;
+        map.put(-1, "The Play Store app is either not installed or not the official version.");
+        map.put(-2, "Call first requestReviewFlow to get the ReviewInfo.");
+        map.put(-100, "Retry with an exponential backoff. Consider filing a bug if fails consistently.");
+        map2.put(-1, "PLAY_STORE_NOT_FOUND");
+        map2.put(-2, "INVALID_REQUEST");
+        map2.put(-100, "INTERNAL_ERROR");
     }
 }

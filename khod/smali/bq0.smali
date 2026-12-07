@@ -1,437 +1,323 @@
-.class public Lbq0;
+.class public final Lbq0;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
-.implements Ljava/lang/Iterable;
-.implements Lnr0;
+.implements Ljava/util/Iterator;
+.implements Lcs0;
 
 
 # instance fields
-.field public final c:I
+.field public final synthetic c:B
 
-.field public final d:I
+.field public d:I
 
-.field public final e:I
+.field public final e:Ljava/util/Iterator;
 
 
 # direct methods
-.method public constructor <init>(III)V
+.method public constructor <init>(Ljava/util/Iterator;)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    iput-byte v0, p0, Lbq0;->c:B
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 20
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lbq0;->e:Ljava/util/Iterator;
+
+    return-void
+.end method
+
+.method public constructor <init>(Lr42;)V
     .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v0, 0x1
 
     .line 2
+    iput-byte v0, p0, Lbq0;->c:B
+
     .line 3
     .line 4
-    if-eqz p3, :cond_1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
     .line 6
-    const/high16 v0, -0x80000000
-
     .line 7
+    iget-short v0, p1, Lr42;->b:S
+
     .line 8
-    if-eq p3, v0, :cond_0
-
     .line 9
+    iput v0, p0, Lbq0;->d:I
+
     .line 10
-    iput p1, p0, Lbq0;->c:I
-
     .line 11
-    .line 12
-    invoke-static {p1, p2, p3}, Lsh2;->ss(III)I
+    iget-object p1, p1, Lr42;->a:Lfv1;
 
+    .line 12
     .line 13
+    invoke-interface {p1}, Lfv1;->iterator()Ljava/util/Iterator;
+
     .line 14
     .line 15
-    move-result p1
-
     .line 16
-    iput p1, p0, Lbq0;->d:I
+    move-result-object p1
 
     .line 17
+    iput-object p1, p0, Lbq0;->e:Ljava/util/Iterator;
+
     .line 18
-    iput p3, p0, Lbq0;->e:I
-
     .line 19
-    .line 20
     return-void
-
-    .line 21
-    :cond_0
-    const-string p0, "Step must be greater than Int.MIN_VALUE to avoid overflow on negation."
-
-    .line 22
-    .line 23
-    invoke-static {p0}, Le40;->qq(Ljava/lang/String;)V
-
-    .line 24
-    .line 25
-    .line 26
-    const/4 p0, 0x0
-
-    .line 27
-    throw p0
-
-    .line 28
-    :cond_1
-    const-string p0, "Step must be non-zero."
-
-    .line 29
-    .line 30
-    invoke-static {p0}, Le40;->qq(Ljava/lang/String;)V
-
-    .line 31
-    .line 32
-    .line 33
-    const/4 p0, 0x0
-
-    .line 34
-    throw p0
 .end method
 
 
 # virtual methods
-.method public equals(Ljava/lang/Object;)Z
-    .locals 2
+.method public final hasNext()Z
+    .locals 1
 
     .line 1
-    instance-of v0, p1, Lbq0;
+    iget-byte v0, p0, Lbq0;->c:B
 
     .line 2
     .line 3
-    if-eqz v0, :cond_2
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    invoke-virtual {p0}, Lbq0;->isEmpty()Z
-
     .line 6
+    iget v0, p0, Lbq0;->d:I
+
     .line 7
     .line 8
-    move-result v0
+    if-lez v0, :cond_0
 
     .line 9
-    if-eqz v0, :cond_0
-
     .line 10
-    .line 11
-    move-object v0, p1
+    iget-object p0, p0, Lbq0;->e:Ljava/util/Iterator;
 
+    .line 11
     .line 12
-    check-cast v0, Lbq0;
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
 
     .line 13
     .line 14
-    invoke-virtual {v0}, Lbq0;->isEmpty()Z
-
     .line 15
-    .line 16
-    .line 17
-    move-result v0
+    move-result p0
 
+    .line 16
+    if-eqz p0, :cond_0
+
+    .line 17
     .line 18
-    if-nez v0, :cond_1
+    const/4 p0, 0x1
 
     .line 19
+    goto :goto_0
+
     .line 20
     :cond_0
-    check-cast p1, Lbq0;
+    const/4 p0, 0x0
 
     .line 21
+    :goto_0
+    return p0
+
     .line 22
-    iget v0, p1, Lbq0;->c:I
+    :pswitch_0
+    iget-object p0, p0, Lbq0;->e:Ljava/util/Iterator;
 
     .line 23
     .line 24
-    iget v1, p0, Lbq0;->c:I
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
 
     .line 25
     .line 26
-    if-ne v1, v0, :cond_2
-
     .line 27
+    move-result p0
+
     .line 28
-    iget v0, p0, Lbq0;->d:I
+    return p0
 
     .line 29
-    .line 30
-    iget v1, p1, Lbq0;->d:I
-
-    .line 31
-    .line 32
-    if-ne v0, v1, :cond_2
-
-    .line 33
-    .line 34
-    iget p0, p0, Lbq0;->e:I
-
-    .line 35
-    .line 36
-    iget p1, p1, Lbq0;->e:I
-
-    .line 37
-    .line 38
-    if-ne p0, p1, :cond_2
-
-    .line 39
-    .line 40
-    :cond_1
-    const/4 p0, 0x1
-
-    .line 41
-    return p0
-
-    .line 42
-    :cond_2
-    const/4 p0, 0x0
-
-    .line 43
-    return p0
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method
 
-.method public hashCode()I
-    .locals 2
-
-    .line 1
-    invoke-virtual {p0}, Lbq0;->isEmpty()Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
-
-    .line 5
-    if-eqz v0, :cond_0
-
-    .line 6
-    .line 7
-    const/4 p0, -0x1
-
-    .line 8
-    return p0
-
-    .line 9
-    :cond_0
-    iget v0, p0, Lbq0;->c:I
-
-    .line 10
-    .line 11
-    mul-int/lit8 v0, v0, 0x1f
-
-    .line 12
-    .line 13
-    iget v1, p0, Lbq0;->d:I
-
-    .line 14
-    .line 15
-    add-int/2addr v0, v1
-
-    .line 16
-    mul-int/lit8 v0, v0, 0x1f
-
-    .line 17
-    .line 18
-    iget p0, p0, Lbq0;->e:I
-
-    .line 19
-    .line 20
-    add-int/2addr v0, p0
-
-    .line 21
-    return v0
-.end method
-
-.method public isEmpty()Z
-    .locals 4
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    const/4 v1, 0x1
-
-    .line 3
-    iget v2, p0, Lbq0;->d:I
-
-    .line 4
-    .line 5
-    iget v3, p0, Lbq0;->e:I
-
-    .line 6
-    .line 7
-    iget p0, p0, Lbq0;->c:I
-
-    .line 8
-    .line 9
-    if-lez v3, :cond_1
-
-    .line 10
-    .line 11
-    if-le p0, v2, :cond_0
-
-    .line 12
-    .line 13
-    return v1
-
-    .line 14
-    :cond_0
-    return v0
-
-    .line 15
-    :cond_1
-    if-ge p0, v2, :cond_2
-
-    .line 16
-    .line 17
-    return v1
-
-    .line 18
-    :cond_2
-    return v0
-.end method
-
-.method public final iterator()Ljava/util/Iterator;
+.method public final next()Ljava/lang/Object;
     .locals 3
 
     .line 1
-    new-instance v0, Lcq0;
+    iget-byte v0, p0, Lbq0;->c:B
 
     .line 2
     .line 3
-    iget v1, p0, Lbq0;->d:I
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    iget v2, p0, Lbq0;->e:I
-
     .line 6
+    iget v0, p0, Lbq0;->d:I
+
     .line 7
-    iget p0, p0, Lbq0;->c:I
-
     .line 8
-    .line 9
-    invoke-direct {v0, p0, v1, v2}, Lcq0;-><init>(III)V
+    if-eqz v0, :cond_0
 
+    .line 9
     .line 10
+    add-int/lit8 v0, v0, -0x1
+
     .line 11
     .line 12
-    return-object v0
-.end method
+    iput v0, p0, Lbq0;->d:I
 
-.method public toString()Ljava/lang/String;
-    .locals 4
-
-    .line 1
-    const-string v0, " step "
-
-    .line 2
-    .line 3
-    iget v1, p0, Lbq0;->d:I
-
-    .line 4
-    .line 5
-    iget v2, p0, Lbq0;->e:I
-
-    .line 6
-    .line 7
-    iget p0, p0, Lbq0;->c:I
-
-    .line 8
-    .line 9
-    new-instance v3, Ljava/lang/StringBuilder;
-
-    .line 10
-    .line 11
-    if-lez v2, :cond_0
-
-    .line 12
     .line 13
-    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
-
     .line 14
+    iget-object p0, p0, Lbq0;->e:Ljava/util/Iterator;
+
     .line 15
     .line 16
-    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     .line 17
     .line 18
     .line 19
-    const-string p0, ".."
+    move-result-object p0
 
     .line 20
+    goto :goto_0
+
     .line 21
-    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    :cond_0
+    invoke-static {}, Lm40;->kk()V
 
     .line 22
     .line 23
     .line 24
-    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    const/4 p0, 0x0
 
     .line 25
-    .line 26
-    .line 27
-    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    :goto_0
+    return-object p0
 
+    .line 26
+    :pswitch_0
+    new-instance v0, Lzp0;
+
+    .line 27
     .line 28
+    iget v1, p0, Lbq0;->d:I
+
     .line 29
     .line 30
-    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    add-int/lit8 v2, v1, 0x1
 
     .line 31
     .line 32
-    .line 33
-    :goto_0
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    iput v2, p0, Lbq0;->d:I
 
+    .line 33
     .line 34
+    if-ltz v1, :cond_1
+
     .line 35
     .line 36
-    move-result-object p0
+    iget-object p0, p0, Lbq0;->e:Ljava/util/Iterator;
 
     .line 37
-    return-object p0
-
     .line 38
-    :cond_0
-    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     .line 39
     .line 40
     .line 41
-    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    move-result-object p0
 
     .line 42
+    invoke-direct {v0, v1, p0}, Lzp0;-><init>(ILjava/lang/Object;)V
+
     .line 43
     .line 44
-    const-string p0, " downTo "
-
     .line 45
+    return-object v0
+
     .line 46
-    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    :cond_1
+    invoke-static {}, Luy;->j0()V
 
     .line 47
     .line 48
     .line 49
-    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    const/4 p0, 0x0
 
     .line 50
+    throw p0
+
     .line 51
-    .line 52
-    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
 
-    .line 53
-    .line 54
-    .line 55
-    neg-int p0, v2
+.method public final remove()V
+    .locals 1
 
-    .line 56
-    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    .line 1
+    iget-byte p0, p0, Lbq0;->c:B
 
-    .line 57
-    .line 58
-    .line 59
-    goto :goto_0
+    .line 2
+    .line 3
+    packed-switch p0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 7
+    .line 8
+    const-string v0, "Operation is not supported for read-only collection"
+
+    .line 9
+    .line 10
+    invoke-direct {p0, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    throw p0
+
+    .line 14
+    :pswitch_0
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 15
+    .line 16
+    const-string v0, "Operation is not supported for read-only collection"
+
+    .line 17
+    .line 18
+    invoke-direct {p0, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 19
+    .line 20
+    .line 21
+    throw p0
+
+    .line 22
+    nop
+
+    .line 23
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

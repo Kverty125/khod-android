@@ -1,35 +1,35 @@
 .class public final synthetic Lb9;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
-.implements Luj0;
+.implements Lgk0;
 
 
 # instance fields
 .field public final synthetic c:Landroid/widget/LinearLayout;
 
-.field public final synthetic d:Leu1;
+.field public final synthetic d:Lvv1;
 
 .field public final synthetic e:Landroid/content/SharedPreferences;
 
 .field public final synthetic f:Lcom/chess/assistant/MainActivity;
 
-.field public final synthetic g:Lmo1;
+.field public final synthetic g:Lcq1;
 
-.field public final synthetic h:Lmo1;
+.field public final synthetic h:Lcq1;
 
-.field public final synthetic ii:Leu1;
+.field public final synthetic ii:Lvv1;
 
-.field public final synthetic jj:Leu1;
+.field public final synthetic jj:Lvv1;
 
-.field public final synthetic kk:Lhf1;
+.field public final synthetic kk:Lsg1;
 
 .field public final synthetic ll:Lh9;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroid/widget/LinearLayout;Leu1;Landroid/content/SharedPreferences;Lcom/chess/assistant/MainActivity;Lmo1;Lmo1;Leu1;Leu1;Lhf1;Lh9;)V
+.method public synthetic constructor <init>(Landroid/widget/LinearLayout;Lvv1;Landroid/content/SharedPreferences;Lcom/chess/assistant/MainActivity;Lcq1;Lcq1;Lvv1;Lvv1;Lsg1;Lh9;)V
     .locals 0
 
     .line 1
@@ -42,7 +42,7 @@
 
     .line 5
     .line 6
-    iput-object p2, p0, Lb9;->d:Leu1;
+    iput-object p2, p0, Lb9;->d:Lvv1;
 
     .line 7
     .line 8
@@ -54,23 +54,23 @@
 
     .line 11
     .line 12
-    iput-object p5, p0, Lb9;->g:Lmo1;
+    iput-object p5, p0, Lb9;->g:Lcq1;
 
     .line 13
     .line 14
-    iput-object p6, p0, Lb9;->h:Lmo1;
+    iput-object p6, p0, Lb9;->h:Lcq1;
 
     .line 15
     .line 16
-    iput-object p7, p0, Lb9;->ii:Leu1;
+    iput-object p7, p0, Lb9;->ii:Lvv1;
 
     .line 17
     .line 18
-    iput-object p8, p0, Lb9;->jj:Leu1;
+    iput-object p8, p0, Lb9;->jj:Lvv1;
 
     .line 19
     .line 20
-    iput-object p9, p0, Lb9;->kk:Lhf1;
+    iput-object p9, p0, Lb9;->kk:Lsg1;
 
     .line 21
     .line 22
@@ -112,15 +112,15 @@
     .line 12
     .line 13
     .line 14
-    sget-object v3, Lje1;->nn:Ljava/util/List;
+    sget-object v3, Ltf1;->nn:Ljava/util/List;
 
     .line 15
     .line 16
-    iget-object v7, v0, Lb9;->d:Leu1;
+    iget-object v7, v0, Lb9;->d:Lvv1;
 
     .line 17
     .line 18
-    invoke-virtual {v7}, Leu1;->a()Ljava/lang/Object;
+    invoke-virtual {v7}, Lvv1;->a()Ljava/lang/Object;
 
     .line 19
     .line 20
@@ -144,7 +144,7 @@
 
     .line 29
     .line 30
-    invoke-virtual {v7}, Leu1;->a()Ljava/lang/Object;
+    invoke-virtual {v7}, Lvv1;->a()Ljava/lang/Object;
 
     .line 31
     .line 32
@@ -168,7 +168,7 @@
 
     .line 41
     .line 42
-    invoke-static {v15}, Laq0;->xx(Landroid/content/SharedPreferences;)Lje1;
+    invoke-static {v15}, Lbb2;->ww(Landroid/content/SharedPreferences;)Ltf1;
 
     .line 43
     .line 44
@@ -176,7 +176,7 @@
     move-result-object v4
 
     .line 46
-    invoke-virtual {v4, v3}, Lje1;->c(Z)Lje1;
+    invoke-virtual {v4, v3}, Ltf1;->c(Z)Ltf1;
 
     .line 47
     .line 48
@@ -192,7 +192,7 @@
 
     .line 53
     .line 54
-    const v8, 0x7f1205d8
+    const v8, 0x7f1205ea
 
     .line 55
     .line 56
@@ -236,7 +236,7 @@
     .line 76
     .line 77
     .line 78
-    sget-object v11, Lje1;->nn:Ljava/util/List;
+    sget-object v11, Ltf1;->nn:Ljava/util/List;
 
     .line 79
     .line 80
@@ -260,14 +260,14 @@
     move v13, v12
 
     .line 89
-    iget-object v12, v0, Lb9;->g:Lmo1;
+    iget-object v12, v0, Lb9;->g:Lcq1;
 
     .line 90
     .line 91
     move v14, v13
 
     .line 92
-    iget-object v13, v0, Lb9;->h:Lmo1;
+    iget-object v13, v0, Lb9;->h:Lcq1;
 
     .line 93
     .line 94
@@ -275,11 +275,11 @@
 
     .line 95
     .line 96
-    iget-object v14, v0, Lb9;->ii:Leu1;
+    iget-object v14, v0, Lb9;->ii:Lvv1;
 
     .line 97
     .line 98
-    iget-object v10, v0, Lb9;->jj:Leu1;
+    iget-object v10, v0, Lb9;->jj:Lvv1;
 
     .line 99
     .line 100
@@ -322,7 +322,7 @@
     move-result v11
 
     .line 119
-    iget v10, v3, Lje1;->a:I
+    iget v10, v3, Ltf1;->a:I
 
     .line 120
     .line 121
@@ -397,7 +397,7 @@
 
     .line 152
     .line 153
-    invoke-static {v7}, Lpz1;->c(Ljava/lang/String;)I
+    invoke-static {v7}, Ln12;->c(Ljava/lang/String;)I
 
     .line 154
     .line 155
@@ -441,7 +441,7 @@
     move-result-object v7
 
     .line 171
-    invoke-static {v6, v7}, Luq1;->zz(Landroid/content/Context;Ljava/lang/Integer;)I
+    invoke-static {v6, v7}, Lz90;->e0(Landroid/content/Context;Ljava/lang/Integer;)I
 
     .line 172
     .line 173
@@ -585,7 +585,7 @@
     const/4 v7, 0x0
 
     .line 245
-    invoke-direct/range {v8 .. v16}, Lc9;-><init>(IZZLmo1;Lmo1;Leu1;Landroid/content/SharedPreferences;Leu1;)V
+    invoke-direct/range {v8 .. v16}, Lc9;-><init>(IZZLcq1;Lcq1;Lvv1;Landroid/content/SharedPreferences;Lvv1;)V
 
     .line 246
     .line 247
@@ -608,7 +608,7 @@
 
     .line 257
     .line 258
-    invoke-static {v6, v1}, Luq1;->zz(Landroid/content/Context;Ljava/lang/Integer;)I
+    invoke-static {v6, v1}, Lz90;->e0(Landroid/content/Context;Ljava/lang/Integer;)I
 
     .line 259
     .line 260
@@ -616,7 +616,7 @@
     move-result v10
 
     .line 262
-    invoke-static {v6, v1}, Luq1;->zz(Landroid/content/Context;Ljava/lang/Integer;)I
+    invoke-static {v6, v1}, Lz90;->e0(Landroid/content/Context;Ljava/lang/Integer;)I
 
     .line 263
     .line 264
@@ -654,7 +654,7 @@
     move-result-object v9
 
     .line 282
-    invoke-static {v6, v9}, Luq1;->zz(Landroid/content/Context;Ljava/lang/Integer;)I
+    invoke-static {v6, v9}, Lz90;->e0(Landroid/content/Context;Ljava/lang/Integer;)I
 
     .line 283
     .line 284
@@ -700,7 +700,7 @@
     .line 304
     .line 305
     :cond_4
-    invoke-static {}, Loy;->go()V
+    invoke-static {}, Luy;->j0()V
 
     .line 306
     .line 307
@@ -741,7 +741,7 @@
 
     .line 322
     .line 323
-    invoke-static {v6, v4, v12, v12, v8}, Luq1;->j1(Landroid/content/Context;IIII)Landroid/widget/LinearLayout$LayoutParams;
+    invoke-static {v6, v4, v12, v12, v8}, Lz90;->he(Landroid/content/Context;IIII)Landroid/widget/LinearLayout$LayoutParams;
 
     .line 324
     .line 325
@@ -754,7 +754,7 @@
     .line 328
     .line 329
     .line 330
-    const v5, 0x7f1205e2
+    const v5, 0x7f1205f4
 
     .line 331
     .line 332
@@ -771,7 +771,7 @@
 
     .line 338
     .line 339
-    invoke-static {v6, v9, v12, v12, v8}, Luq1;->j1(Landroid/content/Context;IIII)Landroid/widget/LinearLayout$LayoutParams;
+    invoke-static {v6, v9, v12, v12, v8}, Lz90;->he(Landroid/content/Context;IIII)Landroid/widget/LinearLayout$LayoutParams;
 
     .line 340
     .line 341
@@ -796,7 +796,7 @@
 
     .line 351
     .line 352
-    invoke-static {v5, v12}, Lpy;->no(Ljava/lang/Iterable;I)I
+    invoke-static {v5, v12}, Lvy;->j1(Ljava/lang/Iterable;I)I
 
     .line 353
     .line 354
@@ -858,11 +858,11 @@
     move-result-object v5
 
     .line 383
-    new-instance v7, Lnf1;
+    new-instance v7, Lyg1;
 
     .line 384
     .line 385
-    invoke-direct {v7, v5, v11}, Lnf1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v7, v5, v11}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 386
     .line 387
@@ -876,15 +876,15 @@
 
     .line 392
     :cond_6
-    sget-object v4, Lje1;->nn:Ljava/util/List;
+    sget-object v4, Ltf1;->nn:Ljava/util/List;
 
     .line 393
     .line 394
-    iget v4, v3, Lje1;->b:I
+    iget v4, v3, Ltf1;->b:I
 
     .line 395
     .line 396
-    invoke-static {v4}, Laq0;->g0(I)I
+    invoke-static {v4}, Lbb2;->e0(I)I
 
     .line 397
     .line 398
@@ -909,7 +909,7 @@
 
     .line 406
     .line 407
-    iget-object v8, v0, Lb9;->kk:Lhf1;
+    iget-object v8, v0, Lb9;->kk:Lsg1;
 
     .line 408
     .line 409
@@ -960,7 +960,7 @@
     .line 428
     .line 429
     .line 430
-    invoke-static {v12, v15, v11, v4}, Luq1;->J(Ll4;Ljava/util/List;ILfk0;)Landroid/widget/LinearLayout;
+    invoke-static {v12, v15, v11, v4}, Lz90;->L(Ll4;Ljava/util/List;ILrk0;)Landroid/widget/LinearLayout;
 
     .line 431
     .line 432
@@ -983,7 +983,7 @@
     const/4 v11, 0x0
 
     .line 441
-    invoke-static {v12, v10, v11, v11, v13}, Luq1;->j1(Landroid/content/Context;IIII)Landroid/widget/LinearLayout$LayoutParams;
+    invoke-static {v12, v10, v11, v11, v13}, Lz90;->he(Landroid/content/Context;IIII)Landroid/widget/LinearLayout$LayoutParams;
 
     .line 442
     .line 443
@@ -996,7 +996,7 @@
     .line 446
     .line 447
     .line 448
-    const v4, 0x7f1205dd
+    const v4, 0x7f1205ef
 
     .line 449
     .line 450
@@ -1013,7 +1013,7 @@
 
     .line 456
     .line 457
-    invoke-static {v12, v4, v11, v11, v13}, Luq1;->j1(Landroid/content/Context;IIII)Landroid/widget/LinearLayout$LayoutParams;
+    invoke-static {v12, v4, v11, v11, v13}, Lz90;->he(Landroid/content/Context;IIII)Landroid/widget/LinearLayout$LayoutParams;
 
     .line 458
     .line 459
@@ -1038,7 +1038,7 @@
 
     .line 469
     .line 470
-    invoke-static {v0, v4}, Lpy;->no(Ljava/lang/Iterable;I)I
+    invoke-static {v0, v4}, Lvy;->j1(Ljava/lang/Iterable;I)I
 
     .line 471
     .line 472
@@ -1100,14 +1100,14 @@
     move-result-object v4
 
     .line 501
-    new-instance v10, Lnf1;
+    new-instance v10, Lyg1;
 
     .line 502
     .line 503
     const/4 v11, 0x0
 
     .line 504
-    invoke-direct {v10, v4, v11}, Lnf1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v10, v4, v11}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 505
     .line 506
@@ -1121,7 +1121,7 @@
 
     .line 511
     :cond_7
-    iget v0, v3, Lje1;->d:I
+    iget v0, v3, Ltf1;->d:I
 
     .line 512
     .line 513
@@ -1168,7 +1168,7 @@
 
     .line 529
     .line 530
-    invoke-direct/range {v4 .. v12}, Le9;-><init>(ZLmo1;Leu1;Landroid/content/SharedPreferences;Leu1;Leu1;Lhf1;Lh9;)V
+    invoke-direct/range {v4 .. v12}, Le9;-><init>(ZLcq1;Lvv1;Landroid/content/SharedPreferences;Lvv1;Lvv1;Lsg1;Lh9;)V
 
     .line 531
     .line 532
@@ -1188,7 +1188,7 @@
     move-object v9, v12
 
     .line 538
-    invoke-static {v14, v15, v0, v4}, Luq1;->J(Ll4;Ljava/util/List;ILfk0;)Landroid/widget/LinearLayout;
+    invoke-static {v14, v15, v0, v4}, Lz90;->L(Ll4;Ljava/util/List;ILrk0;)Landroid/widget/LinearLayout;
 
     .line 539
     .line 540
@@ -1205,7 +1205,7 @@
     .line 545
     .line 546
     .line 547
-    invoke-static {v14, v3, v1, v1, v13}, Luq1;->j1(Landroid/content/Context;IIII)Landroid/widget/LinearLayout$LayoutParams;
+    invoke-static {v14, v3, v1, v1, v13}, Lz90;->he(Landroid/content/Context;IIII)Landroid/widget/LinearLayout$LayoutParams;
 
     .line 548
     .line 549
@@ -1222,7 +1222,7 @@
 
     .line 555
     .line 556
-    const v0, 0x7f1205da
+    const v0, 0x7f1205ec
 
     .line 557
     .line 558
@@ -1253,7 +1253,7 @@
 
     .line 572
     .line 573
-    invoke-static {v14, v0, v10, v3, v4}, Luq1;->Z(Landroid/content/Context;Ljava/lang/CharSequence;FII)Landroid/widget/TextView;
+    invoke-static {v14, v0, v10, v3, v4}, Lz90;->X(Landroid/content/Context;Ljava/lang/CharSequence;FII)Landroid/widget/TextView;
 
     .line 574
     .line 575
@@ -1261,7 +1261,7 @@
     move-result-object v0
 
     .line 577
-    invoke-static {v14, v13, v1, v1, v13}, Luq1;->j1(Landroid/content/Context;IIII)Landroid/widget/LinearLayout$LayoutParams;
+    invoke-static {v14, v13, v1, v1, v13}, Lz90;->he(Landroid/content/Context;IIII)Landroid/widget/LinearLayout$LayoutParams;
 
     .line 578
     .line 579
@@ -1275,7 +1275,7 @@
     .line 583
     .line 584
     :cond_8
-    const v0, 0x7f1205dc
+    const v0, 0x7f1205ee
 
     .line 585
     .line 586
@@ -1309,7 +1309,7 @@
     const/4 v4, 0x4
 
     .line 602
-    invoke-static {v4, v3, v14, v0}, Luq1;->jj(ILuj0;Landroid/content/Context;Ljava/lang/String;)Landroid/widget/TextView;
+    invoke-static {v4, v3, v14, v0}, Lz90;->mm(ILgk0;Landroid/content/Context;Ljava/lang/String;)Landroid/widget/TextView;
 
     .line 603
     .line 604
@@ -1337,7 +1337,7 @@
 
     .line 615
     .line 616
-    invoke-static {v14, v6, v3, v1, v4}, Luq1;->j1(Landroid/content/Context;IIII)Landroid/widget/LinearLayout$LayoutParams;
+    invoke-static {v14, v6, v3, v1, v4}, Lz90;->he(Landroid/content/Context;IIII)Landroid/widget/LinearLayout$LayoutParams;
 
     .line 617
     .line 618
@@ -1357,12 +1357,12 @@
     .line 624
     .line 625
     .line 626
-    invoke-static {v5, v7, v8, v9}, Li9;->a(Landroid/content/SharedPreferences;Leu1;Lhf1;Lh9;)V
+    invoke-static {v5, v7, v8, v9}, Li9;->a(Landroid/content/SharedPreferences;Lvv1;Lsg1;Lh9;)V
 
     .line 627
     .line 628
     .line 629
-    sget-object v0, Lda2;->a:Lda2;
+    sget-object v0, Lzb2;->a:Lzb2;
 
     .line 630
     .line 631

@@ -14,7 +14,7 @@ import com.aero.khod.R;
 import com.chess.assistant.MainActivity;
 import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class h9 extends View {
     public final /* synthetic */ byte c;
@@ -60,17 +60,17 @@ public final class h9 extends View {
     public final void onConfigurationChanged(Configuration configuration) {
         switch (this.c) {
             case 2:
-                u12 u12Var = (u12) this.e;
-                ArrayList arrayList = u12Var.b;
+                s32 s32Var = (s32) this.e;
+                ArrayList arrayList = s32Var.b;
                 Drawable background = ((ViewGroup) this.d).getBackground();
                 int color = background instanceof ColorDrawable ? ((ColorDrawable) background).getColor() : 0;
-                if (u12Var.e != color) {
-                    u12Var.e = color;
+                if (s32Var.e != color) {
+                    s32Var.e = color;
                     for (int size = arrayList.size() - 1; size >= 0; size--) {
-                        ArrayList arrayList2 = ((al1) arrayList.get(size)).a;
+                        ArrayList arrayList2 = ((pm1) arrayList.get(size)).a;
                         int size2 = arrayList2.size() - 1;
                         if (size2 >= 0) {
-                            throw ow1.ll(size2, arrayList2);
+                            throw fy1.jj(size2, arrayList2);
                         }
                     }
                     return;
@@ -128,7 +128,7 @@ public final class h9 extends View {
         switch (this.c) {
             case 0:
                 super.onSizeChanged(i, i2, i3, i4);
-                post(new y((Object) this, (byte) 3));
+                post(new y(this, (byte) 3));
                 break;
             default:
                 super.onSizeChanged(i, i2, i3, i4);
@@ -137,10 +137,10 @@ public final class h9 extends View {
     }
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public h9(u12 u12Var, Context context, ViewGroup viewGroup) {
+    public h9(s32 s32Var, Context context, ViewGroup viewGroup) {
         super(context);
         this.c = (byte) 2;
-        this.e = u12Var;
+        this.e = s32Var;
         this.d = viewGroup;
     }
 }

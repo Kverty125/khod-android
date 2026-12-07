@@ -1,43 +1,33 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class b92 {
-    public static b92 d;
-    public long a;
-    public long b;
-    public boolean c;
+public final class b92 extends bb2 {
+    public boolean ll = false;
+    public final /* synthetic */ byte mm;
+    public final /* synthetic */ c92 nn;
 
-    public final void a(double d2, double d3, long j) {
-        float f = (j - 946728000000L) / 8.64E7f;
-        float f2 = (0.01720197f * f) + 6.24006f;
-        double d4 = f2;
-        double dSin = (Math.sin(f2 * 3.0f) * 5.236000106378924E-6d) + (Math.sin(2.0f * f2) * 3.4906598739326E-4d) + (Math.sin(d4) * 0.03341960161924362d) + d4 + 1.796593063d + 3.141592653589793d;
-        double d5 = (-d3) / 360.0d;
-        double dSin2 = (Math.sin(2.0d * dSin) * (-0.0069d)) + (Math.sin(d4) * 0.0053d) + ((double) (Math.round(((double) (f - 9.0E-4f)) - d5) + 9.0E-4f)) + d5;
-        double dAsin = Math.asin(Math.sin(dSin) * 0.3979486262630266d);
-        double d6 = d2 * 0.01745329238474369d;
-        double dSin3 = ((-0.10452846616578243d) - (Math.sin(dAsin) * Math.sin(d6))) / (Math.cos(dAsin) * Math.cos(d6));
-        if (dSin3 >= 1.0d) {
-            this.c = true;
-            this.a = -1L;
-            this.b = -1L;
-        } else {
-            if (dSin3 <= -1.0d) {
-                this.c = false;
-                this.a = -1L;
-                this.b = -1L;
-                return;
-            }
-            double dAcos = (float) (Math.acos(dSin3) / 6.283185307179586d);
-            this.a = Math.round((dSin2 + dAcos) * 8.64E7d) + 946728000000L;
-            long jRound = Math.round((dSin2 - dAcos) * 8.64E7d) + 946728000000L;
-            this.b = jRound;
-            if (jRound >= j || this.a <= j) {
-                this.c = true;
-            } else {
-                this.c = false;
-            }
+    /* JADX WARN: Multi-variable type inference failed */
+    public b92(c92 c92Var, int i) {
+        this.nn = c92Var;
+        this.mm = i;
+    }
+
+    @Override // defpackage.af2
+    public final void a() {
+        if (this.ll) {
+            return;
         }
+        this.nn.a.setVisibility(this.mm);
+    }
+
+    @Override // defpackage.bb2, defpackage.af2
+    public final void b() {
+        this.ll = true;
+    }
+
+    @Override // defpackage.bb2, defpackage.af2
+    public final void c() {
+        this.nn.a.setVisibility(0);
     }
 }

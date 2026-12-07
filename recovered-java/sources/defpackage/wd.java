@@ -4,20 +4,20 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.IntentFilter;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class wd extends s00 {
+public final class wd extends y00 {
     public final i5 f;
     public final /* synthetic */ byte g;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public wd(Context context, c22 c22Var, byte b) {
-        super(context, c22Var);
+    public wd(Context context, a42 a42Var, byte b) {
+        super(context, a42Var);
         this.g = b;
         this.f = new i5(this, (byte) 1);
     }
 
-    @Override // defpackage.s00
+    @Override // defpackage.y00
     public final Object a() {
         byte b = this.g;
         Context context = this.b;
@@ -26,7 +26,7 @@ public final class wd extends s00 {
             case 0:
                 Intent intentRegisterReceiver = context.registerReceiver(null, new IntentFilter("android.intent.action.BATTERY_CHANGED"));
                 if (intentRegisterReceiver == null) {
-                    ix0.c().a(xd.a, "getInitialState - null intent received");
+                    xx0.c().a(xd.a, "getInitialState - null intent received");
                     return Boolean.FALSE;
                 }
                 int intExtra = intentRegisterReceiver.getIntExtra("status", -1);
@@ -37,7 +37,7 @@ public final class wd extends s00 {
             case 1:
                 Intent intentRegisterReceiver2 = context.registerReceiver(null, new IntentFilter("android.intent.action.BATTERY_CHANGED"));
                 if (intentRegisterReceiver2 == null) {
-                    ix0.c().a(yd.a, "getInitialState - null intent received");
+                    xx0.c().a(yd.a, "getInitialState - null intent received");
                     return Boolean.FALSE;
                 }
                 int intExtra2 = intentRegisterReceiver2.getIntExtra("status", -1);
@@ -65,19 +65,19 @@ public final class wd extends s00 {
         }
     }
 
-    @Override // defpackage.s00
+    @Override // defpackage.y00
     public final void c() {
-        ix0 ix0VarC = ix0.c();
-        int i = si.a;
-        ix0VarC.getClass();
+        xx0 xx0VarC = xx0.c();
+        int i = yi.a;
+        xx0VarC.getClass();
         this.b.registerReceiver(this.f, e());
     }
 
-    @Override // defpackage.s00
+    @Override // defpackage.y00
     public final void d() {
-        ix0 ix0VarC = ix0.c();
-        int i = si.a;
-        ix0VarC.getClass();
+        xx0 xx0VarC = xx0.c();
+        int i = yi.a;
+        xx0VarC.getClass();
         this.b.unregisterReceiver(this.f);
     }
 

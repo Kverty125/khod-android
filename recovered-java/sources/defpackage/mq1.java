@@ -1,22 +1,38 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public enum mq1 {
-    ASSISTANT_OFF(3.0d),
-    BOARD_NOT_READ(2.0d),
-    EMPTY_SESSION(2.0d),
-    /* JADX INFO: Fake field, exist only in values array */
-    PAUSED(3.0d),
-    LIMIT(3.0d),
-    /* JADX INFO: Fake field, exist only in values array */
-    REPORTED(4.0d),
-    PAYWALL_PUSHED(1.0d),
-    ANALYSIS_FAILED(3.0d);
+public final class mq1 {
+    public static final mq1 c;
+    public static final mq1 d;
+    public static final mq1 e;
+    public static final mq1 f;
+    public static final mq1 g;
+    public static final /* synthetic */ mq1[] h;
 
-    public final double c;
+    static {
+        mq1 mq1Var = new mq1("GAME", 0);
+        c = mq1Var;
+        mq1 mq1Var2 = new mq1("STYLE", 1);
+        d = mq1Var2;
+        mq1 mq1Var3 = new mq1("TEACHER", 2);
+        e = mq1Var3;
+        mq1 mq1Var4 = new mq1("INACTIVITY", 3);
+        f = mq1Var4;
+        mq1 mq1Var5 = new mq1("COME_BACK", 4);
+        g = mq1Var5;
+        mq1[] mq1VarArr = {mq1Var, mq1Var2, mq1Var3, mq1Var4, mq1Var5};
+        h = mq1VarArr;
+        r40.qq(mq1VarArr);
+    }
 
-    mq1(double d) {
-        this.c = d;
+    public static mq1 valueOf(String str) {
+        return (mq1) Enum.valueOf(mq1.class, str);
+    }
+
+    public static mq1[] values() {
+        return (mq1[]) h.clone();
     }
 }

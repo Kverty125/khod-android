@@ -1,112 +1,101 @@
-.class public final enum Ld70;
-.super Ljava/lang/Enum;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final synthetic Ld70;
+.super Ldl0;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Lgk0;
 
 
-# static fields
-.field public static final enum c:Ld70;
+# instance fields
+.field public final synthetic jj:Landroid/widget/EditText;
 
-.field public static final synthetic d:[Ld70;
+.field public final synthetic kk:Lmo1;
+
+.field public final synthetic ll:Lfz0;
+
+.field public final synthetic mm:Lwi;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 4
+.method public constructor <init>(Landroid/widget/EditText;Lmo1;Lfz0;Lwi;)V
+    .locals 6
 
     .line 1
-    new-instance v0, Ld70;
+    iput-object p1, p0, Ld70;->jj:Landroid/widget/EditText;
 
     .line 2
     .line 3
-    const-string v1, "ALL"
+    iput-object p2, p0, Ld70;->kk:Lmo1;
 
     .line 4
     .line 5
-    const/4 v2, 0x0
+    iput-object p3, p0, Ld70;->ll:Lfz0;
 
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 7
+    iput-object p4, p0, Ld70;->mm:Lwi;
+
     .line 8
     .line 9
-    sput-object v0, Ld70;->c:Ld70;
+    const-string v4, "create$save(Landroid/widget/EditText;Lcom/chess/assistant/home/Rb$Row;Lkotlin/jvm/functions/Function2;Lcom/google/android/material/bottomsheet/BottomSheetDialog;)V"
 
     .line 10
     .line 11
-    new-instance v1, Ld70;
+    const/4 v5, 0x0
 
     .line 12
+    const/4 v1, 0x0
+
     .line 13
-    const-string v2, "SPECIFIC"
+    const-class v2, Lxq0;
 
     .line 14
     .line 15
-    const/4 v3, 0x1
+    const-string v3, "save"
 
     .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 17
-    .line 18
-    .line 19
-    filled-new-array {v0, v1}, [Ld70;
+    move-object v0, p0
 
+    .line 18
+    invoke-direct/range {v0 .. v5}, Ldl0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    .line 19
     .line 20
     .line 21
-    .line 22
-    move-result-object v0
-
-    .line 23
-    sput-object v0, Ld70;->d:[Ld70;
-
-    .line 24
-    .line 25
     return-void
 .end method
 
-.method public static valueOf(Ljava/lang/String;)Ld70;
-    .locals 1
+
+# virtual methods
+.method public final a()Ljava/lang/Object;
+    .locals 3
 
     .line 1
-    const-class v0, Ld70;
+    iget-object v0, p0, Ld70;->ll:Lfz0;
 
     .line 2
     .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    iget-object v1, p0, Ld70;->mm:Lwi;
 
     .line 4
     .line 5
-    .line 6
-    move-result-object p0
+    iget-object v2, p0, Ld70;->jj:Landroid/widget/EditText;
 
+    .line 6
     .line 7
-    check-cast p0, Ld70;
+    iget-object p0, p0, Ld70;->kk:Lmo1;
 
     .line 8
     .line 9
+    invoke-static {v2, p0, v0, v1}, Lqj2;->mm(Landroid/widget/EditText;Lmo1;Lfz0;Lwi;)V
+
+    .line 10
+    .line 11
+    .line 12
+    sget-object p0, Lzb2;->a:Lzb2;
+
+    .line 13
+    .line 14
     return-object p0
-.end method
-
-.method public static values()[Ld70;
-    .locals 1
-
-    .line 1
-    sget-object v0, Ld70;->d:[Ld70;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    check-cast v0, [Ld70;
-
-    .line 8
-    .line 9
-    return-object v0
 .end method

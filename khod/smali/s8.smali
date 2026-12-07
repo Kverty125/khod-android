@@ -1,10 +1,10 @@
 .class public final Ls8;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
 .implements Ljava/util/Iterator;
-.implements Lnr0;
+.implements Lcs0;
 
 
 # instance fields
@@ -49,7 +49,7 @@
 
     .line 7
     .line 8
-    iget p1, p1, Lwv1;->e:I
+    iget p1, p1, Lnx1;->e:I
 
     .line 9
     .line 10
@@ -66,7 +66,7 @@
 
     .line 15
     .line 16
-    iget p1, p1, Lwv1;->e:I
+    iget p1, p1, Lnx1;->e:I
 
     .line 17
     .line 18
@@ -190,7 +190,7 @@
 
     .line 24
     .line 25
-    invoke-virtual {v2, v0}, Lwv1;->h(I)Ljava/lang/Object;
+    invoke-virtual {v2, v0}, Lnx1;->h(I)Ljava/lang/Object;
 
     .line 26
     .line 27
@@ -206,7 +206,7 @@
 
     .line 31
     .line 32
-    invoke-virtual {v2, v0}, Lwv1;->e(I)Ljava/lang/Object;
+    invoke-virtual {v2, v0}, Lnx1;->e(I)Ljava/lang/Object;
 
     .line 33
     .line 34
@@ -237,7 +237,7 @@
 
     .line 45
     :cond_0
-    invoke-static {}, Le40;->kk()V
+    invoke-static {}, Lm40;->kk()V
 
     .line 46
     .line 47
@@ -312,7 +312,7 @@
 
     .line 25
     .line 26
-    invoke-virtual {v2, v0}, Lwv1;->f(I)Ljava/lang/Object;
+    invoke-virtual {v2, v0}, Lnx1;->f(I)Ljava/lang/Object;
 
     .line 27
     .line 28
@@ -325,7 +325,7 @@
 
     .line 31
     .line 32
-    invoke-virtual {v2, v0}, Lwv1;->f(I)Ljava/lang/Object;
+    invoke-virtual {v2, v0}, Lnx1;->f(I)Ljava/lang/Object;
 
     .line 33
     .line 34
@@ -358,7 +358,7 @@
 
     .line 46
     .line 47
-    invoke-static {p0}, Le40;->f(Ljava/lang/String;)V
+    invoke-static {p0}, Lm40;->f(Ljava/lang/String;)V
 
     .line 48
     .line 49

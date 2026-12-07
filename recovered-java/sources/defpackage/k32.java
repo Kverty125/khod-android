@@ -1,34 +1,40 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.Collection;
+import java.util.LinkedHashMap;
+import java.util.Map;
+import org.json.JSONArray;
+import org.json.JSONException;
+import org.json.JSONObject;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class k32 {
-    public final int a;
-    public final int b;
-    public final int c;
+    public final Map a = new LinkedHashMap();
 
-    public k32(int i, int i2, int i3) {
-        this.a = i;
-        this.b = i2;
-        this.c = i3;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    public final ei1 a(String str) {
+        str.getClass();
+        Map map = this.a;
+        Object obj = map.get(str);
+        if (obj == null) {
+            ib0 ib0Var = ib0.c;
+            ei1 ei1Var = new ei1(0L, 0L, ib0Var, ib0Var, 0L);
+            map.put(str, ei1Var);
+            obj = ei1Var;
         }
-        if (!(obj instanceof k32)) {
-            return false;
+        return (ei1) obj;
+    }
+
+    public final String b() throws JSONException {
+        JSONObject jSONObject = new JSONObject();
+        JSONObject jSONObject2 = new JSONObject();
+        for (Map.Entry entry : this.a.entrySet()) {
+            String str = (String) entry.getKey();
+            ei1 ei1Var = (ei1) entry.getValue();
+            jSONObject2.put(str, new JSONObject().put("used", ei1Var.a).put("next", ei1Var.b).put("listed", ei1Var.e).put("sent", new JSONArray((Collection) ei1Var.c)).put("rejected", new JSONArray((Collection) ei1Var.d)));
         }
-        k32 k32Var = (k32) obj;
-        return this.a == k32Var.a && this.b == k32Var.b && this.c == k32Var.c;
-    }
-
-    public final int hashCode() {
-        return Integer.hashCode(this.c) + in0.d(this.b, Integer.hashCode(this.a) * 31, 31);
-    }
-
-    public final String toString() {
-        return in0.pp(in0.rr("Colors(text=", this.a, ", muted=", this.b, ", button="), this.c, ")");
+        String string = jSONObject.put("v", 1).put("pkgs", jSONObject2).toString();
+        string.getClass();
+        return string;
     }
 }

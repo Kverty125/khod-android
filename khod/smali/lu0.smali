@@ -1,169 +1,170 @@
-.class public final Llu0;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public abstract Llu0;
+.super Landroid/app/Service;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
-.implements Ljava/util/Iterator;
-.implements Lnr0;
+.implements Liu0;
 
 
 # instance fields
-.field public c:Ljava/lang/String;
-
-.field public d:Z
-
-.field public final synthetic e:Luy;
+.field public final c:Lph2;
 
 
 # direct methods
-.method public constructor <init>(Luy;)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Landroid/app/Service;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Llu0;->e:Luy;
+    new-instance v0, Lph2;
 
     .line 5
     .line 6
+    invoke-direct {v0, p0}, Lph2;-><init>(Llu0;)V
+
+    .line 7
+    .line 8
+    .line 9
+    iput-object v0, p0, Llu0;->c:Lph2;
+
+    .line 10
+    .line 11
     return-void
 .end method
 
 
 # virtual methods
-.method public final hasNext()Z
-    .locals 3
+.method public final e()Lku0;
+    .locals 0
 
     .line 1
-    iget-object v0, p0, Llu0;->c:Ljava/lang/String;
+    iget-object p0, p0, Llu0;->c:Lph2;
 
     .line 2
     .line 3
-    const/4 v1, 0x1
+    iget-object p0, p0, Lph2;->d:Ljava/lang/Object;
 
     .line 4
-    if-nez v0, :cond_0
+    .line 5
+    check-cast p0, Lku0;
+
+    .line 6
+    .line 7
+    return-object p0
+.end method
+
+.method public final onBind(Landroid/content/Intent;)Landroid/os/IBinder;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Llu0;->c:Lph2;
 
     .line 5
     .line 6
-    iget-boolean v2, p0, Llu0;->d:Z
+    sget-object p1, Lau0;->ON_START:Lau0;
 
     .line 7
     .line 8
-    if-nez v2, :cond_0
+    invoke-virtual {p0, p1}, Lph2;->f1(Lau0;)V
 
     .line 9
     .line 10
-    iget-object v0, p0, Llu0;->e:Luy;
-
     .line 11
-    .line 12
-    iget-object v0, v0, Luy;->b:Ljava/lang/Object;
-
-    .line 13
-    .line 14
-    check-cast v0, Ljava/io/BufferedReader;
-
-    .line 15
-    .line 16
-    invoke-virtual {v0}, Ljava/io/BufferedReader;->readLine()Ljava/lang/String;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object v0
-
-    .line 20
-    iput-object v0, p0, Llu0;->c:Ljava/lang/String;
-
-    .line 21
-    .line 22
-    if-nez v0, :cond_0
-
-    .line 23
-    .line 24
-    iput-boolean v1, p0, Llu0;->d:Z
-
-    .line 25
-    .line 26
-    :cond_0
-    if-eqz v0, :cond_1
-
-    .line 27
-    .line 28
-    return v1
-
-    .line 29
-    :cond_1
     const/4 p0, 0x0
 
-    .line 30
-    return p0
+    .line 12
+    return-object p0
 .end method
 
-.method public final next()Ljava/lang/Object;
+.method public onCreate()V
     .locals 2
 
     .line 1
-    invoke-virtual {p0}, Llu0;->hasNext()Z
+    iget-object v0, p0, Llu0;->c:Lph2;
 
     .line 2
     .line 3
-    .line 4
-    move-result v0
+    sget-object v1, Lau0;->ON_CREATE:Lau0;
 
+    .line 4
     .line 5
-    const/4 v1, 0x0
+    invoke-virtual {v0, v1}, Lph2;->f1(Lau0;)V
 
     .line 6
-    if-eqz v0, :cond_0
-
     .line 7
     .line 8
-    iget-object v0, p0, Llu0;->c:Ljava/lang/String;
+    invoke-super {p0}, Landroid/app/Service;->onCreate()V
 
     .line 9
     .line 10
-    iput-object v1, p0, Llu0;->c:Ljava/lang/String;
-
     .line 11
-    .line 12
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 13
-    .line 14
-    .line 15
-    return-object v0
-
-    .line 16
-    :cond_0
-    invoke-static {}, Le40;->kk()V
-
-    .line 17
-    .line 18
-    .line 19
-    return-object v1
+    return-void
 .end method
 
-.method public final remove()V
-    .locals 1
+.method public onDestroy()V
+    .locals 2
 
     .line 1
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
+    sget-object v0, Lau0;->ON_STOP:Lau0;
 
     .line 2
     .line 3
-    const-string v0, "Operation is not supported for read-only collection"
+    iget-object v1, p0, Llu0;->c:Lph2;
 
     .line 4
     .line 5
-    invoke-direct {p0, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+    invoke-virtual {v1, v0}, Lph2;->f1(Lau0;)V
 
     .line 6
     .line 7
     .line 8
-    throw p0
+    sget-object v0, Lau0;->ON_DESTROY:Lau0;
+
+    .line 9
+    .line 10
+    invoke-virtual {v1, v0}, Lph2;->f1(Lau0;)V
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-super {p0}, Landroid/app/Service;->onDestroy()V
+
+    .line 14
+    .line 15
+    .line 16
+    return-void
+.end method
+
+.method public final onStart(Landroid/content/Intent;I)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Llu0;->c:Lph2;
+
+    .line 2
+    .line 3
+    sget-object v1, Lau0;->ON_START:Lau0;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, v1}, Lph2;->f1(Lau0;)V
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-super {p0, p1, p2}, Landroid/app/Service;->onStart(Landroid/content/Intent;I)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
 .end method

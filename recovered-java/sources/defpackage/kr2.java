@@ -1,108 +1,118 @@
 package defpackage;
 
-import android.content.ComponentName;
-import android.content.Context;
-import android.content.Intent;
-import android.content.ServiceConnection;
-import android.content.pm.PackageManager;
-import android.os.Build;
-import android.os.IBinder;
-import android.os.StrictMode;
-import java.util.HashMap;
-import java.util.Iterator;
+import java.util.AbstractList;
+import java.util.Arrays;
+import java.util.RandomAccess;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class kr2 implements ServiceConnection {
-    public final HashMap a = new HashMap();
-    public byte b = 2;
-    public boolean c;
-    public IBinder d;
-    public final gr2 e;
-    public ComponentName f;
-    public final /* synthetic */ rr2 g;
+public final class kr2 extends yp2 implements RandomAccess {
+    public static final Object[] f;
+    public static final kr2 g;
+    public Object[] d;
+    public int e;
 
-    public kr2(rr2 rr2Var, gr2 gr2Var) {
-        this.g = rr2Var;
-        this.e = gr2Var;
+    static {
+        Object[] objArr = new Object[0];
+        f = objArr;
+        g = new kr2(objArr, 0, false);
     }
 
-    /* JADX WARN: Code duplicated, block: B:12:0x0057  */
-    public final f00 a(String str) {
-        boolean zBindService;
-        try {
-            Intent intentA = vk2.a(this.g.b, this.e);
-            this.b = (byte) 3;
-            StrictMode.VmPolicy vmPolicy = StrictMode.getVmPolicy();
-            if (Build.VERSION.SDK_INT >= 31) {
-                StrictMode.setVmPolicy(bm2.a(new StrictMode.VmPolicy.Builder(vmPolicy)).build());
-            }
-            try {
-                rr2 rr2Var = this.g;
-                q90 q90Var = rr2Var.d;
-                Context context = rr2Var.b;
-                gr2 gr2Var = this.e;
-                q90Var.getClass();
-                ComponentName component = intentA.getComponent();
-                if (component != null) {
-                    String packageName = component.getPackageName();
-                    "com.google.android.gms".equals(packageName);
-                    try {
-                        zBindService = (eg2.a(context).a.getPackageManager().getApplicationInfo(packageName, 0).flags & 2097152) == 0 ? context.bindService(intentA, this, 4225) : false;
-                    } catch (PackageManager.NameNotFoundException unused) {
-                    }
-                }
-                this.c = zBindService;
-                if (zBindService) {
-                    rr2Var.c.sendMessageDelayed(rr2Var.c.obtainMessage(1, gr2Var), rr2Var.f);
-                    return f00.h;
-                }
-                this.b = (byte) 2;
-                try {
-                    rr2Var.d.M(rr2Var.b, this);
-                } catch (IllegalArgumentException unused2) {
-                }
-                return new f00(16, null, null);
-            } finally {
-                StrictMode.setVmPolicy(vmPolicy);
-            }
-        } catch (pk2 e) {
-            return e.c;
+    public kr2(Object[] objArr, int i, boolean z) {
+        super(z);
+        this.d = objArr;
+        this.e = i;
+    }
+
+    @Override // defpackage.qq2
+    public final /* bridge */ /* synthetic */ qq2 a(int i) {
+        if (i >= this.e) {
+            return new kr2(i == 0 ? f : Arrays.copyOf(this.d, i), this.e, true);
+        }
+        throw new IllegalArgumentException();
+    }
+
+    @Override // java.util.AbstractList, java.util.List
+    public final void add(int i, Object obj) {
+        int i2;
+        b();
+        if (i < 0 || i > (i2 = this.e)) {
+            m40.mm(uj0.mm(i, this.e, "Index:", ", Size:"));
+            return;
+        }
+        int i3 = i + 1;
+        Object[] objArr = this.d;
+        int length = objArr.length;
+        if (i2 < length) {
+            System.arraycopy(objArr, i, objArr, i3, i2 - i);
+        } else {
+            Object[] objArr2 = new Object[Math.max(((length * 3) / 2) + 1, 10)];
+            System.arraycopy(this.d, 0, objArr2, 0, i);
+            System.arraycopy(this.d, i, objArr2, i3, this.e - i);
+            this.d = objArr2;
+        }
+        this.d[i] = obj;
+        this.e++;
+        ((AbstractList) this).modCount++;
+    }
+
+    public final void c(int i) {
+        if (i < 0 || i >= this.e) {
+            m40.mm(uj0.mm(i, this.e, "Index:", ", Size:"));
         }
     }
 
-    @Override // android.content.ServiceConnection
-    public final void onBindingDied(ComponentName componentName) {
-        onServiceDisconnected(componentName);
+    @Override // java.util.AbstractList, java.util.List
+    public final Object get(int i) {
+        c(i);
+        return this.d[i];
     }
 
-    @Override // android.content.ServiceConnection
-    public final void onServiceConnected(ComponentName componentName, IBinder iBinder) {
-        rr2 rr2Var = this.g;
-        synchronized (rr2Var.a) {
-            rr2Var.c.removeMessages(1, this.e);
-            this.d = iBinder;
-            this.f = componentName;
-            Iterator it = this.a.values().iterator();
-            while (it.hasNext()) {
-                ((ServiceConnection) it.next()).onServiceConnected(componentName, iBinder);
-            }
-            this.b = (byte) 1;
+    @Override // defpackage.yp2, java.util.AbstractList, java.util.List
+    public final Object remove(int i) {
+        b();
+        c(i);
+        Object[] objArr = this.d;
+        Object obj = objArr[i];
+        int i2 = this.e;
+        if (i < i2 - 1) {
+            System.arraycopy(objArr, i + 1, objArr, i, (i2 - i) - 1);
         }
+        this.e--;
+        ((AbstractList) this).modCount++;
+        return obj;
     }
 
-    @Override // android.content.ServiceConnection
-    public final void onServiceDisconnected(ComponentName componentName) {
-        rr2 rr2Var = this.g;
-        synchronized (rr2Var.a) {
-            rr2Var.c.removeMessages(1, this.e);
-            this.d = null;
-            this.f = componentName;
-            Iterator it = this.a.values().iterator();
-            while (it.hasNext()) {
-                ((ServiceConnection) it.next()).onServiceDisconnected(componentName);
-            }
-            this.b = (byte) 2;
+    @Override // java.util.AbstractList, java.util.List
+    public final Object set(int i, Object obj) {
+        b();
+        c(i);
+        Object[] objArr = this.d;
+        Object obj2 = objArr[i];
+        objArr[i] = obj;
+        ((AbstractList) this).modCount++;
+        return obj2;
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final int size() {
+        return this.e;
+    }
+
+    @Override // java.util.AbstractList, java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final boolean add(Object obj) {
+        b();
+        int i = this.e;
+        Object[] objArrCopyOf = this.d;
+        int length = objArrCopyOf.length;
+        if (i == length) {
+            objArrCopyOf = Arrays.copyOf(this.d, Math.max(((length * 3) / 2) + 1, 10));
+            this.d = objArrCopyOf;
         }
+        int i2 = this.e;
+        this.e = i2 + 1;
+        objArrCopyOf[i2] = obj;
+        ((AbstractList) this).modCount++;
+        return true;
     }
 }

@@ -1,525 +1,454 @@
-.class public final Lnz0;
+.class public abstract synthetic Lnz0;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Landroid/widget/SeekBar$OnSeekBarChangeListener;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Landroid/view/KeyEvent$Callback;
-
-.field public final synthetic c:Ljava/io/Serializable;
-
-.field public final synthetic d:Ljava/lang/Object;
+# static fields
+.field public static final synthetic a:[I
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroid/view/KeyEvent$Callback;Ljava/io/Serializable;Ljava/lang/Object;B)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 7
 
     .line 1
-    iput-byte p4, p0, Lnz0;->a:B
+    invoke-static {}, Lou1;->values()[Lou1;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lnz0;->b:Landroid/view/KeyEvent$Callback;
-
     .line 4
+    move-result-object v0
+
     .line 5
-    iput-object p2, p0, Lnz0;->c:Ljava/io/Serializable;
+    array-length v0, v0
 
     .line 6
+    new-array v0, v0, [I
+
     .line 7
-    iput-object p3, p0, Lnz0;->d:Ljava/lang/Object;
-
     .line 8
+    const/4 v1, 0x3
+
     .line 9
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 10
-    .line 11
-    .line 12
-    return-void
-.end method
-
-.method private final a(Landroid/widget/SeekBar;)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method private final b(Landroid/widget/SeekBar;)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method private final c(Landroid/widget/SeekBar;)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-
-# virtual methods
-.method public final onProgressChanged(Landroid/widget/SeekBar;IZ)V
-    .locals 10
-
-    .line 1
-    iget-byte v0, p0, Lnz0;->a:B
-
-    .line 2
-    .line 3
-    iget-object v1, p0, Lnz0;->c:Ljava/io/Serializable;
-
-    .line 4
-    .line 5
     const/4 v2, 0x1
 
-    .line 6
-    iget-object v3, p0, Lnz0;->d:Ljava/lang/Object;
-
-    .line 7
-    .line 8
-    iget-object p0, p0, Lnz0;->b:Landroid/view/KeyEvent$Callback;
-
-    .line 9
     .line 10
-    packed-switch v0, :pswitch_data_0
+    :try_start_0
+    aput v2, v0, v1
+    :try_end_0
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 11
     .line 12
+    :catch_0
+    const/4 v3, 0x2
+
     .line 13
-    check-cast p0, Landroid/widget/TextView;
+    :try_start_1
+    sget-object v4, Lou1;->c:Lou1;
 
     .line 14
     .line 15
-    check-cast v3, Lxb1;
+    aput v3, v0, v3
+    :try_end_1
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
 
     .line 16
     .line 17
-    add-int/2addr p2, v2
+    :catch_1
+    invoke-static {}, Lb22;->values()[Lb22;
 
     .line 18
-    check-cast v1, Lmo1;
-
     .line 19
     .line 20
-    iget-object p1, v1, Lmo1;->c:Ljava/lang/Object;
+    move-result-object v0
 
     .line 21
+    array-length v0, v0
+
     .line 22
-    check-cast p1, Ljava/lang/String;
+    new-array v0, v0, [I
 
     .line 23
     .line 24
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    const/4 v4, 0x0
 
     .line 25
+    :try_start_2
+    aput v2, v0, v4
+    :try_end_2
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
+
     .line 26
     .line 27
-    const-string p3, "draughts"
+    :catch_2
+    :try_start_3
+    sget-object v5, Lb22;->c:Lb22;
 
     .line 28
     .line 29
-    invoke-virtual {p1, p3}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+    aput v3, v0, v2
+    :try_end_3
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_3 .. :try_end_3} :catch_3
 
     .line 30
     .line 31
-    .line 32
-    move-result p1
+    :catch_3
+    :try_start_4
+    sget-object v5, Lb22;->c:Lb22;
 
+    .line 32
     .line 33
-    if-eqz p1, :cond_0
+    aput v1, v0, v3
+    :try_end_4
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_4 .. :try_end_4} :catch_4
 
     .line 34
     .line 35
-    const/16 p1, 0xa
+    :catch_4
+    sput-object v0, Lnz0;->a:[I
 
     .line 36
     .line 37
-    goto :goto_0
+    invoke-static {}, Lbh1;->values()[Lbh1;
 
     .line 38
-    :cond_0
-    const/16 p1, 0x14
-
     .line 39
     .line 40
-    :goto_0
-    const/4 p3, 0x0
+    move-result-object v0
 
     .line 41
-    invoke-static {v3, p3, p2, p1}, Lxb1;->h0(Lxb1;ZII)Ljava/lang/String;
+    array-length v0, v0
 
     .line 42
+    new-array v0, v0, [I
+
     .line 43
     .line 44
-    move-result-object p1
+    :try_start_5
+    aput v2, v0, v4
+    :try_end_5
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_5 .. :try_end_5} :catch_5
 
     .line 45
-    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
     .line 46
+    :catch_5
+    :try_start_6
+    sget-object v5, Lbh1;->c:Lbh1;
+
     .line 47
     .line 48
-    return-void
+    aput v3, v0, v2
+    :try_end_6
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_6 .. :try_end_6} :catch_6
 
     .line 49
-    :pswitch_0
-    check-cast v3, Lio1;
-
     .line 50
+    :catch_6
+    :try_start_7
+    sget-object v5, Lbh1;->c:Lbh1;
+
     .line 51
-    check-cast v1, Lw70;
-
     .line 52
-    .line 53
-    move-object v5, p0
+    aput v1, v0, v3
+    :try_end_7
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_7 .. :try_end_7} :catch_7
 
+    .line 53
     .line 54
-    check-cast v5, Lcom/chess/assistant/MainActivity;
+    :catch_7
+    invoke-static {}, Lt;->values()[Lt;
 
     .line 55
     .line 56
-    if-eqz p3, :cond_5
-
     .line 57
+    move-result-object v0
+
     .line 58
-    sget-object p0, Lw70;->h:Lfn0;
+    array-length v0, v0
 
     .line 59
-    .line 60
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    new-array v0, v0, [I
 
+    .line 60
     .line 61
+    :try_start_8
+    aput v2, v0, v4
+    :try_end_8
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_8 .. :try_end_8} :catch_8
+
     .line 62
     .line 63
-    invoke-static {p2}, Lfn0;->h1(I)Lw70;
+    :catch_8
+    :try_start_9
+    sget-object v5, Lt;->c:Lt;
 
     .line 64
     .line 65
-    .line 66
-    move-result-object p0
+    aput v3, v0, v1
+    :try_end_9
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_9 .. :try_end_9} :catch_9
 
+    .line 66
     .line 67
-    sget-object p3, Lcom/chess/assistant/MainActivity;->D:Ljava/util/Map;
+    :catch_9
+    :try_start_a
+    sget-object v5, Lt;->c:Lt;
 
     .line 68
     .line 69
-    invoke-virtual {v5}, Lcom/chess/assistant/MainActivity;->f2()Z
+    aput v1, v0, v2
+    :try_end_a
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_a .. :try_end_a} :catch_a
 
     .line 70
     .line 71
+    :catch_a
+    const/4 v5, 0x4
+
     .line 72
-    move-result p3
+    :try_start_b
+    sget-object v6, Lt;->c:Lt;
 
     .line 73
-    if-nez p3, :cond_3
-
     .line 74
-    .line 75
-    invoke-virtual {p0, v1}, Ljava/lang/Enum;->compareTo(Ljava/lang/Enum;)I
+    aput v5, v0, v3
+    :try_end_b
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_b .. :try_end_b} :catch_b
 
+    .line 75
     .line 76
+    :catch_b
+    invoke-static {}, Lr;->values()[Lr;
+
     .line 77
     .line 78
-    move-result p3
-
     .line 79
-    if-lez p3, :cond_3
+    move-result-object v0
 
     .line 80
+    array-length v0, v0
+
     .line 81
-    if-eqz p1, :cond_1
+    new-array v0, v0, [I
 
     .line 82
     .line 83
-    invoke-virtual {v1}, Lw70;->a()I
+    :try_start_c
+    aput v2, v0, v4
+    :try_end_c
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_c .. :try_end_c} :catch_c
 
     .line 84
     .line 85
-    .line 86
-    move-result p0
+    :catch_c
+    :try_start_d
+    sget-object v6, Lr;->c:Lr;
 
+    .line 86
     .line 87
-    invoke-virtual {p1, p0}, Landroid/widget/ProgressBar;->setProgress(I)V
+    aput v3, v0, v2
+    :try_end_d
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_d .. :try_end_d} :catch_d
 
     .line 88
     .line 89
+    :catch_d
+    :try_start_e
+    sget-object v6, Lr;->c:Lr;
+
     .line 90
-    :cond_1
-    iget-boolean p0, v3, Lio1;->c:Z
-
     .line 91
+    aput v1, v0, v3
+    :try_end_e
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_e .. :try_end_e} :catch_e
+
     .line 92
-    if-nez p0, :cond_4
-
     .line 93
+    :catch_e
+    :try_start_f
+    sget-object v6, Lr;->c:Lr;
+
     .line 94
-    if-nez p0, :cond_2
-
     .line 95
+    aput v5, v0, v1
+    :try_end_f
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_f .. :try_end_f} :catch_f
+
     .line 96
-    sget-object v4, Lq31;->a:Lq31;
-
     .line 97
-    .line 98
-    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    :catch_f
+    invoke-static {}, Ls;->values()[Ls;
 
+    .line 98
     .line 99
     .line 100
+    move-result-object v0
+
     .line 101
-    move-result-object v7
+    array-length v0, v0
 
     .line 102
-    const/4 v8, 0x0
+    new-array v0, v0, [I
 
     .line 103
-    const/16 v9, 0x10
-
     .line 104
+    :try_start_10
+    aput v2, v0, v4
+    :try_end_10
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_10 .. :try_end_10} :catch_10
+
     .line 105
-    const-string v6, "d_level"
-
     .line 106
-    .line 107
-    invoke-static/range {v4 .. v9}, Lq31;->c(Lq31;Landroid/content/Context;Ljava/lang/String;Ljava/lang/Object;II)V
+    :catch_10
+    :try_start_11
+    sget-object v6, Ls;->c:Ls;
 
+    .line 107
     .line 108
+    aput v3, v0, v3
+    :try_end_11
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_11 .. :try_end_11} :catch_11
+
     .line 109
     .line 110
-    :cond_2
-    invoke-virtual {v5}, Lcom/chess/assistant/MainActivity;->X()V
+    :catch_11
+    :try_start_12
+    sget-object v6, Ls;->c:Ls;
 
     .line 111
     .line 112
+    aput v1, v0, v2
+    :try_end_12
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_12 .. :try_end_12} :catch_12
+
     .line 113
-    iput-boolean v2, v3, Lio1;->c:Z
-
     .line 114
+    :catch_12
+    invoke-static {}, Lq;->values()[Lq;
+
     .line 115
-    goto :goto_1
-
     .line 116
-    :cond_3
-    move-object v1, p0
-
     .line 117
-    :cond_4
-    :goto_1
-    iget-object p0, v5, Lcom/chess/assistant/MainActivity;->a1:Lk0;
+    move-result-object v0
 
     .line 118
+    array-length v0, v0
+
     .line 119
-    const/4 p1, 0x0
+    new-array v0, v0, [I
 
     .line 120
-    const-string p2, "binding"
-
     .line 121
+    :try_start_13
+    aput v2, v0, v2
+    :try_end_13
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_13 .. :try_end_13} :catch_13
+
     .line 122
-    if-eqz p0, :cond_8
-
     .line 123
+    :catch_13
+    :try_start_14
+    sget-object v6, Lq;->c:Lq;
+
     .line 124
-    iget-object p0, p0, Lk0;->i0:Landroid/widget/TextView;
-
     .line 125
-    .line 126
-    invoke-virtual {v1}, Lw70;->a()I
+    aput v3, v0, v1
+    :try_end_14
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_14 .. :try_end_14} :catch_14
 
+    .line 126
     .line 127
+    :catch_14
+    :try_start_15
+    sget-object v6, Lq;->c:Lq;
+
     .line 128
     .line 129
-    move-result p3
+    aput v1, v0, v5
+    :try_end_15
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_15 .. :try_end_15} :catch_15
 
     .line 130
-    invoke-static {p3}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
-
     .line 131
+    :catch_15
+    invoke-static {}, Lp;->values()[Lp;
+
     .line 132
     .line 133
-    move-result-object p3
-
     .line 134
-    invoke-virtual {p0, p3}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    move-result-object v0
 
     .line 135
+    array-length v0, v0
+
     .line 136
+    new-array v0, v0, [I
+
     .line 137
-    iget-object p0, v5, Lcom/chess/assistant/MainActivity;->a1:Lk0;
-
     .line 138
+    :try_start_16
+    aput v2, v0, v4
+    :try_end_16
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_16 .. :try_end_16} :catch_16
+
     .line 139
-    if-eqz p0, :cond_7
-
     .line 140
+    :catch_16
+    :try_start_17
+    sget-object v4, Lp;->c:Lp;
+
     .line 141
-    iget-object p0, p0, Lk0;->c1:Landroid/widget/SeekBar;
-
     .line 142
-    .line 143
-    invoke-virtual {v1}, Lw70;->a()I
+    aput v3, v0, v2
+    :try_end_17
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_17 .. :try_end_17} :catch_17
 
+    .line 143
     .line 144
+    :catch_17
+    :try_start_18
+    sget-object v4, Lp;->c:Lp;
+
     .line 145
     .line 146
-    move-result p2
+    aput v1, v0, v3
+    :try_end_18
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_18 .. :try_end_18} :catch_18
 
     .line 147
-    invoke-static {p2}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
-
     .line 148
+    :catch_18
+    invoke-static {}, Lap0;->values()[Lap0;
+
     .line 149
     .line 150
-    move-result-object p2
-
     .line 151
-    invoke-static {p0, p2}, Lqc2;->rr(Landroid/view/View;Ljava/lang/CharSequence;)V
+    move-result-object v0
 
     .line 152
+    array-length v0, v0
+
     .line 153
+    new-array v0, v0, [I
+
     .line 154
-    iget-object p0, v5, Lcom/chess/assistant/MainActivity;->a2:Landroid/content/SharedPreferences;
-
     .line 155
+    :try_start_19
+    aput v2, v0, v3
+    :try_end_19
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_19 .. :try_end_19} :catch_19
+
     .line 156
-    if-eqz p0, :cond_6
-
     .line 157
+    :catch_19
+    :try_start_1a
+    aput v3, v0, v1
+    :try_end_1a
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_1a .. :try_end_1a} :catch_1a
+
     .line 158
-    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
-
     .line 159
-    .line 160
-    .line 161
-    move-result-object p0
-
-    .line 162
-    const-string p1, "draughtsLevel"
-
-    .line 163
-    .line 164
-    invoke-virtual {v1}, Ljava/lang/Enum;->name()Ljava/lang/String;
-
-    .line 165
-    .line 166
-    .line 167
-    move-result-object p2
-
-    .line 168
-    invoke-interface {p0, p1, p2}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
-
-    .line 169
-    .line 170
-    .line 171
-    move-result-object p0
-
-    .line 172
-    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
-
-    .line 173
-    .line 174
-    .line 175
-    :cond_5
-    return-void
-
-    .line 176
-    :cond_6
-    const-string p0, "prefs"
-
-    .line 177
-    .line 178
-    invoke-static {p0}, Ljq0;->c3(Ljava/lang/String;)V
-
-    .line 179
-    .line 180
-    .line 181
-    throw p1
-
-    .line 182
-    :cond_7
-    invoke-static {p2}, Ljq0;->c3(Ljava/lang/String;)V
-
-    .line 183
-    .line 184
-    .line 185
-    throw p1
-
-    .line 186
-    :cond_8
-    invoke-static {p2}, Ljq0;->c3(Ljava/lang/String;)V
-
-    .line 187
-    .line 188
-    .line 189
-    throw p1
-
-    .line 190
-    nop
-
-    .line 191
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final onStartTrackingTouch(Landroid/widget/SeekBar;)V
-    .locals 0
-
-    .line 1
-    iget-byte p1, p0, Lnz0;->a:B
-
-    .line 2
-    .line 3
-    packed-switch p1, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-
-    .line 7
-    :pswitch_0
-    iget-object p0, p0, Lnz0;->d:Ljava/lang/Object;
-
-    .line 8
-    .line 9
-    check-cast p0, Lio1;
-
-    .line 10
-    .line 11
-    const/4 p1, 0x0
-
-    .line 12
-    iput-boolean p1, p0, Lio1;->c:Z
-
-    .line 13
-    .line 14
-    return-void
-
-    .line 15
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final onStopTrackingTouch(Landroid/widget/SeekBar;)V
-    .locals 0
-
-    .line 1
-    iget-byte p0, p0, Lnz0;->a:B
-
-    .line 2
-    .line 3
+    :catch_1a
     return-void
 .end method

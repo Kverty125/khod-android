@@ -1,47 +1,44 @@
 package defpackage;
 
-import java.io.BufferedReader;
-import java.io.IOException;
-import java.util.Iterator;
+import android.app.Service;
+import android.content.Intent;
+import android.os.IBinder;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class lu0 implements Iterator, nr0 {
-    public String c;
-    public boolean d;
-    public final /* synthetic */ uy e;
+public abstract class lu0 extends Service implements iu0 {
+    public final ph2 c = new ph2(this);
 
-    public lu0(uy uyVar) {
-        this.e = uyVar;
+    @Override // defpackage.iu0
+    public final ku0 e() {
+        return (ku0) this.c.d;
     }
 
-    @Override // java.util.Iterator
-    public final boolean hasNext() throws IOException {
-        String line = this.c;
-        if (line == null && !this.d) {
-            line = ((BufferedReader) this.e.b).readLine();
-            this.c = line;
-            if (line == null) {
-                this.d = true;
-            }
-        }
-        return line != null;
+    @Override // android.app.Service
+    public final IBinder onBind(Intent intent) {
+        intent.getClass();
+        this.c.f1(au0.ON_START);
+        return null;
     }
 
-    @Override // java.util.Iterator
-    public final Object next() {
-        if (!hasNext()) {
-            e40.kk();
-            return null;
-        }
-        String str = this.c;
-        this.c = null;
-        str.getClass();
-        return str;
+    @Override // android.app.Service
+    public void onCreate() {
+        this.c.f1(au0.ON_CREATE);
+        super.onCreate();
     }
 
-    @Override // java.util.Iterator
-    public final void remove() {
-        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    @Override // android.app.Service
+    public void onDestroy() {
+        au0 au0Var = au0.ON_STOP;
+        ph2 ph2Var = this.c;
+        ph2Var.f1(au0Var);
+        ph2Var.f1(au0.ON_DESTROY);
+        super.onDestroy();
+    }
+
+    @Override // android.app.Service
+    public final void onStart(Intent intent, int i) {
+        this.c.f1(au0.ON_START);
+        super.onStart(intent, i);
     }
 }

@@ -1,163 +1,145 @@
-.class public abstract Lch1;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final enum Lch1;
+.super Ljava/lang/Enum;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # static fields
-.field public static final a:Ljava/util/List;
+.field public static final enum c:Lch1;
+
+.field public static final enum d:Lch1;
+
+.field public static final enum e:Lch1;
+
+.field public static final synthetic f:[Lch1;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 7
+    .locals 5
 
     .line 1
-    const-string v5, "crazy"
+    new-instance v0, Lch1;
 
     .line 2
     .line 3
-    const-string v6, "trapper"
+    const-string v1, "RESTORED"
 
     .line 4
     .line 5
-    const-string v0, "default"
+    const/4 v2, 0x0
 
     .line 6
-    .line 7
-    const-string v1, "aggressive"
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 7
     .line 8
     .line 9
-    const-string v2, "defensive"
+    sput-object v0, Lch1;->c:Lch1;
 
     .line 10
     .line 11
-    const-string v3, "trader"
+    new-instance v1, Lch1;
 
     .line 12
     .line 13
-    const-string v4, "human"
+    const-string v2, "NONE"
 
     .line 14
     .line 15
-    filled-new-array/range {v0 .. v6}, [Ljava/lang/String;
+    const/4 v3, 0x1
 
     .line 16
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 17
     .line 18
-    move-result-object v0
-
     .line 19
-    invoke-static {v0}, Loy;->a3([Ljava/lang/Object;)Ljava/util/List;
+    sput-object v1, Lch1;->d:Lch1;
 
     .line 20
     .line 21
-    .line 22
-    move-result-object v0
+    new-instance v2, Lch1;
 
+    .line 22
     .line 23
-    sput-object v0, Lch1;->a:Ljava/util/List;
+    const-string v3, "FAILED"
 
     .line 24
     .line 25
+    const/4 v4, 0x2
+
+    .line 26
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 27
+    .line 28
+    .line 29
+    sput-object v2, Lch1;->e:Lch1;
+
+    .line 30
+    .line 31
+    filled-new-array {v0, v1, v2}, [Lch1;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object v0
+
+    .line 35
+    sput-object v0, Lch1;->f:[Lch1;
+
+    .line 36
+    .line 37
+    invoke-static {v0}, Lr40;->qq([Ljava/lang/Enum;)Lhd0;
+
+    .line 38
+    .line 39
+    .line 40
     return-void
 .end method
 
-.method public static a(Ljava/lang/String;)Ljava/lang/String;
+.method public static valueOf(Ljava/lang/String;)Lch1;
     .locals 1
 
     .line 1
-    invoke-static {p0, p0}, Low1;->nn(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    const-class v0, Lch1;
 
     .line 2
     .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
     .line 4
+    .line 5
+    .line 6
     move-result-object p0
 
-    .line 5
-    sget-object v0, Ljava/util/Locale;->US:Ljava/util/Locale;
-
-    .line 6
     .line 7
-    invoke-static {v0, p0, v0}, Lin0;->qq(Ljava/util/Locale;Ljava/lang/String;Ljava/util/Locale;)Ljava/lang/String;
+    check-cast p0, Lch1;
 
     .line 8
     .line 9
-    .line 10
-    move-result-object p0
-
-    .line 11
-    sget-object v0, Lch1;->a:Ljava/util/List;
-
-    .line 12
-    .line 13
-    invoke-interface {v0, p0}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
-
-    .line 14
-    .line 15
-    .line 16
-    move-result v0
-
-    .line 17
-    if-eqz v0, :cond_0
-
-    .line 18
-    .line 19
-    return-object p0
-
-    .line 20
-    :cond_0
-    const-string p0, "default"
-
-    .line 21
-    .line 22
     return-object p0
 .end method
 
-.method public static b(I)Ljava/lang/String;
-    .locals 2
+.method public static values()[Lch1;
+    .locals 1
 
     .line 1
-    if-ltz p0, :cond_0
+    sget-object v0, Lch1;->f:[Lch1;
 
     .line 2
     .line 3
-    sget-object v0, Lch1;->a:Ljava/util/List;
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
 
     .line 4
     .line 5
-    invoke-interface {v0}, Ljava/util/List;->size()I
-
     .line 6
+    move-result-object v0
+
     .line 7
+    check-cast v0, [Lch1;
+
     .line 8
-    move-result v1
-
     .line 9
-    if-ge p0, v1, :cond_0
-
-    .line 10
-    .line 11
-    invoke-interface {v0, p0}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object p0
-
-    .line 15
-    goto :goto_0
-
-    .line 16
-    :cond_0
-    const-string p0, "default"
-
-    .line 17
-    .line 18
-    :goto_0
-    check-cast p0, Ljava/lang/String;
-
-    .line 19
-    .line 20
-    return-object p0
+    return-object v0
 .end method

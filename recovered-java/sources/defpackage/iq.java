@@ -1,68 +1,53 @@
 package defpackage;
 
-import android.graphics.Rect;
-import com.chess.assistant.CaptureService;
-import java.util.Locale;
+import java.net.URL;
+import java.util.ArrayList;
+import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class iq implements l32 {
-    public final /* synthetic */ CaptureService c;
+public final class iq {
+    public int a;
+    public long b;
+    public Object c;
 
-    public iq(CaptureService captureService) {
-        this.c = captureService;
+    public iq(int i, URL url, long j) {
+        this.a = i;
+        this.c = url;
+        this.b = j;
     }
 
-    @Override // defpackage.l32
-    public final void a(i32 i32Var, b42 b42Var, boolean z) {
-        b42Var.getClass();
-        q31 q31Var = q31.a;
-        nf1 nf1Var = new nf1("action", i32Var.c);
-        nf1 nf1Var2 = new nf1("id", b42Var.a.c);
-        nf1 nf1Var3 = new nf1("found", Boolean.valueOf(z));
-        CaptureService captureService = this.c;
-        q31.b(captureService, "teacher_action", nf1Var, nf1Var2, nf1Var3, new nf1("game", jq0.b(captureService.V1, "draughts") ? "draughts" : "chess"), new nf1("level", Integer.valueOf(captureService.m0)));
-    }
-
-    @Override // defpackage.l32
-    public final void b(gy1 gy1Var, final int i) {
-        int i2;
-        nf1 nf1VarB;
-        CaptureService captureService = this.c;
-        if (gy1Var == null) {
-            captureService.q.post(new gq(captureService, (byte) 1));
-            return;
+    public final boolean a(ArrayList arrayList, int i, long j) {
+        Object next;
+        int iIntValue;
+        int iIntValue2;
+        ArrayList arrayList2 = (ArrayList) this.c;
+        if (arrayList2 == null || arrayList.size() > arrayList2.size() + 2) {
+            return false;
         }
-        final Rect rect = captureService.C;
-        if (rect == null || (nf1VarB = gy1Var.b((i2 = i - 1))) == null) {
-            return;
-        }
-        yw1 yw1Var = (yw1) nf1VarB.c;
-        yw1 yw1Var2 = (yw1) nf1VarB.d;
-        boolean z = gy1Var instanceof x70 ? false : this.c.T0;
-        String strName = yw1Var.name();
-        Locale locale = Locale.US;
-        locale.getClass();
-        String lowerCase = strName.toLowerCase(locale);
-        lowerCase.getClass();
-        nf1 nf1VarS1 = CaptureService.s1(lowerCase, rect, z);
-        final int iIntValue = ((Number) nf1VarS1.c).intValue();
-        final int iIntValue2 = ((Number) nf1VarS1.d).intValue();
-        String lowerCase2 = yw1Var2.name().toLowerCase(locale);
-        lowerCase2.getClass();
-        nf1 nf1VarS2 = CaptureService.s1(lowerCase2, rect, z);
-        final int iIntValue3 = ((Number) nf1VarS2.c).intValue();
-        final int iIntValue4 = ((Number) nf1VarS2.d).intValue();
-        final int iA1 = this.c.A1(gy1Var.c(i2) ? k01.d : k01.c);
-        final CaptureService captureService2 = this.c;
-        captureService2.q.post(new Runnable() { // from class: hq
-            @Override // java.lang.Runnable
-            public final void run() {
-                hf1 hf1Var = captureService2.p4;
-                if (hf1Var != null) {
-                    hf1.a1(hf1Var, iIntValue, iIntValue2, iIntValue3, iIntValue4, "", false, null, iA1, oy.a2(Integer.valueOf(i)), null, rect.width() / 8.0f, false, 6720);
-                }
+        Iterator it = uy.h1(arrayList).iterator();
+        do {
+            rq0 rq0Var = (rq0) it;
+            if (!rq0Var.e) {
+                next = null;
+                break;
             }
-        });
+            next = rq0Var.next();
+            iIntValue2 = ((Number) next).intValue();
+            if (iIntValue2 >= arrayList2.size()) {
+                break;
+            }
+        } while (yq0.a(arrayList.get(iIntValue2), arrayList2.get(iIntValue2)));
+        Integer num = (Integer) next;
+        if (num == null || (iIntValue = num.intValue()) < arrayList2.size() - 2 || i < iIntValue) {
+            return false;
+        }
+        int i2 = this.a;
+        if (i2 == 0) {
+            this.b = j;
+        }
+        int i3 = i2 + 1;
+        this.a = i3;
+        return i3 <= 5 && j - this.b <= 2000;
     }
 }

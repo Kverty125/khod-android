@@ -1,45 +1,18 @@
 package defpackage;
 
-import java.util.ArrayList;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class o92 {
+public final class o92 implements q92 {
     public final String a;
-    public final String b;
-    public final ArrayList c;
+    public final int b;
+    public final int c;
+    public final r92 d;
 
-    public o92(String str, String str2, ArrayList arrayList) {
+    public o92(String str, int i, int i2, r92 r92Var) {
         this.a = str;
-        this.b = str2;
-        this.c = arrayList;
-    }
-
-    public final ly1 a() {
-        if (b("UCI_LimitStrength") != null) {
-            q92 q92VarB = b("UCI_Elo");
-            if ((q92VarB != null ? q92VarB.d : null) != null) {
-                return ly1.f;
-            }
-        }
-        q92 q92VarB2 = b("Skill Level");
-        return (q92VarB2 != null ? q92VarB2.d : null) != null ? ly1.e : ly1.c;
-    }
-
-    public final q92 b(String str) {
-        Object obj;
-        ArrayList arrayList = this.c;
-        int size = arrayList.size();
-        int i = 0;
-        while (i < size) {
-            obj = arrayList.get(i);
-            i++;
-            if (((q92) obj).a.equalsIgnoreCase(str)) {
-                return (q92) obj;
-            }
-        }
-        obj = null;
-        return (q92) obj;
+        this.b = i;
+        this.c = i2;
+        this.d = r92Var;
     }
 
     public final boolean equals(Object obj) {
@@ -50,20 +23,16 @@ public final class o92 {
             return false;
         }
         o92 o92Var = (o92) obj;
-        return jq0.b(this.a, o92Var.a) && jq0.b(this.b, o92Var.b) && this.c.equals(o92Var.c);
+        return this.a.equals(o92Var.a) && this.b == o92Var.b && this.c == o92Var.c && yq0.a(this.d, o92Var.d);
     }
 
     public final int hashCode() {
-        String str = this.a;
-        int iHashCode = (str == null ? 0 : str.hashCode()) * 31;
-        String str2 = this.b;
-        return this.c.hashCode() + ((iHashCode + (str2 != null ? str2.hashCode() : 0)) * 31);
+        int iD = uj0.d(this.c, uj0.d(this.b, this.a.hashCode() * 31, 31), 31);
+        r92 r92Var = this.d;
+        return iD + (r92Var == null ? 0 : r92Var.hashCode());
     }
 
     public final String toString() {
-        StringBuilder sbSs = in0.ss("UciHandshake(name=", this.a, ", author=", this.b, ", options=");
-        sbSs.append(this.c);
-        sbSs.append(")");
-        return sbSs.toString();
+        return "Ok(day=" + this.a + ", bonus=" + this.b + ", limit=" + this.c + ", training=" + this.d + ")";
     }
 }

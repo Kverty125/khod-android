@@ -1,55 +1,81 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
-/* JADX INFO: loaded from: classes.dex */
-public final class qq0 {
-    public final String a;
-    public final String b;
-    public final String c;
-    public final String d;
-    public final int e;
-    public final int f;
-    public final int g;
-    public final boolean h;
+import java.util.Iterator;
 
-    public qq0(String str, String str2, String str3, String str4, int i, int i2, int i3, boolean z) {
-        str.getClass();
-        str2.getClass();
-        str3.getClass();
-        str4.getClass();
-        this.a = str;
-        this.b = str2;
-        this.c = str3;
-        this.d = str4;
-        this.e = i;
-        this.f = i2;
-        this.g = i3;
-        this.h = z;
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: loaded from: classes.dex */
+public class qq0 implements Iterable, cs0 {
+    public final int c;
+    public final int d;
+    public final int e;
+
+    public qq0(int i, int i2, int i3) {
+        if (i3 == 0) {
+            m40.qq("Step must be non-zero.");
+            throw null;
+        }
+        if (i3 == Integer.MIN_VALUE) {
+            m40.qq("Step must be greater than Int.MIN_VALUE to avoid overflow on negation.");
+            throw null;
+        }
+        this.c = i;
+        this.d = y80.a0(i, i2, i3);
+        this.e = i3;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
+    public boolean equals(Object obj) {
         if (!(obj instanceof qq0)) {
             return false;
         }
+        if (isEmpty() && ((qq0) obj).isEmpty()) {
+            return true;
+        }
         qq0 qq0Var = (qq0) obj;
-        return jq0.b(this.a, qq0Var.a) && jq0.b(this.b, qq0Var.b) && jq0.b(this.c, qq0Var.c) && jq0.b(this.d, qq0Var.d) && this.e == qq0Var.e && this.f == qq0Var.f && this.g == qq0Var.g && this.h == qq0Var.h;
+        return this.c == qq0Var.c && this.d == qq0Var.d && this.e == qq0Var.e;
     }
 
-    public final int hashCode() {
-        return Boolean.hashCode(this.h) + in0.d(this.g, in0.d(this.f, in0.d(this.e, in0.f(in0.f(in0.f(this.a.hashCode() * 31, 31, this.b), 31, this.c), 31, this.d), 31), 31), 31);
+    public int hashCode() {
+        if (isEmpty()) {
+            return -1;
+        }
+        return (((this.c * 31) + this.d) * 31) + this.e;
     }
 
-    public final String toString() {
-        StringBuilder sbSs = in0.ss("ItemLine(itemId=", this.a, ", title=", this.b, ", theme=");
-        in0.vv(sbSs, this.c, ", kind=", this.d, ", done=");
-        ow1.ww(sbSs, this.e, ", tries=", this.f, ", studentsWithMistakes=");
-        sbSs.append(this.g);
-        sbSs.append(", recurring=");
-        sbSs.append(this.h);
-        sbSs.append(")");
-        return sbSs.toString();
+    public boolean isEmpty() {
+        int i = this.d;
+        int i2 = this.e;
+        int i3 = this.c;
+        if (i2 > 0) {
+            return i3 > i;
+        }
+        return i3 < i;
+    }
+
+    @Override // java.lang.Iterable
+    public final Iterator iterator() {
+        return new rq0(this.c, this.d, this.e);
+    }
+
+    public String toString() {
+        StringBuilder sb;
+        int i = this.d;
+        int i2 = this.e;
+        int i3 = this.c;
+        if (i2 > 0) {
+            sb = new StringBuilder();
+            sb.append(i3);
+            sb.append("..");
+            sb.append(i);
+            sb.append(" step ");
+            sb.append(i2);
+        } else {
+            sb = new StringBuilder();
+            sb.append(i3);
+            sb.append(" downTo ");
+            sb.append(i);
+            sb.append(" step ");
+            sb.append(-i2);
+        }
+        return sb.toString();
     }
 }

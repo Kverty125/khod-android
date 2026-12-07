@@ -1,238 +1,244 @@
 package defpackage;
 
-import android.content.Context;
-import android.content.res.TypedArray;
-import android.graphics.Color;
-import android.os.Build;
-import android.os.Bundle;
-import android.util.TypedValue;
+import android.os.SystemClock;
 import android.view.View;
 import android.view.ViewGroup;
-import android.view.Window;
-import android.widget.FrameLayout;
-import androidx.coordinatorlayout.widget.CoordinatorLayout;
-import com.aero.khod.R;
 import com.google.android.material.bottomsheet.BottomSheetBehavior;
+import com.google.android.material.sidesheet.SideSheetBehavior;
+import java.lang.ref.WeakReference;
 import java.util.ArrayList;
-import java.util.WeakHashMap;
+import java.util.Iterator;
+import java.util.LinkedHashSet;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class qi extends o5 {
-    public BottomSheetBehavior h;
-    public FrameLayout ii;
-    public CoordinatorLayout jj;
-    public FrameLayout kk;
-    public boolean ll;
-    public boolean mm;
-    public boolean nn;
-    public pi oo;
-    public final boolean pp;
-    public rf2 qq;
-    public final oi rr;
+public final class qi extends yz1 {
+    public final /* synthetic */ byte ii;
+    public final /* synthetic */ c20 jj;
 
-    public qi(Context context) {
-        TypedValue typedValue = new TypedValue();
-        super(context, context.getTheme().resolveAttribute(R.attr.bottomSheetDialogTheme, typedValue, true) ? typedValue.resourceId : R.style.Theme_Design_Light_BottomSheetDialog);
-        this.ll = true;
-        this.mm = true;
-        this.rr = new oi(this, (byte) 0);
-        d().f(1);
-        TypedArray typedArrayObtainStyledAttributes = getContext().getTheme().obtainStyledAttributes(new int[]{R.attr.enableEdgeToEdge});
-        this.pp = typedArrayObtainStyledAttributes.getBoolean(0, false);
-        typedArrayObtainStyledAttributes.recycle();
-        TypedArray typedArrayObtainStyledAttributes2 = getContext().getTheme().obtainStyledAttributes(new int[]{R.attr.enableEdgeToEdge});
-        this.pp = typedArrayObtainStyledAttributes2.getBoolean(0, false);
-        typedArrayObtainStyledAttributes2.recycle();
+    public /* synthetic */ qi(c20 c20Var, byte b) {
+        this.ii = b;
+        this.jj = c20Var;
     }
 
-    @Override // android.app.Dialog, android.content.DialogInterface
-    public final void cancel() {
-        ii();
-        super.cancel();
-    }
-
-    public final void h() {
-        if (this.ii == null) {
-            FrameLayout frameLayout = (FrameLayout) View.inflate(getContext(), R.layout.design_bottom_sheet_dialog, null);
-            this.ii = frameLayout;
-            this.jj = (CoordinatorLayout) this.ii.findViewById(R.id.coordinator);
-            FrameLayout frameLayout2 = (FrameLayout) this.ii.findViewById(R.id.design_bottom_sheet);
-            this.kk = frameLayout2;
-            BottomSheetBehavior bottomSheetBehaviorA1 = BottomSheetBehavior.a1(frameLayout2);
-            this.h = bottomSheetBehaviorA1;
-            ArrayList arrayList = bottomSheetBehaviorA1.g2;
-            oi oiVar = this.rr;
-            if (!arrayList.contains(oiVar)) {
-                arrayList.add(oiVar);
-            }
-            this.h.c0(this.ll);
-            this.qq = new rf2(this.h, this.kk);
+    @Override // defpackage.yz1
+    public final int a2(View view) {
+        switch (this.ii) {
+            case 1:
+                SideSheetBehavior sideSheetBehavior = (SideSheetBehavior) this.jj;
+                return sideSheetBehavior.ll + sideSheetBehavior.oo;
+            default:
+                return super.a2(view);
         }
     }
 
-    public final BottomSheetBehavior ii() {
-        if (this.h == null) {
-            h();
+    @Override // defpackage.yz1
+    public final int a3() {
+        switch (this.ii) {
+            case 0:
+                BottomSheetBehavior bottomSheetBehavior = (BottomSheetBehavior) this.jj;
+                return bottomSheetBehavior.c1 ? bottomSheetBehavior.f3 : bottomSheetBehavior.b3;
+            default:
+                return super.a3();
         }
-        return this.h;
     }
 
-    public final FrameLayout jj(View view, int i, ViewGroup.LayoutParams layoutParams) {
-        h();
-        CoordinatorLayout coordinatorLayout = (CoordinatorLayout) this.ii.findViewById(R.id.coordinator);
-        if (i != 0 && view == null) {
-            view = getLayoutInflater().inflate(i, (ViewGroup) coordinatorLayout, false);
+    @Override // defpackage.yz1
+    public final void e2(int i) {
+        byte b = this.ii;
+        c20 c20Var = this.jj;
+        switch (b) {
+            case 0:
+                if (i == 1) {
+                    BottomSheetBehavior bottomSheetBehavior = (BottomSheetBehavior) c20Var;
+                    if (bottomSheetBehavior.c3) {
+                        bottomSheetBehavior.c3(1);
+                    }
+                }
+                break;
+            default:
+                if (i == 1) {
+                    SideSheetBehavior sideSheetBehavior = (SideSheetBehavior) c20Var;
+                    if (sideSheetBehavior.g) {
+                        sideSheetBehavior.ww(1);
+                    }
+                }
+                break;
         }
-        if (this.pp) {
-            FrameLayout frameLayout = this.ii;
-            ag agVar = new ag((Object) this, (byte) 11);
-            WeakHashMap weakHashMap = qc2.a;
-            ic2.ii(frameLayout, agVar);
-        }
-        this.kk.removeAllViews();
-        FrameLayout frameLayout2 = this.kk;
-        if (layoutParams == null) {
-            frameLayout2.addView(view);
-        } else {
-            frameLayout2.addView(view, layoutParams);
-        }
-        coordinatorLayout.findViewById(R.id.touch_outside).setOnClickListener(new up(this, (byte) 2));
-        qc2.oo(this.kk, new od(this, (byte) 1));
-        this.kk.setOnTouchListener(new rd((byte) 1));
-        return this.ii;
     }
 
-    /* JADX WARN: Code duplicated, block: B:13:0x0025  */
-    @Override // android.app.Dialog, android.view.Window.Callback
-    public final void onAttachedToWindow() {
-        boolean z;
-        super.onAttachedToWindow();
-        Window window = getWindow();
-        if (window != null) {
-            if (this.pp) {
-                if (Color.alpha(Build.VERSION.SDK_INT < 35 ? window.getNavigationBarColor() : 0) < 255) {
-                    z = true;
+    @Override // defpackage.yz1
+    public final void e3(View view, int i, int i2) {
+        ViewGroup.MarginLayoutParams marginLayoutParams;
+        byte b = this.ii;
+        c20 c20Var = this.jj;
+        switch (b) {
+            case 0:
+                ((BottomSheetBehavior) c20Var).zz(i2);
+                break;
+            default:
+                SideSheetBehavior sideSheetBehavior = (SideSheetBehavior) c20Var;
+                WeakReference weakReference = sideSheetBehavior.qq;
+                View view2 = weakReference != null ? (View) weakReference.get() : null;
+                if (view2 != null && (marginLayoutParams = (ViewGroup.MarginLayoutParams) view2.getLayoutParams()) != null) {
+                    sideSheetBehavior.a.i(marginLayoutParams, view.getLeft(), view.getRight());
+                    view2.setLayoutParams(marginLayoutParams);
+                }
+                LinkedHashSet linkedHashSet = sideSheetBehavior.vv;
+                if (!linkedHashSet.isEmpty()) {
+                    sideSheetBehavior.a.e(i);
+                    Iterator it = linkedHashSet.iterator();
+                    if (it.hasNext()) {
+                        it.next().getClass();
+                        m40.a();
+                    }
+                }
+                break;
+        }
+    }
+
+    /* JADX WARN: Code duplicated, block: B:19:0x005b  */
+    /* JADX WARN: Code duplicated, block: B:39:0x00a4  */
+    /* JADX WARN: Code duplicated, block: B:66:0x0127  */
+    /* JADX WARN: Code duplicated, block: B:67:0x0129  */
+    @Override // defpackage.yz1
+    public final void f0(View view, float f, float f2) {
+        byte b = this.ii;
+        int i = 3;
+        c20 c20Var = this.jj;
+        switch (b) {
+            case 0:
+                BottomSheetBehavior bottomSheetBehavior = (BottomSheetBehavior) c20Var;
+                if (f2 < 0.0f) {
+                    if (!bottomSheetBehavior.b) {
+                        int top = view.getTop();
+                        SystemClock.uptimeMillis();
+                        if (top > bottomSheetBehavior.b1) {
+                            i = 6;
+                        }
+                    }
+                } else if (bottomSheetBehavior.c1 && bottomSheetBehavior.d0(view, f2)) {
+                    if (Math.abs(f) >= Math.abs(f2) || f2 <= bottomSheetBehavior.d) {
+                        if (view.getTop() > (bottomSheetBehavior.a3() + bottomSheetBehavior.f3) / 2) {
+                            i = 5;
+                        } else if (!bottomSheetBehavior.b && Math.abs(view.getTop() - bottomSheetBehavior.a3()) >= Math.abs(view.getTop() - bottomSheetBehavior.b1)) {
+                            i = 6;
+                        }
+                    } else {
+                        i = 5;
+                    }
+                } else if (f2 == 0.0f || Math.abs(f) > Math.abs(f2)) {
+                    int top2 = view.getTop();
+                    if (!bottomSheetBehavior.b) {
+                        int i2 = bottomSheetBehavior.b1;
+                        int i3 = bottomSheetBehavior.b3;
+                        if (top2 < i2) {
+                            if (top2 >= Math.abs(top2 - i3)) {
+                            }
+                        } else if (Math.abs(top2 - i2) >= Math.abs(top2 - i3)) {
+                            i = 4;
+                        }
+                        i = 6;
+                    } else if (Math.abs(top2 - bottomSheetBehavior.b0) >= Math.abs(top2 - bottomSheetBehavior.b3)) {
+                        i = 4;
+                    }
                 } else {
-                    z = false;
+                    if (!bottomSheetBehavior.b) {
+                        int top3 = view.getTop();
+                        if (Math.abs(top3 - bottomSheetBehavior.b1) < Math.abs(top3 - bottomSheetBehavior.b3)) {
+                            i = 6;
+                        }
+                    }
+                    i = 4;
                 }
-            } else {
-                z = false;
-            }
-            FrameLayout frameLayout = this.ii;
-            if (frameLayout != null) {
-                frameLayout.setFitsSystemWindows(!z);
-            }
-            CoordinatorLayout coordinatorLayout = this.jj;
-            if (coordinatorLayout != null) {
-                coordinatorLayout.setFitsSystemWindows(!z);
-            }
-            jq0.b2(window, !z);
-            pi piVar = this.oo;
-            if (piVar != null) {
-                piVar.e(window);
-            }
-        }
-        rf2 rf2Var = this.qq;
-        if (rf2Var != null) {
-            View view = (View) rf2Var.f;
-            boolean z2 = this.ll;
-            z01 z01Var = (z01) rf2Var.d;
-            if (z2) {
-                if (z01Var != null) {
-                    z01Var.b((y01) rf2Var.e, view, false);
+                bottomSheetBehavior.d1(view, i, true);
+                break;
+            default:
+                SideSheetBehavior sideSheetBehavior = (SideSheetBehavior) c20Var;
+                if (!sideSheetBehavior.a.b0(f)) {
+                    if (sideSheetBehavior.a.j0(view, f)) {
+                        if (sideSheetBehavior.a.b2(f, f2) || sideSheetBehavior.a.b1(view)) {
+                            i = 5;
+                        }
+                    } else if (f == 0.0f || Math.abs(f) <= Math.abs(f2)) {
+                        int left = view.getLeft();
+                        if (Math.abs(left - sideSheetBehavior.a.tt()) >= Math.abs(left - sideSheetBehavior.a.uu())) {
+                            i = 5;
+                        }
+                    } else {
+                        i = 5;
+                    }
                 }
-            } else if (z01Var != null) {
-                z01Var.c(view);
-            }
+                sideSheetBehavior.yy(view, i, true);
+                break;
         }
     }
 
-    @Override // defpackage.o5, defpackage.vz, android.app.Dialog
-    public final void onCreate(Bundle bundle) {
-        super.onCreate(bundle);
-        Window window = getWindow();
-        if (window != null) {
-            if (Build.VERSION.SDK_INT < 35) {
-                window.setStatusBarColor(0);
-            }
-            window.addFlags(Integer.MIN_VALUE);
-            window.setLayout(-1, -1);
+    @Override // defpackage.yz1
+    public final int h(View view, int i) {
+        switch (this.ii) {
+            case 0:
+                return view.getLeft();
+            default:
+                SideSheetBehavior sideSheetBehavior = (SideSheetBehavior) this.jj;
+                return r40.ii(i, sideSheetBehavior.a.ww(), sideSheetBehavior.a.vv());
         }
     }
 
-    @Override // android.app.Dialog, android.view.Window.Callback
-    public final void onDetachedFromWindow() {
-        z01 z01Var;
-        pi piVar = this.oo;
-        if (piVar != null) {
-            piVar.e(null);
+    @Override // defpackage.yz1
+    public final int ii(View view, int i) {
+        switch (this.ii) {
+            case 0:
+                return r40.ii(i, ((BottomSheetBehavior) this.jj).a3(), a3());
+            default:
+                return view.getTop();
         }
-        rf2 rf2Var = this.qq;
-        if (rf2Var == null || (z01Var = (z01) rf2Var.d) == null) {
-            return;
-        }
-        z01Var.c((View) rf2Var.f);
     }
 
-    @Override // defpackage.vz, android.app.Dialog
-    public final void onStart() {
-        super.onStart();
-        BottomSheetBehavior bottomSheetBehavior = this.h;
-        if (bottomSheetBehavior == null || bottomSheetBehavior.d3 != 5) {
-            return;
-        }
-        bottomSheetBehavior.c2(4);
-    }
-
-    @Override // android.app.Dialog
-    public final void setCancelable(boolean z) {
-        rf2 rf2Var;
-        super.setCancelable(z);
-        if (this.ll != z) {
-            this.ll = z;
-            BottomSheetBehavior bottomSheetBehavior = this.h;
-            if (bottomSheetBehavior != null) {
-                bottomSheetBehavior.c0(z);
-            }
-            if (getWindow() == null || (rf2Var = this.qq) == null) {
-                return;
-            }
-            View view = (View) rf2Var.f;
-            boolean z2 = this.ll;
-            z01 z01Var = (z01) rf2Var.d;
-            if (z2) {
-                if (z01Var != null) {
-                    z01Var.b((y01) rf2Var.e, view, false);
+    /* JADX WARN: Code duplicated, block: B:31:0x005b  */
+    @Override // defpackage.yz1
+    public final boolean in(View view, int i) {
+        WeakReference weakReference;
+        WeakReference weakReference2;
+        byte b = this.ii;
+        c20 c20Var = this.jj;
+        switch (b) {
+            case 0:
+                BottomSheetBehavior bottomSheetBehavior = (BottomSheetBehavior) c20Var;
+                int i2 = bottomSheetBehavior.d3;
+                if (i2 != 1 && !bottomSheetBehavior.i0) {
+                    if (i2 == 3 && bottomSheetBehavior.h1 == i) {
+                        View view2 = null;
+                        if (bottomSheetBehavior.e) {
+                            WeakReference weakReference3 = bottomSheetBehavior.h3;
+                            if (weakReference3 != null) {
+                                view2 = (View) weakReference3.get();
+                            }
+                        } else {
+                            ArrayList arrayList = bottomSheetBehavior.g1;
+                            if (!arrayList.isEmpty()) {
+                                view2 = (View) ((WeakReference) arrayList.get(0)).get();
+                            }
+                        }
+                        if (view2 == null || !view2.canScrollVertically(-1)) {
+                            SystemClock.uptimeMillis();
+                            weakReference = bottomSheetBehavior.g0;
+                            if (weakReference != null) {
+                                return true;
+                            }
+                        }
+                    } else {
+                        SystemClock.uptimeMillis();
+                        weakReference = bottomSheetBehavior.g0;
+                        if (weakReference != null && weakReference.get() == view) {
+                            return true;
+                        }
+                    }
                 }
-            } else if (z01Var != null) {
-                z01Var.c(view);
-            }
+                return false;
+            default:
+                SideSheetBehavior sideSheetBehavior = (SideSheetBehavior) c20Var;
+                return (sideSheetBehavior.h == 1 || (weakReference2 = sideSheetBehavior.pp) == null || weakReference2.get() != view) ? false : true;
         }
-    }
-
-    @Override // android.app.Dialog
-    public final void setCanceledOnTouchOutside(boolean z) {
-        super.setCanceledOnTouchOutside(z);
-        if (z && !this.ll) {
-            this.ll = true;
-        }
-        this.mm = z;
-        this.nn = true;
-    }
-
-    @Override // defpackage.o5, defpackage.vz, android.app.Dialog
-    public final void setContentView(View view) {
-        super.setContentView(jj(view, 0, null));
-    }
-
-    @Override // defpackage.o5, defpackage.vz, android.app.Dialog
-    public final void setContentView(int i) {
-        super.setContentView(jj(null, i, null));
-    }
-
-    @Override // defpackage.o5, defpackage.vz, android.app.Dialog
-    public final void setContentView(View view, ViewGroup.LayoutParams layoutParams) {
-        super.setContentView(jj(view, 0, layoutParams));
     }
 }

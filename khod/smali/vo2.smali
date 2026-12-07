@@ -1,97 +1,122 @@
-.class public abstract Lvo2;
+.class public final Lvo2;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# static fields
-.field public static final a:Ljava/nio/charset/Charset;
+# instance fields
+.field public final synthetic a:Lh10;
 
-.field public static final b:[B
+.field public final synthetic b:Ljava/lang/Runnable;
+
+.field public final synthetic c:Lyo2;
+
+.field public final synthetic d:B
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(Lyo2;ILh10;Ljava/lang/Runnable;)V
+    .locals 0
 
     .line 1
-    const-string v0, "UTF-8"
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-static {v0}, Ljava/nio/charset/Charset;->forName(Ljava/lang/String;)Ljava/nio/charset/Charset;
-
     .line 4
+    iput-byte p2, p0, Lvo2;->d:B
+
     .line 5
     .line 6
-    move-result-object v0
+    iput-object p3, p0, Lvo2;->a:Lh10;
 
     .line 7
-    sput-object v0, Lvo2;->a:Ljava/nio/charset/Charset;
-
     .line 8
+    iput-object p4, p0, Lvo2;->b:Ljava/lang/Runnable;
+
     .line 9
-    const-string v0, "ISO-8859-1"
-
     .line 10
+    iput-object p1, p0, Lvo2;->c:Lyo2;
+
     .line 11
-    invoke-static {v0}, Ljava/nio/charset/Charset;->forName(Ljava/lang/String;)Ljava/nio/charset/Charset;
-
     .line 12
-    .line 13
-    .line 14
-    const/4 v0, 0x0
-
-    .line 15
-    new-array v0, v0, [B
-
-    .line 16
-    .line 17
-    sput-object v0, Lvo2;->b:[B
-
-    .line 18
-    .line 19
-    invoke-static {v0}, Ljava/nio/ByteBuffer;->wrap([B)Ljava/nio/ByteBuffer;
-
-    .line 20
-    .line 21
-    .line 22
     return-void
 .end method
 
-.method public static a(I[BII)I
-    .locals 2
+
+# virtual methods
+.method public final a(Ljava/lang/Throwable;)V
+    .locals 4
 
     .line 1
-    move v0, p2
+    instance-of p1, p1, Ljava/util/concurrent/TimeoutException;
 
     .line 2
-    :goto_0
-    add-int v1, p2, p3
-
     .line 3
+    const/16 v0, 0x1c
+
     .line 4
-    if-ge v0, v1, :cond_0
-
     .line 5
+    const-string v1, "BillingClientTesting"
+
     .line 6
-    mul-int/lit8 p0, p0, 0x1f
-
     .line 7
+    iget-object v2, p0, Lvo2;->c:Lyo2;
+
     .line 8
-    aget-byte v1, p1, v0
-
     .line 9
-    .line 10
-    add-int/2addr p0, v1
+    if-eqz p1, :cond_0
 
+    .line 10
     .line 11
-    add-int/lit8 v0, v0, 0x1
+    const/16 p1, 0x66
 
     .line 12
     .line 13
-    goto :goto_0
+    sget-object v3, Lip2;->ss:Lcg;
 
     .line 14
+    .line 15
+    invoke-virtual {v2, p1, v0, v3}, Lyo2;->c3(IILcg;)V
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-static {v1}, Lwn2;->h(Ljava/lang/String;)V
+
+    .line 19
+    .line 20
+    .line 21
+    goto :goto_0
+
+    .line 22
     :cond_0
-    return p0
+    const/16 p1, 0x5f
+
+    .line 23
+    .line 24
+    sget-object v3, Lip2;->ss:Lcg;
+
+    .line 25
+    .line 26
+    invoke-virtual {v2, p1, v0, v3}, Lyo2;->c3(IILcg;)V
+
+    .line 27
+    .line 28
+    .line 29
+    invoke-static {v1}, Lwn2;->h(Ljava/lang/String;)V
+
+    .line 30
+    .line 31
+    .line 32
+    :goto_0
+    iget-object p0, p0, Lvo2;->b:Ljava/lang/Runnable;
+
+    .line 33
+    .line 34
+    invoke-interface {p0}, Ljava/lang/Runnable;->run()V
+
+    .line 35
+    .line 36
+    .line 37
+    return-void
 .end method

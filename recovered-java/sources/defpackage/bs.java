@@ -1,56 +1,35 @@
 package defpackage;
 
-import android.view.View;
-import android.view.ViewTreeObserver;
+import java.net.HttpURLConnection;
+import java.util.concurrent.Executor;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class bs implements View.OnAttachStateChangeListener {
-    public final /* synthetic */ io1 c;
-    public final /* synthetic */ mo1 d;
-    public final /* synthetic */ mo1 e;
-    public final /* synthetic */ tr f;
-    public final /* synthetic */ mo1 g;
+public final class bs implements rk0 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ ph2 d;
+    public final /* synthetic */ HttpURLConnection e;
 
-    public bs(io1 io1Var, mo1 mo1Var, mo1 mo1Var2, tr trVar, mo1 mo1Var3) {
-        this.c = io1Var;
-        this.d = mo1Var;
-        this.e = mo1Var2;
-        this.f = trVar;
-        this.g = mo1Var3;
+    public /* synthetic */ bs(ph2 ph2Var, HttpURLConnection httpURLConnection, byte b) {
+        this.c = b;
+        this.d = ph2Var;
+        this.e = httpURLConnection;
     }
 
-    @Override // android.view.View.OnAttachStateChangeListener
-    public final void onViewAttachedToWindow(View view) {
-        view.getClass();
-        if (this.c.c) {
-            return;
+    @Override // defpackage.rk0
+    public final Object h(Object obj) {
+        byte b = this.c;
+        zb2 zb2Var = zb2.a;
+        HttpURLConnection httpURLConnection = this.e;
+        ph2 ph2Var = this.d;
+        switch (b) {
+            case 0:
+                ((Executor) ph2Var.f).execute(new zr(httpURLConnection, (byte) 0));
+                break;
+            default:
+                ((Executor) ph2Var.f).execute(new zr(httpURLConnection, (byte) 1));
+                break;
         }
-        mo1 mo1Var = this.d;
-        mo1 mo1Var2 = this.e;
-        tr trVar = this.f;
-        il.b(mo1Var, mo1Var2, trVar);
-        ViewTreeObserver viewTreeObserver = view.getViewTreeObserver();
-        Object obj = mo1Var2.c;
-        if (obj == null) {
-            jq0.c3("onChange");
-            throw null;
-        }
-        viewTreeObserver.addOnGlobalLayoutListener((ViewTreeObserver.OnGlobalLayoutListener) obj);
-        viewTreeObserver.addOnScrollChangedListener(trVar);
-        mo1Var.c = viewTreeObserver;
-        view.post(new y(mo1Var2, (byte) 9));
-    }
-
-    @Override // android.view.View.OnAttachStateChangeListener
-    public final void onViewDetachedFromWindow(View view) {
-        view.getClass();
-        mo1 mo1Var = this.g;
-        gr0 gr0Var = (gr0) mo1Var.c;
-        if (gr0Var != null) {
-            gr0Var.kk(null);
-        }
-        mo1Var.c = null;
-        il.b(this.d, this.e, this.f);
+        return zb2Var;
     }
 }

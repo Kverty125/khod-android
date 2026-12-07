@@ -1,11 +1,36 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
-/* JADX INFO: loaded from: classes.dex */
-public final class r11 {
-    public final /* synthetic */ u11 a;
+import android.view.View;
+import android.window.OnBackInvokedCallback;
+import android.window.OnBackInvokedDispatcher;
+import java.util.Objects;
 
-    public final b20 a(b20 b20Var) {
-        return b20Var instanceof so1 ? b20Var : new m1(-this.a.f(), b20Var);
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: loaded from: classes.dex */
+public class r11 {
+    public OnBackInvokedCallback a;
+
+    public OnBackInvokedCallback a(q11 q11Var) {
+        Objects.requireNonNull(q11Var);
+        return new e5(q11Var, (byte) 1);
+    }
+
+    public void b(q11 q11Var, View view, boolean z) {
+        OnBackInvokedDispatcher onBackInvokedDispatcherFindOnBackInvokedDispatcher;
+        if (this.a != null || (onBackInvokedDispatcherFindOnBackInvokedDispatcher = view.findOnBackInvokedDispatcher()) == null) {
+            return;
+        }
+        OnBackInvokedCallback onBackInvokedCallbackA = a(q11Var);
+        this.a = onBackInvokedCallbackA;
+        onBackInvokedDispatcherFindOnBackInvokedDispatcher.registerOnBackInvokedCallback(z ? 1000000 : 0, onBackInvokedCallbackA);
+    }
+
+    public void c(View view) {
+        OnBackInvokedDispatcher onBackInvokedDispatcherFindOnBackInvokedDispatcher;
+        if (this.a == null || (onBackInvokedDispatcherFindOnBackInvokedDispatcher = view.findOnBackInvokedDispatcher()) == null) {
+            return;
+        }
+        onBackInvokedDispatcherFindOnBackInvokedDispatcher.unregisterOnBackInvokedCallback(this.a);
+        this.a = null;
     }
 }

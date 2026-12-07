@@ -3,6 +3,7 @@ package defpackage;
 import android.app.AlertDialog;
 import android.content.Context;
 import android.content.Intent;
+import android.content.SharedPreferences;
 import android.content.pm.ActivityInfo;
 import android.content.pm.PackageManager;
 import android.content.pm.ResolveInfo;
@@ -19,15 +20,17 @@ import com.chess.assistant.play.NativeGameActivity;
 import java.io.InputStream;
 import java.util.ArrayList;
 import java.util.HashSet;
+import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Locale;
-import java.util.Map;
 import java.util.Set;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.TimeUnit;
 import java.util.regex.Matcher;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class j8 implements uj0 {
+public final /* synthetic */ class j8 implements gk0 {
     public final /* synthetic */ byte c;
     public final /* synthetic */ Object d;
     public final /* synthetic */ Object e;
@@ -38,64 +41,66 @@ public final /* synthetic */ class j8 implements uj0 {
         this.e = obj2;
     }
 
-    /* JADX WARN: Code duplicated, block: B:123:0x02c4  */
-    /* JADX WARN: Code duplicated, block: B:213:0x0529  */
-    @Override // defpackage.uj0
+    /* JADX WARN: Code duplicated, block: B:115:0x0299  */
+    /* JADX WARN: Code duplicated, block: B:264:0x0631  */
+    @Override // defpackage.gk0
     public final Object a() {
         boolean z;
-        Object yp1Var;
+        Object objD;
+        String string;
+        Object or1Var;
         String str;
-        Object yp1Var2;
+        Object or1Var2;
         boolean z2;
-        String strA;
+        byte b = 2;
         boolean z3 = false;
         switch (this.c) {
             case 0:
                 m8 m8Var = (m8) this.d;
-                zu0 zu0Var = (zu0) this.e;
+                ov0 ov0Var = (ov0) this.e;
                 ag agVar = m8Var.c;
                 agVar.getClass();
-                zu0Var.getClass();
-                oo0 oo0Var = (oo0) agVar.d;
-                cz0 cz0Var = oo0Var.c;
-                MainActivity mainActivity = cz0Var.a;
-                if (!zu0Var.e) {
-                    sk0 sk0Var = zu0Var.a;
-                    String str2 = sk0Var.a;
-                    q31 q31Var = q31.a;
-                    q31.a(mainActivity, "app_hide", new nf1("id", wk0.jj(sk0Var) != null ? "other" : str2));
-                    Map map = MainActivity.D;
-                    Set setH1 = mainActivity.h1();
-                    if (str2 != null && !my1.o(str2)) {
-                        setH1 = bu1.e3(setH1, str2);
+                ov0Var.getClass();
+                bp0 bp0Var = (bp0) agVar.d;
+                qz0 qz0Var = bp0Var.c;
+                MainActivity mainActivity = qz0Var.a;
+                if (!ov0Var.e) {
+                    el0 el0Var = ov0Var.a;
+                    String str2 = el0Var.a;
+                    i41 i41Var = i41.a;
+                    i41.a(mainActivity, "app_hide", new yg1("id", il0.jj(el0Var) != null ? "other" : str2));
+                    LinkedHashMap linkedHashMap = MainActivity.J;
+                    Set setI0 = mainActivity.i0();
+                    if (str2 != null && !e02.m(str2)) {
+                        setI0 = sv1.e0(setI0, str2);
                     }
-                    mainActivity.y(setH1);
+                    mainActivity.E(setI0);
                     k0 k0Var = mainActivity.a1;
                     if (k0Var == null) {
-                        jq0.c3("binding");
+                        yq0.d2("binding");
                         throw null;
                     }
-                    gw1 gw1VarIi = gw1.ii(k0Var.a, R.string.apps_hide_removed, 5000);
-                    mainActivity.ww(gw1VarIi);
-                    gw1VarIi.kk(R.string.apps_hide_undo, new xo(cz0Var, mainActivity, str2, zu0Var));
-                    gw1VarIi.ll();
+                    xx1 xx1VarIi = xx1.ii(k0Var.a, R.string.apps_hide_removed, 5000);
+                    mainActivity.ww(xx1VarIi);
+                    xx1VarIi.kk(R.string.apps_hide_undo, new gp(qz0Var, mainActivity, str2, ov0Var));
+                    xx1VarIi.ll();
                 }
-                oo0Var.e.post(new jo0(oo0Var, (byte) 5));
-                return da2.a;
+                bp0Var.e.post(new wo0(bp0Var, (byte) 5));
+                return zb2.a;
             case 1:
-                ik ikVar = (ik) this.d;
-                nk nkVar = (nk) this.e;
-                ikVar.f = true;
-                nkVar.ww(ikVar);
-                return da2.a;
+                rk rkVar = (rk) this.d;
+                wk wkVar = (wk) this.e;
+                rkVar.f = true;
+                wkVar.xx(rkVar);
+                return zb2.a;
             case 2:
                 CaptureService captureService = (CaptureService) this.d;
-                q81 q81Var = (q81) this.e;
-                if (!captureService.u) {
-                    r81 r81Var = captureService.K4;
-                    synchronized (r81Var) {
-                        q81Var.getClass();
-                        z = q81Var.a == r81Var.a;
+                r91 r91Var = (r91) this.e;
+                if (!captureService.y) {
+                    s91 s91Var = captureService.P4;
+                    synchronized (s91Var) {
+                        r91Var.getClass();
+                        z = r91Var.a == s91Var.a;
                     }
                     if (z) {
                         z3 = true;
@@ -104,154 +109,241 @@ public final /* synthetic */ class j8 implements uj0 {
                 return Boolean.valueOf(z3);
             case 3:
                 ClassroomActivity classroomActivity = (ClassroomActivity) this.d;
-                yw ywVar = (yw) this.e;
+                ex exVar = (ex) this.e;
                 int i = ClassroomActivity.d0;
-                classroomActivity.b3(new mx(ywVar.a));
-                return da2.a;
+                classroomActivity.b3(new sx(exVar.a));
+                return zb2.a;
             case 4:
                 ClassroomActivity classroomActivity2 = (ClassroomActivity) this.d;
-                p32 p32Var = (p32) this.e;
+                n52 n52Var = (n52) this.e;
                 int i2 = ClassroomActivity.d0;
-                classroomActivity2.b3(new lx(p32Var.a.a));
-                return da2.a;
+                classroomActivity2.b3(new rx(n52Var.a.a));
+                return zb2.a;
             case 5:
                 ClassroomActivity classroomActivity3 = (ClassroomActivity) this.d;
-                jl0 jl0Var = (jl0) this.e;
+                vl0 vl0Var = (vl0) this.e;
                 int i3 = ClassroomActivity.d0;
-                classroomActivity3.b3(new nx(jl0Var.a));
-                return da2.a;
+                classroomActivity3.b3(new tx(vl0Var.a));
+                return zb2.a;
             case 6:
                 ClassroomActivity classroomActivity4 = (ClassroomActivity) this.d;
-                gn1 gn1Var = (gn1) this.e;
+                wo1 wo1Var = (wo1) this.e;
                 int i4 = ClassroomActivity.d0;
-                classroomActivity4.b3(new qx(gn1Var.a.a));
-                return da2.a;
+                classroomActivity4.b3(new wx(wo1Var.a.a));
+                return zb2.a;
             case 7:
-                oy0 oy0Var = (oy0) this.d;
-                qi qiVar = (qi) this.e;
-                oy0Var.a();
-                qiVar.dismiss();
-                return da2.a;
+                dz0 dz0Var = (dz0) this.d;
+                wi wiVar = (wi) this.e;
+                dz0Var.a();
+                wiVar.dismiss();
+                return zb2.a;
             case 8:
-                qy0 qy0Var = (qy0) this.d;
-                qi qiVar2 = (qi) this.e;
-                qy0Var.g(null, Boolean.FALSE);
-                qiVar2.dismiss();
-                return da2.a;
+                fz0 fz0Var = (fz0) this.d;
+                wi wiVar2 = (wi) this.e;
+                fz0Var.g(null, Boolean.FALSE);
+                wiVar2.dismiss();
+                return zb2.a;
             case 9:
-                if (pb0.b.get(((dj) this.d).a) != this.e) {
+                if (bc0.b.get(((kj) this.d).a) != this.e) {
                     z3 = true;
                 }
                 return Boolean.valueOf(z3);
             case 10:
-                io1 io1Var = (io1) this.d;
-                qi qiVar3 = (qi) this.e;
-                Map map2 = MainActivity.D;
-                io1Var.c = true;
-                qiVar3.dismiss();
-                return da2.a;
+                Context context = (Context) this.d;
+                yp1 yp1Var = (yp1) this.e;
+                ExecutorService executorService = ek1.a;
+                boolean z4 = yp1Var.c;
+                String str3 = "https://chess.extension-bot.com";
+                Object obj = i71.a;
+                TimeUnit timeUnit = TimeUnit.SECONDS;
+                j71 j71Var = j71.a;
+                Context applicationContext = context.getApplicationContext();
+                if (e02.m("https://chess.extension-bot.com") || ek1.b() == null) {
+                    return j71Var;
+                }
+                applicationContext.getClass();
+                h22 h22Var = new h22(applicationContext);
+                String str4 = (!h22Var.d() || (string = h22Var.a.getString("premiumPurchaseToken", null)) == null) ? "" : string;
+                if (e02.m(str4)) {
+                    s02 s02Var = s02.a;
+                    Context applicationContext2 = applicationContext.getApplicationContext();
+                    if (e02.m("https://chess.extension-bot.com") || s02.g() == null) {
+                        return j71Var;
+                    }
+                    applicationContext2.getClass();
+                    SharedPreferences sharedPreferencesLl = s02.ll(applicationContext2);
+                    if (s02.mm(applicationContext2, sharedPreferencesLl) == null) {
+                        return j71Var;
+                    }
+                    if (z4 || (objD = s02.jj(applicationContext2, sharedPreferencesLl)) == null) {
+                        try {
+                            s02.f.submit(new j7(applicationContext2, str3, b)).get(150L, timeUnit);
+                            break;
+                        } catch (Exception unused) {
+                        }
+                        objD = s02.jj(applicationContext2, sharedPreferencesLl);
+                        if (objD == null) {
+                            long j = sharedPreferencesLl.getLong("refusedAt", 0L);
+                            fk1 fk1VarMm = s02.mm(applicationContext2, sharedPreferencesLl);
+                            if (j <= 0 || (fk1VarMm != null && j <= fk1VarMm.c)) {
+                                obj = j71Var;
+                            }
+                            objD = obj;
+                        }
+                    }
+                } else {
+                    String strC = lk1.c(str4);
+                    String str5 = ek1.c;
+                    if (str5 == null) {
+                        qq1 qq1Var = wc2.vv;
+                        str5 = (String) qq1.kk(applicationContext).c;
+                        ek1.c = str5;
+                    }
+                    if (z4 || (objD = ek1.d(applicationContext, str5, strC)) == null) {
+                        yg1 yg1VarA = lk1.a(r40.b3("premium_monthly_chess"));
+                        if (yg1VarA == null) {
+                            return j71Var;
+                        }
+                        try {
+                            ek1.a.submit(new dk1(applicationContext, "https://chess.extension-bot.com", str4, (String) yg1VarA.c, (String) yg1VarA.d, (byte) 1)).get(150L, timeUnit);
+                            break;
+                        } catch (Exception unused2) {
+                        }
+                        objD = ek1.d(applicationContext, str5, strC);
+                        if (objD == null) {
+                            SharedPreferences sharedPreferencesF = ek1.f(applicationContext);
+                            long j2 = sharedPreferencesF.getLong("refusedAt", 0L);
+                            fk1 fk1VarJj = ek1.jj(sharedPreferencesF, str5, strC);
+                            if (j2 <= 0 || (fk1VarJj != null && j2 <= fk1VarJj.c)) {
+                                obj = j71Var;
+                            }
+                            return obj;
+                        }
+                    }
+                }
+                return objD;
             case 11:
-                AlertDialog alertDialog = (AlertDialog) this.d;
-                MainActivity mainActivity2 = (MainActivity) this.e;
-                if (alertDialog.isShowing() && !mainActivity2.isFinishing() && !mainActivity2.isDestroyed()) {
-                    z3 = true;
+                MainActivity mainActivity2 = (MainActivity) this.d;
+                xh2 xh2Var = (xh2) this.e;
+                LinkedHashMap linkedHashMap2 = MainActivity.J;
+                if (!mainActivity2.isFinishing() && !mainActivity2.isDestroyed()) {
+                    try {
+                        int i5 = ah.ww;
+                        v41.d3(mainActivity2, (String) xh2Var.c, new dz0(mainActivity2, (byte) 3));
+                        break;
+                    } catch (Throwable unused3) {
+                    }
                 }
-                return Boolean.valueOf(z3);
+                return zb2.a;
             case 12:
-                String str3 = (String) this.d;
-                t31 t31Var = (t31) this.e;
-                qo1 qo1Var = dh.a;
-                vg vgVarTt = dh.tt(str3);
-                if (vgVarTt != null && vgVarTt.b(t31Var, false) && dh.nn(vgVarTt)) {
+                yp1 yp1Var2 = (yp1) this.d;
+                wi wiVar3 = (wi) this.e;
+                LinkedHashMap linkedHashMap3 = MainActivity.J;
+                yp1Var2.c = true;
+                wiVar3.dismiss();
+                return zb2.a;
+            case 13:
+                AlertDialog alertDialog = (AlertDialog) this.d;
+                MainActivity mainActivity3 = (MainActivity) this.e;
+                if (alertDialog.isShowing() && !mainActivity3.isFinishing() && !mainActivity3.isDestroyed()) {
                     z3 = true;
                 }
                 return Boolean.valueOf(z3);
-            case 13:
-                ((c51) this.d).d.h((d51) this.e);
-                return da2.a;
             case 14:
-                w51 w51Var = (w51) this.d;
-                jl0 jl0Var2 = (jl0) this.e;
+                String str6 = (String) this.d;
+                l41 l41Var = (l41) this.e;
+                gq1 gq1Var = ih.a;
+                wg wgVarTt = ih.tt(str6);
+                if (wgVarTt != null && wgVarTt.b(l41Var, false) && ih.nn(wgVarTt)) {
+                    z3 = true;
+                }
+                return Boolean.valueOf(z3);
+            case 15:
+                ((u51) this.d).d.h((v51) this.e);
+                return zb2.a;
+            case 16:
+                o61 o61Var = (o61) this.d;
+                vl0 vl0Var2 = (vl0) this.e;
                 try {
-                    byte[] fully = w51Var.a(jl0Var2.a).readFully();
+                    byte[] fully = o61Var.a(vl0Var2.a).readFully();
                     if (fully.length > 4194304) {
                         throw new IllegalArgumentException("Failed requirement.");
                     }
-                    qo1 qo1Var2 = v51.f;
-                    yp1Var = iq0.mm(jl0Var2, new String(fully, mr.a));
-                    if (zp1.a(yp1Var) != null) {
-                        qo1 qo1Var3 = v51.f;
-                        yp1Var = iq0.oo(jl0Var2);
+                    gq1 gq1Var2 = n61.f;
+                    or1Var = bb2.jj(vl0Var2, new String(fully, xr.a));
+                    if (pr1.a(or1Var) != null) {
+                        gq1 gq1Var3 = n61.f;
+                        or1Var = bb2.nn(vl0Var2);
                     }
-                    return (v51) yp1Var;
+                    return (n61) or1Var;
                 } catch (Throwable th) {
-                    yp1Var = new yp1(th);
+                    or1Var = new or1(th);
                 }
                 break;
-            case 15:
-                xb1 xb1Var = (xb1) this.d;
-                uj0 uj0Var = (uj0) this.e;
-                xb1Var.d.a();
-                uj0Var.a();
-                return da2.a;
-            case 16:
-                qi qiVar4 = (qi) this.d;
-                xb1 xb1Var2 = (xb1) this.e;
-                qiVar4.dismiss();
-                Intent intent = new Intent(xb1Var2, (Class<?>) LibraryActivity.class);
-                vv0 vv0Var = xb1Var2.qq;
-                if (vv0Var == null) {
-                    jq0.c3("game");
+            case 17:
+                bd1 bd1Var = (bd1) this.d;
+                gk0 gk0Var = (gk0) this.e;
+                bd1Var.d.a();
+                gk0Var.a();
+                return zb2.a;
+            case 18:
+                wi wiVar4 = (wi) this.d;
+                bd1 bd1Var2 = (bd1) this.e;
+                wiVar4.dismiss();
+                Intent intent = new Intent(bd1Var2, (Class<?>) LibraryActivity.class);
+                kw0 kw0Var = bd1Var2.qq;
+                if (kw0Var == null) {
+                    yq0.d2("game");
                     throw null;
                 }
-                Intent intentPutExtra = intent.putExtra("position", uq1.h2(vv0Var));
+                Intent intentPutExtra = intent.putExtra("position", ks1.e0(kw0Var));
                 intentPutExtra.getClass();
-                xb1Var2.a.startActivity(intentPutExtra);
-                return da2.a;
-            case 17:
-                n31 n31Var = (n31) this.d;
-                xb1 xb1Var3 = (xb1) this.e;
-                Boolean bool = n31Var.xx;
+                bd1Var2.a.startActivity(intentPutExtra);
+                return zb2.a;
+            case 19:
+                f41 f41Var = (f41) this.d;
+                bd1 bd1Var3 = (bd1) this.e;
+                Boolean bool = f41Var.xx;
                 if (bool != null) {
                     boolean zBooleanValue = bool.booleanValue();
-                    h51 h51Var = xb1Var3.tt;
-                    if (h51Var != null) {
-                        h51Var.setFlipped(zBooleanValue);
-                        h51 h51Var2 = xb1Var3.tt;
-                        if (h51Var2 != null) {
-                            h51Var2.h();
+                    z51 z51Var = bd1Var3.tt;
+                    if (z51Var != null) {
+                        z51Var.setFlipped(zBooleanValue);
+                        z51 z51Var2 = bd1Var3.tt;
+                        if (z51Var2 != null) {
+                            z51Var2.h();
                         }
                     }
-                    jq0.c3("board");
+                    yq0.d2("board");
                     throw null;
                 }
-                return da2.a;
-            case 18:
-                xb1 xb1Var4 = (xb1) this.d;
-                zv zvVar = (zv) this.e;
-                l4 l4Var = xb1Var4.a;
-                int i5 = FeedbackStudyActivity.e2;
-                String str4 = zvVar.f;
-                jl0 jl0Var3 = xb1Var4.rr;
-                if (jl0Var3 != null) {
-                    l4Var.startActivity(d41.b2(l4Var, str4, jl0Var3.a, zvVar.g));
-                    return da2.a;
-                }
-                jq0.c3("record");
-                throw null;
-            case 19:
-                OpeningsActivity openingsActivity = (OpeningsActivity) this.d;
-                kd1 kd1Var = (kd1) this.e;
-                int i6 = OpeningsActivity.b1;
-                hd1 hd1Var = kd1Var.a;
-                openingsActivity.startActivity(new Intent(openingsActivity, (Class<?>) NativeGameActivity.class).putExtra("homeAction", "drill").putExtra("drillEco", hd1Var.b).putExtra("drillName", hd1Var.c).putExtra("drillMoves", ny.o(hd1Var.d, " ", null, null, null, 62)).putExtra("drillSide", openingsActivity.a2));
-                return da2.a;
+                return zb2.a;
             case 20:
+                bd1 bd1Var4 = (bd1) this.d;
+                gw gwVar = (gw) this.e;
+                l4 l4Var = bd1Var4.a;
+                int i6 = FeedbackStudyActivity.e2;
+                String str7 = gwVar.e;
+                vl0 vl0Var3 = bd1Var4.rr;
+                if (vl0Var3 != null) {
+                    l4Var.startActivity(qj2.zz(l4Var, str7, vl0Var3.a, gwVar.f));
+                    return zb2.a;
+                }
+                yq0.d2("record");
+                throw null;
+            case 21:
+                OpeningsActivity openingsActivity = (OpeningsActivity) this.d;
+                ve1 ve1Var = (ve1) this.e;
+                int i7 = OpeningsActivity.b1;
+                se1 se1Var = ve1Var.a;
+                openingsActivity.startActivity(new Intent(openingsActivity, (Class<?>) NativeGameActivity.class).putExtra("homeAction", "drill").putExtra("drillEco", se1Var.b).putExtra("drillName", se1Var.c).putExtra("drillMoves", ty.as(se1Var.d, " ", null, null, null, 62)).putExtra("drillSide", openingsActivity.a2));
+                return zb2.a;
+            case 22:
                 PackageManager packageManager = (PackageManager) this.d;
-                MainActivity mainActivity3 = (MainActivity) this.e;
-                String str5 = ge1.a;
+                MainActivity mainActivity4 = (MainActivity) this.e;
+                String str8 = qf1.a;
                 packageManager.getClass();
-                String packageName = mainActivity3.getPackageName();
+                String packageName = mainActivity4.getPackageName();
                 packageName.getClass();
                 Intent intentAddCategory = new Intent("android.intent.action.MAIN").addCategory("android.intent.category.LAUNCHER");
                 intentAddCategory.getClass();
@@ -259,170 +351,156 @@ public final /* synthetic */ class j8 implements uj0 {
                 ArrayList arrayList = new ArrayList();
                 for (ResolveInfo resolveInfo : packageManager.queryIntentActivities(intentAddCategory, 0)) {
                     ActivityInfo activityInfo = resolveInfo.activityInfo;
-                    if (activityInfo != null && (str = activityInfo.packageName) != null && !str.equals(packageName) && !ge1.c(str) && hashSet.add(str)) {
+                    if (activityInfo != null && (str = activityInfo.packageName) != null && !str.equals(packageName) && !qf1.c(str) && hashSet.add(str)) {
                         try {
-                            yp1Var2 = resolveInfo.loadLabel(packageManager).toString();
+                            or1Var2 = resolveInfo.loadLabel(packageManager).toString();
                         } catch (Throwable th2) {
-                            yp1Var2 = new yp1(th2);
+                            or1Var2 = new or1(th2);
                         }
-                        if (yp1Var2 instanceof yp1) {
-                            yp1Var2 = null;
+                        if (or1Var2 instanceof or1) {
+                            or1Var2 = null;
                         }
-                        String str6 = (String) yp1Var2;
-                        if (str6 == null) {
-                            str6 = "";
+                        String str9 = (String) or1Var2;
+                        if (str9 == null) {
+                            str9 = "";
                         }
-                        if (my1.o(str6)) {
-                            str6 = str;
+                        if (e02.m(str9)) {
+                            str9 = str;
                         }
-                        String strF = ge1.e.f(ge1.a(str6), "");
+                        String strF = qf1.e.f(qf1.a(str9), "");
                         Locale locale = Locale.ROOT;
-                        String strQq = in0.qq(locale, str, locale);
-                        ArrayList arrayList2 = ge1.c;
+                        String strQq = uj0.qq(locale, str, locale);
+                        ArrayList arrayList2 = qf1.c;
                         if (arrayList2 == null || !arrayList2.isEmpty()) {
                             int size = arrayList2.size();
-                            int i7 = 0;
+                            int i8 = 0;
                             while (true) {
-                                if (i7 < size) {
-                                    Object obj = arrayList2.get(i7);
-                                    i7++;
-                                    String str7 = (String) obj;
-                                    if (my1.is(strF, str7, false) || my1.is(strQq, str7, false)) {
+                                if (i8 < size) {
+                                    Object obj2 = arrayList2.get(i8);
+                                    i8++;
+                                    String str10 = (String) obj2;
+                                    if (e02.or(strF, str10, false) || e02.or(strQq, str10, false)) {
                                     }
-                                } else if (ge1.d.a(strF)) {
+                                } else if (qf1.d.a(strF)) {
                                     z2 = false;
                                 }
                                 z2 = true;
                             }
-                        } else if (ge1.d.a(strF)) {
+                        } else if (qf1.d.a(strF)) {
                             z2 = false;
                         } else {
                             z2 = true;
                         }
-                        arrayList.add(new fe1(str, str6, z2));
+                        arrayList.add(new pf1(str, str9, z2));
                         break;
                     }
                 }
-                return ny.I(arrayList, new ul((Object) new ul((Object) new nd1((byte) 2), (byte) 10), (byte) 11));
-            case 21:
-                bh1 bh1Var = (bh1) this.d;
-                bh1Var.a.startActivity(new Intent(bh1Var.b, (Class<?>) NativeGameActivity.class).putExtra("record", ((jl0) this.e).a));
-                return da2.a;
-            case 22:
+                return ty.B(arrayList, new cm((Object) new cm((Object) new yc1((byte) 4), (byte) 12), (byte) 13));
+            case 23:
+                mi1 mi1Var = (mi1) this.d;
+                mi1Var.a.startActivity(new Intent(mi1Var.b, (Class<?>) NativeGameActivity.class).putExtra("record", ((vl0) this.e).a));
+                return zb2.a;
+            case 24:
                 InputStream inputStreamOpen = ((Context) this.d).getAssets().open((String) this.e);
                 try {
                     inputStreamOpen.getClass();
-                    byte[] bArrA0 = lk2.a0(inputStreamOpen);
+                    byte[] bArrE2 = y80.e2(inputStreamOpen);
                     inputStreamOpen.close();
-                    return bArrA0;
+                    return bArrE2;
                 } catch (Throwable th3) {
                     try {
                         throw th3;
                     } catch (Throwable th4) {
-                        sh2.kk(inputStreamOpen, th3);
+                        wr.h(inputStreamOpen, th3);
                         throw th4;
                     }
                 }
-            case 23:
-                vg vgVar = (vg) this.d;
-                nv1 nv1Var = (nv1) this.e;
-                qo1 qo1Var4 = dh.a;
-                if (!dh.nn(vgVar)) {
+            case 25:
+                wg wgVar = (wg) this.d;
+                ex1 ex1Var = (ex1) this.e;
+                gq1 gq1Var4 = ih.a;
+                if (!ih.nn(wgVar)) {
                     return null;
                 }
-                yw1 yw1VarJj = vgVar.jj(nv1Var);
-                yw1VarJj.getClass();
-                int iB0 = dh.b0(yw1VarJj);
-                if (dh.b1(nv1Var, yw1VarJj) == 1) {
-                    ArrayList arrayListC0 = dh.c0(dh.a(vgVar, yw1VarJj, nv1Var.a(), vgVar.c()));
+                py1 py1VarJj = wgVar.jj(ex1Var);
+                py1VarJj.getClass();
+                int iB0 = ih.b0(py1VarJj);
+                if (ih.b1(ex1Var, py1VarJj) == 1) {
+                    ArrayList arrayListC0 = ih.c0(ih.a(wgVar, py1VarJj, ex1Var.a(), wgVar.c()));
                     if (!arrayListC0.isEmpty()) {
                         int size2 = arrayListC0.size();
-                        int i8 = 0;
-                        while (i8 < size2) {
-                            Object obj2 = arrayListC0.get(i8);
-                            i8++;
-                            yw1 yw1Var = (yw1) obj2;
-                            ng1 ng1Var = vgVar.kk(yw1Var).d;
-                            qo1 qo1Var5 = dh.a;
-                            if (dh.b0(yw1Var) == iB0 && (ng1Var == ng1.g || ng1Var == ng1.h)) {
+                        int i9 = 0;
+                        while (i9 < size2) {
+                            Object obj3 = arrayListC0.get(i9);
+                            i9++;
+                            py1 py1Var = (py1) obj3;
+                            yh1 yh1Var = wgVar.kk(py1Var).d;
+                            gq1 gq1Var5 = ih.a;
+                            if (ih.b0(py1Var) == iB0 && (yh1Var == yh1.g || yh1Var == yh1.h)) {
                                 z3 = true;
                             }
                         }
                     }
                 }
-                return new nf1(z3 ? r31.ii : r31.h, yw1VarJj);
-            case 24:
-                qo1 qo1Var6 = (qo1) this.d;
-                String str8 = (String) this.e;
-                qo1Var6.getClass();
-                Matcher matcher = qo1Var6.c.matcher(str8);
+                return new yg1(z3 ? j41.ii : j41.h, py1VarJj);
+            case 26:
+                gq1 gq1Var6 = (gq1) this.d;
+                String str11 = (String) this.e;
+                gq1Var6.getClass();
+                Matcher matcher = gq1Var6.c.matcher(str11);
                 matcher.getClass();
-                return r80.qq(matcher, 0, str8);
-            case 25:
+                return bb2.pp(matcher, 0, str11);
+            case 27:
                 LinearLayout linearLayout = (LinearLayout) this.d;
-                su1 su1Var = (su1) this.e;
+                jw1 jw1Var = (jw1) this.e;
                 View viewFindViewWithTag = linearLayout.findViewWithTag("menu/theme");
                 if (viewFindViewWithTag != null) {
                     int[] iArr = new int[2];
                     viewFindViewWithTag.getLocationInWindow(iArr);
                     float width = (viewFindViewWithTag.getWidth() / 2.0f) + iArr[0];
                     float height = (viewFindViewWithTag.getHeight() / 2.0f) + iArr[1];
-                    r80.rr = width;
-                    r80.ss = height;
+                    bb2.jj = width;
+                    bb2.kk = height;
                 }
-                MainActivity mainActivity4 = su1Var.c.a;
-                Map map3 = MainActivity.D;
-                d41.i1(mainActivity4);
-                return da2.a;
-            case 26:
-                su1 su1Var2 = (su1) this.d;
+                MainActivity mainActivity5 = jw1Var.c.a;
+                LinkedHashMap linkedHashMap4 = MainActivity.J;
+                ho1.c0(mainActivity5);
+                return zb2.a;
+            case 28:
+                jw1 jw1Var2 = (jw1) this.d;
                 k0 k0Var2 = (k0) this.e;
-                List list = hj.a;
-                MainActivity mainActivity5 = su1Var2.d;
-                dj djVarA = hj.a(mainActivity5, Boolean.valueOf(aq0.rr(mainActivity5)));
+                List list = oj.a;
+                MainActivity mainActivity6 = jw1Var2.d;
+                kj kjVarA = oj.a(mainActivity6, Boolean.valueOf(bb2.tt(mainActivity6)));
                 CharSequence text = k0Var2.h1.getText();
-                List listA3 = oy.a3(text != null ? text.toString() : null, hj.pp(mainActivity5, djVarA, k0Var2.c0.getProgress()));
+                List listH3 = uy.h3(text != null ? text.toString() : null, oj.uu(mainActivity6, kjVarA, k0Var2.c0.getProgress()));
                 ArrayList arrayList3 = new ArrayList();
-                for (Object obj3 : listA3) {
-                    String str9 = (String) obj3;
-                    if (str9 != null && !my1.o(str9)) {
-                        arrayList3.add(obj3);
+                for (Object obj4 : listH3) {
+                    String str12 = (String) obj4;
+                    if (str12 != null && !e02.m(str12)) {
+                        arrayList3.add(obj4);
                     }
                 }
-                return ny.o(arrayList3, "\n", null, null, null, 62);
-            case 27:
+                return ty.as(arrayList3, "\n", null, null, null, 62);
+            default:
                 k0 k0Var3 = (k0) this.d;
-                du1 du1Var = (du1) this.e;
+                uv1 uv1Var = (uv1) this.e;
                 CharSequence text2 = k0Var3.on.getText();
-                String string = text2 != null ? text2.toString() : null;
-                if (string == null) {
-                    string = "";
+                String string2 = text2 != null ? text2.toString() : null;
+                if (string2 == null) {
+                    string2 = "";
                 }
                 if (k0Var3.d3.getSelectedItemPosition() <= 0) {
-                    return string;
+                    return string2;
                 }
-                List listA4 = oy.a3(string, du1Var.d.d.getString(R.string.teacher_locked_note));
+                List listH4 = uy.h3(string2, uv1Var.d.d.getString(R.string.teacher_locked_note));
                 ArrayList arrayList4 = new ArrayList();
-                for (Object obj4 : listA4) {
-                    if (!my1.o((String) obj4)) {
-                        arrayList4.add(obj4);
+                for (Object obj5 : listH4) {
+                    if (!e02.m((String) obj5)) {
+                        arrayList4.add(obj5);
                     }
                 }
-                return ny.o(arrayList4, "\n", null, null, null, 62);
-            case 28:
-                xx1 xx1Var = (xx1) this.d;
-                zq zqVar = (zq) this.e;
-                if (zqVar.d > 0) {
-                    dq0 dq0Var = ar.a;
-                    strA = ar.a(zqVar.b);
-                } else {
-                    strA = zqVar.a;
-                }
-                xx1Var.h(strA);
-                return da2.a;
-            default:
-                ((m32) this.d).a((i32) this.e);
-                return da2.a;
+                return ty.as(arrayList4, "\n", null, null, null, 62);
         }
     }
 }

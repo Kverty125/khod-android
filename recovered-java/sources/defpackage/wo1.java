@@ -1,38 +1,70 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.Map;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class wo1 {
-    public static final wo1 c;
-    public static final wo1 d;
-    public static final wo1 e;
-    public static final wo1 f;
-    public static final wo1 g;
-    public static final /* synthetic */ wo1[] h;
+    public final x a;
+    public final k9 b;
+    public final long c;
+    public final String d;
+    public final Map e;
+    public final int f;
 
-    static {
-        wo1 wo1Var = new wo1("GAME", 0);
-        c = wo1Var;
-        wo1 wo1Var2 = new wo1("STYLE", 1);
-        d = wo1Var2;
-        wo1 wo1Var3 = new wo1("TEACHER", 2);
-        e = wo1Var3;
-        wo1 wo1Var4 = new wo1("INACTIVITY", 3);
-        f = wo1Var4;
-        wo1 wo1Var5 = new wo1("COME_BACK", 4);
-        g = wo1Var5;
-        wo1[] wo1VarArr = {wo1Var, wo1Var2, wo1Var3, wo1Var4, wo1Var5};
-        h = wo1VarArr;
-        oy.ll(wo1VarArr);
+    public wo1(x xVar, k9 k9Var, long j, String str, Map map, int i) {
+        this.a = xVar;
+        this.b = k9Var;
+        this.c = j;
+        this.d = str;
+        this.e = map;
+        this.f = i;
     }
 
-    public static wo1 valueOf(String str) {
-        return (wo1) Enum.valueOf(wo1.class, str);
+    public static wo1 a(wo1 wo1Var, String str, Map map, int i, int i2) {
+        x xVar = wo1Var.a;
+        k9 k9Var = wo1Var.b;
+        long j = wo1Var.c;
+        if ((i2 & 8) != 0) {
+            str = wo1Var.d;
+        }
+        String str2 = str;
+        if ((i2 & 16) != 0) {
+            map = wo1Var.e;
+        }
+        Map map2 = map;
+        if ((i2 & 32) != 0) {
+            i = wo1Var.f;
+        }
+        return new wo1(xVar, k9Var, j, str2, map2, i);
     }
 
-    public static wo1[] values() {
-        return (wo1[]) h.clone();
+    public final gr0 b(String str) {
+        str.getClass();
+        gr0 gr0Var = (gr0) this.e.get(str);
+        return gr0Var == null ? new gr0(str, false, 0, 0, false) : gr0Var;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof wo1)) {
+            return false;
+        }
+        wo1 wo1Var = (wo1) obj;
+        return this.a.equals(wo1Var.a) && yq0.a(this.b, wo1Var.b) && this.c == wo1Var.c && yq0.a(this.d, wo1Var.d) && this.e.equals(wo1Var.e) && this.f == wo1Var.f;
+    }
+
+    public final int hashCode() {
+        int iHashCode = this.a.hashCode() * 31;
+        k9 k9Var = this.b;
+        int iH = uj0.h(this.c, (iHashCode + (k9Var == null ? 0 : k9Var.hashCode())) * 31, 31);
+        String str = this.d;
+        return Integer.hashCode(this.f) + ((this.e.hashCode() + ((iH + (str != null ? str.hashCode() : 0)) * 31)) * 31);
+    }
+
+    public final String toString() {
+        return "ReceivedActivity(activity=" + this.a + ", assignee=" + this.b + ", receivedAt=" + this.c + ", studentName=" + this.d + ", progress=" + this.e + ", exported=" + this.f + ")";
     }
 }

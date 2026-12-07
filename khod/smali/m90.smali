@@ -1,165 +1,63 @@
-.class public Lm90;
+.class public abstract Lm90;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# virtual methods
-.method public a(Landroid/view/Window;)V
-    .locals 0
+# static fields
+.field public static final a:Ljava/lang/reflect/Field;
 
-    .line 1
-    return-void
-.end method
 
-.method public b(Landroidx/activity/SystemBarStyle;Landroidx/activity/SystemBarStyle;Landroid/view/Window;Landroid/view/View;ZZ)V
-    .locals 0
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    const/4 v0, 0x0
 
     .line 2
+    :try_start_0
+    const-class v1, Landroid/widget/AbsListView;
+
     .line 3
     .line 4
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    const-string v2, "mIsChildViewEnabled"
 
     .line 5
     .line 6
-    .line 7
-    invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v1, v2}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
 
+    .line 7
     .line 8
     .line 9
+    move-result-object v0
+
     .line 10
-    invoke-virtual {p4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    const/4 v1, 0x1
 
     .line 11
+    invoke-virtual {v0, v1}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+    :try_end_0
+    .catch Ljava/lang/NoSuchFieldException; {:try_start_0 .. :try_end_0} :catch_0
+
     .line 12
     .line 13
-    const/4 p0, 0x0
-
     .line 14
-    invoke-static {p3, p0}, Ljq0;->b2(Landroid/view/Window;Z)V
+    goto :goto_0
 
     .line 15
-    .line 16
-    .line 17
-    if-eqz p5, :cond_0
+    :catch_0
+    move-exception v1
 
+    .line 16
+    invoke-virtual {v1}, Ljava/lang/Throwable;->printStackTrace()V
+
+    .line 17
     .line 18
     .line 19
-    iget p0, p1, Landroidx/activity/SystemBarStyle;->b:I
+    :goto_0
+    sput-object v0, Lm90;->a:Ljava/lang/reflect/Field;
 
     .line 20
     .line 21
-    goto :goto_0
-
-    .line 22
-    :cond_0
-    iget p0, p1, Landroidx/activity/SystemBarStyle;->a:I
-
-    .line 23
-    .line 24
-    :goto_0
-    invoke-virtual {p3, p0}, Landroid/view/Window;->setStatusBarColor(I)V
-
-    .line 25
-    .line 26
-    .line 27
-    if-eqz p6, :cond_1
-
-    .line 28
-    .line 29
-    iget p0, p2, Landroidx/activity/SystemBarStyle;->b:I
-
-    .line 30
-    .line 31
-    goto :goto_1
-
-    .line 32
-    :cond_1
-    iget p0, p2, Landroidx/activity/SystemBarStyle;->a:I
-
-    .line 33
-    .line 34
-    :goto_1
-    invoke-virtual {p3, p0}, Landroid/view/Window;->setNavigationBarColor(I)V
-
-    .line 35
-    .line 36
-    .line 37
-    sget p0, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    .line 38
-    .line 39
-    const/16 p1, 0x23
-
-    .line 40
-    .line 41
-    if-lt p0, p1, :cond_2
-
-    .line 42
-    .line 43
-    new-instance p0, Ldf2;
-
-    .line 44
-    .line 45
-    invoke-direct {p0, p3}, Lcf2;-><init>(Landroid/view/Window;)V
-
-    .line 46
-    .line 47
-    .line 48
-    goto :goto_2
-
-    .line 49
-    :cond_2
-    const/16 p1, 0x1e
-
-    .line 50
-    .line 51
-    if-lt p0, p1, :cond_3
-
-    .line 52
-    .line 53
-    new-instance p0, Lcf2;
-
-    .line 54
-    .line 55
-    invoke-direct {p0, p3}, Lcf2;-><init>(Landroid/view/Window;)V
-
-    .line 56
-    .line 57
-    .line 58
-    goto :goto_2
-
-    .line 59
-    :cond_3
-    new-instance p0, Laf2;
-
-    .line 60
-    .line 61
-    invoke-direct {p0, p3}, Laf2;-><init>(Landroid/view/Window;)V
-
-    .line 62
-    .line 63
-    .line 64
-    :goto_2
-    xor-int/lit8 p5, p5, 0x1
-
-    .line 65
-    .line 66
-    invoke-virtual {p0, p5}, Lrm1;->e3(Z)V
-
-    .line 67
-    .line 68
-    .line 69
-    xor-int/lit8 p6, p6, 0x1
-
-    .line 70
-    .line 71
-    invoke-virtual {p0, p6}, Lrm1;->e2(Z)V
-
-    .line 72
-    .line 73
-    .line 74
     return-void
 .end method

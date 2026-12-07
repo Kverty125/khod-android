@@ -1,11 +1,13 @@
 package defpackage;
 
-import android.os.StrictMode;
+import android.os.Build;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class bm2 {
-    public static StrictMode.VmPolicy.Builder a(StrictMode.VmPolicy.Builder builder) {
-        return builder.permitUnsafeIntentLaunch();
+    public static final int a;
+
+    static {
+        a = Build.VERSION.SDK_INT >= 31 ? 33554432 : 0;
     }
 }

@@ -1,35 +1,36 @@
 package defpackage;
 
-import android.graphics.drawable.Drawable;
-import com.google.android.material.button.MaterialButton;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class d11 implements Runnable {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ MaterialButton d;
-    public final /* synthetic */ Drawable e;
+public final class d11 {
+    public final long a;
+    public final long b;
 
-    public /* synthetic */ d11(MaterialButton materialButton, Drawable drawable, byte b) {
-        this.c = b;
-        this.d = materialButton;
-        this.e = drawable;
+    public d11(long j, long j2) {
+        this.a = j;
+        this.b = j2;
+        if (j < 0 || j2 < 0) {
+            m40.qq("Failed requirement.");
+            throw null;
+        }
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.c;
-        Drawable drawable = this.e;
-        MaterialButton materialButton = this.d;
-        switch (b) {
-            case 0:
-                int[] iArr = MaterialButton.d3;
-                materialButton.setIcon(drawable);
-                break;
-            default:
-                int[] iArr2 = MaterialButton.d3;
-                materialButton.setIcon(drawable);
-                break;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (!(obj instanceof d11)) {
+            return false;
+        }
+        d11 d11Var = (d11) obj;
+        return this.a == d11Var.a && this.b == d11Var.b;
+    }
+
+    public final int hashCode() {
+        return Long.hashCode(this.b) + (Long.hashCode(this.a) * 31);
+    }
+
+    public final String toString() {
+        return "MatchClock(lightMs=" + this.a + ", darkMs=" + this.b + ")";
     }
 }

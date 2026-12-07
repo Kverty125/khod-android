@@ -1,28 +1,24 @@
 .class public final Lmh;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final a:D
+.field public final a:F
 
-.field public final b:D
+.field public final b:F
 
-.field public final c:D
+.field public final c:F
 
-.field public final d:D
+.field public final d:F
 
-.field public final e:Ljava/lang/String;
+.field public final e:F
 
-.field public final f:D
-
-.field public final g:D
-
-.field public final h:D
+.field public final f:Loh;
 
 
 # direct methods
-.method public constructor <init>(DDDDLjava/lang/String;DDD)V
+.method public constructor <init>(FFFFFLoh;)V
     .locals 0
 
     .line 1
@@ -31,37 +27,29 @@
     .line 2
     .line 3
     .line 4
-    iput-wide p1, p0, Lmh;->a:D
+    iput p1, p0, Lmh;->a:F
 
     .line 5
     .line 6
-    iput-wide p3, p0, Lmh;->b:D
+    iput p2, p0, Lmh;->b:F
 
     .line 7
     .line 8
-    iput-wide p5, p0, Lmh;->c:D
+    iput p3, p0, Lmh;->c:F
 
     .line 9
     .line 10
-    iput-wide p7, p0, Lmh;->d:D
+    iput p4, p0, Lmh;->d:F
 
     .line 11
     .line 12
-    iput-object p9, p0, Lmh;->e:Ljava/lang/String;
+    iput p5, p0, Lmh;->e:F
 
     .line 13
     .line 14
-    iput-wide p10, p0, Lmh;->f:D
+    iput-object p6, p0, Lmh;->f:Loh;
 
     .line 15
     .line 16
-    iput-wide p12, p0, Lmh;->g:D
-
-    .line 17
-    .line 18
-    iput-wide p14, p0, Lmh;->h:D
-
-    .line 19
-    .line 20
     return-void
 .end method

@@ -1,11 +1,27 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class cg1 {
-    public static final /* synthetic */ int a = 0;
+public final /* synthetic */ class cg1 implements Runnable {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ g00 d;
 
-    static {
-        oy.a3("alertDanger", "alertLoose", "alertCapture");
+    public /* synthetic */ cg1(g00 g00Var, byte b) {
+        this.c = b;
+        this.d = g00Var;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.c;
+        g00 g00Var = this.d;
+        switch (b) {
+            case 0:
+                g00Var.f();
+                break;
+            default:
+                g00Var.f();
+                break;
+        }
     }
 }

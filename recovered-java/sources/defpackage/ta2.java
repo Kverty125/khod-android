@@ -1,19 +1,32 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ta2 implements ua2 {
-    public static final ta2 a = new ta2();
+public final class ta2 {
+    public final char a;
+    public final ua2 b;
+
+    public ta2(char c, ua2 ua2Var) {
+        this.a = c;
+        this.b = ua2Var;
+    }
 
     public final boolean equals(Object obj) {
-        return this == obj || (obj instanceof ta2);
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof ta2)) {
+            return false;
+        }
+        ta2 ta2Var = (ta2) obj;
+        return this.a == ta2Var.a && this.b == ta2Var.b;
     }
 
     public final int hashCode() {
-        return 1845488021;
+        return this.b.hashCode() + (Character.hashCode(this.a) * 31);
     }
 
     public final String toString() {
-        return "Unavailable";
+        return "Found(side=" + this.a + ", how=" + this.b + ")";
     }
 }

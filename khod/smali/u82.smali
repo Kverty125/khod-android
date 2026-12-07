@@ -1,123 +1,138 @@
-.class public final enum Lu82;
-.super Ljava/lang/Enum;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final Lu82;
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Ll;
+.implements Lr21;
 
 
-# static fields
-.field public static final enum c:Lu82;
-
-.field public static final enum d:Lu82;
-
-.field public static final synthetic e:[Lu82;
+# instance fields
+.field public final synthetic c:Landroidx/appcompat/widget/Toolbar;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 4
+.method public synthetic constructor <init>(Landroidx/appcompat/widget/Toolbar;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lu82;
+    iput-object p1, p0, Lu82;->c:Landroidx/appcompat/widget/Toolbar;
 
     .line 2
     .line 3
-    const-string v1, "FIRST_USE"
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    const/4 v2, 0x0
-
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 7
-    .line 8
-    .line 9
-    sput-object v0, Lu82;->c:Lu82;
-
-    .line 10
-    .line 11
-    new-instance v1, Lu82;
-
-    .line 12
-    .line 13
-    const-string v2, "MANUAL"
-
-    .line 14
-    .line 15
-    const/4 v3, 0x1
-
-    .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 17
-    .line 18
-    .line 19
-    sput-object v1, Lu82;->d:Lu82;
-
-    .line 20
-    .line 21
-    filled-new-array {v0, v1}, [Lu82;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object v0
-
-    .line 25
-    sput-object v0, Lu82;->e:[Lu82;
-
-    .line 26
-    .line 27
-    invoke-static {v0}, Loy;->ll([Ljava/lang/Enum;)Lvc0;
-
-    .line 28
-    .line 29
-    .line 30
     return-void
 .end method
 
-.method public static valueOf(Ljava/lang/String;)Lu82;
-    .locals 1
+
+# virtual methods
+.method public final c(Lt21;Landroid/view/MenuItem;)Z
+    .locals 0
 
     .line 1
-    const-class v0, Lu82;
+    const/4 p0, 0x0
 
     .line 2
-    .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    check-cast p0, Lu82;
-
-    .line 8
-    .line 9
-    return-object p0
+    return p0
 .end method
 
-.method public static values()[Lu82;
-    .locals 1
+.method public final g(Lt21;)V
+    .locals 0
 
     .line 1
-    sget-object v0, Lu82;->e:[Lu82;
+    iget-object p0, p0, Lu82;->c:Landroidx/appcompat/widget/Toolbar;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+    iget-object p1, p0, Landroidx/appcompat/widget/Toolbar;->c:Landroidx/appcompat/widget/ActionMenuView;
 
     .line 4
     .line 5
-    .line 6
-    move-result-object v0
+    iget-object p1, p1, Landroidx/appcompat/widget/ActionMenuView;->vv:Li;
 
+    .line 6
     .line 7
-    check-cast v0, [Lu82;
+    if-eqz p1, :cond_0
 
     .line 8
     .line 9
-    return-object v0
+    invoke-virtual {p1}, Li;->h()Z
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p1
+
+    .line 13
+    if-eqz p1, :cond_0
+
+    .line 14
+    .line 15
+    return-void
+
+    .line 16
+    :cond_0
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->c0:Lph2;
+
+    .line 17
+    .line 18
+    iget-object p0, p0, Lph2;->e:Ljava/lang/Object;
+
+    .line 19
+    .line 20
+    check-cast p0, Ljava/util/concurrent/CopyOnWriteArrayList;
+
+    .line 21
+    .line 22
+    invoke-virtual {p0}, Ljava/util/concurrent/CopyOnWriteArrayList;->iterator()Ljava/util/Iterator;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object p0
+
+    .line 26
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 27
+    .line 28
+    .line 29
+    move-result p1
+
+    .line 30
+    if-eqz p1, :cond_1
+
+    .line 31
+    .line 32
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object p1
+
+    .line 36
+    check-cast p1, Lbj0;
+
+    .line 37
+    .line 38
+    iget-object p1, p1, Lbj0;->a:Lhj0;
+
+    .line 39
+    .line 40
+    invoke-virtual {p1}, Lhj0;->ss()Z
+
+    .line 41
+    .line 42
+    .line 43
+    goto :goto_0
+
+    .line 44
+    :cond_1
+    return-void
 .end method

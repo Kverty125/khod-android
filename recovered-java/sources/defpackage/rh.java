@@ -1,35 +1,25 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class rh {
-    public final byte a;
-    public final int b;
-    public final int c;
+    public final double a;
+    public final double b;
+    public final double c;
+    public final double d;
+    public final String e;
+    public final double f;
+    public final double g;
+    public final double h;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    public rh(int i, int i2, int i3) {
-        this.a = i;
-        this.b = i2;
-        this.c = i3;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof rh)) {
-            return false;
-        }
-        rh rhVar = (rh) obj;
-        return this.a == rhVar.a && this.b == rhVar.b && this.c == rhVar.c;
-    }
-
-    public final int hashCode() {
-        return Integer.hashCode(this.c) + in0.d(this.b, Integer.hashCode(this.a) * 31, 31);
-    }
-
-    public final String toString() {
-        return in0.pp(in0.rr("Theme(id=", this.a, ", light=", this.b, ", dark="), this.c, ")");
+    public rh(double d, double d2, double d3, double d4, String str, double d5, double d6, double d7) {
+        this.a = d;
+        this.b = d2;
+        this.c = d3;
+        this.d = d4;
+        this.e = str;
+        this.f = d5;
+        this.g = d6;
+        this.h = d7;
     }
 }

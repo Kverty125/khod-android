@@ -1,39 +1,17 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class kg2 {
-    public final int a;
-    public final String b;
-    public final String c;
-
-    public kg2(int i, String str, String str2) {
-        this.a = i;
-        this.b = str;
-        this.c = str2;
+public class kg2 extends jg2 {
+    public kg2() {
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof kg2)) {
-            return false;
-        }
-        kg2 kg2Var = (kg2) obj;
-        return this.a == kg2Var.a && this.b.equals(kg2Var.b) && this.c.equals(kg2Var.c);
+    @Override // defpackage.mg2
+    public void c(int i, lq0 lq0Var) {
+        this.c.setInsets(vg2.a(i), lq0Var.e());
     }
 
-    public final int hashCode() {
-        return this.c.hashCode() + in0.f(Integer.hashCode(this.a) * 31, 31, this.b);
-    }
-
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("Race(moves=");
-        sb.append(this.a);
-        sb.append(", pawn=");
-        sb.append(this.b);
-        sb.append(", target=");
-        return ow1.rr(sb, this.c, ")");
+    public kg2(xg2 xg2Var) {
+        super(xg2Var);
     }
 }

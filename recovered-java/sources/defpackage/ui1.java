@@ -1,37 +1,39 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ui1 {
-    public static final ui1 c;
-    public static final ui1 d;
-    public static final ui1 e;
-    public static final ui1 f;
-    public static final ui1 g;
-    public static final /* synthetic */ ui1[] h;
+    public final String a;
+    public final String b;
 
-    static {
-        ui1 ui1Var = new ui1("SHOW", 0);
-        c = ui1Var;
-        ui1 ui1Var2 = new ui1("BLOCKED", 1);
-        ui1 ui1Var3 = new ui1("ALREADY_SHOWN", 2);
-        d = ui1Var3;
-        ui1 ui1Var4 = new ui1("NOT_PENDING", 3);
-        e = ui1Var4;
-        ui1 ui1Var5 = new ui1("PREMIUM", 4);
-        f = ui1Var5;
-        ui1 ui1Var6 = new ui1("TRIAL", 5);
-        g = ui1Var6;
-        h = new ui1[]{ui1Var, ui1Var2, ui1Var3, ui1Var4, ui1Var5, ui1Var6};
+    public ui1(String str, String str2) {
+        int length;
+        str.getClass();
+        str2.getClass();
+        this.a = str;
+        this.b = str2;
+        if (!sv1.e1("lichess", "chesscom", "other").contains(str) || 1 > (length = e02.K(str2).toString().length()) || length >= 65) {
+            m40.qq("Failed requirement.");
+            throw null;
+        }
     }
 
-    public static ui1 valueOf(String str) {
-        return (ui1) Enum.valueOf(ui1.class, str);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof ui1)) {
+            return false;
+        }
+        ui1 ui1Var = (ui1) obj;
+        return yq0.a(this.a, ui1Var.a) && yq0.a(this.b, ui1Var.b);
     }
 
-    public static ui1[] values() {
-        return (ui1[]) h.clone();
+    public final int hashCode() {
+        return this.b.hashCode() + (this.a.hashCode() * 31);
+    }
+
+    public final String toString() {
+        return fy1.oo("PlayerName(platform=", this.a, ", name=", this.b, ")");
     }
 }

@@ -1,13 +1,32 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
-/* JADX INFO: loaded from: classes.dex */
-public final class e30 {
-    public final po0 a;
-    public final v1 b;
+import java.util.LinkedHashMap;
+import java.util.List;
 
-    public e30(po0 po0Var, v1 v1Var) {
-        this.a = po0Var;
-        this.b = v1Var;
-    }
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class e30 {
+    public Object a = new LinkedHashMap();
+
+    public abstract void a(gg2 gg2Var);
+
+    public abstract void b(gg2 gg2Var);
+
+    public abstract xg2 c(xg2 xg2Var, List list);
+
+    public abstract h11 d(gg2 gg2Var, h11 h11Var);
+
+    public abstract double e(long j, Object obj);
+
+    public abstract float f(long j, Object obj);
+
+    public abstract void g(Object obj, long j, boolean z);
+
+    public abstract void h(byte b, long j, Object obj);
+
+    public abstract void ii(Object obj, long j, double d);
+
+    public abstract void jj(Object obj, long j, float f);
+
+    public abstract boolean kk(long j, Object obj);
 }

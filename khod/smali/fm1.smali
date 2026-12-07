@@ -1,90 +1,118 @@
-.class public final synthetic Lfm1;
-.super Lrk0;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Lfk0;
+.class public final Lfm1;
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# static fields
-.field public static final jj:Lfm1;
+# instance fields
+.field public final a:Ljava/lang/String;
+
+.field public final b:J
+
+.field public final c:Ljava/lang/String;
+
+.field public final d:Ljava/lang/String;
+
+.field public final e:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 6
+.method public constructor <init>(Lorg/json/JSONObject;)V
+    .locals 2
 
     .line 1
-    new-instance v0, Lfm1;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const-string v4, "read$white(I)Z"
-
     .line 4
-    .line 5
-    const/4 v5, 0x0
+    const-string v0, "billingPeriod"
 
+    .line 5
     .line 6
-    const/4 v1, 0x1
+    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
     .line 7
-    const-class v2, Liq0;
-
     .line 8
     .line 9
-    const-string v3, "white"
+    move-result-object v0
 
     .line 10
-    .line 11
-    invoke-direct/range {v0 .. v5}, Lrk0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+    iput-object v0, p0, Lfm1;->d:Ljava/lang/String;
 
+    .line 11
     .line 12
+    const-string v0, "priceCurrencyCode"
+
     .line 13
     .line 14
-    sput-object v0, Lfm1;->jj:Lfm1;
+    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
     .line 15
     .line 16
+    .line 17
+    move-result-object v0
+
+    .line 18
+    iput-object v0, p0, Lfm1;->c:Ljava/lang/String;
+
+    .line 19
+    .line 20
+    const-string v0, "formattedPrice"
+
+    .line 21
+    .line 22
+    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object v0
+
+    .line 26
+    iput-object v0, p0, Lfm1;->a:Ljava/lang/String;
+
+    .line 27
+    .line 28
+    const-string v0, "priceAmountMicros"
+
+    .line 29
+    .line 30
+    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->optLong(Ljava/lang/String;)J
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-wide v0
+
+    .line 34
+    iput-wide v0, p0, Lfm1;->b:J
+
+    .line 35
+    .line 36
+    const-string v0, "recurrenceMode"
+
+    .line 37
+    .line 38
+    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->optInt(Ljava/lang/String;)I
+
+    .line 39
+    .line 40
+    .line 41
+    const-string v0, "billingCycleCount"
+
+    .line 42
+    .line 43
+    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->optInt(Ljava/lang/String;)I
+
+    .line 44
+    .line 45
+    .line 46
+    move-result p1
+
+    .line 47
+    iput p1, p0, Lfm1;->e:I
+
+    .line 48
+    .line 49
     return-void
-.end method
-
-
-# virtual methods
-.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 0
-
-    .line 1
-    check-cast p1, Ljava/lang/Number;
-
-    .line 2
-    .line 3
-    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    const/4 p1, 0x0
-
-    .line 8
-    invoke-static {p0, p1}, Lr80;->a2(II)Z
-
-    .line 9
-    .line 10
-    .line 11
-    move-result p0
-
-    .line 12
-    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    .line 13
-    .line 14
-    .line 15
-    move-result-object p0
-
-    .line 16
-    return-object p0
 .end method

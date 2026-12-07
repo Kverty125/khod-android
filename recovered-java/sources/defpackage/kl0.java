@@ -1,35 +1,41 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class kl0 {
-    public static final kl0 c;
-    public static final kl0 d;
-    public static final kl0 e;
-    public static final kl0 f;
-    public static final /* synthetic */ kl0[] g;
+    public final String a;
+    public final List b;
+    public final boolean c;
+    public final Integer d;
 
-    static {
-        kl0 kl0Var = new kl0("LOSS", 0);
-        c = kl0Var;
-        kl0 kl0Var2 = new kl0("MISSED", 1);
-        d = kl0Var2;
-        kl0 kl0Var3 = new kl0("BRILLIANT", 2);
-        e = kl0Var3;
-        kl0 kl0Var4 = new kl0("GREAT", 3);
-        f = kl0Var4;
-        kl0[] kl0VarArr = {kl0Var, kl0Var2, kl0Var3, kl0Var4};
-        g = kl0VarArr;
-        oy.ll(kl0VarArr);
+    public kl0(String str, List list, boolean z, Integer num) {
+        str.getClass();
+        this.a = str;
+        this.b = list;
+        this.c = z;
+        this.d = num;
     }
 
-    public static kl0 valueOf(String str) {
-        return (kl0) Enum.valueOf(kl0.class, str);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof kl0)) {
+            return false;
+        }
+        kl0 kl0Var = (kl0) obj;
+        return yq0.a(this.a, kl0Var.a) && this.b.equals(kl0Var.b) && this.c == kl0Var.c && yq0.a(this.d, kl0Var.d);
     }
 
-    public static kl0[] values() {
-        return (kl0[]) g.clone();
+    public final int hashCode() {
+        int iE = fy1.e(uj0.g(this.a.hashCode() * 31, 31, this.b), 31, this.c);
+        Integer num = this.d;
+        return iE + (num == null ? 0 : num.hashCode());
+    }
+
+    public final String toString() {
+        return "Coverage(baseFen=" + this.a + ", moves=" + this.b + ", repetitions=" + this.c + ", halfmove=" + this.d + ")";
     }
 }

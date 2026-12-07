@@ -1,50 +1,36 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class fk implements Runnable {
+public final /* synthetic */ class fk implements gk0 {
     public final /* synthetic */ byte c;
-    public final /* synthetic */ int d;
-    public final /* synthetic */ nk e;
-    public final /* synthetic */ uj0 f;
+    public final /* synthetic */ wk d;
+    public final /* synthetic */ String e;
+    public final /* synthetic */ byte[][] f;
 
-    public /* synthetic */ fk(int i, nk nkVar, uj0 uj0Var, byte b) {
+    public /* synthetic */ fk(wk wkVar, String str, byte[][] bArr, byte b) {
         this.c = b;
-        this.d = i;
-        this.e = nkVar;
-        this.f = uj0Var;
+        this.d = wkVar;
+        this.e = str;
+        this.f = bArr;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        switch (this.c) {
+    @Override // defpackage.gk0
+    public final Object a() {
+        byte b = this.c;
+        zb2 zb2Var = zb2.a;
+        byte b2 = 0;
+        byte[][] bArr = this.f;
+        String str = this.e;
+        wk wkVar = this.d;
+        switch (b) {
             case 0:
-                int i = this.d;
-                nk nkVar = this.e;
-                uj0 uj0Var = this.f;
-                if (i == nkVar.b0 && !nkVar.rr) {
-                    try {
-                        uj0Var.a();
-                    } catch (Throwable th) {
-                        nkVar.nn(th);
-                        return;
-                    }
-                    break;
-                }
+                wkVar.b.d(str, bArr[0]);
                 break;
             default:
-                int i2 = this.d;
-                nk nkVar2 = this.e;
-                uj0 uj0Var2 = this.f;
-                if (i2 == nkVar2.b0 && !nkVar2.rr) {
-                    try {
-                        uj0Var2.a();
-                    } catch (Throwable th2) {
-                        nkVar2.nn(th2);
-                    }
-                    break;
-                }
+                wkVar.c3(new fk(wkVar, str, bArr, b2));
                 break;
         }
+        return zb2Var;
     }
 }

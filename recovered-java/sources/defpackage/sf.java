@@ -1,19 +1,19 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class sf extends h12 implements fk0 {
-    @Override // defpackage.fk0
-    public final Object h(Object obj) throws Throwable {
-        sf sfVar = new sf(1, (m10) obj);
-        da2 da2Var = da2.a;
-        sfVar.kk(da2Var);
-        return da2Var;
+public final class sf extends f32 implements rk0 {
+    @Override // defpackage.rk0
+    public final Object h(Object obj) {
+        sf sfVar = new sf(1, (s10) obj);
+        zb2 zb2Var = zb2.a;
+        sfVar.kk(zb2Var);
+        return zb2Var;
     }
 
     @Override // defpackage.gd
-    public final Object kk(Object obj) throws Throwable {
-        iq0.d2(obj);
-        return da2.a;
+    public final Object kk(Object obj) {
+        jk2.h3(obj);
+        return zb2.a;
     }
 }

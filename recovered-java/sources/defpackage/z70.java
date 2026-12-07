@@ -1,39 +1,42 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class z70 {
-    public String a;
-    public int b;
+    public final boolean a;
+    public final boolean b;
+    public final int c;
 
-    public final ig1 a(String str, String str2, boolean z) {
-        str.getClass();
-        str2.getClass();
-        if (str.length() != 0) {
-            int iH = oy.h(str);
-            int iH2 = oy.h(str2);
-            if (iH2 < iH - 8 && iH2 < 20) {
-                if (!z) {
-                    return ig1.d;
-                }
-                int i = 1;
-                if (str2.equals(this.a)) {
-                    i = 1 + this.b;
-                    this.b = i;
-                } else {
-                    this.a = str2;
-                    this.b = 1;
-                }
-                if (i < 3) {
-                    return ig1.d;
-                }
-                this.a = "";
-                this.b = 0;
-                return ig1.e;
-            }
+    public z70(int i, int i2, boolean z, boolean z2) {
+        z = (i2 & 8) != 0 ? false : z;
+        z2 = (i2 & 16) != 0 ? true : z2;
+        i = (i2 & 32) != 0 ? 0 : i;
+        this.a = z;
+        this.b = z2;
+        this.c = i;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        this.a = "";
-        this.b = 0;
-        return ig1.c;
+        if (!(obj instanceof z70)) {
+            return false;
+        }
+        z70 z70Var = (z70) obj;
+        return this.a == z70Var.a && this.b == z70Var.b && this.c == z70Var.c;
+    }
+
+    public final int hashCode() {
+        return ((Integer.hashCode(this.c) + fy1.e(fy1.e(38161 * 31, 31, this.a), 31, this.b)) * 31) + 1231;
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("Tuning(kingValue=0, closeIn=true, reductions=null, simpleEval=");
+        sb.append(this.a);
+        sb.append(", captureExtension=");
+        sb.append(this.b);
+        sb.append(", aggression=");
+        return uj0.pp(sb, this.c, ", kingEndings=true)");
     }
 }

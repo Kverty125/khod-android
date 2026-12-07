@@ -1,17 +1,18 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import android.view.animation.Interpolator;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public class me2 extends le2 {
-    public me2() {
+public final class me2 implements Interpolator {
+    public final /* synthetic */ ne2 a;
+
+    public me2(ne2 ne2Var) {
+        this.a = ne2Var;
     }
 
-    @Override // defpackage.oe2
-    public void c(int i, wp0 wp0Var) {
-        this.c.setInsets(xe2.a(i), wp0Var.e());
-    }
-
-    public me2(ze2 ze2Var) {
-        super(ze2Var);
+    @Override // android.animation.TimeInterpolator
+    public final float getInterpolation(float f) {
+        return this.a.uu.getInterpolation(f);
     }
 }

@@ -13,9 +13,9 @@ import com.aero.khod.R;
 import java.lang.reflect.Method;
 import java.util.WeakHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class a5 implements dc1, c10, q21 {
+public final class a5 implements hd1, i10, i31 {
     public final /* synthetic */ byte c;
     public final /* synthetic */ m5 d;
 
@@ -24,21 +24,21 @@ public final class a5 implements dc1, c10, q21 {
         this.d = m5Var;
     }
 
-    @Override // defpackage.q21
-    public final void a(b21 b21Var, boolean z) {
+    @Override // defpackage.i31
+    public final void a(t21 t21Var, boolean z) {
         l5 l5Var;
         byte b = this.c;
         m5 m5Var = this.d;
         switch (b) {
             case 2:
-                m5Var.qq(b21Var);
+                m5Var.qq(t21Var);
                 break;
             default:
-                b21 b21VarKk = b21Var.kk();
+                t21 t21VarKk = t21Var.kk();
                 int i = 0;
-                boolean z2 = b21VarKk != b21Var;
+                boolean z2 = t21VarKk != t21Var;
                 if (z2) {
-                    b21Var = b21VarKk;
+                    t21Var = t21VarKk;
                 }
                 l5[] l5VarArr = m5Var.d0;
                 int length = l5VarArr != null ? l5VarArr.length : 0;
@@ -47,7 +47,7 @@ public final class a5 implements dc1, c10, q21 {
                         l5Var = null;
                     } else {
                         l5Var = l5VarArr[i];
-                        if (l5Var == null || l5Var.h != b21Var) {
+                        if (l5Var == null || l5Var.h != t21Var) {
                             i++;
                         }
                     }
@@ -56,7 +56,7 @@ public final class a5 implements dc1, c10, q21 {
                     if (!z2) {
                         m5Var.rr(l5Var, z);
                     } else {
-                        m5Var.pp(l5Var.a, l5Var, b21VarKk);
+                        m5Var.pp(l5Var.a, l5Var, t21VarKk);
                         m5Var.rr(l5Var, true);
                     }
                 }
@@ -64,19 +64,19 @@ public final class a5 implements dc1, c10, q21 {
         }
     }
 
-    @Override // defpackage.dc1
-    public final ze2 e(View view, ze2 ze2Var) {
+    @Override // defpackage.hd1
+    public final xg2 e(View view, xg2 xg2Var) {
         int i;
         boolean z;
-        oe2 le2Var;
+        mg2 jg2Var;
         int iB;
         int iC;
         boolean z2;
-        ze2 ze2VarB = ze2Var;
-        int iD = ze2VarB.d();
+        xg2 xg2VarB = xg2Var;
+        int iD = xg2VarB.d();
         m5 m5Var = this.d;
         Context context = m5Var.mm;
-        int iD2 = ze2VarB.d();
+        int iD2 = xg2VarB.d();
         ActionBarContextView actionBarContextView = m5Var.ww;
         if (actionBarContextView == null || !(actionBarContextView.getLayoutParams() instanceof ViewGroup.MarginLayoutParams)) {
             i = 0;
@@ -91,24 +91,24 @@ public final class a5 implements dc1, c10, q21 {
                 }
                 Rect rect = m5Var.h1;
                 Rect rect2 = m5Var.h2;
-                rect.set(ze2VarB.b(), ze2VarB.d(), ze2VarB.c(), ze2VarB.a());
+                rect.set(xg2VarB.b(), xg2VarB.d(), xg2VarB.c(), xg2VarB.a());
                 ViewGroup viewGroup = m5Var.a1;
                 if (Build.VERSION.SDK_INT >= 29) {
-                    boolean z4 = ld2.a;
-                    jd2.a(viewGroup, rect, rect2);
+                    boolean z4 = ff2.a;
+                    ef2.a(viewGroup, rect, rect2);
                 } else {
-                    if (!ld2.a) {
-                        ld2.a = true;
+                    if (!ff2.a) {
+                        ff2.a = true;
                         try {
                             Method declaredMethod = View.class.getDeclaredMethod("computeFitSystemWindows", Rect.class, Rect.class);
-                            ld2.b = declaredMethod;
+                            ff2.b = declaredMethod;
                             if (!declaredMethod.isAccessible()) {
-                                ld2.b.setAccessible(true);
+                                ff2.b.setAccessible(true);
                             }
                         } catch (NoSuchMethodException unused) {
                         }
                     }
-                    Method method = ld2.b;
+                    Method method = ff2.b;
                     if (method != null) {
                         try {
                             method.invoke(viewGroup, rect, rect2);
@@ -120,14 +120,14 @@ public final class a5 implements dc1, c10, q21 {
                 int i3 = rect.left;
                 int i4 = rect.right;
                 ViewGroup viewGroup2 = m5Var.a1;
-                WeakHashMap weakHashMap = qc2.a;
-                ze2 ze2VarA = jc2.a(viewGroup2);
-                if (ze2VarA == null) {
+                WeakHashMap weakHashMap = le2.a;
+                xg2 xg2VarA = ee2.a(viewGroup2);
+                if (xg2VarA == null) {
                     iC = 0;
                     iB = 0;
                 } else {
-                    iB = ze2VarA.b();
-                    iC = ze2VarA.c();
+                    iB = xg2VarA.b();
+                    iC = xg2VarA.c();
                 }
                 if (marginLayoutParams.topMargin == i2 && marginLayoutParams.leftMargin == i3 && marginLayoutParams.rightMargin == i4) {
                     z2 = false;
@@ -189,31 +189,31 @@ public final class a5 implements dc1, c10, q21 {
             view6.setVisibility(z ? i : 8);
         }
         if (iD != iD2) {
-            int iB2 = ze2VarB.b();
-            int iC2 = ze2VarB.c();
-            int iA = ze2VarB.a();
+            int iB2 = xg2VarB.b();
+            int iC2 = xg2VarB.c();
+            int iA = xg2VarB.a();
             int i7 = Build.VERSION.SDK_INT;
             if (i7 >= 34) {
-                le2Var = new ne2(ze2VarB);
+                jg2Var = new lg2(xg2VarB);
             } else if (i7 >= 30) {
-                le2Var = new me2(ze2VarB);
+                jg2Var = new kg2(xg2VarB);
             } else {
-                le2Var = i7 >= 29 ? new le2(ze2VarB) : new je2(ze2VarB);
+                jg2Var = i7 >= 29 ? new jg2(xg2VarB) : new hg2(xg2VarB);
             }
-            le2Var.g(wp0.c(iB2, iD2, iC2, iA));
-            ze2VarB = le2Var.b();
+            jg2Var.g(lq0.c(iB2, iD2, iC2, iA));
+            xg2VarB = jg2Var.b();
         }
-        WeakHashMap weakHashMap2 = qc2.a;
-        WindowInsets windowInsetsF = ze2VarB.f();
+        WeakHashMap weakHashMap2 = le2.a;
+        WindowInsets windowInsetsF = xg2VarB.f();
         if (windowInsetsF == null) {
-            return ze2VarB;
+            return xg2VarB;
         }
-        WindowInsets windowInsetsB = gc2.b(view, windowInsetsF);
-        return !windowInsetsB.equals(windowInsetsF) ? ze2.g(windowInsetsB, view) : ze2VarB;
+        WindowInsets windowInsetsB = be2.b(view, windowInsetsF);
+        return !windowInsetsB.equals(windowInsetsF) ? xg2.g(windowInsetsB, view) : xg2VarB;
     }
 
-    @Override // defpackage.q21
-    public final boolean mm(b21 b21Var) {
+    @Override // defpackage.i31
+    public final boolean mm(t21 t21Var) {
         Window.Callback callback;
         byte b = this.c;
         m5 m5Var = this.d;
@@ -221,12 +221,12 @@ public final class a5 implements dc1, c10, q21 {
             case 2:
                 Window.Callback callback2 = m5Var.nn.getCallback();
                 if (callback2 != null) {
-                    callback2.onMenuOpened(108, b21Var);
+                    callback2.onMenuOpened(108, t21Var);
                 }
                 break;
             default:
-                if (b21Var == b21Var.kk() && m5Var.b2 && (callback = m5Var.nn.getCallback()) != null && !m5Var.e1) {
-                    callback.onMenuOpened(108, b21Var);
+                if (t21Var == t21Var.kk() && m5Var.b2 && (callback = m5Var.nn.getCallback()) != null && !m5Var.e1) {
+                    callback.onMenuOpened(108, t21Var);
                 }
                 break;
         }

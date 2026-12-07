@@ -14,15 +14,15 @@ import androidx.appcompat.widget.ActionMenuView;
 import com.aero.khod.R;
 import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class i implements r21 {
+public final class i implements j31 {
     public final Context c;
     public Context d;
-    public b21 e;
+    public t21 e;
     public final LayoutInflater f;
-    public q21 g;
-    public t21 jj;
+    public i31 g;
+    public l31 jj;
     public as kk;
     public Drawable ll;
     public boolean mm;
@@ -34,7 +34,7 @@ public final class i implements r21 {
     public boolean ss;
     public in uu;
     public in vv;
-    public an2 ww;
+    public zo2 ww;
     public of xx;
     public final int h = R.layout.abc_action_menu_layout;
     public final int ii = R.layout.abc_action_menu_item_layout;
@@ -46,26 +46,26 @@ public final class i implements r21 {
         this.f = LayoutInflater.from(context);
     }
 
-    @Override // defpackage.r21
-    public final void a(b21 b21Var, boolean z) {
+    @Override // defpackage.j31
+    public final void a(t21 t21Var, boolean z) {
         d();
         in inVar = this.vv;
         if (inVar != null && inVar.b()) {
             inVar.jj.dismiss();
         }
-        q21 q21Var = this.g;
-        if (q21Var != null) {
-            q21Var.a(b21Var, z);
+        i31 i31Var = this.g;
+        if (i31Var != null) {
+            i31Var.a(t21Var, z);
         }
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    public final View b(e21 e21Var, View view, ViewGroup viewGroup) {
-        View actionView = e21Var.getActionView();
-        if (actionView == null || e21Var.e()) {
-            s21 s21Var = view instanceof s21 ? (s21) view : (s21) this.f.inflate(this.ii, viewGroup, false);
-            s21Var.a(e21Var);
-            ActionMenuItemView actionMenuItemView = (ActionMenuItemView) s21Var;
+    public final View b(w21 w21Var, View view, ViewGroup viewGroup) {
+        View actionView = w21Var.getActionView();
+        if (actionView == null || w21Var.e()) {
+            k31 k31Var = view instanceof k31 ? (k31) view : (k31) this.f.inflate(this.ii, viewGroup, false);
+            k31Var.a(w21Var);
+            ActionMenuItemView actionMenuItemView = (ActionMenuItemView) k31Var;
             actionMenuItemView.setItemInvoker((ActionMenuView) this.jj);
             of ofVar = this.xx;
             if (ofVar == null) {
@@ -73,9 +73,9 @@ public final class i implements r21 {
                 this.xx = ofVar;
             }
             actionMenuItemView.setPopupCallback(ofVar);
-            actionView = (View) s21Var;
+            actionView = (View) k31Var;
         }
-        actionView.setVisibility(e21Var.a2 ? 8 : 0);
+        actionView.setVisibility(w21Var.a2 ? 8 : 0);
         ViewGroup.LayoutParams layoutParams = actionView.getLayoutParams();
         ((ActionMenuView) viewGroup).getClass();
         if (!(layoutParams instanceof k)) {
@@ -84,16 +84,16 @@ public final class i implements r21 {
         return actionView;
     }
 
-    @Override // defpackage.r21
-    public final boolean c(e21 e21Var) {
+    @Override // defpackage.j31
+    public final boolean c(w21 w21Var) {
         return false;
     }
 
     public final boolean d() {
         Object obj;
-        an2 an2Var = this.ww;
-        if (an2Var != null && (obj = this.jj) != null) {
-            ((View) obj).removeCallbacks(an2Var);
+        zo2 zo2Var = this.ww;
+        if (zo2Var != null && (obj = this.jj) != null) {
+            ((View) obj).removeCallbacks(zo2Var);
             this.ww = null;
             return true;
         }
@@ -107,37 +107,37 @@ public final class i implements r21 {
         return true;
     }
 
-    @Override // defpackage.r21
-    public final void e(q21 q21Var) {
+    @Override // defpackage.j31
+    public final void e(i31 i31Var) {
         throw null;
     }
 
-    @Override // defpackage.r21
-    public final boolean f(e21 e21Var) {
+    @Override // defpackage.j31
+    public final boolean f(w21 w21Var) {
         return false;
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    @Override // defpackage.r21
+    @Override // defpackage.j31
     public final void g() {
         int i;
         ViewGroup viewGroup = (ViewGroup) this.jj;
         ArrayList arrayList = null;
         boolean z = false;
         if (viewGroup != null) {
-            b21 b21Var = this.e;
-            if (b21Var != null) {
-                b21Var.ii();
+            t21 t21Var = this.e;
+            if (t21Var != null) {
+                t21Var.ii();
                 ArrayList arrayListLl = this.e.ll();
                 int size = arrayListLl.size();
                 i = 0;
                 for (int i2 = 0; i2 < size; i2++) {
-                    e21 e21Var = (e21) arrayListLl.get(i2);
-                    if ((e21Var.xx & 32) == 32) {
+                    w21 w21Var = (w21) arrayListLl.get(i2);
+                    if ((w21Var.xx & 32) == 32) {
                         View childAt = viewGroup.getChildAt(i);
-                        e21 itemData = childAt instanceof s21 ? ((s21) childAt).getItemData() : null;
-                        View viewB = b(e21Var, childAt, viewGroup);
-                        if (e21Var != itemData) {
+                        w21 itemData = childAt instanceof k31 ? ((k31) childAt).getItemData() : null;
+                        View viewB = b(w21Var, childAt, viewGroup);
+                        if (w21Var != itemData) {
                             viewB.setPressed(false);
                             viewB.jumpDrawablesToCurrentState();
                         }
@@ -163,24 +163,24 @@ public final class i implements r21 {
             }
         }
         ((View) this.jj).requestLayout();
-        b21 b21Var2 = this.e;
-        if (b21Var2 != null) {
-            b21Var2.ii();
-            ArrayList arrayList2 = b21Var2.ii;
+        t21 t21Var2 = this.e;
+        if (t21Var2 != null) {
+            t21Var2.ii();
+            ArrayList arrayList2 = t21Var2.ii;
             int size2 = arrayList2.size();
             for (int i3 = 0; i3 < size2; i3++) {
-                f21 f21Var = ((e21) arrayList2.get(i3)).a0;
+                x21 x21Var = ((w21) arrayList2.get(i3)).a0;
             }
         }
-        b21 b21Var3 = this.e;
-        if (b21Var3 != null) {
-            b21Var3.ii();
-            arrayList = b21Var3.jj;
+        t21 t21Var3 = this.e;
+        if (t21Var3 != null) {
+            t21Var3.ii();
+            arrayList = t21Var3.jj;
         }
         if (this.nn && arrayList != null) {
             int size3 = arrayList.size();
             if (size3 == 1) {
-                z = !((e21) arrayList.get(0)).a2;
+                z = !((w21) arrayList.get(0)).a2;
             } else if (size3 > 0) {
                 z = true;
             }
@@ -218,11 +218,11 @@ public final class i implements r21 {
         return inVar != null && inVar.b();
     }
 
-    @Override // defpackage.r21
-    public final void ii(Context context, b21 b21Var) {
+    @Override // defpackage.j31
+    public final void ii(Context context, t21 t21Var) {
         this.d = context;
         LayoutInflater.from(context);
-        this.e = b21Var;
+        this.e = t21Var;
         Resources resources = context.getResources();
         if (!this.oo) {
             this.nn = true;
@@ -261,19 +261,19 @@ public final class i implements r21 {
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    @Override // defpackage.r21
-    public final boolean jj(i02 i02Var) {
+    @Override // defpackage.j31
+    public final boolean jj(g22 g22Var) {
         boolean z;
-        if (i02Var.hasVisibleItems()) {
-            i02 i02Var2 = i02Var;
+        if (g22Var.hasVisibleItems()) {
+            g22 g22Var2 = g22Var;
             while (true) {
-                b21 b21Var = i02Var2.zz;
-                if (b21Var == this.e) {
+                t21 t21Var = g22Var2.zz;
+                if (t21Var == this.e) {
                     break;
                 }
-                i02Var2 = (i02) b21Var;
+                g22Var2 = (g22) t21Var;
             }
-            e21 e21Var = i02Var2.a0;
+            w21 w21Var = g22Var2.a0;
             ViewGroup viewGroup = (ViewGroup) this.jj;
             View view = null;
             view = null;
@@ -281,45 +281,45 @@ public final class i implements r21 {
                 int childCount = viewGroup.getChildCount();
                 for (int i = 0; i < childCount; i++) {
                     View childAt = viewGroup.getChildAt(i);
-                    if ((childAt instanceof s21) && ((s21) childAt).getItemData() == e21Var) {
+                    if ((childAt instanceof k31) && ((k31) childAt).getItemData() == w21Var) {
                         view = childAt;
                         break;
                     }
                 }
             }
             if (view != null) {
-                int size = i02Var.f.size();
+                int size = g22Var.f.size();
                 int i2 = 0;
                 while (true) {
                     if (i2 >= size) {
                         z = false;
                         break;
                     }
-                    MenuItem item = i02Var.getItem(i2);
+                    MenuItem item = g22Var.getItem(i2);
                     if (item.isVisible() && item.getIcon() != null) {
                         z = true;
                         break;
                     }
                     i2++;
                 }
-                in inVar = new in(this, this.d, i02Var, view);
+                in inVar = new in(this, this.d, g22Var, view);
                 this.vv = inVar;
                 inVar.h = z;
-                j21 j21Var = inVar.jj;
-                if (j21Var != null) {
-                    j21Var.oo(z);
+                b31 b31Var = inVar.jj;
+                if (b31Var != null) {
+                    b31Var.oo(z);
                 }
                 in inVar2 = this.vv;
                 if (!inVar2.b()) {
                     if (inVar2.f == null) {
-                        e40.f("MenuPopupHelper cannot be used without an anchor");
+                        m40.f("MenuPopupHelper cannot be used without an anchor");
                         return false;
                     }
                     inVar2.d(0, 0, false, false);
                 }
-                q21 q21Var = this.g;
-                if (q21Var != null) {
-                    q21Var.mm(i02Var);
+                i31 i31Var = this.g;
+                if (i31Var != null) {
+                    i31Var.mm(g22Var);
                 }
                 return true;
             }
@@ -327,17 +327,17 @@ public final class i implements r21 {
         return false;
     }
 
-    @Override // defpackage.r21
+    @Override // defpackage.j31
     public final boolean kk() {
         ArrayList arrayListLl;
         int size;
         int i;
         boolean z;
         boolean z2;
-        b21 b21Var = this.e;
+        t21 t21Var = this.e;
         View view = null;
-        if (b21Var != null) {
-            arrayListLl = b21Var.ll();
+        if (t21Var != null) {
+            arrayListLl = t21Var.ll();
             size = arrayListLl.size();
         } else {
             arrayListLl = null;
@@ -356,8 +356,8 @@ public final class i implements r21 {
             if (i4 >= size) {
                 break;
             }
-            e21 e21Var = (e21) arrayListLl.get(i4);
-            int i7 = e21Var.yy;
+            w21 w21Var = (w21) arrayListLl.get(i4);
+            int i7 = w21Var.yy;
             if ((i7 & 2) == 2) {
                 i5++;
             } else if ((i7 & 1) == 1) {
@@ -365,7 +365,7 @@ public final class i implements r21 {
             } else {
                 z3 = true;
             }
-            if (this.ss && e21Var.a2) {
+            if (this.ss && w21Var.a2) {
                 i2 = 0;
             }
             i4++;
@@ -379,12 +379,12 @@ public final class i implements r21 {
         int i9 = 0;
         int i10 = 0;
         while (i9 < size) {
-            e21 e21Var2 = (e21) arrayListLl.get(i9);
-            int i11 = e21Var2.yy;
+            w21 w21Var2 = (w21) arrayListLl.get(i9);
+            int i11 = w21Var2.yy;
             boolean z4 = (i11 & 2) == i ? z : false;
-            int i12 = e21Var2.b;
+            int i12 = w21Var2.b;
             if (z4) {
-                View viewB = b(e21Var2, view, viewGroup);
+                View viewB = b(w21Var2, view, viewGroup);
                 viewB.measure(0, 0);
                 int measuredWidth = viewB.getMeasuredWidth();
                 i3 -= measuredWidth;
@@ -394,13 +394,13 @@ public final class i implements r21 {
                 if (i12 != 0) {
                     sparseBooleanArray.put(i12, z);
                 }
-                e21Var2.f(z);
+                w21Var2.f(z);
                 z2 = z;
             } else if ((i11 & 1) == z) {
                 boolean z5 = sparseBooleanArray.get(i12);
                 boolean z6 = ((i8 > 0 || z5) && i3 > 0) ? z : false;
                 if (z6) {
-                    View viewB2 = b(e21Var2, view, viewGroup);
+                    View viewB2 = b(w21Var2, view, viewGroup);
                     viewB2.measure(0, 0);
                     int measuredWidth2 = viewB2.getMeasuredWidth();
                     i3 -= measuredWidth2;
@@ -415,12 +415,12 @@ public final class i implements r21 {
                     sparseBooleanArray.put(i12, false);
                     int i13 = 0;
                     while (i13 < i9) {
-                        e21 e21Var3 = (e21) arrayListLl.get(i13);
-                        if (e21Var3.b == i12) {
-                            if ((e21Var3.xx & 32) == 32) {
+                        w21 w21Var3 = (w21) arrayListLl.get(i13);
+                        if (w21Var3.b == i12) {
+                            if ((w21Var3.xx & 32) == 32) {
                                 i8++;
                             }
-                            e21Var3.f(false);
+                            w21Var3.f(false);
                         }
                         i13++;
                         z = z;
@@ -430,10 +430,10 @@ public final class i implements r21 {
                 if (z6) {
                     i8--;
                 }
-                e21Var2.f(z6);
+                w21Var2.f(z6);
             } else {
                 z2 = z;
-                e21Var2.f(false);
+                w21Var2.f(false);
             }
             i9++;
             z = z2;
@@ -444,14 +444,14 @@ public final class i implements r21 {
     }
 
     public final boolean ll() {
-        b21 b21Var;
+        t21 t21Var;
         boolean z = false;
-        if (this.nn && !h() && (b21Var = this.e) != null && this.jj != null && this.ww == null) {
-            b21Var.ii();
-            if (!b21Var.jj.isEmpty()) {
-                an2 an2Var = new an2(this, new in(this, this.d, this.e, this.kk), (byte) 1, z);
-                this.ww = an2Var;
-                ((View) this.jj).post(an2Var);
+        if (this.nn && !h() && (t21Var = this.e) != null && this.jj != null && this.ww == null) {
+            t21Var.ii();
+            if (!t21Var.jj.isEmpty()) {
+                zo2 zo2Var = new zo2(this, new in(this, this.d, this.e, this.kk), (byte) 1, z);
+                this.ww = zo2Var;
+                ((View) this.jj).post(zo2Var);
                 return true;
             }
         }

@@ -1,14 +1,14 @@
 .class public final Lqb;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final a:Lvq2;
+.field public final a:Lus2;
 
 
 # direct methods
-.method public constructor <init>(Lvq2;)V
+.method public constructor <init>(Lus2;)V
     .locals 0
 
     .line 1
@@ -17,7 +17,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lqb;->a:Lvq2;
+    iput-object p1, p0, Lqb;->a:Lus2;
 
     .line 5
     .line 6
@@ -46,15 +46,15 @@
 
     .line 8
     .line 9
-    iget-object p0, p0, Lqb;->a:Lvq2;
+    iget-object p0, p0, Lqb;->a:Lus2;
 
     .line 10
     .line 11
-    iget-object p1, p1, Lqb;->a:Lvq2;
+    iget-object p1, p1, Lqb;->a:Lus2;
 
     .line 12
     .line 13
-    invoke-virtual {p0, p1}, Loo2;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {p0, p1}, Lnq2;->equals(Ljava/lang/Object;)Z
 
     .line 14
     .line 15
@@ -66,7 +66,7 @@
 
     .line 18
     .line 19
-    sget-object p0, Lzj1;->c:Lzj1;
+    sget-object p0, Lol1;->c:Lol1;
 
     .line 20
     .line 21
@@ -109,11 +109,11 @@
 
     .line 5
     .line 6
-    iget-object p0, p0, Lqb;->a:Lvq2;
+    iget-object p0, p0, Lqb;->a:Lus2;
 
     .line 7
     .line 8
-    invoke-virtual {p0}, Loo2;->hashCode()I
+    invoke-virtual {p0}, Lnq2;->hashCode()I
 
     .line 9
     .line 10
@@ -127,7 +127,7 @@
     mul-int/2addr v1, v0
 
     .line 14
-    sget-object p0, Lzj1;->c:Lzj1;
+    sget-object p0, Lol1;->c:Lol1;
 
     .line 15
     .line 16
@@ -162,7 +162,7 @@
     .line 6
     .line 7
     .line 8
-    iget-object p0, p0, Lqb;->a:Lvq2;
+    iget-object p0, p0, Lqb;->a:Lus2;
 
     .line 9
     .line 10
@@ -180,7 +180,7 @@
     .line 16
     .line 17
     .line 18
-    sget-object p0, Lzj1;->c:Lzj1;
+    sget-object p0, Lol1;->c:Lol1;
 
     .line 19
     .line 20

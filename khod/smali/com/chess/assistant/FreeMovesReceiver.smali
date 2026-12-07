@@ -1,6 +1,6 @@
 .class public final Lcom/chess/assistant/FreeMovesReceiver;
 .super Landroid/content/BroadcastReceiver;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # direct methods
@@ -32,16 +32,16 @@
     .line 5
     .line 6
     .line 7
-    new-instance p0, Lj02;
+    new-instance p0, Lh22;
 
     .line 8
     .line 9
-    invoke-direct {p0, p1}, Lj02;-><init>(Landroid/content/Context;)V
+    invoke-direct {p0, p1}, Lh22;-><init>(Landroid/content/Context;)V
 
     .line 10
     .line 11
     .line 12
-    invoke-virtual {p0}, Lj02;->d()Z
+    invoke-virtual {p0}, Lh22;->e()Z
 
     .line 13
     .line 14
@@ -53,7 +53,7 @@
 
     .line 17
     .line 18
-    invoke-static {p1}, Lfn0;->b2(Landroid/content/Context;)Z
+    invoke-static {p1}, Lrn0;->b1(Landroid/content/Context;)Z
 
     .line 19
     .line 20
@@ -150,7 +150,7 @@
     move-result-object p0
 
     .line 66
-    new-instance p2, Lo71;
+    new-instance p2, Lp81;
 
     .line 67
     .line 68
@@ -158,7 +158,7 @@
 
     .line 69
     .line 70
-    invoke-direct {p2, p1, v2}, Lo71;-><init>(Landroid/content/Context;Ljava/lang/String;)V
+    invoke-direct {p2, p1, v2}, Lp81;-><init>(Landroid/content/Context;Ljava/lang/String;)V
 
     .line 71
     .line 72
@@ -168,7 +168,7 @@
     .line 74
     .line 75
     .line 76
-    iget-object v3, p2, Lo71;->tt:Landroid/app/Notification;
+    iget-object v3, p2, Lp81;->tt:Landroid/app/Notification;
 
     .line 77
     .line 78
@@ -176,7 +176,7 @@
 
     .line 79
     .line 80
-    invoke-static {p1}, Lfn0;->a1(Landroid/content/Context;)I
+    invoke-static {p1}, Lrn0;->a0(Landroid/content/Context;)I
 
     .line 81
     .line 82
@@ -200,7 +200,7 @@
     move-result-object v2
 
     .line 92
-    const v3, 0x7f12040f
+    const v3, 0x7f120421
 
     .line 93
     .line 94
@@ -213,7 +213,7 @@
     move-result-object v2
 
     .line 99
-    invoke-static {v2}, Lo71;->b(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+    invoke-static {v2}, Lp81;->c(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
 
     .line 100
     .line 101
@@ -221,11 +221,11 @@
     move-result-object v2
 
     .line 103
-    iput-object v2, p2, Lo71;->e:Ljava/lang/CharSequence;
+    iput-object v2, p2, Lp81;->e:Ljava/lang/CharSequence;
 
     .line 104
     .line 105
-    const v2, 0x7f12040e
+    const v2, 0x7f120420
 
     .line 106
     .line 107
@@ -238,7 +238,7 @@
     move-result-object v2
 
     .line 112
-    invoke-static {v2}, Lo71;->b(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+    invoke-static {v2}, Lp81;->c(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
 
     .line 113
     .line 114
@@ -246,11 +246,11 @@
     move-result-object v2
 
     .line 116
-    iput-object v2, p2, Lo71;->f:Ljava/lang/CharSequence;
+    iput-object v2, p2, Lp81;->f:Ljava/lang/CharSequence;
 
     .line 117
     .line 118
-    iput-object p0, p2, Lo71;->g:Landroid/app/PendingIntent;
+    iput-object p0, p2, Lp81;->g:Landroid/app/PendingIntent;
 
     .line 119
     .line 120
@@ -258,12 +258,12 @@
 
     .line 121
     .line 122
-    invoke-virtual {p2, p0}, Lo71;->c(I)V
+    invoke-virtual {p2, p0}, Lp81;->d(I)V
 
     .line 123
     .line 124
     .line 125
-    invoke-virtual {p2}, Lo71;->a()Landroid/app/Notification;
+    invoke-virtual {p2}, Lp81;->b()Landroid/app/Notification;
 
     .line 126
     .line 127
@@ -301,11 +301,11 @@
     .line 142
     .line 143
     :catchall_0
-    sget-object p0, Lj52;->ii:Lqr1;
+    sget-object p0, Lg72;->ii:Lgt1;
 
     .line 144
     .line 145
-    invoke-virtual {p0, p1}, Lqr1;->c(Landroid/content/Context;)Lj52;
+    invoke-virtual {p0, p1}, Lgt1;->c(Landroid/content/Context;)Lg72;
 
     .line 146
     .line 147
@@ -316,16 +316,16 @@
     const/4 p1, 0x0
 
     .line 150
-    new-array p1, p1, [Lnf1;
+    new-array p1, p1, [Lyg1;
 
     .line 151
     .line 152
-    invoke-virtual {p0, v0, p1}, Lj52;->c(Ljava/lang/String;[Lnf1;)V
+    invoke-virtual {p0, v0, p1}, Lg72;->d(Ljava/lang/String;[Lyg1;)V
 
     .line 153
     .line 154
     .line 155
-    invoke-virtual {p0}, Lj52;->a()V
+    invoke-virtual {p0}, Lg72;->b()V
 
     .line 156
     .line 157

@@ -1,24 +1,32 @@
 package defpackage;
 
-import java.util.Iterator;
-import java.util.concurrent.atomic.AtomicReference;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class n00 implements ot1 {
-    public final AtomicReference a;
+public final class n00 extends yq0 {
+    public final int f;
+    public final zd g;
 
-    public n00(ot1 ot1Var) {
-        this.a = new AtomicReference(ot1Var);
+    public n00(int i, zd zdVar) {
+        this.f = i;
+        this.g = zdVar;
     }
 
-    @Override // defpackage.ot1
-    public final Iterator iterator() {
-        ot1 ot1Var = (ot1) this.a.getAndSet(null);
-        if (ot1Var != null) {
-            return ot1Var.iterator();
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        e40.f("This sequence can be consumed only once.");
-        return null;
+        if (!(obj instanceof n00)) {
+            return false;
+        }
+        n00 n00Var = (n00) obj;
+        return this.f == n00Var.f && this.g == n00Var.g;
+    }
+
+    public final int hashCode() {
+        return this.g.hashCode() + (Integer.hashCode(this.f) * 31);
+    }
+
+    public final String toString() {
+        return "Mate(moves=" + this.f + ", side=" + this.g + ")";
     }
 }

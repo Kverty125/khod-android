@@ -3,23 +3,23 @@ package defpackage;
 import android.util.Base64;
 import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class bc {
     public final String a;
     public final byte[] b;
-    public final zj1 c;
+    public final ol1 c;
 
-    public bc(String str, byte[] bArr, zj1 zj1Var) {
+    public bc(String str, byte[] bArr, ol1 ol1Var) {
         this.a = str;
         this.b = bArr;
-        this.c = zj1Var;
+        this.c = ol1Var;
     }
 
-    public static rf2 a() {
-        rf2 rf2Var = new rf2((byte) 4, false);
-        rf2Var.f = zj1.c;
-        return rf2Var;
+    public static ph2 a() {
+        ph2 ph2Var = new ph2((byte) 4, false);
+        ph2Var.f = ol1.c;
+        return ph2Var;
     }
 
     public final boolean equals(Object obj) {
@@ -47,6 +47,6 @@ public final class bc {
         sb.append(", ");
         sb.append(this.c);
         sb.append(", ");
-        return ow1.rr(sb, strEncodeToString, ")");
+        return fy1.pp(sb, strEncodeToString, ")");
     }
 }

@@ -1,115 +1,106 @@
 package defpackage;
 
-import android.content.Context;
-import android.content.Intent;
-import android.content.pm.PackageManager;
-import android.content.pm.Signature;
-import android.os.Build;
-import android.os.Bundle;
-import android.util.Base64;
-import android.util.Log;
-import java.security.MessageDigest;
-import java.security.NoSuchAlgorithmException;
-import java.util.HashMap;
-import java.util.Map;
+import sun.misc.Unsafe;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class sr2 {
-    public static final on e = new on("AppUpdateService", (byte) 8);
-    public static final Intent f = new Intent("com.google.android.play.core.install.BIND_UPDATE_SERVICE").setPackage("com.android.vending");
-    public final ds2 a;
-    public final String b;
-    public final Context c;
-    public final wr2 d;
+public final class sr2 extends e30 {
+    public final /* synthetic */ byte b;
 
-    public sr2(Context context, wr2 wr2Var) {
-        String strEncodeToString;
-        this.b = context.getPackageName();
-        this.c = context;
-        this.d = wr2Var;
-        on onVar = kk2.a;
-        try {
-            if (context.getPackageManager().getApplicationInfo("com.android.vending", 0).enabled) {
-                Signature[] signatureArr = context.getPackageManager().getPackageInfo("com.android.vending", 64).signatures;
-                if (signatureArr == null || (signatureArr.length) == 0) {
-                    on onVar2 = kk2.a;
-                    Object[] objArr = new Object[0];
-                    onVar2.getClass();
-                    if (Log.isLoggable("PlayCore", 5)) {
-                        on.jj(onVar2.d, "Phonesky package is not signed -- possibly self-built package. Could not verify.", objArr);
-                        return;
-                    }
-                    return;
+    public sr2(Unsafe unsafe, byte b) {
+        this.b = b;
+        this.a = unsafe;
+    }
+
+    @Override // defpackage.e30
+    public final double e(long j, Object obj) {
+        switch (this.b) {
+            case 0:
+                break;
+        }
+        return Double.longBitsToDouble(((Unsafe) this.a).getLong(obj, j));
+    }
+
+    @Override // defpackage.e30
+    public final float f(long j, Object obj) {
+        switch (this.b) {
+            case 0:
+                break;
+        }
+        return Float.intBitsToFloat(((Unsafe) this.a).getInt(obj, j));
+    }
+
+    @Override // defpackage.e30
+    public final void g(Object obj, long j, boolean z) {
+        switch (this.b) {
+            case 0:
+                if (!tr2.g) {
+                    tr2.d(z ? (byte) 1 : (byte) 0, j, obj);
+                } else {
+                    tr2.c(z ? (byte) 1 : (byte) 0, j, obj);
                 }
-                for (Signature signature : signatureArr) {
-                    byte[] byteArray = signature.toByteArray();
-                    try {
-                        MessageDigest messageDigest = MessageDigest.getInstance("SHA-256");
-                        messageDigest.update(byteArray);
-                        strEncodeToString = Base64.encodeToString(messageDigest.digest(), 11);
-                    } catch (NoSuchAlgorithmException unused) {
-                        strEncodeToString = "";
-                    }
-                    if (!"8P1sW0EPJcslw7UzRsiXL64w-O50Ed-RBICtay1g24M".equals(strEncodeToString)) {
-                        String str = Build.TAGS;
-                        if ((!str.contains("dev-keys") && !str.contains("test-keys")) || !"GXWy8XF3vIml3_MfnmSmyuKBpT3B0dWbHRR_4cgq-gA".equals(strEncodeToString)) {
-                        }
-                    }
-                    Context applicationContext = context.getApplicationContext();
-                    this.a = new ds2(applicationContext != null ? applicationContext : context, e, f);
-                    return;
+                break;
+            default:
+                if (!tr2.g) {
+                    tr2.d(z ? (byte) 1 : (byte) 0, j, obj);
+                } else {
+                    tr2.c(z ? (byte) 1 : (byte) 0, j, obj);
                 }
-            }
-        } catch (PackageManager.NameNotFoundException unused2) {
+                break;
         }
     }
 
-    public static Bundle a(sr2 sr2Var, String str) {
-        Integer numValueOf;
-        Bundle bundle = new Bundle();
-        bundle.putAll(b());
-        bundle.putString("package.name", str);
-        try {
-            numValueOf = Integer.valueOf(sr2Var.c.getPackageManager().getPackageInfo(sr2Var.c.getPackageName(), 0).versionCode);
-        } catch (PackageManager.NameNotFoundException unused) {
-            Object[] objArr = new Object[0];
-            on onVar = e;
-            onVar.getClass();
-            if (Log.isLoggable("PlayCore", 6)) {
-                Log.e("PlayCore", on.jj(onVar.d, "The current version of the app could not be retrieved", objArr));
-            }
-            numValueOf = null;
+    @Override // defpackage.e30
+    public final void h(byte b, long j, Object obj) {
+        switch (this.b) {
+            case 0:
+                if (!tr2.g) {
+                    tr2.d(b, j, obj);
+                } else {
+                    tr2.c(b, j, obj);
+                }
+                break;
+            default:
+                if (!tr2.g) {
+                    tr2.d(b, j, obj);
+                } else {
+                    tr2.c(b, j, obj);
+                }
+                break;
         }
-        if (numValueOf != null) {
-            bundle.putInt("app.version.code", numValueOf.intValue());
-        }
-        return bundle;
     }
 
-    public static Bundle b() {
-        Map map;
-        Bundle bundle = new Bundle();
-        Bundle bundle2 = new Bundle();
-        HashMap map2 = pp2.a;
-        synchronized (pp2.class) {
-            HashMap map3 = pp2.a;
-            if (!map3.containsKey("app_update")) {
-                HashMap map4 = new HashMap();
-                map4.put("java", 11004);
-                map3.put("app_update", map4);
-            }
-            map = (Map) map3.get("app_update");
+    @Override // defpackage.e30
+    public final void ii(Object obj, long j, double d) {
+        switch (this.b) {
+            case 0:
+                ((Unsafe) this.a).putLong(obj, j, Double.doubleToLongBits(d));
+                break;
+            default:
+                ((Unsafe) this.a).putLong(obj, j, Double.doubleToLongBits(d));
+                break;
         }
-        bundle2.putInt("playcore_version_code", ((Integer) map.get("java")).intValue());
-        if (map.containsKey("native")) {
-            bundle2.putInt("playcore_native_version", ((Integer) map.get("native")).intValue());
+    }
+
+    @Override // defpackage.e30
+    public final void jj(Object obj, long j, float f) {
+        switch (this.b) {
+            case 0:
+                ((Unsafe) this.a).putInt(obj, j, Float.floatToIntBits(f));
+                break;
+            default:
+                ((Unsafe) this.a).putInt(obj, j, Float.floatToIntBits(f));
+                break;
         }
-        if (map.containsKey("unity")) {
-            bundle2.putInt("playcore_unity_version", ((Integer) map.get("unity")).intValue());
+    }
+
+    @Override // defpackage.e30
+    public final boolean kk(long j, Object obj) {
+        switch (this.b) {
+            case 0:
+                return tr2.g ? tr2.kk(j, obj) : tr2.ll(j, obj);
+            default:
+                return tr2.g ? tr2.kk(j, obj) : tr2.ll(j, obj);
         }
-        bundle.putAll(bundle2);
-        bundle.putInt("playcore.version.code", 11004);
-        return bundle;
     }
 }

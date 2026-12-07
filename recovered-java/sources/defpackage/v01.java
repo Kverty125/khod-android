@@ -1,83 +1,182 @@
 package defpackage;
 
-import android.R;
-import android.content.Context;
-import android.content.res.ColorStateList;
-import android.graphics.drawable.ColorDrawable;
-import android.graphics.drawable.Drawable;
-import android.graphics.drawable.RippleDrawable;
-import android.view.View;
-import android.view.ViewGroup;
-import android.widget.ArrayAdapter;
-import android.widget.TextView;
-import com.google.android.material.focus.FocusRingDrawable;
+import java.util.Collection;
+import java.util.Iterator;
+import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class v01 extends ArrayAdapter {
-    public ColorStateList a;
-    public ColorStateList b;
-    public final /* synthetic */ w01 c;
+public final class v01 extends a0 {
+    public final /* synthetic */ byte c;
+    public final u01 d;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public v01(w01 w01Var, Context context, int i, String[] strArr) {
-        super(context, i, strArr);
-        this.c = w01Var;
-        a();
+    public /* synthetic */ v01(u01 u01Var, byte b) {
+        this.c = b;
+        this.d = u01Var;
     }
 
-    public final void a() {
-        ColorStateList colorStateList;
-        w01 w01Var = this.c;
-        ColorStateList colorStateList2 = w01Var.nn;
-        ColorStateList colorStateList3 = null;
-        if (colorStateList2 != null) {
-            int[] iArr = {R.attr.state_pressed};
-            colorStateList = new ColorStateList(new int[][]{iArr, new int[0]}, new int[]{colorStateList2.getColorForState(iArr, 0), 0});
-        } else {
-            colorStateList = null;
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean add(Object obj) {
+        switch (this.c) {
+            case 0:
+                ((Map.Entry) obj).getClass();
+                throw new UnsupportedOperationException();
+            default:
+                throw new UnsupportedOperationException();
         }
-        this.b = colorStateList;
-        if (w01Var.mm != 0 && w01Var.nn != null) {
-            int[] iArr2 = {R.attr.state_hovered, -16842919};
-            int[] iArr3 = {R.attr.state_selected, -16842919};
-            colorStateList3 = new ColorStateList(new int[][]{iArr3, iArr2, new int[0]}, new int[]{wy.c(w01Var.nn.getColorForState(iArr3, 0), w01Var.mm), wy.c(w01Var.nn.getColorForState(iArr2, 0), w01Var.mm), w01Var.mm});
-        }
-        this.a = colorStateList3;
     }
 
-    @Override // android.widget.ArrayAdapter, android.widget.Adapter
-    public final View getView(int i, View view, ViewGroup viewGroup) {
-        View view2 = super.getView(i, view, viewGroup);
-        if (view2 instanceof TextView) {
-            TextView textView = (TextView) view2;
-            w01 w01Var = this.c;
-            Drawable drawable = null;
-            FocusRingDrawable focusRingDrawable = null;
-            drawable = null;
-            if (w01Var.getText().toString().contentEquals(textView.getText()) && w01Var.mm != 0) {
-                Drawable colorDrawable = new ColorDrawable(w01Var.mm);
-                if (this.b != null) {
-                    colorDrawable.setTintList(this.a);
-                    RippleDrawable rippleDrawable = new RippleDrawable(this.b, colorDrawable, null);
-                    Context context = getContext();
-                    ColorDrawable colorDrawable2 = FocusRingDrawable.rr;
-                    if (iq0.c0(context.getTheme(), com.aero.khod.R.attr.focusRingsEnabled, false)) {
-                        FocusRingDrawable focusRingDrawable2 = new FocusRingDrawable(context, FocusRingDrawable.rr);
-                        rippleDrawable.addLayer(focusRingDrawable2);
-                        focusRingDrawable2.setCallback(rippleDrawable);
-                        focusRingDrawable = focusRingDrawable2;
-                    }
-                    if (focusRingDrawable != null) {
-                        focusRingDrawable.qq.xx = w01Var.ii;
-                    }
-                    drawable = rippleDrawable;
-                } else {
-                    drawable = colorDrawable;
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean addAll(Collection collection) {
+        byte b = this.c;
+        collection.getClass();
+        switch (b) {
+            case 0:
+                throw new UnsupportedOperationException();
+            default:
+                throw new UnsupportedOperationException();
+        }
+    }
+
+    @Override // defpackage.a0
+    public final int b() {
+        switch (this.c) {
+            case 0:
+                break;
+        }
+        return this.d.kk;
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final void clear() {
+        switch (this.c) {
+            case 0:
+                this.d.clear();
+                break;
+            default:
+                this.d.clear();
+                break;
+        }
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean contains(Object obj) {
+        byte b = this.c;
+        u01 u01Var = this.d;
+        switch (b) {
+            case 0:
+                if (!(obj instanceof Map.Entry)) {
+                    return false;
                 }
-            }
-            textView.setBackground(drawable);
+                Map.Entry entry = (Map.Entry) obj;
+                u01Var.getClass();
+                int iG = u01Var.g(entry.getKey());
+                if (iG < 0) {
+                    return false;
+                }
+                Object[] objArr = u01Var.d;
+                objArr.getClass();
+                return yq0.a(objArr[iG], entry.getValue());
+            default:
+                return u01Var.containsKey(obj);
         }
-        return view2;
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean containsAll(Collection collection) {
+        switch (this.c) {
+            case 0:
+                collection.getClass();
+                return this.d.e(collection);
+            default:
+                return super.containsAll(collection);
+        }
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean isEmpty() {
+        switch (this.c) {
+            case 0:
+                break;
+        }
+        return this.d.isEmpty();
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.Set
+    public final Iterator iterator() {
+        byte b = this.c;
+        u01 u01Var = this.d;
+        switch (b) {
+            case 0:
+                u01Var.getClass();
+                return new r01(u01Var, (byte) 0);
+            default:
+                u01Var.getClass();
+                return new r01(u01Var, (byte) 1);
+        }
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean remove(Object obj) {
+        byte b = this.c;
+        u01 u01Var = this.d;
+        switch (b) {
+            case 0:
+                if (obj instanceof Map.Entry) {
+                    Map.Entry entry = (Map.Entry) obj;
+                    u01Var.getClass();
+                    u01Var.c();
+                    int iG = u01Var.g(entry.getKey());
+                    if (iG >= 0) {
+                        Object[] objArr = u01Var.d;
+                        objArr.getClass();
+                        if (yq0.a(objArr[iG], entry.getValue())) {
+                            u01Var.kk(iG);
+                            return true;
+                        }
+                    }
+                }
+                return false;
+            default:
+                u01Var.c();
+                int iG2 = u01Var.g(obj);
+                if (iG2 < 0) {
+                    return false;
+                }
+                u01Var.kk(iG2);
+                return true;
+        }
+    }
+
+    @Override // java.util.AbstractSet, java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean removeAll(Collection collection) {
+        byte b = this.c;
+        u01 u01Var = this.d;
+        collection.getClass();
+        switch (b) {
+            case 0:
+                u01Var.c();
+                break;
+            default:
+                u01Var.c();
+                break;
+        }
+        return super.removeAll(collection);
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean retainAll(Collection collection) {
+        byte b = this.c;
+        u01 u01Var = this.d;
+        collection.getClass();
+        switch (b) {
+            case 0:
+                u01Var.c();
+                break;
+            default:
+                u01Var.c();
+                break;
+        }
+        return super.retainAll(collection);
     }
 }

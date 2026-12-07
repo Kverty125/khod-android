@@ -1,171 +1,167 @@
-.class public final Lhc2;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Landroid/view/View$OnApplyWindowInsetsListener;
+.class public final enum Lhc2;
+.super Ljava/lang/Enum;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# instance fields
-.field public a:Lze2;
+# static fields
+.field public static final enum c:Lhc2;
 
-.field public final synthetic b:Landroid/view/View;
+.field public static final enum d:Lhc2;
 
-.field public final synthetic c:Ldc1;
+.field public static final enum e:Lhc2;
+
+.field public static final enum f:Lhc2;
+
+.field public static final synthetic g:[Lhc2;
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/View;Ldc1;)V
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()V"
-        }
-    .end annotation
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    iput-object p1, p0, Lhc2;->b:Landroid/view/View;
+    new-instance v0, Lhc2;
 
     .line 2
     .line 3
-    iput-object p2, p0, Lhc2;->c:Ldc1;
+    const-string v1, "QUEUED"
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v2, 0x0
 
     .line 6
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 7
     .line 8
-    const/4 p1, 0x0
-
     .line 9
-    iput-object p1, p0, Lhc2;->a:Lze2;
+    sput-object v0, Lhc2;->c:Lhc2;
 
     .line 10
     .line 11
-    return-void
-.end method
-
-
-# virtual methods
-.method public onApplyWindowInsets(Landroid/view/View;Landroid/view/WindowInsets;)Landroid/view/WindowInsets;
-    .locals 5
-
-    .line 1
-    invoke-static {p2, p1}, Lze2;->g(Landroid/view/WindowInsets;Landroid/view/View;)Lze2;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    .line 6
-    .line 7
-    iget-object v2, p0, Lhc2;->c:Ldc1;
-
-    .line 8
-    .line 9
-    const/16 v3, 0x1e
-
-    .line 10
-    .line 11
-    if-ge v1, v3, :cond_0
+    new-instance v1, Lhc2;
 
     .line 12
     .line 13
-    iget-object v4, p0, Lhc2;->b:Landroid/view/View;
+    const-string v2, "UPLOADING"
 
     .line 14
     .line 15
-    invoke-static {p2, v4}, Lic2;->a(Landroid/view/WindowInsets;Landroid/view/View;)V
+    const/4 v3, 0x1
 
     .line 16
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 17
     .line 18
-    iget-object p2, p0, Lhc2;->a:Lze2;
-
     .line 19
-    .line 20
-    invoke-virtual {v0, p2}, Lze2;->equals(Ljava/lang/Object;)Z
+    sput-object v1, Lhc2;->d:Lhc2;
 
+    .line 20
     .line 21
+    new-instance v2, Lhc2;
+
     .line 22
     .line 23
-    move-result p2
+    const-string v3, "DONE"
 
     .line 24
-    if-eqz p2, :cond_0
-
     .line 25
+    const/4 v4, 0x2
+
     .line 26
-    invoke-interface {v2, p1, v0}, Ldc1;->e(Landroid/view/View;Lze2;)Lze2;
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 27
     .line 28
     .line 29
-    move-result-object p0
+    sput-object v2, Lhc2;->e:Lhc2;
 
     .line 30
-    invoke-virtual {p0}, Lze2;->f()Landroid/view/WindowInsets;
-
     .line 31
+    new-instance v3, Lhc2;
+
     .line 32
     .line 33
-    move-result-object p0
+    const-string v4, "FAILED"
 
     .line 34
-    return-object p0
-
     .line 35
-    :cond_0
-    iput-object v0, p0, Lhc2;->a:Lze2;
+    const/4 v5, 0x3
 
     .line 36
-    .line 37
-    invoke-interface {v2, p1, v0}, Ldc1;->e(Landroid/view/View;Lze2;)Lze2;
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 37
     .line 38
     .line 39
-    .line 40
-    move-result-object p0
+    sput-object v3, Lhc2;->f:Lhc2;
 
+    .line 40
     .line 41
-    if-lt v1, v3, :cond_1
+    filled-new-array {v0, v1, v2, v3}, [Lhc2;
 
     .line 42
     .line 43
-    invoke-virtual {p0}, Lze2;->f()Landroid/view/WindowInsets;
-
     .line 44
-    .line 45
-    .line 46
-    move-result-object p0
+    move-result-object v0
 
+    .line 45
+    sput-object v0, Lhc2;->g:[Lhc2;
+
+    .line 46
     .line 47
-    return-object p0
+    invoke-static {v0}, Lr40;->qq([Ljava/lang/Enum;)Lhd0;
 
     .line 48
-    :cond_1
-    sget-object p2, Lqc2;->a:Ljava/util/WeakHashMap;
-
     .line 49
     .line 50
-    invoke-static {p1}, Lgc2;->c(Landroid/view/View;)V
+    return-void
+.end method
 
-    .line 51
-    .line 52
-    .line 53
-    invoke-virtual {p0}, Lze2;->f()Landroid/view/WindowInsets;
+.method public static valueOf(Ljava/lang/String;)Lhc2;
+    .locals 1
 
-    .line 54
-    .line 55
-    .line 56
+    .line 1
+    const-class v0, Lhc2;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
     move-result-object p0
 
-    .line 57
+    .line 7
+    check-cast p0, Lhc2;
+
+    .line 8
+    .line 9
     return-object p0
+.end method
+
+.method public static values()[Lhc2;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lhc2;->g:[Lhc2;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lhc2;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

@@ -1,51 +1,44 @@
 package defpackage;
 
-import java.util.Iterator;
-import java.util.Map;
+import android.app.PendingIntent;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class gm2 extends cm2 {
-    public final transient jm2 e;
-    public final transient Object[] f;
-    public final transient int g;
+public final class gm2 extends xr1 {
+    public final PendingIntent c;
+    public final boolean d;
 
-    public gm2(jm2 jm2Var, Object[] objArr, int i) {
-        this.e = jm2Var;
-        this.f = objArr;
-        this.g = i;
+    public gm2(PendingIntent pendingIntent, boolean z) {
+        if (pendingIntent == null) {
+            m40.ss("Null pendingIntent");
+            throw null;
+        }
+        this.c = pendingIntent;
+        this.d = z;
     }
 
-    @Override // defpackage.pl2
-    public final int b(Object[] objArr) {
-        return e().b(objArr);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final boolean contains(Object obj) {
-        if (obj instanceof Map.Entry) {
-            Map.Entry entry = (Map.Entry) obj;
-            Object key = entry.getKey();
-            Object value = entry.getValue();
-            if (value != null && value.equals(this.e.get(key))) {
+    public final boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (obj instanceof xr1) {
+            gm2 gm2Var = (gm2) ((xr1) obj);
+            if (this.c.equals(gm2Var.c) && this.d == gm2Var.d) {
                 return true;
             }
         }
         return false;
     }
 
-    @Override // defpackage.cm2
-    public final ul2 h() {
-        return new em2(this);
+    public final int hashCode() {
+        return ((this.c.hashCode() ^ 1000003) * 1000003) ^ (true != this.d ? 1237 : 1231);
     }
 
-    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.Set
-    public final /* synthetic */ Iterator iterator() {
-        return e().listIterator(0);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final int size() {
-        return this.g;
+    public final String toString() {
+        String string = this.c.toString();
+        StringBuilder sb = new StringBuilder("ReviewInfo{pendingIntent=");
+        sb.append(string);
+        sb.append(", isNoOp=");
+        return fy1.qq(sb, this.d, "}");
     }
 }

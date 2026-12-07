@@ -8,7 +8,7 @@ import android.os.Bundle;
 import java.util.ArrayList;
 import java.util.concurrent.atomic.AtomicBoolean;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ic implements Application.ActivityLifecycleCallbacks, ComponentCallbacks2 {
     public static final ic g = new ic();
@@ -25,8 +25,8 @@ public final class ic implements Application.ActivityLifecycleCallbacks, Compone
             while (i < size) {
                 Object obj = arrayList.get(i);
                 i++;
-                ek2 ek2Var = ((ij2) obj).a.mm;
-                ek2Var.sendMessage(ek2Var.obtainMessage(1, Boolean.valueOf(z)));
+                dm2 dm2Var = ((hl2) obj).a.mm;
+                dm2Var.sendMessage(dm2Var.obtainMessage(1, Boolean.valueOf(z)));
             }
         }
     }

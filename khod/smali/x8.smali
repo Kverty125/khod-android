@@ -1,11 +1,11 @@
 .class public final Lx8;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
 .implements Ljava/util/Collection;
 .implements Ljava/util/Set;
-.implements Lnr0;
+.implements Lcs0;
 
 
 # instance fields
@@ -26,7 +26,7 @@
     .line 2
     .line 3
     .line 4
-    sget-object v0, Lsh2;->a:[I
+    sget-object v0, Lqj2;->a:[I
 
     .line 5
     .line 6
@@ -34,7 +34,7 @@
 
     .line 7
     .line 8
-    sget-object v0, Lsh2;->b:[Ljava/lang/Object;
+    sget-object v0, Lqj2;->b:[Ljava/lang/Object;
 
     .line 9
     .line 10
@@ -86,7 +86,7 @@
     const/4 v2, 0x0
 
     .line 7
-    invoke-static {p0, v2, v1}, Lgy1;->a2(Lx8;Ljava/lang/Object;I)I
+    invoke-static {p0, v2, v1}, Lbb2;->uu(Lx8;Ljava/lang/Object;I)I
 
     .line 8
     .line 9
@@ -109,7 +109,7 @@
     move-result v2
 
     .line 17
-    invoke-static {p0, p1, v2}, Lgy1;->a2(Lx8;Ljava/lang/Object;I)I
+    invoke-static {p0, p1, v2}, Lbb2;->uu(Lx8;Ljava/lang/Object;I)I
 
     .line 18
     .line 19
@@ -218,7 +218,7 @@
     array-length v5, v4
 
     .line 63
-    invoke-static {v1, v1, v5, v4, v7}, Ly8;->h2(III[I[I)V
+    invoke-static {v1, v1, v5, v4, v7}, Ly8;->i0(III[I[I)V
 
     .line 64
     .line 65
@@ -233,7 +233,7 @@
     const/4 v7, 0x6
 
     .line 70
-    invoke-static {v6, v4, v1, v5, v7}, Ly8;->i2([Ljava/lang/Object;[Ljava/lang/Object;III)V
+    invoke-static {v6, v4, v1, v5, v7}, Ly8;->j0([Ljava/lang/Object;[Ljava/lang/Object;III)V
 
     .line 71
     .line 72
@@ -268,7 +268,7 @@
 
     .line 85
     .line 86
-    invoke-static {v4, v2, v0, v1, v1}, Ly8;->h2(III[I[I)V
+    invoke-static {v4, v2, v0, v1, v1}, Ly8;->i0(III[I[I)V
 
     .line 87
     .line 88
@@ -277,7 +277,7 @@
 
     .line 90
     .line 91
-    invoke-static {v1, v1, v4, v2, v0}, Ly8;->h3([Ljava/lang/Object;[Ljava/lang/Object;III)V
+    invoke-static {v1, v1, v4, v2, v0}, Ly8;->i1([Ljava/lang/Object;[Ljava/lang/Object;III)V
 
     .line 92
     .line 93
@@ -406,7 +406,7 @@
 
     .line 30
     .line 31
-    invoke-static {v4, v4, v0, v2, v5}, Ly8;->h2(III[I[I)V
+    invoke-static {v4, v4, v0, v2, v5}, Ly8;->i0(III[I[I)V
 
     .line 32
     .line 33
@@ -422,7 +422,7 @@
     const/4 v5, 0x6
 
     .line 39
-    invoke-static {v3, v1, v4, v2, v5}, Ly8;->i2([Ljava/lang/Object;[Ljava/lang/Object;III)V
+    invoke-static {v3, v1, v4, v2, v5}, Ly8;->j0([Ljava/lang/Object;[Ljava/lang/Object;III)V
 
     .line 40
     .line 41
@@ -594,7 +594,7 @@
     const/4 v6, 0x0
 
     .line 45
-    invoke-static {v6, v6, p1, v4, v5}, Ly8;->h2(III[I[I)V
+    invoke-static {v6, v6, p1, v4, v5}, Ly8;->i0(III[I[I)V
 
     .line 46
     .line 47
@@ -606,7 +606,7 @@
     const/4 v7, 0x6
 
     .line 51
-    invoke-static {v1, v5, v6, p1, v7}, Ly8;->i2([Ljava/lang/Object;[Ljava/lang/Object;III)V
+    invoke-static {v1, v5, v6, p1, v7}, Ly8;->j0([Ljava/lang/Object;[Ljava/lang/Object;III)V
 
     .line 52
     .line 53
@@ -624,7 +624,7 @@
 
     .line 59
     .line 60
-    invoke-static {p1, v6, v0, v4, v5}, Ly8;->h2(III[I[I)V
+    invoke-static {p1, v6, v0, v4, v5}, Ly8;->i0(III[I[I)V
 
     .line 61
     .line 62
@@ -633,7 +633,7 @@
 
     .line 64
     .line 65
-    invoke-static {v1, v4, p1, v6, v0}, Ly8;->h3([Ljava/lang/Object;[Ljava/lang/Object;III)V
+    invoke-static {v1, v4, p1, v6, v0}, Ly8;->i1([Ljava/lang/Object;[Ljava/lang/Object;III)V
 
     .line 66
     .line 67
@@ -650,7 +650,7 @@
 
     .line 72
     .line 73
-    invoke-static {p1, v1, v0, v4, v4}, Ly8;->h2(III[I[I)V
+    invoke-static {p1, v1, v0, v4, v4}, Ly8;->i0(III[I[I)V
 
     .line 74
     .line 75
@@ -659,7 +659,7 @@
 
     .line 77
     .line 78
-    invoke-static {v4, v4, p1, v1, v0}, Ly8;->h3([Ljava/lang/Object;[Ljava/lang/Object;III)V
+    invoke-static {v4, v4, p1, v1, v0}, Ly8;->i1([Ljava/lang/Object;[Ljava/lang/Object;III)V
 
     .line 79
     .line 80
@@ -718,7 +718,7 @@
 
     .line 4
     .line 5
-    sget-object v0, Lsh2;->a:[I
+    sget-object v0, Lqj2;->a:[I
 
     .line 6
     .line 7
@@ -726,7 +726,7 @@
 
     .line 8
     .line 9
-    sget-object v0, Lsh2;->b:[Ljava/lang/Object;
+    sget-object v0, Lqj2;->b:[Ljava/lang/Object;
 
     .line 10
     .line 11
@@ -776,7 +776,7 @@
     const/4 p1, 0x0
 
     .line 5
-    invoke-static {p0, p1, v0}, Lgy1;->a2(Lx8;Ljava/lang/Object;I)I
+    invoke-static {p0, p1, v0}, Lbb2;->uu(Lx8;Ljava/lang/Object;I)I
 
     .line 6
     .line 7
@@ -796,7 +796,7 @@
     move-result v1
 
     .line 14
-    invoke-static {p0, p1, v1}, Lgy1;->a2(Lx8;Ljava/lang/Object;I)I
+    invoke-static {p0, p1, v1}, Lbb2;->uu(Lx8;Ljava/lang/Object;I)I
 
     .line 15
     .line 16
@@ -1094,7 +1094,7 @@
     const/4 p1, 0x0
 
     .line 5
-    invoke-static {p0, p1, v0}, Lgy1;->a2(Lx8;Ljava/lang/Object;I)I
+    invoke-static {p0, p1, v0}, Lbb2;->uu(Lx8;Ljava/lang/Object;I)I
 
     .line 6
     .line 7
@@ -1114,7 +1114,7 @@
     move-result v1
 
     .line 14
-    invoke-static {p0, p1, v1}, Lgy1;->a2(Lx8;Ljava/lang/Object;I)I
+    invoke-static {p0, p1, v1}, Lbb2;->uu(Lx8;Ljava/lang/Object;I)I
 
     .line 15
     .line 16
@@ -1239,7 +1239,7 @@
 
     .line 15
     .line 16
-    invoke-static {p1, v3}, Lny;->is(Ljava/lang/Iterable;Ljava/lang/Object;)Z
+    invoke-static {p1, v3}, Lty;->so(Ljava/lang/Iterable;Ljava/lang/Object;)Z
 
     .line 17
     .line 18
@@ -1292,7 +1292,7 @@
 
     iget p0, p0, Lx8;->e:I
 
-    invoke-static {v0, v1, p0}, Ly8;->i3([Ljava/lang/Object;II)[Ljava/lang/Object;
+    invoke-static {v0, v1, p0}, Ly8;->j1([Ljava/lang/Object;II)[Ljava/lang/Object;
 
     move-result-object p0
 
@@ -1378,7 +1378,7 @@
     const/4 v1, 0x0
 
     .line 35
-    invoke-static {v0, p1, v1, v1, p0}, Ly8;->h3([Ljava/lang/Object;[Ljava/lang/Object;III)V
+    invoke-static {v0, p1, v1, v1, p0}, Ly8;->i1([Ljava/lang/Object;[Ljava/lang/Object;III)V
 
     .line 36
     .line 37

@@ -1,37 +1,58 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ys0 {
-    public final vs0 a;
-    public final String b;
-    public final boolean c;
-    public final boolean d;
+public final class ys0 extends f32 implements vk0 {
+    public /* synthetic */ Object g;
+    public final /* synthetic */ int h;
+    public final /* synthetic */ z90 ii;
+    public final /* synthetic */ String jj;
+    public final /* synthetic */ String kk;
 
-    public ys0(vs0 vs0Var, String str, boolean z, boolean z2) {
-        str.getClass();
-        this.a = vs0Var;
-        this.b = str;
-        this.c = z;
-        this.d = z2;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public ys0(int i, z90 z90Var, String str, String str2, s10 s10Var) {
+        super(2, s10Var);
+        this.h = i;
+        this.ii = z90Var;
+        this.jj = str;
+        this.kk = str2;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // defpackage.vk0
+    public final Object g(Object obj, Object obj2) {
+        return ((ys0) jj((s10) obj2, (v20) obj)).kk(zb2.a);
+    }
+
+    @Override // defpackage.gd
+    public final s10 jj(s10 s10Var, Object obj) {
+        ys0 ys0Var = new ys0(this.h, this.ii, this.jj, this.kk, s10Var);
+        ys0Var.g = obj;
+        return ys0Var;
+    }
+
+    @Override // defpackage.gd
+    public final Object kk(Object obj) {
+        Object or1Var;
+        jk2.h3(obj);
+        int i = this.h;
+        z90 z90Var = this.ii;
+        String str = this.jj;
+        try {
+            if (i == 0) {
+                or1Var = gi1.c(z90Var, str);
+            } else if (i != 1) {
+                or1Var = gi1.a(z90Var, str);
+            } else {
+                gq1 gq1Var = gi1.a;
+                String str2 = this.kk;
+                if (str2 == null) {
+                    throw new IllegalArgumentException("Required value was null.");
+                }
+                or1Var = gi1.b(z90Var, str2);
+            }
+        } catch (Throwable th) {
+            or1Var = new or1(th);
         }
-        if (!(obj instanceof ys0)) {
-            return false;
-        }
-        ys0 ys0Var = (ys0) obj;
-        return this.a.equals(ys0Var.a) && jq0.b(this.b, ys0Var.b) && this.c == ys0Var.c && this.d == ys0Var.d;
-    }
-
-    public final int hashCode() {
-        return Boolean.hashCode(this.d) + ow1.f(in0.f(this.a.hashCode() * 31, 31, this.b), 31, this.c);
-    }
-
-    public final String toString() {
-        return "Node(box=" + this.a + ", label=" + this.b + ", scrollForward=" + this.c + ", scrollBackward=" + this.d + ")";
+        return new pr1(or1Var);
     }
 }

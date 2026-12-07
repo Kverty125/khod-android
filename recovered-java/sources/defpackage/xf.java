@@ -7,6 +7,7 @@ import android.content.SharedPreferences;
 import android.text.TextUtils;
 import android.util.Log;
 import com.android.billingclient.api.Purchase;
+import java.security.NoSuchAlgorithmException;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.HashSet;
@@ -18,17 +19,17 @@ import java.util.concurrent.CancellationException;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.atomic.AtomicBoolean;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class xf {
     public static final Set a0;
     public static final Set a1;
-    public final fk0 a;
-    public yx0 b;
-    public oy0 c;
-    public final k10 d;
+    public final rk0 a;
+    public ny0 b;
+    public dz0 c;
+    public final q10 d;
     public final Context e;
-    public final j52 f;
+    public final g72 f;
     public final ag g;
     public final SharedPreferences h;
     public String ii;
@@ -37,13 +38,13 @@ public final class xf {
     public Long ll;
     public int mm;
     public long nn;
-    public final j02 oo;
+    public final h22 oo;
     public final je pp;
-    public sk1 qq;
+    public hm1 qq;
     public String rr;
     public final oe ss;
     public final ge tt;
-    public final sb1 uu;
+    public final y61 uu;
     public volatile ve vv;
     public volatile Integer ww;
     public volatile int xx;
@@ -59,17 +60,17 @@ public final class xf {
         a1 = setSynchronizedSet2;
     }
 
-    public xf(ContextWrapper contextWrapper, fk0 fk0Var) {
-        je zm2Var;
-        this.a = fk0Var;
-        m02 m02Var = new m02();
-        b50 b50Var = r60.a;
-        k10 k10VarA = f92.a(jq0.vv(m02Var, xz0.a));
-        this.d = k10VarA;
+    public xf(ContextWrapper contextWrapper, rk0 rk0Var) {
+        je yo2Var;
+        this.a = rk0Var;
+        k22 k22Var = new k22();
+        j50 j50Var = y60.a;
+        q10 q10VarA = gn2.a(bb2.zz(k22Var, p01.a));
+        this.d = q10VarA;
         Context applicationContext = contextWrapper.getApplicationContext();
         applicationContext.getClass();
         this.e = applicationContext;
-        this.f = j52.ii.c(contextWrapper);
+        this.f = g72.ii.c(contextWrapper);
         yf yfVar = new yf(contextWrapper.getApplicationContext().getSharedPreferences("billing_reports", 0));
         zf zfVar = zf.jj;
         this.g = new ag(yfVar);
@@ -77,62 +78,62 @@ public final class xf {
         this.nn = 1000L;
         Context applicationContext2 = contextWrapper.getApplicationContext();
         applicationContext2.getClass();
-        this.oo = new j02(applicationContext2);
+        this.oo = new h22(applicationContext2);
         ie ieVar = new ie(contextWrapper);
         ieVar.c = this;
-        ieVar.a = new q90();
+        ieVar.a = new z90();
         ieVar.d = true;
         if (ieVar.c == null) {
-            e40.qq("Please provide a valid listener for purchases updates.");
+            m40.qq("Please provide a valid listener for purchases updates.");
             throw null;
         }
         if (ieVar.a == null) {
-            e40.qq("Pending purchases for one-time products must be supported.");
+            m40.qq("Pending purchases for one-time products must be supported.");
             throw null;
         }
         ieVar.a.getClass();
         xf xfVar = ieVar.c;
-        q90 q90Var = ieVar.a;
+        z90 z90Var = ieVar.a;
         if (xfVar != null) {
             xf xfVar2 = ieVar.c;
-            zm2Var = ieVar.a() ? new zm2(q90Var, contextWrapper, xfVar2, ieVar) : new je(q90Var, contextWrapper, xfVar2, ieVar);
+            yo2Var = ieVar.a() ? new yo2(z90Var, contextWrapper, xfVar2, ieVar) : new je(z90Var, contextWrapper, xfVar2, ieVar);
         } else {
-            zm2Var = ieVar.a() ? new zm2(q90Var, contextWrapper, ieVar) : new je(q90Var, contextWrapper, ieVar);
+            yo2Var = ieVar.a() ? new yo2(z90Var, contextWrapper, ieVar) : new je(z90Var, contextWrapper, ieVar);
         }
-        this.pp = zm2Var;
+        this.pp = yo2Var;
         this.ss = new oe((byte) 0);
-        this.tt = new ge(k10VarA);
-        this.uu = new sb1(k10VarA);
+        this.tt = new ge(q10VarA);
+        this.uu = new y61(q10VarA);
     }
 
-    public static ArrayList jj(sk1 sk1Var) {
-        Iterable<rk1> iterable = sk1Var != null ? sk1Var.h : null;
+    public static ArrayList jj(hm1 hm1Var) {
+        Iterable<gm1> iterable = hm1Var != null ? hm1Var.h : null;
         if (iterable == null) {
-            iterable = za0.c;
+            iterable = ib0.c;
         }
         int i = 10;
-        ArrayList arrayList = new ArrayList(py.no(iterable, 10));
-        for (rk1 rk1Var : iterable) {
-            String str = rk1Var.a;
+        ArrayList arrayList = new ArrayList(vy.j1(iterable, 10));
+        for (gm1 gm1Var : iterable) {
+            String str = gm1Var.a;
             String str2 = str == null ? "" : str;
-            String str3 = rk1Var.c;
+            String str3 = gm1Var.c;
             String str4 = str3 == null ? "" : str3;
-            String str5 = rk1Var.b;
-            ArrayList arrayList2 = rk1Var.e;
-            ArrayList arrayList3 = rk1Var.d.a;
-            ArrayList arrayList4 = new ArrayList(py.no(arrayList3, i));
+            String str5 = gm1Var.b;
+            ArrayList arrayList2 = gm1Var.e;
+            ArrayList arrayList3 = gm1Var.d.a;
+            ArrayList arrayList4 = new ArrayList(vy.j1(arrayList3, i));
             int size = arrayList3.size();
             int i2 = 0;
             while (i2 < size) {
                 Object obj = arrayList3.get(i2);
                 i2++;
-                qk1 qk1Var = (qk1) obj;
-                long j = qk1Var.b;
-                String str6 = qk1Var.a;
+                fm1 fm1Var = (fm1) obj;
+                long j = fm1Var.b;
+                String str6 = fm1Var.a;
                 String str7 = str6 == null ? "" : str6;
-                String str8 = qk1Var.d;
+                String str8 = fm1Var.d;
                 String str9 = str8 == null ? "" : str8;
-                String str10 = qk1Var.c;
+                String str10 = fm1Var.c;
                 arrayList4.add(new gg(j, str7, str9, str10 == null ? "" : str10));
             }
             arrayList.add(new fg(str2, str4, str5, arrayList2, arrayList4));
@@ -150,8 +151,8 @@ public final class xf {
             Log.e("BillingManager", "Empty purchase data or signature");
             return false;
         }
-        Set set = j02.c;
-        return qr1.h(str, str2);
+        Set set = h22.d;
+        return gt1.h(str, str2);
     }
 
     public final void a(List list) {
@@ -160,38 +161,38 @@ public final class xf {
             Purchase purchase = (Purchase) it.next();
             String strB = purchase.b();
             strB.getClass();
-            m10 m10Var = null;
-            df dfVar = new df(this, purchase, m10Var, (byte) 0);
-            k10 k10Var = this.d;
-            k10Var.getClass();
-            sh2.b1(k10Var, null, new fe((Object) strB, (Object) dfVar, m10Var, (byte) 1), 3);
+            s10 s10Var = null;
+            df dfVar = new df(this, purchase, s10Var, (byte) 0);
+            q10 q10Var = this.d;
+            q10Var.getClass();
+            wr.vv(q10Var, null, new fe((Object) strB, (Object) dfVar, s10Var, (byte) 1), 3);
         }
     }
 
     /* JADX WARN: Code duplicated, block: B:8:0x0014  */
-    public final Object b(Purchase purchase, n10 n10Var) throws Throwable {
+    public final Object b(Purchase purchase, t10 t10Var) {
         ef efVar;
-        if (n10Var instanceof ef) {
-            efVar = (ef) n10Var;
+        if (t10Var instanceof ef) {
+            efVar = (ef) t10Var;
             int i = efVar.h;
             if ((i & Integer.MIN_VALUE) != 0) {
                 efVar.h = i - Integer.MIN_VALUE;
             } else {
-                efVar = new ef(this, n10Var);
+                efVar = new ef(this, t10Var);
             }
         } else {
-            efVar = new ef(this, n10Var);
+            efVar = new ef(this, t10Var);
         }
         ef efVar2 = efVar;
         Object objA = efVar2.f;
         int i2 = efVar2.h;
         byte b = 1;
-        m10 m10Var = null;
+        s10 s10Var = null;
         if (i2 == 0) {
-            iq0.d2(objA);
+            jk2.h3(objA);
             String strB = purchase.b();
             if (strB == null) {
-                e40.qq("Purchase token must be set");
+                m40.qq("Purchase token must be set");
                 return null;
             }
             byte b2 = 0;
@@ -199,27 +200,27 @@ public final class xf {
             onVar.d = strB;
             lg lgVar = lg.a;
             i1 i1Var = new i1((byte) 6);
-            df dfVar = new df(this, onVar, m10Var, b);
+            df dfVar = new df(this, onVar, s10Var, b);
             efVar2.h = 1;
-            objA = lgVar.a(i1Var, lg.d, new jg(2, m10Var, b2), dfVar, efVar2);
-            o20 o20Var = o20.c;
-            if (objA == o20Var) {
-                return o20Var;
+            objA = lgVar.a(i1Var, lg.d, new jg(2, s10Var, b2), dfVar, efVar2);
+            w20 w20Var = w20.c;
+            if (objA == w20Var) {
+                return w20Var;
             }
         } else {
             if (i2 != 1) {
-                e40.f("call to 'resume' before 'invoke' with coroutine");
+                m40.f("call to 'resume' before 'invoke' with coroutine");
                 return null;
             }
-            iq0.d2(objA);
+            jk2.h3(objA);
         }
         int i3 = ((cg) objA).a;
         if (i3 == 0) {
             new Integer(Log.d("BillingManager", "Purchase acknowledged"));
         } else {
-            this.f.c("purchase_result", new nf1("result", "ack_failed"), new nf1("stage", "acknowledge"), new nf1("code", new Integer(i3)));
+            this.f.d("purchase_result", new yg1("result", "ack_failed"), new yg1("stage", "acknowledge"), new yg1("code", new Integer(i3)));
         }
-        return da2.a;
+        return zb2.a;
     }
 
     public final boolean c(Purchase purchase) {
@@ -230,107 +231,107 @@ public final class xf {
         String strB = purchase.b();
         strB.getClass();
         ArrayList arrayListC = purchase.c();
-        j02 j02Var = this.oo;
-        j02Var.getClass();
+        h22 h22Var = this.oo;
+        h22Var.getClass();
         boolean z = false;
         if (!arrayListC.isEmpty()) {
             int size = arrayListC.size();
             int i = 0;
             while (true) {
                 if (i >= size) {
-                    j02Var.a();
+                    h22Var.a();
                     break;
                 }
                 Object obj = arrayListC.get(i);
                 i++;
-                if (j02.c.contains((String) obj)) {
-                    Set set = j02.c;
-                    if (!qr1.g(str, str2, strB)) {
-                        j02Var.a();
+                if (h22.d.contains((String) obj)) {
+                    Set set = h22.d;
+                    if (!gt1.g(str, str2, strB)) {
+                        h22Var.a();
                         break;
                     }
                     z = true;
-                    j02Var.a.edit().putString("premiumPurchaseData", str).putString("premiumPurchaseSignature", str2).putString("premiumPurchaseToken", strB).putLong("premiumRefreshedAt", System.currentTimeMillis()).putBoolean("isPremium", true).apply();
+                    h22Var.a.edit().putString("premiumPurchaseData", str).putString("premiumPurchaseSignature", str2).putString("premiumPurchaseToken", strB).putLong("premiumRefreshedAt", System.currentTimeMillis()).putBoolean("isPremium", true).apply();
                     break;
                 }
             }
         } else {
-            j02Var.a();
+            h22Var.a();
             break;
         }
         if (!z) {
             Log.e("BillingManager", "Verified purchase could not be cached");
             return z;
         }
-        ExecutorService executorService = ri1.a;
+        ExecutorService executorService = ek1.a;
         String strB2 = purchase.b();
         strB2.getClass();
-        ri1.d(this.e, strB2, purchase.c());
+        ek1.h(this.e, strB2, purchase.c());
         return z;
     }
 
     /* JADX WARN: Code duplicated, block: B:7:0x0013  */
     /* JADX WARN: Multi-variable type inference failed */
-    public final Object d(long j, n10 n10Var) throws Throwable {
+    public final Object d(long j, t10 t10Var) {
         ff ffVar;
-        if (n10Var instanceof ff) {
-            ffVar = (ff) n10Var;
+        if (t10Var instanceof ff) {
+            ffVar = (ff) t10Var;
             int i = ffVar.h;
             if ((i & Integer.MIN_VALUE) != 0) {
                 ffVar.h = i - Integer.MIN_VALUE;
             } else {
-                ffVar = new ff(this, n10Var);
+                ffVar = new ff(this, t10Var);
             }
         } else {
-            ffVar = new ff(this, n10Var);
+            ffVar = new ff(this, t10Var);
         }
-        Object objG1 = ffVar.f;
-        o20 o20Var = o20.c;
+        Object objG2 = ffVar.f;
+        w20 w20Var = w20.c;
         int i2 = ffVar.h;
         Object[] objArr = 0;
-        m10 m10Var = null;
+        s10 s10Var = null;
         if (i2 == 0) {
-            iq0.d2(objG1);
+            jk2.h3(objG2);
             if (this.pp.c()) {
                 return Boolean.TRUE;
             }
             int i3 = this.xx;
             ss(true);
-            gf gfVar = new gf(this, i3, m10Var, objArr == true ? 1 : 0);
+            gf gfVar = new gf(this, i3, s10Var, objArr == true ? 1 : 0);
             ffVar.h = 1;
-            objG1 = aq0.g1(j, gfVar, ffVar);
-            if (objG1 == o20Var) {
-                return o20Var;
+            objG2 = qj2.g2(j, gfVar, ffVar);
+            if (objG2 == w20Var) {
+                return w20Var;
             }
         } else {
             if (i2 != 1) {
-                e40.f("call to 'resume' before 'invoke' with coroutine");
+                m40.f("call to 'resume' before 'invoke' with coroutine");
                 return null;
             }
-            iq0.d2(objG1);
+            jk2.h3(objG2);
         }
-        Boolean bool = (Boolean) objG1;
+        Boolean bool = (Boolean) objG2;
         return Boolean.valueOf(bool != null ? bool.booleanValue() : false);
     }
 
     public final void e() {
-        k10 k10Var = this.d;
-        gr0 gr0Var = (gr0) k10Var.c.h(fn0.g);
-        if (gr0Var == null) {
-            e40.ll(k10Var, "Scope cannot be cancelled because it does not have a job: ");
+        q10 q10Var = this.d;
+        vr0 vr0Var = (vr0) q10Var.c.h(rn0.g);
+        if (vr0Var == null) {
+            m40.ll(q10Var, "Scope cannot be cancelled because it does not have a job: ");
         } else {
-            gr0Var.kk(null);
+            vr0Var.kk(null);
             this.pp.b();
         }
     }
 
     public final List f() {
-        sk1 sk1Var = this.qq;
-        if (sk1Var == null || !jq0.b(this.rr, "subs")) {
-            return za0.c;
+        hm1 hm1Var = this.qq;
+        if (hm1Var == null || !yq0.a(this.rr, "subs")) {
+            return ib0.c;
         }
         lg lgVar = lg.a;
-        return lg.d(jj(sk1Var), new h4(1, uf1.a, uf1.class, "periodDays", "periodDays(Ljava/lang/String;)I", 0, (byte) 4));
+        return lg.e(jj(hm1Var), new h4(1, fh1.a, fh1.class, "periodDays", "periodDays(Ljava/lang/String;)I", 0, (byte) 4));
     }
 
     /* JADX WARN: Code duplicated, block: B:42:0x00cd  */
@@ -344,7 +345,7 @@ public final class xf {
     /* JADX WARN: Type inference failed for: r2v25 */
     /* JADX WARN: Type inference failed for: r2v3, types: [int] */
     /* JADX WARN: Type inference failed for: r2v9 */
-    public final Object g(Activity activity, String str, String str2, String str3, n10 n10Var) throws Throwable {
+    public final Object g(Activity activity, String str, String str2, String str3, t10 t10Var) throws Throwable {
         hf hfVar;
         Long l;
         Activity activity2;
@@ -357,39 +358,39 @@ public final class xf {
         Long l2;
         ye yeVar;
         Long l3;
-        if (n10Var instanceof hf) {
-            hfVar = (hf) n10Var;
+        if (t10Var instanceof hf) {
+            hfVar = (hf) t10Var;
             int i = hfVar.mm;
             if ((i & Integer.MIN_VALUE) != 0) {
                 hfVar.mm = i - Integer.MIN_VALUE;
             } else {
-                hfVar = new hf(this, n10Var);
+                hfVar = new hf(this, t10Var);
             }
         } else {
-            hfVar = new hf(this, n10Var);
+            hfVar = new hf(this, t10Var);
         }
         hf hfVar2 = hfVar;
         Object objH = hfVar2.kk;
         long j4 = hfVar2.mm;
         int i2 = 12;
         boolean z = false;
-        Object obj = o20.c;
+        Object obj = w20.c;
         try {
             if (j4 == 0) {
-                iq0.d2(objH);
+                jk2.h3(objH);
                 Long l4 = this.ll;
                 if (l4 != null) {
-                    lt1 lt1Var = lt1.a;
+                    cv1 cv1Var = cv1.a;
                     long jLongValue = l4.longValue();
-                    lt1.f();
-                    if (lt1.b.b.containsKey(Long.valueOf(jLongValue))) {
+                    cv1.f();
+                    if (cv1.b.b.containsKey(Long.valueOf(jLongValue))) {
                         return new ye(z, xe.f, i2);
                     }
                 }
                 try {
-                    lt1 lt1Var2 = lt1.a;
-                    lt1.f();
-                    long jA = lt1.b.a(false);
+                    cv1 cv1Var2 = cv1.a;
+                    cv1.f();
+                    long jA = cv1.b.a(false);
                     this.ll = new Long(jA);
                     activity2 = activity;
                     try {
@@ -399,7 +400,7 @@ public final class xf {
                         hfVar2.ii = str3;
                         hfVar2.jj = jA;
                         hfVar2.mm = 1;
-                        if (lt1Var2.c(hfVar2) != obj) {
+                        if (cv1Var2.c(hfVar2) != obj) {
                             str4 = str2;
                             j2 = jA;
                             str5 = str;
@@ -416,8 +417,8 @@ public final class xf {
                                 j = j3;
                                 yeVar = (ye) objH;
                                 if (!yeVar.a) {
-                                    lt1 lt1Var3 = lt1.a;
-                                    lt1.a(j);
+                                    cv1 cv1Var3 = cv1.a;
+                                    cv1.a(j);
                                     l3 = this.ll;
                                     if (l3 != null) {
                                         this.ll = null;
@@ -434,8 +435,8 @@ public final class xf {
                         j = jA;
                         Log.e("BillingManager", "Checkout failed", e);
                         ye yeVar2 = new ye(z, xe.f, i2);
-                        lt1 lt1Var4 = lt1.a;
-                        lt1.a(j);
+                        cv1 cv1Var4 = cv1.a;
+                        cv1.a(j);
                         l2 = this.ll;
                         if (l2 != null) {
                             this.ll = null;
@@ -444,8 +445,8 @@ public final class xf {
                     } catch (Throwable th) {
                         th = th;
                         j4 = jA;
-                        lt1 lt1Var5 = lt1.a;
-                        lt1.a(j4);
+                        cv1 cv1Var5 = cv1.a;
+                        cv1.a(j4);
                         l = this.ll;
                         if (l != null) {
                             this.ll = null;
@@ -459,16 +460,16 @@ public final class xf {
             }
             if (j4 != 1) {
                 if (j4 != 2) {
-                    e40.f("call to 'resume' before 'invoke' with coroutine");
+                    m40.f("call to 'resume' before 'invoke' with coroutine");
                     return null;
                 }
                 j = hfVar2.jj;
                 try {
-                    iq0.d2(objH);
+                    jk2.h3(objH);
                     yeVar = (ye) objH;
                     if (!yeVar.a) {
-                        lt1 lt1Var6 = lt1.a;
-                        lt1.a(j);
+                        cv1 cv1Var6 = cv1.a;
+                        cv1.a(j);
                         l3 = this.ll;
                         if (l3 != null && l3.longValue() == j) {
                             this.ll = null;
@@ -481,8 +482,8 @@ public final class xf {
                     e = e5;
                     Log.e("BillingManager", "Checkout failed", e);
                     ye yeVar3 = new ye(z, xe.f, i2);
-                    lt1 lt1Var7 = lt1.a;
-                    lt1.a(j);
+                    cv1 cv1Var7 = cv1.a;
+                    cv1.a(j);
                     l2 = this.ll;
                     if (l2 != null) {
                         this.ll = null;
@@ -496,7 +497,7 @@ public final class xf {
             str5 = hfVar2.g;
             Activity activity3 = hfVar2.f;
             try {
-                iq0.d2(objH);
+                jk2.h3(objH);
                 j2 = j5;
                 str6 = str7;
                 activity2 = activity3;
@@ -514,8 +515,8 @@ public final class xf {
                         j = j3;
                         yeVar = (ye) objH;
                         if (!yeVar.a) {
-                            lt1 lt1Var8 = lt1.a;
-                            lt1.a(j);
+                            cv1 cv1Var8 = cv1.a;
+                            cv1.a(j);
                             l3 = this.ll;
                             if (l3 != null) {
                                 this.ll = null;
@@ -531,8 +532,8 @@ public final class xf {
                     j = j3;
                     Log.e("BillingManager", "Checkout failed", e);
                     ye yeVar4 = new ye(z, xe.f, i2);
-                    lt1 lt1Var9 = lt1.a;
-                    lt1.a(j);
+                    cv1 cv1Var9 = cv1.a;
+                    cv1.a(j);
                     l2 = this.ll;
                     if (l2 != null) {
                         this.ll = null;
@@ -541,8 +542,8 @@ public final class xf {
                 } catch (Throwable th2) {
                     th = th2;
                     j4 = j3;
-                    lt1 lt1Var10 = lt1.a;
-                    lt1.a(j4);
+                    cv1 cv1Var10 = cv1.a;
+                    cv1.a(j4);
                     l = this.ll;
                     if (l != null) {
                         this.ll = null;
@@ -556,8 +557,8 @@ public final class xf {
                 j = j5;
                 Log.e("BillingManager", "Checkout failed", e);
                 ye yeVar5 = new ye(z, xe.f, i2);
-                lt1 lt1Var11 = lt1.a;
-                lt1.a(j);
+                cv1 cv1Var11 = cv1.a;
+                cv1.a(j);
                 l2 = this.ll;
                 if (l2 != null && l2.longValue() == j) {
                     this.ll = null;
@@ -566,8 +567,8 @@ public final class xf {
             } catch (Throwable th3) {
                 th = th3;
                 j4 = j5;
-                lt1 lt1Var12 = lt1.a;
-                lt1.a(j4);
+                cv1 cv1Var12 = cv1.a;
+                cv1.a(j4);
                 l = this.ll;
                 if (l != null && l.longValue() == j4) {
                     this.ll = null;
@@ -579,38 +580,38 @@ public final class xf {
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:102:0x02e7  */
-    /* JADX WARN: Code duplicated, block: B:105:0x02f8  */
-    /* JADX WARN: Code duplicated, block: B:106:0x02fa  */
-    /* JADX WARN: Code duplicated, block: B:109:0x0301  */
-    /* JADX WARN: Code duplicated, block: B:111:0x030c  */
-    /* JADX WARN: Code duplicated, block: B:113:0x031c  */
-    /* JADX WARN: Code duplicated, block: B:115:0x0324  */
-    /* JADX WARN: Code duplicated, block: B:117:0x032c  */
-    /* JADX WARN: Code duplicated, block: B:126:0x024b A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:127:? A[LOOP:1: B:89:0x023f->B:127:?, LOOP_END, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:69:0x01b6  */
-    /* JADX WARN: Code duplicated, block: B:71:0x01d9  */
-    /* JADX WARN: Code duplicated, block: B:72:0x01dc  */
-    /* JADX WARN: Code duplicated, block: B:75:0x01f8  */
-    /* JADX WARN: Code duplicated, block: B:77:0x0200  */
-    /* JADX WARN: Code duplicated, block: B:79:0x0213  */
+    /* JADX WARN: Code duplicated, block: B:102:0x02e6  */
+    /* JADX WARN: Code duplicated, block: B:105:0x02f7  */
+    /* JADX WARN: Code duplicated, block: B:106:0x02f9  */
+    /* JADX WARN: Code duplicated, block: B:109:0x0300  */
+    /* JADX WARN: Code duplicated, block: B:111:0x030b  */
+    /* JADX WARN: Code duplicated, block: B:113:0x031b  */
+    /* JADX WARN: Code duplicated, block: B:115:0x0323  */
+    /* JADX WARN: Code duplicated, block: B:117:0x032b  */
+    /* JADX WARN: Code duplicated, block: B:126:0x024a A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:127:? A[LOOP:1: B:89:0x023e->B:127:?, LOOP_END, SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:69:0x01b5  */
+    /* JADX WARN: Code duplicated, block: B:71:0x01d8  */
+    /* JADX WARN: Code duplicated, block: B:72:0x01db  */
+    /* JADX WARN: Code duplicated, block: B:75:0x01f7  */
+    /* JADX WARN: Code duplicated, block: B:77:0x01ff  */
+    /* JADX WARN: Code duplicated, block: B:79:0x0212  */
     /* JADX WARN: Code duplicated, block: B:7:0x0017  */
-    /* JADX WARN: Code duplicated, block: B:80:0x0216  */
-    /* JADX WARN: Code duplicated, block: B:82:0x021c  */
-    /* JADX WARN: Code duplicated, block: B:83:0x021e  */
-    /* JADX WARN: Code duplicated, block: B:86:0x0226  */
-    /* JADX WARN: Code duplicated, block: B:88:0x023a  */
-    /* JADX WARN: Code duplicated, block: B:90:0x0241  */
-    /* JADX WARN: Code duplicated, block: B:99:0x0271  */
-    public final Object h(Activity activity, String str, String str2, String str3, n10 n10Var) throws Throwable {
+    /* JADX WARN: Code duplicated, block: B:80:0x0215  */
+    /* JADX WARN: Code duplicated, block: B:82:0x021b  */
+    /* JADX WARN: Code duplicated, block: B:83:0x021d  */
+    /* JADX WARN: Code duplicated, block: B:86:0x0225  */
+    /* JADX WARN: Code duplicated, block: B:88:0x0239  */
+    /* JADX WARN: Code duplicated, block: B:90:0x0240  */
+    /* JADX WARN: Code duplicated, block: B:99:0x0270  */
+    public final Object h(Activity activity, String str, String str2, String str3, t10 t10Var) {
         jf jfVar;
         Activity activity2;
         String str4;
         String str5;
         String str6;
         Object objPp;
-        sk1 sk1Var;
+        hm1 hm1Var;
         String str7;
         String str8;
         ArrayList arrayList;
@@ -631,25 +632,25 @@ public final class xf {
         Object obj2;
         String str12;
         Object obj3;
-        if (n10Var instanceof jf) {
-            jfVar = (jf) n10Var;
+        if (t10Var instanceof jf) {
+            jfVar = (jf) t10Var;
             int i3 = jfVar.ll;
             if ((i3 & Integer.MIN_VALUE) != 0) {
                 jfVar.ll = i3 - Integer.MIN_VALUE;
             } else {
-                jfVar = new jf(this, n10Var);
+                jfVar = new jf(this, t10Var);
             }
         } else {
-            jfVar = new jf(this, n10Var);
+            jfVar = new jf(this, t10Var);
         }
         Object obj4 = jfVar.jj;
-        Object obj5 = o20.c;
+        Object obj5 = w20.c;
         int i4 = jfVar.ll;
         int i5 = 12;
         boolean z3 = false;
         xe xeVar = null;
         if (i4 == 0) {
-            iq0.d2(obj4);
+            jk2.h3(obj4);
             if (!this.pp.c()) {
                 ss(false);
                 return new ye(z3, xe.c, i5);
@@ -674,34 +675,34 @@ public final class xf {
                 str5 = str2;
                 str6 = str3;
             }
-            sk1Var = this.qq;
+            hm1Var = this.qq;
             String str13 = this.rr;
-            if (sk1Var != null || str13 == null) {
+            if (hm1Var != null || str13 == null) {
                 return new ye(false, xe.d, 12);
             }
-            v50 v50Var = new v50((byte) 3);
-            v50Var.d = sk1Var;
-            if (sk1Var.a() != null) {
-                sk1Var.a().getClass();
-                String str14 = sk1Var.a().a;
+            c60 c60Var = new c60();
+            c60Var.c = hm1Var;
+            if (hm1Var.a() != null) {
+                hm1Var.a().getClass();
+                String str14 = hm1Var.a().a;
                 if (str14 != null) {
-                    v50Var.e = str14;
+                    c60Var.d = str14;
                 }
             }
             if (!str13.equals("subs")) {
-                this.f.c("purchase_result", new nf1("result", "offer_missing"), new nf1("stage", "offer_selection"), new nf1("product", "premium_monthly_chess"), new nf1("type", str13), new nf1("reason", "not_subscription"));
+                this.f.d("purchase_result", new yg1("result", "offer_missing"), new yg1("stage", "offer_selection"), new yg1("product", "premium_monthly_chess"), new yg1("type", str13), new yg1("reason", "not_subscription"));
                 return new ye(false, xe.d, 12);
             }
-            ArrayList arrayListJj = jj(sk1Var);
-            if (str4 == null || my1.o(str4)) {
+            ArrayList arrayListJj = jj(hm1Var);
+            if (str4 == null || e02.m(str4)) {
                 str4 = null;
             }
             if (str4 == null) {
                 str7 = str5;
                 lg lgVar = lg.a;
-                List listD = lg.d(arrayListJj, new h4(1, uf1.a, uf1.class, "periodDays", "periodDays(Ljava/lang/String;)I", 0, (byte) 5));
+                List listE = lg.e(arrayListJj, new h4(1, fh1.a, fh1.class, "periodDays", "periodDays(Ljava/lang/String;)I", 0, (byte) 5));
                 str8 = str4;
-                ze zeVar = (ze) ny.j(ny.I(listD, new tf1(gy1.g3(listD))));
+                ze zeVar = (ze) ty.an(ty.B(listE, new eh1(wr.g0(listE))));
                 if (zeVar != null) {
                     int size2 = arrayListJj.size();
                     int i6 = 0;
@@ -727,44 +728,44 @@ public final class xf {
                     fgVar = null;
                 }
                 if (fgVar == null) {
-                    j52 j52Var = this.f;
-                    nf1 nf1Var = new nf1("result", "offer_missing");
-                    nf1 nf1Var2 = new nf1("stage", "offer_selection");
-                    nf1 nf1Var3 = new nf1("product", "premium_monthly_chess");
-                    nf1 nf1Var4 = new nf1("offers", new Integer(arrayList.size()));
+                    g72 g72Var = this.f;
+                    yg1 yg1Var = new yg1("result", "offer_missing");
+                    yg1 yg1Var2 = new yg1("stage", "offer_selection");
+                    yg1 yg1Var3 = new yg1("product", "premium_monthly_chess");
+                    yg1 yg1Var4 = new yg1("offers", new Integer(arrayList.size()));
                     if (str8 != null) {
                         str12 = "not_offered";
                     } else {
                         str12 = "no_offer";
                     }
-                    j52Var.c("purchase_result", nf1Var, nf1Var2, nf1Var3, nf1Var4, new nf1("reason", str12));
+                    g72Var.d("purchase_result", yg1Var, yg1Var2, yg1Var3, yg1Var4, new yg1("reason", str12));
                     arrayList.size();
                     return new ye(false, xe.e, 12);
                 }
                 str9 = fgVar.b;
                 if (!TextUtils.isEmpty(str9)) {
-                    e40.qq("offerToken can not be empty");
+                    m40.qq("offerToken can not be empty");
                     return null;
                 }
-                v50Var.e = str9;
+                c60Var.d = str9;
                 lg lgVar2 = lg.a;
                 str7.getClass();
                 str10 = fgVar.a;
                 if (fgVar.d.contains("retorno")) {
                     str11 = "comeback";
-                } else if (my1.o(str10)) {
+                } else if (e02.m(str10)) {
                     str11 = str7;
                 } else {
                     str11 = str10;
                 }
-                if (((sk1) v50Var.d) != null) {
-                    e40.ss("ProductDetails is required for constructing ProductDetailsParams.");
+                if (((hm1) c60Var.c) != null) {
+                    m40.ss("ProductDetails is required for constructing ProductDetailsParams.");
                     return null;
                 }
-                arrayList2 = new ArrayList(oy.a2(new qe(v50Var)));
+                arrayList2 = new ArrayList(r40.b3(new qe(c60Var)));
                 zIsEmpty = arrayList2.isEmpty();
                 if (!zIsEmpty) {
-                    e40.qq("Details of the products must be provided.");
+                    m40.qq("Details of the products must be provided.");
                     return null;
                 }
                 size = arrayList2.size();
@@ -773,7 +774,7 @@ public final class xf {
                     obj2 = arrayList2.get(i);
                     i++;
                     if (((qe) obj2) == null) {
-                        e40.qq("ProductDetailsParams cannot be null.");
+                        m40.qq("ProductDetailsParams cannot be null.");
                         return null;
                     }
                 }
@@ -784,13 +785,13 @@ public final class xf {
                     z = true;
                 }
                 reVar.a = z;
-                reVar.b = new q90();
+                reVar.b = new z90();
                 reVar.d = new ArrayList();
-                reVar.c = ul2.jj(arrayList2);
+                reVar.c = tn2.jj(arrayList2);
                 this.h.edit().putLong("started", System.currentTimeMillis()).putString("attempt", UUID.randomUUID().toString()).putString("plan", str11).putString("source", str6).apply();
                 cgVarD = this.pp.d(activity2, reVar);
                 cgVarD.getClass();
-                this.f.c("purchase_result", new nf1("result", "checkout_response"), new nf1("stage", "checkout"), new nf1("code", new Integer(cgVarD.a)));
+                this.f.d("purchase_result", new yg1("result", "checkout_response"), new yg1("stage", "checkout"), new yg1("code", new Integer(cgVarD.a)));
                 if (cgVarD.a != 0) {
                     this.h.edit().remove("started").apply();
                 }
@@ -821,7 +822,7 @@ public final class xf {
                 int i10 = size3;
                 if (fgVar3.b.equals(str4)) {
                     lg lgVar4 = lg.a;
-                    if (lg.c(fgVar3) != null) {
+                    if (lg.d(fgVar3) != null) {
                         break;
                     }
                 }
@@ -833,44 +834,44 @@ public final class xf {
             str8 = str4;
             fgVar = fgVar2;
             if (fgVar == null) {
-                j52 j52Var2 = this.f;
-                nf1 nf1Var5 = new nf1("result", "offer_missing");
-                nf1 nf1Var6 = new nf1("stage", "offer_selection");
-                nf1 nf1Var7 = new nf1("product", "premium_monthly_chess");
-                nf1 nf1Var8 = new nf1("offers", new Integer(arrayList.size()));
+                g72 g72Var2 = this.f;
+                yg1 yg1Var5 = new yg1("result", "offer_missing");
+                yg1 yg1Var6 = new yg1("stage", "offer_selection");
+                yg1 yg1Var7 = new yg1("product", "premium_monthly_chess");
+                yg1 yg1Var8 = new yg1("offers", new Integer(arrayList.size()));
                 if (str8 != null) {
                     str12 = "not_offered";
                 } else {
                     str12 = "no_offer";
                 }
-                j52Var2.c("purchase_result", nf1Var5, nf1Var6, nf1Var7, nf1Var8, new nf1("reason", str12));
+                g72Var2.d("purchase_result", yg1Var5, yg1Var6, yg1Var7, yg1Var8, new yg1("reason", str12));
                 arrayList.size();
                 return new ye(false, xe.e, 12);
             }
             str9 = fgVar.b;
             if (!TextUtils.isEmpty(str9)) {
-                e40.qq("offerToken can not be empty");
+                m40.qq("offerToken can not be empty");
                 return null;
             }
-            v50Var.e = str9;
+            c60Var.d = str9;
             lg lgVar5 = lg.a;
             str7.getClass();
             str10 = fgVar.a;
             if (fgVar.d.contains("retorno")) {
                 str11 = "comeback";
-            } else if (my1.o(str10)) {
+            } else if (e02.m(str10)) {
                 str11 = str10;
             } else {
                 str11 = str7;
             }
-            if (((sk1) v50Var.d) != null) {
-                e40.ss("ProductDetails is required for constructing ProductDetailsParams.");
+            if (((hm1) c60Var.c) != null) {
+                m40.ss("ProductDetails is required for constructing ProductDetailsParams.");
                 return null;
             }
-            arrayList2 = new ArrayList(oy.a2(new qe(v50Var)));
+            arrayList2 = new ArrayList(r40.b3(new qe(c60Var)));
             zIsEmpty = arrayList2.isEmpty();
             if (!zIsEmpty) {
-                e40.qq("Details of the products must be provided.");
+                m40.qq("Details of the products must be provided.");
                 return null;
             }
             size = arrayList2.size();
@@ -879,7 +880,7 @@ public final class xf {
                 obj2 = arrayList2.get(i);
                 i++;
                 if (((qe) obj2) == null) {
-                    e40.qq("ProductDetailsParams cannot be null.");
+                    m40.qq("ProductDetailsParams cannot be null.");
                     return null;
                 }
             }
@@ -890,13 +891,13 @@ public final class xf {
                 z = false;
             }
             reVar2.a = z;
-            reVar2.b = new q90();
+            reVar2.b = new z90();
             reVar2.d = new ArrayList();
-            reVar2.c = ul2.jj(arrayList2);
+            reVar2.c = tn2.jj(arrayList2);
             this.h.edit().putLong("started", System.currentTimeMillis()).putString("attempt", UUID.randomUUID().toString()).putString("plan", str11).putString("source", str6).apply();
             cgVarD = this.pp.d(activity2, reVar2);
             cgVarD.getClass();
-            this.f.c("purchase_result", new nf1("result", "checkout_response"), new nf1("stage", "checkout"), new nf1("code", new Integer(cgVarD.a)));
+            this.f.d("purchase_result", new yg1("result", "checkout_response"), new yg1("stage", "checkout"), new yg1("code", new Integer(cgVarD.a)));
             if (cgVarD.a != 0) {
                 this.h.edit().remove("started").apply();
             }
@@ -913,14 +914,14 @@ public final class xf {
             return new ye(true, xeVar, 14);
         }
         if (i4 != 1) {
-            e40.f("call to 'resume' before 'invoke' with coroutine");
+            m40.f("call to 'resume' before 'invoke' with coroutine");
             return null;
         }
         String str15 = jfVar.ii;
         String str16 = jfVar.h;
         String str17 = jfVar.g;
         Activity activity3 = jfVar.f;
-        iq0.d2(obj4);
+        jk2.h3(obj4);
         objPp = obj4;
         activity2 = activity3;
         str5 = str16;
@@ -929,14 +930,14 @@ public final class xf {
         if (!((Boolean) objPp).booleanValue()) {
             return new ye(z3, xe.d, i5);
         }
-        sk1Var = this.qq;
+        hm1Var = this.qq;
         String str18 = this.rr;
-        if (sk1Var != null) {
+        if (hm1Var != null) {
         }
         return new ye(false, xe.d, 12);
     }
 
-    public final Object ii(n10 n10Var) {
+    public final Object ii(t10 t10Var) {
         return Boolean.FALSE;
     }
 
@@ -949,7 +950,7 @@ public final class xf {
         dg dgVar;
         cgVar.getClass();
         lg lgVar = lg.a;
-        m10 m10Var = null;
+        s10 s10Var = null;
         String string = this.h.getString("attempt", null);
         int i2 = cgVar.a;
         if (string != null) {
@@ -958,14 +959,14 @@ public final class xf {
             str = null;
         }
         byte b = 0;
-        boolean z = str == null || !jq0.b(this.h.getString("answered", null), str);
+        boolean z = str == null || !yq0.a(this.h.getString("answered", null), str);
         if (z && str != null) {
             this.h.edit().putString("answered", str).apply();
         }
         if (z) {
-            this.f.c("purchase_result", new nf1("result", "billing_callback"), new nf1("stage", "purchase_callback"), new nf1("code", Integer.valueOf(cgVar.a)), new nf1("sub_code", Integer.valueOf(cgVar.b)));
+            this.f.d("purchase_result", new yg1("result", "billing_callback"), new yg1("stage", "purchase_callback"), new yg1("code", Integer.valueOf(cgVar.a)), new yg1("sub_code", Integer.valueOf(cgVar.b)));
         }
-        sh2.b1(this.d, null, new lf(this, m10Var, b), 3);
+        wr.vv(this.d, null, new lf(this, s10Var, b), 3);
         int i3 = cgVar.a;
         if (i3 == 0) {
             if (z && (list == null || list.isEmpty())) {
@@ -983,7 +984,7 @@ public final class xf {
                             while (i4 < size) {
                                 Object obj = arrayListC.get(i4);
                                 i4++;
-                                if (j02.c.contains((String) obj)) {
+                                if (h22.d.contains((String) obj)) {
                                     if (purchase.a() != 2) {
                                         break;
                                     }
@@ -994,8 +995,8 @@ public final class xf {
                         }
                     }
                     lg lgVar2 = lg.a;
-                    if (lg.b(purchase.a(), purchase.c())) {
-                        sh2.b1(this.d, null, new qc(this, purchase, cgVar, this.kk, (m10) null), 3);
+                    if (lg.c(purchase.a(), purchase.c())) {
+                        wr.vv(this.d, null, new qc(this, purchase, cgVar, this.kk, (s10) null), 3);
                     }
                 }
             }
@@ -1012,7 +1013,7 @@ public final class xf {
             }
             this.h.edit().remove("started").apply();
             this.kk = false;
-            sh2.b1(this.d, null, new mf(this, m10Var, b), 3);
+            wr.vv(this.d, null, new mf(this, s10Var, b), 3);
         } else if (z) {
             uu("error", i3);
         }
@@ -1029,7 +1030,7 @@ public final class xf {
                 dgVar = null;
             }
         } else {
-            List list2 = list == null ? za0.c : list;
+            List list2 = list == null ? ib0.c : list;
             if (list2.isEmpty()) {
                 lg lgVar4 = lg.a;
                 i = cgVar.a;
@@ -1053,7 +1054,7 @@ public final class xf {
                                 if (i5 < size2) {
                                     Object obj2 = arrayListC2.get(i5);
                                     i5++;
-                                    if (j02.c.contains((String) obj2)) {
+                                    if (h22.d.contains((String) obj2)) {
                                         dgVar = dg.f;
                                     }
                                 } else {
@@ -1074,43 +1075,43 @@ public final class xf {
             }
         }
         dg dgVar2 = dgVar;
-        yx0 yx0Var = this.b;
-        if (dgVar2 == null || yx0Var == null) {
+        ny0 ny0Var = this.b;
+        if (dgVar2 == null || ny0Var == null) {
             return;
         }
-        sh2.b1(this.d, null, new u9((Object) yx0Var, (Comparable) dgVar2, this.h.getString("source", null), m10Var, (byte) 2), 3);
+        wr.vv(this.d, null, new u9((Object) ny0Var, (Comparable) dgVar2, this.h.getString("source", null), s10Var, (byte) 2), 3);
     }
 
     /* JADX WARN: Code duplicated, block: B:7:0x0013  */
-    public final Object ll(String str, n10 n10Var) throws Throwable {
+    public final Object ll(String str, t10 t10Var) {
         nf nfVar;
         boolean zBooleanValue;
-        if (n10Var instanceof nf) {
-            nfVar = (nf) n10Var;
+        if (t10Var instanceof nf) {
+            nfVar = (nf) t10Var;
             int i = nfVar.ii;
             if ((i & Integer.MIN_VALUE) != 0) {
                 nfVar.ii = i - Integer.MIN_VALUE;
             } else {
-                nfVar = new nf(this, n10Var);
+                nfVar = new nf(this, t10Var);
             }
         } else {
-            nfVar = new nf(this, n10Var);
+            nfVar = new nf(this, t10Var);
         }
         Object objPp = nfVar.g;
         int i2 = nfVar.ii;
         try {
             if (i2 == 0) {
-                iq0.d2(objPp);
+                jk2.h3(objPp);
                 lg lgVar = lg.a;
-                gg ggVarE = lg.e(str, jj(this.qq));
-                if (ggVarE != null) {
-                    return ggVarE;
+                gg ggVarF = lg.f(str, jj(this.qq));
+                if (ggVarF != null) {
+                    return ggVarF;
                 }
-                if (str != null && !my1.o(str)) {
+                if (str != null && !e02.m(str)) {
                     nfVar.f = str;
                     nfVar.ii = 1;
                     objPp = pp(nfVar);
-                    Object obj = o20.c;
+                    Object obj = w20.c;
                     if (objPp == obj) {
                         return obj;
                     }
@@ -1118,11 +1119,11 @@ public final class xf {
                 return null;
             }
             if (i2 != 1) {
-                e40.f("call to 'resume' before 'invoke' with coroutine");
+                m40.f("call to 'resume' before 'invoke' with coroutine");
                 return null;
             }
             str = nfVar.f;
-            iq0.d2(objPp);
+            jk2.h3(objPp);
             zBooleanValue = ((Boolean) objPp).booleanValue();
         } catch (CancellationException e) {
             throw e;
@@ -1131,32 +1132,32 @@ public final class xf {
         }
         if (zBooleanValue) {
             lg lgVar2 = lg.a;
-            return lg.e(str, jj(this.qq));
+            return lg.f(str, jj(this.qq));
         }
         return null;
     }
 
-    public final nf1[] mm() {
+    public final yg1[] mm() {
         boolean zC = this.pp.c();
         Integer num = this.ww;
         pe peVarA = this.ss.a("subs:premium_monthly_chess");
         pe peVarA2 = this.ss.a("inapp:premium_monthly_chess");
-        nf1 nf1Var = new nf1("stage", zC ? "product_query" : "connection");
-        nf1 nf1Var2 = new nf1("setup_code", num);
+        yg1 yg1Var = new yg1("stage", zC ? "product_query" : "connection");
+        yg1 yg1Var2 = new yg1("setup_code", num);
         if (zC) {
             num = peVarA != null ? peVarA.a : null;
         }
-        return new nf1[]{nf1Var, nf1Var2, new nf1("code", num), new nf1("query_code", peVarA != null ? peVarA.a : null), new nf1("query_result", peVarA != null ? peVarA.b : null), new nf1("returned", peVarA != null ? Integer.valueOf(peVarA.c) : null), new nf1("offers", peVarA != null ? Integer.valueOf(peVarA.d) : null), new nf1("unfetched", peVarA != null ? Integer.valueOf(peVarA.e) : null), new nf1("unfetched_status", peVarA != null ? peVarA.f : null), new nf1("fallback_code", peVarA2 != null ? peVarA2.a : null), new nf1("fallback_result", peVarA2 != null ? peVarA2.b : null)};
+        return new yg1[]{yg1Var, yg1Var2, new yg1("code", num), new yg1("query_code", peVarA != null ? peVarA.a : null), new yg1("query_result", peVarA != null ? peVarA.b : null), new yg1("returned", peVarA != null ? Integer.valueOf(peVarA.c) : null), new yg1("offers", peVarA != null ? Integer.valueOf(peVarA.d) : null), new yg1("unfetched", peVarA != null ? Integer.valueOf(peVarA.e) : null), new yg1("unfetched_status", peVarA != null ? peVarA.f : null), new yg1("fallback_code", peVarA2 != null ? peVarA2.a : null), new yg1("fallback_result", peVarA2 != null ? peVarA2.b : null)};
     }
 
-    public final Object nn(boolean z, long j, n10 n10Var) {
+    public final Object nn(boolean z, long j, t10 t10Var) {
         ve veVar = ve.c;
         this.vv = veVar;
         this.a.h(Boolean.TRUE);
         return new ue(true, veVar);
     }
 
-    public final Object pp(n10 n10Var) {
+    public final Object pp(t10 t10Var) {
         return Boolean.FALSE;
     }
 
@@ -1168,7 +1169,7 @@ public final class xf {
     /* JADX WARN: Code duplicated, block: B:74:0x0170 A[Catch: all -> 0x01ec, TRY_LEAVE, TryCatch #4 {, blocks: (B:63:0x014f, B:67:0x0160, B:72:0x016a, B:74:0x0170), top: B:109:0x014f }] */
     /* JADX WARN: Code duplicated, block: B:79:0x01a0  */
     /* JADX WARN: Code duplicated, block: B:7:0x001b  */
-    public final Object qq(String str, String str2, n10 n10Var) throws Throwable {
+    public final Object qq(String str, String str2, t10 t10Var) {
         tf tfVar;
         ne neVar;
         ne neVar2;
@@ -1180,69 +1181,69 @@ public final class xf {
         long j;
         long j2;
         Integer numNn;
-        if (n10Var instanceof tf) {
-            tfVar = (tf) n10Var;
+        if (t10Var instanceof tf) {
+            tfVar = (tf) t10Var;
             int i = tfVar.kk;
             if ((i & Integer.MIN_VALUE) != 0) {
                 tfVar.kk = i - Integer.MIN_VALUE;
             } else {
-                tfVar = new tf(this, n10Var);
+                tfVar = new tf(this, t10Var);
             }
         } else {
-            tfVar = new tf(this, n10Var);
+            tfVar = new tf(this, t10Var);
         }
         Object objTt = tfVar.ii;
-        o20 o20Var = o20.c;
+        w20 w20Var = w20.c;
         int i2 = tfVar.kk;
         boolean z = false;
         if (i2 == 0) {
-            iq0.d2(objTt);
-            qf2 qf2Var = new qf2();
-            qf2Var.c = str2;
-            qf2Var.d = str;
+            jk2.h3(objTt);
+            c60 c60Var = new c60();
+            c60Var.c = str2;
+            c60Var.d = str;
             if ("first_party".equals(str)) {
-                e40.qq("Serialized doc id must be provided for first party products.");
+                m40.qq("Serialized doc id must be provided for first party products.");
                 return null;
             }
-            if (((String) qf2Var.c) == null) {
-                e40.qq("Product id must be provided.");
+            if (((String) c60Var.c) == null) {
+                m40.qq("Product id must be provided.");
                 return null;
             }
             if (str == null) {
-                e40.qq("Product type must be provided.");
+                m40.qq("Product type must be provided.");
                 return null;
             }
-            List<pl1> listA2 = oy.a2(new pl1(qf2Var));
-            ol1 ol1Var = new ol1();
-            if (listA2.isEmpty()) {
-                e40.qq("Product list cannot be empty.");
+            List<fn1> listB3 = r40.b3(new fn1(c60Var));
+            en1 en1Var = new en1();
+            if (listB3.isEmpty()) {
+                m40.qq("Product list cannot be empty.");
                 return null;
             }
             HashSet hashSet = new HashSet();
-            for (pl1 pl1Var : listA2) {
-                if (!"play_pass_subs".equals(pl1Var.b)) {
-                    hashSet.add(pl1Var.b);
+            for (fn1 fn1Var : listB3) {
+                if (!"play_pass_subs".equals(fn1Var.b)) {
+                    hashSet.add(fn1Var.b);
                 }
             }
             if (hashSet.size() > 1) {
-                e40.qq("All products should be of the same product type.");
+                m40.qq("All products should be of the same product type.");
                 return null;
             }
-            ul2 ul2VarJj = ul2.jj(listA2);
-            ol1Var.a = ul2VarJj;
-            if (ul2VarJj == null) {
-                e40.qq("Product list must be set to a non empty list.");
+            tn2 tn2VarJj = tn2.jj(listB3);
+            en1Var.a = tn2VarJj;
+            if (tn2VarJj == null) {
+                m40.qq("Product list must be set to a non empty list.");
                 return null;
             }
-            ol1 ol1Var2 = new ol1();
-            ol1Var2.a = ol1Var.a;
-            String strOo = ow1.oo(str, ":", str2);
+            en1 en1Var2 = new en1();
+            en1Var2.a = en1Var.a;
+            String strMm = fy1.mm(str, ":", str2);
             oe oeVar2 = this.ss;
             synchronized (oeVar2) {
                 long j3 = oeVar2.b + 1;
                 oeVar2.b = j3;
-                neVar = new ne(j3, strOo);
-                oeVar2.a.put(strOo, new le(j3, new pe(null, "query_pending", 0, 0, 0, null)));
+                neVar = new ne(j3, strMm);
+                oeVar2.a.put(strMm, new le(j3, new pe(null, "query_pending", 0, 0, 0, null)));
             }
             try {
                 tfVar.f = str;
@@ -1252,12 +1253,12 @@ public final class xf {
                 tf tfVar2 = tfVar;
                 neVar2 = neVar;
                 try {
-                    wm wmVar = new wm(1, f92.zz(tfVar2));
-                    wmVar.vv();
-                    this.pp.e(ol1Var2, new p5(this, neVar2, str, str2, new AtomicBoolean(false), wmVar, (byte) 3));
-                    objTt = wmVar.tt();
-                    if (objTt == o20Var) {
-                        return o20Var;
+                    fn fnVar = new fn(1, wr.oo(tfVar2));
+                    fnVar.vv();
+                    this.pp.e(en1Var2, new p5(this, neVar2, str, str2, new AtomicBoolean(false), fnVar, (byte) 3));
+                    objTt = fnVar.tt();
+                    if (objTt == w20Var) {
+                        return w20Var;
                     }
                     str3 = str2;
                     neVar3 = neVar2;
@@ -1281,9 +1282,9 @@ public final class xf {
                                 z = true;
                             }
                         }
-                        numNn = this.g.nn(ow1.pp("cancel:", str4, ":", str3), "query_cancelled");
+                        numNn = this.g.nn(fy1.nn("cancel:", str4, ":", str3), "query_cancelled");
                         if (numNn != null) {
-                            this.f.c("purchase_result", new nf1("result", "query_cancelled"), new nf1("stage", "product_query"), new nf1("product", str3), new nf1("type", str4), new nf1("stale", Boolean.valueOf(!z)), new nf1("repeats", new Integer(numNn.intValue())));
+                            this.f.d("purchase_result", new yg1("result", "query_cancelled"), new yg1("stage", "product_query"), new yg1("product", str3), new yg1("type", str4), new yg1("stale", Boolean.valueOf(!z)), new yg1("repeats", new Integer(numNn.intValue())));
                         }
                         throw e;
                     }
@@ -1294,14 +1295,14 @@ public final class xf {
             }
         } else {
             if (i2 != 1) {
-                e40.f("call to 'resume' before 'invoke' with coroutine");
+                m40.f("call to 'resume' before 'invoke' with coroutine");
                 return null;
             }
             neVar3 = tfVar.h;
             str3 = tfVar.g;
             str4 = tfVar.f;
             try {
-                iq0.d2(objTt);
+                jk2.h3(objTt);
             } catch (CancellationException e3) {
                 e = e3;
                 oeVar = this.ss;
@@ -1319,9 +1320,9 @@ public final class xf {
                         }
                     }
                 }
-                numNn = this.g.nn(ow1.pp("cancel:", str4, ":", str3), "query_cancelled");
+                numNn = this.g.nn(fy1.nn("cancel:", str4, ":", str3), "query_cancelled");
                 if (numNn != null) {
-                    this.f.c("purchase_result", new nf1("result", "query_cancelled"), new nf1("stage", "product_query"), new nf1("product", str3), new nf1("type", str4), new nf1("stale", Boolean.valueOf(!z)), new nf1("repeats", new Integer(numNn.intValue())));
+                    this.f.d("purchase_result", new yg1("result", "query_cancelled"), new yg1("stage", "product_query"), new yg1("product", str3), new yg1("type", str4), new yg1("stale", Boolean.valueOf(!z)), new yg1("repeats", new Integer(numNn.intValue())));
                 }
                 throw e;
             }
@@ -1329,8 +1330,8 @@ public final class xf {
         af afVar = (af) objTt;
         if (afVar.a.a == 0) {
             for (Object obj : afVar.b) {
-                sk1 sk1Var = (sk1) obj;
-                if (jq0.b(sk1Var.c, str3) && jq0.b(sk1Var.d, str4)) {
+                hm1 hm1Var = (hm1) obj;
+                if (yq0.a(hm1Var.c, str3) && yq0.a(hm1Var.d, str4)) {
                     return obj;
                 }
             }
@@ -1339,63 +1340,63 @@ public final class xf {
     }
 
     /* JADX WARN: Code duplicated, block: B:8:0x0014  */
-    public final Object rr(String str, n10 n10Var) throws Throwable {
+    public final Object rr(String str, t10 t10Var) {
         uf ufVar;
-        if (n10Var instanceof uf) {
-            ufVar = (uf) n10Var;
+        if (t10Var instanceof uf) {
+            ufVar = (uf) t10Var;
             int i = ufVar.h;
             if ((i & Integer.MIN_VALUE) != 0) {
                 ufVar.h = i - Integer.MIN_VALUE;
             } else {
-                ufVar = new uf(this, n10Var);
+                ufVar = new uf(this, t10Var);
             }
         } else {
-            ufVar = new uf(this, n10Var);
+            ufVar = new uf(this, t10Var);
         }
         uf ufVar2 = ufVar;
         Object objA = ufVar2.f;
-        o20 o20Var = o20.c;
+        w20 w20Var = w20.c;
         int i2 = ufVar2.h;
         byte b = 0;
-        m10 m10Var = null;
+        s10 s10Var = null;
         if (i2 == 0) {
-            iq0.d2(objA);
+            jk2.h3(objA);
             byte b2 = 2;
             on onVar = new on(b2);
             onVar.d = str;
             if (str == null) {
-                e40.qq("Product type must be set");
+                m40.qq("Product type must be set");
                 return null;
             }
             on onVar2 = new on(onVar);
             lg lgVar = lg.a;
             i1 i1Var = new i1((byte) 7);
-            df dfVar = new df(this, onVar2, m10Var, b2);
+            df dfVar = new df(this, onVar2, s10Var, b2);
             ufVar2.h = 1;
-            objA = lgVar.a(i1Var, lg.d, new jg(b2, m10Var, b), dfVar, ufVar2);
-            if (objA == o20Var) {
-                return o20Var;
+            objA = lgVar.a(i1Var, lg.d, new jg(b2, s10Var, b), dfVar, ufVar2);
+            if (objA == w20Var) {
+                return w20Var;
             }
         } else {
             if (i2 != 1) {
-                e40.f("call to 'resume' before 'invoke' with coroutine");
+                m40.f("call to 'resume' before 'invoke' with coroutine");
                 return null;
             }
-            iq0.d2(objA);
+            jk2.h3(objA);
         }
         cf cfVar = (cf) objA;
         int i3 = cfVar.a.a;
         if (i3 != 0) {
             this.jj = new Integer(i3);
             String str2 = cfVar.a.c;
-            return new bf(za0.c, true);
+            return new bf(ib0.c, true);
         }
         List list = cfVar.b;
         ArrayList arrayList = new ArrayList();
         for (Object obj : list) {
             Purchase purchase = (Purchase) obj;
             lg lgVar2 = lg.a;
-            if (lg.b(purchase.a(), purchase.c())) {
+            if (lg.c(purchase.a(), purchase.c())) {
                 arrayList.add(obj);
             }
         }
@@ -1405,32 +1406,32 @@ public final class xf {
     public final void ss(boolean z) {
     }
 
-    public final void tt(Purchase purchase, boolean z) {
+    public final void tt(Purchase purchase, boolean z) throws NoSuchAlgorithmException {
         Context context = this.e;
         context.getClass();
         context.getApplicationContext().getSharedPreferences("comeback_offer", 0).edit().putBoolean("shown", true).apply();
-        ap1 ap1Var = bb2.vv;
+        qq1 qq1Var = wc2.vv;
         String strB = purchase.b();
         strB.getClass();
-        String strMm = ap1.mm(strB);
+        String strMm = qq1.mm(strB);
         long j = this.h.getLong("started", 0L);
         long jOptLong = purchase.c.optLong("purchaseTime");
         long jCurrentTimeMillis = System.currentTimeMillis();
         boolean z2 = j > 0 && (z || (jCurrentTimeMillis >= j && jCurrentTimeMillis - j <= 604800000 && jOptLong >= j - 86400000 && jOptLong <= jCurrentTimeMillis + 86400000));
         this.kk = false;
-        m10 m10Var = null;
+        s10 s10Var = null;
         String string = this.h.getString("plan", null);
         String string2 = this.h.getString("source", null);
         String string3 = this.h.getString("attempt", null);
-        boolean z3 = a1.add(strMm) && !jq0.b(this.h.getString("reported", null), strMm);
+        boolean z3 = a1.add(strMm) && !yq0.a(this.h.getString("reported", null), strMm);
         this.h.edit().putString("reported", strMm).remove("started").apply();
         if (z3) {
             uu(z2 ? "confirmed" : "restored", 0);
             if (z2) {
-                sb1 sb1Var = this.uu;
+                y61 y61Var = this.uu;
                 vf vfVar = new vf(this, purchase, string, string2, string3, null);
-                sb1Var.getClass();
-                sh2.b1((k10) sb1Var.c, null, new ee(vfVar, m10Var, (byte) 6), 3);
+                y61Var.getClass();
+                wr.vv((q10) y61Var.c, null, new ee(vfVar, s10Var, (byte) 6), 3);
             }
         }
     }
@@ -1441,27 +1442,27 @@ public final class xf {
         String str3 = null;
         String string = sharedPreferences.getString("plan", null);
         lg lgVar = lg.a;
-        gg ggVarE = lg.e(string, jj(this.qq));
-        nf1 nf1Var = ggVarE != null ? new nf1(Long.valueOf(ggVarE.a), ggVarE.d) : null;
-        nf1 nf1Var2 = new nf1("result", str);
-        nf1 nf1Var3 = new nf1("code", Integer.valueOf(i));
-        nf1 nf1Var4 = new nf1("attempt", sharedPreferences.getString("attempt", null));
-        nf1 nf1Var5 = new nf1("plan", string);
-        nf1 nf1Var6 = new nf1("source", sharedPreferences.getString("source", null));
-        nf1 nf1Var7 = new nf1("price_micros", nf1Var != null ? (Long) nf1Var.c : null);
-        if (nf1Var != null && (str2 = (String) nf1Var.d) != null && !my1.o(str2)) {
+        gg ggVarF = lg.f(string, jj(this.qq));
+        yg1 yg1Var = ggVarF != null ? new yg1(Long.valueOf(ggVarF.a), ggVarF.d) : null;
+        yg1 yg1Var2 = new yg1("result", str);
+        yg1 yg1Var3 = new yg1("code", Integer.valueOf(i));
+        yg1 yg1Var4 = new yg1("attempt", sharedPreferences.getString("attempt", null));
+        yg1 yg1Var5 = new yg1("plan", string);
+        yg1 yg1Var6 = new yg1("source", sharedPreferences.getString("source", null));
+        yg1 yg1Var7 = new yg1("price_micros", yg1Var != null ? (Long) yg1Var.c : null);
+        if (yg1Var != null && (str2 = (String) yg1Var.d) != null && !e02.m(str2)) {
             str3 = str2;
         }
-        nf1[] nf1VarArr = {nf1Var2, nf1Var3, nf1Var4, nf1Var5, nf1Var6, nf1Var7, new nf1("currency", str3)};
-        j52 j52Var = this.f;
-        j52Var.c("purchase_result", nf1VarArr);
-        j52Var.a();
+        yg1[] yg1VarArr = {yg1Var2, yg1Var3, yg1Var4, yg1Var5, yg1Var6, yg1Var7, new yg1("currency", str3)};
+        g72 g72Var = this.f;
+        g72Var.d("purchase_result", yg1VarArr);
+        g72Var.b();
     }
 
     /* JADX WARN: Code duplicated, block: B:28:0x009a  */
     /* JADX WARN: Code duplicated, block: B:36:0x00b1  */
     /* JADX WARN: Code duplicated, block: B:7:0x0019  */
-    public final Object vv(Purchase purchase, String str, String str2, String str3, n10 n10Var) throws Throwable {
+    public final Object vv(Purchase purchase, String str, String str2, String str3, t10 t10Var) {
         wf wfVar;
         lg lgVar;
         Purchase purchase2;
@@ -1471,21 +1472,21 @@ public final class xf {
         String str6;
         hg hgVar;
         String str7 = str;
-        if (n10Var instanceof wf) {
-            wfVar = (wf) n10Var;
+        if (t10Var instanceof wf) {
+            wfVar = (wf) t10Var;
             int i = wfVar.mm;
             if ((i & Integer.MIN_VALUE) != 0) {
                 wfVar.mm = i - Integer.MIN_VALUE;
             } else {
-                wfVar = new wf(this, n10Var);
+                wfVar = new wf(this, t10Var);
             }
         } else {
-            wfVar = new wf(this, n10Var);
+            wfVar = new wf(this, t10Var);
         }
         Object obj = wfVar.kk;
         int i2 = wfVar.mm;
         if (i2 == 0) {
-            iq0.d2(obj);
+            jk2.h3(obj);
             lgVar = lg.a;
             purchase2 = purchase;
             wfVar.f = purchase2;
@@ -1496,14 +1497,14 @@ public final class xf {
             wfVar.jj = str7;
             wfVar.mm = 1;
             objLl = ll(str7, wfVar);
-            Object obj2 = o20.c;
+            Object obj2 = w20.c;
             if (objLl == obj2) {
                 return obj2;
             }
             str5 = str3;
         } else {
             if (i2 != 1) {
-                e40.f("call to 'resume' before 'invoke' with coroutine");
+                m40.f("call to 'resume' before 'invoke' with coroutine");
                 return null;
             }
             str7 = wfVar.jj;
@@ -1511,7 +1512,7 @@ public final class xf {
             String str8 = wfVar.h;
             str4 = wfVar.g;
             Purchase purchase3 = wfVar.f;
-            iq0.d2(obj);
+            jk2.h3(obj);
             objLl = obj;
             purchase2 = purchase3;
             str5 = str8;
@@ -1519,12 +1520,12 @@ public final class xf {
         String str9 = str7;
         String str10 = str4;
         gg ggVar = (gg) objLl;
-        String str11 = (String) ny.j(purchase2.c());
+        String str11 = (String) ty.an(purchase2.c());
         if (ggVar != null) {
             lgVar.getClass();
-            if (str9 == null || my1.o(str9) || str9.equals("default")) {
+            if (str9 == null || e02.m(str9) || str9.equals("default")) {
                 lgVar.getClass();
-                if (str9 != null || my1.o(str9) || str9.equals("default")) {
+                if (str9 != null || e02.m(str9) || str9.equals("default")) {
                     str6 = "plan_missing";
                 } else {
                     str6 = "price_missing";
@@ -1542,17 +1543,17 @@ public final class xf {
             }
             hgVar = new hg("purchase_result", str9, str11, null, null, str6, 96);
         }
-        nf1[] nf1VarArr = {new nf1("attempt", str5), new nf1("plan", hgVar.d), new nf1("source", str10), new nf1("product", hgVar.e), new nf1("price_micros", hgVar.f), new nf1("currency", hgVar.g), new nf1("result", hgVar.b), new nf1("reason", hgVar.h), new nf1("stage", hgVar.c)};
-        j52 j52Var = this.f;
-        j52Var.c(hgVar.a, nf1VarArr);
-        j52Var.a();
-        return da2.a;
+        yg1[] yg1VarArr = {new yg1("attempt", str5), new yg1("plan", hgVar.d), new yg1("source", str10), new yg1("product", hgVar.e), new yg1("price_micros", hgVar.f), new yg1("currency", hgVar.g), new yg1("result", hgVar.b), new yg1("reason", hgVar.h), new yg1("stage", hgVar.c)};
+        g72 g72Var = this.f;
+        g72Var.d(hgVar.a, yg1VarArr);
+        g72Var.b();
+        return zb2.a;
     }
 
     public final void ww(ve veVar) {
         this.vv = veVar;
         lg lgVar = lg.a;
-        if (veVar == ve.h || jq0.b(this.ii, veVar.name())) {
+        if (veVar == ve.h || yq0.a(this.ii, veVar.name())) {
             return;
         }
         this.ii = veVar.name();
@@ -1562,7 +1563,7 @@ public final class xf {
         }
         Integer numNn = this.g.nn("entitlement", veVar.name() + ":" + (num == null ? "-" : num));
         if (numNn != null) {
-            this.f.c("entitlement", new nf1("state", veVar.name()), new nf1("code", num), new nf1("repeats", Integer.valueOf(numNn.intValue())));
+            this.f.d("entitlement", new yg1("state", veVar.name()), new yg1("code", num), new yg1("repeats", Integer.valueOf(numNn.intValue())));
         }
     }
 }

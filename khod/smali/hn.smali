@@ -1,157 +1,198 @@
-.class public final synthetic Lhn;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.class public final enum Lhn;
+.super Ljava/lang/Enum;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# instance fields
-.field public final synthetic c:Lcom/chess/assistant/CaptureService;
+# static fields
+.field public static final enum c:Lhn;
 
-.field public final synthetic d:Ljava/lang/String;
+.field public static final enum d:Lhn;
 
-.field public final synthetic e:Landroid/graphics/RectF;
+.field public static final enum e:Lhn;
 
-.field public final synthetic f:Z
+.field public static final enum f:Lhn;
+
+.field public static final enum g:Lhn;
+
+.field public static final synthetic h:[Lhn;
+
+.field public static final synthetic ii:Lhd0;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/chess/assistant/CaptureService;ZLjava/lang/String;Landroid/graphics/RectF;Z)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 7
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lhn;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lhn;->c:Lcom/chess/assistant/CaptureService;
-
-    .line 5
-    .line 6
-    iput-object p3, p0, Lhn;->d:Ljava/lang/String;
-
-    .line 7
-    .line 8
-    iput-object p4, p0, Lhn;->e:Landroid/graphics/RectF;
-
-    .line 9
-    .line 10
-    iput-boolean p5, p0, Lhn;->f:Z
-
-    .line 11
-    .line 12
-    return-void
-.end method
-
-
-# virtual methods
-.method public final run()V
-    .locals 4
-
-    .line 1
-    iget-object v0, p0, Lhn;->c:Lcom/chess/assistant/CaptureService;
-
-    .line 2
-    .line 3
-    iget-object v0, v0, Lcom/chess/assistant/CaptureService;->p4:Lhf1;
+    const-string v1, "ANY"
 
     .line 4
     .line 5
-    if-eqz v0, :cond_1
+    const/4 v2, 0x0
 
     .line 6
-    .line 7
-    invoke-virtual {v0}, Lhf1;->getEvalBar()Lke1;
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 7
     .line 8
     .line 9
-    .line 10
-    move-result-object v0
+    sput-object v0, Lhn;->c:Lhn;
 
+    .line 10
     .line 11
-    if-eqz v0, :cond_1
+    new-instance v1, Lhn;
 
     .line 12
     .line 13
-    const-string v1, "draughts:"
+    const-string v2, "MOST_PIECES"
 
     .line 14
     .line 15
-    iget-object v2, p0, Lhn;->d:Ljava/lang/String;
+    const/4 v3, 0x1
 
     .line 16
-    .line 17
-    invoke-virtual {v1, v2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 17
     .line 18
     .line 19
-    .line 20
-    move-result-object v1
+    sput-object v1, Lhn;->d:Lhn;
 
+    .line 20
     .line 21
-    iget-object v2, v0, Lke1;->d:Lp01;
+    new-instance v2, Lhn;
 
     .line 22
     .line 23
-    iget-object v3, v2, Lp01;->c:Ljava/lang/Object;
+    const-string v3, "MOST_PIECES_THEN_KINGS"
 
     .line 24
     .line 25
-    check-cast v3, Ljava/lang/String;
+    const/4 v4, 0x2
 
     .line 26
-    .line 27
-    invoke-static {v1, v3}, Ljq0;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 27
     .line 28
     .line 29
-    .line 30
-    move-result v3
+    sput-object v2, Lhn;->e:Lhn;
 
+    .line 30
     .line 31
-    if-nez v3, :cond_0
+    new-instance v3, Lhn;
 
     .line 32
     .line 33
-    iput-object v1, v2, Lp01;->c:Ljava/lang/Object;
+    const-string v4, "KING_FIRST"
 
     .line 34
     .line 35
-    const/4 v1, 0x0
+    const/4 v5, 0x3
 
     .line 36
-    iput-object v1, v2, Lp01;->d:Ljava/lang/Object;
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 37
     .line 38
-    :cond_0
-    iget-object v1, p0, Lhn;->e:Landroid/graphics/RectF;
-
     .line 39
+    sput-object v3, Lhn;->f:Lhn;
+
     .line 40
-    iput-object v1, v0, Lke1;->f:Landroid/graphics/RectF;
-
     .line 41
+    new-instance v4, Lhn;
+
     .line 42
-    iget-boolean p0, p0, Lhn;->f:Z
-
     .line 43
-    .line 44
-    iput-boolean p0, v0, Lke1;->g:Z
+    const-string v5, "ITALIAN"
 
+    .line 44
     .line 45
+    const/4 v6, 0x4
+
     .line 46
-    iget-object p0, v0, Lke1;->a:Lhf1;
+    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 47
     .line 48
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
-
     .line 49
+    sput-object v4, Lhn;->g:Lhn;
+
     .line 50
     .line 51
-    :cond_1
+    filled-new-array {v0, v1, v2, v3, v4}, [Lhn;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object v0
+
+    .line 55
+    sput-object v0, Lhn;->h:[Lhn;
+
+    .line 56
+    .line 57
+    invoke-static {v0}, Lr40;->qq([Ljava/lang/Enum;)Lhd0;
+
+    .line 58
+    .line 59
+    .line 60
+    move-result-object v0
+
+    .line 61
+    sput-object v0, Lhn;->ii:Lhd0;
+
+    .line 62
+    .line 63
     return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lhn;
+    .locals 1
+
+    .line 1
+    const-class v0, Lhn;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Lhn;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[Lhn;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lhn;->h:[Lhn;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lhn;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

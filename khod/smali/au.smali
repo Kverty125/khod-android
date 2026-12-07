@@ -1,41 +1,33 @@
 .class public final synthetic Lau;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Lrk0;
 
 
 # instance fields
 .field public final synthetic c:I
 
-.field public final synthetic d:Ljava/lang/Character;
+.field public final synthetic d:Ljava/util/List;
 
-.field public final synthetic e:Lfk0;
+.field public final synthetic e:Landroid/os/Handler;
 
-.field public final synthetic f:Lcom/chess/assistant/ChessAccessibilityService;
+.field public final synthetic f:S
 
-.field public final synthetic g:I
+.field public final synthetic g:Lxh2;
 
-.field public final synthetic h:I
+.field public final synthetic h:Lpa;
 
-.field public final synthetic ii:Ljava/lang/String;
+.field public final synthetic ii:Lcom/chess/assistant/ChessAccessibilityService;
 
-.field public final synthetic jj:Landroid/os/Handler;
+.field public final synthetic jj:Lyo;
 
-.field public final synthetic kk:Lpa;
-
-.field public final synthetic ll:Lio;
-
-.field public final synthetic mm:Luj0;
-
-.field public final synthetic nn:Lio;
-
-.field public final synthetic oo:Luj0;
+.field public final synthetic kk:Lgk0;
 
 
 # direct methods
-.method public synthetic constructor <init>(IIILpa;Lio;Lio;Luj0;Luj0;Lfk0;Landroid/os/Handler;Lcom/chess/assistant/ChessAccessibilityService;Ljava/lang/Character;Ljava/lang/String;)V
+.method public synthetic constructor <init>(IJLpa;Lyo;Lgk0;Lxh2;Landroid/os/Handler;Lcom/chess/assistant/ChessAccessibilityService;Ljava/util/List;)V
     .locals 0
 
     .line 1
@@ -48,123 +40,162 @@
 
     .line 5
     .line 6
-    iput-object p12, p0, Lau;->d:Ljava/lang/Character;
+    iput-object p10, p0, Lau;->d:Ljava/util/List;
 
     .line 7
     .line 8
-    iput-object p9, p0, Lau;->e:Lfk0;
+    iput-object p8, p0, Lau;->e:Landroid/os/Handler;
 
     .line 9
     .line 10
-    iput-object p11, p0, Lau;->f:Lcom/chess/assistant/ChessAccessibilityService;
+    long-to-int p1, p2
 
     .line 11
+    iput-short p1, p0, Lau;->f:S
+
     .line 12
-    iput p2, p0, Lau;->g:I
-
     .line 13
+    iput-object p7, p0, Lau;->g:Lxh2;
+
     .line 14
-    iput p3, p0, Lau;->h:I
-
     .line 15
+    iput-object p4, p0, Lau;->h:Lpa;
+
     .line 16
-    iput-object p13, p0, Lau;->ii:Ljava/lang/String;
-
     .line 17
+    iput-object p9, p0, Lau;->ii:Lcom/chess/assistant/ChessAccessibilityService;
+
     .line 18
-    iput-object p10, p0, Lau;->jj:Landroid/os/Handler;
-
     .line 19
+    iput-object p5, p0, Lau;->jj:Lyo;
+
     .line 20
-    iput-object p4, p0, Lau;->kk:Lpa;
-
     .line 21
+    iput-object p6, p0, Lau;->kk:Lgk0;
+
     .line 22
-    iput-object p5, p0, Lau;->ll:Lio;
-
     .line 23
-    .line 24
-    iput-object p7, p0, Lau;->mm:Luj0;
-
-    .line 25
-    .line 26
-    iput-object p6, p0, Lau;->nn:Lio;
-
-    .line 27
-    .line 28
-    iput-object p8, p0, Lau;->oo:Luj0;
-
-    .line 29
-    .line 30
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 14
+.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 12
 
     .line 1
-    iget v0, p0, Lau;->c:I
+    iget-short v0, p0, Lau;->f:S
 
     .line 2
     .line 3
-    add-int/lit8 v3, v0, 0x1
+    int-to-long v3, v0
 
     .line 4
+    check-cast p1, Ljava/lang/Boolean;
+
     .line 5
-    iget v1, p0, Lau;->g:I
-
     .line 6
-    .line 7
-    iget v2, p0, Lau;->h:I
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
 
+    .line 7
     .line 8
     .line 9
-    iget-object v4, p0, Lau;->kk:Lpa;
+    move-result p1
 
     .line 10
+    iget-object v8, p0, Lau;->g:Lxh2;
+
     .line 11
-    iget-object v5, p0, Lau;->ll:Lio;
-
     .line 12
-    .line 13
-    iget-object v6, p0, Lau;->nn:Lio;
+    if-nez p1, :cond_0
 
+    .line 13
     .line 14
+    const/4 p0, 0x0
+
     .line 15
-    iget-object v7, p0, Lau;->mm:Luj0;
+    invoke-static {v8, p0}, Lxh2;->f(Lxh2;Z)V
 
     .line 16
     .line 17
-    iget-object v8, p0, Lau;->oo:Luj0;
-
     .line 18
+    goto :goto_0
+
     .line 19
-    iget-object v9, p0, Lau;->e:Lfk0;
+    :cond_0
+    iget-object v11, p0, Lau;->d:Ljava/util/List;
 
     .line 20
     .line 21
-    iget-object v10, p0, Lau;->jj:Landroid/os/Handler;
+    invoke-interface {v11}, Ljava/util/List;->size()I
 
     .line 22
     .line 23
-    iget-object v11, p0, Lau;->f:Lcom/chess/assistant/ChessAccessibilityService;
-
     .line 24
+    move-result p1
+
     .line 25
-    iget-object v12, p0, Lau;->d:Ljava/lang/Character;
+    const/4 v0, 0x1
 
     .line 26
+    sub-int/2addr p1, v0
+
     .line 27
-    iget-object v13, p0, Lau;->ii:Ljava/lang/String;
+    iget v2, p0, Lau;->c:I
 
     .line 28
     .line 29
-    invoke-static/range {v1 .. v13}, Luq1;->i(IIILpa;Lio;Lio;Luj0;Luj0;Lfk0;Landroid/os/Handler;Lcom/chess/assistant/ChessAccessibilityService;Ljava/lang/Character;Ljava/lang/String;)V
+    if-ne v2, p1, :cond_1
 
     .line 30
     .line 31
+    invoke-static {v8, v0}, Lxh2;->f(Lxh2;Z)V
+
     .line 32
-    return-void
+    .line 33
+    .line 34
+    goto :goto_0
+
+    .line 35
+    :cond_1
+    new-instance v1, Lbu;
+
+    .line 36
+    .line 37
+    iget-object v5, p0, Lau;->h:Lpa;
+
+    .line 38
+    .line 39
+    iget-object v6, p0, Lau;->jj:Lyo;
+
+    .line 40
+    .line 41
+    iget-object v7, p0, Lau;->kk:Lgk0;
+
+    .line 42
+    .line 43
+    iget-object v9, p0, Lau;->e:Landroid/os/Handler;
+
+    .line 44
+    .line 45
+    iget-object v10, p0, Lau;->ii:Lcom/chess/assistant/ChessAccessibilityService;
+
+    .line 46
+    .line 47
+    invoke-direct/range {v1 .. v11}, Lbu;-><init>(IJLpa;Lyo;Lgk0;Lxh2;Landroid/os/Handler;Lcom/chess/assistant/ChessAccessibilityService;Ljava/util/List;)V
+
+    .line 48
+    .line 49
+    .line 50
+    invoke-virtual {v9, v1, v3, v4}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
+
+    .line 51
+    .line 52
+    .line 53
+    :goto_0
+    sget-object p0, Lzb2;->a:Lzb2;
+
+    .line 54
+    .line 55
+    return-object p0
 .end method

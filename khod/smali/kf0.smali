@@ -1,144 +1,283 @@
-.class public final Lkf0;
-.super Landroid/animation/AnimatorListenerAdapter;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final synthetic Lkf0;
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Lgk0;
 
 
 # instance fields
-.field public a:Z
+.field public final synthetic c:B
 
-.field public final synthetic b:Llf0;
+.field public final synthetic d:Lqf0;
+
+.field public final synthetic e:J
 
 
 # direct methods
-.method public constructor <init>(Llf0;)V
+.method public synthetic constructor <init>(Lqf0;JB)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lkf0;->b:Llf0;
+    iput-byte p4, p0, Lkf0;->c:B
 
     .line 2
     .line 3
-    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+    iput-object p1, p0, Lkf0;->d:Lqf0;
 
     .line 4
     .line 5
-    .line 6
-    const/4 p1, 0x0
+    iput-wide p2, p0, Lkf0;->e:J
 
+    .line 6
     .line 7
-    iput-boolean p1, p0, Lkf0;->a:Z
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 8
     .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final onAnimationCancel(Landroid/animation/Animator;)V
-    .locals 0
+.method public final a()Ljava/lang/Object;
+    .locals 5
 
     .line 1
-    const/4 p1, 0x1
-
-    .line 2
-    iput-boolean p1, p0, Lkf0;->a:Z
-
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public final onAnimationEnd(Landroid/animation/Animator;)V
-    .locals 2
-
-    .line 1
-    iget-boolean p1, p0, Lkf0;->a:Z
+    iget-byte v0, p0, Lkf0;->c:B
 
     .line 2
     .line 3
-    const/4 v0, 0x0
+    packed-switch v0, :pswitch_data_0
 
     .line 4
-    if-eqz p1, :cond_0
-
     .line 5
     .line 6
-    iput-boolean v0, p0, Lkf0;->a:Z
+    iget-object v0, p0, Lkf0;->d:Lqf0;
 
     .line 7
     .line 8
-    return-void
+    iget-wide v1, p0, Lkf0;->e:J
 
     .line 9
-    :cond_0
-    iget-object p0, p0, Lkf0;->b:Llf0;
-
     .line 10
-    .line 11
-    iget-object p1, p0, Llf0;->zz:Landroid/animation/ValueAnimator;
+    invoke-virtual {v0, v1, v2}, Lqf0;->h(J)Z
 
+    .line 11
     .line 12
     .line 13
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+    move-result p0
 
     .line 14
+    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
     .line 15
     .line 16
-    move-result-object p1
-
     .line 17
-    check-cast p1, Ljava/lang/Float;
+    move-result-object p0
 
     .line 18
+    return-object p0
+
     .line 19
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    :pswitch_0
+    iget-object v0, p0, Lkf0;->d:Lqf0;
 
     .line 20
     .line 21
-    .line 22
-    move-result p1
+    iget-wide v1, p0, Lkf0;->e:J
 
+    .line 22
     .line 23
-    const/4 v1, 0x0
+    invoke-virtual {v0, v1, v2}, Lqf0;->h(J)Z
 
     .line 24
-    cmpl-float p1, p1, v1
-
     .line 25
     .line 26
-    if-nez p1, :cond_1
+    move-result p0
 
     .line 27
-    .line 28
-    iput-byte v0, p0, Llf0;->a0:B
+    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
+    .line 28
     .line 29
     .line 30
-    invoke-virtual {p0, v0}, Llf0;->d(I)V
+    move-result-object p0
 
     .line 31
-    .line 32
-    .line 33
-    return-void
+    return-object p0
 
+    .line 32
+    :pswitch_1
+    iget-object v0, p0, Lkf0;->d:Lqf0;
+
+    .line 33
     .line 34
-    :cond_1
-    const/4 p1, 0x2
+    iget-wide v1, p0, Lkf0;->e:J
 
     .line 35
-    iput-byte p1, p0, Llf0;->a0:B
-
     .line 36
+    monitor-enter v0
+
     .line 37
-    iget-object p0, p0, Llf0;->ss:Lgo1;
+    :try_start_0
+    iget-wide v3, v0, Lqf0;->ll:J
 
     .line 38
     .line 39
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+    cmp-long p0, v3, v1
 
     .line 40
     .line 41
+    if-nez p0, :cond_2
+
     .line 42
-    return-void
+    .line 43
+    iget-boolean p0, v0, Lqf0;->qq:Z
+
+    .line 44
+    .line 45
+    if-nez p0, :cond_2
+
+    .line 46
+    .line 47
+    iget-object p0, v0, Lqf0;->kk:Lpf0;
+
+    .line 48
+    .line 49
+    const/4 v1, 0x0
+
+    .line 50
+    if-nez p0, :cond_0
+
+    .line 51
+    .line 52
+    iput-object v1, v0, Lqf0;->g:Lof0;
+
+    .line 53
+    .line 54
+    iget-object p0, v0, Lqf0;->e:Lxo;
+
+    .line 55
+    .line 56
+    sget-object v2, Ljb0;->c:Ljb0;
+
+    .line 57
+    .line 58
+    invoke-virtual {p0, v1, v2}, Lxo;->g(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 59
+    .line 60
+    .line 61
+    iget-object p0, v0, Lqf0;->h:Lvk0;
+
+    .line 62
+    .line 63
+    sget-object v2, Lib0;->c:Lib0;
+
+    .line 64
+    .line 65
+    invoke-interface {p0, v1, v2}, Lvk0;->g(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 66
+    .line 67
+    .line 68
+    goto :goto_0
+
+    .line 69
+    :cond_0
+    iget-object v2, v0, Lqf0;->e:Lxo;
+
+    .line 70
+    .line 71
+    iget-object v3, v0, Lqf0;->nn:Ljava/util/Map;
+
+    .line 72
+    .line 73
+    invoke-virtual {v2, p0, v3}, Lxo;->g(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 74
+    .line 75
+    .line 76
+    iget-object p0, v0, Lqf0;->h:Lvk0;
+
+    .line 77
+    .line 78
+    iget-object v2, v0, Lqf0;->kk:Lpf0;
+
+    .line 79
+    .line 80
+    iget-object v3, v0, Lqf0;->ii:Ljava/util/List;
+
+    .line 81
+    .line 82
+    invoke-interface {p0, v2, v3}, Lvk0;->g(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 83
+    .line 84
+    .line 85
+    iget-object p0, v0, Lqf0;->kk:Lpf0;
+
+    .line 86
+    .line 87
+    if-eqz p0, :cond_1
+
+    .line 88
+    .line 89
+    new-instance v1, Lof0;
+
+    .line 90
+    .line 91
+    iget-object v2, p0, Lpf0;->a:Ljava/lang/String;
+
+    .line 92
+    .line 93
+    iget p0, p0, Lpf0;->b:I
+
+    .line 94
+    .line 95
+    iget-object v3, v0, Lqf0;->nn:Ljava/util/Map;
+
+    .line 96
+    .line 97
+    invoke-direct {v1, v2, p0, v3}, Lof0;-><init>(Ljava/lang/String;ILjava/util/Map;)V
+
+    .line 98
+    .line 99
+    .line 100
+    :cond_1
+    iput-object v1, v0, Lqf0;->g:Lof0;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 101
+    .line 102
+    :cond_2
+    :goto_0
+    monitor-exit v0
+
+    .line 103
+    sget-object p0, Lzb2;->a:Lzb2;
+
+    .line 104
+    .line 105
+    return-object p0
+
+    .line 106
+    :catchall_0
+    move-exception p0
+
+    .line 107
+    monitor-exit v0
+
+    .line 108
+    throw p0
+
+    .line 109
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

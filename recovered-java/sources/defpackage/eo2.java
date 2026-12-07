@@ -1,74 +1,66 @@
 package defpackage;
 
-import java.util.Arrays;
+import android.app.Activity;
+import android.app.PendingIntent;
+import android.content.Intent;
+import android.os.BadParcelableException;
+import android.os.Bundle;
+import android.os.Parcel;
+import android.os.Parcelable;
+import android.util.Log;
+import com.android.billingclient.api.ProxyBillingActivity;
+import java.lang.ref.WeakReference;
+import java.util.concurrent.CancellationException;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class eo2 extends do2 {
-    public final byte[] e;
+public final class eo2 extends hk2 {
+    public final WeakReference b;
+    public final nn2 c;
 
-    public eo2(byte[] bArr) {
-        bArr.getClass();
-        this.e = bArr;
+    public eo2(WeakReference weakReference, nn2 nn2Var) {
+        super("com.android.vending.billing.IInAppBillingServiceCallback", (byte) 2);
+        this.b = weakReference;
+        this.c = nn2Var;
     }
 
-    @Override // defpackage.do2
-    public final byte b(int i) {
-        return this.e[i];
-    }
-
-    @Override // defpackage.do2
-    public final byte c(int i) {
-        return this.e[i];
-    }
-
-    @Override // defpackage.do2
-    public final int d(int i, int i2) {
-        return vo2.a(i, this.e, 0, i2);
-    }
-
-    @Override // defpackage.do2
-    public final int e() {
-        return this.e.length;
-    }
-
-    @Override // defpackage.do2
-    public final do2 f(int i, int i2) {
-        byte[] bArr = this.e;
-        int iIi = do2.ii(0, i2, bArr.length);
-        return iIi == 0 ? do2.d : new co2(bArr, 0, iIi);
-    }
-
-    @Override // defpackage.do2
-    public final void g(fo2 fo2Var) {
-        byte[] bArr = this.e;
-        fo2Var.b(bArr, 0, bArr.length);
-    }
-
-    @Override // defpackage.do2
-    public final boolean h(do2 do2Var) {
-        boolean z = do2Var instanceof eo2;
-        byte[] bArr = this.e;
-        if (z) {
-            return Arrays.equals(bArr, ((eo2) do2Var).e);
-        }
-        boolean z2 = do2Var instanceof co2;
-        if (!z2) {
-            return do2Var.h(this);
-        }
-        co2 co2Var = (co2) do2Var;
-        int i = co2Var.g;
-        int length = bArr.length;
-        if (length > i) {
-            throw new IllegalArgumentException("Length too large: " + length + length);
-        }
-        if (length > i) {
-            e40.qq(in0.mm(length, i, "Ran off end of other: 0, ", ", "));
+    @Override // defpackage.hk2
+    public final boolean f(int i, Parcel parcel, Parcel parcel2) {
+        if (i != 1) {
             return false;
         }
-        if (z) {
-            return do2.kk(bArr, 0, ((eo2) do2Var).e, 0, length);
+        Parcelable.Creator creator = Bundle.CREATOR;
+        Bundle bundle = (Bundle) an2.a(parcel);
+        int iDataAvail = parcel.dataAvail();
+        if (iDataAvail > 0) {
+            throw new BadParcelableException(uj0.nn("Parcel data not fully consumed, unread size: ", iDataAvail));
         }
-        return z2 ? do2.kk(bArr, 0, co2Var.e, co2Var.f, length) : do2Var.f(0, length).equals(f(0, length));
+        nn2 nn2Var = this.c;
+        if (nn2Var == null) {
+            int i2 = wn2.a;
+            Log.isLoggable("BillingClient", 5);
+        } else if (bundle == null) {
+            nn2Var.send(0, null);
+        } else {
+            Activity activity = (Activity) this.b.get();
+            PendingIntent pendingIntent = (PendingIntent) bundle.getParcelable("KEY_LAUNCH_INTENT");
+            if (activity == null || pendingIntent == null) {
+                nn2Var.send(0, null);
+                int i3 = wn2.a;
+                Log.isLoggable("BillingClient", 5);
+            } else {
+                try {
+                    Intent intent = new Intent(activity, (Class<?>) ProxyBillingActivity.class);
+                    intent.putExtra("in_app_message_result_receiver", nn2Var);
+                    intent.putExtra("IN_APP_MESSAGE_INTENT", pendingIntent);
+                    activity.startActivity(intent);
+                } catch (CancellationException unused) {
+                    nn2Var.send(0, null);
+                    wn2.h("BillingClient");
+                }
+            }
+        }
+        parcel2.writeNoException();
+        return true;
     }
 }

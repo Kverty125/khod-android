@@ -13,16 +13,16 @@ import android.os.Environment;
 import android.os.ParcelFileDescriptor;
 import android.text.TextUtils;
 import android.webkit.MimeTypeMap;
-import defpackage.dg0;
-import defpackage.e40;
-import defpackage.ow1;
+import defpackage.fy1;
+import defpackage.m40;
+import defpackage.pg0;
 import java.io.File;
 import java.io.IOException;
 import java.util.HashMap;
 import java.util.Map;
 import org.xmlpull.v1.XmlPullParserException;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public class FileProvider extends ContentProvider {
     public static final String[] g = {"_display_name", "_size"};
@@ -31,23 +31,23 @@ public class FileProvider extends ContentProvider {
     public final Object c;
     public final int d;
     public String e;
-    public dg0 f;
+    public pg0 f;
 
     public FileProvider(int i) {
         this.c = new Object();
         this.d = i;
     }
 
-    public static dg0 b(int i, Context context, String str) {
-        dg0 dg0VarD;
+    public static pg0 b(int i, Context context, String str) {
+        pg0 pg0VarD;
         HashMap map = ii;
         synchronized (map) {
-            dg0VarD = (dg0) map.get(str);
-            if (dg0VarD == null) {
+            pg0VarD = (pg0) map.get(str);
+            if (pg0VarD == null) {
                 try {
                     try {
-                        dg0VarD = d(i, context, str);
-                        map.put(str, dg0VarD);
+                        pg0VarD = d(i, context, str);
+                        map.put(str, pg0VarD);
                     } catch (XmlPullParserException e) {
                         throw new IllegalArgumentException("Failed to parse android.support.FILE_PROVIDER_PATHS meta-data", e);
                     }
@@ -56,39 +56,39 @@ public class FileProvider extends ContentProvider {
                 }
             }
         }
-        return dg0VarD;
+        return pg0VarD;
     }
 
     public static Uri c(Context context, String str, File file) {
-        dg0 dg0VarB = b(0, context, str);
+        pg0 pg0VarB = b(0, context, str);
         try {
             String canonicalPath = file.getCanonicalPath();
             Map.Entry entry = null;
-            for (Map.Entry entry2 : dg0VarB.b.entrySet()) {
+            for (Map.Entry entry2 : pg0VarB.b.entrySet()) {
                 String path = ((File) entry2.getValue()).getPath();
                 if (e(canonicalPath).startsWith(e(path).concat("/")) && (entry == null || path.length() > ((File) entry.getValue()).getPath().length())) {
                     entry = entry2;
                 }
             }
             if (entry == null) {
-                e40.qq(ow1.zz("Failed to find configured root that contains ", canonicalPath));
+                m40.qq(fy1.xx("Failed to find configured root that contains ", canonicalPath));
                 return null;
             }
             String path2 = ((File) entry.getValue()).getPath();
-            return new Uri.Builder().scheme("content").authority(dg0VarB.a).encodedPath(Uri.encode((String) entry.getKey()) + '/' + Uri.encode(path2.endsWith("/") ? canonicalPath.substring(path2.length()) : canonicalPath.substring(path2.length() + 1), "/")).build();
+            return new Uri.Builder().scheme("content").authority(pg0VarB.a).encodedPath(Uri.encode((String) entry.getKey()) + '/' + Uri.encode(path2.endsWith("/") ? canonicalPath.substring(path2.length()) : canonicalPath.substring(path2.length() + 1), "/")).build();
         } catch (IOException unused) {
-            e40.pp(file, "Failed to resolve canonical path for ");
+            m40.pp(file, "Failed to resolve canonical path for ");
             return null;
         }
     }
 
     /* JADX WARN: Code duplicated, block: B:41:0x00b1  */
-    public static dg0 d(int i, Context context, String str) throws XmlPullParserException, IOException {
+    public static pg0 d(int i, Context context, String str) throws XmlPullParserException, IOException {
         File externalStorageDirectory;
-        dg0 dg0Var = new dg0(str);
+        pg0 pg0Var = new pg0(str);
         ProviderInfo providerInfoResolveContentProvider = context.getPackageManager().resolveContentProvider(str, 128);
         if (providerInfoResolveContentProvider == null) {
-            e40.qq(ow1.zz("Couldn't find meta-data for provider with authority ", str));
+            m40.qq(fy1.xx("Couldn't find meta-data for provider with authority ", str));
             return null;
         }
         if (providerInfoResolveContentProvider.metaData == null && i != 0) {
@@ -98,13 +98,13 @@ public class FileProvider extends ContentProvider {
         }
         XmlResourceParser xmlResourceParserLoadXmlMetaData = providerInfoResolveContentProvider.loadXmlMetaData(context.getPackageManager(), "android.support.FILE_PROVIDER_PATHS");
         if (xmlResourceParserLoadXmlMetaData == null) {
-            e40.qq("Missing android.support.FILE_PROVIDER_PATHS meta-data");
+            m40.qq("Missing android.support.FILE_PROVIDER_PATHS meta-data");
             return null;
         }
         while (true) {
             int next = xmlResourceParserLoadXmlMetaData.next();
             if (next == 1) {
-                return dg0Var;
+                return pg0Var;
             }
             if (next == 2) {
                 String name = xmlResourceParserLoadXmlMetaData.getName();
@@ -150,11 +150,11 @@ public class FileProvider extends ContentProvider {
                         externalStorageDirectory = new File(externalStorageDirectory, str2);
                     }
                     if (TextUtils.isEmpty(attributeValue)) {
-                        e40.qq("Name must not be empty");
+                        m40.qq("Name must not be empty");
                         return null;
                     }
                     try {
-                        dg0Var.b.put(attributeValue, externalStorageDirectory.getCanonicalFile());
+                        pg0Var.b.put(attributeValue, externalStorageDirectory.getCanonicalFile());
                     } catch (IOException e) {
                         throw new IllegalArgumentException("Failed to resolve canonical path for " + externalStorageDirectory, e);
                     }
@@ -167,19 +167,19 @@ public class FileProvider extends ContentProvider {
         return (str.length() <= 0 || str.charAt(str.length() + (-1)) != '/') ? str : str.substring(0, str.length() - 1);
     }
 
-    public final dg0 a() {
-        dg0 dg0VarB;
+    public final pg0 a() {
+        pg0 pg0VarB;
         synchronized (this.c) {
             if (this.e == null) {
                 throw new NullPointerException("mAuthority is null. Did you override attachInfo and did not call super.attachInfo()?");
             }
-            dg0VarB = this.f;
-            if (dg0VarB == null) {
-                dg0VarB = b(this.d, getContext(), this.e);
-                this.f = dg0VarB;
+            pg0VarB = this.f;
+            if (pg0VarB == null) {
+                pg0VarB = b(this.d, getContext(), this.e);
+                this.f = pg0VarB;
             }
         }
-        return dg0VarB;
+        return pg0VarB;
     }
 
     @Override // android.content.ContentProvider
@@ -250,7 +250,7 @@ public class FileProvider extends ContentProvider {
             i = 939524096;
         } else {
             if (!"rwt".equals(str)) {
-                e40.qq(ow1.zz("Invalid mode: ", str));
+                m40.qq(fy1.xx("Invalid mode: ", str));
                 return null;
             }
             i = 1006632960;

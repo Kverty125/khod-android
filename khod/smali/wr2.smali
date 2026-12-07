@@ -1,106 +1,104 @@
 .class public final Lwr2;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Lmq2;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# instance fields
-.field public final a:Landroid/content/Context;
-
-
-# direct methods
-.method public constructor <init>(Landroid/content/Context;)V
+# virtual methods
+.method public final c(Lgs2;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {p0}, Lmq2;->b()V
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lwr2;->a:Landroid/content/Context;
+    iget-object p0, p0, Lmq2;->d:Lnq2;
 
     .line 5
     .line 6
-    return-void
-.end method
+    check-cast p0, Lxr2;
 
-.method public static a(Ljava/io/File;)J
-    .locals 5
-
-    .line 1
-    invoke-virtual {p0}, Ljava/io/File;->isDirectory()Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
-
-    .line 5
-    if-nez v0, :cond_0
-
-    .line 6
     .line 7
-    invoke-virtual {p0}, Ljava/io/File;->length()J
-
     .line 8
+    invoke-virtual {p1}, Lmq2;->a()Lnq2;
+
     .line 9
     .line 10
-    move-result-wide v0
-
     .line 11
-    return-wide v0
+    move-result-object p1
 
     .line 12
-    :cond_0
-    invoke-virtual {p0}, Ljava/io/File;->listFiles()[Ljava/io/File;
+    check-cast p1, Lhs2;
 
     .line 13
     .line 14
+    invoke-static {p0, p1}, Lxr2;->ww(Lxr2;Lhs2;)V
+
     .line 15
-    move-result-object p0
-
     .line 16
-    const-wide/16 v0, 0x0
-
     .line 17
-    .line 18
-    if-eqz p0, :cond_1
+    return-void
+.end method
 
-    .line 19
-    .line 20
-    const/4 v2, 0x0
+.method public final d(Lzs2;)V
+    .locals 0
 
-    .line 21
-    :goto_0
-    array-length v3, p0
+    .line 1
+    invoke-virtual {p0}, Lmq2;->b()V
 
-    .line 22
-    if-ge v2, v3, :cond_1
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lmq2;->d:Lnq2;
 
-    .line 23
-    .line 24
-    aget-object v3, p0, v2
+    .line 5
+    .line 6
+    check-cast p0, Lxr2;
 
-    .line 25
-    .line 26
-    invoke-static {v3}, Lwr2;->a(Ljava/io/File;)J
+    .line 7
+    .line 8
+    invoke-virtual {p1}, Lmq2;->a()Lnq2;
 
-    .line 27
-    .line 28
-    .line 29
-    move-result-wide v3
+    .line 9
+    .line 10
+    .line 11
+    move-result-object p1
 
-    .line 30
-    add-long/2addr v0, v3
+    .line 12
+    check-cast p1, Lat2;
 
-    .line 31
-    add-int/lit8 v2, v2, 0x1
+    .line 13
+    .line 14
+    invoke-static {p0, p1}, Lxr2;->qq(Lxr2;Lat2;)V
 
-    .line 32
-    .line 33
-    goto :goto_0
+    .line 15
+    .line 16
+    .line 17
+    return-void
+.end method
 
-    .line 34
-    :cond_1
-    return-wide v0
+.method public final e(I)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Lmq2;->b()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lmq2;->d:Lnq2;
+
+    .line 5
+    .line 6
+    check-cast p0, Lxr2;
+
+    .line 7
+    .line 8
+    invoke-static {p0, p1}, Lxr2;->rr(Lxr2;I)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
 .end method

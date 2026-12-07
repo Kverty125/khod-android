@@ -1,78 +1,87 @@
 .class public final Lep0;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Landroid/os/IInterface;
 
 
 # instance fields
-.field public a:I
-
-
-# direct methods
-.method public constructor <init>(I)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput p1, p0, Lep0;->a:I
-
-    .line 5
-    .line 6
-    return-void
-.end method
+.field public a:Landroid/os/IBinder;
 
 
 # virtual methods
-.method public final a(ZZ)Z
-    .locals 1
+.method public final asBinder()Landroid/os/IBinder;
+    .locals 0
 
     .line 1
-    const/4 v0, 0x0
+    iget-object p0, p0, Lep0;->a:Landroid/os/IBinder;
 
     .line 2
-    if-nez p1, :cond_0
+    .line 3
+    return-object p0
+.end method
 
+.method public final b([Ljava/lang/String;)V
+    .locals 2
+
+    .line 1
+    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
+
+    .line 2
     .line 3
     .line 4
-    iput v0, p0, Lep0;->a:I
+    move-result-object v0
 
     .line 5
-    .line 6
-    return v0
+    :try_start_0
+    const-string v1, "androidx.room.IMultiInstanceInvalidationCallback"
 
+    .line 6
     .line 7
-    :cond_0
-    if-nez p2, :cond_1
+    invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
     .line 8
     .line 9
-    iget p1, p0, Lep0;->a:I
-
     .line 10
+    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeStringArray([Ljava/lang/String;)V
+
     .line 11
-    const/4 p2, 0x1
-
     .line 12
-    add-int/2addr p1, p2
-
     .line 13
-    iput p1, p0, Lep0;->a:I
+    iget-object p0, p0, Lep0;->a:Landroid/os/IBinder;
 
     .line 14
     .line 15
-    const/4 p0, 0x5
+    const/4 p1, 0x0
 
     .line 16
-    if-lt p1, p0, :cond_1
+    const/4 v1, 0x1
 
     .line 17
-    .line 18
-    return p2
+    invoke-interface {p0, v1, v0, p1, v1}, Landroid/os/IBinder;->transact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    .line 18
     .line 19
-    :cond_1
-    return v0
+    .line 20
+    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
+
+    .line 21
+    .line 22
+    .line 23
+    return-void
+
+    .line 24
+    :catchall_0
+    move-exception p0
+
+    .line 25
+    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
+
+    .line 26
+    .line 27
+    .line 28
+    throw p0
 .end method

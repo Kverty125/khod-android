@@ -1,6 +1,6 @@
 .class public final Lw8;
-.super Lwv1;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Lnx1;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
 .implements Ljava/util/Map;
@@ -77,7 +77,7 @@
     move-result-object v0
 
     .line 15
-    invoke-super {p0, v0}, Lwv1;->containsKey(Ljava/lang/Object;)Z
+    invoke-super {p0, v0}, Lnx1;->containsKey(Ljava/lang/Object;)Z
 
     .line 16
     .line 17
@@ -106,7 +106,7 @@
     .locals 2
 
     .line 1
-    iget v0, p0, Lwv1;->e:I
+    iget v0, p0, Lnx1;->e:I
 
     .line 2
     .line 3
@@ -139,7 +139,7 @@
     move-result-object v1
 
     .line 17
-    invoke-super {p0, v1}, Lwv1;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-super {p0, v1}, Lnx1;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 18
     .line 19
@@ -148,7 +148,7 @@
 
     .line 21
     :cond_0
-    iget p0, p0, Lwv1;->e:I
+    iget p0, p0, Lnx1;->e:I
 
     .line 22
     .line 23
@@ -202,7 +202,7 @@
     .locals 4
 
     .line 1
-    iget v0, p0, Lwv1;->e:I
+    iget v0, p0, Lnx1;->e:I
 
     .line 2
     .line 3
@@ -217,11 +217,11 @@
     add-int/2addr v1, v0
 
     .line 8
-    iget v0, p0, Lwv1;->e:I
+    iget v0, p0, Lnx1;->e:I
 
     .line 9
     .line 10
-    iget-object v2, p0, Lwv1;->c:[I
+    iget-object v2, p0, Lnx1;->c:[I
 
     .line 11
     .line 12
@@ -240,11 +240,11 @@
     move-result-object v2
 
     .line 19
-    iput-object v2, p0, Lwv1;->c:[I
+    iput-object v2, p0, Lnx1;->c:[I
 
     .line 20
     .line 21
-    iget-object v2, p0, Lwv1;->d:[Ljava/lang/Object;
+    iget-object v2, p0, Lnx1;->d:[Ljava/lang/Object;
 
     .line 22
     .line 23
@@ -260,12 +260,12 @@
     move-result-object v1
 
     .line 29
-    iput-object v1, p0, Lwv1;->d:[Ljava/lang/Object;
+    iput-object v1, p0, Lnx1;->d:[Ljava/lang/Object;
 
     .line 30
     .line 31
     :cond_0
-    iget v1, p0, Lwv1;->e:I
+    iget v1, p0, Lnx1;->e:I
 
     .line 32
     .line 33
@@ -330,7 +330,7 @@
     move-result-object v0
 
     .line 63
-    invoke-virtual {p0, v1, v0}, Lwv1;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p0, v1, v0}, Lnx1;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 64
     .line 65

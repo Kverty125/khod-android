@@ -1,9 +1,9 @@
 .class public final synthetic Lcp;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Lvk0;
 
 
 # instance fields
@@ -11,19 +11,15 @@
 
 .field public final synthetic d:Ljava/lang/String;
 
-.field public final synthetic e:Landroid/content/SharedPreferences;
+.field public final synthetic e:Landroid/graphics/Rect;
 
-.field public final synthetic f:Ljava/lang/String;
+.field public final synthetic f:Z
 
-.field public final synthetic g:Ljava/lang/String;
-
-.field public final synthetic h:I
-
-.field public final synthetic ii:I
+.field public final synthetic g:Lyo;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/chess/assistant/CaptureService;Ljava/lang/String;Landroid/content/SharedPreferences;Ljava/lang/String;Ljava/lang/String;II)V
+.method public synthetic constructor <init>(Lcom/chess/assistant/CaptureService;Ljava/lang/String;Landroid/graphics/Rect;ZLyo;)V
     .locals 0
 
     .line 1
@@ -40,217 +36,133 @@
 
     .line 7
     .line 8
-    iput-object p3, p0, Lcp;->e:Landroid/content/SharedPreferences;
+    iput-object p3, p0, Lcp;->e:Landroid/graphics/Rect;
 
     .line 9
     .line 10
-    iput-object p4, p0, Lcp;->f:Ljava/lang/String;
+    iput-boolean p4, p0, Lcp;->f:Z
 
     .line 11
     .line 12
-    iput-object p5, p0, Lcp;->g:Ljava/lang/String;
+    iput-object p5, p0, Lcp;->g:Lyo;
 
     .line 13
     .line 14
-    iput p6, p0, Lcp;->h:I
-
-    .line 15
-    .line 16
-    iput p7, p0, Lcp;->ii:I
-
-    .line 17
-    .line 18
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 7
+.method public final g(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 10
 
     .line 1
-    iget-object v0, p0, Lcp;->c:Lcom/chess/assistant/CaptureService;
+    iget-object v1, p0, Lcp;->c:Lcom/chess/assistant/CaptureService;
 
     .line 2
     .line 3
-    iget-object v1, p0, Lcp;->d:Ljava/lang/String;
+    iget-object v5, p0, Lcp;->d:Ljava/lang/String;
 
     .line 4
     .line 5
-    iget-object v2, p0, Lcp;->e:Landroid/content/SharedPreferences;
+    iget-object v6, p0, Lcp;->e:Landroid/graphics/Rect;
 
     .line 6
     .line 7
-    iget-object v3, p0, Lcp;->f:Ljava/lang/String;
+    iget-boolean v7, p0, Lcp;->f:Z
 
     .line 8
     .line 9
-    iget-object v4, p0, Lcp;->g:Ljava/lang/String;
+    iget-object v2, p0, Lcp;->g:Lyo;
 
     .line 10
     .line 11
-    iget v5, p0, Lcp;->h:I
+    check-cast p1, Ljava/lang/Character;
 
     .line 12
     .line 13
-    iget p0, p0, Lcp;->ii:I
+    invoke-virtual {p1}, Ljava/lang/Character;->charValue()C
 
     .line 14
     .line 15
-    iget-boolean v6, v0, Lcom/chess/assistant/CaptureService;->u:Z
-
     .line 16
+    move-result v8
+
     .line 17
-    if-nez v6, :cond_0
+    move-object v9, p2
 
     .line 18
+    check-cast v9, Lrk0;
+
     .line 19
-    iget-boolean v6, v0, Lcom/chess/assistant/CaptureService;->M:Z
-
     .line 20
+    sget-boolean p0, Lcom/chess/assistant/CaptureService;->M5:Z
+
     .line 21
-    if-nez v6, :cond_0
-
     .line 22
-    .line 23
-    invoke-static {v0}, Landroid/provider/Settings;->canDrawOverlays(Landroid/content/Context;)Z
+    invoke-virtual {v9}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 23
     .line 24
     .line 25
-    .line 26
-    move-result v6
+    sget-object p0, Lfw;->a:Lgq1;
 
+    .line 26
     .line 27
-    if-eqz v6, :cond_0
+    iget-object p0, v1, Lcom/chess/assistant/CaptureService;->k2:Ljava/lang/String;
 
     .line 28
     .line 29
-    iget-object v6, v0, Lcom/chess/assistant/CaptureService;->F4:Lq12;
+    invoke-static {p0}, Lfw;->c(Ljava/lang/String;)Ljava/lang/String;
 
     .line 30
     .line 31
-    invoke-virtual {v6}, Lq12;->a()Ljava/lang/Object;
-
     .line 32
-    .line 33
-    .line 34
-    move-result-object v6
+    move-result-object v3
 
+    .line 33
+    iget-object v4, v1, Lcom/chess/assistant/CaptureService;->k2:Ljava/lang/String;
+
+    .line 34
     .line 35
-    check-cast v6, Lzn0;
+    :try_start_0
+    iget-object p0, v1, Lcom/chess/assistant/CaptureService;->j3:Ljava/util/concurrent/ScheduledExecutorService;
 
     .line 36
     .line 37
-    invoke-virtual {v6, v1}, Lzn0;->c(Ljava/lang/String;)V
+    new-instance v0, Lvp;
 
     .line 38
     .line 39
-    .line 40
-    invoke-interface {v2}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+    invoke-direct/range {v0 .. v9}, Lvp;-><init>(Lcom/chess/assistant/CaptureService;Lyo;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Landroid/graphics/Rect;ZCLrk0;)V
 
+    .line 40
     .line 41
     .line 42
+    invoke-interface {p0, v0}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+    :try_end_0
+    .catch Ljava/util/concurrent/RejectedExecutionException; {:try_start_0 .. :try_end_0} :catch_0
+
     .line 43
-    move-result-object v1
-
     .line 44
-    invoke-interface {v1, v3, v4}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
-
     .line 45
-    .line 46
-    .line 47
-    move-result-object v1
+    goto :goto_0
 
+    .line 46
+    :catch_0
+    sget-object p0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    .line 47
     .line 48
-    invoke-interface {v1}, Landroid/content/SharedPreferences$Editor;->apply()V
+    invoke-interface {v9, p0}, Lrk0;->h(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 49
     .line 50
     .line 51
-    sget-object v1, Lq31;->a:Lq31;
+    :goto_0
+    sget-object p0, Lzb2;->a:Lzb2;
 
     .line 52
     .line 53
-    sub-int p0, v5, p0
-
-    .line 54
-    .line 55
-    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 56
-    .line 57
-    .line 58
-    move-result-object p0
-
-    .line 59
-    new-instance v1, Lnf1;
-
-    .line 60
-    .line 61
-    const-string v2, "left"
-
-    .line 62
-    .line 63
-    invoke-direct {v1, v2, p0}, Lnf1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
-
-    .line 64
-    .line 65
-    .line 66
-    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 67
-    .line 68
-    .line 69
-    move-result-object p0
-
-    .line 70
-    new-instance v2, Lnf1;
-
-    .line 71
-    .line 72
-    const-string v3, "cap"
-
-    .line 73
-    .line 74
-    invoke-direct {v2, v3, p0}, Lnf1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
-
-    .line 75
-    .line 76
-    .line 77
-    iget-object p0, v0, Lcom/chess/assistant/CaptureService;->V1:Ljava/lang/String;
-
-    .line 78
-    .line 79
-    new-instance v3, Lnf1;
-
-    .line 80
-    .line 81
-    const-string v4, "platform"
-
-    .line 82
-    .line 83
-    invoke-direct {v3, v4, p0}, Lnf1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
-
-    .line 84
-    .line 85
-    .line 86
-    filled-new-array {v1, v2, v3}, [Lnf1;
-
-    .line 87
-    .line 88
-    .line 89
-    move-result-object p0
-
-    .line 90
-    const-string v1, "usage_warning"
-
-    .line 91
-    .line 92
-    invoke-static {v0, v1, p0}, Lq31;->b(Landroid/content/Context;Ljava/lang/String;[Lnf1;)V
-
-    .line 93
-    .line 94
-    .line 95
-    :cond_0
-    return-void
+    return-object p0
 .end method

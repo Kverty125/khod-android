@@ -1,6 +1,33 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class cl2 extends al2 implements el2 {
+public abstract class cl2 implements Runnable {
+    public final z42 c;
+
+    public cl2() {
+        this.c = null;
+    }
+
+    public void a(Exception exc) {
+        z42 z42Var = this.c;
+        if (z42Var != null) {
+            z42Var.a(exc);
+        }
+    }
+
+    public abstract void b();
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        try {
+            b();
+        } catch (Exception e) {
+            a(e);
+        }
+    }
+
+    public cl2(z42 z42Var) {
+        this.c = z42Var;
+    }
 }

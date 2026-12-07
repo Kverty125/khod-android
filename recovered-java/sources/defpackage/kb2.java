@@ -1,131 +1,69 @@
 package defpackage;
 
-import android.content.res.Resources;
-import android.graphics.PorterDuff;
-import android.graphics.Rect;
-import android.graphics.Region;
-import android.graphics.drawable.Drawable;
+import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class kb2 extends Drawable {
-    public Drawable c;
+public final class kb2 {
+    public final String a;
+    public final String b;
+    public final ArrayList c;
 
-    @Override // android.graphics.drawable.Drawable
-    public void applyTheme(Resources.Theme theme) {
-        Drawable drawable = this.c;
-        if (drawable != null) {
-            drawable.applyTheme(theme);
+    public kb2(String str, String str2, ArrayList arrayList) {
+        this.a = str;
+        this.b = str2;
+        this.c = arrayList;
+    }
+
+    public final d02 a() {
+        if (b("UCI_LimitStrength") != null) {
+            mb2 mb2VarB = b("UCI_Elo");
+            if ((mb2VarB != null ? mb2VarB.d : null) != null) {
+                return d02.f;
+            }
         }
+        mb2 mb2VarB2 = b("Skill Level");
+        return (mb2VarB2 != null ? mb2VarB2.d : null) != null ? d02.e : d02.c;
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void clearColorFilter() {
-        Drawable drawable = this.c;
-        if (drawable != null) {
-            drawable.clearColorFilter();
-        } else {
-            super.clearColorFilter();
+    public final mb2 b(String str) {
+        Object obj;
+        ArrayList arrayList = this.c;
+        int size = arrayList.size();
+        int i = 0;
+        while (i < size) {
+            obj = arrayList.get(i);
+            i++;
+            if (((mb2) obj).a.equalsIgnoreCase(str)) {
+                return (mb2) obj;
+            }
         }
+        obj = null;
+        return (mb2) obj;
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final Drawable getCurrent() {
-        Drawable drawable = this.c;
-        return drawable != null ? drawable.getCurrent() : super.getCurrent();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getMinimumHeight() {
-        Drawable drawable = this.c;
-        return drawable != null ? drawable.getMinimumHeight() : super.getMinimumHeight();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getMinimumWidth() {
-        Drawable drawable = this.c;
-        return drawable != null ? drawable.getMinimumWidth() : super.getMinimumWidth();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final boolean getPadding(Rect rect) {
-        Drawable drawable = this.c;
-        return drawable != null ? drawable.getPadding(rect) : super.getPadding(rect);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int[] getState() {
-        Drawable drawable = this.c;
-        return drawable != null ? drawable.getState() : super.getState();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final Region getTransparentRegion() {
-        Drawable drawable = this.c;
-        return drawable != null ? drawable.getTransparentRegion() : super.getTransparentRegion();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void jumpToCurrentState() {
-        Drawable drawable = this.c;
-        if (drawable != null) {
-            drawable.jumpToCurrentState();
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public boolean onLevelChange(int i) {
-        Drawable drawable = this.c;
-        return drawable != null ? drawable.setLevel(i) : super.onLevelChange(i);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setChangingConfigurations(int i) {
-        Drawable drawable = this.c;
-        if (drawable != null) {
-            drawable.setChangingConfigurations(i);
-        } else {
-            super.setChangingConfigurations(i);
+        if (!(obj instanceof kb2)) {
+            return false;
         }
+        kb2 kb2Var = (kb2) obj;
+        return yq0.a(this.a, kb2Var.a) && yq0.a(this.b, kb2Var.b) && this.c.equals(kb2Var.c);
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void setColorFilter(int i, PorterDuff.Mode mode) {
-        Drawable drawable = this.c;
-        if (drawable != null) {
-            drawable.setColorFilter(i, mode);
-        } else {
-            super.setColorFilter(i, mode);
-        }
+    public final int hashCode() {
+        String str = this.a;
+        int iHashCode = (str == null ? 0 : str.hashCode()) * 31;
+        String str2 = this.b;
+        return this.c.hashCode() + ((iHashCode + (str2 != null ? str2.hashCode() : 0)) * 31);
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void setFilterBitmap(boolean z) {
-        Drawable drawable = this.c;
-        if (drawable != null) {
-            drawable.setFilterBitmap(z);
-        }
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setHotspot(float f, float f2) {
-        Drawable drawable = this.c;
-        if (drawable != null) {
-            drawable.setHotspot(f, f2);
-        }
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setHotspotBounds(int i, int i2, int i3, int i4) {
-        Drawable drawable = this.c;
-        if (drawable != null) {
-            drawable.setHotspotBounds(i, i2, i3, i4);
-        }
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final boolean setState(int[] iArr) {
-        Drawable drawable = this.c;
-        return drawable != null ? drawable.setState(iArr) : super.setState(iArr);
+    public final String toString() {
+        StringBuilder sbSs = uj0.ss("UciHandshake(name=", this.a, ", author=", this.b, ", options=");
+        sbSs.append(this.c);
+        sbSs.append(")");
+        return sbSs.toString();
     }
 }

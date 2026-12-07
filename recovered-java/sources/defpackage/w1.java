@@ -22,7 +22,7 @@ import androidx.core.widget.NestedScrollView;
 import com.aero.khod.R;
 import java.util.WeakHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class w1 extends o5 implements DialogInterface {
     public final u1 h;
@@ -56,7 +56,7 @@ public final class w1 extends o5 implements DialogInterface {
         return null;
     }
 
-    @Override // defpackage.o5, defpackage.vz, android.app.Dialog
+    @Override // defpackage.o5, defpackage.c00, android.app.Dialog
     public final void onCreate(Bundle bundle) {
         int i;
         ListAdapter listAdapter;
@@ -86,7 +86,7 @@ public final class w1 extends o5 implements DialogInterface {
                 frameLayout.setPadding(0, 0, 0, 0);
             }
             if (u1Var.f != null) {
-                ((LinearLayout.LayoutParams) ((eu0) viewGroup.getLayoutParams())).weight = 0.0f;
+                ((LinearLayout.LayoutParams) ((tu0) viewGroup.getLayoutParams())).weight = 0.0f;
             }
         } else {
             viewGroup.setVisibility(8);
@@ -240,8 +240,8 @@ public final class w1 extends o5 implements DialogInterface {
                 int i3 = z3 ? 2 : 0;
                 View viewFindViewById11 = window.findViewById(R.id.scrollIndicatorUp);
                 View viewFindViewById12 = window.findViewById(R.id.scrollIndicatorDown);
-                WeakHashMap weakHashMap = qc2.a;
-                jc2.b(view, i2 | i3, 3);
+                WeakHashMap weakHashMap = le2.a;
+                ee2.b(view, i2 | i3, 3);
                 if (viewFindViewById11 != null) {
                     viewGroupB2.removeView(viewFindViewById11);
                 }

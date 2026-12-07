@@ -1,130 +1,211 @@
-.class public final Lsa2;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Lua2;
+.class public final enum Lsa2;
+.super Ljava/lang/Enum;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# instance fields
-.field public final a:Ljava/lang/String;
+# static fields
+.field public static final enum c:Lsa2;
+
+.field public static final enum d:Lsa2;
+
+.field public static final enum e:Lsa2;
+
+.field public static final enum f:Lsa2;
+
+.field public static final enum g:Lsa2;
+
+.field public static final enum h:Lsa2;
+
+.field public static final synthetic ii:[Lsa2;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 8
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lsa2;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lsa2;->a:Ljava/lang/String;
-
-    .line 5
-    .line 6
-    return-void
-.end method
-
-
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 1
-
-    .line 1
-    if-eq p0, p1, :cond_1
-
-    .line 2
-    .line 3
-    instance-of v0, p1, Lsa2;
+    const-string v1, "TIME"
 
     .line 4
     .line 5
-    if-eqz v0, :cond_0
+    const/4 v2, 0x0
 
     .line 6
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 7
-    check-cast p1, Lsa2;
-
     .line 8
     .line 9
-    iget-object p0, p0, Lsa2;->a:Ljava/lang/String;
+    sput-object v0, Lsa2;->c:Lsa2;
 
     .line 10
     .line 11
-    iget-object p1, p1, Lsa2;->a:Ljava/lang/String;
+    new-instance v1, Lsa2;
 
     .line 12
     .line 13
-    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+    const-string v2, "DEPTH"
 
     .line 14
     .line 15
+    const/4 v3, 0x1
+
     .line 16
-    move-result p0
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 17
-    if-nez p0, :cond_1
-
     .line 18
     .line 19
-    :cond_0
-    const/4 p0, 0x0
+    sput-object v1, Lsa2;->d:Lsa2;
 
     .line 20
-    return p0
-
     .line 21
-    :cond_1
-    const/4 p0, 0x1
+    new-instance v2, Lsa2;
 
     .line 22
-    return p0
+    .line 23
+    const-string v3, "NODES"
+
+    .line 24
+    .line 25
+    const/4 v4, 0x2
+
+    .line 26
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 27
+    .line 28
+    .line 29
+    sput-object v2, Lsa2;->e:Lsa2;
+
+    .line 30
+    .line 31
+    new-instance v3, Lsa2;
+
+    .line 32
+    .line 33
+    const-string v4, "MULTIPV"
+
+    .line 34
+    .line 35
+    const/4 v5, 0x3
+
+    .line 36
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 37
+    .line 38
+    .line 39
+    sput-object v3, Lsa2;->f:Lsa2;
+
+    .line 40
+    .line 41
+    new-instance v4, Lsa2;
+
+    .line 42
+    .line 43
+    const-string v5, "HASH"
+
+    .line 44
+    .line 45
+    const/4 v6, 0x4
+
+    .line 46
+    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 47
+    .line 48
+    .line 49
+    sput-object v4, Lsa2;->g:Lsa2;
+
+    .line 50
+    .line 51
+    new-instance v5, Lsa2;
+
+    .line 52
+    .line 53
+    const-string v6, "THREADS"
+
+    .line 54
+    .line 55
+    const/4 v7, 0x5
+
+    .line 56
+    invoke-direct {v5, v6, v7}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 57
+    .line 58
+    .line 59
+    sput-object v5, Lsa2;->h:Lsa2;
+
+    .line 60
+    .line 61
+    filled-new-array/range {v0 .. v5}, [Lsa2;
+
+    .line 62
+    .line 63
+    .line 64
+    move-result-object v0
+
+    .line 65
+    sput-object v0, Lsa2;->ii:[Lsa2;
+
+    .line 66
+    .line 67
+    invoke-static {v0}, Lr40;->qq([Ljava/lang/Enum;)Lhd0;
+
+    .line 68
+    .line 69
+    .line 70
+    return-void
 .end method
 
-.method public final hashCode()I
-    .locals 0
+.method public static valueOf(Ljava/lang/String;)Lsa2;
+    .locals 1
 
     .line 1
-    iget-object p0, p0, Lsa2;->a:Ljava/lang/String;
+    const-class v0, Lsa2;
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
     .line 4
     .line 5
     .line 6
-    move-result p0
+    move-result-object p0
 
     .line 7
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    .line 1
-    const-string v0, "Token(token="
-
-    .line 2
-    .line 3
-    const-string v1, ")"
-
-    .line 4
-    .line 5
-    iget-object p0, p0, Lsa2;->a:Ljava/lang/String;
-
-    .line 6
-    .line 7
-    invoke-static {v0, p0, v1}, Low1;->oo(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    check-cast p0, Lsa2;
 
     .line 8
     .line 9
-    .line 10
-    move-result-object p0
-
-    .line 11
     return-object p0
+.end method
+
+.method public static values()[Lsa2;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lsa2;->ii:[Lsa2;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lsa2;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

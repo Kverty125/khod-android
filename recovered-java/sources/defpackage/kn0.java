@@ -1,17 +1,14 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import android.os.Looper;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class kn0 {
-    public final int[] a;
-    public final int b;
-    public final int c;
+    public static final kn0 b = new kn0(new z90(), Looper.getMainLooper());
+    public final z90 a;
 
-    public kn0(int[] iArr, int i, int i2, float[] fArr) {
-        iArr.getClass();
-        fArr.getClass();
-        this.a = iArr;
-        this.b = i;
-        this.c = i2;
+    public kn0(z90 z90Var, Looper looper) {
+        this.a = z90Var;
     }
 }

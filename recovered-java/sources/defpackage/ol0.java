@@ -1,42 +1,27 @@
 package defpackage;
 
-import java.util.ArrayList;
-import java.util.List;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ol0 {
-    public final ql0 a;
-    public final ArrayList b;
-    public final List c;
-    public final ArrayList d;
-    public final List e;
+    public static final ol0 c;
+    public static final /* synthetic */ ol0[] d;
+    public static final /* synthetic */ hd0 e;
 
-    public ol0(String str, ql0 ql0Var, ArrayList arrayList, List list, ArrayList arrayList2, List list2) {
-        str.getClass();
-        this.a = ql0Var;
-        this.b = arrayList;
-        this.c = list;
-        this.d = arrayList2;
-        this.e = list2;
+    static {
+        ol0 ol0Var = new ol0("ANY", 0);
+        c = ol0Var;
+        ol0[] ol0VarArr = {ol0Var, new ol0("LIGHT", 1), new ol0("DARK", 2), new ol0("DRAW", 3), new ol0("UNFINISHED", 4), new ol0("WON", 5), new ol0("LOST", 6)};
+        d = ol0VarArr;
+        e = new hd0(ol0VarArr);
     }
 
-    public final int a() {
-        ArrayList arrayList = this.b;
-        int i = 0;
-        if (arrayList.isEmpty()) {
-            return 0;
-        }
-        int size = arrayList.size();
-        int i2 = 0;
-        while (i2 < size) {
-            Object obj = arrayList.get(i2);
-            i2++;
-            if (((pl0) obj).d != null && (i = i + 1) < 0) {
-                oy.j3();
-                throw null;
-            }
-        }
-        return i;
+    public static ol0 valueOf(String str) {
+        return (ol0) Enum.valueOf(ol0.class, str);
+    }
+
+    public static ol0[] values() {
+        return (ol0[]) d.clone();
     }
 }

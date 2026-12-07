@@ -1,15 +1,16 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
-/* JADX INFO: loaded from: classes.dex */
-public final class sf0 {
-    public final String a;
-    public final String b;
-    public final xm1 c;
+import java.util.Random;
 
-    public sf0(String str, String str2, xm1 xm1Var) {
-        this.a = str;
-        this.b = str2;
-        this.c = xm1Var;
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: loaded from: classes.dex */
+public final class sf0 extends a1 {
+    public final rf0 e = new rf0();
+
+    @Override // defpackage.a1
+    public final Random f() {
+        Object obj = this.e.get();
+        obj.getClass();
+        return (Random) obj;
     }
 }

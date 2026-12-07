@@ -1,37 +1,29 @@
 package defpackage;
 
-import java.util.AbstractMap;
-import java.util.Objects;
+import android.os.Bundle;
+import com.google.android.gms.common.internal.a;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class em2 extends ul2 {
-    public final /* synthetic */ gm2 e;
+public abstract class em2 {
+    public Boolean a;
+    public boolean b;
+    public final /* synthetic */ a c;
+    public final int d;
+    public final Bundle e;
+    public final /* synthetic */ a f;
 
-    public em2(gm2 gm2Var) {
-        this.e = gm2Var;
+    public em2(a aVar, int i, Bundle bundle) {
+        this.f = aVar;
+        Boolean bool = Boolean.TRUE;
+        this.c = aVar;
+        this.a = bool;
+        this.b = false;
+        this.d = i;
+        this.e = bundle;
     }
 
-    @Override // defpackage.pl2
-    public final boolean f() {
-        return true;
-    }
+    public abstract boolean a();
 
-    @Override // java.util.List
-    public final /* bridge */ /* synthetic */ Object get(int i) {
-        gm2 gm2Var = this.e;
-        rm1.at(i, gm2Var.g);
-        Object[] objArr = gm2Var.f;
-        int i2 = i << 1;
-        Object obj = objArr[i2];
-        Objects.requireNonNull(obj);
-        Object obj2 = objArr[i2 + 1];
-        Objects.requireNonNull(obj2);
-        return new AbstractMap.SimpleImmutableEntry(obj, obj2);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
-    public final int size() {
-        return this.e.g;
-    }
+    public abstract void b(l00 l00Var);
 }

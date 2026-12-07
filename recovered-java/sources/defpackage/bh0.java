@@ -1,19 +1,22 @@
 package defpackage;
 
-import java.util.ArrayList;
+import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class bh0 {
-    public final rl1 a;
-    public final x22 b;
-    public final boolean c;
+public final class bh0 implements fv1 {
+    public final fv1 a;
+    public final boolean b;
+    public final rk0 c;
 
-    public bh0(rl1 rl1Var, x22 x22Var, boolean z, ArrayList arrayList, int i) {
-        x22Var = (i & 2) != 0 ? null : x22Var;
-        z = (i & 4) != 0 ? false : z;
-        this.a = rl1Var;
-        this.b = x22Var;
-        this.c = z;
+    public bh0(fv1 fv1Var, boolean z, rk0 rk0Var) {
+        this.a = fv1Var;
+        this.b = z;
+        this.c = rk0Var;
+    }
+
+    @Override // defpackage.fv1
+    public final Iterator iterator() {
+        return new ah0(this);
     }
 }

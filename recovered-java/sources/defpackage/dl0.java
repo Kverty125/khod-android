@@ -1,71 +1,73 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class dl0 {
-    public final String a;
-    public final String b;
-    public final String c;
-    public final cl0 d;
-    public final Long e;
-    public final boolean f;
-    public final boolean g;
-    public final String h;
-    public final String ii;
+public abstract class dl0 extends um implements cl0, bs0, bl0 {
+    public final byte ii;
 
-    public dl0(String str, String str2, String str3, cl0 cl0Var, Long l, boolean z, boolean z2, String str4, String str5) {
-        str.getClass();
-        cl0Var.getClass();
-        this.a = str;
-        this.b = str2;
-        this.c = str3;
-        this.d = cl0Var;
-        this.e = l;
-        this.f = z;
-        this.g = z2;
-        this.h = str4;
-        this.ii = str5;
+    /* JADX WARN: Multi-variable type inference failed */
+    public dl0(int i, Object obj, Class cls, String str, String str2, int i2) {
+        super(obj, cls, str, str2, (i2 & 1) == 1);
+        this.ii = i;
     }
 
+    @Override // defpackage.cl0
+    public final int b() {
+        return this.ii;
+    }
+
+    public final bs0 d() {
+        dq1.a.getClass();
+        return this;
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Type inference failed for: r2v11 */
+    /* JADX WARN: Type inference failed for: r2v3 */
+    /* JADX WARN: Type inference failed for: r2v4, types: [java.lang.Object] */
+    /* JADX WARN: Type inference failed for: r3v0, types: [java.lang.Object] */
     public final boolean equals(Object obj) {
-        if (this == obj) {
+        ?? r2;
+        if (obj == this) {
             return true;
+        }
+        if (obj instanceof dl0) {
+            dl0 dl0Var = (dl0) obj;
+            return this.f.equals(dl0Var.f) && this.g.equals(dl0Var.g) && yq0.a(this.d, dl0Var.d) && yq0.a(c(), dl0Var.c());
         }
         if (!(obj instanceof dl0)) {
             return false;
         }
-        dl0 dl0Var = (dl0) obj;
-        return jq0.b(this.a, dl0Var.a) && jq0.b(this.b, dl0Var.b) && jq0.b(this.c, dl0Var.c) && this.d == dl0Var.d && jq0.b(this.e, dl0Var.e) && this.f == dl0Var.f && this.g == dl0Var.g && jq0.b(this.h, dl0Var.h) && jq0.b(this.ii, dl0Var.ii);
+        bs0 bs0Var = this.c;
+        if (bs0Var == null) {
+            d();
+            this.c = this;
+            this = this;
+        } else {
+            r2 = bs0Var;
+        }
+        return obj.equals(r2);
     }
 
     public final int hashCode() {
-        int iHashCode = this.a.hashCode() * 31;
-        String str = this.b;
-        int iHashCode2 = (iHashCode + (str == null ? 0 : str.hashCode())) * 31;
-        String str2 = this.c;
-        int iHashCode3 = (this.d.hashCode() + ((iHashCode2 + (str2 == null ? 0 : str2.hashCode())) * 31)) * 31;
-        Long l = this.e;
-        int iF = ow1.f(ow1.f((iHashCode3 + (l == null ? 0 : l.hashCode())) * 31, 31, this.f), 31, this.g);
-        String str3 = this.h;
-        int iHashCode4 = (iF + (str3 == null ? 0 : str3.hashCode())) * 31;
-        String str4 = this.ii;
-        return iHashCode4 + (str4 != null ? str4.hashCode() : 0);
+        return this.g.hashCode() + uj0.f(c() == null ? 0 : c().hashCode() * 31, 31, this.f);
     }
 
     public final String toString() {
-        StringBuilder sbSs = in0.ss("Query(text=", this.a, ", kind=", this.b, ", rule=");
-        sbSs.append(this.c);
-        sbSs.append(", outcome=");
-        sbSs.append(this.d);
-        sbSs.append(", since=");
-        sbSs.append(this.e);
-        sbSs.append(", favoritesOnly=");
-        sbSs.append(this.f);
-        sbSs.append(", partialOnly=");
-        sbSs.append(this.g);
-        sbSs.append(", theme=");
-        sbSs.append(this.h);
-        sbSs.append(", position=");
-        return ow1.rr(sbSs, this.ii, ")");
+        bs0 bs0Var = this.c;
+        if (bs0Var == null) {
+            d();
+            this.c = this;
+            bs0Var = this;
+        }
+        if (bs0Var != this) {
+            return bs0Var.toString();
+        }
+        String str = this.f;
+        return "<init>".equals(str) ? "constructor (Kotlin reflection is not available)" : fy1.mm("function ", str, " (Kotlin reflection is not available)");
+    }
+
+    public dl0(int i, Class cls, String str, String str2, int i2) {
+        this(i, tm.c, cls, str, str2, i2);
     }
 }

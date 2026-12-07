@@ -1,39 +1,31 @@
 package defpackage;
 
-import android.view.WindowInsetsAnimation;
+import android.view.View;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ge2 extends he2 {
-    public final WindowInsetsAnimation e;
-
-    public ge2(WindowInsetsAnimation windowInsetsAnimation) {
-        super(0, null, 0L);
-        this.e = windowInsetsAnimation;
+public abstract class ge2 {
+    public static CharSequence a(View view) {
+        return view.getAccessibilityPaneTitle();
     }
 
-    @Override // defpackage.he2
-    public final float a() {
-        return this.e.getAlpha();
+    public static boolean b(View view) {
+        return view.isAccessibilityHeading();
     }
 
-    @Override // defpackage.he2
-    public final long b() {
-        return this.e.getDurationMillis();
+    public static boolean c(View view) {
+        return view.isScreenReaderFocusable();
     }
 
-    @Override // defpackage.he2
-    public final float c() {
-        return this.e.getInterpolatedFraction();
+    public static void d(View view, boolean z) {
+        view.setAccessibilityHeading(z);
     }
 
-    @Override // defpackage.he2
-    public final int d() {
-        return this.e.getTypeMask();
+    public static void e(View view, CharSequence charSequence) {
+        view.setAccessibilityPaneTitle(charSequence);
     }
 
-    @Override // defpackage.he2
-    public final void e(float f) {
-        this.e.setFraction(f);
+    public static void f(View view, boolean z) {
+        view.setScreenReaderFocusable(z);
     }
 }

@@ -1,45 +1,36 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.regex.Pattern;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class wu implements yu {
-    public final Integer a;
-    public final boolean b;
-    public final String c;
+public final class wu {
+    public final String a;
+    public final gq1 b;
 
-    public wu(Integer num, boolean z, String str) {
-        this.a = num;
-        this.b = z;
-        this.c = str;
-    }
-
-    @Override // defpackage.yu
-    public final Integer a() {
-        return this.a;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    public wu(String str) {
+        String strMm;
+        str.getClass();
+        String strB = av.b(str);
+        this.a = strB;
+        boolean z = false;
+        for (int i = 0; i < strB.length(); i++) {
+            if (sv1.e1(Character.UnicodeScript.HAN, Character.UnicodeScript.HIRAGANA, Character.UnicodeScript.KATAKANA).contains(Character.UnicodeScript.of(strB.charAt(i)))) {
+                z = true;
+                break;
+            }
         }
-        if (!(obj instanceof wu)) {
-            return false;
+        String str2 = this.a;
+        if (z) {
+            str2.getClass();
+            strMm = Pattern.quote(str2);
+            strMm.getClass();
+        } else {
+            str2.getClass();
+            String strQuote = Pattern.quote(str2);
+            strQuote.getClass();
+            strMm = fy1.mm("(?<![\\p{L}\\p{M}])", strQuote, "(?![\\p{L}\\p{M}])");
         }
-        wu wuVar = (wu) obj;
-        return jq0.b(this.a, wuVar.a) && this.b == wuVar.b && this.c.equals(wuVar.c);
-    }
-
-    public final int hashCode() {
-        Integer num = this.a;
-        return this.c.hashCode() + ow1.f((num == null ? 0 : num.hashCode()) * 31, 31, this.b);
-    }
-
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("Move(number=");
-        sb.append(this.a);
-        sb.append(", white=");
-        sb.append(this.b);
-        sb.append(", san=");
-        return ow1.rr(sb, this.c, ")");
+        this.b = new gq1(strMm);
     }
 }

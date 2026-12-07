@@ -1,6 +1,6 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ge {
     public long a;
@@ -8,8 +8,8 @@ public final class ge {
     public final Object c;
     public Object d;
 
-    public ge(y81 y81Var) {
-        this.b = y81Var;
+    public ge(z91 z91Var) {
+        this.b = z91Var;
         this.c = new Object();
     }
 
@@ -18,63 +18,63 @@ public final class ge {
     /* JADX WARN: Code duplicated, block: B:38:0x00c0 A[Catch: all -> 0x00d6, TRY_ENTER, TryCatch #0 {all -> 0x00d6, blocks: (B:40:0x00c4, B:38:0x00c0, B:48:0x00d2, B:49:0x00d5, B:21:0x0071, B:23:0x0077, B:25:0x007d, B:27:0x0083), top: B:53:0x0026 }] */
     /* JADX WARN: Code duplicated, block: B:48:0x00d2 A[Catch: all -> 0x00d6, TRY_ENTER, TryCatch #0 {all -> 0x00d6, blocks: (B:40:0x00c4, B:38:0x00c0, B:48:0x00d2, B:49:0x00d5, B:21:0x0071, B:23:0x0077, B:25:0x007d, B:27:0x0083), top: B:53:0x0026 }] */
     /* JADX WARN: Code duplicated, block: B:7:0x0017  */
-    /* JADX WARN: Type inference failed for: r3v0, types: [int, z41] */
-    public final Object a(rf rfVar, sf sfVar, w wVar, n10 n10Var) throws Throwable {
+    /* JADX WARN: Type inference failed for: r3v0, types: [int, r51] */
+    public final Object a(rf rfVar, sf sfVar, w wVar, t10 t10Var) {
         de deVar;
         long j;
         sf sfVar2;
         w wVar2;
         rf rfVar2;
-        z41 z41Var;
+        r51 r51Var;
         w wVar3;
-        if (n10Var instanceof de) {
-            deVar = (de) n10Var;
+        if (t10Var instanceof de) {
+            deVar = (de) t10Var;
             int i = deVar.mm;
             if ((i & Integer.MIN_VALUE) != 0) {
                 deVar.mm = i - Integer.MIN_VALUE;
             } else {
-                deVar = new de(this, n10Var);
+                deVar = new de(this, t10Var);
             }
         } else {
-            deVar = new de(this, n10Var);
+            deVar = new de(this, t10Var);
         }
-        Object objG1 = deVar.kk;
+        Object objG2 = deVar.kk;
         ?? r3 = deVar.mm;
         boolean zBooleanValue = false;
         zBooleanValue = false;
         boolean z = true;
         char c = 1;
-        m10 m10Var = null;
-        o20 o20Var = o20.c;
+        s10 s10Var = null;
+        w20 w20Var = w20.c;
         try {
             if (r3 == 0) {
-                iq0.d2(objG1);
+                jk2.h3(objG2);
                 j = this.a;
-                z41 z41Var2 = (z41) this.c;
+                r51 r51Var2 = (r51) this.c;
                 deVar.f = rfVar;
                 sfVar2 = sfVar;
                 deVar.g = sfVar2;
                 wVar2 = wVar;
                 deVar.h = wVar2;
-                deVar.ii = z41Var2;
+                deVar.ii = r51Var2;
                 deVar.jj = j;
                 deVar.mm = 1;
-                if (z41Var2.c(deVar) != o20Var) {
+                if (r51Var2.c(deVar) != w20Var) {
                     rfVar2 = rfVar;
-                    z41Var = z41Var2;
+                    r51Var = r51Var2;
                 }
-                return o20Var;
+                return w20Var;
             }
             if (r3 != 1) {
                 if (r3 != 2) {
-                    e40.f("call to 'resume' before 'invoke' with coroutine");
+                    m40.f("call to 'resume' before 'invoke' with coroutine");
                     return null;
                 }
-                z41Var = deVar.ii;
+                r51Var = deVar.ii;
                 wVar3 = deVar.h;
                 try {
-                    iq0.d2(objG1);
-                    Boolean bool = (Boolean) objG1;
+                    jk2.h3(objG2);
+                    Boolean bool = (Boolean) objG2;
                     zBooleanValue = bool != null ? bool.booleanValue() : false;
                     if (zBooleanValue) {
                         this.a++;
@@ -83,7 +83,7 @@ public final class ge {
                     }
                     z = zBooleanValue ? 1 : 0;
                     Boolean boolValueOf = Boolean.valueOf(z);
-                    z41Var.d(null);
+                    r51Var.d(null);
                     return boolValueOf;
                 } catch (Throwable th) {
                     th = th;
@@ -94,30 +94,30 @@ public final class ge {
                 }
             }
             j = deVar.jj;
-            z41Var = deVar.ii;
+            r51Var = deVar.ii;
             w wVar4 = deVar.h;
             sf sfVar3 = deVar.g;
             rfVar2 = deVar.f;
-            iq0.d2(objG1);
+            jk2.h3(objG2);
             wVar2 = wVar4;
             sfVar2 = sfVar3;
             if (this.a == j) {
-                hx1 hx1Var = (hx1) this.d;
-                if (hx1Var == null || !hx1Var.c3()) {
-                    this.d = sh2.b1((k10) this.b, null, new fe(this, sfVar2, m10Var, zBooleanValue ? (byte) 1 : (byte) 0), 3);
+                yy1 yy1Var = (yy1) this.d;
+                if (yy1Var == null || !yy1Var.c3()) {
+                    this.d = wr.vv((q10) this.b, null, new fe(this, sfVar2, s10Var, zBooleanValue ? (byte) 1 : (byte) 0), 3);
                 }
                 try {
-                    ee eeVar = new ee(rfVar2, m10Var, c == true ? 1 : 0);
+                    ee eeVar = new ee(rfVar2, s10Var, c == true ? 1 : 0);
                     deVar.f = null;
                     deVar.g = null;
                     deVar.h = wVar2;
-                    deVar.ii = z41Var;
+                    deVar.ii = r51Var;
                     deVar.jj = j;
                     deVar.mm = 2;
-                    objG1 = aq0.g1(6000L, eeVar, deVar);
-                    if (objG1 != o20Var) {
+                    objG2 = qj2.g2(6000L, eeVar, deVar);
+                    if (objG2 != w20Var) {
                         wVar3 = wVar2;
-                        Boolean bool2 = (Boolean) objG1;
+                        Boolean bool2 = (Boolean) objG2;
                         if (bool2 != null) {
                         }
                         if (zBooleanValue) {
@@ -127,7 +127,7 @@ public final class ge {
                         }
                         z = zBooleanValue ? 1 : 0;
                     }
-                    return o20Var;
+                    return w20Var;
                 } catch (Throwable th2) {
                     th = th2;
                     wVar3 = wVar2;
@@ -138,7 +138,7 @@ public final class ge {
                 }
             }
             Boolean boolValueOf2 = Boolean.valueOf(z);
-            z41Var.d(null);
+            r51Var.d(null);
             return boolValueOf2;
         } catch (Throwable th3) {
             r3.d(null);
@@ -146,8 +146,8 @@ public final class ge {
         }
     }
 
-    public ge(k10 k10Var) {
-        this.b = k10Var;
-        this.c = new z41();
+    public ge(q10 q10Var) {
+        this.b = q10Var;
+        this.c = new r51();
     }
 }

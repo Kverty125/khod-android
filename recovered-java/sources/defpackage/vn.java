@@ -1,53 +1,46 @@
 package defpackage;
 
 import com.chess.assistant.CaptureService;
+import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class vn implements uj0 {
+public final /* synthetic */ class vn implements Runnable {
     public final /* synthetic */ byte c;
     public final /* synthetic */ CaptureService d;
-    public final /* synthetic */ int e;
+    public final /* synthetic */ String e;
+    public final /* synthetic */ ArrayList f;
 
-    public /* synthetic */ vn(CaptureService captureService, int i, byte b) {
+    public /* synthetic */ vn(CaptureService captureService, String str, ArrayList arrayList, byte b) {
         this.c = b;
         this.d = captureService;
-        this.e = i;
+        this.e = str;
+        this.f = arrayList;
     }
 
-    /* JADX WARN: Code duplicated, block: B:27:0x0034  */
-    @Override // defpackage.uj0
-    public final Object a() {
-        int i;
-        int i2;
-        boolean z = true;
+    @Override // java.lang.Runnable
+    public final void run() {
+        sg1 sg1Var;
+        sg1 sg1Var2;
         switch (this.c) {
             case 0:
                 CaptureService captureService = this.d;
-                int i3 = this.e;
-                if (!captureService.u && !captureService.M) {
-                    dj1 dj1Var = captureService.ss;
-                    synchronized (dj1Var) {
-                        i = dj1Var.e;
-                    }
-                    if (i == i3) {
-                        z = false;
-                    }
+                String str = this.e;
+                ArrayList arrayList = this.f;
+                if (!captureService.y && !captureService.Q && yq0.a(captureService.z5, str) && (sg1Var = captureService.u4) != null) {
+                    sg1Var.setThreatMarks(arrayList);
+                    break;
                 }
-                return Boolean.valueOf(z);
+                break;
             default:
                 CaptureService captureService2 = this.d;
-                int i4 = this.e;
-                if (!captureService2.u && !captureService2.M) {
-                    ph1 ph1Var = captureService2.vv;
-                    synchronized (ph1Var) {
-                        i2 = ph1Var.g;
-                    }
-                    if (i2 == i4) {
-                        z = false;
-                    }
+                String str2 = this.e;
+                ArrayList arrayList2 = this.f;
+                if (!captureService2.y && !captureService2.Q && yq0.a(captureService2.C5, str2) && (sg1Var2 = captureService2.u4) != null) {
+                    sg1Var2.setTacticalMarks(arrayList2);
+                    break;
                 }
-                return Boolean.valueOf(z);
+                break;
         }
     }
 }

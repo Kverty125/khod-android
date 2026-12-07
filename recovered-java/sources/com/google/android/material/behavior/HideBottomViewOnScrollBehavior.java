@@ -9,27 +9,27 @@ import android.view.ViewPropertyAnimator;
 import android.view.accessibility.AccessibilityManager;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import com.aero.khod.R;
-import defpackage.e40;
-import defpackage.hl2;
-import defpackage.iq0;
-import defpackage.sq;
-import defpackage.tn0;
-import defpackage.u10;
-import defpackage.un0;
+import defpackage.bb2;
+import defpackage.br;
+import defpackage.c20;
+import defpackage.fo0;
+import defpackage.go0;
+import defpackage.m40;
 import defpackage.w3;
+import defpackage.xq0;
 import java.util.Iterator;
 import java.util.LinkedHashSet;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 @Deprecated
-public class HideBottomViewOnScrollBehavior<V extends View> extends u10 {
+public class HideBottomViewOnScrollBehavior<V extends View> extends c20 {
     public int b;
     public int c;
     public TimeInterpolator d;
     public TimeInterpolator e;
     public AccessibilityManager g;
-    public tn0 h;
+    public fo0 h;
     public ViewPropertyAnimator kk;
     public final LinkedHashSet a = new LinkedHashSet();
     public int f = 0;
@@ -41,28 +41,28 @@ public class HideBottomViewOnScrollBehavior<V extends View> extends u10 {
     public HideBottomViewOnScrollBehavior() {
     }
 
-    @Override // defpackage.u10
+    @Override // defpackage.c20
     public boolean kk(CoordinatorLayout coordinatorLayout, View view, int i) {
         this.f = view.getMeasuredHeight() + ((ViewGroup.MarginLayoutParams) view.getLayoutParams()).bottomMargin;
-        this.b = iq0.c1(view.getContext(), R.attr.motionDurationLong2, 225);
-        this.c = iq0.c1(view.getContext(), R.attr.motionDurationMedium4, 175);
-        this.d = hl2.b2(view.getContext(), w3.d);
-        this.e = hl2.b2(view.getContext(), w3.c);
+        this.b = bb2.b1(view.getContext(), R.attr.motionDurationLong2, 225);
+        this.c = bb2.b1(view.getContext(), R.attr.motionDurationMedium4, 175);
+        this.d = xq0.c0(view.getContext(), w3.d);
+        this.e = xq0.c0(view.getContext(), w3.c);
         AccessibilityManager accessibilityManager = this.g;
         if (accessibilityManager == null) {
             accessibilityManager = (AccessibilityManager) view.getContext().getSystemService(AccessibilityManager.class);
             this.g = accessibilityManager;
         }
         if (accessibilityManager != null && this.h == null) {
-            tn0 tn0Var = new tn0(this, view, (byte) 0);
-            this.h = tn0Var;
-            accessibilityManager.addTouchExplorationStateChangeListener(tn0Var);
-            view.addOnAttachStateChangeListener(new sq(this, (byte) 2));
+            fo0 fo0Var = new fo0(this, view, (byte) 0);
+            this.h = fo0Var;
+            accessibilityManager.addTouchExplorationStateChangeListener(fo0Var);
+            view.addOnAttachStateChangeListener(new br(this, (byte) 2));
         }
         return false;
     }
 
-    @Override // defpackage.u10
+    @Override // defpackage.c20
     public final void oo(CoordinatorLayout coordinatorLayout, View view, int i, int i2, int i3, int[] iArr) {
         AccessibilityManager accessibilityManager;
         if (i <= 0) {
@@ -79,11 +79,11 @@ public class HideBottomViewOnScrollBehavior<V extends View> extends u10 {
                 view.clearAnimation();
             }
             ww(view, 1);
-            this.kk = view.animate().translationY(this.f).setInterpolator(this.e).setDuration(this.c).setListener(new un0((byte) 0, view, this));
+            this.kk = view.animate().translationY(this.f).setInterpolator(this.e).setDuration(this.c).setListener(new go0((byte) 0, view, this));
         }
     }
 
-    @Override // defpackage.u10
+    @Override // defpackage.c20
     public boolean ss(View view, int i, int i2) {
         return i == 2;
     }
@@ -98,7 +98,7 @@ public class HideBottomViewOnScrollBehavior<V extends View> extends u10 {
             viewPropertyAnimator.cancel();
             view.clearAnimation();
         }
-        this.kk = view.animate().translationY(0.0f).setInterpolator(this.d).setDuration(this.b).setListener(new un0((byte) 0, view, this));
+        this.kk = view.animate().translationY(0.0f).setInterpolator(this.d).setDuration(this.b).setListener(new go0((byte) 0, view, this));
     }
 
     /* JADX WARN: Multi-variable type inference failed */
@@ -126,7 +126,7 @@ public class HideBottomViewOnScrollBehavior<V extends View> extends u10 {
         Iterator it = this.a.iterator();
         if (it.hasNext()) {
             it.next().getClass();
-            e40.a();
+            m40.a();
         }
     }
 

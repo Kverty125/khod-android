@@ -1,18 +1,20 @@
-.class public final Lfg2;
+.class public abstract Lfg2;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
 .field public final a:I
 
-.field public final b:[B
+.field public b:F
 
-.field public final c:Z
+.field public final c:Landroid/view/animation/Interpolator;
+
+.field public final d:S
 
 
 # direct methods
-.method public constructor <init>(I[BZ)V
+.method public constructor <init>(ILandroid/view/animation/Interpolator;J)V
     .locals 0
 
     .line 1
@@ -25,13 +27,96 @@
 
     .line 5
     .line 6
-    iput-object p2, p0, Lfg2;->b:[B
+    iput-object p2, p0, Lfg2;->c:Landroid/view/animation/Interpolator;
 
     .line 7
     .line 8
-    iput-boolean p3, p0, Lfg2;->c:Z
+    long-to-int p1, p3
 
     .line 9
+    iput-short p1, p0, Lfg2;->d:S
+
     .line 10
+    .line 11
+    return-void
+.end method
+
+
+# virtual methods
+.method public a()F
+    .locals 0
+
+    .line 1
+    const/high16 p0, 0x3f800000    # 1.0f
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public b()J
+    .locals 2
+
+    .line 1
+    iget-short p0, p0, Lfg2;->d:S
+
+    .line 2
+    .line 3
+    int-to-long v0, p0
+
+    .line 4
+    return-wide v0
+.end method
+
+.method public c()F
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lfg2;->b:F
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lfg2;->c:Landroid/view/animation/Interpolator;
+
+    .line 4
+    .line 5
+    if-eqz p0, :cond_0
+
+    .line 6
+    .line 7
+    invoke-interface {p0, v0}, Landroid/animation/TimeInterpolator;->getInterpolation(F)F
+
+    .line 8
+    .line 9
+    .line 10
+    move-result p0
+
+    .line 11
+    return p0
+
+    .line 12
+    :cond_0
+    return v0
+.end method
+
+.method public d()I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lfg2;->a:I
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public e(F)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lfg2;->b:F
+
+    .line 2
+    .line 3
     return-void
 .end method

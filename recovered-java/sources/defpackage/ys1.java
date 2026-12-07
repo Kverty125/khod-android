@@ -1,35 +1,53 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.Map;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ys1 {
-    public static final ys1 c;
-    public static final ys1 d;
-    public static final ys1 e;
-    public static final ys1 f;
-    public static final /* synthetic */ ys1[] g;
+public final class ys1 implements Map.Entry {
+    public final Object c;
+    public final Object d;
+    public ys1 e;
+    public ys1 f;
 
-    static {
-        ys1 ys1Var = new ys1("SAFE", 0);
-        c = ys1Var;
-        ys1 ys1Var2 = new ys1("MEDIUM", 1);
-        d = ys1Var2;
-        ys1 ys1Var3 = new ys1("HIGH", 2);
-        e = ys1Var3;
-        ys1 ys1Var4 = new ys1("CRITICAL", 3);
-        f = ys1Var4;
-        ys1[] ys1VarArr = {ys1Var, ys1Var2, ys1Var3, ys1Var4};
-        g = ys1VarArr;
-        oy.ll(ys1VarArr);
+    public ys1(Object obj, Object obj2) {
+        this.c = obj;
+        this.d = obj2;
     }
 
-    public static ys1 valueOf(String str) {
-        return (ys1) Enum.valueOf(ys1.class, str);
+    @Override // java.util.Map.Entry
+    public final boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof ys1)) {
+            return false;
+        }
+        ys1 ys1Var = (ys1) obj;
+        return this.c.equals(ys1Var.c) && this.d.equals(ys1Var.d);
     }
 
-    public static ys1[] values() {
-        return (ys1[]) g.clone();
+    @Override // java.util.Map.Entry
+    public final Object getKey() {
+        return this.c;
+    }
+
+    @Override // java.util.Map.Entry
+    public final Object getValue() {
+        return this.d;
+    }
+
+    @Override // java.util.Map.Entry
+    public final int hashCode() {
+        return this.c.hashCode() ^ this.d.hashCode();
+    }
+
+    @Override // java.util.Map.Entry
+    public final Object setValue(Object obj) {
+        throw new UnsupportedOperationException("An entry modification is not supported");
+    }
+
+    public final String toString() {
+        return this.c + "=" + this.d;
     }
 }

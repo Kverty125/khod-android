@@ -1,239 +1,167 @@
-.class public final Lp80;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Ljava/util/Comparator;
+.class public final enum Lp80;
+.super Ljava/lang/Enum;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# instance fields
-.field public final synthetic a:B
+# static fields
+.field public static final enum c:Lp80;
 
-.field public final synthetic b:[F
+.field public static final enum d:Lp80;
+
+.field public static final enum e:Lp80;
+
+.field public static final enum f:Lp80;
+
+.field public static final synthetic g:[Lp80;
 
 
 # direct methods
-.method public synthetic constructor <init>([FB)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    iput-byte p2, p0, Lp80;->a:B
+    new-instance v0, Lp80;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lp80;->b:[F
+    const-string v1, "CENTRE"
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v2, 0x0
 
     .line 6
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 7
     .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
-    .locals 1
-
-    .line 1
-    iget-byte v0, p0, Lp80;->a:B
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lp80;->b:[F
-
-    .line 4
-    .line 5
-    packed-switch v0, :pswitch_data_0
-
-    .line 6
-    .line 7
-    .line 8
-    check-cast p1, Ljava/lang/Number;
-
     .line 9
-    .line 10
-    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+    sput-object v0, Lp80;->c:Lp80;
 
+    .line 10
     .line 11
+    new-instance v1, Lp80;
+
     .line 12
     .line 13
-    move-result p1
+    const-string v2, "TRADE"
 
     .line 14
-    aget p1, p0, p1
-
     .line 15
+    const/4 v3, 0x1
+
     .line 16
-    invoke-static {p1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 17
     .line 18
     .line 19
-    move-result-object p1
+    sput-object v1, Lp80;->d:Lp80;
 
     .line 20
-    check-cast p2, Ljava/lang/Number;
-
     .line 21
-    .line 22
-    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
+    new-instance v2, Lp80;
 
+    .line 22
     .line 23
+    const-string v3, "BACK_ROW"
+
     .line 24
     .line 25
-    move-result p2
+    const/4 v4, 0x2
 
     .line 26
-    aget p0, p0, p2
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 27
     .line 28
-    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
     .line 29
+    sput-object v2, Lp80;->e:Lp80;
+
     .line 30
     .line 31
-    move-result-object p0
+    new-instance v3, Lp80;
 
     .line 32
-    invoke-virtual {p1, p0}, Ljava/lang/Float;->compareTo(Ljava/lang/Object;)I
-
     .line 33
+    const-string v4, "BAIT"
+
     .line 34
     .line 35
-    move-result p0
+    const/4 v5, 0x3
 
     .line 36
-    return p0
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 37
-    :pswitch_0
-    check-cast p1, Ljava/lang/Number;
-
     .line 38
     .line 39
-    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+    sput-object v3, Lp80;->f:Lp80;
 
     .line 40
     .line 41
+    filled-new-array {v0, v1, v2, v3}, [Lp80;
+
     .line 42
-    move-result p1
-
     .line 43
-    aget p1, p0, p1
-
     .line 44
+    move-result-object v0
+
     .line 45
-    invoke-static {p1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+    sput-object v0, Lp80;->g:[Lp80;
 
     .line 46
     .line 47
+    invoke-static {v0}, Lr40;->qq([Ljava/lang/Enum;)Lhd0;
+
     .line 48
-    move-result-object p1
-
     .line 49
-    check-cast p2, Ljava/lang/Number;
-
     .line 50
-    .line 51
-    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
+    return-void
+.end method
 
-    .line 52
-    .line 53
-    .line 54
-    move-result p2
+.method public static valueOf(Ljava/lang/String;)Lp80;
+    .locals 1
 
-    .line 55
-    aget p0, p0, p2
+    .line 1
+    const-class v0, Lp80;
 
-    .line 56
-    .line 57
-    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
-    .line 58
-    .line 59
-    .line 60
+    .line 4
+    .line 5
+    .line 6
     move-result-object p0
 
-    .line 61
-    invoke-virtual {p1, p0}, Ljava/lang/Float;->compareTo(Ljava/lang/Object;)I
+    .line 7
+    check-cast p0, Lp80;
 
-    .line 62
-    .line 63
-    .line 64
-    move-result p0
+    .line 8
+    .line 9
+    return-object p0
+.end method
 
-    .line 65
-    return p0
+.method public static values()[Lp80;
+    .locals 1
 
-    .line 66
-    :pswitch_1
-    check-cast p1, Ljava/lang/Number;
+    .line 1
+    sget-object v0, Lp80;->g:[Lp80;
 
-    .line 67
-    .line 68
-    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
 
-    .line 69
-    .line 70
-    .line 71
-    move-result p1
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
 
-    .line 72
-    aget p1, p0, p1
+    .line 7
+    check-cast v0, [Lp80;
 
-    .line 73
-    .line 74
-    invoke-static {p1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    .line 75
-    .line 76
-    .line 77
-    move-result-object p1
-
-    .line 78
-    check-cast p2, Ljava/lang/Number;
-
-    .line 79
-    .line 80
-    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
-
-    .line 81
-    .line 82
-    .line 83
-    move-result p2
-
-    .line 84
-    aget p0, p0, p2
-
-    .line 85
-    .line 86
-    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    .line 87
-    .line 88
-    .line 89
-    move-result-object p0
-
-    .line 90
-    invoke-virtual {p1, p0}, Ljava/lang/Float;->compareTo(Ljava/lang/Object;)I
-
-    .line 91
-    .line 92
-    .line 93
-    move-result p0
-
-    .line 94
-    return p0
-
-    .line 95
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 8
+    .line 9
+    return-object v0
 .end method

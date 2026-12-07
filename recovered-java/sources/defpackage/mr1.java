@@ -1,17 +1,13 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.ArrayList;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class mr1 {
-    public final boolean equals(Object obj) {
-        return this == obj || (obj instanceof mr1);
-    }
+    public final ArrayList a;
 
-    public final int hashCode() {
-        return 977534976;
-    }
-
-    public final String toString() {
-        return "SameLimits(min=2.0, k=0.25, max=5.0)";
+    public mr1(ArrayList arrayList) {
+        this.a = arrayList;
     }
 }

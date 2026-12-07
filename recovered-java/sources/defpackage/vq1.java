@@ -1,39 +1,59 @@
 package defpackage;
 
-import android.os.Parcel;
-import android.os.Parcelable;
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class vq1 extends c1 {
-    public static final Parcelable.Creator<vq1> CREATOR = new n0((byte) 17);
-    public final int c;
-    public final boolean d;
-    public final boolean e;
-    public final int f;
-    public final int g;
+public final class vq1 {
+    public final List a;
 
-    public vq1(int i, boolean z, boolean z2, int i2, int i3) {
-        this.c = i;
-        this.d = z;
-        this.e = z2;
-        this.f = i2;
-        this.g = i3;
+    public /* synthetic */ vq1() {
+        this(ib0.c);
     }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int iOn = rm1.on(parcel, 20293);
-        rm1.to(parcel, 1, 4);
-        parcel.writeInt(this.c);
-        rm1.to(parcel, 2, 4);
-        parcel.writeInt(this.d ? 1 : 0);
-        rm1.to(parcel, 3, 4);
-        parcel.writeInt(this.e ? 1 : 0);
-        rm1.to(parcel, 4, 4);
-        parcel.writeInt(this.f);
-        rm1.to(parcel, 5, 4);
-        parcel.writeInt(this.g);
-        rm1.so(parcel, iOn);
+    public final boolean a(int i, List list) {
+        List<uq1> list2 = this.a;
+        if (list2 != null && list2.isEmpty()) {
+            return false;
+        }
+        for (uq1 uq1Var : list2) {
+            if (uq1Var.c.equals(list) && uq1Var.d == i) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    public final ArrayList b() {
+        ArrayList arrayList = new ArrayList();
+        Iterator it = this.a.iterator();
+        while (it.hasNext()) {
+            zd0 zd0VarRr = qj2.rr((uq1) it.next());
+            if (zd0VarRr != null) {
+                arrayList.add(zd0VarRr);
+            }
+        }
+        return arrayList;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        return (obj instanceof vq1) && yq0.a(this.a, ((vq1) obj).a);
+    }
+
+    public final int hashCode() {
+        return this.a.hashCode();
+    }
+
+    public final String toString() {
+        return "Repertoire(entries=" + this.a + ")";
+    }
+
+    public vq1(List list) {
+        this.a = list;
     }
 }

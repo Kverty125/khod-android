@@ -1,20 +1,30 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.io.IOException;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class xp2 extends no2 {
-    public final void c(hq2 hq2Var) {
-        b();
-        yp2.ww((yp2) this.d, (iq2) hq2Var.a());
+public abstract class xp2 {
+    protected transient int zza;
+
+    public abstract void a(eq2 eq2Var);
+
+    public final byte[] b() {
+        try {
+            int iD = d();
+            byte[] bArr = new byte[iD];
+            eq2 eq2Var = new eq2(iD, bArr);
+            a(eq2Var);
+            if (iD - eq2Var.d == 0) {
+                return bArr;
+            }
+            throw new IllegalStateException("Did not write as much data as expected.");
+        } catch (IOException e) {
+            throw new RuntimeException(fy1.mm("Serializing ", getClass().getName(), " to a byte array threw an IOException (should never happen)."), e);
+        }
     }
 
-    public final void d(ar2 ar2Var) {
-        b();
-        yp2.qq((yp2) this.d, (br2) ar2Var.a());
-    }
+    public abstract int c(mr2 mr2Var);
 
-    public final void e(int i) {
-        b();
-        yp2.rr((yp2) this.d, i);
-    }
+    public abstract int d();
 }

@@ -1,36 +1,17 @@
-.class public final Ll81;
-.super Lji2;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-
-# instance fields
-.field public final b:[B
+.class public abstract Ll81;
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/Object;)V
-    .locals 2
+.method public static a(Landroid/app/Notification$BigPictureStyle;Landroid/graphics/drawable/Icon;)V
+    .locals 0
 
     .line 1
-    const-string v0, "com.google.android.gms.dynamic.IObjectWrapper"
+    invoke-virtual {p0, p1}, Landroid/app/Notification$BigPictureStyle;->bigLargeIcon(Landroid/graphics/drawable/Icon;)Landroid/app/Notification$BigPictureStyle;
 
     .line 2
     .line 3
-    const/4 v1, 0x3
-
     .line 4
-    invoke-direct {p0, v0, v1}, Lji2;-><init>(Ljava/lang/String;B)V
-
-    .line 5
-    .line 6
-    .line 7
-    check-cast p1, [B
-
-    .line 8
-    .line 9
-    iput-object p1, p0, Ll81;->b:[B
-
-    .line 10
-    .line 11
     return-void
 .end method

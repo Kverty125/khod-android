@@ -1,16 +1,16 @@
 .class public final Ly0;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final a:Lvt0;
+.field public final a:Lku0;
 
 .field public final b:Ljava/util/ArrayList;
 
 
 # direct methods
-.method public constructor <init>(Lvt0;)V
+.method public constructor <init>(Lku0;)V
     .locals 0
 
     .line 1
@@ -19,7 +19,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Ly0;->a:Lvt0;
+    iput-object p1, p0, Ly0;->a:Lku0;
 
     .line 5
     .line 6

@@ -1,118 +1,64 @@
 package defpackage;
 
-import android.app.Notification;
-import android.app.Person;
-import android.graphics.PorterDuff;
-import android.graphics.drawable.Icon;
-import android.icu.text.DecimalFormatSymbols;
-import android.net.Uri;
-import android.os.Handler;
-import android.os.Looper;
-import android.text.PrecomputedText;
-import android.view.DisplayCutout;
-import android.view.ViewConfiguration;
-import android.widget.TextView;
-import androidx.core.graphics.drawable.IconCompat;
+import java.util.HashMap;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class h50 {
-    public static void a(Notification.Builder builder, Person person) {
-        builder.addPerson(person);
+public final class h50 implements fu0 {
+    public final /* synthetic */ byte c;
+    public final Object d;
+    public final Object e;
+
+    public h50(Object obj) {
+        this.c = (byte) 2;
+        this.d = obj;
+        ix ixVar = ix.c;
+        Class<?> cls = obj.getClass();
+        gx gxVar = (gx) ixVar.a.get(cls);
+        this.e = gxVar == null ? ixVar.a(cls, null) : gxVar;
     }
 
-    public static Handler b(Looper looper) {
-        return Handler.createAsync(looper);
-    }
-
-    public static Handler c(Looper looper) {
-        return Handler.createAsync(looper);
-    }
-
-    public static bg1 d(Person person) {
-        IconCompat iconCompatIi;
-        CharSequence name = person.getName();
-        if (person.getIcon() != null) {
-            Icon icon = person.getIcon();
-            PorterDuff.Mode mode = IconCompat.kk;
-            iconCompatIi = j40.ii(icon);
-        } else {
-            iconCompatIi = null;
+    @Override // defpackage.fu0
+    public final void g(iu0 iu0Var, au0 au0Var) {
+        byte b = this.c;
+        Object obj = this.d;
+        Object obj2 = this.e;
+        switch (b) {
+            case 0:
+                f50 f50Var = (f50) obj;
+                int i = g50.a[au0Var.ordinal()];
+                if (i == 3) {
+                    f50Var.f(iu0Var);
+                } else if (i == 4) {
+                    f50Var.a(iu0Var);
+                } else if (i == 6) {
+                    f50Var.e(iu0Var);
+                } else if (i == 7) {
+                    m40.qq("ON_ANY must not been send by anybody");
+                }
+                fu0 fu0Var = (fu0) obj2;
+                if (fu0Var != null) {
+                    fu0Var.g(iu0Var, au0Var);
+                }
+                break;
+            case 1:
+                if (au0Var == au0.ON_START) {
+                    ((ku0) obj).f(this);
+                    ((r4) obj2).f();
+                }
+                break;
+            default:
+                HashMap map = ((gx) obj2).a;
+                gx.a((List) map.get(au0Var), iu0Var, au0Var, obj);
+                gx.a((List) map.get(au0.ON_ANY), iu0Var, au0Var, obj);
+                break;
         }
-        String uri = person.getUri();
-        String key = person.getKey();
-        boolean zIsBot = person.isBot();
-        boolean zIsImportant = person.isImportant();
-        bg1 bg1Var = new bg1();
-        bg1Var.a = name;
-        bg1Var.b = iconCompatIi;
-        bg1Var.c = uri;
-        bg1Var.d = key;
-        bg1Var.e = zIsBot;
-        bg1Var.f = zIsImportant;
-        return bg1Var;
     }
 
-    public static String[] e(DecimalFormatSymbols decimalFormatSymbols) {
-        return decimalFormatSymbols.getDigitStrings();
-    }
-
-    public static int f(Object obj) {
-        return ((Icon) obj).getResId();
-    }
-
-    public static String g(Object obj) {
-        return ((Icon) obj).getResPackage();
-    }
-
-    public static int h(DisplayCutout displayCutout) {
-        return displayCutout.getSafeInsetBottom();
-    }
-
-    public static int ii(DisplayCutout displayCutout) {
-        return displayCutout.getSafeInsetLeft();
-    }
-
-    public static int jj(DisplayCutout displayCutout) {
-        return displayCutout.getSafeInsetRight();
-    }
-
-    public static int kk(DisplayCutout displayCutout) {
-        return displayCutout.getSafeInsetTop();
-    }
-
-    public static PrecomputedText.Params ll(z6 z6Var) {
-        return z6Var.getTextMetricsParams();
-    }
-
-    public static int mm(Object obj) {
-        return ((Icon) obj).getType();
-    }
-
-    public static Uri nn(Object obj) {
-        return ((Icon) obj).getUri();
-    }
-
-    public static void oo(TextView textView, int i) {
-        textView.setFirstBaselineToTopHeight(i);
-    }
-
-    public static void pp(Notification.Action.Builder builder) {
-        builder.setSemanticAction(0);
-    }
-
-    public static boolean qq(ViewConfiguration viewConfiguration) {
-        return viewConfiguration.shouldShowMenuShortcutsWhenKeyboardPresent();
-    }
-
-    public static Person rr(bg1 bg1Var) {
-        Person.Builder name = new Person.Builder().setName(bg1Var.a);
-        IconCompat iconCompat = bg1Var.b;
-        Icon iconGo = null;
-        if (iconCompat != null) {
-            iconCompat.getClass();
-            iconGo = j40.go(iconCompat, null);
-        }
-        return name.setIcon(iconGo).setUri(bg1Var.c).setKey(bg1Var.d).setBot(bg1Var.e).setImportant(bg1Var.f).build();
+    public /* synthetic */ h50(Object obj, Object obj2, byte b) {
+        this.c = b;
+        this.d = obj;
+        this.e = obj2;
     }
 }

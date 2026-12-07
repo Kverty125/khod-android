@@ -1,290 +1,92 @@
-.class public abstract Lqt1;
-.super Lrt1;
+.class public final synthetic Lqt1;
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Lwd0;
+
+
+# instance fields
+.field public final synthetic c:Ljava/util/concurrent/Executor;
+
+.field public final synthetic d:Ljava/util/List;
+
+.field public final synthetic e:Lg00;
+
+.field public final synthetic f:Landroidx/work/impl/WorkDatabase;
 
 
 # direct methods
-.method public static g3(Ljava/util/Iterator;)Lot1;
-    .locals 2
+.method public synthetic constructor <init>(Ljava/util/concurrent/Executor;Ljava/util/List;Lg00;Landroidx/work/impl/WorkDatabase;)V
+    .locals 0
 
     .line 1
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    new-instance v0, Luy;
+    iput-object p1, p0, Lqt1;->c:Ljava/util/concurrent/Executor;
 
     .line 5
     .line 6
-    const/4 v1, 0x2
+    iput-object p2, p0, Lqt1;->d:Ljava/util/List;
 
     .line 7
-    invoke-direct {v0, p0, v1}, Luy;-><init>(Ljava/lang/Object;B)V
-
     .line 8
+    iput-object p3, p0, Lqt1;->e:Lg00;
+
     .line 9
     .line 10
-    new-instance p0, Ln00;
+    iput-object p4, p0, Lqt1;->f:Landroidx/work/impl/WorkDatabase;
 
     .line 11
     .line 12
-    invoke-direct {p0, v0}, Ln00;-><init>(Lot1;)V
-
-    .line 13
-    .line 14
-    .line 15
-    return-object p0
+    return-void
 .end method
 
-.method public static h0(Llg0;)Ljava/lang/Object;
-    .locals 1
+
+# virtual methods
+.method public final d(Ljh2;Z)V
+    .locals 6
 
     .line 1
-    new-instance v0, Lpm0;
+    new-instance v0, Lb8;
 
     .line 2
     .line 3
-    invoke-direct {v0, p0}, Lpm0;-><init>(Llg0;)V
+    const/16 v5, 0x9
 
     .line 4
     .line 5
-    .line 6
-    invoke-virtual {v0}, Lpm0;->hasNext()Z
+    iget-object v1, p0, Lqt1;->d:Ljava/util/List;
 
+    .line 6
     .line 7
+    iget-object v3, p0, Lqt1;->e:Lg00;
+
     .line 8
     .line 9
-    move-result p0
+    iget-object v4, p0, Lqt1;->f:Landroidx/work/impl/WorkDatabase;
 
     .line 10
-    if-eqz p0, :cond_0
-
     .line 11
+    move-object v2, p1
+
     .line 12
-    invoke-virtual {v0}, Lpm0;->next()Ljava/lang/Object;
+    invoke-direct/range {v0 .. v5}, Lb8;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 13
     .line 14
     .line 15
-    move-result-object p0
+    iget-object p0, p0, Lqt1;->c:Ljava/util/concurrent/Executor;
 
     .line 16
-    invoke-virtual {v0}, Lpm0;->hasNext()Z
-
     .line 17
-    .line 18
-    .line 19
-    move-result v0
-
-    .line 20
-    if-eqz v0, :cond_1
-
-    .line 21
-    .line 22
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 23
-    :cond_1
-    return-object p0
-.end method
-
-.method public static h1(Lot1;I)Lot1;
-    .locals 1
-
-    .line 1
-    if-ltz p1, :cond_2
-
-    .line 2
-    .line 3
-    if-nez p1, :cond_0
-
-    .line 4
-    .line 5
-    sget-object p0, Lbb0;->a:Lbb0;
-
-    .line 6
-    .line 7
-    return-object p0
-
-    .line 8
-    :cond_0
-    instance-of v0, p0, Lf90;
-
-    .line 9
-    .line 10
-    if-eqz v0, :cond_1
-
-    .line 11
-    .line 12
-    check-cast p0, Lf90;
-
-    .line 13
-    .line 14
-    invoke-interface {p0, p1}, Lf90;->a(I)Lot1;
-
-    .line 15
-    .line 16
-    .line 17
-    move-result-object p0
-
-    .line 18
-    return-object p0
-
-    .line 19
-    :cond_1
-    new-instance v0, Lt22;
-
-    .line 20
-    .line 21
-    invoke-direct {v0, p0, p1}, Lt22;-><init>(Lot1;I)V
-
-    .line 22
-    .line 23
-    .line 24
-    return-object v0
-
-    .line 25
-    :cond_2
-    const-string p0, "Requested element count "
-
-    .line 26
-    .line 27
-    const-string v0, " is less than zero."
-
-    .line 28
-    .line 29
-    invoke-static {p1, p0, v0}, Low1;->mm(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    .line 30
-    .line 31
-    .line 32
-    move-result-object p0
-
-    .line 33
-    invoke-static {p0}, Le40;->b(Ljava/lang/Object;)V
-
-    .line 34
-    .line 35
-    .line 36
-    const/4 p0, 0x0
-
-    .line 37
-    return-object p0
-.end method
-
-.method public static h2(Lot1;)Ljava/util/List;
-    .locals 2
-
-    .line 1
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-interface {p0}, Lot1;->iterator()Ljava/util/Iterator;
-
-    .line 5
-    .line 6
-    .line 7
-    move-result-object p0
-
-    .line 8
-    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 9
-    .line 10
-    .line 11
-    move-result v0
-
-    .line 12
-    if-nez v0, :cond_0
-
-    .line 13
-    .line 14
-    sget-object p0, Lza0;->c:Lza0;
-
-    .line 15
-    .line 16
-    return-object p0
-
-    .line 17
-    :cond_0
-    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {p0, v0}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
     .line 18
     .line 19
     .line 20
-    move-result-object v0
-
-    .line 21
-    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 22
-    .line 23
-    .line 24
-    move-result v1
-
-    .line 25
-    if-nez v1, :cond_1
-
-    .line 26
-    .line 27
-    invoke-static {v0}, Loy;->a2(Ljava/lang/Object;)Ljava/util/List;
-
-    .line 28
-    .line 29
-    .line 30
-    move-result-object p0
-
-    .line 31
-    return-object p0
-
-    .line 32
-    :cond_1
-    new-instance v1, Ljava/util/ArrayList;
-
-    .line 33
-    .line 34
-    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
-
-    .line 35
-    .line 36
-    .line 37
-    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 38
-    .line 39
-    .line 40
-    :goto_0
-    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 41
-    .line 42
-    .line 43
-    move-result v0
-
-    .line 44
-    if-eqz v0, :cond_2
-
-    .line 45
-    .line 46
-    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    .line 47
-    .line 48
-    .line 49
-    move-result-object v0
-
-    .line 50
-    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 51
-    .line 52
-    .line 53
-    goto :goto_0
-
-    .line 54
-    :cond_2
-    return-object v1
+    return-void
 .end method

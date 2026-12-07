@@ -1,13 +1,12 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class jy1 {
-    public final long a;
-    public final long b;
+public final /* synthetic */ class jy1 extends dl0 implements rk0 {
+    public static final jy1 jj = new jy1(1, wr.class, "isLowerCase", "isLowerCase(C)Z", 1);
 
-    public jy1(long j, long j2) {
-        this.a = j;
-        this.b = j2;
+    @Override // defpackage.rk0
+    public final Object h(Object obj) {
+        return Boolean.valueOf(Character.isLowerCase(((Character) obj).charValue()));
     }
 }

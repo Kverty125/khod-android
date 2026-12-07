@@ -1,33 +1,38 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ae0 implements uj0 {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ wm d;
+public final class ae0 {
+    public static final ae0 c;
+    public static final ae0 d;
+    public static final ae0 e;
+    public static final ae0 f;
+    public static final ae0 g;
+    public static final /* synthetic */ ae0[] h;
 
-    public /* synthetic */ ae0(wm wmVar, byte b) {
-        this.c = b;
-        this.d = wmVar;
+    static {
+        ae0 ae0Var = new ae0("TRAP", 0);
+        c = ae0Var;
+        ae0 ae0Var2 = new ae0("TACTIC", 1);
+        d = ae0Var2;
+        ae0 ae0Var3 = new ae0("ENDGAME", 2);
+        e = ae0Var3;
+        ae0 ae0Var4 = new ae0("COMBINATION", 3);
+        f = ae0Var4;
+        ae0 ae0Var5 = new ae0("REPERTOIRE", 4);
+        g = ae0Var5;
+        ae0[] ae0VarArr = {ae0Var, ae0Var2, ae0Var3, ae0Var4, ae0Var5};
+        h = ae0VarArr;
+        r40.qq(ae0VarArr);
     }
 
-    @Override // defpackage.uj0
-    public final Object a() {
-        byte b = this.c;
-        wm wmVar = this.d;
-        da2 da2Var = da2.a;
-        switch (b) {
-            case 0:
-                if (wmVar.uu() instanceof h71) {
-                    wmVar.e(da2Var);
-                }
-                break;
-            default:
-                if (wmVar.uu() instanceof h71) {
-                    wmVar.e(da2Var);
-                }
-                break;
-        }
-        return da2Var;
+    public static ae0 valueOf(String str) {
+        return (ae0) Enum.valueOf(ae0.class, str);
+    }
+
+    public static ae0[] values() {
+        return (ae0[]) h.clone();
     }
 }

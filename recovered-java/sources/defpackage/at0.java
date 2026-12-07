@@ -1,45 +1,79 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import android.util.AtomicFile;
+import com.chess.assistant.play.LibraryActivity;
+import java.io.File;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class at0 {
-    public final String a;
-    public final boolean b;
-    public final int c;
-    public final int d;
-    public final int e;
+public final class at0 extends f32 implements vk0 {
+    public final /* synthetic */ byte g;
+    public final /* synthetic */ LibraryActivity h;
+    public final /* synthetic */ String ii;
 
-    public at0(int i, int i2, int i3, String str, boolean z) {
-        str.getClass();
-        this.a = str;
-        this.b = z;
-        this.c = i;
-        this.d = i2;
-        this.e = i3;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ at0(LibraryActivity libraryActivity, String str, s10 s10Var, byte b) {
+        super(2, s10Var);
+        this.g = b;
+        this.h = libraryActivity;
+        this.ii = str;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // defpackage.vk0
+    public final Object g(Object obj, Object obj2) {
+        byte b = this.g;
+        zb2 zb2Var = zb2.a;
+        v20 v20Var = (v20) obj;
+        s10 s10Var = (s10) obj2;
+        switch (b) {
+            case 0:
+                break;
         }
-        if (!(obj instanceof at0)) {
-            return false;
+        return ((at0) jj(s10Var, v20Var)).kk(zb2Var);
+    }
+
+    @Override // defpackage.gd
+    public final s10 jj(s10 s10Var, Object obj) {
+        byte b = this.g;
+        String str = this.ii;
+        LibraryActivity libraryActivity = this.h;
+        switch (b) {
+            case 0:
+                return new at0(libraryActivity, str, s10Var, (byte) 0);
+            default:
+                return new at0(libraryActivity, str, s10Var, (byte) 1);
         }
-        at0 at0Var = (at0) obj;
-        return jq0.b(this.a, at0Var.a) && this.b == at0Var.b && this.c == at0Var.c && this.d == at0Var.d && this.e == at0Var.e;
     }
 
-    public final int hashCode() {
-        return Integer.hashCode(this.e) + in0.d(this.d, in0.d(this.c, ow1.f(this.a.hashCode() * 31, 31, this.b), 31), 31);
-    }
-
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("Seen(text=");
-        sb.append(this.a);
-        sb.append(", isNumber=");
-        sb.append(this.b);
-        sb.append(", number=");
-        ow1.ww(sb, this.c, ", y=", this.d, ", x=");
-        return in0.pp(sb, this.e, ")");
+    @Override // defpackage.gd
+    public final Object kk(Object obj) {
+        Object or1Var;
+        byte b = this.g;
+        String str = this.ii;
+        LibraryActivity libraryActivity = this.h;
+        switch (b) {
+            case 0:
+                jk2.h3(obj);
+                f4 f4Var = new f4(libraryActivity);
+                str.getClass();
+                return f4Var.b(str);
+            default:
+                jk2.h3(obj);
+                if (!fy1.ww("[a-f0-9-]{36}", str)) {
+                    return null;
+                }
+                AtomicFile atomicFile = new AtomicFile(new File(new File(libraryActivity.getCacheDir(), "native-imports"), str.concat(".txt")));
+                try {
+                    byte[] fully = atomicFile.readFully();
+                    fully.getClass();
+                    or1Var = new String(fully, xr.a);
+                    break;
+                } catch (Throwable th) {
+                    or1Var = new or1(th);
+                }
+                String str2 = (String) (or1Var instanceof or1 ? null : or1Var);
+                atomicFile.delete();
+                return str2;
+        }
     }
 }

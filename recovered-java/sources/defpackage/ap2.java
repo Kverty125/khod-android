@@ -1,114 +1,81 @@
 package defpackage;
 
-import java.nio.charset.Charset;
-import java.util.Arrays;
-import java.util.Collections;
-import java.util.LinkedHashMap;
-import java.util.Map;
-import java.util.Set;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ap2 extends LinkedHashMap {
-    public static final ap2 d;
-    public boolean c = true;
+public abstract /* synthetic */ class ap2 {
+    public static final /* synthetic */ int a = 0;
 
     static {
-        ap2 ap2Var = new ap2();
-        d = ap2Var;
-        ap2Var.c = false;
+        int i = bp2.b;
     }
 
-    public static int a(Object obj) {
-        if (!(obj instanceof byte[])) {
-            if (obj instanceof kq2) {
-                throw new UnsupportedOperationException();
+    public static String a(Exception exc) {
+        if (exc == null) {
+            return null;
+        }
+        try {
+            String simpleName = exc.getClass().getSimpleName();
+            String message = exc.getMessage();
+            if (message == null) {
+                message = "";
             }
-            return obj.hashCode();
-        }
-        byte[] bArr = (byte[]) obj;
-        int length = bArr.length;
-        int iA = vo2.a(length, bArr, 0, length);
-        if (iA == 0) {
-            return 1;
-        }
-        return iA;
-    }
-
-    public final void b() {
-        if (!this.c) {
-            throw new UnsupportedOperationException();
+            String str = simpleName + ":" + message;
+            int i = wn2.a;
+            return str.length() > 40 ? str.substring(0, 40) : str;
+        } catch (Throwable unused) {
+            wn2.h("BillingLogger");
+            return null;
         }
     }
 
-    @Override // java.util.LinkedHashMap, java.util.HashMap, java.util.AbstractMap, java.util.Map
-    public final void clear() {
-        b();
-        super.clear();
-    }
-
-    @Override // java.util.LinkedHashMap, java.util.HashMap, java.util.AbstractMap, java.util.Map
-    public final Set entrySet() {
-        return isEmpty() ? Collections.EMPTY_SET : super.entrySet();
-    }
-
-    @Override // java.util.AbstractMap, java.util.Map
-    public final boolean equals(Object obj) {
-        if (!(obj instanceof Map)) {
-            return false;
-        }
-        Map map = (Map) obj;
-        if (this == map) {
-            return true;
-        }
-        if (size() != map.size()) {
-            return false;
-        }
-        for (Map.Entry entry : entrySet()) {
-            if (!map.containsKey(entry.getKey())) {
-                return false;
+    public static xr2 b(int i, int i2, cg cgVar, String str, js2 js2Var) {
+        try {
+            gs2 gs2VarPp = hs2.pp();
+            int i3 = cgVar.a;
+            gs2VarPp.b();
+            hs2.uu((hs2) gs2VarPp.d, i3);
+            String str2 = cgVar.c;
+            gs2VarPp.b();
+            hs2.rr((hs2) gs2VarPp.d, str2);
+            int i4 = cgVar.b;
+            if (i4 != 0) {
+                gs2VarPp.b();
+                hs2.ss((hs2) gs2VarPp.d, i4);
             }
-            Object value = entry.getValue();
-            Object obj2 = map.get(entry.getKey());
-            if (!(((value instanceof byte[]) && (obj2 instanceof byte[])) ? Arrays.equals((byte[]) value, (byte[]) obj2) : value.equals(obj2))) {
-                return false;
+            if (i != 0) {
+                gs2VarPp.c(i);
             }
+            if (str != null) {
+                gs2VarPp.b();
+                hs2.qq((hs2) gs2VarPp.d, str);
+            }
+            wr2 wr2VarSs = xr2.ss();
+            wr2VarSs.c(gs2VarPp);
+            wr2VarSs.e(i2);
+            if (!js2Var.equals(js2.d)) {
+                wr2VarSs.b();
+                xr2.vv((xr2) wr2VarSs.d, js2Var);
+            }
+            return (xr2) wr2VarSs.a();
+        } catch (Throwable unused) {
+            wn2.h("BillingLogger");
+            return null;
         }
-        return true;
     }
 
-    @Override // java.util.AbstractMap, java.util.Map
-    public final int hashCode() {
-        int iA = 0;
-        for (Map.Entry entry : entrySet()) {
-            iA += a(entry.getKey()) ^ a(entry.getValue());
+    public static fs2 c(int i, js2 js2Var) {
+        try {
+            yr2 yr2VarQq = fs2.qq();
+            yr2VarQq.b();
+            fs2.pp((fs2) yr2VarQq.d, i);
+            if (!js2Var.equals(js2.d)) {
+                yr2VarQq.b();
+                fs2.ss((fs2) yr2VarQq.d, js2Var);
+            }
+            return (fs2) yr2VarQq.a();
+        } catch (Exception unused) {
+            wn2.h("BillingLogger");
+            return null;
         }
-        return iA;
-    }
-
-    @Override // java.util.HashMap, java.util.AbstractMap, java.util.Map
-    public final Object put(Object obj, Object obj2) {
-        b();
-        Charset charset = vo2.a;
-        obj.getClass();
-        obj2.getClass();
-        return super.put(obj, obj2);
-    }
-
-    @Override // java.util.HashMap, java.util.AbstractMap, java.util.Map
-    public final void putAll(Map map) {
-        b();
-        for (Object obj : map.keySet()) {
-            Charset charset = vo2.a;
-            obj.getClass();
-            map.get(obj).getClass();
-        }
-        super.putAll(map);
-    }
-
-    @Override // java.util.HashMap, java.util.AbstractMap, java.util.Map
-    public final Object remove(Object obj) {
-        b();
-        return super.remove(obj);
     }
 }

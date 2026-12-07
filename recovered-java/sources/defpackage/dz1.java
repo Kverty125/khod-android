@@ -1,40 +1,28 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class dz1 {
-    public final fz1 a;
-    public final byte b;
-    public final String c;
-    public final String d;
+public final class dz1 extends t10 {
+    public ez1 f;
+    public ih0 g;
+    public fz1 h;
+    public vr0 ii;
+    public Object jj;
+    public /* synthetic */ Object kk;
+    public final /* synthetic */ ez1 ll;
+    public int mm;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    public dz1(fz1 fz1Var, int i, String str, String str2) {
-        fz1Var.getClass();
-        this.a = fz1Var;
-        this.b = i;
-        this.c = str;
-        this.d = str2;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public dz1(ez1 ez1Var, t10 t10Var) {
+        super(t10Var);
+        this.ll = ez1Var;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof dz1)) {
-            return false;
-        }
-        dz1 dz1Var = (dz1) obj;
-        return this.a == dz1Var.a && this.b == dz1Var.b && this.c.equals(dz1Var.c) && jq0.b(this.d, dz1Var.d);
-    }
-
-    public final int hashCode() {
-        int iF = in0.f(in0.d(this.b, this.a.hashCode() * 31, 31), 31, this.c);
-        String str = this.d;
-        return iF + (str == null ? 0 : str.hashCode());
-    }
-
-    public final String toString() {
-        return "StudyHint(id=" + this.a + ", priority=" + ((int) this.b) + ", subject=" + this.c + ", move=" + this.d + ")";
+    @Override // defpackage.gd
+    public final Object kk(Object obj) throws Throwable {
+        this.kk = obj;
+        this.mm |= Integer.MIN_VALUE;
+        this.ll.a(null, this);
+        return w20.c;
     }
 }

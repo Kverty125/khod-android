@@ -1,30 +1,19 @@
 .class public final Lgj0;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Lfj0;
 
 
 # instance fields
-.field public a:I
+.field public final a:I
 
-.field public b:Lji0;
-
-.field public c:Z
-
-.field public d:I
-
-.field public e:I
-
-.field public f:I
-
-.field public g:I
-
-.field public h:Lmt0;
-
-.field public ii:Lmt0;
+.field public final synthetic b:Lhj0;
 
 
 # direct methods
-.method public constructor <init>(ILji0;)V
+.method public constructor <init>(Lhj0;I)V
     .locals 0
 
     .line 1
@@ -33,60 +22,80 @@
     .line 2
     .line 3
     .line 4
-    iput p1, p0, Lgj0;->a:I
+    iput-object p1, p0, Lgj0;->b:Lhj0;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lgj0;->b:Lji0;
+    iput p2, p0, Lgj0;->a:I
 
     .line 7
     .line 8
-    const/4 p1, 0x0
-
-    .line 9
-    iput-boolean p1, p0, Lgj0;->c:Z
-
-    .line 10
-    .line 11
-    sget-object p1, Lmt0;->g:Lmt0;
-
-    .line 12
-    .line 13
-    iput-object p1, p0, Lgj0;->h:Lmt0;
-
-    .line 14
-    .line 15
-    iput-object p1, p0, Lgj0;->ii:Lmt0;
-
-    .line 16
-    .line 17
     return-void
 .end method
 
-.method public constructor <init>(ILji0;I)V
-    .locals 0
 
+# virtual methods
+.method public final a(Ljava/util/ArrayList;Ljava/util/ArrayList;)Z
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lgj0;->b:Lhj0;
+
+    .line 2
+    .line 3
+    iget-object v1, v0, Lhj0;->ww:Lui0;
+
+    .line 4
+    .line 5
+    iget p0, p0, Lgj0;->a:I
+
+    .line 6
+    .line 7
+    if-eqz v1, :cond_0
+
+    .line 8
+    .line 9
+    if-gez p0, :cond_0
+
+    .line 10
+    .line 11
+    invoke-virtual {v1}, Lui0;->g()Lhj0;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v1
+
+    .line 15
+    invoke-virtual {v1}, Lhj0;->c2()Z
+
+    .line 16
+    .line 17
     .line 18
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    move-result v1
 
     .line 19
-    iput p1, p0, Lgj0;->a:I
+    if-eqz v1, :cond_0
 
     .line 20
-    iput-object p2, p0, Lgj0;->b:Lji0;
-
-    const/4 p1, 0x1
-
     .line 21
-    iput-boolean p1, p0, Lgj0;->c:Z
+    const/4 p0, 0x0
 
     .line 22
-    sget-object p1, Lmt0;->g:Lmt0;
-
-    iput-object p1, p0, Lgj0;->h:Lmt0;
+    return p0
 
     .line 23
-    iput-object p1, p0, Lgj0;->ii:Lmt0;
+    :cond_0
+    const/4 v1, 0x1
 
-    return-void
+    .line 24
+    invoke-virtual {v0, p1, p2, p0, v1}, Lhj0;->c3(Ljava/util/ArrayList;Ljava/util/ArrayList;II)Z
+
+    .line 25
+    .line 26
+    .line 27
+    move-result p0
+
+    .line 28
+    return p0
 .end method

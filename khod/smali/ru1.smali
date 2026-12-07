@@ -1,56 +1,48 @@
-.class public final Lru1;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final synthetic Lru1;
+.super Ldl0;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
-.implements Landroid/text/TextWatcher;
+.implements Lvk0;
 
 
-# instance fields
-.field public final synthetic c:Lsu1;
-
-.field public final synthetic d:Landroid/widget/TextView;
-
-.field public final synthetic e:Landroid/widget/TextView;
-
-.field public final synthetic f:Landroid/widget/LinearLayout;
-
-.field public final synthetic g:Lwm1;
-
-.field public final synthetic h:Luj0;
+# static fields
+.field public static final jj:Lru1;
 
 
 # direct methods
-.method public constructor <init>(Lsu1;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/LinearLayout;Lwm1;Luj0;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lru1;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lru1;->c:Lsu1;
+    const-string v4, "createSegment(JLkotlinx/coroutines/sync/SemaphoreSegment;)Lkotlinx/coroutines/sync/SemaphoreSegment;"
 
+    .line 4
     .line 5
+    const/4 v5, 0x1
+
     .line 6
-    iput-object p2, p0, Lru1;->d:Landroid/widget/TextView;
+    const/4 v1, 0x2
 
     .line 7
+    const-class v2, Luu1;
+
     .line 8
-    iput-object p3, p0, Lru1;->e:Landroid/widget/TextView;
-
     .line 9
+    const-string v3, "createSegment"
+
     .line 10
-    iput-object p4, p0, Lru1;->f:Landroid/widget/LinearLayout;
-
     .line 11
-    .line 12
-    iput-object p5, p0, Lru1;->g:Lwm1;
+    invoke-direct/range {v0 .. v5}, Ldl0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
 
+    .line 12
     .line 13
     .line 14
-    iput-object p6, p0, Lru1;->h:Luj0;
+    sput-object v0, Lru1;->jj:Lru1;
 
     .line 15
     .line 16
@@ -59,79 +51,41 @@
 
 
 # virtual methods
-.method public final afterTextChanged(Landroid/text/Editable;)V
-    .locals 3
+.method public final g(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
 
     .line 1
-    iget-object p1, p0, Lru1;->e:Landroid/widget/TextView;
+    check-cast p1, Ljava/lang/Number;
 
     .line 2
     .line 3
-    invoke-virtual {p1}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
+    invoke-virtual {p1}, Ljava/lang/Number;->longValue()J
 
     .line 4
     .line 5
     .line 6
-    move-result-object p1
+    move-result-wide p0
 
     .line 7
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    check-cast p2, Lvu1;
 
     .line 8
     .line 9
+    sget v0, Luu1;->a:I
+
     .line 10
-    iget-object v0, p0, Lru1;->d:Landroid/widget/TextView;
-
     .line 11
+    new-instance v0, Lvu1;
+
     .line 12
-    invoke-static {v0, p1}, Lsu1;->jj(Landroid/widget/TextView;Ljava/lang/CharSequence;)V
-
     .line 13
-    .line 14
-    .line 15
-    new-instance p1, Lla1;
+    const/4 v1, 0x0
 
+    .line 14
+    invoke-direct {v0, p0, p1, p2, v1}, Lvu1;-><init>(JLvu1;I)V
+
+    .line 15
     .line 16
     .line 17
-    iget-object v0, p0, Lru1;->c:Lsu1;
-
-    .line 18
-    .line 19
-    iget-object v1, p0, Lru1;->g:Lwm1;
-
-    .line 20
-    .line 21
-    iget-object v2, p0, Lru1;->h:Luj0;
-
-    .line 22
-    .line 23
-    invoke-direct {p1, v0, v1, v2}, Lla1;-><init>(Lsu1;Lwm1;Luj0;)V
-
-    .line 24
-    .line 25
-    .line 26
-    iget-object p0, p0, Lru1;->f:Landroid/widget/LinearLayout;
-
-    .line 27
-    .line 28
-    invoke-virtual {p0, p1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
-
-    .line 29
-    .line 30
-    .line 31
-    return-void
-.end method
-
-.method public final beforeTextChanged(Ljava/lang/CharSequence;III)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public final onTextChanged(Ljava/lang/CharSequence;III)V
-    .locals 0
-
-    .line 1
-    return-void
+    return-object v0
 .end method

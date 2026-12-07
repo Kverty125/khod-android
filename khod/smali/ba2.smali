@@ -1,132 +1,131 @@
 .class public final Lba2;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
-.implements Lc20;
-.implements Ld20;
+.implements Ljava/util/Iterator;
+.implements Lcs0;
 
 
-# static fields
-.field public static final c:Lba2;
+# instance fields
+.field public final c:Ljava/util/Iterator;
+
+.field public final synthetic d:Lxg0;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(Lxg0;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lba2;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    iput-object p1, p0, Lba2;->d:Lxg0;
+
     .line 5
     .line 6
-    sput-object v0, Lba2;->c:Lba2;
+    iget-object p1, p1, Lxg0;->b:Ljava/lang/Object;
 
     .line 7
     .line 8
+    check-cast p1, Lfv1;
+
+    .line 9
+    .line 10
+    invoke-interface {p1}, Lfv1;->iterator()Ljava/util/Iterator;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p1
+
+    .line 14
+    iput-object p1, p0, Lba2;->c:Ljava/util/Iterator;
+
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final f(Ljava/lang/Object;Ljk0;)Ljava/lang/Object;
+.method public final hasNext()Z
     .locals 0
 
     .line 1
-    invoke-interface {p2, p1, p0}, Ljk0;->g(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    iget-object p0, p0, Lba2;->c:Ljava/util/Iterator;
 
     .line 2
     .line 3
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
     .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public final g(Le20;)Le20;
-    .locals 0
-
-    .line 1
-    invoke-static {p0, p1}, Ljq0;->vv(Lc20;Le20;)Le20;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public final getKey()Ld20;
-    .locals 0
-
-    .line 1
-    return-object p0
-.end method
-
-.method public final h(Ld20;)Lc20;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-static {p0, p1}, Ljq0;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
     .line 5
     .line 6
+    move-result p0
+
     .line 7
-    move-result p1
-
-    .line 8
-    if-eqz p1, :cond_0
-
-    .line 9
-    .line 10
-    return-object p0
-
-    .line 11
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 12
-    return-object p0
+    return p0
 .end method
 
-.method public final ll(Ld20;)Le20;
-    .locals 0
+.method public final next()Ljava/lang/Object;
+    .locals 1
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-object v0, p0, Lba2;->d:Lxg0;
 
     .line 2
     .line 3
-    .line 4
-    invoke-static {p0, p1}, Ljq0;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    iget-object v0, v0, Lxg0;->c:Ljava/lang/Object;
 
+    .line 4
     .line 5
+    check-cast v0, Lrk0;
+
     .line 6
     .line 7
-    move-result p1
+    iget-object p0, p0, Lba2;->c:Ljava/util/Iterator;
 
     .line 8
-    if-eqz p1, :cond_0
-
     .line 9
-    .line 10
-    sget-object p0, Lxa0;->c:Lxa0;
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
+    .line 10
     .line 11
     .line 12
-    :cond_0
+    move-result-object p0
+
+    .line 13
+    invoke-interface {v0, p0}, Lrk0;->h(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p0
+
+    .line 17
     return-object p0
+.end method
+
+.method public final remove()V
+    .locals 1
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string v0, "Operation is not supported for read-only collection"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
 .end method

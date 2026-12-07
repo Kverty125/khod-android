@@ -1,167 +1,121 @@
-.class public final enum Lcg0;
-.super Ljava/lang/Enum;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final synthetic Lcg0;
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Lgk0;
 
 
-# static fields
-.field public static final enum c:Lcg0;
+# instance fields
+.field public final synthetic c:B
 
-.field public static final enum d:Lcg0;
+.field public final synthetic d:Ldg0;
 
-.field public static final enum e:Lcg0;
-
-.field public static final enum f:Lcg0;
-
-.field public static final synthetic g:[Lcg0;
+.field public final synthetic e:Lbg0;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 6
+.method public synthetic constructor <init>(Ldg0;Lbg0;B)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lcg0;
+    iput-byte p3, p0, Lcg0;->c:B
 
     .line 2
     .line 3
-    const-string v1, "CORRUPT"
+    iput-object p1, p0, Lcg0;->d:Ldg0;
 
     .line 4
     .line 5
-    const/4 v2, 0x0
+    iput-object p2, p0, Lcg0;->e:Lbg0;
 
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 8
     .line 9
-    sput-object v0, Lcg0;->c:Lcg0;
-
     .line 10
-    .line 11
-    new-instance v1, Lcg0;
-
-    .line 12
-    .line 13
-    const-string v2, "FUTURE_VERSION"
-
-    .line 14
-    .line 15
-    const/4 v3, 0x1
-
-    .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 17
-    .line 18
-    .line 19
-    sput-object v1, Lcg0;->d:Lcg0;
-
-    .line 20
-    .line 21
-    new-instance v2, Lcg0;
-
-    .line 22
-    .line 23
-    const-string v3, "WRONG_TYPE"
-
-    .line 24
-    .line 25
-    const/4 v4, 0x2
-
-    .line 26
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 27
-    .line 28
-    .line 29
-    sput-object v2, Lcg0;->e:Lcg0;
-
-    .line 30
-    .line 31
-    new-instance v3, Lcg0;
-
-    .line 32
-    .line 33
-    const-string v4, "TOO_LARGE"
-
-    .line 34
-    .line 35
-    const/4 v5, 0x3
-
-    .line 36
-    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 37
-    .line 38
-    .line 39
-    sput-object v3, Lcg0;->f:Lcg0;
-
-    .line 40
-    .line 41
-    filled-new-array {v0, v1, v2, v3}, [Lcg0;
-
-    .line 42
-    .line 43
-    .line 44
-    move-result-object v0
-
-    .line 45
-    sput-object v0, Lcg0;->g:[Lcg0;
-
-    .line 46
-    .line 47
-    invoke-static {v0}, Loy;->ll([Ljava/lang/Enum;)Lvc0;
-
-    .line 48
-    .line 49
-    .line 50
     return-void
 .end method
 
-.method public static valueOf(Ljava/lang/String;)Lcg0;
-    .locals 1
+
+# virtual methods
+.method public final a()Ljava/lang/Object;
+    .locals 3
 
     .line 1
-    const-class v0, Lcg0;
+    iget-byte v0, p0, Lcg0;->c:B
 
     .line 2
     .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    sget-object v1, Lzb2;->a:Lzb2;
 
     .line 4
     .line 5
-    .line 6
-    move-result-object p0
+    iget-object v2, p0, Lcg0;->e:Lbg0;
 
+    .line 6
     .line 7
-    check-cast p0, Lcg0;
+    iget-object p0, p0, Lcg0;->d:Ldg0;
 
     .line 8
     .line 9
-    return-object p0
-.end method
+    packed-switch v0, :pswitch_data_0
 
-.method public static values()[Lcg0;
-    .locals 1
+    .line 10
+    .line 11
+    .line 12
+    invoke-virtual {p0}, Ldg0;->b()V
 
-    .line 1
-    sget-object v0, Lcg0;->g:[Lcg0;
+    .line 13
+    .line 14
+    .line 15
+    iget-object p0, v2, Lbg0;->e:Lgk0;
 
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+    .line 16
+    .line 17
+    if-eqz p0, :cond_0
 
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
+    .line 18
+    .line 19
+    invoke-interface {p0}, Lgk0;->a()Ljava/lang/Object;
 
-    .line 7
-    check-cast v0, [Lcg0;
+    .line 20
+    .line 21
+    .line 22
+    :cond_0
+    return-object v1
 
-    .line 8
-    .line 9
-    return-object v0
+    .line 23
+    :pswitch_0
+    invoke-virtual {p0}, Ldg0;->b()V
+
+    .line 24
+    .line 25
+    .line 26
+    iget-object p0, v2, Lbg0;->g:Lgk0;
+
+    .line 27
+    .line 28
+    if-eqz p0, :cond_1
+
+    .line 29
+    .line 30
+    invoke-interface {p0}, Lgk0;->a()Ljava/lang/Object;
+
+    .line 31
+    .line 32
+    .line 33
+    :cond_1
+    return-object v1
+
+    .line 34
+    nop
+
+    .line 35
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

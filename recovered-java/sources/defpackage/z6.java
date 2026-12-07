@@ -21,12 +21,12 @@ import android.widget.TextView;
 import java.util.concurrent.ExecutionException;
 import java.util.concurrent.Future;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public class z6 extends TextView implements kb {
     public final l1 c;
     public final v6 d;
-    public final qf2 e;
+    public final oh2 e;
     public t5 f;
     public boolean g;
     public ag h;
@@ -35,10 +35,10 @@ public class z6 extends TextView implements kb {
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public z6(Context context, AttributeSet attributeSet, int i) {
         super(context, attributeSet, i);
-        t62.a(context);
+        p82.a(context);
         this.g = false;
         this.h = null;
-        a62.a(this, getContext());
+        x72.a(this, getContext());
         l1 l1Var = new l1(this);
         this.c = l1Var;
         l1Var.kk(attributeSet, i);
@@ -46,9 +46,9 @@ public class z6 extends TextView implements kb {
         this.d = v6Var;
         v6Var.f(attributeSet, i);
         v6Var.b();
-        qf2 qf2Var = new qf2();
-        qf2Var.c = this;
-        this.e = qf2Var;
+        oh2 oh2Var = new oh2();
+        oh2Var.c = this;
+        this.e = oh2Var;
         getEmojiTextViewHelper().b(attributeSet, i);
     }
 
@@ -77,7 +77,7 @@ public class z6 extends TextView implements kb {
 
     @Override // android.widget.TextView
     public int getAutoSizeMaxTextSize() {
-        if (ld2.c) {
+        if (ff2.c) {
             return super.getAutoSizeMaxTextSize();
         }
         v6 v6Var = this.d;
@@ -89,7 +89,7 @@ public class z6 extends TextView implements kb {
 
     @Override // android.widget.TextView
     public int getAutoSizeMinTextSize() {
-        if (ld2.c) {
+        if (ff2.c) {
             return super.getAutoSizeMinTextSize();
         }
         v6 v6Var = this.d;
@@ -101,7 +101,7 @@ public class z6 extends TextView implements kb {
 
     @Override // android.widget.TextView
     public int getAutoSizeStepGranularity() {
-        if (ld2.c) {
+        if (ff2.c) {
             return super.getAutoSizeStepGranularity();
         }
         v6 v6Var = this.d;
@@ -113,7 +113,7 @@ public class z6 extends TextView implements kb {
 
     @Override // android.widget.TextView
     public int[] getAutoSizeTextAvailableSizes() {
-        if (ld2.c) {
+        if (ff2.c) {
             return super.getAutoSizeTextAvailableSizes();
         }
         v6 v6Var = this.d;
@@ -122,7 +122,7 @@ public class z6 extends TextView implements kb {
 
     @Override // android.widget.TextView
     public int getAutoSizeTextType() {
-        if (ld2.c) {
+        if (ff2.c) {
             return super.getAutoSizeTextType() == 1 ? 1 : 0;
         }
         v6 v6Var = this.d;
@@ -134,7 +134,7 @@ public class z6 extends TextView implements kb {
 
     @Override // android.widget.TextView
     public ActionMode.Callback getCustomSelectionActionModeCallback() {
-        return j40.on(super.getCustomSelectionActionModeCallback());
+        return yz1.of(super.getCustomSelectionActionModeCallback());
     }
 
     @Override // android.widget.TextView
@@ -204,7 +204,7 @@ public class z6 extends TextView implements kb {
                 if (Build.VERSION.SDK_INT >= 29) {
                     throw null;
                 }
-                j40.a1(this);
+                yz1.a1(this);
                 throw null;
             } catch (InterruptedException | ExecutionException unused) {
             }
@@ -214,16 +214,16 @@ public class z6 extends TextView implements kb {
 
     @Override // android.widget.TextView
     public TextClassifier getTextClassifier() {
-        qf2 qf2Var;
-        if (Build.VERSION.SDK_INT >= 28 || (qf2Var = this.e) == null) {
+        oh2 oh2Var;
+        if (Build.VERSION.SDK_INT >= 28 || (oh2Var = this.e) == null) {
             return super.getTextClassifier();
         }
-        TextClassifier textClassifier = (TextClassifier) qf2Var.d;
-        return textClassifier == null ? p6.a((TextView) qf2Var.c) : textClassifier;
+        TextClassifier textClassifier = (TextClassifier) oh2Var.d;
+        return textClassifier == null ? p6.a((TextView) oh2Var.c) : textClassifier;
     }
 
-    public ji1 getTextMetricsParamsCompat() {
-        return j40.a1(this);
+    public vj1 getTextMetricsParamsCompat() {
+        return yz1.a1(this);
     }
 
     @Override // android.widget.TextView, android.view.View
@@ -231,7 +231,7 @@ public class z6 extends TextView implements kb {
         InputConnection inputConnectionOnCreateInputConnection = super.onCreateInputConnection(editorInfo);
         this.d.getClass();
         v6.h(editorInfo, inputConnectionOnCreateInputConnection, this);
-        aq0.b2(editorInfo, inputConnectionOnCreateInputConnection, this);
+        xq0.a0(editorInfo, inputConnectionOnCreateInputConnection, this);
         return inputConnectionOnCreateInputConnection;
     }
 
@@ -249,7 +249,7 @@ public class z6 extends TextView implements kb {
     public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
         super.onLayout(z, i, i2, i3, i4);
         v6 v6Var = this.d;
-        if (v6Var == null || ld2.c) {
+        if (v6Var == null || ff2.c) {
             return;
         }
         v6Var.ii.a();
@@ -267,7 +267,7 @@ public class z6 extends TextView implements kb {
                 if (Build.VERSION.SDK_INT >= 29) {
                     throw null;
                 }
-                j40.a1(this);
+                yz1.a1(this);
                 throw null;
             } catch (InterruptedException | ExecutionException unused) {
             }
@@ -281,7 +281,7 @@ public class z6 extends TextView implements kb {
         v6 v6Var = this.d;
         if (v6Var != null) {
             e7 e7Var = v6Var.ii;
-            if (ld2.c || !e7Var.e()) {
+            if (ff2.c || !e7Var.e()) {
                 return;
             }
             e7Var.a();
@@ -296,7 +296,7 @@ public class z6 extends TextView implements kb {
 
     @Override // android.widget.TextView, defpackage.kb
     public final void setAutoSizeTextTypeUniformWithConfiguration(int i, int i2, int i3, int i4) {
-        if (ld2.c) {
+        if (ff2.c) {
             super.setAutoSizeTextTypeUniformWithConfiguration(i, i2, i3, i4);
             return;
         }
@@ -308,7 +308,7 @@ public class z6 extends TextView implements kb {
 
     @Override // android.widget.TextView
     public final void setAutoSizeTextTypeUniformWithPresetSizes(int[] iArr, int i) {
-        if (ld2.c) {
+        if (ff2.c) {
             super.setAutoSizeTextTypeUniformWithPresetSizes(iArr, i);
             return;
         }
@@ -320,7 +320,7 @@ public class z6 extends TextView implements kb {
 
     @Override // android.widget.TextView
     public void setAutoSizeTextTypeWithDefaults(int i) {
-        if (ld2.c) {
+        if (ff2.c) {
             super.setAutoSizeTextTypeWithDefaults(i);
             return;
         }
@@ -369,7 +369,7 @@ public class z6 extends TextView implements kb {
     @Override // android.widget.TextView
     public final void setCompoundDrawablesRelativeWithIntrinsicBounds(int i, int i2, int i3, int i4) {
         Context context = getContext();
-        setCompoundDrawablesRelativeWithIntrinsicBounds(i != 0 ? iq0.rr(context, i) : null, i2 != 0 ? iq0.rr(context, i2) : null, i3 != 0 ? iq0.rr(context, i3) : null, i4 != 0 ? iq0.rr(context, i4) : null);
+        setCompoundDrawablesRelativeWithIntrinsicBounds(i != 0 ? yq0.pp(context, i) : null, i2 != 0 ? yq0.pp(context, i2) : null, i3 != 0 ? yq0.pp(context, i3) : null, i4 != 0 ? yq0.pp(context, i4) : null);
         v6 v6Var = this.d;
         if (v6Var != null) {
             v6Var.b();
@@ -379,7 +379,7 @@ public class z6 extends TextView implements kb {
     @Override // android.widget.TextView
     public final void setCompoundDrawablesWithIntrinsicBounds(int i, int i2, int i3, int i4) {
         Context context = getContext();
-        setCompoundDrawablesWithIntrinsicBounds(i != 0 ? iq0.rr(context, i) : null, i2 != 0 ? iq0.rr(context, i2) : null, i3 != 0 ? iq0.rr(context, i3) : null, i4 != 0 ? iq0.rr(context, i4) : null);
+        setCompoundDrawablesWithIntrinsicBounds(i != 0 ? yq0.pp(context, i) : null, i2 != 0 ? yq0.pp(context, i2) : null, i3 != 0 ? yq0.pp(context, i3) : null, i4 != 0 ? yq0.pp(context, i4) : null);
         v6 v6Var = this.d;
         if (v6Var != null) {
             v6Var.b();
@@ -388,7 +388,7 @@ public class z6 extends TextView implements kb {
 
     @Override // android.widget.TextView
     public void setCustomSelectionActionModeCallback(ActionMode.Callback callback) {
-        super.setCustomSelectionActionModeCallback(j40.he(callback, this));
+        super.setCustomSelectionActionModeCallback(yz1.l(callback, this));
     }
 
     public void setEmojiCompatEnabled(boolean z) {
@@ -405,7 +405,7 @@ public class z6 extends TextView implements kb {
         if (Build.VERSION.SDK_INT >= 28) {
             getSuperCaller().h(i);
         } else {
-            j40.i2(this, i);
+            yz1.i1(this, i);
         }
     }
 
@@ -414,7 +414,7 @@ public class z6 extends TextView implements kb {
         if (Build.VERSION.SDK_INT >= 28) {
             getSuperCaller().b(i);
         } else {
-            j40.i3(this, i);
+            yz1.i2(this, i);
         }
     }
 
@@ -426,15 +426,15 @@ public class z6 extends TextView implements kb {
         } else if (i2 >= 34) {
             f2.ii(this, i, f);
         } else {
-            j40.j0(this, Math.round(TypedValue.applyDimension(i, f, getResources().getDisplayMetrics())));
+            yz1.i3(this, Math.round(TypedValue.applyDimension(i, f, getResources().getDisplayMetrics())));
         }
     }
 
-    public void setPrecomputedText(ki1 ki1Var) {
+    public void setPrecomputedText(wj1 wj1Var) {
         if (Build.VERSION.SDK_INT >= 29) {
             throw null;
         }
-        j40.a1(this);
+        yz1.a1(this);
         throw null;
     }
 
@@ -475,24 +475,24 @@ public class z6 extends TextView implements kb {
 
     @Override // android.widget.TextView
     public void setTextClassifier(TextClassifier textClassifier) {
-        qf2 qf2Var;
-        if (Build.VERSION.SDK_INT >= 28 || (qf2Var = this.e) == null) {
+        oh2 oh2Var;
+        if (Build.VERSION.SDK_INT >= 28 || (oh2Var = this.e) == null) {
             super.setTextClassifier(textClassifier);
         } else {
-            qf2Var.d = textClassifier;
+            oh2Var.d = textClassifier;
         }
     }
 
-    public void setTextFuture(Future<ki1> future) {
+    public void setTextFuture(Future<wj1> future) {
         this.ii = future;
         if (future != null) {
             requestLayout();
         }
     }
 
-    public void setTextMetricsParamsCompat(ji1 ji1Var) {
+    public void setTextMetricsParamsCompat(vj1 vj1Var) {
         TextDirectionHeuristic textDirectionHeuristic;
-        TextDirectionHeuristic textDirectionHeuristic2 = ji1Var.b;
+        TextDirectionHeuristic textDirectionHeuristic2 = vj1Var.b;
         TextDirectionHeuristic textDirectionHeuristic3 = TextDirectionHeuristics.FIRSTSTRONG_RTL;
         int i = 1;
         if (textDirectionHeuristic2 != textDirectionHeuristic3 && textDirectionHeuristic2 != (textDirectionHeuristic = TextDirectionHeuristics.FIRSTSTRONG_LTR)) {
@@ -511,14 +511,14 @@ public class z6 extends TextView implements kb {
             }
         }
         setTextDirection(i);
-        getPaint().set(ji1Var.a);
-        setBreakStrategy(ji1Var.c);
-        setHyphenationFrequency(ji1Var.d);
+        getPaint().set(vj1Var.a);
+        setBreakStrategy(vj1Var.c);
+        setHyphenationFrequency(vj1Var.d);
     }
 
     @Override // android.widget.TextView
     public final void setTextSize(int i, float f) {
-        boolean z = ld2.c;
+        boolean z = ff2.c;
         if (z) {
             super.setTextSize(i, f);
             return;
@@ -543,9 +543,9 @@ public class z6 extends TextView implements kb {
             typefaceCreate = null;
         } else {
             Context context = getContext();
-            f92 f92Var = g92.a;
+            y80 y80Var = cb2.a;
             if (context == null) {
-                e40.qq("Context cannot be null");
+                m40.qq("Context cannot be null");
                 return;
             }
             typefaceCreate = Typeface.create(typeface, i);
@@ -563,7 +563,7 @@ public class z6 extends TextView implements kb {
 
     @Override // android.widget.TextView
     public void setLineHeight(int i) {
-        j40.j0(this, i);
+        yz1.i3(this, i);
     }
 
     @Override // android.widget.TextView

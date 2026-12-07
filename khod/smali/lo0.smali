@@ -1,145 +1,226 @@
-.class public final synthetic Llo0;
+.class public final Llo0;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
-.implements Landroid/view/View$OnClickListener;
+.implements Landroid/view/View$OnAttachStateChangeListener;
 
 
 # instance fields
-.field public final synthetic c:B
+.field public final synthetic c:Lmo0;
 
-.field public final synthetic d:Loo0;
+.field public final synthetic d:Landroid/widget/TextView;
+
+.field public final synthetic e:Lyp1;
+
+.field public final synthetic f:Ltc;
 
 
 # direct methods
-.method public synthetic constructor <init>(Loo0;B)V
+.method public constructor <init>(Lmo0;Landroid/widget/TextView;Lyp1;Ltc;)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Llo0;->c:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Llo0;->d:Loo0;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Llo0;->c:Lmo0;
 
+    .line 5
     .line 6
+    iput-object p2, p0, Llo0;->d:Landroid/widget/TextView;
+
     .line 7
     .line 8
+    iput-object p3, p0, Llo0;->e:Lyp1;
+
+    .line 9
+    .line 10
+    iput-object p4, p0, Llo0;->f:Ltc;
+
+    .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
+.method public final onViewAttachedToWindow(Landroid/view/View;)V
     .locals 2
 
     .line 1
-    iget-byte p1, p0, Llo0;->c:B
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    iget-object p0, p0, Llo0;->d:Loo0;
-
     .line 4
-    .line 5
-    packed-switch p1, :pswitch_data_0
+    iget-object p1, p0, Llo0;->c:Lmo0;
 
+    .line 5
     .line 6
+    iget-object v0, p1, Lmo0;->d:Landroid/widget/TextView;
+
     .line 7
     .line 8
-    iget-object p1, p0, Loo0;->b:Lk0;
+    iget-object v1, p0, Llo0;->d:Landroid/widget/TextView;
 
     .line 9
     .line 10
-    iget-object p1, p1, Lk0;->b:Lbc2;
+    if-ne v0, v1, :cond_0
 
     .line 11
     .line 12
-    iget-object p1, p1, Lbc2;->ll:Landroid/widget/Button;
+    iget-object v0, p0, Llo0;->e:Lyp1;
 
     .line 13
     .line 14
-    invoke-virtual {p1}, Landroid/view/View;->performClick()Z
+    iget-boolean v1, v0, Lyp1;->c:Z
 
     .line 15
     .line 16
+    if-eqz v1, :cond_0
+
     .line 17
-    iget-object p1, p0, Loo0;->e:Landroid/widget/FrameLayout;
-
     .line 18
-    .line 19
-    new-instance v0, Ljo0;
+    iget-object p0, p0, Llo0;->f:Ltc;
 
+    .line 19
+    .line 20
+    invoke-static {p1, v0, p0}, Lmo0;->d(Lmo0;Lyp1;Ltc;)V
+
+    .line 21
+    .line 22
+    .line 23
+    :cond_0
+    return-void
+.end method
+
+.method public final onViewDetachedFromWindow(Landroid/view/View;)V
+    .locals 6
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p1, p0, Llo0;->c:Lmo0;
+
+    .line 5
+    .line 6
+    iget-object v0, p1, Lmo0;->d:Landroid/widget/TextView;
+
+    .line 7
+    .line 8
+    iget-object v1, p0, Llo0;->d:Landroid/widget/TextView;
+
+    .line 9
+    .line 10
+    if-ne v0, v1, :cond_2
+
+    .line 11
+    .line 12
+    sget-object v0, Lq9;->b:Lkq;
+
+    .line 13
+    .line 14
+    iget-boolean v0, v0, Lkq;->c:Z
+
+    .line 15
+    .line 16
+    if-eqz v0, :cond_2
+
+    .line 17
+    .line 18
+    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
+
+    .line 19
     .line 20
     .line 21
-    const/4 v1, 0x0
+    move-result-wide v0
 
     .line 22
-    invoke-direct {v0, p0, v1}, Ljo0;-><init>(Loo0;B)V
+    iget-object v2, p0, Llo0;->f:Ltc;
 
     .line 23
     .line 24
-    .line 25
-    invoke-virtual {p1, v0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+    iget-object v3, v2, Ltc;->c:Ljava/lang/Object;
 
+    .line 25
     .line 26
+    check-cast v3, Ljava/lang/Long;
+
     .line 27
     .line 28
-    return-void
+    if-eqz v3, :cond_1
 
     .line 29
-    :pswitch_0
-    iget-object p1, p0, Loo0;->b:Lk0;
-
     .line 30
-    .line 31
-    iget-object p1, p1, Lk0;->b:Lbc2;
+    invoke-virtual {v3}, Ljava/lang/Number;->longValue()J
 
+    .line 31
     .line 32
     .line 33
-    iget-object p1, p1, Lbc2;->mm:Landroid/widget/LinearLayout;
+    move-result-wide v3
 
     .line 34
+    sub-long/2addr v3, v0
+
     .line 35
-    invoke-virtual {p1}, Landroid/view/View;->performClick()Z
+    const-wide/16 v0, 0x0
 
     .line 36
     .line 37
+    cmp-long v5, v3, v0
+
     .line 38
-    iget-object p1, p0, Loo0;->e:Landroid/widget/FrameLayout;
-
     .line 39
-    .line 40
-    new-instance v0, Ljo0;
+    if-gez v5, :cond_0
 
+    .line 40
     .line 41
+    move-wide v3, v0
+
     .line 42
-    const/4 v1, 0x2
+    :cond_0
+    iput-wide v3, v2, Ltc;->b:J
 
     .line 43
-    invoke-direct {v0, p0, v1}, Ljo0;-><init>(Loo0;B)V
-
     .line 44
-    .line 45
-    .line 46
-    invoke-virtual {p1, v0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+    :cond_1
+    const/4 v0, 0x0
 
+    .line 45
+    iput-object v0, v2, Ltc;->c:Ljava/lang/Object;
+
+    .line 46
     .line 47
+    iget-object p0, p0, Llo0;->e:Lyp1;
+
     .line 48
     .line 49
-    return-void
+    const/4 v0, 0x1
 
     .line 50
-    nop
+    iput-boolean v0, p0, Lyp1;->c:Z
 
     .line 51
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 52
+    iget-object p0, p1, Lmo0;->c:Landroid/os/Handler;
+
+    .line 53
+    .line 54
+    iget-object p1, p1, Lmo0;->e:Ly;
+
+    .line 55
+    .line 56
+    invoke-virtual {p0, p1}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
+
+    .line 57
+    .line 58
+    .line 59
+    :cond_2
+    return-void
 .end method

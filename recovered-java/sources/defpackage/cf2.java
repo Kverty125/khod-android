@@ -1,59 +1,43 @@
 package defpackage;
 
 import android.view.View;
-import android.view.Window;
-import android.view.WindowInsetsController;
+import android.widget.Button;
+import android.widget.EditText;
+import android.widget.ImageButton;
+import android.widget.LinearLayout;
+import android.widget.ScrollView;
+import android.widget.TextView;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public class cf2 extends rm1 {
-    public final WindowInsetsController e;
-    public final Window f;
+public final class cf2 {
+    public final LinearLayout a;
+    public final LinearLayout b;
+    public final EditText c;
+    public final ScrollView d;
+    public final Button e;
+    public final TextView f;
+    public final LinearLayout g;
+    public final LinearLayout h;
+    public final TextView ii;
+    public final Button jj;
+    public final TextView kk;
+    public final View ll;
+    public final ImageButton mm;
 
-    public cf2(Window window) {
-        this.e = window.getInsetsController();
-        this.f = window;
-    }
-
-    @Override // defpackage.rm1
-    public final void e2(boolean z) {
-        Window window = this.f;
-        if (z) {
-            if (window != null) {
-                View decorView = window.getDecorView();
-                decorView.setSystemUiVisibility(decorView.getSystemUiVisibility() | 16);
-            }
-            this.e.setSystemBarsAppearance(16, 16);
-            return;
-        }
-        if (window != null) {
-            View decorView2 = window.getDecorView();
-            decorView2.setSystemUiVisibility(decorView2.getSystemUiVisibility() & (-17));
-        }
-        this.e.setSystemBarsAppearance(0, 16);
-    }
-
-    @Override // defpackage.rm1
-    public final void e3(boolean z) {
-        Window window = this.f;
-        if (z) {
-            if (window != null) {
-                View decorView = window.getDecorView();
-                decorView.setSystemUiVisibility(decorView.getSystemUiVisibility() | 8192);
-            }
-            this.e.setSystemBarsAppearance(8, 8);
-            return;
-        }
-        if (window != null) {
-            View decorView2 = window.getDecorView();
-            decorView2.setSystemUiVisibility(decorView2.getSystemUiVisibility() & (-8193));
-        }
-        this.e.setSystemBarsAppearance(0, 8);
-    }
-
-    @Override // defpackage.rm1
-    public boolean rr() {
-        this.e.setSystemBarsAppearance(0, 0);
-        return (this.e.getSystemBarsAppearance() & 8) != 0;
+    public cf2(LinearLayout linearLayout, LinearLayout linearLayout2, Button button, ImageButton imageButton, EditText editText, ScrollView scrollView, Button button2, TextView textView, TextView textView2, LinearLayout linearLayout3, LinearLayout linearLayout4, TextView textView3, Button button3, TextView textView4, View view, ImageButton imageButton2, TextView textView5, LinearLayout linearLayout5) {
+        this.a = linearLayout;
+        this.b = linearLayout2;
+        this.c = editText;
+        this.d = scrollView;
+        this.e = button2;
+        this.f = textView;
+        this.g = linearLayout3;
+        this.h = linearLayout4;
+        this.ii = textView3;
+        this.jj = button3;
+        this.kk = textView4;
+        this.ll = view;
+        this.mm = imageButton2;
     }
 }

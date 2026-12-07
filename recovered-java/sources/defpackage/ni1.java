@@ -1,32 +1,33 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.List;
+import java.util.Locale;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ni1 {
-    public final String a;
-    public final Long b;
+public abstract class ni1 {
+    public static final List a = uy.h3("default", "aggressive", "defensive", "trader", "human", "crazy", "trapper");
 
-    public ni1(String str, Long l) {
-        this.a = str;
-        this.b = l;
+    public static String a(String str) {
+        String strLl = fy1.ll(str, str);
+        Locale locale = Locale.US;
+        String strQq = uj0.qq(locale, strLl, locale);
+        return a.contains(strQq) ? strQq : "default";
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    /* JADX WARN: Code duplicated, block: B:6:0x000f  */
+    public static String b(int i) {
+        Object obj;
+        if (i >= 0) {
+            List list = a;
+            if (i < list.size()) {
+                obj = list.get(i);
+            } else {
+                obj = "default";
+            }
+        } else {
+            obj = "default";
         }
-        if (!(obj instanceof ni1)) {
-            return false;
-        }
-        ni1 ni1Var = (ni1) obj;
-        return this.a.equals(ni1Var.a) && this.b.equals(ni1Var.b);
-    }
-
-    public final int hashCode() {
-        return this.b.hashCode() + (this.a.hashCode() * 31);
-    }
-
-    public final String toString() {
-        return "Preference(key=" + this.a + ", value=" + this.b + ')';
+        return (String) obj;
     }
 }

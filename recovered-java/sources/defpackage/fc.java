@@ -5,7 +5,7 @@ import android.os.Parcelable;
 import android.text.TextUtils;
 import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class fc implements Parcelable {
     public static final Parcelable.Creator<fc> CREATOR = new n0((byte) 2);
@@ -28,7 +28,7 @@ public final class fc implements Parcelable {
         int size = ecVar.a.size();
         this.c = new int[size * 6];
         if (!ecVar.g) {
-            e40.f("Not on back stack");
+            m40.f("Not on back stack");
             throw null;
         }
         this.d = new ArrayList(size);
@@ -36,22 +36,22 @@ public final class fc implements Parcelable {
         this.f = new int[size];
         int i = 0;
         for (int i2 = 0; i2 < size; i2++) {
-            gj0 gj0Var = (gj0) ecVar.a.get(i2);
+            rj0 rj0Var = (rj0) ecVar.a.get(i2);
             int i3 = i + 1;
-            this.c[i] = gj0Var.a;
+            this.c[i] = rj0Var.a;
             ArrayList arrayList = this.d;
-            ji0 ji0Var = gj0Var.b;
-            arrayList.add(ji0Var != null ? ji0Var.g : null);
+            ui0 ui0Var = rj0Var.b;
+            arrayList.add(ui0Var != null ? ui0Var.g : null);
             int[] iArr = this.c;
-            iArr[i3] = gj0Var.c ? 1 : 0;
-            iArr[i + 2] = gj0Var.d;
-            iArr[i + 3] = gj0Var.e;
+            iArr[i3] = rj0Var.c ? 1 : 0;
+            iArr[i + 2] = rj0Var.d;
+            iArr[i + 3] = rj0Var.e;
             int i4 = i + 5;
-            iArr[i + 4] = gj0Var.f;
+            iArr[i + 4] = rj0Var.f;
             i += 6;
-            iArr[i4] = gj0Var.g;
-            this.e[i2] = gj0Var.h.ordinal();
-            this.f[i2] = gj0Var.ii.ordinal();
+            iArr[i4] = rj0Var.g;
+            this.e[i2] = rj0Var.h.ordinal();
+            this.f[i2] = rj0Var.ii.ordinal();
         }
         this.g = ecVar.f;
         this.h = ecVar.h;

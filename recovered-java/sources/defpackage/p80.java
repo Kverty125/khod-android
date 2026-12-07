@@ -1,28 +1,35 @@
 package defpackage;
 
-import java.util.Comparator;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class p80 implements Comparator {
-    public final /* synthetic */ byte a;
-    public final /* synthetic */ float[] b;
+public final class p80 {
+    public static final p80 c;
+    public static final p80 d;
+    public static final p80 e;
+    public static final p80 f;
+    public static final /* synthetic */ p80[] g;
 
-    public /* synthetic */ p80(float[] fArr, byte b) {
-        this.a = b;
-        this.b = fArr;
+    static {
+        p80 p80Var = new p80("CENTRE", 0);
+        c = p80Var;
+        p80 p80Var2 = new p80("TRADE", 1);
+        d = p80Var2;
+        p80 p80Var3 = new p80("BACK_ROW", 2);
+        e = p80Var3;
+        p80 p80Var4 = new p80("BAIT", 3);
+        f = p80Var4;
+        p80[] p80VarArr = {p80Var, p80Var2, p80Var3, p80Var4};
+        g = p80VarArr;
+        r40.qq(p80VarArr);
     }
 
-    @Override // java.util.Comparator
-    public final int compare(Object obj, Object obj2) {
-        byte b = this.a;
-        float[] fArr = this.b;
-        switch (b) {
-            case 0:
-                break;
-            case 1:
-                break;
-        }
-        return Float.valueOf(fArr[((Number) obj).intValue()]).compareTo(Float.valueOf(fArr[((Number) obj2).intValue()]));
+    public static p80 valueOf(String str) {
+        return (p80) Enum.valueOf(p80.class, str);
+    }
+
+    public static p80[] values() {
+        return (p80[]) g.clone();
     }
 }

@@ -1,6 +1,6 @@
 .class public final Lorg/tensorflow/lite/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
 .implements Ljava/lang/AutoCloseable;
@@ -11,7 +11,7 @@
 
 
 # direct methods
-.method public constructor <init>(Ljava/nio/ByteBuffer;Lhq0;)V
+.method public constructor <init>(Ljava/nio/ByteBuffer;Lwq0;)V
     .locals 1
 
     .line 1
@@ -19,7 +19,7 @@
 
     .line 2
     .line 3
-    invoke-direct {v0, p1, p2}, Lorg/tensorflow/lite/NativeInterpreterWrapper;-><init>(Ljava/nio/ByteBuffer;Lhq0;)V
+    invoke-direct {v0, p1, p2}, Lorg/tensorflow/lite/NativeInterpreterWrapper;-><init>(Ljava/nio/ByteBuffer;Lwq0;)V
 
     .line 4
     .line 5
@@ -121,7 +121,7 @@
 
     .line 7
     .line 8
-    invoke-static {p0}, Le40;->f(Ljava/lang/String;)V
+    invoke-static {p0}, Lm40;->f(Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -129,7 +129,7 @@
     return-void
 .end method
 
-.method public final f()Lo52;
+.method public final f()Ll72;
     .locals 1
 
     .line 1
@@ -188,7 +188,7 @@
     throw v0
 .end method
 
-.method public final g(I)Lo52;
+.method public final g(I)Ll72;
     .locals 0
 
     .line 1

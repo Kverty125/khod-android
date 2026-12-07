@@ -15,9 +15,9 @@ import java.util.IllegalFormatException;
 import java.util.Locale;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class on implements ma0, g12 {
+public final class on implements va0, e32 {
     public final /* synthetic */ byte c;
     public String d;
 
@@ -25,10 +25,10 @@ public final class on implements ma0, g12 {
         this.c = b;
         switch (b) {
             case 8:
-                this.d = in0.oo("UID: [", Process.myUid(), "]  PID: [", Process.myPid(), "] ").concat(str);
+                this.d = uj0.oo("UID: [", Process.myUid(), "]  PID: [", Process.myPid(), "] ").concat(str);
                 break;
             default:
-                this.d = in0.oo("UID: [", Process.myUid(), "]  PID: [", Process.myPid(), "] ").concat(str);
+                this.d = uj0.oo("UID: [", Process.myUid(), "]  PID: [", Process.myPid(), "] ").concat(str);
                 break;
         }
     }
@@ -39,10 +39,10 @@ public final class on implements ma0, g12 {
                 str2 = String.format(Locale.US, str2, objArr);
             } catch (IllegalFormatException e) {
                 Log.e("PlayCore", "Unable to format ".concat(str2), e);
-                str2 = ow1.pp(str2, " [", TextUtils.join(", ", objArr), "]");
+                str2 = fy1.nn(str2, " [", TextUtils.join(", ", objArr), "]");
             }
         }
-        return ow1.oo(str, " : ", str2);
+        return fy1.mm(str, " : ", str2);
     }
 
     public static String jj(String str, String str2, Object... objArr) {
@@ -51,46 +51,46 @@ public final class on implements ma0, g12 {
                 str2 = String.format(Locale.US, str2, objArr);
             } catch (IllegalFormatException e) {
                 Log.e("PlayCore", "Unable to format ".concat(str2), e);
-                str2 = ow1.pp(str2, " [", TextUtils.join(", ", objArr), "]");
+                str2 = fy1.nn(str2, " [", TextUtils.join(", ", objArr), "]");
             }
         }
-        return ow1.oo(str, " : ", str2);
+        return fy1.mm(str, " : ", str2);
     }
 
-    @Override // defpackage.g12
+    @Override // defpackage.e32
     public final String a() {
         return this.d;
     }
 
-    @Override // defpackage.ma0
-    public final boolean b(CharSequence charSequence, int i, int i2, k92 k92Var) {
+    @Override // defpackage.va0
+    public final boolean b(CharSequence charSequence, int i, int i2, gb2 gb2Var) {
         if (!TextUtils.equals(charSequence.subSequence(i, i2), this.d)) {
             return true;
         }
-        k92Var.c = (k92Var.c & 3) | 4;
+        gb2Var.c = (gb2Var.c & 3) | 4;
         return false;
     }
 
-    public final u72 c(String str, String str2, String str3) {
-        Object yp1Var;
+    public final q92 c(String str, String str2, String str3) {
+        Object or1Var;
         str.getClass();
         str2.getClass();
         String str4 = this.d;
-        boolean zO = my1.o(str4);
-        u72 u72VarA = p72.a;
-        if (!zO) {
+        boolean zM = e02.m(str4);
+        q92 q92VarA = l92.a;
+        if (!zM) {
             try {
                 Object objOpenConnection = new URL(str4.concat("/v1/training/complete")).openConnection();
                 objOpenConnection.getClass();
-                yp1Var = (HttpURLConnection) objOpenConnection;
+                or1Var = (HttpURLConnection) objOpenConnection;
             } catch (Throwable th) {
-                yp1Var = new yp1(th);
+                or1Var = new or1(th);
             }
-            String strB3 = null;
-            if (yp1Var instanceof yp1) {
-                yp1Var = null;
+            String strA3 = null;
+            if (or1Var instanceof or1) {
+                or1Var = null;
             }
-            HttpURLConnection httpURLConnection = (HttpURLConnection) yp1Var;
+            HttpURLConnection httpURLConnection = (HttpURLConnection) or1Var;
             if (httpURLConnection != null) {
                 try {
                     httpURLConnection.setRequestMethod("POST");
@@ -98,13 +98,13 @@ public final class on implements ma0, g12 {
                     httpURLConnection.setReadTimeout(10000);
                     httpURLConnection.setDoOutput(true);
                     httpURLConnection.setRequestProperty("Content-Type", "application/json");
-                    httpURLConnection.setRequestProperty("User-Agent", "Khod/1.0.0");
-                    JSONObject jSONObjectPut = new JSONObject().put("device", str).put("install", str2).put("app", 81).put("day", str3);
+                    httpURLConnection.setRequestProperty("User-Agent", "Khod/1.1.0");
+                    JSONObject jSONObjectPut = new JSONObject().put("device", str).put("install", str2).put("app", 87).put("day", str3);
                     OutputStream outputStream = httpURLConnection.getOutputStream();
                     try {
                         String string = jSONObjectPut.toString();
                         string.getClass();
-                        Charset charset = mr.a;
+                        Charset charset = xr.a;
                         byte[] bytes = string.getBytes(charset);
                         bytes.getClass();
                         outputStream.write(bytes);
@@ -114,23 +114,23 @@ public final class on implements ma0, g12 {
                         if (inputStream != null) {
                             BufferedReader bufferedReader = new BufferedReader(new InputStreamReader(inputStream, charset), 8192);
                             try {
-                                strB3 = lr.b3(bufferedReader);
+                                strA3 = ho1.a3(bufferedReader);
                                 bufferedReader.close();
                             } catch (Throwable th2) {
                                 try {
                                     throw th2;
                                 } catch (Throwable th3) {
-                                    sh2.kk(bufferedReader, th2);
+                                    wr.h(bufferedReader, th2);
                                     throw th3;
                                 }
                             }
                         }
-                        u72VarA = w72.a(strB3, responseCode);
+                        q92VarA = s92.a(strA3, responseCode);
                     } catch (Throwable th4) {
                         try {
                             throw th4;
                         } catch (Throwable th5) {
-                            sh2.kk(outputStream, th4);
+                            wr.h(outputStream, th4);
                             throw th5;
                         }
                     }
@@ -140,10 +140,10 @@ public final class on implements ma0, g12 {
                     throw th6;
                 }
                 httpURLConnection.disconnect();
-                return u72VarA;
+                return q92VarA;
             }
         }
-        return u72VarA;
+        return q92VarA;
     }
 
     public final void d(String str, Object... objArr) {
@@ -152,8 +152,8 @@ public final class on implements ma0, g12 {
         }
     }
 
-    @Override // defpackage.g12
-    public final void e(f12 f12Var) {
+    @Override // defpackage.e32
+    public final void e(d32 d32Var) {
     }
 
     public final void f(RemoteException remoteException, String str, Object... objArr) {
@@ -168,7 +168,7 @@ public final class on implements ma0, g12 {
         }
     }
 
-    @Override // defpackage.ma0
+    @Override // defpackage.va0
     public final Object getResult() {
         return this;
     }

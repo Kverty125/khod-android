@@ -1,13 +1,11 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public interface xu1 {
-    zu1 a(float f);
+public final class xu1 {
+    public final boolean a;
 
-    zu1 b(int[] iArr);
-
-    zu1 c();
-
-    boolean d();
+    public xu1(boolean z) {
+        this.a = z;
+    }
 }

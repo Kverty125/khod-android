@@ -1,193 +1,198 @@
-.class public final Lmj1;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final synthetic Lmj1;
+.super Ldl0;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Lgk0;
 
 
 # instance fields
-.field public final a:Lyw1;
+.field public final synthetic jj:Lyp1;
 
-.field public final b:Lyw1;
+.field public final synthetic kk:Landroid/widget/Spinner;
+
+.field public final synthetic ll:Lcq1;
+
+.field public final synthetic mm:Ljava/util/ArrayList;
+
+.field public final synthetic nn:Lcq1;
+
+.field public final synthetic oo:Lbd1;
+
+.field public final synthetic pp:Lcq1;
+
+.field public final synthetic qq:Landroid/widget/Spinner;
+
+.field public final synthetic rr:Landroid/widget/EditText;
+
+.field public final synthetic ss:Landroid/widget/EditText;
+
+.field public final synthetic tt:Landroid/widget/EditText;
+
+.field public final synthetic uu:Landroid/widget/TextView;
+
+.field public final synthetic vv:I
+
+.field public final synthetic ww:Lcq1;
 
 
 # direct methods
-.method public constructor <init>(Lyw1;Lyw1;)V
+.method public constructor <init>(Lyp1;Lcq1;Landroid/widget/Spinner;Ljava/util/ArrayList;Lcq1;Lbd1;Lcq1;Landroid/widget/Spinner;Landroid/widget/EditText;Landroid/widget/EditText;Landroid/widget/EditText;Landroid/widget/TextView;ILcq1;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lmj1;->jj:Lyp1;
 
     .line 2
     .line 3
+    iput-object p3, p0, Lmj1;->kk:Landroid/widget/Spinner;
+
     .line 4
-    iput-object p1, p0, Lmj1;->a:Lyw1;
-
     .line 5
-    .line 6
-    iput-object p2, p0, Lmj1;->b:Lyw1;
+    iput-object p2, p0, Lmj1;->ll:Lcq1;
 
+    .line 6
     .line 7
+    iput-object p4, p0, Lmj1;->mm:Ljava/util/ArrayList;
+
     .line 8
+    .line 9
+    iput-object p5, p0, Lmj1;->nn:Lcq1;
+
+    .line 10
+    .line 11
+    iput-object p6, p0, Lmj1;->oo:Lbd1;
+
+    .line 12
+    .line 13
+    iput-object p7, p0, Lmj1;->pp:Lcq1;
+
+    .line 14
+    .line 15
+    iput-object p8, p0, Lmj1;->qq:Landroid/widget/Spinner;
+
+    .line 16
+    .line 17
+    iput-object p9, p0, Lmj1;->rr:Landroid/widget/EditText;
+
+    .line 18
+    .line 19
+    iput-object p10, p0, Lmj1;->ss:Landroid/widget/EditText;
+
+    .line 20
+    .line 21
+    iput-object p11, p0, Lmj1;->tt:Landroid/widget/EditText;
+
+    .line 22
+    .line 23
+    iput-object p12, p0, Lmj1;->uu:Landroid/widget/TextView;
+
+    .line 24
+    .line 25
+    iput p13, p0, Lmj1;->vv:I
+
+    .line 26
+    .line 27
+    iput-object p14, p0, Lmj1;->ww:Lcq1;
+
+    .line 28
+    .line 29
+    const-string p4, "showFinish$render(Lkotlin/jvm/internal/Ref$BooleanRef;Landroid/widget/Spinner;Lkotlin/jvm/internal/Ref$ObjectRef;Ljava/util/List;Lkotlin/jvm/internal/Ref$ObjectRef;Landroid/content/Context;Lkotlin/jvm/internal/Ref$ObjectRef;Landroid/widget/Spinner;Landroid/widget/EditText;Landroid/widget/EditText;Landroid/widget/EditText;Landroid/widget/TextView;ILkotlin/jvm/internal/Ref$ObjectRef;)V"
+
+    .line 30
+    .line 31
+    const/4 p5, 0x0
+
+    .line 32
+    const/4 p1, 0x0
+
+    .line 33
+    const-class p2, Lxq0;
+
+    .line 34
+    .line 35
+    const-string p3, "render"
+
+    .line 36
+    .line 37
+    invoke-direct/range {p0 .. p5}, Ldl0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    .line 38
+    .line 39
+    .line 40
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Ljava/lang/String;
-    .locals 2
+.method public final a()Ljava/lang/Object;
+    .locals 14
 
     .line 1
-    iget-object v0, p0, Lmj1;->a:Lyw1;
+    iget v12, p0, Lmj1;->vv:I
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    iget-object v13, p0, Lmj1;->ww:Lcq1;
 
     .line 4
     .line 5
-    .line 6
-    move-result-object v0
+    iget-object v0, p0, Lmj1;->jj:Lyp1;
 
+    .line 6
     .line 7
-    sget-object v1, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+    iget-object v1, p0, Lmj1;->kk:Landroid/widget/Spinner;
 
     .line 8
     .line 9
-    invoke-virtual {v0, v1}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+    iget-object v2, p0, Lmj1;->ll:Lcq1;
 
     .line 10
     .line 11
-    .line 12
-    move-result-object v0
+    iget-object v3, p0, Lmj1;->mm:Ljava/util/ArrayList;
 
+    .line 12
     .line 13
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-object v4, p0, Lmj1;->nn:Lcq1;
 
     .line 14
     .line 15
+    iget-object v5, p0, Lmj1;->oo:Lbd1;
+
     .line 16
-    iget-object p0, p0, Lmj1;->b:Lyw1;
-
     .line 17
-    .line 18
-    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    iget-object v6, p0, Lmj1;->pp:Lcq1;
 
+    .line 18
     .line 19
+    iget-object v7, p0, Lmj1;->qq:Landroid/widget/Spinner;
+
     .line 20
     .line 21
-    move-result-object p0
+    iget-object v8, p0, Lmj1;->rr:Landroid/widget/EditText;
 
     .line 22
-    invoke-virtual {p0, v1}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
-
     .line 23
+    iget-object v9, p0, Lmj1;->ss:Landroid/widget/EditText;
+
     .line 24
     .line 25
-    move-result-object p0
+    iget-object v10, p0, Lmj1;->tt:Landroid/widget/EditText;
 
     .line 26
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 27
+    iget-object v11, p0, Lmj1;->uu:Landroid/widget/TextView;
+
     .line 28
     .line 29
-    invoke-virtual {v0, p0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static/range {v0 .. v13}, Lyq0;->c1(Lyp1;Landroid/widget/Spinner;Lcq1;Ljava/util/List;Lcq1;Landroid/content/Context;Lcq1;Landroid/widget/Spinner;Landroid/widget/EditText;Landroid/widget/EditText;Landroid/widget/EditText;Landroid/widget/TextView;ILcq1;)V
 
     .line 30
     .line 31
     .line 32
-    move-result-object p0
+    sget-object p0, Lzb2;->a:Lzb2;
 
     .line 33
+    .line 34
     return-object p0
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 2
-
-    .line 1
-    instance-of v0, p1, Lmj1;
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    check-cast p1, Lmj1;
-
-    .line 6
-    .line 7
-    iget-object v0, p1, Lmj1;->a:Lyw1;
-
-    .line 8
-    .line 9
-    iget-object v1, p0, Lmj1;->a:Lyw1;
-
-    .line 10
-    .line 11
-    if-ne v0, v1, :cond_0
-
-    .line 12
-    .line 13
-    iget-object p1, p1, Lmj1;->b:Lyw1;
-
-    .line 14
-    .line 15
-    iget-object p0, p0, Lmj1;->b:Lyw1;
-
-    .line 16
-    .line 17
-    if-ne p1, p0, :cond_0
-
-    .line 18
-    .line 19
-    const/4 p0, 0x1
-
-    .line 20
-    return p0
-
-    .line 21
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 22
-    return p0
-.end method
-
-.method public final hashCode()I
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lmj1;->a:Lyw1;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    mul-int/lit8 v0, v0, 0x1f
-
-    .line 8
-    .line 9
-    iget-object p0, p0, Lmj1;->b:Lyw1;
-
-    .line 10
-    .line 11
-    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
-
-    .line 12
-    .line 13
-    .line 14
-    move-result p0
-
-    .line 15
-    add-int/2addr p0, v0
-
-    .line 16
-    return p0
 .end method

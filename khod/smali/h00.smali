@@ -1,17 +1,20 @@
 .class public final Lh00;
-.super Lj40;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Ljava/util/concurrent/ThreadFactory;
 
 
 # instance fields
-.field public final e:I
+.field public final a:Ljava/util/concurrent/atomic/AtomicInteger;
 
-.field public final f:Lzd;
+.field public final synthetic b:Z
 
 
 # direct methods
-.method public constructor <init>(ILzd;)V
-    .locals 0
+.method public constructor <init>(Z)V
+    .locals 1
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -19,175 +22,103 @@
     .line 2
     .line 3
     .line 4
-    iput p1, p0, Lh00;->e:I
+    iput-boolean p1, p0, Lh00;->b:Z
 
     .line 5
     .line 6
-    iput-object p2, p0, Lh00;->f:Lzd;
+    new-instance p1, Ljava/util/concurrent/atomic/AtomicInteger;
 
     .line 7
     .line 8
+    const/4 v0, 0x0
+
+    .line 9
+    invoke-direct {p1, v0}, Ljava/util/concurrent/atomic/AtomicInteger;-><init>(I)V
+
+    .line 10
+    .line 11
+    .line 12
+    iput-object p1, p0, Lh00;->a:Ljava/util/concurrent/atomic/AtomicInteger;
+
+    .line 13
+    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 2
+.method public final newThread(Ljava/lang/Runnable;)Ljava/lang/Thread;
+    .locals 3
 
     .line 1
-    if-eq p0, p1, :cond_1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    instance-of v0, p1, Lh00;
-
     .line 4
+    iget-boolean v0, p0, Lh00;->b:Z
+
     .line 5
+    .line 6
     if-eqz v0, :cond_0
 
-    .line 6
     .line 7
-    check-cast p1, Lh00;
-
     .line 8
+    const-string v0, "WM.task-"
+
     .line 9
-    iget v0, p0, Lh00;->e:I
-
     .line 10
+    goto :goto_0
+
     .line 11
-    iget v1, p1, Lh00;->e:I
-
-    .line 12
-    .line 13
-    if-ne v0, v1, :cond_0
-
-    .line 14
-    .line 15
-    iget-object p0, p0, Lh00;->f:Lzd;
-
-    .line 16
-    .line 17
-    iget-object p1, p1, Lh00;->f:Lzd;
-
-    .line 18
-    .line 19
-    if-eq p0, p1, :cond_1
-
-    .line 20
-    .line 21
     :cond_0
-    const/4 p0, 0x0
-
-    .line 22
-    return p0
-
-    .line 23
-    :cond_1
-    const/4 p0, 0x1
-
-    .line 24
-    return p0
-.end method
-
-.method public final hashCode()I
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lh00;->e:I
-
-    .line 2
-    .line 3
-    invoke-static {v0}, Ljava/lang/Integer;->hashCode(I)I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    mul-int/lit8 v0, v0, 0x1f
-
-    .line 8
-    .line 9
-    iget-object p0, p0, Lh00;->f:Lzd;
-
-    .line 10
-    .line 11
-    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+    const-string v0, "androidx.work-"
 
     .line 12
     .line 13
-    .line 14
-    move-result p0
-
-    .line 15
-    add-int/2addr p0, v0
-
-    .line 16
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "Mate(moves="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget v1, p0, Lh00;->e:I
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    const-string v1, ", side="
+    :goto_0
+    new-instance v1, Ljava/lang/Thread;
 
     .line 14
     .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    new-instance v2, Ljava/lang/StringBuilder;
 
     .line 16
     .line 17
-    .line 18
-    iget-object p0, p0, Lh00;->f:Lzd;
+    invoke-direct {v2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
+    .line 18
     .line 19
     .line 20
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    iget-object p0, p0, Lh00;->a:Ljava/util/concurrent/atomic/AtomicInteger;
 
     .line 21
     .line 22
-    .line 23
-    const-string p0, ")"
+    invoke-virtual {p0}, Ljava/util/concurrent/atomic/AtomicInteger;->incrementAndGet()I
 
+    .line 23
     .line 24
     .line 25
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result p0
 
     .line 26
+    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
     .line 27
     .line 28
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
     .line 29
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
     .line 30
     .line 31
+    .line 32
     move-result-object p0
 
-    .line 32
-    return-object p0
+    .line 33
+    invoke-direct {v1, p1, p0}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
+
+    .line 34
+    .line 35
+    .line 36
+    return-object v1
 .end method

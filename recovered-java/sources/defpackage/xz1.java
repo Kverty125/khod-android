@@ -1,18 +1,14 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class xz1 {
-    public final ub0 a;
-    public final double b;
-    public final String c;
-    public final double d;
+    public final wz1 a;
+    public final Long b;
 
-    public xz1(ub0 ub0Var, double d, String str, double d2) {
-        this.a = ub0Var;
-        this.b = d;
-        this.c = str;
-        this.d = d2;
+    public xz1(wz1 wz1Var) {
+        this.a = wz1Var;
+        this.b = null;
     }
 
     public final boolean equals(Object obj) {
@@ -23,14 +19,21 @@ public final class xz1 {
             return false;
         }
         xz1 xz1Var = (xz1) obj;
-        return this.a.equals(xz1Var.a) && Double.compare(this.b, xz1Var.b) == 0 && this.c.equals(xz1Var.c) && Double.compare(this.d, xz1Var.d) == 0;
+        return this.a == xz1Var.a && yq0.a(this.b, xz1Var.b);
     }
 
     public final int hashCode() {
-        return Double.hashCode(this.d) + in0.f(ow1.d(this.b, this.a.hashCode() * 31, 31), 31, this.c);
+        int iHashCode = this.a.hashCode() * 31;
+        Long l = this.b;
+        return iHashCode + (l == null ? 0 : l.hashCode());
     }
 
     public final String toString() {
-        return "Lure(line=" + this.a + ", loss=" + this.b + ", natural=" + this.c + ", gain=" + this.d + ")";
+        return "StatusResult(outcome=" + this.a + ", retryAfterSec=" + this.b + ")";
+    }
+
+    public xz1(wz1 wz1Var, Long l) {
+        this.a = wz1Var;
+        this.b = l;
     }
 }

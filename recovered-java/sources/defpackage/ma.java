@@ -3,7 +3,7 @@ package defpackage;
 import android.content.DialogInterface;
 import com.chess.assistant.classroom.ClassroomActivity;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final /* synthetic */ class ma implements DialogInterface.OnClickListener {
     public final /* synthetic */ byte c;
@@ -15,22 +15,22 @@ public final /* synthetic */ class ma implements DialogInterface.OnClickListener
     }
 
     @Override // android.content.DialogInterface.OnClickListener
-    public final void onClick(DialogInterface dialogInterface, int i) {
+    public final void onClick(DialogInterface dialogInterface, int i) throws Throwable {
         byte b = this.c;
         Object obj = this.d;
         switch (b) {
             case 0:
-                ((ko1) obj).c = i;
+                ((aq1) obj).c = i;
                 break;
             case 1:
                 int i2 = ClassroomActivity.d0;
                 ((f9) obj).a();
                 break;
             case 2:
-                ((io1) obj).c = true;
+                ((yp1) obj).c = true;
                 break;
             default:
-                ((a91) obj).a();
+                ((ba1) obj).a();
                 break;
         }
     }

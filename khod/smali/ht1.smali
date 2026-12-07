@@ -1,25 +1,24 @@
 .class public final Lht1;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Lte2;
 
 
-# instance fields
-.field public final a:Z
-
-
-# direct methods
-.method public constructor <init>(Z)V
+# virtual methods
+.method public final b(Ljava/lang/Class;Ln51;)Lre2;
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance p0, Ljt1;
 
     .line 2
     .line 3
-    .line 4
-    iput-boolean p1, p0, Lht1;->a:Z
+    invoke-direct {p0}, Ljt1;-><init>()V
 
+    .line 4
     .line 5
     .line 6
-    return-void
+    return-object p0
 .end method

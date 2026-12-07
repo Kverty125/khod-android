@@ -1,54 +1,39 @@
 package defpackage;
 
-import android.os.Handler;
-import android.view.View;
-import android.view.Window;
+import android.app.Notification;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class li0 extends hl2 implements ad2, tt0, wr1, aj0 {
-    public final l4 ss;
-    public final l4 tt;
-    public final Handler uu;
-    public final wi0 vv;
-    public final /* synthetic */ l4 ww;
+public final class li0 {
+    public final int a;
+    public final int b;
+    public final Notification c;
 
-    public li0(l4 l4Var) {
-        this.ww = l4Var;
-        Handler handler = new Handler();
-        this.vv = new wi0();
-        this.ss = l4Var;
-        this.tt = l4Var;
-        this.uu = handler;
+    public li0(int i, Notification notification, int i2) {
+        this.a = i;
+        this.c = notification;
+        this.b = i2;
     }
 
-    @Override // defpackage.wr1
-    public final r4 a() {
-        return (r4) this.ww.f.c;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj == null || li0.class != obj.getClass()) {
+            return false;
+        }
+        li0 li0Var = (li0) obj;
+        if (this.a == li0Var.a && this.b == li0Var.b) {
+            return this.c.equals(li0Var.c);
+        }
+        return false;
     }
 
-    @Override // defpackage.aj0
-    public final void b() {
+    public final int hashCode() {
+        return this.c.hashCode() + (((this.a * 31) + this.b) * 31);
     }
 
-    @Override // defpackage.ad2
-    public final zc2 d() {
-        return this.ww.d();
-    }
-
-    @Override // defpackage.tt0
-    public final vt0 e() {
-        return this.ww.ww;
-    }
-
-    @Override // defpackage.hl2
-    public final View ww(int i) {
-        return this.ww.findViewById(i);
-    }
-
-    @Override // defpackage.hl2
-    public final boolean xx() {
-        Window window = this.ww.getWindow();
-        return (window == null || window.peekDecorView() == null) ? false : true;
+    public final String toString() {
+        return "ForegroundInfo{mNotificationId=" + this.a + ", mForegroundServiceType=" + this.b + ", mNotification=" + this.c + '}';
     }
 }

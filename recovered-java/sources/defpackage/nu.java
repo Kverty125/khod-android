@@ -1,16 +1,21 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import android.graphics.Rect;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class nu {
-    public final lu a;
-    public final String b;
-    public final Character c;
+    public final String a;
+    public final Rect b;
+    public final String c;
+    public final String d;
 
-    public nu(lu luVar, String str, Character ch) {
-        this.a = luVar;
-        this.b = str;
-        this.c = ch;
+    public nu(String str, Rect rect, String str2, String str3) {
+        str.getClass();
+        this.a = str;
+        this.b = rect;
+        this.c = str2;
+        this.d = str3;
     }
 
     public final boolean equals(Object obj) {
@@ -21,16 +26,18 @@ public final class nu {
             return false;
         }
         nu nuVar = (nu) obj;
-        return this.a.equals(nuVar.a) && this.b.equals(nuVar.b) && jq0.b(this.c, nuVar.c);
+        return yq0.a(this.a, nuVar.a) && this.b.equals(nuVar.b) && yq0.a(this.c, nuVar.c) && yq0.a(this.d, nuVar.d);
     }
 
     public final int hashCode() {
-        int iF = in0.f(this.a.hashCode() * 31, 31, this.b);
-        Character ch = this.c;
-        return iF + (ch == null ? 0 : ch.hashCode());
+        int iHashCode = (this.b.hashCode() + (this.a.hashCode() * 31)) * 31;
+        String str = this.c;
+        int iHashCode2 = (iHashCode + (str == null ? 0 : str.hashCode())) * 31;
+        String str2 = this.d;
+        return iHashCode2 + (str2 != null ? str2.hashCode() : 0);
     }
 
     public final String toString() {
-        return "Candidate(cell=" + this.a + ", square=" + this.b + ", piece=" + this.c + ")";
+        return "TextNode(text=" + this.a + ", bounds=" + this.b + ", className=" + this.c + ", resourceId=" + this.d + ")";
     }
 }

@@ -1,100 +1,142 @@
 .class public final Lim2;
-.super Lul2;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Landroid/os/IInterface;
 
 
 # instance fields
-.field public final transient e:[Ljava/lang/Object;
-
-.field public final transient f:Z
-
-.field public final transient g:I
+.field public final a:Landroid/os/IBinder;
 
 
 # direct methods
-.method public constructor <init>([Ljava/lang/Object;II)V
+.method public constructor <init>(Landroid/os/IBinder;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/util/AbstractCollection;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lim2;->e:[Ljava/lang/Object;
+    iput-object p1, p0, Lim2;->a:Landroid/os/IBinder;
 
     .line 5
     .line 6
-    iput-boolean p2, p0, Lim2;->f:Z
-
-    .line 7
-    .line 8
-    iput p3, p0, Lim2;->g:I
-
-    .line 9
-    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final f()Z
+.method public final asBinder()Landroid/os/IBinder;
     .locals 0
 
     .line 1
-    const/4 p0, 0x1
-
-    .line 2
-    return p0
-.end method
-
-.method public final get(I)Ljava/lang/Object;
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lim2;->g:I
+    iget-object p0, p0, Lim2;->a:Landroid/os/IBinder;
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, Lrm1;->at(II)V
-
-    .line 4
-    .line 5
-    .line 6
-    shl-int/lit8 p1, p1, 0x1
-
-    .line 7
-    .line 8
-    iget-boolean v0, p0, Lim2;->f:Z
-
-    .line 9
-    .line 10
-    add-int/2addr p1, v0
-
-    .line 11
-    iget-object p0, p0, Lim2;->e:[Ljava/lang/Object;
-
-    .line 12
-    .line 13
-    aget-object p0, p0, p1
-
-    .line 14
-    .line 15
-    invoke-static {p0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 16
-    .line 17
-    .line 18
     return-object p0
 .end method
 
-.method public final size()I
-    .locals 0
+.method public final b(Lcp2;Lhn0;)V
+    .locals 3
 
     .line 1
-    iget p0, p0, Lim2;->g:I
+    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     .line 2
     .line 3
-    return p0
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v1
+
+    .line 9
+    :try_start_0
+    const-string v2, "com.google.android.gms.common.internal.IGmsServiceBroker"
+
+    .line 10
+    .line 11
+    invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeStrongBinder(Landroid/os/IBinder;)V
+
+    .line 15
+    .line 16
+    .line 17
+    const/4 p1, 0x1
+
+    .line 18
+    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 19
+    .line 20
+    .line 21
+    const/4 p1, 0x0
+
+    .line 22
+    invoke-static {p2, v0, p1}, Ln0;->a(Lhn0;Landroid/os/Parcel;I)V
+
+    .line 23
+    .line 24
+    .line 25
+    iget-object p0, p0, Lim2;->a:Landroid/os/IBinder;
+
+    .line 26
+    .line 27
+    const/16 p2, 0x2e
+
+    .line 28
+    .line 29
+    invoke-interface {p0, p2, v0, v1, p1}, Landroid/os/IBinder;->transact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
+
+    .line 30
+    .line 31
+    .line 32
+    invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 33
+    .line 34
+    .line 35
+    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+
+    .line 36
+    .line 37
+    .line 38
+    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
+
+    .line 39
+    .line 40
+    .line 41
+    return-void
+
+    .line 42
+    :catchall_0
+    move-exception p0
+
+    .line 43
+    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+
+    .line 44
+    .line 45
+    .line 46
+    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
+
+    .line 47
+    .line 48
+    .line 49
+    throw p0
 .end method

@@ -1,13 +1,33 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import android.view.View;
+import android.view.ViewGroup;
+import androidx.coordinatorlayout.widget.CoordinatorLayout;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public interface e20 {
-    Object f(Object obj, jk0 jk0Var);
+public final class e20 implements ViewGroup.OnHierarchyChangeListener {
+    public final /* synthetic */ CoordinatorLayout a;
 
-    e20 g(e20 e20Var);
+    public e20(CoordinatorLayout coordinatorLayout) {
+        this.a = coordinatorLayout;
+    }
 
-    c20 h(d20 d20Var);
+    @Override // android.view.ViewGroup.OnHierarchyChangeListener
+    public final void onChildViewAdded(View view, View view2) {
+        ViewGroup.OnHierarchyChangeListener onHierarchyChangeListener = this.a.ss;
+        if (onHierarchyChangeListener != null) {
+            onHierarchyChangeListener.onChildViewAdded(view, view2);
+        }
+    }
 
-    e20 ll(d20 d20Var);
+    @Override // android.view.ViewGroup.OnHierarchyChangeListener
+    public final void onChildViewRemoved(View view, View view2) {
+        CoordinatorLayout coordinatorLayout = this.a;
+        coordinatorLayout.oo(2);
+        ViewGroup.OnHierarchyChangeListener onHierarchyChangeListener = coordinatorLayout.ss;
+        if (onHierarchyChangeListener != null) {
+            onHierarchyChangeListener.onChildViewRemoved(view, view2);
+        }
+    }
 }

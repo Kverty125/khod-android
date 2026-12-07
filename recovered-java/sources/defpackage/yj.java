@@ -1,119 +1,136 @@
 package defpackage;
 
-import android.content.Context;
-import android.net.ConnectivityManager;
-import android.net.NetworkInfo;
-import com.aero.khod.R;
-import com.chess.assistant.CaptureService;
-import java.util.Objects;
+import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class yj implements Runnable {
-    public final /* synthetic */ byte c = 0;
-    public final /* synthetic */ int d;
-    public final /* synthetic */ Object e;
-    public final /* synthetic */ Object f;
-    public final /* synthetic */ Object g;
+public final /* synthetic */ class yj implements gk0 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ wk d;
+    public final /* synthetic */ byte[] e;
+    public final /* synthetic */ String f;
 
-    public /* synthetic */ yj(int i, nk nkVar, c22 c22Var, String str) {
-        this.d = i;
-        this.e = nkVar;
+    public /* synthetic */ yj(wk wkVar, byte[] bArr, String str) {
+        this.c = (byte) 1;
+        this.d = wkVar;
+        this.e = bArr;
         this.f = str;
-        this.g = c22Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        int i;
-        hf1 hf1Var;
+    /* JADX WARN: Multi-variable type inference failed */
+    @Override // defpackage.gk0
+    public final Object a() {
+        int[] iArr;
+        boolean z = true;
+        byte b = 2;
+        Object[] objArr = 0;
         switch (this.c) {
             case 0:
-                int i2 = this.d;
-                nk nkVar = (nk) this.e;
-                String str = (String) this.f;
-                c22 c22Var = (c22) this.g;
-                if (i2 != nkVar.b0 || nkVar.b1 || !jq0.b(str, nkVar.ss) || nkVar.b2) {
-                    return;
-                }
-                qg1 qg1Var = new qg1(pg1.f, nkVar.b1(R.string.calib_newdesign, new Object[0]), null, (char) 0, oy.a2(nkVar.h()), 12);
-                ri riVar = (ri) c22Var.f;
-                nkVar.b2 = true;
-                nkVar.ii.xx(qg1Var, riVar, null);
-                nkVar.c3 = nkVar.b(20000L, nkVar.b0, new uj(nkVar, (byte) 5));
-                return;
-            case 1:
-                CaptureService captureService = (CaptureService) this.e;
-                int i3 = this.d;
-                ej1 ej1Var = (ej1) this.f;
-                af1 af1Var = (af1) this.g;
-                if (captureService.M || !captureService.jj()) {
-                    return;
-                }
-                ph1 ph1Var = captureService.vv;
-                synchronized (ph1Var) {
-                    i = ph1Var.g;
-                }
-                if (i != i3 || (hf1Var = captureService.p4) == null) {
-                    return;
-                }
-                ph1 ph1Var2 = captureService.vv;
-                String str2 = ej1Var.a;
-                synchronized (ph1Var2) {
-                    str2.getClass();
-                    if (ph1Var2.a.length() > 0) {
-                        ph1Var2.e = str2;
+                wk wkVar = this.d;
+                String str = this.f;
+                byte[] bArr = this.e;
+                synchronized (wkVar.zz) {
+                    if (wkVar.zz.get(str) == bArr) {
+                        wkVar.zz.remove(str);
+                    } else {
+                        z = false;
                     }
                     break;
                 }
-                hf1Var.C = af1Var;
-                hf1Var.invalidate();
-                return;
-            default:
-                final il ilVar = (il) this.e;
-                final bc bcVar = (bc) this.f;
-                final int i4 = this.d;
-                Runnable runnable = (Runnable) this.g;
-                fr1 fr1Var = (fr1) ilVar.f;
-                try {
-                    try {
-                        fr1 fr1Var2 = (fr1) ilVar.c;
-                        Objects.requireNonNull(fr1Var2);
-                        fr1Var.ll(new ma2(fr1Var2, (byte) 1));
-                        NetworkInfo activeNetworkInfo = ((ConnectivityManager) ((Context) ilVar.a).getSystemService("connectivity")).getActiveNetworkInfo();
-                        if (activeNetworkInfo == null || !activeNetworkInfo.isConnected()) {
-                            fr1Var.ll(new p12() { // from class: na2
-                                @Override // defpackage.p12
-                                public final Object c() {
-                                    ((rf2) ilVar.d).f3(bcVar, i4 + 1, false);
-                                    return null;
-                                }
-                            });
-                        } else {
-                            ilVar.c(bcVar, i4);
-                        }
-                        break;
-                    } catch (o12 unused) {
-                        ((rf2) ilVar.d).f3(bcVar, i4 + 1, false);
+                if (z) {
+                    wkVar.a1.incrementAndGet(2);
+                    wl wlVar = wkVar.b;
+                    char[] cArr = new char[64];
+                    for (int i = 0; i < 64; i++) {
+                        cArr[i] = '.';
                     }
-                    return;
-                } finally {
-                    runnable.run();
+                    wlVar.e(str, new xl(cArr, bArr, -1, -1, '.', false), ib0.c);
+                    wkVar.a1(str);
                 }
+                return zb2.a;
+            case 1:
+                wk wkVar2 = this.d;
+                byte[] bArr2 = this.e;
+                String str2 = this.f;
+                if (wkVar2.oo != null) {
+                    if (bArr2.length != 786432) {
+                        iArr = null;
+                    } else {
+                        float[] fArr = new float[3072];
+                        float[] fArr2 = new float[192];
+                        for (int i2 = 0; i2 < 64; i2++) {
+                            yz1.ll(bArr2, i2 * 12288, fArr, fArr2, i2 * 3);
+                        }
+                        int[] iArr2 = new int[6];
+                        float[] fArr3 = new float[32];
+                        for (int i3 = 0; i3 < 2; i3++) {
+                            for (int i4 = 0; i4 < 3; i4++) {
+                                int i5 = 0;
+                                for (int i6 = 0; i6 < 64; i6++) {
+                                    if (uj0.e(i6, 8, i6 / 8, 2) == i3) {
+                                        fArr3[i5] = fArr2[(i6 * 3) + i4];
+                                        i5++;
+                                    }
+                                }
+                                Arrays.sort(fArr3, 0, i5);
+                                int i7 = i5 % 2;
+                                int i8 = i5 / 2;
+                                int iRint = (int) Math.rint(i7 == 1 ? fArr3[i8] : (fArr3[i8 - 1] + fArr3[i8]) / 2.0f);
+                                int i9 = (i3 * 3) + i4;
+                                if (iRint < 0) {
+                                    iRint = 0;
+                                } else if (iRint > 255) {
+                                    iRint = 255;
+                                }
+                                iArr2[i9] = iRint;
+                            }
+                        }
+                        iArr = iArr2;
+                    }
+                    if (iArr != null) {
+                        try {
+                            wkVar2.b.a(str2, iArr);
+                            break;
+                        } catch (Throwable unused) {
+                        }
+                    }
+                }
+                return zb2.a;
+            case 2:
+                wk wkVar3 = this.d;
+                String str3 = this.f;
+                Object obj = this.e;
+                synchronized (wkVar3.zz) {
+                    if (wkVar3.zz.get(str3) == obj) {
+                        wkVar3.zz.remove(str3);
+                    } else {
+                        z = false;
+                    }
+                    break;
+                }
+                if (z) {
+                    wkVar3.a1.incrementAndGet(3);
+                    u10 u10Var = wkVar3.oo;
+                    if (u10Var != null) {
+                        wkVar3.vv(str3, u10Var);
+                    }
+                }
+                return zb2.a;
+            case 3:
+                wk wkVar4 = this.d;
+                wkVar4.c3(new yj(wkVar4, this.f, this.e, objArr == true ? 1 : 0));
+                return zb2.a;
+            default:
+                wk wkVar5 = this.d;
+                wkVar5.c3(new yj(wkVar5, this.f, this.e, b));
+                return zb2.a;
         }
     }
 
-    public /* synthetic */ yj(il ilVar, bc bcVar, int i, Runnable runnable) {
-        this.e = ilVar;
-        this.f = bcVar;
-        this.d = i;
-        this.g = runnable;
-    }
-
-    public /* synthetic */ yj(CaptureService captureService, int i, ej1 ej1Var, af1 af1Var) {
-        this.e = captureService;
-        this.d = i;
-        this.f = ej1Var;
-        this.g = af1Var;
+    public /* synthetic */ yj(wk wkVar, String str, byte[] bArr, byte b) {
+        this.c = b;
+        this.d = wkVar;
+        this.f = str;
+        this.e = bArr;
     }
 }

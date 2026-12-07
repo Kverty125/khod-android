@@ -1,43 +1,56 @@
 package defpackage;
 
-import java.util.Comparator;
+import android.util.AtomicFile;
+import java.io.File;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class d61 implements Comparator {
-    public static final d61 b = new d61(0);
-    public static final d61 c = new d61(1);
-    public final /* synthetic */ byte a;
+public final /* synthetic */ class d61 implements gk0 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ e61 d;
+    public final /* synthetic */ String e;
 
-    public /* synthetic */ d61(byte b2) {
-        this.a = b2;
+    public /* synthetic */ d61(e61 e61Var, String str, byte b) {
+        this.c = b;
+        this.d = e61Var;
+        this.e = str;
     }
 
-    @Override // java.util.Comparator
-    public final int compare(Object obj, Object obj2) {
-        switch (this.a) {
+    @Override // defpackage.gk0
+    public final Object a() {
+        Object or1Var;
+        Object or1Var2;
+        byte b = this.c;
+        String str = this.e;
+        e61 e61Var = this.d;
+        switch (b) {
             case 0:
-                Comparable comparable = (Comparable) obj;
-                Comparable comparable2 = (Comparable) obj2;
-                comparable.getClass();
-                comparable2.getClass();
-                return comparable.compareTo(comparable2);
+                try {
+                    byte[] fully = new AtomicFile(new File(e61Var.a, str + ".json")).readFully();
+                    if (fully.length > 1048576) {
+                        throw new IllegalArgumentException("Failed requirement.");
+                    }
+                    or1Var2 = (vl0) z90.c3(new String(fully, xr.a)).c;
+                    return (vl0) (or1Var2 instanceof or1 ? null : or1Var2);
+                } catch (Throwable th) {
+                    or1Var2 = new or1(th);
+                }
+                break;
+            case 1:
+                new AtomicFile(new File(e61Var.a, fy1.zz(str, ".json"))).delete();
+                return zb2.a;
             default:
-                Comparable comparable3 = (Comparable) obj;
-                Comparable comparable4 = (Comparable) obj2;
-                comparable3.getClass();
-                comparable4.getClass();
-                return comparable4.compareTo(comparable3);
-        }
-    }
-
-    @Override // java.util.Comparator
-    public final Comparator reversed() {
-        switch (this.a) {
-            case 0:
-                return c;
-            default:
-                return b;
+                try {
+                    byte[] fully2 = new AtomicFile(new File(e61Var.a, str.concat(".json"))).readFully();
+                    if (fully2.length > 1048576) {
+                        throw new IllegalArgumentException("Failed requirement.");
+                    }
+                    or1Var = z90.c3(new String(fully2, xr.a));
+                    return (yg1) (or1Var instanceof or1 ? null : or1Var);
+                } catch (Throwable th2) {
+                    or1Var = new or1(th2);
+                }
+                break;
         }
     }
 }

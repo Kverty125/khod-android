@@ -1,90 +1,32 @@
 package defpackage;
 
-import java.util.ArrayList;
-import org.json.JSONArray;
-import org.json.JSONException;
-import org.json.JSONObject;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class pk1 {
-    public final String a;
-    public final ArrayList b;
-    public final String c;
-    public final qr1 d;
+public final class pk1 extends jk2 {
+    public final String ll;
+    public final long mm;
 
-    public pk1(JSONObject jSONObject) throws JSONException {
-        jSONObject.optString("formattedPrice");
-        jSONObject.optLong("priceAmountMicros");
-        jSONObject.optString("priceCurrencyCode");
-        String strOptString = jSONObject.optString("offerIdToken");
-        qr1 qr1Var = null;
-        this.a = true == strOptString.isEmpty() ? null : strOptString;
-        jSONObject.optString("offerId").getClass();
-        jSONObject.optString("purchaseOptionId").getClass();
-        jSONObject.optInt("offerType");
-        JSONArray jSONArrayOptJSONArray = jSONObject.optJSONArray("offerTags");
-        this.b = new ArrayList();
-        if (jSONArrayOptJSONArray != null) {
-            for (int i = 0; i < jSONArrayOptJSONArray.length(); i++) {
-                this.b.add(jSONArrayOptJSONArray.getString(i));
-            }
+    public pk1(long j, String str) {
+        this.ll = str;
+        this.mm = j;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        if (jSONObject.has("fullPriceMicros")) {
-            jSONObject.optLong("fullPriceMicros");
+        if (!(obj instanceof pk1)) {
+            return false;
         }
-        JSONObject jSONObjectOptJSONObject = jSONObject.optJSONObject("discountDisplayInfo");
-        if (jSONObjectOptJSONObject != null) {
-            if (jSONObjectOptJSONObject.has("percentageDiscount")) {
-                jSONObjectOptJSONObject.optInt("percentageDiscount");
-            }
-            JSONObject jSONObjectOptJSONObject2 = jSONObjectOptJSONObject.optJSONObject("discountAmount");
-            if (jSONObjectOptJSONObject2 != null) {
-                jSONObjectOptJSONObject2.optString("formattedDiscountAmount");
-                jSONObjectOptJSONObject2.optLong("discountAmountMicros");
-                jSONObjectOptJSONObject2.optString("discountAmountCurrencyCode");
-            }
-        }
-        JSONObject jSONObjectOptJSONObject3 = jSONObject.optJSONObject("validTimeWindow");
-        if (jSONObjectOptJSONObject3 != null) {
-            if (jSONObjectOptJSONObject3.has("startTimeMillis")) {
-                jSONObjectOptJSONObject3.optLong("startTimeMillis");
-            }
-            if (jSONObjectOptJSONObject3.has("endTimeMillis")) {
-                jSONObjectOptJSONObject3.optLong("endTimeMillis");
-            }
-        }
-        JSONObject jSONObjectOptJSONObject4 = jSONObject.optJSONObject("limitedQuantityInfo");
-        if (jSONObjectOptJSONObject4 != null) {
-            jSONObjectOptJSONObject4.getInt("maximumQuantity");
-            jSONObjectOptJSONObject4.getInt("remainingQuantity");
-        }
-        this.c = jSONObject.optString("serializedDocid");
-        JSONObject jSONObjectOptJSONObject5 = jSONObject.optJSONObject("preorderDetails");
-        if (jSONObjectOptJSONObject5 != null) {
-            jSONObjectOptJSONObject5.getLong("preorderReleaseTimeMillis");
-            jSONObjectOptJSONObject5.getLong("preorderPresaleEndTimeMillis");
-        }
-        JSONObject jSONObjectOptJSONObject6 = jSONObject.optJSONObject("rentalDetails");
-        if (jSONObjectOptJSONObject6 != null) {
-            jSONObjectOptJSONObject6.getString("rentalPeriod");
-            jSONObjectOptJSONObject6.optString("rentalExpirationPeriod").getClass();
-        }
-        JSONObject jSONObjectOptJSONObject7 = jSONObject.optJSONObject("autoPayDetails");
-        if (jSONObjectOptJSONObject7 != null) {
-            qr1Var = new qr1();
-            jSONObjectOptJSONObject7.getString("type");
-        }
-        this.d = qr1Var;
-        JSONArray jSONArrayOptJSONArray2 = jSONObject.optJSONArray("pricingPhases");
-        if (jSONArrayOptJSONArray2 != null) {
-            ArrayList arrayList = new ArrayList();
-            for (int i2 = 0; i2 < jSONArrayOptJSONArray2.length(); i2++) {
-                JSONObject jSONObjectOptJSONObject8 = jSONArrayOptJSONArray2.optJSONObject(i2);
-                if (jSONObjectOptJSONObject8 != null) {
-                    arrayList.add(new qk1(jSONObjectOptJSONObject8));
-                }
-            }
-        }
+        pk1 pk1Var = (pk1) obj;
+        return this.ll.equals(pk1Var.ll) && this.mm == pk1Var.mm;
+    }
+
+    public final int hashCode() {
+        return Long.hashCode(this.mm) + (this.ll.hashCode() * 31);
+    }
+
+    public final String toString() {
+        return "Held(answer=" + this.ll + ", leftMs=" + this.mm + ")";
     }
 }

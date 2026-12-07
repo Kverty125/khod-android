@@ -1,1251 +1,1457 @@
 .class public final Lqi;
-.super Lo5;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Lyz1;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public h:Lcom/google/android/material/bottomsheet/BottomSheetBehavior;
+.field public final synthetic ii:B
 
-.field public ii:Landroid/widget/FrameLayout;
-
-.field public jj:Landroidx/coordinatorlayout/widget/CoordinatorLayout;
-
-.field public kk:Landroid/widget/FrameLayout;
-
-.field public ll:Z
-
-.field public mm:Z
-
-.field public nn:Z
-
-.field public oo:Lpi;
-
-.field public final pp:Z
-
-.field public qq:Lrf2;
-
-.field public final rr:Loi;
+.field public final synthetic jj:Lc20;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;)V
-    .locals 4
+.method public synthetic constructor <init>(Lc20;B)V
+    .locals 0
 
     .line 1
-    new-instance v0, Landroid/util/TypedValue;
+    iput-byte p2, p0, Lqi;->ii:B
 
     .line 2
     .line 3
-    invoke-direct {v0}, Landroid/util/TypedValue;-><init>()V
+    iput-object p1, p0, Lqi;->jj:Lc20;
 
     .line 4
     .line 5
-    .line 6
-    invoke-virtual {p1}, Landroid/content/Context;->getTheme()Landroid/content/res/Resources$Theme;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    .line 9
-    move-result-object v1
-
-    .line 10
-    const v2, 0x7f040080
-
-    .line 11
-    .line 12
-    .line 13
-    const/4 v3, 0x1
-
-    .line 14
-    invoke-virtual {v1, v2, v0, v3}, Landroid/content/res/Resources$Theme;->resolveAttribute(ILandroid/util/TypedValue;Z)Z
-
-    .line 15
-    .line 16
-    .line 17
-    move-result v1
-
-    .line 18
-    if-eqz v1, :cond_0
-
-    .line 19
-    .line 20
-    iget v0, v0, Landroid/util/TypedValue;->resourceId:I
-
-    .line 21
-    .line 22
-    goto :goto_0
-
-    .line 23
-    :cond_0
-    const v0, 0x7f1302ae
-
-    .line 24
-    .line 25
-    .line 26
-    :goto_0
-    invoke-direct {p0, p1, v0}, Lo5;-><init>(Landroid/content/Context;I)V
-
-    .line 27
-    .line 28
-    .line 29
-    iput-boolean v3, p0, Lqi;->ll:Z
-
-    .line 30
-    .line 31
-    iput-boolean v3, p0, Lqi;->mm:Z
-
-    .line 32
-    .line 33
-    new-instance p1, Loi;
-
-    .line 34
-    .line 35
-    const/4 v0, 0x0
-
-    .line 36
-    invoke-direct {p1, p0, v0}, Loi;-><init>(Ljava/lang/Object;B)V
-
-    .line 37
-    .line 38
-    .line 39
-    iput-object p1, p0, Lqi;->rr:Loi;
-
-    .line 40
-    .line 41
-    invoke-virtual {p0}, Lo5;->d()Ly4;
-
-    .line 42
-    .line 43
-    .line 44
-    move-result-object p1
-
-    .line 45
-    invoke-virtual {p1, v3}, Ly4;->f(I)Z
-
-    .line 46
-    .line 47
-    .line 48
-    invoke-virtual {p0}, Landroid/app/Dialog;->getContext()Landroid/content/Context;
-
-    .line 49
-    .line 50
-    .line 51
-    move-result-object p1
-
-    .line 52
-    invoke-virtual {p1}, Landroid/content/Context;->getTheme()Landroid/content/res/Resources$Theme;
-
-    .line 53
-    .line 54
-    .line 55
-    move-result-object p1
-
-    .line 56
-    const v1, 0x7f0401ca
-
-    .line 57
-    .line 58
-    .line 59
-    filled-new-array {v1}, [I
-
-    .line 60
-    .line 61
-    .line 62
-    move-result-object v2
-
-    .line 63
-    invoke-virtual {p1, v2}, Landroid/content/res/Resources$Theme;->obtainStyledAttributes([I)Landroid/content/res/TypedArray;
-
-    .line 64
-    .line 65
-    .line 66
-    move-result-object p1
-
-    .line 67
-    invoke-virtual {p1, v0, v0}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
-
-    .line 68
-    .line 69
-    .line 70
-    move-result v2
-
-    .line 71
-    iput-boolean v2, p0, Lqi;->pp:Z
-
-    .line 72
-    .line 73
-    invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
-
-    .line 74
-    .line 75
-    .line 76
-    invoke-virtual {p0}, Landroid/app/Dialog;->getContext()Landroid/content/Context;
-
-    .line 77
-    .line 78
-    .line 79
-    move-result-object p1
-
-    .line 80
-    invoke-virtual {p1}, Landroid/content/Context;->getTheme()Landroid/content/res/Resources$Theme;
-
-    .line 81
-    .line 82
-    .line 83
-    move-result-object p1
-
-    .line 84
-    filled-new-array {v1}, [I
-
-    .line 85
-    .line 86
-    .line 87
-    move-result-object v1
-
-    .line 88
-    invoke-virtual {p1, v1}, Landroid/content/res/Resources$Theme;->obtainStyledAttributes([I)Landroid/content/res/TypedArray;
-
-    .line 89
-    .line 90
-    .line 91
-    move-result-object p1
-
-    .line 92
-    invoke-virtual {p1, v0, v0}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
-
-    .line 93
-    .line 94
-    .line 95
-    move-result v0
-
-    .line 96
-    iput-boolean v0, p0, Lqi;->pp:Z
-
-    .line 97
-    .line 98
-    invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
-
-    .line 99
-    .line 100
-    .line 101
     return-void
 .end method
 
 
 # virtual methods
-.method public final cancel()V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Lqi;->ii()Lcom/google/android/material/bottomsheet/BottomSheetBehavior;
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-super {p0}, Landroid/app/Dialog;->cancel()V
-
-    .line 5
-    .line 6
-    .line 7
-    return-void
-.end method
-
-.method public final h()V
-    .locals 3
-
-    .line 1
-    iget-object v0, p0, Lqi;->ii:Landroid/widget/FrameLayout;
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_1
-
-    .line 4
-    .line 5
-    invoke-virtual {p0}, Landroid/app/Dialog;->getContext()Landroid/content/Context;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object v0
-
-    .line 9
-    const v1, 0x7f0d001f
-
-    .line 10
-    .line 11
-    .line 12
-    const/4 v2, 0x0
-
-    .line 13
-    invoke-static {v0, v1, v2}, Landroid/view/View;->inflate(Landroid/content/Context;ILandroid/view/ViewGroup;)Landroid/view/View;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object v0
-
-    .line 17
-    check-cast v0, Landroid/widget/FrameLayout;
-
-    .line 18
-    .line 19
-    iput-object v0, p0, Lqi;->ii:Landroid/widget/FrameLayout;
-
-    .line 20
-    .line 21
-    const v1, 0x7f0a01c6
-
-    .line 22
-    .line 23
-    .line 24
-    invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    .line 25
-    .line 26
-    .line 27
-    move-result-object v0
-
-    .line 28
-    check-cast v0, Landroidx/core/view/insets/ProtectionLayout;
-
-    .line 29
-    .line 30
-    iget-object v0, p0, Lqi;->ii:Landroid/widget/FrameLayout;
-
-    .line 31
-    .line 32
-    const v1, 0x7f0a00a3
-
-    .line 33
-    .line 34
-    .line 35
-    invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    .line 36
-    .line 37
-    .line 38
-    move-result-object v0
-
-    .line 39
-    check-cast v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;
-
-    .line 40
-    .line 41
-    iput-object v0, p0, Lqi;->jj:Landroidx/coordinatorlayout/widget/CoordinatorLayout;
-
-    .line 42
-    .line 43
-    iget-object v0, p0, Lqi;->ii:Landroid/widget/FrameLayout;
-
-    .line 44
-    .line 45
-    const v1, 0x7f0a00b3
-
-    .line 46
-    .line 47
-    .line 48
-    invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    .line 49
-    .line 50
-    .line 51
-    move-result-object v0
-
-    .line 52
-    check-cast v0, Landroid/widget/FrameLayout;
-
-    .line 53
-    .line 54
-    iput-object v0, p0, Lqi;->kk:Landroid/widget/FrameLayout;
-
-    .line 55
-    .line 56
-    invoke-static {v0}, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->a1(Landroid/view/View;)Lcom/google/android/material/bottomsheet/BottomSheetBehavior;
-
-    .line 57
-    .line 58
-    .line 59
-    move-result-object v0
-
-    .line 60
-    iput-object v0, p0, Lqi;->h:Lcom/google/android/material/bottomsheet/BottomSheetBehavior;
-
-    .line 61
-    .line 62
-    iget-object v0, v0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->g2:Ljava/util/ArrayList;
-
-    .line 63
-    .line 64
-    iget-object v1, p0, Lqi;->rr:Loi;
-
-    .line 65
-    .line 66
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
-
-    .line 67
-    .line 68
-    .line 69
-    move-result v2
-
-    .line 70
-    if-nez v2, :cond_0
-
-    .line 71
-    .line 72
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 73
-    .line 74
-    .line 75
-    :cond_0
-    iget-object v0, p0, Lqi;->h:Lcom/google/android/material/bottomsheet/BottomSheetBehavior;
-
-    .line 76
-    .line 77
-    iget-boolean v1, p0, Lqi;->ll:Z
-
-    .line 78
-    .line 79
-    invoke-virtual {v0, v1}, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->c0(Z)V
-
-    .line 80
-    .line 81
-    .line 82
-    new-instance v0, Lrf2;
-
-    .line 83
-    .line 84
-    iget-object v1, p0, Lqi;->h:Lcom/google/android/material/bottomsheet/BottomSheetBehavior;
-
-    .line 85
-    .line 86
-    iget-object v2, p0, Lqi;->kk:Landroid/widget/FrameLayout;
-
-    .line 87
-    .line 88
-    invoke-direct {v0, v1, v2}, Lrf2;-><init>(Ly01;Landroid/view/View;)V
-
-    .line 89
-    .line 90
-    .line 91
-    iput-object v0, p0, Lqi;->qq:Lrf2;
-
-    .line 92
-    .line 93
-    :cond_1
-    return-void
-.end method
-
-.method public final ii()Lcom/google/android/material/bottomsheet/BottomSheetBehavior;
+.method public final a2(Landroid/view/View;)I
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lqi;->h:Lcom/google/android/material/bottomsheet/BottomSheetBehavior;
+    iget-byte v0, p0, Lqi;->ii:B
 
     .line 2
     .line 3
-    if-nez v0, :cond_0
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    invoke-virtual {p0}, Lqi;->h()V
-
     .line 6
-    .line 7
-    .line 8
-    :cond_0
-    iget-object p0, p0, Lqi;->h:Lcom/google/android/material/bottomsheet/BottomSheetBehavior;
-
-    .line 9
-    .line 10
-    return-object p0
-.end method
-
-.method public final jj(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)Landroid/widget/FrameLayout;
-    .locals 3
-
-    .line 1
-    invoke-virtual {p0}, Lqi;->h()V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object v0, p0, Lqi;->ii:Landroid/widget/FrameLayout;
-
-    .line 5
-    .line 6
-    const v1, 0x7f0a00a3
+    invoke-super {p0, p1}, Lyz1;->a2(Landroid/view/View;)I
 
     .line 7
     .line 8
     .line 9
-    invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    move-result p0
 
     .line 10
+    return p0
+
     .line 11
-    .line 12
-    move-result-object v0
+    :pswitch_0
+    iget-object p0, p0, Lqi;->jj:Lc20;
 
+    .line 12
     .line 13
-    check-cast v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;
+    check-cast p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;
 
     .line 14
     .line 15
-    if-eqz p2, :cond_0
+    iget p1, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->ll:I
 
     .line 16
     .line 17
-    if-nez p1, :cond_0
+    iget p0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->oo:I
 
     .line 18
     .line 19
-    invoke-virtual {p0}, Landroid/app/Dialog;->getLayoutInflater()Landroid/view/LayoutInflater;
+    add-int/2addr p1, p0
+
+    .line 20
+    return p1
+
+    .line 21
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final a3()I
+    .locals 1
+
+    .line 1
+    iget-byte v0, p0, Lqi;->ii:B
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-super {p0}, Lyz1;->a3()I
+
+    .line 7
+    .line 8
+    .line 9
+    move-result p0
+
+    .line 10
+    return p0
+
+    .line 11
+    :pswitch_0
+    iget-object p0, p0, Lqi;->jj:Lc20;
+
+    .line 12
+    .line 13
+    check-cast p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;
+
+    .line 14
+    .line 15
+    iget-boolean v0, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->c1:Z
+
+    .line 16
+    .line 17
+    if-eqz v0, :cond_0
+
+    .line 18
+    .line 19
+    iget p0, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->f3:I
 
     .line 20
     .line 21
+    goto :goto_0
+
     .line 22
-    move-result-object p1
+    :cond_0
+    iget p0, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->b3:I
 
     .line 23
-    const/4 v1, 0x0
+    .line 24
+    :goto_0
+    return p0
+
+    .line 25
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final e2(I)V
+    .locals 2
+
+    .line 1
+    iget-byte v0, p0, Lqi;->ii:B
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lqi;->jj:Lc20;
+
+    .line 4
+    .line 5
+    const/4 v1, 0x1
+
+    .line 6
+    packed-switch v0, :pswitch_data_0
+
+    .line 7
+    .line 8
+    .line 9
+    if-ne p1, v1, :cond_0
+
+    .line 10
+    .line 11
+    check-cast p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;
+
+    .line 12
+    .line 13
+    iget-boolean p1, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->g:Z
+
+    .line 14
+    .line 15
+    if-eqz p1, :cond_0
+
+    .line 16
+    .line 17
+    invoke-virtual {p0, v1}, Lcom/google/android/material/sidesheet/SideSheetBehavior;->ww(I)V
+
+    .line 18
+    .line 19
+    .line 20
+    :cond_0
+    return-void
+
+    .line 21
+    :pswitch_0
+    if-ne p1, v1, :cond_1
+
+    .line 22
+    .line 23
+    check-cast p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;
 
     .line 24
-    invoke-virtual {p1, p2, v0, v1}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    .line 25
+    iget-boolean p1, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->c3:Z
+
+    .line 26
+    .line 27
+    if-eqz p1, :cond_1
+
+    .line 28
+    .line 29
+    invoke-virtual {p0, v1}, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->c3(I)V
+
+    .line 30
+    .line 31
+    .line 32
+    :cond_1
+    return-void
+
+    .line 33
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final e3(Landroid/view/View;II)V
+    .locals 3
+
+    .line 1
+    iget-byte v0, p0, Lqi;->ii:B
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lqi;->jj:Lc20;
+
+    .line 4
+    .line 5
+    packed-switch v0, :pswitch_data_0
+
+    .line 6
+    .line 7
+    .line 8
+    check-cast p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;
+
+    .line 9
+    .line 10
+    iget-object p3, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->qq:Ljava/lang/ref/WeakReference;
+
+    .line 11
+    .line 12
+    if-eqz p3, :cond_0
+
+    .line 13
+    .line 14
+    invoke-virtual {p3}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object p3
+
+    .line 18
+    check-cast p3, Landroid/view/View;
+
+    .line 19
+    .line 20
+    goto :goto_0
+
+    .line 21
+    :cond_0
+    const/4 p3, 0x0
+
+    .line 22
+    :goto_0
+    if-eqz p3, :cond_1
+
+    .line 23
+    .line 24
+    invoke-virtual {p3}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     .line 25
     .line 26
     .line 27
-    move-result-object p1
+    move-result-object v0
 
     .line 28
-    :cond_0
-    iget-boolean p2, p0, Lqi;->pp:Z
+    check-cast v0, Landroid/view/ViewGroup$MarginLayoutParams;
 
     .line 29
     .line 30
-    if-eqz p2, :cond_1
+    if-eqz v0, :cond_1
 
     .line 31
     .line 32
-    iget-object p2, p0, Lqi;->ii:Landroid/widget/FrameLayout;
+    iget-object v1, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lyz1;
 
     .line 33
     .line 34
-    new-instance v1, Lag;
+    invoke-virtual {p1}, Landroid/view/View;->getLeft()I
 
     .line 35
     .line 36
-    const/16 v2, 0xb
-
     .line 37
+    move-result v2
+
     .line 38
-    invoke-direct {v1, p0, v2}, Lag;-><init>(Ljava/lang/Object;B)V
+    invoke-virtual {p1}, Landroid/view/View;->getRight()I
 
     .line 39
     .line 40
     .line 41
-    sget-object v2, Lqc2;->a:Ljava/util/WeakHashMap;
+    move-result p1
 
     .line 42
-    .line 43
-    invoke-static {p2, v1}, Lic2;->ii(Landroid/view/View;Ldc1;)V
+    invoke-virtual {v1, v0, v2, p1}, Lyz1;->i(Landroid/view/ViewGroup$MarginLayoutParams;II)V
 
+    .line 43
     .line 44
     .line 45
-    .line 46
-    :cond_1
-    iget-object p2, p0, Lqi;->kk:Landroid/widget/FrameLayout;
+    invoke-virtual {p3, v0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
+    .line 46
     .line 47
     .line 48
-    invoke-virtual {p2}, Landroid/view/ViewGroup;->removeAllViews()V
+    :cond_1
+    iget-object p1, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->vv:Ljava/util/LinkedHashSet;
 
     .line 49
     .line 50
-    .line 51
-    iget-object p2, p0, Lqi;->kk:Landroid/widget/FrameLayout;
+    invoke-interface {p1}, Ljava/util/Set;->isEmpty()Z
 
+    .line 51
     .line 52
     .line 53
-    if-nez p3, :cond_2
+    move-result p3
 
     .line 54
-    .line 55
-    invoke-virtual {p2, p1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+    if-nez p3, :cond_2
 
+    .line 55
     .line 56
+    iget-object p0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lyz1;
+
     .line 57
     .line 58
-    goto :goto_0
+    invoke-virtual {p0, p2}, Lyz1;->e(I)F
 
     .line 59
-    :cond_2
-    invoke-virtual {p2, p1, p3}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
-
     .line 60
     .line 61
-    .line 62
-    :goto_0
-    const p1, 0x7f0a0263
+    invoke-interface {p1}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
 
+    .line 62
     .line 63
     .line 64
+    move-result-object p0
+
     .line 65
-    invoke-virtual {v0, p1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
 
     .line 66
     .line 67
     .line 68
-    move-result-object p1
+    move-result p1
 
     .line 69
-    new-instance p2, Lup;
+    if-eqz p1, :cond_2
 
     .line 70
     .line 71
-    const/4 p3, 0x2
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     .line 72
-    invoke-direct {p2, p0, p3}, Lup;-><init>(Ljava/lang/Object;B)V
-
     .line 73
     .line 74
+    move-result-object p0
+
     .line 75
-    invoke-virtual {p1, p2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 76
     .line 77
     .line 78
-    iget-object p1, p0, Lqi;->kk:Landroid/widget/FrameLayout;
+    invoke-static {}, Lm40;->a()V
 
     .line 79
     .line 80
-    new-instance p2, Lod;
-
     .line 81
+    :cond_2
+    return-void
+
     .line 82
-    const/4 p3, 0x1
+    :pswitch_0
+    check-cast p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;
 
     .line 83
-    invoke-direct {p2, p0, p3}, Lod;-><init>(Ljava/lang/Object;B)V
-
     .line 84
+    invoke-virtual {p0, p3}, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->zz(I)V
+
     .line 85
     .line 86
-    invoke-static {p1, p2}, Lqc2;->oo(Landroid/view/View;Ld0;)V
-
     .line 87
+    return-void
+
     .line 88
+    nop
+
     .line 89
-    iget-object p1, p0, Lqi;->kk:Landroid/widget/FrameLayout;
-
-    .line 90
-    .line 91
-    new-instance p2, Lrd;
-
-    .line 92
-    .line 93
-    invoke-direct {p2, p3}, Lrd;-><init>(B)V
-
-    .line 94
-    .line 95
-    .line 96
-    invoke-virtual {p1, p2}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
-
-    .line 97
-    .line 98
-    .line 99
-    iget-object p0, p0, Lqi;->ii:Landroid/widget/FrameLayout;
-
-    .line 100
-    .line 101
-    return-object p0
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method
 
-.method public final onAttachedToWindow()V
+.method public final f0(Landroid/view/View;FF)V
     .locals 6
 
     .line 1
-    invoke-super {p0}, Landroid/app/Dialog;->onAttachedToWindow()V
+    iget-byte v0, p0, Lqi;->ii:B
 
     .line 2
     .line 3
+    const/4 v1, 0x1
+
     .line 4
-    invoke-virtual {p0}, Landroid/app/Dialog;->getWindow()Landroid/view/Window;
+    const/4 v2, 0x0
 
     .line 5
+    const/4 v3, 0x3
+
     .line 6
+    const/4 v4, 0x5
+
     .line 7
-    move-result-object v0
+    iget-object p0, p0, Lqi;->jj:Lc20;
 
     .line 8
-    const/4 v1, 0x0
-
     .line 9
-    if-eqz v0, :cond_4
+    packed-switch v0, :pswitch_data_0
 
     .line 10
     .line 11
-    iget-boolean v2, p0, Lqi;->pp:Z
-
     .line 12
-    .line 13
-    const/4 v3, 0x1
+    check-cast p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;
 
+    .line 13
     .line 14
-    if-eqz v2, :cond_1
+    iget-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lyz1;
 
     .line 15
     .line 16
-    sget v2, Landroid/os/Build$VERSION;->SDK_INT:I
+    invoke-virtual {v0, p2}, Lyz1;->b0(F)Z
 
     .line 17
     .line 18
-    const/16 v4, 0x23
-
     .line 19
+    move-result v0
+
     .line 20
-    if-ge v2, v4, :cond_0
+    if-nez v0, :cond_3
 
     .line 21
     .line 22
-    invoke-virtual {v0}, Landroid/view/Window;->getNavigationBarColor()I
+    iget-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lyz1;
+
+    .line 23
+    .line 24
+    invoke-virtual {v0, p1, p2}, Lyz1;->j0(Landroid/view/View;F)Z
+
+    .line 25
+    .line 26
+    .line 27
+    move-result v0
+
+    .line 28
+    if-eqz v0, :cond_0
+
+    .line 29
+    .line 30
+    iget-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lyz1;
+
+    .line 31
+    .line 32
+    invoke-virtual {v0, p2, p3}, Lyz1;->b2(FF)Z
+
+    .line 33
+    .line 34
+    .line 35
+    move-result p2
+
+    .line 36
+    if-nez p2, :cond_2
+
+    .line 37
+    .line 38
+    iget-object p2, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lyz1;
+
+    .line 39
+    .line 40
+    invoke-virtual {p2, p1}, Lyz1;->b1(Landroid/view/View;)Z
+
+    .line 41
+    .line 42
+    .line 43
+    move-result p2
+
+    .line 44
+    if-eqz p2, :cond_3
+
+    .line 45
+    .line 46
+    goto :goto_0
+
+    .line 47
+    :cond_0
+    cmpl-float v0, p2, v2
+
+    .line 48
+    .line 49
+    if-eqz v0, :cond_1
+
+    .line 50
+    .line 51
+    invoke-static {p2}, Ljava/lang/Math;->abs(F)F
+
+    .line 52
+    .line 53
+    .line 54
+    move-result p2
+
+    .line 55
+    invoke-static {p3}, Ljava/lang/Math;->abs(F)F
+
+    .line 56
+    .line 57
+    .line 58
+    move-result p3
+
+    .line 59
+    cmpl-float p2, p2, p3
+
+    .line 60
+    .line 61
+    if-gtz p2, :cond_2
+
+    .line 62
+    .line 63
+    :cond_1
+    invoke-virtual {p1}, Landroid/view/View;->getLeft()I
+
+    .line 64
+    .line 65
+    .line 66
+    move-result p2
+
+    .line 67
+    iget-object p3, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lyz1;
+
+    .line 68
+    .line 69
+    invoke-virtual {p3}, Lyz1;->tt()I
+
+    .line 70
+    .line 71
+    .line 72
+    move-result p3
+
+    .line 73
+    sub-int p3, p2, p3
+
+    .line 74
+    .line 75
+    invoke-static {p3}, Ljava/lang/Math;->abs(I)I
+
+    .line 76
+    .line 77
+    .line 78
+    move-result p3
+
+    .line 79
+    iget-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lyz1;
+
+    .line 80
+    .line 81
+    invoke-virtual {v0}, Lyz1;->uu()I
+
+    .line 82
+    .line 83
+    .line 84
+    move-result v0
+
+    .line 85
+    sub-int/2addr p2, v0
+
+    .line 86
+    invoke-static {p2}, Ljava/lang/Math;->abs(I)I
+
+    .line 87
+    .line 88
+    .line 89
+    move-result p2
+
+    .line 90
+    if-lt p3, p2, :cond_3
+
+    .line 91
+    .line 92
+    :cond_2
+    :goto_0
+    move v3, v4
+
+    .line 93
+    :cond_3
+    invoke-virtual {p0, p1, v3, v1}, Lcom/google/android/material/sidesheet/SideSheetBehavior;->yy(Landroid/view/View;IZ)V
+
+    .line 94
+    .line 95
+    .line 96
+    return-void
+
+    .line 97
+    :pswitch_0
+    cmpg-float v0, p3, v2
+
+    .line 98
+    .line 99
+    check-cast p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;
+
+    .line 100
+    .line 101
+    const/4 v5, 0x6
+
+    .line 102
+    if-gez v0, :cond_4
+
+    .line 103
+    .line 104
+    iget-boolean p2, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->b:Z
+
+    .line 105
+    .line 106
+    if-nez p2, :cond_e
+
+    .line 107
+    .line 108
+    invoke-virtual {p1}, Landroid/view/View;->getTop()I
+
+    .line 109
+    .line 110
+    .line 111
+    move-result p2
+
+    .line 112
+    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
+
+    .line 113
+    .line 114
+    .line 115
+    iget p3, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->b1:I
+
+    .line 116
+    .line 117
+    if-le p2, p3, :cond_e
+
+    .line 118
+    .line 119
+    goto/16 :goto_1
+
+    .line 120
+    .line 121
+    :cond_4
+    iget-boolean v0, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->c1:Z
+
+    .line 122
+    .line 123
+    if-eqz v0, :cond_8
+
+    .line 124
+    .line 125
+    invoke-virtual {p0, p1, p3}, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->d0(Landroid/view/View;F)Z
+
+    .line 126
+    .line 127
+    .line 128
+    move-result v0
+
+    .line 129
+    if-eqz v0, :cond_8
+
+    .line 130
+    .line 131
+    invoke-static {p2}, Ljava/lang/Math;->abs(F)F
+
+    .line 132
+    .line 133
+    .line 134
+    move-result p2
+
+    .line 135
+    invoke-static {p3}, Ljava/lang/Math;->abs(F)F
+
+    .line 136
+    .line 137
+    .line 138
+    move-result v0
+
+    .line 139
+    cmpg-float p2, p2, v0
+
+    .line 140
+    .line 141
+    if-gez p2, :cond_5
+
+    .line 142
+    .line 143
+    iget p2, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->d:I
+
+    .line 144
+    .line 145
+    int-to-float p2, p2
+
+    .line 146
+    cmpl-float p2, p3, p2
+
+    .line 147
+    .line 148
+    if-gtz p2, :cond_6
+
+    .line 149
+    .line 150
+    :cond_5
+    invoke-virtual {p1}, Landroid/view/View;->getTop()I
+
+    .line 151
+    .line 152
+    .line 153
+    move-result p2
+
+    .line 154
+    iget p3, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->f3:I
+
+    .line 155
+    .line 156
+    invoke-virtual {p0}, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->a3()I
+
+    .line 157
+    .line 158
+    .line 159
+    move-result v0
+
+    .line 160
+    add-int/2addr v0, p3
+
+    .line 161
+    div-int/lit8 v0, v0, 0x2
+
+    .line 162
+    .line 163
+    if-le p2, v0, :cond_7
+
+    .line 164
+    .line 165
+    :cond_6
+    move v3, v4
+
+    .line 166
+    goto/16 :goto_2
+
+    .line 167
+    .line 168
+    :cond_7
+    iget-boolean p2, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->b:Z
+
+    .line 169
+    .line 170
+    if-nez p2, :cond_e
+
+    .line 171
+    .line 172
+    invoke-virtual {p1}, Landroid/view/View;->getTop()I
+
+    .line 173
+    .line 174
+    .line 175
+    move-result p2
+
+    .line 176
+    invoke-virtual {p0}, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->a3()I
+
+    .line 177
+    .line 178
+    .line 179
+    move-result p3
+
+    .line 180
+    sub-int/2addr p2, p3
+
+    .line 181
+    invoke-static {p2}, Ljava/lang/Math;->abs(I)I
+
+    .line 182
+    .line 183
+    .line 184
+    move-result p2
+
+    .line 185
+    invoke-virtual {p1}, Landroid/view/View;->getTop()I
+
+    .line 186
+    .line 187
+    .line 188
+    move-result p3
+
+    .line 189
+    iget v0, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->b1:I
+
+    .line 190
+    .line 191
+    sub-int/2addr p3, v0
+
+    .line 192
+    invoke-static {p3}, Ljava/lang/Math;->abs(I)I
+
+    .line 193
+    .line 194
+    .line 195
+    move-result p3
+
+    .line 196
+    if-ge p2, p3, :cond_c
+
+    .line 197
+    .line 198
+    goto :goto_2
+
+    .line 199
+    :cond_8
+    cmpl-float v0, p3, v2
+
+    .line 200
+    .line 201
+    const/4 v2, 0x4
+
+    .line 202
+    if-eqz v0, :cond_9
+
+    .line 203
+    .line 204
+    invoke-static {p2}, Ljava/lang/Math;->abs(F)F
+
+    .line 205
+    .line 206
+    .line 207
+    move-result p2
+
+    .line 208
+    invoke-static {p3}, Ljava/lang/Math;->abs(F)F
+
+    .line 209
+    .line 210
+    .line 211
+    move-result p3
+
+    .line 212
+    cmpl-float p2, p2, p3
+
+    .line 213
+    .line 214
+    if-gtz p2, :cond_9
+
+    .line 215
+    .line 216
+    iget-boolean p2, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->b:Z
+
+    .line 217
+    .line 218
+    if-nez p2, :cond_d
+
+    .line 219
+    .line 220
+    invoke-virtual {p1}, Landroid/view/View;->getTop()I
+
+    .line 221
+    .line 222
+    .line 223
+    move-result p2
+
+    .line 224
+    iget p3, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->b1:I
+
+    .line 225
+    .line 226
+    sub-int p3, p2, p3
+
+    .line 227
+    .line 228
+    invoke-static {p3}, Ljava/lang/Math;->abs(I)I
+
+    .line 229
+    .line 230
+    .line 231
+    move-result p3
+
+    .line 232
+    iget v0, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->b3:I
+
+    .line 233
+    .line 234
+    sub-int/2addr p2, v0
+
+    .line 235
+    invoke-static {p2}, Ljava/lang/Math;->abs(I)I
+
+    .line 236
+    .line 237
+    .line 238
+    move-result p2
+
+    .line 239
+    if-ge p3, p2, :cond_d
+
+    .line 240
+    .line 241
+    goto :goto_1
+
+    .line 242
+    :cond_9
+    invoke-virtual {p1}, Landroid/view/View;->getTop()I
+
+    .line 243
+    .line 244
+    .line 245
+    move-result p2
+
+    .line 246
+    iget-boolean p3, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->b:Z
+
+    .line 247
+    .line 248
+    if-eqz p3, :cond_a
+
+    .line 249
+    .line 250
+    iget p3, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->b0:I
+
+    .line 251
+    .line 252
+    sub-int p3, p2, p3
+
+    .line 253
+    .line 254
+    invoke-static {p3}, Ljava/lang/Math;->abs(I)I
+
+    .line 255
+    .line 256
+    .line 257
+    move-result p3
+
+    .line 258
+    iget v0, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->b3:I
+
+    .line 259
+    .line 260
+    sub-int/2addr p2, v0
+
+    .line 261
+    invoke-static {p2}, Ljava/lang/Math;->abs(I)I
+
+    .line 262
+    .line 263
+    .line 264
+    move-result p2
+
+    .line 265
+    if-ge p3, p2, :cond_d
+
+    .line 266
+    .line 267
+    goto :goto_2
+
+    .line 268
+    :cond_a
+    iget p3, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->b1:I
+
+    .line 269
+    .line 270
+    iget v0, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->b3:I
+
+    .line 271
+    .line 272
+    if-ge p2, p3, :cond_b
+
+    .line 273
+    .line 274
+    sub-int p3, p2, v0
+
+    .line 275
+    .line 276
+    invoke-static {p3}, Ljava/lang/Math;->abs(I)I
+
+    .line 277
+    .line 278
+    .line 279
+    move-result p3
+
+    .line 280
+    if-ge p2, p3, :cond_c
+
+    .line 281
+    .line 282
+    goto :goto_2
+
+    .line 283
+    :cond_b
+    sub-int p3, p2, p3
+
+    .line 284
+    .line 285
+    invoke-static {p3}, Ljava/lang/Math;->abs(I)I
+
+    .line 286
+    .line 287
+    .line 288
+    move-result p3
+
+    .line 289
+    sub-int/2addr p2, v0
+
+    .line 290
+    invoke-static {p2}, Ljava/lang/Math;->abs(I)I
+
+    .line 291
+    .line 292
+    .line 293
+    move-result p2
+
+    .line 294
+    if-ge p3, p2, :cond_d
+
+    .line 295
+    .line 296
+    :cond_c
+    :goto_1
+    move v3, v5
+
+    .line 297
+    goto :goto_2
+
+    .line 298
+    :cond_d
+    move v3, v2
+
+    .line 299
+    :cond_e
+    :goto_2
+    invoke-virtual {p0, p1, v3, v1}, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->d1(Landroid/view/View;IZ)V
+
+    .line 300
+    .line 301
+    .line 302
+    return-void
+
+    .line 303
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final h(Landroid/view/View;I)I
+    .locals 1
+
+    .line 1
+    iget-byte v0, p0, Lqi;->ii:B
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object p0, p0, Lqi;->jj:Lc20;
+
+    .line 7
+    .line 8
+    check-cast p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;
+
+    .line 9
+    .line 10
+    iget-object p1, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lyz1;
+
+    .line 11
+    .line 12
+    invoke-virtual {p1}, Lyz1;->ww()I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result p1
+
+    .line 16
+    iget-object p0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lyz1;
+
+    .line 17
+    .line 18
+    invoke-virtual {p0}, Lyz1;->vv()I
+
+    .line 19
+    .line 20
+    .line 21
+    move-result p0
+
+    .line 22
+    invoke-static {p2, p1, p0}, Lr40;->ii(III)I
 
     .line 23
     .line 24
     .line 25
-    move-result v2
+    move-result p0
 
     .line 26
-    goto :goto_0
+    return p0
 
     .line 27
-    :cond_0
-    move v2, v1
+    :pswitch_0
+    invoke-virtual {p1}, Landroid/view/View;->getLeft()I
 
     .line 28
-    :goto_0
-    invoke-static {v2}, Landroid/graphics/Color;->alpha(I)I
+    .line 29
+    .line 30
+    move-result p0
+
+    .line 31
+    return p0
+
+    .line 32
+    nop
+
+    .line 33
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final ii(Landroid/view/View;I)I
+    .locals 1
+
+    .line 1
+    iget-byte v0, p0, Lqi;->ii:B
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {p1}, Landroid/view/View;->getTop()I
+
+    .line 7
+    .line 8
+    .line 9
+    move-result p0
+
+    .line 10
+    return p0
+
+    .line 11
+    :pswitch_0
+    iget-object p1, p0, Lqi;->jj:Lc20;
+
+    .line 12
+    .line 13
+    check-cast p1, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;
+
+    .line 14
+    .line 15
+    invoke-virtual {p1}, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->a3()I
+
+    .line 16
+    .line 17
+    .line 18
+    move-result p1
+
+    .line 19
+    invoke-virtual {p0}, Lqi;->a3()I
+
+    .line 20
+    .line 21
+    .line 22
+    move-result p0
+
+    .line 23
+    invoke-static {p2, p1, p0}, Lr40;->ii(III)I
+
+    .line 24
+    .line 25
+    .line 26
+    move-result p0
+
+    .line 27
+    return p0
+
+    .line 28
+    nop
+
+    .line 29
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final in(Landroid/view/View;I)Z
+    .locals 4
+
+    .line 1
+    iget-byte v0, p0, Lqi;->ii:B
+
+    .line 2
+    .line 3
+    const/4 v1, 0x1
+
+    .line 4
+    iget-object p0, p0, Lqi;->jj:Lc20;
+
+    .line 5
+    .line 6
+    const/4 v2, 0x0
+
+    .line 7
+    packed-switch v0, :pswitch_data_0
+
+    .line 8
+    .line 9
+    .line 10
+    check-cast p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;
+
+    .line 11
+    .line 12
+    iget p2, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->h:I
+
+    .line 13
+    .line 14
+    if-eq p2, v1, :cond_0
+
+    .line 15
+    .line 16
+    iget-object p0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->pp:Ljava/lang/ref/WeakReference;
+
+    .line 17
+    .line 18
+    if-eqz p0, :cond_0
+
+    .line 19
+    .line 20
+    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object p0
+
+    .line 24
+    if-eq p0, p1, :cond_1
+
+    .line 25
+    .line 26
+    :cond_0
+    move v1, v2
+
+    .line 27
+    :cond_1
+    return v1
+
+    .line 28
+    :pswitch_0
+    check-cast p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;
 
     .line 29
     .line 30
-    .line 31
-    move-result v2
+    iget v0, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->d3:I
 
+    .line 31
     .line 32
-    const/16 v4, 0xff
+    if-eq v0, v1, :cond_5
 
     .line 33
     .line 34
-    if-ge v2, v4, :cond_1
+    iget-boolean v3, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->i0:Z
 
     .line 35
     .line 36
-    move v2, v3
+    if-nez v3, :cond_5
 
     .line 37
-    goto :goto_1
-
     .line 38
-    :cond_1
-    move v2, v1
+    const/4 v3, 0x3
 
     .line 39
-    :goto_1
-    iget-object v4, p0, Lqi;->ii:Landroid/widget/FrameLayout;
+    if-ne v0, v3, :cond_4
 
     .line 40
     .line 41
-    if-eqz v4, :cond_2
+    iget v0, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->h1:I
 
     .line 42
     .line 43
-    xor-int/lit8 v5, v2, 0x1
+    if-ne v0, p2, :cond_4
 
     .line 44
     .line 45
-    invoke-virtual {v4, v5}, Landroid/view/View;->setFitsSystemWindows(Z)V
+    iget-boolean p2, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->e:Z
 
     .line 46
     .line 47
+    const/4 v0, 0x0
+
     .line 48
-    :cond_2
-    iget-object v4, p0, Lqi;->jj:Landroidx/coordinatorlayout/widget/CoordinatorLayout;
+    if-eqz p2, :cond_2
 
     .line 49
     .line 50
-    if-eqz v4, :cond_3
+    iget-object p2, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->h3:Ljava/lang/ref/WeakReference;
 
     .line 51
     .line 52
-    xor-int/lit8 v5, v2, 0x1
+    if-eqz p2, :cond_3
 
     .line 53
     .line 54
-    invoke-virtual {v4, v5}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->setFitsSystemWindows(Z)V
+    invoke-virtual {p2}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
 
     .line 55
     .line 56
     .line 57
-    :cond_3
-    xor-int/2addr v2, v3
+    move-result-object p2
 
     .line 58
-    invoke-static {v0, v2}, Ljq0;->b2(Landroid/view/Window;Z)V
+    move-object v0, p2
 
     .line 59
+    check-cast v0, Landroid/view/View;
+
     .line 60
     .line 61
-    iget-object v2, p0, Lqi;->oo:Lpi;
+    goto :goto_0
 
     .line 62
+    :cond_2
+    iget-object p2, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->g1:Ljava/util/ArrayList;
+
     .line 63
-    if-eqz v2, :cond_4
-
     .line 64
-    .line 65
-    invoke-virtual {v2, v0}, Lpi;->e(Landroid/view/Window;)V
+    invoke-virtual {p2}, Ljava/util/ArrayList;->isEmpty()Z
 
+    .line 65
     .line 66
     .line 67
+    move-result v3
+
     .line 68
-    :cond_4
-    iget-object v0, p0, Lqi;->qq:Lrf2;
+    if-nez v3, :cond_3
 
     .line 69
     .line 70
-    if-eqz v0, :cond_6
+    invoke-virtual {p2, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     .line 71
     .line 72
-    iget-object v2, v0, Lrf2;->f:Ljava/lang/Object;
-
     .line 73
+    move-result-object p2
+
     .line 74
-    check-cast v2, Landroid/view/View;
+    check-cast p2, Ljava/lang/ref/WeakReference;
 
     .line 75
     .line 76
-    iget-boolean p0, p0, Lqi;->ll:Z
+    invoke-virtual {p2}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
 
     .line 77
     .line 78
-    iget-object v3, v0, Lrf2;->d:Ljava/lang/Object;
-
     .line 79
+    move-result-object p2
+
     .line 80
-    check-cast v3, Lz01;
+    move-object v0, p2
 
     .line 81
+    check-cast v0, Landroid/view/View;
+
     .line 82
-    if-eqz p0, :cond_5
-
     .line 83
-    .line 84
-    if-eqz v3, :cond_6
+    :cond_3
+    :goto_0
+    if-eqz v0, :cond_4
 
+    .line 84
     .line 85
+    const/4 p2, -0x1
+
     .line 86
-    iget-object p0, v0, Lrf2;->e:Ljava/lang/Object;
+    invoke-virtual {v0, p2}, Landroid/view/View;->canScrollVertically(I)Z
 
     .line 87
     .line 88
-    check-cast p0, Ly01;
-
     .line 89
+    move-result p2
+
     .line 90
-    invoke-virtual {v3, p0, v2, v1}, Lz01;->b(Ly01;Landroid/view/View;Z)V
+    if-nez p2, :cond_5
 
     .line 91
     .line 92
+    :cond_4
+    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
+
     .line 93
-    return-void
-
     .line 94
-    :cond_5
-    if-eqz v3, :cond_6
-
     .line 95
-    .line 96
-    invoke-virtual {v3, v2}, Lz01;->c(Landroid/view/View;)V
+    iget-object p0, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->g0:Ljava/lang/ref/WeakReference;
 
+    .line 96
     .line 97
+    if-eqz p0, :cond_5
+
     .line 98
     .line 99
-    :cond_6
-    return-void
-.end method
+    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
 
-.method public final onCreate(Landroid/os/Bundle;)V
-    .locals 1
-
-    .line 1
-    invoke-super {p0, p1}, Lo5;->onCreate(Landroid/os/Bundle;)V
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-virtual {p0}, Landroid/app/Dialog;->getWindow()Landroid/view/Window;
-
-    .line 5
-    .line 6
-    .line 7
+    .line 100
+    .line 101
+    .line 102
     move-result-object p0
 
-    .line 8
-    if-eqz p0, :cond_1
-
-    .line 9
-    .line 10
-    sget p1, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    .line 11
-    .line 12
-    const/16 v0, 0x23
-
-    .line 13
-    .line 14
-    if-ge p1, v0, :cond_0
-
-    .line 15
-    .line 16
-    const/4 p1, 0x0
-
-    .line 17
-    invoke-virtual {p0, p1}, Landroid/view/Window;->setStatusBarColor(I)V
-
-    .line 18
-    .line 19
-    .line 20
-    :cond_0
-    const/high16 p1, -0x80000000
-
-    .line 21
-    .line 22
-    invoke-virtual {p0, p1}, Landroid/view/Window;->addFlags(I)V
-
-    .line 23
-    .line 24
-    .line 25
-    const/4 p1, -0x1
-
-    .line 26
-    invoke-virtual {p0, p1, p1}, Landroid/view/Window;->setLayout(II)V
-
-    .line 27
-    .line 28
-    .line 29
-    :cond_1
-    return-void
-.end method
-
-.method public final onDetachedFromWindow()V
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lqi;->oo:Lpi;
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    const/4 v1, 0x0
-
-    .line 6
-    invoke-virtual {v0, v1}, Lpi;->e(Landroid/view/Window;)V
-
-    .line 7
-    .line 8
-    .line 9
-    :cond_0
-    iget-object p0, p0, Lqi;->qq:Lrf2;
-
-    .line 10
-    .line 11
-    if-eqz p0, :cond_1
-
-    .line 12
-    .line 13
-    iget-object v0, p0, Lrf2;->d:Ljava/lang/Object;
-
-    .line 14
-    .line 15
-    check-cast v0, Lz01;
-
-    .line 16
-    .line 17
-    if-eqz v0, :cond_1
-
-    .line 18
-    .line 19
-    iget-object p0, p0, Lrf2;->f:Ljava/lang/Object;
-
-    .line 20
-    .line 21
-    check-cast p0, Landroid/view/View;
-
-    .line 22
-    .line 23
-    invoke-virtual {v0, p0}, Lz01;->c(Landroid/view/View;)V
-
-    .line 24
-    .line 25
-    .line 26
-    :cond_1
-    return-void
-.end method
-
-.method public final onStart()V
-    .locals 2
-
-    .line 1
-    invoke-super {p0}, Lvz;->onStart()V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lqi;->h:Lcom/google/android/material/bottomsheet/BottomSheetBehavior;
-
-    .line 5
-    .line 6
-    if-eqz p0, :cond_0
-
-    .line 7
-    .line 8
-    iget v0, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->d3:I
-
-    .line 9
-    .line 10
-    const/4 v1, 0x5
-
-    .line 11
-    if-ne v0, v1, :cond_0
-
-    .line 12
-    .line 13
-    const/4 v0, 0x4
-
-    .line 14
-    invoke-virtual {p0, v0}, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->c2(I)V
-
-    .line 15
-    .line 16
-    .line 17
-    :cond_0
-    return-void
-.end method
-
-.method public final setCancelable(Z)V
-    .locals 2
-
-    .line 1
-    invoke-super {p0, p1}, Landroid/app/Dialog;->setCancelable(Z)V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-boolean v0, p0, Lqi;->ll:Z
-
-    .line 5
-    .line 6
-    if-eq v0, p1, :cond_2
-
-    .line 7
-    .line 8
-    iput-boolean p1, p0, Lqi;->ll:Z
-
-    .line 9
-    .line 10
-    iget-object v0, p0, Lqi;->h:Lcom/google/android/material/bottomsheet/BottomSheetBehavior;
-
-    .line 11
-    .line 12
-    if-eqz v0, :cond_0
-
-    .line 13
-    .line 14
-    invoke-virtual {v0, p1}, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->c0(Z)V
-
-    .line 15
-    .line 16
-    .line 17
-    :cond_0
-    invoke-virtual {p0}, Landroid/app/Dialog;->getWindow()Landroid/view/Window;
-
-    .line 18
-    .line 19
-    .line 20
-    move-result-object p1
-
-    .line 21
-    if-eqz p1, :cond_2
-
-    .line 22
-    .line 23
-    iget-object p1, p0, Lqi;->qq:Lrf2;
-
-    .line 24
-    .line 25
-    if-eqz p1, :cond_2
-
-    .line 26
-    .line 27
-    iget-object v0, p1, Lrf2;->f:Ljava/lang/Object;
-
-    .line 28
-    .line 29
-    check-cast v0, Landroid/view/View;
-
-    .line 30
-    .line 31
-    iget-boolean p0, p0, Lqi;->ll:Z
-
-    .line 32
-    .line 33
-    iget-object v1, p1, Lrf2;->d:Ljava/lang/Object;
-
-    .line 34
-    .line 35
-    check-cast v1, Lz01;
-
-    .line 36
-    .line 37
-    if-eqz p0, :cond_1
-
-    .line 38
-    .line 39
-    if-eqz v1, :cond_2
-
-    .line 40
-    .line 41
-    iget-object p0, p1, Lrf2;->e:Ljava/lang/Object;
-
-    .line 42
-    .line 43
-    check-cast p0, Ly01;
-
-    .line 44
-    .line 45
-    const/4 p1, 0x0
-
-    .line 46
-    invoke-virtual {v1, p0, v0, p1}, Lz01;->b(Ly01;Landroid/view/View;Z)V
-
-    .line 47
-    .line 48
-    .line 49
-    return-void
-
-    .line 50
-    :cond_1
-    if-eqz v1, :cond_2
-
-    .line 51
-    .line 52
-    invoke-virtual {v1, v0}, Lz01;->c(Landroid/view/View;)V
-
-    .line 53
-    .line 54
-    .line 55
-    :cond_2
-    return-void
-.end method
-
-.method public final setCanceledOnTouchOutside(Z)V
-    .locals 2
-
-    .line 1
-    invoke-super {p0, p1}, Landroid/app/Dialog;->setCanceledOnTouchOutside(Z)V
-
-    .line 2
-    .line 3
-    .line 4
-    const/4 v0, 0x1
-
-    .line 5
-    if-eqz p1, :cond_0
-
-    .line 6
-    .line 7
-    iget-boolean v1, p0, Lqi;->ll:Z
-
-    .line 8
-    .line 9
-    if-nez v1, :cond_0
-
-    .line 10
-    .line 11
-    iput-boolean v0, p0, Lqi;->ll:Z
-
-    .line 12
-    .line 13
-    :cond_0
-    iput-boolean p1, p0, Lqi;->mm:Z
-
-    .line 14
-    .line 15
-    iput-boolean v0, p0, Lqi;->nn:Z
-
-    .line 16
-    .line 17
-    return-void
-.end method
-
-.method public final setContentView(I)V
-    .locals 1
-
-    const/4 v0, 0x0
-
-    .line 11
-    invoke-virtual {p0, v0, p1, v0}, Lqi;->jj(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)Landroid/widget/FrameLayout;
-
-    move-result-object p1
-
-    invoke-super {p0, p1}, Lo5;->setContentView(Landroid/view/View;)V
-
-    return-void
-.end method
-
-.method public final setContentView(Landroid/view/View;)V
-    .locals 2
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    const/4 v1, 0x0
-
-    .line 3
-    invoke-virtual {p0, p1, v0, v1}, Lqi;->jj(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)Landroid/widget/FrameLayout;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p1
-
-    .line 7
-    invoke-super {p0, p1}, Lo5;->setContentView(Landroid/view/View;)V
-
-    .line 8
-    .line 9
-    .line 10
-    return-void
-.end method
-
-.method public final setContentView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
-    .locals 1
-
-    const/4 v0, 0x0
-
-    .line 12
-    invoke-virtual {p0, p1, v0, p2}, Lqi;->jj(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)Landroid/widget/FrameLayout;
-
-    move-result-object p1
-
-    invoke-super {p0, p1}, Lo5;->setContentView(Landroid/view/View;)V
-
-    return-void
+    .line 103
+    if-eq p0, p1, :cond_6
+
+    .line 104
+    .line 105
+    :cond_5
+    move v1, v2
+
+    .line 106
+    :cond_6
+    return v1
+
+    .line 107
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

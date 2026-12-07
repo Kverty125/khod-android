@@ -1,6 +1,6 @@
 .class public final enum Ld02;
 .super Ljava/lang/Enum;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # static fields
@@ -10,19 +10,21 @@
 
 .field public static final enum e:Ld02;
 
-.field public static final synthetic f:[Ld02;
+.field public static final enum f:Ld02;
+
+.field public static final synthetic g:[Ld02;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 5
+    .locals 7
 
     .line 1
     new-instance v0, Ld02;
 
     .line 2
     .line 3
-    const-string v1, "PRO_ONLY"
+    const-string v1, "NONE"
 
     .line 4
     .line 5
@@ -42,7 +44,7 @@
 
     .line 12
     .line 13
-    const-string v2, "TOO_MANY"
+    const-string v2, "LEVELS"
 
     .line 14
     .line 15
@@ -62,7 +64,7 @@
 
     .line 22
     .line 23
-    const-string v3, "LAST_ONE"
+    const-string v3, "SKILL_LEVEL"
 
     .line 24
     .line 25
@@ -78,23 +80,54 @@
 
     .line 30
     .line 31
-    filled-new-array {v0, v1, v2}, [Ld02;
+    new-instance v3, Ld02;
 
     .line 32
     .line 33
-    .line 34
-    move-result-object v0
+    const-string v4, "UCI_ELO"
 
+    .line 34
     .line 35
-    sput-object v0, Ld02;->f:[Ld02;
+    const/4 v5, 0x3
 
     .line 36
-    .line 37
-    invoke-static {v0}, Loy;->ll([Ljava/lang/Enum;)Lvc0;
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 37
     .line 38
     .line 39
+    sput-object v3, Ld02;->f:Ld02;
+
     .line 40
+    .line 41
+    new-instance v4, Ld02;
+
+    .line 42
+    .line 43
+    const-string v5, "NODES"
+
+    .line 44
+    .line 45
+    const/4 v6, 0x4
+
+    .line 46
+    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 47
+    .line 48
+    .line 49
+    filled-new-array {v0, v1, v2, v3, v4}, [Ld02;
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object v0
+
+    .line 53
+    sput-object v0, Ld02;->g:[Ld02;
+
+    .line 54
+    .line 55
     return-void
 .end method
 
@@ -125,7 +158,7 @@
     .locals 1
 
     .line 1
-    sget-object v0, Ld02;->f:[Ld02;
+    sget-object v0, Ld02;->g:[Ld02;
 
     .line 2
     .line 3

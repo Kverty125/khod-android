@@ -7,18 +7,18 @@ import android.view.View;
 import com.chess.assistant.MainActivity;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class g8 extends View {
     public int c;
     public final Paint d;
     public final List e;
-    public uj0 f;
+    public gk0 f;
 
     public g8(MainActivity mainActivity) {
         super(mainActivity);
         this.d = new Paint(1);
-        this.e = oy.a3(new v82(-789522, -1118510, -9005482), new v82(-789522, -992843, -4880285), new v82(-1, -526345, -2762532), new v82(-15724268, -10855069, -13750219));
+        this.e = uy.h3(new ra2(-789522, -1118510, -9005482), new ra2(-789522, -992843, -4880285), new ra2(-1, -526345, -2762532), new ra2(-15724268, -10855069, -13750219));
         this.f = new i2((byte) 9);
     }
 
@@ -43,10 +43,10 @@ public final class g8 extends View {
         canvas.getClass();
         int i = this.c;
         List list = this.e;
-        v82 v82Var = (v82) list.get(lr.ll(i, 0, list.size() - 1));
-        int iIntValue = ((Number) v82Var.c).intValue();
-        int iIntValue2 = ((Number) v82Var.d).intValue();
-        int iIntValue3 = ((Number) v82Var.e).intValue();
+        ra2 ra2Var = (ra2) list.get(v41.jj(i, 0, list.size() - 1));
+        int iIntValue = ((Number) ra2Var.c).intValue();
+        int iIntValue2 = ((Number) ra2Var.d).intValue();
+        int iIntValue3 = ((Number) ra2Var.e).intValue();
         canvas.drawColor(iIntValue);
         float fC = c() / 8.0f;
         if (fC <= 0.0f) {

@@ -1,107 +1,91 @@
 package defpackage;
 
-import android.content.Intent;
-import android.net.Uri;
-import android.view.View;
-import android.widget.Toast;
-import com.aero.khod.R;
-import com.chess.assistant.MainActivity;
-import java.util.Locale;
-import java.util.Map;
+import android.content.Context;
+import android.content.pm.PackageManager;
+import android.os.Handler;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+import java.util.Objects;
+import java.util.concurrent.LinkedBlockingDeque;
+import java.util.concurrent.ThreadPoolExecutor;
+import java.util.concurrent.TimeUnit;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class wh0 implements dc1, q0 {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ MainActivity d;
+public final class wh0 implements la0 {
+    public final Context a;
+    public final vh0 b;
+    public final Object c = new Object();
+    public Handler d;
+    public ThreadPoolExecutor e;
+    public ThreadPoolExecutor f;
+    public yz1 g;
 
-    public /* synthetic */ wh0(MainActivity mainActivity, byte b) {
-        this.c = b;
-        this.d = mainActivity;
+    public wh0(Context context, vh0 vh0Var) {
+        yz1.g(context, "Context cannot be null");
+        this.a = context.getApplicationContext();
+        this.b = vh0Var;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    @Override // defpackage.q0
-    public final void b(Object obj) {
-        String string;
-        w02 w02Var;
-        su1 su1Var;
-        byte b = this.c;
-        Object[] objArr = 0;
-        MainActivity mainActivity = this.d;
-        switch (b) {
-            case 1:
-                Boolean bool = (Boolean) obj;
-                boolean zBooleanValue = bool.booleanValue();
-                Long l = mainActivity.as;
-                if (l != null) {
-                    lt1 lt1Var = lt1.a;
-                    lt1.d(l.longValue());
-                }
-                mainActivity.as = null;
-                mainActivity.g1().c("notif_permission", new nf1("granted", bool), new nf1("source", mainActivity.of));
-                if (zBooleanValue && jq0.b(mainActivity.of, "reminders")) {
-                    fn0.j(mainActivity, true);
-                    fn0.is(mainActivity);
-                }
-                if (zBooleanValue && jq0.b(mainActivity.of, "notices")) {
-                    Thread thread = new Thread(new s4(mainActivity.getApplicationContext(), (byte) 1));
-                    thread.setDaemon(true);
-                    thread.start();
-                }
-                if (!zBooleanValue && jq0.b(mainActivity.of, "notices")) {
-                    Toast.makeText(mainActivity, R.string.nt_denied, 1).show();
-                    break;
-                }
-                break;
-            case 2:
-                p0 p0Var = (p0) obj;
-                Map map = MainActivity.D;
-                p0Var.getClass();
-                Intent intent = p0Var.d;
-                String stringExtra = (p0Var.c != -1 || intent == null) ? null : intent.getStringExtra("authAccount");
-                String stringExtra2 = intent != null ? intent.getStringExtra("accountType") : null;
-                if ((stringExtra2 == null || stringExtra2.equals("com.google")) && uk1.a(mainActivity) && stringExtra != null && (string = my1.M(stringExtra).toString()) != null) {
-                    Locale locale = Locale.ROOT;
-                    String strQq = in0.qq(locale, string, locale);
-                    if (uk1.f(strQq)) {
-                        mainActivity.getApplicationContext().getSharedPreferences("profile", 0).edit().putString("email", strQq).apply();
-                        oo0 oo0Var = mainActivity.n;
-                        if (oo0Var != null && (w02Var = oo0Var.jj) != null) {
-                            w02Var.g();
-                        }
-                        MainActivity.d0(mainActivity, 3);
-                    }
-                }
-                oo0 oo0Var2 = mainActivity.n;
-                if (oo0Var2 != null && (su1Var = oo0Var2.d3) != null) {
-                    su1Var.h();
-                    break;
-                }
-                break;
-            default:
-                Uri uri = (Uri) obj;
-                Long l2 = mainActivity.in;
-                if (l2 != null) {
-                    lt1 lt1Var2 = lt1.a;
-                    lt1.d(l2.longValue());
-                }
-                mainActivity.in = null;
-                if (uri != null && t60.b(mainActivity) == null) {
-                    sh2.b1(iq0.ss(mainActivity), null, new fe((Object) mainActivity, (Object) uri, (m10) (objArr == true ? 1 : 0), (byte) 14), 3);
-                    break;
-                }
-                break;
+    @Override // defpackage.la0
+    public final void a(yz1 yz1Var) {
+        synchronized (this.c) {
+            this.g = yz1Var;
+        }
+        synchronized (this.c) {
+            if (this.g == null) {
+                return;
+            }
+            ThreadPoolExecutor threadPoolExecutor = this.e;
+            if (threadPoolExecutor == null) {
+                ThreadPoolExecutor threadPoolExecutor2 = new ThreadPoolExecutor(0, 1, 15L, TimeUnit.SECONDS, new LinkedBlockingDeque(), new gq("emojiCompat", (byte) 1));
+                threadPoolExecutor2.allowCoreThreadTimeOut(true);
+                this.f = threadPoolExecutor2;
+                this.e = threadPoolExecutor2;
+                threadPoolExecutor = threadPoolExecutor2;
+            }
+            threadPoolExecutor.execute(new y(this, (byte) 22));
         }
     }
 
-    @Override // defpackage.dc1
-    public final ze2 e(View view, ze2 ze2Var) {
-        view.getClass();
-        wp0 wp0VarF = ze2Var.a.f(647);
-        wp0VarF.getClass();
-        MainActivity mainActivity = this.d;
-        view.setPadding(((int) ((mainActivity.getResources().getDisplayMetrics().density * 28.0f) + 0.5f)) + wp0VarF.a, wp0VarF.b, ((int) ((28.0f * mainActivity.getResources().getDisplayMetrics().density) + 0.5f)) + wp0VarF.c, wp0VarF.d);
-        return ze2Var;
+    public final void b() {
+        synchronized (this.c) {
+            this.g = null;
+            Handler handler = this.d;
+            if (handler != null) {
+                handler.removeCallbacks(null);
+            }
+            this.d = null;
+            ThreadPoolExecutor threadPoolExecutor = this.f;
+            if (threadPoolExecutor != null) {
+                threadPoolExecutor.shutdown();
+            }
+            this.e = null;
+            this.f = null;
+        }
+    }
+
+    public final gi0 c() {
+        try {
+            Context context = this.a;
+            Object[] objArr = {this.b};
+            ArrayList arrayList = new ArrayList(1);
+            Object obj = objArr[0];
+            Objects.requireNonNull(obj);
+            arrayList.add(obj);
+            r9 r9VarA = uh0.a(context, Collections.unmodifiableList(arrayList));
+            boolean z = r9VarA.a;
+            if (z) {
+                throw new RuntimeException(fy1.kk(z ? 1 : 0, "fetchFonts failed (", ")"));
+            }
+            gi0[] gi0VarArr = (gi0[]) ((List) r9VarA.b).get(0);
+            if (gi0VarArr == null || gi0VarArr.length == 0) {
+                throw new RuntimeException("fetchFonts failed (empty result)");
+            }
+            return gi0VarArr[0];
+        } catch (PackageManager.NameNotFoundException e) {
+            throw new RuntimeException("provider not found", e);
+        }
     }
 }

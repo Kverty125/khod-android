@@ -1,37 +1,43 @@
 package defpackage;
 
-import java.io.Serializable;
+import android.text.Editable;
+import android.text.TextWatcher;
+import android.widget.EditText;
+import android.widget.TextView;
+import com.chess.assistant.MainActivity;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class nf1 implements Serializable {
-    public final Object c;
-    public final Object d;
+public final class nf1 implements TextWatcher {
+    public final /* synthetic */ cq1 c;
+    public final /* synthetic */ EditText d;
+    public final /* synthetic */ of1 e;
+    public final /* synthetic */ TextView f;
+    public final /* synthetic */ List g;
+    public final /* synthetic */ boolean h;
+    public final /* synthetic */ MainActivity ii;
 
-    public nf1(Object obj, Object obj2) {
-        this.c = obj;
-        this.d = obj2;
+    public nf1(cq1 cq1Var, EditText editText, of1 of1Var, TextView textView, List list, boolean z, MainActivity mainActivity) {
+        this.c = cq1Var;
+        this.d = editText;
+        this.e = of1Var;
+        this.f = textView;
+        this.g = list;
+        this.h = z;
+        this.ii = mainActivity;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof nf1)) {
-            return false;
-        }
-        nf1 nf1Var = (nf1) obj;
-        return jq0.b(this.c, nf1Var.c) && jq0.b(this.d, nf1Var.d);
+    @Override // android.text.TextWatcher
+    public final void afterTextChanged(Editable editable) {
+        ks1.an(this.c, this.d, this.e, this.f, this.g, this.h, this.ii);
     }
 
-    public final int hashCode() {
-        Object obj = this.c;
-        int iHashCode = (obj == null ? 0 : obj.hashCode()) * 31;
-        Object obj2 = this.d;
-        return iHashCode + (obj2 != null ? obj2.hashCode() : 0);
+    @Override // android.text.TextWatcher
+    public final void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
     }
 
-    public final String toString() {
-        return "(" + this.c + ", " + this.d + ')';
+    @Override // android.text.TextWatcher
+    public final void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
     }
 }

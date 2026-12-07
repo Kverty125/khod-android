@@ -1,111 +1,145 @@
 package defpackage;
 
-import android.content.SharedPreferences;
-import android.view.KeyEvent;
-import android.widget.SeekBar;
-import android.widget.TextView;
-import com.chess.assistant.MainActivity;
-import java.io.Serializable;
-import java.util.Map;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class nz0 implements SeekBar.OnSeekBarChangeListener {
-    public final /* synthetic */ byte a;
-    public final /* synthetic */ KeyEvent.Callback b;
-    public final /* synthetic */ Serializable c;
-    public final /* synthetic */ Object d;
+public abstract /* synthetic */ class nz0 {
+    public static final /* synthetic */ int[] a;
 
-    public /* synthetic */ nz0(KeyEvent.Callback callback, Serializable serializable, Object obj, byte b) {
-        this.a = b;
-        this.b = callback;
-        this.c = serializable;
-        this.d = obj;
-    }
-
-    private final void a(SeekBar seekBar) {
-    }
-
-    private final void b(SeekBar seekBar) {
-    }
-
-    private final void c(SeekBar seekBar) {
-    }
-
-    @Override // android.widget.SeekBar.OnSeekBarChangeListener
-    public final void onProgressChanged(SeekBar seekBar, int i, boolean z) {
-        byte b = this.a;
-        Serializable serializable = this.c;
-        Object obj = this.d;
-        KeyEvent.Callback callback = this.b;
-        switch (b) {
-            case 0:
-                io1 io1Var = (io1) obj;
-                w70 w70Var = (w70) serializable;
-                MainActivity mainActivity = (MainActivity) callback;
-                if (z) {
-                    w70.h.getClass();
-                    w70 w70VarH1 = fn0.h1(i);
-                    Map map = MainActivity.D;
-                    if (mainActivity.f2() || w70VarH1.compareTo(w70Var) <= 0) {
-                        w70Var = w70VarH1;
-                    } else {
-                        if (seekBar != null) {
-                            seekBar.setProgress(w70Var.a());
-                        }
-                        boolean z2 = io1Var.c;
-                        if (!z2) {
-                            if (!z2) {
-                                q31.c(q31.a, mainActivity, "d_level", Integer.valueOf(i), 0, 16);
-                            }
-                            mainActivity.X();
-                            io1Var.c = true;
-                        }
-                    }
-                    k0 k0Var = mainActivity.a1;
-                    if (k0Var == null) {
-                        jq0.c3("binding");
-                        throw null;
-                    }
-                    k0Var.i0.setText(String.valueOf(w70Var.a()));
-                    k0 k0Var2 = mainActivity.a1;
-                    if (k0Var2 == null) {
-                        jq0.c3("binding");
-                        throw null;
-                    }
-                    qc2.rr(k0Var2.c1, String.valueOf(w70Var.a()));
-                    SharedPreferences sharedPreferences = mainActivity.a2;
-                    if (sharedPreferences != null) {
-                        sharedPreferences.edit().putString("draughtsLevel", w70Var.name()).apply();
-                        return;
-                    } else {
-                        jq0.c3("prefs");
-                        throw null;
-                    }
-                }
-                return;
-            default:
-                TextView textView = (TextView) callback;
-                xb1 xb1Var = (xb1) obj;
-                int i2 = i + 1;
-                String str = (String) ((mo1) serializable).c;
-                str.getClass();
-                textView.setText(xb1.h0(xb1Var, false, i2, str.equals("draughts") ? 10 : 20));
-                return;
+    static {
+        int[] iArr = new int[ou1.values().length];
+        try {
+            iArr[3] = 1;
+        } catch (NoSuchFieldError unused) {
         }
-    }
-
-    @Override // android.widget.SeekBar.OnSeekBarChangeListener
-    public final void onStartTrackingTouch(SeekBar seekBar) {
-        switch (this.a) {
-            case 0:
-                ((io1) this.d).c = false;
-                break;
+        try {
+            ou1 ou1Var = ou1.c;
+            iArr[2] = 2;
+        } catch (NoSuchFieldError unused2) {
         }
-    }
-
-    @Override // android.widget.SeekBar.OnSeekBarChangeListener
-    public final void onStopTrackingTouch(SeekBar seekBar) {
-        byte b = this.a;
+        int[] iArr2 = new int[b22.values().length];
+        try {
+            iArr2[0] = 1;
+        } catch (NoSuchFieldError unused3) {
+        }
+        try {
+            b22 b22Var = b22.c;
+            iArr2[1] = 2;
+        } catch (NoSuchFieldError unused4) {
+        }
+        try {
+            b22 b22Var2 = b22.c;
+            iArr2[2] = 3;
+        } catch (NoSuchFieldError unused5) {
+        }
+        a = iArr2;
+        int[] iArr3 = new int[bh1.values().length];
+        try {
+            iArr3[0] = 1;
+        } catch (NoSuchFieldError unused6) {
+        }
+        try {
+            bh1 bh1Var = bh1.c;
+            iArr3[1] = 2;
+        } catch (NoSuchFieldError unused7) {
+        }
+        try {
+            bh1 bh1Var2 = bh1.c;
+            iArr3[2] = 3;
+        } catch (NoSuchFieldError unused8) {
+        }
+        int[] iArr4 = new int[t.values().length];
+        try {
+            iArr4[0] = 1;
+        } catch (NoSuchFieldError unused9) {
+        }
+        try {
+            t tVar = t.c;
+            iArr4[3] = 2;
+        } catch (NoSuchFieldError unused10) {
+        }
+        try {
+            t tVar2 = t.c;
+            iArr4[1] = 3;
+        } catch (NoSuchFieldError unused11) {
+        }
+        try {
+            t tVar3 = t.c;
+            iArr4[2] = 4;
+        } catch (NoSuchFieldError unused12) {
+        }
+        int[] iArr5 = new int[r.values().length];
+        try {
+            iArr5[0] = 1;
+        } catch (NoSuchFieldError unused13) {
+        }
+        try {
+            r rVar = r.c;
+            iArr5[1] = 2;
+        } catch (NoSuchFieldError unused14) {
+        }
+        try {
+            r rVar2 = r.c;
+            iArr5[2] = 3;
+        } catch (NoSuchFieldError unused15) {
+        }
+        try {
+            r rVar3 = r.c;
+            iArr5[3] = 4;
+        } catch (NoSuchFieldError unused16) {
+        }
+        int[] iArr6 = new int[s.values().length];
+        try {
+            iArr6[0] = 1;
+        } catch (NoSuchFieldError unused17) {
+        }
+        try {
+            s sVar = s.c;
+            iArr6[2] = 2;
+        } catch (NoSuchFieldError unused18) {
+        }
+        try {
+            s sVar2 = s.c;
+            iArr6[1] = 3;
+        } catch (NoSuchFieldError unused19) {
+        }
+        int[] iArr7 = new int[q.values().length];
+        try {
+            iArr7[1] = 1;
+        } catch (NoSuchFieldError unused20) {
+        }
+        try {
+            q qVar = q.c;
+            iArr7[3] = 2;
+        } catch (NoSuchFieldError unused21) {
+        }
+        try {
+            q qVar2 = q.c;
+            iArr7[4] = 3;
+        } catch (NoSuchFieldError unused22) {
+        }
+        int[] iArr8 = new int[p.values().length];
+        try {
+            iArr8[0] = 1;
+        } catch (NoSuchFieldError unused23) {
+        }
+        try {
+            p pVar = p.c;
+            iArr8[1] = 2;
+        } catch (NoSuchFieldError unused24) {
+        }
+        try {
+            p pVar2 = p.c;
+            iArr8[2] = 3;
+        } catch (NoSuchFieldError unused25) {
+        }
+        int[] iArr9 = new int[ap0.values().length];
+        try {
+            iArr9[2] = 1;
+        } catch (NoSuchFieldError unused26) {
+        }
+        try {
+            iArr9[3] = 2;
+        } catch (NoSuchFieldError unused27) {
+        }
     }
 }

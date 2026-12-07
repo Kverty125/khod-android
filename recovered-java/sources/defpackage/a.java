@@ -2,7 +2,7 @@ package defpackage;
 
 import android.graphics.Rect;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class a {
     public final String a;
@@ -50,25 +50,25 @@ public final class a {
             return false;
         }
         a aVar = (a) obj;
-        return jq0.b(this.a, aVar.a) && jq0.b(this.b, aVar.b) && jq0.b(this.c, aVar.c) && this.d == aVar.d && this.e == aVar.e && this.f == aVar.f && jq0.b(this.g, aVar.g) && jq0.b(this.h, aVar.h) && this.ii == aVar.ii && jq0.b(this.jj, aVar.jj) && jq0.b(this.kk, aVar.kk);
+        return yq0.a(this.a, aVar.a) && yq0.a(this.b, aVar.b) && yq0.a(this.c, aVar.c) && this.d == aVar.d && this.e == aVar.e && this.f == aVar.f && yq0.a(this.g, aVar.g) && yq0.a(this.h, aVar.h) && this.ii == aVar.ii && yq0.a(this.jj, aVar.jj) && yq0.a(this.kk, aVar.kk);
     }
 
     public final int hashCode() {
-        int iF = in0.f(this.a.hashCode() * 31, 31, this.b);
+        int iF = uj0.f(this.a.hashCode() * 31, 31, this.b);
         Rect rect = this.c;
-        int iF2 = ow1.f(in0.d(this.e, ow1.f((iF + (rect == null ? 0 : rect.hashCode())) * 31, 31, this.d), 31), 31, this.f);
+        int iE = fy1.e(uj0.d(this.e, fy1.e((iF + (rect == null ? 0 : rect.hashCode())) * 31, 31, this.d), 31), 31, this.f);
         Character ch = this.g;
-        int iHashCode = (iF2 + (ch == null ? 0 : ch.hashCode())) * 31;
+        int iHashCode = (iE + (ch == null ? 0 : ch.hashCode())) * 31;
         String str = this.h;
-        int iF3 = ow1.f((iHashCode + (str == null ? 0 : str.hashCode())) * 31, 31, this.ii);
+        int iE2 = fy1.e((iHashCode + (str == null ? 0 : str.hashCode())) * 31, 31, this.ii);
         String str2 = this.jj;
-        int iHashCode2 = (iF3 + (str2 == null ? 0 : str2.hashCode())) * 31;
+        int iHashCode2 = (iE2 + (str2 == null ? 0 : str2.hashCode())) * 31;
         Character ch2 = this.kk;
         return iHashCode2 + (ch2 != null ? ch2.hashCode() : 0);
     }
 
     public final String toString() {
-        StringBuilder sbSs = in0.ss("A11yGameState(pieceFen=", this.a, ", castling=", this.b, ", boardRect=");
+        StringBuilder sbSs = uj0.ss("A11yGameState(pieceFen=", this.a, ", castling=", this.b, ", boardRect=");
         sbSs.append(this.c);
         sbSs.append(", flipped=");
         sbSs.append(this.d);

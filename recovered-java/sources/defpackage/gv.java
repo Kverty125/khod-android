@@ -1,599 +1,421 @@
 package defpackage;
 
 import java.util.ArrayList;
+import java.util.Iterator;
 import java.util.List;
-import java.util.Locale;
-import java.util.Map;
 import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class gv {
-    public static final Set a = bu1.f0(c42.in, c42.is, c42.as);
+public abstract class gv {
+    public static final Set a = sv1.e1("whiteMoveText", "blackMoveText");
+    public static final gq1 b = new gq1("^(\\d{1,3})\\s*(\\.\\.\\.|…|\\.)\\s*(\\S.*)$");
+    public static final gq1 c = new gq1("^(\\d{1,3})\\s*(\\.\\.\\.|…|\\.)$");
+    public static final gq1 d = new gq1("^([KQRBN♔♕♖♗♘♚♛♜♝♞])?([a-h])?([1-8])?(x)?([a-h][1-8])(?:=?([KQRBN♔♕♖♗♘♚♛♜♝♞]))?$");
+    public static final gq1 e = new gq1("^(O-O|0-0)(-O|-0)?$");
+    public static final gq1 f = new gq1("\\p{Cf}");
+    public static final gq1 g = new gq1("\\p{Zs}+");
 
-    /* JADX WARN: Code duplicated, block: B:40:0x00ba  */
-    /* JADX WARN: Code duplicated, block: B:42:0x00c0  */
-    /* JADX WARN: Code duplicated, block: B:43:0x00c2  */
-    /* JADX WARN: Code duplicated, block: B:45:0x00c5  */
-    /* JADX WARN: Code duplicated, block: B:47:0x00cc  */
-    /* JADX WARN: Code duplicated, block: B:49:0x00cf  */
-    /* JADX WARN: Code duplicated, block: B:50:0x00d4  */
-    /* JADX WARN: Code duplicated, block: B:58:0x00f4  */
-    /* JADX WARN: Code duplicated, block: B:61:0x00fa  */
-    /* JADX WARN: Code duplicated, block: B:69:0x0121  */
-    /* JADX WARN: Code duplicated, block: B:72:0x0126  */
-    /* JADX WARN: Code duplicated, block: B:74:0x0134 A[PHI: r0
-      0x0134: PHI (r0v32 ng1) = (r0v26 ng1), (r0v35 ng1) binds: [B:71:0x0124, B:73:0x0132] A[DONT_GENERATE, DONT_INLINE]] */
-    /* JADX WARN: Code duplicated, block: B:75:0x0136  */
-    /* JADX WARN: Code duplicated, block: B:78:0x015b  */
-    /* JADX WARN: Code duplicated, block: B:79:0x015e  */
-    /* JADX WARN: Code duplicated, block: B:83:0x0104 A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:85:0x00d7 A[EXC_TOP_SPLITTER, PHI: r0
-      0x00d7: PHI (r0v14 java.lang.String) = (r0v8 java.lang.String), (r0v11 java.lang.String), (r0v39 java.lang.String) binds: [B:44:0x00c3, B:51:0x00d5, B:39:0x00b8] A[DONT_GENERATE, DONT_INLINE], SYNTHETIC] */
-    public static x32 a(int i, b42 b42Var, String str, String str2) {
-        il0 il0Var;
-        a41 a41Var;
-        Object yp1Var;
-        yw1 yw1Var;
-        String str3;
-        Object yp1Var2;
-        ng1 ng1Var;
-        ng1 ng1Var2;
-        int iB2;
-        a41 a41Var2;
-        str.getClass();
-        qo1 qo1Var = dh.a;
-        vg vgVarTt = dh.tt(str);
-        y22 y22Var = null;
-        if (vgVarTt == null) {
-            return null;
-        }
-        nv1 nv1Var = vgVarTt.jj;
-        nv1 nv1VarA = nv1Var.a();
-        if (dh.ll(vgVarTt) || dh.a0(vgVarTt, nv1.c) > 8 || dh.a0(vgVarTt, nv1.d) > 8) {
-            il0Var = dh.a0(vgVarTt, nv1.d) + dh.a0(vgVarTt, nv1.c) >= 52 ? il0.c : il0.d;
-        } else {
-            il0Var = il0.e;
-        }
-        il0 il0Var2 = il0Var;
-        if (str2 != null) {
-            t31 t31VarJj = dh.jj(str2, dh.rr(vgVarTt));
-            if (t31VarJj != null) {
-                yw1 yw1Var2 = t31VarJj.a;
-                ng1 ng1Var3 = vgVarTt.kk(yw1Var2).d;
-                String strXx = dh.xx(yw1Var2);
-                yw1 yw1Var3 = t31VarJj.b;
-                yw1Var3.getClass();
-                a41Var2 = new a41(ng1Var3, strXx, dh.xx(yw1Var3), i < 0 ? 0 : i, fn0.f1(vgVarTt, yw1Var2.ordinal()));
-            } else {
-                a41Var2 = null;
+    public static double a(kt0 kt0Var) {
+        return ((double) (kt0Var.a + kt0Var.c)) / 2.0d;
+    }
+
+    public static boolean b(String str) {
+        String strN = e02.N(str, '+', '#', '!', '?');
+        return e.e(strN) || d.e(strN);
+    }
+
+    /* JADX WARN: Code duplicated, block: B:80:0x01ef  */
+    public static cv c(ArrayList arrayList, kt0 kt0Var, boolean z) {
+        Object next;
+        Object next2;
+        bv bvVar;
+        Object obj;
+        Object dvVar;
+        int i;
+        ArrayList arrayList2 = new ArrayList();
+        int size = arrayList.size();
+        int i2 = 0;
+        int i3 = 0;
+        while (i3 < size) {
+            Object obj2 = arrayList.get(i3);
+            i3++;
+            bv bvVar2 = (bv) obj2;
+            String str = bvVar2.c;
+            kt0 kt0Var2 = bvVar2.b;
+            if (str != null) {
+                if (a.contains(e02.B(str, '/', str)) && kt0Var2.c() > 0 && kt0Var2.b() > 0) {
+                    if (kt0Var != null) {
+                        double dA = a(kt0Var2);
+                        double dA2 = kt0Var2.a();
+                        if (dA < kt0Var.a || dA > kt0Var.c || dA2 < kt0Var.b || dA2 > kt0Var.d) {
+                        }
+                    }
+                    arrayList2.add(obj2);
+                }
             }
-            a41Var = a41Var2;
-        } else {
-            a41Var = null;
         }
-        Integer numValueOf = Integer.valueOf(dh.uu(vgVarTt, nv1Var) - dh.uu(vgVarTt, nv1VarA));
-        boolean zQq = vgVarTt.qq();
-        if (b42Var != null) {
-            c42 c42Var = b42Var.a;
-            String str4 = b42Var.b;
-            Map map = b42Var.c;
-            if (c42Var.d == y32.c && c42Var != c42.g3) {
-                String strH = (String) map.get(q42.d);
-                if (strH == null) {
-                    if (str4.length() == 2) {
-                        strH = str4;
-                    } else {
-                        strH = null;
+        if (!arrayList2.isEmpty()) {
+            Iterator it = arrayList2.iterator();
+            if (!it.hasNext()) {
+                m40.kk();
+                return null;
+            }
+            int iB = ((bv) it.next()).b.b();
+            while (it.hasNext()) {
+                int iB2 = ((bv) it.next()).b.b();
+                if (iB > iB2) {
+                    iB = iB2;
+                }
+            }
+            Iterator it2 = arrayList2.iterator();
+            if (it2.hasNext()) {
+                double dA3 = ((bv) it2.next()).b.a();
+                while (it2.hasNext()) {
+                    dA3 = Math.max(dA3, ((bv) it2.next()).b.a());
+                }
+                Iterator it3 = arrayList2.iterator();
+                if (it3.hasNext()) {
+                    double dA4 = ((bv) it3.next()).b.a();
+                    while (it3.hasNext()) {
+                        dA4 = Math.min(dA4, ((bv) it3.next()).b.a());
                     }
-                    if (strH != null) {
-                        try {
-                            Locale locale = Locale.US;
-                            locale.getClass();
-                            String upperCase = strH.toUpperCase(locale);
-                            upperCase.getClass();
-                            yp1Var = yw1.valueOf(upperCase);
-                        } catch (Throwable th) {
-                            yp1Var = new yp1(th);
-                        }
-                        if (yp1Var instanceof yp1) {
-                            yp1Var = null;
-                        }
-                        yw1Var = (yw1) yp1Var;
-                        if (yw1Var != null) {
-                            str3 = (String) map.get(q42.c);
-                            if (str3 != null) {
-                                try {
-                                    Locale locale2 = Locale.US;
-                                    locale2.getClass();
-                                    String upperCase2 = str3.toUpperCase(locale2);
-                                    upperCase2.getClass();
-                                    yp1Var2 = ng1.valueOf(upperCase2);
-                                } catch (Throwable th2) {
-                                    yp1Var2 = new yp1(th2);
-                                }
-                                if (yp1Var2 instanceof yp1) {
-                                    yp1Var2 = null;
-                                }
-                                ng1Var = (ng1) yp1Var2;
-                                if (ng1Var == null) {
-                                    ng1Var = vgVarTt.g[yw1Var.ordinal()].d;
-                                    if (ng1Var != ng1.jj) {
-                                        ng1Var2 = ng1Var;
+                    if (dA3 - dA4 <= ((double) iB) / 2.0d) {
+                        ArrayList arrayList3 = new ArrayList();
+                        int size2 = arrayList2.size();
+                        int i4 = 0;
+                        while (i4 < size2) {
+                            Object obj3 = arrayList2.get(i4);
+                            i4++;
+                            bv bvVar3 = (bv) obj3;
+                            String string = e02.K(g.f(f.f(bvVar3.a, ""), " ")).toString();
+                            int i5 = 0;
+                            while (true) {
+                                if (i5 < string.length()) {
+                                    char cCharAt = string.charAt(i5);
+                                    if ((1632 > cCharAt || cCharAt >= 1642) && (1776 > cCharAt || cCharAt >= 1786)) {
+                                        i5++;
                                     } else {
-                                        ng1Var2 = null;
-                                    }
-                                } else {
-                                    ng1Var2 = ng1Var;
-                                }
-                            } else {
-                                ng1Var = vgVarTt.g[yw1Var.ordinal()].d;
-                                if (ng1Var != ng1.jj) {
-                                    ng1Var2 = ng1Var;
-                                } else {
-                                    ng1Var2 = null;
-                                }
-                            }
-                            qo1 qo1Var2 = dh.a;
-                            String strXx2 = dh.xx(yw1Var);
-                            ArrayList arrayListB = b(vgVarTt, dh.a(vgVarTt, yw1Var, nv1VarA, vgVarTt.c()));
-                            ArrayList arrayListB2 = b(vgVarTt, dh.a(vgVarTt, yw1Var, nv1Var, vgVarTt.c()));
-                            if (ng1Var2 == ng1.ii) {
-                                iB2 = 0;
-                            } else {
-                                iB2 = dh.b2(vgVarTt, yw1Var, nv1VarA);
-                            }
-                            y22Var = new y22(strXx2, ng1Var2, arrayListB, arrayListB2, iB2);
-                        }
-                    } else {
-                        if (str4.length() != 4) {
-                            str4 = null;
-                        }
-                        if (str4 != null) {
-                            strH = my1.H(str4, 2);
-                        } else {
-                            strH = null;
-                        }
-                        if (strH != null) {
-                            Locale locale3 = Locale.US;
-                            locale3.getClass();
-                            String upperCase3 = strH.toUpperCase(locale3);
-                            upperCase3.getClass();
-                            yp1Var = yw1.valueOf(upperCase3);
-                            if (yp1Var instanceof yp1) {
-                                yp1Var = null;
-                            }
-                            yw1Var = (yw1) yp1Var;
-                            if (yw1Var != null) {
-                                str3 = (String) map.get(q42.c);
-                                if (str3 != null) {
-                                    Locale locale4 = Locale.US;
-                                    locale4.getClass();
-                                    String upperCase4 = str3.toUpperCase(locale4);
-                                    upperCase4.getClass();
-                                    yp1Var2 = ng1.valueOf(upperCase4);
-                                    if (yp1Var2 instanceof yp1) {
-                                        yp1Var2 = null;
-                                    }
-                                    ng1Var = (ng1) yp1Var2;
-                                    if (ng1Var == null) {
-                                        ng1Var = vgVarTt.g[yw1Var.ordinal()].d;
-                                        if (ng1Var != ng1.jj) {
-                                            ng1Var2 = ng1Var;
-                                        } else {
-                                            ng1Var2 = null;
-                                        }
-                                    } else {
-                                        ng1Var2 = ng1Var;
-                                    }
-                                } else {
-                                    ng1Var = vgVarTt.g[yw1Var.ordinal()].d;
-                                    if (ng1Var != ng1.jj) {
-                                        ng1Var2 = ng1Var;
-                                    } else {
-                                        ng1Var2 = null;
-                                    }
-                                }
-                                qo1 qo1Var3 = dh.a;
-                                String strXx3 = dh.xx(yw1Var);
-                                ArrayList arrayListB3 = b(vgVarTt, dh.a(vgVarTt, yw1Var, nv1VarA, vgVarTt.c()));
-                                ArrayList arrayListB4 = b(vgVarTt, dh.a(vgVarTt, yw1Var, nv1Var, vgVarTt.c()));
-                                if (ng1Var2 == ng1.ii) {
-                                    iB2 = 0;
-                                } else {
-                                    iB2 = dh.b2(vgVarTt, yw1Var, nv1VarA);
-                                }
-                                y22Var = new y22(strXx3, ng1Var2, arrayListB3, arrayListB4, iB2);
-                            }
-                        }
-                    }
-                } else {
-                    if (strH.length() != 2) {
-                        strH = null;
-                    }
-                    if (strH == null) {
-                        if (str4.length() == 2) {
-                            strH = str4;
-                        } else {
-                            strH = null;
-                        }
-                        if (strH != null) {
-                            Locale locale5 = Locale.US;
-                            locale5.getClass();
-                            String upperCase5 = strH.toUpperCase(locale5);
-                            upperCase5.getClass();
-                            yp1Var = yw1.valueOf(upperCase5);
-                            if (yp1Var instanceof yp1) {
-                                yp1Var = null;
-                            }
-                            yw1Var = (yw1) yp1Var;
-                            if (yw1Var != null) {
-                                str3 = (String) map.get(q42.c);
-                                if (str3 != null) {
-                                    Locale locale6 = Locale.US;
-                                    locale6.getClass();
-                                    String upperCase6 = str3.toUpperCase(locale6);
-                                    upperCase6.getClass();
-                                    yp1Var2 = ng1.valueOf(upperCase6);
-                                    if (yp1Var2 instanceof yp1) {
-                                        yp1Var2 = null;
-                                    }
-                                    ng1Var = (ng1) yp1Var2;
-                                    if (ng1Var == null) {
-                                        ng1Var = vgVarTt.g[yw1Var.ordinal()].d;
-                                        if (ng1Var != ng1.jj) {
-                                            ng1Var2 = ng1Var;
-                                        } else {
-                                            ng1Var2 = null;
-                                        }
-                                    } else {
-                                        ng1Var2 = ng1Var;
-                                    }
-                                } else {
-                                    ng1Var = vgVarTt.g[yw1Var.ordinal()].d;
-                                    if (ng1Var != ng1.jj) {
-                                        ng1Var2 = ng1Var;
-                                    } else {
-                                        ng1Var2 = null;
-                                    }
-                                }
-                                qo1 qo1Var4 = dh.a;
-                                String strXx4 = dh.xx(yw1Var);
-                                ArrayList arrayListB5 = b(vgVarTt, dh.a(vgVarTt, yw1Var, nv1VarA, vgVarTt.c()));
-                                ArrayList arrayListB6 = b(vgVarTt, dh.a(vgVarTt, yw1Var, nv1Var, vgVarTt.c()));
-                                if (ng1Var2 == ng1.ii) {
-                                    iB2 = 0;
-                                } else {
-                                    iB2 = dh.b2(vgVarTt, yw1Var, nv1VarA);
-                                }
-                                y22Var = new y22(strXx4, ng1Var2, arrayListB5, arrayListB6, iB2);
-                            }
-                        } else {
-                            if (str4.length() != 4) {
-                                str4 = null;
-                            }
-                            if (str4 != null) {
-                                strH = my1.H(str4, 2);
-                            } else {
-                                strH = null;
-                            }
-                            if (strH != null) {
-                                Locale locale7 = Locale.US;
-                                locale7.getClass();
-                                String upperCase7 = strH.toUpperCase(locale7);
-                                upperCase7.getClass();
-                                yp1Var = yw1.valueOf(upperCase7);
-                                if (yp1Var instanceof yp1) {
-                                    yp1Var = null;
-                                }
-                                yw1Var = (yw1) yp1Var;
-                                if (yw1Var != null) {
-                                    str3 = (String) map.get(q42.c);
-                                    if (str3 != null) {
-                                        Locale locale8 = Locale.US;
-                                        locale8.getClass();
-                                        String upperCase8 = str3.toUpperCase(locale8);
-                                        upperCase8.getClass();
-                                        yp1Var2 = ng1.valueOf(upperCase8);
-                                        if (yp1Var2 instanceof yp1) {
-                                            yp1Var2 = null;
-                                        }
-                                        ng1Var = (ng1) yp1Var2;
-                                        if (ng1Var == null) {
-                                            ng1Var = vgVarTt.g[yw1Var.ordinal()].d;
-                                            if (ng1Var != ng1.jj) {
-                                                ng1Var2 = ng1Var;
+                                        StringBuilder sb = new StringBuilder(string.length());
+                                        int length = string.length();
+                                        for (int i6 = 0; i6 < length; i6++) {
+                                            char cCharAt2 = string.charAt(i6);
+                                            if (1632 > cCharAt2 || cCharAt2 >= 1642) {
+                                                if (1776 <= cCharAt2 && cCharAt2 < 1786) {
+                                                    i = cCharAt2 - 1728;
+                                                }
+                                                sb.append(cCharAt2);
                                             } else {
-                                                ng1Var2 = null;
+                                                i = cCharAt2 - 1584;
+                                            }
+                                            cCharAt2 = (char) i;
+                                            sb.append(cCharAt2);
+                                        }
+                                        string = sb.toString();
+                                    }
+                                }
+                                m11 m11VarD = c.d(string);
+                                if (m11VarD != null) {
+                                    dvVar = new ev(Integer.parseInt((String) ((l11) m11VarD.a()).get(1)));
+                                } else {
+                                    m11 m11VarD2 = b.d(string);
+                                    if (m11VarD2 != null) {
+                                        String string2 = e02.K((String) ((l11) m11VarD2.a()).get(3)).toString();
+                                        if (b(string2)) {
+                                            dvVar = new dv(Integer.valueOf(Integer.parseInt((String) ((l11) m11VarD2.a()).get(1))), yq0.a(((l11) m11VarD2.a()).get(2), "."), string2);
+                                        } else {
+                                            dvVar = null;
+                                        }
+                                    } else if (b(string)) {
+                                        dvVar = new dv(null, false, string);
+                                    } else {
+                                        dvVar = null;
+                                    }
+                                }
+                                yg1 yg1Var = dvVar != null ? new yg1(bvVar3, dvVar) : null;
+                                if (yg1Var != null) {
+                                    arrayList3.add(yg1Var);
+                                }
+                            }
+                        }
+                        if (!arrayList3.isEmpty()) {
+                            int size3 = arrayList3.size();
+                            int i7 = 0;
+                            while (i7 < size3) {
+                                Object obj4 = arrayList3.get(i7);
+                                i7++;
+                                fv fvVar = (fv) ((yg1) obj4).d;
+                                if (fvVar instanceof dv) {
+                                    dv dvVar2 = (dv) fvVar;
+                                    if (dvVar2.a != null && dvVar2.b) {
+                                        ArrayList arrayList4 = new ArrayList();
+                                        int size4 = arrayList3.size();
+                                        int i8 = 0;
+                                        while (i8 < size4) {
+                                            Object obj5 = arrayList3.get(i8);
+                                            i8++;
+                                            yg1 yg1Var2 = (yg1) obj5;
+                                            bv bvVar4 = (bv) yg1Var2.c;
+                                            Integer numA = ((fv) yg1Var2.d).a();
+                                            yg1 yg1Var3 = numA != null ? new yg1(Integer.valueOf(numA.intValue()), Double.valueOf(a(bvVar4.b))) : null;
+                                            if (yg1Var3 != null) {
+                                                arrayList4.add(yg1Var3);
+                                            }
+                                        }
+                                        Iterator it4 = arrayList4.iterator();
+                                        if (it4.hasNext()) {
+                                            next = it4.next();
+                                            if (it4.hasNext()) {
+                                                int iIntValue = ((Number) ((yg1) next).c).intValue();
+                                                do {
+                                                    Object next3 = it4.next();
+                                                    int iIntValue2 = ((Number) ((yg1) next3).c).intValue();
+                                                    if (iIntValue > iIntValue2) {
+                                                        next = next3;
+                                                        iIntValue = iIntValue2;
+                                                    }
+                                                } while (it4.hasNext());
                                             }
                                         } else {
-                                            ng1Var2 = ng1Var;
+                                            next = null;
                                         }
-                                    } else {
-                                        ng1Var = vgVarTt.g[yw1Var.ordinal()].d;
-                                        if (ng1Var != ng1.jj) {
-                                            ng1Var2 = ng1Var;
+                                        yg1 yg1Var4 = (yg1) next;
+                                        Iterator it5 = arrayList4.iterator();
+                                        if (it5.hasNext()) {
+                                            next2 = it5.next();
+                                            if (it5.hasNext()) {
+                                                int iIntValue3 = ((Number) ((yg1) next2).c).intValue();
+                                                do {
+                                                    Object next4 = it5.next();
+                                                    int iIntValue4 = ((Number) ((yg1) next4).c).intValue();
+                                                    if (iIntValue3 < iIntValue4) {
+                                                        next2 = next4;
+                                                        iIntValue3 = iIntValue4;
+                                                    }
+                                                } while (it5.hasNext());
+                                            }
                                         } else {
-                                            ng1Var2 = null;
+                                            next2 = null;
                                         }
+                                        yg1 yg1Var5 = (yg1) next2;
+                                        if (yg1Var4 == null || yg1Var5 == null || ((Number) yg1Var4.c).intValue() == ((Number) yg1Var5.c).intValue() ? z : ((Number) yg1Var5.d).doubleValue() <= ((Number) yg1Var4.d).doubleValue()) {
+                                            Iterator it6 = arrayList2.iterator();
+                                            if (!it6.hasNext()) {
+                                                m40.kk();
+                                                break;
+                                            }
+                                            Object next5 = it6.next();
+                                            if (it6.hasNext()) {
+                                                double dA5 = a(((bv) next5).b);
+                                                do {
+                                                    Object next6 = it6.next();
+                                                    double dA6 = a(((bv) next6).b);
+                                                    if (Double.compare(dA5, dA6) > 0) {
+                                                        next5 = next6;
+                                                        dA5 = dA6;
+                                                    }
+                                                } while (it6.hasNext());
+                                            }
+                                            bvVar = (bv) next5;
+                                        } else {
+                                            Iterator it7 = arrayList2.iterator();
+                                            if (!it7.hasNext()) {
+                                                m40.kk();
+                                                return null;
+                                            }
+                                            Object next7 = it7.next();
+                                            if (it7.hasNext()) {
+                                                double dA7 = a(((bv) next7).b);
+                                                do {
+                                                    Object next8 = it7.next();
+                                                    double dA8 = a(((bv) next8).b);
+                                                    if (Double.compare(dA7, dA8) < 0) {
+                                                        next7 = next8;
+                                                        dA7 = dA8;
+                                                    }
+                                                } while (it7.hasNext());
+                                            }
+                                            bvVar = (bv) next7;
+                                        }
+                                        int size5 = arrayList3.size();
+                                        while (true) {
+                                            if (i2 >= size5) {
+                                                obj = null;
+                                                break;
+                                            }
+                                            obj = arrayList3.get(i2);
+                                            i2++;
+                                            yg1 yg1Var6 = (yg1) obj;
+                                            bv bvVar5 = (bv) yg1Var6.c;
+                                            fv fvVar2 = (fv) yg1Var6.d;
+                                            if (bvVar5.b.equals(bvVar.b) && (fvVar2 instanceof dv)) {
+                                                break;
+                                            }
+                                        }
+                                        yg1 yg1Var7 = (yg1) obj;
+                                        fv fvVar3 = yg1Var7 != null ? (fv) yg1Var7.d : null;
+                                        dv dvVar3 = fvVar3 instanceof dv ? (dv) fvVar3 : null;
+                                        if (dvVar3 == null) {
+                                            break;
+                                        }
+                                        return new cv(dvVar3.b, dvVar3.c);
                                     }
-                                    qo1 qo1Var5 = dh.a;
-                                    String strXx5 = dh.xx(yw1Var);
-                                    ArrayList arrayListB7 = b(vgVarTt, dh.a(vgVarTt, yw1Var, nv1VarA, vgVarTt.c()));
-                                    ArrayList arrayListB8 = b(vgVarTt, dh.a(vgVarTt, yw1Var, nv1Var, vgVarTt.c()));
-                                    if (ng1Var2 == ng1.ii) {
-                                        iB2 = 0;
-                                    } else {
-                                        iB2 = dh.b2(vgVarTt, yw1Var, nv1VarA);
-                                    }
-                                    y22Var = new y22(strXx5, ng1Var2, arrayListB7, arrayListB8, iB2);
                                 }
                             }
-                        }
-                    } else {
-                        Locale locale9 = Locale.US;
-                        locale9.getClass();
-                        String upperCase9 = strH.toUpperCase(locale9);
-                        upperCase9.getClass();
-                        yp1Var = yw1.valueOf(upperCase9);
-                        if (yp1Var instanceof yp1) {
-                            yp1Var = null;
-                        }
-                        yw1Var = (yw1) yp1Var;
-                        if (yw1Var != null) {
-                            str3 = (String) map.get(q42.c);
-                            if (str3 != null) {
-                                Locale locale10 = Locale.US;
-                                locale10.getClass();
-                                String upperCase10 = str3.toUpperCase(locale10);
-                                upperCase10.getClass();
-                                yp1Var2 = ng1.valueOf(upperCase10);
-                                if (yp1Var2 instanceof yp1) {
-                                    yp1Var2 = null;
-                                }
-                                ng1Var = (ng1) yp1Var2;
-                                if (ng1Var == null) {
-                                    ng1Var = vgVarTt.g[yw1Var.ordinal()].d;
-                                    if (ng1Var != ng1.jj) {
-                                        ng1Var2 = ng1Var;
-                                    } else {
-                                        ng1Var2 = null;
-                                    }
-                                } else {
-                                    ng1Var2 = ng1Var;
-                                }
-                            } else {
-                                ng1Var = vgVarTt.g[yw1Var.ordinal()].d;
-                                if (ng1Var != ng1.jj) {
-                                    ng1Var2 = ng1Var;
-                                } else {
-                                    ng1Var2 = null;
-                                }
-                            }
-                            qo1 qo1Var6 = dh.a;
-                            String strXx6 = dh.xx(yw1Var);
-                            ArrayList arrayListB9 = b(vgVarTt, dh.a(vgVarTt, yw1Var, nv1VarA, vgVarTt.c()));
-                            ArrayList arrayListB10 = b(vgVarTt, dh.a(vgVarTt, yw1Var, nv1Var, vgVarTt.c()));
-                            if (ng1Var2 == ng1.ii) {
-                                iB2 = 0;
-                            } else {
-                                iB2 = dh.b2(vgVarTt, yw1Var, nv1VarA);
-                            }
-                            y22Var = new y22(strXx6, ng1Var2, arrayListB9, arrayListB10, iB2);
                         }
                     }
                 }
             }
-        }
-        return new x32(il0Var2, numValueOf, zQq, y22Var, a41Var);
-    }
-
-    public static ArrayList b(vg vgVar, long j) {
-        qo1 qo1Var = dh.a;
-        List<yw1> listI = ny.I(dh.c0(j), new ul(vgVar, (byte) 4));
-        ArrayList arrayList = new ArrayList(py.no(listI, 10));
-        for (yw1 yw1Var : listI) {
-            ng1 ng1Var = vgVar.kk(yw1Var).d;
-            qo1 qo1Var2 = dh.a;
-            String strXx = dh.xx(yw1Var);
-            int i = ng1Var == null ? -1 : mg1.a[ng1Var.ordinal()];
-            String str = "";
-            if (i != -1 && i != 1) {
-                if (i != 2) {
-                    ng1Var.getClass();
-                    int iOrdinal = ng1Var.ordinal();
-                    if (iOrdinal == 1) {
-                        str = "♘";
-                    } else if (iOrdinal == 2) {
-                        str = "♗";
-                    } else if (iOrdinal == 3) {
-                        str = "♖";
-                    } else if (iOrdinal == 4) {
-                        str = "♕";
-                    } else if (iOrdinal == 5) {
-                        str = "♔";
-                    }
-                } else {
-                    str = "♙";
-                }
-            }
-            arrayList.add(str.concat(strXx));
-        }
-        return arrayList;
-    }
-
-    public static j40 c(String str, bk1 bk1Var, zd zdVar) {
-        Object yp1Var;
-        int i;
-        Integer num = bk1Var.e;
-        if (num != null && num.intValue() > 0) {
-            return new h00(num.intValue(), zdVar);
-        }
-        if (str != null) {
-            try {
-                yp1Var = rm1.e1(str, bk1Var.c);
-            } catch (Throwable th) {
-                yp1Var = new yp1(th);
-            }
-            if (yp1Var instanceof yp1) {
-                yp1Var = null;
-            }
-            cz1 cz1Var = (cz1) yp1Var;
-            if (cz1Var != null && (i = cz1Var.b) >= 1) {
-                return new i00(i, zdVar);
-            }
+            m40.kk();
             return null;
         }
         return null;
     }
 
-    /* JADX WARN: Code duplicated, block: B:16:0x0060  */
-    /* JADX WARN: Code duplicated, block: B:69:0x012c  */
-    /* JADX WARN: Code duplicated, block: B:75:0x013d  */
-    /* JADX WARN: Code duplicated, block: B:76:0x013f A[ADDED_TO_REGION] */
-    /* JADX WARN: Code duplicated, block: B:86:0x011b A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    public static w32 d(b42 b42Var, String str, String str2, String str3, k3 k3Var) {
-        int iA;
-        zv zvVarIi;
-        Object yp1Var;
-        cz1 cz1Var;
+    /* JADX WARN: Code duplicated, block: B:49:0x011c  */
+    /* JADX WARN: Code duplicated, block: B:50:0x011e  */
+    /* JADX WARN: Code duplicated, block: B:51:0x0120  */
+    /* JADX WARN: Code duplicated, block: B:52:0x0122  */
+    public static Character d(cv cvVar, String str) {
+        char[] cArr;
+        Character ch;
+        char cCharAt;
         int i;
-        int i2;
-        b42Var.getClass();
-        c42 c42Var = b42Var.a;
-        str.getClass();
-        str2.getClass();
-        str3.getClass();
-        k3Var.getClass();
-        fs1 fs1Var = k3Var.jj;
-        fs1 fs1Var2 = k3Var.ii;
-        List list = k3Var.h;
-        String string = my1.M(str2).toString();
-        Locale locale = Locale.US;
-        String strQq = in0.qq(locale, string, locale);
-        String lowerCase = my1.M(k3Var.g).toString().toLowerCase(locale);
-        lowerCase.getClass();
-        j40 i00Var = null;
-        if (lowerCase.length() <= 0 || lowerCase.equals(strQq)) {
-            lowerCase = null;
-        }
-        if (fs1Var2 == null || fs1Var == null || fs1Var2.b() || fs1Var.b()) {
-            iA = 0;
-        } else {
-            iA = fs1Var.a() + fs1Var2.a();
-            if (iA < 0) {
-                iA = 0;
+        cvVar.getClass();
+        boolean z = cvVar.a;
+        List listX = e02.x(e02.C(str, ' ', str), new char[]{'/'}, 0, 6);
+        char c2 = '1';
+        if (listX.size() == 8) {
+            cArr = new char[64];
+            for (int i2 = 0; i2 < 64; i2++) {
+                cArr[i2] = '.';
             }
-        }
-        x32 x32VarA = a(iA, null, str, strQq);
-        if (c42Var.d == y32.ii) {
-            o11 o11VarC2 = jq0.b(k3Var.b, "brilliant") ? d41.c2(str, ny.y(oy.a2(str2), list)) : null;
-            zv zvVarIi2 = lowerCase != null ? f92.ii(str, oy.a2(lowerCase), cu0.jj, 6) : null;
-            zv zvVarIi3 = f92.ii(str3, list, cu0.ii, 6);
-            if (o11VarC2 != null) {
-                if (o11VarC2.a <= o11VarC2.b) {
-                    o11VarC2 = null;
+            Iterator it = listX.iterator();
+            int i3 = 0;
+            loop1: while (true) {
+                if (!it.hasNext()) {
+                    ch = null;
+                    break;
                 }
-                if (o11VarC2 != null) {
-                    i00Var = new k00(o11VarC2.a, o11VarC2.b);
-                }
-            }
-            return new w32(zvVarIi3, zvVarIi2, i00Var, x32VarA);
-        }
-        boolean z = a.contains(c42Var) || c42Var == c42.B0;
-        if (z) {
-            zvVarIi = lowerCase != null ? f92.ii(str, oy.a2(lowerCase), cu0.f, 6) : null;
-        } else {
-            zvVarIi = f92.ii(str3, list, cu0.c, 6);
-        }
-        zv zvVarIi4 = (z || lowerCase == null) ? null : f92.ii(str, oy.a2(lowerCase), cu0.jj, 6);
-        if (z) {
-            if (fs1Var2 != null && fs1Var2.b()) {
-                double d = fs1Var2.b;
-                if (d > 0.0d) {
-                    i00Var = new h00((int) d, zd.c);
-                } else if (fs1Var2 != null) {
-                    i00Var = new l00(i2);
-                }
-            } else if (fs1Var2 != null && fs1Var != null && !fs1Var2.b() && !fs1Var.b() && (i2 = (int) (fs1Var2.b + fs1Var.b)) >= 100) {
-                i00Var = new l00(i2);
-            }
-        } else if (fs1Var == null || !fs1Var.b()) {
-            try {
-                yp1Var = rm1.e1(str3, list);
-            } catch (Throwable th) {
-                yp1Var = new yp1(th);
-            }
-            if (yp1Var instanceof yp1) {
-                yp1Var = null;
-            }
-            cz1Var = (cz1) yp1Var;
-            if (cz1Var == null && (i = cz1Var.b) >= 1) {
-                i00Var = new i00(i, zd.d);
-            } else if (fs1Var2 != null) {
-                i00Var = new l00(i2);
-            }
-        } else {
-            double d2 = fs1Var.b;
-            if (d2 > 0.0d) {
-                i00Var = new h00((int) d2, zd.d);
-            } else {
-                yp1Var = rm1.e1(str3, list);
-                if (yp1Var instanceof yp1) {
-                    yp1Var = null;
-                }
-                cz1Var = (cz1) yp1Var;
-                if (cz1Var == null) {
-                    if (fs1Var2 != null) {
-                        i00Var = new l00(i2);
+                int i4 = i3 + 1;
+                String str2 = (String) it.next();
+                int length = str2.length();
+                int i5 = 0;
+                int i6 = 0;
+                ch = null;
+                while (true) {
+                    if (i6 < length) {
+                        char cCharAt2 = str2.charAt(i6);
+                        char c3 = c2;
+                        if (c2 <= cCharAt2 && cCharAt2 < '9') {
+                            i5 = (cCharAt2 - '0') + i5;
+                        } else if (i5 <= 7) {
+                            cArr[(i3 << 3) + i5] = cCharAt2;
+                            i5++;
+                        }
+                        i6++;
+                        c2 = c3;
+                    } else {
+                        char c4 = c2;
+                        if (i5 == 8) {
+                            i3 = i4;
+                            c2 = c4;
+                        }
                     }
-                } else if (fs1Var2 != null) {
-                    i00Var = new l00(i2);
+                    cArr = null;
+                    break loop1;
                 }
             }
         }
-        return new w32(zvVarIi, zvVarIi4, i00Var, x32VarA);
+        ch = null;
+        cArr = null;
+        if (cArr != null) {
+            String strN = e02.N(cvVar.b, '+', '#', '!', '?');
+            int iCharAt = z ? 0 : 7;
+            m11 m11VarD = e.d(strN);
+            char lowerCase = 'K';
+            if (m11VarD != null) {
+                i = ((CharSequence) ((l11) m11VarD.a()).get(2)).length() == 0 ? 6 : 2;
+            } else {
+                m11 m11VarD2 = d.d(strN);
+                if (m11VarD2 != null) {
+                    String str3 = (String) ((l11) m11VarD2.a()).get(5);
+                    int iCharAt2 = str3.charAt(0) - 'a';
+                    iCharAt = str3.charAt(1) - '1';
+                    String str4 = (String) ((l11) m11VarD2.a()).get(6);
+                    String str5 = (String) ((l11) m11VarD2.a()).get(1);
+                    if (str4.length() > 0) {
+                        cCharAt = str4.charAt(0);
+                        switch (cCharAt) {
+                            case 9812:
+                            case 9818:
+                                break;
+                            case 9813:
+                            case 9819:
+                                lowerCase = 'Q';
+                                break;
+                            case 9814:
+                            case 9820:
+                                lowerCase = 'R';
+                                break;
+                            case 9815:
+                            case 9821:
+                                lowerCase = 'B';
+                                break;
+                            case 9816:
+                            case 9822:
+                                lowerCase = 'N';
+                                break;
+                            case 9817:
+                            default:
+                                lowerCase = cCharAt;
+                                break;
+                        }
+                    } else {
+                        if (str5.length() > 0) {
+                            cCharAt = str5.charAt(0);
+                            switch (cCharAt) {
+                                case 9813:
+                                case 9819:
+                                    lowerCase = 'Q';
+                                    break;
+                                case 9814:
+                                case 9820:
+                                    lowerCase = 'R';
+                                    break;
+                                case 9815:
+                                case 9821:
+                                    lowerCase = 'B';
+                                    break;
+                                case 9816:
+                                case 9822:
+                                    lowerCase = 'N';
+                                    break;
+                            }
+                        } else {
+                            cCharAt = 'P';
+                        }
+                        lowerCase = cCharAt;
+                    }
+                    i = iCharAt2;
+                }
+            }
+            char c5 = cArr[((7 - iCharAt) << 3) + i];
+            if (!z) {
+                lowerCase = Character.toLowerCase(lowerCase);
+            }
+            if (c5 == lowerCase) {
+                return Character.valueOf(z ? 'b' : 'w');
+            }
+        }
+        return ch;
     }
 
-    public static w32 e(b42 b42Var, String str, hc0 hc0Var, uz1 uz1Var, int i) {
-        int iD3;
-        String str2;
-        zv zvVarIi;
-        bk1 bk1VarA;
-        dk1 dk1Var;
-        dk1 dk1Var2;
-        dk1 dk1Var3;
-        if ((i & 8) != 0) {
-            uz1Var = null;
+    public static Character e(ArrayList arrayList, String str, kt0 kt0Var, boolean z) {
+        cv cvVarC = c(arrayList, kt0Var, z);
+        if (cvVarC != null) {
+            return d(cvVarC, str);
         }
-        str.getClass();
-        bk1 bk1VarA2 = (hc0Var == null || (dk1Var3 = hc0Var.a) == null) ? null : dk1Var3.a(1);
-        bk1 bk1VarA3 = (hc0Var == null || (dk1Var2 = hc0Var.a) == null) ? null : dk1Var2.a(2);
-        sz1 sz1Var = uz1Var instanceof sz1 ? (sz1) uz1Var : null;
-        if (sz1Var == null || !uy1.he(sz1Var.b.b, b42Var.b)) {
-            sz1Var = null;
-        }
-        if (sz1Var != null) {
-            str2 = sz1Var.b.b;
-            iD3 = f92.d3(sz1Var.d);
-        } else {
-            iD3 = 0;
-            str2 = null;
-        }
-        x32 x32VarA = a(iD3, b42Var, str, str2);
-        if (b42Var.a.d != y32.c) {
-            if (bk1VarA2 != null) {
-                zvVarIi = f92.ii(str, bk1VarA2.c, cu0.e, bk1VarA2.e != null ? 64 : 6);
-            } else {
-                zvVarIi = null;
-            }
-            return new w32(zvVarIi, bk1VarA3 != null ? f92.ii(str, bk1VarA3.c, cu0.h, 6) : null, bk1VarA2 != null ? c(str, bk1VarA2, zd.c) : null, x32VarA);
-        }
-        qo1 qo1Var = dh.a;
-        String strYy = dh.yy(str);
-        if (hc0Var == null || (dk1Var = hc0Var.b) == null || (bk1VarA = dk1Var.a(1)) == null) {
-            bk1VarA = null;
-        }
-        return new w32((strYy == null || bk1VarA == null) ? null : f92.ii(strYy, bk1VarA.c, cu0.d, 6), bk1VarA2 != null ? f92.ii(str, bk1VarA2.c, cu0.g, 6) : null, bk1VarA != null ? c(strYy, bk1VarA, zd.d) : null, x32VarA);
+        return null;
     }
 }

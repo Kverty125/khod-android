@@ -1,58 +1,43 @@
 package defpackage;
 
 import com.chess.assistant.play.LibraryActivity;
-import java.util.List;
-import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class os0 extends h12 implements jk0 {
-    public /* synthetic */ Object g;
-    public final /* synthetic */ String h;
-    public final /* synthetic */ String ii;
-    public final /* synthetic */ String jj;
-    public final /* synthetic */ List kk;
-    public final /* synthetic */ LibraryActivity ll;
+public final /* synthetic */ class os0 implements gk0 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ LibraryActivity d;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public os0(String str, String str2, String str3, List list, LibraryActivity libraryActivity, m10 m10Var) {
-        super(2, m10Var);
-        this.h = str;
-        this.ii = str2;
-        this.jj = str3;
-        this.kk = list;
-        this.ll = libraryActivity;
+    public /* synthetic */ os0(LibraryActivity libraryActivity, byte b) {
+        this.c = b;
+        this.d = libraryActivity;
     }
 
-    @Override // defpackage.jk0
-    public final Object g(Object obj, Object obj2) {
-        return ((os0) jj((m10) obj2, (n20) obj)).kk(da2.a);
-    }
-
-    @Override // defpackage.gd
-    public final m10 jj(m10 m10Var, Object obj) {
-        os0 os0Var = new os0(this.h, this.ii, this.jj, this.kk, this.ll, m10Var);
-        os0Var.g = obj;
-        return os0Var;
-    }
-
-    @Override // defpackage.gd
-    public final Object kk(Object obj) throws Throwable {
-        Object yp1Var;
-        iq0.d2(obj);
-        String str = this.h;
-        String str2 = this.ii;
-        String str3 = this.jj;
-        List list = this.kk;
-        LibraryActivity libraryActivity = this.ll;
-        try {
-            Map map = fm0.a;
-            ul0 ul0VarC = fm0.c(str, str2, false, str3);
-            int i = LibraryActivity.f3;
-            yp1Var = uq1.r(ul0VarC, list, libraryActivity.a0());
-        } catch (Throwable th) {
-            yp1Var = new yp1(th);
-        }
-        return new zp1(yp1Var);
+    /* JADX WARN: Code duplicated, block: B:33:0x01a2  */
+    /* JADX WARN: Code duplicated, block: B:34:0x01a5  */
+    /* JADX WARN: Code duplicated, block: B:36:0x01a8  */
+    /*  JADX ERROR: JadxRuntimeException in pass: IfRegionVisitor
+        jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r10v5 java.lang.Object, still in use, count: 2, list:
+          (r10v5 java.lang.Object) from 0x019e: PHI (r10 I:??) = (r10v2 java.lang.Object), (r10v5 java.lang.Object) binds: [B:30:0x019d, B:75:0x019e] A[DONT_GENERATE, DONT_INLINE]
+          (r10v5 java.lang.Object) from 0x0192: CHECK_CAST (ui1) (r10v5 java.lang.Object)
+            at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
+            at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
+            at jadx.core.utils.InsnRemover.unbindInsn(InsnRemover.java:93)
+            at jadx.core.dex.visitors.regions.TernaryMod.makeTernaryInsn(TernaryMod.java:132)
+            at jadx.core.dex.visitors.regions.TernaryMod.processRegion(TernaryMod.java:67)
+            at jadx.core.dex.visitors.regions.TernaryMod.enterRegion(TernaryMod.java:50)
+            at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverseInternal(DepthRegionTraversal.java:96)
+            at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverse(DepthRegionTraversal.java:27)
+            at jadx.core.dex.visitors.regions.TernaryMod.process(TernaryMod.java:36)
+            at jadx.core.dex.visitors.regions.IfRegionVisitor.process(IfRegionVisitor.java:44)
+            at jadx.core.dex.visitors.regions.IfRegionVisitor.visit(IfRegionVisitor.java:30)
+        */
+    @Override // defpackage.gk0
+    public final java.lang.Object a() {
+        /*
+            Method dump skipped, instruction units count: 676
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.os0.a():java.lang.Object");
     }
 }

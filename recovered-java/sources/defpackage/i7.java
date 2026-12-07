@@ -4,7 +4,7 @@ import com.chess.assistant.CaptureService;
 import com.chess.assistant.play.FeedbackStudyActivity;
 import java.util.concurrent.ThreadFactory;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final /* synthetic */ class i7 implements ThreadFactory {
     public final /* synthetic */ byte a;
@@ -35,13 +35,13 @@ public final /* synthetic */ class i7 implements ThreadFactory {
                 thread5.setPriority(1);
                 return thread5;
             case 5:
-                boolean z = CaptureService.y5;
+                boolean z = CaptureService.M5;
                 Thread thread6 = new Thread(runnable, "draughts-ponder");
                 thread6.setPriority(1);
                 thread6.setDaemon(true);
                 return thread6;
             case 6:
-                Thread thread7 = new Thread(runnable, in0.nn("calib-par-", j30.c.incrementAndGet()));
+                Thread thread7 = new Thread(runnable, uj0.nn("calib-par-", r30.c.incrementAndGet()));
                 thread7.setDaemon(true);
                 return thread7;
             case 7:
@@ -86,10 +86,14 @@ public final /* synthetic */ class i7 implements ThreadFactory {
                 Thread thread17 = new Thread(runnable, "premium-check");
                 thread17.setDaemon(true);
                 return thread17;
-            default:
+            case 17:
                 Thread thread18 = new Thread(runnable, "profile-report");
                 thread18.setDaemon(true);
                 return thread18;
+            default:
+                Thread thread19 = new Thread(runnable, "stripe-billing");
+                thread19.setDaemon(true);
+                return thread19;
         }
     }
 }

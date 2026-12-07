@@ -1,13 +1,56 @@
 package defpackage;
 
-import java.util.List;
+import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class sv extends aq0 {
-    public final List h;
+public final class sv {
+    public final ArrayList a;
+    public final int b;
+    public final ArrayList c;
 
-    public sv(aw awVar, List list) {
-        this.h = list;
+    public sv(int i, ArrayList arrayList, ArrayList arrayList2) {
+        this.a = arrayList;
+        this.b = i;
+        this.c = arrayList2;
+    }
+
+    public final boolean a() {
+        ArrayList arrayList = this.a;
+        if (!arrayList.isEmpty()) {
+            int size = arrayList.size();
+            int i = 0;
+            while (i < size) {
+                Object obj = arrayList.get(i);
+                i++;
+                if (m02.me((String) obj, "Q")) {
+                    return true;
+                }
+            }
+        }
+        return false;
+    }
+
+    public final int b() {
+        return this.a.size() - this.c.size();
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof sv)) {
+            return false;
+        }
+        sv svVar = (sv) obj;
+        return this.a.equals(svVar.a) && this.b == svVar.b && this.c.equals(svVar.c);
+    }
+
+    public final int hashCode() {
+        return this.c.hashCode() + uj0.d(this.b, this.a.hashCode() * 31, 31);
+    }
+
+    public final String toString() {
+        return "KingAttack(attackers=" + this.a + ", weight=" + this.b + ", defenders=" + this.c + ")";
     }
 }

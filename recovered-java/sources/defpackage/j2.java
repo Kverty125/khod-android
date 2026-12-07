@@ -11,15 +11,15 @@ import java.util.Map;
 import java.util.Set;
 import java.util.regex.Pattern;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class j2 {
-    public static final qo1 a = new qo1("(?<![a-z0-9])([a-h][1-8])(?![a-z0-9])");
-    public static final Set b = bu1.f0("TextViewLastMove", "TextViewStatus", "figuresDashboard", "timerBoard", "message");
-    public static final q12 c = new q12(new i2((byte) 0));
-    public static final q12 d = new q12(new i2((byte) 1));
-    public static final q12 e = new q12(new i2((byte) 2));
-    public static final q12 f = new q12(new i2((byte) 3));
+    public static final gq1 a = new gq1("(?<![a-z0-9])([a-h][1-8])(?![a-z0-9])");
+    public static final Set b = sv1.e1("TextViewLastMove", "TextViewStatus", "figuresDashboard", "timerBoard", "message");
+    public static final o32 c = new o32(new i2((byte) 0));
+    public static final o32 d = new o32(new i2((byte) 1));
+    public static final o32 e = new o32(new i2((byte) 2));
+    public static final o32 f = new o32(new i2((byte) 3));
 
     public static boolean a(String str, ArrayList arrayList) {
         str.getClass();
@@ -31,16 +31,16 @@ public abstract class j2 {
                 Object obj = arrayListIi.get(i);
                 i++;
                 String strE = e(((i3) obj).a);
-                if (my1.in(strE, '#')) {
+                if (e02.an(strE, '#')) {
                     return true;
                 }
                 Collection<String> collection = (List) ((Map) c.a()).get(str);
                 if (collection == null) {
-                    collection = za0.c;
+                    collection = ib0.c;
                 }
                 if (!collection.isEmpty()) {
                     for (String str2 : collection) {
-                        if (str.equals("chessforall") ? jq0.b(str2, strE) : my1.is(strE, str2, false)) {
+                        if (str.equals("chessforall") ? yq0.a(str2, strE) : e02.or(strE, str2, false)) {
                             return true;
                         }
                     }
@@ -63,7 +63,7 @@ public abstract class j2 {
                 while (i < size) {
                     Object obj = arrayList.get(i);
                     i++;
-                    if (jq0.b(((i3) obj).c, "jwtc.android.chess:id/CheckBoxShowPiecesDescriptions")) {
+                    if (yq0.a(((i3) obj).c, "jwtc.android.chess:id/CheckBoxShowPiecesDescriptions")) {
                         return true;
                     }
                 }
@@ -75,23 +75,23 @@ public abstract class j2 {
     public static boolean c(String str, String str2, String str3, Character ch) {
         j1 j1VarH;
         if (str3 != null) {
-            if (ch == null && (j1VarH = h("chessforall", str)) != null && jq0.b(j1VarH.a, str3) && j1VarH.b != null) {
+            if (ch == null && (j1VarH = h("chessforall", str)) != null && yq0.a(j1VarH.a, str3) && j1VarH.b != null) {
                 return true;
             }
-        } else if (ch != null && my1.in("qrbn", ch.charValue()) && jq0.b(f("chessforall", str, str2), ch) && ny.is(bu1.f0("mkisly.chess:id/dialogButtonQueen", "mkisly.chess:id/dialogButtonRook", "mkisly.chess:id/dialogButtonBishop", "mkisly.chess:id/dialogButtonKnight"), str2)) {
+        } else if (ch != null && e02.an("qrbn", ch.charValue()) && yq0.a(f("chessforall", str, str2), ch) && ty.so(sv1.e1("mkisly.chess:id/dialogButtonQueen", "mkisly.chess:id/dialogButtonRook", "mkisly.chess:id/dialogButtonBishop", "mkisly.chess:id/dialogButtonKnight"), str2)) {
             return true;
         }
         return false;
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    public static vs0 d(String str, String str2, ArrayList arrayList) {
+    public static kt0 d(String str, String str2, ArrayList arrayList) {
         str.getClass();
         str2.getClass();
-        if (!str.equals("jeroen") || !ow1.yy("[a-h][1-8][a-h][1-8]", str2)) {
+        if (!str.equals("jeroen") || !fy1.ww("[a-h][1-8][a-h][1-8]", str2)) {
             return null;
         }
-        List listA3 = oy.a3(my1.H(str2, 2), my1.I(str2, 2));
+        List listH3 = uy.h3(e02.F(str2, 2), e02.G(str2, 2));
         ArrayList arrayList2 = new ArrayList();
         int size = arrayList.size();
         int i = 0;
@@ -102,21 +102,21 @@ public abstract class j2 {
             i2++;
             i3 i3Var = (i3) obj;
             String str3 = i3Var.c;
-            vs0 vs0Var = i3Var.b;
-            if (jq0.b(str3, "jwtc.android.chess:id/ButtonConfirmMove")) {
-                if (qt1.h2(new lg0(qo1.c(a, e(i3Var.a)), new i1(objArr == true ? 1 : 0))).equals(listA3) && vs0Var.c() > 0 && vs0Var.b() > 0) {
+            kt0 kt0Var = i3Var.b;
+            if (yq0.a(str3, "jwtc.android.chess:id/ButtonConfirmMove")) {
+                if (hv1.h1(new xg0(gq1.c(a, e(i3Var.a)), new i1(objArr == true ? 1 : 0))).equals(listH3) && kt0Var.c() > 0 && kt0Var.b() > 0) {
                     arrayList2.add(obj);
                 }
             }
         }
-        ArrayList arrayList3 = new ArrayList(py.no(arrayList2, 10));
+        ArrayList arrayList3 = new ArrayList(vy.j1(arrayList2, 10));
         int size2 = arrayList2.size();
         while (i < size2) {
             Object obj2 = arrayList2.get(i);
             i++;
             arrayList3.add(((i3) obj2).b);
         }
-        return (vs0) ny.G(ny.Q(ny.T(arrayList3)));
+        return (kt0) ty.z(ty.K(ty.N(arrayList3)));
     }
 
     public static String e(String str) {
@@ -124,7 +124,7 @@ public abstract class j2 {
         String strNormalize = Normalizer.normalize(str, Normalizer.Form.NFKC);
         strNormalize.getClass();
         Locale locale = Locale.ROOT;
-        String strQq = in0.qq(locale, strNormalize, locale);
+        String strQq = uj0.qq(locale, strNormalize, locale);
         StringBuilder sb = new StringBuilder();
         int length = strQq.length();
         for (int i = 0; i < length; i++) {
@@ -133,7 +133,7 @@ public abstract class j2 {
                 sb.append(cCharAt);
             }
         }
-        String string = my1.M(uy1.an(sb.toString(), "i̇", "i")).toString();
+        String string = e02.K(m02.he(sb.toString(), "i̇", "i")).toString();
         Pattern patternCompile = Pattern.compile("\\s+");
         patternCompile.getClass();
         string.getClass();
@@ -185,14 +185,14 @@ public abstract class j2 {
             for (Object obj : list2) {
                 int i2 = i + 1;
                 if (i < 0) {
-                    oy.go();
+                    uy.j0();
                     throw null;
                 }
                 String str4 = (String) obj;
                 char cCharAt = "kqrbnp".charAt(i);
                 Character chValueOf = Character.valueOf(cCharAt);
-                if (my1.in("qrbn", cCharAt)) {
-                    if (!oy.a3(e(str4), e(goVar.a + " " + str4), e(goVar.b + " " + str4)).contains(strE)) {
+                if (e02.an("qrbn", cCharAt)) {
+                    if (!uy.h3(e(str4), e(goVar.a + " " + str4), e(goVar.b + " " + str4)).contains(strE)) {
                         chValueOf = null;
                     }
                 } else {
@@ -203,9 +203,9 @@ public abstract class j2 {
                 }
                 i = i2;
             }
-            ty.we(arrayList, arrayList2);
+            az.go(arrayList, arrayList2);
         }
-        return (Character) ny.G(ny.Q(ny.T(arrayList)));
+        return (Character) ty.z(ty.K(ty.N(arrayList)));
     }
 
     /* JADX WARN: Code duplicated, block: B:109:0x0313  */
@@ -214,7 +214,7 @@ public abstract class j2 {
     /* JADX WARN: Code duplicated, block: B:185:0x026c A[SYNTHETIC] */
     /* JADX WARN: Code duplicated, block: B:189:0x04a1 A[SYNTHETIC] */
     public static j0 g(int i, String str, ArrayList arrayList) {
-        List listQ;
+        List listK;
         Object next;
         int i2;
         int i3;
@@ -222,7 +222,7 @@ public abstract class j2 {
         go goVar;
         Character ch2;
         List list;
-        qo1 qo1Var;
+        gq1 gq1Var;
         String str2;
         Map map;
         Character ch3;
@@ -232,7 +232,7 @@ public abstract class j2 {
         int i5;
         Character ch5;
         ArrayList arrayList2;
-        nf1 nf1Var;
+        yg1 yg1Var;
         ArrayList arrayList3 = arrayList;
         Character ch6 = 'b';
         Character ch7 = 'w';
@@ -247,49 +247,49 @@ public abstract class j2 {
             j1 j1VarH = h(str, i3Var.a);
             if (j1VarH != null) {
                 String str3 = j1VarH.a;
-                nf1Var = new nf1(j1VarH, new lu(str3.charAt(0) - 'a', str3.charAt(1) - '1', i3Var.b));
+                yg1Var = new yg1(j1VarH, new su(str3.charAt(0) - 'a', str3.charAt(1) - '1', i3Var.b));
             } else {
-                nf1Var = null;
+                yg1Var = null;
             }
-            if (nf1Var != null) {
-                arrayList4.add(nf1Var);
+            if (yg1Var != null) {
+                arrayList4.add(yg1Var);
             }
         }
-        ArrayList arrayList5 = new ArrayList(py.no(arrayList4, 10));
+        ArrayList arrayList5 = new ArrayList(vy.j1(arrayList4, 10));
         int size2 = arrayList4.size();
         int i7 = 0;
         while (i7 < size2) {
             Object obj2 = arrayList4.get(i7);
             i7++;
-            arrayList5.add((lu) ((nf1) obj2).d);
+            arrayList5.add((su) ((yg1) obj2).d);
         }
-        Set setU = ny.U(j40.j2(i, arrayList5));
-        mu muVarNn = j40.nn(ny.Q(setU));
-        if (muVarNn == null) {
+        Set setO = ty.O(yq0.d1(i, arrayList5));
+        tu tuVarMm = yq0.mm(ty.K(setO));
+        if (tuVarMm == null) {
             return null;
         }
-        vs0 vs0Var = muVarNn.a;
-        double dC = ((double) vs0Var.c()) / 8.0d;
+        kt0 kt0Var = tuVarMm.a;
+        double dC = ((double) kt0Var.c()) / 8.0d;
         ArrayList arrayList6 = new ArrayList();
         int size3 = arrayList4.size();
         int i8 = 0;
         while (i8 < size3) {
             Object obj3 = arrayList4.get(i8);
             i8++;
-            lu luVar = (lu) ((nf1) obj3).d;
-            if (muVarNn.b) {
-                i4 = 7 - luVar.a;
-                i5 = luVar.b;
+            su suVar = (su) ((yg1) obj3).d;
+            if (tuVarMm.b) {
+                i4 = 7 - suVar.a;
+                i5 = suVar.b;
             } else {
-                i4 = luVar.a;
-                i5 = 7 - luVar.b;
+                i4 = suVar.a;
+                i5 = 7 - suVar.b;
             }
-            if (setU.contains(luVar)) {
+            if (setO.contains(suVar)) {
                 ch5 = ch7;
                 arrayList2 = arrayList4;
                 double d2 = dC / 4.0d;
-                if (Math.abs(luVar.a() - (((((double) i4) + 0.5d) * dC) + ((double) vs0Var.a))) < d2) {
-                    if (Math.abs(luVar.b() - (((((double) i5) + 0.5d) * dC) + ((double) vs0Var.b))) < d2) {
+                if (Math.abs(suVar.a() - (((((double) i4) + 0.5d) * dC) + ((double) kt0Var.a))) < d2) {
+                    if (Math.abs(suVar.b() - (((((double) i5) + 0.5d) * dC) + ((double) kt0Var.b))) < d2) {
                         arrayList6.add(obj3);
                     }
                 }
@@ -309,7 +309,7 @@ public abstract class j2 {
         while (i9 < size4) {
             Object obj4 = arrayList6.get(i9);
             i9++;
-            String str4 = ((j1) ((nf1) obj4).c).a;
+            String str4 = ((j1) ((yg1) obj4).c).a;
             Object arrayList7 = linkedHashMap.get(str4);
             if (arrayList7 == null) {
                 arrayList7 = new ArrayList();
@@ -326,17 +326,17 @@ public abstract class j2 {
                 if (list2 == null || !list2.isEmpty()) {
                     Iterator it = list2.iterator();
                     while (it.hasNext()) {
-                        if (((j1) ((nf1) it.next()).c).b == null) {
+                        if (((j1) ((yg1) it.next()).c).b == null) {
                             return null;
                         }
                     }
                 }
-                ArrayList arrayList8 = new ArrayList(py.no(list2, 10));
+                ArrayList arrayList8 = new ArrayList(vy.j1(list2, 10));
                 Iterator it2 = list2.iterator();
                 while (it2.hasNext()) {
-                    arrayList8.add(((j1) ((nf1) it2.next()).c).b);
+                    arrayList8.add(((j1) ((yg1) it2.next()).c).b);
                 }
-                if (ny.Q(ny.T(arrayList8)).size() != 1) {
+                if (ty.K(ty.N(arrayList8)).size() != 1) {
                     return null;
                 }
             }
@@ -347,21 +347,21 @@ public abstract class j2 {
         }
         Iterator it3 = linkedHashMap.entrySet().iterator();
         while (it3.hasNext()) {
-            nf1 nf1Var2 = (nf1) ny.i((List) ((Map.Entry) it3.next()).getValue());
-            j1 j1Var = (j1) nf1Var2.c;
-            lu luVar2 = (lu) nf1Var2.d;
-            int i11 = ((7 - luVar2.b) << 3) + luVar2.a;
+            yg1 yg1Var2 = (yg1) ty.or((List) ((Map.Entry) it3.next()).getValue());
+            j1 j1Var = (j1) yg1Var2.c;
+            su suVar2 = (su) yg1Var2.d;
+            int i11 = ((7 - suVar2.b) << 3) + suVar2.a;
             Character ch10 = j1Var.b;
             ch10.getClass();
             cArr[i11] = ch10.charValue();
         }
-        if (!rm1.e0(new String(cArr), linkedHashMap.size())) {
+        if (!qj2.d1(new String(cArr), linkedHashMap.size())) {
             return null;
         }
-        String strO = ny.o(ny.be(new z8(cArr), 8), "/", null, null, new i1((byte) 1), 30);
+        String strAs = ty.as(ty.up(new z8(cArr), 8), "/", null, null, new i1((byte) 1), 30);
         ArrayList arrayListIi = ii(arrayList3);
         boolean zEquals = str.equals("jeroen");
-        qo1 qo1Var2 = a;
+        gq1 gq1Var2 = a;
         if (zEquals) {
             ArrayList arrayList9 = new ArrayList();
             int size5 = arrayListIi.size();
@@ -377,7 +377,7 @@ public abstract class j2 {
                     String str6 = goVar2.g;
                     if (str5.length() > 0) {
                         z = false;
-                        if (my1.is(strE, e(goVar2.f), false)) {
+                        if (e02.or(strE, e(goVar2.f), false)) {
                             ch4 = ch9;
                         }
                         if (ch4 != null) {
@@ -386,14 +386,14 @@ public abstract class j2 {
                     } else {
                         z = false;
                     }
-                    ch4 = (str6.length() <= 0 || !my1.is(strE, e(str6), z)) ? null : ch8;
+                    ch4 = (str6.length() <= 0 || !e02.or(strE, e(str6), z)) ? null : ch8;
                     if (ch4 != null) {
                         arrayList10.add(ch4);
                     }
                 }
-                ty.we(arrayList9, arrayList10);
+                az.go(arrayList9, arrayList10);
             }
-            listQ = ny.Q(ny.T(arrayList9));
+            listK = ty.K(ty.N(arrayList9));
         } else {
             ArrayList arrayList11 = new ArrayList();
             int size6 = arrayListIi.size();
@@ -412,8 +412,8 @@ public abstract class j2 {
                 } while (!strE2.startsWith(e((String) next).concat(": ")));
                 String str7 = (String) next;
                 if (str7 != null) {
-                    String strU = my1.u(e(str7).concat(": "), strE2);
-                    if (qo1Var2.a(strU)) {
+                    String strS = e02.s(e(str7).concat(": "), strE2);
+                    if (gq1Var2.a(strS)) {
                         List list4 = at.b;
                         ArrayList arrayList12 = new ArrayList();
                         Iterator it5 = list4.iterator();
@@ -425,7 +425,7 @@ public abstract class j2 {
                                 int i15 = size6;
                                 int i16 = i14;
                                 Iterator it6 = it5;
-                                if (strU.startsWith(e(goVar3.a + " " + str8).concat(" "))) {
+                                if (strS.startsWith(e(goVar3.a + " " + str8).concat(" "))) {
                                     goVar = goVar3;
                                     ch2 = ch8;
                                 } else {
@@ -433,7 +433,7 @@ public abstract class j2 {
                                     StringBuilder sb = new StringBuilder(goVar3.b);
                                     sb.append(" ");
                                     sb.append(str8);
-                                    ch2 = strU.startsWith(e(sb.toString()).concat(" ")) ? ch9 : null;
+                                    ch2 = strS.startsWith(e(sb.toString()).concat(" ")) ? ch9 : null;
                                 }
                                 if (ch2 != null) {
                                     arrayList13.add(ch2);
@@ -443,11 +443,11 @@ public abstract class j2 {
                                 it5 = it6;
                                 goVar3 = goVar;
                             }
-                            ty.we(arrayList12, arrayList13);
+                            az.go(arrayList12, arrayList13);
                         }
                         i2 = size6;
                         i3 = i14;
-                        ch = (Character) ny.G(ny.Q(ny.T(arrayList12)));
+                        ch = (Character) ty.z(ty.K(ty.N(arrayList12)));
                     } else {
                         i2 = size6;
                         i3 = i14;
@@ -464,7 +464,7 @@ public abstract class j2 {
                 size6 = i2;
                 i13 = i3;
             }
-            listQ = ny.Q(ny.T(arrayList11));
+            listK = ty.K(ty.N(arrayList11));
         }
         ArrayList arrayList14 = new ArrayList();
         int size7 = arrayList3.size();
@@ -475,14 +475,14 @@ public abstract class j2 {
             i3 i3Var2 = (i3) obj7;
             String str9 = i3Var2.a;
             str9.getClass();
-            String strG = my1.G(str9, ". ");
-            String strE3 = e(my1.E(strG, (char) 12290, strG));
-            u01 u01Var = (u01) qt1.h0(qo1.c(qo1Var2, strE3));
-            j1 j1Var2 = (u01Var == null || (map = (Map) ((Map) f.a()).get(str)) == null || (ch3 = (Character) map.get(my1.w(strE3, u01Var.b()).toString())) == null) ? null : new j1(ch3, (String) ((t01) u01Var.a()).get(1));
+            String strE3 = e02.E(str9, ". ");
+            String strE4 = e(e02.C(strE3, (char) 12290, strE3));
+            m11 m11Var = (m11) hv1.g3(gq1.c(gq1Var2, strE4));
+            j1 j1Var2 = (m11Var == null || (map = (Map) ((Map) f.a()).get(str)) == null || (ch3 = (Character) map.get(e02.u(strE4, m11Var.b()).toString())) == null) ? null : new j1(ch3, (String) ((l11) m11Var.a()).get(1));
             if (j1Var2 != null) {
                 if (arrayList6.isEmpty()) {
-                    list = listQ;
-                    qo1Var = qo1Var2;
+                    list = listK;
+                    gq1Var = gq1Var2;
                     j1Var2 = null;
                     break;
                 }
@@ -490,43 +490,43 @@ public abstract class j2 {
                 int i18 = 0;
                 while (true) {
                     if (i18 >= size8) {
-                        list = listQ;
-                        qo1Var = qo1Var2;
+                        list = listK;
+                        gq1Var = gq1Var2;
                         j1Var2 = null;
                         break;
                     }
                     Object obj8 = arrayList6.get(i18);
                     i18++;
-                    nf1 nf1Var3 = (nf1) obj8;
-                    j1 j1Var3 = (j1) nf1Var3.c;
-                    lu luVar3 = (lu) nf1Var3.d;
-                    list = listQ;
-                    qo1Var = qo1Var2;
-                    if (jq0.b(j1Var3.a, j1Var2.a) && jq0.b(j1Var3.b, j1Var2.b) && luVar3.c.equals(i3Var2.b)) {
+                    yg1 yg1Var3 = (yg1) obj8;
+                    j1 j1Var3 = (j1) yg1Var3.c;
+                    su suVar3 = (su) yg1Var3.d;
+                    list = listK;
+                    gq1Var = gq1Var2;
+                    if (yq0.a(j1Var3.a, j1Var2.a) && yq0.a(j1Var3.b, j1Var2.b) && suVar3.c.equals(i3Var2.b)) {
                         break;
                     }
-                    listQ = list;
-                    qo1Var2 = qo1Var;
+                    listK = list;
+                    gq1Var2 = gq1Var;
                 }
                 str2 = j1Var2 != null ? j1Var2.a : null;
                 if (str2 != null) {
                     arrayList14.add(str2);
                 }
-                listQ = list;
+                listK = list;
                 arrayList3 = arrayList;
-                qo1Var2 = qo1Var;
+                gq1Var2 = gq1Var;
             } else {
-                list = listQ;
-                qo1Var = qo1Var2;
+                list = listK;
+                gq1Var = gq1Var2;
             }
             if (str2 != null) {
                 arrayList14.add(str2);
             }
-            listQ = list;
+            listK = list;
             arrayList3 = arrayList;
-            qo1Var2 = qo1Var;
+            gq1Var2 = gq1Var;
         }
-        return new j0(strO, muVarNn, (Character) ny.G(listQ), a(str, arrayListIi), (String) ny.G(ny.Q(ny.T(arrayList14))));
+        return new j0(strAs, tuVarMm, (Character) ty.z(listK), a(str, arrayListIi), (String) ty.z(ty.K(ty.N(arrayList14))));
     }
 
     public static j1 h(String str, String str2) {
@@ -535,13 +535,13 @@ public abstract class j2 {
         if (!jj(str)) {
             return null;
         }
-        String strG = my1.G(str2, ". ");
-        String strE = e(my1.E(strG, (char) 12290, strG));
-        u01 u01Var = (u01) qt1.h0(qo1.c(a, strE));
-        if (u01Var == null) {
+        String strE = e02.E(str2, ". ");
+        String strE2 = e(e02.C(strE, (char) 12290, strE));
+        m11 m11Var = (m11) hv1.g3(gq1.c(a, strE2));
+        if (m11Var == null) {
             return null;
         }
-        return new j1((Character) (str.equals("jeroen") ? (Map) d.a() : (Map) e.a()).get(my1.w(strE, u01Var.b()).toString()), (String) ((t01) u01Var.a()).get(1));
+        return new j1((Character) (str.equals("jeroen") ? (Map) d.a() : (Map) e.a()).get(e02.u(strE2, m11Var.b()).toString()), (String) ((l11) m11Var.a()).get(1));
     }
 
     public static ArrayList ii(ArrayList arrayList) {
@@ -552,7 +552,7 @@ public abstract class j2 {
             Object obj = arrayList.get(i);
             i++;
             String str = ((i3) obj).c;
-            if (ny.is(b, str != null ? my1.D(str, '/', str) : null)) {
+            if (ty.so(b, str != null ? e02.B(str, '/', str) : null)) {
                 arrayList2.add(obj);
             }
         }

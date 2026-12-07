@@ -1,35 +1,47 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import com.aero.khod.R;
+import com.chess.assistant.MainActivity;
+import java.util.LinkedHashMap;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class vo0 {
-    public final String a;
-    public final Boolean b;
+public final /* synthetic */ class vo0 implements rk0 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ bp0 d;
 
-    public vo0(String str, Boolean bool) {
-        this.a = str;
-        this.b = bool;
+    public /* synthetic */ vo0(bp0 bp0Var, byte b) {
+        this.c = b;
+        this.d = bp0Var;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // defpackage.rk0
+    public final Object h(Object obj) {
+        byte b = this.c;
+        zb2 zb2Var = zb2.a;
+        bp0 bp0Var = this.d;
+        switch (b) {
+            case 0:
+                qz0 qz0Var = bp0Var.c;
+                int iIntValue = ((Integer) obj).intValue();
+                if ((iIntValue == 1) != qz0Var.c()) {
+                    boolean z = iIntValue == 1;
+                    MainActivity mainActivity = qz0Var.a;
+                    LinkedHashMap linkedHashMap = MainActivity.J;
+                    mainActivity.g1().uu.ll(z ? R.id.btnGameDraughts : R.id.btnGameChess, true);
+                    bp0Var.e.post(new wo0(bp0Var, (byte) 1));
+                }
+                break;
+            default:
+                boolean zBooleanValue = ((Boolean) obj).booleanValue();
+                qz0 qz0Var2 = bp0Var.c;
+                if (zBooleanValue != qz0Var2.b()) {
+                    MainActivity mainActivity2 = qz0Var2.a;
+                    LinkedHashMap linkedHashMap2 = MainActivity.J;
+                    ho1.c0(mainActivity2);
+                }
+                break;
         }
-        if (!(obj instanceof vo0)) {
-            return false;
-        }
-        vo0 vo0Var = (vo0) obj;
-        return jq0.b(this.a, vo0Var.a) && jq0.b(this.b, vo0Var.b);
-    }
-
-    public final int hashCode() {
-        String str = this.a;
-        int iHashCode = (str == null ? 0 : str.hashCode()) * 31;
-        Boolean bool = this.b;
-        return iHashCode + (bool != null ? bool.hashCode() : 0);
-    }
-
-    public final String toString() {
-        return "MenuSelection(rules=" + this.a + ", capturesOptional=" + this.b + ")";
+        return zb2Var;
     }
 }

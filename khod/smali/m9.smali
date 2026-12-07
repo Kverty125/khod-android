@@ -1,20 +1,20 @@
 .class public final Lm9;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
 .field public final a:Landroid/content/Context;
 
-.field public final b:Luj0;
+.field public final b:Lgk0;
 
-.field public final c:Luj0;
+.field public final c:Lgk0;
 
-.field public final d:Luj0;
+.field public final d:Lgk0;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Luj0;Luj0;Luj0;)V
+.method public constructor <init>(Landroid/content/Context;Lgk0;Lgk0;Lgk0;)V
     .locals 0
 
     .line 1
@@ -32,15 +32,15 @@
 
     .line 8
     .line 9
-    iput-object p2, p0, Lm9;->b:Luj0;
+    iput-object p2, p0, Lm9;->b:Lgk0;
 
     .line 10
     .line 11
-    iput-object p3, p0, Lm9;->c:Luj0;
+    iput-object p3, p0, Lm9;->c:Lgk0;
 
     .line 12
     .line 13
-    iput-object p4, p0, Lm9;->d:Luj0;
+    iput-object p4, p0, Lm9;->d:Lgk0;
 
     .line 14
     .line 15

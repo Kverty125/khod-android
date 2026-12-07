@@ -1,32 +1,48 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class r62 extends es1 implements Runnable {
-    public final short g;
+public final class r62 {
+    public final String a;
+    public final String b;
+    public final z52 c;
+    public final String d;
 
-    /* JADX WARN: Illegal instructions before constructor call */
-    /* JADX WARN: Type inference failed for: r2v1, types: [int, short] */
-    public r62(long j, n10 n10Var) {
-        e20 e20Var = n10Var.d;
-        e20Var.getClass();
-        super(n10Var, e20Var);
-        this.g = (int) j;
+    public r62(String str, String str2, z52 z52Var, String str3) {
+        this.a = str;
+        this.b = str2;
+        this.c = z52Var;
+        this.d = str3;
     }
 
-    @Override // defpackage.jj, defpackage.gr0
-    public final String d2() {
-        StringBuilder sb = new StringBuilder(super.d2());
-        sb.append("(timeMillis=");
-        sb.append(this.g);
-        sb.append(')');
-        return sb.toString();
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof r62)) {
+            return false;
+        }
+        r62 r62Var = (r62) obj;
+        return yq0.a(this.a, r62Var.a) && yq0.a(this.b, r62Var.b) && this.c == r62Var.c && yq0.a(this.d, r62Var.d);
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        long j = this.g;
-        j40.pp(this.e);
-        tt(new q62("Timed out waiting for " + j + " ms", this));
+    public final int hashCode() {
+        String str = this.a;
+        int iHashCode = (str == null ? 0 : str.hashCode()) * 31;
+        String str2 = this.b;
+        int iHashCode2 = (iHashCode + (str2 == null ? 0 : str2.hashCode())) * 31;
+        z52 z52Var = this.c;
+        int iHashCode3 = (iHashCode2 + (z52Var == null ? 0 : z52Var.hashCode())) * 31;
+        String str3 = this.d;
+        return iHashCode3 + (str3 != null ? str3.hashCode() : 0);
+    }
+
+    public final String toString() {
+        StringBuilder sbSs = uj0.ss("Chance(move=", this.a, ", captureOn=", this.b, ", kind=");
+        sbSs.append(this.c);
+        sbSs.append(", style=");
+        sbSs.append(this.d);
+        sbSs.append(")");
+        return sbSs.toString();
     }
 }

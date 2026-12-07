@@ -1,33 +1,17 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class dj2 implements Runnable {
-    public final b32 c;
+public final class dj2 {
+    public final String a;
+    public final List b;
+    public final List c;
 
-    public dj2() {
-        this.c = null;
-    }
-
-    public void a(Exception exc) {
-        b32 b32Var = this.c;
-        if (b32Var != null) {
-            b32Var.a(exc);
-        }
-    }
-
-    public abstract void b();
-
-    @Override // java.lang.Runnable
-    public final void run() {
-        try {
-            b();
-        } catch (Exception e) {
-            a(e);
-        }
-    }
-
-    public dj2(b32 b32Var) {
-        this.c = b32Var;
+    public dj2(String str, List list, List list2) {
+        this.a = str;
+        this.b = list;
+        this.c = list2;
     }
 }

@@ -1,44 +1,24 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class ye0 implements uj0 {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ ef0 d;
-    public final /* synthetic */ long e;
+public final class ye0 {
+    public static final ye0 c;
+    public static final /* synthetic */ ye0[] d;
 
-    public /* synthetic */ ye0(ef0 ef0Var, long j, byte b) {
-        this.c = b;
-        this.d = ef0Var;
-        this.e = j;
+    static {
+        ye0 ye0Var = new ye0("STRUGGLING", 0);
+        c = ye0Var;
+        d = new ye0[]{ye0Var, new ye0("ALL", 1)};
     }
 
-    @Override // defpackage.uj0
-    public final Object a() {
-        switch (this.c) {
-            case 0:
-                ef0 ef0Var = this.d;
-                long j = this.e;
-                synchronized (ef0Var) {
-                    if (ef0Var.ll == j && !ef0Var.qq) {
-                        df0 df0Var = ef0Var.kk;
-                        if (df0Var == null) {
-                            ef0Var.g = null;
-                            ef0Var.e.g(null, ab0.c);
-                            ef0Var.h.g(null, za0.c);
-                        } else {
-                            ef0Var.e.g(df0Var, ef0Var.nn);
-                            ef0Var.h.g(ef0Var.kk, ef0Var.ii);
-                            df0 df0Var2 = ef0Var.kk;
-                            ef0Var.g = df0Var2 != null ? new cf0(df0Var2.a, df0Var2.b, ef0Var.nn) : null;
-                        }
-                    }
-                }
-                return da2.a;
-            case 1:
-                return Boolean.valueOf(this.d.h(this.e));
-            default:
-                return Boolean.valueOf(this.d.h(this.e));
-        }
+    public static ye0 valueOf(String str) {
+        return (ye0) Enum.valueOf(ye0.class, str);
+    }
+
+    public static ye0[] values() {
+        return (ye0[]) d.clone();
     }
 }

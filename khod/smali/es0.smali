@@ -1,185 +1,126 @@
-.class public final synthetic Les0;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Lfk0;
+.class public final Les0;
+.super Lyq0;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final synthetic c:B
-
-.field public final synthetic d:Lcom/chess/assistant/play/LibraryActivity;
+.field public final f:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/chess/assistant/play/LibraryActivity;B)V
+.method public constructor <init>(I)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Les0;->c:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Les0;->d:Lcom/chess/assistant/play/LibraryActivity;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p1, p0, Les0;->f:I
 
+    .line 5
     .line 6
-    .line 7
-    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 2
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 3
 
     .line 1
-    iget-byte v0, p0, Les0;->c:B
+    const/4 v0, 0x1
 
     .line 2
-    .line 3
-    iget-object p0, p0, Les0;->d:Lcom/chess/assistant/play/LibraryActivity;
+    if-ne p0, p1, :cond_0
 
+    .line 3
     .line 4
+    return v0
+
     .line 5
-    packed-switch v0, :pswitch_data_0
+    :cond_0
+    instance-of v1, p1, Les0;
 
     .line 6
     .line 7
+    const/4 v2, 0x0
+
     .line 8
-    check-cast p1, Ljava/lang/Integer;
+    if-nez v1, :cond_1
 
     .line 9
     .line 10
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+    return v2
 
     .line 11
+    :cond_1
+    check-cast p1, Les0;
+
     .line 12
     .line 13
-    move-result p1
+    iget p0, p0, Les0;->f:I
 
     .line 14
-    if-nez p1, :cond_0
-
     .line 15
-    .line 16
-    const p1, 0x7f1204c8
+    iget p1, p1, Les0;->f:I
 
+    .line 16
     .line 17
+    if-eq p0, p1, :cond_2
+
     .line 18
     .line 19
-    goto :goto_0
+    return v2
 
     .line 20
-    :cond_0
-    const p1, 0x7f120483
+    :cond_2
+    return v0
+.end method
 
-    .line 21
-    .line 22
-    .line 23
-    :goto_0
-    invoke-virtual {p0, p1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+.method public final hashCode()I
+    .locals 0
 
-    .line 24
-    .line 25
-    .line 26
+    .line 1
+    iget p0, p0, Les0;->f:I
+
+    .line 2
+    .line 3
+    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    const-string v0, "GiveUp(streak="
+
+    .line 2
+    .line 3
+    const-string v1, ")"
+
+    .line 4
+    .line 5
+    iget p0, p0, Les0;->f:I
+
+    .line 6
+    .line 7
+    invoke-static {p0, v0, v1}, Lfy1;->kk(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 8
+    .line 9
+    .line 10
     move-result-object p0
 
-    .line 27
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 28
-    .line 29
-    .line 30
+    .line 11
     return-object p0
-
-    .line 31
-    :pswitch_0
-    check-cast p1, Ljava/lang/String;
-
-    .line 32
-    .line 33
-    sget v0, Lcom/chess/assistant/play/LibraryActivity;->f3:I
-
-    .line 34
-    .line 35
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 36
-    .line 37
-    .line 38
-    invoke-static {p0, p1, p1}, Lf92;->kk(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    .line 39
-    .line 40
-    .line 41
-    move-result-object p0
-
-    .line 42
-    return-object p0
-
-    .line 43
-    :pswitch_1
-    check-cast p1, Lq51;
-
-    .line 44
-    .line 45
-    sget v0, Lcom/chess/assistant/play/LibraryActivity;->f3:I
-
-    .line 46
-    .line 47
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 48
-    .line 49
-    .line 50
-    iget-object v0, p1, Lq51;->g:Lb42;
-
-    .line 51
-    .line 52
-    if-eqz v0, :cond_1
-
-    .line 53
-    .line 54
-    sget-object v1, Lz42;->a:Ljava/util/ArrayList;
-
-    .line 55
-    .line 56
-    iget p1, p1, Lq51;->a:I
-
-    .line 57
-    .line 58
-    add-int/lit8 p1, p1, 0x1
-
-    .line 59
-    .line 60
-    invoke-static {p0, v0, p1}, Lz42;->d(Landroid/content/Context;Lb42;I)Ljava/lang/String;
-
-    .line 61
-    .line 62
-    .line 63
-    move-result-object p0
-
-    .line 64
-    goto :goto_1
-
-    .line 65
-    :cond_1
-    const/4 p0, 0x0
-
-    .line 66
-    :goto_1
-    return-object p0
-
-    .line 67
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

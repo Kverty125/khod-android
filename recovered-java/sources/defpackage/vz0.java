@@ -1,185 +1,130 @@
 package defpackage;
 
-import android.os.Bundle;
-import android.view.View;
-import android.view.ViewGroup;
-import android.view.accessibility.AccessibilityEvent;
-import android.view.accessibility.AccessibilityNodeInfo;
-import java.util.List;
-import java.util.WeakHashMap;
+import android.content.Context;
+import com.chess.assistant.MainActivity;
+import java.util.LinkedHashMap;
+import org.json.JSONException;
+import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class vz0 extends d0 {
-    public final /* synthetic */ byte d;
-    public final Object e;
-    public final Object f;
+public final class vz0 extends f32 implements vk0 {
+    public final /* synthetic */ byte g;
+    public final /* synthetic */ MainActivity h;
 
-    public vz0(ho1 ho1Var) {
-        this.d = (byte) 1;
-        this.f = new WeakHashMap();
-        this.e = ho1Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ vz0(MainActivity mainActivity, s10 s10Var, byte b) {
+        super(2, s10Var);
+        this.g = b;
+        this.h = mainActivity;
     }
 
-    @Override // defpackage.d0
-    public final boolean a(View view, AccessibilityEvent accessibilityEvent) {
-        switch (this.d) {
-            case 1:
-                d0 d0Var = (d0) ((WeakHashMap) this.f).get(view);
-                return d0Var != null ? d0Var.a(view, accessibilityEvent) : this.a.dispatchPopulateAccessibilityEvent(view, accessibilityEvent);
-            default:
-                return super.a(view, accessibilityEvent);
-        }
-    }
-
-    @Override // defpackage.d0
-    public final ag b(View view) {
-        switch (this.d) {
-            case 1:
-                d0 d0Var = (d0) ((WeakHashMap) this.f).get(view);
-                return d0Var != null ? d0Var.b(view) : super.b(view);
-            default:
-                return super.b(view);
-        }
-    }
-
-    @Override // defpackage.d0
-    public final void c(View view, AccessibilityEvent accessibilityEvent) {
-        switch (this.d) {
-            case 1:
-                d0 d0Var = (d0) ((WeakHashMap) this.f).get(view);
-                if (d0Var == null) {
-                    super.c(view, accessibilityEvent);
-                } else {
-                    d0Var.c(view, accessibilityEvent);
-                }
-                break;
-            default:
-                super.c(view, accessibilityEvent);
-                break;
-        }
-    }
-
-    @Override // defpackage.d0
-    public final void d(View view, f3 f3Var) {
-        byte b = this.d;
-        Object obj = this.f;
-        Object obj2 = this.e;
-        View.AccessibilityDelegate accessibilityDelegate = this.a;
+    @Override // defpackage.vk0
+    public final Object g(Object obj, Object obj2) {
+        byte b = this.g;
+        zb2 zb2Var = zb2.a;
+        v20 v20Var = (v20) obj;
+        s10 s10Var = (s10) obj2;
         switch (b) {
             case 0:
-                view.getClass();
-                AccessibilityNodeInfo accessibilityNodeInfo = f3Var.a;
-                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, accessibilityNodeInfo);
-                accessibilityNodeInfo.setCheckable(true);
-                accessibilityNodeInfo.setChecked(((List) ((mo1) obj2).c).contains((String) obj));
                 break;
-            default:
-                AccessibilityNodeInfo accessibilityNodeInfo2 = f3Var.a;
-                ho1 ho1Var = (ho1) obj2;
-                go1 go1Var = ho1Var.d;
-                go1 go1Var2 = ho1Var.d;
-                if (go1Var.b2() || go1Var2.getLayoutManager() == null) {
-                    accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, accessibilityNodeInfo2);
-                } else {
-                    go1Var2.getLayoutManager().f1(view, f3Var);
-                    d0 d0Var = (d0) ((WeakHashMap) obj).get(view);
-                    if (d0Var == null) {
-                        accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, accessibilityNodeInfo2);
-                    } else {
-                        d0Var.d(view, f3Var);
-                    }
-                }
-                break;
-        }
-    }
-
-    @Override // defpackage.d0
-    public final void e(View view, AccessibilityEvent accessibilityEvent) {
-        switch (this.d) {
             case 1:
-                d0 d0Var = (d0) ((WeakHashMap) this.f).get(view);
-                if (d0Var == null) {
-                    super.e(view, accessibilityEvent);
-                } else {
-                    d0Var.e(view, accessibilityEvent);
-                }
                 break;
-            default:
-                super.e(view, accessibilityEvent);
+            case 2:
+                break;
+            case 3:
+                break;
+            case 4:
+                break;
+            case 5:
                 break;
         }
+        return ((vz0) jj(s10Var, v20Var)).kk(zb2Var);
     }
 
-    @Override // defpackage.d0
-    public final boolean f(ViewGroup viewGroup, View view, AccessibilityEvent accessibilityEvent) {
-        switch (this.d) {
+    @Override // defpackage.gd
+    public final s10 jj(s10 s10Var, Object obj) {
+        byte b = this.g;
+        MainActivity mainActivity = this.h;
+        switch (b) {
+            case 0:
+                return new vz0(mainActivity, s10Var, (byte) 0);
             case 1:
-                d0 d0Var = (d0) ((WeakHashMap) this.f).get(viewGroup);
-                return d0Var != null ? d0Var.f(viewGroup, view, accessibilityEvent) : this.a.onRequestSendAccessibilityEvent(viewGroup, view, accessibilityEvent);
+                return new vz0(mainActivity, s10Var, (byte) 1);
+            case 2:
+                return new vz0(mainActivity, s10Var, (byte) 2);
+            case 3:
+                return new vz0(mainActivity, s10Var, (byte) 3);
+            case 4:
+                return new vz0(mainActivity, s10Var, (byte) 4);
+            case 5:
+                return new vz0(mainActivity, s10Var, (byte) 5);
             default:
-                return super.f(viewGroup, view, accessibilityEvent);
+                return new vz0(mainActivity, s10Var, (byte) 6);
         }
     }
 
-    @Override // defpackage.d0
-    public final boolean g(View view, int i, Bundle bundle) {
-        switch (this.d) {
+    @Override // defpackage.gd
+    public final Object kk(Object obj) throws JSONException {
+        String strName;
+        String strOptString;
+        byte b = this.g;
+        MainActivity mainActivity = this.h;
+        switch (b) {
+            case 0:
+                jk2.h3(obj);
+                s02 s02Var = s02.a;
+                return s02.d(8, mainActivity, "error");
             case 1:
-                ho1 ho1Var = (ho1) this.e;
-                go1 go1Var = ho1Var.d;
-                go1 go1Var2 = ho1Var.d;
-                if (go1Var.b2() || go1Var2.getLayoutManager() == null) {
-                    return super.g(view, i, bundle);
+                jk2.h3(obj);
+                LinkedHashMap linkedHashMap = MainActivity.J;
+                try {
+                    ou1 ou1VarA = pu1.a(mainActivity);
+                    ou1VarA.ordinal();
+                    strName = ou1VarA.name();
+                    break;
+                } catch (Throwable unused) {
+                    strName = "UNKNOWN";
                 }
-                d0 d0Var = (d0) ((WeakHashMap) this.f).get(view);
-                if (d0Var == null ? super.g(view, i, bundle) : d0Var.g(view, i, bundle)) {
-                    return true;
+                return new yg1(strName, pu1.c(mainActivity) ? "play" : "other");
+            case 2:
+                jk2.h3(obj);
+                s02 s02Var2 = s02.a;
+                return s02.d(12, mainActivity, "direct");
+            case 3:
+                jk2.h3(obj);
+                s02 s02Var3 = s02.a;
+                if (e02.m("https://chess.extension-bot.com")) {
+                    return null;
                 }
-                yn1 yn1Var = go1Var2.getLayoutManager().b.d;
-                return false;
+                Context applicationContext = mainActivity.getApplicationContext();
+                JSONObject jSONObject = new JSONObject();
+                applicationContext.getClass();
+                JSONObject jSONObjectPut = jSONObject.put("device", s02.f(applicationContext)).put("app", 87);
+                jSONObjectPut.getClass();
+                JSONObject jSONObject2 = (JSONObject) s02.kk("https://chess.extension-bot.com", "/v1/stripe/portal", jSONObjectPut, 15000).d;
+                if (jSONObject2 == null) {
+                    return null;
+                }
+                if (!yq0.a(jSONObject2.optString("status"), "ok")) {
+                    jSONObject2 = null;
+                }
+                if (jSONObject2 == null || (strOptString = jSONObject2.optString("url")) == null || !strOptString.startsWith("https://")) {
+                    return null;
+                }
+                return strOptString;
+            case 4:
+                jk2.h3(obj);
+                s02 s02Var4 = s02.a;
+                return s02.a.b(mainActivity, "https://chess.extension-bot.com", (6 & 2) == 0);
+            case 5:
+                jk2.h3(obj);
+                s02 s02Var5 = s02.a;
+                return s02.a.b(mainActivity, "https://chess.extension-bot.com", (6 & 2) == 0);
             default:
-                return super.g(view, i, bundle);
+                jk2.h3(obj);
+                qq1 qq1Var = wc2.vv;
+                return qq1.g(mainActivity, "https://chess.extension-bot.com");
         }
-    }
-
-    @Override // defpackage.d0
-    public final void h(View view, int i) {
-        switch (this.d) {
-            case 1:
-                d0 d0Var = (d0) ((WeakHashMap) this.f).get(view);
-                if (d0Var == null) {
-                    super.h(view, i);
-                } else {
-                    d0Var.h(view, i);
-                }
-                break;
-            default:
-                super.h(view, i);
-                break;
-        }
-    }
-
-    @Override // defpackage.d0
-    public final void ii(View view, AccessibilityEvent accessibilityEvent) {
-        switch (this.d) {
-            case 1:
-                d0 d0Var = (d0) ((WeakHashMap) this.f).get(view);
-                if (d0Var == null) {
-                    super.ii(view, accessibilityEvent);
-                } else {
-                    d0Var.ii(view, accessibilityEvent);
-                }
-                break;
-            default:
-                super.ii(view, accessibilityEvent);
-                break;
-        }
-    }
-
-    public vz0(mo1 mo1Var, String str) {
-        this.d = (byte) 0;
-        this.e = mo1Var;
-        this.f = str;
     }
 }

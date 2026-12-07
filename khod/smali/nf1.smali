@@ -1,19 +1,29 @@
 .class public final Lnf1;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
-.implements Ljava/io/Serializable;
+.implements Landroid/text/TextWatcher;
 
 
 # instance fields
-.field public final c:Ljava/lang/Object;
+.field public final synthetic c:Lcq1;
 
-.field public final d:Ljava/lang/Object;
+.field public final synthetic d:Landroid/widget/EditText;
+
+.field public final synthetic e:Lof1;
+
+.field public final synthetic f:Landroid/widget/TextView;
+
+.field public final synthetic g:Ljava/util/List;
+
+.field public final synthetic h:Z
+
+.field public final synthetic ii:Lcom/chess/assistant/MainActivity;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/Object;Ljava/lang/Object;)V
+.method public constructor <init>(Lcq1;Landroid/widget/EditText;Lof1;Landroid/widget/TextView;Ljava/util/List;ZLcom/chess/assistant/MainActivity;)V
     .locals 0
 
     .line 1
@@ -22,222 +32,89 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lnf1;->c:Ljava/lang/Object;
+    iput-object p1, p0, Lnf1;->c:Lcq1;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lnf1;->d:Ljava/lang/Object;
+    iput-object p2, p0, Lnf1;->d:Landroid/widget/EditText;
 
     .line 7
     .line 8
+    iput-object p3, p0, Lnf1;->e:Lof1;
+
+    .line 9
+    .line 10
+    iput-object p4, p0, Lnf1;->f:Landroid/widget/TextView;
+
+    .line 11
+    .line 12
+    iput-object p5, p0, Lnf1;->g:Ljava/util/List;
+
+    .line 13
+    .line 14
+    iput-boolean p6, p0, Lnf1;->h:Z
+
+    .line 15
+    .line 16
+    iput-object p7, p0, Lnf1;->ii:Lcom/chess/assistant/MainActivity;
+
+    .line 17
+    .line 18
     return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 4
+.method public final afterTextChanged(Landroid/text/Editable;)V
+    .locals 7
 
     .line 1
-    const/4 v0, 0x1
+    iget-boolean v5, p0, Lnf1;->h:Z
 
     .line 2
-    if-ne p0, p1, :cond_0
-
     .line 3
-    .line 4
-    return v0
+    iget-object v6, p0, Lnf1;->ii:Lcom/chess/assistant/MainActivity;
 
+    .line 4
     .line 5
-    :cond_0
-    instance-of v1, p1, Lnf1;
+    iget-object v0, p0, Lnf1;->c:Lcq1;
 
     .line 6
     .line 7
-    const/4 v2, 0x0
+    iget-object v1, p0, Lnf1;->d:Landroid/widget/EditText;
 
     .line 8
-    if-nez v1, :cond_1
-
     .line 9
-    .line 10
-    return v2
+    iget-object v2, p0, Lnf1;->e:Lof1;
 
+    .line 10
     .line 11
-    :cond_1
-    check-cast p1, Lnf1;
+    iget-object v3, p0, Lnf1;->f:Landroid/widget/TextView;
 
     .line 12
     .line 13
-    iget-object v1, p0, Lnf1;->c:Ljava/lang/Object;
+    iget-object v4, p0, Lnf1;->g:Ljava/util/List;
 
     .line 14
     .line 15
-    iget-object v3, p1, Lnf1;->c:Ljava/lang/Object;
+    invoke-static/range {v0 .. v6}, Lks1;->an(Lcq1;Landroid/widget/EditText;Lof1;Landroid/widget/TextView;Ljava/util/List;ZLcom/chess/assistant/MainActivity;)V
 
     .line 16
     .line 17
-    invoke-static {v1, v3}, Ljq0;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
     .line 18
-    .line 19
-    .line 20
-    move-result v1
-
-    .line 21
-    if-nez v1, :cond_2
-
-    .line 22
-    .line 23
-    return v2
-
-    .line 24
-    :cond_2
-    iget-object p0, p0, Lnf1;->d:Ljava/lang/Object;
-
-    .line 25
-    .line 26
-    iget-object p1, p1, Lnf1;->d:Ljava/lang/Object;
-
-    .line 27
-    .line 28
-    invoke-static {p0, p1}, Ljq0;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 29
-    .line 30
-    .line 31
-    move-result p0
-
-    .line 32
-    if-nez p0, :cond_3
-
-    .line 33
-    .line 34
-    return v2
-
-    .line 35
-    :cond_3
-    return v0
+    return-void
 .end method
 
-.method public final hashCode()I
-    .locals 2
+.method public final beforeTextChanged(Ljava/lang/CharSequence;III)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    iget-object v1, p0, Lnf1;->c:Ljava/lang/Object;
-
-    .line 3
-    .line 4
-    if-nez v1, :cond_0
-
-    .line 5
-    .line 6
-    move v1, v0
-
-    .line 7
-    goto :goto_0
-
-    .line 8
-    :cond_0
-    invoke-virtual {v1}, Ljava/lang/Object;->hashCode()I
-
-    .line 9
-    .line 10
-    .line 11
-    move-result v1
-
-    .line 12
-    :goto_0
-    mul-int/lit8 v1, v1, 0x1f
-
-    .line 13
-    .line 14
-    iget-object p0, p0, Lnf1;->d:Ljava/lang/Object;
-
-    .line 15
-    .line 16
-    if-eqz p0, :cond_1
-
-    .line 17
-    .line 18
-    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
-
-    .line 19
-    .line 20
-    .line 21
-    move-result v0
-
-    .line 22
-    :cond_1
-    add-int/2addr v1, v0
-
-    .line 23
-    return v1
+    return-void
 .end method
 
-.method public final toString()Ljava/lang/String;
-    .locals 2
+.method public final onTextChanged(Ljava/lang/CharSequence;III)V
+    .locals 0
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "("
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object v1, p0, Lnf1;->c:Ljava/lang/Object;
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    const-string v1, ", "
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    iget-object p0, p0, Lnf1;->d:Ljava/lang/Object;
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 21
-    .line 22
-    .line 23
-    const/16 p0, 0x29
-
-    .line 24
-    .line 25
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 26
-    .line 27
-    .line 28
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 29
-    .line 30
-    .line 31
-    move-result-object p0
-
-    .line 32
-    return-object p0
+    return-void
 .end method

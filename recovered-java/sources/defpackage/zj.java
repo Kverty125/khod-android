@@ -1,40 +1,44 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class zj implements uj0 {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ nk d;
-    public final /* synthetic */ String e;
+public final /* synthetic */ class zj implements gk0 {
+    public final /* synthetic */ byte c = 0;
+    public final /* synthetic */ wk d;
+    public final /* synthetic */ sk e;
+    public final /* synthetic */ int f;
 
-    public /* synthetic */ zj(nk nkVar, String str, byte b) {
-        this.c = b;
-        this.d = nkVar;
-        this.e = str;
+    public /* synthetic */ zj(int i, wk wkVar, sk skVar) {
+        this.f = i;
+        this.d = wkVar;
+        this.e = skVar;
     }
 
-    @Override // defpackage.uj0
+    @Override // defpackage.gk0
     public final Object a() {
-        switch (this.c) {
+        byte b = this.c;
+        zb2 zb2Var = zb2.a;
+        int i = this.f;
+        sk skVar = this.e;
+        wk wkVar = this.d;
+        switch (b) {
             case 0:
-                nk nkVar = this.d;
-                String str = this.e;
-                da2 da2Var = da2.a;
-                if (nkVar.oo == null && !nkVar.pp) {
-                    nkVar.pp = true;
-                    nkVar.oo = (oi1) nkVar.c.a();
+                if (i == wkVar.e1 && wkVar.d1 == skVar && !skVar.g && !skVar.ii && wkVar.e0 == null) {
+                    wkVar.e(skVar, 0);
                 }
-                oi1 oi1Var = nkVar.oo;
-                if (oi1Var != null && jq0.b(nkVar.ss, str)) {
-                    nkVar.tt = nkVar.b.g(str);
-                    nkVar.uu(str, oi1Var);
-                    nkVar.g.post(new wj(nkVar, (byte) 9));
-                }
-                return da2Var;
+                break;
             default:
-                nk nkVar2 = this.d;
-                nkVar2.b.a(this.e);
-                return da2.a;
+                skVar.ii = false;
+                skVar.jj = true;
+                wkVar.pp(skVar, new vj('.', i));
+                break;
         }
+        return zb2Var;
+    }
+
+    public /* synthetic */ zj(wk wkVar, sk skVar, int i) {
+        this.d = wkVar;
+        this.e = skVar;
+        this.f = i;
     }
 }

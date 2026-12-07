@@ -1,89 +1,51 @@
 package defpackage;
 
-import android.os.Looper;
-import java.util.Map;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Typeface;
+import android.text.style.ReplacementSpan;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class w41 {
-    public static final Object kk = new Object();
-    public final Object a = new Object();
-    public final lr1 b = new lr1();
-    public int c = 0;
-    public boolean d;
-    public volatile Object e;
-    public volatile Object f;
-    public int g;
-    public boolean h;
-    public boolean ii;
-    public final jb jj;
+public final class w41 extends ReplacementSpan {
+    public final int c;
+    public final float d;
+    public final float e;
 
-    public w41() {
-        Object obj = kk;
-        this.f = obj;
-        this.jj = new jb(this, (byte) 8);
-        this.e = obj;
-        this.g = -1;
+    public w41(float f, float f2, int i) {
+        this.c = i;
+        this.d = f;
+        this.e = f2;
     }
 
-    public static void a(String str) {
-        o8.e1().getClass();
-        if (Looper.getMainLooper().getThread() == Thread.currentThread()) {
-            return;
-        }
-        e40.f(ow1.oo("Cannot invoke ", str, " on a background thread"));
+    @Override // android.text.style.ReplacementSpan
+    public final void draw(Canvas canvas, CharSequence charSequence, int i, int i2, float f, int i3, int i4, int i5, Paint paint) {
+        canvas.getClass();
+        charSequence.getClass();
+        paint.getClass();
+        Paint paint2 = new Paint(paint);
+        paint2.setTypeface(Typeface.DEFAULT_BOLD);
+        paint2.setAntiAlias(true);
+        float fMeasureText = paint2.measureText(charSequence, i, i2);
+        float f2 = this.e;
+        float f3 = (2.0f * f2) + fMeasureText;
+        Paint.FontMetrics fontMetrics = paint2.getFontMetrics();
+        float f4 = i4;
+        float f5 = (fontMetrics.ascent + f4) - (f2 * 0.25f);
+        float f6 = (0.25f * f2) + fontMetrics.descent + f4;
+        paint2.setColor(this.c);
+        float f7 = this.d;
+        canvas.drawRoundRect(f, f5, f + f3, f6, f7, f7, paint2);
+        paint2.setColor(-1);
+        canvas.drawText(charSequence, i, i2, f + f2, f4, paint2);
     }
 
-    public final void b(lv0 lv0Var) {
-        if (lv0Var.b) {
-            int i = lv0Var.c;
-            int i2 = this.g;
-            if (i < i2) {
-                lv0Var.c = i2;
-                ag agVar = lv0Var.a;
-                Object obj = this.e;
-                agVar.getClass();
-                tt0 tt0Var = (tt0) obj;
-                k60 k60Var = (k60) agVar.d;
-                if (tt0Var == null || !k60Var.g0) {
-                    return;
-                }
-                throw new IllegalStateException("Fragment " + k60Var + " did not return a View from onCreateView() or this was called before onCreateView().");
-            }
-        }
-    }
-
-    public final void c(lv0 lv0Var) {
-        if (this.h) {
-            this.ii = true;
-            return;
-        }
-        this.h = true;
-        do {
-            this.ii = false;
-            if (lv0Var != null) {
-                b(lv0Var);
-                lv0Var = null;
-            } else {
-                lr1 lr1Var = this.b;
-                lr1Var.getClass();
-                jr1 jr1Var = new jr1(lr1Var);
-                lr1Var.e.put(jr1Var, Boolean.FALSE);
-                while (jr1Var.hasNext()) {
-                    b((lv0) ((Map.Entry) jr1Var.next()).getValue());
-                    if (this.ii) {
-                        break;
-                    }
-                }
-            }
-        } while (this.ii);
-        this.h = false;
-    }
-
-    public final void d(Object obj) {
-        a("setValue");
-        this.g++;
-        this.e = obj;
-        c(null);
+    @Override // android.text.style.ReplacementSpan
+    public final int getSize(Paint paint, CharSequence charSequence, int i, int i2, Paint.FontMetricsInt fontMetricsInt) {
+        paint.getClass();
+        charSequence.getClass();
+        Paint paint2 = new Paint(paint);
+        paint2.setTypeface(Typeface.DEFAULT_BOLD);
+        return (int) ((this.e * 2.0f) + paint2.measureText(charSequence, i, i2));
     }
 }

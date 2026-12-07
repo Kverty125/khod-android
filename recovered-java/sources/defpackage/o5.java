@@ -9,9 +9,9 @@ import android.view.View;
 import android.view.ViewGroup;
 import com.aero.khod.R;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class o5 extends vz implements o4 {
+public abstract class o5 extends c00 implements o4 {
     public m5 f;
     public final n5 g;
 
@@ -26,8 +26,8 @@ public abstract class o5 extends vz implements o4 {
             i2 = i;
         }
         super(context, i2);
-        this.g = new or0() { // from class: n5
-            @Override // defpackage.or0
+        this.g = new ds0() { // from class: n5
+            @Override // defpackage.ds0
             public final boolean b(KeyEvent keyEvent) {
                 return this.c.g(keyEvent);
             }
@@ -42,7 +42,7 @@ public abstract class o5 extends vz implements o4 {
         y4VarD.b();
     }
 
-    @Override // defpackage.vz, android.app.Dialog
+    @Override // defpackage.c00, android.app.Dialog
     public final void addContentView(View view, ViewGroup.LayoutParams layoutParams) {
         m5 m5Var = (m5) d();
         m5Var.vv();
@@ -69,7 +69,7 @@ public abstract class o5 extends vz implements o4 {
 
     @Override // android.app.Dialog, android.view.Window.Callback
     public final boolean dispatchKeyEvent(KeyEvent keyEvent) {
-        return hl2.jj(this.g, getWindow().getDecorView(), this, keyEvent);
+        return xq0.jj(this.g, getWindow().getDecorView(), this, keyEvent);
     }
 
     public final void f() {
@@ -105,7 +105,7 @@ public abstract class o5 extends vz implements o4 {
         }
     }
 
-    @Override // defpackage.vz, android.app.Dialog
+    @Override // defpackage.c00, android.app.Dialog
     public void onCreate(Bundle bundle) {
         m5 m5Var = (m5) d();
         LayoutInflater layoutInflaterFrom = LayoutInflater.from(m5Var.mm);
@@ -118,22 +118,22 @@ public abstract class o5 extends vz implements o4 {
         d().b();
     }
 
-    @Override // defpackage.vz, android.app.Dialog
+    @Override // defpackage.c00, android.app.Dialog
     public final void onStop() {
         super.onStop();
         m5 m5Var = (m5) d();
         m5Var.zz();
-        be2 be2Var = m5Var.pp;
-        if (be2Var != null) {
-            be2Var.tt = false;
-            ed2 ed2Var = be2Var.ss;
-            if (ed2Var != null) {
-                ed2Var.a();
+        zf2 zf2Var = m5Var.pp;
+        if (zf2Var != null) {
+            zf2Var.tt = false;
+            ze2 ze2Var = zf2Var.ss;
+            if (ze2Var != null) {
+                ze2Var.a();
             }
         }
     }
 
-    @Override // defpackage.vz, android.app.Dialog
+    @Override // defpackage.c00, android.app.Dialog
     public void setContentView(int i) {
         f();
         d().h(i);
@@ -145,13 +145,13 @@ public abstract class o5 extends vz implements o4 {
         d().ll(getContext().getString(i));
     }
 
-    @Override // defpackage.vz, android.app.Dialog
+    @Override // defpackage.c00, android.app.Dialog
     public void setContentView(View view) {
         f();
         d().ii(view);
     }
 
-    @Override // defpackage.vz, android.app.Dialog
+    @Override // defpackage.c00, android.app.Dialog
     public void setContentView(View view, ViewGroup.LayoutParams layoutParams) {
         f();
         d().jj(view, layoutParams);

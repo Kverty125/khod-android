@@ -2,23 +2,23 @@ package defpackage;
 
 import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class x9 {
-    public final uj0 a = new i2((byte) 12);
+    public final gk0 a = new i2((byte) 12);
     public final ArrayList b = new ArrayList();
     public long c = 1;
 
-    public final sl1 a(v9 v9Var, String str, long j, String str2) {
+    public final in1 a(v9 v9Var, String str, long j, String str2) {
         ArrayList arrayList = this.b;
         if (arrayList.size() >= 3) {
             return null;
         }
         long j2 = this.c;
         this.c = 1 + j2;
-        sl1 sl1Var = new sl1(j2, v9Var, str, j, str2, (String) this.a.a());
-        arrayList.add(sl1Var);
-        return sl1Var;
+        in1 in1Var = new in1(j2, v9Var, str, j, str2, (String) this.a.a());
+        arrayList.add(in1Var);
+        return in1Var;
     }
 
     public final boolean b(boolean z, boolean z2) {
@@ -29,17 +29,17 @@ public final class x9 {
     }
 
     public final void c(long j, String str) {
-        sl1 sl1VarD = d(j);
-        if (sl1VarD == null) {
+        in1 in1VarD = d(j);
+        if (in1VarD == null) {
             return;
         }
-        sl1VarD.g = la2.e;
-        sl1VarD.h = 100;
-        sl1VarD.ii = str;
-        sl1VarD.jj = null;
+        in1VarD.g = hc2.e;
+        in1VarD.h = 100;
+        in1VarD.ii = str;
+        in1VarD.jj = null;
     }
 
-    public final sl1 d(long j) {
+    public final in1 d(long j) {
         Object obj;
         ArrayList arrayList = this.b;
         int size = arrayList.size();
@@ -47,12 +47,12 @@ public final class x9 {
         while (i < size) {
             obj = arrayList.get(i);
             i++;
-            if (((sl1) obj).a == j) {
-                return (sl1) obj;
+            if (((in1) obj).a == j) {
+                return (in1) obj;
             }
         }
         obj = null;
-        return (sl1) obj;
+        return (in1) obj;
     }
 
     public final boolean e() {
@@ -63,8 +63,8 @@ public final class x9 {
             while (i < size) {
                 Object obj = arrayList.get(i);
                 i++;
-                la2 la2Var = ((sl1) obj).g;
-                if (la2Var == la2.c || la2Var == la2.d) {
+                hc2 hc2Var = ((in1) obj).g;
+                if (hc2Var == hc2.c || hc2Var == hc2.d) {
                     return true;
                 }
             }
@@ -80,7 +80,7 @@ public final class x9 {
             while (i < size) {
                 Object obj = arrayList.get(i);
                 i++;
-                if (((sl1) obj).g == la2.f) {
+                if (((in1) obj).g == hc2.f) {
                     return true;
                 }
             }
@@ -97,7 +97,7 @@ public final class x9 {
         while (i2 < size) {
             Object obj = arrayList2.get(i2);
             i2++;
-            if (((sl1) obj).g == la2.e) {
+            if (((in1) obj).g == hc2.e) {
                 arrayList.add(obj);
             }
         }
@@ -106,7 +106,7 @@ public final class x9 {
         while (i < size2) {
             Object obj2 = arrayList.get(i);
             i++;
-            String str = ((sl1) obj2).ii;
+            String str = ((in1) obj2).ii;
             if (str != null) {
                 arrayList3.add(str);
             }

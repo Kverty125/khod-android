@@ -1,32 +1,33 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class yk1 {
-    public static final yk1 c;
-    public static final yk1 d;
-    public static final yk1 e;
-    public static final /* synthetic */ yk1[] f;
+    public final String a;
+    public final double b;
 
-    static {
-        yk1 yk1Var = new yk1("STOPS", 0);
-        c = yk1Var;
-        yk1 yk1Var2 = new yk1("AT_END", 1);
-        d = yk1Var2;
-        yk1 yk1Var3 = new yk1("CONTINUES_AS_KING", 2);
-        e = yk1Var3;
-        yk1[] yk1VarArr = {yk1Var, yk1Var2, yk1Var3};
-        f = yk1VarArr;
-        oy.ll(yk1VarArr);
+    public yk1(double d, String str) {
+        str.getClass();
+        this.a = str;
+        this.b = d;
     }
 
-    public static yk1 valueOf(String str) {
-        return (yk1) Enum.valueOf(yk1.class, str);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof yk1)) {
+            return false;
+        }
+        yk1 yk1Var = (yk1) obj;
+        return yq0.a(this.a, yk1Var.a) && Double.compare(this.b, yk1Var.b) == 0;
     }
 
-    public static yk1[] values() {
-        return (yk1[]) f.clone();
+    public final int hashCode() {
+        return Double.hashCode(this.b) + (this.a.hashCode() * 31);
+    }
+
+    public final String toString() {
+        return "Reply(move=" + this.a + ", weight=" + this.b + ")";
     }
 }

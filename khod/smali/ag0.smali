@@ -1,319 +1,267 @@
-.class public final enum Lag0;
-.super Ljava/lang/Enum;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public abstract Lag0;
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # static fields
-.field public static final enum d:Lag0;
-
-.field public static final enum e:Lag0;
-
-.field public static final enum f:Lag0;
-
-.field public static final enum g:Lag0;
-
-.field public static final enum h:Lag0;
-
-.field public static final ii:[Lag0;
-
-.field public static final synthetic jj:[Lag0;
-
-
-# instance fields
-.field public final c:Ljava/lang/String;
+.field public static final a:Ljava/util/WeakHashMap;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 12
+    .locals 1
 
     .line 1
-    new-instance v0, Lag0;
+    new-instance v0, Ljava/util/WeakHashMap;
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    invoke-direct {v0}, Ljava/util/WeakHashMap;-><init>()V
 
     .line 4
-    const-string v2, "A"
-
     .line 5
     .line 6
-    const-string v3, "FILE_A"
+    sput-object v0, Lag0;->a:Ljava/util/WeakHashMap;
 
     .line 7
     .line 8
-    invoke-direct {v0, v1, v3, v2}, Lag0;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+    return-void
+.end method
 
+.method public static a(Lcom/chess/assistant/MainActivity;Lz50;Ljava/lang/String;Landroid/widget/LinearLayout;)Landroid/widget/FrameLayout;
+    .locals 7
+
+    .line 1
+    sget-object v0, Lsh1;->g:Lrn0;
+
+    .line 2
+    .line 3
+    invoke-static {p0}, Lrn0;->up(Landroid/content/Context;)V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {p0}, Ll4;->getResources()Landroid/content/res/Resources;
+
+    .line 7
+    .line 8
     .line 9
-    .line 10
-    .line 11
-    sput-object v0, Lag0;->d:Lag0;
+    move-result-object v0
 
+    .line 10
+    invoke-virtual {v0}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    .line 11
     .line 12
     .line 13
-    new-instance v1, Lag0;
+    move-result-object v0
 
     .line 14
-    .line 15
-    const/4 v2, 0x1
+    iget v0, v0, Landroid/util/DisplayMetrics;->density:F
 
+    .line 15
     .line 16
-    const-string v3, "B"
+    new-instance v1, Landroid/widget/FrameLayout;
 
     .line 17
     .line 18
-    const-string v4, "FILE_B"
+    invoke-direct {v1, p0}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
 
     .line 19
     .line 20
-    invoke-direct {v1, v2, v4, v3}, Lag0;-><init>(ILjava/lang/String;Ljava/lang/String;)V
-
     .line 21
+    new-instance v2, Lh9;
+
     .line 22
     .line 23
-    sput-object v1, Lag0;->e:Lag0;
+    const/4 v3, 0x1
 
     .line 24
-    .line 25
-    new-instance v2, Lag0;
+    invoke-direct {v2, p0, v3}, Lh9;-><init>(Lcom/chess/assistant/MainActivity;B)V
 
+    .line 25
     .line 26
     .line 27
-    const/4 v3, 0x2
+    new-instance v4, Landroid/widget/FrameLayout$LayoutParams;
 
     .line 28
-    const-string v4, "C"
-
     .line 29
-    .line 30
-    const-string v5, "FILE_C"
+    const/high16 v5, 0x41c00000    # 24.0f
 
+    .line 30
     .line 31
+    mul-float/2addr v5, v0
+
     .line 32
-    invoke-direct {v2, v3, v5, v4}, Lag0;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+    float-to-int v5, v5
 
     .line 33
+    const/16 v6, 0x11
+
     .line 34
     .line 35
-    new-instance v3, Lag0;
+    invoke-direct {v4, v5, v5, v6}, Landroid/widget/FrameLayout$LayoutParams;-><init>(III)V
 
     .line 36
     .line 37
-    const/4 v4, 0x3
-
     .line 38
-    const-string v5, "D"
+    invoke-virtual {v1, v2, v4}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 39
     .line 40
-    const-string v6, "FILE_D"
-
     .line 41
-    .line 42
-    invoke-direct {v3, v4, v6, v5}, Lag0;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+    const/high16 v2, 0x42400000    # 48.0f
 
+    .line 42
     .line 43
+    mul-float/2addr v2, v0
+
     .line 44
+    float-to-int v0, v2
+
     .line 45
-    new-instance v4, Lag0;
+    invoke-virtual {v1, v0}, Landroid/view/View;->setMinimumWidth(I)V
 
     .line 46
     .line 47
-    const/4 v5, 0x4
-
     .line 48
-    const-string v6, "E"
+    invoke-virtual {v1, v0}, Landroid/view/View;->setMinimumHeight(I)V
 
     .line 49
     .line 50
-    const-string v7, "FILE_E"
-
     .line 51
-    .line 52
-    invoke-direct {v4, v5, v7, v6}, Lag0;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v1, v3}, Landroid/view/View;->setClickable(Z)V
 
+    .line 52
     .line 53
     .line 54
-    .line 55
-    new-instance v5, Lag0;
+    invoke-virtual {v1, v3}, Landroid/view/View;->setFocusable(Z)V
 
+    .line 55
     .line 56
     .line 57
-    const/4 v6, 0x5
+    invoke-virtual {p1}, Ljava/lang/Enum;->name()Ljava/lang/String;
 
     .line 58
-    const-string v7, "F"
-
     .line 59
     .line 60
-    const-string v8, "FILE_F"
+    move-result-object v0
 
     .line 61
-    .line 62
-    invoke-direct {v5, v6, v8, v7}, Lag0;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+    sget-object v2, Ljava/util/Locale;->US:Ljava/util/Locale;
 
+    .line 62
     .line 63
+    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 64
     .line 65
-    new-instance v6, Lag0;
-
     .line 66
+    invoke-virtual {v0, v2}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+
     .line 67
-    const/4 v7, 0x6
-
     .line 68
-    const-string v8, "G"
-
     .line 69
+    move-result-object v0
+
     .line 70
-    const-string v9, "FILE_G"
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 71
     .line 72
-    invoke-direct {v6, v7, v9, v8}, Lag0;-><init>(ILjava/lang/String;Ljava/lang/String;)V
-
     .line 73
+    const-string v2, "demo."
+
     .line 74
     .line 75
-    sput-object v6, Lag0;->f:Lag0;
+    invoke-virtual {v2, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 
     .line 76
     .line 77
-    new-instance v7, Lag0;
-
     .line 78
+    move-result-object v0
+
     .line 79
-    const/4 v8, 0x7
+    invoke-virtual {v1, v0}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
 
     .line 80
-    const-string v9, "H"
-
     .line 81
     .line 82
-    const-string v10, "FILE_H"
+    if-nez p2, :cond_0
 
     .line 83
     .line 84
-    invoke-direct {v7, v8, v10, v9}, Lag0;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+    const v0, 0x7f120276
 
     .line 85
     .line 86
     .line 87
-    sput-object v7, Lag0;->g:Lag0;
+    invoke-virtual {p0, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     .line 88
     .line 89
-    new-instance v8, Lag0;
-
     .line 90
+    move-result-object p0
+
     .line 91
-    const/16 v9, 0x8
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 92
     .line 93
-    const-string v10, ""
-
     .line 94
+    goto :goto_0
+
     .line 95
-    const-string v11, "NONE"
+    :cond_0
+    move-object p0, p2
 
     .line 96
-    .line 97
-    invoke-direct {v8, v9, v11, v10}, Lag0;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+    :goto_0
+    invoke-virtual {v1, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
+    .line 97
     .line 98
     .line 99
+    if-eqz p2, :cond_1
+
     .line 100
-    sput-object v8, Lag0;->h:Lag0;
-
     .line 101
-    .line 102
-    filled-new-array/range {v0 .. v8}, [Lag0;
+    invoke-static {v1, p2}, Ld92;->a(Landroid/view/View;Ljava/lang/CharSequence;)V
 
+    .line 102
     .line 103
     .line 104
-    .line 105
-    move-result-object v0
+    new-instance p0, Lpc0;
 
+    .line 105
     .line 106
-    sput-object v0, Lag0;->jj:[Lag0;
+    invoke-direct {p0, v3, v1, p2}, Lpc0;-><init>(BLandroid/view/View;Ljava/lang/Object;)V
 
     .line 107
     .line 108
-    invoke-static {}, Lag0;->values()[Lag0;
-
     .line 109
+    invoke-virtual {v1, p0}, Landroid/view/View;->setOnLongClickListener(Landroid/view/View$OnLongClickListener;)V
+
     .line 110
     .line 111
-    move-result-object v0
-
     .line 112
-    sput-object v0, Lag0;->ii:[Lag0;
+    :cond_1
+    new-instance p0, Ly7;
 
     .line 113
     .line 114
-    return-void
-.end method
+    const/4 p2, 0x2
 
-.method public constructor <init>(ILjava/lang/String;Ljava/lang/String;)V
-    .locals 0
+    .line 115
+    invoke-direct {p0, p3, p1, p2}, Ly7;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
-    .line 1
-    invoke-direct {p0, p2, p1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    .line 116
+    .line 117
+    .line 118
+    invoke-virtual {v1, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    .line 2
-    .line 3
-    .line 4
-    iput-object p3, p0, Lag0;->c:Ljava/lang/String;
-
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public static valueOf(Ljava/lang/String;)Lag0;
-    .locals 1
-
-    .line 1
-    const-class v0, Lag0;
-
-    .line 2
-    .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    check-cast p0, Lag0;
-
-    .line 8
-    .line 9
-    return-object p0
-.end method
-
-.method public static values()[Lag0;
-    .locals 1
-
-    .line 1
-    sget-object v0, Lag0;->jj:[Lag0;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, [Lag0;->clone()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    check-cast v0, [Lag0;
-
-    .line 8
-    .line 9
-    return-object v0
+    .line 119
+    .line 120
+    .line 121
+    return-object v1
 .end method

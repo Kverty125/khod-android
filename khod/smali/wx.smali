@@ -1,33 +1,130 @@
-.class public abstract Lwx;
+.class public final Lwx;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Lzx;
 
 
-# static fields
-.field public static final a:Lqo1;
+# instance fields
+.field public final a:Ljava/lang/String;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>(Ljava/lang/String;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lqo1;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const-string v1, "[A-Za-z0-9-]{1,64}"
+    .line 4
+    iput-object p1, p0, Lwx;->a:Ljava/lang/String;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 1
+
+    .line 1
+    if-eq p0, p1, :cond_1
+
+    .line 2
+    .line 3
+    instance-of v0, p1, Lwx;
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Lqo1;-><init>(Ljava/lang/String;)V
+    if-eqz v0, :cond_0
 
     .line 6
     .line 7
-    .line 8
-    sput-object v0, Lwx;->a:Lqo1;
+    check-cast p1, Lwx;
 
+    .line 8
+    .line 9
+    iget-object p0, p0, Lwx;->a:Ljava/lang/String;
+
+    .line 10
+    .line 11
+    iget-object p1, p1, Lwx;->a:Ljava/lang/String;
+
+    .line 12
+    .line 13
+    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 14
+    .line 15
+    .line 16
+    move-result p0
+
+    .line 17
+    if-nez p0, :cond_1
+
+    .line 18
+    .line 19
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 20
+    return p0
+
+    .line 21
+    :cond_1
+    const/4 p0, 0x1
+
+    .line 22
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lwx;->a:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    const-string v0, "StudentActivity(id="
+
+    .line 2
+    .line 3
+    const-string v1, ")"
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Lwx;->a:Ljava/lang/String;
+
+    .line 6
+    .line 7
+    invoke-static {v0, p0, v1}, Lfy1;->mm(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 8
     .line 9
     .line 10
-    return-void
+    move-result-object p0
+
+    .line 11
+    return-object p0
 .end method

@@ -1,62 +1,48 @@
 package defpackage;
 
-import java.util.ArrayList;
-import java.util.Iterator;
-import java.util.List;
+import android.content.Context;
+import java.util.concurrent.ExecutorService;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class dk1 {
-    public final List a;
+public final /* synthetic */ class dk1 implements Runnable {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ Context d;
+    public final /* synthetic */ String e;
+    public final /* synthetic */ String f;
+    public final /* synthetic */ String g;
+    public final /* synthetic */ String h;
 
-    public dk1(List list) {
-        this.a = list;
+    public /* synthetic */ dk1(Context context, String str, String str2, String str3, String str4, byte b) {
+        this.c = b;
+        this.d = context;
+        this.e = str;
+        this.f = str2;
+        this.g = str3;
+        this.h = str4;
     }
 
-    public final bk1 a(int i) {
-        Object next;
-        ArrayList arrayList = new ArrayList();
-        for (Object obj : this.a) {
-            if (((bk1) obj).a == i) {
-                arrayList.add(obj);
-            }
+    @Override // java.lang.Runnable
+    public final void run() {
+        switch (this.c) {
+            case 0:
+                Context context = this.d;
+                String str = this.e;
+                String str2 = this.f;
+                String str3 = this.g;
+                String str4 = this.h;
+                try {
+                    ExecutorService executorService = ek1.a;
+                    context.getClass();
+                    ek1.a(context, str, str2, str3, str4, false);
+                } catch (Exception unused) {
+                    return;
+                }
+                break;
+            default:
+                ExecutorService executorService2 = ek1.a;
+                ek1.a(this.d, this.e, this.f, this.g, this.h, true);
+                break;
         }
-        Iterator it = arrayList.iterator();
-        if (it.hasNext()) {
-            next = it.next();
-            if (it.hasNext()) {
-                int i2 = ((bk1) next).b;
-                do {
-                    Object next2 = it.next();
-                    int i3 = ((bk1) next2).b;
-                    if (i2 < i3) {
-                        next = next2;
-                        i2 = i3;
-                    }
-                } while (it.hasNext());
-            }
-        } else {
-            next = null;
-        }
-        bk1 bk1Var = (bk1) next;
-        if (bk1Var == null || bk1Var.b < 8 || bk1Var.c.isEmpty() || (bk1Var.d == null && bk1Var.e == null)) {
-            return null;
-        }
-        return bk1Var;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this != obj) {
-            return (obj instanceof dk1) && this.a.equals(((dk1) obj).a);
-        }
-        return true;
-    }
-
-    public final int hashCode() {
-        return this.a.hashCode();
-    }
-
-    public final String toString() {
-        return "ProbeSearch(lines=" + this.a + ")";
     }
 }

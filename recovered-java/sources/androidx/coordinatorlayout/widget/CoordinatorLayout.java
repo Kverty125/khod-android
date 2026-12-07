@@ -18,42 +18,42 @@ import android.view.MotionEvent;
 import android.view.View;
 import android.view.ViewGroup;
 import com.aero.khod.R;
+import defpackage.a42;
 import defpackage.ag;
-import defpackage.c22;
-import defpackage.e40;
-import defpackage.gc2;
-import defpackage.ic2;
-import defpackage.im1;
-import defpackage.j61;
-import defpackage.k61;
-import defpackage.l61;
+import defpackage.aj1;
+import defpackage.be2;
+import defpackage.c20;
+import defpackage.c71;
+import defpackage.d20;
+import defpackage.d71;
+import defpackage.de2;
+import defpackage.e20;
+import defpackage.e71;
+import defpackage.f20;
+import defpackage.g20;
+import defpackage.h20;
+import defpackage.le2;
+import defpackage.m40;
+import defpackage.nx1;
 import defpackage.o2;
-import defpackage.qc2;
-import defpackage.qh1;
-import defpackage.u10;
-import defpackage.uc2;
-import defpackage.v10;
-import defpackage.w10;
-import defpackage.wv1;
-import defpackage.x10;
-import defpackage.y10;
-import defpackage.z10;
-import defpackage.ze2;
+import defpackage.pe2;
+import defpackage.xg2;
+import defpackage.yn1;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 import java.util.WeakHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public class CoordinatorLayout extends ViewGroup implements j61, k61 {
+public class CoordinatorLayout extends ViewGroup implements c71, d71 {
     public static final String vv;
     public static final Class[] ww;
     public static final ThreadLocal xx;
     public static final o2 yy;
-    public static final qh1 zz;
+    public static final aj1 zz;
     public final ArrayList c;
-    public final c22 d;
+    public final a42 d;
     public final ArrayList e;
     public final ArrayList f;
     public final int[] g;
@@ -63,34 +63,34 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
     public final int[] kk;
     public View ll;
     public View mm;
-    public y10 nn;
+    public g20 nn;
     public boolean oo;
-    public ze2 pp;
+    public xg2 pp;
     public boolean qq;
     public Drawable rr;
     public ViewGroup.OnHierarchyChangeListener ss;
     public ag tt;
-    public final l61 uu;
+    public final e71 uu;
 
     static {
         Package r0 = CoordinatorLayout.class.getPackage();
         vv = r0 != null ? r0.getName() : null;
-        yy = new o2((byte) 23);
+        yy = new o2((byte) 24);
         ww = new Class[]{Context.class, AttributeSet.class};
         xx = new ThreadLocal();
-        zz = new qh1();
+        zz = new aj1();
     }
 
     public CoordinatorLayout(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, R.attr.coordinatorLayoutStyle);
         this.c = new ArrayList();
-        this.d = new c22((byte) 6);
+        this.d = new a42((byte) 6);
         this.e = new ArrayList();
         this.f = new ArrayList();
         this.g = new int[2];
         this.h = new int[2];
-        this.uu = new l61();
-        int[] iArr = im1.a;
+        this.uu = new e71();
+        int[] iArr = yn1.a;
         TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, iArr, R.attr.coordinatorLayoutStyle, 0);
         if (Build.VERSION.SDK_INT >= 29) {
             saveAttributeDataForStyleable(context, iArr, attributeSet, typedArrayObtainStyledAttributes, R.attr.coordinatorLayoutStyle, 0);
@@ -110,8 +110,8 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
         this.rr = typedArrayObtainStyledAttributes.getDrawable(1);
         typedArrayObtainStyledAttributes.recycle();
         vv();
-        super.setOnHierarchyChangeListener(new w10(this));
-        WeakHashMap weakHashMap = qc2.a;
+        super.setOnHierarchyChangeListener(new e20(this));
+        WeakHashMap weakHashMap = le2.a;
         if (getImportantForAccessibility() == 0) {
             setImportantForAccessibility(1);
         }
@@ -122,15 +122,15 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
         return rect == null ? new Rect() : rect;
     }
 
-    public static void kk(int i, Rect rect, Rect rect2, x10 x10Var, int i2, int i3) {
+    public static void kk(int i, Rect rect, Rect rect2, f20 f20Var, int i2, int i3) {
         int iWidth;
         int iHeight;
-        int i4 = x10Var.c;
+        int i4 = f20Var.c;
         if (i4 == 0) {
             i4 = 17;
         }
         int absoluteGravity = Gravity.getAbsoluteGravity(i4, i);
-        int i5 = x10Var.d;
+        int i5 = f20Var.d;
         if ((i5 & 7) == 0) {
             i5 |= 8388611;
         }
@@ -165,104 +165,104 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
         rect2.set(iWidth, iHeight, i2 + iWidth, i3 + iHeight);
     }
 
-    public static x10 mm(View view) {
-        x10 x10Var = (x10) view.getLayoutParams();
-        if (!x10Var.b) {
-            v10 v10Var = null;
+    public static f20 mm(View view) {
+        f20 f20Var = (f20) view.getLayoutParams();
+        if (!f20Var.b) {
+            d20 d20Var = null;
             for (Class<?> superclass = view.getClass(); superclass != null; superclass = superclass.getSuperclass()) {
-                v10Var = (v10) superclass.getAnnotation(v10.class);
-                if (v10Var != null) {
+                d20Var = (d20) superclass.getAnnotation(d20.class);
+                if (d20Var != null) {
                     break;
                 }
             }
-            if (v10Var != null) {
+            if (d20Var != null) {
                 try {
-                    u10 u10Var = (u10) v10Var.value().getDeclaredConstructor(null).newInstance(null);
-                    u10 u10Var2 = x10Var.a;
-                    if (u10Var2 != u10Var) {
-                        if (u10Var2 != null) {
-                            u10Var2.ii();
+                    c20 c20Var = (c20) d20Var.value().getDeclaredConstructor(null).newInstance(null);
+                    c20 c20Var2 = f20Var.a;
+                    if (c20Var2 != c20Var) {
+                        if (c20Var2 != null) {
+                            c20Var2.ii();
                         }
-                        x10Var.a = u10Var;
-                        x10Var.b = true;
-                        if (u10Var != null) {
-                            u10Var.g(x10Var);
+                        f20Var.a = c20Var;
+                        f20Var.b = true;
+                        if (c20Var != null) {
+                            c20Var.g(f20Var);
                         }
                     }
                 } catch (Exception e) {
-                    Log.e("CoordinatorLayout", "Default behavior class " + v10Var.value().getName() + " could not be instantiated. Did you forget a default constructor?", e);
+                    Log.e("CoordinatorLayout", "Default behavior class " + d20Var.value().getName() + " could not be instantiated. Did you forget a default constructor?", e);
                 }
             }
-            x10Var.b = true;
+            f20Var.b = true;
         }
-        return x10Var;
+        return f20Var;
     }
 
     public static void tt(View view, int i) {
-        x10 x10Var = (x10) view.getLayoutParams();
-        int i2 = x10Var.ii;
+        f20 f20Var = (f20) view.getLayoutParams();
+        int i2 = f20Var.ii;
         if (i2 != i) {
-            WeakHashMap weakHashMap = qc2.a;
+            WeakHashMap weakHashMap = le2.a;
             view.offsetLeftAndRight(i - i2);
-            x10Var.ii = i;
+            f20Var.ii = i;
         }
     }
 
     public static void uu(View view, int i) {
-        x10 x10Var = (x10) view.getLayoutParams();
-        int i2 = x10Var.jj;
+        f20 f20Var = (f20) view.getLayoutParams();
+        int i2 = f20Var.jj;
         if (i2 != i) {
-            WeakHashMap weakHashMap = qc2.a;
+            WeakHashMap weakHashMap = le2.a;
             view.offsetTopAndBottom(i - i2);
-            x10Var.jj = i;
+            f20Var.jj = i;
         }
     }
 
-    @Override // defpackage.j61
+    @Override // defpackage.c71
     public final void a(View view, View view2, int i, int i2) {
-        l61 l61Var = this.uu;
+        e71 e71Var = this.uu;
         if (i2 == 1) {
-            l61Var.b = i;
+            e71Var.b = i;
         } else {
-            l61Var.a = i;
+            e71Var.a = i;
         }
         this.mm = view2;
         int childCount = getChildCount();
         for (int i3 = 0; i3 < childCount; i3++) {
-            ((x10) getChildAt(i3).getLayoutParams()).getClass();
+            ((f20) getChildAt(i3).getLayoutParams()).getClass();
         }
     }
 
-    @Override // defpackage.j61
+    @Override // defpackage.c71
     public final void b(View view, int i) {
-        l61 l61Var = this.uu;
+        e71 e71Var = this.uu;
         if (i == 1) {
-            l61Var.b = 0;
+            e71Var.b = 0;
         } else {
-            l61Var.a = 0;
+            e71Var.a = 0;
         }
         int childCount = getChildCount();
         for (int i2 = 0; i2 < childCount; i2++) {
             View childAt = getChildAt(i2);
-            x10 x10Var = (x10) childAt.getLayoutParams();
-            if (x10Var.a(i)) {
-                u10 u10Var = x10Var.a;
-                if (u10Var != null) {
-                    u10Var.tt(childAt, view, i);
+            f20 f20Var = (f20) childAt.getLayoutParams();
+            if (f20Var.a(i)) {
+                c20 c20Var = f20Var.a;
+                if (c20Var != null) {
+                    c20Var.tt(childAt, view, i);
                 }
                 if (i == 0) {
-                    x10Var.mm = false;
+                    f20Var.mm = false;
                 } else if (i == 1) {
-                    x10Var.nn = false;
+                    f20Var.nn = false;
                 }
             }
         }
         this.mm = null;
     }
 
-    @Override // defpackage.j61
+    @Override // defpackage.c71
     public final void c(View view, int i, int i2, int[] iArr, int i3) {
-        u10 u10Var;
+        c20 c20Var;
         int childCount = getChildCount();
         int iMax = 0;
         int iMax2 = 0;
@@ -270,12 +270,12 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
         for (int i4 = 0; i4 < childCount; i4++) {
             View childAt = getChildAt(i4);
             if (childAt.getVisibility() != 8) {
-                x10 x10Var = (x10) childAt.getLayoutParams();
-                if (x10Var.a(i3) && (u10Var = x10Var.a) != null) {
+                f20 f20Var = (f20) childAt.getLayoutParams();
+                if (f20Var.a(i3) && (c20Var = f20Var.a) != null) {
                     int[] iArr2 = this.g;
                     iArr2[0] = 0;
                     iArr2[1] = 0;
-                    u10Var.nn(childAt, view, i2, iArr2, i3);
+                    c20Var.nn(childAt, view, i2, iArr2, i3);
                     iMax = i > 0 ? Math.max(iMax, iArr2[0]) : Math.min(iMax, iArr2[0]);
                     iMax2 = i2 > 0 ? Math.max(iMax2, iArr2[1]) : Math.min(iMax2, iArr2[1]);
                     z = true;
@@ -291,12 +291,12 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
 
     @Override // android.view.ViewGroup
     public final boolean checkLayoutParams(ViewGroup.LayoutParams layoutParams) {
-        return (layoutParams instanceof x10) && super.checkLayoutParams(layoutParams);
+        return (layoutParams instanceof f20) && super.checkLayoutParams(layoutParams);
     }
 
-    @Override // defpackage.k61
+    @Override // defpackage.d71
     public final void d(View view, int i, int i2, int i3, int i4, int i5, int[] iArr) {
-        u10 u10Var;
+        c20 c20Var;
         int childCount = getChildCount();
         int iMax = 0;
         int iMax2 = 0;
@@ -304,12 +304,12 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
         for (int i6 = 0; i6 < childCount; i6++) {
             View childAt = getChildAt(i6);
             if (childAt.getVisibility() != 8) {
-                x10 x10Var = (x10) childAt.getLayoutParams();
-                if (x10Var.a(i5) && (u10Var = x10Var.a) != null) {
+                f20 f20Var = (f20) childAt.getLayoutParams();
+                if (f20Var.a(i5) && (c20Var = f20Var.a) != null) {
                     int[] iArr2 = this.g;
                     iArr2[0] = 0;
                     iArr2[1] = 0;
-                    u10Var.oo(this, childAt, i2, i3, i4, iArr2);
+                    c20Var.oo(this, childAt, i2, i3, i4, iArr2);
                     iMax = i3 > 0 ? Math.max(iMax, iArr2[0]) : Math.min(iMax, iArr2[0]);
                     iMax2 = i4 > 0 ? Math.max(iMax2, iArr2[1]) : Math.min(iMax2, iArr2[1]);
                     z = true;
@@ -325,9 +325,9 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
 
     @Override // android.view.ViewGroup
     public final boolean drawChild(Canvas canvas, View view, long j) {
-        u10 u10Var = ((x10) view.getLayoutParams()).a;
-        if (u10Var != null) {
-            u10Var.getClass();
+        c20 c20Var = ((f20) view.getLayoutParams()).a;
+        if (c20Var != null) {
+            c20Var.getClass();
         }
         return super.drawChild(canvas, view, j);
     }
@@ -342,32 +342,32 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
         }
     }
 
-    @Override // defpackage.j61
+    @Override // defpackage.c71
     public final void e(View view, int i, int i2, int i3, int i4, int i5) {
         d(view, i, i2, i3, i4, 0, this.h);
     }
 
-    @Override // defpackage.j61
+    @Override // defpackage.c71
     public final boolean f(View view, View view2, int i, int i2) {
         int childCount = getChildCount();
         boolean z = false;
         for (int i3 = 0; i3 < childCount; i3++) {
             View childAt = getChildAt(i3);
             if (childAt.getVisibility() != 8) {
-                x10 x10Var = (x10) childAt.getLayoutParams();
-                u10 u10Var = x10Var.a;
-                if (u10Var != null) {
-                    boolean zSs = u10Var.ss(childAt, i, i2);
+                f20 f20Var = (f20) childAt.getLayoutParams();
+                c20 c20Var = f20Var.a;
+                if (c20Var != null) {
+                    boolean zSs = c20Var.ss(childAt, i, i2);
                     z |= zSs;
                     if (i2 == 0) {
-                        x10Var.mm = zSs;
+                        f20Var.mm = zSs;
                     } else if (i2 == 1) {
-                        x10Var.nn = zSs;
+                        f20Var.nn = zSs;
                     }
                 } else if (i2 == 0) {
-                    x10Var.mm = false;
+                    f20Var.mm = false;
                 } else if (i2 == 1) {
-                    x10Var.nn = false;
+                    f20Var.nn = false;
                 }
             }
         }
@@ -376,15 +376,15 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
 
     @Override // android.view.ViewGroup
     public final ViewGroup.LayoutParams generateDefaultLayoutParams() {
-        return new x10(-2, -2);
+        return new f20(-2, -2);
     }
 
     @Override // android.view.ViewGroup
     public final ViewGroup.LayoutParams generateLayoutParams(ViewGroup.LayoutParams layoutParams) {
-        if (layoutParams instanceof x10) {
-            return new x10((x10) layoutParams);
+        if (layoutParams instanceof f20) {
+            return new f20((f20) layoutParams);
         }
-        return layoutParams instanceof ViewGroup.MarginLayoutParams ? new x10((ViewGroup.MarginLayoutParams) layoutParams) : new x10(layoutParams);
+        return layoutParams instanceof ViewGroup.MarginLayoutParams ? new f20((ViewGroup.MarginLayoutParams) layoutParams) : new f20(layoutParams);
     }
 
     public final List<View> getDependencySortedChildren() {
@@ -392,14 +392,14 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
         return Collections.unmodifiableList(this.c);
     }
 
-    public final ze2 getLastWindowInsets() {
+    public final xg2 getLastWindowInsets() {
         return this.pp;
     }
 
     @Override // android.view.ViewGroup
     public int getNestedScrollAxes() {
-        l61 l61Var = this.uu;
-        return l61Var.a | l61Var.b;
+        e71 e71Var = this.uu;
+        return e71Var.a | e71Var.b;
     }
 
     public Drawable getStatusBarBackground() {
@@ -416,11 +416,11 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
         return Math.max(super.getSuggestedMinimumWidth(), getPaddingRight() + getPaddingLeft());
     }
 
-    public final void h(x10 x10Var, Rect rect, int i, int i2) {
+    public final void h(f20 f20Var, Rect rect, int i, int i2) {
         int width = getWidth();
         int height = getHeight();
-        int iMax = Math.max(getPaddingLeft() + ((ViewGroup.MarginLayoutParams) x10Var).leftMargin, Math.min(rect.left, ((width - getPaddingRight()) - i) - ((ViewGroup.MarginLayoutParams) x10Var).rightMargin));
-        int iMax2 = Math.max(getPaddingTop() + ((ViewGroup.MarginLayoutParams) x10Var).topMargin, Math.min(rect.top, ((height - getPaddingBottom()) - i2) - ((ViewGroup.MarginLayoutParams) x10Var).bottomMargin));
+        int iMax = Math.max(getPaddingLeft() + ((ViewGroup.MarginLayoutParams) f20Var).leftMargin, Math.min(rect.left, ((width - getPaddingRight()) - i) - ((ViewGroup.MarginLayoutParams) f20Var).rightMargin));
+        int iMax2 = Math.max(getPaddingTop() + ((ViewGroup.MarginLayoutParams) f20Var).topMargin, Math.min(rect.top, ((height - getPaddingBottom()) - i2) - ((ViewGroup.MarginLayoutParams) f20Var).bottomMargin));
         rect.set(iMax, iMax2, i + iMax, i2 + iMax2);
     }
 
@@ -428,23 +428,23 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
         if (view.isLayoutRequested() || view.getVisibility() == 8) {
             rect.setEmpty();
         } else if (z) {
-            uc2.a(this, view, rect);
+            pe2.a(this, view, rect);
         } else {
             rect.set(view.getLeft(), view.getTop(), view.getRight(), view.getBottom());
         }
     }
 
     public final ArrayList jj(View view) {
-        wv1 wv1Var = (wv1) this.d.d;
-        int i = wv1Var.e;
+        nx1 nx1Var = (nx1) this.d.d;
+        int i = nx1Var.e;
         ArrayList arrayList = null;
         for (int i2 = 0; i2 < i; i2++) {
-            ArrayList arrayList2 = (ArrayList) wv1Var.h(i2);
+            ArrayList arrayList2 = (ArrayList) nx1Var.h(i2);
             if (arrayList2 != null && arrayList2.contains(view)) {
                 if (arrayList == null) {
                     arrayList = new ArrayList();
                 }
-                arrayList.add(wv1Var.e(i2));
+                arrayList.add(nx1Var.e(i2));
             }
         }
         ArrayList arrayList3 = this.f;
@@ -469,14 +469,14 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
     }
 
     public final boolean nn(View view, int i, int i2) {
-        qh1 qh1Var = zz;
+        aj1 aj1Var = zz;
         Rect rectG = g();
-        uc2.a(this, view, rectG);
+        pe2.a(this, view, rectG);
         try {
             return rectG.contains(i, i2);
         } finally {
             rectG.setEmpty();
-            qh1Var.g(rectG);
+            aj1Var.g(rectG);
         }
     }
 
@@ -486,14 +486,14 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
         ss(false);
         if (this.oo) {
             if (this.nn == null) {
-                this.nn = new y10(this);
+                this.nn = new g20(this);
             }
             getViewTreeObserver().addOnPreDrawListener(this.nn);
         }
         if (this.pp == null) {
-            WeakHashMap weakHashMap = qc2.a;
+            WeakHashMap weakHashMap = le2.a;
             if (getFitsSystemWindows()) {
-                gc2.c(this);
+                be2.c(this);
             }
         }
         this.jj = true;
@@ -519,8 +519,8 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
         if (!this.qq || this.rr == null) {
             return;
         }
-        ze2 ze2Var = this.pp;
-        int iD = ze2Var != null ? ze2Var.d() : 0;
+        xg2 xg2Var = this.pp;
+        int iD = xg2Var != null ? xg2Var.d() : 0;
         if (iD > 0) {
             this.rr.setBounds(0, 0, getWidth(), iD);
             this.rr.draw(canvas);
@@ -543,14 +543,14 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
 
     @Override // android.view.ViewGroup, android.view.View
     public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
-        u10 u10Var;
-        WeakHashMap weakHashMap = qc2.a;
+        c20 c20Var;
+        WeakHashMap weakHashMap = le2.a;
         int layoutDirection = getLayoutDirection();
         ArrayList arrayList = this.c;
         int size = arrayList.size();
         for (int i5 = 0; i5 < size; i5++) {
             View view = (View) arrayList.get(i5);
-            if (view.getVisibility() != 8 && ((u10Var = ((x10) view.getLayoutParams()).a) == null || !u10Var.kk(this, view, layoutDirection))) {
+            if (view.getVisibility() != 8 && ((c20Var = ((f20) view.getLayoutParams()).a) == null || !c20Var.kk(this, view, layoutDirection))) {
                 pp(view, layoutDirection);
             }
         }
@@ -569,7 +569,7 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
         int iMax;
         int iMakeMeasureSpec;
         int iMakeMeasureSpec2;
-        u10 u10Var;
+        c20 c20Var;
         int i4;
         View view;
         int i5;
@@ -591,10 +591,10 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
                 break;
             }
             View childAt = coordinatorLayout.getChildAt(i12);
-            wv1 wv1Var = (wv1) coordinatorLayout.d.d;
-            int i13 = wv1Var.e;
+            nx1 nx1Var = (nx1) coordinatorLayout.d.d;
+            int i13 = nx1Var.e;
             for (int i14 = 0; i14 < i13; i14++) {
-                ArrayList arrayList2 = (ArrayList) wv1Var.h(i14);
+                ArrayList arrayList2 = (ArrayList) nx1Var.h(i14);
                 if (arrayList2 != null && arrayList2.contains(childAt)) {
                     z = true;
                     break loop0;
@@ -607,7 +607,7 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
             if (z) {
                 if (z2) {
                     if (coordinatorLayout.nn == null) {
-                        coordinatorLayout.nn = new y10(coordinatorLayout);
+                        coordinatorLayout.nn = new g20(coordinatorLayout);
                     }
                     coordinatorLayout.getViewTreeObserver().addOnPreDrawListener(coordinatorLayout.nn);
                 }
@@ -623,7 +623,7 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
         int paddingTop = coordinatorLayout.getPaddingTop();
         int paddingRight = coordinatorLayout.getPaddingRight();
         int paddingBottom = coordinatorLayout.getPaddingBottom();
-        WeakHashMap weakHashMap = qc2.a;
+        WeakHashMap weakHashMap = le2.a;
         int layoutDirection = coordinatorLayout.getLayoutDirection();
         boolean z3 = layoutDirection == 1;
         int mode = View.MeasureSpec.getMode(i);
@@ -650,13 +650,13 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
                 suggestedMinimumWidth = i18;
                 i9 = paddingLeft;
             } else {
-                x10 x10Var = (x10) view2.getLayoutParams();
-                int i19 = x10Var.e;
+                f20 f20Var = (f20) view2.getLayoutParams();
+                int i19 = f20Var.e;
                 if (i19 < 0 || mode == 0) {
                     i3 = suggestedMinimumHeight;
                 } else {
                     int iLl = coordinatorLayout.ll(i19);
-                    int i20 = x10Var.c;
+                    int i20 = f20Var.c;
                     if (i20 == 0) {
                         i20 = 8388661;
                     }
@@ -686,8 +686,8 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
                         iMakeMeasureSpec = View.MeasureSpec.makeMeasureSpec(size - iC, mode);
                         iMakeMeasureSpec2 = View.MeasureSpec.makeMeasureSpec(size2 - iA, mode2);
                     }
-                    u10Var = x10Var.a;
-                    if (u10Var != null) {
+                    c20Var = f20Var.a;
+                    if (c20Var != null) {
                         ArrayList arrayList4 = arrayList3;
                         int i21 = iMakeMeasureSpec;
                         i5 = size3;
@@ -699,7 +699,7 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
                         i10 = i18;
                         i11 = i17;
                         int i23 = iMakeMeasureSpec2;
-                        zLl = u10Var.ll(this, view2, i21, i22, i23);
+                        zLl = c20Var.ll(this, view2, i21, i22, i23);
                         view = view2;
                         iMakeMeasureSpec = i21;
                         i6 = i22;
@@ -707,8 +707,8 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
                         if (zLl) {
                             coordinatorLayout = this;
                         }
-                        int iMax2 = Math.max(i10, view.getMeasuredWidth() + i15 + ((ViewGroup.MarginLayoutParams) x10Var).leftMargin + ((ViewGroup.MarginLayoutParams) x10Var).rightMargin);
-                        int iMax3 = Math.max(i8, view.getMeasuredHeight() + i16 + ((ViewGroup.MarginLayoutParams) x10Var).topMargin + ((ViewGroup.MarginLayoutParams) x10Var).bottomMargin);
+                        int iMax2 = Math.max(i10, view.getMeasuredWidth() + i15 + ((ViewGroup.MarginLayoutParams) f20Var).leftMargin + ((ViewGroup.MarginLayoutParams) f20Var).rightMargin);
+                        int iMax3 = Math.max(i8, view.getMeasuredHeight() + i16 + ((ViewGroup.MarginLayoutParams) f20Var).topMargin + ((ViewGroup.MarginLayoutParams) f20Var).bottomMargin);
                         iCombineMeasuredStates = View.combineMeasuredStates(iCombineMeasuredStates, view.getMeasuredState());
                         suggestedMinimumWidth = iMax2;
                         suggestedMinimumHeight = iMax3;
@@ -728,8 +728,8 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
                     }
                     coordinatorLayout = this;
                     coordinatorLayout.measureChildWithMargins(view, iMakeMeasureSpec, i6, i4, 0);
-                    int iMax4 = Math.max(i10, view.getMeasuredWidth() + i15 + ((ViewGroup.MarginLayoutParams) x10Var).leftMargin + ((ViewGroup.MarginLayoutParams) x10Var).rightMargin);
-                    int iMax5 = Math.max(i8, view.getMeasuredHeight() + i16 + ((ViewGroup.MarginLayoutParams) x10Var).topMargin + ((ViewGroup.MarginLayoutParams) x10Var).bottomMargin);
+                    int iMax4 = Math.max(i10, view.getMeasuredWidth() + i15 + ((ViewGroup.MarginLayoutParams) f20Var).leftMargin + ((ViewGroup.MarginLayoutParams) f20Var).rightMargin);
+                    int iMax5 = Math.max(i8, view.getMeasuredHeight() + i16 + ((ViewGroup.MarginLayoutParams) f20Var).topMargin + ((ViewGroup.MarginLayoutParams) f20Var).bottomMargin);
                     iCombineMeasuredStates = View.combineMeasuredStates(iCombineMeasuredStates, view.getMeasuredState());
                     suggestedMinimumWidth = iMax4;
                     suggestedMinimumHeight = iMax5;
@@ -742,8 +742,8 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
                     iMakeMeasureSpec = i;
                     iMakeMeasureSpec2 = i2;
                 }
-                u10Var = x10Var.a;
-                if (u10Var != null) {
+                c20Var = f20Var.a;
+                if (c20Var != null) {
                     ArrayList arrayList5 = arrayList3;
                     int i26 = iMakeMeasureSpec;
                     i5 = size3;
@@ -755,7 +755,7 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
                     i10 = i18;
                     i11 = i17;
                     int i28 = iMakeMeasureSpec2;
-                    zLl = u10Var.ll(this, view2, i26, i27, i28);
+                    zLl = c20Var.ll(this, view2, i26, i27, i28);
                     view = view2;
                     iMakeMeasureSpec = i26;
                     i6 = i27;
@@ -763,8 +763,8 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
                     if (zLl) {
                         coordinatorLayout = this;
                     }
-                    int iMax6 = Math.max(i10, view.getMeasuredWidth() + i15 + ((ViewGroup.MarginLayoutParams) x10Var).leftMargin + ((ViewGroup.MarginLayoutParams) x10Var).rightMargin);
-                    int iMax7 = Math.max(i8, view.getMeasuredHeight() + i16 + ((ViewGroup.MarginLayoutParams) x10Var).topMargin + ((ViewGroup.MarginLayoutParams) x10Var).bottomMargin);
+                    int iMax6 = Math.max(i10, view.getMeasuredWidth() + i15 + ((ViewGroup.MarginLayoutParams) f20Var).leftMargin + ((ViewGroup.MarginLayoutParams) f20Var).rightMargin);
+                    int iMax7 = Math.max(i8, view.getMeasuredHeight() + i16 + ((ViewGroup.MarginLayoutParams) f20Var).topMargin + ((ViewGroup.MarginLayoutParams) f20Var).bottomMargin);
                     iCombineMeasuredStates = View.combineMeasuredStates(iCombineMeasuredStates, view.getMeasuredState());
                     suggestedMinimumWidth = iMax6;
                     suggestedMinimumHeight = iMax7;
@@ -784,8 +784,8 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
                 }
                 coordinatorLayout = this;
                 coordinatorLayout.measureChildWithMargins(view, iMakeMeasureSpec, i6, i4, 0);
-                int iMax8 = Math.max(i10, view.getMeasuredWidth() + i15 + ((ViewGroup.MarginLayoutParams) x10Var).leftMargin + ((ViewGroup.MarginLayoutParams) x10Var).rightMargin);
-                int iMax9 = Math.max(i8, view.getMeasuredHeight() + i16 + ((ViewGroup.MarginLayoutParams) x10Var).topMargin + ((ViewGroup.MarginLayoutParams) x10Var).bottomMargin);
+                int iMax8 = Math.max(i10, view.getMeasuredWidth() + i15 + ((ViewGroup.MarginLayoutParams) f20Var).leftMargin + ((ViewGroup.MarginLayoutParams) f20Var).rightMargin);
+                int iMax9 = Math.max(i8, view.getMeasuredHeight() + i16 + ((ViewGroup.MarginLayoutParams) f20Var).topMargin + ((ViewGroup.MarginLayoutParams) f20Var).bottomMargin);
                 iCombineMeasuredStates = View.combineMeasuredStates(iCombineMeasuredStates, view.getMeasuredState());
                 suggestedMinimumWidth = iMax8;
                 suggestedMinimumHeight = iMax9;
@@ -806,9 +806,9 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
         for (int i = 0; i < childCount; i++) {
             View childAt = getChildAt(i);
             if (childAt.getVisibility() != 8) {
-                x10 x10Var = (x10) childAt.getLayoutParams();
-                if (x10Var.a(0)) {
-                    u10 u10Var = x10Var.a;
+                f20 f20Var = (f20) childAt.getLayoutParams();
+                if (f20Var.a(0)) {
+                    c20 c20Var = f20Var.a;
                 }
             }
         }
@@ -817,15 +817,15 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
 
     @Override // android.view.ViewGroup, android.view.ViewParent
     public final boolean onNestedPreFling(View view, float f, float f2) {
-        u10 u10Var;
+        c20 c20Var;
         int childCount = getChildCount();
         boolean zMm = false;
         for (int i = 0; i < childCount; i++) {
             View childAt = getChildAt(i);
             if (childAt.getVisibility() != 8) {
-                x10 x10Var = (x10) childAt.getLayoutParams();
-                if (x10Var.a(0) && (u10Var = x10Var.a) != null) {
-                    zMm |= u10Var.mm(view);
+                f20 f20Var = (f20) childAt.getLayoutParams();
+                if (f20Var.a(0) && (c20Var = f20Var.a) != null) {
+                    zMm |= c20Var.mm(view);
                 }
             }
         }
@@ -850,20 +850,20 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
     @Override // android.view.View
     public final void onRestoreInstanceState(Parcelable parcelable) {
         Parcelable parcelable2;
-        if (!(parcelable instanceof z10)) {
+        if (!(parcelable instanceof h20)) {
             super.onRestoreInstanceState(parcelable);
             return;
         }
-        z10 z10Var = (z10) parcelable;
-        super.onRestoreInstanceState(z10Var.c);
-        SparseArray sparseArray = z10Var.e;
+        h20 h20Var = (h20) parcelable;
+        super.onRestoreInstanceState(h20Var.c);
+        SparseArray sparseArray = h20Var.e;
         int childCount = getChildCount();
         for (int i = 0; i < childCount; i++) {
             View childAt = getChildAt(i);
             int id = childAt.getId();
-            u10 u10Var = mm(childAt).a;
-            if (id != -1 && u10Var != null && (parcelable2 = (Parcelable) sparseArray.get(id)) != null) {
-                u10Var.qq(childAt, parcelable2);
+            c20 c20Var = mm(childAt).a;
+            if (id != -1 && c20Var != null && (parcelable2 = (Parcelable) sparseArray.get(id)) != null) {
+                c20Var.qq(childAt, parcelable2);
             }
         }
     }
@@ -871,19 +871,19 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
     @Override // android.view.View
     public final Parcelable onSaveInstanceState() {
         Parcelable parcelableRr;
-        z10 z10Var = new z10(super.onSaveInstanceState());
+        h20 h20Var = new h20(super.onSaveInstanceState());
         SparseArray sparseArray = new SparseArray();
         int childCount = getChildCount();
         for (int i = 0; i < childCount; i++) {
             View childAt = getChildAt(i);
             int id = childAt.getId();
-            u10 u10Var = ((x10) childAt.getLayoutParams()).a;
-            if (id != -1 && u10Var != null && (parcelableRr = u10Var.rr(childAt)) != null) {
+            c20 c20Var = ((f20) childAt.getLayoutParams()).a;
+            if (id != -1 && c20Var != null && (parcelableRr = c20Var.rr(childAt)) != null) {
                 sparseArray.append(id, parcelableRr);
             }
         }
-        z10Var.e = sparseArray;
-        return z10Var;
+        h20Var.e = sparseArray;
+        return h20Var;
     }
 
     @Override // android.view.ViewGroup, android.view.ViewParent
@@ -931,9 +931,9 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
             return zUu;
         }
         zQq = false;
-        u10 u10Var = ((x10) this.ll.getLayoutParams()).a;
-        if (u10Var != null) {
-            zUu = u10Var.uu(this.ll, motionEvent);
+        c20 c20Var = ((f20) this.ll.getLayoutParams()).a;
+        if (c20Var != null) {
+            zUu = c20Var.uu(this.ll, motionEvent);
         } else {
             zUu = false;
         }
@@ -970,11 +970,11 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
         int i7;
         int i8;
         int i9;
-        x10 x10Var;
+        f20 f20Var;
         int i10;
         View view;
-        u10 u10Var;
-        WeakHashMap weakHashMap = qc2.a;
+        c20 c20Var;
+        WeakHashMap weakHashMap = le2.a;
         int layoutDirection = getLayoutDirection();
         ArrayList arrayList2 = this.c;
         int size = arrayList2.size();
@@ -983,19 +983,19 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
         Rect rectG3 = g();
         int i11 = 0;
         while (true) {
-            qh1 qh1Var = zz;
+            aj1 aj1Var = zz;
             if (i11 >= size) {
                 Rect rect2 = rectG3;
                 rectG.setEmpty();
-                qh1Var.g(rectG);
+                aj1Var.g(rectG);
                 rectG2.setEmpty();
-                qh1Var.g(rectG2);
+                aj1Var.g(rectG2);
                 rect2.setEmpty();
-                qh1Var.g(rect2);
+                aj1Var.g(rect2);
                 return;
             }
             View view2 = (View) arrayList2.get(i11);
-            x10 x10Var2 = (x10) view2.getLayoutParams();
+            f20 f20Var2 = (f20) view2.getLayoutParams();
             if (i == 0 && view2.getVisibility() == 8) {
                 arrayList = arrayList2;
                 i3 = size;
@@ -1004,56 +1004,56 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
             } else {
                 int i12 = 0;
                 while (i12 < i11) {
-                    if (x10Var2.ll == ((View) arrayList2.get(i12))) {
-                        x10 x10Var3 = (x10) view2.getLayoutParams();
-                        if (x10Var3.kk != null) {
+                    if (f20Var2.ll == ((View) arrayList2.get(i12))) {
+                        f20 f20Var3 = (f20) view2.getLayoutParams();
+                        if (f20Var3.kk != null) {
                             Rect rectG4 = g();
                             Rect rectG5 = g();
-                            x10 x10Var4 = x10Var2;
+                            f20 f20Var4 = f20Var2;
                             Rect rectG6 = g();
-                            uc2.a(this, x10Var3.kk, rectG4);
+                            pe2.a(this, f20Var3.kk, rectG4);
                             ii(view2, rectG5, false);
                             int measuredWidth = view2.getMeasuredWidth();
                             View view3 = view2;
                             int measuredHeight = view3.getMeasuredHeight();
-                            x10Var = x10Var4;
+                            f20Var = f20Var4;
                             i10 = i12;
                             layoutDirection = layoutDirection;
                             view = view3;
-                            kk(layoutDirection, rectG4, rectG6, x10Var3, measuredWidth, measuredHeight);
+                            kk(layoutDirection, rectG4, rectG6, f20Var3, measuredWidth, measuredHeight);
                             boolean z3 = (rectG6.left == rectG5.left && rectG6.top == rectG5.top) ? false : true;
-                            h(x10Var3, rectG6, measuredWidth, measuredHeight);
+                            h(f20Var3, rectG6, measuredWidth, measuredHeight);
                             int i13 = rectG6.left - rectG5.left;
                             int i14 = rectG6.top - rectG5.top;
                             if (i13 != 0) {
-                                WeakHashMap weakHashMap2 = qc2.a;
+                                WeakHashMap weakHashMap2 = le2.a;
                                 view.offsetLeftAndRight(i13);
                             }
                             if (i14 != 0) {
-                                WeakHashMap weakHashMap3 = qc2.a;
+                                WeakHashMap weakHashMap3 = le2.a;
                                 view.offsetTopAndBottom(i14);
                             }
-                            if (z3 && (u10Var = x10Var3.a) != null) {
-                                u10Var.h(this, view, x10Var3.kk);
+                            if (z3 && (c20Var = f20Var3.a) != null) {
+                                c20Var.h(this, view, f20Var3.kk);
                             }
                             rectG4.setEmpty();
-                            qh1Var.g(rectG4);
+                            aj1Var.g(rectG4);
                             rectG5.setEmpty();
-                            qh1Var.g(rectG5);
+                            aj1Var.g(rectG5);
                             rectG6.setEmpty();
-                            qh1Var.g(rectG6);
+                            aj1Var.g(rectG6);
                         } else {
-                            x10Var = x10Var2;
+                            f20Var = f20Var2;
                             i10 = i12;
                             view = view2;
                         }
                     } else {
-                        x10Var = x10Var2;
+                        f20Var = f20Var2;
                         i10 = i12;
                         view = view2;
                     }
                     i12 = i10 + 1;
-                    x10Var2 = x10Var;
+                    f20Var2 = f20Var;
                     view2 = view;
                     arrayList2 = arrayList2;
                     size = size;
@@ -1061,14 +1061,14 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
                     rectG3 = rectG3;
                 }
                 ArrayList arrayList3 = arrayList2;
-                x10 x10Var5 = x10Var2;
+                f20 f20Var5 = f20Var2;
                 int i15 = size;
                 Rect rect3 = rectG3;
                 i2 = i11;
                 View view4 = view2;
                 ii(view4, rectG2, true);
-                if (x10Var5.g != 0 && !rectG2.isEmpty()) {
-                    int absoluteGravity = Gravity.getAbsoluteGravity(x10Var5.g, layoutDirection);
+                if (f20Var5.g != 0 && !rectG2.isEmpty()) {
+                    int absoluteGravity = Gravity.getAbsoluteGravity(f20Var5.g, layoutDirection);
                     int i16 = absoluteGravity & 112;
                     if (i16 == 48) {
                         rectG.top = Math.max(rectG.top, rectG2.bottom);
@@ -1082,46 +1082,46 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
                         rectG.right = Math.max(rectG.right, getWidth() - rectG2.left);
                     }
                 }
-                if (x10Var5.h != 0 && view4.getVisibility() == 0) {
-                    WeakHashMap weakHashMap4 = qc2.a;
+                if (f20Var5.h != 0 && view4.getVisibility() == 0) {
+                    WeakHashMap weakHashMap4 = le2.a;
                     if (view4.isLaidOut() && view4.getWidth() > 0 && view4.getHeight() > 0) {
-                        x10 x10Var6 = (x10) view4.getLayoutParams();
-                        u10 u10Var2 = x10Var6.a;
+                        f20 f20Var6 = (f20) view4.getLayoutParams();
+                        c20 c20Var2 = f20Var6.a;
                         Rect rectG7 = g();
                         Rect rectG8 = g();
                         rectG8.set(view4.getLeft(), view4.getTop(), view4.getRight(), view4.getBottom());
-                        if (u10Var2 == null || !u10Var2.e(view4)) {
+                        if (c20Var2 == null || !c20Var2.e(view4)) {
                             rectG7.set(rectG8);
                         } else if (!rectG8.contains(rectG7)) {
                             throw new IllegalArgumentException("Rect should be within the child's bounds. Rect:" + rectG7.toShortString() + " | Bounds:" + rectG8.toShortString());
                         }
                         rectG8.setEmpty();
-                        qh1Var.g(rectG8);
+                        aj1Var.g(rectG8);
                         if (rectG7.isEmpty()) {
                             rectG7.setEmpty();
-                            qh1Var.g(rectG7);
+                            aj1Var.g(rectG7);
                         } else {
-                            int absoluteGravity2 = Gravity.getAbsoluteGravity(x10Var6.h, layoutDirection);
-                            if ((absoluteGravity2 & 48) != 48 || (i8 = (rectG7.top - ((ViewGroup.MarginLayoutParams) x10Var6).topMargin) - x10Var6.jj) >= (i9 = rectG.top)) {
+                            int absoluteGravity2 = Gravity.getAbsoluteGravity(f20Var6.h, layoutDirection);
+                            if ((absoluteGravity2 & 48) != 48 || (i8 = (rectG7.top - ((ViewGroup.MarginLayoutParams) f20Var6).topMargin) - f20Var6.jj) >= (i9 = rectG.top)) {
                                 z = false;
                             } else {
                                 uu(view4, i9 - i8);
                                 z = true;
                             }
-                            if ((absoluteGravity2 & 80) == 80 && (height = ((getHeight() - rectG7.bottom) - ((ViewGroup.MarginLayoutParams) x10Var6).bottomMargin) + x10Var6.jj) < (i7 = rectG.bottom)) {
+                            if ((absoluteGravity2 & 80) == 80 && (height = ((getHeight() - rectG7.bottom) - ((ViewGroup.MarginLayoutParams) f20Var6).bottomMargin) + f20Var6.jj) < (i7 = rectG.bottom)) {
                                 uu(view4, height - i7);
                                 z = true;
                             }
                             if (!z) {
                                 uu(view4, 0);
                             }
-                            if ((absoluteGravity2 & 3) != 3 || (i5 = (rectG7.left - ((ViewGroup.MarginLayoutParams) x10Var6).leftMargin) - x10Var6.ii) >= (i6 = rectG.left)) {
+                            if ((absoluteGravity2 & 3) != 3 || (i5 = (rectG7.left - ((ViewGroup.MarginLayoutParams) f20Var6).leftMargin) - f20Var6.ii) >= (i6 = rectG.left)) {
                                 z2 = false;
                             } else {
                                 tt(view4, i6 - i5);
                                 z2 = true;
                             }
-                            if ((absoluteGravity2 & 5) == 5 && (width = ((getWidth() - rectG7.right) - ((ViewGroup.MarginLayoutParams) x10Var6).rightMargin) + x10Var6.ii) < (i4 = rectG.right)) {
+                            if ((absoluteGravity2 & 5) == 5 && (width = ((getWidth() - rectG7.right) - ((ViewGroup.MarginLayoutParams) f20Var6).rightMargin) + f20Var6.ii) < (i4 = rectG.right)) {
                                 tt(view4, width - i4);
                                 z2 = true;
                             }
@@ -1129,18 +1129,18 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
                                 tt(view4, 0);
                             }
                             rectG7.setEmpty();
-                            qh1Var.g(rectG7);
+                            aj1Var.g(rectG7);
                         }
                     }
                 }
                 if (i != 2) {
                     rect = rect3;
-                    rect.set(((x10) view4.getLayoutParams()).oo);
+                    rect.set(((f20) view4.getLayoutParams()).oo);
                     if (rect.equals(rectG2)) {
                         arrayList = arrayList3;
                         i3 = i15;
                     } else {
-                        ((x10) view4.getLayoutParams()).oo.set(rectG2);
+                        ((f20) view4.getLayoutParams()).oo.set(rectG2);
                     }
                 } else {
                     rect = rect3;
@@ -1151,9 +1151,9 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
                     arrayList = arrayList3;
                     if (i18 < i3) {
                         View view5 = (View) arrayList.get(i18);
-                        u10 u10Var3 = ((x10) view5.getLayoutParams()).a;
-                        if (u10Var3 != null) {
-                            u10Var3.f(view5);
+                        c20 c20Var3 = ((f20) view5.getLayoutParams()).a;
+                        if (c20Var3 != null) {
+                            c20Var3.f(view5);
                         }
                         i18++;
                         arrayList3 = arrayList;
@@ -1169,39 +1169,39 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
 
     public final void pp(View view, int i) {
         int i2;
-        x10 x10Var = (x10) view.getLayoutParams();
-        View view2 = x10Var.kk;
-        qh1 qh1Var = zz;
+        f20 f20Var = (f20) view.getLayoutParams();
+        View view2 = f20Var.kk;
+        aj1 aj1Var = zz;
         if (view2 != null) {
             Rect rectG = g();
             Rect rectG2 = g();
             try {
-                uc2.a(this, view2, rectG);
-                x10 x10Var2 = (x10) view.getLayoutParams();
+                pe2.a(this, view2, rectG);
+                f20 f20Var2 = (f20) view.getLayoutParams();
                 int measuredWidth = view.getMeasuredWidth();
                 int measuredHeight = view.getMeasuredHeight();
-                kk(i, rectG, rectG2, x10Var2, measuredWidth, measuredHeight);
-                h(x10Var2, rectG2, measuredWidth, measuredHeight);
+                kk(i, rectG, rectG2, f20Var2, measuredWidth, measuredHeight);
+                h(f20Var2, rectG2, measuredWidth, measuredHeight);
                 view.layout(rectG2.left, rectG2.top, rectG2.right, rectG2.bottom);
                 return;
             } finally {
                 rectG.setEmpty();
-                qh1Var.g(rectG);
+                aj1Var.g(rectG);
                 rectG2.setEmpty();
-                qh1Var.g(rectG2);
+                aj1Var.g(rectG2);
             }
         }
-        if (x10Var.f != -1) {
-            e40.f("An anchor may not be changed after CoordinatorLayout measurement begins before layout is complete.");
+        if (f20Var.f != -1) {
+            m40.f("An anchor may not be changed after CoordinatorLayout measurement begins before layout is complete.");
             return;
         }
-        int i3 = x10Var.e;
+        int i3 = f20Var.e;
         if (i3 < 0) {
-            x10 x10Var3 = (x10) view.getLayoutParams();
+            f20 f20Var3 = (f20) view.getLayoutParams();
             Rect rectG3 = g();
-            rectG3.set(getPaddingLeft() + ((ViewGroup.MarginLayoutParams) x10Var3).leftMargin, getPaddingTop() + ((ViewGroup.MarginLayoutParams) x10Var3).topMargin, (getWidth() - getPaddingRight()) - ((ViewGroup.MarginLayoutParams) x10Var3).rightMargin, (getHeight() - getPaddingBottom()) - ((ViewGroup.MarginLayoutParams) x10Var3).bottomMargin);
+            rectG3.set(getPaddingLeft() + ((ViewGroup.MarginLayoutParams) f20Var3).leftMargin, getPaddingTop() + ((ViewGroup.MarginLayoutParams) f20Var3).topMargin, (getWidth() - getPaddingRight()) - ((ViewGroup.MarginLayoutParams) f20Var3).rightMargin, (getHeight() - getPaddingBottom()) - ((ViewGroup.MarginLayoutParams) f20Var3).bottomMargin);
             if (this.pp != null) {
-                WeakHashMap weakHashMap = qc2.a;
+                WeakHashMap weakHashMap = le2.a;
                 if (getFitsSystemWindows() && !view.getFitsSystemWindows()) {
                     rectG3.left = this.pp.b() + rectG3.left;
                     rectG3.top = this.pp.d() + rectG3.top;
@@ -1210,7 +1210,7 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
                 }
             }
             Rect rectG4 = g();
-            int i4 = x10Var3.c;
+            int i4 = f20Var3.c;
             if ((i4 & 7) == 0) {
                 i4 |= 8388611;
             }
@@ -1220,13 +1220,13 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
             Gravity.apply(i4, view.getMeasuredWidth(), view.getMeasuredHeight(), rectG3, rectG4, i);
             view.layout(rectG4.left, rectG4.top, rectG4.right, rectG4.bottom);
             rectG3.setEmpty();
-            qh1Var.g(rectG3);
+            aj1Var.g(rectG3);
             rectG4.setEmpty();
-            qh1Var.g(rectG4);
+            aj1Var.g(rectG4);
             return;
         }
-        x10 x10Var4 = (x10) view.getLayoutParams();
-        int i5 = x10Var4.c;
+        f20 f20Var4 = (f20) view.getLayoutParams();
+        int i5 = f20Var4.c;
         if (i5 == 0) {
             i5 = 8388661;
         }
@@ -1251,8 +1251,8 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
         } else {
             i2 = measuredHeight2 / 2;
         }
-        int iMax = Math.max(getPaddingLeft() + ((ViewGroup.MarginLayoutParams) x10Var4).leftMargin, Math.min(iLl, ((width - getPaddingRight()) - measuredWidth2) - ((ViewGroup.MarginLayoutParams) x10Var4).rightMargin));
-        int iMax2 = Math.max(getPaddingTop() + ((ViewGroup.MarginLayoutParams) x10Var4).topMargin, Math.min(i2, ((height - getPaddingBottom()) - measuredHeight2) - ((ViewGroup.MarginLayoutParams) x10Var4).bottomMargin));
+        int iMax = Math.max(getPaddingLeft() + ((ViewGroup.MarginLayoutParams) f20Var4).leftMargin, Math.min(iLl, ((width - getPaddingRight()) - measuredWidth2) - ((ViewGroup.MarginLayoutParams) f20Var4).rightMargin));
+        int iMax2 = Math.max(getPaddingTop() + ((ViewGroup.MarginLayoutParams) f20Var4).topMargin, Math.min(i2, ((height - getPaddingBottom()) - measuredHeight2) - ((ViewGroup.MarginLayoutParams) f20Var4).bottomMargin));
         view.layout(iMax, iMax2, measuredWidth2 + iMax, measuredHeight2 + iMax2);
     }
 
@@ -1274,24 +1274,24 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
         boolean zJj = false;
         for (int i3 = 0; i3 < size; i3++) {
             View view = (View) arrayList.get(i3);
-            u10 u10Var = ((x10) view.getLayoutParams()).a;
+            c20 c20Var = ((f20) view.getLayoutParams()).a;
             if (zJj) {
-                if (actionMasked != 0 && u10Var != null) {
+                if (actionMasked != 0 && c20Var != null) {
                     if (motionEventObtain == null) {
                         long jUptimeMillis = SystemClock.uptimeMillis();
                         motionEventObtain = MotionEvent.obtain(jUptimeMillis, jUptimeMillis, 3, 0.0f, 0.0f, 0);
                     }
                     if (i == 0) {
-                        u10Var.jj(this, view, motionEventObtain);
+                        c20Var.jj(this, view, motionEventObtain);
                     } else if (i == 1) {
-                        u10Var.uu(view, motionEventObtain);
+                        c20Var.uu(view, motionEventObtain);
                     }
                 }
-            } else if (u10Var != null) {
+            } else if (c20Var != null) {
                 if (i == 0) {
-                    zJj = u10Var.jj(this, view, motionEvent);
+                    zJj = c20Var.jj(this, view, motionEvent);
                 } else if (i == 1) {
-                    zJj = u10Var.uu(view, motionEvent);
+                    zJj = c20Var.uu(view, motionEvent);
                 }
                 if (zJj) {
                     this.ll = view;
@@ -1304,8 +1304,8 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
 
     @Override // android.view.ViewGroup, android.view.ViewParent
     public final boolean requestChildRectangleOnScreen(View view, Rect rect, boolean z) {
-        u10 u10Var = ((x10) view.getLayoutParams()).a;
-        if (u10Var == null || !u10Var.pp(this, view, rect)) {
+        c20 c20Var = ((f20) view.getLayoutParams()).a;
+        if (c20Var == null || !c20Var.pp(this, view, rect)) {
             return super.requestChildRectangleOnScreen(view, rect, z);
         }
         return true;
@@ -1328,38 +1328,38 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
     /* JADX WARN: Code duplicated, block: B:98:0x0087 A[SYNTHETIC] */
     /*  JADX ERROR: JadxRuntimeException in pass: RegionMakerVisitor
         jadx.core.utils.exceptions.JadxRuntimeException: Not found exit edge by exit block: B:36:0x0091
-        	at jadx.core.dex.visitors.regions.maker.LoopRegionMaker.checkLoopExits(LoopRegionMaker.java:272)
-        	at jadx.core.dex.visitors.regions.maker.LoopRegionMaker.makeLoopRegion(LoopRegionMaker.java:237)
-        	at jadx.core.dex.visitors.regions.maker.LoopRegionMaker.process(LoopRegionMaker.java:80)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.traverse(RegionMaker.java:92)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.makeRegion(RegionMaker.java:69)
-        	at jadx.core.dex.visitors.regions.maker.IfRegionMaker.process(IfRegionMaker.java:117)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.traverse(RegionMaker.java:109)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.makeRegion(RegionMaker.java:69)
-        	at jadx.core.dex.visitors.regions.maker.IfRegionMaker.process(IfRegionMaker.java:111)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.traverse(RegionMaker.java:109)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.makeRegion(RegionMaker.java:69)
-        	at jadx.core.dex.visitors.regions.maker.IfRegionMaker.process(IfRegionMaker.java:111)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.traverse(RegionMaker.java:109)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.makeRegion(RegionMaker.java:69)
-        	at jadx.core.dex.visitors.regions.maker.IfRegionMaker.process(IfRegionMaker.java:111)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.traverse(RegionMaker.java:109)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.makeRegion(RegionMaker.java:69)
-        	at jadx.core.dex.visitors.regions.maker.LoopRegionMaker.makeEndlessLoop(LoopRegionMaker.java:590)
-        	at jadx.core.dex.visitors.regions.maker.LoopRegionMaker.process(LoopRegionMaker.java:82)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.traverse(RegionMaker.java:92)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.makeRegion(RegionMaker.java:69)
-        	at jadx.core.dex.visitors.regions.maker.IfRegionMaker.process(IfRegionMaker.java:117)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.traverse(RegionMaker.java:109)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.makeRegion(RegionMaker.java:69)
-        	at jadx.core.dex.visitors.regions.maker.IfRegionMaker.process(IfRegionMaker.java:117)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.traverse(RegionMaker.java:109)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.makeRegion(RegionMaker.java:69)
-        	at jadx.core.dex.visitors.regions.maker.LoopRegionMaker.process(LoopRegionMaker.java:162)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.traverse(RegionMaker.java:92)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.makeRegion(RegionMaker.java:69)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.makeMthRegion(RegionMaker.java:49)
-        	at jadx.core.dex.visitors.regions.RegionMakerVisitor.visit(RegionMakerVisitor.java:25)
+            at jadx.core.dex.visitors.regions.maker.LoopRegionMaker.checkLoopExits(LoopRegionMaker.java:272)
+            at jadx.core.dex.visitors.regions.maker.LoopRegionMaker.makeLoopRegion(LoopRegionMaker.java:237)
+            at jadx.core.dex.visitors.regions.maker.LoopRegionMaker.process(LoopRegionMaker.java:80)
+            at jadx.core.dex.visitors.regions.maker.RegionMaker.traverse(RegionMaker.java:92)
+            at jadx.core.dex.visitors.regions.maker.RegionMaker.makeRegion(RegionMaker.java:69)
+            at jadx.core.dex.visitors.regions.maker.IfRegionMaker.process(IfRegionMaker.java:117)
+            at jadx.core.dex.visitors.regions.maker.RegionMaker.traverse(RegionMaker.java:109)
+            at jadx.core.dex.visitors.regions.maker.RegionMaker.makeRegion(RegionMaker.java:69)
+            at jadx.core.dex.visitors.regions.maker.IfRegionMaker.process(IfRegionMaker.java:111)
+            at jadx.core.dex.visitors.regions.maker.RegionMaker.traverse(RegionMaker.java:109)
+            at jadx.core.dex.visitors.regions.maker.RegionMaker.makeRegion(RegionMaker.java:69)
+            at jadx.core.dex.visitors.regions.maker.IfRegionMaker.process(IfRegionMaker.java:111)
+            at jadx.core.dex.visitors.regions.maker.RegionMaker.traverse(RegionMaker.java:109)
+            at jadx.core.dex.visitors.regions.maker.RegionMaker.makeRegion(RegionMaker.java:69)
+            at jadx.core.dex.visitors.regions.maker.IfRegionMaker.process(IfRegionMaker.java:111)
+            at jadx.core.dex.visitors.regions.maker.RegionMaker.traverse(RegionMaker.java:109)
+            at jadx.core.dex.visitors.regions.maker.RegionMaker.makeRegion(RegionMaker.java:69)
+            at jadx.core.dex.visitors.regions.maker.LoopRegionMaker.makeEndlessLoop(LoopRegionMaker.java:590)
+            at jadx.core.dex.visitors.regions.maker.LoopRegionMaker.process(LoopRegionMaker.java:82)
+            at jadx.core.dex.visitors.regions.maker.RegionMaker.traverse(RegionMaker.java:92)
+            at jadx.core.dex.visitors.regions.maker.RegionMaker.makeRegion(RegionMaker.java:69)
+            at jadx.core.dex.visitors.regions.maker.IfRegionMaker.process(IfRegionMaker.java:117)
+            at jadx.core.dex.visitors.regions.maker.RegionMaker.traverse(RegionMaker.java:109)
+            at jadx.core.dex.visitors.regions.maker.RegionMaker.makeRegion(RegionMaker.java:69)
+            at jadx.core.dex.visitors.regions.maker.IfRegionMaker.process(IfRegionMaker.java:117)
+            at jadx.core.dex.visitors.regions.maker.RegionMaker.traverse(RegionMaker.java:109)
+            at jadx.core.dex.visitors.regions.maker.RegionMaker.makeRegion(RegionMaker.java:69)
+            at jadx.core.dex.visitors.regions.maker.LoopRegionMaker.process(LoopRegionMaker.java:162)
+            at jadx.core.dex.visitors.regions.maker.RegionMaker.traverse(RegionMaker.java:92)
+            at jadx.core.dex.visitors.regions.maker.RegionMaker.makeRegion(RegionMaker.java:69)
+            at jadx.core.dex.visitors.regions.maker.RegionMaker.makeMthRegion(RegionMaker.java:49)
+            at jadx.core.dex.visitors.regions.RegionMakerVisitor.visit(RegionMakerVisitor.java:25)
         */
     public final void rr() {
         /*
@@ -1393,12 +1393,12 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
                     this.rr.setState(getDrawableState());
                 }
                 Drawable drawable3 = this.rr;
-                WeakHashMap weakHashMap = qc2.a;
+                WeakHashMap weakHashMap = le2.a;
                 drawable3.setLayoutDirection(getLayoutDirection());
                 this.rr.setVisible(getVisibility() == 0, false);
                 this.rr.setCallback(this);
             }
-            WeakHashMap weakHashMap2 = qc2.a;
+            WeakHashMap weakHashMap2 = le2.a;
             postInvalidateOnAnimation();
         }
     }
@@ -1426,20 +1426,20 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
         int childCount = getChildCount();
         for (int i = 0; i < childCount; i++) {
             View childAt = getChildAt(i);
-            u10 u10Var = ((x10) childAt.getLayoutParams()).a;
-            if (u10Var != null) {
+            c20 c20Var = ((f20) childAt.getLayoutParams()).a;
+            if (c20Var != null) {
                 long jUptimeMillis = SystemClock.uptimeMillis();
                 MotionEvent motionEventObtain = MotionEvent.obtain(jUptimeMillis, jUptimeMillis, 3, 0.0f, 0.0f, 0);
                 if (z) {
-                    u10Var.jj(this, childAt, motionEventObtain);
+                    c20Var.jj(this, childAt, motionEventObtain);
                 } else {
-                    u10Var.uu(childAt, motionEventObtain);
+                    c20Var.uu(childAt, motionEventObtain);
                 }
                 motionEventObtain.recycle();
             }
         }
         for (int i2 = 0; i2 < childCount; i2++) {
-            ((x10) getChildAt(i2).getLayoutParams()).getClass();
+            ((f20) getChildAt(i2).getLayoutParams()).getClass();
         }
         this.ll = null;
         this.ii = false;
@@ -1451,9 +1451,9 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
     }
 
     public final void vv() {
-        WeakHashMap weakHashMap = qc2.a;
+        WeakHashMap weakHashMap = le2.a;
         if (!getFitsSystemWindows()) {
-            ic2.ii(this, null);
+            de2.ii(this, null);
             return;
         }
         ag agVar = this.tt;
@@ -1461,13 +1461,13 @@ public class CoordinatorLayout extends ViewGroup implements j61, k61 {
             agVar = new ag((Object) this, (byte) 14);
             this.tt = agVar;
         }
-        ic2.ii(this, agVar);
+        de2.ii(this, agVar);
         setSystemUiVisibility(1280);
     }
 
     @Override // android.view.ViewGroup
     public final ViewGroup.LayoutParams generateLayoutParams(AttributeSet attributeSet) {
-        return new x10(getContext(), attributeSet);
+        return new f20(getContext(), attributeSet);
     }
 
     public CoordinatorLayout(Context context) {

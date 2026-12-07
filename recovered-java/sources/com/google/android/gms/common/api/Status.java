@@ -4,28 +4,28 @@ import android.app.PendingIntent;
 import android.os.Parcel;
 import android.os.Parcelable;
 import com.google.android.gms.common.internal.ReflectedParcelable;
+import defpackage.ak1;
 import defpackage.c1;
-import defpackage.f00;
-import defpackage.gy1;
+import defpackage.gn2;
+import defpackage.l00;
 import defpackage.n0;
-import defpackage.rm1;
-import defpackage.v50;
+import defpackage.wr;
 import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class Status extends c1 implements ReflectedParcelable {
     public static final Parcelable.Creator<Status> CREATOR = new n0(21);
     public final int c;
     public final String d;
     public final PendingIntent e;
-    public final f00 f;
+    public final l00 f;
 
-    public Status(int i, String str, PendingIntent pendingIntent, f00 f00Var) {
+    public Status(int i, String str, PendingIntent pendingIntent, l00 l00Var) {
         this.c = i;
         this.d = str;
         this.e = pendingIntent;
-        this.f = f00Var;
+        this.f = l00Var;
     }
 
     public final boolean equals(Object obj) {
@@ -33,7 +33,7 @@ public final class Status extends c1 implements ReflectedParcelable {
             return false;
         }
         Status status = (Status) obj;
-        return this.c == status.c && gy1.rr(this.d, status.d) && gy1.rr(this.e, status.e) && gy1.rr(this.f, status.f);
+        return this.c == status.c && gn2.tt(this.d, status.d) && gn2.tt(this.e, status.e) && gn2.tt(this.f, status.f);
     }
 
     public final int hashCode() {
@@ -41,7 +41,7 @@ public final class Status extends c1 implements ReflectedParcelable {
     }
 
     public final String toString() {
-        v50 v50Var = new v50(this);
+        ak1 ak1Var = new ak1(this);
         String string = this.d;
         if (string == null) {
             int i = this.c;
@@ -118,19 +118,19 @@ public final class Status extends c1 implements ReflectedParcelable {
                     break;
             }
         }
-        v50Var.c(string, "statusCode");
-        v50Var.c(this.e, "resolution");
-        return v50Var.toString();
+        ak1Var.b(string, "statusCode");
+        ak1Var.b(this.e, "resolution");
+        return ak1Var.toString();
     }
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
-        int iOn = rm1.on(parcel, 20293);
-        rm1.to(parcel, 1, 4);
+        int iG3 = wr.g3(parcel, 20293);
+        wr.g2(parcel, 1, 4);
         parcel.writeInt(this.c);
-        rm1.j1(parcel, 2, this.d);
-        rm1.j0(parcel, 3, this.e, i);
-        rm1.j0(parcel, 4, this.f, i);
-        rm1.so(parcel, iOn);
+        wr.f2(parcel, 2, this.d);
+        wr.f1(parcel, 3, this.e, i);
+        wr.f1(parcel, 4, this.f, i);
+        wr.h2(parcel, iG3);
     }
 }

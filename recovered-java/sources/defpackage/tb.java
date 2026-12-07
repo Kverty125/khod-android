@@ -3,9 +3,9 @@ package defpackage;
 import android.content.Context;
 import java.util.concurrent.Executor;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class tb implements gl1 {
+public final class tb implements vm1 {
     public Object c;
     public Object d;
     public Object e;
@@ -14,8 +14,8 @@ public final class tb implements gl1 {
     public Object h;
     public Object ii;
 
-    @Override // defpackage.gl1
+    @Override // defpackage.vm1
     public final Object get() {
-        return new il((Context) ((r0) this.c).c, (v21) ((gl1) this.d).get(), (fr1) ((gl1) this.e).get(), (rf2) ((rf2) this.f).get(), (Executor) ((gl1) this.g).get(), (fr1) ((gl1) this.h).get(), new qr1(), new wk1(), (fr1) ((gl1) this.ii).get());
+        return new sl((Context) ((r0) this.c).c, (n31) ((vm1) this.d).get(), (vs1) ((vm1) this.e).get(), (ph2) ((ph2) this.f).get(), (Executor) ((vm1) this.g).get(), (vs1) ((vm1) this.h).get(), new gt1(), new lm1(), (vs1) ((vm1) this.ii).get());
     }
 }

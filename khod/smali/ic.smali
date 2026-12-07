@@ -1,6 +1,6 @@
 .class public final Lic;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
 .implements Landroid/app/Application$ActivityLifecycleCallbacks;
@@ -146,15 +146,15 @@
 
     .line 18
     .line 19
-    check-cast v3, Lij2;
+    check-cast v3, Lhl2;
 
     .line 20
     .line 21
-    iget-object v3, v3, Lij2;->a:Ldn0;
+    iget-object v3, v3, Lhl2;->a:Lpn0;
 
     .line 22
     .line 23
-    iget-object v3, v3, Ldn0;->mm:Lek2;
+    iget-object v3, v3, Lpn0;->mm:Ldm2;
 
     .line 24
     .line 25

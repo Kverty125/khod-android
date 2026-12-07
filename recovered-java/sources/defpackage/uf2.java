@@ -1,18 +1,17 @@
 package defpackage;
 
-import java.util.LinkedHashSet;
-import java.util.UUID;
+import android.view.ActionMode;
+import android.view.SearchEvent;
+import android.view.Window;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class uf2 {
-    public final UUID a;
-    public final wf2 b;
-    public final LinkedHashSet c;
+    public static boolean a(Window.Callback callback, SearchEvent searchEvent) {
+        return callback.onSearchRequested(searchEvent);
+    }
 
-    public uf2(UUID uuid, wf2 wf2Var, LinkedHashSet linkedHashSet) {
-        this.a = uuid;
-        this.b = wf2Var;
-        this.c = linkedHashSet;
+    public static ActionMode b(Window.Callback callback, ActionMode.Callback callback2, int i) {
+        return callback.onWindowStartingActionMode(callback2, i);
     }
 }

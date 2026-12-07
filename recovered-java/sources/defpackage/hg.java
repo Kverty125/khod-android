@@ -1,6 +1,6 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class hg {
     public final String a;
@@ -36,7 +36,7 @@ public final class hg {
             return false;
         }
         hg hgVar = (hg) obj;
-        return this.a.equals(hgVar.a) && jq0.b(this.b, hgVar.b) && jq0.b(this.c, hgVar.c) && jq0.b(this.d, hgVar.d) && jq0.b(this.e, hgVar.e) && jq0.b(this.f, hgVar.f) && jq0.b(this.g, hgVar.g) && jq0.b(this.h, hgVar.h);
+        return this.a.equals(hgVar.a) && yq0.a(this.b, hgVar.b) && yq0.a(this.c, hgVar.c) && yq0.a(this.d, hgVar.d) && yq0.a(this.e, hgVar.e) && yq0.a(this.f, hgVar.f) && yq0.a(this.g, hgVar.g) && yq0.a(this.h, hgVar.h);
     }
 
     public final int hashCode() {
@@ -58,8 +58,8 @@ public final class hg {
     }
 
     public final String toString() {
-        StringBuilder sbSs = in0.ss("PurchaseEvent(event=", this.a, ", result=", this.b, ", stage=");
-        in0.vv(sbSs, this.c, ", plan=", this.d, ", product=");
+        StringBuilder sbSs = uj0.ss("PurchaseEvent(event=", this.a, ", result=", this.b, ", stage=");
+        uj0.vv(sbSs, this.c, ", plan=", this.d, ", product=");
         sbSs.append(this.e);
         sbSs.append(", priceMicros=");
         sbSs.append(this.f);

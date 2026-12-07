@@ -1,54 +1,49 @@
 .class public final Lom1;
-.super Lpm1;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Ljava/io/Serializable;
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# virtual methods
-.method public final b()D
-    .locals 2
+# instance fields
+.field public final a:I
 
-    .line 1
-    sget-object p0, Lpm1;->d:La1;
+.field public final b:F
 
-    .line 2
-    .line 3
-    invoke-virtual {p0}, La1;->b()D
+.field public final c:F
 
-    .line 4
-    .line 5
-    .line 6
-    move-result-wide v0
+.field public final d:F
 
-    .line 7
-    return-wide v0
-.end method
+.field public final e:F
 
-.method public final d(II)I
+
+# direct methods
+.method public constructor <init>(IFFFF)V
     .locals 0
 
     .line 1
-    sget-object p0, Lpm1;->d:La1;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1, p2}, Lpm1;->d(II)I
-
     .line 4
+    iput p1, p0, Lom1;->a:I
+
     .line 5
     .line 6
-    move-result p0
+    iput p2, p0, Lom1;->b:F
 
     .line 7
-    return p0
-.end method
+    .line 8
+    iput p3, p0, Lom1;->c:F
 
-.method public final e()J
-    .locals 0
+    .line 9
+    .line 10
+    iput p4, p0, Lom1;->d:F
 
-    const/4 p0, 0x0
+    .line 11
+    .line 12
+    iput p5, p0, Lom1;->e:F
 
-    throw p0
+    .line 13
+    .line 14
+    return-void
 .end method

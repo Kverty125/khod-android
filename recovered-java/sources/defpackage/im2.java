@@ -1,36 +1,36 @@
 package defpackage;
 
-import java.util.Objects;
+import android.os.IBinder;
+import android.os.IInterface;
+import android.os.Parcel;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class im2 extends ul2 {
-    public final transient Object[] e;
-    public final transient boolean f;
-    public final transient int g;
+public final class im2 implements IInterface {
+    public final IBinder a;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    public im2(Object[] objArr, int i, int i2) {
-        this.e = objArr;
-        this.f = i;
-        this.g = i2;
+    public im2(IBinder iBinder) {
+        this.a = iBinder;
     }
 
-    @Override // defpackage.pl2
-    public final boolean f() {
-        return true;
+    @Override // android.os.IInterface
+    public final IBinder asBinder() {
+        return this.a;
     }
 
-    @Override // java.util.List
-    public final Object get(int i) {
-        rm1.at(i, this.g);
-        Object obj = this.e[(i << 1) + (this.f ? 1 : 0)];
-        Objects.requireNonNull(obj);
-        return obj;
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
-    public final int size() {
-        return this.g;
+    public final void b(cp2 cp2Var, hn0 hn0Var) {
+        Parcel parcelObtain = Parcel.obtain();
+        Parcel parcelObtain2 = Parcel.obtain();
+        try {
+            parcelObtain.writeInterfaceToken("com.google.android.gms.common.internal.IGmsServiceBroker");
+            parcelObtain.writeStrongBinder(cp2Var);
+            parcelObtain.writeInt(1);
+            n0.a(hn0Var, parcelObtain, 0);
+            this.a.transact(46, parcelObtain, parcelObtain2, 0);
+            parcelObtain2.readException();
+        } finally {
+            parcelObtain2.recycle();
+            parcelObtain.recycle();
+        }
     }
 }

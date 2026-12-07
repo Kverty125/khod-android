@@ -1,32 +1,45 @@
 package defpackage;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-import android.view.View;
+import java.util.List;
+import java.util.regex.Matcher;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class m11 extends View.BaseSavedState {
-    public static final Parcelable.Creator<m11> CREATOR = new n0((byte) 9);
-    public int c;
+public final class m11 {
+    public final Matcher a;
+    public final CharSequence b;
+    public l11 c;
 
-    public final String toString() {
-        String str;
-        StringBuilder sb = new StringBuilder("MaterialCheckBox.SavedState{");
-        sb.append(Integer.toHexString(System.identityHashCode(this)));
-        sb.append(" CheckedState=");
-        int i = this.c;
-        if (i != 1) {
-            str = i != 2 ? "unchecked" : "indeterminate";
-        } else {
-            str = "checked";
-        }
-        return ow1.rr(sb, str, "}");
+    public m11(Matcher matcher, CharSequence charSequence) {
+        charSequence.getClass();
+        this.a = matcher;
+        this.b = charSequence;
     }
 
-    @Override // android.view.View.BaseSavedState, android.view.AbsSavedState, android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        super.writeToParcel(parcel, i);
-        parcel.writeValue(Integer.valueOf(this.c));
+    public final List a() {
+        l11 l11Var = this.c;
+        if (l11Var == null) {
+            l11Var = new l11(this);
+            this.c = l11Var;
+        }
+        l11Var.getClass();
+        return l11Var;
+    }
+
+    public final sq0 b() {
+        Matcher matcher = this.a;
+        return v41.g1(matcher.start(), matcher.end());
+    }
+
+    public final m11 c() {
+        Matcher matcher = this.a;
+        int iEnd = matcher.end() + (matcher.end() == matcher.start() ? 1 : 0);
+        CharSequence charSequence = this.b;
+        if (iEnd > charSequence.length()) {
+            return null;
+        }
+        Matcher matcher2 = matcher.pattern().matcher(charSequence);
+        matcher2.getClass();
+        return bb2.pp(matcher2, iEnd, charSequence);
     }
 }

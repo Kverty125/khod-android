@@ -1,442 +1,390 @@
 .class public abstract Lum2;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Lkn2;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # static fields
-.field public static final f:Ljava/lang/Object;
-
-.field public static final g:Lxa2;
-
-.field public static final h:Z
-
-.field public static final ii:Llk2;
-
-
-# instance fields
-.field public volatile c:Ljava/lang/Object;
-
-.field public volatile d:Lom2;
-
-.field public volatile e:Ltm2;
+.field public static final a:Landroid/net/Uri;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 13
+    .locals 2
 
     .line 1
-    new-instance v0, Ljava/lang/Object;
+    new-instance v0, Landroid/net/Uri$Builder;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v0}, Landroid/net/Uri$Builder;-><init>()V
 
     .line 4
     .line 5
     .line 6
-    sput-object v0, Lum2;->f:Ljava/lang/Object;
+    const-string v1, "content"
 
     .line 7
     .line 8
-    new-instance v0, Lxa2;
+    invoke-virtual {v0, v1}, Landroid/net/Uri$Builder;->scheme(Ljava/lang/String;)Landroid/net/Uri$Builder;
 
     .line 9
     .line 10
-    const-class v1, Lmn2;
-
     .line 11
+    move-result-object v0
+
     .line 12
-    invoke-direct {v0, v1}, Lxa2;-><init>(Ljava/lang/Class;)V
+    const-string v1, "com.google.android.gms.chimera"
 
     .line 13
     .line 14
-    .line 15
-    sput-object v0, Lum2;->g:Lxa2;
+    invoke-virtual {v0, v1}, Landroid/net/Uri$Builder;->authority(Ljava/lang/String;)Landroid/net/Uri$Builder;
 
+    .line 15
     .line 16
     .line 17
-    :try_start_0
-    const-string v0, "guava.concurrent.generate_cancellation_cause"
-
-    .line 18
-    .line 19
-    const-string v1, "false"
-
-    .line 20
-    .line 21
-    invoke-static {v0, v1}, Ljava/lang/System;->getProperty(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    .line 22
-    .line 23
-    .line 24
     move-result-object v0
 
+    .line 18
+    invoke-virtual {v0}, Landroid/net/Uri$Builder;->build()Landroid/net/Uri;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object v0
+
+    .line 22
+    sput-object v0, Lum2;->a:Landroid/net/Uri;
+
+    .line 23
+    .line 24
+    return-void
+.end method
+
+.method public static a(Landroid/content/Context;Lft2;)Landroid/content/Intent;
+    .locals 3
+
+    .line 1
+    iget-object v0, p1, Lft2;->a:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    if-nez v0, :cond_0
+
+    .line 5
+    .line 6
+    new-instance p0, Landroid/content/Intent;
+
+    .line 7
+    .line 8
+    invoke-direct {p0}, Landroid/content/Intent;-><init>()V
+
+    .line 9
+    .line 10
+    .line 11
+    invoke-virtual {p0, v1}, Landroid/content/Intent;->setComponent(Landroid/content/ComponentName;)Landroid/content/Intent;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p0
+
+    .line 15
+    return-object p0
+
+    .line 16
+    :cond_0
+    iget-boolean p1, p1, Lft2;->b:Z
+
+    .line 17
+    .line 18
+    if-eqz p1, :cond_5
+
+    .line 19
+    .line 20
+    new-instance p1, Landroid/os/Bundle;
+
+    .line 21
+    .line 22
+    invoke-direct {p1}, Landroid/os/Bundle;-><init>()V
+
+    .line 23
+    .line 24
     .line 25
-    invoke-static {v0}, Ljava/lang/Boolean;->parseBoolean(Ljava/lang/String;)Z
+    const-string v2, "serviceActionBundleKey"
 
     .line 26
     .line 27
+    invoke-virtual {p1, v2, v0}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+
     .line 28
-    move-result v0
-    :try_end_0
-    .catch Ljava/lang/SecurityException; {:try_start_0 .. :try_end_0} :catch_0
-
     .line 29
-    goto :goto_0
-
     .line 30
-    :catch_0
-    const/4 v0, 0x0
+    :try_start_0
+    invoke-virtual {p0}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
 
     .line 31
-    :goto_0
-    sput-boolean v0, Lum2;->h:Z
-
     .line 32
     .line 33
-    const-string v0, "java.runtime.name"
+    move-result-object p0
 
     .line 34
+    sget-object v2, Lum2;->a:Landroid/net/Uri;
+
     .line 35
-    const-string v1, ""
-
     .line 36
-    .line 37
-    invoke-static {v0, v1}, Ljava/lang/System;->getProperty(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {p0, v2}, Landroid/content/ContentResolver;->acquireUnstableContentProviderClient(Landroid/net/Uri;)Landroid/content/ContentProviderClient;
 
+    .line 37
     .line 38
     .line 39
+    move-result-object p0
+    :try_end_0
+    .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_0
+
     .line 40
-    move-result-object v0
+    if-eqz p0, :cond_1
 
     .line 41
-    const/4 v1, 0x0
-
     .line 42
-    if-eqz v0, :cond_0
+    :try_start_1
+    const-string v2, "serviceIntentCall"
 
     .line 43
     .line 44
-    const-string v2, "Android"
+    invoke-virtual {p0, v2, v1, p1}, Landroid/content/ContentProviderClient;->call(Ljava/lang/String;Ljava/lang/String;Landroid/os/Bundle;)Landroid/os/Bundle;
 
     .line 45
     .line 46
-    invoke-virtual {v0, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
-
     .line 47
-    .line 48
-    .line 49
-    move-result v0
-
-    .line 50
-    if-nez v0, :cond_0
-
-    .line 51
-    .line 52
-    :try_start_1
-    new-instance v0, Lqm2;
-
-    .line 53
-    .line 54
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    move-result-object p1
     :try_end_1
-    .catch Ljava/lang/NoClassDefFoundError; {:try_start_1 .. :try_end_1} :catch_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 55
-    .line 56
-    .line 57
+    .line 48
+    :try_start_2
+    invoke-virtual {p0}, Landroid/content/ContentProviderClient;->release()Z
+
+    .line 49
+    .line 50
+    .line 51
     goto :goto_1
 
+    .line 52
+    :catchall_0
+    move-exception p1
+
+    .line 53
+    invoke-virtual {p0}, Landroid/content/ContentProviderClient;->release()Z
+
+    .line 54
+    .line 55
+    .line 56
+    throw p1
+
+    .line 57
+    :cond_1
+    new-instance p0, Landroid/os/RemoteException;
+
     .line 58
-    :catch_1
-    new-instance v0, Lrm2;
-
     .line 59
-    .line 60
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    const-string p1, "Failed to acquire ContentProviderClient"
 
+    .line 60
     .line 61
+    invoke-direct {p0, p1}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
+
     .line 62
     .line 63
-    :goto_1
-    move-object v6, v1
-
     .line 64
-    move-object v12, v6
+    throw p0
+    :try_end_2
+    .catch Landroid/os/RemoteException; {:try_start_2 .. :try_end_2} :catch_1
+    .catch Ljava/lang/IllegalArgumentException; {:try_start_2 .. :try_end_2} :catch_0
 
     .line 65
-    goto :goto_7
+    :catch_0
+    move-exception p0
 
     .line 66
-    :cond_0
-    :try_start_2
-    new-instance v0, Lsm2;
+    goto :goto_0
 
     .line 67
+    :catch_1
+    move-exception p0
+
     .line 68
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-    :try_end_2
-    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_3
-    .catch Ljava/lang/Error; {:try_start_2 .. :try_end_2} :catch_2
+    :goto_0
+    const-string p1, "Dynamic intent resolution failed: "
 
     .line 69
     .line 70
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
     .line 71
-    goto :goto_1
-
     .line 72
-    :catch_2
-    move-exception v0
-
     .line 73
-    :goto_2
-    move-object v2, v0
+    move-result-object p0
 
     .line 74
-    goto :goto_3
+    invoke-virtual {p1, p0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 
     .line 75
-    :catch_3
-    move-exception v0
-
     .line 76
-    goto :goto_2
-
     .line 77
-    :goto_3
-    :try_start_3
-    new-instance v0, Lqm2;
+    move-object p1, v1
 
     .line 78
-    .line 79
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-    :try_end_3
-    .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_5
-    .catch Ljava/lang/Error; {:try_start_3 .. :try_end_3} :catch_4
+    :goto_1
+    if-eqz p1, :cond_3
 
+    .line 79
     .line 80
+    const-string p0, "serviceResponseIntentKey"
+
     .line 81
     .line 82
-    :goto_4
-    move-object v6, v1
+    invoke-virtual {p1, p0}, Landroid/os/Bundle;->getParcelable(Ljava/lang/String;)Landroid/os/Parcelable;
 
     .line 83
-    move-object v12, v2
-
     .line 84
-    goto :goto_7
-
     .line 85
-    :catch_4
-    move-exception v0
+    move-result-object p0
 
     .line 86
-    :goto_5
-    move-object v1, v0
+    check-cast p0, Landroid/content/Intent;
 
     .line 87
-    goto :goto_6
-
     .line 88
-    :catch_5
-    move-exception v0
+    if-eqz p0, :cond_2
 
     .line 89
-    goto :goto_5
-
     .line 90
-    :goto_6
-    new-instance v0, Lrm2;
+    move-object v1, p0
 
     .line 91
+    goto :goto_2
+
     .line 92
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    :cond_2
+    const-string p0, "serviceMissingResolutionIntentKey"
 
     .line 93
     .line 94
+    invoke-virtual {p1, p0}, Landroid/os/Bundle;->getParcelable(Ljava/lang/String;)Landroid/os/Parcelable;
+
     .line 95
-    goto :goto_4
-
     .line 96
-    :goto_7
-    sput-object v0, Lum2;->ii:Llk2;
-
     .line 97
+    move-result-object p0
+
     .line 98
-    if-eqz v6, :cond_1
+    check-cast p0, Landroid/app/PendingIntent;
 
     .line 99
     .line 100
-    sget-object v0, Lum2;->g:Lxa2;
+    if-nez p0, :cond_4
 
     .line 101
     .line 102
-    invoke-virtual {v0}, Lxa2;->b()Ljava/util/logging/Logger;
+    :cond_3
+    :goto_2
+    if-nez v1, :cond_5
 
     .line 103
     .line 104
-    .line 105
-    move-result-object v7
+    const-string p0, "Dynamic lookup for intent failed for action: "
 
+    .line 105
     .line 106
-    sget-object v2, Ljava/util/logging/Level;->SEVERE:Ljava/util/logging/Level;
+    invoke-virtual {p0, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 
     .line 107
     .line 108
-    const-string v10, "<clinit>"
-
     .line 109
+    goto :goto_3
+
     .line 110
-    const-string v11, "UnsafeAtomicHelper is broken!"
+    :cond_4
+    invoke-virtual {v0}, Ljava/lang/String;->length()I
 
     .line 111
     .line 112
-    const-string v9, "com.google.common.util.concurrent.AbstractFutureState"
-
     .line 113
+    move-result p1
+
     .line 114
-    move-object v8, v2
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 115
-    invoke-virtual/range {v7 .. v12}, Ljava/util/logging/Logger;->logp(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
-
     .line 116
+    add-int/lit8 p1, p1, 0x48
+
     .line 117
     .line 118
-    invoke-virtual {v0}, Lxa2;->b()Ljava/util/logging/Logger;
+    invoke-direct {v0, p1}, Ljava/lang/StringBuilder;-><init>(I)V
 
     .line 119
     .line 120
     .line 121
-    move-result-object v1
+    new-instance p1, Lom2;
 
     .line 122
-    const-string v4, "<clinit>"
-
     .line 123
+    new-instance v0, Ll00;
+
     .line 124
-    const-string v5, "AtomicReferenceFieldUpdaterAtomicHelper is broken!"
-
     .line 125
+    const/16 v2, 0x19
+
     .line 126
-    const-string v3, "com.google.common.util.concurrent.AbstractFutureState"
-
     .line 127
-    .line 128
-    invoke-virtual/range {v1 .. v6}, Ljava/util/logging/Logger;->logp(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-direct {v0, v2, p0, v1}, Ll00;-><init>(ILandroid/app/PendingIntent;Ljava/lang/String;)V
 
+    .line 128
     .line 129
     .line 130
+    invoke-direct {p1, v0}, Lom2;-><init>(Ll00;)V
+
     .line 131
-    :cond_1
-    return-void
-.end method
+    .line 132
+    .line 133
+    throw p1
 
+    .line 134
+    :cond_5
+    :goto_3
+    if-nez v1, :cond_6
 
-# virtual methods
-.method public final c(Ltm2;)V
-    .locals 4
+    .line 135
+    .line 136
+    new-instance p0, Landroid/content/Intent;
 
-    .line 1
-    const/4 v0, 0x0
+    .line 137
+    .line 138
+    invoke-direct {p0, v0}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
 
-    .line 2
-    iput-object v0, p1, Ltm2;->a:Ljava/lang/Thread;
+    .line 139
+    .line 140
+    .line 141
+    const-string p1, "com.google.android.gms"
 
-    .line 3
-    .line 4
-    :cond_0
-    :goto_0
-    iget-object p1, p0, Lum2;->e:Ltm2;
+    .line 142
+    .line 143
+    invoke-virtual {p0, p1}, Landroid/content/Intent;->setPackage(Ljava/lang/String;)Landroid/content/Intent;
 
-    .line 5
-    .line 6
-    sget-object v1, Ltm2;->c:Ltm2;
+    .line 144
+    .line 145
+    .line 146
+    move-result-object p0
 
-    .line 7
-    .line 8
-    if-eq p1, v1, :cond_4
+    .line 147
+    return-object p0
 
-    .line 9
-    .line 10
-    move-object v1, v0
-
-    .line 11
-    :goto_1
-    if-eqz p1, :cond_4
-
-    .line 12
-    .line 13
-    iget-object v2, p1, Ltm2;->b:Ltm2;
-
-    .line 14
-    .line 15
-    iget-object v3, p1, Ltm2;->a:Ljava/lang/Thread;
-
-    .line 16
-    .line 17
-    if-eqz v3, :cond_1
-
-    .line 18
-    .line 19
-    move-object v1, p1
-
-    .line 20
-    goto :goto_2
-
-    .line 21
-    :cond_1
-    if-eqz v1, :cond_2
-
-    .line 22
-    .line 23
-    iput-object v2, v1, Ltm2;->b:Ltm2;
-
-    .line 24
-    .line 25
-    iget-object p1, v1, Ltm2;->a:Ljava/lang/Thread;
-
-    .line 26
-    .line 27
-    if-nez p1, :cond_3
-
-    .line 28
-    .line 29
-    goto :goto_0
-
-    .line 30
-    :cond_2
-    sget-object v3, Lum2;->ii:Llk2;
-
-    .line 31
-    .line 32
-    invoke-virtual {v3, p0, p1, v2}, Llk2;->g2(Lum2;Ltm2;Ltm2;)Z
-
-    .line 33
-    .line 34
-    .line 35
-    move-result p1
-
-    .line 36
-    if-eqz p1, :cond_0
-
-    .line 37
-    .line 38
-    :cond_3
-    :goto_2
-    move-object p1, v2
-
-    .line 39
-    goto :goto_1
-
-    .line 40
-    :cond_4
-    return-void
-.end method
-
-.method public abstract d()Ljava/lang/Throwable;
+    .line 148
+    :cond_6
+    return-object v1
 .end method

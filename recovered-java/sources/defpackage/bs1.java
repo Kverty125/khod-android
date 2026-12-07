@@ -1,70 +1,48 @@
 package defpackage;
 
-import androidx.work.impl.WorkDatabase;
 import java.util.ArrayList;
-import java.util.Iterator;
-import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class bs1 {
-    public static final /* synthetic */ int a = 0;
+public final class bs1 {
+    public final int a;
+    public final int b;
+    public final int c;
+    public final int d;
+    public final boolean e;
+    public final ArrayList f;
 
-    static {
-        ix0.d("Schedulers");
+    public bs1(int i, int i2, int i3, int i4, boolean z, ArrayList arrayList) {
+        this.a = i;
+        this.b = i2;
+        this.c = i3;
+        this.d = i4;
+        this.e = z;
+        this.f = arrayList;
     }
 
-    public static void a(xf2 xf2Var, ap1 ap1Var, ArrayList arrayList) {
-        if (arrayList.size() > 0) {
-            long jCurrentTimeMillis = System.currentTimeMillis();
-            int size = arrayList.size();
-            int i = 0;
-            while (i < size) {
-                Object obj = arrayList.get(i);
-                i++;
-                xf2Var.kk(jCurrentTimeMillis, ((wf2) obj).a);
-            }
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (!(obj instanceof bs1)) {
+            return false;
+        }
+        bs1 bs1Var = (bs1) obj;
+        return this.a == bs1Var.a && this.b == bs1Var.b && this.c == bs1Var.c && this.d == bs1Var.d && this.e == bs1Var.e && this.f.equals(bs1Var.f);
     }
 
-    public static void b(a00 a00Var, WorkDatabase workDatabase, List list) {
-        if (list == null || list.size() == 0) {
-            return;
-        }
-        xf2 xf2VarTt = workDatabase.tt();
-        workDatabase.c();
-        try {
-            ArrayList arrayListD = xf2VarTt.d();
-            a(xf2VarTt, (ap1) a00Var.e, arrayListD);
-            ArrayList arrayListC = xf2VarTt.c();
-            a(xf2VarTt, (ap1) a00Var.e, arrayListC);
-            arrayListC.addAll(arrayListD);
-            ArrayList arrayListB = xf2VarTt.b();
-            workDatabase.oo();
-            workDatabase.kk();
-            if (arrayListC.size() > 0) {
-                wf2[] wf2VarArr = (wf2[]) arrayListC.toArray(new wf2[arrayListC.size()]);
-                Iterator it = list.iterator();
-                while (it.hasNext()) {
-                    yr1 yr1Var = (yr1) it.next();
-                    if (yr1Var.e()) {
-                        yr1Var.c(wf2VarArr);
-                    }
-                }
-            }
-            if (arrayListB.size() > 0) {
-                wf2[] wf2VarArr2 = (wf2[]) arrayListB.toArray(new wf2[arrayListB.size()]);
-                Iterator it2 = list.iterator();
-                while (it2.hasNext()) {
-                    yr1 yr1Var2 = (yr1) it2.next();
-                    if (!yr1Var2.e()) {
-                        yr1Var2.c(wf2VarArr2);
-                    }
-                }
-            }
-        } catch (Throwable th) {
-            workDatabase.kk();
-            throw th;
-        }
+    public final int hashCode() {
+        return this.f.hashCode() + fy1.e(uj0.d(this.d, uj0.d(this.c, uj0.d(this.b, Integer.hashCode(this.a) * 31, 31), 31), 31), 31, this.e);
+    }
+
+    public final String toString() {
+        StringBuilder sbRr = uj0.rr("Signals(goodSessions=", this.a, ", goodDays=", this.b, ", suggestions=");
+        fy1.uu(sbRr, this.c, ", autoPlayOk=", this.d, ", paid=");
+        sbRr.append(this.e);
+        sbRr.append(", troubles=");
+        sbRr.append(this.f);
+        sbRr.append(")");
+        return sbRr.toString();
     }
 }

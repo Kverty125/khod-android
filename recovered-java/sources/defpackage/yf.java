@@ -10,7 +10,7 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class yf {
     public final SharedPreferences a;
@@ -45,13 +45,13 @@ public final class yf {
         return editorEdit.commit();
     }
 
-    public final void b(fp1 fp1Var) throws JSONException {
+    public final void b(vq1 vq1Var) throws JSONException {
         SharedPreferences.Editor editorEdit = this.a.edit();
         JSONObject jSONObjectPut = new JSONObject().put("format", 1);
-        List<ep1> list = fp1Var.a;
-        ArrayList arrayList = new ArrayList(py.no(list, 10));
-        for (ep1 ep1Var : list) {
-            arrayList.add(new JSONObject().put("eco", ep1Var.a).put("name", ep1Var.b).put("moves", new JSONArray((Collection) ep1Var.c)).put("side", ep1Var.d));
+        List<uq1> list = vq1Var.a;
+        ArrayList arrayList = new ArrayList(vy.j1(list, 10));
+        for (uq1 uq1Var : list) {
+            arrayList.add(new JSONObject().put("eco", uq1Var.a).put("name", uq1Var.b).put("moves", new JSONArray((Collection) uq1Var.c)).put("side", uq1Var.d));
         }
         String string = jSONObjectPut.put("entries", new JSONArray((Collection) arrayList)).toString();
         string.getClass();

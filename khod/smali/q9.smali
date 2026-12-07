@@ -1,12 +1,12 @@
 .class public final Lq9;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # static fields
 .field public static final a:Lq9;
 
-.field public static final b:Ljl;
+.field public static final b:Lkq;
 
 .field public static final c:Ljava/util/LinkedHashMap;
 
@@ -14,9 +14,9 @@
 
 .field public static final e:Ljava/util/HashMap;
 
-.field public static final f:Lja2;
+.field public static final f:Lfc2;
 
-.field public static final g:Law;
+.field public static final g:Ltl;
 
 
 # direct methods
@@ -37,7 +37,7 @@
 
     .line 7
     .line 8
-    new-instance v0, Ljl;
+    new-instance v0, Lkq;
 
     .line 9
     .line 10
@@ -91,12 +91,12 @@
     .line 34
     .line 35
     .line 36
-    invoke-direct {v0, v1, v3, v4, v5}, Ljl;-><init>(La8;La8;La8;Li1;)V
+    invoke-direct {v0, v1, v3, v4, v5}, Lkq;-><init>(La8;La8;La8;Li1;)V
 
     .line 37
     .line 38
     .line 39
-    sput-object v0, Lq9;->b:Ljl;
+    sput-object v0, Lq9;->b:Lkq;
 
     .line 40
     .line 41
@@ -152,11 +152,11 @@
     .line 67
     .line 68
     .line 69
-    sget-object v1, Luq1;->jj:Luq1;
+    sget-object v1, Lks1;->ii:Lks1;
 
     .line 70
     .line 71
-    new-instance v3, Lja2;
+    new-instance v3, Lfc2;
 
     .line 72
     .line 73
@@ -165,19 +165,19 @@
     .line 74
     .line 75
     .line 76
-    iput-object v0, v3, Lja2;->c:Li2;
+    iput-object v0, v3, Lfc2;->c:Li2;
 
     .line 77
     .line 78
-    iput-object v1, v3, Lja2;->d:Ljava/lang/Object;
+    iput-object v1, v3, Lfc2;->d:Ljava/lang/Object;
 
     .line 79
     .line 80
-    sput-object v3, Lq9;->f:Lja2;
+    sput-object v3, Lq9;->f:Lfc2;
 
     .line 81
     .line 82
-    new-instance v8, Law;
+    new-instance v8, Ltl;
 
     .line 83
     .line 84
@@ -297,12 +297,12 @@
     move-object v8, v0
 
     .line 138
-    invoke-direct/range {v4 .. v9}, Law;-><init>(Li1;Lh4;Lh4;Lh4;La8;)V
+    invoke-direct/range {v4 .. v9}, Ltl;-><init>(Li1;Lh4;Lh4;Lh4;La8;)V
 
     .line 139
     .line 140
     .line 141
-    sput-object v4, Lq9;->g:Law;
+    sput-object v4, Lq9;->g:Ltl;
 
     .line 142
     .line 143
@@ -430,11 +430,11 @@
     .line 2
     .line 3
     .line 4
-    sget-object p2, Lq9;->g:Law;
+    sget-object p2, Lq9;->g:Ltl;
 
     .line 5
     .line 6
-    iget-object v0, p2, Law;->g:Ljava/io/Serializable;
+    iget-object v0, p2, Ltl;->g:Ljava/lang/Object;
 
     .line 7
     .line 8
@@ -454,7 +454,7 @@
 
     .line 15
     .line 16
-    iget-object v0, p2, Law;->g:Ljava/io/Serializable;
+    iget-object v0, p2, Ltl;->g:Ljava/lang/Object;
 
     .line 17
     .line 18
@@ -474,7 +474,7 @@
 
     .line 25
     .line 26
-    iget-object p2, p2, Law;->d:Ljava/io/Serializable;
+    iget-object p2, p2, Ltl;->d:Ljava/io/Serializable;
 
     .line 27
     .line 28
@@ -528,12 +528,12 @@
     .locals 7
 
     .line 1
-    invoke-static {}, Lq9;->e()V
+    invoke-static {}, Lq9;->f()V
 
     .line 2
     .line 3
     .line 4
-    sget-object v0, Lq9;->b:Ljl;
+    sget-object v0, Lq9;->b:Lkq;
 
     .line 5
     .line 6
@@ -542,7 +542,7 @@
     .line 7
     .line 8
     .line 9
-    iget-object v1, v0, Ljl;->h:Ljava/lang/Object;
+    iget-object v1, v0, Lkq;->h:Ljava/lang/Object;
 
     .line 10
     .line 11
@@ -550,7 +550,7 @@
 
     .line 12
     .line 13
-    invoke-static {v1}, Lf01;->f2(Ljava/util/LinkedHashMap;)Ljava/util/Map;
+    invoke-static {v1}, Lx01;->i0(Ljava/util/LinkedHashMap;)Ljava/util/Map;
 
     .line 14
     .line 15
@@ -622,11 +622,11 @@
     move-result-object v3
 
     .line 47
-    check-cast v3, Lif1;
+    check-cast v3, Ltg1;
 
     .line 48
     .line 49
-    iget-object v3, v3, Lif1;->a:Lm9;
+    iget-object v3, v3, Ltg1;->a:Lm9;
 
     .line 50
     .line 51
@@ -659,7 +659,7 @@
     move-result-object v3
 
     .line 65
-    check-cast v3, Lif1;
+    check-cast v3, Ltg1;
 
     .line 66
     .line 67
@@ -667,7 +667,7 @@
 
     .line 68
     .line 69
-    iget-boolean v4, v3, Lif1;->b:Z
+    iget-boolean v4, v3, Ltg1;->b:Z
 
     .line 70
     .line 71
@@ -675,7 +675,7 @@
 
     .line 72
     .line 73
-    iget-object v4, v0, Ljl;->e:Ljava/lang/Object;
+    iget-object v4, v0, Lkq;->e:Ljava/lang/Object;
 
     .line 74
     .line 75
@@ -683,7 +683,7 @@
 
     .line 76
     .line 77
-    iget-object v3, v3, Lif1;->a:Lm9;
+    iget-object v3, v3, Ltg1;->a:Lm9;
 
     .line 78
     .line 79
@@ -791,15 +791,57 @@
     return-void
 .end method
 
-.method public static d()I
-    .locals 3
+.method public static d(Landroid/view/WindowManager$LayoutParams;)V
+    .locals 2
 
     .line 1
-    sget-object v0, Lq9;->b:Ljl;
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 2
     .line 3
-    iget-object v0, v0, Ljl;->h:Ljava/lang/Object;
+    const/16 v1, 0x1e
+
+    .line 4
+    .line 5
+    if-lt v0, v1, :cond_0
+
+    .line 6
+    .line 7
+    invoke-static {p0}, Ld3;->oo(Landroid/view/WindowManager$LayoutParams;)V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+
+    .line 11
+    :cond_0
+    const/16 v1, 0x1c
+
+    .line 12
+    .line 13
+    if-lt v0, v1, :cond_1
+
+    .line 14
+    .line 15
+    invoke-static {p0}, Ld3;->yy(Landroid/view/WindowManager$LayoutParams;)V
+
+    .line 16
+    .line 17
+    .line 18
+    :cond_1
+    return-void
+.end method
+
+.method public static e()I
+    .locals 3
+
+    .line 1
+    sget-object v0, Lq9;->b:Lkq;
+
+    .line 2
+    .line 3
+    iget-object v0, v0, Lkq;->h:Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -868,11 +910,11 @@
     move-result-object v1
 
     .line 36
-    check-cast v1, Lif1;
+    check-cast v1, Ltg1;
 
     .line 37
     .line 38
-    iget-boolean v1, v1, Lif1;->b:Z
+    iget-boolean v1, v1, Ltg1;->b:Z
 
     .line 39
     .line 40
@@ -888,7 +930,7 @@
 
     .line 45
     .line 46
-    invoke-static {}, Loy;->j3()V
+    invoke-static {}, Luy;->i3()V
 
     .line 47
     .line 48
@@ -903,7 +945,7 @@
     return v2
 .end method
 
-.method public static e()V
+.method public static f()V
     .locals 2
 
     .line 1
@@ -923,7 +965,7 @@
     move-result-object v1
 
     .line 9
-    invoke-static {v0, v1}, Ljq0;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, Lyq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 10
     .line 11
@@ -943,7 +985,7 @@
 
     .line 17
     .line 18
-    invoke-static {v0}, Le40;->f(Ljava/lang/String;)V
+    invoke-static {v0}, Lm40;->f(Ljava/lang/String;)V
 
     .line 19
     .line 20
@@ -951,7 +993,7 @@
     return-void
 .end method
 
-.method public static f(Landroid/view/View;)V
+.method public static g(Landroid/view/View;)V
     .locals 2
 
     .line 1
@@ -1042,7 +1084,7 @@
     return-void
 .end method
 
-.method public static g(Landroid/view/WindowManager;Landroid/view/View;)V
+.method public static h(Landroid/view/WindowManager;Landroid/view/View;)V
     .locals 4
 
     .line 1
@@ -1071,7 +1113,7 @@
     .line 11
     .line 12
     :catch_0
-    invoke-static {p1}, Lq9;->f(Landroid/view/View;)V
+    invoke-static {p1}, Lq9;->g(Landroid/view/View;)V
 
     .line 13
     .line 14
@@ -1090,11 +1132,11 @@
     .line 20
     .line 21
     :try_start_1
-    sget-object p0, Lq9;->g:Law;
+    sget-object p0, Lq9;->g:Ltl;
 
     .line 22
     .line 23
-    iget-object v1, p0, Law;->c:Ljava/io/Serializable;
+    iget-object v1, p0, Ltl;->c:Ljava/io/Serializable;
 
     .line 24
     .line 25
@@ -1102,7 +1144,7 @@
 
     .line 26
     .line 27
-    iget-object v2, p0, Law;->g:Ljava/io/Serializable;
+    iget-object v2, p0, Ltl;->g:Ljava/lang/Object;
 
     .line 28
     .line 29
@@ -1120,7 +1162,7 @@
     .line 35
     .line 36
     .line 37
-    iget-boolean v1, p0, Law;->a:Z
+    iget-boolean v1, p0, Ltl;->a:Z
 
     .line 38
     .line 39
@@ -1143,11 +1185,11 @@
     const/4 v1, 0x1
 
     .line 48
-    iput-boolean v1, p0, Law;->a:Z
+    iput-boolean v1, p0, Ltl;->a:Z
 
     .line 49
     .line 50
-    iget-object v1, p0, Law;->b:Ljava/lang/Object;
+    iget-object v1, p0, Ltl;->b:Ljava/lang/Object;
 
     .line 51
     .line 52
@@ -1191,7 +1233,7 @@
     throw p0
 .end method
 
-.method public static h(Landroid/content/Context;)Lp9;
+.method public static ii(Landroid/content/Context;)Lp9;
     .locals 2
 
     .line 1

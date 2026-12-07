@@ -6,7 +6,7 @@ import com.aero.khod.R;
 import com.chess.assistant.MainActivity;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class i9 {
     public static final List a;
@@ -14,33 +14,33 @@ public abstract class i9 {
     public static final List c;
 
     static {
-        List listA3 = oy.a3(Integer.valueOf(R.string.rb_al_c_default), Integer.valueOf(R.string.rb_al_c_cyan), Integer.valueOf(R.string.rb_al_c_magenta), Integer.valueOf(R.string.rb_al_c_white), Integer.valueOf(R.string.rb_al_c_violet), Integer.valueOf(R.string.rb_al_c_pink));
-        a = listA3;
-        List listA4 = oy.a3(Integer.valueOf(R.string.rb_al_thin), Integer.valueOf(R.string.rb_al_normal), Integer.valueOf(R.string.rb_al_thick));
-        b = listA4;
-        List listA5 = oy.a3(Integer.valueOf(R.string.rb_al_shape_classic), Integer.valueOf(R.string.rb_al_shape_outlined), Integer.valueOf(R.string.rb_al_shape_dashed));
-        c = listA5;
-        listA3.size();
-        listA4.size();
-        listA5.size();
+        List listH3 = uy.h3(Integer.valueOf(R.string.rb_al_c_default), Integer.valueOf(R.string.rb_al_c_cyan), Integer.valueOf(R.string.rb_al_c_magenta), Integer.valueOf(R.string.rb_al_c_white), Integer.valueOf(R.string.rb_al_c_violet), Integer.valueOf(R.string.rb_al_c_pink));
+        a = listH3;
+        List listH4 = uy.h3(Integer.valueOf(R.string.rb_al_thin), Integer.valueOf(R.string.rb_al_normal), Integer.valueOf(R.string.rb_al_thick));
+        b = listH4;
+        List listH5 = uy.h3(Integer.valueOf(R.string.rb_al_shape_classic), Integer.valueOf(R.string.rb_al_shape_outlined), Integer.valueOf(R.string.rb_al_shape_dashed));
+        c = listH5;
+        listH3.size();
+        listH4.size();
+        listH5.size();
     }
 
-    public static final void a(SharedPreferences sharedPreferences, eu1 eu1Var, hf1 hf1Var, h9 h9Var) {
-        boolean zBooleanValue = ((Boolean) eu1Var.a()).booleanValue();
-        List list = je1.nn;
-        je1 je1VarC = aq0.xx(sharedPreferences).c(zBooleanValue);
-        hf1Var.setAppearance(je1.b(je1VarC, 0, 0, 0, 0, false, false, false, 0, 0, 0, false, false, false, 2047));
-        hf1Var.post(new g9(h9Var, hf1Var, je1VarC, (byte) 0));
+    public static final void a(SharedPreferences sharedPreferences, vv1 vv1Var, sg1 sg1Var, h9 h9Var) {
+        boolean zBooleanValue = ((Boolean) vv1Var.a()).booleanValue();
+        List list = tf1.nn;
+        tf1 tf1VarC = bb2.ww(sharedPreferences).c(zBooleanValue);
+        sg1Var.setAppearance(tf1.b(tf1VarC, 0, 0, 0, 0, false, false, false, 0, 0, 0, false, false, false, 2047));
+        sg1Var.post(new g9(h9Var, sg1Var, tf1VarC, (byte) 0));
     }
 
     public static final LinearLayout b(MainActivity mainActivity, int i, boolean z) {
-        LinearLayout linearLayoutKk = ow1.kk(mainActivity, 0, 16);
+        LinearLayout linearLayoutIi = fy1.ii(mainActivity, 0, 16);
         String string = mainActivity.getString(i);
         string.getClass();
-        linearLayoutKk.addView(uq1.Z(mainActivity, string, 13.0f, 700, R.color.rb_sub));
+        linearLayoutIi.addView(z90.X(mainActivity, string, 13.0f, 700, R.color.rb_sub));
         if (z) {
-            linearLayoutKk.addView(uq1.h(mainActivity, "PRO"));
+            linearLayoutIi.addView(z90.h(mainActivity, "PRO"));
         }
-        return linearLayoutKk;
+        return linearLayoutIi;
     }
 }

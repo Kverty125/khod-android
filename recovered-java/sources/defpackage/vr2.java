@@ -1,67 +1,190 @@
 package defpackage;
 
-import java.lang.ref.WeakReference;
-import java.util.concurrent.Executor;
-import java.util.concurrent.TimeUnit;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class vr2 implements kn2 {
-    public final WeakReference c;
-    public final ur2 d = new ur2(this);
+public abstract class vr2 {
+    public static final /* synthetic */ int a = 0;
 
-    public vr2(or2 or2Var) {
-        this.c = new WeakReference(or2Var);
-    }
-
-    @Override // defpackage.kn2
-    public final void b(Runnable runnable, Executor executor) {
-        this.d.b(runnable, executor);
-    }
-
-    public final void c(Throwable th) {
-        to2 to2Var = new to2(th);
-        j40 j40Var = lr2.h;
-        ur2 ur2Var = this.d;
-        if (j40Var.is(ur2Var, null, to2Var)) {
-            lr2.d(ur2Var);
+    static {
+        try {
+            if (System.getenv("PROTOBUF_DISABLE_UNSAFE_UTF8_PROCESSOR_FOR_TESTING") != null) {
+                return;
+            }
+        } catch (SecurityException unused) {
+        }
+        if (tr2.e && tr2.d) {
+            int i = zp2.a;
         }
     }
 
-    @Override // java.util.concurrent.Future
-    public final boolean cancel(boolean z) {
-        or2 or2Var = (or2) this.c.get();
-        boolean zCancel = this.d.cancel(z);
-        if (!zCancel || or2Var == null) {
-            return zCancel;
+    public static int a(String str, byte[] bArr, int i, int i2) {
+        int i3;
+        int i4;
+        int i5;
+        char cCharAt;
+        int length = str.length();
+        int i6 = 0;
+        while (true) {
+            i3 = i + i2;
+            if (i6 >= length || (i5 = i6 + i) >= i3 || (cCharAt = str.charAt(i6)) >= 128) {
+                break;
+            }
+            bArr[i5] = (byte) cCharAt;
+            i6++;
         }
-        or2Var.a = null;
-        or2Var.b = null;
-        or2Var.c.ii(null);
+        if (i6 != length) {
+            int i7 = i + i6;
+            while (i6 < length) {
+                char cCharAt2 = str.charAt(i6);
+                if (cCharAt2 < 128 && i7 < i3) {
+                    bArr[i7] = (byte) cCharAt2;
+                    i7++;
+                } else if (cCharAt2 < 2048 && i7 <= i3 - 2) {
+                    bArr[i7] = (byte) ((cCharAt2 >>> 6) | 960);
+                    bArr[i7 + 1] = (byte) ((cCharAt2 & '?') | 128);
+                    i7 += 2;
+                } else if ((cCharAt2 < 55296 || cCharAt2 > 57343) && i7 <= i3 - 3) {
+                    bArr[i7] = (byte) ((cCharAt2 >>> '\f') | 480);
+                    bArr[i7 + 1] = (byte) (((cCharAt2 >>> 6) & 63) | 128);
+                    bArr[i7 + 2] = (byte) ((cCharAt2 & '?') | 128);
+                    i7 += 3;
+                } else if (i7 <= i3 - 4) {
+                    i6++;
+                    if (i6 != str.length()) {
+                        char cCharAt3 = str.charAt(i6);
+                        if (Character.isSurrogatePair(cCharAt2, cCharAt3)) {
+                            int i8 = i7 + 3;
+                            int codePoint = Character.toCodePoint(cCharAt2, cCharAt3);
+                            bArr[i7] = (byte) ((codePoint >>> 18) | 240);
+                            bArr[i7 + 1] = (byte) (((codePoint >>> 12) & 63) | 128);
+                            bArr[i7 + 2] = (byte) (((codePoint >>> 6) & 63) | 128);
+                            i7 += 4;
+                            bArr[i8] = (byte) ((codePoint & 63) | 128);
+                        }
+                    }
+                    byte[] bytes = str.getBytes(uq2.a);
+                    length = bytes.length;
+                    if (length - i > i2) {
+                        throw new ArrayIndexOutOfBoundsException("Not enough space in output buffer to encode UTF-8 string");
+                    }
+                    System.arraycopy(bytes, 0, bArr, i, length);
+                } else {
+                    if (cCharAt2 < 55296 || cCharAt2 > 57343 || ((i4 = i6 + 1) != str.length() && Character.isSurrogatePair(cCharAt2, str.charAt(i4)))) {
+                        throw new ArrayIndexOutOfBoundsException("Not enough space in output buffer to encode UTF-8 string");
+                    }
+                    byte[] bytes2 = str.getBytes(uq2.a);
+                    length = bytes2.length;
+                    if (length - i > i2) {
+                        throw new ArrayIndexOutOfBoundsException("Not enough space in output buffer to encode UTF-8 string");
+                    }
+                    System.arraycopy(bytes2, 0, bArr, i, length);
+                }
+                i6++;
+            }
+            return i7;
+        }
+        return i + length;
+    }
+
+    public static int b(String str) {
+        int length = str.length();
+        int i = 0;
+        int i2 = 0;
+        while (i2 < length && str.charAt(i2) < 128) {
+            i2++;
+        }
+        int i3 = length;
+        while (i2 < length) {
+            char cCharAt = str.charAt(i2);
+            if (cCharAt >= 2048) {
+                try {
+                    int length2 = str.length();
+                    while (i2 < length2) {
+                        char cCharAt2 = str.charAt(i2);
+                        if (cCharAt2 < 2048) {
+                            i += (127 - cCharAt2) >>> 31;
+                        } else {
+                            i += 2;
+                            if (cCharAt2 >= 55296 && cCharAt2 <= 57343) {
+                                if (Character.codePointAt(str, i2) < 65536) {
+                                    throw new ur2("Unpaired surrogate at index " + i2 + " of " + length2);
+                                }
+                                i2++;
+                            }
+                        }
+                        i2++;
+                    }
+                    i3 += i;
+                    break;
+                } catch (ur2 unused) {
+                    return str.getBytes(uq2.a).length;
+                }
+            }
+            i3 += (127 - cCharAt) >>> 31;
+            i2++;
+        }
+        if (i3 >= length) {
+            return i3;
+        }
+        throw new IllegalArgumentException("UTF-8 length does not fit in int: " + (((long) i3) + 4294967296L));
+    }
+
+    public static boolean c(byte[] bArr, int i, int i2) {
+        while (i < i2) {
+            if (bArr[i] < 0) {
+                while (i < i2) {
+                    int i3 = i + 1;
+                    byte b = bArr[i];
+                    if (b >= 0) {
+                        i = i3;
+                    } else {
+                        if (b < -32) {
+                            if (i3 < i2 && b >= -62) {
+                                i += 2;
+                                if (bArr[i3] > -65) {
+                                }
+                            }
+                            return false;
+                        }
+                        if (b >= -16) {
+                            if (i3 >= i2 - 2) {
+                                return false;
+                            }
+                            int i4 = i + 2;
+                            byte b2 = bArr[i3];
+                            if (b2 <= -65) {
+                                if ((((b2 + 112) + (b << 28)) >> 30) == 0) {
+                                    int i5 = i + 3;
+                                    if (bArr[i4] <= -65) {
+                                        i += 4;
+                                        if (bArr[i5] > -65) {
+                                        }
+                                    }
+                                }
+                            }
+                            return false;
+                        }
+                        if (i3 >= i2 - 1) {
+                            return false;
+                        }
+                        int i6 = i + 2;
+                        byte b3 = bArr[i3];
+                        if (b3 > -65 || (b == -32 && b3 < -96)) {
+                            return false;
+                        }
+                        if (b == -19 && b3 >= -96) {
+                            return false;
+                        }
+                        i += 3;
+                        if (bArr[i6] > -65) {
+                            return false;
+                        }
+                    }
+                }
+                return true;
+            }
+            i++;
+        }
         return true;
-    }
-
-    @Override // java.util.concurrent.Future
-    public final Object get() {
-        return this.d.get();
-    }
-
-    @Override // java.util.concurrent.Future
-    public final boolean isCancelled() {
-        return this.d.c instanceof tn2;
-    }
-
-    @Override // java.util.concurrent.Future
-    public final boolean isDone() {
-        return this.d.isDone();
-    }
-
-    public final String toString() {
-        return this.d.toString();
-    }
-
-    @Override // java.util.concurrent.Future
-    public final Object get(long j, TimeUnit timeUnit) {
-        return this.d.get(j, timeUnit);
     }
 }

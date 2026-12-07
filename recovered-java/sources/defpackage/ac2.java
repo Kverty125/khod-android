@@ -1,6 +1,19 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public interface ac2 {
+public final class ac2 extends q20 {
+    public static final ac2 e = new ac2();
+
+    @Override // defpackage.q20
+    public final void mm(m20 m20Var, Runnable runnable) {
+        j50 j50Var = j50.f;
+        j50Var.e.e(runnable, c52.h, false);
+    }
+
+    @Override // defpackage.q20
+    public final void nn(m20 m20Var, Runnable runnable) {
+        j50 j50Var = j50.f;
+        j50Var.e.e(runnable, c52.h, true);
+    }
 }

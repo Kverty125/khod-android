@@ -1,49 +1,145 @@
-.class public final Lpl;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final enum Lpl;
+.super Ljava/lang/Enum;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# instance fields
-.field public final a:[B
+# static fields
+.field public static final enum c:Lpl;
 
-.field public final b:I
+.field public static final enum d:Lpl;
 
-.field public final c:I
+.field public static final enum e:Lpl;
 
-.field public final d:C
-
-.field public final e:Z
+.field public static final synthetic f:[Lpl;
 
 
 # direct methods
-.method public constructor <init>([C[BIICZ)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 5
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lpl;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p2, p0, Lpl;->a:[B
+    const-string v1, "CONFIRM"
 
+    .line 4
     .line 5
+    const/4 v2, 0x0
+
     .line 6
-    iput p3, p0, Lpl;->b:I
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 7
     .line 8
-    iput p4, p0, Lpl;->c:I
-
     .line 9
+    sput-object v0, Lpl;->c:Lpl;
+
     .line 10
-    iput-char p5, p0, Lpl;->d:C
-
     .line 11
-    .line 12
-    iput-boolean p6, p0, Lpl;->e:Z
+    new-instance v1, Lpl;
 
+    .line 12
     .line 13
+    const-string v2, "ASK"
+
     .line 14
+    .line 15
+    const/4 v3, 0x1
+
+    .line 16
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 17
+    .line 18
+    .line 19
+    sput-object v1, Lpl;->d:Lpl;
+
+    .line 20
+    .line 21
+    new-instance v2, Lpl;
+
+    .line 22
+    .line 23
+    const-string v3, "DONE"
+
+    .line 24
+    .line 25
+    const/4 v4, 0x2
+
+    .line 26
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 27
+    .line 28
+    .line 29
+    sput-object v2, Lpl;->e:Lpl;
+
+    .line 30
+    .line 31
+    filled-new-array {v0, v1, v2}, [Lpl;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object v0
+
+    .line 35
+    sput-object v0, Lpl;->f:[Lpl;
+
+    .line 36
+    .line 37
+    invoke-static {v0}, Lr40;->qq([Ljava/lang/Enum;)Lhd0;
+
+    .line 38
+    .line 39
+    .line 40
     return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lpl;
+    .locals 1
+
+    .line 1
+    const-class v0, Lpl;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Lpl;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[Lpl;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lpl;->f:[Lpl;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lpl;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

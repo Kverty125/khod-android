@@ -1,8 +1,107 @@
 package defpackage;
 
-import android.util.AndroidRuntimeException;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class l02 extends AndroidRuntimeException {
+public abstract class l02 extends k02 {
+    public static Long on(String str) {
+        boolean z;
+        str.getClass();
+        wr.f(10);
+        int length = str.length();
+        if (length == 0) {
+            return null;
+        }
+        int i = 0;
+        char cCharAt = str.charAt(0);
+        long j = -9223372036854775807L;
+        if (cCharAt < '0') {
+            z = true;
+            if (length == 1) {
+                return null;
+            }
+            if (cCharAt == '+') {
+                z = false;
+                i = 1;
+            } else {
+                if (cCharAt != '-') {
+                    return null;
+                }
+                j = Long.MIN_VALUE;
+                i = 1;
+            }
+        } else {
+            z = false;
+        }
+        long j2 = 0;
+        long j3 = -256204778801521550L;
+        while (i < length) {
+            int iDigit = Character.digit((int) str.charAt(i), 10);
+            if (iDigit < 0) {
+                return null;
+            }
+            if (j2 < j3) {
+                if (j3 != -256204778801521550L) {
+                    return null;
+                }
+                j3 = j / 10;
+                if (j2 < j3) {
+                    return null;
+                }
+            }
+            long j4 = j2 * 10;
+            long j5 = iDigit;
+            if (j4 < j + j5) {
+                return null;
+            }
+            j2 = j4 - j5;
+            i++;
+        }
+        return z ? Long.valueOf(j2) : Long.valueOf(-j2);
+    }
+
+    public static Integer to(String str) {
+        boolean z;
+        int i;
+        int i2;
+        str.getClass();
+        wr.f(10);
+        int length = str.length();
+        if (length == 0) {
+            return null;
+        }
+        int i3 = 0;
+        char cCharAt = str.charAt(0);
+        int i4 = -2147483647;
+        if (cCharAt < '0') {
+            i = 1;
+            if (length == 1) {
+                return null;
+            }
+            if (cCharAt == '+') {
+                z = false;
+            } else {
+                if (cCharAt != '-') {
+                    return null;
+                }
+                i4 = Integer.MIN_VALUE;
+                z = true;
+            }
+        } else {
+            z = false;
+            i = 0;
+        }
+        int i5 = -59652323;
+        while (i < length) {
+            int iDigit = Character.digit((int) str.charAt(i), 10);
+            if (iDigit < 0) {
+                return null;
+            }
+            if ((i3 < i5 && (i5 != -59652323 || i3 < (i5 = i4 / 10))) || (i2 = i3 * 10) < i4 + iDigit) {
+                return null;
+            }
+            i3 = i2 - iDigit;
+            i++;
+        }
+        return z ? Integer.valueOf(i3) : Integer.valueOf(-i3);
+    }
 }

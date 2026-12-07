@@ -1,300 +1,426 @@
-.class public final Lob1;
+.class public final synthetic Lob1;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
-.implements Landroid/widget/AdapterView$OnItemSelectedListener;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic c:B
+.field public final synthetic c:Lbd1;
 
-.field public final synthetic d:Lmo1;
+.field public final synthetic d:Ljava/lang/String;
 
-.field public final synthetic e:Lxb1;
+.field public final synthetic e:Ljava/lang/Boolean;
 
-.field public final synthetic f:Lmo1;
+.field public final synthetic f:Z
 
-.field public final synthetic g:Landroid/widget/Spinner;
+.field public final synthetic g:Z
+
+.field public final synthetic h:Lf41;
+
+.field public final synthetic ii:Ljava/lang/String;
+
+.field public final synthetic jj:Ljava/lang/String;
+
+.field public final synthetic kk:Ljava/lang/String;
+
+.field public final synthetic ll:Z
+
+.field public final synthetic mm:Z
+
+.field public final synthetic nn:I
+
+.field public final synthetic oo:Ljava/lang/String;
+
+.field public final synthetic pp:Z
+
+.field public final synthetic qq:Z
+
+.field public final synthetic rr:Landroid/os/Bundle;
+
+.field public final synthetic ss:C
 
 
 # direct methods
-.method public synthetic constructor <init>(Lmo1;Lxb1;Lmo1;Landroid/widget/Spinner;B)V
+.method public synthetic constructor <init>(Lbd1;Ljava/lang/String;Ljava/lang/Boolean;ZZLf41;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZZILjava/lang/String;ZZLandroid/os/Bundle;C)V
     .locals 0
 
     .line 1
-    iput-byte p5, p0, Lob1;->c:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lob1;->d:Lmo1;
-
     .line 4
+    iput-object p1, p0, Lob1;->c:Lbd1;
+
     .line 5
-    iput-object p2, p0, Lob1;->e:Lxb1;
-
     .line 6
+    iput-object p2, p0, Lob1;->d:Ljava/lang/String;
+
     .line 7
-    iput-object p3, p0, Lob1;->f:Lmo1;
-
     .line 8
+    iput-object p3, p0, Lob1;->e:Ljava/lang/Boolean;
+
     .line 9
-    iput-object p4, p0, Lob1;->g:Landroid/widget/Spinner;
-
     .line 10
-    .line 11
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-boolean p4, p0, Lob1;->f:Z
 
+    .line 11
     .line 12
+    iput-boolean p5, p0, Lob1;->g:Z
+
     .line 13
     .line 14
-    return-void
-.end method
+    iput-object p6, p0, Lob1;->h:Lf41;
 
-.method private final a(Landroid/widget/AdapterView;)V
-    .locals 0
+    .line 15
+    .line 16
+    iput-object p7, p0, Lob1;->ii:Ljava/lang/String;
 
-    .line 1
-    return-void
-.end method
+    .line 17
+    .line 18
+    iput-object p8, p0, Lob1;->jj:Ljava/lang/String;
 
-.method private final b(Landroid/widget/AdapterView;)V
-    .locals 0
+    .line 19
+    .line 20
+    iput-object p9, p0, Lob1;->kk:Ljava/lang/String;
 
-    .line 1
+    .line 21
+    .line 22
+    iput-boolean p10, p0, Lob1;->ll:Z
+
+    .line 23
+    .line 24
+    iput-boolean p11, p0, Lob1;->mm:Z
+
+    .line 25
+    .line 26
+    iput p12, p0, Lob1;->nn:I
+
+    .line 27
+    .line 28
+    iput-object p13, p0, Lob1;->oo:Ljava/lang/String;
+
+    .line 29
+    .line 30
+    iput-boolean p14, p0, Lob1;->pp:Z
+
+    .line 31
+    .line 32
+    iput-boolean p15, p0, Lob1;->qq:Z
+
+    .line 33
+    .line 34
+    move-object/from16 p1, p16
+
+    .line 35
+    .line 36
+    iput-object p1, p0, Lob1;->rr:Landroid/os/Bundle;
+
+    .line 37
+    .line 38
+    move/from16 p1, p17
+
+    .line 39
+    .line 40
+    iput-char p1, p0, Lob1;->ss:C
+
+    .line 41
+    .line 42
     return-void
 .end method
 
 
 # virtual methods
-.method public final onItemSelected(Landroid/widget/AdapterView;Landroid/view/View;IJ)V
-    .locals 2
+.method public final run()V
+    .locals 19
 
     .line 1
-    iget-byte p1, p0, Lob1;->c:B
+    move-object/from16 v1, p0
 
     .line 2
     .line 3
-    const/4 p2, 0x0
+    iget-object v2, v1, Lob1;->c:Lbd1;
 
     .line 4
-    const-string p4, "default"
-
     .line 5
-    .line 6
-    iget-object p5, p0, Lob1;->g:Landroid/widget/Spinner;
+    iget-object v0, v1, Lob1;->d:Ljava/lang/String;
 
+    .line 6
     .line 7
+    const/4 v3, 0x0
+
     .line 8
-    iget-object v0, p0, Lob1;->f:Lmo1;
+    :try_start_0
+    iget-object v4, v2, Lbd1;->h1:Lo32;
 
     .line 9
     .line 10
-    iget-object v1, p0, Lob1;->d:Lmo1;
+    invoke-virtual {v4}, Lo32;->a()Ljava/lang/Object;
 
     .line 11
     .line 12
-    iget-object p0, p0, Lob1;->e:Lxb1;
-
     .line 13
+    move-result-object v4
+
     .line 14
-    packed-switch p1, :pswitch_data_0
+    check-cast v4, Led1;
 
     .line 15
     .line 16
+    iget-object v5, v4, Led1;->a:Lz91;
+
     .line 17
-    iget-object p1, v1, Lmo1;->c:Ljava/lang/Object;
-
     .line 18
-    .line 19
-    check-cast p1, Ljava/util/List;
+    invoke-virtual {v5, v0}, Lz91;->h(Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 19
     .line 20
     .line 21
-    invoke-static {p3, p1}, Lny;->l(ILjava/util/List;)Ljava/lang/Object;
+    move-result-object v0
 
     .line 22
+    check-cast v0, Lyg1;
+
     .line 23
     .line 24
-    move-result-object p1
+    if-nez v0, :cond_0
 
     .line 25
-    check-cast p1, Ljava/lang/String;
-
     .line 26
+    move-object v4, v3
+
     .line 27
-    if-eqz p1, :cond_1
+    goto :goto_0
 
     .line 28
-    .line 29
-    invoke-virtual {p0}, Lxb1;->a3()Lf51;
+    :cond_0
+    iget-object v5, v0, Lyg1;->c:Ljava/lang/Object;
 
+    .line 29
     .line 30
+    check-cast v5, Lvl0;
+
     .line 31
     .line 32
-    move-result-object p3
+    iget-object v0, v0, Lyg1;->d:Ljava/lang/Object;
 
     .line 33
-    iget-object p0, p0, Lxb1;->a:Ll4;
-
     .line 34
+    check-cast v0, Lkw0;
+
     .line 35
-    iget-object v0, v0, Lmo1;->c:Ljava/lang/Object;
-
     .line 36
+    iget-object v6, v4, Led1;->b:Lz91;
+
     .line 37
-    check-cast v0, Ljava/lang/String;
-
     .line 38
-    .line 39
-    invoke-virtual {p3, p0, v0, p1}, Lf51;->mm(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;)Z
+    invoke-virtual {v6, v5}, Lz91;->h(Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 39
     .line 40
     .line 41
+    move-result-object v6
+
     .line 42
-    move-result p0
+    check-cast v6, Ln61;
 
     .line 43
-    if-eqz p0, :cond_1
-
     .line 44
+    iget-object v4, v4, Led1;->c:Lz91;
+
     .line 45
-    iget-object p0, v1, Lmo1;->c:Ljava/lang/Object;
-
     .line 46
-    .line 47
-    check-cast p0, Ljava/util/List;
+    invoke-virtual {v4, v5}, Lz91;->h(Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 47
     .line 48
     .line 49
-    invoke-interface {p0, p4}, Ljava/util/List;->indexOf(Ljava/lang/Object;)I
+    new-instance v4, Ldd1;
 
     .line 50
     .line 51
+    invoke-direct {v4, v5, v0, v6}, Ldd1;-><init>(Lvl0;Lkw0;Ln61;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
     .line 52
-    move-result p0
-
     .line 53
-    if-ltz p0, :cond_0
-
     .line 54
+    goto :goto_0
+
     .line 55
-    move p2, p0
+    :catchall_0
+    move-exception v0
 
     .line 56
-    :cond_0
-    invoke-virtual {p5, p2}, Landroid/widget/AdapterView;->setSelection(I)V
+    new-instance v4, Lor1;
 
     .line 57
     .line 58
+    invoke-direct {v4, v0}, Lor1;-><init>(Ljava/lang/Throwable;)V
+
     .line 59
-    :cond_1
-    return-void
-
     .line 60
-    :pswitch_0
-    iget-object p1, v1, Lmo1;->c:Ljava/lang/Object;
-
     .line 61
+    :goto_0
+    instance-of v0, v4, Lor1;
+
     .line 62
-    check-cast p1, Ljava/util/List;
-
     .line 63
+    if-nez v0, :cond_1
+
     .line 64
-    invoke-static {p3, p1}, Lny;->l(ILjava/util/List;)Ljava/lang/Object;
-
     .line 65
-    .line 66
-    .line 67
-    move-result-object p1
+    move-object v3, v4
 
+    .line 66
+    :cond_1
+    check-cast v3, Ldd1;
+
+    .line 67
     .line 68
-    check-cast p1, Ljava/lang/String;
+    new-instance v0, Lja1;
 
     .line 69
     .line 70
-    if-eqz p1, :cond_3
+    move-object v4, v2
 
     .line 71
+    move-object v2, v3
+
     .line 72
-    invoke-virtual {p0}, Lxb1;->a3()Lf51;
+    iget-object v3, v1, Lob1;->e:Ljava/lang/Boolean;
 
     .line 73
     .line 74
+    move-object v5, v4
+
     .line 75
-    move-result-object p3
+    iget-boolean v4, v1, Lob1;->f:Z
 
     .line 76
-    iget-object p0, p0, Lxb1;->a:Ll4;
-
     .line 77
+    move-object v6, v5
+
     .line 78
-    iget-object v0, v0, Lmo1;->c:Ljava/lang/Object;
+    iget-boolean v5, v1, Lob1;->g:Z
 
     .line 79
     .line 80
-    check-cast v0, Ljava/lang/String;
+    move-object v7, v6
 
     .line 81
+    iget-object v6, v1, Lob1;->h:Lf41;
+
     .line 82
-    invoke-virtual {p3, p0, v0, p1}, Lf51;->mm(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;)Z
-
     .line 83
-    .line 84
-    .line 85
-    move-result p0
+    move-object v8, v7
 
+    .line 84
+    iget-object v7, v1, Lob1;->ii:Ljava/lang/String;
+
+    .line 85
     .line 86
-    if-eqz p0, :cond_3
+    move-object v9, v8
 
     .line 87
-    .line 88
-    iget-object p0, v1, Lmo1;->c:Ljava/lang/Object;
+    iget-object v8, v1, Lob1;->jj:Ljava/lang/String;
 
+    .line 88
     .line 89
+    move-object v10, v9
+
     .line 90
-    check-cast p0, Ljava/util/List;
+    iget-object v9, v1, Lob1;->kk:Ljava/lang/String;
 
     .line 91
     .line 92
-    invoke-interface {p0, p4}, Ljava/util/List;->indexOf(Ljava/lang/Object;)I
+    move-object v11, v10
 
     .line 93
+    iget-boolean v10, v1, Lob1;->ll:Z
+
     .line 94
     .line 95
-    move-result p0
+    move-object v12, v11
 
     .line 96
-    if-ltz p0, :cond_2
+    iget-boolean v11, v1, Lob1;->mm:Z
 
     .line 97
     .line 98
-    move p2, p0
+    move-object v13, v12
 
     .line 99
-    :cond_2
-    invoke-virtual {p5, p2}, Landroid/widget/AdapterView;->setSelection(I)V
+    iget v12, v1, Lob1;->nn:I
 
     .line 100
     .line 101
+    move-object v14, v13
+
     .line 102
-    :cond_3
-    return-void
+    iget-object v13, v1, Lob1;->oo:Ljava/lang/String;
 
     .line 103
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
+    .line 104
+    move-object v15, v14
 
-.method public final onNothingSelected(Landroid/widget/AdapterView;)V
-    .locals 0
+    .line 105
+    iget-boolean v14, v1, Lob1;->pp:Z
 
-    .line 1
-    iget-byte p0, p0, Lob1;->c:B
+    .line 106
+    .line 107
+    move-object/from16 v16, v15
 
-    .line 2
-    .line 3
+    .line 108
+    .line 109
+    iget-boolean v15, v1, Lob1;->qq:Z
+
+    .line 110
+    .line 111
+    move-object/from16 v17, v0
+
+    .line 112
+    .line 113
+    iget-object v0, v1, Lob1;->rr:Landroid/os/Bundle;
+
+    .line 114
+    .line 115
+    iget-char v1, v1, Lob1;->ss:C
+
+    .line 116
+    .line 117
+    move-object/from16 v18, v16
+
+    .line 118
+    .line 119
+    move-object/from16 v16, v0
+
+    .line 120
+    .line 121
+    move-object/from16 v0, v17
+
+    .line 122
+    .line 123
+    move/from16 v17, v1
+
+    .line 124
+    .line 125
+    move-object/from16 v1, v18
+
+    .line 126
+    .line 127
+    invoke-direct/range {v0 .. v17}, Lja1;-><init>(Lbd1;Ldd1;Ljava/lang/Boolean;ZZLf41;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZZILjava/lang/String;ZZLandroid/os/Bundle;C)V
+
+    .line 128
+    .line 129
+    .line 130
+    invoke-virtual {v1, v0}, Lbd1;->y(Lgk0;)V
+
+    .line 131
+    .line 132
+    .line 133
     return-void
 .end method

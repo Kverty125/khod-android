@@ -1,18 +1,37 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.io.File;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class sg0 {
-    public final boolean a;
-    public final String b;
+public final class sg0 extends rg0 {
+    public boolean b;
+    public File[] c;
+    public int d;
+    public boolean e;
 
-    public sg0(String str, boolean z) {
-        this.b = str;
-        this.a = z;
-    }
-
-    public /* synthetic */ sg0(boolean z, String str) {
-        this.a = z;
-        this.b = str;
+    @Override // defpackage.wg0
+    public final File a() {
+        boolean z = this.e;
+        File file = this.a;
+        if (!z && this.c == null) {
+            File[] fileArrListFiles = file.listFiles();
+            this.c = fileArrListFiles;
+            if (fileArrListFiles == null) {
+                this.e = true;
+            }
+        }
+        File[] fileArr = this.c;
+        if (fileArr == null || this.d >= fileArr.length) {
+            if (this.b) {
+                return null;
+            }
+            this.b = true;
+            return file;
+        }
+        fileArr.getClass();
+        int i = this.d;
+        this.d = i + 1;
+        return fileArr[i];
     }
 }

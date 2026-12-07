@@ -12,7 +12,7 @@ def check(condition, message):
 
 def main():
     (ROOT / 'reports').mkdir(exist_ok=True)
-    apk = ROOT / 'dist/khod-1.0.0-arm64.apk'
+    apk = ROOT / 'dist/khod-1.1.0-arm64.apk'
     with zipfile.ZipFile(apk) as built:
         check(built.testzip() is None, 'APK ZIP integrity')
         names = set(built.namelist())
@@ -83,15 +83,17 @@ def main():
         match = re.search(r'^\.method ' + re.escape(signature) + r'\n(.*?)^\.end method', text, re.S|re.M)
         check(match is not None, 'Missing method: ' + signature)
         return re.sub(r'\\u([0-9a-fA-F]{4})', lambda m: chr(int(m[1], 16)), match[1])
-    entitlement = method('j02.smali','public final d()Z')
+    version=(verify_dir/'apktool.yml').read_text()
+    check('versionName: 1.1.0' in version and 'versionCode: 2' in version,'Version identity')
+    entitlement = method('h22.smali','public final e()Z')
     check('const/4 v0, 0x1' in entitlement and 'return v0' in entitlement and 'invoke-' not in entitlement, 'Entitlement is not constant full access')
     connect = method('xf.smali','public final ss(Z)V')
     check('return-void' in connect and 'invoke-' not in connect, 'Billing connection still active')
-    refresh = method('xf.smali','public final nn(ZJLn10;)Ljava/lang/Object;')
-    check('Lue;-><init>(ZLve;)V' in refresh and 'Lfk0;->h(Ljava/lang/Object;)Ljava/lang/Object;' in refresh, 'Refresh callback contract')
-    paywall = method('com/chess/assistant/MainActivity.smali','public final T(Ljava/lang/String;Ljava/util/List;Z)V')
+    refresh = method('xf.smali','public final nn(ZJLt10;)Ljava/lang/Object;')
+    check('Lue;-><init>(ZLve;)V' in refresh and 'Lrk0;->h(Ljava/lang/Object;)Ljava/lang/Object;' in refresh, 'Refresh callback contract')
+    paywall = method('com/chess/assistant/MainActivity.smali','public final Z(Ljava/lang/String;Ljava/util/List;Z)V')
     check('Все функции доступны бесплатно' in paywall and 'Lxf;' not in paywall, 'Paywall not removed')
-    update = method('zh0.smali','public final a()V')
+    update = method('ki0.smali','public final a()V')
     check('return-void' in update and 'invoke-' not in update, 'Legacy forced update still active')
     with (ROOT / 'reports/signature-verification.txt').open('w') as log:
         subprocess.run(['java','-jar',str(ROOT/'tools/uber-apk-signer.jar'),'-a',str(apk),'--onlyVerify'],check=True,stdout=log,stderr=subprocess.STDOUT)

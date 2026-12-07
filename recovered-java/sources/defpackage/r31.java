@@ -1,47 +1,53 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import android.os.Parcel;
+import android.os.Parcelable;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class r31 {
-    public static final r31 c;
-    public static final r31 d;
-    public static final r31 e;
-    public static final r31 f;
-    public static final r31 g;
-    public static final r31 h;
-    public static final r31 ii;
-    public static final r31 jj;
-    public static final /* synthetic */ r31[] kk;
+public final class r31 extends c1 {
+    public static final Parcelable.Creator<r31> CREATOR = new n0((byte) 15);
+    public final int c;
+    public final int d;
+    public final int e;
+    public final long f;
+    public final long g;
+    public final String h;
+    public final String ii;
+    public final int jj;
+    public final int kk;
 
-    static {
-        r31 r31Var = new r31("FORK", 0);
-        c = r31Var;
-        r31 r31Var2 = new r31("PIN_KING", 1);
-        d = r31Var2;
-        r31 r31Var3 = new r31("PIN_QUEEN", 2);
-        e = r31Var3;
-        r31 r31Var4 = new r31("SKEWER", 3);
-        f = r31Var4;
-        r31 r31Var5 = new r31("DISCOVERED", 4);
-        g = r31Var5;
-        r31 r31Var6 = new r31("MATE", 5);
-        h = r31Var6;
-        r31 r31Var7 = new r31("BACK_RANK_MATE", 6);
-        ii = r31Var7;
-        r31 r31Var8 = new r31("WINS_MATERIAL", 7);
-        jj = r31Var8;
-        r31[] r31VarArr = {r31Var, r31Var2, r31Var3, r31Var4, r31Var5, r31Var6, r31Var7, r31Var8};
-        kk = r31VarArr;
-        oy.ll(r31VarArr);
+    public r31(int i, int i2, int i3, long j, long j2, String str, String str2, int i4, int i5) {
+        this.c = i;
+        this.d = i2;
+        this.e = i3;
+        this.f = j;
+        this.g = j2;
+        this.h = str;
+        this.ii = str2;
+        this.jj = i4;
+        this.kk = i5;
     }
 
-    public static r31 valueOf(String str) {
-        return (r31) Enum.valueOf(r31.class, str);
-    }
-
-    public static r31[] values() {
-        return (r31[]) kk.clone();
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int iG3 = wr.g3(parcel, 20293);
+        wr.g2(parcel, 1, 4);
+        parcel.writeInt(this.c);
+        wr.g2(parcel, 2, 4);
+        parcel.writeInt(this.d);
+        wr.g2(parcel, 3, 4);
+        parcel.writeInt(this.e);
+        wr.g2(parcel, 4, 8);
+        parcel.writeLong(this.f);
+        wr.g2(parcel, 5, 8);
+        parcel.writeLong(this.g);
+        wr.f2(parcel, 6, this.h);
+        wr.f2(parcel, 7, this.ii);
+        wr.g2(parcel, 8, 4);
+        parcel.writeInt(this.jj);
+        wr.g2(parcel, 9, 4);
+        parcel.writeInt(this.kk);
+        wr.h2(parcel, iG3);
     }
 }

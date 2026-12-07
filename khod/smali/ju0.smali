@@ -1,98 +1,68 @@
 .class public final Lju0;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Landroid/os/Parcelable;
-
-
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lju0;",
-            ">;"
-        }
-    .end annotation
-.end field
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public c:I
+.field public a:Lbu0;
 
-.field public d:I
-
-.field public e:Z
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Ln0;
-
-    .line 2
-    .line 3
-    const/16 v1, 0x8
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ln0;-><init>(B)V
-
-    .line 6
-    .line 7
-    .line 8
-    sput-object v0, Lju0;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 9
-    .line 10
-    return-void
-.end method
+.field public b:Lfu0;
 
 
 # virtual methods
-.method public final describeContents()I
-    .locals 0
+.method public final a(Liu0;Lau0;)V
+    .locals 3
 
     .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 0
-
-    .line 1
-    iget p2, p0, Lju0;->c:I
+    invoke-virtual {p2}, Lau0;->a()Lbu0;
 
     .line 2
     .line 3
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
-
     .line 4
+    move-result-object v0
+
     .line 5
+    iget-object v1, p0, Lju0;->a:Lbu0;
+
     .line 6
-    iget p2, p0, Lju0;->d:I
-
     .line 7
-    .line 8
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 8
     .line 9
     .line 10
-    .line 11
-    iget-boolean p0, p0, Lju0;->e:Z
+    invoke-virtual {v0, v1}, Ljava/lang/Enum;->compareTo(Ljava/lang/Enum;)I
 
+    .line 11
     .line 12
     .line 13
-    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
+    move-result v2
 
     .line 14
+    if-gez v2, :cond_0
+
     .line 15
     .line 16
+    move-object v1, v0
+
+    .line 17
+    :cond_0
+    iput-object v1, p0, Lju0;->a:Lbu0;
+
+    .line 18
+    .line 19
+    iget-object v1, p0, Lju0;->b:Lfu0;
+
+    .line 20
+    .line 21
+    invoke-interface {v1, p1, p2}, Lfu0;->g(Liu0;Lau0;)V
+
+    .line 22
+    .line 23
+    .line 24
+    iput-object v0, p0, Lju0;->a:Lbu0;
+
+    .line 25
+    .line 26
     return-void
 .end method

@@ -1,55 +1,107 @@
 package defpackage;
 
-import java.util.ArrayList;
-import java.util.LinkedHashMap;
+import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class dy1 {
-    public final int a;
-    public final ArrayList b;
-    public final cy1 c;
-    public final cy1 d;
-    public final Integer e;
-    public final ay1 f;
-    public final LinkedHashMap g;
-    public final cr h;
-    public final cy1 ii;
+public final class dy1 implements Cloneable {
+    public /* synthetic */ int[] c;
+    public /* synthetic */ Object[] d;
+    public /* synthetic */ int e;
 
-    public dy1(int i, ArrayList arrayList, cy1 cy1Var, cy1 cy1Var2, Integer num, ay1 ay1Var, LinkedHashMap linkedHashMap, cr crVar) {
-        this.a = i;
-        this.b = arrayList;
-        this.c = cy1Var;
-        this.d = cy1Var2;
-        this.e = num;
-        this.f = ay1Var;
-        this.g = linkedHashMap;
-        this.h = crVar;
-        this.ii = new cy1(cy1Var.a + cy1Var2.a, cy1Var.b + cy1Var2.b, cy1Var.c + cy1Var2.c);
+    public dy1() {
+        int i;
+        int i2 = 4;
+        while (true) {
+            i = 40;
+            if (i2 >= 32) {
+                break;
+            }
+            int i3 = (1 << i2) - 12;
+            if (40 <= i3) {
+                i = i3;
+                break;
+            }
+            i2++;
+        }
+        int i4 = i / 4;
+        this.c = new int[i4];
+        this.d = new Object[i4];
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    public final void a(int i, Object obj) {
+        int iD = qj2.d(this.e, i, this.c);
+        if (iD >= 0) {
+            this.d[iD] = obj;
+            return;
         }
-        if (!(obj instanceof dy1)) {
-            return false;
+        int i2 = ~iD;
+        int i3 = this.e;
+        if (i2 < i3) {
+            Object[] objArr = this.d;
+            if (objArr[i2] == yz1.d) {
+                this.c[i2] = i;
+                objArr[i2] = obj;
+                return;
+            }
         }
-        dy1 dy1Var = (dy1) obj;
-        return this.a == dy1Var.a && this.b.equals(dy1Var.b) && this.c.equals(dy1Var.c) && this.d.equals(dy1Var.d) && jq0.b(this.e, dy1Var.e) && jq0.b(this.f, dy1Var.f) && this.g.equals(dy1Var.g) && jq0.b(this.h, dy1Var.h);
+        if (i3 >= this.c.length) {
+            int i4 = (i3 + 1) << 2;
+            for (int i5 = 4; i5 < 32; i5++) {
+                int i6 = (1 << i5) - 12;
+                if (i4 <= i6) {
+                    i4 = i6;
+                    break;
+                }
+            }
+            int i7 = i4 / 4;
+            this.c = Arrays.copyOf(this.c, i7);
+            this.d = Arrays.copyOf(this.d, i7);
+        }
+        int i8 = this.e;
+        if (i8 - i2 != 0) {
+            int[] iArr = this.c;
+            int i9 = i2 + 1;
+            y8.i0(i9, i2, i8, iArr, iArr);
+            Object[] objArr2 = this.d;
+            y8.i1(objArr2, objArr2, i9, i2, this.e);
+        }
+        this.c[i2] = i;
+        this.d[i2] = obj;
+        this.e++;
     }
 
-    public final int hashCode() {
-        int iHashCode = (this.d.hashCode() + ((this.c.hashCode() + in0.jj(this.b, Integer.hashCode(this.a) * 31, 31)) * 31)) * 31;
-        Integer num = this.e;
-        int iHashCode2 = (iHashCode + (num == null ? 0 : num.hashCode())) * 31;
-        ay1 ay1Var = this.f;
-        int iHashCode3 = (this.g.hashCode() + ((iHashCode2 + (ay1Var == null ? 0 : ay1Var.hashCode())) * 31)) * 31;
-        cr crVar = this.h;
-        return iHashCode3 + (crVar != null ? crVar.hashCode() : 0);
+    public final Object clone() throws CloneNotSupportedException {
+        Object objClone = super.clone();
+        objClone.getClass();
+        dy1 dy1Var = (dy1) objClone;
+        dy1Var.c = (int[]) this.c.clone();
+        dy1Var.d = (Object[]) this.d.clone();
+        return dy1Var;
     }
 
     public final String toString() {
-        return "StatsSnapshot(savedGames=" + this.a + ", activity=" + this.b + ", white=" + this.c + ", black=" + this.d + ", bestLevel=" + this.e + ", accuracy=" + this.f + ", phases=" + this.g + ", progress=" + this.h + ")";
+        int i = this.e;
+        if (i <= 0) {
+            return "{}";
+        }
+        StringBuilder sb = new StringBuilder(i * 28);
+        sb.append('{');
+        int i2 = this.e;
+        for (int i3 = 0; i3 < i2; i3++) {
+            if (i3 > 0) {
+                sb.append(", ");
+            }
+            sb.append(this.c[i3]);
+            sb.append('=');
+            Object obj = this.d[i3];
+            if (obj != this) {
+                sb.append(obj);
+            } else {
+                sb.append("(this Map)");
+            }
+        }
+        sb.append('}');
+        return sb.toString();
     }
 }

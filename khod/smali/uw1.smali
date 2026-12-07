@@ -1,350 +1,334 @@
-.class public final enum Luw1;
-.super Ljava/lang/Enum;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-
-# static fields
-.field public static final enum d:Luw1;
-
-.field public static final enum e:Luw1;
-
-.field public static final enum f:Luw1;
-
-.field public static final enum g:Luw1;
-
-.field public static final enum h:Luw1;
-
-.field public static final enum ii:Luw1;
-
-.field public static final enum jj:Luw1;
-
-.field public static final enum kk:Luw1;
-
-.field public static final enum ll:Luw1;
-
-.field public static final synthetic mm:[Luw1;
+.class public final Luw1;
+.super Lyw1;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final c:Ljava/lang/String;
+.field public final c:Lww1;
+
+.field public final d:F
+
+.field public final e:F
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 13
+.method public constructor <init>(Lww1;FF)V
+    .locals 0
 
     .line 1
-    new-instance v0, Luw1;
+    invoke-direct {p0}, Lyw1;-><init>()V
 
     .line 2
     .line 3
-    const/4 v1, 0x0
-
     .line 4
-    const-string v2, "ocup_apos"
+    iput-object p1, p0, Luw1;->c:Lww1;
 
     .line 5
     .line 6
-    const-string v3, "OCCUPATION_AHEAD"
+    iput p2, p0, Luw1;->d:F
 
     .line 7
     .line 8
-    invoke-direct {v0, v1, v3, v2}, Luw1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+    iput p3, p0, Luw1;->e:F
 
     .line 9
     .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Landroid/graphics/Matrix;Lnw1;ILandroid/graphics/Canvas;)V
+    .locals 17
+
+    .line 1
+    move-object/from16 v0, p0
+
+    .line 2
+    .line 3
+    move-object/from16 v1, p2
+
+    .line 4
+    .line 5
+    move/from16 v2, p3
+
+    .line 6
+    .line 7
+    move-object/from16 v3, p4
+
+    .line 8
+    .line 9
+    iget-object v4, v0, Luw1;->c:Lww1;
+
+    .line 10
     .line 11
-    sput-object v0, Luw1;->d:Luw1;
+    iget v5, v4, Lww1;->c:F
 
     .line 12
     .line 13
-    new-instance v1, Luw1;
+    iget v6, v0, Luw1;->e:F
 
     .line 14
     .line 15
-    const/4 v2, 0x1
+    sub-float/2addr v5, v6
 
     .line 16
-    const-string v3, "ocup"
+    iget v4, v4, Lww1;->b:F
 
     .line 17
     .line 18
-    const-string v4, "OCCUPATION"
+    iget v7, v0, Luw1;->d:F
 
     .line 19
     .line 20
-    invoke-direct {v1, v2, v4, v3}, Luw1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+    sub-float/2addr v4, v7
 
     .line 21
+    new-instance v8, Landroid/graphics/RectF;
+
     .line 22
     .line 23
-    sput-object v1, Luw1;->e:Luw1;
+    float-to-double v9, v5
 
     .line 24
+    float-to-double v4, v4
+
     .line 25
-    new-instance v2, Luw1;
+    invoke-static {v9, v10, v4, v5}, Ljava/lang/Math;->hypot(DD)D
 
     .line 26
     .line 27
-    const/4 v3, 0x2
-
     .line 28
-    const-string v4, "vez"
+    move-result-wide v4
 
     .line 29
+    double-to-float v4, v4
+
     .line 30
-    const-string v5, "TURN"
+    const/4 v5, 0x0
 
     .line 31
-    .line 32
-    invoke-direct {v2, v3, v5, v4}, Luw1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v8, v5, v5, v4, v5}, Landroid/graphics/RectF;-><init>(FFFF)V
 
+    .line 32
     .line 33
     .line 34
+    iget-object v4, v0, Lyw1;->a:Landroid/graphics/Matrix;
+
     .line 35
-    sput-object v2, Luw1;->f:Luw1;
-
     .line 36
+    move-object/from16 v9, p1
+
     .line 37
-    new-instance v3, Luw1;
-
     .line 38
+    invoke-virtual {v4, v9}, Landroid/graphics/Matrix;->set(Landroid/graphics/Matrix;)V
+
     .line 39
-    const/4 v4, 0x3
-
     .line 40
-    const-string v5, "lance"
-
     .line 41
-    .line 42
-    const-string v6, "MOVE_NOT_APPLIED"
+    invoke-virtual {v4, v7, v6}, Landroid/graphics/Matrix;->preTranslate(FF)Z
 
+    .line 42
     .line 43
     .line 44
-    invoke-direct {v3, v4, v6, v5}, Luw1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v0}, Luw1;->b()F
 
     .line 45
     .line 46
     .line 47
-    sput-object v3, Luw1;->g:Luw1;
+    move-result v0
 
     .line 48
-    .line 49
-    new-instance v4, Luw1;
+    invoke-virtual {v4, v0}, Landroid/graphics/Matrix;->preRotate(F)Z
 
+    .line 49
     .line 50
     .line 51
-    const/4 v5, 0x4
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 52
-    const-string v6, "sem_posicao"
-
     .line 53
     .line 54
-    const-string v7, "NO_POSITION"
+    iget v0, v8, Landroid/graphics/RectF;->bottom:F
 
     .line 55
     .line 56
-    invoke-direct {v4, v5, v7, v6}, Luw1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+    int-to-float v6, v2
 
     .line 57
-    .line 58
-    .line 59
-    sput-object v4, Luw1;->h:Luw1;
+    add-float/2addr v0, v6
 
+    .line 58
+    iput v0, v8, Landroid/graphics/RectF;->bottom:F
+
+    .line 59
     .line 60
+    neg-int v0, v2
+
     .line 61
-    new-instance v5, Luw1;
+    int-to-float v0, v0
 
     .line 62
+    invoke-virtual {v8, v5, v0}, Landroid/graphics/RectF;->offset(FF)V
+
     .line 63
-    const/4 v6, 0x5
-
     .line 64
-    const-string v7, "sem_lado"
-
     .line 65
+    const/4 v0, 0x0
+
     .line 66
-    const-string v8, "NO_SIDE"
+    iget v2, v1, Lnw1;->f:I
 
     .line 67
     .line 68
-    invoke-direct {v5, v6, v8, v7}, Luw1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+    sget-object v14, Lnw1;->ii:[I
 
     .line 69
     .line 70
-    .line 71
-    sput-object v5, Luw1;->ii:Luw1;
+    aput v2, v14, v0
 
+    .line 71
     .line 72
+    const/4 v0, 0x1
+
     .line 73
-    new-instance v6, Luw1;
+    iget v2, v1, Lnw1;->e:I
 
     .line 74
     .line 75
-    const/4 v7, 0x6
+    aput v2, v14, v0
 
     .line 76
-    const-string v8, "sem_arvore"
-
     .line 77
+    const/4 v0, 0x2
+
     .line 78
-    const-string v9, "NO_TREE"
+    iget v2, v1, Lnw1;->d:I
 
     .line 79
     .line 80
-    invoke-direct {v6, v7, v9, v8}, Luw1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+    aput v2, v14, v0
 
     .line 81
     .line 82
+    iget-object v0, v1, Lnw1;->c:Landroid/graphics/Paint;
+
     .line 83
-    sput-object v6, Luw1;->jj:Luw1;
-
     .line 84
+    new-instance v9, Landroid/graphics/LinearGradient;
+
     .line 85
-    new-instance v7, Luw1;
-
     .line 86
-    .line 87
-    const/4 v8, 0x7
+    iget v10, v8, Landroid/graphics/RectF;->left:F
 
+    .line 87
     .line 88
-    const-string v9, "sem_orient"
+    iget v11, v8, Landroid/graphics/RectF;->top:F
 
     .line 89
     .line 90
-    const-string v10, "NO_ORIENTATION"
+    iget v13, v8, Landroid/graphics/RectF;->bottom:F
 
     .line 91
     .line 92
-    invoke-direct {v7, v8, v10, v9}, Luw1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+    sget-object v15, Lnw1;->jj:[F
 
     .line 93
     .line 94
-    .line 95
-    sput-object v7, Luw1;->kk:Luw1;
+    sget-object v16, Landroid/graphics/Shader$TileMode;->CLAMP:Landroid/graphics/Shader$TileMode;
 
+    .line 95
     .line 96
+    move v12, v10
+
     .line 97
-    new-instance v8, Luw1;
+    invoke-direct/range {v9 .. v16}, Landroid/graphics/LinearGradient;-><init>(FFFF[I[FLandroid/graphics/Shader$TileMode;)V
 
     .line 98
     .line 99
-    const/16 v9, 0x8
-
     .line 100
-    .line 101
-    const-string v10, "orient_dif"
+    invoke-virtual {v0, v9}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
+    .line 101
     .line 102
     .line 103
-    const-string v11, "ORIENTATION_DIFFERS"
+    invoke-virtual {v3}, Landroid/graphics/Canvas;->save()I
 
     .line 104
     .line 105
-    invoke-direct {v8, v9, v11, v10}, Luw1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
-
     .line 106
+    invoke-virtual {v3, v4}, Landroid/graphics/Canvas;->concat(Landroid/graphics/Matrix;)V
+
     .line 107
     .line 108
-    sput-object v8, Luw1;->ll:Luw1;
-
     .line 109
-    .line 110
-    new-instance v9, Luw1;
+    invoke-virtual {v3, v8, v0}, Landroid/graphics/Canvas;->drawRect(Landroid/graphics/RectF;Landroid/graphics/Paint;)V
 
+    .line 110
     .line 111
     .line 112
-    const/16 v10, 0x9
+    invoke-virtual {v3}, Landroid/graphics/Canvas;->restore()V
 
     .line 113
     .line 114
-    const-string v11, "frio"
-
     .line 115
-    .line 116
-    const-string v12, "COLD_GAME"
-
-    .line 117
-    .line 118
-    invoke-direct {v9, v10, v12, v11}, Luw1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
-
-    .line 119
-    .line 120
-    .line 121
-    filled-new-array/range {v0 .. v9}, [Luw1;
-
-    .line 122
-    .line 123
-    .line 124
-    move-result-object v0
-
-    .line 125
-    sput-object v0, Luw1;->mm:[Luw1;
-
-    .line 126
-    .line 127
     return-void
 .end method
 
-.method public constructor <init>(ILjava/lang/String;Ljava/lang/String;)V
-    .locals 0
+.method public final b()F
+    .locals 3
 
     .line 1
-    invoke-direct {p0, p2, p1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    iget-object v0, p0, Luw1;->c:Lww1;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p3, p0, Luw1;->c:Ljava/lang/String;
-
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public static valueOf(Ljava/lang/String;)Luw1;
-    .locals 1
-
-    .line 1
-    const-class v0, Luw1;
-
-    .line 2
-    .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    iget v1, v0, Lww1;->c:F
 
     .line 4
     .line 5
-    .line 6
-    move-result-object p0
+    iget v2, p0, Luw1;->e:F
 
+    .line 6
     .line 7
-    check-cast p0, Luw1;
+    sub-float/2addr v1, v2
 
     .line 8
+    iget v0, v0, Lww1;->b:F
+
     .line 9
-    return-object p0
-.end method
+    .line 10
+    iget p0, p0, Luw1;->d:F
 
-.method public static values()[Luw1;
-    .locals 1
+    .line 11
+    .line 12
+    sub-float/2addr v0, p0
 
-    .line 1
-    sget-object v0, Luw1;->mm:[Luw1;
+    .line 13
+    div-float/2addr v1, v0
 
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+    .line 14
+    float-to-double v0, v1
 
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
+    .line 15
+    invoke-static {v0, v1}, Ljava/lang/Math;->atan(D)D
 
-    .line 7
-    check-cast v0, [Luw1;
+    .line 16
+    .line 17
+    .line 18
+    move-result-wide v0
 
-    .line 8
-    .line 9
-    return-object v0
+    .line 19
+    invoke-static {v0, v1}, Ljava/lang/Math;->toDegrees(D)D
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-wide v0
+
+    .line 23
+    double-to-float p0, v0
+
+    .line 24
+    return p0
 .end method

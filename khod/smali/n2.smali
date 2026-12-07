@@ -1,16 +1,16 @@
 .class public final Ln2;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
 .field public final a:Lm2;
 
-.field public final b:Lv51;
+.field public final b:Ln61;
 
 
 # direct methods
-.method public constructor <init>(Lm2;Lv51;)V
+.method public constructor <init>(Lm2;Ln61;)V
     .locals 0
 
     .line 1
@@ -28,7 +28,7 @@
 
     .line 8
     .line 9
-    iput-object p2, p0, Ln2;->b:Lv51;
+    iput-object p2, p0, Ln2;->b:Ln61;
 
     .line 10
     .line 11

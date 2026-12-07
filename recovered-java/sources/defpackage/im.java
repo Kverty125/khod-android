@@ -1,31 +1,56 @@
 package defpackage;
 
-import org.json.JSONObject;
+import com.chess.assistant.play.StudyTreeActivity;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class im {
-    public static final qo1 a = new qo1("[0-9a-f]{16}");
-    public static final qo1 b = new qo1("[0-9a-f]{64}");
+public final /* synthetic */ class im implements rk0 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ String d;
 
-    public static v82 a(String str) {
-        try {
-            JSONObject jSONObject = new JSONObject(str);
-            String strOptString = jSONObject.optString("error", "");
-            if (strOptString.length() == 0) {
-                strOptString = null;
-            }
-            String strOptString2 = jSONObject.optString("field", "");
-            if (strOptString2.length() == 0) {
-                strOptString2 = null;
-            }
-            String strOptString3 = jSONObject.optString("detail", "");
-            if (strOptString3.length() == 0) {
-                strOptString3 = null;
-            }
-            return new v82(strOptString, strOptString2, strOptString3);
-        } catch (Exception unused) {
-            return new v82(null, null, null);
+    public /* synthetic */ im(String str, byte b) {
+        this.c = b;
+        this.d = str;
+    }
+
+    @Override // defpackage.rk0
+    public final Object h(Object obj) {
+        List list;
+        List list2;
+        byte b = this.c;
+        String str = this.d;
+        switch (b) {
+            case 0:
+                k32 k32Var = (k32) obj;
+                k32Var.getClass();
+                ei1 ei1Var = (ei1) k32Var.a.get(str);
+                List list3 = ib0.c;
+                if (ei1Var == null || (list = ei1Var.c) == null) {
+                    list = list3;
+                }
+                if (ei1Var != null && (list2 = ei1Var.d) != null) {
+                    list3 = list2;
+                }
+                return new yg1(list, list3);
+            case 1:
+                e51 e51Var = (e51) obj;
+                e51Var.getClass();
+                String str2 = e51Var.a;
+                String strC = l62.a.c(str, str2);
+                if (strC != null) {
+                    str2 = strC;
+                }
+                return str2 + " " + wr.c0(e51Var.b) + "%";
+            case 2:
+                vl0 vl0Var = (vl0) obj;
+                vl0Var.getClass();
+                return Boolean.valueOf(yq0.a(vl0Var.b, str));
+            default:
+                ka2 ka2Var = (ka2) obj;
+                int i = StudyTreeActivity.d2;
+                ka2Var.getClass();
+                return ka2.a(ka2Var, null, null, this.d, null, 27);
         }
     }
 }

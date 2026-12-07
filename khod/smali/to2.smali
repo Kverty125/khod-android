@@ -1,61 +1,442 @@
-.class public final Lto2;
+.class public abstract Lto2;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Ljp2;
+
+
+# static fields
+.field public static final f:Ljava/lang/Object;
+
+.field public static final g:Lu10;
+
+.field public static final h:Z
+
+.field public static final ii:Lyq0;
 
 
 # instance fields
-.field public final a:Ljava/lang/Throwable;
+.field public volatile c:Ljava/lang/Object;
+
+.field public volatile d:Lno2;
+
+.field public volatile e:Lso2;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 4
+    .locals 13
 
     .line 1
-    new-instance v0, Lto2;
+    new-instance v0, Ljava/lang/Object;
 
     .line 2
     .line 3
-    new-instance v1, Lmm;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    const-string v2, "Failure occurred while trying to finish a future."
-
     .line 6
-    .line 7
-    const/4 v3, 0x1
+    sput-object v0, Lto2;->f:Ljava/lang/Object;
 
+    .line 7
     .line 8
-    invoke-direct {v1, v2, v3}, Lmm;-><init>(Ljava/lang/String;B)V
+    new-instance v0, Lu10;
 
     .line 9
     .line 10
-    .line 11
-    invoke-direct {v0, v1}, Lto2;-><init>(Ljava/lang/Throwable;)V
+    const-class v1, Llp2;
 
+    .line 11
     .line 12
+    invoke-direct {v0, v1}, Lu10;-><init>(Ljava/lang/Class;)V
+
     .line 13
     .line 14
+    .line 15
+    sput-object v0, Lto2;->g:Lu10;
+
+    .line 16
+    .line 17
+    :try_start_0
+    const-string v0, "guava.concurrent.generate_cancellation_cause"
+
+    .line 18
+    .line 19
+    const-string v1, "false"
+
+    .line 20
+    .line 21
+    invoke-static {v0, v1}, Ljava/lang/System;->getProperty(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v0
+
+    .line 25
+    invoke-static {v0}, Ljava/lang/Boolean;->parseBoolean(Ljava/lang/String;)Z
+
+    .line 26
+    .line 27
+    .line 28
+    move-result v0
+    :try_end_0
+    .catch Ljava/lang/SecurityException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 29
+    goto :goto_0
+
+    .line 30
+    :catch_0
+    const/4 v0, 0x0
+
+    .line 31
+    :goto_0
+    sput-boolean v0, Lto2;->h:Z
+
+    .line 32
+    .line 33
+    const-string v0, "java.runtime.name"
+
+    .line 34
+    .line 35
+    const-string v1, ""
+
+    .line 36
+    .line 37
+    invoke-static {v0, v1}, Ljava/lang/System;->getProperty(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object v0
+
+    .line 41
+    const/4 v1, 0x0
+
+    .line 42
+    if-eqz v0, :cond_0
+
+    .line 43
+    .line 44
+    const-string v2, "Android"
+
+    .line 45
+    .line 46
+    invoke-virtual {v0, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    .line 47
+    .line 48
+    .line 49
+    move-result v0
+
+    .line 50
+    if-nez v0, :cond_0
+
+    .line 51
+    .line 52
+    :try_start_1
+    new-instance v0, Lpo2;
+
+    .line 53
+    .line 54
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    :try_end_1
+    .catch Ljava/lang/NoClassDefFoundError; {:try_start_1 .. :try_end_1} :catch_1
+
+    .line 55
+    .line 56
+    .line 57
+    goto :goto_1
+
+    .line 58
+    :catch_1
+    new-instance v0, Lqo2;
+
+    .line 59
+    .line 60
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 61
+    .line 62
+    .line 63
+    :goto_1
+    move-object v6, v1
+
+    .line 64
+    move-object v12, v6
+
+    .line 65
+    goto :goto_7
+
+    .line 66
+    :cond_0
+    :try_start_2
+    new-instance v0, Lro2;
+
+    .line 67
+    .line 68
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    :try_end_2
+    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_3
+    .catch Ljava/lang/Error; {:try_start_2 .. :try_end_2} :catch_2
+
+    .line 69
+    .line 70
+    .line 71
+    goto :goto_1
+
+    .line 72
+    :catch_2
+    move-exception v0
+
+    .line 73
+    :goto_2
+    move-object v2, v0
+
+    .line 74
+    goto :goto_3
+
+    .line 75
+    :catch_3
+    move-exception v0
+
+    .line 76
+    goto :goto_2
+
+    .line 77
+    :goto_3
+    :try_start_3
+    new-instance v0, Lpo2;
+
+    .line 78
+    .line 79
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    :try_end_3
+    .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_5
+    .catch Ljava/lang/Error; {:try_start_3 .. :try_end_3} :catch_4
+
+    .line 80
+    .line 81
+    .line 82
+    :goto_4
+    move-object v6, v1
+
+    .line 83
+    move-object v12, v2
+
+    .line 84
+    goto :goto_7
+
+    .line 85
+    :catch_4
+    move-exception v0
+
+    .line 86
+    :goto_5
+    move-object v1, v0
+
+    .line 87
+    goto :goto_6
+
+    .line 88
+    :catch_5
+    move-exception v0
+
+    .line 89
+    goto :goto_5
+
+    .line 90
+    :goto_6
+    new-instance v0, Lqo2;
+
+    .line 91
+    .line 92
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 93
+    .line 94
+    .line 95
+    goto :goto_4
+
+    .line 96
+    :goto_7
+    sput-object v0, Lto2;->ii:Lyq0;
+
+    .line 97
+    .line 98
+    if-eqz v6, :cond_1
+
+    .line 99
+    .line 100
+    sget-object v0, Lto2;->g:Lu10;
+
+    .line 101
+    .line 102
+    invoke-virtual {v0}, Lu10;->e()Ljava/util/logging/Logger;
+
+    .line 103
+    .line 104
+    .line 105
+    move-result-object v7
+
+    .line 106
+    sget-object v2, Ljava/util/logging/Level;->SEVERE:Ljava/util/logging/Level;
+
+    .line 107
+    .line 108
+    const-string v10, "<clinit>"
+
+    .line 109
+    .line 110
+    const-string v11, "UnsafeAtomicHelper is broken!"
+
+    .line 111
+    .line 112
+    const-string v9, "com.google.common.util.concurrent.AbstractFutureState"
+
+    .line 113
+    .line 114
+    move-object v8, v2
+
+    .line 115
+    invoke-virtual/range {v7 .. v12}, Ljava/util/logging/Logger;->logp(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 116
+    .line 117
+    .line 118
+    invoke-virtual {v0}, Lu10;->e()Ljava/util/logging/Logger;
+
+    .line 119
+    .line 120
+    .line 121
+    move-result-object v1
+
+    .line 122
+    const-string v4, "<clinit>"
+
+    .line 123
+    .line 124
+    const-string v5, "AtomicReferenceFieldUpdaterAtomicHelper is broken!"
+
+    .line 125
+    .line 126
+    const-string v3, "com.google.common.util.concurrent.AbstractFutureState"
+
+    .line 127
+    .line 128
+    invoke-virtual/range {v1 .. v6}, Ljava/util/logging/Logger;->logp(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 129
+    .line 130
+    .line 131
+    :cond_1
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/Throwable;)V
-    .locals 1
+
+# virtual methods
+.method public final c(Lso2;)V
+    .locals 4
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v0, 0x0
 
     .line 2
+    iput-object v0, p1, Lso2;->a:Ljava/lang/Thread;
+
     .line 3
     .line 4
-    sget-boolean v0, Llr2;->f:Z
+    :cond_0
+    :goto_0
+    iget-object p1, p0, Lto2;->e:Lso2;
 
     .line 5
     .line 6
-    iput-object p1, p0, Lto2;->a:Ljava/lang/Throwable;
+    sget-object v1, Lso2;->c:Lso2;
 
     .line 7
     .line 8
+    if-eq p1, v1, :cond_4
+
+    .line 9
+    .line 10
+    move-object v1, v0
+
+    .line 11
+    :goto_1
+    if-eqz p1, :cond_4
+
+    .line 12
+    .line 13
+    iget-object v2, p1, Lso2;->b:Lso2;
+
+    .line 14
+    .line 15
+    iget-object v3, p1, Lso2;->a:Ljava/lang/Thread;
+
+    .line 16
+    .line 17
+    if-eqz v3, :cond_1
+
+    .line 18
+    .line 19
+    move-object v1, p1
+
+    .line 20
+    goto :goto_2
+
+    .line 21
+    :cond_1
+    if-eqz v1, :cond_2
+
+    .line 22
+    .line 23
+    iput-object v2, v1, Lso2;->b:Lso2;
+
+    .line 24
+    .line 25
+    iget-object p1, v1, Lso2;->a:Ljava/lang/Thread;
+
+    .line 26
+    .line 27
+    if-nez p1, :cond_3
+
+    .line 28
+    .line 29
+    goto :goto_0
+
+    .line 30
+    :cond_2
+    sget-object v3, Lto2;->ii:Lyq0;
+
+    .line 31
+    .line 32
+    invoke-virtual {v3, p0, p1, v2}, Lyq0;->g1(Lto2;Lso2;Lso2;)Z
+
+    .line 33
+    .line 34
+    .line 35
+    move-result p1
+
+    .line 36
+    if-eqz p1, :cond_0
+
+    .line 37
+    .line 38
+    :cond_3
+    :goto_2
+    move-object p1, v2
+
+    .line 39
+    goto :goto_1
+
+    .line 40
+    :cond_4
     return-void
+.end method
+
+.method public abstract d()Ljava/lang/Throwable;
 .end method

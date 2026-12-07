@@ -1,36 +1,39 @@
 package defpackage;
 
-import java.util.ArrayList;
+import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class al1 {
-    public final ArrayList a;
-    public final u12 b;
-    public int c;
-    public boolean d;
+    public final String a;
+    public final String b;
+    public final wg c;
+    public final boolean d;
+    public final py1 e;
+    public final boolean f;
 
-    public al1(u12 u12Var, ArrayList arrayList) {
-        ArrayList arrayList2 = new ArrayList();
-        this.a = arrayList2;
-        if (arrayList.size() > 0) {
-            throw ow1.ll(0, arrayList);
-        }
-        if (arrayList.size() > 0) {
-            throw ow1.ll(0, arrayList);
-        }
-        ArrayList arrayList3 = u12Var.b;
-        if (!arrayList3.contains(this)) {
-            arrayList3.add(this);
-            int size = arrayList2.size() - 1;
-            if (size >= 0) {
-                throw ow1.ll(size, arrayList2);
+    public al1(String str, String str2, wg wgVar, boolean z, py1 py1Var) {
+        str.getClass();
+        py1Var.getClass();
+        this.a = str;
+        this.b = str2;
+        this.c = wgVar;
+        this.d = z;
+        this.e = py1Var;
+        this.f = v41.ss(wgVar).isEmpty();
+    }
+
+    public final l41 a(py1 py1Var, py1 py1Var2) {
+        Object next;
+        Iterator it = v41.ss(this.c).iterator();
+        while (it.hasNext()) {
+            next = it.next();
+            l41 l41Var = (l41) next;
+            if (l41Var.a == py1Var && l41Var.b == py1Var2 && l41Var.c == qh1.rr) {
+                return (l41) next;
             }
-            int size2 = arrayList2.size() - 1;
-            if (size2 >= 0) {
-                throw ow1.ll(size2, arrayList2);
-            }
         }
-        this.b = u12Var;
+        next = null;
+        return (l41) next;
     }
 }

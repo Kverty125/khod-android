@@ -1,37 +1,53 @@
 package defpackage;
 
-import androidx.work.impl.WorkDatabase_Impl;
-import java.util.concurrent.atomic.AtomicBoolean;
+import android.view.View;
+import com.google.android.material.behavior.SwipeDismissBehavior;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class lv1 {
-    public final WorkDatabase_Impl a;
-    public final AtomicBoolean b = new AtomicBoolean(false);
-    public final q12 c = new q12(new pj0(this, 2));
+public final class lv1 implements Runnable {
+    public final /* synthetic */ byte c = 1;
+    public boolean d;
+    public final Object e;
+    public final Object f;
 
-    public lv1(WorkDatabase_Impl workDatabase_Impl) {
-        this.a = workDatabase_Impl;
+    public lv1(ku0 ku0Var, au0 au0Var) {
+        au0Var.getClass();
+        this.e = ku0Var;
+        this.f = au0Var;
     }
 
-    public final sj0 a() {
-        WorkDatabase_Impl workDatabase_Impl = this.a;
-        workDatabase_Impl.a();
-        if (this.b.compareAndSet(false, true)) {
-            return (sj0) this.c.a();
+    @Override // java.lang.Runnable
+    public final void run() {
+        nd ndVar;
+        byte b = this.c;
+        Object obj = this.f;
+        Object obj2 = this.e;
+        switch (b) {
+            case 0:
+                if (!this.d) {
+                    ((ku0) obj2).d((au0) obj);
+                    this.d = true;
+                }
+                break;
+            default:
+                View view = (View) obj2;
+                SwipeDismissBehavior swipeDismissBehavior = (SwipeDismissBehavior) obj;
+                ne2 ne2Var = swipeDismissBehavior.a;
+                if (ne2Var != null && ne2Var.f()) {
+                    view.postOnAnimation(this);
+                    break;
+                } else if (this.d && (ndVar = swipeDismissBehavior.b) != null) {
+                    ndVar.a(view);
+                    break;
+                }
+                break;
         }
-        String strB = b();
-        workDatabase_Impl.a();
-        workDatabase_Impl.b();
-        return workDatabase_Impl.h().kk().f(strB);
     }
 
-    public abstract String b();
-
-    public final void c(sj0 sj0Var) {
-        sj0Var.getClass();
-        if (sj0Var == ((sj0) this.c.a())) {
-            this.b.set(false);
-        }
+    public lv1(SwipeDismissBehavior swipeDismissBehavior, View view, boolean z) {
+        this.f = swipeDismissBehavior;
+        this.e = view;
+        this.d = z;
     }
 }

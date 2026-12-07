@@ -1,76 +1,44 @@
 package defpackage;
 
-import android.content.Context;
-import android.os.SystemClock;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class wk1 implements ps1, hy, ii2 {
-    public static String c(Context context, yq yqVar) {
-        yqVar.getClass();
-        String string = context.getString(d(yqVar).c);
-        string.getClass();
-        return string;
+public final class wk1 {
+    public static final wk1 c;
+    public static final wk1 d;
+    public static final wk1 e;
+    public static final wk1 f;
+    public static final wk1 g;
+    public static final wk1 h;
+    public static final wk1 ii;
+    public static final /* synthetic */ wk1[] jj;
+
+    static {
+        wk1 wk1Var = new wk1("NONE", 0);
+        c = wk1Var;
+        wk1 wk1Var2 = new wk1("SAME", 1);
+        d = wk1Var2;
+        wk1 wk1Var3 = new wk1("JUMP", 2);
+        e = wk1Var3;
+        wk1 wk1Var4 = new wk1("LATE", 3);
+        f = wk1Var4;
+        wk1 wk1Var5 = new wk1("SKIPPED", 4);
+        g = wk1Var5;
+        wk1 wk1Var6 = new wk1("MISS", 5);
+        h = wk1Var6;
+        wk1 wk1Var7 = new wk1("HIT", 6);
+        ii = wk1Var7;
+        wk1[] wk1VarArr = {wk1Var, wk1Var2, wk1Var3, wk1Var4, wk1Var5, wk1Var6, wk1Var7};
+        jj = wk1VarArr;
+        r40.qq(wk1VarArr);
     }
 
-    public static l72 d(yq yqVar) {
-        yqVar.getClass();
-        int iOrdinal = yqVar.ordinal();
-        if (iOrdinal == 0) {
-            return l72.kk;
-        }
-        if (iOrdinal == 1) {
-            return l72.g;
-        }
-        if (iOrdinal == 2) {
-            return l72.h;
-        }
-        if (iOrdinal == 3) {
-            return l72.ii;
-        }
-        if (iOrdinal == 4) {
-            return l72.jj;
-        }
-        e40.oo();
-        return null;
+    public static wk1 valueOf(String str) {
+        return (wk1) Enum.valueOf(wk1.class, str);
     }
 
-    public static final ap2 e(Object obj, Object obj2) {
-        ap2 ap2Var = (ap2) obj;
-        ap2 ap2Var2 = (ap2) obj2;
-        if (!ap2Var2.isEmpty()) {
-            if (!ap2Var.c) {
-                if (ap2Var.isEmpty()) {
-                    ap2Var = new ap2();
-                } else {
-                    ap2 ap2Var3 = new ap2(ap2Var);
-                    ap2Var3.c = true;
-                    ap2Var = ap2Var3;
-                }
-            }
-            ap2Var.b();
-            if (!ap2Var2.isEmpty()) {
-                ap2Var.putAll(ap2Var2);
-            }
-        }
-        return ap2Var;
-    }
-
-    @Override // defpackage.ii2
-    public final Object a() {
-        return new qr1();
-    }
-
-    @Override // defpackage.hy
-    public final long b() {
-        return SystemClock.elapsedRealtime();
-    }
-
-    @Override // defpackage.ps1
-    public final void onScrollLimit(int i, int i2, int i3, boolean z) {
-    }
-
-    @Override // defpackage.ps1
-    public final void onScrollProgress(int i, int i2, int i3, int i4) {
+    public static wk1[] values() {
+        return (wk1[]) jj.clone();
     }
 }

@@ -1,48 +1,118 @@
 package defpackage;
 
-import com.chess.assistant.home.OpeningsActivity;
+import android.os.Build;
+import android.window.OnBackInvokedCallback;
+import android.window.OnBackInvokedDispatcher;
+import java.util.Iterator;
+import java.util.ListIterator;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class od1 extends h12 implements jk0 {
-    public /* synthetic */ Object g;
-    public final /* synthetic */ OpeningsActivity h;
-    public final /* synthetic */ int ii;
+public final class od1 {
+    public final Runnable a;
+    public final q8 b = new q8();
+    public id1 c;
+    public final OnBackInvokedCallback d;
+    public OnBackInvokedDispatcher e;
+    public boolean f;
+    public boolean g;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public od1(OpeningsActivity openingsActivity, int i, m10 m10Var) {
-        super(2, m10Var);
-        this.h = openingsActivity;
-        this.ii = i;
-    }
-
-    @Override // defpackage.jk0
-    public final Object g(Object obj, Object obj2) {
-        return ((od1) jj((m10) obj2, (n20) obj)).kk(da2.a);
-    }
-
-    @Override // defpackage.gd
-    public final m10 jj(m10 m10Var, Object obj) {
-        od1 od1Var = new od1(this.h, this.ii, m10Var);
-        od1Var.g = obj;
-        return od1Var;
-    }
-
-    @Override // defpackage.gd
-    public final Object kk(Object obj) throws Throwable {
-        Object yp1Var;
-        iq0.d2(obj);
-        OpeningsActivity openingsActivity = this.h;
-        int i = this.ii;
-        try {
-            int i2 = OpeningsActivity.b1;
-            yp1Var = openingsActivity.uu(i);
-        } catch (Throwable th) {
-            yp1Var = new yp1(th);
+    public od1(Runnable runnable) {
+        this.a = runnable;
+        int i = Build.VERSION.SDK_INT;
+        if (i >= 33) {
+            this.d = i >= 34 ? y80.qq(new jd1(this, (byte) 0), new jd1(this, (byte) 1), new kd1(this, (byte) 0), new kd1(this, (byte) 1)) : new e5(new kd1(this, (byte) 2), (byte) 2);
         }
-        if (yp1Var instanceof yp1) {
-            return null;
+    }
+
+    public final void a(iu0 iu0Var, id1 id1Var) {
+        id1Var.getClass();
+        ku0 ku0VarE = iu0Var.e();
+        if (ku0VarE.c == bu0.c) {
+            return;
         }
-        return yp1Var;
+        id1Var.b.add(new md1(this, ku0VarE, id1Var));
+        e();
+        id1Var.c = new oq(0, this, od1.class, "updateEnabledCallbacks", "updateEnabledCallbacks()V", 0, (byte) 6);
+    }
+
+    public final void b() {
+        Object objPrevious;
+        if (this.c == null) {
+            q8 q8Var = this.b;
+            ListIterator<E> listIterator = q8Var.listIterator(q8Var.size());
+            do {
+                if (!listIterator.hasPrevious()) {
+                    objPrevious = null;
+                    break;
+                }
+                objPrevious = listIterator.previous();
+            } while (!((id1) objPrevious).a);
+        }
+        this.c = null;
+    }
+
+    public final void c() {
+        Object objPrevious;
+        id1 id1Var = this.c;
+        if (id1Var == null) {
+            q8 q8Var = this.b;
+            ListIterator listIterator = q8Var.listIterator(q8Var.b());
+            do {
+                if (!listIterator.hasPrevious()) {
+                    objPrevious = null;
+                    break;
+                }
+                objPrevious = listIterator.previous();
+            } while (!((id1) objPrevious).a);
+            id1Var = (id1) objPrevious;
+        }
+        this.c = null;
+        if (id1Var != null) {
+            id1Var.a();
+        } else {
+            this.a.run();
+        }
+    }
+
+    public final void d(boolean z) {
+        OnBackInvokedCallback onBackInvokedCallback;
+        OnBackInvokedDispatcher onBackInvokedDispatcher = this.e;
+        if (onBackInvokedDispatcher == null || (onBackInvokedCallback = this.d) == null) {
+            return;
+        }
+        boolean z2 = this.f;
+        if (z) {
+            if (z2) {
+                return;
+            }
+            f1.f(onBackInvokedDispatcher, onBackInvokedCallback);
+            this.f = true;
+            return;
+        }
+        if (z2) {
+            f1.g(onBackInvokedDispatcher, onBackInvokedCallback);
+            this.f = false;
+        }
+    }
+
+    public final void e() {
+        boolean z = this.g;
+        boolean z2 = false;
+        q8 q8Var = this.b;
+        if (q8Var == null || !q8Var.isEmpty()) {
+            Iterator it = q8Var.iterator();
+            while (it.hasNext()) {
+                if (((id1) it.next()).a) {
+                    z2 = true;
+                    break;
+                }
+            }
+        }
+        this.g = z2;
+        if (z2 == z || Build.VERSION.SDK_INT < 33) {
+            return;
+        }
+        d(z2);
     }
 }

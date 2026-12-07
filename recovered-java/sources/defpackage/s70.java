@@ -1,42 +1,42 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class s70 {
-    public final boolean a;
-    public final boolean b;
-    public final int c;
+public final /* synthetic */ class s70 implements gk0 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ gk0 d;
+    public final /* synthetic */ long e;
 
-    public s70(int i, int i2, boolean z, boolean z2) {
-        z = (i2 & 8) != 0 ? false : z;
-        z2 = (i2 & 16) != 0 ? true : z2;
-        i = (i2 & 32) != 0 ? 0 : i;
-        this.a = z;
-        this.b = z2;
-        this.c = i;
+    public /* synthetic */ s70(gk0 gk0Var, long j, byte b) {
+        this.c = b;
+        this.d = gk0Var;
+        this.e = j;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    /* JADX WARN: Code duplicated, block: B:18:0x0054  */
+    @Override // defpackage.gk0
+    public final Object a() {
+        byte b = this.c;
+        boolean z = false;
+        long j = this.e;
+        gk0 gk0Var = this.d;
+        switch (b) {
+            case 0:
+                if (((Boolean) gk0Var.a()).booleanValue() && km2.a0(j) < 400) {
+                    z = true;
+                }
+                break;
+            case 1:
+                if (((Boolean) gk0Var.a()).booleanValue() && km2.a0(j) < 1500) {
+                    z = true;
+                }
+                break;
+            default:
+                if (((Boolean) gk0Var.a()).booleanValue() && (System.nanoTime() - j) / 1000000 < 500) {
+                    z = true;
+                }
+                break;
         }
-        if (!(obj instanceof s70)) {
-            return false;
-        }
-        s70 s70Var = (s70) obj;
-        return this.a == s70Var.a && this.b == s70Var.b && this.c == s70Var.c;
-    }
-
-    public final int hashCode() {
-        return ((Integer.hashCode(this.c) + ow1.f(ow1.f(38161 * 31, 31, this.a), 31, this.b)) * 31) + 1231;
-    }
-
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("Tuning(kingValue=0, closeIn=true, reductions=null, simpleEval=");
-        sb.append(this.a);
-        sb.append(", captureExtension=");
-        sb.append(this.b);
-        sb.append(", aggression=");
-        return in0.pp(sb, this.c, ", kingEndings=true)");
+        return Boolean.valueOf(z);
     }
 }

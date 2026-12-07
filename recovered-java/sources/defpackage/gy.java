@@ -1,26 +1,26 @@
 package defpackage;
 
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.List;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class gy {
-    public static final /* synthetic */ int e = 0;
-    public final k62 a;
-    public final List b;
-    public final wm0 c;
-    public final String d;
+public final class gy implements hy {
+    public final o0 a;
 
-    static {
-        Collections.unmodifiableList(new ArrayList());
+    public gy(o0 o0Var) {
+        this.a = o0Var;
     }
 
-    public gy(k62 k62Var, List list, wm0 wm0Var, String str) {
-        this.a = k62Var;
-        this.b = list;
-        this.c = wm0Var;
-        this.d = str;
+    public final boolean equals(Object obj) {
+        if (this != obj) {
+            return (obj instanceof gy) && this.a.equals(((gy) obj).a);
+        }
+        return true;
+    }
+
+    public final int hashCode() {
+        return this.a.hashCode();
+    }
+
+    public final String toString() {
+        return "ResultFile(result=" + this.a + ")";
     }
 }

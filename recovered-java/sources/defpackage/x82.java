@@ -1,32 +1,21 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import android.view.ViewGroup;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class x82 {
-    public final char a;
-    public final y82 b;
+public final class x82 extends ViewGroup.MarginLayoutParams {
+    public int a;
+    public byte b;
 
-    public x82(char c, y82 y82Var) {
-        this.a = c;
-        this.b = y82Var;
+    public x82(x82 x82Var) {
+        super((ViewGroup.MarginLayoutParams) x82Var);
+        this.a = 0;
+        this.a = x82Var.a;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof x82)) {
-            return false;
-        }
-        x82 x82Var = (x82) obj;
-        return this.a == x82Var.a && this.b == x82Var.b;
-    }
-
-    public final int hashCode() {
-        return this.b.hashCode() + (Character.hashCode(this.a) * 31);
-    }
-
-    public final String toString() {
-        return "Found(side=" + this.a + ", how=" + this.b + ")";
+    public x82(ViewGroup.LayoutParams layoutParams) {
+        super(layoutParams);
+        this.a = 0;
     }
 }

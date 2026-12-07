@@ -1,17 +1,12 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class aj2 {
-    public final boolean equals(Object obj) {
-        return obj == this || (obj instanceof aj2);
-    }
+public abstract class aj2 {
+    public static final /* synthetic */ int a = 0;
 
-    public final int hashCode() {
-        return 1443686250;
-    }
-
-    public final String toString() {
-        return "PrepareIntegrityTokenRequest{cloudProjectNumber=70170708425, webViewRequestMode=0, sessionId=null}";
+    static {
+        sv1.e1("OPPOSITE_CASTLING", "THEIR_KING_CENTRE", "CLOSED_CENTRE", "IQP_US", "IQP_THEM", "CARLSBAD", "ENDGAME", "AHEAD", "BEHIND", "UNDER_ATTACK", "OPENING", "PAWN_DOWN");
+        sv1.e1("CASTLED", "DEVELOPED", "STORM_STARTED", "FILE_OPEN_AT_KING", "HEAVY_ON_KING_FILE", "ATTACK_RIPE", "CENTRE_OPENED", "PAWN_TENSION", "QUEENS_OFF", "PIECES_TRADED", "ENDGAME_REACHED", "KING_ACTIVE", "ROOK_7TH", "PASSER_US", "PASSER_ADVANCED", "BLOCKADE", "OUTPOST_OCCUPIED", "WORST_IMPROVED", "ATTACK_CONTAINED", "BAD_BISHOP_GONE", "MINORITY_STARTED", "IQP_BLOCKADED", "IQP_ADVANCED", "SPACE_EQUAL", "MATERIAL_AHEAD");
     }
 }

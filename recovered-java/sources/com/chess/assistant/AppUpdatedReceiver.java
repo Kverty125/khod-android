@@ -9,12 +9,12 @@ import android.content.Intent;
 import android.content.SharedPreferences;
 import android.os.Build;
 import com.aero.khod.R;
-import defpackage.j02;
-import defpackage.jq0;
-import defpackage.n71;
-import defpackage.o71;
+import defpackage.h22;
+import defpackage.o81;
+import defpackage.p81;
+import defpackage.yq0;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class AppUpdatedReceiver extends BroadcastReceiver {
     @Override // android.content.BroadcastReceiver
@@ -23,18 +23,18 @@ public final class AppUpdatedReceiver extends BroadcastReceiver {
         NotificationManager notificationManager;
         context.getClass();
         intent.getClass();
-        if (jq0.b(intent.getAction(), "android.intent.action.MY_PACKAGE_REPLACED")) {
+        if (yq0.a(intent.getAction(), "android.intent.action.MY_PACKAGE_REPLACED")) {
             SharedPreferences sharedPreferences = context.getApplicationContext().getSharedPreferences("chess_prefs", 0);
-            j02 j02Var = new j02(context);
+            h22 h22Var = new h22(context);
             int i = context.getApplicationContext().getSharedPreferences("remote_flags", 0).getInt("free_unlimited", -1);
-            if (i < 0 || i != 1 || j02Var.d() || j02Var.c() || sharedPreferences.getBoolean("newsUnlimitedNotified", false)) {
+            if (i < 0 || i != 1 || h22Var.e() || h22Var.c() || sharedPreferences.getBoolean("newsUnlimitedNotified", false)) {
                 return;
             }
             SharedPreferences sharedPreferences2 = context.getApplicationContext().getSharedPreferences("chess_prefs", 0);
             if (sharedPreferences2.contains("telemetryVersion")) {
                 numValueOf = Integer.valueOf(sharedPreferences2.getInt("telemetryVersion", 0));
             } else {
-                numValueOf = new j02(sharedPreferences2, null).b() != null ? 30 : null;
+                numValueOf = new h22(sharedPreferences2, null, null).b() != null ? 30 : null;
             }
             if (numValueOf == null || numValueOf.intValue() >= 31) {
                 return;
@@ -44,19 +44,19 @@ public final class AppUpdatedReceiver extends BroadcastReceiver {
             }
             sharedPreferences.edit().putBoolean("newsUnlimitedNotified", true).apply();
             PendingIntent activity = PendingIntent.getActivity(context, 6, new Intent(context, (Class<?>) MainActivity.class).addFlags(335544320), 201326592);
-            o71 o71Var = new o71(context, "chess_assistant_channel");
-            o71Var.tt.icon = R.drawable.ic_stat_knight;
-            o71Var.e = o71.b(context.getString(R.string.news_unlimited_title));
-            o71Var.f = o71.b(context.getString(R.string.news_unlimited_notif));
-            n71 n71Var = new n71((byte) 0);
-            n71Var.f = o71.b(context.getString(R.string.news_unlimited_notif));
-            o71Var.d(n71Var);
-            o71Var.g = activity;
-            o71Var.c(16);
-            Notification notificationA = o71Var.a();
-            notificationA.getClass();
+            p81 p81Var = new p81(context, "chess_assistant_channel");
+            p81Var.tt.icon = R.drawable.ic_stat_knight;
+            p81Var.e = p81.c(context.getString(R.string.news_unlimited_title));
+            p81Var.f = p81.c(context.getString(R.string.news_unlimited_notif));
+            o81 o81Var = new o81((byte) 0);
+            o81Var.f = p81.c(context.getString(R.string.news_unlimited_notif));
+            p81Var.e(o81Var);
+            p81Var.g = activity;
+            p81Var.d(16);
+            Notification notificationB = p81Var.b();
+            notificationB.getClass();
             try {
-                notificationManager.notify(6, notificationA);
+                notificationManager.notify(6, notificationB);
             } catch (Throwable unused) {
             }
         }

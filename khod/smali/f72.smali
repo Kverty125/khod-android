@@ -1,112 +1,75 @@
-.class public final Lf72;
-.super Lr80;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final synthetic Lf72;
+.super Ldl0;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Lgk0;
 
 
-# instance fields
-.field public tt:Z
-
-.field public final synthetic uu:B
-
-.field public final synthetic vv:Lg72;
+# static fields
+.field public static final jj:Lf72;
 
 
 # direct methods
-.method public constructor <init>(Lg72;I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lf72;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lf72;->vv:Lg72;
+    const-string v4, "elapsedRealtime()J"
 
+    .line 4
     .line 5
+    const/4 v5, 0x0
+
     .line 6
-    iput-byte p2, p0, Lf72;->uu:B
+    const/4 v1, 0x0
 
     .line 7
-    .line 8
-    const/4 p1, 0x0
+    const-class v2, Landroid/os/SystemClock;
 
+    .line 8
     .line 9
-    iput-boolean p1, p0, Lf72;->tt:Z
+    const-string v3, "elapsedRealtime"
 
     .line 10
     .line 11
+    invoke-direct/range {v0 .. v5}, Ldl0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    .line 12
+    .line 13
+    .line 14
+    sput-object v0, Lf72;->jj:Lf72;
+
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()V
-    .locals 1
+.method public final a()Ljava/lang/Object;
+    .locals 2
 
     .line 1
-    iget-boolean v0, p0, Lf72;->tt:Z
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
     .line 2
     .line 3
-    if-nez v0, :cond_0
-
     .line 4
+    move-result-wide v0
+
     .line 5
-    iget-object v0, p0, Lf72;->vv:Lg72;
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
     .line 6
     .line 7
-    iget-object v0, v0, Lg72;->a:Landroidx/appcompat/widget/Toolbar;
-
     .line 8
+    move-result-object p0
+
     .line 9
-    iget-byte p0, p0, Lf72;->uu:B
-
-    .line 10
-    .line 11
-    invoke-virtual {v0, p0}, Landroid/view/View;->setVisibility(I)V
-
-    .line 12
-    .line 13
-    .line 14
-    :cond_0
-    return-void
-.end method
-
-.method public final b()V
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    iput-boolean v0, p0, Lf72;->tt:Z
-
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public final c()V
-    .locals 1
-
-    .line 1
-    iget-object p0, p0, Lf72;->vv:Lg72;
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lg72;->a:Landroidx/appcompat/widget/Toolbar;
-
-    .line 4
-    .line 5
-    const/4 v0, 0x0
-
-    .line 6
-    invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
+    return-object p0
 .end method

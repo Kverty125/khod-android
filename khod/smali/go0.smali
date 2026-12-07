@@ -1,130 +1,252 @@
-.class public final synthetic Lgo0;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Landroid/view/View$OnLayoutChangeListener;
+.class public final Lgo0;
+.super Landroid/animation/AnimatorListenerAdapter;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final synthetic a:F
+.field public final synthetic a:B
 
 .field public final synthetic b:Landroid/view/View;
 
+.field public final synthetic c:Ljava/lang/Object;
+
 
 # direct methods
-.method public synthetic constructor <init>(Landroid/view/View;F)V
+.method public synthetic constructor <init>(BLandroid/view/View;Ljava/lang/Object;)V
     .locals 0
 
+    .line 12
+    iput-byte p1, p0, Lgo0;->a:B
+
+    iput-object p3, p0, Lgo0;->c:Ljava/lang/Object;
+
+    iput-object p2, p0, Lgo0;->b:Landroid/view/View;
+
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+
+    return-void
+.end method
+
+.method public constructor <init>(Lv72;Landroid/graphics/Bitmap;)V
+    .locals 1
+
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v0, 0x2
 
     .line 2
+    iput-byte v0, p0, Lgo0;->a:B
+
     .line 3
     .line 4
-    iput p2, p0, Lgo0;->a:F
+    iput-object p1, p0, Lgo0;->b:Landroid/view/View;
 
     .line 5
     .line 6
-    iput-object p1, p0, Lgo0;->b:Landroid/view/View;
+    iput-object p2, p0, Lgo0;->c:Ljava/lang/Object;
 
     .line 7
     .line 8
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+
+    .line 9
+    .line 10
+    .line 11
     return-void
 .end method
 
 
 # virtual methods
-.method public final onLayoutChange(Landroid/view/View;IIIIIIII)V
-    .locals 0
+.method public final onAnimationEnd(Landroid/animation/Animator;)V
+    .locals 5
 
     .line 1
-    sub-int/2addr p4, p2
+    iget-byte v0, p0, Lgo0;->a:B
 
     .line 2
-    sub-int/2addr p8, p6
-
     .line 3
-    if-eq p4, p8, :cond_0
+    const/4 v1, 0x4
 
     .line 4
+    const/4 v2, 0x1
+
     .line 5
-    int-to-float p2, p4
+    const/4 v3, 0x0
 
     .line 6
-    const/4 p3, 0x0
+    iget-object v4, p0, Lgo0;->b:Landroid/view/View;
 
     .line 7
-    const/high16 p4, 0x3f800000    # 1.0f
-
     .line 8
+    iget-object p0, p0, Lgo0;->c:Ljava/lang/Object;
+
     .line 9
-    iget p5, p0, Lgo0;->a:F
-
     .line 10
-    .line 11
-    invoke-static {p5, p3, p4}, Llr;->kk(FFF)F
+    packed-switch v0, :pswitch_data_0
 
+    .line 11
     .line 12
     .line 13
-    .line 14
-    move-result p3
+    check-cast p0, Lgg2;
 
+    .line 14
     .line 15
-    mul-float/2addr p3, p2
+    const/high16 p1, 0x3f800000    # 1.0f
 
     .line 16
-    float-to-int p2, p3
-
     .line 17
-    iget-object p0, p0, Lgo0;->b:Landroid/view/View;
+    iget-object v0, p0, Lgg2;->a:Lfg2;
 
     .line 18
     .line 19
-    invoke-virtual {p0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    invoke-virtual {v0, p1}, Lfg2;->e(F)V
 
     .line 20
     .line 21
     .line 22
-    move-result-object p3
+    invoke-static {v4, p0}, Lcg2;->f(Landroid/view/View;Lgg2;)V
 
     .line 23
-    invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 24
     .line 25
+    return-void
+
     .line 26
-    check-cast p3, Landroid/widget/FrameLayout$LayoutParams;
+    :pswitch_0
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 27
     .line 28
-    iput p2, p3, Landroid/widget/FrameLayout$LayoutParams;->width:I
-
     .line 29
-    .line 30
-    invoke-virtual {p0, p3}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+    check-cast v4, Lv72;
 
+    .line 30
     .line 31
+    invoke-virtual {v4}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
     .line 32
     .line 33
-    new-instance p2, Ly;
-
     .line 34
+    move-result-object p1
+
     .line 35
-    const/16 p3, 0x18
+    instance-of v0, p1, Landroid/view/ViewGroup;
 
     .line 36
     .line 37
-    invoke-direct {p2, p0, p3}, Ly;-><init>(Ljava/lang/Object;B)V
+    if-eqz v0, :cond_0
 
     .line 38
     .line 39
+    move-object v3, p1
+
     .line 40
-    invoke-virtual {p1, p2}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+    check-cast v3, Landroid/view/ViewGroup;
 
     .line 41
     .line 42
-    .line 43
     :cond_0
+    if-eqz v3, :cond_1
+
+    .line 43
+    .line 44
+    invoke-virtual {v3, v4}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+
+    .line 45
+    .line 46
+    .line 47
+    :cond_1
+    check-cast p0, Landroid/graphics/Bitmap;
+
+    .line 48
+    .line 49
+    invoke-virtual {p0}, Landroid/graphics/Bitmap;->recycle()V
+
+    .line 50
+    .line 51
+    .line 52
     return-void
+
+    .line 53
+    :pswitch_1
+    check-cast p0, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;
+
+    .line 54
+    .line 55
+    iput-object v3, p0, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;->kk:Landroid/view/ViewPropertyAnimator;
+
+    .line 56
+    .line 57
+    iget-byte p0, p0, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;->jj:B
+
+    .line 58
+    .line 59
+    if-ne p0, v2, :cond_2
+
+    .line 60
+    .line 61
+    invoke-virtual {v4}, Landroid/view/View;->getVisibility()I
+
+    .line 62
+    .line 63
+    .line 64
+    move-result p0
+
+    .line 65
+    if-nez p0, :cond_2
+
+    .line 66
+    .line 67
+    invoke-virtual {v4, v1}, Landroid/view/View;->setVisibility(I)V
+
+    .line 68
+    .line 69
+    .line 70
+    :cond_2
+    return-void
+
+    .line 71
+    :pswitch_2
+    check-cast p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;
+
+    .line 72
+    .line 73
+    iput-object v3, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->kk:Landroid/view/ViewPropertyAnimator;
+
+    .line 74
+    .line 75
+    iget-byte p0, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->jj:B
+
+    .line 76
+    .line 77
+    if-ne p0, v2, :cond_3
+
+    .line 78
+    .line 79
+    invoke-virtual {v4}, Landroid/view/View;->getVisibility()I
+
+    .line 80
+    .line 81
+    .line 82
+    move-result p0
+
+    .line 83
+    if-nez p0, :cond_3
+
+    .line 84
+    .line 85
+    invoke-virtual {v4, v1}, Landroid/view/View;->setVisibility(I)V
+
+    .line 86
+    .line 87
+    .line 88
+    :cond_3
+    return-void
+
+    .line 89
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

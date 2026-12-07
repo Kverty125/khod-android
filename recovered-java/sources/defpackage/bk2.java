@@ -1,56 +1,147 @@
 package defpackage;
 
-import android.content.Context;
-import android.os.Build;
+import java.util.Collection;
+import java.util.Iterator;
+import java.util.List;
+import java.util.ListIterator;
+import java.util.Objects;
+import java.util.RandomAccess;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class bk2 {
-    public static final ag ii = new ag(new ak2(), new uq1());
-    public final Context a;
-    public final String b;
-    public final ag c;
-    public final n52 d;
-    public final b4 e;
-    public final int f;
-    public final q90 g;
-    public final dn0 h;
+public abstract class bk2 extends yj2 implements List, RandomAccess {
+    public static final zj2 f = new zj2(ck2.h, 0);
 
-    public bk2(Context context) {
-        ym0 ym0Var = ym0.b;
-        j40.f(context, "Null context is not permitted.");
-        ag agVar = ii;
-        j40.f(agVar, "Api must not be null.");
-        j40.f(ym0Var, "Settings must not be null; use Settings.DEFAULT_SETTINGS instead.");
-        Context applicationContext = context.getApplicationContext();
-        j40.f(applicationContext, "The provided context did not have an application context.");
-        this.a = applicationContext;
-        String attributionTag = Build.VERSION.SDK_INT >= 30 ? context.getAttributionTag() : null;
-        this.b = attributionTag;
-        this.c = agVar;
-        this.d = n52.a;
-        this.e = new b4(agVar, attributionTag);
-        dn0 dn0VarD = dn0.d(applicationContext);
-        this.h = dn0VarD;
-        this.f = dn0VarD.h.getAndIncrement();
-        this.g = ym0Var.a;
-        ek2 ek2Var = dn0VarD.mm;
-        ek2Var.sendMessage(ek2Var.obtainMessage(7, this));
+    @Override // java.util.List
+    public final void add(int i, Object obj) {
+        throw new UnsupportedOperationException();
     }
 
-    public final void a(k52 k52Var) {
-        sb1 sb1Var = new sb1();
-        nf0[] nf0VarArr = {r80.kk};
-        sb1Var.c = new sb1(k52Var);
-        o70 o70Var = new o70();
-        o70Var.c = sb1Var;
-        o70Var.a = nf0VarArr;
-        o70Var.b = false;
-        b32 b32Var = new b32();
-        dn0 dn0Var = this.h;
-        dn0Var.getClass();
-        rj2 rj2Var = new rj2(new xj2(o70Var, b32Var, this.g), dn0Var.ii.get(), this);
-        ek2 ek2Var = dn0Var.mm;
-        ek2Var.sendMessage(ek2Var.obtainMessage(4, rj2Var));
+    @Override // java.util.List
+    public final boolean addAll(int i, Collection collection) {
+        throw new UnsupportedOperationException();
+    }
+
+    @Override // defpackage.yj2
+    public int b(Object[] objArr) {
+        int size = size();
+        for (int i = 0; i < size; i++) {
+            objArr[i] = get(i);
+        }
+        return size;
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final boolean contains(Object obj) {
+        return indexOf(obj) >= 0;
+    }
+
+    @Override // java.util.Collection, java.util.List
+    public final boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (obj instanceof List) {
+            List list = (List) obj;
+            int size = size();
+            if (size == list.size()) {
+                if (list instanceof RandomAccess) {
+                    for (int i = 0; i < size; i++) {
+                        if (Objects.equals(get(i), list.get(i))) {
+                        }
+                    }
+                    return true;
+                }
+                zj2 zj2VarListIterator = listIterator(0);
+                Iterator it = list.iterator();
+                while (zj2VarListIterator.hasNext()) {
+                    if (!it.hasNext() || !Objects.equals(zj2VarListIterator.next(), it.next())) {
+                    }
+                }
+                if (!it.hasNext()) {
+                    return true;
+                }
+            }
+        }
+        return false;
+    }
+
+    @Override // java.util.Collection, java.util.List
+    public final int hashCode() {
+        int size = size();
+        int iHashCode = 1;
+        for (int i = 0; i < size; i++) {
+            iHashCode = (iHashCode * 31) + get(i).hashCode();
+        }
+        return iHashCode;
+    }
+
+    @Override // java.util.List
+    public final int indexOf(Object obj) {
+        if (obj == null) {
+            return -1;
+        }
+        int size = size();
+        for (int i = 0; i < size; i++) {
+            if (obj.equals(get(i))) {
+                return i;
+            }
+        }
+        return -1;
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.List
+    public final /* synthetic */ Iterator iterator() {
+        return listIterator(0);
+    }
+
+    @Override // java.util.List
+    /* JADX INFO: renamed from: jj, reason: merged with bridge method [inline-methods] */
+    public bk2 subList(int i, int i2) {
+        qj2.ii(i, i2, size());
+        int i3 = i2 - i;
+        if (i3 == size()) {
+            return this;
+        }
+        return i3 == 0 ? ck2.h : new ak2(this, i, i3);
+    }
+
+    @Override // java.util.List
+    /* JADX INFO: renamed from: kk, reason: merged with bridge method [inline-methods] */
+    public final zj2 listIterator(int i) {
+        int size = size();
+        if (i >= 0 && i <= size) {
+            return isEmpty() ? f : new zj2(this, i);
+        }
+        m40.mm(qj2.oo(i, size, "index"));
+        return null;
+    }
+
+    @Override // java.util.List
+    public final int lastIndexOf(Object obj) {
+        if (obj == null) {
+            return -1;
+        }
+        for (int size = size() - 1; size >= 0; size--) {
+            if (obj.equals(get(size))) {
+                return size;
+            }
+        }
+        return -1;
+    }
+
+    @Override // java.util.List
+    public final /* synthetic */ ListIterator listIterator() {
+        return listIterator(0);
+    }
+
+    @Override // java.util.List
+    public final Object remove(int i) {
+        throw new UnsupportedOperationException();
+    }
+
+    @Override // java.util.List
+    public final Object set(int i, Object obj) {
+        throw new UnsupportedOperationException();
     }
 }

@@ -1,87 +1,100 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.lang.reflect.Method;
+import java.util.concurrent.CancellationException;
+import java.util.concurrent.Executor;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.RejectedExecutionException;
+import java.util.concurrent.ScheduledExecutorService;
+import java.util.concurrent.ScheduledFuture;
+import java.util.concurrent.TimeUnit;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class yd0 extends h12 implements jk0 {
-    public fe0 g;
-    public boolean h;
-    public final /* synthetic */ fe0 ii;
-    public final /* synthetic */ n31 jj;
-    public final /* synthetic */ boolean kk;
-    public final /* synthetic */ nd0 ll;
-    public final /* synthetic */ j8 mm;
+public final class yd0 extends xd0 implements r50 {
+    public final w4 e;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public yd0(fe0 fe0Var, n31 n31Var, boolean z, nd0 nd0Var, j8 j8Var, m10 m10Var) {
-        super(2, m10Var);
-        this.ii = fe0Var;
-        this.jj = n31Var;
-        this.kk = z;
-        this.ll = nd0Var;
-        this.mm = j8Var;
+    public yd0(w4 w4Var) {
+        this.e = w4Var;
+        Method method = e00.a;
     }
 
-    @Override // defpackage.jk0
-    public final Object g(Object obj, Object obj2) {
-        return ((yd0) jj((m10) obj2, (n20) obj)).kk(da2.a);
-    }
-
-    @Override // defpackage.gd
-    public final m10 jj(m10 m10Var, Object obj) {
-        return new yd0(this.ii, this.jj, this.kk, this.ll, this.mm, m10Var);
-    }
-
-    @Override // defpackage.gd
-    public final Object kk(Object obj) throws Throwable {
-        fe0 fe0Var;
-        boolean z = this.h;
-        fe0 fe0Var2 = this.ii;
-        if (!z) {
-            iq0.d2(obj);
-            p40 p40Var = r60.b;
-            xd0 xd0Var = new xd0(fe0Var2, null, (byte) 0);
-            this.g = fe0Var2;
-            this.h = true;
-            obj = sh2.e2(p40Var, xd0Var, this);
-            o20 o20Var = o20.c;
-            if (obj == o20Var) {
-                return o20Var;
+    @Override // defpackage.r50
+    public final void a(long j, fn fnVar) {
+        Executor executor = this.e;
+        ScheduledFuture<?> scheduledFutureSchedule = null;
+        ScheduledExecutorService scheduledExecutorService = executor instanceof ScheduledExecutorService ? (ScheduledExecutorService) executor : null;
+        if (scheduledExecutorService != null) {
+            zo2 zo2Var = new zo2(this, fnVar, (byte) 10);
+            m20 m20Var = fnVar.g;
+            try {
+                scheduledFutureSchedule = scheduledExecutorService.schedule(zo2Var, j, TimeUnit.MILLISECONDS);
+            } catch (RejectedExecutionException e) {
+                CancellationException cancellationException = new CancellationException("The task was rejected");
+                cancellationException.initCause(e);
+                y80.g(m20Var, cancellationException);
             }
-            fe0Var = fe0Var2;
+        }
+        if (scheduledFutureSchedule != null) {
+            fnVar.yy(new bn(scheduledFutureSchedule, (byte) 0));
         } else {
-            if (!z) {
-                e40.f("call to 'resume' before 'invoke' with coroutine");
-                return null;
+            u40.mm.a(j, fnVar);
+        }
+    }
+
+    @Override // java.io.Closeable, java.lang.AutoCloseable
+    public final void close() {
+        Executor executor = this.e;
+        ExecutorService executorService = executor instanceof ExecutorService ? (ExecutorService) executor : null;
+        if (executorService != null) {
+            executorService.shutdown();
+        }
+    }
+
+    @Override // defpackage.r50
+    public final f70 e(long j, Runnable runnable, m20 m20Var) {
+        Executor executor = this.e;
+        ScheduledFuture<?> scheduledFutureSchedule = null;
+        ScheduledExecutorService scheduledExecutorService = executor instanceof ScheduledExecutorService ? (ScheduledExecutorService) executor : null;
+        if (scheduledExecutorService != null) {
+            try {
+                scheduledFutureSchedule = scheduledExecutorService.schedule(runnable, j, TimeUnit.MILLISECONDS);
+            } catch (RejectedExecutionException e) {
+                CancellationException cancellationException = new CancellationException("The task was rejected");
+                cancellationException.initCause(e);
+                y80.g(m20Var, cancellationException);
             }
-            fe0Var = this.g;
-            iq0.d2(obj);
         }
-        fe0Var.ll = (ie0) obj;
-        boolean zBooleanValue = ((Boolean) fe0Var2.a.f.a()).booleanValue();
-        da2 da2Var = da2.a;
-        if (!zBooleanValue) {
-            return da2Var;
+        return scheduledFutureSchedule != null ? new e70(scheduledFutureSchedule) : u40.mm.e(j, runnable, m20Var);
+    }
+
+    public final boolean equals(Object obj) {
+        return (obj instanceof yd0) && ((yd0) obj).e == this.e;
+    }
+
+    public final int hashCode() {
+        return System.identityHashCode(this.e);
+    }
+
+    @Override // defpackage.q20
+    public final void mm(m20 m20Var, Runnable runnable) {
+        try {
+            this.e.execute(runnable);
+        } catch (RejectedExecutionException e) {
+            CancellationException cancellationException = new CancellationException("The task was rejected");
+            cancellationException.initCause(e);
+            y80.g(m20Var, cancellationException);
+            y60.b.mm(m20Var, runnable);
         }
-        n31 n31Var = this.jj;
-        boolean z2 = n31Var.ii;
-        nd0 nd0Var = this.ll;
-        boolean z3 = this.kk;
-        if (!z2) {
-            if (z3) {
-                fe0Var2.h = nd0Var;
-            }
-            fe0Var2.pp(nd0Var, z3);
-            fe0Var2.nn(n31Var);
-            this.mm.a();
-            return da2Var;
-        }
-        if (!z3) {
-            fe0Var2.ii();
-            return da2Var;
-        }
-        fe0Var2.b();
-        fe0Var2.h = nd0Var;
-        fe0Var2.pp(nd0Var, true);
-        return da2Var;
+    }
+
+    @Override // defpackage.xd0
+    public final Executor pp() {
+        return this.e;
+    }
+
+    @Override // defpackage.q20
+    public final String toString() {
+        return this.e.toString();
     }
 }

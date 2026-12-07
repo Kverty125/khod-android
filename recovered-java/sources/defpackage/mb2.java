@@ -1,123 +1,57 @@
 package defpackage;
 
-import android.content.res.ColorStateList;
-import android.graphics.Paint;
+import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class mb2 extends pb2 {
-    public v5 d;
-    public float e;
-    public v5 f;
-    public float g;
-    public float h;
-    public float ii;
-    public float jj;
-    public float kk;
-    public Paint.Cap ll;
-    public Paint.Join mm;
-    public float nn;
+public final class mb2 {
+    public final String a;
+    public final String b;
+    public final String c;
+    public final Long d;
+    public final Long e;
+    public final ArrayList f;
 
-    @Override // defpackage.ob2
-    public final boolean a() {
-        return this.f.d() || this.d.d();
+    public mb2(String str, String str2, String str3, Long l, Long l2, ArrayList arrayList) {
+        this.a = str;
+        this.b = str2;
+        this.c = str3;
+        this.d = l;
+        this.e = l2;
+        this.f = arrayList;
     }
 
-    /* JADX WARN: Code duplicated, block: B:13:0x003a  */
-    /* JADX WARN: Code duplicated, block: B:7:0x001e  */
-    @Override // defpackage.ob2
-    public final boolean b(int[] iArr) {
-        boolean z;
-        v5 v5Var = this.f;
-        boolean z2 = true;
-        if (v5Var.d()) {
-            ColorStateList colorStateList = (ColorStateList) v5Var.c;
-            int colorForState = colorStateList.getColorForState(iArr, colorStateList.getDefaultColor());
-            if (colorForState != v5Var.a) {
-                v5Var.a = colorForState;
-                z = true;
-            } else {
-                z = false;
-            }
-        } else {
-            z = false;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        v5 v5Var2 = this.d;
-        if (v5Var2.d()) {
-            ColorStateList colorStateList2 = (ColorStateList) v5Var2.c;
-            int colorForState2 = colorStateList2.getColorForState(iArr, colorStateList2.getDefaultColor());
-            if (colorForState2 != v5Var2.a) {
-                v5Var2.a = colorForState2;
-            } else {
-                z2 = false;
-            }
-        } else {
-            z2 = false;
+        if (!(obj instanceof mb2)) {
+            return false;
         }
-        return z | z2;
+        mb2 mb2Var = (mb2) obj;
+        return this.a.equals(mb2Var.a) && this.b.equals(mb2Var.b) && yq0.a(this.c, mb2Var.c) && yq0.a(this.d, mb2Var.d) && yq0.a(this.e, mb2Var.e) && this.f.equals(mb2Var.f);
     }
 
-    public float getFillAlpha() {
-        return this.h;
+    public final int hashCode() {
+        int iF = uj0.f(this.a.hashCode() * 31, 31, this.b);
+        String str = this.c;
+        int iHashCode = (iF + (str == null ? 0 : str.hashCode())) * 31;
+        Long l = this.d;
+        int iHashCode2 = (iHashCode + (l == null ? 0 : l.hashCode())) * 31;
+        Long l2 = this.e;
+        return this.f.hashCode() + ((iHashCode2 + (l2 != null ? l2.hashCode() : 0)) * 31);
     }
 
-    public int getFillColor() {
-        return this.f.a;
-    }
-
-    public float getStrokeAlpha() {
-        return this.g;
-    }
-
-    public int getStrokeColor() {
-        return this.d.a;
-    }
-
-    public float getStrokeWidth() {
-        return this.e;
-    }
-
-    public float getTrimPathEnd() {
-        return this.jj;
-    }
-
-    public float getTrimPathOffset() {
-        return this.kk;
-    }
-
-    public float getTrimPathStart() {
-        return this.ii;
-    }
-
-    public void setFillAlpha(float f) {
-        this.h = f;
-    }
-
-    public void setFillColor(int i) {
-        this.f.a = i;
-    }
-
-    public void setStrokeAlpha(float f) {
-        this.g = f;
-    }
-
-    public void setStrokeColor(int i) {
-        this.d.a = i;
-    }
-
-    public void setStrokeWidth(float f) {
-        this.e = f;
-    }
-
-    public void setTrimPathEnd(float f) {
-        this.jj = f;
-    }
-
-    public void setTrimPathOffset(float f) {
-        this.kk = f;
-    }
-
-    public void setTrimPathStart(float f) {
-        this.ii = f;
+    public final String toString() {
+        StringBuilder sbSs = uj0.ss("UciOption(name=", this.a, ", type=", this.b, ", default=");
+        sbSs.append(this.c);
+        sbSs.append(", min=");
+        sbSs.append(this.d);
+        sbSs.append(", max=");
+        sbSs.append(this.e);
+        sbSs.append(", vars=");
+        sbSs.append(this.f);
+        sbSs.append(")");
+        return sbSs.toString();
     }
 }

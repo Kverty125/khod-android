@@ -1,6 +1,6 @@
 .class public final Lv8;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
 .implements Ljava/util/Collection;
@@ -69,7 +69,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lwv1;->clear()V
+    invoke-virtual {p0}, Lnx1;->clear()V
 
     .line 4
     .line 5
@@ -85,7 +85,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1}, Lwv1;->a(Ljava/lang/Object;)I
+    invoke-virtual {p0, p1}, Lnx1;->a(Ljava/lang/Object;)I
 
     .line 4
     .line 5
@@ -176,7 +176,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lwv1;->isEmpty()Z
+    invoke-virtual {p0}, Lnx1;->isEmpty()Z
 
     .line 4
     .line 5
@@ -218,7 +218,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1}, Lwv1;->a(Ljava/lang/Object;)I
+    invoke-virtual {p0, p1}, Lnx1;->a(Ljava/lang/Object;)I
 
     .line 4
     .line 5
@@ -230,7 +230,7 @@
 
     .line 8
     .line 9
-    invoke-virtual {p0, p1}, Lwv1;->f(I)Ljava/lang/Object;
+    invoke-virtual {p0, p1}, Lnx1;->f(I)Ljava/lang/Object;
 
     .line 10
     .line 11
@@ -256,7 +256,7 @@
 
     .line 2
     .line 3
-    iget v0, p0, Lwv1;->e:I
+    iget v0, p0, Lnx1;->e:I
 
     .line 4
     .line 5
@@ -271,7 +271,7 @@
 
     .line 8
     .line 9
-    invoke-virtual {p0, v1}, Lwv1;->h(I)Ljava/lang/Object;
+    invoke-virtual {p0, v1}, Lnx1;->h(I)Ljava/lang/Object;
 
     .line 10
     .line 11
@@ -294,7 +294,7 @@
 
     .line 19
     .line 20
-    invoke-virtual {p0, v1}, Lwv1;->f(I)Ljava/lang/Object;
+    invoke-virtual {p0, v1}, Lnx1;->f(I)Ljava/lang/Object;
 
     .line 21
     .line 22
@@ -329,7 +329,7 @@
 
     .line 2
     .line 3
-    iget v0, p0, Lwv1;->e:I
+    iget v0, p0, Lnx1;->e:I
 
     .line 4
     .line 5
@@ -344,7 +344,7 @@
 
     .line 8
     .line 9
-    invoke-virtual {p0, v1}, Lwv1;->h(I)Ljava/lang/Object;
+    invoke-virtual {p0, v1}, Lnx1;->h(I)Ljava/lang/Object;
 
     .line 10
     .line 11
@@ -367,7 +367,7 @@
 
     .line 19
     .line 20
-    invoke-virtual {p0, v1}, Lwv1;->f(I)Ljava/lang/Object;
+    invoke-virtual {p0, v1}, Lnx1;->f(I)Ljava/lang/Object;
 
     .line 21
     .line 22
@@ -402,7 +402,7 @@
 
     .line 2
     .line 3
-    iget p0, p0, Lwv1;->e:I
+    iget p0, p0, Lnx1;->e:I
 
     .line 4
     .line 5
@@ -415,7 +415,7 @@
     .line 41
     iget-object p0, p0, Lv8;->c:Lw8;
 
-    iget v0, p0, Lwv1;->e:I
+    iget v0, p0, Lnx1;->e:I
 
     .line 42
     new-array v1, v0, [Ljava/lang/Object;
@@ -426,7 +426,7 @@
     if-ge v2, v0, :cond_0
 
     .line 43
-    invoke-virtual {p0, v2}, Lwv1;->h(I)Ljava/lang/Object;
+    invoke-virtual {p0, v2}, Lnx1;->h(I)Ljava/lang/Object;
 
     move-result-object v3
 
@@ -448,7 +448,7 @@
 
     .line 2
     .line 3
-    iget v0, p0, Lwv1;->e:I
+    iget v0, p0, Lnx1;->e:I
 
     .line 4
     .line 5
@@ -496,7 +496,7 @@
 
     .line 24
     .line 25
-    invoke-virtual {p0, v1}, Lwv1;->h(I)Ljava/lang/Object;
+    invoke-virtual {p0, v1}, Lnx1;->h(I)Ljava/lang/Object;
 
     .line 26
     .line 27

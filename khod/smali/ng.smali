@@ -1,6 +1,6 @@
 .class public final Lng;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
@@ -161,7 +161,7 @@
 
     .line 11
     .line 12
-    invoke-static {v2, v0, v1}, Lin0;->d(III)I
+    invoke-static {v2, v0, v1}, Luj0;->d(III)I
 
     .line 13
     .line 14
@@ -173,7 +173,7 @@
 
     .line 17
     .line 18
-    invoke-static {v2, v3, v0, v1}, Lin0;->h(JII)I
+    invoke-static {v2, v3, v0, v1}, Luj0;->h(JII)I
 
     .line 19
     .line 20

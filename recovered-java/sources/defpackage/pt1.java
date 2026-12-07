@@ -1,94 +1,30 @@
 package defpackage;
 
-import java.util.Iterator;
-import java.util.NoSuchElementException;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class pt1 implements Iterator, m10, nr0 {
-    public byte c;
-    public Object d;
-    public m10 e;
+public final class pt1 {
+    public static final pt1 c;
+    public static final pt1 d;
+    public static final pt1 e;
+    public static final /* synthetic */ pt1[] f;
 
-    public final RuntimeException a() {
-        byte b = this.c;
-        if (b == 4) {
-            return new NoSuchElementException();
-        }
-        if (b == 5) {
-            return new IllegalStateException("Iterator has failed.");
-        }
-        return new IllegalStateException("Unexpected state of the iterator: " + ((int) this.c));
+    static {
+        pt1 pt1Var = new pt1("NETWORK_UNMETERED", 0);
+        c = pt1Var;
+        pt1 pt1Var2 = new pt1("DEVICE_IDLE", 1);
+        d = pt1Var2;
+        pt1 pt1Var3 = new pt1("DEVICE_CHARGING", 2);
+        e = pt1Var3;
+        f = new pt1[]{pt1Var, pt1Var2, pt1Var3};
     }
 
-    public final void b(Object obj, ew1 ew1Var) {
-        this.d = obj;
-        this.c = (byte) 3;
-        this.e = ew1Var;
+    public static pt1 valueOf(String str) {
+        return (pt1) Enum.valueOf(pt1.class, str);
     }
 
-    @Override // defpackage.m10
-    public final e20 d() {
-        return xa0.c;
-    }
-
-    @Override // defpackage.m10
-    public final void e(Object obj) throws Throwable {
-        iq0.d2(obj);
-        this.c = (byte) 4;
-    }
-
-    @Override // java.util.Iterator
-    public final boolean hasNext() {
-        byte b;
-        while (true) {
-            b = this.c;
-            if (b != 0) {
-                break;
-            }
-            this.c = (byte) 5;
-            m10 m10Var = this.e;
-            m10Var.getClass();
-            this.e = null;
-            m10Var.e(da2.a);
-        }
-        if (b == 1) {
-            throw null;
-        }
-        if (b == 2 || b == 3) {
-            return true;
-        }
-        if (b == 4) {
-            return false;
-        }
-        throw a();
-    }
-
-    @Override // java.util.Iterator
-    public final Object next() {
-        byte b = this.c;
-        if (b == 0 || b == 1) {
-            if (hasNext()) {
-                return next();
-            }
-            e40.kk();
-            return null;
-        }
-        if (b == 2) {
-            this.c = (byte) 1;
-            throw null;
-        }
-        if (b != 3) {
-            throw a();
-        }
-        this.c = (byte) 0;
-        Object obj = this.d;
-        this.d = null;
-        return obj;
-    }
-
-    @Override // java.util.Iterator
-    public final void remove() {
-        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    public static pt1[] values() {
+        return (pt1[]) f.clone();
     }
 }

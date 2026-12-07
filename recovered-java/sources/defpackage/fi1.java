@@ -1,67 +1,37 @@
 package defpackage;
 
-import java.util.Iterator;
-import java.util.List;
-import java.util.Set;
+import java.lang.reflect.Method;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class fi1 implements gi1 {
-    public final String a;
-    public final int b;
-    public final List c;
-    public final boolean d;
-    public final boolean e;
-    public final Set f;
-    public final boolean g;
-    public final boolean h;
-    public final List ii;
+public abstract class fi1 {
+    public static final Method a;
 
-    public fi1(String str, int i, List list, boolean z, boolean z2, Set set, boolean z3, boolean z4, List list2, kh khVar) {
-        this.a = str;
-        this.b = i;
-        this.c = list;
-        this.d = z;
-        this.e = z2;
-        this.f = set;
-        this.g = z3;
-        this.h = z4;
-        this.ii = list2;
-    }
-
-    public final int a() {
-        List list = this.c;
+    static {
+        Method method;
+        Method[] methods = Throwable.class.getMethods();
+        methods.getClass();
+        int length = methods.length;
         int i = 0;
-        if (list.isEmpty()) {
-            return 0;
-        }
-        Iterator it = list.iterator();
-        while (it.hasNext()) {
-            if (((Character) it.next()).charValue() != '.' && (i = i + 1) < 0) {
-                oy.j3();
-                throw null;
+        while (true) {
+            method = null;
+            if (i >= length) {
+                break;
             }
-        }
-        return i;
-    }
-
-    public final int b() {
-        List list = this.c;
-        int i = 0;
-        if (list.isEmpty()) {
-            return 0;
-        }
-        Iterator it = list.iterator();
-        while (it.hasNext()) {
-            char cCharValue = ((Character) it.next()).charValue();
-            if (cCharValue == 'X' || cCharValue == 'x') {
-                i++;
-                if (i < 0) {
-                    oy.j3();
-                    throw null;
+            Method method2 = methods[i];
+            if (yq0.a(method2.getName(), "addSuppressed")) {
+                Class<?>[] parameterTypes = method2.getParameterTypes();
+                parameterTypes.getClass();
+                if (yq0.a(parameterTypes.length == 1 ? parameterTypes[0] : null, Throwable.class)) {
+                    method = method2;
+                    break;
                 }
             }
+            i++;
         }
-        return i;
+        a = method;
+        int length2 = methods.length;
+        for (int i2 = 0; i2 < length2 && !yq0.a(methods[i2].getName(), "getSuppressed"); i2++) {
+        }
     }
 }

@@ -9,7 +9,7 @@ import android.view.accessibility.AccessibilityManager;
 import com.google.android.material.snackbar.BaseTransientBottomBar$Behavior;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ld implements Handler.Callback {
     /* JADX WARN: Multi-variable type inference failed */
@@ -61,23 +61,23 @@ public final class ld implements Handler.Callback {
         ViewGroup viewGroup = tdVar2.g;
         if (sdVar3.getParent() == null) {
             ViewGroup.LayoutParams layoutParams2 = sdVar3.getLayoutParams();
-            if (layoutParams2 instanceof x10) {
-                x10 x10Var = (x10) layoutParams2;
+            if (layoutParams2 instanceof f20) {
+                f20 f20Var = (f20) layoutParams2;
                 BaseTransientBottomBar$Behavior baseTransientBottomBar$Behavior = new BaseTransientBottomBar$Behavior();
                 ag agVar = baseTransientBottomBar$Behavior.ii;
                 agVar.getClass();
                 agVar.d = tdVar2.ww;
                 baseTransientBottomBar$Behavior.b = new nd(tdVar2);
-                u10 u10Var = x10Var.a;
-                if (u10Var != baseTransientBottomBar$Behavior) {
-                    if (u10Var != null) {
-                        u10Var.ii();
+                c20 c20Var = f20Var.a;
+                if (c20Var != baseTransientBottomBar$Behavior) {
+                    if (c20Var != null) {
+                        c20Var.ii();
                     }
-                    x10Var.a = baseTransientBottomBar$Behavior;
-                    x10Var.b = true;
+                    f20Var.a = baseTransientBottomBar$Behavior;
+                    f20Var.b = true;
                 }
                 if (tdVar2.b() == null) {
-                    x10Var.g = 80;
+                    f20Var.g = 80;
                 }
             }
             sdVar3.mm = true;

@@ -1,6 +1,6 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ze {
     public final String a;
@@ -39,16 +39,16 @@ public final class ze {
             return false;
         }
         ze zeVar = (ze) obj;
-        return jq0.b(this.a, zeVar.a) && this.b.equals(zeVar.b) && jq0.b(this.c, zeVar.c) && jq0.b(this.d, zeVar.d) && this.e == zeVar.e && this.f == zeVar.f && jq0.b(this.g, zeVar.g) && this.h == zeVar.h && this.ii == zeVar.ii && this.jj == zeVar.jj;
+        return yq0.a(this.a, zeVar.a) && this.b.equals(zeVar.b) && yq0.a(this.c, zeVar.c) && yq0.a(this.d, zeVar.d) && this.e == zeVar.e && this.f == zeVar.f && yq0.a(this.g, zeVar.g) && this.h == zeVar.h && this.ii == zeVar.ii && this.jj == zeVar.jj;
     }
 
     public final int hashCode() {
-        return Boolean.hashCode(this.jj) + ow1.f(in0.d(this.h, in0.f(in0.h(this.f, ow1.f(in0.f(in0.f(in0.f(this.a.hashCode() * 31, 31, this.b), 31, this.c), 31, this.d), 31, this.e), 31), 31, this.g), 31), 31, this.ii);
+        return Boolean.hashCode(this.jj) + fy1.e(uj0.d(this.h, uj0.f(uj0.h(this.f, fy1.e(uj0.f(uj0.f(uj0.f(this.a.hashCode() * 31, 31, this.b), 31, this.c), 31, this.d), 31, this.e), 31), 31, this.g), 31), 31, this.ii);
     }
 
     public final String toString() {
-        StringBuilder sbSs = in0.ss("PlanOption(basePlanId=", this.a, ", offerToken=", this.b, ", formattedPrice=");
-        in0.vv(sbSs, this.c, ", billingPeriodIso=", this.d, ", isYearly=");
+        StringBuilder sbSs = uj0.ss("PlanOption(basePlanId=", this.a, ", offerToken=", this.b, ", formattedPrice=");
+        uj0.vv(sbSs, this.c, ", billingPeriodIso=", this.d, ", isYearly=");
         sbSs.append(this.e);
         sbSs.append(", priceMicros=");
         sbSs.append(this.f);

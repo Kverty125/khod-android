@@ -1,24 +1,37 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class o20 {
-    public static final o20 c;
-    public static final /* synthetic */ o20[] d;
+public final class o20 extends gs0 implements rk0 {
+    public static final o20 e;
+    public static final o20 f;
+    public final /* synthetic */ byte d;
 
     static {
-        o20 o20Var = new o20("COROUTINE_SUSPENDED", 0);
-        c = o20Var;
-        d = new o20[]{o20Var, new o20("UNDECIDED", 1), new o20("RESUMED", 2)};
+        int i = 1;
+        e = new o20(i, (byte) 0);
+        f = new o20(i, (byte) 1);
     }
 
-    public static o20 valueOf(String str) {
-        return (o20) Enum.valueOf(o20.class, str);
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ o20(int i, byte b) {
+        super(i);
+        this.d = b;
     }
 
-    public static o20[] values() {
-        return (o20[]) d.clone();
+    @Override // defpackage.rk0
+    public final Object h(Object obj) {
+        switch (this.d) {
+            case 0:
+                k20 k20Var = (k20) obj;
+                if (k20Var instanceof q20) {
+                    return (q20) k20Var;
+                }
+                return null;
+            default:
+                w00 w00Var = (w00) obj;
+                w00Var.getClass();
+                return w00Var.getClass().getSimpleName();
+        }
     }
 }

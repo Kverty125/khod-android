@@ -1,28 +1,24 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.concurrent.atomic.AtomicBoolean;
+import org.json.JSONException;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public enum zt1 {
-    d("starting"),
-    e("no_board"),
-    f("a11y_unavailable"),
-    g("paused"),
-    h("incomplete"),
-    ii("settling"),
-    jj("game_over"),
-    kk("opponent"),
-    ll("teacher"),
-    mm("hidden"),
-    nn("quota"),
-    oo("searching"),
-    pp("cancelled"),
-    qq("empty_answer"),
-    rr("failed"),
-    ss("ready");
+public final class zt1 implements AutoCloseable {
+    public final int[] c;
+    public final h4 d;
+    public final AtomicBoolean e = new AtomicBoolean(false);
 
-    public final String c;
+    public zt1(int[] iArr, h4 h4Var) {
+        this.c = iArr;
+        this.d = h4Var;
+    }
 
-    zt1(String str) {
-        this.c = str;
+    @Override // java.lang.AutoCloseable
+    public final void close() throws JSONException {
+        if (this.e.compareAndSet(false, true)) {
+            this.d.h(this.c);
+        }
     }
 }

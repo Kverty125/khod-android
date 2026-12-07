@@ -1,56 +1,46 @@
 package defpackage;
 
+import android.content.Intent;
 import android.view.View;
-import android.widget.TextView;
 import com.chess.assistant.CaptureService;
+import com.chess.assistant.MainActivity;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class fp implements fk0 {
-    public final /* synthetic */ byte c = 0;
-    public final /* synthetic */ int d;
-    public final /* synthetic */ Object e;
-    public final /* synthetic */ Object f;
-    public final /* synthetic */ Object g;
+public final /* synthetic */ class fp implements View.OnClickListener {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ CaptureService d;
 
-    public /* synthetic */ fp(jk0 jk0Var, int i, TextView textView, uj0 uj0Var) {
-        this.e = jk0Var;
-        this.d = i;
-        this.f = textView;
-        this.g = uj0Var;
+    public /* synthetic */ fp(CaptureService captureService, byte b) {
+        this.c = b;
+        this.d = captureService;
     }
 
-    @Override // defpackage.fk0
-    public final Object h(Object obj) {
-        switch (this.c) {
+    @Override // android.view.View.OnClickListener
+    public final void onClick(View view) {
+        byte b = this.c;
+        CaptureService captureService = this.d;
+        switch (b) {
             case 0:
-                CaptureService captureService = (CaptureService) this.e;
-                dq dqVar = (dq) this.f;
-                int i = this.d;
-                String str = (String) this.g;
-                k02 k02Var = (k02) obj;
-                boolean z = CaptureService.y5;
-                k02Var.getClass();
-                captureService.K0(new gk(captureService, dqVar, k02Var, i, str));
+                boolean z = CaptureService.M5;
+                captureService.c1("button");
+                break;
+            case 1:
+                boolean z2 = CaptureService.M5;
+                captureService.L0();
+                captureService.c2();
+                i41 i41Var = i41.a;
+                i41.b(captureService, "lock_see_plans", new yg1[0]);
+                try {
+                    captureService.startActivity(new Intent(captureService, (Class<?>) MainActivity.class).putExtra("com.aero.khod.SHOW_PAYWALL", true).putExtra("com.aero.khod.PAYWALL_SOURCE", "lock").addFlags(872415232));
+                } catch (Throwable unused) {
+                    return;
+                }
                 break;
             default:
-                jk0 jk0Var = (jk0) this.e;
-                int i2 = this.d;
-                TextView textView = (TextView) this.f;
-                uj0 uj0Var = (uj0) this.g;
-                View view = (View) obj;
-                view.getClass();
-                jk0Var.g(Integer.valueOf(i2), view);
-                textView.setText((CharSequence) uj0Var.a());
+                boolean z3 = CaptureService.M5;
+                captureService.L0();
                 break;
         }
-        return da2.a;
-    }
-
-    public /* synthetic */ fp(CaptureService captureService, dq dqVar, int i, String str) {
-        this.e = captureService;
-        this.f = dqVar;
-        this.d = i;
-        this.g = str;
     }
 }

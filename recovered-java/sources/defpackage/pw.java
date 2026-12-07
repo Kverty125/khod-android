@@ -1,13 +1,13 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class pw {
-    public final vg a;
-    public final t31 b;
+    public final boolean a;
+    public final py1 b;
 
-    public pw(yw1 yw1Var, ng1 ng1Var, vg vgVar, t31 t31Var) {
-        this.a = vgVar;
-        this.b = t31Var;
+    public pw(boolean z, py1 py1Var) {
+        this.a = z;
+        this.b = py1Var;
     }
 }

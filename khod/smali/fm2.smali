@@ -1,275 +1,342 @@
-.class public final Lfm2;
-.super Lji2;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public abstract Lfm2;
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# instance fields
-.field public final b:Ljava/lang/ref/WeakReference;
+# static fields
+.field public static final a:Ljava/util/HashMap;
 
-.field public final c:Lol2;
+.field public static final b:Ljava/util/HashMap;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/ref/WeakReference;Lol2;)V
-    .locals 2
+.method static constructor <clinit>()V
+    .locals 13
 
     .line 1
-    const-string v0, "com.android.vending.billing.IInAppBillingServiceCallback"
+    new-instance v0, Ljava/util/HashMap;
 
     .line 2
     .line 3
-    const/4 v1, 0x2
-
-    .line 4
-    invoke-direct {p0, v0, v1}, Lji2;-><init>(Ljava/lang/String;B)V
-
-    .line 5
-    .line 6
-    .line 7
-    iput-object p1, p0, Lfm2;->b:Ljava/lang/ref/WeakReference;
-
-    .line 8
-    .line 9
-    iput-object p2, p0, Lfm2;->c:Lol2;
-
-    .line 10
-    .line 11
-    return-void
-.end method
-
-
-# virtual methods
-.method public final f(ILandroid/os/Parcel;Landroid/os/Parcel;)Z
-    .locals 6
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    const/4 v1, 0x1
-
-    .line 3
-    if-ne p1, v1, :cond_4
+    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
 
     .line 4
     .line 5
-    sget-object p1, Landroid/os/Bundle;->CREATOR:Landroid/os/Parcelable$Creator;
-
     .line 6
-    .line 7
-    invoke-static {p2}, Lbl2;->a(Landroid/os/Parcel;)Landroid/os/Parcelable;
+    sput-object v0, Lfm2;->a:Ljava/util/HashMap;
 
+    .line 7
     .line 8
+    new-instance v1, Ljava/util/HashMap;
+
     .line 9
     .line 10
-    move-result-object p1
+    invoke-direct {v1}, Ljava/util/HashMap;-><init>()V
 
     .line 11
-    check-cast p1, Landroid/os/Bundle;
-
     .line 12
     .line 13
-    invoke-virtual {p2}, Landroid/os/Parcel;->dataAvail()I
+    sput-object v1, Lfm2;->b:Ljava/util/HashMap;
 
     .line 14
     .line 15
+    const/4 v2, -0x2
+
     .line 16
-    move-result p2
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 17
-    if-gtz p2, :cond_3
-
     .line 18
     .line 19
-    const/4 p2, 0x5
+    move-result-object v2
 
     .line 20
-    const-string v2, "BillingClient"
+    const-string v3, "An unknown error occurred."
 
     .line 21
     .line 22
-    iget-object v3, p0, Lfm2;->c:Lol2;
+    invoke-virtual {v0, v2, v3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 23
     .line 24
-    if-nez v3, :cond_0
-
     .line 25
+    const/4 v3, -0x3
+
     .line 26
-    sget p0, Lxl2;->a:I
+    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 27
     .line 28
-    invoke-static {v2, p2}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
-
     .line 29
-    .line 30
-    .line 31
-    goto :goto_0
+    move-result-object v3
 
+    .line 30
+    const-string v4, "The API is not available on this device."
+
+    .line 31
     .line 32
-    :cond_0
-    const/4 v4, 0x0
+    invoke-virtual {v0, v3, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 33
-    if-nez p1, :cond_1
-
     .line 34
     .line 35
-    invoke-virtual {v3, v0, v4}, Landroid/os/ResultReceiver;->send(ILandroid/os/Bundle;)V
+    const/4 v4, -0x4
 
     .line 36
+    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
     .line 37
     .line 38
-    goto :goto_0
-
     .line 39
-    :cond_1
-    iget-object p0, p0, Lfm2;->b:Ljava/lang/ref/WeakReference;
+    move-result-object v4
 
     .line 40
-    .line 41
-    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+    const-string v5, "The request that was sent by the app is malformed."
 
+    .line 41
     .line 42
+    invoke-virtual {v0, v4, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 43
     .line 44
-    move-result-object p0
-
     .line 45
-    check-cast p0, Landroid/app/Activity;
+    const/4 v5, -0x5
 
     .line 46
-    .line 47
-    const-string v5, "KEY_LAUNCH_INTENT"
+    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
+    .line 47
     .line 48
     .line 49
-    invoke-virtual {p1, v5}, Landroid/os/Bundle;->getParcelable(Ljava/lang/String;)Landroid/os/Parcelable;
+    move-result-object v5
 
     .line 50
+    const-string v6, "The install is unavailable to this user or device."
+
     .line 51
     .line 52
-    move-result-object p1
+    invoke-virtual {v0, v5, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 53
-    check-cast p1, Landroid/app/PendingIntent;
-
     .line 54
     .line 55
-    if-eqz p0, :cond_2
+    const/4 v6, -0x6
 
     .line 56
-    .line 57
-    if-eqz p1, :cond_2
+    invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
+    .line 57
     .line 58
     .line 59
-    :try_start_0
-    new-instance p2, Landroid/content/Intent;
+    move-result-object v6
 
     .line 60
+    const-string v7, "The download/install is not allowed, due to the current device state (e.g. low battery, low disk space, ...)."
+
     .line 61
-    const-class v5, Lcom/android/billingclient/api/ProxyBillingActivity;
-
     .line 62
-    .line 63
-    invoke-direct {p2, p0, v5}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+    invoke-virtual {v0, v6, v7}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 63
     .line 64
     .line 65
+    const/4 v7, -0x7
+
     .line 66
-    const-string v5, "in_app_message_result_receiver"
+    invoke-static {v7}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 67
     .line 68
-    invoke-virtual {p2, v5, v3}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Landroid/os/Parcelable;)Landroid/content/Intent;
-
     .line 69
+    move-result-object v7
+
     .line 70
+    const-string v8, "The install/update has not been (fully) downloaded yet."
+
     .line 71
-    const-string v5, "IN_APP_MESSAGE_INTENT"
-
     .line 72
-    .line 73
-    invoke-virtual {p2, v5, p1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Landroid/os/Parcelable;)Landroid/content/Intent;
+    invoke-virtual {v0, v7, v8}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 73
     .line 74
     .line 75
+    const/4 v8, -0x8
+
     .line 76
-    invoke-virtual {p0, p2}, Landroid/app/Activity;->startActivity(Landroid/content/Intent;)V
-    :try_end_0
-    .catch Ljava/util/concurrent/CancellationException; {:try_start_0 .. :try_end_0} :catch_0
+    invoke-static {v8}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 77
     .line 78
     .line 79
-    goto :goto_0
+    move-result-object v8
 
     .line 80
-    :catch_0
-    invoke-virtual {v3, v0, v4}, Landroid/os/ResultReceiver;->send(ILandroid/os/Bundle;)V
+    const-string v9, "The install is already in progress and there is no UI flow to resume."
 
     .line 81
     .line 82
-    .line 83
-    invoke-static {v2}, Lxl2;->h(Ljava/lang/String;)V
+    invoke-virtual {v0, v8, v9}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 83
     .line 84
     .line 85
-    .line 86
-    goto :goto_0
+    const/16 v9, -0x9
 
+    .line 86
     .line 87
-    :cond_2
-    invoke-virtual {v3, v0, v4}, Landroid/os/ResultReceiver;->send(ILandroid/os/Bundle;)V
+    invoke-static {v9}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 88
     .line 89
     .line 90
-    sget p0, Lxl2;->a:I
+    move-result-object v9
 
     .line 91
-    .line 92
-    invoke-static {v2, p2}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
+    const-string v10, "The Play Store app is either not installed or not the official version."
 
+    .line 92
     .line 93
+    invoke-virtual {v0, v9, v10}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 94
     .line 95
-    :goto_0
-    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
-
     .line 96
+    const/16 v10, -0xa
+
     .line 97
     .line 98
-    return v1
+    invoke-static {v10}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 99
-    :cond_3
-    new-instance p0, Landroid/os/BadParcelableException;
-
     .line 100
     .line 101
-    const-string p1, "Parcel data not fully consumed, unread size: "
+    move-result-object v10
 
     .line 102
-    .line 103
-    invoke-static {p1, p2}, Lin0;->nn(Ljava/lang/String;I)Ljava/lang/String;
+    const-string v11, "The app is not owned by any user on this device. An app is \"owned\" if it has been acquired from Play."
 
+    .line 103
     .line 104
+    invoke-virtual {v0, v10, v11}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 105
     .line 106
-    move-result-object p1
-
     .line 107
-    invoke-direct {p0, p1}, Landroid/os/BadParcelableException;-><init>(Ljava/lang/String;)V
+    const/16 v11, -0x64
 
     .line 108
     .line 109
-    .line 110
-    throw p0
+    invoke-static {v11}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
+    .line 110
     .line 111
-    :cond_4
-    return v0
+    .line 112
+    move-result-object v11
+
+    .line 113
+    const-string v12, "An internal error happened in the Play Store."
+
+    .line 114
+    .line 115
+    invoke-virtual {v0, v11, v12}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 116
+    .line 117
+    .line 118
+    const-string v0, "ERROR_UNKNOWN"
+
+    .line 119
+    .line 120
+    invoke-virtual {v1, v2, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 121
+    .line 122
+    .line 123
+    const-string v0, "ERROR_API_NOT_AVAILABLE"
+
+    .line 124
+    .line 125
+    invoke-virtual {v1, v3, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 126
+    .line 127
+    .line 128
+    const-string v0, "ERROR_INVALID_REQUEST"
+
+    .line 129
+    .line 130
+    invoke-virtual {v1, v4, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 131
+    .line 132
+    .line 133
+    const-string v0, "ERROR_INSTALL_UNAVAILABLE"
+
+    .line 134
+    .line 135
+    invoke-virtual {v1, v5, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 136
+    .line 137
+    .line 138
+    const-string v0, "ERROR_INSTALL_NOT_ALLOWED"
+
+    .line 139
+    .line 140
+    invoke-virtual {v1, v6, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 141
+    .line 142
+    .line 143
+    const-string v0, "ERROR_DOWNLOAD_NOT_PRESENT"
+
+    .line 144
+    .line 145
+    invoke-virtual {v1, v7, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 146
+    .line 147
+    .line 148
+    const-string v0, "ERROR_INSTALL_IN_PROGRESS"
+
+    .line 149
+    .line 150
+    invoke-virtual {v1, v8, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 151
+    .line 152
+    .line 153
+    const-string v0, "ERROR_INTERNAL_ERROR"
+
+    .line 154
+    .line 155
+    invoke-virtual {v1, v11, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 156
+    .line 157
+    .line 158
+    const-string v2, "ERROR_PLAY_STORE_NOT_FOUND"
+
+    .line 159
+    .line 160
+    invoke-virtual {v1, v9, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 161
+    .line 162
+    .line 163
+    const-string v2, "ERROR_APP_NOT_OWNED"
+
+    .line 164
+    .line 165
+    invoke-virtual {v1, v10, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 166
+    .line 167
+    .line 168
+    invoke-virtual {v1, v11, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 169
+    .line 170
+    .line 171
+    return-void
 .end method

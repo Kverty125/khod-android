@@ -1,46 +1,62 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.RectF;
+import android.view.View;
+import com.aero.khod.R;
+import com.chess.assistant.MainActivity;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class fs1 {
-    public final String a;
-    public final double b;
+public final class fs1 extends View {
+    public float c;
+    public final float d;
+    public final Paint e;
+    public final Paint f;
+    public final RectF g;
 
-    public fs1(double d, String str) {
-        str.getClass();
-        this.a = str;
-        this.b = d;
+    public fs1(MainActivity mainActivity) {
+        super(mainActivity);
+        float f = 8.0f * mainActivity.getResources().getDisplayMetrics().density;
+        this.d = f;
+        Paint paint = new Paint(1);
+        Paint.Style style = Paint.Style.STROKE;
+        paint.setStyle(style);
+        paint.setStrokeWidth(f);
+        paint.setColor(mainActivity.getColor(R.color.rb_ac_soft));
+        this.e = paint;
+        Paint paint2 = new Paint(1);
+        paint2.setStyle(style);
+        paint2.setStrokeWidth(f);
+        paint2.setStrokeCap(Paint.Cap.ROUND);
+        paint2.setColor(mainActivity.getColor(R.color.rb_ac));
+        this.f = paint2;
+        this.g = new RectF();
+        setImportantForAccessibility(2);
     }
 
-    public final int a() {
-        boolean zB = b();
-        double d = this.b;
-        if (zB) {
-            return d > 0.0d ? 10000 - ((int) d) : (-10000) - ((int) d);
+    public final float getFraction() {
+        return this.c;
+    }
+
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        canvas.getClass();
+        float f = this.d / 2.0f;
+        float width = getWidth() - f;
+        float height = getHeight() - f;
+        RectF rectF = this.g;
+        rectF.set(f, f, width, height);
+        canvas.drawArc(rectF, 0.0f, 360.0f, false, this.e);
+        float f2 = this.c;
+        if (f2 > 0.0f) {
+            canvas.drawArc(rectF, -90.0f, f2 * 360.0f, false, this.f);
         }
-        return (int) d;
     }
 
-    public final boolean b() {
-        return jq0.b(this.a, "mate");
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof fs1)) {
-            return false;
-        }
-        fs1 fs1Var = (fs1) obj;
-        return jq0.b(this.a, fs1Var.a) && Double.compare(this.b, fs1Var.b) == 0;
-    }
-
-    public final int hashCode() {
-        return Double.hashCode(this.b) + (this.a.hashCode() * 31);
-    }
-
-    public final String toString() {
-        return "Score(type=" + this.a + ", value=" + this.b + ")";
+    public final void setFraction(float f) {
+        this.c = v41.ii(f, 0.0f, 1.0f);
+        invalidate();
     }
 }

@@ -1,87 +1,89 @@
-.class public final synthetic Lsw1;
-.super Lrk0;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Lfk0;
+.class public final Lsw1;
+.super Lyw1;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# static fields
-.field public static final jj:Lsw1;
+# instance fields
+.field public final synthetic c:Ljava/util/ArrayList;
+
+.field public final synthetic d:Landroid/graphics/Matrix;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 6
+.method public constructor <init>(Ljava/util/ArrayList;Landroid/graphics/Matrix;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lsw1;
+    iput-object p1, p0, Lsw1;->c:Ljava/util/ArrayList;
 
     .line 2
     .line 3
-    const-string v4, "isLowerCase(C)Z"
+    iput-object p2, p0, Lsw1;->d:Landroid/graphics/Matrix;
 
     .line 4
     .line 5
-    const/4 v5, 0x1
+    invoke-direct {p0}, Lyw1;-><init>()V
 
     .line 6
-    const/4 v1, 0x1
-
     .line 7
-    const-class v2, Llr;
-
     .line 8
-    .line 9
-    const-string v3, "isLowerCase"
-
-    .line 10
-    .line 11
-    invoke-direct/range {v0 .. v5}, Lrk0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
-
-    .line 12
-    .line 13
-    .line 14
-    sput-object v0, Lsw1;->jj:Lsw1;
-
-    .line 15
-    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 0
+.method public final a(Landroid/graphics/Matrix;Lnw1;ILandroid/graphics/Canvas;)V
+    .locals 4
 
     .line 1
-    check-cast p1, Ljava/lang/Character;
+    iget-object p1, p0, Lsw1;->c:Ljava/util/ArrayList;
 
     .line 2
     .line 3
-    invoke-virtual {p1}, Ljava/lang/Character;->charValue()C
+    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
 
     .line 4
     .line 5
     .line 6
-    move-result p0
+    move-result v0
 
     .line 7
-    invoke-static {p0}, Ljava/lang/Character;->isLowerCase(C)Z
+    const/4 v1, 0x0
 
     .line 8
+    :goto_0
+    if-ge v1, v0, :cond_0
+
     .line 9
     .line 10
-    move-result p0
+    invoke-virtual {p1, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     .line 11
-    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
     .line 12
     .line 13
+    move-result-object v2
+
     .line 14
-    move-result-object p0
+    add-int/lit8 v1, v1, 0x1
 
     .line 15
-    return-object p0
+    .line 16
+    check-cast v2, Lyw1;
+
+    .line 17
+    .line 18
+    iget-object v3, p0, Lsw1;->d:Landroid/graphics/Matrix;
+
+    .line 19
+    .line 20
+    invoke-virtual {v2, v3, p2, p3, p4}, Lyw1;->a(Landroid/graphics/Matrix;Lnw1;ILandroid/graphics/Canvas;)V
+
+    .line 21
+    .line 22
+    .line 23
+    goto :goto_0
+
+    .line 24
+    :cond_0
+    return-void
 .end method

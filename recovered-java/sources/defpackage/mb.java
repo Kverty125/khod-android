@@ -1,6 +1,6 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class mb {
     public final int a;
@@ -8,7 +8,7 @@ public final class mb {
 
     public mb(long j, int i) {
         if (i == 0) {
-            e40.ss("Null status");
+            m40.ss("Null status");
             throw null;
         }
         this.a = i;
@@ -23,13 +23,13 @@ public final class mb {
             return false;
         }
         mb mbVar = (mb) obj;
-        return ow1.b(this.a, mbVar.a) && this.b == mbVar.b;
+        return fy1.b(this.a, mbVar.a) && this.b == mbVar.b;
     }
 
     public final int hashCode() {
-        int iA2 = (ow1.a2(this.a) ^ 1000003) * 1000003;
+        int iA0 = (fy1.a0(this.a) ^ 1000003) * 1000003;
         long j = this.b;
-        return iA2 ^ ((int) ((j >>> 32) ^ j));
+        return iA0 ^ ((int) ((j >>> 32) ^ j));
     }
 
     public final String toString() {

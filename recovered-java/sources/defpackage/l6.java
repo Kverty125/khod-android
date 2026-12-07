@@ -8,9 +8,9 @@ import android.view.ViewTreeObserver;
 import android.widget.ListAdapter;
 import com.aero.khod.R;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class l6 extends xu0 implements n6 {
+public final class l6 extends mv0 implements n6 {
     public CharSequence b0;
     public i6 b1;
     public final Rect b2;
@@ -46,18 +46,18 @@ public final class l6 extends xu0 implements n6 {
         ss();
         y5Var.setInputMethodMode(2);
         d();
-        e90 e90Var = this.e;
-        e90Var.setChoiceMode(1);
-        e90Var.setTextDirection(i);
-        e90Var.setTextAlignment(i2);
+        n90 n90Var = this.e;
+        n90Var.setChoiceMode(1);
+        n90Var.setTextDirection(i);
+        n90Var.setTextAlignment(i2);
         o6 o6Var = this.c0;
         int selectedItemPosition = o6Var.getSelectedItemPosition();
-        e90 e90Var2 = this.e;
-        if (y5Var.isShowing() && e90Var2 != null) {
-            e90Var2.setListSelectionHidden(false);
-            e90Var2.setSelection(selectedItemPosition);
-            if (e90Var2.getChoiceMode() != 0) {
-                e90Var2.setItemChecked(selectedItemPosition, true);
+        n90 n90Var2 = this.e;
+        if (y5Var.isShowing() && n90Var2 != null) {
+            n90Var2.setListSelectionHidden(false);
+            n90Var2.setSelection(selectedItemPosition);
+            if (n90Var2.getChoiceMode() != 0) {
+                n90Var2.setItemChecked(selectedItemPosition, true);
             }
         }
         if (zIsShowing || (viewTreeObserver = o6Var.getViewTreeObserver()) == null) {
@@ -73,7 +73,7 @@ public final class l6 extends xu0 implements n6 {
         return this.b0;
     }
 
-    @Override // defpackage.xu0, defpackage.n6
+    @Override // defpackage.mv0, defpackage.n6
     public final void qq(ListAdapter listAdapter) {
         super.qq(listAdapter);
         this.b1 = (i6) listAdapter;
@@ -87,7 +87,7 @@ public final class l6 extends xu0 implements n6 {
         Rect rect = o6Var.jj;
         if (background != null) {
             background.getPadding(rect);
-            boolean z = ld2.a;
+            boolean z = ff2.a;
             i = o6Var.getLayoutDirection() == 1 ? rect.right : -rect.left;
         } else {
             i = 0;
@@ -110,7 +110,7 @@ public final class l6 extends xu0 implements n6 {
         } else {
             rr(i2);
         }
-        boolean z2 = ld2.a;
+        boolean z2 = ff2.a;
         this.h = o6Var.getLayoutDirection() == 1 ? (((width - paddingRight) - this.g) - this.b3) + i : paddingLeft + this.b3 + i;
     }
 }

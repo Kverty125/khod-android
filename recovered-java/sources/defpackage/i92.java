@@ -1,30 +1,34 @@
 package defpackage;
 
-import android.graphics.Typeface;
-import java.lang.reflect.Array;
-import java.lang.reflect.InvocationTargetException;
-import java.lang.reflect.Method;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class i92 extends h92 {
-    @Override // defpackage.h92
-    public final Typeface h2(Object obj) {
-        try {
-            Object objNewInstance = Array.newInstance((Class<?>) this.h, 1);
-            Array.set(objNewInstance, 0, obj);
-            return (Typeface) this.nn.invoke(null, objNewInstance, "sans-serif", -1, -1);
-        } catch (IllegalAccessException | InvocationTargetException e) {
-            throw new RuntimeException(e);
-        }
+public final class i92 {
+    public final int a;
+    public final int b;
+    public final int c;
+
+    public i92(int i, int i2, int i3) {
+        this.a = i;
+        this.b = i2;
+        this.c = i3;
     }
 
-    @Override // defpackage.h92
-    public final Method i2(Class cls) throws NoSuchMethodException {
-        Class<?> cls2 = Array.newInstance((Class<?>) cls, 1).getClass();
-        Class cls3 = Integer.TYPE;
-        Method declaredMethod = Typeface.class.getDeclaredMethod("createFromFamiliesWithDefault", cls2, String.class, cls3, cls3);
-        declaredMethod.setAccessible(true);
-        return declaredMethod;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof i92)) {
+            return false;
+        }
+        i92 i92Var = (i92) obj;
+        return this.a == i92Var.a && this.b == i92Var.b && this.c == i92Var.c;
+    }
+
+    public final int hashCode() {
+        return Integer.hashCode(this.c) + uj0.d(this.b, Integer.hashCode(this.a) * 31, 31);
+    }
+
+    public final String toString() {
+        return uj0.pp(uj0.rr("TrackLevel(level=", this.a, ", right=", this.b, ", wrong="), this.c, ")");
     }
 }

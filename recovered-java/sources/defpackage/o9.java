@@ -3,9 +3,9 @@ package defpackage;
 import android.view.View;
 import android.view.WindowManager;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class o9 implements uj0 {
+public final /* synthetic */ class o9 implements gk0 {
     public final /* synthetic */ byte c;
     public final /* synthetic */ WindowManager d;
     public final /* synthetic */ View e;
@@ -16,10 +16,10 @@ public final /* synthetic */ class o9 implements uj0 {
         this.e = view;
     }
 
-    @Override // defpackage.uj0
+    @Override // defpackage.gk0
     public final Object a() {
         byte b = this.c;
-        da2 da2Var = da2.a;
+        zb2 zb2Var = zb2.a;
         View view = this.e;
         WindowManager windowManager = this.d;
         switch (b) {
@@ -30,11 +30,11 @@ public final /* synthetic */ class o9 implements uj0 {
                     break;
                 } catch (IllegalArgumentException unused) {
                 }
-                q9.f(view);
+                q9.g(view);
                 break;
             case 1:
                 q9 q9Var2 = q9.a;
-                q9.g(windowManager, view);
+                q9.h(windowManager, view);
                 break;
             case 2:
                 q9 q9Var3 = q9.a;
@@ -43,13 +43,13 @@ public final /* synthetic */ class o9 implements uj0 {
                     break;
                 } catch (IllegalArgumentException unused2) {
                 }
-                q9.f(view);
+                q9.g(view);
                 break;
             default:
                 q9 q9Var4 = q9.a;
-                q9.g(windowManager, view);
+                q9.h(windowManager, view);
                 break;
         }
-        return da2Var;
+        return zb2Var;
     }
 }

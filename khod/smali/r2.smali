@@ -1,6 +1,6 @@
 .class public final synthetic Lr2;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
 .implements Landroid/view/View$OnClickListener;
@@ -82,11 +82,11 @@
 
     .line 22
     :pswitch_1
-    check-cast p0, Ly91;
+    check-cast p0, Lab1;
 
     .line 23
     .line 24
-    invoke-virtual {p0}, Ly91;->a()Ljava/lang/Object;
+    invoke-virtual {p0}, Lab1;->a()Ljava/lang/Object;
 
     .line 25
     .line 26
@@ -95,11 +95,11 @@
 
     .line 28
     :pswitch_2
-    check-cast p0, Lqi;
+    check-cast p0, Lwi;
 
     .line 29
     .line 30
-    sget-object p1, Lcom/chess/assistant/MainActivity;->D:Ljava/util/Map;
+    sget-object p1, Lcom/chess/assistant/MainActivity;->J:Ljava/util/LinkedHashMap;
 
     .line 31
     .line 32
@@ -125,11 +125,11 @@
 
     .line 42
     :pswitch_4
-    check-cast p0, Lm91;
+    check-cast p0, Lna1;
 
     .line 43
     .line 44
-    invoke-virtual {p0}, Lm91;->a()Ljava/lang/Object;
+    invoke-virtual {p0}, Lna1;->a()Ljava/lang/Object;
 
     .line 45
     .line 46
@@ -138,7 +138,7 @@
 
     .line 48
     :pswitch_5
-    check-cast p0, Lls;
+    check-cast p0, Lvs;
 
     .line 49
     .line 50
@@ -147,7 +147,7 @@
     .line 51
     .line 52
     .line 53
-    iget-object v0, p0, Lls;->f:Lx9;
+    iget-object v0, p0, Lvs;->f:Lx9;
 
     .line 54
     .line 55
@@ -171,7 +171,7 @@
 
     .line 64
     .line 65
-    iget-object p0, p0, Lls;->d:Lo02;
+    iget-object p0, p0, Lvs;->d:Lm22;
 
     .line 66
     .line 67
@@ -188,7 +188,7 @@
     move-result-object p1
 
     .line 74
-    invoke-virtual {p0, p1}, Lo02;->h(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p0, p1}, Lm22;->h(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 75
     .line 76
@@ -201,7 +201,7 @@
 
     .line 79
     .line 80
-    iget-object v1, p0, Lls;->a:Lcom/chess/assistant/MainActivity;
+    iget-object v1, p0, Lvs;->a:Lcom/chess/assistant/MainActivity;
 
     .line 81
     .line 82
@@ -255,11 +255,11 @@
     .line 106
     .line 107
     .line 108
-    new-instance p1, Lgs;
+    new-instance p1, Lqs;
 
     .line 109
     .line 110
-    invoke-direct {p1, p0}, Lgs;-><init>(Lls;)V
+    invoke-direct {p1, p0}, Lqs;-><init>(Lvs;)V
 
     .line 111
     .line 112
@@ -291,23 +291,23 @@
 
     .line 125
     .line 126
-    check-cast p0, Loo0;
+    check-cast p0, Lbp0;
 
     .line 127
     .line 128
-    iget-object p1, p0, Loo0;->c:Lcz0;
+    iget-object p1, p0, Lbp0;->c:Lqz0;
 
     .line 129
     .line 130
-    sget-object v0, Lq31;->a:Lq31;
+    sget-object v0, Li41;->a:Li41;
 
     .line 131
     .line 132
-    iget-object p1, p1, Lcz0;->a:Lcom/chess/assistant/MainActivity;
+    iget-object p1, p1, Lqz0;->a:Lcom/chess/assistant/MainActivity;
 
     .line 133
     .line 134
-    new-instance v0, Lnf1;
+    new-instance v0, Lyg1;
 
     .line 135
     .line 136
@@ -319,12 +319,12 @@
 
     .line 139
     .line 140
-    invoke-direct {v0, v1, v2}, Lnf1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, v1, v2}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 141
     .line 142
     .line 143
-    filled-new-array {v0}, [Lnf1;
+    filled-new-array {v0}, [Lyg1;
 
     .line 144
     .line 145
@@ -336,16 +336,16 @@
 
     .line 148
     .line 149
-    invoke-static {p1, v1, v0}, Lq31;->a(Landroid/content/Context;Ljava/lang/String;[Lnf1;)V
+    invoke-static {p1, v1, v0}, Li41;->a(Landroid/content/Context;Ljava/lang/String;[Lyg1;)V
 
     .line 150
     .line 151
     .line 152
-    sget-object v0, Lcom/chess/assistant/MainActivity;->D:Ljava/util/Map;
+    sget-object v0, Lcom/chess/assistant/MainActivity;->J:Ljava/util/LinkedHashMap;
 
     .line 153
     .line 154
-    invoke-virtual {p1}, Lcom/chess/assistant/MainActivity;->h1()Ljava/util/Set;
+    invoke-virtual {p1}, Lcom/chess/assistant/MainActivity;->i0()Ljava/util/Set;
 
     .line 155
     .line 156
@@ -353,7 +353,7 @@
     move-result-object v0
 
     .line 158
-    invoke-virtual {p1}, Lcom/chess/assistant/MainActivity;->m()Ltk0;
+    invoke-virtual {p1}, Lcom/chess/assistant/MainActivity;->r()Lfl0;
 
     .line 159
     .line 160
@@ -361,7 +361,7 @@
     move-result-object v1
 
     .line 162
-    invoke-virtual {p1, v1}, Lcom/chess/assistant/MainActivity;->h2(Ltk0;)Ljava/util/List;
+    invoke-virtual {p1, v1}, Lcom/chess/assistant/MainActivity;->i1(Lfl0;)Ljava/util/List;
 
     .line 163
     .line 164
@@ -369,7 +369,7 @@
     move-result-object v1
 
     .line 166
-    invoke-static {v1}, Lny;->U(Ljava/lang/Iterable;)Ljava/util/Set;
+    invoke-static {v1}, Lty;->O(Ljava/lang/Iterable;)Ljava/util/Set;
 
     .line 167
     .line 168
@@ -377,7 +377,7 @@
     move-result-object v1
 
     .line 170
-    invoke-static {v0, v1}, Lbu1;->e1(Ljava/util/Set;Ljava/lang/Iterable;)Ljava/util/Set;
+    invoke-static {v0, v1}, Lsv1;->d2(Ljava/util/Set;Ljava/lang/Iterable;)Ljava/util/Set;
 
     .line 171
     .line 172
@@ -385,23 +385,23 @@
     move-result-object v0
 
     .line 174
-    invoke-virtual {p1, v0}, Lcom/chess/assistant/MainActivity;->y(Ljava/util/Set;)V
+    invoke-virtual {p1, v0}, Lcom/chess/assistant/MainActivity;->E(Ljava/util/Set;)V
 
     .line 175
     .line 176
     .line 177
-    iget-object p1, p0, Loo0;->e:Landroid/widget/FrameLayout;
+    iget-object p1, p0, Lbp0;->e:Landroid/widget/FrameLayout;
 
     .line 178
     .line 179
-    new-instance v0, Ljo0;
+    new-instance v0, Lwo0;
 
     .line 180
     .line 181
     const/4 v1, 0x4
 
     .line 182
-    invoke-direct {v0, p0, v1}, Ljo0;-><init>(Loo0;B)V
+    invoke-direct {v0, p0, v1}, Lwo0;-><init>(Lbp0;B)V
 
     .line 183
     .line 184
@@ -419,11 +419,11 @@
 
     .line 190
     .line 191
-    iget-object p0, p0, Lu2;->h:Luj0;
+    iget-object p0, p0, Lu2;->h:Lgk0;
 
     .line 192
     .line 193
-    invoke-interface {p0}, Luj0;->a()Ljava/lang/Object;
+    invoke-interface {p0}, Lgk0;->a()Ljava/lang/Object;
 
     .line 194
     .line 195

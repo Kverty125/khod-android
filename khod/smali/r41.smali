@@ -1,725 +1,723 @@
-.class public final Lr41;
+.class public abstract Lr41;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# instance fields
-.field public final a:Ljava/lang/String;
+# static fields
+.field public static final a:Ljava/util/List;
 
-.field public final b:Ljava/util/Map;
-
-.field public final c:Lub0;
-
-.field public final d:J
-
-.field public final e:Ljava/util/Map;
-
-.field public final f:J
-
-.field public final g:Z
+.field public static final b:Ljava/util/Map;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Ljava/util/Map;Lub0;JLjava/util/LinkedHashMap;JZI)V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 12
 
     .line 1
-    and-int/lit8 v0, p10, 0x4
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    const/4 p3, 0x0
-
-    .line 6
-    :cond_0
-    and-int/lit8 v0, p10, 0x8
-
-    .line 7
-    .line 8
-    if-eqz v0, :cond_1
-
-    .line 9
-    .line 10
-    const-wide/16 p4, 0x0
-
-    .line 11
-    .line 12
-    :cond_1
-    and-int/lit8 v0, p10, 0x10
-
-    .line 13
-    .line 14
-    if-eqz v0, :cond_2
-
-    .line 15
-    .line 16
-    sget-object p6, Lab0;->c:Lab0;
-
-    .line 17
-    .line 18
-    :cond_2
-    and-int/lit8 p10, p10, 0x40
-
-    .line 19
-    .line 20
-    if-eqz p10, :cond_3
-
-    .line 21
-    .line 22
-    const/4 p9, 0x0
-
-    .line 23
-    :cond_3
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 24
-    .line 25
-    .line 26
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 27
-    .line 28
-    .line 29
-    iput-object p1, p0, Lr41;->a:Ljava/lang/String;
-
-    .line 30
-    .line 31
-    iput-object p2, p0, Lr41;->b:Ljava/util/Map;
-
-    .line 32
-    .line 33
-    iput-object p3, p0, Lr41;->c:Lub0;
-
-    .line 34
-    .line 35
-    iput-wide p4, p0, Lr41;->d:J
-
-    .line 36
-    .line 37
-    iput-object p6, p0, Lr41;->e:Ljava/util/Map;
-
-    .line 38
-    .line 39
-    iput-wide p7, p0, Lr41;->f:J
-
-    .line 40
-    .line 41
-    iput-boolean p9, p0, Lr41;->g:Z
-
-    .line 42
-    .line 43
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a()Ljava/util/LinkedHashMap;
-    .locals 4
-
-    .line 1
-    new-instance v0, Ljava/util/LinkedHashMap;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object p0, p0, Lr41;->b:Ljava/util/Map;
-
-    .line 7
-    .line 8
-    invoke-interface {p0}, Ljava/util/Map;->entrySet()Ljava/util/Set;
-
-    .line 9
-    .line 10
-    .line 11
-    move-result-object p0
-
-    .line 12
-    invoke-interface {p0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
-
-    .line 13
-    .line 14
-    .line 15
-    move-result-object p0
-
-    .line 16
-    :cond_0
-    :goto_0
-    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 17
-    .line 18
-    .line 19
-    move-result v1
-
-    .line 20
-    if-eqz v1, :cond_3
-
-    .line 21
-    .line 22
-    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    .line 23
-    .line 24
-    .line 25
-    move-result-object v1
-
-    .line 26
-    check-cast v1, Ljava/util/Map$Entry;
-
-    .line 27
-    .line 28
-    invoke-interface {v1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
-
-    .line 29
-    .line 30
-    .line 31
-    move-result-object v2
-
-    .line 32
-    check-cast v2, Ljava/lang/String;
-
-    .line 33
-    .line 34
-    invoke-interface {v1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
-
-    .line 35
-    .line 36
-    .line 37
-    move-result-object v1
-
-    .line 38
-    check-cast v1, Lib0;
-
-    .line 39
-    .line 40
-    iget-object v1, v1, Lib0;->a:Ljava/lang/String;
-
-    .line 41
-    .line 42
-    if-eqz v1, :cond_1
-
-    .line 43
-    .line 44
-    invoke-static {v1}, Lmy1;->M(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
-
-    .line 45
-    .line 46
-    .line 47
-    move-result-object v1
-
-    .line 48
-    invoke-virtual {v1}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
-    .line 49
-    .line 50
-    .line 51
-    move-result-object v1
-
-    .line 52
-    goto :goto_1
-
-    .line 53
-    :cond_1
-    const/4 v1, 0x0
-
-    .line 54
-    :goto_1
-    if-nez v1, :cond_2
-
-    .line 55
-    .line 56
-    const-string v1, ""
-
-    .line 57
-    .line 58
-    :cond_2
-    invoke-virtual {v1}, Ljava/lang/String;->length()I
-
-    .line 59
-    .line 60
-    .line 61
-    move-result v3
-
-    .line 62
-    if-lez v3, :cond_0
-
-    .line 63
-    .line 64
-    const-string v3, "(none)"
-
-    .line 65
-    .line 66
-    invoke-virtual {v1, v3}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    .line 67
-    .line 68
-    .line 69
-    move-result v3
-
-    .line 70
-    if-nez v3, :cond_0
-
-    .line 71
-    .line 72
-    invoke-interface {v0, v2, v1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 73
-    .line 74
-    .line 75
-    goto :goto_0
-
-    .line 76
-    :cond_3
-    return-object v0
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 4
-
-    .line 1
-    if-eq p0, p1, :cond_1
-
-    .line 2
-    .line 3
-    instance-of v0, p1, Lr41;
-
-    .line 4
-    .line 5
-    if-eqz v0, :cond_0
-
-    .line 6
-    .line 7
-    check-cast p1, Lr41;
-
-    .line 8
-    .line 9
-    iget-object v0, p0, Lr41;->a:Ljava/lang/String;
-
-    .line 10
-    .line 11
-    iget-object v1, p1, Lr41;->a:Ljava/lang/String;
-
-    .line 12
-    .line 13
-    invoke-static {v0, v1}, Ljq0;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 14
-    .line 15
-    .line 16
-    move-result v0
-
-    .line 17
-    if-eqz v0, :cond_0
-
-    .line 18
-    .line 19
-    iget-object v0, p0, Lr41;->b:Ljava/util/Map;
-
-    .line 20
-    .line 21
-    iget-object v1, p1, Lr41;->b:Ljava/util/Map;
-
-    .line 22
-    .line 23
-    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    .line 24
-    .line 25
-    .line 26
-    move-result v0
-
-    .line 27
-    if-eqz v0, :cond_0
-
-    .line 28
-    .line 29
-    iget-object v0, p0, Lr41;->c:Lub0;
-
-    .line 30
-    .line 31
-    iget-object v1, p1, Lr41;->c:Lub0;
-
-    .line 32
-    .line 33
-    invoke-static {v0, v1}, Ljq0;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 34
-    .line 35
-    .line 36
-    move-result v0
-
-    .line 37
-    if-eqz v0, :cond_0
-
-    .line 38
-    .line 39
-    iget-wide v0, p0, Lr41;->d:J
-
-    .line 40
-    .line 41
-    iget-wide v2, p1, Lr41;->d:J
-
-    .line 42
-    .line 43
-    cmp-long v0, v0, v2
-
-    .line 44
-    .line 45
-    if-nez v0, :cond_0
-
-    .line 46
-    .line 47
-    iget-object v0, p0, Lr41;->e:Ljava/util/Map;
-
-    .line 48
-    .line 49
-    iget-object v1, p1, Lr41;->e:Ljava/util/Map;
-
-    .line 50
-    .line 51
-    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    .line 52
-    .line 53
-    .line 54
-    move-result v0
-
-    .line 55
-    if-eqz v0, :cond_0
-
-    .line 56
-    .line 57
-    iget-wide v0, p0, Lr41;->f:J
-
-    .line 58
-    .line 59
-    iget-wide v2, p1, Lr41;->f:J
-
-    .line 60
-    .line 61
-    cmp-long v0, v0, v2
-
-    .line 62
-    .line 63
-    if-nez v0, :cond_0
-
-    .line 64
-    .line 65
-    iget-boolean p0, p0, Lr41;->g:Z
-
-    .line 66
-    .line 67
-    iget-boolean p1, p1, Lr41;->g:Z
-
-    .line 68
-    .line 69
-    if-eq p0, p1, :cond_1
-
-    .line 70
-    .line 71
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 72
-    return p0
-
-    .line 73
-    :cond_1
-    const/4 p0, 0x1
-
-    .line 74
-    return p0
-.end method
-
-.method public final hashCode()I
-    .locals 5
-
-    .line 1
-    iget-object v0, p0, Lr41;->a:Ljava/lang/String;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    const/16 v1, 0x1f
-
-    .line 8
-    .line 9
-    mul-int/2addr v0, v1
-
-    .line 10
-    iget-object v2, p0, Lr41;->b:Ljava/util/Map;
-
-    .line 11
-    .line 12
-    invoke-virtual {v2}, Ljava/lang/Object;->hashCode()I
-
-    .line 13
-    .line 14
-    .line 15
-    move-result v2
-
-    .line 16
-    add-int/2addr v2, v0
-
-    .line 17
-    mul-int/2addr v2, v1
-
-    .line 18
-    iget-object v0, p0, Lr41;->c:Lub0;
-
-    .line 19
-    .line 20
-    if-nez v0, :cond_0
-
-    .line 21
-    .line 22
     const/4 v0, 0x0
 
-    .line 23
-    goto :goto_0
-
-    .line 24
-    :cond_0
-    invoke-virtual {v0}, Lub0;->hashCode()I
-
-    .line 25
-    .line 26
-    .line 27
-    move-result v0
-
-    .line 28
-    :goto_0
-    add-int/2addr v2, v0
-
-    .line 29
-    mul-int/2addr v2, v1
-
-    .line 30
-    iget-wide v3, p0, Lr41;->d:J
-
-    .line 31
-    .line 32
-    invoke-static {v3, v4, v2, v1}, Lin0;->h(JII)I
-
-    .line 33
-    .line 34
-    .line 35
-    move-result v0
-
-    .line 36
-    iget-object v2, p0, Lr41;->e:Ljava/util/Map;
-
-    .line 37
-    .line 38
-    invoke-virtual {v2}, Ljava/lang/Object;->hashCode()I
-
-    .line 39
-    .line 40
-    .line 41
-    move-result v2
-
-    .line 42
-    add-int/2addr v2, v0
-
-    .line 43
-    mul-int/2addr v2, v1
-
-    .line 44
-    iget-wide v3, p0, Lr41;->f:J
-
-    .line 45
-    .line 46
-    invoke-static {v3, v4, v2, v1}, Lin0;->h(JII)I
-
-    .line 47
-    .line 48
-    .line 49
-    move-result v0
-
-    .line 50
-    iget-boolean p0, p0, Lr41;->g:Z
-
-    .line 51
-    .line 52
-    invoke-static {p0}, Ljava/lang/Boolean;->hashCode(Z)I
-
-    .line 53
-    .line 54
-    .line 55
-    move-result p0
-
-    .line 56
-    add-int/2addr p0, v0
-
-    .line 57
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 3
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
     .line 2
-    .line 3
-    const-string v1, "MultiStyleAnalysis(principal="
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
+    .line 3
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    move-result-object v0
 
     .line 6
-    .line 7
-    .line 8
-    iget-object v1, p0, Lr41;->a:Ljava/lang/String;
+    const/4 v1, 0x1
 
+    .line 7
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 8
     .line 9
     .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object v1
 
     .line 11
-    .line 12
-    .line 13
-    const-string v1, ", byStyle="
+    const/4 v2, 0x4
 
+    .line 12
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 13
     .line 14
     .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object v2
 
     .line 16
-    .line 17
-    .line 18
-    iget-object v1, p0, Lr41;->b:Ljava/util/Map;
+    const/4 v3, 0x3
 
+    .line 17
+    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 18
     .line 19
     .line 20
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    move-result-object v3
 
     .line 21
-    .line 22
-    .line 23
-    const-string v1, ", bestLine="
+    const/4 v4, 0x2
 
+    .line 22
+    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 23
     .line 24
     .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object v4
 
     .line 26
+    filled-new-array {v0, v1, v2, v3, v4}, [Ljava/lang/Integer;
+
     .line 27
     .line 28
-    iget-object v1, p0, Lr41;->c:Lub0;
-
     .line 29
+    move-result-object v5
+
     .line 30
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-static {v5}, Luy;->h3([Ljava/lang/Object;)Ljava/util/List;
 
     .line 31
     .line 32
     .line 33
-    const-string v1, ", mainSearchMs="
+    move-result-object v5
 
     .line 34
-    .line 35
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    sput-object v5, Lr41;->a:Ljava/util/List;
 
+    .line 35
     .line 36
+    const-string v10, "good"
+
     .line 37
     .line 38
-    iget-wide v1, p0, Lr41;->d:J
+    const-string v11, "book"
 
     .line 39
     .line 40
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    const-string v6, "best"
 
     .line 41
     .line 42
+    const-string v7, "great"
+
     .line 43
-    const-string v1, ", stepMs="
-
     .line 44
-    .line 45
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const-string v8, "brilliant"
 
+    .line 45
     .line 46
+    const-string v9, "excellent"
+
     .line 47
     .line 48
-    iget-object v1, p0, Lr41;->e:Ljava/util/Map;
+    filled-new-array/range {v6 .. v11}, [Ljava/lang/String;
 
     .line 49
     .line 50
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
     .line 51
-    .line 52
-    .line 53
-    const-string v1, ", totalMs="
+    move-result-object v5
 
+    .line 52
+    invoke-static {v5}, Luy;->h3([Ljava/lang/Object;)Ljava/util/List;
+
+    .line 53
     .line 54
     .line 55
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object v5
 
     .line 56
+    new-instance v6, Lyg1;
+
     .line 57
     .line 58
-    iget-wide v1, p0, Lr41;->f:J
+    invoke-direct {v6, v0, v5}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 59
     .line 60
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
     .line 61
+    const-string v0, "inaccuracy"
+
     .line 62
     .line 63
-    const-string v1, ", yielded="
+    invoke-static {v0}, Lr40;->b3(Ljava/lang/Object;)Ljava/util/List;
 
     .line 64
     .line 65
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 66
+    move-result-object v0
+
     .line 67
+    new-instance v5, Lyg1;
+
     .line 68
-    iget-boolean p0, p0, Lr41;->g:Z
-
     .line 69
-    .line 70
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+    invoke-direct {v5, v1, v0}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
+    .line 70
     .line 71
     .line 72
+    const-string v0, "missed"
+
     .line 73
-    const-string p0, ")"
-
     .line 74
-    .line 75
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0}, Lr40;->b3(Ljava/lang/Object;)Ljava/util/List;
 
+    .line 75
     .line 76
     .line 77
+    move-result-object v0
+
     .line 78
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    new-instance v1, Lyg1;
 
     .line 79
     .line 80
+    invoke-direct {v1, v2, v0}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
     .line 81
+    .line 82
+    .line 83
+    const-string v0, "mistake"
+
+    .line 84
+    .line 85
+    invoke-static {v0}, Lr40;->b3(Ljava/lang/Object;)Ljava/util/List;
+
+    .line 86
+    .line 87
+    .line 88
+    move-result-object v0
+
+    .line 89
+    new-instance v2, Lyg1;
+
+    .line 90
+    .line 91
+    invoke-direct {v2, v3, v0}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    .line 92
+    .line 93
+    .line 94
+    const-string v0, "blunder"
+
+    .line 95
+    .line 96
+    invoke-static {v0}, Lr40;->b3(Ljava/lang/Object;)Ljava/util/List;
+
+    .line 97
+    .line 98
+    .line 99
+    move-result-object v0
+
+    .line 100
+    new-instance v3, Lyg1;
+
+    .line 101
+    .line 102
+    invoke-direct {v3, v4, v0}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    .line 103
+    .line 104
+    .line 105
+    filled-new-array {v6, v5, v1, v2, v3}, [Lyg1;
+
+    .line 106
+    .line 107
+    .line 108
+    move-result-object v0
+
+    .line 109
+    invoke-static {v0}, Lx01;->h1([Lyg1;)Ljava/util/Map;
+
+    .line 110
+    .line 111
+    .line 112
+    move-result-object v0
+
+    .line 113
+    sput-object v0, Lr41;->b:Ljava/util/Map;
+
+    .line 114
+    .line 115
+    return-void
+.end method
+
+.method public static a(Ljava/util/ArrayList;)I
+    .locals 8
+
+    .line 1
+    invoke-virtual {p0}, Ljava/util/ArrayList;->isEmpty()Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    if-nez v0, :cond_a
+
+    .line 6
+    .line 7
+    invoke-virtual {p0}, Ljava/util/ArrayList;->isEmpty()Z
+
+    .line 8
+    .line 9
+    .line 10
+    move-result v0
+
+    .line 11
+    const/4 v1, 0x0
+
+    .line 12
+    sget-object v2, Lr41;->a:Ljava/util/List;
+
+    .line 13
+    .line 14
+    if-nez v0, :cond_1
+
+    .line 15
+    .line 16
+    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
+
+    .line 17
+    .line 18
+    .line 19
+    move-result v0
+
+    .line 20
+    move v3, v1
+
+    .line 21
+    :cond_0
+    if-ge v3, v0, :cond_1
+
+    .line 22
+    .line 23
+    invoke-virtual {p0, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object v4
+
+    .line 27
+    add-int/lit8 v3, v3, 0x1
+
+    .line 28
+    .line 29
+    check-cast v4, Ljava/lang/Number;
+
+    .line 30
+    .line 31
+    invoke-virtual {v4}, Ljava/lang/Number;->intValue()I
+
+    .line 32
+    .line 33
+    .line 34
+    move-result v4
+
+    .line 35
+    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 36
+    .line 37
+    .line 38
+    move-result-object v4
+
+    .line 39
+    invoke-interface {v2, v4}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+
+    .line 40
+    .line 41
+    .line 42
+    move-result v4
+
+    .line 43
+    if-nez v4, :cond_0
+
+    .line 44
+    .line 45
+    goto/16 :goto_2
+
+    .line 46
+    .line 47
+    :cond_1
+    invoke-static {p0}, Lty;->O(Ljava/lang/Iterable;)Ljava/util/Set;
+
+    .line 48
+    .line 49
+    .line 50
     move-result-object p0
 
+    .line 51
+    invoke-interface {p0}, Ljava/util/Set;->size()I
+
+    .line 52
+    .line 53
+    .line 54
+    move-result v0
+
+    .line 55
+    const/4 v3, 0x1
+
+    .line 56
+    if-ne v0, v3, :cond_2
+
+    .line 57
+    .line 58
+    invoke-static {p0}, Lty;->w(Ljava/lang/Iterable;)Ljava/lang/Object;
+
+    .line 59
+    .line 60
+    .line 61
+    move-result-object p0
+
+    .line 62
+    check-cast p0, Ljava/lang/Number;
+
+    .line 63
+    .line 64
+    invoke-virtual {p0}, Ljava/lang/Number;->intValue()I
+
+    .line 65
+    .line 66
+    .line 67
+    move-result p0
+
+    .line 68
+    return p0
+
+    .line 69
+    :cond_2
+    sget-object v0, Le60;->h:Lhd0;
+
+    .line 70
+    .line 71
+    if-eqz v0, :cond_3
+
+    .line 72
+    .line 73
+    invoke-virtual {v0}, Lyy;->isEmpty()Z
+
+    .line 74
+    .line 75
+    .line 76
+    move-result v4
+
+    .line 77
+    if-nez v4, :cond_5
+
+    .line 78
+    .line 79
+    :cond_3
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 80
+    .line 81
     .line 82
-    return-object p0
+    new-instance v4, Lvv;
+
+    .line 83
+    .line 84
+    invoke-direct {v4, v0, v1}, Lvv;-><init>(Ljava/lang/Object;B)V
+
+    .line 85
+    .line 86
+    .line 87
+    :goto_0
+    invoke-virtual {v4}, Lvv;->hasNext()Z
+
+    .line 88
+    .line 89
+    .line 90
+    move-result v0
+
+    .line 91
+    if-eqz v0, :cond_5
+
+    .line 92
+    .line 93
+    invoke-virtual {v4}, Lvv;->next()Ljava/lang/Object;
+
+    .line 94
+    .line 95
+    .line 96
+    move-result-object v0
+
+    .line 97
+    check-cast v0, Le60;
+
+    .line 98
+    .line 99
+    new-instance v5, Ljava/util/ArrayList;
+
+    .line 100
+    .line 101
+    const/16 v6, 0xa
+
+    .line 102
+    .line 103
+    invoke-static {p0, v6}, Lvy;->j1(Ljava/lang/Iterable;I)I
+
+    .line 104
+    .line 105
+    .line 106
+    move-result v6
+
+    .line 107
+    invoke-direct {v5, v6}, Ljava/util/ArrayList;-><init>(I)V
+
+    .line 108
+    .line 109
+    .line 110
+    invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    .line 111
+    .line 112
+    .line 113
+    move-result-object v6
+
+    .line 114
+    :goto_1
+    invoke-interface {v6}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 115
+    .line 116
+    .line 117
+    move-result v7
+
+    .line 118
+    if-eqz v7, :cond_4
+
+    .line 119
+    .line 120
+    invoke-interface {v6}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 121
+    .line 122
+    .line 123
+    move-result-object v7
+
+    .line 124
+    check-cast v7, Ljava/lang/Number;
+
+    .line 125
+    .line 126
+    invoke-virtual {v7}, Ljava/lang/Number;->intValue()I
+
+    .line 127
+    .line 128
+    .line 129
+    move-result v7
+
+    .line 130
+    invoke-virtual {v0, v7}, Le60;->a(I)Ld60;
+
+    .line 131
+    .line 132
+    .line 133
+    move-result-object v7
+
+    .line 134
+    invoke-virtual {v5, v7}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 135
+    .line 136
+    .line 137
+    goto :goto_1
+
+    .line 138
+    :cond_4
+    invoke-static {v5}, Lty;->O(Ljava/lang/Iterable;)Ljava/util/Set;
+
+    .line 139
+    .line 140
+    .line 141
+    move-result-object v0
+
+    .line 142
+    invoke-interface {v0}, Ljava/util/Set;->size()I
+
+    .line 143
+    .line 144
+    .line 145
+    move-result v0
+
+    .line 146
+    if-ne v0, v3, :cond_a
+
+    .line 147
+    .line 148
+    goto :goto_0
+
+    .line 149
+    :cond_5
+    invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    .line 150
+    .line 151
+    .line 152
+    move-result-object p0
+
+    .line 153
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 154
+    .line 155
+    .line 156
+    move-result v0
+
+    .line 157
+    if-eqz v0, :cond_9
+
+    .line 158
+    .line 159
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 160
+    .line 161
+    .line 162
+    move-result-object v0
+
+    .line 163
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 164
+    .line 165
+    .line 166
+    move-result v1
+
+    .line 167
+    if-eqz v1, :cond_8
+
+    .line 168
+    .line 169
+    move-object v1, v0
+
+    .line 170
+    check-cast v1, Ljava/lang/Number;
+
+    .line 171
+    .line 172
+    invoke-virtual {v1}, Ljava/lang/Number;->intValue()I
+
+    .line 173
+    .line 174
+    .line 175
+    move-result v1
+
+    .line 176
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 177
+    .line 178
+    .line 179
+    move-result-object v1
+
+    .line 180
+    invoke-interface {v2, v1}, Ljava/util/List;->indexOf(Ljava/lang/Object;)I
+
+    .line 181
+    .line 182
+    .line 183
+    move-result v1
+
+    .line 184
+    :cond_6
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 185
+    .line 186
+    .line 187
+    move-result-object v3
+
+    .line 188
+    move-object v4, v3
+
+    .line 189
+    check-cast v4, Ljava/lang/Number;
+
+    .line 190
+    .line 191
+    invoke-virtual {v4}, Ljava/lang/Number;->intValue()I
+
+    .line 192
+    .line 193
+    .line 194
+    move-result v4
+
+    .line 195
+    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 196
+    .line 197
+    .line 198
+    move-result-object v4
+
+    .line 199
+    invoke-interface {v2, v4}, Ljava/util/List;->indexOf(Ljava/lang/Object;)I
+
+    .line 200
+    .line 201
+    .line 202
+    move-result v4
+
+    .line 203
+    if-ge v1, v4, :cond_7
+
+    .line 204
+    .line 205
+    move-object v0, v3
+
+    .line 206
+    move v1, v4
+
+    .line 207
+    :cond_7
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 208
+    .line 209
+    .line 210
+    move-result v3
+
+    .line 211
+    if-nez v3, :cond_6
+
+    .line 212
+    .line 213
+    :cond_8
+    check-cast v0, Ljava/lang/Number;
+
+    .line 214
+    .line 215
+    invoke-virtual {v0}, Ljava/lang/Number;->intValue()I
+
+    .line 216
+    .line 217
+    .line 218
+    move-result p0
+
+    .line 219
+    return p0
+
+    .line 220
+    :cond_9
+    invoke-static {}, Lm40;->kk()V
+
+    .line 221
+    .line 222
+    .line 223
+    return v1
+
+    .line 224
+    :cond_a
+    :goto_2
+    const/4 p0, -0x1
+
+    .line 225
+    return p0
 .end method

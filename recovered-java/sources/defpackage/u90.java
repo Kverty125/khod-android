@@ -1,32 +1,34 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import android.content.Context;
+import android.util.AttributeSet;
+import android.widget.EdgeEffect;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class u90 {
-    public final int a;
-    public final int b;
-
-    public u90(int i, int i2) {
-        this.a = i;
-        this.b = i2;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+public abstract class u90 {
+    public static EdgeEffect a(Context context, AttributeSet attributeSet) {
+        try {
+            return new EdgeEffect(context, attributeSet);
+        } catch (Throwable unused) {
+            return new EdgeEffect(context);
         }
-        if (!(obj instanceof u90)) {
-            return false;
+    }
+
+    public static float b(EdgeEffect edgeEffect) {
+        try {
+            return edgeEffect.getDistance();
+        } catch (Throwable unused) {
+            return 0.0f;
         }
-        u90 u90Var = (u90) obj;
-        return this.a == u90Var.a && this.b == u90Var.b;
     }
 
-    public final int hashCode() {
-        return Integer.hashCode(this.b) + (Integer.hashCode(this.a) * 31);
-    }
-
-    public final String toString() {
-        return in0.oo("Point(x=", this.a, ", y=", this.b, ")");
+    public static float c(EdgeEffect edgeEffect, float f, float f2) {
+        try {
+            return edgeEffect.onPullDistance(f, f2);
+        } catch (Throwable unused) {
+            edgeEffect.onPull(f, f2);
+            return 0.0f;
+        }
     }
 }

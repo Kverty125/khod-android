@@ -1,106 +1,139 @@
-.class public final Lbw1;
-.super Landroid/view/ViewOutlineProvider;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final synthetic Lbw1;
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Lgk0;
 
 
 # instance fields
-.field public final synthetic a:Ldw1;
+.field public final synthetic c:B
+
+.field public final synthetic d:Ljw1;
+
+.field public final synthetic e:Lmo1;
 
 
 # direct methods
-.method public constructor <init>(Ldw1;)V
+.method public synthetic constructor <init>(Ljw1;Lmo1;B)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lbw1;->a:Ldw1;
+    iput-byte p3, p0, Lbw1;->c:B
 
     .line 2
     .line 3
-    invoke-direct {p0}, Landroid/view/ViewOutlineProvider;-><init>()V
+    iput-object p1, p0, Lbw1;->d:Ljw1;
 
     .line 4
     .line 5
+    iput-object p2, p0, Lbw1;->e:Lmo1;
+
     .line 6
+    .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final getOutline(Landroid/view/View;Landroid/graphics/Outline;)V
-    .locals 6
+.method public final a()Ljava/lang/Object;
+    .locals 3
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-byte v0, p0, Lbw1;->c:B
 
     .line 2
     .line 3
-    .line 4
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    sget-object v1, Lzb2;->a:Lzb2;
 
+    .line 4
     .line 5
+    iget-object v2, p0, Lbw1;->e:Lmo1;
+
     .line 6
     .line 7
-    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
+    iget-object p0, p0, Lbw1;->d:Ljw1;
 
     .line 8
     .line 9
+    packed-switch v0, :pswitch_data_0
+
     .line 10
-    move-result v3
-
     .line 11
-    invoke-virtual {p1}, Landroid/view/View;->getHeight()I
-
     .line 12
+    iget-object v0, v2, Lmo1;->c:Landroid/widget/TextView;
+
     .line 13
     .line 14
-    move-result v4
+    invoke-static {p0}, Ljw1;->a(Ljw1;)Ljava/lang/String;
 
     .line 15
-    iget-object p0, p0, Lbw1;->a:Ldw1;
-
     .line 16
     .line 17
-    invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+    move-result-object p0
 
     .line 18
+    invoke-static {v0, p0}, Ljw1;->kk(Landroid/widget/TextView;Ljava/lang/CharSequence;)V
+
     .line 19
     .line 20
-    move-result-object p0
-
     .line 21
-    invoke-virtual {p0}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+    return-object v1
 
     .line 22
+    :pswitch_0
+    iget-object v0, v2, Lmo1;->c:Landroid/widget/TextView;
+
     .line 23
     .line 24
-    move-result-object p0
+    invoke-static {p0}, Ljw1;->f(Ljw1;)Ljava/lang/String;
 
     .line 25
-    iget p0, p0, Landroid/util/DisplayMetrics;->density:F
-
     .line 26
     .line 27
-    const/high16 p1, 0x41f00000    # 30.0f
+    move-result-object p0
 
     .line 28
-    .line 29
-    mul-float v5, p0, p1
+    invoke-static {v0, p0}, Ljw1;->kk(Landroid/widget/TextView;Ljava/lang/CharSequence;)V
 
+    .line 29
     .line 30
     .line 31
-    const/4 v1, 0x0
+    return-object v1
 
     .line 32
-    const/4 v2, 0x0
+    :pswitch_1
+    iget-object v0, v2, Lmo1;->c:Landroid/widget/TextView;
 
     .line 33
-    move-object v0, p2
-
     .line 34
-    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Outline;->setRoundRect(IIIIF)V
+    invoke-static {p0}, Ljw1;->b(Ljw1;)Ljava/lang/String;
 
     .line 35
     .line 36
     .line 37
-    return-void
+    move-result-object p0
+
+    .line 38
+    invoke-static {v0, p0}, Ljw1;->kk(Landroid/widget/TextView;Ljava/lang/CharSequence;)V
+
+    .line 39
+    .line 40
+    .line 41
+    return-object v1
+
+    .line 42
+    nop
+
+    .line 43
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

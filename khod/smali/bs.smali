@@ -1,225 +1,141 @@
 .class public final Lbs;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
-.implements Landroid/view/View$OnAttachStateChangeListener;
+.implements Lrk0;
 
 
 # instance fields
-.field public final synthetic c:Lio1;
+.field public final synthetic c:B
 
-.field public final synthetic d:Lmo1;
+.field public final synthetic d:Lph2;
 
-.field public final synthetic e:Lmo1;
-
-.field public final synthetic f:Ltr;
-
-.field public final synthetic g:Lmo1;
+.field public final synthetic e:Ljava/net/HttpURLConnection;
 
 
 # direct methods
-.method public constructor <init>(Lio1;Lmo1;Lmo1;Ltr;Lmo1;)V
+.method public synthetic constructor <init>(Lph2;Ljava/net/HttpURLConnection;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p3, p0, Lbs;->c:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lbs;->d:Lph2;
+
     .line 4
-    iput-object p1, p0, Lbs;->c:Lio1;
-
     .line 5
+    iput-object p2, p0, Lbs;->e:Ljava/net/HttpURLConnection;
+
     .line 6
-    iput-object p2, p0, Lbs;->d:Lmo1;
-
     .line 7
-    .line 8
-    iput-object p3, p0, Lbs;->e:Lmo1;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 8
     .line 9
     .line 10
-    iput-object p4, p0, Lbs;->f:Ltr;
-
-    .line 11
-    .line 12
-    iput-object p5, p0, Lbs;->g:Lmo1;
-
-    .line 13
-    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final onViewAttachedToWindow(Landroid/view/View;)V
-    .locals 4
+.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 3
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-byte v0, p0, Lbs;->c:B
 
     .line 2
     .line 3
+    sget-object v1, Lzb2;->a:Lzb2;
+
     .line 4
-    iget-object v0, p0, Lbs;->c:Lio1;
-
     .line 5
+    iget-object v2, p0, Lbs;->e:Ljava/net/HttpURLConnection;
+
     .line 6
-    iget-boolean v0, v0, Lio1;->c:Z
-
     .line 7
+    iget-object p0, p0, Lbs;->d:Lph2;
+
     .line 8
-    if-eqz v0, :cond_0
-
     .line 9
+    packed-switch v0, :pswitch_data_0
+
     .line 10
-    return-void
-
     .line 11
-    :cond_0
-    iget-object v0, p0, Lbs;->d:Lmo1;
-
     .line 12
+    check-cast p1, Ljava/lang/Throwable;
+
     .line 13
-    iget-object v1, p0, Lbs;->e:Lmo1;
-
     .line 14
+    iget-object p0, p0, Lph2;->f:Ljava/lang/Object;
+
     .line 15
-    iget-object p0, p0, Lbs;->f:Ltr;
-
     .line 16
-    .line 17
-    invoke-static {v0, v1, p0}, Lil;->b(Lmo1;Lmo1;Ltr;)V
+    check-cast p0, Ljava/util/concurrent/Executor;
 
+    .line 17
     .line 18
+    new-instance p1, Lzr;
+
     .line 19
     .line 20
-    invoke-virtual {p1}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
+    const/4 v0, 0x1
 
     .line 21
+    invoke-direct {p1, v2, v0}, Lzr;-><init>(Ljava/net/HttpURLConnection;B)V
+
     .line 22
     .line 23
-    move-result-object v2
-
     .line 24
-    iget-object v3, v1, Lmo1;->c:Ljava/lang/Object;
+    invoke-interface {p0, p1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
     .line 25
     .line 26
-    if-eqz v3, :cond_1
-
     .line 27
+    return-object v1
+
     .line 28
-    check-cast v3, Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;
+    :pswitch_0
+    check-cast p1, Ljava/lang/Throwable;
 
     .line 29
     .line 30
-    invoke-virtual {v2, v3}, Landroid/view/ViewTreeObserver;->addOnGlobalLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
+    iget-object p0, p0, Lph2;->f:Ljava/lang/Object;
 
     .line 31
     .line 32
-    .line 33
-    invoke-virtual {v2, p0}, Landroid/view/ViewTreeObserver;->addOnScrollChangedListener(Landroid/view/ViewTreeObserver$OnScrollChangedListener;)V
+    check-cast p0, Ljava/util/concurrent/Executor;
 
+    .line 33
     .line 34
+    new-instance p1, Lzr;
+
     .line 35
     .line 36
-    iput-object v2, v0, Lmo1;->c:Ljava/lang/Object;
+    const/4 v0, 0x0
 
     .line 37
-    .line 38
-    new-instance p0, Ly;
+    invoke-direct {p1, v2, v0}, Lzr;-><init>(Ljava/net/HttpURLConnection;B)V
 
+    .line 38
     .line 39
     .line 40
-    const/16 v0, 0x9
+    invoke-interface {p0, p1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
     .line 41
     .line 42
-    invoke-direct {p0, v1, v0}, Ly;-><init>(Ljava/lang/Object;B)V
-
     .line 43
+    return-object v1
+
     .line 44
+    nop
+
     .line 45
-    invoke-virtual {p1, p0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
-
-    .line 46
-    .line 47
-    .line 48
-    return-void
-
-    .line 49
-    :cond_1
-    const-string p0, "onChange"
-
-    .line 50
-    .line 51
-    invoke-static {p0}, Ljq0;->c3(Ljava/lang/String;)V
-
-    .line 52
-    .line 53
-    .line 54
-    const/4 p0, 0x0
-
-    .line 55
-    throw p0
-.end method
-
-.method public final onViewDetachedFromWindow(Landroid/view/View;)V
-    .locals 2
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p1, p0, Lbs;->g:Lmo1;
-
-    .line 5
-    .line 6
-    iget-object v0, p1, Lmo1;->c:Ljava/lang/Object;
-
-    .line 7
-    .line 8
-    check-cast v0, Lgr0;
-
-    .line 9
-    .line 10
-    const/4 v1, 0x0
-
-    .line 11
-    if-eqz v0, :cond_0
-
-    .line 12
-    .line 13
-    invoke-virtual {v0, v1}, Lgr0;->kk(Ljava/util/concurrent/CancellationException;)V
-
-    .line 14
-    .line 15
-    .line 16
-    :cond_0
-    iput-object v1, p1, Lmo1;->c:Ljava/lang/Object;
-
-    .line 17
-    .line 18
-    iget-object p1, p0, Lbs;->e:Lmo1;
-
-    .line 19
-    .line 20
-    iget-object v0, p0, Lbs;->f:Ltr;
-
-    .line 21
-    .line 22
-    iget-object p0, p0, Lbs;->d:Lmo1;
-
-    .line 23
-    .line 24
-    invoke-static {p0, p1, v0}, Lil;->b(Lmo1;Lmo1;Ltr;)V
-
-    .line 25
-    .line 26
-    .line 27
-    return-void
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

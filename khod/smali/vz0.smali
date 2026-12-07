@@ -1,205 +1,93 @@
 .class public final Lvz0;
-.super Ld0;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Lf32;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Lvk0;
 
 
 # instance fields
-.field public final synthetic d:B
+.field public final synthetic g:B
 
-.field public final e:Ljava/lang/Object;
-
-.field public final f:Ljava/lang/Object;
+.field public final synthetic h:Lcom/chess/assistant/MainActivity;
 
 
 # direct methods
-.method public constructor <init>(Lho1;)V
-    .locals 1
+.method public synthetic constructor <init>(Lcom/chess/assistant/MainActivity;Ls10;B)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x1
+    iput-byte p3, p0, Lvz0;->g:B
 
     .line 2
-    iput-byte v0, p0, Lvz0;->d:B
-
     .line 3
+    iput-object p1, p0, Lvz0;->h:Lcom/chess/assistant/MainActivity;
+
     .line 4
-    invoke-direct {p0}, Ld0;-><init>()V
-
     .line 5
-    .line 6
-    .line 7
-    new-instance v0, Ljava/util/WeakHashMap;
+    const/4 p1, 0x2
 
+    .line 6
+    invoke-direct {p0, p1, p2}, Lf32;-><init>(ILs10;)V
+
+    .line 7
     .line 8
     .line 9
-    invoke-direct {v0}, Ljava/util/WeakHashMap;-><init>()V
-
-    .line 10
-    .line 11
-    .line 12
-    iput-object v0, p0, Lvz0;->f:Ljava/lang/Object;
-
-    .line 13
-    .line 14
-    iput-object p1, p0, Lvz0;->e:Ljava/lang/Object;
-
-    .line 15
-    .line 16
-    return-void
-.end method
-
-.method public constructor <init>(Lmo1;Ljava/lang/String;)V
-    .locals 1
-
-    const/4 v0, 0x0
-
-    iput-byte v0, p0, Lvz0;->d:B
-
-    iput-object p1, p0, Lvz0;->e:Ljava/lang/Object;
-
-    iput-object p2, p0, Lvz0;->f:Ljava/lang/Object;
-
-    .line 17
-    invoke-direct {p0}, Ld0;-><init>()V
-
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)Z
-    .locals 1
+.method public final g(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
 
     .line 1
-    iget-byte v0, p0, Lvz0;->d:B
+    iget-byte v0, p0, Lvz0;->g:B
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    sget-object v1, Lzb2;->a:Lzb2;
 
     .line 4
     .line 5
-    .line 6
-    invoke-super {p0, p1, p2}, Ld0;->a(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)Z
+    check-cast p1, Lv20;
 
+    .line 6
     .line 7
+    check-cast p2, Ls10;
+
     .line 8
     .line 9
-    move-result p0
+    packed-switch v0, :pswitch_data_0
 
     .line 10
-    return p0
-
     .line 11
-    :pswitch_0
-    iget-object v0, p0, Lvz0;->f:Ljava/lang/Object;
-
     .line 12
-    .line 13
-    check-cast v0, Ljava/util/WeakHashMap;
+    invoke-virtual {p0, p2, p1}, Lvz0;->jj(Ls10;Ljava/lang/Object;)Ls10;
 
+    .line 13
     .line 14
     .line 15
-    invoke-virtual {v0, p1}, Ljava/util/WeakHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 16
-    .line 17
-    .line 18
-    move-result-object v0
-
-    .line 19
-    check-cast v0, Ld0;
-
-    .line 20
-    .line 21
-    if-eqz v0, :cond_0
-
-    .line 22
-    .line 23
-    invoke-virtual {v0, p1, p2}, Ld0;->a(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)Z
-
-    .line 24
-    .line 25
-    .line 26
-    move-result p0
-
-    .line 27
-    goto :goto_0
-
-    .line 28
-    :cond_0
-    iget-object p0, p0, Ld0;->a:Landroid/view/View$AccessibilityDelegate;
-
-    .line 29
-    .line 30
-    invoke-virtual {p0, p1, p2}, Landroid/view/View$AccessibilityDelegate;->dispatchPopulateAccessibilityEvent(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)Z
-
-    .line 31
-    .line 32
-    .line 33
-    move-result p0
-
-    .line 34
-    :goto_0
-    return p0
-
-    .line 35
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final b(Landroid/view/View;)Lag;
-    .locals 1
-
-    .line 1
-    iget-byte v0, p0, Lvz0;->d:B
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0, p1}, Ld0;->b(Landroid/view/View;)Lag;
-
-    .line 7
-    .line 8
-    .line 9
     move-result-object p0
 
-    .line 10
+    .line 16
+    check-cast p0, Lvz0;
+
+    .line 17
+    .line 18
+    invoke-virtual {p0, v1}, Lvz0;->kk(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object p0
+
+    .line 22
     return-object p0
 
-    .line 11
-    :pswitch_0
-    iget-object v0, p0, Lvz0;->f:Ljava/lang/Object;
-
-    .line 12
-    .line 13
-    check-cast v0, Ljava/util/WeakHashMap;
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, p1}, Ljava/util/WeakHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 16
-    .line 17
-    .line 18
-    move-result-object v0
-
-    .line 19
-    check-cast v0, Ld0;
-
-    .line 20
-    .line 21
-    if-eqz v0, :cond_0
-
-    .line 22
     .line 23
-    invoke-virtual {v0, p1}, Ld0;->b(Landroid/view/View;)Lag;
+    :pswitch_0
+    invoke-virtual {p0, p2, p1}, Lvz0;->jj(Ls10;Ljava/lang/Object;)Ls10;
 
     .line 24
     .line 25
@@ -207,751 +95,719 @@
     move-result-object p0
 
     .line 27
-    goto :goto_0
+    check-cast p0, Lvz0;
 
     .line 28
-    :cond_0
-    invoke-super {p0, p1}, Ld0;->b(Landroid/view/View;)Lag;
-
     .line 29
+    invoke-virtual {p0, v1}, Lvz0;->kk(Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 30
     .line 31
+    .line 32
     move-result-object p0
 
-    .line 32
-    :goto_0
+    .line 33
     return-object p0
 
-    .line 33
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final c(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)V
-    .locals 1
-
-    .line 1
-    iget-byte v0, p0, Lvz0;->d:B
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0, p1, p2}, Ld0;->c(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)V
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
-
-    .line 10
-    :pswitch_0
-    iget-object v0, p0, Lvz0;->f:Ljava/lang/Object;
-
-    .line 11
-    .line 12
-    check-cast v0, Ljava/util/WeakHashMap;
-
-    .line 13
-    .line 14
-    invoke-virtual {v0, p1}, Ljava/util/WeakHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 15
-    .line 16
-    .line 17
-    move-result-object v0
-
-    .line 18
-    check-cast v0, Ld0;
-
-    .line 19
-    .line 20
-    if-eqz v0, :cond_0
-
-    .line 21
-    .line 22
-    invoke-virtual {v0, p1, p2}, Ld0;->c(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)V
-
-    .line 23
-    .line 24
-    .line 25
-    goto :goto_0
-
-    .line 26
-    :cond_0
-    invoke-super {p0, p1, p2}, Ld0;->c(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)V
-
-    .line 27
-    .line 28
-    .line 29
-    :goto_0
-    return-void
-
-    .line 30
-    nop
-
-    .line 31
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final d(Landroid/view/View;Lf3;)V
-    .locals 4
-
-    .line 1
-    iget-byte v0, p0, Lvz0;->d:B
-
-    .line 2
-    .line 3
-    iget-object v1, p0, Lvz0;->f:Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    iget-object v2, p0, Lvz0;->e:Ljava/lang/Object;
-
-    .line 6
-    .line 7
-    iget-object p0, p0, Ld0;->a:Landroid/view/View$AccessibilityDelegate;
-
-    .line 8
-    .line 9
-    packed-switch v0, :pswitch_data_0
-
-    .line 10
-    .line 11
-    .line 12
-    iget-object v0, p2, Lf3;->a:Landroid/view/accessibility/AccessibilityNodeInfo;
-
-    .line 13
-    .line 14
-    check-cast v2, Lho1;
-
-    .line 15
-    .line 16
-    iget-object v3, v2, Lho1;->d:Lgo1;
-
-    .line 17
-    .line 18
-    iget-object v2, v2, Lho1;->d:Lgo1;
-
-    .line 19
-    .line 20
-    invoke-virtual {v3}, Lgo1;->b2()Z
-
-    .line 21
-    .line 22
-    .line 23
-    move-result v3
-
-    .line 24
-    if-nez v3, :cond_1
-
-    .line 25
-    .line 26
-    invoke-virtual {v2}, Lgo1;->getLayoutManager()Lsn1;
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-object v3
-
-    .line 30
-    if-eqz v3, :cond_1
-
-    .line 31
-    .line 32
-    invoke-virtual {v2}, Lgo1;->getLayoutManager()Lsn1;
-
-    .line 33
     .line 34
-    .line 35
-    move-result-object v2
+    :pswitch_1
+    invoke-virtual {p0, p2, p1}, Lvz0;->jj(Ls10;Ljava/lang/Object;)Ls10;
 
+    .line 35
     .line 36
-    invoke-virtual {v2, p1, p2}, Lsn1;->f1(Landroid/view/View;Lf3;)V
-
     .line 37
+    move-result-object p0
+
     .line 38
+    check-cast p0, Lvz0;
+
     .line 39
-    check-cast v1, Ljava/util/WeakHashMap;
-
     .line 40
-    .line 41
-    invoke-virtual {v1, p1}, Ljava/util/WeakHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p0, v1}, Lvz0;->kk(Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 41
     .line 42
     .line 43
+    move-result-object p0
+
     .line 44
-    move-result-object v1
+    return-object p0
 
     .line 45
-    check-cast v1, Ld0;
+    :pswitch_2
+    invoke-virtual {p0, p2, p1}, Lvz0;->jj(Ls10;Ljava/lang/Object;)Ls10;
 
     .line 46
     .line 47
-    if-eqz v1, :cond_0
-
     .line 48
+    move-result-object p0
+
     .line 49
-    invoke-virtual {v1, p1, p2}, Ld0;->d(Landroid/view/View;Lf3;)V
+    check-cast p0, Lvz0;
 
     .line 50
     .line 51
+    invoke-virtual {p0, v1}, Lvz0;->kk(Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 52
-    goto :goto_0
-
     .line 53
-    :cond_0
-    invoke-virtual {p0, p1, v0}, Landroid/view/View$AccessibilityDelegate;->onInitializeAccessibilityNodeInfo(Landroid/view/View;Landroid/view/accessibility/AccessibilityNodeInfo;)V
-
     .line 54
+    move-result-object p0
+
     .line 55
+    return-object p0
+
     .line 56
-    goto :goto_0
+    :pswitch_3
+    invoke-virtual {p0, p2, p1}, Lvz0;->jj(Ls10;Ljava/lang/Object;)Ls10;
 
     .line 57
-    :cond_1
-    invoke-virtual {p0, p1, v0}, Landroid/view/View$AccessibilityDelegate;->onInitializeAccessibilityNodeInfo(Landroid/view/View;Landroid/view/accessibility/AccessibilityNodeInfo;)V
-
     .line 58
     .line 59
+    move-result-object p0
+
     .line 60
-    :goto_0
-    return-void
+    check-cast p0, Lvz0;
 
     .line 61
-    :pswitch_0
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 62
+    invoke-virtual {p0, v1}, Lvz0;->kk(Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 63
     .line 64
-    iget-object p2, p2, Lf3;->a:Landroid/view/accessibility/AccessibilityNodeInfo;
-
     .line 65
+    move-result-object p0
+
     .line 66
-    invoke-virtual {p0, p1, p2}, Landroid/view/View$AccessibilityDelegate;->onInitializeAccessibilityNodeInfo(Landroid/view/View;Landroid/view/accessibility/AccessibilityNodeInfo;)V
+    return-object p0
 
     .line 67
+    :pswitch_4
+    invoke-virtual {p0, p2, p1}, Lvz0;->jj(Ls10;Ljava/lang/Object;)Ls10;
+
     .line 68
     .line 69
-    const/4 p0, 0x1
-
     .line 70
-    invoke-virtual {p2, p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->setCheckable(Z)V
+    move-result-object p0
 
     .line 71
+    check-cast p0, Lvz0;
+
     .line 72
     .line 73
-    check-cast v2, Lmo1;
+    invoke-virtual {p0, v1}, Lvz0;->kk(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 74
     .line 75
-    iget-object p0, v2, Lmo1;->c:Ljava/lang/Object;
-
     .line 76
+    move-result-object p0
+
     .line 77
-    check-cast p0, Ljava/util/List;
+    return-object p0
 
     .line 78
-    .line 79
-    check-cast v1, Ljava/lang/String;
+    :pswitch_5
+    invoke-virtual {p0, p2, p1}, Lvz0;->jj(Ls10;Ljava/lang/Object;)Ls10;
 
+    .line 79
     .line 80
     .line 81
-    invoke-interface {p0, v1}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+    move-result-object p0
 
     .line 82
+    check-cast p0, Lvz0;
+
     .line 83
     .line 84
-    move-result p0
+    invoke-virtual {p0, v1}, Lvz0;->kk(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 85
-    invoke-virtual {p2, p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->setChecked(Z)V
-
     .line 86
     .line 87
+    move-result-object p0
+
     .line 88
-    return-void
+    return-object p0
 
     .line 89
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method
 
-.method public final e(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)V
+.method public final jj(Ls10;Ljava/lang/Object;)Ls10;
     .locals 1
 
     .line 1
-    iget-byte v0, p0, Lvz0;->d:B
+    iget-byte p2, p0, Lvz0;->g:B
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    iget-object p0, p0, Lvz0;->h:Lcom/chess/assistant/MainActivity;
 
     .line 4
     .line 5
-    .line 6
-    invoke-super {p0, p1, p2}, Ld0;->e(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)V
+    packed-switch p2, :pswitch_data_0
 
+    .line 6
     .line 7
     .line 8
-    .line 9
-    return-void
+    new-instance p2, Lvz0;
 
+    .line 9
     .line 10
-    :pswitch_0
-    iget-object v0, p0, Lvz0;->f:Ljava/lang/Object;
+    const/4 v0, 0x6
 
     .line 11
-    .line 12
-    check-cast v0, Ljava/util/WeakHashMap;
-
-    .line 13
-    .line 14
-    invoke-virtual {v0, p1}, Ljava/util/WeakHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 15
-    .line 16
-    .line 17
-    move-result-object v0
-
-    .line 18
-    check-cast v0, Ld0;
-
-    .line 19
-    .line 20
-    if-eqz v0, :cond_0
-
-    .line 21
-    .line 22
-    invoke-virtual {v0, p1, p2}, Ld0;->e(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)V
-
-    .line 23
-    .line 24
-    .line 25
-    goto :goto_0
-
-    .line 26
-    :cond_0
-    invoke-super {p0, p1, p2}, Ld0;->e(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)V
-
-    .line 27
-    .line 28
-    .line 29
-    :goto_0
-    return-void
-
-    .line 30
-    nop
-
-    .line 31
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final f(Landroid/view/ViewGroup;Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)Z
-    .locals 1
-
-    .line 1
-    iget-byte v0, p0, Lvz0;->d:B
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0, p1, p2, p3}, Ld0;->f(Landroid/view/ViewGroup;Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)Z
-
-    .line 7
-    .line 8
-    .line 9
-    move-result p0
-
-    .line 10
-    return p0
-
-    .line 11
-    :pswitch_0
-    iget-object v0, p0, Lvz0;->f:Ljava/lang/Object;
+    invoke-direct {p2, p0, p1, v0}, Lvz0;-><init>(Lcom/chess/assistant/MainActivity;Ls10;B)V
 
     .line 12
     .line 13
-    check-cast v0, Ljava/util/WeakHashMap;
-
     .line 14
+    return-object p2
+
     .line 15
-    invoke-virtual {v0, p1}, Ljava/util/WeakHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 16
-    .line 17
-    .line 18
-    move-result-object v0
-
-    .line 19
-    check-cast v0, Ld0;
-
-    .line 20
-    .line 21
-    if-eqz v0, :cond_0
-
-    .line 22
-    .line 23
-    invoke-virtual {v0, p1, p2, p3}, Ld0;->f(Landroid/view/ViewGroup;Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)Z
-
-    .line 24
-    .line 25
-    .line 26
-    move-result p0
-
-    .line 27
-    goto :goto_0
-
-    .line 28
-    :cond_0
-    iget-object p0, p0, Ld0;->a:Landroid/view/View$AccessibilityDelegate;
-
-    .line 29
-    .line 30
-    invoke-virtual {p0, p1, p2, p3}, Landroid/view/View$AccessibilityDelegate;->onRequestSendAccessibilityEvent(Landroid/view/ViewGroup;Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)Z
-
-    .line 31
-    .line 32
-    .line 33
-    move-result p0
-
-    .line 34
-    :goto_0
-    return p0
-
-    .line 35
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final g(Landroid/view/View;ILandroid/os/Bundle;)Z
-    .locals 2
-
-    .line 1
-    iget-byte v0, p0, Lvz0;->d:B
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0, p1, p2, p3}, Ld0;->g(Landroid/view/View;ILandroid/os/Bundle;)Z
-
-    .line 7
-    .line 8
-    .line 9
-    move-result p0
-
-    .line 10
-    return p0
-
-    .line 11
     :pswitch_0
-    iget-object v0, p0, Lvz0;->e:Ljava/lang/Object;
-
-    .line 12
-    .line 13
-    check-cast v0, Lho1;
-
-    .line 14
-    .line 15
-    iget-object v1, v0, Lho1;->d:Lgo1;
+    new-instance p2, Lvz0;
 
     .line 16
     .line 17
-    iget-object v0, v0, Lho1;->d:Lgo1;
+    const/4 v0, 0x5
 
     .line 18
-    .line 19
-    invoke-virtual {v1}, Lgo1;->b2()Z
+    invoke-direct {p2, p0, p1, v0}, Lvz0;-><init>(Lcom/chess/assistant/MainActivity;Ls10;B)V
 
+    .line 19
     .line 20
     .line 21
+    return-object p2
+
     .line 22
-    move-result v1
+    :pswitch_1
+    new-instance p2, Lvz0;
 
     .line 23
-    if-nez v1, :cond_2
-
     .line 24
+    const/4 v0, 0x4
+
     .line 25
-    invoke-virtual {v0}, Lgo1;->getLayoutManager()Lsn1;
+    invoke-direct {p2, p0, p1, v0}, Lvz0;-><init>(Lcom/chess/assistant/MainActivity;Ls10;B)V
 
     .line 26
     .line 27
     .line 28
-    move-result-object v1
+    return-object p2
 
     .line 29
-    if-eqz v1, :cond_2
+    :pswitch_2
+    new-instance p2, Lvz0;
 
     .line 30
     .line 31
-    iget-object v1, p0, Lvz0;->f:Ljava/lang/Object;
+    const/4 v0, 0x3
 
     .line 32
-    .line 33
-    check-cast v1, Ljava/util/WeakHashMap;
+    invoke-direct {p2, p0, p1, v0}, Lvz0;-><init>(Lcom/chess/assistant/MainActivity;Ls10;B)V
 
+    .line 33
     .line 34
     .line 35
-    invoke-virtual {v1, p1}, Ljava/util/WeakHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    return-object p2
 
     .line 36
+    :pswitch_3
+    new-instance p2, Lvz0;
+
     .line 37
     .line 38
-    move-result-object v1
+    const/4 v0, 0x2
 
     .line 39
-    check-cast v1, Ld0;
+    invoke-direct {p2, p0, p1, v0}, Lvz0;-><init>(Lcom/chess/assistant/MainActivity;Ls10;B)V
 
     .line 40
     .line 41
-    if-eqz v1, :cond_0
-
     .line 42
+    return-object p2
+
     .line 43
-    invoke-virtual {v1, p1, p2, p3}, Ld0;->g(Landroid/view/View;ILandroid/os/Bundle;)Z
+    :pswitch_4
+    new-instance p2, Lvz0;
 
     .line 44
     .line 45
+    const/4 v0, 0x1
+
     .line 46
-    move-result p0
+    invoke-direct {p2, p0, p1, v0}, Lvz0;-><init>(Lcom/chess/assistant/MainActivity;Ls10;B)V
 
     .line 47
-    if-eqz p0, :cond_1
-
     .line 48
     .line 49
-    goto :goto_0
+    return-object p2
 
     .line 50
-    :cond_0
-    invoke-super {p0, p1, p2, p3}, Ld0;->g(Landroid/view/View;ILandroid/os/Bundle;)Z
+    :pswitch_5
+    new-instance p2, Lvz0;
 
     .line 51
     .line 52
+    const/4 v0, 0x0
+
     .line 53
-    move-result p0
+    invoke-direct {p2, p0, p1, v0}, Lvz0;-><init>(Lcom/chess/assistant/MainActivity;Ls10;B)V
 
     .line 54
-    if-eqz p0, :cond_1
+    .line 55
+    .line 56
+    return-object p2
+
+    .line 57
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final kk(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 3
+
+    .line 1
+    iget-byte v0, p0, Lvz0;->g:B
+
+    .line 2
+    .line 3
+    const-string v1, "https://chess.extension-bot.com"
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Lvz0;->h:Lcom/chess/assistant/MainActivity;
+
+    .line 6
+    .line 7
+    packed-switch v0, :pswitch_data_0
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-static {p1}, Ljk2;->h3(Ljava/lang/Object;)V
+
+    .line 11
+    .line 12
+    .line 13
+    sget-object p1, Lwc2;->vv:Lqq1;
+
+    .line 14
+    .line 15
+    invoke-static {p0, v1}, Lqq1;->g(Landroid/content/Context;Ljava/lang/String;)Lxz1;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object p0
+
+    .line 19
+    return-object p0
+
+    .line 20
+    :pswitch_0
+    invoke-static {p1}, Ljk2;->h3(Ljava/lang/Object;)V
+
+    .line 21
+    .line 22
+    .line 23
+    sget-object p1, Ls02;->a:Ls02;
+
+    .line 24
+    .line 25
+    const/4 p1, 0x6
+
+    .line 26
+    invoke-static {p0, p1}, Ls02;->c(Landroid/content/Context;I)Lr02;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object p0
+
+    .line 30
+    return-object p0
+
+    .line 31
+    :pswitch_1
+    invoke-static {p1}, Ljk2;->h3(Ljava/lang/Object;)V
+
+    .line 32
+    .line 33
+    .line 34
+    sget-object p1, Ls02;->a:Ls02;
+
+    .line 35
+    .line 36
+    const/4 p1, 0x4
+
+    .line 37
+    invoke-static {p0, p1}, Ls02;->c(Landroid/content/Context;I)Lr02;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object p0
+
+    .line 41
+    return-object p0
+
+    .line 42
+    :pswitch_2
+    invoke-static {p1}, Ljk2;->h3(Ljava/lang/Object;)V
+
+    .line 43
+    .line 44
+    .line 45
+    sget-object p1, Ls02;->a:Ls02;
+
+    .line 46
+    .line 47
+    invoke-static {v1}, Le02;->m(Ljava/lang/CharSequence;)Z
+
+    .line 48
+    .line 49
+    .line 50
+    move-result p1
+
+    .line 51
+    const/4 v0, 0x0
+
+    .line 52
+    if-nez p1, :cond_1
+
+    .line 53
+    .line 54
+    invoke-virtual {p0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
 
     .line 55
     .line 56
-    :goto_0
-    const/4 p0, 0x1
-
     .line 57
-    goto :goto_1
+    move-result-object p0
 
     .line 58
-    :cond_1
-    invoke-virtual {v0}, Lgo1;->getLayoutManager()Lsn1;
+    new-instance p1, Lorg/json/JSONObject;
 
     .line 59
     .line 60
+    invoke-direct {p1}, Lorg/json/JSONObject;-><init>()V
+
     .line 61
-    move-result-object p0
-
     .line 62
-    iget-object p0, p0, Lsn1;->b:Lgo1;
-
     .line 63
-    .line 64
-    iget-object p0, p0, Lgo1;->d:Lyn1;
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 64
     .line 65
     .line 66
-    const/4 p0, 0x0
+    invoke-static {p0}, Ls02;->f(Landroid/content/Context;)Ljava/lang/String;
 
     .line 67
-    goto :goto_1
-
     .line 68
-    :cond_2
-    invoke-super {p0, p1, p2, p3}, Ld0;->g(Landroid/view/View;ILandroid/os/Bundle;)Z
-
     .line 69
-    .line 70
-    .line 71
-    move-result p0
+    move-result-object p0
 
+    .line 70
+    const-string v2, "device"
+
+    .line 71
     .line 72
-    :goto_1
-    return p0
+    invoke-virtual {p1, v2, p0}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
     .line 73
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
-.end method
+    .line 74
+    .line 75
+    move-result-object p0
 
-.method public final h(Landroid/view/View;I)V
-    .locals 1
+    .line 76
+    const-string p1, "app"
 
-    .line 1
-    iget-byte v0, p0, Lvz0;->d:B
+    .line 77
+    .line 78
+    const/16 v2, 0x57
 
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
+    .line 79
+    .line 80
+    invoke-virtual {p0, p1, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;I)Lorg/json/JSONObject;
 
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0, p1, p2}, Ld0;->h(Landroid/view/View;I)V
+    .line 81
+    .line 82
+    .line 83
+    move-result-object p0
 
-    .line 7
-    .line 8
-    .line 9
-    return-void
+    .line 84
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    .line 10
-    :pswitch_0
-    iget-object v0, p0, Lvz0;->f:Ljava/lang/Object;
+    .line 85
+    .line 86
+    .line 87
+    const/16 p1, 0x3a98
 
-    .line 11
-    .line 12
-    check-cast v0, Ljava/util/WeakHashMap;
+    .line 88
+    .line 89
+    const-string v2, "/v1/stripe/portal"
 
-    .line 13
-    .line 14
-    invoke-virtual {v0, p1}, Ljava/util/WeakHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    .line 90
+    .line 91
+    invoke-static {v1, v2, p0, p1}, Ls02;->kk(Ljava/lang/String;Ljava/lang/String;Lorg/json/JSONObject;I)Lyg1;
 
-    .line 15
-    .line 16
-    .line 17
-    move-result-object v0
+    .line 92
+    .line 93
+    .line 94
+    move-result-object p0
 
-    .line 18
-    check-cast v0, Ld0;
+    .line 95
+    iget-object p0, p0, Lyg1;->d:Ljava/lang/Object;
 
-    .line 19
-    .line 20
-    if-eqz v0, :cond_0
+    .line 96
+    .line 97
+    check-cast p0, Lorg/json/JSONObject;
 
-    .line 21
-    .line 22
-    invoke-virtual {v0, p1, p2}, Ld0;->h(Landroid/view/View;I)V
+    .line 98
+    .line 99
+    if-eqz p0, :cond_1
 
-    .line 23
-    .line 24
-    .line 25
+    .line 100
+    .line 101
+    const-string p1, "status"
+
+    .line 102
+    .line 103
+    invoke-virtual {p0, p1}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 104
+    .line 105
+    .line 106
+    move-result-object p1
+
+    .line 107
+    const-string v1, "ok"
+
+    .line 108
+    .line 109
+    invoke-static {p1, v1}, Lyq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 110
+    .line 111
+    .line 112
+    move-result p1
+
+    .line 113
+    if-nez p1, :cond_0
+
+    .line 114
+    .line 115
+    move-object p0, v0
+
+    .line 116
+    :cond_0
+    if-eqz p0, :cond_1
+
+    .line 117
+    .line 118
+    const-string p1, "url"
+
+    .line 119
+    .line 120
+    invoke-virtual {p0, p1}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 121
+    .line 122
+    .line 123
+    move-result-object p0
+
+    .line 124
+    if-eqz p0, :cond_1
+
+    .line 125
+    .line 126
+    const-string p1, "https://"
+
+    .line 127
+    .line 128
+    invoke-virtual {p0, p1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    .line 129
+    .line 130
+    .line 131
+    move-result p1
+
+    .line 132
+    if-eqz p1, :cond_1
+
+    .line 133
+    .line 134
+    move-object v0, p0
+
+    .line 135
+    :cond_1
+    return-object v0
+
+    .line 136
+    :pswitch_3
+    invoke-static {p1}, Ljk2;->h3(Ljava/lang/Object;)V
+
+    .line 137
+    .line 138
+    .line 139
+    sget-object p1, Ls02;->a:Ls02;
+
+    .line 140
+    .line 141
+    const-string p1, "direct"
+
+    .line 142
+    .line 143
+    const/16 v0, 0xc
+
+    .line 144
+    .line 145
+    invoke-static {v0, p0, p1}, Ls02;->d(ILandroid/content/Context;Ljava/lang/String;)Lq02;
+
+    .line 146
+    .line 147
+    .line 148
+    move-result-object p0
+
+    .line 149
+    return-object p0
+
+    .line 150
+    :pswitch_4
+    invoke-static {p1}, Ljk2;->h3(Ljava/lang/Object;)V
+
+    .line 151
+    .line 152
+    .line 153
+    sget-object p1, Lcom/chess/assistant/MainActivity;->J:Ljava/util/LinkedHashMap;
+
+    .line 154
+    .line 155
+    :try_start_0
+    invoke-static {p0}, Lpu1;->a(Landroid/content/Context;)Lou1;
+
+    .line 156
+    .line 157
+    .line 158
+    move-result-object p1
+
+    .line 159
+    invoke-virtual {p1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 160
+    .line 161
+    .line 162
+    invoke-virtual {p1}, Ljava/lang/Enum;->name()Ljava/lang/String;
+
+    .line 163
+    .line 164
+    .line 165
+    move-result-object p1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 166
     goto :goto_0
 
-    .line 26
-    :cond_0
-    invoke-super {p0, p1, p2}, Ld0;->h(Landroid/view/View;I)V
+    .line 167
+    :catchall_0
+    const-string p1, "UNKNOWN"
 
-    .line 27
-    .line 28
-    .line 29
+    .line 168
+    .line 169
     :goto_0
-    return-void
+    invoke-static {p0}, Lpu1;->c(Landroid/content/Context;)Z
 
-    .line 30
+    .line 170
+    .line 171
+    .line 172
+    move-result p0
+
+    .line 173
+    if-eqz p0, :cond_2
+
+    .line 174
+    .line 175
+    const-string p0, "play"
+
+    .line 176
+    .line 177
+    goto :goto_1
+
+    .line 178
+    :cond_2
+    const-string p0, "other"
+
+    .line 179
+    .line 180
+    :goto_1
+    new-instance v0, Lyg1;
+
+    .line 181
+    .line 182
+    invoke-direct {v0, p1, p0}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    .line 183
+    .line 184
+    .line 185
+    return-object v0
+
+    .line 186
+    :pswitch_5
+    invoke-static {p1}, Ljk2;->h3(Ljava/lang/Object;)V
+
+    .line 187
+    .line 188
+    .line 189
+    sget-object p1, Ls02;->a:Ls02;
+
+    .line 190
+    .line 191
+    const-string p1, "error"
+
+    .line 192
+    .line 193
+    const/16 v0, 0x8
+
+    .line 194
+    .line 195
+    invoke-static {v0, p0, p1}, Ls02;->d(ILandroid/content/Context;Ljava/lang/String;)Lq02;
+
+    .line 196
+    .line 197
+    .line 198
+    move-result-object p0
+
+    .line 199
+    return-object p0
+
+    .line 200
     nop
 
-    .line 31
+    .line 201
     :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final ii(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)V
-    .locals 1
-
-    .line 1
-    iget-byte v0, p0, Lvz0;->d:B
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0, p1, p2}, Ld0;->ii(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)V
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
-
-    .line 10
-    :pswitch_0
-    iget-object v0, p0, Lvz0;->f:Ljava/lang/Object;
-
-    .line 11
-    .line 12
-    check-cast v0, Ljava/util/WeakHashMap;
-
-    .line 13
-    .line 14
-    invoke-virtual {v0, p1}, Ljava/util/WeakHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 15
-    .line 16
-    .line 17
-    move-result-object v0
-
-    .line 18
-    check-cast v0, Ld0;
-
-    .line 19
-    .line 20
-    if-eqz v0, :cond_0
-
-    .line 21
-    .line 22
-    invoke-virtual {v0, p1, p2}, Ld0;->ii(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)V
-
-    .line 23
-    .line 24
-    .line 25
-    goto :goto_0
-
-    .line 26
-    :cond_0
-    invoke-super {p0, p1, p2}, Ld0;->ii(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)V
-
-    .line 27
-    .line 28
-    .line 29
-    :goto_0
-    return-void
-
-    .line 30
-    nop
-
-    .line 31
-    :pswitch_data_0
-    .packed-switch 0x1
+    .packed-switch 0x0
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

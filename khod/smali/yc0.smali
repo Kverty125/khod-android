@@ -1,255 +1,123 @@
-.class public final Lyc0;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final enum Lyc0;
+.super Ljava/lang/Enum;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# instance fields
-.field public final a:Z
+# static fields
+.field public static final enum c:Lyc0;
 
-.field public final b:I
+.field public static final enum d:Lyc0;
 
-.field public final c:Z
+.field public static final synthetic e:[Lyc0;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 1
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    const/4 v0, 0x1
-
-    .line 5
-    iput-boolean v0, p0, Lyc0;->a:Z
-
-    .line 6
-    .line 7
-    const/4 v0, 0x0
-
-    .line 8
-    iput v0, p0, Lyc0;->b:I
-
-    .line 9
-    .line 10
-    iput-boolean v0, p0, Lyc0;->c:Z
-
-    .line 11
-    .line 12
-    return-void
-.end method
-
-
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
+.method static constructor <clinit>()V
     .locals 4
 
     .line 1
-    const/4 v0, 0x1
+    new-instance v0, Lyc0;
 
     .line 2
-    if-ne p0, p1, :cond_0
-
     .line 3
+    const-string v1, "EMBEDDED"
+
     .line 4
-    return v0
-
     .line 5
-    :cond_0
-    instance-of v1, p1, Lyc0;
-
-    .line 6
-    .line 7
     const/4 v2, 0x0
 
+    .line 6
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 7
     .line 8
-    if-nez v1, :cond_1
-
     .line 9
-    .line 10
-    return v2
+    sput-object v0, Lyc0;->c:Lyc0;
 
+    .line 10
     .line 11
-    :cond_1
-    check-cast p1, Lyc0;
+    new-instance v1, Lyc0;
 
     .line 12
     .line 13
-    iget-boolean v1, p0, Lyc0;->a:Z
+    const-string v2, "EXTERNAL_OEX"
 
     .line 14
     .line 15
-    iget-boolean v3, p1, Lyc0;->a:Z
+    const/4 v3, 0x1
 
     .line 16
-    .line 17
-    if-eq v1, v3, :cond_2
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 17
     .line 18
     .line 19
-    return v2
+    sput-object v1, Lyc0;->d:Lyc0;
 
     .line 20
-    :cond_2
-    iget v1, p0, Lyc0;->b:I
-
     .line 21
-    .line 22
-    iget v3, p1, Lyc0;->b:I
+    filled-new-array {v0, v1}, [Lyc0;
 
+    .line 22
     .line 23
     .line 24
-    if-eq v1, v3, :cond_3
+    move-result-object v0
 
     .line 25
-    .line 26
-    return v2
+    sput-object v0, Lyc0;->e:[Lyc0;
 
+    .line 26
     .line 27
-    :cond_3
-    iget-boolean p0, p0, Lyc0;->c:Z
+    invoke-static {v0}, Lr40;->qq([Ljava/lang/Enum;)Lhd0;
 
     .line 28
     .line 29
-    iget-boolean p1, p1, Lyc0;->c:Z
-
     .line 30
-    .line 31
-    if-eq p0, p1, :cond_4
-
-    .line 32
-    .line 33
-    return v2
-
-    .line 34
-    :cond_4
-    return v0
+    return-void
 .end method
 
-.method public final hashCode()I
-    .locals 3
+.method public static valueOf(Ljava/lang/String;)Lyc0;
+    .locals 1
 
     .line 1
-    iget-boolean v0, p0, Lyc0;->a:Z
+    const-class v0, Lyc0;
 
     .line 2
     .line 3
-    invoke-static {v0}, Ljava/lang/Boolean;->hashCode(Z)I
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
     .line 4
     .line 5
     .line 6
-    move-result v0
-
-    .line 7
-    const/16 v1, 0x1f
-
-    .line 8
-    .line 9
-    mul-int/2addr v0, v1
-
-    .line 10
-    iget v2, p0, Lyc0;->b:I
-
-    .line 11
-    .line 12
-    invoke-static {v2, v0, v1}, Lin0;->d(III)I
-
-    .line 13
-    .line 14
-    .line 15
-    move-result v0
-
-    .line 16
-    iget-boolean p0, p0, Lyc0;->c:Z
-
-    .line 17
-    .line 18
-    invoke-static {p0}, Ljava/lang/Boolean;->hashCode(Z)I
-
-    .line 19
-    .line 20
-    .line 21
-    move-result p0
-
-    .line 22
-    add-int/2addr p0, v0
-
-    .line 23
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "EvalBarOptions(number="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-boolean v1, p0, Lyc0;->a:Z
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    const-string v1, ", place="
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    iget v1, p0, Lyc0;->b:I
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 21
-    .line 22
-    .line 23
-    const-string v1, ", compact="
-
-    .line 24
-    .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 26
-    .line 27
-    .line 28
-    const-string v1, ")"
-
-    .line 29
-    .line 30
-    iget-boolean p0, p0, Lyc0;->c:Z
-
-    .line 31
-    .line 32
-    invoke-static {v0, p0, v1}, Low1;->ss(Ljava/lang/StringBuilder;ZLjava/lang/String;)Ljava/lang/String;
-
-    .line 33
-    .line 34
-    .line 35
     move-result-object p0
 
-    .line 36
+    .line 7
+    check-cast p0, Lyc0;
+
+    .line 8
+    .line 9
     return-object p0
+.end method
+
+.method public static values()[Lyc0;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lyc0;->e:[Lyc0;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lyc0;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

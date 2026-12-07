@@ -1,27 +1,42 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.ArrayList;
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class am0 extends em0 {
-    public final String a;
+public final class am0 {
+    public final cm0 a;
+    public final ArrayList b;
+    public final List c;
+    public final ArrayList d;
+    public final List e;
 
-    public am0(String str) {
+    public am0(String str, cm0 cm0Var, ArrayList arrayList, List list, ArrayList arrayList2, List list2) {
         str.getClass();
-        this.a = str;
+        this.a = cm0Var;
+        this.b = arrayList;
+        this.c = list;
+        this.d = arrayList2;
+        this.e = list2;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    public final int a() {
+        ArrayList arrayList = this.b;
+        int i = 0;
+        if (arrayList.isEmpty()) {
+            return 0;
         }
-        return (obj instanceof am0) && jq0.b(this.a, ((am0) obj).a);
-    }
-
-    public final int hashCode() {
-        return this.a.hashCode();
-    }
-
-    public final String toString() {
-        return ow1.oo("Comment(text=", this.a, ")");
+        int size = arrayList.size();
+        int i2 = 0;
+        while (i2 < size) {
+            Object obj = arrayList.get(i2);
+            i2++;
+            if (((bm0) obj).d != null && (i = i + 1) < 0) {
+                uy.i3();
+                throw null;
+            }
+        }
+        return i;
     }
 }

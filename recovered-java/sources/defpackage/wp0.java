@@ -1,59 +1,42 @@
 package defpackage;
 
-import android.graphics.Insets;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class wp0 {
-    public static final wp0 e = new wp0(0, 0, 0, 0);
-    public final int a;
-    public final int b;
-    public final int c;
-    public final int d;
+    public final long a;
+    public final String b;
+    public final boolean c;
+    public final List d;
+    public final String e;
+    public final long f;
 
-    public wp0(int i, int i2, int i3, int i4) {
-        this.a = i;
-        this.b = i2;
-        this.c = i3;
-        this.d = i4;
-    }
-
-    public static wp0 a(wp0 wp0Var, wp0 wp0Var2) {
-        return c(Math.max(wp0Var.a, wp0Var2.a), Math.max(wp0Var.b, wp0Var2.b), Math.max(wp0Var.c, wp0Var2.c), Math.max(wp0Var.d, wp0Var2.d));
-    }
-
-    public static wp0 b(wp0 wp0Var, wp0 wp0Var2) {
-        return c(Math.min(wp0Var.a, wp0Var2.a), Math.min(wp0Var.b, wp0Var2.b), Math.min(wp0Var.c, wp0Var2.c), Math.min(wp0Var.d, wp0Var2.d));
-    }
-
-    public static wp0 c(int i, int i2, int i3, int i4) {
-        return (i == 0 && i2 == 0 && i3 == 0 && i4 == 0) ? e : new wp0(i, i2, i3, i4);
-    }
-
-    public static wp0 d(Insets insets) {
-        return c(insets.left, insets.top, insets.right, insets.bottom);
-    }
-
-    public final Insets e() {
-        return r7.b(this.a, this.b, this.c, this.d);
+    public wp0(long j, String str, boolean z, List list, String str2, long j2) {
+        this.a = j;
+        this.b = str;
+        this.c = z;
+        this.d = list;
+        this.e = str2;
+        this.f = j2;
     }
 
     public final boolean equals(Object obj) {
         if (this == obj) {
             return true;
         }
-        if (obj == null || wp0.class != obj.getClass()) {
+        if (!(obj instanceof wp0)) {
             return false;
         }
         wp0 wp0Var = (wp0) obj;
-        return this.d == wp0Var.d && this.a == wp0Var.a && this.c == wp0Var.c && this.b == wp0Var.b;
+        return this.a == wp0Var.a && this.b.equals(wp0Var.b) && this.c == wp0Var.c && this.d.equals(wp0Var.d) && this.e.equals(wp0Var.e) && this.f == wp0Var.f;
     }
 
     public final int hashCode() {
-        return (((((this.a * 31) + this.b) * 31) + this.c) * 31) + this.d;
+        return Long.hashCode(this.f) + uj0.f(uj0.g(fy1.e(uj0.f(Long.hashCode(this.a) * 31, 31, this.b), 31, this.c), 31, this.d), 31, this.e);
     }
 
     public final String toString() {
-        return "Insets{left=" + this.a + ", top=" + this.b + ", right=" + this.c + ", bottom=" + this.d + '}';
+        return "IncomingMessage(seq=" + this.a + ", sender=" + this.b + ", hasText=" + this.c + ", attachmentTypes=" + this.d + ", text=" + this.e + ", created=" + this.f + ")";
     }
 }

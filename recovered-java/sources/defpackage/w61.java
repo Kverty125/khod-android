@@ -1,71 +1,84 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
-/* JADX INFO: loaded from: classes.dex */
-public final class w61 {
-    public final boolean a;
-    public final boolean b;
-    public final boolean c;
-    public final boolean d;
+import android.graphics.Rect;
+import android.os.Bundle;
+import android.view.View;
+import android.view.accessibility.AccessibilityEvent;
+import android.view.accessibility.AccessibilityNodeInfo;
+import android.widget.ScrollView;
+import androidx.core.widget.NestedScrollView;
 
-    public w61(boolean z, boolean z2, boolean z3, boolean z4) {
-        this.a = z;
-        this.b = z2;
-        this.c = z3;
-        this.d = z4;
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: loaded from: classes.dex */
+public final class w61 extends d0 {
+    @Override // defpackage.d0
+    public final void c(View view, AccessibilityEvent accessibilityEvent) {
+        super.c(view, accessibilityEvent);
+        NestedScrollView nestedScrollView = (NestedScrollView) view;
+        accessibilityEvent.setClassName(ScrollView.class.getName());
+        accessibilityEvent.setScrollable(nestedScrollView.getScrollRange() > 0);
+        accessibilityEvent.setScrollX(nestedScrollView.getScrollX());
+        accessibilityEvent.setScrollY(nestedScrollView.getScrollY());
+        accessibilityEvent.setMaxScrollX(nestedScrollView.getScrollX());
+        accessibilityEvent.setMaxScrollY(nestedScrollView.getScrollRange());
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
+    @Override // defpackage.d0
+    public final void d(View view, f3 f3Var) {
+        int scrollRange;
+        AccessibilityNodeInfo accessibilityNodeInfo = f3Var.a;
+        this.a.onInitializeAccessibilityNodeInfo(view, accessibilityNodeInfo);
+        NestedScrollView nestedScrollView = (NestedScrollView) view;
+        accessibilityNodeInfo.setClassName("android.widget.ScrollView");
+        if (!nestedScrollView.isEnabled() || (scrollRange = nestedScrollView.getScrollRange()) <= 0) {
+            return;
+        }
+        accessibilityNodeInfo.setScrollable(true);
+        if (nestedScrollView.getScrollY() > 0) {
+            accessibilityNodeInfo.addAction((AccessibilityNodeInfo.AccessibilityAction) e3.f.a);
+            accessibilityNodeInfo.addAction((AccessibilityNodeInfo.AccessibilityAction) e3.ii.a);
+        }
+        if (nestedScrollView.getScrollY() < scrollRange) {
+            accessibilityNodeInfo.addAction((AccessibilityNodeInfo.AccessibilityAction) e3.e.a);
+            accessibilityNodeInfo.addAction((AccessibilityNodeInfo.AccessibilityAction) e3.jj.a);
+        }
+    }
+
+    /* JADX WARN: Code duplicated, block: B:25:0x0068  */
+    /* JADX WARN: Code duplicated, block: B:27:0x0085  */
+    @Override // defpackage.d0
+    public final boolean g(View view, int i, Bundle bundle) {
+        int iMin;
+        if (super.g(view, i, bundle)) {
             return true;
         }
-        if (!(obj instanceof w61)) {
-            return false;
+        NestedScrollView nestedScrollView = (NestedScrollView) view;
+        if (nestedScrollView.isEnabled()) {
+            int height = nestedScrollView.getHeight();
+            Rect rect = new Rect();
+            if (nestedScrollView.getMatrix().isIdentity() && nestedScrollView.getGlobalVisibleRect(rect)) {
+                height = rect.height();
+            }
+            if (i == 4096) {
+                iMin = Math.min(nestedScrollView.getScrollY() + ((height - nestedScrollView.getPaddingBottom()) - nestedScrollView.getPaddingTop()), nestedScrollView.getScrollRange());
+                if (iMin != nestedScrollView.getScrollY()) {
+                    nestedScrollView.vv(0 - nestedScrollView.getScrollX(), iMin - nestedScrollView.getScrollY(), true);
+                    return true;
+                }
+            } else if (i == 8192 || i == 16908344) {
+                int iMax = Math.max(nestedScrollView.getScrollY() - ((height - nestedScrollView.getPaddingBottom()) - nestedScrollView.getPaddingTop()), 0);
+                if (iMax != nestedScrollView.getScrollY()) {
+                    nestedScrollView.vv(0 - nestedScrollView.getScrollX(), iMax - nestedScrollView.getScrollY(), true);
+                    return true;
+                }
+            } else if (i == 16908346) {
+                iMin = Math.min(nestedScrollView.getScrollY() + ((height - nestedScrollView.getPaddingBottom()) - nestedScrollView.getPaddingTop()), nestedScrollView.getScrollRange());
+                if (iMin != nestedScrollView.getScrollY()) {
+                    nestedScrollView.vv(0 - nestedScrollView.getScrollX(), iMin - nestedScrollView.getScrollY(), true);
+                    return true;
+                }
+            }
         }
-        w61 w61Var = (w61) obj;
-        return this.a == w61Var.a && this.b == w61Var.b && this.c == w61Var.c && this.d == w61Var.d;
-    }
-
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r0v0 */
-    /* JADX WARN: Type inference failed for: r0v1, types: [int] */
-    /* JADX WARN: Type inference failed for: r0v2 */
-    /* JADX WARN: Type inference failed for: r1v1, types: [int] */
-    /* JADX WARN: Type inference failed for: r1v3, types: [int] */
-    /* JADX WARN: Type inference failed for: r1v5, types: [int] */
-    /* JADX WARN: Type inference failed for: r1v7, types: [int] */
-    /* JADX WARN: Type inference failed for: r1v8 */
-    /* JADX WARN: Type inference failed for: r1v9 */
-    /* JADX WARN: Type inference failed for: r2v1, types: [int] */
-    /* JADX WARN: Type inference failed for: r2v3, types: [int] */
-    /* JADX WARN: Type inference failed for: r2v4 */
-    /* JADX WARN: Type inference failed for: r2v5 */
-    /* JADX WARN: Type inference failed for: r2v6 */
-    /* JADX WARN: Type inference failed for: r2v7 */
-    public final int hashCode() {
-        boolean z = this.a;
-        ?? r1 = z;
-        if (z) {
-            r1 = 1;
-        }
-        int i = r1 * 31;
-        boolean z2 = this.b;
-        ?? r2 = z2;
-        if (z2) {
-            r2 = 1;
-        }
-        int i2 = (i + r2) * 31;
-        boolean z3 = this.c;
-        ?? r3 = z3;
-        if (z3) {
-            r3 = 1;
-        }
-        int i3 = (i2 + r3) * 31;
-        boolean z4 = this.d;
-        return i3 + (z4 ? 1 : z4);
-    }
-
-    public final String toString() {
-        return "NetworkState(isConnected=" + this.a + ", isValidated=" + this.b + ", isMetered=" + this.c + ", isNotRoaming=" + this.d + ')';
+        return false;
     }
 }

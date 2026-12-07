@@ -1,38 +1,38 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class fa implements j81 {
+public final class fa implements k91 {
     public static final fa a = new fa();
-    public static final zf0 b = zf0.a("sdkVersion");
-    public static final zf0 c = zf0.a("model");
-    public static final zf0 d = zf0.a("hardware");
-    public static final zf0 e = zf0.a("device");
-    public static final zf0 f = zf0.a("product");
-    public static final zf0 g = zf0.a("osBuild");
-    public static final zf0 h = zf0.a("manufacturer");
-    public static final zf0 ii = zf0.a("fingerprint");
-    public static final zf0 jj = zf0.a("locale");
-    public static final zf0 kk = zf0.a("country");
-    public static final zf0 ll = zf0.a("mccMnc");
-    public static final zf0 mm = zf0.a("applicationBuild");
+    public static final lg0 b = lg0.a("sdkVersion");
+    public static final lg0 c = lg0.a("model");
+    public static final lg0 d = lg0.a("hardware");
+    public static final lg0 e = lg0.a("device");
+    public static final lg0 f = lg0.a("product");
+    public static final lg0 g = lg0.a("osBuild");
+    public static final lg0 h = lg0.a("manufacturer");
+    public static final lg0 ii = lg0.a("fingerprint");
+    public static final lg0 jj = lg0.a("locale");
+    public static final lg0 kk = lg0.a("country");
+    public static final lg0 ll = lg0.a("mccMnc");
+    public static final lg0 mm = lg0.a("applicationBuild");
 
-    @Override // defpackage.eb0
+    @Override // defpackage.nb0
     public final void a(Object obj, Object obj2) {
         l3 l3Var = (l3) obj;
-        k81 k81Var = (k81) obj2;
-        k81Var.a(b, ((lb) l3Var).a);
+        l91 l91Var = (l91) obj2;
+        l91Var.a(b, ((lb) l3Var).a);
         lb lbVar = (lb) l3Var;
-        k81Var.a(c, lbVar.b);
-        k81Var.a(d, lbVar.c);
-        k81Var.a(e, lbVar.d);
-        k81Var.a(f, lbVar.e);
-        k81Var.a(g, lbVar.f);
-        k81Var.a(h, lbVar.g);
-        k81Var.a(ii, lbVar.h);
-        k81Var.a(jj, lbVar.ii);
-        k81Var.a(kk, lbVar.jj);
-        k81Var.a(ll, lbVar.kk);
-        k81Var.a(mm, lbVar.ll);
+        l91Var.a(c, lbVar.b);
+        l91Var.a(d, lbVar.c);
+        l91Var.a(e, lbVar.d);
+        l91Var.a(f, lbVar.e);
+        l91Var.a(g, lbVar.f);
+        l91Var.a(h, lbVar.g);
+        l91Var.a(ii, lbVar.h);
+        l91Var.a(jj, lbVar.ii);
+        l91Var.a(kk, lbVar.jj);
+        l91Var.a(ll, lbVar.kk);
+        l91Var.a(mm, lbVar.ll);
     }
 }

@@ -1,50 +1,49 @@
 package defpackage;
 
-import android.content.SharedPreferences;
-import android.graphics.RectF;
-import java.util.Set;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ke1 {
-    public static final Set h = bu1.f0("evalBar", "evalBarNumber", "evalBarPlace", "evalBarCompact");
-    public final hf1 a;
-    public final float b;
-    public final SharedPreferences c;
-    public final p01 d;
-    public final yp0 e;
-    public RectF f;
-    public boolean g;
+    public final String a;
+    public final boolean b;
+    public final ex1 c;
+    public final String d;
+    public final List e;
+    public final String f;
 
-    public ke1(hf1 hf1Var) {
-        this.a = hf1Var;
-        float f = hf1Var.getResources().getDisplayMetrics().density;
-        this.b = f;
-        SharedPreferences sharedPreferences = hf1Var.getContext().getSharedPreferences("chess_prefs", 0);
-        this.c = sharedPreferences;
-        this.d = new p01();
-        this.e = new yp0(f);
-        this.g = true;
-        sharedPreferences.registerOnSharedPreferenceChangeListener(new pn(this, (byte) 4));
+    public ke1(String str, boolean z, ex1 ex1Var, String str2, List list, String str3) {
+        this.a = str;
+        this.b = z;
+        this.c = ex1Var;
+        this.d = str2;
+        this.e = list;
+        this.f = str3;
     }
 
-    public final void a(bd0 bd0Var) {
-        bd0Var.getClass();
-        p01 p01Var = this.d;
-        p01Var.getClass();
-        String str = bd0Var.a;
-        if (!jq0.b(str, (String) p01Var.c) || jq0.b(str, "\u0000unsettled")) {
-            return;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        bd0 bd0Var2 = (bd0) p01Var.d;
-        if (bd0Var2 != null && jq0.b(bd0Var2.a, str) && bd0Var2.b != ad0.c && !bd0Var2.g) {
-            int i = bd0Var2.h;
-            int i2 = bd0Var.h;
-            if (1 <= i2 && i2 < i) {
-                return;
-            }
+        if (!(obj instanceof ke1)) {
+            return false;
         }
-        p01Var.d = bd0Var;
-        this.a.invalidate();
+        ke1 ke1Var = (ke1) obj;
+        return yq0.a(this.a, ke1Var.a) && this.b == ke1Var.b && this.c == ke1Var.c && yq0.a(this.d, ke1Var.d) && this.e.equals(ke1Var.e) && yq0.a(this.f, ke1Var.f);
+    }
+
+    public final int hashCode() {
+        String str = this.a;
+        int iE = fy1.e((str == null ? 0 : str.hashCode()) * 31, 31, this.b);
+        ex1 ex1Var = this.c;
+        int iHashCode = (iE + (ex1Var == null ? 0 : ex1Var.hashCode())) * 31;
+        String str2 = this.d;
+        int iG = uj0.g((iHashCode + (str2 == null ? 0 : str2.hashCode())) * 31, 31, this.e);
+        String str3 = this.f;
+        return iG + (str3 != null ? str3.hashCode() : 0);
+    }
+
+    public final String toString() {
+        return "OpeningFacts(name=" + this.a + ", newName=" + this.b + ", leftBy=" + this.c + ", leftMoveSan=" + this.d + ", nextMoves=" + this.e + ", rejoined=" + this.f + ")";
     }
 }

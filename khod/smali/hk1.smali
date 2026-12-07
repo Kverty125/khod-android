@@ -1,243 +1,125 @@
-.class public final Lhk1;
-.super Lua0;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final synthetic Lhk1;
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Landroid/content/DialogInterface$OnClickListener;
 
 
 # instance fields
-.field final synthetic this$0:Lik1;
+.field public final synthetic c:Lyp1;
+
+.field public final synthetic d:Landroid/app/Activity;
+
+.field public final synthetic e:I
+
+.field public final synthetic f:Ldz0;
 
 
 # direct methods
-.method public constructor <init>(Lik1;)V
+.method public synthetic constructor <init>(Lyp1;Landroid/app/Activity;ILdz0;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lhk1;->this$0:Lik1;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    iput-object p1, p0, Lhk1;->c:Lyp1;
+
     .line 5
     .line 6
+    iput-object p2, p0, Lhk1;->d:Landroid/app/Activity;
+
+    .line 7
+    .line 8
+    iput p3, p0, Lhk1;->e:I
+
+    .line 9
+    .line 10
+    iput-object p4, p0, Lhk1;->f:Ldz0;
+
+    .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public onActivityCreated(Landroid/app/Activity;Landroid/os/Bundle;)V
+.method public final onClick(Landroid/content/DialogInterface;I)V
     .locals 1
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    const/4 p1, 0x1
 
     .line 2
+    iget-object p2, p0, Lhk1;->c:Lyp1;
+
     .line 3
     .line 4
-    sget p2, Landroid/os/Build$VERSION;->SDK_INT:I
+    iput-boolean p1, p2, Lyp1;->c:Z
 
     .line 5
     .line 6
-    const/16 v0, 0x1d
+    sget-object p1, Li41;->a:Li41;
 
     .line 7
     .line 8
-    if-ge p2, v0, :cond_0
+    iget p1, p0, Lhk1;->e:I
 
     .line 9
     .line 10
-    sget p2, Lip1;->d:I
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 11
     .line 12
-    invoke-virtual {p1}, Landroid/app/Activity;->getFragmentManager()Landroid/app/FragmentManager;
-
     .line 13
-    .line 14
-    .line 15
     move-result-object p1
 
+    .line 14
+    new-instance p2, Lyg1;
+
+    .line 15
     .line 16
-    const-string p2, "androidx.lifecycle.LifecycleDispatcher.report_fragment_tag"
+    const-string v0, "analyses"
 
     .line 17
     .line 18
-    invoke-virtual {p1, p2}, Landroid/app/FragmentManager;->findFragmentByTag(Ljava/lang/String;)Landroid/app/Fragment;
+    invoke-direct {p2, v0, p1}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 19
     .line 20
     .line 21
-    move-result-object p1
+    filled-new-array {p2}, [Lyg1;
 
     .line 22
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 23
     .line 24
+    move-result-object p1
+
     .line 25
-    check-cast p1, Lip1;
+    iget-object p2, p0, Lhk1;->d:Landroid/app/Activity;
 
     .line 26
     .line 27
-    iget-object p0, p0, Lhk1;->this$0:Lik1;
+    const-string v0, "success_offer_click"
 
     .line 28
     .line 29
-    iget-object p0, p0, Lik1;->jj:Lsb1;
+    invoke-static {p2, v0, p1}, Li41;->a(Landroid/content/Context;Ljava/lang/String;[Lyg1;)V
 
     .line 30
     .line 31
-    iput-object p0, p1, Lip1;->c:Lsb1;
-
     .line 32
+    iget-object p0, p0, Lhk1;->f:Ldz0;
+
     .line 33
-    :cond_0
-    return-void
-.end method
+    .line 34
+    invoke-virtual {p0}, Ldz0;->a()Ljava/lang/Object;
 
-.method public onActivityPaused(Landroid/app/Activity;)V
-    .locals 2
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lhk1;->this$0:Lik1;
-
-    .line 5
-    .line 6
-    iget p1, p0, Lik1;->d:I
-
-    .line 7
-    .line 8
-    add-int/lit8 p1, p1, -0x1
-
-    .line 9
-    .line 10
-    iput p1, p0, Lik1;->d:I
-
-    .line 11
-    .line 12
-    if-nez p1, :cond_0
-
-    .line 13
-    .line 14
-    iget-object p1, p0, Lik1;->g:Landroid/os/Handler;
-
-    .line 15
-    .line 16
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 17
-    .line 18
-    .line 19
-    iget-object p0, p0, Lik1;->ii:Ldh1;
-
-    .line 20
-    .line 21
-    const-wide/16 v0, 0x2bc
-
-    .line 22
-    .line 23
-    invoke-virtual {p1, p0, v0, v1}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
-
-    .line 24
-    .line 25
-    .line 26
-    :cond_0
-    return-void
-.end method
-
-.method public onActivityPreCreated(Landroid/app/Activity;Landroid/os/Bundle;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    new-instance p2, Lhk1$a;
-
-    .line 5
-    .line 6
-    iget-object p0, p0, Lhk1;->this$0:Lik1;
-
-    .line 7
-    .line 8
-    invoke-direct {p2, p0}, Lhk1$a;-><init>(Lik1;)V
-
-    .line 9
-    .line 10
-    .line 11
-    invoke-static {p1, p2}, Lgk1;->a(Landroid/app/Activity;Landroid/app/Application$ActivityLifecycleCallbacks;)V
-
-    .line 12
-    .line 13
-    .line 14
-    return-void
-.end method
-
-.method public onActivityStopped(Landroid/app/Activity;)V
-    .locals 1
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lhk1;->this$0:Lik1;
-
-    .line 5
-    .line 6
-    iget p1, p0, Lik1;->c:I
-
-    .line 7
-    .line 8
-    add-int/lit8 p1, p1, -0x1
-
-    .line 9
-    .line 10
-    iput p1, p0, Lik1;->c:I
-
-    .line 11
-    .line 12
-    if-nez p1, :cond_0
-
-    .line 13
-    .line 14
-    iget-boolean p1, p0, Lik1;->e:Z
-
-    .line 15
-    .line 16
-    if-eqz p1, :cond_0
-
-    .line 17
-    .line 18
-    iget-object p1, p0, Lik1;->h:Lvt0;
-
-    .line 19
-    .line 20
-    sget-object v0, Llt0;->ON_STOP:Llt0;
-
-    .line 21
-    .line 22
-    invoke-virtual {p1, v0}, Lvt0;->d(Llt0;)V
-
-    .line 23
-    .line 24
-    .line 25
-    const/4 p1, 0x1
-
-    .line 26
-    iput-boolean p1, p0, Lik1;->f:Z
-
-    .line 27
-    .line 28
-    :cond_0
+    .line 35
+    .line 36
+    .line 37
     return-void
 .end method

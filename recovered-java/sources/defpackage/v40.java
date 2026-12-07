@@ -1,11 +1,30 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class v40 {
-    public fo1 a;
-    public int b;
-    public int c;
-    public int d;
-    public int e;
+public abstract class v40 {
+    public static final r50 a;
+
+    static {
+        String property;
+        r50 r50Var;
+        int i = g42.a;
+        try {
+            property = System.getProperty("kotlinx.coroutines.main.delay");
+        } catch (SecurityException unused) {
+            property = null;
+        }
+        if (property != null ? Boolean.parseBoolean(property) : false) {
+            j50 j50Var = y60.a;
+            co0 co0Var = p01.a;
+            co0 co0Var2 = co0Var.g;
+            r50Var = co0Var;
+            if (co0Var == null) {
+                r50Var = u40.mm;
+            }
+        } else {
+            r50Var = u40.mm;
+        }
+        a = r50Var;
+    }
 }

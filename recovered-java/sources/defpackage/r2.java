@@ -11,9 +11,9 @@ import android.widget.PopupWindow;
 import com.aero.khod.R;
 import com.chess.assistant.MainActivity;
 import com.chess.assistant.play.MyGamesActivity;
-import java.util.Map;
+import java.util.LinkedHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final /* synthetic */ class r2 implements View.OnClickListener {
     public final /* synthetic */ byte c;
@@ -25,7 +25,7 @@ public final /* synthetic */ class r2 implements View.OnClickListener {
     }
 
     @Override // android.view.View.OnClickListener
-    public final void onClick(View view) throws Throwable {
+    public final void onClick(View view) {
         byte b = this.c;
         Object obj = this.d;
         switch (b) {
@@ -33,67 +33,67 @@ public final /* synthetic */ class r2 implements View.OnClickListener {
                 ((u2) obj).h.a();
                 break;
             case 1:
-                oo0 oo0Var = (oo0) ((m8) obj).c.d;
-                cz0 cz0Var = oo0Var.c;
-                q31 q31Var = q31.a;
-                MainActivity mainActivity = cz0Var.a;
-                q31.a(mainActivity, "app_hide", new nf1("id", "restore"));
-                Map map = MainActivity.D;
-                mainActivity.y(bu1.e1(mainActivity.h1(), ny.U(mainActivity.h2(mainActivity.m()))));
-                oo0Var.e.post(new jo0(oo0Var, (byte) 4));
+                bp0 bp0Var = (bp0) ((m8) obj).c.d;
+                qz0 qz0Var = bp0Var.c;
+                i41 i41Var = i41.a;
+                MainActivity mainActivity = qz0Var.a;
+                i41.a(mainActivity, "app_hide", new yg1("id", "restore"));
+                LinkedHashMap linkedHashMap = MainActivity.J;
+                mainActivity.E(sv1.d2(mainActivity.i0(), ty.O(mainActivity.i1(mainActivity.r()))));
+                bp0Var.e.post(new wo0(bp0Var, (byte) 4));
                 break;
             case 2:
-                final ls lsVar = (ls) obj;
+                final vs vsVar = (vs) obj;
                 view.getClass();
-                if (3 - lsVar.f.b.size() > 0) {
-                    PopupMenu popupMenu = new PopupMenu(lsVar.a, view);
+                if (3 - vsVar.f.b.size() > 0) {
+                    PopupMenu popupMenu = new PopupMenu(vsVar.a, view);
                     popupMenu.getMenu().add(0, 1, 0, R.string.chat_attach_photo);
                     popupMenu.getMenu().add(0, 2, 1, R.string.chat_attach_file);
-                    popupMenu.setOnMenuItemClickListener(new PopupMenu.OnMenuItemClickListener() { // from class: gs
+                    popupMenu.setOnMenuItemClickListener(new PopupMenu.OnMenuItemClickListener() { // from class: qs
                         @Override // android.widget.PopupMenu.OnMenuItemClickListener
                         public final boolean onMenuItemClick(MenuItem menuItem) {
                             int itemId = menuItem.getItemId();
-                            ls lsVar2 = lsVar;
+                            vs vsVar2 = vsVar;
                             if (itemId != 1) {
-                                lsVar2.kk.g3(new String[]{"application/pdf", "text/plain"});
+                                vsVar2.kk.go(new String[]{"application/pdf", "text/plain"});
                                 return true;
                             }
-                            z0 z0Var = lsVar2.jj;
+                            z0 z0Var = vsVar2.jj;
                             int i = Build.VERSION.SDK_INT;
                             int pickImagesMaxLimit = (i >= 33 || (i >= 30 && SdkExtensions.getExtensionVersion(30) >= 2)) ? MediaStore.getPickImagesMaxLimit() : Integer.MAX_VALUE;
-                            q90 q90Var = q90.c;
+                            z90 z90Var = z90.c;
                             if (i >= 33 || (i >= 30 && SdkExtensions.getExtensionVersion(30) >= 2)) {
                                 MediaStore.getPickImagesMaxLimit();
                             }
-                            dg1 dg1Var = new dg1();
-                            dg1Var.a = t0.a;
+                            oh1 oh1Var = new oh1();
+                            oh1Var.a = t0.a;
                             if (i >= 33 || (i >= 30 && SdkExtensions.getExtensionVersion(30) >= 2)) {
                                 MediaStore.getPickImagesMaxLimit();
                             }
-                            dg1Var.a = u0.a;
-                            dg1Var.b = pickImagesMaxLimit;
-                            dg1Var.c = q90Var;
-                            z0Var.g3(dg1Var);
+                            oh1Var.a = u0.a;
+                            oh1Var.b = pickImagesMaxLimit;
+                            oh1Var.c = z90Var;
+                            z0Var.go(oh1Var);
                             return true;
                         }
                     });
                     popupMenu.show();
                 } else {
-                    lsVar.d.h(Integer.valueOf(R.string.chat_attach_max));
+                    vsVar.d.h(Integer.valueOf(R.string.chat_attach_max));
                 }
                 break;
             case 3:
-                ((m91) obj).a();
+                ((na1) obj).a();
                 break;
             case 4:
                 ((PopupWindow) obj).dismiss();
                 break;
             case 5:
-                Map map2 = MainActivity.D;
-                ((qi) obj).dismiss();
+                LinkedHashMap linkedHashMap2 = MainActivity.J;
+                ((wi) obj).dismiss();
                 break;
             case 6:
-                ((y91) obj).a();
+                ((ab1) obj).a();
                 break;
             case 7:
                 int i = MyGamesActivity.c2;

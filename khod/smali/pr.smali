@@ -1,79 +1,63 @@
 .class public final Lpr;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# instance fields
-.field public final synthetic c:B
+# static fields
+.field public static final synthetic a:Lpr;
 
-.field public final synthetic d:Ljava/net/HttpURLConnection;
+.field public static final b:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/net/HttpURLConnection;B)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 8
 
     .line 1
-    iput-byte p2, p0, Lpr;->c:B
+    new-instance v0, Lpr;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lpr;->d:Ljava/net/HttpURLConnection;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 6
+    sput-object v0, Lpr;->a:Lpr;
+
     .line 7
     .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final run()V
-    .locals 1
-
-    .line 1
-    iget-byte v0, p0, Lpr;->c:B
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lpr;->d:Ljava/net/HttpURLConnection;
-
-    .line 4
-    .line 5
-    packed-switch v0, :pswitch_data_0
-
-    .line 6
-    .line 7
-    .line 8
-    invoke-virtual {p0}, Ljava/net/HttpURLConnection;->disconnect()V
+    const-wide/16 v4, 0x1
 
     .line 9
     .line 10
+    const-wide/32 v6, 0x7ffffffe
+
     .line 11
-    return-void
-
     .line 12
-    :pswitch_0
-    invoke-virtual {p0}, Ljava/net/HttpURLConnection;->disconnect()V
-
     .line 13
+    const-string v1, "kotlinx.coroutines.channels.defaultBuffer"
+
     .line 14
     .line 15
-    return-void
+    const-wide/16 v2, 0x40
 
     .line 16
-    nop
-
     .line 17
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    invoke-static/range {v1 .. v7}, Lv41;->e2(Ljava/lang/String;JJJ)J
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-wide v0
+
+    .line 21
+    long-to-int v0, v0
+
+    .line 22
+    sput v0, Lpr;->b:I
+
+    .line 23
+    .line 24
+    return-void
 .end method

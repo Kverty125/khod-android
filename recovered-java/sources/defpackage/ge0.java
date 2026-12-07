@@ -1,62 +1,71 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.ArrayList;
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ge0 {
-    public final String a;
-    public final String b;
-    public final String c;
-    public final od0 d;
-    public final int e;
-    public final int f;
-    public final int g;
-    public final long h;
-    public final long ii;
+public final class ge0 extends f32 implements vk0 {
+    public final /* synthetic */ re0 g;
+    public final /* synthetic */ String h;
+    public final /* synthetic */ String ii;
+    public final /* synthetic */ ae0 jj;
+    public final /* synthetic */ Integer kk;
+    public final /* synthetic */ ue0 ll;
+    public final /* synthetic */ String mm;
 
-    public ge0(String str, String str2, String str3, od0 od0Var, int i, int i2, int i3, long j, long j2) {
-        str.getClass();
-        str2.getClass();
-        str3.getClass();
-        od0Var.getClass();
-        this.a = str;
-        this.b = str2;
-        this.c = str3;
-        this.d = od0Var;
-        this.e = i;
-        this.f = i2;
-        this.g = i3;
-        this.h = j;
-        this.ii = j2;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public ge0(re0 re0Var, String str, String str2, ae0 ae0Var, Integer num, ue0 ue0Var, String str3, s10 s10Var) {
+        super(2, s10Var);
+        this.g = re0Var;
+        this.h = str;
+        this.ii = str2;
+        this.jj = ae0Var;
+        this.kk = num;
+        this.ll = ue0Var;
+        this.mm = str3;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // defpackage.vk0
+    public final Object g(Object obj, Object obj2) {
+        return ((ge0) jj((s10) obj2, (v20) obj)).kk(zb2.a);
+    }
+
+    @Override // defpackage.gd
+    public final s10 jj(s10 s10Var, Object obj) {
+        return new ge0(this.g, this.h, this.ii, this.jj, this.kk, this.ll, this.mm, s10Var);
+    }
+
+    @Override // defpackage.gd
+    public final Object kk(Object obj) {
+        Object or1Var;
+        vq1 vq1Var;
+        jk2.h3(obj);
+        re0 re0Var = this.g;
+        ce0 ce0Var = (ce0) re0Var.nn.a();
+        o32 o32Var = re0Var.nn;
+        List listA = ((ce0) o32Var.a()).a();
+        try {
+            String string = re0Var.a.a.getSharedPreferences("study", 0).getString("repertoire", null);
+            if (string == null) {
+                vq1Var = new vq1();
+            } else {
+                or1Var = qj2.qq(string);
+                Object vq1Var2 = new vq1();
+                if (or1Var instanceof or1) {
+                    or1Var = vq1Var2;
+                }
+                vq1Var = (vq1) or1Var;
+            }
+        } catch (Throwable th) {
+            or1Var = new or1(th);
         }
-        if (!(obj instanceof ge0)) {
-            return false;
-        }
-        ge0 ge0Var = (ge0) obj;
-        return jq0.b(this.a, ge0Var.a) && jq0.b(this.b, ge0Var.b) && jq0.b(this.c, ge0Var.c) && this.d == ge0Var.d && this.e == ge0Var.e && this.f == ge0Var.f && this.g == ge0Var.g && this.h == ge0Var.h && this.ii == ge0Var.ii;
-    }
-
-    public final int hashCode() {
-        return Long.hashCode(this.ii) + in0.h(this.h, in0.d(this.g, in0.d(this.f, in0.d(this.e, (this.d.hashCode() + in0.f(in0.f(this.a.hashCode() * 31, 31, this.b), 31, this.c)) * 31, 31), 31), 31), 31);
-    }
-
-    public final String toString() {
-        StringBuilder sbSs = in0.ss("Entry(id=", this.a, ", kind=", this.b, ", theme=");
-        sbSs.append(this.c);
-        sbSs.append(", category=");
-        sbSs.append(this.d);
-        sbSs.append(", attempts=");
-        ow1.ww(sbSs, this.e, ", clean=", this.f, ", box=");
-        sbSs.append(this.g);
-        sbSs.append(", due=");
-        sbSs.append(this.h);
-        sbSs.append(", last=");
-        sbSs.append(this.ii);
-        sbSs.append(")");
-        return sbSs.toString();
+        ArrayList arrayListR = ty.r(listA, vq1Var.b());
+        ce0Var.getClass();
+        ArrayList arrayListC = ce0.c(arrayListR, this.h, this.ii, this.jj, this.kk);
+        ce0 ce0Var2 = (ce0) o32Var.a();
+        long jCurrentTimeMillis = System.currentTimeMillis();
+        ce0Var2.getClass();
+        return ce0.b(arrayListC, this.ll, jCurrentTimeMillis, this.mm);
     }
 }

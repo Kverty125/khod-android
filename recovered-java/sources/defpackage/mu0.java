@@ -1,231 +1,142 @@
 package defpackage;
 
-import java.util.AbstractList;
-import java.util.ConcurrentModificationException;
-import java.util.ListIterator;
+import java.lang.reflect.Constructor;
+import java.lang.reflect.InvocationTargetException;
+import java.lang.reflect.Method;
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.HashMap;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class mu0 implements ListIterator, nr0 {
-    public int d;
-    public int f;
-    public final zz g;
-    public final /* synthetic */ byte c = 0;
-    public int e = -1;
+public abstract class mu0 {
+    public static final HashMap a = new HashMap();
+    public static final HashMap b = new HashMap();
 
-    public mu0(ou0 ou0Var, int i) {
-        this.g = ou0Var;
-        this.d = i;
-        this.f = ((AbstractList) ou0Var).modCount;
-    }
-
-    public final void a() {
-        if (((AbstractList) ((nu0) this.g).g).modCount != this.f) {
-            throw new ConcurrentModificationException();
+    public static void a(Constructor constructor, Object obj) {
+        try {
+            constructor.newInstance(obj).getClass();
+            throw new ClassCastException();
+        } catch (IllegalAccessException e) {
+            throw new RuntimeException(e);
+        } catch (InstantiationException e2) {
+            throw new RuntimeException(e2);
+        } catch (InvocationTargetException e3) {
+            throw new RuntimeException(e3);
         }
     }
 
-    @Override // java.util.ListIterator
-    public final void add(Object obj) {
-        byte b = this.c;
-        zz zzVar = this.g;
-        switch (b) {
-            case 0:
-                a();
-                nu0 nu0Var = (nu0) zzVar;
-                int i = this.d;
-                this.d = i + 1;
-                nu0Var.add(i, obj);
-                this.e = -1;
-                this.f = ((AbstractList) nu0Var).modCount;
-                break;
-            default:
-                b();
-                ou0 ou0Var = (ou0) zzVar;
-                int i2 = this.d;
-                this.d = i2 + 1;
-                ou0Var.add(i2, obj);
-                this.e = -1;
-                this.f = ((AbstractList) ou0Var).modCount;
-                break;
+    /* JADX WARN: Code duplicated, block: B:52:0x00fa  */
+    /* JADX WARN: Code duplicated, block: B:63:0x0125  */
+    public static int b(Class cls) {
+        Constructor<?> declaredConstructor;
+        boolean zBooleanValue;
+        Class<?>[] interfaces;
+        HashMap map = a;
+        Integer num = (Integer) map.get(cls);
+        if (num != null) {
+            return num.intValue();
         }
-    }
-
-    public final void b() {
-        if (((AbstractList) ((ou0) this.g)).modCount != this.f) {
-            throw new ConcurrentModificationException();
-        }
-    }
-
-    @Override // java.util.ListIterator, java.util.Iterator
-    public final boolean hasNext() {
-        byte b = this.c;
-        zz zzVar = this.g;
-        switch (b) {
-            case 0:
-                return this.d < ((nu0) zzVar).e;
-            default:
-                return this.d < ((ou0) zzVar).d;
-        }
-    }
-
-    @Override // java.util.ListIterator
-    public final boolean hasPrevious() {
-        switch (this.c) {
-            case 0:
-                return this.d > 0;
-            default:
-                return this.d > 0;
-        }
-    }
-
-    @Override // java.util.ListIterator, java.util.Iterator
-    public final Object next() {
-        byte b = this.c;
-        zz zzVar = this.g;
-        switch (b) {
-            case 0:
-                a();
-                int i = this.d;
-                nu0 nu0Var = (nu0) zzVar;
-                if (i >= nu0Var.e) {
-                    e40.kk();
-                    return null;
+        int i = 1;
+        if (cls.getCanonicalName() != null) {
+            ArrayList arrayList = null;
+            try {
+                Package r3 = cls.getPackage();
+                String canonicalName = cls.getCanonicalName();
+                String name = r3 != null ? r3.getName() : "";
+                name.getClass();
+                if (name.length() != 0) {
+                    canonicalName.getClass();
+                    canonicalName = canonicalName.substring(name.length() + 1);
                 }
-                this.d = i + 1;
-                this.e = i;
-                return nu0Var.c[nu0Var.d + i];
-            default:
-                b();
-                int i2 = this.d;
-                ou0 ou0Var = (ou0) zzVar;
-                if (i2 >= ou0Var.d) {
-                    e40.kk();
-                    return null;
+                canonicalName.getClass();
+                String strConcat = m02.he(canonicalName, ".", "_").concat("_LifecycleAdapter");
+                if (name.length() != 0) {
+                    strConcat = name + '.' + strConcat;
                 }
-                this.d = i2 + 1;
-                this.e = i2;
-                return ou0Var.c[i2];
-        }
-    }
-
-    @Override // java.util.ListIterator
-    public final int nextIndex() {
-        switch (this.c) {
-            case 0:
-                break;
-        }
-        return this.d;
-    }
-
-    @Override // java.util.ListIterator
-    public final Object previous() {
-        byte b = this.c;
-        zz zzVar = this.g;
-        switch (b) {
-            case 0:
-                a();
-                int i = this.d;
-                if (i <= 0) {
-                    e40.kk();
-                    return null;
+                declaredConstructor = Class.forName(strConcat).getDeclaredConstructor(cls);
+                if (!declaredConstructor.isAccessible()) {
+                    declaredConstructor.setAccessible(true);
                 }
-                int i2 = i - 1;
-                this.d = i2;
-                this.e = i2;
-                nu0 nu0Var = (nu0) zzVar;
-                return nu0Var.c[nu0Var.d + i2];
-            default:
-                b();
-                int i3 = this.d;
-                if (i3 <= 0) {
-                    e40.kk();
-                    return null;
-                }
-                int i4 = i3 - 1;
-                this.d = i4;
-                this.e = i4;
-                return ((ou0) zzVar).c[i4];
-        }
-    }
-
-    @Override // java.util.ListIterator
-    public final int previousIndex() {
-        int i;
-        switch (this.c) {
-            case 0:
-                i = this.d;
-                break;
-            default:
-                i = this.d;
-                break;
-        }
-        return i - 1;
-    }
-
-    @Override // java.util.ListIterator, java.util.Iterator
-    public final void remove() {
-        byte b = this.c;
-        zz zzVar = this.g;
-        switch (b) {
-            case 0:
-                nu0 nu0Var = (nu0) zzVar;
-                a();
-                int i = this.e;
-                if (i == -1) {
-                    e40.f("Call next() or previous() before removing element from the iterator.");
+            } catch (ClassNotFoundException unused) {
+                declaredConstructor = null;
+            } catch (NoSuchMethodException e) {
+                throw new RuntimeException(e);
+            }
+            HashMap map2 = b;
+            if (declaredConstructor != null) {
+                map2.put(cls, r40.b3(declaredConstructor));
+            } else {
+                ix ixVar = ix.c;
+                HashMap map3 = ixVar.b;
+                Boolean bool = (Boolean) map3.get(cls);
+                if (bool != null) {
+                    zBooleanValue = bool.booleanValue();
                 } else {
-                    nu0Var.c(i);
-                    this.d = this.e;
-                    this.e = -1;
-                    this.f = ((AbstractList) nu0Var).modCount;
+                    try {
+                        Method[] declaredMethods = cls.getDeclaredMethods();
+                        int length = declaredMethods.length;
+                        int i2 = 0;
+                        while (true) {
+                            if (i2 >= length) {
+                                map3.put(cls, Boolean.FALSE);
+                                zBooleanValue = false;
+                                break;
+                            }
+                            if (((ud1) declaredMethods[i2].getAnnotation(ud1.class)) != null) {
+                                ixVar.a(cls, declaredMethods);
+                                zBooleanValue = true;
+                                break;
+                            }
+                            i2++;
+                        }
+                    } catch (NoClassDefFoundError e2) {
+                        throw new IllegalArgumentException("The observer class has some methods that use newer APIs which are not available in the current OS version. Lifecycles cannot access even other methods so you should make sure that your observer classes only access framework classes that are available in your min API level OR use lifecycle:compiler annotation processor.", e2);
+                    }
                 }
-                break;
-            default:
-                ou0 ou0Var = (ou0) zzVar;
-                b();
-                int i2 = this.e;
-                if (i2 == -1) {
-                    e40.f("Call next() or previous() before removing element from the iterator.");
-                } else {
-                    ou0Var.c(i2);
-                    this.d = this.e;
-                    this.e = -1;
-                    this.f = ((AbstractList) ou0Var).modCount;
+                if (!zBooleanValue) {
+                    Class superclass = cls.getSuperclass();
+                    if (superclass == null || !hu0.class.isAssignableFrom(superclass)) {
+                        interfaces = cls.getInterfaces();
+                        interfaces.getClass();
+                        for (Class<?> cls2 : interfaces) {
+                            if (cls2 == null && hu0.class.isAssignableFrom(cls2)) {
+                                cls2.getClass();
+                                if (b(cls2) != 1) {
+                                    if (arrayList == null) {
+                                        arrayList = new ArrayList();
+                                    }
+                                    Object obj = map2.get(cls2);
+                                    obj.getClass();
+                                    arrayList.addAll((Collection) obj);
+                                }
+                            }
+                        }
+                        if (arrayList != null) {
+                            map2.put(cls, arrayList);
+                        }
+                    } else {
+                        superclass.getClass();
+                        if (b(superclass) != 1) {
+                            Object obj2 = map2.get(superclass);
+                            obj2.getClass();
+                            arrayList = new ArrayList((Collection) obj2);
+                            interfaces = cls.getInterfaces();
+                            interfaces.getClass();
+                            while (i < r7) {
+                                if (cls2 == null) {
+                                }
+                            }
+                            if (arrayList != null) {
+                                map2.put(cls, arrayList);
+                            }
+                        }
+                    }
                 }
-                break;
+            }
+            i = 2;
         }
-    }
-
-    @Override // java.util.ListIterator
-    public final void set(Object obj) {
-        byte b = this.c;
-        zz zzVar = this.g;
-        switch (b) {
-            case 0:
-                a();
-                int i = this.e;
-                if (i == -1) {
-                    e40.f("Call next() or previous() before replacing element from the iterator.");
-                } else {
-                    ((nu0) zzVar).set(i, obj);
-                }
-                break;
-            default:
-                b();
-                int i2 = this.e;
-                if (i2 == -1) {
-                    e40.f("Call next() or previous() before replacing element from the iterator.");
-                } else {
-                    ((ou0) zzVar).set(i2, obj);
-                }
-                break;
-        }
-    }
-
-    public mu0(nu0 nu0Var, int i) {
-        this.g = nu0Var;
-        this.d = i;
-        this.f = ((AbstractList) nu0Var).modCount;
+        map.put(cls, Integer.valueOf(i));
+        return i;
     }
 }

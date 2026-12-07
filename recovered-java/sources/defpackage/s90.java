@@ -1,45 +1,29 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class s90 {
-    public final u90 a;
-    public final boolean b;
-    public final String c;
+    public final int a;
+    public final byte b;
+    public final long c;
+    public final ku1 d;
+    public boolean e;
 
-    public s90(u90 u90Var, boolean z, String str, int i) {
-        u90Var = (i & 1) != 0 ? null : u90Var;
-        z = (i & 2) != 0 ? true : z;
-        str = (i & 4) != 0 ? null : str;
-        this.a = u90Var;
-        this.b = z;
-        this.c = str;
+    /* JADX WARN: Multi-variable type inference failed */
+    public s90(int i, int i2, long j, boolean z) {
+        this.a = i;
+        this.b = i2;
+        this.c = j;
+        this.d = new ku1(5, z);
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof s90)) {
+    public final boolean a(int i, int i2, long j, String str) {
+        str.getClass();
+        ku1 ku1Var = this.d;
+        if (!ku1Var.a(i, i2, str) || this.e || i >= this.a || i < this.b || j < this.c || !ku1Var.b()) {
             return false;
         }
-        s90 s90Var = (s90) obj;
-        return jq0.b(this.a, s90Var.a) && this.b == s90Var.b && jq0.b(this.c, s90Var.c);
-    }
-
-    public final int hashCode() {
-        u90 u90Var = this.a;
-        int iF = ow1.f((u90Var == null ? 0 : u90Var.hashCode()) * 31, 31, this.b);
-        String str = this.c;
-        return iF + (str != null ? str.hashCode() : 0);
-    }
-
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("Decision(tap=");
-        sb.append(this.a);
-        sb.append(", block=");
-        sb.append(this.b);
-        sb.append(", rules=");
-        return ow1.rr(sb, this.c, ")");
+        this.e = true;
+        return true;
     }
 }

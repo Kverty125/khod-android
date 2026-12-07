@@ -1,20 +1,16 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import android.net.Uri;
+import android.os.Bundle;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class k10 implements n20 {
-    public final e20 c;
+public interface k10 {
+    o10 build();
 
-    public k10(e20 e20Var) {
-        this.c = e20Var;
-    }
+    void d(Uri uri);
 
-    @Override // defpackage.n20
-    public final e20 b() {
-        return this.c;
-    }
+    void f(int i);
 
-    public final String toString() {
-        return "CoroutineScope(coroutineContext=" + this.c + ')';
-    }
+    void setExtras(Bundle bundle);
 }

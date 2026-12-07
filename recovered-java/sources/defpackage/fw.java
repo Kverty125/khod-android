@@ -1,78 +1,153 @@
 package defpackage;
 
-import java.util.Comparator;
-import java.util.LinkedHashMap;
+import com.chess.assistant.ChessAccessibilityService;
+import java.util.ArrayList;
+import java.util.regex.Pattern;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class fw implements Comparator {
-    public final /* synthetic */ byte a;
-    public final /* synthetic */ Object b;
-    public final /* synthetic */ Object c;
+public abstract class fw {
+    public static final gq1 a = new gq1("\\b(white|brancas|blancas|blancs|weiß|weiss|bianco|bianchi|beyaz|białe|wit|putih)\\b|бел", 0);
+    public static final gq1 b = new gq1("\\b(black|pretas|negras|noirs|schwarz|nero|neri|siyah|czarne|zwart|hitam)\\b|черн|чёрн", 0);
+    public static final gq1 c = new gq1("^(\\d+)\\.\\s*\\S+");
+    public static final gq1 d = new gq1("^\\S+\\s*\\.(\\d+)$");
 
-    public /* synthetic */ fw(Object obj, Object obj2, byte b) {
-        this.a = b;
-        this.b = obj;
-        this.c = obj2;
+    public static boolean a(String str) {
+        str.getClass();
+        return str.equals("chessprince") || str.equals("gamovation") || str.equals("aifactory") || str.equals("splend") || str.equals("chessvision");
     }
 
-    @Override // java.util.Comparator
-    public final int compare(Object obj, Object obj2) {
-        byte b = this.a;
-        Object obj3 = this.b;
-        Object obj4 = this.c;
-        switch (b) {
-            case 0:
-                float[] fArr = (float[]) obj4;
-                float[][] fArr2 = ((gw) obj3).b;
-                int iIntValue = ((Number) obj).intValue();
-                float fAbs = 0.0f;
-                float fAbs2 = 0.0f;
-                for (int i = 0; i < 256; i++) {
-                    float[] fArr3 = fArr2[iIntValue];
-                    int i2 = i * 3;
-                    fArr3.getClass();
-                    fArr.getClass();
-                    fAbs2 += Math.abs(fArr3[i2 + 2] - fArr[2]) + ow1.c(fArr3[i2 + 1], fArr[1], Math.abs(fArr3[i2] - fArr[0]));
+    public static boolean b(String str) {
+        str.getClass();
+        return a(str) || str.equals("chessforall");
+    }
+
+    public static String c(String str) {
+        str.getClass();
+        switch (str) {
+            case "chessprince":
+                return "com.jetstartgames.chess";
+            case "aifactory":
+                return "uk.co.aifactory.chessfree";
+            case "chessvision":
+                String str2 = qf1.a;
+                ChessAccessibilityService chessAccessibilityService = ChessAccessibilityService.d2;
+                String strC = ks1.c();
+                String str3 = qf1.a;
+                if (str3 == null || !str3.equals(strC) || qf1.c(str3)) {
+                    return null;
                 }
-                Float fValueOf = Float.valueOf(fAbs2);
-                int iIntValue2 = ((Number) obj2).intValue();
-                for (int i3 = 0; i3 < 256; i3++) {
-                    float[] fArr4 = fArr2[iIntValue2];
-                    int i4 = i3 * 3;
-                    fArr4.getClass();
-                    fArr.getClass();
-                    fAbs += Math.abs(fArr4[i4 + 2] - fArr[2]) + ow1.c(fArr4[i4 + 1], fArr[1], Math.abs(fArr4[i4] - fArr[0]));
-                }
-                return fValueOf.compareTo(Float.valueOf(fAbs));
-            case 1:
-                nv1 nv1Var = ((ao0) obj4).f;
-                int iCompare = ((nd1) obj3).compare(obj, obj2);
-                if (iCompare != 0) {
-                    return iCompare;
-                }
-                qo1 qo1Var = dh.a;
-                return Integer.valueOf(dh.b1(nv1Var, (yw1) obj)).compareTo(Integer.valueOf(dh.b1(nv1Var, (yw1) obj2)));
-            case 2:
-                LinkedHashMap linkedHashMap = (LinkedHashMap) obj4;
-                int iCompare2 = ((ul) obj3).compare(obj, obj2);
-                if (iCompare2 != 0) {
-                    return iCompare2;
-                }
-                d82 d82Var = (d82) linkedHashMap.get(((z72) obj).a);
-                Integer numValueOf = d82Var != null ? Integer.valueOf(d82Var.a) : 0;
-                d82 d82Var2 = (d82) linkedHashMap.get(((z72) obj2).a);
-                return numValueOf.compareTo(d82Var2 != null ? Integer.valueOf(d82Var2.a) : 0);
+                return str3;
+            case "splend":
+                return "com.splendapps.checkmate";
+            case "gamovation":
+                return "com.gamovation.chessclubpilot";
+            case "chessforall":
+                return "mkisly.chess";
             default:
-                LinkedHashMap linkedHashMap2 = (LinkedHashMap) obj4;
-                int iCompare3 = ((fw) obj3).compare(obj, obj2);
-                if (iCompare3 != 0) {
-                    return iCompare3;
-                }
-                d82 d82Var3 = (d82) linkedHashMap2.get(((z72) obj).a);
-                Long lValueOf = d82Var3 != null ? Long.valueOf(d82Var3.b) : 0L;
-                d82 d82Var4 = (d82) linkedHashMap2.get(((z72) obj2).a);
-                return lValueOf.compareTo(d82Var4 != null ? Long.valueOf(d82Var4.b) : 0L);
+                return null;
         }
+    }
+
+    /* JADX WARN: Code duplicated, block: B:46:0x00d7  */
+    public static Character d(String str, ArrayList arrayList) {
+        Character ch;
+        str.getClass();
+        int iHashCode = str.hashCode();
+        if (iHashCode != -2072950711) {
+            if (iHashCode != -895862580) {
+                if (iHashCode == 1933210424 && str.equals("chessforall")) {
+                    Integer numE = e(arrayList, "scoresLeftView", c);
+                    Integer numE2 = e(arrayList, "scoresRightView", d);
+                    if (numE != null || numE2 != null) {
+                        if (numE2 == null) {
+                            if (numE != null && numE.intValue() == 1) {
+                                return 'b';
+                            }
+                        } else if (numE != null) {
+                            if (numE.intValue() != numE2.intValue() + 1) {
+                                if (numE.equals(numE2)) {
+                                    return 'w';
+                                }
+                            }
+                            return 'b';
+                        }
+                    }
+                }
+            } else if (str.equals("splend")) {
+                return ky1.jj(arrayList);
+            }
+        } else if (str.equals("chessprince")) {
+            ArrayList arrayList2 = new ArrayList();
+            int size = arrayList.size();
+            int i = 0;
+            int i2 = 0;
+            while (i2 < size) {
+                Object obj = arrayList.get(i2);
+                i2++;
+                if (yq0.a(((yg1) obj).c, "com.jetstartgames.chess:id/textInfo")) {
+                    arrayList2.add(obj);
+                }
+            }
+            ArrayList arrayList3 = new ArrayList();
+            int size2 = arrayList2.size();
+            while (i < size2) {
+                Object obj2 = arrayList2.get(i);
+                i++;
+                String str2 = (String) ((yg1) obj2).d;
+                boolean zA = a.a(str2);
+                if (zA != b.a(str2)) {
+                    Pattern patternCompile = Pattern.compile("^\\s*\\d+\\.");
+                    patternCompile.getClass();
+                    if (patternCompile.matcher(str2).find()) {
+                        ch = zA ? 'w' : 'b';
+                    } else {
+                        ch = null;
+                    }
+                } else {
+                    ch = null;
+                }
+                if (ch != null) {
+                    arrayList3.add(ch);
+                }
+            }
+            return (Character) ty.z(ty.K(ty.N(arrayList3)));
+        }
+        return null;
+    }
+
+    public static final Integer e(ArrayList arrayList, String str, gq1 gq1Var) {
+        String str2;
+        ArrayList arrayList2 = new ArrayList();
+        int size = arrayList.size();
+        int i = 0;
+        int i2 = 0;
+        while (i2 < size) {
+            Object obj = arrayList.get(i2);
+            i2++;
+            if (yq0.a(((yg1) obj).c, "mkisly.chess:id/".concat(str))) {
+                arrayList2.add(obj);
+            }
+        }
+        ArrayList arrayList3 = new ArrayList();
+        int size2 = arrayList2.size();
+        int i3 = 0;
+        while (i3 < size2) {
+            Object obj2 = arrayList2.get(i3);
+            i3++;
+            az.go(arrayList3, e02.p((CharSequence) ((yg1) obj2).d));
+        }
+        ArrayList arrayList4 = new ArrayList();
+        int size3 = arrayList3.size();
+        while (i < size3) {
+            Object obj3 = arrayList3.get(i);
+            i++;
+            m11 m11VarB = gq1.b(gq1Var, e02.K((String) obj3).toString());
+            Integer num = (m11VarB == null || (str2 = (String) ((l11) m11VarB.a()).get(1)) == null) ? null : l02.to(str2);
+            if (num != null) {
+                arrayList4.add(num);
+            }
+        }
+        return (Integer) ty.k(arrayList4);
     }
 }

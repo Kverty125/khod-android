@@ -1,185 +1,68 @@
 package defpackage;
 
-import android.content.ComponentName;
-import android.content.Context;
-import android.content.Intent;
+import android.content.DialogInterface;
 import android.view.KeyEvent;
-import android.view.Menu;
-import android.view.MenuItem;
-import android.view.SubMenu;
+import android.view.View;
+import android.view.Window;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class u21 extends j5 implements Menu {
-    public final b21 c;
+public final class u21 implements DialogInterface.OnKeyListener, DialogInterface.OnClickListener, DialogInterface.OnDismissListener, i31 {
+    public t21 c;
+    public w1 d;
+    public fv0 e;
 
-    public u21(Context context, b21 b21Var) {
-        super(context);
-        if (b21Var != null) {
-            this.c = b21Var;
-        } else {
-            e40.qq("Wrapped Object can not be null.");
-            throw null;
+    @Override // defpackage.i31
+    public final void a(t21 t21Var, boolean z) {
+        w1 w1Var;
+        if ((z || t21Var == this.c) && (w1Var = this.d) != null) {
+            w1Var.dismiss();
         }
     }
 
-    @Override // android.view.Menu
-    public final MenuItem add(CharSequence charSequence) {
-        return f(this.c.a(0, 0, 0, charSequence));
+    @Override // defpackage.i31
+    public final boolean mm(t21 t21Var) {
+        return false;
     }
 
-    @Override // android.view.Menu
-    public final int addIntentOptions(int i, int i2, int i3, ComponentName componentName, Intent[] intentArr, Intent intent, int i4, MenuItem[] menuItemArr) {
-        MenuItem[] menuItemArr2 = menuItemArr != null ? new MenuItem[menuItemArr.length] : null;
-        int iAddIntentOptions = this.c.addIntentOptions(i, i2, i3, componentName, intentArr, intent, i4, menuItemArr2);
-        if (menuItemArr2 != null) {
-            int length = menuItemArr2.length;
-            for (int i5 = 0; i5 < length; i5++) {
-                menuItemArr[i5] = f(menuItemArr2[i5]);
+    @Override // android.content.DialogInterface.OnClickListener
+    public final void onClick(DialogInterface dialogInterface, int i) {
+        t21 t21Var = this.c;
+        fv0 fv0Var = this.e;
+        ev0 ev0Var = fv0Var.h;
+        if (ev0Var == null) {
+            ev0Var = new ev0(fv0Var);
+            fv0Var.h = ev0Var;
+        }
+        t21Var.qq(ev0Var.getItem(i), null, 0);
+    }
+
+    @Override // android.content.DialogInterface.OnDismissListener
+    public final void onDismiss(DialogInterface dialogInterface) {
+        this.e.a(this.c, true);
+    }
+
+    @Override // android.content.DialogInterface.OnKeyListener
+    public final boolean onKey(DialogInterface dialogInterface, int i, KeyEvent keyEvent) {
+        Window window;
+        View decorView;
+        KeyEvent.DispatcherState keyDispatcherState;
+        View decorView2;
+        KeyEvent.DispatcherState keyDispatcherState2;
+        t21 t21Var = this.c;
+        if (i == 82 || i == 4) {
+            if (keyEvent.getAction() == 0 && keyEvent.getRepeatCount() == 0) {
+                Window window2 = this.d.getWindow();
+                if (window2 != null && (decorView2 = window2.getDecorView()) != null && (keyDispatcherState2 = decorView2.getKeyDispatcherState()) != null) {
+                    keyDispatcherState2.startTracking(keyEvent, this);
+                    return true;
+                }
+            } else if (keyEvent.getAction() == 1 && !keyEvent.isCanceled() && (window = this.d.getWindow()) != null && (decorView = window.getDecorView()) != null && (keyDispatcherState = decorView.getKeyDispatcherState()) != null && keyDispatcherState.isTracking(keyEvent)) {
+                t21Var.c(true);
+                dialogInterface.dismiss();
+                return true;
             }
         }
-        return iAddIntentOptions;
-    }
-
-    @Override // android.view.Menu
-    public final SubMenu addSubMenu(CharSequence charSequence) {
-        return this.c.addSubMenu(0, 0, 0, charSequence);
-    }
-
-    @Override // android.view.Menu
-    public final void clear() {
-        wv1 wv1Var = (wv1) this.b;
-        if (wv1Var != null) {
-            wv1Var.clear();
-        }
-        this.c.clear();
-    }
-
-    @Override // android.view.Menu
-    public final void close() {
-        this.c.close();
-    }
-
-    @Override // android.view.Menu
-    public final MenuItem findItem(int i) {
-        return f(this.c.findItem(i));
-    }
-
-    @Override // android.view.Menu
-    public final MenuItem getItem(int i) {
-        return f(this.c.getItem(i));
-    }
-
-    @Override // android.view.Menu
-    public final boolean hasVisibleItems() {
-        return this.c.hasVisibleItems();
-    }
-
-    @Override // android.view.Menu
-    public final boolean isShortcutKey(int i, KeyEvent keyEvent) {
-        return this.c.isShortcutKey(i, keyEvent);
-    }
-
-    @Override // android.view.Menu
-    public final boolean performIdentifierAction(int i, int i2) {
-        return this.c.performIdentifierAction(i, i2);
-    }
-
-    @Override // android.view.Menu
-    public final boolean performShortcut(int i, KeyEvent keyEvent, int i2) {
-        return this.c.performShortcut(i, keyEvent, i2);
-    }
-
-    @Override // android.view.Menu
-    public final void removeGroup(int i) {
-        if (((wv1) this.b) != null) {
-            int i2 = 0;
-            while (true) {
-                wv1 wv1Var = (wv1) this.b;
-                if (i2 >= wv1Var.e) {
-                    break;
-                }
-                if (((b12) wv1Var.e(i2)).getGroupId() == i) {
-                    ((wv1) this.b).f(i2);
-                    i2--;
-                }
-                i2++;
-            }
-        }
-        this.c.removeGroup(i);
-    }
-
-    @Override // android.view.Menu
-    public final void removeItem(int i) {
-        if (((wv1) this.b) != null) {
-            int i2 = 0;
-            while (true) {
-                wv1 wv1Var = (wv1) this.b;
-                if (i2 >= wv1Var.e) {
-                    break;
-                }
-                if (((b12) wv1Var.e(i2)).getItemId() == i) {
-                    ((wv1) this.b).f(i2);
-                    break;
-                }
-                i2++;
-            }
-        }
-        this.c.removeItem(i);
-    }
-
-    @Override // android.view.Menu
-    public final void setGroupCheckable(int i, boolean z, boolean z2) {
-        this.c.setGroupCheckable(i, z, z2);
-    }
-
-    @Override // android.view.Menu
-    public final void setGroupEnabled(int i, boolean z) {
-        this.c.setGroupEnabled(i, z);
-    }
-
-    @Override // android.view.Menu
-    public final void setGroupVisible(int i, boolean z) {
-        this.c.setGroupVisible(i, z);
-    }
-
-    @Override // android.view.Menu
-    public final void setQwertyMode(boolean z) {
-        this.c.setQwertyMode(z);
-    }
-
-    @Override // android.view.Menu
-    public final int size() {
-        return this.c.f.size();
-    }
-
-    @Override // android.view.Menu
-    public final SubMenu addSubMenu(int i) {
-        return this.c.addSubMenu(i);
-    }
-
-    @Override // android.view.Menu
-    public final SubMenu addSubMenu(int i, int i2, int i3, CharSequence charSequence) {
-        return this.c.addSubMenu(i, i2, i3, charSequence);
-    }
-
-    @Override // android.view.Menu
-    public final SubMenu addSubMenu(int i, int i2, int i3, int i4) {
-        return this.c.addSubMenu(i, i2, i3, i4);
-    }
-
-    @Override // android.view.Menu
-    public final MenuItem add(int i) {
-        return f(this.c.add(i));
-    }
-
-    @Override // android.view.Menu
-    public final MenuItem add(int i, int i2, int i3, CharSequence charSequence) {
-        return f(this.c.a(i, i2, i3, charSequence));
-    }
-
-    @Override // android.view.Menu
-    public final MenuItem add(int i, int i2, int i3, int i4) {
-        return f(this.c.add(i, i2, i3, i4));
+        return t21Var.performShortcut(i, keyEvent, 0);
     }
 }

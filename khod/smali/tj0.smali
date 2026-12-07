@@ -1,62 +1,103 @@
 .class public final Ltj0;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+
+# static fields
+.field public static final ll:[I
 
 
 # instance fields
-.field public final a:Ljava/util/concurrent/Executor;
+.field public a:I
 
-.field public final b:Ljava/lang/Object;
+.field public b:I
 
-.field public c:Z
+.field public c:I
 
-.field public final d:Ljava/util/ArrayList;
+.field public d:J
+
+.field public e:I
+
+.field public f:J
+
+.field public g:I
+
+.field public h:J
+
+.field public ii:J
+
+.field public final jj:[I
+
+.field public final kk:[I
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/concurrent/Executor;Loz;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    const/16 v0, 0x9
+
+    .line 2
+    .line 3
+    new-array v0, v0, [I
+
+    .line 4
+    .line 5
+    fill-array-data v0, :array_0
+
+    .line 6
+    .line 7
+    .line 8
+    sput-object v0, Ltj0;->ll:[I
+
+    .line 9
+    .line 10
+    return-void
+
+    .line 11
+    :array_0
+    .array-data 4
+        0x8
+        0x10
+        0x20
+        0x32
+        0x64
+        0xfa
+        0x2bc
+        0x7d0
+        0xea60
+    .end array-data
+.end method
+
+.method public constructor <init>()V
+    .locals 2
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/16 v0, 0x9
 
     .line 5
     .line 6
+    new-array v1, v0, [I
+
     .line 7
-    iput-object p1, p0, Ltj0;->a:Ljava/util/concurrent/Executor;
-
     .line 8
+    iput-object v1, p0, Ltj0;->jj:[I
+
     .line 9
-    new-instance p1, Ljava/lang/Object;
-
     .line 10
-    .line 11
-    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
+    new-array v0, v0, [I
 
+    .line 11
     .line 12
+    iput-object v0, p0, Ltj0;->kk:[I
+
     .line 13
     .line 14
-    iput-object p1, p0, Ltj0;->b:Ljava/lang/Object;
-
-    .line 15
-    .line 16
-    new-instance p1, Ljava/util/ArrayList;
-
-    .line 17
-    .line 18
-    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
-
-    .line 19
-    .line 20
-    .line 21
-    iput-object p1, p0, Ltj0;->d:Ljava/util/ArrayList;
-
-    .line 22
-    .line 23
     return-void
 .end method

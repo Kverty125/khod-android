@@ -1,46 +1,84 @@
 package defpackage;
 
-import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class bq2 extends j40 {
-    public final AtomicReferenceFieldUpdater e;
-    public final AtomicReferenceFieldUpdater f;
-    public final AtomicReferenceFieldUpdater g;
-    public final AtomicReferenceFieldUpdater h;
-    public final AtomicReferenceFieldUpdater ii;
+public final class bq2 extends cq2 {
+    public final byte[] e;
+    public final int f;
+    public final int g;
 
-    public bq2(AtomicReferenceFieldUpdater atomicReferenceFieldUpdater, AtomicReferenceFieldUpdater atomicReferenceFieldUpdater2, AtomicReferenceFieldUpdater atomicReferenceFieldUpdater3, AtomicReferenceFieldUpdater atomicReferenceFieldUpdater4, AtomicReferenceFieldUpdater atomicReferenceFieldUpdater5) {
-        this.e = atomicReferenceFieldUpdater;
-        this.f = atomicReferenceFieldUpdater2;
-        this.g = atomicReferenceFieldUpdater3;
-        this.h = atomicReferenceFieldUpdater4;
-        this.ii = atomicReferenceFieldUpdater5;
+    public bq2(byte[] bArr, int i, int i2) {
+        cq2.ii(i, i + i2, bArr.length);
+        this.e = bArr;
+        this.f = i;
+        this.g = i2;
     }
 
-    @Override // defpackage.j40
-    public final void an(dr2 dr2Var, Thread thread) {
-        this.e.lazySet(dr2Var, thread);
+    @Override // defpackage.cq2
+    public final byte b(int i) {
+        int i2 = this.g;
+        if (((i2 - (i + 1)) | i) >= 0) {
+            return this.e[this.f + i];
+        }
+        if (i < 0) {
+            throw new ArrayIndexOutOfBoundsException(uj0.nn("Index < 0: ", i));
+        }
+        throw new ArrayIndexOutOfBoundsException(uj0.mm(i, i2, "Index > length: ", ", "));
     }
 
-    @Override // defpackage.j40
-    public final boolean be(lr2 lr2Var, dp2 dp2Var, dp2 dp2Var2) {
-        return jq0.e0(this.h, lr2Var, dp2Var, dp2Var2);
+    @Override // defpackage.cq2
+    public final byte c(int i) {
+        return this.e[this.f + i];
     }
 
-    @Override // defpackage.j40
-    public final boolean in(lr2 lr2Var, dr2 dr2Var, dr2 dr2Var2) {
-        return jq0.e0(this.g, lr2Var, dr2Var, dr2Var2);
+    @Override // defpackage.cq2
+    public final int d(int i, int i2) {
+        return uq2.a(i, this.e, this.f, i2);
     }
 
-    @Override // defpackage.j40
-    public final boolean is(lr2 lr2Var, Object obj, Object obj2) {
-        return jq0.e0(this.ii, lr2Var, obj, obj2);
+    @Override // defpackage.cq2
+    public final int e() {
+        return this.g;
     }
 
-    @Override // defpackage.j40
-    public final void or(dr2 dr2Var, dr2 dr2Var2) {
-        this.f.lazySet(dr2Var, dr2Var2);
+    @Override // defpackage.cq2
+    public final cq2 f(int i, int i2) {
+        int iIi = cq2.ii(i, i2, this.g);
+        if (iIi == 0) {
+            return cq2.d;
+        }
+        return new bq2(this.e, this.f + i, iIi);
+    }
+
+    @Override // defpackage.cq2
+    public final void g(eq2 eq2Var) {
+        eq2Var.b(this.e, this.f, this.g);
+    }
+
+    @Override // defpackage.cq2
+    public final boolean h(cq2 cq2Var) {
+        boolean z = cq2Var instanceof dq2;
+        if (!z && !(cq2Var instanceof bq2)) {
+            return cq2Var.h(this);
+        }
+        int iE = cq2Var.e();
+        int i = this.g;
+        if (i > iE) {
+            throw new IllegalArgumentException("Length too large: " + i + i);
+        }
+        if (i > cq2Var.e()) {
+            m40.qq(uj0.mm(i, cq2Var.e(), "Ran off end of other: 0, ", ", "));
+            return false;
+        }
+        byte[] bArr = this.e;
+        int i2 = this.f;
+        if (z) {
+            return cq2.kk(bArr, i2, ((dq2) cq2Var).e, 0, i);
+        }
+        if (!(cq2Var instanceof bq2)) {
+            return cq2Var.f(0, i).equals(f(i2, i + i2));
+        }
+        bq2 bq2Var = (bq2) cq2Var;
+        return cq2.kk(bArr, i2, bq2Var.e, bq2Var.f, i);
     }
 }

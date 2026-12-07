@@ -1,53 +1,20 @@
 .class public abstract Le42;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-
-# static fields
-.field public static final synthetic a:I
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 6
+.method public static a(Landroid/app/job/JobParameters;)Landroid/net/Network;
+    .locals 0
 
     .line 1
-    const-string v4, "analyzeMoves"
+    invoke-virtual {p0}, Landroid/app/job/JobParameters;->getNetwork()Landroid/net/Network;
 
     .line 2
     .line 3
-    const-string v5, "showEval"
-
     .line 4
+    move-result-object p0
+
     .line 5
-    const-string v0, "showArrows"
-
-    .line 6
-    .line 7
-    const-string v1, "hideSuggestions"
-
-    .line 8
-    .line 9
-    const-string v2, "autoPlay"
-
-    .line 10
-    .line 11
-    const-string v3, "endgameBoost"
-
-    .line 12
-    .line 13
-    filled-new-array/range {v0 .. v5}, [Ljava/lang/String;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object v0
-
-    .line 17
-    invoke-static {v0}, Lbu1;->f0([Ljava/lang/Object;)Ljava/util/Set;
-
-    .line 18
-    .line 19
-    .line 20
-    return-void
+    return-object p0
 .end method

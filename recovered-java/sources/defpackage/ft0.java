@@ -1,47 +1,61 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import android.view.View;
+import android.widget.AdapterView;
+import android.widget.Spinner;
+import com.chess.assistant.play.LibraryActivity;
+import com.chess.assistant.study.StudyActivity;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ft0 {
-    public final Integer a;
-    public final Integer b;
-    public final Integer c;
-    public final Integer d;
-    public final Integer e;
+public final class ft0 implements AdapterView.OnItemSelectedListener {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ Object d;
 
-    public ft0(Integer num, Integer num2, Integer num3, Integer num4, Integer num5) {
-        this.a = num;
-        this.b = num2;
-        this.c = num3;
-        this.d = num4;
-        this.e = num5;
+    public /* synthetic */ ft0(Object obj, byte b) {
+        this.c = b;
+        this.d = obj;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    private final void a(AdapterView adapterView) {
+    }
+
+    private final void b(AdapterView adapterView) {
+    }
+
+    private final void c(AdapterView adapterView) {
+    }
+
+    @Override // android.widget.AdapterView.OnItemSelectedListener
+    public final void onItemSelected(AdapterView adapterView, View view, int i, long j) {
+        n90 n90Var;
+        byte b = this.c;
+        Object obj = this.d;
+        switch (b) {
+            case 0:
+                int i2 = LibraryActivity.f3;
+                ((LibraryActivity) obj).a3();
+                return;
+            case 1:
+                if (i == -1 || (n90Var = ((mv0) obj).e) == null) {
+                    return;
+                }
+                n90Var.setListSelectionHidden(false);
+                return;
+            default:
+                Spinner spinner = ((StudyActivity) obj).b2;
+                if (spinner != null) {
+                    spinner.setVisibility(i != 1 ? 8 : 0);
+                    return;
+                } else {
+                    yq0.d2("rule");
+                    throw null;
+                }
         }
-        if (!(obj instanceof ft0)) {
-            return false;
-        }
-        ft0 ft0Var = (ft0) obj;
-        return jq0.b(this.a, ft0Var.a) && jq0.b(this.b, ft0Var.b) && jq0.b(this.c, ft0Var.c) && jq0.b(this.d, ft0Var.d) && jq0.b(this.e, ft0Var.e);
     }
 
-    public final int hashCode() {
-        Integer num = this.a;
-        int iHashCode = (num == null ? 0 : num.hashCode()) * 31;
-        Integer num2 = this.b;
-        int iHashCode2 = (iHashCode + (num2 == null ? 0 : num2.hashCode())) * 31;
-        Integer num3 = this.c;
-        int iHashCode3 = (iHashCode2 + (num3 == null ? 0 : num3.hashCode())) * 31;
-        Integer num4 = this.d;
-        int iHashCode4 = (iHashCode3 + (num4 == null ? 0 : num4.hashCode())) * 31;
-        Integer num5 = this.e;
-        return iHashCode4 + (num5 != null ? num5.hashCode() : 0);
-    }
-
-    public final String toString() {
-        return "Tile(background=" + this.a + ", edge=" + this.b + ", ring=" + this.c + ", centre=" + this.d + ", outsideDot=" + this.e + ")";
+    @Override // android.widget.AdapterView.OnItemSelectedListener
+    public final void onNothingSelected(AdapterView adapterView) {
+        byte b = this.c;
     }
 }

@@ -1,16 +1,16 @@
 .class public final Lo8;
-.super Liq0;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Ljk2;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # static fields
-.field public static volatile pp:Lo8;
+.field public static volatile mm:Lo8;
 
-.field public static final qq:Ln8;
+.field public static final nn:Ln8;
 
 
 # instance fields
-.field public final oo:Li50;
+.field public final ll:Lq50;
 
 
 # direct methods
@@ -30,7 +30,7 @@
     .line 5
     .line 6
     .line 7
-    sput-object v0, Lo8;->qq:Ln8;
+    sput-object v0, Lo8;->nn:Ln8;
 
     .line 8
     .line 9
@@ -46,27 +46,27 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Li50;
+    new-instance v0, Lq50;
 
     .line 5
     .line 6
-    invoke-direct {v0}, Li50;-><init>()V
+    invoke-direct {v0}, Lq50;-><init>()V
 
     .line 7
     .line 8
     .line 9
-    iput-object v0, p0, Lo8;->oo:Li50;
+    iput-object v0, p0, Lo8;->ll:Lq50;
 
     .line 10
     .line 11
     return-void
 .end method
 
-.method public static e1()Lo8;
+.method public static i3()Lo8;
     .locals 2
 
     .line 1
-    sget-object v0, Lo8;->pp:Lo8;
+    sget-object v0, Lo8;->mm:Lo8;
 
     .line 2
     .line 3
@@ -74,7 +74,7 @@
 
     .line 4
     .line 5
-    sget-object v0, Lo8;->pp:Lo8;
+    sget-object v0, Lo8;->mm:Lo8;
 
     .line 6
     .line 7
@@ -90,7 +90,7 @@
 
     .line 11
     :try_start_0
-    sget-object v1, Lo8;->pp:Lo8;
+    sget-object v1, Lo8;->mm:Lo8;
 
     .line 12
     .line 13
@@ -107,7 +107,7 @@
     .line 18
     .line 19
     .line 20
-    sput-object v1, Lo8;->pp:Lo8;
+    sput-object v1, Lo8;->mm:Lo8;
 
     .line 21
     .line 22
@@ -117,7 +117,7 @@
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 23
-    sget-object v0, Lo8;->pp:Lo8;
+    sget-object v0, Lo8;->mm:Lo8;
 
     .line 24
     .line 25

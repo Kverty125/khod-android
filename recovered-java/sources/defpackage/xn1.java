@@ -1,21 +1,12 @@
 package defpackage;
 
-import android.util.SparseArray;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class xn1 {
-    public SparseArray a;
-    public int b;
+public final /* synthetic */ class xn1 extends dl0 implements rk0 {
+    public static final xn1 jj = new xn1(1, xq0.class, "blue", "read$blue(I)Z", 0);
 
-    public final wn1 a(int i) {
-        SparseArray sparseArray = this.a;
-        wn1 wn1Var = (wn1) sparseArray.get(i);
-        if (wn1Var != null) {
-            return wn1Var;
-        }
-        wn1 wn1Var2 = new wn1();
-        sparseArray.put(i, wn1Var2);
-        return wn1Var2;
+    @Override // defpackage.rk0
+    public final Object h(Object obj) {
+        return Boolean.valueOf(pq0.d2(((Number) obj).intValue(), 1));
     }
 }

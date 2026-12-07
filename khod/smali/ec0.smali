@@ -1,97 +1,75 @@
 .class public final synthetic Lec0;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Ldl0;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
-.implements Landroid/view/View$OnClickListener;
+.implements Lgk0;
 
 
-# instance fields
-.field public final synthetic c:B
-
-.field public final synthetic d:Landroid/app/Activity;
-
-.field public final synthetic e:Ldj;
+# static fields
+.field public static final jj:Lec0;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroid/app/Activity;Ldj;B)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    iput-byte p3, p0, Lec0;->c:B
+    new-instance v0, Lec0;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lec0;->d:Landroid/app/Activity;
+    const-string v4, "currentTimeMillis()J"
 
     .line 4
     .line 5
-    iput-object p2, p0, Lec0;->e:Ldj;
+    const/4 v5, 0x0
 
     .line 6
+    const/4 v1, 0x0
+
     .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-class v2, Ljava/lang/System;
 
     .line 8
     .line 9
+    const-string v3, "currentTimeMillis"
+
     .line 10
+    .line 11
+    invoke-direct/range {v0 .. v5}, Ldl0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    .line 12
+    .line 13
+    .line 14
+    sput-object v0, Lec0;->jj:Lec0;
+
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 1
+.method public final a()Ljava/lang/Object;
+    .locals 2
 
     .line 1
-    iget-byte p1, p0, Lec0;->c:B
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     .line 2
     .line 3
-    iget-object v0, p0, Lec0;->e:Ldj;
-
     .line 4
+    move-result-wide v0
+
     .line 5
-    iget-object p0, p0, Lec0;->d:Landroid/app/Activity;
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
     .line 6
     .line 7
-    packed-switch p1, :pswitch_data_0
-
     .line 8
+    move-result-object p0
+
     .line 9
-    .line 10
-    const/4 p1, 0x0
-
-    .line 11
-    invoke-static {p0, v0, p1}, Lpb0;->f(Landroid/content/Context;Ldj;Z)V
-
-    .line 12
-    .line 13
-    .line 14
-    return-void
-
-    .line 15
-    :pswitch_0
-    sget-object p1, Lpb0;->a:Ljava/util/concurrent/ConcurrentHashMap;
-
-    .line 16
-    .line 17
-    iget-object p1, v0, Ldj;->a:Ljava/lang/String;
-
-    .line 18
-    .line 19
-    invoke-static {p0, p1}, Lpb0;->a(Landroid/content/Context;Ljava/lang/String;)V
-
-    .line 20
-    .line 21
-    .line 22
-    return-void
-
-    .line 23
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-object p0
 .end method

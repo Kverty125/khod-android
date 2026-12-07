@@ -10,30 +10,30 @@ import android.content.Intent;
 import android.content.SharedPreferences;
 import android.os.Build;
 import com.aero.khod.R;
-import defpackage.da2;
-import defpackage.f81;
-import defpackage.h81;
-import defpackage.j02;
-import defpackage.j52;
-import defpackage.jq0;
-import defpackage.nf1;
-import defpackage.o71;
-import defpackage.q31;
-import defpackage.uq1;
-import defpackage.yp1;
+import defpackage.g72;
+import defpackage.g91;
+import defpackage.h22;
+import defpackage.i41;
+import defpackage.i91;
+import defpackage.ks1;
+import defpackage.or1;
+import defpackage.p81;
+import defpackage.yg1;
+import defpackage.yq0;
+import defpackage.zb2;
 import java.time.Instant;
 import java.time.LocalDate;
 import java.time.ZoneId;
 import java.time.ZonedDateTime;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class SecondSessionReceiver extends BroadcastReceiver {
     @Override // android.content.BroadcastReceiver
     public final void onReceive(Context context, Intent intent) {
-        h81 h81Var;
+        i91 i91Var;
         NotificationManager notificationManager;
-        Object yp1Var;
+        Object or1Var;
         context.getClass();
         intent.getClass();
         String string = context.getApplicationContext().getSharedPreferences("second_session_nudge", 0).getString("scheduledDay", null);
@@ -42,28 +42,28 @@ public final class SecondSessionReceiver extends BroadcastReceiver {
             ZonedDateTime zonedDateTimeAtZone = Instant.now().atZone(zoneIdSystemDefault);
             String string2 = zonedDateTimeAtZone.toLocalDate().toString();
             string2.getClass();
-            int iL = uq1.L(context, string2);
+            int iR = ks1.r(context, string2);
             String string3 = context.getApplicationContext().getSharedPreferences("second_session_nudge", 0).getString("postedDay", null);
             int hour = zonedDateTimeAtZone.getHour();
             int i = context.getApplicationContext().getSharedPreferences("chess_review", 0).getInt("suggestions", 0);
-            boolean z = CaptureService.y5;
-            boolean z2 = CaptureService.y5;
-            boolean zD = new j02(context).d();
+            boolean z = CaptureService.M5;
+            boolean z2 = CaptureService.M5;
+            boolean zE = new h22(context).e();
             long jCurrentTimeMillis = System.currentTimeMillis();
             SharedPreferences sharedPreferences = context.getApplicationContext().getSharedPreferences("chess_trial", 0);
             boolean z3 = sharedPreferences.getBoolean("active", false) && sharedPreferences.getLong("until", 0L) > jCurrentTimeMillis;
-            if (!string2.equals(string) || jq0.b(string3, string2)) {
-                h81Var = h81.c;
-            } else if (zD || z3 || iL >= 2 || (iL >= 1 && z2)) {
-                h81Var = h81.f;
+            if (!string2.equals(string) || yq0.a(string3, string2)) {
+                i91Var = i91.c;
+            } else if (zE || z3 || iR >= 2 || (iR >= 1 && z2)) {
+                i91Var = i91.f;
             } else if (9 > hour || hour >= 20) {
-                h81Var = h81.c;
-            } else if (iL == 0) {
-                h81Var = h81.e;
+                i91Var = i91.c;
+            } else if (iR == 0) {
+                i91Var = i91.e;
             } else {
-                h81Var = i <= 0 ? h81.f : h81.g;
+                i91Var = i <= 0 ? i91.f : i91.g;
             }
-            int iOrdinal = h81Var.ordinal();
+            int iOrdinal = i91Var.ordinal();
             if (iOrdinal == 2) {
                 long jCurrentTimeMillis2 = System.currentTimeMillis();
                 zoneIdSystemDefault.getClass();
@@ -73,41 +73,41 @@ public final class SecondSessionReceiver extends BroadcastReceiver {
                 long jMax = Math.max(jCurrentTimeMillis2 + 7200000, epochMilli);
                 Long lValueOf = jMax < epochMilli2 ? Long.valueOf(jMax) : null;
                 if (lValueOf != null) {
-                    uq1.e(lValueOf.longValue(), context, string2);
+                    ks1.d(lValueOf.longValue(), context, string2);
                     return;
                 }
                 return;
             }
             if (iOrdinal == 3) {
-                uq1.mm(context);
+                ks1.ii(context);
                 return;
             }
             if (iOrdinal == 4) {
-                if ((Build.VERSION.SDK_INT < 33 || context.checkSelfPermission("android.permission.POST_NOTIFICATIONS") == 0) && (notificationManager = (NotificationManager) context.getSystemService(NotificationManager.class)) != null && notificationManager.getNotificationChannel("chess_assistant_channel") != null && new f81(context).a.areNotificationsEnabled()) {
+                if ((Build.VERSION.SDK_INT < 33 || context.checkSelfPermission("android.permission.POST_NOTIFICATIONS") == 0) && (notificationManager = (NotificationManager) context.getSystemService(NotificationManager.class)) != null && notificationManager.getNotificationChannel("chess_assistant_channel") != null && new g91(context).a.areNotificationsEnabled()) {
                     NotificationChannel notificationChannel = notificationManager.getNotificationChannel("chess_assistant_channel");
                     if (notificationChannel == null || notificationChannel.getImportance() != 0) {
                         PendingIntent activity = PendingIntent.getActivity(context, 11, new Intent(context, (Class<?>) MainActivity.class).putExtra("com.aero.khod.NOTIF_ORIGIN", "second_session").addFlags(335544320), 201326592);
-                        o71 o71Var = new o71(context, "chess_assistant_channel");
-                        o71Var.tt.icon = R.drawable.ic_stat_knight;
-                        o71Var.e = o71.b(context.getString(R.string.second_session_notif_title));
-                        o71Var.f = o71.b(context.getString(R.string.second_session_notif_text));
-                        o71Var.g = activity;
-                        o71Var.c(16);
-                        Notification notificationA = o71Var.a();
-                        notificationA.getClass();
+                        p81 p81Var = new p81(context, "chess_assistant_channel");
+                        p81Var.tt.icon = R.drawable.ic_stat_knight;
+                        p81Var.e = p81.c(context.getString(R.string.second_session_notif_title));
+                        p81Var.f = p81.c(context.getString(R.string.second_session_notif_text));
+                        p81Var.g = activity;
+                        p81Var.d(16);
+                        Notification notificationB = p81Var.b();
+                        notificationB.getClass();
                         try {
-                            notificationManager.notify(11, notificationA);
-                            yp1Var = da2.a;
+                            notificationManager.notify(11, notificationB);
+                            or1Var = zb2.a;
                         } catch (Throwable th) {
-                            yp1Var = new yp1(th);
+                            or1Var = new or1(th);
                         }
-                        if (yp1Var instanceof yp1) {
+                        if (or1Var instanceof or1) {
                             return;
                         }
                         context.getApplicationContext().getSharedPreferences("second_session_nudge", 0).edit().putString("postedDay", string2).apply();
-                        q31 q31Var = q31.a;
-                        q31.a(context, "second_session_notif", new nf1("state", "posted"), new nf1("suggestions", Integer.valueOf(context.getApplicationContext().getSharedPreferences("chess_review", 0).getInt("suggestions", 0))), new nf1("sessions", Integer.valueOf(iL)));
-                        j52.ii.c(context).a();
+                        i41 i41Var = i41.a;
+                        i41.a(context, "second_session_notif", new yg1("state", "posted"), new yg1("suggestions", Integer.valueOf(context.getApplicationContext().getSharedPreferences("chess_review", 0).getInt("suggestions", 0))), new yg1("sessions", Integer.valueOf(iR)));
+                        g72.ii.c(context).b();
                     }
                 }
             }

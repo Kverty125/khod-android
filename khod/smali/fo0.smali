@@ -1,188 +1,123 @@
-.class public abstract Lfo0;
+.class public final synthetic Lfo0;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Landroid/view/accessibility/AccessibilityManager$TouchExplorationStateChangeListener;
 
 
-# static fields
-.field public static final a:Ljava/util/List;
+# instance fields
+.field public final synthetic a:B
+
+.field public final synthetic b:Landroid/view/View;
+
+.field public final synthetic c:Lc20;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 8
+.method public synthetic constructor <init>(Lc20;Landroid/view/View;B)V
+    .locals 0
 
     .line 1
-    const-string v6, "about"
+    iput-byte p3, p0, Lfo0;->a:B
 
     .line 2
     .line 3
-    const-string v7, "discord"
+    iput-object p1, p0, Lfo0;->c:Lc20;
 
     .line 4
     .line 5
-    const-string v0, "help_appearance"
+    iput-object p2, p0, Lfo0;->b:Landroid/view/View;
 
     .line 6
     .line 7
-    const-string v1, "backup"
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 8
     .line 9
-    const-string v2, "plans"
+    .line 10
+    return-void
+.end method
 
+
+# virtual methods
+.method public final onTouchExplorationStateChanged(Z)V
+    .locals 3
+
+    .line 1
+    iget-byte v0, p0, Lfo0;->a:B
+
+    .line 2
+    .line 3
+    const/4 v1, 0x1
+
+    .line 4
+    iget-object v2, p0, Lfo0;->b:Landroid/view/View;
+
+    .line 5
+    .line 6
+    iget-object p0, p0, Lfo0;->c:Lc20;
+
+    .line 7
+    .line 8
+    packed-switch v0, :pswitch_data_0
+
+    .line 9
     .line 10
     .line 11
-    const-string v3, "classroom"
+    check-cast p0, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;
 
     .line 12
     .line 13
-    const-string v4, "reminder"
+    if-eqz p1, :cond_0
 
     .line 14
     .line 15
-    const-string v5, "theme"
+    iget-byte p1, p0, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;->jj:B
 
     .line 16
     .line 17
-    filled-new-array/range {v0 .. v7}, [Ljava/lang/String;
+    if-ne p1, v1, :cond_0
 
     .line 18
     .line 19
+    invoke-virtual {p0, v2}, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;->ww(Landroid/view/View;)V
+
     .line 20
-    move-result-object v0
-
     .line 21
-    invoke-static {v0}, Loy;->a3([Ljava/lang/Object;)Ljava/util/List;
-
     .line 22
+    :cond_0
+    return-void
+
     .line 23
+    :pswitch_0
+    check-cast p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;
+
     .line 24
-    new-instance v0, Leo0;
-
     .line 25
-    .line 26
-    const v1, 0x7f1205c8
+    if-eqz p1, :cond_1
 
+    .line 26
     .line 27
+    iget-byte p1, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->jj:B
+
     .line 28
     .line 29
-    const v2, 0x7f0800e2
+    if-ne p1, v1, :cond_1
 
     .line 30
     .line 31
-    .line 32
-    const-string v3, "help_appearance"
+    invoke-virtual {p0, v2}, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->vv(Landroid/view/View;)V
 
+    .line 32
     .line 33
     .line 34
-    const v4, 0x7f1204fa
+    :cond_1
+    return-void
 
     .line 35
-    .line 36
-    .line 37
-    invoke-direct {v0, v3, v4, v1, v2}, Leo0;-><init>(Ljava/lang/String;III)V
-
-    .line 38
-    .line 39
-    .line 40
-    new-instance v1, Leo0;
-
-    .line 41
-    .line 42
-    const-string v2, "reminder"
-
-    .line 43
-    .line 44
-    const v3, 0x7f120693
-
-    .line 45
-    .line 46
-    .line 47
-    const v4, 0x7f120692
-
-    .line 48
-    .line 49
-    .line 50
-    const v5, 0x7f0800d2
-
-    .line 51
-    .line 52
-    .line 53
-    invoke-direct {v1, v2, v3, v4, v5}, Leo0;-><init>(Ljava/lang/String;III)V
-
-    .line 54
-    .line 55
-    .line 56
-    new-instance v2, Leo0;
-
-    .line 57
-    .line 58
-    const v3, 0x7f120319
-
-    .line 59
-    .line 60
-    .line 61
-    const v4, 0x7f1205c5
-
-    .line 62
-    .line 63
-    .line 64
-    const-string v6, "about"
-
-    .line 65
-    .line 66
-    invoke-direct {v2, v6, v3, v4, v5}, Leo0;-><init>(Ljava/lang/String;III)V
-
-    .line 67
-    .line 68
-    .line 69
-    new-instance v3, Leo0;
-
-    .line 70
-    .line 71
-    const v4, 0x7f12026c
-
-    .line 72
-    .line 73
-    .line 74
-    const v5, 0x7f0800c6
-
-    .line 75
-    .line 76
-    .line 77
-    const-string v6, "discord"
-
-    .line 78
-    .line 79
-    const v7, 0x7f12026b
-
-    .line 80
-    .line 81
-    .line 82
-    invoke-direct {v3, v6, v7, v4, v5}, Leo0;-><init>(Ljava/lang/String;III)V
-
-    .line 83
-    .line 84
-    .line 85
-    filled-new-array {v0, v1, v2, v3}, [Leo0;
-
-    .line 86
-    .line 87
-    .line 88
-    move-result-object v0
-
-    .line 89
-    invoke-static {v0}, Loy;->a3([Ljava/lang/Object;)Ljava/util/List;
-
-    .line 90
-    .line 91
-    .line 92
-    move-result-object v0
-
-    .line 93
-    sput-object v0, Lfo0;->a:Ljava/util/List;
-
-    .line 94
-    .line 95
-    return-void
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

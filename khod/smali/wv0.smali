@@ -1,427 +1,478 @@
 .class public final Lwv0;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Ljava/lang/AutoCloseable;
 
 
 # instance fields
-.field public final a:Ljava/lang/String;
+.field public final c:Lg80;
 
-.field public final b:Ljava/util/List;
+.field public final d:Lorg/tensorflow/lite/a;
 
-.field public final c:Ljava/lang/String;
+.field public final e:Ljava/lang/Object;
 
-.field public final d:Ljava/lang/Character;
+.field public f:Z
+
+.field public final g:I
+
+.field public final h:F
+
+.field public final ii:I
+
+.field public final jj:I
+
+.field public final kk:F
+
+.field public final ll:I
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Ljava/util/List;Ljava/lang/String;Ljava/lang/Character;)V
-    .locals 0
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 5
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    new-instance v0, Ljava/lang/Object;
 
     .line 5
     .line 6
-    .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
+    .line 7
     .line 8
     .line 9
+    iput-object v0, p0, Lwv0;->e:Ljava/lang/Object;
+
     .line 10
-    iput-object p1, p0, Lwv0;->a:Ljava/lang/String;
-
     .line 11
-    .line 12
-    iput-object p2, p0, Lwv0;->b:Ljava/util/List;
+    invoke-virtual {p1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
 
+    .line 12
     .line 13
     .line 14
-    iput-object p3, p0, Lwv0;->c:Ljava/lang/String;
+    move-result-object p1
 
     .line 15
-    .line 16
-    iput-object p4, p0, Lwv0;->d:Ljava/lang/Character;
+    invoke-virtual {p1}, Landroid/content/Context;->getAssets()Landroid/content/res/AssetManager;
 
+    .line 16
     .line 17
     .line 18
+    move-result-object p1
+
+    .line 19
+    const-string v0, "/contract.json"
+
+    .line 20
+    .line 21
+    const-string v1, "boardmodel/draughts"
+
+    .line 22
+    .line 23
+    invoke-virtual {v1, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object v0
+
+    .line 27
+    invoke-virtual {p1, v0}, Landroid/content/res/AssetManager;->open(Ljava/lang/String;)Ljava/io/InputStream;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object v0
+
+    .line 31
+    :try_start_0
+    new-instance v2, Ljava/lang/String;
+
+    .line 32
+    .line 33
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 34
+    .line 35
+    .line 36
+    invoke-static {v0}, Ly80;->e2(Ljava/io/InputStream;)[B
+
+    .line 37
+    .line 38
+    .line 39
+    move-result-object v3
+
+    .line 40
+    sget-object v4, Lxr;->a:Ljava/nio/charset/Charset;
+
+    .line 41
+    .line 42
+    invoke-direct {v2, v3, v4}, Ljava/lang/String;-><init>([BLjava/nio/charset/Charset;)V
+
+    .line 43
+    .line 44
+    .line 45
+    invoke-static {v2}, Lgn2;->b3(Ljava/lang/String;)Lg80;
+
+    .line 46
+    .line 47
+    .line 48
+    move-result-object v2
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_2
+
+    .line 49
+    invoke-interface {v0}, Ljava/io/Closeable;->close()V
+
+    .line 50
+    .line 51
+    .line 52
+    iput-object v2, p0, Lwv0;->c:Lg80;
+
+    .line 53
+    .line 54
+    const-string v0, "/square.tflite"
+
+    .line 55
+    .line 56
+    invoke-virtual {v1, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 57
+    .line 58
+    .line 59
+    move-result-object v0
+
+    .line 60
+    invoke-virtual {p1, v0}, Landroid/content/res/AssetManager;->open(Ljava/lang/String;)Ljava/io/InputStream;
+
+    .line 61
+    .line 62
+    .line 63
+    move-result-object p1
+
+    .line 64
+    :try_start_1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 65
+    .line 66
+    .line 67
+    invoke-static {p1}, Ly80;->e2(Ljava/io/InputStream;)[B
+
+    .line 68
+    .line 69
+    .line 70
+    move-result-object v0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 71
+    invoke-interface {p1}, Ljava/io/Closeable;->close()V
+
+    .line 72
+    .line 73
+    .line 74
+    array-length p1, v0
+
+    .line 75
+    invoke-static {p1}, Ljava/nio/ByteBuffer;->allocateDirect(I)Ljava/nio/ByteBuffer;
+
+    .line 76
+    .line 77
+    .line 78
+    move-result-object p1
+
+    .line 79
+    invoke-static {}, Ljava/nio/ByteOrder;->nativeOrder()Ljava/nio/ByteOrder;
+
+    .line 80
+    .line 81
+    .line 82
+    move-result-object v1
+
+    .line 83
+    invoke-virtual {p1, v1}, Ljava/nio/ByteBuffer;->order(Ljava/nio/ByteOrder;)Ljava/nio/ByteBuffer;
+
+    .line 84
+    .line 85
+    .line 86
+    move-result-object p1
+
+    .line 87
+    invoke-virtual {p1, v0}, Ljava/nio/ByteBuffer;->put([B)Ljava/nio/ByteBuffer;
+
+    .line 88
+    .line 89
+    .line 90
+    move-result-object p1
+
+    .line 91
+    invoke-virtual {p1}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
+
+    .line 92
+    .line 93
+    .line 94
+    new-instance v0, Lorg/tensorflow/lite/a;
+
+    .line 95
+    .line 96
+    new-instance v1, Lwq0;
+
+    .line 97
+    .line 98
+    const/4 v2, 0x0
+
+    .line 99
+    invoke-direct {v1, v2}, Lwq0;-><init>(B)V
+
+    .line 100
+    .line 101
+    .line 102
+    const/4 v3, 0x2
+
+    .line 103
+    iput v3, v1, Lwq0;->c:I
+
+    .line 104
+    .line 105
+    invoke-direct {v0, p1, v1}, Lorg/tensorflow/lite/a;-><init>(Ljava/nio/ByteBuffer;Lwq0;)V
+
+    .line 106
+    .line 107
+    .line 108
+    iput-object v0, p0, Lwv0;->d:Lorg/tensorflow/lite/a;
+
+    .line 109
+    .line 110
+    invoke-virtual {v0}, Lorg/tensorflow/lite/a;->f()Ll72;
+
+    .line 111
+    .line 112
+    .line 113
+    move-result-object p1
+
+    .line 114
+    invoke-virtual {v0, v2}, Lorg/tensorflow/lite/a;->g(I)Ll72;
+
+    .line 115
+    .line 116
+    .line 117
+    move-result-object v0
+
+    .line 118
+    invoke-interface {p1}, Ll72;->a()I
+
+    .line 119
+    .line 120
+    .line 121
+    move-result v1
+
+    .line 122
+    const/4 v2, 0x0
+
+    .line 123
+    if-eqz v1, :cond_1
+
+    .line 124
+    .line 125
+    iput v1, p0, Lwv0;->g:I
+
+    .line 126
+    .line 127
+    invoke-interface {p1}, Ll72;->b()Ljz1;
+
+    .line 128
+    .line 129
+    .line 130
+    move-result-object v1
+
+    .line 131
+    iget v1, v1, Ljz1;->a:F
+
+    .line 132
+    .line 133
+    iput v1, p0, Lwv0;->h:F
+
+    .line 134
+    .line 135
+    invoke-interface {p1}, Ll72;->b()Ljz1;
+
+    .line 136
+    .line 137
+    .line 138
+    move-result-object p1
+
+    .line 139
+    iget p1, p1, Ljz1;->b:I
+
+    .line 140
+    .line 141
+    iput p1, p0, Lwv0;->ii:I
+
+    .line 142
+    .line 143
+    invoke-interface {v0}, Ll72;->a()I
+
+    .line 144
+    .line 145
+    .line 146
+    move-result p1
+
+    .line 147
+    if-eqz p1, :cond_0
+
+    .line 148
+    .line 149
+    iput p1, p0, Lwv0;->jj:I
+
+    .line 150
+    .line 151
+    invoke-interface {v0}, Ll72;->b()Ljz1;
+
+    .line 152
+    .line 153
+    .line 154
+    move-result-object p1
+
+    .line 155
+    iget p1, p1, Ljz1;->a:F
+
+    .line 156
+    .line 157
+    iput p1, p0, Lwv0;->kk:F
+
+    .line 158
+    .line 159
+    invoke-interface {v0}, Ll72;->b()Ljz1;
+
+    .line 160
+    .line 161
+    .line 162
+    move-result-object p1
+
+    .line 163
+    iget p1, p1, Ljz1;->b:I
+
+    .line 164
+    .line 165
+    iput p1, p0, Lwv0;->ll:I
+
+    .line 166
+    .line 167
     return-void
+
+    .line 168
+    :cond_0
+    throw v2
+
+    .line 169
+    :cond_1
+    throw v2
+
+    .line 170
+    :catchall_0
+    move-exception p0
+
+    .line 171
+    :try_start_2
+    throw p0
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_1
+
+    .line 172
+    :catchall_1
+    move-exception v0
+
+    .line 173
+    invoke-static {p1, p0}, Lwr;->h(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+
+    .line 174
+    .line 175
+    .line 176
+    throw v0
+
+    .line 177
+    :catchall_2
+    move-exception p0
+
+    .line 178
+    :try_start_3
+    throw p0
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_3
+
+    .line 179
+    :catchall_3
+    move-exception p1
+
+    .line 180
+    invoke-static {v0, p0}, Lwr;->h(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+
+    .line 181
+    .line 182
+    .line 183
+    throw p1
 .end method
 
 
 # virtual methods
-.method public final a()I
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lwv0;->b:Ljava/util/List;
-
-    .line 2
-    .line 3
-    invoke-static {p0}, Lny;->i(Ljava/util/List;)Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    check-cast p0, Ljava/lang/Number;
-
-    .line 8
-    .line 9
-    invoke-virtual {p0}, Ljava/lang/Number;->intValue()I
-
-    .line 10
-    .line 11
-    .line 12
-    move-result p0
-
-    .line 13
-    return p0
-.end method
-
-.method public final b()I
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lwv0;->b:Ljava/util/List;
-
-    .line 2
-    .line 3
-    invoke-static {p0}, Lny;->p(Ljava/util/List;)Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    check-cast p0, Ljava/lang/Number;
-
-    .line 8
-    .line 9
-    invoke-virtual {p0}, Ljava/lang/Number;->intValue()I
-
-    .line 10
-    .line 11
-    .line 12
-    move-result p0
-
-    .line 13
-    return p0
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 4
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    if-ne p0, p1, :cond_0
-
-    .line 3
-    .line 4
-    return v0
-
-    .line 5
-    :cond_0
-    instance-of v1, p1, Lwv0;
-
-    .line 6
-    .line 7
-    const/4 v2, 0x0
-
-    .line 8
-    if-nez v1, :cond_1
-
-    .line 9
-    .line 10
-    return v2
-
-    .line 11
-    :cond_1
-    check-cast p1, Lwv0;
-
-    .line 12
-    .line 13
-    iget-object v1, p0, Lwv0;->a:Ljava/lang/String;
-
-    .line 14
-    .line 15
-    iget-object v3, p1, Lwv0;->a:Ljava/lang/String;
-
-    .line 16
-    .line 17
-    invoke-static {v1, v3}, Ljq0;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 18
-    .line 19
-    .line 20
-    move-result v1
-
-    .line 21
-    if-nez v1, :cond_2
-
-    .line 22
-    .line 23
-    return v2
-
-    .line 24
-    :cond_2
-    iget-object v1, p0, Lwv0;->b:Ljava/util/List;
-
-    .line 25
-    .line 26
-    iget-object v3, p1, Lwv0;->b:Ljava/util/List;
-
-    .line 27
-    .line 28
-    invoke-static {v1, v3}, Ljq0;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 29
-    .line 30
-    .line 31
-    move-result v1
-
-    .line 32
-    if-nez v1, :cond_3
-
-    .line 33
-    .line 34
-    return v2
-
-    .line 35
-    :cond_3
-    iget-object v1, p0, Lwv0;->c:Ljava/lang/String;
-
-    .line 36
-    .line 37
-    iget-object v3, p1, Lwv0;->c:Ljava/lang/String;
-
-    .line 38
-    .line 39
-    invoke-static {v1, v3}, Ljq0;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 40
-    .line 41
-    .line 42
-    move-result v1
-
-    .line 43
-    if-nez v1, :cond_4
-
-    .line 44
-    .line 45
-    return v2
-
-    .line 46
-    :cond_4
-    iget-object p0, p0, Lwv0;->d:Ljava/lang/Character;
-
-    .line 47
-    .line 48
-    iget-object p1, p1, Lwv0;->d:Ljava/lang/Character;
-
-    .line 49
-    .line 50
-    invoke-static {p0, p1}, Ljq0;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 51
-    .line 52
-    .line 53
-    move-result p0
-
-    .line 54
-    if-nez p0, :cond_5
-
-    .line 55
-    .line 56
-    return v2
-
-    .line 57
-    :cond_5
-    return v0
-.end method
-
-.method public final hashCode()I
-    .locals 3
-
-    .line 1
-    iget-object v0, p0, Lwv0;->a:Ljava/lang/String;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    const/16 v1, 0x1f
-
-    .line 8
-    .line 9
-    mul-int/2addr v0, v1
-
-    .line 10
-    iget-object v2, p0, Lwv0;->b:Ljava/util/List;
-
-    .line 11
-    .line 12
-    invoke-static {v0, v1, v2}, Lin0;->g(IILjava/util/List;)I
-
-    .line 13
-    .line 14
-    .line 15
-    move-result v0
-
-    .line 16
-    iget-object v2, p0, Lwv0;->c:Ljava/lang/String;
-
-    .line 17
-    .line 18
-    invoke-static {v0, v1, v2}, Lin0;->f(IILjava/lang/String;)I
-
-    .line 19
-    .line 20
-    .line 21
-    move-result v0
-
-    .line 22
-    iget-object p0, p0, Lwv0;->d:Ljava/lang/Character;
-
-    .line 23
-    .line 24
-    if-nez p0, :cond_0
-
-    .line 25
-    .line 26
-    const/4 p0, 0x0
-
-    .line 27
-    goto :goto_0
-
-    .line 28
-    :cond_0
-    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
-
-    .line 29
-    .line 30
-    .line 31
-    move-result p0
-
-    .line 32
-    :goto_0
-    add-int/2addr v0, p0
-
-    .line 33
-    return v0
-.end method
-
-.method public final toString()Ljava/lang/String;
+.method public final close()V
     .locals 2
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    iget-object v0, p0, Lwv0;->e:Ljava/lang/Object;
 
     .line 2
     .line 3
-    const-string v1, "LocalMove(id="
+    monitor-enter v0
 
     .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    :try_start_0
+    iget-boolean v1, p0, Lwv0;->f:Z
 
+    .line 5
     .line 6
+    if-nez v1, :cond_0
+
     .line 7
     .line 8
-    iget-object v1, p0, Lwv0;->a:Ljava/lang/String;
+    const/4 v1, 0x1
 
     .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iput-boolean v1, p0, Lwv0;->f:Z
 
+    .line 10
     .line 11
+    iget-object p0, p0, Lwv0;->d:Lorg/tensorflow/lite/a;
+
     .line 12
     .line 13
-    const-string v1, ", path="
+    invoke-virtual {p0}, Lorg/tensorflow/lite/a;->close()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 14
     .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 16
+    :cond_0
+    monitor-exit v0
+
     .line 17
+    return-void
+
     .line 18
-    iget-object v1, p0, Lwv0;->b:Ljava/util/List;
+    :catchall_0
+    move-exception p0
 
     .line 19
+    monitor-exit v0
+
     .line 20
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 21
-    .line 22
-    .line 23
-    const-string v1, ", label="
-
-    .line 24
-    .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 26
-    .line 27
-    .line 28
-    iget-object v1, p0, Lwv0;->c:Ljava/lang/String;
-
-    .line 29
-    .line 30
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 31
-    .line 32
-    .line 33
-    const-string v1, ", promotion="
-
-    .line 34
-    .line 35
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 36
-    .line 37
-    .line 38
-    iget-object p0, p0, Lwv0;->d:Ljava/lang/Character;
-
-    .line 39
-    .line 40
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 41
-    .line 42
-    .line 43
-    const-string p0, ")"
-
-    .line 44
-    .line 45
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 46
-    .line 47
-    .line 48
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 49
-    .line 50
-    .line 51
-    move-result-object p0
-
-    .line 52
-    return-object p0
+    throw p0
 .end method

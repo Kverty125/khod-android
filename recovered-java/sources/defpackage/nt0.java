@@ -1,31 +1,37 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class nt0 implements qt0, n20 {
-    public final vt0 c;
-    public final e20 d;
+public final class nt0 {
+    public final kt0 a;
+    public final String b;
+    public final boolean c;
+    public final boolean d;
 
-    public nt0(vt0 vt0Var, e20 e20Var) {
-        e20Var.getClass();
-        this.c = vt0Var;
-        this.d = e20Var;
-        if (vt0Var.c == mt0.c) {
-            oy.d(e20Var, null);
-        }
+    public nt0(kt0 kt0Var, String str, boolean z, boolean z2) {
+        str.getClass();
+        this.a = kt0Var;
+        this.b = str;
+        this.c = z;
+        this.d = z2;
     }
 
-    @Override // defpackage.n20
-    public final e20 b() {
-        return this.d;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof nt0)) {
+            return false;
+        }
+        nt0 nt0Var = (nt0) obj;
+        return this.a.equals(nt0Var.a) && yq0.a(this.b, nt0Var.b) && this.c == nt0Var.c && this.d == nt0Var.d;
     }
 
-    @Override // defpackage.qt0
-    public final void g(tt0 tt0Var, lt0 lt0Var) {
-        vt0 vt0Var = this.c;
-        if (vt0Var.c.compareTo(mt0.c) <= 0) {
-            vt0Var.f(this);
-            oy.d(this.d, null);
-        }
+    public final int hashCode() {
+        return Boolean.hashCode(this.d) + fy1.e(uj0.f(this.a.hashCode() * 31, 31, this.b), 31, this.c);
+    }
+
+    public final String toString() {
+        return "Node(box=" + this.a + ", label=" + this.b + ", scrollForward=" + this.c + ", scrollBackward=" + this.d + ")";
     }
 }

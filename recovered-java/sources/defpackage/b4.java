@@ -2,7 +2,7 @@ package defpackage;
 
 import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class b4 {
     public final int a;
@@ -12,7 +12,7 @@ public final class b4 {
     public b4(ag agVar, String str) {
         this.b = agVar;
         this.c = str;
-        this.a = Arrays.hashCode(new Object[]{agVar, n52.a, str});
+        this.a = Arrays.hashCode(new Object[]{agVar, k72.a, str});
     }
 
     public final boolean equals(Object obj) {
@@ -26,11 +26,11 @@ public final class b4 {
             return false;
         }
         b4 b4Var = (b4) obj;
-        if (!gy1.rr(this.b, b4Var.b)) {
+        if (!gn2.tt(this.b, b4Var.b)) {
             return false;
         }
-        n52 n52Var = n52.a;
-        return gy1.rr(n52Var, n52Var) && gy1.rr(this.c, b4Var.c);
+        k72 k72Var = k72.a;
+        return gn2.tt(k72Var, k72Var) && gn2.tt(this.c, b4Var.c);
     }
 
     public final int hashCode() {

@@ -1,111 +1,167 @@
 package defpackage;
 
-import android.text.TextUtils;
-import java.util.ArrayList;
-import org.json.JSONArray;
-import org.json.JSONObject;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class sk1 {
-    public final String a;
-    public final JSONObject b;
-    public final String c;
-    public final String d;
-    public final String e;
-    public final String f;
-    public final String g;
-    public final ArrayList h;
-    public final ArrayList ii;
+    public el1 d;
+    public int e;
+    public boolean f;
+    public boolean g;
+    public long h;
+    public boolean ii;
+    public int kk;
+    public boolean mm;
+    public mk1 a = mk1.c;
+    public String b = "";
+    public String c = "";
+    public long jj = -1;
+    public final q8 ll = new q8();
 
-    public sk1(String str) {
-        this.a = str;
-        JSONObject jSONObject = new JSONObject(str);
-        this.b = jSONObject;
-        String strOptString = jSONObject.optString("productId");
-        this.c = strOptString;
-        String strOptString2 = jSONObject.optString("type");
-        this.d = strOptString2;
-        if (TextUtils.isEmpty(strOptString)) {
-            e40.qq("Product id cannot be empty.");
-            throw null;
-        }
-        if (TextUtils.isEmpty(strOptString2)) {
-            e40.qq("Product type cannot be empty.");
-            throw null;
-        }
-        this.e = jSONObject.optString("title");
-        jSONObject.optString("name");
-        jSONObject.optString("description");
-        jSONObject.optString("packageDisplayName");
-        jSONObject.optString("iconUrl");
-        this.f = jSONObject.optString("skuDetailsToken");
-        this.g = jSONObject.optString("serializedDocid");
-        JSONArray jSONArrayOptJSONArray = jSONObject.optJSONArray("subscriptionOfferDetails");
-        if (jSONArrayOptJSONArray != null) {
-            ArrayList arrayList = new ArrayList();
-            for (int i = 0; i < jSONArrayOptJSONArray.length(); i++) {
-                arrayList.add(new rk1(jSONArrayOptJSONArray.getJSONObject(i)));
-            }
-            this.h = arrayList;
-        } else {
-            this.h = (strOptString2.equals("subs") || strOptString2.equals("play_pass_subs")) ? new ArrayList() : null;
-        }
-        JSONObject jSONObjectOptJSONObject = this.b.optJSONObject("oneTimePurchaseOfferDetails");
-        JSONArray jSONArrayOptJSONArray2 = this.b.optJSONArray("oneTimePurchaseOfferDetailsList");
-        ArrayList arrayList2 = new ArrayList();
-        if (jSONArrayOptJSONArray2 != null) {
-            for (int i2 = 0; i2 < jSONArrayOptJSONArray2.length(); i2++) {
-                arrayList2.add(new pk1(jSONArrayOptJSONArray2.getJSONObject(i2)));
-            }
-            this.ii = arrayList2;
-            return;
-        }
-        if (jSONObjectOptJSONObject == null) {
-            this.ii = null;
-        } else {
-            arrayList2.add(new pk1(jSONObjectOptJSONObject));
-            this.ii = arrayList2;
-        }
-    }
-
-    public final pk1 a() {
-        ArrayList arrayList = this.ii;
-        if (arrayList == null || arrayList.isEmpty()) {
+    public static String c(wg wgVar, py1 py1Var, py1 py1Var2) {
+        if (wgVar.g[py1Var.ordinal()] == qh1.rr) {
             return null;
         }
-        return (pk1) arrayList.get(0);
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+        char[] cArr = new char[64];
+        for (int i = 0; i < 64; i++) {
+            cArr[i] = '.';
         }
-        if (obj instanceof sk1) {
-            return TextUtils.equals(this.a, ((sk1) obj).a);
+        String strIi = wgVar.ii();
+        strIi.getClass();
+        String strC = e02.C(strIi, ' ', strIi);
+        int length = strC.length();
+        int i2 = 0;
+        for (int i3 = 0; i3 < length; i3++) {
+            char cCharAt = strC.charAt(i3);
+            if (cCharAt != '/') {
+                if ('1' > cCharAt || cCharAt >= '9') {
+                    cArr[i2] = cCharAt;
+                    i2++;
+                } else {
+                    i2 += cCharAt - '0';
+                }
+            }
         }
-        return false;
-    }
-
-    public final int hashCode() {
-        return this.a.hashCode();
-    }
-
-    public final String toString() {
-        String string = this.b.toString();
-        String strValueOf = String.valueOf(this.h);
-        StringBuilder sb = new StringBuilder("ProductDetails{jsonString='");
-        in0.vv(sb, this.a, "', parsedJson=", string, ", productId='");
-        sb.append(this.c);
-        sb.append("', productType='");
-        sb.append(this.d);
-        sb.append("', title='");
-        sb.append(this.e);
-        sb.append("', productDetailsToken='");
-        sb.append(this.f);
-        sb.append("', subscriptionOfferDetails=");
-        sb.append(strValueOf);
-        sb.append("}");
+        char c = cArr[d(py1Var)];
+        cArr[d(py1Var)] = '.';
+        cArr[d(py1Var2)] = c;
+        StringBuilder sb = new StringBuilder();
+        for (int i4 = 0; i4 < 8; i4++) {
+            int i5 = 0;
+            for (int i6 = 0; i6 < 8; i6++) {
+                char c2 = cArr[(i4 << 3) + i6];
+                if (c2 == '.') {
+                    i5++;
+                } else {
+                    if (i5 > 0) {
+                        sb.append(i5);
+                        i5 = 0;
+                    }
+                    sb.append(c2);
+                }
+            }
+            if (i5 > 0) {
+                sb.append(i5);
+            }
+            if (i4 < 7) {
+                sb.append('/');
+            }
+        }
         return sb.toString();
+    }
+
+    public static final int d(py1 py1Var) {
+        return py1Var.c().ordinal() + ((7 - py1Var.d().ordinal()) << 3);
+    }
+
+    public static wg e(String str) {
+        Object or1Var;
+        try {
+            wg wgVar = new wg();
+            wgVar.vv(str);
+            or1Var = wgVar;
+        } catch (Throwable th) {
+            or1Var = new or1(th);
+        }
+        boolean z = or1Var instanceof or1;
+        Object obj = or1Var;
+        if (z) {
+            obj = null;
+        }
+        return (wg) obj;
+    }
+
+    public final void a() {
+        this.a = mk1.c;
+        this.d = null;
+        this.e++;
+        this.f = false;
+        this.g = false;
+        this.jj = -1L;
+    }
+
+    public final synchronized void b(int i, boolean z) {
+        if (i == this.e && this.a == mk1.f) {
+            if (z) {
+                this.g = true;
+            } else {
+                this.f = false;
+                this.d = null;
+                this.a = mk1.d;
+            }
+        }
+    }
+
+    public final synchronized void f() {
+        synchronized (this) {
+            try {
+                a();
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+        this.kk = 0;
+        this.mm = false;
+        this.ll.clear();
+    }
+
+    public final void g(long j) {
+        if (this.ii) {
+            return;
+        }
+        this.ii = true;
+        long j2 = j - this.h;
+        if (j2 < 0) {
+            j2 = 0;
+        }
+        Long lValueOf = Long.valueOf(j2);
+        q8 q8Var = this.ll;
+        q8Var.addLast(lValueOf);
+        while (q8Var.e > 3) {
+            q8Var.removeFirst();
+        }
+    }
+
+    public final synchronized boolean h(int i, el1 el1Var) {
+        if (i != this.e || this.a != mk1.e) {
+            return false;
+        }
+        if (el1Var == null) {
+            this.a = mk1.d;
+            return false;
+        }
+        this.d = el1Var;
+        this.a = mk1.f;
+        return true;
+    }
+
+    public final synchronized boolean ii() {
+        q8 q8Var = this.ll;
+        if (q8Var.e < 2) {
+            return false;
+        }
+        List listA = ty.A(q8Var);
+        return ((Number) listA.get(listA.size() / 2)).longValue() < 1000;
     }
 }

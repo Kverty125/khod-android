@@ -1,34 +1,23 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class bj {
-    public final String a;
-    public final String b;
-    public final String c;
+public final class bj extends t10 {
+    public /* synthetic */ Object f;
+    public final /* synthetic */ dj g;
+    public int h;
 
-    public bj(String str, String str2, String str3) {
-        this.a = str;
-        this.b = str2;
-        this.c = str3;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public bj(dj djVar, t10 t10Var) {
+        super(t10Var);
+        this.g = djVar;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof bj)) {
-            return false;
-        }
-        bj bjVar = (bj) obj;
-        return this.a.equals(bjVar.a) && this.b.equals(bjVar.b) && this.c.equals(bjVar.c);
-    }
-
-    public final int hashCode() {
-        return this.c.hashCode() + in0.f(this.a.hashCode() * 31, 31, this.b);
-    }
-
-    public final String toString() {
-        return ow1.rr(in0.ss("BuildTitles(game=", this.a, ", position=", this.b, ", findMove="), this.c, ")");
+    @Override // defpackage.gd
+    public final Object kk(Object obj) {
+        this.f = obj;
+        this.h |= Integer.MIN_VALUE;
+        Object objA1 = dj.a1(this.g, this);
+        return objA1 == w20.c ? objA1 : new ur(objA1);
     }
 }

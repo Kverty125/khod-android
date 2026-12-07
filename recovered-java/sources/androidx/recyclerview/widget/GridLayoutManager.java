@@ -7,27 +7,26 @@ import android.util.SparseIntArray;
 import android.view.View;
 import android.view.ViewGroup;
 import android.view.accessibility.AccessibilityNodeInfo;
-import defpackage.co1;
-import defpackage.e40;
 import defpackage.f3;
-import defpackage.go1;
-import defpackage.gu0;
-import defpackage.hu0;
-import defpackage.in0;
-import defpackage.iu0;
-import defpackage.jn0;
-import defpackage.lm0;
-import defpackage.qc2;
-import defpackage.sn1;
-import defpackage.tn1;
-import defpackage.v50;
-import defpackage.vd1;
-import defpackage.yn1;
-import java.util.ArrayList;
+import defpackage.ff1;
+import defpackage.h11;
+import defpackage.ip1;
+import defpackage.jp1;
+import defpackage.le2;
+import defpackage.m40;
+import defpackage.op1;
+import defpackage.sp1;
+import defpackage.uj0;
+import defpackage.un0;
+import defpackage.vu0;
+import defpackage.wp1;
+import defpackage.wu0;
+import defpackage.xm0;
+import defpackage.xu0;
 import java.util.Arrays;
 import java.util.WeakHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public class GridLayoutManager extends LinearLayoutManager {
     public boolean a3;
@@ -36,7 +35,7 @@ public class GridLayoutManager extends LinearLayoutManager {
     public View[] b2;
     public final SparseIntArray b3;
     public final SparseIntArray c0;
-    public final v50 c1;
+    public final h11 c1;
     public final Rect c2;
 
     public GridLayoutManager(Context context, AttributeSet attributeSet, int i, int i2) {
@@ -45,20 +44,20 @@ public class GridLayoutManager extends LinearLayoutManager {
         this.b0 = -1;
         this.b3 = new SparseIntArray();
         this.c0 = new SparseIntArray();
-        v50 v50Var = new v50((byte) 6);
-        this.c1 = v50Var;
+        h11 h11Var = new h11((byte) 6);
+        this.c1 = h11Var;
         this.c2 = new Rect();
-        int i3 = sn1.b3(context, attributeSet, i, i2).b;
+        int i3 = ip1.b3(context, attributeSet, i, i2).b;
         if (i3 == this.b0) {
             return;
         }
         this.a3 = true;
         if (i3 < 1) {
-            e40.qq(in0.nn("Span count should be at least 1. Provided ", i3));
+            m40.qq(uj0.nn("Span count should be at least 1. Provided ", i3));
             throw null;
         }
         this.b0 = i3;
-        v50Var.f();
+        h11Var.d();
         j1();
     }
 
@@ -105,77 +104,77 @@ public class GridLayoutManager extends LinearLayoutManager {
         return iArr2[i3 - i] - iArr2[(i3 - i) - i2];
     }
 
-    public final int F(int i, yn1 yn1Var, co1 co1Var) {
-        boolean z = co1Var.f;
-        v50 v50Var = this.c1;
+    public final int F(int i, op1 op1Var, sp1 sp1Var) {
+        boolean z = sp1Var.f;
+        h11 h11Var = this.c1;
         if (!z) {
-            v50Var.getClass();
-            return v50.e(i, this.b0);
+            h11Var.getClass();
+            return h11.c(i, this.b0);
         }
-        int iB = yn1Var.b(i);
+        int iB = op1Var.b(i);
         if (iB == -1) {
             return 0;
         }
-        v50Var.getClass();
-        return v50.e(iB, this.b0);
+        h11Var.getClass();
+        return h11.c(iB, this.b0);
     }
 
-    public final int G(int i, yn1 yn1Var, co1 co1Var) {
-        boolean z = co1Var.f;
-        v50 v50Var = this.c1;
+    public final int G(int i, op1 op1Var, sp1 sp1Var) {
+        boolean z = sp1Var.f;
+        h11 h11Var = this.c1;
         if (!z) {
-            v50Var.getClass();
+            h11Var.getClass();
             return i % this.b0;
         }
         int i2 = this.c0.get(i, -1);
         if (i2 != -1) {
             return i2;
         }
-        int iB = yn1Var.b(i);
+        int iB = op1Var.b(i);
         if (iB == -1) {
             return 0;
         }
-        v50Var.getClass();
+        h11Var.getClass();
         return iB % this.b0;
     }
 
-    public final int H(int i, yn1 yn1Var, co1 co1Var) {
-        boolean z = co1Var.f;
-        v50 v50Var = this.c1;
+    public final int H(int i, op1 op1Var, sp1 sp1Var) {
+        boolean z = sp1Var.f;
+        h11 h11Var = this.c1;
         if (!z) {
-            v50Var.getClass();
+            h11Var.getClass();
             return 1;
         }
         int i2 = this.b3.get(i, -1);
         if (i2 != -1) {
             return i2;
         }
-        if (yn1Var.b(i) == -1) {
+        if (op1Var.b(i) == -1) {
             return 1;
         }
-        v50Var.getClass();
+        h11Var.getClass();
         return 1;
     }
 
     public final void I(View view, int i, boolean z) {
         int iVv;
         int iVv2;
-        jn0 jn0Var = (jn0) view.getLayoutParams();
-        Rect rect = jn0Var.b;
-        int i2 = rect.top + rect.bottom + ((ViewGroup.MarginLayoutParams) jn0Var).topMargin + ((ViewGroup.MarginLayoutParams) jn0Var).bottomMargin;
-        int i3 = rect.left + rect.right + ((ViewGroup.MarginLayoutParams) jn0Var).leftMargin + ((ViewGroup.MarginLayoutParams) jn0Var).rightMargin;
-        int iE = E(jn0Var.e, jn0Var.f);
+        un0 un0Var = (un0) view.getLayoutParams();
+        Rect rect = un0Var.b;
+        int i2 = rect.top + rect.bottom + ((ViewGroup.MarginLayoutParams) un0Var).topMargin + ((ViewGroup.MarginLayoutParams) un0Var).bottomMargin;
+        int i3 = rect.left + rect.right + ((ViewGroup.MarginLayoutParams) un0Var).leftMargin + ((ViewGroup.MarginLayoutParams) un0Var).rightMargin;
+        int iE = E(un0Var.e, un0Var.f);
         if (this.oo == 1) {
-            iVv2 = sn1.vv(false, iE, i, i3, ((ViewGroup.MarginLayoutParams) jn0Var).width);
-            iVv = sn1.vv(true, this.qq.kk(), this.ll, i2, ((ViewGroup.MarginLayoutParams) jn0Var).height);
+            iVv2 = ip1.vv(false, iE, i, i3, ((ViewGroup.MarginLayoutParams) un0Var).width);
+            iVv = ip1.vv(true, this.qq.kk(), this.ll, i2, ((ViewGroup.MarginLayoutParams) un0Var).height);
         } else {
-            int iVv3 = sn1.vv(false, iE, i, i2, ((ViewGroup.MarginLayoutParams) jn0Var).height);
-            int iVv4 = sn1.vv(true, this.qq.kk(), this.kk, i3, ((ViewGroup.MarginLayoutParams) jn0Var).width);
+            int iVv3 = ip1.vv(false, iE, i, i2, ((ViewGroup.MarginLayoutParams) un0Var).height);
+            int iVv4 = ip1.vv(true, this.qq.kk(), this.kk, i3, ((ViewGroup.MarginLayoutParams) un0Var).width);
             iVv = iVv3;
             iVv2 = iVv4;
         }
-        tn1 tn1Var = (tn1) view.getLayoutParams();
-        if (z ? we(view, iVv2, iVv, tn1Var) : up(view, iVv2, iVv, tn1Var)) {
+        jp1 jp1Var = (jp1) view.getLayoutParams();
+        if (z ? we(view, iVv2, iVv, jp1Var) : up(view, iVv2, iVv, jp1Var)) {
             view.measure(iVv2, iVv);
         }
     }
@@ -193,171 +192,52 @@ public class GridLayoutManager extends LinearLayoutManager {
         C(iA2 - iB1);
     }
 
-    @Override // defpackage.sn1
-    public final int c0(yn1 yn1Var, co1 co1Var) {
+    @Override // defpackage.ip1
+    public final int c0(op1 op1Var, sp1 sp1Var) {
         if (this.oo == 0) {
             return this.b0;
         }
-        if (co1Var.b() < 1) {
+        if (sp1Var.b() < 1) {
             return 0;
         }
-        return F(co1Var.b() - 1, yn1Var, co1Var) + 1;
+        return F(sp1Var.b() - 1, op1Var, sp1Var) + 1;
     }
 
-    @Override // defpackage.sn1
-    public final boolean e(tn1 tn1Var) {
-        return tn1Var instanceof jn0;
+    @Override // defpackage.ip1
+    public final boolean e(jp1 jp1Var) {
+        return jp1Var instanceof un0;
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:56:0x00d6, code lost:
     
         if (r13 == (r2 > r15)) goto L57;
      */
-    @Override // androidx.recyclerview.widget.LinearLayoutManager, defpackage.sn1
+    @Override // androidx.recyclerview.widget.LinearLayoutManager, defpackage.ip1
     /*
         Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
     */
-    public final View e2(View view, int i, yn1 yn1Var, co1 co1Var) {
-        View viewXx;
-        int iUu;
-        int i2;
-        int iUu2;
-        View view2;
-        View view3;
-        int i3;
-        int i4;
-        yn1 yn1Var2 = yn1Var;
-        co1 co1Var2 = co1Var;
-        go1 go1Var = this.b;
-        if (go1Var == null || (viewXx = go1Var.xx(view)) == null || ((ArrayList) this.a.f).contains(viewXx)) {
-            viewXx = null;
-        }
-        if (viewXx != null) {
-            jn0 jn0Var = (jn0) viewXx.getLayoutParams();
-            int i5 = jn0Var.e;
-            int i6 = jn0Var.f + i5;
-            if (super.e2(view, i, yn1Var, co1Var) != null) {
-                if ((is(i) == 1) != this.tt) {
-                    iUu2 = uu() - 1;
-                    iUu = -1;
-                    i2 = -1;
-                } else {
-                    iUu = uu();
-                    i2 = 1;
-                    iUu2 = 0;
-                }
-                boolean z = this.oo == 1 && q();
-                int iF = F(iUu2, yn1Var2, co1Var2);
-                View view4 = null;
-                int i7 = -1;
-                int i8 = -1;
-                int iMin = 0;
-                int i9 = iUu2;
-                int iMin2 = 0;
-                View view5 = null;
-                while (true) {
-                    view2 = view5;
-                    if (i9 == iUu) {
-                        break;
-                    }
-                    int iF2 = F(i9, yn1Var2, co1Var2);
-                    View viewTt = tt(i9);
-                    if (viewTt == viewXx) {
-                        break;
-                    }
-                    if (viewTt.hasFocusable() && iF2 != iF) {
-                        if (view4 != null) {
-                            break;
-                        }
-                        view3 = viewXx;
-                        i4 = iMin;
-                        i3 = iUu;
-                    } else {
-                        jn0 jn0Var2 = (jn0) viewTt.getLayoutParams();
-                        int i10 = jn0Var2.e;
-                        view3 = viewXx;
-                        int i11 = jn0Var2.f + i10;
-                        if (viewTt.hasFocusable() && i10 == i5 && i11 == i6) {
-                            return viewTt;
-                        }
-                        if (!(viewTt.hasFocusable() && view4 == null) && (viewTt.hasFocusable() || view2 != null)) {
-                            i3 = iUu;
-                            int iMin3 = Math.min(i11, i6) - Math.max(i10, i5);
-                            if (viewTt.hasFocusable()) {
-                                if (iMin3 <= iMin) {
-                                    if (iMin3 == iMin) {
-                                    }
-                                    i4 = iMin;
-                                }
-                                i4 = iMin;
-                            } else if (view4 == null) {
-                                i4 = iMin;
-                                if (!this.c.e(viewTt) || !this.d.e(viewTt)) {
-                                    if (iMin3 <= iMin2) {
-                                        if (iMin3 == iMin2) {
-                                            if (z == (i10 > i7)) {
-                                            }
-                                        }
-                                    }
-                                }
-                            } else {
-                                i4 = iMin;
-                            }
-                            i9 += i2;
-                            yn1Var2 = yn1Var;
-                            co1Var2 = co1Var;
-                            viewXx = view3;
-                            iUu = i3;
-                        } else {
-                            i4 = iMin;
-                            i3 = iUu;
-                        }
-                        boolean zHasFocusable = viewTt.hasFocusable();
-                        int i12 = jn0Var2.e;
-                        if (zHasFocusable) {
-                            iMin = Math.min(i11, i6) - Math.max(i10, i5);
-                            view4 = viewTt;
-                            i8 = i12;
-                            view5 = view2;
-                        } else {
-                            iMin2 = Math.min(i11, i6) - Math.max(i10, i5);
-                            i7 = i12;
-                            iMin = i4;
-                            view5 = viewTt;
-                        }
-                        i9 += i2;
-                        yn1Var2 = yn1Var;
-                        co1Var2 = co1Var;
-                        viewXx = view3;
-                        iUu = i3;
-                    }
-                    view5 = view2;
-                    iMin = i4;
-                    i9 += i2;
-                    yn1Var2 = yn1Var;
-                    co1Var2 = co1Var;
-                    viewXx = view3;
-                    iUu = i3;
-                }
-                return view4 != null ? view4 : view2;
-            }
-        }
-        return null;
+    public final android.view.View e2(android.view.View r23, int r24, defpackage.op1 r25, defpackage.sp1 r26) {
+        /*
+            Method dump skipped, instruction units count: 310
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: androidx.recyclerview.widget.GridLayoutManager.e2(android.view.View, int, op1, sp1):android.view.View");
     }
 
-    @Override // defpackage.sn1
-    public final void f0(yn1 yn1Var, co1 co1Var, View view, f3 f3Var) {
+    @Override // defpackage.ip1
+    public final void f0(op1 op1Var, sp1 sp1Var, View view, f3 f3Var) {
         AccessibilityNodeInfo accessibilityNodeInfo = f3Var.a;
         ViewGroup.LayoutParams layoutParams = view.getLayoutParams();
-        if (!(layoutParams instanceof jn0)) {
+        if (!(layoutParams instanceof un0)) {
             f1(view, f3Var);
             return;
         }
-        jn0 jn0Var = (jn0) layoutParams;
-        int iF = F(jn0Var.a.b(), yn1Var, co1Var);
+        un0 un0Var = (un0) layoutParams;
+        int iF = F(un0Var.a.b(), op1Var, sp1Var);
         int i = this.oo;
-        int i2 = jn0Var.e;
-        int i3 = jn0Var.f;
+        int i2 = un0Var.e;
+        int i3 = un0Var.f;
         if (i == 0) {
             accessibilityNodeInfo.setCollectionItemInfo(AccessibilityNodeInfo.CollectionItemInfo.obtain(i2, i3, iF, 1, false, false));
         } else {
@@ -365,97 +245,97 @@ public class GridLayoutManager extends LinearLayoutManager {
         }
     }
 
-    @Override // defpackage.sn1
+    @Override // defpackage.ip1
     public final void f2(int i, int i2) {
-        v50 v50Var = this.c1;
-        v50Var.f();
-        ((SparseIntArray) v50Var.e).clear();
+        h11 h11Var = this.c1;
+        h11Var.d();
+        ((SparseIntArray) h11Var.e).clear();
     }
 
-    @Override // defpackage.sn1
+    @Override // defpackage.ip1
     public final void f3() {
-        v50 v50Var = this.c1;
-        v50Var.f();
-        ((SparseIntArray) v50Var.e).clear();
+        h11 h11Var = this.c1;
+        h11Var.d();
+        ((SparseIntArray) h11Var.e).clear();
     }
 
-    @Override // defpackage.sn1
+    @Override // defpackage.ip1
     public final void g0(int i, int i2) {
-        v50 v50Var = this.c1;
-        v50Var.f();
-        ((SparseIntArray) v50Var.e).clear();
+        h11 h11Var = this.c1;
+        h11Var.d();
+        ((SparseIntArray) h11Var.e).clear();
     }
 
-    @Override // defpackage.sn1
+    @Override // defpackage.ip1
     public final void g1(int i, int i2) {
-        v50 v50Var = this.c1;
-        v50Var.f();
-        ((SparseIntArray) v50Var.e).clear();
+        h11 h11Var = this.c1;
+        h11Var.d();
+        ((SparseIntArray) h11Var.e).clear();
     }
 
-    @Override // defpackage.sn1
+    @Override // defpackage.ip1
     public final void g2(int i, int i2) {
-        v50 v50Var = this.c1;
-        v50Var.f();
-        ((SparseIntArray) v50Var.e).clear();
+        h11 h11Var = this.c1;
+        h11Var.d();
+        ((SparseIntArray) h11Var.e).clear();
     }
 
-    @Override // androidx.recyclerview.widget.LinearLayoutManager, defpackage.sn1
-    public final void g3(yn1 yn1Var, co1 co1Var) {
-        boolean z = co1Var.f;
+    @Override // androidx.recyclerview.widget.LinearLayoutManager, defpackage.ip1
+    public final void g3(op1 op1Var, sp1 sp1Var) {
+        boolean z = sp1Var.f;
         SparseIntArray sparseIntArray = this.c0;
         SparseIntArray sparseIntArray2 = this.b3;
         if (z) {
             int iUu = uu();
             for (int i = 0; i < iUu; i++) {
-                jn0 jn0Var = (jn0) tt(i).getLayoutParams();
-                int iB = jn0Var.a.b();
-                sparseIntArray2.put(iB, jn0Var.f);
-                sparseIntArray.put(iB, jn0Var.e);
+                un0 un0Var = (un0) tt(i).getLayoutParams();
+                int iB = un0Var.a.b();
+                sparseIntArray2.put(iB, un0Var.f);
+                sparseIntArray.put(iB, un0Var.e);
             }
         }
-        super.g3(yn1Var, co1Var);
+        super.g3(op1Var, sp1Var);
         sparseIntArray2.clear();
         sparseIntArray.clear();
     }
 
-    @Override // androidx.recyclerview.widget.LinearLayoutManager, defpackage.sn1
-    public final void h0(co1 co1Var) {
-        super.h0(co1Var);
+    @Override // androidx.recyclerview.widget.LinearLayoutManager, defpackage.ip1
+    public final void h0(sp1 sp1Var) {
+        super.h0(sp1Var);
         this.a3 = false;
     }
 
-    @Override // androidx.recyclerview.widget.LinearLayoutManager, defpackage.sn1
+    @Override // androidx.recyclerview.widget.LinearLayoutManager, defpackage.ip1
     public final boolean he() {
         return this.yy == null && !this.a3;
     }
 
-    @Override // androidx.recyclerview.widget.LinearLayoutManager, defpackage.sn1
-    public final int j2(int i, yn1 yn1Var, co1 co1Var) {
+    @Override // androidx.recyclerview.widget.LinearLayoutManager, defpackage.ip1
+    public final int j2(int i, op1 op1Var, sp1 sp1Var) {
         J();
         D();
-        return super.j2(i, yn1Var, co1Var);
+        return super.j2(i, op1Var, sp1Var);
     }
 
-    @Override // androidx.recyclerview.widget.LinearLayoutManager, defpackage.sn1
-    public final int j3(int i, yn1 yn1Var, co1 co1Var) {
+    @Override // androidx.recyclerview.widget.LinearLayoutManager, defpackage.ip1
+    public final int j3(int i, op1 op1Var, sp1 sp1Var) {
         J();
         D();
-        return super.j3(i, yn1Var, co1Var);
+        return super.j3(i, op1Var, sp1Var);
     }
 
-    @Override // androidx.recyclerview.widget.LinearLayoutManager, defpackage.sn1
-    public final int jj(co1 co1Var) {
-        return an(co1Var);
+    @Override // androidx.recyclerview.widget.LinearLayoutManager, defpackage.ip1
+    public final int jj(sp1 sp1Var) {
+        return an(sp1Var);
     }
 
-    @Override // androidx.recyclerview.widget.LinearLayoutManager, defpackage.sn1
-    public final int kk(co1 co1Var) {
-        return be(co1Var);
+    @Override // androidx.recyclerview.widget.LinearLayoutManager, defpackage.ip1
+    public final int kk(sp1 sp1Var) {
+        return be(sp1Var);
     }
 
     @Override // androidx.recyclerview.widget.LinearLayoutManager
-    public final View l(yn1 yn1Var, co1 co1Var, boolean z, boolean z2) {
+    public final View l(op1 op1Var, sp1 sp1Var, boolean z, boolean z2) {
         int i;
         int iUu;
         int iUu2 = uu();
@@ -468,7 +348,7 @@ public class GridLayoutManager extends LinearLayoutManager {
             i = iUu2;
             iUu = 0;
         }
-        int iB = co1Var.b();
+        int iB = sp1Var.b();
         in();
         int iJj = this.qq.jj();
         int iG = this.qq.g();
@@ -476,9 +356,9 @@ public class GridLayoutManager extends LinearLayoutManager {
         View view2 = null;
         while (iUu != i) {
             View viewTt = tt(iUu);
-            int iB2 = sn1.b2(viewTt);
-            if (iB2 >= 0 && iB2 < iB && G(iB2, yn1Var, co1Var) == 0) {
-                if (((tn1) viewTt.getLayoutParams()).a.g()) {
+            int iB2 = ip1.b2(viewTt);
+            if (iB2 >= 0 && iB2 < iB && G(iB2, op1Var, sp1Var) == 0) {
+                if (((jp1) viewTt.getLayoutParams()).a.g()) {
                     if (view2 == null) {
                         view2 = viewTt;
                     }
@@ -497,34 +377,34 @@ public class GridLayoutManager extends LinearLayoutManager {
     }
 
     @Override // androidx.recyclerview.widget.LinearLayoutManager
-    public final void me(co1 co1Var, iu0 iu0Var, lm0 lm0Var) {
+    public final void me(sp1 sp1Var, xu0 xu0Var, xm0 xm0Var) {
         int i = this.b0;
         int i2 = i;
         for (int i3 = 0; i3 < i; i3++) {
-            int i4 = iu0Var.d;
-            if (i4 < 0 || i4 >= co1Var.b() || i2 <= 0) {
+            int i4 = xu0Var.d;
+            if (i4 < 0 || i4 >= sp1Var.b() || i2 <= 0) {
                 return;
             }
-            lm0Var.a(iu0Var.d, Math.max(0, iu0Var.g));
+            xm0Var.a(xu0Var.d, Math.max(0, xu0Var.g));
             this.c1.getClass();
             i2--;
-            iu0Var.d += iu0Var.e;
+            xu0Var.d += xu0Var.e;
         }
     }
 
-    @Override // androidx.recyclerview.widget.LinearLayoutManager, defpackage.sn1
-    public final int mm(co1 co1Var) {
-        return an(co1Var);
+    @Override // androidx.recyclerview.widget.LinearLayoutManager, defpackage.ip1
+    public final int mm(sp1 sp1Var) {
+        return an(sp1Var);
     }
 
-    @Override // androidx.recyclerview.widget.LinearLayoutManager, defpackage.sn1
-    public final int nn(co1 co1Var) {
-        return be(co1Var);
+    @Override // androidx.recyclerview.widget.LinearLayoutManager, defpackage.ip1
+    public final int nn(sp1 sp1Var) {
+        return be(sp1Var);
     }
 
-    @Override // defpackage.sn1
-    public final tn1 qq() {
-        return this.oo == 0 ? new jn0(-2, -1) : new jn0(-1, -2);
+    @Override // defpackage.ip1
+    public final jp1 qq() {
+        return this.oo == 0 ? new un0(-2, -1) : new un0(-1, -2);
     }
 
     /* JADX WARN: Code duplicated, block: B:101:0x01dc  */
@@ -575,7 +455,7 @@ public class GridLayoutManager extends LinearLayoutManager {
     /* JADX WARN: Type inference failed for: r14v24 */
     /* JADX WARN: Type inference failed for: r14v31 */
     @Override // androidx.recyclerview.widget.LinearLayoutManager
-    public final void r(yn1 yn1Var, co1 co1Var, iu0 iu0Var, hu0 hu0Var) {
+    public final void r(op1 op1Var, sp1 sp1Var, xu0 xu0Var, wu0 wu0Var) {
         int i;
         int i2;
         int i3;
@@ -594,9 +474,9 @@ public class GridLayoutManager extends LinearLayoutManager {
         int i11;
         View[] viewArr;
         View view;
-        jn0 jn0Var;
+        un0 un0Var;
         View view2;
-        jn0 jn0Var2;
+        un0 un0Var2;
         int i12;
         int i13;
         int iE;
@@ -606,18 +486,18 @@ public class GridLayoutManager extends LinearLayoutManager {
         int iC;
         View view3;
         ?? r14;
-        go1 go1Var;
+        wp1 wp1Var;
         Rect rect;
         int iC2;
         float fD;
         View viewB;
-        vd1 vd1Var = this.qq;
-        switch (vd1Var.d) {
+        ff1 ff1Var = this.qq;
+        switch (ff1Var.d) {
             case 0:
-                i = vd1Var.a.ll;
+                i = ff1Var.a.ll;
                 break;
             default:
-                i = vd1Var.a.kk;
+                i = ff1Var.a.kk;
                 break;
         }
         boolean z = i != 1073741824;
@@ -627,24 +507,24 @@ public class GridLayoutManager extends LinearLayoutManager {
         if (z) {
             J();
         }
-        boolean z2 = iu0Var.e == 1;
-        int iH = !z2 ? H(iu0Var.d, yn1Var, co1Var) + G(iu0Var.d, yn1Var, co1Var) : i15;
+        boolean z2 = xu0Var.e == 1;
+        int iH = !z2 ? H(xu0Var.d, op1Var, sp1Var) + G(xu0Var.d, op1Var, sp1Var) : i15;
         for (int i17 = 0; i17 < i15; i17++) {
-            int i18 = iu0Var.d;
-            if (i18 >= 0 && i18 < co1Var.b() && iH > 0) {
-                int i19 = iu0Var.d;
-                int iH2 = H(i19, yn1Var, co1Var);
+            int i18 = xu0Var.d;
+            if (i18 >= 0 && i18 < sp1Var.b() && iH > 0) {
+                int i19 = xu0Var.d;
+                int iH2 = H(i19, op1Var, sp1Var);
                 if (iH2 > i15) {
-                    e40.qq(in0.pp(in0.rr("Item at position ", i19, " requires ", iH2, " spans but GridLayoutManager has only "), i15, " spans."));
+                    m40.qq(uj0.pp(uj0.rr("Item at position ", i19, " requires ", iH2, " spans but GridLayoutManager has only "), i15, " spans."));
                     return;
                 }
                 iH -= iH2;
-                if (iH >= 0 && (viewB = iu0Var.b(yn1Var)) != null) {
+                if (iH >= 0 && (viewB = xu0Var.b(op1Var)) != null) {
                     this.b2[i17] = viewB;
                 }
             }
             if (i17 == 0) {
-                hu0Var.a = true;
+                wu0Var.a = true;
                 return;
             }
             if (z2) {
@@ -659,10 +539,10 @@ public class GridLayoutManager extends LinearLayoutManager {
             i5 = 0;
             while (i2 != i3) {
                 View view4 = this.b2[i2];
-                jn0 jn0Var3 = (jn0) view4.getLayoutParams();
-                int iH3 = H(sn1.b2(view4), yn1Var, co1Var);
-                jn0Var3.f = iH3;
-                jn0Var3.e = i5;
+                un0 un0Var3 = (un0) view4.getLayoutParams();
+                int iH3 = H(ip1.b2(view4), op1Var, sp1Var);
+                un0Var3.f = iH3;
+                un0Var3.e = i5;
                 i5 += iH3;
                 i2 += i4;
             }
@@ -670,7 +550,7 @@ public class GridLayoutManager extends LinearLayoutManager {
             i7 = 0;
             for (i6 = 0; i6 < i17; i6++) {
                 view3 = this.b2[i6];
-                if (iu0Var.kk == null) {
+                if (xu0Var.kk == null) {
                     r14 = 0;
                     r14 = 0;
                     if (z2) {
@@ -685,19 +565,19 @@ public class GridLayoutManager extends LinearLayoutManager {
                     r14 = 0;
                     a(view3, 0, false);
                 }
-                go1Var = this.b;
+                wp1Var = this.b;
                 rect = this.c2;
-                if (go1Var == null) {
+                if (wp1Var == null) {
                     rect.set(r14, r14, r14, r14);
                 } else {
-                    rect.set(go1Var.b1(view3));
+                    rect.set(wp1Var.b1(view3));
                 }
                 I(view3, i, r14);
                 iC2 = this.qq.c(view3);
                 if (iC2 > i7) {
                     i7 = iC2;
                 }
-                fD = (this.qq.d(view3) * 1.0f) / ((jn0) view3.getLayoutParams()).f;
+                fD = (this.qq.d(view3) * 1.0f) / ((un0) view3.getLayoutParams()).f;
                 if (fD > f) {
                     f = fD;
                 }
@@ -717,29 +597,29 @@ public class GridLayoutManager extends LinearLayoutManager {
             for (i8 = 0; i8 < i17; i8++) {
                 view2 = this.b2[i8];
                 if (this.qq.c(view2) != i7) {
-                    jn0Var2 = (jn0) view2.getLayoutParams();
-                    Rect rect2 = jn0Var2.b;
-                    i12 = rect2.top + rect2.bottom + ((ViewGroup.MarginLayoutParams) jn0Var2).topMargin + ((ViewGroup.MarginLayoutParams) jn0Var2).bottomMargin;
-                    i13 = rect2.left + rect2.right + ((ViewGroup.MarginLayoutParams) jn0Var2).leftMargin + ((ViewGroup.MarginLayoutParams) jn0Var2).rightMargin;
-                    iE = E(jn0Var2.e, jn0Var2.f);
+                    un0Var2 = (un0) view2.getLayoutParams();
+                    Rect rect2 = un0Var2.b;
+                    i12 = rect2.top + rect2.bottom + ((ViewGroup.MarginLayoutParams) un0Var2).topMargin + ((ViewGroup.MarginLayoutParams) un0Var2).bottomMargin;
+                    i13 = rect2.left + rect2.right + ((ViewGroup.MarginLayoutParams) un0Var2).leftMargin + ((ViewGroup.MarginLayoutParams) un0Var2).rightMargin;
+                    iE = E(un0Var2.e, un0Var2.f);
                     if (this.oo == 1) {
-                        iVv2 = sn1.vv(false, iE, 1073741824, i13, ((ViewGroup.MarginLayoutParams) jn0Var2).width);
+                        iVv2 = ip1.vv(false, iE, 1073741824, i13, ((ViewGroup.MarginLayoutParams) un0Var2).width);
                         iVv = View.MeasureSpec.makeMeasureSpec(i7 - i12, 1073741824);
                     } else {
                         int iMakeMeasureSpec = View.MeasureSpec.makeMeasureSpec(i7 - i13, 1073741824);
-                        iVv = sn1.vv(false, iE, 1073741824, i12, ((ViewGroup.MarginLayoutParams) jn0Var2).height);
+                        iVv = ip1.vv(false, iE, 1073741824, i12, ((ViewGroup.MarginLayoutParams) un0Var2).height);
                         iVv2 = iMakeMeasureSpec;
                     }
-                    if (we(view2, iVv2, iVv, (tn1) view2.getLayoutParams())) {
+                    if (we(view2, iVv2, iVv, (jp1) view2.getLayoutParams())) {
                         view2.measure(iVv2, iVv);
                     }
                 }
             }
             iB1 = 0;
-            hu0Var.b = i7;
+            wu0Var.b = i7;
             i9 = this.oo;
-            i10 = iu0Var.f;
-            iD = iu0Var.b;
+            i10 = xu0Var.f;
+            iD = xu0Var.b;
             if (i9 == 1) {
                 if (i10 == -1) {
                     iA3 = iD - i7;
@@ -767,28 +647,28 @@ public class GridLayoutManager extends LinearLayoutManager {
                     return;
                 }
                 view = viewArr[i11];
-                jn0Var = (jn0) view.getLayoutParams();
+                un0Var = (un0) view.getLayoutParams();
                 if (this.oo == 1) {
-                    iB1 = b1() + this.b1[jn0Var.e];
+                    iB1 = b1() + this.b1[un0Var.e];
                     iD = this.qq.d(view) + iB1;
                 } else if (q()) {
-                    int iA4 = a3() + this.b1[i15 - jn0Var.e];
+                    int iA4 = a3() + this.b1[i15 - un0Var.e];
                     iD2 = iA4;
                     iA3 = iA4 - this.qq.d(view);
                 } else {
-                    iA3 = a3() + this.b1[jn0Var.e];
+                    iA3 = a3() + this.b1[un0Var.e];
                     iD2 = this.qq.d(view) + iA3;
                 }
-                sn1.d0(view, iA3, iB1, iD2, iD);
-                if (jn0Var.a.g() || jn0Var.a.jj()) {
-                    hu0Var.c = true;
+                ip1.d0(view, iA3, iB1, iD2, iD);
+                if (un0Var.a.g() || un0Var.a.jj()) {
+                    wu0Var.c = true;
                 }
-                hu0Var.d |= view.hasFocusable();
+                wu0Var.d |= view.hasFocusable();
                 i11++;
             }
         }
         if (i17 == 0) {
-            hu0Var.a = true;
+            wu0Var.a = true;
             return;
         }
         if (z2) {
@@ -803,10 +683,10 @@ public class GridLayoutManager extends LinearLayoutManager {
         i5 = 0;
         while (i2 != i3) {
             View view6 = this.b2[i2];
-            jn0 jn0Var4 = (jn0) view6.getLayoutParams();
-            int iH4 = H(sn1.b2(view6), yn1Var, co1Var);
-            jn0Var4.f = iH4;
-            jn0Var4.e = i5;
+            un0 un0Var4 = (un0) view6.getLayoutParams();
+            int iH4 = H(ip1.b2(view6), op1Var, sp1Var);
+            un0Var4.f = iH4;
+            un0Var4.e = i5;
             i5 += iH4;
             i2 += i4;
         }
@@ -814,7 +694,7 @@ public class GridLayoutManager extends LinearLayoutManager {
         i7 = 0;
         while (i6 < i17) {
             view3 = this.b2[i6];
-            if (iu0Var.kk == null) {
+            if (xu0Var.kk == null) {
                 r14 = 0;
                 r14 = 0;
                 if (z2) {
@@ -829,19 +709,19 @@ public class GridLayoutManager extends LinearLayoutManager {
                 r14 = 0;
                 a(view3, 0, false);
             }
-            go1Var = this.b;
+            wp1Var = this.b;
             rect = this.c2;
-            if (go1Var == null) {
+            if (wp1Var == null) {
                 rect.set(r14, r14, r14, r14);
             } else {
-                rect.set(go1Var.b1(view3));
+                rect.set(wp1Var.b1(view3));
             }
             I(view3, i, r14);
             iC2 = this.qq.c(view3);
             if (iC2 > i7) {
                 i7 = iC2;
             }
-            fD = (this.qq.d(view3) * 1.0f) / ((jn0) view3.getLayoutParams()).f;
+            fD = (this.qq.d(view3) * 1.0f) / ((un0) view3.getLayoutParams()).f;
             if (fD > f) {
                 f = fD;
             }
@@ -861,29 +741,29 @@ public class GridLayoutManager extends LinearLayoutManager {
         while (i8 < i17) {
             view2 = this.b2[i8];
             if (this.qq.c(view2) != i7) {
-                jn0Var2 = (jn0) view2.getLayoutParams();
-                Rect rect3 = jn0Var2.b;
-                i12 = rect3.top + rect3.bottom + ((ViewGroup.MarginLayoutParams) jn0Var2).topMargin + ((ViewGroup.MarginLayoutParams) jn0Var2).bottomMargin;
-                i13 = rect3.left + rect3.right + ((ViewGroup.MarginLayoutParams) jn0Var2).leftMargin + ((ViewGroup.MarginLayoutParams) jn0Var2).rightMargin;
-                iE = E(jn0Var2.e, jn0Var2.f);
+                un0Var2 = (un0) view2.getLayoutParams();
+                Rect rect3 = un0Var2.b;
+                i12 = rect3.top + rect3.bottom + ((ViewGroup.MarginLayoutParams) un0Var2).topMargin + ((ViewGroup.MarginLayoutParams) un0Var2).bottomMargin;
+                i13 = rect3.left + rect3.right + ((ViewGroup.MarginLayoutParams) un0Var2).leftMargin + ((ViewGroup.MarginLayoutParams) un0Var2).rightMargin;
+                iE = E(un0Var2.e, un0Var2.f);
                 if (this.oo == 1) {
-                    iVv2 = sn1.vv(false, iE, 1073741824, i13, ((ViewGroup.MarginLayoutParams) jn0Var2).width);
+                    iVv2 = ip1.vv(false, iE, 1073741824, i13, ((ViewGroup.MarginLayoutParams) un0Var2).width);
                     iVv = View.MeasureSpec.makeMeasureSpec(i7 - i12, 1073741824);
                 } else {
                     int iMakeMeasureSpec2 = View.MeasureSpec.makeMeasureSpec(i7 - i13, 1073741824);
-                    iVv = sn1.vv(false, iE, 1073741824, i12, ((ViewGroup.MarginLayoutParams) jn0Var2).height);
+                    iVv = ip1.vv(false, iE, 1073741824, i12, ((ViewGroup.MarginLayoutParams) un0Var2).height);
                     iVv2 = iMakeMeasureSpec2;
                 }
-                if (we(view2, iVv2, iVv, (tn1) view2.getLayoutParams())) {
+                if (we(view2, iVv2, iVv, (jp1) view2.getLayoutParams())) {
                     view2.measure(iVv2, iVv);
                 }
             }
         }
         iB1 = 0;
-        hu0Var.b = i7;
+        wu0Var.b = i7;
         i9 = this.oo;
-        i10 = iu0Var.f;
-        iD = iu0Var.b;
+        i10 = xu0Var.f;
+        iD = xu0Var.b;
         if (i9 == 1) {
             if (i10 == -1) {
                 iA3 = iD - i7;
@@ -911,86 +791,86 @@ public class GridLayoutManager extends LinearLayoutManager {
                 return;
             }
             view = viewArr[i11];
-            jn0Var = (jn0) view.getLayoutParams();
+            un0Var = (un0) view.getLayoutParams();
             if (this.oo == 1) {
-                iB1 = b1() + this.b1[jn0Var.e];
+                iB1 = b1() + this.b1[un0Var.e];
                 iD = this.qq.d(view) + iB1;
             } else if (q()) {
-                int iA5 = a3() + this.b1[i15 - jn0Var.e];
+                int iA5 = a3() + this.b1[i15 - un0Var.e];
                 iD2 = iA5;
                 iA3 = iA5 - this.qq.d(view);
             } else {
-                iA3 = a3() + this.b1[jn0Var.e];
+                iA3 = a3() + this.b1[un0Var.e];
                 iD2 = this.qq.d(view) + iA3;
             }
-            sn1.d0(view, iA3, iB1, iD2, iD);
-            if (jn0Var.a.g()) {
-                hu0Var.c = true;
+            ip1.d0(view, iA3, iB1, iD2, iD);
+            if (un0Var.a.g()) {
+                wu0Var.c = true;
             } else {
-                hu0Var.c = true;
+                wu0Var.c = true;
             }
-            hu0Var.d |= view.hasFocusable();
+            wu0Var.d |= view.hasFocusable();
             i11++;
         }
     }
 
-    @Override // defpackage.sn1
-    public final tn1 rr(Context context, AttributeSet attributeSet) {
-        jn0 jn0Var = new jn0(context, attributeSet);
-        jn0Var.e = -1;
-        jn0Var.f = 0;
-        return jn0Var;
+    @Override // defpackage.ip1
+    public final jp1 rr(Context context, AttributeSet attributeSet) {
+        un0 un0Var = new un0(context, attributeSet);
+        un0Var.e = -1;
+        un0Var.f = 0;
+        return un0Var;
     }
 
     @Override // androidx.recyclerview.widget.LinearLayoutManager
-    public final void s(yn1 yn1Var, co1 co1Var, gu0 gu0Var, int i) {
+    public final void s(op1 op1Var, sp1 sp1Var, vu0 vu0Var, int i) {
         J();
-        if (co1Var.b() > 0 && !co1Var.f) {
+        if (sp1Var.b() > 0 && !sp1Var.f) {
             boolean z = i == 1;
-            int iG = G(gu0Var.b, yn1Var, co1Var);
+            int iG = G(vu0Var.b, op1Var, sp1Var);
             if (z) {
                 while (iG > 0) {
-                    int i2 = gu0Var.b;
+                    int i2 = vu0Var.b;
                     if (i2 <= 0) {
                         break;
                     }
                     int i3 = i2 - 1;
-                    gu0Var.b = i3;
-                    iG = G(i3, yn1Var, co1Var);
+                    vu0Var.b = i3;
+                    iG = G(i3, op1Var, sp1Var);
                 }
             } else {
-                int iB = co1Var.b() - 1;
-                int i4 = gu0Var.b;
+                int iB = sp1Var.b() - 1;
+                int i4 = vu0Var.b;
                 while (i4 < iB) {
                     int i5 = i4 + 1;
-                    int iG2 = G(i5, yn1Var, co1Var);
+                    int iG2 = G(i5, op1Var, sp1Var);
                     if (iG2 <= iG) {
                         break;
                     }
                     i4 = i5;
                     iG = iG2;
                 }
-                gu0Var.b = i4;
+                vu0Var.b = i4;
             }
         }
         D();
     }
 
-    @Override // defpackage.sn1
-    public final tn1 ss(ViewGroup.LayoutParams layoutParams) {
+    @Override // defpackage.ip1
+    public final jp1 ss(ViewGroup.LayoutParams layoutParams) {
         if (layoutParams instanceof ViewGroup.MarginLayoutParams) {
-            jn0 jn0Var = new jn0((ViewGroup.MarginLayoutParams) layoutParams);
-            jn0Var.e = -1;
-            jn0Var.f = 0;
-            return jn0Var;
+            un0 un0Var = new un0((ViewGroup.MarginLayoutParams) layoutParams);
+            un0Var.e = -1;
+            un0Var.f = 0;
+            return un0Var;
         }
-        jn0 jn0Var2 = new jn0(layoutParams);
-        jn0Var2.e = -1;
-        jn0Var2.f = 0;
-        return jn0Var2;
+        un0 un0Var2 = new un0(layoutParams);
+        un0Var2.e = -1;
+        un0Var2.f = 0;
+        return un0Var2;
     }
 
-    @Override // defpackage.sn1
+    @Override // defpackage.ip1
     public final void to(Rect rect, int i, int i2) {
         int iF;
         int iF2;
@@ -1001,31 +881,31 @@ public class GridLayoutManager extends LinearLayoutManager {
         int iA2 = a2() + b1();
         if (this.oo == 1) {
             int iHeight = rect.height() + iA2;
-            go1 go1Var = this.b;
-            WeakHashMap weakHashMap = qc2.a;
-            iF2 = sn1.f(i2, iHeight, go1Var.getMinimumHeight());
+            wp1 wp1Var = this.b;
+            WeakHashMap weakHashMap = le2.a;
+            iF2 = ip1.f(i2, iHeight, wp1Var.getMinimumHeight());
             int[] iArr = this.b1;
-            iF = sn1.f(i, iArr[iArr.length - 1] + iB0, this.b.getMinimumWidth());
+            iF = ip1.f(i, iArr[iArr.length - 1] + iB0, this.b.getMinimumWidth());
         } else {
             int iWidth = rect.width() + iB0;
-            go1 go1Var2 = this.b;
-            WeakHashMap weakHashMap2 = qc2.a;
-            iF = sn1.f(i, iWidth, go1Var2.getMinimumWidth());
+            wp1 wp1Var2 = this.b;
+            WeakHashMap weakHashMap2 = le2.a;
+            iF = ip1.f(i, iWidth, wp1Var2.getMinimumWidth());
             int[] iArr2 = this.b1;
-            iF2 = sn1.f(i2, iArr2[iArr2.length - 1] + iA2, this.b.getMinimumHeight());
+            iF2 = ip1.f(i2, iArr2[iArr2.length - 1] + iA2, this.b.getMinimumHeight());
         }
         this.b.setMeasuredDimension(iF, iF2);
     }
 
-    @Override // defpackage.sn1
-    public final int ww(yn1 yn1Var, co1 co1Var) {
+    @Override // defpackage.ip1
+    public final int ww(op1 op1Var, sp1 sp1Var) {
         if (this.oo == 1) {
             return this.b0;
         }
-        if (co1Var.b() < 1) {
+        if (sp1Var.b() < 1) {
             return 0;
         }
-        return F(co1Var.b() - 1, yn1Var, co1Var) + 1;
+        return F(sp1Var.b() - 1, op1Var, sp1Var) + 1;
     }
 
     @Override // androidx.recyclerview.widget.LinearLayoutManager

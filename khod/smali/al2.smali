@@ -1,19 +1,16 @@
-.class public abstract Lal2;
+.class public final Lal2;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Landroid/os/IInterface;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final a:Landroid/os/IBinder;
+.field public final a:Ljava/lang/String;
 
-.field public final b:Ljava/lang/String;
+.field public final b:Ljava/util/Set;
 
 
 # direct methods
-.method public constructor <init>(Landroid/os/IBinder;Ljava/lang/String;)V
+.method public constructor <init>(Ljava/lang/String;Ljava/util/Set;)V
     .locals 0
 
     .line 1
@@ -22,11 +19,11 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lal2;->a:Landroid/os/IBinder;
+    iput-object p1, p0, Lal2;->a:Ljava/lang/String;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lal2;->b:Ljava/lang/String;
+    iput-object p2, p0, Lal2;->b:Ljava/util/Set;
 
     .line 7
     .line 8
@@ -35,105 +32,221 @@
 
 
 # virtual methods
-.method public final asBinder()Landroid/os/IBinder;
-    .locals 0
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
 
     .line 1
-    iget-object p0, p0, Lal2;->a:Landroid/os/IBinder;
+    const/4 v0, 0x1
 
     .line 2
-    .line 3
-    return-object p0
-.end method
+    if-ne p1, p0, :cond_0
 
-.method public final b()Landroid/os/Parcel;
-    .locals 1
-
-    .line 1
-    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
-
-    .line 2
     .line 3
     .line 4
-    move-result-object v0
+    return v0
 
     .line 5
-    iget-object p0, p0, Lal2;->b:Ljava/lang/String;
+    :cond_0
+    instance-of v1, p1, Lal2;
 
     .line 6
     .line 7
-    invoke-virtual {v0, p0}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
+    const/4 v2, 0x0
 
     .line 8
+    if-eqz v1, :cond_2
+
     .line 9
     .line 10
-    return-object v0
+    check-cast p1, Lal2;
+
+    .line 11
+    .line 12
+    iget-object v1, p1, Lal2;->a:Ljava/lang/String;
+
+    .line 13
+    .line 14
+    iget-object v3, p0, Lal2;->a:Ljava/lang/String;
+
+    .line 15
+    .line 16
+    if-nez v3, :cond_1
+
+    .line 17
+    .line 18
+    if-nez v1, :cond_2
+
+    .line 19
+    .line 20
+    goto :goto_0
+
+    .line 21
+    :cond_1
+    invoke-virtual {v3, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 22
+    .line 23
+    .line 24
+    move-result v1
+
+    .line 25
+    if-eqz v1, :cond_2
+
+    .line 26
+    .line 27
+    :goto_0
+    iget-object p0, p0, Lal2;->b:Ljava/util/Set;
+
+    .line 28
+    .line 29
+    iget-object p1, p1, Lal2;->b:Ljava/util/Set;
+
+    .line 30
+    .line 31
+    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 32
+    .line 33
+    .line 34
+    move-result p0
+
+    .line 35
+    if-eqz p0, :cond_2
+
+    .line 36
+    .line 37
+    return v0
+
+    .line 38
+    :cond_2
+    return v2
 .end method
 
-.method public final c(Landroid/os/Parcel;I)Landroid/os/Parcel;
+.method public final hashCode()I
     .locals 2
 
     .line 1
-    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
+    iget-object v0, p0, Lal2;->a:Ljava/lang/String;
 
     .line 2
     .line 3
-    .line 4
-    move-result-object v0
+    if-nez v0, :cond_0
 
+    .line 4
     .line 5
-    :try_start_0
-    iget-object p0, p0, Lal2;->a:Landroid/os/IBinder;
+    const/4 v0, 0x0
 
     .line 6
+    goto :goto_0
+
     .line 7
-    const/4 v1, 0x0
+    :cond_0
+    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
 
     .line 8
-    invoke-interface {p0, p2, p1, v0, v1}, Landroid/os/IBinder;->transact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
-
     .line 9
     .line 10
+    move-result v0
+
     .line 11
-    invoke-virtual {v0}, Landroid/os/Parcel;->readException()V
-    :try_end_0
-    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    :goto_0
+    const v1, 0xf4243
 
     .line 12
     .line 13
     .line 14
-    invoke-virtual {p1}, Landroid/os/Parcel;->recycle()V
+    xor-int/2addr v0, v1
+
+    .line 15
+    mul-int/2addr v0, v1
+
+    .line 16
+    iget-object p0, p0, Lal2;->b:Ljava/util/Set;
+
+    .line 17
+    .line 18
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+
+    .line 19
+    .line 20
+    .line 21
+    move-result p0
+
+    .line 22
+    xor-int/2addr v0, p0
+
+    .line 23
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lal2;->b:Ljava/util/Set;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    .line 8
+    .line 9
+    const-string v2, "StandardIntegrityTokenRequest{requestHash="
+
+    .line 10
+    .line 11
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    iget-object p0, p0, Lal2;->a:Ljava/lang/String;
 
     .line 15
     .line 16
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 17
-    return-object v0
-
     .line 18
-    :catch_0
-    move-exception p0
-
     .line 19
-    :try_start_1
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
+    const-string p0, ", verdictOptOut="
 
     .line 20
     .line 21
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 22
-    throw p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
     .line 23
-    :catchall_0
-    move-exception p0
-
     .line 24
-    invoke-virtual {p1}, Landroid/os/Parcel;->recycle()V
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 25
     .line 26
     .line 27
-    throw p0
+    const-string p0, "}"
+
+    .line 28
+    .line 29
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 30
+    .line 31
+    .line 32
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object p0
+
+    .line 36
+    return-object p0
 .end method

@@ -1,220 +1,171 @@
 .class public final Lv60;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Lut1;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
-# interfaces
-.implements Landroid/text/TextWatcher;
+
+# static fields
+.field public static final synthetic g:J
 
 
 # instance fields
-.field public final synthetic c:B
-
-.field public final synthetic d:Ljava/lang/Object;
-
-.field public final synthetic e:Ljava/lang/Object;
-
-.field public final synthetic f:Landroid/view/View;
-
-.field public final synthetic g:Ljava/lang/Object;
+.field private volatile synthetic _decision$volatile:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;Ljava/lang/Object;Landroid/view/View;Ljava/lang/Object;B)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 3
 
     .line 1
-    iput-byte p5, p0, Lv60;->c:B
+    sget-object v0, Lj9;->a:Lsun/misc/Unsafe;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lv60;->d:Ljava/lang/Object;
+    const-class v1, Lv60;
 
     .line 4
     .line 5
-    iput-object p2, p0, Lv60;->e:Ljava/lang/Object;
+    const-string v2, "_decision$volatile"
 
     .line 6
     .line 7
-    iput-object p3, p0, Lv60;->f:Landroid/view/View;
+    invoke-virtual {v1, v2}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
 
     .line 8
     .line 9
-    iput-object p4, p0, Lv60;->g:Ljava/lang/Object;
-
     .line 10
+    move-result-object v1
+
     .line 11
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {v0, v1}, Lsun/misc/Unsafe;->objectFieldOffset(Ljava/lang/reflect/Field;)J
 
     .line 12
     .line 13
     .line 14
-    return-void
-.end method
+    move-result-wide v0
 
-.method private final a(IIILjava/lang/CharSequence;)V
-    .locals 0
+    .line 15
+    sput-wide v0, Lv60;->g:J
 
-    .line 1
-    return-void
-.end method
-
-.method private final b(IIILjava/lang/CharSequence;)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method private final c(IIILjava/lang/CharSequence;)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method private final d(IIILjava/lang/CharSequence;)V
-    .locals 0
-
-    .line 1
+    .line 16
+    .line 17
     return-void
 .end method
 
 
 # virtual methods
-.method public final afterTextChanged(Landroid/text/Editable;)V
-    .locals 4
+.method public final rr(Ljava/lang/Object;)V
+    .locals 0
 
     .line 1
-    iget-byte v0, p0, Lv60;->c:B
+    invoke-virtual {p0, p1}, Lv60;->ss(Ljava/lang/Object;)V
 
     .line 2
     .line 3
-    iget-object v1, p0, Lv60;->g:Ljava/lang/Object;
+    .line 4
+    return-void
+.end method
+
+.method public final ss(Ljava/lang/Object;)V
+    .locals 6
+
+    .line 1
+    :goto_0
+    sget-object v0, Lj9;->a:Lsun/misc/Unsafe;
+
+    .line 2
+    .line 3
+    sget-wide v2, Lv60;->g:J
 
     .line 4
     .line 5
-    iget-object v2, p0, Lv60;->f:Landroid/view/View;
+    invoke-virtual {v0, p0, v2, v3}, Lsun/misc/Unsafe;->getIntVolatile(Ljava/lang/Object;J)I
 
     .line 6
     .line 7
-    iget-object v3, p0, Lv60;->e:Ljava/lang/Object;
-
     .line 8
+    move-result v1
+
     .line 9
-    iget-object p0, p0, Lv60;->d:Ljava/lang/Object;
+    if-eqz v1, :cond_1
 
     .line 10
     .line 11
-    packed-switch v0, :pswitch_data_0
+    const/4 v0, 0x1
 
     .line 12
+    if-ne v1, v0, :cond_0
+
     .line 13
     .line 14
-    check-cast p0, Lmo1;
+    iget-object p0, p0, Lut1;->f:Ls10;
 
     .line 15
     .line 16
-    check-cast v3, Lcd1;
+    invoke-static {p0}, Lwr;->oo(Ls10;)Ls10;
 
     .line 17
     .line 18
-    check-cast v2, Landroid/widget/ListView;
-
     .line 19
+    move-result-object p0
+
     .line 20
-    check-cast v1, Landroid/app/Activity;
+    invoke-static {p1}, Lpq0;->e3(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 21
     .line 22
-    if-eqz p1, :cond_0
-
     .line 23
+    move-result-object p1
+
     .line 24
-    invoke-virtual {p1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    invoke-static {p0, p1}, Lkm2;->b0(Ls10;Ljava/lang/Object;)V
 
     .line 25
     .line 26
     .line 27
-    move-result-object p1
+    return-void
 
     .line 28
-    goto :goto_0
+    :cond_0
+    const-string p0, "Already resumed"
 
     .line 29
-    :cond_0
-    const/4 p1, 0x0
-
     .line 30
-    :goto_0
-    if-nez p1, :cond_1
+    invoke-static {p0}, Lm40;->f(Ljava/lang/String;)V
 
     .line 31
     .line 32
-    const-string p1, ""
-
     .line 33
+    return-void
+
     .line 34
     :cond_1
-    invoke-static {p0, v3, v2, v1, p1}, Lhl2;->c0(Lmo1;Lcd1;Landroid/widget/ListView;Landroid/app/Activity;Ljava/lang/String;)V
+    const/4 v4, 0x0
 
     .line 35
+    const/4 v5, 0x2
+
     .line 36
+    move-object v1, p0
+
     .line 37
-    return-void
+    invoke-virtual/range {v0 .. v5}, Lsun/misc/Unsafe;->compareAndSwapInt(Ljava/lang/Object;JII)Z
 
     .line 38
-    :pswitch_0
-    check-cast p0, Landroid/widget/EditText;
-
     .line 39
     .line 40
-    check-cast v3, Landroid/widget/TextView;
+    move-result p0
 
     .line 41
-    .line 42
-    check-cast v2, Landroid/widget/TextView;
+    if-eqz p0, :cond_2
 
+    .line 42
     .line 43
+    return-void
+
     .line 44
-    check-cast v1, Lwm1;
+    :cond_2
+    move-object p0, v1
 
     .line 45
-    .line 46
-    invoke-static {p0, v3, v2, v1}, Ld41;->ll(Landroid/widget/EditText;Landroid/widget/TextView;Landroid/widget/TextView;Lwm1;)V
-
-    .line 47
-    .line 48
-    .line 49
-    return-void
-
-    .line 50
-    nop
-
-    .line 51
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final beforeTextChanged(Ljava/lang/CharSequence;III)V
-    .locals 0
-
-    .line 1
-    iget-byte p0, p0, Lv60;->c:B
-
-    .line 2
-    .line 3
-    return-void
-.end method
-
-.method public final onTextChanged(Ljava/lang/CharSequence;III)V
-    .locals 0
-
-    .line 1
-    iget-byte p0, p0, Lv60;->c:B
-
-    .line 2
-    .line 3
-    return-void
+    goto :goto_0
 .end method

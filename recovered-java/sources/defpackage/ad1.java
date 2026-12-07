@@ -1,352 +1,159 @@
 package defpackage;
 
+import android.content.ContextWrapper;
+import android.view.View;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+import androidx.recyclerview.widget.LinearLayoutManager;
+import com.aero.khod.R;
 import java.util.ArrayList;
-import java.util.Iterator;
 import java.util.List;
-import java.util.Locale;
-import java.util.Map;
-import java.util.Set;
-import java.util.regex.Matcher;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ad1 {
-    public static final qo1 g = new qo1("[a-h][1-8][a-h][1-8][qrbn]?");
-    public static final qo1 h = new qo1("[A-E][0-9][0-9]");
-    public final uj0 a;
-    public final uj0 b;
-    public final bz1 c;
-    public final q12 d;
-    public final q12 e;
-    public final q12 f;
+public final class ad1 extends f32 implements vk0 {
+    public final /* synthetic */ byte g;
+    public boolean h;
+    public final /* synthetic */ bd1 ii;
 
-    public ad1(uj0 uj0Var, uj0 uj0Var2, bz1 bz1Var) {
-        this.a = uj0Var;
-        this.b = uj0Var2;
-        this.c = bz1Var;
-        final byte b = 0;
-        this.d = new q12(new uj0(this) { // from class: yc1
-            public final /* synthetic */ ad1 d;
-
-            {
-                this.d = this;
-            }
-
-            @Override // defpackage.uj0
-            public final Object a() {
-                byte b2 = b;
-                ad1 ad1Var = this.d;
-                switch (b2) {
-                    case 0:
-                        qo1 qo1Var = ad1.g;
-                        return oy.g0(ad1Var.a);
-                    case 1:
-                        uj0 uj0Var3 = ad1Var.b;
-                        if (uj0Var3 == null) {
-                            return new String[0];
-                        }
-                        qo1 qo1Var2 = ad1.g;
-                        return oy.g0(uj0Var3);
-                    default:
-                        return new dd1(ad1Var.c);
-                }
-            }
-        });
-        final byte b2 = 1;
-        this.e = new q12(new uj0(this) { // from class: yc1
-            public final /* synthetic */ ad1 d;
-
-            {
-                this.d = this;
-            }
-
-            @Override // defpackage.uj0
-            public final Object a() {
-                byte b3 = b2;
-                ad1 ad1Var = this.d;
-                switch (b3) {
-                    case 0:
-                        qo1 qo1Var = ad1.g;
-                        return oy.g0(ad1Var.a);
-                    case 1:
-                        uj0 uj0Var3 = ad1Var.b;
-                        if (uj0Var3 == null) {
-                            return new String[0];
-                        }
-                        qo1 qo1Var2 = ad1.g;
-                        return oy.g0(uj0Var3);
-                    default:
-                        return new dd1(ad1Var.c);
-                }
-            }
-        });
-        final byte b3 = 2;
-        this.f = new q12(new uj0(this) { // from class: yc1
-            public final /* synthetic */ ad1 d;
-
-            {
-                this.d = this;
-            }
-
-            @Override // defpackage.uj0
-            public final Object a() {
-                byte b4 = b3;
-                ad1 ad1Var = this.d;
-                switch (b4) {
-                    case 0:
-                        qo1 qo1Var = ad1.g;
-                        return oy.g0(ad1Var.a);
-                    case 1:
-                        uj0 uj0Var3 = ad1Var.b;
-                        if (uj0Var3 == null) {
-                            return new String[0];
-                        }
-                        qo1 qo1Var2 = ad1.g;
-                        return oy.g0(uj0Var3);
-                    default:
-                        return new dd1(ad1Var.c);
-                }
-            }
-        });
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ ad1(bd1 bd1Var, s10 s10Var, byte b) {
+        super(2, s10Var);
+        this.g = b;
+        this.ii = bd1Var;
     }
 
-    public final zc1 a(String str) {
-        String[] strArr = (String[]) this.d.a();
-        int length = strArr.length;
-        int i = 0;
-        while (i < length) {
-            int i2 = (i + length) >>> 1;
-            String str2 = strArr[i2];
-            if (oy.g(oy.a0(str2), str.length(), str2, str) < 0) {
-                i = i2 + 1;
-            } else {
-                length = i2;
-            }
-        }
-        ArrayList arrayList = new ArrayList(2);
-        int i3 = Integer.MAX_VALUE;
-        while (true) {
-            v1 v1VarD3 = null;
-            if (i >= strArr.length) {
+    @Override // defpackage.vk0
+    public final Object g(Object obj, Object obj2) {
+        byte b = this.g;
+        zb2 zb2Var = zb2.a;
+        v20 v20Var = (v20) obj;
+        s10 s10Var = (s10) obj2;
+        switch (b) {
+            case 0:
                 break;
-            }
-            String str3 = strArr[i];
-            if (oy.g(oy.a0(str3), str.length(), str3, str) != 0) {
-                break;
-            }
-            try {
-                v1VarD3 = oy.d3(strArr[i], i + 1);
-            } catch (IllegalArgumentException unused) {
-            }
-            if (v1VarD3 != null) {
-                int i4 = v1VarD3.a;
-                if (i4 < i3) {
-                    i3 = i4;
-                }
-                wc1 wc1Var = (wc1) v1VarD3.b;
-                if (wc1Var != null) {
-                    arrayList.add(wc1Var);
-                }
-            }
-            i++;
         }
-        if (i3 == Integer.MAX_VALUE) {
-            return null;
-        }
-        boolean zIsEmpty = arrayList.isEmpty();
-        List list = arrayList;
-        if (zIsEmpty) {
-            list = za0.c;
-        }
-        return new zc1(i3, str, list);
+        return ((ad1) jj(s10Var, v20Var)).kk(zb2Var);
     }
 
-    /* JADX WARN: Code duplicated, block: B:40:0x00c8 A[EDGE_INSN: B:40:0x00c8->B:41:0x00c9 BREAK  A[LOOP:0: B:25:0x008f->B:30:0x00a3]] */
-    public final di b(String str) {
-        List listA2;
-        String string;
-        String string2;
-        ei eiVar;
-        Object next;
-        yw1 yw1Var;
-        String strName;
-        str.getClass();
-        String strF0 = oy.f0(str);
-        Character chH3 = oy.h3(str);
-        zc1 zc1VarD = d(chH3, strF0);
-        if (zc1VarD == null) {
-            return new di(false, ei.f);
-        }
-        if (chH3 == null) {
-            return new di(true, ei.f);
-        }
-        dd1 dd1Var = (dd1) this.f.a();
-        String str2 = zc1VarD.a;
-        dd1Var.getClass();
-        Set set = (Set) ((Map) dd1Var.b.a()).get(str2);
-        if (set == null) {
-            set = dd1.c;
-        }
-        set.getClass();
-        String string3 = my1.M(str).toString();
-        Matcher matcherTt = ow1.tt(0, "\\s+", string3, string3);
-        if (matcherTt.find()) {
-            ArrayList arrayList = new ArrayList(10);
-            int iG = 0;
-            do {
-                iG = ow1.g(matcherTt, string3, iG, arrayList);
-            } while (matcherTt.find());
-            ow1.uu(iG, string3, arrayList);
-            listA2 = arrayList;
-        } else {
-            listA2 = oy.a2(string3.toString());
-        }
-        String str3 = (String) ny.l(2, listA2);
-        Object yp1Var = "-";
-        if (str3 == null) {
-            string = null;
-            break;
-        }
-        if (str3.equals("-")) {
-            string = "-";
-            break;
-        }
-        int i = 0;
-        while (true) {
-            if (i >= str3.length()) {
-                StringBuilder sb = new StringBuilder();
-                for (int i2 = 0; i2 < 4; i2++) {
-                    char cCharAt = "KQkq".charAt(i2);
-                    if (my1.in(str3, cCharAt)) {
-                        sb.append(cCharAt);
-                    }
-                }
-                string = sb.toString();
-                if (string.length() != 0) {
-                    break;
-                }
-                string = "-";
-                break;
-            }
-            if (!my1.in("KQkq", str3.charAt(i))) {
-                string = null;
-                break;
-            }
-            i++;
-        }
-        if (string == null) {
-            eiVar = ei.f;
-        } else {
-            char[] cArrE3 = gy1.e3(oy.f0(str));
-            if (cArrE3 == null) {
-                string2 = "-";
-            } else {
-                StringBuilder sb2 = new StringBuilder();
-                if (lr.a2("e1", cArrE3) == 'K') {
-                    if (lr.a2("h1", cArrE3) == 'R') {
-                        sb2.append('K');
-                    }
-                    if (lr.a2("a1", cArrE3) == 'R') {
-                        sb2.append('Q');
-                    }
-                }
-                if (lr.a2("e8", cArrE3) == 'k') {
-                    if (lr.a2("h8", cArrE3) == 'r') {
-                        sb2.append('k');
-                    }
-                    if (lr.a2("a8", cArrE3) == 'r') {
-                        sb2.append('q');
-                    }
-                }
-                int length = sb2.length();
-                Object obj = sb2;
-                if (length == 0) {
-                    obj = "-";
-                }
-                string2 = obj.toString();
-            }
-            if (string.equals(string2)) {
-                try {
-                    vg vgVar = new vg();
-                    vgVar.vv(str);
-                    Iterator it = d41.vv(vgVar).iterator();
-                    while (true) {
-                        if (!it.hasNext()) {
-                            next = null;
-                            break;
-                        }
-                        next = it.next();
-                        t31 t31Var = (t31) next;
-                        yw1 yw1Var2 = t31Var.a;
-                        yw1 yw1Var3 = t31Var.b;
-                        if (vgVar.kk(yw1Var2).d == ng1.d && t31Var.a.c() != yw1Var3.c() && vgVar.g[yw1Var3.ordinal()] == fg1.rr) {
-                            break;
-                        }
-                    }
-                    t31 t31Var2 = (t31) next;
-                    if (t31Var2 != null && (yw1Var = t31Var2.b) != null && (strName = yw1Var.name()) != null) {
-                        yp1Var = strName.toLowerCase(Locale.ROOT);
-                        yp1Var.getClass();
-                    }
-                } catch (Throwable th) {
-                    yp1Var = new yp1(th);
-                }
-                String str4 = (String) (yp1Var instanceof yp1 ? null : yp1Var);
-                eiVar = str4 == null ? ei.f : set.contains(str4) ? ei.c : ei.e;
-            } else {
-                eiVar = ei.d;
-            }
-        }
-        return new di(true, eiVar);
-    }
-
-    public final rh1 c(String str, char c) {
-        Character chH2 = oy.h2(Character.valueOf(c));
-        if (chH2 == null) {
-            return null;
-        }
-        String strZz = oy.zz(str, chH2.charValue());
-        String[] strArr = (String[]) this.e.a();
-        int length = strArr.length;
-        int i = 0;
-        while (i < length) {
-            int i2 = (i + length) >>> 1;
-            String str2 = strArr[i2];
-            if (oy.g(oy.a0(str2), strZz.length(), str2, strZz) < 0) {
-                i = i2 + 1;
-            } else {
-                length = i2;
-            }
-        }
-        if (i >= strArr.length) {
-            return null;
-        }
-        String str3 = strArr[i];
-        if (oy.g(oy.a0(str3), strZz.length(), str3, strZz) != 0) {
-            return null;
-        }
-        try {
-            nf1 nf1VarE0 = oy.e0(strArr[i], i + 1);
-            if (nf1VarE0 != null) {
-                return (rh1) nf1VarE0.d;
-            }
-            return null;
-        } catch (IllegalArgumentException unused) {
-            return null;
+    @Override // defpackage.gd
+    public final s10 jj(s10 s10Var, Object obj) {
+        byte b = this.g;
+        bd1 bd1Var = this.ii;
+        switch (b) {
+            case 0:
+                return new ad1(bd1Var, s10Var, (byte) 0);
+            default:
+                return new ad1(bd1Var, s10Var, (byte) 1);
         }
     }
 
-    public final zc1 d(Character ch, String str) {
-        Character chH2 = oy.h2(ch);
-        if (chH2 != null) {
-            return a(oy.zz(str, chH2.charValue()));
+    @Override // defpackage.gd
+    public final Object kk(Object obj) throws Throwable {
+        Object objE3;
+        Object objE4;
+        byte b = this.g;
+        zb2 zb2Var = zb2.a;
+        byte b2 = 4;
+        w20 w20Var = w20.c;
+        byte b3 = 1;
+        s10 s10Var = null;
+        switch (b) {
+            case 0:
+                boolean z = this.h;
+                bd1 bd1Var = this.ii;
+                if (!z) {
+                    jk2.h3(obj);
+                    x40 x40Var = y60.b;
+                    ie0 ie0Var = new ie0(bd1Var, s10Var, (byte) 5);
+                    this.h = true;
+                    objE3 = wr.e3(x40Var, ie0Var, this);
+                    if (objE3 == w20Var) {
+                        return w20Var;
+                    }
+                } else {
+                    if (!z) {
+                        m40.f("call to 'resume' before 'invoke' with coroutine");
+                        return null;
+                    }
+                    jk2.h3(obj);
+                    objE3 = obj;
+                }
+                List list = (List) objE3;
+                is0 is0Var = bd1.t0;
+                if (bd1Var.a.isDestroyed()) {
+                    return zb2Var;
+                }
+                cq1 cq1Var = new cq1();
+                cq1Var.c = list;
+                rp0 rp0Var = new rp0();
+                rp0Var.a = 20;
+                int color = bd1Var.getColor(R.color.text_secondary);
+                LinearLayout linearLayout = new LinearLayout(bd1Var);
+                linearLayout.setOrientation(1);
+                linearLayout.setPadding(bd1Var.pp(16), bd1Var.pp(8), bd1Var.pp(16), bd1Var.pp(20));
+                wi wiVarQ = z90.Q(bd1Var, linearLayout);
+                String string = bd1Var.getString(R.string.r5_analyze_game);
+                string.getClass();
+                TextView textViewZ = z90.Z(bd1Var, string, 18.0f, 0, true, 8);
+                textViewZ.setPadding(bd1Var.pp(4), bd1Var.pp(4), 0, bd1Var.pp(4));
+                linearLayout.addView(textViewZ);
+                String string2 = bd1Var.getString(R.string.r8_history_empty);
+                string2.getClass();
+                TextView textViewZ2 = z90.Z(bd1Var, string2, 14.0f, color, false, 16);
+                textViewZ2.setPadding(bd1Var.pp(4), bd1Var.pp(16), bd1Var.pp(4), bd1Var.pp(16));
+                wp1 wp1Var = new wp1(bd1Var);
+                wp1Var.setTag("history.list");
+                wp1Var.setLayoutManager(new LinearLayoutManager());
+                wp1Var.setOverScrollMode(2);
+                nc1 nc1Var = new nc1(rp0Var, cq1Var, bd1Var, color, wiVarQ, textViewZ2);
+                wp1Var.setAdapter(nc1Var);
+                lc1 lc1Var = new lc1(nc1Var, rp0Var, cq1Var);
+                ArrayList arrayList = wp1Var.h3;
+                if (arrayList == null) {
+                    arrayList = new ArrayList();
+                    wp1Var.h3 = arrayList;
+                }
+                arrayList.add(lc1Var);
+                String string3 = bd1Var.getString(R.string.r8_history_clear);
+                string3.getClass();
+                View viewT = z90.t(bd1Var, string3, new f9((ContextWrapper) bd1Var, cq1Var, (Object) wiVarQ, (byte) 28));
+                viewT.setTag("history.clear");
+                linearLayout.addView(textViewZ2);
+                linearLayout.addView(wp1Var, new LinearLayout.LayoutParams(-1, (int) (bd1Var.getResources().getDisplayMetrics().heightPixels * 0.62f)));
+                LinearLayout.LayoutParams layoutParams = new LinearLayout.LayoutParams(-1, -2);
+                layoutParams.topMargin = bd1Var.pp(8);
+                linearLayout.addView(viewT, layoutParams);
+                textViewZ2.setVisibility(((List) cq1Var.c).isEmpty() ? 0 : 8);
+                wiVarQ.show();
+                return zb2Var;
+            default:
+                boolean z2 = this.h;
+                bd1 bd1Var2 = this.ii;
+                if (!z2) {
+                    jk2.h3(obj);
+                    x40 x40Var2 = y60.b;
+                    lf lfVar = new lf(bd1Var2, s10Var, b2);
+                    this.h = true;
+                    objE4 = wr.e3(x40Var2, lfVar, this);
+                    if (objE4 == w20Var) {
+                        return w20Var;
+                    }
+                } else {
+                    if (!z2) {
+                        m40.f("call to 'resume' before 'invoke' with coroutine");
+                        return null;
+                    }
+                    jk2.h3(obj);
+                    objE4 = obj;
+                }
+                List list2 = (List) objE4;
+                is0 is0Var2 = bd1.t0;
+                if (bd1Var2.a.isDestroyed()) {
+                    return zb2Var;
+                }
+                z90.O(bd1Var2, new ps0(bd1Var2, new aq1(), list2, b3)).show();
+                return zb2Var;
         }
-        zc1 zc1VarA = a(oy.zz(str, 'w'));
-        zc1 zc1VarA2 = a(oy.zz(str, 'b'));
-        return (zc1VarA == null || (zc1VarA2 != null && lk2.f(new x81((byte) 9), new x81((byte) 10), new x81((byte) 11)).compare(zc1VarA, zc1VarA2) > 0)) ? zc1VarA2 : zc1VarA;
-    }
-
-    public /* synthetic */ ad1(uj0 uj0Var, kn knVar, int i) {
-        this(uj0Var, (i & 2) != 0 ? null : knVar, (bz1) null);
     }
 }

@@ -1,89 +1,43 @@
-.class public final synthetic Lcl;
+.class public final Lcl;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final synthetic c:B
+.field public final a:I
 
-.field public final synthetic d:Lrj;
+.field public final b:C
+
+.field public final c:Lbl;
+
+.field public final d:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(Lrj;B)V
+.method public constructor <init>(ICLbl;Z)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lcl;->c:B
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Lcl;->d:Lrj;
-
-    .line 4
-    .line 5
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final run()V
-    .locals 1
-
-    .line 1
-    iget-byte v0, p0, Lcl;->c:B
-
     .line 2
     .line 3
-    iget-object p0, p0, Lcl;->d:Lrj;
-
     .line 4
-    .line 5
-    packed-switch v0, :pswitch_data_0
+    iput p1, p0, Lcl;->a:I
 
+    .line 5
     .line 6
+    iput-char p2, p0, Lcl;->b:C
+
     .line 7
     .line 8
-    if-eqz p0, :cond_0
+    iput-object p3, p0, Lcl;->c:Lbl;
 
     .line 9
     .line 10
-    invoke-virtual {p0}, Lrj;->a()Ljava/lang/Object;
+    iput-boolean p4, p0, Lcl;->d:Z
 
     .line 11
     .line 12
-    .line 13
-    :cond_0
     return-void
-
-    .line 14
-    :pswitch_0
-    if-eqz p0, :cond_1
-
-    .line 15
-    .line 16
-    invoke-virtual {p0}, Lrj;->a()Ljava/lang/Object;
-
-    .line 17
-    .line 18
-    .line 19
-    :cond_1
-    return-void
-
-    .line 20
-    nop
-
-    .line 21
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

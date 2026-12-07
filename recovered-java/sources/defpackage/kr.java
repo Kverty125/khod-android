@@ -1,96 +1,45 @@
 package defpackage;
 
-import java.util.concurrent.atomic.AtomicReferenceArray;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class kr extends at1 {
-    public final xi g;
-    public final /* synthetic */ AtomicReferenceArray h;
+public final class kr {
+    public final int a;
+    public final int b;
+    public final int c;
+    public final int d;
+    public final int e;
+    public final int f;
+    public final int g;
 
-    public kr(long j, kr krVar, xi xiVar, int i) {
-        super(j, krVar, i);
-        this.g = xiVar;
-        this.h = new AtomicReferenceArray(zi.b << 1);
+    public kr(int i, int i2, int i3, int i4, int i5, int i6, int i7) {
+        this.a = i;
+        this.b = i2;
+        this.c = i3;
+        this.d = i4;
+        this.e = i5;
+        this.f = i6;
+        this.g = i7;
     }
 
-    @Override // defpackage.at1
-    public final int f() {
-        return zi.b;
-    }
-
-    @Override // defpackage.at1
-    public final void g(int i, e20 e20Var) {
-        xi xiVar;
-        int i2 = zi.b;
-        boolean z = i >= i2;
-        if (z) {
-            i -= i2;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        this.h.get(i << 1);
-        while (true) {
-            Object objKk = kk(i);
-            boolean z2 = objKk instanceof rd2;
-            xiVar = this.g;
-            if (z2 || (objKk instanceof sd2)) {
-                if (jj(i, objKk, z ? zi.jj : zi.kk)) {
-                    mm(i, null);
-                    ll(i, !z);
-                    if (z) {
-                        xiVar.getClass();
-                        return;
-                    }
-                    return;
-                }
-            } else {
-                if (objKk == zi.jj || objKk == zi.kk) {
-                    break;
-                }
-                if (objKk != zi.g && objKk != zi.f) {
-                    if (objKk == zi.ii || objKk == zi.d || objKk == zi.ll) {
-                        return;
-                    }
-                    e40.ll(objKk, "unexpected state: ");
-                    return;
-                }
-            }
+        if (!(obj instanceof kr)) {
+            return false;
         }
-        mm(i, null);
-        if (z) {
-            xiVar.getClass();
-        }
+        kr krVar = (kr) obj;
+        return this.a == krVar.a && this.b == krVar.b && this.c == krVar.c && this.d == krVar.d && this.e == krVar.e && this.f == krVar.f && this.g == krVar.g;
     }
 
-    public final boolean jj(int i, Object obj, Object obj2) {
-        AtomicReferenceArray atomicReferenceArray;
-        int i2 = (i << 1) + 1;
-        do {
-            atomicReferenceArray = this.h;
-            if (atomicReferenceArray.compareAndSet(i2, obj, obj2)) {
-                return true;
-            }
-        } while (atomicReferenceArray.get(i2) == obj);
-        return false;
+    public final int hashCode() {
+        return Integer.hashCode(this.g) + uj0.d(this.f, uj0.d(this.e, uj0.d(this.d, uj0.d(this.c, uj0.d(this.b, Integer.hashCode(this.a) * 31, 31), 31), 31), 31), 31);
     }
 
-    public final Object kk(int i) {
-        return this.h.get((i << 1) + 1);
-    }
-
-    public final void ll(int i, boolean z) {
-        if (z) {
-            xi xiVar = this.g;
-            xiVar.getClass();
-            xiVar.c1((this.d * ((long) zi.b)) + ((long) i));
-        }
-        h();
-    }
-
-    public final void mm(int i, Object obj) {
-        this.h.set(i << 1, obj);
-    }
-
-    public final void nn(int i, on onVar) {
-        this.h.set((i << 1) + 1, onVar);
+    public final String toString() {
+        StringBuilder sbRr = uj0.rr("ChallengeOutcome(xp=", this.a, ", ratingBefore=", this.b, ", ratingAfter=");
+        fy1.uu(sbRr, this.c, ", levelBefore=", this.d, ", levelAfter=");
+        fy1.uu(sbRr, this.e, ", totalLevelBefore=", this.f, ", totalLevelAfter=");
+        return uj0.pp(sbRr, this.g, ")");
     }
 }

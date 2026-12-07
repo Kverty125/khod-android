@@ -1,29 +1,40 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class mc0 {
-    public static final mc0 c;
-    public static final mc0 d;
-    public static final /* synthetic */ mc0[] e;
+    public final List a;
+    public final tl0 b;
+    public final d11 c;
 
-    static {
-        mc0 mc0Var = new mc0("EMBEDDED", 0);
-        c = mc0Var;
-        mc0 mc0Var2 = new mc0("EXTERNAL_OEX", 1);
-        d = mc0Var2;
-        mc0[] mc0VarArr = {mc0Var, mc0Var2};
-        e = mc0VarArr;
-        oy.ll(mc0VarArr);
+    public mc0(List list, tl0 tl0Var, d11 d11Var) {
+        this.a = list;
+        this.b = tl0Var;
+        this.c = d11Var;
     }
 
-    public static mc0 valueOf(String str) {
-        return (mc0) Enum.valueOf(mc0.class, str);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof mc0)) {
+            return false;
+        }
+        mc0 mc0Var = (mc0) obj;
+        return this.a.equals(mc0Var.a) && yq0.a(this.b, mc0Var.b) && yq0.a(this.c, mc0Var.c);
     }
 
-    public static mc0[] values() {
-        return (mc0[]) e.clone();
+    public final int hashCode() {
+        int iHashCode = this.a.hashCode() * 31;
+        tl0 tl0Var = this.b;
+        int iHashCode2 = (iHashCode + (tl0Var == null ? 0 : tl0Var.hashCode())) * 31;
+        d11 d11Var = this.c;
+        return iHashCode2 + (d11Var != null ? d11Var.hashCode() : 0);
+    }
+
+    public final String toString() {
+        return "Played(moves=" + this.a + ", outcome=" + this.b + ", clock=" + this.c + ")";
     }
 }

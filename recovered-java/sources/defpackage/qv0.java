@@ -1,45 +1,25 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class qv0 {
-    public final String a;
-    public final String b;
-    public final ss1 c;
-    public final boolean d;
-
-    public qv0(String str, String str2, ss1 ss1Var, boolean z) {
-        str2.getClass();
-        this.a = str;
-        this.b = str2;
-        this.c = ss1Var;
-        this.d = z;
-    }
+public final class qv0 extends tv0 {
+    public final o40 a = o40.c;
 
     public final boolean equals(Object obj) {
         if (this == obj) {
             return true;
         }
-        if (!(obj instanceof qv0)) {
+        if (obj == null || qv0.class != obj.getClass()) {
             return false;
         }
-        qv0 qv0Var = (qv0) obj;
-        return jq0.b(this.a, qv0Var.a) && jq0.b(this.b, qv0Var.b) && jq0.b(this.c, qv0Var.c) && this.d == qv0Var.d;
+        return this.a.equals(((qv0) obj).a);
     }
 
     public final int hashCode() {
-        String str = this.a;
-        int iF = in0.f((str == null ? 0 : str.hashCode()) * 31, 31, this.b);
-        ss1 ss1Var = this.c;
-        return Boolean.hashCode(this.d) + ((iF + (ss1Var != null ? ss1Var.hashCode() : 0)) * 31);
+        return this.a.hashCode() + (qv0.class.getName().hashCode() * 31);
     }
 
     public final String toString() {
-        StringBuilder sbSs = in0.ss("ExactSearch(engineId=", this.a, ", fen=", this.b, ", history=");
-        sbSs.append(this.c);
-        sbSs.append(", chess960=");
-        sbSs.append(this.d);
-        sbSs.append(")");
-        return sbSs.toString();
+        return "Failure {mOutputData=" + this.a + '}';
     }
 }

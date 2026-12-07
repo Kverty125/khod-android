@@ -1,9 +1,9 @@
 package defpackage;
 
-import com.aero.khod.R;
+import java.io.Serializable;
 
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class im1 {
-    public static final int[] a = {R.attr.keylines, R.attr.statusBarBackground};
-    public static final int[] b = {android.R.attr.layout_gravity, R.attr.layout_anchor, R.attr.layout_anchorGravity, R.attr.layout_behavior, R.attr.layout_dodgeInsetEdges, R.attr.layout_insetEdge, R.attr.layout_keyline};
+public interface im1 {
+    void d(int i, Serializable serializable);
 }

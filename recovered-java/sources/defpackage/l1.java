@@ -11,7 +11,7 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.WeakHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class l1 {
     public int a;
@@ -21,55 +21,66 @@ public final class l1 {
     public Object e;
     public Object f;
 
-    public l1() {
-        this.b = new HashMap();
-        this.c = new HashMap();
-        this.d = new HashMap();
+    public l1(byte b) {
+        switch (b) {
+            case 3:
+                this.b = new HashMap();
+                this.c = new HashMap();
+                this.d = new HashMap();
+                break;
+            default:
+                this.b = new byte[786432];
+                this.c = new boolean[64];
+                this.d = new float[192];
+                this.e = new sl(false);
+                this.f = new sl(false);
+                break;
+        }
     }
 
     public final void a() {
         View view = (View) this.b;
         Drawable background = view.getBackground();
         if (background != null) {
-            if (((u62) this.d) != null) {
-                u62 u62Var = (u62) this.f;
-                if (u62Var == null) {
-                    u62Var = new u62();
-                    this.f = u62Var;
+            if (((q82) this.d) != null) {
+                q82 q82Var = (q82) this.f;
+                if (q82Var == null) {
+                    q82Var = new q82();
+                    this.f = q82Var;
                 }
-                u62Var.a = null;
-                u62Var.d = false;
-                u62Var.b = null;
-                u62Var.c = false;
-                WeakHashMap weakHashMap = qc2.a;
-                ColorStateList colorStateListC = ic2.c(view);
+                q82Var.a = null;
+                q82Var.d = false;
+                q82Var.b = null;
+                q82Var.c = false;
+                WeakHashMap weakHashMap = le2.a;
+                ColorStateList colorStateListC = de2.c(view);
                 if (colorStateListC != null) {
-                    u62Var.d = true;
-                    u62Var.a = colorStateListC;
+                    q82Var.d = true;
+                    q82Var.a = colorStateListC;
                 }
-                PorterDuff.Mode modeD = ic2.d(view);
+                PorterDuff.Mode modeD = de2.d(view);
                 if (modeD != null) {
-                    u62Var.c = true;
-                    u62Var.b = modeD;
+                    q82Var.c = true;
+                    q82Var.b = modeD;
                 }
-                if (u62Var.d || u62Var.c) {
+                if (q82Var.d || q82Var.c) {
                     int[] drawableState = view.getDrawableState();
                     PorterDuff.Mode mode = q5.b;
-                    qp1.ii(background, u62Var, drawableState);
+                    gr1.ii(background, q82Var, drawableState);
                     return;
                 }
             }
-            u62 u62Var2 = (u62) this.e;
-            if (u62Var2 != null) {
+            q82 q82Var2 = (q82) this.e;
+            if (q82Var2 != null) {
                 int[] drawableState2 = view.getDrawableState();
                 PorterDuff.Mode mode2 = q5.b;
-                qp1.ii(background, u62Var2, drawableState2);
+                gr1.ii(background, q82Var2, drawableState2);
             } else {
-                u62 u62Var3 = (u62) this.d;
-                if (u62Var3 != null) {
+                q82 q82Var3 = (q82) this.d;
+                if (q82Var3 != null) {
                     int[] drawableState3 = view.getDrawableState();
                     PorterDuff.Mode mode3 = q5.b;
-                    qp1.ii(background, u62Var3, drawableState3);
+                    gr1.ii(background, q82Var3, drawableState3);
                 }
             }
         }
@@ -107,14 +118,14 @@ public final class l1 {
         ArrayList arrayList = (ArrayList) this.d;
         int size = arrayList.size();
         for (int i = 0; i < size; i++) {
-            ((kn1) this.e).a((k1) arrayList.get(i));
+            ((ap1) this.e).a((k1) arrayList.get(i));
         }
         rr(arrayList);
         this.a = 0;
     }
 
     public final void d() {
-        kn1 kn1Var = (kn1) this.e;
+        ap1 ap1Var = (ap1) this.e;
         c();
         ArrayList arrayList = (ArrayList) this.c;
         int size = arrayList.size();
@@ -122,22 +133,22 @@ public final class l1 {
             k1 k1Var = (k1) arrayList.get(i);
             byte b = k1Var.a;
             if (b == 1) {
-                kn1Var.a(k1Var);
-                kn1Var.d(k1Var.b, k1Var.c);
+                ap1Var.a(k1Var);
+                ap1Var.d(k1Var.b, k1Var.c);
             } else if (b == 2) {
-                kn1Var.a(k1Var);
+                ap1Var.a(k1Var);
                 int i2 = k1Var.b;
                 int i3 = k1Var.c;
-                go1 go1Var = kn1Var.a;
-                go1Var.c1(i2, i3, true);
-                go1Var.i0 = true;
-                go1Var.h1.b += i3;
+                wp1 wp1Var = ap1Var.a;
+                wp1Var.c1(i2, i3, true);
+                wp1Var.i0 = true;
+                wp1Var.h1.b += i3;
             } else if (b == 4) {
-                kn1Var.a(k1Var);
-                kn1Var.c(k1Var.b, k1Var.c);
+                ap1Var.a(k1Var);
+                ap1Var.c(k1Var.b, k1Var.c);
             } else if (b == 8) {
-                kn1Var.a(k1Var);
-                kn1Var.e(k1Var.b, k1Var.c);
+                ap1Var.a(k1Var);
+                ap1Var.e(k1Var.b, k1Var.c);
             }
         }
         rr(arrayList);
@@ -149,7 +160,7 @@ public final class l1 {
         v1 v1Var = (v1) this.b;
         byte b = k1Var.a;
         if (b == 1 || b == 8) {
-            e40.qq("should not dispatch add or move for pre layout");
+            m40.qq("should not dispatch add or move for pre layout");
             return;
         }
         int iVv = vv(k1Var.b, b);
@@ -159,7 +170,7 @@ public final class l1 {
             i = 0;
         } else {
             if (b2 != 4) {
-                e40.pp(k1Var, "op should be remove or update.");
+                m40.pp(k1Var, "op should be remove or update.");
                 return;
             }
             i = 1;
@@ -190,23 +201,23 @@ public final class l1 {
     }
 
     public final void f(k1 k1Var, int i) {
-        kn1 kn1Var = (kn1) this.e;
-        kn1Var.a(k1Var);
+        ap1 ap1Var = (ap1) this.e;
+        ap1Var.a(k1Var);
         byte b = k1Var.a;
         if (b != 2) {
             if (b == 4) {
-                kn1Var.c(i, k1Var.c);
+                ap1Var.c(i, k1Var.c);
                 return;
             } else {
-                e40.qq("only remove and update ops can be dispatched in first pass");
+                m40.qq("only remove and update ops can be dispatched in first pass");
                 return;
             }
         }
         int i2 = k1Var.c;
-        go1 go1Var = kn1Var.a;
-        go1Var.c1(i, i2, true);
-        go1Var.i0 = true;
-        go1Var.h1.b += i2;
+        wp1 wp1Var = ap1Var.a;
+        wp1Var.c1(i, i2, true);
+        wp1Var.i0 = true;
+        wp1Var.h1.b += i2;
     }
 
     public final int g(int i, int i2) {
@@ -244,17 +255,17 @@ public final class l1 {
     }
 
     public final ColorStateList h() {
-        u62 u62Var = (u62) this.e;
-        if (u62Var != null) {
-            return u62Var.a;
+        q82 q82Var = (q82) this.e;
+        if (q82Var != null) {
+            return q82Var.a;
         }
         return null;
     }
 
     public final PorterDuff.Mode ii() {
-        u62 u62Var = (u62) this.e;
-        if (u62Var != null) {
-            return u62Var.b;
+        q82 q82Var = (q82) this.e;
+        if (q82Var != null) {
+            return q82Var.b;
         }
         return null;
     }
@@ -267,11 +278,11 @@ public final class l1 {
         ColorStateList colorStateListG;
         View view = (View) this.b;
         Context context = view.getContext();
-        int[] iArr = nm1.zz;
-        rf2 rf2VarD3 = rf2.d3(i, 0, context, attributeSet, iArr);
-        TypedArray typedArray = (TypedArray) rf2VarD3.e;
+        int[] iArr = do1.zz;
+        ph2 ph2VarE2 = ph2.e2(i, 0, context, attributeSet, iArr);
+        TypedArray typedArray = (TypedArray) ph2VarE2.e;
         View view2 = (View) this.b;
-        qc2.nn(view2, view2.getContext(), iArr, attributeSet, (TypedArray) rf2VarD3.e, i);
+        le2.nn(view2, view2.getContext(), iArr, attributeSet, (TypedArray) ph2VarE2.e, i);
         try {
             if (typedArray.hasValue(0)) {
                 this.a = typedArray.getResourceId(0, -1);
@@ -290,14 +301,14 @@ public final class l1 {
                 }
             }
             if (typedArray.hasValue(1)) {
-                ic2.f(view, rf2VarD3.yy(1));
+                de2.f(view, ph2VarE2.a1(1));
             }
             if (typedArray.hasValue(2)) {
-                ic2.g(view, y80.c(typedArray.getInt(2, -1), null));
+                de2.g(view, f90.c(typedArray.getInt(2, -1), null));
             }
-            rf2VarD3.f0();
+            ph2VarE2.f3();
         } catch (Throwable th2) {
-            rf2VarD3.f0();
+            ph2VarE2.f3();
             throw th2;
         }
     }
@@ -350,27 +361,27 @@ public final class l1 {
     }
 
     public final void pp(k1 k1Var) {
-        kn1 kn1Var = (kn1) this.e;
+        ap1 ap1Var = (ap1) this.e;
         ((ArrayList) this.d).add(k1Var);
         byte b = k1Var.a;
         if (b == 1) {
-            kn1Var.d(k1Var.b, k1Var.c);
+            ap1Var.d(k1Var.b, k1Var.c);
             return;
         }
         if (b == 2) {
             int i = k1Var.b;
             int i2 = k1Var.c;
-            go1 go1Var = kn1Var.a;
-            go1Var.c1(i, i2, false);
-            go1Var.i0 = true;
+            wp1 wp1Var = ap1Var.a;
+            wp1Var.c1(i, i2, false);
+            wp1Var.i0 = true;
             return;
         }
         if (b == 4) {
-            kn1Var.c(k1Var.b, k1Var.c);
+            ap1Var.c(k1Var.b, k1Var.c);
         } else if (b == 8) {
-            kn1Var.e(k1Var.b, k1Var.c);
+            ap1Var.e(k1Var.b, k1Var.c);
         } else {
-            e40.pp(k1Var, "Unknown update op type for ");
+            m40.pp(k1Var, "Unknown update op type for ");
         }
     }
 
@@ -420,8 +431,8 @@ public final class l1 {
         int i10;
         int i11;
         v1 v1Var = (v1) this.b;
-        kn1 kn1Var = (kn1) this.e;
-        sb1 sb1Var = (sb1) this.f;
+        ap1 ap1Var = (ap1) this.e;
+        y61 y61Var = (y61) this.f;
         ArrayList arrayList = (ArrayList) this.c;
         while (true) {
             int size = arrayList.size() - 1;
@@ -444,7 +455,7 @@ public final class l1 {
                 break;
             }
             int i12 = size + 1;
-            l1 l1Var = (l1) sb1Var.c;
+            l1 l1Var = (l1) y61Var.c;
             v1 v1Var2 = (v1) l1Var.b;
             k1 k1Var = (k1) arrayList.get(size);
             k1 k1Var2 = (k1) arrayList.get(i12);
@@ -717,7 +728,7 @@ public final class l1 {
                 byte b4 = -1;
                 int i33 = 0;
                 while (i32 < i31) {
-                    if (kn1Var.b(i32) != null || b(i32)) {
+                    if (ap1Var.b(i32) != null || b(i32)) {
                         if (b4 == 0) {
                             e(mm(2, i30, i33));
                             z = true;
@@ -760,7 +771,7 @@ public final class l1 {
                 byte b5 = -1;
                 int i37 = 0;
                 while (i34 < i35) {
-                    if (kn1Var.b(i34) != null || b(i34)) {
+                    if (ap1Var.b(i34) != null || b(i34)) {
                         if (b5 == 0) {
                             e(mm(4, i36, i37));
                             i36 = i34;
@@ -806,13 +817,13 @@ public final class l1 {
 
     public final void ss(ColorStateList colorStateList) {
         if (colorStateList != null) {
-            u62 u62Var = (u62) this.d;
-            if (u62Var == null) {
-                u62Var = new u62();
-                this.d = u62Var;
+            q82 q82Var = (q82) this.d;
+            if (q82Var == null) {
+                q82Var = new q82();
+                this.d = q82Var;
             }
-            u62Var.a = colorStateList;
-            u62Var.d = true;
+            q82Var.a = colorStateList;
+            q82Var.d = true;
         } else {
             this.d = null;
         }
@@ -820,24 +831,24 @@ public final class l1 {
     }
 
     public final void tt(ColorStateList colorStateList) {
-        u62 u62Var = (u62) this.e;
-        if (u62Var == null) {
-            u62Var = new u62();
-            this.e = u62Var;
+        q82 q82Var = (q82) this.e;
+        if (q82Var == null) {
+            q82Var = new q82();
+            this.e = q82Var;
         }
-        u62Var.a = colorStateList;
-        u62Var.d = true;
+        q82Var.a = colorStateList;
+        q82Var.d = true;
         a();
     }
 
     public final void uu(PorterDuff.Mode mode) {
-        u62 u62Var = (u62) this.e;
-        if (u62Var == null) {
-            u62Var = new u62();
-            this.e = u62Var;
+        q82 q82Var = (q82) this.e;
+        if (q82Var == null) {
+            q82Var = new q82();
+            this.e = q82Var;
         }
-        u62Var.b = mode;
-        u62Var.c = true;
+        q82Var.b = mode;
+        q82Var.c = true;
         a();
     }
 

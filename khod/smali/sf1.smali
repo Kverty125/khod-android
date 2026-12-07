@@ -1,18 +1,18 @@
 .class public final Lsf1;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final a:Z
+.field public final a:I
 
-.field public final b:Z
+.field public final b:I
 
 .field public final c:Ljava/lang/Integer;
 
 
 # direct methods
-.method public constructor <init>(ZZLjava/lang/Integer;)V
+.method public constructor <init>(IILjava/lang/Integer;)V
     .locals 0
 
     .line 1
@@ -21,11 +21,11 @@
     .line 2
     .line 3
     .line 4
-    iput-boolean p1, p0, Lsf1;->a:Z
+    iput p1, p0, Lsf1;->a:I
 
     .line 5
     .line 6
-    iput-boolean p2, p0, Lsf1;->b:Z
+    iput p2, p0, Lsf1;->b:I
 
     .line 7
     .line 8
@@ -58,11 +58,11 @@
 
     .line 8
     .line 9
-    iget-boolean v0, p0, Lsf1;->a:Z
+    iget v0, p0, Lsf1;->a:I
 
     .line 10
     .line 11
-    iget-boolean v1, p1, Lsf1;->a:Z
+    iget v1, p1, Lsf1;->a:I
 
     .line 12
     .line 13
@@ -70,11 +70,11 @@
 
     .line 14
     .line 15
-    iget-boolean v0, p0, Lsf1;->b:Z
+    iget v0, p0, Lsf1;->b:I
 
     .line 16
     .line 17
-    iget-boolean v1, p1, Lsf1;->b:Z
+    iget v1, p1, Lsf1;->b:I
 
     .line 18
     .line 19
@@ -90,7 +90,7 @@
 
     .line 24
     .line 25
-    invoke-static {p0, p1}, Ljq0;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p0, p1}, Lyq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 26
     .line 27
@@ -120,11 +120,11 @@
     .locals 3
 
     .line 1
-    iget-boolean v0, p0, Lsf1;->a:Z
+    iget v0, p0, Lsf1;->a:I
 
     .line 2
     .line 3
-    invoke-static {v0}, Ljava/lang/Boolean;->hashCode(Z)I
+    invoke-static {v0}, Ljava/lang/Integer;->hashCode(I)I
 
     .line 4
     .line 5
@@ -139,11 +139,11 @@
     mul-int/2addr v0, v1
 
     .line 10
-    iget-boolean v2, p0, Lsf1;->b:Z
+    iget v2, p0, Lsf1;->b:I
 
     .line 11
     .line 12
-    invoke-static {v0, v1, v2}, Low1;->f(IIZ)I
+    invoke-static {v2, v0, v1}, Luj0;->d(III)I
 
     .line 13
     .line 14
@@ -182,83 +182,62 @@
 .end method
 
 .method public final toString()Ljava/lang/String;
-    .locals 2
+    .locals 5
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    const-string v0, ", text="
 
     .line 2
     .line 3
-    const-string v1, "RestoreResult(closeDialog="
+    const-string v1, ", border="
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    const-string v2, "PanelColors(background="
 
     .line 6
     .line 7
+    iget v3, p0, Lsf1;->a:I
+
     .line 8
-    iget-boolean v1, p0, Lsf1;->a:Z
-
     .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+    iget v4, p0, Lsf1;->b:I
 
+    .line 10
     .line 11
+    invoke-static {v2, v3, v0, v4, v1}, Luj0;->rr(Ljava/lang/String;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 12
     .line 13
-    const-string v1, ", reEnable="
-
     .line 14
+    move-result-object v0
+
     .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iget-object p0, p0, Lsf1;->c:Ljava/lang/Integer;
 
     .line 16
     .line 17
-    .line 18
-    iget-boolean v1, p0, Lsf1;->b:Z
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
+    .line 18
     .line 19
     .line 20
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+    const-string p0, ")"
 
     .line 21
     .line 22
-    .line 23
-    const-string v1, ", message="
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 23
     .line 24
     .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 26
     .line 27
     .line 28
-    iget-object p0, p0, Lsf1;->c:Ljava/lang/Integer;
-
-    .line 29
-    .line 30
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 31
-    .line 32
-    .line 33
-    const-string p0, ")"
-
-    .line 34
-    .line 35
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 36
-    .line 37
-    .line 38
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 39
-    .line 40
-    .line 41
     move-result-object p0
 
-    .line 42
+    .line 29
     return-object p0
 .end method

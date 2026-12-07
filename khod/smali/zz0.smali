@@ -1,287 +1,182 @@
 .class public final Lzz0;
-.super Lb01;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Ljava/util/Iterator;
-.implements Lnr0;
+.super Lri;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final synthetic g:B
+.field public final synthetic a:Lcom/chess/assistant/MainActivity;
+
+.field public final synthetic b:Lyz0;
 
 
 # direct methods
-.method public constructor <init>(Lc01;B)V
+.method public constructor <init>(Lcom/chess/assistant/MainActivity;Lyz0;)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lzz0;->g:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 4
+    iput-object p1, p0, Lzz0;->a:Lcom/chess/assistant/MainActivity;
+
     .line 5
     .line 6
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p2, p0, Lzz0;->b:Lyz0;
 
     .line 7
     .line 8
-    .line 9
-    iput-object p1, p0, Lb01;->f:Ljava/lang/Object;
-
-    .line 10
-    .line 11
-    const/4 p2, -0x1
-
-    .line 12
-    iput p2, p0, Lb01;->d:I
-
-    .line 13
-    .line 14
-    iget p1, p1, Lc01;->jj:I
-
-    .line 15
-    .line 16
-    iput p1, p0, Lb01;->e:I
-
-    .line 17
-    .line 18
-    invoke-virtual {p0}, Lb01;->c()V
-
-    .line 19
-    .line 20
-    .line 21
     return-void
 .end method
 
 
 # virtual methods
-.method public final next()Ljava/lang/Object;
-    .locals 4
+.method public final c(Landroid/view/View;I)V
+    .locals 3
 
     .line 1
-    iget-byte v0, p0, Lzz0;->g:B
+    sget-object p1, Lcom/chess/assistant/MainActivity;->J:Ljava/util/LinkedHashMap;
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    iget-object p1, p0, Lzz0;->a:Lcom/chess/assistant/MainActivity;
 
     .line 4
-    packed-switch v0, :pswitch_data_0
-
     .line 5
+    invoke-virtual {p1}, Lcom/chess/assistant/MainActivity;->h0()Lub2;
+
     .line 6
     .line 7
-    invoke-virtual {p0}, Lb01;->b()V
-
     .line 8
-    .line 9
-    .line 10
-    iget v0, p0, Lb01;->c:I
+    move-result-object v0
 
+    .line 9
+    invoke-virtual {p1}, Lcom/chess/assistant/MainActivity;->o()Ljava/lang/String;
+
+    .line 10
     .line 11
     .line 12
-    iget-object v2, p0, Lb01;->f:Ljava/lang/Object;
+    move-result-object v1
 
     .line 13
-    .line 14
-    check-cast v2, Lc01;
+    invoke-virtual {v0, v1}, Lub2;->b(Ljava/lang/String;)V
 
+    .line 14
     .line 15
     .line 16
-    iget v3, v2, Lc01;->h:I
+    const/4 v0, 0x4
 
     .line 17
+    const/4 v1, 0x0
+
     .line 18
-    if-ge v0, v3, :cond_0
+    const/4 v2, 0x1
 
     .line 19
-    .line 20
-    add-int/lit8 v1, v0, 0x1
+    if-eq p2, v0, :cond_0
 
+    .line 20
     .line 21
+    move v0, v2
+
     .line 22
-    iput v1, p0, Lb01;->c:I
+    goto :goto_0
 
     .line 23
+    :cond_0
+    move v0, v1
+
     .line 24
-    iput v0, p0, Lb01;->d:I
+    :goto_0
+    iget-object p0, p0, Lzz0;->b:Lyz0;
 
     .line 25
     .line 26
-    iget-object v0, v2, Lc01;->d:[Ljava/lang/Object;
+    iput-boolean v0, p0, Lid1;->a:Z
 
     .line 27
     .line 28
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-object p0, p0, Lid1;->c:Lgk0;
 
     .line 29
     .line 30
+    if-eqz p0, :cond_1
+
     .line 31
-    iget v1, p0, Lb01;->d:I
-
     .line 32
-    .line 33
-    aget-object v1, v0, v1
+    invoke-interface {p0}, Lgk0;->a()Ljava/lang/Object;
 
+    .line 33
     .line 34
     .line 35
-    invoke-virtual {p0}, Lb01;->c()V
+    :cond_1
+    if-ne p2, v2, :cond_2
 
     .line 36
     .line 37
-    .line 38
-    goto :goto_0
+    iget-boolean p0, p1, Lcom/chess/assistant/MainActivity;->B:Z
 
+    .line 38
     .line 39
-    :cond_0
-    invoke-static {}, Le40;->kk()V
+    if-eqz p0, :cond_2
 
     .line 40
     .line 41
-    .line 42
-    :goto_0
-    return-object v1
+    iget-object p0, p1, Lcom/chess/assistant/MainActivity;->C:Lbd1;
 
+    .line 42
     .line 43
-    :pswitch_0
-    invoke-virtual {p0}, Lb01;->b()V
+    if-eqz p0, :cond_2
 
     .line 44
     .line 45
-    .line 46
-    iget v0, p0, Lb01;->c:I
+    invoke-virtual {p0, v2}, Lbd1;->n(Z)V
 
+    .line 46
     .line 47
     .line 48
-    iget-object v2, p0, Lb01;->f:Ljava/lang/Object;
+    :cond_2
+    iget-boolean p0, p1, Lcom/chess/assistant/MainActivity;->B:Z
 
     .line 49
     .line 50
-    check-cast v2, Lc01;
+    if-nez p0, :cond_4
 
     .line 51
     .line 52
-    iget v3, v2, Lc01;->h:I
+    iget-boolean p0, p1, Lcom/chess/assistant/MainActivity;->H:Z
 
     .line 53
     .line 54
-    if-ge v0, v3, :cond_1
+    if-nez p0, :cond_4
 
     .line 55
     .line 56
-    add-int/lit8 v1, v0, 0x1
+    if-eq p2, v2, :cond_3
 
     .line 57
     .line 58
-    iput v1, p0, Lb01;->c:I
+    const/4 p0, 0x3
 
     .line 59
-    .line 60
-    iput v0, p0, Lb01;->d:I
+    if-eq p2, p0, :cond_3
 
+    .line 60
     .line 61
+    const/4 p0, 0x6
+
     .line 62
-    iget-object v1, v2, Lc01;->c:[Ljava/lang/Object;
+    if-ne p2, p0, :cond_4
 
     .line 63
     .line 64
-    aget-object v1, v1, v0
+    :cond_3
+    invoke-virtual {p1, v1}, Lcom/chess/assistant/MainActivity;->b3(Z)V
 
     .line 65
     .line 66
-    invoke-virtual {p0}, Lb01;->c()V
-
     .line 67
-    .line 68
-    .line 69
-    goto :goto_1
-
-    .line 70
-    :cond_1
-    invoke-static {}, Le40;->kk()V
-
-    .line 71
-    .line 72
-    .line 73
-    :goto_1
-    return-object v1
-
-    .line 74
-    :pswitch_1
-    invoke-virtual {p0}, Lb01;->b()V
-
-    .line 75
-    .line 76
-    .line 77
-    iget v0, p0, Lb01;->c:I
-
-    .line 78
-    .line 79
-    iget-object v2, p0, Lb01;->f:Ljava/lang/Object;
-
-    .line 80
-    .line 81
-    check-cast v2, Lc01;
-
-    .line 82
-    .line 83
-    iget v3, v2, Lc01;->h:I
-
-    .line 84
-    .line 85
-    if-ge v0, v3, :cond_2
-
-    .line 86
-    .line 87
-    add-int/lit8 v1, v0, 0x1
-
-    .line 88
-    .line 89
-    iput v1, p0, Lb01;->c:I
-
-    .line 90
-    .line 91
-    iput v0, p0, Lb01;->d:I
-
-    .line 92
-    .line 93
-    new-instance v1, La01;
-
-    .line 94
-    .line 95
-    invoke-direct {v1, v2, v0}, La01;-><init>(Lc01;I)V
-
-    .line 96
-    .line 97
-    .line 98
-    invoke-virtual {p0}, Lb01;->c()V
-
-    .line 99
-    .line 100
-    .line 101
-    goto :goto_2
-
-    .line 102
-    :cond_2
-    invoke-static {}, Le40;->kk()V
-
-    .line 103
-    .line 104
-    .line 105
-    :goto_2
-    return-object v1
-
-    .line 106
-    nop
-
-    .line 107
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    :cond_4
+    return-void
 .end method

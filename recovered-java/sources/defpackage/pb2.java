@@ -1,71 +1,37 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class pb2 extends ob2 {
-    public of1[] a;
-    public String b;
-    public int c;
+public final class pb2 {
+    public final String a;
+    public final List b;
+    public final nb2 c;
 
-    public pb2(pb2 pb2Var) {
-        this.a = null;
-        this.c = 0;
-        this.b = pb2Var.b;
-        of1[] of1VarArr = pb2Var.a;
-        of1[] of1VarArr2 = new of1[of1VarArr.length];
-        for (int i = 0; i < of1VarArr.length; i++) {
-            of1VarArr2[i] = new of1(of1VarArr[i]);
+    public pb2(String str, List list, nb2 nb2Var) {
+        this.a = str;
+        this.b = list;
+        this.c = nb2Var;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        this.a = of1VarArr2;
-    }
-
-    public of1[] getPathData() {
-        return this.a;
-    }
-
-    public String getPathName() {
-        return this.b;
-    }
-
-    public void setPathData(of1[] of1VarArr) {
-        of1[] of1VarArr2 = this.a;
-        if (of1VarArr2 != null && of1VarArr != null && of1VarArr2.length == of1VarArr.length) {
-            int i = 0;
-            while (true) {
-                if (i >= of1VarArr2.length) {
-                    of1[] of1VarArr3 = this.a;
-                    for (int i2 = 0; i2 < of1VarArr.length; i2++) {
-                        of1VarArr3[i2].a = of1VarArr[i2].a;
-                        int i3 = 0;
-                        while (true) {
-                            float[] fArr = of1VarArr[i2].b;
-                            if (i3 < fArr.length) {
-                                of1VarArr3[i2].b[i3] = fArr[i3];
-                                i3++;
-                            }
-                        }
-                    }
-                    return;
-                }
-                of1 of1Var = of1VarArr2[i];
-                char c = of1Var.a;
-                of1 of1Var2 = of1VarArr[i];
-                if (c != of1Var2.a || of1Var.b.length != of1Var2.b.length) {
-                    break;
-                } else {
-                    i++;
-                }
-            }
+        if (!(obj instanceof pb2)) {
+            return false;
         }
-        of1[] of1VarArr4 = new of1[of1VarArr.length];
-        for (int i4 = 0; i4 < of1VarArr.length; i4++) {
-            of1VarArr4[i4] = new of1(of1VarArr[i4]);
-        }
-        this.a = of1VarArr4;
+        pb2 pb2Var = (pb2) obj;
+        return yq0.a(this.a, pb2Var.a) && this.b.equals(pb2Var.b) && this.c == pb2Var.c;
     }
 
-    public pb2() {
-        this.a = null;
-        this.c = 0;
+    public final int hashCode() {
+        String str = this.a;
+        return this.c.hashCode() + uj0.g((str == null ? 0 : str.hashCode()) * 31, 31, this.b);
+    }
+
+    public final String toString() {
+        return "UciSearchResult(best=" + this.a + ", lines=" + this.b + ", outcome=" + this.c + ")";
     }
 }

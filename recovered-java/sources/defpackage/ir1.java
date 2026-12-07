@@ -1,53 +1,33 @@
 package defpackage;
 
-import java.util.Map;
+import android.content.res.Resources;
+import java.util.Objects;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ir1 implements Map.Entry {
-    public final Object c;
-    public final Object d;
-    public ir1 e;
-    public ir1 f;
+public final class ir1 {
+    public final Resources a;
+    public final Resources.Theme b;
 
-    public ir1(Object obj, Object obj2) {
-        this.c = obj;
-        this.d = obj2;
+    public ir1(Resources resources, Resources.Theme theme) {
+        this.a = resources;
+        this.b = theme;
     }
 
-    @Override // java.util.Map.Entry
     public final boolean equals(Object obj) {
-        if (obj == this) {
+        if (this == obj) {
             return true;
         }
-        if (!(obj instanceof ir1)) {
-            return false;
+        if (obj != null && ir1.class == obj.getClass()) {
+            ir1 ir1Var = (ir1) obj;
+            if (this.a.equals(ir1Var.a) && Objects.equals(this.b, ir1Var.b)) {
+                return true;
+            }
         }
-        ir1 ir1Var = (ir1) obj;
-        return this.c.equals(ir1Var.c) && this.d.equals(ir1Var.d);
+        return false;
     }
 
-    @Override // java.util.Map.Entry
-    public final Object getKey() {
-        return this.c;
-    }
-
-    @Override // java.util.Map.Entry
-    public final Object getValue() {
-        return this.d;
-    }
-
-    @Override // java.util.Map.Entry
     public final int hashCode() {
-        return this.c.hashCode() ^ this.d.hashCode();
-    }
-
-    @Override // java.util.Map.Entry
-    public final Object setValue(Object obj) {
-        throw new UnsupportedOperationException("An entry modification is not supported");
-    }
-
-    public final String toString() {
-        return this.c + "=" + this.d;
+        return Objects.hash(this.a, this.b);
     }
 }

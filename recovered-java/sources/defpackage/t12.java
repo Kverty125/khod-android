@@ -1,104 +1,38 @@
 package defpackage;
 
-import android.graphics.RectF;
-import java.util.ArrayList;
-import java.util.HashMap;
-import java.util.List;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class t12 extends w20 {
-    public final HashMap b = new HashMap();
-    public final /* synthetic */ u12 c;
+public final class t12 {
+    public final gc0 a;
+    public final double b;
+    public final t41 c;
+    public final boolean d;
+    public final double e;
 
-    public t12(u12 u12Var) {
-        this.c = u12Var;
+    public t12(gc0 gc0Var, double d, t41 t41Var, boolean z, double d2) {
+        this.a = gc0Var;
+        this.b = d;
+        this.c = t41Var;
+        this.d = z;
+        this.e = d2;
     }
 
-    @Override // defpackage.w20
-    public final void a(ie2 ie2Var) {
-        ArrayList arrayList = this.c.b;
-        if ((ie2Var.a.d() & 519) != 0) {
-            this.b.remove(ie2Var);
-            for (int size = arrayList.size() - 1; size >= 0; size--) {
-                al1 al1Var = (al1) arrayList.get(size);
-                int i = al1Var.c;
-                boolean z = i > 0;
-                int i2 = i - 1;
-                al1Var.c = i2;
-                if (z && i2 == 0) {
-                    ArrayList arrayList2 = al1Var.a;
-                    int size2 = arrayList2.size() - 1;
-                    if (size2 >= 0) {
-                        throw ow1.ll(size2, arrayList2);
-                    }
-                }
-            }
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (!(obj instanceof t12)) {
+            return false;
+        }
+        t12 t12Var = (t12) obj;
+        return this.a.equals(t12Var.a) && Double.compare(this.b, t12Var.b) == 0 && this.c.equals(t12Var.c) && this.d == t12Var.d && Double.compare(this.e, t12Var.e) == 0;
     }
 
-    @Override // defpackage.w20
-    public final void b(ie2 ie2Var) {
-        ArrayList arrayList = this.c.b;
-        if ((ie2Var.a.d() & 519) != 0) {
-            for (int size = arrayList.size() - 1; size >= 0; size--) {
-                ((al1) arrayList.get(size)).c++;
-            }
-        }
+    public final int hashCode() {
+        return Double.hashCode(this.e) + fy1.e((this.c.hashCode() + fy1.d(this.b, this.a.hashCode() * 31, 31)) * 31, 31, this.d);
     }
 
-    @Override // defpackage.w20
-    public final ze2 c(ze2 ze2Var, List list) {
-        ArrayList arrayList = this.c.b;
-        RectF rectF = new RectF(1.0f, 1.0f, 1.0f, 1.0f);
-        for (int size = list.size() - 1; size >= 0; size--) {
-            ie2 ie2Var = (ie2) list.get(size);
-            Integer num = (Integer) this.b.get(ie2Var);
-            if (num != null) {
-                int iIntValue = num.intValue();
-                float fA = ie2Var.a.a();
-                if ((iIntValue & 1) != 0) {
-                    rectF.left = fA;
-                }
-                if ((iIntValue & 2) != 0) {
-                    rectF.top = fA;
-                }
-                if ((iIntValue & 4) != 0) {
-                    rectF.right = fA;
-                }
-                if ((iIntValue & 8) != 0) {
-                    rectF.bottom = fA;
-                }
-            }
-        }
-        wp0.b(ze2Var.a.f(519), ze2Var.a.f(64));
-        for (int size2 = arrayList.size() - 1; size2 >= 0; size2--) {
-            ArrayList arrayList2 = ((al1) arrayList.get(size2)).a;
-            int size3 = arrayList2.size() - 1;
-            if (size3 >= 0) {
-                throw ow1.ll(size3, arrayList2);
-            }
-        }
-        return ze2Var;
-    }
-
-    @Override // defpackage.w20
-    public final zf2 d(ie2 ie2Var, zf2 zf2Var) {
-        if ((ie2Var.a.d() & 519) != 0) {
-            wp0 wp0Var = (wp0) zf2Var.e;
-            wp0 wp0Var2 = (wp0) zf2Var.d;
-            int i = wp0Var.a != wp0Var2.a ? 1 : 0;
-            if (wp0Var.b != wp0Var2.b) {
-                i |= 2;
-            }
-            if (wp0Var.c != wp0Var2.c) {
-                i |= 4;
-            }
-            if (wp0Var.d != wp0Var2.d) {
-                i |= 8;
-            }
-            this.b.put(ie2Var, Integer.valueOf(i));
-        }
-        return zf2Var;
+    public final String toString() {
+        return "Candidate(line=" + this.a + ", loss=" + this.b + ", f=" + this.c + ", attack=" + this.d + ", score=" + this.e + ")";
     }
 }

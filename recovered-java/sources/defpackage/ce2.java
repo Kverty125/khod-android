@@ -1,58 +1,40 @@
 package defpackage;
 
-import android.animation.ValueAnimator;
 import android.os.Build;
 import android.view.View;
-import android.view.animation.PathInterpolator;
-import java.util.Collections;
+import android.view.WindowInsets;
+import java.util.WeakHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ce2 implements ValueAnimator.AnimatorUpdateListener {
-    public final /* synthetic */ ie2 a;
-    public final /* synthetic */ ze2 b;
-    public final /* synthetic */ ze2 c;
-    public final /* synthetic */ int d;
-    public final /* synthetic */ View e;
+public final class ce2 implements View.OnApplyWindowInsetsListener {
+    public xg2 a = null;
+    public final /* synthetic */ View b;
+    public final /* synthetic */ hd1 c;
 
-    public ce2(ie2 ie2Var, ze2 ze2Var, ze2 ze2Var2, int i, View view) {
-        this.a = ie2Var;
-        this.b = ze2Var;
-        this.c = ze2Var2;
-        this.d = i;
-        this.e = view;
+    public ce2(View view, hd1 hd1Var) {
+        this.b = view;
+        this.c = hd1Var;
     }
 
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-        oe2 le2Var;
-        float animatedFraction = valueAnimator.getAnimatedFraction();
-        ie2 ie2Var = this.a;
-        he2 he2Var = ie2Var.a;
-        he2Var.e(animatedFraction);
-        float fC = he2Var.c();
-        PathInterpolator pathInterpolator = ee2.e;
+    @Override // android.view.View.OnApplyWindowInsetsListener
+    public WindowInsets onApplyWindowInsets(View view, WindowInsets windowInsets) {
+        xg2 xg2VarG = xg2.g(windowInsets, view);
         int i = Build.VERSION.SDK_INT;
-        ze2 ze2Var = this.b;
-        if (i >= 34) {
-            le2Var = new ne2(ze2Var);
-        } else if (i >= 30) {
-            le2Var = new me2(ze2Var);
-        } else {
-            le2Var = i >= 29 ? new le2(ze2Var) : new je2(ze2Var);
-        }
-        for (int i2 = 1; i2 <= 512; i2 <<= 1) {
-            int i3 = this.d & i2;
-            we2 we2Var = ze2Var.a;
-            if (i3 == 0) {
-                le2Var.c(i2, we2Var.f(i2));
-            } else {
-                wp0 wp0VarF = we2Var.f(i2);
-                wp0 wp0VarF2 = this.c.a.f(i2);
-                float f = 1.0f - fC;
-                le2Var.c(i2, ze2.e(wp0VarF, (int) (((double) ((wp0VarF.a - wp0VarF2.a) * f)) + 0.5d), (int) (((double) ((wp0VarF.b - wp0VarF2.b) * f)) + 0.5d), (int) (((double) ((wp0VarF.c - wp0VarF2.c) * f)) + 0.5d), (int) (((double) ((wp0VarF.d - wp0VarF2.d) * f)) + 0.5d)));
+        hd1 hd1Var = this.c;
+        if (i < 30) {
+            de2.a(windowInsets, this.b);
+            if (xg2VarG.equals(this.a)) {
+                return hd1Var.e(view, xg2VarG).f();
             }
         }
-        ee2.h(this.e, le2Var.b(), Collections.singletonList(ie2Var));
+        this.a = xg2VarG;
+        xg2 xg2VarE = hd1Var.e(view, xg2VarG);
+        if (i >= 30) {
+            return xg2VarE.f();
+        }
+        WeakHashMap weakHashMap = le2.a;
+        be2.c(view);
+        return xg2VarE.f();
     }
 }

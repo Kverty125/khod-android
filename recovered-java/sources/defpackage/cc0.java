@@ -1,87 +1,52 @@
 package defpackage;
 
-import android.app.Activity;
-import android.content.DialogInterface;
-import android.view.ViewGroup;
-import android.view.ViewParent;
-import android.widget.LinearLayout;
-import com.chess.assistant.MainActivity;
-import com.chess.assistant.play.NativeGameActivity;
-import java.util.concurrent.ConcurrentHashMap;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class cc0 implements DialogInterface.OnDismissListener {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ Object d;
-    public final /* synthetic */ Activity e;
-    public final /* synthetic */ Object f;
+public final class cc0 {
+    public final String a;
+    public final String b;
+    public final yc0 c;
+    public final sb0 d;
+    public final String e;
 
-    public /* synthetic */ cc0(MainActivity mainActivity, mo1 mo1Var, io1 io1Var) {
-        this.c = (byte) 1;
-        this.e = mainActivity;
-        this.d = mo1Var;
-        this.f = io1Var;
-    }
-
-    @Override // android.content.DialogInterface.OnDismissListener
-    public final void onDismiss(DialogInterface dialogInterface) {
-        byte b = this.c;
-        Object obj = this.f;
-        Activity activity = this.e;
-        Object obj2 = this.d;
-        switch (b) {
-            case 0:
-                uj0 uj0Var = (uj0) obj;
-                ConcurrentHashMap concurrentHashMap = pb0.a;
-                Object obj3 = ((mo1) obj2).c;
-                if (obj3 == null) {
-                    jq0.c3("listener");
-                    throw null;
-                }
-                pb0.e.remove((fk0) obj3);
-                if (activity.isFinishing() || activity.isDestroyed()) {
-                    return;
-                }
-                uj0Var.a();
-                return;
-            case 1:
-                MainActivity mainActivity = (MainActivity) activity;
-                mo1 mo1Var = (mo1) obj2;
-                io1 io1Var = (io1) obj;
-                c22 c22Var = mainActivity.g1;
-                if ((c22Var != null ? (qi) c22Var.c : null) == mo1Var.c) {
-                    mainActivity.g1 = null;
-                }
-                if (io1Var.c) {
-                    return;
-                }
-                q31 q31Var = q31.a;
-                q31.a(mainActivity, "app_pick", new nf1("id", "cancel"));
-                mainActivity.d3();
-                return;
-            default:
-                LinearLayout linearLayout = (LinearLayout) obj2;
-                NativeGameActivity nativeGameActivity = (NativeGameActivity) activity;
-                qi qiVar = (qi) obj;
-                int i = NativeGameActivity.c0;
-                ViewParent parent = linearLayout.getParent();
-                ViewGroup viewGroup = parent instanceof ViewGroup ? (ViewGroup) parent : null;
-                if (viewGroup != null) {
-                    viewGroup.removeView(linearLayout);
-                }
-                if (nativeGameActivity.b0 == qiVar) {
-                    nativeGameActivity.b0 = null;
-                    return;
-                }
-                return;
+    public cc0(String str, String str2, yc0 yc0Var, sb0 sb0Var, String str3) {
+        this.a = str;
+        this.b = str2;
+        this.c = yc0Var;
+        this.d = sb0Var;
+        this.e = str3;
+        if ((sb0Var == null) == (str3 != null)) {
+            return;
         }
+        m40.qq("an entry has capabilities or a problem");
+        throw null;
     }
 
-    public /* synthetic */ cc0(Object obj, Activity activity, Object obj2, byte b) {
-        this.c = b;
-        this.d = obj;
-        this.e = activity;
-        this.f = obj2;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof cc0)) {
+            return false;
+        }
+        cc0 cc0Var = (cc0) obj;
+        return yq0.a(this.a, cc0Var.a) && yq0.a(this.b, cc0Var.b) && this.c == cc0Var.c && yq0.a(this.d, cc0Var.d) && yq0.a(this.e, cc0Var.e);
+    }
+
+    public final int hashCode() {
+        int iHashCode = (this.c.hashCode() + uj0.f(this.a.hashCode() * 31, 31, this.b)) * 31;
+        sb0 sb0Var = this.d;
+        int iHashCode2 = (iHashCode + (sb0Var == null ? 0 : sb0Var.hashCode())) * 31;
+        String str = this.e;
+        return iHashCode2 + (str != null ? str.hashCode() : 0);
+    }
+
+    public final String toString() {
+        StringBuilder sbSs = uj0.ss("EngineEntry(id=", this.a, ", name=", this.b, ", source=");
+        sbSs.append(this.c);
+        sbSs.append(", caps=");
+        sbSs.append(this.d);
+        sbSs.append(", problem=");
+        return fy1.pp(sbSs, this.e, ")");
     }
 }

@@ -1,9 +1,9 @@
 .class public final synthetic Lvn;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
-.implements Luj0;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
@@ -11,15 +11,17 @@
 
 .field public final synthetic d:Lcom/chess/assistant/CaptureService;
 
-.field public final synthetic e:I
+.field public final synthetic e:Ljava/lang/String;
+
+.field public final synthetic f:Ljava/util/ArrayList;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/chess/assistant/CaptureService;IB)V
+.method public synthetic constructor <init>(Lcom/chess/assistant/CaptureService;Ljava/lang/String;Ljava/util/ArrayList;B)V
     .locals 0
 
     .line 1
-    iput-byte p3, p0, Lvn;->c:B
+    iput-byte p4, p0, Lvn;->c:B
 
     .line 2
     .line 3
@@ -27,190 +29,163 @@
 
     .line 4
     .line 5
-    iput p2, p0, Lvn;->e:I
+    iput-object p2, p0, Lvn;->e:Ljava/lang/String;
 
     .line 6
     .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p3, p0, Lvn;->f:Ljava/util/ArrayList;
 
     .line 8
     .line 9
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 10
+    .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Ljava/lang/Object;
-    .locals 4
+.method public final run()V
+    .locals 3
 
     .line 1
     iget-byte v0, p0, Lvn;->c:B
 
     .line 2
     .line 3
-    const/4 v1, 0x1
-
-    .line 4
-    const/4 v2, 0x0
-
-    .line 5
     packed-switch v0, :pswitch_data_0
 
+    .line 4
+    .line 5
     .line 6
+    iget-object v0, p0, Lvn;->d:Lcom/chess/assistant/CaptureService;
+
     .line 7
     .line 8
-    iget-object v0, p0, Lvn;->d:Lcom/chess/assistant/CaptureService;
+    iget-object v1, p0, Lvn;->e:Ljava/lang/String;
 
     .line 9
     .line 10
-    iget p0, p0, Lvn;->e:I
+    iget-object p0, p0, Lvn;->f:Ljava/util/ArrayList;
 
     .line 11
     .line 12
-    iget-boolean v3, v0, Lcom/chess/assistant/CaptureService;->u:Z
+    iget-boolean v2, v0, Lcom/chess/assistant/CaptureService;->y:Z
 
     .line 13
     .line 14
-    if-nez v3, :cond_1
+    if-nez v2, :cond_0
 
     .line 15
     .line 16
-    iget-boolean v3, v0, Lcom/chess/assistant/CaptureService;->M:Z
+    iget-boolean v2, v0, Lcom/chess/assistant/CaptureService;->Q:Z
 
     .line 17
     .line 18
-    if-nez v3, :cond_1
+    if-nez v2, :cond_0
 
     .line 19
     .line 20
-    iget-object v0, v0, Lcom/chess/assistant/CaptureService;->vv:Lph1;
+    iget-object v2, v0, Lcom/chess/assistant/CaptureService;->C5:Ljava/lang/String;
 
     .line 21
     .line 22
-    monitor-enter v0
+    invoke-static {v2, v1}, Lyq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 23
-    :try_start_0
-    iget v3, v0, Lph1;->g:I
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
     .line 24
     .line 25
-    monitor-exit v0
+    move-result v1
 
     .line 26
-    if-eq v3, p0, :cond_0
+    if-eqz v1, :cond_0
 
     .line 27
     .line 28
-    goto :goto_2
+    iget-object v0, v0, Lcom/chess/assistant/CaptureService;->u4:Lsg1;
 
     .line 29
-    :goto_0
-    :try_start_1
-    monitor-exit v0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
     .line 30
-    throw p0
+    if-eqz v0, :cond_0
 
     .line 31
-    :catchall_0
-    move-exception p0
-
     .line 32
-    goto :goto_0
+    invoke-virtual {v0, p0}, Lsg1;->setTacticalMarks(Ljava/util/List;)V
 
     .line 33
+    .line 34
+    .line 35
+    :cond_0
+    return-void
+
+    .line 36
     :pswitch_0
     iget-object v0, p0, Lvn;->d:Lcom/chess/assistant/CaptureService;
 
-    .line 34
-    .line 35
-    iget p0, p0, Lvn;->e:I
-
-    .line 36
     .line 37
-    iget-boolean v3, v0, Lcom/chess/assistant/CaptureService;->u:Z
-
     .line 38
+    iget-object v1, p0, Lvn;->e:Ljava/lang/String;
+
     .line 39
-    if-nez v3, :cond_1
-
     .line 40
+    iget-object p0, p0, Lvn;->f:Ljava/util/ArrayList;
+
     .line 41
-    iget-boolean v3, v0, Lcom/chess/assistant/CaptureService;->M:Z
-
     .line 42
+    iget-boolean v2, v0, Lcom/chess/assistant/CaptureService;->y:Z
+
     .line 43
-    if-nez v3, :cond_1
-
     .line 44
+    if-nez v2, :cond_1
+
     .line 45
-    iget-object v0, v0, Lcom/chess/assistant/CaptureService;->ss:Ldj1;
-
     .line 46
-    .line 47
-    monitor-enter v0
+    iget-boolean v2, v0, Lcom/chess/assistant/CaptureService;->Q:Z
 
+    .line 47
     .line 48
-    :try_start_2
-    iget v3, v0, Ldj1;->e:I
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_1
+    if-nez v2, :cond_1
 
     .line 49
     .line 50
-    monitor-exit v0
+    iget-object v2, v0, Lcom/chess/assistant/CaptureService;->z5:Ljava/lang/String;
 
     .line 51
-    if-ne v3, p0, :cond_1
-
     .line 52
+    invoke-static {v2, v1}, Lyq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
     .line 53
-    :cond_0
-    move v1, v2
-
     .line 54
-    goto :goto_2
-
     .line 55
-    :goto_1
-    :try_start_3
-    monitor-exit v0
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_1
+    move-result v1
 
     .line 56
-    throw p0
+    if-eqz v1, :cond_1
 
     .line 57
-    :catchall_1
-    move-exception p0
-
     .line 58
-    goto :goto_1
+    iget-object v0, v0, Lcom/chess/assistant/CaptureService;->u4:Lsg1;
 
     .line 59
-    :cond_1
-    :goto_2
-    invoke-static {v1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
     .line 60
+    if-eqz v0, :cond_1
+
     .line 61
     .line 62
-    move-result-object p0
+    invoke-virtual {v0, p0}, Lsg1;->setThreatMarks(Ljava/util/List;)V
 
     .line 63
-    return-object p0
-
     .line 64
+    .line 65
+    :cond_1
+    return-void
+
+    .line 66
     nop
 
-    .line 65
+    .line 67
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

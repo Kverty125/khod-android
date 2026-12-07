@@ -1,73 +1,72 @@
 .class public final Lom2;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-
-# static fields
-.field public static final d:Lom2;
+.super Ljava/lang/Exception;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final a:Ljava/lang/Runnable;
-
-.field public final b:Ljava/util/concurrent/Executor;
-
-.field public c:Lom2;
+.field public final c:Ll00;
 
 
 # direct methods
-.method static constructor <clinit>()V
+.method public constructor <init>(Ll00;)V
     .locals 1
 
     .line 1
-    new-instance v0, Lom2;
+    invoke-direct {p0}, Ljava/lang/Exception;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {v0}, Lom2;-><init>()V
-
     .line 4
+    iget v0, p1, Ll00;->d:I
+
     .line 5
     .line 6
-    sput-object v0, Lom2;->d:Lom2;
+    if-eqz v0, :cond_0
 
     .line 7
     .line 8
-    return-void
-.end method
+    iget-object v0, p1, Ll00;->e:Landroid/app/PendingIntent;
 
-.method public constructor <init>()V
-    .locals 1
+    .line 9
+    .line 10
+    if-eqz v0, :cond_0
 
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .line 11
+    .line 12
+    const/4 v0, 0x1
 
-    .line 2
-    .line 3
-    .line 4
+    .line 13
+    goto :goto_0
+
+    .line 14
+    :cond_0
     const/4 v0, 0x0
 
-    .line 5
-    iput-object v0, p0, Lom2;->a:Ljava/lang/Runnable;
+    .line 15
+    :goto_0
+    if-eqz v0, :cond_1
 
-    .line 6
-    .line 7
-    iput-object v0, p0, Lom2;->b:Ljava/util/concurrent/Executor;
+    .line 16
+    .line 17
+    iput-object p1, p0, Lom2;->c:Ll00;
 
-    .line 8
-    .line 9
+    .line 18
+    .line 19
     return-void
-.end method
 
-.method public constructor <init>(Ljava/lang/Runnable;Ljava/util/concurrent/Executor;)V
-    .locals 0
+    .line 20
+    :cond_1
+    const-string p0, "ResolvableConnectionException can only be created with a connection result containing a resolution."
 
-    .line 10
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .line 21
+    .line 22
+    invoke-static {p0}, Lm40;->qq(Ljava/lang/String;)V
 
-    iput-object p1, p0, Lom2;->a:Ljava/lang/Runnable;
+    .line 23
+    .line 24
+    .line 25
+    const/4 p0, 0x0
 
-    iput-object p2, p0, Lom2;->b:Ljava/util/concurrent/Executor;
-
-    return-void
+    .line 26
+    throw p0
 .end method

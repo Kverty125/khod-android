@@ -1,50 +1,12 @@
 package defpackage;
 
-import android.content.Context;
-import android.graphics.Rect;
-import android.util.AttributeSet;
-import android.view.ViewGroup;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public class tn1 extends ViewGroup.MarginLayoutParams {
-    public fo1 a;
-    public final Rect b;
-    public boolean c;
-    public boolean d;
+public final /* synthetic */ class tn1 extends dl0 implements rk0 {
+    public static final tn1 jj = new tn1(1, xq0.class, "red", "read$red(I)Z", 0);
 
-    public tn1(Context context, AttributeSet attributeSet) {
-        super(context, attributeSet);
-        this.b = new Rect();
-        this.c = true;
-        this.d = false;
-    }
-
-    public tn1(int i, int i2) {
-        super(i, i2);
-        this.b = new Rect();
-        this.c = true;
-        this.d = false;
-    }
-
-    public tn1(ViewGroup.MarginLayoutParams marginLayoutParams) {
-        super(marginLayoutParams);
-        this.b = new Rect();
-        this.c = true;
-        this.d = false;
-    }
-
-    public tn1(ViewGroup.LayoutParams layoutParams) {
-        super(layoutParams);
-        this.b = new Rect();
-        this.c = true;
-        this.d = false;
-    }
-
-    public tn1(tn1 tn1Var) {
-        super((ViewGroup.LayoutParams) tn1Var);
-        this.b = new Rect();
-        this.c = true;
-        this.d = false;
+    @Override // defpackage.rk0
+    public final Object h(Object obj) {
+        return Boolean.valueOf(pq0.d2(((Number) obj).intValue(), 2));
     }
 }

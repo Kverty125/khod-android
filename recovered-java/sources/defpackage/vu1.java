@@ -1,15 +1,29 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
-/* JADX INFO: loaded from: classes.dex */
-public final class vu1 {
-    public final int a;
-    public final int b;
-    public final boolean c;
+import java.util.concurrent.atomic.AtomicReferenceArray;
 
-    public vu1(int i, int i2, boolean z) {
-        this.a = i;
-        this.b = i2;
-        this.c = z;
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: loaded from: classes.dex */
+public final class vu1 extends qu1 {
+    public final /* synthetic */ AtomicReferenceArray g;
+
+    public vu1(long j, vu1 vu1Var, int i) {
+        super(j, vu1Var, i);
+        this.g = new AtomicReferenceArray(uu1.f);
+    }
+
+    @Override // defpackage.qu1
+    public final int f() {
+        return uu1.f;
+    }
+
+    @Override // defpackage.qu1
+    public final void g(int i, m20 m20Var) {
+        this.g.set(i, uu1.e);
+        h();
+    }
+
+    public final String toString() {
+        return "SemaphoreSegment[id=" + this.d + ", hashCode=" + hashCode() + ']';
     }
 }

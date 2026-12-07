@@ -1,42 +1,32 @@
 .class public final Ldf2;
-.super Lcf2;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Landroid/view/View$OnAttachStateChangeListener;
 
 
 # virtual methods
-.method public final rr()Z
+.method public final onViewAttachedToWindow(Landroid/view/View;)V
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcf2;->e:Landroid/view/WindowInsetsController;
+    invoke-virtual {p1, p0}, Landroid/view/View;->removeOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
 
     .line 2
     .line 3
-    invoke-static {p0}, Lbf2;->a(Landroid/view/WindowInsetsController;)I
-
     .line 4
+    invoke-virtual {p1}, Landroid/view/View;->requestApplyInsets()V
+
     .line 5
     .line 6
-    move-result p0
-
     .line 7
-    and-int/lit8 p0, p0, 0x8
+    return-void
+.end method
 
-    .line 8
-    .line 9
-    if-eqz p0, :cond_0
+.method public final onViewDetachedFromWindow(Landroid/view/View;)V
+    .locals 0
 
-    .line 10
-    .line 11
-    const/4 p0, 0x1
-
-    .line 12
-    return p0
-
-    .line 13
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 14
-    return p0
+    .line 1
+    return-void
 .end method

@@ -1,6 +1,6 @@
 .class public final Lvb;
-.super Lfx0;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Lux0;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
@@ -22,7 +22,7 @@
     .locals 1
 
     .line 1
-    sget-object v0, Lnl1;->c:Lnl1;
+    sget-object v0, Ldn1;->c:Ldn1;
 
     .line 2
     .line 3
@@ -68,7 +68,7 @@
 
     .line 2
     .line 3
-    instance-of v0, p1, Lfx0;
+    instance-of v0, p1, Lux0;
 
     .line 4
     .line 5
@@ -76,7 +76,7 @@
 
     .line 6
     .line 7
-    check-cast p1, Lfx0;
+    check-cast p1, Lux0;
 
     .line 8
     .line 9
@@ -222,7 +222,7 @@
 
     .line 76
     .line 77
-    sget-object p0, Lnl1;->c:Lnl1;
+    sget-object p0, Ldn1;->c:Ldn1;
 
     .line 78
     .line 79
@@ -397,7 +397,7 @@
     mul-int/2addr v0, v1
 
     .line 61
-    sget-object p0, Lnl1;->c:Lnl1;
+    sget-object p0, Ldn1;->c:Ldn1;
 
     .line 62
     .line 63
@@ -540,7 +540,7 @@
     .line 66
     .line 67
     .line 68
-    sget-object p0, Lnl1;->c:Lnl1;
+    sget-object p0, Ldn1;->c:Ldn1;
 
     .line 69
     .line 70

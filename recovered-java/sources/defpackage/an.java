@@ -13,9 +13,9 @@ import android.view.MenuItem;
 import android.view.SubMenu;
 import android.view.View;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class an implements b12 {
+public final class an implements z22 {
     public CharSequence a;
     public CharSequence b;
     public Intent c;
@@ -33,13 +33,13 @@ public final class an implements b12 {
     public boolean oo;
     public int pp;
 
-    @Override // defpackage.b12
-    public final b12 a(f21 f21Var) {
+    @Override // defpackage.z22
+    public final z22 a(x21 x21Var) {
         throw new UnsupportedOperationException();
     }
 
-    @Override // defpackage.b12
-    public final f21 b() {
+    @Override // defpackage.z22
+    public final x21 b() {
         return null;
     }
 
@@ -80,7 +80,7 @@ public final class an implements b12 {
         return null;
     }
 
-    @Override // defpackage.b12, android.view.MenuItem
+    @Override // defpackage.z22, android.view.MenuItem
     public final int getAlphabeticModifiers() {
         return this.g;
     }
@@ -90,7 +90,7 @@ public final class an implements b12 {
         return this.f;
     }
 
-    @Override // defpackage.b12, android.view.MenuItem
+    @Override // defpackage.z22, android.view.MenuItem
     public final CharSequence getContentDescription() {
         return this.jj;
     }
@@ -105,12 +105,12 @@ public final class an implements b12 {
         return this.h;
     }
 
-    @Override // defpackage.b12, android.view.MenuItem
+    @Override // defpackage.z22, android.view.MenuItem
     public final ColorStateList getIconTintList() {
         return this.ll;
     }
 
-    @Override // defpackage.b12, android.view.MenuItem
+    @Override // defpackage.z22, android.view.MenuItem
     public final PorterDuff.Mode getIconTintMode() {
         return this.mm;
     }
@@ -130,7 +130,7 @@ public final class an implements b12 {
         return null;
     }
 
-    @Override // defpackage.b12, android.view.MenuItem
+    @Override // defpackage.z22, android.view.MenuItem
     public final int getNumericModifiers() {
         return this.e;
     }
@@ -161,7 +161,7 @@ public final class an implements b12 {
         return charSequence != null ? charSequence : this.a;
     }
 
-    @Override // defpackage.b12, android.view.MenuItem
+    @Override // defpackage.z22, android.view.MenuItem
     public final CharSequence getTooltipText() {
         return this.kk;
     }
@@ -206,7 +206,7 @@ public final class an implements b12 {
         throw new UnsupportedOperationException();
     }
 
-    @Override // defpackage.b12, android.view.MenuItem
+    @Override // defpackage.z22, android.view.MenuItem
     public final MenuItem setAlphabeticShortcut(char c, int i) {
         this.f = Character.toLowerCase(c);
         this.g = KeyEvent.normalizeMetaState(i);
@@ -225,8 +225,8 @@ public final class an implements b12 {
         return this;
     }
 
-    @Override // defpackage.b12, android.view.MenuItem
-    public final b12 setContentDescription(CharSequence charSequence) {
+    @Override // defpackage.z22, android.view.MenuItem
+    public final z22 setContentDescription(CharSequence charSequence) {
         this.jj = charSequence;
         return this;
     }
@@ -244,7 +244,7 @@ public final class an implements b12 {
         return this;
     }
 
-    @Override // defpackage.b12, android.view.MenuItem
+    @Override // defpackage.z22, android.view.MenuItem
     public final MenuItem setIconTintList(ColorStateList colorStateList) {
         this.ll = colorStateList;
         this.nn = true;
@@ -252,7 +252,7 @@ public final class an implements b12 {
         return this;
     }
 
-    @Override // defpackage.b12, android.view.MenuItem
+    @Override // defpackage.z22, android.view.MenuItem
     public final MenuItem setIconTintMode(PorterDuff.Mode mode) {
         this.mm = mode;
         this.oo = true;
@@ -266,7 +266,7 @@ public final class an implements b12 {
         return this;
     }
 
-    @Override // defpackage.b12, android.view.MenuItem
+    @Override // defpackage.z22, android.view.MenuItem
     public final MenuItem setNumericShortcut(char c, int i) {
         this.d = c;
         this.e = KeyEvent.normalizeMetaState(i);
@@ -283,7 +283,7 @@ public final class an implements b12 {
         return this;
     }
 
-    @Override // defpackage.b12, android.view.MenuItem
+    @Override // defpackage.z22, android.view.MenuItem
     public final MenuItem setShortcut(char c, char c2, int i, int i2) {
         this.d = c;
         this.e = KeyEvent.normalizeMetaState(i);
@@ -313,8 +313,8 @@ public final class an implements b12 {
         return this;
     }
 
-    @Override // defpackage.b12, android.view.MenuItem
-    public final b12 setTooltipText(CharSequence charSequence) {
+    @Override // defpackage.z22, android.view.MenuItem
+    public final z22 setTooltipText(CharSequence charSequence) {
         this.kk = charSequence;
         return this;
     }

@@ -1,43 +1,75 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import com.aero.khod.R;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class he0 {
-    public final String a;
-    public final od0 b;
-    public final String c;
-    public final int d;
-    public final int e;
-    public final int f;
+public final class he0 extends f32 implements vk0 {
+    public boolean g;
+    public final /* synthetic */ re0 h;
+    public final /* synthetic */ String ii;
+    public final /* synthetic */ String jj;
+    public final /* synthetic */ ae0 kk;
+    public final /* synthetic */ Integer ll;
+    public final /* synthetic */ ue0 mm;
+    public final /* synthetic */ String nn;
 
-    public he0(String str, od0 od0Var, String str2, int i, int i2, int i3) {
-        str.getClass();
-        od0Var.getClass();
-        str2.getClass();
-        this.a = str;
-        this.b = od0Var;
-        this.c = str2;
-        this.d = i;
-        this.e = i2;
-        this.f = i3;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public he0(re0 re0Var, String str, String str2, ae0 ae0Var, Integer num, ue0 ue0Var, String str3, s10 s10Var) {
+        super(2, s10Var);
+        this.h = re0Var;
+        this.ii = str;
+        this.jj = str2;
+        this.kk = ae0Var;
+        this.ll = num;
+        this.mm = ue0Var;
+        this.nn = str3;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // defpackage.vk0
+    public final Object g(Object obj, Object obj2) {
+        return ((he0) jj((s10) obj2, (v20) obj)).kk(zb2.a);
+    }
+
+    @Override // defpackage.gd
+    public final s10 jj(s10 s10Var, Object obj) {
+        return new he0(this.h, this.ii, this.jj, this.kk, this.ll, this.mm, this.nn, s10Var);
+    }
+
+    @Override // defpackage.gd
+    public final Object kk(Object obj) throws Throwable {
+        boolean z = this.g;
+        if (!z) {
+            jk2.h3(obj);
+            x40 x40Var = y60.b;
+            ge0 ge0Var = new ge0(this.h, this.ii, this.jj, this.kk, this.ll, this.mm, this.nn, null);
+            this.g = true;
+            obj = wr.e3(x40Var, ge0Var, this);
+            w20 w20Var = w20.c;
+            if (obj == w20Var) {
+                return w20Var;
+            }
+        } else {
+            if (!z) {
+                m40.f("call to 'resume' before 'invoke' with coroutine");
+                return null;
+            }
+            jk2.h3(obj);
         }
-        if (!(obj instanceof he0)) {
-            return false;
+        zd0 zd0Var = (zd0) obj;
+        re0 re0Var = this.h;
+        boolean zBooleanValue = ((Boolean) re0Var.a.f.a()).booleanValue();
+        zb2 zb2Var = zb2.a;
+        if (!zBooleanValue) {
+            return zb2Var;
         }
-        he0 he0Var = (he0) obj;
-        return jq0.b(this.a, he0Var.a) && this.b == he0Var.b && jq0.b(this.c, he0Var.c) && this.d == he0Var.d && this.e == he0Var.e && this.f == he0Var.f;
-    }
-
-    public final int hashCode() {
-        return Integer.hashCode(this.f) + in0.d(this.e, in0.d(this.d, in0.f((this.b.hashCode() + (this.a.hashCode() * 31)) * 31, 31, this.c), 31), 31);
-    }
-
-    public final String toString() {
-        return "Stat(kind=" + this.a + ", category=" + this.b + ", theme=" + this.c + ", attempts=" + this.d + ", clean=" + this.e + ", exercises=" + this.f + ")";
+        if (zd0Var != null) {
+            re0Var.pp(zd0Var, false);
+            return zb2Var;
+        }
+        String string = re0Var.a.a.getString(R.string.study_empty);
+        string.getClass();
+        re0Var.oo(string);
+        return zb2Var;
     }
 }

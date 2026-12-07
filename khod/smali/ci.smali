@@ -1,201 +1,83 @@
-.class public final Lci;
+.class public abstract synthetic Lci;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# instance fields
-.field public final a:Ljava/lang/String;
-
-.field public final b:C
+# static fields
+.field public static final synthetic a:[I
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 4
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-static {}, Lhp0;->values()[Lhp0;
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lci;->a:Ljava/lang/String;
+    move-result-object v0
 
     .line 5
+    array-length v0, v0
+
     .line 6
-    iput-char p2, p0, Lci;->b:C
+    new-array v0, v0, [I
 
     .line 7
     .line 8
+    const/4 v1, 0x1
+
+    .line 9
+    :try_start_0
+    sget-object v2, Lhp0;->c:Lhp0;
+
+    .line 10
+    .line 11
+    const/4 v2, 0x0
+
+    .line 12
+    aput v1, v0, v2
+    :try_end_0
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 13
+    .line 14
+    :catch_0
+    const/4 v2, 0x2
+
+    .line 15
+    :try_start_1
+    sget-object v3, Lhp0;->c:Lhp0;
+
+    .line 16
+    .line 17
+    aput v2, v0, v1
+    :try_end_1
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
+
+    .line 18
+    .line 19
+    :catch_1
+    :try_start_2
+    sget-object v1, Lhp0;->c:Lhp0;
+
+    .line 20
+    .line 21
+    const/4 v1, 0x3
+
+    .line 22
+    aput v1, v0, v2
+    :try_end_2
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
+
+    .line 23
+    .line 24
+    :catch_2
+    sput-object v0, Lci;->a:[I
+
+    .line 25
+    .line 26
     return-void
-.end method
-
-
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 2
-
-    .line 1
-    if-eq p0, p1, :cond_1
-
-    .line 2
-    .line 3
-    instance-of v0, p1, Lci;
-
-    .line 4
-    .line 5
-    if-eqz v0, :cond_0
-
-    .line 6
-    .line 7
-    check-cast p1, Lci;
-
-    .line 8
-    .line 9
-    iget-object v0, p0, Lci;->a:Ljava/lang/String;
-
-    .line 10
-    .line 11
-    iget-object v1, p1, Lci;->a:Ljava/lang/String;
-
-    .line 12
-    .line 13
-    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    .line 14
-    .line 15
-    .line 16
-    move-result v0
-
-    .line 17
-    if-eqz v0, :cond_0
-
-    .line 18
-    .line 19
-    iget-char p0, p0, Lci;->b:C
-
-    .line 20
-    .line 21
-    iget-char p1, p1, Lci;->b:C
-
-    .line 22
-    .line 23
-    if-eq p0, p1, :cond_1
-
-    .line 24
-    .line 25
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 26
-    return p0
-
-    .line 27
-    :cond_1
-    const/4 p0, 0x1
-
-    .line 28
-    return p0
-.end method
-
-.method public final hashCode()I
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lci;->a:Ljava/lang/String;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    mul-int/lit8 v0, v0, 0x1f
-
-    .line 8
-    .line 9
-    iget-char p0, p0, Lci;->b:C
-
-    .line 10
-    .line 11
-    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
-
-    .line 12
-    .line 13
-    .line 14
-    move-result p0
-
-    .line 15
-    add-int/2addr p0, v0
-
-    .line 16
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "BookEntry(move="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object v1, p0, Lci;->a:Ljava/lang/String;
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    const-string v1, ", weight="
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    iget-char p0, p0, Lci;->b:C
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 21
-    .line 22
-    .line 23
-    const-string p0, ")"
-
-    .line 24
-    .line 25
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 26
-    .line 27
-    .line 28
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 29
-    .line 30
-    .line 31
-    move-result-object p0
-
-    .line 32
-    return-object p0
 .end method

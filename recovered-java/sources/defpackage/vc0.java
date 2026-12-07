@@ -1,66 +1,60 @@
 package defpackage;
 
-import java.io.Serializable;
-import java.util.RandomAccess;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class vc0 extends yy implements RandomAccess, Serializable {
-    public final Enum[] c;
+public final class vc0 {
+    public static final LinkedHashMap a;
+    public static final Set b;
 
-    public vc0(Enum[] enumArr) {
-        enumArr.getClass();
-        this.c = enumArr;
+    static {
+        List listH3 = uy.h3(new uc0("berserk", 2046), new uc0("koivisto", 2046), new uc0("clover", 2046), new uc0("rubichess", 2046), new uc0("caissa", 2046), new uc0("plentychess", 2046), new uc0("halogen", 2046), new uc0("stormphrax", 1854), new uc0("alexandria", 1854), new uc0("patricia", 1020));
+        int iG3 = x01.g3(vy.j1(listH3, 10));
+        if (iG3 < 16) {
+            iG3 = 16;
+        }
+        LinkedHashMap linkedHashMap = new LinkedHashMap(iG3);
+        for (Object obj : listH3) {
+            linkedHashMap.put(((uc0) obj).a, obj);
+        }
+        a = linkedHashMap;
+        b = sv1.e1("alexandria", "koivisto");
     }
 
-    @Override // defpackage.yy
-    public final int b() {
-        return this.c.length;
-    }
-
-    @Override // defpackage.yy, java.util.List, java.util.Collection
-    public final boolean contains(Object obj) {
-        if (!(obj instanceof Enum)) {
-            return false;
+    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
+    /* JADX WARN: Code duplicated, block: B:16:0x002d A[RETURN] */
+    public static boolean a(kj kjVar, int i) {
+        kjVar.getClass();
+        switch (kjVar.g.ordinal()) {
+            case 0:
+            case 3:
+            case 5:
+            case 6:
+                return false;
+            case 1:
+                if (i >= 18) {
+                    return true;
+                }
+                return false;
+            case 2:
+                List list = oj.a;
+                if (oj.rr(i) >= 21) {
+                    return true;
+                }
+                return false;
+            case 4:
+                Map map = f81.a;
+                if (f81.a(kjVar.a, i) == null) {
+                    return true;
+                }
+                return false;
+            default:
+                m40.oo();
+                return false;
         }
-        Enum r3 = (Enum) obj;
-        return ((Enum) y8.on(r3.ordinal(), this.c)) == r3;
-    }
-
-    @Override // java.util.List
-    public final Object get(int i) {
-        Enum[] enumArr = this.c;
-        int length = enumArr.length;
-        if (i >= 0 && i < length) {
-            return enumArr[i];
-        }
-        e40.mm(in0.mm(i, length, "index: ", ", size: "));
-        return null;
-    }
-
-    @Override // defpackage.yy, java.util.List
-    public final int indexOf(Object obj) {
-        if (!(obj instanceof Enum)) {
-            return -1;
-        }
-        Enum r3 = (Enum) obj;
-        int iOrdinal = r3.ordinal();
-        if (((Enum) y8.on(iOrdinal, this.c)) == r3) {
-            return iOrdinal;
-        }
-        return -1;
-    }
-
-    @Override // defpackage.yy, java.util.List
-    public final int lastIndexOf(Object obj) {
-        if (!(obj instanceof Enum)) {
-            return -1;
-        }
-        Enum r3 = (Enum) obj;
-        int iOrdinal = r3.ordinal();
-        if (((Enum) y8.on(iOrdinal, this.c)) == r3) {
-            return iOrdinal;
-        }
-        return -1;
     }
 }

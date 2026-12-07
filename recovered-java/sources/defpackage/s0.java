@@ -14,19 +14,72 @@ import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.LinkedHashSet;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class s0 extends sh2 {
-    public final /* synthetic */ byte h;
+public final class s0 extends jk2 {
+    public final /* synthetic */ byte ll;
 
     public /* synthetic */ s0(byte b) {
-        this.h = b;
+        this.ll = b;
     }
 
-    @Override // defpackage.sh2
-    public final Object c3(Intent intent, int i) {
-        byte b = this.h;
-        za0 za0Var = za0.c;
+    @Override // defpackage.jk2
+    public final r0 a1(Context context, Object obj) {
+        switch (this.ll) {
+            case 0:
+                ((String) obj).getClass();
+                return null;
+            case 1:
+                ((String[]) obj).getClass();
+                return null;
+            case 2:
+                ((String[]) obj).getClass();
+                return null;
+            case 3:
+            case 7:
+            case 8:
+            default:
+                return super.a1(context, obj);
+            case 4:
+                ((oh1) obj).getClass();
+                return null;
+            case 5:
+                String[] strArr = (String[]) obj;
+                strArr.getClass();
+                if (strArr.length == 0) {
+                    return new r0(jb0.c);
+                }
+                for (String str : strArr) {
+                    if (v41.g(context, str) != 0) {
+                        return null;
+                    }
+                }
+                int iG3 = x01.g3(strArr.length);
+                if (iG3 < 16) {
+                    iG3 = 16;
+                }
+                LinkedHashMap linkedHashMap = new LinkedHashMap(iG3);
+                for (String str2 : strArr) {
+                    linkedHashMap.put(str2, Boolean.TRUE);
+                }
+                return new r0(linkedHashMap);
+            case 6:
+                String str3 = (String) obj;
+                str3.getClass();
+                if (v41.g(context, str3) == 0) {
+                    return new r0(Boolean.TRUE);
+                }
+                return null;
+            case 9:
+                ((Uri) obj).getClass();
+                return null;
+        }
+    }
+
+    @Override // defpackage.jk2
+    public final Object d3(Intent intent, int i) {
+        byte b = this.ll;
+        ib0 ib0Var = ib0.c;
         z = false;
         boolean z = false;
         switch (b) {
@@ -51,7 +104,7 @@ public final class s0 extends sh2 {
                     intent = null;
                 }
                 if (intent == null) {
-                    return za0Var;
+                    return ib0Var;
                 }
                 LinkedHashSet linkedHashSet = new LinkedHashSet();
                 Uri data = intent.getData();
@@ -68,7 +121,7 @@ public final class s0 extends sh2 {
                         }
                     }
                 } else if (linkedHashSet.isEmpty()) {
-                    return za0Var;
+                    return ib0Var;
                 }
                 return new ArrayList(linkedHashSet);
             case 3:
@@ -84,7 +137,7 @@ public final class s0 extends sh2 {
                     intent = null;
                 }
                 if (intent == null) {
-                    return za0Var;
+                    return ib0Var;
                 }
                 LinkedHashSet linkedHashSet2 = new LinkedHashSet();
                 Uri data2 = intent.getData();
@@ -101,7 +154,7 @@ public final class s0 extends sh2 {
                         }
                     }
                 } else if (linkedHashSet2.isEmpty()) {
-                    return za0Var;
+                    return ib0Var;
                 }
                 return new ArrayList(linkedHashSet2);
             case 5:
@@ -113,10 +166,10 @@ public final class s0 extends sh2 {
                         for (int i4 : intArrayExtra) {
                             arrayList.add(Boolean.valueOf(i4 == 0));
                         }
-                        return f01.f3(ny.W(y8.go(stringArrayExtra), arrayList));
+                        return x01.i1(ty.Q(y8.to(stringArrayExtra), arrayList));
                     }
                 }
-                return ab0.c;
+                return jb0.c;
             case 6:
                 if (intent == null || i != -1) {
                     return Boolean.FALSE;
@@ -151,10 +204,10 @@ public final class s0 extends sh2 {
         }
     }
 
-    @Override // defpackage.sh2
-    public final Intent mm(Context context, Object obj) {
+    @Override // defpackage.jk2
+    public final Intent uu(Context context, Object obj) {
         Bundle bundleExtra;
-        switch (this.h) {
+        switch (this.ll) {
             case 0:
                 String str = (String) obj;
                 str.getClass();
@@ -178,26 +231,26 @@ public final class s0 extends sh2 {
                 type4.getClass();
                 return type4;
             case 4:
-                dg1 dg1Var = (dg1) obj;
-                dg1Var.getClass();
+                oh1 oh1Var = (oh1) obj;
+                oh1Var.getClass();
                 int i = Build.VERSION.SDK_INT;
                 if (i >= 33 || (i >= 30 && SdkExtensions.getExtensionVersion(30) >= 2)) {
                     Intent intent = new Intent("android.provider.action.PICK_IMAGES");
-                    intent.setType(oy.ss(dg1Var.a));
-                    int iMin = Math.min(3, dg1Var.b);
+                    intent.setType(km2.oo(oh1Var.a));
+                    int iMin = Math.min(3, oh1Var.b);
                     if (iMin <= 1 || iMin > MediaStore.getPickImagesMaxLimit()) {
-                        e40.qq("Max items must be greater than 1 and lesser than or equal to MediaStore.getPickImagesMaxLimit()");
+                        m40.qq("Max items must be greater than 1 and lesser than or equal to MediaStore.getPickImagesMaxLimit()");
                         return null;
                     }
                     intent.putExtra("android.provider.extra.PICK_IMAGES_MAX", iMin);
-                    dg1Var.c.getClass();
+                    oh1Var.c.getClass();
                     intent.putExtra("android.provider.extra.PICK_IMAGES_LAUNCH_TAB", 1);
                     intent.putExtra("android.provider.extra.PICK_IMAGES_IN_ORDER", false);
                     return intent;
                 }
                 if (context.getPackageManager().resolveActivity(new Intent("androidx.activity.result.contract.action.PICK_IMAGES"), 1114112) == null) {
                     Intent intent2 = new Intent("android.intent.action.OPEN_DOCUMENT");
-                    intent2.setType(oy.ss(dg1Var.a));
+                    intent2.setType(km2.oo(oh1Var.a));
                     intent2.putExtra("android.intent.extra.ALLOW_MULTIPLE", true);
                     if (intent2.getType() != null) {
                         return intent2;
@@ -208,20 +261,20 @@ public final class s0 extends sh2 {
                 }
                 ResolveInfo resolveInfoResolveActivity = context.getPackageManager().resolveActivity(new Intent("androidx.activity.result.contract.action.PICK_IMAGES"), 1114112);
                 if (resolveInfoResolveActivity == null) {
-                    e40.f("Required value was null.");
+                    m40.f("Required value was null.");
                     return null;
                 }
                 ActivityInfo activityInfo = resolveInfoResolveActivity.activityInfo;
                 Intent intent3 = new Intent("androidx.activity.result.contract.action.PICK_IMAGES");
                 intent3.setClassName(activityInfo.applicationInfo.packageName, activityInfo.name);
-                intent3.setType(oy.ss(dg1Var.a));
-                int iMin2 = Math.min(3, dg1Var.b);
+                intent3.setType(km2.oo(oh1Var.a));
+                int iMin2 = Math.min(3, oh1Var.b);
                 if (iMin2 <= 1) {
-                    e40.qq("Max items must be greater than 1");
+                    m40.qq("Max items must be greater than 1");
                     return null;
                 }
                 intent3.putExtra("androidx.activity.result.contract.extra.PICK_IMAGES_MAX", iMin2);
-                dg1Var.c.getClass();
+                oh1Var.c.getClass();
                 intent3.putExtra("androidx.activity.result.contract.extra.PICK_IMAGES_LAUNCH_TAB", 1);
                 intent3.putExtra("androidx.activity.result.contract.extra.PICK_IMAGES_IN_ORDER", false);
                 return intent3;
@@ -242,9 +295,9 @@ public final class s0 extends sh2 {
                 intent4.getClass();
                 return intent4;
             case 8:
-                eq0 eq0Var = (eq0) obj;
-                eq0Var.getClass();
-                Intent intentPutExtra3 = new Intent("androidx.activity.result.contract.action.INTENT_SENDER_REQUEST").putExtra("androidx.activity.result.contract.extra.INTENT_SENDER_REQUEST", eq0Var);
+                tq0 tq0Var = (tq0) obj;
+                tq0Var.getClass();
+                Intent intentPutExtra3 = new Intent("androidx.activity.result.contract.action.INTENT_SENDER_REQUEST").putExtra("androidx.activity.result.contract.extra.INTENT_SENDER_REQUEST", tq0Var);
                 intentPutExtra3.getClass();
                 return intentPutExtra3;
             case 9:
@@ -254,86 +307,33 @@ public final class s0 extends sh2 {
                 intentPutExtra4.getClass();
                 return intentPutExtra4;
             case 10:
-                nf1 nf1Var = (nf1) obj;
-                nf1Var.getClass();
-                Intent intentPutExtra5 = new Intent("android.intent.action.CREATE_DOCUMENT").addCategory("android.intent.category.OPENABLE").setType((String) nf1Var.c).putExtra("android.intent.extra.TITLE", (String) nf1Var.d);
+                yg1 yg1Var = (yg1) obj;
+                yg1Var.getClass();
+                Intent intentPutExtra5 = new Intent("android.intent.action.CREATE_DOCUMENT").addCategory("android.intent.category.OPENABLE").setType((String) yg1Var.c).putExtra("android.intent.extra.TITLE", (String) yg1Var.d);
                 intentPutExtra5.getClass();
                 return intentPutExtra5;
             case 11:
-                eq0 eq0Var2 = (eq0) obj;
+                tq0 tq0Var2 = (tq0) obj;
                 Intent intent5 = new Intent("androidx.activity.result.contract.action.INTENT_SENDER_REQUEST");
-                Intent intent6 = eq0Var2.d;
+                Intent intent6 = tq0Var2.d;
                 if (intent6 != null && (bundleExtra = intent6.getBundleExtra("androidx.activity.result.contract.extra.ACTIVITY_OPTIONS_BUNDLE")) != null) {
                     intent5.putExtra("androidx.activity.result.contract.extra.ACTIVITY_OPTIONS_BUNDLE", bundleExtra);
                     intent6.removeExtra("androidx.activity.result.contract.extra.ACTIVITY_OPTIONS_BUNDLE");
                     if (intent6.getBooleanExtra("androidx.fragment.extra.ACTIVITY_OPTIONS_BUNDLE", false)) {
-                        eq0Var2 = new eq0(eq0Var2.c, null, eq0Var2.e, eq0Var2.f);
+                        tq0Var2 = new tq0(tq0Var2.c, null, tq0Var2.e, tq0Var2.f);
                     }
                 }
-                intent5.putExtra("androidx.activity.result.contract.extra.INTENT_SENDER_REQUEST", eq0Var2);
-                if (wi0.a3(2)) {
+                intent5.putExtra("androidx.activity.result.contract.extra.INTENT_SENDER_REQUEST", tq0Var2);
+                if (hj0.a3(2)) {
                     intent5.toString();
                 }
                 return intent5;
             default:
-                nf1 nf1Var2 = (nf1) obj;
-                nf1Var2.getClass();
-                Intent intentPutExtra6 = new Intent("android.intent.action.CREATE_DOCUMENT").addCategory("android.intent.category.OPENABLE").setType((String) nf1Var2.d).putExtra("android.intent.extra.TITLE", (String) nf1Var2.c);
+                yg1 yg1Var2 = (yg1) obj;
+                yg1Var2.getClass();
+                Intent intentPutExtra6 = new Intent("android.intent.action.CREATE_DOCUMENT").addCategory("android.intent.category.OPENABLE").setType((String) yg1Var2.d).putExtra("android.intent.extra.TITLE", (String) yg1Var2.c);
                 intentPutExtra6.getClass();
                 return intentPutExtra6;
-        }
-    }
-
-    @Override // defpackage.sh2
-    public final r0 vv(Context context, Object obj) {
-        switch (this.h) {
-            case 0:
-                ((String) obj).getClass();
-                return null;
-            case 1:
-                ((String[]) obj).getClass();
-                return null;
-            case 2:
-                ((String[]) obj).getClass();
-                return null;
-            case 3:
-            case 7:
-            case 8:
-            default:
-                return super.vv(context, obj);
-            case 4:
-                ((dg1) obj).getClass();
-                return null;
-            case 5:
-                String[] strArr = (String[]) obj;
-                strArr.getClass();
-                if (strArr.length == 0) {
-                    return new r0(ab0.c);
-                }
-                for (String str : strArr) {
-                    if (r80.ii(context, str) != 0) {
-                        return null;
-                    }
-                }
-                int iE1 = f01.e1(strArr.length);
-                if (iE1 < 16) {
-                    iE1 = 16;
-                }
-                LinkedHashMap linkedHashMap = new LinkedHashMap(iE1);
-                for (String str2 : strArr) {
-                    linkedHashMap.put(str2, Boolean.TRUE);
-                }
-                return new r0(linkedHashMap);
-            case 6:
-                String str3 = (String) obj;
-                str3.getClass();
-                if (r80.ii(context, str3) == 0) {
-                    return new r0(Boolean.TRUE);
-                }
-                return null;
-            case 9:
-                ((Uri) obj).getClass();
-                return null;
         }
     }
 }

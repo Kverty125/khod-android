@@ -1,12 +1,37 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
-/* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class u32 extends rk0 implements jk0 {
-    public static final u32 jj = new u32(2, Integer.TYPE, "plus", "plus(I)I", 0);
+import android.app.Notification;
+import android.os.Build;
+import androidx.work.impl.foreground.SystemForegroundService;
 
-    @Override // defpackage.jk0
-    public final Object g(Object obj, Object obj2) {
-        return Integer.valueOf(((Number) obj2).intValue() + ((Number) obj).intValue());
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: loaded from: classes.dex */
+public final class u32 implements Runnable {
+    public final /* synthetic */ int c;
+    public final /* synthetic */ Notification d;
+    public final /* synthetic */ int e;
+    public final /* synthetic */ SystemForegroundService f;
+
+    public u32(SystemForegroundService systemForegroundService, int i, Notification notification, int i2) {
+        this.f = systemForegroundService;
+        this.c = i;
+        this.d = notification;
+        this.e = i2;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        int i = Build.VERSION.SDK_INT;
+        int i2 = this.e;
+        SystemForegroundService systemForegroundService = this.f;
+        Notification notification = this.d;
+        int i3 = this.c;
+        if (i >= 31) {
+            x32.a(systemForegroundService, i3, notification, i2);
+        } else if (i >= 29) {
+            w32.a(systemForegroundService, i3, notification, i2);
+        } else {
+            systemForegroundService.startForeground(i3, notification);
+        }
     }
 }

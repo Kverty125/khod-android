@@ -1,83 +1,86 @@
 package defpackage;
 
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.RectF;
-import android.view.View;
-import com.aero.khod.R;
-import com.chess.assistant.MainActivity;
-import java.util.ArrayList;
-import java.util.List;
+import android.content.ComponentName;
+import android.os.Handler;
+import android.os.Message;
+import android.util.Log;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class yx1 extends View {
-    public final float c;
-    public final RectF d;
-    public final Paint e;
-    public final int f;
-    public final ArrayList g;
+public final class yx1 implements Handler.Callback {
+    public final /* synthetic */ byte a;
+    public final /* synthetic */ Object b;
 
-    public yx1(MainActivity mainActivity, cy1 cy1Var) {
-        super(mainActivity);
-        float f = 6.0f * mainActivity.getResources().getDisplayMetrics().density;
-        this.c = f;
-        this.d = new RectF();
-        Paint paint = new Paint(1);
-        paint.setStyle(Paint.Style.STROKE);
-        paint.setStrokeWidth(f);
-        this.e = paint;
-        this.f = mainActivity.getColor(R.color.rb_line);
-        List listA3 = oy.a3(new nf1(Integer.valueOf(cy1Var.a), Integer.valueOf(R.color.rb_ok)), new nf1(Integer.valueOf(cy1Var.b), Integer.valueOf(R.color.rb_ac)), new nf1(Integer.valueOf(cy1Var.c), Integer.valueOf(R.color.rb_red)));
-        ArrayList arrayList = new ArrayList();
-        for (Object obj : listA3) {
-            if (((Number) ((nf1) obj).c).intValue() > 0) {
-                arrayList.add(obj);
-            }
-        }
-        ArrayList arrayList2 = new ArrayList(py.no(arrayList, 10));
-        int size = arrayList.size();
-        int i = 0;
-        while (i < size) {
-            Object obj2 = arrayList.get(i);
-            i++;
-            nf1 nf1Var = (nf1) obj2;
-            arrayList2.add(new nf1(Float.valueOf((((Number) nf1Var.c).intValue() / cy1Var.b()) * 360.0f), Integer.valueOf(mainActivity.getColor(((Number) nf1Var.d).intValue()))));
-        }
-        this.g = arrayList2;
-        setImportantForAccessibility(2);
+    public /* synthetic */ yx1(Object obj, byte b) {
+        this.a = b;
+        this.b = obj;
     }
 
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        canvas.getClass();
-        int i = this.f;
-        Paint paint = this.e;
-        paint.setColor(i);
-        RectF rectF = this.d;
-        canvas.drawOval(rectF, paint);
-        ArrayList arrayList = this.g;
-        int size = arrayList.size();
-        int i2 = 0;
-        float f = -90.0f;
-        while (i2 < size) {
-            int i3 = i2 + 1;
-            nf1 nf1Var = (nf1) arrayList.get(i2);
-            float fFloatValue = ((Number) nf1Var.c).floatValue();
-            int iIntValue = ((Number) nf1Var.d).intValue();
-            float fMin = arrayList.size() == 1 ? 0.0f : Math.min(4.0f, fFloatValue / 3.0f);
-            paint.setColor(iIntValue);
-            canvas.drawArc(rectF, (fMin / 2.0f) + f, fFloatValue - fMin, false, paint);
-            f += fFloatValue;
-            i2 = i3;
+    @Override // android.os.Handler.Callback
+    public final boolean handleMessage(Message message) {
+        switch (this.a) {
+            case 0:
+                if (message.what != 0) {
+                    return false;
+                }
+                a42 a42Var = (a42) this.b;
+                zx1 zx1Var = (zx1) message.obj;
+                synchronized (a42Var.c) {
+                    if (((zx1) a42Var.e) == zx1Var || ((zx1) a42Var.f) == zx1Var) {
+                        a42Var.d(zx1Var, 2);
+                    }
+                    break;
+                }
+                return true;
+            default:
+                int i = message.what;
+                if (i == 0) {
+                    qt2 qt2Var = (qt2) this.b;
+                    synchronized (qt2Var.a) {
+                        ft2 ft2Var = (ft2) message.obj;
+                        jt2 jt2Var = (jt2) qt2Var.a.get(ft2Var);
+                        if (jt2Var != null && jt2Var.a.isEmpty()) {
+                            if (jt2Var.c) {
+                                ft2 ft2Var2 = jt2Var.e;
+                                qt2 qt2Var2 = jt2Var.g;
+                                qt2Var2.c.removeMessages(1, ft2Var2);
+                                qt2Var2.d.u0(qt2Var2.b, jt2Var);
+                                jt2Var.c = false;
+                                jt2Var.b = (byte) 2;
+                            }
+                            qt2Var.a.remove(ft2Var);
+                        }
+                        break;
+                    }
+                    return true;
+                }
+                if (i != 1) {
+                    return false;
+                }
+                qt2 qt2Var3 = (qt2) this.b;
+                synchronized (qt2Var3.a) {
+                    ft2 ft2Var3 = (ft2) message.obj;
+                    jt2 jt2Var2 = (jt2) qt2Var3.a.get(ft2Var3);
+                    if (jt2Var2 != null && jt2Var2.b == 3) {
+                        String strValueOf = String.valueOf(ft2Var3);
+                        StringBuilder sb = new StringBuilder(strValueOf.length() + 47);
+                        sb.append("Timeout waiting for ServiceConnection callback ");
+                        sb.append(strValueOf);
+                        Log.e("GmsClientSupervisor", sb.toString(), new Exception());
+                        ComponentName componentName = jt2Var2.f;
+                        if (componentName == null) {
+                            ft2Var3.getClass();
+                            componentName = null;
+                        }
+                        if (componentName == null) {
+                            ft2Var3.getClass();
+                            componentName = new ComponentName("com.google.android.gms", "unknown");
+                        }
+                        jt2Var2.onServiceDisconnected(componentName);
+                    }
+                    break;
+                }
+                return true;
         }
-    }
-
-    @Override // android.view.View
-    public final void onSizeChanged(int i, int i2, int i3, int i4) {
-        float fMin = (Math.min(i, i2) / 2.0f) - this.c;
-        float f = i / 2.0f;
-        float f2 = i2 / 2.0f;
-        this.d.set(f - fMin, f2 - fMin, f + fMin, f2 + fMin);
     }
 }

@@ -1,21 +1,34 @@
 package defpackage;
 
-import android.os.SystemClock;
+import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class jl2 {
-    public static final f92 a;
+public final class jl2 {
+    public final b4 a;
+    public final zf0 b;
 
-    static {
-        il2 il2Var;
-        try {
-            SystemClock.elapsedRealtimeNanos();
-            il2Var = new il2((byte) 0);
-        } catch (Throwable unused) {
-            SystemClock.elapsedRealtime();
-            il2Var = new il2((byte) 1);
+    public /* synthetic */ jl2(b4 b4Var, zf0 zf0Var) {
+        this.a = b4Var;
+        this.b = zf0Var;
+    }
+
+    public final boolean equals(Object obj) {
+        if (obj == null || !(obj instanceof jl2)) {
+            return false;
         }
-        a = il2Var;
+        jl2 jl2Var = (jl2) obj;
+        return gn2.tt(this.a, jl2Var.a) && gn2.tt(this.b, jl2Var.b);
+    }
+
+    public final int hashCode() {
+        return Arrays.hashCode(new Object[]{this.a, this.b});
+    }
+
+    public final String toString() {
+        ak1 ak1Var = new ak1(this);
+        ak1Var.b(this.a, "key");
+        ak1Var.b(this.b, "feature");
+        return ak1Var.toString();
     }
 }

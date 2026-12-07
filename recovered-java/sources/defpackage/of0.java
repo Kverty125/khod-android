@@ -1,48 +1,37 @@
 package defpackage;
 
-import android.widget.FrameLayout;
-import android.widget.LinearLayout;
-import com.aero.khod.R;
-import com.chess.assistant.MainActivity;
-import java.util.Locale;
-import java.util.WeakHashMap;
+import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class of0 {
-    public static final WeakHashMap a = new WeakHashMap();
+public final class of0 {
+    public final String a;
+    public final int b;
+    public final Map c;
 
-    public static FrameLayout a(MainActivity mainActivity, s50 s50Var, String str, LinearLayout linearLayout) {
-        String string;
-        fn0 fn0Var = hg1.g;
-        fn0.on(mainActivity);
-        float f = mainActivity.getResources().getDisplayMetrics().density;
-        FrameLayout frameLayout = new FrameLayout(mainActivity);
-        int i = (int) (24.0f * f);
-        frameLayout.addView(new h9(mainActivity, (byte) 1), new FrameLayout.LayoutParams(i, i, 17));
-        int i2 = (int) (48.0f * f);
-        frameLayout.setMinimumWidth(i2);
-        frameLayout.setMinimumHeight(i2);
-        frameLayout.setClickable(true);
-        frameLayout.setFocusable(true);
-        String strName = s50Var.name();
-        Locale locale = Locale.US;
-        locale.getClass();
-        String lowerCase = strName.toLowerCase(locale);
-        lowerCase.getClass();
-        frameLayout.setTag("demo.".concat(lowerCase));
-        if (str == null) {
-            string = mainActivity.getString(R.string.demo_show);
-            string.getClass();
-        } else {
-            string = str;
+    public of0(String str, int i, Map map) {
+        str.getClass();
+        this.a = str;
+        this.b = i;
+        this.c = map;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        frameLayout.setContentDescription(string);
-        if (str != null) {
-            h72.a(frameLayout, str);
-            frameLayout.setOnLongClickListener(new dc0((byte) 1, frameLayout, str));
+        if (!(obj instanceof of0)) {
+            return false;
         }
-        frameLayout.setOnClickListener(new y7(linearLayout, s50Var, (byte) 2));
-        return frameLayout;
+        of0 of0Var = (of0) obj;
+        return yq0.a(this.a, of0Var.a) && this.b == of0Var.b && this.c.equals(of0Var.c);
+    }
+
+    public final int hashCode() {
+        return this.c.hashCode() + uj0.d(this.b, this.a.hashCode() * 31, 31);
+    }
+
+    public final String toString() {
+        return "Reading(fen=" + this.a + ", from=" + this.b + ", tones=" + this.c + ")";
     }
 }

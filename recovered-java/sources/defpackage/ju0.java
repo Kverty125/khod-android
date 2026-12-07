@@ -1,25 +1,20 @@
 package defpackage;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ju0 implements Parcelable {
-    public static final Parcelable.Creator<ju0> CREATOR = new n0((byte) 8);
-    public int c;
-    public int d;
-    public boolean e;
+public final class ju0 {
+    public bu0 a;
+    public fu0 b;
 
-    @Override // android.os.Parcelable
-    public final int describeContents() {
-        return 0;
-    }
-
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        parcel.writeInt(this.c);
-        parcel.writeInt(this.d);
-        parcel.writeInt(this.e ? 1 : 0);
+    public final void a(iu0 iu0Var, au0 au0Var) {
+        bu0 bu0VarA = au0Var.a();
+        bu0 bu0Var = this.a;
+        bu0Var.getClass();
+        if (bu0VarA.compareTo(bu0Var) < 0) {
+            bu0Var = bu0VarA;
+        }
+        this.a = bu0Var;
+        this.b.g(iu0Var, au0Var);
+        this.a = bu0VarA;
     }
 }

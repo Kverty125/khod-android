@@ -1,47 +1,11 @@
 package defpackage;
 
-import android.view.View;
-import android.view.Window;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class af2 extends rm1 {
-    public final Window e;
+public interface af2 {
+    void a();
 
-    public af2(Window window) {
-        this.e = window;
-    }
+    void b();
 
-    @Override // defpackage.rm1
-    public final void e2(boolean z) {
-        Window window = this.e;
-        if (!z) {
-            View decorView = window.getDecorView();
-            decorView.setSystemUiVisibility(decorView.getSystemUiVisibility() & (-17));
-        } else {
-            window.clearFlags(134217728);
-            window.addFlags(Integer.MIN_VALUE);
-            View decorView2 = window.getDecorView();
-            decorView2.setSystemUiVisibility(decorView2.getSystemUiVisibility() | 16);
-        }
-    }
-
-    @Override // defpackage.rm1
-    public final void e3(boolean z) {
-        Window window = this.e;
-        if (!z) {
-            View decorView = window.getDecorView();
-            decorView.setSystemUiVisibility(decorView.getSystemUiVisibility() & (-8193));
-        } else {
-            window.clearFlags(67108864);
-            window.addFlags(Integer.MIN_VALUE);
-            View decorView2 = window.getDecorView();
-            decorView2.setSystemUiVisibility(decorView2.getSystemUiVisibility() | 8192);
-        }
-    }
-
-    @Override // defpackage.rm1
-    public final boolean rr() {
-        return (this.e.getDecorView().getSystemUiVisibility() & 8192) != 0;
-    }
+    void c();
 }

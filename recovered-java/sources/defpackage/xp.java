@@ -1,73 +1,84 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import android.app.AlertDialog;
+import android.content.ContextWrapper;
+import android.content.Intent;
+import com.aero.khod.R;
+import com.chess.assistant.CaptureService;
+import com.chess.assistant.MainActivity;
+import com.chess.assistant.play.NativeGameActivity;
+import java.util.LinkedHashMap;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class xp {
-    public final String a;
-    public final String b;
-    public final String c;
-    public final Integer d;
-    public final String e;
-    public final y42 f;
-    public final String g;
-    public final boolean h;
-    public final String ii;
-    public final b42 jj;
+public final /* synthetic */ class xp implements gk0 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ boolean d;
+    public final /* synthetic */ Object e;
+    public final /* synthetic */ Object f;
 
-    public xp(String str, String str2, String str3, Integer num, String str4, y42 y42Var, String str5, boolean z, String str6, b42 b42Var) {
-        this.a = str;
-        this.b = str2;
-        this.c = str3;
-        this.d = num;
-        this.e = str4;
-        this.f = y42Var;
-        this.g = str5;
-        this.h = z;
-        this.ii = str6;
-        this.jj = b42Var;
+    public /* synthetic */ xp(MainActivity mainActivity, boolean z, String str) {
+        this.c = (byte) 1;
+        this.e = mainActivity;
+        this.d = z;
+        this.f = str;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // defpackage.gk0
+    public final Object a() {
+        byte b = this.c;
+        zb2 zb2Var = zb2.a;
+        Object obj = this.f;
+        Object obj2 = this.e;
+        boolean z = this.d;
+        switch (b) {
+            case 0:
+                ((CaptureService) obj2).vv.b(((lq) obj).b, z);
+                break;
+            case 1:
+                MainActivity mainActivity = (MainActivity) obj2;
+                String str = (String) obj;
+                LinkedHashMap linkedHashMap = MainActivity.J;
+                AlertDialog.Builder title = new AlertDialog.Builder(mainActivity).setTitle(R.string.billing_fail_title);
+                lg lgVar = lg.a;
+                break;
+            case 2:
+                LinkedHashMap linkedHashMap2 = MainActivity.J;
+                ((MainActivity) obj2).C0((el0) obj, z);
+                break;
+            default:
+                mi1 mi1Var = (mi1) obj2;
+                MainActivity mainActivity2 = mi1Var.a;
+                hr hrVar = (hr) obj;
+                if (z && !bb2.tt(mainActivity2)) {
+                    i41 i41Var = i41.a;
+                    i41.a(mainActivity2, "premium_entry_blocked", new yg1("feature", "track_mate"));
+                    String string = mainActivity2.getString(R.string.premium_feature_locked);
+                    string.getClass();
+                    qj2.e3(mainActivity2, string, "lock", "track_mate");
+                } else {
+                    Intent intentPutExtra = new Intent(mi1Var.b, (Class<?>) NativeGameActivity.class).putExtra("homeAction", "track");
+                    intentPutExtra.getClass();
+                    sq0 sq0Var = jr.a;
+                    intentPutExtra.putExtra("trackKey", jr.a(hrVar));
+                    mainActivity2.startActivity(intentPutExtra);
+                }
+                break;
         }
-        if (!(obj instanceof xp)) {
-            return false;
-        }
-        xp xpVar = (xp) obj;
-        return this.a.equals(xpVar.a) && jq0.b(this.b, xpVar.b) && this.c.equals(xpVar.c) && this.d.equals(xpVar.d) && jq0.b(this.e, xpVar.e) && jq0.b(this.f, xpVar.f) && this.g.equals(xpVar.g) && this.h == xpVar.h && this.ii.equals(xpVar.ii) && jq0.b(this.jj, xpVar.jj);
+        return zb2Var;
     }
 
-    public final int hashCode() {
-        int iHashCode = this.a.hashCode() * 31;
-        String str = this.b;
-        int iHashCode2 = (this.d.hashCode() + in0.f((iHashCode + (str == null ? 0 : str.hashCode())) * 31, 31, this.c)) * 31;
-        String str2 = this.e;
-        int iHashCode3 = (iHashCode2 + (str2 == null ? 0 : str2.hashCode())) * 31;
-        y42 y42Var = this.f;
-        int iF = in0.f(ow1.f(in0.f((iHashCode3 + (y42Var == null ? 0 : y42Var.hashCode())) * 31, 31, this.g), 31, this.h), 31, this.ii);
-        b42 b42Var = this.jj;
-        return iF + (b42Var != null ? b42Var.hashCode() : 0);
+    public /* synthetic */ xp(ContextWrapper contextWrapper, Object obj, boolean z, byte b) {
+        this.c = b;
+        this.e = contextWrapper;
+        this.f = obj;
+        this.d = z;
     }
 
-    public final String toString() {
-        StringBuilder sbSs = in0.ss("BandLine(text=", this.a, ", why=", this.b, ", key=");
-        sbSs.append(this.c);
-        sbSs.append(", icon=");
-        sbSs.append(this.d);
-        sbSs.append(", clue=");
-        sbSs.append(this.e);
-        sbSs.append(", vote=");
-        sbSs.append(this.f);
-        sbSs.append(", dismissId=");
-        sbSs.append(this.g);
-        sbSs.append(", urgent=");
-        sbSs.append(this.h);
-        sbSs.append(", kind=");
-        sbSs.append(this.ii);
-        sbSs.append(", teacher=");
-        sbSs.append(this.jj);
-        sbSs.append(")");
-        return sbSs.toString();
+    public /* synthetic */ xp(boolean z, mi1 mi1Var, hr hrVar) {
+        this.c = (byte) 3;
+        this.d = z;
+        this.e = mi1Var;
+        this.f = hrVar;
     }
 }

@@ -1,129 +1,123 @@
-.class public final synthetic Lpp0;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Landroid/view/View$OnLongClickListener;
+.class public final enum Lpp0;
+.super Ljava/lang/Enum;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# instance fields
-.field public final synthetic a:B
+# static fields
+.field public static final enum c:Lpp0;
 
-.field public final synthetic b:Landroid/widget/LinearLayout;
+.field public static final enum d:Lpp0;
 
-.field public final synthetic c:Ljava/lang/CharSequence;
+.field public static final synthetic e:[Lpp0;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroid/widget/LinearLayout;Ljava/lang/CharSequence;B)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 4
 
     .line 1
-    iput-byte p3, p0, Lpp0;->a:B
+    new-instance v0, Lpp0;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lpp0;->b:Landroid/widget/LinearLayout;
+    const-string v1, "ADDED"
 
     .line 4
     .line 5
-    iput-object p2, p0, Lpp0;->c:Ljava/lang/CharSequence;
+    const/4 v2, 0x0
 
     .line 6
-    .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 8
-    .line 9
-    .line 10
-    return-void
-.end method
-
-
-# virtual methods
-.method public final onLongClick(Landroid/view/View;)Z
-    .locals 2
-
-    .line 1
-    iget-byte p1, p0, Lpp0;->a:B
-
-    .line 2
-    .line 3
-    const/4 v0, 0x1
-
-    .line 4
-    iget-object v1, p0, Lpp0;->c:Ljava/lang/CharSequence;
-
-    .line 5
-    .line 6
-    iget-object p0, p0, Lpp0;->b:Landroid/widget/LinearLayout;
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 7
     .line 8
-    packed-switch p1, :pswitch_data_0
-
     .line 9
+    sput-object v0, Lpp0;->c:Lpp0;
+
     .line 10
     .line 11
-    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
+    new-instance v1, Lpp0;
 
     .line 12
     .line 13
-    .line 14
-    move-result p1
+    const-string v2, "ALREADY_HERE"
 
+    .line 14
     .line 15
-    sub-int/2addr p1, v0
+    const/4 v3, 0x1
 
     .line 16
-    invoke-virtual {p0, p1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 17
     .line 18
     .line 19
-    move-result-object p0
+    sput-object v1, Lpp0;->d:Lpp0;
 
     .line 20
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 21
+    filled-new-array {v0, v1}, [Lpp0;
+
     .line 22
     .line 23
-    invoke-static {p0, v1}, Ld41;->g0(Landroid/view/View;Ljava/lang/CharSequence;)V
-
     .line 24
-    .line 25
-    .line 26
-    return v0
+    move-result-object v0
 
+    .line 25
+    sput-object v0, Lpp0;->e:[Lpp0;
+
+    .line 26
     .line 27
-    :pswitch_0
-    invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    invoke-static {v0}, Lr40;->qq([Ljava/lang/Enum;)Lhd0;
 
     .line 28
     .line 29
     .line 30
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lpp0;
+    .locals 1
+
+    .line 1
+    const-class v0, Lpp0;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
     move-result-object p0
 
-    .line 31
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    .line 7
+    check-cast p0, Lpp0;
 
-    .line 32
-    .line 33
-    .line 34
-    invoke-static {p0, v1}, Ld41;->g0(Landroid/view/View;Ljava/lang/CharSequence;)V
+    .line 8
+    .line 9
+    return-object p0
+.end method
 
-    .line 35
-    .line 36
-    .line 37
-    return v0
+.method public static values()[Lpp0;
+    .locals 1
 
-    .line 38
-    nop
+    .line 1
+    sget-object v0, Lpp0;->e:[Lpp0;
 
-    .line 39
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lpp0;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

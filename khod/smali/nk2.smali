@@ -1,318 +1,185 @@
 .class public final Lnk2;
-.super Lgi2;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Lhk2;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
-.implements Ljava/util/ListIterator;
+.implements Landroid/os/IInterface;
 
 
 # instance fields
-.field public final d:I
+.field public final b:Lz42;
 
-.field public e:I
+.field public final synthetic c:Lpk2;
 
-.field public final f:Luk2;
+.field public final synthetic d:B
+
+.field public final e:Lbl2;
+
+.field public final synthetic f:Lpk2;
 
 
 # direct methods
-.method public constructor <init>(Luk2;I)V
-    .locals 2
+.method public constructor <init>(Lpk2;Lz42;B)V
+    .locals 1
 
     .line 1
-    invoke-virtual {p1}, Ljava/util/AbstractCollection;->size()I
+    iput-byte p3, p0, Lnk2;->d:B
 
     .line 2
     .line 3
+    const/4 v0, 0x0
+
     .line 4
-    move-result v0
+    packed-switch p3, :pswitch_data_0
 
     .line 5
-    const/4 v1, 0x1
-
     .line 6
-    invoke-direct {p0, v1}, Lgi2;-><init>(B)V
-
     .line 7
+    invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 8
     .line 9
-    if-ltz p2, :cond_0
-
     .line 10
+    iput-object p1, p0, Lnk2;->f:Lpk2;
+
     .line 11
-    if-gt p2, v0, :cond_0
-
     .line 12
-    .line 13
-    iput v0, p0, Lnk2;->d:I
+    invoke-direct {p0, p1, p2, v0}, Lnk2;-><init>(Lpk2;Lz42;C)V
 
+    .line 13
     .line 14
     .line 15
-    iput p2, p0, Lnk2;->e:I
+    new-instance p1, Lbl2;
 
     .line 16
     .line 17
-    iput-object p1, p0, Lnk2;->f:Luk2;
+    const-string p2, "OnRequestIntegrityTokenCallback"
 
     .line 18
     .line 19
-    return-void
+    invoke-direct {p1, p2}, Lbl2;-><init>(Ljava/lang/String;)V
 
     .line 20
-    :cond_0
-    const-string p0, "index"
-
     .line 21
     .line 22
-    invoke-static {p2, v0, p0}, Lrm1;->me(IILjava/lang/String;)Ljava/lang/String;
+    iput-object p1, p0, Lnk2;->e:Lbl2;
 
     .line 23
     .line 24
+    return-void
+
     .line 25
-    move-result-object p0
+    :pswitch_0
+    invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 26
-    invoke-static {p0}, Le40;->mm(Ljava/lang/String;)V
-
     .line 27
     .line 28
-    .line 29
-    const/4 p0, 0x0
+    iput-object p1, p0, Lnk2;->f:Lpk2;
 
+    .line 29
     .line 30
-    throw p0
+    invoke-direct {p0, p1, p2, v0}, Lnk2;-><init>(Lpk2;Lz42;C)V
+
+    .line 31
+    .line 32
+    .line 33
+    new-instance p1, Lbl2;
+
+    .line 34
+    .line 35
+    const-string p2, "OnWarmUpIntegrityTokenCallback"
+
+    .line 36
+    .line 37
+    invoke-direct {p1, p2}, Lbl2;-><init>(Ljava/lang/String;)V
+
+    .line 38
+    .line 39
+    .line 40
+    iput-object p1, p0, Lnk2;->e:Lbl2;
+
+    .line 41
+    .line 42
+    return-void
+
+    .line 43
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public constructor <init>(Lpk2;Lz42;C)V
+    .locals 0
+
+    .line 43
+    invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    iput-object p1, p0, Lnk2;->c:Lpk2;
+
+    const/4 p1, 0x0
+
+    .line 44
+    invoke-direct {p0, p1}, Lhk2;-><init>(B)V
+
+    .line 45
+    const-string p1, "com.google.android.play.core.integrity.protocol.IExpressIntegrityServiceCallback"
+
+    invoke-virtual {p0, p0, p1}, Landroid/os/Binder;->attachInterface(Landroid/os/IInterface;Ljava/lang/String;)V
+
+    .line 46
+    iput-object p2, p0, Lnk2;->b:Lz42;
+
+    return-void
 .end method
 
 
 # virtual methods
-.method public final a(I)Ljava/lang/Object;
+.method public final h(Landroid/os/Bundle;)V
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lnk2;->f:Luk2;
+    iget-object p1, p0, Lnk2;->c:Lpk2;
 
     .line 2
     .line 3
-    invoke-interface {p0, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    iget-object p1, p1, Lpk2;->e:Lvj2;
 
     .line 4
     .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    return-object p0
-.end method
-
-.method public final add(Ljava/lang/Object;)V
-    .locals 0
-
-    .line 1
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    .line 2
-    .line 3
-    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    throw p0
-.end method
-
-.method public final hasNext()Z
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lnk2;->e:I
-
-    .line 2
-    .line 3
-    iget p0, p0, Lnk2;->d:I
-
-    .line 4
-    .line 5
-    if-ge v0, p0, :cond_0
+    iget-object p0, p0, Lnk2;->b:Lz42;
 
     .line 6
     .line 7
-    const/4 p0, 0x1
-
-    .line 8
-    return p0
-
-    .line 9
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 10
-    return p0
-.end method
-
-.method public final hasPrevious()Z
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lnk2;->e:I
-
-    .line 2
-    .line 3
-    if-lez p0, :cond_0
-
-    .line 4
-    .line 5
-    const/4 p0, 0x1
-
-    .line 6
-    return p0
-
-    .line 7
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 8
-    return p0
-.end method
-
-.method public final next()Ljava/lang/Object;
-    .locals 2
-
-    .line 1
-    invoke-virtual {p0}, Lnk2;->hasNext()Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
-
-    .line 5
-    if-eqz v0, :cond_0
-
-    .line 6
-    .line 7
-    iget v0, p0, Lnk2;->e:I
+    invoke-virtual {p1, p0}, Lvj2;->c(Lz42;)V
 
     .line 8
     .line 9
-    add-int/lit8 v1, v0, 0x1
-
     .line 10
-    .line 11
-    iput v1, p0, Lnk2;->e:I
-
-    .line 12
-    .line 13
-    invoke-virtual {p0, v0}, Lnk2;->a(I)Ljava/lang/Object;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object p0
-
-    .line 17
-    return-object p0
-
-    .line 18
-    :cond_0
-    invoke-static {}, Le40;->kk()V
-
-    .line 19
-    .line 20
-    .line 21
-    const/4 p0, 0x0
-
-    .line 22
-    return-object p0
+    return-void
 .end method
 
-.method public final nextIndex()I
+.method public final ii(Landroid/os/Bundle;)V
     .locals 0
 
     .line 1
-    iget p0, p0, Lnk2;->e:I
+    iget-object p1, p0, Lnk2;->c:Lpk2;
 
     .line 2
     .line 3
-    return p0
-.end method
+    iget-object p1, p1, Lpk2;->e:Lvj2;
 
-.method public final previous()Ljava/lang/Object;
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0}, Lnk2;->hasPrevious()Z
-
-    .line 2
-    .line 3
     .line 4
-    move-result v0
-
     .line 5
-    if-eqz v0, :cond_0
+    iget-object p0, p0, Lnk2;->b:Lz42;
 
     .line 6
     .line 7
-    iget v0, p0, Lnk2;->e:I
+    invoke-virtual {p1, p0}, Lvj2;->c(Lz42;)V
 
     .line 8
     .line 9
-    add-int/lit8 v0, v0, -0x1
-
     .line 10
-    .line 11
-    iput v0, p0, Lnk2;->e:I
-
-    .line 12
-    .line 13
-    invoke-virtual {p0, v0}, Lnk2;->a(I)Ljava/lang/Object;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object p0
-
-    .line 17
-    return-object p0
-
-    .line 18
-    :cond_0
-    invoke-static {}, Le40;->kk()V
-
-    .line 19
-    .line 20
-    .line 21
-    const/4 p0, 0x0
-
-    .line 22
-    return-object p0
-.end method
-
-.method public final previousIndex()I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lnk2;->e:I
-
-    .line 2
-    .line 3
-    add-int/lit8 p0, p0, -0x1
-
-    .line 4
-    .line 5
-    return p0
-.end method
-
-.method public final set(Ljava/lang/Object;)V
-    .locals 0
-
-    .line 1
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    .line 2
-    .line 3
-    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    throw p0
+    return-void
 .end method

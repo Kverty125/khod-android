@@ -1,22 +1,25 @@
 package defpackage;
 
-import java.util.concurrent.ScheduledFuture;
+import java.util.concurrent.Executor;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class x60 implements y60 {
-    public final ScheduledFuture c;
+public final class x60 implements Executor {
+    public final x40 c;
 
-    public x60(ScheduledFuture scheduledFuture) {
-        this.c = scheduledFuture;
+    public x60(x40 x40Var) {
+        this.c = x40Var;
     }
 
-    @Override // defpackage.y60
-    public final void a() {
-        this.c.cancel(false);
+    @Override // java.util.concurrent.Executor
+    public final void execute(Runnable runnable) {
+        x40 x40Var = this.c;
+        x40Var.getClass();
+        x40Var.mm(gb0.c, runnable);
     }
 
     public final String toString() {
-        return "DisposableFutureHandle[" + this.c + ']';
+        this.c.getClass();
+        return "Dispatchers.IO";
     }
 }

@@ -1,6 +1,6 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class xa {
     public final String a;
@@ -32,7 +32,7 @@ public final class xa {
         if (str.equals("confirmation_timeout")) {
             return true;
         }
-        return str.equals("gesture_rejected") && !ny.is(ya.g, this.d);
+        return str.equals("gesture_rejected") && !ty.so(ya.g, this.d);
     }
 
     public final boolean equals(Object obj) {
@@ -43,11 +43,11 @@ public final class xa {
             return false;
         }
         xa xaVar = (xa) obj;
-        return this.a.equals(xaVar.a) && this.b.equals(xaVar.b) && this.c == xaVar.c && jq0.b(this.d, xaVar.d) && jq0.b(this.e, xaVar.e) && jq0.b(this.f, xaVar.f) && jq0.b(this.g, xaVar.g) && this.h == xaVar.h && jq0.b(this.ii, xaVar.ii) && jq0.b(this.jj, xaVar.jj);
+        return this.a.equals(xaVar.a) && this.b.equals(xaVar.b) && this.c == xaVar.c && yq0.a(this.d, xaVar.d) && yq0.a(this.e, xaVar.e) && yq0.a(this.f, xaVar.f) && yq0.a(this.g, xaVar.g) && this.h == xaVar.h && yq0.a(this.ii, xaVar.ii) && yq0.a(this.jj, xaVar.jj);
     }
 
     public final int hashCode() {
-        int iH = in0.h(this.c, in0.f(this.a.hashCode() * 31, 31, this.b), 31);
+        int iH = uj0.h(this.c, uj0.f(this.a.hashCode() * 31, 31, this.b), 31);
         String str = this.d;
         int iHashCode = (iH + (str == null ? 0 : str.hashCode())) * 31;
         String str2 = this.e;
@@ -55,7 +55,7 @@ public final class xa {
         Integer num = this.f;
         int iHashCode3 = (iHashCode2 + (num == null ? 0 : num.hashCode())) * 31;
         Integer num2 = this.g;
-        int iD = in0.d(this.h, (iHashCode3 + (num2 == null ? 0 : num2.hashCode())) * 31, 31);
+        int iD = uj0.d(this.h, (iHashCode3 + (num2 == null ? 0 : num2.hashCode())) * 31, 31);
         Long l = this.ii;
         int iHashCode4 = (iD + (l == null ? 0 : l.hashCode())) * 31;
         Integer num3 = this.jj;
@@ -63,7 +63,7 @@ public final class xa {
     }
 
     public final String toString() {
-        StringBuilder sbSs = in0.ss("Result(id=", this.a, ", outcome=", this.b, ", elapsedMs=");
+        StringBuilder sbSs = uj0.ss("Result(id=", this.a, ", outcome=", this.b, ", elapsedMs=");
         sbSs.append(this.c);
         sbSs.append(", reason=");
         sbSs.append(this.d);

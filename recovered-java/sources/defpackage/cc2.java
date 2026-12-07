@@ -1,68 +1,94 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
-/* JADX INFO: loaded from: classes.dex */
-public final class cc2 {
-    public int a;
-    public int b;
-    public int c;
-    public int d;
-    public int e;
+import android.os.Build;
+import android.text.Spannable;
+import android.text.SpannableString;
+import java.util.stream.IntStream;
 
-    public final boolean a() {
-        int i;
-        int i2;
-        int i3;
-        int i4 = this.a;
-        int i5 = 2;
-        if ((i4 & 7) != 0) {
-            int i6 = this.d;
-            int i7 = this.b;
-            if (i6 > i7) {
-                i3 = 1;
-            } else {
-                i3 = i6 == i7 ? 2 : 4;
-            }
-            if ((i3 & i4) == 0) {
-                return false;
-            }
-        }
-        if ((i4 & 112) != 0) {
-            int i8 = this.d;
-            int i9 = this.c;
-            if (i8 > i9) {
-                i2 = 1;
-            } else {
-                i2 = i8 == i9 ? 2 : 4;
-            }
-            if (((i2 << 4) & i4) == 0) {
-                return false;
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: loaded from: classes.dex */
+public final class cc2 implements Spannable {
+    public boolean c = false;
+    public Spannable d;
+
+    public cc2(Spannable spannable) {
+        this.d = spannable;
+    }
+
+    public final void a() {
+        Spannable spannable = this.d;
+        if (!this.c) {
+            if ((Build.VERSION.SDK_INT < 28 ? new gt1() : new bc2()).d(spannable)) {
+                this.d = new SpannableString(spannable);
             }
         }
-        if ((i4 & 1792) != 0) {
-            int i10 = this.e;
-            int i11 = this.b;
-            if (i10 > i11) {
-                i = 1;
-            } else {
-                i = i10 == i11 ? 2 : 4;
-            }
-            if (((i << 8) & i4) == 0) {
-                return false;
-            }
-        }
-        if ((i4 & 28672) != 0) {
-            int i12 = this.e;
-            int i13 = this.c;
-            if (i12 > i13) {
-                i5 = 1;
-            } else if (i12 != i13) {
-                i5 = 4;
-            }
-            if ((i4 & (i5 << 12)) == 0) {
-                return false;
-            }
-        }
-        return true;
+        this.c = true;
+    }
+
+    @Override // java.lang.CharSequence
+    public final char charAt(int i) {
+        return this.d.charAt(i);
+    }
+
+    @Override // java.lang.CharSequence
+    public final IntStream chars() {
+        return this.d.chars();
+    }
+
+    @Override // java.lang.CharSequence
+    public final IntStream codePoints() {
+        return this.d.codePoints();
+    }
+
+    @Override // android.text.Spanned
+    public final int getSpanEnd(Object obj) {
+        return this.d.getSpanEnd(obj);
+    }
+
+    @Override // android.text.Spanned
+    public final int getSpanFlags(Object obj) {
+        return this.d.getSpanFlags(obj);
+    }
+
+    @Override // android.text.Spanned
+    public final int getSpanStart(Object obj) {
+        return this.d.getSpanStart(obj);
+    }
+
+    @Override // android.text.Spanned
+    public final Object[] getSpans(int i, int i2, Class cls) {
+        return this.d.getSpans(i, i2, cls);
+    }
+
+    @Override // java.lang.CharSequence
+    public final int length() {
+        return this.d.length();
+    }
+
+    @Override // android.text.Spanned
+    public final int nextSpanTransition(int i, int i2, Class cls) {
+        return this.d.nextSpanTransition(i, i2, cls);
+    }
+
+    @Override // android.text.Spannable
+    public final void removeSpan(Object obj) {
+        a();
+        this.d.removeSpan(obj);
+    }
+
+    @Override // android.text.Spannable
+    public final void setSpan(Object obj, int i, int i2, int i3) {
+        a();
+        this.d.setSpan(obj, i, i2, i3);
+    }
+
+    @Override // java.lang.CharSequence
+    public final CharSequence subSequence(int i, int i2) {
+        return this.d.subSequence(i, i2);
+    }
+
+    @Override // java.lang.CharSequence
+    public final String toString() {
+        return this.d.toString();
     }
 }

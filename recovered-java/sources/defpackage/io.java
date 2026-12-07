@@ -1,472 +1,403 @@
 package defpackage;
 
-import android.app.Activity;
-import android.graphics.Rect;
-import android.graphics.drawable.ColorDrawable;
+import android.content.SharedPreferences;
+import android.graphics.drawable.Drawable;
 import android.graphics.drawable.GradientDrawable;
+import android.os.Build;
+import android.provider.Settings;
+import android.text.SpannableStringBuilder;
+import android.text.style.ImageSpan;
+import android.util.DisplayMetrics;
+import android.util.Log;
 import android.view.View;
-import android.widget.FrameLayout;
+import android.view.WindowManager;
+import android.widget.Button;
 import android.widget.LinearLayout;
+import android.widget.ScrollView;
 import android.widget.TextView;
 import com.aero.khod.R;
 import com.chess.assistant.CaptureService;
-import java.io.Serializable;
 import java.util.ArrayList;
-import java.util.Iterator;
+import java.util.Collection;
 import java.util.List;
-import java.util.concurrent.ConcurrentHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class io implements uj0 {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ Object d;
-    public final /* synthetic */ Object e;
-    public final /* synthetic */ Object f;
-    public final /* synthetic */ Serializable g;
-    public final /* synthetic */ Object h;
-    public final /* synthetic */ Object ii;
-    public final /* synthetic */ Object jj;
+public final /* synthetic */ class io implements Runnable {
+    public final /* synthetic */ CaptureService c;
+    public final /* synthetic */ String d;
+    public final /* synthetic */ List e;
+    public final /* synthetic */ String f;
+    public final /* synthetic */ fq g;
+    public final /* synthetic */ String h;
+    public final /* synthetic */ Collection ii;
+    public final /* synthetic */ rk0 jj;
 
-    public /* synthetic */ io(uj0 uj0Var, Activity activity, LinearLayout linearLayout, mo1 mo1Var, uj0 uj0Var2, fk0 fk0Var, mo1 mo1Var2) {
-        this.c = (byte) 5;
-        this.d = uj0Var;
-        this.e = activity;
-        this.f = linearLayout;
-        this.g = mo1Var;
-        this.h = uj0Var2;
-        this.jj = fk0Var;
-        this.ii = mo1Var2;
-    }
-
-    /* JADX WARN: Code duplicated, block: B:127:0x0696 A[PHI: r3
-      0x0696: PHI (r3v2 boolean) = (r3v1 boolean), (r3v3 boolean) binds: [B:126:0x0694, B:123:0x0674] A[DONT_GENERATE, DONT_INLINE]] */
-    /* JADX WARN: Code duplicated, block: B:128:0x0698  */
-    /* JADX WARN: Code duplicated, block: B:53:0x0244 A[PHI: r43
-      0x0244: PHI (r43v7 java.lang.String) = 
-      (r43v2 java.lang.String)
-      (r43v3 java.lang.String)
-      (r43v4 java.lang.String)
-      (r43v5 java.lang.String)
-      (r43v8 java.lang.String)
-     binds: [B:52:0x0242, B:49:0x0234, B:46:0x0226, B:43:0x0218, B:41:0x020d] A[DONT_GENERATE, DONT_INLINE]] */
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r2v19, types: [android.view.View] */
-    /* JADX WARN: Type inference failed for: r2v38, types: [android.view.ViewGroup] */
-    /* JADX WARN: Type inference failed for: r2v49 */
-    /* JADX WARN: Type inference failed for: r2v50 */
-    /* JADX WARN: Type inference failed for: r35v0 */
-    /* JADX WARN: Type inference failed for: r41v0 */
-    /* JADX WARN: Type inference failed for: r4v35, types: [android.view.View, android.view.ViewGroup, android.widget.LinearLayout] */
-    /* JADX WARN: Type inference failed for: r8v10, types: [android.view.ViewGroup] */
-    /* JADX WARN: Type inference failed for: r8v19 */
-    /* JADX WARN: Type inference failed for: r8v27 */
-    /* JADX WARN: Type inference failed for: r8v28 */
-    /* JADX WARN: Type inference failed for: r8v8, types: [android.view.ViewGroup, android.widget.LinearLayout] */
-    /* JADX WARN: Type inference failed for: r8v9, types: [android.view.ViewGroup] */
-    @Override // defpackage.uj0
-    public final Object a() {
-        boolean z;
-        boolean z2;
-        int i;
-        int i2;
-        String str;
-        int i3;
-        Integer num;
-        String strNn;
-        int i4;
-        int i5;
-        int i6;
-        Integer num2;
-        GradientDrawable gradientDrawable;
-        Integer num3;
-        byte b = this.c;
-        Object obj = this.ii;
-        Object obj2 = this.jj;
-        Object obj3 = this.h;
-        Serializable serializable = this.g;
-        Object obj4 = this.f;
-        Object obj5 = this.e;
-        Object obj6 = this.d;
-        switch (b) {
-            case 0:
-                z = true;
-                if (CaptureService.y1((CaptureService) obj6, (String) obj5, (String) obj4, (String) serializable, (String) obj3, (Rect) obj, (String) obj2, false) == null) {
-                    z2 = z;
-                } else {
-                    z2 = false;
-                }
-                return Boolean.valueOf(z2);
-            case 1:
-                z = true;
-                if (CaptureService.y1((CaptureService) obj6, (String) obj5, (String) obj4, (String) serializable, (String) obj3, (Rect) obj, (String) obj2, true) == null) {
-                    z2 = z;
-                } else {
-                    z2 = false;
-                }
-                return Boolean.valueOf(z2);
-            case 2:
-                return CaptureService.y1((CaptureService) obj6, (String) obj5, (String) obj4, (String) serializable, (String) obj3, (Rect) obj, (String) obj2, true);
-            case 3:
-                return CaptureService.y1((CaptureService) obj6, (String) obj5, (String) obj4, (String) serializable, (String) obj3, (Rect) obj, (String) obj2, true);
-            case 4:
-                return CaptureService.y1((CaptureService) obj6, (String) obj5, (String) obj4, (String) serializable, (String) obj3, (Rect) obj, (String) obj2, false);
-            default:
-                final Activity activity = (Activity) obj5;
-                ?? r8 = (LinearLayout) obj4;
-                mo1 mo1Var = (mo1) serializable;
-                uj0 uj0Var = (uj0) obj3;
-                fk0 fk0Var = (fk0) obj2;
-                mo1 mo1Var2 = (mo1) obj;
-                Integer num4 = 2;
-                Boolean bool = (Boolean) ((uj0) obj6).a();
-                boolean zBooleanValue = bool.booleanValue();
-                List list = hj.a;
-                String str2 = hj.a(activity, bool).a;
-                r8.removeAllViews();
-                String string = activity.getString(R.string.engine_pick_hint);
-                string.getClass();
-                TextView textViewZ = uq1.Z(activity, string, 13.0f, 500, R.color.rb_sub);
-                LinearLayout.LayoutParams layoutParamsJ1 = uq1.j1(activity, 0, 0, 0, 14);
-                Integer num5 = 4;
-                int i7 = 14;
-                layoutParamsJ1.setMarginStart(uq1.zz(activity, num5));
-                Integer num6 = 6;
-                layoutParamsJ1.bottomMargin = uq1.zz(activity, num6);
-                r8.addView(textViewZ, layoutParamsJ1);
-                Iterator it = oy.a3(Boolean.FALSE, Boolean.TRUE).iterator();
-                while (it.hasNext()) {
-                    boolean zBooleanValue2 = ((Boolean) it.next()).booleanValue();
-                    List list2 = hj.a;
-                    ArrayList arrayList = new ArrayList();
-                    for (Object obj7 : list2) {
-                        Iterator it2 = it;
-                        mo1 mo1Var3 = mo1Var2;
-                        if (((dj) obj7).c == zBooleanValue2) {
-                            arrayList.add(obj7);
-                        }
-                        it = it2;
-                        mo1Var2 = mo1Var3;
-                    }
-                    it = it;
-                    mo1 mo1Var4 = mo1Var2;
-                    if (arrayList.isEmpty()) {
-                        mo1Var2 = mo1Var4;
-                    } else {
-                        LinearLayout linearLayout = new LinearLayout(activity);
-                        linearLayout.setOrientation(0);
-                        linearLayout.setGravity(16);
-                        String string2 = activity.getString(zBooleanValue2 ? R.string.engine_premium : R.string.engine_free);
-                        string2.getClass();
-                        fk0 fk0Var2 = fk0Var;
-                        linearLayout.addView(uq1.Z(activity, string2, 13.0f, 700, R.color.rb_sub));
-                        if (zBooleanValue2 && !zBooleanValue) {
-                            linearLayout.addView(uq1.h(activity, "PRO"));
-                        }
-                        if (zBooleanValue2) {
-                            String string3 = activity.getString(R.string.engine_premium_hint, activity.getString(R.string.native_machines));
-                            string3.getClass();
-                            i = 10;
-                            FrameLayout frameLayoutG2 = uq1.g2(activity, activity.getString(R.string.engine_premium), new w(string3, (byte) 26));
-                            LinearLayout.LayoutParams layoutParams = new LinearLayout.LayoutParams(uq1.zz(activity, 32), uq1.zz(activity, 32));
-                            layoutParams.setMarginStart(uq1.zz(activity, num4));
-                            linearLayout.addView(frameLayoutG2, layoutParams);
-                            i2 = 10;
-                        } else {
-                            i = 10;
-                            i2 = 16;
-                        }
-                        int i8 = 12;
-                        LinearLayout.LayoutParams layoutParamsJ2 = uq1.j1(activity, i2, 0, 0, 12);
-                        layoutParamsJ2.setMarginStart(uq1.zz(activity, num5));
-                        layoutParamsJ2.bottomMargin = uq1.zz(activity, Integer.valueOf(zBooleanValue2 ? 2 : 8));
-                        r8.addView(linearLayout, layoutParamsJ2);
-                        LinearLayout linearLayoutI2 = uq1.i2(activity);
-                        linearLayoutI2.setElevation(0.0f);
-                        linearLayoutI2.setBackground(uq1.D(activity, activity.getColor(R.color.rb_soft), 20));
-                        int size = arrayList.size();
-                        int i9 = 0;
-                        ?? r2 = linearLayoutI2;
-                        r8 = r8;
-                        while (i9 < size) {
-                            int i10 = i9 + 1;
-                            dj djVar = (dj) arrayList.get(i9);
-                            int i11 = i8;
-                            Integer numValueOf = Integer.valueOf(i7);
-                            ArrayList arrayList2 = arrayList;
-                            Integer numValueOf2 = Integer.valueOf(i11);
-                            int i12 = size;
-                            Integer numValueOf3 = Integer.valueOf(i);
-                            Integer num7 = num5;
-                            ?? r35 = r8;
-                            List list3 = hj.a;
-                            boolean zH = hj.h(activity, djVar);
-                            List list4 = djVar.e;
-                            String str3 = djVar.b;
-                            mo1 mo1Var5 = mo1Var;
-                            boolean z3 = !djVar.c || zBooleanValue;
-                            ConcurrentHashMap concurrentHashMap = pb0.a;
-                            String str4 = djVar.a;
-                            uj0 uj0Var2 = uj0Var;
-                            ob0 ob0Var = (ob0) pb0.a.get(str4);
-                            ?? r41 = r2;
-                            boolean z4 = ob0Var instanceof mb0;
-                            boolean zEquals = str4.equals(str2);
-                            switch (str4.hashCode()) {
-                                case -925653564:
-                                    str = str2;
-                                    if (str4.equals("rodent")) {
-                                        i3 = R.string.engine_desc_rodent;
-                                    } else {
-                                        i3 = R.string.engine_desc_premium;
-                                    }
-                                    break;
-                                case 3343788:
-                                    str = str2;
-                                    if (str4.equals("maia")) {
-                                        i3 = R.string.engine_desc_maia;
-                                    } else {
-                                        i3 = R.string.engine_desc_premium;
-                                    }
-                                    break;
-                                case 1244262497:
-                                    str = str2;
-                                    if (str4.equals("patricia")) {
-                                        i3 = R.string.engine_desc_patricia;
-                                    } else {
-                                        i3 = R.string.engine_desc_premium;
-                                    }
-                                    break;
-                                case 1268609646:
-                                    str = str2;
-                                    if (str4.equals("stockfish")) {
-                                        i3 = R.string.engine_desc_stockfish;
-                                    } else {
-                                        i3 = R.string.engine_desc_premium;
-                                    }
-                                    break;
-                                default:
-                                    str = str2;
-                                    i3 = R.string.engine_desc_premium;
-                                    break;
-                            }
-                            String string4 = activity.getString(i3);
-                            string4.getClass();
-                            Integer num8 = num4;
-                            if (z4) {
-                                strNn = activity.getString(R.string.engine_download_failed);
-                                num = numValueOf3;
-                            } else {
-                                int i13 = djVar.h;
-                                num = numValueOf3;
-                                strNn = i13 > 0 ? in0.nn("≈ ", i13) : null;
-                            }
-                            ?? linearLayout2 = new LinearLayout(activity);
-                            final dj djVar2 = djVar;
-                            linearLayout2.setOrientation(0);
-                            linearLayout2.setGravity(16);
-                            linearLayout2.setMinimumHeight(uq1.zz(activity, 64));
-                            linearLayout2.setPadding(uq1.zz(activity, 18), uq1.zz(activity, numValueOf2), uq1.zz(activity, numValueOf), uq1.zz(activity, numValueOf2));
-                            linearLayout2.setBackground(uq1.t(activity, new ColorDrawable(0), 0));
-                            linearLayout2.setClickable(true);
-                            linearLayout2.setFocusable(true);
-                            linearLayout2.setSelected(zEquals);
-                            linearLayout2.setTag("engine.".concat(str4));
-                            linearLayout2.setContentDescription((zEquals ? activity.getString(R.string.engine_chosen, str3) : str3) + (strNn != null ? ". ".concat(strNn) : ""));
-                            linearLayout2.setOnLongClickListener(new dc0((byte) 0, linearLayout2, string4));
-                            LinearLayout linearLayout3 = new LinearLayout(activity);
-                            linearLayout3.setOrientation(1);
-                            if (zEquals) {
-                                i4 = 800;
-                                i5 = R.color.rb_ac_ink;
-                            } else {
-                                i4 = 600;
-                                i5 = R.color.rb_ink;
-                            }
-                            linearLayout3.addView(uq1.Z(activity, str3, 15.0f, i4, i5));
-                            if (strNn != null) {
-                                i6 = 0;
-                                linearLayout3.addView(uq1.Z(activity, strNn, 13.0f, 500, z4 ? R.color.rb_warm : R.color.rb_sub), uq1.j1(activity, 3, 0, 0, i11));
-                            } else {
-                                i6 = 0;
-                            }
-                            linearLayout2.addView(linearLayout3, new LinearLayout.LayoutParams(i6, -2, 1.0f));
-                            FrameLayout frameLayoutG3 = uq1.g2(activity, str3, new w(string4, (byte) 26));
-                            LinearLayout.LayoutParams layoutParams2 = new LinearLayout.LayoutParams(uq1.zz(activity, 32), uq1.zz(activity, 32));
-                            layoutParams2.setMarginStart(uq1.zz(activity, num6));
-                            linearLayout2.addView(frameLayoutG3, layoutParams2);
-                            if (ob0Var instanceof nb0) {
-                                nb0 nb0Var = (nb0) ob0Var;
-                                long j = nb0Var.b;
-                                String string5 = activity.getString(R.string.engine_downloading, Integer.valueOf(j <= 0 ? 0 : lr.ll((int) ((nb0Var.a * 100) / j), 0, 100)));
-                                string5.getClass();
-                                LinearLayout linearLayoutE2 = gy1.e2(activity, null, string5, R.color.rb_card, R.color.rb_ac_ink);
-                                linearLayoutE2.setContentDescription(activity.getString(R.string.engine_cd_cancel, str3));
-                                linearLayoutE2.setBackground(uq1.t(activity, uq1.D(activity, activity.getColor(R.color.rb_card), 99), 99));
-                                final byte b2 = 0;
-                                linearLayoutE2.setOnClickListener(new View.OnClickListener() { // from class: ec0
-                                    @Override // android.view.View.OnClickListener
-                                    public final void onClick(View view) {
-                                        byte b3 = b2;
-                                        dj djVar3 = djVar2;
-                                        Activity activity2 = activity;
-                                        switch (b3) {
-                                            case 0:
-                                                ConcurrentHashMap concurrentHashMap2 = pb0.a;
-                                                pb0.a(activity2, djVar3.a);
-                                                break;
-                                            default:
-                                                pb0.f(activity2, djVar3, false);
-                                                break;
-                                        }
-                                    }
-                                });
-                                LinearLayout.LayoutParams layoutParams3 = new LinearLayout.LayoutParams(-2, -2);
-                                layoutParams3.setMarginStart(uq1.zz(activity, num));
-                                linearLayout2.addView(linearLayoutE2, layoutParams3);
-                            } else {
-                                Integer num9 = num;
-                                long j2 = 0;
-                                if (z3) {
-                                    if (zH) {
-                                        if (list4.isEmpty()) {
-                                            djVar2 = djVar2;
-                                            num2 = num6;
-                                            uj0Var = uj0Var2;
-                                        } else {
-                                            Iterator it3 = list4.iterator();
-                                            while (it3.hasNext()) {
-                                                j2 += (long) ((fj) it3.next()).d;
-                                                str3 = str3;
-                                            }
-                                            String strLl = hj.ll(j2);
-                                            FrameLayout frameLayout = new FrameLayout(activity);
-                                            frameLayout.setBackground(uq1.t(activity, uq1.D(activity, 0, 99), 99));
-                                            frameLayout.setContentDescription(activity.getString(R.string.engine_cd_delete, str3));
-                                            frameLayout.setTag("engine.delete.".concat(str4));
-                                            frameLayout.setClickable(true);
-                                            frameLayout.addView(uq1.f2(activity, R.drawable.lc_trash, R.color.rb_sub, 18), new FrameLayout.LayoutParams(uq1.zz(activity, 18), uq1.zz(activity, 18), 17));
-                                            num2 = num6;
-                                            uj0Var = uj0Var2;
-                                            fc0 fc0Var = new fc0(djVar2, strLl, activity, mo1Var5, uj0Var, (byte) 0);
-                                            djVar2 = djVar2;
-                                            frameLayout.setOnClickListener(fc0Var);
-                                            linearLayout2.addView(frameLayout, new LinearLayout.LayoutParams(uq1.zz(activity, 40), uq1.zz(activity, 40)));
-                                        }
-                                        FrameLayout frameLayout2 = new FrameLayout(activity);
-                                        if (zEquals != 0) {
-                                            gradientDrawable = uq1.D(activity, activity.getColor(R.color.rb_ac), 99);
-                                            num3 = num8;
-                                        } else {
-                                            gradientDrawable = new GradientDrawable();
-                                            gradientDrawable.setShape(1);
-                                            num3 = num8;
-                                            gradientDrawable.setStroke(uq1.zz(activity, num3), activity.getColor(R.color.rb_line));
-                                        }
-                                        frameLayout2.setBackground(gradientDrawable);
-                                        if (zEquals) {
-                                            frameLayout2.addView(uq1.f2(activity, R.drawable.lc_check, R.color.rb_on, i7), new FrameLayout.LayoutParams(uq1.zz(activity, numValueOf), uq1.zz(activity, numValueOf), 17));
-                                        }
-                                        LinearLayout.LayoutParams layoutParams4 = new LinearLayout.LayoutParams(uq1.zz(activity, 24), uq1.zz(activity, 24));
-                                        layoutParams4.setMarginStart(uq1.zz(activity, num9));
-                                        frameLayout2.setLayoutParams(layoutParams4);
-                                        linearLayout2.addView(frameLayout2);
-                                    } else {
-                                        LinearLayout linearLayoutE3 = gy1.e2(activity, Integer.valueOf(R.drawable.lc_download), hj.ll(djVar2.a()), R.color.rb_ac_soft, R.color.rb_ac_ink);
-                                        linearLayoutE3.setContentDescription(activity.getString(R.string.engine_cd_download, str3, hj.ll(djVar2.a())));
-                                        linearLayoutE3.setTag("engine.download.".concat(str4));
-                                        linearLayoutE3.setBackground(uq1.t(activity, uq1.D(activity, activity.getColor(R.color.rb_ac_soft), 99), 99));
-                                        final byte b3 = 1;
-                                        linearLayoutE3.setOnClickListener(new View.OnClickListener() { // from class: ec0
-                                            @Override // android.view.View.OnClickListener
-                                            public final void onClick(View view) {
-                                                byte b4 = b3;
-                                                dj djVar3 = djVar2;
-                                                Activity activity2 = activity;
-                                                switch (b4) {
-                                                    case 0:
-                                                        ConcurrentHashMap concurrentHashMap2 = pb0.a;
-                                                        pb0.a(activity2, djVar3.a);
-                                                        break;
-                                                    default:
-                                                        pb0.f(activity2, djVar3, false);
-                                                        break;
-                                                }
-                                            }
-                                        });
-                                        LinearLayout.LayoutParams layoutParams5 = new LinearLayout.LayoutParams(-2, -2);
-                                        layoutParams5.setMarginStart(uq1.zz(activity, num9));
-                                        linearLayout2.addView(linearLayoutE3, layoutParams5);
-                                    }
-                                    Activity activity2 = activity;
-                                    activity = activity2;
-                                    linearLayout2.setOnClickListener(new vb0(z3, fk0Var2, djVar2, activity2, uj0Var, mo1Var4));
-                                    ?? r3 = r41;
-                                    r3.addView(linearLayout2);
-                                    num6 = num2;
-                                    i9 = i10;
-                                    arrayList = arrayList2;
-                                    size = i12;
-                                    num5 = num7;
-                                    r8 = r35;
-                                    mo1Var = mo1Var5;
-                                    str2 = str;
-                                    num4 = num3;
-                                    i8 = 12;
-                                    i7 = 14;
-                                    r2 = r3;
-                                } else {
-                                    LinearLayout linearLayoutE4 = gy1.e2(activity, Integer.valueOf(R.drawable.lc_lock), hj.ll(djVar2.a()), R.color.rb_card, R.color.rb_sub);
-                                    linearLayoutE4.setContentDescription(activity.getString(R.string.engine_cd_download, str3, hj.ll(djVar2.a())));
-                                    LinearLayout.LayoutParams layoutParams6 = new LinearLayout.LayoutParams(-2, -2);
-                                    layoutParams6.setMarginStart(uq1.zz(activity, num9));
-                                    linearLayout2.addView(linearLayoutE4, layoutParams6);
-                                }
-                                djVar2 = djVar2;
-                            }
-                            num2 = num6;
-                            uj0Var = uj0Var2;
-                            num3 = num8;
-                            Activity activity3 = activity;
-                            activity = activity3;
-                            linearLayout2.setOnClickListener(new vb0(z3, fk0Var2, djVar2, activity3, uj0Var, mo1Var4));
-                            ?? r4 = r41;
-                            r4.addView(linearLayout2);
-                            num6 = num2;
-                            i9 = i10;
-                            arrayList = arrayList2;
-                            size = i12;
-                            num5 = num7;
-                            r8 = r35;
-                            mo1Var = mo1Var5;
-                            str2 = str;
-                            num4 = num3;
-                            i8 = 12;
-                            i7 = 14;
-                            r2 = r4;
-                        }
-                        LinearLayout.LayoutParams layoutParams7 = new LinearLayout.LayoutParams(-1, -2);
-                        layoutParams7.topMargin = uq1.zz(activity, 0);
-                        r8.addView(r2, layoutParams7);
-                        mo1Var2 = mo1Var4;
-                        fk0Var = fk0Var2;
-                        num5 = num5;
-                        str2 = str2;
-                        i7 = 14;
-                    }
-                }
-                return da2.a;
-        }
-    }
-
-    public /* synthetic */ io(CaptureService captureService, String str, String str2, String str3, String str4, Rect rect, String str5, byte b) {
-        this.c = b;
-        this.d = captureService;
-        this.e = str;
+    public /* synthetic */ io(CaptureService captureService, String str, List list, String str2, fq fqVar, String str3, Collection collection, rk0 rk0Var) {
+        this.c = captureService;
+        this.d = str;
+        this.e = list;
         this.f = str2;
-        this.g = str3;
-        this.h = str4;
-        this.ii = rect;
-        this.jj = str5;
+        this.g = fqVar;
+        this.h = str3;
+        this.ii = collection;
+        this.jj = rk0Var;
+    }
+
+    /* JADX WARN: Code duplicated, block: B:134:0x046b  */
+    /* JADX WARN: Code duplicated, block: B:136:0x0471  */
+    /* JADX WARN: Code duplicated, block: B:179:0x047f A[SYNTHETIC] */
+    /* JADX WARN: Type inference fix 'apply assigned field type' failed
+    java.lang.UnsupportedOperationException: ArgType.getObject(), call class: class jadx.core.dex.instructions.args.ArgType$UnknownArg
+        at jadx.core.dex.instructions.args.ArgType.getObject(ArgType.java:596)
+        at jadx.core.dex.attributes.nodes.ClassTypeVarsAttr.getTypeVarsMapFor(ClassTypeVarsAttr.java:35)
+        at jadx.core.dex.nodes.utils.TypeUtils.replaceClassGenerics(TypeUtils.java:177)
+        at jadx.core.dex.visitors.typeinference.FixTypesVisitor.insertExplicitUseCast(FixTypesVisitor.java:397)
+        at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryFieldTypeWithNewCasts(FixTypesVisitor.java:359)
+        at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
+        at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
+     */
+    @Override // java.lang.Runnable
+    public final void run() {
+        float f;
+        fd fdVar;
+        int size;
+        Object obj;
+        View.OnClickListener onClickListener;
+        x52 x52Var;
+        LinearLayout linearLayout;
+        Object or1Var;
+        CaptureService captureService = this.c;
+        String str = this.d;
+        List list = this.e;
+        String str2 = this.f;
+        fq fqVar = this.g;
+        String str3 = this.h;
+        Collection collection = this.ii;
+        rk0 rk0Var = this.jj;
+        if (captureService.y || str == null) {
+            return;
+        }
+        g72 g72Var = captureService.jj;
+        if (g72Var == null) {
+            yq0.d2("telemetry");
+            throw null;
+        }
+        if (str.equals(g72Var.f) && Settings.canDrawOverlays(captureService)) {
+            List list2 = kh.jj;
+            if (!yz1.d2(captureService).e) {
+                fd fdVar2 = captureService.R0;
+                if (fdVar2 != null) {
+                    fdVar2.setVisibility(8);
+                    return;
+                }
+                return;
+            }
+            q9 q9Var = q9.a;
+            p9 p9VarIi = q9.ii(captureService);
+            float f2 = captureService.getResources().getDisplayMetrics().density;
+            ArrayList arrayList = new ArrayList();
+            for (Object obj2 : list) {
+                fq fqVar2 = (fq) obj2;
+                if (captureService.S0.a(fqVar2.g, collection.contains(fqVar2), fqVar2.h)) {
+                    arrayList.add(obj2);
+                }
+            }
+            if (str2 == null || !arrayList.isEmpty() || !captureService.S0.a("note|".concat(str2), true, false)) {
+                str2 = null;
+            }
+            captureService.T0 = arrayList;
+            captureService.U0 = fqVar;
+            captureService.V0 = str2;
+            if (arrayList.isEmpty() && str2 == null) {
+                k52 k52Var = captureService.W0;
+                if (k52Var != null) {
+                    k52Var.d();
+                }
+                fd fdVar3 = captureService.R0;
+                if (fdVar3 != null) {
+                    fdVar3.setVisibility(8);
+                    return;
+                }
+                return;
+            }
+            fd fdVar4 = captureService.R0;
+            if (fdVar4 == null) {
+                fd fdVar5 = new fd(captureService);
+                f = 12.0f;
+                fdVar5.setOnClose(new fo(captureService, (byte) 4));
+                fdVar5.setCloseLabel(captureService.getString(R.string.teacher_band_close));
+                fdVar5.setOrientation(1);
+                int i = (int) (12.0f * f2);
+                int i2 = (int) (8.0f * f2);
+                fdVar5.setPadding(i, i2, i, i2);
+                GradientDrawable gradientDrawable = new GradientDrawable();
+                gradientDrawable.setColor(-266856416);
+                gradientDrawable.setCornerRadius(16.0f * f2);
+                int i3 = (int) f2;
+                if (i3 < 1) {
+                    i3 = 1;
+                }
+                gradientDrawable.setStroke(i3, 1352706760);
+                fdVar5.setBackground(gradientDrawable);
+                fdVar5.setContentDescription(captureService.getString(R.string.hints_band_a11y));
+                DisplayMetrics displayMetrics = captureService.getResources().getDisplayMetrics();
+                SharedPreferences sharedPreferences = captureService.getSharedPreferences("chess_prefs", 0);
+                int i4 = sharedPreferences.getInt("teacherBandX", Integer.MIN_VALUE);
+                int i5 = sharedPreferences.getInt("teacherBandY", Integer.MIN_VALUE);
+                int i6 = (int) (((double) displayMetrics.widthPixels) * 0.92d);
+                WindowManager.LayoutParams layoutParams = new WindowManager.LayoutParams(i6, -2, 2038, 8, -3);
+                if (i4 == Integer.MIN_VALUE || i5 == Integer.MIN_VALUE) {
+                    layoutParams.gravity = 81;
+                    layoutParams.y = (int) (96.0f * f2);
+                } else {
+                    int i7 = displayMetrics.widthPixels;
+                    int i8 = displayMetrics.heightPixels;
+                    int i9 = (int) (220.0f * f2);
+                    int i10 = i7 - i6;
+                    if (i10 < 0) {
+                        i10 = 0;
+                    }
+                    Integer numValueOf = Integer.valueOf(v41.jj(i4, 0, i10));
+                    int i11 = i8 - i9;
+                    Integer numValueOf2 = Integer.valueOf(v41.jj(i5, 0, i11 < 0 ? 0 : i11));
+                    int iIntValue = numValueOf.intValue();
+                    int iIntValue2 = numValueOf2.intValue();
+                    layoutParams.gravity = 8388659;
+                    layoutParams.x = iIntValue;
+                    layoutParams.y = iIntValue2;
+                    layoutParams.flags |= 256;
+                }
+                try {
+                    p9VarIi.addView(fdVar5, layoutParams);
+                    or1Var = zb2.a;
+                } catch (Throwable th) {
+                    or1Var = new or1(th);
+                }
+                Throwable thA = pr1.a(or1Var);
+                if (thA != null) {
+                    Log.e("ChessAssist", "hint band add failed", thA);
+                }
+                captureService.R0 = fdVar5;
+                if (captureService.o5.b) {
+                    captureService.h();
+                }
+                fdVar5.addOnLayoutChangeListener(new dp(captureService, (byte) 0));
+                fdVar = fdVar5;
+            } else {
+                f = 12.0f;
+                fdVar = fdVar4;
+            }
+            k52 k52Var2 = captureService.W0;
+            if (k52Var2 != null) {
+                k52Var2.d();
+            }
+            captureService.W0 = null;
+            fdVar.removeAllViews();
+            final TextView textView = new TextView(captureService);
+            textView.setText("⠿");
+            textView.setTextSize(16.0f);
+            textView.setGravity(17);
+            textView.setTextColor(-1428364816);
+            textView.setContentDescription(captureService.getString(R.string.teacher_band_drag));
+            textView.setClickable(true);
+            textView.setFocusable(true);
+            textView.setMinHeight((int) (28.0f * f2));
+            final cd cdVar = new cd(fdVar, p9VarIi, new w(captureService, p9VarIi), new ep(captureService, fdVar, (byte) 0));
+            textView.setOnTouchListener(new View.OnTouchListener() { // from class: bd
+                /* JADX WARN: Code restructure failed: missing block: B:13:0x0022, code lost:
+                
+                    if (r4 != 3) goto L14;
+                 */
+                @Override // android.view.View.OnTouchListener
+                /*
+                    Code decompiled incorrectly, please refer to instructions dump.
+                    To view partially-correct add '--show-bad-code' argument
+                */
+                public final boolean onTouch(android.view.View r9, android.view.MotionEvent r10) {
+                    /*
+                        Method dump skipped, instruction units count: 249
+                        To view this dump add '--comments-level debug' option
+                    */
+                    throw new UnsupportedOperationException("Method not decompiled: defpackage.bd.onTouch(android.view.View, android.view.MotionEvent):boolean");
+                }
+            });
+            fdVar.addView(textView, new LinearLayout.LayoutParams(-1, -2));
+            LinearLayout linearLayout2 = new LinearLayout(captureService);
+            linearLayout2.setOrientation(1);
+            ScrollView scrollView = new ScrollView(captureService);
+            scrollView.setFillViewport(false);
+            scrollView.addView(linearLayout2);
+            fdVar.addView(scrollView, new LinearLayout.LayoutParams(-1, -2));
+            Button button = new Button(captureService);
+            button.setText(captureService.getString(R.string.teacher_band_close));
+            button.setMinHeight((int) (40.0f * f2));
+            button.setOnClickListener(new fp(captureService, (byte) 0));
+            linearLayout2.addView(button);
+            captureService.m0(fdVar);
+            fdVar.b();
+            fdVar.setVisibility(0);
+            if (fdVar.isAttachedToWindow() && !q9.b.c && !captureService.Q) {
+                ArrayList arrayList2 = new ArrayList();
+                int size2 = arrayList.size();
+                int i12 = 0;
+                while (i12 < size2) {
+                    Object obj3 = arrayList.get(i12);
+                    i12++;
+                    if (collection.contains((fq) obj3)) {
+                        arrayList2.add(obj3);
+                    }
+                }
+                int size3 = arrayList2.size();
+                int i13 = 0;
+                while (i13 < size3) {
+                    Object obj4 = arrayList2.get(i13);
+                    i13++;
+                    if (captureService.d0.add(str3 + "|" + ((fq) obj4).g)) {
+                        captureService.c3++;
+                    }
+                }
+            }
+            if (arrayList.isEmpty()) {
+                TextView textView2 = new TextView(captureService);
+                textView2.setText(str2);
+                textView2.setTextSize(13.0f);
+                textView2.setTextColor(-587202561);
+                linearLayout2.addView(textView2);
+                fdVar.setOnClickListener(null);
+                return;
+            }
+            ArrayList arrayList3 = new ArrayList();
+            ArrayList arrayList4 = new ArrayList();
+            cq1 cq1Var = new cq1();
+            int size4 = arrayList.size();
+            int i14 = 0;
+            while (i14 < size4) {
+                Object obj5 = arrayList.get(i14);
+                int i15 = i14 + 1;
+                fq fqVar3 = (fq) obj5;
+                TextView textView3 = new TextView(captureService);
+                if (cq1Var.c == null) {
+                    cq1Var.c = textView3;
+                }
+                Integer num = fqVar3.d;
+                String str4 = fqVar3.a;
+                int i16 = size4;
+                int i17 = (int) (16.0f * f2);
+                Drawable drawable = captureService.getDrawable(num.intValue());
+                drawable.getClass();
+                Drawable drawableMutate = drawable.mutate();
+                drawableMutate.setTint(-1);
+                drawableMutate.setBounds(0, 0, i17, i17);
+                int i18 = Build.VERSION.SDK_INT >= 29 ? 2 : 1;
+                float f3 = f2;
+                SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder("￼");
+                rk0 rk0Var2 = rk0Var;
+                spannableStringBuilder.setSpan(new ImageSpan(drawableMutate, i18), 0, 1, 33);
+                if (str4.length() > 0) {
+                    spannableStringBuilder.append((CharSequence) "  ").append((CharSequence) str4);
+                }
+                textView3.setText(spannableStringBuilder);
+                textView3.setTextSize(14.0f);
+                textView3.setTextColor(-1);
+                int i19 = (int) (2.0f * f3);
+                textView3.setPadding(0, i19, 0, i19);
+                linearLayout2.addView(textView3);
+                String str5 = fqVar3.b;
+                if (str5 != null) {
+                    TextView textView4 = new TextView(captureService);
+                    textView4.setText(str5);
+                    textView4.setTextSize(f);
+                    textView4.setTextColor(-925048336);
+                    textView4.setVisibility(8);
+                    textView4.setPadding((int) (22.0f * f3), 0, 0, (int) (4.0f * f3));
+                    arrayList3.add(textView4);
+                    linearLayout2.addView(textView4);
+                }
+                v62 v62Var = fqVar3.f;
+                if (v62Var != null) {
+                    v5 v5Var = captureService.z0;
+                    int i20 = v62Var.b;
+                    synchronized (v5Var) {
+                        x52Var = i20 == v5Var.a ? (x52) v5Var.b : null;
+                    }
+                    if (x52Var == null || x52Var == x52.e) {
+                        linearLayout = null;
+                    } else {
+                        float f4 = captureService.getResources().getDisplayMetrics().density;
+                        linearLayout = new LinearLayout(captureService);
+                        linearLayout.setOrientation(1);
+                        linearLayout.setPadding(0, (int) (4.0f * f4), 0, (int) (2.0f * f4));
+                        captureService.i3(linearLayout, v62Var, x52Var);
+                    }
+                    if (linearLayout != null) {
+                        linearLayout2.addView(linearLayout);
+                        arrayList4.add(linearLayout);
+                    }
+                }
+                size4 = i16;
+                i14 = i15;
+                f2 = f3;
+                rk0Var = rk0Var2;
+                f = 12.0f;
+            }
+            rk0 rk0Var3 = rk0Var;
+            TextView textView5 = new TextView(captureService);
+            textView5.setText(captureService.getString(R.string.native_listen) + " / " + captureService.getString(R.string.native_stop_voice));
+            textView5.setTextColor(-1);
+            textView5.setTextSize(12.0f);
+            textView5.setMinHeight((int) (48.0f * f2));
+            textView5.setGravity(16);
+            textView5.setClickable(true);
+            textView5.setFocusable(true);
+            textView5.setContentDescription(textView5.getText());
+            int i21 = 0;
+            textView5.setOnClickListener(new gp((Object) captureService, (Object) arrayList, (Object) cq1Var, (byte) (false ? 1 : 0)));
+            if (fqVar == null) {
+                size = arrayList.size();
+                do {
+                    if (i21 < size) {
+                        obj = null;
+                        break;
+                    } else {
+                        obj = arrayList.get(i21);
+                        i21++;
+                    }
+                } while (((fq) obj).jj == null);
+                fqVar = (fq) obj;
+            } else {
+                if (!arrayList.contains(fqVar)) {
+                    fqVar = null;
+                }
+                if (fqVar == null) {
+                    size = arrayList.size();
+                    do {
+                        if (i21 < size) {
+                            obj = null;
+                            break;
+                        } else {
+                            obj = arrayList.get(i21);
+                            i21++;
+                        }
+                    } while (((fq) obj).jj == null);
+                    fqVar = (fq) obj;
+                }
+            }
+            y52 y52Var = fqVar != null ? fqVar.jj : null;
+            if (y52Var == null || captureService.q0 < 2) {
+                onClickListener = null;
+            } else {
+                k52 k52Var3 = new k52(captureService, new i52(-1, -925048336, 788529151), captureService.I5);
+                onClickListener = null;
+                k52Var3.b(y52Var, null);
+                linearLayout2.addView(k52Var3.h);
+                captureService.W0 = k52Var3;
+            }
+            if (arrayList3.isEmpty()) {
+                fdVar.setOnClickListener(onClickListener);
+            } else {
+                fdVar.setOnClickListener(new hp(arrayList3, rk0Var3, arrayList, arrayList4));
+            }
+        }
     }
 }

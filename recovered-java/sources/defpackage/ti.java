@@ -1,32 +1,61 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import android.view.View;
+import com.google.android.material.bottomsheet.BottomSheetBehavior;
+import com.google.android.material.sidesheet.SideSheetBehavior;
+import java.lang.ref.WeakReference;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ti {
-    public static final ti c;
-    public static final ti d;
-    public static final ti e;
-    public static final /* synthetic */ ti[] f;
+    public final /* synthetic */ byte a;
+    public byte b;
+    public boolean c;
+    public final Runnable d;
+    public final /* synthetic */ c20 e;
 
-    static {
-        ti tiVar = new ti("SUSPEND", 0);
-        c = tiVar;
-        ti tiVar2 = new ti("DROP_OLDEST", 1);
-        d = tiVar2;
-        ti tiVar3 = new ti("DROP_LATEST", 2);
-        e = tiVar3;
-        ti[] tiVarArr = {tiVar, tiVar2, tiVar3};
-        f = tiVarArr;
-        oy.ll(tiVarArr);
+    public ti(SideSheetBehavior sideSheetBehavior) {
+        this.a = (byte) 1;
+        this.e = sideSheetBehavior;
+        this.d = new ya1((Object) this, (byte) 4);
     }
 
-    public static ti valueOf(String str) {
-        return (ti) Enum.valueOf(ti.class, str);
+    /* JADX WARN: Multi-variable type inference failed */
+    public final void a(int i) {
+        byte b = this.a;
+        Runnable runnable = this.d;
+        c20 c20Var = this.e;
+        switch (b) {
+            case 0:
+                BottomSheetBehavior bottomSheetBehavior = (BottomSheetBehavior) c20Var;
+                WeakReference weakReference = bottomSheetBehavior.g0;
+                if (weakReference != null && weakReference.get() != null) {
+                    this.b = i;
+                    if (!this.c) {
+                        ((View) bottomSheetBehavior.g0.get()).postOnAnimation((jb) runnable);
+                        this.c = true;
+                    }
+                    break;
+                }
+                break;
+            default:
+                SideSheetBehavior sideSheetBehavior = (SideSheetBehavior) c20Var;
+                WeakReference weakReference2 = sideSheetBehavior.pp;
+                if (weakReference2 != null && weakReference2.get() != null) {
+                    this.b = i;
+                    if (!this.c) {
+                        ((View) sideSheetBehavior.pp.get()).postOnAnimation((ya1) runnable);
+                        this.c = true;
+                    }
+                    break;
+                }
+                break;
+        }
     }
 
-    public static ti[] values() {
-        return (ti[]) f.clone();
+    public ti(BottomSheetBehavior bottomSheetBehavior) {
+        this.a = (byte) 0;
+        this.e = bottomSheetBehavior;
+        this.d = new jb(this, (byte) 1);
     }
 }

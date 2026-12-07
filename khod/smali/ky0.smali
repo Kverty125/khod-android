@@ -1,264 +1,278 @@
-.class public final synthetic Lky0;
+.class public final Lky0;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Landroid/view/View$OnClickListener;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final synthetic c:B
+.field public final a:Landroid/graphics/Rect;
 
-.field public final synthetic d:I
+.field public final b:Ljava/util/List;
 
-.field public final synthetic e:Lmo1;
-
-.field public final synthetic f:Landroid/view/KeyEvent$Callback;
-
-.field public final synthetic g:Ljava/lang/Object;
-
-.field public final synthetic h:Ljava/lang/Object;
+.field public final c:Ljava/lang/String;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroid/widget/Spinner;ILmo1;Ljava/util/ArrayList;Lxb1;)V
-    .locals 1
+.method public constructor <init>(Landroid/graphics/Rect;Ljava/util/List;Ljava/lang/String;)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    iput-byte v0, p0, Lky0;->c:B
-
     .line 3
     .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lky0;->a:Landroid/graphics/Rect;
 
     .line 5
     .line 6
+    iput-object p2, p0, Lky0;->b:Ljava/util/List;
+
     .line 7
-    iput-object p1, p0, Lky0;->f:Landroid/view/KeyEvent$Callback;
-
     .line 8
+    iput-object p3, p0, Lky0;->c:Ljava/lang/String;
+
     .line 9
-    iput p2, p0, Lky0;->d:I
-
     .line 10
-    .line 11
-    iput-object p3, p0, Lky0;->e:Lmo1;
-
-    .line 12
-    .line 13
-    iput-object p4, p0, Lky0;->g:Ljava/lang/Object;
-
-    .line 14
-    .line 15
-    iput-object p5, p0, Lky0;->h:Ljava/lang/Object;
-
-    .line 16
-    .line 17
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Lcom/chess/assistant/MainActivity;Landroid/widget/Button;ILmo1;Luj0;)V
-    .locals 1
-
-    .line 18
-    const/4 v0, 0x0
-
-    iput-byte v0, p0, Lky0;->c:B
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lky0;->f:Landroid/view/KeyEvent$Callback;
-
-    iput-object p2, p0, Lky0;->g:Ljava/lang/Object;
-
-    iput p3, p0, Lky0;->d:I
-
-    iput-object p4, p0, Lky0;->e:Lmo1;
-
-    iput-object p5, p0, Lky0;->h:Ljava/lang/Object;
-
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 4
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
 
     .line 1
-    iget-byte p1, p0, Lky0;->c:B
+    if-eq p0, p1, :cond_1
 
     .line 2
     .line 3
-    iget-object v0, p0, Lky0;->h:Ljava/lang/Object;
+    instance-of v0, p1, Lky0;
 
     .line 4
     .line 5
-    iget-object v1, p0, Lky0;->g:Ljava/lang/Object;
+    if-eqz v0, :cond_0
 
     .line 6
     .line 7
-    iget-object v2, p0, Lky0;->e:Lmo1;
+    check-cast p1, Lky0;
 
     .line 8
     .line 9
-    iget v3, p0, Lky0;->d:I
+    iget-object v0, p0, Lky0;->a:Landroid/graphics/Rect;
 
     .line 10
     .line 11
-    iget-object p0, p0, Lky0;->f:Landroid/view/KeyEvent$Callback;
+    iget-object v1, p1, Lky0;->a:Landroid/graphics/Rect;
 
     .line 12
     .line 13
-    packed-switch p1, :pswitch_data_0
+    invoke-static {v0, v1}, Lyq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 14
     .line 15
     .line 16
-    check-cast p0, Landroid/widget/Spinner;
+    move-result v0
 
     .line 17
+    if-eqz v0, :cond_0
+
     .line 18
-    check-cast v1, Ljava/util/ArrayList;
-
     .line 19
+    iget-object v0, p0, Lky0;->b:Ljava/util/List;
+
     .line 20
-    check-cast v0, Lxb1;
-
     .line 21
-    .line 22
-    invoke-virtual {p0, v3}, Landroid/widget/AdapterView;->setSelection(I)V
+    iget-object v1, p1, Lky0;->b:Ljava/util/List;
 
+    .line 22
     .line 23
+    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
     .line 24
     .line 25
-    iget-object p1, v2, Lmo1;->c:Ljava/lang/Object;
-
     .line 26
+    move-result v0
+
     .line 27
-    check-cast p1, Lfk0;
+    if-eqz v0, :cond_0
 
     .line 28
     .line 29
-    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    iget-object p0, p0, Lky0;->c:Ljava/lang/String;
 
     .line 30
     .line 31
-    .line 32
-    move-result-object v2
+    iget-object p1, p1, Lky0;->c:Ljava/lang/String;
 
+    .line 32
     .line 33
-    invoke-interface {p1, v2}, Lfk0;->h(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {p0, p1}, Lyq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 34
     .line 35
     .line 36
-    invoke-static {v1, p0, v0}, Lxb1;->h1(Ljava/util/ArrayList;Landroid/widget/Spinner;Lxb1;)V
+    move-result p0
 
     .line 37
+    if-nez p0, :cond_1
+
     .line 38
     .line 39
-    return-void
+    :cond_0
+    const/4 p0, 0x0
 
     .line 40
-    :pswitch_0
-    check-cast p0, Lcom/chess/assistant/MainActivity;
+    return p0
 
     .line 41
+    :cond_1
+    const/4 p0, 0x1
+
     .line 42
-    check-cast v1, Landroid/widget/Button;
+    return p0
+.end method
 
-    .line 43
-    .line 44
-    check-cast v0, Luj0;
+.method public final hashCode()I
+    .locals 4
 
-    .line 45
-    .line 46
-    sget-object p1, Lcom/chess/assistant/MainActivity;->D:Ljava/util/Map;
+    .line 1
+    const/4 v0, 0x0
 
-    .line 47
-    .line 48
-    sget-object p1, Lq31;->a:Lq31;
+    .line 2
+    iget-object v1, p0, Lky0;->a:Landroid/graphics/Rect;
 
-    .line 49
-    .line 50
-    invoke-virtual {v1}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+    .line 3
+    .line 4
+    if-nez v1, :cond_0
 
-    .line 51
-    .line 52
-    .line 53
-    move-result-object p1
+    .line 5
+    .line 6
+    move v1, v0
 
-    .line 54
-    invoke-virtual {p1, v3}, Landroid/content/res/Resources;->getResourceEntryName(I)Ljava/lang/String;
+    .line 7
+    goto :goto_0
 
-    .line 55
-    .line 56
-    .line 57
-    move-result-object p1
-
-    .line 58
-    new-instance v1, Lnf1;
-
-    .line 59
-    .line 60
-    const-string v3, "item"
-
-    .line 61
-    .line 62
-    invoke-direct {v1, v3, p1}, Lnf1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
-
-    .line 63
-    .line 64
-    .line 65
-    filled-new-array {v1}, [Lnf1;
-
-    .line 66
-    .line 67
-    .line 68
-    move-result-object p1
-
-    .line 69
-    const-string v1, "help_fix"
-
-    .line 70
-    .line 71
-    invoke-static {p0, v1, p1}, Lq31;->a(Landroid/content/Context;Ljava/lang/String;[Lnf1;)V
-
-    .line 72
-    .line 73
-    .line 74
-    iget-object p0, v2, Lmo1;->c:Ljava/lang/Object;
-
-    .line 75
-    .line 76
-    check-cast p0, Landroid/app/AlertDialog;
-
-    .line 77
-    .line 78
-    if-eqz p0, :cond_0
-
-    .line 79
-    .line 80
-    invoke-virtual {p0}, Landroid/app/Dialog;->dismiss()V
-
-    .line 81
-    .line 82
-    .line 83
+    .line 8
     :cond_0
-    invoke-interface {v0}, Luj0;->a()Ljava/lang/Object;
+    invoke-virtual {v1}, Landroid/graphics/Rect;->hashCode()I
 
-    .line 84
-    .line 85
-    .line 86
-    return-void
+    .line 9
+    .line 10
+    .line 11
+    move-result v1
 
-    .line 87
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 12
+    :goto_0
+    const/16 v2, 0x1f
+
+    .line 13
+    .line 14
+    mul-int/2addr v1, v2
+
+    .line 15
+    iget-object v3, p0, Lky0;->b:Ljava/util/List;
+
+    .line 16
+    .line 17
+    invoke-static {v1, v2, v3}, Luj0;->g(IILjava/util/List;)I
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v1
+
+    .line 21
+    iget-object p0, p0, Lky0;->c:Ljava/lang/String;
+
+    .line 22
+    .line 23
+    if-eqz p0, :cond_1
+
+    .line 24
+    .line 25
+    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
+
+    .line 26
+    .line 27
+    .line 28
+    move-result v0
+
+    .line 29
+    :cond_1
+    add-int/2addr v1, v0
+
+    .line 30
+    return v1
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "LukokReading(board="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object v1, p0, Lky0;->a:Landroid/graphics/Rect;
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 11
+    .line 12
+    .line 13
+    const-string v1, ", squares="
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    iget-object v1, p0, Lky0;->b:Ljava/util/List;
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 21
+    .line 22
+    .line 23
+    const-string v1, ", rulesSeen="
+
+    .line 24
+    .line 25
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    .line 28
+    const-string v1, ")"
+
+    .line 29
+    .line 30
+    iget-object p0, p0, Lky0;->c:Ljava/lang/String;
+
+    .line 31
+    .line 32
+    invoke-static {v0, p0, v1}, Lfy1;->pp(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object p0
+
+    .line 36
+    return-object p0
 .end method

@@ -1,23 +1,32 @@
 package defpackage;
 
-import java.text.SimpleDateFormat;
-import java.util.Date;
-import java.util.Locale;
-import java.util.TimeZone;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class jr0 implements gb2 {
-    public static final SimpleDateFormat a;
+public final class jr0 {
+    public static final jr0 c;
+    public static final jr0 d;
+    public static final jr0 e;
+    public static final /* synthetic */ jr0[] f;
 
     static {
-        SimpleDateFormat simpleDateFormat = new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss.SSS'Z'", Locale.US);
-        a = simpleDateFormat;
-        simpleDateFormat.setTimeZone(TimeZone.getTimeZone("UTC"));
+        jr0 jr0Var = new jr0("POSITION", 0);
+        c = jr0Var;
+        jr0 jr0Var2 = new jr0("EXERCISE", 1);
+        d = jr0Var2;
+        jr0 jr0Var3 = new jr0("GAME", 2);
+        e = jr0Var3;
+        jr0[] jr0VarArr = {jr0Var, jr0Var2, jr0Var3};
+        f = jr0VarArr;
+        r40.qq(jr0VarArr);
     }
 
-    @Override // defpackage.eb0
-    public final void a(Object obj, Object obj2) {
-        ((hb2) obj2).b(a.format((Date) obj));
+    public static jr0 valueOf(String str) {
+        return (jr0) Enum.valueOf(jr0.class, str);
+    }
+
+    public static jr0[] values() {
+        return (jr0[]) f.clone();
     }
 }

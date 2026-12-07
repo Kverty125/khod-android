@@ -1,152 +1,48 @@
 package defpackage;
 
-import android.content.Intent;
-import android.os.Bundle;
-import android.util.Log;
-import com.android.billingclient.api.Purchase;
-import java.util.ArrayList;
-import org.json.JSONException;
+import android.os.DeadObjectException;
+import android.os.RemoteException;
+import com.google.android.gms.common.api.Status;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class xl2 {
-    public static final int a = Runtime.getRuntime().availableProcessors();
+public final class xl2 extends ol2 {
+    public final z42 b;
 
-    public static int a(Bundle bundle, String str) {
-        if (bundle == null) {
-            Log.isLoggable(str, 5);
-            return 6;
-        }
-        Object obj = bundle.get("RESPONSE_CODE");
-        if (obj == null) {
-            g(str, "getResponseCodeFromBundle() got null response code, assuming OK");
-            return 0;
-        }
-        if (obj instanceof Integer) {
-            return ((Integer) obj).intValue();
-        }
-        "Unexpected type for bundle response code: ".concat(obj.getClass().getName());
-        Log.isLoggable(str, 5);
-        return 6;
+    public xl2(z42 z42Var) {
+        super(4);
+        this.b = z42Var;
     }
 
-    public static void b(Bundle bundle, String str, String str2, long j) {
-        bundle.putString("playBillingLibraryVersion", str);
-        if (str2 != null) {
-            bundle.putString("playBillingLibraryWrapperVersion", str2);
-        }
-        bundle.putLong("billingClientSessionId", j);
+    @Override // defpackage.ol2
+    public final void c(Status status) {
+        this.b.a(new a4(status));
     }
 
-    public static Bundle c(cg cgVar, int i) {
-        Bundle bundle = new Bundle();
-        bundle.putInt("RESPONSE_CODE", cgVar.a);
-        bundle.putString("DEBUG_MESSAGE", cgVar.c);
-        bundle.putInt("LOG_REASON", in0.c(i));
-        return bundle;
+    @Override // defpackage.ol2
+    public final void d(RuntimeException runtimeException) {
+        this.b.a(runtimeException);
     }
 
-    public static Bundle d(String str, String str2, ArrayList arrayList, ih1 ih1Var, long j) {
-        Bundle bundle = new Bundle();
-        b(bundle, str, str2, j);
-        bundle.putBoolean("enablePendingPurchases", true);
-        bundle.putString("SKU_DETAILS_RESPONSE_FORMAT", "PRODUCT_DETAILS");
-        rl2 rl2Var = ul2.d;
-        Object[] objArr = {"subs", "inapp"};
-        oy.on(2, objArr);
-        bundle.putStringArrayList("PRODUCT_TYPES_TO_RETURN_MULTIPLE_OFFERS", new ArrayList<>(ul2.ii(2, objArr)));
-        Object[] objArr2 = {"inapp"};
-        oy.on(1, objArr2);
-        bundle.putStringArrayList("PRODUCT_TYPES_TO_RETURN_PREORDER_OFFERS", new ArrayList<>(ul2.ii(1, objArr2)));
-        Object[] objArr3 = {"inapp"};
-        oy.on(1, objArr3);
-        bundle.putStringArrayList("PRODUCT_TYPES_TO_RETURN_RENT_OFFERS", new ArrayList<>(ul2.ii(1, objArr3)));
-        bundle.putBoolean("SHOULD_RETURN_UNFETCHED_PRODUCTS", true);
-        if (ih1Var.a) {
-            bundle.putBoolean("enablePendingPurchaseForSubscriptions", true);
-        }
-        ArrayList arrayList2 = new ArrayList();
-        ArrayList<String> arrayList3 = new ArrayList<>();
-        ArrayList arrayList4 = new ArrayList();
-        int size = arrayList.size();
-        for (int i = 0; i < size; i++) {
-            pl1 pl1Var = (pl1) arrayList.get(i);
-            arrayList2.add(null);
-            arrayList4.add(null);
-            if (pl1Var.b.equals("first_party")) {
-                e40.ss("Serialized DocId is required for constructing ExtraParams to query ProductDetails for all first party products.");
-                return null;
-            }
-        }
-        if (!arrayList3.isEmpty()) {
-            bundle.putStringArrayList("SKU_SERIALIZED_DOCID_LIST", arrayList3);
-        }
-        return bundle;
-    }
-
-    public static cg e(Intent intent, String str) {
-        if (intent != null) {
-            bg bgVarA = cg.a();
-            bgVarA.a = a(intent.getExtras(), str);
-            bgVarA.c = f(intent.getExtras(), str);
-            return bgVarA.a();
-        }
-        Log.isLoggable("BillingHelper", 5);
-        bg bgVarA2 = cg.a();
-        bgVarA2.a = 6;
-        bgVarA2.c = "An internal error occurred.";
-        return bgVarA2.a();
-    }
-
-    public static String f(Bundle bundle, String str) {
-        if (bundle == null) {
-            Log.isLoggable(str, 5);
-            return "";
-        }
-        Object obj = bundle.get("DEBUG_MESSAGE");
-        if (obj == null) {
-            g(str, "getDebugMessageFromBundle() got null response code, assuming OK");
-            return "";
-        }
-        if (obj instanceof String) {
-            return (String) obj;
-        }
-        "Unexpected type for debug message: ".concat(obj.getClass().getName());
-        Log.isLoggable(str, 5);
-        return "";
-    }
-
-    public static void g(String str, String str2) {
-        if (!Log.isLoggable(str, 2) || str2.isEmpty()) {
-            return;
-        }
-        int i = 40000;
-        while (!str2.isEmpty() && i > 0) {
-            int iMin = Math.min(str2.length(), Math.min(4000, i));
-            str2.substring(0, iMin);
-            str2 = str2.substring(iMin);
-            i -= iMin;
-        }
-    }
-
-    public static void h(String str) {
+    @Override // defpackage.ol2
+    public final void e(il2 il2Var) throws DeadObjectException {
         try {
-            Log.isLoggable(str, 5);
-        } catch (Throwable unused) {
+            h(il2Var);
+        } catch (DeadObjectException e) {
+            c(ol2.g(e));
+            throw e;
+        } catch (RemoteException e2) {
+            c(ol2.g(e2));
+        } catch (RuntimeException e3) {
+            this.b.a(e3);
         }
     }
 
-    public static Purchase ii(String str, String str2) {
-        if (str == null || str2 == null) {
-            g("BillingHelper", "Received a null purchase data.");
-            return null;
-        }
-        try {
-            return new Purchase(str, str2);
-        } catch (JSONException e) {
-            "Got JSONException while parsing purchase data: ".concat(e.toString());
-            Log.isLoggable("BillingHelper", 5);
-            return null;
+    public final void h(il2 il2Var) {
+        if (il2Var.f.remove(null) == null) {
+            this.b.b(Boolean.FALSE);
+        } else {
+            m40.a();
         }
     }
 }

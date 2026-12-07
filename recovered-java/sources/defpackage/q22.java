@@ -1,7 +1,22 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract /* synthetic */ class q22 {
-    public static final /* synthetic */ vc0 a = oy.ll(yw1.values());
+public final class q22 extends t10 {
+    public /* synthetic */ Object f;
+    public final /* synthetic */ u22 g;
+    public int h;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public q22(u22 u22Var, t10 t10Var) {
+        super(t10Var);
+        this.g = u22Var;
+    }
+
+    @Override // defpackage.gd
+    public final Object kk(Object obj) {
+        this.f = obj;
+        this.h |= Integer.MIN_VALUE;
+        return this.g.e(this);
+    }
 }

@@ -1,94 +1,226 @@
 package defpackage;
 
 import android.content.Context;
-import android.content.Intent;
-import android.os.Handler;
-import android.os.HandlerThread;
-import java.lang.ref.WeakReference;
+import android.database.Cursor;
+import androidx.work.impl.WorkDatabase_Impl;
+import java.io.ByteArrayOutputStream;
+import java.io.Serializable;
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.HashMap;
-import java.util.HashSet;
-import java.util.concurrent.atomic.AtomicInteger;
+import java.util.concurrent.atomic.AtomicBoolean;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class xh2 {
-    public static final HashMap oo = new HashMap();
-    public final Context a;
-    public final cj2 b;
-    public boolean g;
-    public final Intent h;
-    public final qr1 ii;
-    public vh2 mm;
-    public zi2 nn;
-    public final ArrayList d = new ArrayList();
-    public final HashSet e = new HashSet();
-    public final Object f = new Object();
-    public final ej2 kk = new ej2(this, 0);
-    public final AtomicInteger ll = new AtomicInteger(0);
-    public final String c = "ExpressIntegrityService";
-    public final WeakReference jj = new WeakReference(null);
+public final class xh2 implements gk2 {
+    public Object c;
+    public Object d;
 
-    public xh2(Context context, cj2 cj2Var, Intent intent, qr1 qr1Var) {
-        this.a = context;
-        this.b = cj2Var;
-        this.h = intent;
-        this.ii = qr1Var;
+    public xh2(rk0 rk0Var) {
+        this.c = rk0Var;
+        this.d = new AtomicBoolean(false);
     }
 
-    public static void b(xh2 xh2Var, pi2 pi2Var) {
-        zi2 zi2Var = xh2Var.nn;
-        ArrayList arrayList = xh2Var.d;
-        cj2 cj2Var = xh2Var.b;
-        int i = 0;
-        if (zi2Var != null || xh2Var.g) {
-            if (!xh2Var.g) {
-                pi2Var.run();
-                return;
-            } else {
-                cj2Var.b("Waiting to bind to the service.", new Object[0]);
-                arrayList.add(pi2Var);
-                return;
-            }
+    public static void f(xh2 xh2Var, boolean z) {
+        if (((AtomicBoolean) xh2Var.d).compareAndSet(false, true)) {
+            ((rk0) xh2Var.c).h(Boolean.valueOf(z));
         }
-        cj2Var.b("Initiate binding to the service.", new Object[0]);
-        arrayList.add(pi2Var);
-        vh2 vh2Var = new vh2(xh2Var);
-        xh2Var.mm = vh2Var;
-        xh2Var.g = true;
-        if (xh2Var.a.bindService(xh2Var.h, vh2Var, 1)) {
+    }
+
+    @Override // defpackage.gk2
+    public final Object a() {
+        return new pk2((Context) ((r0) this.c).c, (bl2) ((fk2) this.d).a(), new lm1());
+    }
+
+    public final void b(vp1 vp1Var, e71 e71Var) {
+        nx1 nx1Var = (nx1) this.c;
+        qe2 qe2VarA = (qe2) nx1Var.get(vp1Var);
+        if (qe2VarA == null) {
+            qe2VarA = qe2.a();
+            nx1Var.put(vp1Var, qe2VarA);
+        }
+        qe2VarA.c = e71Var;
+        qe2VarA.a |= 8;
+    }
+
+    public final void c() {
+        int[] iArr = (int[]) this.c;
+        if (iArr != null) {
+            Arrays.fill(iArr, -1);
+        }
+        this.d = null;
+    }
+
+    public final void d(my myVar, ByteArrayOutputStream byteArrayOutputStream) {
+        HashMap map = (HashMap) this.c;
+        tm1 tm1Var = new tm1(byteArrayOutputStream, map, (HashMap) this.d);
+        k91 k91Var = (k91) map.get(my.class);
+        if (k91Var != null) {
+            k91Var.a(myVar, tm1Var);
+        } else {
+            throw new qb0("No encoder for " + my.class);
+        }
+    }
+
+    public final void e(int i) {
+        int[] iArr = (int[]) this.c;
+        if (iArr == null) {
+            int[] iArr2 = new int[Math.max(i, 10) + 1];
+            this.c = iArr2;
+            Arrays.fill(iArr2, -1);
+        } else if (i >= iArr.length) {
+            int length = iArr.length;
+            while (length <= i) {
+                length <<= 1;
+            }
+            int[] iArr3 = new int[length];
+            this.c = iArr3;
+            System.arraycopy(iArr, 0, iArr3, 0, iArr.length);
+            int[] iArr4 = (int[]) this.c;
+            Arrays.fill(iArr4, iArr.length, iArr4.length, -1);
+        }
+    }
+
+    public final ArrayList g(String str) {
+        WorkDatabase_Impl workDatabase_Impl = (WorkDatabase_Impl) this.c;
+        js1 js1VarF = js1.f("SELECT DISTINCT tag FROM worktag WHERE work_spec_id=?", 1);
+        if (str == null) {
+            js1VarF.c(1);
+        } else {
+            js1VarF.jj(str, 1);
+        }
+        workDatabase_Impl.b();
+        Cursor cursorMm = workDatabase_Impl.mm(js1VarF);
+        try {
+            ArrayList arrayList = new ArrayList(cursorMm.getCount());
+            while (cursorMm.moveToNext()) {
+                arrayList.add(cursorMm.isNull(0) ? null : cursorMm.getString(0));
+            }
+            return arrayList;
+        } finally {
+            cursorMm.close();
+            js1VarF.g();
+        }
+    }
+
+    public final void h(int i, int i2) {
+        int[] iArr = (int[]) this.c;
+        if (iArr == null || i >= iArr.length) {
             return;
         }
-        cj2Var.b("Failed to bind to the service.", new Object[0]);
-        xh2Var.g = false;
-        int size = arrayList.size();
-        while (i < size) {
-            Object obj = arrayList.get(i);
-            i++;
-            ((dj2) obj).a(new yh2("Failed to bind to the service."));
-        }
-        arrayList.clear();
-    }
-
-    public final Handler a() {
-        Handler handler;
-        HashMap map = oo;
-        synchronized (map) {
-            String str = this.c;
-            if (!map.containsKey(str)) {
-                HandlerThread handlerThread = new HandlerThread(str, 10);
-                handlerThread.start();
-                map.put(str, new Handler(handlerThread.getLooper()));
+        int i3 = i + i2;
+        e(i3);
+        int[] iArr2 = (int[]) this.c;
+        System.arraycopy(iArr2, i, iArr2, i3, (iArr2.length - i) - i2);
+        Arrays.fill((int[]) this.c, i, i3, -1);
+        ArrayList arrayList = (ArrayList) this.d;
+        if (arrayList != null) {
+            for (int size = arrayList.size() - 1; size >= 0; size--) {
+                uy1 uy1Var = (uy1) ((ArrayList) this.d).get(size);
+                int i4 = uy1Var.c;
+                if (i4 >= i) {
+                    uy1Var.c = i4 + i2;
+                }
             }
-            handler = (Handler) map.get(str);
         }
-        return handler;
     }
 
-    public final void c(b32 b32Var) {
-        synchronized (this.f) {
-            this.e.remove(b32Var);
+    public final void ii(int i, int i2) {
+        int[] iArr = (int[]) this.c;
+        if (iArr == null || i >= iArr.length) {
+            return;
         }
-        a().post(new uh2(this));
+        int i3 = i + i2;
+        e(i3);
+        int[] iArr2 = (int[]) this.c;
+        System.arraycopy(iArr2, i3, iArr2, i, (iArr2.length - i) - i2);
+        int[] iArr3 = (int[]) this.c;
+        Arrays.fill(iArr3, iArr3.length - i2, iArr3.length, -1);
+        ArrayList arrayList = (ArrayList) this.d;
+        if (arrayList != null) {
+            for (int size = arrayList.size() - 1; size >= 0; size--) {
+                uy1 uy1Var = (uy1) ((ArrayList) this.d).get(size);
+                int i4 = uy1Var.c;
+                if (i4 >= i) {
+                    if (i4 < i3) {
+                        ((ArrayList) this.d).remove(size);
+                    } else {
+                        uy1Var.c = i4 - i2;
+                    }
+                }
+            }
+        }
+    }
+
+    public final e71 jj(vp1 vp1Var, int i) {
+        qe2 qe2Var;
+        e71 e71Var;
+        nx1 nx1Var = (nx1) this.c;
+        int iC = nx1Var.c(vp1Var);
+        if (iC >= 0 && (qe2Var = (qe2) nx1Var.h(iC)) != null) {
+            int i2 = qe2Var.a;
+            if ((i2 & i) != 0) {
+                int i3 = i2 & (~i);
+                qe2Var.a = i3;
+                if (i == 4) {
+                    e71Var = qe2Var.b;
+                } else if (i == 8) {
+                    e71Var = qe2Var.c;
+                } else {
+                    m40.qq("Must provide flag PRE or POST");
+                }
+                if ((i3 & 12) == 0) {
+                    nx1Var.f(iC);
+                    qe2Var.a = 0;
+                    qe2Var.b = null;
+                    qe2Var.c = null;
+                    qe2.d.g(qe2Var);
+                }
+                return e71Var;
+            }
+        }
+        return null;
+    }
+
+    public final void kk(vp1 vp1Var) {
+        qe2 qe2Var = (qe2) ((nx1) this.c).get(vp1Var);
+        if (qe2Var == null) {
+            return;
+        }
+        qe2Var.a &= -2;
+    }
+
+    public final void ll(vp1 vp1Var) {
+        yx0 yx0Var = (yx0) this.d;
+        for (int iD = yx0Var.d() - 1; iD >= 0; iD--) {
+            if (vp1Var == yx0Var.e(iD)) {
+                Object[] objArr = yx0Var.e;
+                Object obj = objArr[iD];
+                Object obj2 = v41.b;
+                if (obj == obj2) {
+                    break;
+                }
+                objArr[iD] = obj2;
+                yx0Var.c = true;
+                break;
+            }
+        }
+        qe2 qe2Var = (qe2) ((nx1) this.c).remove(vp1Var);
+        if (qe2Var != null) {
+            qe2Var.a = 0;
+            qe2Var.b = null;
+            qe2Var.c = null;
+            qe2.d.g(qe2Var);
+        }
+    }
+
+    public /* synthetic */ xh2(Object obj, Object obj2) {
+        this.d = obj;
+        this.c = obj2;
+    }
+
+    public /* synthetic */ xh2(Object obj, Serializable serializable) {
+        this.c = obj;
+        this.d = serializable;
     }
 }

@@ -1,149 +1,155 @@
-.class public final Lj90;
+.class public abstract Lj90;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# instance fields
-.field public final a:I
+# static fields
+.field public static final a:Ljava/lang/reflect/Method;
 
-.field public final b:B
+.field public static final b:Ljava/lang/reflect/Method;
 
-.field public final c:J
+.field public static final c:Ljava/lang/reflect/Method;
 
-.field public final d:Lus1;
-
-.field public e:Z
+.field public static final d:Z
 
 
 # direct methods
-.method public constructor <init>(IIJZ)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    :try_start_0
+    const-class v0, Landroid/widget/AbsListView;
 
     .line 2
     .line 3
+    const-string v1, "positionSelector"
+
     .line 4
-    iput p1, p0, Lj90;->a:I
-
     .line 5
+    sget-object v2, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
+
     .line 6
-    iput-byte p2, p0, Lj90;->b:B
-
     .line 7
+    const-class v3, Landroid/view/View;
+
     .line 8
-    iput-wide p3, p0, Lj90;->c:J
-
     .line 9
+    sget-object v4, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
+
     .line 10
-    new-instance p1, Lus1;
-
     .line 11
-    .line 12
-    const/4 p2, 0x5
+    sget-object v5, Ljava/lang/Float;->TYPE:Ljava/lang/Class;
 
+    .line 12
     .line 13
-    invoke-direct {p1, p2, p5}, Lus1;-><init>(IZ)V
+    filled-new-array {v2, v3, v4, v5, v5}, [Ljava/lang/Class;
 
     .line 14
     .line 15
     .line 16
-    iput-object p1, p0, Lj90;->d:Lus1;
+    move-result-object v3
 
     .line 17
+    invoke-virtual {v0, v1, v3}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
     .line 18
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a(IIJLjava/lang/String;)Z
-    .locals 1
-
-    .line 1
-    invoke-virtual {p5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object v0, p0, Lj90;->d:Lus1;
-
-    .line 5
-    .line 6
-    invoke-virtual {v0, p1, p2, p5}, Lus1;->a(IILjava/lang/String;)Z
-
-    .line 7
-    .line 8
-    .line 9
-    move-result p2
-
-    .line 10
-    if-eqz p2, :cond_0
-
-    .line 11
-    .line 12
-    iget-boolean p2, p0, Lj90;->e:Z
-
-    .line 13
-    .line 14
-    if-nez p2, :cond_0
-
-    .line 15
-    .line 16
-    iget p2, p0, Lj90;->a:I
-
-    .line 17
-    .line 18
-    if-ge p1, p2, :cond_0
-
     .line 19
     .line 20
-    iget-byte p2, p0, Lj90;->b:B
+    move-result-object v0
 
     .line 21
-    .line 22
-    if-lt p1, p2, :cond_0
+    sput-object v0, Lj90;->a:Ljava/lang/reflect/Method;
 
+    .line 22
     .line 23
+    const/4 v1, 0x1
+
     .line 24
-    iget-wide p1, p0, Lj90;->c:J
+    invoke-virtual {v0, v1}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
 
     .line 25
     .line 26
-    cmp-long p1, p3, p1
-
     .line 27
+    const-class v0, Landroid/widget/AdapterView;
+
     .line 28
-    if-ltz p1, :cond_0
-
     .line 29
-    .line 30
-    invoke-virtual {v0}, Lus1;->b()Z
+    const-string v3, "setSelectedPositionInt"
 
+    .line 30
     .line 31
+    filled-new-array {v2}, [Ljava/lang/Class;
+
     .line 32
     .line 33
-    move-result p1
-
     .line 34
-    if-eqz p1, :cond_0
+    move-result-object v4
 
     .line 35
+    invoke-virtual {v0, v3, v4}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
     .line 36
-    const/4 p1, 0x1
-
     .line 37
-    iput-boolean p1, p0, Lj90;->e:Z
-
     .line 38
+    move-result-object v3
+
     .line 39
-    return p1
+    sput-object v3, Lj90;->b:Ljava/lang/reflect/Method;
 
     .line 40
-    :cond_0
-    const/4 p0, 0x0
-
     .line 41
-    return p0
+    invoke-virtual {v3, v1}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+
+    .line 42
+    .line 43
+    .line 44
+    const-string v3, "setNextSelectedPositionInt"
+
+    .line 45
+    .line 46
+    filled-new-array {v2}, [Ljava/lang/Class;
+
+    .line 47
+    .line 48
+    .line 49
+    move-result-object v2
+
+    .line 50
+    invoke-virtual {v0, v3, v2}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    .line 51
+    .line 52
+    .line 53
+    move-result-object v0
+
+    .line 54
+    sput-object v0, Lj90;->c:Ljava/lang/reflect/Method;
+
+    .line 55
+    .line 56
+    invoke-virtual {v0, v1}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+
+    .line 57
+    .line 58
+    .line 59
+    sput-boolean v1, Lj90;->d:Z
+    :try_end_0
+    .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 60
+    .line 61
+    return-void
+
+    .line 62
+    :catch_0
+    move-exception v0
+
+    .line 63
+    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
+
+    .line 64
+    .line 65
+    .line 66
+    return-void
 .end method

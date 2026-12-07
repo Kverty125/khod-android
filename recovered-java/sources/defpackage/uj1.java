@@ -1,33 +1,35 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.ArrayList;
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class uj1 {
-    public final String a;
-    public final int b;
+public abstract class uj1 {
+    public static final List a = uy.h3(new yg1(-2, -1), new yg1(-2, 1), new yg1(-1, -2), new yg1(-1, 2), new yg1(1, -2), new yg1(1, 2), new yg1(2, -1), new yg1(2, 1));
+    public static final List b = uy.h3(new yg1(-1, -1), new yg1(-1, 1), new yg1(1, -1), new yg1(1, 1));
+    public static final List c = uy.h3(new yg1(-1, 0), new yg1(1, 0), new yg1(0, -1), new yg1(0, 1));
 
-    public uj1(String str, int i) {
-        str.getClass();
-        this.a = str;
-        this.b = i;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
+    public static final boolean a(int i, String str, boolean z) {
+        if (str.charAt(i) == '.') {
             return true;
         }
-        if (!(obj instanceof uj1)) {
-            return false;
+        char cCharAt = str.charAt(i);
+        return z ? e02.an("pnbrqk", cCharAt) : e02.an("PNBRQK", cCharAt);
+    }
+
+    public static void b(char c2, String str, int i, ArrayList arrayList, int i2, char c3, rk0 rk0Var, int i3) {
+        if ((i3 & 32) == 0) {
+            c2 = c3;
         }
-        uj1 uj1Var = (uj1) obj;
-        return jq0.b(this.a, uj1Var.a) && this.b == uj1Var.b;
-    }
-
-    public final int hashCode() {
-        return Integer.hashCode(this.b) + (this.a.hashCode() * 31);
-    }
-
-    public final String toString() {
-        return "Scored(move=" + this.a + ", cp=" + this.b + ")";
+        if ((i3 & 64) != 0) {
+            rk0Var = new y91((byte) 23);
+        }
+        char[] charArray = str.toCharArray();
+        charArray.getClass();
+        charArray[i] = '.';
+        charArray[i2] = c2;
+        rk0Var.h(charArray);
+        arrayList.add(new String(charArray));
     }
 }

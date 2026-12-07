@@ -1,29 +1,86 @@
 package defpackage;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-import android.view.AbsSavedState;
-import com.google.android.material.sidesheet.SideSheetBehavior;
+import java.io.Serializable;
+import java.util.Collection;
+import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class rv1 extends g {
-    public static final Parcelable.Creator<rv1> CREATOR = new f((byte) 5);
-    public final int e;
+public final class rv1 extends a0 implements Serializable {
+    public static final rv1 d = new rv1(u01.pp);
+    public final u01 c;
 
-    public rv1(Parcel parcel, ClassLoader classLoader) {
-        super(parcel, classLoader);
-        this.e = parcel.readInt();
+    public rv1() {
+        this.c = new u01();
     }
 
-    @Override // defpackage.g, android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        super.writeToParcel(parcel, i);
-        parcel.writeInt(this.e);
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean add(Object obj) {
+        return this.c.a(obj) >= 0;
     }
 
-    public rv1(SideSheetBehavior sideSheetBehavior) {
-        super(AbsSavedState.EMPTY_STATE);
-        this.e = sideSheetBehavior.h;
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean addAll(Collection collection) {
+        collection.getClass();
+        this.c.c();
+        return super.addAll(collection);
+    }
+
+    @Override // defpackage.a0
+    public final int b() {
+        return this.c.kk;
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final void clear() {
+        this.c.clear();
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean contains(Object obj) {
+        return this.c.containsKey(obj);
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean isEmpty() {
+        return this.c.isEmpty();
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.Set
+    public final Iterator iterator() {
+        u01 u01Var = this.c;
+        u01Var.getClass();
+        return new r01(u01Var, (byte) 1);
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean remove(Object obj) {
+        u01 u01Var = this.c;
+        u01Var.c();
+        int iG = u01Var.g(obj);
+        if (iG < 0) {
+            return false;
+        }
+        u01Var.kk(iG);
+        return true;
+    }
+
+    @Override // java.util.AbstractSet, java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean removeAll(Collection collection) {
+        collection.getClass();
+        this.c.c();
+        return super.removeAll(collection);
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean retainAll(Collection collection) {
+        collection.getClass();
+        this.c.c();
+        return super.retainAll(collection);
+    }
+
+    public rv1(u01 u01Var) {
+        u01Var.getClass();
+        this.c = u01Var;
     }
 }

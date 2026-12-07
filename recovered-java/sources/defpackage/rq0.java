@@ -1,58 +1,52 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.Iterator;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class rq0 {
-    public final String a;
-    public final boolean b;
+public final class rq0 implements Iterator, cs0 {
     public final int c;
     public final int d;
-    public final boolean e;
+    public boolean e;
+    public int f;
 
-    public rq0(String str, boolean z, int i, int i2, boolean z2) {
-        str.getClass();
-        this.a = str;
-        this.b = z;
-        this.c = i;
+    public rq0(int i, int i2, int i3) {
+        this.c = i3;
         this.d = i2;
-        this.e = z2;
-        qo1 qo1Var = z.ll;
-        if (!z.ll.e(str)) {
-            e40.qq("Failed requirement.");
-            throw null;
+        boolean z = false;
+        if (i3 <= 0 ? i >= i2 : i <= i2) {
+            z = true;
         }
-        if (i < 0 || i >= 10001 || i2 < 0 || i2 >= 10001) {
-            e40.qq("Failed requirement.");
-            throw null;
-        }
+        this.e = z;
+        this.f = z ? i : i2;
     }
 
-    public final boolean a() {
-        return this.b && this.c == 0 && this.d == 0 && !this.e;
+    @Override // java.util.Iterator
+    public final boolean hasNext() {
+        return this.e;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // java.util.Iterator
+    public final /* bridge */ /* synthetic */ Object next() {
+        return Integer.valueOf(nextInt());
+    }
+
+    public final int nextInt() {
+        int i = this.f;
+        if (i != this.d) {
+            this.f = this.c + i;
+            return i;
         }
-        if (!(obj instanceof rq0)) {
-            return false;
+        if (this.e) {
+            this.e = false;
+            return i;
         }
-        rq0 rq0Var = (rq0) obj;
-        return jq0.b(this.a, rq0Var.a) && this.b == rq0Var.b && this.c == rq0Var.c && this.d == rq0Var.d && this.e == rq0Var.e;
+        m40.kk();
+        return 0;
     }
 
-    public final int hashCode() {
-        return Boolean.hashCode(this.e) + in0.d(this.d, in0.d(this.c, ow1.f(this.a.hashCode() * 31, 31, this.b), 31), 31);
-    }
-
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("ItemResult(itemId=");
-        sb.append(this.a);
-        sb.append(", done=");
-        sb.append(this.b);
-        sb.append(", tries=");
-        ow1.ww(sb, this.c, ", hints=", this.d, ", revealed=");
-        return ow1.ss(sb, this.e, ")");
+    @Override // java.util.Iterator
+    public final void remove() {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
     }
 }

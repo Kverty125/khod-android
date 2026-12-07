@@ -1,64 +1,58 @@
 package defpackage;
 
-import android.graphics.Rect;
-import android.view.accessibility.AccessibilityNodeInfo;
-import java.util.Comparator;
+import android.app.Activity;
+import android.app.AlertDialog;
+import android.widget.LinearLayout;
+import android.widget.ScrollView;
+import android.widget.TextView;
+import com.aero.khod.R;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class fh0 implements Comparator {
-    public final Rect a = new Rect();
-    public final Rect b = new Rect();
-    public final boolean c;
-    public final fn0 d;
+public abstract class fh0 {
+    public static final List a = uy.h3(new yg1(Integer.valueOf(R.string.onboarding_assistant_title), Integer.valueOf(R.string.onboarding_assistant_text)), new yg1(Integer.valueOf(R.string.onboarding_play_title), Integer.valueOf(R.string.onboarding_play_text)), new yg1(Integer.valueOf(R.string.onboarding_study_title), Integer.valueOf(R.string.onboarding_study_text)), new yg1(Integer.valueOf(R.string.onboarding_perms_title), Integer.valueOf(R.string.onboarding_perms_intro)), new yg1(Integer.valueOf(R.string.onboarding_a11y_title), Integer.valueOf(R.string.onboarding_a11y_text)), new yg1(Integer.valueOf(R.string.onboarding_overlay_title), Integer.valueOf(R.string.onboarding_overlay_text)), new yg1(Integer.valueOf(R.string.onboarding_notif_title), Integer.valueOf(R.string.onboarding_notif_text)));
 
-    public fh0(fn0 fn0Var, boolean z) {
-        this.c = z;
-        this.d = fn0Var;
+    public static void a(Activity activity, String str, gk0 gk0Var) {
+        activity.getClass();
+        float f = activity.getResources().getDisplayMetrics().density;
+        LinearLayout linearLayout = new LinearLayout(activity);
+        linearLayout.setOrientation(1);
+        int i = (int) (24.0f * f);
+        int i2 = (int) (8.0f * f);
+        linearLayout.setPadding(i, i2, i, i2);
+        c(linearLayout, activity, f, R.string.onboarding_intro, 15.0f, R.color.text_primary, 0, 192);
+        for (yg1 yg1Var : a) {
+            int iIntValue = ((Number) yg1Var.c).intValue();
+            int iIntValue2 = ((Number) yg1Var.d).intValue();
+            b(linearLayout, activity, f, iIntValue, 15.0f, R.color.text_primary, true, 14);
+            c(linearLayout, activity, f, iIntValue2, 14.0f, R.color.text_secondary, 2, 64);
+        }
+        c(linearLayout, activity, f, R.string.onboarding_footer, 13.0f, R.color.text_secondary, 16, 64);
+        yp1 yp1Var = new yp1();
+        AlertDialog.Builder title = new AlertDialog.Builder(activity).setTitle(R.string.onboarding_title);
+        ScrollView scrollView = new ScrollView(activity);
+        scrollView.addView(linearLayout);
+        title.setView(scrollView).setPositiveButton(R.string.onboarding_ok, new ma(yp1Var, (byte) 2)).setOnDismissListener(new dh0(str, activity, yp1Var, gk0Var)).show();
     }
 
-    @Override // java.util.Comparator
-    public final int compare(Object obj, Object obj2) {
-        this.d.getClass();
-        AccessibilityNodeInfo accessibilityNodeInfo = ((f3) obj).a;
-        Rect rect = this.a;
-        accessibilityNodeInfo.getBoundsInScreen(rect);
-        AccessibilityNodeInfo accessibilityNodeInfo2 = ((f3) obj2).a;
-        Rect rect2 = this.b;
-        accessibilityNodeInfo2.getBoundsInScreen(rect2);
-        int i = rect.top;
-        int i2 = rect2.top;
-        if (i < i2) {
-            return -1;
+    public static final void b(LinearLayout linearLayout, Activity activity, float f, int i, float f2, int i2, boolean z, int i3) {
+        TextView textView = new TextView(activity);
+        textView.setText(i);
+        textView.setTextSize(f2);
+        textView.setTextColor(activity.getColor(i2));
+        if (z) {
+            textView.setTypeface(textView.getTypeface(), 1);
+            le2.pp(textView, true);
         }
-        if (i > i2) {
-            return 1;
+        textView.setPadding(0, (int) (i3 * f), 0, 0);
+        linearLayout.addView(textView, new LinearLayout.LayoutParams(-1, -2));
+    }
+
+    public static /* synthetic */ void c(LinearLayout linearLayout, Activity activity, float f, int i, float f2, int i2, int i3, int i4) {
+        if ((i4 & 128) != 0) {
+            i3 = 0;
         }
-        int i3 = rect.left;
-        int i4 = rect2.left;
-        boolean z = this.c;
-        if (i3 < i4) {
-            return z ? 1 : -1;
-        }
-        if (i3 > i4) {
-            return z ? -1 : 1;
-        }
-        int i5 = rect.bottom;
-        int i6 = rect2.bottom;
-        if (i5 < i6) {
-            return -1;
-        }
-        if (i5 > i6) {
-            return 1;
-        }
-        int i7 = rect.right;
-        int i8 = rect2.right;
-        if (i7 < i8) {
-            return z ? 1 : -1;
-        }
-        if (i7 > i8) {
-            return z ? -1 : 1;
-        }
-        return 0;
+        b(linearLayout, activity, f, i, f2, i2, false, i3);
     }
 }

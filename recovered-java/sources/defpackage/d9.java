@@ -5,9 +5,9 @@ import android.content.SharedPreferences;
 import android.graphics.Bitmap;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class d9 implements fk0 {
+public final /* synthetic */ class d9 implements rk0 {
     public final /* synthetic */ byte c;
     public final /* synthetic */ Object d;
     public final /* synthetic */ Object e;
@@ -24,11 +24,11 @@ public final /* synthetic */ class d9 implements fk0 {
         this.h = obj5;
     }
 
-    @Override // defpackage.fk0
+    @Override // defpackage.rk0
     public final Object h(Object obj) {
         byte[] bArrE;
         byte b = this.c;
-        da2 da2Var = da2.a;
+        zb2 zb2Var = zb2.a;
         Object obj2 = this.h;
         Object obj3 = this.g;
         Object obj4 = this.f;
@@ -38,37 +38,37 @@ public final /* synthetic */ class d9 implements fk0 {
             case 0:
                 SharedPreferences sharedPreferences = (SharedPreferences) obj6;
                 int iIntValue = ((Integer) obj).intValue();
-                q31.e();
-                List list = je1.nn;
-                je1 je1VarB = je1.b(aq0.xx(sharedPreferences), 0, ((Number) je1.pp.get(iIntValue)).intValue(), 0, 0, false, false, false, 0, 0, 0, false, false, false, 8189);
+                i41.e();
+                List list = tf1.nn;
+                tf1 tf1VarB = tf1.b(bb2.ww(sharedPreferences), 0, ((Number) tf1.pp.get(iIntValue)).intValue(), 0, 0, false, false, false, 0, 0, 0, false, false, false, 8189);
                 SharedPreferences.Editor editorEdit = sharedPreferences.edit();
                 editorEdit.getClass();
-                aq0.d2(je1VarB, editorEdit);
+                bb2.c2(tf1VarB, editorEdit);
                 editorEdit.apply();
-                ((eu1) obj5).a();
-                i9.a(sharedPreferences, (eu1) obj4, (hf1) obj3, (h9) obj2);
+                ((vv1) obj5).a();
+                i9.a(sharedPreferences, (vv1) obj4, (sg1) obj3, (h9) obj2);
                 break;
             default:
                 Context context = (Context) obj6;
                 String str = (String) obj5;
                 String str2 = (String) obj4;
-                lh lhVar = (lh) obj3;
+                qh qhVar = (qh) obj3;
                 String str3 = (String) obj2;
                 Bitmap bitmap = (Bitmap) obj;
                 bitmap.getClass();
                 try {
-                    bArrE = ah.a.e(bitmap);
+                    bArrE = fh.a.e(bitmap);
                 } catch (Throwable unused) {
                     bArrE = null;
                 }
                 byte[] bArr = bArrE;
                 if (bArr != null) {
-                    ah.mm(context, "sampled_board", str, str2, lhVar, str3, bArr, new i1((byte) 9));
+                    fh.mm(context, "sampled_board", str, str2, qhVar, str3, bArr, new i1((byte) 9));
                 } else {
-                    ah.f(context, false, false);
+                    fh.f(context, false, false);
                 }
                 break;
         }
-        return da2Var;
+        return zb2Var;
     }
 }

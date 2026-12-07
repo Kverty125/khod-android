@@ -2,7 +2,7 @@ package defpackage;
 
 import android.util.Log;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class r9 {
     public boolean a;
@@ -22,14 +22,14 @@ public final class r9 {
         if (i < 0 || str.length() - i < 0) {
             throw new IllegalArgumentException();
         }
-        if (((fn0) this.b) == null) {
+        if (((rn0) this.b) == null) {
             return a();
         }
         char c = 0;
         c = 2;
         for (int i2 = 0; i2 < i && c == 2; i2++) {
             byte directionality = Character.getDirectionality(str.charAt(i2));
-            r9 r9Var = p52.a;
+            r9 r9Var = m72.a;
             if (directionality == 0) {
                 c = 1;
                 continue;
@@ -59,30 +59,30 @@ public final class r9 {
 
     public final boolean c(String str) {
         str.getClass();
-        qo1 qo1Var = dh.a;
-        vg vgVarTt = dh.tt(str);
-        if (vgVarTt == null) {
+        gq1 gq1Var = ih.a;
+        wg wgVarTt = ih.tt(str);
+        if (wgVarTt == null) {
             return false;
         }
-        int iJ3 = fn0.j3(vgVarTt);
+        int iGo = rn0.go(wgVarTt);
         Integer num = (Integer) this.b;
-        this.b = Integer.valueOf(iJ3);
-        if (this.a || num == null || num.intValue() <= 8 || iJ3 > 8 || vgVarTt.pp() || d41.vv(vgVarTt).isEmpty()) {
+        this.b = Integer.valueOf(iGo);
+        if (this.a || num == null || num.intValue() <= 8 || iGo > 8 || wgVarTt.pp() || v41.ss(wgVarTt).isEmpty()) {
             return false;
         }
         this.a = true;
         return true;
     }
 
-    public final void d(vq2 vq2Var) {
+    public final void d(us2 us2Var) {
         if (this.a) {
-            int i = xl2.a;
+            int i = wn2.a;
             Log.isLoggable("BillingLogger", 5);
         } else {
             try {
-                ((rf2) this.b).g0(new qb(vq2Var));
+                ((da2) this.b).b(new qb(us2Var));
             } catch (Throwable unused) {
-                int i2 = xl2.a;
+                int i2 = wn2.a;
                 Log.isLoggable("BillingLogger", 5);
             }
         }
@@ -92,8 +92,8 @@ public final class r9 {
         this.b = obj;
     }
 
-    public r9(fn0 fn0Var, boolean z) {
-        this(fn0Var);
+    public r9(rn0 rn0Var, boolean z) {
+        this(rn0Var);
         this.a = z;
     }
 }

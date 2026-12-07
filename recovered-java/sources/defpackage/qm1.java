@@ -1,22 +1,30 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.io.Serializable;
+import java.util.HashMap;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public enum qm1 {
-    d("1"),
-    e("2"),
-    f("3"),
-    g("4"),
-    h("5"),
-    ii("6"),
-    jj("7"),
-    kk("8"),
-    ll("");
+public abstract class qm1 {
+    public static final xh2 a;
 
-    public static final qm1[] mm = values();
-    public final String c;
-
-    qm1(String str) {
-        this.c = str;
+    static {
+        HashMap map = new HashMap();
+        HashMap map2 = new HashMap();
+        map.put(qm1.class, fb.a);
+        map2.remove(qm1.class);
+        map.put(my.class, bb.a);
+        map2.remove(my.class);
+        map.put(g82.class, hb.a);
+        map2.remove(g82.class);
+        map.put(vx0.class, eb.a);
+        map2.remove(vx0.class);
+        map.put(tx0.class, db.a);
+        map2.remove(tx0.class);
+        map.put(in0.class, cb.a);
+        map2.remove(in0.class);
+        map.put(b02.class, gb.a);
+        map2.remove(b02.class);
+        a = new xh2((Object) new HashMap(map), (Serializable) new HashMap(map2));
     }
 }

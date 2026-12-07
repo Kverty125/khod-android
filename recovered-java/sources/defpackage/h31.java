@@ -1,21 +1,45 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
-/* JADX INFO: loaded from: classes.dex */
-public final class h31 {
-    public final yw1 a;
-    public final yw1 b;
-    public final yw1 c;
-    public final yw1 d;
-    public final boolean e;
+import android.content.Context;
+import android.os.Build;
+import android.widget.PopupWindow;
+import java.lang.reflect.Method;
 
-    public h31(yw1 yw1Var, yw1 yw1Var2, yw1 yw1Var3, yw1 yw1Var4, boolean z) {
-        yw1Var.getClass();
-        yw1Var2.getClass();
-        this.a = yw1Var;
-        this.b = yw1Var2;
-        this.c = yw1Var3;
-        this.d = yw1Var4;
-        this.e = z;
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: loaded from: classes.dex */
+public final class h31 extends mv0 implements v21 {
+    public static final Method b1;
+    public ag b0;
+
+    static {
+        try {
+            if (Build.VERSION.SDK_INT <= 28) {
+                b1 = PopupWindow.class.getDeclaredMethod("setTouchModal", Boolean.TYPE);
+            }
+        } catch (NoSuchMethodException unused) {
+        }
+    }
+
+    @Override // defpackage.mv0
+    public final n90 a(Context context, boolean z) {
+        g31 g31Var = new g31(context, z);
+        g31Var.setHoverListener(this);
+        return g31Var;
+    }
+
+    @Override // defpackage.v21
+    public final void ii(t21 t21Var, w21 w21Var) {
+        ag agVar = this.b0;
+        if (agVar != null) {
+            agVar.ii(t21Var, w21Var);
+        }
+    }
+
+    @Override // defpackage.v21
+    public final void jj(t21 t21Var, w21 w21Var) {
+        ag agVar = this.b0;
+        if (agVar != null) {
+            agVar.jj(t21Var, w21Var);
+        }
     }
 }

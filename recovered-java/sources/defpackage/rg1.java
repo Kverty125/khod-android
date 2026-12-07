@@ -1,29 +1,33 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class rg1 {
-    public static final rg1 c;
-    public static final rg1 d;
-    public static final /* synthetic */ rg1[] e;
+    public final int a;
+    public final String b;
 
-    static {
-        rg1 rg1Var = new rg1("ABSOLUTE", 0);
-        c = rg1Var;
-        rg1 rg1Var2 = new rg1("RELATIVE", 1);
-        d = rg1Var2;
-        rg1[] rg1VarArr = {rg1Var, rg1Var2};
-        e = rg1VarArr;
-        oy.ll(rg1VarArr);
+    public rg1(String str, int i) {
+        str.getClass();
+        this.a = i;
+        this.b = str;
     }
 
-    public static rg1 valueOf(String str) {
-        return (rg1) Enum.valueOf(rg1.class, str);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof rg1)) {
+            return false;
+        }
+        rg1 rg1Var = (rg1) obj;
+        return this.a == rg1Var.a && yq0.a(this.b, rg1Var.b);
     }
 
-    public static rg1[] values() {
-        return (rg1[]) e.clone();
+    public final int hashCode() {
+        return this.b.hashCode() + (Integer.hashCode(this.a) * 31);
+    }
+
+    public final String toString() {
+        return "Entry(color=" + this.a + ", text=" + this.b + ")";
     }
 }

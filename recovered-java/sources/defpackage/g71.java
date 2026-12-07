@@ -1,20 +1,42 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class g71 implements y60, tw {
-    public static final g71 c = new g71();
+public final class g71 {
+    public final String a;
+    public final Boolean b;
+    public final Boolean c;
 
-    @Override // defpackage.y60
-    public final void a() {
+    public g71(String str, Boolean bool, Boolean bool2) {
+        this.a = str;
+        this.b = bool;
+        this.c = bool2;
     }
 
-    @Override // defpackage.tw
-    public final boolean c(Throwable th) {
-        return false;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof g71)) {
+            return false;
+        }
+        g71 g71Var = (g71) obj;
+        return yq0.a(this.a, g71Var.a) && yq0.a(this.b, g71Var.b) && yq0.a(this.c, g71Var.c);
+    }
+
+    public final int hashCode() {
+        int iHashCode = this.a.hashCode() * 31;
+        Boolean bool = this.b;
+        int iHashCode2 = (iHashCode + (bool == null ? 0 : bool.hashCode())) * 31;
+        Boolean bool2 = this.c;
+        return iHashCode2 + (bool2 != null ? bool2.hashCode() : 0);
     }
 
     public final String toString() {
-        return "NonDisposableHandle";
+        return "NetState(kind=" + this.a + ", validated=" + this.b + ", saver=" + this.c + ")";
+    }
+
+    public /* synthetic */ g71() {
+        this("unknown", null, null);
     }
 }

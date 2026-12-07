@@ -1,201 +1,167 @@
-.class public final synthetic Lhr0;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Lj81;
+.class public final enum Lhr0;
+.super Ljava/lang/Enum;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# instance fields
-.field public final synthetic a:B
+# static fields
+.field public static final enum c:Lhr0;
+
+.field public static final enum d:Lhr0;
+
+.field public static final enum e:Lhr0;
+
+.field public static final enum f:Lhr0;
+
+.field public static final synthetic g:[Lhr0;
 
 
 # direct methods
-.method public synthetic constructor <init>(B)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    iput-byte p1, p0, Lhr0;->a:B
+    new-instance v0, Lhr0;
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-string v1, "WRONG"
 
     .line 4
     .line 5
-    .line 6
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 1
-
-    .line 1
-    iget-byte p0, p0, Lhr0;->a:B
-
-    .line 2
-    .line 3
-    const-string v0, "Couldn\'t find encoder for type "
-
-    .line 4
-    .line 5
-    packed-switch p0, :pswitch_data_0
+    const/4 v2, 0x0
 
     .line 6
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 7
     .line 8
-    new-instance p0, Lhb0;
-
     .line 9
+    sput-object v0, Lhr0;->c:Lhr0;
+
     .line 10
-    new-instance p2, Ljava/lang/StringBuilder;
-
     .line 11
-    .line 12
-    invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    new-instance v1, Lhr0;
 
+    .line 12
     .line 13
+    const-string v2, "ILLEGAL"
+
     .line 14
     .line 15
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    const/4 v3, 0x1
 
     .line 16
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 17
     .line 18
-    move-result-object p1
-
     .line 19
-    invoke-virtual {p1}, Ljava/lang/Class;->getCanonicalName()Ljava/lang/String;
+    sput-object v1, Lhr0;->d:Lhr0;
 
     .line 20
     .line 21
-    .line 22
-    move-result-object p1
+    new-instance v2, Lhr0;
 
+    .line 22
     .line 23
-    invoke-virtual {p2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const-string v3, "CONTINUE"
 
     .line 24
     .line 25
+    const/4 v4, 0x2
+
     .line 26
-    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 27
     .line 28
     .line 29
-    move-result-object p1
+    sput-object v2, Lhr0;->e:Lhr0;
 
     .line 30
-    invoke-direct {p0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
-
     .line 31
+    new-instance v3, Lhr0;
+
     .line 32
     .line 33
-    throw p0
+    const-string v4, "SOLVED"
 
     .line 34
-    :pswitch_0
-    check-cast p1, Ljava/util/Map$Entry;
-
     .line 35
+    const/4 v5, 0x3
+
     .line 36
-    check-cast p2, Lk81;
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 37
     .line 38
-    sget-object p0, Lel1;->f:Lzf0;
-
     .line 39
-    .line 40
-    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+    sput-object v3, Lhr0;->f:Lhr0;
 
+    .line 40
     .line 41
+    filled-new-array {v0, v1, v2, v3}, [Lhr0;
+
     .line 42
     .line 43
+    .line 44
     move-result-object v0
 
-    .line 44
-    invoke-interface {p2, p0, v0}, Lk81;->a(Lzf0;Ljava/lang/Object;)Lk81;
-
     .line 45
+    sput-object v0, Lhr0;->g:[Lhr0;
+
     .line 46
     .line 47
-    sget-object p0, Lel1;->g:Lzf0;
+    invoke-static {v0}, Lr40;->qq([Ljava/lang/Enum;)Lhd0;
 
     .line 48
     .line 49
-    invoke-interface {p1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
-
     .line 50
-    .line 51
-    .line 52
-    move-result-object p1
-
-    .line 53
-    invoke-interface {p2, p0, p1}, Lk81;->a(Lzf0;Ljava/lang/Object;)Lk81;
-
-    .line 54
-    .line 55
-    .line 56
     return-void
+.end method
 
-    .line 57
-    :pswitch_1
-    new-instance p0, Lhb0;
+.method public static valueOf(Ljava/lang/String;)Lhr0;
+    .locals 1
 
-    .line 58
-    .line 59
-    new-instance p2, Ljava/lang/StringBuilder;
+    .line 1
+    const-class v0, Lhr0;
 
-    .line 60
-    .line 61
-    invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
-    .line 62
-    .line 63
-    .line 64
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
 
-    .line 65
-    .line 66
-    .line 67
-    move-result-object p1
+    .line 7
+    check-cast p0, Lhr0;
 
-    .line 68
-    invoke-virtual {p1}, Ljava/lang/Class;->getCanonicalName()Ljava/lang/String;
+    .line 8
+    .line 9
+    return-object p0
+.end method
 
-    .line 69
-    .line 70
-    .line 71
-    move-result-object p1
+.method public static values()[Lhr0;
+    .locals 1
 
-    .line 72
-    invoke-virtual {p2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 1
+    sget-object v0, Lhr0;->g:[Lhr0;
 
-    .line 73
-    .line 74
-    .line 75
-    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
 
-    .line 76
-    .line 77
-    .line 78
-    move-result-object p1
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
 
-    .line 79
-    invoke-direct {p0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+    .line 7
+    check-cast v0, [Lhr0;
 
-    .line 80
-    .line 81
-    .line 82
-    throw p0
-
-    .line 83
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 8
+    .line 9
+    return-object v0
 .end method

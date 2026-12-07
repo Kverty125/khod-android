@@ -14,35 +14,36 @@ import java.util.LinkedHashMap;
 import java.util.LinkedHashSet;
 import java.util.Map;
 import java.util.Set;
+import org.json.JSONException;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class q9 {
     public static final q9 a;
-    public static final jl b;
+    public static final kq b;
     public static final LinkedHashMap c;
     public static final HashMap d;
     public static final HashMap e;
-    public static final ja2 f;
-    public static final aw g;
+    public static final fc2 f;
+    public static final tl g;
 
     static {
         q9 q9Var = new q9();
         a = q9Var;
-        b = new jl(new a8((byte) 7), new a8((byte) 8), new a8((byte) 9), new i1((byte) 4));
+        b = new kq(new a8((byte) 7), new a8((byte) 8), new a8((byte) 9), new i1((byte) 4));
         c = new LinkedHashMap();
         d = new HashMap();
         e = new HashMap();
         i2 i2Var = new i2((byte) 11);
-        uq1 uq1Var = uq1.jj;
-        ja2 ja2Var = new ja2();
-        ja2Var.c = i2Var;
-        ja2Var.d = uq1Var;
-        f = ja2Var;
+        ks1 ks1Var = ks1.ii;
+        fc2 fc2Var = new fc2();
+        fc2Var.c = i2Var;
+        fc2Var.d = ks1Var;
+        f = fc2Var;
         int i = 0;
         int i2 = 1;
         Class<q9> cls = q9.class;
-        g = new aw(new i1((byte) 5), new h4(i2, q9Var, cls, "hideView", "hideView(Landroid/view/View;)V", i, (byte) 1), new h4(i2, q9Var, cls, "showAgain", "showAgain(Landroid/view/View;)V", i, (byte) 2), new h4(i2, q9Var, cls, "removeLater", "removeLater(Landroid/view/View;)V", i, (byte) 3), new a8((byte) 10));
+        g = new tl(new i1((byte) 5), new h4(i2, q9Var, cls, "hideView", "hideView(Landroid/view/View;)V", i, (byte) 1), new h4(i2, q9Var, cls, "showAgain", "showAgain(Landroid/view/View;)V", i, (byte) 2), new h4(i2, q9Var, cls, "removeLater", "removeLater(Landroid/view/View;)V", i, (byte) 3), new a8((byte) 10));
     }
 
     public static void a(View view, Context context) {
@@ -56,11 +57,11 @@ public final class q9 {
         layoutParams2.flags = (!context.getSharedPreferences("chess_prefs", 0).getBoolean("hideInRecordings", false) || Build.VERSION.SDK_INT < 34) ? i & (-8193) : i | 8192;
     }
 
-    public static void b(WindowManager windowManager, View view, Context context) {
+    public static void b(WindowManager windowManager, View view, Context context) throws JSONException {
         a(view, context);
-        aw awVar = g;
-        if (((LinkedHashSet) awVar.g).contains(view) && ((LinkedHashSet) awVar.g).remove(view)) {
-            ((h4) awVar.d).h(view);
+        tl tlVar = g;
+        if (((LinkedHashSet) tlVar.g).contains(view) && ((LinkedHashSet) tlVar.g).remove(view)) {
+            ((h4) tlVar.d).h(view);
             try {
                 windowManager.updateViewLayout(view, view.getLayoutParams());
                 return;
@@ -71,22 +72,22 @@ public final class q9 {
     }
 
     public static void c(ContextWrapper contextWrapper) {
-        if1 if1Var;
-        e();
-        jl jlVar = b;
-        jlVar.getClass();
-        LinkedHashMap linkedHashMap = (LinkedHashMap) jlVar.h;
-        Iterator it = f01.f2(linkedHashMap).entrySet().iterator();
+        tg1 tg1Var;
+        f();
+        kq kqVar = b;
+        kqVar.getClass();
+        LinkedHashMap linkedHashMap = (LinkedHashMap) kqVar.h;
+        Iterator it = x01.i0(linkedHashMap).entrySet().iterator();
         while (true) {
             if (!it.hasNext()) {
                 break;
             }
             Map.Entry entry = (Map.Entry) it.next();
             Object key = entry.getKey();
-            m9 m9Var = ((if1) entry.getValue()).a;
+            m9 m9Var = ((tg1) entry.getValue()).a;
             key.getClass();
-            if ((m9Var.a == contextWrapper) && (if1Var = (if1) linkedHashMap.remove(key)) != null && if1Var.b) {
-                ((a8) jlVar.e).g(key, if1Var.a);
+            if ((m9Var.a == contextWrapper) && (tg1Var = (tg1) linkedHashMap.remove(key)) != null && tg1Var.b) {
+                ((a8) kqVar.e).g(key, tg1Var.a);
             }
         }
         Set setEntrySet = c.entrySet();
@@ -101,7 +102,16 @@ public final class q9 {
         }
     }
 
-    public static int d() {
+    public static void d(WindowManager.LayoutParams layoutParams) {
+        int i = Build.VERSION.SDK_INT;
+        if (i >= 30) {
+            layoutParams.layoutInDisplayCutoutMode = 3;
+        } else if (i >= 28) {
+            layoutParams.layoutInDisplayCutoutMode = 1;
+        }
+    }
+
+    public static int e() {
         Collection collectionValues = ((LinkedHashMap) b.h).values();
         collectionValues.getClass();
         int i = 0;
@@ -110,22 +120,22 @@ public final class q9 {
         }
         Iterator it = collectionValues.iterator();
         while (it.hasNext()) {
-            if (!((if1) it.next()).b && (i = i + 1) < 0) {
-                oy.j3();
+            if (!((tg1) it.next()).b && (i = i + 1) < 0) {
+                uy.i3();
                 throw null;
             }
         }
         return i;
     }
 
-    public static void e() {
-        if (jq0.b(Looper.myLooper(), Looper.getMainLooper())) {
+    public static void f() {
+        if (yq0.a(Looper.myLooper(), Looper.getMainLooper())) {
             return;
         }
-        e40.f("Check failed.");
+        m40.f("Check failed.");
     }
 
-    public static void f(View view) {
+    public static void g(View view) {
         l9 l9Var = (l9) d.remove(view);
         if (l9Var != null) {
             ViewGroup.LayoutParams layoutParams = view.getLayoutParams();
@@ -138,35 +148,35 @@ public final class q9 {
         }
     }
 
-    public static void g(WindowManager windowManager, View view) {
+    public static void h(WindowManager windowManager, View view) {
         if (!(view.getLayoutParams() instanceof WindowManager.LayoutParams)) {
             try {
                 windowManager.removeViewImmediate(view);
             } catch (IllegalArgumentException unused) {
             }
-            f(view);
+            g(view);
             return;
         }
         HashMap map = e;
         map.put(view, windowManager);
         try {
-            aw awVar = g;
-            h4 h4Var = (h4) awVar.c;
-            LinkedHashSet linkedHashSet = (LinkedHashSet) awVar.g;
+            tl tlVar = g;
+            h4 h4Var = (h4) tlVar.c;
+            LinkedHashSet linkedHashSet = (LinkedHashSet) tlVar.g;
             h4Var.h(view);
             linkedHashSet.add(view);
-            if (awVar.a || linkedHashSet.isEmpty()) {
+            if (tlVar.a || linkedHashSet.isEmpty()) {
                 return;
             }
-            awVar.a = true;
-            ((i1) awVar.b).h(new y((Object) awVar, (byte) 16));
+            tlVar.a = true;
+            ((i1) tlVar.b).h(new y(tlVar, (byte) 16));
         } catch (Throwable th) {
             map.remove(view);
             throw th;
         }
     }
 
-    public static p9 h(Context context) {
+    public static p9 ii(Context context) {
         context.getClass();
         Object systemService = context.getSystemService("window");
         systemService.getClass();

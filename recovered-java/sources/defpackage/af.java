@@ -2,7 +2,7 @@ package defpackage;
 
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class af {
     public final cg a;
@@ -26,11 +26,11 @@ public final class af {
             return false;
         }
         af afVar = (af) obj;
-        return jq0.b(this.a, afVar.a) && jq0.b(this.b, afVar.b) && jq0.b(this.c, afVar.c);
+        return yq0.a(this.a, afVar.a) && yq0.a(this.b, afVar.b) && yq0.a(this.c, afVar.c);
     }
 
     public final int hashCode() {
-        return this.c.hashCode() + in0.g(this.a.hashCode() * 31, 31, this.b);
+        return this.c.hashCode() + uj0.g(this.a.hashCode() * 31, 31, this.b);
     }
 
     public final String toString() {

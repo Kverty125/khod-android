@@ -2,24 +2,25 @@ package defpackage;
 
 /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
 /* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class d02 {
     public static final d02 c;
     public static final d02 d;
     public static final d02 e;
-    public static final /* synthetic */ d02[] f;
+    public static final d02 f;
+    public static final /* synthetic */ d02[] g;
 
     static {
-        d02 d02Var = new d02("PRO_ONLY", 0);
+        d02 d02Var = new d02("NONE", 0);
         c = d02Var;
-        d02 d02Var2 = new d02("TOO_MANY", 1);
+        d02 d02Var2 = new d02("LEVELS", 1);
         d = d02Var2;
-        d02 d02Var3 = new d02("LAST_ONE", 2);
+        d02 d02Var3 = new d02("SKILL_LEVEL", 2);
         e = d02Var3;
-        d02[] d02VarArr = {d02Var, d02Var2, d02Var3};
-        f = d02VarArr;
-        oy.ll(d02VarArr);
+        d02 d02Var4 = new d02("UCI_ELO", 3);
+        f = d02Var4;
+        g = new d02[]{d02Var, d02Var2, d02Var3, d02Var4, new d02("NODES", 4)};
     }
 
     public static d02 valueOf(String str) {
@@ -27,6 +28,6 @@ public final class d02 {
     }
 
     public static d02[] values() {
-        return (d02[]) f.clone();
+        return (d02[]) g.clone();
     }
 }

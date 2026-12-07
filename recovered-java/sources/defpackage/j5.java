@@ -4,7 +4,7 @@ import android.content.Context;
 import android.content.IntentFilter;
 import android.view.MenuItem;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class j5 {
     public Object a;
@@ -30,22 +30,22 @@ public abstract class j5 {
     public abstract int e();
 
     public final MenuItem f(MenuItem menuItem) {
-        if (!(menuItem instanceof b12)) {
+        if (!(menuItem instanceof z22)) {
             return menuItem;
         }
-        b12 b12Var = (b12) menuItem;
-        wv1 wv1Var = (wv1) this.b;
-        if (wv1Var == null) {
-            wv1Var = new wv1(0);
-            this.b = wv1Var;
+        z22 z22Var = (z22) menuItem;
+        nx1 nx1Var = (nx1) this.b;
+        if (nx1Var == null) {
+            nx1Var = new nx1(0);
+            this.b = nx1Var;
         }
-        MenuItem menuItem2 = (MenuItem) wv1Var.get(b12Var);
+        MenuItem menuItem2 = (MenuItem) nx1Var.get(z22Var);
         if (menuItem2 != null) {
             return menuItem2;
         }
-        i21 i21Var = new i21((Context) this.a, b12Var);
-        ((wv1) this.b).put(b12Var, i21Var);
-        return i21Var;
+        a31 a31Var = new a31((Context) this.a, z22Var);
+        ((nx1) this.b).put(z22Var, a31Var);
+        return a31Var;
     }
 
     public abstract void g();

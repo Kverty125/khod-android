@@ -1,17 +1,25 @@
 package defpackage;
 
-import java.util.concurrent.Executor;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class dp2 {
-    public static final dp2 d = new dp2(null, null);
-    public final Runnable a;
-    public final Executor b;
-    public dp2 c;
+public final class dp2 implements qm2 {
+    public final /* synthetic */ byte c;
+    public final y61 d;
 
-    public dp2(Runnable runnable, Executor executor) {
-        this.a = runnable;
-        this.b = executor;
+    public /* synthetic */ dp2(y61 y61Var, byte b) {
+        this.c = b;
+        this.d = y61Var;
+    }
+
+    @Override // defpackage.qm2
+    public final Object ii() {
+        byte b = this.c;
+        y61 y61Var = this.d;
+        switch (b) {
+            case 0:
+                return new xn2(((x30) y61Var.c).a);
+            default:
+                return new vt2(((x30) y61Var.c).a);
+        }
     }
 }

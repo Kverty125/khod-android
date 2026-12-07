@@ -8,7 +8,7 @@ import java.util.concurrent.LinkedBlockingQueue;
 import java.util.concurrent.ThreadPoolExecutor;
 import java.util.concurrent.TimeUnit;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final /* synthetic */ class s4 implements Runnable {
     public final /* synthetic */ byte c;
@@ -19,10 +19,10 @@ public final /* synthetic */ class s4 implements Runnable {
         this.d = context;
     }
 
-    /* JADX WARN: Code duplicated, block: B:29:0x008f  */
+    /* JADX WARN: Code duplicated, block: B:31:0x0099  */
     @Override // java.lang.Runnable
     public final void run() {
-        ow0 ow0Var;
+        dx0 dx0Var;
         Object systemService;
         Context context;
         byte b = this.c;
@@ -48,21 +48,21 @@ public final /* synthetic */ class s4 implements Runnable {
                                 }
                             }
                             if (systemService != null) {
-                                ow0Var = new ow0(new pw0(u4.a(systemService)));
+                                dx0Var = new dx0(new ex0(u4.a(systemService)));
                             } else {
-                                ow0Var = ow0.b;
+                                dx0Var = dx0.b;
                             }
                         } else {
-                            ow0Var = y4.e;
-                            if (ow0Var == null) {
-                                ow0Var = ow0.b;
+                            dx0Var = y4.e;
+                            if (dx0Var == null) {
+                                dx0Var = dx0.b;
                             }
                         }
-                        if (ow0Var.a.a.isEmpty()) {
-                            String strI0 = j40.i0(context2);
+                        if (dx0Var.a.a.isEmpty()) {
+                            String strE3 = r40.e3(context2);
                             Object systemService2 = context2.getSystemService("locale");
                             if (systemService2 != null) {
-                                u4.b(systemService2, t4.a(strI0));
+                                u4.b(systemService2, t4.a(strE3));
                             }
                         }
                         context2.getPackageManager().setComponentEnabledSetting(componentName, 1, 1);
@@ -73,7 +73,7 @@ public final /* synthetic */ class s4 implements Runnable {
             case 1:
                 try {
                     context2.getClass();
-                    fn0.oo(context2);
+                    rn0.oo(context2);
                 } catch (Throwable unused) {
                     return;
                 }
@@ -81,8 +81,17 @@ public final /* synthetic */ class s4 implements Runnable {
             case 2:
                 new ThreadPoolExecutor(0, 1, 0L, TimeUnit.MILLISECONDS, new LinkedBlockingQueue()).execute(new s4(context2, (byte) 3));
                 break;
+            case 3:
+                km2.f2(context2, new n8((byte) 1), km2.c, false);
+                break;
             default:
-                oy.to(context2, new n8((byte) 1), oy.f, false);
+                try {
+                    s02 s02Var = s02.a;
+                    context2.getClass();
+                    s02.a.b(context2, "https://chess.extension-bot.com", (6 & 2) == 0);
+                } catch (Exception unused2) {
+                    return;
+                }
                 break;
         }
     }

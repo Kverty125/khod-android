@@ -1,26 +1,45 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
-/* JADX INFO: loaded from: classes.dex */
-public final class mb0 extends ob0 {
-    public final String a;
+import java.util.Arrays;
 
-    public mb0(String str) {
-        this.a = str;
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: loaded from: classes.dex */
+public final class mb0 {
+    public final pb0 a;
+    public final byte[] b;
+
+    public mb0(pb0 pb0Var, byte[] bArr) {
+        if (pb0Var == null) {
+            m40.ss("encoding is null");
+            throw null;
+        }
+        if (bArr == null) {
+            m40.ss("bytes is null");
+            throw null;
+        }
+        this.a = pb0Var;
+        this.b = bArr;
     }
 
     public final boolean equals(Object obj) {
-        if (this != obj) {
-            return (obj instanceof mb0) && this.a.equals(((mb0) obj).a);
+        if (this == obj) {
+            return true;
         }
-        return true;
+        if (!(obj instanceof mb0)) {
+            return false;
+        }
+        mb0 mb0Var = (mb0) obj;
+        if (this.a.equals(mb0Var.a)) {
+            return Arrays.equals(this.b, mb0Var.b);
+        }
+        return false;
     }
 
     public final int hashCode() {
-        return this.a.hashCode();
+        return ((this.a.hashCode() ^ 1000003) * 1000003) ^ Arrays.hashCode(this.b);
     }
 
     public final String toString() {
-        return ow1.oo("Failed(message=", this.a, ")");
+        return "EncodedPayload{encoding=" + this.a + ", bytes=[...]}";
     }
 }

@@ -3,9 +3,9 @@ package defpackage;
 import android.view.View;
 import androidx.appcompat.view.menu.ActionMenuItemView;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class be extends fi0 {
+public final class be extends qi0 {
     public final /* synthetic */ byte ll = 0;
     public final /* synthetic */ View mm;
 
@@ -15,8 +15,8 @@ public final class be extends fi0 {
         this.mm = actionMenuItemView;
     }
 
-    @Override // defpackage.fi0
-    public final mv1 b() {
+    @Override // defpackage.qi0
+    public final dx1 b() {
         in inVar;
         byte b = this.ll;
         View view = this.mm;
@@ -36,23 +36,23 @@ public final class be extends fi0 {
         }
     }
 
-    @Override // defpackage.fi0
+    @Override // defpackage.qi0
     public final boolean c() {
-        mv1 mv1VarB;
+        dx1 dx1VarB;
         byte b = this.ll;
         View view = this.mm;
         switch (b) {
             case 0:
                 ActionMenuItemView actionMenuItemView = (ActionMenuItemView) view;
-                a21 a21Var = actionMenuItemView.mm;
-                return a21Var != null && a21Var.a(actionMenuItemView.jj) && (mv1VarB = b()) != null && mv1VarB.b();
+                s21 s21Var = actionMenuItemView.mm;
+                return s21Var != null && s21Var.a(actionMenuItemView.jj) && (dx1VarB = b()) != null && dx1VarB.b();
             default:
                 ((as) view).f.ll();
                 return true;
         }
     }
 
-    @Override // defpackage.fi0
+    @Override // defpackage.qi0
     public final boolean d() {
         switch (this.ll) {
             case 1:

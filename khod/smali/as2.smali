@@ -1,50 +1,140 @@
 .class public final Las2;
-.super Llr2;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Lyz1;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# virtual methods
-.method public final ii(Ljava/lang/Object;)Z
-    .locals 2
+# instance fields
+.field public final ii:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
+.field public final jj:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
+.field public final kk:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
+.field public final ll:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
+.field public final mm:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
+
+# direct methods
+.method public constructor <init>(Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;)V
+    .locals 0
 
     .line 1
-    sget-object p1, Llr2;->h:Lj40;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const/4 v0, 0x0
-
     .line 4
-    sget-object v1, Llr2;->ii:Ljava/lang/Object;
+    iput-object p1, p0, Las2;->ii:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
     .line 5
     .line 6
-    invoke-virtual {p1, p0, v0, v1}, Lj40;->is(Llr2;Ljava/lang/Object;Ljava/lang/Object;)Z
+    iput-object p2, p0, Las2;->jj:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
     .line 7
     .line 8
-    .line 9
-    move-result p1
+    iput-object p3, p0, Las2;->kk:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
+    .line 9
     .line 10
-    if-eqz p1, :cond_0
+    iput-object p4, p0, Las2;->ll:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
     .line 11
     .line 12
-    invoke-static {p0}, Llr2;->d(Llr2;)V
+    iput-object p5, p0, Las2;->mm:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
     .line 13
     .line 14
-    .line 15
-    const/4 p0, 0x1
+    return-void
+.end method
 
-    .line 16
+
+# virtual methods
+.method public final m(Lct2;Lct2;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Las2;->jj:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1, p2}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->lazySet(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final n(Lct2;Ljava/lang/Thread;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Las2;->ii:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1, p2}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->lazySet(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final o(Lkt2;Lcr2;Lcr2;)Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Las2;->ll:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
+    .line 2
+    .line 3
+    invoke-static {p0, p1, p2, p3}, Lkm2;->g0(Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Lkt2;Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
     return p0
+.end method
 
-    .line 17
-    :cond_0
-    const/4 p0, 0x0
+.method public final p(Lkt2;Ljava/lang/Object;Ljava/lang/Object;)Z
+    .locals 0
 
-    .line 18
+    .line 1
+    iget-object p0, p0, Las2;->mm:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
+    .line 2
+    .line 3
+    invoke-static {p0, p1, p2, p3}, Lkm2;->g0(Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Lkt2;Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final q(Lkt2;Lct2;Lct2;)Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Las2;->kk:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
+    .line 2
+    .line 3
+    invoke-static {p0, p1, p2, p3}, Lkm2;->g0(Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Lkt2;Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
     return p0
 .end method

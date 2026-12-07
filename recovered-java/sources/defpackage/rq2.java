@@ -1,19 +1,28 @@
 package defpackage;
 
-import java.util.Arrays;
+import android.os.Bundle;
+import com.google.android.gms.common.internal.a;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class rq2 extends fq2 {
-    public final byte[] c;
+public final class rq2 extends em2 {
+    public final /* synthetic */ a g;
 
-    public rq2(byte[] bArr) {
-        super(Arrays.copyOfRange(bArr, 0, 25));
-        this.c = bArr;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public rq2(a aVar, int i, Bundle bundle) {
+        super(aVar, i, bundle);
+        this.g = aVar;
     }
 
-    @Override // defpackage.fq2
-    public final byte[] h() {
-        return this.c;
+    @Override // defpackage.em2
+    public final boolean a() {
+        this.g.ii.d(l00.h);
+        return true;
+    }
+
+    @Override // defpackage.em2
+    public final void b(l00 l00Var) {
+        this.g.ii.d(l00Var);
+        System.currentTimeMillis();
     }
 }

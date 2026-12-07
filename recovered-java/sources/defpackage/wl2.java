@@ -1,33 +1,69 @@
 package defpackage;
 
-import android.os.BadParcelableException;
-import android.os.Parcel;
-import android.os.Parcelable;
+import android.os.DeadObjectException;
+import android.os.RemoteException;
+import com.google.android.gms.common.api.Status;
+import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class wl2 {
-    public static final /* synthetic */ int a = 0;
+public final class wl2 extends ol2 {
+    public final v70 b;
+    public final z42 c;
+    public final z90 d;
 
-    static {
-        wl2.class.getClassLoader();
+    public wl2(v70 v70Var, z42 z42Var, z90 z90Var) {
+        super(2);
+        this.c = z42Var;
+        this.b = v70Var;
+        this.d = z90Var;
+        if (v70Var.b) {
+            m40.qq("Best-effort write calls cannot pass methods that should auto-resolve missing features.");
+            throw null;
+        }
     }
 
-    public static Parcelable a(Parcel parcel, Parcelable.Creator creator) {
-        if (parcel.readInt() == 0) {
-            return null;
-        }
-        return (Parcelable) creator.createFromParcel(parcel);
+    @Override // defpackage.ol2
+    public final boolean a(il2 il2Var) {
+        return this.b.b;
     }
 
-    public static void b(Parcel parcel) {
-        int iDataAvail = parcel.dataAvail();
-        if (iDataAvail <= 0) {
-            return;
+    @Override // defpackage.ol2
+    public final zf0[] b(il2 il2Var) {
+        return (zf0[]) this.b.a;
+    }
+
+    @Override // defpackage.ol2
+    public final void c(Status status) {
+        this.d.getClass();
+        this.c.a(status.e != null ? new oq0(status) : new a4(status));
+    }
+
+    @Override // defpackage.ol2
+    public final void d(RuntimeException runtimeException) {
+        this.c.a(runtimeException);
+    }
+
+    @Override // defpackage.ol2
+    public final void e(il2 il2Var) throws DeadObjectException {
+        z42 z42Var = this.c;
+        try {
+            this.b.a(il2Var.b, z42Var);
+        } catch (DeadObjectException e) {
+            throw e;
+        } catch (RemoteException e2) {
+            c(ol2.g(e2));
+        } catch (RuntimeException e3) {
+            z42Var.a(e3);
         }
-        StringBuilder sb = new StringBuilder(String.valueOf(iDataAvail).length() + 45);
-        sb.append("Parcel data not fully consumed, unread size: ");
-        sb.append(iDataAvail);
-        throw new BadParcelableException(sb.toString());
+    }
+
+    @Override // defpackage.ol2
+    public final void f(oh2 oh2Var, boolean z) {
+        Boolean boolValueOf = Boolean.valueOf(z);
+        Map map = (Map) oh2Var.d;
+        z42 z42Var = this.c;
+        map.put(z42Var, boolValueOf);
+        z42Var.a.a(new ak1(oh2Var, z42Var));
     }
 }

@@ -1,90 +1,70 @@
 package defpackage;
 
-import android.content.Context;
-import android.graphics.drawable.Drawable;
-import android.view.KeyEvent;
-import android.view.MotionEvent;
-import android.widget.HeaderViewListAdapter;
-import android.widget.ListAdapter;
-import androidx.appcompat.view.menu.ListMenuItemView;
+import android.content.res.Resources;
+import android.view.Gravity;
+import android.view.View;
+import android.view.ViewGroup;
+import com.aero.khod.R;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class o21 extends e90 {
-    public final byte oo;
-    public final byte pp;
-    public d21 qq;
-    public e21 rr;
+public final class o21 extends p11 {
+    public final float g;
+    public final float h;
+    public final float ii;
 
-    public o21(Context context, boolean z) {
-        super(context, z);
-        if (1 == context.getResources().getConfiguration().getLayoutDirection()) {
-            this.oo = (byte) 21;
-            this.pp = (byte) 22;
-        } else {
-            this.oo = (byte) 22;
-            this.pp = (byte) 21;
-        }
+    public o21(View view) {
+        super(view);
+        Resources resources = view.getResources();
+        this.g = resources.getDimension(R.dimen.m3_back_progress_side_container_max_scale_x_distance_shrink);
+        this.h = resources.getDimension(R.dimen.m3_back_progress_side_container_max_scale_x_distance_grow);
+        this.ii = resources.getDimension(R.dimen.m3_back_progress_side_container_max_scale_y_distance);
     }
 
-    @Override // defpackage.e90, android.view.View
-    public final boolean onHoverEvent(MotionEvent motionEvent) {
-        y11 y11Var;
-        int headersCount;
-        int iPointToPosition;
-        int i;
-        if (this.qq != null) {
-            ListAdapter adapter = getAdapter();
-            if (adapter instanceof HeaderViewListAdapter) {
-                HeaderViewListAdapter headerViewListAdapter = (HeaderViewListAdapter) adapter;
-                headersCount = headerViewListAdapter.getHeadersCount();
-                y11Var = (y11) headerViewListAdapter.getWrappedAdapter();
-            } else {
-                y11Var = (y11) adapter;
-                headersCount = 0;
-            }
-            e21 e21VarB = (motionEvent.getAction() == 10 || (iPointToPosition = pointToPosition((int) motionEvent.getX(), (int) motionEvent.getY())) == -1 || (i = iPointToPosition - headersCount) < 0 || i >= y11Var.getCount()) ? null : y11Var.getItem(i);
-            e21 e21Var = this.rr;
-            if (e21Var != e21VarB) {
-                b21 b21Var = y11Var.a;
-                if (e21Var != null) {
-                    this.qq.ii(b21Var, e21Var);
+    public final void a(float f, boolean z, int i) {
+        float interpolation = this.a.getInterpolation(f);
+        View view = this.b;
+        boolean z2 = (Gravity.getAbsoluteGravity(i, view.getLayoutDirection()) & 3) == 3;
+        boolean z3 = z == z2;
+        int width = view.getWidth();
+        int height = view.getHeight();
+        float f2 = width;
+        if (f2 > 0.0f) {
+            float f3 = height;
+            if (f3 > 0.0f) {
+                float f4 = this.g / f2;
+                float f5 = this.h / f2;
+                float f6 = this.ii / f3;
+                if (z2) {
+                    f2 = 0.0f;
                 }
-                this.rr = e21VarB;
-                if (e21VarB != null) {
-                    this.qq.jj(b21Var, e21VarB);
+                view.setPivotX(f2);
+                if (!z3) {
+                    f5 = -f4;
                 }
-            }
-        }
-        return super.onHoverEvent(motionEvent);
-    }
-
-    @Override // android.widget.ListView, android.widget.AbsListView, android.view.View, android.view.KeyEvent.Callback
-    public final boolean onKeyDown(int i, KeyEvent keyEvent) {
-        ListMenuItemView listMenuItemView = (ListMenuItemView) getSelectedView();
-        if (listMenuItemView != null) {
-            if (i == this.oo) {
-                if (listMenuItemView.isEnabled() && listMenuItemView.getItemData().hasSubMenu()) {
-                    performItemClick(listMenuItemView, getSelectedItemPosition(), getSelectedItemId());
+                float fA = w3.a(0.0f, f5, interpolation);
+                float f7 = fA + 1.0f;
+                float fA2 = 1.0f - w3.a(0.0f, f6, interpolation);
+                if (Float.isNaN(f7) || Float.isNaN(fA2)) {
+                    return;
                 }
-                return true;
-            }
-            if (i == this.pp) {
-                setSelection(-1);
-                ListAdapter adapter = getAdapter();
-                (adapter instanceof HeaderViewListAdapter ? (y11) ((HeaderViewListAdapter) adapter).getWrappedAdapter() : (y11) adapter).a.c(false);
-                return true;
+                view.setScaleX(f7);
+                view.setScaleY(fA2);
+                if (view instanceof ViewGroup) {
+                    ViewGroup viewGroup = (ViewGroup) view;
+                    for (int i2 = 0; i2 < viewGroup.getChildCount(); i2++) {
+                        View childAt = viewGroup.getChildAt(i2);
+                        childAt.setPivotX(z2 ? childAt.getWidth() + (width - childAt.getRight()) : -childAt.getLeft());
+                        childAt.setPivotY(-childAt.getTop());
+                        float f8 = z3 ? 1.0f - fA : 1.0f;
+                        float f9 = fA2 != 0.0f ? (f7 / fA2) * f8 : 1.0f;
+                        if (!Float.isNaN(f8) && !Float.isNaN(f9)) {
+                            childAt.setScaleX(f8);
+                            childAt.setScaleY(f9);
+                        }
+                    }
+                }
             }
         }
-        return super.onKeyDown(i, keyEvent);
-    }
-
-    public void setHoverListener(d21 d21Var) {
-        this.qq = d21Var;
-    }
-
-    @Override // defpackage.e90, android.widget.AbsListView
-    public /* bridge */ /* synthetic */ void setSelector(Drawable drawable) {
-        super.setSelector(drawable);
     }
 }

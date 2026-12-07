@@ -1,57 +1,43 @@
 package defpackage;
 
+import android.content.Context;
+import java.util.ArrayList;
+import java.util.LinkedHashSet;
 import java.util.concurrent.Executor;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class p40 extends ld0 implements Executor {
-    public static final p40 e = new p40();
-    public static final i20 f;
+public final class p40 {
+    public final Context a;
+    public final String b;
+    public final b32 c;
+    public final np0 d;
+    public final ArrayList e;
+    public final boolean f;
+    public final int g;
+    public final Executor h;
+    public final Executor ii;
+    public final boolean jj;
+    public final boolean kk;
+    public final LinkedHashSet ll;
 
-    static {
-        i20 zt0Var = ea2.e;
-        int i = i22.a;
-        if (64 >= i) {
-            i = 64;
+    public p40(Context context, String str, b32 b32Var, np0 np0Var, ArrayList arrayList, boolean z, int i, Executor executor, Executor executor2, boolean z2, boolean z3, LinkedHashSet linkedHashSet, ArrayList arrayList2, ArrayList arrayList3) {
+        if (i == 0) {
+            throw null;
         }
-        int iE0 = hl2.e0(i, 12, "kotlinx.coroutines.io.parallelism");
-        zt0Var.getClass();
-        if (iE0 < 1) {
-            e40.b(in0.nn("Expected positive parallelism level, but got ", iE0));
-            return;
-        }
-        if (iE0 < e32.d) {
-            if (iE0 < 1) {
-                e40.b(in0.nn("Expected positive parallelism level, but got ", iE0));
-                return;
-            }
-            zt0Var = new zt0(zt0Var, iE0);
-        }
-        f = zt0Var;
-    }
-
-    @Override // java.io.Closeable, java.lang.AutoCloseable
-    public final void close() {
-        throw new IllegalStateException("Cannot be invoked on Dispatchers.IO");
-    }
-
-    @Override // java.util.concurrent.Executor
-    public final void execute(Runnable runnable) {
-        mm(xa0.c, runnable);
-    }
-
-    @Override // defpackage.i20
-    public final void nn(e20 e20Var, Runnable runnable) {
-        f.nn(e20Var, runnable);
-    }
-
-    @Override // defpackage.ld0
-    public final Executor pp() {
-        return this;
-    }
-
-    @Override // defpackage.i20
-    public final String toString() {
-        return "Dispatchers.IO";
+        executor.getClass();
+        executor2.getClass();
+        this.a = context;
+        this.b = str;
+        this.c = b32Var;
+        this.d = np0Var;
+        this.e = arrayList;
+        this.f = z;
+        this.g = i;
+        this.h = executor;
+        this.ii = executor2;
+        this.jj = z2;
+        this.kk = z3;
+        this.ll = linkedHashSet;
     }
 }

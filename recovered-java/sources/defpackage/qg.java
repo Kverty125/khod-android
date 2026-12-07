@@ -1,26 +1,32 @@
 package defpackage;
 
-import java.util.concurrent.locks.LockSupport;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class qg extends jj {
-    public final Thread f;
-    public final dd0 g;
+public final class qg {
+    public final boolean a;
+    public final String b;
 
-    public qg(e20 e20Var, Thread thread, dd0 dd0Var) {
-        super(e20Var, true);
-        this.f = thread;
-        this.g = dd0Var;
+    public qg(boolean z, String str) {
+        this.a = z;
+        this.b = str;
     }
 
-    @Override // defpackage.gr0
-    public final void rr(Object obj) {
-        Thread threadCurrentThread = Thread.currentThread();
-        Thread thread = this.f;
-        if (jq0.b(threadCurrentThread, thread)) {
-            return;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        LockSupport.unpark(thread);
+        if (!(obj instanceof qg)) {
+            return false;
+        }
+        qg qgVar = (qg) obj;
+        return this.a == qgVar.a && this.b.equals(qgVar.b);
+    }
+
+    public final int hashCode() {
+        return this.b.hashCode() + (Boolean.hashCode(this.a) * 31);
+    }
+
+    public final String toString() {
+        return "Verdict(ran=" + this.a + ", off=" + this.b + ")";
     }
 }

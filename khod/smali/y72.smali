@@ -1,167 +1,79 @@
-.class public final enum Ly72;
-.super Ljava/lang/Enum;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public abstract Ly72;
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # static fields
-.field public static final enum c:Ly72;
-
-.field public static final enum d:Ly72;
-
-.field public static final enum e:Ly72;
-
-.field public static final enum f:Ly72;
-
-.field public static final synthetic g:[Ly72;
+.field public static final a:Ljava/lang/ThreadLocal;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 6
+    .locals 1
 
     .line 1
-    new-instance v0, Ly72;
+    new-instance v0, Ljava/lang/ThreadLocal;
 
     .line 2
     .line 3
-    const-string v1, "MISTAKE"
+    invoke-direct {v0}, Ljava/lang/ThreadLocal;-><init>()V
 
     .line 4
     .line 5
-    const/4 v2, 0x0
-
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    sput-object v0, Ly72;->a:Ljava/lang/ThreadLocal;
 
     .line 7
     .line 8
-    .line 9
-    sput-object v0, Ly72;->c:Ly72;
-
-    .line 10
-    .line 11
-    new-instance v1, Ly72;
-
-    .line 12
-    .line 13
-    const-string v2, "MISSED"
-
-    .line 14
-    .line 15
-    const/4 v3, 0x1
-
-    .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 17
-    .line 18
-    .line 19
-    sput-object v1, Ly72;->d:Ly72;
-
-    .line 20
-    .line 21
-    new-instance v2, Ly72;
-
-    .line 22
-    .line 23
-    const-string v3, "GOOD"
-
-    .line 24
-    .line 25
-    const/4 v4, 0x2
-
-    .line 26
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 27
-    .line 28
-    .line 29
-    sput-object v2, Ly72;->e:Ly72;
-
-    .line 30
-    .line 31
-    new-instance v3, Ly72;
-
-    .line 32
-    .line 33
-    const-string v4, "CURATED"
-
-    .line 34
-    .line 35
-    const/4 v5, 0x3
-
-    .line 36
-    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 37
-    .line 38
-    .line 39
-    sput-object v3, Ly72;->f:Ly72;
-
-    .line 40
-    .line 41
-    filled-new-array {v0, v1, v2, v3}, [Ly72;
-
-    .line 42
-    .line 43
-    .line 44
-    move-result-object v0
-
-    .line 45
-    sput-object v0, Ly72;->g:[Ly72;
-
-    .line 46
-    .line 47
-    invoke-static {v0}, Loy;->ll([Ljava/lang/Enum;)Lvc0;
-
-    .line 48
-    .line 49
-    .line 50
     return-void
 .end method
 
-.method public static valueOf(Ljava/lang/String;)Ly72;
-    .locals 1
+.method public static a()Lpd0;
+    .locals 3
 
     .line 1
-    const-class v0, Ly72;
+    sget-object v0, Ly72;->a:Ljava/lang/ThreadLocal;
 
     .line 2
     .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    invoke-virtual {v0}, Ljava/lang/ThreadLocal;->get()Ljava/lang/Object;
 
     .line 4
     .line 5
     .line 6
-    move-result-object p0
+    move-result-object v1
 
     .line 7
-    check-cast p0, Ly72;
+    check-cast v1, Lpd0;
 
     .line 8
     .line 9
-    return-object p0
-.end method
+    if-nez v1, :cond_0
 
-.method public static values()[Ly72;
-    .locals 1
+    .line 10
+    .line 11
+    new-instance v1, Lsg;
 
-    .line 1
-    sget-object v0, Ly72;->g:[Ly72;
+    .line 12
+    .line 13
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v2
 
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
+    .line 17
+    invoke-direct {v1, v2}, Lsg;-><init>(Ljava/lang/Thread;)V
 
-    .line 7
-    check-cast v0, [Ly72;
+    .line 18
+    .line 19
+    .line 20
+    invoke-virtual {v0, v1}, Ljava/lang/ThreadLocal;->set(Ljava/lang/Object;)V
 
-    .line 8
-    .line 9
-    return-object v0
+    .line 21
+    .line 22
+    .line 23
+    :cond_0
+    return-object v1
 .end method

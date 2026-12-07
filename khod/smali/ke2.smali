@@ -1,148 +1,182 @@
-.class public abstract synthetic Lke2;
+.class public final Lke2;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+
+# static fields
+.field public static final d:Ljava/util/ArrayList;
+
+
+# instance fields
+.field public a:Ljava/util/WeakHashMap;
+
+.field public b:Landroid/util/SparseArray;
+
+.field public c:Ljava/lang/ref/WeakReference;
 
 
 # direct methods
-.method public static bridge synthetic a(Landroid/view/WindowInsets;)Landroid/graphics/Insets;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/WindowInsets;->getTappableElementInsets()Landroid/graphics/Insets;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static synthetic b()Landroid/view/WindowInsets$Builder;
+.method static constructor <clinit>()V
     .locals 1
 
     .line 1
-    new-instance v0, Landroid/view/WindowInsets$Builder;
+    new-instance v0, Ljava/util/ArrayList;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Landroid/view/WindowInsets$Builder;-><init>()V
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
     .line 4
     .line 5
     .line 6
-    return-object v0
+    sput-object v0, Lke2;->d:Ljava/util/ArrayList;
+
+    .line 7
+    .line 8
+    return-void
 .end method
 
-.method public static synthetic c(Landroid/view/WindowInsets;)Landroid/view/WindowInsets$Builder;
-    .locals 1
+
+# virtual methods
+.method public final a(Landroid/view/View;)Landroid/view/View;
+    .locals 3
 
     .line 1
-    new-instance v0, Landroid/view/WindowInsets$Builder;
+    iget-object v0, p0, Lke2;->a:Ljava/util/WeakHashMap;
 
     .line 2
     .line 3
-    invoke-direct {v0, p0}, Landroid/view/WindowInsets$Builder;-><init>(Landroid/view/WindowInsets;)V
+    if-eqz v0, :cond_2
 
     .line 4
     .line 5
+    invoke-virtual {v0, p1}, Ljava/util/WeakHashMap;->containsKey(Ljava/lang/Object;)Z
+
     .line 6
-    return-object v0
-.end method
+    .line 7
+    .line 8
+    move-result v0
 
-.method public static bridge synthetic d(Landroid/view/WindowInsets$Builder;)Landroid/view/WindowInsets;
-    .locals 0
+    .line 9
+    if-eqz v0, :cond_2
 
-    .line 1
-    invoke-virtual {p0}, Landroid/view/WindowInsets$Builder;->build()Landroid/view/WindowInsets;
+    .line 10
+    .line 11
+    instance-of v0, p1, Landroid/view/ViewGroup;
 
-    .line 2
-    .line 3
-    .line 4
+    .line 12
+    .line 13
+    if-eqz v0, :cond_1
+
+    .line 14
+    .line 15
+    move-object v0, p1
+
+    .line 16
+    check-cast v0, Landroid/view/ViewGroup;
+
+    .line 17
+    .line 18
+    invoke-virtual {v0}, Landroid/view/ViewGroup;->getChildCount()I
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v1
+
+    .line 22
+    add-int/lit8 v1, v1, -0x1
+
+    .line 23
+    .line 24
+    :goto_0
+    if-ltz v1, :cond_1
+
+    .line 25
+    .line 26
+    invoke-virtual {v0, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object v2
+
+    .line 30
+    invoke-virtual {p0, v2}, Lke2;->a(Landroid/view/View;)Landroid/view/View;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object v2
+
+    .line 34
+    if-eqz v2, :cond_0
+
+    .line 35
+    .line 36
+    return-object v2
+
+    .line 37
+    :cond_0
+    add-int/lit8 v1, v1, -0x1
+
+    .line 38
+    .line 39
+    goto :goto_0
+
+    .line 40
+    :cond_1
+    const p0, 0x7f0a0249
+
+    .line 41
+    .line 42
+    .line 43
+    invoke-virtual {p1, p0}, Landroid/view/View;->getTag(I)Ljava/lang/Object;
+
+    .line 44
+    .line 45
+    .line 46
     move-result-object p0
 
-    .line 5
-    return-object p0
-.end method
+    .line 47
+    check-cast p0, Ljava/util/ArrayList;
 
-.method public static bridge synthetic e(Landroid/view/WindowInsets;IIII)Landroid/view/WindowInsets;
-    .locals 0
+    .line 48
+    .line 49
+    if-eqz p0, :cond_2
 
-    .line 1
-    invoke-virtual {p0, p1, p2, p3, p4}, Landroid/view/WindowInsets;->inset(IIII)Landroid/view/WindowInsets;
+    .line 50
+    .line 51
+    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
 
-    .line 2
-    .line 3
-    .line 4
+    .line 52
+    .line 53
+    .line 54
+    move-result p1
+
+    .line 55
+    add-int/lit8 p1, p1, -0x1
+
+    .line 56
+    .line 57
+    if-ltz p1, :cond_2
+
+    .line 58
+    .line 59
+    invoke-static {p1, p0}, Lfy1;->jj(ILjava/util/ArrayList;)Ljava/lang/ClassCastException;
+
+    .line 60
+    .line 61
+    .line 62
     move-result-object p0
 
-    .line 5
+    .line 63
+    throw p0
+
+    .line 64
+    :cond_2
+    const/4 p0, 0x0
+
+    .line 65
     return-object p0
-.end method
-
-.method public static bridge synthetic f(Landroid/view/WindowInsets$Builder;Landroid/graphics/Insets;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/view/WindowInsets$Builder;->setSystemGestureInsets(Landroid/graphics/Insets;)Landroid/view/WindowInsets$Builder;
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic g(Landroid/view/WindowInsets;)Landroid/graphics/Insets;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/WindowInsets;->getMandatorySystemGestureInsets()Landroid/graphics/Insets;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic h(Landroid/view/WindowInsets$Builder;Landroid/graphics/Insets;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/view/WindowInsets$Builder;->setMandatorySystemGestureInsets(Landroid/graphics/Insets;)Landroid/view/WindowInsets$Builder;
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic ii(Landroid/view/WindowInsets;)Landroid/graphics/Insets;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/WindowInsets;->getSystemGestureInsets()Landroid/graphics/Insets;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic jj(Landroid/view/WindowInsets$Builder;Landroid/graphics/Insets;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/view/WindowInsets$Builder;->setTappableElementInsets(Landroid/graphics/Insets;)Landroid/view/WindowInsets$Builder;
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
 .end method

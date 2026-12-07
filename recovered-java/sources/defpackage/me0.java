@@ -1,24 +1,33 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class me0 {
-    public static final me0 c;
-    public static final /* synthetic */ me0[] d;
+public final class me0 implements gk0 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ fn d;
 
-    static {
-        me0 me0Var = new me0("STRUGGLING", 0);
-        c = me0Var;
-        d = new me0[]{me0Var, new me0("ALL", 1)};
+    public /* synthetic */ me0(fn fnVar, byte b) {
+        this.c = b;
+        this.d = fnVar;
     }
 
-    public static me0 valueOf(String str) {
-        return (me0) Enum.valueOf(me0.class, str);
-    }
-
-    public static me0[] values() {
-        return (me0[]) d.clone();
+    @Override // defpackage.gk0
+    public final Object a() {
+        byte b = this.c;
+        fn fnVar = this.d;
+        zb2 zb2Var = zb2.a;
+        switch (b) {
+            case 0:
+                if (fnVar.uu() instanceof i81) {
+                    fnVar.e(zb2Var);
+                }
+                break;
+            default:
+                if (fnVar.uu() instanceof i81) {
+                    fnVar.e(zb2Var);
+                }
+                break;
+        }
+        return zb2Var;
     }
 }

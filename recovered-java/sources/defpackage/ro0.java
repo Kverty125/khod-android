@@ -1,27 +1,17 @@
 package defpackage;
 
-import android.os.IBinder;
-import android.os.IInterface;
-import android.os.Parcel;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ro0 implements IInterface {
-    public IBinder a;
+public final class ro0 {
+    public final String a;
+    public final int b;
+    public final int c;
+    public final int d;
 
-    @Override // android.os.IInterface
-    public final IBinder asBinder() {
-        return this.a;
-    }
-
-    public final void b(String[] strArr) {
-        Parcel parcelObtain = Parcel.obtain();
-        try {
-            parcelObtain.writeInterfaceToken("androidx.room.IMultiInstanceInvalidationCallback");
-            parcelObtain.writeStringArray(strArr);
-            this.a.transact(1, parcelObtain, null, 1);
-        } finally {
-            parcelObtain.recycle();
-        }
+    public ro0(String str, int i, int i2, int i3) {
+        this.a = str;
+        this.b = i;
+        this.c = i2;
+        this.d = i3;
     }
 }

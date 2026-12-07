@@ -1,168 +1,306 @@
 .class public final synthetic Lzn;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
 .implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic c:B
+.field public final synthetic c:Lcom/chess/assistant/CaptureService;
 
-.field public final synthetic d:Lhf1;
+.field public final synthetic d:Ljava/util/ArrayList;
+
+.field public final synthetic e:Ljava/util/ArrayList;
+
+.field public final synthetic f:Ljava/lang/String;
+
+.field public final synthetic g:Z
+
+.field public final synthetic h:[F
+
+.field public final synthetic ii:F
 
 
 # direct methods
-.method public synthetic constructor <init>(Lhf1;B)V
+.method public synthetic constructor <init>(Lcom/chess/assistant/CaptureService;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/lang/String;Z[FF)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lzn;->c:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lzn;->d:Lhf1;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lzn;->c:Lcom/chess/assistant/CaptureService;
 
+    .line 5
     .line 6
+    iput-object p2, p0, Lzn;->d:Ljava/util/ArrayList;
+
     .line 7
     .line 8
+    iput-object p3, p0, Lzn;->e:Ljava/util/ArrayList;
+
+    .line 9
+    .line 10
+    iput-object p4, p0, Lzn;->f:Ljava/lang/String;
+
+    .line 11
+    .line 12
+    iput-boolean p5, p0, Lzn;->g:Z
+
+    .line 13
+    .line 14
+    iput-object p6, p0, Lzn;->h:[F
+
+    .line 15
+    .line 16
+    iput p7, p0, Lzn;->ii:F
+
+    .line 17
+    .line 18
     return-void
 .end method
 
 
 # virtual methods
 .method public final run()V
-    .locals 8
+    .locals 18
 
     .line 1
-    iget-byte v0, p0, Lzn;->c:B
+    move-object/from16 v0, p0
 
     .line 2
     .line 3
-    iget-object p0, p0, Lzn;->d:Lhf1;
+    iget-object v1, v0, Lzn;->c:Lcom/chess/assistant/CaptureService;
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
+    iget-object v2, v0, Lzn;->d:Ljava/util/ArrayList;
 
     .line 6
     .line 7
+    iget-object v3, v0, Lzn;->e:Ljava/util/ArrayList;
+
     .line 8
-    iget-object v0, p0, Lhf1;->v:Lag;
-
     .line 9
-    .line 10
-    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
+    iget-object v9, v0, Lzn;->f:Ljava/lang/String;
 
+    .line 10
     .line 11
+    iget-boolean v10, v0, Lzn;->g:Z
+
     .line 12
     .line 13
-    move-result-wide v1
+    iget-object v11, v0, Lzn;->h:[F
 
     .line 14
-    iget-object v0, v0, Lag;->d:Ljava/lang/Object;
-
     .line 15
+    iget v15, v0, Lzn;->ii:F
+
     .line 16
-    check-cast v0, Lj01;
-
     .line 17
+    iget-boolean v0, v1, Lcom/chess/assistant/CaptureService;->Q:Z
+
     .line 18
-    iget-wide v3, v0, Lj01;->a:J
-
     .line 19
+    if-nez v0, :cond_0
+
     .line 20
-    const-wide/high16 v5, -0x8000000000000000L
-
     .line 21
+    iget-object v4, v1, Lcom/chess/assistant/CaptureService;->u4:Lsg1;
+
     .line 22
-    cmp-long v7, v3, v5
-
     .line 23
-    .line 24
-    if-eqz v7, :cond_0
+    if-nez v4, :cond_1
 
+    .line 24
     .line 25
+    :cond_0
+    return-void
+
     .line 26
-    cmp-long v1, v1, v3
+    :cond_1
+    const/4 v0, 0x0
 
     .line 27
-    .line 28
-    if-ltz v1, :cond_0
+    invoke-virtual {v4, v0}, Lsg1;->setStyle(I)V
 
+    .line 28
     .line 29
     .line 30
-    iput-wide v5, v0, Lj01;->a:J
+    invoke-static {v2}, Lty;->or(Ljava/util/List;)Ljava/lang/Object;
 
     .line 31
     .line 32
-    sget-object v0, Lza0;->c:Lza0;
-
     .line 33
+    move-result-object v5
+
     .line 34
-    iput-object v0, p0, Lhf1;->l:Ljava/util/List;
+    check-cast v5, Ljava/lang/Number;
 
     .line 35
     .line 36
-    iput-object v0, p0, Lhf1;->n:Ljava/util/List;
+    invoke-virtual {v5}, Ljava/lang/Number;->floatValue()F
 
     .line 37
     .line 38
-    iput-object v0, p0, Lhf1;->p:Ljava/util/List;
-
     .line 39
+    move-result v5
+
     .line 40
-    iput-object v0, p0, Lhf1;->q:Ljava/util/List;
+    invoke-static {v3}, Lty;->or(Ljava/util/List;)Ljava/lang/Object;
 
     .line 41
     .line 42
-    iput-object v0, p0, Lhf1;->t:Ljava/util/List;
-
     .line 43
+    move-result-object v6
+
     .line 44
-    iput-object v0, p0, Lhf1;->u:Ljava/util/List;
+    check-cast v6, Ljava/lang/Number;
 
     .line 45
     .line 46
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+    invoke-virtual {v6}, Ljava/lang/Number;->floatValue()F
 
     .line 47
     .line 48
     .line 49
-    :cond_0
-    return-void
+    move-result v6
 
     .line 50
-    :pswitch_0
-    sget-boolean v0, Lcom/chess/assistant/CaptureService;->y5:Z
+    invoke-static {v2}, Lty;->i(Ljava/util/List;)Ljava/lang/Object;
 
     .line 51
     .line 52
-    const/4 v0, 0x0
-
     .line 53
-    iput v0, p0, Lhf1;->d0:I
+    move-result-object v2
 
     .line 54
+    check-cast v2, Ljava/lang/Number;
+
     .line 55
-    iput v0, p0, Lhf1;->d1:I
-
     .line 56
-    .line 57
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+    invoke-virtual {v2}, Ljava/lang/Number;->floatValue()F
 
+    .line 57
     .line 58
     .line 59
+    move-result v7
+
     .line 60
-    return-void
+    invoke-static {v3}, Lty;->i(Ljava/util/List;)Ljava/lang/Object;
 
     .line 61
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 62
+    .line 63
+    move-result-object v2
+
+    .line 64
+    check-cast v2, Ljava/lang/Number;
+
+    .line 65
+    .line 66
+    invoke-virtual {v2}, Ljava/lang/Number;->floatValue()F
+
+    .line 67
+    .line 68
+    .line 69
+    move-result v8
+
+    .line 70
+    if-eqz v10, :cond_2
+
+    .line 71
+    .line 72
+    invoke-static {v1}, Lcom/chess/assistant/CaptureService;->kk(Lcom/chess/assistant/CaptureService;)Ltf1;
+
+    .line 73
+    .line 74
+    .line 75
+    move-result-object v2
+
+    .line 76
+    sget-object v3, Ln12;->a:Ljava/util/List;
+
+    .line 77
+    .line 78
+    invoke-virtual {v1}, Lcom/chess/assistant/CaptureService;->h1()Ln80;
+
+    .line 79
+    .line 80
+    .line 81
+    move-result-object v3
+
+    .line 82
+    invoke-static {v3}, Ln12;->a(Ln80;)Ljava/lang/String;
+
+    .line 83
+    .line 84
+    .line 85
+    move-result-object v3
+
+    .line 86
+    invoke-static {v3}, Ln12;->c(Ljava/lang/String;)I
+
+    .line 87
+    .line 88
+    .line 89
+    move-result v3
+
+    .line 90
+    invoke-virtual {v2, v3, v0}, Ltf1;->g(IZ)I
+
+    .line 91
+    .line 92
+    .line 93
+    move-result v0
+
+    .line 94
+    :goto_0
+    move v12, v0
+
+    .line 95
+    goto :goto_1
+
+    .line 96
+    :cond_2
+    sget v0, Ln12;->c:I
+
+    .line 97
+    .line 98
+    goto :goto_0
+
+    .line 99
+    :goto_1
+    const/16 v16, 0x0
+
+    .line 100
+    .line 101
+    const/16 v17, 0x1b00
+
+    .line 102
+    .line 103
+    const/4 v13, 0x0
+
+    .line 104
+    const/4 v14, 0x0
+
+    .line 105
+    invoke-static/range {v4 .. v17}, Lsg1;->a0(Lsg1;FFFFLjava/lang/String;Z[FILjava/util/List;Ljava/util/List;FZI)V
+
+    .line 106
+    .line 107
+    .line 108
+    iget-boolean v0, v1, Lcom/chess/assistant/CaptureService;->V:Z
+
+    .line 109
+    .line 110
+    invoke-virtual {v4, v0}, Lsg1;->setSuppressArrow(Z)V
+
+    .line 111
+    .line 112
+    .line 113
+    return-void
 .end method

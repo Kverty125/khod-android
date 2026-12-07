@@ -1,18 +1,52 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.ArrayList;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class sl0 {
-    public final int a;
-    public final int b;
-    public final Double c;
-    public final Double d;
+    public final String a;
+    public final Map b;
 
-    public sl0(int i, int i2, Double d, Double d2) {
-        this.a = i;
-        this.b = i2;
-        this.c = d;
-        this.d = d2;
+    public sl0(String str, Map map) {
+        this.a = str;
+        this.b = map;
+    }
+
+    public final sl0 a(List list, List list2) {
+        list.getClass();
+        list2.getClass();
+        ArrayList arrayListQ = ty.Q(list, list2);
+        ArrayList arrayList = new ArrayList();
+        int size = arrayListQ.size();
+        int i = 0;
+        while (i < size) {
+            Object obj = arrayListQ.get(i);
+            i++;
+            yg1 yg1Var = (yg1) obj;
+            if (!yq0.a(yg1Var.c, yg1Var.d)) {
+                break;
+            }
+            arrayList.add(obj);
+        }
+        int size2 = arrayList.size();
+        LinkedHashMap linkedHashMap = new LinkedHashMap();
+        for (Map.Entry entry : this.b.entrySet()) {
+            int iIntValue = ((Number) entry.getKey()).intValue();
+            ka2 ka2Var = (ka2) entry.getValue();
+            if (iIntValue < size2 && yq0.a(list2.get(iIntValue), ka2Var.a)) {
+                linkedHashMap.put(entry.getKey(), entry.getValue());
+            }
+        }
+        String str = this.a;
+        sl0 sl0Var = new sl0(str, linkedHashMap);
+        if (str == null && linkedHashMap.isEmpty()) {
+            return null;
+        }
+        return sl0Var;
     }
 
     public final boolean equals(Object obj) {
@@ -23,23 +57,15 @@ public final class sl0 {
             return false;
         }
         sl0 sl0Var = (sl0) obj;
-        return this.a == sl0Var.a && this.b == sl0Var.b && jq0.b(this.c, sl0Var.c) && jq0.b(this.d, sl0Var.d);
+        return yq0.a(this.a, sl0Var.a) && this.b.equals(sl0Var.b);
     }
 
     public final int hashCode() {
-        int iD = in0.d(this.b, Integer.hashCode(this.a) * 31, 31);
-        Double d = this.c;
-        int iHashCode = (iD + (d == null ? 0 : d.hashCode())) * 31;
-        Double d2 = this.d;
-        return iHashCode + (d2 != null ? d2.hashCode() : 0);
+        String str = this.a;
+        return this.b.hashCode() + ((str == null ? 0 : str.hashCode()) * 31);
     }
 
     public final String toString() {
-        StringBuilder sbRr = in0.rr("Stats(moves=", this.a, ", played=", this.b, ", meanLoss=");
-        sbRr.append(this.c);
-        sbRr.append(", accuracy=");
-        sbRr.append(this.d);
-        sbRr.append(")");
-        return sbRr.toString();
+        return "GameNotes(intro=" + this.a + ", plies=" + this.b + ")";
     }
 }

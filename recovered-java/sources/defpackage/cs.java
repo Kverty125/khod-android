@@ -1,116 +1,101 @@
 package defpackage;
 
-import android.content.res.ColorStateList;
-import android.graphics.Bitmap;
-import android.widget.ImageView;
-import com.aero.khod.R;
-import com.chess.assistant.MainActivity;
-import java.io.File;
+import android.content.BroadcastReceiver;
+import android.content.Context;
+import android.content.Intent;
+import android.os.Handler;
+import androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy;
+import androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy;
+import androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy;
+import androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy;
+import androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver;
+import java.net.HttpURLConnection;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class cs extends h12 implements jk0 {
-    public File g;
-    public byte h;
-    public final /* synthetic */ il ii;
-    public final /* synthetic */ io1 jj;
-    public final /* synthetic */ ImageView kk;
-    public final /* synthetic */ yr ll;
-    public final /* synthetic */ String mm;
+public final class cs implements Runnable {
+    public final /* synthetic */ byte c;
+    public Object d;
+    public Object e;
+    public Object f;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public cs(il ilVar, io1 io1Var, ImageView imageView, yr yrVar, String str, m10 m10Var) {
-        super(2, m10Var);
-        this.ii = ilVar;
-        this.jj = io1Var;
-        this.kk = imageView;
-        this.ll = yrVar;
-        this.mm = str;
+    public cs(bm1 bm1Var, bz1 bz1Var, lm1 lm1Var) {
+        this.c = (byte) 3;
+        bm1Var.getClass();
+        this.d = bm1Var;
+        this.e = bz1Var;
+        this.f = lm1Var;
     }
 
-    @Override // defpackage.jk0
-    public final Object g(Object obj, Object obj2) {
-        return ((cs) jj((m10) obj2, (n20) obj)).kk(da2.a);
+    @Override // java.lang.Runnable
+    public final void run() {
+        Object objCall;
+        switch (this.c) {
+            case 0:
+                fn fnVar = (fn) this.d;
+                HttpURLConnection httpURLConnection = (HttpURLConnection) this.f;
+                try {
+                    try {
+                        if (fnVar.uu() instanceof i81) {
+                            fnVar.e(((rk0) this.e).h(httpURLConnection));
+                        }
+                        break;
+                    } catch (Exception e) {
+                        fnVar.e(new or1(e));
+                    }
+                    return;
+                } finally {
+                    httpURLConnection.disconnect();
+                }
+            case 1:
+                BroadcastReceiver.PendingResult pendingResult = (BroadcastReceiver.PendingResult) this.f;
+                Context context = (Context) this.e;
+                Intent intent = (Intent) this.d;
+                try {
+                    boolean booleanExtra = intent.getBooleanExtra("KEY_BATTERY_NOT_LOW_PROXY_ENABLED", false);
+                    boolean booleanExtra2 = intent.getBooleanExtra("KEY_BATTERY_CHARGING_PROXY_ENABLED", false);
+                    boolean booleanExtra3 = intent.getBooleanExtra("KEY_STORAGE_NOT_LOW_PROXY_ENABLED", false);
+                    boolean booleanExtra4 = intent.getBooleanExtra("KEY_NETWORK_STATE_PROXY_ENABLED", false);
+                    xx0 xx0VarC = xx0.c();
+                    int i = ConstraintProxyUpdateReceiver.a;
+                    xx0VarC.getClass();
+                    vg1.a(context, ConstraintProxy$BatteryNotLowProxy.class, booleanExtra);
+                    vg1.a(context, ConstraintProxy$BatteryChargingProxy.class, booleanExtra2);
+                    vg1.a(context, ConstraintProxy$StorageNotLowProxy.class, booleanExtra3);
+                    vg1.a(context, ConstraintProxy$NetworkStateProxy.class, booleanExtra4);
+                    return;
+                } finally {
+                    pendingResult.finish();
+                }
+            case 2:
+                try {
+                    objCall = ((yh0) this.d).call();
+                    break;
+                } catch (Exception unused) {
+                    objCall = null;
+                }
+                ((Handler) this.f).post(new zo2((zh0) this.e, objCall, (byte) 9));
+                return;
+            case 3:
+                ((bm1) this.d).h((bz1) this.e, (lm1) this.f);
+                return;
+            case 4:
+                super/*je*/.e((en1) this.e, (p5) this.f);
+                return;
+            default:
+                super/*je*/.a((on) this.e, (se) this.f);
+                return;
+        }
     }
 
-    @Override // defpackage.gd
-    public final m10 jj(m10 m10Var, Object obj) {
-        return new cs(this.ii, this.jj, this.kk, this.ll, this.mm, m10Var);
+    public /* synthetic */ cs(Object obj, Object obj2, Object obj3, byte b) {
+        this.c = b;
+        this.d = obj;
+        this.e = obj2;
+        this.f = obj3;
     }
 
-    /* JADX WARN: Code duplicated, block: B:21:0x005e  */
-    /* JADX WARN: Code duplicated, block: B:22:0x0062  */
-    /* JADX WARN: Code duplicated, block: B:24:0x0081  */
-    @Override // defpackage.gd
-    public final Object kk(Object obj) throws Throwable {
-        File file;
-        File file2;
-        ImageView imageView;
-        byte b = this.h;
-        Bitmap bitmap = null;
-        il ilVar = this.ii;
-        o20 o20Var = o20.c;
-        if (b == 0) {
-            iq0.d2(obj);
-            ag agVar = (ag) ilVar.g;
-            df dfVar = new df(ilVar, this.ll, null, (byte) 3);
-            this.h = (byte) 1;
-            obj = agVar.tt(dfVar, this);
-            if (obj != o20Var) {
-            }
-            return o20Var;
-        }
-        if (b == 1) {
-            iq0.d2(obj);
-        } else {
-            if (b != 2) {
-                e40.f("call to 'resume' before 'invoke' with coroutine");
-                return null;
-            }
-            file2 = this.g;
-            iq0.d2(obj);
-        }
-        bitmap = (Bitmap) obj;
-        file = file2;
-        this.jj.c = true;
-        imageView = this.kk;
-        if (bitmap != null) {
-            imageView.setImageBitmap(bitmap);
-        } else {
-            imageView.setScaleType(ImageView.ScaleType.CENTER_INSIDE);
-            imageView.setImageResource(R.drawable.ic_attach_file);
-            imageView.setImageTintList(ColorStateList.valueOf(((MainActivity) ilVar.a).getColor(R.color.rb_sub)));
-            if (file != null) {
-                ((j52) ((q12) ilVar.e).a()).c("chat_attach_fail_load", new nf1("kind", "image"), new nf1("reason", "server"));
-            }
-        }
-        return da2.a;
-        file = (File) obj;
-        if (file != null) {
-            p40 p40Var = r60.b;
-            u9 u9Var = new u9(this.mm, file, ilVar, (m10) null, (byte) 3);
-            this.g = file;
-            this.h = (byte) 2;
-            obj = sh2.e2(p40Var, u9Var, this);
-            if (obj != o20Var) {
-                file2 = file;
-                bitmap = (Bitmap) obj;
-                file = file2;
-            }
-            return o20Var;
-        }
-        this.jj.c = true;
-        imageView = this.kk;
-        if (bitmap != null) {
-            imageView.setImageBitmap(bitmap);
-        } else {
-            imageView.setScaleType(ImageView.ScaleType.CENTER_INSIDE);
-            imageView.setImageResource(R.drawable.ic_attach_file);
-            imageView.setImageTintList(ColorStateList.valueOf(((MainActivity) ilVar.a).getColor(R.color.rb_sub)));
-            if (file != null) {
-                ((j52) ((q12) ilVar.e).a()).c("chat_attach_fail_load", new nf1("kind", "image"), new nf1("reason", "server"));
-            }
-        }
-        return da2.a;
+    public /* synthetic */ cs() {
+        this.c = (byte) 2;
     }
 }

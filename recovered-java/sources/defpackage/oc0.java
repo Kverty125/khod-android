@@ -1,16 +1,87 @@
 package defpackage;
 
-import java.util.List;
-import java.util.Map;
+import android.app.Activity;
+import android.content.DialogInterface;
+import android.view.ViewGroup;
+import android.view.ViewParent;
+import android.widget.LinearLayout;
+import com.chess.assistant.MainActivity;
+import com.chess.assistant.play.NativeGameActivity;
+import java.util.concurrent.ConcurrentHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class oc0 {
-    public static final Map a = f01.e3(new nf1(1, "1200-1500"), new nf1(2, "1300-1550"), new nf1(3, "1350-1650"), new nf1(4, "1450-1700"), new nf1(5, "1500-1800"), new nf1(6, "1600-1850"), new nf1(7, "1650-1950"), new nf1(8, "1750-2050"), new nf1(9, "1800-2100"), new nf1(10, "1900-2200"), new nf1(11, "1950-2250"), new nf1(12, "2050-2350"), new nf1(13, "2100-2450"), new nf1(14, "2200-2550"), new nf1(15, "2300-2650"), new nf1(16, "2400-2750"), new nf1(17, "2500-2850"), new nf1(18, "2600-2950"));
+public final /* synthetic */ class oc0 implements DialogInterface.OnDismissListener {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ Object d;
+    public final /* synthetic */ Activity e;
+    public final /* synthetic */ Object f;
 
-    public static List a(String str, String str2, int i, String str3, String str4, boolean z, boolean z2, String str5) {
-        str.getClass();
-        str4.getClass();
-        return oy.a3(new nf1("target", "engine_setup"), new nf1("platform", str), new nf1("engine", my1.H(str2, 24)), new nf1("level", Integer.valueOf(i)), new nf1("elo", str3), new nf1("style", my1.H(str4, 40)), new nf1("auto", Boolean.valueOf(z)), new nf1("premium", Boolean.valueOf(z2)), new nf1("net", str5), new nf1("where", "engine"));
+    public /* synthetic */ oc0(MainActivity mainActivity, cq1 cq1Var, yp1 yp1Var) {
+        this.c = (byte) 1;
+        this.e = mainActivity;
+        this.d = cq1Var;
+        this.f = yp1Var;
+    }
+
+    @Override // android.content.DialogInterface.OnDismissListener
+    public final void onDismiss(DialogInterface dialogInterface) {
+        byte b = this.c;
+        Object obj = this.f;
+        Activity activity = this.e;
+        Object obj2 = this.d;
+        switch (b) {
+            case 0:
+                gk0 gk0Var = (gk0) obj;
+                ConcurrentHashMap concurrentHashMap = bc0.a;
+                Object obj3 = ((cq1) obj2).c;
+                if (obj3 == null) {
+                    yq0.d2("listener");
+                    throw null;
+                }
+                bc0.e.remove((rk0) obj3);
+                if (activity.isFinishing() || activity.isDestroyed()) {
+                    return;
+                }
+                gk0Var.a();
+                return;
+            case 1:
+                MainActivity mainActivity = (MainActivity) activity;
+                cq1 cq1Var = (cq1) obj2;
+                yp1 yp1Var = (yp1) obj;
+                a42 a42Var = mainActivity.g1;
+                if ((a42Var != null ? (wi) a42Var.c : null) == cq1Var.c) {
+                    mainActivity.g1 = null;
+                }
+                if (yp1Var.c) {
+                    return;
+                }
+                i41 i41Var = i41.a;
+                i41.a(mainActivity, "app_pick", new yg1("id", "cancel"));
+                mainActivity.e1();
+                return;
+            default:
+                LinearLayout linearLayout = (LinearLayout) obj2;
+                NativeGameActivity nativeGameActivity = (NativeGameActivity) activity;
+                wi wiVar = (wi) obj;
+                int i = NativeGameActivity.c0;
+                ViewParent parent = linearLayout.getParent();
+                ViewGroup viewGroup = parent instanceof ViewGroup ? (ViewGroup) parent : null;
+                if (viewGroup != null) {
+                    viewGroup.removeView(linearLayout);
+                }
+                if (nativeGameActivity.b0 == wiVar) {
+                    nativeGameActivity.b0 = null;
+                    return;
+                }
+                return;
+        }
+    }
+
+    public /* synthetic */ oc0(Object obj, Activity activity, Object obj2, byte b) {
+        this.c = b;
+        this.d = obj;
+        this.e = activity;
+        this.f = obj2;
     }
 }

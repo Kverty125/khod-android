@@ -12,14 +12,14 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class y1 {
-    public static final Set a = bu1.f0("alertVoice", "alertVibrate", "externalColors", "alertLoose", "evalBar", "evalBarCompact", "alertThreats", "alertPins", "alertLineRisk");
+    public static final Set a = sv1.e1("alertVoice", "alertVibrate", "externalColors", "alertLoose", "evalBar", "evalBarCompact", "alertThreats", "alertPins", "alertLineRisk");
 
-    public static void a(ContextWrapper contextWrapper, String str, fk0 fk0Var, View view) {
-        Set setE;
-        if (my1.o(str)) {
+    public static void a(ContextWrapper contextWrapper, String str, rk0 rk0Var, View view) {
+        Set setB;
+        if (e02.m(str)) {
             return;
         }
         SharedPreferences sharedPreferences = contextWrapper.getSharedPreferences("chess_prefs", 0);
@@ -27,24 +27,24 @@ public abstract class y1 {
         boolean z2 = sharedPreferences.getBoolean("alertVibrate", false);
         if (z || z2) {
             boolean zB = b(contextWrapper);
-            au1 au1Var = new au1();
+            rv1 rv1Var = new rv1();
             if (z && !zB) {
-                au1Var.add(x1.c);
+                rv1Var.add(x1.c);
             }
             if (z2) {
-                au1Var.add(x1.d);
+                rv1Var.add(x1.d);
             }
-            setE = lr.e(au1Var);
+            setB = ho1.b(rv1Var);
         } else {
-            setE = cb0.c;
+            setB = lb0.c;
         }
-        if (setE.contains(x1.c)) {
-            fk0Var.h(str);
+        if (setB.contains(x1.c)) {
+            rk0Var.h(str);
         }
         x1 x1Var = x1.d;
-        if (setE.contains(x1Var)) {
+        if (setB.contains(x1Var)) {
             if (view == null || !view.performHapticFeedback(0)) {
-                bu1.e0(setE, x1Var);
+                sv1.d1(setB, x1Var);
             }
         }
     }
@@ -65,7 +65,7 @@ public abstract class y1 {
             Iterator<T> it = enabledAccessibilityServiceList.iterator();
             while (it.hasNext()) {
                 ResolveInfo resolveInfo = ((AccessibilityServiceInfo) it.next()).getResolveInfo();
-                if (!jq0.b((resolveInfo == null || (serviceInfo = resolveInfo.serviceInfo) == null) ? null : serviceInfo.packageName, context.getPackageName())) {
+                if (!yq0.a((resolveInfo == null || (serviceInfo = resolveInfo.serviceInfo) == null) ? null : serviceInfo.packageName, context.getPackageName())) {
                 }
             }
             return false;

@@ -21,7 +21,7 @@ import java.nio.charset.Charset;
 import java.util.ArrayList;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public class v1 {
     public int a;
@@ -131,9 +131,9 @@ public class v1 {
         }
         w1Var.setOnCancelListener(r1Var.nn);
         w1Var.setOnDismissListener(r1Var.oo);
-        c21 c21Var = r1Var.pp;
-        if (c21Var != null) {
-            w1Var.setOnKeyListener(c21Var);
+        u21 u21Var = r1Var.pp;
+        if (u21Var != null) {
+            w1Var.setOnKeyListener(u21Var);
         }
         return w1Var;
     }
@@ -141,14 +141,14 @@ public class v1 {
     public final List c() throws IOException {
         File file = (File) this.b;
         if (!file.exists()) {
-            return za0.c;
+            return ib0.c;
         }
-        Charset charset = mr.a;
+        Charset charset = xr.a;
         charset.getClass();
         ArrayList arrayList = new ArrayList();
         BufferedReader bufferedReader = new BufferedReader(new InputStreamReader(new FileInputStream(file), charset));
         try {
-            for (String str : (n00) lr.zz(bufferedReader)) {
+            for (String str : (t00) ho1.tt(bufferedReader)) {
                 str.getClass();
                 arrayList.add(str);
             }
@@ -159,7 +159,7 @@ public class v1 {
             while (i < size) {
                 Object obj = arrayList.get(i);
                 i++;
-                if (!my1.o((String) obj)) {
+                if (!e02.m((String) obj)) {
                     arrayList2.add(obj);
                 }
             }
@@ -168,7 +168,7 @@ public class v1 {
             try {
                 throw th;
             } catch (Throwable th2) {
-                sh2.kk(bufferedReader, th);
+                wr.h(bufferedReader, th);
                 throw th2;
             }
         }
@@ -236,7 +236,7 @@ public class v1 {
         int i = this.a;
         for (int i2 = 0; i2 < i; i2++) {
             if (objArr[i2] == obj) {
-                e40.f("Already in the pool!");
+                m40.f("Already in the pool!");
                 return false;
             }
         }
@@ -298,18 +298,18 @@ public class v1 {
             list2 = list;
         } else {
             list2 = list;
-            String strO = ny.o(list2, "\n", null, "\n", null, 58);
-            Charset charset = mr.a;
+            String strAs = ty.as(list2, "\n", null, "\n", null, 58);
+            Charset charset = xr.a;
             charset.getClass();
             FileOutputStream fileOutputStream = new FileOutputStream(file);
             try {
-                ng0.i(fileOutputStream, strO, charset);
+                zg0.at(fileOutputStream, strAs, charset);
                 fileOutputStream.close();
             } catch (Throwable th) {
                 try {
                     throw th;
                 } catch (Throwable th2) {
-                    sh2.kk(fileOutputStream, th);
+                    wr.h(fileOutputStream, th);
                     throw th2;
                 }
             }
@@ -317,9 +317,9 @@ public class v1 {
         this.a = list2.size();
     }
 
-    public v1(f00 f00Var, int i) {
-        j40.e(f00Var);
-        this.b = f00Var;
+    public v1(l00 l00Var, int i) {
+        ho1.g(l00Var);
+        this.b = l00Var;
         this.a = i;
     }
 
@@ -333,20 +333,20 @@ public class v1 {
     }
 
     public v1(List list) {
-        this.b = oy.b3(list);
+        this.b = uy.i1(list);
     }
 
     public v1(int i) {
         if (i > 0) {
             this.b = new Object[i];
         } else {
-            e40.qq("The max pool size must be > 0");
+            m40.qq("The max pool size must be > 0");
             throw null;
         }
     }
 
-    public v1(String str, wc1 wc1Var, int i) {
-        this.b = wc1Var;
+    public v1(String str, ae1 ae1Var, int i) {
+        this.b = ae1Var;
         this.a = i;
     }
 

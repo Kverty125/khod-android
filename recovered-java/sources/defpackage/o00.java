@@ -1,27 +1,32 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class o00 extends rr0 implements uj0 {
-    public final /* synthetic */ q00 d;
-    public final /* synthetic */ p00 e;
+public final class o00 extends yq0 {
+    public final int f;
+    public final zd g;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public o00(q00 q00Var, p00 p00Var) {
-        super(0);
-        this.d = q00Var;
-        this.e = p00Var;
+    public o00(int i, zd zdVar) {
+        this.f = i;
+        this.g = zdVar;
     }
 
-    @Override // defpackage.uj0
-    public final Object a() {
-        s00 s00Var = this.d.a;
-        p00 p00Var = this.e;
-        synchronized (s00Var.c) {
-            if (s00Var.d.remove(p00Var) && s00Var.d.isEmpty()) {
-                s00Var.d();
-            }
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        return da2.a;
+        if (!(obj instanceof o00)) {
+            return false;
+        }
+        o00 o00Var = (o00) obj;
+        return this.f == o00Var.f && this.g == o00Var.g;
+    }
+
+    public final int hashCode() {
+        return this.g.hashCode() + (Integer.hashCode(this.f) * 31);
+    }
+
+    public final String toString() {
+        return "Material(points=" + this.f + ", side=" + this.g + ")";
     }
 }

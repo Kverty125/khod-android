@@ -1,191 +1,193 @@
-.class public abstract Lbl1;
+.class public final Lbl1;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# static fields
-.field public static final a:Loi1;
+# instance fields
+.field public final a:Lpy1;
+
+.field public final b:Lpy1;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 4
+.method public constructor <init>(Lpy1;Lpy1;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Ljava/util/HashMap;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+    .line 4
+    iput-object p1, p0, Lbl1;->a:Lpy1;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Lbl1;->b:Lpy1;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lbl1;->a:Lpy1;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     .line 4
     .line 5
     .line 6
-    new-instance v1, Ljava/util/HashMap;
+    move-result-object v0
 
     .line 7
-    .line 8
-    invoke-direct {v1}, Ljava/util/HashMap;-><init>()V
+    sget-object v1, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
 
+    .line 8
     .line 9
+    invoke-virtual {v0, v1}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+
     .line 10
     .line 11
-    sget-object v2, Lfb;->a:Lfb;
-
     .line 12
+    move-result-object v0
+
     .line 13
-    const-class v3, Lbl1;
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 14
     .line 15
-    invoke-virtual {v0, v3, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
     .line 16
+    iget-object p0, p0, Lbl1;->b:Lpy1;
+
     .line 17
     .line 18
-    invoke-virtual {v1, v3}, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     .line 19
     .line 20
     .line 21
-    sget-object v2, Lbb;->a:Lbb;
+    move-result-object p0
 
     .line 22
-    .line 23
-    const-class v3, Lgy;
+    invoke-virtual {p0, v1}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
 
+    .line 23
     .line 24
     .line 25
-    invoke-virtual {v0, v3, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    move-result-object p0
 
     .line 26
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 27
     .line 28
-    invoke-virtual {v1, v3}, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
-
     .line 29
+    invoke-virtual {v0, p0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
     .line 30
     .line 31
-    sget-object v2, Lhb;->a:Lhb;
-
     .line 32
+    move-result-object p0
+
     .line 33
-    const-class v3, Lk62;
+    return-object p0
+.end method
 
-    .line 34
-    .line 35
-    invoke-virtual {v0, v3, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
 
-    .line 36
-    .line 37
-    .line 38
-    invoke-virtual {v1, v3}, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    .line 1
+    instance-of v0, p1, Lbl1;
 
-    .line 39
-    .line 40
-    .line 41
-    sget-object v2, Leb;->a:Leb;
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
 
-    .line 42
-    .line 43
-    const-class v3, Lgx0;
+    .line 4
+    .line 5
+    check-cast p1, Lbl1;
 
-    .line 44
-    .line 45
-    invoke-virtual {v0, v3, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .line 6
+    .line 7
+    iget-object v0, p1, Lbl1;->a:Lpy1;
 
-    .line 46
-    .line 47
-    .line 48
-    invoke-virtual {v1, v3}, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    .line 8
+    .line 9
+    iget-object v1, p0, Lbl1;->a:Lpy1;
 
-    .line 49
-    .line 50
-    .line 51
-    sget-object v2, Ldb;->a:Ldb;
+    .line 10
+    .line 11
+    if-ne v0, v1, :cond_0
 
-    .line 52
-    .line 53
-    const-class v3, Lex0;
+    .line 12
+    .line 13
+    iget-object p1, p1, Lbl1;->b:Lpy1;
 
-    .line 54
-    .line 55
-    invoke-virtual {v0, v3, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .line 14
+    .line 15
+    iget-object p0, p0, Lbl1;->b:Lpy1;
 
-    .line 56
-    .line 57
-    .line 58
-    invoke-virtual {v1, v3}, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    .line 16
+    .line 17
+    if-ne p1, p0, :cond_0
 
-    .line 59
-    .line 60
-    .line 61
-    sget-object v2, Lcb;->a:Lcb;
+    .line 18
+    .line 19
+    const/4 p0, 0x1
 
-    .line 62
-    .line 63
-    const-class v3, Lwm0;
+    .line 20
+    return p0
 
-    .line 64
-    .line 65
-    invoke-virtual {v0, v3, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .line 21
+    :cond_0
+    const/4 p0, 0x0
 
-    .line 66
-    .line 67
-    .line 68
-    invoke-virtual {v1, v3}, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    .line 22
+    return p0
+.end method
 
-    .line 69
-    .line 70
-    .line 71
-    sget-object v2, Lgb;->a:Lgb;
+.method public final hashCode()I
+    .locals 1
 
-    .line 72
-    .line 73
-    const-class v3, Ljy1;
+    .line 1
+    iget-object v0, p0, Lbl1;->a:Lpy1;
 
-    .line 74
-    .line 75
-    invoke-virtual {v0, v3, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
 
-    .line 76
-    .line 77
-    .line 78
-    invoke-virtual {v1, v3}, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
 
-    .line 79
-    .line 80
-    .line 81
-    new-instance v2, Loi1;
+    .line 7
+    mul-int/lit8 v0, v0, 0x1f
 
-    .line 82
-    .line 83
-    new-instance v3, Ljava/util/HashMap;
+    .line 8
+    .line 9
+    iget-object p0, p0, Lbl1;->b:Lpy1;
 
-    .line 84
-    .line 85
-    invoke-direct {v3, v0}, Ljava/util/HashMap;-><init>(Ljava/util/Map;)V
+    .line 10
+    .line 11
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
 
-    .line 86
-    .line 87
-    .line 88
-    new-instance v0, Ljava/util/HashMap;
+    .line 12
+    .line 13
+    .line 14
+    move-result p0
 
-    .line 89
-    .line 90
-    invoke-direct {v0, v1}, Ljava/util/HashMap;-><init>(Ljava/util/Map;)V
+    .line 15
+    add-int/2addr p0, v0
 
-    .line 91
-    .line 92
-    .line 93
-    invoke-direct {v2, v3, v0}, Loi1;-><init>(Ljava/io/Serializable;Ljava/lang/Object;)V
-
-    .line 94
-    .line 95
-    .line 96
-    sput-object v2, Lbl1;->a:Loi1;
-
-    .line 97
-    .line 98
-    return-void
+    .line 16
+    return p0
 .end method

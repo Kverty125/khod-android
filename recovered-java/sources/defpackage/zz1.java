@@ -1,32 +1,34 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class zz1 {
-    public final boolean a;
+public final class zz1 implements g11 {
+    public final bx0 a;
     public final int b;
+    public final String c;
 
-    public zz1(int i, boolean z) {
-        this.a = z;
+    public zz1(bx0 bx0Var, int i, String str, String str2) {
+        bx0Var.getClass();
+        str.getClass();
+        str2.getClass();
+        this.a = bx0Var;
         this.b = i;
+        this.c = str;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // defpackage.g11
+    public final String a(kw0 kw0Var, long j, gk0 gk0Var) {
+        if (kw0Var instanceof cw0) {
+            return this.a.b1(((cw0) kw0Var).h(), this.b, Long.valueOf(j)).a;
         }
-        if (!(obj instanceof zz1)) {
-            return false;
+        dw0 dw0Var = kw0Var instanceof dw0 ? (dw0) kw0Var : null;
+        if (dw0Var == null) {
+            return null;
         }
-        zz1 zz1Var = (zz1) obj;
-        return this.a == zz1Var.a && this.b == zz1Var.b;
-    }
-
-    public final int hashCode() {
-        return Integer.hashCode(this.b) + (Boolean.hashCode(this.a) * 31);
-    }
-
-    public final String toString() {
-        return "KingPressure(mateThreat=" + this.a + ", flightsTaken=" + this.b + ")";
+        String strH = dw0Var.h();
+        iu1 iu1VarKk = dw0Var.kk();
+        Long lValueOf = Long.valueOf(j);
+        gq1 gq1Var = bx0.c0;
+        return this.a.b2(strH, this.b, iu1VarKk, lValueOf, this.c, null).a;
     }
 }

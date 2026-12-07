@@ -1,47 +1,66 @@
 .class public final Lkn0;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+
+# static fields
+.field public static final b:Lkn0;
 
 
 # instance fields
-.field public final a:[I
-
-.field public final b:I
-
-.field public final c:I
+.field public final a:Lz90;
 
 
 # direct methods
-.method public constructor <init>([III[F)V
+.method static constructor <clinit>()V
+    .locals 3
+
+    .line 1
+    new-instance v0, Lz90;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v1
+
+    .line 10
+    new-instance v2, Lkn0;
+
+    .line 11
+    .line 12
+    invoke-direct {v2, v0, v1}, Lkn0;-><init>(Lz90;Landroid/os/Looper;)V
+
+    .line 13
+    .line 14
+    .line 15
+    sput-object v2, Lkn0;->b:Lkn0;
+
+    .line 16
+    .line 17
+    return-void
+.end method
+
+.method public constructor <init>(Lz90;Landroid/os/Looper;)V
     .locals 0
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iput-object p1, p0, Lkn0;->a:Lz90;
 
     .line 5
     .line 6
-    .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 8
-    .line 9
-    .line 10
-    iput-object p1, p0, Lkn0;->a:[I
-
-    .line 11
-    .line 12
-    iput p2, p0, Lkn0;->b:I
-
-    .line 13
-    .line 14
-    iput p3, p0, Lkn0;->c:I
-
-    .line 15
-    .line 16
     return-void
 .end method

@@ -1,37 +1,41 @@
 package defpackage;
 
-import android.view.WindowInsets;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class ye2 {
-    public static int a(int i) {
-        int iStatusBars;
-        int i2 = 0;
-        for (int i3 = 1; i3 <= 512; i3 <<= 1) {
-            if ((i & i3) != 0) {
-                if (i3 == 1) {
-                    iStatusBars = WindowInsets.Type.statusBars();
-                } else if (i3 == 2) {
-                    iStatusBars = WindowInsets.Type.navigationBars();
-                } else if (i3 == 4) {
-                    iStatusBars = WindowInsets.Type.captionBar();
-                } else if (i3 == 8) {
-                    iStatusBars = WindowInsets.Type.ime();
-                } else if (i3 == 16) {
-                    iStatusBars = WindowInsets.Type.systemGestures();
-                } else if (i3 == 32) {
-                    iStatusBars = WindowInsets.Type.mandatorySystemGestures();
-                } else if (i3 == 64) {
-                    iStatusBars = WindowInsets.Type.tappableElement();
-                } else if (i3 == 128) {
-                    iStatusBars = WindowInsets.Type.displayCutout();
-                } else if (i3 == 512) {
-                    iStatusBars = WindowInsets.Type.systemOverlays();
-                }
-                i2 |= iStatusBars;
+public final class ye2 extends bb2 {
+    public boolean ll = false;
+    public int mm = 0;
+    public final /* synthetic */ ze2 nn;
+
+    public ye2(ze2 ze2Var) {
+        this.nn = ze2Var;
+    }
+
+    @Override // defpackage.af2
+    public final void a() {
+        int i = this.mm + 1;
+        this.mm = i;
+        ze2 ze2Var = this.nn;
+        if (i == ze2Var.a.size()) {
+            bb2 bb2Var = ze2Var.d;
+            if (bb2Var != null) {
+                bb2Var.a();
             }
+            this.mm = 0;
+            this.ll = false;
+            ze2Var.e = false;
         }
-        return i2;
+    }
+
+    @Override // defpackage.bb2, defpackage.af2
+    public final void c() {
+        if (this.ll) {
+            return;
+        }
+        this.ll = true;
+        bb2 bb2Var = this.nn.d;
+        if (bb2Var != null) {
+            bb2Var.c();
+        }
     }
 }

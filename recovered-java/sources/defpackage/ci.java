@@ -1,33 +1,27 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ci {
-    public final String a;
-    public final char b;
+public abstract /* synthetic */ class ci {
+    public static final /* synthetic */ int[] a;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    public ci(String str, int i) {
-        this.a = str;
-        this.b = i;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    static {
+        int[] iArr = new int[hp0.values().length];
+        try {
+            hp0 hp0Var = hp0.c;
+            iArr[0] = 1;
+        } catch (NoSuchFieldError unused) {
         }
-        if (!(obj instanceof ci)) {
-            return false;
+        try {
+            hp0 hp0Var2 = hp0.c;
+            iArr[1] = 2;
+        } catch (NoSuchFieldError unused2) {
         }
-        ci ciVar = (ci) obj;
-        return this.a.equals(ciVar.a) && this.b == ciVar.b;
-    }
-
-    public final int hashCode() {
-        return Integer.hashCode(this.b) + (this.a.hashCode() * 31);
-    }
-
-    public final String toString() {
-        return "BookEntry(move=" + this.a + ", weight=" + ((int) this.b) + ")";
+        try {
+            hp0 hp0Var3 = hp0.c;
+            iArr[2] = 3;
+        } catch (NoSuchFieldError unused3) {
+        }
+        a = iArr;
     }
 }

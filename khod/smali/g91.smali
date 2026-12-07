@@ -1,113 +1,52 @@
-.class public final synthetic Lg91;
+.class public final Lg91;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Landroid/content/DialogInterface$OnCancelListener;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final synthetic c:B
-
-.field public final synthetic d:Landroid/content/ContextWrapper;
+.field public final a:Landroid/app/NotificationManager;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroid/content/ContextWrapper;B)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    iput-byte p2, p0, Lg91;->c:B
+    new-instance v0, Ljava/util/HashSet;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lg91;->d:Landroid/content/ContextWrapper;
-
-    .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 6
-    .line 7
-    .line 8
     return-void
 .end method
 
-
-# virtual methods
-.method public final onCancel(Landroid/content/DialogInterface;)V
-    .locals 0
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 1
 
     .line 1
-    iget-byte p1, p0, Lg91;->c:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iget-object p0, p0, Lg91;->d:Landroid/content/ContextWrapper;
-
     .line 4
-    .line 5
-    packed-switch p1, :pswitch_data_0
+    const-string v0, "notification"
 
+    .line 5
     .line 6
+    invoke-virtual {p1, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
     .line 7
     .line 8
-    check-cast p0, Lcom/chess/assistant/engines/EngineMatchActivity;
-
     .line 9
+    move-result-object p1
+
     .line 10
-    sget p1, Lcom/chess/assistant/engines/EngineMatchActivity;->f0:I
+    check-cast p1, Landroid/app/NotificationManager;
 
     .line 11
     .line 12
-    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
+    iput-object p1, p0, Lg91;->a:Landroid/app/NotificationManager;
 
     .line 13
     .line 14
-    .line 15
     return-void
-
-    .line 16
-    :pswitch_0
-    check-cast p0, Lxb1;
-
-    .line 17
-    .line 18
-    const-string p1, "cancel"
-
-    .line 19
-    .line 20
-    invoke-virtual {p0, p1}, Lxb1;->qq(Ljava/lang/String;)V
-
-    .line 21
-    .line 22
-    .line 23
-    return-void
-
-    .line 24
-    :pswitch_1
-    check-cast p0, Lxb1;
-
-    .line 25
-    .line 26
-    iget-object p0, p0, Lxb1;->f:Luj0;
-
-    .line 27
-    .line 28
-    invoke-interface {p0}, Luj0;->a()Ljava/lang/Object;
-
-    .line 29
-    .line 30
-    .line 31
-    return-void
-
-    .line 32
-    nop
-
-    .line 33
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

@@ -1,22 +1,31 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
-/* JADX INFO: loaded from: classes.dex */
-public final class wq1 extends IllegalArgumentException {
-    public final xq1 c;
+import android.app.Activity;
+import android.app.FragmentManager;
+import android.os.Build;
 
-    /* JADX WARN: Illegal instructions before constructor call */
-    public wq1(xq1 xq1Var) {
-        String strName = xq1Var.name();
-        strName.getClass();
-        super(strName);
-        this.c = xq1Var;
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class wq1 {
+    /* JADX WARN: Multi-variable type inference failed */
+    public static void a(Activity activity, au0 au0Var) {
+        ku0 ku0VarE;
+        au0Var.getClass();
+        if (!(activity instanceof iu0) || (ku0VarE = ((iu0) activity).e()) == null) {
+            return;
+        }
+        ku0VarE.d(au0Var);
     }
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public wq1(xq1 xq1Var, String str) {
-        super(str);
-        str.getClass();
-        this.c = xq1Var;
+    public static void b(Activity activity) {
+        if (Build.VERSION.SDK_INT >= 29) {
+            yq1.a.Companion.getClass();
+            activity.registerActivityLifecycleCallbacks(new yq1.a());
+        }
+        FragmentManager fragmentManager = activity.getFragmentManager();
+        if (fragmentManager.findFragmentByTag("androidx.lifecycle.LifecycleDispatcher.report_fragment_tag") == null) {
+            fragmentManager.beginTransaction().add(new yq1(), "androidx.lifecycle.LifecycleDispatcher.report_fragment_tag").commit();
+            fragmentManager.executePendingTransactions();
+        }
     }
 }

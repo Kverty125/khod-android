@@ -1,50 +1,44 @@
 package defpackage;
 
-import com.chess.assistant.play.LibraryActivity;
+import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class a40 implements uj0 {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ qi d;
-    public final /* synthetic */ uj0 e;
+public final class a40 {
+    public final long a;
+    public final int b;
+    public final ArrayList c;
+    public final Integer d;
+    public final Long e;
 
-    public /* synthetic */ a40(qi qiVar, uj0 uj0Var, byte b) {
-        this.c = b;
-        this.d = qiVar;
-        this.e = uj0Var;
+    public a40(long j, int i, ArrayList arrayList, Integer num, Long l) {
+        this.a = j;
+        this.b = i;
+        this.c = arrayList;
+        this.d = num;
+        this.e = l;
     }
 
-    @Override // defpackage.uj0
-    public final Object a() {
-        byte b = this.c;
-        da2 da2Var = da2.a;
-        uj0 uj0Var = this.e;
-        qi qiVar = this.d;
-        switch (b) {
-            case 0:
-                qiVar.dismiss();
-                uj0Var.a();
-                break;
-            case 1:
-                int i = LibraryActivity.f3;
-                qiVar.dismiss();
-                uj0Var.a();
-                break;
-            case 2:
-                int i2 = LibraryActivity.f3;
-                qiVar.dismiss();
-                uj0Var.a();
-                break;
-            case 3:
-                qiVar.dismiss();
-                uj0Var.a();
-                break;
-            default:
-                qiVar.dismiss();
-                uj0Var.a();
-                break;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        return da2Var;
+        if (!(obj instanceof a40)) {
+            return false;
+        }
+        a40 a40Var = (a40) obj;
+        return this.a == a40Var.a && this.b == a40Var.b && this.c.equals(a40Var.c) && yq0.a(this.d, a40Var.d) && yq0.a(this.e, a40Var.e);
+    }
+
+    public final int hashCode() {
+        int iJj = uj0.jj(this.c, uj0.d(this.b, Long.hashCode(this.a) * 31, 31), 31);
+        Integer num = this.d;
+        int iHashCode = (iJj + (num == null ? 0 : num.hashCode())) * 31;
+        Long l = this.e;
+        return iHashCode + (l != null ? l.hashCode() : 0);
+    }
+
+    public final String toString() {
+        return "Board(day=" + this.a + ", total=" + this.b + ", top=" + this.c + ", rank=" + this.d + ", ms=" + this.e + ")";
     }
 }

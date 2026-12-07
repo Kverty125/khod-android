@@ -1,6 +1,6 @@
 .class public interface abstract Lwc;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # virtual methods
@@ -8,14 +8,14 @@
     .locals 0
 
     .line 1
-    sget-object p0, Lab0;->c:Lab0;
+    sget-object p0, Ljb0;->c:Ljb0;
 
     .line 2
     .line 3
     return-object p0
 .end method
 
-.method public abstract b(Lorg/json/JSONObject;Lf40;)Lws1;
+.method public abstract b(Lorg/json/JSONObject;Ln40;)Lmu1;
 .end method
 
 .method public abstract c()Lv5;

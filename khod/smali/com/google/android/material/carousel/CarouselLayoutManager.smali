@@ -1,12 +1,12 @@
 .class public Lcom/google/android/material/carousel/CarouselLayoutManager;
-.super Lsn1;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Lip1;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final oo:Lh90;
+.field public final oo:Lq90;
 
-.field public pp:Lrq;
+.field public pp:Lar;
 
 .field public final qq:Landroid/view/View$OnLayoutChangeListener;
 
@@ -16,12 +16,12 @@
     .locals 3
 
     .line 72
-    new-instance v0, Lh90;
+    new-instance v0, Lq90;
 
-    invoke-direct {v0}, Lh90;-><init>()V
+    invoke-direct {v0}, Lq90;-><init>()V
 
     .line 73
-    invoke-direct {p0}, Lsn1;-><init>()V
+    invoke-direct {p0}, Lip1;-><init>()V
 
     .line 74
     new-instance v1, Landroid/graphics/Paint;
@@ -46,19 +46,19 @@
     invoke-virtual {v1, v2}, Landroid/graphics/Paint;->setColor(I)V
 
     .line 78
-    new-instance v1, Luo;
+    new-instance v1, Ldp;
 
     const/4 v2, 0x1
 
-    invoke-direct {v1, p0, v2}, Luo;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v1, p0, v2}, Ldp;-><init>(Ljava/lang/Object;B)V
 
     iput-object v1, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->qq:Landroid/view/View$OnLayoutChangeListener;
 
     .line 79
-    iput-object v0, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->oo:Lh90;
+    iput-object v0, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->oo:Lq90;
 
     .line 80
-    invoke-virtual {p0}, Lsn1;->j1()V
+    invoke-virtual {p0}, Lip1;->j1()V
 
     const/4 v0, 0x0
 
@@ -72,7 +72,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lsn1;-><init>()V
+    invoke-direct {p0}, Lip1;-><init>()V
 
     .line 2
     .line 3
@@ -119,14 +119,14 @@
     .line 26
     .line 27
     .line 28
-    new-instance p3, Luo;
+    new-instance p3, Ldp;
 
     .line 29
     .line 30
     const/4 p4, 0x1
 
     .line 31
-    invoke-direct {p3, p0, p4}, Luo;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {p3, p0, p4}, Ldp;-><init>(Ljava/lang/Object;B)V
 
     .line 32
     .line 33
@@ -135,20 +135,20 @@
 
     .line 35
     .line 36
-    new-instance p3, Lh90;
+    new-instance p3, Lq90;
 
     .line 37
     .line 38
-    invoke-direct {p3}, Lh90;-><init>()V
+    invoke-direct {p3}, Lq90;-><init>()V
 
     .line 39
     .line 40
     .line 41
-    iput-object p3, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->oo:Lh90;
+    iput-object p3, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->oo:Lq90;
 
     .line 42
     .line 43
-    invoke-virtual {p0}, Lsn1;->j1()V
+    invoke-virtual {p0}, Lip1;->j1()V
 
     .line 44
     .line 45
@@ -157,7 +157,7 @@
 
     .line 47
     .line 48
-    sget-object p3, Lmm1;->b:[I
+    sget-object p3, Lco1;->b:[I
 
     .line 49
     .line 50
@@ -177,7 +177,7 @@
     .line 56
     .line 57
     .line 58
-    invoke-virtual {p0}, Lsn1;->j1()V
+    invoke-virtual {p0}, Lip1;->j1()V
 
     .line 59
     .line 60
@@ -225,7 +225,7 @@
 
     .line 7
     .line 8
-    invoke-static {p0, p1}, Lin0;->nn(Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {p0, p1}, Luj0;->nn(Ljava/lang/String;I)Ljava/lang/String;
 
     .line 9
     .line 10
@@ -233,7 +233,7 @@
     move-result-object p0
 
     .line 12
-    invoke-static {p0}, Le40;->qq(Ljava/lang/String;)V
+    invoke-static {p0}, Lm40;->qq(Ljava/lang/String;)V
 
     .line 13
     .line 14
@@ -245,12 +245,12 @@
     const/4 v1, 0x0
 
     .line 17
-    invoke-virtual {p0, v1}, Lsn1;->b(Ljava/lang/String;)V
+    invoke-virtual {p0, v1}, Lip1;->b(Ljava/lang/String;)V
 
     .line 18
     .line 19
     .line 20
-    iget-object v1, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->pp:Lrq;
+    iget-object v1, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->pp:Lar;
 
     .line 21
     .line 22
@@ -258,7 +258,7 @@
 
     .line 23
     .line 24
-    iget-boolean v1, v1, Lrq;->a:Z
+    iget-boolean v1, v1, Lar;->a:Z
 
     .line 25
     .line 26
@@ -278,11 +278,11 @@
 
     .line 32
     .line 33
-    new-instance p1, Loq;
+    new-instance p1, Lyq;
 
     .line 34
     .line 35
-    invoke-direct {p1, v0}, Lrq;-><init>(I)V
+    invoke-direct {p1, v0}, Lar;-><init>(I)V
 
     .line 36
     .line 37
@@ -295,7 +295,7 @@
 
     .line 40
     .line 41
-    invoke-static {p0}, Le40;->qq(Ljava/lang/String;)V
+    invoke-static {p0}, Lm40;->qq(Ljava/lang/String;)V
 
     .line 42
     .line 43
@@ -304,21 +304,21 @@
 
     .line 45
     :cond_3
-    new-instance p1, Lpq;
+    new-instance p1, Lzq;
 
     .line 46
     .line 47
-    invoke-direct {p1, p0}, Lpq;-><init>(Lcom/google/android/material/carousel/CarouselLayoutManager;)V
+    invoke-direct {p1, p0}, Lzq;-><init>(Lcom/google/android/material/carousel/CarouselLayoutManager;)V
 
     .line 48
     .line 49
     .line 50
     :goto_0
-    iput-object p1, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->pp:Lrq;
+    iput-object p1, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->pp:Lar;
 
     .line 51
     .line 52
-    invoke-virtual {p0}, Lsn1;->j1()V
+    invoke-virtual {p0}, Lip1;->j1()V
 
     .line 53
     .line 54
@@ -370,7 +370,7 @@
     return p0
 .end method
 
-.method public final e0(Lgo1;)V
+.method public final e0(Lwp1;)V
     .locals 5
 
     .line 1
@@ -382,11 +382,11 @@
     move-result-object v0
 
     .line 5
-    iget-object v1, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->oo:Lh90;
+    iget-object v1, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->oo:Lq90;
 
     .line 6
     .line 7
-    iget v2, v1, Lh90;->a:F
+    iget v2, v1, Lq90;->a:F
 
     .line 8
     .line 9
@@ -423,11 +423,11 @@
 
     .line 25
     :cond_0
-    iput v2, v1, Lh90;->a:F
+    iput v2, v1, Lq90;->a:F
 
     .line 26
     .line 27
-    iget v2, v1, Lh90;->b:F
+    iget v2, v1, Lq90;->b:F
 
     .line 28
     .line 29
@@ -461,11 +461,11 @@
 
     .line 44
     :cond_1
-    iput v2, v1, Lh90;->b:F
+    iput v2, v1, Lq90;->b:F
 
     .line 45
     .line 46
-    invoke-virtual {p0}, Lsn1;->j1()V
+    invoke-virtual {p0}, Lip1;->j1()V
 
     .line 47
     .line 48
@@ -482,7 +482,7 @@
     return-void
 .end method
 
-.method public final e1(Lgo1;)V
+.method public final e1(Lwp1;)V
     .locals 0
 
     .line 1
@@ -498,11 +498,11 @@
     return-void
 .end method
 
-.method public final e2(Landroid/view/View;ILyn1;Lco1;)Landroid/view/View;
+.method public final e2(Landroid/view/View;ILop1;Lsp1;)Landroid/view/View;
     .locals 4
 
     .line 1
-    invoke-virtual {p0}, Lsn1;->uu()I
+    invoke-virtual {p0}, Lip1;->uu()I
 
     .line 2
     .line 3
@@ -517,11 +517,11 @@
 
     .line 7
     .line 8
-    iget-object p3, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->pp:Lrq;
+    iget-object p3, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->pp:Lar;
 
     .line 9
     .line 10
-    iget-boolean p3, p3, Lrq;->a:Z
+    iget-boolean p3, p3, Lar;->a:Z
 
     .line 11
     .line 12
@@ -665,7 +665,7 @@
 
     .line 70
     .line 71
-    invoke-static {p1}, Lsn1;->b2(Landroid/view/View;)I
+    invoke-static {p1}, Lip1;->b2(Landroid/view/View;)I
 
     .line 72
     .line 73
@@ -677,7 +677,7 @@
 
     .line 76
     .line 77
-    invoke-virtual {p0, p3}, Lsn1;->tt(I)Landroid/view/View;
+    invoke-virtual {p0, p3}, Lip1;->tt(I)Landroid/view/View;
 
     .line 78
     .line 79
@@ -685,7 +685,7 @@
     move-result-object p1
 
     .line 81
-    invoke-static {p1}, Lsn1;->b2(Landroid/view/View;)I
+    invoke-static {p1}, Lip1;->b2(Landroid/view/View;)I
 
     .line 82
     .line 83
@@ -700,7 +700,7 @@
 
     .line 87
     .line 88
-    invoke-virtual {p0}, Lsn1;->a0()I
+    invoke-virtual {p0}, Lip1;->a0()I
 
     .line 89
     .line 90
@@ -712,11 +712,11 @@
 
     .line 93
     .line 94
-    iget-object p0, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->pp:Lrq;
+    iget-object p0, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->pp:Lar;
 
     .line 95
     .line 96
-    invoke-virtual {p0}, Lrq;->a()I
+    invoke-virtual {p0}, Lar;->a()I
 
     .line 97
     .line 98
@@ -737,7 +737,7 @@
 
     .line 105
     .line 106
-    invoke-virtual {p0}, Lsn1;->uu()I
+    invoke-virtual {p0}, Lip1;->uu()I
 
     .line 107
     .line 108
@@ -750,7 +750,7 @@
     .line 111
     .line 112
     :cond_7
-    invoke-virtual {p0, p3}, Lsn1;->tt(I)Landroid/view/View;
+    invoke-virtual {p0, p3}, Lip1;->tt(I)Landroid/view/View;
 
     .line 113
     .line 114
@@ -762,7 +762,7 @@
 
     .line 117
     :cond_8
-    invoke-static {p1}, Lsn1;->b2(Landroid/view/View;)I
+    invoke-static {p1}, Lip1;->b2(Landroid/view/View;)I
 
     .line 118
     .line 119
@@ -770,7 +770,7 @@
     move-result p1
 
     .line 121
-    invoke-virtual {p0}, Lsn1;->a0()I
+    invoke-virtual {p0}, Lip1;->a0()I
 
     .line 122
     .line 123
@@ -790,7 +790,7 @@
 
     .line 129
     :cond_a
-    invoke-virtual {p0}, Lsn1;->uu()I
+    invoke-virtual {p0}, Lip1;->uu()I
 
     .line 130
     .line 131
@@ -801,7 +801,7 @@
     sub-int/2addr p1, v2
 
     .line 134
-    invoke-virtual {p0, p1}, Lsn1;->tt(I)Landroid/view/View;
+    invoke-virtual {p0, p1}, Lip1;->tt(I)Landroid/view/View;
 
     .line 135
     .line 136
@@ -809,7 +809,7 @@
     move-result-object p1
 
     .line 138
-    invoke-static {p1}, Lsn1;->b2(Landroid/view/View;)I
+    invoke-static {p1}, Lip1;->b2(Landroid/view/View;)I
 
     .line 139
     .line 140
@@ -824,7 +824,7 @@
 
     .line 144
     .line 145
-    invoke-virtual {p0}, Lsn1;->a0()I
+    invoke-virtual {p0}, Lip1;->a0()I
 
     .line 146
     .line 147
@@ -836,11 +836,11 @@
 
     .line 150
     .line 151
-    iget-object p0, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->pp:Lrq;
+    iget-object p0, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->pp:Lar;
 
     .line 152
     .line 153
-    invoke-virtual {p0}, Lrq;->a()I
+    invoke-virtual {p0}, Lar;->a()I
 
     .line 154
     .line 155
@@ -861,7 +861,7 @@
 
     .line 162
     .line 163
-    invoke-virtual {p0}, Lsn1;->uu()I
+    invoke-virtual {p0}, Lip1;->uu()I
 
     .line 164
     .line 165
@@ -874,7 +874,7 @@
     .line 168
     .line 169
     :cond_c
-    invoke-virtual {p0, p3}, Lsn1;->tt(I)Landroid/view/View;
+    invoke-virtual {p0, p3}, Lip1;->tt(I)Landroid/view/View;
 
     .line 170
     .line 171
@@ -889,12 +889,12 @@
     .locals 1
 
     .line 1
-    invoke-super {p0, p1}, Lsn1;->e3(Landroid/view/accessibility/AccessibilityEvent;)V
+    invoke-super {p0, p1}, Lip1;->e3(Landroid/view/accessibility/AccessibilityEvent;)V
 
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p0}, Lsn1;->uu()I
+    invoke-virtual {p0}, Lip1;->uu()I
 
     .line 5
     .line 6
@@ -909,7 +909,7 @@
     const/4 v0, 0x0
 
     .line 11
-    invoke-virtual {p0, v0}, Lsn1;->tt(I)Landroid/view/View;
+    invoke-virtual {p0, v0}, Lip1;->tt(I)Landroid/view/View;
 
     .line 12
     .line 13
@@ -917,7 +917,7 @@
     move-result-object v0
 
     .line 15
-    invoke-static {v0}, Lsn1;->b2(Landroid/view/View;)I
+    invoke-static {v0}, Lip1;->b2(Landroid/view/View;)I
 
     .line 16
     .line 17
@@ -930,7 +930,7 @@
     .line 20
     .line 21
     .line 22
-    invoke-virtual {p0}, Lsn1;->uu()I
+    invoke-virtual {p0}, Lip1;->uu()I
 
     .line 23
     .line 24
@@ -942,7 +942,7 @@
 
     .line 27
     .line 28
-    invoke-virtual {p0, v0}, Lsn1;->tt(I)Landroid/view/View;
+    invoke-virtual {p0, v0}, Lip1;->tt(I)Landroid/view/View;
 
     .line 29
     .line 30
@@ -950,7 +950,7 @@
     move-result-object p0
 
     .line 32
-    invoke-static {p0}, Lsn1;->b2(Landroid/view/View;)I
+    invoke-static {p0}, Lip1;->b2(Landroid/view/View;)I
 
     .line 33
     .line 34
@@ -971,7 +971,7 @@
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Lsn1;->a0()I
+    invoke-virtual {p0}, Lip1;->a0()I
 
     .line 2
     .line 3
@@ -983,7 +983,7 @@
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Lsn1;->a0()I
+    invoke-virtual {p0}, Lip1;->a0()I
 
     .line 2
     .line 3
@@ -995,7 +995,7 @@
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Lsn1;->a0()I
+    invoke-virtual {p0}, Lip1;->a0()I
 
     .line 2
     .line 3
@@ -1003,11 +1003,11 @@
     return-void
 .end method
 
-.method public final g3(Lyn1;Lco1;)V
+.method public final g3(Lop1;Lsp1;)V
     .locals 1
 
     .line 1
-    invoke-virtual {p2}, Lco1;->b()I
+    invoke-virtual {p2}, Lsp1;->b()I
 
     .line 2
     .line 3
@@ -1031,7 +1031,7 @@
 
     .line 12
     .line 13
-    iget p2, p0, Lsn1;->mm:I
+    iget p2, p0, Lip1;->mm:I
 
     .line 14
     .line 15
@@ -1039,7 +1039,7 @@
 
     .line 16
     :cond_0
-    iget p2, p0, Lsn1;->nn:I
+    iget p2, p0, Lip1;->nn:I
 
     .line 17
     .line 18
@@ -1066,7 +1066,7 @@
     const/4 p0, 0x0
 
     .line 28
-    invoke-virtual {p1, p0}, Lyn1;->d(I)Landroid/view/View;
+    invoke-virtual {p1, p0}, Lop1;->d(I)Landroid/view/View;
 
     .line 29
     .line 30
@@ -1075,7 +1075,7 @@
 
     .line 32
     .line 33
-    invoke-static {p0}, Le40;->f(Ljava/lang/String;)V
+    invoke-static {p0}, Lm40;->f(Ljava/lang/String;)V
 
     .line 34
     .line 35
@@ -1084,7 +1084,7 @@
 
     .line 37
     :cond_1
-    invoke-virtual {p0, p1}, Lsn1;->i0(Lyn1;)V
+    invoke-virtual {p0, p1}, Lip1;->i0(Lop1;)V
 
     .line 38
     .line 39
@@ -1092,7 +1092,7 @@
     return-void
 .end method
 
-.method public final j0(Lgo1;Landroid/view/View;Landroid/graphics/Rect;ZZ)Z
+.method public final j0(Lwp1;Landroid/view/View;Landroid/graphics/Rect;ZZ)Z
     .locals 0
 
     .line 1
@@ -1102,7 +1102,7 @@
     return p0
 .end method
 
-.method public final j2(ILyn1;Lco1;)I
+.method public final j2(ILop1;Lsp1;)I
     .locals 1
 
     .line 1
@@ -1121,7 +1121,7 @@
 
     .line 7
     .line 8
-    invoke-virtual {p0}, Lsn1;->uu()I
+    invoke-virtual {p0}, Lip1;->uu()I
 
     .line 9
     .line 10
@@ -1137,7 +1137,7 @@
 
     .line 15
     .line 16
-    invoke-virtual {p2, v0}, Lyn1;->d(I)Landroid/view/View;
+    invoke-virtual {p2, v0}, Lop1;->d(I)Landroid/view/View;
 
     .line 17
     .line 18
@@ -1146,7 +1146,7 @@
 
     .line 20
     .line 21
-    invoke-static {p0}, Le40;->f(Ljava/lang/String;)V
+    invoke-static {p0}, Lm40;->f(Ljava/lang/String;)V
 
     .line 22
     .line 23
@@ -1161,7 +1161,7 @@
     return v0
 .end method
 
-.method public final j3(ILyn1;Lco1;)I
+.method public final j3(ILop1;Lsp1;)I
     .locals 1
 
     .line 1
@@ -1180,7 +1180,7 @@
 
     .line 7
     .line 8
-    invoke-virtual {p0}, Lsn1;->uu()I
+    invoke-virtual {p0}, Lip1;->uu()I
 
     .line 9
     .line 10
@@ -1196,7 +1196,7 @@
 
     .line 15
     .line 16
-    invoke-virtual {p2, v0}, Lyn1;->d(I)Landroid/view/View;
+    invoke-virtual {p2, v0}, Lop1;->d(I)Landroid/view/View;
 
     .line 17
     .line 18
@@ -1205,7 +1205,7 @@
 
     .line 20
     .line 21
-    invoke-static {p0}, Le40;->f(Ljava/lang/String;)V
+    invoke-static {p0}, Lm40;->f(Ljava/lang/String;)V
 
     .line 22
     .line 23
@@ -1224,11 +1224,11 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->pp:Lrq;
+    iget-object p0, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->pp:Lar;
 
     .line 2
     .line 3
-    iget-boolean p0, p0, Lrq;->a:Z
+    iget-boolean p0, p0, Lar;->a:Z
 
     .line 4
     .line 5
@@ -1265,7 +1265,7 @@
 
     .line 6
     .line 7
-    invoke-virtual {p0}, Lsn1;->a1()I
+    invoke-virtual {p0}, Lip1;->a1()I
 
     .line 8
     .line 9
@@ -1290,18 +1290,18 @@
     return p0
 .end method
 
-.method public final qq()Ltn1;
+.method public final qq()Ljp1;
     .locals 1
 
     .line 1
-    new-instance p0, Ltn1;
+    new-instance p0, Ljp1;
 
     .line 2
     .line 3
     const/4 v0, -0x2
 
     .line 4
-    invoke-direct {p0, v0, v0}, Ltn1;-><init>(II)V
+    invoke-direct {p0, v0, v0}, Ljp1;-><init>(II)V
 
     .line 5
     .line 6
@@ -1313,7 +1313,7 @@
     .locals 0
 
     .line 1
-    invoke-super {p0, p1, p2}, Lsn1;->xx(Landroid/view/View;Landroid/graphics/Rect;)V
+    invoke-super {p0, p1, p2}, Lip1;->xx(Landroid/view/View;Landroid/graphics/Rect;)V
 
     .line 2
     .line 3

@@ -13,34 +13,34 @@ import android.view.ViewGroup;
 import android.view.accessibility.AccessibilityEvent;
 import android.widget.LinearLayout;
 import androidx.appcompat.view.menu.ActionMenuItemView;
-import defpackage.a21;
 import defpackage.ag;
 import defpackage.as;
-import defpackage.b21;
-import defpackage.e21;
-import defpackage.eu0;
-import defpackage.fn0;
-import defpackage.fu0;
+import defpackage.ff2;
 import defpackage.i;
 import defpackage.in;
 import defpackage.j;
 import defpackage.k;
 import defpackage.l;
-import defpackage.ld2;
+import defpackage.l31;
+import defpackage.rn0;
+import defpackage.s21;
 import defpackage.t21;
-import defpackage.y62;
+import defpackage.tu0;
+import defpackage.u82;
+import defpackage.uu0;
+import defpackage.w21;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public class ActionMenuView extends fu0 implements a21, t21 {
+public class ActionMenuView extends uu0 implements s21, l31 {
     public final int a0;
     public l a1;
-    public b21 rr;
+    public t21 rr;
     public Context ss;
     public int tt;
     public boolean uu;
     public i vv;
-    public y62 ww;
+    public u82 ww;
     public boolean xx;
     public int yy;
     public final int zz;
@@ -80,17 +80,17 @@ public class ActionMenuView extends fu0 implements a21, t21 {
         return kVar;
     }
 
-    @Override // defpackage.a21
-    public final boolean a(e21 e21Var) {
-        return this.rr.qq(e21Var, null, 0);
+    @Override // defpackage.s21
+    public final boolean a(w21 w21Var) {
+        return this.rr.qq(w21Var, null, 0);
     }
 
-    @Override // defpackage.t21
-    public final void b(b21 b21Var) {
-        this.rr = b21Var;
+    @Override // defpackage.l31
+    public final void b(t21 t21Var) {
+        this.rr = t21Var;
     }
 
-    @Override // defpackage.fu0, android.view.ViewGroup
+    @Override // defpackage.uu0, android.view.ViewGroup
     public final boolean checkLayoutParams(ViewGroup.LayoutParams layoutParams) {
         return layoutParams instanceof k;
     }
@@ -100,54 +100,54 @@ public class ActionMenuView extends fu0 implements a21, t21 {
         return false;
     }
 
-    @Override // defpackage.fu0
+    @Override // defpackage.uu0
     /* JADX INFO: renamed from: e */
-    public final /* bridge */ /* synthetic */ eu0 generateDefaultLayoutParams() {
+    public final /* bridge */ /* synthetic */ tu0 generateDefaultLayoutParams() {
         return ii();
     }
 
-    @Override // defpackage.fu0
+    @Override // defpackage.uu0
     /* JADX INFO: renamed from: f */
-    public final eu0 generateLayoutParams(AttributeSet attributeSet) {
+    public final tu0 generateLayoutParams(AttributeSet attributeSet) {
         return new k(getContext(), attributeSet);
     }
 
-    @Override // defpackage.fu0
+    @Override // defpackage.uu0
     /* JADX INFO: renamed from: g */
-    public final /* bridge */ /* synthetic */ eu0 generateLayoutParams(ViewGroup.LayoutParams layoutParams) {
+    public final /* bridge */ /* synthetic */ tu0 generateLayoutParams(ViewGroup.LayoutParams layoutParams) {
         return jj(layoutParams);
     }
 
-    @Override // defpackage.fu0, android.view.ViewGroup
+    @Override // defpackage.uu0, android.view.ViewGroup
     public final /* bridge */ /* synthetic */ ViewGroup.LayoutParams generateDefaultLayoutParams() {
         return ii();
     }
 
-    @Override // defpackage.fu0, android.view.ViewGroup
+    @Override // defpackage.uu0, android.view.ViewGroup
     public final ViewGroup.LayoutParams generateLayoutParams(AttributeSet attributeSet) {
         return new k(getContext(), attributeSet);
     }
 
     public Menu getMenu() {
-        b21 b21Var = this.rr;
-        if (b21Var != null) {
-            return b21Var;
+        t21 t21Var = this.rr;
+        if (t21Var != null) {
+            return t21Var;
         }
         Context context = getContext();
-        b21 b21Var2 = new b21(context);
-        this.rr = b21Var2;
-        b21Var2.e = new ag((Object) this, (byte) 4);
+        t21 t21Var2 = new t21(context);
+        this.rr = t21Var2;
+        t21Var2.e = new ag((Object) this, (byte) 4);
         i iVar = new i(context);
         this.vv = iVar;
         iVar.nn = true;
         iVar.oo = true;
-        iVar.g = new fn0();
+        iVar.g = new rn0();
         this.rr.b(iVar, this.ss);
         i iVar2 = this.vv;
         iVar2.jj = this;
-        b21 b21Var3 = iVar2.e;
-        this.rr = b21Var3;
-        return b21Var3;
+        t21 t21Var3 = iVar2.e;
+        this.rr = t21Var3;
+        return t21Var3;
     }
 
     public Drawable getOverflowIcon() {
@@ -211,7 +211,7 @@ public class ActionMenuView extends fu0 implements a21, t21 {
         }
     }
 
-    @Override // defpackage.fu0, android.view.ViewGroup, android.view.View
+    @Override // defpackage.uu0, android.view.ViewGroup, android.view.View
     public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
         int width;
         int paddingLeft;
@@ -224,7 +224,7 @@ public class ActionMenuView extends fu0 implements a21, t21 {
         int dividerWidth = getDividerWidth();
         int i6 = i3 - i;
         int paddingRight = (i6 - getPaddingRight()) - getPaddingLeft();
-        boolean z2 = ld2.a;
+        boolean z2 = ff2.a;
         boolean z3 = getLayoutDirection() == 1;
         int i7 = 0;
         int i8 = 0;
@@ -302,14 +302,14 @@ public class ActionMenuView extends fu0 implements a21, t21 {
     /* JADX WARN: Type inference failed for: r11v12, types: [boolean, int] */
     /* JADX WARN: Type inference failed for: r11v14 */
     /* JADX WARN: Type inference failed for: r11v37 */
-    @Override // defpackage.fu0, android.view.View
+    @Override // defpackage.uu0, android.view.View
     public final void onMeasure(int i, int i2) {
         int i3;
         int i4;
         ?? r11;
         int i5;
         int i6;
-        b21 b21Var;
+        t21 t21Var;
         boolean z = this.xx;
         boolean z2 = View.MeasureSpec.getMode(i) == 1073741824;
         this.xx = z2;
@@ -317,9 +317,9 @@ public class ActionMenuView extends fu0 implements a21, t21 {
             this.yy = 0;
         }
         int size = View.MeasureSpec.getSize(i);
-        if (this.xx && (b21Var = this.rr) != null && size != this.yy) {
+        if (this.xx && (t21Var = this.rr) != null && size != this.yy) {
             this.yy = size;
-            b21Var.pp(true);
+            t21Var.pp(true);
         }
         int childCount = getChildCount();
         if (!this.xx || childCount <= 0) {
@@ -585,7 +585,7 @@ public class ActionMenuView extends fu0 implements a21, t21 {
         this.rr = iVar.e;
     }
 
-    @Override // defpackage.fu0, android.view.ViewGroup
+    @Override // defpackage.uu0, android.view.ViewGroup
     public final /* bridge */ /* synthetic */ ViewGroup.LayoutParams generateLayoutParams(ViewGroup.LayoutParams layoutParams) {
         return jj(layoutParams);
     }

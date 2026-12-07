@@ -1,18 +1,34 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public class jz {
-    public static final /* synthetic */ long b = j9.a.objectFieldOffset(jz.class.getDeclaredField("_handled$volatile"));
-    private volatile /* synthetic */ int _handled$volatile;
-    public final Throwable a;
+public final class jz {
+    public final boolean a;
+    public final long b;
+    public final boolean c;
 
-    public jz(Throwable th, boolean z) {
-        this.a = th;
-        this._handled$volatile = z ? 1 : 0;
+    public jz(boolean z, long j, boolean z2) {
+        this.a = z;
+        this.b = j;
+        this.c = z2;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof jz)) {
+            return false;
+        }
+        jz jzVar = (jz) obj;
+        return this.a == jzVar.a && this.b == jzVar.b && this.c == jzVar.c;
+    }
+
+    public final int hashCode() {
+        return Boolean.hashCode(this.c) + uj0.h(this.b, Boolean.hashCode(this.a) * 31, 31);
     }
 
     public final String toString() {
-        return getClass().getSimpleName() + '[' + this.a + ']';
+        return "Marks(wasSubscriber=" + this.a + ", lapsedAt=" + this.b + ", shown=" + this.c + ")";
     }
 }

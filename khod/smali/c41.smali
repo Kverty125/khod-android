@@ -1,113 +1,54 @@
-.class public final synthetic Lc41;
+.class public final Lc41;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Ljava/util/function/Predicate;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final a:Ljava/lang/String;
 
-.field public final synthetic b:Ljava/lang/Object;
+.field public final b:Ljava/lang/String;
+
+.field public final c:Lno1;
+
+.field public final d:I
+
+.field public final e:Lde0;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;B)V
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Lno1;ILde0;)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lc41;->a:B
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lc41;->b:Ljava/lang/Object;
-
     .line 4
-    .line 5
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final test(Ljava/lang/Object;)Z
-    .locals 1
-
-    .line 1
-    iget-byte v0, p0, Lc41;->a:B
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lc41;->b:Ljava/lang/Object;
-
-    .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
-
     .line 6
     .line 7
+    iput-object p1, p0, Lc41;->a:Ljava/lang/String;
+
     .line 8
-    check-cast p0, Lut1;
-
     .line 9
-    .line 10
-    invoke-virtual {p0, p1}, Lut1;->h(Ljava/lang/Object;)Ljava/lang/Object;
+    iput-object p2, p0, Lc41;->b:Ljava/lang/String;
 
+    .line 10
     .line 11
+    iput-object p3, p0, Lc41;->c:Lno1;
+
     .line 12
     .line 13
-    move-result-object p0
+    iput p4, p0, Lc41;->d:I
 
     .line 14
-    check-cast p0, Ljava/lang/Boolean;
-
     .line 15
+    iput-object p5, p0, Lc41;->e:Lde0;
+
     .line 16
-    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
-
     .line 17
-    .line 18
-    .line 19
-    move-result p0
-
-    .line 20
-    return p0
-
-    .line 21
-    :pswitch_0
-    check-cast p0, Lvg;
-
-    .line 22
-    .line 23
-    check-cast p1, Lt31;
-
-    .line 24
-    .line 25
-    const/4 v0, 0x0
-
-    .line 26
-    invoke-virtual {p0, p1, v0}, Lvg;->ss(Lt31;Z)Z
-
-    .line 27
-    .line 28
-    .line 29
-    move-result p0
-
-    .line 30
-    xor-int/lit8 p0, p0, 0x1
-
-    .line 31
-    .line 32
-    return p0
-
-    .line 33
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-void
 .end method

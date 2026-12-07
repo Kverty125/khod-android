@@ -1,67 +1,106 @@
 package defpackage;
 
-import android.content.Context;
-import android.os.Bundle;
 import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.LinkedHashMap;
+import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class qi2 {
-    public final cj2 a;
-    public final String b;
-    public final b32 c;
-    public final wk1 d;
-    public final xh2 e;
+    public jj2 f;
+    public String g;
+    public Double h;
+    public Double ii;
+    public String jj;
+    public Boolean oo;
+    public yg1 rr;
+    public String ss;
+    public final ArrayList a = new ArrayList();
+    public final ArrayList b = new ArrayList();
+    public final ArrayList c = new ArrayList();
+    public final ArrayList d = new ArrayList();
+    public final LinkedHashMap e = new LinkedHashMap();
+    public final HashMap kk = new HashMap();
+    public final HashMap ll = new HashMap();
+    public final LinkedHashMap mm = new LinkedHashMap();
+    public final HashMap nn = new HashMap();
+    public final HashMap pp = new HashMap();
+    public final HashMap qq = new HashMap();
 
-    public qi2(Context context, cj2 cj2Var, wk1 wk1Var) {
-        b32 b32Var = new b32();
-        this.c = b32Var;
-        this.b = context.getPackageName();
-        this.a = cj2Var;
-        this.d = wk1Var;
-        xh2 xh2Var = new xh2(context, cj2Var, ri2.a, new qr1());
-        this.e = xh2Var;
-        xh2Var.a().post(new th2(this, b32Var, context));
+    public static String a(y52 y52Var) {
+        return fy1.mm(y52Var.a.c, "|", y52Var.b);
     }
 
-    public static Bundle a(qi2 qi2Var, bj2 bj2Var, long j) {
-        Bundle bundle = new Bundle();
-        bundle.putString("package.name", qi2Var.b);
-        bundle.putLong("cloud.prj", 70170708425L);
-        bundle.putString("nonce", bj2Var.a);
-        bundle.putLong("warm.up.sid", j);
-        bundle.putInt("playcore.integrity.version.major", 1);
-        bundle.putInt("playcore.integrity.version.minor", 6);
-        bundle.putInt("playcore.integrity.version.patch", 0);
-        bundle.putInt("webview.request.mode", 0);
-        bundle.putIntegerArrayList("request.verdict.opt.out", new ArrayList<>(bj2Var.b));
-        ArrayList arrayList = new ArrayList();
-        arrayList.add(new wi2(System.currentTimeMillis(), 5));
-        bundle.putParcelableArrayList("event_timestamps", new ArrayList<>(jq0.a(arrayList)));
-        return bundle;
+    public final void b() {
+        this.a.clear();
+        this.b.clear();
+        this.c.clear();
+        this.d.clear();
+        this.e.clear();
+        this.f = null;
+        this.g = null;
+        this.h = null;
+        this.ii = null;
+        this.jj = null;
+        this.kk.clear();
+        this.ll.clear();
+        this.mm.clear();
+        this.nn.clear();
+        this.pp.clear();
+        this.qq.clear();
+        this.rr = null;
+        this.ss = null;
+        this.oo = null;
     }
 
-    public static Bundle b(qi2 qi2Var) {
-        Bundle bundle = new Bundle();
-        bundle.putString("package.name", qi2Var.b);
-        bundle.putLong("cloud.prj", 70170708425L);
-        bundle.putInt("playcore.integrity.version.major", 1);
-        bundle.putInt("playcore.integrity.version.minor", 6);
-        bundle.putInt("playcore.integrity.version.patch", 0);
-        bundle.putInt("webview.request.mode", 0);
-        ArrayList arrayList = new ArrayList();
-        arrayList.add(new wi2(System.currentTimeMillis(), 4));
-        bundle.putParcelableArrayList("event_timestamps", new ArrayList<>(jq0.a(arrayList)));
-        return bundle;
+    public final void c(y52 y52Var) {
+        String str;
+        HashMap map = this.pp;
+        yg1 yg1Var = null;
+        gk0 gk0Var = y52Var != null ? (gk0) map.get(a(y52Var)) : null;
+        HashMap map2 = this.qq;
+        if (y52Var != null && (str = (String) map2.get(a(y52Var))) != null) {
+            yg1Var = new yg1(a(y52Var), str);
+        }
+        this.rr = yg1Var;
+        map.clear();
+        map2.clear();
+        if (gk0Var != null) {
+            gk0Var.a();
+        }
     }
 
-    public static boolean c(qi2 qi2Var) {
-        b32 b32Var = qi2Var.c;
-        return b32Var.a.d() && ((Integer) b32Var.a.c()).intValue() < 83420000;
+    public final void d(boolean z) {
+        Boolean bool = this.oo;
+        if (bool != null && !bool.equals(Boolean.valueOf(z))) {
+            LinkedHashMap linkedHashMap = this.mm;
+            LinkedHashMap linkedHashMap2 = new LinkedHashMap(linkedHashMap);
+            b();
+            linkedHashMap.putAll(linkedHashMap2);
+        }
+        this.oo = Boolean.valueOf(z);
     }
 
-    public static boolean d(qi2 qi2Var) {
-        b32 b32Var = qi2Var.c;
-        return b32Var.a.d() && ((Integer) b32Var.a.c()).intValue() == 0;
+    public final void e(mj2 mj2Var) {
+        String strC1 = v41.c1(mj2Var.a);
+        LinkedHashMap linkedHashMap = this.e;
+        linkedHashMap.remove(strC1);
+        linkedHashMap.put(strC1, mj2Var);
+        while (linkedHashMap.size() > 3) {
+            Set setKeySet = linkedHashMap.keySet();
+            setKeySet.getClass();
+            linkedHashMap.remove(ty.me(setKeySet));
+        }
+        if (mj2Var.kk.isEmpty() || strC1.equals(this.ss)) {
+            return;
+        }
+        this.ss = strC1;
+        this.a.add(Double.valueOf(mj2Var.mm));
+        this.h = mj2Var.jj();
+        rv rvVar = mj2Var.jj;
+        if (rvVar != null) {
+            this.b.add(Integer.valueOf(rvVar.oo.a.size()));
+        }
     }
 }

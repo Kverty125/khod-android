@@ -1,139 +1,52 @@
 package defpackage;
 
-import java.util.Comparator;
-import java.util.Map;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class el0 implements Comparator {
-    public final /* synthetic */ byte a;
+public final class el0 {
+    public final String a;
+    public final String b;
+    public final fl0 c;
+    public final List d;
+    public final int e;
+    public final boolean f;
 
-    public /* synthetic */ el0(byte b) {
-        this.a = b;
+    public el0(String str, String str2, fl0 fl0Var, List list, int i, boolean z) {
+        fl0Var.getClass();
+        this.a = str;
+        this.b = str2;
+        this.c = fl0Var;
+        this.d = list;
+        this.e = i;
+        this.f = z;
     }
 
-    /* JADX WARN: Code restructure failed: missing block: B:100:?, code lost:
-    
-        return 1;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:76:0x0249, code lost:
-    
-        if (r6 == null) goto L82;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:80:0x0252, code lost:
-    
-        if (r6 != false) goto L81;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:81:0x0254, code lost:
-    
-        return -1;
-     */
-    @Override // java.util.Comparator
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final int compare(Object obj, Object obj2) {
-        double dDoubleValue;
-        double dDoubleValue2;
-        switch (this.a) {
-            case 0:
-                return Long.valueOf(uq1.ww(((bl0) obj2).a)).compareTo(Long.valueOf(uq1.ww(((bl0) obj).a)));
-            case 1:
-                return lk2.g((Integer) ((Map.Entry) obj).getKey(), (Integer) ((Map.Entry) obj2).getKey());
-            case 2:
-                return Integer.valueOf(((ml0) obj).a).compareTo(Integer.valueOf(((ml0) obj2).a));
-            case 3:
-                return Integer.valueOf(((ll0) obj).a).compareTo(Integer.valueOf(((ll0) obj2).a));
-            case 4:
-                return lk2.g(((jl0) obj).a, ((jl0) obj2).a);
-            case 5:
-                mm0 mm0Var = (mm0) obj;
-                mm0 mm0Var2 = (mm0) obj2;
-                go1 go1Var = mm0Var.d;
-                if ((go1Var == null) == (mm0Var2.d == null)) {
-                    boolean z = mm0Var.a;
-                    if (z == mm0Var2.a) {
-                        int i = mm0Var2.b - mm0Var.b;
-                        if (i == 0 && (i = mm0Var.c - mm0Var2.c) == 0) {
-                            return 0;
-                        }
-                        return i;
-                    }
-                }
-                break;
-            case 6:
-                return Integer.valueOf(y8.we((int[]) obj)).compareTo(Integer.valueOf(y8.we((int[]) obj2)));
-            case 7:
-                return uq1.a1(((bl0) obj).a).compareTo(uq1.a1(((bl0) obj2).a));
-            case 8:
-                return Integer.valueOf(((vs0) obj).b).compareTo(Integer.valueOf(((vs0) obj2).b));
-            case 9:
-                return Integer.valueOf(((sg1) obj).a).compareTo(Integer.valueOf(((sg1) obj2).a));
-            case 10:
-                return Integer.valueOf(((ub0) obj).a).compareTo(Integer.valueOf(((ub0) obj2).a));
-            case 11:
-                return Integer.valueOf(((ub0) obj).a).compareTo(Integer.valueOf(((ub0) obj2).a));
-            case 12:
-                return Integer.valueOf(((ub0) obj).a).compareTo(Integer.valueOf(((ub0) obj2).a));
-            case 13:
-                return Integer.valueOf(((ub0) obj).a).compareTo(Integer.valueOf(((ub0) obj2).a));
-            case 14:
-                return lk2.g((Comparable) ((nf1) obj2).d, (Comparable) ((nf1) obj).d);
-            case 15:
-                ub0 ub0Var = (ub0) obj2;
-                ub0 ub0Var2 = (ub0) obj;
-                return Double.valueOf(mw0.e3(ub0Var.c, ub0Var.d)).compareTo(Double.valueOf(mw0.e3(ub0Var2.c, ub0Var2.d)));
-            case 16:
-                return Integer.valueOf(((ub0) obj).a).compareTo(Integer.valueOf(((ub0) obj2).a));
-            case 17:
-                ub0 ub0Var3 = (ub0) obj2;
-                ub0 ub0Var4 = (ub0) obj;
-                return Double.valueOf(mw0.e3(ub0Var3.c, ub0Var3.d)).compareTo(Double.valueOf(mw0.e3(ub0Var4.c, ub0Var4.d)));
-            case 18:
-                return lk2.g((Integer) ((nf1) obj).c, (Integer) ((nf1) obj2).c);
-            case 19:
-                return Integer.valueOf(((ub0) obj).a).compareTo(Integer.valueOf(((ub0) obj2).a));
-            case 20:
-                return Integer.valueOf(((ub0) obj).a).compareTo(Integer.valueOf(((ub0) obj2).a));
-            case 21:
-                return Integer.valueOf(((ub0) obj).a).compareTo(Integer.valueOf(((ub0) obj2).a));
-            case 22:
-                return lk2.g((Double) ((nf1) obj2).d, (Double) ((nf1) obj).d);
-            case 23:
-                return Integer.valueOf(((ub0) obj).a).compareTo(Integer.valueOf(((ub0) obj2).a));
-            case 24:
-                return Integer.valueOf(((ub0) obj).a).compareTo(Integer.valueOf(((ub0) obj2).a));
-            case 25:
-                return lk2.g((Double) ((nf1) obj2).d, (Double) ((nf1) obj).d);
-            case 26:
-                return Long.valueOf(((jl0) obj2).kk).compareTo(Long.valueOf(((jl0) obj).kk));
-            case 27:
-                return Integer.valueOf(((q51) obj).a).compareTo(Integer.valueOf(((q51) obj2).a));
-            case 28:
-                return Integer.valueOf(((ll0) obj).a).compareTo(Integer.valueOf(((ll0) obj2).a));
-            default:
-                ll0 ll0Var = (ll0) obj2;
-                Double d = ll0Var.d;
-                if (d != null) {
-                    dDoubleValue = d.doubleValue();
-                } else {
-                    Double d2 = ll0Var.e;
-                    dDoubleValue = (d2 != null ? d2.doubleValue() : 0.0d) / 1000.0d;
-                }
-                Double dValueOf = Double.valueOf(dDoubleValue);
-                ll0 ll0Var2 = (ll0) obj;
-                Double d3 = ll0Var2.d;
-                if (d3 != null) {
-                    dDoubleValue2 = d3.doubleValue();
-                } else {
-                    Double d4 = ll0Var2.e;
-                    dDoubleValue2 = (d4 != null ? d4.doubleValue() : 0.0d) / 1000.0d;
-                }
-                return dValueOf.compareTo(Double.valueOf(dDoubleValue2));
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (!(obj instanceof el0)) {
+            return false;
+        }
+        el0 el0Var = (el0) obj;
+        return yq0.a(this.a, el0Var.a) && yq0.a(this.b, el0Var.b) && this.c == el0Var.c && yq0.a(this.d, el0Var.d) && this.e == el0Var.e && this.f == el0Var.f;
     }
 
-    public /* synthetic */ el0(mw0 mw0Var, byte b) {
-        this.a = b;
+    public final int hashCode() {
+        return Boolean.hashCode(this.f) + uj0.d(this.e, uj0.g((this.c.hashCode() + uj0.f(this.a.hashCode() * 31, 31, this.b)) * 31, 31, this.d), 31);
+    }
+
+    public final String toString() {
+        StringBuilder sbSs = uj0.ss("App(key=", this.a, ", platform=", this.b, ", game=");
+        sbSs.append(this.c);
+        sbSs.append(", packages=");
+        sbSs.append(this.d);
+        sbSs.append(", name=");
+        sbSs.append(this.e);
+        sbSs.append(", screenRead=");
+        sbSs.append(this.f);
+        sbSs.append(")");
+        return sbSs.toString();
     }
 }

@@ -1,36 +1,61 @@
 package defpackage;
 
-import java.util.regex.Pattern;
+import android.accessibilityservice.AccessibilityService;
+import android.accessibilityservice.GestureDescription;
+import com.chess.assistant.ChessAccessibilityService;
+import java.util.concurrent.atomic.AtomicBoolean;
+import org.json.JSONException;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ou {
-    public final String a;
-    public final qo1 b;
+public final class ou extends AccessibilityService.GestureResultCallback {
+    public final /* synthetic */ byte a;
+    public final /* synthetic */ xh2 b;
+    public final /* synthetic */ rk0 c;
 
-    public ou(String str) {
-        String strOo;
-        str.getClass();
-        String strB = su.b(str);
-        this.a = strB;
-        boolean z = false;
-        for (int i = 0; i < strB.length(); i++) {
-            if (bu1.f0(Character.UnicodeScript.HAN, Character.UnicodeScript.HIRAGANA, Character.UnicodeScript.KATAKANA).contains(Character.UnicodeScript.of(strB.charAt(i)))) {
-                z = true;
+    public /* synthetic */ ou(xh2 xh2Var, rk0 rk0Var, byte b) {
+        this.a = b;
+        this.b = xh2Var;
+        this.c = rk0Var;
+    }
+
+    @Override // android.accessibilityservice.AccessibilityService.GestureResultCallback
+    public final void onCancelled(GestureDescription gestureDescription) throws JSONException {
+        switch (this.a) {
+            case 0:
+                xh2 xh2Var = this.b;
+                h4 h4Var = (h4) this.c;
+                oa oaVar = oa.rr;
+                ChessAccessibilityService chessAccessibilityService = ChessAccessibilityService.d2;
+                if (((AtomicBoolean) xh2Var.d).compareAndSet(false, true)) {
+                    h4Var.h(oaVar);
+                    ((rk0) xh2Var.c).h(Boolean.FALSE);
+                }
                 break;
-            }
+            default:
+                xh2 xh2Var2 = this.b;
+                rk0 rk0Var = this.c;
+                oa oaVar2 = oa.rr;
+                ChessAccessibilityService chessAccessibilityService2 = ChessAccessibilityService.d2;
+                if (((AtomicBoolean) xh2Var2.d).compareAndSet(false, true)) {
+                    rk0Var.h(oaVar2);
+                    ((rk0) xh2Var2.c).h(Boolean.FALSE);
+                }
+                break;
         }
-        String str2 = this.a;
-        if (z) {
-            str2.getClass();
-            strOo = Pattern.quote(str2);
-            strOo.getClass();
-        } else {
-            str2.getClass();
-            String strQuote = Pattern.quote(str2);
-            strQuote.getClass();
-            strOo = ow1.oo("(?<![\\p{L}\\p{M}])", strQuote, "(?![\\p{L}\\p{M}])");
+    }
+
+    @Override // android.accessibilityservice.AccessibilityService.GestureResultCallback
+    public final void onCompleted(GestureDescription gestureDescription) {
+        byte b = this.a;
+        xh2 xh2Var = this.b;
+        switch (b) {
+            case 0:
+                xh2.f(xh2Var, true);
+                break;
+            default:
+                xh2.f(xh2Var, true);
+                break;
         }
-        this.b = new qo1(strOo);
     }
 }

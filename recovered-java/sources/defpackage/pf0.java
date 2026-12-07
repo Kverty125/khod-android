@@ -1,36 +1,63 @@
 package defpackage;
 
-import java.util.ArrayList;
-import java.util.List;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class pf0 {
-    public final boolean a;
-    public final String b;
-    public final String c;
-    public final String d;
-    public final uj0 e;
-    public final String f;
-    public final uj0 g;
-    public final d40 h;
-    public final List ii;
+    public final String a;
+    public final int b;
+    public final boolean c;
+    public final int d;
+    public final int e;
+    public final int f;
+    public final iu1 g;
+    public final nf0 h;
 
-    public pf0(boolean z, String str, String str2, String str3, uj0 uj0Var, String str4, uj0 uj0Var2, d40 d40Var, ArrayList arrayList, int i) {
-        uj0Var = (i & 16) != 0 ? null : uj0Var;
-        str4 = (i & 32) != 0 ? null : str4;
-        uj0Var2 = (i & 64) != 0 ? null : uj0Var2;
-        d40Var = (i & 128) != 0 ? null : d40Var;
-        List list = (i & 512) != 0 ? za0.c : arrayList;
-        str2.getClass();
-        this.a = z;
-        this.b = str;
-        this.c = str2;
-        this.d = str3;
-        this.e = uj0Var;
-        this.f = str4;
-        this.g = uj0Var2;
-        this.h = d40Var;
-        this.ii = list;
+    public pf0(String str, int i, boolean z, int i2, int i3, int i4, iu1 iu1Var, nf0 nf0Var) {
+        str.getClass();
+        this.a = str;
+        this.b = i;
+        this.c = z;
+        this.d = i2;
+        this.e = i3;
+        this.f = i4;
+        this.g = iu1Var;
+        this.h = nf0Var;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof pf0)) {
+            return false;
+        }
+        pf0 pf0Var = (pf0) obj;
+        return yq0.a(this.a, pf0Var.a) && this.b == pf0Var.b && this.c == pf0Var.c && this.d == pf0Var.d && this.e == pf0Var.e && this.f == pf0Var.f && yq0.a(this.g, pf0Var.g) && yq0.a(this.h, pf0Var.h);
+    }
+
+    public final int hashCode() {
+        int iD = uj0.d(this.f, uj0.d(this.e, uj0.d(this.d, fy1.e(uj0.d(this.b, this.a.hashCode() * 31, 31), 31, this.c), 31), 31), 31);
+        iu1 iu1Var = this.g;
+        int iHashCode = (iD + (iu1Var == null ? 0 : iu1Var.hashCode())) * 31;
+        nf0 nf0Var = this.h;
+        return iHashCode + (nf0Var != null ? nf0Var.a.hashCode() : 0);
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("Request(fen=");
+        sb.append(this.a);
+        sb.append(", square=");
+        sb.append(this.b);
+        sb.append(", flipped=");
+        sb.append(this.c);
+        sb.append(", left=");
+        sb.append(this.d);
+        sb.append(", top=");
+        fy1.uu(sb, this.e, ", size=", this.f, ", history=");
+        sb.append(this.g);
+        sb.append(", draughts=");
+        sb.append(this.h);
+        sb.append(")");
+        return sb.toString();
     }
 }

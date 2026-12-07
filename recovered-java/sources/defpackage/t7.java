@@ -1,8 +1,8 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class t7 implements q0, pc1 {
+public final /* synthetic */ class t7 implements q0, td1 {
     public final /* synthetic */ x7 c;
 
     public /* synthetic */ t7(x7 x7Var) {
@@ -20,9 +20,9 @@ public final /* synthetic */ class t7 implements q0, pc1 {
         } else {
             str = "accepted";
         }
-        q31 q31Var = q31.a;
+        i41 i41Var = i41.a;
         x7 x7Var = this.c;
-        q31.a(x7Var.a, "app_update", new nf1("state", str), new nf1("code", Integer.valueOf(i)));
+        i41.a(x7Var.a, "app_update", new yg1("state", str), new yg1("code", Integer.valueOf(i)));
         if (str.equals("accepted")) {
             x7Var.c();
         } else if (str.equals("failed")) {
@@ -30,7 +30,7 @@ public final /* synthetic */ class t7 implements q0, pc1 {
         }
     }
 
-    @Override // defpackage.pc1
+    @Override // defpackage.td1
     public final void ll(Exception exc) {
         this.c.f = false;
     }

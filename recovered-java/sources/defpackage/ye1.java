@@ -1,50 +1,48 @@
 package defpackage;
 
-import android.animation.ValueAnimator;
+import com.chess.assistant.home.OpeningsActivity;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class ye1 implements ValueAnimator.AnimatorUpdateListener {
-    public final /* synthetic */ byte a;
-    public final /* synthetic */ hf1 b;
+public final class ye1 extends f32 implements vk0 {
+    public /* synthetic */ Object g;
+    public final /* synthetic */ OpeningsActivity h;
+    public final /* synthetic */ int ii;
 
-    public /* synthetic */ ye1(hf1 hf1Var, byte b) {
-        this.a = b;
-        this.b = hf1Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public ye1(OpeningsActivity openingsActivity, int i, s10 s10Var) {
+        super(2, s10Var);
+        this.h = openingsActivity;
+        this.ii = i;
     }
 
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-        byte b = this.a;
-        hf1 hf1Var = this.b;
-        switch (b) {
-            case 0:
-                valueAnimator.getClass();
-                Object animatedValue = valueAnimator.getAnimatedValue();
-                animatedValue.getClass();
-                hf1Var.vv = ((Float) animatedValue).floatValue();
-                hf1Var.invalidate();
-                break;
-            case 1:
-                valueAnimator.getClass();
-                Object animatedValue2 = valueAnimator.getAnimatedValue();
-                animatedValue2.getClass();
-                hf1Var.b3 = ((Float) animatedValue2).floatValue();
-                hf1Var.invalidate();
-                break;
-            case 2:
-                valueAnimator.getClass();
-                float animatedFraction = valueAnimator.getAnimatedFraction();
-                hf1Var.b2 = animatedFraction >= 0.75f ? 1.0f - ((animatedFraction - 0.75f) / 0.25f) : 1.0f;
-                hf1Var.invalidate();
-                break;
-            default:
-                valueAnimator.getClass();
-                Object animatedValue3 = valueAnimator.getAnimatedValue();
-                animatedValue3.getClass();
-                hf1Var.as = (float) Math.abs(Math.sin(((double) ((Float) animatedValue3).floatValue()) * 3.141592653589793d));
-                hf1Var.invalidate();
-                break;
+    @Override // defpackage.vk0
+    public final Object g(Object obj, Object obj2) {
+        return ((ye1) jj((s10) obj2, (v20) obj)).kk(zb2.a);
+    }
+
+    @Override // defpackage.gd
+    public final s10 jj(s10 s10Var, Object obj) {
+        ye1 ye1Var = new ye1(this.h, this.ii, s10Var);
+        ye1Var.g = obj;
+        return ye1Var;
+    }
+
+    @Override // defpackage.gd
+    public final Object kk(Object obj) {
+        Object or1Var;
+        jk2.h3(obj);
+        OpeningsActivity openingsActivity = this.h;
+        int i = this.ii;
+        try {
+            int i2 = OpeningsActivity.b1;
+            or1Var = openingsActivity.uu(i);
+        } catch (Throwable th) {
+            or1Var = new or1(th);
         }
+        if (or1Var instanceof or1) {
+            return null;
+        }
+        return or1Var;
     }
 }

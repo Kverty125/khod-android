@@ -1,21 +1,16 @@
 package defpackage;
 
-import android.view.View;
-import android.view.WindowInsets;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class gc2 {
-    public static WindowInsets a(View view, WindowInsets windowInsets) {
-        int i = tc2.a;
-        return view.dispatchApplyWindowInsets(windowInsets);
+public final class gc2 extends UnsupportedOperationException {
+    public final zf0 c;
+
+    public gc2(zf0 zf0Var) {
+        this.c = zf0Var;
     }
 
-    public static WindowInsets b(View view, WindowInsets windowInsets) {
-        return view.onApplyWindowInsets(windowInsets);
-    }
-
-    public static void c(View view) {
-        view.requestApplyInsets();
+    @Override // java.lang.Throwable
+    public final String getMessage() {
+        return "Missing ".concat(String.valueOf(this.c));
     }
 }

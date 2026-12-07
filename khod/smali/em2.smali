@@ -1,111 +1,70 @@
-.class public final Lem2;
-.super Lul2;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public abstract Lem2;
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final synthetic e:Lgm2;
+.field public a:Ljava/lang/Boolean;
+
+.field public b:Z
+
+.field public final synthetic c:Lcom/google/android/gms/common/internal/a;
+
+.field public final d:I
+
+.field public final e:Landroid/os/Bundle;
+
+.field public final synthetic f:Lcom/google/android/gms/common/internal/a;
 
 
 # direct methods
-.method public constructor <init>(Lgm2;)V
-    .locals 0
+.method public constructor <init>(Lcom/google/android/gms/common/internal/a;ILandroid/os/Bundle;)V
+    .locals 1
 
     .line 1
-    iput-object p1, p0, Lem2;->e:Lgm2;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/util/AbstractCollection;-><init>()V
-
     .line 4
+    iput-object p1, p0, Lem2;->f:Lcom/google/android/gms/common/internal/a;
+
     .line 5
     .line 6
+    sget-object v0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    .line 7
+    .line 8
+    iput-object p1, p0, Lem2;->c:Lcom/google/android/gms/common/internal/a;
+
+    .line 9
+    .line 10
+    iput-object v0, p0, Lem2;->a:Ljava/lang/Boolean;
+
+    .line 11
+    .line 12
+    const/4 p1, 0x0
+
+    .line 13
+    iput-boolean p1, p0, Lem2;->b:Z
+
+    .line 14
+    .line 15
+    iput p2, p0, Lem2;->d:I
+
+    .line 16
+    .line 17
+    iput-object p3, p0, Lem2;->e:Landroid/os/Bundle;
+
+    .line 18
+    .line 19
     return-void
 .end method
 
 
 # virtual methods
-.method public final f()Z
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x1
-
-    .line 2
-    return p0
+.method public abstract a()Z
 .end method
 
-.method public final bridge synthetic get(I)Ljava/lang/Object;
-    .locals 1
-
-    .line 1
-    iget-object p0, p0, Lem2;->e:Lgm2;
-
-    .line 2
-    .line 3
-    iget v0, p0, Lgm2;->g:I
-
-    .line 4
-    .line 5
-    invoke-static {p1, v0}, Lrm1;->at(II)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object p0, p0, Lgm2;->f:[Ljava/lang/Object;
-
-    .line 9
-    .line 10
-    shl-int/lit8 p1, p1, 0x1
-
-    .line 11
-    .line 12
-    aget-object v0, p0, p1
-
-    .line 13
-    .line 14
-    invoke-static {v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 15
-    .line 16
-    .line 17
-    add-int/lit8 p1, p1, 0x1
-
-    .line 18
-    .line 19
-    aget-object p0, p0, p1
-
-    .line 20
-    .line 21
-    invoke-static {p0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 22
-    .line 23
-    .line 24
-    new-instance p1, Ljava/util/AbstractMap$SimpleImmutableEntry;
-
-    .line 25
-    .line 26
-    invoke-direct {p1, v0, p0}, Ljava/util/AbstractMap$SimpleImmutableEntry;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
-
-    .line 27
-    .line 28
-    .line 29
-    return-object p1
-.end method
-
-.method public final size()I
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lem2;->e:Lgm2;
-
-    .line 2
-    .line 3
-    iget p0, p0, Lgm2;->g:I
-
-    .line 4
-    .line 5
-    return p0
+.method public abstract b(Ll00;)V
 .end method

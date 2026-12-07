@@ -1,22 +1,39 @@
 package defpackage;
 
-import org.json.JSONObject;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class qk1 {
-    public final String a;
-    public final long b;
-    public final String c;
-    public final String d;
-    public final int e;
+public final class qk1 extends jk2 {
+    public final String ll;
+    public final boolean mm;
+    public final boolean nn;
 
-    public qk1(JSONObject jSONObject) {
-        this.d = jSONObject.optString("billingPeriod");
-        this.c = jSONObject.optString("priceCurrencyCode");
-        this.a = jSONObject.optString("formattedPrice");
-        this.b = jSONObject.optLong("priceAmountMicros");
-        jSONObject.optInt("recurrenceMode");
-        this.e = jSONObject.optInt("billingCycleCount");
+    public qk1(String str, boolean z, boolean z2) {
+        this.ll = str;
+        this.mm = z;
+        this.nn = z2;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof qk1)) {
+            return false;
+        }
+        qk1 qk1Var = (qk1) obj;
+        return this.ll.equals(qk1Var.ll) && this.mm == qk1Var.mm && this.nn == qk1Var.nn;
+    }
+
+    public final int hashCode() {
+        return Boolean.hashCode(this.nn) + fy1.e(this.ll.hashCode() * 31, 31, this.mm);
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("Missed(answer=");
+        sb.append(this.ll);
+        sb.append(", legal=");
+        sb.append(this.mm);
+        sb.append(", performed=");
+        return fy1.qq(sb, this.nn, ")");
     }
 }

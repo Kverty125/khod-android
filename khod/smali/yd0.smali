@@ -1,374 +1,473 @@
 .class public final Lyd0;
-.super Lh12;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Lxd0;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
-.implements Ljk0;
+.implements Lr50;
 
 
 # instance fields
-.field public g:Lfe0;
-
-.field public h:Z
-
-.field public final synthetic ii:Lfe0;
-
-.field public final synthetic jj:Ln31;
-
-.field public final synthetic kk:Z
-
-.field public final synthetic ll:Lnd0;
-
-.field public final synthetic mm:Lj8;
+.field public final e:Lw4;
 
 
 # direct methods
-.method public constructor <init>(Lfe0;Ln31;ZLnd0;Lj8;Lm10;)V
+.method public constructor <init>(Lw4;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lyd0;->ii:Lfe0;
+    invoke-direct {p0}, Lq20;-><init>()V
 
     .line 2
     .line 3
-    iput-object p2, p0, Lyd0;->jj:Ln31;
-
     .line 4
+    iput-object p1, p0, Lyd0;->e:Lw4;
+
     .line 5
-    iput-boolean p3, p0, Lyd0;->kk:Z
-
     .line 6
+    sget-object p0, Le00;->a:Ljava/lang/reflect/Method;
+
     .line 7
-    iput-object p4, p0, Lyd0;->ll:Lnd0;
-
     .line 8
-    .line 9
-    iput-object p5, p0, Lyd0;->mm:Lj8;
-
-    .line 10
-    .line 11
-    const/4 p1, 0x2
-
-    .line 12
-    invoke-direct {p0, p1, p6}, Lh12;-><init>(ILm10;)V
-
-    .line 13
-    .line 14
-    .line 15
     return-void
 .end method
 
 
 # virtual methods
-.method public final g(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 0
+.method public final a(JLfn;)V
+    .locals 4
 
     .line 1
-    check-cast p1, Ln20;
+    iget-object v0, p0, Lyd0;->e:Lw4;
 
     .line 2
     .line 3
-    check-cast p2, Lm10;
+    instance-of v1, v0, Ljava/util/concurrent/ScheduledExecutorService;
 
     .line 4
     .line 5
-    invoke-virtual {p0, p2, p1}, Lyd0;->jj(Lm10;Ljava/lang/Object;)Lm10;
+    const/4 v2, 0x0
 
     .line 6
+    if-eqz v1, :cond_0
+
     .line 7
     .line 8
-    move-result-object p0
+    check-cast v0, Ljava/util/concurrent/ScheduledExecutorService;
 
     .line 9
-    check-cast p0, Lyd0;
-
     .line 10
-    .line 11
-    sget-object p1, Lda2;->a:Lda2;
-
-    .line 12
-    .line 13
-    invoke-virtual {p0, p1}, Lyd0;->kk(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object p0
-
-    .line 17
-    return-object p0
-.end method
-
-.method public final jj(Lm10;Ljava/lang/Object;)Lm10;
-    .locals 7
-
-    .line 1
-    new-instance v0, Lyd0;
-
-    .line 2
-    .line 3
-    iget-object v4, p0, Lyd0;->ll:Lnd0;
-
-    .line 4
-    .line 5
-    iget-object v5, p0, Lyd0;->mm:Lj8;
-
-    .line 6
-    .line 7
-    iget-object v1, p0, Lyd0;->ii:Lfe0;
-
-    .line 8
-    .line 9
-    iget-object v2, p0, Lyd0;->jj:Ln31;
-
-    .line 10
-    .line 11
-    iget-boolean v3, p0, Lyd0;->kk:Z
-
-    .line 12
-    .line 13
-    move-object v6, p1
-
-    .line 14
-    invoke-direct/range {v0 .. v6}, Lyd0;-><init>(Lfe0;Ln31;ZLnd0;Lj8;Lm10;)V
-
-    .line 15
-    .line 16
-    .line 17
-    return-object v0
-.end method
-
-.method public final kk(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 6
-
-    .line 1
-    iget-boolean v0, p0, Lyd0;->h:Z
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    const/4 v2, 0x1
-
-    .line 5
-    iget-object v3, p0, Lyd0;->ii:Lfe0;
-
-    .line 6
-    .line 7
-    if-eqz v0, :cond_1
-
-    .line 8
-    .line 9
-    if-ne v0, v2, :cond_0
-
-    .line 10
-    .line 11
-    iget-object v0, p0, Lyd0;->g:Lfe0;
-
-    .line 12
-    .line 13
-    invoke-static {p1}, Liq0;->d2(Ljava/lang/Object;)V
-
-    .line 14
-    .line 15
-    .line 16
     goto :goto_0
 
-    .line 17
+    .line 11
     :cond_0
-    const-string p0, "call to \'resume\' before \'invoke\' with coroutine"
+    move-object v0, v2
 
+    .line 12
+    :goto_0
+    if-eqz v0, :cond_1
+
+    .line 13
+    .line 14
+    new-instance v1, Lzo2;
+
+    .line 15
+    .line 16
+    const/16 v3, 0xa
+
+    .line 17
     .line 18
-    .line 19
-    invoke-static {p0}, Le40;->f(Ljava/lang/String;)V
+    invoke-direct {v1, p0, p3, v3}, Lzo2;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
+    .line 19
     .line 20
     .line 21
-    .line 22
-    return-object v1
+    iget-object p0, p3, Lfn;->g:Lm20;
 
+    .line 22
     .line 23
-    :cond_1
-    invoke-static {p1}, Liq0;->d2(Ljava/lang/Object;)V
+    :try_start_0
+    sget-object v3, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
 
     .line 24
     .line 25
-    .line 26
-    sget-object p1, Lr60;->b:Lp40;
+    invoke-interface {v0, v1, p1, p2, v3}, Ljava/util/concurrent/ScheduledExecutorService;->schedule(Ljava/lang/Runnable;JLjava/util/concurrent/TimeUnit;)Ljava/util/concurrent/ScheduledFuture;
 
+    .line 26
     .line 27
     .line 28
-    new-instance v0, Lxd0;
+    move-result-object v2
+    :try_end_0
+    .catch Ljava/util/concurrent/RejectedExecutionException; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 29
+    goto :goto_1
+
     .line 30
-    const/4 v4, 0x0
+    :catch_0
+    move-exception v0
 
     .line 31
-    invoke-direct {v0, v3, v1, v4}, Lxd0;-><init>(Lfe0;Lm10;B)V
+    new-instance v1, Ljava/util/concurrent/CancellationException;
 
     .line 32
     .line 33
+    const-string v3, "The task was rejected"
+
     .line 34
-    iput-object v3, p0, Lyd0;->g:Lfe0;
-
     .line 35
-    .line 36
-    iput-boolean v2, p0, Lyd0;->h:Z
+    invoke-direct {v1, v3}, Ljava/util/concurrent/CancellationException;-><init>(Ljava/lang/String;)V
 
+    .line 36
     .line 37
     .line 38
-    invoke-static {p1, v0, p0}, Lsh2;->e2(Li20;Ljk0;Lm10;)Ljava/lang/Object;
+    invoke-virtual {v1, v0}, Ljava/lang/Throwable;->initCause(Ljava/lang/Throwable;)Ljava/lang/Throwable;
 
     .line 39
     .line 40
     .line 41
-    move-result-object p1
+    invoke-static {p0, v1}, Ly80;->g(Lm20;Ljava/util/concurrent/CancellationException;)V
 
     .line 42
-    sget-object v0, Lo20;->c:Lo20;
-
     .line 43
     .line 44
-    if-ne p1, v0, :cond_2
+    :cond_1
+    :goto_1
+    if-eqz v2, :cond_2
 
     .line 45
     .line 46
-    return-object v0
+    new-instance p0, Lbn;
 
     .line 47
-    :cond_2
-    move-object v0, v3
-
     .line 48
-    :goto_0
-    check-cast p1, Lie0;
+    const/4 p1, 0x0
 
     .line 49
-    .line 50
-    iput-object p1, v0, Lfe0;->ll:Lie0;
+    invoke-direct {p0, v2, p1}, Lbn;-><init>(Ljava/lang/Object;B)V
 
+    .line 50
     .line 51
     .line 52
-    iget-object p1, v3, Lfe0;->a:Ll31;
+    invoke-virtual {p3, p0}, Lfn;->yy(Li81;)V
 
     .line 53
     .line 54
-    iget-object p1, p1, Ll31;->f:La91;
-
     .line 55
+    return-void
+
     .line 56
-    invoke-virtual {p1}, La91;->a()Ljava/lang/Object;
+    :cond_2
+    sget-object p0, Lu40;->mm:Lu40;
 
     .line 57
     .line 58
+    invoke-virtual {p0, p1, p2, p3}, Lud0;->a(JLfn;)V
+
     .line 59
-    move-result-object p1
-
     .line 60
-    check-cast p1, Ljava/lang/Boolean;
-
     .line 61
-    .line 62
-    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+    return-void
+.end method
 
-    .line 63
-    .line 64
-    .line 65
-    move-result p1
+.method public final close()V
+    .locals 1
 
-    .line 66
-    sget-object v0, Lda2;->a:Lda2;
+    .line 1
+    iget-object p0, p0, Lyd0;->e:Lw4;
 
-    .line 67
-    .line 68
-    if-nez p1, :cond_3
+    .line 2
+    .line 3
+    instance-of v0, p0, Ljava/util/concurrent/ExecutorService;
 
-    .line 69
-    .line 70
-    return-object v0
+    .line 4
+    .line 5
+    if-eqz v0, :cond_0
 
-    .line 71
-    :cond_3
-    iget-object p1, p0, Lyd0;->jj:Ln31;
+    .line 6
+    .line 7
+    check-cast p0, Ljava/util/concurrent/ExecutorService;
 
-    .line 72
-    .line 73
-    iget-boolean v1, p1, Ln31;->ii:Z
+    .line 8
+    .line 9
+    goto :goto_0
 
-    .line 74
-    .line 75
-    iget-object v4, p0, Lyd0;->ll:Lnd0;
+    .line 10
+    :cond_0
+    const/4 p0, 0x0
 
-    .line 76
-    .line 77
-    iget-boolean v5, p0, Lyd0;->kk:Z
+    .line 11
+    :goto_0
+    if-eqz p0, :cond_1
 
-    .line 78
-    .line 79
-    if-eqz v1, :cond_5
+    .line 12
+    .line 13
+    invoke-interface {p0}, Ljava/util/concurrent/ExecutorService;->shutdown()V
 
-    .line 80
-    .line 81
-    if-eqz v5, :cond_4
+    .line 14
+    .line 15
+    .line 16
+    :cond_1
+    return-void
+.end method
 
-    .line 82
-    .line 83
-    invoke-virtual {v3}, Lfe0;->b()V
+.method public final e(JLjava/lang/Runnable;Lm20;)Lf70;
+    .locals 3
 
-    .line 84
-    .line 85
-    .line 86
-    iput-object v4, v3, Lfe0;->h:Lnd0;
+    .line 1
+    iget-object p0, p0, Lyd0;->e:Lw4;
 
-    .line 87
-    .line 88
-    invoke-virtual {v3, v4, v2}, Lfe0;->pp(Lnd0;Z)V
+    .line 2
+    .line 3
+    instance-of v0, p0, Ljava/util/concurrent/ScheduledExecutorService;
 
-    .line 89
-    .line 90
-    .line 91
-    return-object v0
+    .line 4
+    .line 5
+    const/4 v1, 0x0
 
-    .line 92
-    :cond_4
-    invoke-virtual {v3}, Lfe0;->ii()V
+    .line 6
+    if-eqz v0, :cond_0
 
-    .line 93
-    .line 94
-    .line 95
-    return-object v0
+    .line 7
+    .line 8
+    check-cast p0, Ljava/util/concurrent/ScheduledExecutorService;
 
-    .line 96
-    :cond_5
-    if-eqz v5, :cond_6
+    .line 9
+    .line 10
+    goto :goto_0
 
-    .line 97
-    .line 98
-    iput-object v4, v3, Lfe0;->h:Lnd0;
+    .line 11
+    :cond_0
+    move-object p0, v1
 
-    .line 99
-    .line 100
-    :cond_6
-    invoke-virtual {v3, v4, v5}, Lfe0;->pp(Lnd0;Z)V
+    .line 12
+    :goto_0
+    if-eqz p0, :cond_1
 
-    .line 101
-    .line 102
-    .line 103
-    invoke-virtual {v3, p1}, Lfe0;->nn(Ln31;)V
+    .line 13
+    .line 14
+    :try_start_0
+    sget-object v0, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
 
-    .line 104
-    .line 105
-    .line 106
-    iget-object p0, p0, Lyd0;->mm:Lj8;
+    .line 15
+    .line 16
+    invoke-interface {p0, p3, p1, p2, v0}, Ljava/util/concurrent/ScheduledExecutorService;->schedule(Ljava/lang/Runnable;JLjava/util/concurrent/TimeUnit;)Ljava/util/concurrent/ScheduledFuture;
 
-    .line 107
-    .line 108
-    invoke-virtual {p0}, Lj8;->a()Ljava/lang/Object;
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v1
+    :try_end_0
+    .catch Ljava/util/concurrent/RejectedExecutionException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 109
-    .line 110
-    .line 111
-    return-object v0
+    .line 20
+    goto :goto_1
+
+    .line 21
+    :catch_0
+    move-exception p0
+
+    .line 22
+    new-instance v0, Ljava/util/concurrent/CancellationException;
+
+    .line 23
+    .line 24
+    const-string v2, "The task was rejected"
+
+    .line 25
+    .line 26
+    invoke-direct {v0, v2}, Ljava/util/concurrent/CancellationException;-><init>(Ljava/lang/String;)V
+
+    .line 27
+    .line 28
+    .line 29
+    invoke-virtual {v0, p0}, Ljava/lang/Throwable;->initCause(Ljava/lang/Throwable;)Ljava/lang/Throwable;
+
+    .line 30
+    .line 31
+    .line 32
+    invoke-static {p4, v0}, Ly80;->g(Lm20;Ljava/util/concurrent/CancellationException;)V
+
+    .line 33
+    .line 34
+    .line 35
+    :cond_1
+    :goto_1
+    if-eqz v1, :cond_2
+
+    .line 36
+    .line 37
+    new-instance p0, Le70;
+
+    .line 38
+    .line 39
+    invoke-direct {p0, v1}, Le70;-><init>(Ljava/util/concurrent/ScheduledFuture;)V
+
+    .line 40
+    .line 41
+    .line 42
+    return-object p0
+
+    .line 43
+    :cond_2
+    sget-object p0, Lu40;->mm:Lu40;
+
+    .line 44
+    .line 45
+    invoke-virtual {p0, p1, p2, p3, p4}, Lu40;->e(JLjava/lang/Runnable;Lm20;)Lf70;
+
+    .line 46
+    .line 47
+    .line 48
+    move-result-object p0
+
+    .line 49
+    return-object p0
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 1
+
+    .line 1
+    instance-of v0, p1, Lyd0;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    check-cast p1, Lyd0;
+
+    .line 6
+    .line 7
+    iget-object p1, p1, Lyd0;->e:Lw4;
+
+    .line 8
+    .line 9
+    iget-object p0, p0, Lyd0;->e:Lw4;
+
+    .line 10
+    .line 11
+    if-ne p1, p0, :cond_0
+
+    .line 12
+    .line 13
+    const/4 p0, 0x1
+
+    .line 14
+    return p0
+
+    .line 15
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 16
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lyd0;->e:Lw4;
+
+    .line 2
+    .line 3
+    invoke-static {p0}, Ljava/lang/System;->identityHashCode(Ljava/lang/Object;)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final mm(Lm20;Ljava/lang/Runnable;)V
+    .locals 2
+
+    .line 1
+    :try_start_0
+    iget-object p0, p0, Lyd0;->e:Lw4;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p2}, Lw4;->execute(Ljava/lang/Runnable;)V
+    :try_end_0
+    .catch Ljava/util/concurrent/RejectedExecutionException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+
+    .line 7
+    :catch_0
+    move-exception p0
+
+    .line 8
+    new-instance v0, Ljava/util/concurrent/CancellationException;
+
+    .line 9
+    .line 10
+    const-string v1, "The task was rejected"
+
+    .line 11
+    .line 12
+    invoke-direct {v0, v1}, Ljava/util/concurrent/CancellationException;-><init>(Ljava/lang/String;)V
+
+    .line 13
+    .line 14
+    .line 15
+    invoke-virtual {v0, p0}, Ljava/lang/Throwable;->initCause(Ljava/lang/Throwable;)Ljava/lang/Throwable;
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-static {p1, v0}, Ly80;->g(Lm20;Ljava/util/concurrent/CancellationException;)V
+
+    .line 19
+    .line 20
+    .line 21
+    sget-object p0, Ly60;->b:Lx40;
+
+    .line 22
+    .line 23
+    invoke-virtual {p0, p1, p2}, Lq20;->mm(Lm20;Ljava/lang/Runnable;)V
+
+    .line 24
+    .line 25
+    .line 26
+    return-void
+.end method
+
+.method public final pp()Ljava/util/concurrent/Executor;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lyd0;->e:Lw4;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lyd0;->e:Lw4;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
 .end method

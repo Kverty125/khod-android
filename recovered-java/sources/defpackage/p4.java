@@ -9,9 +9,9 @@ import android.util.AttributeSet;
 import android.widget.CheckBox;
 import com.aero.khod.R;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public class p4 extends CheckBox implements w62 {
+public class p4 extends CheckBox implements s82 {
     public final r4 c;
     public final l1 d;
     public final v6 e;
@@ -20,8 +20,8 @@ public class p4 extends CheckBox implements w62 {
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public p4(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, R.attr.checkboxStyle);
-        t62.a(context);
-        a62.a(this, getContext());
+        p82.a(context);
+        x72.a(this, getContext());
         r4 r4Var = new r4(this);
         this.c = r4Var;
         r4Var.d(attributeSet, R.attr.checkboxStyle);
@@ -73,7 +73,7 @@ public class p4 extends CheckBox implements w62 {
         return null;
     }
 
-    @Override // defpackage.w62
+    @Override // defpackage.s82
     public ColorStateList getSupportButtonTintList() {
         r4 r4Var = this.c;
         if (r4Var != null) {
@@ -177,7 +177,7 @@ public class p4 extends CheckBox implements w62 {
         }
     }
 
-    @Override // defpackage.w62
+    @Override // defpackage.s82
     public void setSupportButtonTintList(ColorStateList colorStateList) {
         r4 r4Var = this.c;
         if (r4Var != null) {
@@ -187,7 +187,7 @@ public class p4 extends CheckBox implements w62 {
         }
     }
 
-    @Override // defpackage.w62
+    @Override // defpackage.s82
     public void setSupportButtonTintMode(PorterDuff.Mode mode) {
         r4 r4Var = this.c;
         if (r4Var != null) {
@@ -211,6 +211,6 @@ public class p4 extends CheckBox implements w62 {
 
     @Override // android.widget.CompoundButton
     public void setButtonDrawable(int i) {
-        setButtonDrawable(iq0.rr(getContext(), i));
+        setButtonDrawable(yq0.pp(getContext(), i));
     }
 }

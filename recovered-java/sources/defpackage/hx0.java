@@ -1,39 +1,21 @@
 package defpackage;
 
-import java.io.Writer;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class hx0 extends Writer {
-    public final StringBuilder c = new StringBuilder(128);
+public final class hx0 {
+    public final double a;
+    public final double b;
+    public final double c;
+    public final double d;
+    public final double e;
+    public final double f;
 
-    public final void a() {
-        StringBuilder sb = this.c;
-        if (sb.length() > 0) {
-            sb.toString();
-            sb.delete(0, sb.length());
-        }
-    }
-
-    @Override // java.io.Writer, java.io.Closeable, java.lang.AutoCloseable
-    public final void close() {
-        a();
-    }
-
-    @Override // java.io.Writer, java.io.Flushable
-    public final void flush() {
-        a();
-    }
-
-    @Override // java.io.Writer
-    public final void write(char[] cArr, int i, int i2) {
-        for (int i3 = 0; i3 < i2; i3++) {
-            char c = cArr[i + i3];
-            if (c == '\n') {
-                a();
-            } else {
-                this.c.append(c);
-            }
-        }
+    public hx0(double d, double d2, double d3, double d4, double d5, double d6) {
+        this.a = d;
+        this.b = d2;
+        this.c = d3;
+        this.d = d4;
+        this.e = d5;
+        this.f = d6;
     }
 }

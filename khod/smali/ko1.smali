@@ -1,31 +1,44 @@
 .class public final Lko1;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Ljava/io/Serializable;
+.super Lho1;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# instance fields
-.field public c:I
+# static fields
+.field public static final g:Lko1;
+
+.field public static final h:Lko1;
 
 
-# virtual methods
-.method public final toString()Ljava/lang/String;
-    .locals 0
+# direct methods
+.method static synthetic constructor <clinit>()V
+    .locals 1
 
     .line 1
-    iget p0, p0, Lko1;->c:I
+    new-instance v0, Lko1;
 
     .line 2
     .line 3
-    invoke-static {p0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
     .line 6
-    move-result-object p0
+    sput-object v0, Lko1;->g:Lko1;
 
     .line 7
-    return-object p0
+    .line 8
+    new-instance v0, Lko1;
+
+    .line 9
+    .line 10
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 11
+    .line 12
+    .line 13
+    sput-object v0, Lko1;->h:Lko1;
+
+    .line 14
+    .line 15
+    return-void
 .end method

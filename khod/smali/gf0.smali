@@ -1,64 +1,174 @@
-.class public final Lgf0;
-.super La1;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final synthetic Lgf0;
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Lwk0;
 
 
 # instance fields
-.field public final e:Lff0;
+.field public final synthetic c:B
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 1
+.method public synthetic constructor <init>(B)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p1, p0, Lgf0;->c:B
 
     .line 2
     .line 3
-    .line 4
-    new-instance v0, Lff0;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 4
     .line 5
     .line 6
-    invoke-direct {v0}, Ljava/lang/ThreadLocal;-><init>()V
-
-    .line 7
-    .line 8
-    .line 9
-    iput-object v0, p0, Lgf0;->e:Lff0;
-
-    .line 10
-    .line 11
     return-void
 .end method
 
 
 # virtual methods
-.method public final f()Ljava/util/Random;
-    .locals 0
+.method public final f(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 3
 
     .line 1
-    iget-object p0, p0, Lgf0;->e:Lff0;
+    iget-byte p0, p0, Lgf0;->c:B
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Ljava/lang/ThreadLocal;->get()Ljava/lang/Object;
+    const/4 v0, 0x0
 
     .line 4
+    packed-switch p0, :pswitch_data_0
+
     .line 5
     .line 6
-    move-result-object p0
-
     .line 7
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    check-cast p1, Lgc0;
 
     .line 8
     .line 9
-    .line 10
-    check-cast p0, Ljava/util/Random;
+    check-cast p2, Ljava/lang/Double;
 
+    .line 10
     .line 11
+    invoke-virtual {p2}, Ljava/lang/Double;->doubleValue()D
+
     .line 12
+    .line 13
+    .line 14
+    move-result-wide v1
+
+    .line 15
+    check-cast p3, Ljava/lang/Double;
+
+    .line 16
+    .line 17
+    invoke-virtual {p3}, Ljava/lang/Double;->doubleValue()D
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-wide p2
+
+    .line 21
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 22
+    .line 23
+    .line 24
+    sub-double/2addr p2, v1
+
+    .line 25
+    const-wide/high16 p0, 0x4044000000000000L    # 40.0
+
+    .line 26
+    .line 27
+    cmpg-double p0, p2, p0
+
+    .line 28
+    .line 29
+    if-gtz p0, :cond_0
+
+    .line 30
+    .line 31
+    const/4 v0, 0x1
+
+    .line 32
+    :cond_0
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object p0
+
+    .line 36
     return-object p0
+
+    .line 37
+    :pswitch_0
+    check-cast p1, Ljava/lang/String;
+
+    .line 38
+    .line 39
+    check-cast p2, Ljava/lang/Integer;
+
+    .line 40
+    .line 41
+    invoke-virtual {p2}, Ljava/lang/Integer;->intValue()I
+
+    .line 42
+    .line 43
+    .line 44
+    move-result p0
+
+    .line 45
+    check-cast p3, Lkl0;
+
+    .line 46
+    .line 47
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 48
+    .line 49
+    .line 50
+    new-instance p2, Li2;
+
+    .line 51
+    .line 52
+    const/16 v1, 0x16
+
+    .line 53
+    .line 54
+    invoke-direct {p2, v1}, Li2;-><init>(B)V
+
+    .line 55
+    .line 56
+    .line 57
+    new-instance v1, Lef0;
+
+    .line 58
+    .line 59
+    invoke-direct {v1, p0, v0}, Lef0;-><init>(IB)V
+
+    .line 60
+    .line 61
+    .line 62
+    invoke-static {p1, p3, p2, v1}, Lho1;->mm(Ljava/lang/String;Lkl0;Lgk0;Lrk0;)Ljava/util/List;
+
+    .line 63
+    .line 64
+    .line 65
+    move-result-object p0
+
+    .line 66
+    return-object p0
+
+    .line 67
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

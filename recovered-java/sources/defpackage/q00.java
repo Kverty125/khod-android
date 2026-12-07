@@ -1,25 +1,32 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class q00 {
-    public final s00 a;
+public final class q00 extends yq0 {
+    public final int f;
+    public final int g;
 
-    public q00(s00 s00Var) {
-        this.a = s00Var;
+    public q00(int i, int i2) {
+        this.f = i;
+        this.g = i2;
     }
 
-    public int a() {
-        return 7;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof q00)) {
+            return false;
+        }
+        q00 q00Var = (q00) obj;
+        return this.f == q00Var.f && this.g == q00Var.g;
     }
 
-    public boolean b(wf2 wf2Var) {
-        return wf2Var.jj.a == 5;
+    public final int hashCode() {
+        return Integer.hashCode(this.g) + (Integer.hashCode(this.f) * 31);
     }
 
-    public boolean c(Object obj) {
-        w61 w61Var = (w61) obj;
-        w61Var.getClass();
-        return (w61Var.a && w61Var.c) ? false : true;
+    public final String toString() {
+        return uj0.oo("Sacrifice(given=", this.f, ", taken=", this.g, ")");
     }
 }

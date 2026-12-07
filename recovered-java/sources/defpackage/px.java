@@ -1,33 +1,39 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import android.widget.CompoundButton;
+import com.chess.assistant.classroom.ClassroomActivity;
+import com.chess.assistant.play.LibraryActivity;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class px implements sx {
-    public final String a;
-    public final String b;
+public final /* synthetic */ class px implements CompoundButton.OnCheckedChangeListener {
+    public final /* synthetic */ byte a;
+    public final /* synthetic */ Object b;
 
-    public px(String str, String str2) {
-        str2.getClass();
-        this.a = str;
-        this.b = str2;
+    public /* synthetic */ px(Object obj, byte b) {
+        this.a = b;
+        this.b = obj;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // android.widget.CompoundButton.OnCheckedChangeListener
+    public final void onCheckedChanged(CompoundButton compoundButton, boolean z) {
+        byte b = this.a;
+        Object obj = this.b;
+        switch (b) {
+            case 0:
+                int i = ClassroomActivity.d0;
+                compoundButton.getClass();
+                ((rk0) obj).h(Boolean.valueOf(z));
+                break;
+            case 1:
+                compoundButton.getClass();
+                ((rk0) obj).h(Boolean.valueOf(z));
+                break;
+            default:
+                int i2 = LibraryActivity.f3;
+                compoundButton.getClass();
+                ((LibraryActivity) obj).a3();
+                break;
         }
-        if (!(obj instanceof px)) {
-            return false;
-        }
-        px pxVar = (px) obj;
-        return this.a.equals(pxVar.a) && jq0.b(this.b, pxVar.b);
-    }
-
-    public final int hashCode() {
-        return this.b.hashCode() + (this.a.hashCode() * 31);
-    }
-
-    public final String toString() {
-        return ow1.qq("Solve(activityId=", this.a, ", itemId=", this.b, ")");
     }
 }

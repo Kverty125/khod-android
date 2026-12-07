@@ -1,62 +1,35 @@
 package defpackage;
 
-import java.util.Iterator;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class og0 implements Iterator, nr0 {
-    public final Iterator c;
-    public int d = -1;
-    public Object e;
-    public final /* synthetic */ pg0 f;
+public final class og0 {
+    public static final og0 c;
+    public static final og0 d;
+    public static final og0 e;
+    public static final og0 f;
+    public static final /* synthetic */ og0[] g;
 
-    public og0(pg0 pg0Var) {
-        this.f = pg0Var;
-        this.c = pg0Var.a.iterator();
+    static {
+        og0 og0Var = new og0("CORRUPT", 0);
+        c = og0Var;
+        og0 og0Var2 = new og0("FUTURE_VERSION", 1);
+        d = og0Var2;
+        og0 og0Var3 = new og0("WRONG_TYPE", 2);
+        e = og0Var3;
+        og0 og0Var4 = new og0("TOO_LARGE", 3);
+        f = og0Var4;
+        og0[] og0VarArr = {og0Var, og0Var2, og0Var3, og0Var4};
+        g = og0VarArr;
+        r40.qq(og0VarArr);
     }
 
-    public final void a() {
-        Object next;
-        pg0 pg0Var;
-        do {
-            Iterator it = this.c;
-            if (!it.hasNext()) {
-                this.d = 0;
-                return;
-            } else {
-                next = it.next();
-                pg0Var = this.f;
-            }
-        } while (((Boolean) pg0Var.c.h(next)).booleanValue() != pg0Var.b);
-        this.e = next;
-        this.d = 1;
+    public static og0 valueOf(String str) {
+        return (og0) Enum.valueOf(og0.class, str);
     }
 
-    @Override // java.util.Iterator
-    public final boolean hasNext() {
-        if (this.d == -1) {
-            a();
-        }
-        return this.d == 1;
-    }
-
-    @Override // java.util.Iterator
-    public final Object next() {
-        if (this.d == -1) {
-            a();
-        }
-        if (this.d == 0) {
-            e40.kk();
-            return null;
-        }
-        Object obj = this.e;
-        this.e = null;
-        this.d = -1;
-        return obj;
-    }
-
-    @Override // java.util.Iterator
-    public final void remove() {
-        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    public static og0[] values() {
+        return (og0[]) g.clone();
     }
 }

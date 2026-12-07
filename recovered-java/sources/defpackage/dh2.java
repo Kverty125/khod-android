@@ -1,9 +1,20 @@
 package defpackage;
 
-import java.util.Map;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class dh2 {
-    public static final Map a = f01.e3(new nf1("aggressive", oy.a3(new eh2("agr_roques", oy.a2("OPPOSITE_CASTLING"), oy.a3("ATTACK_CONTAINED", "STORM_STARTED", "FILE_OPEN_AT_KING", "HEAVY_ON_KING_FILE")), new eh2("agr_fechado", oy.a2("CLOSED_CENTRE"), oy.a3("STORM_STARTED", "FILE_OPEN_AT_KING", "HEAVY_ON_KING_FILE", "ATTACK_RIPE")), new eh2("agr_reicentro", oy.a2("THEIR_KING_CENTRE"), oy.a3("PAWN_TENSION", "CENTRE_OPENED", "HEAVY_ON_KING_FILE", "ATTACK_RIPE")), new eh2("agr_iqp", oy.a2("IQP_US"), oy.a3("OUTPOST_OCCUPIED", "ATTACK_RIPE", "IQP_ADVANCED")), new eh2("agr_final", oy.a2("ENDGAME"), oy.a3("ROOK_7TH", "KING_ACTIVE", "PASSER_US", "PASSER_ADVANCED")))), new nf1("trapper", oy.a3(new eh2("arm_tensao", oy.a2("OPENING"), oy.a3("DEVELOPED", "CASTLED", "PAWN_TENSION")), new eh2("arm_perpetuo", oy.a2("BEHIND"), oy.a3("WORST_IMPROVED", "FILE_OPEN_AT_KING", "HEAVY_ON_KING_FILE")), new eh2("arm_ruptura", oy.a3("ENDGAME", "BEHIND"), oy.a3("WORST_IMPROVED", "PAWN_TENSION", "PASSER_US", "PASSER_ADVANCED")))), new nf1("defensive", oy.a3(new eh2("def_iqp", oy.a2("IQP_THEM"), oy.a3("IQP_BLOCKADED", "ATTACK_CONTAINED", "PIECES_TRADED", "ENDGAME_REACHED")), new eh2("def_solida", oy.a2("OPENING"), oy.a3("DEVELOPED", "CASTLED", "PAWN_TENSION")), new eh2("def_cadeia", oy.a2("CLOSED_CENTRE"), oy.a3("CASTLED", "PAWN_TENSION", "ATTACK_CONTAINED")), new eh2("def_roques", oy.a2("OPPOSITE_CASTLING"), oy.a3("ATTACK_CONTAINED", "STORM_STARTED", "FILE_OPEN_AT_KING")), new eh2("def_final", oy.a3("ENDGAME", "BEHIND"), oy.a3("KING_ACTIVE", "BLOCKADE", "WORST_IMPROVED")))), new nf1("crazy", oy.a3(new eh2("lou_roques", oy.a2("OPPOSITE_CASTLING"), oy.a3("STORM_STARTED", "FILE_OPEN_AT_KING", "HEAVY_ON_KING_FILE")), new eh2("lou_reicentro", oy.a2("THEIR_KING_CENTRE"), oy.a3("PAWN_TENSION", "CENTRE_OPENED", "HEAVY_ON_KING_FILE")), new eh2("lou_fechado", oy.a2("CLOSED_CENTRE"), oy.a3("PAWN_TENSION", "STORM_STARTED", "FILE_OPEN_AT_KING")), new eh2("lou_gambito", oy.a3("OPENING", "PAWN_DOWN"), oy.a3("DEVELOPED", "CASTLED", "FILE_OPEN_AT_KING", "HEAVY_ON_KING_FILE")), new eh2("lou_final", oy.a2("ENDGAME"), oy.a3("KING_ACTIVE", "PASSER_US", "PASSER_ADVANCED")))), new nf1("trader", oy.a3(new eh2("tro_carlsbad", oy.a2("CARLSBAD"), oy.a3("MINORITY_STARTED", "QUEENS_OFF", "PIECES_TRADED", "ENDGAME_REACHED")), new eh2("tro_iqp", oy.a2("IQP_THEM"), oy.a3("IQP_BLOCKADED", "QUEENS_OFF", "PIECES_TRADED", "ENDGAME_REACHED")), new eh2("tro_vantagem", oy.a2("AHEAD"), oy.a3("QUEENS_OFF", "PIECES_TRADED", "ENDGAME_REACHED", "PASSER_US")), new eh2("tro_final", oy.a2("ENDGAME"), oy.a3("KING_ACTIVE", "PASSER_US", "PASSER_ADVANCED")), new eh2("tro_fechado", oy.a2("CLOSED_CENTRE"), oy.a3("BAD_BISHOP_GONE", "PIECES_TRADED", "ENDGAME_REACHED")))), new nf1("human", oy.a3(new eh2("hum_sistema", oy.a2("OPENING"), oy.a3("DEVELOPED", "CASTLED", "WORST_IMPROVED")), new eh2("hum_vantagem", oy.a2("AHEAD"), oy.a3("ATTACK_CONTAINED", "PIECES_TRADED", "ENDGAME_REACHED")), new eh2("hum_pior", oy.a2("BEHIND"), oy.a3("ATTACK_CONTAINED", "WORST_IMPROVED", "BLOCKADE")))), new nf1("default", oy.a3(new eh2("pad_abertura", oy.a2("OPENING"), oy.a3("SPACE_EQUAL", "DEVELOPED", "CASTLED")), new eh2("pad_reicentro", oy.a2("THEIR_KING_CENTRE"), oy.a3("CASTLED", "PAWN_TENSION", "CENTRE_OPENED", "HEAVY_ON_KING_FILE")), new eh2("pad_iqp", oy.a2("IQP_US"), oy.a3("WORST_IMPROVED", "OUTPOST_OCCUPIED", "IQP_ADVANCED")), new eh2("pad_fechado", oy.a2("CLOSED_CENTRE"), oy.a3("OUTPOST_OCCUPIED", "WORST_IMPROVED", "PAWN_TENSION")), new eh2("pad_final", oy.a2("ENDGAME"), oy.a3("KING_ACTIVE", "WORST_IMPROVED", "PASSER_US", "PASSER_ADVANCED")))));
+    public static final /* synthetic */ int a = 0;
+
+    static {
+        xx0.d("WorkConstraintsTracker");
+    }
+
+    public static final or0 a(y61 y61Var, uh2 uh2Var, xd0 xd0Var, rd1 rd1Var) {
+        y61Var.getClass();
+        xd0Var.getClass();
+        rd1Var.getClass();
+        or0 or0Var = new or0();
+        wr.vv(gn2.a(bb2.zz(xd0Var, or0Var)), null, new qc((Object) y61Var, (Object) uh2Var, (Object) rd1Var, (s10) null, (byte) 14), 3);
+        return or0Var;
+    }
 }

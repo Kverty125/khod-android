@@ -1,12 +1,68 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
-/* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class yl1 extends rk0 implements fk0 {
-    public static final yl1 jj = new yl1(1, iq0.class, "red", "read$red(I)Z", 0);
+import java.io.File;
+import java.io.FileOutputStream;
+import java.io.IOException;
+import java.nio.channels.FileChannel;
+import java.util.HashMap;
+import java.util.concurrent.locks.Lock;
+import java.util.concurrent.locks.ReentrantLock;
 
-    @Override // defpackage.fk0
-    public final Object h(Object obj) {
-        return Boolean.valueOf(r80.a2(((Number) obj).intValue(), 2));
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: loaded from: classes.dex */
+public final class yl1 {
+    public static final HashMap e = new HashMap();
+    public final boolean a;
+    public final File b;
+    public final Lock c;
+    public FileChannel d;
+
+    public yl1(String str, File file, boolean z) {
+        Lock lock;
+        str.getClass();
+        this.a = z;
+        File file2 = new File(file, str.concat(".lck"));
+        this.b = file2;
+        String absolutePath = file2.getAbsolutePath();
+        absolutePath.getClass();
+        HashMap map = e;
+        synchronized (map) {
+            Object reentrantLock = map.get(absolutePath);
+            if (reentrantLock == null) {
+                reentrantLock = new ReentrantLock();
+                map.put(absolutePath, reentrantLock);
+            }
+            lock = (Lock) reentrantLock;
+        }
+        this.c = lock;
+    }
+
+    public final void a(boolean z) {
+        File file = this.b;
+        this.c.lock();
+        if (z) {
+            try {
+                File parentFile = file.getParentFile();
+                if (parentFile != null) {
+                    parentFile.mkdirs();
+                }
+                FileChannel channel = new FileOutputStream(file).getChannel();
+                channel.lock();
+                this.d = channel;
+            } catch (IOException unused) {
+                this.d = null;
+            }
+        }
+    }
+
+    public final void b() {
+        try {
+            FileChannel fileChannel = this.d;
+            if (fileChannel != null) {
+                fileChannel.close();
+            }
+        } catch (IOException unused) {
+        }
+        this.c.unlock();
     }
 }

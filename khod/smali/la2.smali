@@ -1,6 +1,6 @@
 .class public final enum Lla2;
 .super Ljava/lang/Enum;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # static fields
@@ -8,23 +8,19 @@
 
 .field public static final enum d:Lla2;
 
-.field public static final enum e:Lla2;
-
-.field public static final enum f:Lla2;
-
-.field public static final synthetic g:[Lla2;
+.field public static final synthetic e:[Lla2;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 6
+    .locals 4
 
     .line 1
     new-instance v0, Lla2;
 
     .line 2
     .line 3
-    const-string v1, "QUEUED"
+    const-string v1, "NOTIFICATION"
 
     .line 4
     .line 5
@@ -44,7 +40,7 @@
 
     .line 12
     .line 13
-    const-string v2, "UPLOADING"
+    const-string v2, "BANNER"
 
     .line 14
     .line 15
@@ -60,63 +56,23 @@
 
     .line 20
     .line 21
-    new-instance v2, Lla2;
+    filled-new-array {v0, v1}, [Lla2;
 
     .line 22
     .line 23
-    const-string v3, "DONE"
-
     .line 24
-    .line 25
-    const/4 v4, 0x2
-
-    .line 26
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 27
-    .line 28
-    .line 29
-    sput-object v2, Lla2;->e:Lla2;
-
-    .line 30
-    .line 31
-    new-instance v3, Lla2;
-
-    .line 32
-    .line 33
-    const-string v4, "FAILED"
-
-    .line 34
-    .line 35
-    const/4 v5, 0x3
-
-    .line 36
-    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 37
-    .line 38
-    .line 39
-    sput-object v3, Lla2;->f:Lla2;
-
-    .line 40
-    .line 41
-    filled-new-array {v0, v1, v2, v3}, [Lla2;
-
-    .line 42
-    .line 43
-    .line 44
     move-result-object v0
 
-    .line 45
-    sput-object v0, Lla2;->g:[Lla2;
+    .line 25
+    sput-object v0, Lla2;->e:[Lla2;
 
-    .line 46
-    .line 47
-    invoke-static {v0}, Loy;->ll([Ljava/lang/Enum;)Lvc0;
+    .line 26
+    .line 27
+    invoke-static {v0}, Lr40;->qq([Ljava/lang/Enum;)Lhd0;
 
-    .line 48
-    .line 49
-    .line 50
+    .line 28
+    .line 29
+    .line 30
     return-void
 .end method
 
@@ -147,7 +103,7 @@
     .locals 1
 
     .line 1
-    sget-object v0, Lla2;->g:[Lla2;
+    sget-object v0, Lla2;->e:[Lla2;
 
     .line 2
     .line 3

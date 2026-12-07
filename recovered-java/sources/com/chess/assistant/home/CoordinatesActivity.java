@@ -10,28 +10,27 @@ import androidx.activity.EdgeToEdge;
 import com.aero.khod.R;
 import com.chess.assistant.home.CoordinatesActivity;
 import defpackage.a1;
-import defpackage.ic2;
-import defpackage.in0;
-import defpackage.jq0;
+import defpackage.a20;
+import defpackage.de2;
+import defpackage.fb0;
+import defpackage.fo1;
+import defpackage.gk0;
 import defpackage.l4;
-import defpackage.nf1;
-import defpackage.oy;
-import defpackage.pm1;
-import defpackage.q90;
-import defpackage.qc2;
-import defpackage.s10;
+import defpackage.le2;
 import defpackage.uj0;
-import defpackage.uq1;
+import defpackage.uy;
 import defpackage.v7;
-import defpackage.wa0;
 import defpackage.y4;
+import defpackage.yg1;
+import defpackage.yq0;
+import defpackage.z90;
 import java.util.WeakHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class CoordinatesActivity extends l4 {
     public static final /* synthetic */ int c2 = 0;
-    public wa0 a1;
+    public fb0 a1;
     public TextView a2;
     public TextView a3;
     public TextView b0;
@@ -59,36 +58,36 @@ public final class CoordinatesActivity extends l4 {
         final byte b = 1;
         linearLayout.setOrientation(1);
         linearLayout.setBackgroundColor(getColor(R.color.rb_bg));
-        linearLayout.setPadding(uq1.zz(this, 20), uq1.zz(this, 16), uq1.zz(this, 20), uq1.zz(this, 24));
+        linearLayout.setPadding(z90.e0(this, 20), z90.e0(this, 16), z90.e0(this, 20), z90.e0(this, 24));
         v7 v7Var = new v7(this, (byte) 7);
-        WeakHashMap weakHashMap = qc2.a;
-        ic2.ii(linearLayout, v7Var);
+        WeakHashMap weakHashMap = le2.a;
+        de2.ii(linearLayout, v7Var);
         String string = getString(R.string.rb_coords_title);
         string.getClass();
         final byte b2 = 0;
-        linearLayout.addView(q90.K(this, string, new uj0(this) { // from class: r10
+        linearLayout.addView(z90.t0(this, string, new gk0(this) { // from class: z10
             public final /* synthetic */ CoordinatesActivity d;
 
             {
                 this.d = this;
             }
 
-            @Override // defpackage.uj0
+            @Override // defpackage.gk0
             public final Object a() {
                 byte b3 = b2;
-                da2 da2Var = da2.a;
+                zb2 zb2Var = zb2.a;
                 CoordinatesActivity coordinatesActivity = this.d;
                 switch (b3) {
                     case 0:
                         int i = CoordinatesActivity.c2;
                         coordinatesActivity.finish();
-                        return da2Var;
+                        return zb2Var;
                     default:
                         coordinatesActivity.b3 = 0;
                         coordinatesActivity.b2 = true;
                         TextView textView = coordinatesActivity.b0;
                         if (textView == null) {
-                            jq0.c3("start");
+                            yq0.d2("start");
                             throw null;
                         }
                         textView.setVisibility(4);
@@ -97,56 +96,56 @@ public final class CoordinatesActivity extends l4 {
                         if (countDownTimer != null) {
                             countDownTimer.cancel();
                         }
-                        coordinatesActivity.b1 = new t10(coordinatesActivity).start();
-                        return da2Var;
+                        coordinatesActivity.b1 = new b20(coordinatesActivity).start();
+                        return zb2Var;
                 }
             }
         }));
-        linearLayout.addView(uq1.J(this, oy.a3(new nf1(getString(R.string.rb_side_white), null), new nf1(getString(R.string.rb_side_black), null)), 0, new s10(this, b2)), uq1.j1(this, 18, 0, 0, 12));
-        TextView textViewZ = uq1.Z(this, "", 44.0f, 800, R.color.rb_ac_ink);
-        textViewZ.setGravity(17);
-        this.a2 = textViewZ;
-        linearLayout.addView(textViewZ, uq1.j1(this, 20, 0, 0, 12));
-        TextView textViewZ2 = uq1.Z(this, "", 13.0f, 500, R.color.rb_sub);
-        textViewZ2.setGravity(17);
-        this.a3 = textViewZ2;
-        linearLayout.addView(textViewZ2, uq1.j1(this, 6, 0, 0, 12));
-        this.a1 = new wa0(this, new s10(this, b));
+        linearLayout.addView(z90.L(this, uy.h3(new yg1(getString(R.string.rb_side_white), null), new yg1(getString(R.string.rb_side_black), null)), 0, new a20(this, b2)), z90.he(this, 18, 0, 0, 12));
+        TextView textViewX = z90.X(this, "", 44.0f, 800, R.color.rb_ac_ink);
+        textViewX.setGravity(17);
+        this.a2 = textViewX;
+        linearLayout.addView(textViewX, z90.he(this, 20, 0, 0, 12));
+        TextView textViewX2 = z90.X(this, "", 13.0f, 500, R.color.rb_sub);
+        textViewX2.setGravity(17);
+        this.a3 = textViewX2;
+        linearLayout.addView(textViewX2, z90.he(this, 6, 0, 0, 12));
+        this.a1 = new fb0(this, new a20(this, b));
         FrameLayout frameLayout = new FrameLayout(this);
-        wa0 wa0Var = this.a1;
-        if (wa0Var == null) {
-            jq0.c3("board");
+        fb0 fb0Var = this.a1;
+        if (fb0Var == null) {
+            yq0.d2("board");
             throw null;
         }
-        frameLayout.addView(wa0Var, new FrameLayout.LayoutParams(-1, -1, 1));
+        frameLayout.addView(fb0Var, new FrameLayout.LayoutParams(-1, -1, 1));
         LinearLayout.LayoutParams layoutParams = new LinearLayout.LayoutParams(-1, 0, 1.0f);
-        layoutParams.topMargin = uq1.zz(this, 18);
+        layoutParams.topMargin = z90.e0(this, 18);
         linearLayout.addView(frameLayout, layoutParams);
         String string2 = getString(R.string.rb_coords_start);
         string2.getClass();
-        TextView textViewJj = uq1.jj(8, new uj0(this) { // from class: r10
+        TextView textViewMm = z90.mm(8, new gk0(this) { // from class: z10
             public final /* synthetic */ CoordinatesActivity d;
 
             {
                 this.d = this;
             }
 
-            @Override // defpackage.uj0
+            @Override // defpackage.gk0
             public final Object a() {
                 byte b3 = b;
-                da2 da2Var = da2.a;
+                zb2 zb2Var = zb2.a;
                 CoordinatesActivity coordinatesActivity = this.d;
                 switch (b3) {
                     case 0:
                         int i = CoordinatesActivity.c2;
                         coordinatesActivity.finish();
-                        return da2Var;
+                        return zb2Var;
                     default:
                         coordinatesActivity.b3 = 0;
                         coordinatesActivity.b2 = true;
                         TextView textView = coordinatesActivity.b0;
                         if (textView == null) {
-                            jq0.c3("start");
+                            yq0.d2("start");
                             throw null;
                         }
                         textView.setVisibility(4);
@@ -155,13 +154,13 @@ public final class CoordinatesActivity extends l4 {
                         if (countDownTimer != null) {
                             countDownTimer.cancel();
                         }
-                        coordinatesActivity.b1 = new t10(coordinatesActivity).start();
-                        return da2Var;
+                        coordinatesActivity.b1 = new b20(coordinatesActivity).start();
+                        return zb2Var;
                 }
             }
         }, this, string2);
-        this.b0 = textViewJj;
-        linearLayout.addView(textViewJj, uq1.j1(this, 18, 0, 0, 12));
+        this.b0 = textViewMm;
+        linearLayout.addView(textViewMm, z90.he(this, 18, 0, 0, 12));
         setContentView(linearLayout);
         vv();
     }
@@ -178,15 +177,15 @@ public final class CoordinatesActivity extends l4 {
     public final void uu() {
         String strLl;
         do {
-            a1 a1Var = pm1.d;
-            strLl = in0.ll("abcdefgh".charAt(a1Var.g(8)), a1Var.g(8) + 1);
+            a1 a1Var = fo1.d;
+            strLl = uj0.ll("abcdefgh".charAt(a1Var.g(8)), a1Var.g(8) + 1);
         } while (strLl.equals(this.c0));
         this.c0 = strLl;
         TextView textView = this.a2;
         if (textView != null) {
             textView.setText(strLl);
         } else {
-            jq0.c3("prompt");
+            yq0.d2("prompt");
             throw null;
         }
     }
@@ -199,33 +198,33 @@ public final class CoordinatesActivity extends l4 {
         this.b2 = false;
         TextView textView = this.a2;
         if (textView == null) {
-            jq0.c3("prompt");
+            yq0.d2("prompt");
             throw null;
         }
         textView.setText(getString(R.string.rb_coords_ready));
         TextView textView2 = this.a3;
         if (textView2 == null) {
-            jq0.c3("info");
+            yq0.d2("info");
             throw null;
         }
         textView2.setText(getString(R.string.rb_coords_best, Integer.valueOf(getSharedPreferences("coords_trainer", 0).getInt(this.c1 ? "best_white" : "best_black", 0))));
         TextView textView3 = this.b0;
         if (textView3 == null) {
-            jq0.c3("start");
+            yq0.d2("start");
             throw null;
         }
         textView3.setVisibility(0);
-        wa0 wa0Var = this.a1;
-        if (wa0Var == null) {
-            jq0.c3("board");
+        fb0 fb0Var = this.a1;
+        if (fb0Var == null) {
+            yq0.d2("board");
             throw null;
         }
-        wa0Var.setFlash(null);
-        wa0 wa0Var2 = this.a1;
-        if (wa0Var2 != null) {
-            wa0Var2.invalidate();
+        fb0Var.setFlash(null);
+        fb0 fb0Var2 = this.a1;
+        if (fb0Var2 != null) {
+            fb0Var2.invalidate();
         } else {
-            jq0.c3("board");
+            yq0.d2("board");
             throw null;
         }
     }

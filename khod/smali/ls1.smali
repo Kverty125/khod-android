@@ -1,154 +1,196 @@
 .class public final Lls1;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Lc1;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
-# interfaces
-.implements Ljava/lang/AutoCloseable;
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lls1;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # instance fields
-.field public c:Ljava/util/concurrent/ThreadPoolExecutor;
+.field public final c:I
 
-.field public d:I
+.field public final d:Z
 
-.field public e:Z
+.field public final e:Z
+
+.field public final f:I
+
+.field public final g:I
 
 
-# virtual methods
-.method public final declared-synchronized a()V
+# direct methods
+.method static constructor <clinit>()V
     .locals 2
 
     .line 1
-    monitor-enter p0
+    new-instance v0, Ln0;
 
     .line 2
-    :try_start_0
-    iget v0, p0, Lls1;->d:I
-
     .line 3
+    const/16 v1, 0x11
+
     .line 4
-    if-lez v0, :cond_0
-
     .line 5
-    .line 6
-    add-int/lit8 v0, v0, -0x1
+    invoke-direct {v0, v1}, Ln0;-><init>(B)V
 
+    .line 6
     .line 7
     .line 8
-    iput v0, p0, Lls1;->d:I
+    sput-object v0, Lls1;->CREATOR:Landroid/os/Parcelable$Creator;
 
     .line 9
     .line 10
-    :cond_0
-    iget-boolean v1, p0, Lls1;->e:Z
-
-    .line 11
-    .line 12
-    if-eqz v1, :cond_1
-
-    .line 13
-    .line 14
-    if-nez v0, :cond_1
-
-    .line 15
-    .line 16
-    iget-object v0, p0, Lls1;->c:Ljava/util/concurrent/ThreadPoolExecutor;
-
-    .line 17
-    .line 18
-    if-eqz v0, :cond_1
-
-    .line 19
-    .line 20
-    invoke-virtual {v0}, Ljava/util/concurrent/ThreadPoolExecutor;->shutdown()V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 21
-    .line 22
-    .line 23
-    :cond_1
-    monitor-exit p0
-
-    .line 24
     return-void
-
-    .line 25
-    :goto_0
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 26
-    throw v0
-
-    .line 27
-    :catchall_0
-    move-exception v0
-
-    .line 28
-    goto :goto_0
 .end method
 
-.method public final declared-synchronized close()V
-    .locals 1
+.method public constructor <init>(IZZII)V
+    .locals 0
 
     .line 1
-    monitor-enter p0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    const/4 v0, 0x1
-
     .line 3
-    :try_start_0
-    iput-boolean v0, p0, Lls1;->e:Z
+    .line 4
+    iput p1, p0, Lls1;->c:I
+
+    .line 5
+    .line 6
+    iput-boolean p2, p0, Lls1;->d:Z
+
+    .line 7
+    .line 8
+    iput-boolean p3, p0, Lls1;->e:Z
+
+    .line 9
+    .line 10
+    iput p4, p0, Lls1;->f:I
+
+    .line 11
+    .line 12
+    iput p5, p0, Lls1;->g:I
+
+    .line 13
+    .line 14
+    return-void
+.end method
+
+
+# virtual methods
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 2
+
+    .line 1
+    const/16 p2, 0x4f45
+
+    .line 2
+    .line 3
+    invoke-static {p1, p2}, Lwr;->g3(Landroid/os/Parcel;I)I
 
     .line 4
     .line 5
-    iget v0, p0, Lls1;->d:I
-
     .line 6
+    move-result p2
+
     .line 7
-    if-nez v0, :cond_0
+    const/4 v0, 0x1
 
     .line 8
+    const/4 v1, 0x4
+
     .line 9
-    iget-object v0, p0, Lls1;->c:Ljava/util/concurrent/ThreadPoolExecutor;
+    invoke-static {p1, v0, v1}, Lwr;->g2(Landroid/os/Parcel;II)V
 
     .line 10
     .line 11
-    if-eqz v0, :cond_0
-
     .line 12
-    .line 13
-    invoke-virtual {v0}, Ljava/util/concurrent/ThreadPoolExecutor;->shutdown()V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    iget v0, p0, Lls1;->c:I
 
+    .line 13
     .line 14
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+
     .line 15
     .line 16
-    :cond_0
-    monitor-exit p0
-
     .line 17
-    return-void
+    const/4 v0, 0x2
 
     .line 18
-    :goto_0
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    invoke-static {p1, v0, v1}, Lwr;->g2(Landroid/os/Parcel;II)V
 
     .line 19
-    throw v0
-
     .line 20
-    :catchall_0
-    move-exception v0
-
     .line 21
-    goto :goto_0
+    iget-boolean v0, p0, Lls1;->d:Z
+
+    .line 22
+    .line 23
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 24
+    .line 25
+    .line 26
+    const/4 v0, 0x3
+
+    .line 27
+    invoke-static {p1, v0, v1}, Lwr;->g2(Landroid/os/Parcel;II)V
+
+    .line 28
+    .line 29
+    .line 30
+    iget-boolean v0, p0, Lls1;->e:Z
+
+    .line 31
+    .line 32
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 33
+    .line 34
+    .line 35
+    invoke-static {p1, v1, v1}, Lwr;->g2(Landroid/os/Parcel;II)V
+
+    .line 36
+    .line 37
+    .line 38
+    iget v0, p0, Lls1;->f:I
+
+    .line 39
+    .line 40
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 41
+    .line 42
+    .line 43
+    const/4 v0, 0x5
+
+    .line 44
+    invoke-static {p1, v0, v1}, Lwr;->g2(Landroid/os/Parcel;II)V
+
+    .line 45
+    .line 46
+    .line 47
+    iget p0, p0, Lls1;->g:I
+
+    .line 48
+    .line 49
+    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 50
+    .line 51
+    .line 52
+    invoke-static {p1, p2}, Lwr;->h2(Landroid/os/Parcel;I)V
+
+    .line 53
+    .line 54
+    .line 55
+    return-void
 .end method

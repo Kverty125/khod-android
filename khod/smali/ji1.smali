@@ -1,1066 +1,492 @@
-.class public final Lji1;
+.class public final synthetic Lji1;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Lgk0;
 
 
 # instance fields
-.field public final a:Landroid/text/TextPaint;
+.field public final synthetic c:B
 
-.field public final b:Landroid/text/TextDirectionHeuristic;
-
-.field public final c:I
-
-.field public final d:I
+.field public final synthetic d:Lmi1;
 
 
 # direct methods
-.method public constructor <init>(Landroid/text/PrecomputedText$Params;)V
-    .locals 1
-
-    .line 39
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 40
-    invoke-static {p1}, Ld3;->ii(Landroid/text/PrecomputedText$Params;)Landroid/text/TextPaint;
-
-    move-result-object v0
-
-    iput-object v0, p0, Lji1;->a:Landroid/text/TextPaint;
-
-    .line 41
-    invoke-static {p1}, Ld3;->h(Landroid/text/PrecomputedText$Params;)Landroid/text/TextDirectionHeuristic;
-
-    move-result-object v0
-
-    iput-object v0, p0, Lji1;->b:Landroid/text/TextDirectionHeuristic;
-
-    .line 42
-    invoke-static {p1}, Ld3;->a(Landroid/text/PrecomputedText$Params;)I
-
-    move-result v0
-
-    iput v0, p0, Lji1;->c:I
-
-    .line 43
-    invoke-static {p1}, Ld3;->vv(Landroid/text/PrecomputedText$Params;)I
-
-    move-result p1
-
-    iput p1, p0, Lji1;->d:I
-
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/text/TextPaint;Landroid/text/TextDirectionHeuristic;II)V
-    .locals 2
+.method public synthetic constructor <init>(Lmi1;B)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p2, p0, Lji1;->c:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lji1;->d:Lmi1;
+
     .line 4
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
-
     .line 5
-    .line 6
-    const/16 v1, 0x1d
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    if-lt v0, v1, :cond_0
-
-    .line 9
-    .line 10
-    new-instance v0, Landroid/text/PrecomputedText$Params$Builder;
-
-    .line 11
-    .line 12
-    invoke-direct {v0, p1}, Landroid/text/PrecomputedText$Params$Builder;-><init>(Landroid/text/TextPaint;)V
-
-    .line 13
-    .line 14
-    .line 15
-    invoke-virtual {v0, p3}, Landroid/text/PrecomputedText$Params$Builder;->setBreakStrategy(I)Landroid/text/PrecomputedText$Params$Builder;
-
-    .line 16
-    .line 17
-    .line 18
-    move-result-object v0
-
-    .line 19
-    invoke-virtual {v0, p4}, Landroid/text/PrecomputedText$Params$Builder;->setHyphenationFrequency(I)Landroid/text/PrecomputedText$Params$Builder;
-
-    .line 20
-    .line 21
-    .line 22
-    move-result-object v0
-
-    .line 23
-    invoke-virtual {v0, p2}, Landroid/text/PrecomputedText$Params$Builder;->setTextDirection(Landroid/text/TextDirectionHeuristic;)Landroid/text/PrecomputedText$Params$Builder;
-
-    .line 24
-    .line 25
-    .line 26
-    move-result-object v0
-
-    .line 27
-    invoke-virtual {v0}, Landroid/text/PrecomputedText$Params$Builder;->build()Landroid/text/PrecomputedText$Params;
-
-    .line 28
-    .line 29
-    .line 30
-    :cond_0
-    iput-object p1, p0, Lji1;->a:Landroid/text/TextPaint;
-
-    .line 31
-    .line 32
-    iput-object p2, p0, Lji1;->b:Landroid/text/TextDirectionHeuristic;
-
-    .line 33
-    .line 34
-    iput p3, p0, Lji1;->c:I
-
-    .line 35
-    .line 36
-    iput p4, p0, Lji1;->d:I
-
-    .line 37
-    .line 38
     return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 4
+.method public final a()Ljava/lang/Object;
+    .locals 17
 
     .line 1
-    if-eq p1, p0, :cond_2
+    move-object/from16 v0, p0
 
     .line 2
     .line 3
-    instance-of v0, p1, Lji1;
+    iget-byte v1, v0, Lji1;->c:B
 
     .line 4
     .line 5
-    if-eqz v0, :cond_3
+    const-string v2, "lock"
 
     .line 6
     .line 7
-    check-cast p1, Lji1;
-
-    .line 8
-    .line 9
-    iget v0, p1, Lji1;->c:I
-
-    .line 10
-    .line 11
-    iget-object v1, p1, Lji1;->a:Landroid/text/TextPaint;
-
-    .line 12
-    .line 13
-    iget v2, p0, Lji1;->c:I
-
-    .line 14
-    .line 15
-    if-ne v2, v0, :cond_3
-
-    .line 16
-    .line 17
-    iget v0, p0, Lji1;->d:I
-
-    .line 18
-    .line 19
-    iget v2, p1, Lji1;->d:I
-
-    .line 20
-    .line 21
-    if-ne v0, v2, :cond_3
-
-    .line 22
-    .line 23
-    iget-object v0, p0, Lji1;->a:Landroid/text/TextPaint;
-
-    .line 24
-    .line 25
-    invoke-virtual {v0}, Landroid/graphics/Paint;->getTextSize()F
-
-    .line 26
-    .line 27
-    .line 28
-    move-result v2
-
-    .line 29
-    invoke-virtual {v1}, Landroid/graphics/Paint;->getTextSize()F
-
-    .line 30
-    .line 31
-    .line 32
-    move-result v3
-
-    .line 33
-    cmpl-float v2, v2, v3
-
-    .line 34
-    .line 35
-    if-nez v2, :cond_3
-
-    .line 36
-    .line 37
-    invoke-virtual {v0}, Landroid/graphics/Paint;->getTextScaleX()F
-
-    .line 38
-    .line 39
-    .line 40
-    move-result v2
-
-    .line 41
-    invoke-virtual {v1}, Landroid/graphics/Paint;->getTextScaleX()F
-
-    .line 42
-    .line 43
-    .line 44
-    move-result v3
-
-    .line 45
-    cmpl-float v2, v2, v3
-
-    .line 46
-    .line 47
-    if-nez v2, :cond_3
-
-    .line 48
-    .line 49
-    invoke-virtual {v0}, Landroid/graphics/Paint;->getTextSkewX()F
-
-    .line 50
-    .line 51
-    .line 52
-    move-result v2
-
-    .line 53
-    invoke-virtual {v1}, Landroid/graphics/Paint;->getTextSkewX()F
-
-    .line 54
-    .line 55
-    .line 56
-    move-result v3
-
-    .line 57
-    cmpl-float v2, v2, v3
-
-    .line 58
-    .line 59
-    if-nez v2, :cond_3
-
-    .line 60
-    .line 61
-    invoke-virtual {v0}, Landroid/graphics/Paint;->getLetterSpacing()F
-
-    .line 62
-    .line 63
-    .line 64
-    move-result v2
-
-    .line 65
-    invoke-virtual {v1}, Landroid/graphics/Paint;->getLetterSpacing()F
-
-    .line 66
-    .line 67
-    .line 68
-    move-result v3
-
-    .line 69
-    cmpl-float v2, v2, v3
-
-    .line 70
-    .line 71
-    if-nez v2, :cond_3
-
-    .line 72
-    .line 73
-    invoke-virtual {v0}, Landroid/graphics/Paint;->getFontFeatureSettings()Ljava/lang/String;
-
-    .line 74
-    .line 75
-    .line 76
-    move-result-object v2
-
-    .line 77
-    invoke-virtual {v1}, Landroid/graphics/Paint;->getFontFeatureSettings()Ljava/lang/String;
-
-    .line 78
-    .line 79
-    .line 80
-    move-result-object v3
-
-    .line 81
-    invoke-static {v2, v3}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
-
-    .line 82
-    .line 83
-    .line 84
-    move-result v2
-
-    .line 85
-    if-eqz v2, :cond_3
-
-    .line 86
-    .line 87
-    invoke-virtual {v0}, Landroid/graphics/Paint;->getFlags()I
-
-    .line 88
-    .line 89
-    .line 90
-    move-result v2
-
-    .line 91
-    invoke-virtual {v1}, Landroid/graphics/Paint;->getFlags()I
-
-    .line 92
-    .line 93
-    .line 94
-    move-result v3
-
-    .line 95
-    if-ne v2, v3, :cond_3
-
-    .line 96
-    .line 97
-    invoke-virtual {v0}, Landroid/graphics/Paint;->getTextLocales()Landroid/os/LocaleList;
-
-    .line 98
-    .line 99
-    .line 100
-    move-result-object v2
-
-    .line 101
-    invoke-virtual {v1}, Landroid/graphics/Paint;->getTextLocales()Landroid/os/LocaleList;
-
-    .line 102
-    .line 103
-    .line 104
-    move-result-object v3
-
-    .line 105
-    invoke-virtual {v2, v3}, Landroid/os/LocaleList;->equals(Ljava/lang/Object;)Z
-
-    .line 106
-    .line 107
-    .line 108
-    move-result v2
-
-    .line 109
-    if-eqz v2, :cond_3
-
-    .line 110
-    .line 111
-    invoke-virtual {v0}, Landroid/graphics/Paint;->getTypeface()Landroid/graphics/Typeface;
-
-    .line 112
-    .line 113
-    .line 114
-    move-result-object v2
-
-    .line 115
-    if-nez v2, :cond_0
-
-    .line 116
-    .line 117
-    invoke-virtual {v1}, Landroid/graphics/Paint;->getTypeface()Landroid/graphics/Typeface;
-
-    .line 118
-    .line 119
-    .line 120
-    move-result-object v0
-
-    .line 121
-    if-eqz v0, :cond_1
-
-    .line 122
-    .line 123
-    goto :goto_0
-
-    .line 124
-    :cond_0
-    invoke-virtual {v0}, Landroid/graphics/Paint;->getTypeface()Landroid/graphics/Typeface;
-
-    .line 125
-    .line 126
-    .line 127
-    move-result-object v0
-
-    .line 128
-    invoke-virtual {v1}, Landroid/graphics/Paint;->getTypeface()Landroid/graphics/Typeface;
-
-    .line 129
-    .line 130
-    .line 131
-    move-result-object v1
-
-    .line 132
-    invoke-virtual {v0, v1}, Landroid/graphics/Typeface;->equals(Ljava/lang/Object;)Z
-
-    .line 133
-    .line 134
-    .line 135
-    move-result v0
-
-    .line 136
-    if-eqz v0, :cond_3
-
-    .line 137
-    .line 138
-    :cond_1
-    iget-object p0, p0, Lji1;->b:Landroid/text/TextDirectionHeuristic;
-
-    .line 139
-    .line 140
-    iget-object p1, p1, Lji1;->b:Landroid/text/TextDirectionHeuristic;
-
-    .line 141
-    .line 142
-    if-ne p0, p1, :cond_3
-
-    .line 143
-    .line 144
-    :cond_2
-    const/4 p0, 0x1
-
-    .line 145
-    return p0
-
-    .line 146
-    :cond_3
-    :goto_0
-    const/4 p0, 0x0
-
-    .line 147
-    return p0
-.end method
-
-.method public final hashCode()I
-    .locals 13
-
-    .line 1
-    iget-object v0, p0, Lji1;->a:Landroid/text/TextPaint;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Landroid/graphics/Paint;->getTextSize()F
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v1
-
-    .line 7
-    invoke-static {v1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+    const v3, 0x7f12058e
 
     .line 8
     .line 9
     .line 10
-    move-result-object v2
+    const-string v4, "feature"
 
     .line 11
-    invoke-virtual {v0}, Landroid/graphics/Paint;->getTextScaleX()F
-
     .line 12
+    const-string v5, "premium_entry_blocked"
+
     .line 13
     .line 14
-    move-result v1
+    const-class v6, Lcom/chess/assistant/play/MyGamesActivity;
 
     .line 15
-    invoke-static {v1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
     .line 16
+    const-string v7, "my_games"
+
     .line 17
     .line 18
-    move-result-object v3
+    const-string v8, "homeAction"
 
     .line 19
-    invoke-virtual {v0}, Landroid/graphics/Paint;->getTextSkewX()F
-
     .line 20
+    const-class v9, Lcom/chess/assistant/play/NativeGameActivity;
+
     .line 21
     .line 22
-    move-result v1
+    sget-object v10, Lzb2;->a:Lzb2;
 
     .line 23
-    invoke-static {v1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
     .line 24
+    iget-object v0, v0, Lji1;->d:Lmi1;
+
     .line 25
     .line 26
-    move-result-object v4
+    packed-switch v1, :pswitch_data_0
 
     .line 27
-    invoke-virtual {v0}, Landroid/graphics/Paint;->getLetterSpacing()F
-
     .line 28
     .line 29
-    .line 30
-    move-result v1
+    iget-object v11, v0, Lmi1;->b:Lcom/chess/assistant/MainActivity;
 
+    .line 30
     .line 31
-    invoke-static {v1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+    iget-object v0, v0, Lmi1;->a:Lcom/chess/assistant/MainActivity;
 
     .line 32
     .line 33
+    invoke-static {v0}, Lbb2;->ss(Liu0;)Lcu0;
+
     .line 34
-    move-result-object v5
-
     .line 35
-    invoke-virtual {v0}, Landroid/graphics/Paint;->getFlags()I
-
     .line 36
-    .line 37
-    .line 38
-    move-result v1
-
-    .line 39
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 40
-    .line 41
-    .line 42
-    move-result-object v6
-
-    .line 43
-    invoke-virtual {v0}, Landroid/graphics/Paint;->getTextLocales()Landroid/os/LocaleList;
-
-    .line 44
-    .line 45
-    .line 46
-    move-result-object v7
-
-    .line 47
-    invoke-virtual {v0}, Landroid/graphics/Paint;->getTypeface()Landroid/graphics/Typeface;
-
-    .line 48
-    .line 49
-    .line 50
-    move-result-object v8
-
-    .line 51
-    invoke-virtual {v0}, Landroid/graphics/Paint;->isElegantTextHeight()Z
-
-    .line 52
-    .line 53
-    .line 54
-    move-result v0
-
-    .line 55
-    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    .line 56
-    .line 57
-    .line 58
-    move-result-object v9
-
-    .line 59
-    iget v0, p0, Lji1;->c:I
-
-    .line 60
-    .line 61
-    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 62
-    .line 63
-    .line 64
-    move-result-object v11
-
-    .line 65
-    iget v0, p0, Lji1;->d:I
-
-    .line 66
-    .line 67
-    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 68
-    .line 69
-    .line 70
     move-result-object v12
 
-    .line 71
-    iget-object v10, p0, Lji1;->b:Landroid/text/TextDirectionHeuristic;
-
-    .line 72
-    .line 73
-    filled-new-array/range {v2 .. v12}, [Ljava/lang/Object;
-
-    .line 74
-    .line 75
-    .line 76
-    move-result-object p0
-
-    .line 77
-    invoke-static {p0}, Ljava/util/Objects;->hash([Ljava/lang/Object;)I
-
-    .line 78
-    .line 79
-    .line 80
-    move-result p0
-
-    .line 81
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 4
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "{"
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    .line 9
-    .line 10
-    const-string v2, "textSize="
-
-    .line 11
-    .line 12
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 13
-    .line 14
-    .line 15
-    iget-object v2, p0, Lji1;->a:Landroid/text/TextPaint;
-
-    .line 16
-    .line 17
-    invoke-virtual {v2}, Landroid/graphics/Paint;->getTextSize()F
-
-    .line 18
-    .line 19
-    .line 20
-    move-result v3
-
-    .line 21
-    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
-
-    .line 22
-    .line 23
-    .line 24
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 25
-    .line 26
-    .line 27
-    move-result-object v1
-
-    .line 28
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 29
-    .line 30
-    .line 31
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    .line 32
-    .line 33
-    const-string v3, ", textScaleX="
-
-    .line 34
-    .line 35
-    invoke-direct {v1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 36
     .line 37
-    .line 38
-    invoke-virtual {v2}, Landroid/graphics/Paint;->getTextScaleX()F
+    new-instance v13, Lmz0;
 
+    .line 38
     .line 39
+    const/16 v0, 0x17
+
     .line 40
     .line 41
-    move-result v3
+    invoke-direct {v13, v0}, Lmz0;-><init>(B)V
 
     .line 42
-    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
-
     .line 43
     .line 44
-    .line 45
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    new-instance v14, Lmz0;
 
+    .line 45
     .line 46
+    const/16 v0, 0x18
+
     .line 47
     .line 48
-    move-result-object v1
+    invoke-direct {v14, v0}, Lmz0;-><init>(B)V
 
     .line 49
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 50
     .line 51
+    const/4 v15, 0x0
+
     .line 52
-    new-instance v1, Ljava/lang/StringBuilder;
+    const/16 v16, 0x60
 
     .line 53
     .line 54
-    const-string v3, ", textSkewX="
+    invoke-static/range {v11 .. v16}, Lrn0;->m(Landroid/content/Context;Lcu0;Lgk0;Lgk0;Lc40;I)V
 
     .line 55
     .line 56
-    invoke-direct {v1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
     .line 57
-    .line 58
-    .line 59
-    invoke-virtual {v2}, Landroid/graphics/Paint;->getTextSkewX()F
+    return-object v10
 
+    .line 58
+    :pswitch_0
+    iget-object v1, v0, Lmi1;->b:Lcom/chess/assistant/MainActivity;
+
+    .line 59
     .line 60
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
     .line 61
     .line 62
-    move-result v3
-
     .line 63
-    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    move-result-wide v2
 
     .line 64
+    const-wide/32 v4, 0x5265c00
+
     .line 65
     .line 66
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
     .line 67
+    invoke-static {v2, v3, v4, v5}, Ljava/lang/Math;->floorDiv(JJ)J
+
     .line 68
     .line 69
-    move-result-object v1
-
     .line 70
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-wide v2
 
     .line 71
+    invoke-virtual {v1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+
     .line 72
     .line 73
-    new-instance v1, Ljava/lang/StringBuilder;
-
     .line 74
+    move-result-object v4
+
     .line 75
-    const-string v3, ", letterSpacing="
+    const-string v5, "challenges"
 
     .line 76
     .line 77
-    invoke-direct {v1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    const/4 v6, 0x0
 
     .line 78
+    invoke-virtual {v4, v5, v6}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+
     .line 79
     .line 80
-    invoke-virtual {v2}, Landroid/graphics/Paint;->getLetterSpacing()F
-
     .line 81
-    .line 82
-    .line 83
-    move-result v3
+    move-result-object v4
 
+    .line 82
+    const-string v5, "daily_done_day"
+
+    .line 83
     .line 84
-    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    const-wide/high16 v6, -0x8000000000000000L
 
     .line 85
     .line 86
-    .line 87
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-interface {v4, v5, v6, v7}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
 
+    .line 87
     .line 88
     .line 89
+    move-result-wide v4
+
     .line 90
-    move-result-object v1
+    cmp-long v2, v4, v2
 
     .line 91
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 92
+    if-eqz v2, :cond_0
+
     .line 93
     .line 94
-    new-instance v1, Ljava/lang/StringBuilder;
+    iget-object v0, v0, Lmi1;->a:Lcom/chess/assistant/MainActivity;
 
     .line 95
     .line 96
-    const-string v3, ", elegantTextHeight="
+    new-instance v2, Landroid/content/Intent;
 
     .line 97
     .line 98
-    invoke-direct {v1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v2, v1, v9}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
 
     .line 99
     .line 100
     .line 101
-    invoke-virtual {v2}, Landroid/graphics/Paint;->isElegantTextHeight()Z
+    const-string v1, "dailyChallenge"
 
     .line 102
     .line 103
+    invoke-virtual {v2, v8, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+
     .line 104
-    move-result v3
-
     .line 105
-    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
     .line 106
-    .line 107
-    .line 108
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 109
-    .line 110
-    .line 111
     move-result-object v1
 
+    .line 107
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 108
+    .line 109
+    .line 110
+    invoke-virtual {v0, v1}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
+
+    .line 111
     .line 112
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 113
+    :cond_0
+    return-object v10
+
     .line 114
+    :pswitch_1
+    iget-object v1, v0, Lmi1;->a:Lcom/chess/assistant/MainActivity;
+
     .line 115
-    new-instance v1, Ljava/lang/StringBuilder;
-
     .line 116
-    .line 117
-    const-string v3, ", textLocale="
+    invoke-static {v1}, Lbb2;->tt(Landroid/content/Context;)Z
 
+    .line 117
     .line 118
     .line 119
-    invoke-direct {v1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    move-result v8
 
     .line 120
+    if-eqz v8, :cond_1
+
     .line 121
     .line 122
-    invoke-virtual {v2}, Landroid/graphics/Paint;->getTextLocales()Landroid/os/LocaleList;
+    new-instance v2, Landroid/content/Intent;
 
     .line 123
     .line 124
-    .line 125
-    move-result-object v3
+    iget-object v0, v0, Lmi1;->b:Lcom/chess/assistant/MainActivity;
 
+    .line 125
     .line 126
-    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-direct {v2, v0, v6}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
 
     .line 127
     .line 128
     .line 129
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v1, v2}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
 
     .line 130
     .line 131
     .line 132
-    move-result-object v1
+    goto :goto_0
 
     .line 133
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    :cond_1
+    sget-object v0, Li41;->a:Li41;
 
     .line 134
     .line 135
+    new-instance v0, Lyg1;
+
     .line 136
-    new-instance v1, Ljava/lang/StringBuilder;
-
     .line 137
-    .line 138
-    const-string v3, ", typeface="
+    invoke-direct {v0, v4, v7}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
+    .line 138
     .line 139
     .line 140
-    invoke-direct {v1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    filled-new-array {v0}, [Lyg1;
 
     .line 141
     .line 142
     .line 143
-    invoke-virtual {v2}, Landroid/graphics/Paint;->getTypeface()Landroid/graphics/Typeface;
+    move-result-object v0
 
     .line 144
+    invoke-static {v1, v5, v0}, Li41;->a(Landroid/content/Context;Ljava/lang/String;[Lyg1;)V
+
     .line 145
     .line 146
-    move-result-object v3
-
     .line 147
-    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     .line 148
     .line 149
     .line 150
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result-object v0
 
     .line 151
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 152
     .line 153
-    move-result-object v1
-
     .line 154
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1, v0, v2, v7}, Lqj2;->e3(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 155
     .line 156
     .line 157
-    new-instance v1, Ljava/lang/StringBuilder;
+    :goto_0
+    return-object v10
 
     .line 158
+    :pswitch_2
+    iget-object v1, v0, Lmi1;->a:Lcom/chess/assistant/MainActivity;
+
     .line 159
-    const-string v3, ", variationSettings="
-
     .line 160
-    .line 161
-    invoke-direct {v1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    new-instance v2, Landroid/content/Intent;
 
+    .line 161
     .line 162
+    iget-object v0, v0, Lmi1;->b:Lcom/chess/assistant/MainActivity;
+
     .line 163
     .line 164
-    invoke-virtual {v2}, Landroid/graphics/Paint;->getFontVariationSettings()Ljava/lang/String;
+    invoke-direct {v2, v0, v9}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
 
     .line 165
     .line 166
     .line 167
-    move-result-object v2
+    const-string v0, "training"
 
     .line 168
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 169
+    invoke-virtual {v2, v8, v0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+
     .line 170
     .line 171
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
     .line 172
+    move-result-object v0
+
     .line 173
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 174
-    move-result-object v1
-
     .line 175
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 176
+    invoke-virtual {v1, v0}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
+
     .line 177
     .line 178
-    new-instance v1, Ljava/lang/StringBuilder;
-
     .line 179
+    return-object v10
+
     .line 180
-    const-string v2, ", textDir="
+    :pswitch_3
+    iget-object v1, v0, Lmi1;->a:Lcom/chess/assistant/MainActivity;
 
     .line 181
     .line 182
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-static {v1}, Lbb2;->tt(Landroid/content/Context;)Z
 
     .line 183
     .line 184
     .line 185
-    iget-object v2, p0, Lji1;->b:Landroid/text/TextDirectionHeuristic;
+    move-result v8
 
     .line 186
-    .line 187
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    if-eqz v8, :cond_2
 
+    .line 187
     .line 188
+    new-instance v2, Landroid/content/Intent;
+
     .line 189
     .line 190
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    iget-object v0, v0, Lmi1;->b:Lcom/chess/assistant/MainActivity;
 
     .line 191
     .line 192
+    invoke-direct {v2, v0, v6}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+
     .line 193
-    move-result-object v1
-
     .line 194
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 195
+    invoke-virtual {v1, v2}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
+
     .line 196
     .line 197
-    new-instance v1, Ljava/lang/StringBuilder;
-
     .line 198
+    goto :goto_1
+
     .line 199
-    const-string v2, ", breakStrategy="
+    :cond_2
+    sget-object v0, Li41;->a:Li41;
 
     .line 200
     .line 201
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    new-instance v0, Lyg1;
 
     .line 202
     .line 203
-    .line 204
-    iget v2, p0, Lji1;->c:I
+    invoke-direct {v0, v4, v7}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
+    .line 204
     .line 205
     .line 206
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    filled-new-array {v0}, [Lyg1;
 
     .line 207
     .line 208
     .line 209
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result-object v0
 
     .line 210
+    invoke-static {v1, v5, v0}, Li41;->a(Landroid/content/Context;Ljava/lang/String;[Lyg1;)V
+
     .line 211
     .line 212
-    move-result-object v1
-
     .line 213
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     .line 214
     .line 215
     .line 216
-    new-instance v1, Ljava/lang/StringBuilder;
+    move-result-object v0
 
     .line 217
-    .line 218
-    const-string v2, ", hyphenationFrequency="
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 218
     .line 219
     .line 220
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-static {v1, v0, v2, v7}, Lqj2;->e3(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 221
     .line 222
     .line 223
-    iget p0, p0, Lji1;->d:I
+    :goto_1
+    return-object v10
 
     .line 224
+    nop
+
     .line 225
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 226
-    .line 227
-    .line 228
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 229
-    .line 230
-    .line 231
-    move-result-object p0
-
-    .line 232
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 233
-    .line 234
-    .line 235
-    const-string p0, "}"
-
-    .line 236
-    .line 237
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 238
-    .line 239
-    .line 240
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 241
-    .line 242
-    .line 243
-    move-result-object p0
-
-    .line 244
-    return-object p0
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

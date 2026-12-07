@@ -1,35 +1,53 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.Iterator;
+import java.util.LinkedHashMap;
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ad0 {
-    public static final ad0 c;
-    public static final ad0 d;
-    public static final ad0 e;
-    public static final ad0 f;
-    public static final /* synthetic */ ad0[] g;
+public abstract class ad0 {
+    public static final LinkedHashMap a;
 
     static {
-        ad0 ad0Var = new ad0("UNKNOWN", 0);
-        c = ad0Var;
-        ad0 ad0Var2 = new ad0("SCORE", 1);
-        d = ad0Var2;
-        ad0 ad0Var3 = new ad0("WIN", 2);
-        e = ad0Var3;
-        ad0 ad0Var4 = new ad0("DRAW", 3);
-        f = ad0Var4;
-        ad0[] ad0VarArr = {ad0Var, ad0Var2, ad0Var3, ad0Var4};
-        g = ad0VarArr;
-        oy.ll(ad0VarArr);
+        int i;
+        int iMin;
+        sq0 sq0Var = new sq0(1, 18, 1);
+        int iG3 = x01.g3(vy.j1(sq0Var, 10));
+        if (iG3 < 16) {
+            iG3 = 16;
+        }
+        LinkedHashMap linkedHashMap = new LinkedHashMap(iG3);
+        Iterator it = sq0Var.iterator();
+        while (true) {
+            rq0 rq0Var = (rq0) it;
+            if (!rq0Var.e) {
+                a = linkedHashMap;
+                return;
+            }
+            Object next = rq0Var.next();
+            int iIntValue = ((Number) next).intValue();
+            List list = oj.a;
+            Integer numSs = oj.ss(oj.f(), iIntValue);
+            if (numSs != null) {
+                iMin = numSs.intValue();
+            } else {
+                int i2 = iIntValue - 1;
+                int[] iArr = gn2.d;
+                if (i2 <= 12) {
+                    i = iArr[v41.jj(i2, 1, 12) - 1];
+                } else {
+                    i = ((iIntValue - 13) * 40) + iArr[11];
+                }
+                iMin = Math.min(i, gn2.c[34]);
+            }
+            linkedHashMap.put(next, String.valueOf(gn2.h1(iMin)));
+        }
     }
 
-    public static ad0 valueOf(String str) {
-        return (ad0) Enum.valueOf(ad0.class, str);
-    }
-
-    public static ad0[] values() {
-        return (ad0[]) g.clone();
+    public static List a(String str, String str2, int i, String str3, String str4, boolean z, boolean z2, String str5) {
+        str.getClass();
+        str4.getClass();
+        return uy.h3(new yg1("target", "engine_setup"), new yg1("platform", str), new yg1("engine", e02.F(str2, 24)), new yg1("level", Integer.valueOf(i)), new yg1("elo", str3), new yg1("style", e02.F(str4, 40)), new yg1("auto", Boolean.valueOf(z)), new yg1("premium", Boolean.valueOf(z2)), new yg1("net", str5), new yg1("where", "engine"));
     }
 }

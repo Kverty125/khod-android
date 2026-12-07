@@ -21,7 +21,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.WeakHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class td {
     public final int a;
@@ -47,9 +47,9 @@ public abstract class td {
     public ArrayList uu;
     public final AccessibilityManager vv;
     public final pd ww = new pd(this);
-    public static final hf0 xx = w3.b;
+    public static final tf0 xx = w3.b;
     public static final LinearInterpolator yy = w3.a;
-    public static final hf0 zz = w3.d;
+    public static final tf0 zz = w3.d;
     public static final int[] a1 = {R.attr.snackbarStyle};
     public static final Handler a0 = new Handler(Looper.getMainLooper(), new ld());
 
@@ -57,17 +57,17 @@ public abstract class td {
         byte b = 0;
         this.mm = new md(this, b);
         if (snackbarContentLayout == null) {
-            e40.qq("Transient bottom bar must have non-null content");
+            m40.qq("Transient bottom bar must have non-null content");
             throw null;
         }
         if (snackbarContentLayout2 == null) {
-            e40.qq("Transient bottom bar must have non-null callback");
+            m40.qq("Transient bottom bar must have non-null callback");
             throw null;
         }
         this.g = viewGroup;
         this.jj = snackbarContentLayout2;
         this.h = context;
-        sh2.ii(context, sh2.e, "Theme.AppCompat");
+        jk2.ll(context, jk2.h, "Theme.AppCompat");
         LayoutInflater layoutInflaterFrom = LayoutInflater.from(context);
         TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(a1);
         int resourceId = typedArrayObtainStyledAttributes.getResourceId(0, -1);
@@ -77,7 +77,7 @@ public abstract class td {
         sdVar.setBaseTransientBottomBar(this);
         float actionTextColorAlpha = sdVar.getActionTextColorAlpha();
         if (actionTextColorAlpha != 1.0f) {
-            snackbarContentLayout.d.setTextColor(jq0.oo(jq0.a1(snackbarContentLayout.getContext(), iq0.c2(snackbarContentLayout, R.attr.colorSurface)), snackbarContentLayout.d.getCurrentTextColor(), actionTextColorAlpha));
+            snackbarContentLayout.d.setTextColor(qj2.a2(qj2.d2(snackbarContentLayout.getContext(), bb2.b2(snackbarContentLayout, R.attr.colorSurface)), snackbarContentLayout.d.getCurrentTextColor(), actionTextColorAlpha));
         }
         snackbarContentLayout.setMaxInlineActionWidth(sdVar.getMaxInlineActionWidth());
         sdVar.addView(snackbarContentLayout);
@@ -85,28 +85,28 @@ public abstract class td {
         sdVar.setImportantForAccessibility(1);
         sdVar.setFitsSystemWindows(true);
         nd ndVar = new nd(this);
-        WeakHashMap weakHashMap = qc2.a;
-        ic2.ii(sdVar, ndVar);
-        qc2.oo(sdVar, new od(this, b));
+        WeakHashMap weakHashMap = le2.a;
+        de2.ii(sdVar, ndVar);
+        le2.oo(sdVar, new od(this, b));
         this.vv = (AccessibilityManager) context.getSystemService("accessibility");
-        this.c = iq0.c1(context, R.attr.motionDurationLong2, 250);
-        this.a = iq0.c1(context, R.attr.motionDurationLong2, 150);
-        this.b = iq0.c1(context, R.attr.motionDurationMedium1, 75);
-        this.d = hl2.b2(context, yy);
-        this.f = hl2.b2(context, zz);
-        this.e = hl2.b2(context, xx);
+        this.c = bb2.b1(context, R.attr.motionDurationLong2, 250);
+        this.a = bb2.b1(context, R.attr.motionDurationLong2, 150);
+        this.b = bb2.b1(context, R.attr.motionDurationMedium1, 75);
+        this.d = xq0.c0(context, yy);
+        this.f = xq0.c0(context, zz);
+        this.e = xq0.c0(context, xx);
     }
 
     public final void a(int i) {
-        c22 c22VarMm = c22.mm();
+        a42 a42VarMm = a42.mm();
         pd pdVar = this.ww;
-        synchronized (c22VarMm.c) {
-            if (c22VarMm.pp(pdVar)) {
-                c22VarMm.d((iw1) c22VarMm.e, i);
+        synchronized (a42VarMm.c) {
+            if (a42VarMm.pp(pdVar)) {
+                a42VarMm.d((zx1) a42VarMm.e, i);
             } else {
-                iw1 iw1Var = (iw1) c22VarMm.f;
-                if (iw1Var != null && iw1Var.a.get() == pdVar) {
-                    c22VarMm.d((iw1) c22VarMm.f, i);
+                zx1 zx1Var = (zx1) a42VarMm.f;
+                if (zx1Var != null && zx1Var.a.get() == pdVar) {
+                    a42VarMm.d((zx1) a42VarMm.f, i);
                 }
             }
         }
@@ -122,13 +122,13 @@ public abstract class td {
 
     public final boolean c() {
         boolean z;
-        c22 c22VarMm = c22.mm();
+        a42 a42VarMm = a42.mm();
         pd pdVar = this.ww;
-        synchronized (c22VarMm.c) {
+        synchronized (a42VarMm.c) {
             z = true;
-            if (!c22VarMm.pp(pdVar)) {
-                iw1 iw1Var = (iw1) c22VarMm.f;
-                if (!(iw1Var != null && iw1Var.a.get() == pdVar)) {
+            if (!a42VarMm.pp(pdVar)) {
+                zx1 zx1Var = (zx1) a42VarMm.f;
+                if (!(zx1Var != null && zx1Var.a.get() == pdVar)) {
                     z = false;
                 }
             }
@@ -137,20 +137,20 @@ public abstract class td {
     }
 
     public final void d(int i) {
-        c22 c22VarMm = c22.mm();
+        a42 a42VarMm = a42.mm();
         pd pdVar = this.ww;
-        synchronized (c22VarMm.c) {
-            if (c22VarMm.pp(pdVar)) {
-                c22VarMm.e = null;
-                if (((iw1) c22VarMm.f) != null) {
-                    c22VarMm.a0();
+        synchronized (a42VarMm.c) {
+            if (a42VarMm.pp(pdVar)) {
+                a42VarMm.e = null;
+                if (((zx1) a42VarMm.f) != null) {
+                    a42VarMm.a0();
                 }
             }
         }
         ArrayList arrayList = this.uu;
         if (arrayList != null) {
             for (int size = arrayList.size() - 1; size >= 0; size--) {
-                ((fw1) this.uu.get(size)).a(this);
+                ((wx1) this.uu.get(size)).a(this);
             }
         }
         ViewParent parent = this.ii.getParent();
@@ -160,17 +160,17 @@ public abstract class td {
     }
 
     public final void e() {
-        c22 c22VarMm = c22.mm();
+        a42 a42VarMm = a42.mm();
         pd pdVar = this.ww;
-        synchronized (c22VarMm.c) {
-            if (c22VarMm.pp(pdVar)) {
-                c22VarMm.zz((iw1) c22VarMm.e);
+        synchronized (a42VarMm.c) {
+            if (a42VarMm.pp(pdVar)) {
+                a42VarMm.zz((zx1) a42VarMm.e);
             }
         }
         ArrayList arrayList = this.uu;
         if (arrayList != null) {
             for (int size = arrayList.size() - 1; size >= 0; size--) {
-                ((fw1) this.uu.get(size)).c(this);
+                ((wx1) this.uu.get(size)).c(this);
             }
         }
     }
@@ -219,7 +219,7 @@ public abstract class td {
             return;
         }
         ViewGroup.LayoutParams layoutParams2 = sdVar.getLayoutParams();
-        if ((layoutParams2 instanceof x10) && (((x10) layoutParams2).a instanceof SwipeDismissBehavior) && b() == null) {
+        if ((layoutParams2 instanceof f20) && (((f20) layoutParams2).a instanceof SwipeDismissBehavior) && b() == null) {
             md mdVar = this.mm;
             sdVar.removeCallbacks(mdVar);
             sdVar.post(mdVar);

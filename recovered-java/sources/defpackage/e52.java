@@ -1,43 +1,32 @@
 package defpackage;
 
-import android.speech.tts.UtteranceProgressListener;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class e52 extends UtteranceProgressListener {
-    public final /* synthetic */ f52 a;
+public final class e52 {
+    public static final e52 c;
+    public static final e52 d;
+    public static final e52 e;
+    public static final /* synthetic */ e52[] f;
 
-    public e52(f52 f52Var) {
-        this.a = f52Var;
+    static {
+        e52 e52Var = new e52("UNLIMITED", 0);
+        c = e52Var;
+        e52 e52Var2 = new e52("USE", 1);
+        d = e52Var2;
+        e52 e52Var3 = new e52("BLOCKED", 2);
+        e = e52Var3;
+        e52[] e52VarArr = {e52Var, e52Var2, e52Var3};
+        f = e52VarArr;
+        r40.qq(e52VarArr);
     }
 
-    @Override // android.speech.tts.UtteranceProgressListener
-    public final void onDone(String str) {
-        f52 f52Var = this.a;
-        f52Var.d.post(new d52(str, f52Var));
+    public static e52 valueOf(String str) {
+        return (e52) Enum.valueOf(e52.class, str);
     }
 
-    @Override // android.speech.tts.UtteranceProgressListener
-    public final void onError(String str) {
-        f52 f52Var = this.a;
-        f52Var.d.post(new c52(f52Var, (byte) 0));
-    }
-
-    @Override // android.speech.tts.UtteranceProgressListener
-    public final void onStart(String str) {
-        f52 f52Var = this.a;
-        f52Var.d.post(new c52(f52Var, (byte) 1));
-    }
-
-    @Override // android.speech.tts.UtteranceProgressListener
-    public final void onStop(String str, boolean z) {
-        f52 f52Var = this.a;
-        f52Var.d.post(new d52(f52Var, str));
-    }
-
-    @Override // android.speech.tts.UtteranceProgressListener
-    public final void onError(String str, int i) {
-        f52 f52Var = this.a;
-        f52Var.d.post(new c52(f52Var, (byte) 2));
+    public static e52[] values() {
+        return (e52[]) f.clone();
     }
 }

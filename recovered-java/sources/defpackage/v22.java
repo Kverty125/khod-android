@@ -1,34 +1,40 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import android.app.AlertDialog;
+import android.app.Dialog;
+import android.content.DialogInterface;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class v22 {
-    public final int a;
-    public final int b;
-    public final int c;
+public class v22 extends r60 {
+    public AlertDialog i1;
+    public DialogInterface.OnCancelListener i2;
+    public AlertDialog i3;
 
-    public v22(int i, int i2, int i3) {
-        this.a = i;
-        this.b = i2;
-        this.c = i3;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // defpackage.r60, android.content.DialogInterface.OnCancelListener
+    public final void onCancel(DialogInterface dialogInterface) {
+        DialogInterface.OnCancelListener onCancelListener = this.i2;
+        if (onCancelListener != null) {
+            onCancelListener.onCancel(dialogInterface);
         }
-        if (!(obj instanceof v22)) {
-            return false;
+    }
+
+    @Override // defpackage.r60
+    public final Dialog zz() {
+        AlertDialog alertDialog = this.i1;
+        if (alertDialog != null) {
+            return alertDialog;
         }
-        v22 v22Var = (v22) obj;
-        return this.a == v22Var.a && this.b == v22Var.b && this.c == v22Var.c;
-    }
-
-    public final int hashCode() {
-        return Integer.hashCode(this.c) + in0.d(this.b, Integer.hashCode(this.a) * 31, 31);
-    }
-
-    public final String toString() {
-        return in0.pp(in0.rr("Visit(sec=", this.a, ", taps=", this.b, ", misses="), this.c, ")");
+        this.g0 = false;
+        AlertDialog alertDialog2 = this.i3;
+        if (alertDialog2 != null) {
+            return alertDialog2;
+        }
+        wi0 wi0Var = this.uu;
+        l4 l4Var = wi0Var == null ? null : wi0Var.ss;
+        ho1.g(l4Var);
+        AlertDialog alertDialogCreate = new AlertDialog.Builder(l4Var).create();
+        this.i3 = alertDialogCreate;
+        return alertDialogCreate;
     }
 }

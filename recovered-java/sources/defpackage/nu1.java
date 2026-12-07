@@ -1,37 +1,18 @@
 package defpackage;
 
-import java.time.LocalDate;
-import java.time.ZoneOffset;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class nu1 implements uj0 {
-    public final /* synthetic */ byte c;
+public final class nu1 {
+    public final int a;
+    public final int b;
+    public final List c;
 
-    public /* synthetic */ nu1(byte b) {
-        this.c = b;
-    }
-
-    @Override // defpackage.uj0
-    public final Object a() {
-        byte b = this.c;
-        da2 da2Var = da2.a;
-        switch (b) {
-            case 0:
-            case 1:
-                return da2Var;
-            case 2:
-                return Double.valueOf(0.5d);
-            case 3:
-                return Long.valueOf(System.currentTimeMillis());
-            case 4:
-                return da2Var;
-            case 5:
-                return w72.nn();
-            default:
-                String string = LocalDate.now(ZoneOffset.UTC).toString();
-                string.getClass();
-                return string;
-        }
+    public nu1(String str, int i, int i2, List list) {
+        str.getClass();
+        this.a = i;
+        this.b = i2;
+        this.c = list;
     }
 }

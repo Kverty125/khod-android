@@ -1,35 +1,53 @@
 package defpackage;
 
-import android.view.WindowInsets;
+import android.view.View;
+import java.lang.ref.WeakReference;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class xe2 {
-    public static int a(int i) {
-        int iStatusBars;
-        int i2 = 0;
-        for (int i3 = 1; i3 <= 512; i3 <<= 1) {
-            if ((i & i3) != 0) {
-                if (i3 == 1) {
-                    iStatusBars = WindowInsets.Type.statusBars();
-                } else if (i3 == 2) {
-                    iStatusBars = WindowInsets.Type.navigationBars();
-                } else if (i3 == 4) {
-                    iStatusBars = WindowInsets.Type.captionBar();
-                } else if (i3 == 8) {
-                    iStatusBars = WindowInsets.Type.ime();
-                } else if (i3 == 16) {
-                    iStatusBars = WindowInsets.Type.systemGestures();
-                } else if (i3 == 32) {
-                    iStatusBars = WindowInsets.Type.mandatorySystemGestures();
-                } else if (i3 == 64) {
-                    iStatusBars = WindowInsets.Type.tappableElement();
-                } else if (i3 == 128) {
-                    iStatusBars = WindowInsets.Type.displayCutout();
-                }
-                i2 |= iStatusBars;
+public final class xe2 {
+    public final WeakReference a;
+
+    public xe2(View view) {
+        this.a = new WeakReference(view);
+    }
+
+    public final void a(float f) {
+        View view = (View) this.a.get();
+        if (view != null) {
+            view.animate().alpha(f);
+        }
+    }
+
+    public final void b() {
+        View view = (View) this.a.get();
+        if (view != null) {
+            view.animate().cancel();
+        }
+    }
+
+    public final void c(long j) {
+        View view = (View) this.a.get();
+        if (view != null) {
+            view.animate().setDuration(j);
+        }
+    }
+
+    public final void d(af2 af2Var) {
+        View view = (View) this.a.get();
+        if (view != null) {
+            if (af2Var != null) {
+                view.animate().setListener(new so(af2Var, view));
+            } else {
+                view.animate().setListener(null);
             }
         }
-        return i2;
+    }
+
+    public final void e(float f) {
+        View view = (View) this.a.get();
+        if (view != null) {
+            view.animate().translationY(f);
+        }
     }
 }

@@ -4,7 +4,7 @@ import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class o0 {
     public final String a;
@@ -27,43 +27,43 @@ public final class o0 {
         this.f = i;
         this.g = j;
         this.h = list;
-        qo1 qo1Var = wx.a;
-        if (!qo1Var.e(str) || !qo1Var.e(str2)) {
-            e40.qq("Failed requirement.");
+        gq1 gq1Var = ey.a;
+        if (!gq1Var.e(str) || !gq1Var.e(str2)) {
+            m40.qq("Failed requirement.");
             throw null;
         }
-        if (!ow1.yy("[0-9a-f]{64}", str3)) {
-            e40.qq("Failed requirement.");
+        if (!fy1.ww("[0-9a-f]{64}", str3)) {
+            m40.qq("Failed requirement.");
             throw null;
         }
-        if (str4 != null && !qo1Var.e(str4)) {
-            e40.qq("Failed requirement.");
+        if (str4 != null && !gq1Var.e(str4)) {
+            m40.qq("Failed requirement.");
             throw null;
         }
-        int length = my1.M(str5).toString().length();
+        int length = e02.K(str5).toString().length();
         if (1 <= length && length < 41) {
             for (int i2 = 0; i2 < str5.length(); i2++) {
                 if (!Character.isISOControl(str5.charAt(i2))) {
                 }
             }
             if (1 > i || i >= 1000001) {
-                e40.qq("Failed requirement.");
+                m40.qq("Failed requirement.");
                 throw null;
             }
             if (list.size() <= 200) {
-                ArrayList arrayList = new ArrayList(py.no(list, 10));
+                ArrayList arrayList = new ArrayList(vy.j1(list, 10));
                 Iterator it = list.iterator();
                 while (it.hasNext()) {
-                    arrayList.add(((rq0) it.next()).a);
+                    arrayList.add(((gr0) it.next()).a);
                 }
-                if (ny.U(arrayList).size() == this.h.size()) {
+                if (ty.O(arrayList).size() == this.h.size()) {
                     return;
                 }
             }
-            e40.qq("Failed requirement.");
+            m40.qq("Failed requirement.");
             throw null;
         }
-        e40.qq("Bad name");
+        m40.qq("Bad name");
         throw null;
     }
 
@@ -75,18 +75,18 @@ public final class o0 {
             return false;
         }
         o0 o0Var = (o0) obj;
-        return this.a.equals(o0Var.a) && this.b.equals(o0Var.b) && jq0.b(this.c, o0Var.c) && jq0.b(this.d, o0Var.d) && jq0.b(this.e, o0Var.e) && this.f == o0Var.f && this.g == o0Var.g && this.h.equals(o0Var.h);
+        return this.a.equals(o0Var.a) && this.b.equals(o0Var.b) && yq0.a(this.c, o0Var.c) && yq0.a(this.d, o0Var.d) && yq0.a(this.e, o0Var.e) && this.f == o0Var.f && this.g == o0Var.g && this.h.equals(o0Var.h);
     }
 
     public final int hashCode() {
-        int iF = in0.f(in0.f(this.a.hashCode() * 31, 31, this.b), 31, this.c);
+        int iF = uj0.f(uj0.f(this.a.hashCode() * 31, 31, this.b), 31, this.c);
         String str = this.d;
-        return this.h.hashCode() + in0.h(this.g, in0.d(this.f, in0.f((iF + (str == null ? 0 : str.hashCode())) * 31, 31, this.e), 31), 31);
+        return this.h.hashCode() + uj0.h(this.g, uj0.d(this.f, uj0.f((iF + (str == null ? 0 : str.hashCode())) * 31, 31, this.e), 31), 31);
     }
 
     public final String toString() {
-        StringBuilder sbSs = in0.ss("ActivityResult(resultId=", this.a, ", activityId=", this.b, ", activityHash=");
-        in0.vv(sbSs, this.c, ", studentId=", this.d, ", studentName=");
+        StringBuilder sbSs = uj0.ss("ActivityResult(resultId=", this.a, ", activityId=", this.b, ", activityHash=");
+        uj0.vv(sbSs, this.c, ", studentId=", this.d, ", studentName=");
         sbSs.append(this.e);
         sbSs.append(", seq=");
         sbSs.append(this.f);

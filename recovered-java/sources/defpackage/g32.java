@@ -1,32 +1,162 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import android.view.View;
+import android.view.ViewParent;
+import com.google.android.material.behavior.SwipeDismissBehavior;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class g32 {
-    public static final g32 c;
-    public static final g32 d;
-    public static final g32 e;
-    public static final /* synthetic */ g32[] f;
+public final class g32 extends yz1 {
+    public int ii;
+    public int jj = -1;
+    public final /* synthetic */ SwipeDismissBehavior kk;
 
-    static {
-        g32 g32Var = new g32("UNLIMITED", 0);
-        c = g32Var;
-        g32 g32Var2 = new g32("USE", 1);
-        d = g32Var2;
-        g32 g32Var3 = new g32("BLOCKED", 2);
-        e = g32Var3;
-        g32[] g32VarArr = {g32Var, g32Var2, g32Var3};
-        f = g32VarArr;
-        oy.ll(g32VarArr);
+    public g32(SwipeDismissBehavior swipeDismissBehavior) {
+        this.kk = swipeDismissBehavior;
     }
 
-    public static g32 valueOf(String str) {
-        return (g32) Enum.valueOf(g32.class, str);
+    @Override // defpackage.yz1
+    public final int a2(View view) {
+        return view.getWidth();
     }
 
-    public static g32[] values() {
-        return (g32[]) f.clone();
+    @Override // defpackage.yz1
+    public final void e1(View view, int i) {
+        this.jj = i;
+        this.ii = view.getLeft();
+        ViewParent parent = view.getParent();
+        if (parent != null) {
+            SwipeDismissBehavior swipeDismissBehavior = this.kk;
+            swipeDismissBehavior.d = true;
+            parent.requestDisallowInterceptTouchEvent(true);
+            swipeDismissBehavior.d = false;
+        }
+    }
+
+    @Override // defpackage.yz1
+    public final void e2(int i) {
+        nd ndVar = this.kk.b;
+        if (ndVar != null) {
+            pd pdVar = ndVar.c.ww;
+            if (i == 0) {
+                a42.mm().yy(pdVar);
+            } else if (i == 1 || i == 2) {
+                a42.mm().vv(pdVar);
+            }
+        }
+    }
+
+    @Override // defpackage.yz1
+    public final void e3(View view, int i, int i2) {
+        float width = view.getWidth();
+        SwipeDismissBehavior swipeDismissBehavior = this.kk;
+        float f = width * swipeDismissBehavior.f;
+        float width2 = view.getWidth() * swipeDismissBehavior.g;
+        float fAbs = Math.abs(i - this.ii);
+        if (fAbs <= f) {
+            view.setAlpha(1.0f);
+        } else if (fAbs >= width2) {
+            view.setAlpha(0.0f);
+        } else {
+            view.setAlpha(Math.min(Math.max(0.0f, 1.0f - ((fAbs - f) / (width2 - f))), 1.0f));
+        }
+    }
+
+    /* JADX WARN: Code duplicated, block: B:26:0x004f  */
+    /* JADX WARN: Code duplicated, block: B:28:0x0053  */
+    /* JADX WARN: Code duplicated, block: B:30:0x005b  */
+    /* JADX WARN: Code duplicated, block: B:31:0x005d  */
+    /* JADX WARN: Code duplicated, block: B:33:0x0063  */
+    @Override // defpackage.yz1
+    public final void f0(View view, float f, float f2) {
+        int i;
+        int left;
+        int i2;
+        nd ndVar;
+        this.jj = -1;
+        int width = view.getWidth();
+        boolean z = false;
+        SwipeDismissBehavior swipeDismissBehavior = this.kk;
+        if (f != 0.0f) {
+            boolean z2 = view.getLayoutDirection() == 1;
+            byte b = swipeDismissBehavior.e;
+            if (b == 2 || (b != 0 ? !(b != 1 || (!z2 ? f < 0.0f : f > 0.0f)) : !(!z2 ? f > 0.0f : f < 0.0f))) {
+                if (f >= 0.0f) {
+                    left = view.getLeft();
+                    i2 = this.ii;
+                    if (left >= i2) {
+                        i = i2 + width;
+                    } else {
+                        i = this.ii - width;
+                    }
+                } else {
+                    i = this.ii - width;
+                }
+                z = true;
+            } else {
+                i = this.ii;
+            }
+        } else {
+            if (Math.abs(view.getLeft() - this.ii) >= Math.round(view.getWidth() * 0.5f)) {
+                if (f >= 0.0f) {
+                    left = view.getLeft();
+                    i2 = this.ii;
+                    if (left >= i2) {
+                        i = i2 + width;
+                    } else {
+                        i = this.ii - width;
+                    }
+                } else {
+                    i = this.ii - width;
+                }
+                z = true;
+            } else {
+                i = this.ii;
+            }
+        }
+        if (swipeDismissBehavior.a.nn(i, view.getTop())) {
+            view.postOnAnimation(new lv1(swipeDismissBehavior, view, z));
+        } else {
+            if (!z || (ndVar = swipeDismissBehavior.b) == null) {
+                return;
+            }
+            ndVar.a(view);
+        }
+    }
+
+    @Override // defpackage.yz1
+    public final int h(View view, int i) {
+        int width;
+        int width2;
+        boolean z = view.getLayoutDirection() == 1;
+        byte b = this.kk.e;
+        if (b == 0) {
+            width = this.ii;
+            if (z) {
+                width -= view.getWidth();
+                width2 = this.ii;
+            } else {
+                width2 = view.getWidth() + width;
+            }
+        } else {
+            int i2 = this.ii;
+            if (b != 1) {
+                width = i2 - view.getWidth();
+                width2 = this.ii + view.getWidth();
+            } else if (z) {
+                width2 = view.getWidth() + i2;
+                width = i2;
+            } else {
+                width = i2 - view.getWidth();
+                width2 = this.ii;
+            }
+        }
+        return Math.min(Math.max(width, i), width2);
+    }
+
+    @Override // defpackage.yz1
+    public final boolean in(View view, int i) {
+        int i2 = this.jj;
+        return (i2 == -1 || i2 == i) && this.kk.vv(view);
     }
 }

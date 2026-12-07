@@ -1,19 +1,19 @@
 .class public final Lm1;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
-.implements Lb20;
+.implements Lj20;
 
 
 # instance fields
-.field public final a:Lb20;
+.field public final a:Lj20;
 
 .field public final b:F
 
 
 # direct methods
-.method public constructor <init>(FLb20;)V
+.method public constructor <init>(FLj20;)V
     .locals 1
 
     .line 1
@@ -35,7 +35,7 @@
 
     .line 9
     .line 10
-    iget-object p2, p2, Lm1;->a:Lb20;
+    iget-object p2, p2, Lm1;->a:Lj20;
 
     .line 11
     .line 12
@@ -57,7 +57,7 @@
 
     .line 19
     :cond_0
-    iput-object p2, p0, Lm1;->a:Lb20;
+    iput-object p2, p0, Lm1;->a:Lj20;
 
     .line 20
     .line 21
@@ -74,11 +74,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lm1;->a:Lb20;
+    iget-object v0, p0, Lm1;->a:Lj20;
 
     .line 2
     .line 3
-    invoke-interface {v0, p1}, Lb20;->a(Landroid/graphics/RectF;)F
+    invoke-interface {v0, p1}, Lj20;->a(Landroid/graphics/RectF;)F
 
     .line 4
     .line 5
@@ -141,11 +141,11 @@
 
     .line 12
     .line 13
-    iget-object v1, p0, Lm1;->a:Lb20;
+    iget-object v1, p0, Lm1;->a:Lj20;
 
     .line 14
     .line 15
-    iget-object v3, p1, Lm1;->a:Lb20;
+    iget-object v3, p1, Lm1;->a:Lj20;
 
     .line 16
     .line 17
@@ -200,7 +200,7 @@
     move-result-object v0
 
     .line 7
-    iget-object p0, p0, Lm1;->a:Lb20;
+    iget-object p0, p0, Lm1;->a:Lj20;
 
     .line 8
     .line 9

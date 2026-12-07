@@ -1,36 +1,32 @@
 package defpackage;
 
-import android.content.Context;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class e51 implements uj0 {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ f51 d;
+public final class e51 {
+    public final String a;
+    public final double b;
 
-    public /* synthetic */ e51(f51 f51Var, byte b) {
-        this.c = b;
-        this.d = f51Var;
+    public e51(double d, String str) {
+        this.a = str;
+        this.b = d;
     }
 
-    @Override // defpackage.uj0
-    public final Object a() {
-        byte b = this.c;
-        f51 f51Var = this.d;
-        switch (b) {
-            case 0:
-                Context context = f51Var.a;
-                context.getClass();
-                yf yfVar = new yf(context, (byte) 4);
-                i2 i2Var = new i2((byte) 24);
-                qf2 qf2Var = new qf2();
-                qf2Var.c = yfVar;
-                qf2Var.d = i2Var;
-                return new h32(qf2Var, new e51(f51Var, (byte) 2));
-            case 1:
-                return new gq1(new yf(f51Var.a.getSharedPreferences("free_taste", 0)));
-            default:
-                return Boolean.valueOf(f51Var.c());
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (!(obj instanceof e51)) {
+            return false;
+        }
+        e51 e51Var = (e51) obj;
+        return this.a.equals(e51Var.a) && Double.compare(this.b, e51Var.b) == 0;
+    }
+
+    public final int hashCode() {
+        return Double.hashCode(this.b) + (this.a.hashCode() * 31);
+    }
+
+    public final String toString() {
+        return "MoveShare(uci=" + this.a + ", percent=" + this.b + ")";
     }
 }

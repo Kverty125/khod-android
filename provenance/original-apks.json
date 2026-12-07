@@ -1,31 +1,38 @@
 {
   "package": "com.chess.assistant",
-  "version": "2.2.7",
+  "version": "2.2.13",
+  "versionCode": 87,
+  "previous_version": "2.2.7",
   "apks": [
     {
       "file": "base.apk",
-      "size": 7970677,
-      "sha256": "cce3eb6f01e2e547a3b9107bc3bea3dc53f907001b296793ca2dde5ce53efae9"
+      "sha256": "4db10fe671f268456ca27d185fd432df21c8c8143b722f065cf37974665e888a",
+      "bytes": 8056764,
+      "unchanged_from_2.2.7": false
     },
     {
       "file": "split_config.arm64_v8a.apk",
-      "size": 10777924,
-      "sha256": "39c24541574a09b498b3fce7148e30f59dabd871131b05ca447d575443f3cbdc"
+      "sha256": "66f149c6273aa623ff5dec49139536ff2b568488941543d683bf9f0ffffab688",
+      "bytes": 10777924,
+      "unchanged_from_2.2.7": false
     },
     {
       "file": "split_config.en.apk",
-      "size": 37074,
-      "sha256": "898b3f8cb7cd169695259709ba140010b2e172230d90d38c3047b046753c5584"
+      "sha256": "21dacf6d4867b6948217dea1cac7fcec5918bc6d904f42e4df843253fd95445a",
+      "bytes": 37074,
+      "unchanged_from_2.2.7": false
     },
     {
       "file": "split_config.ru.apk",
-      "size": 454866,
-      "sha256": "cdcabb47d6f2ac397e4425e0f81390870c2446656b816e5ebaa11d37dc37ed87"
+      "sha256": "b78e8302c047764f012d35f2f839e0a4175ecaf28987cbb4c40c1ed07c733ee1",
+      "bytes": 458962,
+      "unchanged_from_2.2.7": false
     },
     {
       "file": "split_config.xxhdpi.apk",
-      "size": 48954,
-      "sha256": "731b0c621e733df380864f1b46377d0838e9632dc59bbf98831601a1623645e1"
+      "sha256": "c755762b8e4e4b23b3dfff4296f7e2a4f1ec1b65a59976f868528d66f7fe5f18",
+      "bytes": 48954,
+      "unchanged_from_2.2.7": false
     }
   ]
 }

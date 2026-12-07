@@ -1,25 +1,21 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class mh {
-    public final double a;
-    public final double b;
-    public final double c;
-    public final double d;
-    public final String e;
-    public final double f;
-    public final double g;
-    public final double h;
+    public final float a;
+    public final float b;
+    public final float c;
+    public final float d;
+    public final float e;
+    public final oh f;
 
-    public mh(double d, double d2, double d3, double d4, String str, double d5, double d6, double d7) {
-        this.a = d;
-        this.b = d2;
-        this.c = d3;
-        this.d = d4;
-        this.e = str;
-        this.f = d5;
-        this.g = d6;
-        this.h = d7;
+    public mh(float f, float f2, float f3, float f4, float f5, oh ohVar) {
+        this.a = f;
+        this.b = f2;
+        this.c = f3;
+        this.d = f4;
+        this.e = f5;
+        this.f = ohVar;
     }
 }

@@ -1,19 +1,18 @@
 package defpackage;
 
-import java.util.ArrayList;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class j82 {
-    public final String a;
-    public final int b;
-    public final ArrayList c;
+public final class j82 implements l82 {
+    public final long a;
+    public final boolean b;
+    public final boolean c;
+    public final boolean d;
 
-    public j82(int i, String str, ArrayList arrayList) {
-        str.getClass();
-        this.a = str;
-        this.b = i;
-        this.c = arrayList;
+    public j82(long j, boolean z, boolean z2, boolean z3) {
+        this.a = j;
+        this.b = z;
+        this.c = z2;
+        this.d = z3;
     }
 
     public final boolean equals(Object obj) {
@@ -24,14 +23,14 @@ public final class j82 {
             return false;
         }
         j82 j82Var = (j82) obj;
-        return jq0.b(this.a, j82Var.a) && this.b == j82Var.b && this.c.equals(j82Var.c);
+        return this.a == j82Var.a && this.b == j82Var.b && this.c == j82Var.c && this.d == j82Var.d;
     }
 
     public final int hashCode() {
-        return this.c.hashCode() + in0.d(this.b, this.a.hashCode() * 31, 31);
+        return Boolean.hashCode(this.d) + fy1.e(fy1.e(Long.hashCode(this.a) * 31, 31, this.b), 31, this.c);
     }
 
     public final String toString() {
-        return "Transposition(key=" + this.a + ", ply=" + this.b + ", orders=" + this.c + ")";
+        return "Message(seq=" + this.a + ", mine=" + this.b + ", first=" + this.c + ", last=" + this.d + ")";
     }
 }

@@ -1,24 +1,24 @@
-.class public abstract Lr00;
-.super Landroid/content/BroadcastReceiver;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final Lr00;
+.super Lyq0;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# static fields
-.field public static final synthetic a:I
+# instance fields
+.field public final f:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(I)V
+    .locals 0
 
     .line 1
-    const-string v0, "ConstraintProxy"
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-static {v0}, Lix0;->d(Ljava/lang/String;)Ljava/lang/String;
-
     .line 4
+    iput p1, p0, Lr00;->f:I
+
     .line 5
     .line 6
     return-void
@@ -26,58 +26,101 @@
 
 
 # virtual methods
-.method public final onReceive(Landroid/content/Context;Landroid/content/Intent;)V
-    .locals 0
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 3
 
     .line 1
-    invoke-static {}, Lix0;->c()Lix0;
+    const/4 v0, 0x1
 
     .line 2
+    if-ne p0, p1, :cond_0
+
     .line 3
     .line 4
-    move-result-object p0
+    return v0
 
     .line 5
-    invoke-static {p2}, Ljava/util/Objects;->toString(Ljava/lang/Object;)Ljava/lang/String;
+    :cond_0
+    instance-of v1, p1, Lr00;
 
     .line 6
     .line 7
+    const/4 v2, 0x0
+
     .line 8
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    if-nez v1, :cond_1
 
     .line 9
     .line 10
+    return v2
+
     .line 11
-    sget-object p0, Lez;->h:Ljava/lang/String;
+    :cond_1
+    check-cast p1, Lr00;
 
     .line 12
     .line 13
-    new-instance p0, Landroid/content/Intent;
+    iget p0, p0, Lr00;->f:I
 
     .line 14
     .line 15
-    const-class p2, Landroidx/work/impl/background/systemalarm/SystemAlarmService;
+    iget p1, p1, Lr00;->f:I
 
     .line 16
     .line 17
-    invoke-direct {p0, p1, p2}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+    if-eq p0, p1, :cond_2
 
     .line 18
     .line 19
+    return v2
+
     .line 20
-    const-string p2, "ACTION_CONSTRAINTS_CHANGED"
+    :cond_2
+    return v0
+.end method
 
-    .line 21
-    .line 22
-    invoke-virtual {p0, p2}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
+.method public final hashCode()I
+    .locals 0
 
-    .line 23
-    .line 24
-    .line 25
-    invoke-virtual {p1, p0}, Landroid/content/Context;->startService(Landroid/content/Intent;)Landroid/content/ComponentName;
+    .line 1
+    iget p0, p0, Lr00;->f:I
 
-    .line 26
-    .line 27
-    .line 28
-    return-void
+    .line 2
+    .line 3
+    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    const-string v0, "ScoreLoss(centipawns="
+
+    .line 2
+    .line 3
+    const-string v1, ")"
+
+    .line 4
+    .line 5
+    iget p0, p0, Lr00;->f:I
+
+    .line 6
+    .line 7
+    invoke-static {p0, v0, v1}, Lfy1;->kk(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p0
+
+    .line 11
+    return-object p0
 .end method

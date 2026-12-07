@@ -1,42 +1,61 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
-/* JADX INFO: loaded from: classes.dex */
-public final class mk2 implements rk2 {
-    public static final Object e = new Object();
-    public volatile rk2 c;
-    public volatile Object d;
+import android.os.Bundle;
+import android.os.Parcel;
+import android.os.RemoteException;
+import java.util.Objects;
 
-    public static rk2 a(rk2 rk2Var) {
-        if (rk2Var instanceof mk2) {
-            return rk2Var;
-        }
-        mk2 mk2Var = new mk2();
-        mk2Var.d = e;
-        mk2Var.c = rk2Var;
-        return mk2Var;
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: loaded from: classes.dex */
+public final class mk2 extends ok2 {
+    public final /* synthetic */ al2 e;
+    public final /* synthetic */ long f;
+    public final /* synthetic */ z42 g;
+    public final /* synthetic */ pk2 h;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public mk2(pk2 pk2Var, z42 z42Var, al2 al2Var, long j, z42 z42Var2) {
+        super(pk2Var, z42Var);
+        this.e = al2Var;
+        this.f = j;
+        this.g = z42Var2;
+        Objects.requireNonNull(pk2Var);
+        this.h = pk2Var;
     }
 
-    @Override // defpackage.rk2
-    public final Object ii() {
-        Object objIi;
-        Object obj = this.d;
-        Object obj2 = e;
-        if (obj != obj2) {
-            return obj;
+    @Override // defpackage.cl2
+    public final void b() {
+        al2 al2Var = this.e;
+        z42 z42Var = this.g;
+        pk2 pk2Var = this.h;
+        if (pk2.d(pk2Var)) {
+            a(new zy1(-2, null));
+            return;
         }
-        synchronized (this) {
-            objIi = this.d;
-            if (objIi == obj2) {
-                objIi = this.c.ii();
-                Object obj3 = this.d;
-                if (obj3 != obj2 && obj3 != objIi) {
-                    throw new IllegalStateException("Scoped provider was invoked recursively returning different results: " + obj3 + " & " + objIi + ". This is likely due to a circular dependency.");
-                }
-                this.d = objIi;
-                this.c = null;
+        if (pk2.c(pk2Var)) {
+            a(new zy1(-14, null));
+            return;
+        }
+        try {
+            yk2 yk2Var = pk2Var.e.nn;
+            Bundle bundleA = pk2.a(pk2Var, al2Var, this.f);
+            nk2 nk2Var = new nk2(pk2Var, z42Var, (byte) 0);
+            wk2 wk2Var = (wk2) yk2Var;
+            wk2Var.getClass();
+            Parcel parcelObtain = Parcel.obtain();
+            parcelObtain.writeInterfaceToken("com.google.android.play.core.integrity.protocol.IExpressIntegrityService");
+            int i = uk2.a;
+            parcelObtain.writeInt(1);
+            bundleA.writeToParcel(parcelObtain, 0);
+            parcelObtain.writeStrongBinder(nk2Var);
+            try {
+                wk2Var.a.transact(3, parcelObtain, null, 1);
+            } finally {
+                parcelObtain.recycle();
             }
+        } catch (RemoteException e) {
+            pk2Var.a.a(e, "requestExpressIntegrityToken(%s, %s, %s)", al2Var.a, al2Var.b, 70170708425L);
+            z42Var.a(new zy1(-100, e));
         }
-        return objIi;
     }
 }

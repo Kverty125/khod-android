@@ -1,32 +1,77 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import android.content.SharedPreferences;
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.List;
+import java.util.Locale;
+import java.util.Set;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class rf1 {
-    public static final rf1 c;
-    public static final rf1 d;
-    public static final rf1 e;
-    public static final /* synthetic */ rf1[] f;
+public abstract class rf1 {
+    public static volatile String a;
+    public static final ArrayList b;
+    public static final gq1 c;
 
     static {
-        rf1 rf1Var = new rf1("RESTORED", 0);
-        c = rf1Var;
-        rf1 rf1Var2 = new rf1("NONE", 1);
-        d = rf1Var2;
-        rf1 rf1Var3 = new rf1("FAILED", 2);
-        e = rf1Var3;
-        rf1[] rf1VarArr = {rf1Var, rf1Var2, rf1Var3};
-        f = rf1VarArr;
-        oy.ll(rf1VarArr);
+        List listH3 = uy.h3("checkers", "draughts", "damas", "dames", "dammen", "makhos", "шашк", "ντάμα");
+        ArrayList arrayList = new ArrayList(vy.j1(listH3, 10));
+        Iterator it = listH3.iterator();
+        while (it.hasNext()) {
+            arrayList.add(qf1.a((String) it.next()));
+        }
+        b = arrayList;
+        c = new gq1("(?<![a-z0-9])(dama|dame)(?![a-z0-9])");
     }
 
-    public static rf1 valueOf(String str) {
-        return (rf1) Enum.valueOf(rf1.class, str);
+    public static Set a() {
+        String str = a;
+        Set setB2 = null;
+        if (str != null) {
+            if (qf1.c(str)) {
+                str = null;
+            }
+            if (str != null) {
+                setB2 = ho1.b2(str);
+            }
+        }
+        return setB2 == null ? lb0.c : setB2;
     }
 
-    public static rf1[] values() {
-        return (rf1[]) f.clone();
+    public static boolean b(String str, String str2) {
+        String strA = qf1.a(str);
+        Locale locale = Locale.ROOT;
+        String strQq = uj0.qq(locale, str2, locale);
+        ArrayList arrayList = b;
+        if (arrayList == null || !arrayList.isEmpty()) {
+            int size = arrayList.size();
+            int i = 0;
+            while (i < size) {
+                Object obj = arrayList.get(i);
+                i++;
+                String str3 = (String) obj;
+                if (e02.or(strA, str3, false) || e02.or(strQq, str3, false)) {
+                    return true;
+                }
+            }
+        }
+        return c.a(strA);
+    }
+
+    public static ArrayList c(SharedPreferences sharedPreferences) {
+        sharedPreferences.getClass();
+        String str = qf1.a;
+        return qf1.g(sharedPreferences.getString("otherDraughtsPinned", null));
+    }
+
+    public static void d(SharedPreferences sharedPreferences, String str) {
+        sharedPreferences.getClass();
+        if (str != null && !qf1.jj(str)) {
+            m40.qq("Invalid app package");
+        } else {
+            sharedPreferences.edit().putString("otherDraughtsPackage", str).apply();
+            a = str;
+        }
     }
 }

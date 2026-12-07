@@ -1,20 +1,17 @@
-.class public final Lvs0;
+.class public final synthetic Lvs0;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Landroid/widget/AdapterView$OnItemClickListener;
 
 
 # instance fields
-.field public final a:I
-
-.field public final b:I
-
-.field public final c:I
-
-.field public final d:I
+.field public final synthetic c:Lcom/chess/assistant/play/LibraryActivity;
 
 
 # direct methods
-.method public constructor <init>(IIII)V
+.method public synthetic constructor <init>(Lcom/chess/assistant/play/LibraryActivity;)V
     .locals 0
 
     .line 1
@@ -23,332 +20,129 @@
     .line 2
     .line 3
     .line 4
-    iput p1, p0, Lvs0;->a:I
+    iput-object p1, p0, Lvs0;->c:Lcom/chess/assistant/play/LibraryActivity;
 
     .line 5
     .line 6
-    iput p2, p0, Lvs0;->b:I
-
-    .line 7
-    .line 8
-    iput p3, p0, Lvs0;->c:I
-
-    .line 9
-    .line 10
-    iput p4, p0, Lvs0;->d:I
-
-    .line 11
-    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()D
-    .locals 4
+.method public final onItemClick(Landroid/widget/AdapterView;Landroid/view/View;IJ)V
+    .locals 6
 
     .line 1
-    iget v0, p0, Lvs0;->b:I
+    iget-object p0, p0, Lvs0;->c:Lcom/chess/assistant/play/LibraryActivity;
 
     .line 2
     .line 3
-    iget p0, p0, Lvs0;->d:I
+    iget-object p1, p0, Lcom/chess/assistant/play/LibraryActivity;->d3:Ljava/util/List;
 
     .line 4
     .line 5
-    add-int/2addr v0, p0
-
-    .line 6
-    int-to-double v0, v0
-
-    .line 7
-    const-wide/high16 v2, 0x4000000000000000L    # 2.0
-
-    .line 8
-    .line 9
-    div-double/2addr v0, v2
-
-    .line 10
-    return-wide v0
-.end method
-
-.method public final b()I
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lvs0;->d:I
-
-    .line 2
-    .line 3
-    iget p0, p0, Lvs0;->b:I
-
-    .line 4
-    .line 5
-    sub-int/2addr v0, p0
-
-    .line 6
-    return v0
-.end method
-
-.method public final c()I
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lvs0;->c:I
-
-    .line 2
-    .line 3
-    iget p0, p0, Lvs0;->a:I
-
-    .line 4
-    .line 5
-    sub-int/2addr v0, p0
-
-    .line 6
-    return v0
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 4
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    if-ne p0, p1, :cond_0
-
-    .line 3
-    .line 4
-    return v0
-
-    .line 5
-    :cond_0
-    instance-of v1, p1, Lvs0;
+    invoke-static {p3, p1}, Lty;->is(ILjava/util/List;)Ljava/lang/Object;
 
     .line 6
     .line 7
-    const/4 v2, 0x0
-
     .line 8
-    if-nez v1, :cond_1
+    move-result-object p1
 
     .line 9
-    .line 10
-    return v2
+    check-cast p1, Lnl0;
 
+    .line 10
     .line 11
-    :cond_1
-    check-cast p1, Lvs0;
+    if-eqz p1, :cond_0
 
     .line 12
     .line 13
-    iget v1, p0, Lvs0;->a:I
+    iget-object p1, p1, Lnl0;->a:Lvl0;
 
     .line 14
     .line 15
-    iget v3, p1, Lvs0;->a:I
+    invoke-virtual {p0, p1}, Lcom/chess/assistant/play/LibraryActivity;->a2(Lvl0;)Ljava/lang/String;
 
     .line 16
     .line 17
-    if-eq v1, v3, :cond_2
-
     .line 18
+    move-result-object p2
+
     .line 19
-    return v2
+    iget-object p3, p1, Lvl0;->oo:Lrl0;
 
     .line 20
-    :cond_2
-    iget v1, p0, Lvs0;->b:I
-
     .line 21
+    iget-object p3, p3, Lrl0;->c:Ljava/lang/String;
+
     .line 22
-    iget v3, p1, Lvs0;->b:I
-
     .line 23
-    .line 24
-    if-eq v1, v3, :cond_3
+    filled-new-array {p2, p3}, [Ljava/lang/String;
 
+    .line 24
     .line 25
     .line 26
-    return v2
+    move-result-object p2
 
     .line 27
-    :cond_3
-    iget v1, p0, Lvs0;->c:I
+    invoke-static {p2}, Ly8;->to([Ljava/lang/Object;)Ljava/util/ArrayList;
 
     .line 28
     .line 29
-    iget v3, p1, Lvs0;->c:I
-
     .line 30
+    move-result-object v0
+
     .line 31
-    if-eq v1, v3, :cond_4
+    const/4 v4, 0x0
 
     .line 32
-    .line 33
-    return v2
+    const/16 v5, 0x3e
 
+    .line 33
     .line 34
-    :cond_4
-    iget p0, p0, Lvs0;->d:I
+    const-string v1, "\n\n"
 
     .line 35
     .line 36
-    iget p1, p1, Lvs0;->d:I
+    const/4 v2, 0x0
 
     .line 37
+    const/4 v3, 0x0
+
     .line 38
-    if-eq p0, p1, :cond_5
+    invoke-static/range {v0 .. v5}, Lty;->as(Ljava/lang/Iterable;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lrk0;I)Ljava/lang/String;
 
     .line 39
     .line 40
-    return v2
-
     .line 41
-    :cond_5
-    return v0
-.end method
+    move-result-object p2
 
-.method public final hashCode()I
-    .locals 3
+    .line 42
+    new-instance p3, Lps0;
 
-    .line 1
-    iget v0, p0, Lvs0;->a:I
+    .line 43
+    .line 44
+    const/4 p4, 0x0
 
-    .line 2
-    .line 3
-    invoke-static {v0}, Ljava/lang/Integer;->hashCode(I)I
+    .line 45
+    invoke-direct {p3, p0, p1, p2, p4}, Lps0;-><init>(Landroid/content/ContextWrapper;Ljava/lang/Object;Ljava/lang/Object;B)V
 
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
+    .line 46
+    .line 47
+    .line 48
+    invoke-static {p0, p3}, Lz90;->O(Landroid/content/Context;Lvk0;)Lwi;
 
-    .line 7
-    const/16 v1, 0x1f
-
-    .line 8
-    .line 9
-    mul-int/2addr v0, v1
-
-    .line 10
-    iget v2, p0, Lvs0;->b:I
-
-    .line 11
-    .line 12
-    invoke-static {v2, v0, v1}, Lin0;->d(III)I
-
-    .line 13
-    .line 14
-    .line 15
-    move-result v0
-
-    .line 16
-    iget v2, p0, Lvs0;->c:I
-
-    .line 17
-    .line 18
-    invoke-static {v2, v0, v1}, Lin0;->d(III)I
-
-    .line 19
-    .line 20
-    .line 21
-    move-result v0
-
-    .line 22
-    iget p0, p0, Lvs0;->d:I
-
-    .line 23
-    .line 24
-    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
-
-    .line 25
-    .line 26
-    .line 27
-    move-result p0
-
-    .line 28
-    add-int/2addr p0, v0
-
-    .line 29
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 5
-
-    .line 1
-    const-string v0, ", top="
-
-    .line 2
-    .line 3
-    const-string v1, ", right="
-
-    .line 4
-    .line 5
-    const-string v2, "Box(left="
-
-    .line 6
-    .line 7
-    iget v3, p0, Lvs0;->a:I
-
-    .line 8
-    .line 9
-    iget v4, p0, Lvs0;->b:I
-
-    .line 10
-    .line 11
-    invoke-static {v2, v3, v0, v4, v1}, Lin0;->rr(Ljava/lang/String;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object v0
-
-    .line 15
-    iget v1, p0, Lvs0;->c:I
-
-    .line 16
-    .line 17
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 18
-    .line 19
-    .line 20
-    const-string v1, ", bottom="
-
-    .line 21
-    .line 22
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 23
-    .line 24
-    .line 25
-    iget p0, p0, Lvs0;->d:I
-
-    .line 26
-    .line 27
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 28
-    .line 29
-    .line 30
-    const-string p0, ")"
-
-    .line 31
-    .line 32
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 33
-    .line 34
-    .line 35
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 36
-    .line 37
-    .line 38
+    .line 49
+    .line 50
+    .line 51
     move-result-object p0
 
-    .line 39
-    return-object p0
+    .line 52
+    invoke-virtual {p0}, Landroid/app/Dialog;->show()V
+
+    .line 53
+    .line 54
+    .line 55
+    :cond_0
+    return-void
 .end method

@@ -1,47 +1,117 @@
 package defpackage;
 
-import java.util.LinkedHashSet;
-import java.util.UUID;
+import android.net.Uri;
+import java.io.ByteArrayOutputStream;
+import java.io.InputStream;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class uc1 extends d81 {
-    public final /* synthetic */ byte e;
+public final class uc1 extends f32 implements vk0 {
+    public final /* synthetic */ byte g;
+    public /* synthetic */ Object h;
+    public final /* synthetic */ bd1 ii;
+    public final /* synthetic */ Uri jj;
 
-    public uc1(Class cls, byte b) {
-        this.e = b;
-        UUID uuidRandomUUID = UUID.randomUUID();
-        uuidRandomUUID.getClass();
-        this.b = uuidRandomUUID;
-        String string = ((UUID) this.b).toString();
-        string.getClass();
-        this.c = new wf2(string, 0, cls.getName(), (String) null, (g40) null, (g40) null, 0L, 0L, 0L, (w00) null, 0, 0, 0L, 0L, 0L, 0L, false, 0, 0, 0L, 0, 0, 8388602);
-        String[] strArr = {cls.getName()};
-        LinkedHashSet linkedHashSet = new LinkedHashSet(f01.e1(1));
-        y8.be(strArr, linkedHashSet);
-        this.d = linkedHashSet;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ uc1(bd1 bd1Var, Uri uri, s10 s10Var, byte b) {
+        super(2, s10Var);
+        this.g = b;
+        this.ii = bd1Var;
+        this.jj = uri;
     }
 
-    @Override // defpackage.d81
-    public final uf2 d() {
-        switch (this.e) {
+    @Override // defpackage.vk0
+    public final Object g(Object obj, Object obj2) {
+        byte b = this.g;
+        zb2 zb2Var = zb2.a;
+        v20 v20Var = (v20) obj;
+        s10 s10Var = (s10) obj2;
+        switch (b) {
             case 0:
-                if (!this.a || !((wf2) this.c).jj.c) {
-                    return new vc1((UUID) this.b, (wf2) this.c, (LinkedHashSet) this.d);
-                }
-                e40.qq("Cannot set backoff criteria on an idle mode job");
-                return null;
+                break;
+        }
+        return ((uc1) jj(s10Var, v20Var)).kk(zb2Var);
+    }
+
+    @Override // defpackage.gd
+    public final s10 jj(s10 s10Var, Object obj) {
+        byte b = this.g;
+        Uri uri = this.jj;
+        bd1 bd1Var = this.ii;
+        switch (b) {
+            case 0:
+                uc1 uc1Var = new uc1(bd1Var, uri, s10Var, (byte) 0);
+                uc1Var.h = obj;
+                return uc1Var;
             default:
-                if (this.a && ((wf2) this.c).jj.c) {
-                    e40.qq("Cannot set backoff criteria on an idle mode job");
+                uc1 uc1Var2 = new uc1(bd1Var, uri, s10Var, (byte) 1);
+                uc1Var2.h = obj;
+                return uc1Var2;
+        }
+    }
+
+    @Override // defpackage.gd
+    public final Object kk(Object obj) {
+        Object or1Var;
+        Object or1Var2;
+        byte b = this.g;
+        Uri uri = this.jj;
+        bd1 bd1Var = this.ii;
+        switch (b) {
+            case 0:
+                jk2.h3(obj);
+                try {
+                    InputStream inputStreamOpenInputStream = bd1Var.getContentResolver().openInputStream(uri);
+                    if (inputStreamOpenInputStream != null) {
+                        try {
+                            ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
+                            byte[] bArr = new byte[8192];
+                            while (true) {
+                                int i = inputStreamOpenInputStream.read(bArr);
+                                if (i < 0) {
+                                    byte[] byteArray = byteArrayOutputStream.toByteArray();
+                                    inputStreamOpenInputStream.close();
+                                    if (byteArray != null) {
+                                        if (byteArray.length > 1048576) {
+                                            throw new IllegalArgumentException("Failed requirement.");
+                                        }
+                                        or1Var = new String(byteArray, xr.a);
+                                        return new pr1(or1Var);
+                                    }
+                                } else {
+                                    if (byteArrayOutputStream.size() + i > 1048576) {
+                                        throw new IllegalArgumentException("Failed requirement.");
+                                    }
+                                    byteArrayOutputStream.write(bArr, 0, i);
+                                }
+                            }
+                        } catch (Throwable th) {
+                            try {
+                                throw th;
+                            } catch (Throwable th2) {
+                                wr.h(inputStreamOpenInputStream, th);
+                                throw th2;
+                            }
+                        }
+                    }
+                    throw new IllegalStateException("No input");
+                } catch (Throwable th3) {
+                    or1Var = new or1(th3);
+                }
+                break;
+            default:
+                jk2.h3(obj);
+                try {
+                    yt1 yt1VarNn = v41.nn(bd1Var, uri);
+                    or1Var2 = yt1VarNn != null ? ks1.as(yt1VarNn) : null;
+                    break;
+                } catch (Throwable th4) {
+                    or1Var2 = new or1(th4);
+                }
+                if (or1Var2 instanceof or1) {
                     return null;
                 }
-                wf2 wf2Var = (wf2) this.c;
-                if (!wf2Var.qq) {
-                    return new yf1((UUID) this.b, wf2Var, (LinkedHashSet) this.d);
-                }
-                e40.qq("PeriodicWorkRequests cannot be expedited");
-                return null;
+                return or1Var2;
         }
     }
 }

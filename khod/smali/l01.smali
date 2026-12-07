@@ -1,248 +1,75 @@
-.class public final Ll01;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final synthetic Ll01;
+.super Ldl0;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Lgk0;
 
 
-# instance fields
-.field public final a:J
-
-.field public final b:J
+# static fields
+.field public static final jj:Ll01;
 
 
 # direct methods
-.method public constructor <init>(JJ)V
-    .locals 2
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Ll01;
 
     .line 2
     .line 3
-    .line 4
-    iput-wide p1, p0, Ll01;->a:J
+    const-string v4, "elapsedRealtime()J"
 
+    .line 4
     .line 5
+    const/4 v5, 0x0
+
     .line 6
-    iput-wide p3, p0, Ll01;->b:J
+    const/4 v1, 0x0
 
     .line 7
+    const-class v2, Landroid/os/SystemClock;
+
     .line 8
-    const-wide/16 v0, 0x0
-
     .line 9
+    const-string v3, "elapsedRealtime"
+
     .line 10
-    cmp-long p0, p1, v0
-
     .line 11
-    .line 12
-    if-ltz p0, :cond_0
+    invoke-direct/range {v0 .. v5}, Ldl0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
 
+    .line 12
     .line 13
     .line 14
-    cmp-long p0, p3, v0
+    sput-object v0, Ll01;->jj:Ll01;
 
     .line 15
     .line 16
-    if-ltz p0, :cond_0
-
-    .line 17
-    .line 18
     return-void
-
-    .line 19
-    :cond_0
-    const-string p0, "Failed requirement."
-
-    .line 20
-    .line 21
-    invoke-static {p0}, Le40;->qq(Ljava/lang/String;)V
-
-    .line 22
-    .line 23
-    .line 24
-    const/4 p0, 0x0
-
-    .line 25
-    throw p0
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 7
+.method public final a()Ljava/lang/Object;
+    .locals 2
 
     .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    if-ne p0, p1, :cond_0
-
-    .line 3
-    .line 4
-    return v0
-
-    .line 5
-    :cond_0
-    instance-of v1, p1, Ll01;
-
-    .line 6
-    .line 7
-    const/4 v2, 0x0
-
-    .line 8
-    if-nez v1, :cond_1
-
-    .line 9
-    .line 10
-    return v2
-
-    .line 11
-    :cond_1
-    check-cast p1, Ll01;
-
-    .line 12
-    .line 13
-    iget-wide v3, p0, Ll01;->a:J
-
-    .line 14
-    .line 15
-    iget-wide v5, p1, Ll01;->a:J
-
-    .line 16
-    .line 17
-    cmp-long v1, v3, v5
-
-    .line 18
-    .line 19
-    if-eqz v1, :cond_2
-
-    .line 20
-    .line 21
-    return v2
-
-    .line 22
-    :cond_2
-    iget-wide v3, p0, Ll01;->b:J
-
-    .line 23
-    .line 24
-    iget-wide p0, p1, Ll01;->b:J
-
-    .line 25
-    .line 26
-    cmp-long p0, v3, p0
-
-    .line 27
-    .line 28
-    if-eqz p0, :cond_3
-
-    .line 29
-    .line 30
-    return v2
-
-    .line 31
-    :cond_3
-    return v0
-.end method
-
-.method public final hashCode()I
-    .locals 3
-
-    .line 1
-    iget-wide v0, p0, Ll01;->a:J
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
     .line 2
     .line 3
-    invoke-static {v0, v1}, Ljava/lang/Long;->hashCode(J)I
-
     .line 4
+    move-result-wide v0
+
     .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    mul-int/lit8 v0, v0, 0x1f
-
-    .line 8
-    .line 9
-    iget-wide v1, p0, Ll01;->b:J
-
-    .line 10
-    .line 11
-    invoke-static {v1, v2}, Ljava/lang/Long;->hashCode(J)I
-
-    .line 12
-    .line 13
-    .line 14
-    move-result p0
-
-    .line 15
-    add-int/2addr p0, v0
-
-    .line 16
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 3
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "MatchClock(lightMs="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
     .line 6
     .line 7
     .line 8
-    iget-wide v1, p0, Ll01;->a:J
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    const-string v1, ", darkMs="
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    iget-wide v1, p0, Ll01;->b:J
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    .line 21
-    .line 22
-    .line 23
-    const-string p0, ")"
-
-    .line 24
-    .line 25
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 26
-    .line 27
-    .line 28
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 29
-    .line 30
-    .line 31
     move-result-object p0
 
-    .line 32
+    .line 9
     return-object p0
 .end method

@@ -1,42 +1,29 @@
 package defpackage;
 
-import android.view.View;
-import android.widget.FrameLayout;
-import android.widget.LinearLayout;
-import com.google.android.material.switchmaterial.SwitchMaterial;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class dc0 implements View.OnLongClickListener {
-    public final /* synthetic */ byte a;
-    public final /* synthetic */ Object b;
-    public final /* synthetic */ View c;
+public final class dc0 {
+    public static final dc0 c;
+    public static final dc0 d;
+    public static final /* synthetic */ dc0[] e;
 
-    public /* synthetic */ dc0(byte b, View view, Object obj) {
-        this.a = b;
-        this.c = view;
-        this.b = obj;
+    static {
+        dc0 dc0Var = new dc0("CHESS", 0);
+        c = dc0Var;
+        dc0 dc0Var2 = new dc0("DRAUGHTS", 1);
+        d = dc0Var2;
+        dc0[] dc0VarArr = {dc0Var, dc0Var2};
+        e = dc0VarArr;
+        r40.qq(dc0VarArr);
     }
 
-    @Override // android.view.View.OnLongClickListener
-    public final boolean onLongClick(View view) {
-        byte b = this.a;
-        Object obj = this.b;
-        View view2 = this.c;
-        switch (b) {
-            case 0:
-                d41.g0((LinearLayout) view2, (String) obj);
-                break;
-            case 1:
-                d41.g0((FrameLayout) view2, (String) obj);
-                break;
-            case 2:
-                d41.g0(view2, (CharSequence) ((uj0) obj).a());
-                break;
-            default:
-                d41.g0((SwitchMaterial) view2, (String) obj);
-                break;
-        }
-        return true;
+    public static dc0 valueOf(String str) {
+        return (dc0) Enum.valueOf(dc0.class, str);
+    }
+
+    public static dc0[] values() {
+        return (dc0[]) e.clone();
     }
 }

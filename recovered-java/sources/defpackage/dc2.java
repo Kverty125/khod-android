@@ -1,10 +1,14 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class dc2 implements rc1 {
-    @Override // defpackage.rc1
-    public final i10 a(i10 i10Var) {
-        return i10Var;
+public final class dc2 {
+    public final List a;
+
+    public dc2(vp0 vp0Var, List list) {
+        vp0Var.getClass();
+        this.a = list;
     }
 }

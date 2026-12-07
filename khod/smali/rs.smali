@@ -1,72 +1,31 @@
 .class public final Lrs;
-.super Ln10;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public synthetic f:Ljava/lang/Object;
+.field public final a:Landroid/widget/TextView;
 
-.field public final synthetic g:Lfn0;
-
-.field public h:I
+.field public final b:Landroid/widget/ProgressBar;
 
 
 # direct methods
-.method public constructor <init>(Lfn0;Ln10;)V
+.method public constructor <init>(Landroid/widget/TextView;Landroid/widget/ProgressBar;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lrs;->g:Lfn0;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, Ln10;-><init>(Lm10;)V
-
     .line 4
+    iput-object p1, p0, Lrs;->a:Landroid/widget/TextView;
+
     .line 5
     .line 6
-    return-void
-.end method
+    iput-object p2, p0, Lrs;->b:Landroid/widget/ProgressBar;
 
-
-# virtual methods
-.method public final kk(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
-
-    .line 1
-    iput-object p1, p0, Lrs;->f:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    iget p1, p0, Lrs;->h:I
-
-    .line 4
-    .line 5
-    const/high16 v0, -0x80000000
-
-    .line 6
     .line 7
-    or-int/2addr p1, v0
-
     .line 8
-    iput p1, p0, Lrs;->h:I
-
-    .line 9
-    .line 10
-    iget-object p1, p0, Lrs;->g:Lfn0;
-
-    .line 11
-    .line 12
-    const/4 v0, 0x0
-
-    .line 13
-    invoke-virtual {p1, v0, p0}, Lfn0;->pp(Landroid/content/Context;Ln10;)Ljava/lang/Object;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object p0
-
-    .line 17
-    return-object p0
+    return-void
 .end method

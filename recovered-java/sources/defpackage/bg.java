@@ -3,7 +3,7 @@ package defpackage;
 import java.util.HashMap;
 import java.util.HashSet;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class bg {
     public int a;
@@ -30,7 +30,7 @@ public final class bg {
         return cgVar;
     }
 
-    public final boolean b(uj0 uj0Var, String str) {
+    public final boolean b(gk0 gk0Var, String str) {
         boolean zBooleanValue;
         synchronized (this) {
             if (this.b != this.a) {
@@ -40,7 +40,7 @@ public final class bg {
             HashMap map = (HashMap) this.c;
             Object obj = map.get(str);
             if (obj == null) {
-                obj = (Boolean) uj0Var.a();
+                obj = (Boolean) gk0Var.a();
                 obj.getClass();
                 map.put(str, obj);
             }

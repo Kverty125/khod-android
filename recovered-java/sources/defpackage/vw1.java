@@ -1,52 +1,37 @@
 package defpackage;
 
-import java.util.ArrayList;
-import java.util.List;
+import android.graphics.Matrix;
+import android.graphics.Path;
+import android.graphics.RectF;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class vw1 {
-    public final int[] a = new int[uw1.values().length];
-    public int b;
-    public int c;
-    public long d;
-    public long e;
+public final class vw1 extends xw1 {
+    public static final RectF h = new RectF();
+    public final float b;
+    public final float c;
+    public final float d;
+    public final float e;
+    public float f;
+    public float g;
 
-    public final synchronized List a(int i) {
-        ArrayList arrayList;
-        uw1[] uw1VarArrValues = uw1.values();
-        ArrayList arrayList2 = new ArrayList();
-        for (uw1 uw1Var : uw1VarArrValues) {
-            if (this.a[uw1Var.ordinal()] > 0) {
-                arrayList2.add(uw1Var);
-            }
-        }
-        arrayList = new ArrayList(py.no(arrayList2, 10));
-        int size = arrayList2.size();
-        int i2 = 0;
-        while (i2 < size) {
-            Object obj = arrayList2.get(i2);
-            i2++;
-            uw1 uw1Var2 = (uw1) obj;
-            arrayList.add(new nf1("m_" + uw1Var2.c, Integer.valueOf(this.a[uw1Var2.ordinal()])));
-        }
-        if (i < 0) {
-            i = 0;
-        }
-        return ny.K(arrayList, i);
+    public vw1(float f, float f2, float f3, float f4) {
+        this.b = f;
+        this.c = f2;
+        this.d = f3;
+        this.e = f4;
     }
 
-    public final synchronized void b(long j, boolean z) {
-        if (j < 0) {
-            j = 0;
-        }
-        this.b++;
-        if (!z) {
-            this.c++;
-        }
-        this.d += j;
-        if (j > this.e) {
-            this.e = j;
-        }
+    @Override // defpackage.xw1
+    public final void a(Matrix matrix, Path path) {
+        Matrix matrix2 = this.a;
+        matrix.invert(matrix2);
+        path.transform(matrix2);
+        float f = this.d;
+        float f2 = this.e;
+        RectF rectF = h;
+        rectF.set(this.b, this.c, f, f2);
+        path.arcTo(rectF, this.f, this.g, false);
+        path.transform(matrix);
     }
 }

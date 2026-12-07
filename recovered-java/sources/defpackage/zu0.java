@@ -1,42 +1,69 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
-/* JADX INFO: loaded from: classes.dex */
-public final class zu0 {
-    public final sk0 a;
-    public final String b;
-    public final String c;
-    public final boolean d;
-    public final boolean e;
-    public final String f;
+import java.util.Iterator;
 
-    public zu0(sk0 sk0Var, String str, String str2, boolean z, boolean z2, String str3) {
-        this.a = sk0Var;
-        this.b = str;
-        this.c = str2;
-        this.d = z;
-        this.e = z2;
-        this.f = str3;
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: loaded from: classes.dex */
+public final class zu0 implements Iterator, cs0 {
+    public final CharSequence c;
+    public byte d;
+    public int e;
+    public int f;
+    public int g;
+
+    public zu0(CharSequence charSequence) {
+        charSequence.getClass();
+        this.c = charSequence;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // java.util.Iterator
+    public final boolean hasNext() {
+        int i;
+        int i2;
+        byte b = this.d;
+        if (b != 0) {
+            return b == 1;
         }
-        if (!(obj instanceof zu0)) {
+        if (this.g < 0) {
+            this.d = (byte) 2;
             return false;
         }
-        zu0 zu0Var = (zu0) obj;
-        return this.a.equals(zu0Var.a) && this.b.equals(zu0Var.b) && this.c.equals(zu0Var.c) && this.d == zu0Var.d && this.e == zu0Var.e && jq0.b(this.f, zu0Var.f);
+        CharSequence charSequence = this.c;
+        int length = charSequence.length();
+        int length2 = charSequence.length();
+        for (int i3 = this.e; i3 < length2; i3++) {
+            char cCharAt = charSequence.charAt(i3);
+            if (cCharAt == '\n' || cCharAt == '\r') {
+                i = (cCharAt == '\r' && (i2 = i3 + 1) < charSequence.length() && charSequence.charAt(i2) == '\n') ? 2 : 1;
+                length = i3;
+                this.d = (byte) 1;
+                this.g = i;
+                this.f = length;
+                return true;
+            }
+        }
+        i = -1;
+        this.d = (byte) 1;
+        this.g = i;
+        this.f = length;
+        return true;
     }
 
-    public final int hashCode() {
-        int iF = ow1.f(ow1.f((this.c.hashCode() + in0.f(this.a.hashCode() * 31, 31, this.b)) * 31, 31, this.d), 31, this.e);
-        String str = this.f;
-        return iF + (str == null ? 0 : str.hashCode());
+    @Override // java.util.Iterator
+    public final Object next() {
+        if (!hasNext()) {
+            m40.kk();
+            return null;
+        }
+        this.d = (byte) 0;
+        int i = this.f;
+        int i2 = this.e;
+        this.e = this.g + i;
+        return this.c.subSequence(i2, i).toString();
     }
 
-    public final String toString() {
-        return "ListedApp(app=" + this.a + ", title=" + this.b + ", sub=" + ((Object) this.c) + ", installed=" + this.d + ", opensPicker=" + this.e + ", iconPackage=" + this.f + ")";
+    @Override // java.util.Iterator
+    public final void remove() {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
     }
 }

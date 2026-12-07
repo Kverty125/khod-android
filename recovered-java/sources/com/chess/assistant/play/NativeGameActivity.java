@@ -19,40 +19,41 @@ import androidx.activity.EdgeToEdge;
 import androidx.core.widget.NestedScrollView;
 import com.chess.assistant.MainActivity;
 import com.chess.assistant.play.NativeGameActivity;
-import defpackage.bk;
-import defpackage.e40;
+import defpackage.ap0;
+import defpackage.bd1;
+import defpackage.bu0;
+import defpackage.cd1;
+import defpackage.de2;
 import defpackage.g4;
-import defpackage.gr1;
-import defpackage.h51;
-import defpackage.hl2;
-import defpackage.ic2;
+import defpackage.gk0;
 import defpackage.ii;
-import defpackage.jq0;
+import defpackage.jk;
 import defpackage.l2;
 import defpackage.l4;
-import defpackage.mt0;
-import defpackage.no0;
-import defpackage.qc2;
-import defpackage.qi;
-import defpackage.uj0;
-import defpackage.uq1;
+import defpackage.lc0;
+import defpackage.le2;
+import defpackage.m40;
+import defpackage.qj2;
+import defpackage.r61;
 import defpackage.v7;
 import defpackage.w;
-import defpackage.xb1;
+import defpackage.wi;
+import defpackage.wr;
+import defpackage.ws1;
 import defpackage.y4;
-import defpackage.yb1;
+import defpackage.yq0;
 import defpackage.z51;
-import defpackage.zb0;
+import defpackage.z90;
 import java.util.WeakHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class NativeGameActivity extends l4 {
     public static final /* synthetic */ int c0 = 0;
-    public xb1 a1;
-    public zb0 a2;
+    public bd1 a1;
+    public lc0 a2;
     public FrameLayout a3;
-    public qi b0;
+    public wi b0;
     public int b1;
     public long b2;
     public boolean b3;
@@ -75,7 +76,7 @@ public final class NativeGameActivity extends l4 {
     @Override // android.app.Activity
     public final void finish() {
         if (!this.b3) {
-            if (this.c.c.compareTo(mt0.g) < 0) {
+            if (this.c.c.compareTo(bu0.g) < 0) {
                 long j = 0;
                 long j2 = getSharedPreferences("board_away", 0).getLong("board_at", 0L);
                 if (j2 != 0) {
@@ -85,10 +86,10 @@ public final class NativeGameActivity extends l4 {
                     }
                 }
                 if (j < 300000) {
-                    hl2.nn = System.currentTimeMillis();
+                    wr.qq = System.currentTimeMillis();
                 }
             } else {
-                hl2.nn = System.currentTimeMillis();
+                wr.qq = System.currentTimeMillis();
             }
         }
         super.finish();
@@ -99,7 +100,7 @@ public final class NativeGameActivity extends l4 {
     public final void onCreate(Bundle bundle) {
         int i;
         int i2;
-        View viewD;
+        View viewH;
         final byte b = 3;
         EdgeToEdge.enable$default(this, null, null, 3, null);
         super.onCreate(bundle);
@@ -123,32 +124,32 @@ public final class NativeGameActivity extends l4 {
             bundle.putBoolean("resumePending", false);
         }
         overridePendingTransition(R.anim.fade_in, R.anim.fade_out);
-        xb1 xb1Var = new xb1(this, new yb1(true, true, true));
-        this.a1 = xb1Var;
-        xb1Var.c = new uj0(this) { // from class: k51
+        bd1 bd1Var = new bd1(this, new cd1(true, true, true));
+        this.a1 = bd1Var;
+        bd1Var.c = new gk0(this) { // from class: c61
             public final /* synthetic */ NativeGameActivity d;
 
             {
                 this.d = this;
             }
 
-            @Override // defpackage.uj0
+            @Override // defpackage.gk0
             public final Object a() {
                 Typeface typefaceCreate;
                 byte b4 = b3;
                 NativeGameActivity nativeGameActivity = this.d;
-                da2 da2Var = da2.a;
+                zb2 zb2Var = zb2.a;
                 switch (b4) {
                     case 0:
                         NativeGameActivity nativeGameActivity2 = this.d;
-                        qi qiVar = nativeGameActivity2.b0;
-                        if (qiVar == null || !qiVar.isShowing()) {
-                            xb1 xb1Var2 = nativeGameActivity2.a1;
-                            if (xb1Var2 == null) {
-                                jq0.c3("game");
+                        wi wiVar = nativeGameActivity2.b0;
+                        if (wiVar == null || !wiVar.isShowing()) {
+                            bd1 bd1Var2 = nativeGameActivity2.a1;
+                            if (bd1Var2 == null) {
+                                yq0.d2("game");
                                 throw null;
                             }
-                            LinearLayout linearLayout = xb1Var2.nn;
+                            LinearLayout linearLayout = bd1Var2.nn;
                             ViewParent parent = linearLayout.getParent();
                             ViewGroup viewGroup = parent instanceof ViewGroup ? (ViewGroup) parent : null;
                             if (viewGroup != null) {
@@ -165,15 +166,15 @@ public final class NativeGameActivity extends l4 {
                             textView.setText(string);
                             byte b5 = 2;
                             textView.setTextSize(2, 20.0f);
-                            Typeface typeface = uq1.g;
+                            Typeface typeface = z90.kk;
                             if (typeface == null) {
-                                ThreadLocal threadLocal = tp1.a;
-                                Typeface typefaceA = nativeGameActivity2.isRestricted() ? null : tp1.a(nativeGameActivity2, com.aero.khod.R.font.jakarta, new TypedValue(), 0, null, false);
+                                ThreadLocal threadLocal = jr1.a;
+                                Typeface typefaceA = nativeGameActivity2.isRestricted() ? null : jr1.a(nativeGameActivity2, com.aero.khod.R.font.jakarta, new TypedValue(), 0, null, false);
                                 if (typefaceA == null) {
                                     typefaceA = Typeface.DEFAULT;
                                 }
                                 typeface = typefaceA;
-                                uq1.g = typeface;
+                                z90.kk = typeface;
                             }
                             if (Build.VERSION.SDK_INT >= 28) {
                                 typefaceCreate = Typeface.create(typeface, 800, false);
@@ -188,70 +189,70 @@ public final class NativeGameActivity extends l4 {
                             textView.setLineSpacing(0.0f, 1.18f);
                             Context context = textView.getContext();
                             context.getClass();
-                            int iB3 = q90.b3(context, 20);
+                            int iD3 = z90.d3(context, 20);
                             Context context2 = textView.getContext();
                             context2.getClass();
-                            int iB4 = q90.b3(context2, 4);
+                            int iD4 = z90.d3(context2, 4);
                             Context context3 = textView.getContext();
                             context3.getClass();
-                            int iB5 = q90.b3(context3, 20);
+                            int iD5 = z90.d3(context3, 20);
                             Context context4 = textView.getContext();
                             context4.getClass();
-                            textView.setPadding(iB3, iB4, iB5, q90.b3(context4, 4));
+                            textView.setPadding(iD3, iD4, iD5, z90.d3(context4, 4));
                             linearLayout2.addView(textView);
                             linearLayout2.addView(nestedScrollView, new LinearLayout.LayoutParams(-1, -2));
-                            qi qiVarU = q90.u(nativeGameActivity2, linearLayout2);
-                            qiVarU.setOnDismissListener(new cc0(linearLayout, nativeGameActivity2, qiVarU, b5));
-                            qiVarU.show();
-                            nativeGameActivity2.b0 = qiVarU;
+                            wi wiVarQ = z90.Q(nativeGameActivity2, linearLayout2);
+                            wiVarQ.setOnDismissListener(new oc0(linearLayout, nativeGameActivity2, wiVarQ, b5));
+                            wiVarQ.show();
+                            nativeGameActivity2.b0 = wiVarQ;
                         }
-                        return da2Var;
+                        return zb2Var;
                     case 1:
-                        qi qiVar2 = nativeGameActivity.b0;
-                        if (qiVar2 != null) {
-                            qiVar2.dismiss();
+                        wi wiVar2 = nativeGameActivity.b0;
+                        if (wiVar2 != null) {
+                            wiVar2.dismiss();
                         }
-                        return da2Var;
+                        return zb2Var;
                     case 2:
                         int i3 = NativeGameActivity.c0;
                         nativeGameActivity.finish();
-                        return da2Var;
+                        return zb2Var;
                     default:
-                        xb1 xb1Var3 = nativeGameActivity.a1;
-                        if (xb1Var3 == null) {
-                            jq0.c3("game");
+                        bd1 bd1Var3 = nativeGameActivity.a1;
+                        if (bd1Var3 == null) {
+                            yq0.d2("game");
                             throw null;
                         }
-                        xb1Var3.l(true);
-                        xb1Var3.c.a();
-                        return da2Var;
+                        bd1Var3.n(true);
+                        bd1Var3.c.a();
+                        return zb2Var;
                 }
             }
         };
-        xb1Var.d = new uj0(this) { // from class: k51
+        bd1Var.d = new gk0(this) { // from class: c61
             public final /* synthetic */ NativeGameActivity d;
 
             {
                 this.d = this;
             }
 
-            @Override // defpackage.uj0
+            @Override // defpackage.gk0
             public final Object a() {
                 Typeface typefaceCreate;
                 byte b4 = b2;
                 NativeGameActivity nativeGameActivity = this.d;
-                da2 da2Var = da2.a;
+                zb2 zb2Var = zb2.a;
                 switch (b4) {
                     case 0:
                         NativeGameActivity nativeGameActivity2 = this.d;
-                        qi qiVar = nativeGameActivity2.b0;
-                        if (qiVar == null || !qiVar.isShowing()) {
-                            xb1 xb1Var2 = nativeGameActivity2.a1;
-                            if (xb1Var2 == null) {
-                                jq0.c3("game");
+                        wi wiVar = nativeGameActivity2.b0;
+                        if (wiVar == null || !wiVar.isShowing()) {
+                            bd1 bd1Var2 = nativeGameActivity2.a1;
+                            if (bd1Var2 == null) {
+                                yq0.d2("game");
                                 throw null;
                             }
-                            LinearLayout linearLayout = xb1Var2.nn;
+                            LinearLayout linearLayout = bd1Var2.nn;
                             ViewParent parent = linearLayout.getParent();
                             ViewGroup viewGroup = parent instanceof ViewGroup ? (ViewGroup) parent : null;
                             if (viewGroup != null) {
@@ -268,15 +269,15 @@ public final class NativeGameActivity extends l4 {
                             textView.setText(string);
                             byte b5 = 2;
                             textView.setTextSize(2, 20.0f);
-                            Typeface typeface = uq1.g;
+                            Typeface typeface = z90.kk;
                             if (typeface == null) {
-                                ThreadLocal threadLocal = tp1.a;
-                                Typeface typefaceA = nativeGameActivity2.isRestricted() ? null : tp1.a(nativeGameActivity2, com.aero.khod.R.font.jakarta, new TypedValue(), 0, null, false);
+                                ThreadLocal threadLocal = jr1.a;
+                                Typeface typefaceA = nativeGameActivity2.isRestricted() ? null : jr1.a(nativeGameActivity2, com.aero.khod.R.font.jakarta, new TypedValue(), 0, null, false);
                                 if (typefaceA == null) {
                                     typefaceA = Typeface.DEFAULT;
                                 }
                                 typeface = typefaceA;
-                                uq1.g = typeface;
+                                z90.kk = typeface;
                             }
                             if (Build.VERSION.SDK_INT >= 28) {
                                 typefaceCreate = Typeface.create(typeface, 800, false);
@@ -291,73 +292,73 @@ public final class NativeGameActivity extends l4 {
                             textView.setLineSpacing(0.0f, 1.18f);
                             Context context = textView.getContext();
                             context.getClass();
-                            int iB3 = q90.b3(context, 20);
+                            int iD3 = z90.d3(context, 20);
                             Context context2 = textView.getContext();
                             context2.getClass();
-                            int iB4 = q90.b3(context2, 4);
+                            int iD4 = z90.d3(context2, 4);
                             Context context3 = textView.getContext();
                             context3.getClass();
-                            int iB5 = q90.b3(context3, 20);
+                            int iD5 = z90.d3(context3, 20);
                             Context context4 = textView.getContext();
                             context4.getClass();
-                            textView.setPadding(iB3, iB4, iB5, q90.b3(context4, 4));
+                            textView.setPadding(iD3, iD4, iD5, z90.d3(context4, 4));
                             linearLayout2.addView(textView);
                             linearLayout2.addView(nestedScrollView, new LinearLayout.LayoutParams(-1, -2));
-                            qi qiVarU = q90.u(nativeGameActivity2, linearLayout2);
-                            qiVarU.setOnDismissListener(new cc0(linearLayout, nativeGameActivity2, qiVarU, b5));
-                            qiVarU.show();
-                            nativeGameActivity2.b0 = qiVarU;
+                            wi wiVarQ = z90.Q(nativeGameActivity2, linearLayout2);
+                            wiVarQ.setOnDismissListener(new oc0(linearLayout, nativeGameActivity2, wiVarQ, b5));
+                            wiVarQ.show();
+                            nativeGameActivity2.b0 = wiVarQ;
                         }
-                        return da2Var;
+                        return zb2Var;
                     case 1:
-                        qi qiVar2 = nativeGameActivity.b0;
-                        if (qiVar2 != null) {
-                            qiVar2.dismiss();
+                        wi wiVar2 = nativeGameActivity.b0;
+                        if (wiVar2 != null) {
+                            wiVar2.dismiss();
                         }
-                        return da2Var;
+                        return zb2Var;
                     case 2:
                         int i3 = NativeGameActivity.c0;
                         nativeGameActivity.finish();
-                        return da2Var;
+                        return zb2Var;
                     default:
-                        xb1 xb1Var3 = nativeGameActivity.a1;
-                        if (xb1Var3 == null) {
-                            jq0.c3("game");
+                        bd1 bd1Var3 = nativeGameActivity.a1;
+                        if (bd1Var3 == null) {
+                            yq0.d2("game");
                             throw null;
                         }
-                        xb1Var3.l(true);
-                        xb1Var3.c.a();
-                        return da2Var;
+                        bd1Var3.n(true);
+                        bd1Var3.c.a();
+                        return zb2Var;
                 }
             }
         };
-        xb1Var.e = new ii((Object) this, (byte) 15);
-        xb1Var.oo(bundle);
-        xb1 xb1Var2 = this.a1;
-        if (xb1Var2 == null) {
-            jq0.c3("game");
+        bd1Var.e = new ii((Object) this, (byte) 16);
+        bd1Var.oo(bundle);
+        bd1 bd1Var2 = this.a1;
+        if (bd1Var2 == null) {
+            yq0.d2("game");
             throw null;
         }
-        TextView textView = xb1Var2.jj;
+        TextView textView = bd1Var2.jj;
         if (textView == null) {
-            jq0.c3("titleView");
+            yq0.d2("titleView");
             throw null;
         }
         Context context = textView.getContext();
         context.getClass();
-        textView.setTypeface(uq1.c1(context, 800));
+        textView.setTypeface(z90.g2(context, 800));
         final byte b4 = 2;
         textView.setTextSize(2, 19.0f);
         textView.setTextColor(getColor(com.aero.khod.R.color.rb_ink));
-        xb1 xb1Var3 = this.a1;
-        if (xb1Var3 == null) {
-            jq0.c3("game");
+        bd1 bd1Var3 = this.a1;
+        if (bd1Var3 == null) {
+            yq0.d2("game");
             throw null;
         }
-        TextView textViewC1 = xb1Var3.c1();
+        TextView textViewC1 = bd1Var3.c1();
         Context context2 = textViewC1.getContext();
         context2.getClass();
-        textViewC1.setTypeface(uq1.c1(context2, 500));
+        textViewC1.setTypeface(z90.g2(context2, 500));
         textViewC1.setTextSize(2, 13.0f);
         textViewC1.setTextColor(getColor(com.aero.khod.R.color.rb_sub));
         LinearLayout linearLayout = new LinearLayout(this);
@@ -366,30 +367,30 @@ public final class NativeGameActivity extends l4 {
         linearLayout.setPadding(uu(this, 16), uu(this, 8), uu(this, 16), uu(this, 8));
         String string = getString(com.aero.khod.R.string.aj_back);
         string.getClass();
-        FrameLayout frameLayoutSs = uq1.ss(this, com.aero.khod.R.drawable.lc_back, string, 44, new uj0(this) { // from class: k51
+        FrameLayout frameLayoutXx = z90.xx(this, com.aero.khod.R.drawable.lc_back, string, 44, new gk0(this) { // from class: c61
             public final /* synthetic */ NativeGameActivity d;
 
             {
                 this.d = this;
             }
 
-            @Override // defpackage.uj0
+            @Override // defpackage.gk0
             public final Object a() {
                 Typeface typefaceCreate;
                 byte b5 = b4;
                 NativeGameActivity nativeGameActivity = this.d;
-                da2 da2Var = da2.a;
+                zb2 zb2Var = zb2.a;
                 switch (b5) {
                     case 0:
                         NativeGameActivity nativeGameActivity2 = this.d;
-                        qi qiVar = nativeGameActivity2.b0;
-                        if (qiVar == null || !qiVar.isShowing()) {
-                            xb1 xb1Var4 = nativeGameActivity2.a1;
-                            if (xb1Var4 == null) {
-                                jq0.c3("game");
+                        wi wiVar = nativeGameActivity2.b0;
+                        if (wiVar == null || !wiVar.isShowing()) {
+                            bd1 bd1Var4 = nativeGameActivity2.a1;
+                            if (bd1Var4 == null) {
+                                yq0.d2("game");
                                 throw null;
                             }
-                            LinearLayout linearLayout2 = xb1Var4.nn;
+                            LinearLayout linearLayout2 = bd1Var4.nn;
                             ViewParent parent = linearLayout2.getParent();
                             ViewGroup viewGroup = parent instanceof ViewGroup ? (ViewGroup) parent : null;
                             if (viewGroup != null) {
@@ -406,15 +407,15 @@ public final class NativeGameActivity extends l4 {
                             textView2.setText(string2);
                             byte b6 = 2;
                             textView2.setTextSize(2, 20.0f);
-                            Typeface typeface = uq1.g;
+                            Typeface typeface = z90.kk;
                             if (typeface == null) {
-                                ThreadLocal threadLocal = tp1.a;
-                                Typeface typefaceA = nativeGameActivity2.isRestricted() ? null : tp1.a(nativeGameActivity2, com.aero.khod.R.font.jakarta, new TypedValue(), 0, null, false);
+                                ThreadLocal threadLocal = jr1.a;
+                                Typeface typefaceA = nativeGameActivity2.isRestricted() ? null : jr1.a(nativeGameActivity2, com.aero.khod.R.font.jakarta, new TypedValue(), 0, null, false);
                                 if (typefaceA == null) {
                                     typefaceA = Typeface.DEFAULT;
                                 }
                                 typeface = typefaceA;
-                                uq1.g = typeface;
+                                z90.kk = typeface;
                             }
                             if (Build.VERSION.SDK_INT >= 28) {
                                 typefaceCreate = Typeface.create(typeface, 800, false);
@@ -429,61 +430,61 @@ public final class NativeGameActivity extends l4 {
                             textView2.setLineSpacing(0.0f, 1.18f);
                             Context context3 = textView2.getContext();
                             context3.getClass();
-                            int iB3 = q90.b3(context3, 20);
+                            int iD3 = z90.d3(context3, 20);
                             Context context4 = textView2.getContext();
                             context4.getClass();
-                            int iB4 = q90.b3(context4, 4);
+                            int iD4 = z90.d3(context4, 4);
                             Context context5 = textView2.getContext();
                             context5.getClass();
-                            int iB5 = q90.b3(context5, 20);
+                            int iD5 = z90.d3(context5, 20);
                             Context context6 = textView2.getContext();
                             context6.getClass();
-                            textView2.setPadding(iB3, iB4, iB5, q90.b3(context6, 4));
+                            textView2.setPadding(iD3, iD4, iD5, z90.d3(context6, 4));
                             linearLayout3.addView(textView2);
                             linearLayout3.addView(nestedScrollView, new LinearLayout.LayoutParams(-1, -2));
-                            qi qiVarU = q90.u(nativeGameActivity2, linearLayout3);
-                            qiVarU.setOnDismissListener(new cc0(linearLayout2, nativeGameActivity2, qiVarU, b6));
-                            qiVarU.show();
-                            nativeGameActivity2.b0 = qiVarU;
+                            wi wiVarQ = z90.Q(nativeGameActivity2, linearLayout3);
+                            wiVarQ.setOnDismissListener(new oc0(linearLayout2, nativeGameActivity2, wiVarQ, b6));
+                            wiVarQ.show();
+                            nativeGameActivity2.b0 = wiVarQ;
                         }
-                        return da2Var;
+                        return zb2Var;
                     case 1:
-                        qi qiVar2 = nativeGameActivity.b0;
-                        if (qiVar2 != null) {
-                            qiVar2.dismiss();
+                        wi wiVar2 = nativeGameActivity.b0;
+                        if (wiVar2 != null) {
+                            wiVar2.dismiss();
                         }
-                        return da2Var;
+                        return zb2Var;
                     case 2:
                         int i3 = NativeGameActivity.c0;
                         nativeGameActivity.finish();
-                        return da2Var;
+                        return zb2Var;
                     default:
-                        xb1 xb1Var5 = nativeGameActivity.a1;
-                        if (xb1Var5 == null) {
-                            jq0.c3("game");
+                        bd1 bd1Var5 = nativeGameActivity.a1;
+                        if (bd1Var5 == null) {
+                            yq0.d2("game");
                             throw null;
                         }
-                        xb1Var5.l(true);
-                        xb1Var5.c.a();
-                        return da2Var;
+                        bd1Var5.n(true);
+                        bd1Var5.c.a();
+                        return zb2Var;
                 }
             }
         });
-        frameLayoutSs.setTag("game.back");
-        linearLayout.addView(frameLayoutSs);
+        frameLayoutXx.setTag("game.back");
+        linearLayout.addView(frameLayoutXx);
         LinearLayout linearLayout2 = new LinearLayout(this);
         linearLayout2.setOrientation(1);
-        xb1 xb1Var4 = this.a1;
-        if (xb1Var4 != null) {
-            TextView textView2 = xb1Var4.jj;
+        bd1 bd1Var4 = this.a1;
+        if (bd1Var4 != null) {
+            TextView textView2 = bd1Var4.jj;
             if (textView2 == null) {
-                jq0.c3("titleView");
+                yq0.d2("titleView");
                 throw null;
             }
             linearLayout2.addView(textView2);
-            xb1 xb1Var5 = this.a1;
-            if (xb1Var5 != null) {
-                linearLayout2.addView(xb1Var5.c1());
+            bd1 bd1Var5 = this.a1;
+            if (bd1Var5 != null) {
+                linearLayout2.addView(bd1Var5.c1());
                 LinearLayout.LayoutParams layoutParams = new LinearLayout.LayoutParams(0, -2, 1.0f);
                 layoutParams.setMarginStart(uu(this, 12));
                 layoutParams.setMarginEnd(uu(this, 12));
@@ -497,37 +498,37 @@ public final class NativeGameActivity extends l4 {
                 }
                 String string2 = getString(i2);
                 string2.getClass();
-                FrameLayout frameLayoutSs2 = uq1.ss(this, i, string2, 44, new w((Object) this, (byte) 18));
-                frameLayoutSs2.setTag("rb.theme");
+                FrameLayout frameLayoutXx2 = z90.xx(this, i, string2, 44, new w((Object) this, (byte) 18));
+                frameLayoutXx2.setTag("rb.theme");
                 LinearLayout.LayoutParams layoutParams2 = new LinearLayout.LayoutParams(uu(this, 44), uu(this, 44));
                 layoutParams2.setMarginEnd(uu(this, 10));
-                linearLayout.addView(frameLayoutSs2, layoutParams2);
+                linearLayout.addView(frameLayoutXx2, layoutParams2);
                 String string3 = getString(com.aero.khod.R.string.rb_game_settings);
                 string3.getClass();
-                FrameLayout frameLayoutSs3 = uq1.ss(this, com.aero.khod.R.drawable.lc_sliders, string3, 44, new uj0(this) { // from class: k51
+                FrameLayout frameLayoutXx3 = z90.xx(this, com.aero.khod.R.drawable.lc_sliders, string3, 44, new gk0(this) { // from class: c61
                     public final /* synthetic */ NativeGameActivity d;
 
                     {
                         this.d = this;
                     }
 
-                    @Override // defpackage.uj0
+                    @Override // defpackage.gk0
                     public final Object a() {
                         Typeface typefaceCreate;
                         byte b5 = b;
                         NativeGameActivity nativeGameActivity = this.d;
-                        da2 da2Var = da2.a;
+                        zb2 zb2Var = zb2.a;
                         switch (b5) {
                             case 0:
                                 NativeGameActivity nativeGameActivity2 = this.d;
-                                qi qiVar = nativeGameActivity2.b0;
-                                if (qiVar == null || !qiVar.isShowing()) {
-                                    xb1 xb1Var6 = nativeGameActivity2.a1;
-                                    if (xb1Var6 == null) {
-                                        jq0.c3("game");
+                                wi wiVar = nativeGameActivity2.b0;
+                                if (wiVar == null || !wiVar.isShowing()) {
+                                    bd1 bd1Var6 = nativeGameActivity2.a1;
+                                    if (bd1Var6 == null) {
+                                        yq0.d2("game");
                                         throw null;
                                     }
-                                    LinearLayout linearLayout3 = xb1Var6.nn;
+                                    LinearLayout linearLayout3 = bd1Var6.nn;
                                     ViewParent parent = linearLayout3.getParent();
                                     ViewGroup viewGroup = parent instanceof ViewGroup ? (ViewGroup) parent : null;
                                     if (viewGroup != null) {
@@ -544,15 +545,15 @@ public final class NativeGameActivity extends l4 {
                                     textView3.setText(string4);
                                     byte b6 = 2;
                                     textView3.setTextSize(2, 20.0f);
-                                    Typeface typeface = uq1.g;
+                                    Typeface typeface = z90.kk;
                                     if (typeface == null) {
-                                        ThreadLocal threadLocal = tp1.a;
-                                        Typeface typefaceA = nativeGameActivity2.isRestricted() ? null : tp1.a(nativeGameActivity2, com.aero.khod.R.font.jakarta, new TypedValue(), 0, null, false);
+                                        ThreadLocal threadLocal = jr1.a;
+                                        Typeface typefaceA = nativeGameActivity2.isRestricted() ? null : jr1.a(nativeGameActivity2, com.aero.khod.R.font.jakarta, new TypedValue(), 0, null, false);
                                         if (typefaceA == null) {
                                             typefaceA = Typeface.DEFAULT;
                                         }
                                         typeface = typefaceA;
-                                        uq1.g = typeface;
+                                        z90.kk = typeface;
                                     }
                                     if (Build.VERSION.SDK_INT >= 28) {
                                         typefaceCreate = Typeface.create(typeface, 800, false);
@@ -567,80 +568,80 @@ public final class NativeGameActivity extends l4 {
                                     textView3.setLineSpacing(0.0f, 1.18f);
                                     Context context3 = textView3.getContext();
                                     context3.getClass();
-                                    int iB3 = q90.b3(context3, 20);
+                                    int iD3 = z90.d3(context3, 20);
                                     Context context4 = textView3.getContext();
                                     context4.getClass();
-                                    int iB4 = q90.b3(context4, 4);
+                                    int iD4 = z90.d3(context4, 4);
                                     Context context5 = textView3.getContext();
                                     context5.getClass();
-                                    int iB5 = q90.b3(context5, 20);
+                                    int iD5 = z90.d3(context5, 20);
                                     Context context6 = textView3.getContext();
                                     context6.getClass();
-                                    textView3.setPadding(iB3, iB4, iB5, q90.b3(context6, 4));
+                                    textView3.setPadding(iD3, iD4, iD5, z90.d3(context6, 4));
                                     linearLayout4.addView(textView3);
                                     linearLayout4.addView(nestedScrollView, new LinearLayout.LayoutParams(-1, -2));
-                                    qi qiVarU = q90.u(nativeGameActivity2, linearLayout4);
-                                    qiVarU.setOnDismissListener(new cc0(linearLayout3, nativeGameActivity2, qiVarU, b6));
-                                    qiVarU.show();
-                                    nativeGameActivity2.b0 = qiVarU;
+                                    wi wiVarQ = z90.Q(nativeGameActivity2, linearLayout4);
+                                    wiVarQ.setOnDismissListener(new oc0(linearLayout3, nativeGameActivity2, wiVarQ, b6));
+                                    wiVarQ.show();
+                                    nativeGameActivity2.b0 = wiVarQ;
                                 }
-                                return da2Var;
+                                return zb2Var;
                             case 1:
-                                qi qiVar2 = nativeGameActivity.b0;
-                                if (qiVar2 != null) {
-                                    qiVar2.dismiss();
+                                wi wiVar2 = nativeGameActivity.b0;
+                                if (wiVar2 != null) {
+                                    wiVar2.dismiss();
                                 }
-                                return da2Var;
+                                return zb2Var;
                             case 2:
                                 int i3 = NativeGameActivity.c0;
                                 nativeGameActivity.finish();
-                                return da2Var;
+                                return zb2Var;
                             default:
-                                xb1 xb1Var7 = nativeGameActivity.a1;
-                                if (xb1Var7 == null) {
-                                    jq0.c3("game");
+                                bd1 bd1Var7 = nativeGameActivity.a1;
+                                if (bd1Var7 == null) {
+                                    yq0.d2("game");
                                     throw null;
                                 }
-                                xb1Var7.l(true);
-                                xb1Var7.c.a();
-                                return da2Var;
+                                bd1Var7.n(true);
+                                bd1Var7.c.a();
+                                return zb2Var;
                         }
                     }
                 });
-                frameLayoutSs3.setTag("game.settings");
-                linearLayout.addView(frameLayoutSs3);
-                xb1 xb1Var6 = this.a1;
-                if (xb1Var6 == null) {
-                    jq0.c3("game");
+                frameLayoutXx3.setTag("game.settings");
+                linearLayout.addView(frameLayoutXx3);
+                bd1 bd1Var6 = this.a1;
+                if (bd1Var6 == null) {
+                    yq0.d2("game");
                     throw null;
                 }
-                xb1Var6.h = new l2(linearLayout2, frameLayoutSs3, (byte) 19);
+                bd1Var6.h = new l2(linearLayout2, frameLayoutXx3, (byte) 19);
                 FrameLayout frameLayout = new FrameLayout(this);
                 frameLayout.setBackgroundColor(getColor(com.aero.khod.R.color.rb_bg));
                 FrameLayout frameLayout2 = new FrameLayout(this);
                 frameLayout2.setPadding(0, 0, 0, uu(this, 88));
-                xb1 xb1Var7 = this.a1;
-                if (xb1Var7 != null) {
-                    LinearLayout linearLayout3 = xb1Var7.ll;
+                bd1 bd1Var7 = this.a1;
+                if (bd1Var7 != null) {
+                    LinearLayout linearLayout3 = bd1Var7.ll;
                     if (linearLayout3 == null) {
-                        jq0.c3("content");
+                        yq0.d2("content");
                         throw null;
                     }
-                    if (xb1Var7 != null) {
-                        h51 h51Var = xb1Var7.tt;
-                        if (h51Var == null) {
-                            jq0.c3("board");
+                    if (bd1Var7 != null) {
+                        z51 z51Var = bd1Var7.tt;
+                        if (z51Var == null) {
+                            yq0.d2("board");
                             throw null;
                         }
-                        View view = xb1Var7.mm;
+                        View view = bd1Var7.mm;
                         if (view == null) {
-                            jq0.c3("boardBlock");
+                            yq0.d2("boardBlock");
                             throw null;
                         }
-                        if (xb1Var7 != null) {
-                            int i3 = (xb1Var7.b.a ? 60 : 0) + 126;
-                            if (xb1Var7 != null) {
-                                final g4 g4Var = new g4(2, xb1Var7, xb1.class, "fit", "fit(II)V", 0, (byte) 3);
+                        if (bd1Var7 != null) {
+                            int i3 = (bd1Var7.b.a ? 60 : 0) + 126;
+                            if (bd1Var7 != null) {
+                                final g4 g4Var = new g4(2, bd1Var7, bd1.class, "fit", "fit(II)V", 0, (byte) 3);
                                 Configuration configuration = getResources().getConfiguration();
                                 final float f = getResources().getDisplayMetrics().density;
                                 int i4 = configuration.screenWidthDp;
@@ -655,7 +656,7 @@ public final class NativeGameActivity extends l4 {
                                     final ScrollView scrollView = new ScrollView(this);
                                     scrollView.setFillViewport(true);
                                     scrollView.addView(linearLayout3);
-                                    scrollView.addOnLayoutChangeListener(new View.OnLayoutChangeListener() { // from class: x51
+                                    scrollView.addOnLayoutChangeListener(new View.OnLayoutChangeListener() { // from class: p61
                                         @Override // android.view.View.OnLayoutChangeListener
                                         public final void onLayoutChange(View view2, int i6, int i7, int i8, int i9, int i10, int i11, int i12, int i13) {
                                             final int i14 = i8 - i6;
@@ -663,17 +664,17 @@ public final class NativeGameActivity extends l4 {
                                             if (i14 == i12 - i10 && i15 == i13 - i11) {
                                                 return;
                                             }
-                                            final jk0 jk0Var = g4Var;
+                                            final vk0 vk0Var = g4Var;
                                             final float f2 = f;
-                                            scrollView.post(new Runnable() { // from class: y51
+                                            scrollView.post(new Runnable() { // from class: q61
                                                 @Override // java.lang.Runnable
                                                 public final void run() {
-                                                    jk0Var.g(Integer.valueOf(i15), Integer.valueOf(Math.min(i14, (int) (640.0f * f2))));
+                                                    vk0Var.g(Integer.valueOf(i15), Integer.valueOf(Math.min(i14, (int) (640.0f * f2))));
                                                 }
                                             });
                                         }
                                     });
-                                    viewD = jq0.d(this, linearLayout, scrollView);
+                                    viewH = qj2.h(this, linearLayout, scrollView);
                                 } else {
                                     ViewParent parent = view.getParent();
                                     ViewGroup viewGroup = parent instanceof ViewGroup ? (ViewGroup) parent : null;
@@ -683,56 +684,56 @@ public final class NativeGameActivity extends l4 {
                                     ScrollView scrollView2 = new ScrollView(this);
                                     scrollView2.setFillViewport(true);
                                     scrollView2.addView(linearLayout3);
-                                    viewD = new z51(this, view, h51Var, jq0.d(this, linearLayout, scrollView2), (int) (i3 * f));
+                                    viewH = new r61(this, view, z51Var, qj2.h(this, linearLayout, scrollView2), (int) (i3 * f));
                                 }
                                 LinearLayout linearLayout4 = new LinearLayout(this);
                                 linearLayout4.setOrientation(1);
-                                linearLayout4.addView(viewD, new LinearLayout.LayoutParams(-1, -1));
-                                e40 e40Var = new e40((byte) 14);
-                                WeakHashMap weakHashMap = qc2.a;
-                                ic2.ii(linearLayout4, e40Var);
+                                linearLayout4.addView(viewH, new LinearLayout.LayoutParams(-1, -1));
+                                m40 m40Var = new m40((byte) 14);
+                                WeakHashMap weakHashMap = le2.a;
+                                de2.ii(linearLayout4, m40Var);
                                 frameLayout2.addView(linearLayout4, new FrameLayout.LayoutParams(-1, -1));
                                 this.a3 = frameLayout2;
                                 frameLayout.addView(frameLayout2, new FrameLayout.LayoutParams(-1, -1));
-                                zb0 zb0Var = new zb0(this, no0.PLAY, new bk(this, (byte) 6));
-                                this.a2 = zb0Var;
-                                frameLayout.addView((LinearLayout) zb0Var.c, zb0.b(zb0Var));
-                                zb0 zb0Var2 = this.a2;
-                                if (zb0Var2 == null) {
-                                    jq0.c3("nav");
+                                lc0 lc0Var = new lc0(this, ap0.PLAY, new jk(this, (byte) 6));
+                                this.a2 = lc0Var;
+                                frameLayout.addView((LinearLayout) lc0Var.c, lc0.b(lc0Var));
+                                lc0 lc0Var2 = this.a2;
+                                if (lc0Var2 == null) {
+                                    yq0.d2("nav");
                                     throw null;
                                 }
-                                ic2.ii((LinearLayout) zb0Var2.c, new v7(this, (byte) 12));
+                                de2.ii((LinearLayout) lc0Var2.c, new v7(this, (byte) 12));
                                 setContentView(frameLayout);
-                                xb1 xb1Var8 = this.a1;
-                                if (xb1Var8 != null) {
-                                    xb1Var8.l(false);
+                                bd1 bd1Var8 = this.a1;
+                                if (bd1Var8 != null) {
+                                    bd1Var8.n(false);
                                     return;
                                 } else {
-                                    jq0.c3("game");
+                                    yq0.d2("game");
                                     throw null;
                                 }
                             }
                         }
-                        jq0.c3("game");
+                        yq0.d2("game");
                         throw null;
                     }
                 }
-                jq0.c3("game");
+                yq0.d2("game");
                 throw null;
             }
         }
-        jq0.c3("game");
+        yq0.d2("game");
         throw null;
     }
 
     @Override // defpackage.l4, android.app.Activity
     public final void onDestroy() {
-        qi qiVar = this.b0;
-        if (qiVar != null) {
-            qiVar.setOnDismissListener(null);
+        wi wiVar = this.b0;
+        if (wiVar != null) {
+            wiVar.setOnDismissListener(null);
         }
-        gr1.a(this.b0);
+        ws1.a(this.b0);
         this.b0 = null;
         super.onDestroy();
     }
@@ -753,13 +754,13 @@ public final class NativeGameActivity extends l4 {
             finish();
             return;
         }
-        zb0 zb0Var = this.a2;
-        if (zb0Var != null) {
-            no0 no0Var = (no0) zb0Var.h;
-            no0 no0Var2 = no0.PLAY;
-            if (no0Var != no0Var2) {
-                zb0Var.h = no0Var2;
-                zb0Var.a();
+        lc0 lc0Var = this.a2;
+        if (lc0Var != null) {
+            ap0 ap0Var = (ap0) lc0Var.h;
+            ap0 ap0Var2 = ap0.PLAY;
+            if (ap0Var != ap0Var2) {
+                lc0Var.h = ap0Var2;
+                lc0Var.a();
             }
         }
     }
@@ -767,12 +768,12 @@ public final class NativeGameActivity extends l4 {
     @Override // androidx.activity.ComponentActivity, android.app.Activity
     public final void onSaveInstanceState(Bundle bundle) {
         bundle.getClass();
-        xb1 xb1Var = this.a1;
-        if (xb1Var == null) {
-            jq0.c3("game");
+        bd1 bd1Var = this.a1;
+        if (bd1Var == null) {
+            yq0.d2("game");
             throw null;
         }
-        xb1Var.z(bundle);
+        bd1Var.B(bundle);
         super.onSaveInstanceState(bundle);
     }
 }

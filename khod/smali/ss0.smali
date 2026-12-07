@@ -1,308 +1,167 @@
-.class public final Lss0;
+.class public final synthetic Lss0;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Lq0;
 
 
 # instance fields
-.field public final a:Ljava/util/ArrayList;
+.field public final synthetic c:B
 
-.field public final b:Ljava/util/ArrayList;
-
-.field public final c:I
-
-.field public final d:I
+.field public final synthetic d:Lcom/chess/assistant/play/LibraryActivity;
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/ArrayList;Ljava/util/ArrayList;II)V
+.method public synthetic constructor <init>(Lcom/chess/assistant/play/LibraryActivity;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p2, p0, Lss0;->c:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lss0;->d:Lcom/chess/assistant/play/LibraryActivity;
+
     .line 4
-    iput-object p1, p0, Lss0;->a:Ljava/util/ArrayList;
-
     .line 5
-    .line 6
-    iput-object p2, p0, Lss0;->b:Ljava/util/ArrayList;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    iput p3, p0, Lss0;->c:I
-
-    .line 9
-    .line 10
-    iput p4, p0, Lss0;->d:I
-
-    .line 11
-    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 2
+.method public final b(Ljava/lang/Object;)V
+    .locals 8
 
     .line 1
-    if-eq p0, p1, :cond_1
+    iget-byte v0, p0, Lss0;->c:B
 
     .line 2
     .line 3
-    instance-of v0, p1, Lss0;
+    const/4 v1, 0x3
 
     .line 4
-    .line 5
-    if-eqz v0, :cond_0
+    packed-switch v0, :pswitch_data_0
 
+    .line 5
     .line 6
     .line 7
-    check-cast p1, Lss0;
+    move-object v4, p1
 
     .line 8
+    check-cast v4, Landroid/net/Uri;
+
     .line 9
-    iget-object v0, p0, Lss0;->a:Ljava/util/ArrayList;
-
     .line 10
+    iget-object v3, p0, Lss0;->d:Lcom/chess/assistant/play/LibraryActivity;
+
     .line 11
-    iget-object v1, p1, Lss0;->a:Ljava/util/ArrayList;
-
     .line 12
+    iget-object v5, v3, Lcom/chess/assistant/play/LibraryActivity;->e2:Ljava/lang/String;
+
     .line 13
-    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
     .line 14
-    .line 15
-    .line 16
-    move-result v0
+    const/4 v6, 0x0
 
+    .line 15
+    iput-object v6, v3, Lcom/chess/assistant/play/LibraryActivity;->e2:Ljava/lang/String;
+
+    .line 16
     .line 17
-    if-eqz v0, :cond_0
+    if-eqz v5, :cond_0
 
     .line 18
     .line 19
-    iget-object v0, p0, Lss0;->b:Ljava/util/ArrayList;
+    invoke-static {v3}, Lbb2;->ss(Liu0;)Lcu0;
 
     .line 20
     .line 21
-    iget-object v1, p1, Lss0;->b:Ljava/util/ArrayList;
-
     .line 22
+    move-result-object p0
+
     .line 23
-    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+    new-instance v2, Lqc;
 
     .line 24
     .line 25
-    .line 26
-    move-result v0
+    const/16 v7, 0x8
 
+    .line 26
     .line 27
-    if-eqz v0, :cond_0
+    invoke-direct/range {v2 .. v7}, Lqc;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ls10;B)V
 
     .line 28
     .line 29
-    iget v0, p0, Lss0;->c:I
-
     .line 30
-    .line 31
-    iget v1, p1, Lss0;->c:I
+    invoke-static {p0, v6, v2, v1}, Lwr;->vv(Lv20;Lq20;Lvk0;I)Lyy1;
 
+    .line 31
     .line 32
     .line 33
-    if-ne v0, v1, :cond_0
-
-    .line 34
-    .line 35
-    iget p0, p0, Lss0;->d:I
-
-    .line 36
-    .line 37
-    iget p1, p1, Lss0;->d:I
-
-    .line 38
-    .line 39
-    if-eq p0, p1, :cond_1
-
-    .line 40
-    .line 41
     :cond_0
-    const/4 p0, 0x0
-
-    .line 42
-    return p0
-
-    .line 43
-    :cond_1
-    const/4 p0, 0x1
-
-    .line 44
-    return p0
-.end method
-
-.method public final hashCode()I
-    .locals 3
-
-    .line 1
-    iget-object v0, p0, Lss0;->a:Ljava/util/ArrayList;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    const/16 v1, 0x1f
-
-    .line 8
-    .line 9
-    mul-int/2addr v0, v1
-
-    .line 10
-    iget-object v2, p0, Lss0;->b:Ljava/util/ArrayList;
-
-    .line 11
-    .line 12
-    invoke-static {v2, v0, v1}, Lin0;->jj(Ljava/util/ArrayList;II)I
-
-    .line 13
-    .line 14
-    .line 15
-    move-result v0
-
-    .line 16
-    iget v2, p0, Lss0;->c:I
-
-    .line 17
-    .line 18
-    invoke-static {v2, v0, v1}, Lin0;->d(III)I
-
-    .line 19
-    .line 20
-    .line 21
-    move-result v0
-
-    .line 22
-    iget p0, p0, Lss0;->d:I
-
-    .line 23
-    .line 24
-    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
-
-    .line 25
-    .line 26
-    .line 27
-    move-result p0
-
-    .line 28
-    add-int/2addr p0, v0
-
-    .line 29
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "Plan(fresh="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object v1, p0, Lss0;->a:Ljava/util/ArrayList;
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    const-string v1, ", duplicates="
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    iget-object v1, p0, Lss0;->b:Ljava/util/ArrayList;
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 21
-    .line 22
-    .line 23
-    const-string v1, ", partial="
-
-    .line 24
-    .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 26
-    .line 27
-    .line 28
-    iget v1, p0, Lss0;->c:I
-
-    .line 29
-    .line 30
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 31
-    .line 32
-    .line 33
-    const-string v1, ", failures="
+    return-void
 
     .line 34
-    .line 35
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    :pswitch_0
+    check-cast p1, Landroid/net/Uri;
 
+    .line 35
     .line 36
+    sget v0, Lcom/chess/assistant/play/LibraryActivity;->f3:I
+
     .line 37
     .line 38
-    iget p0, p0, Lss0;->d:I
+    if-eqz p1, :cond_1
 
     .line 39
     .line 40
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    iget-object p0, p0, Lss0;->d:Lcom/chess/assistant/play/LibraryActivity;
 
     .line 41
     .line 42
-    .line 43
-    const-string p0, ")"
+    invoke-static {p0}, Lbb2;->ss(Liu0;)Lcu0;
 
+    .line 43
     .line 44
     .line 45
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object v0
 
     .line 46
+    new-instance v2, Lfe;
+
     .line 47
     .line 48
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    const/16 v3, 0xc
 
     .line 49
     .line 50
+    const/4 v4, 0x0
+
     .line 51
-    move-result-object p0
+    invoke-direct {v2, p0, p1, v4, v3}, Lfe;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ls10;B)V
 
     .line 52
-    return-object p0
+    .line 53
+    .line 54
+    invoke-static {v0, v4, v2, v1}, Lwr;->vv(Lv20;Lq20;Lvk0;I)Lyy1;
+
+    .line 55
+    .line 56
+    .line 57
+    :cond_1
+    return-void
+
+    .line 58
+    nop
+
+    .line 59
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

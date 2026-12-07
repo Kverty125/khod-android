@@ -1,38 +1,29 @@
 package defpackage;
 
-import android.window.BackEvent;
-import android.window.OnBackAnimationCallback;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class a11 implements OnBackAnimationCallback {
-    public final /* synthetic */ y01 a;
-    public final /* synthetic */ b11 b;
+public final class a11 {
+    public static final a11 c;
+    public static final a11 d;
+    public static final /* synthetic */ a11[] e;
 
-    public a11(b11 b11Var, y01 y01Var) {
-        this.b = b11Var;
-        this.a = y01Var;
+    static {
+        a11 a11Var = new a11("TAP", 0);
+        c = a11Var;
+        a11 a11Var2 = new a11("CORRECTED", 1);
+        d = a11Var2;
+        a11[] a11VarArr = {a11Var, a11Var2};
+        e = a11VarArr;
+        r40.qq(a11VarArr);
     }
 
-    public final void onBackCancelled() {
-        if (this.b.a != null) {
-            this.a.d();
-        }
+    public static a11 valueOf(String str) {
+        return (a11) Enum.valueOf(a11.class, str);
     }
 
-    public final void onBackInvoked() {
-        this.a.a();
-    }
-
-    public final void onBackProgressed(BackEvent backEvent) {
-        if (this.b.a != null) {
-            this.a.b(new dc(backEvent));
-        }
-    }
-
-    public final void onBackStarted(BackEvent backEvent) {
-        if (this.b.a != null) {
-            this.a.c(new dc(backEvent));
-        }
+    public static a11[] values() {
+        return (a11[]) e.clone();
     }
 }

@@ -1,114 +1,123 @@
-.class public Lwc0;
-.super Landroid/app/DialogFragment;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final enum Lwc0;
+.super Ljava/lang/Enum;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# instance fields
-.field public c:Landroid/app/AlertDialog;
+# static fields
+.field public static final enum c:Lwc0;
 
-.field public d:Landroid/content/DialogInterface$OnCancelListener;
+.field public static final enum d:Lwc0;
 
-.field public e:Landroid/app/AlertDialog;
+.field public static final synthetic e:[Lwc0;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 4
 
     .line 1
-    invoke-direct {p0}, Landroid/app/DialogFragment;-><init>()V
+    new-instance v0, Lwc0;
 
     .line 2
     .line 3
-    .line 4
-    return-void
-.end method
-
-
-# virtual methods
-.method public final onCancel(Landroid/content/DialogInterface;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lwc0;->d:Landroid/content/DialogInterface$OnCancelListener;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
+    const-string v1, "PLAY"
 
     .line 4
     .line 5
-    invoke-interface {p0, p1}, Landroid/content/DialogInterface$OnCancelListener;->onCancel(Landroid/content/DialogInterface;)V
+    const/4 v2, 0x0
 
     .line 6
-    .line 7
-    .line 8
-    :cond_0
-    return-void
-.end method
-
-.method public final onCreateDialog(Landroid/os/Bundle;)Landroid/app/Dialog;
-    .locals 1
-
-    .line 1
-    iget-object p1, p0, Lwc0;->c:Landroid/app/AlertDialog;
-
-    .line 2
-    .line 3
-    if-nez p1, :cond_0
-
-    .line 4
-    .line 5
-    const/4 p1, 0x0
-
-    .line 6
-    invoke-virtual {p0, p1}, Landroid/app/DialogFragment;->setShowsDialog(Z)V
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 7
     .line 8
     .line 9
-    iget-object p1, p0, Lwc0;->e:Landroid/app/AlertDialog;
+    sput-object v0, Lwc0;->c:Lwc0;
 
     .line 10
     .line 11
-    if-nez p1, :cond_0
+    new-instance v1, Lwc0;
 
     .line 12
     .line 13
-    new-instance p1, Landroid/app/AlertDialog$Builder;
+    const-string v2, "ANALYZE"
 
     .line 14
     .line 15
-    invoke-virtual {p0}, Landroid/app/Fragment;->getActivity()Landroid/app/Activity;
+    const/4 v3, 0x1
 
     .line 16
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 17
     .line 18
-    move-result-object v0
-
     .line 19
-    invoke-static {v0}, Lj40;->e(Ljava/lang/Object;)V
+    sput-object v1, Lwc0;->d:Lwc0;
 
     .line 20
     .line 21
-    .line 22
-    invoke-direct {p1, v0}, Landroid/app/AlertDialog$Builder;-><init>(Landroid/content/Context;)V
+    filled-new-array {v0, v1}, [Lwc0;
 
+    .line 22
     .line 23
     .line 24
+    move-result-object v0
+
     .line 25
-    invoke-virtual {p1}, Landroid/app/AlertDialog$Builder;->create()Landroid/app/AlertDialog;
+    sput-object v0, Lwc0;->e:[Lwc0;
 
     .line 26
     .line 27
+    invoke-static {v0}, Lr40;->qq([Ljava/lang/Enum;)Lhd0;
+
     .line 28
-    move-result-object p1
-
     .line 29
-    iput-object p1, p0, Lwc0;->e:Landroid/app/AlertDialog;
-
     .line 30
-    .line 31
-    :cond_0
-    return-object p1
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lwc0;
+    .locals 1
+
+    .line 1
+    const-class v0, Lwc0;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Lwc0;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[Lwc0;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lwc0;->e:[Lwc0;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lwc0;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

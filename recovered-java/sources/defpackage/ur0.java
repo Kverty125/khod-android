@@ -1,40 +1,47 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ur0 {
-    public final boolean a;
-    public final String b;
-    public final char c;
-    public final Integer d;
+public final class ur0 extends t9 {
+    public final rr0 b;
+    public nx0 c;
+    public final /* synthetic */ vr0 d;
+    public final /* synthetic */ xp0 e;
 
-    public ur0(boolean z, String str, char c, Integer num) {
-        this.a = z;
-        this.b = str;
-        this.c = c;
-        this.d = num;
+    public ur0(rr0 rr0Var, vr0 vr0Var, xp0 xp0Var) {
+        this.d = vr0Var;
+        this.e = xp0Var;
+        this.b = rr0Var;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // defpackage.t9
+    public final void a(Object obj, Object obj2) {
+        nx0 nx0Var = (nx0) obj;
+        boolean z = obj2 == null;
+        rr0 rr0Var = this.b;
+        nx0 nx0Var2 = z ? rr0Var : this.c;
+        if (nx0Var2 != null) {
+            AtomicReferenceFieldUpdater atomicReferenceFieldUpdater = nx0.c;
+            while (!atomicReferenceFieldUpdater.compareAndSet(nx0Var, this, nx0Var2)) {
+                if (atomicReferenceFieldUpdater.get(nx0Var) != this) {
+                    return;
+                }
+            }
+            if (z) {
+                nx0 nx0Var3 = this.c;
+                nx0Var3.getClass();
+                rr0Var.g(nx0Var3);
+            }
         }
-        if (!(obj instanceof ur0)) {
-            return false;
+    }
+
+    @Override // defpackage.t9
+    public final on c(Object obj) {
+        if (this.d.b2() == this.e) {
+            return null;
         }
-        ur0 ur0Var = (ur0) obj;
-        return this.a == ur0Var.a && jq0.b(this.b, ur0Var.b) && this.c == ur0Var.c && jq0.b(this.d, ur0Var.d);
-    }
-
-    public final int hashCode() {
-        int iHashCode = Boolean.hashCode(this.a) * 31;
-        String str = this.b;
-        int iHashCode2 = (Character.hashCode(this.c) + ((iHashCode + (str == null ? 0 : str.hashCode())) * 31)) * 31;
-        Integer num = this.d;
-        return iHashCode2 + (num != null ? num.hashCode() : 0);
-    }
-
-    public final String toString() {
-        return "LastTouch(ok=" + this.a + ", reason=" + this.b + ", cls=" + this.c + ", index=" + this.d + ")";
+        return yq0.b;
     }
 }

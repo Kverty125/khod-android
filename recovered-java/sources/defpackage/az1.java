@@ -1,262 +1,276 @@
 package defpackage;
 
+import android.content.Context;
+import android.content.res.Resources;
+import android.graphics.Rect;
+import android.view.Gravity;
+import android.view.KeyEvent;
+import android.view.LayoutInflater;
+import android.view.MenuItem;
+import android.view.View;
+import android.view.ViewGroup;
+import android.view.ViewTreeObserver;
+import android.widget.FrameLayout;
+import android.widget.PopupWindow;
+import android.widget.TextView;
 import com.aero.khod.R;
-import com.chess.assistant.study.StudyActivity;
-import java.io.InputStream;
-import java.util.ArrayList;
-import java.util.List;
-import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class az1 implements fk0 {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ StudyActivity d;
+public final class az1 extends b31 implements PopupWindow.OnDismissListener, View.OnKeyListener {
+    public final Context d;
+    public final t21 e;
+    public final q21 f;
+    public final boolean g;
+    public final int h;
+    public final int ii;
+    public final int jj;
+    public final h31 kk;
+    public c31 nn;
+    public View oo;
+    public View pp;
+    public i31 qq;
+    public ViewTreeObserver rr;
+    public boolean ss;
+    public boolean tt;
+    public int uu;
+    public boolean ww;
+    public final f6 ll = new f6(this, 3);
+    public final br mm = new br(this, 5);
+    public int vv = 0;
 
-    public /* synthetic */ az1(StudyActivity studyActivity, byte b) {
-        this.c = b;
-        this.d = studyActivity;
+    public az1(int i, int i2, t21 t21Var, Context context, View view, boolean z) {
+        this.d = context;
+        this.e = t21Var;
+        this.g = z;
+        this.f = new q21(t21Var, LayoutInflater.from(context), z, R.layout.abc_popup_menu_item_layout);
+        this.ii = i;
+        this.jj = i2;
+        Resources resources = context.getResources();
+        this.h = Math.max(resources.getDisplayMetrics().widthPixels / 2, resources.getDimensionPixelSize(R.dimen.abc_config_prefDialogWidth));
+        this.oo = view;
+        this.kk = new h31(context, null, i, i2);
+        t21Var.b(this, context);
     }
 
-    /* JADX WARN: Code duplicated, block: B:101:0x01ae  */
-    /* JADX WARN: Code duplicated, block: B:103:0x01b2  */
-    /* JADX WARN: Code duplicated, block: B:140:0x0173 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:142:0x0160 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:77:0x0166  */
-    /* JADX WARN: Code duplicated, block: B:82:0x017b  */
-    /* JADX WARN: Code duplicated, block: B:91:0x0195  */
-    /* JADX WARN: Code duplicated, block: B:93:0x019b  */
-    /* JADX WARN: Code duplicated, block: B:96:0x01a4  */
-    /* JADX WARN: Code duplicated, block: B:99:0x01aa  */
-    /* JADX WARN: Type inference fix 'apply assigned field type' failed
-    java.lang.UnsupportedOperationException: ArgType.getObject(), call class: class jadx.core.dex.instructions.args.ArgType$UnknownArg
-    	at jadx.core.dex.instructions.args.ArgType.getObject(ArgType.java:596)
-    	at jadx.core.dex.attributes.nodes.ClassTypeVarsAttr.getTypeVarsMapFor(ClassTypeVarsAttr.java:35)
-    	at jadx.core.dex.nodes.utils.TypeUtils.replaceClassGenerics(TypeUtils.java:177)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.insertExplicitUseCast(FixTypesVisitor.java:397)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryFieldTypeWithNewCasts(FixTypesVisitor.java:359)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
-     */
-    @Override // defpackage.fk0
-    public final Object h(Object obj) {
-        Object yp1Var;
-        String string;
-        ArrayList arrayList;
-        h51 h51Var;
-        Integer selected;
-        h51 h51Var2;
-        List<wv0> list;
-        h51 h51Var3;
-        int i;
-        nd0 nd0Var;
-        byte b = this.c;
-        boolean zIsUpperCase = false;
-        StudyActivity studyActivity = this.d;
-        str = null;
-        String str = null;
-        switch (b) {
-            case 0:
-                String str2 = (String) obj;
-                ap1 ap1Var = StudyActivity.e3;
-                str2.getClass();
-                try {
-                    yp1Var = studyActivity.getAssets().open(str2);
-                    break;
-                } catch (Throwable th) {
-                    yp1Var = new yp1(th);
-                }
-                return (InputStream) (yp1Var instanceof yp1 ? null : yp1Var);
-            case 1:
-                he0 he0Var = (he0) obj;
-                ap1 ap1Var2 = StudyActivity.e3;
-                he0Var.getClass();
-                int i2 = he0Var.e;
-                int i3 = he0Var.d;
-                String string2 = studyActivity.getString(jq0.b(he0Var.a, "chess") ? R.string.native_chess : R.string.native_draughts);
-                Map map = jz1.a;
-                String str3 = he0Var.c;
-                str3.getClass();
-                Integer num = (Integer) jz1.a.get(str3);
-                if (num != null && (string = studyActivity.getString(num.intValue())) != null) {
-                    str3 = string;
-                }
-                Integer numValueOf = Integer.valueOf(i3);
-                Integer numValueOf2 = Integer.valueOf(i2);
-                Integer numValueOf3 = i3 != 0 ? Integer.valueOf(((i3 / 2) + (i2 * 100)) / i3) : null;
-                String string3 = studyActivity.getString(R.string.study_progress_line, string2, str3, numValueOf, numValueOf2, Integer.valueOf(numValueOf3 != null ? numValueOf3.intValue() : 0));
-                string3.getClass();
-                return string3;
-            case 2:
-                Integer num2 = (Integer) obj;
-                int iIntValue = num2.intValue();
-                le0 le0Var = studyActivity.d1;
-                if (le0Var != null && !le0Var.c()) {
-                    List listE = le0Var.b.e();
-                    h51 h51Var4 = studyActivity.a1;
-                    if (h51Var4 == null) {
-                        jq0.c3("board");
-                        throw null;
-                    }
-                    if (h51Var4.getSelected() == null) {
-                        arrayList = new ArrayList();
-                        for (Object obj2 : listE) {
-                            if (((wv0) obj2).a() == iIntValue) {
-                                arrayList.add(obj2);
-                            }
-                        }
-                        h51Var = studyActivity.a1;
-                        if (h51Var != null) {
-                            jq0.c3("board");
-                            throw null;
-                        }
-                        selected = h51Var.getSelected();
-                        if ((selected == null && selected.intValue() == iIntValue) || arrayList.isEmpty()) {
-                        }
-                        h51Var.setSelected(num2);
-                        h51Var2 = studyActivity.a1;
-                        if (h51Var2 != null) {
-                            jq0.c3("board");
-                            throw null;
-                        }
-                        list = arrayList;
-                        if (h51Var2.getSelected() == null) {
-                            list = za0.c;
-                        }
-                        h51Var2.setChoices(list);
-                        h51Var3 = studyActivity.a1;
-                        if (h51Var3 != null) {
-                            jq0.c3("board");
-                            throw null;
-                        }
-                        h51Var3.h();
-                    } else {
-                        h51 h51Var5 = studyActivity.a1;
-                        if (h51Var5 == null) {
-                            jq0.c3("board");
-                            throw null;
-                        }
-                        dn dnVarC = d41.c(iIntValue, h51Var5.getChoices());
-                        if (dnVarC instanceof bn) {
-                            studyActivity.yy(((bn) dnVarC).a.a);
-                        } else if (dnVarC instanceof zm) {
-                            v1 v1Var = new v1(studyActivity);
-                            zm zmVar = (zm) dnVarC;
-                            ArrayList arrayList2 = zmVar.a;
-                            if (arrayList2.isEmpty()) {
-                                i = R.string.native_choose_path;
-                            } else {
-                                int size = arrayList2.size();
-                                int i4 = 0;
-                                while (true) {
-                                    if (i4 < size) {
-                                        Object obj3 = arrayList2.get(i4);
-                                        i4++;
-                                        if (((wv0) obj3).d != null) {
-                                            i = R.string.native_promote;
-                                        }
-                                    } else {
-                                        i = R.string.native_choose_path;
-                                    }
-                                }
-                            }
-                            v1Var.mm(i);
-                            ArrayList arrayList3 = new ArrayList(py.no(arrayList2, 10));
-                            int size2 = arrayList2.size();
-                            int i5 = 0;
-                            while (i5 < size2) {
-                                Object obj4 = arrayList2.get(i5);
-                                i5++;
-                                arrayList3.add(((wv0) obj4).c);
-                            }
-                            v1Var.h((CharSequence[]) arrayList3.toArray(new String[0]), new wh(studyActivity, zmVar, (byte) 11));
-                            v1Var.jj(R.string.native_cancel, null);
-                            v1Var.nn();
-                        } else {
-                            if (dnVarC instanceof cn) {
-                                h51 h51Var6 = studyActivity.a1;
-                                if (h51Var6 != null) {
-                                    h51Var6.setChoices(((cn) dnVarC).a);
-                                    h51 h51Var7 = studyActivity.a1;
-                                    if (h51Var7 != null) {
-                                        h51Var7.setSelected(num2);
-                                        h51 h51Var8 = studyActivity.a1;
-                                        if (h51Var8 != null) {
-                                            h51Var8.h();
-                                        }
-                                    }
-                                }
-                                jq0.c3("board");
-                                throw null;
-                            }
-                            if (dnVarC != null) {
-                                e40.oo();
-                                return null;
-                            }
-                            arrayList = new ArrayList();
-                            while (r3.hasNext()) {
-                                if (((wv0) obj2).a() == iIntValue) {
-                                    arrayList.add(obj2);
-                                }
-                            }
-                            h51Var = studyActivity.a1;
-                            if (h51Var != null) {
-                                jq0.c3("board");
-                                throw null;
-                            }
-                            selected = h51Var.getSelected();
-                            num2 = selected == null ? null : null;
-                            h51Var.setSelected(num2);
-                            h51Var2 = studyActivity.a1;
-                            if (h51Var2 != null) {
-                                jq0.c3("board");
-                                throw null;
-                            }
-                            list = arrayList;
-                            if (h51Var2.getSelected() == null) {
-                                list = za0.c;
-                            }
-                            h51Var2.setChoices(list);
-                            h51Var3 = studyActivity.a1;
-                            if (h51Var3 != null) {
-                                jq0.c3("board");
-                                throw null;
-                            }
-                            h51Var3.h();
-                        }
-                    }
-                }
-                return da2.a;
-            default:
-                char cCharValue = ((Character) obj).charValue();
-                ap1 ap1Var3 = StudyActivity.e3;
-                if (cCharValue == '.') {
-                    String string4 = studyActivity.getString(R.string.native_empty);
-                    string4.getClass();
-                    return string4;
-                }
-                le0 le0Var2 = studyActivity.d1;
-                if (le0Var2 != null && (nd0Var = le0Var2.a) != null) {
-                    str = nd0Var.b;
-                }
-                boolean zB = jq0.b(str, "draughts");
-                int iL = 6;
-                if (!zB) {
-                    iL = my1.l("pnbrqk", Character.toLowerCase(cCharValue), 0, 6);
-                    if (iL < 0) {
-                        iL = 0;
-                    }
-                } else if (cCharValue == 'M' || cCharValue == 'W') {
-                    iL = 7;
-                }
-                if (!zB) {
-                    zIsUpperCase = Character.isUpperCase(cCharValue);
-                } else if (cCharValue == 'w' || cCharValue == 'W') {
-                    zIsUpperCase = true;
-                }
-                String string5 = studyActivity.getString(R.string.native_piece, studyActivity.getString(zIsUpperCase ? R.string.native_light : R.string.native_dark), studyActivity.getResources().getStringArray(R.array.native_piece_names)[iL]);
-                string5.getClass();
-                return string5;
+    @Override // defpackage.j31
+    public final void a(t21 t21Var, boolean z) {
+        if (t21Var == this.e) {
+            dismiss();
+            i31 i31Var = this.qq;
+            if (i31Var != null) {
+                i31Var.a(t21Var, z);
+            }
         }
+    }
+
+    @Override // defpackage.dx1
+    public final boolean b() {
+        return !this.ss && this.kk.a1.isShowing();
+    }
+
+    @Override // defpackage.dx1
+    public final void d() {
+        View view;
+        if (b()) {
+            return;
+        }
+        if (this.ss || (view = this.oo) == null) {
+            m40.f("StandardMenuPopup cannot be used without an anchor");
+            return;
+        }
+        this.pp = view;
+        h31 h31Var = this.kk;
+        y5 y5Var = h31Var.a1;
+        y5 y5Var2 = h31Var.a1;
+        y5Var.setOnDismissListener(this);
+        h31Var.rr = this;
+        h31Var.a0 = true;
+        y5Var2.setFocusable(true);
+        View view2 = this.pp;
+        boolean z = this.rr == null;
+        ViewTreeObserver viewTreeObserver = view2.getViewTreeObserver();
+        this.rr = viewTreeObserver;
+        if (z) {
+            viewTreeObserver.addOnGlobalLayoutListener(this.ll);
+        }
+        view2.addOnAttachStateChangeListener(this.mm);
+        h31Var.qq = view2;
+        h31Var.nn = this.vv;
+        boolean z2 = this.tt;
+        Context context = this.d;
+        q21 q21Var = this.f;
+        if (!z2) {
+            this.uu = b31.mm(q21Var, context, this.h);
+            this.tt = true;
+        }
+        h31Var.rr(this.uu);
+        y5Var2.setInputMethodMode(2);
+        Rect rect = this.c;
+        h31Var.zz = rect != null ? new Rect(rect) : null;
+        h31Var.d();
+        n90 n90Var = h31Var.e;
+        n90Var.setOnKeyListener(this);
+        if (this.ww) {
+            t21 t21Var = this.e;
+            if (t21Var.mm != null) {
+                FrameLayout frameLayout = (FrameLayout) LayoutInflater.from(context).inflate(R.layout.abc_popup_menu_header_item_layout, (ViewGroup) n90Var, false);
+                TextView textView = (TextView) frameLayout.findViewById(android.R.id.title);
+                if (textView != null) {
+                    textView.setText(t21Var.mm);
+                }
+                frameLayout.setEnabled(false);
+                n90Var.addHeaderView(frameLayout, null, false);
+            }
+        }
+        h31Var.qq(q21Var);
+        h31Var.d();
+    }
+
+    @Override // defpackage.dx1
+    public final void dismiss() {
+        if (b()) {
+            this.kk.dismiss();
+        }
+    }
+
+    @Override // defpackage.j31
+    public final void e(i31 i31Var) {
+        this.qq = i31Var;
+    }
+
+    @Override // defpackage.j31
+    public final void g() {
+        this.tt = false;
+        q21 q21Var = this.f;
+        if (q21Var != null) {
+            q21Var.notifyDataSetChanged();
+        }
+    }
+
+    @Override // defpackage.dx1
+    public final n90 h() {
+        return this.kk.e;
+    }
+
+    @Override // defpackage.j31
+    public final boolean jj(g22 g22Var) {
+        boolean z;
+        if (g22Var.hasVisibleItems()) {
+            d31 d31Var = new d31(this.ii, this.jj, g22Var, this.d, this.pp, this.g);
+            i31 i31Var = this.qq;
+            d31Var.ii = i31Var;
+            b31 b31Var = d31Var.jj;
+            if (b31Var != null) {
+                b31Var.e(i31Var);
+            }
+            int size = g22Var.f.size();
+            int i = 0;
+            while (true) {
+                if (i >= size) {
+                    z = false;
+                    break;
+                }
+                MenuItem item = g22Var.getItem(i);
+                if (item.isVisible() && item.getIcon() != null) {
+                    z = true;
+                    break;
+                }
+                i++;
+            }
+            d31Var.h = z;
+            b31 b31Var2 = d31Var.jj;
+            if (b31Var2 != null) {
+                b31Var2.oo(z);
+            }
+            d31Var.kk = this.nn;
+            this.nn = null;
+            this.e.c(false);
+            h31 h31Var = this.kk;
+            int width = h31Var.h;
+            int iOo = h31Var.oo();
+            if ((Gravity.getAbsoluteGravity(this.vv, this.oo.getLayoutDirection()) & 7) == 5) {
+                width += this.oo.getWidth();
+            }
+            if (!d31Var.b()) {
+                if (d31Var.f != null) {
+                    d31Var.d(width, iOo, true, true);
+                }
+            }
+            i31 i31Var2 = this.qq;
+            if (i31Var2 != null) {
+                i31Var2.mm(g22Var);
+            }
+            return true;
+        }
+        return false;
+    }
+
+    @Override // defpackage.j31
+    public final boolean kk() {
+        return false;
+    }
+
+    @Override // defpackage.b31
+    public final void nn(View view) {
+        this.oo = view;
+    }
+
+    @Override // android.widget.PopupWindow.OnDismissListener
+    public final void onDismiss() {
+        this.ss = true;
+        this.e.c(true);
+        ViewTreeObserver viewTreeObserver = this.rr;
+        if (viewTreeObserver != null) {
+            if (!viewTreeObserver.isAlive()) {
+                this.rr = this.pp.getViewTreeObserver();
+            }
+            this.rr.removeGlobalOnLayoutListener(this.ll);
+            this.rr = null;
+        }
+        this.pp.removeOnAttachStateChangeListener(this.mm);
+        c31 c31Var = this.nn;
+        if (c31Var != null) {
+            c31Var.onDismiss();
+        }
+    }
+
+    @Override // android.view.View.OnKeyListener
+    public final boolean onKey(View view, int i, KeyEvent keyEvent) {
+        if (keyEvent.getAction() != 1 || i != 82) {
+            return false;
+        }
+        dismiss();
+        return true;
+    }
+
+    @Override // defpackage.b31
+    public final void oo(boolean z) {
+        this.f.c = z;
+    }
+
+    @Override // defpackage.b31
+    public final void pp(int i) {
+        this.vv = i;
+    }
+
+    @Override // defpackage.b31
+    public final void qq(int i) {
+        this.kk.h = i;
+    }
+
+    @Override // defpackage.b31
+    public final void rr(PopupWindow.OnDismissListener onDismissListener) {
+        this.nn = (c31) onDismissListener;
+    }
+
+    @Override // defpackage.b31
+    public final void ss(boolean z) {
+        this.ww = z;
+    }
+
+    @Override // defpackage.b31
+    public final void tt(int i) {
+        this.kk.kk(i);
     }
 }

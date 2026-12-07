@@ -1,142 +1,454 @@
-.class public final synthetic Lvr;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Landroid/view/View$OnLongClickListener;
+.class public final Lvr;
+.super Lqu1;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final synthetic a:Lil;
+.field public final g:Ldj;
 
-.field public final synthetic b:Landroid/view/View;
-
-.field public final synthetic c:Lyr;
+.field public final synthetic h:Ljava/util/concurrent/atomic/AtomicReferenceArray;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lil;Landroid/view/View;Lyr;)V
+.method public constructor <init>(JLvr;Ldj;I)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, p1, p2, p3, p5}, Lqu1;-><init>(JLqu1;I)V
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lvr;->a:Lil;
+    iput-object p4, p0, Lvr;->g:Ldj;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lvr;->b:Landroid/view/View;
+    new-instance p1, Ljava/util/concurrent/atomic/AtomicReferenceArray;
 
     .line 7
     .line 8
-    iput-object p3, p0, Lvr;->c:Lyr;
+    sget p2, Lfj;->b:I
 
     .line 9
     .line 10
+    shl-int/lit8 p2, p2, 0x1
+
+    .line 11
+    .line 12
+    invoke-direct {p1, p2}, Ljava/util/concurrent/atomic/AtomicReferenceArray;-><init>(I)V
+
+    .line 13
+    .line 14
+    .line 15
+    iput-object p1, p0, Lvr;->h:Ljava/util/concurrent/atomic/AtomicReferenceArray;
+
+    .line 16
+    .line 17
     return-void
 .end method
 
 
 # virtual methods
-.method public final onLongClick(Landroid/view/View;)Z
-    .locals 6
+.method public final f()I
+    .locals 0
 
     .line 1
-    new-instance p1, Landroid/widget/PopupMenu;
+    sget p0, Lfj;->b:I
 
     .line 2
     .line 3
-    iget-object v0, p0, Lvr;->a:Lil;
+    return p0
+.end method
+
+.method public final g(ILm20;)V
+    .locals 4
+
+    .line 1
+    sget p2, Lfj;->b:I
+
+    .line 2
+    .line 3
+    if-lt p1, p2, :cond_0
 
     .line 4
     .line 5
-    iget-object v1, v0, Lil;->a:Ljava/lang/Object;
+    const/4 v0, 0x1
 
     .line 6
+    goto :goto_0
+
     .line 7
-    check-cast v1, Lcom/chess/assistant/MainActivity;
+    :cond_0
+    const/4 v0, 0x0
 
     .line 8
-    .line 9
-    iget-object v2, p0, Lvr;->b:Landroid/view/View;
+    :goto_0
+    if-eqz v0, :cond_1
 
+    .line 9
     .line 10
+    sub-int/2addr p1, p2
+
     .line 11
-    invoke-direct {p1, v1, v2}, Landroid/widget/PopupMenu;-><init>(Landroid/content/Context;Landroid/view/View;)V
+    :cond_1
+    shl-int/lit8 p2, p1, 0x1
 
     .line 12
     .line 13
-    .line 14
-    invoke-virtual {p1}, Landroid/widget/PopupMenu;->getMenu()Landroid/view/Menu;
+    iget-object v1, p0, Lvr;->h:Ljava/util/concurrent/atomic/AtomicReferenceArray;
 
+    .line 14
     .line 15
+    invoke-virtual {v1, p2}, Ljava/util/concurrent/atomic/AtomicReferenceArray;->get(I)Ljava/lang/Object;
+
     .line 16
     .line 17
-    move-result-object v1
-
     .line 18
-    const v2, 0x7f1201db
+    :cond_2
+    invoke-virtual {p0, p1}, Lvr;->kk(I)Ljava/lang/Object;
 
     .line 19
     .line 20
     .line 21
-    const/4 v3, 0x0
+    move-result-object p2
 
     .line 22
-    const/4 v4, 0x1
+    instance-of v1, p2, Llf2;
 
     .line 23
-    invoke-interface {v1, v3, v4, v3, v2}, Landroid/view/Menu;->add(IIII)Landroid/view/MenuItem;
-
     .line 24
+    iget-object v2, p0, Lvr;->g:Ldj;
+
     .line 25
     .line 26
-    invoke-virtual {p1}, Landroid/widget/PopupMenu;->getMenu()Landroid/view/Menu;
+    const/4 v3, 0x0
 
     .line 27
+    if-nez v1, :cond_4
+
     .line 28
     .line 29
-    move-result-object v1
+    instance-of v1, p2, Lmf2;
 
     .line 30
-    const/4 v2, 0x2
-
     .line 31
-    const v5, 0x7f1201d7
+    if-nez v1, :cond_4
 
     .line 32
     .line 33
-    .line 34
-    invoke-interface {v1, v3, v2, v4, v5}, Landroid/view/Menu;->add(IIII)Landroid/view/MenuItem;
+    sget-object v1, Lfj;->jj:Lon;
 
+    .line 34
     .line 35
+    if-eq p2, v1, :cond_3
+
     .line 36
     .line 37
-    new-instance v1, Lwr;
+    sget-object v1, Lfj;->kk:Lon;
 
     .line 38
     .line 39
-    iget-object p0, p0, Lvr;->c:Lyr;
+    if-eq p2, v1, :cond_3
 
     .line 40
     .line 41
-    invoke-direct {v1, v0, p0}, Lwr;-><init>(Lil;Lyr;)V
+    sget-object v1, Lfj;->g:Lon;
 
     .line 42
     .line 43
-    .line 44
-    invoke-virtual {p1, v1}, Landroid/widget/PopupMenu;->setOnMenuItemClickListener(Landroid/widget/PopupMenu$OnMenuItemClickListener;)V
+    if-eq p2, v1, :cond_2
 
+    .line 44
     .line 45
+    sget-object v1, Lfj;->f:Lon;
+
     .line 46
     .line 47
-    invoke-virtual {p1}, Landroid/widget/PopupMenu;->show()V
+    if-eq p2, v1, :cond_2
 
     .line 48
     .line 49
+    sget-object p0, Lfj;->ii:Lon;
+
     .line 50
-    return v4
+    .line 51
+    if-eq p2, p0, :cond_6
+
+    .line 52
+    .line 53
+    sget-object p0, Lfj;->d:Lon;
+
+    .line 54
+    .line 55
+    if-eq p2, p0, :cond_6
+
+    .line 56
+    .line 57
+    sget-object p0, Lfj;->ll:Lon;
+
+    .line 58
+    .line 59
+    if-eq p2, p0, :cond_6
+
+    .line 60
+    .line 61
+    const-string p0, "unexpected state: "
+
+    .line 62
+    .line 63
+    invoke-static {p2, p0}, Lm40;->ll(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 64
+    .line 65
+    .line 66
+    return-void
+
+    .line 67
+    :cond_3
+    invoke-virtual {p0, p1, v3}, Lvr;->mm(ILjava/lang/Object;)V
+
+    .line 68
+    .line 69
+    .line 70
+    if-eqz v0, :cond_6
+
+    .line 71
+    .line 72
+    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 73
+    .line 74
+    .line 75
+    return-void
+
+    .line 76
+    :cond_4
+    if-eqz v0, :cond_5
+
+    .line 77
+    .line 78
+    sget-object v1, Lfj;->jj:Lon;
+
+    .line 79
+    .line 80
+    goto :goto_1
+
+    .line 81
+    :cond_5
+    sget-object v1, Lfj;->kk:Lon;
+
+    .line 82
+    .line 83
+    :goto_1
+    invoke-virtual {p0, p1, p2, v1}, Lvr;->jj(ILjava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 84
+    .line 85
+    .line 86
+    move-result p2
+
+    .line 87
+    if-eqz p2, :cond_2
+
+    .line 88
+    .line 89
+    invoke-virtual {p0, p1, v3}, Lvr;->mm(ILjava/lang/Object;)V
+
+    .line 90
+    .line 91
+    .line 92
+    xor-int/lit8 p2, v0, 0x1
+
+    .line 93
+    .line 94
+    invoke-virtual {p0, p1, p2}, Lvr;->ll(IZ)V
+
+    .line 95
+    .line 96
+    .line 97
+    if-eqz v0, :cond_6
+
+    .line 98
+    .line 99
+    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 100
+    .line 101
+    .line 102
+    :cond_6
+    return-void
+.end method
+
+.method public final jj(ILjava/lang/Object;Ljava/lang/Object;)Z
+    .locals 3
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    shl-int/2addr p1, v0
+
+    .line 3
+    add-int/2addr p1, v0
+
+    .line 4
+    :cond_0
+    iget-object v1, p0, Lvr;->h:Ljava/util/concurrent/atomic/AtomicReferenceArray;
+
+    .line 5
+    .line 6
+    invoke-virtual {v1, p1, p2, p3}, Ljava/util/concurrent/atomic/AtomicReferenceArray;->compareAndSet(ILjava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v2
+
+    .line 10
+    if-eqz v2, :cond_1
+
+    .line 11
+    .line 12
+    return v0
+
+    .line 13
+    :cond_1
+    invoke-virtual {v1, p1}, Ljava/util/concurrent/atomic/AtomicReferenceArray;->get(I)Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v1
+
+    .line 17
+    if-eq v1, p2, :cond_0
+
+    .line 18
+    .line 19
+    const/4 p0, 0x0
+
+    .line 20
+    return p0
+.end method
+
+.method public final kk(I)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    shl-int/lit8 p1, p1, 0x1
+
+    .line 2
+    .line 3
+    add-int/lit8 p1, p1, 0x1
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Lvr;->h:Ljava/util/concurrent/atomic/AtomicReferenceArray;
+
+    .line 6
+    .line 7
+    invoke-virtual {p0, p1}, Ljava/util/concurrent/atomic/AtomicReferenceArray;->get(I)Ljava/lang/Object;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p0
+
+    .line 11
+    return-object p0
+.end method
+
+.method public final ll(IZ)V
+    .locals 4
+
+    .line 1
+    if-eqz p2, :cond_0
+
+    .line 2
+    .line 3
+    iget-object p2, p0, Lvr;->g:Ldj;
+
+    .line 4
+    .line 5
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 6
+    .line 7
+    .line 8
+    sget v0, Lfj;->b:I
+
+    .line 9
+    .line 10
+    int-to-long v0, v0
+
+    .line 11
+    iget-wide v2, p0, Lqu1;->d:J
+
+    .line 12
+    .line 13
+    mul-long/2addr v2, v0
+
+    .line 14
+    int-to-long v0, p1
+
+    .line 15
+    add-long/2addr v2, v0
+
+    .line 16
+    invoke-virtual {p2, v2, v3}, Ldj;->c1(J)V
+
+    .line 17
+    .line 18
+    .line 19
+    :cond_0
+    invoke-virtual {p0}, Lqu1;->h()V
+
+    .line 20
+    .line 21
+    .line 22
+    return-void
+.end method
+
+.method public final mm(ILjava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    shl-int/lit8 p1, p1, 0x1
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lvr;->h:Ljava/util/concurrent/atomic/AtomicReferenceArray;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0, p1, p2}, Ljava/util/concurrent/atomic/AtomicReferenceArray;->set(ILjava/lang/Object;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public final nn(ILon;)V
+    .locals 0
+
+    .line 1
+    shl-int/lit8 p1, p1, 0x1
+
+    .line 2
+    .line 3
+    add-int/lit8 p1, p1, 0x1
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Lvr;->h:Ljava/util/concurrent/atomic/AtomicReferenceArray;
+
+    .line 6
+    .line 7
+    invoke-virtual {p0, p1, p2}, Ljava/util/concurrent/atomic/AtomicReferenceArray;->set(ILjava/lang/Object;)V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
 .end method

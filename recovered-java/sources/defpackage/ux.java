@@ -1,7 +1,26 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ux {
-    public static final ux a = new ux();
+public final class ux implements zx {
+    public final String a;
+
+    public ux(String str) {
+        this.a = str;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this != obj) {
+            return (obj instanceof ux) && this.a.equals(((ux) obj).a);
+        }
+        return true;
+    }
+
+    public final int hashCode() {
+        return this.a.hashCode();
+    }
+
+    public final String toString() {
+        return fy1.mm("Report(id=", this.a, ")");
+    }
 }

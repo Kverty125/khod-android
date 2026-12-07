@@ -1,731 +1,301 @@
-.class public final Lv52;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Landroid/view/ActionMode$Callback;
+.class public final enum Lv52;
+.super Ljava/lang/Enum;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# instance fields
-.field public final a:Landroid/view/ActionMode$Callback;
+# static fields
+.field public static final enum c:Lv52;
 
-.field public final b:Landroid/widget/TextView;
+.field public static final enum d:Lv52;
 
-.field public c:Ljava/lang/Class;
+.field public static final enum e:Lv52;
 
-.field public d:Ljava/lang/reflect/Method;
+.field public static final enum f:Lv52;
 
-.field public e:Z
+.field public static final enum g:Lv52;
 
-.field public f:Z
+.field public static final enum h:Lv52;
+
+.field public static final enum ii:Lv52;
+
+.field public static final enum jj:Lv52;
+
+.field public static final enum kk:Lv52;
+
+.field public static final enum ll:Lv52;
+
+.field public static final synthetic mm:[Lv52;
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/ActionMode$Callback;Landroid/widget/TextView;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 12
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lv52;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lv52;->a:Landroid/view/ActionMode$Callback;
+    const-string v1, "SAFETY"
 
+    .line 4
     .line 5
+    const/4 v2, 0x0
+
     .line 6
-    iput-object p2, p0, Lv52;->b:Landroid/widget/TextView;
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 7
     .line 8
-    const/4 p1, 0x0
-
     .line 9
-    iput-boolean p1, p0, Lv52;->f:Z
+    sput-object v0, Lv52;->c:Lv52;
 
     .line 10
     .line 11
-    return-void
-.end method
-
-
-# virtual methods
-.method public final onActionItemClicked(Landroid/view/ActionMode;Landroid/view/MenuItem;)Z
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lv52;->a:Landroid/view/ActionMode$Callback;
-
-    .line 2
-    .line 3
-    invoke-interface {p0, p1, p2}, Landroid/view/ActionMode$Callback;->onActionItemClicked(Landroid/view/ActionMode;Landroid/view/MenuItem;)Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    return p0
-.end method
-
-.method public final onCreateActionMode(Landroid/view/ActionMode;Landroid/view/Menu;)Z
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lv52;->a:Landroid/view/ActionMode$Callback;
-
-    .line 2
-    .line 3
-    invoke-interface {p0, p1, p2}, Landroid/view/ActionMode$Callback;->onCreateActionMode(Landroid/view/ActionMode;Landroid/view/Menu;)Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    return p0
-.end method
-
-.method public final onDestroyActionMode(Landroid/view/ActionMode;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lv52;->a:Landroid/view/ActionMode$Callback;
-
-    .line 2
-    .line 3
-    invoke-interface {p0, p1}, Landroid/view/ActionMode$Callback;->onDestroyActionMode(Landroid/view/ActionMode;)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final onPrepareActionMode(Landroid/view/ActionMode;Landroid/view/Menu;)Z
-    .locals 13
-
-    .line 1
-    iget-object v0, p0, Lv52;->b:Landroid/widget/TextView;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v1
-
-    .line 7
-    invoke-virtual {v1}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object v2
-
-    .line 11
-    iget-boolean v3, p0, Lv52;->f:Z
+    new-instance v1, Lv52;
 
     .line 12
     .line 13
-    sget-object v4, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
+    const-string v2, "OPPORTUNITY"
 
     .line 14
     .line 15
-    const-string v5, "removeItemAt"
+    const/4 v3, 0x1
 
     .line 16
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 17
-    const/4 v6, 0x0
-
     .line 18
-    const/4 v7, 0x1
-
     .line 19
-    if-nez v3, :cond_0
+    sput-object v1, Lv52;->d:Lv52;
 
     .line 20
     .line 21
-    iput-boolean v7, p0, Lv52;->f:Z
+    new-instance v2, Lv52;
 
     .line 22
     .line 23
-    :try_start_0
-    const-string v3, "com.android.internal.view.menu.MenuBuilder"
+    const-string v3, "REVIEW"
 
     .line 24
     .line 25
-    invoke-static {v3}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+    const/4 v4, 0x2
 
     .line 26
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 27
     .line 28
-    move-result-object v3
-
     .line 29
-    iput-object v3, p0, Lv52;->c:Ljava/lang/Class;
+    sput-object v2, Lv52;->e:Lv52;
 
     .line 30
     .line 31
-    filled-new-array {v4}, [Ljava/lang/Class;
+    new-instance v3, Lv52;
 
     .line 32
     .line 33
-    .line 34
-    move-result-object v8
+    const-string v4, "OPPONENT"
 
+    .line 34
     .line 35
-    invoke-virtual {v3, v5, v8}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    const/4 v5, 0x3
 
     .line 36
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 37
     .line 38
-    move-result-object v3
-
     .line 39
-    iput-object v3, p0, Lv52;->d:Ljava/lang/reflect/Method;
+    sput-object v3, Lv52;->f:Lv52;
 
     .line 40
     .line 41
-    iput-boolean v7, p0, Lv52;->e:Z
-    :try_end_0
-    .catch Ljava/lang/ClassNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
-    .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_0
+    new-instance v4, Lv52;
 
     .line 42
     .line 43
-    goto :goto_0
+    const-string v5, "OPENING"
 
     .line 44
-    :catch_0
-    const/4 v3, 0x0
-
     .line 45
-    iput-object v3, p0, Lv52;->c:Ljava/lang/Class;
+    const/4 v6, 0x4
 
     .line 46
-    .line 47
-    iput-object v3, p0, Lv52;->d:Ljava/lang/reflect/Method;
+    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 47
     .line 48
     .line 49
-    iput-boolean v6, p0, Lv52;->e:Z
+    sput-object v4, Lv52;->g:Lv52;
 
     .line 50
     .line 51
-    :cond_0
-    :goto_0
-    :try_start_1
-    iget-boolean v3, p0, Lv52;->e:Z
+    new-instance v5, Lv52;
 
     .line 52
     .line 53
-    if-eqz v3, :cond_1
+    const-string v6, "PLAN"
 
     .line 54
     .line 55
-    iget-object v3, p0, Lv52;->c:Ljava/lang/Class;
+    const/4 v7, 0x5
 
     .line 56
-    .line 57
-    invoke-virtual {v3, p2}, Ljava/lang/Class;->isInstance(Ljava/lang/Object;)Z
+    invoke-direct {v5, v6, v7}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 57
     .line 58
     .line 59
-    .line 60
-    move-result v3
+    sput-object v5, Lv52;->h:Lv52;
 
+    .line 60
     .line 61
-    if-eqz v3, :cond_1
+    new-instance v6, Lv52;
 
     .line 62
     .line 63
-    iget-object v3, p0, Lv52;->d:Ljava/lang/reflect/Method;
+    const-string v7, "PRAISE"
 
     .line 64
     .line 65
-    goto :goto_1
+    const/4 v8, 0x6
 
     .line 66
-    :cond_1
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-direct {v6, v7, v8}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 67
     .line 68
     .line 69
-    move-result-object v3
+    sput-object v6, Lv52;->ii:Lv52;
 
     .line 70
-    filled-new-array {v4}, [Ljava/lang/Class;
-
     .line 71
+    new-instance v7, Lv52;
+
     .line 72
     .line 73
-    move-result-object v4
+    const-string v8, "ENDGAME"
 
     .line 74
-    invoke-virtual {v3, v5, v4}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-
     .line 75
+    const/4 v9, 0x7
+
     .line 76
+    invoke-direct {v7, v8, v9}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 77
-    move-result-object v3
-
     .line 78
-    :goto_1
-    invoke-interface {p2}, Landroid/view/Menu;->size()I
-
     .line 79
+    sput-object v7, Lv52;->jj:Lv52;
+
     .line 80
     .line 81
-    move-result v4
-    :try_end_1
-    .catch Ljava/lang/NoSuchMethodException; {:try_start_1 .. :try_end_1} :catch_1
-    .catch Ljava/lang/IllegalAccessException; {:try_start_1 .. :try_end_1} :catch_1
-    .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_1 .. :try_end_1} :catch_1
+    new-instance v8, Lv52;
 
     .line 82
-    sub-int/2addr v4, v7
-
     .line 83
-    :goto_2
-    const-string v5, "android.intent.action.PROCESS_TEXT"
+    const-string v9, "SUMMARY"
 
     .line 84
     .line 85
-    if-ltz v4, :cond_3
+    const/16 v10, 0x8
 
     .line 86
     .line 87
-    :try_start_2
-    invoke-interface {p2, v4}, Landroid/view/Menu;->getItem(I)Landroid/view/MenuItem;
+    invoke-direct {v8, v9, v10}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 88
     .line 89
     .line 90
-    move-result-object v8
+    sput-object v8, Lv52;->kk:Lv52;
 
     .line 91
-    invoke-interface {v8}, Landroid/view/MenuItem;->getIntent()Landroid/content/Intent;
-
     .line 92
+    new-instance v9, Lv52;
+
     .line 93
     .line 94
-    move-result-object v9
+    const-string v10, "STYLE"
 
     .line 95
-    if-eqz v9, :cond_2
-
     .line 96
-    .line 97
-    invoke-interface {v8}, Landroid/view/MenuItem;->getIntent()Landroid/content/Intent;
+    const/16 v11, 0x9
 
+    .line 97
     .line 98
+    invoke-direct {v9, v10, v11}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 99
     .line 100
-    move-result-object v8
-
     .line 101
-    invoke-virtual {v8}, Landroid/content/Intent;->getAction()Ljava/lang/String;
+    sput-object v9, Lv52;->ll:Lv52;
 
     .line 102
     .line 103
+    filled-new-array/range {v0 .. v9}, [Lv52;
+
     .line 104
-    move-result-object v8
-
     .line 105
-    invoke-virtual {v5, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
     .line 106
-    .line 107
-    .line 108
-    move-result v5
+    move-result-object v0
 
+    .line 107
+    sput-object v0, Lv52;->mm:[Lv52;
+
+    .line 108
     .line 109
-    if-eqz v5, :cond_2
+    invoke-static {v0}, Lr40;->qq([Ljava/lang/Enum;)Lhd0;
 
     .line 110
     .line 111
-    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
     .line 112
-    .line 113
-    .line 114
-    move-result-object v5
+    return-void
+.end method
 
-    .line 115
-    filled-new-array {v5}, [Ljava/lang/Object;
+.method public static valueOf(Ljava/lang/String;)Lv52;
+    .locals 1
 
-    .line 116
-    .line 117
-    .line 118
-    move-result-object v5
+    .line 1
+    const-class v0, Lv52;
 
-    .line 119
-    invoke-virtual {v3, p2, v5}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
-    :try_end_2
-    .catch Ljava/lang/NoSuchMethodException; {:try_start_2 .. :try_end_2} :catch_1
-    .catch Ljava/lang/IllegalAccessException; {:try_start_2 .. :try_end_2} :catch_1
-    .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_2 .. :try_end_2} :catch_1
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
-    .line 120
-    .line 121
-    .line 122
-    :cond_2
-    add-int/lit8 v4, v4, -0x1
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
 
-    .line 123
-    .line 124
-    goto :goto_2
+    .line 7
+    check-cast p0, Lv52;
 
-    .line 125
-    :cond_3
-    new-instance v3, Ljava/util/ArrayList;
+    .line 8
+    .line 9
+    return-object p0
+.end method
 
-    .line 126
-    .line 127
-    invoke-direct {v3}, Ljava/util/ArrayList;-><init>()V
+.method public static values()[Lv52;
+    .locals 1
 
-    .line 128
-    .line 129
-    .line 130
-    instance-of v4, v1, Landroid/app/Activity;
+    .line 1
+    sget-object v0, Lv52;->mm:[Lv52;
 
-    .line 131
-    .line 132
-    const-string v8, "text/plain"
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
 
-    .line 133
-    .line 134
-    if-eqz v4, :cond_6
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
 
-    .line 135
-    .line 136
-    new-instance v4, Landroid/content/Intent;
+    .line 7
+    check-cast v0, [Lv52;
 
-    .line 137
-    .line 138
-    invoke-direct {v4}, Landroid/content/Intent;-><init>()V
-
-    .line 139
-    .line 140
-    .line 141
-    invoke-virtual {v4, v5}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
-
-    .line 142
-    .line 143
-    .line 144
-    move-result-object v4
-
-    .line 145
-    invoke-virtual {v4, v8}, Landroid/content/Intent;->setType(Ljava/lang/String;)Landroid/content/Intent;
-
-    .line 146
-    .line 147
-    .line 148
-    move-result-object v4
-
-    .line 149
-    invoke-virtual {v2, v4, v6}, Landroid/content/pm/PackageManager;->queryIntentActivities(Landroid/content/Intent;I)Ljava/util/List;
-
-    .line 150
-    .line 151
-    .line 152
-    move-result-object v4
-
-    .line 153
-    invoke-interface {v4}, Ljava/util/List;->iterator()Ljava/util/Iterator;
-
-    .line 154
-    .line 155
-    .line 156
-    move-result-object v4
-
-    .line 157
-    :cond_4
-    :goto_3
-    invoke-interface {v4}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 158
-    .line 159
-    .line 160
-    move-result v9
-
-    .line 161
-    if-eqz v9, :cond_6
-
-    .line 162
-    .line 163
-    invoke-interface {v4}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    .line 164
-    .line 165
-    .line 166
-    move-result-object v9
-
-    .line 167
-    check-cast v9, Landroid/content/pm/ResolveInfo;
-
-    .line 168
-    .line 169
-    invoke-virtual {v1}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
-
-    .line 170
-    .line 171
-    .line 172
-    move-result-object v10
-
-    .line 173
-    iget-object v11, v9, Landroid/content/pm/ResolveInfo;->activityInfo:Landroid/content/pm/ActivityInfo;
-
-    .line 174
-    .line 175
-    iget-object v11, v11, Landroid/content/pm/ActivityInfo;->packageName:Ljava/lang/String;
-
-    .line 176
-    .line 177
-    invoke-virtual {v10, v11}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    .line 178
-    .line 179
-    .line 180
-    move-result v10
-
-    .line 181
-    if-nez v10, :cond_5
-
-    .line 182
-    .line 183
-    iget-object v10, v9, Landroid/content/pm/ResolveInfo;->activityInfo:Landroid/content/pm/ActivityInfo;
-
-    .line 184
-    .line 185
-    iget-boolean v11, v10, Landroid/content/pm/ActivityInfo;->exported:Z
-
-    .line 186
-    .line 187
-    if-eqz v11, :cond_4
-
-    .line 188
-    .line 189
-    iget-object v10, v10, Landroid/content/pm/ActivityInfo;->permission:Ljava/lang/String;
-
-    .line 190
-    .line 191
-    if-eqz v10, :cond_5
-
-    .line 192
-    .line 193
-    invoke-virtual {v1, v10}, Landroid/content/Context;->checkSelfPermission(Ljava/lang/String;)I
-
-    .line 194
-    .line 195
-    .line 196
-    move-result v10
-
-    .line 197
-    if-nez v10, :cond_4
-
-    .line 198
-    .line 199
-    :cond_5
-    invoke-virtual {v3, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 200
-    .line 201
-    .line 202
-    goto :goto_3
-
-    .line 203
-    :cond_6
-    move v1, v6
-
-    .line 204
-    :goto_4
-    invoke-virtual {v3}, Ljava/util/ArrayList;->size()I
-
-    .line 205
-    .line 206
-    .line 207
-    move-result v4
-
-    .line 208
-    if-ge v1, v4, :cond_8
-
-    .line 209
-    .line 210
-    invoke-virtual {v3, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 211
-    .line 212
-    .line 213
-    move-result-object v4
-
-    .line 214
-    check-cast v4, Landroid/content/pm/ResolveInfo;
-
-    .line 215
-    .line 216
-    add-int/lit8 v9, v1, 0x64
-
-    .line 217
-    .line 218
-    invoke-virtual {v4, v2}, Landroid/content/pm/ResolveInfo;->loadLabel(Landroid/content/pm/PackageManager;)Ljava/lang/CharSequence;
-
-    .line 219
-    .line 220
-    .line 221
-    move-result-object v10
-
-    .line 222
-    invoke-interface {p2, v6, v6, v9, v10}, Landroid/view/Menu;->add(IIILjava/lang/CharSequence;)Landroid/view/MenuItem;
-
-    .line 223
-    .line 224
-    .line 225
-    move-result-object v9
-
-    .line 226
-    new-instance v10, Landroid/content/Intent;
-
-    .line 227
-    .line 228
-    invoke-direct {v10}, Landroid/content/Intent;-><init>()V
-
-    .line 229
-    .line 230
-    .line 231
-    invoke-virtual {v10, v5}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
-
-    .line 232
-    .line 233
-    .line 234
-    move-result-object v10
-
-    .line 235
-    invoke-virtual {v10, v8}, Landroid/content/Intent;->setType(Ljava/lang/String;)Landroid/content/Intent;
-
-    .line 236
-    .line 237
-    .line 238
-    move-result-object v10
-
-    .line 239
-    instance-of v11, v0, Landroid/text/Editable;
-
-    .line 240
-    .line 241
-    if-eqz v11, :cond_7
-
-    .line 242
-    .line 243
-    invoke-virtual {v0}, Landroid/widget/TextView;->onCheckIsTextEditor()Z
-
-    .line 244
-    .line 245
-    .line 246
-    move-result v11
-
-    .line 247
-    if-eqz v11, :cond_7
-
-    .line 248
-    .line 249
-    invoke-virtual {v0}, Landroid/view/View;->isEnabled()Z
-
-    .line 250
-    .line 251
-    .line 252
-    move-result v11
-
-    .line 253
-    if-eqz v11, :cond_7
-
-    .line 254
-    .line 255
-    move v11, v7
-
-    .line 256
-    goto :goto_5
-
-    .line 257
-    :cond_7
-    move v11, v6
-
-    .line 258
-    :goto_5
-    xor-int/2addr v11, v7
-
-    .line 259
-    const-string v12, "android.intent.extra.PROCESS_TEXT_READONLY"
-
-    .line 260
-    .line 261
-    invoke-virtual {v10, v12, v11}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Z)Landroid/content/Intent;
-
-    .line 262
-    .line 263
-    .line 264
-    move-result-object v10
-
-    .line 265
-    iget-object v4, v4, Landroid/content/pm/ResolveInfo;->activityInfo:Landroid/content/pm/ActivityInfo;
-
-    .line 266
-    .line 267
-    iget-object v11, v4, Landroid/content/pm/ActivityInfo;->packageName:Ljava/lang/String;
-
-    .line 268
-    .line 269
-    iget-object v4, v4, Landroid/content/pm/ActivityInfo;->name:Ljava/lang/String;
-
-    .line 270
-    .line 271
-    invoke-virtual {v10, v11, v4}, Landroid/content/Intent;->setClassName(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
-
-    .line 272
-    .line 273
-    .line 274
-    move-result-object v4
-
-    .line 275
-    invoke-interface {v9, v4}, Landroid/view/MenuItem;->setIntent(Landroid/content/Intent;)Landroid/view/MenuItem;
-
-    .line 276
-    .line 277
-    .line 278
-    move-result-object v4
-
-    .line 279
-    invoke-interface {v4, v7}, Landroid/view/MenuItem;->setShowAsAction(I)V
-
-    .line 280
-    .line 281
-    .line 282
-    add-int/lit8 v1, v1, 0x1
-
-    .line 283
-    .line 284
-    goto :goto_4
-
-    .line 285
-    :catch_1
-    :cond_8
-    iget-object p0, p0, Lv52;->a:Landroid/view/ActionMode$Callback;
-
-    .line 286
-    .line 287
-    invoke-interface {p0, p1, p2}, Landroid/view/ActionMode$Callback;->onPrepareActionMode(Landroid/view/ActionMode;Landroid/view/Menu;)Z
-
-    .line 288
-    .line 289
-    .line 290
-    move-result p0
-
-    .line 291
-    return p0
+    .line 8
+    .line 9
+    return-object v0
 .end method

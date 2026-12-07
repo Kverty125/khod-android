@@ -4,7 +4,7 @@ import android.view.View;
 import android.view.ViewTreeObserver;
 import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class f6 implements ViewTreeObserver.OnGlobalLayoutListener {
     public final /* synthetic */ byte c;
@@ -41,35 +41,35 @@ public final class f6 implements ViewTreeObserver.OnGlobalLayoutListener {
                 }
                 break;
             case 2:
-                vq vqVar = (vq) obj;
-                ArrayList arrayList = vqVar.kk;
-                if (vqVar.b() && arrayList.size() > 0) {
+                er erVar = (er) obj;
+                ArrayList arrayList = erVar.kk;
+                if (erVar.b() && arrayList.size() > 0) {
                     int i = 0;
-                    if (!((uq) arrayList.get(0)).a.a0) {
-                        View view = vqVar.rr;
+                    if (!((dr) arrayList.get(0)).a.a0) {
+                        View view = erVar.rr;
                         if (view != null && view.isShown()) {
                             int size = arrayList.size();
                             while (i < size) {
                                 Object obj2 = arrayList.get(i);
                                 i++;
-                                ((uq) obj2).a.d();
+                                ((dr) obj2).a.d();
                             }
                         } else {
-                            vqVar.dismiss();
+                            erVar.dismiss();
                         }
                     }
                     break;
                 }
                 break;
             default:
-                jx1 jx1Var = (jx1) obj;
-                p21 p21Var = jx1Var.kk;
-                if (jx1Var.b() && !p21Var.a0) {
-                    View view2 = jx1Var.pp;
+                az1 az1Var = (az1) obj;
+                h31 h31Var = az1Var.kk;
+                if (az1Var.b() && !h31Var.a0) {
+                    View view2 = az1Var.pp;
                     if (view2 != null && view2.isShown()) {
-                        p21Var.d();
+                        h31Var.d();
                     } else {
-                        jx1Var.dismiss();
+                        az1Var.dismiss();
                     }
                     break;
                 }

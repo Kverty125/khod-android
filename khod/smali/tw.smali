@@ -1,11 +1,31 @@
-.class public interface abstract Ltw;
+.class public final Ltw;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Ly60;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# virtual methods
-.method public abstract c(Ljava/lang/Throwable;)Z
+# instance fields
+.field public final a:[I
+
+.field public final b:F
+
+
+# direct methods
+.method public constructor <init>([IF)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Ltw;->a:[I
+
+    .line 5
+    .line 6
+    iput p2, p0, Ltw;->b:F
+
+    .line 7
+    .line 8
+    return-void
 .end method

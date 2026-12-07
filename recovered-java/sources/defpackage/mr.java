@@ -1,23 +1,32 @@
 package defpackage;
 
-import java.nio.charset.Charset;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class mr {
-    public static final Charset a;
-    public static final Charset b;
+public final class mr {
+    public static final mr c;
+    public static final mr d;
+    public static final mr e;
+    public static final /* synthetic */ mr[] f;
 
     static {
-        Charset charsetForName = Charset.forName("UTF-8");
-        charsetForName.getClass();
-        a = charsetForName;
-        Charset.forName("UTF-16").getClass();
-        Charset.forName("UTF-16BE").getClass();
-        Charset.forName("UTF-16LE").getClass();
-        Charset charsetForName2 = Charset.forName("US-ASCII");
-        charsetForName2.getClass();
-        b = charsetForName2;
-        Charset.forName("ISO-8859-1").getClass();
+        mr mrVar = new mr("CLEAN", 0);
+        c = mrVar;
+        mr mrVar2 = new mr("HELPED", 1);
+        d = mrVar2;
+        mr mrVar3 = new mr("REVEALED", 2);
+        e = mrVar3;
+        mr[] mrVarArr = {mrVar, mrVar2, mrVar3};
+        f = mrVarArr;
+        r40.qq(mrVarArr);
+    }
+
+    public static mr valueOf(String str) {
+        return (mr) Enum.valueOf(mr.class, str);
+    }
+
+    public static mr[] values() {
+        return (mr[]) f.clone();
     }
 }

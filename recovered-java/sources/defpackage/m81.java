@@ -1,26 +1,20 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import android.app.Notification;
+import android.graphics.drawable.Icon;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class m81 {
-    public final boolean a;
-
-    public m81(boolean z) {
-        this.a = z;
+public abstract class m81 {
+    public static void a(Notification.BigPictureStyle bigPictureStyle, Icon icon) {
+        bigPictureStyle.bigPicture(icon);
     }
 
-    public final boolean equals(Object obj) {
-        if (this != obj) {
-            return (obj instanceof m81) && this.a == ((m81) obj).a;
-        }
-        return true;
+    public static void b(Notification.BigPictureStyle bigPictureStyle, CharSequence charSequence) {
+        bigPictureStyle.setContentDescription(charSequence);
     }
 
-    public final int hashCode() {
-        return Boolean.hashCode(this.a);
-    }
-
-    public final String toString() {
-        return "Saved(created=" + this.a + ")";
+    public static void c(Notification.BigPictureStyle bigPictureStyle, boolean z) {
+        bigPictureStyle.showBigPictureWhenCollapsed(z);
     }
 }

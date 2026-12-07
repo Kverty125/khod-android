@@ -4,23 +4,23 @@ import java.util.Arrays;
 import java.util.Locale;
 import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ba {
     public static final int[] a = {85, 70, 55};
-    public static final Set b = bu1.f0("jpg", "jpeg", "png", "webp", "gif", "bmp", "heic", "heif");
-    public static final Set c = bu1.f0("txt", "log");
+    public static final Set b = sv1.e1("jpg", "jpeg", "png", "webp", "gif", "bmp", "heic", "heif");
+    public static final Set c = sv1.e1("txt", "log");
 
-    public static nf1 a(int i, int i2) {
+    public static yg1 a(int i, int i2) {
         if (i <= 0 || i2 <= 0) {
-            return new nf1(1, 1);
+            return new yg1(1, 1);
         }
         int iMax = Math.max(i, i2);
         if (iMax <= 1600) {
-            return new nf1(Integer.valueOf(i), Integer.valueOf(i2));
+            return new yg1(Integer.valueOf(i), Integer.valueOf(i2));
         }
         double d = 1600.0d / ((double) iMax);
-        return new nf1(Integer.valueOf(Math.max(1, f92.d3(((double) i) * d))), Integer.valueOf(Math.max(1, f92.d3(((double) i2) * d))));
+        return new yg1(Integer.valueOf(Math.max(1, wr.c0(((double) i) * d))), Integer.valueOf(Math.max(1, wr.c0(((double) i2) * d))));
     }
 
     public static String b(long j, Locale locale) {
@@ -109,27 +109,27 @@ public final class ba {
         if (str == null) {
             str = "";
         }
-        String strD = my1.D(str, '/', str);
-        String strD2 = my1.D(strD, '\\', strD);
+        String strB = e02.B(str, '/', str);
+        String strB2 = e02.B(strB, '\\', strB);
         StringBuilder sb = new StringBuilder();
-        int length = strD2.length();
+        int length = strB2.length();
         for (int i = 0; i < length; i++) {
-            char cCharAt = strD2.charAt(i);
-            if (cCharAt >= ' ' && cCharAt != 127 && !my1.in("<>:\"|?*", cCharAt)) {
+            char cCharAt = strB2.charAt(i);
+            if (cCharAt >= ' ' && cCharAt != 127 && !e02.an("<>:\"|?*", cCharAt)) {
                 sb.append(cCharAt);
             }
         }
-        String string = my1.M(sb.toString()).toString();
+        String string = e02.K(sb.toString()).toString();
         char[] cArr = {'.'};
         string.getClass();
         int length2 = string.length();
         for (int i2 = 0; i2 < length2; i2++) {
-            if (!y8.h0(cArr, string.charAt(i2))) {
+            if (!y8.h2(cArr, string.charAt(i2))) {
                 charSequenceSubSequence = string.subSequence(i2, string.length());
                 break;
             }
         }
-        String strH = my1.H(charSequenceSubSequence.toString(), 80);
-        return my1.o(strH) ? "file" : strH;
+        String strF = e02.F(charSequenceSubSequence.toString(), 80);
+        return e02.m(strF) ? "file" : strF;
     }
 }

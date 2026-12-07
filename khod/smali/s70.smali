@@ -1,289 +1,243 @@
-.class public final Ls70;
+.class public final synthetic Ls70;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Lgk0;
 
 
 # instance fields
-.field public final a:Z
+.field public final synthetic c:B
 
-.field public final b:Z
+.field public final synthetic d:Lgk0;
 
-.field public final c:I
+.field public final synthetic e:J
 
 
 # direct methods
-.method public constructor <init>(IIZZ)V
-    .locals 2
+.method public synthetic constructor <init>(Lgk0;JB)V
+    .locals 0
 
     .line 1
-    and-int/lit8 v0, p2, 0x8
+    iput-byte p4, p0, Ls70;->c:B
+
+    .line 2
+    .line 3
+    iput-object p1, p0, Ls70;->d:Lgk0;
+
+    .line 4
+    .line 5
+    iput-wide p2, p0, Ls70;->e:J
+
+    .line 6
+    .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Ljava/lang/Object;
+    .locals 7
+
+    .line 1
+    iget-byte v0, p0, Ls70;->c:B
 
     .line 2
     .line 3
     const/4 v1, 0x0
 
     .line 4
-    if-eqz v0, :cond_0
+    const/4 v2, 0x1
 
     .line 5
-    .line 6
-    move p3, v1
-
-    .line 7
-    :cond_0
-    and-int/lit8 v0, p2, 0x10
-
-    .line 8
-    .line 9
-    if-eqz v0, :cond_1
-
-    .line 10
-    .line 11
-    const/4 p4, 0x1
-
-    .line 12
-    :cond_1
-    and-int/lit8 p2, p2, 0x20
-
-    .line 13
-    .line 14
-    if-eqz p2, :cond_2
-
-    .line 15
-    .line 16
-    move p1, v1
-
-    .line 17
-    :cond_2
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 18
-    .line 19
-    .line 20
-    iput-boolean p3, p0, Ls70;->a:Z
-
-    .line 21
-    .line 22
-    iput-boolean p4, p0, Ls70;->b:Z
-
-    .line 23
-    .line 24
-    iput p1, p0, Ls70;->c:I
-
-    .line 25
-    .line 26
-    return-void
-.end method
-
-
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 3
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    if-ne p0, p1, :cond_0
-
-    .line 3
-    .line 4
-    return v0
-
-    .line 5
-    :cond_0
-    instance-of v1, p1, Ls70;
+    iget-wide v3, p0, Ls70;->e:J
 
     .line 6
     .line 7
-    if-eqz v1, :cond_1
+    iget-object p0, p0, Ls70;->d:Lgk0;
 
     .line 8
     .line 9
-    check-cast p1, Ls70;
-
-    .line 10
-    .line 11
-    iget-boolean v1, p0, Ls70;->a:Z
-
-    .line 12
-    .line 13
-    iget-boolean v2, p1, Ls70;->a:Z
-
-    .line 14
-    .line 15
-    if-ne v1, v2, :cond_1
-
-    .line 16
-    .line 17
-    iget-boolean v1, p0, Ls70;->b:Z
-
-    .line 18
-    .line 19
-    iget-boolean v2, p1, Ls70;->b:Z
-
-    .line 20
-    .line 21
-    if-ne v1, v2, :cond_1
-
-    .line 22
-    .line 23
-    iget p0, p0, Ls70;->c:I
-
-    .line 24
-    .line 25
-    iget p1, p1, Ls70;->c:I
-
-    .line 26
-    .line 27
-    if-eq p0, p1, :cond_2
-
-    .line 28
-    .line 29
-    :cond_1
-    const/4 p0, 0x0
-
-    .line 30
-    return p0
-
-    .line 31
-    :cond_2
-    return v0
-.end method
-
-.method public final hashCode()I
-    .locals 3
-
-    .line 1
-    const v0, 0x9511
-
-    .line 2
-    .line 3
-    .line 4
-    const/16 v1, 0x1f
-
-    .line 5
-    .line 6
-    mul-int/2addr v0, v1
-
-    .line 7
-    iget-boolean v2, p0, Ls70;->a:Z
-
-    .line 8
-    .line 9
-    invoke-static {v0, v1, v2}, Low1;->f(IIZ)I
+    packed-switch v0, :pswitch_data_0
 
     .line 10
     .line 11
     .line 12
-    move-result v0
+    invoke-interface {p0}, Lgk0;->a()Ljava/lang/Object;
 
     .line 13
-    iget-boolean v2, p0, Ls70;->b:Z
-
     .line 14
     .line 15
-    invoke-static {v0, v1, v2}, Low1;->f(IIZ)I
-
-    .line 16
-    .line 17
-    .line 18
-    move-result v0
-
-    .line 19
-    iget p0, p0, Ls70;->c:I
-
-    .line 20
-    .line 21
-    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
-
-    .line 22
-    .line 23
-    .line 24
-    move-result p0
-
-    .line 25
-    add-int/2addr p0, v0
-
-    .line 26
-    mul-int/2addr p0, v1
-
-    .line 27
-    add-int/lit16 p0, p0, 0x4cf
-
-    .line 28
-    .line 29
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "Tuning(kingValue=0, closeIn=true, reductions=null, simpleEval="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-boolean v1, p0, Ls70;->a:Z
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    const-string v1, ", captureExtension="
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    iget-boolean v1, p0, Ls70;->b:Z
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    .line 21
-    .line 22
-    .line 23
-    const-string v1, ", aggression="
-
-    .line 24
-    .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 26
-    .line 27
-    .line 28
-    const-string v1, ", kingEndings=true)"
-
-    .line 29
-    .line 30
-    iget p0, p0, Ls70;->c:I
-
-    .line 31
-    .line 32
-    invoke-static {v0, p0, v1}, Lin0;->pp(Ljava/lang/StringBuilder;ILjava/lang/String;)Ljava/lang/String;
-
-    .line 33
-    .line 34
-    .line 35
     move-result-object p0
 
+    .line 16
+    check-cast p0, Ljava/lang/Boolean;
+
+    .line 17
+    .line 18
+    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 19
+    .line 20
+    .line 21
+    move-result p0
+
+    .line 22
+    if-eqz p0, :cond_0
+
+    .line 23
+    .line 24
+    invoke-static {}, Ljava/lang/System;->nanoTime()J
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-wide v5
+
+    .line 28
+    sub-long/2addr v5, v3
+
+    .line 29
+    const-wide/32 v3, 0xf4240
+
+    .line 30
+    .line 31
+    .line 32
+    div-long/2addr v5, v3
+
+    .line 33
+    const-wide/16 v3, 0x1f4
+
+    .line 34
+    .line 35
+    cmp-long p0, v5, v3
+
     .line 36
+    .line 37
+    if-gez p0, :cond_0
+
+    .line 38
+    .line 39
+    goto :goto_0
+
+    .line 40
+    :pswitch_0
+    invoke-interface {p0}, Lgk0;->a()Ljava/lang/Object;
+
+    .line 41
+    .line 42
+    .line 43
+    move-result-object p0
+
+    .line 44
+    check-cast p0, Ljava/lang/Boolean;
+
+    .line 45
+    .line 46
+    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 47
+    .line 48
+    .line 49
+    move-result p0
+
+    .line 50
+    if-eqz p0, :cond_0
+
+    .line 51
+    .line 52
+    invoke-static {v3, v4}, Lkm2;->a0(J)J
+
+    .line 53
+    .line 54
+    .line 55
+    move-result-wide v3
+
+    .line 56
+    const-wide/16 v5, 0x5dc
+
+    .line 57
+    .line 58
+    cmp-long p0, v3, v5
+
+    .line 59
+    .line 60
+    if-gez p0, :cond_0
+
+    .line 61
+    .line 62
+    goto :goto_0
+
+    .line 63
+    :pswitch_1
+    invoke-interface {p0}, Lgk0;->a()Ljava/lang/Object;
+
+    .line 64
+    .line 65
+    .line 66
+    move-result-object p0
+
+    .line 67
+    check-cast p0, Ljava/lang/Boolean;
+
+    .line 68
+    .line 69
+    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 70
+    .line 71
+    .line 72
+    move-result p0
+
+    .line 73
+    if-eqz p0, :cond_0
+
+    .line 74
+    .line 75
+    invoke-static {v3, v4}, Lkm2;->a0(J)J
+
+    .line 76
+    .line 77
+    .line 78
+    move-result-wide v3
+
+    .line 79
+    const-wide/16 v5, 0x190
+
+    .line 80
+    .line 81
+    cmp-long p0, v3, v5
+
+    .line 82
+    .line 83
+    if-gez p0, :cond_0
+
+    .line 84
+    .line 85
+    :goto_0
+    move v1, v2
+
+    .line 86
+    :cond_0
+    invoke-static {v1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 87
+    .line 88
+    .line 89
+    move-result-object p0
+
+    .line 90
     return-object p0
+
+    .line 91
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

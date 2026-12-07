@@ -1,167 +1,233 @@
 .class public final Lya0;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Ljava/util/ListIterator;
-.implements Lnr0;
+.super Lqj2;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# static fields
-.field public static final c:Lya0;
+# instance fields
+.field public final ii:Lxa0;
 
 
 # direct methods
-.method static constructor <clinit>()V
+.method public constructor <init>(Landroid/widget/TextView;)V
     .locals 1
 
     .line 1
-    new-instance v0, Lya0;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    new-instance v0, Lxa0;
+
     .line 5
     .line 6
-    sput-object v0, Lya0;->c:Lya0;
+    invoke-direct {v0, p1}, Lxa0;-><init>(Landroid/widget/TextView;)V
 
     .line 7
     .line 8
+    .line 9
+    iput-object v0, p0, Lya0;->ii:Lxa0;
+
+    .line 10
+    .line 11
     return-void
 .end method
 
 
 # virtual methods
-.method public final bridge synthetic add(Ljava/lang/Object;)V
+.method public final a1()Z
     .locals 0
 
     .line 1
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
+    iget-object p0, p0, Lya0;->ii:Lxa0;
 
     .line 2
     .line 3
-    const-string p1, "Operation is not supported for read-only collection"
+    iget-boolean p0, p0, Lxa0;->kk:Z
 
     .line 4
     .line 5
-    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    throw p0
-.end method
-
-.method public final hasNext()Z
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
     return p0
 .end method
 
-.method public final hasPrevious()Z
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final next()Ljava/lang/Object;
-    .locals 0
-
-    .line 1
-    new-instance p0, Ljava/util/NoSuchElementException;
-
-    .line 2
-    .line 3
-    invoke-direct {p0}, Ljava/util/NoSuchElementException;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    throw p0
-.end method
-
-.method public final nextIndex()I
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final previous()Ljava/lang/Object;
-    .locals 0
-
-    .line 1
-    new-instance p0, Ljava/util/NoSuchElementException;
-
-    .line 2
-    .line 3
-    invoke-direct {p0}, Ljava/util/NoSuchElementException;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    throw p0
-.end method
-
-.method public final previousIndex()I
-    .locals 0
-
-    .line 1
-    const/4 p0, -0x1
-
-    .line 2
-    return p0
-.end method
-
-.method public final remove()V
+.method public final e0(Z)V
     .locals 1
 
     .line 1
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
+    sget-object v0, Lma0;->kk:Lma0;
 
     .line 2
     .line 3
-    const-string v0, "Operation is not supported for read-only collection"
+    if-eqz v0, :cond_0
 
     .line 4
     .line 5
-    invoke-direct {p0, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+    const/4 v0, 0x1
 
     .line 6
+    goto :goto_0
+
     .line 7
+    :cond_0
+    const/4 v0, 0x0
+
     .line 8
-    throw p0
+    :goto_0
+    if-nez v0, :cond_1
+
+    .line 9
+    .line 10
+    return-void
+
+    .line 11
+    :cond_1
+    iget-object p0, p0, Lya0;->ii:Lxa0;
+
+    .line 12
+    .line 13
+    invoke-virtual {p0, p1}, Lxa0;->e0(Z)V
+
+    .line 14
+    .line 15
+    .line 16
+    return-void
 .end method
 
-.method public final bridge synthetic set(Ljava/lang/Object;)V
-    .locals 0
+.method public final e1(Z)V
+    .locals 1
 
     .line 1
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
+    sget-object v0, Lma0;->kk:Lma0;
 
     .line 2
     .line 3
-    const-string p1, "Operation is not supported for read-only collection"
+    if-eqz v0, :cond_0
 
     .line 4
     .line 5
-    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+    const/4 v0, 0x1
 
     .line 6
+    goto :goto_0
+
     .line 7
+    :cond_0
+    const/4 v0, 0x0
+
     .line 8
-    throw p0
+    :goto_0
+    iget-object p0, p0, Lya0;->ii:Lxa0;
+
+    .line 9
+    .line 10
+    if-nez v0, :cond_1
+
+    .line 11
+    .line 12
+    iput-boolean p1, p0, Lxa0;->kk:Z
+
+    .line 13
+    .line 14
+    return-void
+
+    .line 15
+    :cond_1
+    invoke-virtual {p0, p1}, Lxa0;->e1(Z)V
+
+    .line 16
+    .line 17
+    .line 18
+    return-void
+.end method
+
+.method public final h0(Landroid/text/method/TransformationMethod;)Landroid/text/method/TransformationMethod;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lma0;->kk:Lma0;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v0, 0x1
+
+    .line 6
+    goto :goto_0
+
+    .line 7
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 8
+    :goto_0
+    if-nez v0, :cond_1
+
+    .line 9
+    .line 10
+    return-object p1
+
+    .line 11
+    :cond_1
+    iget-object p0, p0, Lya0;->ii:Lxa0;
+
+    .line 12
+    .line 13
+    invoke-virtual {p0, p1}, Lxa0;->h0(Landroid/text/method/TransformationMethod;)Landroid/text/method/TransformationMethod;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p0
+
+    .line 17
+    return-object p0
+.end method
+
+.method public final vv([Landroid/text/InputFilter;)[Landroid/text/InputFilter;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lma0;->kk:Lma0;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v0, 0x1
+
+    .line 6
+    goto :goto_0
+
+    .line 7
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 8
+    :goto_0
+    if-nez v0, :cond_1
+
+    .line 9
+    .line 10
+    return-object p1
+
+    .line 11
+    :cond_1
+    iget-object p0, p0, Lya0;->ii:Lxa0;
+
+    .line 12
+    .line 13
+    invoke-virtual {p0, p1}, Lxa0;->vv([Landroid/text/InputFilter;)[Landroid/text/InputFilter;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p0
+
+    .line 17
+    return-object p0
 .end method

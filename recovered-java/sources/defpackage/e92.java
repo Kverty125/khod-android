@@ -1,38 +1,73 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import android.content.Context;
+import android.content.res.ColorStateList;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Typeface;
+import android.graphics.drawable.GradientDrawable;
+import android.graphics.drawable.RippleDrawable;
+import android.widget.ImageView;
+import com.aero.khod.R;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class e92 {
-    public final double a;
-    public final int b;
-    public final Double c;
-    public final int d;
+public final class e92 extends u5 {
+    public String f;
+    public final Paint g;
+    public final Paint h;
 
-    public e92(double d, int i, Double d2, int i2) {
-        this.a = d;
-        this.b = i;
-        this.c = d2;
-        this.d = i2;
+    public e92(int i, gk0 gk0Var, Context context, String str) {
+        super(context, null, R.attr.imageButtonStyle);
+        Paint paint = new Paint(1);
+        paint.setColor(context.getColor(R.color.rb_ac));
+        this.g = paint;
+        Paint paint2 = new Paint(1);
+        paint2.setColor(context.getColor(R.color.rb_on));
+        paint2.setTextAlign(Paint.Align.CENTER);
+        paint2.setTextSize(10.0f * context.getResources().getDisplayMetrics().density);
+        paint2.setTypeface(Typeface.DEFAULT_BOLD);
+        this.h = paint2;
+        setImageResource(i);
+        setContentDescription(str);
+        setImageTintList(ColorStateList.valueOf(context.getColor(R.color.rb_ink)));
+        setScaleType(ImageView.ScaleType.CENTER);
+        ColorStateList colorStateListValueOf = ColorStateList.valueOf(context.getColor(R.color.rb_ac_soft));
+        GradientDrawable gradientDrawableH = fy1.h(-1);
+        gradientDrawableH.setCornerRadius(20.0f * context.getResources().getDisplayMetrics().density);
+        setBackground(new RippleDrawable(colorStateListValueOf, null, gradientDrawableH));
+        setOnClickListener(new nl(gk0Var, (byte) 13));
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    public final String getBadge() {
+        return this.f;
+    }
+
+    @Override // android.widget.ImageView, android.view.View
+    public final void onDraw(Canvas canvas) {
+        canvas.getClass();
+        super.onDraw(canvas);
+        String str = this.f;
+        if (str == null) {
+            return;
         }
-        if (!(obj instanceof e92)) {
-            return false;
-        }
-        e92 e92Var = (e92) obj;
-        return Double.compare(this.a, e92Var.a) == 0 && this.b == e92Var.b && jq0.b(this.c, e92Var.c) && this.d == e92Var.d;
+        Context context = getContext();
+        context.getClass();
+        float f = 8.0f * context.getResources().getDisplayMetrics().density;
+        float width = getWidth() - f;
+        Context context2 = getContext();
+        context2.getClass();
+        float f2 = width - (context2.getResources().getDisplayMetrics().density * 2.0f);
+        Context context3 = getContext();
+        context3.getClass();
+        float f3 = (2.0f * context3.getResources().getDisplayMetrics().density) + f;
+        canvas.drawCircle(f2, f3, f, this.g);
+        Paint paint = this.h;
+        canvas.drawText(str, f2, (paint.getTextSize() * 0.35f) + f3, paint);
     }
 
-    public final int hashCode() {
-        int iD = in0.d(this.b, Double.hashCode(this.a) * 31, 31);
-        Double d = this.c;
-        return Integer.hashCode(this.d) + ((iD + (d == null ? 0 : d.hashCode())) * 31);
-    }
-
-    public final String toString() {
-        return "Sample(accuracy=" + this.a + ", moves=" + this.b + ", meanLoss=" + this.c + ", lossMoves=" + this.d + ")";
+    public final void setBadge(String str) {
+        this.f = str;
+        invalidate();
     }
 }

@@ -1,24 +1,27 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import android.widget.EditText;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class d70 {
-    public static final d70 c;
-    public static final /* synthetic */ d70[] d;
+public final /* synthetic */ class d70 extends dl0 implements gk0 {
+    public final /* synthetic */ EditText jj;
+    public final /* synthetic */ mo1 kk;
+    public final /* synthetic */ fz0 ll;
+    public final /* synthetic */ wi mm;
 
-    static {
-        d70 d70Var = new d70("ALL", 0);
-        c = d70Var;
-        d = new d70[]{d70Var, new d70("SPECIFIC", 1)};
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public d70(EditText editText, mo1 mo1Var, fz0 fz0Var, wi wiVar) {
+        super(0, xq0.class, "save", "create$save(Landroid/widget/EditText;Lcom/chess/assistant/home/Rb$Row;Lkotlin/jvm/functions/Function2;Lcom/google/android/material/bottomsheet/BottomSheetDialog;)V", 0);
+        this.jj = editText;
+        this.kk = mo1Var;
+        this.ll = fz0Var;
+        this.mm = wiVar;
     }
 
-    public static d70 valueOf(String str) {
-        return (d70) Enum.valueOf(d70.class, str);
-    }
-
-    public static d70[] values() {
-        return (d70[]) d.clone();
+    @Override // defpackage.gk0
+    public final Object a() {
+        qj2.mm(this.jj, this.kk, this.ll, this.mm);
+        return zb2.a;
     }
 }

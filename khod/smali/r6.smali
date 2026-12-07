@@ -1,6 +1,6 @@
 .class public final Lr6;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -113,7 +113,7 @@
 
     .line 22
     :pswitch_0
-    check-cast v1, Ls12;
+    check-cast v1, Lq32;
 
     .line 23
     .line 24
@@ -121,7 +121,7 @@
 
     .line 25
     .line 26
-    invoke-virtual {v1, p0, v2}, Ls12;->a(Landroid/content/Intent;I)V
+    invoke-virtual {v1, p0, v2}, Lq32;->a(Landroid/content/Intent;I)V
 
     .line 27
     .line 28

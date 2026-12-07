@@ -1,74 +1,46 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import android.view.View;
+import android.widget.AdapterView;
+import android.widget.TextView;
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ij1 {
-    public final hj1 a;
-    public final String b;
-    public final fj1 c;
-    public final int d;
-    public final boolean e;
-    public final boolean f;
-    public final ej1 g;
-    public final String h;
-    public final long ii;
+public final class ij1 implements AdapterView.OnItemSelectedListener {
+    public final /* synthetic */ cq1 c;
+    public final /* synthetic */ TextView d;
+    public final /* synthetic */ bd1 e;
+    public final /* synthetic */ kw0 f;
+    public final /* synthetic */ int g;
+    public final /* synthetic */ cq1 h;
 
-    public /* synthetic */ ij1(hj1 hj1Var, String str, String str2, long j, int i) {
-        this(hj1Var, (i & 2) != 0 ? null : str, null, 0, false, false, null, (i & 128) != 0 ? null : str2, (i & 256) != 0 ? 0L : j);
+    public ij1(cq1 cq1Var, TextView textView, bd1 bd1Var, kw0 kw0Var, int i, cq1 cq1Var2) {
+        this.c = cq1Var;
+        this.d = textView;
+        this.e = bd1Var;
+        this.f = kw0Var;
+        this.g = i;
+        this.h = cq1Var2;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // android.widget.AdapterView.OnItemSelectedListener
+    public final void onItemSelected(AdapterView adapterView, View view, int i, long j) {
+        cq1 cq1Var = this.c;
+        m80 m80Var = (m80) cq1Var.c;
+        boolean z = i == 1;
+        l80 l80Var = m80Var.a;
+        List list = m80Var.b;
+        l80Var.getClass();
+        m80 m80Var2 = new m80(l80Var, list, z);
+        if (m80Var2.equals(cq1Var.c)) {
+            return;
         }
-        if (!(obj instanceof ij1)) {
-            return false;
-        }
-        ij1 ij1Var = (ij1) obj;
-        return this.a == ij1Var.a && jq0.b(this.b, ij1Var.b) && this.c == ij1Var.c && this.d == ij1Var.d && this.e == ij1Var.e && this.f == ij1Var.f && jq0.b(this.g, ij1Var.g) && jq0.b(this.h, ij1Var.h) && this.ii == ij1Var.ii;
+        cq1Var.c = m80Var2;
+        yq0.c2(cq1Var, this.d, this.e, this.f, this.g, this.h);
     }
 
-    public final int hashCode() {
-        int iHashCode = this.a.hashCode() * 31;
-        String str = this.b;
-        int iHashCode2 = (iHashCode + (str == null ? 0 : str.hashCode())) * 31;
-        fj1 fj1Var = this.c;
-        int iF = ow1.f(ow1.f(in0.d(this.d, (iHashCode2 + (fj1Var == null ? 0 : fj1Var.hashCode())) * 31, 31), 31, this.e), 31, this.f);
-        ej1 ej1Var = this.g;
-        int iHashCode3 = (iF + (ej1Var == null ? 0 : ej1Var.hashCode())) * 31;
-        String str2 = this.h;
-        return Long.hashCode(this.ii) + ((iHashCode3 + (str2 != null ? str2.hashCode() : 0)) * 31);
-    }
-
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("Observed(kind=");
-        sb.append(this.a);
-        sb.append(", reply=");
-        sb.append(this.b);
-        sb.append(", band=");
-        sb.append(this.c);
-        sb.append(", rank=");
-        sb.append(this.d);
-        sb.append(", inSet=");
-        ow1.xx(sb, this.e, ", top=", this.f, ", answer=");
-        sb.append(this.g);
-        sb.append(", shown=");
-        sb.append(this.h);
-        sb.append(", millis=");
-        sb.append(this.ii);
-        sb.append(")");
-        return sb.toString();
-    }
-
-    public ij1(hj1 hj1Var, String str, fj1 fj1Var, int i, boolean z, boolean z2, ej1 ej1Var, String str2, long j) {
-        this.a = hj1Var;
-        this.b = str;
-        this.c = fj1Var;
-        this.d = i;
-        this.e = z;
-        this.f = z2;
-        this.g = ej1Var;
-        this.h = str2;
-        this.ii = j;
+    @Override // android.widget.AdapterView.OnItemSelectedListener
+    public final void onNothingSelected(AdapterView adapterView) {
     }
 }

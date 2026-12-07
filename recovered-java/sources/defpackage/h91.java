@@ -1,41 +1,37 @@
 package defpackage;
 
-import android.content.DialogInterface;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class h91 implements DialogInterface.OnDismissListener {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ xb1 d;
-    public final /* synthetic */ w1 e;
+public final class h91 {
+    public final i91 a;
+    public final long b;
 
-    public /* synthetic */ h91(xb1 xb1Var, w1 w1Var, byte b) {
-        this.c = b;
-        this.d = xb1Var;
-        this.e = w1Var;
+    public h91(i91 i91Var) {
+        this.a = i91Var;
+        this.b = 0L;
     }
 
-    @Override // android.content.DialogInterface.OnDismissListener
-    public final void onDismiss(DialogInterface dialogInterface) {
-        byte b = this.c;
-        w1 w1Var = this.e;
-        xb1 xb1Var = this.d;
-        switch (b) {
-            case 0:
-                if (xb1Var.h2 == w1Var) {
-                    xb1Var.h2 = null;
-                }
-                break;
-            case 1:
-                if (xb1Var.we == w1Var) {
-                    xb1Var.we = null;
-                }
-                break;
-            default:
-                if (xb1Var.we == w1Var) {
-                    xb1Var.we = null;
-                }
-                break;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (!(obj instanceof h91)) {
+            return false;
+        }
+        h91 h91Var = (h91) obj;
+        return this.a == h91Var.a && this.b == h91Var.b;
+    }
+
+    public final int hashCode() {
+        return Long.hashCode(this.b) + (this.a.hashCode() * 31);
+    }
+
+    public final String toString() {
+        return "NudgePlan(step=" + this.a + ", at=" + this.b + ")";
+    }
+
+    public h91(i91 i91Var, long j) {
+        this.a = i91Var;
+        this.b = j;
     }
 }

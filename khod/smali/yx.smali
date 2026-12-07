@@ -1,35 +1,40 @@
 .class public final Lyx;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
-.implements Lay;
+.implements Lzx;
 
 
 # instance fields
-.field public final a:Lx;
+.field public final a:Ljava/lang/String;
 
-.field public final b:Lk9;
+.field public final b:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(Lx;Lk9;)V
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lyx;->a:Lx;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
     .line 6
-    iput-object p2, p0, Lyx;->b:Lk9;
-
     .line 7
+    iput-object p1, p0, Lyx;->a:Ljava/lang/String;
+
     .line 8
+    .line 9
+    iput-object p2, p0, Lyx;->b:Ljava/lang/String;
+
+    .line 10
+    .line 11
     return-void
 .end method
 
@@ -55,15 +60,15 @@
 
     .line 8
     .line 9
-    iget-object v0, p0, Lyx;->a:Lx;
+    iget-object v0, p0, Lyx;->a:Ljava/lang/String;
 
     .line 10
     .line 11
-    iget-object v1, p1, Lyx;->a:Lx;
+    iget-object v1, p1, Lyx;->a:Ljava/lang/String;
 
     .line 12
     .line 13
-    invoke-virtual {v0, v1}, Lx;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     .line 14
     .line 15
@@ -75,15 +80,15 @@
 
     .line 18
     .line 19
-    iget-object p0, p0, Lyx;->b:Lk9;
+    iget-object p0, p0, Lyx;->b:Ljava/lang/String;
 
     .line 20
     .line 21
-    iget-object p1, p1, Lyx;->b:Lk9;
+    iget-object p1, p1, Lyx;->b:Ljava/lang/String;
 
     .line 22
     .line 23
-    invoke-static {p0, p1}, Ljq0;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p0, p1}, Lyq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 24
     .line 25
@@ -113,11 +118,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lyx;->a:Lx;
+    iget-object v0, p0, Lyx;->a:Ljava/lang/String;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lx;->hashCode()I
+    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
 
     .line 4
     .line 5
@@ -129,96 +134,55 @@
 
     .line 8
     .line 9
-    iget-object p0, p0, Lyx;->b:Lk9;
+    iget-object p0, p0, Lyx;->b:Ljava/lang/String;
 
     .line 10
     .line 11
-    if-nez p0, :cond_0
+    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
 
     .line 12
     .line 13
-    const/4 p0, 0x0
-
     .line 14
-    goto :goto_0
-
-    .line 15
-    :cond_0
-    invoke-virtual {p0}, Lk9;->hashCode()I
-
-    .line 16
-    .line 17
-    .line 18
     move-result p0
 
-    .line 19
-    :goto_0
-    add-int/2addr v0, p0
+    .line 15
+    add-int/2addr p0, v0
 
-    .line 20
-    return v0
+    .line 16
+    return p0
 .end method
 
 .method public final toString()Ljava/lang/String;
-    .locals 2
+    .locals 4
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    const-string v0, ", itemId="
 
     .line 2
     .line 3
-    const-string v1, "ActivityFile(activity="
+    const-string v1, ")"
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    const-string v2, "Viewer(activityId="
 
     .line 6
     .line 7
+    iget-object v3, p0, Lyx;->a:Ljava/lang/String;
+
     .line 8
-    iget-object v1, p0, Lyx;->a:Lx;
-
     .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    iget-object p0, p0, Lyx;->b:Ljava/lang/String;
 
+    .line 10
     .line 11
+    invoke-static {v2, v3, v0, p0, v1}, Lfy1;->oo(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
     .line 12
     .line 13
-    const-string v1, ", assignee="
-
     .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    iget-object p0, p0, Lyx;->b:Lk9;
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 21
-    .line 22
-    .line 23
-    const-string p0, ")"
-
-    .line 24
-    .line 25
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 26
-    .line 27
-    .line 28
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 29
-    .line 30
-    .line 31
     move-result-object p0
 
-    .line 32
+    .line 15
     return-object p0
 .end method

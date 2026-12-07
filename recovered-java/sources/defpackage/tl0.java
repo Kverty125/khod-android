@@ -1,83 +1,44 @@
 package defpackage;
 
-import java.util.ArrayList;
 import java.util.List;
-import java.util.Map;
-import java.util.regex.Matcher;
-import java.util.regex.Pattern;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class tl0 implements jk0 {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ String d;
+public final class tl0 {
+    public final int a;
+    public final char b;
+    public final Integer c;
+    public final String d;
+    public final List e;
+    public final boolean f;
 
-    public /* synthetic */ tl0(String str, byte b) {
-        this.c = b;
+    public tl0(int i, char c, Integer num, String str, List list, boolean z) {
+        this.a = i;
+        this.b = c;
+        this.c = num;
         this.d = str;
+        this.e = list;
+        this.f = z;
     }
 
-    @Override // defpackage.jk0
-    public final Object g(Object obj, Object obj2) {
-        List<String> listA2;
-        switch (this.c) {
-            case 0:
-                vv0 vv0Var = (vv0) obj;
-                String str = (String) obj2;
-                vv0Var.getClass();
-                str.getClass();
-                tv0 tv0Var = (tv0) vv0Var;
-                e80 e80Var = tv0Var.a;
-                Pattern patternCompile = Pattern.compile("[-x:]");
-                patternCompile.getClass();
-                my1.x(0);
-                Matcher matcher = patternCompile.matcher(str);
-                if (matcher.find()) {
-                    ArrayList arrayList = new ArrayList(10);
-                    int iG = 0;
-                    do {
-                        iG = ow1.g(matcher, str, iG, arrayList);
-                    } while (matcher.find());
-                    ow1.uu(iG, str, arrayList);
-                    listA2 = arrayList;
-                } else {
-                    listA2 = oy.a2(str.toString());
-                }
-                ArrayList arrayList2 = new ArrayList(py.no(listA2, 10));
-                for (String str2 : listA2) {
-                    Map map = fm0.a;
-                    arrayList2.add(Integer.valueOf(fm0.g(str2, e80Var, this.d)));
-                }
-                if (arrayList2.size() >= 2) {
-                    boolean z = my1.in(str, 'x') || my1.in(str, ':');
-                    List listE = tv0Var.e();
-                    ArrayList arrayList3 = new ArrayList();
-                    for (Object obj3 : listE) {
-                        wv0 wv0Var = (wv0) obj3;
-                        if (my1.in(wv0Var.c, 'x') == z) {
-                            if (arrayList2.size() == 2 ? wv0Var.a() == ((Number) arrayList2.get(0)).intValue() && wv0Var.b() == ((Number) arrayList2.get(1)).intValue() : jq0.b(wv0Var.b, arrayList2)) {
-                                arrayList3.add(obj3);
-                            }
-                        }
-                    }
-                    wv0 wv0Var2 = (wv0) ny.G(arrayList3);
-                    if (wv0Var2 != null) {
-                        return wv0Var2.a;
-                    }
-                }
-                return null;
-            case 1:
-                List list = (List) obj;
-                int iIntValue = ((Integer) obj2).intValue();
-                list.getClass();
-                return ny.z(ny.K(list, iIntValue), new o82(30, this.d, (String) null, (String) null, (List) null));
-            default:
-                List list2 = (List) obj;
-                int iIntValue2 = ((Integer) obj2).intValue();
-                list2.getClass();
-                ArrayList arrayList4 = new ArrayList(list2);
-                arrayList4.set(iIntValue2, o82.a((o82) arrayList4.get(iIntValue2), null, null, null, ny.y(((o82) arrayList4.get(iIntValue2)).e, oy.a2(oy.a2(new o82(30, this.d, (String) null, (String) null, (List) null)))), 15));
-                return arrayList4;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (!(obj instanceof tl0)) {
+            return false;
+        }
+        tl0 tl0Var = (tl0) obj;
+        return this.a == tl0Var.a && this.b == tl0Var.b && yq0.a(this.c, tl0Var.c) && this.d.equals(tl0Var.d) && this.e.equals(tl0Var.e) && this.f == tl0Var.f;
+    }
+
+    public final int hashCode() {
+        int iHashCode = (Character.hashCode(this.b) + (Integer.hashCode(this.a) * 31)) * 31;
+        Integer num = this.c;
+        return Boolean.hashCode(this.f) + uj0.g(uj0.f((iHashCode + (num == null ? 0 : num.hashCode())) * 31, 31, this.d), 31, this.e);
+    }
+
+    public final String toString() {
+        return "GameOutcome(index=" + this.a + ", lightSlot=" + this.b + ", winner=" + this.c + ", reason=" + this.d + ", moves=" + this.e + ", abnormal=" + this.f + ")";
     }
 }

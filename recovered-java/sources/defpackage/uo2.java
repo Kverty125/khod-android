@@ -1,20 +1,45 @@
 package defpackage;
 
-import android.content.Context;
-import android.os.Handler;
-import android.os.Looper;
+import java.lang.reflect.Field;
+import java.security.PrivilegedExceptionAction;
+import sun.misc.Unsafe;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class uo2 {
-    public final sr2 a;
-    public final yl2 b;
-    public final Context c;
+public final /* synthetic */ class uo2 implements PrivilegedExceptionAction {
+    public final /* synthetic */ byte a;
 
-    public uo2(sr2 sr2Var, yl2 yl2Var, Context context) {
-        new Handler(Looper.getMainLooper());
-        this.a = sr2Var;
-        this.b = yl2Var;
-        this.c = context;
+    @Override // java.security.PrivilegedExceptionAction
+    public final Object run() throws IllegalAccessException {
+        int i = 0;
+        switch (this.a) {
+            case 0:
+                Unsafe unsafe = ro2.f;
+                Field[] declaredFields = Unsafe.class.getDeclaredFields();
+                int length = declaredFields.length;
+                while (i < length) {
+                    Field field = declaredFields[i];
+                    field.setAccessible(true);
+                    Object obj = field.get(null);
+                    if (Unsafe.class.isInstance(obj)) {
+                        return (Unsafe) Unsafe.class.cast(obj);
+                    }
+                    i++;
+                }
+                throw new NoSuchFieldError("the Unsafe");
+            default:
+                Field[] declaredFields2 = Unsafe.class.getDeclaredFields();
+                int length2 = declaredFields2.length;
+                while (i < length2) {
+                    Field field2 = declaredFields2[i];
+                    field2.setAccessible(true);
+                    Object obj2 = field2.get(null);
+                    if (Unsafe.class.isInstance(obj2)) {
+                        return (Unsafe) Unsafe.class.cast(obj2);
+                    }
+                    i++;
+                }
+                return null;
+        }
     }
 }

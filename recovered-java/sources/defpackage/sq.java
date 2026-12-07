@@ -1,108 +1,68 @@
 package defpackage;
 
-import android.view.View;
-import android.view.ViewTreeObserver;
-import android.view.accessibility.AccessibilityManager;
-import com.google.android.material.behavior.HideBottomViewOnScrollBehavior;
-import com.google.android.material.behavior.HideViewOnScrollBehavior;
+import android.graphics.Rect;
+import com.chess.assistant.CaptureService;
+import java.util.Locale;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class sq implements View.OnAttachStateChangeListener {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ Object d;
+public final class sq implements j52 {
+    public final /* synthetic */ CaptureService c;
 
-    public /* synthetic */ sq(Object obj, byte b) {
-        this.c = b;
-        this.d = obj;
+    public sq(CaptureService captureService) {
+        this.c = captureService;
     }
 
-    private final void a(View view) {
+    @Override // defpackage.j52
+    public final void a(g52 g52Var, y52 y52Var, boolean z) {
+        y52Var.getClass();
+        i41 i41Var = i41.a;
+        yg1 yg1Var = new yg1("action", g52Var.c);
+        yg1 yg1Var2 = new yg1("id", y52Var.a.c);
+        yg1 yg1Var3 = new yg1("found", Boolean.valueOf(z));
+        CaptureService captureService = this.c;
+        i41.b(captureService, "teacher_action", yg1Var, yg1Var2, yg1Var3, new yg1("game", yq0.a(captureService.k2, "draughts") ? "draughts" : "chess"), new yg1("level", Integer.valueOf(captureService.q0)));
     }
 
-    private final void b(View view) {
-    }
-
-    private final void c(View view) {
-    }
-
-    private final void d(View view) {
-    }
-
-    @Override // android.view.View.OnAttachStateChangeListener
-    public final void onViewAttachedToWindow(View view) {
-        byte b = this.c;
-        Object obj = this.d;
-        switch (b) {
-            case 1:
-                view.getClass();
-                zb0 zb0Var = (zb0) obj;
-                zb0Var.a.getSharedPreferences("developer_chat", 0).registerOnSharedPreferenceChangeListener((pn) zb0Var.g);
-                zb0Var.c();
-                break;
-            case 4:
-                view.getClass();
-                ((p01) obj).jj(view);
-                break;
+    @Override // defpackage.j52
+    public final void h(r40 r40Var, final int i) {
+        int i2;
+        yg1 yg1VarC;
+        CaptureService captureService = this.c;
+        if (r40Var == null) {
+            captureService.u.post(new eq(captureService, (byte) 5));
+            return;
         }
-    }
-
-    @Override // android.view.View.OnAttachStateChangeListener
-    public final void onViewDetachedFromWindow(View view) {
-        AccessibilityManager accessibilityManager;
-        AccessibilityManager accessibilityManager2;
-        byte b = this.c;
-        Object obj = this.d;
-        switch (b) {
-            case 0:
-                vq vqVar = (vq) obj;
-                ViewTreeObserver viewTreeObserver = vqVar.a0;
-                if (viewTreeObserver != null) {
-                    if (!viewTreeObserver.isAlive()) {
-                        vqVar.a0 = view.getViewTreeObserver();
-                    }
-                    vqVar.a0.removeGlobalOnLayoutListener(vqVar.ll);
-                }
-                view.removeOnAttachStateChangeListener(this);
-                break;
-            case 1:
-                view.getClass();
-                zb0 zb0Var = (zb0) obj;
-                zb0Var.a.getSharedPreferences("developer_chat", 0).unregisterOnSharedPreferenceChangeListener((pn) zb0Var.g);
-                break;
-            case 2:
-                HideBottomViewOnScrollBehavior hideBottomViewOnScrollBehavior = (HideBottomViewOnScrollBehavior) obj;
-                tn0 tn0Var = hideBottomViewOnScrollBehavior.h;
-                if (tn0Var != null && (accessibilityManager = hideBottomViewOnScrollBehavior.g) != null) {
-                    accessibilityManager.removeTouchExplorationStateChangeListener(tn0Var);
-                    hideBottomViewOnScrollBehavior.h = null;
-                    break;
-                }
-                break;
-            case 3:
-                HideViewOnScrollBehavior hideViewOnScrollBehavior = (HideViewOnScrollBehavior) obj;
-                tn0 tn0Var2 = hideViewOnScrollBehavior.c;
-                if (tn0Var2 != null && (accessibilityManager2 = hideViewOnScrollBehavior.b) != null) {
-                    accessibilityManager2.removeTouchExplorationStateChangeListener(tn0Var2);
-                    hideViewOnScrollBehavior.c = null;
-                    break;
-                }
-                break;
-            case 4:
-                view.getClass();
-                ((p01) obj).kk();
-                break;
-            default:
-                jx1 jx1Var = (jx1) obj;
-                ViewTreeObserver viewTreeObserver2 = jx1Var.rr;
-                if (viewTreeObserver2 != null) {
-                    if (!viewTreeObserver2.isAlive()) {
-                        jx1Var.rr = view.getViewTreeObserver();
-                    }
-                    jx1Var.rr.removeGlobalOnLayoutListener(jx1Var.ll);
-                }
-                view.removeOnAttachStateChangeListener(this);
-                break;
+        final Rect rect = captureService.G;
+        if (rect == null || (yg1VarC = r40Var.c((i2 = i - 1))) == null) {
+            return;
         }
+        py1 py1Var = (py1) yg1VarC.c;
+        py1 py1Var2 = (py1) yg1VarC.d;
+        boolean z = r40Var instanceof e80 ? false : this.c.X0;
+        String strName = py1Var.name();
+        Locale locale = Locale.US;
+        locale.getClass();
+        String lowerCase = strName.toLowerCase(locale);
+        lowerCase.getClass();
+        yg1 yg1VarB1 = CaptureService.B1(lowerCase, rect, z);
+        final int iIntValue = ((Number) yg1VarB1.c).intValue();
+        final int iIntValue2 = ((Number) yg1VarB1.d).intValue();
+        String lowerCase2 = py1Var2.name().toLowerCase(locale);
+        lowerCase2.getClass();
+        yg1 yg1VarB2 = CaptureService.B1(lowerCase2, rect, z);
+        final int iIntValue3 = ((Number) yg1VarB2.c).intValue();
+        final int iIntValue4 = ((Number) yg1VarB2.d).intValue();
+        final int iJ1 = this.c.J1(r40Var.f(i2) ? c11.d : c11.c);
+        final CaptureService captureService2 = this.c;
+        captureService2.u.post(new Runnable() { // from class: rq
+            @Override // java.lang.Runnable
+            public final void run() {
+                sg1 sg1Var = captureService2.u4;
+                if (sg1Var != null) {
+                    sg1.a0(sg1Var, iIntValue, iIntValue2, iIntValue3, iIntValue4, "", false, null, iJ1, r40.b3(Integer.valueOf(i)), null, rect.width() / 8.0f, false, 6720);
+                }
+            }
+        });
     }
 }

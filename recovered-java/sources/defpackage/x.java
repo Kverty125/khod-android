@@ -4,7 +4,7 @@ import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class x {
     public final String a;
@@ -13,7 +13,7 @@ public final class x {
     public final long d;
     public final Long e;
     public final String f;
-    public final q12 g;
+    public final o32 g;
 
     public x(String str, String str2, List list, long j, Long l, String str3) {
         int length;
@@ -23,39 +23,39 @@ public final class x {
         this.d = j;
         this.e = l;
         this.f = str3;
-        if (!wx.a.e(str)) {
-            e40.qq("Bad activity id");
+        if (!ey.a.e(str)) {
+            m40.qq("Bad activity id");
             throw null;
         }
-        int length2 = my1.M(str2).toString().length();
+        int length2 = e02.K(str2).toString().length();
         if (1 > length2 || length2 >= 81) {
-            e40.qq("Bad activity title");
+            m40.qq("Bad activity title");
             throw null;
         }
         int size = list.size();
         if (1 > size || size >= 201) {
-            e40.qq("An activity has 1..200 items");
+            m40.qq("An activity has 1..200 items");
             throw null;
         }
-        ArrayList arrayList = new ArrayList(py.no(list, 10));
+        ArrayList arrayList = new ArrayList(vy.j1(list, 10));
         Iterator it = list.iterator();
         while (it.hasNext()) {
             arrayList.add(((z) it.next()).a);
         }
-        if (ny.U(arrayList).size() != this.c.size()) {
-            e40.qq("Duplicate item id");
+        if (ty.O(arrayList).size() != this.c.size()) {
+            m40.qq("Duplicate item id");
             throw null;
         }
         String str4 = this.f;
-        if (str4 != null && (1 > (length = my1.M(str4).toString().length()) || length >= 41)) {
-            e40.qq("Bad teacher name");
+        if (str4 != null && (1 > (length = e02.K(str4).toString().length()) || length >= 41)) {
+            m40.qq("Bad teacher name");
             throw null;
         }
         Long l2 = this.e;
         if (l2 == null || l2.longValue() >= this.d) {
-            this.g = new q12(new w((Object) this, (byte) 0));
+            this.g = new o32(new w((Object) this, (byte) 0));
         } else {
-            e40.qq("Due before creation");
+            m40.qq("Due before creation");
             throw null;
         }
     }
@@ -66,7 +66,7 @@ public final class x {
         Iterator it = this.c.iterator();
         while (it.hasNext()) {
             next = it.next();
-            if (jq0.b(((z) next).a, str)) {
+            if (yq0.a(((z) next).a, str)) {
                 return (z) next;
             }
         }
@@ -82,11 +82,11 @@ public final class x {
             return false;
         }
         x xVar = (x) obj;
-        return this.a.equals(xVar.a) && this.b.equals(xVar.b) && this.c.equals(xVar.c) && this.d == xVar.d && jq0.b(this.e, xVar.e) && jq0.b(this.f, xVar.f);
+        return this.a.equals(xVar.a) && this.b.equals(xVar.b) && this.c.equals(xVar.c) && this.d == xVar.d && yq0.a(this.e, xVar.e) && yq0.a(this.f, xVar.f);
     }
 
     public final int hashCode() {
-        int iH = in0.h(this.d, in0.g(in0.f(this.a.hashCode() * 31, 31, this.b), 31, this.c), 31);
+        int iH = uj0.h(this.d, uj0.g(uj0.f(this.a.hashCode() * 31, 31, this.b), 31, this.c), 31);
         Long l = this.e;
         int iHashCode = (iH + (l == null ? 0 : l.hashCode())) * 31;
         String str = this.f;
@@ -94,7 +94,7 @@ public final class x {
     }
 
     public final String toString() {
-        StringBuilder sbSs = in0.ss("Activity(id=", this.a, ", title=", this.b, ", items=");
+        StringBuilder sbSs = uj0.ss("Activity(id=", this.a, ", title=", this.b, ", items=");
         sbSs.append(this.c);
         sbSs.append(", createdAt=");
         sbSs.append(this.d);

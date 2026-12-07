@@ -1,10 +1,10 @@
 .class public final La6;
 .super Landroid/widget/RatingBar;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final c:Lv50;
+.field public final c:Lc60;
 
 
 # direct methods
@@ -30,25 +30,25 @@
     move-result-object p1
 
     .line 11
-    invoke-static {p0, p1}, La62;->a(Landroid/view/View;Landroid/content/Context;)V
+    invoke-static {p0, p1}, Lx72;->a(Landroid/view/View;Landroid/content/Context;)V
 
     .line 12
     .line 13
     .line 14
-    new-instance p1, Lv50;
+    new-instance p1, Lc60;
 
     .line 15
     .line 16
-    invoke-direct {p1, p0}, Lv50;-><init>(Landroid/widget/AbsSeekBar;)V
+    invoke-direct {p1, p0}, Lc60;-><init>(Landroid/widget/AbsSeekBar;)V
 
     .line 17
     .line 18
     .line 19
-    iput-object p1, p0, La6;->c:Lv50;
+    iput-object p1, p0, La6;->c:Lc60;
 
     .line 20
     .line 21
-    invoke-virtual {p1, p2, v0}, Lv50;->h(Landroid/util/AttributeSet;I)V
+    invoke-virtual {p1, p2, v0}, Lc60;->ii(Landroid/util/AttributeSet;I)V
 
     .line 22
     .line 23
@@ -71,11 +71,11 @@
     .line 3
     .line 4
     .line 5
-    iget-object p2, p0, La6;->c:Lv50;
+    iget-object p2, p0, La6;->c:Lc60;
 
     .line 6
     .line 7
-    iget-object p2, p2, Lv50;->e:Ljava/lang/Object;
+    iget-object p2, p2, Lc60;->d:Ljava/lang/Object;
 
     .line 8
     .line 9

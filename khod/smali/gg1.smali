@@ -1,71 +1,46 @@
 .class public final Lgg1;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Landroid/view/ViewOutlineProvider;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# instance fields
-.field public final a:Landroid/graphics/Path;
-
-.field public final b:Ljava/lang/Integer;
-
-.field public final c:Ljava/lang/Integer;
-
-.field public final d:F
-
-.field public final e:Landroid/graphics/Paint$Cap;
-
-.field public final f:Landroid/graphics/Paint$Join;
-
-.field public final g:F
-
-
-# direct methods
-.method public constructor <init>(Landroid/graphics/Path;Ljava/lang/Integer;Ljava/lang/Integer;FLandroid/graphics/Paint$Cap;Landroid/graphics/Paint$Join;F)V
-    .locals 0
+# virtual methods
+.method public final getOutline(Landroid/view/View;Landroid/graphics/Outline;)V
+    .locals 1
 
     .line 1
-    invoke-virtual {p5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p6}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 5
     .line 6
     .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
 
     .line 8
     .line 9
     .line 10
-    iput-object p1, p0, Lgg1;->a:Landroid/graphics/Path;
+    move-result p0
 
     .line 11
-    .line 12
-    iput-object p2, p0, Lgg1;->b:Ljava/lang/Integer;
+    invoke-virtual {p1}, Landroid/view/View;->getHeight()I
 
+    .line 12
     .line 13
     .line 14
-    iput-object p3, p0, Lgg1;->c:Ljava/lang/Integer;
+    move-result p1
 
     .line 15
+    const/4 v0, 0x0
+
     .line 16
-    iput p4, p0, Lgg1;->d:F
+    invoke-virtual {p2, v0, v0, p0, p1}, Landroid/graphics/Outline;->setOval(IIII)V
 
     .line 17
     .line 18
-    iput-object p5, p0, Lgg1;->e:Landroid/graphics/Paint$Cap;
-
     .line 19
-    .line 20
-    iput-object p6, p0, Lgg1;->f:Landroid/graphics/Paint$Join;
-
-    .line 21
-    .line 22
-    iput p7, p0, Lgg1;->g:F
-
-    .line 23
-    .line 24
     return-void
 .end method

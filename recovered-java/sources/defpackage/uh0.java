@@ -1,22 +1,184 @@
 package defpackage;
 
+import android.content.ContentProviderClient;
+import android.content.ContentUris;
+import android.content.Context;
+import android.content.pm.PackageManager;
+import android.content.pm.ProviderInfo;
+import android.content.pm.Signature;
+import android.content.res.Resources;
+import android.database.Cursor;
 import android.net.Uri;
+import android.os.RemoteException;
+import android.os.Trace;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Collection;
+import java.util.Collections;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class uh0 {
-    public final Uri a;
-    public final int b;
-    public final int c;
-    public final boolean d;
-    public final int e;
+public abstract class uh0 {
+    public static final ay0 a = new ay0(2);
+    public static final sh0 b = new sh0();
 
-    public uh0(Uri uri, int i, int i2, boolean z, int i3) {
-        uri.getClass();
-        this.a = uri;
-        this.b = i;
-        this.c = i2;
-        this.d = z;
-        this.e = i3;
+    public static r9 a(Context context, List list) {
+        r9 r9Var;
+        jk2.h("FontProvider.getFontFamilyResult");
+        try {
+            ArrayList arrayList = new ArrayList();
+            for (int i = 0; i < list.size(); i++) {
+                vh0 vh0Var = (vh0) list.get(i);
+                ProviderInfo providerInfoB = b(context.getPackageManager(), vh0Var, context.getResources());
+                if (providerInfoB == null) {
+                    r9Var = new r9();
+                    r9Var.a = true;
+                    r9Var.b = Collections.singletonList(null);
+                    return r9Var;
+                }
+                arrayList.add(c(context, vh0Var, providerInfoB.authority));
+            }
+            r9Var = new r9();
+            r9Var.a = false;
+            r9Var.b = arrayList;
+            return r9Var;
+        } finally {
+            Trace.endSection();
+        }
+    }
+
+    public static ProviderInfo b(PackageManager packageManager, vh0 vh0Var, Resources resources) {
+        sh0 sh0Var = b;
+        ay0 ay0Var = a;
+        jk2.h("FontProvider.getProvider");
+        try {
+            List listE2 = vh0Var.d;
+            String str = vh0Var.a;
+            String str2 = vh0Var.b;
+            if (listE2 == null) {
+                listE2 = r40.e2(resources, 0);
+            }
+            th0 th0Var = new th0();
+            th0Var.a = str;
+            th0Var.b = str2;
+            th0Var.c = listE2;
+            ProviderInfo providerInfoResolveContentProvider = (ProviderInfo) ay0Var.a(th0Var);
+            if (providerInfoResolveContentProvider == null) {
+                providerInfoResolveContentProvider = packageManager.resolveContentProvider(str, 0);
+                if (providerInfoResolveContentProvider == null) {
+                    throw new PackageManager.NameNotFoundException("No package found for authority: " + str);
+                }
+                if (!providerInfoResolveContentProvider.packageName.equals(str2)) {
+                    throw new PackageManager.NameNotFoundException("Found content provider " + str + ", but package was not " + str2);
+                }
+                Signature[] signatureArr = packageManager.getPackageInfo(providerInfoResolveContentProvider.packageName, 64).signatures;
+                ArrayList arrayList = new ArrayList();
+                for (Signature signature : signatureArr) {
+                    arrayList.add(signature.toByteArray());
+                }
+                Collections.sort(arrayList, sh0Var);
+                for (int i = 0; i < listE2.size(); i++) {
+                    ArrayList arrayList2 = new ArrayList((Collection) listE2.get(i));
+                    Collections.sort(arrayList2, sh0Var);
+                    if (arrayList.size() == arrayList2.size()) {
+                        int i2 = 0;
+                        while (true) {
+                            if (i2 >= arrayList.size()) {
+                                ay0Var.b(th0Var, providerInfoResolveContentProvider);
+                            } else {
+                                if (!Arrays.equals((byte[]) arrayList.get(i2), (byte[]) arrayList2.get(i2))) {
+                                    break;
+                                }
+                                i2++;
+                            }
+                        }
+                    }
+                }
+                Trace.endSection();
+                return null;
+            }
+            Trace.endSection();
+            return providerInfoResolveContentProvider;
+        } catch (Throwable th) {
+            Trace.endSection();
+            throw th;
+        }
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Type inference failed for: r18v1 */
+    public static gi0[] c(Context context, vh0 vh0Var, String str) {
+        ContentProviderClient contentProviderClient;
+        jk2.h("FontProvider.query");
+        try {
+            ArrayList arrayList = new ArrayList();
+            Uri uriBuild = new Uri.Builder().scheme("content").authority(str).build();
+            Uri uriBuild2 = new Uri.Builder().scheme("content").authority(str).appendPath("file").build();
+            ContentProviderClient contentProviderClientAcquireUnstableContentProviderClient = context.getContentResolver().acquireUnstableContentProviderClient(uriBuild);
+            Cursor cursorQuery = null;
+            try {
+                String[] strArr = {"_id", "file_id", "font_ttc_index", "font_variation_settings", "font_weight", "font_italic", "result_code"};
+                jk2.h("ContentQueryWrapper.query");
+                try {
+                    try {
+                        String[] strArr2 = {vh0Var.c};
+                        if (contentProviderClientAcquireUnstableContentProviderClient != null) {
+                            try {
+                                cursorQuery = contentProviderClientAcquireUnstableContentProviderClient.query(uriBuild, strArr, "query = ?", strArr2, null, null);
+                            } catch (RemoteException unused) {
+                            }
+                        }
+                        Trace.endSection();
+                        if (cursorQuery == null || cursorQuery.getCount() <= 0) {
+                            contentProviderClient = contentProviderClientAcquireUnstableContentProviderClient;
+                        } else {
+                            int columnIndex = cursorQuery.getColumnIndex("result_code");
+                            ArrayList arrayList2 = new ArrayList();
+                            int columnIndex2 = cursorQuery.getColumnIndex("_id");
+                            int columnIndex3 = cursorQuery.getColumnIndex("file_id");
+                            int columnIndex4 = cursorQuery.getColumnIndex("font_ttc_index");
+                            int columnIndex5 = cursorQuery.getColumnIndex("font_weight");
+                            int columnIndex6 = cursorQuery.getColumnIndex("font_italic");
+                            while (cursorQuery.moveToNext()) {
+                                int i = columnIndex != -1 ? cursorQuery.getInt(columnIndex) : 0;
+                                ContentProviderClient contentProviderClient2 = contentProviderClientAcquireUnstableContentProviderClient;
+                                arrayList2.add(new gi0(columnIndex3 == -1 ? ContentUris.withAppendedId(uriBuild, cursorQuery.getLong(columnIndex2)) : ContentUris.withAppendedId(uriBuild2, cursorQuery.getLong(columnIndex3)), columnIndex4 != -1 ? cursorQuery.getInt(columnIndex4) : 0, columnIndex5 != -1 ? cursorQuery.getInt(columnIndex5) : 400, columnIndex6 != -1 && cursorQuery.getInt(columnIndex6) == 1, i));
+                                contentProviderClientAcquireUnstableContentProviderClient = contentProviderClient2;
+                            }
+                            contentProviderClient = contentProviderClientAcquireUnstableContentProviderClient;
+                            arrayList = arrayList2;
+                        }
+                        if (cursorQuery != null) {
+                            cursorQuery.close();
+                        }
+                        if (contentProviderClient != null) {
+                            contentProviderClient.close();
+                        }
+                        gi0[] gi0VarArr = (gi0[]) arrayList.toArray(new gi0[0]);
+                        Trace.endSection();
+                        return gi0VarArr;
+                    } catch (Throwable th) {
+                        th = th;
+                        if (cursorQuery != null) {
+                            cursorQuery.close();
+                        }
+                        if (context != 0) {
+                            context.close();
+                        }
+                        throw th;
+                    }
+                } catch (Throwable th2) {
+                    Trace.endSection();
+                    throw th2;
+                }
+            } catch (Throwable th3) {
+                th = th3;
+                context = contentProviderClientAcquireUnstableContentProviderClient;
+            }
+        } catch (Throwable th4) {
+            Trace.endSection();
+            throw th4;
+        }
     }
 }

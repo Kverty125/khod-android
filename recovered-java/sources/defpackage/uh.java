@@ -1,50 +1,51 @@
 package defpackage;
 
-import com.aero.khod.R;
-
-/* JADX WARN: Enum visitor error
-jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r0v1 uh[], still in use, count: 1, list:
-  (r0v1 uh[]) from 0x0085: INVOKE (r0v1 uh[]) STATIC call: oy.ll(java.lang.Enum[]):vc0 A[MD:(java.lang.Enum[]):vc0 (m)] (LINE:134)
-	at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
-	at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
-	at jadx.core.utils.InsnRemover.lambda$unbindInsns$1(InsnRemover.java:101)
-	at java.base/java.util.ArrayList.forEach(Unknown Source)
-	at jadx.core.utils.InsnRemover.unbindInsns(InsnRemover.java:100)
-	at jadx.core.utils.InsnRemover.removeAllAndUnbind(InsnRemover.java:257)
-	at jadx.core.dex.visitors.EnumVisitor.convertToEnum(EnumVisitor.java:187)
-	at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:102)
- */
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class uh {
-    GAME(R.string.r4_mode_game, -9810444),
-    ANALYSIS(R.string.r4_mode_analysis, -11760129),
-    OPENING(R.string.r5_mode_explore, -4883201),
-    STUDY(R.string.r5_mode_study, -3550145),
-    EXERCISE(R.string.r4_mode_exercise, -22997),
-    TRAINING(R.string.r4_mode_training, -14759736),
-    SAVED(R.string.r4_mode_saved, -6442804),
-    EDITOR(R.string.r4_mode_editor, -36955);
+    public final wh a;
+    public final vh b;
+    public final boolean c;
+    public final boolean d;
+    public final boolean e;
+    public final boolean f;
+    public final boolean g;
 
-    public final int c;
-    public final int d;
-
-    static {
-        oy.ll(uhVarArr);
+    public uh(wh whVar, vh vhVar, boolean z, boolean z2, boolean z3, boolean z4, boolean z5) {
+        whVar.getClass();
+        vhVar.getClass();
+        this.a = whVar;
+        this.b = vhVar;
+        this.c = z;
+        this.d = z2;
+        this.e = z3;
+        this.f = z4;
+        this.g = z5;
     }
 
-    public uh(int i, int i2) {
-        super(str, i);
-        this.c = i;
-        this.d = i2;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof uh)) {
+            return false;
+        }
+        uh uhVar = (uh) obj;
+        return yq0.a(this.a, uhVar.a) && yq0.a(this.b, uhVar.b) && this.c == uhVar.c && this.d == uhVar.d && this.e == uhVar.e && this.f == uhVar.f && this.g == uhVar.g;
     }
 
-    public static uh valueOf(String str) {
-        return (uh) Enum.valueOf(uh.class, str);
+    public final int hashCode() {
+        return Boolean.hashCode(this.g) + fy1.e(fy1.e(fy1.e(fy1.e((this.b.hashCode() + (this.a.hashCode() * 31)) * 31, 31, this.c), 31, this.d), 31, this.e), 31, this.f);
     }
 
-    public static uh[] values() {
-        return (uh[]) mm.clone();
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("Choice(theme=");
+        sb.append(this.a);
+        sb.append(", pieces=");
+        sb.append(this.b);
+        sb.append(", animate=");
+        fy1.vv(sb, this.c, ", sound=", this.d, ", haptic=");
+        fy1.vv(sb, this.e, ", drag=", this.f, ", announce=");
+        return fy1.qq(sb, this.g, ")");
     }
 }

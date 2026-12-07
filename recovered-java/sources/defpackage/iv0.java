@@ -1,15 +1,36 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class iv0 {
-    public final double a;
-    public final int b;
-    public final int c;
+public final class iv0 implements Runnable {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ mv0 d;
 
-    public iv0(double d, int i, int i2) {
-        this.a = d;
-        this.b = i;
-        this.c = i2;
+    public /* synthetic */ iv0(mv0 mv0Var, byte b) {
+        this.c = b;
+        this.d = mv0Var;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.c;
+        mv0 mv0Var = this.d;
+        switch (b) {
+            case 0:
+                n90 n90Var = mv0Var.e;
+                if (n90Var != null) {
+                    n90Var.setListSelectionHidden(true);
+                    n90Var.requestLayout();
+                }
+                break;
+            default:
+                n90 n90Var2 = mv0Var.e;
+                if (n90Var2 != null && n90Var2.isAttachedToWindow() && mv0Var.e.getCount() > mv0Var.e.getChildCount() && mv0Var.e.getChildCount() <= mv0Var.oo) {
+                    mv0Var.a1.setInputMethodMode(2);
+                    mv0Var.d();
+                    break;
+                }
+                break;
+        }
     }
 }

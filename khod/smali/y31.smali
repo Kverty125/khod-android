@@ -1,59 +1,100 @@
 .class public final Ly31;
-.super Llr;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# static fields
-.field public static final jj:Ly31;
+# instance fields
+.field public final a:Ljava/lang/String;
 
-.field public static final kk:Ly31;
+.field public final b:Ljava/lang/String;
 
-.field public static final ll:Ly31;
+.field public final c:Lwg;
+
+.field public final d:Ljava/util/List;
+
+.field public final e:Ll41;
+
+.field public final f:Ljava/lang/String;
+
+.field public final g:Ljava/lang/String;
+
+.field public final h:Lex1;
+
+.field public final ii:Lex1;
 
 
 # direct methods
-.method static synthetic constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Lwg;Ljava/util/List;Ll41;Ljava/lang/String;Ljava/lang/String;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Ly31;
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 5
     .line 6
-    sput-object v0, Ly31;->jj:Ly31;
-
     .line 7
-    .line 8
-    new-instance v0, Ly31;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 8
     .line 9
     .line 10
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Ly31;->a:Ljava/lang/String;
 
     .line 11
     .line 12
+    iput-object p2, p0, Ly31;->b:Ljava/lang/String;
+
     .line 13
-    sput-object v0, Ly31;->kk:Ly31;
-
     .line 14
+    iput-object p3, p0, Ly31;->c:Lwg;
+
     .line 15
-    new-instance v0, Ly31;
-
     .line 16
-    .line 17
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    iput-object p4, p0, Ly31;->d:Ljava/util/List;
 
+    .line 17
     .line 18
+    iput-object p5, p0, Ly31;->e:Ll41;
+
     .line 19
     .line 20
-    sput-object v0, Ly31;->ll:Ly31;
+    iput-object p6, p0, Ly31;->f:Ljava/lang/String;
 
     .line 21
     .line 22
+    iput-object p7, p0, Ly31;->g:Ljava/lang/String;
+
+    .line 23
+    .line 24
+    iget-object p1, p3, Lwg;->jj:Lex1;
+
+    .line 25
+    .line 26
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 27
+    .line 28
+    .line 29
+    iput-object p1, p0, Ly31;->h:Lex1;
+
+    .line 30
+    .line 31
+    invoke-virtual {p1}, Lex1;->a()Lex1;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object p1
+
+    .line 35
+    iput-object p1, p0, Ly31;->ii:Lex1;
+
+    .line 36
+    .line 37
     return-void
 .end method

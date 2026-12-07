@@ -1,137 +1,101 @@
-.class public abstract Lk72;
+.class public final Lk72;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # static fields
-.field public static final synthetic a:I
+.field public static final a:Lk72;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 6
+    .locals 1
 
     .line 1
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+    new-instance v0, Lk72;
 
     .line 2
     .line 3
-    const/16 v1, 0x1d
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    if-ge v0, v1, :cond_0
+    .line 6
+    sput-object v0, Lk72;->a:Lk72;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 0
+
+    .line 1
+    if-ne p1, p0, :cond_0
+
+    .line 2
+    .line 3
+    const/4 p0, 0x1
+
+    .line 4
+    return p0
+
+    .line 5
+    :cond_0
+    instance-of p0, p1, Lk72;
 
     .line 6
     .line 7
-    :try_start_0
-    const-class v0, Landroid/os/Trace;
+    if-nez p0, :cond_1
 
     .line 8
     .line 9
-    const-string v1, "TRACE_TAG_APP"
+    const/4 p0, 0x0
 
     .line 10
+    return p0
+
     .line 11
-    invoke-virtual {v0, v1}, Ljava/lang/Class;->getField(Ljava/lang/String;)Ljava/lang/reflect/Field;
+    :cond_1
+    const/4 p0, 0x0
 
     .line 12
+    invoke-static {p0, p0}, Lgn2;->tt(Ljava/lang/Object;Ljava/lang/Object;)Z
+
     .line 13
     .line 14
-    move-result-object v1
-
     .line 15
-    const/4 v2, 0x0
+    move-result p0
 
     .line 16
-    invoke-virtual {v1, v2}, Ljava/lang/reflect/Field;->getLong(Ljava/lang/Object;)J
+    return p0
+.end method
 
-    .line 17
-    .line 18
-    .line 19
-    const-string v1, "isTagEnabled"
+.method public final hashCode()I
+    .locals 0
 
-    .line 20
-    .line 21
-    sget-object v2, Ljava/lang/Long;->TYPE:Ljava/lang/Class;
+    .line 1
+    const/4 p0, 0x0
 
-    .line 22
-    .line 23
-    filled-new-array {v2}, [Ljava/lang/Class;
+    .line 2
+    filled-new-array {p0}, [Ljava/lang/Object;
 
-    .line 24
-    .line 25
-    .line 26
-    move-result-object v3
+    .line 3
+    .line 4
+    .line 5
+    move-result-object p0
 
-    .line 27
-    invoke-virtual {v0, v1, v3}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    .line 6
+    invoke-static {p0}, Ljava/util/Arrays;->hashCode([Ljava/lang/Object;)I
 
-    .line 28
-    .line 29
-    .line 30
-    const-string v1, "asyncTraceBegin"
+    .line 7
+    .line 8
+    .line 9
+    move-result p0
 
-    .line 31
-    .line 32
-    const-class v3, Ljava/lang/String;
-
-    .line 33
-    .line 34
-    sget-object v4, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
-
-    .line 35
-    .line 36
-    filled-new-array {v2, v3, v4}, [Ljava/lang/Class;
-
-    .line 37
-    .line 38
-    .line 39
-    move-result-object v5
-
-    .line 40
-    invoke-virtual {v0, v1, v5}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-
-    .line 41
-    .line 42
-    .line 43
-    const-string v1, "asyncTraceEnd"
-
-    .line 44
-    .line 45
-    filled-new-array {v2, v3, v4}, [Ljava/lang/Class;
-
-    .line 46
-    .line 47
-    .line 48
-    move-result-object v5
-
-    .line 49
-    invoke-virtual {v0, v1, v5}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-
-    .line 50
-    .line 51
-    .line 52
-    const-string v1, "traceCounter"
-
-    .line 53
-    .line 54
-    filled-new-array {v2, v3, v4}, [Ljava/lang/Class;
-
-    .line 55
-    .line 56
-    .line 57
-    move-result-object v2
-
-    .line 58
-    invoke-virtual {v0, v1, v2}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 59
-    .line 60
-    .line 61
-    :catch_0
-    :cond_0
-    return-void
+    .line 10
+    return p0
 .end method

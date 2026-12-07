@@ -1,201 +1,161 @@
-.class public final Lct0;
+.class public final synthetic Lct0;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Landroid/content/DialogInterface$OnClickListener;
 
 
 # instance fields
-.field public final a:Ljava/lang/String;
+.field public final synthetic c:B
 
-.field public final b:I
+.field public final synthetic d:Lcom/chess/assistant/play/LibraryActivity;
+
+.field public final synthetic e:Lht0;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;I)V
+.method public synthetic constructor <init>(Lcom/chess/assistant/play/LibraryActivity;Lht0;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p3, p0, Lct0;->c:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lct0;->d:Lcom/chess/assistant/play/LibraryActivity;
+
     .line 4
-    iput-object p1, p0, Lct0;->a:Ljava/lang/String;
-
     .line 5
-    .line 6
-    iput p2, p0, Lct0;->b:I
+    iput-object p2, p0, Lct0;->e:Lht0;
 
+    .line 6
     .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 2
+.method public final onClick(Landroid/content/DialogInterface;I)V
+    .locals 4
 
     .line 1
-    if-eq p0, p1, :cond_1
+    iget-byte p1, p0, Lct0;->c:B
 
     .line 2
     .line 3
-    instance-of v0, p1, Lct0;
+    const/4 p2, 0x3
 
     .line 4
-    .line 5
-    if-eqz v0, :cond_0
+    const/16 v0, 0xd
 
+    .line 5
     .line 6
+    const/4 v1, 0x0
+
     .line 7
-    check-cast p1, Lct0;
+    iget-object v2, p0, Lct0;->e:Lht0;
 
     .line 8
     .line 9
-    iget-object v0, p0, Lct0;->a:Ljava/lang/String;
+    iget-object p0, p0, Lct0;->d:Lcom/chess/assistant/play/LibraryActivity;
 
     .line 10
     .line 11
-    iget-object v1, p1, Lct0;->a:Ljava/lang/String;
+    packed-switch p1, :pswitch_data_0
 
     .line 12
     .line 13
-    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
     .line 14
+    iget-object p1, v2, Lht0;->a:Ljava/util/ArrayList;
+
     .line 15
     .line 16
-    move-result v0
+    iget-object v2, v2, Lht0;->b:Ljava/util/ArrayList;
 
     .line 17
-    if-eqz v0, :cond_0
-
     .line 18
-    .line 19
-    iget p0, p0, Lct0;->b:I
-
-    .line 20
-    .line 21
-    iget p1, p1, Lct0;->b:I
-
-    .line 22
-    .line 23
-    if-eq p0, p1, :cond_1
-
-    .line 24
-    .line 25
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 26
-    return p0
-
-    .line 27
-    :cond_1
-    const/4 p0, 0x1
-
-    .line 28
-    return p0
-.end method
-
-.method public final hashCode()I
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lct0;->a:Ljava/lang/String;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    mul-int/lit8 v0, v0, 0x1f
-
-    .line 8
-    .line 9
-    iget p0, p0, Lct0;->b:I
-
-    .line 10
-    .line 11
-    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
-
-    .line 12
-    .line 13
-    .line 14
-    move-result p0
-
-    .line 15
-    add-int/2addr p0, v0
-
-    .line 16
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "Result(fen="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object v1, p0, Lct0;->a:Ljava/lang/String;
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    const-string v1, ", applied="
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    iget p0, p0, Lct0;->b:I
+    invoke-static {p1, v2}, Lty;->r(Ljava/util/Collection;Ljava/lang/Iterable;)Ljava/util/ArrayList;
 
     .line 19
     .line 20
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
     .line 21
+    move-result-object p1
+
     .line 22
+    sget v2, Lcom/chess/assistant/play/LibraryActivity;->f3:I
+
     .line 23
-    const-string p0, ")"
-
     .line 24
-    .line 25
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p0}, Lbb2;->ss(Liu0;)Lcu0;
 
+    .line 25
     .line 26
     .line 27
+    move-result-object v2
+
     .line 28
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    new-instance v3, Lfe;
 
     .line 29
     .line 30
-    .line 31
-    move-result-object p0
+    invoke-direct {v3, p0, p1, v1, v0}, Lfe;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ls10;B)V
 
+    .line 31
     .line 32
-    return-object p0
+    .line 33
+    invoke-static {v2, v1, v3, p2}, Lwr;->vv(Lv20;Lq20;Lvk0;I)Lyy1;
+
+    .line 34
+    .line 35
+    .line 36
+    return-void
+
+    .line 37
+    :pswitch_0
+    iget-object p1, v2, Lht0;->a:Ljava/util/ArrayList;
+
+    .line 38
+    .line 39
+    sget v2, Lcom/chess/assistant/play/LibraryActivity;->f3:I
+
+    .line 40
+    .line 41
+    invoke-static {p0}, Lbb2;->ss(Liu0;)Lcu0;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object v2
+
+    .line 45
+    new-instance v3, Lfe;
+
+    .line 46
+    .line 47
+    invoke-direct {v3, p0, p1, v1, v0}, Lfe;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ls10;B)V
+
+    .line 48
+    .line 49
+    .line 50
+    invoke-static {v2, v1, v3, p2}, Lwr;->vv(Lv20;Lq20;Lvk0;I)Lyy1;
+
+    .line 51
+    .line 52
+    .line 53
+    return-void
+
+    .line 54
+    nop
+
+    .line 55
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

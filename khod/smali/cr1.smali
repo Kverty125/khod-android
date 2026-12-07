@@ -1,356 +1,502 @@
-.class public final synthetic Lcr1;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Ldr1;
-.implements Lp12;
+.class public final Lcr1;
+.super Ls31;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final synthetic c:J
+.field public final synthetic c:B
 
-.field public final synthetic d:Ljava/lang/Object;
-
-.field public final synthetic e:Ljava/lang/Object;
+.field public final d:Landroid/content/Context;
 
 
 # direct methods
-.method public synthetic constructor <init>(JLjava/lang/Object;Ljava/lang/Object;)V
-    .locals 0
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 2
 
     .line 1
-    iput-object p3, p0, Lcr1;->d:Ljava/lang/Object;
+    const/4 v0, 0x1
 
     .line 2
+    iput-byte v0, p0, Lcr1;->c:B
+
     .line 3
-    iput-object p4, p0, Lcr1;->e:Ljava/lang/Object;
-
     .line 4
+    const/16 v0, 0x9
+
     .line 5
-    iput-wide p1, p0, Lcr1;->c:J
-
     .line 6
-    .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/16 v1, 0xa
 
+    .line 7
     .line 8
+    invoke-direct {p0, v0, v1}, Ls31;-><init>(II)V
+
     .line 9
     .line 10
+    .line 11
+    iput-object p1, p0, Lcr1;->d:Landroid/content/Context;
+
+    .line 12
+    .line 13
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;II)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    iput-byte v0, p0, Lcr1;->c:B
+
+    .line 14
+    invoke-direct {p0, p2, p3}, Ls31;-><init>(II)V
+
+    .line 15
+    iput-object p1, p0, Lcr1;->d:Landroid/content/Context;
+
     return-void
 .end method
 
 
 # virtual methods
-.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 6
+.method public final a(Lxj0;)V
+    .locals 9
 
     .line 1
-    iget-object v0, p0, Lcr1;->d:Ljava/lang/Object;
+    iget-byte v0, p0, Lcr1;->c:B
 
     .line 2
     .line 3
-    check-cast v0, Ljava/lang/String;
+    const-string v1, "reschedule_needed"
 
     .line 4
     .line 5
-    iget-object v1, p0, Lcr1;->e:Ljava/lang/Object;
+    const/4 v2, 0x0
 
     .line 6
+    const-string v3, "androidx.work.util.preferences"
+
     .line 7
-    check-cast v1, Ldx0;
-
     .line 8
+    iget-object v4, p0, Lcr1;->d:Landroid/content/Context;
+
     .line 9
-    check-cast p1, Landroid/database/sqlite/SQLiteDatabase;
-
     .line 10
-    .line 11
-    iget-byte v1, v1, Ldx0;->c:B
+    packed-switch v0, :pswitch_data_0
 
+    .line 11
     .line 12
     .line 13
-    invoke-static {v1}, Ljava/lang/Integer;->toString(I)Ljava/lang/String;
+    const-string p0, "CREATE TABLE IF NOT EXISTS `Preference` (`key` TEXT NOT NULL, `long_value` INTEGER, PRIMARY KEY(`key`))"
 
     .line 14
     .line 15
-    .line 16
-    move-result-object v2
+    iget-object v0, p1, Lxj0;->c:Landroid/database/sqlite/SQLiteDatabase;
 
+    .line 16
     .line 17
-    filled-new-array {v0, v2}, [Ljava/lang/String;
+    invoke-virtual {v0, p0}, Landroid/database/sqlite/SQLiteDatabase;->execSQL(Ljava/lang/String;)V
 
     .line 18
     .line 19
     .line 20
-    move-result-object v2
+    invoke-virtual {v4, v3, v2}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
 
     .line 21
-    const-string v3, "SELECT 1 FROM log_event_dropped WHERE log_source = ? AND reason = ?"
-
     .line 22
     .line 23
-    invoke-virtual {p1, v3, v2}, Landroid/database/sqlite/SQLiteDatabase;->rawQuery(Ljava/lang/String;[Ljava/lang/String;)Landroid/database/Cursor;
+    move-result-object p0
 
     .line 24
+    invoke-interface {p0, v1}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
+
     .line 25
     .line 26
-    move-result-object v2
-
     .line 27
-    :try_start_0
-    invoke-interface {v2}, Landroid/database/Cursor;->getCount()I
+    move-result v0
 
     .line 28
+    const-string v3, "last_cancel_all_time_ms"
+
     .line 29
     .line 30
-    move-result v3
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    if-nez v0, :cond_0
 
     .line 31
-    if-lez v3, :cond_0
-
     .line 32
+    invoke-interface {p0, v3}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
+
     .line 33
-    const/4 v3, 0x1
-
     .line 34
-    goto :goto_0
-
     .line 35
-    :cond_0
-    const/4 v3, 0x0
+    move-result v0
 
     .line 36
-    :goto_0
-    invoke-interface {v2}, Landroid/database/Cursor;->close()V
+    if-eqz v0, :cond_2
 
     .line 37
     .line 38
+    :cond_0
+    const-wide/16 v5, 0x0
+
     .line 39
-    iget-wide v4, p0, Lcr1;->c:J
-
     .line 40
+    invoke-interface {p0, v3, v5, v6}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
+
     .line 41
-    const/4 p0, 0x0
-
     .line 42
-    if-nez v3, :cond_1
-
     .line 43
+    move-result-wide v7
+
     .line 44
-    new-instance v2, Landroid/content/ContentValues;
+    invoke-interface {p0, v1, v2}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
 
     .line 45
     .line 46
-    invoke-direct {v2}, Landroid/content/ContentValues;-><init>()V
-
     .line 47
+    move-result v0
+
     .line 48
+    if-eqz v0, :cond_1
+
     .line 49
-    const-string v3, "log_source"
-
     .line 50
-    .line 51
-    invoke-virtual {v2, v3, v0}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/String;)V
+    const-wide/16 v5, 0x1
 
+    .line 51
     .line 52
+    :cond_1
+    invoke-virtual {p1}, Lxj0;->a()V
+
     .line 53
     .line 54
-    const-string v0, "reason"
-
     .line 55
-    .line 56
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    :try_start_0
+    invoke-static {v7, v8}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
+    .line 56
     .line 57
     .line 58
+    move-result-object v0
+
     .line 59
-    move-result-object v1
+    filled-new-array {v3, v0}, [Ljava/lang/Object;
 
     .line 60
-    invoke-virtual {v2, v0, v1}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
-
     .line 61
     .line 62
+    move-result-object v0
+
     .line 63
-    const-string v0, "events_dropped_count"
+    invoke-virtual {p1, v0}, Lxj0;->ll([Ljava/lang/Object;)V
 
     .line 64
     .line 65
-    invoke-static {v4, v5}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
     .line 66
+    invoke-static {v5, v6}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
     .line 67
     .line 68
-    move-result-object v1
-
     .line 69
-    invoke-virtual {v2, v0, v1}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Long;)V
+    move-result-object v0
 
     .line 70
+    filled-new-array {v1, v0}, [Ljava/lang/Object;
+
     .line 71
     .line 72
-    const-string v0, "log_event_dropped"
-
     .line 73
+    move-result-object v0
+
     .line 74
-    invoke-virtual {p1, v0, p0, v2}, Landroid/database/sqlite/SQLiteDatabase;->insert(Ljava/lang/String;Ljava/lang/String;Landroid/content/ContentValues;)J
+    invoke-virtual {p1, v0}, Lxj0;->ll([Ljava/lang/Object;)V
 
     .line 75
     .line 76
     .line 77
-    return-object p0
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
     .line 78
-    :cond_1
-    new-instance v2, Ljava/lang/StringBuilder;
-
     .line 79
     .line 80
-    const-string v3, "UPDATE log_event_dropped SET events_dropped_count = events_dropped_count + "
+    move-result-object p0
 
     .line 81
-    .line 82
-    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->clear()Landroid/content/SharedPreferences$Editor;
 
+    .line 82
     .line 83
     .line 84
+    move-result-object p0
+
     .line 85
-    invoke-virtual {v2, v4, v5}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
 
     .line 86
     .line 87
     .line 88
-    const-string v3, " WHERE log_source = ? AND reason = ?"
+    invoke-virtual {p1}, Lxj0;->pp()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
     .line 89
     .line 90
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 91
+    invoke-virtual {p1}, Lxj0;->g()V
+
     .line 92
     .line 93
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
     .line 94
+    :cond_2
+    const-string p0, "androidx.work.util.id"
+
     .line 95
     .line 96
-    move-result-object v2
+    invoke-virtual {v4, p0, v2}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
 
     .line 97
-    invoke-static {v1}, Ljava/lang/Integer;->toString(I)Ljava/lang/String;
-
     .line 98
     .line 99
+    move-result-object p0
+
     .line 100
-    move-result-object v1
+    const-string v0, "next_job_scheduler_id"
 
     .line 101
-    filled-new-array {v0, v1}, [Ljava/lang/String;
-
     .line 102
+    invoke-interface {p0, v0}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
+
     .line 103
     .line 104
-    move-result-object v0
-
     .line 105
-    invoke-virtual {p1, v2, v0}, Landroid/database/sqlite/SQLiteDatabase;->execSQL(Ljava/lang/String;[Ljava/lang/Object;)V
+    move-result v1
 
     .line 106
+    if-nez v1, :cond_3
+
     .line 107
     .line 108
-    return-object p0
+    invoke-interface {p0, v0}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
 
     .line 109
+    .line 110
+    .line 111
+    move-result v1
+
+    .line 112
+    if-eqz v1, :cond_4
+
+    .line 113
+    .line 114
+    :cond_3
+    invoke-interface {p0, v0, v2}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
+
+    .line 115
+    .line 116
+    .line 117
+    move-result v1
+
+    .line 118
+    const-string v3, "next_alarm_manager_id"
+
+    .line 119
+    .line 120
+    invoke-interface {p0, v3, v2}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
+
+    .line 121
+    .line 122
+    .line 123
+    move-result v2
+
+    .line 124
+    invoke-virtual {p1}, Lxj0;->a()V
+
+    .line 125
+    .line 126
+    .line 127
+    :try_start_1
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 128
+    .line 129
+    .line 130
+    move-result-object v1
+
+    .line 131
+    filled-new-array {v0, v1}, [Ljava/lang/Object;
+
+    .line 132
+    .line 133
+    .line 134
+    move-result-object v0
+
+    .line 135
+    invoke-virtual {p1, v0}, Lxj0;->ll([Ljava/lang/Object;)V
+
+    .line 136
+    .line 137
+    .line 138
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 139
+    .line 140
+    .line 141
+    move-result-object v0
+
+    .line 142
+    filled-new-array {v3, v0}, [Ljava/lang/Object;
+
+    .line 143
+    .line 144
+    .line 145
+    move-result-object v0
+
+    .line 146
+    invoke-virtual {p1, v0}, Lxj0;->ll([Ljava/lang/Object;)V
+
+    .line 147
+    .line 148
+    .line 149
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    .line 150
+    .line 151
+    .line 152
+    move-result-object p0
+
+    .line 153
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->clear()Landroid/content/SharedPreferences$Editor;
+
+    .line 154
+    .line 155
+    .line 156
+    move-result-object p0
+
+    .line 157
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    .line 158
+    .line 159
+    .line 160
+    invoke-virtual {p1}, Lxj0;->pp()V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 161
+    .line 162
+    .line 163
+    invoke-virtual {p1}, Lxj0;->g()V
+
+    .line 164
+    .line 165
+    .line 166
+    :cond_4
+    return-void
+
+    .line 167
     :catchall_0
     move-exception p0
 
-    .line 110
-    invoke-interface {v2}, Landroid/database/Cursor;->close()V
+    .line 168
+    invoke-virtual {p1}, Lxj0;->g()V
 
-    .line 111
-    .line 112
-    .line 113
+    .line 169
+    .line 170
+    .line 171
     throw p0
-.end method
 
-.method public final c()Ljava/lang/Object;
-    .locals 7
+    .line 172
+    :catchall_1
+    move-exception p0
 
-    .line 1
-    iget-object v0, p0, Lcr1;->d:Ljava/lang/Object;
+    .line 173
+    invoke-virtual {p1}, Lxj0;->g()V
 
-    .line 2
-    .line 3
-    check-cast v0, Lil;
+    .line 174
+    .line 175
+    .line 176
+    throw p0
 
-    .line 4
-    .line 5
-    iget-object v1, p0, Lcr1;->e:Ljava/lang/Object;
+    .line 177
+    :pswitch_0
+    iget-byte p0, p0, Ls31;->b:B
 
-    .line 6
-    .line 7
-    check-cast v1, Lbc;
+    .line 178
+    .line 179
+    const/16 v0, 0xa
 
-    .line 8
-    .line 9
-    iget-object v2, v0, Lil;->c:Ljava/lang/Object;
+    .line 180
+    .line 181
+    const/4 v5, 0x1
 
-    .line 10
-    .line 11
-    check-cast v2, Lfr1;
+    .line 182
+    if-lt p0, v0, :cond_5
 
-    .line 12
-    .line 13
-    iget-object v0, v0, Lil;->g:Ljava/lang/Object;
+    .line 183
+    .line 184
+    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    .line 14
-    .line 15
-    check-cast v0, Lhy;
+    .line 185
+    .line 186
+    .line 187
+    move-result-object p0
 
-    .line 16
-    .line 17
-    invoke-interface {v0}, Lhy;->b()J
+    .line 188
+    filled-new-array {v1, p0}, [Ljava/lang/Object;
 
-    .line 18
-    .line 19
-    .line 20
-    move-result-wide v3
+    .line 189
+    .line 190
+    .line 191
+    move-result-object p0
 
-    .line 21
-    iget-wide v5, p0, Lcr1;->c:J
+    .line 192
+    invoke-virtual {p1, p0}, Lxj0;->ll([Ljava/lang/Object;)V
 
-    .line 22
-    .line 23
-    add-long/2addr v3, v5
+    .line 193
+    .line 194
+    .line 195
+    goto :goto_0
 
-    .line 24
-    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    .line 196
+    :cond_5
+    invoke-virtual {v4, v3, v2}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
 
-    .line 25
-    .line 26
-    .line 27
-    new-instance p0, Lkq1;
+    .line 197
+    .line 198
+    .line 199
+    move-result-object p0
 
-    .line 28
-    .line 29
-    const/4 v0, 0x2
+    .line 200
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
-    .line 30
-    invoke-direct {p0, v0, v3, v4, v1}, Lkq1;-><init>(BJLjava/lang/Object;)V
+    .line 201
+    .line 202
+    .line 203
+    move-result-object p0
 
-    .line 31
-    .line 32
-    .line 33
-    invoke-virtual {v2, p0}, Lfr1;->f(Ldr1;)Ljava/lang/Object;
+    .line 204
+    invoke-interface {p0, v1, v5}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
 
-    .line 34
-    .line 35
-    .line 36
-    const/4 p0, 0x0
+    .line 205
+    .line 206
+    .line 207
+    move-result-object p0
 
-    .line 37
-    return-object p0
+    .line 208
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    .line 209
+    .line 210
+    .line 211
+    :goto_0
+    return-void
+
+    .line 212
+    nop
+
+    .line 213
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

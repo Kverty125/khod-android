@@ -1,43 +1,221 @@
-.class public final Lwg2;
+.class public abstract Lwg2;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-
-# instance fields
-.field public final a:Ljava/lang/String;
-
-.field public final b:Lgg2;
-
-.field public final c:B
-
-.field public final d:Ltg2;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Lgg2;ILtg2;)V
-    .locals 0
+.method public static a(I)I
+    .locals 5
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v0, 0x0
 
     .line 2
+    const/4 v1, 0x1
+
     .line 3
+    move v2, v1
+
     .line 4
-    iput-object p1, p0, Lwg2;->a:Ljava/lang/String;
+    :goto_0
+    const/16 v3, 0x200
 
     .line 5
     .line 6
-    iput-object p2, p0, Lwg2;->b:Lgg2;
+    if-gt v2, v3, :cond_9
 
     .line 7
     .line 8
-    iput-byte p3, p0, Lwg2;->c:B
+    and-int v4, p0, v2
 
     .line 9
     .line 10
-    iput-object p4, p0, Lwg2;->d:Ltg2;
+    if-eqz v4, :cond_8
 
     .line 11
     .line 12
-    return-void
+    if-eq v2, v1, :cond_7
+
+    .line 13
+    .line 14
+    const/4 v4, 0x2
+
+    .line 15
+    if-eq v2, v4, :cond_6
+
+    .line 16
+    .line 17
+    const/4 v4, 0x4
+
+    .line 18
+    if-eq v2, v4, :cond_5
+
+    .line 19
+    .line 20
+    const/16 v4, 0x8
+
+    .line 21
+    .line 22
+    if-eq v2, v4, :cond_4
+
+    .line 23
+    .line 24
+    const/16 v4, 0x10
+
+    .line 25
+    .line 26
+    if-eq v2, v4, :cond_3
+
+    .line 27
+    .line 28
+    const/16 v4, 0x20
+
+    .line 29
+    .line 30
+    if-eq v2, v4, :cond_2
+
+    .line 31
+    .line 32
+    const/16 v4, 0x40
+
+    .line 33
+    .line 34
+    if-eq v2, v4, :cond_1
+
+    .line 35
+    .line 36
+    const/16 v4, 0x80
+
+    .line 37
+    .line 38
+    if-eq v2, v4, :cond_0
+
+    .line 39
+    .line 40
+    if-ne v2, v3, :cond_8
+
+    .line 41
+    .line 42
+    invoke-static {}, Lut;->a()I
+
+    .line 43
+    .line 44
+    .line 45
+    move-result v3
+
+    .line 46
+    :goto_1
+    or-int/2addr v0, v3
+
+    .line 47
+    goto :goto_2
+
+    .line 48
+    :cond_0
+    invoke-static {}, Lnv1;->a3()I
+
+    .line 49
+    .line 50
+    .line 51
+    move-result v3
+
+    .line 52
+    goto :goto_1
+
+    .line 53
+    :cond_1
+    invoke-static {}, Lnv1;->a2()I
+
+    .line 54
+    .line 55
+    .line 56
+    move-result v3
+
+    .line 57
+    goto :goto_1
+
+    .line 58
+    :cond_2
+    invoke-static {}, Lnv1;->a1()I
+
+    .line 59
+    .line 60
+    .line 61
+    move-result v3
+
+    .line 62
+    goto :goto_1
+
+    .line 63
+    :cond_3
+    invoke-static {}, Lnv1;->a0()I
+
+    .line 64
+    .line 65
+    .line 66
+    move-result v3
+
+    .line 67
+    goto :goto_1
+
+    .line 68
+    :cond_4
+    invoke-static {}, Lnv1;->zz()I
+
+    .line 69
+    .line 70
+    .line 71
+    move-result v3
+
+    .line 72
+    goto :goto_1
+
+    .line 73
+    :cond_5
+    invoke-static {}, Lnv1;->xx()I
+
+    .line 74
+    .line 75
+    .line 76
+    move-result v3
+
+    .line 77
+    goto :goto_1
+
+    .line 78
+    :cond_6
+    invoke-static {}, Lnv1;->ss()I
+
+    .line 79
+    .line 80
+    .line 81
+    move-result v3
+
+    .line 82
+    goto :goto_1
+
+    .line 83
+    :cond_7
+    invoke-static {}, Lnv1;->b()I
+
+    .line 84
+    .line 85
+    .line 86
+    move-result v3
+
+    .line 87
+    goto :goto_1
+
+    .line 88
+    :cond_8
+    :goto_2
+    shl-int/lit8 v2, v2, 0x1
+
+    .line 89
+    .line 90
+    goto :goto_0
+
+    .line 91
+    :cond_9
+    return v0
 .end method

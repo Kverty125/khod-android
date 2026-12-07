@@ -1,24 +1,29 @@
-.class public final Lgj1;
+.class public final synthetic Lgj1;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
 
 
 # instance fields
-.field public final a:Ljava/lang/String;
+.field public final synthetic c:Lcq1;
 
-.field public final b:I
+.field public final synthetic d:Lcq1;
 
-.field public final c:Ljava/util/ArrayList;
+.field public final synthetic e:Lz91;
 
-.field public final d:I
+.field public final synthetic f:Landroid/widget/TextView;
 
-.field public final e:Ljava/util/ArrayList;
+.field public final synthetic g:Lbd1;
 
-.field public final f:J
+.field public final synthetic h:Lkw0;
+
+.field public final synthetic ii:I
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;ILjava/util/ArrayList;ILjava/util/ArrayList;J)V
+.method public synthetic constructor <init>(Lcq1;Lcq1;Lz91;Landroid/widget/TextView;Lbd1;Lkw0;I)V
     .locals 0
 
     .line 1
@@ -27,140 +32,117 @@
     .line 2
     .line 3
     .line 4
-    iput-object p2, p0, Lgj1;->a:Ljava/lang/String;
+    iput-object p1, p0, Lgj1;->c:Lcq1;
 
     .line 5
     .line 6
-    iput p3, p0, Lgj1;->b:I
+    iput-object p2, p0, Lgj1;->d:Lcq1;
 
     .line 7
     .line 8
-    iput-object p4, p0, Lgj1;->c:Ljava/util/ArrayList;
+    iput-object p3, p0, Lgj1;->e:Lz91;
 
     .line 9
     .line 10
-    iput p5, p0, Lgj1;->d:I
+    iput-object p4, p0, Lgj1;->f:Landroid/widget/TextView;
 
     .line 11
     .line 12
-    iput-object p6, p0, Lgj1;->e:Ljava/util/ArrayList;
+    iput-object p5, p0, Lgj1;->g:Lbd1;
 
     .line 13
     .line 14
-    iput-wide p7, p0, Lgj1;->f:J
+    iput-object p6, p0, Lgj1;->h:Lkw0;
 
     .line 15
     .line 16
+    iput p7, p0, Lgj1;->ii:I
+
+    .line 17
+    .line 18
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Ljj1;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lgj1;->c:Ljava/util/ArrayList;
-
-    .line 2
-    .line 3
-    invoke-static {p0}, Lny;->i(Ljava/util/List;)Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    check-cast p0, Ljj1;
-
-    .line 8
-    .line 9
-    return-object p0
-.end method
-
-.method public final b()Lej1;
+.method public final onClick(Landroid/view/View;)V
     .locals 6
 
     .line 1
-    iget-object v0, p0, Lgj1;->e:Ljava/util/ArrayList;
+    iget-object v0, p0, Lgj1;->c:Lcq1;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+    iget-object p1, v0, Lcq1;->c:Ljava/lang/Object;
 
     .line 4
     .line 5
-    .line 6
-    move-result v1
+    check-cast p1, Lm80;
 
+    .line 6
     .line 7
-    const/4 v2, 0x0
+    invoke-virtual {p1}, Lm80;->a()Liw0;
 
     .line 8
-    :cond_0
-    if-ge v2, v1, :cond_1
-
     .line 9
     .line 10
-    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    move-result-object p1
 
     .line 11
+    iget-object v5, p0, Lgj1;->d:Lcq1;
+
     .line 12
     .line 13
-    move-result-object v3
+    if-eqz p1, :cond_0
 
     .line 14
-    add-int/lit8 v2, v2, 0x1
-
     .line 15
-    .line 16
-    move-object v4, v3
+    iget-object v0, v5, Lcq1;->c:Ljava/lang/Object;
 
+    .line 16
     .line 17
-    check-cast v4, Lej1;
+    check-cast v0, Lw1;
 
     .line 18
     .line 19
-    iget-object v4, v4, Lej1;->a:Ljava/lang/String;
+    invoke-virtual {v0}, Lo5;->dismiss()V
 
     .line 20
     .line 21
-    invoke-virtual {p0}, Lgj1;->a()Ljj1;
-
     .line 22
+    iget-object p0, p0, Lgj1;->e:Lz91;
+
     .line 23
     .line 24
-    move-result-object v5
+    invoke-virtual {p0, p1}, Lz91;->h(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 25
-    iget-object v5, v5, Ljj1;->a:Ljava/lang/String;
-
     .line 26
     .line 27
-    invoke-static {v4, v5}, Ljq0;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    return-void
 
     .line 28
+    :cond_0
+    iget-object v1, p0, Lgj1;->f:Landroid/widget/TextView;
+
     .line 29
     .line 30
-    move-result v4
+    iget-object v2, p0, Lgj1;->g:Lbd1;
 
     .line 31
-    if-eqz v4, :cond_0
-
     .line 32
-    .line 33
-    goto :goto_0
+    iget-object v3, p0, Lgj1;->h:Lkw0;
 
+    .line 33
     .line 34
-    :cond_1
-    const/4 v3, 0x0
+    iget v4, p0, Lgj1;->ii:I
 
     .line 35
-    :goto_0
-    check-cast v3, Lej1;
-
     .line 36
+    invoke-static/range {v0 .. v5}, Lyq0;->c2(Lcq1;Landroid/widget/TextView;Lbd1;Lkw0;ILcq1;)V
+
     .line 37
-    return-object v3
+    .line 38
+    .line 39
+    return-void
 .end method

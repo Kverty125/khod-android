@@ -1,88 +1,217 @@
-.class public abstract Lhq1;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Landroid/os/Parcelable;
+.class public final enum Lhq1;
+.super Ljava/lang/Enum;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lhq1;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public static final synthetic c:[Lhq1;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 2
+    .locals 10
 
     .line 1
-    new-instance v0, Ln0;
+    new-instance v0, Lhq1;
 
     .line 2
     .line 3
-    const/16 v1, 0x12
+    const/4 v1, 0x0
 
     .line 4
+    const/4 v2, 0x2
+
     .line 5
-    invoke-direct {v0, v1}, Ln0;-><init>(B)V
+    const-string v3, "IGNORE_CASE"
 
     .line 6
     .line 7
-    .line 8
-    sput-object v0, Lhq1;->CREATOR:Landroid/os/Parcelable$Creator;
+    invoke-direct {v0, v1, v2, v3}, Lhq1;-><init>(IILjava/lang/String;)V
 
+    .line 8
     .line 9
     .line 10
+    new-instance v1, Lhq1;
+
+    .line 11
+    .line 12
+    const/16 v3, 0x8
+
+    .line 13
+    .line 14
+    const/4 v4, 0x1
+
+    .line 15
+    const-string v5, "MULTILINE"
+
+    .line 16
+    .line 17
+    invoke-direct {v1, v4, v3, v5}, Lhq1;-><init>(IILjava/lang/String;)V
+
+    .line 18
+    .line 19
+    .line 20
+    move v3, v2
+
+    .line 21
+    new-instance v2, Lhq1;
+
+    .line 22
+    .line 23
+    const-string v5, "LITERAL"
+
+    .line 24
+    .line 25
+    const/16 v6, 0x10
+
+    .line 26
+    .line 27
+    invoke-direct {v2, v3, v6, v5}, Lhq1;-><init>(IILjava/lang/String;)V
+
+    .line 28
+    .line 29
+    .line 30
+    new-instance v3, Lhq1;
+
+    .line 31
+    .line 32
+    const-string v5, "UNIX_LINES"
+
+    .line 33
+    .line 34
+    const/4 v6, 0x3
+
+    .line 35
+    invoke-direct {v3, v6, v4, v5}, Lhq1;-><init>(IILjava/lang/String;)V
+
+    .line 36
+    .line 37
+    .line 38
+    new-instance v4, Lhq1;
+
+    .line 39
+    .line 40
+    const-string v5, "COMMENTS"
+
+    .line 41
+    .line 42
+    const/4 v6, 0x4
+
+    .line 43
+    invoke-direct {v4, v6, v6, v5}, Lhq1;-><init>(IILjava/lang/String;)V
+
+    .line 44
+    .line 45
+    .line 46
+    new-instance v5, Lhq1;
+
+    .line 47
+    .line 48
+    const/4 v6, 0x5
+
+    .line 49
+    const/16 v7, 0x20
+
+    .line 50
+    .line 51
+    const-string v8, "DOT_MATCHES_ALL"
+
+    .line 52
+    .line 53
+    invoke-direct {v5, v6, v7, v8}, Lhq1;-><init>(IILjava/lang/String;)V
+
+    .line 54
+    .line 55
+    .line 56
+    new-instance v6, Lhq1;
+
+    .line 57
+    .line 58
+    const/4 v7, 0x6
+
+    .line 59
+    const/16 v8, 0x80
+
+    .line 60
+    .line 61
+    const-string v9, "CANON_EQ"
+
+    .line 62
+    .line 63
+    invoke-direct {v6, v7, v8, v9}, Lhq1;-><init>(IILjava/lang/String;)V
+
+    .line 64
+    .line 65
+    .line 66
+    filled-new-array/range {v0 .. v6}, [Lhq1;
+
+    .line 67
+    .line 68
+    .line 69
+    move-result-object v0
+
+    .line 70
+    sput-object v0, Lhq1;->c:[Lhq1;
+
+    .line 71
+    .line 72
     return-void
 .end method
 
-
-# virtual methods
-.method public final describeContents()I
+.method public constructor <init>(IILjava/lang/String;)V
     .locals 0
 
     .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 1
-
-    .line 1
-    check-cast p0, Lhk2;
+    invoke-direct {p0, p3, p1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 2
     .line 3
-    iget-object p2, p0, Lhk2;->c:Landroid/app/PendingIntent;
+    .line 4
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lhq1;
+    .locals 1
+
+    .line 1
+    const-class v0, Lhq1;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
     .line 4
     .line 5
-    const/4 v0, 0x0
-
     .line 6
-    invoke-virtual {p1, p2, v0}, Landroid/os/Parcel;->writeParcelable(Landroid/os/Parcelable;I)V
+    move-result-object p0
 
     .line 7
+    check-cast p0, Lhq1;
+
     .line 8
     .line 9
-    iget-boolean p0, p0, Lhk2;->d:Z
+    return-object p0
+.end method
 
-    .line 10
-    .line 11
-    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
+.method public static values()[Lhq1;
+    .locals 1
 
-    .line 12
-    .line 13
-    .line 14
-    return-void
+    .line 1
+    sget-object v0, Lhq1;->c:[Lhq1;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lhq1;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

@@ -1,193 +1,165 @@
-.class public final Lex1;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Landroid/os/Parcelable;
+.class public final enum Lex1;
+.super Ljava/lang/Enum;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lex1;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public static final enum c:Lex1;
 
+.field public static final enum d:Lex1;
 
-# instance fields
-.field public c:I
+.field public static final e:[Lex1;
 
-.field public d:I
-
-.field public e:I
-
-.field public f:[I
-
-.field public g:I
-
-.field public h:[I
-
-.field public ii:Ljava/util/ArrayList;
-
-.field public jj:Z
-
-.field public kk:Z
-
-.field public ll:Z
+.field public static final synthetic f:[Lex1;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 2
+    .locals 4
 
     .line 1
-    new-instance v0, Ln0;
+    new-instance v0, Lex1;
 
     .line 2
     .line 3
-    const/16 v1, 0xd
+    const-string v1, "WHITE"
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Ln0;-><init>(B)V
+    const/4 v2, 0x0
 
     .line 6
-    .line 7
-    .line 8
-    sput-object v0, Lex1;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 9
-    .line 10
-    return-void
-.end method
-
-
-# virtual methods
-.method public final describeContents()I
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 0
-
-    .line 1
-    iget p2, p0, Lex1;->c:I
-
-    .line 2
-    .line 3
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
-
-    .line 4
-    .line 5
-    .line 6
-    iget p2, p0, Lex1;->d:I
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 7
     .line 8
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
-
     .line 9
+    sput-object v0, Lex1;->c:Lex1;
+
     .line 10
     .line 11
-    iget p2, p0, Lex1;->e:I
+    new-instance v1, Lex1;
 
     .line 12
     .line 13
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+    const-string v2, "BLACK"
 
     .line 14
     .line 15
+    const/4 v3, 0x1
+
     .line 16
-    iget p2, p0, Lex1;->e:I
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 17
     .line 18
-    if-lez p2, :cond_0
-
     .line 19
+    sput-object v1, Lex1;->d:Lex1;
+
     .line 20
-    iget-object p2, p0, Lex1;->f:[I
-
     .line 21
-    .line 22
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeIntArray([I)V
+    filled-new-array {v0, v1}, [Lex1;
 
+    .line 22
     .line 23
     .line 24
+    move-result-object v0
+
     .line 25
-    :cond_0
-    iget p2, p0, Lex1;->g:I
+    sput-object v0, Lex1;->f:[Lex1;
 
     .line 26
     .line 27
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-static {}, Lex1;->values()[Lex1;
 
     .line 28
     .line 29
     .line 30
-    iget p2, p0, Lex1;->g:I
+    move-result-object v0
 
     .line 31
+    sput-object v0, Lex1;->e:[Lex1;
+
     .line 32
-    if-lez p2, :cond_1
-
     .line 33
-    .line 34
-    iget-object p2, p0, Lex1;->h:[I
-
-    .line 35
-    .line 36
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeIntArray([I)V
-
-    .line 37
-    .line 38
-    .line 39
-    :cond_1
-    iget-boolean p2, p0, Lex1;->jj:Z
-
-    .line 40
-    .line 41
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
-
-    .line 42
-    .line 43
-    .line 44
-    iget-boolean p2, p0, Lex1;->kk:Z
-
-    .line 45
-    .line 46
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
-
-    .line 47
-    .line 48
-    .line 49
-    iget-boolean p2, p0, Lex1;->ll:Z
-
-    .line 50
-    .line 51
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
-
-    .line 52
-    .line 53
-    .line 54
-    iget-object p0, p0, Lex1;->ii:Ljava/util/ArrayList;
-
-    .line 55
-    .line 56
-    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeList(Ljava/util/List;)V
-
-    .line 57
-    .line 58
-    .line 59
     return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lex1;
+    .locals 1
+
+    .line 1
+    const-class v0, Lex1;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Lex1;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[Lex1;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lex1;->f:[Lex1;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, [Lex1;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lex1;
+
+    .line 8
+    .line 9
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final a()Lex1;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lex1;->c:Lex1;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0, p0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    if-eqz p0, :cond_0
+
+    .line 8
+    .line 9
+    sget-object p0, Lex1;->d:Lex1;
+
+    .line 10
+    .line 11
+    return-object p0
+
+    .line 12
+    :cond_0
+    return-object v0
 .end method

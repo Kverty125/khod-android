@@ -1,181 +1,174 @@
 package defpackage;
 
-import android.R;
-import android.app.Activity;
-import android.app.AlertDialog;
-import android.app.FragmentManager;
-import android.app.Notification;
-import android.app.NotificationChannel;
-import android.app.NotificationManager;
-import android.app.PendingIntent;
-import android.content.Context;
-import android.content.DialogInterface;
-import android.content.Intent;
-import android.content.pm.PackageManager;
-import android.content.res.Resources;
-import android.os.Bundle;
-import android.util.TypedValue;
-import androidx.core.graphics.drawable.IconCompat;
-import com.google.android.gms.common.api.GoogleApiActivity;
+import android.os.Trace;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.concurrent.TimeUnit;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class zm0 extends an0 {
-    public static final Object b = new Object();
-    public static final zm0 c = new zm0();
+public final class zm0 implements Runnable {
+    public static final ThreadLocal g = new ThreadLocal();
+    public static final ql0 h = new ql0(6);
+    public ArrayList c;
+    public long d;
+    public long e;
+    public ArrayList f;
 
-    public static AlertDialog d(Activity activity, int i, wj2 wj2Var, DialogInterface.OnCancelListener onCancelListener) {
-        String string;
-        if (i == 0) {
-            return null;
+    public static vp1 c(wp1 wp1Var, int i, long j) {
+        int iC0 = wp1Var.g.c0();
+        for (int i2 = 0; i2 < iC0; i2++) {
+            vp1 vp1VarB0 = wp1.b0(wp1Var.g.b3(i2));
+            if (vp1VarB0.c == i && !vp1VarB0.e()) {
+                return null;
+            }
         }
-        TypedValue typedValue = new TypedValue();
-        activity.getTheme().resolveAttribute(R.attr.alertDialogTheme, typedValue, true);
-        AlertDialog.Builder builder = "Theme.Dialog.Alert".equals(activity.getResources().getResourceEntryName(typedValue.resourceId)) ? new AlertDialog.Builder(activity, 5) : null;
-        if (builder == null) {
-            builder = new AlertDialog.Builder(activity);
-        }
-        builder.setMessage(nj2.b(activity, i));
-        if (onCancelListener != null) {
-            builder.setOnCancelListener(onCancelListener);
-        }
-        Resources resources = activity.getResources();
-        if (i == 1) {
-            string = resources.getString(com.aero.khod.R.string.common_google_play_services_install_button);
-        } else if (i != 2) {
-            string = i != 3 ? resources.getString(R.string.ok) : resources.getString(com.aero.khod.R.string.common_google_play_services_enable_button);
-        } else {
-            string = resources.getString(com.aero.khod.R.string.common_google_play_services_update_button);
-        }
-        if (string != null) {
-            builder.setPositiveButton(string, wj2Var);
-        }
-        String strC = nj2.c(activity, i);
-        if (strC != null) {
-            builder.setTitle(strC);
-        }
-        return builder.create();
-    }
-
-    public static void e(Activity activity, AlertDialog alertDialog, String str, DialogInterface.OnCancelListener onCancelListener) {
+        op1 op1Var = wp1Var.d;
         try {
-            if (activity instanceof l4) {
-                wi0 wi0Var = ((li0) ((l4) activity).vv.d).vv;
-                x02 x02Var = new x02();
-                j40.f(alertDialog, "Cannot display null dialog");
-                alertDialog.setOnCancelListener(null);
-                alertDialog.setOnDismissListener(null);
-                x02Var.i1 = alertDialog;
-                if (onCancelListener != null) {
-                    x02Var.i2 = onCancelListener;
+            wp1Var.c2();
+            vp1 vp1VarJj = op1Var.jj(j, i);
+            if (vp1VarJj != null) {
+                if (!vp1VarJj.d() || vp1VarJj.e()) {
+                    op1Var.a(vp1VarJj, false);
+                } else {
+                    op1Var.g(vp1VarJj.a);
                 }
-                x02Var.h2 = false;
-                x02Var.h3 = true;
-                ec ecVar = new ec(wi0Var);
-                ecVar.oo = true;
-                ecVar.e(0, x02Var, str);
-                ecVar.d(false);
-                return;
             }
-        } catch (NoClassDefFoundError unused) {
+            return vp1VarJj;
+        } finally {
+            wp1Var.c3(false);
         }
-        FragmentManager fragmentManager = activity.getFragmentManager();
-        wc0 wc0Var = new wc0();
-        j40.f(alertDialog, "Cannot display null dialog");
-        alertDialog.setOnCancelListener(null);
-        alertDialog.setOnDismissListener(null);
-        wc0Var.c = alertDialog;
-        if (onCancelListener != null) {
-            wc0Var.d = onCancelListener;
-        }
-        wc0Var.show(fragmentManager, str);
     }
 
-    @Override // defpackage.an0
-    public final Intent a(int i, Context context, String str) {
-        return super.a(i, context, str);
+    public final void a(wp1 wp1Var, int i, int i2) {
+        if (wp1Var.tt && this.d == 0) {
+            this.d = wp1Var.getNanoTime();
+            wp1Var.post(this);
+        }
+        xm0 xm0Var = wp1Var.h0;
+        xm0Var.a = i;
+        xm0Var.b = i2;
     }
 
-    public final void c(GoogleApiActivity googleApiActivity, int i, GoogleApiActivity googleApiActivity2) {
-        AlertDialog alertDialogD = d(googleApiActivity, i, new tj2(super.a(i, googleApiActivity, "d"), googleApiActivity), googleApiActivity2);
-        if (alertDialogD == null) {
-            return;
-        }
-        e(googleApiActivity, alertDialogD, "GooglePlayServicesErrorDialog", googleApiActivity2);
-    }
-
-    public final void f(Context context, int i, PendingIntent pendingIntent) {
-        int i2;
-        if (i == 18) {
-            new uj2(this, context).sendEmptyMessageDelayed(1, 120000L);
-            return;
-        }
-        if (pendingIntent == null) {
-            return;
-        }
-        String strE = i == 6 ? nj2.e(context, "common_google_play_services_resolution_required_title") : nj2.c(context, i);
-        if (strE == null) {
-            strE = context.getResources().getString(com.aero.khod.R.string.common_google_play_services_notification_ticker);
-        }
-        String strD = (i == 6 || i == 19) ? nj2.d(context, "common_google_play_services_resolution_required_text", nj2.a(context)) : nj2.b(context, i);
-        Resources resources = context.getResources();
-        Object systemService = context.getSystemService("notification");
-        j40.e(systemService);
-        NotificationManager notificationManager = (NotificationManager) systemService;
-        o71 o71Var = new o71(context, null);
-        o71Var.mm = true;
-        o71Var.c(16);
-        o71Var.e = o71.b(strE);
-        n71 n71Var = new n71((byte) 0);
-        n71Var.f = o71.b(strD);
-        o71Var.d(n71Var);
-        PackageManager packageManager = context.getPackageManager();
-        Boolean boolValueOf = iq0.ii;
-        if (boolValueOf == null) {
-            boolValueOf = Boolean.valueOf(packageManager.hasSystemFeature("android.hardware.type.watch"));
-            iq0.ii = boolValueOf;
-        }
-        if (boolValueOf.booleanValue()) {
-            o71Var.tt.icon = context.getApplicationInfo().icon;
-            o71Var.ii = (byte) 2;
-            if (iq0.xx(context)) {
-                o71Var.b.add(new j71(IconCompat.b(null, "", com.aero.khod.R.drawable.common_full_open_on_phone), resources.getString(com.aero.khod.R.string.common_open_on_phone), pendingIntent, new Bundle(), null));
-            } else {
-                o71Var.g = pendingIntent;
+    public final void b(long j) {
+        ym0 ym0Var;
+        wp1 wp1Var;
+        wp1 wp1Var2;
+        ym0 ym0Var2;
+        ArrayList arrayList = this.f;
+        ArrayList arrayList2 = this.c;
+        int size = arrayList2.size();
+        int i = 0;
+        for (int i2 = 0; i2 < size; i2++) {
+            wp1 wp1Var3 = (wp1) arrayList2.get(i2);
+            int windowVisibility = wp1Var3.getWindowVisibility();
+            xm0 xm0Var = wp1Var3.h0;
+            if (windowVisibility == 0) {
+                xm0Var.b(wp1Var3, false);
+                i += xm0Var.d;
             }
-        } else {
-            o71Var.tt.icon = R.drawable.stat_sys_warning;
-            o71Var.tt.tickerText = o71.b(resources.getString(com.aero.khod.R.string.common_google_play_services_notification_ticker));
-            o71Var.tt.when = System.currentTimeMillis();
-            o71Var.g = pendingIntent;
-            o71Var.f = o71.b(strD);
         }
-        synchronized (b) {
+        arrayList.ensureCapacity(i);
+        int i3 = 0;
+        for (int i4 = 0; i4 < size; i4++) {
+            wp1 wp1Var4 = (wp1) arrayList2.get(i4);
+            if (wp1Var4.getWindowVisibility() == 0) {
+                xm0 xm0Var2 = wp1Var4.h0;
+                int iAbs = Math.abs(xm0Var2.b) + Math.abs(xm0Var2.a);
+                for (int i5 = 0; i5 < (xm0Var2.d << 1); i5 += 2) {
+                    if (i3 >= arrayList.size()) {
+                        ym0Var2 = new ym0();
+                        arrayList.add(ym0Var2);
+                    } else {
+                        ym0Var2 = (ym0) arrayList.get(i3);
+                    }
+                    int[] iArr = xm0Var2.c;
+                    int i6 = iArr[i5 + 1];
+                    ym0Var2.a = i6 <= iAbs;
+                    ym0Var2.b = iAbs;
+                    ym0Var2.c = i6;
+                    ym0Var2.d = wp1Var4;
+                    ym0Var2.e = iArr[i5];
+                    i3++;
+                }
+            }
         }
-        NotificationChannel notificationChannel = notificationManager.getNotificationChannel("com.google.android.gms.availability");
-        String string = context.getResources().getString(com.aero.khod.R.string.common_google_play_services_notification_channel_name);
-        if (notificationChannel == null) {
-            notificationManager.createNotificationChannel(new NotificationChannel("com.google.android.gms.availability", string, 4));
-        } else if (!string.contentEquals(notificationChannel.getName())) {
-            notificationChannel.setName(string);
-            notificationManager.createNotificationChannel(notificationChannel);
+        Collections.sort(arrayList, h);
+        for (int i7 = 0; i7 < arrayList.size() && (wp1Var = (ym0Var = (ym0) arrayList.get(i7)).d) != null; i7++) {
+            vp1 vp1VarC = c(wp1Var, ym0Var.e, ym0Var.a ? Long.MAX_VALUE : j);
+            if (vp1VarC != null && vp1VarC.b != null && vp1VarC.d() && !vp1VarC.e() && (wp1Var2 = (wp1) vp1VarC.b.get()) != null) {
+                if (wp1Var2.a3 && wp1Var2.g.c0() != 0) {
+                    op1 op1Var = wp1Var2.d;
+                    fp1 fp1Var = wp1Var2.d0;
+                    if (fp1Var != null) {
+                        fp1Var.e();
+                    }
+                    ip1 ip1Var = wp1Var2.oo;
+                    if (ip1Var != null) {
+                        ip1Var.i0(op1Var);
+                        wp1Var2.oo.i1(op1Var);
+                    }
+                    op1Var.a.clear();
+                    op1Var.e();
+                }
+                xm0 xm0Var3 = wp1Var2.h0;
+                xm0Var3.b(wp1Var2, true);
+                if (xm0Var3.d != 0) {
+                    try {
+                        int i8 = g92.a;
+                        Trace.beginSection("RV Nested Prefetch");
+                        sp1 sp1Var = wp1Var2.h1;
+                        bp1 bp1Var = wp1Var2.nn;
+                        sp1Var.c = (byte) 1;
+                        sp1Var.d = bp1Var.a();
+                        sp1Var.f = false;
+                        sp1Var.g = false;
+                        sp1Var.h = false;
+                        for (int i9 = 0; i9 < (xm0Var3.d << 1); i9 += 2) {
+                            c(wp1Var2, xm0Var3.c[i9], j);
+                        }
+                        Trace.endSection();
+                    } catch (Throwable th) {
+                        int i10 = g92.a;
+                        Trace.endSection();
+                        throw th;
+                    }
+                } else {
+                    continue;
+                }
+            }
+            ym0Var.a = false;
+            ym0Var.b = 0;
+            ym0Var.c = 0;
+            ym0Var.d = null;
+            ym0Var.e = 0;
         }
-        o71Var.rr = "com.google.android.gms.availability";
-        Notification notificationA = o71Var.a();
-        if (i == 1 || i == 2 || i == 3) {
-            en0.a.set(false);
-            i2 = 10436;
-        } else {
-            i2 = 39789;
-        }
-        notificationManager.notify(i2, notificationA);
     }
 
-    public final void g(Activity activity, rt0 rt0Var, int i, DialogInterface.OnCancelListener onCancelListener) {
-        AlertDialog alertDialogD = d(activity, i, new vj2(super.a(i, activity, "d"), rt0Var), onCancelListener);
-        if (alertDialogD == null) {
-            return;
+    @Override // java.lang.Runnable
+    public final void run() {
+        ArrayList arrayList = this.c;
+        try {
+            int i = g92.a;
+            Trace.beginSection("RV Prefetch");
+            if (!arrayList.isEmpty()) {
+                int size = arrayList.size();
+                long jMax = 0;
+                for (int i2 = 0; i2 < size; i2++) {
+                    wp1 wp1Var = (wp1) arrayList.get(i2);
+                    if (wp1Var.getWindowVisibility() == 0) {
+                        jMax = Math.max(wp1Var.getDrawingTime(), jMax);
+                    }
+                }
+                if (jMax != 0) {
+                    b(TimeUnit.MILLISECONDS.toNanos(jMax) + this.e);
+                }
+            }
+            this.d = 0L;
+        } finally {
+            this.d = 0L;
+            int i3 = g92.a;
+            Trace.endSection();
         }
-        e(activity, alertDialogD, "GooglePlayServicesErrorDialog", onCancelListener);
     }
 }

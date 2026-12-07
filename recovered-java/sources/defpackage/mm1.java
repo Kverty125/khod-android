@@ -1,30 +1,142 @@
 package defpackage;
 
-import android.R;
+import android.content.Context;
+import android.content.pm.PackageManager;
+import android.content.res.AssetFileDescriptor;
+import android.os.Build;
+import java.io.File;
+import java.io.IOException;
 
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class mm1 {
-    public static final int[] a = {R.attr.maxWidth, R.attr.maxHeight, R.attr.elevation, com.aero.khod.R.attr.backgroundTint, com.aero.khod.R.attr.behavior_autoExpandOnRequestChildRectangleOffscreen, com.aero.khod.R.attr.behavior_draggable, com.aero.khod.R.attr.behavior_draggableOnNestedScroll, com.aero.khod.R.attr.behavior_expandedOffset, com.aero.khod.R.attr.behavior_fitToContents, com.aero.khod.R.attr.behavior_halfExpandedRatio, com.aero.khod.R.attr.behavior_hideable, com.aero.khod.R.attr.behavior_multipleScrollingChildrenSupported, com.aero.khod.R.attr.behavior_peekHeight, com.aero.khod.R.attr.behavior_saveFlags, com.aero.khod.R.attr.behavior_significantVelocityThreshold, com.aero.khod.R.attr.behavior_skipCollapsed, com.aero.khod.R.attr.gestureInsetBottomIgnored, com.aero.khod.R.attr.marginLeftSystemWindowInsets, com.aero.khod.R.attr.marginRightSystemWindowInsets, com.aero.khod.R.attr.marginTopSystemWindowInsets, com.aero.khod.R.attr.paddingBottomSystemWindowInsets, com.aero.khod.R.attr.paddingLeftSystemWindowInsets, com.aero.khod.R.attr.paddingRightSystemWindowInsets, com.aero.khod.R.attr.paddingTopSystemWindowInsets, com.aero.khod.R.attr.shapeAppearance, com.aero.khod.R.attr.shapeAppearanceOverlay, com.aero.khod.R.attr.shouldRemoveExpandedCorners};
-    public static final int[] b = {com.aero.khod.R.attr.carousel_alignment, com.aero.khod.R.attr.carousel_backwardTransition, com.aero.khod.R.attr.carousel_emptyViewsBehavior, com.aero.khod.R.attr.carousel_firstView, com.aero.khod.R.attr.carousel_forwardTransition, com.aero.khod.R.attr.carousel_infinite, com.aero.khod.R.attr.carousel_nextState, com.aero.khod.R.attr.carousel_previousState, com.aero.khod.R.attr.carousel_touchUpMode, com.aero.khod.R.attr.carousel_touchUp_dampeningFactor, com.aero.khod.R.attr.carousel_touchUp_velocityThreshold};
-    public static final int[] c = {com.aero.khod.R.attr.behavior_autoHide, com.aero.khod.R.attr.behavior_autoShrink};
-    public static final int[] d = {com.aero.khod.R.attr.behavior_autoHide};
-    public static final int[] e = {com.aero.khod.R.attr.focusRingsEnabled, com.aero.khod.R.attr.focusRingsInnerStrokeColor, com.aero.khod.R.attr.focusRingsInnerStrokeInset, com.aero.khod.R.attr.focusRingsInnerStrokeWidth, com.aero.khod.R.attr.focusRingsInset, com.aero.khod.R.attr.focusRingsOuterStrokeColor, com.aero.khod.R.attr.focusRingsOuterStrokeWidth, com.aero.khod.R.attr.focusRingsRadius, com.aero.khod.R.attr.focusRingsShapeAppearance};
-    public static final int[] f = {R.attr.inputType, R.attr.popupElevation, com.aero.khod.R.attr.dropDownBackgroundTint, com.aero.khod.R.attr.simpleItemLayout, com.aero.khod.R.attr.simpleItemSelectedColor, com.aero.khod.R.attr.simpleItemSelectedRippleColor, com.aero.khod.R.attr.simpleItems};
-    public static final int[] g = {R.attr.background, R.attr.checked, R.attr.insetLeft, R.attr.insetRight, R.attr.insetTop, R.attr.insetBottom, R.attr.checkable, com.aero.khod.R.attr.backgroundTint, com.aero.khod.R.attr.backgroundTintMode, com.aero.khod.R.attr.cornerRadius, com.aero.khod.R.attr.elevation, com.aero.khod.R.attr.icon, com.aero.khod.R.attr.iconGravity, com.aero.khod.R.attr.iconPadding, com.aero.khod.R.attr.iconSize, com.aero.khod.R.attr.iconTint, com.aero.khod.R.attr.iconTintMode, com.aero.khod.R.attr.opticalCenterEnabled, com.aero.khod.R.attr.rippleColor, com.aero.khod.R.attr.secondaryIcon, com.aero.khod.R.attr.secondaryIconGravity, com.aero.khod.R.attr.secondaryIconTint, com.aero.khod.R.attr.secondaryIconTintMode, com.aero.khod.R.attr.shapeAppearance, com.aero.khod.R.attr.shapeAppearanceOverlay, com.aero.khod.R.attr.strokeColor, com.aero.khod.R.attr.strokeWidth, com.aero.khod.R.attr.toggleCheckedStateOnClick};
-    public static final int[] h = {R.attr.enabled, R.attr.spacing, com.aero.khod.R.attr.buttonSizeChange, com.aero.khod.R.attr.innerCornerSize, com.aero.khod.R.attr.overflowButtonIcon, com.aero.khod.R.attr.overflowMode, com.aero.khod.R.attr.shapeAppearance, com.aero.khod.R.attr.shapeAppearanceOverlay};
-    public static final int[] ii = {com.aero.khod.R.attr.layout_overflowIcon, com.aero.khod.R.attr.layout_overflowText};
-    public static final int[] jj = {R.attr.enabled, R.attr.spacing, com.aero.khod.R.attr.checkedButton, com.aero.khod.R.attr.innerCornerSize, com.aero.khod.R.attr.selectionRequired, com.aero.khod.R.attr.shapeAppearance, com.aero.khod.R.attr.shapeAppearanceOverlay, com.aero.khod.R.attr.singleSelection};
-    public static final int[] kk = {R.attr.button, com.aero.khod.R.attr.buttonCompat, com.aero.khod.R.attr.buttonIcon, com.aero.khod.R.attr.buttonIconTint, com.aero.khod.R.attr.buttonIconTintMode, com.aero.khod.R.attr.buttonTint, com.aero.khod.R.attr.centerIfNoTextEnabled, com.aero.khod.R.attr.checkedState, com.aero.khod.R.attr.errorAccessibilityLabel, com.aero.khod.R.attr.errorShown, com.aero.khod.R.attr.rippleColor, com.aero.khod.R.attr.useMaterialThemeColors};
-    public static final int[] ll = {com.aero.khod.R.attr.buttonTint, com.aero.khod.R.attr.rippleColor, com.aero.khod.R.attr.useMaterialThemeColors};
-    public static final int[] mm = {com.aero.khod.R.attr.shapeAppearance, com.aero.khod.R.attr.shapeAppearanceOverlay};
-    public static final int[] nn = {com.aero.khod.R.attr.damping, com.aero.khod.R.attr.stiffness};
-    public static final int[] oo = {R.attr.letterSpacing, R.attr.fontVariationSettings, R.attr.lineHeight, com.aero.khod.R.attr.fontVariationSettings, com.aero.khod.R.attr.lineHeight};
-    public static final int[] pp = {R.attr.textAppearance, R.attr.lineHeight, com.aero.khod.R.attr.lineHeight};
-    public static final int[] qq = {com.aero.khod.R.attr.behavior_overlapTop};
-    public static final int[] rr = {com.aero.khod.R.attr.cornerFamily, com.aero.khod.R.attr.cornerFamilyBottomLeft, com.aero.khod.R.attr.cornerFamilyBottomRight, com.aero.khod.R.attr.cornerFamilyTopLeft, com.aero.khod.R.attr.cornerFamilyTopRight, com.aero.khod.R.attr.cornerSize, com.aero.khod.R.attr.cornerSizeBottomLeft, com.aero.khod.R.attr.cornerSizeBottomRight, com.aero.khod.R.attr.cornerSizeTopLeft, com.aero.khod.R.attr.cornerSizeTopRight};
-    public static final int[] ss = {R.attr.maxWidth, R.attr.maxHeight, R.attr.elevation, com.aero.khod.R.attr.backgroundTint, com.aero.khod.R.attr.behavior_draggable, com.aero.khod.R.attr.coplanarSiblingViewId, com.aero.khod.R.attr.shapeAppearance, com.aero.khod.R.attr.shapeAppearanceOverlay};
-    public static final int[] tt = {R.attr.maxWidth, com.aero.khod.R.attr.actionTextColorAlpha, com.aero.khod.R.attr.animationMode, com.aero.khod.R.attr.backgroundOverlayColorAlpha, com.aero.khod.R.attr.backgroundTint, com.aero.khod.R.attr.backgroundTintMode, com.aero.khod.R.attr.elevation, com.aero.khod.R.attr.maxActionInlineWidth, com.aero.khod.R.attr.shapeAppearance, com.aero.khod.R.attr.shapeAppearanceOverlay};
-    public static final int[] uu = {com.aero.khod.R.attr.widthChange};
-    public static final int[] vv = {com.aero.khod.R.attr.useMaterialThemeColors};
-    public static final int[] ww = {R.attr.textAppearance, com.aero.khod.R.attr.enforceMaterialTheme, com.aero.khod.R.attr.enforceTextAppearance};
+    public static final er1 a = new er1();
+    public static final Object b = new Object();
+    public static lm1 c = null;
+
+    public static long a(Context context) {
+        PackageManager packageManager = context.getApplicationContext().getPackageManager();
+        return Build.VERSION.SDK_INT >= 33 ? f1.b(packageManager, context).lastUpdateTime : packageManager.getPackageInfo(context.getPackageName(), 0).lastUpdateTime;
+    }
+
+    public static lm1 b() {
+        lm1 lm1Var = new lm1();
+        c = lm1Var;
+        er1 er1Var = a;
+        er1Var.getClass();
+        if (c0.h.d(er1Var, null, lm1Var)) {
+            c0.d(er1Var);
+        }
+        return c;
+    }
+
+    /* JADX WARN: Code duplicated, block: B:17:0x0027  */
+    /* JADX WARN: Code duplicated, block: B:18:0x0029  */
+    public static void c(Context context, boolean z) {
+        boolean z2;
+        int i;
+        km1 km1VarA;
+        int i2;
+        AssetFileDescriptor assetFileDescriptorOpenFd;
+        if (z || c == null) {
+            synchronized (b) {
+                if (z) {
+                    int i3 = 0;
+                    assetFileDescriptorOpenFd = context.getAssets().openFd("dexopt/baseline.prof");
+                    if (assetFileDescriptorOpenFd.getLength() > 0) {
+                        z2 = true;
+                    } else {
+                        z2 = false;
+                    }
+                    assetFileDescriptorOpenFd.close();
+                    i = Build.VERSION.SDK_INT;
+                    if (i >= 28) {
+                    }
+                    b();
+                    return;
+                }
+                if (c != null) {
+                    return;
+                }
+                int i4 = 0;
+                try {
+                    assetFileDescriptorOpenFd = context.getAssets().openFd("dexopt/baseline.prof");
+                    try {
+                        if (assetFileDescriptorOpenFd.getLength() > 0) {
+                            z2 = true;
+                        } else {
+                            z2 = false;
+                        }
+                        assetFileDescriptorOpenFd.close();
+                    } catch (Throwable th) {
+                        if (assetFileDescriptorOpenFd == null) {
+                            throw th;
+                        }
+                        try {
+                            assetFileDescriptorOpenFd.close();
+                            throw th;
+                        } catch (Throwable th2) {
+                            th.addSuppressed(th2);
+                            throw th;
+                        }
+                    }
+                } catch (IOException unused) {
+                    z2 = false;
+                }
+                i = Build.VERSION.SDK_INT;
+                if (i >= 28 || i == 30) {
+                    b();
+                    return;
+                }
+                File file = new File(new File("/data/misc/profiles/ref/", context.getPackageName()), "primary.prof");
+                long length = file.length();
+                boolean z3 = file.exists() && length > 0;
+                File file2 = new File(new File("/data/misc/profiles/cur/0/", context.getPackageName()), "primary.prof");
+                long length2 = file2.length();
+                boolean z4 = file2.exists() && length2 > 0;
+                try {
+                    long jA = a(context);
+                    File file3 = new File(context.getFilesDir(), "profileInstalled");
+                    if (file3.exists()) {
+                        try {
+                            km1VarA = km1.a(file3);
+                        } catch (IOException unused2) {
+                            b();
+                            return;
+                        }
+                    } else {
+                        km1VarA = null;
+                    }
+                    if (km1VarA != null && km1VarA.c == jA && (i2 = km1VarA.b) != 2) {
+                        i4 = i2;
+                    } else if (!z2) {
+                        i4 = 327680;
+                    } else if (z3) {
+                        i4 = 1;
+                    } else if (z4) {
+                        i4 = 2;
+                    }
+                    if (z && z4 && i4 != 1) {
+                        i4 = 2;
+                    }
+                    if (km1VarA != null && km1VarA.b == 2 && i4 == 1 && length < km1VarA.d) {
+                        i4 = 3;
+                    }
+                    km1 km1Var = new km1(1, i4, jA, length2);
+                    if (km1VarA == null || !km1VarA.equals(km1Var)) {
+                        try {
+                            km1Var.b(file3);
+                        } catch (IOException unused3) {
+                        }
+                    }
+                    b();
+                    return;
+                } catch (PackageManager.NameNotFoundException unused4) {
+                    b();
+                    return;
+                }
+                throw th;
+            }
+        }
+    }
 }

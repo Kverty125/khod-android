@@ -1,30 +1,26 @@
 .class public final Lct;
-.super Ln10;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Lt10;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public f:Landroid/content/Context;
+.field public synthetic f:Ljava/lang/Object;
 
-.field public g:Lip0;
+.field public final synthetic g:Lrn0;
 
-.field public synthetic h:Ljava/lang/Object;
-
-.field public final synthetic ii:Let;
-
-.field public jj:I
+.field public h:I
 
 
 # direct methods
-.method public constructor <init>(Let;Ln10;)V
+.method public constructor <init>(Lrn0;Lt10;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lct;->ii:Let;
+    iput-object p1, p0, Lct;->g:Lrn0;
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, Ln10;-><init>(Lm10;)V
+    invoke-direct {p0, p2}, Lt10;-><init>(Ls10;)V
 
     .line 4
     .line 5
@@ -38,11 +34,11 @@
     .locals 1
 
     .line 1
-    iput-object p1, p0, Lct;->h:Ljava/lang/Object;
+    iput-object p1, p0, Lct;->f:Ljava/lang/Object;
 
     .line 2
     .line 3
-    iget p1, p0, Lct;->jj:I
+    iget p1, p0, Lct;->h:I
 
     .line 4
     .line 5
@@ -53,18 +49,18 @@
     or-int/2addr p1, v0
 
     .line 8
-    iput p1, p0, Lct;->jj:I
+    iput p1, p0, Lct;->h:I
 
     .line 9
     .line 10
-    iget-object p1, p0, Lct;->ii:Let;
+    iget-object p1, p0, Lct;->g:Lrn0;
 
     .line 11
     .line 12
     const/4 v0, 0x0
 
     .line 13
-    invoke-virtual {p1, v0, p0}, Let;->b(Landroid/content/Context;Ln10;)Ljava/lang/Object;
+    invoke-virtual {p1, v0, p0}, Lrn0;->pp(Landroid/content/Context;Lt10;)Ljava/lang/Object;
 
     .line 14
     .line 15

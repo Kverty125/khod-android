@@ -1,137 +1,147 @@
 package defpackage;
 
-import java.lang.reflect.Constructor;
-import java.lang.reflect.Method;
-import java.util.Map;
+import android.app.Dialog;
+import android.content.Context;
+import android.os.Build;
+import android.os.Bundle;
+import android.view.View;
+import android.view.ViewGroup;
+import android.view.Window;
+import android.window.OnBackInvokedDispatcher;
+import com.aero.khod.R;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class c00 extends xi {
-    public final ti rr;
+public class c00 extends Dialog implements iu0, mt1 {
+    public ku0 c;
+    public final v70 d;
+    public final od1 e;
 
-    public c00(int i, ti tiVar) {
-        String simpleName;
-        String strI0;
-        super(i);
-        this.rr = tiVar;
-        if (tiVar != ti.c) {
-            if (i >= 1) {
-                return;
-            }
-            e40.b(ow1.mm(i, "Buffered channel capacity must be at least 1, but ", " was specified"));
-            throw null;
-        }
-        StringBuilder sb = new StringBuilder("This implementation does not support suspension for senders, use ");
-        zw zwVarA = no1.a(xi.class);
-        Map map = zw.b;
-        Class cls = zwVarA.a;
-        cls.getClass();
-        if (cls.isAnonymousClass()) {
-            simpleName = null;
-        } else if (cls.isLocalClass()) {
-            String simpleName2 = cls.getSimpleName();
-            Method enclosingMethod = cls.getEnclosingMethod();
-            if (enclosingMethod == null) {
-                Constructor<?> enclosingConstructor = cls.getEnclosingConstructor();
-                if (enclosingConstructor != null) {
-                    simpleName = my1.C(simpleName2, enclosingConstructor.getName() + '$', simpleName2);
-                } else {
-                    simpleName = my1.B(simpleName2, '$', simpleName2);
-                }
-            } else {
-                simpleName = my1.C(simpleName2, enclosingMethod.getName() + '$', simpleName2);
-            }
-        } else if (cls.isArray()) {
-            Class<?> componentType = cls.getComponentType();
-            simpleName = (!componentType.isPrimitive() || (strI0 = rm1.i0(componentType.getName())) == null) ? null : strI0.concat("Array");
-            if (simpleName == null) {
-                simpleName = "Array";
-            }
-        } else {
-            String strI1 = rm1.i0(cls.getName());
-            simpleName = strI1 == null ? cls.getSimpleName() : strI1;
-        }
-        e40.b(ow1.rr(sb, simpleName, " instead"));
-        throw null;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public c00(Context context, int i) {
+        super(context, i);
+        context.getClass();
+        this.d = new v70(this);
+        this.e = new od1(new y(this, (byte) 11));
     }
 
-    @Override // defpackage.xi, defpackage.gt1
-    public final Object a(mp0 mp0Var, xy xyVar) throws Throwable {
-        if (c2(mp0Var, true) instanceof hr) {
-            throw pp();
-        }
-        return da2.a;
+    public static final void c(c00 c00Var) {
+        super.onBackPressed();
     }
 
-    public final Object c2(Object obj, boolean z) {
-        ti tiVar = this.rr;
-        ti tiVar2 = ti.e;
-        da2 da2Var = da2.a;
-        if (tiVar == tiVar2) {
-            Object objJj = super.jj(obj);
-            return (!(objJj instanceof ir) || (objJj instanceof hr)) ? objJj : da2Var;
-        }
-        Object obj2 = zi.d;
-        kr krVar = (kr) j9.a.getObjectVolatile(this, xi.pp);
-        while (true) {
-            long andIncrement = xi.d.getAndIncrement(this);
-            long j = 1152921504606846975L & andIncrement;
-            boolean zTt = tt(andIncrement, false);
-            int i = zi.b;
-            long j2 = i;
-            long j3 = j / j2;
-            int i2 = (int) (j % j2);
-            if (krVar.d != j3) {
-                kr krVarH = h(j3, krVar);
-                if (krVarH != null) {
-                    krVar = krVarH;
-                } else if (zTt) {
-                    return new hr(pp());
-                }
-            }
-            int iB3 = b3(krVar, i2, obj, j, obj2, zTt);
-            if (iB3 == 0) {
-                krVar.a();
-                return da2Var;
-            }
-            if (iB3 != 1) {
-                if (iB3 != 2) {
-                    if (iB3 == 3) {
-                        e40.f("unexpected");
-                        return null;
-                    }
-                    if (iB3 == 4) {
-                        if (j < oo()) {
-                            krVar.a();
-                        }
-                        return new hr(pp());
-                    }
-                    if (iB3 == 5) {
-                        krVar.a();
-                    }
-                } else {
-                    if (zTt) {
-                        krVar.h();
-                        return new hr(pp());
-                    }
-                    rd2 rd2Var = obj2 instanceof rd2 ? (rd2) obj2 : null;
-                    if (rd2Var != null) {
-                        rd2Var.a(krVar, i2 + i);
-                    }
-                    e((krVar.d * j2) + ((long) i2));
-                }
-            }
-            return da2Var;
-        }
+    @Override // defpackage.mt1
+    public final r4 a() {
+        return (r4) this.d.c;
     }
 
-    @Override // defpackage.xi, defpackage.gt1
-    public final Object jj(Object obj) {
-        return c2(obj, false);
+    @Override // android.app.Dialog
+    public void addContentView(View view, ViewGroup.LayoutParams layoutParams) {
+        view.getClass();
+        b();
+        super.addContentView(view, layoutParams);
     }
 
-    @Override // defpackage.xi
-    public final boolean ww() {
-        return this.rr == ti.d;
+    public final void b() {
+        Window window = getWindow();
+        window.getClass();
+        View decorView = window.getDecorView();
+        decorView.getClass();
+        decorView.setTag(R.id.view_tree_lifecycle_owner, this);
+        Window window2 = getWindow();
+        window2.getClass();
+        View decorView2 = window2.getDecorView();
+        decorView2.getClass();
+        decorView2.setTag(R.id.view_tree_on_back_pressed_dispatcher_owner, this);
+        Window window3 = getWindow();
+        window3.getClass();
+        View decorView3 = window3.getDecorView();
+        decorView3.getClass();
+        decorView3.setTag(R.id.view_tree_saved_state_registry_owner, this);
+    }
+
+    @Override // defpackage.iu0
+    public final ku0 e() {
+        ku0 ku0Var = this.c;
+        if (ku0Var != null) {
+            return ku0Var;
+        }
+        ku0 ku0Var2 = new ku0(this);
+        this.c = ku0Var2;
+        return ku0Var2;
+    }
+
+    @Override // android.app.Dialog
+    public final void onBackPressed() {
+        this.e.c();
+    }
+
+    @Override // android.app.Dialog
+    public void onCreate(Bundle bundle) {
+        super.onCreate(bundle);
+        if (Build.VERSION.SDK_INT >= 33) {
+            OnBackInvokedDispatcher onBackInvokedDispatcher = getOnBackInvokedDispatcher();
+            onBackInvokedDispatcher.getClass();
+            od1 od1Var = this.e;
+            od1Var.e = onBackInvokedDispatcher;
+            od1Var.d(od1Var.g);
+        }
+        this.d.d(bundle);
+        ku0 ku0Var = this.c;
+        if (ku0Var == null) {
+            ku0Var = new ku0(this);
+            this.c = ku0Var;
+        }
+        ku0Var.d(au0.ON_CREATE);
+    }
+
+    @Override // android.app.Dialog
+    public final Bundle onSaveInstanceState() {
+        Bundle bundleOnSaveInstanceState = super.onSaveInstanceState();
+        bundleOnSaveInstanceState.getClass();
+        this.d.e(bundleOnSaveInstanceState);
+        return bundleOnSaveInstanceState;
+    }
+
+    @Override // android.app.Dialog
+    public void onStart() {
+        super.onStart();
+        ku0 ku0Var = this.c;
+        if (ku0Var == null) {
+            ku0Var = new ku0(this);
+            this.c = ku0Var;
+        }
+        ku0Var.d(au0.ON_RESUME);
+    }
+
+    @Override // android.app.Dialog
+    public void onStop() {
+        ku0 ku0Var = this.c;
+        if (ku0Var == null) {
+            ku0Var = new ku0(this);
+            this.c = ku0Var;
+        }
+        ku0Var.d(au0.ON_DESTROY);
+        this.c = null;
+        super.onStop();
+    }
+
+    @Override // android.app.Dialog
+    public void setContentView(View view) {
+        view.getClass();
+        b();
+        super.setContentView(view);
+    }
+
+    @Override // android.app.Dialog
+    public void setContentView(int i) {
+        b();
+        super.setContentView(i);
+    }
+
+    @Override // android.app.Dialog
+    public void setContentView(View view, ViewGroup.LayoutParams layoutParams) {
+        view.getClass();
+        b();
+        super.setContentView(view, layoutParams);
     }
 }

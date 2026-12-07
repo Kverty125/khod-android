@@ -1,19 +1,46 @@
 package defpackage;
 
-import java.io.Closeable;
+import java.util.concurrent.CountDownLatch;
+import java.util.concurrent.atomic.AtomicInteger;
+import java.util.concurrent.atomic.AtomicReferenceArray;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class q30 implements Closeable {
-    public gl1 c;
-    public r0 d;
-    public gl1 e;
-    public u20 f;
-    public gl1 g;
-    public gl1 h;
+public final class q30 implements Runnable {
+    public final int c;
+    public final rk0 d;
+    public final AtomicInteger e = new AtomicInteger(0);
+    public final CountDownLatch f;
+    public final AtomicReferenceArray g;
+    public volatile boolean h;
 
-    @Override // java.io.Closeable, java.lang.AutoCloseable
-    public final void close() {
-        ((fr1) this.g.get()).close();
+    public q30(int i, rk0 rk0Var) {
+        this.c = i;
+        this.d = rk0Var;
+        this.f = new CountDownLatch(i);
+        this.g = new AtomicReferenceArray(i);
+    }
+
+    public final void a() {
+        while (true) {
+            int andIncrement = this.e.getAndIncrement();
+            if (andIncrement >= this.c) {
+                return;
+            }
+            if (!this.h) {
+                try {
+                    this.d.h(Integer.valueOf(andIncrement));
+                } catch (Throwable th) {
+                    this.g.set(andIncrement, th);
+                    this.h = true;
+                }
+            }
+            this.f.countDown();
+        }
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        a();
     }
 }

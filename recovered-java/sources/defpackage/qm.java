@@ -1,44 +1,49 @@
 package defpackage;
 
-import android.os.Trace;
+import android.content.Context;
+import android.view.MotionEvent;
+import android.view.View;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class qm implements Runnable {
+public final class qm extends View {
     public final /* synthetic */ byte c = 1;
+    public final Object d;
 
-    public /* synthetic */ qm() {
+    public qm(Context context, rn rnVar) {
+        super(context);
+        this.d = rnVar;
     }
 
-    private final void a() {
-    }
-
-    @Override // java.lang.Runnable
-    public final void run() {
-        switch (this.c) {
+    @Override // android.view.View
+    public final boolean onTouchEvent(MotionEvent motionEvent) {
+        byte b = this.c;
+        Object obj = this.d;
+        motionEvent.getClass();
+        switch (b) {
             case 0:
-                return;
-            case 1:
-                try {
-                    int i = k72.a;
-                    Trace.beginSection("EmojiCompat.EmojiCompatInitializer.run");
-                    if (da0.kk != null) {
-                        da0.a().c();
-                        break;
-                    }
-                    return;
-                } finally {
-                    int i2 = k72.a;
-                    Trace.endSection();
+                if (motionEvent.getActionMasked() == 0) {
+                    ((jk) ((p5) obj).d).g(Float.valueOf(motionEvent.getRawX()), Float.valueOf(motionEvent.getRawY()));
                 }
+                break;
             default:
-                throw null;
+                if (motionEvent.getAction() == 0) {
+                    setAlpha(0.5f);
+                }
+                if (motionEvent.getAction() == 1 || motionEvent.getAction() == 3) {
+                    setAlpha(1.0f);
+                }
+                if (motionEvent.getAction() == 1) {
+                    ((rn) obj).a();
+                }
+                break;
         }
+        return true;
     }
 
-    public qm(sj2 sj2Var) {
-    }
-
-    public qm(sb1 sb1Var, int i) {
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public qm(p5 p5Var, Context context) {
+        super(context);
+        this.d = p5Var;
     }
 }

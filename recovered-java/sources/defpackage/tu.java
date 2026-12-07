@@ -1,17 +1,14 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class tu {
-    public final String a;
-    public final vs0 b;
-    public final String c;
+    public final kt0 a;
+    public final boolean b;
 
-    public tu(String str, vs0 vs0Var, String str2) {
-        str.getClass();
-        this.a = str;
-        this.b = vs0Var;
-        this.c = str2;
+    public tu(kt0 kt0Var, boolean z) {
+        this.a = kt0Var;
+        this.b = z;
     }
 
     public final boolean equals(Object obj) {
@@ -22,21 +19,14 @@ public final class tu {
             return false;
         }
         tu tuVar = (tu) obj;
-        return jq0.b(this.a, tuVar.a) && this.b.equals(tuVar.b) && jq0.b(this.c, tuVar.c);
+        return this.a.equals(tuVar.a) && this.b == tuVar.b;
     }
 
     public final int hashCode() {
-        int iHashCode = (this.b.hashCode() + (this.a.hashCode() * 31)) * 31;
-        String str = this.c;
-        return iHashCode + (str == null ? 0 : str.hashCode());
+        return Boolean.hashCode(this.b) + (this.a.hashCode() * 31);
     }
 
     public final String toString() {
-        StringBuilder sb = new StringBuilder("Item(text=");
-        sb.append(this.a);
-        sb.append(", box=");
-        sb.append(this.b);
-        sb.append(", id=");
-        return ow1.rr(sb, this.c, ")");
+        return "Geometry(board=" + this.a + ", flipped=" + this.b + ")";
     }
 }

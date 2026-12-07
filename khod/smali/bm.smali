@@ -1,16 +1,16 @@
 .class public final Lbm;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final a:Ljava/util/List;
+.field public final a:Ljava/lang/String;
 
-.field public final b:Ljava/util/List;
+.field public final b:J
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/List;Ljava/util/List;)V
+.method public constructor <init>(JLjava/lang/String;)V
     .locals 0
 
     .line 1
@@ -19,11 +19,11 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lbm;->a:Ljava/util/List;
+    iput-object p3, p0, Lbm;->a:Ljava/lang/String;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lbm;->b:Ljava/util/List;
+    iput-wide p1, p0, Lbm;->b:J
 
     .line 7
     .line 8

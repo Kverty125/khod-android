@@ -1,12 +1,10 @@
-.class public final Lx00;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public abstract Lx00;
+.super Landroid/content/BroadcastReceiver;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# instance fields
-.field public final a:I
-
-.field public final b:Lsb1;
+# static fields
+.field public static final synthetic a:I
 
 
 # direct methods
@@ -14,11 +12,11 @@
     .locals 1
 
     .line 1
-    const-string v0, "ConstraintsCmdHandler"
+    const-string v0, "ConstraintProxy"
 
     .line 2
     .line 3
-    invoke-static {v0}, Lix0;->d(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0}, Lxx0;->d(Ljava/lang/String;)Ljava/lang/String;
 
     .line 4
     .line 5
@@ -26,39 +24,60 @@
     return-void
 .end method
 
-.method public constructor <init>(Landroid/content/Context;Lap1;ILs12;)V
+
+# virtual methods
+.method public final onReceive(Landroid/content/Context;Landroid/content/Intent;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-static {}, Lxx0;->c()Lxx0;
 
     .line 2
     .line 3
     .line 4
-    iput p3, p0, Lx00;->a:I
+    move-result-object p0
 
     .line 5
-    .line 6
-    iget-object p1, p4, Ls12;->g:Lnf2;
+    invoke-static {p2}, Ljava/util/Objects;->toString(Ljava/lang/Object;)Ljava/lang/String;
 
+    .line 6
     .line 7
     .line 8
-    iget-object p1, p1, Lnf2;->jj:Lc22;
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 9
     .line 10
-    new-instance p2, Lsb1;
-
     .line 11
-    .line 12
-    invoke-direct {p2, p1}, Lsb1;-><init>(Lc22;)V
+    sget-object p0, Lkz;->h:Ljava/lang/String;
 
+    .line 12
     .line 13
+    new-instance p0, Landroid/content/Intent;
+
     .line 14
     .line 15
-    iput-object p2, p0, Lx00;->b:Lsb1;
+    const-class p2, Landroidx/work/impl/background/systemalarm/SystemAlarmService;
 
     .line 16
     .line 17
+    invoke-direct {p0, p1, p2}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+
+    .line 18
+    .line 19
+    .line 20
+    const-string p2, "ACTION_CONSTRAINTS_CHANGED"
+
+    .line 21
+    .line 22
+    invoke-virtual {p0, p2}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
+
+    .line 23
+    .line 24
+    .line 25
+    invoke-virtual {p1, p0}, Landroid/content/Context;->startService(Landroid/content/Intent;)Landroid/content/ComponentName;
+
+    .line 26
+    .line 27
+    .line 28
     return-void
 .end method

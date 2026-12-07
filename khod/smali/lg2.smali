@@ -1,128 +1,60 @@
-.class public abstract synthetic Llg2;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-
-# static fields
-.field public static final synthetic a:[I
+.class public final Llg2;
+.super Lkg2;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 4
+.method public constructor <init>()V
+    .locals 0
 
     .line 1
-    invoke-static {}, Lng1;->values()[Lng1;
+    invoke-direct {p0}, Lkg2;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    move-result-object v0
+    return-void
+.end method
+
+.method public constructor <init>(Lxg2;)V
+    .locals 0
 
     .line 5
-    array-length v0, v0
+    invoke-direct {p0, p1}, Lkg2;-><init>(Lxg2;)V
 
+    return-void
+.end method
+
+
+# virtual methods
+.method public c(ILlq0;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Ljg2;->c:Landroid/view/WindowInsets$Builder;
+
+    .line 2
+    .line 3
+    invoke-static {p1}, Lwg2;->a(I)I
+
+    .line 4
+    .line 5
     .line 6
-    new-array v0, v0, [I
+    move-result p1
 
     .line 7
+    invoke-virtual {p2}, Llq0;->e()Landroid/graphics/Insets;
+
     .line 8
-    const/4 v1, 0x1
-
     .line 9
-    :try_start_0
-    sget-object v2, Lng1;->d:Lng1;
-
     .line 10
+    move-result-object p2
+
     .line 11
-    const/4 v2, 0x0
+    invoke-static {p0, p1, p2}, Lnv1;->oo(Landroid/view/WindowInsets$Builder;ILandroid/graphics/Insets;)V
 
     .line 12
-    aput v1, v0, v2
-    :try_end_0
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
-
     .line 13
     .line 14
-    :catch_0
-    const/4 v2, 0x2
-
-    .line 15
-    :try_start_1
-    sget-object v3, Lng1;->d:Lng1;
-
-    .line 16
-    .line 17
-    aput v2, v0, v1
-    :try_end_1
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
-
-    .line 18
-    .line 19
-    :catch_1
-    const/4 v1, 0x3
-
-    .line 20
-    :try_start_2
-    sget-object v3, Lng1;->d:Lng1;
-
-    .line 21
-    .line 22
-    aput v1, v0, v2
-    :try_end_2
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
-
-    .line 23
-    .line 24
-    :catch_2
-    const/4 v2, 0x4
-
-    .line 25
-    :try_start_3
-    sget-object v3, Lng1;->d:Lng1;
-
-    .line 26
-    .line 27
-    aput v2, v0, v1
-    :try_end_3
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_3 .. :try_end_3} :catch_3
-
-    .line 28
-    .line 29
-    :catch_3
-    const/4 v1, 0x5
-
-    .line 30
-    :try_start_4
-    sget-object v3, Lng1;->d:Lng1;
-
-    .line 31
-    .line 32
-    aput v1, v0, v2
-    :try_end_4
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_4 .. :try_end_4} :catch_4
-
-    .line 33
-    .line 34
-    :catch_4
-    :try_start_5
-    sget-object v2, Lng1;->d:Lng1;
-
-    .line 35
-    .line 36
-    const/4 v2, 0x6
-
-    .line 37
-    aput v2, v0, v1
-    :try_end_5
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_5 .. :try_end_5} :catch_5
-
-    .line 38
-    .line 39
-    :catch_5
-    sput-object v0, Llg2;->a:[I
-
-    .line 40
-    .line 41
     return-void
 .end method

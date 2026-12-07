@@ -1,42 +1,224 @@
 .class public final Lmb2;
-.super Lpb2;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public d:Lv5;
+.field public final a:Ljava/lang/String;
 
-.field public e:F
+.field public final b:Ljava/lang/String;
 
-.field public f:Lv5;
+.field public final c:Ljava/lang/String;
 
-.field public g:F
+.field public final d:Ljava/lang/Long;
 
-.field public h:F
+.field public final e:Ljava/lang/Long;
 
-.field public ii:F
-
-.field public jj:F
-
-.field public kk:F
-
-.field public ll:Landroid/graphics/Paint$Cap;
-
-.field public mm:Landroid/graphics/Paint$Join;
-
-.field public nn:F
+.field public final f:Ljava/util/ArrayList;
 
 
-# virtual methods
-.method public final a()Z
-    .locals 1
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Long;Ljava/lang/Long;Ljava/util/ArrayList;)V
+    .locals 0
 
     .line 1
-    iget-object v0, p0, Lmb2;->f:Lv5;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lv5;->d()Z
+    .line 4
+    iput-object p1, p0, Lmb2;->a:Ljava/lang/String;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Lmb2;->b:Ljava/lang/String;
+
+    .line 7
+    .line 8
+    iput-object p3, p0, Lmb2;->c:Ljava/lang/String;
+
+    .line 9
+    .line 10
+    iput-object p4, p0, Lmb2;->d:Ljava/lang/Long;
+
+    .line 11
+    .line 12
+    iput-object p5, p0, Lmb2;->e:Ljava/lang/Long;
+
+    .line 13
+    .line 14
+    iput-object p6, p0, Lmb2;->f:Ljava/util/ArrayList;
+
+    .line 15
+    .line 16
+    return-void
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
+
+    .line 1
+    if-eq p0, p1, :cond_1
+
+    .line 2
+    .line 3
+    instance-of v0, p1, Lmb2;
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    check-cast p1, Lmb2;
+
+    .line 8
+    .line 9
+    iget-object v0, p0, Lmb2;->a:Ljava/lang/String;
+
+    .line 10
+    .line 11
+    iget-object v1, p1, Lmb2;->a:Ljava/lang/String;
+
+    .line 12
+    .line 13
+    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v0
+
+    .line 17
+    if-eqz v0, :cond_0
+
+    .line 18
+    .line 19
+    iget-object v0, p0, Lmb2;->b:Ljava/lang/String;
+
+    .line 20
+    .line 21
+    iget-object v1, p1, Lmb2;->b:Ljava/lang/String;
+
+    .line 22
+    .line 23
+    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 24
+    .line 25
+    .line 26
+    move-result v0
+
+    .line 27
+    if-eqz v0, :cond_0
+
+    .line 28
+    .line 29
+    iget-object v0, p0, Lmb2;->c:Ljava/lang/String;
+
+    .line 30
+    .line 31
+    iget-object v1, p1, Lmb2;->c:Ljava/lang/String;
+
+    .line 32
+    .line 33
+    invoke-static {v0, v1}, Lyq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 34
+    .line 35
+    .line 36
+    move-result v0
+
+    .line 37
+    if-eqz v0, :cond_0
+
+    .line 38
+    .line 39
+    iget-object v0, p0, Lmb2;->d:Ljava/lang/Long;
+
+    .line 40
+    .line 41
+    iget-object v1, p1, Lmb2;->d:Ljava/lang/Long;
+
+    .line 42
+    .line 43
+    invoke-static {v0, v1}, Lyq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 44
+    .line 45
+    .line 46
+    move-result v0
+
+    .line 47
+    if-eqz v0, :cond_0
+
+    .line 48
+    .line 49
+    iget-object v0, p0, Lmb2;->e:Ljava/lang/Long;
+
+    .line 50
+    .line 51
+    iget-object v1, p1, Lmb2;->e:Ljava/lang/Long;
+
+    .line 52
+    .line 53
+    invoke-static {v0, v1}, Lyq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 54
+    .line 55
+    .line 56
+    move-result v0
+
+    .line 57
+    if-eqz v0, :cond_0
+
+    .line 58
+    .line 59
+    iget-object p0, p0, Lmb2;->f:Ljava/util/ArrayList;
+
+    .line 60
+    .line 61
+    iget-object p1, p1, Lmb2;->f:Ljava/util/ArrayList;
+
+    .line 62
+    .line 63
+    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 64
+    .line 65
+    .line 66
+    move-result p0
+
+    .line 67
+    if-nez p0, :cond_1
+
+    .line 68
+    .line 69
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 70
+    return p0
+
+    .line 71
+    :cond_1
+    const/4 p0, 0x1
+
+    .line 72
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Lmb2;->a:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
 
     .line 4
     .line 5
@@ -44,366 +226,240 @@
     move-result v0
 
     .line 7
-    if-nez v0, :cond_0
+    const/16 v1, 0x1f
 
     .line 8
     .line 9
-    iget-object p0, p0, Lmb2;->d:Lv5;
+    mul-int/2addr v0, v1
 
     .line 10
-    .line 11
-    invoke-virtual {p0}, Lv5;->d()Z
+    iget-object v2, p0, Lmb2;->b:Ljava/lang/String;
 
+    .line 11
     .line 12
+    invoke-static {v0, v1, v2}, Luj0;->f(IILjava/lang/String;)I
+
     .line 13
     .line 14
-    move-result p0
-
     .line 15
-    if-nez p0, :cond_0
+    move-result v0
 
     .line 16
+    const/4 v2, 0x0
+
     .line 17
-    const/4 p0, 0x0
+    iget-object v3, p0, Lmb2;->c:Ljava/lang/String;
 
     .line 18
-    return p0
-
     .line 19
-    :cond_0
-    const/4 p0, 0x1
-
-    .line 20
-    return p0
-.end method
-
-.method public final b([I)Z
-    .locals 5
-
-    .line 1
-    iget-object v0, p0, Lmb2;->f:Lv5;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Lv5;->d()Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v1
-
-    .line 7
-    const/4 v2, 0x1
-
-    .line 8
-    const/4 v3, 0x0
-
-    .line 9
-    if-eqz v1, :cond_0
-
-    .line 10
-    .line 11
-    iget-object v1, v0, Lv5;->c:Ljava/lang/Object;
-
-    .line 12
-    .line 13
-    check-cast v1, Landroid/content/res/ColorStateList;
-
-    .line 14
-    .line 15
-    invoke-virtual {v1}, Landroid/content/res/ColorStateList;->getDefaultColor()I
-
-    .line 16
-    .line 17
-    .line 18
-    move-result v4
-
-    .line 19
-    invoke-virtual {v1, p1, v4}, Landroid/content/res/ColorStateList;->getColorForState([II)I
+    if-nez v3, :cond_0
 
     .line 20
     .line 21
+    move v3, v2
+
     .line 22
-    move-result v1
+    goto :goto_0
 
     .line 23
-    iget v4, v0, Lv5;->a:I
+    :cond_0
+    invoke-virtual {v3}, Ljava/lang/String;->hashCode()I
 
     .line 24
     .line 25
-    if-eq v1, v4, :cond_0
+    .line 26
+    move-result v3
+
+    .line 27
+    :goto_0
+    add-int/2addr v0, v3
+
+    .line 28
+    mul-int/2addr v0, v1
+
+    .line 29
+    iget-object v3, p0, Lmb2;->d:Ljava/lang/Long;
+
+    .line 30
+    .line 31
+    if-nez v3, :cond_1
+
+    .line 32
+    .line 33
+    move v3, v2
+
+    .line 34
+    goto :goto_1
+
+    .line 35
+    :cond_1
+    invoke-virtual {v3}, Ljava/lang/Object;->hashCode()I
+
+    .line 36
+    .line 37
+    .line 38
+    move-result v3
+
+    .line 39
+    :goto_1
+    add-int/2addr v0, v3
+
+    .line 40
+    mul-int/2addr v0, v1
+
+    .line 41
+    iget-object v3, p0, Lmb2;->e:Ljava/lang/Long;
+
+    .line 42
+    .line 43
+    if-eqz v3, :cond_2
+
+    .line 44
+    .line 45
+    invoke-virtual {v3}, Ljava/lang/Object;->hashCode()I
+
+    .line 46
+    .line 47
+    .line 48
+    move-result v2
+
+    .line 49
+    :cond_2
+    add-int/2addr v0, v2
+
+    .line 50
+    mul-int/2addr v0, v1
+
+    .line 51
+    iget-object p0, p0, Lmb2;->f:Ljava/util/ArrayList;
+
+    .line 52
+    .line 53
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+
+    .line 54
+    .line 55
+    .line 56
+    move-result p0
+
+    .line 57
+    add-int/2addr p0, v0
+
+    .line 58
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 5
+
+    .line 1
+    const-string v0, ", type="
+
+    .line 2
+    .line 3
+    const-string v1, ", default="
+
+    .line 4
+    .line 5
+    const-string v2, "UciOption(name="
+
+    .line 6
+    .line 7
+    iget-object v3, p0, Lmb2;->a:Ljava/lang/String;
+
+    .line 8
+    .line 9
+    iget-object v4, p0, Lmb2;->b:Ljava/lang/String;
+
+    .line 10
+    .line 11
+    invoke-static {v2, v3, v0, v4, v1}, Luj0;->ss(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v0
+
+    .line 15
+    iget-object v1, p0, Lmb2;->c:Ljava/lang/String;
+
+    .line 16
+    .line 17
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 18
+    .line 19
+    .line 20
+    const-string v1, ", min="
+
+    .line 21
+    .line 22
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 23
+    .line 24
+    .line 25
+    iget-object v1, p0, Lmb2;->d:Ljava/lang/Long;
 
     .line 26
     .line 27
-    iput v1, v0, Lv5;->a:I
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     .line 28
     .line 29
-    move v0, v2
-
     .line 30
-    goto :goto_0
+    const-string v1, ", max="
 
     .line 31
-    :cond_0
-    move v0, v3
-
     .line 32
-    :goto_0
-    iget-object p0, p0, Lmb2;->d:Lv5;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 33
     .line 34
-    invoke-virtual {p0}, Lv5;->d()Z
-
     .line 35
+    iget-object v1, p0, Lmb2;->e:Ljava/lang/Long;
+
     .line 36
     .line 37
-    move-result v1
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     .line 38
-    if-eqz v1, :cond_1
-
     .line 39
     .line 40
-    iget-object v1, p0, Lv5;->c:Ljava/lang/Object;
+    const-string v1, ", vars="
 
     .line 41
     .line 42
-    check-cast v1, Landroid/content/res/ColorStateList;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 43
     .line 44
-    invoke-virtual {v1}, Landroid/content/res/ColorStateList;->getDefaultColor()I
-
     .line 45
+    iget-object p0, p0, Lmb2;->f:Ljava/util/ArrayList;
+
     .line 46
     .line 47
-    move-result v4
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     .line 48
-    invoke-virtual {v1, p1, v4}, Landroid/content/res/ColorStateList;->getColorForState([II)I
-
     .line 49
     .line 50
-    .line 51
-    move-result p1
+    const-string p0, ")"
 
+    .line 51
     .line 52
-    iget v1, p0, Lv5;->a:I
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 53
     .line 54
-    if-eq p1, v1, :cond_1
-
     .line 55
-    .line 56
-    iput p1, p0, Lv5;->a:I
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
+    .line 56
     .line 57
     .line 58
-    goto :goto_1
+    move-result-object p0
 
     .line 59
-    :cond_1
-    move v2, v3
-
-    .line 60
-    :goto_1
-    or-int/2addr v0, v2
-
-    .line 61
-    return v0
-.end method
-
-.method public getFillAlpha()F
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lmb2;->h:F
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public getFillColor()I
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lmb2;->f:Lv5;
-
-    .line 2
-    .line 3
-    iget p0, p0, Lv5;->a:I
-
-    .line 4
-    .line 5
-    return p0
-.end method
-
-.method public getStrokeAlpha()F
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lmb2;->g:F
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public getStrokeColor()I
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lmb2;->d:Lv5;
-
-    .line 2
-    .line 3
-    iget p0, p0, Lv5;->a:I
-
-    .line 4
-    .line 5
-    return p0
-.end method
-
-.method public getStrokeWidth()F
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lmb2;->e:F
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public getTrimPathEnd()F
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lmb2;->jj:F
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public getTrimPathOffset()F
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lmb2;->kk:F
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public getTrimPathStart()F
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lmb2;->ii:F
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public setFillAlpha(F)V
-    .locals 0
-
-    .line 1
-    iput p1, p0, Lmb2;->h:F
-
-    .line 2
-    .line 3
-    return-void
-.end method
-
-.method public setFillColor(I)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lmb2;->f:Lv5;
-
-    .line 2
-    .line 3
-    iput p1, p0, Lv5;->a:I
-
-    .line 4
-    .line 5
-    return-void
-.end method
-
-.method public setStrokeAlpha(F)V
-    .locals 0
-
-    .line 1
-    iput p1, p0, Lmb2;->g:F
-
-    .line 2
-    .line 3
-    return-void
-.end method
-
-.method public setStrokeColor(I)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lmb2;->d:Lv5;
-
-    .line 2
-    .line 3
-    iput p1, p0, Lv5;->a:I
-
-    .line 4
-    .line 5
-    return-void
-.end method
-
-.method public setStrokeWidth(F)V
-    .locals 0
-
-    .line 1
-    iput p1, p0, Lmb2;->e:F
-
-    .line 2
-    .line 3
-    return-void
-.end method
-
-.method public setTrimPathEnd(F)V
-    .locals 0
-
-    .line 1
-    iput p1, p0, Lmb2;->jj:F
-
-    .line 2
-    .line 3
-    return-void
-.end method
-
-.method public setTrimPathOffset(F)V
-    .locals 0
-
-    .line 1
-    iput p1, p0, Lmb2;->kk:F
-
-    .line 2
-    .line 3
-    return-void
-.end method
-
-.method public setTrimPathStart(F)V
-    .locals 0
-
-    .line 1
-    iput p1, p0, Lmb2;->ii:F
-
-    .line 2
-    .line 3
-    return-void
+    return-object p0
 .end method

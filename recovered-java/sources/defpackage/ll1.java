@@ -1,20 +1,36 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ll1 {
-    public final r31 a;
-    public final int b;
-    public final yw1 c;
-    public final ng1 d;
+    public int a;
+    public int b;
+    public int c;
+    public int d;
+    public int e;
+    public int f;
+    public int g;
+    public int h;
+    public int ii;
+    public int jj;
+    public int kk;
+    public int ll;
 
-    public ll1(r31 r31Var, int i, yw1 yw1Var, ng1 ng1Var) {
-        r31Var.getClass();
-        yw1Var.getClass();
-        ng1Var.getClass();
-        this.a = r31Var;
-        this.b = i;
-        this.c = yw1Var;
-        this.d = ng1Var;
+    public final synchronized void a() {
+        this.a = 0;
+        this.b = 0;
+        this.c = 0;
+        this.d = 0;
+        this.e = 0;
+        this.f = 0;
+        this.g = 0;
+        this.h = 0;
+        this.ii = 0;
+        this.jj = 0;
+        this.kk = 0;
+        this.ll = 0;
+    }
+
+    public final synchronized void b() {
     }
 }

@@ -1,16 +1,16 @@
 .class public final Lx0;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
 .field public final a:Lq0;
 
-.field public final b:Lsh2;
+.field public final b:Ljk2;
 
 
 # direct methods
-.method public constructor <init>(Lq0;Lsh2;)V
+.method public constructor <init>(Lq0;Ljk2;)V
     .locals 0
 
     .line 1
@@ -23,7 +23,7 @@
 
     .line 5
     .line 6
-    iput-object p2, p0, Lx0;->b:Lsh2;
+    iput-object p2, p0, Lx0;->b:Ljk2;
 
     .line 7
     .line 8

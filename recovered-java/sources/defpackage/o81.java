@@ -1,27 +1,76 @@
 package defpackage;
 
-import java.util.concurrent.ExecutorService;
-import java.util.concurrent.Executors;
-import java.util.concurrent.atomic.AtomicInteger;
+import android.app.Notification;
+import android.os.Bundle;
+import java.util.ArrayList;
+import java.util.Collections;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class o81 {
-    public static final ExecutorService a = Executors.newSingleThreadExecutor(new i7((byte) 12));
-    public static final AtomicInteger b = new AtomicInteger();
-    public static final Object c = new Object();
+public final class o81 extends e91 {
+    public final /* synthetic */ byte e;
+    public Object f;
 
-    public static void a() {
-        synchronized (c) {
-            long jCurrentTimeMillis = System.currentTimeMillis() + 2000;
-            while (b.get() > 0) {
-                long jCurrentTimeMillis2 = jCurrentTimeMillis - System.currentTimeMillis();
-                if (jCurrentTimeMillis2 <= 0) {
-                    break;
-                } else {
-                    c.wait(jCurrentTimeMillis2);
+    public o81(byte b) {
+        this.e = b;
+        switch (b) {
+            case 1:
+                this.f = new ArrayList();
+                break;
+        }
+    }
+
+    @Override // defpackage.e91
+    public final void b(a42 a42Var) {
+        switch (this.e) {
+            case 0:
+                Notification.BigTextStyle bigTextStyleBigText = new Notification.BigTextStyle((Notification.Builder) a42Var.d).setBigContentTitle((CharSequence) this.c).bigText((CharSequence) this.f);
+                if (this.a) {
+                    bigTextStyleBigText.setSummaryText((CharSequence) this.d);
                 }
-            }
+                break;
+            default:
+                Notification.InboxStyle bigContentTitle = new Notification.InboxStyle((Notification.Builder) a42Var.d).setBigContentTitle((CharSequence) this.c);
+                if (this.a) {
+                    bigContentTitle.setSummaryText((CharSequence) this.d);
+                }
+                ArrayList arrayList = (ArrayList) this.f;
+                int size = arrayList.size();
+                int i = 0;
+                while (i < size) {
+                    Object obj = arrayList.get(i);
+                    i++;
+                    bigContentTitle.addLine((CharSequence) obj);
+                }
+                break;
+        }
+    }
+
+    @Override // defpackage.e91
+    public final String e() {
+        switch (this.e) {
+            case 0:
+                return "androidx.core.app.NotificationCompat$BigTextStyle";
+            default:
+                return "androidx.core.app.NotificationCompat$InboxStyle";
+        }
+    }
+
+    @Override // defpackage.e91
+    public final void f(Bundle bundle) {
+        switch (this.e) {
+            case 0:
+                super.f(bundle);
+                this.f = bundle.getCharSequence("android.bigText");
+                break;
+            default:
+                super.f(bundle);
+                ArrayList arrayList = (ArrayList) this.f;
+                arrayList.clear();
+                if (bundle.containsKey("android.textLines")) {
+                    Collections.addAll(arrayList, bundle.getCharSequenceArray("android.textLines"));
+                }
+                break;
         }
     }
 }

@@ -1,388 +1,158 @@
-.class public final Lqn1;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final synthetic Lqn1;
+.super Ldl0;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Lrk0;
 
 
-# instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Lsn1;
+# static fields
+.field public static final jj:Lqn1;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lsn1;B)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    iput-byte p2, p0, Lqn1;->a:B
+    new-instance v0, Lqn1;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lqn1;->b:Lsn1;
+    const-string v4, "read$thaiNavy(I)Z"
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v5, 0x0
 
     .line 6
+    const/4 v1, 0x1
+
     .line 7
+    const-class v2, Lxq0;
+
     .line 8
+    .line 9
+    const-string v3, "thaiNavy"
+
+    .line 10
+    .line 11
+    invoke-direct/range {v0 .. v5}, Ldl0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    .line 12
+    .line 13
+    .line 14
+    sput-object v0, Lqn1;->jj:Lqn1;
+
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Landroid/view/View;)I
-    .locals 1
+.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 3
 
     .line 1
-    iget-byte p0, p0, Lqn1;->a:B
+    check-cast p1, Ljava/lang/Number;
 
     .line 2
     .line 3
-    packed-switch p0, :pswitch_data_0
+    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
 
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    move-result p0
 
     .line 7
+    shr-int/lit8 p1, p0, 0x10
+
     .line 8
     .line 9
-    move-result-object p0
+    and-int/lit16 p1, p1, 0xff
 
     .line 10
-    check-cast p0, Ltn1;
-
     .line 11
-    .line 12
-    invoke-virtual {p1}, Landroid/view/View;->getBottom()I
+    shr-int/lit8 v0, p0, 0x8
 
+    .line 12
     .line 13
+    and-int/lit16 v0, v0, 0xff
+
     .line 14
     .line 15
-    move-result v0
+    and-int/lit16 p0, p0, 0xff
 
     .line 16
-    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
     .line 17
+    const/16 v1, 0x2d
+
     .line 18
     .line 19
-    move-result-object p1
+    if-gt v1, p0, :cond_0
 
     .line 20
-    check-cast p1, Ltn1;
-
     .line 21
+    const/16 v1, 0x65
+
     .line 22
-    iget-object p1, p1, Ltn1;->b:Landroid/graphics/Rect;
-
     .line 23
+    if-ge p0, v1, :cond_0
+
     .line 24
-    iget p1, p1, Landroid/graphics/Rect;->bottom:I
-
     .line 25
-    .line 26
-    add-int/2addr v0, p1
+    const/16 v1, 0x14
 
+    .line 26
     .line 27
-    iget p0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
+    if-gt v1, p1, :cond_0
 
     .line 28
     .line 29
-    :goto_0
-    add-int/2addr v0, p0
+    const/16 v2, 0x42
 
     .line 30
-    return v0
-
     .line 31
-    :pswitch_0
-    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    if-ge p1, v2, :cond_0
 
     .line 32
     .line 33
-    .line 34
-    move-result-object p0
+    if-gt v1, v0, :cond_0
 
+    .line 34
     .line 35
-    check-cast p0, Ltn1;
+    if-ge v0, v2, :cond_0
 
     .line 36
     .line 37
-    invoke-virtual {p1}, Landroid/view/View;->getRight()I
+    add-int/lit8 v0, v0, 0x12
 
     .line 38
     .line 39
-    .line 40
-    move-result v0
+    if-le p0, v0, :cond_0
 
+    .line 40
     .line 41
-    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    const/4 p0, 0x1
 
     .line 42
+    goto :goto_0
+
     .line 43
+    :cond_0
+    const/4 p0, 0x0
+
     .line 44
-    move-result-object p1
+    :goto_0
+    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     .line 45
-    check-cast p1, Ltn1;
-
     .line 46
     .line 47
-    iget-object p1, p1, Ltn1;->b:Landroid/graphics/Rect;
-
-    .line 48
-    .line 49
-    iget p1, p1, Landroid/graphics/Rect;->right:I
-
-    .line 50
-    .line 51
-    add-int/2addr v0, p1
-
-    .line 52
-    iget p0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
-
-    .line 53
-    .line 54
-    goto :goto_0
-
-    .line 55
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final b(Landroid/view/View;)I
-    .locals 1
-
-    .line 1
-    iget-byte p0, p0, Lqn1;->a:B
-
-    .line 2
-    .line 3
-    packed-switch p0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    .line 7
-    .line 8
-    .line 9
     move-result-object p0
 
-    .line 10
-    check-cast p0, Ltn1;
-
-    .line 11
-    .line 12
-    invoke-virtual {p1}, Landroid/view/View;->getTop()I
-
-    .line 13
-    .line 14
-    .line 15
-    move-result v0
-
-    .line 16
-    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object p1
-
-    .line 20
-    check-cast p1, Ltn1;
-
-    .line 21
-    .line 22
-    iget-object p1, p1, Ltn1;->b:Landroid/graphics/Rect;
-
-    .line 23
-    .line 24
-    iget p1, p1, Landroid/graphics/Rect;->top:I
-
-    .line 25
-    .line 26
-    sub-int/2addr v0, p1
-
-    .line 27
-    iget p0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
-
-    .line 28
-    .line 29
-    :goto_0
-    sub-int/2addr v0, p0
-
-    .line 30
-    return v0
-
-    .line 31
-    :pswitch_0
-    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    .line 32
-    .line 33
-    .line 34
-    move-result-object p0
-
-    .line 35
-    check-cast p0, Ltn1;
-
-    .line 36
-    .line 37
-    invoke-virtual {p1}, Landroid/view/View;->getLeft()I
-
-    .line 38
-    .line 39
-    .line 40
-    move-result v0
-
-    .line 41
-    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    .line 42
-    .line 43
-    .line 44
-    move-result-object p1
-
-    .line 45
-    check-cast p1, Ltn1;
-
-    .line 46
-    .line 47
-    iget-object p1, p1, Ltn1;->b:Landroid/graphics/Rect;
-
     .line 48
-    .line 49
-    iget p1, p1, Landroid/graphics/Rect;->left:I
-
-    .line 50
-    .line 51
-    sub-int/2addr v0, p1
-
-    .line 52
-    iget p0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
-
-    .line 53
-    .line 54
-    goto :goto_0
-
-    .line 55
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final c()I
-    .locals 1
-
-    .line 1
-    iget-byte v0, p0, Lqn1;->a:B
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lqn1;->b:Lsn1;
-
-    .line 4
-    .line 5
-    packed-switch v0, :pswitch_data_0
-
-    .line 6
-    .line 7
-    .line 8
-    iget v0, p0, Lsn1;->nn:I
-
-    .line 9
-    .line 10
-    invoke-virtual {p0}, Lsn1;->a2()I
-
-    .line 11
-    .line 12
-    .line 13
-    move-result p0
-
-    .line 14
-    :goto_0
-    sub-int/2addr v0, p0
-
-    .line 15
-    return v0
-
-    .line 16
-    :pswitch_0
-    iget v0, p0, Lsn1;->mm:I
-
-    .line 17
-    .line 18
-    invoke-virtual {p0}, Lsn1;->b0()I
-
-    .line 19
-    .line 20
-    .line 21
-    move-result p0
-
-    .line 22
-    goto :goto_0
-
-    .line 23
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final d()I
-    .locals 1
-
-    .line 1
-    iget-byte v0, p0, Lqn1;->a:B
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lqn1;->b:Lsn1;
-
-    .line 4
-    .line 5
-    packed-switch v0, :pswitch_data_0
-
-    .line 6
-    .line 7
-    .line 8
-    invoke-virtual {p0}, Lsn1;->b1()I
-
-    .line 9
-    .line 10
-    .line 11
-    move-result p0
-
-    .line 12
-    return p0
-
-    .line 13
-    :pswitch_0
-    invoke-virtual {p0}, Lsn1;->a3()I
-
-    .line 14
-    .line 15
-    .line 16
-    move-result p0
-
-    .line 17
-    return p0
-
-    .line 18
-    nop
-
-    .line 19
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-object p0
 .end method

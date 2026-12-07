@@ -1,45 +1,22 @@
 .class public final Ldi1;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Landroid/text/TextWatcher;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final synthetic c:Ljk0;
+.field public final a:I
 
-.field public final synthetic d:Lio1;
+.field public final b:Lci1;
 
-.field public final synthetic e:Lmo1;
+.field public final c:I
 
-.field public final synthetic f:Landroid/widget/Spinner;
+.field public final d:I
 
-.field public final synthetic g:Ljava/util/ArrayList;
-
-.field public final synthetic h:Lmo1;
-
-.field public final synthetic ii:Lxb1;
-
-.field public final synthetic jj:Lmo1;
-
-.field public final synthetic kk:Landroid/widget/Spinner;
-
-.field public final synthetic ll:Landroid/widget/EditText;
-
-.field public final synthetic mm:Landroid/widget/EditText;
-
-.field public final synthetic nn:Landroid/widget/EditText;
-
-.field public final synthetic oo:Landroid/widget/TextView;
-
-.field public final synthetic pp:I
-
-.field public final synthetic qq:Lmo1;
+.field public final e:Z
 
 
 # direct methods
-.method public constructor <init>(Ljk0;Lio1;Lmo1;Landroid/widget/Spinner;Ljava/util/ArrayList;Lmo1;Lxb1;Lmo1;Landroid/widget/Spinner;Landroid/widget/EditText;Landroid/widget/EditText;Landroid/widget/EditText;Landroid/widget/TextView;ILmo1;)V
+.method public constructor <init>(ILci1;IIZ)V
     .locals 0
 
     .line 1
@@ -48,251 +25,297 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Ldi1;->c:Ljk0;
+    iput p1, p0, Ldi1;->a:I
 
     .line 5
     .line 6
-    iput-object p2, p0, Ldi1;->d:Lio1;
+    iput-object p2, p0, Ldi1;->b:Lci1;
 
     .line 7
     .line 8
-    iput-object p3, p0, Ldi1;->e:Lmo1;
+    iput p3, p0, Ldi1;->c:I
 
     .line 9
     .line 10
-    iput-object p4, p0, Ldi1;->f:Landroid/widget/Spinner;
+    iput p4, p0, Ldi1;->d:I
 
     .line 11
     .line 12
-    iput-object p5, p0, Ldi1;->g:Ljava/util/ArrayList;
+    iput-boolean p5, p0, Ldi1;->e:Z
 
     .line 13
     .line 14
-    iput-object p6, p0, Ldi1;->h:Lmo1;
-
-    .line 15
-    .line 16
-    iput-object p7, p0, Ldi1;->ii:Lxb1;
-
-    .line 17
-    .line 18
-    iput-object p8, p0, Ldi1;->jj:Lmo1;
-
-    .line 19
-    .line 20
-    iput-object p9, p0, Ldi1;->kk:Landroid/widget/Spinner;
-
-    .line 21
-    .line 22
-    iput-object p10, p0, Ldi1;->ll:Landroid/widget/EditText;
-
-    .line 23
-    .line 24
-    iput-object p11, p0, Ldi1;->mm:Landroid/widget/EditText;
-
-    .line 25
-    .line 26
-    iput-object p12, p0, Ldi1;->nn:Landroid/widget/EditText;
-
-    .line 27
-    .line 28
-    iput-object p13, p0, Ldi1;->oo:Landroid/widget/TextView;
-
-    .line 29
-    .line 30
-    iput p14, p0, Ldi1;->pp:I
-
-    .line 31
-    .line 32
-    iput-object p15, p0, Ldi1;->qq:Lmo1;
-
-    .line 33
-    .line 34
     return-void
 .end method
 
 
 # virtual methods
-.method public final afterTextChanged(Landroid/text/Editable;)V
-    .locals 14
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
 
     .line 1
-    invoke-static {p1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+    if-eq p0, p1, :cond_1
 
     .line 2
     .line 3
-    .line 4
-    move-result-object p1
+    instance-of v0, p1, Ldi1;
 
+    .line 4
     .line 5
-    invoke-static {p1}, Lty1;->up(Ljava/lang/String;)Ljava/lang/Integer;
+    if-eqz v0, :cond_0
 
     .line 6
     .line 7
-    .line 8
-    move-result-object p1
+    check-cast p1, Ldi1;
 
+    .line 8
     .line 9
-    if-eqz p1, :cond_0
+    iget v0, p0, Ldi1;->a:I
 
     .line 10
     .line 11
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+    iget v1, p1, Ldi1;->a:I
 
     .line 12
     .line 13
-    .line 14
-    move-result p1
+    if-ne v0, v1, :cond_0
 
+    .line 14
     .line 15
-    goto :goto_0
+    iget-object v0, p0, Ldi1;->b:Lci1;
 
     .line 16
-    :cond_0
-    const/4 p1, -0x1
-
     .line 17
-    :goto_0
-    iget-object v0, p0, Ldi1;->d:Lio1;
+    iget-object v1, p1, Ldi1;->b:Lci1;
 
     .line 18
     .line 19
-    iget-boolean v1, v0, Lio1;->c:Z
+    if-ne v0, v1, :cond_0
 
     .line 20
     .line 21
-    if-nez v1, :cond_1
+    iget v0, p0, Ldi1;->c:I
 
     .line 22
     .line 23
-    iget-object v2, p0, Ldi1;->e:Lmo1;
+    iget v1, p1, Ldi1;->c:I
 
     .line 24
     .line 25
-    iget-object v1, v2, Lmo1;->c:Ljava/lang/Object;
+    if-ne v0, v1, :cond_0
 
     .line 26
     .line 27
-    check-cast v1, Ldw;
+    iget v0, p0, Ldi1;->d:I
 
     .line 28
     .line 29
-    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget v1, p1, Ldi1;->d:I
 
     .line 30
     .line 31
+    if-ne v0, v1, :cond_0
+
     .line 32
-    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    .line 33
+    iget-boolean p0, p0, Ldi1;->e:Z
+
+    .line 34
+    .line 35
+    iget-boolean p1, p1, Ldi1;->e:Z
+
+    .line 36
+    .line 37
+    if-eq p0, p1, :cond_1
+
+    .line 38
+    .line 39
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 40
+    return p0
+
+    .line 41
+    :cond_1
+    const/4 p0, 0x1
+
+    .line 42
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 3
+
+    .line 1
+    iget v0, p0, Ldi1;->a:I
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Ljava/lang/Integer;->hashCode(I)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    const/16 v1, 0x1f
+
+    .line 8
+    .line 9
+    mul-int/2addr v0, v1
+
+    .line 10
+    iget-object v2, p0, Ldi1;->b:Lci1;
+
+    .line 11
+    .line 12
+    invoke-virtual {v2}, Ljava/lang/Object;->hashCode()I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v2
+
+    .line 16
+    add-int/2addr v2, v0
+
+    .line 17
+    mul-int/2addr v2, v1
+
+    .line 18
+    iget v0, p0, Ldi1;->c:I
+
+    .line 19
+    .line 20
+    invoke-static {v0, v2, v1}, Luj0;->d(III)I
+
+    .line 21
+    .line 22
+    .line 23
+    move-result v0
+
+    .line 24
+    iget v2, p0, Ldi1;->d:I
+
+    .line 25
+    .line 26
+    invoke-static {v2, v0, v1}, Luj0;->d(III)I
+
+    .line 27
+    .line 28
+    .line 29
+    move-result v0
+
+    .line 30
+    iget-boolean p0, p0, Ldi1;->e:Z
+
+    .line 31
+    .line 32
+    invoke-static {p0}, Ljava/lang/Boolean;->hashCode(Z)I
 
     .line 33
     .line 34
     .line 35
-    move-result-object p1
+    move-result p0
 
     .line 36
-    iget-object v3, p0, Ldi1;->c:Ljk0;
+    add-int/2addr p0, v0
+
+    .line 37
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 5
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "PinMark(square="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget v1, p0, Ldi1;->a:I
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 11
+    .line 12
+    .line 13
+    const-string v1, ", kind="
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    iget-object v1, p0, Ldi1;->b:Lci1;
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 21
+    .line 22
+    .line 23
+    const-string v1, ", pinner="
+
+    .line 24
+    .line 25
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    .line 28
+    const-string v1, ", anchor="
+
+    .line 29
+    .line 30
+    const-string v2, ", own="
+
+    .line 31
+    .line 32
+    iget v3, p0, Ldi1;->c:I
+
+    .line 33
+    .line 34
+    iget v4, p0, Ldi1;->d:I
+
+    .line 35
+    .line 36
+    invoke-static {v0, v3, v1, v4, v2}, Lfy1;->uu(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
 
     .line 37
     .line 38
-    invoke-interface {v3, v1, p1}, Ljk0;->g(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
     .line 39
+    const-string v1, ")"
+
     .line 40
     .line 41
-    move-result-object p1
+    iget-boolean p0, p0, Ldi1;->e:Z
 
     .line 42
-    check-cast p1, Ldw;
-
     .line 43
-    .line 44
-    iget-object v1, v2, Lmo1;->c:Ljava/lang/Object;
+    invoke-static {v0, p0, v1}, Lfy1;->qq(Ljava/lang/StringBuilder;ZLjava/lang/String;)Ljava/lang/String;
 
+    .line 44
     .line 45
     .line 46
-    invoke-static {p1, v1}, Ljq0;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    move-result-object p0
 
     .line 47
-    .line 48
-    .line 49
-    move-result v1
-
-    .line 50
-    if-nez v1, :cond_1
-
-    .line 51
-    .line 52
-    iput-object p1, v2, Lmo1;->c:Ljava/lang/Object;
-
-    .line 53
-    .line 54
-    iget-object v1, p0, Ldi1;->f:Landroid/widget/Spinner;
-
-    .line 55
-    .line 56
-    iget-object v3, p0, Ldi1;->g:Ljava/util/ArrayList;
-
-    .line 57
-    .line 58
-    iget-object v4, p0, Ldi1;->h:Lmo1;
-
-    .line 59
-    .line 60
-    iget-object v5, p0, Ldi1;->ii:Lxb1;
-
-    .line 61
-    .line 62
-    iget-object v6, p0, Ldi1;->jj:Lmo1;
-
-    .line 63
-    .line 64
-    iget-object v7, p0, Ldi1;->kk:Landroid/widget/Spinner;
-
-    .line 65
-    .line 66
-    iget-object v8, p0, Ldi1;->ll:Landroid/widget/EditText;
-
-    .line 67
-    .line 68
-    iget-object v9, p0, Ldi1;->mm:Landroid/widget/EditText;
-
-    .line 69
-    .line 70
-    iget-object v10, p0, Ldi1;->nn:Landroid/widget/EditText;
-
-    .line 71
-    .line 72
-    iget-object v11, p0, Ldi1;->oo:Landroid/widget/TextView;
-
-    .line 73
-    .line 74
-    iget v12, p0, Ldi1;->pp:I
-
-    .line 75
-    .line 76
-    iget-object v13, p0, Ldi1;->qq:Lmo1;
-
-    .line 77
-    .line 78
-    invoke-static/range {v0 .. v13}, Lhl2;->c3(Lio1;Landroid/widget/Spinner;Lmo1;Ljava/util/List;Lmo1;Landroid/content/Context;Lmo1;Landroid/widget/Spinner;Landroid/widget/EditText;Landroid/widget/EditText;Landroid/widget/EditText;Landroid/widget/TextView;ILmo1;)V
-
-    .line 79
-    .line 80
-    .line 81
-    :cond_1
-    return-void
-.end method
-
-.method public final beforeTextChanged(Ljava/lang/CharSequence;III)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public final onTextChanged(Ljava/lang/CharSequence;III)V
-    .locals 0
-
-    .line 1
-    return-void
+    return-object p0
 .end method

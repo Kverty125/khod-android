@@ -1,96 +1,56 @@
 .class public final Lzq1;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Ljava/lang/Thread;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public a:I
-
-.field public b:I
-
-.field public c:I
-
-.field public d:I
-
-.field public e:I
-
-.field public f:I
-
-.field public g:Z
-
-.field public h:Z
+.field public final c:B
 
 
-# virtual methods
-.method public final a(II)V
-    .locals 2
+# direct methods
+.method public constructor <init>(Ljava/lang/Runnable;)V
+    .locals 1
 
     .line 1
-    iput p1, p0, Lzq1;->c:I
+    const-string v0, "fonts-androidx"
 
     .line 2
     .line 3
-    iput p2, p0, Lzq1;->d:I
+    invoke-direct {p0, p1, v0}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
 
     .line 4
     .line 5
-    const/4 v0, 0x1
-
     .line 6
-    iput-boolean v0, p0, Lzq1;->h:Z
+    const/16 p1, 0xa
 
     .line 7
     .line 8
-    iget-boolean v0, p0, Lzq1;->g:Z
+    iput-byte p1, p0, Lzq1;->c:B
 
     .line 9
     .line 10
-    const/high16 v1, -0x80000000
-
-    .line 11
-    .line 12
-    if-eqz v0, :cond_1
-
-    .line 13
-    .line 14
-    if-eq p2, v1, :cond_0
-
-    .line 15
-    .line 16
-    iput p2, p0, Lzq1;->a:I
-
-    .line 17
-    .line 18
-    :cond_0
-    if-eq p1, v1, :cond_3
-
-    .line 19
-    .line 20
-    iput p1, p0, Lzq1;->b:I
-
-    .line 21
-    .line 22
     return-void
+.end method
 
-    .line 23
-    :cond_1
-    if-eq p1, v1, :cond_2
 
-    .line 24
-    .line 25
-    iput p1, p0, Lzq1;->a:I
+# virtual methods
+.method public final run()V
+    .locals 1
 
-    .line 26
-    .line 27
-    :cond_2
-    if-eq p2, v1, :cond_3
+    .line 1
+    iget-byte v0, p0, Lzq1;->c:B
 
-    .line 28
-    .line 29
-    iput p2, p0, Lzq1;->b:I
+    .line 2
+    .line 3
+    invoke-static {v0}, Landroid/os/Process;->setThreadPriority(I)V
 
-    .line 30
-    .line 31
-    :cond_3
+    .line 4
+    .line 5
+    .line 6
+    invoke-super {p0}, Ljava/lang/Thread;->run()V
+
+    .line 7
+    .line 8
+    .line 9
     return-void
 .end method

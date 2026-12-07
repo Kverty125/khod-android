@@ -1,35 +1,64 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.Arrays;
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class i80 {
-    public static final i80 c;
-    public static final i80 d;
-    public static final i80 e;
-    public static final i80 f;
-    public static final /* synthetic */ i80[] g;
+    public final int[] a;
+    public final int[] b;
+    public final byte c;
+    public String d;
 
-    static {
-        i80 i80Var = new i80("CENTRE", 0);
-        c = i80Var;
-        i80 i80Var2 = new i80("TRADE", 1);
-        d = i80Var2;
-        i80 i80Var3 = new i80("BACK_ROW", 2);
-        e = i80Var3;
-        i80 i80Var4 = new i80("BAIT", 3);
-        f = i80Var4;
-        i80[] i80VarArr = {i80Var, i80Var2, i80Var3, i80Var4};
-        g = i80VarArr;
-        oy.ll(i80VarArr);
+    /* JADX WARN: Multi-variable type inference failed */
+    public i80(int[] iArr, int[] iArr2, int i) {
+        this.a = iArr;
+        this.b = iArr2;
+        this.c = i;
     }
 
-    public static i80 valueOf(String str) {
-        return (i80) Enum.valueOf(i80.class, str);
+    public final String a() {
+        String str = this.d;
+        if (str != null) {
+            return str;
+        }
+        int i = this.a[0];
+        int iB = b();
+        int[] iArr = this.b;
+        Integer[] numArr = new Integer[iArr.length];
+        int length = iArr.length;
+        for (int i2 = 0; i2 < length; i2++) {
+            numArr[i2] = Integer.valueOf(iArr[i2]);
+        }
+        Integer[] numArr2 = numArr;
+        if (numArr2.length > 1) {
+            Arrays.sort(numArr2);
+        }
+        List listAsList = Arrays.asList(numArr);
+        listAsList.getClass();
+        String str2 = i + "-" + iB + ":" + ty.as(listAsList, ",", null, null, null, 62);
+        this.d = str2;
+        return str2;
     }
 
-    public static i80[] values() {
-        return (i80[]) g.clone();
+    public final int b() {
+        int[] iArr = this.a;
+        return iArr[iArr.length - 1];
+    }
+
+    public final boolean c() {
+        return !(this.b.length == 0);
+    }
+
+    public final String d(boolean z) {
+        if (z) {
+            return y8.we(this.a, c() ? "x" : "-", new h80(this, (byte) 1), 30);
+        }
+        return toString();
+    }
+
+    public final String toString() {
+        return y8.we(this.a, c() ? "x" : "-", new h80(this, (byte) 0), 30);
     }
 }

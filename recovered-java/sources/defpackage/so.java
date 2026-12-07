@@ -11,15 +11,15 @@ import com.google.android.material.sidesheet.SideSheetBehavior;
 import java.lang.ref.WeakReference;
 import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class so extends AnimatorListenerAdapter {
     public final /* synthetic */ byte a;
     public final /* synthetic */ Object b;
 
-    public so(fd2 fd2Var, View view) {
+    public so(af2 af2Var, View view) {
         this.a = (byte) 9;
-        this.b = fd2Var;
+        this.b = af2Var;
     }
 
     @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
@@ -39,7 +39,7 @@ public final class so extends AnimatorListenerAdapter {
                 focusRingDrawable.invalidateSelf();
                 break;
             case 9:
-                ((fd2) obj).b();
+                ((af2) obj).b();
                 break;
             default:
                 super.onAnimationCancel(animator);
@@ -62,7 +62,7 @@ public final class so extends AnimatorListenerAdapter {
                 ArrayList arrayList = new ArrayList(s3Var.g);
                 int size = arrayList.size();
                 for (int i = 0; i < size; i++) {
-                    ColorStateList colorStateList = ((l11) arrayList.get(i)).b.qq;
+                    ColorStateList colorStateList = ((d21) arrayList.get(i)).b.qq;
                     if (colorStateList != null) {
                         s3Var.setTintList(colorStateList);
                     }
@@ -82,24 +82,24 @@ public final class so extends AnimatorListenerAdapter {
                 super.onAnimationEnd(animator);
                 break;
             case 4:
-                c11 c11Var = (c11) obj;
-                c11Var.b.setTranslationY(0.0f);
-                c11Var.b(0.0f);
+                u11 u11Var = (u11) obj;
+                u11Var.b.setTranslationY(0.0f);
+                u11Var.b(0.0f);
                 break;
             case 5:
                 animator.getClass();
-                h51 h51Var = (h51) obj;
-                if (h51Var.i3 == animator) {
-                    h51Var.i1 = null;
-                    h51Var.i3 = null;
-                    h51Var.invalidate();
+                z51 z51Var = (z51) obj;
+                if (z51Var.i3 == animator) {
+                    z51Var.i1 = null;
+                    z51Var.i3 = null;
+                    z51Var.invalidate();
                 }
                 break;
             case 6:
                 animator.getClass();
-                hf1 hf1Var = (hf1) obj;
-                hf1Var.of = za0.c;
-                hf1Var.invalidate();
+                sg1 sg1Var = (sg1) obj;
+                sg1Var.j = ib0.c;
+                sg1Var.invalidate();
                 break;
             case 7:
                 SideSheetBehavior sideSheetBehavior = (SideSheetBehavior) obj;
@@ -112,10 +112,10 @@ public final class so extends AnimatorListenerAdapter {
                 break;
             case 8:
                 animator.getClass();
-                ((j12) obj).c.a();
+                ((h32) obj).c.a();
                 break;
             case 9:
-                ((fd2) obj).a();
+                ((af2) obj).a();
                 break;
         }
     }
@@ -130,15 +130,15 @@ public final class so extends AnimatorListenerAdapter {
                 ArrayList arrayList = new ArrayList(s3Var.g);
                 int size = arrayList.size();
                 for (int i = 0; i < size; i++) {
-                    n11 n11Var = ((l11) arrayList.get(i)).b;
-                    ColorStateList colorStateList = n11Var.qq;
+                    f21 f21Var = ((d21) arrayList.get(i)).b;
+                    ColorStateList colorStateList = f21Var.qq;
                     if (colorStateList != null) {
-                        s3Var.setTint(colorStateList.getColorForState(n11Var.uu, colorStateList.getDefaultColor()));
+                        s3Var.setTint(colorStateList.getColorForState(f21Var.uu, colorStateList.getDefaultColor()));
                     }
                 }
                 break;
             case 9:
-                ((fd2) obj).c();
+                ((af2) obj).c();
                 break;
             default:
                 super.onAnimationStart(animator);

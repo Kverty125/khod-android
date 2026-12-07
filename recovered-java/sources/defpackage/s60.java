@@ -1,31 +1,22 @@
 package defpackage;
 
-import android.view.DisplayCutout;
+import android.content.Context;
+import android.view.VelocityTracker;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class s60 {
-    public final DisplayCutout a;
+    public final Context a;
+    public final y61 b;
+    public VelocityTracker c;
+    public float d;
+    public int e = -1;
+    public int f = -1;
+    public int g = -1;
+    public final int[] h = {Integer.MAX_VALUE, 0};
 
-    public s60(DisplayCutout displayCutout) {
-        this.a = displayCutout;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (obj == null || s60.class != obj.getClass()) {
-            return false;
-        }
-        return this.a.equals(((s60) obj).a);
-    }
-
-    public final int hashCode() {
-        return this.a.hashCode();
-    }
-
-    public final String toString() {
-        return "DisplayCutoutCompat{" + this.a + "}";
+    public s60(Context context, y61 y61Var) {
+        this.a = context;
+        this.b = y61Var;
     }
 }

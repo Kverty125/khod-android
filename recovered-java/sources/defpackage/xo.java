@@ -1,229 +1,291 @@
 package defpackage;
 
-import android.app.AlertDialog;
-import android.speech.tts.TextToSpeech;
-import android.view.View;
-import android.widget.FrameLayout;
-import android.widget.LinearLayout;
-import android.widget.TextView;
 import com.aero.khod.R;
 import com.chess.assistant.CaptureService;
-import com.chess.assistant.MainActivity;
-import com.chess.assistant.play.LibraryActivity;
-import com.google.android.material.button.MaterialButton;
 import java.util.ArrayList;
-import java.util.Arrays;
+import java.util.Iterator;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
-import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class xo implements View.OnClickListener {
+public final /* synthetic */ class xo implements vk0 {
     public final /* synthetic */ byte c;
-    public final /* synthetic */ Object d;
-    public final /* synthetic */ Object e;
-    public final /* synthetic */ Object f;
+    public final /* synthetic */ CaptureService d;
 
-    public /* synthetic */ xo(cz0 cz0Var, MainActivity mainActivity, String str, zu0 zu0Var) {
-        this.c = (byte) 5;
-        this.e = mainActivity;
-        this.f = str;
-        this.d = zu0Var;
+    public /* synthetic */ xo(CaptureService captureService, byte b) {
+        this.c = b;
+        this.d = captureService;
     }
 
-    /* JADX WARN: Code duplicated, block: B:81:0x01ce  */
-    @Override // android.view.View.OnClickListener
-    public final void onClick(View view) throws Throwable {
-        String string;
-        String str;
-        TextToSpeech textToSpeech;
-        int i = 0;
+    /* JADX WARN: Code duplicated, block: B:103:0x0228  */
+    /* JADX WARN: Code duplicated, block: B:110:0x0232  */
+    /* JADX WARN: Code duplicated, block: B:112:0x021e A[EXC_TOP_SPLITTER, SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:86:0x01ea  */
+    /* JADX WARN: Code duplicated, block: B:88:0x01f6  */
+    /* JADX WARN: Code duplicated, block: B:95:0x0217  */
+    /* JADX WARN: Code duplicated, block: B:97:0x021b  */
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Type inference failed for: r0v29, types: [sg1] */
+    /* JADX WARN: Type inference failed for: r0v32, types: [ib0] */
+    /* JADX WARN: Type inference failed for: r0v33, types: [java.util.List] */
+    /* JADX WARN: Type inference failed for: r0v35, types: [java.util.ArrayList] */
+    /* JADX WARN: Type inference failed for: r3v3, types: [sg1] */
+    /* JADX WARN: Type inference failed for: r8v10, types: [ib0] */
+    /* JADX WARN: Type inference failed for: r8v11, types: [java.util.List] */
+    /* JADX WARN: Type inference failed for: r8v14, types: [java.util.ArrayList] */
+    /* JADX WARN: Type inference fix 'apply assigned field type' failed
+    java.lang.UnsupportedOperationException: ArgType.getObject(), call class: class jadx.core.dex.instructions.args.ArgType$UnknownArg
+        at jadx.core.dex.instructions.args.ArgType.getObject(ArgType.java:596)
+        at jadx.core.dex.attributes.nodes.ClassTypeVarsAttr.getTypeVarsMapFor(ClassTypeVarsAttr.java:35)
+        at jadx.core.dex.nodes.utils.TypeUtils.replaceClassGenerics(TypeUtils.java:177)
+        at jadx.core.dex.visitors.typeinference.FixTypesVisitor.insertExplicitUseCast(FixTypesVisitor.java:397)
+        at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryFieldTypeWithNewCasts(FixTypesVisitor.java:359)
+        at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
+        at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
+     */
+    @Override // defpackage.vk0
+    public final Object g(Object obj, Object obj2) {
+        Object or1Var;
+        gw0 gw0Var;
+        ll0 ll0Var;
+        boolean z;
+        Object next;
+        l41 l41Var;
+        py1 py1Var;
+        py1 py1Var2;
+        yh1 yh1Var;
+        yh1 yh1Var2;
+        String lowerCase;
+        ?? arrayList;
+        int i;
+        ?? arrayList2;
+        Object obj3 = null;
         switch (this.c) {
             case 0:
-                CaptureService captureService = (CaptureService) this.e;
-                q12 q12Var = captureService.t5;
-                ArrayList arrayList = (ArrayList) this.f;
-                mo1 mo1Var = (mo1) this.d;
-                boolean z = CaptureService.y5;
-                View view2 = (View) mo1Var.c;
-                m32 m32Var = captureService.S0;
-                if (m32Var != null) {
-                    CharSequence text = m32Var.kk.getText();
-                    string = text != null ? text.toString() : null;
-                    if (string == null) {
-                        string = "";
-                    }
-                } else {
-                    string = null;
-                }
-                if (string == null) {
-                    string = "";
-                }
-                List list = t42.a;
-                r42 r42Var = (y1.b(captureService) && (view2 != null)) ? r42.d : r42.c;
-                if (r42Var == r42.c) {
-                    f52 f52Var = (f52) q12Var.a();
-                    if (f52Var.ii != null || f52Var.kk || ((textToSpeech = f52Var.g) != null && textToSpeech.isSpeaking())) {
-                        str = "stop";
-                    } else {
-                        str = "play";
-                    }
-                } else {
-                    str = "play";
-                }
-                q31 q31Var = q31.a;
-                nf1 nf1Var = new nf1("op", str);
-                String strName = r42Var.name();
-                Locale locale = Locale.US;
-                q31.b(captureService, "teacher_voice", nf1Var, new nf1("route", in0.qq(locale, strName, locale)), new nf1("level", Integer.valueOf(captureService.m0)));
-                if (r42Var != r42.d) {
-                    if (!str.equals("stop")) {
-                        f52 f52Var2 = (f52) q12Var.a();
-                        ArrayList arrayList2 = new ArrayList(py.no(arrayList, 10));
-                        int size = arrayList.size();
-                        int i2 = 0;
-                        while (i2 < size) {
-                            Object obj = arrayList.get(i2);
-                            i2++;
-                            xp xpVar = (xp) obj;
-                            String str2 = xpVar.a;
-                            String str3 = xpVar.b;
-                            if (str3 == null) {
-                                str3 = "";
-                            }
-                            arrayList2.add(str2 + "\n" + str3);
-                        }
-                        ArrayList arrayListZ = ny.z(arrayList2, string);
-                        ArrayList arrayList3 = new ArrayList();
-                        int size2 = arrayListZ.size();
-                        while (i < size2) {
-                            Object obj2 = arrayListZ.get(i);
-                            i++;
-                            if (!my1.o((String) obj2)) {
-                                arrayList3.add(obj2);
-                            }
-                        }
-                        f52Var2.e(ny.o(arrayList3, "\n", null, null, null, 62));
-                    } else {
-                        ((f52) q12Var.a()).f();
-                    }
-                    break;
-                } else if (!my1.o(string)) {
-                    m32 m32Var2 = captureService.S0;
-                    if (m32Var2 != null) {
-                        TextView textView = m32Var2.kk;
-                        textView.getClass();
-                        if (textView.getVisibility() == 0) {
-                            textView.performAccessibilityAction(128, null);
-                            textView.performAccessibilityAction(64, null);
-                        }
-                    }
-                    break;
-                } else if (view2 != null && view2.getVisibility() == 0) {
-                    view2.performAccessibilityAction(128, null);
-                    view2.performAccessibilityAction(64, null);
-                    break;
-                }
-                break;
-            case 1:
-                mo1 mo1Var2 = (mo1) this.d;
-                fk0 fk0Var = (fk0) this.e;
-                ll0 ll0Var = (ll0) this.f;
-                AlertDialog alertDialog = (AlertDialog) mo1Var2.c;
-                if (alertDialog != null) {
-                    alertDialog.dismiss();
-                }
-                fk0Var.h(Integer.valueOf(ll0Var.a));
-                break;
-            case 2:
-                LinearLayout linearLayout = (LinearLayout) this.e;
-                MaterialButton materialButton = (MaterialButton) this.f;
-                LibraryActivity libraryActivity = (LibraryActivity) this.d;
-                int i3 = LibraryActivity.f3;
-                boolean z2 = linearLayout.getVisibility() != 0;
-                linearLayout.setVisibility(z2 ? 0 : 8);
-                materialButton.setText(libraryActivity.getString(z2 ? R.string.an_lib_hide_filters : R.string.an_lib_more_filters));
-                break;
-            case 3:
-                MainActivity mainActivity = (MainActivity) this.e;
-                AlertDialog alertDialog2 = (AlertDialog) this.f;
-                MaterialButton materialButton2 = (MaterialButton) this.d;
-                Map map = MainActivity.D;
-                mainActivity.getClass();
-                if (materialButton2.isEnabled()) {
-                    CharSequence text2 = materialButton2.getText();
-                    materialButton2.setEnabled(false);
-                    materialButton2.setText(mainActivity.getString(R.string.restore_checking));
-                    q31 q31Var2 = q31.a;
-                    q31.a(mainActivity, "restore_purchase", new nf1("state", "click"));
-                    sh2.b1(iq0.ss(mainActivity), null, new mz0(mainActivity, materialButton2, text2, alertDialog2, null), 3);
-                }
-                break;
-            case 4:
-                AlertDialog alertDialog3 = (AlertDialog) this.e;
-                MainActivity mainActivity2 = (MainActivity) this.f;
-                String str4 = (String) this.d;
-                Map map2 = MainActivity.D;
-                alertDialog3.dismiss();
-                mainActivity2.h0(str4);
-                break;
-            case 5:
-                MainActivity mainActivity3 = (MainActivity) this.e;
-                String str5 = (String) this.f;
-                zu0 zu0Var = (zu0) this.d;
+                CaptureService captureService = this.d;
+                String str = (String) obj;
+                String str2 = (String) obj2;
+                boolean z2 = CaptureService.M5;
+                str.getClass();
+                str2.getClass();
                 try {
-                    j52 j52VarC = j52.ii.c(mainActivity3);
-                    List list2 = wk0.a;
-                    String str6 = wk0.jj(zu0Var.a) != null ? "other" : str5;
-                    str6.getClass();
-                    nf1[] nf1VarArr = (nf1[]) oy.a3(new nf1("target", "app_hide_undo"), new nf1("id", q90.tt(str6))).toArray(new nf1[0]);
-                    j52VarC.c("ui_action", (nf1[]) Arrays.copyOf(nf1VarArr, nf1VarArr.length));
+                    wg wgVar = new wg();
+                    wgVar.vv(str);
+                    or1Var = wgVar;
                     break;
-                } catch (Throwable unused) {
+                } catch (Throwable th) {
+                    or1Var = new or1(th);
                 }
-                Map map3 = MainActivity.D;
-                Set setH1 = mainActivity3.h1();
-                if (str5 != null) {
-                    setH1 = bu1.e0(setH1, str5);
+                boolean z3 = or1Var instanceof or1;
+                Object obj4 = or1Var;
+                if (z3) {
+                    obj4 = null;
                 }
-                mainActivity3.y(setH1);
-                oo0 oo0Var = mainActivity3.n;
-                if (oo0Var != null) {
-                    oo0Var.kk();
+                wg wgVar2 = (wg) obj4;
+                if (wgVar2 != null) {
+                    Iterator it = v41.ss(wgVar2).iterator();
+                    do {
+                        if (it.hasNext()) {
+                            next = it.next();
+                            l41 l41Var2 = (l41) next;
+                            l41Var2.getClass();
+                            lowerCase = l41Var2.toString().toLowerCase(Locale.ROOT);
+                            lowerCase.getClass();
+                        } else {
+                            next = null;
+                        }
+                        l41Var = (l41) next;
+                        if (l41Var != null) {
+                            py1Var = l41Var.b;
+                            py1Var2 = l41Var.a;
+                            if (wgVar2.kk(py1Var) == qh1.rr) {
+                                yh1Var = wgVar2.kk(py1Var2).d;
+                                yh1Var2 = yh1.d;
+                                if ((yh1Var == yh1Var2 || py1Var2.c() == l41Var.b.c()) && wgVar2.kk(l41Var.a).d != yh1Var2) {
+                                    gw0Var = captureService.c;
+                                    if (gw0Var != null) {
+                                        yq0.d2("localPipeline");
+                                        throw null;
+                                    }
+                                    ll0Var = gw0Var.d;
+                                    synchronized (ll0Var) {
+                                        int size = ll0Var.b.size();
+                                    }
+                                    if (size + 2 >= 3) {
+                                    }
+                                }
+                            }
+                        } else {
+                            gw0Var = captureService.c;
+                            if (gw0Var != null) {
+                                yq0.d2("localPipeline");
+                                throw null;
+                            }
+                            ll0Var = gw0Var.d;
+                            synchronized (ll0Var) {
+                                int size2 = ll0Var.b.size();
+                                z = size2 + 2 >= 3;
+                            }
+                        }
+                    } while (!lowerCase.equals(str2));
+                    l41Var = (l41) next;
+                    if (l41Var != null) {
+                        py1Var = l41Var.b;
+                        py1Var2 = l41Var.a;
+                        if (wgVar2.kk(py1Var) == qh1.rr) {
+                            yh1Var = wgVar2.kk(py1Var2).d;
+                            yh1Var2 = yh1.d;
+                            if (yh1Var == yh1Var2) {
+                                gw0Var = captureService.c;
+                                if (gw0Var != null) {
+                                    yq0.d2("localPipeline");
+                                    throw null;
+                                }
+                                ll0Var = gw0Var.d;
+                                synchronized (ll0Var) {
+                                    int size3 = ll0Var.b.size();
+                                    if (size3 + 2 >= 3) {
+                                    }
+                                }
+                            } else {
+                                gw0Var = captureService.c;
+                                if (gw0Var != null) {
+                                    yq0.d2("localPipeline");
+                                    throw null;
+                                }
+                                ll0Var = gw0Var.d;
+                                synchronized (ll0Var) {
+                                    int size4 = ll0Var.b.size();
+                                    if (size4 + 2 >= 3) {
+                                    }
+                                }
+                            }
+                        }
+                    } else {
+                        gw0Var = captureService.c;
+                        if (gw0Var != null) {
+                            yq0.d2("localPipeline");
+                            throw null;
+                        }
+                        ll0Var = gw0Var.d;
+                        synchronized (ll0Var) {
+                            int size5 = ll0Var.b.size();
+                            if (size5 + 2 >= 3) {
+                            }
+                        }
+                    }
+                } else {
+                    gw0Var = captureService.c;
+                    if (gw0Var != null) {
+                        yq0.d2("localPipeline");
+                        throw null;
+                    }
+                    ll0Var = gw0Var.d;
+                    synchronized (ll0Var) {
+                        int size6 = ll0Var.b.size();
+                        if (size6 + 2 >= 3) {
+                        }
+                    }
                 }
-                break;
-            case 6:
-                q51 q51Var = (q51) this.e;
-                xb1 xb1Var = (xb1) this.f;
-                jl0 jl0Var = (jl0) this.d;
-                if (q51Var != null) {
-                    xb1Var.ii(jl0Var, q51Var);
+                return Boolean.valueOf(z);
+            case 1:
+                CaptureService captureService2 = this.d;
+                String str3 = (String) obj;
+                int iIntValue = ((Integer) obj2).intValue();
+                boolean z4 = CaptureService.M5;
+                str3.getClass();
+                String string = captureService2.getString(R.string.native_draw_before, str3, captureService2.getString(iIntValue));
+                string.getClass();
+                return string;
+            case 2:
+                CaptureService captureService3 = this.d;
+                String str4 = (String) obj;
+                int iIntValue2 = ((Integer) obj2).intValue();
+                boolean z5 = CaptureService.M5;
+                str4.getClass();
+                gw0 gw0Var2 = captureService3.c;
+                if (gw0Var2 == null) {
+                    yq0.d2("localPipeline");
+                    throw null;
                 }
-                break;
+                List listIi = gw0Var2.ii(iIntValue2, 1, 250L, str4);
+                if (listIi == null) {
+                    return null;
+                }
+                for (Object obj5 : listIi) {
+                    if (((gc0) obj5).c != null) {
+                        obj3 = obj5;
+                        return (gc0) obj3;
+                    }
+                }
+                return (gc0) obj3;
+            case 3:
+                CaptureService captureService4 = this.d;
+                pf0 pf0Var = (pf0) obj;
+                Map map = (Map) obj2;
+                boolean z6 = CaptureService.M5;
+                map.getClass();
+                z90 z90Var = e60.d;
+                String string2 = captureService4.getSharedPreferences("chess_prefs", 0).getString("destinationPalette", null);
+                z90Var.getClass();
+                e60 e60VarBe = z90.be(string2);
+                if (pf0Var == null || captureService4.Q || captureService4.y) {
+                    arrayList = ib0.c;
+                } else {
+                    arrayList = new ArrayList(map.size());
+                    for (Map.Entry entry : map.entrySet()) {
+                        int iIntValue3 = ((Number) entry.getKey()).intValue();
+                        int iIntValue4 = ((Number) entry.getValue()).intValue();
+                        if (pf0Var.c) {
+                            iIntValue3 = 63 - iIntValue3;
+                        }
+                        float f = pf0Var.f / 16.0f;
+                        int iOrdinal = e60VarBe.a(iIntValue4).ordinal();
+                        if (iOrdinal == 0) {
+                            i = -13982627;
+                        } else if (iOrdinal == 1) {
+                            i = -2059226;
+                        } else if (iOrdinal == 2) {
+                            i = -667648;
+                        } else if (iOrdinal == 3) {
+                            i = -2996166;
+                        } else {
+                            if (iOrdinal != 4) {
+                                m40.oo();
+                                return null;
+                            }
+                            i = -7564130;
+                        }
+                        arrayList.add(new ng1((((iIntValue3 % 8) + 0.5f) * f * 2.0f) + pf0Var.d, (((iIntValue3 / 8) + 0.5f) * f * 2.0f) + pf0Var.e, f, i));
+                    }
+                }
+                ?? r0 = captureService4.u4;
+                if (r0 != 0) {
+                    int i2 = sg1.P;
+                    r0.vv(arrayList);
+                }
+                return zb2.a;
             default:
-                uj0 uj0Var = (uj0) this.e;
-                FrameLayout frameLayout = (FrameLayout) this.f;
-                String str7 = (String) this.d;
-                CharSequence charSequence = (CharSequence) uj0Var.a();
-                frameLayout.setContentDescription((str7 == null || my1.o(str7)) ? charSequence : ((Object) str7) + ": " + ((Object) charSequence));
-                d41.g0(frameLayout, charSequence);
-                break;
+                CaptureService captureService5 = this.d;
+                pf0 pf0Var2 = (pf0) obj;
+                List<ea> list = (List) obj2;
+                boolean z7 = CaptureService.M5;
+                list.getClass();
+                ?? r3 = captureService5.u4;
+                if (r3 != 0) {
+                    if (pf0Var2 == null || captureService5.Q || captureService5.y) {
+                        arrayList2 = ib0.c;
+                    } else {
+                        arrayList2 = new ArrayList(vy.j1(list, 10));
+                        for (ea eaVar : list) {
+                            arrayList2.add(new kg1(CaptureService.i1(pf0Var2, eaVar.a), CaptureService.i1(pf0Var2, eaVar.b), null, -422426566));
+                        }
+                    }
+                    r3.setAttackPaths(arrayList2);
+                }
+                return zb2.a;
         }
-    }
-
-    public /* synthetic */ xo(mo1 mo1Var, fk0 fk0Var, ll0 ll0Var) {
-        this.c = (byte) 1;
-        this.d = mo1Var;
-        this.e = fk0Var;
-        this.f = ll0Var;
-    }
-
-    public /* synthetic */ xo(Object obj, Object obj2, Object obj3, byte b) {
-        this.c = b;
-        this.e = obj;
-        this.f = obj2;
-        this.d = obj3;
     }
 }

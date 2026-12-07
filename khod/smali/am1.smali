@@ -1,158 +1,102 @@
 .class public final synthetic Lam1;
-.super Lrk0;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
-.implements Lfk0;
+.implements Ljava/util/concurrent/Callable;
 
 
-# static fields
-.field public static final jj:Lam1;
+# instance fields
+.field public final synthetic a:Lbm1;
+
+.field public final synthetic b:Ljava/util/ArrayList;
+
+.field public final synthetic c:Ljava/lang/String;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 6
+.method public synthetic constructor <init>(Lbm1;Ljava/util/ArrayList;Ljava/lang/String;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lam1;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const-string v4, "read$thaiNavy(I)Z"
-
     .line 4
-    .line 5
-    const/4 v5, 0x0
+    iput-object p1, p0, Lam1;->a:Lbm1;
 
+    .line 5
     .line 6
-    const/4 v1, 0x1
+    iput-object p2, p0, Lam1;->b:Ljava/util/ArrayList;
 
     .line 7
-    const-class v2, Liq0;
-
     .line 8
+    iput-object p3, p0, Lam1;->c:Ljava/lang/String;
+
     .line 9
-    const-string v3, "thaiNavy"
-
     .line 10
-    .line 11
-    invoke-direct/range {v0 .. v5}, Lrk0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
-
-    .line 12
-    .line 13
-    .line 14
-    sput-object v0, Lam1;->jj:Lam1;
-
-    .line 15
-    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final call()Ljava/lang/Object;
     .locals 3
 
     .line 1
-    check-cast p1, Ljava/lang/Number;
+    iget-object v0, p0, Lam1;->a:Lbm1;
 
     .line 2
     .line 3
-    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+    iget-object v0, v0, Lbm1;->e:Landroidx/work/impl/WorkDatabase;
 
     .line 4
     .line 5
+    invoke-virtual {v0}, Landroidx/work/impl/WorkDatabase;->uu()Lxh2;
+
     .line 6
-    move-result p0
-
     .line 7
-    shr-int/lit8 p1, p0, 0x10
-
     .line 8
+    move-result-object v1
+
     .line 9
-    and-int/lit16 p1, p1, 0xff
+    iget-object v2, p0, Lam1;->c:Ljava/lang/String;
 
     .line 10
     .line 11
-    shr-int/lit8 v0, p0, 0x8
+    invoke-virtual {v1, v2}, Lxh2;->g(Ljava/lang/String;)Ljava/util/ArrayList;
 
     .line 12
     .line 13
-    and-int/lit16 v0, v0, 0xff
-
     .line 14
+    move-result-object v1
+
     .line 15
-    and-int/lit16 p0, p0, 0xff
+    iget-object p0, p0, Lam1;->b:Ljava/util/ArrayList;
 
     .line 16
     .line 17
-    const/16 v1, 0x2d
+    invoke-virtual {p0, v1}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
 
     .line 18
     .line 19
-    if-gt v1, p0, :cond_0
-
     .line 20
-    .line 21
-    const/16 v1, 0x65
+    invoke-virtual {v0}, Landroidx/work/impl/WorkDatabase;->tt()Lvh2;
 
+    .line 21
     .line 22
     .line 23
-    if-ge p0, v1, :cond_0
-
-    .line 24
-    .line 25
-    const/16 v1, 0x14
-
-    .line 26
-    .line 27
-    if-gt v1, p1, :cond_0
-
-    .line 28
-    .line 29
-    const/16 v2, 0x42
-
-    .line 30
-    .line 31
-    if-ge p1, v2, :cond_0
-
-    .line 32
-    .line 33
-    if-gt v1, v0, :cond_0
-
-    .line 34
-    .line 35
-    if-ge v0, v2, :cond_0
-
-    .line 36
-    .line 37
-    add-int/lit8 v0, v0, 0x12
-
-    .line 38
-    .line 39
-    if-le p0, v0, :cond_0
-
-    .line 40
-    .line 41
-    const/4 p0, 0x1
-
-    .line 42
-    goto :goto_0
-
-    .line 43
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 44
-    :goto_0
-    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    .line 45
-    .line 46
-    .line 47
     move-result-object p0
 
-    .line 48
+    .line 24
+    invoke-virtual {p0, v2}, Lvh2;->ii(Ljava/lang/String;)Luh2;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object p0
+
+    .line 28
     return-object p0
 .end method

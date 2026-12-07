@@ -25,7 +25,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.WeakHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class g5 implements Window.Callback {
     public final Window.Callback c;
@@ -39,7 +39,7 @@ public final class g5 implements Window.Callback {
         if (callback != null) {
             this.c = callback;
         } else {
-            e40.qq("Window callback may not be null");
+            m40.qq("Window callback may not be null");
             throw null;
         }
     }
@@ -62,7 +62,7 @@ public final class g5 implements Window.Callback {
     }
 
     public final void d(List list, Menu menu, int i) {
-        xd2.a(this.c, list, menu, i);
+        vf2.a(this.c, list, menu, i);
     }
 
     @Override // android.view.Window.Callback
@@ -88,13 +88,13 @@ public final class g5 implements Window.Callback {
         l5 l5Var;
         boolean zB0;
         boolean zPerformShortcut;
-        b21 b21Var;
+        t21 t21Var;
         if (!this.c.dispatchKeyShortcutEvent(keyEvent)) {
             int keyCode = keyEvent.getKeyCode();
             m5 m5Var = this.g;
             m5Var.zz();
-            be2 be2Var = m5Var.pp;
-            if (be2Var == null) {
+            zf2 zf2Var = m5Var.pp;
+            if (zf2Var == null) {
                 l5Var = m5Var.d1;
                 if (l5Var != null || !m5Var.b0(l5Var, keyEvent.getKeyCode(), keyEvent)) {
                     if (m5Var.d1 == null) {
@@ -113,12 +113,12 @@ public final class g5 implements Window.Callback {
                     return true;
                 }
             } else {
-                ae2 ae2Var = be2Var.ii;
-                if (ae2Var == null || (b21Var = ae2Var.f) == null) {
+                yf2 yf2Var = zf2Var.ii;
+                if (yf2Var == null || (t21Var = yf2Var.f) == null) {
                     zPerformShortcut = false;
                 } else {
-                    b21Var.setQwertyMode(KeyCharacterMap.load(keyEvent.getDeviceId()).getKeyboardType() != 1);
-                    zPerformShortcut = b21Var.performShortcut(keyCode, keyEvent, 0);
+                    t21Var.setQwertyMode(KeyCharacterMap.load(keyEvent.getDeviceId()).getKeyboardType() != 1);
+                    zPerformShortcut = t21Var.performShortcut(keyCode, keyEvent, 0);
                 }
                 if (!zPerformShortcut) {
                     l5Var = m5Var.d1;
@@ -187,7 +187,7 @@ public final class g5 implements Window.Callback {
 
     @Override // android.view.Window.Callback
     public final boolean onCreatePanelMenu(int i, Menu menu) {
-        if (i != 0 || (menu instanceof b21)) {
+        if (i != 0 || (menu instanceof t21)) {
             return this.c.onCreatePanelMenu(i, menu);
         }
         return false;
@@ -214,13 +214,13 @@ public final class g5 implements Window.Callback {
         if (i == 108) {
             m5 m5Var = this.g;
             m5Var.zz();
-            be2 be2Var = m5Var.pp;
-            if (be2Var != null) {
-                ArrayList arrayList = be2Var.mm;
-                if (true != be2Var.ll) {
-                    be2Var.ll = true;
+            zf2 zf2Var = m5Var.pp;
+            if (zf2Var != null) {
+                ArrayList arrayList = zf2Var.mm;
+                if (true != zf2Var.ll) {
+                    zf2Var.ll = true;
                     if (arrayList.size() > 0) {
-                        throw ow1.ll(0, arrayList);
+                        throw fy1.jj(0, arrayList);
                     }
                 }
             }
@@ -248,13 +248,13 @@ public final class g5 implements Window.Callback {
             return;
         }
         m5Var.zz();
-        be2 be2Var = m5Var.pp;
-        if (be2Var != null) {
-            ArrayList arrayList = be2Var.mm;
-            if (be2Var.ll) {
-                be2Var.ll = false;
+        zf2 zf2Var = m5Var.pp;
+        if (zf2Var != null) {
+            ArrayList arrayList = zf2Var.mm;
+            if (zf2Var.ll) {
+                zf2Var.ll = false;
                 if (arrayList.size() > 0) {
-                    throw ow1.ll(0, arrayList);
+                    throw fy1.jj(0, arrayList);
                 }
             }
         }
@@ -262,30 +262,30 @@ public final class g5 implements Window.Callback {
 
     @Override // android.view.Window.Callback
     public final void onPointerCaptureChanged(boolean z) {
-        yd2.a(this.c, z);
+        wf2.a(this.c, z);
     }
 
     @Override // android.view.Window.Callback
     public final boolean onPreparePanel(int i, View view, Menu menu) {
-        b21 b21Var = menu instanceof b21 ? (b21) menu : null;
-        if (i == 0 && b21Var == null) {
+        t21 t21Var = menu instanceof t21 ? (t21) menu : null;
+        if (i == 0 && t21Var == null) {
             return false;
         }
-        if (b21Var != null) {
-            b21Var.xx = true;
+        if (t21Var != null) {
+            t21Var.xx = true;
         }
         boolean zOnPreparePanel = this.c.onPreparePanel(i, view, menu);
-        if (b21Var != null) {
-            b21Var.xx = false;
+        if (t21Var != null) {
+            t21Var.xx = false;
         }
         return zOnPreparePanel;
     }
 
     @Override // android.view.Window.Callback
     public final void onProvideKeyboardShortcuts(List list, Menu menu, int i) {
-        b21 b21Var = this.g.yy(0).h;
-        if (b21Var != null) {
-            d(list, b21Var, i);
+        t21 t21Var = this.g.yy(0).h;
+        if (t21Var != null) {
+            d(list, t21Var, i);
         } else {
             d(list, menu, i);
         }
@@ -293,7 +293,7 @@ public final class g5 implements Window.Callback {
 
     @Override // android.view.Window.Callback
     public final boolean onSearchRequested(SearchEvent searchEvent) {
-        return wd2.a(this.c, searchEvent);
+        return uf2.a(this.c, searchEvent);
     }
 
     @Override // android.view.Window.Callback
@@ -312,54 +312,53 @@ public final class g5 implements Window.Callback {
         m5 m5Var = this.g;
         Context context = m5Var.mm;
         if (i != 0) {
-            return wd2.b(this.c, callback, i);
+            return uf2.b(this.c, callback, i);
         }
-        c22 c22Var = new c22();
-        c22Var.d = context;
-        c22Var.c = callback;
-        c22Var.e = new ArrayList();
-        c22Var.f = new wv1(0);
+        a42 a42Var = new a42();
+        a42Var.d = context;
+        a42Var.c = callback;
+        a42Var.e = new ArrayList();
+        boolean z = false;
+        a42Var.f = new nx1(0);
         m mVar = m5Var.vv;
         if (mVar != null) {
             mVar.a();
         }
-        p01 p01Var = new p01();
-        p01Var.d = m5Var;
-        p01Var.c = c22Var;
+        h11 h11Var = new h11(m5Var, a42Var, (byte) 2, z);
         m5Var.zz();
-        be2 be2Var = m5Var.pp;
+        zf2 zf2Var = m5Var.pp;
         byte b = 1;
-        if (be2Var != null) {
-            ae2 ae2Var = be2Var.ii;
-            if (ae2Var != null) {
-                ae2Var.a();
+        if (zf2Var != null) {
+            yf2 yf2Var = zf2Var.ii;
+            if (yf2Var != null) {
+                yf2Var.a();
             }
-            be2Var.c.setHideOnContentScrollEnabled(false);
-            be2Var.f.e();
-            ae2 ae2Var2 = new ae2(be2Var, be2Var.f.getContext(), p01Var);
-            b21 b21Var = ae2Var2.f;
-            b21Var.ww();
+            zf2Var.c.setHideOnContentScrollEnabled(false);
+            zf2Var.f.e();
+            yf2 yf2Var2 = new yf2(zf2Var, zf2Var.f.getContext(), h11Var);
+            t21 t21Var = yf2Var2.f;
+            t21Var.ww();
             try {
-                boolean zUu = ((c22) ae2Var2.g.c).uu(ae2Var2, b21Var);
-                b21Var.vv();
+                boolean zUu = ((a42) yf2Var2.g.d).uu(yf2Var2, t21Var);
+                t21Var.vv();
                 if (zUu) {
-                    be2Var.ii = ae2Var2;
-                    ae2Var2.ii();
-                    be2Var.f.c(ae2Var2);
-                    be2Var.a(true);
+                    zf2Var.ii = yf2Var2;
+                    yf2Var2.ii();
+                    zf2Var.f.c(yf2Var2);
+                    zf2Var.a(true);
                 } else {
-                    ae2Var2 = null;
+                    yf2Var2 = null;
                 }
-                m5Var.vv = ae2Var2;
+                m5Var.vv = yf2Var2;
             } catch (Throwable th) {
-                b21Var.vv();
+                t21Var.vv();
                 throw th;
             }
         }
         if (m5Var.vv == null) {
-            cd2 cd2Var = m5Var.zz;
-            if (cd2Var != null) {
-                cd2Var.b();
+            xe2 xe2Var = m5Var.zz;
+            if (xe2Var != null) {
+                xe2Var.b();
             }
             m mVar2 = m5Var.vv;
             if (mVar2 != null) {
@@ -374,9 +373,9 @@ public final class g5 implements Window.Callback {
                         Resources.Theme themeNewTheme = context.getResources().newTheme();
                         themeNewTheme.setTo(theme);
                         themeNewTheme.applyStyle(typedValue.resourceId, true);
-                        l10 l10Var = new l10(context, 0);
-                        l10Var.getTheme().setTo(themeNewTheme);
-                        context = l10Var;
+                        r10 r10Var = new r10(context, 0);
+                        r10Var.getTheme().setTo(themeNewTheme);
+                        context = r10Var;
                     }
                     m5Var.ww = new ActionBarContextView(context);
                     PopupWindow popupWindow = new PopupWindow(context, (AttributeSet) null, R.attr.actionModePopupWindowStyle);
@@ -392,8 +391,8 @@ public final class g5 implements Window.Callback {
                     ViewStubCompat viewStubCompat = (ViewStubCompat) m5Var.a1.findViewById(R.id.action_mode_bar_stub);
                     if (viewStubCompat != null) {
                         m5Var.zz();
-                        be2 be2Var2 = m5Var.pp;
-                        Context contextB = be2Var2 != null ? be2Var2.b() : null;
+                        zf2 zf2Var2 = m5Var.pp;
+                        Context contextB = zf2Var2 != null ? zf2Var2.b() : null;
                         if (contextB != null) {
                             context = contextB;
                         }
@@ -403,40 +402,40 @@ public final class g5 implements Window.Callback {
                 }
             }
             if (m5Var.ww != null) {
-                cd2 cd2Var2 = m5Var.zz;
-                if (cd2Var2 != null) {
-                    cd2Var2.b();
+                xe2 xe2Var2 = m5Var.zz;
+                if (xe2Var2 != null) {
+                    xe2Var2.b();
                 }
                 m5Var.ww.e();
                 Context context2 = m5Var.ww.getContext();
                 ActionBarContextView actionBarContextView = m5Var.ww;
-                gx1 gx1Var = new gx1();
-                gx1Var.e = context2;
-                gx1Var.f = actionBarContextView;
-                gx1Var.g = p01Var;
-                b21 b21Var2 = new b21(actionBarContextView.getContext());
-                b21Var2.ll = true;
-                gx1Var.jj = b21Var2;
-                b21Var2.e = gx1Var;
-                if (((c22) p01Var.c).uu(gx1Var, b21Var2)) {
-                    gx1Var.ii();
-                    m5Var.ww.c(gx1Var);
-                    m5Var.vv = gx1Var;
-                    boolean z = m5Var.a0 && (viewGroup = m5Var.a1) != null && viewGroup.isLaidOut();
+                xy1 xy1Var = new xy1();
+                xy1Var.e = context2;
+                xy1Var.f = actionBarContextView;
+                xy1Var.g = h11Var;
+                t21 t21Var2 = new t21(actionBarContextView.getContext());
+                t21Var2.ll = true;
+                xy1Var.jj = t21Var2;
+                t21Var2.e = xy1Var;
+                if (((a42) h11Var.d).uu(xy1Var, t21Var2)) {
+                    xy1Var.ii();
+                    m5Var.ww.c(xy1Var);
+                    m5Var.vv = xy1Var;
+                    boolean z2 = m5Var.a0 && (viewGroup = m5Var.a1) != null && viewGroup.isLaidOut();
                     ActionBarContextView actionBarContextView2 = m5Var.ww;
-                    if (z) {
+                    if (z2) {
                         actionBarContextView2.setAlpha(0.0f);
-                        cd2 cd2VarB = qc2.b(m5Var.ww);
-                        cd2VarB.a(1.0f);
-                        m5Var.zz = cd2VarB;
-                        cd2VarB.d(new b5(m5Var, b));
+                        xe2 xe2VarB = le2.b(m5Var.ww);
+                        xe2VarB.a(1.0f);
+                        m5Var.zz = xe2VarB;
+                        xe2VarB.d(new b5(m5Var, b));
                     } else {
                         actionBarContextView2.setAlpha(1.0f);
                         m5Var.ww.setVisibility(0);
                         if (m5Var.ww.getParent() instanceof View) {
                             View view = (View) m5Var.ww.getParent();
-                            WeakHashMap weakHashMap = qc2.a;
-                            gc2.c(view);
+                            WeakHashMap weakHashMap = le2.a;
+                            be2.c(view);
                         }
                     }
                     if (m5Var.xx != null) {
@@ -452,7 +451,7 @@ public final class g5 implements Window.Callback {
         m5Var.b3();
         m mVar3 = m5Var.vv;
         if (mVar3 != null) {
-            return c22Var.ii(mVar3);
+            return a42Var.ii(mVar3);
         }
         return null;
     }

@@ -1,32 +1,24 @@
 package defpackage;
 
-import java.util.LinkedHashMap;
-import java.util.List;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class w20 {
-    public Object a = new LinkedHashMap();
+public final class w20 {
+    public static final w20 c;
+    public static final /* synthetic */ w20[] d;
 
-    public abstract void a(ie2 ie2Var);
+    static {
+        w20 w20Var = new w20("COROUTINE_SUSPENDED", 0);
+        c = w20Var;
+        d = new w20[]{w20Var, new w20("UNDECIDED", 1), new w20("RESUMED", 2)};
+    }
 
-    public abstract void b(ie2 ie2Var);
+    public static w20 valueOf(String str) {
+        return (w20) Enum.valueOf(w20.class, str);
+    }
 
-    public abstract ze2 c(ze2 ze2Var, List list);
-
-    public abstract zf2 d(ie2 ie2Var, zf2 zf2Var);
-
-    public abstract double e(long j, Object obj);
-
-    public abstract float f(long j, Object obj);
-
-    public abstract void g(Object obj, long j, boolean z);
-
-    public abstract void h(byte b, long j, Object obj);
-
-    public abstract void ii(Object obj, long j, double d);
-
-    public abstract void jj(Object obj, long j, float f);
-
-    public abstract boolean kk(long j, Object obj);
+    public static w20[] values() {
+        return (w20[]) d.clone();
+    }
 }

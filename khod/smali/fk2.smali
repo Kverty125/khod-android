@@ -1,70 +1,239 @@
-.class public abstract Lfk2;
+.class public final Lfk2;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Lgk2;
+
+
+# static fields
+.field public static final e:Ljava/lang/Object;
 
 
 # instance fields
-.field public a:Ljava/lang/Boolean;
+.field public volatile c:Lgk2;
 
-.field public b:Z
-
-.field public final synthetic c:Lcom/google/android/gms/common/internal/a;
-
-.field public final d:I
-
-.field public final e:Landroid/os/Bundle;
-
-.field public final synthetic f:Lcom/google/android/gms/common/internal/a;
+.field public volatile d:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/android/gms/common/internal/a;ILandroid/os/Bundle;)V
+.method static constructor <clinit>()V
     .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Ljava/lang/Object;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lfk2;->f:Lcom/google/android/gms/common/internal/a;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
+    .line 4
     .line 5
     .line 6
-    sget-object v0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+    sput-object v0, Lfk2;->e:Ljava/lang/Object;
 
     .line 7
     .line 8
-    iput-object p1, p0, Lfk2;->c:Lcom/google/android/gms/common/internal/a;
+    return-void
+.end method
+
+.method public static b(Lgk2;)Lfk2;
+    .locals 2
+
+    .line 1
+    instance-of v0, p0, Lfk2;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    check-cast p0, Lfk2;
+
+    .line 6
+    .line 7
+    return-object p0
+
+    .line 8
+    :cond_0
+    new-instance v0, Lfk2;
 
     .line 9
     .line 10
-    iput-object v0, p0, Lfk2;->a:Ljava/lang/Boolean;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 11
     .line 12
-    const/4 p1, 0x0
-
     .line 13
-    iput-boolean p1, p0, Lfk2;->b:Z
+    sget-object v1, Lfk2;->e:Ljava/lang/Object;
 
     .line 14
     .line 15
-    iput p2, p0, Lfk2;->d:I
+    iput-object v1, v0, Lfk2;->d:Ljava/lang/Object;
 
     .line 16
     .line 17
-    iput-object p3, p0, Lfk2;->e:Landroid/os/Bundle;
+    iput-object p0, v0, Lfk2;->c:Lgk2;
 
     .line 18
     .line 19
-    return-void
+    return-object v0
 .end method
 
 
 # virtual methods
-.method public abstract a()Z
-.end method
+.method public final a()Ljava/lang/Object;
+    .locals 5
 
-.method public abstract b(Lf00;)V
+    .line 1
+    iget-object v0, p0, Lfk2;->d:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    sget-object v1, Lfk2;->e:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    if-ne v0, v1, :cond_2
+
+    .line 6
+    .line 7
+    const-string v0, "Scoped provider was invoked recursively returning different results: "
+
+    .line 8
+    .line 9
+    monitor-enter p0
+
+    .line 10
+    :try_start_0
+    iget-object v2, p0, Lfk2;->d:Ljava/lang/Object;
+
+    .line 11
+    .line 12
+    if-ne v2, v1, :cond_1
+
+    .line 13
+    .line 14
+    iget-object v2, p0, Lfk2;->c:Lgk2;
+
+    .line 15
+    .line 16
+    invoke-interface {v2}, Lgk2;->a()Ljava/lang/Object;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v2
+
+    .line 20
+    iget-object v3, p0, Lfk2;->d:Ljava/lang/Object;
+
+    .line 21
+    .line 22
+    if-eq v3, v1, :cond_0
+
+    .line 23
+    .line 24
+    if-eq v3, v2, :cond_0
+
+    .line 25
+    .line 26
+    new-instance v1, Ljava/lang/IllegalStateException;
+
+    .line 27
+    .line 28
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    .line 29
+    .line 30
+    invoke-direct {v4, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 31
+    .line 32
+    .line 33
+    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 34
+    .line 35
+    .line 36
+    const-string v0, " & "
+
+    .line 37
+    .line 38
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 39
+    .line 40
+    .line 41
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 42
+    .line 43
+    .line 44
+    const-string v0, ". This is likely due to a circular dependency."
+
+    .line 45
+    .line 46
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 47
+    .line 48
+    .line 49
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object v0
+
+    .line 53
+    invoke-direct {v1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 54
+    .line 55
+    .line 56
+    throw v1
+
+    .line 57
+    :cond_0
+    iput-object v2, p0, Lfk2;->d:Ljava/lang/Object;
+
+    .line 58
+    .line 59
+    const/4 v0, 0x0
+
+    .line 60
+    iput-object v0, p0, Lfk2;->c:Lgk2;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 61
+    .line 62
+    :cond_1
+    monitor-exit p0
+
+    .line 63
+    return-object v2
+
+    .line 64
+    :goto_0
+    :try_start_1
+    monitor-exit p0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 65
+    throw v0
+
+    .line 66
+    :catchall_0
+    move-exception v0
+
+    .line 67
+    goto :goto_0
+
+    .line 68
+    :cond_2
+    return-object v0
 .end method

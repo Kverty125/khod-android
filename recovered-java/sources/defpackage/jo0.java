@@ -1,39 +1,44 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class jo0 implements Runnable {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ oo0 d;
+public final class jo0 {
+    public final d12 a;
+    public final byte b;
+    public final String c;
+    public final String d;
 
-    public /* synthetic */ jo0(oo0 oo0Var, byte b) {
-        this.c = b;
-        this.d = oo0Var;
+    /* JADX WARN: Multi-variable type inference failed */
+    public jo0(d12 d12Var, int i, String str, String str2, int i2) {
+        byte b = (i2 & 2) != 0 ? d12Var.e : i;
+        str = (i2 & 4) != 0 ? "" : str;
+        str2 = (i2 & 8) != 0 ? null : str2;
+        d12Var.getClass();
+        str.getClass();
+        this.a = d12Var;
+        this.b = b;
+        this.c = str;
+        this.d = str2;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.c;
-        oo0 oo0Var = this.d;
-        switch (b) {
-            case 0:
-                oo0Var.kk();
-                break;
-            case 1:
-                oo0Var.kk();
-                break;
-            case 2:
-                oo0Var.kk();
-                break;
-            case 3:
-                oo0Var.kk();
-                break;
-            case 4:
-                oo0Var.kk();
-                break;
-            default:
-                oo0Var.kk();
-                break;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (!(obj instanceof jo0)) {
+            return false;
+        }
+        jo0 jo0Var = (jo0) obj;
+        return this.a == jo0Var.a && this.b == jo0Var.b && this.c.equals(jo0Var.c) && yq0.a(this.d, jo0Var.d);
+    }
+
+    public final int hashCode() {
+        int iF = uj0.f(uj0.d(this.b, this.a.hashCode() * 31, 31), 31, this.c);
+        String str = this.d;
+        return iF + (str == null ? 0 : str.hashCode());
+    }
+
+    public final String toString() {
+        return "HintCandidate(id=" + this.a + ", priority=" + ((int) this.b) + ", subject=" + this.c + ", move=" + this.d + ")";
     }
 }

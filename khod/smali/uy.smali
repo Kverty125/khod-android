@@ -1,183 +1,271 @@
-.class public final Luy;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Lot1;
-
-
-# instance fields
-.field public final synthetic a:B
-
-.field public final b:Ljava/lang/Object;
+.class public abstract Luy;
+.super Lr40;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;B)V
+.method public static h1(Ljava/util/Collection;)Lsq0;
+    .locals 3
+
+    .line 1
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    new-instance v0, Lsq0;
+
+    .line 5
+    .line 6
+    invoke-interface {p0}, Ljava/util/Collection;->size()I
+
+    .line 7
+    .line 8
+    .line 9
+    move-result p0
+
+    .line 10
+    const/4 v1, 0x1
+
+    .line 11
+    sub-int/2addr p0, v1
+
+    .line 12
+    const/4 v2, 0x0
+
+    .line 13
+    invoke-direct {v0, v2, p0, v1}, Lqq0;-><init>(III)V
+
+    .line 14
+    .line 15
+    .line 16
+    return-object v0
+.end method
+
+.method public static h2(Ljava/util/List;)I
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Luy;->a:B
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    iput-object p1, p0, Luy;->b:Ljava/lang/Object;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-interface {p0}, Ljava/util/List;->size()I
 
+    .line 5
     .line 6
     .line 7
+    move-result p0
+
     .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final iterator()Ljava/util/Iterator;
-    .locals 2
-
-    .line 1
-    iget-byte v0, p0, Luy;->a:B
-
-    .line 2
-    .line 3
-    iget-object v1, p0, Luy;->b:Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    packed-switch v0, :pswitch_data_0
-
-    .line 6
-    .line 7
-    .line 8
-    new-instance p0, Lku0;
+    add-int/lit8 p0, p0, -0x1
 
     .line 9
     .line 10
-    check-cast v1, Ljava/lang/String;
+    return p0
+.end method
+
+.method public static varargs h3([Ljava/lang/Object;)Ljava/util/List;
+    .locals 1
+
+    .line 1
+    array-length v0, p0
+
+    .line 2
+    if-lez v0, :cond_0
+
+    .line 3
+    .line 4
+    invoke-static {p0}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p0
+
+    .line 8
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+
+    .line 12
+    :cond_0
+    sget-object p0, Lib0;->c:Lib0;
+
+    .line 13
+    .line 14
+    return-object p0
+.end method
+
+.method public static i0(Ljava/lang/Object;)Ljava/util/List;
+    .locals 0
+
+    .line 1
+    if-eqz p0, :cond_0
+
+    .line 2
+    .line 3
+    invoke-static {p0}, Lr40;->b3(Ljava/lang/Object;)Ljava/util/List;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
+
+    .line 8
+    :cond_0
+    sget-object p0, Lib0;->c:Lib0;
+
+    .line 9
+    .line 10
+    return-object p0
+.end method
+
+.method public static varargs i1([Ljava/lang/Object;)Ljava/util/ArrayList;
+    .locals 2
+
+    .line 1
+    array-length v0, p0
+
+    .line 2
+    if-nez v0, :cond_0
+
+    .line 3
+    .line 4
+    new-instance p0, Ljava/util/ArrayList;
+
+    .line 5
+    .line 6
+    invoke-direct {p0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 7
+    .line 8
+    .line 9
+    return-object p0
+
+    .line 10
+    :cond_0
+    new-instance v0, Ljava/util/ArrayList;
 
     .line 11
     .line 12
-    invoke-direct {p0, v1}, Lku0;-><init>(Ljava/lang/CharSequence;)V
+    new-instance v1, Lp8;
+
+    .line 13
+    .line 14
+    invoke-direct {v1, p0}, Lp8;-><init>([Ljava/lang/Object;)V
+
+    .line 15
+    .line 16
+    .line 17
+    invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+
+    .line 18
+    .line 19
+    .line 20
+    return-object v0
+.end method
+
+.method public static final i2(Ljava/util/List;)Ljava/util/List;
+    .locals 2
+
+    .line 1
+    invoke-interface {p0}, Ljava/util/List;->size()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    if-eqz v0, :cond_1
+
+    .line 6
+    .line 7
+    const/4 v1, 0x1
+
+    .line 8
+    if-eq v0, v1, :cond_0
+
+    .line 9
+    .line 10
+    return-object p0
+
+    .line 11
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 12
+    invoke-interface {p0, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     .line 13
     .line 14
     .line 15
-    return-object p0
+    move-result-object p0
 
     .line 16
-    :pswitch_0
-    check-cast v1, Lot1;
+    invoke-static {p0}, Lr40;->b3(Ljava/lang/Object;)Ljava/util/List;
 
     .line 17
     .line 18
-    new-instance p0, Ljava/util/ArrayList;
-
     .line 19
+    move-result-object p0
+
     .line 20
-    invoke-direct {p0}, Ljava/util/ArrayList;-><init>()V
+    return-object p0
 
     .line 21
+    :cond_1
+    sget-object p0, Lib0;->c:Lib0;
+
     .line 22
     .line 23
-    invoke-interface {v1}, Lot1;->iterator()Ljava/util/Iterator;
-
-    .line 24
-    .line 25
-    .line 26
-    move-result-object v0
-
-    .line 27
-    :goto_0
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 28
-    .line 29
-    .line 30
-    move-result v1
-
-    .line 31
-    if-eqz v1, :cond_0
-
-    .line 32
-    .line 33
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    .line 34
-    .line 35
-    .line 36
-    move-result-object v1
-
-    .line 37
-    invoke-virtual {p0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 38
-    .line 39
-    .line 40
-    goto :goto_0
-
-    .line 41
-    :cond_0
-    invoke-static {p0}, Lsy;->up(Ljava/util/List;)V
-
-    .line 42
-    .line 43
-    .line 44
-    invoke-virtual {p0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
-
-    .line 45
-    .line 46
-    .line 47
-    move-result-object p0
-
-    .line 48
     return-object p0
+.end method
 
-    .line 49
-    :pswitch_1
-    check-cast v1, Ljava/util/Iterator;
+.method public static i3()V
+    .locals 2
 
-    .line 50
-    .line 51
-    return-object v1
+    .line 1
+    new-instance v0, Ljava/lang/ArithmeticException;
 
-    .line 52
-    :pswitch_2
-    new-instance v0, Llu0;
+    .line 2
+    .line 3
+    const-string v1, "Count overflow has happened."
 
-    .line 53
-    .line 54
-    invoke-direct {v0, p0}, Llu0;-><init>(Luy;)V
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/ArithmeticException;-><init>(Ljava/lang/String;)V
 
-    .line 55
-    .line 56
-    .line 57
-    return-object v0
+    .line 6
+    .line 7
+    .line 8
+    throw v0
+.end method
 
-    .line 58
-    :pswitch_3
-    check-cast v1, Ljava/lang/Iterable;
+.method public static j0()V
+    .locals 2
 
-    .line 59
-    .line 60
-    invoke-interface {v1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+    .line 1
+    new-instance v0, Ljava/lang/ArithmeticException;
 
-    .line 61
-    .line 62
-    .line 63
-    move-result-object p0
+    .line 2
+    .line 3
+    const-string v1, "Index overflow has happened."
 
-    .line 64
-    return-object p0
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/ArithmeticException;-><init>(Ljava/lang/String;)V
 
-    .line 65
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 6
+    .line 7
+    .line 8
+    throw v0
 .end method

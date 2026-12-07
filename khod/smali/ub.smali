@@ -1,6 +1,6 @@
 .class public final Lub;
-.super Lcx0;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Lrx0;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
@@ -70,7 +70,7 @@
 
     .line 2
     .line 3
-    instance-of v0, p1, Lcx0;
+    instance-of v0, p1, Lrx0;
 
     .line 4
     .line 5
@@ -78,7 +78,7 @@
 
     .line 6
     .line 7
-    check-cast p1, Lcx0;
+    check-cast p1, Lrx0;
 
     .line 8
     .line 9

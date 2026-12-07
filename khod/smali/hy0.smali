@@ -1,25 +1,29 @@
-.class public final synthetic Lhy0;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final Lhy0;
+.super Lpq0;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# instance fields
-.field public final synthetic a:Lcom/chess/assistant/MainActivity;
+# static fields
+.field public static final rr:Lhy0;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/chess/assistant/MainActivity;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lhy0;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lhy0;->a:Lcom/chess/assistant/MainActivity;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
+    .line 4
     .line 5
     .line 6
+    sput-object v0, Lhy0;->rr:Lhy0;
+
+    .line 7
+    .line 8
     return-void
 .end method

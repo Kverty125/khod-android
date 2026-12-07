@@ -1,204 +1,142 @@
 .class public final synthetic Ldp;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
-.implements Ljava/util/concurrent/Callable;
+.implements Landroid/view/View$OnLayoutChangeListener;
 
 
 # instance fields
-.field public final synthetic a:Lcom/chess/assistant/CaptureService;
+.field public final synthetic a:B
 
-.field public final synthetic b:I
-
-.field public final synthetic c:I
-
-.field public final synthetic d:Ljava/util/List;
+.field public final synthetic b:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/chess/assistant/CaptureService;IILjava/util/List;)V
+.method public synthetic constructor <init>(Ljava/lang/Object;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p2, p0, Ldp;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Ldp;->b:Ljava/lang/Object;
+
     .line 4
-    iput-object p1, p0, Ldp;->a:Lcom/chess/assistant/CaptureService;
-
     .line 5
-    .line 6
-    iput p2, p0, Ldp;->b:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    iput p3, p0, Ldp;->c:I
-
-    .line 9
-    .line 10
-    iput-object p4, p0, Ldp;->d:Ljava/util/List;
-
-    .line 11
-    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final call()Ljava/lang/Object;
-    .locals 5
+.method public final onLayoutChange(Landroid/view/View;IIIIIIII)V
+    .locals 1
 
     .line 1
-    iget-object v0, p0, Ldp;->a:Lcom/chess/assistant/CaptureService;
+    iget-byte v0, p0, Ldp;->a:B
 
     .line 2
     .line 3
-    iget v1, p0, Ldp;->b:I
+    iget-object p0, p0, Ldp;->b:Ljava/lang/Object;
 
     .line 4
     .line 5
-    iget v2, p0, Ldp;->c:I
+    packed-switch v0, :pswitch_data_0
 
     .line 6
     .line 7
-    iget-object p0, p0, Ldp;->d:Ljava/util/List;
-
     .line 8
-    .line 9
-    sget-boolean v3, Lcom/chess/assistant/CaptureService;->y5:Z
+    check-cast p0, Lcom/google/android/material/carousel/CarouselLayoutManager;
 
+    .line 9
     .line 10
+    sub-int/2addr p4, p2
+
     .line 11
-    invoke-virtual {v0, v1, v2}, Lcom/chess/assistant/CaptureService;->P(II)Z
+    sub-int/2addr p8, p6
 
     .line 12
+    if-ne p4, p8, :cond_0
+
     .line 13
     .line 14
-    move-result v1
+    sub-int/2addr p5, p3
 
     .line 15
-    invoke-static {v1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    sub-int/2addr p9, p7
 
     .line 16
+    if-eq p5, p9, :cond_1
+
     .line 17
     .line 18
-    move-result-object v1
+    :cond_0
+    new-instance p2, Ly;
 
     .line 19
-    invoke-interface {p0}, Ljava/util/Collection;->isEmpty()Z
-
     .line 20
+    const/16 p3, 0x8
+
     .line 21
     .line 22
-    move-result v2
+    invoke-direct {p2, p0, p3}, Ly;-><init>(Ljava/lang/Object;B)V
 
     .line 23
-    const/4 v3, 0x0
-
     .line 24
-    if-nez v2, :cond_1
-
     .line 25
-    .line 26
-    invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+    invoke-virtual {p1, p2}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
+    .line 26
     .line 27
     .line 28
+    :cond_1
+    return-void
+
     .line 29
-    move-result-object p0
+    :pswitch_0
+    check-cast p0, Lcom/chess/assistant/CaptureService;
 
     .line 30
-    :cond_0
-    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
-
     .line 31
+    sget-boolean p2, Lcom/chess/assistant/CaptureService;->M5:Z
+
     .line 32
     .line 33
-    move-result v2
+    sub-int/2addr p5, p3
 
     .line 34
-    if-eqz v2, :cond_1
+    sub-int/2addr p9, p7
 
     .line 35
-    .line 36
-    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    if-eq p5, p9, :cond_2
 
+    .line 36
     .line 37
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 38
     .line 39
-    move-result-object v2
-
     .line 40
-    check-cast v2, Lnf1;
+    invoke-virtual {p0, p1}, Lcom/chess/assistant/CaptureService;->m0(Landroid/view/View;)V
 
     .line 41
     .line 42
-    iget-object v4, v2, Lnf1;->c:Ljava/lang/Object;
-
     .line 43
+    :cond_2
+    return-void
+
     .line 44
-    check-cast v4, Ljava/lang/Number;
+    nop
 
     .line 45
-    .line 46
-    invoke-virtual {v4}, Ljava/lang/Number;->intValue()I
-
-    .line 47
-    .line 48
-    .line 49
-    move-result v4
-
-    .line 50
-    iget-object v2, v2, Lnf1;->d:Ljava/lang/Object;
-
-    .line 51
-    .line 52
-    check-cast v2, Ljava/lang/Number;
-
-    .line 53
-    .line 54
-    invoke-virtual {v2}, Ljava/lang/Number;->intValue()I
-
-    .line 55
-    .line 56
-    .line 57
-    move-result v2
-
-    .line 58
-    invoke-virtual {v0, v4, v2}, Lcom/chess/assistant/CaptureService;->P(II)Z
-
-    .line 59
-    .line 60
-    .line 61
-    move-result v2
-
-    .line 62
-    if-eqz v2, :cond_0
-
-    .line 63
-    .line 64
-    const/4 v3, 0x1
-
-    .line 65
-    :cond_1
-    invoke-static {v3}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    .line 66
-    .line 67
-    .line 68
-    move-result-object p0
-
-    .line 69
-    new-instance v0, Lnf1;
-
-    .line 70
-    .line 71
-    invoke-direct {v0, v1, p0}, Lnf1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
-
-    .line 72
-    .line 73
-    .line 74
-    return-object v0
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

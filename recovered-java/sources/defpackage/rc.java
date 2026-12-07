@@ -3,20 +3,20 @@ package defpackage;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class rc implements fk0 {
-    public final /* synthetic */ byte c = 0;
+public final /* synthetic */ class rc implements rk0 {
+    public final /* synthetic */ byte c = 1;
     public final /* synthetic */ JSONObject d;
 
-    public /* synthetic */ rc(uq1 uq1Var, JSONObject jSONObject) {
+    public /* synthetic */ rc(ks1 ks1Var, JSONObject jSONObject) {
         this.d = jSONObject;
     }
 
-    @Override // defpackage.fk0
+    @Override // defpackage.rk0
     public final Object h(Object obj) throws sc, JSONException {
-        Object yp1Var;
-        xb2 xb2VarValueOf;
+        Object or1Var;
+        sd2 sd2VarValueOf;
         byte b = this.c;
         JSONObject jSONObject = this.d;
         String str = (String) obj;
@@ -50,16 +50,16 @@ public final /* synthetic */ class rc implements fk0 {
                     if (jSONObject4.has("last")) {
                         String string = jSONObject4.getString("last");
                         string.getClass();
-                        xb2VarValueOf = xb2.valueOf(string);
+                        sd2VarValueOf = sd2.valueOf(string);
                     } else {
-                        xb2VarValueOf = null;
+                        sd2VarValueOf = null;
                     }
-                    yp1Var = new nf1(str, new d82(i, j, i2, i3, xb2VarValueOf));
+                    or1Var = new yg1(str, new z92(i, j, i2, i3, sd2VarValueOf));
                     break;
                 } catch (Throwable th) {
-                    yp1Var = new yp1(th);
+                    or1Var = new or1(th);
                 }
-                return (nf1) (yp1Var instanceof yp1 ? null : yp1Var);
+                return (yg1) (or1Var instanceof or1 ? null : or1Var);
         }
     }
 

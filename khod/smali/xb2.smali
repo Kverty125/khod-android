@@ -1,145 +1,132 @@
-.class public final enum Lxb2;
-.super Ljava/lang/Enum;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.class public final Lxb2;
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Lk20;
+.implements Ll20;
 
 
 # static fields
-.field public static final enum c:Lxb2;
-
-.field public static final enum d:Lxb2;
-
-.field public static final enum e:Lxb2;
-
-.field public static final synthetic f:[Lxb2;
+.field public static final c:Lxb2;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 5
+    .locals 1
 
     .line 1
     new-instance v0, Lxb2;
 
     .line 2
     .line 3
-    const-string v1, "CORRECT"
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    const/4 v2, 0x0
-
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    sput-object v0, Lxb2;->c:Lxb2;
 
     .line 7
     .line 8
-    .line 9
-    sput-object v0, Lxb2;->c:Lxb2;
-
-    .line 10
-    .line 11
-    new-instance v1, Lxb2;
-
-    .line 12
-    .line 13
-    const-string v2, "WRONG"
-
-    .line 14
-    .line 15
-    const/4 v3, 0x1
-
-    .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 17
-    .line 18
-    .line 19
-    sput-object v1, Lxb2;->d:Lxb2;
-
-    .line 20
-    .line 21
-    new-instance v2, Lxb2;
-
-    .line 22
-    .line 23
-    const-string v3, "UNKNOWN"
-
-    .line 24
-    .line 25
-    const/4 v4, 0x2
-
-    .line 26
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 27
-    .line 28
-    .line 29
-    sput-object v2, Lxb2;->e:Lxb2;
-
-    .line 30
-    .line 31
-    filled-new-array {v0, v1, v2}, [Lxb2;
-
-    .line 32
-    .line 33
-    .line 34
-    move-result-object v0
-
-    .line 35
-    sput-object v0, Lxb2;->f:[Lxb2;
-
-    .line 36
-    .line 37
-    invoke-static {v0}, Loy;->ll([Ljava/lang/Enum;)Lvc0;
-
-    .line 38
-    .line 39
-    .line 40
     return-void
 .end method
 
-.method public static valueOf(Ljava/lang/String;)Lxb2;
-    .locals 1
+
+# virtual methods
+.method public final f(Ljava/lang/Object;Lvk0;)Ljava/lang/Object;
+    .locals 0
 
     .line 1
-    const-class v0, Lxb2;
+    invoke-interface {p2, p1, p0}, Lvk0;->g(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 2
     .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
-
     .line 4
-    .line 5
-    .line 6
     move-result-object p0
 
-    .line 7
-    check-cast p0, Lxb2;
-
-    .line 8
-    .line 9
+    .line 5
     return-object p0
 .end method
 
-.method public static values()[Lxb2;
-    .locals 1
+.method public final g(Lm20;)Lm20;
+    .locals 0
 
     .line 1
-    sget-object v0, Lxb2;->f:[Lxb2;
+    invoke-static {p0, p1}, Lbb2;->zz(Lk20;Lm20;)Lm20;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
-
     .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public final getKey()Ll20;
+    .locals 0
+
+    .line 1
+    return-object p0
+.end method
+
+.method public final h(Ll20;)Lk20;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-static {p0, p1}, Lyq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
     .line 5
     .line 6
-    move-result-object v0
-
     .line 7
-    check-cast v0, [Lxb2;
+    move-result p1
 
     .line 8
+    if-eqz p1, :cond_0
+
     .line 9
-    return-object v0
+    .line 10
+    return-object p0
+
+    .line 11
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 12
+    return-object p0
+.end method
+
+.method public final ll(Ll20;)Lm20;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-static {p0, p1}, Lyq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 5
+    .line 6
+    .line 7
+    move-result p1
+
+    .line 8
+    if-eqz p1, :cond_0
+
+    .line 9
+    .line 10
+    sget-object p0, Lgb0;->c:Lgb0;
+
+    .line 11
+    .line 12
+    :cond_0
+    return-object p0
 .end method

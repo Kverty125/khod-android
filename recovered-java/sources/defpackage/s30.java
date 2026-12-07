@@ -1,44 +1,35 @@
 package defpackage;
 
-import java.util.ArrayList;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class s30 {
-    public final long a;
-    public final int b;
-    public final ArrayList c;
-    public final Integer d;
-    public final Long e;
+    public final boolean a;
+    public final double b;
+    public final int[] c;
+    public final double[][] d;
+    public final int e;
+    public final int f;
+    public final double[] g;
+    public final double[] h;
+    public final int ii;
+    public final int[] jj;
+    public final int[] kk;
+    public final List ll;
 
-    public s30(long j, int i, ArrayList arrayList, Integer num, Long l) {
-        this.a = j;
-        this.b = i;
-        this.c = arrayList;
-        this.d = num;
-        this.e = l;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof s30)) {
-            return false;
-        }
-        s30 s30Var = (s30) obj;
-        return this.a == s30Var.a && this.b == s30Var.b && this.c.equals(s30Var.c) && jq0.b(this.d, s30Var.d) && jq0.b(this.e, s30Var.e);
-    }
-
-    public final int hashCode() {
-        int iJj = in0.jj(this.c, in0.d(this.b, Long.hashCode(this.a) * 31, 31), 31);
-        Integer num = this.d;
-        int iHashCode = (iJj + (num == null ? 0 : num.hashCode())) * 31;
-        Long l = this.e;
-        return iHashCode + (l != null ? l.hashCode() : 0);
-    }
-
-    public final String toString() {
-        return "Board(day=" + this.a + ", total=" + this.b + ", top=" + this.c + ", rank=" + this.d + ", ms=" + this.e + ")";
+    public s30(boolean z, double d, double[][] dArr, int[] iArr, double[][] dArr2, int i, int i2, double[] dArr3, double[] dArr4, double[] dArr5, double[] dArr6, int i3, int[] iArr2, int[] iArr3, List list) {
+        this.a = z;
+        this.b = d;
+        this.c = iArr;
+        this.d = dArr2;
+        this.e = i;
+        this.f = i2;
+        this.g = dArr3;
+        this.h = dArr4;
+        this.ii = i3;
+        this.jj = iArr2;
+        this.kk = iArr3;
+        this.ll = list;
     }
 }

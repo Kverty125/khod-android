@@ -1,55 +1,87 @@
-.class public final Lsh0;
+.class public final synthetic Lsh0;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Ljava/util/Comparator;
 
 
-# instance fields
-.field public final a:Ljava/lang/String;
-
-.field public final b:I
-
-.field public final c:Z
-
-.field public final d:Ljava/lang/String;
-
-.field public final e:I
-
-.field public final f:I
-
-
-# direct methods
-.method public constructor <init>(Ljava/lang/String;IZLjava/lang/String;II)V
-    .locals 0
+# virtual methods
+.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
+    .locals 3
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    check-cast p1, [B
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lsh0;->a:Ljava/lang/String;
+    check-cast p2, [B
 
+    .line 4
     .line 5
+    array-length p0, p1
+
     .line 6
-    iput p2, p0, Lsh0;->b:I
+    array-length v0, p2
 
     .line 7
-    .line 8
-    iput-boolean p3, p0, Lsh0;->c:Z
+    if-eq p0, v0, :cond_0
 
+    .line 8
     .line 9
+    array-length p0, p1
+
     .line 10
-    iput-object p4, p0, Lsh0;->d:Ljava/lang/String;
+    array-length p1, p2
 
     .line 11
+    sub-int/2addr p0, p1
+
     .line 12
-    iput p5, p0, Lsh0;->e:I
+    return p0
 
     .line 13
+    :cond_0
+    const/4 p0, 0x0
+
     .line 14
-    iput p6, p0, Lsh0;->f:I
+    move v0, p0
 
     .line 15
+    :goto_0
+    array-length v1, p1
+
     .line 16
-    return-void
+    if-ge v0, v1, :cond_2
+
+    .line 17
+    .line 18
+    aget-byte v1, p1, v0
+
+    .line 19
+    .line 20
+    aget-byte v2, p2, v0
+
+    .line 21
+    .line 22
+    if-eq v1, v2, :cond_1
+
+    .line 23
+    .line 24
+    sub-int/2addr v1, v2
+
+    .line 25
+    return v1
+
+    .line 26
+    :cond_1
+    add-int/lit8 v0, v0, 0x1
+
+    .line 27
+    .line 28
+    goto :goto_0
+
+    .line 29
+    :cond_2
+    return p0
 .end method

@@ -1,8 +1,8 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class s9 implements dl1 {
+public final class s9 implements sm1 {
     public final byte a;
 
     /* JADX WARN: Multi-variable type inference failed */
@@ -12,7 +12,7 @@ public final class s9 implements dl1 {
 
     @Override // java.lang.annotation.Annotation
     public final Class annotationType() {
-        return dl1.class;
+        return sm1.class;
     }
 
     @Override // java.lang.annotation.Annotation
@@ -20,30 +20,30 @@ public final class s9 implements dl1 {
         if (this == obj) {
             return true;
         }
-        if (!(obj instanceof dl1)) {
+        if (!(obj instanceof sm1)) {
             return false;
         }
-        dl1 dl1Var = (dl1) obj;
-        return this.a == dl1Var.tag() && cl1.c.equals(dl1Var.intEncoding());
+        sm1 sm1Var = (sm1) obj;
+        return this.a == sm1Var.tag() && rm1.c.equals(sm1Var.intEncoding());
     }
 
     @Override // java.lang.annotation.Annotation
     public final int hashCode() {
-        return (this.a ^ 14552422) + (cl1.c.hashCode() ^ 2041407134);
+        return (this.a ^ 14552422) + (rm1.c.hashCode() ^ 2041407134);
     }
 
-    @Override // defpackage.dl1
-    public final cl1 intEncoding() {
-        return cl1.c;
+    @Override // defpackage.sm1
+    public final rm1 intEncoding() {
+        return rm1.c;
     }
 
-    @Override // defpackage.dl1
+    @Override // defpackage.sm1
     public final int tag() {
         return this.a;
     }
 
     @Override // java.lang.annotation.Annotation
     public final String toString() {
-        return "@com.google.firebase.encoders.proto.Protobuf(tag=" + ((int) this.a) + "intEncoding=" + cl1.c + ')';
+        return "@com.google.firebase.encoders.proto.Protobuf(tag=" + ((int) this.a) + "intEncoding=" + rm1.c + ')';
     }
 }

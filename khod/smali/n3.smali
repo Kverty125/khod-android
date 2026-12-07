@@ -1,9 +1,9 @@
 .class public final Ln3;
 .super Lkk;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
-.implements Lc20;
+.implements Lk20;
 
 
 # instance fields
@@ -15,11 +15,11 @@
     .locals 1
 
     .line 1
-    sget-object v0, Luq1;->f:Luq1;
+    sget-object v0, Lks1;->f:Lks1;
 
     .line 2
     .line 3
-    invoke-direct {p0, v0}, Lkk;-><init>(Ld20;)V
+    invoke-direct {p0, v0}, Lkk;-><init>(Ll20;)V
 
     .line 4
     .line 5

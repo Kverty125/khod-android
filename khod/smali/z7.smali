@@ -1,15 +1,15 @@
 .class public final synthetic Lz7;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
 .implements Landroid/widget/RadioGroup$OnCheckedChangeListener;
 
 
 # instance fields
-.field public final synthetic a:Lio1;
+.field public final synthetic a:Lyp1;
 
-.field public final synthetic b:Lmo1;
+.field public final synthetic b:Lcq1;
 
 .field public final synthetic c:Ljava/util/ArrayList;
 
@@ -17,7 +17,7 @@
 
 .field public final synthetic e:Lcom/chess/assistant/MainActivity;
 
-.field public final synthetic f:Lmo1;
+.field public final synthetic f:Lcq1;
 
 .field public final synthetic g:Landroid/widget/TextView;
 
@@ -31,7 +31,7 @@
 
 .field public final synthetic ll:Landroid/widget/TextView;
 
-.field public final synthetic mm:Lhf1;
+.field public final synthetic mm:Lsg1;
 
 .field public final synthetic nn:Lg8;
 
@@ -39,7 +39,7 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(Lio1;Lmo1;Ljava/util/ArrayList;Landroid/widget/TextView;Lcom/chess/assistant/MainActivity;Lmo1;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/TextView;Lhf1;Lg8;Landroid/widget/Spinner;)V
+.method public synthetic constructor <init>(Lyp1;Lcq1;Ljava/util/ArrayList;Landroid/widget/TextView;Lcom/chess/assistant/MainActivity;Lcq1;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/TextView;Lsg1;Lg8;Landroid/widget/Spinner;)V
     .locals 0
 
     .line 1
@@ -48,11 +48,11 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lz7;->a:Lio1;
+    iput-object p1, p0, Lz7;->a:Lyp1;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lz7;->b:Lmo1;
+    iput-object p2, p0, Lz7;->b:Lcq1;
 
     .line 7
     .line 8
@@ -68,7 +68,7 @@
 
     .line 13
     .line 14
-    iput-object p6, p0, Lz7;->f:Lmo1;
+    iput-object p6, p0, Lz7;->f:Lcq1;
 
     .line 15
     .line 16
@@ -96,7 +96,7 @@
 
     .line 27
     .line 28
-    iput-object p13, p0, Lz7;->mm:Lhf1;
+    iput-object p13, p0, Lz7;->mm:Lsg1;
 
     .line 29
     .line 30
@@ -122,11 +122,11 @@
     .line 2
     .line 3
     .line 4
-    iget-object p1, p0, Lz7;->a:Lio1;
+    iget-object p1, p0, Lz7;->a:Lyp1;
 
     .line 5
     .line 6
-    iget-boolean p1, p1, Lio1;->c:Z
+    iget-boolean p1, p1, Lyp1;->c:Z
 
     .line 7
     .line 8
@@ -212,11 +212,11 @@
 
     .line 43
     :cond_3
-    sget-object p1, Lx50;->h:Lvc0;
+    sget-object p1, Le60;->h:Lhd0;
 
     .line 44
     .line 45
-    invoke-virtual {p1, v1}, Lvc0;->get(I)Ljava/lang/Object;
+    invoke-virtual {p1, v1}, Lhd0;->get(I)Ljava/lang/Object;
 
     .line 46
     .line 47
@@ -224,11 +224,11 @@
     move-result-object p1
 
     .line 49
-    iget-object v9, p0, Lz7;->b:Lmo1;
+    iget-object v9, p0, Lz7;->b:Lcq1;
 
     .line 50
     .line 51
-    iput-object p1, v9, Lmo1;->c:Ljava/lang/Object;
+    iput-object p1, v9, Lcq1;->c:Ljava/lang/Object;
 
     .line 52
     .line 53
@@ -240,7 +240,7 @@
 
     .line 56
     .line 57
-    iget-object v2, p0, Lz7;->f:Lmo1;
+    iget-object v2, p0, Lz7;->f:Lcq1;
 
     .line 58
     .line 59
@@ -268,12 +268,12 @@
 
     .line 70
     .line 71
-    invoke-static/range {v0 .. v9}, Lrm1;->f3(Landroid/widget/TextView;Landroid/content/Context;Lmo1;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/TextView;Lmo1;)V
+    invoke-static/range {v0 .. v9}, Lyz1;->j2(Landroid/widget/TextView;Landroid/content/Context;Lcq1;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/TextView;Lcq1;)V
 
     .line 72
     .line 73
     .line 74
-    iget-object p1, p0, Lz7;->mm:Lhf1;
+    iget-object p1, p0, Lz7;->mm:Lsg1;
 
     .line 75
     .line 76
@@ -285,7 +285,7 @@
 
     .line 79
     .line 80
-    invoke-static {p1, v2, p2, p0, v9}, Lrm1;->g2(Lhf1;Lmo1;Lg8;Landroid/widget/Spinner;Lmo1;)V
+    invoke-static {p1, v2, p2, p0, v9}, Lyz1;->go(Lsg1;Lcq1;Lg8;Landroid/widget/Spinner;Lcq1;)V
 
     .line 81
     .line 82

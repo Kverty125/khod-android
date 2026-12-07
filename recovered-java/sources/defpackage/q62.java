@@ -1,14 +1,11 @@
 package defpackage;
 
-import java.util.concurrent.CancellationException;
+import java.util.List;
+import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class q62 extends CancellationException {
-    public final transient r62 c;
-
-    public q62(String str, r62 r62Var) {
-        super(str);
-        this.c = r62Var;
-    }
+public abstract class q62 {
+    public static final List a = uy.h3(75, 100, 125, 150);
+    public static final Map b = x01.h1(new yg1((char) 9812, "king"), new yg1((char) 9813, "queen"), new yg1((char) 9814, "rook"), new yg1((char) 9815, "bishop"), new yg1((char) 9816, "knight"));
 }

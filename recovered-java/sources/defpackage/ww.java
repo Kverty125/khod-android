@@ -2,7 +2,7 @@ package defpackage;
 
 import java.util.ListIterator;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ww extends vv implements ListIterator {
     public final /* synthetic */ yy f;
@@ -13,7 +13,7 @@ public final class ww extends vv implements ListIterator {
         this.f = yyVar;
         int iB = yyVar.b();
         if (i < 0 || i > iB) {
-            e40.mm(in0.mm(i, iB, "index: ", ", size: "));
+            m40.mm(uj0.mm(i, iB, "index: ", ", size: "));
             throw null;
         }
         this.d = i;
@@ -37,7 +37,7 @@ public final class ww extends vv implements ListIterator {
     @Override // java.util.ListIterator
     public final Object previous() {
         if (!hasPrevious()) {
-            e40.kk();
+            m40.kk();
             return null;
         }
         int i = this.d - 1;

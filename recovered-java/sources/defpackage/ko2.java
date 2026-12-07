@@ -1,16 +1,23 @@
 package defpackage;
 
-import java.util.Collections;
-import java.util.Map;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ko2 {
-    public static final ko2 a;
+public final class ko2 implements Runnable {
+    public final lp2 c;
+    public final jp2 d;
 
-    static {
-        ko2 ko2Var = new ko2();
-        Map map = Collections.EMPTY_MAP;
-        a = ko2Var;
+    public ko2(lp2 lp2Var, jp2 jp2Var) {
+        this.c = lp2Var;
+        this.d = jp2Var;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        if (this.c.c == this) {
+            jp2 jp2Var = this.d;
+            if (to2.ii.g0(this.c, this, lp2.h(jp2Var))) {
+                lp2.jj(this.c);
+            }
+        }
     }
 }

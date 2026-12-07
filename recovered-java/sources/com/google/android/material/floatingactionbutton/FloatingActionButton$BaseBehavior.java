@@ -5,37 +5,37 @@ import android.content.res.TypedArray;
 import android.util.AttributeSet;
 import android.view.View;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
-import defpackage.mm1;
-import defpackage.u10;
-import defpackage.x10;
+import defpackage.c20;
+import defpackage.co1;
+import defpackage.f20;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public class FloatingActionButton$BaseBehavior<T> extends u10 {
+public class FloatingActionButton$BaseBehavior<T> extends c20 {
     public FloatingActionButton$BaseBehavior(Context context, AttributeSet attributeSet) {
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, mm1.d);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, co1.d);
         typedArrayObtainStyledAttributes.getBoolean(0, true);
         typedArrayObtainStyledAttributes.recycle();
     }
 
-    @Override // defpackage.u10
+    @Override // defpackage.c20
     public final boolean e(View view) {
         throw new ClassCastException();
     }
 
-    @Override // defpackage.u10
-    public final void g(x10 x10Var) {
-        if (x10Var.h == 0) {
-            x10Var.h = 80;
+    @Override // defpackage.c20
+    public final void g(f20 f20Var) {
+        if (f20Var.h == 0) {
+            f20Var.h = 80;
         }
     }
 
-    @Override // defpackage.u10
+    @Override // defpackage.c20
     public final boolean h(CoordinatorLayout coordinatorLayout, View view, View view2) {
         throw new ClassCastException();
     }
 
-    @Override // defpackage.u10
+    @Override // defpackage.c20
     public final boolean kk(CoordinatorLayout coordinatorLayout, View view, int i) {
         throw new ClassCastException();
     }

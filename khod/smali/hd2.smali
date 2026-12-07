@@ -1,101 +1,409 @@
 .class public final Lhd2;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Lkd2;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final a:Landroid/widget/LinearLayout;
+.field public d:Lv5;
 
-.field public final b:Landroid/widget/LinearLayout;
+.field public e:F
 
-.field public final c:Landroid/widget/EditText;
+.field public f:Lv5;
 
-.field public final d:Landroid/widget/ScrollView;
+.field public g:F
 
-.field public final e:Landroid/widget/Button;
+.field public h:F
 
-.field public final f:Landroid/widget/TextView;
+.field public ii:F
 
-.field public final g:Landroid/widget/LinearLayout;
+.field public jj:F
 
-.field public final h:Landroid/widget/LinearLayout;
+.field public kk:F
 
-.field public final ii:Landroid/widget/TextView;
+.field public ll:Landroid/graphics/Paint$Cap;
 
-.field public final jj:Landroid/widget/Button;
+.field public mm:Landroid/graphics/Paint$Join;
 
-.field public final kk:Landroid/widget/TextView;
-
-.field public final ll:Landroid/view/View;
-
-.field public final mm:Landroid/widget/ImageButton;
+.field public nn:F
 
 
-# direct methods
-.method public constructor <init>(Landroid/widget/LinearLayout;Landroid/widget/LinearLayout;Landroid/widget/Button;Landroid/widget/ImageButton;Landroid/widget/EditText;Landroid/widget/ScrollView;Landroid/widget/Button;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/LinearLayout;Landroid/widget/LinearLayout;Landroid/widget/TextView;Landroid/widget/Button;Landroid/widget/TextView;Landroid/view/View;Landroid/widget/ImageButton;Landroid/widget/TextView;Landroid/widget/LinearLayout;)V
-    .locals 0
+# virtual methods
+.method public final a()Z
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iget-object v0, p0, Lhd2;->f:Lv5;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lhd2;->a:Landroid/widget/LinearLayout;
+    invoke-virtual {v0}, Lv5;->d()Z
 
+    .line 4
     .line 5
     .line 6
-    iput-object p2, p0, Lhd2;->b:Landroid/widget/LinearLayout;
+    move-result v0
 
     .line 7
+    if-nez v0, :cond_0
+
     .line 8
-    iput-object p5, p0, Lhd2;->c:Landroid/widget/EditText;
-
     .line 9
+    iget-object p0, p0, Lhd2;->d:Lv5;
+
     .line 10
-    iput-object p6, p0, Lhd2;->d:Landroid/widget/ScrollView;
-
     .line 11
-    .line 12
-    iput-object p7, p0, Lhd2;->e:Landroid/widget/Button;
+    invoke-virtual {p0}, Lv5;->d()Z
 
+    .line 12
     .line 13
     .line 14
-    iput-object p8, p0, Lhd2;->f:Landroid/widget/TextView;
+    move-result p0
 
     .line 15
-    .line 16
-    iput-object p10, p0, Lhd2;->g:Landroid/widget/LinearLayout;
+    if-nez p0, :cond_0
 
+    .line 16
     .line 17
+    const/4 p0, 0x0
+
     .line 18
-    iput-object p11, p0, Lhd2;->h:Landroid/widget/LinearLayout;
+    return p0
 
     .line 19
-    .line 20
-    iput-object p12, p0, Lhd2;->ii:Landroid/widget/TextView;
+    :cond_0
+    const/4 p0, 0x1
 
+    .line 20
+    return p0
+.end method
+
+.method public final b([I)Z
+    .locals 5
+
+    .line 1
+    iget-object v0, p0, Lhd2;->f:Lv5;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lv5;->d()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v1
+
+    .line 7
+    const/4 v2, 0x1
+
+    .line 8
+    const/4 v3, 0x0
+
+    .line 9
+    if-eqz v1, :cond_0
+
+    .line 10
+    .line 11
+    iget-object v1, v0, Lv5;->c:Ljava/lang/Object;
+
+    .line 12
+    .line 13
+    check-cast v1, Landroid/content/res/ColorStateList;
+
+    .line 14
+    .line 15
+    invoke-virtual {v1}, Landroid/content/res/ColorStateList;->getDefaultColor()I
+
+    .line 16
+    .line 17
+    .line 18
+    move-result v4
+
+    .line 19
+    invoke-virtual {v1, p1, v4}, Landroid/content/res/ColorStateList;->getColorForState([II)I
+
+    .line 20
     .line 21
     .line 22
-    iput-object p13, p0, Lhd2;->jj:Landroid/widget/Button;
+    move-result v1
 
     .line 23
+    iget v4, v0, Lv5;->a:I
+
     .line 24
-    iput-object p14, p0, Lhd2;->kk:Landroid/widget/TextView;
-
     .line 25
+    if-eq v1, v4, :cond_0
+
     .line 26
-    iput-object p15, p0, Lhd2;->ll:Landroid/view/View;
-
     .line 27
-    .line 28
-    move-object/from16 p1, p16
+    iput v1, v0, Lv5;->a:I
 
+    .line 28
     .line 29
+    move v0, v2
+
     .line 30
-    iput-object p1, p0, Lhd2;->mm:Landroid/widget/ImageButton;
+    goto :goto_0
 
     .line 31
+    :cond_0
+    move v0, v3
+
     .line 32
+    :goto_0
+    iget-object p0, p0, Lhd2;->d:Lv5;
+
+    .line 33
+    .line 34
+    invoke-virtual {p0}, Lv5;->d()Z
+
+    .line 35
+    .line 36
+    .line 37
+    move-result v1
+
+    .line 38
+    if-eqz v1, :cond_1
+
+    .line 39
+    .line 40
+    iget-object v1, p0, Lv5;->c:Ljava/lang/Object;
+
+    .line 41
+    .line 42
+    check-cast v1, Landroid/content/res/ColorStateList;
+
+    .line 43
+    .line 44
+    invoke-virtual {v1}, Landroid/content/res/ColorStateList;->getDefaultColor()I
+
+    .line 45
+    .line 46
+    .line 47
+    move-result v4
+
+    .line 48
+    invoke-virtual {v1, p1, v4}, Landroid/content/res/ColorStateList;->getColorForState([II)I
+
+    .line 49
+    .line 50
+    .line 51
+    move-result p1
+
+    .line 52
+    iget v1, p0, Lv5;->a:I
+
+    .line 53
+    .line 54
+    if-eq p1, v1, :cond_1
+
+    .line 55
+    .line 56
+    iput p1, p0, Lv5;->a:I
+
+    .line 57
+    .line 58
+    goto :goto_1
+
+    .line 59
+    :cond_1
+    move v2, v3
+
+    .line 60
+    :goto_1
+    or-int/2addr v0, v2
+
+    .line 61
+    return v0
+.end method
+
+.method public getFillAlpha()F
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lhd2;->h:F
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public getFillColor()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lhd2;->f:Lv5;
+
+    .line 2
+    .line 3
+    iget p0, p0, Lv5;->a:I
+
+    .line 4
+    .line 5
+    return p0
+.end method
+
+.method public getStrokeAlpha()F
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lhd2;->g:F
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public getStrokeColor()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lhd2;->d:Lv5;
+
+    .line 2
+    .line 3
+    iget p0, p0, Lv5;->a:I
+
+    .line 4
+    .line 5
+    return p0
+.end method
+
+.method public getStrokeWidth()F
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lhd2;->e:F
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public getTrimPathEnd()F
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lhd2;->jj:F
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public getTrimPathOffset()F
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lhd2;->kk:F
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public getTrimPathStart()F
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lhd2;->ii:F
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public setFillAlpha(F)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lhd2;->h:F
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setFillColor(I)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lhd2;->f:Lv5;
+
+    .line 2
+    .line 3
+    iput p1, p0, Lv5;->a:I
+
+    .line 4
+    .line 5
+    return-void
+.end method
+
+.method public setStrokeAlpha(F)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lhd2;->g:F
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setStrokeColor(I)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lhd2;->d:Lv5;
+
+    .line 2
+    .line 3
+    iput p1, p0, Lv5;->a:I
+
+    .line 4
+    .line 5
+    return-void
+.end method
+
+.method public setStrokeWidth(F)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lhd2;->e:F
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setTrimPathEnd(F)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lhd2;->jj:F
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setTrimPathOffset(F)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lhd2;->kk:F
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setTrimPathStart(F)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lhd2;->ii:F
+
+    .line 2
+    .line 3
     return-void
 .end method

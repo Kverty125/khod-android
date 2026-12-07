@@ -2,7 +2,7 @@ package defpackage;
 
 /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
 /* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class dg {
     public static final dg c;
@@ -22,7 +22,7 @@ public final class dg {
         f = dgVar4;
         dg[] dgVarArr = {dgVar, dgVar2, dgVar3, dgVar4};
         g = dgVarArr;
-        oy.ll(dgVarArr);
+        r40.qq(dgVarArr);
     }
 
     public static dg valueOf(String str) {

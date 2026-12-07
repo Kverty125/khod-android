@@ -1,31 +1,53 @@
-.class public final Lz22;
+.class public interface abstract Lz22;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Landroid/view/MenuItem;
 
 
-# instance fields
-.field public final a:D
+# virtual methods
+.method public abstract a(Lx21;)Lz22;
+.end method
 
-.field public final b:D
+.method public abstract b()Lx21;
+.end method
 
+.method public abstract getAlphabeticModifiers()I
+.end method
 
-# direct methods
-.method public constructor <init>(DD)V
-    .locals 0
+.method public abstract getContentDescription()Ljava/lang/CharSequence;
+.end method
 
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+.method public abstract getIconTintList()Landroid/content/res/ColorStateList;
+.end method
 
-    .line 2
-    .line 3
-    .line 4
-    iput-wide p1, p0, Lz22;->a:D
+.method public abstract getIconTintMode()Landroid/graphics/PorterDuff$Mode;
+.end method
 
-    .line 5
-    .line 6
-    iput-wide p3, p0, Lz22;->b:D
+.method public abstract getNumericModifiers()I
+.end method
 
-    .line 7
-    .line 8
-    return-void
+.method public abstract getTooltipText()Ljava/lang/CharSequence;
+.end method
+
+.method public abstract setAlphabeticShortcut(CI)Landroid/view/MenuItem;
+.end method
+
+.method public abstract setContentDescription(Ljava/lang/CharSequence;)Lz22;
+.end method
+
+.method public abstract setIconTintList(Landroid/content/res/ColorStateList;)Landroid/view/MenuItem;
+.end method
+
+.method public abstract setIconTintMode(Landroid/graphics/PorterDuff$Mode;)Landroid/view/MenuItem;
+.end method
+
+.method public abstract setNumericShortcut(CI)Landroid/view/MenuItem;
+.end method
+
+.method public abstract setShortcut(CCII)Landroid/view/MenuItem;
+.end method
+
+.method public abstract setTooltipText(Ljava/lang/CharSequence;)Lz22;
 .end method

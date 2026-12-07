@@ -1,29 +1,18 @@
 package defpackage;
 
-import android.util.SparseArray;
+import android.view.CollapsibleActionView;
+import android.view.View;
+import android.widget.FrameLayout;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class y21 {
-    public final SparseArray a;
-    public k92 b;
+public final class y21 extends FrameLayout implements sy {
+    public final CollapsibleActionView c;
 
-    public y21(int i) {
-        this.a = new SparseArray(i);
-    }
-
-    public final void a(k92 k92Var, int i, int i2) {
-        int iA = k92Var.a(i);
-        SparseArray sparseArray = this.a;
-        y21 y21Var = (y21) sparseArray.get(iA);
-        if (y21Var == null) {
-            y21Var = new y21(1);
-            sparseArray.put(k92Var.a(i), y21Var);
-        }
-        if (i2 > i) {
-            y21Var.a(k92Var, i + 1, i2);
-        } else {
-            y21Var.b = k92Var;
-        }
+    /* JADX WARN: Multi-variable type inference failed */
+    public y21(View view) {
+        super(view.getContext());
+        this.c = (CollapsibleActionView) view;
+        addView(view);
     }
 }

@@ -1,203 +1,142 @@
 .class public final Ltx;
-.super Lec1;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Ljava/lang/Object;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Lzx;
 
 
 # instance fields
-.field public final synthetic d:B
-
-.field public final synthetic e:Ljava/lang/Object;
+.field public final a:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(Lcom/chess/assistant/classroom/ClassroomActivity;)V
-    .locals 1
+.method public constructor <init>(Ljava/lang/String;)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x0
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
-    iput-byte v0, p0, Ltx;->d:B
-
     .line 3
     .line 4
-    iput-object p1, p0, Ltx;->e:Ljava/lang/Object;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
     .line 6
-    const/4 p1, 0x1
-
     .line 7
-    invoke-direct {p0, p1}, Lec1;-><init>(Z)V
+    iput-object p1, p0, Ltx;->a:Ljava/lang/String;
 
     .line 8
     .line 9
-    .line 10
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Ljava/lang/Object;B)V
-    .locals 0
-
-    .line 11
-    iput-byte p2, p0, Ltx;->d:B
-
-    iput-object p1, p0, Ltx;->e:Ljava/lang/Object;
-
-    const/4 p1, 0x0
-
-    invoke-direct {p0, p1}, Lec1;-><init>(Z)V
-
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()V
+.method public final equals(Ljava/lang/Object;)Z
     .locals 3
 
     .line 1
-    iget-byte v0, p0, Ltx;->d:B
+    const/4 v0, 0x1
 
     .line 2
-    .line 3
-    const/4 v1, 0x1
+    if-ne p0, p1, :cond_0
 
+    .line 3
     .line 4
-    iget-object p0, p0, Ltx;->e:Ljava/lang/Object;
+    return v0
 
     .line 5
+    :cond_0
+    instance-of v1, p1, Ltx;
+
     .line 6
-    packed-switch v0, :pswitch_data_0
-
     .line 7
-    .line 8
-    .line 9
-    check-cast p0, Loo0;
+    const/4 v2, 0x0
 
+    .line 8
+    if-nez v1, :cond_1
+
+    .line 9
     .line 10
+    return v2
+
     .line 11
-    sget-object v0, Lno0;->e:Lno0;
+    :cond_1
+    check-cast p1, Ltx;
 
     .line 12
     .line 13
-    invoke-virtual {p0, v0}, Loo0;->jj(Lno0;)V
+    iget-object p0, p0, Ltx;->a:Ljava/lang/String;
 
     .line 14
     .line 15
-    .line 16
-    return-void
+    iget-object p1, p1, Ltx;->a:Ljava/lang/String;
 
+    .line 16
     .line 17
-    :pswitch_0
-    check-cast p0, Lwi0;
+    invoke-static {p0, p1}, Lyq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 18
     .line 19
-    invoke-virtual {p0, v1}, Lwi0;->xx(Z)Z
-
     .line 20
+    move-result p0
+
     .line 21
+    if-nez p0, :cond_2
+
     .line 22
-    iget-object v0, p0, Lwi0;->h:Ltx;
-
     .line 23
+    return v2
+
     .line 24
-    iget-boolean v0, v0, Lec1;->a:Z
+    :cond_2
+    return v0
+.end method
 
-    .line 25
-    .line 26
-    if-eqz v0, :cond_0
+.method public final hashCode()I
+    .locals 0
 
-    .line 27
-    .line 28
-    invoke-virtual {p0}, Lwi0;->c2()Z
+    .line 1
+    iget-object p0, p0, Ltx;->a:Ljava/lang/String;
 
-    .line 29
-    .line 30
-    .line 31
-    goto :goto_0
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
 
-    .line 32
-    :cond_0
-    iget-object p0, p0, Lwi0;->g:Lkc1;
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
 
-    .line 33
-    .line 34
-    invoke-virtual {p0}, Lkc1;->c()V
+    .line 7
+    return p0
+.end method
 
-    .line 35
-    .line 36
-    .line 37
-    :goto_0
-    return-void
+.method public final toString()Ljava/lang/String;
+    .locals 2
 
-    .line 38
-    :pswitch_1
-    check-cast p0, Lcom/chess/assistant/classroom/ClassroomActivity;
+    .line 1
+    const-string v0, "NewActivityForm(recordId="
 
-    .line 39
-    .line 40
-    iget-object v0, p0, Lcom/chess/assistant/classroom/ClassroomActivity;->b1:Ljava/util/ArrayList;
+    .line 2
+    .line 3
+    const-string v1, ")"
 
-    .line 41
-    .line 42
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+    .line 4
+    .line 5
+    iget-object p0, p0, Ltx;->a:Ljava/lang/String;
 
-    .line 43
-    .line 44
-    .line 45
-    move-result v2
+    .line 6
+    .line 7
+    invoke-static {v0, p0, v1}, Lfy1;->mm(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    .line 46
-    if-le v2, v1, :cond_1
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p0
 
-    .line 47
-    .line 48
-    invoke-virtual {p0}, Lcom/chess/assistant/classroom/ClassroomActivity;->c2()V
-
-    .line 49
-    .line 50
-    .line 51
-    invoke-static {v0}, Loy;->qq(Ljava/util/List;)I
-
-    .line 52
-    .line 53
-    .line 54
-    move-result v1
-
-    .line 55
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
-
-    .line 56
-    .line 57
-    .line 58
-    invoke-virtual {p0}, Lcom/chess/assistant/classroom/ClassroomActivity;->e0()V
-
-    .line 59
-    .line 60
-    .line 61
-    goto :goto_1
-
-    .line 62
-    :cond_1
-    invoke-virtual {p0}, Lcom/chess/assistant/classroom/ClassroomActivity;->c2()V
-
-    .line 63
-    .line 64
-    .line 65
-    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
-
-    .line 66
-    .line 67
-    .line 68
-    :goto_1
-    return-void
-
-    .line 69
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 11
+    return-object p0
 .end method

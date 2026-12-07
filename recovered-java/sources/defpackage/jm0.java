@@ -1,35 +1,41 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class jm0 {
-    public static final jm0 c;
-    public static final jm0 d;
-    public static final jm0 e;
-    public static final jm0 f;
-    public static final /* synthetic */ jm0[] g;
+    public final vl0 a;
+    public final String b;
+    public final int c;
 
-    static {
-        jm0 jm0Var = new jm0("ADD", 0);
-        c = jm0Var;
-        jm0 jm0Var2 = new jm0("REPLACE", 1);
-        d = jm0Var2;
-        jm0 jm0Var3 = new jm0("SAME", 2);
-        e = jm0Var3;
-        jm0 jm0Var4 = new jm0("KEEP", 3);
-        f = jm0Var4;
-        jm0[] jm0VarArr = {jm0Var, jm0Var2, jm0Var3, jm0Var4};
-        g = jm0VarArr;
-        oy.ll(jm0VarArr);
+    public jm0(vl0 vl0Var, String str, int i) {
+        this.a = vl0Var;
+        this.b = str;
+        this.c = i;
     }
 
-    public static jm0 valueOf(String str) {
-        return (jm0) Enum.valueOf(jm0.class, str);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof jm0)) {
+            return false;
+        }
+        jm0 jm0Var = (jm0) obj;
+        return this.a.equals(jm0Var.a) && yq0.a(this.b, jm0Var.b) && this.c == jm0Var.c;
     }
 
-    public static jm0[] values() {
-        return (jm0[]) g.clone();
+    public final int hashCode() {
+        int iHashCode = this.a.hashCode() * 31;
+        String str = this.b;
+        return Integer.hashCode(this.c) + ((iHashCode + (str == null ? 0 : str.hashCode())) * 31);
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("Parsed(record=");
+        sb.append(this.a);
+        sb.append(", partial=");
+        sb.append(this.b);
+        sb.append(", dropped=");
+        return uj0.pp(sb, this.c, ")");
     }
 }

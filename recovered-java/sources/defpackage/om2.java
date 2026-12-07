@@ -1,22 +1,16 @@
 package defpackage;
 
-import java.util.concurrent.Executor;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class om2 {
-    public static final om2 d = new om2();
-    public final Runnable a;
-    public final Executor b;
-    public om2 c;
+public final class om2 extends Exception {
+    public final l00 c;
 
-    public om2() {
-        this.a = null;
-        this.b = null;
-    }
-
-    public om2(Runnable runnable, Executor executor) {
-        this.a = runnable;
-        this.b = executor;
+    public om2(l00 l00Var) {
+        if ((l00Var.d == 0 || l00Var.e == null) ? false : true) {
+            this.c = l00Var;
+        } else {
+            m40.qq("ResolvableConnectionException can only be created with a connection result containing a resolution.");
+            throw null;
+        }
     }
 }

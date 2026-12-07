@@ -1,27 +1,28 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.concurrent.ScheduledFuture;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class bn implements dn {
-    public final wv0 a;
+public final class bn implements i81 {
+    public final /* synthetic */ byte a;
+    public final Object b;
 
-    public bn(wv0 wv0Var) {
-        wv0Var.getClass();
-        this.a = wv0Var;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        return (obj instanceof bn) && jq0.b(this.a, ((bn) obj).a);
-    }
-
-    public final int hashCode() {
-        return this.a.hashCode();
+    public /* synthetic */ bn(Object obj, byte b) {
+        this.a = b;
+        this.b = obj;
     }
 
     public final String toString() {
-        return "Complete(move=" + this.a + ")";
+        byte b = this.a;
+        Object obj = this.b;
+        switch (b) {
+            case 0:
+                return "CancelFutureOnCancel[" + ((ScheduledFuture) obj) + ']';
+            case 1:
+                return "CancelHandler.UserSupplied[" + ((rk0) obj).getClass().getSimpleName() + '@' + r40.ww(this) + ']';
+            default:
+                return "DisposeOnCancel[" + ((qd0) obj) + ']';
+        }
     }
 }

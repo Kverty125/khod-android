@@ -13,7 +13,7 @@ import android.view.inputmethod.InputConnection;
 import android.widget.CheckedTextView;
 import com.aero.khod.R;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class q4 extends CheckedTextView {
     public final r4 c;
@@ -26,8 +26,8 @@ public final class q4 extends CheckedTextView {
         int resourceId;
         int resourceId2;
         super(context, attributeSet, R.attr.checkedTextViewStyle);
-        t62.a(context);
-        a62.a(this, getContext());
+        p82.a(context);
+        x72.a(this, getContext());
         v6 v6Var = new v6(this);
         this.e = v6Var;
         v6Var.f(attributeSet, R.attr.checkedTextViewStyle);
@@ -37,32 +37,32 @@ public final class q4 extends CheckedTextView {
         l1Var.kk(attributeSet, R.attr.checkedTextViewStyle);
         this.c = new r4(this);
         Context context2 = getContext();
-        int[] iArr = nm1.ll;
-        rf2 rf2VarD3 = rf2.d3(R.attr.checkedTextViewStyle, 0, context2, attributeSet, iArr);
-        TypedArray typedArray = (TypedArray) rf2VarD3.e;
-        qc2.nn(this, getContext(), iArr, attributeSet, (TypedArray) rf2VarD3.e, R.attr.checkedTextViewStyle);
+        int[] iArr = do1.ll;
+        ph2 ph2VarE2 = ph2.e2(R.attr.checkedTextViewStyle, 0, context2, attributeSet, iArr);
+        TypedArray typedArray = (TypedArray) ph2VarE2.e;
+        le2.nn(this, getContext(), iArr, attributeSet, (TypedArray) ph2VarE2.e, R.attr.checkedTextViewStyle);
         try {
             if (typedArray.hasValue(1) && (resourceId2 = typedArray.getResourceId(1, 0)) != 0) {
                 try {
-                    setCheckMarkDrawable(iq0.rr(getContext(), resourceId2));
+                    setCheckMarkDrawable(yq0.pp(getContext(), resourceId2));
                 } catch (Resources.NotFoundException unused) {
                     if (typedArray.hasValue(0)) {
-                        setCheckMarkDrawable(iq0.rr(getContext(), resourceId));
+                        setCheckMarkDrawable(yq0.pp(getContext(), resourceId));
                     }
                 }
             } else if (typedArray.hasValue(0) && (resourceId = typedArray.getResourceId(0, 0)) != 0) {
-                setCheckMarkDrawable(iq0.rr(getContext(), resourceId));
+                setCheckMarkDrawable(yq0.pp(getContext(), resourceId));
             }
             if (typedArray.hasValue(2)) {
-                setCheckMarkTintList(rf2VarD3.yy(2));
+                setCheckMarkTintList(ph2VarE2.a1(2));
             }
             if (typedArray.hasValue(3)) {
-                setCheckMarkTintMode(y80.c(typedArray.getInt(3, -1), null));
+                setCheckMarkTintMode(f90.c(typedArray.getInt(3, -1), null));
             }
-            rf2VarD3.f0();
+            ph2VarE2.f3();
             getEmojiTextViewHelper().b(attributeSet, R.attr.checkedTextViewStyle);
         } catch (Throwable th) {
-            rf2VarD3.f0();
+            ph2VarE2.f3();
             throw th;
         }
     }
@@ -96,7 +96,7 @@ public final class q4 extends CheckedTextView {
 
     @Override // android.widget.TextView
     public ActionMode.Callback getCustomSelectionActionModeCallback() {
-        return j40.on(super.getCustomSelectionActionModeCallback());
+        return yz1.of(super.getCustomSelectionActionModeCallback());
     }
 
     public ColorStateList getSupportBackgroundTintList() {
@@ -142,7 +142,7 @@ public final class q4 extends CheckedTextView {
     @Override // android.widget.TextView, android.view.View
     public final InputConnection onCreateInputConnection(EditorInfo editorInfo) {
         InputConnection inputConnectionOnCreateInputConnection = super.onCreateInputConnection(editorInfo);
-        aq0.b2(editorInfo, inputConnectionOnCreateInputConnection, this);
+        xq0.a0(editorInfo, inputConnectionOnCreateInputConnection, this);
         return inputConnectionOnCreateInputConnection;
     }
 
@@ -204,7 +204,7 @@ public final class q4 extends CheckedTextView {
 
     @Override // android.widget.TextView
     public void setCustomSelectionActionModeCallback(ActionMode.Callback callback) {
-        super.setCustomSelectionActionModeCallback(j40.he(callback, this));
+        super.setCustomSelectionActionModeCallback(yz1.l(callback, this));
     }
 
     public void setEmojiCompatEnabled(boolean z) {
@@ -266,6 +266,6 @@ public final class q4 extends CheckedTextView {
 
     @Override // android.widget.CheckedTextView
     public void setCheckMarkDrawable(int i) {
-        setCheckMarkDrawable(iq0.rr(getContext(), i));
+        setCheckMarkDrawable(yq0.pp(getContext(), i));
     }
 }

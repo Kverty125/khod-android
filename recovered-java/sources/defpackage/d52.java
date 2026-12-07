@@ -1,42 +1,47 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX WARN: Enum visitor error
+jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r0v1 d52[], still in use, count: 1, list:
+  (r0v1 d52[]) from 0x003e: INVOKE (r0v1 d52[]) STATIC call: r40.qq(java.lang.Enum[]):hd0 A[MD:(java.lang.Enum[]):hd0 (m)] (LINE:63)
+    at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
+    at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
+    at jadx.core.utils.InsnRemover.lambda$unbindInsns$1(InsnRemover.java:101)
+    at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+    at jadx.core.utils.InsnRemover.unbindInsns(InsnRemover.java:100)
+    at jadx.core.utils.InsnRemover.removeAllAndUnbind(InsnRemover.java:257)
+    at jadx.core.dex.visitors.EnumVisitor.convertToEnum(EnumVisitor.java:187)
+    at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:102)
+ */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class d52 implements Runnable {
-    public final /* synthetic */ byte c = 1;
-    public final /* synthetic */ f52 d;
-    public final /* synthetic */ String e;
+public final class d52 {
+    SCAN("scan", 1, false),
+    REVIEW("review", 1, false),
+    ANSWER("answer", 1, true),
+    HINT("hint", 3, true);
 
-    public /* synthetic */ d52(f52 f52Var, String str) {
-        this.d = f52Var;
-        this.e = str;
+    public final String c;
+    public final byte d;
+    public final boolean e;
+
+    static {
+        r40.qq(d52VarArr);
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.c;
-        String str = this.e;
-        f52 f52Var = this.d;
-        switch (b) {
-            case 0:
-                if (jq0.b(str, "assistant-teacher-" + f52Var.mm)) {
-                    f52Var.d();
-                    f52Var.a(false);
-                }
-                break;
-            default:
-                if (f52Var.ii == null) {
-                    if (jq0.b(str, "assistant-teacher-" + f52Var.mm)) {
-                        f52Var.d();
-                        f52Var.a(false);
-                    }
-                }
-                break;
-        }
+    /* JADX WARN: Multi-variable type inference failed */
+    public d52(String str, int i, boolean z) {
+        super(str, i);
+        this.c = str;
+        this.d = i;
+        this.e = z;
     }
 
-    public /* synthetic */ d52(String str, f52 f52Var) {
-        this.e = str;
-        this.d = f52Var;
+    public static d52 valueOf(String str) {
+        return (d52) Enum.valueOf(d52.class, str);
+    }
+
+    public static d52[] values() {
+        return (d52[]) jj.clone();
     }
 }

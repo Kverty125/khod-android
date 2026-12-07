@@ -1,6 +1,6 @@
 .class public final synthetic Ls4;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -55,332 +55,337 @@
     .line 7
     .line 8
     .line 9
-    new-instance v0, Ln8;
+    :try_start_0
+    sget-object v0, Ls02;->a:Ls02;
 
     .line 10
     .line 11
-    invoke-direct {v0, v1}, Ln8;-><init>(B)V
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 12
     .line 13
     .line 14
-    sget-object v1, Loy;->f:Lq90;
+    const/4 v0, 0x6
 
     .line 15
+    invoke-static {p0, v0}, Ls02;->c(Landroid/content/Context;I)Lr02;
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
     .line 16
-    const/4 v2, 0x0
-
     .line 17
-    invoke-static {p0, v0, v1, v2}, Loy;->to(Landroid/content/Context;Ljava/util/concurrent/Executor;Ltk1;Z)V
-
     .line 18
-    .line 19
-    .line 20
+    :catch_0
     return-void
 
-    .line 21
+    .line 19
     :pswitch_0
-    new-instance v3, Ljava/util/concurrent/ThreadPoolExecutor;
+    new-instance v0, Ln8;
+
+    .line 20
+    .line 21
+    invoke-direct {v0, v1}, Ln8;-><init>(B)V
 
     .line 22
     .line 23
-    new-instance v9, Ljava/util/concurrent/LinkedBlockingQueue;
-
     .line 24
+    sget-object v1, Lkm2;->c:Lz90;
+
     .line 25
-    invoke-direct {v9}, Ljava/util/concurrent/LinkedBlockingQueue;-><init>()V
-
     .line 26
+    const/4 v2, 0x0
+
     .line 27
+    invoke-static {p0, v0, v1, v2}, Lkm2;->f2(Landroid/content/Context;Ljava/util/concurrent/Executor;Lim1;Z)V
+
     .line 28
-    const/4 v4, 0x0
-
     .line 29
-    const/4 v5, 0x1
-
     .line 30
-    const-wide/16 v6, 0x0
+    return-void
 
     .line 31
+    :pswitch_1
+    new-instance v3, Ljava/util/concurrent/ThreadPoolExecutor;
+
     .line 32
-    sget-object v8, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
-
     .line 33
-    .line 34
-    invoke-direct/range {v3 .. v9}, Ljava/util/concurrent/ThreadPoolExecutor;-><init>(IIJLjava/util/concurrent/TimeUnit;Ljava/util/concurrent/BlockingQueue;)V
+    new-instance v9, Ljava/util/concurrent/LinkedBlockingQueue;
 
+    .line 34
     .line 35
+    invoke-direct {v9}, Ljava/util/concurrent/LinkedBlockingQueue;-><init>()V
+
     .line 36
     .line 37
-    new-instance v0, Ls4;
-
     .line 38
+    const/4 v4, 0x0
+
     .line 39
-    const/4 v1, 0x3
+    const/4 v5, 0x1
 
     .line 40
-    invoke-direct {v0, p0, v1}, Ls4;-><init>(Landroid/content/Context;B)V
+    const-wide/16 v6, 0x0
 
     .line 41
     .line 42
-    .line 43
-    invoke-virtual {v3, v0}, Ljava/util/concurrent/ThreadPoolExecutor;->execute(Ljava/lang/Runnable;)V
+    sget-object v8, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
 
+    .line 43
     .line 44
+    invoke-direct/range {v3 .. v9}, Ljava/util/concurrent/ThreadPoolExecutor;-><init>(IIJLjava/util/concurrent/TimeUnit;Ljava/util/concurrent/BlockingQueue;)V
+
     .line 45
     .line 46
-    return-void
-
     .line 47
-    :pswitch_1
-    :try_start_0
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    new-instance v0, Ls4;
 
     .line 48
     .line 49
+    const/4 v1, 0x3
+
     .line 50
-    invoke-static {p0}, Lfn0;->oo(Landroid/content/Context;)V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    invoke-direct {v0, p0, v1}, Ls4;-><init>(Landroid/content/Context;B)V
 
     .line 51
     .line 52
     .line 53
-    :catchall_0
-    return-void
+    invoke-virtual {v3, v0}, Ljava/util/concurrent/ThreadPoolExecutor;->execute(Ljava/lang/Runnable;)V
 
     .line 54
-    :pswitch_2
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
-
     .line 55
     .line 56
-    const/16 v2, 0x21
+    return-void
 
     .line 57
-    .line 58
-    if-lt v0, v2, :cond_6
+    :pswitch_2
+    :try_start_1
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 58
     .line 59
     .line 60
-    new-instance v3, Landroid/content/ComponentName;
+    invoke-static {p0}, Lrn0;->oo(Landroid/content/Context;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     .line 61
     .line 62
-    const-string v4, "androidx.appcompat.app.AppLocalesMetadataHolderService"
-
     .line 63
+    :catchall_0
+    return-void
+
     .line 64
-    invoke-direct {v3, p0, v4}, Landroid/content/ComponentName;-><init>(Landroid/content/Context;Ljava/lang/String;)V
+    :pswitch_3
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 65
     .line 66
-    .line 67
-    invoke-virtual {p0}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+    const/16 v2, 0x21
 
+    .line 67
     .line 68
+    if-lt v0, v2, :cond_6
+
     .line 69
     .line 70
-    move-result-object v4
+    new-instance v3, Landroid/content/ComponentName;
 
     .line 71
-    invoke-virtual {v4, v3}, Landroid/content/pm/PackageManager;->getComponentEnabledSetting(Landroid/content/ComponentName;)I
-
     .line 72
+    const-string v4, "androidx.appcompat.app.AppLocalesMetadataHolderService"
+
     .line 73
     .line 74
-    move-result v4
+    invoke-direct {v3, p0, v4}, Landroid/content/ComponentName;-><init>(Landroid/content/Context;Ljava/lang/String;)V
 
     .line 75
-    if-eq v4, v1, :cond_6
-
     .line 76
     .line 77
-    const-string v4, "locale"
+    invoke-virtual {p0}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
 
     .line 78
     .line 79
-    if-lt v0, v2, :cond_2
-
     .line 80
+    move-result-object v4
+
     .line 81
-    sget-object v0, Ly4;->ii:Lx8;
+    invoke-virtual {v4, v3}, Landroid/content/pm/PackageManager;->getComponentEnabledSetting(Landroid/content/ComponentName;)I
 
     .line 82
     .line 83
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 84
+    move-result v4
+
     .line 85
+    if-eq v4, v1, :cond_6
+
     .line 86
-    new-instance v2, Ls8;
-
     .line 87
-    .line 88
-    invoke-direct {v2, v0}, Ls8;-><init>(Lx8;)V
+    const-string v4, "locale"
 
+    .line 88
     .line 89
+    if-lt v0, v2, :cond_2
+
     .line 90
     .line 91
-    :cond_0
-    invoke-virtual {v2}, Ls8;->hasNext()Z
+    sget-object v0, Ly4;->ii:Lx8;
 
     .line 92
     .line 93
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 94
-    move-result v0
-
     .line 95
-    if-eqz v0, :cond_1
-
     .line 96
-    .line 97
-    invoke-virtual {v2}, Ls8;->next()Ljava/lang/Object;
+    new-instance v2, Ls8;
 
+    .line 97
     .line 98
+    invoke-direct {v2, v0}, Ls8;-><init>(Lx8;)V
+
     .line 99
     .line 100
-    move-result-object v0
-
     .line 101
-    check-cast v0, Ljava/lang/ref/WeakReference;
+    :cond_0
+    invoke-virtual {v2}, Ls8;->hasNext()Z
 
     .line 102
     .line 103
-    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
-
     .line 104
-    .line 105
-    .line 106
-    move-result-object v0
+    move-result v0
 
+    .line 105
+    if-eqz v0, :cond_1
+
+    .line 106
     .line 107
-    check-cast v0, Ly4;
+    invoke-virtual {v2}, Ls8;->next()Ljava/lang/Object;
 
     .line 108
     .line 109
-    if-eqz v0, :cond_0
-
     .line 110
+    move-result-object v0
+
     .line 111
-    check-cast v0, Lm5;
+    check-cast v0, Ljava/lang/ref/WeakReference;
 
     .line 112
     .line 113
-    iget-object v0, v0, Lm5;->mm:Landroid/content/Context;
+    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
 
     .line 114
     .line 115
-    if-eqz v0, :cond_0
-
     .line 116
+    move-result-object v0
+
     .line 117
-    invoke-virtual {v0, v4}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+    check-cast v0, Ly4;
 
     .line 118
     .line 119
-    .line 120
-    move-result-object v0
+    if-eqz v0, :cond_0
 
+    .line 120
     .line 121
-    goto :goto_0
+    check-cast v0, Lm5;
 
     .line 122
-    :cond_1
-    const/4 v0, 0x0
-
     .line 123
-    :goto_0
-    if-eqz v0, :cond_3
+    iget-object v0, v0, Lm5;->mm:Landroid/content/Context;
 
     .line 124
     .line 125
-    invoke-static {v0}, Lu4;->a(Ljava/lang/Object;)Landroid/os/LocaleList;
+    if-eqz v0, :cond_0
 
     .line 126
     .line 127
+    invoke-virtual {v0, v4}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
     .line 128
+    .line 129
+    .line 130
     move-result-object v0
 
-    .line 129
-    new-instance v2, Low0;
-
-    .line 130
     .line 131
-    new-instance v5, Lpw0;
+    goto :goto_0
 
     .line 132
+    :cond_1
+    const/4 v0, 0x0
+
     .line 133
-    invoke-direct {v5, v0}, Lpw0;-><init>(Landroid/os/LocaleList;)V
+    :goto_0
+    if-eqz v0, :cond_3
 
     .line 134
     .line 135
-    .line 136
-    invoke-direct {v2, v5}, Low0;-><init>(Lpw0;)V
+    invoke-static {v0}, Lu4;->a(Ljava/lang/Object;)Landroid/os/LocaleList;
 
+    .line 136
     .line 137
     .line 138
+    move-result-object v0
+
     .line 139
-    goto :goto_1
+    new-instance v2, Ldx0;
 
     .line 140
-    :cond_2
-    sget-object v2, Ly4;->e:Low0;
-
     .line 141
+    new-instance v5, Lex0;
+
     .line 142
-    if-nez v2, :cond_4
-
     .line 143
-    .line 144
-    :cond_3
-    sget-object v2, Low0;->b:Low0;
+    invoke-direct {v5, v0}, Lex0;-><init>(Landroid/os/LocaleList;)V
 
+    .line 144
     .line 145
     .line 146
-    :cond_4
-    :goto_1
-    iget-object v0, v2, Low0;->a:Lpw0;
+    invoke-direct {v2, v5}, Ldx0;-><init>(Lex0;)V
 
     .line 147
     .line 148
-    iget-object v0, v0, Lpw0;->a:Landroid/os/LocaleList;
-
     .line 149
+    goto :goto_1
+
     .line 150
-    invoke-virtual {v0}, Landroid/os/LocaleList;->isEmpty()Z
+    :cond_2
+    sget-object v2, Ly4;->e:Ldx0;
 
     .line 151
     .line 152
-    .line 153
-    move-result v0
+    if-nez v2, :cond_4
 
+    .line 153
     .line 154
-    if-eqz v0, :cond_5
+    :cond_3
+    sget-object v2, Ldx0;->b:Ldx0;
 
     .line 155
     .line 156
-    invoke-static {p0}, Lj40;->i0(Landroid/content/Context;)Ljava/lang/String;
+    :cond_4
+    :goto_1
+    iget-object v0, v2, Ldx0;->a:Lex0;
 
     .line 157
     .line 158
-    .line 159
-    move-result-object v0
+    iget-object v0, v0, Lex0;->a:Landroid/os/LocaleList;
 
+    .line 159
     .line 160
-    invoke-virtual {p0, v4}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+    invoke-virtual {v0}, Landroid/os/LocaleList;->isEmpty()Z
 
     .line 161
     .line 162
     .line 163
-    move-result-object v2
+    move-result v0
 
     .line 164
-    if-eqz v2, :cond_5
+    if-eqz v0, :cond_5
 
     .line 165
     .line 166
-    invoke-static {v0}, Lt4;->a(Ljava/lang/String;)Landroid/os/LocaleList;
+    invoke-static {p0}, Lr40;->e3(Landroid/content/Context;)Ljava/lang/String;
 
     .line 167
     .line 168
@@ -388,35 +393,56 @@
     move-result-object v0
 
     .line 170
-    invoke-static {v2, v0}, Lu4;->b(Ljava/lang/Object;Landroid/os/LocaleList;)V
+    invoke-virtual {p0, v4}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
 
     .line 171
     .line 172
     .line 173
-    :cond_5
-    invoke-virtual {p0}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+    move-result-object v2
 
     .line 174
+    if-eqz v2, :cond_5
+
     .line 175
     .line 176
-    move-result-object p0
+    invoke-static {v0}, Lt4;->a(Ljava/lang/String;)Landroid/os/LocaleList;
 
     .line 177
-    invoke-virtual {p0, v3, v1, v1}, Landroid/content/pm/PackageManager;->setComponentEnabledSetting(Landroid/content/ComponentName;II)V
-
     .line 178
     .line 179
+    move-result-object v0
+
     .line 180
-    :cond_6
-    sput-boolean v1, Ly4;->h:Z
+    invoke-static {v2, v0}, Lu4;->b(Ljava/lang/Object;Landroid/os/LocaleList;)V
 
     .line 181
     .line 182
+    .line 183
+    :cond_5
+    invoke-virtual {p0}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+
+    .line 184
+    .line 185
+    .line 186
+    move-result-object p0
+
+    .line 187
+    invoke-virtual {p0, v3, v1, v1}, Landroid/content/pm/PackageManager;->setComponentEnabledSetting(Landroid/content/ComponentName;II)V
+
+    .line 188
+    .line 189
+    .line 190
+    :cond_6
+    sput-boolean v1, Ly4;->h:Z
+
+    .line 191
+    .line 192
     return-void
 
-    .line 183
+    .line 193
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_3
         :pswitch_2
         :pswitch_1
         :pswitch_0

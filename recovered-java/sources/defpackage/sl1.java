@@ -1,27 +1,62 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class sl1 {
-    public final long a;
-    public final v9 b;
-    public final String c;
-    public final long d;
-    public final String e;
-    public String f;
-    public la2 g;
-    public int h;
-    public String ii;
-    public String jj;
+    public final List a;
 
-    public sl1(long j, v9 v9Var, String str, long j2, String str2, String str3) {
-        str3.getClass();
-        this.a = j;
-        this.b = v9Var;
-        this.c = str;
-        this.d = j2;
-        this.e = str2;
-        this.f = str3;
-        this.g = la2.c;
+    public sl1(List list) {
+        this.a = list;
+    }
+
+    public final ql1 a(int i) {
+        Object next;
+        ArrayList arrayList = new ArrayList();
+        for (Object obj : this.a) {
+            if (((ql1) obj).a == i) {
+                arrayList.add(obj);
+            }
+        }
+        Iterator it = arrayList.iterator();
+        if (it.hasNext()) {
+            next = it.next();
+            if (it.hasNext()) {
+                int i2 = ((ql1) next).b;
+                do {
+                    Object next2 = it.next();
+                    int i3 = ((ql1) next2).b;
+                    if (i2 < i3) {
+                        next = next2;
+                        i2 = i3;
+                    }
+                } while (it.hasNext());
+            }
+        } else {
+            next = null;
+        }
+        ql1 ql1Var = (ql1) next;
+        if (ql1Var == null || ql1Var.b < 8 || ql1Var.c.isEmpty() || (ql1Var.d == null && ql1Var.e == null)) {
+            return null;
+        }
+        return ql1Var;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this != obj) {
+            return (obj instanceof sl1) && this.a.equals(((sl1) obj).a);
+        }
+        return true;
+    }
+
+    public final int hashCode() {
+        return this.a.hashCode();
+    }
+
+    public final String toString() {
+        return "ProbeSearch(lines=" + this.a + ")";
     }
 }

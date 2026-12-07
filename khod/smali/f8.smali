@@ -1,17 +1,17 @@
 .class public final synthetic Lf8;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 # interfaces
 .implements Landroid/view/View$OnClickListener;
 
 
 # instance fields
-.field public final synthetic c:Lmo1;
+.field public final synthetic c:Lcq1;
 
-.field public final synthetic d:Lmo1;
+.field public final synthetic d:Lcq1;
 
-.field public final synthetic e:Lio1;
+.field public final synthetic e:Lyp1;
 
 .field public final synthetic f:Ljava/util/ArrayList;
 
@@ -49,7 +49,7 @@
 
 .field public final synthetic ww:Landroid/widget/TextView;
 
-.field public final synthetic xx:Lhf1;
+.field public final synthetic xx:Lsg1;
 
 .field public final synthetic yy:Lg8;
 
@@ -57,17 +57,17 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(Lg8;Lhf1;Lio1;Lmo1;Lmo1;Landroid/widget/CheckBox;Landroid/widget/CheckBox;Landroid/widget/CheckBox;Landroid/widget/CheckBox;Landroid/widget/CheckBox;Landroid/widget/CheckBox;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/Spinner;Landroid/widget/Spinner;Landroid/widget/Spinner;Landroid/widget/Spinner;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/TextView;Lcom/chess/assistant/MainActivity;Ljava/util/ArrayList;)V
+.method public synthetic constructor <init>(Lg8;Lsg1;Lyp1;Lcq1;Lcq1;Landroid/widget/CheckBox;Landroid/widget/CheckBox;Landroid/widget/CheckBox;Landroid/widget/CheckBox;Landroid/widget/CheckBox;Landroid/widget/CheckBox;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/Spinner;Landroid/widget/Spinner;Landroid/widget/Spinner;Landroid/widget/Spinner;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/TextView;Lcom/chess/assistant/MainActivity;Ljava/util/ArrayList;)V
     .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p4, p0, Lf8;->c:Lmo1;
+    iput-object p4, p0, Lf8;->c:Lcq1;
 
-    iput-object p5, p0, Lf8;->d:Lmo1;
+    iput-object p5, p0, Lf8;->d:Lcq1;
 
-    iput-object p3, p0, Lf8;->e:Lio1;
+    iput-object p3, p0, Lf8;->e:Lyp1;
 
     move-object/from16 p3, p24
 
@@ -121,7 +121,7 @@
 
     iput-object p3, p0, Lf8;->ww:Landroid/widget/TextView;
 
-    iput-object p2, p0, Lf8;->xx:Lhf1;
+    iput-object p2, p0, Lf8;->xx:Lsg1;
 
     iput-object p1, p0, Lf8;->yy:Lg8;
 
@@ -142,24 +142,24 @@
 
     .line 2
     .line 3
-    new-instance v1, Lje1;
+    new-instance v1, Ltf1;
 
     .line 4
     .line 5
-    invoke-direct {v1}, Lje1;-><init>()V
+    invoke-direct {v1}, Ltf1;-><init>()V
 
     .line 6
     .line 7
     .line 8
-    iget-object v6, v0, Lf8;->c:Lmo1;
+    iget-object v6, v0, Lf8;->c:Lcq1;
 
     .line 9
     .line 10
-    iput-object v1, v6, Lmo1;->c:Ljava/lang/Object;
+    iput-object v1, v6, Lcq1;->c:Ljava/lang/Object;
 
     .line 11
     .line 12
-    sget-object v1, Lx50;->d:Lq90;
+    sget-object v1, Le60;->d:Lz90;
 
     .line 13
     .line 14
@@ -168,15 +168,15 @@
     .line 15
     .line 16
     .line 17
-    sget-object v1, Lx50;->e:Lx50;
+    sget-object v1, Le60;->e:Le60;
 
     .line 18
     .line 19
-    iget-object v5, v0, Lf8;->d:Lmo1;
+    iget-object v5, v0, Lf8;->d:Lcq1;
 
     .line 20
     .line 21
-    iput-object v1, v5, Lmo1;->c:Ljava/lang/Object;
+    iput-object v1, v5, Lcq1;->c:Ljava/lang/Object;
 
     .line 22
     .line 23
@@ -184,11 +184,11 @@
 
     .line 24
     .line 25
-    iget-object v3, v0, Lf8;->xx:Lhf1;
+    iget-object v3, v0, Lf8;->xx:Lsg1;
 
     .line 26
     .line 27
-    iget-object v4, v0, Lf8;->e:Lio1;
+    iget-object v4, v0, Lf8;->e:Lyp1;
 
     .line 28
     .line 29
@@ -308,7 +308,7 @@
 
     .line 86
     .line 87
-    invoke-static/range {v2 .. v25}, Lrm1;->h0(Lg8;Lhf1;Lio1;Lmo1;Lmo1;Landroid/widget/CheckBox;Landroid/widget/CheckBox;Landroid/widget/CheckBox;Landroid/widget/CheckBox;Landroid/widget/CheckBox;Landroid/widget/CheckBox;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/Spinner;Landroid/widget/Spinner;Landroid/widget/Spinner;Landroid/widget/Spinner;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/TextView;Lcom/chess/assistant/MainActivity;Ljava/util/ArrayList;)V
+    invoke-static/range {v2 .. v25}, Lyz1;->to(Lg8;Lsg1;Lyp1;Lcq1;Lcq1;Landroid/widget/CheckBox;Landroid/widget/CheckBox;Landroid/widget/CheckBox;Landroid/widget/CheckBox;Landroid/widget/CheckBox;Landroid/widget/CheckBox;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/SeekBar;Landroid/widget/Spinner;Landroid/widget/Spinner;Landroid/widget/Spinner;Landroid/widget/Spinner;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/TextView;Lcom/chess/assistant/MainActivity;Ljava/util/ArrayList;)V
 
     .line 88
     .line 89

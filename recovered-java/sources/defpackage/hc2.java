@@ -1,40 +1,35 @@
 package defpackage;
 
-import android.os.Build;
-import android.view.View;
-import android.view.WindowInsets;
-import java.util.WeakHashMap;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class hc2 implements View.OnApplyWindowInsetsListener {
-    public ze2 a = null;
-    public final /* synthetic */ View b;
-    public final /* synthetic */ dc1 c;
+public final class hc2 {
+    public static final hc2 c;
+    public static final hc2 d;
+    public static final hc2 e;
+    public static final hc2 f;
+    public static final /* synthetic */ hc2[] g;
 
-    public hc2(View view, dc1 dc1Var) {
-        this.b = view;
-        this.c = dc1Var;
+    static {
+        hc2 hc2Var = new hc2("QUEUED", 0);
+        c = hc2Var;
+        hc2 hc2Var2 = new hc2("UPLOADING", 1);
+        d = hc2Var2;
+        hc2 hc2Var3 = new hc2("DONE", 2);
+        e = hc2Var3;
+        hc2 hc2Var4 = new hc2("FAILED", 3);
+        f = hc2Var4;
+        hc2[] hc2VarArr = {hc2Var, hc2Var2, hc2Var3, hc2Var4};
+        g = hc2VarArr;
+        r40.qq(hc2VarArr);
     }
 
-    @Override // android.view.View.OnApplyWindowInsetsListener
-    public WindowInsets onApplyWindowInsets(View view, WindowInsets windowInsets) {
-        ze2 ze2VarG = ze2.g(windowInsets, view);
-        int i = Build.VERSION.SDK_INT;
-        dc1 dc1Var = this.c;
-        if (i < 30) {
-            ic2.a(windowInsets, this.b);
-            if (ze2VarG.equals(this.a)) {
-                return dc1Var.e(view, ze2VarG).f();
-            }
-        }
-        this.a = ze2VarG;
-        ze2 ze2VarE = dc1Var.e(view, ze2VarG);
-        if (i >= 30) {
-            return ze2VarE.f();
-        }
-        WeakHashMap weakHashMap = qc2.a;
-        gc2.c(view);
-        return ze2VarE.f();
+    public static hc2 valueOf(String str) {
+        return (hc2) Enum.valueOf(hc2.class, str);
+    }
+
+    public static hc2[] values() {
+        return (hc2[]) g.clone();
     }
 }

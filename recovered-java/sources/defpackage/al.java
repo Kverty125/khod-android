@@ -1,23 +1,32 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class al {
-    public final char a;
-    public final int b;
-    public final boolean c;
-    public final float d;
-    public final byte[] e;
-    public final short[] f;
+    public static final al c;
+    public static final al d;
+    public static final al e;
+    public static final /* synthetic */ al[] f;
 
-    public al(char c, int i, boolean z, float f, byte[] bArr, short[] sArr) {
-        bArr.getClass();
-        sArr.getClass();
-        this.a = c;
-        this.b = i;
-        this.c = z;
-        this.d = f;
-        this.e = bArr;
-        this.f = sArr;
+    static {
+        al alVar = new al("OK", 0);
+        c = alVar;
+        al alVar2 = new al("SAME", 1);
+        d = alVar2;
+        al alVar3 = new al("FAR", 2);
+        e = alVar3;
+        al[] alVarArr = {alVar, alVar2, alVar3};
+        f = alVarArr;
+        r40.qq(alVarArr);
+    }
+
+    public static al valueOf(String str) {
+        return (al) Enum.valueOf(al.class, str);
+    }
+
+    public static al[] values() {
+        return (al[]) f.clone();
     }
 }

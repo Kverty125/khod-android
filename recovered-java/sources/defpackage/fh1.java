@@ -1,57 +1,41 @@
 package defpackage;
 
-import android.content.Context;
-import android.os.Handler;
-import android.os.Looper;
-import android.view.ContextThemeWrapper;
-import android.widget.LinearLayout;
-import android.widget.TextView;
-import com.aero.khod.R;
+import java.util.Locale;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class fh1 {
-    public final Context a;
-    public final p9 b;
-    public final Handler c;
-    public LinearLayout d;
-    public final dh1 e;
+    public static final fh1 a = new fh1();
 
-    public fh1(Context context) {
-        this.a = context;
-        q9 q9Var = q9.a;
-        this.b = q9.h(context);
-        this.c = new Handler(Looper.getMainLooper());
-        this.e = new dh1(this, (byte) 0);
-    }
-
-    public static TextView a(ContextThemeWrapper contextThemeWrapper, int i, String str, uj0 uj0Var) {
-        String string = contextThemeWrapper.getString(i);
-        string.getClass();
-        TextView textViewZ = uq1.Z(contextThemeWrapper, string, 15.0f, 800, R.color.rb_on);
-        textViewZ.setGravity(17);
-        textViewZ.setTag(str);
-        textViewZ.setBackground(uq1.t(contextThemeWrapper, uq1.D(contextThemeWrapper, contextThemeWrapper.getColor(R.color.rb_ac), 22), 22));
-        textViewZ.setClickable(true);
-        textViewZ.setOnClickListener(new dl(uj0Var, (byte) 7));
-        return textViewZ;
-    }
-
-    public static LinearLayout.LayoutParams b(ContextThemeWrapper contextThemeWrapper, int i) {
-        LinearLayout.LayoutParams layoutParams = new LinearLayout.LayoutParams(0, (int) ((44.0f * contextThemeWrapper.getResources().getDisplayMetrics().density) + 0.5f), 1.0f);
-        layoutParams.setMarginStart((int) ((Integer.valueOf(i).floatValue() * contextThemeWrapper.getResources().getDisplayMetrics().density) + 0.5f));
-        return layoutParams;
-    }
-
-    public final void c() {
-        this.c.removeCallbacks(this.e);
-        LinearLayout linearLayout = this.d;
-        if (linearLayout != null) {
-            this.d = null;
-            try {
-                this.b.removeView(linearLayout);
-            } catch (Throwable unused) {
-            }
+    public static int a(String str) {
+        Pattern patternCompile = Pattern.compile("^P(\\d+)([DWMY])$");
+        patternCompile.getClass();
+        Locale locale = Locale.US;
+        locale.getClass();
+        String upperCase = str.toUpperCase(locale);
+        upperCase.getClass();
+        Matcher matcher = patternCompile.matcher(upperCase);
+        matcher.getClass();
+        m11 m11Var = !matcher.matches() ? null : new m11(matcher, upperCase);
+        if (m11Var == null) {
+            return 0;
         }
+        int i = Integer.parseInt((String) ((l11) m11Var.a()).get(1));
+        String str2 = (String) ((l11) m11Var.a()).get(2);
+        int iHashCode = str2.hashCode();
+        if (iHashCode != 68) {
+            if (iHashCode != 77) {
+                if (iHashCode == 87 && str2.equals("W")) {
+                    return i * 7;
+                }
+            } else if (str2.equals("M")) {
+                return i * 30;
+            }
+        } else if (str2.equals("D")) {
+            return i;
+        }
+        return i * 365;
     }
 }

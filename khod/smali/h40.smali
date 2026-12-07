@@ -1,112 +1,180 @@
-.class public final Lh40;
+.class public final synthetic Lh40;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+
+# interfaces
+.implements Landroid/content/DialogInterface$OnDismissListener;
 
 
 # instance fields
-.field public final a:Landroid/content/Context;
+.field public final synthetic c:Lyp1;
 
-.field public final b:Ljava/lang/String;
+.field public final synthetic d:Landroid/content/Context;
 
-.field public final c:Ld12;
+.field public final synthetic e:Laq1;
 
-.field public final d:Lap0;
+.field public final synthetic f:Z
 
-.field public final e:Ljava/util/ArrayList;
-
-.field public final f:Z
-
-.field public final g:I
-
-.field public final h:Ljava/util/concurrent/Executor;
-
-.field public final ii:Ljava/util/concurrent/Executor;
-
-.field public final jj:Z
-
-.field public final kk:Z
-
-.field public final ll:Ljava/util/LinkedHashSet;
+.field public final synthetic g:Lgk0;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Ljava/lang/String;Ld12;Lap0;Ljava/util/ArrayList;ZILjava/util/concurrent/Executor;Ljava/util/concurrent/Executor;ZZLjava/util/LinkedHashSet;Ljava/util/ArrayList;Ljava/util/ArrayList;)V
+.method public synthetic constructor <init>(Lyp1;Landroid/content/Context;Laq1;ZLgk0;)V
     .locals 0
 
     .line 1
-    if-eqz p7, :cond_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-virtual {p8}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 4
+    iput-object p1, p0, Lh40;->c:Lyp1;
+
     .line 5
     .line 6
-    invoke-virtual {p9}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iput-object p2, p0, Lh40;->d:Landroid/content/Context;
 
     .line 7
     .line 8
-    .line 9
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p3, p0, Lh40;->e:Laq1;
 
+    .line 9
     .line 10
+    iput-boolean p4, p0, Lh40;->f:Z
+
     .line 11
     .line 12
-    iput-object p1, p0, Lh40;->a:Landroid/content/Context;
+    iput-object p5, p0, Lh40;->g:Lgk0;
 
     .line 13
     .line 14
-    iput-object p2, p0, Lh40;->b:Ljava/lang/String;
+    return-void
+.end method
 
+
+# virtual methods
+.method public final onDismiss(Landroid/content/DialogInterface;)V
+    .locals 3
+
+    .line 1
+    iget-object p1, p0, Lh40;->d:Landroid/content/Context;
+
+    .line 2
+    .line 3
+    iget-object v0, p0, Lh40;->c:Lyp1;
+
+    .line 4
+    .line 5
+    iget-boolean v1, v0, Lyp1;->c:Z
+
+    .line 6
+    .line 7
+    if-eqz v1, :cond_0
+
+    .line 8
+    .line 9
+    return-void
+
+    .line 10
+    :cond_0
+    const/4 v1, 0x1
+
+    .line 11
+    iput-boolean v1, v0, Lyp1;->c:Z
+
+    .line 12
+    .line 13
+    const-string v0, "cancel"
+
+    .line 14
     .line 15
+    iget-object v1, p0, Lh40;->e:Laq1;
+
     .line 16
-    iput-object p3, p0, Lh40;->c:Ld12;
-
     .line 17
+    iget v1, v1, Laq1;->c:I
+
     .line 18
-    iput-object p4, p0, Lh40;->d:Lap0;
-
     .line 19
+    iget-boolean v2, p0, Lh40;->f:Z
+
     .line 20
-    iput-object p5, p0, Lh40;->e:Ljava/util/ArrayList;
-
     .line 21
-    .line 22
-    iput-boolean p6, p0, Lh40;->f:Z
+    invoke-static {v1, v0, v2}, Lz90;->u(ILjava/lang/String;Z)Ljava/util/List;
 
+    .line 22
     .line 23
     .line 24
-    iput p7, p0, Lh40;->g:I
+    move-result-object v0
 
     .line 25
+    :try_start_0
+    sget-object v1, Lg72;->ii:Lgt1;
+
     .line 26
-    iput-object p8, p0, Lh40;->h:Ljava/util/concurrent/Executor;
-
     .line 27
-    .line 28
-    iput-object p9, p0, Lh40;->ii:Ljava/util/concurrent/Executor;
+    invoke-virtual {v1, p1}, Lgt1;->c(Landroid/content/Context;)Lg72;
 
+    .line 28
     .line 29
     .line 30
-    iput-boolean p10, p0, Lh40;->jj:Z
+    move-result-object p1
 
     .line 31
-    .line 32
-    iput-boolean p11, p0, Lh40;->kk:Z
+    const-string v1, "ui_action"
 
+    .line 32
     .line 33
+    const/4 v2, 0x0
+
     .line 34
-    iput-object p12, p0, Lh40;->ll:Ljava/util/LinkedHashSet;
+    new-array v2, v2, [Lyg1;
 
     .line 35
     .line 36
-    return-void
+    invoke-interface {v0, v2}, Ljava/util/Collection;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
 
     .line 37
-    :cond_0
-    const/4 p0, 0x0
-
     .line 38
-    throw p0
+    .line 39
+    move-result-object v0
+
+    .line 40
+    check-cast v0, [Lyg1;
+
+    .line 41
+    .line 42
+    array-length v2, v0
+
+    .line 43
+    invoke-static {v0, v2}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+
+    .line 44
+    .line 45
+    .line 46
+    move-result-object v0
+
+    .line 47
+    check-cast v0, [Lyg1;
+
+    .line 48
+    .line 49
+    invoke-virtual {p1, v1, v0}, Lg72;->d(Ljava/lang/String;[Lyg1;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 50
+    .line 51
+    .line 52
+    :catchall_0
+    iget-object p0, p0, Lh40;->g:Lgk0;
+
+    .line 53
+    .line 54
+    invoke-interface {p0}, Lgk0;->a()Ljava/lang/Object;
+
+    .line 55
+    .line 56
+    .line 57
+    return-void
 .end method

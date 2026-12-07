@@ -8,15 +8,15 @@ import android.util.TypedValue;
 import android.view.View;
 import android.widget.FrameLayout;
 import defpackage.a5;
-import defpackage.b21;
-import defpackage.c10;
-import defpackage.cd2;
-import defpackage.g72;
+import defpackage.c92;
 import defpackage.i;
+import defpackage.i10;
 import defpackage.in;
 import defpackage.m5;
+import defpackage.t21;
+import defpackage.xe2;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public class ContentFrameLayout extends FrameLayout {
     public TypedValue c;
@@ -26,7 +26,7 @@ public class ContentFrameLayout extends FrameLayout {
     public TypedValue g;
     public TypedValue h;
     public final Rect ii;
-    public c10 jj;
+    public i10 jj;
 
     public ContentFrameLayout(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, 0);
@@ -96,9 +96,9 @@ public class ContentFrameLayout extends FrameLayout {
     @Override // android.view.ViewGroup, android.view.View
     public final void onAttachedToWindow() {
         super.onAttachedToWindow();
-        c10 c10Var = this.jj;
-        if (c10Var != null) {
-            c10Var.getClass();
+        i10 i10Var = this.jj;
+        if (i10Var != null) {
+            i10Var.getClass();
         }
     }
 
@@ -106,13 +106,13 @@ public class ContentFrameLayout extends FrameLayout {
     public final void onDetachedFromWindow() {
         i iVar;
         super.onDetachedFromWindow();
-        c10 c10Var = this.jj;
-        if (c10Var != null) {
-            m5 m5Var = ((a5) c10Var).d;
+        i10 i10Var = this.jj;
+        if (i10Var != null) {
+            m5 m5Var = ((a5) i10Var).d;
             ActionBarOverlayLayout actionBarOverlayLayout = m5Var.ss;
             if (actionBarOverlayLayout != null) {
                 actionBarOverlayLayout.kk();
-                ActionMenuView actionMenuView = ((g72) actionBarOverlayLayout.g).a.c;
+                ActionMenuView actionMenuView = ((c92) actionBarOverlayLayout.g).a.c;
                 if (actionMenuView != null && (iVar = actionMenuView.vv) != null) {
                     iVar.d();
                     in inVar = iVar.vv;
@@ -131,13 +131,13 @@ public class ContentFrameLayout extends FrameLayout {
                 }
                 m5Var.xx = null;
             }
-            cd2 cd2Var = m5Var.zz;
-            if (cd2Var != null) {
-                cd2Var.b();
+            xe2 xe2Var = m5Var.zz;
+            if (xe2Var != null) {
+                xe2Var.b();
             }
-            b21 b21Var = m5Var.yy(0).h;
-            if (b21Var != null) {
-                b21Var.c(true);
+            t21 t21Var = m5Var.yy(0).h;
+            if (t21Var != null) {
+                t21Var.c(true);
             }
         }
     }
@@ -279,8 +279,8 @@ public class ContentFrameLayout extends FrameLayout {
         }
     }
 
-    public void setAttachListener(c10 c10Var) {
-        this.jj = c10Var;
+    public void setAttachListener(i10 i10Var) {
+        this.jj = i10Var;
     }
 
     public ContentFrameLayout(Context context) {

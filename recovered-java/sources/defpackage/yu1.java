@@ -1,35 +1,22 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class yu1 {
-    public iq0 a = new yq1();
-    public iq0 b = new yq1();
-    public iq0 c = new yq1();
-    public iq0 d = new yq1();
-    public b20 e = new h(0.0f);
-    public b20 f = new h(0.0f);
-    public b20 g = new h(0.0f);
-    public b20 h = new h(0.0f);
-    public q90 ii = new q90();
-    public q90 jj = new q90();
-    public q90 kk = new q90();
-    public q90 ll = new q90();
+public final class yu1 extends t10 {
+    public /* synthetic */ Object f;
+    public final /* synthetic */ cv1 g;
+    public int h;
 
-    public final zu1 a() {
-        zu1 zu1Var = new zu1();
-        zu1Var.a = this.a;
-        zu1Var.b = this.b;
-        zu1Var.c = this.c;
-        zu1Var.d = this.d;
-        zu1Var.e = this.e;
-        zu1Var.f = this.f;
-        zu1Var.g = this.g;
-        zu1Var.h = this.h;
-        zu1Var.ii = this.ii;
-        zu1Var.jj = this.jj;
-        zu1Var.kk = this.kk;
-        zu1Var.ll = this.ll;
-        return zu1Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public yu1(cv1 cv1Var, t10 t10Var) {
+        super(t10Var);
+        this.g = cv1Var;
+    }
+
+    @Override // defpackage.gd
+    public final Object kk(Object obj) {
+        this.f = obj;
+        this.h |= Integer.MIN_VALUE;
+        return this.g.b(this);
     }
 }

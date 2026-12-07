@@ -1,33 +1,30 @@
-.class public final synthetic Le51;
+.class public final Le51;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-# interfaces
-.implements Luj0;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public final synthetic c:B
+.field public final a:Ljava/lang/String;
 
-.field public final synthetic d:Lf51;
+.field public final b:D
 
 
 # direct methods
-.method public synthetic constructor <init>(Lf51;B)V
+.method public constructor <init>(DLjava/lang/String;)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Le51;->c:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Le51;->d:Lf51;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p3, p0, Le51;->a:Ljava/lang/String;
 
+    .line 5
     .line 6
+    iput-wide p1, p0, Le51;->b:D
+
     .line 7
     .line 8
     return-void
@@ -35,165 +32,178 @@
 
 
 # virtual methods
-.method public final a()Ljava/lang/Object;
-    .locals 5
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
 
     .line 1
-    iget-byte v0, p0, Le51;->c:B
+    if-eq p0, p1, :cond_1
 
     .line 2
     .line 3
-    iget-object p0, p0, Le51;->d:Lf51;
+    instance-of v0, p1, Le51;
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    check-cast p1, Le51;
+
+    .line 8
+    .line 9
+    iget-object v0, p0, Le51;->a:Ljava/lang/String;
+
+    .line 10
+    .line 11
+    iget-object v1, p1, Le51;->a:Ljava/lang/String;
+
+    .line 12
+    .line 13
+    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v0
+
+    .line 17
+    if-eqz v0, :cond_0
+
+    .line 18
+    .line 19
+    iget-wide v0, p0, Le51;->b:D
+
+    .line 20
+    .line 21
+    iget-wide p0, p1, Le51;->b:D
+
+    .line 22
+    .line 23
+    invoke-static {v0, v1, p0, p1}, Ljava/lang/Double;->compare(DD)I
+
+    .line 24
+    .line 25
+    .line 26
+    move-result p0
+
+    .line 27
+    if-eqz p0, :cond_1
+
+    .line 28
+    .line 29
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 30
+    return p0
+
+    .line 31
+    :cond_1
+    const/4 p0, 0x1
+
+    .line 32
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Le51;->a:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    mul-int/lit8 v0, v0, 0x1f
+
+    .line 8
+    .line 9
+    iget-wide v1, p0, Le51;->b:D
+
+    .line 10
+    .line 11
+    invoke-static {v1, v2}, Ljava/lang/Double;->hashCode(D)I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result p0
+
+    .line 15
+    add-int/2addr p0, v0
+
+    .line 16
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 3
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "MoveShare(uci="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 6
     .line 7
     .line 8
-    invoke-virtual {p0}, Lf51;->c()Z
+    iget-object v1, p0, Le51;->a:Ljava/lang/String;
 
     .line 9
     .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 11
-    move-result p0
-
     .line 12
-    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
     .line 13
+    const-string v1, ", percent="
+
     .line 14
     .line 15
-    move-result-object p0
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 16
-    return-object p0
-
     .line 17
-    :pswitch_0
-    iget-object p0, p0, Lf51;->a:Landroid/content/Context;
-
     .line 18
+    iget-wide v1, p0, Le51;->b:D
+
     .line 19
-    const-string v0, "free_taste"
-
     .line 20
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
+
     .line 21
-    const/4 v1, 0x0
-
     .line 22
-    invoke-virtual {p0, v0, v1}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
-
     .line 23
+    const-string p0, ")"
+
     .line 24
     .line 25
-    move-result-object p0
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 26
-    new-instance v0, Lgq1;
-
     .line 27
     .line 28
-    new-instance v1, Lyf;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 29
     .line 30
-    invoke-direct {v1, p0}, Lyf;-><init>(Landroid/content/SharedPreferences;)V
-
     .line 31
+    move-result-object p0
+
     .line 32
-    .line 33
-    invoke-direct {v0, v1}, Lgq1;-><init>(Lyf;)V
-
-    .line 34
-    .line 35
-    .line 36
-    return-object v0
-
-    .line 37
-    :pswitch_1
-    new-instance v0, Lh32;
-
-    .line 38
-    .line 39
-    new-instance v1, Lqf2;
-
-    .line 40
-    .line 41
-    new-instance v2, Lyf;
-
-    .line 42
-    .line 43
-    iget-object v3, p0, Lf51;->a:Landroid/content/Context;
-
-    .line 44
-    .line 45
-    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 46
-    .line 47
-    .line 48
-    const/4 v4, 0x4
-
-    .line 49
-    invoke-direct {v2, v3, v4}, Lyf;-><init>(Landroid/content/Context;B)V
-
-    .line 50
-    .line 51
-    .line 52
-    new-instance v3, Li2;
-
-    .line 53
-    .line 54
-    const/16 v4, 0x18
-
-    .line 55
-    .line 56
-    invoke-direct {v3, v4}, Li2;-><init>(B)V
-
-    .line 57
-    .line 58
-    .line 59
-    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
-
-    .line 60
-    .line 61
-    .line 62
-    iput-object v2, v1, Lqf2;->c:Ljava/lang/Object;
-
-    .line 63
-    .line 64
-    iput-object v3, v1, Lqf2;->d:Ljava/lang/Object;
-
-    .line 65
-    .line 66
-    new-instance v2, Le51;
-
-    .line 67
-    .line 68
-    const/4 v3, 0x2
-
-    .line 69
-    invoke-direct {v2, p0, v3}, Le51;-><init>(Lf51;B)V
-
-    .line 70
-    .line 71
-    .line 72
-    invoke-direct {v0, v1, v2}, Lh32;-><init>(Lqf2;Le51;)V
-
-    .line 73
-    .line 74
-    .line 75
-    return-object v0
-
-    .line 76
-    nop
-
-    .line 77
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    return-object p0
 .end method

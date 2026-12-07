@@ -1,123 +1,129 @@
 .class public final Leg2;
-.super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
-
-
-# static fields
-.field public static final b:Leg2;
+.super Lfg2;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # instance fields
-.field public a:Lp30;
+.field public final e:Landroid/view/WindowInsetsAnimation;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>(Landroid/view/WindowInsetsAnimation;)V
+    .locals 4
 
     .line 1
-    new-instance v0, Leg2;
+    const/4 v0, 0x0
 
     .line 2
+    const-wide/16 v1, 0x0
+
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    const/4 v3, 0x0
+
     .line 5
+    invoke-direct {p0, v3, v0, v1, v2}, Lfg2;-><init>(ILandroid/view/animation/Interpolator;J)V
+
     .line 6
-    const/4 v1, 0x0
-
     .line 7
-    iput-object v1, v0, Leg2;->a:Lp30;
-
     .line 8
-    .line 9
-    sput-object v0, Leg2;->b:Leg2;
+    iput-object p1, p0, Leg2;->e:Landroid/view/WindowInsetsAnimation;
 
+    .line 9
     .line 10
-    .line 11
     return-void
 .end method
 
-.method public static a(Landroid/content/Context;)Lp30;
-    .locals 3
+
+# virtual methods
+.method public final a()F
+    .locals 0
 
     .line 1
-    sget-object v0, Leg2;->b:Leg2;
+    iget-object p0, p0, Leg2;->e:Landroid/view/WindowInsetsAnimation;
 
     .line 2
     .line 3
-    monitor-enter v0
+    invoke-static {p0}, Lnv1;->a(Landroid/view/WindowInsetsAnimation;)F
 
     .line 4
-    :try_start_0
-    iget-object v1, v0, Leg2;->a:Lp30;
-
     .line 5
     .line 6
-    if-nez v1, :cond_1
+    move-result p0
 
     .line 7
-    .line 8
-    invoke-virtual {p0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+    return p0
+.end method
 
-    .line 9
-    .line 10
-    .line 11
-    move-result-object v1
+.method public final b()J
+    .locals 2
 
-    .line 12
-    if-eqz v1, :cond_0
+    .line 1
+    iget-object p0, p0, Leg2;->e:Landroid/view/WindowInsetsAnimation;
 
-    .line 13
-    .line 14
-    invoke-virtual {p0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+    .line 2
+    .line 3
+    invoke-static {p0}, Lnv1;->d(Landroid/view/WindowInsetsAnimation;)J
 
-    .line 15
-    .line 16
-    .line 17
-    move-result-object p0
+    .line 4
+    .line 5
+    .line 6
+    move-result-wide v0
 
-    .line 18
-    :cond_0
-    new-instance v1, Lp30;
+    .line 7
+    return-wide v0
+.end method
 
-    .line 19
-    .line 20
-    const/4 v2, 0x0
+.method public final c()F
+    .locals 0
 
-    .line 21
-    invoke-direct {v1, p0, v2}, Lp30;-><init>(Landroid/content/Context;Z)V
+    .line 1
+    iget-object p0, p0, Leg2;->e:Landroid/view/WindowInsetsAnimation;
 
-    .line 22
-    .line 23
-    .line 24
-    iput-object v1, v0, Leg2;->a:Lp30;
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    .line 2
+    .line 3
+    invoke-static {p0}, Lnv1;->rr(Landroid/view/WindowInsetsAnimation;)F
 
-    .line 25
-    .line 26
-    :cond_1
-    monitor-exit v0
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
 
-    .line 27
-    return-object v1
+    .line 7
+    return p0
+.end method
 
-    .line 28
-    :goto_0
-    :try_start_1
-    monitor-exit v0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+.method public final d()I
+    .locals 0
 
-    .line 29
-    throw p0
+    .line 1
+    iget-object p0, p0, Leg2;->e:Landroid/view/WindowInsetsAnimation;
 
-    .line 30
-    :catchall_0
-    move-exception p0
+    .line 2
+    .line 3
+    invoke-static {p0}, Lnv1;->c(Landroid/view/WindowInsetsAnimation;)I
 
-    .line 31
-    goto :goto_0
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final e(F)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Leg2;->e:Landroid/view/WindowInsetsAnimation;
+
+    .line 2
+    .line 3
+    invoke-static {p0, p1}, Lnv1;->pp(Landroid/view/WindowInsetsAnimation;F)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
 .end method

@@ -1,49 +1,26 @@
 package defpackage;
 
-import android.content.Context;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class qj0 implements e12 {
-    public final Context c;
-    public final String d;
-    public final v5 e;
-    public final boolean f;
-    public final boolean g;
-    public final q12 h;
-    public boolean ii;
+public abstract class qj0 {
+    public static final pj0 a = pj0.a;
 
-    public qj0(Context context, String str, v5 v5Var, boolean z, boolean z2) {
-        v5Var.getClass();
-        this.c = context;
-        this.d = str;
-        this.e = v5Var;
-        this.f = z;
-        this.g = z2;
-        this.h = new q12(new pj0(this, (byte) 0));
-    }
-
-    @Override // java.io.Closeable, java.lang.AutoCloseable
-    public final void close() {
-        q12 q12Var = this.h;
-        if (q12Var.b()) {
-            ((oj0) q12Var.a()).close();
+    public static pj0 a(ui0 ui0Var) {
+        while (ui0Var != null) {
+            if (ui0Var.uu != null && ui0Var.mm) {
+                ui0Var.ii();
+            }
+            ui0Var = ui0Var.ww;
         }
+        return a;
     }
 
-    @Override // defpackage.e12
-    public final lj0 kk() {
-        return ((oj0) this.h.a()).a(true);
-    }
-
-    @Override // defpackage.e12
-    public final void setWriteAheadLoggingEnabled(boolean z) {
-        q12 q12Var = this.h;
-        if (q12Var.b()) {
-            oj0 oj0Var = (oj0) q12Var.a();
-            oj0Var.getClass();
-            oj0Var.setWriteAheadLoggingEnabled(z);
+    public static final void b(ui0 ui0Var, String str) {
+        str.getClass();
+        mj0 mj0Var = new mj0(ui0Var, "Attempting to reuse fragment " + ui0Var + " with previous ID " + str);
+        if (hj0.a3(3)) {
+            mj0Var.c.getClass();
         }
-        this.ii = z;
+        a(ui0Var).getClass();
     }
 }

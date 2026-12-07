@@ -1,36 +1,38 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class mt0 {
-    public static final mt0 c;
-    public static final mt0 d;
-    public static final mt0 e;
-    public static final mt0 f;
-    public static final mt0 g;
-    public static final /* synthetic */ mt0[] h;
+    public final kt0 a;
+    public final Double b;
+    public final Double c;
 
-    static {
-        mt0 mt0Var = new mt0("DESTROYED", 0);
-        c = mt0Var;
-        mt0 mt0Var2 = new mt0("INITIALIZED", 1);
-        d = mt0Var2;
-        mt0 mt0Var3 = new mt0("CREATED", 2);
-        e = mt0Var3;
-        mt0 mt0Var4 = new mt0("STARTED", 3);
-        f = mt0Var4;
-        mt0 mt0Var5 = new mt0("RESUMED", 4);
-        g = mt0Var5;
-        h = new mt0[]{mt0Var, mt0Var2, mt0Var3, mt0Var4, mt0Var5};
+    public mt0(kt0 kt0Var, Double d, Double d2) {
+        this.a = kt0Var;
+        this.b = d;
+        this.c = d2;
     }
 
-    public static mt0 valueOf(String str) {
-        return (mt0) Enum.valueOf(mt0.class, str);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof mt0)) {
+            return false;
+        }
+        mt0 mt0Var = (mt0) obj;
+        return this.a.equals(mt0Var.a) && yq0.a(this.b, mt0Var.b) && yq0.a(this.c, mt0Var.c);
     }
 
-    public static mt0[] values() {
-        return (mt0[]) h.clone();
+    public final int hashCode() {
+        int iHashCode = this.a.hashCode() * 31;
+        Double d = this.b;
+        int iHashCode2 = (iHashCode + (d == null ? 0 : d.hashCode())) * 31;
+        Double d2 = this.c;
+        return iHashCode2 + (d2 != null ? d2.hashCode() : 0);
+    }
+
+    public final String toString() {
+        return "Measure(board=" + this.a + ", topClock=" + this.b + ", bottomClock=" + this.c + ")";
     }
 }

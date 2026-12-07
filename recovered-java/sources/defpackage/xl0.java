@@ -1,16 +1,20 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class xl0 {
-    public final jl0 a;
-    public final String b;
-    public final int c;
+    public final int a;
+    public final int b;
+    public final wl0 c;
+    public final Double d;
+    public final Double e;
 
-    public xl0(jl0 jl0Var, String str, int i) {
-        this.a = jl0Var;
-        this.b = str;
-        this.c = i;
+    public xl0(int i, int i2, wl0 wl0Var, Double d, Double d2) {
+        this.a = i;
+        this.b = i2;
+        this.c = wl0Var;
+        this.d = d;
+        this.e = d2;
     }
 
     public final boolean equals(Object obj) {
@@ -21,21 +25,25 @@ public final class xl0 {
             return false;
         }
         xl0 xl0Var = (xl0) obj;
-        return this.a.equals(xl0Var.a) && jq0.b(this.b, xl0Var.b) && this.c == xl0Var.c;
+        return this.a == xl0Var.a && this.b == xl0Var.b && this.c == xl0Var.c && yq0.a(this.d, xl0Var.d) && yq0.a(this.e, xl0Var.e);
     }
 
     public final int hashCode() {
-        int iHashCode = this.a.hashCode() * 31;
-        String str = this.b;
-        return Integer.hashCode(this.c) + ((iHashCode + (str == null ? 0 : str.hashCode())) * 31);
+        int iHashCode = (this.c.hashCode() + uj0.d(this.b, Integer.hashCode(this.a) * 31, 31)) * 31;
+        Double d = this.d;
+        int iHashCode2 = (iHashCode + (d == null ? 0 : d.hashCode())) * 31;
+        Double d2 = this.e;
+        return iHashCode2 + (d2 != null ? d2.hashCode() : 0);
     }
 
     public final String toString() {
-        StringBuilder sb = new StringBuilder("Parsed(record=");
-        sb.append(this.a);
-        sb.append(", partial=");
-        sb.append(this.b);
-        sb.append(", dropped=");
-        return in0.pp(sb, this.c, ")");
+        StringBuilder sbRr = uj0.rr("Moment(ply=", this.a, ", side=", this.b, ", kind=");
+        sbRr.append(this.c);
+        sbRr.append(", swing=");
+        sbRr.append(this.d);
+        sbRr.append(", loss=");
+        sbRr.append(this.e);
+        sbRr.append(")");
+        return sbRr.toString();
     }
 }

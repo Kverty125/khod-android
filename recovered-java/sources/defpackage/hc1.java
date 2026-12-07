@@ -1,80 +1,75 @@
 package defpackage;
 
-import android.os.Build;
-import android.window.BackEvent;
-import android.window.OnBackAnimationCallback;
-import java.util.ListIterator;
+import android.os.SystemClock;
+import android.widget.LinearLayout;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class hc1 implements OnBackAnimationCallback {
-    public final /* synthetic */ fc1 a;
-    public final /* synthetic */ fc1 b;
-    public final /* synthetic */ gc1 c;
-    public final /* synthetic */ gc1 d;
+public final class hc1 implements Runnable {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ bd1 d;
 
-    public hc1(fc1 fc1Var, fc1 fc1Var2, gc1 gc1Var, gc1 gc1Var2) {
-        this.a = fc1Var;
-        this.b = fc1Var2;
-        this.c = gc1Var;
-        this.d = gc1Var2;
+    public /* synthetic */ hc1(bd1 bd1Var, byte b) {
+        this.c = b;
+        this.d = bd1Var;
     }
 
-    public final void onBackCancelled() {
-        this.d.a();
-    }
-
-    public final void onBackInvoked() {
-        this.c.a();
-    }
-
-    public final void onBackProgressed(BackEvent backEvent) {
-        Object objPrevious;
-        backEvent.getClass();
-        f2.kk(backEvent);
-        f2.ll(backEvent);
-        f2.h(backEvent);
-        f2.jj(backEvent);
-        if (Build.VERSION.SDK_INT >= 36) {
-            z3.a(backEvent);
-        }
-        kc1 kc1Var = this.b.d;
-        if (kc1Var.c == null) {
-            q8 q8Var = kc1Var.b;
-            ListIterator listIterator = q8Var.listIterator(q8Var.size());
-            while (listIterator.hasPrevious()) {
-                objPrevious = listIterator.previous();
-                if (((ec1) objPrevious).a) {
+    @Override // java.lang.Runnable
+    public final void run() {
+        switch (this.c) {
+            case 0:
+                bd1 bd1Var = this.d;
+                vl0 vl0Var = bd1Var.no;
+                if (vl0Var == null || !bd1Var.j3 || this.d.f1() != zh.OPENING || this.d.up >= vl0Var.e.size()) {
+                    return;
                 }
-            }
-            objPrevious = null;
+                bd1 bd1Var2 = this.d;
+                bd1Var2.w(bd1Var2.up + 1);
+                this.d.i.postDelayed(this, 650L);
+                return;
+            case 1:
+                bd1 bd1Var3 = this.d;
+                if (bd1Var3.F) {
+                    bd1Var3.i();
+                    bd1Var3.i.postDelayed(this, 500L);
+                    return;
+                }
+                return;
+            case 2:
+                if (this.d.j3) {
+                    bd1 bd1Var4 = this.d;
+                    if (bd1Var4.qq != null) {
+                        bd1Var4.ww();
+                        this.d.G();
+                        bd1 bd1Var5 = this.d;
+                        long jElapsedRealtime = SystemClock.elapsedRealtime();
+                        if (bd1Var5.in != null && jElapsedRealtime - bd1Var5.of >= 5000) {
+                            bd1Var5.of = jElapsedRealtime;
+                            if (!bd1Var5.go && bd1Var5.at == null && bd1Var5.no == null && bd1Var5.uu() == null) {
+                                bd1Var5.z();
+                            }
+                        }
+                    }
+                    this.d.i.postDelayed(this, 250L);
+                    return;
+                }
+                return;
+            default:
+                bd1 bd1Var6 = this.d;
+                LinearLayout linearLayout = bd1Var6.ll;
+                if (linearLayout == null) {
+                    yq0.d2("content");
+                    throw null;
+                }
+                linearLayout.setVisibility(0);
+                LinearLayout linearLayout2 = bd1Var6.mm;
+                if (linearLayout2 != null) {
+                    linearLayout2.setVisibility(0);
+                    return;
+                } else {
+                    yq0.d2("boardBlock");
+                    throw null;
+                }
         }
-    }
-
-    public final void onBackStarted(BackEvent backEvent) {
-        Object objPrevious;
-        backEvent.getClass();
-        f2.kk(backEvent);
-        f2.ll(backEvent);
-        f2.h(backEvent);
-        f2.jj(backEvent);
-        if (Build.VERSION.SDK_INT >= 36) {
-            z3.a(backEvent);
-        }
-        kc1 kc1Var = this.a.d;
-        q8 q8Var = kc1Var.b;
-        ListIterator listIterator = q8Var.listIterator(q8Var.size());
-        do {
-            if (!listIterator.hasPrevious()) {
-                objPrevious = null;
-                break;
-            }
-            objPrevious = listIterator.previous();
-        } while (!((ec1) objPrevious).a);
-        ec1 ec1Var = (ec1) objPrevious;
-        if (kc1Var.c != null) {
-            kc1Var.b();
-        }
-        kc1Var.c = ec1Var;
     }
 }

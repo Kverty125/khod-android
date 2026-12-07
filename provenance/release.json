@@ -1,0 +1,11 @@
+{
+  "version": "1.1.0",
+  "versionCode": 2,
+  "upstream": "2.2.13 (87)",
+  "file": "khod-1.1.0-arm64.apk",
+  "sha256": "aecce001e1d6cb6bdf05cdf04c9c0425ed1a903cfff87013edbb3eb53b96f03c",
+  "bytes": 20340045,
+  "static_checks": "passed",
+  "runtime_test": "not tested on phone for this version",
+  "certificate_sha256": "7b1325a77e1ea4b5616accddbd71e6bd6fbc3e243cb63fbfb07f5393fb418a6f"
+}

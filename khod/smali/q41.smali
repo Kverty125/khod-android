@@ -1,65 +1,59 @@
 .class public final Lq41;
-.super Landroid/os/RemoteCallbackList;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.super Lyq0;
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
-# instance fields
-.field public final synthetic a:Landroidx/room/MultiInstanceInvalidationService;
+# static fields
+.field public static final f:Lq41;
+
+.field public static final g:Lq41;
+
+.field public static final h:Lq41;
 
 
 # direct methods
-.method public constructor <init>(Landroidx/room/MultiInstanceInvalidationService;)V
-    .locals 0
+.method static synthetic constructor <clinit>()V
+    .locals 1
 
     .line 1
-    iput-object p1, p0, Lq41;->a:Landroidx/room/MultiInstanceInvalidationService;
+    new-instance v0, Lq41;
 
     .line 2
     .line 3
-    invoke-direct {p0}, Landroid/os/RemoteCallbackList;-><init>()V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
     .line 6
-    return-void
-.end method
-
-
-# virtual methods
-.method public final onCallbackDied(Landroid/os/IInterface;Ljava/lang/Object;)V
-    .locals 0
-
-    .line 1
-    check-cast p1, Lro0;
-
-    .line 2
-    .line 3
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    sput-object v0, Lq41;->f:Lq41;
 
     .line 7
     .line 8
+    new-instance v0, Lq41;
+
     .line 9
-    iget-object p0, p0, Lq41;->a:Landroidx/room/MultiInstanceInvalidationService;
-
     .line 10
-    .line 11
-    iget-object p0, p0, Landroidx/room/MultiInstanceInvalidationService;->d:Ljava/util/LinkedHashMap;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
+    .line 11
     .line 12
     .line 13
-    check-cast p2, Ljava/lang/Integer;
+    sput-object v0, Lq41;->g:Lq41;
 
     .line 14
     .line 15
-    invoke-interface {p0, p2}, Ljava/util/Map;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    new-instance v0, Lq41;
 
     .line 16
     .line 17
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
     .line 18
+    .line 19
+    .line 20
+    sput-object v0, Lq41;->h:Lq41;
+
+    .line 21
+    .line 22
     return-void
 .end method

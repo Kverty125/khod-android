@@ -1,190 +1,141 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class wp2 {
-    public static final /* synthetic */ int a = 0;
+public final class wp2 {
+    public static final wp2 b = new wp2(0);
+    public static final wp2 c = new wp2(1);
+    public static final wp2 d = new wp2(2);
+    public static final wp2 e = new wp2(3);
+    public static final wp2 f = new wp2(4);
+    public static final wp2 g = new wp2(5);
+    public static final wp2 h = new wp2(6);
+    public static final wp2 ii = new wp2(7);
+    public final /* synthetic */ byte a;
 
-    static {
-        try {
-            if (System.getenv("PROTOBUF_DISABLE_UNSAFE_UTF8_PROCESSOR_FOR_TESTING") != null) {
-                return;
-            }
-        } catch (SecurityException unused) {
-        }
-        if (up2.e && up2.d) {
-            int i = ao2.a;
-        }
+    public /* synthetic */ wp2(byte b2) {
+        this.a = b2;
     }
 
-    public static int a(String str, byte[] bArr, int i, int i2) {
-        int i3;
-        int i4;
-        int i5;
-        char cCharAt;
-        int length = str.length();
-        int i6 = 0;
-        while (true) {
-            i3 = i + i2;
-            if (i6 >= length || (i5 = i6 + i) >= i3 || (cCharAt = str.charAt(i6)) >= 128) {
-                break;
-            }
-            bArr[i5] = (byte) cCharAt;
-            i6++;
-        }
-        if (i6 != length) {
-            int i7 = i + i6;
-            while (i6 < length) {
-                char cCharAt2 = str.charAt(i6);
-                if (cCharAt2 < 128 && i7 < i3) {
-                    bArr[i7] = (byte) cCharAt2;
-                    i7++;
-                } else if (cCharAt2 < 2048 && i7 <= i3 - 2) {
-                    bArr[i7] = (byte) ((cCharAt2 >>> 6) | 960);
-                    bArr[i7 + 1] = (byte) ((cCharAt2 & '?') | 128);
-                    i7 += 2;
-                } else if ((cCharAt2 < 55296 || cCharAt2 > 57343) && i7 <= i3 - 3) {
-                    bArr[i7] = (byte) ((cCharAt2 >>> '\f') | 480);
-                    bArr[i7 + 1] = (byte) (((cCharAt2 >>> 6) & 63) | 128);
-                    bArr[i7 + 2] = (byte) ((cCharAt2 & '?') | 128);
-                    i7 += 3;
-                } else if (i7 <= i3 - 4) {
-                    i6++;
-                    if (i6 != str.length()) {
-                        char cCharAt3 = str.charAt(i6);
-                        if (Character.isSurrogatePair(cCharAt2, cCharAt3)) {
-                            int i8 = i7 + 3;
-                            int codePoint = Character.toCodePoint(cCharAt2, cCharAt3);
-                            bArr[i7] = (byte) ((codePoint >>> 18) | 240);
-                            bArr[i7 + 1] = (byte) (((codePoint >>> 12) & 63) | 128);
-                            bArr[i7 + 2] = (byte) (((codePoint >>> 6) & 63) | 128);
-                            i7 += 4;
-                            bArr[i8] = (byte) ((codePoint & 63) | 128);
-                        }
-                    }
-                    byte[] bytes = str.getBytes(vo2.a);
-                    length = bytes.length;
-                    if (length - i > i2) {
-                        throw new ArrayIndexOutOfBoundsException("Not enough space in output buffer to encode UTF-8 string");
-                    }
-                    System.arraycopy(bytes, 0, bArr, i, length);
-                } else {
-                    if (cCharAt2 < 55296 || cCharAt2 > 57343 || ((i4 = i6 + 1) != str.length() && Character.isSurrogatePair(cCharAt2, str.charAt(i4)))) {
-                        throw new ArrayIndexOutOfBoundsException("Not enough space in output buffer to encode UTF-8 string");
-                    }
-                    byte[] bytes2 = str.getBytes(vo2.a);
-                    length = bytes2.length;
-                    if (length - i > i2) {
-                        throw new ArrayIndexOutOfBoundsException("Not enough space in output buffer to encode UTF-8 string");
-                    }
-                    System.arraycopy(bytes2, 0, bArr, i, length);
+    public final boolean a(int i) {
+        js2 js2Var;
+        switch (this.a) {
+            case 0:
+                switch (i) {
+                    case 0:
+                    case 1:
+                    case 2:
+                    case 3:
+                    case 4:
+                    case 5:
+                    case 6:
+                    case 7:
+                    case 8:
+                        return true;
+                    default:
+                        return false;
                 }
-                i6++;
-            }
-            return i7;
-        }
-        return i + length;
-    }
-
-    public static int b(String str) {
-        int length = str.length();
-        int i = 0;
-        int i2 = 0;
-        while (i2 < length && str.charAt(i2) < 128) {
-            i2++;
-        }
-        int i3 = length;
-        while (i2 < length) {
-            char cCharAt = str.charAt(i2);
-            if (cCharAt >= 2048) {
-                try {
-                    int length2 = str.length();
-                    while (i2 < length2) {
-                        char cCharAt2 = str.charAt(i2);
-                        if (cCharAt2 < 2048) {
-                            i += (127 - cCharAt2) >>> 31;
-                        } else {
-                            i += 2;
-                            if (cCharAt2 >= 55296 && cCharAt2 <= 57343) {
-                                if (Character.codePointAt(str, i2) < 65536) {
-                                    throw new vp2("Unpaired surrogate at index " + i2 + " of " + length2);
-                                }
-                                i2++;
-                            }
-                        }
-                        i2++;
-                    }
-                    i3 += i;
-                    break;
-                } catch (vp2 unused) {
-                    return str.getBytes(vo2.a).length;
-                }
-            }
-            i3 += (127 - cCharAt) >>> 31;
-            i2++;
-        }
-        if (i3 >= length) {
-            return i3;
-        }
-        throw new IllegalArgumentException("UTF-8 length does not fit in int: " + (((long) i3) + 4294967296L));
-    }
-
-    public static boolean c(byte[] bArr, int i, int i2) {
-        while (i < i2) {
-            if (bArr[i] < 0) {
-                while (i < i2) {
-                    int i3 = i + 1;
-                    byte b = bArr[i];
-                    if (b >= 0) {
-                        i = i3;
-                    } else {
-                        if (b < -32) {
-                            if (i3 < i2 && b >= -62) {
-                                i += 2;
-                                if (bArr[i3] > -65) {
-                                }
-                            }
-                            return false;
-                        }
-                        if (b >= -16) {
-                            if (i3 >= i2 - 2) {
+            case 1:
+                switch (i) {
+                    case 0:
+                    case 1:
+                    case 2:
+                    case 3:
+                    case 4:
+                    case 5:
+                    case 6:
+                    case 7:
+                    case 8:
+                    case 9:
+                    case 10:
+                    case 11:
+                    case 12:
+                    case 13:
+                    case 14:
+                    case 15:
+                        break;
+                    default:
+                        switch (i) {
+                            case 22:
+                            case 23:
+                            case 24:
+                            case 25:
+                            case 26:
+                            case 27:
+                            case 28:
+                            case 29:
+                            case 30:
+                            case 31:
+                            case 32:
+                            case 33:
+                            case 34:
+                            case 35:
+                            case 36:
+                                break;
+                            default:
                                 return false;
-                            }
-                            int i4 = i + 2;
-                            byte b2 = bArr[i3];
-                            if (b2 <= -65) {
-                                if ((((b2 + 112) + (b << 28)) >> 30) == 0) {
-                                    int i5 = i + 3;
-                                    if (bArr[i4] <= -65) {
-                                        i += 4;
-                                        if (bArr[i5] > -65) {
-                                        }
-                                    }
-                                }
-                            }
-                            return false;
                         }
-                        if (i3 >= i2 - 1) {
-                            return false;
-                        }
-                        int i6 = i + 2;
-                        byte b3 = bArr[i3];
-                        if (b3 > -65 || (b == -32 && b3 < -96)) {
-                            return false;
-                        }
-                        if (b == -19 && b3 >= -96) {
-                            return false;
-                        }
-                        i += 3;
-                        if (bArr[i6] > -65) {
-                            return false;
-                        }
-                    }
+                        break;
                 }
                 return true;
-            }
-            i++;
+            case 2:
+                return uj0.b(i) != 0;
+            case 3:
+                if (i == 0) {
+                    js2Var = js2.d;
+                } else if (i == 1) {
+                    js2Var = js2.e;
+                } else if (i != 2) {
+                    js2Var = i != 3 ? null : js2.g;
+                } else {
+                    js2Var = js2.f;
+                }
+                return js2Var != null;
+            case 4:
+                return i == 0 || i == 1 || i == 2 || i == 3;
+            case 5:
+                switch (i) {
+                    case 0:
+                    case 1:
+                    case 2:
+                    case 3:
+                    case 4:
+                    case 5:
+                    case 6:
+                    case 7:
+                    case 8:
+                    case 9:
+                    case 10:
+                    case 11:
+                    case 12:
+                    case 13:
+                    case 17:
+                    case 18:
+                    case 19:
+                    case 20:
+                        return true;
+                    case 14:
+                    case 15:
+                    case 16:
+                    default:
+                        return false;
+                }
+            case 6:
+                switch (i) {
+                    case 0:
+                    case 1:
+                    case 2:
+                    case 3:
+                    case 4:
+                    case 5:
+                    case 6:
+                    case 7:
+                        return true;
+                    default:
+                        return false;
+                }
+            default:
+                return i == 0 || i == 1;
         }
-        return true;
     }
 }

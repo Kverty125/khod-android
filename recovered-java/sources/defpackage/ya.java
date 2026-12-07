@@ -2,10 +2,10 @@ package defpackage;
 
 import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ya {
-    public static final Set g = bu1.f0("stopped", "paused", "disabled", "attempt_ended", "app_changed", "orientation_changed", "board_moved", "position_changed", "state_changed", "service_changed", "service_unavailable");
+    public static final Set g = sv1.e1("stopped", "paused", "disabled", "attempt_ended", "app_changed", "orientation_changed", "board_moved", "position_changed", "state_changed", "service_changed", "service_unavailable");
     public String a;
     public long b;
     public int c;
@@ -102,7 +102,7 @@ public final class ya {
                         th = th2;
                     }
                 }
-                if (jq0.b(str, waVar.c)) {
+                if (yq0.a(str, waVar.c)) {
                     str2 = "position_confirmed";
                 } else if (str != null && waVar.d.contains(str)) {
                     str2 = "reply_confirmed";
@@ -163,7 +163,7 @@ public final class ya {
     public final synchronized boolean f(String str) {
         wa waVar;
         waVar = this.d;
-        return jq0.b(waVar != null ? waVar.a : null, str);
+        return yq0.a(waVar != null ? waVar.a : null, str);
     }
 
     /* JADX WARN: Code duplicated, block: B:11:0x0013  */

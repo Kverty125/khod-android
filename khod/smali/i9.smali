@@ -1,6 +1,6 @@
 .class public abstract Li9;
 .super Ljava/lang/Object;
-.source "r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9"
+.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
 
 
 # static fields
@@ -16,7 +16,7 @@
     .locals 7
 
     .line 1
-    const v0, 0x7f1205d3
+    const v0, 0x7f1205e5
 
     .line 2
     .line 3
@@ -29,7 +29,7 @@
     move-result-object v1
 
     .line 8
-    const v0, 0x7f1205d2
+    const v0, 0x7f1205e4
 
     .line 9
     .line 10
@@ -42,7 +42,7 @@
     move-result-object v2
 
     .line 15
-    const v0, 0x7f1205d4
+    const v0, 0x7f1205e6
 
     .line 16
     .line 17
@@ -55,7 +55,7 @@
     move-result-object v3
 
     .line 22
-    const v0, 0x7f1205d7
+    const v0, 0x7f1205e9
 
     .line 23
     .line 24
@@ -68,7 +68,7 @@
     move-result-object v4
 
     .line 29
-    const v0, 0x7f1205d6
+    const v0, 0x7f1205e8
 
     .line 30
     .line 31
@@ -81,7 +81,7 @@
     move-result-object v5
 
     .line 36
-    const v0, 0x7f1205d5
+    const v0, 0x7f1205e7
 
     .line 37
     .line 38
@@ -102,7 +102,7 @@
     move-result-object v0
 
     .line 47
-    invoke-static {v0}, Loy;->a3([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v0}, Luy;->h3([Ljava/lang/Object;)Ljava/util/List;
 
     .line 48
     .line 49
@@ -114,7 +114,7 @@
 
     .line 52
     .line 53
-    const v1, 0x7f1205e3
+    const v1, 0x7f1205f5
 
     .line 54
     .line 55
@@ -127,7 +127,7 @@
     move-result-object v1
 
     .line 60
-    const v2, 0x7f1205d9
+    const v2, 0x7f1205eb
 
     .line 61
     .line 62
@@ -140,7 +140,7 @@
     move-result-object v2
 
     .line 67
-    const v3, 0x7f1205e1
+    const v3, 0x7f1205f3
 
     .line 68
     .line 69
@@ -161,7 +161,7 @@
     move-result-object v1
 
     .line 78
-    invoke-static {v1}, Loy;->a3([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v1}, Luy;->h3([Ljava/lang/Object;)Ljava/util/List;
 
     .line 79
     .line 80
@@ -173,7 +173,7 @@
 
     .line 83
     .line 84
-    const v2, 0x7f1205de
+    const v2, 0x7f1205f0
 
     .line 85
     .line 86
@@ -186,7 +186,7 @@
     move-result-object v2
 
     .line 91
-    const v3, 0x7f1205e0
+    const v3, 0x7f1205f2
 
     .line 92
     .line 93
@@ -199,7 +199,7 @@
     move-result-object v3
 
     .line 98
-    const v4, 0x7f1205df
+    const v4, 0x7f1205f1
 
     .line 99
     .line 100
@@ -220,7 +220,7 @@
     move-result-object v2
 
     .line 109
-    invoke-static {v2}, Loy;->a3([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v2}, Luy;->h3([Ljava/lang/Object;)Ljava/util/List;
 
     .line 110
     .line 111
@@ -250,7 +250,7 @@
     return-void
 .end method
 
-.method public static final a(Landroid/content/SharedPreferences;Leu1;Lhf1;Lh9;)V
+.method public static final a(Landroid/content/SharedPreferences;Lvv1;Lsg1;Lh9;)V
     .locals 18
 
     .line 1
@@ -258,7 +258,7 @@
 
     .line 2
     .line 3
-    invoke-virtual/range {p1 .. p1}, Leu1;->a()Ljava/lang/Object;
+    invoke-virtual/range {p1 .. p1}, Lvv1;->a()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -278,11 +278,11 @@
     move-result v1
 
     .line 13
-    sget-object v2, Lje1;->nn:Ljava/util/List;
+    sget-object v2, Ltf1;->nn:Ljava/util/List;
 
     .line 14
     .line 15
-    invoke-static/range {p0 .. p0}, Laq0;->xx(Landroid/content/SharedPreferences;)Lje1;
+    invoke-static/range {p0 .. p0}, Lbb2;->ww(Landroid/content/SharedPreferences;)Ltf1;
 
     .line 16
     .line 17
@@ -290,7 +290,7 @@
     move-result-object v2
 
     .line 19
-    invoke-virtual {v2, v1}, Lje1;->c(Z)Lje1;
+    invoke-virtual {v2, v1}, Ltf1;->c(Z)Ltf1;
 
     .line 20
     .line 21
@@ -342,7 +342,7 @@
     const/4 v15, 0x0
 
     .line 39
-    invoke-static/range {v3 .. v17}, Lje1;->b(Lje1;IIIIZZZIIIZZZI)Lje1;
+    invoke-static/range {v3 .. v17}, Ltf1;->b(Ltf1;IIIIZZZIIIZZZI)Ltf1;
 
     .line 40
     .line 41
@@ -350,7 +350,7 @@
     move-result-object v1
 
     .line 43
-    invoke-virtual {v0, v1}, Lhf1;->setAppearance(Lje1;)V
+    invoke-virtual {v0, v1}, Lsg1;->setAppearance(Ltf1;)V
 
     .line 44
     .line 45
@@ -390,7 +390,7 @@
 
     .line 3
     .line 4
-    invoke-static {p0, v0, v1}, Low1;->kk(Lcom/chess/assistant/MainActivity;II)Landroid/widget/LinearLayout;
+    invoke-static {p0, v0, v1}, Lfy1;->ii(Lcom/chess/assistant/MainActivity;II)Landroid/widget/LinearLayout;
 
     .line 5
     .line 6
@@ -424,7 +424,7 @@
 
     .line 21
     .line 22
-    invoke-static {p0, p1, v3, v1, v2}, Luq1;->Z(Landroid/content/Context;Ljava/lang/CharSequence;FII)Landroid/widget/TextView;
+    invoke-static {p0, p1, v3, v1, v2}, Lz90;->X(Landroid/content/Context;Ljava/lang/CharSequence;FII)Landroid/widget/TextView;
 
     .line 23
     .line 24
@@ -445,7 +445,7 @@
 
     .line 32
     .line 33
-    invoke-static {p0, p1}, Luq1;->h(Landroid/content/Context;Ljava/lang/CharSequence;)Landroid/widget/TextView;
+    invoke-static {p0, p1}, Lz90;->h(Landroid/content/Context;Ljava/lang/CharSequence;)Landroid/widget/TextView;
 
     .line 34
     .line 35

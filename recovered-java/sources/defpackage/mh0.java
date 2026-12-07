@@ -1,50 +1,19 @@
 package defpackage;
 
-import android.content.Context;
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.List;
-import java.util.Objects;
-import java.util.concurrent.Callable;
-
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class mh0 implements Callable {
-    public final /* synthetic */ byte a;
-    public final /* synthetic */ String b;
-    public final /* synthetic */ Context c;
-    public final /* synthetic */ int d;
-    public final /* synthetic */ Object e;
+public final class mh0 extends t10 {
+    public ih0 f;
+    public dm1 g;
+    public aj h;
+    public boolean ii;
+    public /* synthetic */ Object jj;
+    public int kk;
 
-    public /* synthetic */ mh0(String str, Context context, Object obj, int i, byte b) {
-        this.a = b;
-        this.b = str;
-        this.c = context;
-        this.e = obj;
-        this.d = i;
-    }
-
-    @Override // java.util.concurrent.Callable
-    public final Object call() {
-        byte b = this.a;
-        int i = this.d;
-        Object obj = this.e;
-        Context context = this.c;
-        String str = this.b;
-        switch (b) {
-            case 0:
-                Object[] objArr = {(jh0) obj};
-                ArrayList arrayList = new ArrayList(1);
-                Object obj2 = objArr[0];
-                Objects.requireNonNull(obj2);
-                arrayList.add(obj2);
-                return ph0.b(i, context, str, Collections.unmodifiableList(arrayList));
-            default:
-                try {
-                    return ph0.b(i, context, str, (List) obj);
-                } catch (Throwable unused) {
-                    return new oh0(-3);
-                }
-        }
+    @Override // defpackage.gd
+    public final Object kk(Object obj) {
+        this.jj = obj;
+        this.kk |= Integer.MIN_VALUE;
+        return gn2.pp(null, null, false, this);
     }
 }

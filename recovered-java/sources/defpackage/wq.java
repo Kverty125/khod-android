@@ -1,33 +1,119 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.List;
+import java.util.Map;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class wq {
-    public static final wq c;
-    public static final wq d;
-    public static final wq e;
-    public static final wq f;
-    public static final /* synthetic */ wq[] g;
+public abstract class wq {
+    public static final Map a = x01.h1(new yg1('p', 1), new yg1('n', 3), new yg1('b', 3), new yg1('r', 5), new yg1('q', 9));
 
-    static {
-        wq wqVar = new wq("KING_SIDE", 0);
-        c = wqVar;
-        wq wqVar2 = new wq("QUEEN_SIDE", 1);
-        d = wqVar2;
-        wq wqVar3 = new wq("KING_AND_QUEEN_SIDE", 2);
-        e = wqVar3;
-        wq wqVar4 = new wq("NONE", 3);
-        f = wqVar4;
-        g = new wq[]{wqVar, wqVar2, wqVar3, wqVar4};
+    public static final ArrayList a(List list, List list2, boolean z) {
+        int i = 0;
+        for (int i2 = 0; i2 < 4; i2++) {
+            char cCharAt = "nbrq".charAt(i2);
+            if (z) {
+                cCharAt = Character.toUpperCase(cCharAt);
+            }
+            int iC = c(cCharAt, list2) - c(cCharAt, list);
+            if (iC < 0) {
+                iC = 0;
+            }
+            i += iC;
+        }
+        ArrayList arrayList = new ArrayList();
+        for (int i3 = 0; i3 < 5; i3++) {
+            char cCharAt2 = "qrbnp".charAt(i3);
+            char upperCase = z ? Character.toUpperCase(cCharAt2) : cCharAt2;
+            int iC2 = c(upperCase, list) - c(upperCase, list2);
+            if (iC2 < 0) {
+                iC2 = 0;
+            }
+            if (cCharAt2 == 'p' && (iC2 = iC2 - i) < 0) {
+                iC2 = 0;
+            }
+            for (int i4 = 0; i4 < iC2; i4++) {
+                arrayList.add(Character.valueOf(upperCase));
+            }
+        }
+        return arrayList;
     }
 
-    public static wq valueOf(String str) {
-        return (wq) Enum.valueOf(wq.class, str);
+    public static final int b(List list, boolean z) {
+        int iC = 0;
+        for (int i = 0; i < 5; i++) {
+            char cCharAt = "qrbnp".charAt(i);
+            int iIntValue = ((Number) x01.g2(a, Character.valueOf(cCharAt))).intValue();
+            if (z) {
+                cCharAt = Character.toUpperCase(cCharAt);
+            }
+            iC += c(cCharAt, list) * iIntValue;
+        }
+        return iC;
     }
 
-    public static wq[] values() {
-        return (wq[]) g.clone();
+    public static int c(char c, List list) {
+        int i = 0;
+        if (list.isEmpty()) {
+            return 0;
+        }
+        Iterator it = list.iterator();
+        while (it.hasNext()) {
+            if (((Character) it.next()).charValue() == c && (i = i + 1) < 0) {
+                uy.i3();
+                throw null;
+            }
+        }
+        return i;
+    }
+
+    public static final ArrayList d(List list, List list2, char c, char c2) {
+        ArrayList arrayList = new ArrayList();
+        int iC = c(c2, list) - c(c2, list2);
+        if (iC < 0) {
+            iC = 0;
+        }
+        for (int i = 0; i < iC; i++) {
+            arrayList.add(Character.valueOf(c2));
+        }
+        int iC2 = c(c, list) - c(c, list2);
+        if (iC2 < 0) {
+            iC2 = 0;
+        }
+        int iC3 = c(c2, list2) - c(c2, list);
+        if (iC3 < 0) {
+            iC3 = 0;
+        }
+        int i2 = iC2 - iC3;
+        if (i2 < 0) {
+            i2 = 0;
+        }
+        for (int i3 = 0; i3 < i2; i3++) {
+            arrayList.add(Character.valueOf(c));
+        }
+        return arrayList;
+    }
+
+    public static ArrayList e(String str) {
+        str.getClass();
+        ArrayList arrayList = new ArrayList();
+        String strC = e02.C(str, ' ', str);
+        int length = strC.length();
+        for (int i = 0; i < length; i++) {
+            char cCharAt = strC.charAt(i);
+            if (cCharAt != '/') {
+                if (Character.isDigit(cCharAt)) {
+                    int i2 = cCharAt - '0';
+                    for (int i3 = 0; i3 < i2; i3++) {
+                        arrayList.add('.');
+                    }
+                } else {
+                    arrayList.add(Character.valueOf(cCharAt));
+                }
+            }
+        }
+        return arrayList;
     }
 }

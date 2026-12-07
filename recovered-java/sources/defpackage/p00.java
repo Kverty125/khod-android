@@ -1,13 +1,37 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
-public final class p00 {
-    public final /* synthetic */ q00 a;
-    public final /* synthetic */ ok1 b;
+public final class p00 extends yq0 {
+    public final int f;
+    public final int g;
+    public final zd h;
 
-    public p00(q00 q00Var, ok1 ok1Var) {
-        this.a = q00Var;
-        this.b = ok1Var;
+    public p00(int i, int i2, zd zdVar) {
+        this.f = i;
+        this.g = i2;
+        this.h = zdVar;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof p00)) {
+            return false;
+        }
+        p00 p00Var = (p00) obj;
+        return this.f == p00Var.f && this.g == p00Var.g && this.h == p00Var.h;
+    }
+
+    public final int hashCode() {
+        return this.h.hashCode() + uj0.d(this.g, Integer.hashCode(this.f) * 31, 31);
+    }
+
+    public final String toString() {
+        StringBuilder sbRr = uj0.rr("Pieces(given=", this.f, ", taken=", this.g, ", side=");
+        sbRr.append(this.h);
+        sbRr.append(")");
+        return sbRr.toString();
     }
 }

@@ -1,13 +1,19 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-3d61ee485ff8c2e69d18cac239bdf4c163ca5e776e161a8ff58c8a34cab160e9 */
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
 /* JADX INFO: loaded from: classes.dex */
 public final class lh0 {
-    public final ca0 a;
-    public boolean b = false;
-    public final o40 c = new o40();
+    public final int a;
+    public final List b;
+    public final char c;
+    public final double d;
 
-    public lh0(ca0 ca0Var) {
-        this.a = ca0Var;
+    public lh0(int i, List list, char c, double d) {
+        this.a = i;
+        this.b = list;
+        this.c = c;
+        this.d = d;
     }
 }
