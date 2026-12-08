@@ -1,23 +1,497 @@
-.class public abstract Lb31;
+.class public final Lb31;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Ldx1;
-.implements Lj31;
-.implements Landroid/widget/AdapterView$OnItemClickListener;
+.implements Lp32;
 
 
 # instance fields
-.field public c:Landroid/graphics/Rect;
+.field public final a:I
+
+.field public a0:Lc31;
+
+.field public a1:Landroid/view/MenuItem$OnActionExpandListener;
+
+.field public a2:Z
+
+.field public final b:I
+
+.field public final c:I
+
+.field public final d:I
+
+.field public e:Ljava/lang/CharSequence;
+
+.field public f:Ljava/lang/CharSequence;
+
+.field public g:Landroid/content/Intent;
+
+.field public h:C
+
+.field public ii:I
+
+.field public jj:C
+
+.field public kk:I
+
+.field public ll:Landroid/graphics/drawable/Drawable;
+
+.field public mm:I
+
+.field public final nn:Ly21;
+
+.field public oo:Lw22;
+
+.field public pp:Landroid/view/MenuItem$OnMenuItemClickListener;
+
+.field public qq:Ljava/lang/CharSequence;
+
+.field public rr:Ljava/lang/CharSequence;
+
+.field public ss:Landroid/content/res/ColorStateList;
+
+.field public tt:Landroid/graphics/PorterDuff$Mode;
+
+.field public uu:Z
+
+.field public vv:Z
+
+.field public ww:Z
+
+.field public xx:I
+
+.field public yy:I
+
+.field public zz:Landroid/view/View;
 
 
 # direct methods
-.method public static mm(Landroid/widget/ListAdapter;Landroid/content/Context;I)I
-    .locals 9
+.method public constructor <init>(Ly21;IIIILjava/lang/CharSequence;I)V
+    .locals 2
 
     .line 1
-    invoke-interface {p0}, Landroid/widget/Adapter;->getCount()I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    const/16 v0, 0x1000
+
+    .line 5
+    .line 6
+    iput v0, p0, Lb31;->ii:I
+
+    .line 7
+    .line 8
+    iput v0, p0, Lb31;->kk:I
+
+    .line 9
+    .line 10
+    const/4 v0, 0x0
+
+    .line 11
+    iput v0, p0, Lb31;->mm:I
+
+    .line 12
+    .line 13
+    const/4 v1, 0x0
+
+    .line 14
+    iput-object v1, p0, Lb31;->ss:Landroid/content/res/ColorStateList;
+
+    .line 15
+    .line 16
+    iput-object v1, p0, Lb31;->tt:Landroid/graphics/PorterDuff$Mode;
+
+    .line 17
+    .line 18
+    iput-boolean v0, p0, Lb31;->uu:Z
+
+    .line 19
+    .line 20
+    iput-boolean v0, p0, Lb31;->vv:Z
+
+    .line 21
+    .line 22
+    iput-boolean v0, p0, Lb31;->ww:Z
+
+    .line 23
+    .line 24
+    const/16 v1, 0x10
+
+    .line 25
+    .line 26
+    iput v1, p0, Lb31;->xx:I
+
+    .line 27
+    .line 28
+    iput-boolean v0, p0, Lb31;->a2:Z
+
+    .line 29
+    .line 30
+    iput-object p1, p0, Lb31;->nn:Ly21;
+
+    .line 31
+    .line 32
+    iput p3, p0, Lb31;->a:I
+
+    .line 33
+    .line 34
+    iput p2, p0, Lb31;->b:I
+
+    .line 35
+    .line 36
+    iput p4, p0, Lb31;->c:I
+
+    .line 37
+    .line 38
+    iput p5, p0, Lb31;->d:I
+
+    .line 39
+    .line 40
+    iput-object p6, p0, Lb31;->e:Ljava/lang/CharSequence;
+
+    .line 41
+    .line 42
+    iput p7, p0, Lb31;->yy:I
+
+    .line 43
+    .line 44
+    return-void
+.end method
+
+.method public static c(Ljava/lang/StringBuilder;IILjava/lang/String;)V
+    .locals 0
+
+    .line 1
+    and-int/2addr p1, p2
+
+    .line 2
+    if-ne p1, p2, :cond_0
+
+    .line 3
+    .line 4
+    invoke-virtual {p0, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 5
+    .line 6
+    .line 7
+    :cond_0
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Lc31;)Lp32;
+    .locals 2
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    iput-object v0, p0, Lb31;->zz:Landroid/view/View;
+
+    .line 3
+    .line 4
+    iput-object p1, p0, Lb31;->a0:Lc31;
+
+    .line 5
+    .line 6
+    iget-object p1, p0, Lb31;->nn:Ly21;
+
+    .line 7
+    .line 8
+    const/4 v0, 0x1
+
+    .line 9
+    invoke-virtual {p1, v0}, Ly21;->pp(Z)V
+
+    .line 10
+    .line 11
+    .line 12
+    iget-object p1, p0, Lb31;->a0:Lc31;
+
+    .line 13
+    .line 14
+    if-eqz p1, :cond_0
+
+    .line 15
+    .line 16
+    new-instance v0, Lcg;
+
+    .line 17
+    .line 18
+    const/16 v1, 0x1d
+
+    .line 19
+    .line 20
+    invoke-direct {v0, p0, v1}, Lcg;-><init>(Ljava/lang/Object;B)V
+
+    .line 21
+    .line 22
+    .line 23
+    iput-object v0, p1, Lc31;->a:Lcg;
+
+    .line 24
+    .line 25
+    iget-object v0, p1, Lc31;->b:Landroid/view/ActionProvider;
+
+    .line 26
+    .line 27
+    invoke-virtual {v0, p1}, Landroid/view/ActionProvider;->setVisibilityListener(Landroid/view/ActionProvider$VisibilityListener;)V
+
+    .line 28
+    .line 29
+    .line 30
+    :cond_0
+    return-object p0
+.end method
+
+.method public final b()Lc31;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lb31;->a0:Lc31;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final collapseActionView()Z
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lb31;->yy:I
+
+    .line 2
+    .line 3
+    and-int/lit8 v0, v0, 0x8
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_1
+
+    .line 6
+    .line 7
+    iget-object v0, p0, Lb31;->zz:Landroid/view/View;
+
+    .line 8
+    .line 9
+    if-nez v0, :cond_0
+
+    .line 10
+    .line 11
+    const/4 p0, 0x1
+
+    .line 12
+    return p0
+
+    .line 13
+    :cond_0
+    iget-object v0, p0, Lb31;->a1:Landroid/view/MenuItem$OnActionExpandListener;
+
+    .line 14
+    .line 15
+    if-eqz v0, :cond_2
+
+    .line 16
+    .line 17
+    invoke-interface {v0, p0}, Landroid/view/MenuItem$OnActionExpandListener;->onMenuItemActionCollapse(Landroid/view/MenuItem;)Z
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v0
+
+    .line 21
+    if-nez v0, :cond_2
+
+    .line 22
+    .line 23
+    :cond_1
+    const/4 p0, 0x0
+
+    .line 24
+    return p0
+
+    .line 25
+    :cond_2
+    iget-object v0, p0, Lb31;->nn:Ly21;
+
+    .line 26
+    .line 27
+    invoke-virtual {v0, p0}, Ly21;->d(Lb31;)Z
+
+    .line 28
+    .line 29
+    .line 30
+    move-result p0
+
+    .line 31
+    return p0
+.end method
+
+.method public final d(Landroid/graphics/drawable/Drawable;)Landroid/graphics/drawable/Drawable;
+    .locals 1
+
+    .line 1
+    if-eqz p1, :cond_3
+
+    .line 2
+    .line 3
+    iget-boolean v0, p0, Lb31;->ww:Z
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_3
+
+    .line 6
+    .line 7
+    iget-boolean v0, p0, Lb31;->uu:Z
+
+    .line 8
+    .line 9
+    if-nez v0, :cond_0
+
+    .line 10
+    .line 11
+    iget-boolean v0, p0, Lb31;->vv:Z
+
+    .line 12
+    .line 13
+    if-eqz v0, :cond_3
+
+    .line 14
+    .line 15
+    :cond_0
+    invoke-virtual {p1}, Landroid/graphics/drawable/Drawable;->mutate()Landroid/graphics/drawable/Drawable;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object p1
+
+    .line 19
+    iget-boolean v0, p0, Lb31;->uu:Z
+
+    .line 20
+    .line 21
+    if-eqz v0, :cond_1
+
+    .line 22
+    .line 23
+    iget-object v0, p0, Lb31;->ss:Landroid/content/res/ColorStateList;
+
+    .line 24
+    .line 25
+    invoke-virtual {p1, v0}, Landroid/graphics/drawable/Drawable;->setTintList(Landroid/content/res/ColorStateList;)V
+
+    .line 26
+    .line 27
+    .line 28
+    :cond_1
+    iget-boolean v0, p0, Lb31;->vv:Z
+
+    .line 29
+    .line 30
+    if-eqz v0, :cond_2
+
+    .line 31
+    .line 32
+    iget-object v0, p0, Lb31;->tt:Landroid/graphics/PorterDuff$Mode;
+
+    .line 33
+    .line 34
+    invoke-virtual {p1, v0}, Landroid/graphics/drawable/Drawable;->setTintMode(Landroid/graphics/PorterDuff$Mode;)V
+
+    .line 35
+    .line 36
+    .line 37
+    :cond_2
+    const/4 v0, 0x0
+
+    .line 38
+    iput-boolean v0, p0, Lb31;->ww:Z
+
+    .line 39
+    .line 40
+    :cond_3
+    return-object p1
+.end method
+
+.method public final e()Z
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lb31;->yy:I
+
+    .line 2
+    .line 3
+    and-int/lit8 v0, v0, 0x8
+
+    .line 4
+    .line 5
+    const/4 v1, 0x0
+
+    .line 6
+    if-eqz v0, :cond_1
+
+    .line 7
+    .line 8
+    iget-object v0, p0, Lb31;->zz:Landroid/view/View;
+
+    .line 9
+    .line 10
+    if-nez v0, :cond_0
+
+    .line 11
+    .line 12
+    iget-object v2, p0, Lb31;->a0:Lc31;
+
+    .line 13
+    .line 14
+    if-eqz v2, :cond_0
+
+    .line 15
+    .line 16
+    iget-object v0, v2, Lc31;->b:Landroid/view/ActionProvider;
+
+    .line 17
+    .line 18
+    invoke-virtual {v0, p0}, Landroid/view/ActionProvider;->onCreateActionView(Landroid/view/MenuItem;)Landroid/view/View;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object v0
+
+    .line 22
+    iput-object v0, p0, Lb31;->zz:Landroid/view/View;
+
+    .line 23
+    .line 24
+    :cond_0
+    if-eqz v0, :cond_1
+
+    .line 25
+    .line 26
+    const/4 p0, 0x1
+
+    .line 27
+    return p0
+
+    .line 28
+    :cond_1
+    return v1
+.end method
+
+.method public final expandActionView()Z
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lb31;->e()Z
 
     .line 2
     .line 3
@@ -25,264 +499,1808 @@
     move-result v0
 
     .line 5
-    const/4 v1, 0x0
+    if-eqz v0, :cond_0
 
     .line 6
-    const/4 v2, 0x0
-
     .line 7
-    move-object v6, v1
+    iget-object v0, p0, Lb31;->a1:Landroid/view/MenuItem$OnActionExpandListener;
 
     .line 8
-    move-object v7, v6
-
     .line 9
-    move v3, v2
+    if-eqz v0, :cond_1
 
     .line 10
-    move v4, v3
-
     .line 11
-    move v5, v4
+    invoke-interface {v0, p0}, Landroid/view/MenuItem$OnActionExpandListener;->onMenuItemActionExpand(Landroid/view/MenuItem;)Z
 
     .line 12
-    :goto_0
-    if-ge v3, v0, :cond_4
+    .line 13
+    .line 14
+    move-result v0
+
+    .line 15
+    if-nez v0, :cond_1
+
+    .line 16
+    .line 17
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 18
+    return p0
+
+    .line 19
+    :cond_1
+    iget-object v0, p0, Lb31;->nn:Ly21;
+
+    .line 20
+    .line 21
+    invoke-virtual {v0, p0}, Ly21;->f(Lb31;)Z
+
+    .line 22
+    .line 23
+    .line 24
+    move-result p0
+
+    .line 25
+    return p0
+.end method
+
+.method public final f(Z)V
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lb31;->xx:I
+
+    .line 2
+    .line 3
+    if-eqz p1, :cond_0
+
+    .line 4
+    .line 5
+    or-int/lit8 v0, v0, 0x20
+
+    .line 6
+    .line 7
+    iput v0, p0, Lb31;->xx:I
+
+    .line 8
+    .line 9
+    return-void
+
+    .line 10
+    :cond_0
+    and-int/lit8 v0, v0, -0x21
+
+    .line 11
+    .line 12
+    iput v0, p0, Lb31;->xx:I
 
     .line 13
     .line 14
-    invoke-interface {p0, v3}, Landroid/widget/Adapter;->getItemViewType(I)I
+    return-void
+.end method
+
+.method public final getActionProvider()Landroid/view/ActionProvider;
+    .locals 1
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string v0, "This is not supported, use MenuItemCompat.getActionProvider()"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
+.end method
+
+.method public final getActionView()Landroid/view/View;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb31;->zz:Landroid/view/View;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    return-object v0
+
+    .line 6
+    :cond_0
+    iget-object v0, p0, Lb31;->a0:Lc31;
+
+    .line 7
+    .line 8
+    if-eqz v0, :cond_1
+
+    .line 9
+    .line 10
+    iget-object v0, v0, Lc31;->b:Landroid/view/ActionProvider;
+
+    .line 11
+    .line 12
+    invoke-virtual {v0, p0}, Landroid/view/ActionProvider;->onCreateActionView(Landroid/view/MenuItem;)Landroid/view/View;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v0
+
+    .line 16
+    iput-object v0, p0, Lb31;->zz:Landroid/view/View;
+
+    .line 17
+    .line 18
+    return-object v0
+
+    .line 19
+    :cond_1
+    const/4 p0, 0x0
+
+    .line 20
+    return-object p0
+.end method
+
+.method public final getAlphabeticModifiers()I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lb31;->kk:I
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public final getAlphabeticShortcut()C
+    .locals 0
+
+    .line 1
+    iget-char p0, p0, Lb31;->jj:C
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public final getContentDescription()Ljava/lang/CharSequence;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lb31;->qq:Ljava/lang/CharSequence;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final getGroupId()I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lb31;->b:I
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public final getIcon()Landroid/graphics/drawable/Drawable;
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lb31;->ll:Landroid/graphics/drawable/Drawable;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {p0, v0}, Lb31;->d(Landroid/graphics/drawable/Drawable;)Landroid/graphics/drawable/Drawable;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    return-object p0
+
+    .line 10
+    :cond_0
+    iget v0, p0, Lb31;->mm:I
+
+    .line 11
+    .line 12
+    if-eqz v0, :cond_1
+
+    .line 13
+    .line 14
+    iget-object v1, p0, Lb31;->nn:Ly21;
 
     .line 15
     .line 16
-    .line 17
-    move-result v8
+    iget-object v1, v1, Ly21;->a:Landroid/content/Context;
 
+    .line 17
     .line 18
-    if-eq v8, v5, :cond_0
+    invoke-static {v1, v0}, Lzq0;->pp(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
     .line 19
     .line 20
-    move-object v7, v1
-
     .line 21
-    move v5, v8
+    move-result-object v0
 
     .line 22
+    const/4 v1, 0x0
+
+    .line 23
+    iput v1, p0, Lb31;->mm:I
+
+    .line 24
+    .line 25
+    iput-object v0, p0, Lb31;->ll:Landroid/graphics/drawable/Drawable;
+
+    .line 26
+    .line 27
+    invoke-virtual {p0, v0}, Lb31;->d(Landroid/graphics/drawable/Drawable;)Landroid/graphics/drawable/Drawable;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object p0
+
+    .line 31
+    return-object p0
+
+    .line 32
+    :cond_1
+    const/4 p0, 0x0
+
+    .line 33
+    return-object p0
+.end method
+
+.method public final getIconTintList()Landroid/content/res/ColorStateList;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lb31;->ss:Landroid/content/res/ColorStateList;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final getIconTintMode()Landroid/graphics/PorterDuff$Mode;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lb31;->tt:Landroid/graphics/PorterDuff$Mode;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final getIntent()Landroid/content/Intent;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lb31;->g:Landroid/content/Intent;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final getItemId()I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lb31;->a:I
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public final getMenuInfo()Landroid/view/ContextMenu$ContextMenuInfo;
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return-object p0
+.end method
+
+.method public final getNumericModifiers()I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lb31;->ii:I
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public final getNumericShortcut()C
+    .locals 0
+
+    .line 1
+    iget-char p0, p0, Lb31;->h:C
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public final getOrder()I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lb31;->c:I
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public final getSubMenu()Landroid/view/SubMenu;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lb31;->oo:Lw22;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final getTitle()Ljava/lang/CharSequence;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lb31;->e:Ljava/lang/CharSequence;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final getTitleCondensed()Ljava/lang/CharSequence;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb31;->f:Ljava/lang/CharSequence;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    return-object v0
+
+    .line 6
     :cond_0
-    if-nez v6, :cond_1
+    iget-object p0, p0, Lb31;->e:Ljava/lang/CharSequence;
+
+    .line 7
+    .line 8
+    return-object p0
+.end method
+
+.method public final getTooltipText()Ljava/lang/CharSequence;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lb31;->rr:Ljava/lang/CharSequence;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final hasSubMenu()Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lb31;->oo:Lw22;
+
+    .line 2
+    .line 3
+    if-eqz p0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 p0, 0x1
+
+    .line 6
+    return p0
+
+    .line 7
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 8
+    return p0
+.end method
+
+.method public final isActionViewExpanded()Z
+    .locals 0
+
+    .line 1
+    iget-boolean p0, p0, Lb31;->a2:Z
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public final isCheckable()Z
+    .locals 1
+
+    .line 1
+    iget p0, p0, Lb31;->xx:I
+
+    .line 2
+    .line 3
+    const/4 v0, 0x1
+
+    .line 4
+    and-int/2addr p0, v0
+
+    .line 5
+    if-ne p0, v0, :cond_0
+
+    .line 6
+    .line 7
+    return v0
+
+    .line 8
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 9
+    return p0
+.end method
+
+.method public final isChecked()Z
+    .locals 1
+
+    .line 1
+    iget p0, p0, Lb31;->xx:I
+
+    .line 2
+    .line 3
+    const/4 v0, 0x2
+
+    .line 4
+    and-int/2addr p0, v0
+
+    .line 5
+    if-ne p0, v0, :cond_0
+
+    .line 6
+    .line 7
+    const/4 p0, 0x1
+
+    .line 8
+    return p0
+
+    .line 9
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 10
+    return p0
+.end method
+
+.method public final isEnabled()Z
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lb31;->xx:I
+
+    .line 2
+    .line 3
+    and-int/lit8 p0, p0, 0x10
+
+    .line 4
+    .line 5
+    if-eqz p0, :cond_0
+
+    .line 6
+    .line 7
+    const/4 p0, 0x1
+
+    .line 8
+    return p0
+
+    .line 9
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 10
+    return p0
+.end method
+
+.method public final isVisible()Z
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lb31;->a0:Lc31;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    const/4 v2, 0x1
+
+    .line 5
+    if-eqz v0, :cond_1
+
+    .line 6
+    .line 7
+    iget-object v0, v0, Lc31;->b:Landroid/view/ActionProvider;
+
+    .line 8
+    .line 9
+    invoke-virtual {v0}, Landroid/view/ActionProvider;->overridesItemVisibility()Z
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v0
+
+    .line 13
+    if-eqz v0, :cond_1
+
+    .line 14
+    .line 15
+    iget v0, p0, Lb31;->xx:I
+
+    .line 16
+    .line 17
+    and-int/lit8 v0, v0, 0x8
+
+    .line 18
+    .line 19
+    if-nez v0, :cond_0
+
+    .line 20
+    .line 21
+    iget-object p0, p0, Lb31;->a0:Lc31;
+
+    .line 22
+    .line 23
+    iget-object p0, p0, Lc31;->b:Landroid/view/ActionProvider;
+
+    .line 24
+    .line 25
+    invoke-virtual {p0}, Landroid/view/ActionProvider;->isVisible()Z
+
+    .line 26
+    .line 27
+    .line 28
+    move-result p0
+
+    .line 29
+    if-eqz p0, :cond_0
+
+    .line 30
+    .line 31
+    return v2
+
+    .line 32
+    :cond_0
+    return v1
+
+    .line 33
+    :cond_1
+    iget p0, p0, Lb31;->xx:I
+
+    .line 34
+    .line 35
+    and-int/lit8 p0, p0, 0x8
+
+    .line 36
+    .line 37
+    if-nez p0, :cond_2
+
+    .line 38
+    .line 39
+    return v2
+
+    .line 40
+    :cond_2
+    return v1
+.end method
+
+.method public final setActionProvider(Landroid/view/ActionProvider;)Landroid/view/MenuItem;
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string p1, "This is not supported, use MenuItemCompat.setActionProvider()"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
+.end method
+
+.method public final setActionView(I)Landroid/view/MenuItem;
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Lb31;->nn:Ly21;
+
+    .line 2
+    .line 3
+    iget-object v1, v0, Ly21;->a:Landroid/content/Context;
+
+    .line 4
+    .line 5
+    invoke-static {v1}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v2
+
+    .line 9
+    new-instance v3, Landroid/widget/LinearLayout;
+
+    .line 10
+    .line 11
+    invoke-direct {v3, v1}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
+
+    .line 12
+    .line 13
+    .line 14
+    const/4 v1, 0x0
+
+    .line 15
+    invoke-virtual {v2, p1, v3, v1}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object p1
+
+    .line 19
+    iput-object p1, p0, Lb31;->zz:Landroid/view/View;
+
+    .line 20
+    .line 21
+    const/4 v1, 0x0
+
+    .line 22
+    iput-object v1, p0, Lb31;->a0:Lc31;
 
     .line 23
     .line 24
-    new-instance v6, Landroid/widget/FrameLayout;
+    if-eqz p1, :cond_0
 
     .line 25
     .line 26
-    invoke-direct {v6, p1}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
+    invoke-virtual {p1}, Landroid/view/View;->getId()I
 
     .line 27
     .line 28
     .line 29
-    :cond_1
-    invoke-interface {p0, v3, v7, v6}, Landroid/widget/Adapter;->getView(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;
+    move-result v1
 
     .line 30
-    .line 31
-    .line 32
-    move-result-object v7
+    const/4 v2, -0x1
 
+    .line 31
+    if-ne v1, v2, :cond_0
+
+    .line 32
     .line 33
-    invoke-virtual {v7, v2, v2}, Landroid/view/View;->measure(II)V
+    iget v1, p0, Lb31;->a:I
 
     .line 34
     .line 35
-    .line 36
-    invoke-virtual {v7}, Landroid/view/View;->getMeasuredWidth()I
+    if-lez v1, :cond_0
 
+    .line 36
     .line 37
+    invoke-virtual {p1, v1}, Landroid/view/View;->setId(I)V
+
     .line 38
     .line 39
-    move-result v8
-
     .line 40
-    if-lt v8, p2, :cond_2
+    :cond_0
+    const/4 p1, 0x1
 
     .line 41
-    .line 42
-    return p2
+    iput-boolean p1, v0, Ly21;->kk:Z
 
+    .line 42
     .line 43
-    :cond_2
-    if-le v8, v4, :cond_3
+    invoke-virtual {v0, p1}, Ly21;->pp(Z)V
 
     .line 44
     .line 45
-    move v4, v8
-
     .line 46
-    :cond_3
-    add-int/lit8 v3, v3, 0x1
+    return-object p0
+.end method
+
+.method public final setActionView(Landroid/view/View;)Landroid/view/MenuItem;
+    .locals 2
 
     .line 47
+    iput-object p1, p0, Lb31;->zz:Landroid/view/View;
+
+    const/4 v0, 0x0
+
     .line 48
-    goto :goto_0
+    iput-object v0, p0, Lb31;->a0:Lc31;
+
+    if-eqz p1, :cond_0
 
     .line 49
+    invoke-virtual {p1}, Landroid/view/View;->getId()I
+
+    move-result v0
+
+    const/4 v1, -0x1
+
+    if-ne v0, v1, :cond_0
+
+    iget v0, p0, Lb31;->a:I
+
+    if-lez v0, :cond_0
+
+    .line 50
+    invoke-virtual {p1, v0}, Landroid/view/View;->setId(I)V
+
+    .line 51
+    :cond_0
+    iget-object p1, p0, Lb31;->nn:Ly21;
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p1, Ly21;->kk:Z
+
+    .line 52
+    invoke-virtual {p1, v0}, Ly21;->pp(Z)V
+
+    return-object p0
+.end method
+
+.method public final setAlphabeticShortcut(C)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 29
+    iget-char v0, p0, Lb31;->jj:C
+
+    if-ne v0, p1, :cond_0
+
+    return-object p0
+
+    .line 30
+    :cond_0
+    invoke-static {p1}, Ljava/lang/Character;->toLowerCase(C)C
+
+    move-result p1
+
+    iput-char p1, p0, Lb31;->jj:C
+
+    .line 31
+    iget-object p1, p0, Lb31;->nn:Ly21;
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p1, v0}, Ly21;->pp(Z)V
+
+    return-object p0
+.end method
+
+.method public final setAlphabeticShortcut(CI)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 1
+    iget-char v0, p0, Lb31;->jj:C
+
+    .line 2
+    .line 3
+    if-ne v0, p1, :cond_0
+
+    .line 4
+    .line 5
+    iget v0, p0, Lb31;->kk:I
+
+    .line 6
+    .line 7
+    if-ne v0, p2, :cond_0
+
+    .line 8
+    .line 9
+    return-object p0
+
+    .line 10
+    :cond_0
+    invoke-static {p1}, Ljava/lang/Character;->toLowerCase(C)C
+
+    .line 11
+    .line 12
+    .line 13
+    move-result p1
+
+    .line 14
+    iput-char p1, p0, Lb31;->jj:C
+
+    .line 15
+    .line 16
+    invoke-static {p2}, Landroid/view/KeyEvent;->normalizeMetaState(I)I
+
+    .line 17
+    .line 18
+    .line 19
+    move-result p1
+
+    .line 20
+    iput p1, p0, Lb31;->kk:I
+
+    .line 21
+    .line 22
+    iget-object p1, p0, Lb31;->nn:Ly21;
+
+    .line 23
+    .line 24
+    const/4 p2, 0x0
+
+    .line 25
+    invoke-virtual {p1, p2}, Ly21;->pp(Z)V
+
+    .line 26
+    .line 27
+    .line 28
+    return-object p0
+.end method
+
+.method public final setCheckable(Z)Landroid/view/MenuItem;
+    .locals 2
+
+    .line 1
+    iget v0, p0, Lb31;->xx:I
+
+    .line 2
+    .line 3
+    and-int/lit8 v1, v0, -0x2
+
+    .line 4
+    .line 5
+    or-int/2addr v1, p1
+
+    .line 6
+    iput v1, p0, Lb31;->xx:I
+
+    .line 7
+    .line 8
+    if-eq v0, v1, :cond_0
+
+    .line 9
+    .line 10
+    iget-object p1, p0, Lb31;->nn:Ly21;
+
+    .line 11
+    .line 12
+    const/4 v0, 0x0
+
+    .line 13
+    invoke-virtual {p1, v0}, Ly21;->pp(Z)V
+
+    .line 14
+    .line 15
+    .line 16
+    :cond_0
+    return-object p0
+.end method
+
+.method public final setChecked(Z)Landroid/view/MenuItem;
+    .locals 9
+
+    .line 1
+    iget v0, p0, Lb31;->xx:I
+
+    .line 2
+    .line 3
+    and-int/lit8 v1, v0, 0x4
+
+    .line 4
+    .line 5
+    const/4 v2, 0x2
+
+    .line 6
+    iget-object v3, p0, Lb31;->nn:Ly21;
+
+    .line 7
+    .line 8
+    const/4 v4, 0x0
+
+    .line 9
+    if-eqz v1, :cond_4
+
+    .line 10
+    .line 11
+    iget-object p1, v3, Ly21;->f:Ljava/util/ArrayList;
+
+    .line 12
+    .line 13
+    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v0
+
+    .line 17
+    invoke-virtual {v3}, Ly21;->ww()V
+
+    .line 18
+    .line 19
+    .line 20
+    move v1, v4
+
+    .line 21
+    :goto_0
+    if-ge v1, v0, :cond_3
+
+    .line 22
+    .line 23
+    invoke-virtual {p1, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object v5
+
+    .line 27
+    check-cast v5, Lb31;
+
+    .line 28
+    .line 29
+    iget v6, v5, Lb31;->b:I
+
+    .line 30
+    .line 31
+    iget v7, p0, Lb31;->b:I
+
+    .line 32
+    .line 33
+    if-ne v6, v7, :cond_2
+
+    .line 34
+    .line 35
+    iget v6, v5, Lb31;->xx:I
+
+    .line 36
+    .line 37
+    and-int/lit8 v6, v6, 0x4
+
+    .line 38
+    .line 39
+    if-eqz v6, :cond_2
+
+    .line 40
+    .line 41
+    invoke-virtual {v5}, Lb31;->isCheckable()Z
+
+    .line 42
+    .line 43
+    .line 44
+    move-result v6
+
+    .line 45
+    if-eqz v6, :cond_2
+
+    .line 46
+    .line 47
+    if-ne v5, p0, :cond_0
+
+    .line 48
+    .line 49
+    const/4 v6, 0x1
+
+    .line 50
+    goto :goto_1
+
+    .line 51
+    :cond_0
+    move v6, v4
+
+    .line 52
+    :goto_1
+    iget v7, v5, Lb31;->xx:I
+
+    .line 53
+    .line 54
+    and-int/lit8 v8, v7, -0x3
+
+    .line 55
+    .line 56
+    if-eqz v6, :cond_1
+
+    .line 57
+    .line 58
+    move v6, v2
+
+    .line 59
+    goto :goto_2
+
+    .line 60
+    :cond_1
+    move v6, v4
+
+    .line 61
+    :goto_2
+    or-int/2addr v8, v6
+
+    .line 62
+    iput v8, v5, Lb31;->xx:I
+
+    .line 63
+    .line 64
+    if-eq v7, v8, :cond_2
+
+    .line 65
+    .line 66
+    iget-object v5, v5, Lb31;->nn:Ly21;
+
+    .line 67
+    .line 68
+    invoke-virtual {v5, v4}, Ly21;->pp(Z)V
+
+    .line 69
+    .line 70
+    .line 71
+    :cond_2
+    add-int/lit8 v1, v1, 0x1
+
+    .line 72
+    .line 73
+    goto :goto_0
+
+    .line 74
+    :cond_3
+    invoke-virtual {v3}, Ly21;->vv()V
+
+    .line 75
+    .line 76
+    .line 77
+    return-object p0
+
+    .line 78
     :cond_4
-    return v4
+    and-int/lit8 v1, v0, -0x3
+
+    .line 79
+    .line 80
+    if-nez p1, :cond_5
+
+    .line 81
+    .line 82
+    move v2, v4
+
+    .line 83
+    :cond_5
+    or-int/2addr v1, v2
+
+    .line 84
+    iput v1, p0, Lb31;->xx:I
+
+    .line 85
+    .line 86
+    if-eq v0, v1, :cond_6
+
+    .line 87
+    .line 88
+    invoke-virtual {v3, v4}, Ly21;->pp(Z)V
+
+    .line 89
+    .line 90
+    .line 91
+    :cond_6
+    return-object p0
 .end method
 
-
-# virtual methods
-.method public final c(Lw21;)Z
+.method public final bridge synthetic setContentDescription(Ljava/lang/CharSequence;)Landroid/view/MenuItem;
     .locals 0
 
+    .line 10
+    invoke-virtual {p0, p1}, Lb31;->setContentDescription(Ljava/lang/CharSequence;)Lp32;
+
+    return-object p0
+.end method
+
+.method public final setContentDescription(Ljava/lang/CharSequence;)Lp32;
+    .locals 1
+
     .line 1
-    const/4 p0, 0x0
+    iput-object p1, p0, Lb31;->qq:Ljava/lang/CharSequence;
 
     .line 2
-    return p0
+    .line 3
+    iget-object p1, p0, Lb31;->nn:Ly21;
+
+    .line 4
+    .line 5
+    const/4 v0, 0x0
+
+    .line 6
+    invoke-virtual {p1, v0}, Ly21;->pp(Z)V
+
+    .line 7
+    .line 8
+    .line 9
+    return-object p0
 .end method
 
-.method public final f(Lw21;)Z
-    .locals 0
+.method public final setEnabled(Z)Landroid/view/MenuItem;
+    .locals 1
 
     .line 1
-    const/4 p0, 0x0
+    iget v0, p0, Lb31;->xx:I
 
     .line 2
-    return p0
+    .line 3
+    if-eqz p1, :cond_0
+
+    .line 4
+    .line 5
+    or-int/lit8 v0, v0, 0x10
+
+    .line 6
+    .line 7
+    iput v0, p0, Lb31;->xx:I
+
+    .line 8
+    .line 9
+    goto :goto_0
+
+    .line 10
+    :cond_0
+    and-int/lit8 v0, v0, -0x11
+
+    .line 11
+    .line 12
+    iput v0, p0, Lb31;->xx:I
+
+    .line 13
+    .line 14
+    :goto_0
+    iget-object p1, p0, Lb31;->nn:Ly21;
+
+    .line 15
+    .line 16
+    const/4 v0, 0x0
+
+    .line 17
+    invoke-virtual {p1, v0}, Ly21;->pp(Z)V
+
+    .line 18
+    .line 19
+    .line 20
+    return-object p0
 .end method
 
-.method public final ii(Landroid/content/Context;Lt21;)V
+.method public final setIcon(I)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    iput-object v0, p0, Lb31;->ll:Landroid/graphics/drawable/Drawable;
+
+    .line 3
+    .line 4
+    iput p1, p0, Lb31;->mm:I
+
+    .line 5
+    .line 6
+    const/4 p1, 0x1
+
+    .line 7
+    iput-boolean p1, p0, Lb31;->ww:Z
+
+    .line 8
+    .line 9
+    iget-object p1, p0, Lb31;->nn:Ly21;
+
+    .line 10
+    .line 11
+    const/4 v0, 0x0
+
+    .line 12
+    invoke-virtual {p1, v0}, Ly21;->pp(Z)V
+
+    .line 13
+    .line 14
+    .line 15
+    return-object p0
+.end method
+
+.method public final setIcon(Landroid/graphics/drawable/Drawable;)Landroid/view/MenuItem;
+    .locals 1
+
+    const/4 v0, 0x0
+
+    .line 16
+    iput v0, p0, Lb31;->mm:I
+
+    .line 17
+    iput-object p1, p0, Lb31;->ll:Landroid/graphics/drawable/Drawable;
+
+    const/4 p1, 0x1
+
+    .line 18
+    iput-boolean p1, p0, Lb31;->ww:Z
+
+    .line 19
+    iget-object p1, p0, Lb31;->nn:Ly21;
+
+    invoke-virtual {p1, v0}, Ly21;->pp(Z)V
+
+    return-object p0
+.end method
+
+.method public final setIconTintList(Landroid/content/res/ColorStateList;)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 1
+    iput-object p1, p0, Lb31;->ss:Landroid/content/res/ColorStateList;
+
+    .line 2
+    .line 3
+    const/4 p1, 0x1
+
+    .line 4
+    iput-boolean p1, p0, Lb31;->uu:Z
+
+    .line 5
+    .line 6
+    iput-boolean p1, p0, Lb31;->ww:Z
+
+    .line 7
+    .line 8
+    iget-object p1, p0, Lb31;->nn:Ly21;
+
+    .line 9
+    .line 10
+    const/4 v0, 0x0
+
+    .line 11
+    invoke-virtual {p1, v0}, Ly21;->pp(Z)V
+
+    .line 12
+    .line 13
+    .line 14
+    return-object p0
+.end method
+
+.method public final setIconTintMode(Landroid/graphics/PorterDuff$Mode;)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 1
+    iput-object p1, p0, Lb31;->tt:Landroid/graphics/PorterDuff$Mode;
+
+    .line 2
+    .line 3
+    const/4 p1, 0x1
+
+    .line 4
+    iput-boolean p1, p0, Lb31;->vv:Z
+
+    .line 5
+    .line 6
+    iput-boolean p1, p0, Lb31;->ww:Z
+
+    .line 7
+    .line 8
+    iget-object p1, p0, Lb31;->nn:Ly21;
+
+    .line 9
+    .line 10
+    const/4 v0, 0x0
+
+    .line 11
+    invoke-virtual {p1, v0}, Ly21;->pp(Z)V
+
+    .line 12
+    .line 13
+    .line 14
+    return-object p0
+.end method
+
+.method public final setIntent(Landroid/content/Intent;)Landroid/view/MenuItem;
     .locals 0
 
     .line 1
+    iput-object p1, p0, Lb31;->g:Landroid/content/Intent;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final setNumericShortcut(C)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 25
+    iget-char v0, p0, Lb31;->h:C
+
+    if-ne v0, p1, :cond_0
+
+    return-object p0
+
+    .line 26
+    :cond_0
+    iput-char p1, p0, Lb31;->h:C
+
+    .line 27
+    iget-object p1, p0, Lb31;->nn:Ly21;
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p1, v0}, Ly21;->pp(Z)V
+
+    return-object p0
+.end method
+
+.method public final setNumericShortcut(CI)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 1
+    iget-char v0, p0, Lb31;->h:C
+
+    .line 2
+    .line 3
+    if-ne v0, p1, :cond_0
+
+    .line 4
+    .line 5
+    iget v0, p0, Lb31;->ii:I
+
+    .line 6
+    .line 7
+    if-ne v0, p2, :cond_0
+
+    .line 8
+    .line 9
+    return-object p0
+
+    .line 10
+    :cond_0
+    iput-char p1, p0, Lb31;->h:C
+
+    .line 11
+    .line 12
+    invoke-static {p2}, Landroid/view/KeyEvent;->normalizeMetaState(I)I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result p1
+
+    .line 16
+    iput p1, p0, Lb31;->ii:I
+
+    .line 17
+    .line 18
+    iget-object p1, p0, Lb31;->nn:Ly21;
+
+    .line 19
+    .line 20
+    const/4 p2, 0x0
+
+    .line 21
+    invoke-virtual {p1, p2}, Ly21;->pp(Z)V
+
+    .line 22
+    .line 23
+    .line 24
+    return-object p0
+.end method
+
+.method public final setOnActionExpandListener(Landroid/view/MenuItem$OnActionExpandListener;)Landroid/view/MenuItem;
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lb31;->a1:Landroid/view/MenuItem$OnActionExpandListener;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final setOnMenuItemClickListener(Landroid/view/MenuItem$OnMenuItemClickListener;)Landroid/view/MenuItem;
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lb31;->pp:Landroid/view/MenuItem$OnMenuItemClickListener;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final setShortcut(CC)Landroid/view/MenuItem;
+    .locals 0
+
+    .line 28
+    iput-char p1, p0, Lb31;->h:C
+
+    .line 29
+    invoke-static {p2}, Ljava/lang/Character;->toLowerCase(C)C
+
+    move-result p1
+
+    iput-char p1, p0, Lb31;->jj:C
+
+    .line 30
+    iget-object p1, p0, Lb31;->nn:Ly21;
+
+    const/4 p2, 0x0
+
+    invoke-virtual {p1, p2}, Ly21;->pp(Z)V
+
+    return-object p0
+.end method
+
+.method public final setShortcut(CCII)Landroid/view/MenuItem;
+    .locals 0
+
+    .line 1
+    iput-char p1, p0, Lb31;->h:C
+
+    .line 2
+    .line 3
+    invoke-static {p3}, Landroid/view/KeyEvent;->normalizeMetaState(I)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p1
+
+    .line 7
+    iput p1, p0, Lb31;->ii:I
+
+    .line 8
+    .line 9
+    invoke-static {p2}, Ljava/lang/Character;->toLowerCase(C)C
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p1
+
+    .line 13
+    iput-char p1, p0, Lb31;->jj:C
+
+    .line 14
+    .line 15
+    invoke-static {p4}, Landroid/view/KeyEvent;->normalizeMetaState(I)I
+
+    .line 16
+    .line 17
+    .line 18
+    move-result p1
+
+    .line 19
+    iput p1, p0, Lb31;->kk:I
+
+    .line 20
+    .line 21
+    iget-object p1, p0, Lb31;->nn:Ly21;
+
+    .line 22
+    .line 23
+    const/4 p2, 0x0
+
+    .line 24
+    invoke-virtual {p1, p2}, Ly21;->pp(Z)V
+
+    .line 25
+    .line 26
+    .line 27
+    return-object p0
+.end method
+
+.method public final setShowAsAction(I)V
+    .locals 3
+
+    .line 1
+    and-int/lit8 v0, p1, 0x3
+
+    .line 2
+    .line 3
+    const/4 v1, 0x1
+
+    .line 4
+    if-eqz v0, :cond_0
+
+    .line 5
+    .line 6
+    if-eq v0, v1, :cond_0
+
+    .line 7
+    .line 8
+    const/4 v2, 0x2
+
+    .line 9
+    if-eq v0, v2, :cond_0
+
+    .line 10
+    .line 11
+    const-string p0, "SHOW_AS_ACTION_ALWAYS, SHOW_AS_ACTION_IF_ROOM, and SHOW_AS_ACTION_NEVER are mutually exclusive."
+
+    .line 12
+    .line 13
+    invoke-static {p0}, Ln40;->qq(Ljava/lang/String;)V
+
+    .line 14
+    .line 15
+    .line 16
+    return-void
+
+    .line 17
+    :cond_0
+    iput p1, p0, Lb31;->yy:I
+
+    .line 18
+    .line 19
+    iget-object p0, p0, Lb31;->nn:Ly21;
+
+    .line 20
+    .line 21
+    iput-boolean v1, p0, Ly21;->kk:Z
+
+    .line 22
+    .line 23
+    invoke-virtual {p0, v1}, Ly21;->pp(Z)V
+
+    .line 24
+    .line 25
+    .line 26
     return-void
 .end method
 
-.method public ll(Lt21;)V
+.method public final setShowAsActionFlags(I)Landroid/view/MenuItem;
     .locals 0
 
     .line 1
-    return-void
-.end method
-
-.method public abstract nn(Landroid/view/View;)V
-.end method
-
-.method public final onItemClick(Landroid/widget/AdapterView;Landroid/view/View;IJ)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p1}, Landroid/widget/AdapterView;->getAdapter()Landroid/widget/Adapter;
+    invoke-virtual {p0, p1}, Lb31;->setShowAsAction(I)V
 
     .line 2
     .line 3
     .line 4
+    return-object p0
+.end method
+
+.method public final setTitle(I)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 17
+    iget-object v0, p0, Lb31;->nn:Ly21;
+
+    .line 18
+    iget-object v0, v0, Ly21;->a:Landroid/content/Context;
+
+    .line 19
+    invoke-virtual {v0, p1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
     move-result-object p1
 
+    invoke-virtual {p0, p1}, Lb31;->setTitle(Ljava/lang/CharSequence;)Landroid/view/MenuItem;
+
+    return-object p0
+.end method
+
+.method public final setTitle(Ljava/lang/CharSequence;)Landroid/view/MenuItem;
+    .locals 2
+
+    .line 1
+    iput-object p1, p0, Lb31;->e:Ljava/lang/CharSequence;
+
+    .line 2
+    .line 3
+    iget-object v0, p0, Lb31;->nn:Ly21;
+
+    .line 4
     .line 5
-    check-cast p1, Landroid/widget/ListAdapter;
+    const/4 v1, 0x0
 
     .line 6
-    .line 7
-    instance-of p2, p1, Landroid/widget/HeaderViewListAdapter;
+    invoke-virtual {v0, v1}, Ly21;->pp(Z)V
 
+    .line 7
     .line 8
     .line 9
-    if-eqz p2, :cond_0
+    iget-object v0, p0, Lb31;->oo:Lw22;
 
     .line 10
     .line 11
-    move-object p2, p1
+    if-eqz v0, :cond_0
 
     .line 12
-    check-cast p2, Landroid/widget/HeaderViewListAdapter;
+    .line 13
+    invoke-virtual {v0, p1}, Lw22;->setHeaderTitle(Ljava/lang/CharSequence;)Landroid/view/SubMenu;
+
+    .line 14
+    .line 15
+    .line 16
+    :cond_0
+    return-object p0
+.end method
+
+.method public final setTitleCondensed(Ljava/lang/CharSequence;)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 1
+    iput-object p1, p0, Lb31;->f:Ljava/lang/CharSequence;
+
+    .line 2
+    .line 3
+    iget-object p1, p0, Lb31;->nn:Ly21;
+
+    .line 4
+    .line 5
+    const/4 v0, 0x0
+
+    .line 6
+    invoke-virtual {p1, v0}, Ly21;->pp(Z)V
+
+    .line 7
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public final bridge synthetic setTooltipText(Ljava/lang/CharSequence;)Landroid/view/MenuItem;
+    .locals 0
+
+    .line 10
+    invoke-virtual {p0, p1}, Lb31;->setTooltipText(Ljava/lang/CharSequence;)Lp32;
+
+    return-object p0
+.end method
+
+.method public final setTooltipText(Ljava/lang/CharSequence;)Lp32;
+    .locals 1
+
+    .line 1
+    iput-object p1, p0, Lb31;->rr:Ljava/lang/CharSequence;
+
+    .line 2
+    .line 3
+    iget-object p1, p0, Lb31;->nn:Ly21;
+
+    .line 4
+    .line 5
+    const/4 v0, 0x0
+
+    .line 6
+    invoke-virtual {p1, v0}, Ly21;->pp(Z)V
+
+    .line 7
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public final setVisible(Z)Landroid/view/MenuItem;
+    .locals 2
+
+    .line 1
+    iget v0, p0, Lb31;->xx:I
+
+    .line 2
+    .line 3
+    and-int/lit8 v1, v0, -0x9
+
+    .line 4
+    .line 5
+    if-eqz p1, :cond_0
+
+    .line 6
+    .line 7
+    const/4 p1, 0x0
+
+    .line 8
+    goto :goto_0
+
+    .line 9
+    :cond_0
+    const/16 p1, 0x8
+
+    .line 10
+    .line 11
+    :goto_0
+    or-int/2addr v1, p1
+
+    .line 12
+    iput v1, p0, Lb31;->xx:I
 
     .line 13
     .line 14
-    invoke-virtual {p2}, Landroid/widget/HeaderViewListAdapter;->getWrappedAdapter()Landroid/widget/ListAdapter;
+    if-eq v0, v1, :cond_1
 
     .line 15
     .line 16
-    .line 17
-    move-result-object p2
+    iget-object p1, p0, Lb31;->nn:Ly21;
 
+    .line 17
     .line 18
-    check-cast p2, Lq21;
+    const/4 v0, 0x1
 
     .line 19
-    .line 20
-    goto :goto_0
+    iput-boolean v0, p1, Ly21;->h:Z
 
+    .line 20
     .line 21
-    :cond_0
-    move-object p2, p1
+    invoke-virtual {p1, v0}, Ly21;->pp(Z)V
 
     .line 22
-    check-cast p2, Lq21;
-
     .line 23
     .line 24
-    :goto_0
-    iget-object p2, p2, Lq21;->a:Lt21;
-
-    .line 25
-    .line 26
-    invoke-interface {p1, p3}, Landroid/widget/Adapter;->getItem(I)Ljava/lang/Object;
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-object p1
-
-    .line 30
-    check-cast p1, Landroid/view/MenuItem;
-
-    .line 31
-    .line 32
-    instance-of p3, p0, Ler;
-
-    .line 33
-    .line 34
-    if-nez p3, :cond_1
-
-    .line 35
-    .line 36
-    const/4 p3, 0x0
-
-    .line 37
-    goto :goto_1
-
-    .line 38
     :cond_1
-    const/4 p3, 0x4
-
-    .line 39
-    :goto_1
-    invoke-virtual {p2, p1, p0, p3}, Lt21;->qq(Landroid/view/MenuItem;Lj31;I)Z
-
-    .line 40
-    .line 41
-    .line 42
-    return-void
+    return-object p0
 .end method
 
-.method public abstract oo(Z)V
-.end method
+.method public final toString()Ljava/lang/String;
+    .locals 0
 
-.method public abstract pp(I)V
-.end method
+    .line 1
+    iget-object p0, p0, Lb31;->e:Ljava/lang/CharSequence;
 
-.method public abstract qq(I)V
-.end method
+    .line 2
+    .line 3
+    if-eqz p0, :cond_0
 
-.method public abstract rr(Landroid/widget/PopupWindow$OnDismissListener;)V
-.end method
+    .line 4
+    .line 5
+    invoke-interface {p0}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
 
-.method public abstract ss(Z)V
-.end method
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
 
-.method public abstract tt(I)V
+    .line 9
+    return-object p0
+
+    .line 10
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 11
+    return-object p0
 .end method

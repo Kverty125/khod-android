@@ -1,33 +1,39 @@
-.class public abstract Ley;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final Ley;
+.super Ljava/lang/IllegalArgumentException;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# static fields
-.field public static final a:Lgq1;
+# instance fields
+.field public final c:Lpg0;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>(Lpg0;Ljava/lang/String;)V
+    .locals 1
 
     .line 1
-    new-instance v0, Lgq1;
+    const/4 v0, 0x0
 
     .line 2
-    .line 3
-    const-string v1, "[A-Za-z0-9-]{1,64}"
+    invoke-direct {p0, p2, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
 
+    .line 3
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Lgq1;-><init>(Ljava/lang/String;)V
+    iput-object p1, p0, Ley;->c:Lpg0;
 
     .line 6
     .line 7
-    .line 8
-    sput-object v0, Ley;->a:Lgq1;
+    return-void
+.end method
 
-    .line 9
-    .line 10
+.method public constructor <init>(Lpg0;Ljava/lang/String;Ljava/lang/Exception;)V
+    .locals 0
+
+    .line 8
+    invoke-direct {p0, p2, p3}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    iput-object p1, p0, Ley;->c:Lpg0;
+
     return-void
 .end method

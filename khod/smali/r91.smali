@@ -1,49 +1,36 @@
 .class public final Lr91;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Lbl2;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final a:J
-
-.field public final b:I
-
-.field public final c:Lk80;
-
-.field public final d:Ljava/util/ArrayList;
-
-.field public final e:Ljava/lang/String;
+.field public final b:[B
 
 
 # direct methods
-.method public constructor <init>(JILk80;Ljava/util/ArrayList;Ljava/lang/String;)V
-    .locals 0
+.method public constructor <init>(Ljava/lang/Object;)V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-string v0, "com.google.android.gms.dynamic.IObjectWrapper"
 
     .line 2
     .line 3
+    const/4 v1, 0x3
+
     .line 4
-    iput-wide p1, p0, Lr91;->a:J
+    invoke-direct {p0, v0, v1}, Lbl2;-><init>(Ljava/lang/String;B)V
 
     .line 5
     .line 6
-    iput p3, p0, Lr91;->b:I
-
     .line 7
+    check-cast p1, [B
+
     .line 8
-    iput-object p4, p0, Lr91;->c:Lk80;
-
     .line 9
+    iput-object p1, p0, Lr91;->b:[B
+
     .line 10
-    iput-object p5, p0, Lr91;->d:Ljava/util/ArrayList;
-
     .line 11
-    .line 12
-    iput-object p6, p0, Lr91;->e:Ljava/lang/String;
-
-    .line 13
-    .line 14
     return-void
 .end method

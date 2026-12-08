@@ -1,25 +1,11 @@
 package defpackage;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class n21 extends AnimatorListenerAdapter {
-    public final /* synthetic */ boolean a;
-    public final /* synthetic */ int b;
-    public final /* synthetic */ o21 c;
+public final class n21 {
+    public final /* synthetic */ q21 a;
 
-    public n21(o21 o21Var, boolean z, int i) {
-        this.c = o21Var;
-        this.a = z;
-        this.b = i;
-    }
-
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        o21 o21Var = this.c;
-        o21Var.b.setTranslationX(0.0f);
-        o21Var.a(0.0f, this.a, this.b);
+    public final k20 a(k20 k20Var) {
+        return k20Var instanceof oq1 ? k20Var : new n1(-this.a.f(), k20Var);
     }
 }

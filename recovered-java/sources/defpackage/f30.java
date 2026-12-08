@@ -1,38 +1,32 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import java.util.LinkedHashMap;
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class f30 {
-    public final long a;
-    public final int b;
-    public final int c;
-    public final int d;
-    public final boolean e;
+public abstract class f30 {
+    public Object a = new LinkedHashMap();
 
-    public f30(long j, int i, int i2, int i3, boolean z) {
-        this.a = j;
-        this.b = i;
-        this.c = i2;
-        this.d = i3;
-        this.e = z;
-    }
+    public abstract void a(ah2 ah2Var);
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof f30)) {
-            return false;
-        }
-        f30 f30Var = (f30) obj;
-        return this.a == f30Var.a && this.b == f30Var.b && this.c == f30Var.c && this.d == f30Var.d && this.e == f30Var.e;
-    }
+    public abstract void b(ah2 ah2Var);
 
-    public final int hashCode() {
-        return Boolean.hashCode(this.e) + uj0.d(this.d, uj0.d(this.c, uj0.d(this.b, Long.hashCode(this.a) * 31, 31), 31), 31);
-    }
+    public abstract rh2 c(rh2 rh2Var, List list);
 
-    public final String toString() {
-        return "DpKey(bits=" + this.a + ", c=" + this.b + ", o=" + this.c + ", mark=" + this.d + ", template=" + this.e + ")";
-    }
+    public abstract l11 d(ah2 ah2Var, l11 l11Var);
+
+    public abstract double e(long j, Object obj);
+
+    public abstract float f(long j, Object obj);
+
+    public abstract void g(Object obj, long j, boolean z);
+
+    public abstract void h(byte b, long j, Object obj);
+
+    public abstract void ii(Object obj, long j, double d);
+
+    public abstract void jj(Object obj, long j, float f);
+
+    public abstract boolean kk(long j, Object obj);
 }

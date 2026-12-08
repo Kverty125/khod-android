@@ -1,19 +1,19 @@
 .class public final synthetic Lwo0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Lsk0;
 
 
 # instance fields
 .field public final synthetic c:B
 
-.field public final synthetic d:Lbp0;
+.field public final synthetic d:Lcp0;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lbp0;B)V
+.method public synthetic constructor <init>(Lcp0;B)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lwo0;->d:Lbp0;
+    iput-object p1, p0, Lwo0;->d:Lcp0;
 
     .line 4
     .line 5
@@ -35,85 +35,198 @@
 
 
 # virtual methods
-.method public final run()V
-    .locals 1
+.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 6
 
     .line 1
     iget-byte v0, p0, Lwo0;->c:B
 
     .line 2
     .line 3
-    iget-object p0, p0, Lwo0;->d:Lbp0;
+    sget-object v1, Lqc2;->a:Lqc2;
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
+    iget-object p0, p0, Lwo0;->d:Lcp0;
 
     .line 6
     .line 7
-    .line 8
-    invoke-virtual {p0}, Lbp0;->kk()V
+    packed-switch v0, :pswitch_data_0
 
+    .line 8
     .line 9
     .line 10
-    .line 11
-    return-void
+    check-cast p1, Ljava/lang/Boolean;
 
+    .line 11
     .line 12
-    :pswitch_0
-    invoke-virtual {p0}, Lbp0;->kk()V
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
 
     .line 13
     .line 14
     .line 15
-    return-void
+    move-result p1
 
     .line 16
-    :pswitch_1
-    invoke-virtual {p0}, Lbp0;->kk()V
+    iget-object p0, p0, Lcp0;->c:Luz0;
 
     .line 17
     .line 18
+    invoke-virtual {p0}, Luz0;->b()Z
+
     .line 19
-    return-void
-
     .line 20
-    :pswitch_2
-    invoke-virtual {p0}, Lbp0;->kk()V
-
     .line 21
-    .line 22
-    .line 23
-    return-void
+    move-result v0
 
+    .line 22
+    if-eq p1, v0, :cond_0
+
+    .line 23
     .line 24
-    :pswitch_3
-    invoke-virtual {p0}, Lbp0;->kk()V
+    iget-object p0, p0, Luz0;->a:Lcom/chess/assistant/MainActivity;
 
     .line 25
     .line 26
-    .line 27
-    return-void
+    sget-object p1, Lcom/chess/assistant/MainActivity;->I:Ljava/util/LinkedHashMap;
 
+    .line 27
     .line 28
-    :pswitch_4
-    invoke-virtual {p0}, Lbp0;->kk()V
+    invoke-static {p0}, Lno1;->c0(Lm4;)V
 
     .line 29
     .line 30
     .line 31
-    return-void
+    :cond_0
+    return-object v1
 
     .line 32
-    nop
+    :pswitch_0
+    iget-object v0, p0, Lcp0;->c:Luz0;
 
     .line 33
+    .line 34
+    check-cast p1, Ljava/lang/Integer;
+
+    .line 35
+    .line 36
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    .line 37
+    .line 38
+    .line 39
+    move-result p1
+
+    .line 40
+    const/4 v2, 0x1
+
+    .line 41
+    const/4 v3, 0x0
+
+    .line 42
+    if-ne p1, v2, :cond_1
+
+    .line 43
+    .line 44
+    move v4, v2
+
+    .line 45
+    goto :goto_0
+
+    .line 46
+    :cond_1
+    move v4, v3
+
+    .line 47
+    :goto_0
+    invoke-virtual {v0}, Luz0;->c()Z
+
+    .line 48
+    .line 49
+    .line 50
+    move-result v5
+
+    .line 51
+    if-eq v4, v5, :cond_4
+
+    .line 52
+    .line 53
+    if-ne p1, v2, :cond_2
+
+    .line 54
+    .line 55
+    move v3, v2
+
+    .line 56
+    :cond_2
+    iget-object p1, v0, Luz0;->a:Lcom/chess/assistant/MainActivity;
+
+    .line 57
+    .line 58
+    sget-object v0, Lcom/chess/assistant/MainActivity;->I:Ljava/util/LinkedHashMap;
+
+    .line 59
+    .line 60
+    invoke-virtual {p1}, Lcom/chess/assistant/MainActivity;->g1()Lqe2;
+
+    .line 61
+    .line 62
+    .line 63
+    move-result-object p1
+
+    .line 64
+    iget-object p1, p1, Lqe2;->uu:Lcom/google/android/material/button/MaterialButtonToggleGroup;
+
+    .line 65
+    .line 66
+    if-eqz v3, :cond_3
+
+    .line 67
+    .line 68
+    const v0, 0x7f0a007c
+
+    .line 69
+    .line 70
+    .line 71
+    goto :goto_1
+
+    .line 72
+    :cond_3
+    const v0, 0x7f0a007b
+
+    .line 73
+    .line 74
+    .line 75
+    :goto_1
+    invoke-virtual {p1, v0, v2}, Lcom/google/android/material/button/MaterialButtonToggleGroup;->ll(IZ)V
+
+    .line 76
+    .line 77
+    .line 78
+    iget-object p1, p0, Lcp0;->e:Landroid/widget/FrameLayout;
+
+    .line 79
+    .line 80
+    new-instance v0, Lxo0;
+
+    .line 81
+    .line 82
+    invoke-direct {v0, p0, v2}, Lxo0;-><init>(Lcp0;B)V
+
+    .line 83
+    .line 84
+    .line 85
+    invoke-virtual {p1, v0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+
+    .line 86
+    .line 87
+    .line 88
+    :cond_4
+    return-object v1
+
+    .line 89
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

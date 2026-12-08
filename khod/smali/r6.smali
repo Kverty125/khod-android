@@ -1,31 +1,47 @@
 .class public final Lr6;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final synthetic c:B
+.field public final a:I
 
-.field public final d:I
+.field public final b:I
 
-.field public final e:Ljava/lang/Object;
+.field public final c:Ljava/lang/Object;
 
-.field public final f:Ljava/lang/Object;
+.field public final d:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Landroidx/work/impl/foreground/SystemForegroundService;ILandroid/app/Notification;)V
-    .locals 1
+.method public constructor <init>(Landroid/graphics/Bitmap;II[I)V
+    .locals 0
+
+    .line 18
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 19
+    iput-object p1, p0, Lr6;->c:Ljava/lang/Object;
+
+    .line 20
+    iput p2, p0, Lr6;->a:I
+
+    .line 21
+    iput p3, p0, Lr6;->b:I
+
+    .line 22
+    iput-object p4, p0, Lr6;->d:Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public constructor <init>(Lj80;Ljava/util/List;II)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x2
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
-    iput-byte v0, p0, Lr6;->c:B
-
     .line 3
     .line 4
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -33,125 +49,228 @@
     .line 5
     .line 6
     .line 7
-    iput-object p1, p0, Lr6;->f:Ljava/lang/Object;
+    iput-object p1, p0, Lr6;->c:Ljava/lang/Object;
 
     .line 8
     .line 9
-    iput p2, p0, Lr6;->d:I
+    iput-object p2, p0, Lr6;->d:Ljava/lang/Object;
 
     .line 10
     .line 11
-    iput-object p3, p0, Lr6;->e:Ljava/lang/Object;
+    iput p3, p0, Lr6;->a:I
 
     .line 12
     .line 13
+    iput p4, p0, Lr6;->b:I
+
+    .line 14
+    .line 15
     return-void
 .end method
 
-.method public synthetic constructor <init>(Ljava/lang/Object;Ljava/lang/Object;IB)V
+.method public constructor <init>(Lw6;IILjava/lang/ref/WeakReference;)V
     .locals 0
 
-    .line 14
-    iput-byte p4, p0, Lr6;->c:B
-
-    iput-object p1, p0, Lr6;->e:Ljava/lang/Object;
-
-    iput-object p2, p0, Lr6;->f:Ljava/lang/Object;
-
-    iput p3, p0, Lr6;->d:I
-
+    .line 16
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 17
+    iput-object p1, p0, Lr6;->d:Ljava/lang/Object;
+
+    iput p2, p0, Lr6;->a:I
+
+    iput p3, p0, Lr6;->b:I
+
+    iput-object p4, p0, Lr6;->c:Ljava/lang/Object;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 3
+.method public final a()V
+    .locals 2
 
     .line 1
-    iget-byte v0, p0, Lr6;->c:B
+    new-instance v0, Landroid/os/Handler;
 
     .line 2
     .line 3
-    iget-object v1, p0, Lr6;->e:Ljava/lang/Object;
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
 
     .line 4
     .line 5
-    iget v2, p0, Lr6;->d:I
-
     .line 6
+    move-result-object v1
+
     .line 7
-    iget-object p0, p0, Lr6;->f:Ljava/lang/Object;
+    invoke-direct {v0, v1}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
 
     .line 8
     .line 9
-    packed-switch v0, :pswitch_data_0
-
     .line 10
+    new-instance v1, Lo1;
+
     .line 11
     .line 12
-    check-cast p0, Landroidx/work/impl/foreground/SystemForegroundService;
+    invoke-direct {v1, p0}, Lo1;-><init>(Lr6;)V
 
     .line 13
     .line 14
-    iget-object p0, p0, Landroidx/work/impl/foreground/SystemForegroundService;->g:Landroid/app/NotificationManager;
-
     .line 15
-    .line 16
-    check-cast v1, Landroid/app/Notification;
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
+    .line 16
     .line 17
     .line 18
-    invoke-virtual {p0, v2, v1}, Landroid/app/NotificationManager;->notify(ILandroid/app/Notification;)V
-
-    .line 19
-    .line 20
-    .line 21
     return-void
+.end method
+
+.method public final b(Landroid/graphics/Typeface;)V
+    .locals 3
+
+    .line 1
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    .line 2
+    .line 3
+    const/16 v1, 0x1c
+
+    .line 4
+    .line 5
+    const/4 v2, 0x0
+
+    .line 6
+    if-lt v0, v1, :cond_1
+
+    .line 7
+    .line 8
+    const/4 v0, -0x1
+
+    .line 9
+    iget v1, p0, Lr6;->a:I
+
+    .line 10
+    .line 11
+    if-eq v1, v0, :cond_1
+
+    .line 12
+    .line 13
+    iget v0, p0, Lr6;->b:I
+
+    .line 14
+    .line 15
+    and-int/lit8 v0, v0, 0x2
+
+    .line 16
+    .line 17
+    if-eqz v0, :cond_0
+
+    .line 18
+    .line 19
+    const/4 v0, 0x1
+
+    .line 20
+    goto :goto_0
+
+    .line 21
+    :cond_0
+    move v0, v2
 
     .line 22
-    :pswitch_0
-    check-cast v1, Lq32;
+    :goto_0
+    invoke-static {p1, v1, v0}, Lv6;->a(Landroid/graphics/Typeface;IZ)Landroid/graphics/Typeface;
 
     .line 23
     .line 24
-    check-cast p0, Landroid/content/Intent;
-
     .line 25
+    move-result-object p1
+
     .line 26
-    invoke-virtual {v1, p0, v2}, Lq32;->a(Landroid/content/Intent;I)V
+    :cond_1
+    iget-object v0, p0, Lr6;->d:Ljava/lang/Object;
 
     .line 27
     .line 28
-    .line 29
-    return-void
+    check-cast v0, Lw6;
 
+    .line 29
     .line 30
-    :pswitch_1
-    check-cast v1, Landroid/widget/TextView;
+    iget-object p0, p0, Lr6;->c:Ljava/lang/Object;
 
     .line 31
     .line 32
-    check-cast p0, Landroid/graphics/Typeface;
+    check-cast p0, Ljava/lang/ref/WeakReference;
 
     .line 33
     .line 34
-    invoke-virtual {v1, p0, v2}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;I)V
+    iget-boolean v1, v0, Lw6;->mm:Z
 
     .line 35
     .line 36
-    .line 37
-    return-void
+    if-eqz v1, :cond_3
 
+    .line 37
     .line 38
-    nop
+    iput-object p1, v0, Lw6;->ll:Landroid/graphics/Typeface;
 
     .line 39
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 40
+    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    .line 41
+    .line 42
+    .line 43
+    move-result-object p0
+
+    .line 44
+    check-cast p0, Landroid/widget/TextView;
+
+    .line 45
+    .line 46
+    if-eqz p0, :cond_3
+
+    .line 47
+    .line 48
+    invoke-virtual {p0}, Landroid/view/View;->isAttachedToWindow()Z
+
+    .line 49
+    .line 50
+    .line 51
+    move-result v1
+
+    .line 52
+    iget v0, v0, Lw6;->jj:I
+
+    .line 53
+    .line 54
+    if-eqz v1, :cond_2
+
+    .line 55
+    .line 56
+    new-instance v1, Ls6;
+
+    .line 57
+    .line 58
+    invoke-direct {v1, p0, p1, v0, v2}, Ls6;-><init>(Ljava/lang/Object;Ljava/lang/Object;IB)V
+
+    .line 59
+    .line 60
+    .line 61
+    invoke-virtual {p0, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+
+    .line 62
+    .line 63
+    .line 64
+    return-void
+
+    .line 65
+    :cond_2
+    invoke-virtual {p0, p1, v0}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;I)V
+
+    .line 66
+    .line 67
+    .line 68
+    :cond_3
+    return-void
 .end method

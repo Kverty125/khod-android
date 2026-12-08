@@ -1,61 +1,30 @@
 package defpackage;
 
-import android.content.ComponentName;
-import android.content.ServiceConnection;
-import android.os.IBinder;
-import android.os.IInterface;
-import com.google.android.gms.common.internal.a;
+import android.os.BadParcelableException;
+import android.os.Parcel;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class rp2 implements ServiceConnection {
-    public final int a;
-    public final /* synthetic */ a b;
+public final class rp2 extends bl2 {
+    public final hu2 b;
 
-    public rp2(a aVar, int i) {
-        this.b = aVar;
-        this.a = i;
+    public rp2(hu2 hu2Var) {
+        super("com.google.android.apps.play.billingtestcompanion.aidl.IBillingOverrideServiceCallback", (byte) 2);
+        this.b = hu2Var;
     }
 
-    @Override // android.content.ServiceConnection
-    public final void onServiceConnected(ComponentName componentName, IBinder iBinder) {
-        byte b;
-        int i;
-        a aVar = this.b;
-        if (iBinder == null) {
-            synchronized (aVar.f) {
-                b = aVar.mm;
-            }
-            if (b == 3) {
-                aVar.tt = true;
-                i = 5;
-            } else {
-                i = 4;
-            }
-            en2 en2Var = aVar.e;
-            en2Var.sendMessage(en2Var.obtainMessage(i, aVar.vv.get(), 16));
-            return;
+    @Override // defpackage.bl2
+    public final boolean f(int i, Parcel parcel, Parcel parcel2) {
+        if (i != 1) {
+            return false;
         }
-        synchronized (aVar.g) {
-            IInterface iInterfaceQueryLocalInterface = iBinder.queryLocalInterface("com.google.android.gms.common.internal.IGmsServiceBroker");
-            aVar.h = (iInterfaceQueryLocalInterface == null || !(iInterfaceQueryLocalInterface instanceof im2)) ? new im2(iBinder) : (im2) iInterfaceQueryLocalInterface;
+        int i2 = parcel.readInt();
+        int i3 = un2.a;
+        int iDataAvail = parcel.dataAvail();
+        if (iDataAvail > 0) {
+            throw new BadParcelableException(vj0.nn("Parcel data not fully consumed, unread size: ", iDataAvail));
         }
-        a aVar2 = this.b;
-        int i2 = this.a;
-        rq2 rq2Var = new rq2(aVar2, 0, null);
-        en2 en2Var2 = aVar2.e;
-        en2Var2.sendMessage(en2Var2.obtainMessage(7, i2, -1, rq2Var));
-    }
-
-    @Override // android.content.ServiceConnection
-    public final void onServiceDisconnected(ComponentName componentName) {
-        a aVar = this.b;
-        synchronized (aVar.g) {
-            aVar.h = null;
-        }
-        a aVar2 = this.b;
-        int i = this.a;
-        en2 en2Var = aVar2.e;
-        en2Var.sendMessage(en2Var.obtainMessage(6, i, 1));
+        this.b.a(Integer.valueOf(i2));
+        return true;
     }
 }

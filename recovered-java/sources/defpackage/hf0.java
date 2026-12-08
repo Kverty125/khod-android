@@ -1,35 +1,27 @@
 package defpackage;
 
-import java.util.List;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class hf0 {
-    public final List a;
-    public final boolean b;
+public final /* synthetic */ class hf0 implements xk0 {
+    public final /* synthetic */ byte c;
 
-    public hf0(List list, boolean z) {
-        list.getClass();
-        this.a = list;
-        this.b = z;
+    public /* synthetic */ hf0(byte b) {
+        this.c = b;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // defpackage.xk0
+    public final Object f(Object obj, Object obj2, Object obj3) {
+        switch (this.c) {
+            case 0:
+                String str = (String) obj;
+                int iIntValue = ((Integer) obj2).intValue();
+                str.getClass();
+                return no1.mm(str, (ll0) obj3, new i2((byte) 22), new ff0(iIntValue, (byte) 0));
+            default:
+                double dDoubleValue = ((Double) obj2).doubleValue();
+                double dDoubleValue2 = ((Double) obj3).doubleValue();
+                ((hc0) obj).getClass();
+                return Boolean.valueOf(dDoubleValue2 - dDoubleValue <= 40.0d);
         }
-        if (!(obj instanceof hf0)) {
-            return false;
-        }
-        hf0 hf0Var = (hf0) obj;
-        return yq0.a(this.a, hf0Var.a) && this.b == hf0Var.b;
-    }
-
-    public final int hashCode() {
-        return Boolean.hashCode(this.b) + (this.a.hashCode() * 31);
-    }
-
-    public final String toString() {
-        return "Shown(risks=" + this.a + ", announce=" + this.b + ")";
     }
 }

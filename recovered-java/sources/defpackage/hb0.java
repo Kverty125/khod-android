@@ -1,55 +1,40 @@
 package defpackage;
 
-import java.util.ListIterator;
-import java.util.NoSuchElementException;
+import java.io.Serializable;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class hb0 implements ListIterator, cs0 {
+public final class hb0 implements n20, Serializable {
     public static final hb0 c = new hb0();
 
-    @Override // java.util.ListIterator
-    public final /* bridge */ /* synthetic */ void add(Object obj) {
-        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    @Override // defpackage.n20
+    public final Object f(Object obj, wk0 wk0Var) {
+        return obj;
     }
 
-    @Override // java.util.ListIterator, java.util.Iterator
-    public final boolean hasNext() {
-        return false;
+    @Override // defpackage.n20
+    public final n20 g(n20 n20Var) {
+        n20Var.getClass();
+        return n20Var;
     }
 
-    @Override // java.util.ListIterator
-    public final boolean hasPrevious() {
-        return false;
+    @Override // defpackage.n20
+    public final l20 h(m20 m20Var) {
+        m20Var.getClass();
+        return null;
     }
 
-    @Override // java.util.ListIterator, java.util.Iterator
-    public final Object next() {
-        throw new NoSuchElementException();
-    }
-
-    @Override // java.util.ListIterator
-    public final int nextIndex() {
+    public final int hashCode() {
         return 0;
     }
 
-    @Override // java.util.ListIterator
-    public final Object previous() {
-        throw new NoSuchElementException();
+    @Override // defpackage.n20
+    public final n20 ll(m20 m20Var) {
+        m20Var.getClass();
+        return this;
     }
 
-    @Override // java.util.ListIterator
-    public final int previousIndex() {
-        return -1;
-    }
-
-    @Override // java.util.ListIterator, java.util.Iterator
-    public final void remove() {
-        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
-    }
-
-    @Override // java.util.ListIterator
-    public final /* bridge */ /* synthetic */ void set(Object obj) {
-        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    public final String toString() {
+        return "EmptyCoroutineContext";
     }
 }

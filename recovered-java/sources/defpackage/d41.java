@@ -1,49 +1,33 @@
 package defpackage;
 
-import android.content.Context;
-import com.aero.khod.R;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class d41 {
-    public final Context a;
-    public final z51 b;
-    public final cu0 c;
-    public final ba1 d;
-    public final z91 e;
-    public final ba1 f;
-    public final ba1 g;
-    public final dg0 h;
-    public final ba1 ii;
-    public final ba1 jj;
-    public final ba1 kk;
+    public final String a;
+    public final String b;
+    public final yg c;
+    public final List d;
+    public final q41 e;
+    public final String f;
+    public final String g;
+    public final kx1 h;
+    public final kx1 ii;
 
-    public d41(Context context, z51 z51Var, cu0 cu0Var, ba1 ba1Var, z91 z91Var, ba1 ba1Var2, ba1 ba1Var3, dg0 dg0Var, ba1 ba1Var4, ba1 ba1Var5, ba1 ba1Var6) {
-        z51Var.getClass();
-        dg0Var.getClass();
-        this.a = context;
-        this.b = z51Var;
-        this.c = cu0Var;
-        this.d = ba1Var;
-        this.e = z91Var;
-        this.f = ba1Var2;
-        this.g = ba1Var3;
-        this.h = dg0Var;
-        this.ii = ba1Var4;
-        this.jj = ba1Var5;
-        this.kk = ba1Var6;
-    }
-
-    public final String a() {
-        String[] stringArray = this.a.getResources().getStringArray(R.array.fb_praise);
-        stringArray.getClass();
-        eo1 eo1Var = fo1.c;
-        if (stringArray.length == 0) {
-            m40.tt("Array is empty.");
-            return null;
-        }
-        String str = stringArray[fo1.d.g(stringArray.length)];
+    public d41(String str, String str2, yg ygVar, List list, q41 q41Var, String str3, String str4) {
         str.getClass();
-        return str;
+        str2.getClass();
+        this.a = str;
+        this.b = str2;
+        this.c = ygVar;
+        this.d = list;
+        this.e = q41Var;
+        this.f = str3;
+        this.g = str4;
+        kx1 kx1Var = ygVar.jj;
+        kx1Var.getClass();
+        this.h = kx1Var;
+        this.ii = kx1Var.a();
     }
 }

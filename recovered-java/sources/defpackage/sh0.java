@@ -1,23 +1,63 @@
 package defpackage;
 
+import android.graphics.Rect;
+import android.view.accessibility.AccessibilityNodeInfo;
 import java.util.Comparator;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class sh0 implements Comparator {
+public final class sh0 implements Comparator {
+    public final Rect a = new Rect();
+    public final Rect b = new Rect();
+    public final boolean c;
+    public final sn0 d;
+
+    public sh0(sn0 sn0Var, boolean z) {
+        this.c = z;
+        this.d = sn0Var;
+    }
+
     @Override // java.util.Comparator
     public final int compare(Object obj, Object obj2) {
-        byte[] bArr = (byte[]) obj;
-        byte[] bArr2 = (byte[]) obj2;
-        if (bArr.length != bArr2.length) {
-            return bArr.length - bArr2.length;
+        this.d.getClass();
+        AccessibilityNodeInfo accessibilityNodeInfo = ((f3) obj).a;
+        Rect rect = this.a;
+        accessibilityNodeInfo.getBoundsInScreen(rect);
+        AccessibilityNodeInfo accessibilityNodeInfo2 = ((f3) obj2).a;
+        Rect rect2 = this.b;
+        accessibilityNodeInfo2.getBoundsInScreen(rect2);
+        int i = rect.top;
+        int i2 = rect2.top;
+        if (i < i2) {
+            return -1;
         }
-        for (int i = 0; i < bArr.length; i++) {
-            byte b = bArr[i];
-            byte b2 = bArr2[i];
-            if (b != b2) {
-                return b - b2;
-            }
+        if (i > i2) {
+            return 1;
+        }
+        int i3 = rect.left;
+        int i4 = rect2.left;
+        boolean z = this.c;
+        if (i3 < i4) {
+            return z ? 1 : -1;
+        }
+        if (i3 > i4) {
+            return z ? -1 : 1;
+        }
+        int i5 = rect.bottom;
+        int i6 = rect2.bottom;
+        if (i5 < i6) {
+            return -1;
+        }
+        if (i5 > i6) {
+            return 1;
+        }
+        int i7 = rect.right;
+        int i8 = rect2.right;
+        if (i7 < i8) {
+            return z ? 1 : -1;
+        }
+        if (i7 > i8) {
+            return z ? -1 : 1;
         }
         return 0;
     }

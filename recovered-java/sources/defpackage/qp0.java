@@ -1,91 +1,29 @@
 package defpackage;
 
-import java.io.Serializable;
-import java.util.ArrayList;
-import java.util.Collection;
-import java.util.Collections;
-import java.util.Iterator;
-import org.json.JSONArray;
-import org.json.JSONObject;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class qp0 {
-    public final ArrayList a;
+    public static final qp0 c;
+    public static final qp0 d;
+    public static final /* synthetic */ qp0[] e;
 
-    public qp0(JSONArray jSONArray) {
-        ArrayList arrayList = new ArrayList();
-        if (jSONArray != null) {
-            for (int i = 0; i < jSONArray.length(); i++) {
-                JSONObject jSONObjectOptJSONObject = jSONArray.optJSONObject(i);
-                if (jSONObjectOptJSONObject != null) {
-                    arrayList.add(new fm1(jSONObjectOptJSONObject));
-                }
-            }
-        }
-        this.a = arrayList;
+    static {
+        qp0 qp0Var = new qp0("ADDED", 0);
+        c = qp0Var;
+        qp0 qp0Var2 = new qp0("ALREADY_HERE", 1);
+        d = qp0Var2;
+        qp0[] qp0VarArr = {qp0Var, qp0Var2};
+        e = qp0VarArr;
+        s40.qq(qp0VarArr);
     }
 
-    public final void a(Serializable serializable) {
-        this.a.add(serializable);
+    public static qp0 valueOf(String str) {
+        return (qp0) Enum.valueOf(qp0.class, str);
     }
 
-    public final void b(Object obj) {
-        if (obj != null) {
-            boolean z = obj instanceof Object[];
-            ArrayList arrayList = this.a;
-            if (z) {
-                Object[] objArr = (Object[]) obj;
-                if (objArr.length > 0) {
-                    arrayList.ensureCapacity(arrayList.size() + objArr.length);
-                    Collections.addAll(arrayList, objArr);
-                    return;
-                }
-                return;
-            }
-            if (obj instanceof Collection) {
-                arrayList.addAll((Collection) obj);
-                return;
-            }
-            if (obj instanceof Iterable) {
-                Iterator it = ((Iterable) obj).iterator();
-                while (it.hasNext()) {
-                    arrayList.add(it.next());
-                }
-            } else if (obj instanceof Iterator) {
-                Iterator it2 = (Iterator) obj;
-                while (it2.hasNext()) {
-                    arrayList.add(it2.next());
-                }
-            } else {
-                throw new UnsupportedOperationException("Don't know how to spread " + obj.getClass());
-            }
-        }
-    }
-
-    public final boolean c(String str) {
-        String strD;
-        str.getClass();
-        ArrayList arrayList = this.a;
-        if (!arrayList.isEmpty() && (strD = pe1.d(str)) != null && !arrayList.isEmpty()) {
-            int size = arrayList.size();
-            int i = 0;
-            while (i < size) {
-                Object obj = arrayList.get(i);
-                i++;
-                if (((me1) obj).b.contains(strD)) {
-                    return true;
-                }
-            }
-        }
-        return false;
-    }
-
-    public qp0(int i) {
-        this.a = new ArrayList(i);
-    }
-
-    public qp0(ArrayList arrayList) {
-        this.a = arrayList;
+    public static qp0[] values() {
+        return (qp0[]) e.clone();
     }
 }

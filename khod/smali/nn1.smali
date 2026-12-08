@@ -1,90 +1,189 @@
-.class public final synthetic Lnn1;
-.super Ldl0;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Lrk0;
+.class public final enum Lnn1;
+.super Ljava/lang/Enum;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # static fields
-.field public static final jj:Lnn1;
+.field public static final enum c:Lnn1;
+
+.field public static final enum d:Lnn1;
+
+.field public static final enum e:Lnn1;
+
+.field public static final enum f:Lnn1;
+
+.field public static final enum g:Lnn1;
+
+.field public static final synthetic h:[Lnn1;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 6
+    .locals 7
 
     .line 1
     new-instance v0, Lnn1;
 
     .line 2
     .line 3
-    const-string v4, "read$red(I)Z"
+    const-string v1, "POINT"
 
     .line 4
     .line 5
-    const/4 v5, 0x0
+    const/4 v2, 0x0
 
     .line 6
-    const/4 v1, 0x1
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 7
-    const-class v2, Lxq0;
-
     .line 8
     .line 9
-    const-string v3, "red"
+    sput-object v0, Lnn1;->c:Lnn1;
 
     .line 10
     .line 11
-    invoke-direct/range {v0 .. v5}, Ldl0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+    new-instance v1, Lnn1;
 
     .line 12
     .line 13
-    .line 14
-    sput-object v0, Lnn1;->jj:Lnn1;
+    const-string v2, "XRAY"
 
+    .line 14
     .line 15
+    const/4 v3, 0x1
+
     .line 16
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 17
+    .line 18
+    .line 19
+    sput-object v1, Lnn1;->d:Lnn1;
+
+    .line 20
+    .line 21
+    new-instance v2, Lnn1;
+
+    .line 22
+    .line 23
+    const-string v3, "LIMIT"
+
+    .line 24
+    .line 25
+    const/4 v4, 0x2
+
+    .line 26
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 27
+    .line 28
+    .line 29
+    sput-object v2, Lnn1;->e:Lnn1;
+
+    .line 30
+    .line 31
+    new-instance v3, Lnn1;
+
+    .line 32
+    .line 33
+    const-string v4, "READY"
+
+    .line 34
+    .line 35
+    const/4 v5, 0x3
+
+    .line 36
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 37
+    .line 38
+    .line 39
+    sput-object v3, Lnn1;->f:Lnn1;
+
+    .line 40
+    .line 41
+    new-instance v4, Lnn1;
+
+    .line 42
+    .line 43
+    const-string v5, "UNREAD"
+
+    .line 44
+    .line 45
+    const/4 v6, 0x4
+
+    .line 46
+    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 47
+    .line 48
+    .line 49
+    sput-object v4, Lnn1;->g:Lnn1;
+
+    .line 50
+    .line 51
+    filled-new-array {v0, v1, v2, v3, v4}, [Lnn1;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object v0
+
+    .line 55
+    sput-object v0, Lnn1;->h:[Lnn1;
+
+    .line 56
+    .line 57
+    invoke-static {v0}, Ls40;->qq([Ljava/lang/Enum;)Lid0;
+
+    .line 58
+    .line 59
+    .line 60
     return-void
 .end method
 
-
-# virtual methods
-.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 0
+.method public static valueOf(Ljava/lang/String;)Lnn1;
+    .locals 1
 
     .line 1
-    check-cast p1, Ljava/lang/Number;
+    const-class v0, Lnn1;
 
     .line 2
     .line 3
-    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
     .line 4
     .line 5
     .line 6
-    move-result p0
-
-    .line 7
-    const/4 p1, 0x2
-
-    .line 8
-    invoke-static {p0, p1}, Lpq0;->d2(II)Z
-
-    .line 9
-    .line 10
-    .line 11
-    move-result p0
-
-    .line 12
-    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    .line 13
-    .line 14
-    .line 15
     move-result-object p0
 
-    .line 16
+    .line 7
+    check-cast p0, Lnn1;
+
+    .line 8
+    .line 9
     return-object p0
+.end method
+
+.method public static values()[Lnn1;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lnn1;->h:[Lnn1;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lnn1;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

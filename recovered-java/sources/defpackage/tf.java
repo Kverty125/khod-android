@@ -1,25 +1,49 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import java.util.Set;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class tf extends t10 {
-    public String f;
-    public String g;
-    public ne h;
-    public /* synthetic */ Object ii;
-    public final /* synthetic */ xf jj;
-    public int kk;
+public final class tf extends v32 implements sk0 {
+    public boolean g;
+    public final /* synthetic */ zf h;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public tf(xf xfVar, t10 t10Var) {
-        super(t10Var);
-        this.jj = xfVar;
+    public tf(zf zfVar, t10 t10Var) {
+        super(1, t10Var);
+        this.h = zfVar;
     }
 
-    @Override // defpackage.gd
+    @Override // defpackage.sk0
+    public final Object h(Object obj) {
+        return new tf(this.h, (t10) obj).kk(qc2.a);
+    }
+
+    @Override // defpackage.id
     public final Object kk(Object obj) {
-        this.ii = obj;
-        this.kk |= Integer.MIN_VALUE;
-        return this.jj.qq(null, null, this);
+        boolean z = this.g;
+        zf zfVar = this.h;
+        if (!z) {
+            dl2.h3(obj);
+            this.g = true;
+            Set set = zf.a0;
+            obj = zfVar.ii(this);
+            x20 x20Var = x20.c;
+            if (obj == x20Var) {
+                return x20Var;
+            }
+        } else {
+            if (!z) {
+                n40.f("call to 'resume' before 'invoke' with coroutine");
+                return null;
+            }
+            dl2.h3(obj);
+        }
+        Boolean bool = (Boolean) obj;
+        if (!bool.booleanValue()) {
+            zfVar.qq = null;
+            zfVar.rr = null;
+        }
+        return bool;
     }
 }

@@ -1,22 +1,24 @@
 .class public final Lxv;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final a:I
+.field public final a:Ljava/util/ArrayList;
 
-.field public final b:I
+.field public final b:Ljava/util/ArrayList;
 
-.field public final c:Ljava/util/List;
+.field public final c:Ljava/util/ArrayList;
 
-.field public final d:Z
+.field public final d:Ljava/util/ArrayList;
 
-.field public final e:Ljava/util/List;
+.field public final e:Ljava/util/ArrayList;
+
+.field public final f:Ljava/util/ArrayList;
 
 
 # direct methods
-.method public constructor <init>(IILjava/util/List;ZLjava/util/List;)V
+.method public constructor <init>(Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;)V
     .locals 0
 
     .line 1
@@ -25,26 +27,30 @@
     .line 2
     .line 3
     .line 4
-    iput p1, p0, Lxv;->a:I
+    iput-object p1, p0, Lxv;->a:Ljava/util/ArrayList;
 
     .line 5
     .line 6
-    iput p2, p0, Lxv;->b:I
+    iput-object p2, p0, Lxv;->b:Ljava/util/ArrayList;
 
     .line 7
     .line 8
-    iput-object p3, p0, Lxv;->c:Ljava/util/List;
+    iput-object p3, p0, Lxv;->c:Ljava/util/ArrayList;
 
     .line 9
     .line 10
-    iput-boolean p4, p0, Lxv;->d:Z
+    iput-object p4, p0, Lxv;->d:Ljava/util/ArrayList;
 
     .line 11
     .line 12
-    iput-object p5, p0, Lxv;->e:Ljava/util/List;
+    iput-object p5, p0, Lxv;->e:Ljava/util/ArrayList;
 
     .line 13
     .line 14
+    iput-object p6, p0, Lxv;->f:Ljava/util/ArrayList;
+
+    .line 15
+    .line 16
     return-void
 .end method
 
@@ -70,93 +76,137 @@
 
     .line 8
     .line 9
-    iget v0, p0, Lxv;->a:I
+    iget-object v0, p0, Lxv;->a:Ljava/util/ArrayList;
 
     .line 10
     .line 11
-    iget v1, p1, Lxv;->a:I
+    iget-object v1, p1, Lxv;->a:Ljava/util/ArrayList;
 
     .line 12
     .line 13
-    if-ne v0, v1, :cond_0
+    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     .line 14
     .line 15
-    iget v0, p0, Lxv;->b:I
-
     .line 16
+    move-result v0
+
     .line 17
-    iget v1, p1, Lxv;->b:I
+    if-eqz v0, :cond_0
 
     .line 18
     .line 19
-    if-ne v0, v1, :cond_0
+    iget-object v0, p0, Lxv;->b:Ljava/util/ArrayList;
 
     .line 20
     .line 21
-    iget-object v0, p0, Lxv;->c:Ljava/util/List;
+    iget-object v1, p1, Lxv;->b:Ljava/util/ArrayList;
 
     .line 22
     .line 23
-    iget-object v1, p1, Lxv;->c:Ljava/util/List;
+    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     .line 24
     .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
     .line 26
-    .line 27
-    .line 28
     move-result v0
 
-    .line 29
+    .line 27
     if-eqz v0, :cond_0
+
+    .line 28
+    .line 29
+    iget-object v0, p0, Lxv;->c:Ljava/util/ArrayList;
 
     .line 30
     .line 31
-    iget-boolean v0, p0, Lxv;->d:Z
+    iget-object v1, p1, Lxv;->c:Ljava/util/ArrayList;
 
     .line 32
     .line 33
-    iget-boolean v1, p1, Lxv;->d:Z
+    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     .line 34
     .line 35
-    if-ne v0, v1, :cond_0
-
     .line 36
+    move-result v0
+
     .line 37
-    iget-object p0, p0, Lxv;->e:Ljava/util/List;
+    if-eqz v0, :cond_0
 
     .line 38
     .line 39
-    iget-object p1, p1, Lxv;->e:Ljava/util/List;
+    iget-object v0, p0, Lxv;->d:Ljava/util/ArrayList;
 
     .line 40
     .line 41
-    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+    iget-object v1, p1, Lxv;->d:Ljava/util/ArrayList;
 
     .line 42
     .line 43
+    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
     .line 44
+    .line 45
+    .line 46
+    move-result v0
+
+    .line 47
+    if-eqz v0, :cond_0
+
+    .line 48
+    .line 49
+    iget-object v0, p0, Lxv;->e:Ljava/util/ArrayList;
+
+    .line 50
+    .line 51
+    iget-object v1, p1, Lxv;->e:Ljava/util/ArrayList;
+
+    .line 52
+    .line 53
+    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 54
+    .line 55
+    .line 56
+    move-result v0
+
+    .line 57
+    if-eqz v0, :cond_0
+
+    .line 58
+    .line 59
+    iget-object p0, p0, Lxv;->f:Ljava/util/ArrayList;
+
+    .line 60
+    .line 61
+    iget-object p1, p1, Lxv;->f:Ljava/util/ArrayList;
+
+    .line 62
+    .line 63
+    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 64
+    .line 65
+    .line 66
     move-result p0
 
-    .line 45
+    .line 67
     if-nez p0, :cond_1
 
-    .line 46
-    .line 47
+    .line 68
+    .line 69
     :cond_0
     const/4 p0, 0x0
 
-    .line 48
+    .line 70
     return p0
 
-    .line 49
+    .line 71
     :cond_1
     const/4 p0, 0x1
 
-    .line 50
+    .line 72
     return p0
 .end method
 
@@ -164,11 +214,11 @@
     .locals 3
 
     .line 1
-    iget v0, p0, Lxv;->a:I
+    iget-object v0, p0, Lxv;->a:Ljava/util/ArrayList;
 
     .line 2
     .line 3
-    invoke-static {v0}, Ljava/lang/Integer;->hashCode(I)I
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
 
     .line 4
     .line 5
@@ -183,11 +233,11 @@
     mul-int/2addr v0, v1
 
     .line 10
-    iget v2, p0, Lxv;->b:I
+    iget-object v2, p0, Lxv;->b:Ljava/util/ArrayList;
 
     .line 11
     .line 12
-    invoke-static {v2, v0, v1}, Luj0;->d(III)I
+    invoke-static {v2, v0, v1}, Lvj0;->jj(Ljava/util/ArrayList;II)I
 
     .line 13
     .line 14
@@ -195,11 +245,11 @@
     move-result v0
 
     .line 16
-    iget-object v2, p0, Lxv;->c:Ljava/util/List;
+    iget-object v2, p0, Lxv;->c:Ljava/util/ArrayList;
 
     .line 17
     .line 18
-    invoke-static {v0, v1, v2}, Luj0;->g(IILjava/util/List;)I
+    invoke-static {v2, v0, v1}, Lvj0;->jj(Ljava/util/ArrayList;II)I
 
     .line 19
     .line 20
@@ -207,11 +257,11 @@
     move-result v0
 
     .line 22
-    iget-boolean v2, p0, Lxv;->d:Z
+    iget-object v2, p0, Lxv;->d:Ljava/util/ArrayList;
 
     .line 23
     .line 24
-    invoke-static {v0, v1, v2}, Lfy1;->e(IIZ)I
+    invoke-static {v2, v0, v1}, Lvj0;->jj(Ljava/util/ArrayList;II)I
 
     .line 25
     .line 26
@@ -219,117 +269,168 @@
     move-result v0
 
     .line 28
-    iget-object p0, p0, Lxv;->e:Ljava/util/List;
+    iget-object v2, p0, Lxv;->e:Ljava/util/ArrayList;
 
     .line 29
     .line 30
-    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+    invoke-static {v2, v0, v1}, Lvj0;->jj(Ljava/util/ArrayList;II)I
 
     .line 31
     .line 32
     .line 33
-    move-result p0
+    move-result v0
 
     .line 34
-    add-int/2addr p0, v0
+    iget-object p0, p0, Lxv;->f:Ljava/util/ArrayList;
 
     .line 35
+    .line 36
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+
+    .line 37
+    .line 38
+    .line 39
+    move-result p0
+
+    .line 40
+    add-int/2addr p0, v0
+
+    .line 41
     return p0
 .end method
 
 .method public final toString()Ljava/lang/String;
-    .locals 5
+    .locals 2
 
     .line 1
-    const-string v0, ", maxPoints="
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 2
     .line 3
-    const-string v1, ", holes="
+    const-string v1, "Pawns(isolated="
 
     .line 4
     .line 5
-    const-string v2, "Shield(points="
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 6
     .line 7
-    iget v3, p0, Lxv;->a:I
-
     .line 8
+    iget-object v1, p0, Lxv;->a:Ljava/util/ArrayList;
+
     .line 9
-    iget v4, p0, Lxv;->b:I
-
     .line 10
-    .line 11
-    invoke-static {v2, v3, v0, v4, v1}, Luj0;->rr(Ljava/lang/String;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
+    .line 11
     .line 12
     .line 13
-    .line 14
-    move-result-object v0
+    const-string v1, ", doubled="
 
+    .line 14
     .line 15
-    iget-object v1, p0, Lxv;->c:Ljava/util/List;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 16
     .line 17
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
     .line 18
+    iget-object v1, p0, Lxv;->b:Ljava/util/ArrayList;
+
     .line 19
     .line 20
-    const-string v1, ", kingHome="
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     .line 21
     .line 22
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 23
+    const-string v1, ", passed="
+
     .line 24
     .line 25
-    iget-boolean v1, p0, Lxv;->d:Z
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 26
     .line 27
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
     .line 28
+    iget-object v1, p0, Lxv;->c:Ljava/util/ArrayList;
+
     .line 29
     .line 30
-    const-string v1, ", advanced="
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     .line 31
     .line 32
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 33
+    const-string v1, ", backward="
+
     .line 34
     .line 35
-    iget-object p0, p0, Lxv;->e:Ljava/util/List;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 36
     .line 37
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
     .line 38
+    iget-object v1, p0, Lxv;->d:Ljava/util/ArrayList;
+
     .line 39
     .line 40
-    const-string p0, ")"
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     .line 41
     .line 42
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 43
+    const-string v1, ", levers="
+
     .line 44
     .line 45
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 46
     .line 47
     .line 48
-    move-result-object p0
+    iget-object v1, p0, Lxv;->e:Ljava/util/ArrayList;
 
     .line 49
+    .line 50
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 51
+    .line 52
+    .line 53
+    const-string v1, ", tension="
+
+    .line 54
+    .line 55
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 56
+    .line 57
+    .line 58
+    iget-object p0, p0, Lxv;->f:Ljava/util/ArrayList;
+
+    .line 59
+    .line 60
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 61
+    .line 62
+    .line 63
+    const-string p0, ")"
+
+    .line 64
+    .line 65
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 66
+    .line 67
+    .line 68
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 69
+    .line 70
+    .line 71
+    move-result-object p0
+
+    .line 72
     return-object p0
 .end method

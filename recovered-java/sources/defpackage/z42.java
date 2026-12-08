@@ -1,32 +1,25 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class z42 {
-    public final bu2 a = new bu2();
+public final class z42 implements Comparable {
+    public final int c;
+    public final int d;
+    public final String e;
+    public final String f;
 
-    public final void a(Exception exc) {
-        bu2 bu2Var = this.a;
-        ho1.h(exc, "Exception must not be null");
-        synchronized (bu2Var.a) {
-            if (bu2Var.c) {
-                return;
-            }
-            bu2Var.c = true;
-            bu2Var.f = exc;
-            bu2Var.b.g(bu2Var);
-        }
+    public z42(int i, int i2, String str, String str2) {
+        this.c = i;
+        this.d = i2;
+        this.e = str;
+        this.f = str2;
     }
 
-    public final void b(Object obj) {
-        bu2 bu2Var = this.a;
-        synchronized (bu2Var.a) {
-            if (bu2Var.c) {
-                return;
-            }
-            bu2Var.c = true;
-            bu2Var.e = obj;
-            bu2Var.b.g(bu2Var);
-        }
+    @Override // java.lang.Comparable
+    public final int compareTo(Object obj) {
+        z42 z42Var = (z42) obj;
+        z42Var.getClass();
+        int i = this.c - z42Var.c;
+        return i == 0 ? this.d - z42Var.d : i;
     }
 }

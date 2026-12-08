@@ -1,179 +1,786 @@
 .class public final Lz01;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Lg11;
+.super La0;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final a:Ly01;
+.field public final synthetic c:B
+
+.field public final d:Ly01;
 
 
 # direct methods
-.method public constructor <init>(Ly01;Ljava/lang/String;)V
+.method public synthetic constructor <init>(Ly01;B)V
     .locals 0
 
     .line 1
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iput-byte p2, p0, Lz01;->c:B
 
     .line 2
     .line 3
-    .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Ljava/util/AbstractSet;-><init>()V
 
+    .line 4
     .line 5
     .line 6
-    .line 7
-    iput-object p1, p0, Lz01;->a:Ly01;
+    iput-object p1, p0, Lz01;->d:Ly01;
 
+    .line 7
     .line 8
-    .line 9
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Lkw0;JLgk0;)Ljava/lang/String;
-    .locals 1
+.method public final add(Ljava/lang/Object;)Z
+    .locals 0
 
     .line 1
-    instance-of p4, p1, Liw0;
+    iget-byte p0, p0, Lz01;->c:B
 
     .line 2
     .line 3
-    const/4 v0, 0x0
+    packed-switch p0, :pswitch_data_0
 
     .line 4
-    if-eqz p4, :cond_0
-
     .line 5
     .line 6
-    check-cast p1, Liw0;
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
 
     .line 7
     .line 8
-    goto :goto_0
+    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
 
     .line 9
-    :cond_0
-    move-object p1, v0
-
     .line 10
-    :goto_0
-    if-eqz p1, :cond_1
-
     .line 11
+    throw p0
+
     .line 12
-    sget-object p4, Ly01;->e:Ljava/util/List;
+    :pswitch_0
+    check-cast p1, Ljava/util/Map$Entry;
 
     .line 13
     .line 14
-    iget-object p4, p1, Liw0;->a:Ll80;
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 15
     .line 16
-    invoke-static {p4}, Lv41;->c0(Ll80;)Z
+    .line 17
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 18
+    .line 19
+    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    .line 20
+    .line 21
+    .line 22
+    throw p0
+
+    .line 23
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final addAll(Ljava/util/Collection;)Z
+    .locals 0
+
+    .line 1
+    iget-byte p0, p0, Lz01;->c:B
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 4
+    .line 5
+    .line 6
+    packed-switch p0, :pswitch_data_0
+
+    .line 7
+    .line 8
+    .line 9
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 10
+    .line 11
+    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    .line 12
+    .line 13
+    .line 14
+    throw p0
+
+    .line 15
+    :pswitch_0
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 16
+    .line 17
+    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    .line 18
+    .line 19
+    .line 20
+    throw p0
+
+    .line 21
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final b()I
+    .locals 1
+
+    .line 1
+    iget-byte v0, p0, Lz01;->c:B
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object p0, p0, Lz01;->d:Ly01;
+
+    .line 7
+    .line 8
+    iget p0, p0, Ly01;->kk:I
+
+    .line 9
+    .line 10
+    return p0
+
+    .line 11
+    :pswitch_0
+    iget-object p0, p0, Lz01;->d:Ly01;
+
+    .line 12
+    .line 13
+    iget p0, p0, Ly01;->kk:I
+
+    .line 14
+    .line 15
+    return p0
+
+    .line 16
+    nop
+
+    .line 17
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final clear()V
+    .locals 1
+
+    .line 1
+    iget-byte v0, p0, Lz01;->c:B
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object p0, p0, Lz01;->d:Ly01;
+
+    .line 7
+    .line 8
+    invoke-virtual {p0}, Ly01;->clear()V
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
+
+    .line 12
+    :pswitch_0
+    iget-object p0, p0, Lz01;->d:Ly01;
+
+    .line 13
+    .line 14
+    invoke-virtual {p0}, Ly01;->clear()V
+
+    .line 15
+    .line 16
+    .line 17
+    return-void
+
+    .line 18
+    nop
+
+    .line 19
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final contains(Ljava/lang/Object;)Z
+    .locals 2
+
+    .line 1
+    iget-byte v0, p0, Lz01;->c:B
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lz01;->d:Ly01;
+
+    .line 4
+    .line 5
+    packed-switch v0, :pswitch_data_0
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-virtual {p0, p1}, Ly01;->containsKey(Ljava/lang/Object;)Z
+
+    .line 9
+    .line 10
+    .line 11
+    move-result p0
+
+    .line 12
+    return p0
+
+    .line 13
+    :pswitch_0
+    instance-of v0, p1, Ljava/util/Map$Entry;
+
+    .line 14
+    .line 15
+    const/4 v1, 0x0
+
+    .line 16
+    if-eqz v0, :cond_0
 
     .line 17
     .line 18
-    .line 19
-    move-result p4
+    check-cast p1, Ljava/util/Map$Entry;
 
+    .line 19
     .line 20
-    if-eqz p4, :cond_1
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 21
     .line 22
-    iget-object p0, p0, Lz01;->a:Ly01;
-
     .line 23
-    .line 24
-    invoke-virtual {p1}, Liw0;->mm()Lk80;
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
 
+    .line 24
     .line 25
     .line 26
+    move-result-object v0
+
     .line 27
-    move-result-object p1
+    invoke-virtual {p0, v0}, Ly01;->g(Ljava/lang/Object;)I
 
     .line 28
-    invoke-virtual {p0, p1, p2, p3}, Ly01;->a(Lk80;J)Li80;
-
     .line 29
     .line 30
+    move-result v0
+
     .line 31
-    move-result-object p0
+    if-ltz v0, :cond_0
 
     .line 32
-    if-eqz p0, :cond_1
-
     .line 33
+    iget-object p0, p0, Ly01;->d:[Ljava/lang/Object;
+
     .line 34
-    iget-object p0, p0, Li80;->a:[I
-
     .line 35
-    .line 36
-    const-string p1, "-"
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 36
     .line 37
     .line 38
-    const/16 p2, 0x3e
+    aget-object p0, p0, v0
 
     .line 39
     .line 40
-    invoke-static {p0, p1, v0, p2}, Ly8;->we([ILjava/lang/String;Lrk0;I)Ljava/lang/String;
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
     .line 41
     .line 42
     .line 43
-    move-result-object p0
+    move-result-object p1
 
     .line 44
-    return-object p0
+    invoke-static {p0, p1}, Lzq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 45
-    :cond_1
-    return-object v0
+    .line 46
+    .line 47
+    move-result v1
+
+    .line 48
+    :cond_0
+    return v1
+
+    .line 49
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method
 
-.method public final close()V
+.method public final containsAll(Ljava/util/Collection;)Z
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lz01;->a:Ly01;
+    iget-byte v0, p0, Lz01;->c:B
 
     .line 2
     .line 3
-    monitor-enter p0
+    packed-switch v0, :pswitch_data_0
 
     .line 4
-    :try_start_0
-    invoke-virtual {p0}, Ly01;->c()V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
     .line 5
     .line 6
+    invoke-super {p0, p1}, Ljava/util/AbstractCollection;->containsAll(Ljava/util/Collection;)Z
+
     .line 7
-    monitor-exit p0
-
     .line 8
-    return-void
-
     .line 9
-    :goto_0
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    move-result p0
 
     .line 10
-    throw v0
+    return p0
 
     .line 11
-    :catchall_0
-    move-exception v0
+    :pswitch_0
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 12
+    .line 13
+    .line 14
+    iget-object p0, p0, Lz01;->d:Ly01;
+
+    .line 15
+    .line 16
+    invoke-virtual {p0, p1}, Ly01;->e(Ljava/util/Collection;)Z
+
+    .line 17
+    .line 18
+    .line 19
+    move-result p0
+
+    .line 20
+    return p0
+
+    .line 21
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final isEmpty()Z
+    .locals 1
+
+    .line 1
+    iget-byte v0, p0, Lz01;->c:B
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object p0, p0, Lz01;->d:Ly01;
+
+    .line 7
+    .line 8
+    invoke-virtual {p0}, Ly01;->isEmpty()Z
+
+    .line 9
+    .line 10
+    .line 11
+    move-result p0
+
+    .line 12
+    return p0
+
+    .line 13
+    :pswitch_0
+    iget-object p0, p0, Lz01;->d:Ly01;
+
+    .line 14
+    .line 15
+    invoke-virtual {p0}, Ly01;->isEmpty()Z
+
+    .line 16
+    .line 17
+    .line 18
+    move-result p0
+
+    .line 19
+    return p0
+
+    .line 20
+    nop
+
+    .line 21
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final iterator()Ljava/util/Iterator;
+    .locals 2
+
+    .line 1
+    iget-byte v0, p0, Lz01;->c:B
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lz01;->d:Ly01;
+
+    .line 4
+    .line 5
+    packed-switch v0, :pswitch_data_0
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 9
+    .line 10
+    .line 11
+    new-instance v0, Lv01;
+
+    .line 12
+    .line 13
+    const/4 v1, 0x1
+
+    .line 14
+    invoke-direct {v0, p0, v1}, Lv01;-><init>(Ly01;B)V
+
+    .line 15
+    .line 16
+    .line 17
+    return-object v0
+
+    .line 18
+    :pswitch_0
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 19
+    .line 20
+    .line 21
+    new-instance v0, Lv01;
+
+    .line 22
+    .line 23
+    const/4 v1, 0x0
+
+    .line 24
+    invoke-direct {v0, p0, v1}, Lv01;-><init>(Ly01;B)V
+
+    .line 25
+    .line 26
+    .line 27
+    return-object v0
+
+    .line 28
+    nop
+
+    .line 29
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final remove(Ljava/lang/Object;)Z
+    .locals 4
+
+    .line 1
+    iget-byte v0, p0, Lz01;->c:B
+
+    .line 2
+    .line 3
+    const/4 v1, 0x1
+
+    .line 4
+    const/4 v2, 0x0
+
+    .line 5
+    iget-object p0, p0, Lz01;->d:Ly01;
+
+    .line 6
+    .line 7
+    packed-switch v0, :pswitch_data_0
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-virtual {p0}, Ly01;->c()V
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-virtual {p0, p1}, Ly01;->g(Ljava/lang/Object;)I
+
+    .line 14
+    .line 15
+    .line 16
+    move-result p1
+
+    .line 17
+    if-gez p1, :cond_0
+
+    .line 18
+    .line 19
+    move v1, v2
+
+    .line 20
     goto :goto_0
+
+    .line 21
+    :cond_0
+    invoke-virtual {p0, p1}, Ly01;->kk(I)V
+
+    .line 22
+    .line 23
+    .line 24
+    :goto_0
+    return v1
+
+    .line 25
+    :pswitch_0
+    instance-of v0, p1, Ljava/util/Map$Entry;
+
+    .line 26
+    .line 27
+    if-eqz v0, :cond_1
+
+    .line 28
+    .line 29
+    check-cast p1, Ljava/util/Map$Entry;
+
+    .line 30
+    .line 31
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 32
+    .line 33
+    .line 34
+    invoke-virtual {p0}, Ly01;->c()V
+
+    .line 35
+    .line 36
+    .line 37
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object v0
+
+    .line 41
+    invoke-virtual {p0, v0}, Ly01;->g(Ljava/lang/Object;)I
+
+    .line 42
+    .line 43
+    .line 44
+    move-result v0
+
+    .line 45
+    if-ltz v0, :cond_1
+
+    .line 46
+    .line 47
+    iget-object v3, p0, Ly01;->d:[Ljava/lang/Object;
+
+    .line 48
+    .line 49
+    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 50
+    .line 51
+    .line 52
+    aget-object v3, v3, v0
+
+    .line 53
+    .line 54
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    .line 55
+    .line 56
+    .line 57
+    move-result-object p1
+
+    .line 58
+    invoke-static {v3, p1}, Lzq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 59
+    .line 60
+    .line 61
+    move-result p1
+
+    .line 62
+    if-nez p1, :cond_2
+
+    .line 63
+    .line 64
+    :cond_1
+    move v1, v2
+
+    .line 65
+    goto :goto_1
+
+    .line 66
+    :cond_2
+    invoke-virtual {p0, v0}, Ly01;->kk(I)V
+
+    .line 67
+    .line 68
+    .line 69
+    :goto_1
+    return v1
+
+    .line 70
+    nop
+
+    .line 71
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final removeAll(Ljava/util/Collection;)Z
+    .locals 2
+
+    .line 1
+    iget-byte v0, p0, Lz01;->c:B
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lz01;->d:Ly01;
+
+    .line 4
+    .line 5
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 6
+    .line 7
+    .line 8
+    packed-switch v0, :pswitch_data_0
+
+    .line 9
+    .line 10
+    .line 11
+    invoke-virtual {v1}, Ly01;->c()V
+
+    .line 12
+    .line 13
+    .line 14
+    invoke-super {p0, p1}, Ljava/util/AbstractCollection;->removeAll(Ljava/util/Collection;)Z
+
+    .line 15
+    .line 16
+    .line 17
+    move-result p0
+
+    .line 18
+    return p0
+
+    .line 19
+    :pswitch_0
+    invoke-virtual {v1}, Ly01;->c()V
+
+    .line 20
+    .line 21
+    .line 22
+    invoke-super {p0, p1}, Ljava/util/AbstractCollection;->removeAll(Ljava/util/Collection;)Z
+
+    .line 23
+    .line 24
+    .line 25
+    move-result p0
+
+    .line 26
+    return p0
+
+    .line 27
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final retainAll(Ljava/util/Collection;)Z
+    .locals 2
+
+    .line 1
+    iget-byte v0, p0, Lz01;->c:B
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lz01;->d:Ly01;
+
+    .line 4
+    .line 5
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 6
+    .line 7
+    .line 8
+    packed-switch v0, :pswitch_data_0
+
+    .line 9
+    .line 10
+    .line 11
+    invoke-virtual {v1}, Ly01;->c()V
+
+    .line 12
+    .line 13
+    .line 14
+    invoke-super {p0, p1}, Ljava/util/AbstractCollection;->retainAll(Ljava/util/Collection;)Z
+
+    .line 15
+    .line 16
+    .line 17
+    move-result p0
+
+    .line 18
+    return p0
+
+    .line 19
+    :pswitch_0
+    invoke-virtual {v1}, Ly01;->c()V
+
+    .line 20
+    .line 21
+    .line 22
+    invoke-super {p0, p1}, Ljava/util/AbstractCollection;->retainAll(Ljava/util/Collection;)Z
+
+    .line 23
+    .line 24
+    .line 25
+    move-result p0
+
+    .line 26
+    return p0
+
+    .line 27
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

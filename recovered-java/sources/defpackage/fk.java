@@ -1,36 +1,72 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
-/* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class fk implements gk0 {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ wk d;
-    public final /* synthetic */ String e;
-    public final /* synthetic */ byte[][] f;
+import java.util.concurrent.ExecutorService;
 
-    public /* synthetic */ fk(wk wkVar, String str, byte[][] bArr, byte b) {
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
+/* JADX INFO: loaded from: classes.dex */
+public final /* synthetic */ class fk implements Runnable {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ yk d;
+
+    public /* synthetic */ fk(yk ykVar, byte b) {
         this.c = b;
-        this.d = wkVar;
-        this.e = str;
-        this.f = bArr;
+        this.d = ykVar;
     }
 
-    @Override // defpackage.gk0
-    public final Object a() {
+    @Override // java.lang.Runnable
+    public final void run() {
         byte b = this.c;
-        zb2 zb2Var = zb2.a;
-        byte b2 = 0;
-        byte[][] bArr = this.f;
-        String str = this.e;
-        wk wkVar = this.d;
+        yk ykVar = this.d;
         switch (b) {
             case 0:
-                wkVar.b.d(str, bArr[0]);
+                ykVar.c2();
+                break;
+            case 1:
+                ykVar.c2();
+                break;
+            case 2:
+                ykVar.ll(false);
+                break;
+            case 3:
+                ykVar.ll(false);
+                break;
+            case 4:
+                ykVar.ll(false);
+                ykVar.f.removeCallbacksAndMessages(null);
+                ykVar.g.removeCallbacksAndMessages(null);
+                ykVar.ll.ww();
+                ExecutorService executorService = ykVar.nn;
+                if (executorService != null) {
+                    executorService.shutdownNow();
+                }
+                ykVar.nn = null;
+                break;
+            case 5:
+                ykVar.c2();
+                break;
+            case 6:
+                ykVar.ll(false);
+                break;
+            case 7:
+                ykVar.ll(false);
+                break;
+            case 8:
+                ykVar.ll(false);
+                ykVar.c2();
+                break;
+            case 9:
+                ykVar.c2();
+                break;
+            case 10:
+                ykVar.a2(true);
                 break;
             default:
-                wkVar.c3(new fk(wkVar, str, bArr, b2));
+                try {
+                    ykVar.ll(false);
+                } catch (Throwable unused) {
+                    return;
+                }
                 break;
         }
-        return zb2Var;
     }
 }

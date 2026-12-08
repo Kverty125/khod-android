@@ -1,88 +1,262 @@
-.class public abstract Lxr1;
+.class public final Lxr1;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Landroid/os/Parcelable;
+.implements Ljava/util/ListIterator;
+.implements Les0;
 
 
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lxr1;",
-            ">;"
-        }
-    .end annotation
-.end field
+# instance fields
+.field public final c:Ljava/util/ListIterator;
+
+.field public final synthetic d:Lyr1;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>(Lyr1;I)V
+    .locals 1
 
     .line 1
-    new-instance v0, Ln0;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const/16 v1, 0x12
-
     .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ln0;-><init>(B)V
+    iput-object p1, p0, Lxr1;->d:Lyr1;
 
+    .line 5
     .line 6
+    iget-object v0, p1, Lyr1;->c:Ljava/util/ArrayList;
+
     .line 7
     .line 8
-    sput-object v0, Lxr1;->CREATOR:Landroid/os/Parcelable$Creator;
+    invoke-static {p2, p1}, Luy;->u(ILjava/util/List;)I
 
     .line 9
     .line 10
+    .line 11
+    move-result p1
+
+    .line 12
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->listIterator(I)Ljava/util/ListIterator;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object p1
+
+    .line 16
+    iput-object p1, p0, Lxr1;->c:Ljava/util/ListIterator;
+
+    .line 17
+    .line 18
     return-void
 .end method
 
 
 # virtual methods
-.method public final describeContents()I
+.method public final add(Ljava/lang/Object;)V
     .locals 0
 
     .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 1
-
-    .line 1
-    check-cast p0, Lgm2;
+    iget-object p0, p0, Lxr1;->c:Ljava/util/ListIterator;
 
     .line 2
     .line 3
-    iget-object p2, p0, Lgm2;->c:Landroid/app/PendingIntent;
+    invoke-interface {p0, p1}, Ljava/util/ListIterator;->add(Ljava/lang/Object;)V
 
     .line 4
     .line 5
-    const/4 v0, 0x0
-
     .line 6
-    invoke-virtual {p1, p2, v0}, Landroid/os/Parcel;->writeParcelable(Landroid/os/Parcelable;I)V
+    invoke-interface {p0}, Ljava/util/ListIterator;->previous()Ljava/lang/Object;
 
     .line 7
     .line 8
     .line 9
-    iget-boolean p0, p0, Lgm2;->d:Z
+    return-void
+.end method
+
+.method public final hasNext()Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lxr1;->c:Ljava/util/ListIterator;
+
+    .line 2
+    .line 3
+    invoke-interface {p0}, Ljava/util/ListIterator;->hasPrevious()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final hasPrevious()Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lxr1;->c:Ljava/util/ListIterator;
+
+    .line 2
+    .line 3
+    invoke-interface {p0}, Ljava/util/ListIterator;->hasNext()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final next()Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lxr1;->c:Ljava/util/ListIterator;
+
+    .line 2
+    .line 3
+    invoke-interface {p0}, Ljava/util/ListIterator;->previous()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
+.end method
+
+.method public final nextIndex()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lxr1;->c:Ljava/util/ListIterator;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Ljava/util/ListIterator;->previousIndex()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    iget-object p0, p0, Lxr1;->d:Lyr1;
+
+    .line 8
+    .line 9
+    invoke-virtual {p0}, Lzz;->size()I
 
     .line 10
     .line 11
-    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
-
     .line 12
+    move-result p0
+
     .line 13
+    add-int/lit8 p0, p0, -0x1
+
     .line 14
+    .line 15
+    sub-int/2addr p0, v0
+
+    .line 16
+    return p0
+.end method
+
+.method public final previous()Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lxr1;->c:Ljava/util/ListIterator;
+
+    .line 2
+    .line 3
+    invoke-interface {p0}, Ljava/util/ListIterator;->next()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
+.end method
+
+.method public final previousIndex()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lxr1;->c:Ljava/util/ListIterator;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Ljava/util/ListIterator;->nextIndex()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    iget-object p0, p0, Lxr1;->d:Lyr1;
+
+    .line 8
+    .line 9
+    invoke-virtual {p0}, Lzz;->size()I
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p0
+
+    .line 13
+    add-int/lit8 p0, p0, -0x1
+
+    .line 14
+    .line 15
+    sub-int/2addr p0, v0
+
+    .line 16
+    return p0
+.end method
+
+.method public final remove()V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lxr1;->c:Ljava/util/ListIterator;
+
+    .line 2
+    .line 3
+    invoke-interface {p0}, Ljava/util/ListIterator;->remove()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final set(Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lxr1;->c:Ljava/util/ListIterator;
+
+    .line 2
+    .line 3
+    invoke-interface {p0, p1}, Ljava/util/ListIterator;->set(Ljava/lang/Object;)V
+
+    .line 4
+    .line 5
+    .line 6
     return-void
 .end method

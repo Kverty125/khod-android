@@ -7,14 +7,14 @@ import android.content.IntentSender;
 import android.os.Bundle;
 import android.os.ResultReceiver;
 import android.util.Log;
-import defpackage.ap2;
-import defpackage.bg;
-import defpackage.cg;
-import defpackage.fy1;
-import defpackage.js2;
-import defpackage.wn2;
+import defpackage.dg;
+import defpackage.dt2;
+import defpackage.eg;
+import defpackage.qo2;
+import defpackage.ty1;
+import defpackage.up2;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public class ProxyBillingActivity extends Activity {
     public ResultReceiver c;
@@ -47,12 +47,12 @@ public class ProxyBillingActivity extends Activity {
         Intent intentC = c();
         intentC.putExtra("RESPONSE_CODE", 6);
         intentC.putExtra("DEBUG_MESSAGE", "An internal error occurred.");
-        bg bgVarA = cg.a();
-        bgVarA.a = 6;
-        bgVarA.c = "An internal error occurred.";
-        cg cgVarA = bgVarA.a();
-        int i2 = ap2.a;
-        intentC.putExtra("FAILURE_LOGGING_PAYLOAD", ap2.b(i, 2, cgVarA, null, js2.d).b());
+        dg dgVarA = eg.a();
+        dgVarA.a = 6;
+        dgVarA.c = "An internal error occurred.";
+        eg egVarA = dgVarA.a();
+        int i2 = up2.a;
+        intentC.putExtra("FAILURE_LOGGING_PAYLOAD", up2.b(i, 2, egVarA, null, dt2.d).b());
         intentC.putExtra("INTENT_SOURCE", "LAUNCH_BILLING_FLOW");
         intentC.putExtra("billingClientTransactionId", j);
         intentC.putExtra("wasServiceAutoReconnected", this.h);
@@ -92,7 +92,7 @@ public class ProxyBillingActivity extends Activity {
             } else {
                 z = true;
             }
-            i3 = wn2.e(intent, "ProxyBillingActivity").a;
+            i3 = qo2.e(intent, "ProxyBillingActivity").a;
             i4 = -1;
             if (i2 != -1) {
                 Log.isLoggable("ProxyBillingActivity", 5);
@@ -107,7 +107,7 @@ public class ProxyBillingActivity extends Activity {
             } else {
                 Log.isLoggable("ProxyBillingActivity", 5);
             }
-            if (fy1.b(a(intent, i4), 1)) {
+            if (ty1.b(a(intent, i4), 1)) {
                 string = intent.getExtras().getString("ALTERNATIVE_BILLING_USER_CHOICE_DATA");
                 if (string != null) {
                     Intent intent2 = new Intent("com.android.vending.billing.ALTERNATIVE_BILLING");
@@ -135,7 +135,7 @@ public class ProxyBillingActivity extends Activity {
             } else {
                 z = true;
             }
-            i3 = wn2.e(intent, "ProxyBillingActivity").a;
+            i3 = qo2.e(intent, "ProxyBillingActivity").a;
             i4 = -1;
             if (i2 != -1) {
                 Log.isLoggable("ProxyBillingActivity", 5);
@@ -148,7 +148,7 @@ public class ProxyBillingActivity extends Activity {
             if (true == z || intent.getExtras() == null) {
                 Log.isLoggable("ProxyBillingActivity", 5);
             }
-            if (fy1.b(a(intent, i4), 1)) {
+            if (ty1.b(a(intent, i4), 1)) {
                 intentC = b(this.g, a(intent, i4));
             } else {
                 string = intent.getExtras().getString("ALTERNATIVE_BILLING_USER_CHOICE_DATA");
@@ -171,7 +171,7 @@ public class ProxyBillingActivity extends Activity {
             }
             sendBroadcast(intentC);
         } else if (i == 101) {
-            int i6 = wn2.a;
+            int i6 = qo2.a;
             if (intent == null || (extras = intent.getExtras()) == null) {
                 Log.isLoggable("ProxyBillingActivity", 5);
                 i5 = 0;
@@ -183,7 +183,7 @@ public class ProxyBillingActivity extends Activity {
                 resultReceiver.send(i5, intent == null ? null : intent.getExtras());
             }
         } else {
-            int i7 = wn2.a;
+            int i7 = qo2.a;
             Log.isLoggable("ProxyBillingActivity", 5);
         }
         this.d = false;
@@ -195,7 +195,7 @@ public class ProxyBillingActivity extends Activity {
         PendingIntent pendingIntent;
         super.onCreate(bundle);
         if (bundle != null) {
-            wn2.g("ProxyBillingActivity", "Launching Play Store billing flow from savedInstanceState");
+            qo2.g("ProxyBillingActivity", "Launching Play Store billing flow from savedInstanceState");
             this.d = bundle.getBoolean("send_cancelled_broadcast_if_finished", false);
             if (bundle.containsKey("in_app_message_result_receiver")) {
                 this.c = (ResultReceiver) bundle.getParcelable("in_app_message_result_receiver");
@@ -211,7 +211,7 @@ public class ProxyBillingActivity extends Activity {
             }
             return;
         }
-        wn2.g("ProxyBillingActivity", "Launching Play Store billing flow");
+        qo2.g("ProxyBillingActivity", "Launching Play Store billing flow");
         this.f = 100;
         if (getIntent().hasExtra("BUY_INTENT")) {
             pendingIntent = (PendingIntent) getIntent().getParcelableExtra("BUY_INTENT");
@@ -236,7 +236,7 @@ public class ProxyBillingActivity extends Activity {
             this.d = true;
             startIntentSenderForResult(pendingIntent.getIntentSender(), this.f, new Intent(), 0, 0, 0);
         } catch (IntentSender.SendIntentException unused) {
-            wn2.h("ProxyBillingActivity");
+            qo2.h("ProxyBillingActivity");
             ResultReceiver resultReceiver = this.c;
             if (resultReceiver != null) {
                 resultReceiver.send(0, null);

@@ -1,6 +1,6 @@
 .class public final enum Lmd0;
 .super Ljava/lang/Enum;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # static fields
@@ -24,7 +24,7 @@
 
     .line 2
     .line 3
-    const-string v1, "UNKNOWN"
+    const-string v1, "CHESS_PAWNS"
 
     .line 4
     .line 5
@@ -44,7 +44,7 @@
 
     .line 12
     .line 13
-    const-string v2, "SCORE"
+    const-string v2, "DRAUGHTS_MEN"
 
     .line 14
     .line 15
@@ -64,7 +64,7 @@
 
     .line 22
     .line 23
-    const-string v3, "WIN"
+    const-string v3, "RULES"
 
     .line 24
     .line 25
@@ -84,7 +84,7 @@
 
     .line 32
     .line 33
-    const-string v4, "DRAW"
+    const-string v4, "NONE"
 
     .line 34
     .line 35
@@ -112,7 +112,7 @@
 
     .line 46
     .line 47
-    invoke-static {v0}, Lr40;->qq([Ljava/lang/Enum;)Lhd0;
+    invoke-static {v0}, Ls40;->qq([Ljava/lang/Enum;)Lid0;
 
     .line 48
     .line 49

@@ -1,463 +1,233 @@
-.class public abstract Lyi2;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final enum Lyi2;
+.super Ljava/lang/Enum;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # static fields
-.field public static final a:Ljava/util/Map;
+.field public static final enum c:Lyi2;
+
+.field public static final enum d:Lyi2;
+
+.field public static final enum e:Lyi2;
+
+.field public static final enum f:Lyi2;
+
+.field public static final enum g:Lyi2;
+
+.field public static final enum h:Lyi2;
+
+.field public static final enum ii:Lyi2;
+
+.field public static final synthetic jj:[Lyi2;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 16
+    .locals 9
 
     .line 1
-    const-string v6, "italian_black"
+    new-instance v0, Lyi2;
 
     .line 2
     .line 3
-    const-string v7, "kings_indian_black"
+    const-string v1, "PLAN"
 
     .line 4
     .line 5
-    const-string v0, "italian_white"
+    const/4 v2, 0x0
 
     .line 6
-    .line 7
-    const-string v1, "scotch_white"
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 7
     .line 8
     .line 9
-    const-string v2, "ruy_lopez_white"
+    sput-object v0, Lyi2;->c:Lyi2;
 
     .line 10
     .line 11
-    const-string v3, "sicilian_white"
+    new-instance v1, Lyi2;
 
     .line 12
     .line 13
-    const-string v4, "caro_kann_white"
+    const-string v2, "ALERT"
 
     .line 14
     .line 15
-    const-string v5, "sicilian_black"
+    const/4 v3, 0x1
 
     .line 16
-    .line 17
-    filled-new-array/range {v0 .. v7}, [Ljava/lang/String;
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 17
     .line 18
     .line 19
-    .line 20
-    move-result-object v0
+    sput-object v1, Lyi2;->d:Lyi2;
 
+    .line 20
     .line 21
-    invoke-static {v0}, Luy;->h3([Ljava/lang/Object;)Ljava/util/List;
+    new-instance v2, Lyi2;
 
     .line 22
     .line 23
-    .line 24
-    move-result-object v0
+    const-string v3, "PRAISE"
 
+    .line 24
     .line 25
-    new-instance v1, Lyg1;
+    const/4 v4, 0x2
 
     .line 26
-    .line 27
-    const-string v2, "aggressive"
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 27
     .line 28
     .line 29
-    invoke-direct {v1, v2, v0}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    sput-object v2, Lyi2;->e:Lyi2;
 
     .line 30
     .line 31
+    new-instance v3, Lyi2;
+
     .line 32
-    const-string v9, "sicilian_black"
-
     .line 33
-    .line 34
-    const-string v10, "qgd_black"
+    const-string v4, "CORRECTION"
 
+    .line 34
     .line 35
+    const/4 v5, 0x3
+
     .line 36
-    const-string v3, "italian_white"
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 37
     .line 38
-    const-string v4, "ruy_lopez_white"
-
     .line 39
+    sput-object v3, Lyi2;->f:Lyi2;
+
     .line 40
-    const-string v5, "sicilian_white"
-
     .line 41
+    new-instance v4, Lyi2;
+
     .line 42
-    const-string v6, "caro_kann_white"
-
     .line 43
-    .line 44
-    const-string v7, "qga_white"
+    const-string v5, "UNFIT"
 
+    .line 44
     .line 45
+    const/4 v6, 0x4
+
     .line 46
-    const-string v8, "ruy_lopez_black"
+    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 47
     .line 48
-    filled-new-array/range {v3 .. v10}, [Ljava/lang/String;
-
     .line 49
+    sput-object v4, Lyi2;->g:Lyi2;
+
     .line 50
     .line 51
-    move-result-object v0
+    new-instance v5, Lyi2;
 
     .line 52
-    invoke-static {v0}, Luy;->h3([Ljava/lang/Object;)Ljava/util/List;
-
     .line 53
+    const-string v6, "OPENING"
+
     .line 54
     .line 55
-    move-result-object v0
+    const/4 v7, 0x5
 
     .line 56
-    new-instance v2, Lyg1;
+    invoke-direct {v5, v6, v7}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 57
     .line 58
-    const-string v3, "trapper"
-
     .line 59
-    .line 60
-    invoke-direct {v2, v3, v0}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    sput-object v5, Lyi2;->h:Lyi2;
 
+    .line 60
     .line 61
+    new-instance v6, Lyi2;
+
     .line 62
     .line 63
-    const-string v10, "qgd_black"
+    const-string v7, "ENDGAME"
 
     .line 64
     .line 65
-    const-string v11, "slav_black"
+    const/4 v8, 0x6
 
     .line 66
-    .line 67
-    const-string v4, "london_white"
+    invoke-direct {v6, v7, v8}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 67
     .line 68
     .line 69
-    const-string v5, "queens_pawn_white"
+    sput-object v6, Lyi2;->ii:Lyi2;
 
     .line 70
     .line 71
-    const-string v6, "italian_white"
+    filled-new-array/range {v0 .. v6}, [Lyi2;
 
     .line 72
     .line 73
-    const-string v7, "qgd_white"
-
     .line 74
+    move-result-object v0
+
     .line 75
-    const-string v8, "caro_kann_black"
+    sput-object v0, Lyi2;->jj:[Lyi2;
 
     .line 76
     .line 77
-    const-string v9, "petrov_black"
+    invoke-static {v0}, Ls40;->qq([Ljava/lang/Enum;)Lid0;
 
     .line 78
     .line 79
-    filled-new-array/range {v4 .. v11}, [Ljava/lang/String;
-
     .line 80
-    .line 81
-    .line 82
-    move-result-object v0
-
-    .line 83
-    invoke-static {v0}, Luy;->h3([Ljava/lang/Object;)Ljava/util/List;
-
-    .line 84
-    .line 85
-    .line 86
-    move-result-object v0
-
-    .line 87
-    new-instance v3, Lyg1;
-
-    .line 88
-    .line 89
-    const-string v4, "defensive"
-
-    .line 90
-    .line 91
-    invoke-direct {v3, v4, v0}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
-
-    .line 92
-    .line 93
-    .line 94
-    const-string v11, "sicilian_black"
-
-    .line 95
-    .line 96
-    const-string v12, "kings_indian_black"
-
-    .line 97
-    .line 98
-    const-string v5, "scotch_white"
-
-    .line 99
-    .line 100
-    const-string v6, "italian_white"
-
-    .line 101
-    .line 102
-    const-string v7, "sicilian_white"
-
-    .line 103
-    .line 104
-    const-string v8, "kings_gambit_white"
-
-    .line 105
-    .line 106
-    const-string v9, "italian_black"
-
-    .line 107
-    .line 108
-    const-string v10, "ruy_lopez_black"
-
-    .line 109
-    .line 110
-    filled-new-array/range {v5 .. v12}, [Ljava/lang/String;
-
-    .line 111
-    .line 112
-    .line 113
-    move-result-object v0
-
-    .line 114
-    invoke-static {v0}, Luy;->h3([Ljava/lang/Object;)Ljava/util/List;
-
-    .line 115
-    .line 116
-    .line 117
-    move-result-object v0
-
-    .line 118
-    new-instance v4, Lyg1;
-
-    .line 119
-    .line 120
-    const-string v5, "crazy"
-
-    .line 121
-    .line 122
-    invoke-direct {v4, v5, v0}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
-
-    .line 123
-    .line 124
-    .line 125
-    const-string v12, "caro_kann_black"
-
-    .line 126
-    .line 127
-    const-string v13, "qgd_black"
-
-    .line 128
-    .line 129
-    const-string v6, "scotch_white"
-
-    .line 130
-    .line 131
-    const-string v7, "french_white"
-
-    .line 132
-    .line 133
-    const-string v8, "caro_kann_white"
-
-    .line 134
-    .line 135
-    const-string v9, "ruy_lopez_white"
-
-    .line 136
-    .line 137
-    const-string v10, "qgd_white"
-
-    .line 138
-    .line 139
-    const-string v11, "petrov_black"
-
-    .line 140
-    .line 141
-    filled-new-array/range {v6 .. v13}, [Ljava/lang/String;
-
-    .line 142
-    .line 143
-    .line 144
-    move-result-object v0
-
-    .line 145
-    invoke-static {v0}, Luy;->h3([Ljava/lang/Object;)Ljava/util/List;
-
-    .line 146
-    .line 147
-    .line 148
-    move-result-object v0
-
-    .line 149
-    new-instance v5, Lyg1;
-
-    .line 150
-    .line 151
-    const-string v6, "trader"
-
-    .line 152
-    .line 153
-    invoke-direct {v5, v6, v0}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
-
-    .line 154
-    .line 155
-    .line 156
-    const-string v13, "qgd_black"
-
-    .line 157
-    .line 158
-    const-string v14, "slav_black"
-
-    .line 159
-    .line 160
-    const-string v7, "london_white"
-
-    .line 161
-    .line 162
-    const-string v8, "queens_pawn_white"
-
-    .line 163
-    .line 164
-    const-string v9, "italian_white"
-
-    .line 165
-    .line 166
-    const-string v10, "qgd_white"
-
-    .line 167
-    .line 168
-    const-string v11, "caro_kann_black"
-
-    .line 169
-    .line 170
-    const-string v12, "ruy_lopez_black"
-
-    .line 171
-    .line 172
-    filled-new-array/range {v7 .. v14}, [Ljava/lang/String;
-
-    .line 173
-    .line 174
-    .line 175
-    move-result-object v0
-
-    .line 176
-    invoke-static {v0}, Luy;->h3([Ljava/lang/Object;)Ljava/util/List;
-
-    .line 177
-    .line 178
-    .line 179
-    move-result-object v0
-
-    .line 180
-    new-instance v6, Lyg1;
-
-    .line 181
-    .line 182
-    const-string v7, "human"
-
-    .line 183
-    .line 184
-    invoke-direct {v6, v7, v0}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
-
-    .line 185
-    .line 186
-    .line 187
-    const-string v14, "french_black"
-
-    .line 188
-    .line 189
-    const-string v15, "qgd_black"
-
-    .line 190
-    .line 191
-    const-string v8, "italian_white"
-
-    .line 192
-    .line 193
-    const-string v9, "scotch_white"
-
-    .line 194
-    .line 195
-    const-string v10, "ruy_lopez_white"
-
-    .line 196
-    .line 197
-    const-string v11, "qgd_white"
-
-    .line 198
-    .line 199
-    const-string v12, "italian_black"
-
-    .line 200
-    .line 201
-    const-string v13, "caro_kann_black"
-
-    .line 202
-    .line 203
-    filled-new-array/range {v8 .. v15}, [Ljava/lang/String;
-
-    .line 204
-    .line 205
-    .line 206
-    move-result-object v0
-
-    .line 207
-    invoke-static {v0}, Luy;->h3([Ljava/lang/Object;)Ljava/util/List;
-
-    .line 208
-    .line 209
-    .line 210
-    move-result-object v0
-
-    .line 211
-    new-instance v7, Lyg1;
-
-    .line 212
-    .line 213
-    const-string v8, "default"
-
-    .line 214
-    .line 215
-    invoke-direct {v7, v8, v0}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
-
-    .line 216
-    .line 217
-    .line 218
-    filled-new-array/range {v1 .. v7}, [Lyg1;
-
-    .line 219
-    .line 220
-    .line 221
-    move-result-object v0
-
-    .line 222
-    invoke-static {v0}, Lx01;->h1([Lyg1;)Ljava/util/Map;
-
-    .line 223
-    .line 224
-    .line 225
-    move-result-object v0
-
-    .line 226
-    sput-object v0, Lyi2;->a:Ljava/util/Map;
-
-    .line 227
-    .line 228
     return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lyi2;
+    .locals 1
+
+    .line 1
+    const-class v0, Lyi2;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Lyi2;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[Lyi2;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lyi2;->jj:[Lyi2;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lyi2;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

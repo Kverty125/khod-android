@@ -1,46 +1,38 @@
 package defpackage;
 
-import android.os.IBinder;
-import android.os.IInterface;
-import android.os.Parcel;
+import java.util.HashMap;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class zm2 implements IInterface {
-    public final IBinder a;
-    public final String b;
+public abstract class zm2 {
+    public static final HashMap a;
+    public static final HashMap b;
 
-    public zm2(IBinder iBinder, String str) {
-        this.a = iBinder;
-        this.b = str;
-    }
-
-    @Override // android.os.IInterface
-    public final IBinder asBinder() {
-        return this.a;
-    }
-
-    public final Parcel b() {
-        Parcel parcelObtain = Parcel.obtain();
-        parcelObtain.writeInterfaceToken(this.b);
-        return parcelObtain;
-    }
-
-    public final Parcel c(Parcel parcel, int i) {
-        Parcel parcelObtain = Parcel.obtain();
-        try {
-            try {
-                this.a.transact(i, parcel, parcelObtain, 0);
-                parcelObtain.readException();
-                parcel.recycle();
-                return parcelObtain;
-            } catch (RuntimeException e) {
-                parcelObtain.recycle();
-                throw e;
-            }
-        } catch (Throwable th) {
-            parcel.recycle();
-            throw th;
-        }
+    static {
+        HashMap map = new HashMap();
+        a = map;
+        HashMap map2 = new HashMap();
+        b = map2;
+        map.put(-2, "An unknown error occurred.");
+        map.put(-3, "The API is not available on this device.");
+        map.put(-4, "The request that was sent by the app is malformed.");
+        map.put(-5, "The install is unavailable to this user or device.");
+        map.put(-6, "The download/install is not allowed, due to the current device state (e.g. low battery, low disk space, ...).");
+        map.put(-7, "The install/update has not been (fully) downloaded yet.");
+        map.put(-8, "The install is already in progress and there is no UI flow to resume.");
+        map.put(-9, "The Play Store app is either not installed or not the official version.");
+        map.put(-10, "The app is not owned by any user on this device. An app is \"owned\" if it has been acquired from Play.");
+        map.put(-100, "An internal error happened in the Play Store.");
+        map2.put(-2, "ERROR_UNKNOWN");
+        map2.put(-3, "ERROR_API_NOT_AVAILABLE");
+        map2.put(-4, "ERROR_INVALID_REQUEST");
+        map2.put(-5, "ERROR_INSTALL_UNAVAILABLE");
+        map2.put(-6, "ERROR_INSTALL_NOT_ALLOWED");
+        map2.put(-7, "ERROR_DOWNLOAD_NOT_PRESENT");
+        map2.put(-8, "ERROR_INSTALL_IN_PROGRESS");
+        map2.put(-100, "ERROR_INTERNAL_ERROR");
+        map2.put(-9, "ERROR_PLAY_STORE_NOT_FOUND");
+        map2.put(-10, "ERROR_APP_NOT_OWNED");
+        map2.put(-100, "ERROR_INTERNAL_ERROR");
     }
 }

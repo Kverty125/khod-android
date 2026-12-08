@@ -1,35 +1,37 @@
 .class public final synthetic Lkp;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Lhk0;
 
 
 # instance fields
-.field public final synthetic c:I
+.field public final synthetic c:Lcom/chess/assistant/CaptureService;
 
-.field public final synthetic d:Lcom/chess/assistant/CaptureService;
+.field public final synthetic d:Ljava/lang/String;
 
-.field public final synthetic e:J
+.field public final synthetic e:Z
 
-.field public final synthetic f:Lk80;
+.field public final synthetic f:Ll80;
 
-.field public final synthetic g:Li80;
+.field public final synthetic g:Ljava/util/List;
 
-.field public final synthetic h:Ld80;
+.field public final synthetic h:I
 
-.field public final synthetic ii:Ln80;
+.field public final synthetic ii:Z
 
-.field public final synthetic jj:Ljava/util/concurrent/atomic/AtomicInteger;
+.field public final synthetic jj:Lp80;
 
-.field public final synthetic kk:Ljava/util/concurrent/atomic/AtomicInteger;
+.field public final synthetic kk:Ll80;
 
-.field public final synthetic ll:Ljava/util/ArrayList;
+.field public final synthetic ll:Lj80;
+
+.field public final synthetic mm:Lr80;
 
 
 # direct methods
-.method public synthetic constructor <init>(ILcom/chess/assistant/CaptureService;JLk80;Li80;Ld80;Ln80;Ljava/util/concurrent/atomic/AtomicInteger;Ljava/util/concurrent/atomic/AtomicInteger;Ljava/util/List;Li80;Ljava/util/ArrayList;)V
+.method public synthetic constructor <init>(Lcom/chess/assistant/CaptureService;Ljava/lang/String;ZLl80;Ljava/util/List;IZLp80;Ll80;Lj80;Lr80;)V
     .locals 0
 
     .line 1
@@ -38,795 +40,360 @@
     .line 2
     .line 3
     .line 4
-    iput p1, p0, Lkp;->c:I
+    iput-object p1, p0, Lkp;->c:Lcom/chess/assistant/CaptureService;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lkp;->d:Lcom/chess/assistant/CaptureService;
+    iput-object p2, p0, Lkp;->d:Ljava/lang/String;
 
     .line 7
     .line 8
-    iput-wide p3, p0, Lkp;->e:J
+    iput-boolean p3, p0, Lkp;->e:Z
 
     .line 9
     .line 10
-    iput-object p5, p0, Lkp;->f:Lk80;
+    iput-object p4, p0, Lkp;->f:Ll80;
 
     .line 11
     .line 12
-    iput-object p6, p0, Lkp;->g:Li80;
+    iput-object p5, p0, Lkp;->g:Ljava/util/List;
 
     .line 13
     .line 14
-    iput-object p7, p0, Lkp;->h:Ld80;
+    iput p6, p0, Lkp;->h:I
 
     .line 15
     .line 16
-    iput-object p8, p0, Lkp;->ii:Ln80;
+    iput-boolean p7, p0, Lkp;->ii:Z
 
     .line 17
     .line 18
-    iput-object p9, p0, Lkp;->jj:Ljava/util/concurrent/atomic/AtomicInteger;
+    iput-object p8, p0, Lkp;->jj:Lp80;
 
     .line 19
     .line 20
-    iput-object p10, p0, Lkp;->kk:Ljava/util/concurrent/atomic/AtomicInteger;
+    iput-object p9, p0, Lkp;->kk:Ll80;
 
     .line 21
     .line 22
-    iput-object p13, p0, Lkp;->ll:Ljava/util/ArrayList;
+    iput-object p10, p0, Lkp;->ll:Lj80;
 
     .line 23
     .line 24
+    iput-object p11, p0, Lkp;->mm:Lr80;
+
+    .line 25
+    .line 26
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 16
+.method public final a()Ljava/lang/Object;
+    .locals 23
 
     .line 1
     move-object/from16 v0, p0
 
     .line 2
     .line 3
-    iget v1, v0, Lkp;->c:I
+    iget-object v1, v0, Lkp;->c:Lcom/chess/assistant/CaptureService;
 
     .line 4
     .line 5
-    iget-object v2, v0, Lkp;->d:Lcom/chess/assistant/CaptureService;
+    iget-object v2, v0, Lkp;->d:Ljava/lang/String;
 
     .line 6
     .line 7
-    iget-wide v3, v0, Lkp;->e:J
+    iget-boolean v3, v0, Lkp;->e:Z
 
     .line 8
     .line 9
-    iget-object v5, v0, Lkp;->f:Lk80;
+    iget-object v4, v0, Lkp;->f:Ll80;
 
     .line 10
     .line 11
-    iget-object v6, v0, Lkp;->g:Li80;
+    iget-object v5, v0, Lkp;->g:Ljava/util/List;
 
     .line 12
     .line 13
-    iget-object v10, v0, Lkp;->h:Ld80;
+    iget v6, v0, Lkp;->h:I
 
     .line 14
     .line 15
-    iget-object v7, v0, Lkp;->ii:Ln80;
+    iget-boolean v8, v0, Lkp;->ii:Z
 
     .line 16
     .line 17
-    iget-object v15, v0, Lkp;->jj:Ljava/util/concurrent/atomic/AtomicInteger;
+    iget-object v9, v0, Lkp;->jj:Lp80;
 
     .line 18
     .line 19
-    iget-object v8, v0, Lkp;->kk:Ljava/util/concurrent/atomic/AtomicInteger;
+    iget-object v10, v0, Lkp;->kk:Ll80;
 
     .line 20
     .line 21
-    iget-object v0, v0, Lkp;->ll:Ljava/util/ArrayList;
+    iget-object v11, v0, Lkp;->ll:Lj80;
 
     .line 22
     .line 23
-    sget-boolean v9, Lcom/chess/assistant/CaptureService;->M5:Z
+    iget-object v0, v0, Lkp;->mm:Lr80;
 
     .line 24
     .line 25
-    const-string v9, ":"
+    sget-object v12, Lqc2;->a:Lqc2;
 
     .line 26
     .line 27
-    :try_start_0
-    iget v11, v2, Lcom/chess/assistant/CaptureService;->Y3:I
+    iget-object v7, v1, Lcom/chess/assistant/CaptureService;->B2:Ljava/lang/String;
 
     .line 28
     .line 29
-    if-ne v1, v11, :cond_1
+    invoke-static {v7, v2}, Lzq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 30
     .line 31
-    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
-
     .line 32
-    .line 33
-    .line 34
-    move-result-wide v11
+    move-result v2
 
+    .line 33
+    if-eqz v2, :cond_5
+
+    .line 34
     .line 35
-    sub-long/2addr v11, v3
+    iget v2, v1, Lcom/chess/assistant/CaptureService;->q0:I
 
     .line 36
-    const-wide/16 v3, 0x2328
-
     .line 37
+    const/4 v7, 0x2
+
     .line 38
-    cmp-long v1, v11, v3
+    if-lt v2, v7, :cond_5
 
     .line 39
     .line 40
-    if-gtz v1, :cond_1
+    iget-object v7, v1, Lcom/chess/assistant/CaptureService;->A2:Lk72;
 
     .line 41
     .line 42
-    invoke-virtual {v5, v6}, Lk80;->kk(Li80;)Lk80;
+    if-eqz v3, :cond_0
 
     .line 43
     .line 44
+    invoke-static/range {v4 .. v9}, Ldl2;->d1(Ll80;Ljava/util/List;ILk72;ZLp80;)Lo62;
+
     .line 45
-    move-result-object v1
-
     .line 46
-    iget-object v3, v1, Lk80;->b:[I
-
     .line 47
+    move-result-object v2
+
     .line 48
-    const-string v4, ","
+    move-object v13, v9
 
     .line 49
+    move-object v6, v10
+
     .line 50
-    const/16 v6, 0x3e
+    :goto_0
+    move-object v14, v2
 
     .line 51
+    goto :goto_1
+
     .line 52
-    const/4 v11, 0x0
+    :cond_0
+    move-object v13, v9
 
     .line 53
-    invoke-static {v3, v4, v11, v6}, Ly8;->we([ILjava/lang/String;Lrk0;I)Ljava/lang/String;
+    move v9, v6
 
     .line 54
+    move-object v6, v10
+
     .line 55
+    move-object v10, v7
+
     .line 56
-    move-result-object v3
+    move-object v7, v11
 
     .line 57
-    iget-boolean v4, v1, Lk80;->c:Z
+    move v11, v8
 
     .line 58
+    move-object v8, v0
+
     .line 59
-    iget-object v6, v1, Lk80;->a:Ll80;
+    invoke-static/range {v6 .. v11}, Ldl2;->d0(Ll80;Lj80;Lr80;ILk72;Z)Lo62;
 
     .line 60
     .line 61
-    iget-object v6, v6, Ll80;->a:Ljava/lang/String;
-
     .line 62
+    move-result-object v2
+
     .line 63
-    new-instance v12, Ljava/lang/StringBuilder;
+    move v8, v11
 
     .line 64
+    goto :goto_0
+
     .line 65
-    invoke-direct {v12}, Ljava/lang/StringBuilder;-><init>()V
+    :goto_1
+    const/4 v2, 0x0
 
     .line 66
+    if-eqz v14, :cond_3
+
     .line 67
     .line 68
-    invoke-virtual {v12, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    if-eqz v3, :cond_1
 
     .line 69
     .line 70
-    .line 71
-    invoke-virtual {v12, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    :try_start_0
+    invoke-static {v14, v4, v5, v8, v13}, Lc80;->d(Lo62;Ll80;Ljava/util/List;ZLp80;)Lj62;
 
+    .line 71
     .line 72
     .line 73
+    move-result-object v0
+
     .line 74
-    invoke-virtual {v12, v4}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+    goto :goto_2
 
     .line 75
+    :cond_1
+    invoke-static {v14, v6, v4, v8, v0}, Lc80;->b(Lo62;Ll80;Ll80;ZLr80;)Lj62;
+
     .line 76
     .line 77
-    invoke-virtual {v12, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 78
+    move-result-object v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
     .line 79
+    goto :goto_2
+
     .line 80
-    invoke-virtual {v12, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    :catchall_0
+    move-exception v0
 
     .line 81
+    new-instance v4, Lur1;
+
     .line 82
     .line 83
-    invoke-virtual {v12, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-direct {v4, v0}, Lur1;-><init>(Ljava/lang/Throwable;)V
 
     .line 84
     .line 85
     .line 86
-    invoke-virtual {v12, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    move-object v0, v4
 
     .line 87
-    .line 88
-    .line 89
-    invoke-virtual {v12, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 90
-    .line 91
-    .line 92
-    invoke-virtual {v12, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 93
-    .line 94
-    .line 95
-    invoke-virtual {v12}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 96
-    .line 97
-    .line 98
-    move-result-object v3
-
-    .line 99
-    iget-object v4, v2, Lcom/chess/assistant/CaptureService;->X3:Ljava/util/concurrent/ConcurrentHashMap;
-
-    .line 100
-    .line 101
-    invoke-virtual {v4, v3}, Ljava/util/concurrent/ConcurrentHashMap;->containsKey(Ljava/lang/Object;)Z
-
-    .line 102
-    .line 103
-    .line 104
-    move-result v4
-
-    .line 105
-    if-eqz v4, :cond_0
-
-    .line 106
-    .line 107
-    iget-object v4, v2, Lcom/chess/assistant/CaptureService;->c4:Ljava/util/concurrent/ConcurrentHashMap$KeySetView;
-
-    .line 108
-    .line 109
-    invoke-virtual {v4, v3}, Ljava/util/concurrent/ConcurrentHashMap$KeySetView;->contains(Ljava/lang/Object;)Z
-
-    .line 110
-    .line 111
-    .line 112
-    move-result v4
-
-    .line 113
-    if-eqz v4, :cond_1
-
-    .line 114
-    .line 115
-    :cond_0
-    invoke-virtual {v1}, Lk80;->jj()Ljava/util/List;
-
-    .line 116
-    .line 117
-    .line 118
-    move-result-object v4
-
-    .line 119
-    invoke-interface {v4}, Ljava/util/List;->isEmpty()Z
-
-    .line 120
-    .line 121
-    .line 122
-    move-result v6
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_7
-
-    .line 123
-    if-eqz v6, :cond_2
-
-    .line 124
-    .line 125
-    :cond_1
-    invoke-virtual {v8}, Ljava/util/concurrent/atomic/AtomicInteger;->decrementAndGet()I
-
-    .line 126
-    .line 127
-    .line 128
-    return-void
-
-    .line 129
-    :cond_2
-    :try_start_1
-    iget-object v6, v2, Lcom/chess/assistant/CaptureService;->b4:Ljava/util/concurrent/ConcurrentHashMap$KeySetView;
-
-    .line 130
-    .line 131
-    invoke-virtual {v6}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 132
-    .line 133
-    .line 134
-    invoke-virtual {v6, v3}, Ljava/util/concurrent/ConcurrentHashMap$KeySetView;->add(Ljava/lang/Object;)Z
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_7
-
-    .line 135
-    .line 136
-    .line 137
-    :try_start_2
-    invoke-interface {v4}, Ljava/util/List;->size()I
-
-    .line 138
-    .line 139
-    .line 140
-    move-result v6
-
-    .line 141
-    const/4 v9, 0x1
-
-    .line 142
-    if-ne v6, v9, :cond_3
-
-    .line 143
-    .line 144
-    const/4 v0, 0x0
-
-    .line 145
-    invoke-interface {v4, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    .line 146
-    .line 147
-    .line 148
-    move-result-object v0
-
-    .line 149
-    check-cast v0, Li80;
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_6
-
-    .line 150
-    .line 151
-    move-object v5, v8
-
-    .line 152
-    move-object v8, v1
-
-    .line 153
-    move-object v1, v5
-
-    .line 154
-    move v5, v9
-
-    .line 155
-    move-object v6, v11
-
-    .line 156
-    move-object v11, v7
-
-    .line 157
-    :goto_0
-    move-object v7, v0
-
-    .line 158
-    goto :goto_3
-
-    .line 159
-    :cond_3
-    move-object v6, v11
-
-    .line 160
-    move-object v11, v7
-
-    .line 161
-    :try_start_3
-    invoke-static {v2}, Lcom/chess/assistant/CaptureService;->g1(Lcom/chess/assistant/CaptureService;)Lp70;
-
-    .line 162
-    .line 163
-    .line 164
-    move-result-object v7
-
-    .line 165
-    invoke-static {v0, v5}, Lty;->s(Ljava/util/Collection;Ljava/lang/Object;)Ljava/util/ArrayList;
-
-    .line 166
-    .line 167
-    .line 168
-    move-result-object v0
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_1
-
-    .line 169
-    const-wide/16 v12, 0x9c4
-
-    .line 170
-    .line 171
-    const/4 v14, 0x0
-
-    .line 172
-    move-object v5, v8
-
-    .line 173
-    move-object v8, v1
-
-    .line 174
-    move-object v1, v5
-
-    .line 175
-    move v5, v9
-
-    .line 176
-    move-object v9, v0
-
-    .line 177
-    :try_start_4
-    invoke-virtual/range {v7 .. v14}, Lp70;->d(Lk80;Ljava/util/List;Ld80;Ln80;JLjava/util/Set;)Li80;
-
-    .line 178
-    .line 179
-    .line 180
-    move-result-object v0
-    :try_end_4
-    .catchall {:try_start_4 .. :try_end_4} :catchall_0
-
-    .line 181
-    goto :goto_2
-
-    .line 182
-    :catchall_0
-    move-exception v0
-
-    .line 183
-    goto :goto_1
-
-    .line 184
-    :catchall_1
-    move-exception v0
-
-    .line 185
-    move-object v5, v8
-
-    .line 186
-    move-object v8, v1
-
-    .line 187
-    move-object v1, v5
-
-    .line 188
-    move v5, v9
-
-    .line 189
-    :goto_1
-    :try_start_5
-    new-instance v7, Lor1;
-
-    .line 190
-    .line 191
-    invoke-direct {v7, v0}, Lor1;-><init>(Ljava/lang/Throwable;)V
-
-    .line 192
-    .line 193
-    .line 194
-    move-object v0, v7
-
-    .line 195
     :goto_2
     nop
 
-    .line 196
-    instance-of v7, v0, Lor1;
+    .line 88
+    instance-of v4, v0, Lur1;
 
-    .line 197
-    .line 198
-    if-eqz v7, :cond_4
+    .line 89
+    .line 90
+    if-nez v4, :cond_2
 
-    .line 199
-    .line 200
-    move-object v0, v6
+    .line 91
+    .line 92
+    move-object v2, v0
 
-    .line 201
+    .line 93
+    :cond_2
+    move-object/from16 v21, v2
+
+    .line 94
+    .line 95
+    check-cast v21, Lj62;
+
+    .line 96
+    .line 97
+    const/16 v22, 0x1ff
+
+    .line 98
+    .line 99
+    const/4 v15, 0x0
+
+    .line 100
+    const/16 v16, 0x0
+
+    .line 101
+    .line 102
+    const/16 v17, 0x0
+
+    .line 103
+    .line 104
+    const/16 v18, 0x0
+
+    .line 105
+    .line 106
+    const/16 v19, 0x0
+
+    .line 107
+    .line 108
+    const/16 v20, 0x0
+
+    .line 109
+    .line 110
+    invoke-static/range {v14 .. v22}, Lo62;->a(Lo62;Lp62;Ljava/util/Map;Ljava/util/List;Le62;Lo62;Ljava/util/List;Lj62;I)Lo62;
+
+    .line 111
+    .line 112
+    .line 113
+    move-result-object v2
+
+    .line 114
+    :cond_3
+    if-eqz v2, :cond_4
+
+    .line 115
+    .line 116
+    xor-int/lit8 v4, v3, 0x1
+
+    .line 117
+    .line 118
+    const/4 v6, 0x0
+
+    .line 119
+    const/16 v7, 0x18
+
+    .line 120
+    .line 121
+    const/4 v3, 0x0
+
+    .line 122
+    const/4 v5, 0x0
+
+    .line 123
+    invoke-static/range {v1 .. v7}, Lcom/chess/assistant/CaptureService;->u1(Lcom/chess/assistant/CaptureService;Lo62;ZZZLl72;I)Z
+
+    .line 124
+    .line 125
+    .line 126
+    goto :goto_3
+
+    .line 127
     :cond_4
-    check-cast v0, Li80;
+    if-eqz v3, :cond_5
 
-    .line 202
-    .line 203
-    goto :goto_0
+    .line 128
+    .line 129
+    const/4 v0, 0x0
 
-    .line 204
-    :goto_3
-    if-eqz v7, :cond_7
+    .line 130
+    invoke-virtual {v1, v0}, Lcom/chess/assistant/CaptureService;->t1(Z)V
 
-    .line 205
-    .line 206
-    iget-object v0, v2, Lcom/chess/assistant/CaptureService;->X3:Ljava/util/concurrent/ConcurrentHashMap;
-
-    .line 207
-    .line 208
-    invoke-virtual {v0, v3, v7}, Ljava/util/concurrent/ConcurrentHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 209
-    .line 210
-    .line 211
-    iget-object v0, v2, Lcom/chess/assistant/CaptureService;->c4:Ljava/util/concurrent/ConcurrentHashMap$KeySetView;
-
-    .line 212
-    .line 213
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 214
-    .line 215
-    .line 216
-    invoke-virtual {v0, v3}, Ljava/util/concurrent/ConcurrentHashMap$KeySetView;->remove(Ljava/lang/Object;)Z
-
-    .line 217
-    .line 218
-    .line 219
-    invoke-virtual {v15}, Ljava/util/concurrent/atomic/AtomicInteger;->incrementAndGet()I
-
-    .line 220
-    .line 221
-    .line 222
-    invoke-interface {v4}, Ljava/util/List;->size()I
-
-    .line 223
-    .line 224
-    .line 225
-    move-result v0
-    :try_end_5
-    .catchall {:try_start_5 .. :try_end_5} :catchall_5
-
-    .line 226
-    if-le v0, v5, :cond_7
-
-    .line 227
-    .line 228
-    :try_start_6
-    invoke-static {v2}, Lcom/chess/assistant/CaptureService;->g1(Lcom/chess/assistant/CaptureService;)Lp70;
-
-    .line 229
-    .line 230
-    .line 231
-    move-result-object v0
-
-    .line 232
-    invoke-virtual {v0, v8, v7, v10, v11}, Lp70;->a(Lk80;Li80;Ld80;Ln80;)Lyg1;
-
-    .line 233
-    .line 234
-    .line 235
-    move-result-object v0
-    :try_end_6
-    .catchall {:try_start_6 .. :try_end_6} :catchall_2
-
-    .line 236
-    goto :goto_4
-
-    .line 237
-    :catchall_2
-    move-exception v0
-
-    .line 238
-    :try_start_7
-    new-instance v4, Lor1;
-
-    .line 239
-    .line 240
-    invoke-direct {v4, v0}, Lor1;-><init>(Ljava/lang/Throwable;)V
-
-    .line 241
-    .line 242
-    .line 243
-    move-object v0, v4
-
-    .line 244
-    :goto_4
-    nop
-
-    .line 245
-    instance-of v4, v0, Lor1;
-
-    .line 246
-    .line 247
-    if-eqz v4, :cond_5
-
-    .line 248
-    .line 249
-    move-object v0, v6
-
-    .line 250
+    .line 131
+    .line 132
+    .line 133
     :cond_5
-    check-cast v0, Lyg1;
-
-    .line 251
-    .line 252
-    if-eqz v0, :cond_7
-
-    .line 253
-    .line 254
-    iget-object v4, v0, Lyg1;->c:Ljava/lang/Object;
-
-    .line 255
-    .line 256
-    check-cast v4, Li80;
-
-    .line 257
-    .line 258
-    iget-object v0, v0, Lyg1;->d:Ljava/lang/Object;
-
-    .line 259
-    .line 260
-    move-object v5, v0
-
-    .line 261
-    check-cast v5, Li80;
-    :try_end_7
-    .catchall {:try_start_7 .. :try_end_7} :catchall_5
-
-    .line 262
-    .line 263
-    :try_start_8
-    invoke-virtual {v8, v7}, Lk80;->kk(Li80;)Lk80;
-
-    .line 264
-    .line 265
-    .line 266
-    move-result-object v0
-    :try_end_8
-    .catchall {:try_start_8 .. :try_end_8} :catchall_3
-
-    .line 267
-    goto :goto_5
-
-    .line 268
-    :catchall_3
-    move-exception v0
-
-    .line 269
-    :try_start_9
-    new-instance v7, Lor1;
-
-    .line 270
-    .line 271
-    invoke-direct {v7, v0}, Lor1;-><init>(Ljava/lang/Throwable;)V
-
-    .line 272
-    .line 273
-    .line 274
-    move-object v0, v7
-
-    .line 275
-    :goto_5
-    nop
-
-    .line 276
-    instance-of v7, v0, Lor1;
-
-    .line 277
-    .line 278
-    if-eqz v7, :cond_6
-
-    .line 279
-    .line 280
-    move-object v0, v6
-
-    .line 281
-    :cond_6
-    check-cast v0, Lk80;
-    :try_end_9
-    .catchall {:try_start_9 .. :try_end_9} :catchall_5
-
-    .line 282
-    .line 283
-    if-eqz v0, :cond_7
-
-    .line 284
-    .line 285
-    move-object v8, v3
-
-    .line 286
-    move-object v6, v10
-
-    .line 287
-    move-object v7, v11
-
-    .line 288
-    move-object v3, v0
-
-    .line 289
-    :try_start_a
-    invoke-virtual/range {v2 .. v7}, Lcom/chess/assistant/CaptureService;->as(Lk80;Li80;Li80;Ld80;Ln80;)V
-    :try_end_a
-    .catchall {:try_start_a .. :try_end_a} :catchall_4
-
-    .line 290
-    .line 291
-    .line 292
-    goto :goto_6
-
-    .line 293
-    :catchall_4
-    move-exception v0
-
-    .line 294
-    goto :goto_8
-
-    .line 295
-    :cond_7
-    move-object v8, v3
-
-    .line 296
-    :goto_6
-    :try_start_b
-    iget-object v0, v2, Lcom/chess/assistant/CaptureService;->b4:Ljava/util/concurrent/ConcurrentHashMap$KeySetView;
-
-    .line 297
-    .line 298
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 299
-    .line 300
-    .line 301
-    invoke-virtual {v0, v8}, Ljava/util/concurrent/ConcurrentHashMap$KeySetView;->remove(Ljava/lang/Object;)Z
-
-    .line 302
-    .line 303
-    .line 304
-    goto :goto_9
-
-    .line 305
-    :catchall_5
-    move-exception v0
-
-    .line 306
-    goto :goto_7
-
-    .line 307
-    :catchall_6
-    move-exception v0
-
-    .line 308
-    move-object v1, v8
-
-    .line 309
-    :goto_7
-    move-object v8, v3
-
-    .line 310
-    :goto_8
-    iget-object v2, v2, Lcom/chess/assistant/CaptureService;->b4:Ljava/util/concurrent/ConcurrentHashMap$KeySetView;
-
-    .line 311
-    .line 312
-    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 313
-    .line 314
-    .line 315
-    invoke-virtual {v2, v8}, Ljava/util/concurrent/ConcurrentHashMap$KeySetView;->remove(Ljava/lang/Object;)Z
-
-    .line 316
-    .line 317
-    .line 318
-    throw v0
-    :try_end_b
-    .catchall {:try_start_b .. :try_end_b} :catchall_8
-
-    .line 319
-    :catchall_7
-    move-object v1, v8
-
-    .line 320
-    :catchall_8
-    :goto_9
-    invoke-virtual {v1}, Ljava/util/concurrent/atomic/AtomicInteger;->decrementAndGet()I
-
-    .line 321
-    .line 322
-    .line 323
-    return-void
+    :goto_3
+    return-object v12
 .end method

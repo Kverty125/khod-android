@@ -1,18 +1,21 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public class pz {
-    public static final /* synthetic */ long b = j9.a.objectFieldOffset(pz.class.getDeclaredField("_handled$volatile"));
-    private volatile /* synthetic */ int _handled$volatile;
-    public final Throwable a;
+public final class pz implements t10 {
+    public static final pz c = new pz();
 
-    public pz(Throwable th, boolean z) {
-        this.a = th;
-        this._handled$volatile = z ? 1 : 0;
+    @Override // defpackage.t10
+    public final n20 d() {
+        throw new IllegalStateException("This continuation is already complete");
+    }
+
+    @Override // defpackage.t10
+    public final void e(Object obj) {
+        throw new IllegalStateException("This continuation is already complete");
     }
 
     public final String toString() {
-        return getClass().getSimpleName() + '[' + this.a + ']';
+        return "This continuation is already complete";
     }
 }

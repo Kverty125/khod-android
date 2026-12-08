@@ -1,11 +1,35 @@
 package defpackage;
 
-import com.aero.khod.R;
-import java.util.Map;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class pm {
-    public static final Map a = x01.h1(new yg1('K', Integer.valueOf(R.string.calib_ask_wk)), new yg1('Q', Integer.valueOf(R.string.calib_ask_wq)), new yg1('R', Integer.valueOf(R.string.calib_ask_wr)), new yg1('B', Integer.valueOf(R.string.calib_ask_wb)), new yg1('N', Integer.valueOf(R.string.calib_ask_wn)), new yg1('P', Integer.valueOf(R.string.calib_ask_wp)), new yg1('k', Integer.valueOf(R.string.calib_ask_bk)), new yg1('q', Integer.valueOf(R.string.calib_ask_bq)), new yg1('r', Integer.valueOf(R.string.calib_ask_br)), new yg1('b', Integer.valueOf(R.string.calib_ask_bb)), new yg1('n', Integer.valueOf(R.string.calib_ask_bn)), new yg1('p', Integer.valueOf(R.string.calib_ask_bp)));
-    public static final Map b = x01.h1(new yg1('K', Integer.valueOf(R.string.calib_piece_wk)), new yg1('Q', Integer.valueOf(R.string.calib_piece_wq)), new yg1('R', Integer.valueOf(R.string.calib_piece_wr)), new yg1('B', Integer.valueOf(R.string.calib_piece_wb)), new yg1('N', Integer.valueOf(R.string.calib_piece_wn)), new yg1('P', Integer.valueOf(R.string.calib_piece_wp)), new yg1('k', Integer.valueOf(R.string.calib_piece_bk)), new yg1('q', Integer.valueOf(R.string.calib_piece_bq)), new yg1('r', Integer.valueOf(R.string.calib_piece_br)), new yg1('b', Integer.valueOf(R.string.calib_piece_bb)), new yg1('n', Integer.valueOf(R.string.calib_piece_bn)), new yg1('p', Integer.valueOf(R.string.calib_piece_bp)));
+public final class pm {
+    public static final pm c;
+    public static final pm d;
+    public static final pm e;
+    public static final pm f;
+    public static final /* synthetic */ pm[] g;
+
+    static {
+        pm pmVar = new pm("DONE", 0);
+        c = pmVar;
+        pm pmVar2 = new pm("DROP", 1);
+        d = pmVar2;
+        pm pmVar3 = new pm("POSTPONE", 2);
+        e = pmVar3;
+        pm pmVar4 = new pm("RETRY", 3);
+        f = pmVar4;
+        pm[] pmVarArr = {pmVar, pmVar2, pmVar3, pmVar4};
+        g = pmVarArr;
+        s40.qq(pmVarArr);
+    }
+
+    public static pm valueOf(String str) {
+        return (pm) Enum.valueOf(pm.class, str);
+    }
+
+    public static pm[] values() {
+        return (pm[]) g.clone();
+    }
 }

@@ -1,6 +1,6 @@
 .class public Lcom/google/android/material/switchmaterial/SwitchMaterial;
-.super Lj32;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Lz32;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # static fields
@@ -8,7 +8,7 @@
 
 
 # instance fields
-.field public final f1:Laa0;
+.field public final f1:Lba0;
 
 .field public f2:Landroid/content/res/ColorStateList;
 
@@ -114,7 +114,7 @@
     .line 5
     .line 6
     .line 7
-    invoke-static {p1, p2, v4, v0}, Lho1;->c3(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
+    invoke-static {p1, p2, v4, v0}, Lno1;->c3(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
 
     .line 8
     .line 9
@@ -122,7 +122,7 @@
     move-result-object p1
 
     .line 11
-    invoke-direct {p0, p1, p2}, Lj32;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    invoke-direct {p0, p1, p2}, Lz32;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
     .line 12
     .line 13
@@ -135,16 +135,16 @@
     move-result-object v1
 
     .line 18
-    new-instance p1, Laa0;
+    new-instance p1, Lba0;
 
     .line 19
     .line 20
-    invoke-direct {p1, v1}, Laa0;-><init>(Landroid/content/Context;)V
+    invoke-direct {p1, v1}, Lba0;-><init>(Landroid/content/Context;)V
 
     .line 21
     .line 22
     .line 23
-    iput-object p1, p0, Lcom/google/android/material/switchmaterial/SwitchMaterial;->f1:Laa0;
+    iput-object p1, p0, Lcom/google/android/material/switchmaterial/SwitchMaterial;->f1:Lba0;
 
     .line 24
     .line 25
@@ -160,19 +160,19 @@
     .line 29
     .line 30
     .line 31
-    invoke-static {v1, p2, v4, v5}, Ljk2;->jj(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+    invoke-static {v1, p2, v4, v5}, Ldl2;->jj(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
     .line 32
     .line 33
     .line 34
-    sget-object v3, Lco1;->vv:[I
+    sget-object v3, Lio1;->vv:[I
 
     .line 35
     .line 36
     move-object v2, p2
 
     .line 37
-    invoke-static/range {v1 .. v6}, Ljk2;->kk(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)V
+    invoke-static/range {v1 .. v6}, Ldl2;->kk(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)V
 
     .line 38
     .line 39
@@ -230,7 +230,7 @@
     .line 10
     .line 11
     .line 12
-    invoke-static {p0, v1}, Lbb2;->b2(Landroid/view/View;I)Landroid/util/TypedValue;
+    invoke-static {p0, v1}, Lsb2;->b2(Landroid/view/View;I)Landroid/util/TypedValue;
 
     .line 13
     .line 14
@@ -238,7 +238,7 @@
     move-result-object v1
 
     .line 16
-    invoke-static {v0, v1}, Lqj2;->d2(Landroid/content/Context;Landroid/util/TypedValue;)I
+    invoke-static {v0, v1}, Lkk2;->d2(Landroid/content/Context;Landroid/util/TypedValue;)I
 
     .line 17
     .line 18
@@ -259,7 +259,7 @@
     .line 25
     .line 26
     .line 27
-    invoke-static {p0, v2}, Lbb2;->b2(Landroid/view/View;I)Landroid/util/TypedValue;
+    invoke-static {p0, v2}, Lsb2;->b2(Landroid/view/View;I)Landroid/util/TypedValue;
 
     .line 28
     .line 29
@@ -267,7 +267,7 @@
     move-result-object v2
 
     .line 31
-    invoke-static {v1, v2}, Lqj2;->d2(Landroid/content/Context;Landroid/util/TypedValue;)I
+    invoke-static {v1, v2}, Lkk2;->d2(Landroid/content/Context;Landroid/util/TypedValue;)I
 
     .line 32
     .line 33
@@ -296,11 +296,11 @@
     move-result v2
 
     .line 46
-    iget-object v3, p0, Lcom/google/android/material/switchmaterial/SwitchMaterial;->f1:Laa0;
+    iget-object v3, p0, Lcom/google/android/material/switchmaterial/SwitchMaterial;->f1:Lba0;
 
     .line 47
     .line 48
-    iget-boolean v4, v3, Laa0;->a:Z
+    iget-boolean v4, v3, Lba0;->a:Z
 
     .line 49
     .line 50
@@ -362,7 +362,7 @@
 
     .line 75
     :cond_1
-    invoke-virtual {v3, v2, v0}, Laa0;->a(FI)I
+    invoke-virtual {v3, v2, v0}, Lba0;->a(FI)I
 
     .line 76
     .line 77
@@ -374,7 +374,7 @@
 
     .line 80
     .line 81
-    invoke-static {v0, v1, v3}, Lqj2;->a2(IIF)I
+    invoke-static {v0, v1, v3}, Lkk2;->a2(IIF)I
 
     .line 82
     .line 83
@@ -387,7 +387,7 @@
     .line 86
     .line 87
     .line 88
-    invoke-static {v0, v1, v4}, Lqj2;->a2(IIF)I
+    invoke-static {v0, v1, v4}, Lkk2;->a2(IIF)I
 
     .line 89
     .line 90
@@ -452,7 +452,7 @@
     .line 10
     .line 11
     .line 12
-    invoke-static {p0, v1}, Lbb2;->b2(Landroid/view/View;I)Landroid/util/TypedValue;
+    invoke-static {p0, v1}, Lsb2;->b2(Landroid/view/View;I)Landroid/util/TypedValue;
 
     .line 13
     .line 14
@@ -460,7 +460,7 @@
     move-result-object v1
 
     .line 16
-    invoke-static {v0, v1}, Lqj2;->d2(Landroid/content/Context;Landroid/util/TypedValue;)I
+    invoke-static {v0, v1}, Lkk2;->d2(Landroid/content/Context;Landroid/util/TypedValue;)I
 
     .line 17
     .line 18
@@ -481,7 +481,7 @@
     .line 25
     .line 26
     .line 27
-    invoke-static {p0, v2}, Lbb2;->b2(Landroid/view/View;I)Landroid/util/TypedValue;
+    invoke-static {p0, v2}, Lsb2;->b2(Landroid/view/View;I)Landroid/util/TypedValue;
 
     .line 28
     .line 29
@@ -489,7 +489,7 @@
     move-result-object v2
 
     .line 31
-    invoke-static {v1, v2}, Lqj2;->d2(Landroid/content/Context;Landroid/util/TypedValue;)I
+    invoke-static {v1, v2}, Lkk2;->d2(Landroid/content/Context;Landroid/util/TypedValue;)I
 
     .line 32
     .line 33
@@ -510,7 +510,7 @@
     .line 40
     .line 41
     .line 42
-    invoke-static {p0, v3}, Lbb2;->b2(Landroid/view/View;I)Landroid/util/TypedValue;
+    invoke-static {p0, v3}, Lsb2;->b2(Landroid/view/View;I)Landroid/util/TypedValue;
 
     .line 43
     .line 44
@@ -518,7 +518,7 @@
     move-result-object v3
 
     .line 46
-    invoke-static {v2, v3}, Lqj2;->d2(Landroid/content/Context;Landroid/util/TypedValue;)I
+    invoke-static {v2, v3}, Lkk2;->d2(Landroid/content/Context;Landroid/util/TypedValue;)I
 
     .line 47
     .line 48
@@ -531,7 +531,7 @@
     .line 51
     .line 52
     .line 53
-    invoke-static {v0, v1, v3}, Lqj2;->a2(IIF)I
+    invoke-static {v0, v1, v3}, Lkk2;->a2(IIF)I
 
     .line 54
     .line 55
@@ -544,7 +544,7 @@
     .line 58
     .line 59
     .line 60
-    invoke-static {v0, v2, v4}, Lqj2;->a2(IIF)I
+    invoke-static {v0, v2, v4}, Lkk2;->a2(IIF)I
 
     .line 61
     .line 62
@@ -557,7 +557,7 @@
     .line 65
     .line 66
     .line 67
-    invoke-static {v0, v1, v5}, Lqj2;->a2(IIF)I
+    invoke-static {v0, v1, v5}, Lkk2;->a2(IIF)I
 
     .line 68
     .line 69
@@ -565,7 +565,7 @@
     move-result v1
 
     .line 71
-    invoke-static {v0, v2, v5}, Lqj2;->a2(IIF)I
+    invoke-static {v0, v2, v5}, Lkk2;->a2(IIF)I
 
     .line 72
     .line 73
@@ -624,7 +624,7 @@
 
     .line 7
     .line 8
-    invoke-virtual {p0}, Lj32;->getThumbTintList()Landroid/content/res/ColorStateList;
+    invoke-virtual {p0}, Lz32;->getThumbTintList()Landroid/content/res/ColorStateList;
 
     .line 9
     .line 10
@@ -644,7 +644,7 @@
     move-result-object v0
 
     .line 18
-    invoke-virtual {p0, v0}, Lj32;->setThumbTintList(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {p0, v0}, Lz32;->setThumbTintList(Landroid/content/res/ColorStateList;)V
 
     .line 19
     .line 20
@@ -658,7 +658,7 @@
 
     .line 24
     .line 25
-    invoke-virtual {p0}, Lj32;->getTrackTintList()Landroid/content/res/ColorStateList;
+    invoke-virtual {p0}, Lz32;->getTrackTintList()Landroid/content/res/ColorStateList;
 
     .line 26
     .line 27
@@ -678,7 +678,7 @@
     move-result-object v0
 
     .line 35
-    invoke-virtual {p0, v0}, Lj32;->setTrackTintList(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {p0, v0}, Lz32;->setTrackTintList(Landroid/content/res/ColorStateList;)V
 
     .line 36
     .line 37
@@ -707,7 +707,7 @@
     move-result-object p1
 
     .line 9
-    invoke-virtual {p0, p1}, Lj32;->setThumbTintList(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {p0, p1}, Lz32;->setThumbTintList(Landroid/content/res/ColorStateList;)V
 
     .line 10
     .line 11
@@ -720,7 +720,7 @@
     move-result-object p1
 
     .line 16
-    invoke-virtual {p0, p1}, Lj32;->setTrackTintList(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {p0, p1}, Lz32;->setTrackTintList(Landroid/content/res/ColorStateList;)V
 
     .line 17
     .line 18
@@ -732,12 +732,12 @@
     const/4 p1, 0x0
 
     .line 21
-    invoke-virtual {p0, p1}, Lj32;->setThumbTintList(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {p0, p1}, Lz32;->setThumbTintList(Landroid/content/res/ColorStateList;)V
 
     .line 22
     .line 23
     .line 24
-    invoke-virtual {p0, p1}, Lj32;->setTrackTintList(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {p0, p1}, Lz32;->setTrackTintList(Landroid/content/res/ColorStateList;)V
 
     .line 25
     .line 26

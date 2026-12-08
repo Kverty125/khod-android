@@ -1,48 +1,136 @@
 package defpackage;
 
-import android.view.View;
-import androidx.recyclerview.widget.LinearLayoutManager;
-import java.util.List;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class lc1 extends lp1 {
-    public final /* synthetic */ nc1 a;
-    public final /* synthetic */ rp0 b;
-    public final /* synthetic */ cq1 c;
+public abstract /* synthetic */ class lc1 {
+    public static final /* synthetic */ int[] a;
 
-    public lc1(nc1 nc1Var, rp0 rp0Var, cq1 cq1Var) {
-        this.a = nc1Var;
-        this.b = rp0Var;
-        this.c = cq1Var;
-    }
-
-    @Override // defpackage.lp1
-    public final void a(wp1 wp1Var) {
-        ip1 layoutManager = wp1Var.getLayoutManager();
-        layoutManager.getClass();
-        LinearLayoutManager linearLayoutManager = (LinearLayoutManager) layoutManager;
-        final int iMin = 0;
-        View viewK = linearLayoutManager.k(linearLayoutManager.uu() - 1, -1, false);
-        int iB2 = viewK != null ? ip1.b2(viewK) : -1;
-        final nc1 nc1Var = this.a;
-        final int iA = nc1Var.a();
-        int size = ((List) this.c.c).size();
-        rp0 rp0Var = this.b;
-        int i = rp0Var.a;
-        if (i < size && iB2 >= i - 5) {
-            int iMin2 = Math.min(i, size);
-            int i2 = rp0Var.a + 20;
-            rp0Var.a = i2;
-            iMin = Math.min(i2, size) - iMin2;
+    static {
+        int[] iArr = new int[k2.values().length];
+        try {
+            iArr[1] = 1;
+        } catch (NoSuchFieldError unused) {
         }
-        if (iMin > 0) {
-            wp1Var.post(new Runnable() { // from class: kc1
-                @Override // java.lang.Runnable
-                public final void run() {
-                    nc1Var.a.b(iA, iMin);
-                }
-            });
+        try {
+            k2 k2Var = k2.c;
+            iArr[0] = 2;
+        } catch (NoSuchFieldError unused2) {
+        }
+        try {
+            k2 k2Var2 = k2.c;
+            iArr[2] = 3;
+        } catch (NoSuchFieldError unused3) {
+        }
+        int[] iArr2 = new int[a90.values().length];
+        try {
+            iArr2[0] = 1;
+        } catch (NoSuchFieldError unused4) {
+        }
+        try {
+            a90 a90Var = a90.c;
+            iArr2[1] = 2;
+        } catch (NoSuchFieldError unused5) {
+        }
+        try {
+            a90 a90Var2 = a90.c;
+            iArr2[2] = 3;
+        } catch (NoSuchFieldError unused6) {
+        }
+        try {
+            a90 a90Var3 = a90.c;
+            iArr2[3] = 4;
+        } catch (NoSuchFieldError unused7) {
+        }
+        try {
+            a90 a90Var4 = a90.c;
+            iArr2[4] = 5;
+        } catch (NoSuchFieldError unused8) {
+        }
+        try {
+            a90 a90Var5 = a90.c;
+            iArr2[5] = 6;
+        } catch (NoSuchFieldError unused9) {
+        }
+        int[] iArr3 = new int[bi.values().length];
+        try {
+            iArr3[7] = 1;
+        } catch (NoSuchFieldError unused10) {
+        }
+        try {
+            bi biVar = bi.GAME;
+            iArr3[4] = 2;
+        } catch (NoSuchFieldError unused11) {
+        }
+        try {
+            bi biVar2 = bi.GAME;
+            iArr3[3] = 3;
+        } catch (NoSuchFieldError unused12) {
+        }
+        try {
+            bi biVar3 = bi.GAME;
+            iArr3[5] = 4;
+        } catch (NoSuchFieldError unused13) {
+        }
+        try {
+            bi biVar4 = bi.GAME;
+            iArr3[2] = 5;
+        } catch (NoSuchFieldError unused14) {
+        }
+        try {
+            bi biVar5 = bi.GAME;
+            iArr3[1] = 6;
+        } catch (NoSuchFieldError unused15) {
+        }
+        try {
+            bi biVar6 = bi.GAME;
+            iArr3[6] = 7;
+        } catch (NoSuchFieldError unused16) {
+        }
+        try {
+            bi biVar7 = bi.GAME;
+            iArr3[0] = 8;
+        } catch (NoSuchFieldError unused17) {
+        }
+        a = iArr3;
+        int[] iArr4 = new int[xl0.values().length];
+        try {
+            iArr4[0] = 1;
+        } catch (NoSuchFieldError unused18) {
+        }
+        try {
+            xl0 xl0Var = xl0.c;
+            iArr4[1] = 2;
+        } catch (NoSuchFieldError unused19) {
+        }
+        try {
+            xl0 xl0Var2 = xl0.c;
+            iArr4[2] = 3;
+        } catch (NoSuchFieldError unused20) {
+        }
+        try {
+            xl0 xl0Var3 = xl0.c;
+            iArr4[3] = 4;
+        } catch (NoSuchFieldError unused21) {
+        }
+        int[] iArr5 = new int[f51.values().length];
+        try {
+            iArr5[1] = 1;
+        } catch (NoSuchFieldError unused22) {
+        }
+        try {
+            f51 f51Var = f51.c;
+            iArr5[4] = 2;
+        } catch (NoSuchFieldError unused23) {
+        }
+        try {
+            f51 f51Var2 = f51.c;
+            iArr5[2] = 3;
+        } catch (NoSuchFieldError unused24) {
+        }
+        try {
+            f51 f51Var3 = f51.c;
+            iArr5[3] = 4;
+        } catch (NoSuchFieldError unused25) {
         }
     }
 }

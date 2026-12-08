@@ -1,21 +1,16 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class pt0 {
-    public final String a;
-    public final boolean b;
-    public final int c;
-    public final int d;
-    public final int e;
+    public final nt0 a;
+    public final Double b;
+    public final Double c;
 
-    public pt0(int i, int i2, int i3, String str, boolean z) {
-        str.getClass();
-        this.a = str;
-        this.b = z;
-        this.c = i;
-        this.d = i2;
-        this.e = i3;
+    public pt0(nt0 nt0Var, Double d, Double d2) {
+        this.a = nt0Var;
+        this.b = d;
+        this.c = d2;
     }
 
     public final boolean equals(Object obj) {
@@ -26,20 +21,18 @@ public final class pt0 {
             return false;
         }
         pt0 pt0Var = (pt0) obj;
-        return yq0.a(this.a, pt0Var.a) && this.b == pt0Var.b && this.c == pt0Var.c && this.d == pt0Var.d && this.e == pt0Var.e;
+        return this.a.equals(pt0Var.a) && zq0.a(this.b, pt0Var.b) && zq0.a(this.c, pt0Var.c);
     }
 
     public final int hashCode() {
-        return Integer.hashCode(this.e) + uj0.d(this.d, uj0.d(this.c, fy1.e(this.a.hashCode() * 31, 31, this.b), 31), 31);
+        int iHashCode = this.a.hashCode() * 31;
+        Double d = this.b;
+        int iHashCode2 = (iHashCode + (d == null ? 0 : d.hashCode())) * 31;
+        Double d2 = this.c;
+        return iHashCode2 + (d2 != null ? d2.hashCode() : 0);
     }
 
     public final String toString() {
-        StringBuilder sb = new StringBuilder("Seen(text=");
-        sb.append(this.a);
-        sb.append(", isNumber=");
-        sb.append(this.b);
-        sb.append(", number=");
-        fy1.uu(sb, this.c, ", y=", this.d, ", x=");
-        return uj0.pp(sb, this.e, ")");
+        return "Measure(board=" + this.a + ", topClock=" + this.b + ", bottomClock=" + this.c + ")";
     }
 }

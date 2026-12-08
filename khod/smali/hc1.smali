@@ -1,409 +1,325 @@
-.class public final Lhc1;
+.class public final synthetic Lhc1;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Lsk0;
 
 
 # instance fields
 .field public final synthetic c:B
 
-.field public final synthetic d:Lbd1;
+.field public final synthetic d:Lgd1;
+
+.field public final synthetic e:I
+
+.field public final synthetic f:Lgd1;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lbd1;B)V
+.method public synthetic constructor <init>(Lgd1;ILgd1;B)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lhc1;->c:B
+    iput-byte p4, p0, Lhc1;->c:B
 
     .line 2
     .line 3
-    iput-object p1, p0, Lhc1;->d:Lbd1;
+    iput-object p1, p0, Lhc1;->d:Lgd1;
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p2, p0, Lhc1;->e:I
 
     .line 6
     .line 7
+    iput-object p3, p0, Lhc1;->f:Lgd1;
+
     .line 8
+    .line 9
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 10
+    .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 7
+.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 9
 
     .line 1
     iget-byte v0, p0, Lhc1;->c:B
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object p0, p0, Lhc1;->d:Lbd1;
-
-    .line 7
-    .line 8
-    iget-object v0, p0, Lbd1;->ll:Landroid/widget/LinearLayout;
-
-    .line 9
-    .line 10
     const/4 v1, 0x0
 
+    .line 4
+    packed-switch v0, :pswitch_data_0
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object v0, p0, Lhc1;->d:Lgd1;
+
+    .line 8
+    .line 9
+    iget v2, p0, Lhc1;->e:I
+
+    .line 10
     .line 11
-    if-eqz v0, :cond_1
+    iget-object p0, p0, Lhc1;->f:Lgd1;
 
     .line 12
     .line 13
-    const/4 v2, 0x0
+    move-object v8, p1
 
     .line 14
-    invoke-virtual {v0, v2}, Landroid/view/View;->setVisibility(I)V
+    check-cast v8, Ljava/lang/String;
 
     .line 15
     .line 16
-    .line 17
-    iget-object p0, p0, Lbd1;->mm:Landroid/widget/LinearLayout;
+    invoke-virtual {v8}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 17
     .line 18
     .line 19
-    if-eqz p0, :cond_0
+    iget p1, p0, Lgd1;->j1:I
 
     .line 20
     .line 21
-    invoke-virtual {p0, v2}, Landroid/view/View;->setVisibility(I)V
+    if-ne v2, p1, :cond_2
 
     .line 22
     .line 23
-    .line 24
-    return-void
+    iget-boolean p0, p0, Lgd1;->j3:Z
 
+    .line 24
     .line 25
-    :cond_0
-    const-string p0, "boardBlock"
+    if-eqz p0, :cond_2
 
     .line 26
     .line 27
-    invoke-static {p0}, Lyq0;->d2(Ljava/lang/String;)V
+    invoke-virtual {v0}, Lgd1;->b3()Ljw0;
 
     .line 28
     .line 29
     .line 30
-    throw v1
+    move-result-object v3
 
     .line 31
-    :cond_1
-    const-string p0, "content"
+    const/4 v5, 0x1
 
     .line 32
-    .line 33
-    invoke-static {p0}, Lyq0;->d2(Ljava/lang/String;)V
+    const-wide/16 v6, 0x258
 
+    .line 33
     .line 34
+    const/16 v4, 0xc
+
     .line 35
     .line 36
-    throw v1
+    invoke-virtual/range {v3 .. v8}, Ljw0;->ii(IIJLjava/lang/String;)Ljava/util/List;
 
     .line 37
-    :pswitch_0
-    iget-object v0, p0, Lhc1;->d:Lbd1;
-
     .line 38
     .line 39
-    iget-boolean v0, v0, Lbd1;->j3:Z
+    move-result-object p0
 
     .line 40
+    if-eqz p0, :cond_2
+
     .line 41
-    if-eqz v0, :cond_3
-
     .line 42
-    .line 43
-    iget-object v0, p0, Lhc1;->d:Lbd1;
+    invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
+    .line 43
     .line 44
     .line 45
-    iget-object v1, v0, Lbd1;->qq:Lkw0;
+    move-result-object p0
 
     .line 46
-    .line 47
-    if-eqz v1, :cond_2
+    :cond_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
 
+    .line 47
     .line 48
     .line 49
-    invoke-virtual {v0}, Lbd1;->ww()Z
+    move-result p1
 
     .line 50
+    if-eqz p1, :cond_1
+
     .line 51
     .line 52
-    iget-object v0, p0, Lhc1;->d:Lbd1;
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     .line 53
     .line 54
-    invoke-virtual {v0}, Lbd1;->G()V
-
     .line 55
+    move-result-object p1
+
     .line 56
+    move-object v0, p1
+
     .line 57
-    iget-object v0, p0, Lhc1;->d:Lbd1;
+    check-cast v0, Lhc0;
 
     .line 58
     .line 59
-    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+    iget-object v0, v0, Lhc0;->c:Ljava/lang/String;
 
     .line 60
     .line 61
-    .line 62
-    move-result-wide v1
+    if-eqz v0, :cond_0
 
+    .line 62
     .line 63
-    iget-object v3, v0, Lbd1;->in:Lhw0;
+    move-object v1, p1
 
     .line 64
-    .line 65
-    if-eqz v3, :cond_2
+    :cond_1
+    check-cast v1, Lhc0;
 
+    .line 65
     .line 66
+    :cond_2
+    return-object v1
+
     .line 67
-    iget-wide v3, v0, Lbd1;->of:J
+    :pswitch_0
+    iget-object v0, p0, Lhc1;->d:Lgd1;
 
     .line 68
     .line 69
-    sub-long v3, v1, v3
+    iget v2, p0, Lhc1;->e:I
 
     .line 70
     .line 71
-    const-wide/16 v5, 0x1388
+    iget-object p0, p0, Lhc1;->f:Lgd1;
 
     .line 72
     .line 73
-    cmp-long v3, v3, v5
+    move-object v8, p1
 
     .line 74
+    check-cast v8, Ljava/lang/String;
+
     .line 75
-    if-ltz v3, :cond_2
-
     .line 76
-    .line 77
-    iput-wide v1, v0, Lbd1;->of:J
+    invoke-virtual {v8}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 77
     .line 78
     .line 79
-    iget-boolean v1, v0, Lbd1;->go:Z
+    iget p1, p0, Lgd1;->j1:I
 
     .line 80
     .line 81
-    if-nez v1, :cond_2
+    if-ne v2, p1, :cond_5
 
     .line 82
     .line 83
-    iget-object v1, v0, Lbd1;->at:Ljava/util/List;
+    iget-boolean p0, p0, Lgd1;->j3:Z
 
     .line 84
     .line 85
-    if-nez v1, :cond_2
+    if-eqz p0, :cond_5
 
     .line 86
     .line 87
-    iget-object v1, v0, Lbd1;->no:Lvl0;
+    invoke-virtual {v0}, Lgd1;->b3()Ljw0;
 
     .line 88
     .line 89
-    if-nez v1, :cond_2
-
     .line 90
+    move-result-object v3
+
     .line 91
-    invoke-virtual {v0}, Lbd1;->uu()Lmw0;
+    const/4 v5, 0x1
 
     .line 92
+    const-wide/16 v6, 0x258
+
     .line 93
     .line 94
-    move-result-object v1
+    const/16 v4, 0xc
 
     .line 95
-    if-nez v1, :cond_2
-
     .line 96
-    .line 97
-    invoke-virtual {v0}, Lbd1;->z()V
+    invoke-virtual/range {v3 .. v8}, Ljw0;->ii(IIJLjava/lang/String;)Ljava/util/List;
 
+    .line 97
     .line 98
     .line 99
+    move-result-object p0
+
     .line 100
-    :cond_2
-    iget-object v0, p0, Lhc1;->d:Lbd1;
+    if-eqz p0, :cond_5
 
     .line 101
     .line 102
-    iget-object v0, v0, Lbd1;->i:Landroid/os/Handler;
+    invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     .line 103
     .line 104
-    const-wide/16 v1, 0xfa
-
     .line 105
+    move-result-object p0
+
     .line 106
-    invoke-virtual {v0, p0, v1, v2}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
+    :cond_3
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
 
     .line 107
     .line 108
     .line 109
-    :cond_3
-    return-void
+    move-result p1
 
     .line 110
-    :pswitch_1
-    iget-object v0, p0, Lhc1;->d:Lbd1;
+    if-eqz p1, :cond_4
 
     .line 111
     .line 112
-    iget-boolean v1, v0, Lbd1;->F:Z
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     .line 113
     .line 114
-    if-eqz v1, :cond_4
-
     .line 115
+    move-result-object p1
+
     .line 116
-    invoke-virtual {v0}, Lbd1;->i()V
+    move-object v0, p1
 
     .line 117
+    check-cast v0, Lhc0;
+
     .line 118
     .line 119
-    iget-object v0, v0, Lbd1;->i:Landroid/os/Handler;
+    iget-object v0, v0, Lhc0;->c:Ljava/lang/String;
 
     .line 120
     .line 121
-    const-wide/16 v1, 0x1f4
+    if-eqz v0, :cond_3
 
     .line 122
     .line 123
-    invoke-virtual {v0, p0, v1, v2}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
+    move-object v1, p1
 
     .line 124
+    :cond_4
+    check-cast v1, Lhc0;
+
     .line 125
     .line 126
-    :cond_4
-    return-void
+    :cond_5
+    return-object v1
 
     .line 127
-    :pswitch_2
-    iget-object v0, p0, Lhc1;->d:Lbd1;
-
-    .line 128
-    .line 129
-    iget-object v1, v0, Lbd1;->no:Lvl0;
-
-    .line 130
-    .line 131
-    if-eqz v1, :cond_5
-
-    .line 132
-    .line 133
-    iget-boolean v0, v0, Lbd1;->j3:Z
-
-    .line 134
-    .line 135
-    if-eqz v0, :cond_5
-
-    .line 136
-    .line 137
-    iget-object v0, p0, Lhc1;->d:Lbd1;
-
-    .line 138
-    .line 139
-    invoke-virtual {v0}, Lbd1;->f1()Lzh;
-
-    .line 140
-    .line 141
-    .line 142
-    move-result-object v0
-
-    .line 143
-    sget-object v2, Lzh;->g:Lzh;
-
-    .line 144
-    .line 145
-    if-ne v0, v2, :cond_5
-
-    .line 146
-    .line 147
-    iget-object v0, p0, Lhc1;->d:Lbd1;
-
-    .line 148
-    .line 149
-    iget v0, v0, Lbd1;->up:I
-
-    .line 150
-    .line 151
-    iget-object v1, v1, Lvl0;->e:Ljava/util/List;
-
-    .line 152
-    .line 153
-    invoke-interface {v1}, Ljava/util/List;->size()I
-
-    .line 154
-    .line 155
-    .line 156
-    move-result v1
-
-    .line 157
-    if-ge v0, v1, :cond_5
-
-    .line 158
-    .line 159
-    iget-object v0, p0, Lhc1;->d:Lbd1;
-
-    .line 160
-    .line 161
-    iget v1, v0, Lbd1;->up:I
-
-    .line 162
-    .line 163
-    add-int/lit8 v1, v1, 0x1
-
-    .line 164
-    .line 165
-    invoke-virtual {v0, v1}, Lbd1;->w(I)V
-
-    .line 166
-    .line 167
-    .line 168
-    iget-object v0, p0, Lhc1;->d:Lbd1;
-
-    .line 169
-    .line 170
-    iget-object v0, v0, Lbd1;->i:Landroid/os/Handler;
-
-    .line 171
-    .line 172
-    const-wide/16 v1, 0x28a
-
-    .line 173
-    .line 174
-    invoke-virtual {v0, p0, v1, v2}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
-
-    .line 175
-    .line 176
-    .line 177
-    :cond_5
-    return-void
-
-    .line 178
-    nop
-
-    .line 179
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

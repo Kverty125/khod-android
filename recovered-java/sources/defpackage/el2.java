@@ -1,34 +1,31 @@
 package defpackage;
 
-import java.util.Objects;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class el2 extends cl2 {
-    public final /* synthetic */ z42 d;
-    public final /* synthetic */ ok2 e;
-    public final /* synthetic */ vj2 f;
+public final class el2 {
+    public final jl2 a;
+    public final nl2 b;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public el2(vj2 vj2Var, z42 z42Var, z42 z42Var2, ok2 ok2Var) {
-        super(z42Var);
-        this.d = z42Var2;
-        this.e = ok2Var;
-        Objects.requireNonNull(vj2Var);
-        this.f = vj2Var;
+    public el2(jl2 jl2Var, nl2 nl2Var) {
+        this.a = jl2Var;
+        this.b = nl2Var;
     }
 
-    @Override // defpackage.cl2
-    public final void b() {
-        vj2 vj2Var = this.f;
-        synchronized (vj2Var.f) {
-            z42 z42Var = this.d;
-            vj2Var.e.add(z42Var);
-            z42Var.a.a(new h11((Object) vj2Var, (Object) z42Var, (byte) 11));
-            if (vj2Var.ll.getAndIncrement() > 0) {
-                vj2Var.b.b("Already connected to the service.", new Object[0]);
-            }
-            vj2.b(vj2Var, this.e);
-        }
+    public final vu2 a(tl2 tl2Var) {
+        jl2 jl2Var = this.a;
+        jl2Var.a.b("warmUpIntegrityToken(%s)", 70170708425L);
+        p52 p52Var = new p52();
+        fl2 fl2Var = new fl2(jl2Var, p52Var, p52Var);
+        pk2 pk2Var = jl2Var.e;
+        pk2Var.getClass();
+        pk2Var.a().post(new yl2(pk2Var, p52Var, p52Var, fl2Var));
+        d71 d71Var = new d71(this, tl2Var);
+        hr1 hr1Var = q52.a;
+        vu2 vu2Var = new vu2();
+        xr2 xr2Var = new xr2(hr1Var, d71Var, vu2Var);
+        vu2 vu2Var2 = p52Var.a;
+        vu2Var2.b.f(xr2Var);
+        vu2Var2.h();
+        return vu2Var;
     }
 }

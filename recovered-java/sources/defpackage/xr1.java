@@ -1,22 +1,62 @@
 package defpackage;
 
-import android.os.Parcel;
-import android.os.Parcelable;
+import java.util.ListIterator;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class xr1 implements Parcelable {
-    public static final Parcelable.Creator<xr1> CREATOR = new n0((byte) 18);
+public final class xr1 implements ListIterator, es0 {
+    public final ListIterator c;
+    public final /* synthetic */ yr1 d;
 
-    @Override // android.os.Parcelable
-    public final int describeContents() {
-        return 0;
+    public xr1(yr1 yr1Var, int i) {
+        this.d = yr1Var;
+        this.c = yr1Var.c.listIterator(uy.u(i, yr1Var));
     }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        gm2 gm2Var = (gm2) this;
-        parcel.writeParcelable(gm2Var.c, 0);
-        parcel.writeInt(gm2Var.d ? 1 : 0);
+    @Override // java.util.ListIterator
+    public final void add(Object obj) {
+        ListIterator listIterator = this.c;
+        listIterator.add(obj);
+        listIterator.previous();
+    }
+
+    @Override // java.util.ListIterator, java.util.Iterator
+    public final boolean hasNext() {
+        return this.c.hasPrevious();
+    }
+
+    @Override // java.util.ListIterator
+    public final boolean hasPrevious() {
+        return this.c.hasNext();
+    }
+
+    @Override // java.util.ListIterator, java.util.Iterator
+    public final Object next() {
+        return this.c.previous();
+    }
+
+    @Override // java.util.ListIterator
+    public final int nextIndex() {
+        return (this.d.size() - 1) - this.c.previousIndex();
+    }
+
+    @Override // java.util.ListIterator
+    public final Object previous() {
+        return this.c.next();
+    }
+
+    @Override // java.util.ListIterator
+    public final int previousIndex() {
+        return (this.d.size() - 1) - this.c.nextIndex();
+    }
+
+    @Override // java.util.ListIterator, java.util.Iterator
+    public final void remove() {
+        this.c.remove();
+    }
+
+    @Override // java.util.ListIterator
+    public final void set(Object obj) {
+        this.c.set(obj);
     }
 }

@@ -6,67 +6,67 @@ import android.content.res.Resources;
 import android.content.res.TypedArray;
 import android.util.AttributeSet;
 import com.google.android.material.button.MaterialButton;
-import defpackage.bb2;
-import defpackage.co1;
-import defpackage.f21;
-import defpackage.h7;
-import defpackage.ho1;
-import defpackage.i21;
-import defpackage.m4;
+import defpackage.a6;
+import defpackage.a7;
+import defpackage.i7;
+import defpackage.io1;
+import defpackage.j21;
+import defpackage.m21;
 import defpackage.n4;
-import defpackage.o11;
-import defpackage.p21;
-import defpackage.p4;
-import defpackage.z5;
-import defpackage.z6;
+import defpackage.no1;
+import defpackage.o4;
+import defpackage.q4;
+import defpackage.s11;
+import defpackage.sb2;
+import defpackage.t21;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public class MaterialComponentsViewInflater extends h7 {
-    @Override // defpackage.h7
-    public final m4 a(Context context, AttributeSet attributeSet) {
-        return new o11(context, attributeSet);
+public class MaterialComponentsViewInflater extends i7 {
+    @Override // defpackage.i7
+    public final n4 a(Context context, AttributeSet attributeSet) {
+        return new s11(context, attributeSet);
     }
 
-    @Override // defpackage.h7
-    public final n4 b(Context context, AttributeSet attributeSet) {
+    @Override // defpackage.i7
+    public final o4 b(Context context, AttributeSet attributeSet) {
         return new MaterialButton(context, attributeSet);
     }
 
-    @Override // defpackage.h7
-    public final p4 c(Context context, AttributeSet attributeSet) {
-        return new f21(context, attributeSet);
+    @Override // defpackage.i7
+    public final q4 c(Context context, AttributeSet attributeSet) {
+        return new j21(context, attributeSet);
     }
 
-    @Override // defpackage.h7
-    public final z5 d(Context context, AttributeSet attributeSet) {
-        return new i21(context, attributeSet);
+    @Override // defpackage.i7
+    public final a6 d(Context context, AttributeSet attributeSet) {
+        return new m21(context, attributeSet);
     }
 
-    @Override // defpackage.h7
-    public final z6 e(Context context, AttributeSet attributeSet) {
-        p21 p21Var = new p21(ho1.c3(context, attributeSet, R.attr.textViewStyle, 0), attributeSet, R.attr.textViewStyle);
-        Context context2 = p21Var.getContext();
-        if (bb2.b0(context2.getTheme(), com.aero.khod.R.attr.textAppearanceLineHeightEnabled, true)) {
+    @Override // defpackage.i7
+    public final a7 e(Context context, AttributeSet attributeSet) {
+        t21 t21Var = new t21(no1.c3(context, attributeSet, R.attr.textViewStyle, 0), attributeSet, R.attr.textViewStyle);
+        Context context2 = t21Var.getContext();
+        if (sb2.b0(context2.getTheme(), com.aero.khod.R.attr.textAppearanceLineHeightEnabled, true)) {
             Resources.Theme theme = context2.getTheme();
-            int[] iArr = co1.pp;
+            int[] iArr = io1.pp;
             TypedArray typedArrayObtainStyledAttributes = theme.obtainStyledAttributes(attributeSet, iArr, R.attr.textViewStyle, 0);
-            int iG = p21.g(context2, typedArrayObtainStyledAttributes, 1, 2);
+            int iG = t21.g(context2, typedArrayObtainStyledAttributes, 1, 2);
             typedArrayObtainStyledAttributes.recycle();
             if (iG == -1) {
                 TypedArray typedArrayObtainStyledAttributes2 = theme.obtainStyledAttributes(attributeSet, iArr, R.attr.textViewStyle, 0);
                 int resourceId = typedArrayObtainStyledAttributes2.getResourceId(0, -1);
                 typedArrayObtainStyledAttributes2.recycle();
                 if (resourceId != -1) {
-                    TypedArray typedArrayObtainStyledAttributes3 = theme.obtainStyledAttributes(resourceId, co1.oo);
-                    int iG2 = p21.g(p21Var.getContext(), typedArrayObtainStyledAttributes3, 2, 4);
+                    TypedArray typedArrayObtainStyledAttributes3 = theme.obtainStyledAttributes(resourceId, io1.oo);
+                    int iG2 = t21.g(t21Var.getContext(), typedArrayObtainStyledAttributes3, 2, 4);
                     typedArrayObtainStyledAttributes3.recycle();
                     if (iG2 >= 0) {
-                        p21Var.setLineHeight(iG2);
+                        t21Var.setLineHeight(iG2);
                     }
                 }
             }
         }
-        return p21Var;
+        return t21Var;
     }
 }

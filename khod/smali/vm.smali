@@ -1,74 +1,32 @@
 .class public final Lvm;
-.super Lt10;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Ljava/io/Serializable;
 
 
-# instance fields
-.field public f:Ldm1;
-
-.field public synthetic g:Ljava/lang/Object;
-
-.field public final synthetic h:Lwm;
-
-.field public ii:I
+# static fields
+.field public static final c:Lvm;
 
 
 # direct methods
-.method public constructor <init>(Lwm;Lt10;)V
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Lvm;->h:Lwm;
-
-    .line 2
-    .line 3
-    invoke-direct {p0, p2}, Lt10;-><init>(Ls10;)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-
-# virtual methods
-.method public final kk(Ljava/lang/Object;)Ljava/lang/Object;
+.method static constructor <clinit>()V
     .locals 1
 
     .line 1
-    iput-object p1, p0, Lvm;->g:Ljava/lang/Object;
+    new-instance v0, Lvm;
 
     .line 2
     .line 3
-    iget p1, p0, Lvm;->ii:I
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    const/high16 v0, -0x80000000
-
     .line 6
+    sput-object v0, Lvm;->c:Lvm;
+
     .line 7
-    or-int/2addr p1, v0
-
     .line 8
-    iput p1, p0, Lvm;->ii:I
-
-    .line 9
-    .line 10
-    iget-object p1, p0, Lvm;->h:Lwm;
-
-    .line 11
-    .line 12
-    const/4 v0, 0x0
-
-    .line 13
-    invoke-virtual {p1, v0, p0}, Lwm;->b(Ldm1;Lt10;)Ljava/lang/Object;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object p0
-
-    .line 17
-    return-object p0
+    return-void
 .end method

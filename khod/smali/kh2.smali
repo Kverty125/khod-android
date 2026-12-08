@@ -1,20 +1,208 @@
-.class public abstract Lkh2;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public Lkh2;
+.super Lih2;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # direct methods
-.method public static a(Landroid/content/Context;)Z
+.method public constructor <init>(Lrh2;Landroid/view/WindowInsets;)V
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Landroid/content/Context;->isDeviceProtectedStorage()Z
+    invoke-direct {p0, p1, p2}, Lih2;-><init>(Lrh2;Landroid/view/WindowInsets;)V
 
     .line 2
     .line 3
     .line 4
-    move-result p0
+    return-void
+.end method
+
+
+# virtual methods
+.method public a()Lrh2;
+    .locals 1
+
+    .line 1
+    iget-object p0, p0, Lhh2;->c:Landroid/view/WindowInsets;
+
+    .line 2
+    .line 3
+    invoke-static {p0}, Ljh2;->b(Landroid/view/WindowInsets;)Landroid/view/WindowInsets;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    const/4 v0, 0x0
+
+    .line 8
+    invoke-static {p0, v0}, Lrh2;->g(Landroid/view/WindowInsets;Landroid/view/View;)Lrh2;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object p0
+
+    .line 12
+    return-object p0
+.end method
+
+.method public e()La70;
+    .locals 1
+
+    .line 1
+    iget-object p0, p0, Lhh2;->c:Landroid/view/WindowInsets;
+
+    .line 2
+    .line 3
+    invoke-static {p0}, Ljh2;->a(Landroid/view/WindowInsets;)Landroid/view/DisplayCutout;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    if-nez p0, :cond_0
+
+    .line 8
+    .line 9
+    const/4 p0, 0x0
+
+    .line 10
+    return-object p0
+
+    .line 11
+    :cond_0
+    new-instance v0, La70;
+
+    .line 12
+    .line 13
+    invoke-direct {v0, p0}, La70;-><init>(Landroid/view/DisplayCutout;)V
+
+    .line 14
+    .line 15
+    .line 16
+    return-object v0
+.end method
+
+.method public equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    if-ne p0, p1, :cond_0
+
+    .line 3
+    .line 4
+    return v0
 
     .line 5
+    :cond_0
+    instance-of v1, p1, Lkh2;
+
+    .line 6
+    .line 7
+    const/4 v2, 0x0
+
+    .line 8
+    if-nez v1, :cond_1
+
+    .line 9
+    .line 10
+    return v2
+
+    .line 11
+    :cond_1
+    check-cast p1, Lkh2;
+
+    .line 12
+    .line 13
+    iget-object v1, p0, Lhh2;->c:Landroid/view/WindowInsets;
+
+    .line 14
+    .line 15
+    iget-object v3, p1, Lhh2;->c:Landroid/view/WindowInsets;
+
+    .line 16
+    .line 17
+    invoke-static {v1, v3}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v1
+
+    .line 21
+    if-eqz v1, :cond_2
+
+    .line 22
+    .line 23
+    iget-object v1, p0, Lhh2;->g:Lmq0;
+
+    .line 24
+    .line 25
+    iget-object v3, p1, Lhh2;->g:Lmq0;
+
+    .line 26
+    .line 27
+    invoke-static {v1, v3}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 28
+    .line 29
+    .line 30
+    move-result v1
+
+    .line 31
+    if-eqz v1, :cond_2
+
+    .line 32
+    .line 33
+    iget p0, p0, Lhh2;->h:I
+
+    .line 34
+    .line 35
+    iget p1, p1, Lhh2;->h:I
+
+    .line 36
+    .line 37
+    invoke-static {p0, p1}, Lhh2;->zz(II)Z
+
+    .line 38
+    .line 39
+    .line 40
+    move-result p0
+
+    .line 41
+    if-eqz p0, :cond_2
+
+    .line 42
+    .line 43
+    return v0
+
+    .line 44
+    :cond_2
+    return v2
+.end method
+
+.method public hashCode()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lhh2;->c:Landroid/view/WindowInsets;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Landroid/view/WindowInsets;->hashCode()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
     return p0
 .end method

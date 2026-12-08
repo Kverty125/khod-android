@@ -1,15 +1,19 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import android.widget.LinearLayout;
+import android.widget.TextView;
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class mw1 {
-    public final int a;
-    public final int b;
-    public final boolean c;
+    public final TextView a;
+    public final LinearLayout b;
+    public final List c;
 
-    public mw1(int i, int i2, boolean z) {
-        this.a = i;
-        this.b = i2;
-        this.c = z;
+    public mw1(TextView textView, LinearLayout linearLayout, List list) {
+        this.a = textView;
+        this.b = linearLayout;
+        this.c = list;
     }
 }

@@ -1,12 +1,11 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class pn1 extends dl0 implements rk0 {
-    public static final pn1 jj = new pn1(1, xq0.class, "white", "read$white(I)Z", 0);
+public final class pn1 extends yq0 {
+    public final String mm;
 
-    @Override // defpackage.rk0
-    public final Object h(Object obj) {
-        return Boolean.valueOf(pq0.d2(((Number) obj).intValue(), 0));
+    public pn1(String str) {
+        this.mm = str;
     }
 }

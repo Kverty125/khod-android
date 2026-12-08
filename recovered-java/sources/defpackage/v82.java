@@ -1,27 +1,39 @@
 package defpackage;
 
-import android.view.View;
-import android.window.OnBackInvokedCallback;
-import android.window.OnBackInvokedDispatcher;
-import java.util.Objects;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class v82 {
-    public static OnBackInvokedDispatcher a(View view) {
-        return view.findOnBackInvokedDispatcher();
+public final class v82 {
+    public final boolean a;
+    public final boolean b;
+    public final boolean c;
+
+    public v82(boolean z, boolean z2, boolean z3) {
+        this.a = z;
+        this.b = z2;
+        this.c = z3;
     }
 
-    public static OnBackInvokedCallback b(Runnable runnable) {
-        Objects.requireNonNull(runnable);
-        return new e5(runnable, (byte) 4);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof v82)) {
+            return false;
+        }
+        v82 v82Var = (v82) obj;
+        return this.a == v82Var.a && this.b == v82Var.b && this.c == v82Var.c;
     }
 
-    public static void c(Object obj, Object obj2) {
-        ((OnBackInvokedDispatcher) obj).registerOnBackInvokedCallback(1000000, (OnBackInvokedCallback) obj2);
+    public final int hashCode() {
+        return Boolean.hashCode(this.c) + ty1.e(Boolean.hashCode(this.a) * 31, 31, this.b);
     }
 
-    public static void d(Object obj, Object obj2) {
-        ((OnBackInvokedDispatcher) obj).unregisterOnBackInvokedCallback((OnBackInvokedCallback) obj2);
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("Gate(outlines=");
+        sb.append(this.a);
+        sb.append(", shields=");
+        sb.append(this.b);
+        sb.append(", forks=");
+        return ty1.qq(sb, this.c, ")");
     }
 }

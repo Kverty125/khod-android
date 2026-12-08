@@ -1,21 +1,14 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class dv implements fv {
-    public final Integer a;
-    public final boolean b;
-    public final String c;
+public final class dv {
+    public final boolean a;
+    public final String b;
 
-    public dv(Integer num, boolean z, String str) {
-        this.a = num;
-        this.b = z;
-        this.c = str;
-    }
-
-    @Override // defpackage.fv
-    public final Integer a() {
-        return this.a;
+    public dv(boolean z, String str) {
+        this.a = z;
+        this.b = str;
     }
 
     public final boolean equals(Object obj) {
@@ -26,20 +19,14 @@ public final class dv implements fv {
             return false;
         }
         dv dvVar = (dv) obj;
-        return yq0.a(this.a, dvVar.a) && this.b == dvVar.b && this.c.equals(dvVar.c);
+        return this.a == dvVar.a && this.b.equals(dvVar.b);
     }
 
     public final int hashCode() {
-        Integer num = this.a;
-        return this.c.hashCode() + fy1.e((num == null ? 0 : num.hashCode()) * 31, 31, this.b);
+        return this.b.hashCode() + (Boolean.hashCode(this.a) * 31);
     }
 
     public final String toString() {
-        StringBuilder sb = new StringBuilder("Move(number=");
-        sb.append(this.a);
-        sb.append(", white=");
-        sb.append(this.b);
-        sb.append(", san=");
-        return fy1.pp(sb, this.c, ")");
+        return "Last(white=" + this.a + ", san=" + this.b + ")";
     }
 }

@@ -1,75 +1,55 @@
-.class public final synthetic Lvk;
-.super Ldl0;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Lgk0;
+.class public final Lvk;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# static fields
-.field public static final jj:Lvk;
+# instance fields
+.field public final a:Ljava/util/List;
+
+.field public final b:Lrl;
+
+.field public final c:Ltl;
+
+.field public final d:I
+
+.field public final e:I
+
+.field public final f:Z
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 6
+.method public constructor <init>(Ljava/util/List;Lrl;Ltl;IIZ)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lvk;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const-string v4, "elapsedRealtime()J"
-
     .line 4
-    .line 5
-    const/4 v5, 0x0
+    iput-object p1, p0, Lvk;->a:Ljava/util/List;
 
+    .line 5
     .line 6
-    const/4 v1, 0x0
+    iput-object p2, p0, Lvk;->b:Lrl;
 
     .line 7
-    const-class v2, Landroid/os/SystemClock;
-
     .line 8
+    iput-object p3, p0, Lvk;->c:Ltl;
+
     .line 9
-    const-string v3, "elapsedRealtime"
-
     .line 10
-    .line 11
-    invoke-direct/range {v0 .. v5}, Ldl0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+    iput p4, p0, Lvk;->d:I
 
+    .line 11
     .line 12
+    iput p5, p0, Lvk;->e:I
+
     .line 13
     .line 14
-    sput-object v0, Lvk;->jj:Lvk;
+    iput-boolean p6, p0, Lvk;->f:Z
 
     .line 15
     .line 16
     return-void
-.end method
-
-
-# virtual methods
-.method public final a()Ljava/lang/Object;
-    .locals 2
-
-    .line 1
-    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-wide v0
-
-    .line 5
-    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    return-object p0
 .end method

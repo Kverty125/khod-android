@@ -1,45 +1,32 @@
 package defpackage;
 
-import android.os.LocaleList;
-import java.util.Locale;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class dx0 {
-    public static final dx0 b = new dx0(new ex0(new LocaleList(new Locale[0])));
-    public final ex0 a;
+public final class dx0 implements sk0 {
+    public final /* synthetic */ ex0 c;
 
     public dx0(ex0 ex0Var) {
-        this.a = ex0Var;
+        this.c = ex0Var;
     }
 
-    public static dx0 a(String str) {
-        if (str == null || str.isEmpty()) {
-            return b;
+    @Override // defpackage.sk0
+    public final Object h(Object obj) {
+        String str = (String) obj;
+        str.getClass();
+        List list = qj.a;
+        mj mjVarF = qj.f();
+        if (str.equals(mjVarF.a)) {
+            ex0 ex0Var = this.c;
+            if (qj.h(ex0Var.a, mjVarF)) {
+                ex0Var.j2();
+                Thread thread = new Thread(new z(ex0Var, (byte) 25));
+                thread.setName("stockfish-warm");
+                thread.setDaemon(true);
+                thread.start();
+            }
         }
-        String[] strArrSplit = str.split(",", -1);
-        int length = strArrSplit.length;
-        Locale[] localeArr = new Locale[length];
-        for (int i = 0; i < length; i++) {
-            String str2 = strArrSplit[i];
-            int i2 = cx0.a;
-            localeArr[i] = Locale.forLanguageTag(str2);
-        }
-        return new dx0(new ex0(new LocaleList(localeArr)));
-    }
-
-    public final boolean equals(Object obj) {
-        if (obj instanceof dx0) {
-            return this.a.equals(((dx0) obj).a);
-        }
-        return false;
-    }
-
-    public final int hashCode() {
-        return this.a.a.hashCode();
-    }
-
-    public final String toString() {
-        return this.a.a.toString();
+        return qc2.a;
     }
 }

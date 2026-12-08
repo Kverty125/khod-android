@@ -1,37 +1,35 @@
 package defpackage;
 
-import android.graphics.Matrix;
-import android.graphics.Path;
-import android.graphics.RectF;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class vw1 extends xw1 {
-    public static final RectF h = new RectF();
-    public final float b;
-    public final float c;
-    public final float d;
-    public final float e;
-    public float f;
-    public float g;
+public final class vw1 {
+    public o02 a = new us1();
+    public o02 b = new us1();
+    public o02 c = new us1();
+    public o02 d = new us1();
+    public k20 e = new h(0.0f);
+    public k20 f = new h(0.0f);
+    public k20 g = new h(0.0f);
+    public k20 h = new h(0.0f);
+    public aa0 ii = new aa0();
+    public aa0 jj = new aa0();
+    public aa0 kk = new aa0();
+    public aa0 ll = new aa0();
 
-    public vw1(float f, float f2, float f3, float f4) {
-        this.b = f;
-        this.c = f2;
-        this.d = f3;
-        this.e = f4;
-    }
-
-    @Override // defpackage.xw1
-    public final void a(Matrix matrix, Path path) {
-        Matrix matrix2 = this.a;
-        matrix.invert(matrix2);
-        path.transform(matrix2);
-        float f = this.d;
-        float f2 = this.e;
-        RectF rectF = h;
-        rectF.set(this.b, this.c, f, f2);
-        path.arcTo(rectF, this.f, this.g, false);
-        path.transform(matrix);
+    public final ww1 a() {
+        ww1 ww1Var = new ww1();
+        ww1Var.a = this.a;
+        ww1Var.b = this.b;
+        ww1Var.c = this.c;
+        ww1Var.d = this.d;
+        ww1Var.e = this.e;
+        ww1Var.f = this.f;
+        ww1Var.g = this.g;
+        ww1Var.h = this.h;
+        ww1Var.ii = this.ii;
+        ww1Var.jj = this.jj;
+        ww1Var.kk = this.kk;
+        ww1Var.ll = this.ll;
+        return ww1Var;
     }
 }

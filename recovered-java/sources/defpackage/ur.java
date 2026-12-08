@@ -1,35 +1,31 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ur {
-    public static final tr b = new tr();
-    public final Object a;
+public final class ur extends vr {
+    public final Throwable a;
 
-    public /* synthetic */ ur(Object obj) {
-        this.a = obj;
+    public ur(Throwable th) {
+        this.a = th;
     }
 
     public final boolean equals(Object obj) {
         if (obj instanceof ur) {
-            return yq0.a(this.a, ((ur) obj).a);
+            return zq0.a(this.a, ((ur) obj).a);
         }
         return false;
     }
 
     public final int hashCode() {
-        Object obj = this.a;
-        if (obj == null) {
-            return 0;
+        Throwable th = this.a;
+        if (th != null) {
+            return th.hashCode();
         }
-        return obj.hashCode();
+        return 0;
     }
 
+    @Override // defpackage.vr
     public final String toString() {
-        Object obj = this.a;
-        if (obj instanceof sr) {
-            return ((sr) obj).toString();
-        }
-        return "Value(" + obj + ')';
+        return "Closed(" + this.a + ')';
     }
 }

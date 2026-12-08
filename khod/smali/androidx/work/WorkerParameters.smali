@@ -1,15 +1,15 @@
 .class public final Landroidx/work/WorkerParameters;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
 .field public a:Ljava/util/UUID;
 
-.field public b:Lo40;
+.field public b:Lp40;
 
 .field public c:Ljava/util/concurrent/ExecutorService;
 
-.field public d:La42;
+.field public d:Lq42;
 
-.field public e:Lai2;
+.field public e:Lui2;

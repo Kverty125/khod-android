@@ -1,17 +1,40 @@
-.class public final synthetic Lby0;
+.class public final Lby0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
-# interfaces
-.implements Lrk0;
+
+# static fields
+.field public static final b:Ljava/lang/Object;
+
+.field public static volatile c:Lby0;
 
 
 # instance fields
-.field public final synthetic c:Z
+.field public final a:B
 
 
 # direct methods
-.method public synthetic constructor <init>(Z)V
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lby0;->b:Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public constructor <init>(I)V
     .locals 0
 
     .line 1
@@ -20,64 +43,122 @@
     .line 2
     .line 3
     .line 4
-    iput-boolean p1, p0, Lby0;->c:Z
+    iput-byte p1, p0, Lby0;->a:B
 
     .line 5
     .line 6
     return-void
 .end method
 
-
-# virtual methods
-.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 0
+.method public static c()Lby0;
+    .locals 3
 
     .line 1
-    check-cast p1, Ljava/lang/Integer;
+    sget-object v0, Lby0;->b:Ljava/lang/Object;
 
     .line 2
     .line 3
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+    monitor-enter v0
 
     .line 4
+    :try_start_0
+    sget-object v1, Lby0;->c:Lby0;
+
     .line 5
     .line 6
-    move-result p1
+    if-nez v1, :cond_0
 
     .line 7
-    iget-boolean p0, p0, Lby0;->c:Z
-
     .line 8
-    .line 9
-    if-eqz p0, :cond_0
+    new-instance v1, Lby0;
 
+    .line 9
     .line 10
+    const/4 v2, 0x3
+
     .line 11
-    sget-object p0, Ljy0;->ll:Ljava/util/Set;
+    invoke-direct {v1, v2}, Lby0;-><init>(I)V
 
     .line 12
     .line 13
-    div-int/lit8 p0, p1, 0x8
-
     .line 14
-    .line 15
-    shl-int/lit8 p0, p0, 0x3
+    sput-object v1, Lby0;->c:Lby0;
 
+    .line 15
+    .line 16
+    :cond_0
+    sget-object v1, Lby0;->c:Lby0;
+
+    .line 17
+    .line 18
+    monitor-exit v0
+
+    .line 19
+    return-object v1
+
+    .line 20
+    :goto_0
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 21
+    throw v1
+
+    .line 22
+    :catchall_0
+    move-exception v1
+
+    .line 23
+    goto :goto_0
+.end method
+
+.method public static d(Ljava/lang/String;)Ljava/lang/String;
+    .locals 3
+
+    .line 1
+    invoke-virtual {p0}, Ljava/lang/String;->length()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    .line 6
+    .line 7
+    const/16 v2, 0x17
+
+    .line 8
+    .line 9
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(I)V
+
+    .line 10
+    .line 11
+    .line 12
+    const-string v2, "WM-"
+
+    .line 13
+    .line 14
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 15
     .line 16
     .line 17
-    rem-int/lit8 p1, p1, 0x8
+    const/16 v2, 0x14
 
     .line 18
     .line 19
-    rsub-int/lit8 p1, p1, 0x7
+    if-lt v0, v2, :cond_0
 
     .line 20
     .line 21
-    add-int/2addr p1, p0
+    const/4 v0, 0x0
 
     .line 22
-    :cond_0
-    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-virtual {p0, v0, v2}, Ljava/lang/String;->substring(II)Ljava/lang/String;
 
     .line 23
     .line 24
@@ -85,5 +166,78 @@
     move-result-object p0
 
     .line 26
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 27
+    .line 28
+    .line 29
+    goto :goto_0
+
+    .line 30
+    :cond_0
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 31
+    .line 32
+    .line 33
+    :goto_0
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object p0
+
+    .line 37
     return-object p0
+.end method
+
+
+# virtual methods
+.method public final a(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 1
+
+    .line 1
+    iget-byte p0, p0, Lby0;->a:B
+
+    .line 2
+    .line 3
+    const/4 v0, 0x6
+
+    .line 4
+    if-gt p0, v0, :cond_0
+
+    .line 5
+    .line 6
+    invoke-static {p1, p2}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 7
+    .line 8
+    .line 9
+    :cond_0
+    return-void
+.end method
+
+.method public final b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    .locals 1
+
+    .line 1
+    iget-byte p0, p0, Lby0;->a:B
+
+    .line 2
+    .line 3
+    const/4 v0, 0x6
+
+    .line 4
+    if-gt p0, v0, :cond_0
+
+    .line 5
+    .line 6
+    invoke-static {p1, p2, p3}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    .line 7
+    .line 8
+    .line 9
+    :cond_0
+    return-void
 .end method

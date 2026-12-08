@@ -1,50 +1,53 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
-/* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class pk implements Runnable {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ int d;
-    public final /* synthetic */ wk e;
-    public final /* synthetic */ gk0 f;
+import com.chess.assistant.play.StudyTreeActivity;
+import java.util.ArrayList;
+import java.util.List;
 
-    public /* synthetic */ pk(int i, wk wkVar, gk0 gk0Var, byte b) {
-        this.c = b;
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
+/* JADX INFO: loaded from: classes.dex */
+public final /* synthetic */ class pk implements sk0 {
+    public final /* synthetic */ byte c = 1;
+    public final /* synthetic */ int d;
+    public final /* synthetic */ Object e;
+    public final /* synthetic */ Object f;
+
+    public /* synthetic */ pk(int i, ArrayList arrayList, List list) {
         this.d = i;
-        this.e = wkVar;
-        this.f = gk0Var;
+        this.e = arrayList;
+        this.f = list;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        switch (this.c) {
+    @Override // defpackage.sk0
+    public final Object h(Object obj) {
+        byte b = this.c;
+        Object obj2 = this.f;
+        Object obj3 = this.e;
+        int i = this.d;
+        switch (b) {
             case 0:
-                int i = this.d;
-                wk wkVar = this.e;
-                gk0 gk0Var = this.f;
-                if (i == wkVar.c0 && !wkVar.rr) {
-                    try {
-                        gk0Var.a();
-                    } catch (Throwable th) {
-                        wkVar.nn(th);
-                        return;
-                    }
-                    break;
-                }
-                break;
+                uk ukVar = (uk) obj2;
+                char cCharValue = ((Character) obj).charValue();
+                ukVar.ii = false;
+                ukVar.jj = true;
+                ((yk) obj3).pp(ukVar, new xj(cCharValue, i));
+                return qc2.a;
             default:
-                int i2 = this.d;
-                wk wkVar2 = this.e;
-                gk0 gk0Var2 = this.f;
-                if (i2 == wkVar2.c0 && !wkVar2.rr) {
-                    try {
-                        gk0Var2.a();
-                    } catch (Throwable th2) {
-                        wkVar2.nn(th2);
-                    }
-                    break;
+                ArrayList arrayListR = (ArrayList) obj3;
+                List list = (List) obj2;
+                bb2 bb2Var = (bb2) obj;
+                int i2 = StudyTreeActivity.d2;
+                bb2Var.getClass();
+                if (i != 0) {
+                    arrayListR = uy.r(s40.b3(((dh1) list.get(i - 1)).c), arrayListR);
                 }
-                break;
+                return bb2.a(bb2Var, null, arrayListR, null, null, 29);
         }
+    }
+
+    public /* synthetic */ pk(yk ykVar, uk ukVar, int i) {
+        this.e = ykVar;
+        this.f = ukVar;
+        this.d = i;
     }
 }

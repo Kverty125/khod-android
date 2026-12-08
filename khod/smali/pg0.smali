@@ -1,269 +1,167 @@
-.class public final Lpg0;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final enum Lpg0;
+.super Ljava/lang/Enum;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# instance fields
-.field public final a:Ljava/lang/String;
+# static fields
+.field public static final enum c:Lpg0;
 
-.field public final b:Ljava/util/HashMap;
+.field public static final enum d:Lpg0;
+
+.field public static final enum e:Lpg0;
+
+.field public static final enum f:Lpg0;
+
+.field public static final synthetic g:[Lpg0;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;)V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lpg0;
 
     .line 2
     .line 3
-    .line 4
-    new-instance v0, Ljava/util/HashMap;
+    const-string v1, "CORRUPT"
 
+    .line 4
     .line 5
+    const/4 v2, 0x0
+
     .line 6
-    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 7
     .line 8
     .line 9
-    iput-object v0, p0, Lpg0;->b:Ljava/util/HashMap;
+    sput-object v0, Lpg0;->c:Lpg0;
 
     .line 10
     .line 11
-    iput-object p1, p0, Lpg0;->a:Ljava/lang/String;
+    new-instance v1, Lpg0;
 
     .line 12
     .line 13
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a(Landroid/net/Uri;)Ljava/io/File;
-    .locals 5
-
-    .line 1
-    invoke-virtual {p1}, Landroid/net/Uri;->getEncodedPath()Ljava/lang/String;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    const/16 v1, 0x2f
-
-    .line 6
-    .line 7
-    const/4 v2, 0x1
-
-    .line 8
-    invoke-virtual {v0, v1, v2}, Ljava/lang/String;->indexOf(II)I
-
-    .line 9
-    .line 10
-    .line 11
-    move-result v1
-
-    .line 12
-    const/4 v3, -0x1
-
-    .line 13
-    const/4 v4, 0x0
+    const-string v2, "FUTURE_VERSION"
 
     .line 14
-    if-eq v1, v3, :cond_2
-
     .line 15
+    const/4 v3, 0x1
+
     .line 16
-    invoke-virtual {v0, v2, v1}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 17
     .line 18
     .line 19
-    move-result-object v3
+    sput-object v1, Lpg0;->d:Lpg0;
 
     .line 20
-    invoke-static {v3}, Landroid/net/Uri;->decode(Ljava/lang/String;)Ljava/lang/String;
-
     .line 21
+    new-instance v2, Lpg0;
+
     .line 22
     .line 23
-    move-result-object v3
+    const-string v3, "WRONG_TYPE"
 
     .line 24
-    add-int/2addr v1, v2
-
     .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+    const/4 v4, 0x2
 
     .line 26
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 27
     .line 28
-    move-result-object v0
-
     .line 29
-    invoke-static {v0}, Landroid/net/Uri;->decode(Ljava/lang/String;)Ljava/lang/String;
+    sput-object v2, Lpg0;->e:Lpg0;
 
     .line 30
     .line 31
-    .line 32
-    move-result-object v0
+    new-instance v3, Lpg0;
 
+    .line 32
     .line 33
-    iget-object p0, p0, Lpg0;->b:Ljava/util/HashMap;
+    const-string v4, "TOO_LARGE"
 
     .line 34
     .line 35
-    invoke-virtual {p0, v3}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    const/4 v5, 0x3
 
     .line 36
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 37
     .line 38
-    move-result-object p0
-
     .line 39
-    check-cast p0, Ljava/io/File;
+    sput-object v3, Lpg0;->f:Lpg0;
 
     .line 40
     .line 41
-    if-eqz p0, :cond_1
+    filled-new-array {v0, v1, v2, v3}, [Lpg0;
 
     .line 42
     .line 43
-    new-instance p1, Ljava/io/File;
-
     .line 44
+    move-result-object v0
+
     .line 45
-    invoke-direct {p1, p0, v0}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
+    sput-object v0, Lpg0;->g:[Lpg0;
 
     .line 46
     .line 47
-    .line 48
-    :try_start_0
-    invoke-virtual {p1}, Ljava/io/File;->getCanonicalFile()Ljava/io/File;
+    invoke-static {v0}, Ls40;->qq([Ljava/lang/Enum;)Lid0;
 
+    .line 48
     .line 49
     .line 50
-    .line 51
-    move-result-object p1
-    :try_end_0
-    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+    return-void
+.end method
 
-    .line 52
-    invoke-virtual {p1}, Ljava/io/File;->getPath()Ljava/lang/String;
+.method public static valueOf(Ljava/lang/String;)Lpg0;
+    .locals 1
 
-    .line 53
-    .line 54
-    .line 55
+    .line 1
+    const-class v0, Lpg0;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Lpg0;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[Lpg0;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lpg0;->g:[Lpg0;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
     move-result-object v0
 
-    .line 56
-    invoke-virtual {p0}, Ljava/io/File;->getPath()Ljava/lang/String;
+    .line 7
+    check-cast v0, [Lpg0;
 
-    .line 57
-    .line 58
-    .line 59
-    move-result-object p0
-
-    .line 60
-    invoke-static {v0}, Landroidx/core/content/FileProvider;->e(Ljava/lang/String;)Ljava/lang/String;
-
-    .line 61
-    .line 62
-    .line 63
-    move-result-object v0
-
-    .line 64
-    invoke-static {p0}, Landroidx/core/content/FileProvider;->e(Ljava/lang/String;)Ljava/lang/String;
-
-    .line 65
-    .line 66
-    .line 67
-    move-result-object p0
-
-    .line 68
-    const-string v1, "/"
-
-    .line 69
-    .line 70
-    invoke-virtual {p0, v1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    .line 71
-    .line 72
-    .line 73
-    move-result-object p0
-
-    .line 74
-    invoke-virtual {v0, p0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
-
-    .line 75
-    .line 76
-    .line 77
-    move-result p0
-
-    .line 78
-    if-eqz p0, :cond_0
-
-    .line 79
-    .line 80
-    return-object p1
-
-    .line 81
-    :cond_0
-    new-instance p0, Ljava/lang/SecurityException;
-
-    .line 82
-    .line 83
-    const-string p1, "Resolved path jumped beyond configured root"
-
-    .line 84
-    .line 85
-    invoke-direct {p0, p1}, Ljava/lang/SecurityException;-><init>(Ljava/lang/String;)V
-
-    .line 86
-    .line 87
-    .line 88
-    throw p0
-
-    .line 89
-    :catch_0
-    const-string p0, "Failed to resolve canonical path for "
-
-    .line 90
-    .line 91
-    invoke-static {p1, p0}, Lm40;->pp(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 92
-    .line 93
-    .line 94
-    return-object v4
-
-    .line 95
-    :cond_1
-    const-string p0, "Unable to find configured root for "
-
-    .line 96
-    .line 97
-    invoke-static {p1, p0}, Lm40;->pp(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 98
-    .line 99
-    .line 100
-    return-object v4
-
-    .line 101
-    :cond_2
-    const-string p0, "Unable to find path from root: "
-
-    .line 102
-    .line 103
-    invoke-static {p1, p0}, Lm40;->pp(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 104
-    .line 105
-    .line 106
-    return-object v4
+    .line 8
+    .line 9
+    return-object v0
 .end method

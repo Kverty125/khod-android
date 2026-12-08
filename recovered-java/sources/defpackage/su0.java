@@ -1,32 +1,26 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class su0 {
-    public static final su0 c;
-    public static final su0 d;
-    public static final su0 e;
-    public static final /* synthetic */ su0[] f;
+    public final double a;
 
-    static {
-        su0 su0Var = new su0("TEXT", 0);
-        c = su0Var;
-        su0 su0Var2 = new su0("IMAGE", 1);
-        d = su0Var2;
-        su0 su0Var3 = new su0("FILE", 2);
-        e = su0Var3;
-        su0[] su0VarArr = {su0Var, su0Var2, su0Var3};
-        f = su0VarArr;
-        r40.qq(su0VarArr);
+    public su0(double d) {
+        this.a = d;
     }
 
-    public static su0 valueOf(String str) {
-        return (su0) Enum.valueOf(su0.class, str);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        return (obj instanceof su0) && Double.compare(this.a, ((su0) obj).a) == 0;
     }
 
-    public static su0[] values() {
-        return (su0[]) f.clone();
+    public final int hashCode() {
+        return ((((((((((((((((Double.hashCode(this.a) + 1926234143) * 31) - 1502609405) * 31) + 216006656) * 31) + 1076363264) * 31) + 1071644672) * 31) - 1506803709) * 31) + 1502609408) * 31) + 1076101120) * 31) + 1076363264;
+    }
+
+    public final String toString() {
+        return "Limits(rho=1.8, tauN=" + this.a + ", v4=0.8, v4Margin=0.3, theme=12.0, minWeight=0.5, dup=0.05, noiseMult=1.4, maskFloor=10.0, minArea=12.0)";
     }
 }

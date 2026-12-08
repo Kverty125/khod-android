@@ -1,17 +1,14 @@
-.class public final Lim2;
+.class public abstract Lim2;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Landroid/os/IInterface;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final a:Landroid/os/IBinder;
+.field public final a:B
 
 
 # direct methods
-.method public constructor <init>(Landroid/os/IBinder;)V
+.method public constructor <init>(I)V
     .locals 0
 
     .line 1
@@ -20,123 +17,178 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lim2;->a:Landroid/os/IBinder;
+    iput-byte p1, p0, Lim2;->a:B
 
     .line 5
     .line 6
     return-void
 .end method
 
-
-# virtual methods
-.method public final asBinder()Landroid/os/IBinder;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lim2;->a:Landroid/os/IBinder;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public final b(Lcp2;Lhn0;)V
+.method public static g(Landroid/os/RemoteException;)Lcom/google/android/gms/common/api/Status;
     .locals 3
 
     .line 1
-    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 2
     .line 3
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 4
-    move-result-object v0
-
     .line 5
-    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
-
     .line 6
-    .line 7
-    .line 8
     move-result-object v1
 
-    .line 9
-    :try_start_0
-    const-string v2, "com.google.android.gms.common.internal.IGmsServiceBroker"
+    .line 7
+    invoke-virtual {v1}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
 
+    .line 8
+    .line 9
     .line 10
+    move-result-object v1
+
     .line 11
-    invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 12
     .line 13
     .line 14
-    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeStrongBinder(Landroid/os/IBinder;)V
+    const-string v1, ": "
 
     .line 15
     .line 16
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 17
-    const/4 p1, 0x1
-
     .line 18
-    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
-
     .line 19
+    invoke-virtual {p0}, Ljava/lang/Throwable;->getLocalizedMessage()Ljava/lang/String;
+
     .line 20
     .line 21
-    const/4 p1, 0x0
-
     .line 22
-    invoke-static {p2, v0, p1}, Ln0;->a(Lhn0;Landroid/os/Parcel;I)V
+    move-result-object p0
 
     .line 23
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 24
     .line 25
-    iget-object p0, p0, Lim2;->a:Landroid/os/IBinder;
-
     .line 26
-    .line 27
-    const/16 p2, 0x2e
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
+    .line 27
     .line 28
     .line 29
-    invoke-interface {p0, p2, v0, v1, p1}, Landroid/os/IBinder;->transact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
+    move-result-object p0
 
     .line 30
+    new-instance v0, Lcom/google/android/gms/common/api/Status;
+
     .line 31
     .line 32
-    invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    const/16 v1, 0x13
 
     .line 33
     .line 34
+    const/4 v2, 0x0
+
     .line 35
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    invoke-direct {v0, v1, p0, v2, v2}, Lcom/google/android/gms/common/api/Status;-><init>(ILjava/lang/String;Landroid/app/PendingIntent;Lm00;)V
 
     .line 36
     .line 37
     .line 38
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
+    return-object v0
+.end method
 
-    .line 39
-    .line 40
-    .line 41
+
+# virtual methods
+.method public a(Lcm2;)Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p1, Lcm2;->f:Ljava/util/HashMap;
+
+    .line 2
+    .line 3
+    const/4 p1, 0x0
+
+    .line 4
+    invoke-virtual {p0, p1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p0
+
+    .line 8
+    const/4 p1, 0x0
+
+    .line 9
+    if-nez p0, :cond_0
+
+    .line 10
+    .line 11
+    return p1
+
+    .line 12
+    :cond_0
+    invoke-static {}, Ln40;->a()V
+
+    .line 13
+    .line 14
+    .line 15
+    return p1
+.end method
+
+.method public b(Lcm2;)[Lag0;
+    .locals 0
+
+    .line 1
+    iget-object p0, p1, Lcm2;->f:Ljava/util/HashMap;
+
+    .line 2
+    .line 3
+    const/4 p1, 0x0
+
+    .line 4
+    invoke-virtual {p0, p1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p0
+
+    .line 8
+    if-nez p0, :cond_0
+
+    .line 9
+    .line 10
+    return-object p1
+
+    .line 11
+    :cond_0
+    invoke-static {}, Ln40;->a()V
+
+    .line 12
+    .line 13
+    .line 14
+    return-object p1
+.end method
+
+.method public abstract c(Lcom/google/android/gms/common/api/Status;)V
+.end method
+
+.method public abstract d(Ljava/lang/RuntimeException;)V
+.end method
+
+.method public abstract e(Lcm2;)V
+.end method
+
+.method public bridge synthetic f(Lii2;Z)V
+    .locals 0
+
+    .line 1
     return-void
-
-    .line 42
-    :catchall_0
-    move-exception p0
-
-    .line 43
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
-
-    .line 44
-    .line 45
-    .line 46
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    .line 47
-    .line 48
-    .line 49
-    throw p0
 .end method

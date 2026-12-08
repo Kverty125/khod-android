@@ -1,432 +1,262 @@
-.class public final Lfa;
+.class public abstract Lfa;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Lk91;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # static fields
-.field public static final a:Lfa;
-
-.field public static final b:Llg0;
-
-.field public static final c:Llg0;
-
-.field public static final d:Llg0;
-
-.field public static final e:Llg0;
-
-.field public static final f:Llg0;
-
-.field public static final g:Llg0;
-
-.field public static final h:Llg0;
-
-.field public static final ii:Llg0;
-
-.field public static final jj:Llg0;
-
-.field public static final kk:Llg0;
-
-.field public static final ll:Llg0;
-
-.field public static final mm:Llg0;
+.field public static final a:Lea;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 1
+    .locals 4
 
     .line 1
-    new-instance v0, Lfa;
+    invoke-static {}, Ljava/lang/Runtime;->getRuntime()Ljava/lang/Runtime;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
     .line 4
-    .line 5
-    .line 6
-    sput-object v0, Lfa;->a:Lfa;
-
-    .line 7
-    .line 8
-    const-string v0, "sdkVersion"
-
-    .line 9
-    .line 10
-    invoke-static {v0}, Llg0;->a(Ljava/lang/String;)Llg0;
-
-    .line 11
-    .line 12
-    .line 13
     move-result-object v0
 
+    .line 5
+    invoke-virtual {v0}, Ljava/lang/Runtime;->maxMemory()J
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-wide v0
+
+    .line 9
+    const-wide/16 v2, 0x400
+
+    .line 10
+    .line 11
+    div-long/2addr v0, v2
+
+    .line 12
+    const-wide/16 v2, 0x10
+
+    .line 13
     .line 14
-    sput-object v0, Lfa;->b:Llg0;
+    div-long/2addr v0, v2
 
     .line 15
+    long-to-int v0, v0
+
     .line 16
-    const-string v0, "model"
+    const/16 v1, 0x800
 
     .line 17
     .line 18
-    invoke-static {v0}, Llg0;->a(Ljava/lang/String;)Llg0;
+    const/16 v2, 0x2000
 
     .line 19
     .line 20
+    invoke-static {v0, v1, v2}, La51;->jj(III)I
+
     .line 21
-    move-result-object v0
-
     .line 22
-    sput-object v0, Lfa;->c:Llg0;
-
     .line 23
+    move-result v0
+
     .line 24
-    const-string v0, "hardware"
+    new-instance v1, Lea;
 
     .line 25
     .line 26
-    invoke-static {v0}, Llg0;->a(Ljava/lang/String;)Llg0;
+    invoke-direct {v1, v0}, Landroid/util/LruCache;-><init>(I)V
 
     .line 27
     .line 28
     .line 29
-    move-result-object v0
+    sput-object v1, Lfa;->a:Lea;
 
     .line 30
-    sput-object v0, Lfa;->d:Llg0;
-
     .line 31
-    .line 32
-    const-string v0, "device"
-
-    .line 33
-    .line 34
-    invoke-static {v0}, Llg0;->a(Ljava/lang/String;)Llg0;
-
-    .line 35
-    .line 36
-    .line 37
-    move-result-object v0
-
-    .line 38
-    sput-object v0, Lfa;->e:Llg0;
-
-    .line 39
-    .line 40
-    const-string v0, "product"
-
-    .line 41
-    .line 42
-    invoke-static {v0}, Llg0;->a(Ljava/lang/String;)Llg0;
-
-    .line 43
-    .line 44
-    .line 45
-    move-result-object v0
-
-    .line 46
-    sput-object v0, Lfa;->f:Llg0;
-
-    .line 47
-    .line 48
-    const-string v0, "osBuild"
-
-    .line 49
-    .line 50
-    invoke-static {v0}, Llg0;->a(Ljava/lang/String;)Llg0;
-
-    .line 51
-    .line 52
-    .line 53
-    move-result-object v0
-
-    .line 54
-    sput-object v0, Lfa;->g:Llg0;
-
-    .line 55
-    .line 56
-    const-string v0, "manufacturer"
-
-    .line 57
-    .line 58
-    invoke-static {v0}, Llg0;->a(Ljava/lang/String;)Llg0;
-
-    .line 59
-    .line 60
-    .line 61
-    move-result-object v0
-
-    .line 62
-    sput-object v0, Lfa;->h:Llg0;
-
-    .line 63
-    .line 64
-    const-string v0, "fingerprint"
-
-    .line 65
-    .line 66
-    invoke-static {v0}, Llg0;->a(Ljava/lang/String;)Llg0;
-
-    .line 67
-    .line 68
-    .line 69
-    move-result-object v0
-
-    .line 70
-    sput-object v0, Lfa;->ii:Llg0;
-
-    .line 71
-    .line 72
-    const-string v0, "locale"
-
-    .line 73
-    .line 74
-    invoke-static {v0}, Llg0;->a(Ljava/lang/String;)Llg0;
-
-    .line 75
-    .line 76
-    .line 77
-    move-result-object v0
-
-    .line 78
-    sput-object v0, Lfa;->jj:Llg0;
-
-    .line 79
-    .line 80
-    const-string v0, "country"
-
-    .line 81
-    .line 82
-    invoke-static {v0}, Llg0;->a(Ljava/lang/String;)Llg0;
-
-    .line 83
-    .line 84
-    .line 85
-    move-result-object v0
-
-    .line 86
-    sput-object v0, Lfa;->kk:Llg0;
-
-    .line 87
-    .line 88
-    const-string v0, "mccMnc"
-
-    .line 89
-    .line 90
-    invoke-static {v0}, Llg0;->a(Ljava/lang/String;)Llg0;
-
-    .line 91
-    .line 92
-    .line 93
-    move-result-object v0
-
-    .line 94
-    sput-object v0, Lfa;->ll:Llg0;
-
-    .line 95
-    .line 96
-    const-string v0, "applicationBuild"
-
-    .line 97
-    .line 98
-    invoke-static {v0}, Llg0;->a(Ljava/lang/String;)Llg0;
-
-    .line 99
-    .line 100
-    .line 101
-    move-result-object v0
-
-    .line 102
-    sput-object v0, Lfa;->mm:Llg0;
-
-    .line 103
-    .line 104
     return-void
 .end method
 
-
-# virtual methods
-.method public final a(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 1
+.method public static a(Ljava/lang/String;Ljava/io/File;I)Landroid/graphics/Bitmap;
+    .locals 6
 
     .line 1
-    check-cast p1, Ll3;
+    sget-object v0, Lfa;->a:Lea;
 
     .line 2
     .line 3
-    check-cast p2, Ll91;
+    invoke-virtual {v0, p0}, Landroid/util/LruCache;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 4
     .line 5
-    move-object p0, p1
-
     .line 6
-    check-cast p0, Llb;
+    move-result-object v1
 
     .line 7
+    check-cast v1, Landroid/graphics/Bitmap;
+
     .line 8
-    iget-object p0, p0, Llb;->a:Ljava/lang/Integer;
-
     .line 9
-    .line 10
-    sget-object v0, Lfa;->b:Llg0;
+    if-eqz v1, :cond_0
 
+    .line 10
     .line 11
+    return-object v1
+
     .line 12
-    invoke-interface {p2, v0, p0}, Ll91;->a(Llg0;Ljava/lang/Object;)Ll91;
+    :cond_0
+    :try_start_0
+    new-instance v1, Landroid/graphics/BitmapFactory$Options;
 
     .line 13
     .line 14
-    .line 15
-    check-cast p1, Llb;
+    invoke-direct {v1}, Landroid/graphics/BitmapFactory$Options;-><init>()V
 
+    .line 15
     .line 16
     .line 17
-    iget-object p0, p1, Llb;->b:Ljava/lang/String;
+    const/4 v2, 0x1
 
     .line 18
+    iput-boolean v2, v1, Landroid/graphics/BitmapFactory$Options;->inJustDecodeBounds:Z
+
     .line 19
-    sget-object v0, Lfa;->c:Llg0;
-
     .line 20
-    .line 21
-    invoke-interface {p2, v0, p0}, Ll91;->a(Llg0;Ljava/lang/Object;)Ll91;
+    invoke-virtual {p1}, Ljava/io/File;->getPath()Ljava/lang/String;
 
+    .line 21
     .line 22
     .line 23
+    move-result-object v3
+
     .line 24
-    sget-object p0, Lfa;->d:Llg0;
+    invoke-static {v3, v1}, Landroid/graphics/BitmapFactory;->decodeFile(Ljava/lang/String;Landroid/graphics/BitmapFactory$Options;)Landroid/graphics/Bitmap;
 
     .line 25
     .line 26
-    iget-object v0, p1, Llb;->c:Ljava/lang/String;
-
     .line 27
-    .line 28
-    invoke-interface {p2, p0, v0}, Ll91;->a(Llg0;Ljava/lang/Object;)Ll91;
+    iget v3, v1, Landroid/graphics/BitmapFactory$Options;->outWidth:I
 
+    .line 28
     .line 29
+    if-lez v3, :cond_2
+
     .line 30
     .line 31
-    sget-object p0, Lfa;->e:Llg0;
+    iget v3, v1, Landroid/graphics/BitmapFactory$Options;->outHeight:I
 
     .line 32
     .line 33
-    iget-object v0, p1, Llb;->d:Ljava/lang/String;
+    if-lez v3, :cond_2
 
     .line 34
     .line 35
-    invoke-interface {p2, p0, v0}, Ll91;->a(Llg0;Ljava/lang/Object;)Ll91;
+    new-instance v3, Landroid/graphics/BitmapFactory$Options;
 
     .line 36
     .line 37
-    .line 38
-    sget-object p0, Lfa;->f:Llg0;
+    invoke-direct {v3}, Landroid/graphics/BitmapFactory$Options;-><init>()V
 
+    .line 38
     .line 39
     .line 40
-    iget-object v0, p1, Llb;->e:Ljava/lang/String;
+    sget-object v4, Lda;->a:[I
 
     .line 41
     .line 42
-    invoke-interface {p2, p0, v0}, Ll91;->a(Llg0;Ljava/lang/Object;)Ll91;
+    iget v4, v1, Landroid/graphics/BitmapFactory$Options;->outWidth:I
 
     .line 43
     .line 44
+    iget v1, v1, Landroid/graphics/BitmapFactory$Options;->outHeight:I
+
     .line 45
-    sget-object p0, Lfa;->g:Llg0;
-
     .line 46
+    if-lez v4, :cond_1
+
     .line 47
-    iget-object v0, p1, Llb;->f:Ljava/lang/String;
-
     .line 48
-    .line 49
-    invoke-interface {p2, p0, v0}, Ll91;->a(Llg0;Ljava/lang/Object;)Ll91;
+    if-lez v1, :cond_1
 
+    .line 49
     .line 50
+    if-lez p2, :cond_1
+
     .line 51
     .line 52
-    sget-object p0, Lfa;->h:Llg0;
+    invoke-static {v4, v1}, Ljava/lang/Math;->max(II)I
 
     .line 53
     .line 54
-    iget-object v0, p1, Llb;->g:Ljava/lang/String;
-
     .line 55
+    move-result v1
+
     .line 56
-    invoke-interface {p2, p0, v0}, Ll91;->a(Llg0;Ljava/lang/Object;)Ll91;
+    :goto_0
+    shl-int/lit8 v4, v2, 0x1
 
     .line 57
     .line 58
+    div-int v5, v1, v4
+
     .line 59
-    sget-object p0, Lfa;->ii:Llg0;
-
     .line 60
-    .line 61
-    iget-object v0, p1, Llb;->h:Ljava/lang/String;
+    if-lt v5, p2, :cond_1
 
+    .line 61
     .line 62
+    move v2, v4
+
     .line 63
-    invoke-interface {p2, p0, v0}, Ll91;->a(Llg0;Ljava/lang/Object;)Ll91;
+    goto :goto_0
 
     .line 64
+    :cond_1
+    iput v2, v3, Landroid/graphics/BitmapFactory$Options;->inSampleSize:I
+
     .line 65
     .line 66
-    sget-object p0, Lfa;->jj:Llg0;
+    invoke-virtual {p1}, Ljava/io/File;->getPath()Ljava/lang/String;
 
     .line 67
     .line 68
-    iget-object v0, p1, Llb;->ii:Ljava/lang/String;
-
     .line 69
+    move-result-object p1
+
     .line 70
-    invoke-interface {p2, p0, v0}, Ll91;->a(Llg0;Ljava/lang/Object;)Ll91;
+    invoke-static {p1, v3}, Landroid/graphics/BitmapFactory;->decodeFile(Ljava/lang/String;Landroid/graphics/BitmapFactory$Options;)Landroid/graphics/Bitmap;
 
     .line 71
     .line 72
     .line 73
-    sget-object p0, Lfa;->kk:Llg0;
+    move-result-object p1
 
     .line 74
+    if-eqz p1, :cond_2
+
     .line 75
-    iget-object v0, p1, Llb;->jj:Ljava/lang/String;
-
     .line 76
-    .line 77
-    invoke-interface {p2, p0, v0}, Ll91;->a(Llg0;Ljava/lang/Object;)Ll91;
+    invoke-virtual {v0, p0, p1}, Landroid/util/LruCache;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    :try_end_0
+    .catch Ljava/lang/OutOfMemoryError; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_1
 
+    .line 77
     .line 78
     .line 79
+    return-object p1
+
     .line 80
-    sget-object p0, Lfa;->ll:Llg0;
+    :catch_0
+    invoke-virtual {v0}, Landroid/util/LruCache;->evictAll()V
 
     .line 81
     .line 82
-    iget-object v0, p1, Llb;->kk:Ljava/lang/String;
-
     .line 83
+    :catch_1
+    :cond_2
+    const/4 p0, 0x0
+
     .line 84
-    invoke-interface {p2, p0, v0}, Ll91;->a(Llg0;Ljava/lang/Object;)Ll91;
-
-    .line 85
-    .line 86
-    .line 87
-    sget-object p0, Lfa;->mm:Llg0;
-
-    .line 88
-    .line 89
-    iget-object p1, p1, Llb;->ll:Ljava/lang/String;
-
-    .line 90
-    .line 91
-    invoke-interface {p2, p0, p1}, Ll91;->a(Llg0;Ljava/lang/Object;)Ll91;
-
-    .line 92
-    .line 93
-    .line 94
-    return-void
+    return-object p0
 .end method

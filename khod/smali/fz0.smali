@@ -1,321 +1,393 @@
 .class public final synthetic Lfz0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Lvk0;
+.implements Lhk0;
 
 
 # instance fields
-.field public final synthetic c:Lcom/chess/assistant/MainActivity;
-
-.field public final synthetic d:Z
+.field public final synthetic c:B
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/chess/assistant/MainActivity;Z)V
+.method public synthetic constructor <init>(B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p1, p0, Lfz0;->c:B
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lfz0;->c:Lcom/chess/assistant/MainActivity;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 4
     .line 5
     .line 6
-    iput-boolean p2, p0, Lfz0;->d:Z
-
-    .line 7
-    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final g(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 5
+.method public final a()Ljava/lang/Object;
+    .locals 2
 
     .line 1
-    check-cast p1, Ljava/lang/String;
+    iget-byte p0, p0, Lfz0;->c:B
 
     .line 2
     .line 3
-    check-cast p2, Ljava/lang/Boolean;
+    packed-switch p0, :pswitch_data_0
 
     .line 4
     .line 5
-    invoke-virtual {p2}, Ljava/lang/Boolean;->booleanValue()Z
-
     .line 6
+    invoke-static {}, Ljava/time/LocalDate;->now()Ljava/time/LocalDate;
+
     .line 7
     .line 8
-    move-result p2
-
     .line 9
-    sget-object v0, Lcom/chess/assistant/MainActivity;->J:Ljava/util/LinkedHashMap;
+    move-result-object p0
 
     .line 10
-    .line 11
-    iget-object v0, p0, Lfz0;->c:Lcom/chess/assistant/MainActivity;
+    invoke-virtual {p0}, Ljava/time/LocalDate;->toString()Ljava/lang/String;
 
+    .line 11
     .line 12
     .line 13
-    invoke-static {v0, p1}, La70;->d(Landroid/content/Context;Ljava/lang/String;)V
+    move-result-object p0
 
     .line 14
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 15
     .line 16
-    const/4 v1, 0x0
-
     .line 17
-    if-eqz p1, :cond_0
+    return-object p0
 
     .line 18
-    .line 19
-    invoke-static {p1}, Lz90;->yy(Ljava/lang/String;)Ljava/lang/String;
+    :pswitch_0
+    invoke-static {}, Lrk1;->b()Ljava/security/PublicKey;
 
+    .line 19
     .line 20
     .line 21
+    move-result-object p0
+
     .line 22
-    move-result-object p1
+    return-object p0
 
     .line 23
-    goto :goto_0
+    :pswitch_1
+    sget-object p0, Lqc2;->a:Lqc2;
 
     .line 24
-    :cond_0
-    move-object p1, v1
-
     .line 25
-    :goto_0
-    const/4 v2, 0x0
+    return-object p0
 
     .line 26
-    if-eqz p1, :cond_1
+    :pswitch_2
+    sget-object p0, Lqc2;->a:Lqc2;
 
     .line 27
     .line 28
-    xor-int/lit8 v3, p2, 0x1
+    return-object p0
 
     .line 29
+    :pswitch_3
+    sget-object p0, Lqc2;->a:Lqc2;
+
     .line 30
-    invoke-static {v0, v3}, La70;->e(Landroid/content/Context;Z)V
-
     .line 31
-    .line 32
-    .line 33
-    goto :goto_1
+    return-object p0
 
+    .line 32
+    :pswitch_4
+    sget-object p0, Lqc2;->a:Lqc2;
+
+    .line 33
     .line 34
-    :cond_1
-    const-string v3, "display_name"
+    return-object p0
 
     .line 35
+    :pswitch_5
+    sget-object p0, Lqc2;->a:Lqc2;
+
     .line 36
-    invoke-virtual {v0, v3, v2}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
-
     .line 37
-    .line 38
-    .line 39
-    move-result-object v3
+    return-object p0
 
+    .line 38
+    :pswitch_6
+    sget-object p0, Lqc2;->a:Lqc2;
+
+    .line 39
     .line 40
-    invoke-interface {v3}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+    return-object p0
 
     .line 41
+    :pswitch_7
+    sget-object p0, Lqc2;->a:Lqc2;
+
     .line 42
     .line 43
-    move-result-object v3
+    return-object p0
 
     .line 44
-    const-string v4, "rank_opt_out"
+    :pswitch_8
+    sget-object p0, Lqc2;->a:Lqc2;
 
     .line 45
     .line 46
-    invoke-interface {v3, v4}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+    return-object p0
 
     .line 47
+    :pswitch_9
+    sget-object p0, Lqc2;->a:Lqc2;
+
     .line 48
     .line 49
-    move-result-object v3
+    return-object p0
 
     .line 50
-    invoke-interface {v3}, Landroid/content/SharedPreferences$Editor;->apply()V
+    :pswitch_a
+    sget-object p0, Lqc2;->a:Lqc2;
 
     .line 51
     .line 52
+    return-object p0
+
     .line 53
-    :goto_1
-    const-string v3, "nick"
+    :pswitch_b
+    sget-object p0, Lqc2;->a:Lqc2;
 
     .line 54
     .line 55
-    const-string v4, "challenges"
+    return-object p0
 
     .line 56
-    .line 57
-    if-eqz p2, :cond_2
+    :pswitch_c
+    sget-object p0, Lqc2;->a:Lqc2;
 
+    .line 57
     .line 58
+    return-object p0
+
     .line 59
-    if-eqz p1, :cond_2
+    :pswitch_d
+    sget-object p0, Lqc2;->a:Lqc2;
 
     .line 60
     .line 61
-    invoke-virtual {v0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+    return-object p0
 
     .line 62
+    :pswitch_e
+    sget-object p0, Lqc2;->a:Lqc2;
+
     .line 63
     .line 64
-    move-result-object p0
+    return-object p0
 
     .line 65
-    invoke-virtual {p0, v4, v2}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+    :pswitch_f
+    sget-object p0, Lqc2;->a:Lqc2;
 
     .line 66
     .line 67
+    return-object p0
+
     .line 68
-    move-result-object p0
+    :pswitch_10
+    sget-object p0, Lqc2;->a:Lqc2;
 
     .line 69
-    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
-
     .line 70
-    .line 71
-    .line 72
-    move-result-object p0
+    return-object p0
 
+    .line 71
+    :pswitch_11
+    sget-object p0, Lqc2;->a:Lqc2;
+
+    .line 72
     .line 73
-    invoke-interface {p0, v3, p1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+    return-object p0
 
     .line 74
+    :pswitch_12
+    sget-object p0, Lqc2;->a:Lqc2;
+
     .line 75
     .line 76
-    move-result-object p0
+    return-object p0
 
     .line 77
-    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+    :pswitch_13
+    sget-object p0, Lqc2;->a:Lqc2;
 
     .line 78
     .line 79
+    return-object p0
+
     .line 80
-    goto :goto_2
+    :pswitch_14
+    sget-object p0, Lqc2;->a:Lqc2;
 
     .line 81
-    :cond_2
-    iget-boolean p0, p0, Lfz0;->d:Z
-
     .line 82
+    return-object p0
+
     .line 83
-    if-eqz p0, :cond_3
+    :pswitch_15
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     .line 84
     .line 85
-    invoke-virtual {v0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
-
     .line 86
+    move-result-wide v0
+
     .line 87
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
     .line 88
-    move-result-object p0
-
     .line 89
-    invoke-virtual {p0, v4, v2}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
-
     .line 90
-    .line 91
-    .line 92
     move-result-object p0
+
+    .line 91
+    return-object p0
+
+    .line 92
+    :pswitch_16
+    sget-object p0, Lml0;->h:Ljava/util/ArrayList;
 
     .line 93
-    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
-
     .line 94
+    sget p0, Lml0;->ii:I
+
     .line 95
     .line 96
-    move-result-object p0
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 97
-    invoke-interface {p0, v3}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
-
     .line 98
     .line 99
-    .line 100
     move-result-object p0
 
+    .line 100
+    return-object p0
+
     .line 101
-    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+    :pswitch_17
+    sget-object p0, Lqc2;->a:Lqc2;
 
     .line 102
     .line 103
+    return-object p0
+
     .line 104
-    :cond_3
-    :goto_2
-    iget-object p0, v0, Lcom/chess/assistant/MainActivity;->n:Lbp0;
+    :pswitch_18
+    sget-object p0, Lcom/chess/assistant/MainActivity;->I:Ljava/util/LinkedHashMap;
 
     .line 105
     .line 106
-    if-eqz p0, :cond_5
+    sget-object p0, Lqc2;->a:Lqc2;
 
     .line 107
     .line 108
-    iget-object p1, p0, Lbp0;->tt:Landroid/widget/TextView;
+    return-object p0
 
     .line 109
+    :pswitch_19
+    sget-object p0, Lcom/chess/assistant/MainActivity;->I:Ljava/util/LinkedHashMap;
+
     .line 110
-    if-eqz p1, :cond_4
-
     .line 111
+    sget-object p0, Lqc2;->a:Lqc2;
+
     .line 112
-    invoke-virtual {p0}, Lbp0;->e()Ljava/lang/String;
-
     .line 113
-    .line 114
-    .line 115
-    move-result-object p2
+    return-object p0
 
+    .line 114
+    :pswitch_1a
+    sget-object p0, Lcom/chess/assistant/MainActivity;->I:Ljava/util/LinkedHashMap;
+
+    .line 115
     .line 116
-    invoke-virtual {p1, p2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    sget-boolean p0, Lcom/chess/assistant/CaptureService;->M5:Z
 
     .line 117
     .line 118
+    sget-boolean p0, Lcom/chess/assistant/CaptureService;->M5:Z
+
     .line 119
-    iget-object p0, p0, Lbp0;->d3:Ljw1;
-
     .line 120
-    .line 121
-    if-eqz p0, :cond_5
+    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
+    .line 121
     .line 122
     .line 123
-    invoke-virtual {p0}, Ljw1;->ii()V
+    move-result-object p0
 
     .line 124
-    .line 125
-    .line 126
-    goto :goto_3
+    return-object p0
 
+    .line 125
+    :pswitch_1b
+    sget-object p0, Lcom/chess/assistant/MainActivity;->I:Ljava/util/LinkedHashMap;
+
+    .line 126
     .line 127
-    :cond_4
-    const-string p0, "greeting"
+    sget-object p0, Lqc2;->a:Lqc2;
 
     .line 128
     .line 129
-    invoke-static {p0}, Lyq0;->d2(Ljava/lang/String;)V
+    return-object p0
 
     .line 130
+    :pswitch_1c
+    sget-object p0, Lcom/chess/assistant/MainActivity;->I:Ljava/util/LinkedHashMap;
+
     .line 131
     .line 132
-    throw v1
+    sget-object p0, Lqc2;->a:Lqc2;
 
     .line 133
-    :cond_5
-    :goto_3
-    sget-object p0, Lzb2;->a:Lzb2;
-
     .line 134
-    .line 135
     return-object p0
+
+    .line 135
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1c
+        :pswitch_1b
+        :pswitch_1a
+        :pswitch_19
+        :pswitch_18
+        :pswitch_17
+        :pswitch_16
+        :pswitch_15
+        :pswitch_14
+        :pswitch_13
+        :pswitch_12
+        :pswitch_11
+        :pswitch_10
+        :pswitch_f
+        :pswitch_e
+        :pswitch_d
+        :pswitch_c
+        :pswitch_b
+        :pswitch_a
+        :pswitch_9
+        :pswitch_8
+        :pswitch_7
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

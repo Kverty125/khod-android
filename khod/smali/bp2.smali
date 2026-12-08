@@ -1,59 +1,100 @@
-.class public interface abstract Lbp2;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final Lbp2;
+.super Lno2;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# static fields
-.field public static final synthetic b:I
+# instance fields
+.field public final transient e:[Ljava/lang/Object;
+
+.field public final transient f:Z
+
+.field public final transient g:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 6
+.method public constructor <init>([Ljava/lang/Object;II)V
+    .locals 0
 
     .line 1
-    const-string v2, "com.android.vending.billing.LOCAL_BROADCAST_PURCHASES_UPDATED"
+    invoke-direct {p0}, Ljava/util/AbstractCollection;-><init>()V
 
     .line 2
     .line 3
-    const-string v4, "com.android.vending.billing.ALTERNATIVE_BILLING"
+    .line 4
+    iput-object p1, p0, Lbp2;->e:[Ljava/lang/Object;
+
+    .line 5
+    .line 6
+    iput-boolean p2, p0, Lbp2;->f:Z
+
+    .line 7
+    .line 8
+    iput p3, p0, Lbp2;->g:I
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method public final f()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x1
+
+    .line 2
+    return p0
+.end method
+
+.method public final get(I)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lbp2;->g:I
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lyr;->g1(II)V
 
     .line 4
     .line 5
-    const-string v0, "com.android.vending.billing.PURCHASES_UPDATED"
-
     .line 6
+    shl-int/lit8 p1, p1, 0x1
+
     .line 7
-    sget-object v1, Ljs2;->e:Ljs2;
-
     .line 8
-    .line 9
-    sget-object v3, Ljs2;->f:Ljs2;
+    iget-boolean v0, p0, Lbp2;->f:Z
 
+    .line 9
     .line 10
+    add-int/2addr p1, v0
+
     .line 11
-    sget-object v5, Ljs2;->g:Ljs2;
+    iget-object p0, p0, Lbp2;->e:[Ljava/lang/Object;
 
     .line 12
     .line 13
-    filled-new-array/range {v0 .. v5}, [Ljava/lang/Object;
+    aget-object p0, p0, p1
 
     .line 14
     .line 15
+    invoke-static {p0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 16
-    move-result-object v0
-
     .line 17
-    const/4 v1, 0x0
-
     .line 18
-    const/4 v2, 0x3
+    return-object p0
+.end method
 
-    .line 19
-    invoke-static {v2, v0, v1}, Lio2;->a(I[Ljava/lang/Object;Lv5;)Lio2;
+.method public final size()I
+    .locals 0
 
-    .line 20
-    .line 21
-    .line 22
-    return-void
+    .line 1
+    iget p0, p0, Lbp2;->g:I
+
+    .line 2
+    .line 3
+    return p0
 .end method

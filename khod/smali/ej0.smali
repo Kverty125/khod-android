@@ -1,86 +1,46 @@
 .class public final Lej0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Landroid/os/Parcelable;
-
-
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lej0;",
-            ">;"
-        }
-    .end annotation
-.end field
+.implements Lmj0;
 
 
 # instance fields
-.field public c:Ljava/lang/String;
-
-.field public d:I
+.field public final synthetic c:Lvi0;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>(Lvi0;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Ln0;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const/4 v1, 0x4
-
     .line 4
-    invoke-direct {v0, v1}, Ln0;-><init>(B)V
+    iput-object p1, p0, Lej0;->c:Lvi0;
 
     .line 5
     .line 6
-    .line 7
-    sput-object v0, Lej0;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 8
-    .line 9
     return-void
 .end method
 
 
 # virtual methods
-.method public final describeContents()I
+.method public final b()V
     .locals 0
 
     .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 0
-
-    .line 1
-    iget-object p2, p0, Lej0;->c:Ljava/lang/String;
+    iget-object p0, p0, Lej0;->c:Lvi0;
 
     .line 2
     .line 3
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 4
     .line 5
     .line 6
-    iget p0, p0, Lej0;->d:I
-
-    .line 7
-    .line 8
-    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
-
-    .line 9
-    .line 10
-    .line 11
     return-void
 .end method

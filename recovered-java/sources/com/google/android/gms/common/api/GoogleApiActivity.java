@@ -9,13 +9,13 @@ import android.content.IntentSender;
 import android.os.Build;
 import android.os.Bundle;
 import android.util.Log;
-import defpackage.dm2;
-import defpackage.fy1;
-import defpackage.l00;
-import defpackage.ln0;
-import defpackage.pn0;
+import defpackage.m00;
+import defpackage.mn0;
+import defpackage.qn0;
+import defpackage.ty1;
+import defpackage.xm2;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public class GoogleApiActivity extends Activity implements DialogInterface.OnCancelListener {
     public static final /* synthetic */ int d = 0;
@@ -29,12 +29,12 @@ public class GoogleApiActivity extends Activity implements DialogInterface.OnCan
             this.c = 0;
             setResult(i2, intent);
             if (booleanExtra) {
-                pn0 pn0VarD = pn0.d(this);
+                qn0 qn0VarD = qn0.d(this);
                 if (i2 == -1) {
-                    dm2 dm2Var = pn0VarD.mm;
-                    dm2Var.sendMessage(dm2Var.obtainMessage(3));
+                    xm2 xm2Var = qn0VarD.mm;
+                    xm2Var.sendMessage(xm2Var.obtainMessage(3));
                 } else if (i2 == 0) {
-                    pn0VarD.e(new l00(13, null, null), getIntent().getIntExtra("failing_client_id", -1));
+                    qn0VarD.e(new m00(13, null, null), getIntent().getIntExtra("failing_client_id", -1));
                 }
             }
         } else if (i == 2) {
@@ -75,7 +75,7 @@ public class GoogleApiActivity extends Activity implements DialogInterface.OnCan
                 finish();
                 return;
             } else {
-                ln0.c.c(this, num.intValue(), this);
+                mn0.c.c(this, num.intValue(), this);
                 this.c = 1;
                 return;
             }
@@ -89,9 +89,9 @@ public class GoogleApiActivity extends Activity implements DialogInterface.OnCan
                 e = e;
                 ActivityNotFoundException activityNotFoundException = e;
                 if (extras.getBoolean("notify_manager", true)) {
-                    pn0.d(googleApiActivity).e(new l00(22, null, null), googleApiActivity.getIntent().getIntExtra("failing_client_id", -1));
+                    qn0.d(googleApiActivity).e(new m00(22, null, null), googleApiActivity.getIntent().getIntExtra("failing_client_id", -1));
                 } else {
-                    String strMm = fy1.mm("Activity not found while launching ", pendingIntent.toString(), ".");
+                    String strMm = ty1.mm("Activity not found while launching ", pendingIntent.toString(), ".");
                     if (Build.FINGERPRINT.contains("generic")) {
                         strMm = strMm.concat(" This may occur when resolving Google Play services connection issues on emulators with Google APIs but not Google Play Store.");
                     }

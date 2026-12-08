@@ -1,24 +1,38 @@
 package defpackage;
 
-import java.util.List;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class wp0 {
-    public final long a;
-    public final String b;
-    public final boolean c;
-    public final List d;
-    public final String e;
-    public final long f;
+    public final boolean a;
+    public final long b;
+    public final long c;
+    public final int d;
+    public final long e;
 
-    public wp0(long j, String str, boolean z, List list, String str2, long j2) {
-        this.a = j;
-        this.b = str;
-        this.c = z;
-        this.d = list;
-        this.e = str2;
-        this.f = j2;
+    public wp0(int i, long j, long j2, long j3, boolean z) {
+        this.a = z;
+        this.b = j;
+        this.c = j2;
+        this.d = i;
+        this.e = j3;
+    }
+
+    public static wp0 a(wp0 wp0Var, long j, long j2, int i, long j3, int i2) {
+        boolean z = (i2 & 1) != 0 ? wp0Var.a : true;
+        if ((i2 & 2) != 0) {
+            j = wp0Var.b;
+        }
+        if ((i2 & 4) != 0) {
+            j2 = wp0Var.c;
+        }
+        if ((i2 & 8) != 0) {
+            i = wp0Var.d;
+        }
+        if ((i2 & 16) != 0) {
+            j3 = wp0Var.e;
+        }
+        wp0Var.getClass();
+        return new wp0(i, j, j2, j3, z);
     }
 
     public final boolean equals(Object obj) {
@@ -29,14 +43,14 @@ public final class wp0 {
             return false;
         }
         wp0 wp0Var = (wp0) obj;
-        return this.a == wp0Var.a && this.b.equals(wp0Var.b) && this.c == wp0Var.c && this.d.equals(wp0Var.d) && this.e.equals(wp0Var.e) && this.f == wp0Var.f;
+        return this.a == wp0Var.a && this.b == wp0Var.b && this.c == wp0Var.c && this.d == wp0Var.d && this.e == wp0Var.e;
     }
 
     public final int hashCode() {
-        return Long.hashCode(this.f) + uj0.f(uj0.g(fy1.e(uj0.f(Long.hashCode(this.a) * 31, 31, this.b), 31, this.c), 31, this.d), 31, this.e);
+        return Long.hashCode(this.e) + vj0.d(this.d, vj0.h(this.c, vj0.h(this.b, Boolean.hashCode(this.a) * 31, 31), 31), 31);
     }
 
     public final String toString() {
-        return "IncomingMessage(seq=" + this.a + ", sender=" + this.b + ", hasText=" + this.c + ", attachmentTypes=" + this.d + ", text=" + this.e + ", created=" + this.f + ")";
+        return "InboxState(initialized=" + this.a + ", read=" + this.b + ", counted=" + this.c + ", unread=" + this.d + ", notified=" + this.e + ")";
     }
 }

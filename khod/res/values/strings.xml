@@ -1076,6 +1076,8 @@ draws %5$s · game %6$d of %7$d"</string>
     <string name="ng_seconds">%1$d s</string>
     <string name="ng_step_setup">How will the game go?</string>
     <string name="ng_your_side">Your color</string>
+    <string name="notif_ask_limit_at">We can let you know when your free moves are back, at %1$s.</string>
+    <string name="notif_ask_title">Get a heads-up?</string>
     <string name="notif_ask_yes">Yes, notify me</string>
     <string name="notif_content">Depth: %d | Following the board</string>
     <string name="notification_title">Ход active</string>

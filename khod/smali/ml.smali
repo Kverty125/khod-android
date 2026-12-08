@@ -1,89 +1,65 @@
-.class public final synthetic Lml;
+.class public final Lml;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final synthetic c:B
+.field public final a:C
 
-.field public final synthetic d:Lzj;
+.field public final b:I
+
+.field public final c:Z
+
+.field public final d:F
+
+.field public final e:[B
+
+.field public final f:[S
 
 
 # direct methods
-.method public synthetic constructor <init>(Lzj;B)V
+.method public constructor <init>(CIZF[B[S)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lml;->c:B
+    invoke-virtual {p5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lml;->d:Lzj;
-
     .line 4
+    invoke-virtual {p6}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 5
+    .line 6
+    .line 7
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 6
-    .line 7
     .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final run()V
-    .locals 1
-
-    .line 1
-    iget-byte v0, p0, Lml;->c:B
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lml;->d:Lzj;
-
-    .line 4
-    .line 5
-    packed-switch v0, :pswitch_data_0
-
-    .line 6
-    .line 7
-    .line 8
-    if-eqz p0, :cond_0
-
     .line 9
     .line 10
-    invoke-virtual {p0}, Lzj;->a()Ljava/lang/Object;
+    iput-char p1, p0, Lml;->a:C
 
     .line 11
     .line 12
-    .line 13
-    :cond_0
-    return-void
+    iput p2, p0, Lml;->b:I
 
+    .line 13
     .line 14
-    :pswitch_0
-    if-eqz p0, :cond_1
+    iput-boolean p3, p0, Lml;->c:Z
 
     .line 15
     .line 16
-    invoke-virtual {p0}, Lzj;->a()Ljava/lang/Object;
+    iput p4, p0, Lml;->d:F
 
     .line 17
     .line 18
-    .line 19
-    :cond_1
-    return-void
+    iput-object p5, p0, Lml;->e:[B
 
+    .line 19
     .line 20
-    nop
+    iput-object p6, p0, Lml;->f:[S
 
     .line 21
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 22
+    return-void
 .end method

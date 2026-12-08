@@ -3,10 +3,10 @@ package com.chess.assistant;
 import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
-import defpackage.ks1;
-import defpackage.rn0;
+import defpackage.qs1;
+import defpackage.sn0;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ReminderBootReceiver extends BroadcastReceiver {
     @Override // android.content.BroadcastReceiver
@@ -17,11 +17,11 @@ public final class ReminderBootReceiver extends BroadcastReceiver {
         if (action != null) {
             if (action.equals("android.intent.action.BOOT_COMPLETED") || action.equals("android.intent.action.MY_PACKAGE_REPLACED")) {
                 try {
-                    rn0.is(context);
+                    sn0.be(context);
                 } catch (Throwable unused) {
                 }
                 try {
-                    ks1.o(context, System.currentTimeMillis());
+                    qs1.o(context, System.currentTimeMillis());
                 } catch (Throwable unused2) {
                 }
             }

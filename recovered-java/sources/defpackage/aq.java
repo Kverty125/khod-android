@@ -1,47 +1,46 @@
 package defpackage;
 
-import com.chess.assistant.CaptureService;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final /* synthetic */ class aq implements Runnable {
     public final /* synthetic */ byte c;
-    public final /* synthetic */ gk0 d;
+    public final /* synthetic */ int d;
+    public final /* synthetic */ Object e;
 
-    public /* synthetic */ aq(gk0 gk0Var, byte b) {
-        this.c = b;
-        this.d = gk0Var;
+    public /* synthetic */ aq(int i, xg1 xg1Var) {
+        this.c = (byte) 2;
+        this.d = i;
+        this.e = xg1Var;
     }
 
+    /*  JADX ERROR: JadxRuntimeException in pass: IfRegionVisitor
+        jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r2v9 java.lang.Object, still in use, count: 2, list:
+          (r2v9 java.lang.Object) from 0x00cd: PHI (r2 I:??) = (r2v6 java.lang.Object), (r2v9 java.lang.Object) binds: [B:40:0x00cc, B:72:0x00cd] A[DONT_GENERATE, DONT_INLINE]
+          (r2v9 java.lang.Object) from 0x00bd: CHECK_CAST (android.speech.tts.Voice) (r2v9 java.lang.Object)
+        	at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
+        	at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
+        	at jadx.core.utils.InsnRemover.unbindInsn(InsnRemover.java:93)
+        	at jadx.core.dex.visitors.regions.TernaryMod.makeTernaryInsn(TernaryMod.java:132)
+        	at jadx.core.dex.visitors.regions.TernaryMod.processRegion(TernaryMod.java:67)
+        	at jadx.core.dex.visitors.regions.TernaryMod.enterRegion(TernaryMod.java:50)
+        	at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverseInternal(DepthRegionTraversal.java:96)
+        	at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverse(DepthRegionTraversal.java:27)
+        	at jadx.core.dex.visitors.regions.TernaryMod.process(TernaryMod.java:36)
+        	at jadx.core.dex.visitors.regions.IfRegionVisitor.process(IfRegionVisitor.java:44)
+        	at jadx.core.dex.visitors.regions.IfRegionVisitor.visit(IfRegionVisitor.java:30)
+        */
     @Override // java.lang.Runnable
     public final void run() {
-        byte b = this.c;
-        gk0 gk0Var = this.d;
-        switch (b) {
-            case 0:
-                boolean z = CaptureService.M5;
-                gk0Var.a();
-                break;
-            case 1:
-                boolean z2 = CaptureService.M5;
-                gk0Var.a();
-                break;
-            case 2:
-                gk0Var.a();
-                break;
-            case 3:
-                gk0Var.a();
-                break;
-            case 4:
-                gk0Var.a();
-                break;
-            default:
-                try {
-                    gk0Var.a();
-                } catch (Exception unused) {
-                    return;
-                }
-                break;
-        }
+        /*
+            Method dump skipped, instruction units count: 322
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.aq.run():void");
+    }
+
+    public /* synthetic */ aq(Object obj, int i, byte b) {
+        this.c = b;
+        this.e = obj;
+        this.d = i;
     }
 }

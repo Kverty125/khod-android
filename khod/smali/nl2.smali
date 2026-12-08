@@ -1,24 +1,24 @@
-.class public abstract Lnl2;
+.class public final Lnl2;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# static fields
-.field public static final synthetic a:I
+# instance fields
+.field public final a:Ljl2;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(Ljl2;)V
+    .locals 0
 
     .line 1
-    const-class v0, Lnl2;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
-
     .line 4
+    iput-object p1, p0, Lnl2;->a:Ljl2;
+
     .line 5
     .line 6
     return-void

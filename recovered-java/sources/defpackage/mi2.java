@@ -1,32 +1,18 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
-/* JADX INFO: loaded from: classes.dex */
-public abstract /* synthetic */ class mi2 {
-    public static final /* synthetic */ int[] a;
+import java.util.LinkedHashSet;
+import java.util.UUID;
 
-    static {
-        int[] iArr = new int[yh1.values().length];
-        try {
-            yh1 yh1Var = yh1.d;
-            iArr[4] = 1;
-        } catch (NoSuchFieldError unused) {
-        }
-        try {
-            yh1 yh1Var2 = yh1.d;
-            iArr[1] = 2;
-        } catch (NoSuchFieldError unused2) {
-        }
-        try {
-            yh1 yh1Var3 = yh1.d;
-            iArr[2] = 3;
-        } catch (NoSuchFieldError unused3) {
-        }
-        try {
-            yh1 yh1Var4 = yh1.d;
-            iArr[0] = 4;
-        } catch (NoSuchFieldError unused4) {
-        }
-        a = iArr;
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class mi2 {
+    public final UUID a;
+    public final oi2 b;
+    public final LinkedHashSet c;
+
+    public mi2(UUID uuid, oi2 oi2Var, LinkedHashSet linkedHashSet) {
+        this.a = uuid;
+        this.b = oi2Var;
+        this.c = linkedHashSet;
     }
 }

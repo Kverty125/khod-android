@@ -1,49 +1,67 @@
 package defpackage;
 
-import android.app.Notification;
-import android.content.Intent;
+import android.graphics.Bitmap;
 import android.graphics.Typeface;
+import android.os.Build;
+import android.os.Handler;
+import android.os.Looper;
 import android.widget.TextView;
-import androidx.work.impl.foreground.SystemForegroundService;
+import java.lang.ref.WeakReference;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class r6 implements Runnable {
-    public final /* synthetic */ byte c;
-    public final int d;
-    public final Object e;
-    public final Object f;
+public final class r6 {
+    public final int a;
+    public final int b;
+    public final Object c;
+    public final Object d;
 
-    public r6(SystemForegroundService systemForegroundService, int i, Notification notification) {
-        this.c = (byte) 2;
-        this.f = systemForegroundService;
-        this.d = i;
-        this.e = notification;
+    public r6(j80 j80Var, List list, int i, int i2) {
+        j80Var.getClass();
+        this.c = j80Var;
+        this.d = list;
+        this.a = i;
+        this.b = i2;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.c;
-        Object obj = this.e;
-        int i = this.d;
-        Object obj2 = this.f;
-        switch (b) {
-            case 0:
-                ((TextView) obj).setTypeface((Typeface) obj2, i);
-                break;
-            case 1:
-                ((q32) obj).a((Intent) obj2, i);
-                break;
-            default:
-                ((SystemForegroundService) obj2).g.notify(i, (Notification) obj);
-                break;
+    public final void a() {
+        new Handler(Looper.getMainLooper()).post(new o1(this));
+    }
+
+    public final void b(Typeface typeface) {
+        int i;
+        if (Build.VERSION.SDK_INT >= 28 && (i = this.a) != -1) {
+            typeface = v6.a(typeface, i, (this.b & 2) != 0);
+        }
+        w6 w6Var = (w6) this.d;
+        WeakReference weakReference = (WeakReference) this.c;
+        if (w6Var.mm) {
+            w6Var.ll = typeface;
+            TextView textView = (TextView) weakReference.get();
+            if (textView != null) {
+                boolean zIsAttachedToWindow = textView.isAttachedToWindow();
+                int i2 = w6Var.jj;
+                if (zIsAttachedToWindow) {
+                    textView.post(new s6(textView, typeface, i2, (byte) 0));
+                } else {
+                    textView.setTypeface(typeface, i2);
+                }
+            }
         }
     }
 
-    public /* synthetic */ r6(Object obj, Object obj2, int i, byte b) {
-        this.c = b;
-        this.e = obj;
-        this.f = obj2;
-        this.d = i;
+    public r6(w6 w6Var, int i, int i2, WeakReference weakReference) {
+        this.d = w6Var;
+        this.a = i;
+        this.b = i2;
+        this.c = weakReference;
+    }
+
+    public r6(Bitmap bitmap, int i, int i2, int[] iArr) {
+        this.c = bitmap;
+        this.a = i;
+        this.b = i2;
+        this.d = iArr;
     }
 }

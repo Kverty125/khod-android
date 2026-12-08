@@ -1,92 +1,104 @@
 package defpackage;
 
-import android.os.Bundle;
-import android.view.View;
-import android.view.accessibility.AccessibilityNodeInfo;
-import com.google.android.material.button.MaterialButton;
-import com.google.android.material.button.MaterialButtonToggleGroup;
+import android.animation.AnimatorSet;
+import android.animation.ValueAnimator;
+import android.graphics.Point;
+import android.graphics.Rect;
+import android.os.Build;
+import android.view.Display;
+import android.view.ViewGroup;
+import android.view.WindowManager;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class od extends d0 {
-    public final /* synthetic */ byte d;
-    public final /* synthetic */ Object e;
+public final class od implements Runnable {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ vd d;
 
-    public /* synthetic */ od(Object obj, byte b) {
-        this.d = b;
-        this.e = obj;
+    public /* synthetic */ od(vd vdVar, byte b) {
+        this.c = b;
+        this.d = vdVar;
     }
 
-    @Override // defpackage.d0
-    public final void d(View view, f3 f3Var) {
-        int i;
-        byte b = this.d;
-        Object obj = this.e;
-        View.AccessibilityDelegate accessibilityDelegate = this.a;
+    @Override // java.lang.Runnable
+    public final void run() {
+        Rect rect;
+        byte b = this.c;
+        vd vdVar = this.d;
         switch (b) {
             case 0:
-                AccessibilityNodeInfo accessibilityNodeInfo = f3Var.a;
-                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, accessibilityNodeInfo);
-                f3Var.a(1048576);
-                accessibilityNodeInfo.setDismissable(true);
-                break;
-            case 1:
-                AccessibilityNodeInfo accessibilityNodeInfo2 = f3Var.a;
-                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, accessibilityNodeInfo2);
-                if (((wi) obj).ll) {
-                    f3Var.a(1048576);
-                    accessibilityNodeInfo2.setDismissable(true);
-                } else {
-                    accessibilityNodeInfo2.setDismissable(false);
-                }
-                break;
-            default:
-                AccessibilityNodeInfo accessibilityNodeInfo3 = f3Var.a;
-                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, accessibilityNodeInfo3);
-                MaterialButtonToggleGroup materialButtonToggleGroup = (MaterialButtonToggleGroup) obj;
-                int i2 = MaterialButtonToggleGroup.uu;
-                if (view instanceof MaterialButton) {
-                    int i3 = 0;
-                    for (int i4 = 0; i4 < materialButtonToggleGroup.getChildCount(); i4++) {
-                        if (materialButtonToggleGroup.getChildAt(i4) == view) {
-                            i = i3;
+                ud udVar = vdVar.ii;
+                if (udVar != null) {
+                    WindowManager windowManager = (WindowManager) vdVar.h.getSystemService("window");
+                    if (Build.VERSION.SDK_INT >= 30) {
+                        rect = windowManager.getCurrentWindowMetrics().getBounds();
+                    } else {
+                        Display defaultDisplay = windowManager.getDefaultDisplay();
+                        Point point = new Point();
+                        defaultDisplay.getRealSize(point);
+                        rect = new Rect();
+                        rect.right = point.x;
+                        rect.bottom = point.y;
+                    }
+                    int iHeight = rect.height();
+                    int[] iArr = new int[2];
+                    udVar.getLocationInWindow(iArr);
+                    int height = (iHeight - (udVar.getHeight() + iArr[1])) + ((int) udVar.getTranslationY());
+                    int i = vdVar.rr;
+                    if (height < i) {
+                        ViewGroup.LayoutParams layoutParams = udVar.getLayoutParams();
+                        if (!(layoutParams instanceof ViewGroup.MarginLayoutParams)) {
+                            uf0 uf0Var = vd.xx;
                         } else {
-                            if ((materialButtonToggleGroup.getChildAt(i4) instanceof MaterialButton) && materialButtonToggleGroup.getChildAt(i4).getVisibility() != 8) {
-                                i3++;
-                            }
+                            int i2 = vdVar.rr;
+                            vdVar.ss = i2;
+                            ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) layoutParams;
+                            marginLayoutParams.bottomMargin = (i2 - height) + marginLayoutParams.bottomMargin;
+                            udVar.requestLayout();
                         }
+                    } else {
+                        vdVar.ss = i;
                     }
-                    i = -1;
-                } else {
-                    i = -1;
                 }
-                accessibilityNodeInfo3.setCollectionItemInfo(AccessibilityNodeInfo.CollectionItemInfo.obtain(0, 1, i, 1, false, ((MaterialButton) view).ww));
                 break;
-        }
-    }
-
-    @Override // defpackage.d0
-    public final boolean g(View view, int i, Bundle bundle) {
-        byte b = this.d;
-        Object obj = this.e;
-        switch (b) {
-            case 0:
-                if (i != 1048576) {
-                    return super.g(view, i, bundle);
-                }
-                ((xx1) ((td) obj)).a(3);
-                return true;
             case 1:
-                if (i == 1048576) {
-                    wi wiVar = (wi) obj;
-                    if (wiVar.ll) {
-                        wiVar.cancel();
-                        return true;
+                vdVar.d(3);
+                break;
+            default:
+                ud udVar2 = vdVar.ii;
+                if (udVar2 != null) {
+                    if (udVar2.getParent() != null) {
+                        udVar2.setVisibility(0);
+                    }
+                    if (udVar2.getAnimationMode() != 1) {
+                        int height2 = udVar2.getHeight();
+                        ViewGroup.LayoutParams layoutParams2 = udVar2.getLayoutParams();
+                        if (layoutParams2 instanceof ViewGroup.MarginLayoutParams) {
+                            height2 += ((ViewGroup.MarginLayoutParams) layoutParams2).bottomMargin;
+                        }
+                        udVar2.setTranslationY(height2);
+                        ValueAnimator valueAnimator = new ValueAnimator();
+                        valueAnimator.setIntValues(height2, 0);
+                        valueAnimator.setInterpolator(vdVar.e);
+                        valueAnimator.setDuration(vdVar.c);
+                        valueAnimator.addListener(new md(vdVar, (byte) 0));
+                        valueAnimator.addUpdateListener(new ld(vdVar, (byte) 2));
+                        valueAnimator.start();
+                    } else {
+                        ValueAnimator valueAnimatorOfFloat = ValueAnimator.ofFloat(0.0f, 1.0f);
+                        valueAnimatorOfFloat.setInterpolator(vdVar.d);
+                        valueAnimatorOfFloat.addUpdateListener(new ld(vdVar, (byte) 0));
+                        ValueAnimator valueAnimatorOfFloat2 = ValueAnimator.ofFloat(0.8f, 1.0f);
+                        valueAnimatorOfFloat2.setInterpolator(vdVar.f);
+                        valueAnimatorOfFloat2.addUpdateListener(new ld(vdVar, (byte) 1));
+                        AnimatorSet animatorSet = new AnimatorSet();
+                        animatorSet.playTogether(valueAnimatorOfFloat, valueAnimatorOfFloat2);
+                        animatorSet.setDuration(vdVar.a);
+                        animatorSet.addListener(new md(vdVar, (byte) 1));
+                        animatorSet.start();
                     }
                 }
-                return super.g(view, i, bundle);
-            default:
-                return super.g(view, i, bundle);
+                break;
         }
     }
 }

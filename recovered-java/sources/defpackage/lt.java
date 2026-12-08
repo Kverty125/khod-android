@@ -1,44 +1,41 @@
 package defpackage;
 
-import android.content.Context;
-import java.util.ArrayList;
-import java.util.Map;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class lt implements gk0 {
+public final /* synthetic */ class lt implements sk0 {
     public final /* synthetic */ byte c;
-    public final /* synthetic */ Context d;
+    public final /* synthetic */ long d;
 
-    public /* synthetic */ lt(Context context, byte b) {
+    public /* synthetic */ lt(long j, byte b) {
         this.c = b;
-        this.d = context;
+        this.d = j;
     }
 
-    @Override // defpackage.gk0
-    public final Object a() {
+    @Override // defpackage.sk0
+    public final Object h(Object obj) {
         byte b = this.c;
-        Context context = this.d;
+        long j = this.d;
         switch (b) {
             case 0:
-                return Long.valueOf(context.getApplicationContext().getSharedPreferences("developer_chat", 0).getLong("replySeen", 0L));
+                wp0 wp0Var = (wp0) obj;
+                wp0Var.getClass();
+                return wp0.a(wp0Var, 0L, 0L, 0, Math.max(wp0Var.e, j), 15);
             case 1:
-                ot otVar = ot.a;
-                context.getClass();
-                return ot.g(context);
+                wp0 wp0Var2 = (wp0) obj;
+                wp0Var2.getClass();
+                return !wp0Var2.a ? wp0.a(wp0Var2, Math.max(wp0Var2.b, j), Math.max(wp0Var2.c, j), 0, 0L, 16) : wp0Var2;
+            case 2:
+                wp0 wp0Var3 = (wp0) obj;
+                wp0Var3.getClass();
+                return wp0.a(wp0Var3, Math.max(wp0Var3.b, j), Math.max(wp0Var3.c, j), 0, 0L, 16);
+            case 3:
+                wp0 wp0Var4 = (wp0) obj;
+                wp0Var4.getClass();
+                return !wp0Var4.a ? wp0.a(wp0Var4, Math.max(wp0Var4.b, j), Math.max(wp0Var4.c, j), 0, 0L, 16) : wp0Var4;
             default:
-                Map map = q62.b;
-                ArrayList arrayList = new ArrayList();
-                for (Map.Entry entry : map.entrySet()) {
-                    Character ch = (Character) entry.getKey();
-                    ch.getClass();
-                    int identifier = context.getResources().getIdentifier(fy1.xx("teach_piece_", (String) entry.getValue()), "string", context.getPackageName());
-                    yg1 yg1Var = identifier == 0 ? null : new yg1(ch, context.getString(identifier));
-                    if (yg1Var != null) {
-                        arrayList.add(yg1Var);
-                    }
-                }
-                return x01.i1(arrayList);
+                wp0 wp0Var5 = (wp0) obj;
+                wp0Var5.getClass();
+                return !wp0Var5.a ? wp0.a(wp0Var5, Math.max(wp0Var5.b, j), Math.max(wp0Var5.c, j), 0, 0L, 16) : wp0Var5;
         }
     }
 }

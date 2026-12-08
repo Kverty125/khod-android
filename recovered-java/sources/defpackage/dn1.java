@@ -1,38 +1,39 @@
 package defpackage;
 
-import android.util.SparseArray;
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.Set;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class dn1 {
-    public static final dn1 c;
-    public static final /* synthetic */ dn1[] d;
+    public final String a;
+    public final String b;
+    public final ArrayList c;
+    public final int d;
+    public final Set e;
 
-    static {
-        dn1 dn1Var = new dn1("DEFAULT", 0);
-        c = dn1Var;
-        dn1 dn1Var2 = new dn1("UNMETERED_ONLY", 1);
-        dn1 dn1Var3 = new dn1("UNMETERED_OR_DAILY", 2);
-        dn1 dn1Var4 = new dn1("FAST_IF_RADIO_AWAKE", 3);
-        dn1 dn1Var5 = new dn1("NEVER", 4);
-        dn1 dn1Var6 = new dn1("UNRECOGNIZED", 5);
-        d = new dn1[]{dn1Var, dn1Var2, dn1Var3, dn1Var4, dn1Var5, dn1Var6};
-        SparseArray sparseArray = new SparseArray();
-        sparseArray.put(0, dn1Var);
-        sparseArray.put(1, dn1Var2);
-        sparseArray.put(2, dn1Var3);
-        sparseArray.put(3, dn1Var4);
-        sparseArray.put(4, dn1Var5);
-        sparseArray.put(-1, dn1Var6);
+    public dn1(String str, String str2, ArrayList arrayList, int i, Set set) {
+        str.getClass();
+        str2.getClass();
+        this.a = str;
+        this.b = str2;
+        this.c = arrayList;
+        this.d = i;
+        this.e = set;
     }
 
-    public static dn1 valueOf(String str) {
-        return (dn1) Enum.valueOf(dn1.class, str);
-    }
-
-    public static dn1[] values() {
-        return (dn1[]) d.clone();
+    public final Integer a() {
+        Set set = this.e;
+        if (set.isEmpty()) {
+            return null;
+        }
+        Iterator it = set.iterator();
+        while (it.hasNext()) {
+            if (c12.me((String) it.next(), "mateIn")) {
+                return Integer.valueOf(this.c.size() / 2);
+            }
+        }
+        return null;
     }
 }

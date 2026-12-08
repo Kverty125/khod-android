@@ -1,19 +1,20 @@
 package defpackage;
 
-import java.util.function.IntUnaryOperator;
+import java.util.function.Supplier;
+import java.util.stream.IntStream;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class vg implements IntUnaryOperator {
+public final /* synthetic */ class vg implements Supplier {
     public final /* synthetic */ byte a;
 
-    @Override // java.util.function.IntUnaryOperator
-    public final int applyAsInt(int i) {
+    @Override // java.util.function.Supplier
+    public final Object get() {
         switch (this.a) {
             case 0:
-                return i - 1;
+                return IntStream.iterate(0, new xg((byte) 1)).limit(8L);
             default:
-                return i + 1;
+                return new p70();
         }
     }
 }

@@ -1,71 +1,85 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import android.content.SharedPreferences;
+import java.util.Iterator;
+import java.util.List;
+import org.json.JSONException;
+import org.json.JSONObject;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class kd2 extends jd2 {
-    public zg1[] a;
-    public String b;
-    public int c;
+public final class kd2 {
+    public static final List f = vy.h3("localTotal", "ackedTotal", "serverBlocked", "serverDay", "synced", "serverReason", "blockedAppVersion");
+    public final SharedPreferences a;
+    public final SharedPreferences b;
+    public final yd2 c;
+    public final String d;
+    public final mt e;
 
-    public kd2(kd2 kd2Var) {
-        this.a = null;
-        this.c = 0;
-        this.b = kd2Var.b;
-        zg1[] zg1VarArr = kd2Var.a;
-        zg1[] zg1VarArr2 = new zg1[zg1VarArr.length];
-        for (int i = 0; i < zg1VarArr.length; i++) {
-            zg1VarArr2[i] = new zg1(zg1VarArr[i]);
+    public kd2(SharedPreferences sharedPreferences, SharedPreferences sharedPreferences2, yd2 yd2Var, String str, mt mtVar) {
+        yd2Var.getClass();
+        this.a = sharedPreferences;
+        this.b = sharedPreferences2;
+        this.c = yd2Var;
+        this.d = str;
+        this.e = mtVar;
+    }
+
+    public final nd2 a() {
+        wq1 wq1Var = od2.ww;
+        String strLl = wq1.ll(this.b);
+        SharedPreferences sharedPreferences = this.a;
+        nd2 nd2Var = null;
+        String string = sharedPreferences.getString("sealed", null);
+        if (string == null) {
+            if (!sharedPreferences.contains("localTotal") && !sharedPreferences.contains("synced")) {
+                return new nd2(strLl);
+            }
+            nd2 nd2Var2 = new nd2(strLl, sharedPreferences.getLong("localTotal", 0L), sharedPreferences.getLong("ackedTotal", 0L), sharedPreferences.getBoolean("serverBlocked", false), sharedPreferences.getString("serverDay", null), sharedPreferences.getBoolean("synced", false), sharedPreferences.getString("serverReason", null), sharedPreferences.getInt("blockedAppVersion", 0));
+            b(nd2Var2);
+            return nd2Var2;
         }
-        this.a = zg1VarArr2;
-    }
-
-    public zg1[] getPathData() {
-        return this.a;
-    }
-
-    public String getPathName() {
-        return this.b;
-    }
-
-    public void setPathData(zg1[] zg1VarArr) {
-        zg1[] zg1VarArr2 = this.a;
-        if (zg1VarArr2 != null && zg1VarArr != null && zg1VarArr2.length == zg1VarArr.length) {
-            int i = 0;
-            while (true) {
-                if (i >= zg1VarArr2.length) {
-                    zg1[] zg1VarArr3 = this.a;
-                    for (int i2 = 0; i2 < zg1VarArr.length; i2++) {
-                        zg1VarArr3[i2].a = zg1VarArr[i2].a;
-                        int i3 = 0;
-                        while (true) {
-                            float[] fArr = zg1VarArr[i2].b;
-                            if (i3 < fArr.length) {
-                                zg1VarArr3[i2].b[i3] = fArr[i3];
-                                i3++;
-                            }
-                        }
-                    }
-                    return;
-                }
-                zg1 zg1Var = zg1VarArr2[i];
-                char c = zg1Var.a;
-                zg1 zg1Var2 = zg1VarArr[i];
-                if (c != zg1Var2.a || zg1Var.b.length != zg1Var2.b.length) {
-                    break;
-                } else {
-                    i++;
-                }
+        String strA = this.c.a(this.d, string);
+        if (strA != null) {
+            try {
+                JSONObject jSONObject = new JSONObject(strA);
+                nd2Var = new nd2(strLl, jSONObject.getLong("localTotal"), jSONObject.getLong("ackedTotal"), jSONObject.getBoolean("serverBlocked"), jSONObject.isNull("serverDay") ? null : jSONObject.getString("serverDay"), jSONObject.getBoolean("synced"), jSONObject.isNull("serverReason") ? null : jSONObject.getString("serverReason"), jSONObject.getInt("blockedAppVersion"));
+            } catch (Exception unused) {
             }
         }
-        zg1[] zg1VarArr4 = new zg1[zg1VarArr.length];
-        for (int i4 = 0; i4 < zg1VarArr.length; i4++) {
-            zg1VarArr4[i4] = new zg1(zg1VarArr[i4]);
+        if (nd2Var != null) {
+            return nd2Var;
         }
-        this.a = zg1VarArr4;
+        this.e.a();
+        return new nd2(strLl);
     }
 
-    public kd2() {
-        this.a = null;
-        this.c = 0;
+    public final void b(nd2 nd2Var) throws JSONException {
+        SharedPreferences sharedPreferences = this.a;
+        SharedPreferences.Editor editorEdit = sharedPreferences.edit();
+        if (this.b == sharedPreferences) {
+            editorEdit.putString("installId", nd2Var.a);
+        }
+        JSONObject jSONObjectPut = new JSONObject().put("localTotal", nd2Var.b).put("ackedTotal", nd2Var.c).put("serverBlocked", nd2Var.d);
+        Object obj = nd2Var.e;
+        if (obj == null) {
+            obj = JSONObject.NULL;
+        }
+        JSONObject jSONObjectPut2 = jSONObjectPut.put("serverDay", obj).put("synced", nd2Var.f);
+        Object obj2 = nd2Var.g;
+        if (obj2 == null) {
+            obj2 = JSONObject.NULL;
+        }
+        String string = jSONObjectPut2.put("serverReason", obj2).put("blockedAppVersion", nd2Var.h).toString();
+        string.getClass();
+        String strB = this.c.b(this.d, string);
+        if (strB != null) {
+            editorEdit.putString("sealed", strB);
+            Iterator it = f.iterator();
+            while (it.hasNext()) {
+                editorEdit.remove((String) it.next());
+            }
+        }
+        editorEdit.apply();
     }
 }

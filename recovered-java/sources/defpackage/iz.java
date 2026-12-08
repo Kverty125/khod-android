@@ -1,118 +1,60 @@
 package defpackage;
 
-import java.io.Serializable;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class iz implements m20, Serializable {
-    public final m20 c;
-    public final k20 d;
+public final class iz extends v32 implements wk0 {
+    public tr g;
+    public byte[] h;
+    public int ii;
+    public int jj;
+    public byte kk;
+    public /* synthetic */ Object ll;
+    public final /* synthetic */ ih0[] mm;
+    public final /* synthetic */ ck0 nn;
+    public final /* synthetic */ wh2 oo;
+    public final /* synthetic */ jh0 pp;
 
-    public iz(k20 k20Var, m20 m20Var) {
-        m20Var.getClass();
-        this.c = m20Var;
-        this.d = k20Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public iz(ih0[] ih0VarArr, ck0 ck0Var, wh2 wh2Var, jh0 jh0Var, t10 t10Var) {
+        super(2, t10Var);
+        this.mm = ih0VarArr;
+        this.nn = ck0Var;
+        this.oo = wh2Var;
+        this.pp = jh0Var;
     }
 
-    public final boolean equals(Object obj) {
-        boolean zA;
-        if (this == obj) {
-            return true;
-        }
-        if (obj instanceof iz) {
-            iz izVar = (iz) obj;
-            int i = 2;
-            iz izVar2 = izVar;
-            int i2 = 2;
-            while (true) {
-                m20 m20Var = izVar2.c;
-                izVar2 = m20Var instanceof iz ? (iz) m20Var : null;
-                if (izVar2 == null) {
-                    break;
-                }
-                i2++;
-            }
-            iz izVar3 = this;
-            while (true) {
-                m20 m20Var2 = izVar3.c;
-                izVar3 = m20Var2 instanceof iz ? (iz) m20Var2 : null;
-                if (izVar3 == null) {
-                    break;
-                }
-                i++;
-            }
-            if (i2 == i) {
-                while (true) {
-                    k20 k20Var = this.d;
-                    if (!yq0.a(izVar.h(k20Var.getKey()), k20Var)) {
-                        zA = false;
-                        break;
-                    }
-                    m20 m20Var3 = this.c;
-                    if (!(m20Var3 instanceof iz)) {
-                        m20Var3.getClass();
-                        k20 k20Var2 = (k20) m20Var3;
-                        zA = yq0.a(izVar.h(k20Var2.getKey()), k20Var2);
-                        break;
-                    }
-                    this = (iz) m20Var3;
-                }
-                if (zA) {
-                    return true;
-                }
-            }
-        }
-        return false;
+    @Override // defpackage.wk0
+    public final Object g(Object obj, Object obj2) {
+        return ((iz) jj((t10) obj2, (w20) obj)).kk(qc2.a);
     }
 
-    @Override // defpackage.m20
-    public final Object f(Object obj, vk0 vk0Var) {
-        return vk0Var.g(this.c.f(obj, vk0Var), this.d);
+    @Override // defpackage.id
+    public final t10 jj(t10 t10Var, Object obj) {
+        iz izVar = new iz(this.mm, this.nn, this.oo, this.pp, t10Var);
+        izVar.ll = obj;
+        return izVar;
     }
 
-    @Override // defpackage.m20
-    public final m20 g(m20 m20Var) {
-        m20Var.getClass();
-        return m20Var == gb0.c ? this : (m20) m20Var.f(this, new a8((byte) 13));
-    }
-
-    @Override // defpackage.m20
-    public final k20 h(l20 l20Var) {
-        l20Var.getClass();
-        while (true) {
-            k20 k20VarH = this.d.h(l20Var);
-            if (k20VarH != null) {
-                return k20VarH;
-            }
-            m20 m20Var = this.c;
-            if (!(m20Var instanceof iz)) {
-                return m20Var.h(l20Var);
-            }
-            this = (iz) m20Var;
-        }
-    }
-
-    public final int hashCode() {
-        return this.d.hashCode() + this.c.hashCode();
-    }
-
-    @Override // defpackage.m20
-    public final m20 ll(l20 l20Var) {
-        l20Var.getClass();
-        k20 k20Var = this.d;
-        k20 k20VarH = k20Var.h(l20Var);
-        m20 m20Var = this.c;
-        if (k20VarH != null) {
-            return m20Var;
-        }
-        m20 m20VarLl = m20Var.ll(l20Var);
-        if (m20VarLl == m20Var) {
-            return this;
-        }
-        return m20VarLl == gb0.c ? k20Var : new iz(k20Var, m20VarLl);
-    }
-
-    public final String toString() {
-        return "[" + ((String) f("", new a8((byte) 12))) + ']';
+    /* JADX WARN: Code duplicated, block: B:29:0x009d  */
+    /* JADX WARN: Code duplicated, block: B:32:0x00a3  */
+    /* JADX WARN: Code duplicated, block: B:34:0x00ae  */
+    /* JADX WARN: Code duplicated, block: B:37:0x00b3 A[DONT_INVERT, EDGE_INSN: B:37:0x00b3->B:18:0x0073 BREAK  A[LOOP:0: B:27:0x0093->B:43:?]] */
+    /* JADX WARN: Code duplicated, block: B:38:0x00b5  */
+    /* JADX WARN: Code duplicated, block: B:42:0x00b3 A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:43:? A[LOOP:0: B:27:0x0093->B:43:?, LOOP_END, SYNTHETIC] */
+    /* JADX WARN: Unsupported multi-entry loop pattern (BACK_EDGE: B:39:0x00d7 -> B:18:0x0073). Please report as a decompilation issue!!! */
+    /*  JADX ERROR: JadxOverflowException in pass: RegionMakerVisitor
+        jadx.core.utils.exceptions.JadxOverflowException: Regions stack size limit reached
+        	at jadx.core.utils.ErrorsCounter.addError(ErrorsCounter.java:59)
+        	at jadx.core.utils.ErrorsCounter.error(ErrorsCounter.java:31)
+        	at jadx.core.dex.attributes.nodes.NotificationAttrNode.addError(NotificationAttrNode.java:19)
+        */
+    @Override // defpackage.id
+    public final java.lang.Object kk(java.lang.Object r19) {
+        /*
+            Method dump skipped, instruction units count: 218
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.iz.kk(java.lang.Object):java.lang.Object");
     }
 }

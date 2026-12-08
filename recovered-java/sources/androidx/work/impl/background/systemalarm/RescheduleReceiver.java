@@ -3,36 +3,36 @@ package androidx.work.impl.background.systemalarm;
 import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
-import defpackage.lh2;
-import defpackage.xx0;
+import defpackage.by0;
+import defpackage.fi2;
 import java.util.Objects;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public class RescheduleReceiver extends BroadcastReceiver {
-    public static final String a = xx0.d("RescheduleReceiver");
+    public static final String a = by0.d("RescheduleReceiver");
 
     @Override // android.content.BroadcastReceiver
     public final void onReceive(Context context, Intent intent) {
-        xx0 xx0VarC = xx0.c();
+        by0 by0VarC = by0.c();
         Objects.toString(intent);
-        xx0VarC.getClass();
+        by0VarC.getClass();
         try {
-            lh2 lh2VarA = lh2.a(context);
+            fi2 fi2VarA = fi2.a(context);
             BroadcastReceiver.PendingResult pendingResultGoAsync = goAsync();
-            synchronized (lh2.mm) {
-                BroadcastReceiver.PendingResult pendingResult = lh2VarA.ii;
+            synchronized (fi2.mm) {
+                BroadcastReceiver.PendingResult pendingResult = fi2VarA.ii;
                 if (pendingResult != null) {
                     pendingResult.finish();
                 }
-                lh2VarA.ii = pendingResultGoAsync;
-                if (lh2VarA.h) {
+                fi2VarA.ii = pendingResultGoAsync;
+                if (fi2VarA.h) {
                     pendingResultGoAsync.finish();
-                    lh2VarA.ii = null;
+                    fi2VarA.ii = null;
                 }
             }
         } catch (IllegalStateException e) {
-            xx0.c().b(a, "Cannot reschedule jobs. WorkManager needs to be initialized via a ContentProvider#onCreate() or an Application#onCreate().", e);
+            by0.c().b(a, "Cannot reschedule jobs. WorkManager needs to be initialized via a ContentProvider#onCreate() or an Application#onCreate().", e);
         }
     }
 }

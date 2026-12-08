@@ -1,9 +1,9 @@
 .class public final synthetic Lkc0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Landroid/content/DialogInterface$OnClickListener;
+.implements Landroid/view/View$OnClickListener;
 
 
 # instance fields
@@ -35,129 +35,197 @@
 
 
 # virtual methods
-.method public final onClick(Landroid/content/DialogInterface;I)V
-    .locals 1
+.method public final onClick(Landroid/view/View;)V
+    .locals 3
 
     .line 1
     iget-byte p1, p0, Lkc0;->c:B
 
     .line 2
     .line 3
-    const/4 p2, 0x0
+    const/4 v0, 0x1
 
     .line 4
-    const-string v0, "state"
+    iget-object p0, p0, Lkc0;->d:Lcom/chess/assistant/engines/EngineMatchActivity;
 
     .line 5
     .line 6
-    iget-object p0, p0, Lkc0;->d:Lcom/chess/assistant/engines/EngineMatchActivity;
+    packed-switch p1, :pswitch_data_0
 
     .line 7
     .line 8
-    packed-switch p1, :pswitch_data_0
-
     .line 9
+    iget-object p0, p0, Lcom/chess/assistant/engines/EngineMatchActivity;->b2:Li11;
+
     .line 10
     .line 11
-    sget p1, Lcom/chess/assistant/engines/EngineMatchActivity;->f0:I
+    iget-object p1, p0, Li11;->c:Ljava/lang/Object;
 
     .line 12
     .line 13
-    invoke-virtual {p0}, Lcom/chess/assistant/engines/EngineMatchActivity;->uu()Landroid/content/SharedPreferences;
+    monitor-enter p1
 
     .line 14
+    :try_start_0
+    iput-boolean v0, p0, Li11;->b:Z
+
     .line 15
     .line 16
-    move-result-object p1
+    iget-object p0, p0, Li11;->c:Ljava/lang/Object;
 
     .line 17
-    invoke-interface {p1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
-
     .line 18
+    invoke-virtual {p0}, Ljava/lang/Object;->notifyAll()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
     .line 19
     .line 20
-    move-result-object p1
-
     .line 21
-    invoke-interface {p1, v0}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+    monitor-exit p1
 
     .line 22
-    .line 23
-    .line 24
-    move-result-object p1
-
-    .line 25
-    invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->apply()V
-
-    .line 26
-    .line 27
-    .line 28
-    invoke-virtual {p0, p2}, Lcom/chess/assistant/engines/EngineMatchActivity;->zz(Lj11;)V
-
-    .line 29
-    .line 30
-    .line 31
     return-void
 
-    .line 32
+    .line 23
+    :catchall_0
+    move-exception p0
+
+    .line 24
+    monitor-exit p1
+
+    .line 25
+    throw p0
+
+    .line 26
     :pswitch_0
     sget p1, Lcom/chess/assistant/engines/EngineMatchActivity;->f0:I
 
+    .line 27
+    .line 28
+    iget-object p1, p0, Lcom/chess/assistant/engines/EngineMatchActivity;->b2:Li11;
+
+    .line 29
+    .line 30
+    iget-boolean p1, p1, Li11;->a:Z
+
+    .line 31
+    .line 32
+    iget-object v1, p0, Lcom/chess/assistant/engines/EngineMatchActivity;->b2:Li11;
+
     .line 33
     .line 34
-    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
+    const/4 v2, 0x0
 
     .line 35
+    if-eqz p1, :cond_0
+
     .line 36
     .line 37
-    return-void
+    iget-object p1, v1, Li11;->c:Ljava/lang/Object;
 
     .line 38
-    :pswitch_1
-    sget p1, Lcom/chess/assistant/engines/EngineMatchActivity;->f0:I
-
     .line 39
+    monitor-enter p1
+
     .line 40
-    invoke-virtual {p0}, Lcom/chess/assistant/engines/EngineMatchActivity;->uu()Landroid/content/SharedPreferences;
+    const/4 v0, 0x0
 
     .line 41
+    :try_start_1
+    iput-boolean v0, v1, Li11;->a:Z
+
     .line 42
     .line 43
-    move-result-object p1
+    iget-object v0, v1, Li11;->c:Ljava/lang/Object;
 
     .line 44
-    invoke-interface {p1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
-
     .line 45
+    invoke-virtual {v0}, Ljava/lang/Object;->notifyAll()V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
     .line 46
     .line 47
-    move-result-object p1
-
     .line 48
-    invoke-interface {p1, v0}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+    monitor-exit p1
 
     .line 49
+    iget-object p0, p0, Lcom/chess/assistant/engines/EngineMatchActivity;->b1:Landroid/widget/Button;
+
     .line 50
     .line 51
-    move-result-object p1
+    if-eqz p0, :cond_1
 
     .line 52
-    invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->apply()V
-
     .line 53
+    const p1, 0x7f1204e2
+
     .line 54
     .line 55
-    invoke-virtual {p0, p2}, Lcom/chess/assistant/engines/EngineMatchActivity;->zz(Lj11;)V
-
     .line 56
+    :goto_0
+    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(I)V
+
     .line 57
     .line 58
+    .line 59
+    goto :goto_1
+
+    .line 60
+    :catchall_1
+    move-exception p0
+
+    .line 61
+    monitor-exit p1
+
+    .line 62
+    throw p0
+
+    .line 63
+    :cond_0
+    iput-boolean v0, v1, Li11;->a:Z
+
+    .line 64
+    .line 65
+    iget-object p0, p0, Lcom/chess/assistant/engines/EngineMatchActivity;->b1:Landroid/widget/Button;
+
+    .line 66
+    .line 67
+    if-eqz p0, :cond_1
+
+    .line 68
+    .line 69
+    const p1, 0x7f1204e3
+
+    .line 70
+    .line 71
+    .line 72
+    goto :goto_0
+
+    .line 73
+    :goto_1
     return-void
 
-    .line 59
+    .line 74
+    :cond_1
+    const-string p0, "pause"
+
+    .line 75
+    .line 76
+    invoke-static {p0}, Lzq0;->d2(Ljava/lang/String;)V
+
+    .line 77
+    .line 78
+    .line 79
+    throw v2
+
+    .line 80
+    nop
+
+    .line 81
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

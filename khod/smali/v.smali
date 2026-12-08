@@ -1,45 +1,52 @@
-.class public final Lv;
+.class public abstract Lv;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Li81;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # static fields
-.field public static final a:Lv;
+.field public static final a:Ljava/util/Set;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 1
+    .locals 4
 
     .line 1
-    new-instance v0, Lv;
+    const-string v0, "oneplus"
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    const-string v1, "oppo"
 
     .line 4
     .line 5
+    const-string v2, "xiaomi"
+
     .line 6
-    sput-object v0, Lv;->a:Lv;
-
     .line 7
+    const-string v3, "vivo"
+
     .line 8
+    .line 9
+    filled-new-array {v2, v3, v0, v1}, [Ljava/lang/String;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v0
+
+    .line 13
+    invoke-static {v0}, Lzv1;->e1([Ljava/lang/Object;)Ljava/util/Set;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v0
+
+    .line 17
+    sput-object v0, Lv;->a:Ljava/util/Set;
+
+    .line 18
+    .line 19
     return-void
-.end method
-
-
-# virtual methods
-.method public final toString()Ljava/lang/String;
-    .locals 0
-
-    .line 1
-    const-string p0, "Active"
-
-    .line 2
-    .line 3
-    return-object p0
 .end method

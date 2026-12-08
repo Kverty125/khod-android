@@ -1,121 +1,66 @@
 package defpackage;
 
-import android.content.Context;
-import android.graphics.drawable.Drawable;
-import android.view.MenuItem;
-import android.view.SubMenu;
-import android.view.View;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class g22 extends t21 implements SubMenu {
-    public final w21 a0;
-    public final t21 zz;
+public final class g22 extends i22 {
+    public final String a;
+    public final hc0 b;
+    public final String c;
+    public final double d;
+    public final m22 e;
+    public final di1 f;
+    public final dz1 g;
+    public final boolean h;
+    public final String ii;
+    public final dz1 jj;
+    public final String kk;
 
-    public g22(Context context, t21 t21Var, w21 w21Var) {
-        super(context);
-        this.zz = t21Var;
-        this.a0 = w21Var;
+    public g22(String str, hc0 hc0Var, String str2, double d, m22 m22Var, di1 di1Var, dz1 dz1Var, boolean z, String str3, dz1 dz1Var2, String str4) {
+        str.getClass();
+        hc0Var.getClass();
+        str2.getClass();
+        m22Var.getClass();
+        di1Var.getClass();
+        dz1Var.getClass();
+        this.a = str;
+        this.b = hc0Var;
+        this.c = str2;
+        this.d = d;
+        this.e = m22Var;
+        this.f = di1Var;
+        this.g = dz1Var;
+        this.h = z;
+        this.ii = str3;
+        this.jj = dz1Var2;
+        this.kk = str4;
     }
 
-    @Override // defpackage.t21
-    public final boolean d(w21 w21Var) {
-        return this.zz.d(w21Var);
-    }
-
-    @Override // defpackage.t21
-    public final boolean e(t21 t21Var, MenuItem menuItem) {
-        return super.e(t21Var, menuItem) || this.zz.e(t21Var, menuItem);
-    }
-
-    @Override // defpackage.t21
-    public final boolean f(w21 w21Var) {
-        return this.zz.f(w21Var);
-    }
-
-    @Override // android.view.SubMenu
-    public final MenuItem getItem() {
-        return this.a0;
-    }
-
-    @Override // defpackage.t21
-    public final String jj() {
-        int i = this.a0.a;
-        if (i == 0) {
-            return null;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        return uj0.nn("android:menu:actionviewstates:", i);
+        if (!(obj instanceof g22)) {
+            return false;
+        }
+        g22 g22Var = (g22) obj;
+        return zq0.a(this.a, g22Var.a) && zq0.a(this.b, g22Var.b) && zq0.a(this.c, g22Var.c) && Double.compare(this.d, g22Var.d) == 0 && this.e == g22Var.e && this.f == g22Var.f && this.g == g22Var.g && this.h == g22Var.h && zq0.a(this.ii, g22Var.ii) && this.jj == g22Var.jj && zq0.a(this.kk, g22Var.kk);
     }
 
-    @Override // defpackage.t21
-    public final t21 kk() {
-        return this.zz.kk();
+    public final int hashCode() {
+        int iE = ty1.e((this.g.hashCode() + ((this.f.hashCode() + ((this.e.hashCode() + ty1.d(this.d, vj0.f((this.b.hashCode() + (this.a.hashCode() * 31)) * 31, 31, this.c), 31)) * 31)) * 31)) * 31, 31, this.h);
+        String str = this.ii;
+        int iHashCode = (iE + (str == null ? 0 : str.hashCode())) * 31;
+        dz1 dz1Var = this.jj;
+        int iHashCode2 = (iHashCode + (dz1Var == null ? 0 : dz1Var.hashCode())) * 31;
+        String str2 = this.kk;
+        return iHashCode2 + (str2 != null ? str2.hashCode() : 0);
     }
 
-    @Override // defpackage.t21
-    public final boolean mm() {
-        return this.zz.mm();
+    public final String toString() {
+        return "Pick(style=" + this.a + ", line=" + this.b + ", bestUci=" + this.c + ", lossCp=" + this.d + ", reason=" + this.e + ", piece=" + this.f + ", to=" + this.g + ", attack=" + this.h + ", threat=" + this.ii + ", outpost=" + this.jj + ", bait=" + this.kk + ")";
     }
 
-    @Override // defpackage.t21
-    public final boolean nn() {
-        return this.zz.nn();
-    }
-
-    @Override // defpackage.t21
-    public final boolean oo() {
-        return this.zz.oo();
-    }
-
-    @Override // defpackage.t21, android.view.Menu
-    public final void setGroupDividerEnabled(boolean z) {
-        this.zz.setGroupDividerEnabled(z);
-    }
-
-    @Override // android.view.SubMenu
-    public final SubMenu setHeaderIcon(Drawable drawable) {
-        uu(0, null, 0, drawable, null);
-        return this;
-    }
-
-    @Override // android.view.SubMenu
-    public final SubMenu setHeaderTitle(CharSequence charSequence) {
-        uu(0, charSequence, 0, null, null);
-        return this;
-    }
-
-    @Override // android.view.SubMenu
-    public final SubMenu setHeaderView(View view) {
-        uu(0, null, 0, null, view);
-        return this;
-    }
-
-    @Override // android.view.SubMenu
-    public final SubMenu setIcon(Drawable drawable) {
-        this.a0.setIcon(drawable);
-        return this;
-    }
-
-    @Override // defpackage.t21, android.view.Menu
-    public final void setQwertyMode(boolean z) {
-        this.zz.setQwertyMode(z);
-    }
-
-    @Override // android.view.SubMenu
-    public final SubMenu setIcon(int i) {
-        this.a0.setIcon(i);
-        return this;
-    }
-
-    @Override // android.view.SubMenu
-    public final SubMenu setHeaderIcon(int i) {
-        uu(0, null, i, null, null);
-        return this;
-    }
-
-    @Override // android.view.SubMenu
-    public final SubMenu setHeaderTitle(int i) {
-        uu(i, null, 0, null, null);
-        return this;
+    public /* synthetic */ g22(String str, hc0 hc0Var, String str2, double d, m22 m22Var, di1 di1Var, dz1 dz1Var, boolean z, String str3, dz1 dz1Var2, String str4, int i) {
+        this(str, hc0Var, str2, d, m22Var, di1Var, dz1Var, z, (i & 256) != 0 ? null : str3, (i & 512) != 0 ? null : dz1Var2, (i & 1024) != 0 ? null : str4);
     }
 }

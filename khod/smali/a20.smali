@@ -1,9 +1,9 @@
 .class public final synthetic La20;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Lrk0;
+.implements Lhk0;
 
 
 # instance fields
@@ -35,253 +35,129 @@
 
 
 # virtual methods
-.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 8
+.method public final a()Ljava/lang/Object;
+    .locals 3
 
     .line 1
     iget-byte v0, p0, La20;->c:B
 
     .line 2
     .line 3
-    sget-object v1, Lzb2;->a:Lzb2;
+    sget-object v1, Lqc2;->a:Lqc2;
 
     .line 4
     .line 5
-    const/4 v2, 0x1
-
-    .line 6
-    const-string v3, "board"
-
-    .line 7
-    .line 8
     iget-object p0, p0, La20;->d:Lcom/chess/assistant/home/CoordinatesActivity;
 
+    .line 6
+    .line 7
+    packed-switch v0, :pswitch_data_0
+
+    .line 8
     .line 9
     .line 10
-    const/4 v4, 0x0
+    const/4 v0, 0x0
 
     .line 11
-    packed-switch v0, :pswitch_data_0
+    iput v0, p0, Lcom/chess/assistant/home/CoordinatesActivity;->b3:I
 
     .line 12
     .line 13
+    const/4 v0, 0x1
+
     .line 14
-    check-cast p1, Ljava/lang/String;
+    iput-boolean v0, p0, Lcom/chess/assistant/home/CoordinatesActivity;->b2:Z
 
     .line 15
     .line 16
-    sget v0, Lcom/chess/assistant/home/CoordinatesActivity;->c2:I
+    iget-object v0, p0, Lcom/chess/assistant/home/CoordinatesActivity;->b0:Landroid/widget/TextView;
 
     .line 17
     .line 18
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    if-eqz v0, :cond_1
 
     .line 19
     .line 20
+    const/4 v2, 0x4
+
     .line 21
-    iget-boolean v0, p0, Lcom/chess/assistant/home/CoordinatesActivity;->b2:Z
+    invoke-virtual {v0, v2}, Landroid/view/View;->setVisibility(I)V
 
     .line 22
     .line 23
-    if-eqz v0, :cond_0
-
     .line 24
-    .line 25
-    iget-object v0, p0, Lcom/chess/assistant/home/CoordinatesActivity;->c0:Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/chess/assistant/home/CoordinatesActivity;->uu()V
 
+    .line 25
     .line 26
     .line 27
-    invoke-virtual {p1, v0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+    iget-object v0, p0, Lcom/chess/assistant/home/CoordinatesActivity;->b1:Landroid/os/CountDownTimer;
 
     .line 28
     .line 29
-    .line 30
-    move-result v0
+    if-eqz v0, :cond_0
 
+    .line 30
     .line 31
-    iget-object v5, p0, Lcom/chess/assistant/home/CoordinatesActivity;->a1:Lfb0;
+    invoke-virtual {v0}, Landroid/os/CountDownTimer;->cancel()V
 
     .line 32
     .line 33
-    if-eqz v5, :cond_3
-
     .line 34
-    .line 35
-    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    :cond_0
+    new-instance v0, Lc20;
 
+    .line 35
     .line 36
+    invoke-direct {v0, p0}, Lc20;-><init>(Lcom/chess/assistant/home/CoordinatesActivity;)V
+
     .line 37
     .line 38
-    move-result-object v6
-
     .line 39
-    new-instance v7, Lyg1;
+    invoke-virtual {v0}, Landroid/os/CountDownTimer;->start()Landroid/os/CountDownTimer;
 
     .line 40
     .line 41
-    invoke-direct {v7, p1, v6}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
-
     .line 42
+    move-result-object v0
+
     .line 43
+    iput-object v0, p0, Lcom/chess/assistant/home/CoordinatesActivity;->b1:Landroid/os/CountDownTimer;
+
     .line 44
-    invoke-virtual {v5, v7}, Lfb0;->setFlash(Lyg1;)V
-
     .line 45
+    return-object v1
+
     .line 46
+    :cond_1
+    const-string p0, "start"
+
     .line 47
-    iget-object p1, p0, Lcom/chess/assistant/home/CoordinatesActivity;->a1:Lfb0;
-
     .line 48
-    .line 49
-    if-eqz p1, :cond_2
+    invoke-static {p0}, Lzq0;->d2(Ljava/lang/String;)V
 
+    .line 49
     .line 50
     .line 51
-    invoke-virtual {p1}, Landroid/view/View;->invalidate()V
+    const/4 p0, 0x0
 
     .line 52
+    throw p0
+
     .line 53
-    .line 54
-    iget-object p1, p0, Lcom/chess/assistant/home/CoordinatesActivity;->a1:Lfb0;
-
-    .line 55
-    .line 56
-    if-eqz p1, :cond_1
-
-    .line 57
-    .line 58
-    new-instance v3, Ly;
-
-    .line 59
-    .line 60
-    const/16 v4, 0xe
-
-    .line 61
-    .line 62
-    invoke-direct {v3, p0, v4}, Ly;-><init>(Ljava/lang/Object;B)V
-
-    .line 63
-    .line 64
-    .line 65
-    const-wide/16 v4, 0xdc
-
-    .line 66
-    .line 67
-    invoke-virtual {p1, v3, v4, v5}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
-
-    .line 68
-    .line 69
-    .line 70
-    if-eqz v0, :cond_0
-
-    .line 71
-    .line 72
-    iget p1, p0, Lcom/chess/assistant/home/CoordinatesActivity;->b3:I
-
-    .line 73
-    .line 74
-    add-int/2addr p1, v2
-
-    .line 75
-    iput p1, p0, Lcom/chess/assistant/home/CoordinatesActivity;->b3:I
-
-    .line 76
-    .line 77
-    invoke-virtual {p0}, Lcom/chess/assistant/home/CoordinatesActivity;->uu()V
-
-    .line 78
-    .line 79
-    .line 80
-    :cond_0
-    return-object v1
-
-    .line 81
-    :cond_1
-    invoke-static {v3}, Lyq0;->d2(Ljava/lang/String;)V
-
-    .line 82
-    .line 83
-    .line 84
-    throw v4
-
-    .line 85
-    :cond_2
-    invoke-static {v3}, Lyq0;->d2(Ljava/lang/String;)V
-
-    .line 86
-    .line 87
-    .line 88
-    throw v4
-
-    .line 89
-    :cond_3
-    invoke-static {v3}, Lyq0;->d2(Ljava/lang/String;)V
-
-    .line 90
-    .line 91
-    .line 92
-    throw v4
-
-    .line 93
     :pswitch_0
-    check-cast p1, Ljava/lang/Integer;
-
-    .line 94
-    .line 95
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
-
-    .line 96
-    .line 97
-    .line 98
-    move-result p1
-
-    .line 99
     sget v0, Lcom/chess/assistant/home/CoordinatesActivity;->c2:I
 
-    .line 100
-    .line 101
-    if-eqz p1, :cond_4
+    .line 54
+    .line 55
+    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
 
-    .line 102
-    .line 103
-    const/4 v2, 0x0
-
-    .line 104
-    :cond_4
-    iput-boolean v2, p0, Lcom/chess/assistant/home/CoordinatesActivity;->c1:Z
-
-    .line 105
-    .line 106
-    iget-object p1, p0, Lcom/chess/assistant/home/CoordinatesActivity;->a1:Lfb0;
-
-    .line 107
-    .line 108
-    if-eqz p1, :cond_5
-
-    .line 109
-    .line 110
-    invoke-virtual {p1, v2}, Lfb0;->setWhite(Z)V
-
-    .line 111
-    .line 112
-    .line 113
-    invoke-virtual {p0}, Lcom/chess/assistant/home/CoordinatesActivity;->vv()V
-
-    .line 114
-    .line 115
-    .line 116
+    .line 56
+    .line 57
+    .line 58
     return-object v1
 
-    .line 117
-    :cond_5
-    invoke-static {v3}, Lyq0;->d2(Ljava/lang/String;)V
-
-    .line 118
-    .line 119
-    .line 120
-    throw v4
-
-    .line 121
+    .line 59
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

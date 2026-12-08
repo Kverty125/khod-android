@@ -1,20 +1,26 @@
 package defpackage;
 
-import java.util.function.Supplier;
-import java.util.stream.IntStream;
+import java.util.concurrent.locks.LockSupport;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class tg implements Supplier {
-    public final /* synthetic */ byte a;
+public final class tg extends jj {
+    public final Thread f;
+    public final qd0 g;
 
-    @Override // java.util.function.Supplier
-    public final Object get() {
-        switch (this.a) {
-            case 0:
-                return IntStream.iterate(0, new vg((byte) 1)).limit(8L);
-            default:
-                return new o70();
+    public tg(n20 n20Var, Thread thread, qd0 qd0Var) {
+        super(n20Var, true);
+        this.f = thread;
+        this.g = qd0Var;
+    }
+
+    @Override // defpackage.xr0
+    public final void rr(Object obj) {
+        Thread threadCurrentThread = Thread.currentThread();
+        Thread thread = this.f;
+        if (zq0.a(threadCurrentThread, thread)) {
+            return;
         }
+        LockSupport.unpark(thread);
     }
 }

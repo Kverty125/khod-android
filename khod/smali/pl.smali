@@ -1,145 +1,251 @@
-.class public final enum Lpl;
-.super Ljava/lang/Enum;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final synthetic Lpl;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
 
 
-# static fields
-.field public static final enum c:Lpl;
+# instance fields
+.field public final synthetic c:B
 
-.field public static final enum d:Lpl;
-
-.field public static final enum e:Lpl;
-
-.field public static final synthetic f:[Lpl;
+.field public final synthetic d:Lhk0;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 5
+.method public synthetic constructor <init>(Lhk0;B)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lpl;
+    iput-byte p2, p0, Lpl;->c:B
 
     .line 2
     .line 3
-    const-string v1, "CONFIRM"
+    iput-object p1, p0, Lpl;->d:Lhk0;
 
     .line 4
     .line 5
-    const/4 v2, 0x0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 7
     .line 8
-    .line 9
-    sput-object v0, Lpl;->c:Lpl;
+    return-void
+.end method
 
+
+# virtual methods
+.method public final onClick(Landroid/view/View;)V
+    .locals 0
+
+    .line 1
+    iget-byte p1, p0, Lpl;->c:B
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lpl;->d:Lhk0;
+
+    .line 4
+    .line 5
+    packed-switch p1, :pswitch_data_0
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-interface {p0}, Lhk0;->a()Ljava/lang/Object;
+
+    .line 9
     .line 10
     .line 11
-    new-instance v1, Lpl;
+    return-void
 
     .line 12
-    .line 13
-    const-string v2, "ASK"
+    :pswitch_0
+    invoke-interface {p0}, Lhk0;->a()Ljava/lang/Object;
 
+    .line 13
     .line 14
     .line 15
-    const/4 v3, 0x1
+    return-void
 
     .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    :pswitch_1
+    invoke-interface {p0}, Lhk0;->a()Ljava/lang/Object;
 
     .line 17
     .line 18
     .line 19
-    sput-object v1, Lpl;->d:Lpl;
+    return-void
 
     .line 20
-    .line 21
-    new-instance v2, Lpl;
+    :pswitch_2
+    invoke-interface {p0}, Lhk0;->a()Ljava/lang/Object;
 
+    .line 21
     .line 22
     .line 23
-    const-string v3, "DONE"
+    return-void
 
     .line 24
+    :pswitch_3
+    invoke-interface {p0}, Lhk0;->a()Ljava/lang/Object;
+
     .line 25
-    const/4 v4, 0x2
-
     .line 26
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 27
-    .line 28
-    .line 29
-    sput-object v2, Lpl;->e:Lpl;
+    return-void
 
+    .line 28
+    :pswitch_4
+    invoke-interface {p0}, Lhk0;->a()Ljava/lang/Object;
+
+    .line 29
     .line 30
     .line 31
-    filled-new-array {v0, v1, v2}, [Lpl;
+    return-void
 
     .line 32
+    :pswitch_5
+    sget p1, Lcom/chess/assistant/play/StudyTreeActivity;->d2:I
+
     .line 33
     .line 34
-    move-result-object v0
+    invoke-interface {p0}, Lhk0;->a()Ljava/lang/Object;
 
     .line 35
-    sput-object v0, Lpl;->f:[Lpl;
-
     .line 36
     .line 37
-    invoke-static {v0}, Lr40;->qq([Ljava/lang/Enum;)Lhd0;
+    return-void
 
     .line 38
+    :pswitch_6
+    invoke-interface {p0}, Lhk0;->a()Ljava/lang/Object;
+
     .line 39
     .line 40
+    .line 41
     return-void
-.end method
 
-.method public static valueOf(Ljava/lang/String;)Lpl;
-    .locals 1
+    .line 42
+    :pswitch_7
+    invoke-interface {p0}, Lhk0;->a()Ljava/lang/Object;
 
-    .line 1
-    const-class v0, Lpl;
+    .line 43
+    .line 44
+    .line 45
+    return-void
 
-    .line 2
-    .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    .line 46
+    :pswitch_8
+    invoke-interface {p0}, Lhk0;->a()Ljava/lang/Object;
 
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
+    .line 47
+    .line 48
+    .line 49
+    return-void
 
-    .line 7
-    check-cast p0, Lpl;
+    .line 50
+    :pswitch_9
+    invoke-interface {p0}, Lhk0;->a()Ljava/lang/Object;
 
-    .line 8
-    .line 9
-    return-object p0
-.end method
+    .line 51
+    .line 52
+    .line 53
+    return-void
 
-.method public static values()[Lpl;
-    .locals 1
+    .line 54
+    :pswitch_a
+    invoke-interface {p0}, Lhk0;->a()Ljava/lang/Object;
 
-    .line 1
-    sget-object v0, Lpl;->f:[Lpl;
+    .line 55
+    .line 56
+    .line 57
+    return-void
 
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+    .line 58
+    :pswitch_b
+    invoke-interface {p0}, Lhk0;->a()Ljava/lang/Object;
 
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
+    .line 59
+    .line 60
+    .line 61
+    return-void
 
-    .line 7
-    check-cast v0, [Lpl;
+    .line 62
+    :pswitch_c
+    invoke-interface {p0}, Lhk0;->a()Ljava/lang/Object;
 
-    .line 8
-    .line 9
-    return-object v0
+    .line 63
+    .line 64
+    .line 65
+    return-void
+
+    .line 66
+    :pswitch_d
+    sget p1, Lcom/chess/assistant/play/FeedbackStudyActivity;->e2:I
+
+    .line 67
+    .line 68
+    invoke-interface {p0}, Lhk0;->a()Ljava/lang/Object;
+
+    .line 69
+    .line 70
+    .line 71
+    return-void
+
+    .line 72
+    :pswitch_e
+    invoke-interface {p0}, Lhk0;->a()Ljava/lang/Object;
+
+    .line 73
+    .line 74
+    .line 75
+    return-void
+
+    .line 76
+    :pswitch_f
+    sget-boolean p1, Lcom/chess/assistant/CaptureService;->M5:Z
+
+    .line 77
+    .line 78
+    invoke-interface {p0}, Lhk0;->a()Ljava/lang/Object;
+
+    .line 79
+    .line 80
+    .line 81
+    return-void
+
+    .line 82
+    :pswitch_10
+    invoke-interface {p0}, Lhk0;->a()Ljava/lang/Object;
+
+    .line 83
+    .line 84
+    .line 85
+    return-void
+
+    .line 86
+    nop
+
+    .line 87
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_10
+        :pswitch_f
+        :pswitch_e
+        :pswitch_d
+        :pswitch_c
+        :pswitch_b
+        :pswitch_a
+        :pswitch_9
+        :pswitch_8
+        :pswitch_7
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

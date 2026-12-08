@@ -1,45 +1,43 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import android.content.Context;
+import android.graphics.Color;
+import com.aero.khod.R;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ba0 {
-    public final da0 a;
-    public final boolean b;
-    public final String c;
+    public final boolean a;
+    public final int b;
+    public final int c;
+    public final int d;
+    public final float e;
 
-    public ba0(da0 da0Var, boolean z, String str, int i) {
-        da0Var = (i & 1) != 0 ? null : da0Var;
-        z = (i & 2) != 0 ? true : z;
-        str = (i & 4) != 0 ? null : str;
-        this.a = da0Var;
-        this.b = z;
-        this.c = str;
+    public ba0(Context context) {
+        boolean zB0 = sb2.b0(context.getTheme(), R.attr.elevationOverlayEnabled, false);
+        int iUu = kk2.uu(context, R.attr.elevationOverlayColor);
+        int iUu2 = kk2.uu(context, R.attr.elevationOverlayAccentColor);
+        int iUu3 = kk2.uu(context, R.attr.colorSurface);
+        float f = context.getResources().getDisplayMetrics().density;
+        this.a = zB0;
+        this.b = iUu;
+        this.c = iUu2;
+        this.d = iUu3;
+        this.e = f;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    public final int a(float f, int i) {
+        int i2;
+        if (!this.a || ez.e(i, 255) != this.d) {
+            return i;
         }
-        if (!(obj instanceof ba0)) {
-            return false;
+        float f2 = this.e;
+        float fMin = (f2 <= 0.0f || f <= 0.0f) ? 0.0f : Math.min(((((float) Math.log1p(f / f2)) * 4.5f) + 2.0f) / 100.0f, 1.0f);
+        int iAlpha = Color.alpha(i);
+        int iA2 = kk2.a2(ez.e(i, 255), this.b, fMin);
+        if (fMin > 0.0f && (i2 = this.c) != 0) {
+            iA2 = ez.c(ez.e(i2, 5), iA2);
         }
-        ba0 ba0Var = (ba0) obj;
-        return yq0.a(this.a, ba0Var.a) && this.b == ba0Var.b && yq0.a(this.c, ba0Var.c);
-    }
-
-    public final int hashCode() {
-        da0 da0Var = this.a;
-        int iE = fy1.e((da0Var == null ? 0 : da0Var.hashCode()) * 31, 31, this.b);
-        String str = this.c;
-        return iE + (str != null ? str.hashCode() : 0);
-    }
-
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("Decision(tap=");
-        sb.append(this.a);
-        sb.append(", block=");
-        sb.append(this.b);
-        sb.append(", rules=");
-        return fy1.pp(sb, this.c, ")");
+        return ez.e(iA2, iAlpha);
     }
 }

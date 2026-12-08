@@ -1,42 +1,31 @@
-.class public abstract Lp82;
-.super Landroid/content/ContextWrapper;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final Lp82;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# static fields
-.field public static final a:Ljava/lang/Object;
+# instance fields
+.field public final a:Ljava/util/ArrayList;
+
+.field public final b:Z
 
 
 # direct methods
-.method public static a(Landroid/content/Context;)V
-    .locals 1
+.method public constructor <init>(Ljava/util/ArrayList;Z)V
+    .locals 0
 
     .line 1
-    invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    move-result-object v0
+    iput-object p1, p0, Lp82;->a:Ljava/util/ArrayList;
 
     .line 5
-    instance-of v0, v0, Lr82;
-
     .line 6
+    iput-boolean p2, p0, Lp82;->b:Z
+
     .line 7
-    if-nez v0, :cond_0
-
     .line 8
-    .line 9
-    invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
-
-    .line 10
-    .line 11
-    .line 12
-    sget p0, Lpd2;->a:I
-
-    .line 13
-    .line 14
-    :cond_0
     return-void
 .end method

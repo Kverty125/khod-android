@@ -1,28 +1,44 @@
 package defpackage;
 
-import java.util.concurrent.ScheduledFuture;
+import android.os.Trace;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class bn implements i81 {
-    public final /* synthetic */ byte a;
-    public final Object b;
+public final class bn implements Runnable {
+    public final /* synthetic */ byte c = 1;
 
-    public /* synthetic */ bn(Object obj, byte b) {
-        this.a = b;
-        this.b = obj;
+    public /* synthetic */ bn() {
     }
 
-    public final String toString() {
-        byte b = this.a;
-        Object obj = this.b;
-        switch (b) {
+    private final void a() {
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        switch (this.c) {
             case 0:
-                return "CancelFutureOnCancel[" + ((ScheduledFuture) obj) + ']';
+                return;
             case 1:
-                return "CancelHandler.UserSupplied[" + ((rk0) obj).getClass().getSimpleName() + '@' + r40.ww(this) + ']';
+                try {
+                    int i = w92.a;
+                    Trace.beginSection("EmojiCompat.EmojiCompatInitializer.run");
+                    if (na0.kk != null) {
+                        na0.a().c();
+                        break;
+                    }
+                    return;
+                } finally {
+                    int i2 = w92.a;
+                    Trace.endSection();
+                }
             default:
-                return "DisposeOnCancel[" + ((qd0) obj) + ']';
+                throw null;
         }
+    }
+
+    public bn(lm2 lm2Var) {
+    }
+
+    public bn(d71 d71Var, int i) {
     }
 }

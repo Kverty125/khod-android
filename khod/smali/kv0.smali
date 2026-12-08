@@ -1,109 +1,29 @@
-.class public final Lkv0;
+.class public abstract Lkv0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Landroid/widget/AbsListView$OnScrollListener;
-
-
-# instance fields
-.field public final synthetic a:Lmv0;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # direct methods
-.method public constructor <init>(Lmv0;)V
+.method public static a(Landroid/widget/PopupWindow;Landroid/graphics/Rect;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {p0, p1}, Landroid/widget/PopupWindow;->setEpicenterBounds(Landroid/graphics/Rect;)V
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lkv0;->a:Lmv0;
-
-    .line 5
-    .line 6
     return-void
 .end method
 
-
-# virtual methods
-.method public final onScroll(Landroid/widget/AbsListView;III)V
+.method public static b(Landroid/widget/PopupWindow;Z)V
     .locals 0
 
     .line 1
-    return-void
-.end method
-
-.method public final onScrollStateChanged(Landroid/widget/AbsListView;I)V
-    .locals 2
-
-    .line 1
-    iget-object p0, p0, Lkv0;->a:Lmv0;
+    invoke-virtual {p0, p1}, Landroid/widget/PopupWindow;->setIsClippedToScreen(Z)V
 
     .line 2
     .line 3
-    iget-object p1, p0, Lmv0;->tt:Liv0;
-
     .line 4
-    .line 5
-    iget-object v0, p0, Lmv0;->a1:Ly5;
-
-    .line 6
-    .line 7
-    const/4 v1, 0x1
-
-    .line 8
-    if-ne p2, v1, :cond_1
-
-    .line 9
-    .line 10
-    invoke-virtual {v0}, Landroid/widget/PopupWindow;->getInputMethodMode()I
-
-    .line 11
-    .line 12
-    .line 13
-    move-result p2
-
-    .line 14
-    const/4 v1, 0x2
-
-    .line 15
-    if-ne p2, v1, :cond_0
-
-    .line 16
-    .line 17
-    return-void
-
-    .line 18
-    :cond_0
-    invoke-virtual {v0}, Landroid/widget/PopupWindow;->getContentView()Landroid/view/View;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object p2
-
-    .line 22
-    if-eqz p2, :cond_1
-
-    .line 23
-    .line 24
-    iget-object p0, p0, Lmv0;->xx:Landroid/os/Handler;
-
-    .line 25
-    .line 26
-    invoke-virtual {p0, p1}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
-
-    .line 27
-    .line 28
-    .line 29
-    invoke-virtual {p1}, Liv0;->run()V
-
-    .line 30
-    .line 31
-    .line 32
-    :cond_1
     return-void
 .end method

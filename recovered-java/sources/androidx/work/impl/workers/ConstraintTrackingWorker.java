@@ -3,24 +3,24 @@ package androidx.work.impl.workers;
 import android.content.Context;
 import android.os.Build;
 import androidx.work.WorkerParameters;
-import defpackage.a10;
-import defpackage.f10;
+import defpackage.aw1;
+import defpackage.b10;
+import defpackage.by0;
 import defpackage.g10;
-import defpackage.rd1;
-import defpackage.tv1;
-import defpackage.uh2;
-import defpackage.uv0;
-import defpackage.xx0;
-import defpackage.y;
+import defpackage.h10;
+import defpackage.oi2;
+import defpackage.wd1;
+import defpackage.xv0;
+import defpackage.z;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ConstraintTrackingWorker extends uv0 implements rd1 {
+public final class ConstraintTrackingWorker extends xv0 implements wd1 {
     public final WorkerParameters g;
     public final Object h;
     public volatile boolean ii;
-    public final tv1 jj;
-    public uv0 kk;
+    public final aw1 jj;
+    public xv0 kk;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public ConstraintTrackingWorker(Context context, WorkerParameters workerParameters) {
@@ -29,37 +29,37 @@ public final class ConstraintTrackingWorker extends uv0 implements rd1 {
         workerParameters.getClass();
         this.g = workerParameters;
         this.h = new Object();
-        this.jj = new tv1();
+        this.jj = new aw1();
     }
 
-    @Override // defpackage.rd1
-    public final void b(uh2 uh2Var, g10 g10Var) {
-        g10Var.getClass();
-        xx0 xx0VarC = xx0.c();
-        String str = a10.a;
-        uh2Var.toString();
-        xx0VarC.getClass();
-        if (g10Var instanceof f10) {
+    @Override // defpackage.wd1
+    public final void b(oi2 oi2Var, h10 h10Var) {
+        h10Var.getClass();
+        by0 by0VarC = by0.c();
+        String str = b10.a;
+        oi2Var.toString();
+        by0VarC.getClass();
+        if (h10Var instanceof g10) {
             synchronized (this.h) {
                 this.ii = true;
             }
         }
     }
 
-    @Override // defpackage.uv0
+    @Override // defpackage.xv0
     public final void c() {
-        uv0 uv0Var = this.kk;
-        if (uv0Var == null || uv0Var.e != -256) {
+        xv0 xv0Var = this.kk;
+        if (xv0Var == null || xv0Var.e != -256) {
             return;
         }
-        uv0Var.e(Build.VERSION.SDK_INT >= 31 ? this.e : 0);
+        xv0Var.e(Build.VERSION.SDK_INT >= 31 ? this.e : 0);
     }
 
-    @Override // defpackage.uv0
-    public final tv1 d() {
-        this.d.c.execute(new y(this, (byte) 12));
-        tv1 tv1Var = this.jj;
-        tv1Var.getClass();
-        return tv1Var;
+    @Override // defpackage.xv0
+    public final aw1 d() {
+        this.d.c.execute(new z(this, (byte) 12));
+        aw1 aw1Var = this.jj;
+        aw1Var.getClass();
+        return aw1Var;
     }
 }

@@ -1,61 +1,78 @@
 package defpackage;
 
-import java.util.Iterator;
-import java.util.Set;
+import java.util.Comparator;
+import java.util.LinkedHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class mw {
-    public final ph a;
-    public final float[][] b;
-    public final float[][] c;
-    public final float[][] d;
-    public final float[][] e;
-    public final boolean[] f;
-    public final Set g;
-    public final int h;
-    public final float[][] ii;
-    public final float[][] jj;
-    public final float[][] kk;
-    public final o32 ll;
+public final class mw implements Comparator {
+    public final /* synthetic */ byte a;
+    public final /* synthetic */ Object b;
+    public final /* synthetic */ Object c;
 
-    public mw(ph phVar, float[][] fArr, float[][] fArr2, float[][] fArr3, float[][] fArr4, boolean[] zArr, Set set, int i, float[][] fArr5, float[][] fArr6) {
-        double d;
-        phVar.getClass();
-        fArr.getClass();
-        fArr2.getClass();
-        fArr3.getClass();
-        fArr4.getClass();
-        zArr.getClass();
-        set.getClass();
-        this.a = phVar;
-        this.b = fArr;
-        this.c = fArr2;
-        this.d = fArr3;
-        this.e = fArr4;
-        this.f = zArr;
-        this.g = set;
-        this.h = i;
-        this.ii = fArr5;
-        this.jj = fArr6;
-        float[][] fArr7 = new float[2][];
-        for (int i2 = 0; i2 < 2; i2++) {
-            float[] fArr8 = new float[3];
-            for (int i3 = 0; i3 < 3; i3++) {
-                Iterator it = new sq0(0, 3, 1).iterator();
-                while (true) {
-                    rq0 rq0Var = (rq0) it;
-                    d = rq0Var.e ? d + ((double) this.d[i2][(rq0Var.nextInt() * 3) + i3]) : 0.0d;
-                }
-                fArr8[i3] = ((float) d) / 4.0f;
-            }
-            fArr7[i2] = fArr8;
-        }
-        this.kk = fArr7;
-        this.ll = new o32(new w((Object) this, (byte) 8));
+    public /* synthetic */ mw(Object obj, Object obj2, byte b) {
+        this.a = b;
+        this.b = obj;
+        this.c = obj2;
     }
 
-    public /* synthetic */ mw(ph phVar, float[][] fArr, float[][] fArr2, float[][] fArr3, float[][] fArr4, boolean[] zArr, Set set, int i) {
-        this(phVar, fArr, fArr2, fArr3, fArr4, zArr, set, i, null, null);
+    @Override // java.util.Comparator
+    public final int compare(Object obj, Object obj2) {
+        byte b = this.a;
+        Object obj3 = this.b;
+        Object obj4 = this.c;
+        switch (b) {
+            case 0:
+                float[] fArr = (float[]) obj4;
+                float[][] fArr2 = ((nw) obj3).b;
+                int iIntValue = ((Number) obj).intValue();
+                float fAbs = 0.0f;
+                float fAbs2 = 0.0f;
+                for (int i = 0; i < 256; i++) {
+                    float[] fArr3 = fArr2[iIntValue];
+                    int i2 = i * 3;
+                    fArr3.getClass();
+                    fArr.getClass();
+                    fAbs2 += Math.abs(fArr3[i2 + 2] - fArr[2]) + ty1.c(fArr3[i2 + 1], fArr[1], Math.abs(fArr3[i2] - fArr[0]));
+                }
+                Float fValueOf = Float.valueOf(fAbs2);
+                int iIntValue2 = ((Number) obj2).intValue();
+                for (int i3 = 0; i3 < 256; i3++) {
+                    float[] fArr4 = fArr2[iIntValue2];
+                    int i4 = i3 * 3;
+                    fArr4.getClass();
+                    fArr.getClass();
+                    fAbs += Math.abs(fArr4[i4 + 2] - fArr[2]) + ty1.c(fArr4[i4 + 1], fArr[1], Math.abs(fArr4[i4] - fArr[0]));
+                }
+                return fValueOf.compareTo(Float.valueOf(fAbs));
+            case 1:
+                kx1 kx1Var = ((oo0) obj4).f;
+                int iCompare = ((t62) obj3).compare(obj, obj2);
+                if (iCompare != 0) {
+                    return iCompare;
+                }
+                mq1 mq1Var = kh.a;
+                return Integer.valueOf(kh.b1(kx1Var, (dz1) obj)).compareTo(Integer.valueOf(kh.b1(kx1Var, (dz1) obj2)));
+            case 2:
+                LinkedHashMap linkedHashMap = (LinkedHashMap) obj4;
+                int iCompare2 = ((em) obj3).compare(obj, obj2);
+                if (iCompare2 != 0) {
+                    return iCompare2;
+                }
+                qa2 qa2Var = (qa2) linkedHashMap.get(((ma2) obj).a);
+                Integer numValueOf = qa2Var != null ? Integer.valueOf(qa2Var.a) : 0;
+                qa2 qa2Var2 = (qa2) linkedHashMap.get(((ma2) obj2).a);
+                return numValueOf.compareTo(qa2Var2 != null ? Integer.valueOf(qa2Var2.a) : 0);
+            default:
+                LinkedHashMap linkedHashMap2 = (LinkedHashMap) obj4;
+                int iCompare3 = ((mw) obj3).compare(obj, obj2);
+                if (iCompare3 != 0) {
+                    return iCompare3;
+                }
+                qa2 qa2Var3 = (qa2) linkedHashMap2.get(((ma2) obj).a);
+                Long lValueOf = qa2Var3 != null ? Long.valueOf(qa2Var3.b) : 0L;
+                qa2 qa2Var4 = (qa2) linkedHashMap2.get(((ma2) obj2).a);
+                return lValueOf.compareTo(qa2Var4 != null ? Long.valueOf(qa2Var4.b) : 0L);
+        }
     }
 }

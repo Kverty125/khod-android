@@ -1,82 +1,182 @@
-.class public abstract Lef2;
+.class public final Lef2;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+
+# static fields
+.field public static final d:Ljava/util/ArrayList;
+
+
+# instance fields
+.field public a:Ljava/util/WeakHashMap;
+
+.field public b:Landroid/util/SparseArray;
+
+.field public c:Ljava/lang/ref/WeakReference;
 
 
 # direct methods
-.method public static a(Landroid/view/View;Landroid/graphics/Rect;Landroid/graphics/Rect;)V
-    .locals 2
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    new-instance v0, Landroid/view/WindowInsets$Builder;
+    new-instance v0, Ljava/util/ArrayList;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Landroid/view/WindowInsets$Builder;-><init>()V
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
     .line 4
     .line 5
     .line 6
-    invoke-static {p1}, Landroid/graphics/Insets;->of(Landroid/graphics/Rect;)Landroid/graphics/Insets;
+    sput-object v0, Lef2;->d:Ljava/util/ArrayList;
 
     .line 7
     .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Landroid/view/View;)Landroid/view/View;
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lef2;->a:Ljava/util/WeakHashMap;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_2
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Ljava/util/WeakHashMap;->containsKey(Ljava/lang/Object;)Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
     .line 9
-    move-result-object v1
+    if-eqz v0, :cond_2
 
     .line 10
-    invoke-virtual {v0, v1}, Landroid/view/WindowInsets$Builder;->setSystemWindowInsets(Landroid/graphics/Insets;)Landroid/view/WindowInsets$Builder;
-
     .line 11
+    instance-of v0, p1, Landroid/view/ViewGroup;
+
     .line 12
     .line 13
-    move-result-object v0
+    if-eqz v0, :cond_1
 
     .line 14
-    invoke-virtual {v0}, Landroid/view/WindowInsets$Builder;->build()Landroid/view/WindowInsets;
-
     .line 15
-    .line 16
-    .line 17
-    move-result-object v0
+    move-object v0, p1
 
+    .line 16
+    check-cast v0, Landroid/view/ViewGroup;
+
+    .line 17
     .line 18
-    invoke-virtual {p0, v0, p2}, Landroid/view/View;->computeSystemWindowInsets(Landroid/view/WindowInsets;Landroid/graphics/Rect;)Landroid/view/WindowInsets;
+    invoke-virtual {v0}, Landroid/view/ViewGroup;->getChildCount()I
 
     .line 19
     .line 20
     .line 21
-    move-result-object p0
+    move-result v1
 
     .line 22
-    invoke-virtual {p0}, Landroid/view/WindowInsets;->getSystemWindowInsets()Landroid/graphics/Insets;
+    add-int/lit8 v1, v1, -0x1
 
     .line 23
     .line 24
-    .line 25
-    move-result-object p0
+    :goto_0
+    if-ltz v1, :cond_1
 
+    .line 25
     .line 26
-    iget p2, p0, Landroid/graphics/Insets;->left:I
+    invoke-virtual {v0, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
     .line 27
     .line 28
-    iget v0, p0, Landroid/graphics/Insets;->top:I
-
     .line 29
+    move-result-object v2
+
     .line 30
-    iget v1, p0, Landroid/graphics/Insets;->right:I
+    invoke-virtual {p0, v2}, Lef2;->a(Landroid/view/View;)Landroid/view/View;
 
     .line 31
     .line 32
-    iget p0, p0, Landroid/graphics/Insets;->bottom:I
-
     .line 33
+    move-result-object v2
+
     .line 34
-    invoke-virtual {p1, p2, v0, v1, p0}, Landroid/graphics/Rect;->set(IIII)V
+    if-eqz v2, :cond_0
 
     .line 35
     .line 36
+    return-object v2
+
     .line 37
-    return-void
+    :cond_0
+    add-int/lit8 v1, v1, -0x1
+
+    .line 38
+    .line 39
+    goto :goto_0
+
+    .line 40
+    :cond_1
+    const p0, 0x7f0a0249
+
+    .line 41
+    .line 42
+    .line 43
+    invoke-virtual {p1, p0}, Landroid/view/View;->getTag(I)Ljava/lang/Object;
+
+    .line 44
+    .line 45
+    .line 46
+    move-result-object p0
+
+    .line 47
+    check-cast p0, Ljava/util/ArrayList;
+
+    .line 48
+    .line 49
+    if-eqz p0, :cond_2
+
+    .line 50
+    .line 51
+    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
+
+    .line 52
+    .line 53
+    .line 54
+    move-result p1
+
+    .line 55
+    add-int/lit8 p1, p1, -0x1
+
+    .line 56
+    .line 57
+    if-ltz p1, :cond_2
+
+    .line 58
+    .line 59
+    invoke-static {p1, p0}, Lty1;->jj(ILjava/util/ArrayList;)Ljava/lang/ClassCastException;
+
+    .line 60
+    .line 61
+    .line 62
+    move-result-object p0
+
+    .line 63
+    throw p0
+
+    .line 64
+    :cond_2
+    const/4 p0, 0x0
+
+    .line 65
+    return-object p0
 .end method

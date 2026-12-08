@@ -1,57 +1,38 @@
 package defpackage;
 
-import java.util.ArrayList;
-import java.util.Set;
+import android.content.pm.PackageManager;
+import java.util.LinkedHashMap;
+import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class r70 implements g11 {
-    public final int a;
-    public final String b;
-    public j80 c;
-    public l80 d;
+public abstract class r70 {
+    public static final LinkedHashMap a;
 
-    public r70(int i, String str, String str2) {
-        str.getClass();
-        str2.getClass();
-        this.a = i;
-        this.b = str;
+    static {
+        dh1[] dh1VarArr = {new dh1("pl.lukok.draughts", "lk"), new dh1("com.gamovation.quickcheckers", "qc"), new dh1("com.alignit.checkers", "al"), new dh1("com.miniclip.checkers", "mc"), new dh1("mkisly.checkers.damas.brazilian", "mk"), new dh1("air.br.com.damas.mobile", "bd"), new dh1("checkers.online.play.draughts.game.damas.dame", "oo"), new dh1("com.damasbrasileiras.pro", "db"), new dh1("draughts.checkers.dama.damas", "dd"), new dh1("com.han.checkers", "hn"), new dh1("ts.zac.br.dm", "zc"), new dh1("com.donkeycat.checkers", "dk"), new dh1("com.watermelonlab.draughtsonline", "wm"), new dh1("st.ows.checkers", "ow"), new dh1("net.elvista.checkers", "ev"), new dh1("com.dimcoms.checkers", "dc")};
+        LinkedHashMap linkedHashMap = new LinkedHashMap(b11.g3(16));
+        b11.i2(dh1VarArr, linkedHashMap);
+        a = linkedHashMap;
     }
 
-    /* JADX WARN: Code duplicated, block: B:14:0x001e  */
-    @Override // defpackage.g11
-    public final String a(kw0 kw0Var, long j, gk0 gk0Var) {
-        iw0 iw0Var = kw0Var instanceof iw0 ? (iw0) kw0Var : null;
-        if (iw0Var != null) {
-            l80 l80Var = iw0Var.a;
-            j80 j80Var = this.c;
-            if (j80Var == null) {
-                j80Var = new j80(l80Var);
-                this.c = j80Var;
-                this.d = l80Var;
-            } else {
-                if (!yq0.a(this.d, l80Var)) {
-                    j80Var = null;
-                }
-                if (j80Var == null) {
-                    j80Var = new j80(l80Var);
-                    this.c = j80Var;
-                    this.d = l80Var;
-                }
+    public static String a(PackageManager packageManager) {
+        Object ur1Var;
+        LinkedHashMap linkedHashMap = new LinkedHashMap();
+        for (Map.Entry entry : a.entrySet()) {
+            try {
+                ur1Var = packageManager.getPackageInfo((String) entry.getKey(), 0);
+            } catch (Throwable th) {
+                ur1Var = new ur1(th);
             }
-            j80 j80Var2 = j80Var;
-            k80 k80VarMm = iw0Var.mm();
-            ArrayList arrayListLl = iw0Var.ll();
-            d80.h.getClass();
-            d80 d80VarH1 = rn0.h1(this.a);
-            n80.c.getClass();
-            n80 n80VarH2 = ks1.h2(this.b);
-            Set set = j80.e;
-            i80 i80VarE = j80Var2.e(k80VarMm, arrayListLl, d80VarH1, n80VarH2, j, null);
-            if (i80VarE != null) {
-                return y8.we(i80VarE.a, "-", null, 62);
+            if (!(ur1Var instanceof ur1)) {
+                linkedHashMap.put(entry.getKey(), entry.getValue());
             }
         }
-        return null;
+        String strAs = uy.as(linkedHashMap.values(), ",", null, null, null, 62);
+        if (strAs.length() == 0) {
+            strAs = "none";
+        }
+        return u02.F(strAs, 48);
     }
 }

@@ -1,19 +1,25 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
-/* JADX INFO: loaded from: classes.dex */
-public final class f71 {
-    public final double a;
-    public final double b;
-    public final double c;
-    public final double d;
-    public final double e;
+import android.os.Parcel;
+import android.os.Parcelable;
+import android.view.View;
 
-    public f71(double d, double d2, double d3, double d4, double d5) {
-        this.a = d;
-        this.b = d2;
-        this.c = d3;
-        this.d = d4;
-        this.e = d5;
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
+/* JADX INFO: loaded from: classes.dex */
+public final class f71 extends View.BaseSavedState {
+    public static final Parcelable.Creator<f71> CREATOR = new o0((byte) 10);
+    public int c;
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("HorizontalScrollView.SavedState{");
+        sb.append(Integer.toHexString(System.identityHashCode(this)));
+        sb.append(" scrollPosition=");
+        return vj0.pp(sb, this.c, "}");
+    }
+
+    @Override // android.view.View.BaseSavedState, android.view.AbsSavedState, android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        super.writeToParcel(parcel, i);
+        parcel.writeInt(this.c);
     }
 }

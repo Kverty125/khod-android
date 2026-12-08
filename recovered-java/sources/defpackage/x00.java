@@ -1,28 +1,25 @@
 package defpackage;
 
-import android.content.BroadcastReceiver;
-import android.content.Context;
-import android.content.Intent;
-import androidx.work.impl.background.systemalarm.SystemAlarmService;
-import java.util.Objects;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class x00 extends BroadcastReceiver {
-    public static final /* synthetic */ int a = 0;
+public abstract class x00 {
+    public final z00 a;
 
-    static {
-        xx0.d("ConstraintProxy");
+    public x00(z00 z00Var) {
+        this.a = z00Var;
     }
 
-    @Override // android.content.BroadcastReceiver
-    public final void onReceive(Context context, Intent intent) {
-        xx0 xx0VarC = xx0.c();
-        Objects.toString(intent);
-        xx0VarC.getClass();
-        String str = kz.h;
-        Intent intent2 = new Intent(context, (Class<?>) SystemAlarmService.class);
-        intent2.setAction("ACTION_CONSTRAINTS_CHANGED");
-        context.startService(intent2);
+    public int a() {
+        return 7;
+    }
+
+    public boolean b(oi2 oi2Var) {
+        return oi2Var.jj.a == 5;
+    }
+
+    public boolean c(Object obj) {
+        c81 c81Var = (c81) obj;
+        c81Var.getClass();
+        return (c81Var.a && c81Var.c) ? false : true;
     }
 }

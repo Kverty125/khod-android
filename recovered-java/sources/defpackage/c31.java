@@ -1,18 +1,24 @@
 package defpackage;
 
-import android.widget.PopupWindow;
+import android.view.ActionProvider;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class c31 implements PopupWindow.OnDismissListener {
-    public final /* synthetic */ d31 c;
+public final class c31 implements ActionProvider.VisibilityListener {
+    public cg a;
+    public final ActionProvider b;
 
-    public c31(d31 d31Var) {
-        this.c = d31Var;
+    public c31(f31 f31Var, ActionProvider actionProvider) {
+        this.b = actionProvider;
     }
 
-    @Override // android.widget.PopupWindow.OnDismissListener
-    public final void onDismiss() {
-        this.c.c();
+    @Override // android.view.ActionProvider.VisibilityListener
+    public final void onActionProviderVisibilityChanged(boolean z) {
+        cg cgVar = this.a;
+        if (cgVar != null) {
+            y21 y21Var = ((b31) cgVar.d).nn;
+            y21Var.h = true;
+            y21Var.pp(true);
+        }
     }
 }

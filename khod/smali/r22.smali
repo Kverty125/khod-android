@@ -1,88 +1,145 @@
-.class public final Lr22;
-.super Lt10;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final enum Lr22;
+.super Ljava/lang/Enum;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# instance fields
-.field public f:Z
+# static fields
+.field public static final enum c:Lr22;
 
-.field public g:Z
+.field public static final enum d:Lr22;
 
-.field public h:Lr51;
+.field public static final enum e:Lr22;
 
-.field public ii:Ljava/lang/String;
-
-.field public jj:Ljava/util/List;
-
-.field public kk:I
-
-.field public ll:I
-
-.field public mm:Z
-
-.field public synthetic nn:Ljava/lang/Object;
-
-.field public final synthetic oo:Lu22;
-
-.field public pp:I
+.field public static final synthetic f:[Lr22;
 
 
 # direct methods
-.method public constructor <init>(Lu22;Lt10;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 5
 
     .line 1
-    iput-object p1, p0, Lr22;->oo:Lu22;
+    new-instance v0, Lr22;
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, Lt10;-><init>(Ls10;)V
+    const-string v1, "PRO_ONLY"
 
     .line 4
     .line 5
-    .line 6
-    return-void
-.end method
-
-
-# virtual methods
-.method public final kk(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
-
-    .line 1
-    iput-object p1, p0, Lr22;->nn:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    iget p1, p0, Lr22;->pp:I
-
-    .line 4
-    .line 5
-    const/high16 v0, -0x80000000
+    const/4 v2, 0x0
 
     .line 6
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 7
-    or-int/2addr p1, v0
-
     .line 8
-    iput p1, p0, Lr22;->pp:I
-
     .line 9
+    sput-object v0, Lr22;->c:Lr22;
+
     .line 10
-    iget-object p1, p0, Lr22;->oo:Lu22;
-
     .line 11
-    .line 12
-    const/4 v0, 0x0
+    new-instance v1, Lr22;
 
+    .line 12
     .line 13
-    invoke-virtual {p1, v0, p0}, Lu22;->f(ZLt10;)Ljava/lang/Object;
+    const-string v2, "TOO_MANY"
 
     .line 14
     .line 15
+    const/4 v3, 0x1
+
     .line 16
-    move-result-object p0
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 17
+    .line 18
+    .line 19
+    sput-object v1, Lr22;->d:Lr22;
+
+    .line 20
+    .line 21
+    new-instance v2, Lr22;
+
+    .line 22
+    .line 23
+    const-string v3, "LAST_ONE"
+
+    .line 24
+    .line 25
+    const/4 v4, 0x2
+
+    .line 26
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 27
+    .line 28
+    .line 29
+    sput-object v2, Lr22;->e:Lr22;
+
+    .line 30
+    .line 31
+    filled-new-array {v0, v1, v2}, [Lr22;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object v0
+
+    .line 35
+    sput-object v0, Lr22;->f:[Lr22;
+
+    .line 36
+    .line 37
+    invoke-static {v0}, Ls40;->qq([Ljava/lang/Enum;)Lid0;
+
+    .line 38
+    .line 39
+    .line 40
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lr22;
+    .locals 1
+
+    .line 1
+    const-class v0, Lr22;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Lr22;
+
+    .line 8
+    .line 9
     return-object p0
+.end method
+
+.method public static values()[Lr22;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lr22;->f:[Lr22;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lr22;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

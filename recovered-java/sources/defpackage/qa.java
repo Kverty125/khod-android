@@ -1,40 +1,33 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class qa {
-    public final oa a;
-    public final ra b;
-    public final int c;
+public enum qa {
+    d("service_unavailable"),
+    e("service_changed"),
+    f("stopped"),
+    g("paused"),
+    h("disabled"),
+    ii("attempt_ended"),
+    jj("app_changed"),
+    kk("orientation_changed"),
+    ll("board_moved"),
+    mm("position_changed"),
+    nn("state_changed"),
+    oo("invalid_target"),
+    pp("outside_screen"),
+    qq("dispatch_refused"),
+    rr("android_cancelled"),
+    ss("dispatch_exception"),
+    tt("target_missing"),
+    uu("focus_lost"),
+    vv("promotion_missing"),
+    ww("promotion_failed"),
+    xx("empty_path");
 
-    public qa(oa oaVar, ra raVar, int i) {
-        oaVar.getClass();
-        this.a = oaVar;
-        this.b = raVar;
-        this.c = i;
-    }
+    public final String c;
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof qa)) {
-            return false;
-        }
-        qa qaVar = (qa) obj;
-        return this.a == qaVar.a && this.b == qaVar.b && this.c == qaVar.c;
-    }
-
-    public final int hashCode() {
-        return Integer.hashCode(this.c) + ((this.b.hashCode() + (this.a.hashCode() * 31)) * 31);
-    }
-
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("AutoPlayGestureFailure(reason=");
-        sb.append(this.a);
-        sb.append(", stage=");
-        sb.append(this.b);
-        sb.append(", step=");
-        return uj0.pp(sb, this.c, ")");
+    qa(String str) {
+        this.c = str;
     }
 }

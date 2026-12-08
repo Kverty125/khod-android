@@ -1,38 +1,45 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ca0 {
-    public static final ca0 c;
-    public static final ca0 d;
-    public static final ca0 e;
-    public static final ca0 f;
-    public static final ca0 g;
-    public static final /* synthetic */ ca0[] h;
+    public final ea0 a;
+    public final boolean b;
+    public final String c;
 
-    static {
-        ca0 ca0Var = new ca0("IDLE", 0);
-        c = ca0Var;
-        ca0 ca0Var2 = new ca0("HELP", 1);
-        d = ca0Var2;
-        ca0 ca0Var3 = new ca0("RETURN", 2);
-        e = ca0Var3;
-        ca0 ca0Var4 = new ca0("VERIFIED", 3);
-        f = ca0Var4;
-        ca0 ca0Var5 = new ca0("FAILED", 4);
-        g = ca0Var5;
-        ca0[] ca0VarArr = {ca0Var, ca0Var2, ca0Var3, ca0Var4, ca0Var5};
-        h = ca0VarArr;
-        r40.qq(ca0VarArr);
+    public ca0(ea0 ea0Var, boolean z, String str, int i) {
+        ea0Var = (i & 1) != 0 ? null : ea0Var;
+        z = (i & 2) != 0 ? true : z;
+        str = (i & 4) != 0 ? null : str;
+        this.a = ea0Var;
+        this.b = z;
+        this.c = str;
     }
 
-    public static ca0 valueOf(String str) {
-        return (ca0) Enum.valueOf(ca0.class, str);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof ca0)) {
+            return false;
+        }
+        ca0 ca0Var = (ca0) obj;
+        return zq0.a(this.a, ca0Var.a) && this.b == ca0Var.b && zq0.a(this.c, ca0Var.c);
     }
 
-    public static ca0[] values() {
-        return (ca0[]) h.clone();
+    public final int hashCode() {
+        ea0 ea0Var = this.a;
+        int iE = ty1.e((ea0Var == null ? 0 : ea0Var.hashCode()) * 31, 31, this.b);
+        String str = this.c;
+        return iE + (str != null ? str.hashCode() : 0);
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("Decision(tap=");
+        sb.append(this.a);
+        sb.append(", block=");
+        sb.append(this.b);
+        sb.append(", rules=");
+        return ty1.pp(sb, this.c, ")");
     }
 }

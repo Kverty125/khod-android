@@ -1,73 +1,65 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import com.chess.assistant.CaptureService;
+import com.chess.assistant.classroom.ClassroomActivity;
+import com.chess.assistant.engines.EngineMatchActivity;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class fq {
-    public final String a;
-    public final String b;
-    public final String c;
-    public final Integer d;
-    public final String e;
-    public final v62 f;
-    public final String g;
-    public final boolean h;
-    public final String ii;
-    public final y52 jj;
+public final /* synthetic */ class fq implements sk0 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ iq1 d;
 
-    public fq(String str, String str2, String str3, Integer num, String str4, v62 v62Var, String str5, boolean z, String str6, y52 y52Var) {
-        this.a = str;
-        this.b = str2;
-        this.c = str3;
-        this.d = num;
-        this.e = str4;
-        this.f = v62Var;
-        this.g = str5;
-        this.h = z;
-        this.ii = str6;
-        this.jj = y52Var;
+    public /* synthetic */ fq(iq1 iq1Var, byte b) {
+        this.c = b;
+        this.d = iq1Var;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // defpackage.sk0
+    public final Object h(Object obj) {
+        byte b = this.c;
+        iq1 iq1Var = this.d;
+        switch (b) {
+            case 0:
+                vy1 vy1Var = (vy1) obj;
+                boolean z = CaptureService.M5;
+                vy1Var.getClass();
+                iq1Var.c = vy1Var;
+                break;
+            case 1:
+                vy1 vy1Var2 = (vy1) obj;
+                boolean z2 = CaptureService.M5;
+                vy1Var2.getClass();
+                iq1Var.c = vy1Var2;
+                break;
+            case 2:
+                boolean zBooleanValue = ((Boolean) obj).booleanValue();
+                int i = ClassroomActivity.d0;
+                iq1Var.c = ij.a((ij) iq1Var.c, zBooleanValue, false, false, 6);
+                break;
+            case 3:
+                boolean zBooleanValue2 = ((Boolean) obj).booleanValue();
+                int i2 = ClassroomActivity.d0;
+                iq1Var.c = ij.a((ij) iq1Var.c, false, zBooleanValue2, false, 5);
+                break;
+            case 4:
+                boolean zBooleanValue3 = ((Boolean) obj).booleanValue();
+                int i3 = ClassroomActivity.d0;
+                iq1Var.c = ij.a((ij) iq1Var.c, false, false, zBooleanValue3, 3);
+                break;
+            case 5:
+                String str = (String) obj;
+                int i4 = EngineMatchActivity.f0;
+                str.getClass();
+                iq1Var.c = str;
+                break;
+            default:
+                String str2 = (String) obj;
+                int i5 = EngineMatchActivity.f0;
+                str2.getClass();
+                iq1Var.c = str2;
+                break;
         }
-        if (!(obj instanceof fq)) {
-            return false;
-        }
-        fq fqVar = (fq) obj;
-        return this.a.equals(fqVar.a) && yq0.a(this.b, fqVar.b) && this.c.equals(fqVar.c) && this.d.equals(fqVar.d) && yq0.a(this.e, fqVar.e) && yq0.a(this.f, fqVar.f) && this.g.equals(fqVar.g) && this.h == fqVar.h && this.ii.equals(fqVar.ii) && yq0.a(this.jj, fqVar.jj);
-    }
-
-    public final int hashCode() {
-        int iHashCode = this.a.hashCode() * 31;
-        String str = this.b;
-        int iHashCode2 = (this.d.hashCode() + uj0.f((iHashCode + (str == null ? 0 : str.hashCode())) * 31, 31, this.c)) * 31;
-        String str2 = this.e;
-        int iHashCode3 = (iHashCode2 + (str2 == null ? 0 : str2.hashCode())) * 31;
-        v62 v62Var = this.f;
-        int iF = uj0.f(fy1.e(uj0.f((iHashCode3 + (v62Var == null ? 0 : v62Var.hashCode())) * 31, 31, this.g), 31, this.h), 31, this.ii);
-        y52 y52Var = this.jj;
-        return iF + (y52Var != null ? y52Var.hashCode() : 0);
-    }
-
-    public final String toString() {
-        StringBuilder sbSs = uj0.ss("BandLine(text=", this.a, ", why=", this.b, ", key=");
-        sbSs.append(this.c);
-        sbSs.append(", icon=");
-        sbSs.append(this.d);
-        sbSs.append(", clue=");
-        sbSs.append(this.e);
-        sbSs.append(", vote=");
-        sbSs.append(this.f);
-        sbSs.append(", dismissId=");
-        sbSs.append(this.g);
-        sbSs.append(", urgent=");
-        sbSs.append(this.h);
-        sbSs.append(", kind=");
-        sbSs.append(this.ii);
-        sbSs.append(", teacher=");
-        sbSs.append(this.jj);
-        sbSs.append(")");
-        return sbSs.toString();
+        return qc2.a;
     }
 }

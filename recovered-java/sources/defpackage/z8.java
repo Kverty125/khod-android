@@ -1,65 +1,300 @@
 package defpackage;
 
-import java.util.RandomAccess;
+import java.lang.reflect.Array;
+import java.util.Collection;
+import java.util.ConcurrentModificationException;
+import java.util.Iterator;
+import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class z8 extends yy implements RandomAccess {
-    public final /* synthetic */ char[] c;
+public final class z8 implements Collection, Set, es0 {
+    public int[] c;
+    public Object[] d;
+    public int e;
 
-    public z8(char[] cArr) {
-        this.c = cArr;
+    public z8(int i) {
+        this.c = kk2.a;
+        this.d = kk2.b;
+        if (i > 0) {
+            this.c = new int[i];
+            this.d = new Object[i];
+        }
     }
 
-    @Override // defpackage.yy
-    public final int b() {
-        return this.c.length;
-    }
-
-    @Override // defpackage.yy, java.util.List, java.util.Collection
-    public final boolean contains(Object obj) {
-        if (!(obj instanceof Character)) {
+    @Override // java.util.Collection, java.util.Set
+    public final boolean add(Object obj) {
+        int i;
+        int iUu;
+        int i2 = this.e;
+        if (obj == null) {
+            iUu = sb2.uu(this, null, 0);
+            i = 0;
+        } else {
+            int iHashCode = obj.hashCode();
+            i = iHashCode;
+            iUu = sb2.uu(this, obj, iHashCode);
+        }
+        if (iUu >= 0) {
             return false;
         }
-        return y8.h2(this.c, ((Character) obj).charValue());
-    }
-
-    @Override // java.util.List
-    public final Object get(int i) {
-        return Character.valueOf(this.c[i]);
-    }
-
-    @Override // defpackage.yy, java.util.List
-    public final int indexOf(Object obj) {
-        if (!(obj instanceof Character)) {
-            return -1;
-        }
-        return y8.so(this.c, ((Character) obj).charValue());
-    }
-
-    @Override // defpackage.yy, java.util.List, java.util.Collection
-    public final boolean isEmpty() {
-        return this.c.length == 0;
-    }
-
-    @Override // defpackage.yy, java.util.List
-    public final int lastIndexOf(Object obj) {
-        if (obj instanceof Character) {
-            char cCharValue = ((Character) obj).charValue();
-            char[] cArr = this.c;
-            int length = cArr.length - 1;
-            if (length >= 0) {
-                while (true) {
-                    int i = length - 1;
-                    if (cCharValue == cArr[length]) {
-                        return length;
-                    }
-                    if (i >= 0) {
-                        length = i;
-                    }
-                }
+        int i3 = ~iUu;
+        int[] iArr = this.c;
+        if (i2 >= iArr.length) {
+            int i4 = 8;
+            if (i2 >= 8) {
+                i4 = (i2 >> 1) + i2;
+            } else if (i2 < 4) {
+                i4 = 4;
+            }
+            Object[] objArr = this.d;
+            int[] iArr2 = new int[i4];
+            this.c = iArr2;
+            this.d = new Object[i4];
+            if (i2 != this.e) {
+                throw new ConcurrentModificationException();
+            }
+            if (iArr2.length != 0) {
+                a9.i0(0, 0, iArr.length, iArr, iArr2);
+                a9.j0(objArr, this.d, 0, objArr.length, 6);
             }
         }
-        return -1;
+        if (i3 < i2) {
+            int[] iArr3 = this.c;
+            int i5 = i3 + 1;
+            a9.i0(i5, i3, i2, iArr3, iArr3);
+            Object[] objArr2 = this.d;
+            a9.i1(objArr2, objArr2, i5, i3, i2);
+        }
+        int i6 = this.e;
+        if (i2 == i6) {
+            int[] iArr4 = this.c;
+            if (i3 < iArr4.length) {
+                iArr4[i3] = i;
+                this.d[i3] = obj;
+                this.e = i6 + 1;
+                return true;
+            }
+        }
+        throw new ConcurrentModificationException();
+    }
+
+    @Override // java.util.Collection, java.util.Set
+    public final boolean addAll(Collection collection) {
+        collection.getClass();
+        int size = collection.size() + this.e;
+        int i = this.e;
+        int[] iArr = this.c;
+        boolean zAdd = false;
+        if (iArr.length < size) {
+            Object[] objArr = this.d;
+            int[] iArr2 = new int[size];
+            this.c = iArr2;
+            this.d = new Object[size];
+            if (i > 0) {
+                a9.i0(0, 0, i, iArr, iArr2);
+                a9.j0(objArr, this.d, 0, this.e, 6);
+            }
+        }
+        if (this.e != i) {
+            throw new ConcurrentModificationException();
+        }
+        Iterator it = collection.iterator();
+        while (it.hasNext()) {
+            zAdd |= add(it.next());
+        }
+        return zAdd;
+    }
+
+    public final Object b(int i) {
+        int i2 = this.e;
+        Object[] objArr = this.d;
+        Object obj = objArr[i];
+        if (i2 <= 1) {
+            clear();
+            return obj;
+        }
+        int i3 = i2 - 1;
+        int[] iArr = this.c;
+        if (iArr.length <= 8 || i2 >= iArr.length / 3) {
+            if (i < i3) {
+                int i4 = i + 1;
+                a9.i0(i, i4, i2, iArr, iArr);
+                Object[] objArr2 = this.d;
+                a9.i1(objArr2, objArr2, i, i4, i2);
+            }
+            this.d[i3] = null;
+        } else {
+            int i5 = i2 > 8 ? i2 + (i2 >> 1) : 8;
+            int[] iArr2 = new int[i5];
+            this.c = iArr2;
+            this.d = new Object[i5];
+            if (i > 0) {
+                a9.i0(0, 0, i, iArr, iArr2);
+                a9.j0(objArr, this.d, 0, i, 6);
+            }
+            if (i < i3) {
+                int i6 = i + 1;
+                a9.i0(i, i6, i2, iArr, this.c);
+                a9.i1(objArr, this.d, i, i6, i2);
+            }
+        }
+        if (i2 != this.e) {
+            throw new ConcurrentModificationException();
+        }
+        this.e = i3;
+        return obj;
+    }
+
+    @Override // java.util.Collection, java.util.Set
+    public final void clear() {
+        int i = this.e;
+        if (i != 0) {
+            this.c = kk2.a;
+            this.d = kk2.b;
+            i = 0;
+            this.e = 0;
+        }
+        if (i != 0) {
+            throw new ConcurrentModificationException();
+        }
+    }
+
+    @Override // java.util.Collection, java.util.Set
+    public final boolean contains(Object obj) {
+        return (obj == null ? sb2.uu(this, null, 0) : sb2.uu(this, obj, obj.hashCode())) >= 0;
+    }
+
+    @Override // java.util.Collection, java.util.Set
+    public final boolean containsAll(Collection collection) {
+        collection.getClass();
+        Iterator it = collection.iterator();
+        while (it.hasNext()) {
+            if (!contains(it.next())) {
+                return false;
+            }
+        }
+        return true;
+    }
+
+    @Override // java.util.Collection, java.util.Set
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof Set) || this.e != ((Set) obj).size()) {
+            return false;
+        }
+        try {
+            int i = this.e;
+            for (int i2 = 0; i2 < i; i2++) {
+                if (!((Set) obj).contains(this.d[i2])) {
+                    return false;
+                }
+            }
+            return true;
+        } catch (ClassCastException | NullPointerException unused) {
+            return false;
+        }
+    }
+
+    @Override // java.util.Collection, java.util.Set
+    public final int hashCode() {
+        int[] iArr = this.c;
+        int i = this.e;
+        int i2 = 0;
+        for (int i3 = 0; i3 < i; i3++) {
+            i2 += iArr[i3];
+        }
+        return i2;
+    }
+
+    @Override // java.util.Collection, java.util.Set
+    public final boolean isEmpty() {
+        return this.e <= 0;
+    }
+
+    @Override // java.util.Collection, java.lang.Iterable, java.util.Set
+    public final Iterator iterator() {
+        return new u8(this);
+    }
+
+    @Override // java.util.Collection, java.util.Set
+    public final boolean remove(Object obj) {
+        int iUu = obj == null ? sb2.uu(this, null, 0) : sb2.uu(this, obj, obj.hashCode());
+        if (iUu < 0) {
+            return false;
+        }
+        b(iUu);
+        return true;
+    }
+
+    @Override // java.util.Collection, java.util.Set
+    public final boolean removeAll(Collection collection) {
+        collection.getClass();
+        Iterator it = collection.iterator();
+        boolean zRemove = false;
+        while (it.hasNext()) {
+            zRemove |= remove(it.next());
+        }
+        return zRemove;
+    }
+
+    @Override // java.util.Collection, java.util.Set
+    public final boolean retainAll(Collection collection) {
+        collection.getClass();
+        boolean z = false;
+        for (int i = this.e - 1; -1 < i; i--) {
+            if (!uy.so(collection, this.d[i])) {
+                b(i);
+                z = true;
+            }
+        }
+        return z;
+    }
+
+    @Override // java.util.Collection, java.util.Set
+    public final int size() {
+        return this.e;
+    }
+
+    @Override // java.util.Collection, java.util.Set
+    public final Object[] toArray(Object[] objArr) {
+        objArr.getClass();
+        int i = this.e;
+        if (objArr.length < i) {
+            objArr = (Object[]) Array.newInstance(objArr.getClass().getComponentType(), i);
+        } else if (objArr.length > i) {
+            objArr[i] = null;
+        }
+        a9.i1(this.d, objArr, 0, 0, this.e);
+        return objArr;
+    }
+
+    public final String toString() {
+        if (isEmpty()) {
+            return "{}";
+        }
+        StringBuilder sb = new StringBuilder(this.e * 14);
+        sb.append('{');
+        int i = this.e;
+        for (int i2 = 0; i2 < i; i2++) {
+            if (i2 > 0) {
+                sb.append(", ");
+            }
+            Object obj = this.d[i2];
+            if (obj != this) {
+                sb.append(obj);
+            } else {
+                sb.append("(this Set)");
+            }
+        }
+        sb.append('}');
+        return sb.toString();
+    }
+
+    @Override // java.util.Collection, java.util.Set
+    public final Object[] toArray() {
+        return a9.j1(this.d, 0, this.e);
     }
 }

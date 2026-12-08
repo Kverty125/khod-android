@@ -1,22 +1,23 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class qf extends t10 {
-    public /* synthetic */ Object f;
-    public final /* synthetic */ xf g;
-    public int h;
+public final class qf extends u10 {
+    public String f;
+    public /* synthetic */ Object g;
+    public final /* synthetic */ zf h;
+    public int ii;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public qf(xf xfVar, t10 t10Var) {
-        super(t10Var);
-        this.g = xfVar;
+    public qf(zf zfVar, u10 u10Var) {
+        super(u10Var);
+        this.h = zfVar;
     }
 
-    @Override // defpackage.gd
+    @Override // defpackage.id
     public final Object kk(Object obj) {
-        this.f = obj;
-        this.h |= Integer.MIN_VALUE;
-        return this.g.pp(this);
+        this.g = obj;
+        this.ii |= Integer.MIN_VALUE;
+        return this.h.ll(null, this);
     }
 }

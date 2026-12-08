@@ -1,344 +1,181 @@
 .class public final synthetic Lmz;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Ljava/util/Comparator;
+.implements Landroid/content/DialogInterface$OnDismissListener;
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final synthetic c:B
 
-.field public final synthetic b:Ljava/lang/Object;
+.field public final synthetic d:Ljava/lang/Object;
+
+.field public final synthetic e:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;B)V
+.method public synthetic constructor <init>(Ljava/lang/Object;Ljava/lang/Object;B)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lmz;->a:B
+    iput-byte p3, p0, Lmz;->c:B
 
     .line 2
     .line 3
-    iput-object p1, p0, Lmz;->b:Ljava/lang/Object;
+    iput-object p1, p0, Lmz;->d:Ljava/lang/Object;
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p2, p0, Lmz;->e:Ljava/lang/Object;
 
     .line 6
     .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
-    .locals 5
+.method public final onDismiss(Landroid/content/DialogInterface;)V
+    .locals 3
 
     .line 1
-    iget-byte v0, p0, Lmz;->a:B
+    iget-byte p1, p0, Lmz;->c:B
 
     .line 2
     .line 3
-    iget-object p0, p0, Lmz;->b:Ljava/lang/Object;
+    iget-object v0, p0, Lmz;->e:Ljava/lang/Object;
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
+    iget-object p0, p0, Lmz;->d:Ljava/lang/Object;
 
     .line 6
     .line 7
-    .line 8
-    check-cast p0, La8;
+    packed-switch p1, :pswitch_data_0
 
+    .line 8
     .line 9
     .line 10
-    invoke-virtual {p0, p1, p2}, La8;->g(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    check-cast p0, Lgd1;
 
     .line 11
     .line 12
-    .line 13
-    move-result-object p0
+    check-cast v0, Lhk0;
 
+    .line 13
     .line 14
-    check-cast p0, Ljava/lang/Number;
+    iget-object p1, p0, Lgd1;->tt:Le61;
 
     .line 15
     .line 16
-    invoke-virtual {p0}, Ljava/lang/Number;->intValue()I
+    if-eqz p1, :cond_0
 
     .line 17
     .line 18
-    .line 19
-    move-result p0
+    new-instance v1, Lw4;
 
+    .line 19
     .line 20
-    return p0
+    const/16 v2, 0x1d
 
     .line 21
-    :pswitch_0
-    check-cast p0, Lcom/google/android/material/button/MaterialButtonToggleGroup;
-
     .line 22
-    .line 23
-    check-cast p1, Lcom/google/android/material/button/MaterialButton;
+    invoke-direct {v1, p0, v0, v2}, Lw4;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
+    .line 23
     .line 24
     .line 25
-    check-cast p2, Lcom/google/android/material/button/MaterialButton;
+    invoke-virtual {p1, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
     .line 26
     .line 27
-    iget-boolean v0, p1, Lcom/google/android/material/button/MaterialButton;->ww:Z
-
     .line 28
+    return-void
+
     .line 29
-    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    :cond_0
+    const-string p0, "board"
 
     .line 30
     .line 31
+    invoke-static {p0}, Lzq0;->d2(Ljava/lang/String;)V
+
     .line 32
-    move-result-object v0
-
     .line 33
-    iget-boolean v1, p2, Lcom/google/android/material/button/MaterialButton;->ww:Z
-
     .line 34
+    const/4 p0, 0x0
+
     .line 35
-    invoke-static {v1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    throw p0
 
     .line 36
+    :pswitch_0
+    check-cast p0, Leq1;
+
     .line 37
     .line 38
-    move-result-object v1
+    check-cast v0, Lcom/chess/assistant/MainActivity;
 
     .line 39
-    invoke-virtual {v0, v1}, Ljava/lang/Boolean;->compareTo(Ljava/lang/Boolean;)I
-
     .line 40
+    iget-boolean p0, p0, Leq1;->c:Z
+
     .line 41
     .line 42
-    move-result v0
+    if-nez p0, :cond_1
 
     .line 43
-    if-nez v0, :cond_0
-
     .line 44
-    .line 45
-    invoke-virtual {p1}, Landroid/view/View;->isPressed()Z
+    sget-object p0, Ln41;->a:Ln41;
 
+    .line 45
     .line 46
+    new-instance p0, Ldh1;
+
     .line 47
     .line 48
-    move-result v0
+    const-string p1, "state"
 
     .line 49
-    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
     .line 50
+    const-string v1, "dismissed"
+
     .line 51
     .line 52
-    move-result-object v0
+    invoke-direct {p0, p1, v1}, Ldh1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 53
-    invoke-virtual {p2}, Landroid/view/View;->isPressed()Z
-
     .line 54
     .line 55
+    filled-new-array {p0}, [Ldh1;
+
     .line 56
-    move-result v1
-
     .line 57
-    invoke-static {v1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
     .line 58
-    .line 59
-    .line 60
-    move-result-object v1
+    move-result-object p0
 
+    .line 59
+    const-string p1, "discord_invite"
+
+    .line 60
     .line 61
-    invoke-virtual {v0, v1}, Ljava/lang/Boolean;->compareTo(Ljava/lang/Boolean;)I
+    invoke-static {v0, p1, p0}, Ln41;->a(Landroid/content/Context;Ljava/lang/String;[Ldh1;)V
 
     .line 62
     .line 63
     .line 64
-    move-result v0
+    :cond_1
+    return-void
 
     .line 65
-    if-nez v0, :cond_0
-
-    .line 66
-    .line 67
-    invoke-virtual {p0, p1}, Landroid/view/ViewGroup;->indexOfChild(Landroid/view/View;)I
-
-    .line 68
-    .line 69
-    .line 70
-    move-result p1
-
-    .line 71
-    invoke-virtual {p0, p2}, Landroid/view/ViewGroup;->indexOfChild(Landroid/view/View;)I
-
-    .line 72
-    .line 73
-    .line 74
-    move-result p0
-
-    .line 75
-    invoke-static {p1, p0}, Ljava/lang/Integer;->compare(II)I
-
-    .line 76
-    .line 77
-    .line 78
-    move-result v0
-
-    .line 79
-    :cond_0
-    return v0
-
-    .line 80
-    :pswitch_1
-    check-cast p0, La8;
-
-    .line 81
-    .line 82
-    invoke-virtual {p0, p1, p2}, La8;->g(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 83
-    .line 84
-    .line 85
-    move-result-object p0
-
-    .line 86
-    check-cast p0, Ljava/lang/Number;
-
-    .line 87
-    .line 88
-    invoke-virtual {p0}, Ljava/lang/Number;->intValue()I
-
-    .line 89
-    .line 90
-    .line 91
-    move-result p0
-
-    .line 92
-    return p0
-
-    .line 93
-    :pswitch_2
-    check-cast p0, Ljk;
-
-    .line 94
-    .line 95
-    invoke-virtual {p0, p1, p2}, Ljk;->g(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 96
-    .line 97
-    .line 98
-    move-result-object p0
-
-    .line 99
-    check-cast p0, Ljava/lang/Number;
-
-    .line 100
-    .line 101
-    invoke-virtual {p0}, Ljava/lang/Number;->intValue()I
-
-    .line 102
-    .line 103
-    .line 104
-    move-result p0
-
-    .line 105
-    return p0
-
-    .line 106
-    :pswitch_3
-    check-cast p0, [Lrk0;
-
-    .line 107
-    .line 108
-    array-length v0, p0
-
-    .line 109
-    const/4 v1, 0x0
-
-    .line 110
-    move v2, v1
-
-    .line 111
-    :goto_0
-    if-ge v2, v0, :cond_2
-
-    .line 112
-    .line 113
-    aget-object v3, p0, v2
-
-    .line 114
-    .line 115
-    invoke-interface {v3, p1}, Lrk0;->h(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 116
-    .line 117
-    .line 118
-    move-result-object v4
-
-    .line 119
-    check-cast v4, Ljava/lang/Comparable;
-
-    .line 120
-    .line 121
-    invoke-interface {v3, p2}, Lrk0;->h(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 122
-    .line 123
-    .line 124
-    move-result-object v3
-
-    .line 125
-    check-cast v3, Ljava/lang/Comparable;
-
-    .line 126
-    .line 127
-    invoke-static {v4, v3}, Ly80;->kk(Ljava/lang/Comparable;Ljava/lang/Comparable;)I
-
-    .line 128
-    .line 129
-    .line 130
-    move-result v3
-
-    .line 131
-    if-eqz v3, :cond_1
-
-    .line 132
-    .line 133
-    move v1, v3
-
-    .line 134
-    goto :goto_1
-
-    .line 135
-    :cond_1
-    add-int/lit8 v2, v2, 0x1
-
-    .line 136
-    .line 137
-    goto :goto_0
-
-    .line 138
-    :cond_2
-    :goto_1
-    return v1
-
-    .line 139
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

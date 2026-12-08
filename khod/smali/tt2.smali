@@ -1,94 +1,55 @@
 .class public final Ltt2;
-.super Lkt2;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-
-# instance fields
-.field public final synthetic jj:Lut2;
-
-
-# direct methods
-.method public constructor <init>(Lut2;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Ltt2;->jj:Lut2;
-
-    .line 5
-    .line 6
-    return-void
-.end method
+.super Lgr2;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # virtual methods
-.method public final c()Ljava/lang/String;
-    .locals 2
+.method public final c(Z)V
+    .locals 0
 
     .line 1
-    iget-object p0, p0, Ltt2;->jj:Lut2;
+    invoke-virtual {p0}, Lgr2;->b()V
 
     .line 2
     .line 3
-    iget-object p0, p0, Lut2;->c:Ljava/lang/ref/WeakReference;
-
     .line 4
-    .line 5
-    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+    iget-object p0, p0, Lgr2;->d:Lhr2;
 
+    .line 5
     .line 6
+    check-cast p0, Lut2;
+
     .line 7
     .line 8
-    move-result-object p0
+    invoke-static {p0, p1}, Lut2;->qq(Lut2;Z)V
 
     .line 9
-    check-cast p0, Lnt2;
-
     .line 10
     .line 11
-    if-nez p0, :cond_0
+    return-void
+.end method
 
-    .line 12
-    .line 13
-    const-string p0, "Completer object has been garbage collected, future will fail soon"
+.method public final d(I)V
+    .locals 0
 
-    .line 14
-    .line 15
-    return-object p0
+    .line 1
+    invoke-virtual {p0}, Lgr2;->b()V
 
-    .line 16
-    :cond_0
-    iget-object p0, p0, Lnt2;->a:Ljava/lang/Object;
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lgr2;->d:Lhr2;
 
-    .line 17
-    .line 18
-    invoke-static {p0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+    .line 5
+    .line 6
+    check-cast p0, Lut2;
 
-    .line 19
-    .line 20
-    .line 21
-    move-result-object p0
+    .line 7
+    .line 8
+    invoke-static {p0, p1}, Lut2;->rr(Lut2;I)V
 
-    .line 22
-    const-string v0, "tag=["
-
-    .line 23
-    .line 24
-    const-string v1, "]"
-
-    .line 25
-    .line 26
-    invoke-static {v0, p0, v1}, Lfy1;->mm(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-object p0
-
-    .line 30
-    return-object p0
+    .line 9
+    .line 10
+    .line 11
+    return-void
 .end method

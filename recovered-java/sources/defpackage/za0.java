@@ -1,48 +1,48 @@
 package defpackage;
 
-import android.widget.EditText;
-import java.lang.ref.WeakReference;
+import android.text.InputFilter;
+import android.text.method.TransformationMethod;
+import android.widget.TextView;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class za0 extends ja0 {
-    public final /* synthetic */ byte a = 0;
-    public final WeakReference b;
+public final class za0 extends kk2 {
+    public final ya0 ii;
 
-    public za0(j32 j32Var) {
-        this.b = new WeakReference(j32Var);
+    public za0(TextView textView) {
+        this.ii = new ya0(textView);
     }
 
-    @Override // defpackage.ja0
-    public final void a() {
-        switch (this.a) {
-            case 1:
-                j32 j32Var = (j32) this.b.get();
-                if (j32Var != null) {
-                    j32Var.c();
-                }
-                break;
+    @Override // defpackage.kk2
+    public final boolean a1() {
+        return this.ii.kk;
+    }
+
+    @Override // defpackage.kk2
+    public final void e0(boolean z) {
+        if (na0.kk != null) {
+            this.ii.e0(z);
         }
     }
 
-    @Override // defpackage.ja0
-    public final void b() {
-        byte b = this.a;
-        WeakReference weakReference = this.b;
-        switch (b) {
-            case 0:
-                ab0.a((EditText) weakReference.get(), 1);
-                break;
-            default:
-                j32 j32Var = (j32) weakReference.get();
-                if (j32Var != null) {
-                    j32Var.c();
-                }
-                break;
+    @Override // defpackage.kk2
+    public final void e1(boolean z) {
+        boolean z2 = na0.kk != null;
+        ya0 ya0Var = this.ii;
+        if (z2) {
+            ya0Var.e1(z);
+        } else {
+            ya0Var.kk = z;
         }
     }
 
-    public za0(EditText editText) {
-        this.b = new WeakReference(editText);
+    @Override // defpackage.kk2
+    public final TransformationMethod h0(TransformationMethod transformationMethod) {
+        return !(na0.kk != null) ? transformationMethod : this.ii.h0(transformationMethod);
+    }
+
+    @Override // defpackage.kk2
+    public final InputFilter[] vv(InputFilter[] inputFilterArr) {
+        return !(na0.kk != null) ? inputFilterArr : this.ii.vv(inputFilterArr);
     }
 }

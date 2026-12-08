@@ -1,60 +1,74 @@
 package defpackage;
 
+import android.animation.ValueAnimator;
 import com.chess.assistant.CaptureService;
-import java.util.concurrent.atomic.AtomicInteger;
+import java.util.ArrayList;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class jo implements gk0 {
+public final /* synthetic */ class jo implements Runnable {
     public final /* synthetic */ byte c;
     public final /* synthetic */ CaptureService d;
-    public final /* synthetic */ int e;
+    public final /* synthetic */ ArrayList e;
 
-    public /* synthetic */ jo(CaptureService captureService, int i, byte b) {
+    public /* synthetic */ jo(CaptureService captureService, ArrayList arrayList, byte b) {
         this.c = b;
         this.d = captureService;
-        this.e = i;
+        this.e = arrayList;
     }
 
-    /* JADX WARN: Code duplicated, block: B:37:0x0052  */
-    @Override // defpackage.gk0
-    public final Object a() {
-        int i;
-        int i2;
-        boolean z = false;
+    @Override // java.lang.Runnable
+    public final void run() {
         switch (this.c) {
             case 0:
                 CaptureService captureService = this.d;
-                int i3 = this.e;
-                if (captureService.y || captureService.Q) {
-                    z = true;
-                } else {
-                    sk1 sk1Var = captureService.vv;
-                    synchronized (sk1Var) {
-                        i = sk1Var.e;
-                    }
-                    if (i != i3) {
-                        z = true;
-                    }
+                ArrayList arrayList = this.e;
+                boolean z = CaptureService.M5;
+                try {
+                    ((te1) captureService.u5.a()).b(arrayList);
+                    break;
+                } catch (Exception unused) {
+                } finally {
+                    captureService.v5 = false;
                 }
-                return Boolean.valueOf(z);
+                return;
             case 1:
                 CaptureService captureService2 = this.d;
-                int i4 = this.e;
-                if (captureService2.y || captureService2.Q) {
-                    z = true;
-                } else {
-                    zi1 zi1Var = captureService2.yy;
-                    synchronized (zi1Var) {
-                        i2 = zi1Var.g;
+                List<sg1> list = this.e;
+                xg1 xg1Var = captureService2.u4;
+                if (xg1Var != null) {
+                    if (captureService2.y || captureService2.Q) {
+                        list = jb0.c;
                     }
-                    if (i2 != i4) {
-                        z = true;
-                    }
+                    xg1Var.setDrawBadges(list);
+                    return;
                 }
-                return Boolean.valueOf(z);
+                return;
             default:
-                return Boolean.valueOf(!(((AtomicInteger) this.d.at.c).get() - this.e >= 3));
+                CaptureService captureService3 = this.d;
+                ArrayList arrayList2 = this.e;
+                xg1 xg1Var2 = captureService3.u4;
+                if (xg1Var2 != null) {
+                    int i = xg1.P;
+                    ValueAnimator valueAnimator = xg1Var2.l;
+                    if (valueAnimator != null) {
+                        valueAnimator.cancel();
+                    }
+                    xg1Var2.j = arrayList2;
+                    if (arrayList2.isEmpty()) {
+                        xg1Var2.invalidate();
+                        return;
+                    }
+                    ValueAnimator valueAnimatorOfFloat = ValueAnimator.ofFloat(0.0f, 2.0f);
+                    valueAnimatorOfFloat.setDuration(1500L);
+                    valueAnimatorOfFloat.addUpdateListener(new og1(xg1Var2, (byte) 3));
+                    valueAnimatorOfFloat.addListener(new so(xg1Var2, (byte) 6));
+                    valueAnimatorOfFloat.start();
+                    xg1Var2.l = valueAnimatorOfFloat;
+                    return;
+                }
+                return;
         }
     }
 }

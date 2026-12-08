@@ -1,69 +1,91 @@
-.class public final Lyu1;
-.super Lt10;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final synthetic Lyu1;
+.super Lel0;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Lwk0;
 
 
-# instance fields
-.field public synthetic f:Ljava/lang/Object;
-
-.field public final synthetic g:Lcv1;
-
-.field public h:I
+# static fields
+.field public static final jj:Lyu1;
 
 
 # direct methods
-.method public constructor <init>(Lcv1;Lt10;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    iput-object p1, p0, Lyu1;->g:Lcv1;
+    new-instance v0, Lyu1;
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, Lt10;-><init>(Ls10;)V
+    const-string v4, "createSegment(JLkotlinx/coroutines/sync/SemaphoreSegment;)Lkotlinx/coroutines/sync/SemaphoreSegment;"
 
     .line 4
     .line 5
+    const/4 v5, 0x1
+
     .line 6
+    const/4 v1, 0x2
+
+    .line 7
+    const-class v2, Lbv1;
+
+    .line 8
+    .line 9
+    const-string v3, "createSegment"
+
+    .line 10
+    .line 11
+    invoke-direct/range {v0 .. v5}, Lel0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    .line 12
+    .line 13
+    .line 14
+    sput-object v0, Lyu1;->jj:Lyu1;
+
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final kk(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+.method public final g(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
 
     .line 1
-    iput-object p1, p0, Lyu1;->f:Ljava/lang/Object;
+    check-cast p1, Ljava/lang/Number;
 
     .line 2
     .line 3
-    iget p1, p0, Lyu1;->h:I
+    invoke-virtual {p1}, Ljava/lang/Number;->longValue()J
 
     .line 4
     .line 5
-    const/high16 v0, -0x80000000
-
     .line 6
+    move-result-wide p0
+
     .line 7
-    or-int/2addr p1, v0
+    check-cast p2, Lcv1;
 
     .line 8
-    iput p1, p0, Lyu1;->h:I
-
     .line 9
+    sget v0, Lbv1;->a:I
+
     .line 10
-    iget-object p1, p0, Lyu1;->g:Lcv1;
-
     .line 11
+    new-instance v0, Lcv1;
+
     .line 12
-    invoke-virtual {p1, p0}, Lcv1;->b(Lt10;)Ljava/lang/Object;
-
     .line 13
-    .line 14
-    .line 15
-    move-result-object p0
+    const/4 v1, 0x0
 
+    .line 14
+    invoke-direct {v0, p0, p1, p2, v1}, Lcv1;-><init>(JLcv1;I)V
+
+    .line 15
     .line 16
-    return-object p0
+    .line 17
+    return-object v0
 .end method

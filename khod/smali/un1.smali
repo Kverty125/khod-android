@@ -1,9 +1,9 @@
 .class public final synthetic Lun1;
-.super Ldl0;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Lel0;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Lrk0;
+.implements Lsk0;
 
 
 # static fields
@@ -19,7 +19,7 @@
 
     .line 2
     .line 3
-    const-string v4, "read$green(I)Z"
+    const-string v4, "read$red(I)Z"
 
     .line 4
     .line 5
@@ -29,15 +29,15 @@
     const/4 v1, 0x1
 
     .line 7
-    const-class v2, Lxq0;
+    const-class v2, Lyq0;
 
     .line 8
     .line 9
-    const-string v3, "green"
+    const-string v3, "red"
 
     .line 10
     .line 11
-    invoke-direct/range {v0 .. v5}, Ldl0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+    invoke-direct/range {v0 .. v5}, Lel0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
 
     .line 12
     .line 13
@@ -67,21 +67,24 @@
     move-result p0
 
     .line 7
-    invoke-static {p0}, Lpq0;->d1(I)Z
+    const/4 p1, 0x2
 
     .line 8
+    invoke-static {p0, p1}, Lqq0;->d2(II)Z
+
     .line 9
     .line 10
+    .line 11
     move-result p0
 
-    .line 11
+    .line 12
     invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
-    .line 12
     .line 13
     .line 14
+    .line 15
     move-result-object p0
 
-    .line 15
+    .line 16
     return-object p0
 .end method

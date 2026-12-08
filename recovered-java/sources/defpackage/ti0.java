@@ -1,17 +1,9 @@
 package defpackage;
 
-import android.view.View;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ti0 {
-    public boolean a;
-    public int b;
-    public int c;
-    public int d;
-    public int e;
-    public Object f;
-    public Object g;
-    public Object h;
-    public View ii;
+public final class ti0 implements iu0 {
+    @Override // defpackage.iu0
+    public final void g(lu0 lu0Var, du0 du0Var) {
+    }
 }

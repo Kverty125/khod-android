@@ -1,39 +1,36 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class rl1 {
-    public final String a;
-    public final byte b;
-    public final byte c;
-    public final short d;
+    public int a;
+    public int b;
+    public int c;
+    public int d;
+    public int e;
+    public int f;
+    public int g;
+    public int h;
+    public int ii;
+    public int jj;
+    public int kk;
+    public int ll;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r1v1, types: [int, short] */
-    public rl1(int i, int i2, long j, String str) {
-        str.getClass();
-        this.a = str;
-        this.b = i;
-        this.c = i2;
-        this.d = (int) j;
+    public final synchronized void a() {
+        this.a = 0;
+        this.b = 0;
+        this.c = 0;
+        this.d = 0;
+        this.e = 0;
+        this.f = 0;
+        this.g = 0;
+        this.h = 0;
+        this.ii = 0;
+        this.jj = 0;
+        this.kk = 0;
+        this.ll = 0;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof rl1)) {
-            return false;
-        }
-        rl1 rl1Var = (rl1) obj;
-        return yq0.a(this.a, rl1Var.a) && this.b == rl1Var.b && this.c == rl1Var.c && ((long) this.d) == ((long) rl1Var.d);
-    }
-
-    public final int hashCode() {
-        return Long.hashCode(this.d) + uj0.d(this.c, uj0.d(this.b, this.a.hashCode() * 31, 31), 31);
-    }
-
-    public final String toString() {
-        return "ProbeRequest(fen=" + this.a + ", depth=" + ((int) this.b) + ", multiPv=" + ((int) this.c) + ", timeoutMs=" + this.d + ")";
+    public final synchronized void b() {
     }
 }

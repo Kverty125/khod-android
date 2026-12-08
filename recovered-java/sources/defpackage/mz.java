@@ -1,49 +1,46 @@
 package defpackage;
 
-import com.google.android.material.button.MaterialButton;
-import com.google.android.material.button.MaterialButtonToggleGroup;
-import java.util.Comparator;
+import android.content.DialogInterface;
+import com.chess.assistant.MainActivity;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class mz implements Comparator {
-    public final /* synthetic */ byte a;
-    public final /* synthetic */ Object b;
+public final /* synthetic */ class mz implements DialogInterface.OnDismissListener {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ Object d;
+    public final /* synthetic */ Object e;
 
-    public /* synthetic */ mz(Object obj, byte b) {
-        this.a = b;
-        this.b = obj;
+    public /* synthetic */ mz(Object obj, Object obj2, byte b) {
+        this.c = b;
+        this.d = obj;
+        this.e = obj2;
     }
 
-    @Override // java.util.Comparator
-    public final int compare(Object obj, Object obj2) {
-        byte b = this.a;
-        Object obj3 = this.b;
+    @Override // android.content.DialogInterface.OnDismissListener
+    public final void onDismiss(DialogInterface dialogInterface) {
+        byte b = this.c;
+        Object obj = this.e;
+        Object obj2 = this.d;
         switch (b) {
             case 0:
-                for (rk0 rk0Var : (rk0[]) obj3) {
-                    int iKk = y80.kk((Comparable) rk0Var.h(obj), (Comparable) rk0Var.h(obj2));
-                    if (iKk != 0) {
-                        return iKk;
-                    }
+                MainActivity mainActivity = (MainActivity) obj;
+                if (((eq1) obj2).c) {
+                    return;
                 }
-                return 0;
-            case 1:
-                return ((Number) ((jk) obj3).g(obj, obj2)).intValue();
-            case 2:
-                return ((Number) ((a8) obj3).g(obj, obj2)).intValue();
-            case 3:
-                MaterialButtonToggleGroup materialButtonToggleGroup = (MaterialButtonToggleGroup) obj3;
-                MaterialButton materialButton = (MaterialButton) obj;
-                MaterialButton materialButton2 = (MaterialButton) obj2;
-                int iCompareTo = Boolean.valueOf(materialButton.ww).compareTo(Boolean.valueOf(materialButton2.ww));
-                if (iCompareTo != 0) {
-                    return iCompareTo;
-                }
-                int iCompareTo2 = Boolean.valueOf(materialButton.isPressed()).compareTo(Boolean.valueOf(materialButton2.isPressed()));
-                return iCompareTo2 == 0 ? Integer.compare(materialButtonToggleGroup.indexOfChild(materialButton), materialButtonToggleGroup.indexOfChild(materialButton2)) : iCompareTo2;
+                n41 n41Var = n41.a;
+                n41.a(mainActivity, "discord_invite", new dh1("state", "dismissed"));
+                return;
             default:
-                return ((Number) ((a8) obj3).g(obj, obj2)).intValue();
+                gd1 gd1Var = (gd1) obj2;
+                hk0 hk0Var = (hk0) obj;
+                e61 e61Var = gd1Var.tt;
+                if (e61Var != null) {
+                    e61Var.post(new w4(gd1Var, hk0Var, (byte) 29));
+                    return;
+                } else {
+                    zq0.d2("board");
+                    throw null;
+                }
         }
     }
 }

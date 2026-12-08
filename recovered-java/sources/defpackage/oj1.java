@@ -1,19 +1,31 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import android.widget.TextView;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class oj1 implements qj1 {
-    public static final oj1 a = new oj1();
+public final /* synthetic */ class oj1 extends el0 implements hk0 {
+    public final /* synthetic */ iq1 jj;
+    public final /* synthetic */ TextView kk;
+    public final /* synthetic */ gd1 ll;
+    public final /* synthetic */ nw0 mm;
+    public final /* synthetic */ int nn;
+    public final /* synthetic */ iq1 oo;
 
-    public final boolean equals(Object obj) {
-        return this == obj || (obj instanceof oj1);
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public oj1(iq1 iq1Var, TextView textView, gd1 gd1Var, nw0 nw0Var, int i, iq1 iq1Var2) {
+        super(0, yq0.class, "render", "showFinish$render$23(Lkotlin/jvm/internal/Ref$ObjectRef;Landroid/widget/TextView;Landroid/content/Context;Lcom/chess/assistant/play/LocalGame;ILkotlin/jvm/internal/Ref$ObjectRef;)V", 0);
+        this.jj = iq1Var;
+        this.kk = textView;
+        this.ll = gd1Var;
+        this.mm = nw0Var;
+        this.nn = i;
+        this.oo = iq1Var2;
     }
 
-    public final int hashCode() {
-        return 1293109085;
-    }
-
-    public final String toString() {
-        return "NoBoard";
+    @Override // defpackage.hk0
+    public final Object a() {
+        zq0.c2(this.jj, this.kk, this.ll, this.mm, this.nn, this.oo);
+        return qc2.a;
     }
 }

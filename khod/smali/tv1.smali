@@ -1,284 +1,161 @@
-.class public final Ltv1;
-.super Ltt;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public abstract Ltv1;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# virtual methods
-.method public final jj(Ljava/lang/Object;)Z
-    .locals 2
+# static fields
+.field public static final a:Lbi1;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    if-nez p1, :cond_0
+    new-instance v0, Lbi1;
 
     .line 2
     .line 3
-    sget-object p1, Ltt;->ii:Ljava/lang/Object;
+    new-instance v1, Lqv1;
 
     .line 4
     .line 5
-    :cond_0
-    sget-object v0, Ltt;->h:Lyq0;
-
-    .line 6
-    .line 7
-    const/4 v1, 0x0
-
-    .line 8
-    invoke-virtual {v0, p0, v1, p1}, Lyq0;->c(Ltt;Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 9
-    .line 10
-    .line 11
-    move-result p1
-
-    .line 12
-    if-eqz p1, :cond_1
-
-    .line 13
-    .line 14
-    invoke-static {p0}, Ltt;->d(Ltt;)V
-
-    .line 15
-    .line 16
-    .line 17
-    const/4 p0, 0x1
-
-    .line 18
-    return p0
-
-    .line 19
-    :cond_1
-    const/4 p0, 0x0
-
-    .line 20
-    return p0
-.end method
-
-.method public final kk(Ljava/lang/Throwable;)Z
-    .locals 2
-
-    .line 1
-    new-instance v0, Lnn;
-
-    .line 2
-    .line 3
-    invoke-direct {v0, p1}, Lnn;-><init>(Ljava/lang/Throwable;)V
-
-    .line 4
-    .line 5
-    .line 6
-    sget-object p1, Ltt;->h:Lyq0;
-
-    .line 7
-    .line 8
-    const/4 v1, 0x0
-
-    .line 9
-    invoke-virtual {p1, p0, v1, v0}, Lyq0;->c(Ltt;Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 10
-    .line 11
-    .line 12
-    move-result p1
-
-    .line 13
-    if-eqz p1, :cond_0
-
-    .line 14
-    .line 15
-    invoke-static {p0}, Ltt;->d(Ltt;)V
-
-    .line 16
-    .line 17
-    .line 18
-    const/4 p0, 0x1
-
-    .line 19
-    return p0
-
-    .line 20
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 21
-    return p0
-.end method
-
-.method public final ll(Lpv0;)Z
-    .locals 5
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object v0, p0, Ltt;->c:Ljava/lang/Object;
-
-    .line 5
-    .line 6
-    const/4 v1, 0x0
-
-    .line 7
-    if-nez v0, :cond_2
-
-    .line 8
-    .line 9
-    invoke-interface {p1}, Ljava/util/concurrent/Future;->isDone()Z
-
-    .line 10
-    .line 11
-    .line 12
-    move-result v0
-
-    .line 13
     const/4 v2, 0x1
 
-    .line 14
-    const/4 v3, 0x0
+    .line 6
+    invoke-direct {v1, v2}, Lqv1;-><init>(B)V
 
+    .line 7
+    .line 8
+    .line 9
+    new-instance v2, Lqv1;
+
+    .line 10
+    .line 11
+    const/4 v3, 0x2
+
+    .line 12
+    invoke-direct {v2, v3}, Lqv1;-><init>(B)V
+
+    .line 13
+    .line 14
     .line 15
-    if-eqz v0, :cond_0
+    new-instance v3, Lqv1;
 
     .line 16
     .line 17
-    invoke-static {p1}, Ltt;->g(Lpv0;)Ljava/lang/Object;
+    const/4 v4, 0x3
 
     .line 18
+    invoke-direct {v3, v4}, Lqv1;-><init>(B)V
+
     .line 19
     .line 20
-    move-result-object p1
-
     .line 21
-    sget-object v0, Ltt;->h:Lyq0;
+    new-instance v4, Lqv1;
 
     .line 22
     .line 23
-    invoke-virtual {v0, p0, v3, p1}, Lyq0;->c(Ltt;Ljava/lang/Object;Ljava/lang/Object;)Z
+    const/4 v5, 0x3
 
     .line 24
+    invoke-direct {v4, v5}, Lqv1;-><init>(B)V
+
     .line 25
     .line 26
-    move-result p1
-
     .line 27
-    if-eqz p1, :cond_3
+    invoke-direct {v0, v1, v2, v3, v4}, Lbi1;-><init>(Lqv1;Lqv1;Lqv1;Lqv1;)V
 
     .line 28
     .line 29
-    invoke-static {p0}, Ltt;->d(Ltt;)V
+    .line 30
+    sput-object v0, Ltv1;->a:Lbi1;
+
+    .line 31
+    .line 32
+    return-void
+.end method
+
+.method public static a(Landroid/content/Context;Landroid/content/Intent;Z)V
+    .locals 2
+
+    .line 1
+    invoke-virtual {p0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    new-instance v0, Landroid/content/Intent;
+
+    .line 6
+    .line 7
+    invoke-direct {v0, p1}, Landroid/content/Intent;-><init>(Landroid/content/Intent;)V
+
+    .line 8
+    .line 9
+    .line 10
+    new-instance p1, Ldh1;
+
+    .line 11
+    .line 12
+    invoke-direct {p1, p0, v0}, Ldh1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    .line 13
+    .line 14
+    .line 15
+    const/4 p0, 0x0
+
+    .line 16
+    const/4 v0, 0x1
+
+    .line 17
+    sget-object v1, Ltv1;->a:Lbi1;
+
+    .line 18
+    .line 19
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 20
+    .line 21
+    .line 22
+    if-eqz p2, :cond_0
+
+    .line 23
+    .line 24
+    new-instance p2, Lrx1;
+
+    .line 25
+    .line 26
+    invoke-direct {p2, v1, p1, p0}, Lrx1;-><init>(Lbi1;Ldh1;B)V
+
+    .line 27
+    .line 28
+    .line 29
+    invoke-virtual {v1, v0, p2}, Lbi1;->c(ZLhk0;)V
 
     .line 30
     .line 31
     .line 32
-    return v2
+    return-void
 
     .line 33
     :cond_0
-    new-instance v0, Lqq;
+    new-instance p2, Lrx1;
 
     .line 34
     .line 35
-    invoke-direct {v0, p0, p1}, Lqq;-><init>(Ltv1;Lpv0;)V
+    invoke-direct {p2, v1, p1, v0}, Lrx1;-><init>(Lbi1;Ldh1;B)V
 
     .line 36
     .line 37
     .line 38
-    sget-object v4, Ltt;->h:Lyq0;
+    invoke-virtual {v1, p0, p2}, Lbi1;->c(ZLhk0;)V
 
     .line 39
     .line 40
-    invoke-virtual {v4, p0, v3, v0}, Lyq0;->c(Ltt;Ljava/lang/Object;Ljava/lang/Object;)Z
-
     .line 41
-    .line 42
-    .line 43
-    move-result v3
-
-    .line 44
-    if-eqz v3, :cond_1
-
-    .line 45
-    .line 46
-    :try_start_0
-    sget-object v1, Lt60;->c:Lt60;
-
-    .line 47
-    .line 48
-    invoke-interface {p1, v0, v1}, Lpv0;->a(Ljava/lang/Runnable;Ljava/util/concurrent/Executor;)V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 49
-    .line 50
-    .line 51
-    return v2
-
-    .line 52
-    :catchall_0
-    move-exception p1
-
-    .line 53
-    :try_start_1
-    new-instance v1, Lnn;
-
-    .line 54
-    .line 55
-    invoke-direct {v1, p1}, Lnn;-><init>(Ljava/lang/Throwable;)V
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_1
-
-    .line 56
-    .line 57
-    .line 58
-    goto :goto_0
-
-    .line 59
-    :catchall_1
-    sget-object v1, Lnn;->b:Lnn;
-
-    .line 60
-    .line 61
-    :goto_0
-    sget-object p1, Ltt;->h:Lyq0;
-
-    .line 62
-    .line 63
-    invoke-virtual {p1, p0, v0, v1}, Lyq0;->c(Ltt;Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 64
-    .line 65
-    .line 66
-    return v2
-
-    .line 67
-    :cond_1
-    iget-object v0, p0, Ltt;->c:Ljava/lang/Object;
-
-    .line 68
-    .line 69
-    :cond_2
-    instance-of p0, v0, Lll;
-
-    .line 70
-    .line 71
-    if-eqz p0, :cond_3
-
-    .line 72
-    .line 73
-    check-cast v0, Lll;
-
-    .line 74
-    .line 75
-    iget-boolean p0, v0, Lll;->a:Z
-
-    .line 76
-    .line 77
-    invoke-interface {p1, p0}, Ljava/util/concurrent/Future;->cancel(Z)Z
-
-    .line 78
-    .line 79
-    .line 80
-    :cond_3
-    return v1
+    return-void
 .end method

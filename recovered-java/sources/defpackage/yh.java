@@ -1,17 +1,17 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class yh {
-    public final int a;
+    public final byte a;
     public final int b;
-    public final c11 c;
+    public final int c;
 
-    public yh(int i, int i2, c11 c11Var) {
-        c11Var.getClass();
+    /* JADX WARN: Multi-variable type inference failed */
+    public yh(int i, int i2, int i3) {
         this.a = i;
         this.b = i2;
-        this.c = c11Var;
+        this.c = i3;
     }
 
     public final boolean equals(Object obj) {
@@ -26,13 +26,10 @@ public final class yh {
     }
 
     public final int hashCode() {
-        return this.c.hashCode() + uj0.d(this.b, Integer.hashCode(this.a) * 31, 31);
+        return Integer.hashCode(this.c) + vj0.d(this.b, Integer.hashCode(this.a) * 31, 31);
     }
 
     public final String toString() {
-        StringBuilder sbRr = uj0.rr("BoardMark(square=", this.a, ", boardSize=", this.b, ", tone=");
-        sbRr.append(this.c);
-        sbRr.append(")");
-        return sbRr.toString();
+        return vj0.pp(vj0.rr("Theme(id=", this.a, ", light=", this.b, ", dark="), this.c, ")");
     }
 }

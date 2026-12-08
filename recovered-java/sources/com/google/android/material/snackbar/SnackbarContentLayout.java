@@ -8,10 +8,10 @@ import android.widget.Button;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 import com.aero.khod.R;
-import defpackage.w3;
-import defpackage.xq0;
+import defpackage.x3;
+import defpackage.yq0;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public class SnackbarContentLayout extends LinearLayout {
     public TextView c;
@@ -22,7 +22,7 @@ public class SnackbarContentLayout extends LinearLayout {
 
     public SnackbarContentLayout(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
-        this.f = xq0.c0(context, w3.b);
+        this.f = yq0.c0(context, x3.b);
     }
 
     public final boolean a(int i, int i2, int i3) {

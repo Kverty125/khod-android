@@ -1,82 +1,45 @@
 package defpackage;
 
 import android.content.res.AssetManager;
-import java.io.BufferedReader;
+import java.io.IOException;
 import java.io.InputStream;
-import java.io.InputStreamReader;
-import java.util.HashMap;
-import java.util.Iterator;
-import java.util.List;
-import java.util.Map;
-import org.json.JSONException;
-import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class p12 {
-    public static volatile Map a = jb0.c;
+public final /* synthetic */ class p12 implements hk0 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ AssetManager d;
 
-    public static void a(AssetManager assetManager) {
-        Object or1Var;
-        Object or1Var2;
-        try {
-            String[] list = assetManager.list("styles");
-            or1Var = list != null ? y8.i(list) : null;
-        } catch (Throwable th) {
-            or1Var = new or1(th);
-        }
-        if (or1Var instanceof or1) {
-            or1Var = null;
-        }
-        List<String> list2 = (List) or1Var;
-        if (list2 == null) {
-            list2 = ib0.c;
-        }
-        for (String str : list2) {
-            str.getClass();
-            if (m02.no(str, ".json", false)) {
-                try {
-                    InputStream inputStreamOpen = assetManager.open("styles/" + str);
-                    inputStreamOpen.getClass();
-                    BufferedReader bufferedReader = new BufferedReader(new InputStreamReader(inputStreamOpen, xr.a), 8192);
-                    try {
-                        String strA3 = ho1.a3(bufferedReader);
-                        bufferedReader.close();
-                        or1Var2 = b(strA3);
-                    } catch (Throwable th2) {
-                        try {
-                            throw th2;
-                        } catch (Throwable th3) {
-                            wr.h(bufferedReader, th2);
-                            throw th3;
-                        }
-                    }
-                } catch (Throwable th4) {
-                    or1Var2 = new or1(th4);
-                }
-                if (or1Var2 instanceof or1) {
-                    or1Var2 = null;
-                }
-                o12 o12Var = (o12) or1Var2;
-                if (o12Var != null) {
-                    a = x01.h3(a, new yg1(e02.t(str, ".json"), o12Var));
-                }
-            }
-        }
+    public /* synthetic */ p12(AssetManager assetManager, byte b) {
+        this.c = b;
+        this.d = assetManager;
     }
 
-    public static o12 b(String str) throws JSONException {
-        JSONObject jSONObject = new JSONObject(str);
-        JSONObject jSONObject2 = jSONObject.getJSONObject("weights_raw");
-        HashMap map = new HashMap();
-        Iterator<String> itKeys = jSONObject2.keys();
-        itKeys.getClass();
-        while (itKeys.hasNext()) {
-            String next = itKeys.next();
-            if (!yq0.a(next, "cp_gap_pawns")) {
-                map.put(next, Double.valueOf(jSONObject2.getDouble(next)));
-            }
+    @Override // defpackage.hk0
+    public final Object a() throws IOException {
+        byte b = this.c;
+        AssetManager assetManager = this.d;
+        switch (b) {
+            case 0:
+                InputStream inputStreamOpen = assetManager.open("openings/lines.tsv");
+                inputStreamOpen.getClass();
+                return inputStreamOpen;
+            case 1:
+                InputStream inputStreamOpen2 = assetManager.open("openings/transpositions.tsv");
+                inputStreamOpen2.getClass();
+                return inputStreamOpen2;
+            case 2:
+                InputStream inputStreamOpen3 = assetManager.open("openings/openings.tsv");
+                inputStreamOpen3.getClass();
+                return inputStreamOpen3;
+            case 3:
+                InputStream inputStreamOpen4 = assetManager.open("openings/popularity.tsv");
+                inputStreamOpen4.getClass();
+                return inputStreamOpen4;
+            default:
+                InputStream inputStreamOpen5 = assetManager.open("openings/en_passant.tsv");
+                inputStreamOpen5.getClass();
+                return inputStreamOpen5;
         }
-        return new o12(map, jSONObject.optDouble("weight_cp", 0.0d));
     }
 }

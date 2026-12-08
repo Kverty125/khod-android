@@ -1,38 +1,75 @@
-.class public abstract Ly60;
+.class public final Ly60;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Ljava/util/concurrent/Executor;
 
 
-# static fields
-.field public static final a:Lj50;
-
-.field public static final b:Lx40;
+# instance fields
+.field public final c:Ly40;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(Ly40;)V
+    .locals 0
 
     .line 1
-    sget-object v0, Lj50;->f:Lj50;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    sput-object v0, Ly60;->a:Lj50;
+    .line 4
+    iput-object p1, p0, Ly60;->c:Ly40;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final execute(Ljava/lang/Runnable;)V
+    .locals 1
+
+    .line 1
+    iget-object p0, p0, Ly60;->c:Ly40;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 4
     .line 5
-    sget v0, Lvb2;->e:I
-
     .line 6
+    sget-object v0, Lhb0;->c:Lhb0;
+
     .line 7
-    sget-object v0, Lx40;->e:Lx40;
-
     .line 8
-    .line 9
-    sput-object v0, Ly60;->b:Lx40;
+    invoke-virtual {p0, v0, p1}, Lr20;->mm(Ln20;Ljava/lang/Runnable;)V
 
+    .line 9
     .line 10
     .line 11
     return-void
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Ly60;->c:Ly40;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 4
+    .line 5
+    .line 6
+    const-string p0, "Dispatchers.IO"
+
+    .line 7
+    .line 8
+    return-object p0
 .end method

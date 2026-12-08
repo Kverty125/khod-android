@@ -1,31 +1,47 @@
-.class public final synthetic Lq52;
+.class public abstract Lq52;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Ljava/util/function/BiFunction;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# virtual methods
-.method public final apply(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 0
+# static fields
+.field public static final a:Lhr1;
+
+.field public static final b:Ly4;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    sget-object p0, Lr52;->jj:Lr52;
+    new-instance v0, Lhr1;
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1, p2}, Lr52;->g(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-direct {v0}, Lhr1;-><init>()V
 
     .line 4
     .line 5
     .line 6
-    move-result-object p0
+    sput-object v0, Lq52;->a:Lhr1;
 
     .line 7
-    check-cast p0, Ljava/lang/Integer;
-
     .line 8
+    new-instance v0, Ly4;
+
     .line 9
-    return-object p0
+    .line 10
+    const/4 v1, 0x2
+
+    .line 11
+    invoke-direct {v0, v1}, Ly4;-><init>(B)V
+
+    .line 12
+    .line 13
+    .line 14
+    sput-object v0, Lq52;->b:Ly4;
+
+    .line 15
+    .line 16
+    return-void
 .end method

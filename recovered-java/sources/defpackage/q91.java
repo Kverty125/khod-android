@@ -1,13 +1,9 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class q91 {
-    public final vl0 a;
-    public final n61 b;
+public interface q91 {
+    q91 a(mg0 mg0Var, Object obj);
 
-    public q91(vl0 vl0Var, n61 n61Var) {
-        this.a = vl0Var;
-        this.b = n61Var;
-    }
+    q91 d(mg0 mg0Var, long j);
 }

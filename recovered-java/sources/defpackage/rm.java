@@ -1,31 +1,11 @@
 package defpackage;
 
-import org.json.JSONObject;
+import com.aero.khod.R;
+import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class rm {
-    public static final gq1 a = new gq1("[0-9a-f]{16}");
-    public static final gq1 b = new gq1("[0-9a-f]{64}");
-
-    public static ra2 a(String str) {
-        try {
-            JSONObject jSONObject = new JSONObject(str);
-            String strOptString = jSONObject.optString("error", "");
-            if (strOptString.length() == 0) {
-                strOptString = null;
-            }
-            String strOptString2 = jSONObject.optString("field", "");
-            if (strOptString2.length() == 0) {
-                strOptString2 = null;
-            }
-            String strOptString3 = jSONObject.optString("detail", "");
-            if (strOptString3.length() == 0) {
-                strOptString3 = null;
-            }
-            return new ra2(strOptString, strOptString2, strOptString3);
-        } catch (Exception unused) {
-            return new ra2(null, null, null);
-        }
-    }
+    public static final Map a = b11.h1(new dh1('K', Integer.valueOf(R.string.calib_ask_wk)), new dh1('Q', Integer.valueOf(R.string.calib_ask_wq)), new dh1('R', Integer.valueOf(R.string.calib_ask_wr)), new dh1('B', Integer.valueOf(R.string.calib_ask_wb)), new dh1('N', Integer.valueOf(R.string.calib_ask_wn)), new dh1('P', Integer.valueOf(R.string.calib_ask_wp)), new dh1('k', Integer.valueOf(R.string.calib_ask_bk)), new dh1('q', Integer.valueOf(R.string.calib_ask_bq)), new dh1('r', Integer.valueOf(R.string.calib_ask_br)), new dh1('b', Integer.valueOf(R.string.calib_ask_bb)), new dh1('n', Integer.valueOf(R.string.calib_ask_bn)), new dh1('p', Integer.valueOf(R.string.calib_ask_bp)));
+    public static final Map b = b11.h1(new dh1('K', Integer.valueOf(R.string.calib_piece_wk)), new dh1('Q', Integer.valueOf(R.string.calib_piece_wq)), new dh1('R', Integer.valueOf(R.string.calib_piece_wr)), new dh1('B', Integer.valueOf(R.string.calib_piece_wb)), new dh1('N', Integer.valueOf(R.string.calib_piece_wn)), new dh1('P', Integer.valueOf(R.string.calib_piece_wp)), new dh1('k', Integer.valueOf(R.string.calib_piece_bk)), new dh1('q', Integer.valueOf(R.string.calib_piece_bq)), new dh1('r', Integer.valueOf(R.string.calib_piece_br)), new dh1('b', Integer.valueOf(R.string.calib_piece_bb)), new dh1('n', Integer.valueOf(R.string.calib_piece_bn)), new dh1('p', Integer.valueOf(R.string.calib_piece_bp)));
 }

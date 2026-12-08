@@ -1,19 +1,20 @@
 package defpackage;
 
-import java.util.Arrays;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class qs2 extends es2 {
-    public final byte[] c;
-
-    public qs2(byte[] bArr) {
-        super(Arrays.copyOfRange(bArr, 0, 25));
-        this.c = bArr;
+public final class qs2 extends gr2 {
+    public final void c(at2 at2Var) {
+        b();
+        rs2.ww((rs2) this.d, (bt2) at2Var.a());
     }
 
-    @Override // defpackage.es2
-    public final byte[] h() {
-        return this.c;
+    public final void d(tt2 tt2Var) {
+        b();
+        rs2.qq((rs2) this.d, (ut2) tt2Var.a());
+    }
+
+    public final void e(int i) {
+        b();
+        rs2.rr((rs2) this.d, i);
     }
 }

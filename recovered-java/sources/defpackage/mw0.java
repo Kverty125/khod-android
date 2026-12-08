@@ -1,33 +1,28 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import java.util.Iterator;
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class mw0 {
-    public final Integer a;
-    public final String b;
+public abstract class mw0 {
+    public static final List a = vy.h3(m80.qq, m80.pp, m80.rr, m80.ss, m80.tt, m80.vv, m80.ww, m80.xx, m80.yy);
 
-    public mw0(Integer num, String str) {
-        this.a = num;
-        this.b = str;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    public static m80 a(String str) {
+        Object next;
+        str.getClass();
+        Iterator it = a.iterator();
+        do {
+            if (!it.hasNext()) {
+                next = null;
+                break;
+            }
+            next = it.next();
+        } while (!zq0.a(((m80) next).a, str));
+        if (next != null) {
+            return (m80) next;
         }
-        if (!(obj instanceof mw0)) {
-            return false;
-        }
-        mw0 mw0Var = (mw0) obj;
-        return yq0.a(this.a, mw0Var.a) && this.b.equals(mw0Var.b);
-    }
-
-    public final int hashCode() {
-        Integer num = this.a;
-        return this.b.hashCode() + ((num == null ? 0 : num.hashCode()) * 31);
-    }
-
-    public final String toString() {
-        return "LocalResult(winner=" + this.a + ", reason=" + this.b + ")";
+        n40.qq("Unknown draughts rule");
+        return null;
     }
 }

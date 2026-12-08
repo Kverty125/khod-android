@@ -1,90 +1,52 @@
 .class public final Ln92;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Lq92;
+.super Landroid/view/ViewGroup$MarginLayoutParams;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# static fields
-.field public static final a:Ln92;
+# instance fields
+.field public a:I
+
+.field public b:B
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(Landroid/view/ViewGroup$LayoutParams;)V
+    .locals 0
 
-    .line 1
-    new-instance v0, Ln92;
+    .line 12
+    invoke-direct {p0, p1}, Landroid/view/ViewGroup$MarginLayoutParams;-><init>(Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    const/4 p1, 0x0
 
-    .line 4
-    .line 5
-    .line 6
-    sput-object v0, Ln92;->a:Ln92;
+    .line 13
+    iput p1, p0, Ln92;->a:I
 
-    .line 7
-    .line 8
     return-void
 .end method
 
-
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
+.method public constructor <init>(Ln92;)V
     .locals 1
 
     .line 1
-    const/4 v0, 0x1
+    invoke-direct {p0, p1}, Landroid/view/ViewGroup$MarginLayoutParams;-><init>(Landroid/view/ViewGroup$MarginLayoutParams;)V
 
     .line 2
-    if-ne p0, p1, :cond_0
-
     .line 3
     .line 4
-    return v0
+    const/4 v0, 0x0
 
     .line 5
-    :cond_0
-    instance-of p0, p1, Ln92;
+    iput v0, p0, Ln92;->a:I
 
     .line 6
     .line 7
-    if-nez p0, :cond_1
+    iget p1, p1, Ln92;->a:I
 
     .line 8
     .line 9
-    const/4 p0, 0x0
+    iput p1, p0, Ln92;->a:I
 
     .line 10
-    return p0
-
     .line 11
-    :cond_1
-    return v0
-.end method
-
-.method public final hashCode()I
-    .locals 0
-
-    .line 1
-    const p0, -0x90dfb65
-
-    .line 2
-    .line 3
-    .line 4
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 0
-
-    .line 1
-    const-string p0, "Invalid"
-
-    .line 2
-    .line 3
-    return-object p0
+    return-void
 .end method

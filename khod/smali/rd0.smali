@@ -1,44 +1,54 @@
 .class public final Lrd0;
-.super Lsd0;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Ltd0;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final e:Ljava/lang/Runnable;
+.field public final e:Lhn;
+
+.field public final synthetic f:Lvd0;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/Runnable;J)V
+.method public constructor <init>(Lvd0;JLhn;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p2, p3}, Lsd0;-><init>(J)V
+    iput-object p1, p0, Lrd0;->f:Lvd0;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lrd0;->e:Ljava/lang/Runnable;
+    invoke-direct {p0, p2, p3}, Ltd0;-><init>(J)V
 
+    .line 4
     .line 5
     .line 6
+    iput-object p4, p0, Lrd0;->e:Lhn;
+
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
 .method public final run()V
-    .locals 0
+    .locals 1
 
     .line 1
-    iget-object p0, p0, Lrd0;->e:Ljava/lang/Runnable;
+    iget-object v0, p0, Lrd0;->e:Lhn;
 
     .line 2
     .line 3
-    invoke-interface {p0}, Ljava/lang/Runnable;->run()V
+    iget-object p0, p0, Lrd0;->f:Lvd0;
 
     .line 4
     .line 5
+    invoke-virtual {v0, p0}, Lhn;->a3(Lr20;)V
+
     .line 6
+    .line 7
+    .line 8
     return-void
 .end method
 
@@ -50,7 +60,7 @@
 
     .line 2
     .line 3
-    invoke-super {p0}, Lsd0;->toString()Ljava/lang/String;
+    invoke-super {p0}, Ltd0;->toString()Ljava/lang/String;
 
     .line 4
     .line 5
@@ -63,7 +73,7 @@
     .line 8
     .line 9
     .line 10
-    iget-object p0, p0, Lrd0;->e:Ljava/lang/Runnable;
+    iget-object p0, p0, Lrd0;->e:Lhn;
 
     .line 11
     .line 12

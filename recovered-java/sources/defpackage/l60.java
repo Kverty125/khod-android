@@ -1,35 +1,25 @@
 package defpackage;
 
-import java.util.List;
-import java.util.Map;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class l60 {
-    public final String a;
-    public final String b;
+    public final int a;
+    public final int b;
     public final int c;
     public final int d;
-    public final float e;
-    public final List f;
-    public final Map g;
-    public final String h;
-    public final String ii;
+    public final String e;
+    public final String f;
+    public final String g;
 
-    public l60(String str, String str2, int i, int i2, float f, List list, Map map, String str3, String str4) {
-        str.getClass();
-        map.getClass();
-        str3.getClass();
-        str4.getClass();
-        this.a = str;
-        this.b = str2;
-        this.c = i;
-        this.d = i2;
-        this.e = f;
-        this.f = list;
-        this.g = map;
-        this.h = str3;
-        this.ii = str4;
+    public l60(int i, int i2, int i3, int i4, String str, String str2, String str3) {
+        str2.getClass();
+        this.a = i;
+        this.b = i2;
+        this.c = i3;
+        this.d = i4;
+        this.e = str;
+        this.f = str2;
+        this.g = str3;
     }
 
     public final boolean equals(Object obj) {
@@ -40,24 +30,17 @@ public final class l60 {
             return false;
         }
         l60 l60Var = (l60) obj;
-        return yq0.a(this.a, l60Var.a) && this.b.equals(l60Var.b) && this.c == l60Var.c && this.d == l60Var.d && Float.compare(this.e, l60Var.e) == 0 && this.f.equals(l60Var.f) && yq0.a(this.g, l60Var.g) && yq0.a(this.h, l60Var.h) && yq0.a(this.ii, l60Var.ii);
+        return this.a == l60Var.a && this.b == l60Var.b && this.c == l60Var.c && this.d == l60Var.d && this.e.equals(l60Var.e) && zq0.a(this.f, l60Var.f) && this.g.equals(l60Var.g);
     }
 
     public final int hashCode() {
-        return this.ii.hashCode() + uj0.f((this.g.hashCode() + uj0.g((Float.hashCode(this.e) + uj0.d(this.d, uj0.d(this.c, uj0.f(this.a.hashCode() * 31, 31, this.b), 31), 31)) * 31, 31, this.f)) * 31, 31, this.h);
+        return this.g.hashCode() + vj0.f(vj0.f(vj0.d(this.d, vj0.d(this.c, vj0.d(this.b, Integer.hashCode(this.a) * 31, 31), 31), 31), 31, this.e), 31, this.f);
     }
 
     public final String toString() {
-        StringBuilder sbSs = uj0.ss("DiagSnapshot(platform=", this.a, ", pkg=", this.b, ", screenW=");
-        fy1.uu(sbSs, this.c, ", screenH=", this.d, ", density=");
-        sbSs.append(this.e);
-        sbSs.append(", nodes=");
-        sbSs.append(this.f);
-        sbSs.append(", state=");
-        sbSs.append(this.g);
-        sbSs.append(", screenClass=");
-        sbSs.append(this.h);
-        sbSs.append(", windowClass=");
-        return fy1.pp(sbSs, this.ii, ")");
+        StringBuilder sbRr = vj0.rr("DiagNode(left=", this.a, ", top=", this.b, ", right=");
+        ty1.uu(sbRr, this.c, ", bottom=", this.d, ", cls=");
+        vj0.vv(sbRr, this.e, ", label=", this.f, ", id=");
+        return ty1.pp(sbRr, this.g, ")");
     }
 }

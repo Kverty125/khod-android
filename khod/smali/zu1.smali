@@ -1,67 +1,91 @@
-.class public final Lzu1;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final synthetic Lzu1;
+.super Lel0;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Landroid/view/Choreographer$FrameCallback;
+.implements Lwk0;
 
 
-# instance fields
-.field public final synthetic a:Lfn;
+# static fields
+.field public static final jj:Lzu1;
 
 
 # direct methods
-.method public constructor <init>(Lfn;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lzu1;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lzu1;->a:Lfn;
+    const-string v4, "createSegment(JLkotlinx/coroutines/sync/SemaphoreSegment;)Lkotlinx/coroutines/sync/SemaphoreSegment;"
 
+    .line 4
     .line 5
+    const/4 v5, 0x1
+
     .line 6
+    const/4 v1, 0x2
+
+    .line 7
+    const-class v2, Lbv1;
+
+    .line 8
+    .line 9
+    const-string v3, "createSegment"
+
+    .line 10
+    .line 11
+    invoke-direct/range {v0 .. v5}, Lel0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    .line 12
+    .line 13
+    .line 14
+    sput-object v0, Lzu1;->jj:Lzu1;
+
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final doFrame(J)V
-    .locals 0
+.method public final g(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
 
     .line 1
-    iget-object p0, p0, Lzu1;->a:Lfn;
+    check-cast p1, Ljava/lang/Number;
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lfn;->uu()Ljava/lang/Object;
+    invoke-virtual {p1}, Ljava/lang/Number;->longValue()J
 
     .line 4
     .line 5
     .line 6
-    move-result-object p1
+    move-result-wide p0
 
     .line 7
-    instance-of p1, p1, Li81;
+    check-cast p2, Lcv1;
 
     .line 8
     .line 9
-    if-eqz p1, :cond_0
+    sget v0, Lbv1;->a:I
 
     .line 10
     .line 11
-    sget-object p1, Lzb2;->a:Lzb2;
+    new-instance v0, Lcv1;
 
     .line 12
     .line 13
-    invoke-virtual {p0, p1}, Lfn;->e(Ljava/lang/Object;)V
+    const/4 v1, 0x0
 
     .line 14
+    invoke-direct {v0, p0, p1, p2, v1}, Lcv1;-><init>(JLcv1;I)V
+
     .line 15
     .line 16
-    :cond_0
-    return-void
+    .line 17
+    return-object v0
 .end method

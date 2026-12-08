@@ -1,24 +1,63 @@
 .class public final Lhx0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+
+# static fields
+.field public static final b:Lhx0;
 
 
 # instance fields
-.field public final a:D
-
-.field public final b:D
-
-.field public final c:D
-
-.field public final d:D
-
-.field public final e:D
-
-.field public final f:D
+.field public final a:Lix0;
 
 
 # direct methods
-.method public constructor <init>(DDDDDD)V
+.method static constructor <clinit>()V
+    .locals 3
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    new-array v0, v0, [Ljava/util/Locale;
+
+    .line 3
+    .line 4
+    new-instance v1, Landroid/os/LocaleList;
+
+    .line 5
+    .line 6
+    invoke-direct {v1, v0}, Landroid/os/LocaleList;-><init>([Ljava/util/Locale;)V
+
+    .line 7
+    .line 8
+    .line 9
+    new-instance v0, Lhx0;
+
+    .line 10
+    .line 11
+    new-instance v2, Lix0;
+
+    .line 12
+    .line 13
+    invoke-direct {v2, v1}, Lix0;-><init>(Landroid/os/LocaleList;)V
+
+    .line 14
+    .line 15
+    .line 16
+    invoke-direct {v0, v2}, Lhx0;-><init>(Lix0;)V
+
+    .line 17
+    .line 18
+    .line 19
+    sput-object v0, Lhx0;->b:Lhx0;
+
+    .line 20
+    .line 21
+    return-void
+.end method
+
+.method public constructor <init>(Lix0;)V
     .locals 0
 
     .line 1
@@ -27,29 +66,222 @@
     .line 2
     .line 3
     .line 4
-    iput-wide p1, p0, Lhx0;->a:D
+    iput-object p1, p0, Lhx0;->a:Lix0;
 
     .line 5
     .line 6
-    iput-wide p3, p0, Lhx0;->b:D
+    return-void
+.end method
+
+.method public static a(Ljava/lang/String;)Lhx0;
+    .locals 5
+
+    .line 1
+    if-eqz p0, :cond_1
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
 
     .line 7
+    if-nez v0, :cond_1
+
     .line 8
-    iput-wide p5, p0, Lhx0;->c:D
-
     .line 9
-    .line 10
-    iput-wide p7, p0, Lhx0;->d:D
+    const-string v0, ","
 
+    .line 10
     .line 11
+    const/4 v1, -0x1
+
     .line 12
-    iput-wide p9, p0, Lhx0;->e:D
+    invoke-virtual {p0, v0, v1}, Ljava/lang/String;->split(Ljava/lang/String;I)[Ljava/lang/String;
 
     .line 13
     .line 14
-    iput-wide p11, p0, Lhx0;->f:D
+    .line 15
+    move-result-object p0
+
+    .line 16
+    array-length v0, p0
+
+    .line 17
+    new-array v1, v0, [Ljava/util/Locale;
+
+    .line 18
+    .line 19
+    const/4 v2, 0x0
+
+    .line 20
+    :goto_0
+    if-ge v2, v0, :cond_0
+
+    .line 21
+    .line 22
+    aget-object v3, p0, v2
+
+    .line 23
+    .line 24
+    sget v4, Lgx0;->a:I
+
+    .line 25
+    .line 26
+    invoke-static {v3}, Ljava/util/Locale;->forLanguageTag(Ljava/lang/String;)Ljava/util/Locale;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object v3
+
+    .line 30
+    aput-object v3, v1, v2
+
+    .line 31
+    .line 32
+    add-int/lit8 v2, v2, 0x1
+
+    .line 33
+    .line 34
+    goto :goto_0
+
+    .line 35
+    :cond_0
+    new-instance p0, Landroid/os/LocaleList;
+
+    .line 36
+    .line 37
+    invoke-direct {p0, v1}, Landroid/os/LocaleList;-><init>([Ljava/util/Locale;)V
+
+    .line 38
+    .line 39
+    .line 40
+    new-instance v0, Lhx0;
+
+    .line 41
+    .line 42
+    new-instance v1, Lix0;
+
+    .line 43
+    .line 44
+    invoke-direct {v1, p0}, Lix0;-><init>(Landroid/os/LocaleList;)V
+
+    .line 45
+    .line 46
+    .line 47
+    invoke-direct {v0, v1}, Lhx0;-><init>(Lix0;)V
+
+    .line 48
+    .line 49
+    .line 50
+    return-object v0
+
+    .line 51
+    :cond_1
+    sget-object p0, Lhx0;->b:Lhx0;
+
+    .line 52
+    .line 53
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 1
+
+    .line 1
+    instance-of v0, p1, Lhx0;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    check-cast p1, Lhx0;
+
+    .line 6
+    .line 7
+    iget-object p1, p1, Lhx0;->a:Lix0;
+
+    .line 8
+    .line 9
+    iget-object p0, p0, Lhx0;->a:Lix0;
+
+    .line 10
+    .line 11
+    invoke-virtual {p0, p1}, Lix0;->equals(Ljava/lang/Object;)Z
+
+    .line 12
+    .line 13
+    .line 14
+    move-result p0
 
     .line 15
+    if-eqz p0, :cond_0
+
     .line 16
-    return-void
+    .line 17
+    const/4 p0, 0x1
+
+    .line 18
+    return p0
+
+    .line 19
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 20
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lhx0;->a:Lix0;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lix0;->a:Landroid/os/LocaleList;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Landroid/os/LocaleList;->hashCode()I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result p0
+
+    .line 9
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lhx0;->a:Lix0;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lix0;->a:Landroid/os/LocaleList;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Landroid/os/LocaleList;->toString()Ljava/lang/String;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    return-object p0
 .end method

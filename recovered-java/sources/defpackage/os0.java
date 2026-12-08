@@ -1,43 +1,201 @@
 package defpackage;
 
-import com.chess.assistant.play.LibraryActivity;
+import android.view.View;
+import android.view.ViewGroup;
+import androidx.coordinatorlayout.widget.CoordinatorLayout;
+import com.google.android.material.sidesheet.SideSheetBehavior;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class os0 implements gk0 {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ LibraryActivity d;
+public final class os0 extends o02 {
+    public final /* synthetic */ byte ii;
+    public final SideSheetBehavior jj;
 
-    public /* synthetic */ os0(LibraryActivity libraryActivity, byte b) {
-        this.c = b;
-        this.d = libraryActivity;
+    public /* synthetic */ os0(SideSheetBehavior sideSheetBehavior, byte b) {
+        this.ii = b;
+        this.jj = sideSheetBehavior;
     }
 
-    /* JADX WARN: Code duplicated, block: B:33:0x01a2  */
-    /* JADX WARN: Code duplicated, block: B:34:0x01a5  */
-    /* JADX WARN: Code duplicated, block: B:36:0x01a8  */
-    /*  JADX ERROR: JadxRuntimeException in pass: IfRegionVisitor
-        jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r10v5 java.lang.Object, still in use, count: 2, list:
-          (r10v5 java.lang.Object) from 0x019e: PHI (r10 I:??) = (r10v2 java.lang.Object), (r10v5 java.lang.Object) binds: [B:30:0x019d, B:75:0x019e] A[DONT_GENERATE, DONT_INLINE]
-          (r10v5 java.lang.Object) from 0x0192: CHECK_CAST (ui1) (r10v5 java.lang.Object)
-            at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
-            at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
-            at jadx.core.utils.InsnRemover.unbindInsn(InsnRemover.java:93)
-            at jadx.core.dex.visitors.regions.TernaryMod.makeTernaryInsn(TernaryMod.java:132)
-            at jadx.core.dex.visitors.regions.TernaryMod.processRegion(TernaryMod.java:67)
-            at jadx.core.dex.visitors.regions.TernaryMod.enterRegion(TernaryMod.java:50)
-            at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverseInternal(DepthRegionTraversal.java:96)
-            at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverse(DepthRegionTraversal.java:27)
-            at jadx.core.dex.visitors.regions.TernaryMod.process(TernaryMod.java:36)
-            at jadx.core.dex.visitors.regions.IfRegionVisitor.process(IfRegionVisitor.java:44)
-            at jadx.core.dex.visitors.regions.IfRegionVisitor.visit(IfRegionVisitor.java:30)
-        */
-    @Override // defpackage.gk0
-    public final java.lang.Object a() {
-        /*
-            Method dump skipped, instruction units count: 676
-            To view this dump add '--comments-level debug' option
-        */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.os0.a():java.lang.Object");
+    @Override // defpackage.o02
+    public final int a0() {
+        switch (this.ii) {
+            case 0:
+                return 1;
+            default:
+                return 0;
+        }
+    }
+
+    @Override // defpackage.o02
+    public final void as(ViewGroup.MarginLayoutParams marginLayoutParams, int i) {
+        switch (this.ii) {
+            case 0:
+                marginLayoutParams.leftMargin = i;
+                break;
+            default:
+                marginLayoutParams.rightMargin = i;
+                break;
+        }
+    }
+
+    @Override // defpackage.o02
+    public final boolean b0(float f) {
+        switch (this.ii) {
+            case 0:
+                return f > 0.0f;
+            default:
+                return f < 0.0f;
+        }
+    }
+
+    @Override // defpackage.o02
+    public final boolean b1(View view) {
+        switch (this.ii) {
+            case 0:
+                return view.getRight() < (tt() - uu()) / 2;
+            default:
+                return view.getLeft() > (tt() + this.jj.mm) / 2;
+        }
+    }
+
+    @Override // defpackage.o02
+    public final boolean b2(float f, float f2) {
+        switch (this.ii) {
+            case 0:
+                return Math.abs(f) > Math.abs(f2) && Math.abs(f) > 500.0f;
+            default:
+                return Math.abs(f) > Math.abs(f2) && Math.abs(f) > 500.0f;
+        }
+    }
+
+    @Override // defpackage.o02
+    public final int d(ViewGroup.MarginLayoutParams marginLayoutParams) {
+        switch (this.ii) {
+            case 0:
+                return marginLayoutParams.leftMargin;
+            default:
+                return marginLayoutParams.rightMargin;
+        }
+    }
+
+    @Override // defpackage.o02
+    public final float e(int i) {
+        switch (this.ii) {
+            case 0:
+                float fUu = uu();
+                return (i - fUu) / (tt() - fUu);
+            default:
+                float f = this.jj.mm;
+                return (f - i) / (f - tt());
+        }
+    }
+
+    @Override // defpackage.o02
+    public final void i(ViewGroup.MarginLayoutParams marginLayoutParams, int i, int i2) {
+        byte b = this.ii;
+        SideSheetBehavior sideSheetBehavior = this.jj;
+        switch (b) {
+            case 0:
+                if (i <= sideSheetBehavior.mm) {
+                    marginLayoutParams.leftMargin = i2;
+                }
+                break;
+            default:
+                int i3 = sideSheetBehavior.mm;
+                if (i <= i3) {
+                    marginLayoutParams.rightMargin = i3 - i;
+                }
+                break;
+        }
+    }
+
+    @Override // defpackage.o02
+    public final boolean j0(View view, float f) {
+        byte b = this.ii;
+        SideSheetBehavior sideSheetBehavior = this.jj;
+        switch (b) {
+            case 0:
+                return Math.abs((f * sideSheetBehavior.kk) + ((float) view.getLeft())) > 0.5f;
+            default:
+                return Math.abs((f * sideSheetBehavior.kk) + ((float) view.getRight())) > 0.5f;
+        }
+    }
+
+    @Override // defpackage.o02
+    public final int rr(ViewGroup.MarginLayoutParams marginLayoutParams) {
+        switch (this.ii) {
+            case 0:
+                return marginLayoutParams.leftMargin;
+            default:
+                return marginLayoutParams.rightMargin;
+        }
+    }
+
+    @Override // defpackage.o02
+    public final int tt() {
+        byte b = this.ii;
+        SideSheetBehavior sideSheetBehavior = this.jj;
+        switch (b) {
+            case 0:
+                return Math.max(0, sideSheetBehavior.nn + sideSheetBehavior.oo);
+            default:
+                return Math.max(0, (sideSheetBehavior.mm - sideSheetBehavior.ll) - sideSheetBehavior.oo);
+        }
+    }
+
+    @Override // defpackage.o02
+    public final int uu() {
+        byte b = this.ii;
+        SideSheetBehavior sideSheetBehavior = this.jj;
+        switch (b) {
+            case 0:
+                return (-sideSheetBehavior.ll) - sideSheetBehavior.oo;
+            default:
+                return sideSheetBehavior.mm;
+        }
+    }
+
+    @Override // defpackage.o02
+    public final int vv() {
+        byte b = this.ii;
+        SideSheetBehavior sideSheetBehavior = this.jj;
+        switch (b) {
+            case 0:
+                return sideSheetBehavior.oo;
+            default:
+                return sideSheetBehavior.mm;
+        }
+    }
+
+    @Override // defpackage.o02
+    public final int ww() {
+        switch (this.ii) {
+            case 0:
+                return -this.jj.ll;
+            default:
+                return tt();
+        }
+    }
+
+    @Override // defpackage.o02
+    public final int yy(View view) {
+        byte b = this.ii;
+        SideSheetBehavior sideSheetBehavior = this.jj;
+        switch (b) {
+            case 0:
+                return view.getRight() + sideSheetBehavior.oo;
+            default:
+                return view.getLeft() - sideSheetBehavior.oo;
+        }
+    }
+
+    @Override // defpackage.o02
+    public final int zz(CoordinatorLayout coordinatorLayout) {
+        switch (this.ii) {
+            case 0:
+                return coordinatorLayout.getLeft();
+            default:
+                return coordinatorLayout.getRight();
+        }
     }
 }

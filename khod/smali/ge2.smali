@@ -1,86 +1,69 @@
-.class public abstract Lge2;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final Lge2;
+.super Landroid/graphics/drawable/Drawable$ConstantState;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# direct methods
-.method public static a(Landroid/view/View;)Ljava/lang/CharSequence;
+# instance fields
+.field public a:I
+
+.field public b:Lfe2;
+
+.field public c:Landroid/content/res/ColorStateList;
+
+.field public d:Landroid/graphics/PorterDuff$Mode;
+
+.field public e:Z
+
+.field public f:Landroid/graphics/Bitmap;
+
+.field public g:Landroid/content/res/ColorStateList;
+
+.field public h:Landroid/graphics/PorterDuff$Mode;
+
+.field public ii:I
+
+.field public jj:Z
+
+.field public kk:Z
+
+.field public ll:Landroid/graphics/Paint;
+
+
+# virtual methods
+.method public getChangingConfigurations()I
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Landroid/view/View;->getAccessibilityPaneTitle()Ljava/lang/CharSequence;
+    iget p0, p0, Lge2;->a:I
 
     .line 2
     .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static b(Landroid/view/View;)Z
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/View;->isAccessibilityHeading()Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
     return p0
 .end method
 
-.method public static c(Landroid/view/View;)Z
-    .locals 0
+.method public final newDrawable()Landroid/graphics/drawable/Drawable;
+    .locals 1
 
     .line 1
-    invoke-virtual {p0}, Landroid/view/View;->isScreenReaderFocusable()Z
+    new-instance v0, Lie2;
 
     .line 2
     .line 3
-    .line 4
-    move-result p0
+    invoke-direct {v0, p0}, Lie2;-><init>(Lge2;)V
 
+    .line 4
     .line 5
-    return p0
+    .line 6
+    return-object v0
 .end method
 
-.method public static d(Landroid/view/View;Z)V
+.method public final newDrawable(Landroid/content/res/Resources;)Landroid/graphics/drawable/Drawable;
     .locals 0
 
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/view/View;->setAccessibilityHeading(Z)V
+    .line 7
+    new-instance p1, Lie2;
 
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
+    invoke-direct {p1, p0}, Lie2;-><init>(Lge2;)V
 
-.method public static e(Landroid/view/View;Ljava/lang/CharSequence;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/view/View;->setAccessibilityPaneTitle(Ljava/lang/CharSequence;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static f(Landroid/view/View;Z)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/view/View;->setScreenReaderFocusable(Z)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
+    return-object p1
 .end method

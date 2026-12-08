@@ -1,49 +1,50 @@
 package defpackage;
 
+import android.content.Context;
 import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+import java.util.Objects;
+import java.util.concurrent.Callable;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class zh0 implements h10 {
+public final class zh0 implements Callable {
     public final /* synthetic */ byte a;
-    public final /* synthetic */ Object b;
+    public final /* synthetic */ String b;
+    public final /* synthetic */ Context c;
+    public final /* synthetic */ int d;
+    public final /* synthetic */ Object e;
 
-    public /* synthetic */ zh0(Object obj, byte b) {
+    public /* synthetic */ zh0(String str, Context context, Object obj, int i, byte b) {
         this.a = b;
-        this.b = obj;
+        this.b = str;
+        this.c = context;
+        this.e = obj;
+        this.d = i;
     }
 
-    @Override // defpackage.h10
-    public final void accept(Object obj) throws Throwable {
-        switch (this.a) {
+    @Override // java.util.concurrent.Callable
+    public final Object call() {
+        byte b = this.a;
+        int i = this.d;
+        Object obj = this.e;
+        Context context = this.c;
+        String str = this.b;
+        switch (b) {
             case 0:
-                ai0 ai0Var = (ai0) obj;
-                if (ai0Var == null) {
-                    ai0Var = new ai0(-3);
-                }
-                ((h11) this.b).jj(ai0Var);
-                return;
-            case 1:
-                ai0 ai0Var2 = (ai0) obj;
-                synchronized (bi0.c) {
-                    nx1 nx1Var = bi0.d;
-                    ArrayList arrayList = (ArrayList) nx1Var.get((String) this.b);
-                    if (arrayList == null) {
-                        return;
-                    }
-                    nx1Var.remove((String) this.b);
-                    for (int i = 0; i < arrayList.size(); i++) {
-                        ((h10) arrayList.get(i)).accept(ai0Var2);
-                    }
-                    return;
-                }
-            case 2:
-                h11 h11Var = new h11((Object) new ArrayList(), (Object) new ArrayList(), (byte) 8);
-                ((p5) this.b).ll((cg) obj, h11Var);
-                return;
+                Object[] objArr = {(wh0) obj};
+                ArrayList arrayList = new ArrayList(1);
+                Object obj2 = objArr[0];
+                Objects.requireNonNull(obj2);
+                arrayList.add(obj2);
+                return ci0.b(i, context, str, Collections.unmodifiableList(arrayList));
             default:
-                ((se) this.b).a((cg) obj);
-                return;
+                try {
+                    return ci0.b(i, context, str, (List) obj);
+                } catch (Throwable unused) {
+                    return new bi0(-3);
+                }
         }
     }
 }

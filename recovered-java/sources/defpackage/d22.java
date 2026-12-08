@@ -2,40 +2,55 @@ package defpackage;
 
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class d22 {
-    public final List a;
-    public final b22 b;
+public abstract class d22 {
+    public static final List a = vy.h3(-14774017, -1166473, -16737912, -4473925, -8699952, -24804, -2680548);
+    public static final int b = -1946157056;
+    public static final int c = -14671312;
+    public static final int d = -1;
+    public static final int e = -16777216;
+    public static final int f = -1;
+    public static final int[] g = {225, 165, 115};
 
-    public d22(List list) {
-        this.a = list;
-        this.b = null;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    public static String a(o80 o80Var) {
+        switch (o80Var.ordinal()) {
+            case 0:
+                return "default";
+            case 1:
+                return "aggressive";
+            case 2:
+                return "defensive";
+            case 3:
+                return "trapper";
+            case 4:
+                return "human";
+            case 5:
+                return "crazy";
+            case 6:
+                return "trader";
+            default:
+                n40.oo();
+                return null;
         }
-        if (!(obj instanceof d22)) {
-            return false;
-        }
-        d22 d22Var = (d22) obj;
-        return yq0.a(this.a, d22Var.a) && this.b == d22Var.b;
     }
 
-    public final int hashCode() {
-        int iHashCode = this.a.hashCode() * 31;
-        b22 b22Var = this.b;
-        return iHashCode + (b22Var == null ? 0 : b22Var.hashCode());
+    public static int b(String str) {
+        str.getClass();
+        return si1.a.indexOf(si1.a(str)) + 1;
     }
 
-    public final String toString() {
-        return "Toggle(styles=" + this.a + ", refusal=" + this.b + ")";
+    public static int c(String str) {
+        str.getClass();
+        return ((Number) a.get(b(str) - 1)).intValue();
     }
 
-    public d22(List list, b22 b22Var) {
-        this.a = list;
-        this.b = b22Var;
+    public static final double d(int i) {
+        double d2 = ((double) i) / 255.0d;
+        return d2 <= 0.03928d ? d2 / 12.92d : Math.pow((d2 + 0.055d) / 1.055d, 2.4d);
+    }
+
+    public static int e(int i, int i2) {
+        return (i & 16777215) | (a51.jj(i2, 0, 255) << 24);
     }
 }

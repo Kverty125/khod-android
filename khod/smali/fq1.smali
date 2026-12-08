@@ -1,76 +1,31 @@
-.class public final synthetic Lfq1;
-.super Ldl0;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final Lfq1;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Lrk0;
+.implements Ljava/io/Serializable;
 
 
-# static fields
-.field public static final jj:Lfq1;
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 6
-
-    .line 1
-    new-instance v0, Lfq1;
-
-    .line 2
-    .line 3
-    const-string v4, "next()Lkotlin/text/MatchResult;"
-
-    .line 4
-    .line 5
-    const/4 v5, 0x0
-
-    .line 6
-    const/4 v1, 0x1
-
-    .line 7
-    const-class v2, Lm11;
-
-    .line 8
-    .line 9
-    const-string v3, "next"
-
-    .line 10
-    .line 11
-    invoke-direct/range {v0 .. v5}, Ldl0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
-
-    .line 12
-    .line 13
-    .line 14
-    sput-object v0, Lfq1;->jj:Lfq1;
-
-    .line 15
-    .line 16
-    return-void
-.end method
+# instance fields
+.field public c:F
 
 
 # virtual methods
-.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final toString()Ljava/lang/String;
     .locals 0
 
     .line 1
-    check-cast p1, Lm11;
+    iget p0, p0, Lfq1;->c:F
 
     .line 2
     .line 3
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-static {p0}, Ljava/lang/String;->valueOf(F)Ljava/lang/String;
 
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p1}, Lm11;->c()Lm11;
-
-    .line 7
-    .line 8
-    .line 9
     move-result-object p0
 
-    .line 10
+    .line 7
     return-object p0
 .end method

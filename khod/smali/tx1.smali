@@ -1,123 +1,90 @@
-.class public final enum Ltx1;
-.super Ljava/lang/Enum;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final Ltx1;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Lyx1;
 
 
 # static fields
-.field public static final enum c:Ltx1;
-
-.field public static final enum d:Ltx1;
-
-.field public static final synthetic e:[Ltx1;
+.field public static final a:Ltx1;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 4
+    .locals 1
 
     .line 1
     new-instance v0, Ltx1;
 
     .line 2
     .line 3
-    const-string v1, "KNIGHT"
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    const/4 v2, 0x0
-
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    sput-object v0, Ltx1;->a:Ltx1;
 
     .line 7
     .line 8
-    .line 9
-    sput-object v0, Ltx1;->c:Ltx1;
-
-    .line 10
-    .line 11
-    new-instance v1, Ltx1;
-
-    .line 12
-    .line 13
-    const-string v2, "DISCS"
-
-    .line 14
-    .line 15
-    const/4 v3, 0x1
-
-    .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 17
-    .line 18
-    .line 19
-    sput-object v1, Ltx1;->d:Ltx1;
-
-    .line 20
-    .line 21
-    filled-new-array {v0, v1}, [Ltx1;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object v0
-
-    .line 25
-    sput-object v0, Ltx1;->e:[Ltx1;
-
-    .line 26
-    .line 27
-    invoke-static {v0}, Lr40;->qq([Ljava/lang/Enum;)Lhd0;
-
-    .line 28
-    .line 29
-    .line 30
     return-void
 .end method
 
-.method public static valueOf(Ljava/lang/String;)Ltx1;
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
     .locals 1
 
     .line 1
-    const-class v0, Ltx1;
+    const/4 v0, 0x1
 
     .line 2
+    if-ne p0, p1, :cond_0
+
     .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
-
     .line 4
-    .line 5
-    .line 6
-    move-result-object p0
+    return v0
 
+    .line 5
+    :cond_0
+    instance-of p0, p1, Ltx1;
+
+    .line 6
     .line 7
-    check-cast p0, Ltx1;
+    if-nez p0, :cond_1
 
     .line 8
     .line 9
-    return-object p0
+    const/4 p0, 0x0
+
+    .line 10
+    return p0
+
+    .line 11
+    :cond_1
+    return v0
 .end method
 
-.method public static values()[Ltx1;
-    .locals 1
+.method public final hashCode()I
+    .locals 0
 
     .line 1
-    sget-object v0, Ltx1;->e:[Ltx1;
+    const p0, 0x1c4dd116
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
-
     .line 4
-    .line 5
-    .line 6
-    move-result-object v0
+    return p0
+.end method
 
-    .line 7
-    check-cast v0, [Ltx1;
+.method public final toString()Ljava/lang/String;
+    .locals 0
 
-    .line 8
-    .line 9
-    return-object v0
+    .line 1
+    const-string p0, "ClockBack"
+
+    .line 2
+    .line 3
+    return-object p0
 .end method

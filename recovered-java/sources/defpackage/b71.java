@@ -1,241 +1,84 @@
 package defpackage;
 
-import android.util.Log;
+import android.graphics.Rect;
+import android.os.Bundle;
 import android.view.View;
-import android.view.ViewGroup;
-import android.view.ViewParent;
+import android.view.accessibility.AccessibilityEvent;
+import android.view.accessibility.AccessibilityNodeInfo;
+import android.widget.ScrollView;
+import androidx.core.widget.NestedScrollView;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class b71 {
-    public ViewParent a;
-    public ViewParent b;
-    public final ViewGroup c;
-    public boolean d;
-    public int[] e;
-
-    public b71(ViewGroup viewGroup) {
-        this.c = viewGroup;
+public final class b71 extends d0 {
+    @Override // defpackage.d0
+    public final void c(View view, AccessibilityEvent accessibilityEvent) {
+        super.c(view, accessibilityEvent);
+        NestedScrollView nestedScrollView = (NestedScrollView) view;
+        accessibilityEvent.setClassName(ScrollView.class.getName());
+        accessibilityEvent.setScrollable(nestedScrollView.getScrollRange() > 0);
+        accessibilityEvent.setScrollX(nestedScrollView.getScrollX());
+        accessibilityEvent.setScrollY(nestedScrollView.getScrollY());
+        accessibilityEvent.setMaxScrollX(nestedScrollView.getScrollX());
+        accessibilityEvent.setMaxScrollY(nestedScrollView.getScrollRange());
     }
 
-    public final boolean a(float f, float f2, boolean z) {
-        ViewParent viewParentE;
-        if (this.d && (viewParentE = e(0)) != null) {
-            try {
-                return viewParentE.onNestedFling(this.c, f, f2, z);
-            } catch (AbstractMethodError e) {
-                Log.e("ViewParentCompat", "ViewParent " + viewParentE + " does not implement interface method onNestedFling", e);
+    @Override // defpackage.d0
+    public final void d(View view, f3 f3Var) {
+        int scrollRange;
+        AccessibilityNodeInfo accessibilityNodeInfo = f3Var.a;
+        this.a.onInitializeAccessibilityNodeInfo(view, accessibilityNodeInfo);
+        NestedScrollView nestedScrollView = (NestedScrollView) view;
+        accessibilityNodeInfo.setClassName("android.widget.ScrollView");
+        if (!nestedScrollView.isEnabled() || (scrollRange = nestedScrollView.getScrollRange()) <= 0) {
+            return;
+        }
+        accessibilityNodeInfo.setScrollable(true);
+        if (nestedScrollView.getScrollY() > 0) {
+            accessibilityNodeInfo.addAction((AccessibilityNodeInfo.AccessibilityAction) e3.f.a);
+            accessibilityNodeInfo.addAction((AccessibilityNodeInfo.AccessibilityAction) e3.ii.a);
+        }
+        if (nestedScrollView.getScrollY() < scrollRange) {
+            accessibilityNodeInfo.addAction((AccessibilityNodeInfo.AccessibilityAction) e3.e.a);
+            accessibilityNodeInfo.addAction((AccessibilityNodeInfo.AccessibilityAction) e3.jj.a);
+        }
+    }
+
+    /* JADX WARN: Code duplicated, block: B:25:0x0068  */
+    /* JADX WARN: Code duplicated, block: B:27:0x0085  */
+    @Override // defpackage.d0
+    public final boolean g(View view, int i, Bundle bundle) {
+        int iMin;
+        if (super.g(view, i, bundle)) {
+            return true;
+        }
+        NestedScrollView nestedScrollView = (NestedScrollView) view;
+        if (nestedScrollView.isEnabled()) {
+            int height = nestedScrollView.getHeight();
+            Rect rect = new Rect();
+            if (nestedScrollView.getMatrix().isIdentity() && nestedScrollView.getGlobalVisibleRect(rect)) {
+                height = rect.height();
+            }
+            if (i == 4096) {
+                iMin = Math.min(nestedScrollView.getScrollY() + ((height - nestedScrollView.getPaddingBottom()) - nestedScrollView.getPaddingTop()), nestedScrollView.getScrollRange());
+                if (iMin != nestedScrollView.getScrollY()) {
+                    nestedScrollView.vv(0 - nestedScrollView.getScrollX(), iMin - nestedScrollView.getScrollY(), true);
+                    return true;
+                }
+            } else if (i == 8192 || i == 16908344) {
+                int iMax = Math.max(nestedScrollView.getScrollY() - ((height - nestedScrollView.getPaddingBottom()) - nestedScrollView.getPaddingTop()), 0);
+                if (iMax != nestedScrollView.getScrollY()) {
+                    nestedScrollView.vv(0 - nestedScrollView.getScrollX(), iMax - nestedScrollView.getScrollY(), true);
+                    return true;
+                }
+            } else if (i == 16908346) {
+                iMin = Math.min(nestedScrollView.getScrollY() + ((height - nestedScrollView.getPaddingBottom()) - nestedScrollView.getPaddingTop()), nestedScrollView.getScrollRange());
+                if (iMin != nestedScrollView.getScrollY()) {
+                    nestedScrollView.vv(0 - nestedScrollView.getScrollX(), iMin - nestedScrollView.getScrollY(), true);
+                    return true;
+                }
             }
         }
         return false;
-    }
-
-    public final boolean b(float f, float f2) {
-        ViewParent viewParentE;
-        if (this.d && (viewParentE = e(0)) != null) {
-            try {
-                return viewParentE.onNestedPreFling(this.c, f, f2);
-            } catch (AbstractMethodError e) {
-                Log.e("ViewParentCompat", "ViewParent " + viewParentE + " does not implement interface method onNestedPreFling", e);
-            }
-        }
-        return false;
-    }
-
-    public final boolean c(int i, int i2, int i3, int[] iArr, int[] iArr2) {
-        ViewParent viewParentE;
-        int i4;
-        int i5;
-        int[] iArr3;
-        if (!this.d || (viewParentE = e(i3)) == null) {
-            return false;
-        }
-        if (i == 0 && i2 == 0) {
-            if (iArr2 == null) {
-                return false;
-            }
-            iArr2[0] = 0;
-            iArr2[1] = 0;
-            return false;
-        }
-        ViewGroup viewGroup = this.c;
-        if (iArr2 != null) {
-            viewGroup.getLocationInWindow(iArr2);
-            i4 = iArr2[0];
-            i5 = iArr2[1];
-        } else {
-            i4 = 0;
-            i5 = 0;
-        }
-        if (iArr == null) {
-            int[] iArr4 = this.e;
-            if (iArr4 == null) {
-                iArr4 = new int[2];
-                this.e = iArr4;
-            }
-            iArr3 = iArr4;
-        } else {
-            iArr3 = iArr;
-        }
-        iArr3[0] = 0;
-        iArr3[1] = 0;
-        if (viewParentE instanceof c71) {
-            ((c71) viewParentE).c(viewGroup, i, i2, iArr3, i3);
-            viewGroup = viewGroup;
-        } else if (i3 == 0) {
-            try {
-                viewParentE.onNestedPreScroll(viewGroup, i, i2, iArr3);
-            } catch (AbstractMethodError e) {
-                Log.e("ViewParentCompat", "ViewParent " + viewParentE + " does not implement interface method onNestedPreScroll", e);
-            }
-        }
-        if (iArr2 != null) {
-            viewGroup.getLocationInWindow(iArr2);
-            iArr2[0] = iArr2[0] - i4;
-            iArr2[1] = iArr2[1] - i5;
-        }
-        return (iArr3[0] == 0 && iArr3[1] == 0) ? false : true;
-    }
-
-    public final boolean d(int i, int i2, int i3, int i4, int[] iArr, int i5, int[] iArr2) {
-        ViewParent viewParentE;
-        int i6;
-        int i7;
-        int[] iArr3;
-        if (this.d && (viewParentE = e(i5)) != null) {
-            if (i != 0 || i2 != 0 || i3 != 0 || i4 != 0) {
-                ViewGroup viewGroup = this.c;
-                if (iArr != null) {
-                    viewGroup.getLocationInWindow(iArr);
-                    i6 = iArr[0];
-                    i7 = iArr[1];
-                } else {
-                    i6 = 0;
-                    i7 = 0;
-                }
-                if (iArr2 == null) {
-                    int[] iArr4 = this.e;
-                    if (iArr4 == null) {
-                        iArr4 = new int[2];
-                        this.e = iArr4;
-                    }
-                    iArr4[0] = 0;
-                    iArr4[1] = 0;
-                    iArr3 = iArr4;
-                } else {
-                    iArr3 = iArr2;
-                }
-                if (viewParentE instanceof d71) {
-                    ((d71) viewParentE).d(viewGroup, i, i2, i3, i4, i5, iArr3);
-                } else {
-                    iArr3[0] = iArr3[0] + i3;
-                    iArr3[1] = iArr3[1] + i4;
-                    if (viewParentE instanceof c71) {
-                        ((c71) viewParentE).e(viewGroup, i, i2, i3, i4, i5);
-                    } else if (i5 == 0) {
-                        try {
-                            viewParentE.onNestedScroll(viewGroup, i, i2, i3, i4);
-                        } catch (AbstractMethodError e) {
-                            Log.e("ViewParentCompat", "ViewParent " + viewParentE + " does not implement interface method onNestedScroll", e);
-                        }
-                    }
-                }
-                if (iArr != null) {
-                    viewGroup.getLocationInWindow(iArr);
-                    iArr[0] = iArr[0] - i6;
-                    iArr[1] = iArr[1] - i7;
-                }
-                return true;
-            }
-            if (iArr != null) {
-                iArr[0] = 0;
-                iArr[1] = 0;
-                return false;
-            }
-        }
-        return false;
-    }
-
-    public final ViewParent e(int i) {
-        if (i == 0) {
-            return this.a;
-        }
-        if (i != 1) {
-            return null;
-        }
-        return this.b;
-    }
-
-    public final boolean f(int i) {
-        return e(i) != null;
-    }
-
-    public final boolean g(int i, int i2) {
-        boolean zOnStartNestedScroll;
-        if (!f(i2)) {
-            if (this.d) {
-                View view = this.c;
-                View view2 = view;
-                for (ViewParent parent = view.getParent(); parent != null; parent = parent.getParent()) {
-                    boolean z = parent instanceof c71;
-                    if (z) {
-                        zOnStartNestedScroll = ((c71) parent).f(view2, view, i, i2);
-                    } else if (i2 == 0) {
-                        try {
-                            zOnStartNestedScroll = parent.onStartNestedScroll(view2, view, i);
-                        } catch (AbstractMethodError e) {
-                            Log.e("ViewParentCompat", "ViewParent " + parent + " does not implement interface method onStartNestedScroll", e);
-                            zOnStartNestedScroll = false;
-                        }
-                    } else {
-                        zOnStartNestedScroll = false;
-                    }
-                    if (zOnStartNestedScroll) {
-                        if (i2 == 0) {
-                            this.a = parent;
-                        } else if (i2 == 1) {
-                            this.b = parent;
-                        }
-                        if (z) {
-                            ((c71) parent).a(view2, view, i, i2);
-                        } else if (i2 == 0) {
-                            try {
-                                parent.onNestedScrollAccepted(view2, view, i);
-                            } catch (AbstractMethodError e2) {
-                                Log.e("ViewParentCompat", "ViewParent " + parent + " does not implement interface method onNestedScrollAccepted", e2);
-                            }
-                        }
-                    } else {
-                        if (parent instanceof View) {
-                            view2 = (View) parent;
-                        }
-                    }
-                }
-            }
-            return false;
-        }
-        return true;
-    }
-
-    public final void h(int i) {
-        ViewParent viewParentE = e(i);
-        if (viewParentE != null) {
-            boolean z = viewParentE instanceof c71;
-            ViewGroup viewGroup = this.c;
-            if (z) {
-                ((c71) viewParentE).b(viewGroup, i);
-            } else if (i == 0) {
-                try {
-                    viewParentE.onStopNestedScroll(viewGroup);
-                } catch (AbstractMethodError e) {
-                    Log.e("ViewParentCompat", "ViewParent " + viewParentE + " does not implement interface method onStopNestedScroll", e);
-                }
-            }
-            if (i == 0) {
-                this.a = null;
-            } else if (i == 1) {
-                this.b = null;
-            }
-        }
     }
 }

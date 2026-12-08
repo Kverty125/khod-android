@@ -1,162 +1,150 @@
 package defpackage;
 
 import java.util.ArrayList;
-import java.util.Iterator;
-import java.util.LinkedHashMap;
-import java.util.LinkedList;
+import java.util.List;
 import java.util.Locale;
-import java.util.Map;
-import java.util.Set;
+import java.util.regex.Matcher;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class hw {
-    public static final Map a;
-    public static final LinkedHashMap b;
-    public static final gq1 c;
-    public static final gq1 d;
+public final class hw extends s40 {
+    public final String e;
+    public final ArrayList f;
+    public final List g;
+    public final uu0 h;
 
-    static {
-        Map mapH1 = x01.h1(new yg1(yh1.e, 'N'), new yg1(yh1.f, 'B'), new yg1(yh1.g, 'R'), new yg1(yh1.h, 'Q'), new yg1(yh1.ii, 'K'));
-        a = mapH1;
-        Set<Map.Entry> setEntrySet = mapH1.entrySet();
-        int iG3 = x01.g3(vy.j1(setEntrySet, 10));
-        if (iG3 < 16) {
-            iG3 = 16;
-        }
-        LinkedHashMap linkedHashMap = new LinkedHashMap(iG3);
-        for (Map.Entry entry : setEntrySet) {
-            linkedHashMap.put(entry.getValue(), entry.getKey());
-        }
-        b = linkedHashMap;
-        c = new gq1("([KQRBN])?([a-h])?([1-8])?x?([a-h][1-8])(?:=?([QRBNqrbn]))?");
-        d = new gq1("[KQRBN]?([a-h][1-8])[-x]?([a-h][1-8])(?:=?([QRBNqrbn]))?");
+    public hw(String str, ArrayList arrayList, List list, uu0 uu0Var) {
+        str.getClass();
+        this.e = str;
+        this.f = arrayList;
+        this.g = list;
+        this.h = uu0Var;
     }
 
-    public static String a(py1 py1Var) {
-        String lowerCase = py1Var.name().toLowerCase(Locale.ROOT);
-        lowerCase.getClass();
-        return lowerCase;
+    @Override // defpackage.s40
+    public final dh1 c(int i) {
+        Object ur1Var;
+        Object ur1Var2;
+        String str = (String) uy.is(i, this.f);
+        if (str != null) {
+            try {
+                String strSubstring = str.substring(0, 2);
+                Locale locale = Locale.US;
+                locale.getClass();
+                String upperCase = strSubstring.toUpperCase(locale);
+                upperCase.getClass();
+                ur1Var = dz1.valueOf(upperCase);
+            } catch (Throwable th) {
+                ur1Var = new ur1(th);
+            }
+            if (ur1Var instanceof ur1) {
+                ur1Var = null;
+            }
+            dz1 dz1Var = (dz1) ur1Var;
+            if (dz1Var != null) {
+                try {
+                    String strSubstring2 = str.substring(2, 4);
+                    Locale locale2 = Locale.US;
+                    locale2.getClass();
+                    String upperCase2 = strSubstring2.toUpperCase(locale2);
+                    upperCase2.getClass();
+                    ur1Var2 = dz1.valueOf(upperCase2);
+                } catch (Throwable th2) {
+                    ur1Var2 = new ur1(th2);
+                }
+                if (ur1Var2 instanceof ur1) {
+                    ur1Var2 = null;
+                }
+                dz1 dz1Var2 = (dz1) ur1Var2;
+                if (dz1Var2 != null) {
+                    return new dh1(dz1Var, dz1Var2);
+                }
+            }
+        }
+        return null;
     }
 
-    /* JADX WARN: Code duplicated, block: B:40:0x0131  */
-    public static String b(wg wgVar, String str) {
-        String str2;
-        yh1 yh1Var;
-        wgVar.getClass();
-        String string = e02.K(e02.t(e02.N(str, '+', '#', '!', '?'), "e.p.")).toString();
-        if (string.length() == 0) {
-            return null;
-        }
-        LinkedList linkedListSs = v41.ss(wgVar);
-        String upperCase = string.toUpperCase(Locale.ROOT);
-        upperCase.getClass();
-        String strReplace = upperCase.replace('0', 'O');
-        strReplace.getClass();
+    @Override // defpackage.s40
+    public final String c3() {
+        List listB3;
+        Integer num;
+        int iIntValue;
+        String string = u02.K(this.e).toString();
         int i = 0;
-        if (strReplace.equals("O-O") || strReplace.equals("O-O-O")) {
-            char c2 = strReplace.equals("O-O") ? 'g' : 'c';
-            ArrayList arrayList = new ArrayList();
-            for (Object obj : linkedListSs) {
-                l41 l41Var = (l41) obj;
-                py1 py1Var = l41Var.a;
-                py1 py1Var2 = l41Var.b;
-                if (wgVar.kk(py1Var).d == yh1.ii) {
-                    py1 py1Var3 = l41Var.a;
-                    py1Var3.getClass();
-                    char cCharAt = a(py1Var3).charAt(0);
-                    py1Var2.getClass();
-                    if (Math.abs(cCharAt - a(py1Var2).charAt(0)) == 2 && a(py1Var2).charAt(0) == c2) {
-                        arrayList.add(obj);
-                    }
-                }
-            }
-            l41 l41Var2 = (l41) ty.z(arrayList);
-            if (l41Var2 != null) {
-                return c(l41Var2);
-            }
-            return null;
-        }
-        m11 m11VarD = c.d(string);
-        if (m11VarD != null) {
-            Character chOf = e02.of((CharSequence) ((l11) m11VarD.a()).get(1));
-            if (chOf == null || (yh1Var = (yh1) x01.g2(b, chOf)) == null) {
-                yh1Var = yh1.d;
-            }
-            Character chOf2 = e02.of((CharSequence) ((l11) m11VarD.a()).get(2));
-            Character chOf3 = e02.of((CharSequence) ((l11) m11VarD.a()).get(3));
-            String str3 = (String) ((l11) m11VarD.a()).get(4);
-            Character chOf4 = e02.of((CharSequence) ((l11) m11VarD.a()).get(5));
-            Character chValueOf = chOf4 != null ? Character.valueOf(Character.toUpperCase(chOf4.charValue())) : null;
-            ArrayList arrayList2 = new ArrayList();
-            for (Object obj2 : linkedListSs) {
-                l41 l41Var3 = (l41) obj2;
-                py1 py1Var4 = l41Var3.a;
-                py1Var4.getClass();
-                String strA = a(py1Var4);
-                if (wgVar.kk(l41Var3.a).d == yh1Var) {
-                    py1 py1Var5 = l41Var3.b;
-                    py1Var5.getClass();
-                    if (a(py1Var5).equals(str3) && ((chOf2 == null || strA.charAt(i) == chOf2.charValue()) && (chOf3 == null || strA.charAt(1) == chOf3.charValue()))) {
-                        qh1 qh1Var = l41Var3.c;
-                        if (qh1Var == qh1.rr) {
-                            if (chValueOf == null) {
-                                arrayList2.add(obj2);
-                            }
-                        } else if (chValueOf != null && yq0.a(a.get(qh1Var.d), chValueOf)) {
-                            arrayList2.add(obj2);
-                        }
-                    }
-                }
-                i = 0;
-            }
-            str2 = null;
-            if (arrayList2.size() == 1) {
-                Object obj3 = arrayList2.get(0);
-                obj3.getClass();
-                return c((l41) obj3);
-            }
-            if (!arrayList2.isEmpty()) {
-                return null;
-            }
+        Matcher matcherRr = ty1.rr(0, "\\s+", string, string);
+        if (matcherRr.find()) {
+            ArrayList arrayList = new ArrayList(10);
+            int iF = 0;
+            do {
+                iF = ty1.f(matcherRr, string, iF, arrayList);
+            } while (matcherRr.find());
+            ty1.ss(iF, string, arrayList);
+            listB3 = arrayList;
         } else {
-            str2 = null;
+            listB3 = s40.b3(string.toString());
         }
-        m11 m11VarD2 = d.d(string);
-        if (m11VarD2 == null) {
-            return str2;
+        int i2 = 1;
+        boolean z = !zq0.a(uy.is(1, listB3), "b");
+        String str = (String) uy.is(5, listB3);
+        if (str != null && (num = b12.to(str)) != null && (iIntValue = num.intValue()) >= 1) {
+            i2 = iIntValue;
         }
-        String lowerCase = ((String) ((l11) m11VarD2.a()).get(3)).toLowerCase(Locale.ROOT);
-        lowerCase.getClass();
-        Iterator it = linkedListSs.iterator();
-        Object obj4 = str2;
-        boolean z = false;
-        while (true) {
-            if (!it.hasNext()) {
-                if (!z) {
-                    break;
-                }
-                break;
+        StringBuilder sb = new StringBuilder();
+        for (Object obj : this.g) {
+            int i3 = i + 1;
+            if (i < 0) {
+                vy.j0();
+                throw null;
             }
-            Object next = it.next();
-            l41 l41Var4 = (l41) next;
-            l41Var4.getClass();
-            if (c(l41Var4).equals(((l11) m11VarD2.a()).get(1) + ((l11) m11VarD2.a()).get(2) + lowerCase)) {
-                if (!z) {
-                    obj4 = next;
-                    z = true;
-                }
+            String str2 = (String) obj;
+            if (i > 0) {
+                sb.append(' ');
             }
-            obj4 = str2;
-            break;
+            if (z) {
+                sb.append(i2);
+                sb.append('.');
+                sb.append(str2);
+            } else {
+                if (i == 0) {
+                    str2 = i2 + "..." + str2;
+                }
+                sb.append(str2);
+            }
+            if (!z) {
+                i2++;
+            }
+            z = !z;
+            i = i3;
         }
-        l41 l41Var5 = (l41) obj4;
-        return l41Var5 != null ? c(l41Var5) : str2;
+        return sb.toString();
     }
 
-    public static String c(l41 l41Var) {
-        String lowerCase = l41Var.toString().toLowerCase(Locale.ROOT);
-        lowerCase.getClass();
-        return lowerCase;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof hw)) {
+            return false;
+        }
+        hw hwVar = (hw) obj;
+        return zq0.a(this.e, hwVar.e) && this.f.equals(hwVar.f) && this.g.equals(hwVar.g) && this.h == hwVar.h;
+    }
+
+    public final int hashCode() {
+        return this.h.hashCode() + vj0.g(vj0.jj(this.f, this.e.hashCode() * 31, 31), 31, this.g);
+    }
+
+    public final String toString() {
+        return "ChessLine(fen=" + this.e + ", ucis=" + this.f + ", labels=" + this.g + ", kind=" + this.h + ")";
+    }
+
+    @Override // defpackage.s40
+    public final uu0 xx() {
+        return this.h;
+    }
+
+    @Override // defpackage.s40
+    public final List yy() {
+        return this.g;
     }
 }

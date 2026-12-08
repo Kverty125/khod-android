@@ -1,22 +1,13 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class yu1 extends t10 {
-    public /* synthetic */ Object f;
-    public final /* synthetic */ cv1 g;
-    public int h;
+public final /* synthetic */ class yu1 extends el0 implements wk0 {
+    public static final yu1 jj = new yu1(2, bv1.class, "createSegment", "createSegment(JLkotlinx/coroutines/sync/SemaphoreSegment;)Lkotlinx/coroutines/sync/SemaphoreSegment;", 1);
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public yu1(cv1 cv1Var, t10 t10Var) {
-        super(t10Var);
-        this.g = cv1Var;
-    }
-
-    @Override // defpackage.gd
-    public final Object kk(Object obj) {
-        this.f = obj;
-        this.h |= Integer.MIN_VALUE;
-        return this.g.b(this);
+    @Override // defpackage.wk0
+    public final Object g(Object obj, Object obj2) {
+        int i = bv1.a;
+        return new cv1(((Number) obj).longValue(), (cv1) obj2, 0);
     }
 }

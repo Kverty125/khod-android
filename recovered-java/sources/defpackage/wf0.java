@@ -1,36 +1,47 @@
 package defpackage;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class wf0 extends AnimatorListenerAdapter {
-    public boolean a = false;
-    public final /* synthetic */ xf0 b;
+public final class wf0 extends rp1 {
+    public final /* synthetic */ yf0 a;
 
-    public wf0(xf0 xf0Var) {
-        this.b = xf0Var;
+    public wf0(yf0 yf0Var) {
+        this.a = yf0Var;
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationCancel(Animator animator) {
-        this.a = true;
-    }
-
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        if (this.a) {
-            this.a = false;
+    @Override // defpackage.rp1
+    public final void a(cq1 cq1Var) {
+        int iComputeHorizontalScrollOffset = cq1Var.computeHorizontalScrollOffset();
+        int iComputeVerticalScrollOffset = cq1Var.computeVerticalScrollOffset();
+        yf0 yf0Var = this.a;
+        int i = yf0Var.a;
+        int iComputeVerticalScrollRange = yf0Var.ss.computeVerticalScrollRange();
+        int i2 = yf0Var.rr;
+        yf0Var.tt = iComputeVerticalScrollRange - i2 > 0 && i2 >= i;
+        int iComputeHorizontalScrollRange = yf0Var.ss.computeHorizontalScrollRange();
+        int i3 = yf0Var.qq;
+        boolean z = iComputeHorizontalScrollRange - i3 > 0 && i3 >= i;
+        yf0Var.uu = z;
+        if (yf0Var.tt) {
+            float f = i2;
+            yf0Var.ll = (int) ((((f / 2.0f) + iComputeVerticalScrollOffset) * f) / iComputeVerticalScrollRange);
+            yf0Var.kk = Math.min(i2, (i2 * i2) / iComputeVerticalScrollRange);
+        } else if (!z) {
+            if (yf0Var.vv != 0) {
+                yf0Var.d(0);
+                return;
+            }
             return;
         }
-        xf0 xf0Var = this.b;
-        if (((Float) xf0Var.zz.getAnimatedValue()).floatValue() == 0.0f) {
-            xf0Var.a0 = (byte) 0;
-            xf0Var.d(0);
-        } else {
-            xf0Var.a0 = (byte) 2;
-            xf0Var.ss.invalidate();
+        if (yf0Var.uu) {
+            float f2 = iComputeHorizontalScrollOffset;
+            float f3 = i3;
+            yf0Var.oo = (int) ((((f3 / 2.0f) + f2) * f3) / iComputeHorizontalScrollRange);
+            yf0Var.nn = Math.min(i3, (i3 * i3) / iComputeHorizontalScrollRange);
+        }
+        byte b = yf0Var.vv;
+        if (b == 0 || b == 1) {
+            yf0Var.d(1);
         }
     }
 }

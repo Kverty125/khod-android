@@ -1,57 +1,43 @@
 package defpackage;
 
-import android.view.View;
-import android.view.Window;
+import android.os.Build;
+import android.os.Handler;
+import android.os.Looper;
 import androidx.activity.ComponentActivity;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class vz implements fu0 {
+public final /* synthetic */ class vz implements hk0 {
     public final /* synthetic */ byte c;
-    public final /* synthetic */ Object d;
+    public final /* synthetic */ ComponentActivity d;
 
-    public /* synthetic */ vz(Object obj, byte b) {
+    public /* synthetic */ vz(ComponentActivity componentActivity, byte b) {
         this.c = b;
-        this.d = obj;
+        this.d = componentActivity;
     }
 
-    @Override // defpackage.fu0
-    public final void g(iu0 iu0Var, au0 au0Var) {
-        Window window;
-        View viewPeekDecorView;
+    @Override // defpackage.hk0
+    public final Object a() {
         byte b = this.c;
-        Object obj = this.d;
+        ComponentActivity componentActivity = this.d;
         switch (b) {
             case 0:
-                ComponentActivity componentActivity = (ComponentActivity) obj;
-                int i = ComponentActivity.uu;
-                if (au0Var == au0.ON_STOP && (window = componentActivity.getWindow()) != null && (viewPeekDecorView = window.peekDecorView()) != null) {
-                    viewPeekDecorView.cancelPendingInputEvents();
-                    break;
-                }
-                break;
+                return new gk0(componentActivity.h, new vz(componentActivity, (byte) 2));
             case 1:
-                ComponentActivity componentActivity2 = (ComponentActivity) obj;
-                int i2 = ComponentActivity.uu;
-                if (au0Var == au0.ON_DESTROY) {
-                    componentActivity2.d.b = null;
-                    if (!componentActivity2.isChangingConfigurations()) {
-                        componentActivity2.d().a();
+                int i = ComponentActivity.uu;
+                td1 td1Var = new td1(new tz(componentActivity, (byte) 1));
+                if (Build.VERSION.SDK_INT >= 33) {
+                    if (zq0.a(Looper.myLooper(), Looper.getMainLooper())) {
+                        componentActivity.c.a(new uz(td1Var, componentActivity));
+                    } else {
+                        new Handler(Looper.getMainLooper()).post(new w4(componentActivity, td1Var, (byte) 17));
                     }
-                    a00 a00Var = componentActivity2.h;
-                    ComponentActivity componentActivity3 = a00Var.f;
-                    componentActivity3.getWindow().getDecorView().removeCallbacks(a00Var);
-                    componentActivity3.getWindow().getDecorView().getViewTreeObserver().removeOnDrawListener(a00Var);
                 }
-                break;
+                return td1Var;
             default:
-                r4 r4Var = (r4) obj;
-                if (au0Var == au0.ON_START) {
-                    r4Var.e = true;
-                } else if (au0Var == au0.ON_STOP) {
-                    r4Var.e = false;
-                }
-                break;
+                int i2 = ComponentActivity.uu;
+                componentActivity.reportFullyDrawn();
+                return qc2.a;
         }
     }
 }

@@ -1,80 +1,57 @@
 package defpackage;
 
-import android.os.Build;
-import android.window.BackEvent;
-import android.window.OnBackAnimationCallback;
-import java.util.ListIterator;
+import java.util.concurrent.BlockingQueue;
+import java.util.concurrent.ForkJoinPool;
+import java.util.concurrent.LinkedBlockingDeque;
+import java.util.concurrent.RejectedExecutionException;
+import java.util.concurrent.ThreadPoolExecutor;
+import java.util.concurrent.TimeUnit;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ld1 implements OnBackAnimationCallback {
-    public final /* synthetic */ jd1 a;
-    public final /* synthetic */ jd1 b;
-    public final /* synthetic */ kd1 c;
-    public final /* synthetic */ kd1 d;
-
-    public ld1(jd1 jd1Var, jd1 jd1Var2, kd1 kd1Var, kd1 kd1Var2) {
-        this.a = jd1Var;
-        this.b = jd1Var2;
-        this.c = kd1Var;
-        this.d = kd1Var2;
-    }
-
-    public final void onBackCancelled() {
-        this.d.a();
-    }
-
-    public final void onBackInvoked() {
-        this.c.a();
-    }
-
-    public final void onBackProgressed(BackEvent backEvent) {
-        Object objPrevious;
-        backEvent.getClass();
-        f2.kk(backEvent);
-        f2.ll(backEvent);
-        f2.h(backEvent);
-        f2.jj(backEvent);
-        if (Build.VERSION.SDK_INT >= 36) {
-            z3.a(backEvent);
+public final class ld1 extends ThreadPoolExecutor implements AutoCloseable {
+    public final void a(hk0 hk0Var) {
+        cq cqVar = new cq(hk0Var, (byte) 3);
+        try {
+            super.execute(cqVar);
+        } catch (RejectedExecutionException unused) {
         }
-        od1 od1Var = this.b.d;
-        if (od1Var.c == null) {
-            q8 q8Var = od1Var.b;
-            ListIterator listIterator = q8Var.listIterator(q8Var.size());
-            while (listIterator.hasPrevious()) {
-                objPrevious = listIterator.previous();
-                if (((id1) objPrevious).a) {
+        if (getQueue().remove(cqVar)) {
+            BlockingQueue<Runnable> queue = getQueue();
+            queue.getClass();
+            ((LinkedBlockingDeque) queue).offerFirst(cqVar);
+        }
+    }
+
+    @Override // java.lang.AutoCloseable
+    public final /* synthetic */ void close() {
+        boolean zIsTerminated;
+        if (this == ForkJoinPool.commonPool() || (zIsTerminated = isTerminated())) {
+            return;
+        }
+        shutdown();
+        boolean z = false;
+        while (!zIsTerminated) {
+            try {
+                zIsTerminated = awaitTermination(1L, TimeUnit.DAYS);
+            } catch (InterruptedException unused) {
+                if (!z) {
+                    shutdownNow();
+                    z = true;
                 }
             }
-            objPrevious = null;
+        }
+        if (z) {
+            Thread.currentThread().interrupt();
         }
     }
 
-    public final void onBackStarted(BackEvent backEvent) {
-        Object objPrevious;
-        backEvent.getClass();
-        f2.kk(backEvent);
-        f2.ll(backEvent);
-        f2.h(backEvent);
-        f2.jj(backEvent);
-        if (Build.VERSION.SDK_INT >= 36) {
-            z3.a(backEvent);
+    @Override // java.util.concurrent.ThreadPoolExecutor, java.util.concurrent.Executor
+    public final void execute(Runnable runnable) {
+        runnable.getClass();
+        try {
+            super.execute(runnable);
+        } catch (RejectedExecutionException unused) {
         }
-        od1 od1Var = this.a.d;
-        q8 q8Var = od1Var.b;
-        ListIterator listIterator = q8Var.listIterator(q8Var.size());
-        do {
-            if (!listIterator.hasPrevious()) {
-                objPrevious = null;
-                break;
-            }
-            objPrevious = listIterator.previous();
-        } while (!((id1) objPrevious).a);
-        id1 id1Var = (id1) objPrevious;
-        if (od1Var.c != null) {
-            od1Var.b();
-        }
-        od1Var.c = id1Var;
     }
 }

@@ -1,158 +1,171 @@
-.class public abstract Lwe2;
-.super Lc20;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final Lwe2;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Landroid/view/View$OnApplyWindowInsetsListener;
 
 
 # instance fields
-.field public a:Lbg;
+.field public a:Lrh2;
+
+.field public final synthetic b:Landroid/view/View;
+
+.field public final synthetic c:Lmd1;
+
+
+# direct methods
+.method public constructor <init>(Landroid/view/View;Lmd1;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    .line 1
+    iput-object p1, p0, Lwe2;->b:Landroid/view/View;
+
+    .line 2
+    .line 3
+    iput-object p2, p0, Lwe2;->c:Lmd1;
+
+    .line 4
+    .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    const/4 p1, 0x0
+
+    .line 9
+    iput-object p1, p0, Lwe2;->a:Lrh2;
+
+    .line 10
+    .line 11
+    return-void
+.end method
 
 
 # virtual methods
-.method public kk(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;I)Z
-    .locals 0
+.method public onApplyWindowInsets(Landroid/view/View;Landroid/view/WindowInsets;)Landroid/view/WindowInsets;
+    .locals 5
 
     .line 1
-    invoke-virtual {p0, p1, p2, p3}, Lwe2;->vv(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;I)V
+    invoke-static {p2, p1}, Lrh2;->g(Landroid/view/WindowInsets;Landroid/view/View;)Lrh2;
 
     .line 2
     .line 3
     .line 4
-    iget-object p1, p0, Lwe2;->a:Lbg;
+    move-result-object v0
 
     .line 5
+    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
+
     .line 6
-    if-nez p1, :cond_0
-
     .line 7
+    iget-object v2, p0, Lwe2;->c:Lmd1;
+
     .line 8
-    new-instance p1, Lbg;
-
     .line 9
-    .line 10
-    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
+    const/16 v3, 0x1e
 
+    .line 10
     .line 11
+    if-ge v1, v3, :cond_0
+
     .line 12
     .line 13
-    iput-object p2, p1, Lbg;->c:Ljava/lang/Object;
+    iget-object v4, p0, Lwe2;->b:Landroid/view/View;
 
     .line 14
     .line 15
-    iput-object p1, p0, Lwe2;->a:Lbg;
+    invoke-static {p2, v4}, Lxe2;->a(Landroid/view/WindowInsets;Landroid/view/View;)V
 
     .line 16
     .line 17
-    :cond_0
-    iget-object p2, p1, Lbg;->c:Ljava/lang/Object;
-
     .line 18
+    iget-object p2, p0, Lwe2;->a:Lrh2;
+
     .line 19
-    check-cast p2, Landroid/view/View;
-
     .line 20
-    .line 21
-    invoke-virtual {p2}, Landroid/view/View;->getTop()I
+    invoke-virtual {v0, p2}, Lrh2;->equals(Ljava/lang/Object;)Z
 
+    .line 21
     .line 22
     .line 23
-    .line 24
-    move-result p3
-
-    .line 25
-    iput p3, p1, Lbg;->a:I
-
-    .line 26
-    .line 27
-    invoke-virtual {p2}, Landroid/view/View;->getLeft()I
-
-    .line 28
-    .line 29
-    .line 30
     move-result p2
 
-    .line 31
-    iput p2, p1, Lbg;->b:I
+    .line 24
+    if-eqz p2, :cond_0
 
+    .line 25
+    .line 26
+    invoke-interface {v2, p1, v0}, Lmd1;->e(Landroid/view/View;Lrh2;)Lrh2;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object p0
+
+    .line 30
+    invoke-virtual {p0}, Lrh2;->f()Landroid/view/WindowInsets;
+
+    .line 31
     .line 32
     .line 33
-    iget-object p0, p0, Lwe2;->a:Lbg;
+    move-result-object p0
 
     .line 34
+    return-object p0
+
     .line 35
-    iget-object p1, p0, Lbg;->c:Ljava/lang/Object;
+    :cond_0
+    iput-object v0, p0, Lwe2;->a:Lrh2;
 
     .line 36
     .line 37
-    check-cast p1, Landroid/view/View;
+    invoke-interface {v2, p1, v0}, Lmd1;->e(Landroid/view/View;Lrh2;)Lrh2;
 
     .line 38
     .line 39
-    invoke-virtual {p1}, Landroid/view/View;->getTop()I
-
     .line 40
-    .line 41
-    .line 42
-    move-result p2
+    move-result-object p0
 
+    .line 41
+    if-lt v1, v3, :cond_1
+
+    .line 42
     .line 43
-    iget p3, p0, Lbg;->a:I
+    invoke-virtual {p0}, Lrh2;->f()Landroid/view/WindowInsets;
 
     .line 44
     .line 45
-    sub-int/2addr p2, p3
-
     .line 46
-    rsub-int/lit8 p2, p2, 0x0
+    move-result-object p0
 
     .line 47
+    return-object p0
+
     .line 48
-    sget-object p3, Lle2;->a:Ljava/util/WeakHashMap;
+    :cond_1
+    sget-object p2, Lff2;->a:Ljava/util/WeakHashMap;
 
     .line 49
     .line 50
-    invoke-virtual {p1, p2}, Landroid/view/View;->offsetTopAndBottom(I)V
+    invoke-static {p1}, Lve2;->c(Landroid/view/View;)V
 
     .line 51
     .line 52
     .line 53
-    invoke-virtual {p1}, Landroid/view/View;->getLeft()I
+    invoke-virtual {p0}, Lrh2;->f()Landroid/view/WindowInsets;
 
     .line 54
     .line 55
     .line 56
-    move-result p2
+    move-result-object p0
 
     .line 57
-    iget p0, p0, Lbg;->b:I
-
-    .line 58
-    .line 59
-    sub-int/2addr p2, p0
-
-    .line 60
-    rsub-int/lit8 p0, p2, 0x0
-
-    .line 61
-    .line 62
-    invoke-virtual {p1, p0}, Landroid/view/View;->offsetLeftAndRight(I)V
-
-    .line 63
-    .line 64
-    .line 65
-    const/4 p0, 0x1
-
-    .line 66
-    return p0
-.end method
-
-.method public vv(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;I)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p1, p2, p3}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->pp(Landroid/view/View;I)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
+    return-object p0
 .end method

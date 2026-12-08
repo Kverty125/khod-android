@@ -1,297 +1,370 @@
-.class public final synthetic Lm22;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Lrk0;
+.class public final enum Lm22;
+.super Ljava/lang/Enum;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# instance fields
-.field public final synthetic c:B
+# static fields
+.field public static final enum c:Lm22;
 
-.field public final synthetic d:Lu22;
+.field public static final enum d:Lm22;
+
+.field public static final enum e:Lm22;
+
+.field public static final enum f:Lm22;
+
+.field public static final enum g:Lm22;
+
+.field public static final enum h:Lm22;
+
+.field public static final enum ii:Lm22;
+
+.field public static final enum jj:Lm22;
+
+.field public static final enum kk:Lm22;
+
+.field public static final enum ll:Lm22;
+
+.field public static final enum mm:Lm22;
+
+.field public static final enum nn:Lm22;
+
+.field public static final enum oo:Lm22;
+
+.field public static final synthetic pp:[Lm22;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lu22;B)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 15
 
     .line 1
-    iput-byte p2, p0, Lm22;->c:B
+    new-instance v0, Lm22;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lm22;->d:Lu22;
+    const-string v1, "SACRIFICE"
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v2, 0x0
 
     .line 6
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 7
-    .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 3
-
-    .line 1
-    iget-byte v0, p0, Lm22;->c:B
-
-    .line 2
-    .line 3
-    sget-object v1, Lzb2;->a:Lzb2;
-
-    .line 4
-    .line 5
-    iget-object p0, p0, Lm22;->d:Lu22;
-
-    .line 6
-    .line 7
-    packed-switch v0, :pswitch_data_0
-
     .line 8
     .line 9
+    sput-object v0, Lm22;->c:Lm22;
+
     .line 10
-    check-cast p1, Ljava/lang/Boolean;
-
     .line 11
-    .line 12
-    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+    new-instance v1, Lm22;
 
+    .line 12
     .line 13
+    const-string v2, "CHECK"
+
     .line 14
     .line 15
-    move-result p1
+    const/4 v3, 0x1
 
     .line 16
-    if-eqz p1, :cond_0
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 17
     .line 18
-    iget-object p1, p0, Lu22;->e:Landroid/content/SharedPreferences;
-
     .line 19
-    .line 20
-    invoke-interface {p1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+    sput-object v1, Lm22;->d:Lm22;
 
+    .line 20
     .line 21
+    new-instance v2, Lm22;
+
     .line 22
     .line 23
-    move-result-object p1
+    const-string v3, "KING_ATTACK"
 
     .line 24
-    invoke-static {}, Ljava/util/UUID;->randomUUID()Ljava/util/UUID;
-
     .line 25
+    const/4 v4, 0x2
+
     .line 26
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 27
-    move-result-object v0
-
     .line 28
-    invoke-virtual {v0}, Ljava/util/UUID;->toString()Ljava/lang/String;
-
     .line 29
+    sput-object v2, Lm22;->e:Lm22;
+
     .line 30
     .line 31
-    move-result-object v0
+    new-instance v3, Lm22;
 
     .line 32
-    const-string v2, "nonce"
-
     .line 33
+    const-string v4, "PAWN_STORM"
+
     .line 34
-    invoke-interface {p1, v2, v0}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
-
     .line 35
+    const/4 v5, 0x3
+
     .line 36
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 37
-    move-result-object p1
-
     .line 38
-    invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->apply()V
-
     .line 39
+    sput-object v3, Lm22;->f:Lm22;
+
     .line 40
     .line 41
-    :cond_0
-    invoke-virtual {p0}, Lu22;->b()V
+    new-instance v4, Lm22;
 
     .line 42
     .line 43
-    .line 44
-    iget-object p1, p0, Lu22;->oo:Lvs;
+    const-string v5, "CASTLE"
 
+    .line 44
     .line 45
+    const/4 v6, 0x4
+
     .line 46
-    iget-object p1, p1, Lvs;->f:Lx9;
+    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 47
     .line 48
-    iget-boolean v0, p0, Lu22;->pp:Z
-
     .line 49
+    sput-object v4, Lm22;->g:Lm22;
+
     .line 50
-    if-nez v0, :cond_1
-
     .line 51
-    .line 52
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    new-instance v5, Lm22;
 
+    .line 52
     .line 53
+    const-string v6, "DEFENDER"
+
     .line 54
     .line 55
-    sget-object p1, Lw9;->c:Lw9;
+    const/4 v7, 0x5
 
     .line 56
+    invoke-direct {v5, v6, v7}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 57
-    goto :goto_0
-
     .line 58
-    :cond_1
-    invoke-virtual {p1}, Lx9;->e()Z
-
     .line 59
+    sput-object v5, Lm22;->h:Lm22;
+
     .line 60
     .line 61
-    move-result v0
+    new-instance v6, Lm22;
 
     .line 62
-    if-eqz v0, :cond_2
-
     .line 63
-    .line 64
-    sget-object p1, Lw9;->d:Lw9;
+    const-string v7, "TRADE"
 
+    .line 64
     .line 65
+    const/4 v8, 0x6
+
     .line 66
-    goto :goto_0
+    invoke-direct {v6, v7, v8}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 67
-    :cond_2
-    invoke-virtual {p1}, Lx9;->f()Z
-
     .line 68
     .line 69
-    .line 70
-    move-result p1
+    sput-object v6, Lm22;->ii:Lm22;
 
+    .line 70
     .line 71
-    if-eqz p1, :cond_3
+    new-instance v7, Lm22;
 
     .line 72
     .line 73
-    sget-object p1, Lw9;->f:Lw9;
+    const-string v8, "CENTER"
 
     .line 74
     .line 75
-    goto :goto_0
+    const/4 v9, 0x7
 
     .line 76
-    :cond_3
-    sget-object p1, Lw9;->e:Lw9;
+    invoke-direct {v7, v8, v9}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 77
     .line 78
-    :goto_0
-    invoke-virtual {p1}, Ljava/lang/Enum;->ordinal()I
-
     .line 79
+    sput-object v7, Lm22;->jj:Lm22;
+
     .line 80
     .line 81
-    move-result p1
+    new-instance v8, Lm22;
 
     .line 82
-    const/4 v0, 0x2
-
     .line 83
-    const/4 v2, 0x0
+    const-string v9, "DEVELOP"
 
     .line 84
-    if-eq p1, v0, :cond_4
-
     .line 85
-    .line 86
-    const/4 v0, 0x3
+    const/16 v10, 0x8
 
+    .line 86
     .line 87
-    if-ne p1, v0, :cond_5
+    invoke-direct {v8, v9, v10}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 88
     .line 89
-    iput-boolean v2, p0, Lu22;->pp:Z
-
     .line 90
-    .line 91
-    goto :goto_1
+    sput-object v8, Lm22;->kk:Lm22;
 
+    .line 91
     .line 92
-    :cond_4
-    iput-boolean v2, p0, Lu22;->pp:Z
+    new-instance v9, Lm22;
 
     .line 93
     .line 94
-    const/4 p1, 0x1
+    const-string v10, "PROPHYLAXIS"
 
     .line 95
-    invoke-virtual {p0, p1}, Lu22;->ii(Z)V
-
     .line 96
+    const/16 v11, 0x9
+
     .line 97
     .line 98
-    :cond_5
-    :goto_1
-    return-object v1
+    invoke-direct {v9, v10, v11}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 99
-    :pswitch_0
-    check-cast p1, Ljava/lang/Integer;
-
     .line 100
     .line 101
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+    sput-object v9, Lm22;->ll:Lm22;
 
     .line 102
     .line 103
-    .line 104
-    move-result p1
+    new-instance v10, Lm22;
 
+    .line 104
     .line 105
-    invoke-virtual {p0, p1}, Lu22;->d(I)V
+    const-string v11, "OUTPOST"
 
     .line 106
     .line 107
-    .line 108
-    return-object v1
+    const/16 v12, 0xa
 
+    .line 108
     .line 109
-    :pswitch_1
-    check-cast p1, Ljava/lang/Integer;
+    invoke-direct {v10, v11, v12}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 110
     .line 111
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
-
     .line 112
+    sput-object v10, Lm22;->mm:Lm22;
+
     .line 113
     .line 114
-    move-result p1
+    new-instance v11, Lm22;
 
     .line 115
-    invoke-virtual {p0, p1}, Lu22;->d(I)V
-
     .line 116
+    const-string v12, "BAIT"
+
     .line 117
     .line 118
-    return-object v1
+    const/16 v13, 0xb
 
     .line 119
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 120
+    invoke-direct {v11, v12, v13}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 121
+    .line 122
+    .line 123
+    sput-object v11, Lm22;->nn:Lm22;
+
+    .line 124
+    .line 125
+    new-instance v12, Lm22;
+
+    .line 126
+    .line 127
+    const-string v13, "NONE"
+
+    .line 128
+    .line 129
+    const/16 v14, 0xc
+
+    .line 130
+    .line 131
+    invoke-direct {v12, v13, v14}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 132
+    .line 133
+    .line 134
+    sput-object v12, Lm22;->oo:Lm22;
+
+    .line 135
+    .line 136
+    filled-new-array/range {v0 .. v12}, [Lm22;
+
+    .line 137
+    .line 138
+    .line 139
+    move-result-object v0
+
+    .line 140
+    sput-object v0, Lm22;->pp:[Lm22;
+
+    .line 141
+    .line 142
+    invoke-static {v0}, Ls40;->qq([Ljava/lang/Enum;)Lid0;
+
+    .line 143
+    .line 144
+    .line 145
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lm22;
+    .locals 1
+
+    .line 1
+    const-class v0, Lm22;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Lm22;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[Lm22;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lm22;->pp:[Lm22;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lm22;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

@@ -1,17 +1,58 @@
 .class public final Luq0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Lvq0;
+.implements Landroid/os/Parcelable;
+
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Luq0;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # instance fields
-.field public final c:Lrk0;
+.field public final c:Landroid/content/IntentSender;
+
+.field public final d:Landroid/content/Intent;
+
+.field public final e:I
+
+.field public final f:I
 
 
 # direct methods
-.method public constructor <init>(Lrk0;)V
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    new-instance v0, Lo0;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x7
+
+    .line 4
+    invoke-direct {v0, v1}, Lo0;-><init>(B)V
+
+    .line 5
+    .line 6
+    .line 7
+    sput-object v0, Luq0;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/IntentSender;Landroid/content/Intent;II)V
     .locals 0
 
     .line 1
@@ -20,111 +61,81 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Luq0;->c:Lrk0;
+    iput-object p1, p0, Luq0;->c:Landroid/content/IntentSender;
 
     .line 5
     .line 6
+    iput-object p2, p0, Luq0;->d:Landroid/content/Intent;
+
+    .line 7
+    .line 8
+    iput p3, p0, Luq0;->e:I
+
+    .line 9
+    .line 10
+    iput p4, p0, Luq0;->f:I
+
+    .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final d(Ljava/lang/Throwable;)V
+.method public final describeContents()I
     .locals 0
 
     .line 1
-    iget-object p0, p0, Luq0;->c:Lrk0;
+    const/4 p0, 0x0
 
     .line 2
-    .line 3
-    invoke-interface {p0, p1}, Lrk0;->h(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
+    return p0
 .end method
 
-.method public final toString()Ljava/lang/String;
-    .locals 2
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 1
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    const-string v1, "InternalCompletionHandler.UserSupplied["
-
     .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    iget-object v0, p0, Luq0;->c:Landroid/content/IntentSender;
 
+    .line 5
     .line 6
+    invoke-virtual {p1, v0, p2}, Landroid/os/Parcel;->writeParcelable(Landroid/os/Parcelable;I)V
+
     .line 7
     .line 8
-    iget-object v1, p0, Luq0;->c:Lrk0;
-
     .line 9
-    .line 10
-    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-object v0, p0, Luq0;->d:Landroid/content/Intent;
 
+    .line 10
     .line 11
+    invoke-virtual {p1, v0, p2}, Landroid/os/Parcel;->writeParcelable(Landroid/os/Parcelable;I)V
+
     .line 12
     .line 13
-    move-result-object v1
-
     .line 14
-    invoke-virtual {v1}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
+    iget p2, p0, Luq0;->e:I
 
     .line 15
     .line 16
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+
     .line 17
-    move-result-object v1
-
     .line 18
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 19
+    iget p0, p0, Luq0;->f:I
+
     .line 20
     .line 21
-    const/16 v1, 0x40
+    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
 
     .line 22
     .line 23
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
     .line 24
-    .line 25
-    .line 26
-    invoke-static {p0}, Lr40;->ww(Ljava/lang/Object;)Ljava/lang/String;
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-object p0
-
-    .line 30
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 31
-    .line 32
-    .line 33
-    const/16 p0, 0x5d
-
-    .line 34
-    .line 35
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 36
-    .line 37
-    .line 38
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 39
-    .line 40
-    .line 41
-    move-result-object p0
-
-    .line 42
-    return-object p0
+    return-void
 .end method

@@ -9,20 +9,20 @@ import android.view.KeyEvent;
 import android.view.inputmethod.EditorInfo;
 import android.view.inputmethod.InputConnection;
 import android.view.inputmethod.InputMethodManager;
-import defpackage.jb;
-import defpackage.lu1;
-import defpackage.m4;
+import defpackage.lb;
+import defpackage.n4;
+import defpackage.ru1;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public class SearchView$SearchAutoComplete extends m4 {
+public class SearchView$SearchAutoComplete extends n4 {
     public int g;
     public boolean h;
-    public final jb ii;
+    public final lb ii;
 
     public SearchView$SearchAutoComplete(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
-        this.ii = new jb(this, (byte) 12);
+        this.ii = new lb(this, (byte) 12);
         this.g = getThreshold();
     }
 
@@ -44,13 +44,13 @@ public class SearchView$SearchAutoComplete extends m4 {
         return this.g <= 0 || super.enoughToFilter();
     }
 
-    @Override // defpackage.m4, android.widget.TextView, android.view.View
+    @Override // defpackage.n4, android.widget.TextView, android.view.View
     public final InputConnection onCreateInputConnection(EditorInfo editorInfo) {
         InputConnection inputConnectionOnCreateInputConnection = super.onCreateInputConnection(editorInfo);
         if (this.h) {
-            jb jbVar = this.ii;
-            removeCallbacks(jbVar);
-            post(jbVar);
+            lb lbVar = this.ii;
+            removeCallbacks(lbVar);
+            post(lbVar);
         }
         return inputConnectionOnCreateInputConnection;
     }
@@ -108,10 +108,10 @@ public class SearchView$SearchAutoComplete extends m4 {
 
     public void setImeVisibility(boolean z) {
         InputMethodManager inputMethodManager = (InputMethodManager) getContext().getSystemService("input_method");
-        jb jbVar = this.ii;
+        lb lbVar = this.ii;
         if (!z) {
             this.h = false;
-            removeCallbacks(jbVar);
+            removeCallbacks(lbVar);
             inputMethodManager.hideSoftInputFromWindow(getWindowToken(), 0);
         } else {
             if (!inputMethodManager.isActive(this)) {
@@ -119,12 +119,12 @@ public class SearchView$SearchAutoComplete extends m4 {
                 return;
             }
             this.h = false;
-            removeCallbacks(jbVar);
+            removeCallbacks(lbVar);
             inputMethodManager.showSoftInput(this, 0);
         }
     }
 
-    public void setSearchView(lu1 lu1Var) {
+    public void setSearchView(ru1 ru1Var) {
     }
 
     @Override // android.widget.AutoCompleteTextView

@@ -1,98 +1,37 @@
-.class public abstract synthetic Lmi2;
+.class public abstract Lmi2;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# static fields
-.field public static final synthetic a:[I
+# instance fields
+.field public final a:Ljava/util/UUID;
+
+.field public final b:Loi2;
+
+.field public final c:Ljava/util/LinkedHashSet;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 5
+.method public constructor <init>(Ljava/util/UUID;Loi2;Ljava/util/LinkedHashSet;)V
+    .locals 0
 
     .line 1
-    invoke-static {}, Lyh1;->values()[Lyh1;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    move-result-object v0
+    iput-object p1, p0, Lmi2;->a:Ljava/util/UUID;
 
     .line 5
-    array-length v0, v0
-
     .line 6
-    new-array v0, v0, [I
+    iput-object p2, p0, Lmi2;->b:Loi2;
 
     .line 7
     .line 8
-    const/4 v1, 0x1
+    iput-object p3, p0, Lmi2;->c:Ljava/util/LinkedHashSet;
 
     .line 9
-    const/4 v2, 0x4
-
     .line 10
-    :try_start_0
-    sget-object v3, Lyh1;->d:Lyh1;
-
-    .line 11
-    .line 12
-    aput v1, v0, v2
-    :try_end_0
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 13
-    .line 14
-    :catch_0
-    const/4 v3, 0x2
-
-    .line 15
-    :try_start_1
-    sget-object v4, Lyh1;->d:Lyh1;
-
-    .line 16
-    .line 17
-    aput v3, v0, v1
-    :try_end_1
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
-
-    .line 18
-    .line 19
-    :catch_1
-    :try_start_2
-    sget-object v1, Lyh1;->d:Lyh1;
-
-    .line 20
-    .line 21
-    const/4 v1, 0x3
-
-    .line 22
-    aput v1, v0, v3
-    :try_end_2
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
-
-    .line 23
-    .line 24
-    :catch_2
-    :try_start_3
-    sget-object v1, Lyh1;->d:Lyh1;
-
-    .line 25
-    .line 26
-    const/4 v1, 0x0
-
-    .line 27
-    aput v2, v0, v1
-    :try_end_3
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_3 .. :try_end_3} :catch_3
-
-    .line 28
-    .line 29
-    :catch_3
-    sput-object v0, Lmi2;->a:[I
-
-    .line 30
-    .line 31
     return-void
 .end method

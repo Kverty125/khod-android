@@ -1,55 +1,59 @@
 package defpackage;
 
-import android.view.View;
-import java.util.Iterator;
-import java.util.List;
+import android.graphics.Insets;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class mq0 extends e30 {
-    public final View b;
-    public int c;
-    public int d;
-    public final int[] e = new int[2];
+public final class mq0 {
+    public static final mq0 e = new mq0(0, 0, 0, 0);
+    public final int a;
+    public final int b;
+    public final int c;
+    public final int d;
 
-    public mq0(View view) {
-        this.b = view;
+    public mq0(int i, int i2, int i3, int i4) {
+        this.a = i;
+        this.b = i2;
+        this.c = i3;
+        this.d = i4;
     }
 
-    @Override // defpackage.e30
-    public final void a(gg2 gg2Var) {
-        this.b.setTranslationY(0.0f);
+    public static mq0 a(mq0 mq0Var, mq0 mq0Var2) {
+        return c(Math.max(mq0Var.a, mq0Var2.a), Math.max(mq0Var.b, mq0Var2.b), Math.max(mq0Var.c, mq0Var2.c), Math.max(mq0Var.d, mq0Var2.d));
     }
 
-    @Override // defpackage.e30
-    public final void b(gg2 gg2Var) {
-        View view = this.b;
-        int[] iArr = this.e;
-        view.getLocationOnScreen(iArr);
-        this.c = iArr[1];
+    public static mq0 b(mq0 mq0Var, mq0 mq0Var2) {
+        return c(Math.min(mq0Var.a, mq0Var2.a), Math.min(mq0Var.b, mq0Var2.b), Math.min(mq0Var.c, mq0Var2.c), Math.min(mq0Var.d, mq0Var2.d));
     }
 
-    @Override // defpackage.e30
-    public final xg2 c(xg2 xg2Var, List list) {
-        Iterator it = list.iterator();
-        while (it.hasNext()) {
-            gg2 gg2Var = (gg2) it.next();
-            if ((gg2Var.a.d() & 8) != 0) {
-                this.b.setTranslationY(w3.b(this.d, 0, gg2Var.a.c()));
-                break;
-            }
+    public static mq0 c(int i, int i2, int i3, int i4) {
+        return (i == 0 && i2 == 0 && i3 == 0 && i4 == 0) ? e : new mq0(i, i2, i3, i4);
+    }
+
+    public static mq0 d(Insets insets) {
+        return c(insets.left, insets.top, insets.right, insets.bottom);
+    }
+
+    public final Insets e() {
+        return s7.b(this.a, this.b, this.c, this.d);
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        return xg2Var;
+        if (obj == null || mq0.class != obj.getClass()) {
+            return false;
+        }
+        mq0 mq0Var = (mq0) obj;
+        return this.d == mq0Var.d && this.a == mq0Var.a && this.c == mq0Var.c && this.b == mq0Var.b;
     }
 
-    @Override // defpackage.e30
-    public final h11 d(gg2 gg2Var, h11 h11Var) {
-        View view = this.b;
-        int[] iArr = this.e;
-        view.getLocationOnScreen(iArr);
-        int i = this.c - iArr[1];
-        this.d = i;
-        view.setTranslationY(i);
-        return h11Var;
+    public final int hashCode() {
+        return (((((this.a * 31) + this.b) * 31) + this.c) * 31) + this.d;
+    }
+
+    public final String toString() {
+        return "Insets{left=" + this.a + ", top=" + this.b + ", right=" + this.c + ", bottom=" + this.d + '}';
     }
 }

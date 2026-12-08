@@ -1,25 +1,18 @@
 package defpackage;
 
-import java.util.List;
+import android.os.Build;
+import androidx.core.widget.NestedScrollView;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class mu1 {
-    public final String a;
-    public final int b;
-    public final int c;
-    public final int d;
-    public final int e;
-    public final List f;
-    public final rk0 g;
+    public final lu1 a;
 
-    public mu1(String str, int i, int i2, int i3, int i4, List list, rk0 rk0Var) {
-        this.a = str;
-        this.b = i;
-        this.c = i2;
-        this.d = i3;
-        this.e = i4;
-        this.f = list;
-        this.g = rk0Var;
+    public mu1(NestedScrollView nestedScrollView) {
+        if (Build.VERSION.SDK_INT >= 35) {
+            this.a = new ku1(nestedScrollView);
+        } else {
+            this.a = new rm1();
+        }
     }
 }

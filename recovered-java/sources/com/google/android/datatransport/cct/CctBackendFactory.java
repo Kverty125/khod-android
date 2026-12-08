@@ -1,17 +1,17 @@
 package com.google.android.datatransport.cct;
 
 import android.content.Context;
-import defpackage.b30;
-import defpackage.ca2;
-import defpackage.gr;
-import defpackage.pb;
+import defpackage.c30;
+import defpackage.ir;
+import defpackage.rb;
+import defpackage.ta2;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public class CctBackendFactory {
-    public ca2 create(b30 b30Var) {
-        Context context = ((pb) b30Var).a;
-        pb pbVar = (pb) b30Var;
-        return new gr(context, pbVar.b, pbVar.c);
+    public ta2 create(c30 c30Var) {
+        Context context = ((rb) c30Var).a;
+        rb rbVar = (rb) c30Var;
+        return new ir(context, rbVar.b, rbVar.c);
     }
 }

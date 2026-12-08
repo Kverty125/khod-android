@@ -1,25 +1,37 @@
 package defpackage;
 
-import java.nio.ByteBuffer;
-import java.nio.charset.Charset;
+import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class uq2 {
-    public static final Charset a = Charset.forName("UTF-8");
-    public static final byte[] b;
+public final class uq2 implements Iterator {
+    public int c = 0;
+    public final int d;
+    public final /* synthetic */ wq2 e;
 
-    static {
-        Charset.forName("ISO-8859-1");
-        byte[] bArr = new byte[0];
-        b = bArr;
-        ByteBuffer.wrap(bArr);
+    public uq2(wq2 wq2Var) {
+        this.e = wq2Var;
+        this.d = wq2Var.e();
     }
 
-    public static int a(int i, byte[] bArr, int i2, int i3) {
-        for (int i4 = i2; i4 < i2 + i3; i4++) {
-            i = (i * 31) + bArr[i4];
+    @Override // java.util.Iterator
+    public final boolean hasNext() {
+        return this.c < this.d;
+    }
+
+    @Override // java.util.Iterator
+    public final Object next() {
+        int i = this.c;
+        if (i < this.d) {
+            this.c = i + 1;
+            return Byte.valueOf(this.e.c(i));
         }
-        return i;
+        n40.kk();
+        return null;
+    }
+
+    @Override // java.util.Iterator
+    public final void remove() {
+        throw new UnsupportedOperationException();
     }
 }

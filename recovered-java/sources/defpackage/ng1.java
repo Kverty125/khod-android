@@ -1,36 +1,32 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ng1 {
-    public final float a;
-    public final float b;
-    public final float c;
-    public final int d;
+    public static final ng1 c;
+    public static final ng1 d;
+    public static final ng1 e;
+    public static final /* synthetic */ ng1[] f;
 
-    public ng1(float f, float f2, float f3, int i) {
-        this.a = f;
-        this.b = f2;
-        this.c = f3;
-        this.d = i;
+    static {
+        ng1 ng1Var = new ng1("NONE", 0);
+        c = ng1Var;
+        ng1 ng1Var2 = new ng1("ADD_MISSING", 1);
+        d = ng1Var2;
+        ng1 ng1Var3 = new ng1("RETRY_DETACHED", 2);
+        e = ng1Var3;
+        ng1[] ng1VarArr = {ng1Var, ng1Var2, ng1Var3};
+        f = ng1VarArr;
+        s40.qq(ng1VarArr);
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof ng1)) {
-            return false;
-        }
-        ng1 ng1Var = (ng1) obj;
-        return Float.compare(this.a, ng1Var.a) == 0 && Float.compare(this.b, ng1Var.b) == 0 && Float.compare(this.c, ng1Var.c) == 0 && this.d == ng1Var.d;
+    public static ng1 valueOf(String str) {
+        return (ng1) Enum.valueOf(ng1.class, str);
     }
 
-    public final int hashCode() {
-        return Integer.hashCode(this.d) + ((Float.hashCode(this.c) + ((Float.hashCode(this.b) + (Float.hashCode(this.a) * 31)) * 31)) * 31);
-    }
-
-    public final String toString() {
-        return "Mark(cx=" + this.a + ", cy=" + this.b + ", half=" + this.c + ", color=" + this.d + ")";
+    public static ng1[] values() {
+        return (ng1[]) f.clone();
     }
 }

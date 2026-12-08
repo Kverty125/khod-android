@@ -1,36 +1,28 @@
 package defpackage;
 
-import com.chess.assistant.play.LibraryActivity;
+import java.io.OutputStream;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class qs0 implements gk0 {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ int d;
-    public final /* synthetic */ Object e;
+public final class qs0 extends OutputStream {
+    public long c;
 
-    public /* synthetic */ qs0(Object obj, int i, byte b) {
-        this.c = b;
-        this.e = obj;
-        this.d = i;
+    @Override // java.io.OutputStream
+    public final void write(byte[] bArr, int i, int i2) {
+        int i3;
+        if (i < 0 || i > bArr.length || i2 < 0 || (i3 = i + i2) > bArr.length || i3 < 0) {
+            throw new IndexOutOfBoundsException();
+        }
+        this.c += (long) i2;
     }
 
-    @Override // defpackage.gk0
-    public final Object a() {
-        byte b = this.c;
-        int i = this.d;
-        Object obj = this.e;
-        switch (b) {
-            case 0:
-                LibraryActivity libraryActivity = (LibraryActivity) obj;
-                libraryActivity.b2 = i;
-                libraryActivity.xx();
-                libraryActivity.a3();
-                return zb2.a;
-            default:
-                String string = ((jw1) obj).d.getString(i);
-                string.getClass();
-                return string;
-        }
+    @Override // java.io.OutputStream
+    public final void write(byte[] bArr) {
+        this.c += (long) bArr.length;
+    }
+
+    @Override // java.io.OutputStream
+    public final void write(int i) {
+        this.c++;
     }
 }

@@ -1,32 +1,33 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class wg1 implements dx {
-    public final Class a;
+public final class wg1 {
+    public final int a;
+    public final String b;
 
-    public wg1(Class cls) {
-        cls.getClass();
-        this.a = cls;
-    }
-
-    @Override // defpackage.dx
-    public final Class a() {
-        return this.a;
+    public wg1(String str, int i) {
+        str.getClass();
+        this.a = i;
+        this.b = str;
     }
 
     public final boolean equals(Object obj) {
-        if (obj instanceof wg1) {
-            return yq0.a(this.a, ((wg1) obj).a);
+        if (this == obj) {
+            return true;
         }
-        return false;
+        if (!(obj instanceof wg1)) {
+            return false;
+        }
+        wg1 wg1Var = (wg1) obj;
+        return this.a == wg1Var.a && zq0.a(this.b, wg1Var.b);
     }
 
     public final int hashCode() {
-        return this.a.hashCode();
+        return this.b.hashCode() + (Integer.hashCode(this.a) * 31);
     }
 
     public final String toString() {
-        return this.a.toString() + " (Kotlin reflection is not available)";
+        return "Entry(color=" + this.a + ", text=" + this.b + ")";
     }
 }

@@ -1,377 +1,523 @@
 package defpackage;
 
 import android.content.Context;
-import android.content.Intent;
-import android.widget.EditText;
-import android.widget.FrameLayout;
-import android.widget.TextView;
-import com.aero.khod.R;
-import com.chess.assistant.play.StudyTreeActivity;
+import android.content.SharedPreferences;
+import android.os.SystemClock;
+import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStream;
+import java.io.InputStreamReader;
+import java.io.OutputStream;
+import java.net.HttpURLConnection;
+import java.net.URL;
+import java.net.URLConnection;
+import java.nio.charset.Charset;
+import java.security.PublicKey;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
-import java.util.Map;
+import java.util.Locale;
+import java.util.Set;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+import java.util.concurrent.atomic.AtomicLong;
+import org.json.JSONArray;
+import org.json.JSONException;
+import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class i12 implements gk0 {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ StudyTreeActivity d;
+public final class i12 {
+    public static volatile String h;
+    public static volatile h00 ii;
+    public static final i12 a = new i12();
+    public static final Set b = no1.b2("RU");
+    public static final Set c = zv1.e1("button", "trial");
+    public static final List d = vy.h3(0L, 4000L, 10000L, 25000L);
+    public static final mq1 e = new mq1("^[A-Z]{2}$");
+    public static final ExecutorService f = Executors.newSingleThreadExecutor(new j7((byte) 18));
+    public static final e42 g = new e42(new uu1(6));
+    public static final AtomicLong jj = new AtomicLong(-60000);
 
-    public /* synthetic */ i12(StudyTreeActivity studyTreeActivity, byte b) {
-        this.c = b;
-        this.d = studyTreeActivity;
+    public static ji2 a(Context context, String str, boolean z) throws JSONException {
+        hd2 hd2VarA;
+        String str2;
+        gd2 gd2Var = gd2.a;
+        String strF = f(context);
+        JSONObject jSONObjectPut = new JSONObject().put("device", strF).put("app", 91);
+        String str3 = null;
+        if (z) {
+            mq1 mq1Var = mk1.a;
+            strF.getClass();
+            mq1 mq1Var2 = rk1.a;
+            String strC = mk1.c(strF, rk1.c("chess-stripe|".concat(strF)));
+            try {
+                wq1 wq1Var = od2.ww;
+                hd2VarA = od2.ww.oo(context, null).e.a(strC);
+            } catch (Exception unused) {
+                hd2VarA = gd2Var;
+            }
+            if (hd2VarA instanceof fd2) {
+                jSONObjectPut.put("integrity", ((fd2) hd2VarA).a);
+                str2 = "token";
+            } else if (hd2VarA instanceof ed2) {
+                jSONObjectPut.put("integrityError", ((ed2) hd2VarA).a);
+                str2 = "error";
+            } else {
+                if (!hd2VarA.equals(gd2Var)) {
+                    n40.oo();
+                    return null;
+                }
+                jSONObjectPut.put("attest", "unavailable");
+                str2 = "unavailable";
+            }
+            mq1 mq1Var3 = f4.a;
+            String str4 = f4.c;
+            if (str4 == null) {
+                String str5 = (String) uy.an(f4.c(context));
+                if (str5 != null) {
+                    f4.c = str5;
+                    str3 = str5;
+                }
+            } else {
+                str3 = str4;
+            }
+            if (str3 != null) {
+                jSONObjectPut.put("cert", str3);
+            }
+            str3 = str2;
+        }
+        jSONObjectPut.getClass();
+        dh1 dh1VarKk = kk(str, "/v1/stripe/entitlement", jSONObjectPut, 20000);
+        return new ji2(dh1VarKk.d, dh1VarKk.c, (Object) str3, (byte) 26);
     }
 
-    @Override // defpackage.gk0
-    public final Object a() {
-        List list;
-        um0 um0VarB;
-        Object or1Var;
-        byte b = this.c;
-        byte b2 = 12;
-        final byte b3 = 1;
-        final byte b4 = 0;
-        yg1 yg1Var = null;
-        zb2 zb2Var = zb2.a;
-        StudyTreeActivity studyTreeActivity = this.d;
-        switch (b) {
-            case 0:
-                studyTreeActivity.c2 = true;
-                Context applicationContext = studyTreeActivity.getApplicationContext();
-                applicationContext.getClass();
-                return new gw0(applicationContext);
-            case 1:
-                int i = StudyTreeActivity.d2;
-                studyTreeActivity.xx(ib0.c);
-                return zb2Var;
-            case 2:
-                if (!studyTreeActivity.b0.isEmpty()) {
-                    studyTreeActivity.xx(ty.he(studyTreeActivity.b0));
-                }
-                return zb2Var;
-            case 3:
-                um0 um0Var = studyTreeActivity.a3;
-                if (um0Var == null) {
-                    yq0.d2("tree");
-                    throw null;
-                }
-                if (!um0Var.a(studyTreeActivity.b0).isEmpty()) {
-                    studyTreeActivity.xx(ty.s(studyTreeActivity.b0, 0));
-                }
-                return zb2Var;
-            case 4:
-                List listS = studyTreeActivity.b0;
-                while (true) {
-                    um0 um0Var2 = studyTreeActivity.a3;
-                    if (um0Var2 == null) {
-                        yq0.d2("tree");
-                        throw null;
-                    }
-                    if (um0Var2.a(listS).isEmpty()) {
-                        studyTreeActivity.xx(listS);
-                        return zb2Var;
-                    }
-                    listS = ty.s(listS, 0);
-                }
-                break;
-            case 5:
-                Iterator it = studyTreeActivity.b0.iterator();
-                int i2 = 0;
-                while (true) {
-                    if (!it.hasNext()) {
-                        i2 = -1;
-                    } else if (((Number) it.next()).intValue() == 0) {
-                        i2++;
-                    }
-                }
-                if (i2 < 0) {
-                    list = studyTreeActivity.b0;
-                } else {
-                    um0 um0Var3 = studyTreeActivity.a3;
-                    if (um0Var3 == null) {
-                        yq0.d2("tree");
-                        throw null;
-                    }
-                    int iJj = v41.jj(i2 + 1, 0, um0Var3.b.size());
-                    ArrayList arrayList = new ArrayList(iJj);
-                    for (int i3 = 0; i3 < iJj; i3++) {
-                        arrayList.add(0);
-                    }
-                    list = arrayList;
-                }
-                studyTreeActivity.xx(list);
-                return zb2Var;
-            case 6:
-                z51 z51Var = studyTreeActivity.b1;
-                if (z51Var != null) {
-                    z51Var.setFlipped(!z51Var.getFlipped());
-                    z51 z51Var2 = studyTreeActivity.b1;
-                    if (z51Var2 != null) {
-                        z51Var2.h();
-                        return zb2Var;
-                    }
-                }
-                yq0.d2("board");
-                throw null;
-            case 7:
-                um0 um0Var4 = studyTreeActivity.a3;
-                if (um0Var4 == null) {
-                    yq0.d2("tree");
-                    throw null;
-                }
-                ka2 ka2VarH = um0Var4.h(studyTreeActivity.b0);
-                if (ka2VarH == null) {
-                    studyTreeActivity.b0(R.string.tree_choose_move);
-                } else {
-                    EditText editText = new EditText(studyTreeActivity);
-                    String str = ka2VarH.c;
-                    if (str == null) {
-                        str = "";
-                    }
-                    editText.setText(str);
-                    editText.setMinLines(3);
-                    editText.setHint(studyTreeActivity.getString(R.string.tree_comment));
-                    v1 v1Var = new v1(studyTreeActivity);
-                    v1Var.mm(R.string.tree_comment);
-                    FrameLayout frameLayout = new FrameLayout(studyTreeActivity);
-                    frameLayout.setPadding(studyTreeActivity.vv(20), 0, studyTreeActivity.vv(20), 0);
-                    frameLayout.addView(editText);
-                    ((r1) v1Var.b).tt = frameLayout;
-                    v1Var.ll(android.R.string.ok, new bi(editText, studyTreeActivity, (byte) 13));
-                    v1Var.jj(R.string.native_cancel, null);
-                    v1Var.nn();
-                }
-                return zb2Var;
-            case 8:
-                int i4 = StudyTreeActivity.d2;
-                Context applicationContext2 = studyTreeActivity.getApplicationContext();
-                applicationContext2.getClass();
-                return new q2(applicationContext2);
-            case 9:
-                return Boolean.valueOf(!studyTreeActivity.d0);
-            case 10:
-                um0 um0Var5 = studyTreeActivity.a3;
-                if (um0Var5 == null) {
-                    yq0.d2("tree");
-                    throw null;
-                }
-                ka2 ka2VarH2 = um0Var5.h(studyTreeActivity.b0);
-                if (ka2VarH2 == null) {
-                    studyTreeActivity.b0(R.string.tree_choose_move);
-                } else {
-                    List listH3 = uy.h3(new yg1(1, "!"), new yg1(2, "?"), new yg1(3, "!!"), new yg1(4, "??"), new yg1(5, "!?"), new yg1(6, "?!"));
-                    List listB3 = r40.b3(studyTreeActivity.getString(R.string.tree_nag_none));
-                    ArrayList arrayList2 = new ArrayList(vy.j1(listH3, 10));
-                    Iterator it2 = listH3.iterator();
-                    while (it2.hasNext()) {
-                        arrayList2.add((String) ((yg1) it2.next()).d);
-                    }
-                    ArrayList arrayListR = ty.r(listB3, arrayList2);
-                    v1 v1Var2 = new v1(studyTreeActivity);
-                    v1Var2.mm(R.string.tree_nag);
-                    v1Var2.h((CharSequence[]) arrayListR.toArray(new String[0]), new na(ka2VarH2, studyTreeActivity, listH3));
-                    v1Var2.nn();
-                }
-                return zb2Var;
-            case 11:
-                um0 um0Var6 = studyTreeActivity.a3;
-                if (um0Var6 == null) {
-                    yq0.d2("tree");
-                    throw null;
-                }
-                List list2 = studyTreeActivity.b0;
-                list2.getClass();
-                if (list2.isEmpty() || um0Var6.e(list2)) {
-                    um0VarB = null;
-                } else {
-                    final int iIntValue = ((Number) ty.i(list2)).intValue();
-                    um0VarB = um0.b(um0Var6, um0.c(um0Var6.b, ty.he(list2), 0, new vk0() { // from class: sm0
-                        @Override // defpackage.vk0
-                        public final Object g(Object obj, Object obj2) {
-                            byte b5 = b3;
-                            int i5 = 0;
-                            int i6 = iIntValue;
-                            List list3 = (List) obj;
-                            int iIntValue2 = ((Integer) obj2).intValue();
-                            switch (b5) {
-                                case 0:
-                                    list3.getClass();
-                                    ka2 ka2Var = (ka2) list3.get(iIntValue2);
-                                    List list4 = (List) ka2Var.e.get(i6);
-                                    List list5 = ka2Var.e;
-                                    ArrayList arrayList3 = new ArrayList();
-                                    for (Object obj3 : list5) {
-                                        int i7 = i5 + 1;
-                                        if (i5 < 0) {
-                                            uy.j0();
-                                            throw null;
-                                        }
-                                        if (i5 != i6) {
-                                            arrayList3.add(obj3);
-                                        }
-                                        i5 = i7;
-                                    }
-                                    return ty.r(ty.r(ty.E(list3, iIntValue2), r40.b3(ka2.a((ka2) ty.or(list4), null, null, null, ty.r(ty.r(r40.b3(ty.r(r40.b3(ka2.a(ka2Var, null, null, null, ib0.c, 15)), ty.we(list3, iIntValue2 + 1))), arrayList3), ((ka2) ty.or(list4)).e), 15))), ty.we(list4, 1));
-                                default:
-                                    list3.getClass();
-                                    if (i6 == 0) {
-                                        return ty.E(list3, iIntValue2);
-                                    }
-                                    ArrayList arrayList4 = new ArrayList(list3);
-                                    ka2 ka2Var2 = (ka2) arrayList4.get(iIntValue2);
-                                    List list6 = ((ka2) arrayList4.get(iIntValue2)).e;
-                                    ArrayList arrayList5 = new ArrayList();
-                                    for (Object obj4 : list6) {
-                                        int i8 = i5 + 1;
-                                        if (i5 < 0) {
-                                            uy.j0();
-                                            throw null;
-                                        }
-                                        if (i5 != i6 - 1) {
-                                            arrayList5.add(obj4);
-                                        }
-                                        i5 = i8;
-                                    }
-                                    arrayList4.set(iIntValue2, ka2.a(ka2Var2, null, null, null, arrayList5, 15));
-                                    return arrayList4;
-                            }
-                        }
-                    }));
-                }
-                if (um0VarB == null) {
-                    studyTreeActivity.b0(R.string.tree_main_protected);
-                } else {
-                    v1 v1Var3 = new v1(studyTreeActivity);
-                    v1Var3.ii(R.string.tree_delete_confirm);
-                    v1Var3.ll(R.string.tree_delete, new bi(studyTreeActivity, um0VarB, b2));
-                    v1Var3.jj(R.string.native_cancel, null);
-                    v1Var3.nn();
-                }
-                return zb2Var;
-            case 12:
-                for (int size = studyTreeActivity.b0.size() - 1; size >= 0; size--) {
-                    if (((Number) studyTreeActivity.b0.get(size)).intValue() != 0) {
-                        um0 um0Var7 = studyTreeActivity.a3;
-                        if (um0Var7 == null) {
-                            yq0.d2("tree");
-                            throw null;
-                        }
-                        int i5 = size + 1;
-                        List listE = ty.E(studyTreeActivity.b0, i5);
-                        if (!listE.isEmpty() && ((Number) ty.i(listE)).intValue() != 0) {
-                            List listHe = ty.he(listE);
-                            if (!um0Var7.e(ty.s(listHe, 0))) {
-                                final int iIntValue2 = ((Number) ty.i(listE)).intValue() - 1;
-                                yg1Var = new yg1(um0.b(um0Var7, um0.c(um0Var7.b, listHe, 0, new vk0() { // from class: sm0
-                                    @Override // defpackage.vk0
-                                    public final Object g(Object obj, Object obj2) {
-                                        byte b5 = b4;
-                                        int i6 = 0;
-                                        int i7 = iIntValue2;
-                                        List list3 = (List) obj;
-                                        int iIntValue3 = ((Integer) obj2).intValue();
-                                        switch (b5) {
-                                            case 0:
-                                                list3.getClass();
-                                                ka2 ka2Var = (ka2) list3.get(iIntValue3);
-                                                List list4 = (List) ka2Var.e.get(i7);
-                                                List list5 = ka2Var.e;
-                                                ArrayList arrayList3 = new ArrayList();
-                                                for (Object obj3 : list5) {
-                                                    int i8 = i6 + 1;
-                                                    if (i6 < 0) {
-                                                        uy.j0();
-                                                        throw null;
-                                                    }
-                                                    if (i6 != i7) {
-                                                        arrayList3.add(obj3);
-                                                    }
-                                                    i6 = i8;
-                                                }
-                                                return ty.r(ty.r(ty.E(list3, iIntValue3), r40.b3(ka2.a((ka2) ty.or(list4), null, null, null, ty.r(ty.r(r40.b3(ty.r(r40.b3(ka2.a(ka2Var, null, null, null, ib0.c, 15)), ty.we(list3, iIntValue3 + 1))), arrayList3), ((ka2) ty.or(list4)).e), 15))), ty.we(list4, 1));
-                                            default:
-                                                list3.getClass();
-                                                if (i7 == 0) {
-                                                    return ty.E(list3, iIntValue3);
-                                                }
-                                                ArrayList arrayList4 = new ArrayList(list3);
-                                                ka2 ka2Var2 = (ka2) arrayList4.get(iIntValue3);
-                                                List list6 = ((ka2) arrayList4.get(iIntValue3)).e;
-                                                ArrayList arrayList5 = new ArrayList();
-                                                for (Object obj4 : list6) {
-                                                    int i9 = i6 + 1;
-                                                    if (i6 < 0) {
-                                                        uy.j0();
-                                                        throw null;
-                                                    }
-                                                    if (i6 != i7 - 1) {
-                                                        arrayList5.add(obj4);
-                                                    }
-                                                    i6 = i9;
-                                                }
-                                                arrayList4.set(iIntValue3, ka2.a(ka2Var2, null, null, null, arrayList5, 15));
-                                                return arrayList4;
-                                        }
-                                    }
-                                })), ty.s(listHe, 0));
-                            }
-                        }
-                        if (yg1Var == null) {
-                            studyTreeActivity.b0(R.string.tree_main_protected);
-                        } else {
-                            um0 um0Var8 = (um0) yg1Var.c;
-                            List list3 = (List) yg1Var.d;
-                            if (studyTreeActivity.a1(um0Var8)) {
-                                studyTreeActivity.xx(ty.r(list3, ty.we(studyTreeActivity.b0, i5)));
-                            }
-                        }
-                        return zb2Var;
-                    }
-                }
-                studyTreeActivity.b0(R.string.tree_main_protected);
-                return zb2Var;
-            case 13:
-                StudyTreeActivity studyTreeActivity2 = this.d;
-                if (!studyTreeActivity2.d0) {
-                    kw0 kw0VarZz = studyTreeActivity2.zz(studyTreeActivity2.b0);
-                    if (kw0VarZz.e().isEmpty()) {
-                        studyTreeActivity2.b0(R.string.tree_end_of_game);
-                    } else {
-                        boolean zTt = bb2.tt(studyTreeActivity2);
-                        if (zTt || new x51(studyTreeActivity2).kk(studyTreeActivity2, "tree_engine", kw0VarZz instanceof iw0)) {
-                            studyTreeActivity2.d0 = true;
-                            TextView textView = studyTreeActivity2.c0;
-                            if (textView == null) {
-                                yq0.d2("info");
-                                throw null;
-                            }
-                            textView.setText(studyTreeActivity2.getString(R.string.native_analyzing));
-                            wr.vv(bb2.ss(studyTreeActivity2), null, new l12(studyTreeActivity2, studyTreeActivity2.b0, kw0VarZz, s61.a(12, zTt), zTt, null), 3);
-                        }
-                    }
-                }
-                return zb2Var;
-            default:
-                int i6 = StudyTreeActivity.d2;
-                Map map = ur1.a;
-                vl0 vl0Var = studyTreeActivity.a2;
-                if (vl0Var == null) {
-                    yq0.d2("record");
-                    throw null;
-                }
-                Intent intentPutExtra = new Intent("android.intent.action.SEND").setType("text/plain").putExtra("android.intent.extra.TEXT", ur1.a(vl0Var, studyTreeActivity.c1, new j12(studyTreeActivity, b4), new j12(studyTreeActivity, b3)));
-                intentPutExtra.getClass();
-                try {
-                    studyTreeActivity.startActivity(Intent.createChooser(intentPutExtra, studyTreeActivity.getString(R.string.library_share_file)));
-                    or1Var = zb2Var;
-                } catch (Throwable th) {
-                    or1Var = new or1(th);
-                }
-                if (pr1.a(or1Var) != null) {
-                    studyTreeActivity.b0(R.string.native_failed);
-                }
-                return zb2Var;
+    public static g12 d(int i, Context context, String str) throws JSONException {
+        int i2 = (i & 4) != 0 ? 15000 : 6000;
+        if (u02.m("https://chess.extension-bot.com")) {
+            return new f12("off");
         }
+        Context applicationContext = context.getApplicationContext();
+        JSONObject jSONObject = new JSONObject();
+        applicationContext.getClass();
+        JSONObject jSONObjectPut = jSONObject.put("device", f(applicationContext)).put("app", 91).put("reason", str).put("country", w72.ii.c(applicationContext).a());
+        jSONObjectPut.getClass();
+        dh1 dh1VarKk = kk("https://chess.extension-bot.com", "/v1/stripe/checkout", jSONObjectPut, i2);
+        Integer num = (Integer) dh1VarKk.c;
+        JSONObject jSONObject2 = (JSONObject) dh1VarKk.d;
+        if (jSONObject2 == null) {
+            return new f12(num == null ? "network" : "http_" + num);
+        }
+        String strOptString = jSONObject2.optString("status");
+        if (strOptString != null) {
+            int iHashCode = strOptString.hashCode();
+            if (iHashCode != -1422950650) {
+                if (iHashCode != -665462704) {
+                    if (iHashCode == 3548 && strOptString.equals("ok")) {
+                        String strOptString2 = jSONObject2.optString("url");
+                        strOptString2.getClass();
+                        if (!strOptString2.startsWith("https://") || strOptString2.length() > 4096) {
+                            strOptString2 = null;
+                        }
+                        return strOptString2 != null ? new e12(strOptString2) : new f12("bad_reply");
+                    }
+                } else if (strOptString.equals("unavailable")) {
+                    String strOptString3 = jSONObject2.optString("reason");
+                    strOptString3.getClass();
+                    StringBuilder sb = new StringBuilder();
+                    int length = strOptString3.length();
+                    for (int i3 = 0; i3 < length; i3++) {
+                        char cCharAt = strOptString3.charAt(i3);
+                        if (('a' <= cCharAt && cCharAt < '{') || cCharAt == '_') {
+                            sb.append(cCharAt);
+                        }
+                    }
+                    String strF = u02.F(sb.toString(), 24);
+                    return new f12(strF.length() != 0 ? strF : "off");
+                }
+            } else if (strOptString.equals("active")) {
+                return d12.a;
+            }
+        }
+        return new f12("bad_reply");
+    }
+
+    public static Set e(JSONArray jSONArray) {
+        if (jSONArray == null) {
+            return mb0.c;
+        }
+        int i = 0;
+        tq0 tq0VarG1 = a51.g1(0, jSONArray.length());
+        ArrayList arrayList = new ArrayList(wy.j1(tq0VarG1, 10));
+        Iterator it = tq0VarG1.iterator();
+        while (true) {
+            sq0 sq0Var = (sq0) it;
+            if (!sq0Var.e) {
+                break;
+            }
+            String strOptString = jSONArray.optString(sq0Var.nextInt());
+            strOptString.getClass();
+            Locale locale = Locale.US;
+            locale.getClass();
+            String upperCase = strOptString.toUpperCase(locale);
+            upperCase.getClass();
+            arrayList.add(upperCase);
+        }
+        ArrayList arrayList2 = new ArrayList();
+        int size = arrayList.size();
+        while (i < size) {
+            Object obj = arrayList.get(i);
+            i++;
+            if (e.e((String) obj)) {
+                arrayList2.add(obj);
+            }
+        }
+        return uy.O(arrayList2);
+    }
+
+    public static String f(Context context) {
+        String str = h;
+        if (str != null) {
+            return str;
+        }
+        wq1 wq1Var = od2.ww;
+        String str2 = (String) wq1.kk(context).c;
+        h = str2;
+        return str2;
+    }
+
+    public static PublicKey g() {
+        return (PublicKey) g.a();
+    }
+
+    /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
+    public static h12 h(Context context, SharedPreferences sharedPreferences, JSONObject jSONObject, long j, boolean z) {
+        String strOptString = jSONObject.optString("status");
+        if (strOptString != null) {
+            switch (strOptString.hashCode()) {
+                case -1422950650:
+                    if (strOptString.equals("active")) {
+                        String strF = f(context);
+                        JSONObject jSONObjectOptJSONObject = jSONObject.optJSONObject("grant");
+                        lk1 lk1Var = null;
+                        String strOptString2 = jSONObjectOptJSONObject != null ? jSONObjectOptJSONObject.optString("payload") : null;
+                        if (strOptString2 == null) {
+                            strOptString2 = "";
+                        }
+                        String strOptString3 = jSONObjectOptJSONObject != null ? jSONObjectOptJSONObject.optString("signature") : null;
+                        String str = strOptString3 != null ? strOptString3 : "";
+                        if (jSONObjectOptJSONObject != null) {
+                            mq1 mq1Var = mk1.a;
+                            PublicKey publicKeyG = g();
+                            strF.getClass();
+                            mq1 mq1Var2 = rk1.a;
+                            lk1 lk1VarD = mk1.d(strOptString2, str, publicKeyG, strF, rk1.c("chess-stripe|".concat(strF)));
+                            if (lk1VarD != null && zq0.a(lk1VarD.d, "stripe_monthly")) {
+                                lk1Var = lk1VarD;
+                            }
+                        }
+                        if (lk1Var == null) {
+                            if (z) {
+                                ExecutorService executorService = jk1.a;
+                                if (jk1.g(jSONObject) != null) {
+                                    sharedPreferences.edit().putLong("refusedAt", j).apply();
+                                    return h12.g;
+                                }
+                            }
+                            return h12.h;
+                        }
+                        JSONObject jSONObjectOptJSONObject2 = jSONObjectOptJSONObject.optJSONObject("v3");
+                        SharedPreferences.Editor editorRemove = sharedPreferences.edit().putString("grant", strOptString2).putString("grantSignature", str).remove("refusedAt");
+                        if (jSONObjectOptJSONObject2 != null) {
+                            editorRemove.putString("grantV3", jSONObjectOptJSONObject2.optString("payload")).putString("grantV3Signature", jSONObjectOptJSONObject2.optString("signature"));
+                        } else {
+                            editorRemove.remove("grantV3").remove("grantV3Signature");
+                        }
+                        editorRemove.apply();
+                        return h12.c;
+                    }
+                    break;
+                case -682587753:
+                    if (strOptString.equals("pending")) {
+                        return h12.d;
+                    }
+                    break;
+                case 3387192:
+                    if (strOptString.equals("none")) {
+                        sharedPreferences.edit().remove("grant").remove("grantSignature").remove("grantV3").remove("grantV3Signature").apply();
+                        return h12.e;
+                    }
+                    break;
+                case 24665195:
+                    if (strOptString.equals("inactive")) {
+                        sharedPreferences.edit().remove("grant").remove("grantSignature").remove("grantV3").remove("grantV3Signature").apply();
+                        return h12.f;
+                    }
+                    break;
+            }
+        }
+        return h12.h;
+    }
+
+    public static dh1 ii(Context context) {
+        SharedPreferences sharedPreferencesLl = ll(context);
+        String string = sharedPreferencesLl.getString("direct", null);
+        if (string == null) {
+            return null;
+        }
+        Set setOo = oo(string);
+        String string2 = sharedPreferencesLl.getString("fallback", null);
+        if (string2 == null) {
+            string2 = "";
+        }
+        return new dh1(setOo, oo(string2));
+    }
+
+    public static final m71 jj(Context context, SharedPreferences sharedPreferences) {
+        lk1 lk1VarMm = mm(context, sharedPreferences);
+        if (lk1VarMm != null) {
+            mq1 mq1Var = mk1.a;
+            if (lk1VarMm.b - System.currentTimeMillis() >= 900000) {
+                String string = sharedPreferences.getString("grant", null);
+                if (string == null) {
+                    string = "";
+                }
+                String string2 = sharedPreferences.getString("grantSignature", null);
+                String strB = mk1.b(string, string2 != null ? string2 : "");
+                if (strB != null) {
+                    return new m71(strB);
+                }
+            }
+        }
+        return null;
+    }
+
+    public static dh1 kk(String str, String str2, JSONObject jSONObject, int i) {
+        Object ur1Var;
+        JSONObject jSONObject2;
+        try {
+            URLConnection uRLConnectionOpenConnection = new URL(str.concat(str2)).openConnection();
+            uRLConnectionOpenConnection.getClass();
+            HttpURLConnection httpURLConnection = (HttpURLConnection) uRLConnectionOpenConnection;
+            try {
+                httpURLConnection.setRequestMethod("POST");
+                httpURLConnection.setConnectTimeout(Math.min(10000, i));
+                httpURLConnection.setReadTimeout(i);
+                httpURLConnection.setDoOutput(true);
+                httpURLConnection.setRequestProperty("Content-Type", "application/json");
+                httpURLConnection.setRequestProperty("User-Agent", "Khod/1.2.0");
+                OutputStream outputStream = httpURLConnection.getOutputStream();
+                try {
+                    String string = jSONObject.toString();
+                    string.getClass();
+                    Charset charset = zr.a;
+                    byte[] bytes = string.getBytes(charset);
+                    bytes.getClass();
+                    outputStream.write(bytes);
+                    outputStream.close();
+                    int responseCode = httpURLConnection.getResponseCode();
+                    if (responseCode != 200) {
+                        jSONObject2 = null;
+                    } else {
+                        try {
+                            InputStream inputStream = httpURLConnection.getInputStream();
+                            inputStream.getClass();
+                            BufferedReader bufferedReader = new BufferedReader(new InputStreamReader(inputStream, charset), 8192);
+                            try {
+                                String strA3 = no1.a3(bufferedReader);
+                                bufferedReader.close();
+                                ur1Var = new JSONObject(strA3);
+                                if (ur1Var instanceof ur1) {
+                                    ur1Var = null;
+                                }
+                                jSONObject2 = (JSONObject) ur1Var;
+                            } catch (Throwable th) {
+                                try {
+                                    throw th;
+                                } catch (Throwable th2) {
+                                    yr.h(bufferedReader, th);
+                                    throw th2;
+                                }
+                            }
+                        } catch (Throwable th3) {
+                            ur1Var = new ur1(th3);
+                        }
+                    }
+                    dh1 dh1Var = new dh1(Integer.valueOf(responseCode), jSONObject2);
+                    httpURLConnection.disconnect();
+                    return dh1Var;
+                } catch (Throwable th4) {
+                    try {
+                        throw th4;
+                    } catch (Throwable th5) {
+                        yr.h(outputStream, th4);
+                        throw th5;
+                    }
+                }
+            } catch (Throwable th6) {
+                httpURLConnection.disconnect();
+                throw th6;
+            }
+        } catch (IOException unused) {
+            return new dh1(null, null);
+        } catch (Exception unused2) {
+            return new dh1(null, null);
+        }
+    }
+
+    public static SharedPreferences ll(Context context) {
+        SharedPreferences sharedPreferences = context.getApplicationContext().getSharedPreferences("stripe_billing", 0);
+        sharedPreferences.getClass();
+        return sharedPreferences;
+    }
+
+    public static lk1 mm(Context context, SharedPreferences sharedPreferences) {
+        lk1 lk1VarF = null;
+        String string = sharedPreferences.getString("grant", null);
+        if (string == null) {
+            return null;
+        }
+        String string2 = sharedPreferences.getString("grantSignature", null);
+        String str = string2 == null ? "" : string2;
+        String string3 = sharedPreferences.getString("grantV3", null);
+        String str2 = string3 == null ? "" : string3;
+        String string4 = sharedPreferences.getString("grantV3Signature", null);
+        String str3 = string4 == null ? "" : string4;
+        h00 h00Var = ii;
+        if (h00Var != null && ((String) h00Var.c).equals(string) && ((String) h00Var.d).equals(str) && ((String) h00Var.e).equals(str2) && ((String) h00Var.f).equals(str3)) {
+            return (lk1) h00Var.g;
+        }
+        String strF = f(context);
+        strF.getClass();
+        mq1 mq1Var = rk1.a;
+        String strC = rk1.c("chess-stripe|".concat(strF));
+        mq1 mq1Var2 = mk1.a;
+        lk1 lk1VarD = mk1.d(string, str, g(), strF, strC);
+        if (lk1VarD != null) {
+            if (!zq0.a(lk1VarD.d, "stripe_monthly")) {
+                lk1VarD = null;
+            }
+            if (lk1VarD != null) {
+                lk1VarF = mk1.f(lk1VarD, mk1.e(str2, str3, g(), strF, strC));
+            }
+        }
+        lk1 lk1Var = lk1VarF;
+        ii = new h00(string, str, str2, str3, lk1Var);
+        return lk1Var;
+    }
+
+    public static final boolean nn(long j, long j2, long j3) {
+        if (j2 <= 0) {
+            return false;
+        }
+        long j4 = j - j2;
+        return 0 <= j4 && j4 < j3;
+    }
+
+    public static Set oo(String str) {
+        List listX = u02.x(str, new char[]{','}, 0, 6);
+        ArrayList arrayList = new ArrayList();
+        for (Object obj : listX) {
+            if (e.e((String) obj)) {
+                arrayList.add(obj);
+            }
+        }
+        return uy.O(arrayList);
+    }
+
+    /* JADX WARN: Code duplicated, block: B:17:0x006e  */
+    /* JADX WARN: Code duplicated, block: B:38:0x00c8  */
+    public final synchronized h12 b(Context context, String str, boolean z) {
+        boolean zContains;
+        boolean z2;
+        JSONObject jSONObject;
+        Context context2;
+        h12 h12VarH;
+        String strG;
+        context.getClass();
+        Context applicationContext = context.getApplicationContext();
+        if (u02.m(str) || g() == null) {
+            return h12.h;
+        }
+        applicationContext.getClass();
+        SharedPreferences sharedPreferencesLl = ll(applicationContext);
+        long jCurrentTimeMillis = System.currentTimeMillis();
+        lk1 lk1VarMm = mm(applicationContext, sharedPreferencesLl);
+        long j = sharedPreferencesLl.getLong("askedAt", 0L);
+        long j2 = sharedPreferencesLl.getLong("refusedAt", 0L);
+        long j3 = sharedPreferencesLl.getLong("openedAt", 0L);
+        mt1 mt1Var = w72.ii;
+        String strA = mt1Var.c(applicationContext).a();
+        if (strA.length() == 0) {
+            zContains = false;
+        } else {
+            dh1 dh1VarIi = ii(applicationContext);
+            if (dh1VarIi == null) {
+                zContains = b.contains(strA);
+            } else if (((Set) dh1VarIi.c).contains(strA) || ((Set) dh1VarIi.d).contains(strA)) {
+                zContains = true;
+            } else {
+                zContains = false;
+            }
+        }
+        if (nn(jCurrentTimeMillis, j2, 21600000L)) {
+            z2 = false;
+        } else if (z) {
+            z2 = true;
+        } else if (nn(jCurrentTimeMillis, j, 60000L)) {
+            z2 = false;
+        } else if (lk1VarMm != null) {
+            z2 = !nn(jCurrentTimeMillis, lk1VarMm.c, 43200000L);
+        } else {
+            if (!nn(jCurrentTimeMillis, j3, 3600000L)) {
+                if (nn(jCurrentTimeMillis, j3, 604800000L)) {
+                    if (nn(jCurrentTimeMillis, j, 21600000L)) {
+                        z2 = false;
+                    }
+                } else if (!zContains || nn(jCurrentTimeMillis, j, 86400000L)) {
+                    z2 = false;
+                }
+            }
+            z2 = true;
+        }
+        if (!z2) {
+            return h12.ii;
+        }
+        sharedPreferencesLl.edit().putLong("askedAt", jCurrentTimeMillis).apply();
+        long jElapsedRealtime = SystemClock.elapsedRealtime();
+        boolean z3 = lk1VarMm != null;
+        ji2 ji2VarA = a(applicationContext, str, z3);
+        JSONObject jSONObject2 = (JSONObject) ji2VarA.d;
+        if (!z3 && jSONObject2 != null && zq0.a(jSONObject2.optString("status"), "active") && jSONObject2.optBoolean("prove")) {
+            ji2VarA = a(applicationContext, str, true);
+            z3 = true;
+        }
+        JSONObject jSONObject3 = (JSONObject) ji2VarA.d;
+        if (jSONObject3 == null) {
+            jSONObject = jSONObject3;
+            context2 = applicationContext;
+            h12VarH = h12.h;
+        } else {
+            jSONObject = jSONObject3;
+            context2 = applicationContext;
+            h12VarH = h(context2, sharedPreferencesLl, jSONObject, jCurrentTimeMillis, z3);
+        }
+        w72 w72VarC = mt1Var.c(context2);
+        String strName = h12VarH.name();
+        Locale locale = Locale.US;
+        locale.getClass();
+        String lowerCase = strName.toLowerCase(locale);
+        lowerCase.getClass();
+        dh1 dh1Var = new dh1("result", lowerCase);
+        dh1 dh1Var2 = new dh1("product", "stripe");
+        dh1 dh1Var3 = new dh1("proof", (String) ji2VarA.f);
+        if (jSONObject != null) {
+            ExecutorService executorService = jk1.a;
+            strG = jk1.g(jSONObject);
+        } else {
+            strG = null;
+        }
+        w72VarC.d("premium_check", dh1Var, dh1Var2, dh1Var3, new dh1("why", strG), new dh1("code", jSONObject == null ? (Integer) ji2VarA.e : null), new dh1("ms", Long.valueOf(SystemClock.elapsedRealtime() - jElapsedRealtime)));
+        return h12VarH;
     }
 }

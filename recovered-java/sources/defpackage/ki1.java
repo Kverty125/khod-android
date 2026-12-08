@@ -1,24 +1,37 @@
 package defpackage;
 
-import java.time.LocalDate;
+import java.lang.reflect.Method;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ki1 implements ih0 {
-    public final /* synthetic */ mi1 a;
+public abstract class ki1 {
+    public static final Method a;
 
-    public ki1(mi1 mi1Var) {
-        this.a = mi1Var;
-    }
-
-    @Override // defpackage.ih0
-    public final Object b(Object obj, t10 t10Var) {
-        ((Number) obj).intValue();
-        mi1 mi1Var = this.a;
-        if (mi1Var.c.isShown()) {
-            LocalDate localDateE = ks1.E();
-            mi1Var.d(localDateE, ks1.y(mi1Var.b, localDateE).a);
+    static {
+        Method method;
+        Method[] methods = Throwable.class.getMethods();
+        methods.getClass();
+        int length = methods.length;
+        int i = 0;
+        while (true) {
+            method = null;
+            if (i >= length) {
+                break;
+            }
+            Method method2 = methods[i];
+            if (zq0.a(method2.getName(), "addSuppressed")) {
+                Class<?>[] parameterTypes = method2.getParameterTypes();
+                parameterTypes.getClass();
+                if (zq0.a(parameterTypes.length == 1 ? parameterTypes[0] : null, Throwable.class)) {
+                    method = method2;
+                    break;
+                }
+            }
+            i++;
         }
-        return zb2.a;
+        a = method;
+        int length2 = methods.length;
+        for (int i2 = 0; i2 < length2 && !zq0.a(methods[i2].getName(), "getSuppressed"); i2++) {
+        }
     }
 }

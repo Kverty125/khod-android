@@ -1,32 +1,38 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class da0 {
-    public final int a;
-    public final int b;
+    public static final da0 c;
+    public static final da0 d;
+    public static final da0 e;
+    public static final da0 f;
+    public static final da0 g;
+    public static final /* synthetic */ da0[] h;
 
-    public da0(int i, int i2) {
-        this.a = i;
-        this.b = i2;
+    static {
+        da0 da0Var = new da0("IDLE", 0);
+        c = da0Var;
+        da0 da0Var2 = new da0("HELP", 1);
+        d = da0Var2;
+        da0 da0Var3 = new da0("RETURN", 2);
+        e = da0Var3;
+        da0 da0Var4 = new da0("VERIFIED", 3);
+        f = da0Var4;
+        da0 da0Var5 = new da0("FAILED", 4);
+        g = da0Var5;
+        da0[] da0VarArr = {da0Var, da0Var2, da0Var3, da0Var4, da0Var5};
+        h = da0VarArr;
+        s40.qq(da0VarArr);
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof da0)) {
-            return false;
-        }
-        da0 da0Var = (da0) obj;
-        return this.a == da0Var.a && this.b == da0Var.b;
+    public static da0 valueOf(String str) {
+        return (da0) Enum.valueOf(da0.class, str);
     }
 
-    public final int hashCode() {
-        return Integer.hashCode(this.b) + (Integer.hashCode(this.a) * 31);
-    }
-
-    public final String toString() {
-        return uj0.oo("Point(x=", this.a, ", y=", this.b, ")");
+    public static da0[] values() {
+        return (da0[]) h.clone();
     }
 }

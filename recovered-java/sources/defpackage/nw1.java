@@ -1,37 +1,21 @@
 package defpackage;
 
-import android.graphics.Paint;
-import android.graphics.Path;
+import android.view.View;
+import android.widget.LinearLayout;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class nw1 {
-    public static final int[] ii = new int[3];
-    public static final float[] jj = {0.0f, 0.5f, 1.0f};
-    public static final int[] kk = new int[4];
-    public static final float[] ll = {0.0f, 0.0f, 0.5f, 1.0f};
-    public final Paint a;
-    public final Paint b;
-    public final Paint c;
-    public final int d;
-    public final int e;
-    public final int f;
-    public final Path g = new Path();
-    public final Paint h;
+    public final LinearLayout a;
+    public final View b;
+    public final hk0 c;
+    public final hk0 d;
 
-    public nw1() {
-        Paint paint = new Paint();
-        this.h = paint;
-        Paint paint2 = new Paint();
-        this.a = paint2;
-        this.d = dz.e(-16777216, 68);
-        this.e = dz.e(-16777216, 20);
-        this.f = dz.e(-16777216, 0);
-        paint2.setColor(this.d);
-        paint.setColor(0);
-        Paint paint3 = new Paint(4);
-        this.b = paint3;
-        paint3.setStyle(Paint.Style.FILL);
-        this.c = new Paint(paint3);
+    public nw1(LinearLayout linearLayout, View view, hk0 hk0Var, hk0 hk0Var2) {
+        view.getClass();
+        this.a = linearLayout;
+        this.b = view;
+        this.c = hk0Var;
+        this.d = hk0Var2;
     }
 }

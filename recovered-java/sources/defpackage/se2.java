@@ -1,23 +1,10 @@
 package defpackage;
 
-import java.util.LinkedHashMap;
-import java.util.LinkedHashSet;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class se2 {
-    public final lm1 a = new lm1();
-    public final LinkedHashMap b = new LinkedHashMap();
-    public final LinkedHashSet c = new LinkedHashSet();
-    public volatile boolean d;
-
-    public static void a(AutoCloseable autoCloseable) {
-        if (autoCloseable != null) {
-            try {
-                uj0.uu(autoCloseable);
-            } catch (Exception e) {
-                throw new RuntimeException(e);
-            }
-        }
+public final /* synthetic */ class se2 implements ae1 {
+    @Override // defpackage.ae1
+    public final p10 a(p10 p10Var) {
+        return p10Var;
     }
 }

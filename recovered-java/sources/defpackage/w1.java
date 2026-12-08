@@ -1,293 +1,363 @@
 package defpackage;
 
+import android.R;
 import android.content.Context;
 import android.content.DialogInterface;
 import android.graphics.drawable.Drawable;
-import android.os.Bundle;
-import android.text.TextUtils;
-import android.util.TypedValue;
 import android.view.ContextThemeWrapper;
-import android.view.KeyEvent;
 import android.view.View;
 import android.view.ViewGroup;
-import android.view.Window;
-import android.widget.Button;
-import android.widget.FrameLayout;
 import android.widget.ImageView;
-import android.widget.LinearLayout;
 import android.widget.ListAdapter;
 import android.widget.TextView;
 import androidx.appcompat.app.AlertController$RecycleListView;
-import androidx.core.widget.NestedScrollView;
-import com.aero.khod.R;
-import java.util.WeakHashMap;
+import java.io.BufferedReader;
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.FileOutputStream;
+import java.io.IOException;
+import java.io.InputStreamReader;
+import java.nio.charset.Charset;
+import java.util.ArrayList;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class w1 extends o5 implements DialogInterface {
-    public final u1 h;
+public class w1 {
+    public int a;
+    public final Object b;
 
-    public w1(ContextThemeWrapper contextThemeWrapper, int i) {
-        super(contextThemeWrapper, ii(contextThemeWrapper, i));
-        this.h = new u1(getContext(), this, getWindow());
+    public w1(long j) {
+        int[] iArr = new int[624];
+        this.b = iArr;
+        this.a = 624;
+        if (0 > j || j >= 4294967296L) {
+            throw new IllegalArgumentException(("seed must be in 0..2^32-1, got " + j).toString());
+        }
+        iArr[0] = (int) j;
+        for (int i = 1; i < 624; i++) {
+            int[] iArr2 = (int[]) this.b;
+            int i2 = iArr2[i - 1];
+            iArr2[i] = ((i2 ^ (i2 >>> 30)) * 1812433253) + i;
+        }
     }
 
-    public static int ii(Context context, int i) {
-        if (((i >>> 24) & 255) >= 1) {
-            return i;
+    public Object a() {
+        Object[] objArr = (Object[]) this.b;
+        int i = this.a;
+        if (i <= 0) {
+            return null;
         }
-        TypedValue typedValue = new TypedValue();
-        context.getTheme().resolveAttribute(R.attr.alertDialogTheme, typedValue, true);
-        return typedValue.resourceId;
+        int i2 = i - 1;
+        Object obj = objArr[i2];
+        obj.getClass();
+        objArr[i2] = null;
+        this.a--;
+        return obj;
     }
 
-    public final Button h(int i) {
-        u1 u1Var = this.h;
-        if (i == -3) {
-            return u1Var.oo;
-        }
-        if (i == -2) {
-            return u1Var.ll;
-        }
-        if (i == -1) {
-            return u1Var.ii;
-        }
-        u1Var.getClass();
-        return null;
-    }
-
-    @Override // defpackage.o5, defpackage.c00, android.app.Dialog
-    public final void onCreate(Bundle bundle) {
-        int i;
-        ListAdapter listAdapter;
-        View viewFindViewById;
-        super.onCreate(bundle);
-        u1 u1Var = this.h;
-        u1Var.b.setContentView(u1Var.zz);
-        Context context = u1Var.a;
-        Window window = u1Var.c;
-        View viewFindViewById2 = window.findViewById(R.id.parentPanel);
-        View viewFindViewById3 = viewFindViewById2.findViewById(R.id.topPanel);
-        View viewFindViewById4 = viewFindViewById2.findViewById(R.id.contentPanel);
-        View viewFindViewById5 = viewFindViewById2.findViewById(R.id.buttonPanel);
-        ViewGroup viewGroup = (ViewGroup) viewFindViewById2.findViewById(R.id.customPanel);
-        ViewGroup viewGroup2 = u1Var.g;
-        if (viewGroup2 == null) {
-            viewGroup2 = null;
-        }
-        boolean z = viewGroup2 != null;
-        if (!z || !u1.a(viewGroup2)) {
-            window.setFlags(131072, 131072);
-        }
-        if (z) {
-            FrameLayout frameLayout = (FrameLayout) window.findViewById(R.id.custom);
-            frameLayout.addView(viewGroup2, new ViewGroup.LayoutParams(-1, -1));
-            if (u1Var.h) {
-                frameLayout.setPadding(0, 0, 0, 0);
-            }
-            if (u1Var.f != null) {
-                ((LinearLayout.LayoutParams) ((tu0) viewGroup.getLayoutParams())).weight = 0.0f;
-            }
+    public final x1 b() {
+        s1 s1Var = (s1) this.b;
+        ContextThemeWrapper contextThemeWrapper = s1Var.a;
+        x1 x1Var = new x1(contextThemeWrapper, this.a);
+        View view = s1Var.e;
+        v1 v1Var = x1Var.h;
+        if (view != null) {
+            v1Var.ww = view;
         } else {
-            viewGroup.setVisibility(8);
-        }
-        View viewFindViewById6 = viewGroup.findViewById(R.id.topPanel);
-        View viewFindViewById7 = viewGroup.findViewById(R.id.contentPanel);
-        View viewFindViewById8 = viewGroup.findViewById(R.id.buttonPanel);
-        ViewGroup viewGroupB = u1.b(viewFindViewById6, viewFindViewById3);
-        ViewGroup viewGroupB2 = u1.b(viewFindViewById7, viewFindViewById4);
-        ViewGroup viewGroupB3 = u1.b(viewFindViewById8, viewFindViewById5);
-        NestedScrollView nestedScrollView = (NestedScrollView) window.findViewById(R.id.scrollView);
-        u1Var.rr = nestedScrollView;
-        nestedScrollView.setFocusable(false);
-        u1Var.rr.setNestedScrollingEnabled(false);
-        TextView textView = (TextView) viewGroupB2.findViewById(android.R.id.message);
-        u1Var.vv = textView;
-        if (textView != null) {
-            CharSequence charSequence = u1Var.e;
+            CharSequence charSequence = s1Var.d;
             if (charSequence != null) {
-                textView.setText(charSequence);
-            } else {
-                textView.setVisibility(8);
-                u1Var.rr.removeView(u1Var.vv);
-                if (u1Var.f != null) {
-                    ViewGroup viewGroup3 = (ViewGroup) u1Var.rr.getParent();
-                    int iIndexOfChild = viewGroup3.indexOfChild(u1Var.rr);
-                    viewGroup3.removeViewAt(iIndexOfChild);
-                    viewGroup3.addView(u1Var.f, iIndexOfChild, new ViewGroup.LayoutParams(-1, -1));
-                } else {
-                    viewGroupB2.setVisibility(8);
+                v1Var.d = charSequence;
+                TextView textView = v1Var.uu;
+                if (textView != null) {
+                    textView.setText(charSequence);
+                }
+            }
+            Drawable drawable = s1Var.c;
+            if (drawable != null) {
+                v1Var.ss = drawable;
+                ImageView imageView = v1Var.tt;
+                if (imageView != null) {
+                    imageView.setVisibility(0);
+                    v1Var.tt.setImageDrawable(drawable);
                 }
             }
         }
-        Button button = (Button) viewGroupB3.findViewById(android.R.id.button1);
-        u1Var.ii = button;
-        up upVar = u1Var.b1;
-        button.setOnClickListener(upVar);
-        boolean zIsEmpty = TextUtils.isEmpty(u1Var.jj);
-        Button button2 = u1Var.ii;
-        if (zIsEmpty) {
-            button2.setVisibility(8);
+        CharSequence charSequence2 = s1Var.f;
+        if (charSequence2 != null) {
+            v1Var.e = charSequence2;
+            TextView textView2 = v1Var.vv;
+            if (textView2 != null) {
+                textView2.setText(charSequence2);
+            }
+        }
+        CharSequence charSequence3 = s1Var.g;
+        if (charSequence3 != null) {
+            v1Var.c(-1, charSequence3, s1Var.h);
+        }
+        CharSequence charSequence4 = s1Var.ii;
+        if (charSequence4 != null) {
+            v1Var.c(-2, charSequence4, s1Var.jj);
+        }
+        CharSequence charSequence5 = s1Var.kk;
+        if (charSequence5 != null) {
+            v1Var.c(-3, charSequence5, s1Var.ll);
+        }
+        if (s1Var.qq != null || s1Var.rr != null) {
+            AlertController$RecycleListView alertController$RecycleListView = (AlertController$RecycleListView) s1Var.b.inflate(v1Var.a0, (ViewGroup) null);
+            int i = s1Var.uu ? v1Var.a1 : v1Var.a2;
+            ListAdapter u1Var = s1Var.rr;
+            if (u1Var == null) {
+                u1Var = new u1(contextThemeWrapper, i, R.id.text1, s1Var.qq);
+            }
+            v1Var.xx = u1Var;
+            v1Var.yy = s1Var.vv;
+            if (s1Var.ss != null) {
+                alertController$RecycleListView.setOnItemClickListener(new r1(s1Var, v1Var));
+            }
+            if (s1Var.uu) {
+                alertController$RecycleListView.setChoiceMode(1);
+            }
+            v1Var.f = alertController$RecycleListView;
+        }
+        ViewGroup viewGroup = s1Var.tt;
+        if (viewGroup != null) {
+            v1Var.g = viewGroup;
+            v1Var.h = false;
+        }
+        x1Var.setCancelable(s1Var.mm);
+        if (s1Var.mm) {
+            x1Var.setCanceledOnTouchOutside(true);
+        }
+        x1Var.setOnCancelListener(s1Var.nn);
+        x1Var.setOnDismissListener(s1Var.oo);
+        z21 z21Var = s1Var.pp;
+        if (z21Var != null) {
+            x1Var.setOnKeyListener(z21Var);
+        }
+        return x1Var;
+    }
+
+    public final List c() throws IOException {
+        File file = (File) this.b;
+        if (!file.exists()) {
+            return jb0.c;
+        }
+        Charset charset = zr.a;
+        charset.getClass();
+        ArrayList arrayList = new ArrayList();
+        BufferedReader bufferedReader = new BufferedReader(new InputStreamReader(new FileInputStream(file), charset));
+        try {
+            for (String str : (u00) no1.tt(bufferedReader)) {
+                str.getClass();
+                arrayList.add(str);
+            }
+            bufferedReader.close();
+            ArrayList arrayList2 = new ArrayList();
+            int size = arrayList.size();
+            int i = 0;
+            while (i < size) {
+                Object obj = arrayList.get(i);
+                i++;
+                if (!u02.m((String) obj)) {
+                    arrayList2.add(obj);
+                }
+            }
+            return arrayList2;
+        } catch (Throwable th) {
+            try {
+                throw th;
+            } catch (Throwable th2) {
+                yr.h(bufferedReader, th);
+                throw th2;
+            }
+        }
+    }
+
+    public final int d() {
+        int[] iArr = (int[]) this.b;
+        int i = this.a;
+        if (i >= 624) {
             i = 0;
-        } else {
-            button2.setText(u1Var.jj);
-            u1Var.ii.setVisibility(0);
-            i = 1;
-        }
-        Button button3 = (Button) viewGroupB3.findViewById(android.R.id.button2);
-        u1Var.ll = button3;
-        button3.setOnClickListener(upVar);
-        boolean zIsEmpty2 = TextUtils.isEmpty(u1Var.mm);
-        Button button4 = u1Var.ll;
-        if (zIsEmpty2) {
-            button4.setVisibility(8);
-        } else {
-            button4.setText(u1Var.mm);
-            u1Var.ll.setVisibility(0);
-            i |= 2;
-        }
-        Button button5 = (Button) viewGroupB3.findViewById(android.R.id.button3);
-        u1Var.oo = button5;
-        button5.setOnClickListener(upVar);
-        boolean zIsEmpty3 = TextUtils.isEmpty(u1Var.pp);
-        Button button6 = u1Var.oo;
-        if (zIsEmpty3) {
-            button6.setVisibility(8);
-        } else {
-            button6.setText(u1Var.pp);
-            u1Var.oo.setVisibility(0);
-            i |= 4;
-        }
-        TypedValue typedValue = new TypedValue();
-        context.getTheme().resolveAttribute(R.attr.alertDialogCenterButtons, typedValue, true);
-        if (typedValue.data != 0) {
-            if (i == 1) {
-                Button button7 = u1Var.ii;
-                LinearLayout.LayoutParams layoutParams = (LinearLayout.LayoutParams) button7.getLayoutParams();
-                layoutParams.gravity = 1;
-                layoutParams.weight = 0.5f;
-                button7.setLayoutParams(layoutParams);
-            } else if (i == 2) {
-                Button button8 = u1Var.ll;
-                LinearLayout.LayoutParams layoutParams2 = (LinearLayout.LayoutParams) button8.getLayoutParams();
-                layoutParams2.gravity = 1;
-                layoutParams2.weight = 0.5f;
-                button8.setLayoutParams(layoutParams2);
-            } else if (i == 4) {
-                Button button9 = u1Var.oo;
-                LinearLayout.LayoutParams layoutParams3 = (LinearLayout.LayoutParams) button9.getLayoutParams();
-                layoutParams3.gravity = 1;
-                layoutParams3.weight = 0.5f;
-                button9.setLayoutParams(layoutParams3);
-            }
-        }
-        if (i == 0) {
-            viewGroupB3.setVisibility(8);
-        }
-        if (u1Var.ww != null) {
-            viewGroupB.addView(u1Var.ww, 0, new ViewGroup.LayoutParams(-1, -2));
-            window.findViewById(R.id.title_template).setVisibility(8);
-        } else {
-            u1Var.tt = (ImageView) window.findViewById(android.R.id.icon);
-            if (TextUtils.isEmpty(u1Var.d) || !u1Var.a3) {
-                window.findViewById(R.id.title_template).setVisibility(8);
-                u1Var.tt.setVisibility(8);
-                viewGroupB.setVisibility(8);
-            } else {
-                TextView textView2 = (TextView) window.findViewById(R.id.alertTitle);
-                u1Var.uu = textView2;
-                textView2.setText(u1Var.d);
-                Drawable drawable = u1Var.ss;
-                if (drawable != null) {
-                    u1Var.tt.setImageDrawable(drawable);
-                } else {
-                    u1Var.uu.setPadding(u1Var.tt.getPaddingLeft(), u1Var.tt.getPaddingTop(), u1Var.tt.getPaddingRight(), u1Var.tt.getPaddingBottom());
-                    u1Var.tt.setVisibility(8);
+            int i2 = 0;
+            while (true) {
+                int i3 = -1727483681;
+                if (i2 >= 227) {
+                    break;
                 }
-            }
-        }
-        boolean z2 = viewGroup.getVisibility() != 8;
-        int i2 = (viewGroupB == null || viewGroupB.getVisibility() == 8) ? 0 : 1;
-        boolean z3 = viewGroupB3.getVisibility() != 8;
-        if (!z3 && (viewFindViewById = viewGroupB2.findViewById(R.id.textSpacerNoButtons)) != null) {
-            viewFindViewById.setVisibility(0);
-        }
-        if (i2 != 0) {
-            NestedScrollView nestedScrollView2 = u1Var.rr;
-            if (nestedScrollView2 != null) {
-                nestedScrollView2.setClipToPadding(true);
-            }
-            View viewFindViewById9 = (u1Var.e == null && u1Var.f == null) ? null : viewGroupB.findViewById(R.id.titleDividerNoCustom);
-            if (viewFindViewById9 != null) {
-                viewFindViewById9.setVisibility(0);
-            }
-        } else {
-            View viewFindViewById10 = viewGroupB2.findViewById(R.id.textSpacerNoTitle);
-            if (viewFindViewById10 != null) {
-                viewFindViewById10.setVisibility(0);
-            }
-        }
-        AlertController$RecycleListView alertController$RecycleListView = u1Var.f;
-        if (alertController$RecycleListView != null && (!z3 || i2 == 0)) {
-            alertController$RecycleListView.setPadding(alertController$RecycleListView.getPaddingLeft(), i2 != 0 ? alertController$RecycleListView.getPaddingTop() : alertController$RecycleListView.c, alertController$RecycleListView.getPaddingRight(), z3 ? alertController$RecycleListView.getPaddingBottom() : alertController$RecycleListView.d);
-        }
-        if (!z2) {
-            View view = u1Var.f;
-            if (view == null) {
-                view = u1Var.rr;
-            }
-            if (view != null) {
-                int i3 = z3 ? 2 : 0;
-                View viewFindViewById11 = window.findViewById(R.id.scrollIndicatorUp);
-                View viewFindViewById12 = window.findViewById(R.id.scrollIndicatorDown);
-                WeakHashMap weakHashMap = le2.a;
-                ee2.b(view, i2 | i3, 3);
-                if (viewFindViewById11 != null) {
-                    viewGroupB2.removeView(viewFindViewById11);
+                int i4 = i2 + 1;
+                int i5 = (iArr[i2] & Integer.MIN_VALUE) | (iArr[i4] & Integer.MAX_VALUE);
+                int i6 = iArr[i2 + 397] ^ (i5 >>> 1);
+                if ((i5 & 1) == 0) {
+                    i3 = 0;
                 }
-                if (viewFindViewById12 != null) {
-                    viewGroupB2.removeView(viewFindViewById12);
-                }
+                iArr[i2] = i6 ^ i3;
+                i2 = i4;
             }
+            while (i2 < 623) {
+                int i7 = i2 + 1;
+                int i8 = (iArr[i2] & Integer.MIN_VALUE) | (iArr[i7] & Integer.MAX_VALUE);
+                iArr[i2] = (iArr[i2 - 227] ^ (i8 >>> 1)) ^ ((i8 & 1) != 0 ? -1727483681 : 0);
+                i2 = i7;
+            }
+            int i9 = (iArr[623] & Integer.MIN_VALUE) | (iArr[0] & Integer.MAX_VALUE);
+            iArr[623] = (iArr[396] ^ (i9 >>> 1)) ^ ((i9 & 1) == 0 ? 0 : -1727483681);
+            this.a = 0;
         }
-        AlertController$RecycleListView alertController$RecycleListView2 = u1Var.f;
-        if (alertController$RecycleListView2 == null || (listAdapter = u1Var.xx) == null) {
+        this.a = i + 1;
+        int i10 = iArr[i];
+        int i11 = i10 ^ (i10 >>> 11);
+        int i12 = i11 ^ ((i11 << 7) & (-1658038656));
+        int i13 = i12 ^ ((i12 << 15) & (-272236544));
+        return i13 ^ (i13 >>> 18);
+    }
+
+    public final double e() {
+        return ((((double) (d() >>> 5)) * 6.7108864E7d) + ((double) (d() >>> 6))) / 9.007199254740992E15d;
+    }
+
+    public final void f(List list) {
+        ArrayList arrayList = (ArrayList) this.b;
+        if (list.equals(arrayList.get(this.a))) {
             return;
         }
-        alertController$RecycleListView2.setAdapter(listAdapter);
-        int i4 = u1Var.yy;
-        if (i4 > -1) {
-            alertController$RecycleListView2.setItemChecked(i4, true);
-            alertController$RecycleListView2.setSelection(i4);
+        while (arrayList.size() - 1 > this.a) {
+            arrayList.remove(arrayList.size() - 1);
         }
+        arrayList.add(list);
+        if (arrayList.size() > 300) {
+            arrayList.remove(0);
+        }
+        this.a = arrayList.size() - 1;
     }
 
-    @Override // android.app.Dialog, android.view.KeyEvent.Callback
-    public final boolean onKeyDown(int i, KeyEvent keyEvent) {
-        NestedScrollView nestedScrollView = this.h.rr;
-        if (nestedScrollView == null || !nestedScrollView.jj(keyEvent)) {
-            return super.onKeyDown(i, keyEvent);
+    public boolean g(Object obj) {
+        Object[] objArr = (Object[]) this.b;
+        int i = this.a;
+        for (int i2 = 0; i2 < i; i2++) {
+            if (objArr[i2] == obj) {
+                n40.f("Already in the pool!");
+                return false;
+            }
         }
+        int i3 = this.a;
+        if (i3 >= objArr.length) {
+            return false;
+        }
+        objArr[i3] = obj;
+        this.a = i3 + 1;
         return true;
     }
 
-    @Override // android.app.Dialog, android.view.KeyEvent.Callback
-    public final boolean onKeyUp(int i, KeyEvent keyEvent) {
-        NestedScrollView nestedScrollView = this.h.rr;
-        if (nestedScrollView == null || !nestedScrollView.jj(keyEvent)) {
-            return super.onKeyUp(i, keyEvent);
-        }
-        return true;
+    public final void h(CharSequence[] charSequenceArr, DialogInterface.OnClickListener onClickListener) {
+        s1 s1Var = (s1) this.b;
+        s1Var.qq = charSequenceArr;
+        s1Var.ss = onClickListener;
     }
 
-    @Override // defpackage.o5, android.app.Dialog
-    public final void setTitle(CharSequence charSequence) {
-        super.setTitle(charSequence);
-        u1 u1Var = this.h;
-        u1Var.d = charSequence;
-        TextView textView = u1Var.uu;
-        if (textView != null) {
-            textView.setText(charSequence);
+    public final void ii(int i) {
+        s1 s1Var = (s1) this.b;
+        s1Var.f = s1Var.a.getText(i);
+    }
+
+    public final void jj(int i, DialogInterface.OnClickListener onClickListener) {
+        s1 s1Var = (s1) this.b;
+        s1Var.ii = s1Var.a.getText(i);
+        s1Var.jj = onClickListener;
+    }
+
+    public final void kk(int i, DialogInterface.OnClickListener onClickListener) {
+        s1 s1Var = (s1) this.b;
+        s1Var.kk = s1Var.a.getText(i);
+        s1Var.ll = onClickListener;
+    }
+
+    public final void ll(int i, DialogInterface.OnClickListener onClickListener) {
+        s1 s1Var = (s1) this.b;
+        s1Var.g = s1Var.a.getText(i);
+        s1Var.h = onClickListener;
+    }
+
+    public final void mm(int i) {
+        s1 s1Var = (s1) this.b;
+        s1Var.d = s1Var.a.getText(i);
+    }
+
+    public final x1 nn() {
+        x1 x1VarB = b();
+        x1VarB.show();
+        return x1VarB;
+    }
+
+    public final void oo(List list) {
+        List list2;
+        boolean zIsEmpty = list.isEmpty();
+        File file = (File) this.b;
+        if (zIsEmpty) {
+            file.delete();
+            list2 = list;
+        } else {
+            list2 = list;
+            String strAs = uy.as(list2, "\n", null, "\n", null, 58);
+            Charset charset = zr.a;
+            charset.getClass();
+            FileOutputStream fileOutputStream = new FileOutputStream(file);
+            try {
+                ah0.at(fileOutputStream, strAs, charset);
+                fileOutputStream.close();
+            } catch (Throwable th) {
+                try {
+                    throw th;
+                } catch (Throwable th2) {
+                    yr.h(fileOutputStream, th);
+                    throw th2;
+                }
+            }
         }
+        this.a = list2.size();
+    }
+
+    public w1(m00 m00Var, int i) {
+        no1.g(m00Var);
+        this.b = m00Var;
+        this.a = i;
+    }
+
+    public /* synthetic */ w1(int i, Object obj) {
+        this.a = i;
+        this.b = obj;
+    }
+
+    public /* synthetic */ w1(int i, int i2, Object obj) {
+        this(i, (i2 & 2) != 0 ? null : obj);
+    }
+
+    public w1(List list) {
+        this.b = vy.i1(list);
+    }
+
+    public w1(int i) {
+        if (i > 0) {
+            this.b = new Object[i];
+        } else {
+            n40.qq("The max pool size must be > 0");
+            throw null;
+        }
+    }
+
+    public w1(String str, fe1 fe1Var, int i) {
+        this.b = fe1Var;
+        this.a = i;
+    }
+
+    public w1(File file) {
+        this.b = file;
+        this.a = -1;
+    }
+
+    public w1(Context context) {
+        int iIi = x1.ii(context, 0);
+        this.b = new s1(new ContextThemeWrapper(context, x1.ii(context, iIi)));
+        this.a = iIi;
     }
 }

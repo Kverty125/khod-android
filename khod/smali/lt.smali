@@ -1,27 +1,27 @@
 .class public final synthetic Llt;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Lgk0;
+.implements Lsk0;
 
 
 # instance fields
 .field public final synthetic c:B
 
-.field public final synthetic d:Landroid/content/Context;
+.field public final synthetic d:J
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroid/content/Context;B)V
+.method public synthetic constructor <init>(JB)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Llt;->c:B
+    iput-byte p3, p0, Llt;->c:B
 
     .line 2
     .line 3
-    iput-object p1, p0, Llt;->d:Landroid/content/Context;
+    iput-wide p1, p0, Llt;->d:J
 
     .line 4
     .line 5
@@ -35,15 +35,15 @@
 
 
 # virtual methods
-.method public final a()Ljava/lang/Object;
-    .locals 7
+.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 14
 
     .line 1
     iget-byte v0, p0, Llt;->c:B
 
     .line 2
     .line 3
-    iget-object p0, p0, Llt;->d:Landroid/content/Context;
+    iget-wide v1, p0, Llt;->d:J
 
     .line 4
     .line 5
@@ -52,62 +52,62 @@
     .line 6
     .line 7
     .line 8
-    sget-object v0, Lq62;->b:Ljava/util/Map;
+    move-object v3, p1
 
     .line 9
+    check-cast v3, Lwp0;
+
     .line 10
-    new-instance v1, Ljava/util/ArrayList;
-
     .line 11
-    .line 12
-    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
+    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 12
     .line 13
     .line 14
-    .line 15
-    invoke-interface {v0}, Ljava/util/Map;->entrySet()Ljava/util/Set;
+    iget-boolean p0, v3, Lwp0;->a:Z
 
+    .line 15
     .line 16
+    if-nez p0, :cond_0
+
     .line 17
     .line 18
-    move-result-object v0
+    iget-wide p0, v3, Lwp0;->b:J
 
     .line 19
-    invoke-interface {v0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
-
     .line 20
+    invoke-static {p0, p1, v1, v2}, Ljava/lang/Math;->max(JJ)J
+
     .line 21
     .line 22
-    move-result-object v0
-
     .line 23
-    :cond_0
-    :goto_0
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+    move-result-wide v4
 
     .line 24
+    iget-wide p0, v3, Lwp0;->c:J
+
     .line 25
     .line 26
-    move-result v2
+    invoke-static {p0, p1, v1, v2}, Ljava/lang/Math;->max(JJ)J
 
     .line 27
-    if-eqz v2, :cond_2
-
     .line 28
     .line 29
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    move-result-wide v6
 
     .line 30
+    const-wide/16 v9, 0x0
+
     .line 31
     .line 32
-    move-result-object v2
+    const/16 v11, 0x10
 
     .line 33
-    check-cast v2, Ljava/util/Map$Entry;
-
     .line 34
+    const/4 v8, 0x0
+
     .line 35
-    invoke-interface {v2}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+    invoke-static/range {v3 .. v11}, Lwp0;->a(Lwp0;JJIJI)Lwp0;
 
     .line 36
     .line 37
@@ -115,197 +115,263 @@
     move-result-object v3
 
     .line 39
-    check-cast v3, Ljava/lang/Character;
+    :cond_0
+    return-object v3
 
     .line 40
+    :pswitch_0
+    move-object v4, p1
+
     .line 41
-    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    check-cast v4, Lwp0;
 
     .line 42
     .line 43
-    .line 44
-    invoke-interface {v2}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 44
     .line 45
     .line 46
-    .line 47
-    move-result-object v2
+    iget-boolean p0, v4, Lwp0;->a:Z
 
+    .line 47
     .line 48
-    check-cast v2, Ljava/lang/String;
+    if-nez p0, :cond_1
 
     .line 49
     .line 50
-    invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    iget-wide p0, v4, Lwp0;->b:J
 
     .line 51
     .line 52
+    invoke-static {p0, p1, v1, v2}, Ljava/lang/Math;->max(JJ)J
+
     .line 53
-    move-result-object v4
-
     .line 54
-    const-string v5, "teach_piece_"
-
     .line 55
+    move-result-wide v5
+
     .line 56
-    invoke-static {v5, v2}, Lfy1;->xx(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    iget-wide p0, v4, Lwp0;->c:J
 
     .line 57
     .line 58
+    invoke-static {p0, p1, v1, v2}, Ljava/lang/Math;->max(JJ)J
+
     .line 59
-    move-result-object v2
-
     .line 60
-    const-string v5, "string"
-
     .line 61
+    move-result-wide v7
+
     .line 62
-    invoke-virtual {p0}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+    const-wide/16 v10, 0x0
 
     .line 63
     .line 64
-    .line 65
-    move-result-object v6
+    const/16 v12, 0x10
 
+    .line 65
     .line 66
-    invoke-virtual {v4, v2, v5, v6}, Landroid/content/res/Resources;->getIdentifier(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)I
+    const/4 v9, 0x0
 
     .line 67
+    invoke-static/range {v4 .. v12}, Lwp0;->a(Lwp0;JJIJI)Lwp0;
+
     .line 68
     .line 69
-    move-result v2
-
     .line 70
-    if-nez v2, :cond_1
+    move-result-object v4
 
     .line 71
+    :cond_1
+    return-object v4
+
     .line 72
-    const/4 v2, 0x0
+    :pswitch_1
+    move-object v5, p1
 
     .line 73
-    goto :goto_1
+    check-cast v5, Lwp0;
 
     .line 74
-    :cond_1
-    invoke-virtual {p0, v2}, Landroid/content/Context;->getString(I)Ljava/lang/String;
-
     .line 75
+    invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 76
     .line 77
-    move-result-object v2
-
     .line 78
-    new-instance v4, Lyg1;
+    iget-wide p0, v5, Lwp0;->b:J
 
     .line 79
     .line 80
-    invoke-direct {v4, v3, v2}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-static {p0, p1, v1, v2}, Ljava/lang/Math;->max(JJ)J
 
     .line 81
     .line 82
     .line 83
-    move-object v2, v4
+    move-result-wide v6
 
     .line 84
-    :goto_1
-    if-eqz v2, :cond_0
+    iget-wide p0, v5, Lwp0;->c:J
 
     .line 85
     .line 86
-    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-static {p0, p1, v1, v2}, Ljava/lang/Math;->max(JJ)J
 
     .line 87
     .line 88
     .line 89
-    goto :goto_0
+    move-result-wide v8
 
     .line 90
-    :cond_2
-    invoke-static {v1}, Lx01;->i1(Ljava/util/List;)Ljava/util/Map;
+    const-wide/16 v11, 0x0
 
     .line 91
     .line 92
-    .line 93
-    move-result-object p0
+    const/16 v13, 0x10
 
+    .line 93
     .line 94
-    return-object p0
+    const/4 v10, 0x0
 
     .line 95
-    :pswitch_0
-    sget-object v0, Lot;->a:Lot;
+    invoke-static/range {v5 .. v13}, Lwp0;->a(Lwp0;JJIJI)Lwp0;
 
     .line 96
     .line 97
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 98
-    .line 99
-    .line 100
-    invoke-static {p0}, Lot;->g(Landroid/content/Context;)Lvp0;
-
-    .line 101
-    .line 102
-    .line 103
     move-result-object p0
 
-    .line 104
+    .line 99
     return-object p0
 
-    .line 105
-    :pswitch_1
-    invoke-virtual {p0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+    .line 100
+    :pswitch_2
+    move-object v0, p1
 
+    .line 101
+    check-cast v0, Lwp0;
+
+    .line 102
+    .line 103
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 104
+    .line 105
     .line 106
+    iget-boolean p0, v0, Lwp0;->a:Z
+
     .line 107
     .line 108
-    move-result-object p0
+    if-nez p0, :cond_2
 
     .line 109
-    const-string v0, "developer_chat"
-
     .line 110
-    .line 111
-    const/4 v1, 0x0
+    iget-wide p0, v0, Lwp0;->b:J
 
+    .line 111
     .line 112
-    invoke-virtual {p0, v0, v1}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+    invoke-static {p0, p1, v1, v2}, Ljava/lang/Math;->max(JJ)J
 
     .line 113
     .line 114
     .line 115
-    move-result-object p0
+    move-result-wide p0
 
     .line 116
-    const-string v0, "replySeen"
+    iget-wide v3, v0, Lwp0;->c:J
 
     .line 117
     .line 118
-    const-wide/16 v1, 0x0
+    invoke-static {v3, v4, v1, v2}, Ljava/lang/Math;->max(JJ)J
 
     .line 119
     .line 120
-    invoke-interface {p0, v0, v1, v2}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
-
     .line 121
-    .line 122
-    .line 123
-    move-result-wide v0
+    move-result-wide v3
 
+    .line 122
+    const-wide/16 v6, 0x0
+
+    .line 123
     .line 124
-    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    const/16 v8, 0x10
 
     .line 125
     .line 126
+    const/4 v5, 0x0
+
     .line 127
-    move-result-object p0
+    move-wide v1, p0
 
     .line 128
-    return-object p0
+    invoke-static/range {v0 .. v8}, Lwp0;->a(Lwp0;JJIJI)Lwp0;
 
     .line 129
+    .line 130
+    .line 131
+    move-result-object v0
+
+    .line 132
+    :cond_2
+    return-object v0
+
+    .line 133
+    :pswitch_3
+    check-cast p1, Lwp0;
+
+    .line 134
+    .line 135
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 136
+    .line 137
+    .line 138
+    iget-wide v3, p1, Lwp0;->e:J
+
+    .line 139
+    .line 140
+    invoke-static {v3, v4, v1, v2}, Ljava/lang/Math;->max(JJ)J
+
+    .line 141
+    .line 142
+    .line 143
+    move-result-wide v7
+
+    .line 144
+    const/16 v9, 0xf
+
+    .line 145
+    .line 146
+    const-wide/16 v2, 0x0
+
+    .line 147
+    .line 148
+    const-wide/16 v4, 0x0
+
+    .line 149
+    .line 150
+    const/4 v6, 0x0
+
+    .line 151
+    move-object v1, p1
+
+    .line 152
+    invoke-static/range {v1 .. v9}, Lwp0;->a(Lwp0;JJIJI)Lwp0;
+
+    .line 153
+    .line 154
+    .line 155
+    move-result-object p0
+
+    .line 156
+    return-object p0
+
+    .line 157
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_3
+        :pswitch_2
         :pswitch_1
         :pswitch_0
     .end packed-switch

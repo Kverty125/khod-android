@@ -1,0 +1,21 @@
+{
+  "apk_sha256": "d77753963dab4e3d59fa0637da210cb3b6e90946c5991e61e5f2710896f357a0",
+  "date": "2026-12-08",
+  "device": "Samsung SM-S711N",
+  "installation": "adb install -r: Success; existing app data preserved",
+  "versionName": "1.2.0",
+  "versionCode": 5,
+  "cold_launch": "passed; am start -W -S Status ok, COLD, TotalTime 720ms",
+  "main_screen": "passed; assistant main UI visible",
+  "settings": "passed; Stockfish19, depth18, switch tracks visible",
+  "draughts_settings": "passed; switched from chess to draughts and back",
+  "crash_log": "no AndroidRuntime errors in inspected log window",
+  "not_tested": [
+    "engine analysis of a position",
+    "accessibility/capture service",
+    "floating overlay/crop at runtime",
+    "import/export",
+    "server features",
+    "all engines/models"
+  ]
+}

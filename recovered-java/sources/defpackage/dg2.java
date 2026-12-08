@@ -1,72 +1,72 @@
 package defpackage;
 
-import android.os.Build;
-import android.view.WindowInsets;
-import android.view.WindowInsetsAnimation;
-import android.view.WindowInsetsAnimation$Callback;
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.HashMap;
-import java.util.List;
+import java.util.Map;
+import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class dg2 extends WindowInsetsAnimation$Callback {
-    public final e30 a;
-    public List b;
-    public ArrayList c;
-    public final HashMap d;
+public final class dg2 {
+    public final rh a;
+    public final int[] b;
+    public final Set c;
+    public final Set d;
+    public final Set e;
+    public final boolean f;
+    public final boolean[] g;
+    public final Map h;
+    public final Set ii;
+    public final boolean jj;
 
-    public dg2(e30 e30Var) {
-        super(0);
-        this.d = new HashMap();
-        this.a = e30Var;
+    /* JADX WARN: Multi-variable type inference failed */
+    public dg2(rh rhVar, int[] iArr, Set set, Set set2, Set set3, int i, boolean[] zArr, float[] fArr, Map map, Set set4, boolean z) {
+        this.a = rhVar;
+        this.b = iArr;
+        this.c = set;
+        this.d = set2;
+        this.e = set3;
+        this.f = i;
+        this.g = zArr;
+        this.h = map;
+        this.ii = set4;
+        this.jj = z;
+        int length = iArr.length;
+        int i2 = rhVar.f;
+        if (length == i2 * i2) {
+            return;
+        }
+        n40.qq("Failed requirement.");
+        throw null;
     }
 
-    public final gg2 a(WindowInsetsAnimation windowInsetsAnimation) {
-        HashMap map = this.d;
-        gg2 gg2Var = (gg2) map.get(windowInsetsAnimation);
-        if (gg2Var == null) {
-            gg2Var = new gg2(0, null, 0L);
-            if (Build.VERSION.SDK_INT >= 30) {
-                gg2Var.a = new eg2(windowInsetsAnimation);
+    public final String a() {
+        char c;
+        StringBuilder sb = new StringBuilder();
+        int[] iArr = this.b;
+        int length = iArr.length;
+        for (int i = 0; i < length; i++) {
+            if (i > 0 && i % this.a.f == 0) {
+                sb.append('/');
             }
-            map.put(windowInsetsAnimation, gg2Var);
+            if (this.e.contains(Integer.valueOf(i))) {
+                c = '#';
+            } else if (this.c.contains(Integer.valueOf(i))) {
+                c = '?';
+            } else if (this.d.contains(Integer.valueOf(i))) {
+                c = '*';
+            } else {
+                int i2 = iArr[i];
+                if (i2 == -2) {
+                    c = 'B';
+                } else if (i2 == -1) {
+                    c = 'b';
+                } else if (i2 != 1) {
+                    c = i2 != 2 ? '.' : 'W';
+                } else {
+                    c = 'w';
+                }
+            }
+            sb.append(c);
         }
-        return gg2Var;
-    }
-
-    public final void onEnd(WindowInsetsAnimation windowInsetsAnimation) {
-        this.a.a(a(windowInsetsAnimation));
-        this.d.remove(windowInsetsAnimation);
-    }
-
-    public final void onPrepare(WindowInsetsAnimation windowInsetsAnimation) {
-        this.a.b(a(windowInsetsAnimation));
-    }
-
-    public final WindowInsets onProgress(WindowInsets windowInsets, List list) {
-        ArrayList arrayList = this.c;
-        if (arrayList == null) {
-            ArrayList arrayList2 = new ArrayList(list.size());
-            this.c = arrayList2;
-            this.b = Collections.unmodifiableList(arrayList2);
-        } else {
-            arrayList.clear();
-        }
-        for (int size = list.size() - 1; size >= 0; size--) {
-            WindowInsetsAnimation windowInsetsAnimationJj = nv1.jj(list.get(size));
-            gg2 gg2VarA = a(windowInsetsAnimationJj);
-            gg2VarA.a.e(windowInsetsAnimationJj.getFraction());
-            this.c.add(gg2VarA);
-        }
-        return this.a.c(xg2.g(windowInsets, null), this.b).f();
-    }
-
-    public final WindowInsetsAnimation.Bounds onStart(WindowInsetsAnimation windowInsetsAnimation, WindowInsetsAnimation.Bounds bounds) {
-        h11 h11VarD = this.a.d(a(windowInsetsAnimation), new h11(bounds));
-        h11VarD.getClass();
-        nv1.mm();
-        return nv1.h(((lq0) h11VarD.d).e(), ((lq0) h11VarD.e).e());
+        return sb.toString();
     }
 }

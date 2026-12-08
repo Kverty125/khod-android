@@ -1,193 +1,110 @@
-.class public final Lv61;
+.class public final synthetic Lv61;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Ljava/util/Comparator;
-
-
-# static fields
-.field public static final b:Lv61;
-
-.field public static final c:Lv61;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final synthetic c:Lwk0;
+
+.field public final synthetic d:I
+
+.field public final synthetic e:I
+
+.field public final synthetic f:F
 
 
 # direct methods
-.method static synthetic constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Lv61;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    invoke-direct {v0, v1}, Lv61;-><init>(B)V
-
-    .line 5
-    .line 6
-    .line 7
-    sput-object v0, Lv61;->b:Lv61;
-
-    .line 8
-    .line 9
-    new-instance v0, Lv61;
-
-    .line 10
-    .line 11
-    const/4 v1, 0x1
-
-    .line 12
-    invoke-direct {v0, v1}, Lv61;-><init>(B)V
-
-    .line 13
-    .line 14
-    .line 15
-    sput-object v0, Lv61;->c:Lv61;
-
-    .line 16
-    .line 17
-    return-void
-.end method
-
-.method public synthetic constructor <init>(B)V
+.method public synthetic constructor <init>(Lwk0;IIF)V
     .locals 0
 
     .line 1
-    iput-byte p1, p0, Lv61;->a:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    iput-object p1, p0, Lv61;->c:Lwk0;
+
     .line 5
     .line 6
+    iput p2, p0, Lv61;->d:I
+
+    .line 7
+    .line 8
+    iput p3, p0, Lv61;->e:I
+
+    .line 9
+    .line 10
+    iput p4, p0, Lv61;->f:F
+
+    .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
-    .locals 0
+.method public final run()V
+    .locals 3
 
     .line 1
-    iget-byte p0, p0, Lv61;->a:B
+    iget v0, p0, Lv61;->d:I
 
     .line 2
     .line 3
-    packed-switch p0, :pswitch_data_0
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 4
     .line 5
     .line 6
-    check-cast p1, Ljava/lang/Comparable;
+    move-result-object v0
 
     .line 7
+    const/high16 v1, 0x44200000    # 640.0f
+
     .line 8
-    check-cast p2, Ljava/lang/Comparable;
-
     .line 9
-    .line 10
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget v2, p0, Lv61;->f:F
 
+    .line 10
     .line 11
+    mul-float/2addr v1, v2
+
     .line 12
+    float-to-int v1, v1
+
     .line 13
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget v2, p0, Lv61;->e:I
 
     .line 14
     .line 15
-    .line 16
-    invoke-interface {p2, p1}, Ljava/lang/Comparable;->compareTo(Ljava/lang/Object;)I
+    invoke-static {v2, v1}, Ljava/lang/Math;->min(II)I
 
+    .line 16
     .line 17
     .line 18
+    move-result v1
+
     .line 19
-    move-result p0
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 20
-    return p0
-
     .line 21
-    :pswitch_0
-    check-cast p1, Ljava/lang/Comparable;
-
     .line 22
+    move-result-object v1
+
     .line 23
-    check-cast p2, Ljava/lang/Comparable;
+    iget-object p0, p0, Lv61;->c:Lwk0;
 
     .line 24
     .line 25
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-interface {p0, v0, v1}, Lwk0;->g(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 26
     .line 27
     .line 28
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 29
-    .line 30
-    .line 31
-    invoke-interface {p1, p2}, Ljava/lang/Comparable;->compareTo(Ljava/lang/Object;)I
-
-    .line 32
-    .line 33
-    .line 34
-    move-result p0
-
-    .line 35
-    return p0
-
-    .line 36
-    nop
-
-    .line 37
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final reversed()Ljava/util/Comparator;
-    .locals 0
-
-    .line 1
-    iget-byte p0, p0, Lv61;->a:B
-
-    .line 2
-    .line 3
-    packed-switch p0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    sget-object p0, Lv61;->b:Lv61;
-
-    .line 7
-    .line 8
-    return-object p0
-
-    .line 9
-    :pswitch_0
-    sget-object p0, Lv61;->c:Lv61;
-
-    .line 10
-    .line 11
-    return-object p0
-
-    .line 12
-    nop
-
-    .line 13
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-void
 .end method

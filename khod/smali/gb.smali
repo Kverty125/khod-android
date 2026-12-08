@@ -1,17 +1,17 @@
 .class public final Lgb;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Lk91;
+.implements Lp91;
 
 
 # static fields
 .field public static final a:Lgb;
 
-.field public static final b:Llg0;
+.field public static final b:Lmg0;
 
-.field public static final c:Llg0;
+.field public static final c:Lmg0;
 
 
 # direct methods
@@ -32,14 +32,14 @@
 
     .line 7
     .line 8
-    new-instance v0, Ls9;
+    new-instance v0, Lu9;
 
     .line 9
     .line 10
     const/4 v1, 0x1
 
     .line 11
-    invoke-direct {v0, v1}, Ls9;-><init>(I)V
+    invoke-direct {v0, v1}, Lu9;-><init>(I)V
 
     .line 12
     .line 13
@@ -53,7 +53,7 @@
     .line 17
     .line 18
     .line 19
-    const-class v2, Lsm1;
+    const-class v2, Lym1;
 
     .line 20
     .line 21
@@ -62,7 +62,7 @@
     .line 22
     .line 23
     .line 24
-    new-instance v0, Llg0;
+    new-instance v0, Lmg0;
 
     .line 25
     .line 26
@@ -83,27 +83,27 @@
     move-result-object v1
 
     .line 35
-    const-string v3, "currentCacheSizeBytes"
+    const-string v3, "logSource"
 
     .line 36
     .line 37
-    invoke-direct {v0, v3, v1}, Llg0;-><init>(Ljava/lang/String;Ljava/util/Map;)V
+    invoke-direct {v0, v3, v1}, Lmg0;-><init>(Ljava/lang/String;Ljava/util/Map;)V
 
     .line 38
     .line 39
     .line 40
-    sput-object v0, Lgb;->b:Llg0;
+    sput-object v0, Lgb;->b:Lmg0;
 
     .line 41
     .line 42
-    new-instance v0, Ls9;
+    new-instance v0, Lu9;
 
     .line 43
     .line 44
     const/4 v1, 0x2
 
     .line 45
-    invoke-direct {v0, v1}, Ls9;-><init>(I)V
+    invoke-direct {v0, v1}, Lu9;-><init>(I)V
 
     .line 46
     .line 47
@@ -122,7 +122,7 @@
     .line 54
     .line 55
     .line 56
-    new-instance v0, Llg0;
+    new-instance v0, Lmg0;
 
     .line 57
     .line 58
@@ -143,16 +143,16 @@
     move-result-object v1
 
     .line 67
-    const-string v2, "maxCacheSizeBytes"
+    const-string v2, "logEventDropped"
 
     .line 68
     .line 69
-    invoke-direct {v0, v2, v1}, Llg0;-><init>(Ljava/lang/String;Ljava/util/Map;)V
+    invoke-direct {v0, v2, v1}, Lmg0;-><init>(Ljava/lang/String;Ljava/util/Map;)V
 
     .line 70
     .line 71
     .line 72
-    sput-object v0, Lgb;->c:Llg0;
+    sput-object v0, Lgb;->c:Lmg0;
 
     .line 73
     .line 74
@@ -162,39 +162,39 @@
 
 # virtual methods
 .method public final a(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 2
+    .locals 1
 
     .line 1
-    check-cast p1, Lb02;
+    check-cast p1, Lzx0;
 
     .line 2
     .line 3
-    check-cast p2, Ll91;
+    check-cast p2, Lq91;
 
     .line 4
     .line 5
-    sget-object p0, Lgb;->b:Llg0;
+    sget-object p0, Lgb;->b:Lmg0;
 
     .line 6
     .line 7
-    iget-wide v0, p1, Lb02;->a:J
+    iget-object v0, p1, Lzx0;->a:Ljava/lang/String;
 
     .line 8
     .line 9
-    invoke-interface {p2, p0, v0, v1}, Ll91;->d(Llg0;J)Ll91;
+    invoke-interface {p2, p0, v0}, Lq91;->a(Lmg0;Ljava/lang/Object;)Lq91;
 
     .line 10
     .line 11
     .line 12
-    sget-object p0, Lgb;->c:Llg0;
+    sget-object p0, Lgb;->c:Lmg0;
 
     .line 13
     .line 14
-    iget-wide v0, p1, Lb02;->b:J
+    iget-object p1, p1, Lzx0;->b:Ljava/util/List;
 
     .line 15
     .line 16
-    invoke-interface {p2, p0, v0, v1}, Ll91;->d(Llg0;J)Ll91;
+    invoke-interface {p2, p0, p1}, Lq91;->a(Lmg0;Ljava/lang/Object;)Lq91;
 
     .line 17
     .line 18

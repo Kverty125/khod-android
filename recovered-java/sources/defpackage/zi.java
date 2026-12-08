@@ -1,32 +1,25 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class zi {
-    public static final zi c;
-    public static final zi d;
-    public static final zi e;
-    public static final /* synthetic */ zi[] f;
+    public final float a;
+    public final float b;
+    public final float c;
+    public final float d;
 
-    static {
-        zi ziVar = new zi("SUSPEND", 0);
-        c = ziVar;
-        zi ziVar2 = new zi("DROP_OLDEST", 1);
-        d = ziVar2;
-        zi ziVar3 = new zi("DROP_LATEST", 2);
-        e = ziVar3;
-        zi[] ziVarArr = {ziVar, ziVar2, ziVar3};
-        f = ziVarArr;
-        r40.qq(ziVarArr);
+    public zi(float f, float f2, float f3, float f4) {
+        this.a = f;
+        this.b = f2;
+        this.c = f3;
+        this.d = f4;
     }
 
-    public static zi valueOf(String str) {
-        return (zi) Enum.valueOf(zi.class, str);
+    public final float a() {
+        return this.d - this.b;
     }
 
-    public static zi[] values() {
-        return (zi[]) f.clone();
+    public final float b() {
+        return this.c - this.a;
     }
 }

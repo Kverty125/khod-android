@@ -1,105 +1,142 @@
-.class public final Lhs;
+.class public final synthetic Lhs;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Lf50;
+.implements Landroid/view/View$OnLongClickListener;
 
 
 # instance fields
-.field public final synthetic c:B
+.field public final synthetic a:Lul;
 
-.field public final synthetic d:Ljava/lang/Object;
+.field public final synthetic b:Landroid/view/View;
+
+.field public final synthetic c:Lte;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;B)V
+.method public synthetic constructor <init>(Lul;Landroid/view/View;Lte;)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lhs;->c:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lhs;->d:Ljava/lang/Object;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lhs;->a:Lul;
 
+    .line 5
     .line 6
+    iput-object p2, p0, Lhs;->b:Landroid/view/View;
+
     .line 7
     .line 8
+    iput-object p3, p0, Lhs;->c:Lte;
+
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final e(Liu0;)V
-    .locals 0
+.method public final onLongClick(Landroid/view/View;)Z
+    .locals 6
 
     .line 1
-    iget-byte p1, p0, Lhs;->c:B
+    new-instance p1, Landroid/widget/PopupMenu;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lhs;->d:Ljava/lang/Object;
+    iget-object v0, p0, Lhs;->a:Lul;
 
     .line 4
     .line 5
-    packed-switch p1, :pswitch_data_0
+    iget-object v1, v0, Lul;->a:Ljava/lang/Object;
 
     .line 6
     .line 7
+    check-cast v1, Lcom/chess/assistant/MainActivity;
+
     .line 8
-    check-cast p0, Lvs;
-
     .line 9
+    iget-object v2, p0, Lhs;->b:Landroid/view/View;
+
     .line 10
-    iget-object p1, p0, Lvs;->jj:Lz0;
-
     .line 11
-    .line 12
-    invoke-virtual {p1}, Lz0;->at()V
+    invoke-direct {p1, v1, v2}, Landroid/widget/PopupMenu;-><init>(Landroid/content/Context;Landroid/view/View;)V
 
+    .line 12
     .line 13
     .line 14
-    .line 15
-    iget-object p0, p0, Lvs;->kk:Lz0;
+    invoke-virtual {p1}, Landroid/widget/PopupMenu;->getMenu()Landroid/view/Menu;
 
+    .line 15
     .line 16
     .line 17
-    invoke-virtual {p0}, Lz0;->at()V
+    move-result-object v1
 
     .line 18
+    const v2, 0x7f1201db
+
     .line 19
     .line 20
-    return-void
-
     .line 21
-    :pswitch_0
-    check-cast p0, Lsl;
+    const/4 v3, 0x0
 
     .line 22
+    const/4 v4, 0x1
+
     .line 23
-    iget-object p0, p0, Lsl;->ii:Ljava/lang/Object;
+    invoke-interface {v1, v3, v4, v3, v2}, Landroid/view/Menu;->add(IIII)Landroid/view/MenuItem;
 
     .line 24
     .line 25
-    check-cast p0, Lz0;
-
     .line 26
-    .line 27
-    invoke-virtual {p0}, Lz0;->at()V
+    invoke-virtual {p1}, Landroid/widget/PopupMenu;->getMenu()Landroid/view/Menu;
 
+    .line 27
     .line 28
     .line 29
+    move-result-object v1
+
     .line 30
-    return-void
+    const/4 v2, 0x2
 
     .line 31
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    const v5, 0x7f1201d7
+
+    .line 32
+    .line 33
+    .line 34
+    invoke-interface {v1, v3, v2, v4, v5}, Landroid/view/Menu;->add(IIII)Landroid/view/MenuItem;
+
+    .line 35
+    .line 36
+    .line 37
+    new-instance v1, Ljs;
+
+    .line 38
+    .line 39
+    iget-object p0, p0, Lhs;->c:Lte;
+
+    .line 40
+    .line 41
+    invoke-direct {v1, v0, p0}, Ljs;-><init>(Lul;Lte;)V
+
+    .line 42
+    .line 43
+    .line 44
+    invoke-virtual {p1, v1}, Landroid/widget/PopupMenu;->setOnMenuItemClickListener(Landroid/widget/PopupMenu$OnMenuItemClickListener;)V
+
+    .line 45
+    .line 46
+    .line 47
+    invoke-virtual {p1}, Landroid/widget/PopupMenu;->show()V
+
+    .line 48
+    .line 49
+    .line 50
+    return v4
 .end method

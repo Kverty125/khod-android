@@ -1,104 +1,60 @@
 .class public final Lwr2;
-.super Lmq2;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# virtual methods
-.method public final c(Lgs2;)V
-    .locals 0
+# static fields
+.field public static final d:Lwr2;
+
+
+# instance fields
+.field public final a:Ljava/lang/Runnable;
+
+.field public final b:Ljava/util/concurrent/Executor;
+
+.field public c:Lwr2;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    invoke-virtual {p0}, Lmq2;->b()V
+    new-instance v0, Lwr2;
 
     .line 2
     .line 3
+    const/4 v1, 0x0
+
     .line 4
-    iget-object p0, p0, Lmq2;->d:Lnq2;
+    invoke-direct {v0, v1, v1}, Lwr2;-><init>(Ljava/lang/Runnable;Ljava/util/concurrent/Executor;)V
 
     .line 5
     .line 6
-    check-cast p0, Lxr2;
-
     .line 7
+    sput-object v0, Lwr2;->d:Lwr2;
+
     .line 8
-    invoke-virtual {p1}, Lmq2;->a()Lnq2;
-
     .line 9
-    .line 10
-    .line 11
-    move-result-object p1
-
-    .line 12
-    check-cast p1, Lhs2;
-
-    .line 13
-    .line 14
-    invoke-static {p0, p1}, Lxr2;->ww(Lxr2;Lhs2;)V
-
-    .line 15
-    .line 16
-    .line 17
     return-void
 .end method
 
-.method public final d(Lzs2;)V
+.method public constructor <init>(Ljava/lang/Runnable;Ljava/util/concurrent/Executor;)V
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Lmq2;->b()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    iget-object p0, p0, Lmq2;->d:Lnq2;
+    iput-object p1, p0, Lwr2;->a:Ljava/lang/Runnable;
 
     .line 5
     .line 6
-    check-cast p0, Lxr2;
+    iput-object p2, p0, Lwr2;->b:Ljava/util/concurrent/Executor;
 
     .line 7
     .line 8
-    invoke-virtual {p1}, Lmq2;->a()Lnq2;
-
-    .line 9
-    .line 10
-    .line 11
-    move-result-object p1
-
-    .line 12
-    check-cast p1, Lat2;
-
-    .line 13
-    .line 14
-    invoke-static {p0, p1}, Lxr2;->qq(Lxr2;Lat2;)V
-
-    .line 15
-    .line 16
-    .line 17
-    return-void
-.end method
-
-.method public final e(I)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Lmq2;->b()V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lmq2;->d:Lnq2;
-
-    .line 5
-    .line 6
-    check-cast p0, Lxr2;
-
-    .line 7
-    .line 8
-    invoke-static {p0, p1}, Lxr2;->rr(Lxr2;I)V
-
-    .line 9
-    .line 10
-    .line 11
     return-void
 .end method

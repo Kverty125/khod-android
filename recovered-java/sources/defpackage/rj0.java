@@ -1,31 +1,26 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class rj0 {
-    public int a;
-    public ui0 b;
-    public boolean c = false;
-    public int d;
-    public int e;
-    public int f;
-    public int g;
-    public bu0 h;
-    public bu0 ii;
+public abstract class rj0 {
+    public static final qj0 a = qj0.a;
 
-    public rj0(int i, ui0 ui0Var) {
-        this.a = i;
-        this.b = ui0Var;
-        bu0 bu0Var = bu0.g;
-        this.h = bu0Var;
-        this.ii = bu0Var;
+    public static qj0 a(vi0 vi0Var) {
+        while (vi0Var != null) {
+            if (vi0Var.uu != null && vi0Var.mm) {
+                vi0Var.ii();
+            }
+            vi0Var = vi0Var.ww;
+        }
+        return a;
     }
 
-    public rj0(int i, ui0 ui0Var, int i2) {
-        this.a = i;
-        this.b = ui0Var;
-        bu0 bu0Var = bu0.g;
-        this.h = bu0Var;
-        this.ii = bu0Var;
+    public static final void b(vi0 vi0Var, String str) {
+        str.getClass();
+        nj0 nj0Var = new nj0(vi0Var, "Attempting to reuse fragment " + vi0Var + " with previous ID " + str);
+        if (ij0.a3(3)) {
+            nj0Var.c.getClass();
+        }
+        a(vi0Var).getClass();
     }
 }

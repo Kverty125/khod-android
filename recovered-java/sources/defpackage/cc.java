@@ -1,42 +1,41 @@
 package defpackage;
 
-import java.util.List;
+import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class cc {
-    public final String a;
-    public final List b;
-    public final boolean c;
+    public final long a;
+    public final long b;
+    public final Set c;
 
-    public cc(String str, List list, boolean z) {
-        this.a = str;
-        this.b = list;
-        this.c = z;
+    public cc(long j, long j2, Set set) {
+        this.a = j;
+        this.b = j2;
+        this.c = set;
     }
 
     public final boolean equals(Object obj) {
-        if (this == obj) {
+        if (obj == this) {
             return true;
         }
-        if (!(obj instanceof cc)) {
-            return false;
+        if (obj instanceof cc) {
+            cc ccVar = (cc) obj;
+            if (this.a == ccVar.a && this.b == ccVar.b && this.c.equals(ccVar.c)) {
+                return true;
+            }
         }
-        cc ccVar = (cc) obj;
-        return yq0.a(this.a, ccVar.a) && this.b.equals(ccVar.b) && this.c == ccVar.c;
+        return false;
     }
 
     public final int hashCode() {
-        String str = this.a;
-        return Boolean.hashCode(this.c) + uj0.g((str == null ? 0 : str.hashCode()) * 31, 31, this.b);
+        long j = this.a;
+        int i = (((int) ((j >>> 32) ^ j)) ^ 1000003) * 1000003;
+        long j2 = this.b;
+        return ((i ^ ((int) ((j2 >>> 32) ^ j2))) * 1000003) ^ this.c.hashCode();
     }
 
     public final String toString() {
-        StringBuilder sb = new StringBuilder("AuxiliarySearch(bestMove=");
-        sb.append(this.a);
-        sb.append(", lines=");
-        sb.append(this.b);
-        sb.append(", yielded=");
-        return fy1.qq(sb, this.c, ")");
+        return "ConfigValue{delta=" + this.a + ", maxAllowedDelay=" + this.b + ", flags=" + this.c + "}";
     }
 }

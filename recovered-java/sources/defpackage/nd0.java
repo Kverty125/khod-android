@@ -1,54 +1,35 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class nd0 {
-    public final String a;
-    public final md0 b;
-    public final float c;
-    public final Integer d;
-    public final String e;
-    public final ld0 f;
-    public final boolean g;
-    public final int h;
+    public static final nd0 c;
+    public static final nd0 d;
+    public static final nd0 e;
+    public static final nd0 f;
+    public static final /* synthetic */ nd0[] g;
 
-    public nd0(String str, md0 md0Var, float f, Integer num, String str2, ld0 ld0Var, boolean z, int i) {
-        str.getClass();
-        md0Var.getClass();
-        str2.getClass();
-        ld0Var.getClass();
-        this.a = str;
-        this.b = md0Var;
-        this.c = f;
-        this.d = num;
-        this.e = str2;
-        this.f = ld0Var;
-        this.g = z;
-        this.h = i;
+    static {
+        nd0 nd0Var = new nd0("UNKNOWN", 0);
+        c = nd0Var;
+        nd0 nd0Var2 = new nd0("SCORE", 1);
+        d = nd0Var2;
+        nd0 nd0Var3 = new nd0("WIN", 2);
+        e = nd0Var3;
+        nd0 nd0Var4 = new nd0("DRAW", 3);
+        f = nd0Var4;
+        nd0[] nd0VarArr = {nd0Var, nd0Var2, nd0Var3, nd0Var4};
+        g = nd0VarArr;
+        s40.qq(nd0VarArr);
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof nd0)) {
-            return false;
-        }
-        nd0 nd0Var = (nd0) obj;
-        return yq0.a(this.a, nd0Var.a) && this.b == nd0Var.b && Float.compare(this.c, nd0Var.c) == 0 && yq0.a(this.d, nd0Var.d) && yq0.a(this.e, nd0Var.e) && this.f == nd0Var.f && this.g == nd0Var.g && this.h == nd0Var.h;
+    public static nd0 valueOf(String str) {
+        return (nd0) Enum.valueOf(nd0.class, str);
     }
 
-    public final int hashCode() {
-        int iHashCode = (Float.hashCode(this.c) + ((this.b.hashCode() + (this.a.hashCode() * 31)) * 31)) * 31;
-        Integer num = this.d;
-        return Integer.hashCode(this.h) + fy1.e((this.f.hashCode() + uj0.f((iHashCode + (num == null ? 0 : num.hashCode())) * 31, 31, this.e)) * 31, 31, this.g);
-    }
-
-    public final String toString() {
-        return "EvalBarReading(key=" + this.a + ", state=" + this.b + ", lightShare=" + this.c + ", leader=" + this.d + ", text=" + this.e + ", scale=" + this.f + ", terminal=" + this.g + ", depth=" + this.h + ")";
-    }
-
-    public /* synthetic */ nd0(String str, md0 md0Var, float f, Integer num, String str2, ld0 ld0Var, boolean z, int i, int i2) {
-        this(str, md0Var, f, num, str2, ld0Var, (i & 64) != 0 ? false : z, 0);
+    public static nd0[] values() {
+        return (nd0[]) g.clone();
     }
 }

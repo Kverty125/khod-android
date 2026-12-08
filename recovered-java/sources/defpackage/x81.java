@@ -1,19 +1,17 @@
 package defpackage;
 
 import android.app.Notification;
+import android.app.Person;
+import android.os.Parcelable;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class x81 {
-    public static Notification.MessagingStyle a(Notification.MessagingStyle messagingStyle, Notification.MessagingStyle.Message message) {
-        return messagingStyle.addMessage(message);
+    public static Notification.Builder a(Notification.Builder builder, Person person) {
+        return builder.addPerson(person);
     }
 
-    public static Notification.MessagingStyle b(CharSequence charSequence) {
-        return new Notification.MessagingStyle(charSequence);
-    }
-
-    public static Notification.MessagingStyle c(Notification.MessagingStyle messagingStyle, CharSequence charSequence) {
-        return messagingStyle.setConversationTitle(charSequence);
+    public static Parcelable b(Person person) {
+        return person;
     }
 }

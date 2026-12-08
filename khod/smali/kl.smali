@@ -1,64 +1,75 @@
 .class public final synthetic Lkl;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Lel0;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Landroid/view/View$OnClickListener;
+.implements Lhk0;
 
 
-# instance fields
-.field public final synthetic c:Lnk;
-
-.field public final synthetic d:C
+# static fields
+.field public static final jj:Lkl;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lnk;C)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lkl;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lkl;->c:Lnk;
+    const-string v4, "currentTimeMillis()J"
 
+    .line 4
     .line 5
+    const/4 v5, 0x0
+
     .line 6
-    iput-char p2, p0, Lkl;->d:C
+    const/4 v1, 0x0
 
     .line 7
+    const-class v2, Ljava/lang/System;
+
     .line 8
+    .line 9
+    const-string v3, "currentTimeMillis"
+
+    .line 10
+    .line 11
+    invoke-direct/range {v0 .. v5}, Lel0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    .line 12
+    .line 13
+    .line 14
+    sput-object v0, Lkl;->jj:Lkl;
+
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 0
+.method public final a()Ljava/lang/Object;
+    .locals 2
 
     .line 1
-    iget-char p1, p0, Lkl;->d:C
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     .line 2
     .line 3
-    invoke-static {p1}, Ljava/lang/Character;->valueOf(C)Ljava/lang/Character;
-
     .line 4
+    move-result-wide v0
+
     .line 5
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
     .line 6
-    move-result-object p1
-
     .line 7
-    iget-object p0, p0, Lkl;->c:Lnk;
-
     .line 8
-    .line 9
-    invoke-virtual {p0, p1}, Lnk;->h(Ljava/lang/Object;)Ljava/lang/Object;
+    move-result-object p0
 
-    .line 10
-    .line 11
-    .line 12
-    return-void
+    .line 9
+    return-object p0
 .end method

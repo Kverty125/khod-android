@@ -1,52 +1,8 @@
 package defpackage;
 
-import android.content.res.ColorStateList;
-import android.graphics.PorterDuff;
-import android.view.MenuItem;
+import android.util.AndroidRuntimeException;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public interface z22 extends MenuItem {
-    z22 a(x21 x21Var);
-
-    x21 b();
-
-    @Override // android.view.MenuItem
-    int getAlphabeticModifiers();
-
-    @Override // android.view.MenuItem
-    CharSequence getContentDescription();
-
-    @Override // android.view.MenuItem
-    ColorStateList getIconTintList();
-
-    @Override // android.view.MenuItem
-    PorterDuff.Mode getIconTintMode();
-
-    @Override // android.view.MenuItem
-    int getNumericModifiers();
-
-    @Override // android.view.MenuItem
-    CharSequence getTooltipText();
-
-    @Override // android.view.MenuItem
-    MenuItem setAlphabeticShortcut(char c, int i);
-
-    @Override // android.view.MenuItem
-    z22 setContentDescription(CharSequence charSequence);
-
-    @Override // android.view.MenuItem
-    MenuItem setIconTintList(ColorStateList colorStateList);
-
-    @Override // android.view.MenuItem
-    MenuItem setIconTintMode(PorterDuff.Mode mode);
-
-    @Override // android.view.MenuItem
-    MenuItem setNumericShortcut(char c, int i);
-
-    @Override // android.view.MenuItem
-    MenuItem setShortcut(char c, char c2, int i, int i2);
-
-    @Override // android.view.MenuItem
-    z22 setTooltipText(CharSequence charSequence);
+public final class z22 extends AndroidRuntimeException {
 }

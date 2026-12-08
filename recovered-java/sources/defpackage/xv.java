@@ -1,22 +1,24 @@
 package defpackage;
 
-import java.util.List;
+import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class xv {
-    public final int a;
-    public final int b;
-    public final List c;
-    public final boolean d;
-    public final List e;
+    public final ArrayList a;
+    public final ArrayList b;
+    public final ArrayList c;
+    public final ArrayList d;
+    public final ArrayList e;
+    public final ArrayList f;
 
-    public xv(int i, int i2, List list, boolean z, List list2) {
-        this.a = i;
-        this.b = i2;
-        this.c = list;
-        this.d = z;
-        this.e = list2;
+    public xv(ArrayList arrayList, ArrayList arrayList2, ArrayList arrayList3, ArrayList arrayList4, ArrayList arrayList5, ArrayList arrayList6) {
+        this.a = arrayList;
+        this.b = arrayList2;
+        this.c = arrayList3;
+        this.d = arrayList4;
+        this.e = arrayList5;
+        this.f = arrayList6;
     }
 
     public final boolean equals(Object obj) {
@@ -27,21 +29,14 @@ public final class xv {
             return false;
         }
         xv xvVar = (xv) obj;
-        return this.a == xvVar.a && this.b == xvVar.b && this.c.equals(xvVar.c) && this.d == xvVar.d && this.e.equals(xvVar.e);
+        return this.a.equals(xvVar.a) && this.b.equals(xvVar.b) && this.c.equals(xvVar.c) && this.d.equals(xvVar.d) && this.e.equals(xvVar.e) && this.f.equals(xvVar.f);
     }
 
     public final int hashCode() {
-        return this.e.hashCode() + fy1.e(uj0.g(uj0.d(this.b, Integer.hashCode(this.a) * 31, 31), 31, this.c), 31, this.d);
+        return this.f.hashCode() + vj0.jj(this.e, vj0.jj(this.d, vj0.jj(this.c, vj0.jj(this.b, this.a.hashCode() * 31, 31), 31), 31), 31);
     }
 
     public final String toString() {
-        StringBuilder sbRr = uj0.rr("Shield(points=", this.a, ", maxPoints=", this.b, ", holes=");
-        sbRr.append(this.c);
-        sbRr.append(", kingHome=");
-        sbRr.append(this.d);
-        sbRr.append(", advanced=");
-        sbRr.append(this.e);
-        sbRr.append(")");
-        return sbRr.toString();
+        return "Pawns(isolated=" + this.a + ", doubled=" + this.b + ", passed=" + this.c + ", backward=" + this.d + ", levers=" + this.e + ", tension=" + this.f + ")";
     }
 }

@@ -1,21 +1,31 @@
-.class public final Ltq;
+.class public final synthetic Ltq;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Landroid/view/View$OnAttachStateChangeListener;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
 .field public final synthetic c:Lcom/chess/assistant/CaptureService;
 
-.field public final synthetic d:Lv4;
+.field public final synthetic d:I
 
-.field public final synthetic e:Ltc;
+.field public final synthetic e:I
+
+.field public final synthetic f:I
+
+.field public final synthetic g:I
+
+.field public final synthetic h:I
+
+.field public final synthetic ii:I
+
+.field public final synthetic jj:Landroid/graphics/Rect;
 
 
 # direct methods
-.method public constructor <init>(Lcom/chess/assistant/CaptureService;Lv4;Ltc;)V
+.method public synthetic constructor <init>(Lcom/chess/assistant/CaptureService;IIIIIILandroid/graphics/Rect;)V
     .locals 0
 
     .line 1
@@ -28,171 +38,155 @@
 
     .line 5
     .line 6
-    iput-object p2, p0, Ltq;->d:Lv4;
+    iput p2, p0, Ltq;->d:I
 
     .line 7
     .line 8
-    iput-object p3, p0, Ltq;->e:Ltc;
+    iput p3, p0, Ltq;->e:I
 
     .line 9
     .line 10
+    iput p4, p0, Ltq;->f:I
+
+    .line 11
+    .line 12
+    iput p5, p0, Ltq;->g:I
+
+    .line 13
+    .line 14
+    iput p6, p0, Ltq;->h:I
+
+    .line 15
+    .line 16
+    iput p7, p0, Ltq;->ii:I
+
+    .line 17
+    .line 18
+    iput-object p8, p0, Ltq;->jj:Landroid/graphics/Rect;
+
+    .line 19
+    .line 20
     return-void
 .end method
 
 
 # virtual methods
-.method public final onViewAttachedToWindow(Landroid/view/View;)V
-    .locals 5
+.method public final run()V
+    .locals 15
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-object v0, p0, Ltq;->c:Lcom/chess/assistant/CaptureService;
 
     .line 2
     .line 3
+    iget-object v1, v0, Lcom/chess/assistant/CaptureService;->u4:Lxg1;
+
     .line 4
-    iget-object p1, p0, Ltq;->c:Lcom/chess/assistant/CaptureService;
-
     .line 5
+    if-eqz v1, :cond_0
+
     .line 6
-    iget-object p1, p1, Lcom/chess/assistant/CaptureService;->u:Landroid/os/Handler;
-
     .line 7
+    iget v0, p0, Ltq;->d:I
+
     .line 8
-    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
-
     .line 9
-    .line 10
-    .line 11
-    move-result-wide v0
+    int-to-float v2, v0
 
+    .line 10
+    iget v0, p0, Ltq;->e:I
+
+    .line 11
     .line 12
-    iget-object v2, p0, Ltq;->e:Ltc;
+    int-to-float v3, v0
 
     .line 13
-    .line 14
-    iget-wide v3, v2, Ltc;->b:J
+    iget v0, p0, Ltq;->f:I
 
+    .line 14
     .line 15
+    int-to-float v4, v0
+
     .line 16
-    add-long/2addr v0, v3
+    iget v0, p0, Ltq;->g:I
 
     .line 17
-    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
     .line 18
+    int-to-float v5, v0
+
     .line 19
+    iget v0, p0, Ltq;->ii:I
+
     .line 20
+    .line 21
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 22
+    .line 23
+    .line 24
     move-result-object v0
 
-    .line 21
-    iput-object v0, v2, Ltc;->c:Ljava/lang/Object;
-
-    .line 22
-    .line 23
-    iget-wide v0, v2, Ltc;->b:J
-
-    .line 24
     .line 25
-    iget-object p0, p0, Ltq;->d:Lv4;
-
-    .line 26
-    .line 27
-    invoke-virtual {p1, p0, v0, v1}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
-
-    .line 28
-    .line 29
-    .line 30
-    return-void
-.end method
-
-.method public final onViewDetachedFromWindow(Landroid/view/View;)V
-    .locals 4
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p1, p0, Ltq;->c:Lcom/chess/assistant/CaptureService;
-
-    .line 5
-    .line 6
-    iget-object p1, p1, Lcom/chess/assistant/CaptureService;->u:Landroid/os/Handler;
-
-    .line 7
-    .line 8
-    iget-object v0, p0, Ltq;->d:Lv4;
-
-    .line 9
-    .line 10
-    invoke-virtual {p1, v0}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
-
-    .line 11
-    .line 12
-    .line 13
-    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-wide v0
-
-    .line 17
-    iget-object p0, p0, Ltq;->e:Ltc;
-
-    .line 18
-    .line 19
-    iget-object p1, p0, Ltc;->c:Ljava/lang/Object;
-
-    .line 20
-    .line 21
-    check-cast p1, Ljava/lang/Long;
-
-    .line 22
-    .line 23
-    if-eqz p1, :cond_1
-
-    .line 24
-    .line 25
-    invoke-virtual {p1}, Ljava/lang/Number;->longValue()J
+    invoke-static {v0}, Ls40;->b3(Ljava/lang/Object;)Ljava/util/List;
 
     .line 26
     .line 27
     .line 28
-    move-result-wide v2
+    move-result-object v10
 
     .line 29
-    sub-long/2addr v2, v0
+    iget-object v0, p0, Ltq;->jj:Landroid/graphics/Rect;
 
     .line 30
-    const-wide/16 v0, 0x0
-
     .line 31
-    .line 32
-    cmp-long p1, v2, v0
+    invoke-virtual {v0}, Landroid/graphics/Rect;->width()I
 
+    .line 32
     .line 33
     .line 34
-    if-gez p1, :cond_0
+    move-result v0
 
     .line 35
+    int-to-float v0, v0
+
     .line 36
-    move-wide v2, v0
+    const/high16 v6, 0x41000000    # 8.0f
 
     .line 37
-    :cond_0
-    iput-wide v2, p0, Ltc;->b:J
-
     .line 38
-    .line 39
-    :cond_1
-    const/4 p1, 0x0
+    div-float v12, v0, v6
 
+    .line 39
     .line 40
-    iput-object p1, p0, Ltc;->c:Ljava/lang/Object;
+    const/4 v13, 0x0
 
     .line 41
+    const/16 v14, 0x1a40
+
     .line 42
+    .line 43
+    const-string v6, ""
+
+    .line 44
+    .line 45
+    const/4 v7, 0x0
+
+    .line 46
+    const/4 v8, 0x0
+
+    .line 47
+    iget v9, p0, Ltq;->h:I
+
+    .line 48
+    .line 49
+    const/4 v11, 0x0
+
+    .line 50
+    invoke-static/range {v1 .. v14}, Lxg1;->a0(Lxg1;FFFFLjava/lang/String;Z[FILjava/util/List;Ljava/util/List;FZI)V
+
+    .line 51
+    .line 52
+    .line 53
+    :cond_0
     return-void
 .end method

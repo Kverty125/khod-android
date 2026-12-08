@@ -1,287 +1,132 @@
 .class public final Lr01;
-.super Lt01;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Ljava/util/Iterator;
-.implements Lcs0;
+.super Lky1;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final synthetic g:B
+.field public final synthetic a:Lcom/chess/assistant/MainActivity;
+
+.field public final synthetic b:Lly1;
 
 
 # direct methods
-.method public constructor <init>(Lu01;B)V
+.method public constructor <init>(Lcom/chess/assistant/MainActivity;Lly1;)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lr01;->g:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 4
+    iput-object p1, p0, Lr01;->a:Lcom/chess/assistant/MainActivity;
+
     .line 5
     .line 6
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p2, p0, Lr01;->b:Lly1;
 
     .line 7
     .line 8
-    .line 9
-    iput-object p1, p0, Lt01;->f:Ljava/lang/Object;
-
-    .line 10
-    .line 11
-    const/4 p2, -0x1
-
-    .line 12
-    iput p2, p0, Lt01;->d:I
-
-    .line 13
-    .line 14
-    iget p1, p1, Lu01;->jj:I
-
-    .line 15
-    .line 16
-    iput p1, p0, Lt01;->e:I
-
-    .line 17
-    .line 18
-    invoke-virtual {p0}, Lt01;->c()V
-
-    .line 19
-    .line 20
-    .line 21
     return-void
 .end method
 
 
 # virtual methods
-.method public final next()Ljava/lang/Object;
-    .locals 4
+.method public final a(Lvd;)V
+    .locals 1
 
     .line 1
-    iget-byte v0, p0, Lr01;->g:B
+    check-cast p1, Lly1;
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    iget-object p1, p0, Lr01;->a:Lcom/chess/assistant/MainActivity;
 
     .line 4
-    packed-switch v0, :pswitch_data_0
-
     .line 5
+    iget-object v0, p1, Lcom/chess/assistant/MainActivity;->go:Lly1;
+
     .line 6
     .line 7
-    invoke-virtual {p0}, Lt01;->b()V
+    iget-object p0, p0, Lr01;->b:Lly1;
 
     .line 8
     .line 9
-    .line 10
-    iget v0, p0, Lt01;->c:I
+    if-ne v0, p0, :cond_1
 
+    .line 10
     .line 11
+    const/4 p0, 0x0
+
     .line 12
-    iget-object v2, p0, Lt01;->f:Ljava/lang/Object;
+    iput p0, p1, Lcom/chess/assistant/MainActivity;->to:I
 
     .line 13
     .line 14
-    check-cast v2, Lu01;
+    invoke-virtual {p1}, Landroid/app/Activity;->isFinishing()Z
 
     .line 15
     .line 16
-    iget v3, v2, Lu01;->h:I
-
     .line 17
+    move-result p0
+
     .line 18
-    if-ge v0, v3, :cond_0
+    if-nez p0, :cond_1
 
     .line 19
     .line 20
-    add-int/lit8 v1, v0, 0x1
+    invoke-virtual {p1}, Landroid/app/Activity;->isDestroyed()Z
 
     .line 21
     .line 22
-    iput v1, p0, Lt01;->c:I
-
     .line 23
+    move-result p0
+
     .line 24
-    iput v0, p0, Lt01;->d:I
+    if-nez p0, :cond_1
 
     .line 25
     .line 26
-    iget-object v0, v2, Lu01;->d:[Ljava/lang/Object;
+    iget-object p0, p1, Lcom/chess/assistant/MainActivity;->a1:Ll0;
 
     .line 27
     .line 28
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    if-eqz p0, :cond_0
 
     .line 29
     .line 30
+    iget-object p0, p0, Ll0;->a:Landroidx/coordinatorlayout/widget/CoordinatorLayout;
+
     .line 31
-    iget v1, p0, Lt01;->d:I
-
     .line 32
+    sget-object p1, Lff2;->a:Ljava/util/WeakHashMap;
+
     .line 33
-    aget-object v1, v0, v1
-
     .line 34
-    .line 35
-    invoke-virtual {p0}, Lt01;->c()V
+    invoke-static {p0}, Lve2;->c(Landroid/view/View;)V
 
+    .line 35
     .line 36
     .line 37
+    return-void
+
     .line 38
-    goto :goto_0
+    :cond_0
+    const-string p0, "binding"
 
     .line 39
-    :cond_0
-    invoke-static {}, Lm40;->kk()V
-
     .line 40
+    invoke-static {p0}, Lzq0;->d2(Ljava/lang/String;)V
+
     .line 41
     .line 42
-    :goto_0
-    return-object v1
-
     .line 43
-    :pswitch_0
-    invoke-virtual {p0}, Lt01;->b()V
+    const/4 p0, 0x0
 
     .line 44
+    throw p0
+
     .line 45
-    .line 46
-    iget v0, p0, Lt01;->c:I
-
-    .line 47
-    .line 48
-    iget-object v2, p0, Lt01;->f:Ljava/lang/Object;
-
-    .line 49
-    .line 50
-    check-cast v2, Lu01;
-
-    .line 51
-    .line 52
-    iget v3, v2, Lu01;->h:I
-
-    .line 53
-    .line 54
-    if-ge v0, v3, :cond_1
-
-    .line 55
-    .line 56
-    add-int/lit8 v1, v0, 0x1
-
-    .line 57
-    .line 58
-    iput v1, p0, Lt01;->c:I
-
-    .line 59
-    .line 60
-    iput v0, p0, Lt01;->d:I
-
-    .line 61
-    .line 62
-    iget-object v1, v2, Lu01;->c:[Ljava/lang/Object;
-
-    .line 63
-    .line 64
-    aget-object v1, v1, v0
-
-    .line 65
-    .line 66
-    invoke-virtual {p0}, Lt01;->c()V
-
-    .line 67
-    .line 68
-    .line 69
-    goto :goto_1
-
-    .line 70
     :cond_1
-    invoke-static {}, Lm40;->kk()V
-
-    .line 71
-    .line 72
-    .line 73
-    :goto_1
-    return-object v1
-
-    .line 74
-    :pswitch_1
-    invoke-virtual {p0}, Lt01;->b()V
-
-    .line 75
-    .line 76
-    .line 77
-    iget v0, p0, Lt01;->c:I
-
-    .line 78
-    .line 79
-    iget-object v2, p0, Lt01;->f:Ljava/lang/Object;
-
-    .line 80
-    .line 81
-    check-cast v2, Lu01;
-
-    .line 82
-    .line 83
-    iget v3, v2, Lu01;->h:I
-
-    .line 84
-    .line 85
-    if-ge v0, v3, :cond_2
-
-    .line 86
-    .line 87
-    add-int/lit8 v1, v0, 0x1
-
-    .line 88
-    .line 89
-    iput v1, p0, Lt01;->c:I
-
-    .line 90
-    .line 91
-    iput v0, p0, Lt01;->d:I
-
-    .line 92
-    .line 93
-    new-instance v1, Ls01;
-
-    .line 94
-    .line 95
-    invoke-direct {v1, v2, v0}, Ls01;-><init>(Lu01;I)V
-
-    .line 96
-    .line 97
-    .line 98
-    invoke-virtual {p0}, Lt01;->c()V
-
-    .line 99
-    .line 100
-    .line 101
-    goto :goto_2
-
-    .line 102
-    :cond_2
-    invoke-static {}, Lm40;->kk()V
-
-    .line 103
-    .line 104
-    .line 105
-    :goto_2
-    return-object v1
-
-    .line 106
-    nop
-
-    .line 107
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    return-void
 .end method

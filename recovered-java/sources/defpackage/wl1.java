@@ -1,86 +1,73 @@
 package defpackage;
 
-import android.app.Activity;
-import android.app.Fragment;
-import android.os.Build;
-import android.os.Bundle;
-import android.os.Handler;
+import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class wl1 extends db0 {
-    final /* synthetic */ xl1 this$0;
+public final class wl1 {
+    public final int a;
+    public final int b;
+    public final ArrayList c;
+    public final Integer d;
+    public final Integer e;
 
-    /* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
-    public static final class a extends db0 {
-        final /* synthetic */ xl1 this$0;
-
-        public a(xl1 xl1Var) {
-            this.this$0 = xl1Var;
-        }
-
-        @Override // android.app.Application.ActivityLifecycleCallbacks
-        public void onActivityPostResumed(Activity activity) {
-            activity.getClass();
-            this.this$0.b();
-        }
-
-        @Override // android.app.Application.ActivityLifecycleCallbacks
-        public void onActivityPostStarted(Activity activity) {
-            activity.getClass();
-            xl1 xl1Var = this.this$0;
-            int i = xl1Var.c + 1;
-            xl1Var.c = i;
-            if (i == 1 && xl1Var.f) {
-                xl1Var.h.d(au0.ON_START);
-                xl1Var.f = false;
-            }
-        }
+    public wl1(int i, int i2, ArrayList arrayList, Integer num, Integer num2, int i3) {
+        num = (i3 & 8) != 0 ? null : num;
+        num2 = (i3 & 16) != 0 ? null : num2;
+        this.a = i;
+        this.b = i2;
+        this.c = arrayList;
+        this.d = num;
+        this.e = num2;
     }
 
-    public wl1(xl1 xl1Var) {
-        this.this$0 = xl1Var;
-    }
-
-    @Override // defpackage.db0, android.app.Application.ActivityLifecycleCallbacks
-    public void onActivityCreated(Activity activity, Bundle bundle) {
-        activity.getClass();
-        if (Build.VERSION.SDK_INT < 29) {
-            int i = yq1.d;
-            Fragment fragmentFindFragmentByTag = activity.getFragmentManager().findFragmentByTag("androidx.lifecycle.LifecycleDispatcher.report_fragment_tag");
-            fragmentFindFragmentByTag.getClass();
-            ((yq1) fragmentFindFragmentByTag).c = this.this$0.jj;
+    public final int a() {
+        Integer num = this.e;
+        if (num != null) {
+            int iIntValue = num.intValue();
+            int iAbs = Math.abs(iIntValue) * 10;
+            return iIntValue > 0 ? 10000 - iAbs : -(10000 - iAbs);
         }
-    }
-
-    @Override // defpackage.db0, android.app.Application.ActivityLifecycleCallbacks
-    public void onActivityPaused(Activity activity) {
-        activity.getClass();
-        xl1 xl1Var = this.this$0;
-        int i = xl1Var.d - 1;
-        xl1Var.d = i;
-        if (i == 0) {
-            Handler handler = xl1Var.g;
-            handler.getClass();
-            handler.postDelayed(xl1Var.ii, 700L);
+        Integer num2 = this.d;
+        if (num2 != null) {
+            return num2.intValue();
         }
+        return 0;
     }
 
-    @Override // android.app.Application.ActivityLifecycleCallbacks
-    public void onActivityPreCreated(Activity activity, Bundle bundle) {
-        activity.getClass();
-        vl1.a(activity, new a(this.this$0));
+    public final boolean b(int i) {
+        int iIntValue;
+        Integer num = this.e;
+        return num != null && 1 <= (iIntValue = num.intValue()) && iIntValue <= i;
     }
 
-    @Override // defpackage.db0, android.app.Application.ActivityLifecycleCallbacks
-    public void onActivityStopped(Activity activity) {
-        activity.getClass();
-        xl1 xl1Var = this.this$0;
-        int i = xl1Var.c - 1;
-        xl1Var.c = i;
-        if (i == 0 && xl1Var.e) {
-            xl1Var.h.d(au0.ON_STOP);
-            xl1Var.f = true;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (!(obj instanceof wl1)) {
+            return false;
+        }
+        wl1 wl1Var = (wl1) obj;
+        return this.a == wl1Var.a && this.b == wl1Var.b && this.c.equals(wl1Var.c) && zq0.a(this.d, wl1Var.d) && zq0.a(this.e, wl1Var.e);
+    }
+
+    public final int hashCode() {
+        int iJj = vj0.jj(this.c, vj0.d(this.b, Integer.hashCode(this.a) * 31, 31), 31);
+        Integer num = this.d;
+        int iHashCode = (iJj + (num == null ? 0 : num.hashCode())) * 31;
+        Integer num2 = this.e;
+        return iHashCode + (num2 != null ? num2.hashCode() : 0);
+    }
+
+    public final String toString() {
+        StringBuilder sbRr = vj0.rr("ProbeLine(multipv=", this.a, ", depth=", this.b, ", pv=");
+        sbRr.append(this.c);
+        sbRr.append(", cp=");
+        sbRr.append(this.d);
+        sbRr.append(", mate=");
+        sbRr.append(this.e);
+        sbRr.append(")");
+        return sbRr.toString();
     }
 }

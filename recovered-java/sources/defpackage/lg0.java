@@ -1,39 +1,27 @@
 package defpackage;
 
-import java.util.Collections;
-import java.util.Map;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class lg0 {
-    public final String a;
-    public final Map b;
+public abstract /* synthetic */ class lg0 {
+    public static final /* synthetic */ int[] a;
 
-    public lg0(String str, Map map) {
-        this.a = str;
-        this.b = map;
-    }
-
-    public static lg0 a(String str) {
-        return new lg0(str, Collections.EMPTY_MAP);
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    static {
+        int[] iArr = new int[ad.values().length];
+        try {
+            ad adVar = ad.c;
+            iArr[0] = 1;
+        } catch (NoSuchFieldError unused) {
         }
-        if (!(obj instanceof lg0)) {
-            return false;
+        try {
+            ad adVar2 = ad.c;
+            iArr[1] = 2;
+        } catch (NoSuchFieldError unused2) {
         }
-        lg0 lg0Var = (lg0) obj;
-        return this.a.equals(lg0Var.a) && this.b.equals(lg0Var.b);
-    }
-
-    public final int hashCode() {
-        return this.b.hashCode() + (this.a.hashCode() * 31);
-    }
-
-    public final String toString() {
-        return "FieldDescriptor{name=" + this.a + ", properties=" + this.b.values() + "}";
+        try {
+            ad adVar3 = ad.c;
+            iArr[2] = 3;
+        } catch (NoSuchFieldError unused3) {
+        }
+        a = iArr;
     }
 }

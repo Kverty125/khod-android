@@ -1,14 +1,21 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class pa2 {
-    public final int a;
+    public final String a;
     public final int b;
+    public final int c;
+    public final int d;
+    public final int e;
 
-    public pa2(int i, int i2) {
-        this.a = i;
-        this.b = i2;
+    public pa2(String str, int i, int i2, int i3, int i4) {
+        str.getClass();
+        this.a = str;
+        this.b = i;
+        this.c = i2;
+        this.d = i3;
+        this.e = i4;
     }
 
     public final boolean equals(Object obj) {
@@ -19,14 +26,20 @@ public final class pa2 {
             return false;
         }
         pa2 pa2Var = (pa2) obj;
-        return this.a == pa2Var.a && this.b == pa2Var.b;
+        return zq0.a(this.a, pa2Var.a) && this.b == pa2Var.b && this.c == pa2Var.c && this.d == pa2Var.d && this.e == pa2Var.e;
     }
 
     public final int hashCode() {
-        return Integer.hashCode(this.b) + (Integer.hashCode(this.a) * 31);
+        return Integer.hashCode(this.e) + vj0.d(this.d, vj0.d(this.c, vj0.d(this.b, this.a.hashCode() * 31, 31), 31), 31);
     }
 
     public final String toString() {
-        return uj0.oo("Time(hours=", this.a, ", minutes=", this.b, ")");
+        StringBuilder sb = new StringBuilder("ThemeProgress(theme=");
+        sb.append(this.a);
+        sb.append(", items=");
+        sb.append(this.b);
+        sb.append(", attempts=");
+        ty1.uu(sb, this.c, ", correct=", this.d, ", mastered=");
+        return vj0.pp(sb, this.e, ")");
     }
 }

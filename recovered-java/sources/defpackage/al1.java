@@ -1,39 +1,32 @@
 package defpackage;
 
-import java.util.Iterator;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class al1 {
-    public final String a;
-    public final String b;
-    public final wg c;
-    public final boolean d;
-    public final py1 e;
-    public final boolean f;
+    public static final al1 c;
+    public static final al1 d;
+    public static final al1 e;
+    public static final /* synthetic */ al1[] f;
 
-    public al1(String str, String str2, wg wgVar, boolean z, py1 py1Var) {
-        str.getClass();
-        py1Var.getClass();
-        this.a = str;
-        this.b = str2;
-        this.c = wgVar;
-        this.d = z;
-        this.e = py1Var;
-        this.f = v41.ss(wgVar).isEmpty();
+    static {
+        al1 al1Var = new al1("LOW", 0);
+        c = al1Var;
+        al1 al1Var2 = new al1("MID", 1);
+        d = al1Var2;
+        al1 al1Var3 = new al1("HIGH", 2);
+        e = al1Var3;
+        al1[] al1VarArr = {al1Var, al1Var2, al1Var3};
+        f = al1VarArr;
+        s40.qq(al1VarArr);
     }
 
-    public final l41 a(py1 py1Var, py1 py1Var2) {
-        Object next;
-        Iterator it = v41.ss(this.c).iterator();
-        while (it.hasNext()) {
-            next = it.next();
-            l41 l41Var = (l41) next;
-            if (l41Var.a == py1Var && l41Var.b == py1Var2 && l41Var.c == qh1.rr) {
-                return (l41) next;
-            }
-        }
-        next = null;
-        return (l41) next;
+    public static al1 valueOf(String str) {
+        return (al1) Enum.valueOf(al1.class, str);
+    }
+
+    public static al1[] values() {
+        return (al1[]) f.clone();
     }
 }

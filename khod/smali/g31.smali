@@ -1,491 +1,288 @@
-.class public final Lg31;
-.super Ln90;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public abstract Lg31;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Ljx1;
+.implements Lo31;
+.implements Landroid/widget/AdapterView$OnItemClickListener;
 
 
 # instance fields
-.field public final oo:B
-
-.field public final pp:B
-
-.field public qq:Lv21;
-
-.field public rr:Lw21;
+.field public c:Landroid/graphics/Rect;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Z)V
-    .locals 2
+.method public static mm(Landroid/widget/ListAdapter;Landroid/content/Context;I)I
+    .locals 9
 
     .line 1
-    invoke-direct {p0, p1, p2}, Ln90;-><init>(Landroid/content/Context;Z)V
+    invoke-interface {p0}, Landroid/widget/Adapter;->getCount()I
 
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    move-result v0
 
     .line 5
+    const/4 v1, 0x0
+
     .line 6
+    const/4 v2, 0x0
+
     .line 7
-    move-result-object p1
+    move-object v6, v1
 
     .line 8
-    invoke-virtual {p1}, Landroid/content/res/Resources;->getConfiguration()Landroid/content/res/Configuration;
+    move-object v7, v6
 
     .line 9
+    move v3, v2
+
     .line 10
+    move v4, v3
+
     .line 11
-    move-result-object p1
+    move v5, v4
 
     .line 12
-    const/4 p2, 0x1
+    :goto_0
+    if-ge v3, v0, :cond_4
 
     .line 13
-    invoke-virtual {p1}, Landroid/content/res/Configuration;->getLayoutDirection()I
-
     .line 14
+    invoke-interface {p0, v3}, Landroid/widget/Adapter;->getItemViewType(I)I
+
     .line 15
     .line 16
-    move-result p1
-
     .line 17
-    const/16 v0, 0x16
+    move-result v8
 
     .line 18
-    .line 19
-    const/16 v1, 0x15
+    if-eq v8, v5, :cond_0
 
+    .line 19
     .line 20
+    move-object v7, v1
+
     .line 21
-    if-ne p2, p1, :cond_0
+    move v5, v8
 
     .line 22
-    .line 23
-    iput-byte v1, p0, Lg31;->oo:B
-
-    .line 24
-    .line 25
-    iput-byte v0, p0, Lg31;->pp:B
-
-    .line 26
-    .line 27
-    return-void
-
-    .line 28
     :cond_0
-    iput-byte v0, p0, Lg31;->oo:B
+    if-nez v6, :cond_1
 
+    .line 23
+    .line 24
+    new-instance v6, Landroid/widget/FrameLayout;
+
+    .line 25
+    .line 26
+    invoke-direct {v6, p1}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
+
+    .line 27
+    .line 28
     .line 29
-    .line 30
-    iput-byte v1, p0, Lg31;->pp:B
+    :cond_1
+    invoke-interface {p0, v3, v7, v6}, Landroid/widget/Adapter;->getView(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;
 
+    .line 30
     .line 31
     .line 32
-    return-void
+    move-result-object v7
+
+    .line 33
+    invoke-virtual {v7, v2, v2}, Landroid/view/View;->measure(II)V
+
+    .line 34
+    .line 35
+    .line 36
+    invoke-virtual {v7}, Landroid/view/View;->getMeasuredWidth()I
+
+    .line 37
+    .line 38
+    .line 39
+    move-result v8
+
+    .line 40
+    if-lt v8, p2, :cond_2
+
+    .line 41
+    .line 42
+    return p2
+
+    .line 43
+    :cond_2
+    if-le v8, v4, :cond_3
+
+    .line 44
+    .line 45
+    move v4, v8
+
+    .line 46
+    :cond_3
+    add-int/lit8 v3, v3, 0x1
+
+    .line 47
+    .line 48
+    goto :goto_0
+
+    .line 49
+    :cond_4
+    return v4
 .end method
 
 
 # virtual methods
-.method public final onHoverEvent(Landroid/view/MotionEvent;)Z
-    .locals 4
+.method public final c(Lb31;)Z
+    .locals 0
 
     .line 1
-    iget-object v0, p0, Lg31;->qq:Lv21;
+    const/4 p0, 0x0
 
     .line 2
-    .line 3
-    if-eqz v0, :cond_3
-
-    .line 4
-    .line 5
-    invoke-virtual {p0}, Landroid/widget/ListView;->getAdapter()Landroid/widget/ListAdapter;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object v0
-
-    .line 9
-    instance-of v1, v0, Landroid/widget/HeaderViewListAdapter;
-
-    .line 10
-    .line 11
-    if-eqz v1, :cond_0
-
-    .line 12
-    .line 13
-    check-cast v0, Landroid/widget/HeaderViewListAdapter;
-
-    .line 14
-    .line 15
-    invoke-virtual {v0}, Landroid/widget/HeaderViewListAdapter;->getHeadersCount()I
-
-    .line 16
-    .line 17
-    .line 18
-    move-result v1
-
-    .line 19
-    invoke-virtual {v0}, Landroid/widget/HeaderViewListAdapter;->getWrappedAdapter()Landroid/widget/ListAdapter;
-
-    .line 20
-    .line 21
-    .line 22
-    move-result-object v0
-
-    .line 23
-    check-cast v0, Lq21;
-
-    .line 24
-    .line 25
-    goto :goto_0
-
-    .line 26
-    :cond_0
-    check-cast v0, Lq21;
-
-    .line 27
-    .line 28
-    const/4 v1, 0x0
-
-    .line 29
-    :goto_0
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getAction()I
-
-    .line 30
-    .line 31
-    .line 32
-    move-result v2
-
-    .line 33
-    const/16 v3, 0xa
-
-    .line 34
-    .line 35
-    if-eq v2, v3, :cond_1
-
-    .line 36
-    .line 37
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getX()F
-
-    .line 38
-    .line 39
-    .line 40
-    move-result v2
-
-    .line 41
-    float-to-int v2, v2
-
-    .line 42
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getY()F
-
-    .line 43
-    .line 44
-    .line 45
-    move-result v3
-
-    .line 46
-    float-to-int v3, v3
-
-    .line 47
-    invoke-virtual {p0, v2, v3}, Landroid/widget/AbsListView;->pointToPosition(II)I
-
-    .line 48
-    .line 49
-    .line 50
-    move-result v2
-
-    .line 51
-    const/4 v3, -0x1
-
-    .line 52
-    if-eq v2, v3, :cond_1
-
-    .line 53
-    .line 54
-    sub-int/2addr v2, v1
-
-    .line 55
-    if-ltz v2, :cond_1
-
-    .line 56
-    .line 57
-    invoke-virtual {v0}, Lq21;->getCount()I
-
-    .line 58
-    .line 59
-    .line 60
-    move-result v1
-
-    .line 61
-    if-ge v2, v1, :cond_1
-
-    .line 62
-    .line 63
-    invoke-virtual {v0, v2}, Lq21;->b(I)Lw21;
-
-    .line 64
-    .line 65
-    .line 66
-    move-result-object v1
-
-    .line 67
-    goto :goto_1
-
-    .line 68
-    :cond_1
-    const/4 v1, 0x0
-
-    .line 69
-    :goto_1
-    iget-object v2, p0, Lg31;->rr:Lw21;
-
-    .line 70
-    .line 71
-    if-eq v2, v1, :cond_3
-
-    .line 72
-    .line 73
-    iget-object v0, v0, Lq21;->a:Lt21;
-
-    .line 74
-    .line 75
-    if-eqz v2, :cond_2
-
-    .line 76
-    .line 77
-    iget-object v3, p0, Lg31;->qq:Lv21;
-
-    .line 78
-    .line 79
-    invoke-interface {v3, v0, v2}, Lv21;->ii(Lt21;Lw21;)V
-
-    .line 80
-    .line 81
-    .line 82
-    :cond_2
-    iput-object v1, p0, Lg31;->rr:Lw21;
-
-    .line 83
-    .line 84
-    if-eqz v1, :cond_3
-
-    .line 85
-    .line 86
-    iget-object v2, p0, Lg31;->qq:Lv21;
-
-    .line 87
-    .line 88
-    invoke-interface {v2, v0, v1}, Lv21;->jj(Lt21;Lw21;)V
-
-    .line 89
-    .line 90
-    .line 91
-    :cond_3
-    invoke-super {p0, p1}, Ln90;->onHoverEvent(Landroid/view/MotionEvent;)Z
-
-    .line 92
-    .line 93
-    .line 94
-    move-result p0
-
-    .line 95
     return p0
 .end method
 
-.method public final onKeyDown(ILandroid/view/KeyEvent;)Z
-    .locals 5
+.method public final f(Lb31;)Z
+    .locals 0
 
     .line 1
-    invoke-virtual {p0}, Landroid/widget/AdapterView;->getSelectedView()Landroid/view/View;
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final ii(Landroid/content/Context;Ly21;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public ll(Ly21;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public abstract nn(Landroid/view/View;)V
+.end method
+
+.method public final onItemClick(Landroid/widget/AdapterView;Landroid/view/View;IJ)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1}, Landroid/widget/AdapterView;->getAdapter()Landroid/widget/Adapter;
 
     .line 2
     .line 3
     .line 4
-    move-result-object v0
-
-    .line 5
-    check-cast v0, Landroidx/appcompat/view/menu/ListMenuItemView;
-
-    .line 6
-    .line 7
-    if-eqz v0, :cond_3
-
-    .line 8
-    .line 9
-    iget-byte v1, p0, Lg31;->oo:B
-
-    .line 10
-    .line 11
-    const/4 v2, 0x1
-
-    .line 12
-    if-ne p1, v1, :cond_1
-
-    .line 13
-    .line 14
-    invoke-virtual {v0}, Landroid/view/View;->isEnabled()Z
-
-    .line 15
-    .line 16
-    .line 17
-    move-result p1
-
-    .line 18
-    if-eqz p1, :cond_0
-
-    .line 19
-    .line 20
-    invoke-virtual {v0}, Landroidx/appcompat/view/menu/ListMenuItemView;->getItemData()Lw21;
-
-    .line 21
-    .line 22
-    .line 23
     move-result-object p1
 
+    .line 5
+    check-cast p1, Landroid/widget/ListAdapter;
+
+    .line 6
+    .line 7
+    instance-of p2, p1, Landroid/widget/HeaderViewListAdapter;
+
+    .line 8
+    .line 9
+    if-eqz p2, :cond_0
+
+    .line 10
+    .line 11
+    move-object p2, p1
+
+    .line 12
+    check-cast p2, Landroid/widget/HeaderViewListAdapter;
+
+    .line 13
+    .line 14
+    invoke-virtual {p2}, Landroid/widget/HeaderViewListAdapter;->getWrappedAdapter()Landroid/widget/ListAdapter;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object p2
+
+    .line 18
+    check-cast p2, Lv21;
+
+    .line 19
+    .line 20
+    goto :goto_0
+
+    .line 21
+    :cond_0
+    move-object p2, p1
+
+    .line 22
+    check-cast p2, Lv21;
+
+    .line 23
     .line 24
-    invoke-virtual {p1}, Lw21;->hasSubMenu()Z
+    :goto_0
+    iget-object p2, p2, Lv21;->a:Ly21;
 
     .line 25
     .line 26
+    invoke-interface {p1, p3}, Landroid/widget/Adapter;->getItem(I)Ljava/lang/Object;
+
     .line 27
-    move-result p1
-
     .line 28
-    if-eqz p1, :cond_0
-
     .line 29
+    move-result-object p1
+
     .line 30
-    invoke-virtual {p0}, Landroid/widget/AdapterView;->getSelectedItemPosition()I
+    check-cast p1, Landroid/view/MenuItem;
 
     .line 31
     .line 32
-    .line 33
-    move-result p1
+    instance-of p3, p0, Lgr;
 
+    .line 33
     .line 34
-    invoke-virtual {p0}, Landroid/widget/AdapterView;->getSelectedItemId()J
+    if-nez p3, :cond_1
 
     .line 35
     .line 36
+    const/4 p3, 0x0
+
     .line 37
-    move-result-wide v3
+    goto :goto_1
 
     .line 38
-    invoke-virtual {p0, v0, p1, v3, v4}, Landroid/widget/AdapterView;->performItemClick(Landroid/view/View;IJ)Z
+    :cond_1
+    const/4 p3, 0x4
 
     .line 39
+    :goto_1
+    invoke-virtual {p2, p1, p0, p3}, Ly21;->qq(Landroid/view/MenuItem;Lo31;I)Z
+
     .line 40
     .line 41
-    :cond_0
-    return v2
-
     .line 42
-    :cond_1
-    iget-byte v0, p0, Lg31;->pp:B
-
-    .line 43
-    .line 44
-    if-ne p1, v0, :cond_3
-
-    .line 45
-    .line 46
-    const/4 p1, -0x1
-
-    .line 47
-    invoke-virtual {p0, p1}, Landroid/widget/AdapterView;->setSelection(I)V
-
-    .line 48
-    .line 49
-    .line 50
-    invoke-virtual {p0}, Landroid/widget/ListView;->getAdapter()Landroid/widget/ListAdapter;
-
-    .line 51
-    .line 52
-    .line 53
-    move-result-object p0
-
-    .line 54
-    instance-of p1, p0, Landroid/widget/HeaderViewListAdapter;
-
-    .line 55
-    .line 56
-    if-eqz p1, :cond_2
-
-    .line 57
-    .line 58
-    check-cast p0, Landroid/widget/HeaderViewListAdapter;
-
-    .line 59
-    .line 60
-    invoke-virtual {p0}, Landroid/widget/HeaderViewListAdapter;->getWrappedAdapter()Landroid/widget/ListAdapter;
-
-    .line 61
-    .line 62
-    .line 63
-    move-result-object p0
-
-    .line 64
-    check-cast p0, Lq21;
-
-    .line 65
-    .line 66
-    goto :goto_0
-
-    .line 67
-    :cond_2
-    check-cast p0, Lq21;
-
-    .line 68
-    .line 69
-    :goto_0
-    iget-object p0, p0, Lq21;->a:Lt21;
-
-    .line 70
-    .line 71
-    const/4 p1, 0x0
-
-    .line 72
-    invoke-virtual {p0, p1}, Lt21;->c(Z)V
-
-    .line 73
-    .line 74
-    .line 75
-    return v2
-
-    .line 76
-    :cond_3
-    invoke-super {p0, p1, p2}, Landroid/view/View;->onKeyDown(ILandroid/view/KeyEvent;)Z
-
-    .line 77
-    .line 78
-    .line 79
-    move-result p0
-
-    .line 80
-    return p0
-.end method
-
-.method public setHoverListener(Lv21;)V
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Lg31;->qq:Lv21;
-
-    .line 2
-    .line 3
     return-void
 .end method
 
-.method public bridge synthetic setSelector(Landroid/graphics/drawable/Drawable;)V
-    .locals 0
+.method public abstract oo(Z)V
+.end method
 
-    .line 1
-    invoke-super {p0, p1}, Ln90;->setSelector(Landroid/graphics/drawable/Drawable;)V
+.method public abstract pp(I)V
+.end method
 
-    .line 2
-    .line 3
-    .line 4
-    return-void
+.method public abstract qq(I)V
+.end method
+
+.method public abstract rr(Landroid/widget/PopupWindow$OnDismissListener;)V
+.end method
+
+.method public abstract ss(Z)V
+.end method
+
+.method public abstract tt(I)V
 .end method

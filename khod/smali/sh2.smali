@@ -1,18 +1,14 @@
-.class public abstract Lsh2;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final Lsh2;
+.super Lyr;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final a:Ljava/util/UUID;
-
-.field public final b:Luh2;
-
-.field public final c:Ljava/util/LinkedHashSet;
+.field public final ss:Landroid/view/Window;
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/UUID;Luh2;Ljava/util/LinkedHashSet;)V
+.method public constructor <init>(Landroid/view/Window;)V
     .locals 0
 
     .line 1
@@ -21,17 +17,230 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lsh2;->a:Ljava/util/UUID;
+    iput-object p1, p0, Lsh2;->ss:Landroid/view/Window;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lsh2;->b:Luh2;
+    return-void
+.end method
 
+
+# virtual methods
+.method public final c2(Z)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lsh2;->ss:Landroid/view/Window;
+
+    .line 2
+    .line 3
+    if-eqz p1, :cond_0
+
+    .line 4
+    .line 5
+    const/high16 p1, 0x8000000
+
+    .line 6
     .line 7
-    .line 8
-    iput-object p3, p0, Lsh2;->c:Ljava/util/LinkedHashSet;
+    invoke-virtual {p0, p1}, Landroid/view/Window;->clearFlags(I)V
 
+    .line 8
     .line 9
     .line 10
+    const/high16 p1, -0x80000000
+
+    .line 11
+    .line 12
+    invoke-virtual {p0, p1}, Landroid/view/Window;->addFlags(I)V
+
+    .line 13
+    .line 14
+    .line 15
+    invoke-virtual {p0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object p0
+
+    .line 19
+    invoke-virtual {p0}, Landroid/view/View;->getSystemUiVisibility()I
+
+    .line 20
+    .line 21
+    .line 22
+    move-result p1
+
+    .line 23
+    or-int/lit8 p1, p1, 0x10
+
+    .line 24
+    .line 25
+    invoke-virtual {p0, p1}, Landroid/view/View;->setSystemUiVisibility(I)V
+
+    .line 26
+    .line 27
+    .line 28
     return-void
+
+    .line 29
+    :cond_0
+    invoke-virtual {p0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object p0
+
+    .line 33
+    invoke-virtual {p0}, Landroid/view/View;->getSystemUiVisibility()I
+
+    .line 34
+    .line 35
+    .line 36
+    move-result p1
+
+    .line 37
+    and-int/lit8 p1, p1, -0x11
+
+    .line 38
+    .line 39
+    invoke-virtual {p0, p1}, Landroid/view/View;->setSystemUiVisibility(I)V
+
+    .line 40
+    .line 41
+    .line 42
+    return-void
+.end method
+
+.method public final c3(Z)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lsh2;->ss:Landroid/view/Window;
+
+    .line 2
+    .line 3
+    if-eqz p1, :cond_0
+
+    .line 4
+    .line 5
+    const/high16 p1, 0x4000000
+
+    .line 6
+    .line 7
+    invoke-virtual {p0, p1}, Landroid/view/Window;->clearFlags(I)V
+
+    .line 8
+    .line 9
+    .line 10
+    const/high16 p1, -0x80000000
+
+    .line 11
+    .line 12
+    invoke-virtual {p0, p1}, Landroid/view/Window;->addFlags(I)V
+
+    .line 13
+    .line 14
+    .line 15
+    invoke-virtual {p0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object p0
+
+    .line 19
+    invoke-virtual {p0}, Landroid/view/View;->getSystemUiVisibility()I
+
+    .line 20
+    .line 21
+    .line 22
+    move-result p1
+
+    .line 23
+    or-int/lit16 p1, p1, 0x2000
+
+    .line 24
+    .line 25
+    invoke-virtual {p0, p1}, Landroid/view/View;->setSystemUiVisibility(I)V
+
+    .line 26
+    .line 27
+    .line 28
+    return-void
+
+    .line 29
+    :cond_0
+    invoke-virtual {p0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object p0
+
+    .line 33
+    invoke-virtual {p0}, Landroid/view/View;->getSystemUiVisibility()I
+
+    .line 34
+    .line 35
+    .line 36
+    move-result p1
+
+    .line 37
+    and-int/lit16 p1, p1, -0x2001
+
+    .line 38
+    .line 39
+    invoke-virtual {p0, p1}, Landroid/view/View;->setSystemUiVisibility(I)V
+
+    .line 40
+    .line 41
+    .line 42
+    return-void
+.end method
+
+.method public final pp()Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lsh2;->ss:Landroid/view/Window;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    invoke-virtual {p0}, Landroid/view/View;->getSystemUiVisibility()I
+
+    .line 8
+    .line 9
+    .line 10
+    move-result p0
+
+    .line 11
+    and-int/lit16 p0, p0, 0x2000
+
+    .line 12
+    .line 13
+    if-eqz p0, :cond_0
+
+    .line 14
+    .line 15
+    const/4 p0, 0x1
+
+    .line 16
+    return p0
+
+    .line 17
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 18
+    return p0
 .end method

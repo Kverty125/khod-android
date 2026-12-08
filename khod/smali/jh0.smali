@@ -1,20 +1,8 @@
-.class public final Ljh0;
-.super Lut1;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public interface abstract Ljh0;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # virtual methods
-.method public final xx(Ljava/lang/Throwable;)Z
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Lvr0;->tt(Ljava/lang/Object;)Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
+.method public abstract b(Ljava/lang/Object;Lu10;)Ljava/lang/Object;
 .end method

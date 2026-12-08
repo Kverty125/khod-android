@@ -1,10 +1,308 @@
 package defpackage;
 
-import java.util.concurrent.Executor;
-import java.util.concurrent.Future;
+import android.content.Context;
+import android.content.res.TypedArray;
+import android.graphics.Rect;
+import android.graphics.drawable.Drawable;
+import android.os.Build;
+import android.os.Handler;
+import android.util.AttributeSet;
+import android.util.Log;
+import android.view.View;
+import android.widget.AdapterView;
+import android.widget.ListAdapter;
+import android.widget.PopupWindow;
+import java.lang.reflect.Method;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public interface pv0 extends Future {
-    void a(Runnable runnable, Executor executor);
+public class pv0 implements jx1 {
+    public static final Method a2;
+    public static final Method a3;
+    public boolean a0;
+    public final z5 a1;
+    public final Context c;
+    public ListAdapter d;
+    public o90 e;
+    public int h;
+    public int ii;
+    public boolean kk;
+    public boolean ll;
+    public boolean mm;
+    public mv0 pp;
+    public View qq;
+    public AdapterView.OnItemClickListener rr;
+    public AdapterView.OnItemSelectedListener ss;
+    public final Handler xx;
+    public Rect zz;
+    public final int f = -2;
+    public int g = -2;
+    public final short jj = 1002;
+    public int nn = 0;
+    public final int oo = Integer.MAX_VALUE;
+    public final lv0 tt = new lv0(this, (byte) 1);
+    public final ov0 uu = new ov0(this);
+    public final nv0 vv = new nv0(this);
+    public final lv0 ww = new lv0(this, (byte) 0);
+    public final Rect yy = new Rect();
+
+    static {
+        if (Build.VERSION.SDK_INT <= 28) {
+            try {
+                a2 = PopupWindow.class.getDeclaredMethod("setClipToScreenEnabled", Boolean.TYPE);
+            } catch (NoSuchMethodException unused) {
+            }
+            try {
+                a3 = PopupWindow.class.getDeclaredMethod("setEpicenterBounds", Rect.class);
+            } catch (NoSuchMethodException unused2) {
+            }
+        }
+    }
+
+    public pv0(Context context, AttributeSet attributeSet, int i, int i2) {
+        int resourceId;
+        this.c = context;
+        this.xx = new Handler(context.getMainLooper());
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, jo1.oo, i, i2);
+        this.h = typedArrayObtainStyledAttributes.getDimensionPixelOffset(0, 0);
+        int dimensionPixelOffset = typedArrayObtainStyledAttributes.getDimensionPixelOffset(1, 0);
+        this.ii = dimensionPixelOffset;
+        if (dimensionPixelOffset != 0) {
+            this.kk = true;
+        }
+        typedArrayObtainStyledAttributes.recycle();
+        z5 z5Var = new z5(context, attributeSet, i, i2);
+        TypedArray typedArrayObtainStyledAttributes2 = context.obtainStyledAttributes(attributeSet, jo1.ss, i, i2);
+        if (typedArrayObtainStyledAttributes2.hasValue(2)) {
+            z5Var.setOverlapAnchor(typedArrayObtainStyledAttributes2.getBoolean(2, false));
+        }
+        z5Var.setBackgroundDrawable((!typedArrayObtainStyledAttributes2.hasValue(0) || (resourceId = typedArrayObtainStyledAttributes2.getResourceId(0, 0)) == 0) ? typedArrayObtainStyledAttributes2.getDrawable(0) : zq0.pp(context, resourceId));
+        typedArrayObtainStyledAttributes2.recycle();
+        this.a1 = z5Var;
+        z5Var.setInputMethodMode(1);
+    }
+
+    public o90 a(Context context, boolean z) {
+        return new o90(context, z);
+    }
+
+    @Override // defpackage.jx1
+    public final boolean b() {
+        return this.a1.isShowing();
+    }
+
+    public final int c() {
+        return this.h;
+    }
+
+    @Override // defpackage.jx1
+    public final void d() {
+        int i;
+        int iMakeMeasureSpec;
+        int paddingBottom;
+        o90 o90Var;
+        o90 o90Var2 = this.e;
+        Context context = this.c;
+        byte b = 1;
+        z5 z5Var = this.a1;
+        if (o90Var2 == null) {
+            o90 o90VarA = a(context, !this.a0);
+            this.e = o90VarA;
+            o90VarA.setAdapter(this.d);
+            this.e.setOnItemClickListener(this.rr);
+            this.e.setFocusable(true);
+            this.e.setFocusableInTouchMode(true);
+            this.e.setOnItemSelectedListener(new it0(this, b));
+            this.e.setOnScrollListener(this.vv);
+            AdapterView.OnItemSelectedListener onItemSelectedListener = this.ss;
+            if (onItemSelectedListener != null) {
+                this.e.setOnItemSelectedListener(onItemSelectedListener);
+            }
+            z5Var.setContentView(this.e);
+        }
+        Drawable background = z5Var.getBackground();
+        Rect rect = this.yy;
+        if (background != null) {
+            background.getPadding(rect);
+            int i2 = rect.top;
+            i = rect.bottom + i2;
+            if (!this.kk) {
+                this.ii = -i2;
+            }
+        } else {
+            rect.setEmpty();
+            i = 0;
+        }
+        int iA = jv0.a(z5Var, this.qq, this.ii, z5Var.getInputMethodMode() == 2);
+        int i3 = this.f;
+        if (i3 == -1) {
+            paddingBottom = iA + i;
+        } else {
+            int i4 = this.g;
+            if (i4 != -2) {
+                iMakeMeasureSpec = i4 != -1 ? View.MeasureSpec.makeMeasureSpec(i4, 1073741824) : View.MeasureSpec.makeMeasureSpec(context.getResources().getDisplayMetrics().widthPixels - (rect.left + rect.right), 1073741824);
+            } else {
+                iMakeMeasureSpec = View.MeasureSpec.makeMeasureSpec(context.getResources().getDisplayMetrics().widthPixels - (rect.left + rect.right), Integer.MIN_VALUE);
+            }
+            int iA2 = this.e.a(iMakeMeasureSpec, iA);
+            paddingBottom = iA2 + (iA2 > 0 ? this.e.getPaddingBottom() + this.e.getPaddingTop() + i : 0);
+        }
+        boolean z = z5Var.getInputMethodMode() == 2;
+        z5Var.setWindowLayoutType(this.jj);
+        if (z5Var.isShowing()) {
+            if (this.qq.isAttachedToWindow()) {
+                int width = this.g;
+                if (width == -1) {
+                    width = -1;
+                } else if (width == -2) {
+                    width = this.qq.getWidth();
+                }
+                if (i3 == -1) {
+                    i3 = z ? paddingBottom : -1;
+                    int i5 = this.g;
+                    if (z) {
+                        z5Var.setWidth(i5 == -1 ? -1 : 0);
+                        z5Var.setHeight(0);
+                    } else {
+                        z5Var.setWidth(i5 == -1 ? -1 : 0);
+                        z5Var.setHeight(-1);
+                    }
+                } else if (i3 == -2) {
+                    i3 = paddingBottom;
+                }
+                z5Var.setOutsideTouchable(true);
+                int i6 = width;
+                View view = this.qq;
+                int i7 = this.h;
+                int i8 = this.ii;
+                int i9 = i6 < 0 ? -1 : i6;
+                if (i3 < 0) {
+                    i3 = -1;
+                }
+                z5Var.update(view, i7, i8, i9, i3);
+                return;
+            }
+            return;
+        }
+        int width2 = this.g;
+        if (width2 == -1) {
+            width2 = -1;
+        } else if (width2 == -2) {
+            width2 = this.qq.getWidth();
+        }
+        if (i3 == -1) {
+            i3 = -1;
+        } else if (i3 == -2) {
+            i3 = paddingBottom;
+        }
+        z5Var.setWidth(width2);
+        z5Var.setHeight(i3);
+        if (Build.VERSION.SDK_INT <= 28) {
+            Method method = a2;
+            if (method != null) {
+                try {
+                    method.invoke(z5Var, Boolean.TRUE);
+                } catch (Exception unused) {
+                }
+            }
+        } else {
+            kv0.b(z5Var, true);
+        }
+        z5Var.setOutsideTouchable(true);
+        z5Var.setTouchInterceptor(this.uu);
+        if (this.mm) {
+            z5Var.setOverlapAnchor(this.ll);
+        }
+        if (Build.VERSION.SDK_INT <= 28) {
+            Method method2 = a3;
+            if (method2 != null) {
+                try {
+                    method2.invoke(z5Var, this.zz);
+                } catch (Exception e) {
+                    Log.e("ListPopupWindow", "Could not invoke setEpicenterBounds on PopupWindow", e);
+                }
+            }
+        } else {
+            kv0.a(z5Var, this.zz);
+        }
+        z5Var.showAsDropDown(this.qq, this.h, this.ii, this.nn);
+        this.e.setSelection(-1);
+        if ((!this.a0 || this.e.isInTouchMode()) && (o90Var = this.e) != null) {
+            o90Var.setListSelectionHidden(true);
+            o90Var.requestLayout();
+        }
+        if (this.a0) {
+            return;
+        }
+        this.xx.post(this.ww);
+    }
+
+    @Override // defpackage.jx1
+    public final void dismiss() {
+        z5 z5Var = this.a1;
+        z5Var.dismiss();
+        z5Var.setContentView(null);
+        this.e = null;
+        this.xx.removeCallbacks(this.tt);
+    }
+
+    public final Drawable e() {
+        return this.a1.getBackground();
+    }
+
+    public final void g(Drawable drawable) {
+        this.a1.setBackgroundDrawable(drawable);
+    }
+
+    @Override // defpackage.jx1
+    public final o90 h() {
+        return this.e;
+    }
+
+    public final void kk(int i) {
+        this.ii = i;
+        this.kk = true;
+    }
+
+    public final void mm(int i) {
+        this.h = i;
+    }
+
+    public final int oo() {
+        if (this.kk) {
+            return this.ii;
+        }
+        return 0;
+    }
+
+    public void qq(ListAdapter listAdapter) {
+        mv0 mv0Var = this.pp;
+        if (mv0Var == null) {
+            this.pp = new mv0(this);
+        } else {
+            ListAdapter listAdapter2 = this.d;
+            if (listAdapter2 != null) {
+                listAdapter2.unregisterDataSetObserver(mv0Var);
+            }
+        }
+        this.d = listAdapter;
+        if (listAdapter != null) {
+            listAdapter.registerDataSetObserver(this.pp);
+        }
+        o90 o90Var = this.e;
+        if (o90Var != null) {
+            o90Var.setAdapter(this.d);
+        }
+    }
+
+    public final void rr(int i) {
+        Drawable background = this.a1.getBackground();
+        if (background == null) {
+            this.g = i;
+            return;
+        }
+        Rect rect = this.yy;
+        background.getPadding(rect);
+        this.g = rect.left + rect.right + i;
+    }
 }

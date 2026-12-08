@@ -1,32 +1,61 @@
-.class public interface abstract Lmr2;
+.class public final Lmr2;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# virtual methods
-.method public abstract a(Ljava/lang/Object;)V
+# instance fields
+.field public final a:Ljava/lang/Throwable;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 4
+
+    .line 1
+    new-instance v0, Lmr2;
+
+    .line 2
+    .line 3
+    new-instance v1, Lmm;
+
+    .line 4
+    .line 5
+    const-string v2, "Failure occurred while trying to finish a future."
+
+    .line 6
+    .line 7
+    const/4 v3, 0x1
+
+    .line 8
+    invoke-direct {v1, v2, v3}, Lmm;-><init>(Ljava/lang/String;B)V
+
+    .line 9
+    .line 10
+    .line 11
+    invoke-direct {v0, v1}, Lmr2;-><init>(Ljava/lang/Throwable;)V
+
+    .line 12
+    .line 13
+    .line 14
+    return-void
 .end method
 
-.method public abstract b(Ljava/lang/Object;Ljava/lang/Object;)V
-.end method
+.method public constructor <init>(Ljava/lang/Throwable;)V
+    .locals 1
 
-.method public abstract c(Lnq2;)I
-.end method
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-.method public abstract d()Lnq2;
-.end method
+    .line 2
+    .line 3
+    .line 4
+    sget-boolean v0, Leu2;->f:Z
 
-.method public abstract e(Lnq2;)I
-.end method
+    .line 5
+    .line 6
+    iput-object p1, p0, Lmr2;->a:Ljava/lang/Throwable;
 
-.method public abstract f(Ljava/lang/Object;[BIILta;)V
-.end method
-
-.method public abstract g(Lnq2;Lnq2;)Z
-.end method
-
-.method public abstract h(Ljava/lang/Object;)Z
-.end method
-
-.method public abstract ii(Ljava/lang/Object;Ly61;)V
+    .line 7
+    .line 8
+    return-void
 .end method

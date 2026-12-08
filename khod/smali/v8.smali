@@ -1,17 +1,17 @@
 .class public final Lv8;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Ljava/util/Collection;
+.implements Ljava/util/Set;
 
 
 # instance fields
-.field public final synthetic c:Lw8;
+.field public final synthetic c:Ly8;
 
 
 # direct methods
-.method public constructor <init>(Lw8;)V
+.method public constructor <init>(Ly8;)V
     .locals 0
 
     .line 1
@@ -20,7 +20,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lv8;->c:Lw8;
+    iput-object p1, p0, Lv8;->c:Ly8;
 
     .line 5
     .line 6
@@ -65,11 +65,11 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lv8;->c:Lw8;
+    iget-object p0, p0, Lv8;->c:Ly8;
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lnx1;->clear()V
+    invoke-virtual {p0}, Lby1;->clear()V
 
     .line 4
     .line 5
@@ -81,11 +81,11 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lv8;->c:Lw8;
+    iget-object p0, p0, Lv8;->c:Ly8;
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1}, Lnx1;->a(Ljava/lang/Object;)I
+    invoke-virtual {p0, p1}, Lby1;->containsKey(Ljava/lang/Object;)Z
 
     .line 4
     .line 5
@@ -93,90 +93,177 @@
     move-result p0
 
     .line 7
-    if-ltz p0, :cond_0
-
-    .line 8
-    .line 9
-    const/4 p0, 0x1
-
-    .line 10
-    return p0
-
-    .line 11
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 12
     return p0
 .end method
 
 .method public final containsAll(Ljava/util/Collection;)Z
-    .locals 1
+    .locals 0
 
     .line 1
-    invoke-interface {p1}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
+    iget-object p0, p0, Lv8;->c:Ly8;
 
     .line 2
     .line 3
-    .line 4
-    move-result-object p1
+    invoke-virtual {p0, p1}, Ly8;->ii(Ljava/util/Collection;)Z
 
+    .line 4
     .line 5
-    :cond_0
-    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lv8;->c:Ly8;
+
+    .line 2
+    .line 3
+    if-eq p0, p1, :cond_0
+
+    .line 4
+    .line 5
+    instance-of p0, p1, Ljava/util/Set;
 
     .line 6
     .line 7
-    .line 8
-    move-result v0
+    if-eqz p0, :cond_1
 
+    .line 8
     .line 9
-    if-eqz v0, :cond_1
+    check-cast p1, Ljava/util/Set;
 
     .line 10
     .line 11
-    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    :try_start_0
+    iget p0, v0, Lby1;->e:I
+
+    .line 12
+    .line 13
+    invoke-interface {p1}, Ljava/util/Set;->size()I
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v1
+
+    .line 17
+    if-ne p0, v1, :cond_1
+
+    .line 18
+    .line 19
+    invoke-virtual {v0, p1}, Ly8;->ii(Ljava/util/Collection;)Z
+
+    .line 20
+    .line 21
+    .line 22
+    move-result p0
+    :try_end_0
+    .catch Ljava/lang/NullPointerException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/ClassCastException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 23
+    if-eqz p0, :cond_1
+
+    .line 24
+    .line 25
+    :cond_0
+    const/4 p0, 0x1
+
+    .line 26
+    return p0
+
+    .line 27
+    :catch_0
+    :cond_1
+    const/4 p0, 0x0
+
+    .line 28
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 4
+
+    .line 1
+    iget-object p0, p0, Lv8;->c:Ly8;
+
+    .line 2
+    .line 3
+    iget v0, p0, Lby1;->e:I
+
+    .line 4
+    .line 5
+    add-int/lit8 v0, v0, -0x1
+
+    .line 6
+    .line 7
+    const/4 v1, 0x0
+
+    .line 8
+    move v2, v1
+
+    .line 9
+    :goto_0
+    if-ltz v0, :cond_1
+
+    .line 10
+    .line 11
+    invoke-virtual {p0, v0}, Lby1;->e(I)Ljava/lang/Object;
 
     .line 12
     .line 13
     .line 14
-    move-result-object v0
+    move-result-object v3
 
     .line 15
-    invoke-virtual {p0, v0}, Lv8;->contains(Ljava/lang/Object;)Z
+    if-nez v3, :cond_0
 
     .line 16
     .line 17
+    move v3, v1
+
     .line 18
-    move-result v0
+    goto :goto_1
 
     .line 19
-    if-nez v0, :cond_0
+    :cond_0
+    invoke-virtual {v3}, Ljava/lang/Object;->hashCode()I
 
     .line 20
     .line 21
-    const/4 p0, 0x0
-
     .line 22
-    return p0
+    move-result v3
 
     .line 23
-    :cond_1
-    const/4 p0, 0x1
+    :goto_1
+    add-int/2addr v2, v3
 
     .line 24
-    return p0
+    add-int/lit8 v0, v0, -0x1
+
+    .line 25
+    .line 26
+    goto :goto_0
+
+    .line 27
+    :cond_1
+    return v2
 .end method
 
 .method public final isEmpty()Z
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lv8;->c:Lw8;
+    iget-object p0, p0, Lv8;->c:Ly8;
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lnx1;->isEmpty()Z
+    invoke-virtual {p0}, Lby1;->isEmpty()Z
 
     .line 4
     .line 5
@@ -191,18 +278,18 @@
     .locals 2
 
     .line 1
-    new-instance v0, Ls8;
+    new-instance v0, Lu8;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lv8;->c:Lw8;
+    iget-object p0, p0, Lv8;->c:Ly8;
 
     .line 4
     .line 5
-    const/4 v1, 0x1
+    const/4 v1, 0x0
 
     .line 6
-    invoke-direct {v0, p0, v1}, Ls8;-><init>(Lw8;B)V
+    invoke-direct {v0, p0, v1}, Lu8;-><init>(Ly8;B)V
 
     .line 7
     .line 8
@@ -214,11 +301,11 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lv8;->c:Lw8;
+    iget-object p0, p0, Lv8;->c:Ly8;
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1}, Lnx1;->a(Ljava/lang/Object;)I
+    invoke-virtual {p0, p1}, Lby1;->c(Ljava/lang/Object;)I
 
     .line 4
     .line 5
@@ -230,7 +317,7 @@
 
     .line 8
     .line 9
-    invoke-virtual {p0, p1}, Lnx1;->f(I)Ljava/lang/Object;
+    invoke-virtual {p0, p1}, Lby1;->f(I)Ljava/lang/Object;
 
     .line 10
     .line 11
@@ -249,160 +336,109 @@
 .end method
 
 .method public final removeAll(Ljava/util/Collection;)Z
-    .locals 5
+    .locals 0
 
     .line 1
-    iget-object p0, p0, Lv8;->c:Lw8;
+    iget-object p0, p0, Lv8;->c:Ly8;
 
     .line 2
     .line 3
-    iget v0, p0, Lnx1;->e:I
+    invoke-virtual {p0, p1}, Ly8;->jj(Ljava/util/Collection;)Z
 
     .line 4
     .line 5
-    const/4 v1, 0x0
-
     .line 6
-    move v2, v1
+    move-result p0
 
     .line 7
-    :goto_0
-    if-ge v1, v0, :cond_1
-
-    .line 8
-    .line 9
-    invoke-virtual {p0, v1}, Lnx1;->h(I)Ljava/lang/Object;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object v3
-
-    .line 13
-    invoke-interface {p1, v3}, Ljava/util/Collection;->contains(Ljava/lang/Object;)Z
-
-    .line 14
-    .line 15
-    .line 16
-    move-result v3
-
-    .line 17
-    const/4 v4, 0x1
-
-    .line 18
-    if-eqz v3, :cond_0
-
-    .line 19
-    .line 20
-    invoke-virtual {p0, v1}, Lnx1;->f(I)Ljava/lang/Object;
-
-    .line 21
-    .line 22
-    .line 23
-    add-int/lit8 v1, v1, -0x1
-
-    .line 24
-    .line 25
-    add-int/lit8 v0, v0, -0x1
-
-    .line 26
-    .line 27
-    move v2, v4
-
-    .line 28
-    :cond_0
-    add-int/2addr v1, v4
-
-    .line 29
-    goto :goto_0
-
-    .line 30
-    :cond_1
-    return v2
+    return p0
 .end method
 
 .method public final retainAll(Ljava/util/Collection;)Z
-    .locals 5
+    .locals 3
 
     .line 1
-    iget-object p0, p0, Lv8;->c:Lw8;
+    iget-object p0, p0, Lv8;->c:Ly8;
 
     .line 2
     .line 3
-    iget v0, p0, Lnx1;->e:I
+    iget v0, p0, Lby1;->e:I
 
     .line 4
     .line 5
-    const/4 v1, 0x0
+    add-int/lit8 v1, v0, -0x1
 
     .line 6
-    move v2, v1
-
     .line 7
     :goto_0
-    if-ge v1, v0, :cond_1
+    if-ltz v1, :cond_1
 
     .line 8
     .line 9
-    invoke-virtual {p0, v1}, Lnx1;->h(I)Ljava/lang/Object;
+    invoke-virtual {p0, v1}, Lby1;->e(I)Ljava/lang/Object;
 
     .line 10
     .line 11
     .line 12
-    move-result-object v3
+    move-result-object v2
 
     .line 13
-    invoke-interface {p1, v3}, Ljava/util/Collection;->contains(Ljava/lang/Object;)Z
+    invoke-interface {p1, v2}, Ljava/util/Collection;->contains(Ljava/lang/Object;)Z
 
     .line 14
     .line 15
     .line 16
-    move-result v3
+    move-result v2
 
     .line 17
-    const/4 v4, 0x1
+    if-nez v2, :cond_0
 
     .line 18
-    if-nez v3, :cond_0
-
     .line 19
-    .line 20
-    invoke-virtual {p0, v1}, Lnx1;->f(I)Ljava/lang/Object;
+    invoke-virtual {p0, v1}, Lby1;->f(I)Ljava/lang/Object;
 
+    .line 20
     .line 21
     .line 22
-    .line 23
+    :cond_0
     add-int/lit8 v1, v1, -0x1
 
+    .line 23
     .line 24
+    goto :goto_0
+
     .line 25
-    add-int/lit8 v0, v0, -0x1
+    :cond_1
+    iget p0, p0, Lby1;->e:I
 
     .line 26
     .line 27
-    move v2, v4
+    if-eq v0, p0, :cond_2
 
     .line 28
-    :cond_0
-    add-int/2addr v1, v4
-
     .line 29
-    goto :goto_0
+    const/4 p0, 0x1
 
     .line 30
-    :cond_1
-    return v2
+    return p0
+
+    .line 31
+    :cond_2
+    const/4 p0, 0x0
+
+    .line 32
+    return p0
 .end method
 
 .method public final size()I
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lv8;->c:Lw8;
+    iget-object p0, p0, Lv8;->c:Ly8;
 
     .line 2
     .line 3
-    iget p0, p0, Lnx1;->e:I
+    iget p0, p0, Lby1;->e:I
 
     .line 4
     .line 5
@@ -413,9 +449,9 @@
     .locals 4
 
     .line 41
-    iget-object p0, p0, Lv8;->c:Lw8;
+    iget-object p0, p0, Lv8;->c:Ly8;
 
-    iget v0, p0, Lnx1;->e:I
+    iget v0, p0, Lby1;->e:I
 
     .line 42
     new-array v1, v0, [Ljava/lang/Object;
@@ -426,7 +462,7 @@
     if-ge v2, v0, :cond_0
 
     .line 43
-    invoke-virtual {p0, v2}, Lnx1;->h(I)Ljava/lang/Object;
+    invoke-virtual {p0, v2}, Lby1;->e(I)Ljava/lang/Object;
 
     move-result-object v3
 
@@ -444,11 +480,11 @@
     .locals 3
 
     .line 1
-    iget-object p0, p0, Lv8;->c:Lw8;
+    iget-object p0, p0, Lv8;->c:Ly8;
 
     .line 2
     .line 3
-    iget v0, p0, Lnx1;->e:I
+    iget v0, p0, Lby1;->e:I
 
     .line 4
     .line 5
@@ -496,7 +532,7 @@
 
     .line 24
     .line 25
-    invoke-virtual {p0, v1}, Lnx1;->h(I)Ljava/lang/Object;
+    invoke-virtual {p0, v1}, Lby1;->e(I)Ljava/lang/Object;
 
     .line 26
     .line 27

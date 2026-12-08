@@ -1,174 +1,90 @@
-.class public abstract Lzn1;
-.super Ljava/lang/Object;
+.class public final synthetic Lzn1;
+.super Lel0;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Lsk0;
 
 
 # static fields
-.field public static final a:[I
-
-.field public static final b:[I
-
-.field public static final c:[I
-
-.field public static final d:[I
-
-.field public static final e:[I
+.field public static final jj:Lzn1;
 
 
 # direct methods
-.method public static constructor <clinit>()V
-    .locals 5
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    const v0, 0x7f04002f
+    new-instance v0, Lzn1;
 
     .line 2
     .line 3
-    .line 4
-    const v1, 0x7f0402c5
+    const-string v4, "read$red(I)Z"
 
+    .line 4
     .line 5
+    const/4 v5, 0x0
+
     .line 6
+    const/4 v1, 0x1
+
     .line 7
-    const v2, 0x10101a5
+    const-class v2, Lyq0;
 
     .line 8
     .line 9
-    .line 10
-    const v3, 0x101031f
+    const-string v3, "red"
 
+    .line 10
     .line 11
+    invoke-direct/range {v0 .. v5}, Lel0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
     .line 12
     .line 13
-    const v4, 0x1010647
-
     .line 14
+    sput-object v0, Lzn1;->jj:Lzn1;
+
     .line 15
     .line 16
-    filled-new-array {v2, v3, v4, v0, v1}, [I
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object v0
-
-    .line 20
-    sput-object v0, Lzn1;->a:[I
-
-    .line 21
-    .line 22
-    const/16 v0, 0x8
-
-    .line 23
-    .line 24
-    new-array v0, v0, [I
-
-    .line 25
-    .line 26
-    fill-array-data v0, :array_0
-
-    .line 27
-    .line 28
-    .line 29
-    sput-object v0, Lzn1;->b:[I
-
-    .line 30
-    .line 31
-    const/16 v0, 0xa
-
-    .line 32
-    .line 33
-    new-array v0, v0, [I
-
-    .line 34
-    .line 35
-    fill-array-data v0, :array_1
-
-    .line 36
-    .line 37
-    .line 38
-    sput-object v0, Lzn1;->c:[I
-
-    .line 39
-    .line 40
-    const/16 v0, 0xc
-
-    .line 41
-    .line 42
-    new-array v0, v0, [I
-
-    .line 43
-    .line 44
-    fill-array-data v0, :array_2
-
-    .line 45
-    .line 46
-    .line 47
-    sput-object v0, Lzn1;->d:[I
-
-    .line 48
-    .line 49
-    const v0, 0x1010514
-
-    .line 50
-    .line 51
-    .line 52
-    filled-new-array {v2, v0}, [I
-
-    .line 53
-    .line 54
-    .line 55
-    move-result-object v0
-
-    .line 56
-    sput-object v0, Lzn1;->e:[I
-
-    .line 57
-    .line 58
     return-void
+.end method
 
-    .line 59
-    :array_0
-    .array-data 4
-        0x7f040244
-        0x7f040245
-        0x7f040246
-        0x7f040247
-        0x7f040248
-        0x7f040249
-        0x7f04024a
-        0x7f04024b
-    .end array-data
 
-    .line 60
-    .line 61
-    .line 62
-    :array_1
-    .array-data 4
-        0x1010532
-        0x1010533
-        0x101053f
-        0x101056f
-        0x1010570
-        0x7f040242
-        0x7f04024c
-        0x7f04024d
-        0x7f04024e
-        0x7f040586
-    .end array-data
+# virtual methods
+.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
 
-    :array_2
-    .array-data 4
-        0x101019d
-        0x101019e
-        0x10101a1
-        0x10101a2
-        0x10101a3
-        0x10101a4
-        0x1010201
-        0x101020b
-        0x1010510
-        0x1010511
-        0x1010512
-        0x1010513
-    .end array-data
+    .line 1
+    check-cast p1, Ljava/lang/Number;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    const/4 p1, 0x2
+
+    .line 8
+    invoke-static {p0, p1}, Lqq0;->d2(II)Z
+
+    .line 9
+    .line 10
+    .line 11
+    move-result p0
+
+    .line 12
+    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object p0
+
+    .line 16
+    return-object p0
 .end method

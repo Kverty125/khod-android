@@ -1,10 +1,10 @@
 package org.tensorflow.lite;
 
-import defpackage.fy1;
-import defpackage.jz1;
-import defpackage.l72;
-import defpackage.m40;
-import defpackage.uj0;
+import defpackage.b82;
+import defpackage.n40;
+import defpackage.ty1;
+import defpackage.vj0;
+import defpackage.xz1;
 import java.lang.reflect.Array;
 import java.nio.Buffer;
 import java.nio.ByteBuffer;
@@ -15,13 +15,13 @@ import java.nio.LongBuffer;
 import java.nio.ShortBuffer;
 import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-final class TensorImpl implements l72 {
+final class TensorImpl implements b82 {
     public long a;
     public final int b;
     public int[] c;
-    public final jz1 d;
+    public final xz1 d;
 
     public TensorImpl(long j) {
         int i;
@@ -51,7 +51,7 @@ final class TensorImpl implements l72 {
                 break;
             case 8:
             default:
-                m40.qq(fy1.kk(iDtype, "DataType error: DataType ", " is not recognized in Java."));
+                n40.qq(ty1.kk(iDtype, "DataType error: DataType ", " is not recognized in Java."));
                 throw null;
             case 9:
                 i = 8;
@@ -60,7 +60,7 @@ final class TensorImpl implements l72 {
         this.b = i;
         this.c = shape(j);
         shapeSignature(j);
-        this.d = new jz1(quantizationScale(j), quantizationZeroPoint(j));
+        this.d = new xz1(quantizationScale(j), quantizationZeroPoint(j));
     }
 
     private static native ByteBuffer buffer(long j);
@@ -76,7 +76,7 @@ final class TensorImpl implements l72 {
             if (Array.getLength(obj) != 0) {
                 return f(Array.get(obj, 0)) + 1;
             }
-            m40.qq("Array lengths cannot be 0.");
+            n40.qq("Array lengths cannot be 0.");
         }
         return 0;
     }
@@ -125,17 +125,17 @@ final class TensorImpl implements l72 {
 
     private static native void writeScalar(long j, Object obj);
 
-    @Override // defpackage.l72
+    @Override // defpackage.b82
     public final int a() {
         return this.b;
     }
 
-    @Override // defpackage.l72
-    public final jz1 b() {
+    @Override // defpackage.b82
+    public final xz1 b() {
         return this.d;
     }
 
-    @Override // defpackage.l72
+    @Override // defpackage.b82
     public final int[] c() {
         return this.c;
     }
@@ -172,7 +172,7 @@ final class TensorImpl implements l72 {
             if (hasDelegateBufferHandle(this.a)) {
                 return;
             }
-            m40.qq("Null outputs are allowed only if the Tensor is bound to a buffer handle.");
+            n40.qq("Null outputs are allowed only if the Tensor is bound to a buffer handle.");
             return;
         }
         mm(obj);
@@ -182,7 +182,7 @@ final class TensorImpl implements l72 {
             boolean z2 = obj instanceof ByteBuffer;
             int iCapacity = ((Buffer) obj).capacity();
             if (!z2) {
-                iCapacity *= fy1.a(this.b);
+                iCapacity *= ty1.a(this.b);
             }
             if (iNumBytes > iCapacity) {
                 throw new IllegalArgumentException(String.format("Cannot copy from a TensorFlowLite tensor (%s) with %d bytes to a Java Buffer with %d bytes.", name(this.a), Integer.valueOf(iNumBytes), Integer.valueOf(iCapacity)));
@@ -192,7 +192,7 @@ final class TensorImpl implements l72 {
             if (!Arrays.equals(iArrG, this.c)) {
                 String strName = name(this.a);
                 String string = Arrays.toString(this.c);
-                m40.qq(fy1.pp(uj0.ss("Cannot copy from a TensorFlowLite tensor (", strName, ") with shape ", string, " to a Java object with shape "), Arrays.toString(iArrG), "."));
+                n40.qq(ty1.pp(vj0.ss("Cannot copy from a TensorFlowLite tensor (", strName, ") with shape ", string, " to a Java object with shape "), Arrays.toString(iArrG), "."));
                 return;
             }
         }
@@ -218,7 +218,7 @@ final class TensorImpl implements l72 {
         } else if (buffer instanceof ShortBuffer) {
             ((ShortBuffer) buffer).put(d().asShortBuffer());
         } else {
-            m40.pp(buffer, "Unexpected output buffer type: ");
+            n40.pp(buffer, "Unexpected output buffer type: ");
         }
     }
 
@@ -231,7 +231,7 @@ final class TensorImpl implements l72 {
             if (hasDelegateBufferHandle(this.a)) {
                 return;
             }
-            m40.qq("Null inputs are allowed only if the Tensor is bound to a buffer handle.");
+            n40.qq("Null inputs are allowed only if the Tensor is bound to a buffer handle.");
             return;
         }
         mm(obj);
@@ -242,7 +242,7 @@ final class TensorImpl implements l72 {
             boolean z2 = obj instanceof ByteBuffer;
             int iCapacity = ((Buffer) obj).capacity();
             if (!z2) {
-                iCapacity *= fy1.a(i);
+                iCapacity *= ty1.a(i);
             }
             if (iNumBytes != iCapacity) {
                 throw new IllegalArgumentException(String.format("Cannot copy to a TensorFlowLite tensor (%s) with %d bytes from a Java Buffer with %d bytes.", name(this.a), Integer.valueOf(iNumBytes), Integer.valueOf(iCapacity)));
@@ -252,7 +252,7 @@ final class TensorImpl implements l72 {
             if (!Arrays.equals(iArrG, this.c)) {
                 String strName = name(this.a);
                 String string = Arrays.toString(this.c);
-                m40.qq(fy1.pp(uj0.ss("Cannot copy to a TensorFlowLite tensor (", strName, ") with shape ", string, " from a Java object with shape "), Arrays.toString(iArrG), "."));
+                n40.qq(ty1.pp(vj0.ss("Cannot copy to a TensorFlowLite tensor (", strName, ") with shape ", string, " from a Java object with shape "), Arrays.toString(iArrG), "."));
                 return;
             }
         }
@@ -313,7 +313,7 @@ final class TensorImpl implements l72 {
             }
         }
         if (!(buffer instanceof ShortBuffer)) {
-            m40.pp(buffer, "Unexpected input buffer type: ");
+            n40.pp(buffer, "Unexpected input buffer type: ");
             return;
         }
         ShortBuffer shortBuffer = (ShortBuffer) buffer;
@@ -330,19 +330,19 @@ final class TensorImpl implements l72 {
     /* JADX WARN: Code duplicated, block: B:55:0x00bf  */
     /* JADX WARN: Code duplicated, block: B:56:0x00c1  */
     /* JADX WARN: Code restructure failed: missing block: B:25:0x005c, code lost:
-
+    
         if (java.lang.String.class.equals(r0) != false) goto L50;
      */
     /* JADX WARN: Code restructure failed: missing block: B:49:0x00a5, code lost:
-
+    
         if (java.lang.String.class.equals(r0) != false) goto L50;
      */
     /* JADX WARN: Code restructure failed: missing block: B:51:0x00a9, code lost:
-
-        defpackage.m40.qq("DataType error: cannot resolve DataType of ".concat(r11.getClass().getName()));
+    
+        defpackage.n40.qq("DataType error: cannot resolve DataType of ".concat(r11.getClass().getName()));
      */
     /* JADX WARN: Code restructure failed: missing block: B:52:0x00ba, code lost:
-
+    
         return;
      */
     /*

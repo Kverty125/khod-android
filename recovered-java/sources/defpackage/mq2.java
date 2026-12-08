@@ -1,56 +1,25 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import java.util.concurrent.CancellationException;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class mq2 implements Cloneable {
-    public final nq2 c;
-    public nq2 d;
+public final class mq2 {
+    public static final mq2 b;
+    public static final mq2 c;
+    public final CancellationException a;
 
-    public mq2(nq2 nq2Var) {
-        this.c = nq2Var;
-        if (nq2Var.h()) {
-            m40.qq("Default instance must be immutable.");
-            throw null;
+    static {
+        if (eu2.f) {
+            c = null;
+            b = null;
+        } else {
+            c = new mq2(null);
+            b = new mq2(null);
         }
-        this.d = nq2Var.nn();
     }
 
-    public final nq2 a() {
-        boolean zH = this.d.h();
-        nq2 nq2Var = this.d;
-        if (zH) {
-            nq2Var.getClass();
-            jr2.c.a(nq2Var.getClass()).a(nq2Var);
-            nq2Var.e();
-            nq2Var = this.d;
-        }
-        nq2Var.getClass();
-        if (nq2.ii(nq2Var, true)) {
-            return nq2Var;
-        }
-        throw new qr2();
-    }
-
-    public final void b() {
-        if (this.d.h()) {
-            return;
-        }
-        nq2 nq2VarNn = this.c.nn();
-        jr2.c.a(nq2VarNn.getClass()).b(nq2VarNn, this.d);
-        this.d = nq2VarNn;
-    }
-
-    public final Object clone() {
-        mq2 mq2Var = (mq2) this.c.jj(5);
-        boolean zH = this.d.h();
-        nq2 nq2Var = this.d;
-        if (zH) {
-            nq2Var.getClass();
-            jr2.c.a(nq2Var.getClass()).a(nq2Var);
-            nq2Var.e();
-            nq2Var = this.d;
-        }
-        mq2Var.d = nq2Var;
-        return mq2Var;
+    public mq2(CancellationException cancellationException) {
+        this.a = cancellationException;
     }
 }

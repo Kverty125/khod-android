@@ -4,16 +4,16 @@ import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
 import android.util.Base64;
-import defpackage.bc;
-import defpackage.ea2;
-import defpackage.hk;
-import defpackage.n1;
-import defpackage.ph2;
-import defpackage.pl1;
-import defpackage.sl;
+import defpackage.dc;
+import defpackage.ji2;
+import defpackage.jk;
+import defpackage.o1;
+import defpackage.ul;
+import defpackage.va2;
+import defpackage.vl1;
 import java.util.concurrent.Executor;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public class AlarmManagerSchedulerBroadcastReceiver extends BroadcastReceiver {
     public static final /* synthetic */ int a = 0;
@@ -24,14 +24,14 @@ public class AlarmManagerSchedulerBroadcastReceiver extends BroadcastReceiver {
         String queryParameter2 = intent.getData().getQueryParameter("extras");
         int iIntValue = Integer.valueOf(intent.getData().getQueryParameter("priority")).intValue();
         int i = intent.getExtras().getInt("attemptNumber");
-        ea2.b(context);
-        ph2 ph2VarA = bc.a();
-        ph2VarA.g3(queryParameter);
-        ph2VarA.f = pl1.b(iIntValue);
+        va2.b(context);
+        ji2 ji2VarA = dc.a();
+        ji2VarA.g3(queryParameter);
+        ji2VarA.f = vl1.b(iIntValue);
         if (queryParameter2 != null) {
-            ph2VarA.e = Base64.decode(queryParameter2, 0);
+            ji2VarA.e = Base64.decode(queryParameter2, 0);
         }
-        sl slVar = ea2.a().d;
-        ((Executor) slVar.e).execute(new hk(slVar, ph2VarA.nn(), i, new n1((byte) 0)));
+        ul ulVar = va2.a().d;
+        ((Executor) ulVar.e).execute(new jk(ulVar, ji2VarA.nn(), i, new o1((byte) 0)));
     }
 }

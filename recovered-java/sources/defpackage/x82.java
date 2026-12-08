@@ -1,21 +1,34 @@
 package defpackage;
 
-import android.view.ViewGroup;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class x82 extends ViewGroup.MarginLayoutParams {
-    public int a;
-    public byte b;
+public final class x82 {
+    public final long a;
+    public final String b;
+    public final long c;
 
-    public x82(x82 x82Var) {
-        super((ViewGroup.MarginLayoutParams) x82Var);
-        this.a = 0;
-        this.a = x82Var.a;
+    public x82(long j, long j2, String str) {
+        this.a = j;
+        this.b = str;
+        this.c = j2;
     }
 
-    public x82(ViewGroup.LayoutParams layoutParams) {
-        super(layoutParams);
-        this.a = 0;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof x82)) {
+            return false;
+        }
+        x82 x82Var = (x82) obj;
+        return this.a == x82Var.a && this.b.equals(x82Var.b) && this.c == x82Var.c;
+    }
+
+    public final int hashCode() {
+        return Long.hashCode(this.c) + vj0.f(Long.hashCode(this.a) * 31, 31, this.b);
+    }
+
+    public final String toString() {
+        return "TimelineItem(seq=" + this.a + ", sender=" + this.b + ", created=" + this.c + ")";
     }
 }

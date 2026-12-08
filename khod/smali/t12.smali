@@ -1,378 +1,846 @@
-.class public final Lt12;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final enum Lt12;
+.super Ljava/lang/Enum;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+
+# static fields
+.field public static final enum ii:Lt12;
+
+.field public static final enum jj:Lt12;
+
+.field public static final enum kk:Lt12;
+
+.field public static final enum ll:Lt12;
+
+.field public static final enum mm:Lt12;
+
+.field public static final enum nn:Lt12;
+
+.field public static final enum oo:Lt12;
+
+.field public static final enum pp:Lt12;
+
+.field public static final enum qq:Lt12;
+
+.field public static final enum rr:Lt12;
+
+.field public static final enum ss:Lt12;
+
+.field public static final enum tt:Lt12;
+
+.field public static final enum uu:Lt12;
+
+.field public static final enum vv:Lt12;
+
+.field public static final enum ww:Lt12;
+
+.field public static final enum xx:Lt12;
+
+.field public static final enum yy:Lt12;
+
+.field public static final synthetic zz:[Lt12;
 
 
 # instance fields
-.field public final a:Lgc0;
+.field public final c:Ljava/lang/String;
 
-.field public final b:D
+.field public final d:Ls12;
 
-.field public final c:Lt41;
+.field public final e:B
 
-.field public final d:Z
+.field public final f:B
 
-.field public final e:D
+.field public final g:B
+
+.field public final h:B
 
 
 # direct methods
-.method public constructor <init>(Lgc0;DLt41;ZD)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 26
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lt12;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lt12;->a:Lgc0;
+    sget-object v5, Ls12;->c:Ls12;
 
+    .line 4
     .line 5
+    const/4 v7, 0x0
+
     .line 6
-    iput-wide p2, p0, Lt12;->b:D
+    const/4 v8, 0x0
 
     .line 7
-    .line 8
-    iput-object p4, p0, Lt12;->c:Lt41;
+    const-string v1, "MATE_THREAT"
 
+    .line 8
     .line 9
+    const/4 v2, 0x0
+
     .line 10
-    iput-boolean p5, p0, Lt12;->d:Z
+    const-string v3, "mate_threat"
 
     .line 11
     .line 12
-    iput-wide p6, p0, Lt12;->e:D
+    move-object v4, v5
 
     .line 13
+    const/16 v5, 0x64
+
     .line 14
+    .line 15
+    const/4 v6, 0x0
+
+    .line 16
+    invoke-direct/range {v0 .. v8}, Lt12;-><init>(Ljava/lang/String;ILjava/lang/String;Ls12;IIII)V
+
+    .line 17
+    .line 18
+    .line 19
+    move-object v5, v4
+
+    .line 20
+    sput-object v0, Lt12;->ii:Lt12;
+
+    .line 21
+    .line 22
+    new-instance v1, Lt12;
+
+    .line 23
+    .line 24
+    const/4 v9, 0x0
+
+    .line 25
+    const-string v2, "QUEEN_ATTACKED"
+
+    .line 26
+    .line 27
+    const/4 v3, 0x1
+
+    .line 28
+    const-string v4, "queen_attacked"
+
+    .line 29
+    .line 30
+    const/16 v6, 0x5f
+
+    .line 31
+    .line 32
+    invoke-direct/range {v1 .. v9}, Lt12;-><init>(Ljava/lang/String;ILjava/lang/String;Ls12;IIII)V
+
+    .line 33
+    .line 34
+    .line 35
+    move-object v10, v1
+
+    .line 36
+    sput-object v10, Lt12;->jj:Lt12;
+
+    .line 37
+    .line 38
+    new-instance v1, Lt12;
+
+    .line 39
+    .line 40
+    const-string v2, "HANGING_PIECE"
+
+    .line 41
+    .line 42
+    const/4 v3, 0x2
+
+    .line 43
+    const-string v4, "hanging_piece"
+
+    .line 44
+    .line 45
+    const/16 v6, 0x5a
+
+    .line 46
+    .line 47
+    invoke-direct/range {v1 .. v9}, Lt12;-><init>(Ljava/lang/String;ILjava/lang/String;Ls12;IIII)V
+
+    .line 48
+    .line 49
+    .line 50
+    move-object v11, v1
+
+    .line 51
+    sput-object v11, Lt12;->kk:Lt12;
+
+    .line 52
+    .line 53
+    new-instance v1, Lt12;
+
+    .line 54
+    .line 55
+    const/4 v8, 0x2
+
+    .line 56
+    const-string v2, "FORK_THREAT"
+
+    .line 57
+    .line 58
+    const/4 v3, 0x3
+
+    .line 59
+    const-string v4, "fork_threat"
+
+    .line 60
+    .line 61
+    const/16 v6, 0x55
+
+    .line 62
+    .line 63
+    invoke-direct/range {v1 .. v9}, Lt12;-><init>(Ljava/lang/String;ILjava/lang/String;Ls12;IIII)V
+
+    .line 64
+    .line 65
+    .line 66
+    move-object v12, v1
+
+    .line 67
+    sput-object v12, Lt12;->ll:Lt12;
+
+    .line 68
+    .line 69
+    new-instance v1, Lt12;
+
+    .line 70
+    .line 71
+    const/4 v8, 0x0
+
+    .line 72
+    const-string v2, "PIN_OWN"
+
+    .line 73
+    .line 74
+    const/4 v3, 0x4
+
+    .line 75
+    const-string v4, "pin_own"
+
+    .line 76
+    .line 77
+    const/16 v6, 0x50
+
+    .line 78
+    .line 79
+    const/4 v7, 0x3
+
+    .line 80
+    invoke-direct/range {v1 .. v9}, Lt12;-><init>(Ljava/lang/String;ILjava/lang/String;Ls12;IIII)V
+
+    .line 81
+    .line 82
+    .line 83
+    move-object v13, v1
+
+    .line 84
+    sput-object v13, Lt12;->mm:Lt12;
+
+    .line 85
+    .line 86
+    new-instance v1, Lt12;
+
+    .line 87
+    .line 88
+    const/4 v8, 0x2
+
+    .line 89
+    const-string v2, "COMBINATION_THREAT"
+
+    .line 90
+    .line 91
+    const/4 v3, 0x5
+
+    .line 92
+    const-string v4, "combination_threat"
+
+    .line 93
+    .line 94
+    const/16 v6, 0x4b
+
+    .line 95
+    .line 96
+    const/4 v7, 0x0
+
+    .line 97
+    invoke-direct/range {v1 .. v9}, Lt12;-><init>(Ljava/lang/String;ILjava/lang/String;Ls12;IIII)V
+
+    .line 98
+    .line 99
+    .line 100
+    move-object v14, v1
+
+    .line 101
+    sput-object v14, Lt12;->nn:Lt12;
+
+    .line 102
+    .line 103
+    new-instance v1, Lt12;
+
+    .line 104
+    .line 105
+    const-string v2, "OPP_THREAT"
+
+    .line 106
+    .line 107
+    const/4 v3, 0x6
+
+    .line 108
+    const-string v4, "opp_threat"
+
+    .line 109
+    .line 110
+    const/16 v6, 0x48
+
+    .line 111
+    .line 112
+    invoke-direct/range {v1 .. v9}, Lt12;-><init>(Ljava/lang/String;ILjava/lang/String;Ls12;IIII)V
+
+    .line 113
+    .line 114
+    .line 115
+    sput-object v1, Lt12;->oo:Lt12;
+
+    .line 116
+    .line 117
+    new-instance v8, Lt12;
+
+    .line 118
+    .line 119
+    sget-object v19, Ls12;->d:Ls12;
+
+    .line 120
+    .line 121
+    const/16 v22, 0x0
+
+    .line 122
+    .line 123
+    const/16 v23, 0x0
+
+    .line 124
+    .line 125
+    const-string v16, "STRONG_MOVE"
+
+    .line 126
+    .line 127
+    const/16 v17, 0x7
+
+    .line 128
+    .line 129
+    const-string v18, "strong_move"
+
+    .line 130
+    .line 131
+    const/16 v20, 0x46
+
+    .line 132
+    .line 133
+    const/16 v21, 0x0
+
+    .line 134
+    .line 135
+    move-object v15, v8
+
+    .line 136
+    invoke-direct/range {v15 .. v23}, Lt12;-><init>(Ljava/lang/String;ILjava/lang/String;Ls12;IIII)V
+
+    .line 137
+    .line 138
+    .line 139
+    sput-object v8, Lt12;->pp:Lt12;
+
+    .line 140
+    .line 141
+    new-instance v9, Lt12;
+
+    .line 142
+    .line 143
+    const/16 v22, 0x2
+
+    .line 144
+    .line 145
+    const-string v16, "ENEMY_LOOSE"
+
+    .line 146
+    .line 147
+    const/16 v17, 0x8
+
+    .line 148
+    .line 149
+    const-string v18, "enemy_loose"
+
+    .line 150
+    .line 151
+    const/16 v20, 0x41
+
+    .line 152
+    .line 153
+    move-object v15, v9
+
+    .line 154
+    invoke-direct/range {v15 .. v23}, Lt12;-><init>(Ljava/lang/String;ILjava/lang/String;Ls12;IIII)V
+
+    .line 155
+    .line 156
+    .line 157
+    sput-object v9, Lt12;->qq:Lt12;
+
+    .line 158
+    .line 159
+    new-instance v15, Lt12;
+
+    .line 160
+    .line 161
+    const/16 v22, 0x0
+
+    .line 162
+    .line 163
+    const/16 v23, 0x2
+
+    .line 164
+    .line 165
+    const-string v16, "PIN_ENEMY"
+
+    .line 166
+    .line 167
+    const/16 v17, 0x9
+
+    .line 168
+    .line 169
+    const-string v18, "pin_enemy"
+
+    .line 170
+    .line 171
+    const/16 v20, 0x3c
+
+    .line 172
+    .line 173
+    const/16 v21, 0x4
+
+    .line 174
+    .line 175
+    invoke-direct/range {v15 .. v23}, Lt12;-><init>(Ljava/lang/String;ILjava/lang/String;Ls12;IIII)V
+
+    .line 176
+    .line 177
+    .line 178
+    sput-object v15, Lt12;->rr:Lt12;
+
+    .line 179
+    .line 180
+    new-instance v16, Lt12;
+
+    .line 181
+    .line 182
+    sget-object v21, Ls12;->e:Ls12;
+
+    .line 183
+    .line 184
+    const/16 v23, 0x0
+
+    .line 185
+    .line 186
+    const/16 v24, 0x3
+
+    .line 187
+    .line 188
+    const-string v17, "CASTLE"
+
+    .line 189
+    .line 190
+    const/16 v18, 0xa
+
+    .line 191
+    .line 192
+    const-string v19, "castle"
+
+    .line 193
+    .line 194
+    move-object/from16 v20, v21
+
+    .line 195
+    .line 196
+    const/16 v21, 0x32
+
+    .line 197
+    .line 198
+    const/16 v22, 0x3
+
+    .line 199
+    .line 200
+    invoke-direct/range {v16 .. v24}, Lt12;-><init>(Ljava/lang/String;ILjava/lang/String;Ls12;IIII)V
+
+    .line 201
+    .line 202
+    .line 203
+    move-object/from16 v21, v20
+
+    .line 204
+    .line 205
+    sput-object v16, Lt12;->ss:Lt12;
+
+    .line 206
+    .line 207
+    new-instance v17, Lt12;
+
+    .line 208
+    .line 209
+    const/16 v24, 0x0
+
+    .line 210
+    .line 211
+    const/16 v25, 0x2
+
+    .line 212
+    .line 213
+    const-string v18, "DEVELOP"
+
+    .line 214
+    .line 215
+    const/16 v19, 0xb
+
+    .line 216
+    .line 217
+    const-string v20, "develop"
+
+    .line 218
+    .line 219
+    const/16 v22, 0x28
+
+    .line 220
+    .line 221
+    const/16 v23, 0x3
+
+    .line 222
+    .line 223
+    invoke-direct/range {v17 .. v25}, Lt12;-><init>(Ljava/lang/String;ILjava/lang/String;Ls12;IIII)V
+
+    .line 224
+    .line 225
+    .line 226
+    move-object v4, v12
+
+    .line 227
+    move-object/from16 v12, v17
+
+    .line 228
+    .line 229
+    sput-object v12, Lt12;->tt:Lt12;
+
+    .line 230
+    .line 231
+    new-instance v17, Lt12;
+
+    .line 232
+    .line 233
+    const/16 v25, 0x3
+
+    .line 234
+    .line 235
+    const-string v18, "OPEN_FILE_ROOK"
+
+    .line 236
+    .line 237
+    const/16 v19, 0xc
+
+    .line 238
+    .line 239
+    const-string v20, "open_file_rook"
+
+    .line 240
+    .line 241
+    const/16 v22, 0x23
+
+    .line 242
+    .line 243
+    const/16 v23, 0x4
+
+    .line 244
+    .line 245
+    invoke-direct/range {v17 .. v25}, Lt12;-><init>(Ljava/lang/String;ILjava/lang/String;Ls12;IIII)V
+
+    .line 246
+    .line 247
+    .line 248
+    move-object v5, v13
+
+    .line 249
+    move-object/from16 v13, v17
+
+    .line 250
+    .line 251
+    sput-object v13, Lt12;->uu:Lt12;
+
+    .line 252
+    .line 253
+    new-instance v17, Lt12;
+
+    .line 254
+    .line 255
+    const/16 v25, 0x0
+
+    .line 256
+    .line 257
+    const-string v18, "PASSED_PAWN_OWN"
+
+    .line 258
+    .line 259
+    const/16 v19, 0xd
+
+    .line 260
+    .line 261
+    const-string v20, "passed_pawn_own"
+
+    .line 262
+    .line 263
+    const/16 v22, 0x1e
+
+    .line 264
+    .line 265
+    invoke-direct/range {v17 .. v25}, Lt12;-><init>(Ljava/lang/String;ILjava/lang/String;Ls12;IIII)V
+
+    .line 266
+    .line 267
+    .line 268
+    move-object v6, v14
+
+    .line 269
+    move-object/from16 v14, v17
+
+    .line 270
+    .line 271
+    sput-object v14, Lt12;->vv:Lt12;
+
+    .line 272
+    .line 273
+    new-instance v17, Lt12;
+
+    .line 274
+    .line 275
+    const-string v18, "PASSED_PAWN_ENEMY"
+
+    .line 276
+    .line 277
+    const/16 v19, 0xe
+
+    .line 278
+    .line 279
+    const-string v20, "passed_pawn_enemy"
+
+    .line 280
+    .line 281
+    const/16 v22, 0x2d
+
+    .line 282
+    .line 283
+    const/16 v23, 0x3
+
+    .line 284
+    .line 285
+    invoke-direct/range {v17 .. v25}, Lt12;-><init>(Ljava/lang/String;ILjava/lang/String;Ls12;IIII)V
+
+    .line 286
+    .line 287
+    .line 288
+    move-object v2, v10
+
+    .line 289
+    move-object v10, v15
+
+    .line 290
+    move-object/from16 v15, v17
+
+    .line 291
+    .line 292
+    sput-object v15, Lt12;->ww:Lt12;
+
+    .line 293
+    .line 294
+    new-instance v17, Lt12;
+
+    .line 295
+    .line 296
+    const/16 v25, 0x3
+
+    .line 297
+    .line 298
+    const-string v18, "TRADE_WHEN_AHEAD"
+
+    .line 299
+    .line 300
+    const/16 v19, 0xf
+
+    .line 301
+    .line 302
+    const-string v20, "trade_when_ahead"
+
+    .line 303
+    .line 304
+    const/16 v22, 0x19
+
+    .line 305
+    .line 306
+    const/16 v23, 0x5
+
+    .line 307
+    .line 308
+    invoke-direct/range {v17 .. v25}, Lt12;-><init>(Ljava/lang/String;ILjava/lang/String;Ls12;IIII)V
+
+    .line 309
+    .line 310
+    .line 311
+    move-object v3, v11
+
+    .line 312
+    move-object/from16 v11, v16
+
+    .line 313
+    .line 314
+    move-object/from16 v16, v17
+
+    .line 315
+    .line 316
+    sput-object v16, Lt12;->xx:Lt12;
+
+    .line 317
+    .line 318
+    new-instance v17, Lt12;
+
+    .line 319
+    .line 320
+    const/16 v25, 0x2
+
+    .line 321
+    .line 322
+    const-string v18, "KING_ACTIVATE"
+
+    .line 323
+    .line 324
+    const/16 v19, 0x10
+
+    .line 325
+    .line 326
+    const-string v20, "king_activate"
+
+    .line 327
+    .line 328
+    const/16 v22, 0x14
+
+    .line 329
+    .line 330
+    invoke-direct/range {v17 .. v25}, Lt12;-><init>(Ljava/lang/String;ILjava/lang/String;Ls12;IIII)V
+
+    .line 331
+    .line 332
+    .line 333
+    sput-object v17, Lt12;->yy:Lt12;
+
+    .line 334
+    .line 335
+    move-object v7, v1
+
+    .line 336
+    move-object v1, v0
+
+    .line 337
+    filled-new-array/range {v1 .. v17}, [Lt12;
+
+    .line 338
+    .line 339
+    .line 340
+    move-result-object v0
+
+    .line 341
+    sput-object v0, Lt12;->zz:[Lt12;
+
+    .line 342
+    .line 343
     return-void
 .end method
 
-
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 4
+.method public constructor <init>(Ljava/lang/String;ILjava/lang/String;Ls12;IIII)V
+    .locals 0
 
     .line 1
-    if-eq p0, p1, :cond_1
+    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 2
     .line 3
-    instance-of v0, p1, Lt12;
-
     .line 4
+    iput-object p3, p0, Lt12;->c:Ljava/lang/String;
+
     .line 5
-    if-eqz v0, :cond_0
-
     .line 6
+    iput-object p4, p0, Lt12;->d:Ls12;
+
     .line 7
-    check-cast p1, Lt12;
-
     .line 8
+    iput-byte p5, p0, Lt12;->e:B
+
     .line 9
-    iget-object v0, p0, Lt12;->a:Lgc0;
-
     .line 10
+    iput-byte p6, p0, Lt12;->f:B
+
     .line 11
-    iget-object v1, p1, Lt12;->a:Lgc0;
-
     .line 12
-    .line 13
-    invoke-virtual {v0, v1}, Lgc0;->equals(Ljava/lang/Object;)Z
+    iput-byte p7, p0, Lt12;->g:B
 
+    .line 13
     .line 14
+    iput-byte p8, p0, Lt12;->h:B
+
     .line 15
     .line 16
-    move-result v0
-
-    .line 17
-    if-eqz v0, :cond_0
-
-    .line 18
-    .line 19
-    iget-wide v0, p0, Lt12;->b:D
-
-    .line 20
-    .line 21
-    iget-wide v2, p1, Lt12;->b:D
-
-    .line 22
-    .line 23
-    invoke-static {v0, v1, v2, v3}, Ljava/lang/Double;->compare(DD)I
-
-    .line 24
-    .line 25
-    .line 26
-    move-result v0
-
-    .line 27
-    if-nez v0, :cond_0
-
-    .line 28
-    .line 29
-    iget-object v0, p0, Lt12;->c:Lt41;
-
-    .line 30
-    .line 31
-    iget-object v1, p1, Lt12;->c:Lt41;
-
-    .line 32
-    .line 33
-    invoke-virtual {v0, v1}, Lt41;->equals(Ljava/lang/Object;)Z
-
-    .line 34
-    .line 35
-    .line 36
-    move-result v0
-
-    .line 37
-    if-eqz v0, :cond_0
-
-    .line 38
-    .line 39
-    iget-boolean v0, p0, Lt12;->d:Z
-
-    .line 40
-    .line 41
-    iget-boolean v1, p1, Lt12;->d:Z
-
-    .line 42
-    .line 43
-    if-ne v0, v1, :cond_0
-
-    .line 44
-    .line 45
-    iget-wide v0, p0, Lt12;->e:D
-
-    .line 46
-    .line 47
-    iget-wide p0, p1, Lt12;->e:D
-
-    .line 48
-    .line 49
-    invoke-static {v0, v1, p0, p1}, Ljava/lang/Double;->compare(DD)I
-
-    .line 50
-    .line 51
-    .line 52
-    move-result p0
-
-    .line 53
-    if-eqz p0, :cond_1
-
-    .line 54
-    .line 55
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 56
-    return p0
-
-    .line 57
-    :cond_1
-    const/4 p0, 0x1
-
-    .line 58
-    return p0
+    return-void
 .end method
 
-.method public final hashCode()I
-    .locals 4
+.method public static valueOf(Ljava/lang/String;)Lt12;
+    .locals 1
 
     .line 1
-    iget-object v0, p0, Lt12;->a:Lgc0;
+    const-class v0, Lt12;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lgc0;->hashCode()I
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
     .line 4
     .line 5
     .line 6
-    move-result v0
-
-    .line 7
-    const/16 v1, 0x1f
-
-    .line 8
-    .line 9
-    mul-int/2addr v0, v1
-
-    .line 10
-    iget-wide v2, p0, Lt12;->b:D
-
-    .line 11
-    .line 12
-    invoke-static {v2, v3, v0, v1}, Lfy1;->d(DII)I
-
-    .line 13
-    .line 14
-    .line 15
-    move-result v0
-
-    .line 16
-    iget-object v2, p0, Lt12;->c:Lt41;
-
-    .line 17
-    .line 18
-    invoke-virtual {v2}, Lt41;->hashCode()I
-
-    .line 19
-    .line 20
-    .line 21
-    move-result v2
-
-    .line 22
-    add-int/2addr v2, v0
-
-    .line 23
-    mul-int/2addr v2, v1
-
-    .line 24
-    iget-boolean v0, p0, Lt12;->d:Z
-
-    .line 25
-    .line 26
-    invoke-static {v2, v1, v0}, Lfy1;->e(IIZ)I
-
-    .line 27
-    .line 28
-    .line 29
-    move-result v0
-
-    .line 30
-    iget-wide v1, p0, Lt12;->e:D
-
-    .line 31
-    .line 32
-    invoke-static {v1, v2}, Ljava/lang/Double;->hashCode(D)I
-
-    .line 33
-    .line 34
-    .line 35
-    move-result p0
-
-    .line 36
-    add-int/2addr p0, v0
-
-    .line 37
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 3
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "Candidate(line="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object v1, p0, Lt12;->a:Lgc0;
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    const-string v1, ", loss="
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    iget-wide v1, p0, Lt12;->b:D
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
-
-    .line 21
-    .line 22
-    .line 23
-    const-string v1, ", f="
-
-    .line 24
-    .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 26
-    .line 27
-    .line 28
-    iget-object v1, p0, Lt12;->c:Lt41;
-
-    .line 29
-    .line 30
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 31
-    .line 32
-    .line 33
-    const-string v1, ", attack="
-
-    .line 34
-    .line 35
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 36
-    .line 37
-    .line 38
-    iget-boolean v1, p0, Lt12;->d:Z
-
-    .line 39
-    .line 40
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    .line 41
-    .line 42
-    .line 43
-    const-string v1, ", score="
-
-    .line 44
-    .line 45
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 46
-    .line 47
-    .line 48
-    iget-wide v1, p0, Lt12;->e:D
-
-    .line 49
-    .line 50
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
-
-    .line 51
-    .line 52
-    .line 53
-    const-string p0, ")"
-
-    .line 54
-    .line 55
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 56
-    .line 57
-    .line 58
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 59
-    .line 60
-    .line 61
     move-result-object p0
 
-    .line 62
+    .line 7
+    check-cast p0, Lt12;
+
+    .line 8
+    .line 9
     return-object p0
+.end method
+
+.method public static values()[Lt12;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lt12;->zz:[Lt12;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lt12;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

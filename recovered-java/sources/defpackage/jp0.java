@@ -1,18 +1,14 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class jp0 {
     public final String a;
-    public final String b;
-    public final boolean c;
-    public final int d;
+    public final Boolean b;
 
-    public jp0(int i, String str, String str2, boolean z) {
+    public jp0(String str, Boolean bool) {
         this.a = str;
-        this.b = str2;
-        this.c = z;
-        this.d = i;
+        this.b = bool;
     }
 
     public final boolean equals(Object obj) {
@@ -23,22 +19,17 @@ public final class jp0 {
             return false;
         }
         jp0 jp0Var = (jp0) obj;
-        return yq0.a(this.a, jp0Var.a) && yq0.a(this.b, jp0Var.b) && this.c == jp0Var.c && this.d == jp0Var.d;
+        return zq0.a(this.a, jp0Var.a) && zq0.a(this.b, jp0Var.b);
     }
 
     public final int hashCode() {
         String str = this.a;
         int iHashCode = (str == null ? 0 : str.hashCode()) * 31;
-        String str2 = this.b;
-        return Integer.hashCode(this.d) + fy1.e((iHashCode + (str2 != null ? str2.hashCode() : 0)) * 31, 31, this.c);
+        Boolean bool = this.b;
+        return iHashCode + (bool != null ? bool.hashCode() : 0);
     }
 
     public final String toString() {
-        StringBuilder sbSs = uj0.ss("RuleNode(id=", this.a, ", text=", this.b, ", visible=");
-        sbSs.append(this.c);
-        sbSs.append(", parent=");
-        sbSs.append(this.d);
-        sbSs.append(")");
-        return sbSs.toString();
+        return "MenuSelection(rules=" + this.a + ", capturesOptional=" + this.b + ")";
     }
 }

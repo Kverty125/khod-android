@@ -1,32 +1,111 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import android.text.TextUtils;
+import java.util.ArrayList;
+import org.json.JSONArray;
+import org.json.JSONObject;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class nm1 {
-    public static final nm1 c;
-    public static final nm1 d;
-    public static final nm1 e;
-    public static final /* synthetic */ nm1[] f;
+    public final String a;
+    public final JSONObject b;
+    public final String c;
+    public final String d;
+    public final String e;
+    public final String f;
+    public final String g;
+    public final ArrayList h;
+    public final ArrayList ii;
 
-    static {
-        nm1 nm1Var = new nm1("STOPS", 0);
-        c = nm1Var;
-        nm1 nm1Var2 = new nm1("AT_END", 1);
-        d = nm1Var2;
-        nm1 nm1Var3 = new nm1("CONTINUES_AS_KING", 2);
-        e = nm1Var3;
-        nm1[] nm1VarArr = {nm1Var, nm1Var2, nm1Var3};
-        f = nm1VarArr;
-        r40.qq(nm1VarArr);
+    public nm1(String str) {
+        this.a = str;
+        JSONObject jSONObject = new JSONObject(str);
+        this.b = jSONObject;
+        String strOptString = jSONObject.optString("productId");
+        this.c = strOptString;
+        String strOptString2 = jSONObject.optString("type");
+        this.d = strOptString2;
+        if (TextUtils.isEmpty(strOptString)) {
+            n40.qq("Product id cannot be empty.");
+            throw null;
+        }
+        if (TextUtils.isEmpty(strOptString2)) {
+            n40.qq("Product type cannot be empty.");
+            throw null;
+        }
+        this.e = jSONObject.optString("title");
+        jSONObject.optString("name");
+        jSONObject.optString("description");
+        jSONObject.optString("packageDisplayName");
+        jSONObject.optString("iconUrl");
+        this.f = jSONObject.optString("skuDetailsToken");
+        this.g = jSONObject.optString("serializedDocid");
+        JSONArray jSONArrayOptJSONArray = jSONObject.optJSONArray("subscriptionOfferDetails");
+        if (jSONArrayOptJSONArray != null) {
+            ArrayList arrayList = new ArrayList();
+            for (int i = 0; i < jSONArrayOptJSONArray.length(); i++) {
+                arrayList.add(new mm1(jSONArrayOptJSONArray.getJSONObject(i)));
+            }
+            this.h = arrayList;
+        } else {
+            this.h = (strOptString2.equals("subs") || strOptString2.equals("play_pass_subs")) ? new ArrayList() : null;
+        }
+        JSONObject jSONObjectOptJSONObject = this.b.optJSONObject("oneTimePurchaseOfferDetails");
+        JSONArray jSONArrayOptJSONArray2 = this.b.optJSONArray("oneTimePurchaseOfferDetailsList");
+        ArrayList arrayList2 = new ArrayList();
+        if (jSONArrayOptJSONArray2 != null) {
+            for (int i2 = 0; i2 < jSONArrayOptJSONArray2.length(); i2++) {
+                arrayList2.add(new km1(jSONArrayOptJSONArray2.getJSONObject(i2)));
+            }
+            this.ii = arrayList2;
+            return;
+        }
+        if (jSONObjectOptJSONObject == null) {
+            this.ii = null;
+        } else {
+            arrayList2.add(new km1(jSONObjectOptJSONObject));
+            this.ii = arrayList2;
+        }
     }
 
-    public static nm1 valueOf(String str) {
-        return (nm1) Enum.valueOf(nm1.class, str);
+    public final km1 a() {
+        ArrayList arrayList = this.ii;
+        if (arrayList == null || arrayList.isEmpty()) {
+            return null;
+        }
+        return (km1) arrayList.get(0);
     }
 
-    public static nm1[] values() {
-        return (nm1[]) f.clone();
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj instanceof nm1) {
+            return TextUtils.equals(this.a, ((nm1) obj).a);
+        }
+        return false;
+    }
+
+    public final int hashCode() {
+        return this.a.hashCode();
+    }
+
+    public final String toString() {
+        String string = this.b.toString();
+        String strValueOf = String.valueOf(this.h);
+        StringBuilder sb = new StringBuilder("ProductDetails{jsonString='");
+        vj0.vv(sb, this.a, "', parsedJson=", string, ", productId='");
+        sb.append(this.c);
+        sb.append("', productType='");
+        sb.append(this.d);
+        sb.append("', title='");
+        sb.append(this.e);
+        sb.append("', productDetailsToken='");
+        sb.append(this.f);
+        sb.append("', subscriptionOfferDetails=");
+        sb.append(strValueOf);
+        sb.append("}");
+        return sb.toString();
     }
 }

@@ -1,165 +1,92 @@
-.class public Lv90;
+.class public abstract Lv90;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# virtual methods
-.method public a(Landroid/view/Window;)V
-    .locals 0
+# direct methods
+.method public static a(Landroid/content/Context;Landroid/util/AttributeSet;)Landroid/widget/EdgeEffect;
+    .locals 1
 
     .line 1
-    return-void
+    :try_start_0
+    new-instance v0, Landroid/widget/EdgeEffect;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p0, p1}, Landroid/widget/EdgeEffect;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 4
+    .line 5
+    .line 6
+    return-object v0
+
+    .line 7
+    :catchall_0
+    new-instance p1, Landroid/widget/EdgeEffect;
+
+    .line 8
+    .line 9
+    invoke-direct {p1, p0}, Landroid/widget/EdgeEffect;-><init>(Landroid/content/Context;)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-object p1
 .end method
 
-.method public b(Landroidx/activity/SystemBarStyle;Landroidx/activity/SystemBarStyle;Landroid/view/Window;Landroid/view/View;ZZ)V
+.method public static b(Landroid/widget/EdgeEffect;)F
     .locals 0
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    :try_start_0
+    invoke-virtual {p0}, Landroid/widget/EdgeEffect;->getDistance()F
 
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    move-result p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 5
+    return p0
+
     .line 6
-    .line 7
-    invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 8
-    .line 9
-    .line 10
-    invoke-virtual {p4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 11
-    .line 12
-    .line 13
+    :catchall_0
     const/4 p0, 0x0
 
-    .line 14
-    invoke-static {p3, p0}, Lkm2;->b3(Landroid/view/Window;Z)V
+    .line 7
+    return p0
+.end method
 
-    .line 15
-    .line 16
-    .line 17
-    if-eqz p5, :cond_0
+.method public static c(Landroid/widget/EdgeEffect;FF)F
+    .locals 0
 
-    .line 18
-    .line 19
-    iget p0, p1, Landroidx/activity/SystemBarStyle;->b:I
+    .line 1
+    :try_start_0
+    invoke-virtual {p0, p1, p2}, Landroid/widget/EdgeEffect;->onPullDistance(FF)F
 
-    .line 20
-    .line 21
-    goto :goto_0
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 22
-    :cond_0
-    iget p0, p1, Landroidx/activity/SystemBarStyle;->a:I
+    .line 5
+    return p0
 
-    .line 23
-    .line 24
-    :goto_0
-    invoke-virtual {p3, p0}, Landroid/view/Window;->setStatusBarColor(I)V
+    .line 6
+    :catchall_0
+    invoke-virtual {p0, p1, p2}, Landroid/widget/EdgeEffect;->onPull(FF)V
 
-    .line 25
-    .line 26
-    .line 27
-    if-eqz p6, :cond_1
+    .line 7
+    .line 8
+    .line 9
+    const/4 p0, 0x0
 
-    .line 28
-    .line 29
-    iget p0, p2, Landroidx/activity/SystemBarStyle;->b:I
-
-    .line 30
-    .line 31
-    goto :goto_1
-
-    .line 32
-    :cond_1
-    iget p0, p2, Landroidx/activity/SystemBarStyle;->a:I
-
-    .line 33
-    .line 34
-    :goto_1
-    invoke-virtual {p3, p0}, Landroid/view/Window;->setNavigationBarColor(I)V
-
-    .line 35
-    .line 36
-    .line 37
-    sget p0, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    .line 38
-    .line 39
-    const/16 p1, 0x23
-
-    .line 40
-    .line 41
-    if-lt p0, p1, :cond_2
-
-    .line 42
-    .line 43
-    new-instance p0, Lbh2;
-
-    .line 44
-    .line 45
-    invoke-direct {p0, p3}, Lah2;-><init>(Landroid/view/Window;)V
-
-    .line 46
-    .line 47
-    .line 48
-    goto :goto_2
-
-    .line 49
-    :cond_2
-    const/16 p1, 0x1e
-
-    .line 50
-    .line 51
-    if-lt p0, p1, :cond_3
-
-    .line 52
-    .line 53
-    new-instance p0, Lah2;
-
-    .line 54
-    .line 55
-    invoke-direct {p0, p3}, Lah2;-><init>(Landroid/view/Window;)V
-
-    .line 56
-    .line 57
-    .line 58
-    goto :goto_2
-
-    .line 59
-    :cond_3
-    new-instance p0, Lyg2;
-
-    .line 60
-    .line 61
-    invoke-direct {p0, p3}, Lyg2;-><init>(Landroid/view/Window;)V
-
-    .line 62
-    .line 63
-    .line 64
-    :goto_2
-    xor-int/lit8 p5, p5, 0x1
-
-    .line 65
-    .line 66
-    invoke-virtual {p0, p5}, Lwr;->c3(Z)V
-
-    .line 67
-    .line 68
-    .line 69
-    xor-int/lit8 p6, p6, 0x1
-
-    .line 70
-    .line 71
-    invoke-virtual {p0, p6}, Lwr;->c2(Z)V
-
-    .line 72
-    .line 73
-    .line 74
-    return-void
+    .line 10
+    return p0
 .end method

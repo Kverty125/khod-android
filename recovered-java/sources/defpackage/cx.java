@@ -1,35 +1,21 @@
 package defpackage;
 
-import android.graphics.RectF;
-import java.util.Arrays;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class cx implements j20 {
-    public final float a;
+public final class cx extends pr0 implements bx {
+    public final xr0 h;
 
-    public cx(float f) {
-        this.a = f;
+    public cx(xr0 xr0Var) {
+        this.h = xr0Var;
     }
 
-    @Override // defpackage.j20
-    public final float a(RectF rectF) {
-        float fMin = Math.min(rectF.width() / 2.0f, rectF.height() / 2.0f);
-        float f = this.a;
-        if (f < 0.0f) {
-            return 0.0f;
-        }
-        return f > fMin ? fMin : f;
+    @Override // defpackage.bx
+    public final boolean c(Throwable th) {
+        return ll().xx(th);
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        return (obj instanceof cx) && this.a == ((cx) obj).a;
-    }
-
-    public final int hashCode() {
-        return Arrays.hashCode(new Object[]{Float.valueOf(this.a)});
+    @Override // defpackage.wq0
+    public final void d(Throwable th) {
+        this.h.tt(ll());
     }
 }

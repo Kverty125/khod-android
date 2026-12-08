@@ -1,6 +1,6 @@
 .class public final Lcom/chess/assistant/home/CoordinatesActivity;
-.super Ll4;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Lm4;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # static fields
@@ -8,7 +8,7 @@
 
 
 # instance fields
-.field public a1:Lfb0;
+.field public a1:Lgb0;
 
 .field public a2:Landroid/widget/TextView;
 
@@ -32,7 +32,7 @@
     .locals 1
 
     .line 1
-    invoke-direct {p0}, Ll4;-><init>()V
+    invoke-direct {p0}, Lm4;-><init>()V
 
     .line 2
     .line 3
@@ -104,7 +104,7 @@
 
     .line 21
     :cond_0
-    sget v0, Ly4;->d:I
+    sget v0, Lz4;->d:I
 
     .line 22
     .line 23
@@ -112,13 +112,13 @@
 
     .line 24
     .line 25
-    invoke-static {v2}, Ly4;->kk(I)V
+    invoke-static {v2}, Lz4;->kk(I)V
 
     .line 26
     .line 27
     .line 28
     :cond_1
-    invoke-super {p0, p1}, Ll4;->attachBaseContext(Landroid/content/Context;)V
+    invoke-super {p0, p1}, Lm4;->attachBaseContext(Landroid/content/Context;)V
 
     .line 29
     .line 30
@@ -130,7 +130,7 @@
     .locals 10
 
     .line 1
-    invoke-super {p0, p1}, Ll4;->onCreate(Landroid/os/Bundle;)V
+    invoke-super {p0, p1}, Lm4;->onCreate(Landroid/os/Bundle;)V
 
     .line 2
     .line 3
@@ -193,7 +193,7 @@
     move-result-object v3
 
     .line 34
-    invoke-static {p0, v3}, Lz90;->e0(Landroid/content/Context;Ljava/lang/Integer;)I
+    invoke-static {p0, v3}, Laa0;->e0(Landroid/content/Context;Ljava/lang/Integer;)I
 
     .line 35
     .line 36
@@ -213,7 +213,7 @@
     move-result-object v5
 
     .line 44
-    invoke-static {p0, v5}, Lz90;->e0(Landroid/content/Context;Ljava/lang/Integer;)I
+    invoke-static {p0, v5}, Laa0;->e0(Landroid/content/Context;Ljava/lang/Integer;)I
 
     .line 45
     .line 46
@@ -221,7 +221,7 @@
     move-result v5
 
     .line 48
-    invoke-static {p0, v3}, Lz90;->e0(Landroid/content/Context;Ljava/lang/Integer;)I
+    invoke-static {p0, v3}, Laa0;->e0(Landroid/content/Context;Ljava/lang/Integer;)I
 
     .line 49
     .line 50
@@ -241,7 +241,7 @@
     move-result-object v6
 
     .line 58
-    invoke-static {p0, v6}, Lz90;->e0(Landroid/content/Context;Ljava/lang/Integer;)I
+    invoke-static {p0, v6}, Laa0;->e0(Landroid/content/Context;Ljava/lang/Integer;)I
 
     .line 59
     .line 60
@@ -254,28 +254,28 @@
     .line 63
     .line 64
     .line 65
-    new-instance v3, Lv7;
+    new-instance v3, Lw7;
 
     .line 66
     .line 67
     const/4 v4, 0x7
 
     .line 68
-    invoke-direct {v3, p0, v4}, Lv7;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v3, p0, v4}, Lw7;-><init>(Ljava/lang/Object;B)V
 
     .line 69
     .line 70
     .line 71
-    sget-object v4, Lle2;->a:Ljava/util/WeakHashMap;
+    sget-object v4, Lff2;->a:Ljava/util/WeakHashMap;
 
     .line 72
     .line 73
-    invoke-static {p1, v3}, Lde2;->ii(Landroid/view/View;Lhd1;)V
+    invoke-static {p1, v3}, Lxe2;->ii(Landroid/view/View;Lmd1;)V
 
     .line 74
     .line 75
     .line 76
-    const v3, 0x7f120600
+    const v3, 0x7f120601
 
     .line 77
     .line 78
@@ -293,19 +293,19 @@
     .line 84
     .line 85
     .line 86
-    new-instance v4, Lz10;
+    new-instance v4, La20;
 
     .line 87
     .line 88
     const/4 v5, 0x0
 
     .line 89
-    invoke-direct {v4, p0, v5}, Lz10;-><init>(Lcom/chess/assistant/home/CoordinatesActivity;B)V
+    invoke-direct {v4, p0, v5}, La20;-><init>(Lcom/chess/assistant/home/CoordinatesActivity;B)V
 
     .line 90
     .line 91
     .line 92
-    invoke-static {p0, v3, v4}, Lz90;->t0(Ll4;Ljava/lang/String;Lgk0;)Landroid/widget/LinearLayout;
+    invoke-static {p0, v3, v4}, Laa0;->s0(Lm4;Ljava/lang/String;Lhk0;)Landroid/widget/LinearLayout;
 
     .line 93
     .line 94
@@ -318,7 +318,7 @@
     .line 97
     .line 98
     .line 99
-    const v3, 0x7f12068e
+    const v3, 0x7f12068f
 
     .line 100
     .line 101
@@ -331,16 +331,16 @@
     move-result-object v3
 
     .line 106
-    new-instance v4, Lyg1;
+    new-instance v4, Ldh1;
 
     .line 107
     .line 108
-    invoke-direct {v4, v3, v0}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v4, v3, v0}, Ldh1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 109
     .line 110
     .line 111
-    const v3, 0x7f12068d
+    const v3, 0x7f12068e
 
     .line 112
     .line 113
@@ -353,16 +353,16 @@
     move-result-object v3
 
     .line 118
-    new-instance v6, Lyg1;
+    new-instance v6, Ldh1;
 
     .line 119
     .line 120
-    invoke-direct {v6, v3, v0}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v6, v3, v0}, Ldh1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 121
     .line 122
     .line 123
-    filled-new-array {v4, v6}, [Lyg1;
+    filled-new-array {v4, v6}, [Ldh1;
 
     .line 124
     .line 125
@@ -370,7 +370,7 @@
     move-result-object v3
 
     .line 127
-    invoke-static {v3}, Luy;->h3([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v3}, Lvy;->h3([Ljava/lang/Object;)Ljava/util/List;
 
     .line 128
     .line 129
@@ -378,16 +378,16 @@
     move-result-object v3
 
     .line 131
-    new-instance v4, La20;
+    new-instance v4, Lb20;
 
     .line 132
     .line 133
-    invoke-direct {v4, p0, v5}, La20;-><init>(Lcom/chess/assistant/home/CoordinatesActivity;B)V
+    invoke-direct {v4, p0, v5}, Lb20;-><init>(Lcom/chess/assistant/home/CoordinatesActivity;B)V
 
     .line 134
     .line 135
     .line 136
-    invoke-static {p0, v3, v5, v4}, Lz90;->L(Ll4;Ljava/util/List;ILrk0;)Landroid/widget/LinearLayout;
+    invoke-static {p0, v3, v5, v4}, Laa0;->K(Lm4;Ljava/util/List;ILsk0;)Landroid/widget/LinearLayout;
 
     .line 137
     .line 138
@@ -403,7 +403,7 @@
 
     .line 143
     .line 144
-    invoke-static {p0, v4, v5, v5, v6}, Lz90;->he(Landroid/content/Context;IIII)Landroid/widget/LinearLayout$LayoutParams;
+    invoke-static {p0, v4, v5, v5, v6}, Laa0;->we(Landroid/content/Context;IIII)Landroid/widget/LinearLayout$LayoutParams;
 
     .line 145
     .line 146
@@ -433,7 +433,7 @@
 
     .line 159
     .line 160
-    invoke-static {p0, v8, v9, v3, v7}, Lz90;->X(Landroid/content/Context;Ljava/lang/CharSequence;FII)Landroid/widget/TextView;
+    invoke-static {p0, v8, v9, v3, v7}, Laa0;->W(Landroid/content/Context;Ljava/lang/CharSequence;FII)Landroid/widget/TextView;
 
     .line 161
     .line 162
@@ -454,7 +454,7 @@
 
     .line 170
     .line 171
-    invoke-static {p0, v2, v5, v5, v6}, Lz90;->he(Landroid/content/Context;IIII)Landroid/widget/LinearLayout$LayoutParams;
+    invoke-static {p0, v2, v5, v5, v6}, Laa0;->we(Landroid/content/Context;IIII)Landroid/widget/LinearLayout$LayoutParams;
 
     .line 172
     .line 173
@@ -480,7 +480,7 @@
 
     .line 184
     .line 185
-    invoke-static {p0, v8, v9, v2, v3}, Lz90;->X(Landroid/content/Context;Ljava/lang/CharSequence;FII)Landroid/widget/TextView;
+    invoke-static {p0, v8, v9, v2, v3}, Laa0;->W(Landroid/content/Context;Ljava/lang/CharSequence;FII)Landroid/widget/TextView;
 
     .line 186
     .line 187
@@ -500,7 +500,7 @@
     const/4 v3, 0x6
 
     .line 195
-    invoke-static {p0, v3, v5, v5, v6}, Lz90;->he(Landroid/content/Context;IIII)Landroid/widget/LinearLayout$LayoutParams;
+    invoke-static {p0, v3, v5, v5, v6}, Laa0;->we(Landroid/content/Context;IIII)Landroid/widget/LinearLayout$LayoutParams;
 
     .line 196
     .line 197
@@ -513,25 +513,25 @@
     .line 200
     .line 201
     .line 202
-    new-instance v2, Lfb0;
+    new-instance v2, Lgb0;
 
     .line 203
     .line 204
-    new-instance v3, La20;
+    new-instance v3, Lb20;
 
     .line 205
     .line 206
-    invoke-direct {v3, p0, v1}, La20;-><init>(Lcom/chess/assistant/home/CoordinatesActivity;B)V
+    invoke-direct {v3, p0, v1}, Lb20;-><init>(Lcom/chess/assistant/home/CoordinatesActivity;B)V
 
     .line 207
     .line 208
     .line 209
-    invoke-direct {v2, p0, v3}, Lfb0;-><init>(Lcom/chess/assistant/home/CoordinatesActivity;La20;)V
+    invoke-direct {v2, p0, v3}, Lgb0;-><init>(Lcom/chess/assistant/home/CoordinatesActivity;Lb20;)V
 
     .line 210
     .line 211
     .line 212
-    iput-object v2, p0, Lcom/chess/assistant/home/CoordinatesActivity;->a1:Lfb0;
+    iput-object v2, p0, Lcom/chess/assistant/home/CoordinatesActivity;->a1:Lgb0;
 
     .line 213
     .line 214
@@ -544,7 +544,7 @@
     .line 217
     .line 218
     .line 219
-    iget-object v3, p0, Lcom/chess/assistant/home/CoordinatesActivity;->a1:Lfb0;
+    iget-object v3, p0, Lcom/chess/assistant/home/CoordinatesActivity;->a1:Lgb0;
 
     .line 220
     .line 221
@@ -590,7 +590,7 @@
     move-result-object v3
 
     .line 243
-    invoke-static {p0, v3}, Lz90;->e0(Landroid/content/Context;Ljava/lang/Integer;)I
+    invoke-static {p0, v3}, Laa0;->e0(Landroid/content/Context;Ljava/lang/Integer;)I
 
     .line 244
     .line 245
@@ -607,7 +607,7 @@
     .line 250
     .line 251
     .line 252
-    const v0, 0x7f1205ff
+    const v0, 0x7f120600
 
     .line 253
     .line 254
@@ -625,11 +625,11 @@
     .line 260
     .line 261
     .line 262
-    new-instance v2, Lz10;
+    new-instance v2, La20;
 
     .line 263
     .line 264
-    invoke-direct {v2, p0, v1}, Lz10;-><init>(Lcom/chess/assistant/home/CoordinatesActivity;B)V
+    invoke-direct {v2, p0, v1}, La20;-><init>(Lcom/chess/assistant/home/CoordinatesActivity;B)V
 
     .line 265
     .line 266
@@ -638,7 +638,7 @@
 
     .line 268
     .line 269
-    invoke-static {v1, v2, p0, v0}, Lz90;->mm(ILgk0;Landroid/content/Context;Ljava/lang/String;)Landroid/widget/TextView;
+    invoke-static {v1, v2, p0, v0}, Laa0;->mm(ILhk0;Landroid/content/Context;Ljava/lang/String;)Landroid/widget/TextView;
 
     .line 270
     .line 271
@@ -650,7 +650,7 @@
 
     .line 274
     .line 275
-    invoke-static {p0, v4, v5, v5, v6}, Lz90;->he(Landroid/content/Context;IIII)Landroid/widget/LinearLayout$LayoutParams;
+    invoke-static {p0, v4, v5, v5, v6}, Laa0;->we(Landroid/content/Context;IIII)Landroid/widget/LinearLayout$LayoutParams;
 
     .line 276
     .line 277
@@ -663,7 +663,7 @@
     .line 280
     .line 281
     .line 282
-    invoke-virtual {p0, p1}, Ll4;->setContentView(Landroid/view/View;)V
+    invoke-virtual {p0, p1}, Lm4;->setContentView(Landroid/view/View;)V
 
     .line 283
     .line 284
@@ -681,7 +681,7 @@
 
     .line 290
     .line 291
-    invoke-static {p0}, Lyq0;->d2(Ljava/lang/String;)V
+    invoke-static {p0}, Lzq0;->d2(Ljava/lang/String;)V
 
     .line 292
     .line 293
@@ -707,7 +707,7 @@
     .line 7
     .line 8
     :cond_0
-    invoke-super {p0}, Ll4;->onDestroy()V
+    invoke-super {p0}, Lm4;->onDestroy()V
 
     .line 9
     .line 10
@@ -720,7 +720,7 @@
 
     .line 1
     :cond_0
-    sget-object v0, Lfo1;->d:La1;
+    sget-object v0, Llo1;->d:La1;
 
     .line 2
     .line 3
@@ -760,7 +760,7 @@
 
     .line 20
     .line 21
-    invoke-static {v2, v0}, Luj0;->ll(CI)Ljava/lang/String;
+    invoke-static {v2, v0}, Lvj0;->ll(CI)Ljava/lang/String;
 
     .line 22
     .line 23
@@ -809,7 +809,7 @@
 
     .line 44
     .line 45
-    invoke-static {p0}, Lyq0;->d2(Ljava/lang/String;)V
+    invoke-static {p0}, Lzq0;->d2(Ljava/lang/String;)V
 
     .line 46
     .line 47
@@ -856,7 +856,7 @@
 
     .line 15
     .line 16
-    const v3, 0x7f1205fb
+    const v3, 0x7f1205fc
 
     .line 17
     .line 18
@@ -939,7 +939,7 @@
     move-result-object v3
 
     .line 57
-    const v4, 0x7f1205fa
+    const v4, 0x7f1205fb
 
     .line 58
     .line 59
@@ -970,7 +970,7 @@
     .line 72
     .line 73
     .line 74
-    iget-object v0, p0, Lcom/chess/assistant/home/CoordinatesActivity;->a1:Lfb0;
+    iget-object v0, p0, Lcom/chess/assistant/home/CoordinatesActivity;->a1:Lgb0;
 
     .line 75
     .line 76
@@ -982,12 +982,12 @@
 
     .line 79
     .line 80
-    invoke-virtual {v0, v2}, Lfb0;->setFlash(Lyg1;)V
+    invoke-virtual {v0, v2}, Lgb0;->setFlash(Ldh1;)V
 
     .line 81
     .line 82
     .line 83
-    iget-object p0, p0, Lcom/chess/assistant/home/CoordinatesActivity;->a1:Lfb0;
+    iget-object p0, p0, Lcom/chess/assistant/home/CoordinatesActivity;->a1:Lgb0;
 
     .line 84
     .line 85
@@ -1004,7 +1004,7 @@
 
     .line 91
     :cond_2
-    invoke-static {v1}, Lyq0;->d2(Ljava/lang/String;)V
+    invoke-static {v1}, Lzq0;->d2(Ljava/lang/String;)V
 
     .line 92
     .line 93
@@ -1013,7 +1013,7 @@
 
     .line 95
     :cond_3
-    invoke-static {v1}, Lyq0;->d2(Ljava/lang/String;)V
+    invoke-static {v1}, Lzq0;->d2(Ljava/lang/String;)V
 
     .line 96
     .line 97
@@ -1026,7 +1026,7 @@
 
     .line 100
     .line 101
-    invoke-static {p0}, Lyq0;->d2(Ljava/lang/String;)V
+    invoke-static {p0}, Lzq0;->d2(Ljava/lang/String;)V
 
     .line 102
     .line 103
@@ -1039,7 +1039,7 @@
 
     .line 106
     .line 107
-    invoke-static {p0}, Lyq0;->d2(Ljava/lang/String;)V
+    invoke-static {p0}, Lzq0;->d2(Ljava/lang/String;)V
 
     .line 108
     .line 109
@@ -1052,7 +1052,7 @@
 
     .line 112
     .line 113
-    invoke-static {p0}, Lyq0;->d2(Ljava/lang/String;)V
+    invoke-static {p0}, Lzq0;->d2(Ljava/lang/String;)V
 
     .line 114
     .line 115

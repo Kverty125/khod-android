@@ -9,11 +9,11 @@ import android.view.MotionEvent;
 import android.view.View;
 import android.widget.FrameLayout;
 import com.aero.khod.R;
-import defpackage.do1;
-import defpackage.hu1;
+import defpackage.jo1;
 import defpackage.no;
+import defpackage.nu1;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public class ActionBarContainer extends FrameLayout {
     public boolean c;
@@ -29,7 +29,7 @@ public class ActionBarContainer extends FrameLayout {
     public ActionBarContainer(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
         setBackground(new no(this));
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, do1.a);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, jo1.a);
         boolean z = false;
         this.f = typedArrayObtainStyledAttributes.getDrawable(0);
         this.g = typedArrayObtainStyledAttributes.getDrawable(2);
@@ -221,7 +221,7 @@ public class ActionBarContainer extends FrameLayout {
         invalidateOutline();
     }
 
-    public void setTabContainer(hu1 hu1Var) {
+    public void setTabContainer(nu1 nu1Var) {
     }
 
     public void setTransitioning(boolean z) {

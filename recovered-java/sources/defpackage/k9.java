@@ -1,49 +1,46 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import android.content.SharedPreferences;
+import android.widget.LinearLayout;
+import com.aero.khod.R;
+import com.chess.assistant.MainActivity;
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class k9 {
-    public final String a;
-    public final String b;
+public abstract class k9 {
+    public static final List a;
+    public static final List b;
+    public static final List c;
 
-    public k9(String str, String str2) {
-        str.getClass();
-        str2.getClass();
-        this.a = str;
-        this.b = str2;
-        gq1 gq1Var = ey.a;
-        if (!ey.a.e(str)) {
-            m40.qq("Failed requirement.");
-            throw null;
-        }
-        int length = e02.K(str2).toString().length();
-        if (1 <= length && length < 41) {
-            for (int i = 0; i < str2.length(); i++) {
-                if (!Character.isISOControl(str2.charAt(i))) {
-                }
-            }
-            return;
-        }
-        m40.qq("Bad name");
-        throw null;
+    static {
+        List listH3 = vy.h3(Integer.valueOf(R.string.rb_al_c_default), Integer.valueOf(R.string.rb_al_c_cyan), Integer.valueOf(R.string.rb_al_c_magenta), Integer.valueOf(R.string.rb_al_c_white), Integer.valueOf(R.string.rb_al_c_violet), Integer.valueOf(R.string.rb_al_c_pink));
+        a = listH3;
+        List listH4 = vy.h3(Integer.valueOf(R.string.rb_al_thin), Integer.valueOf(R.string.rb_al_normal), Integer.valueOf(R.string.rb_al_thick));
+        b = listH4;
+        List listH5 = vy.h3(Integer.valueOf(R.string.rb_al_shape_classic), Integer.valueOf(R.string.rb_al_shape_outlined), Integer.valueOf(R.string.rb_al_shape_dashed));
+        c = listH5;
+        listH3.size();
+        listH4.size();
+        listH5.size();
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof k9)) {
-            return false;
-        }
-        k9 k9Var = (k9) obj;
-        return yq0.a(this.a, k9Var.a) && yq0.a(this.b, k9Var.b);
+    public static final void a(SharedPreferences sharedPreferences, cw1 cw1Var, xg1 xg1Var, j9 j9Var) {
+        boolean zBooleanValue = ((Boolean) cw1Var.a()).booleanValue();
+        List list = yf1.nn;
+        yf1 yf1VarC = sb2.ww(sharedPreferences).c(zBooleanValue);
+        xg1Var.setAppearance(yf1.b(yf1VarC, 0, 0, 0, 0, false, false, false, 0, 0, 0, false, false, false, 2047));
+        xg1Var.post(new i9(j9Var, xg1Var, yf1VarC, (byte) 0));
     }
 
-    public final int hashCode() {
-        return this.b.hashCode() + (this.a.hashCode() * 31);
-    }
-
-    public final String toString() {
-        return fy1.oo("Assignee(studentId=", this.a, ", name=", this.b, ")");
+    public static final LinearLayout b(MainActivity mainActivity, int i, boolean z) {
+        LinearLayout linearLayoutIi = ty1.ii(mainActivity, 0, 16);
+        String string = mainActivity.getString(i);
+        string.getClass();
+        linearLayoutIi.addView(aa0.W(mainActivity, string, 13.0f, 700, R.color.rb_sub));
+        if (z) {
+            linearLayoutIi.addView(aa0.h(mainActivity, "PRO"));
+        }
+        return linearLayoutIi;
     }
 }

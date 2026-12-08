@@ -1,264 +1,350 @@
-.class public final Lzy1;
-.super La4;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final enum Lzy1;
+.super Ljava/lang/Enum;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+
+# static fields
+.field public static final enum d:Lzy1;
+
+.field public static final enum e:Lzy1;
+
+.field public static final enum f:Lzy1;
+
+.field public static final enum g:Lzy1;
+
+.field public static final enum h:Lzy1;
+
+.field public static final enum ii:Lzy1;
+
+.field public static final enum jj:Lzy1;
+
+.field public static final enum kk:Lzy1;
+
+.field public static final enum ll:Lzy1;
+
+.field public static final synthetic mm:[Lzy1;
 
 
 # instance fields
-.field public final d:Ljava/lang/Throwable;
+.field public final c:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(ILjava/lang/Throwable;)V
-    .locals 5
+.method static constructor <clinit>()V
+    .locals 13
 
     .line 1
-    new-instance v0, Lcom/google/android/gms/common/api/Status;
+    new-instance v0, Lzy1;
 
     .line 2
     .line 3
-    sget-object v1, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+    const/4 v1, 0x0
 
     .line 4
+    const-string v2, "ocup_apos"
+
     .line 5
-    sget-object v1, Lik2;->a:Ljava/util/HashMap;
-
     .line 6
-    .line 7
-    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    const-string v3, "OCCUPATION_AHEAD"
 
+    .line 7
     .line 8
+    invoke-direct {v0, v1, v3, v2}, Lzy1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+
     .line 9
     .line 10
-    move-result-object v2
-
     .line 11
-    invoke-virtual {v1, v2}, Ljava/util/HashMap;->containsKey(Ljava/lang/Object;)Z
+    sput-object v0, Lzy1;->d:Lzy1;
 
     .line 12
     .line 13
-    .line 14
-    move-result v3
+    new-instance v1, Lzy1;
 
+    .line 14
     .line 15
-    if-eqz v3, :cond_0
+    const/4 v2, 0x1
 
     .line 16
+    const-string v3, "ocup"
+
     .line 17
-    sget-object v3, Lik2;->b:Ljava/util/HashMap;
-
     .line 18
-    .line 19
-    invoke-virtual {v3, v2}, Ljava/util/HashMap;->containsKey(Ljava/lang/Object;)Z
+    const-string v4, "OCCUPATION"
 
+    .line 19
     .line 20
+    invoke-direct {v1, v2, v4, v3}, Lzy1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+
     .line 21
     .line 22
-    move-result v4
-
     .line 23
-    if-eqz v4, :cond_0
+    sput-object v1, Lzy1;->e:Lzy1;
 
     .line 24
     .line 25
-    invoke-virtual {v1, v2}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    new-instance v2, Lzy1;
 
     .line 26
     .line 27
+    const/4 v3, 0x2
+
     .line 28
-    move-result-object v1
+    const-string v4, "vez"
 
     .line 29
-    check-cast v1, Ljava/lang/String;
-
     .line 30
-    .line 31
-    invoke-virtual {v3, v2}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    const-string v5, "TURN"
 
+    .line 31
     .line 32
+    invoke-direct {v2, v3, v5, v4}, Lzy1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+
     .line 33
     .line 34
-    move-result-object v2
-
     .line 35
-    check-cast v2, Ljava/lang/String;
+    sput-object v2, Lzy1;->f:Lzy1;
 
     .line 36
     .line 37
-    new-instance v3, Ljava/lang/StringBuilder;
+    new-instance v3, Lzy1;
 
     .line 38
     .line 39
-    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+    const/4 v4, 0x3
 
     .line 40
+    const-string v5, "lance"
+
     .line 41
     .line 42
-    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const-string v6, "MOVE_NOT_APPLIED"
 
     .line 43
     .line 44
-    .line 45
-    const-string v1, " (https://developer.android.com/google/play/integrity/reference/com/google/android/play/core/integrity/model/StandardIntegrityErrorCode.html#"
+    invoke-direct {v3, v4, v6, v5}, Lzy1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
 
+    .line 45
     .line 46
     .line 47
-    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    sput-object v3, Lzy1;->g:Lzy1;
 
     .line 48
     .line 49
+    new-instance v4, Lzy1;
+
     .line 50
-    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 51
+    const/4 v5, 0x4
+
     .line 52
+    const-string v6, "sem_posicao"
+
     .line 53
-    const-string v1, ")"
-
     .line 54
-    .line 55
-    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const-string v7, "NO_POSITION"
 
+    .line 55
     .line 56
+    invoke-direct {v4, v5, v7, v6}, Lzy1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+
     .line 57
     .line 58
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
     .line 59
+    sput-object v4, Lzy1;->h:Lzy1;
+
     .line 60
     .line 61
-    move-result-object v1
+    new-instance v5, Lzy1;
 
     .line 62
-    goto :goto_0
-
     .line 63
-    :cond_0
-    const-string v1, ""
+    const/4 v6, 0x5
 
     .line 64
+    const-string v7, "sem_lado"
+
     .line 65
-    :goto_0
-    new-instance v2, Ljava/lang/StringBuilder;
-
     .line 66
+    const-string v8, "NO_SIDE"
+
     .line 67
-    const-string v3, "Standard Integrity API error ("
-
     .line 68
-    .line 69
-    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v5, v6, v8, v7}, Lzy1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
 
+    .line 69
     .line 70
     .line 71
-    .line 72
-    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    sput-object v5, Lzy1;->ii:Lzy1;
 
+    .line 72
     .line 73
+    new-instance v6, Lzy1;
+
     .line 74
     .line 75
-    const-string v3, "): "
+    const/4 v7, 0x6
 
     .line 76
-    .line 77
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const-string v8, "sem_arvore"
 
+    .line 77
     .line 78
+    const-string v9, "NO_TREE"
+
     .line 79
     .line 80
-    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-direct {v6, v7, v9, v8}, Lzy1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
 
     .line 81
     .line 82
     .line 83
-    const-string v1, "."
+    sput-object v6, Lzy1;->jj:Lzy1;
 
     .line 84
     .line 85
-    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    new-instance v7, Lzy1;
 
     .line 86
     .line 87
+    const/4 v8, 0x7
+
     .line 88
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    const-string v9, "sem_orient"
 
     .line 89
     .line 90
-    .line 91
-    move-result-object v1
+    const-string v10, "NO_ORIENTATION"
 
+    .line 91
     .line 92
-    const/4 v2, 0x0
+    invoke-direct {v7, v8, v10, v9}, Lzy1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
 
     .line 93
-    invoke-direct {v0, p1, v1, v2, v2}, Lcom/google/android/gms/common/api/Status;-><init>(ILjava/lang/String;Landroid/app/PendingIntent;Ll00;)V
-
     .line 94
     .line 95
-    .line 96
-    invoke-direct {p0, v0}, La4;-><init>(Lcom/google/android/gms/common/api/Status;)V
+    sput-object v7, Lzy1;->kk:Lzy1;
 
+    .line 96
     .line 97
+    new-instance v8, Lzy1;
+
     .line 98
     .line 99
-    if-eqz p1, :cond_1
+    const/16 v9, 0x8
 
     .line 100
     .line 101
-    iput-object p2, p0, Lzy1;->d:Ljava/lang/Throwable;
+    const-string v10, "orient_dif"
 
     .line 102
     .line 103
-    return-void
+    const-string v11, "ORIENTATION_DIFFERS"
 
     .line 104
-    :cond_1
-    const-string p0, "ErrorCode should not be 0."
-
     .line 105
-    .line 106
-    invoke-static {p0}, Lm40;->qq(Ljava/lang/String;)V
+    invoke-direct {v8, v9, v11, v10}, Lzy1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
 
+    .line 106
     .line 107
     .line 108
+    sput-object v8, Lzy1;->ll:Lzy1;
+
     .line 109
-    throw v2
+    .line 110
+    new-instance v9, Lzy1;
+
+    .line 111
+    .line 112
+    const/16 v10, 0x9
+
+    .line 113
+    .line 114
+    const-string v11, "frio"
+
+    .line 115
+    .line 116
+    const-string v12, "COLD_GAME"
+
+    .line 117
+    .line 118
+    invoke-direct {v9, v10, v12, v11}, Lzy1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+
+    .line 119
+    .line 120
+    .line 121
+    filled-new-array/range {v0 .. v9}, [Lzy1;
+
+    .line 122
+    .line 123
+    .line 124
+    move-result-object v0
+
+    .line 125
+    sput-object v0, Lzy1;->mm:[Lzy1;
+
+    .line 126
+    .line 127
+    return-void
 .end method
 
+.method public constructor <init>(ILjava/lang/String;Ljava/lang/String;)V
+    .locals 0
 
-# virtual methods
-.method public final declared-synchronized getCause()Ljava/lang/Throwable;
+    .line 1
+    invoke-direct {p0, p2, p1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p3, p0, Lzy1;->c:Ljava/lang/String;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lzy1;
     .locals 1
 
     .line 1
-    monitor-enter p0
+    const-class v0, Lzy1;
 
     .line 2
-    :try_start_0
-    iget-object v0, p0, Lzy1;->d:Ljava/lang/Throwable;
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
     .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
     .line 4
-    monitor-exit p0
-
     .line 5
-    return-object v0
-
     .line 6
-    :goto_0
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    move-result-object p0
 
     .line 7
-    throw v0
+    check-cast p0, Lzy1;
 
     .line 8
-    :catchall_0
-    move-exception v0
-
     .line 9
-    goto :goto_0
+    return-object p0
+.end method
+
+.method public static values()[Lzy1;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lzy1;->mm:[Lzy1;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lzy1;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

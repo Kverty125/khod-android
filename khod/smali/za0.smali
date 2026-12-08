@@ -1,189 +1,233 @@
 .class public final Lza0;
-.super Lja0;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Lkk2;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final synthetic a:B
-
-.field public final b:Ljava/lang/ref/WeakReference;
+.field public final ii:Lya0;
 
 
 # direct methods
-.method public constructor <init>(Landroid/widget/EditText;)V
-    .locals 1
-
-    const/4 v0, 0x0
-
-    iput-byte v0, p0, Lza0;->a:B
-
-    .line 15
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 16
-    new-instance v0, Ljava/lang/ref/WeakReference;
-
-    invoke-direct {v0, p1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
-
-    iput-object v0, p0, Lza0;->b:Ljava/lang/ref/WeakReference;
-
-    return-void
-.end method
-
-.method public constructor <init>(Lj32;)V
+.method public constructor <init>(Landroid/widget/TextView;)V
     .locals 1
 
     .line 1
-    const/4 v0, 0x1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    iput-byte v0, p0, Lza0;->a:B
-
     .line 3
     .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lya0;
 
     .line 5
     .line 6
-    .line 7
-    new-instance v0, Ljava/lang/ref/WeakReference;
+    invoke-direct {v0, p1}, Lya0;-><init>(Landroid/widget/TextView;)V
 
+    .line 7
     .line 8
     .line 9
-    invoke-direct {v0, p1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
+    iput-object v0, p0, Lza0;->ii:Lya0;
 
     .line 10
     .line 11
-    .line 12
-    iput-object v0, p0, Lza0;->b:Ljava/lang/ref/WeakReference;
-
-    .line 13
-    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()V
-    .locals 1
+.method public final a1()Z
+    .locals 0
 
     .line 1
-    iget-byte v0, p0, Lza0;->a:B
+    iget-object p0, p0, Lza0;->ii:Lya0;
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    iget-boolean p0, p0, Lya0;->kk:Z
 
     .line 4
     .line 5
-    .line 6
-    return-void
-
-    .line 7
-    :pswitch_0
-    iget-object p0, p0, Lza0;->b:Ljava/lang/ref/WeakReference;
-
-    .line 8
-    .line 9
-    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object p0
-
-    .line 13
-    check-cast p0, Lj32;
-
-    .line 14
-    .line 15
-    if-eqz p0, :cond_0
-
-    .line 16
-    .line 17
-    invoke-virtual {p0}, Lj32;->c()V
-
-    .line 18
-    .line 19
-    .line 20
-    :cond_0
-    return-void
-
-    .line 21
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
+    return p0
 .end method
 
-.method public final b()V
+.method public final e0(Z)V
     .locals 1
 
     .line 1
-    iget-byte v0, p0, Lza0;->a:B
+    sget-object v0, Lna0;->kk:Lna0;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lza0;->b:Ljava/lang/ref/WeakReference;
+    if-eqz v0, :cond_0
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
+    const/4 v0, 0x1
 
     .line 6
+    goto :goto_0
+
     .line 7
+    :cond_0
+    const/4 v0, 0x0
+
     .line 8
-    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+    :goto_0
+    if-nez v0, :cond_1
 
     .line 9
     .line 10
+    return-void
+
     .line 11
-    move-result-object p0
+    :cond_1
+    iget-object p0, p0, Lza0;->ii:Lya0;
 
     .line 12
-    check-cast p0, Lj32;
+    .line 13
+    invoke-virtual {p0, p1}, Lya0;->e0(Z)V
+
+    .line 14
+    .line 15
+    .line 16
+    return-void
+.end method
+
+.method public final e1(Z)V
+    .locals 1
+
+    .line 1
+    sget-object v0, Lna0;->kk:Lna0;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v0, 0x1
+
+    .line 6
+    goto :goto_0
+
+    .line 7
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 8
+    :goto_0
+    iget-object p0, p0, Lza0;->ii:Lya0;
+
+    .line 9
+    .line 10
+    if-nez v0, :cond_1
+
+    .line 11
+    .line 12
+    iput-boolean p1, p0, Lya0;->kk:Z
 
     .line 13
     .line 14
-    if-eqz p0, :cond_0
+    return-void
 
     .line 15
-    .line 16
-    invoke-virtual {p0}, Lj32;->c()V
+    :cond_1
+    invoke-virtual {p0, p1}, Lya0;->e1(Z)V
 
+    .line 16
     .line 17
     .line 18
-    .line 19
-    :cond_0
     return-void
+.end method
 
-    .line 20
-    :pswitch_0
-    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+.method public final h0(Landroid/text/method/TransformationMethod;)Landroid/text/method/TransformationMethod;
+    .locals 1
 
-    .line 21
-    .line 22
-    .line 23
-    move-result-object p0
+    .line 1
+    sget-object v0, Lna0;->kk:Lna0;
 
-    .line 24
-    check-cast p0, Landroid/widget/EditText;
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
 
-    .line 25
-    .line 26
+    .line 4
+    .line 5
     const/4 v0, 0x1
 
-    .line 27
-    invoke-static {p0, v0}, Lab0;->a(Landroid/widget/EditText;I)V
+    .line 6
+    goto :goto_0
 
-    .line 28
-    .line 29
-    .line 30
-    return-void
+    .line 7
+    :cond_0
+    const/4 v0, 0x0
 
-    .line 31
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 8
+    :goto_0
+    if-nez v0, :cond_1
+
+    .line 9
+    .line 10
+    return-object p1
+
+    .line 11
+    :cond_1
+    iget-object p0, p0, Lza0;->ii:Lya0;
+
+    .line 12
+    .line 13
+    invoke-virtual {p0, p1}, Lya0;->h0(Landroid/text/method/TransformationMethod;)Landroid/text/method/TransformationMethod;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p0
+
+    .line 17
+    return-object p0
+.end method
+
+.method public final vv([Landroid/text/InputFilter;)[Landroid/text/InputFilter;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lna0;->kk:Lna0;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v0, 0x1
+
+    .line 6
+    goto :goto_0
+
+    .line 7
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 8
+    :goto_0
+    if-nez v0, :cond_1
+
+    .line 9
+    .line 10
+    return-object p1
+
+    .line 11
+    :cond_1
+    iget-object p0, p0, Lza0;->ii:Lya0;
+
+    .line 12
+    .line 13
+    invoke-virtual {p0, p1}, Lya0;->vv([Landroid/text/InputFilter;)[Landroid/text/InputFilter;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p0
+
+    .line 17
+    return-object p0
 .end method

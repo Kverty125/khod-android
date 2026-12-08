@@ -2,30 +2,30 @@ package defpackage;
 
 import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class j3 {
     public String a;
-    public final String b = new wg().ii();
+    public final String b = new yg().ii();
 
     public static final boolean a(Character ch, String str) {
-        return ch == null || yq0.a(ty.is(1, e02.x(str, new char[]{' '}, 0, 6)), String.valueOf(ch.charValue()));
+        return ch == null || zq0.a(uy.is(1, u02.x(str, new char[]{' '}, 0, 6)), String.valueOf(ch.charValue()));
     }
 
-    public static final String b(wg wgVar, String str, Character ch, int i) {
+    public static final String b(yg ygVar, String str, Character ch, int i) {
         if (i == 0) {
-            String strIi = wgVar.ii();
+            String strIi = ygVar.ii();
             strIi.getClass();
-            if (e02.C(strIi, ' ', strIi).equals(str) && a(ch, strIi)) {
+            if (u02.C(strIi, ' ', strIi).equals(str) && a(ch, strIi)) {
                 return strIi;
             }
             return null;
         }
-        Iterator it = v41.ss(wgVar).iterator();
+        Iterator it = a51.ss(ygVar).iterator();
         while (it.hasNext()) {
-            if (wgVar.b((l41) it.next(), false)) {
-                String strB = b(wgVar, str, ch, i - 1);
-                wgVar.a1();
+            if (ygVar.b((q41) it.next(), false)) {
+                String strB = b(ygVar, str, ch, i - 1);
+                ygVar.a1();
                 if (strB != null) {
                     return strB;
                 }

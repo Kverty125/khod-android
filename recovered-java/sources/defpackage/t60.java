@@ -1,36 +1,22 @@
 package defpackage;
 
-import java.util.concurrent.Executor;
+import android.content.Context;
+import android.view.VelocityTracker;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class t60 implements Executor {
-    public static final t60 c;
-    public static final /* synthetic */ t60[] d;
+public final class t60 {
+    public final Context a;
+    public final d71 b;
+    public VelocityTracker c;
+    public float d;
+    public int e = -1;
+    public int f = -1;
+    public int g = -1;
+    public final int[] h = {Integer.MAX_VALUE, 0};
 
-    static {
-        t60 t60Var = new t60("INSTANCE", 0);
-        c = t60Var;
-        d = new t60[]{t60Var};
-    }
-
-    public static t60 valueOf(String str) {
-        return (t60) Enum.valueOf(t60.class, str);
-    }
-
-    public static t60[] values() {
-        return (t60[]) d.clone();
-    }
-
-    @Override // java.util.concurrent.Executor
-    public final void execute(Runnable runnable) {
-        runnable.run();
-    }
-
-    @Override // java.lang.Enum
-    public final String toString() {
-        return "DirectExecutor";
+    public t60(Context context, d71 d71Var) {
+        this.a = context;
+        this.b = d71Var;
     }
 }

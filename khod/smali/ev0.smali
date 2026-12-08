@@ -1,327 +1,1066 @@
 .class public final Lev0;
-.super Landroid/widget/BaseAdapter;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Ljava/util/ListIterator;
+.implements Les0;
 
 
 # instance fields
-.field public a:I
+.field public final synthetic c:B
 
-.field public final synthetic b:Lfv0;
+.field public d:I
+
+.field public e:I
+
+.field public f:I
+
+.field public final g:Lzz;
 
 
 # direct methods
-.method public constructor <init>(Lfv0;)V
-    .locals 0
+.method public constructor <init>(Lfv0;I)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    iput-byte v0, p0, Lev0;->c:B
+
+    .line 21
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 22
+    iput-object p1, p0, Lev0;->g:Lzz;
+
+    .line 23
+    iput p2, p0, Lev0;->d:I
+
+    const/4 p2, -0x1
+
+    .line 24
+    iput p2, p0, Lev0;->e:I
+
+    .line 25
+    invoke-static {p1}, Lfv0;->d(Lfv0;)I
+
+    move-result p1
+
+    iput p1, p0, Lev0;->f:I
+
+    return-void
+.end method
+
+.method public constructor <init>(Lgv0;I)V
+    .locals 1
 
     .line 1
-    iput-object p1, p0, Lev0;->b:Lfv0;
+    const/4 v0, 0x1
 
     .line 2
-    .line 3
-    invoke-direct {p0}, Landroid/widget/BaseAdapter;-><init>()V
+    iput-byte v0, p0, Lev0;->c:B
 
+    .line 3
     .line 4
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 5
     .line 6
-    const/4 p1, -0x1
-
     .line 7
-    iput p1, p0, Lev0;->a:I
+    iput-object p1, p0, Lev0;->g:Lzz;
 
     .line 8
     .line 9
-    invoke-virtual {p0}, Lev0;->a()V
+    iput p2, p0, Lev0;->d:I
 
     .line 10
     .line 11
+    const/4 p2, -0x1
+
     .line 12
+    iput p2, p0, Lev0;->e:I
+
+    .line 13
+    .line 14
+    invoke-static {p1}, Lgv0;->d(Lgv0;)I
+
+    .line 15
+    .line 16
+    .line 17
+    move-result p1
+
+    .line 18
+    iput p1, p0, Lev0;->f:I
+
+    .line 19
+    .line 20
     return-void
 .end method
 
 
 # virtual methods
 .method public final a()V
-    .locals 5
+    .locals 1
 
     .line 1
-    iget-object v0, p0, Lev0;->b:Lfv0;
+    iget-object v0, p0, Lev0;->g:Lzz;
 
     .line 2
     .line 3
-    iget-object v0, v0, Lfv0;->e:Lt21;
+    check-cast v0, Lfv0;
 
     .line 4
     .line 5
-    iget-object v1, v0, Lt21;->vv:Lw21;
+    iget-object v0, v0, Lfv0;->g:Lgv0;
 
     .line 6
     .line 7
-    if-eqz v1, :cond_1
+    invoke-static {v0}, Lgv0;->d(Lgv0;)I
 
     .line 8
     .line 9
-    invoke-virtual {v0}, Lt21;->ii()V
+    .line 10
+    move-result v0
+
+    .line 11
+    iget p0, p0, Lev0;->f:I
+
+    .line 12
+    .line 13
+    if-ne v0, p0, :cond_0
+
+    .line 14
+    .line 15
+    return-void
+
+    .line 16
+    :cond_0
+    new-instance p0, Ljava/util/ConcurrentModificationException;
+
+    .line 17
+    .line 18
+    invoke-direct {p0}, Ljava/util/ConcurrentModificationException;-><init>()V
+
+    .line 19
+    .line 20
+    .line 21
+    throw p0
+.end method
+
+.method public final add(Ljava/lang/Object;)V
+    .locals 4
+
+    .line 1
+    iget-byte v0, p0, Lev0;->c:B
+
+    .line 2
+    .line 3
+    const/4 v1, -0x1
+
+    .line 4
+    iget-object v2, p0, Lev0;->g:Lzz;
+
+    .line 5
+    .line 6
+    packed-switch v0, :pswitch_data_0
+
+    .line 7
+    .line 8
+    .line 9
+    invoke-virtual {p0}, Lev0;->b()V
 
     .line 10
     .line 11
     .line 12
-    iget-object v0, v0, Lt21;->jj:Ljava/util/ArrayList;
+    check-cast v2, Lgv0;
 
     .line 13
     .line 14
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+    iget v0, p0, Lev0;->d:I
 
     .line 15
     .line 16
-    .line 17
-    move-result v2
+    add-int/lit8 v3, v0, 0x1
 
+    .line 17
     .line 18
-    const/4 v3, 0x0
+    iput v3, p0, Lev0;->d:I
 
     .line 19
-    :goto_0
-    if-ge v3, v2, :cond_1
-
     .line 20
-    .line 21
-    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v2, v0, p1}, Lgv0;->add(ILjava/lang/Object;)V
 
+    .line 21
     .line 22
     .line 23
-    .line 24
-    move-result-object v4
+    iput v1, p0, Lev0;->e:I
 
+    .line 24
     .line 25
-    check-cast v4, Lw21;
+    invoke-static {v2}, Lgv0;->d(Lgv0;)I
 
     .line 26
     .line 27
-    if-ne v4, v1, :cond_0
-
     .line 28
+    move-result p1
+
     .line 29
-    iput v3, p0, Lev0;->a:I
+    iput p1, p0, Lev0;->f:I
 
     .line 30
     .line 31
     return-void
 
     .line 32
-    :cond_0
-    add-int/lit8 v3, v3, 0x1
+    :pswitch_0
+    invoke-virtual {p0}, Lev0;->a()V
 
     .line 33
     .line 34
-    goto :goto_0
-
     .line 35
-    :cond_1
-    const/4 v0, -0x1
+    check-cast v2, Lfv0;
 
     .line 36
-    iput v0, p0, Lev0;->a:I
+    .line 37
+    iget v0, p0, Lev0;->d:I
+
+    .line 38
+    .line 39
+    add-int/lit8 v3, v0, 0x1
+
+    .line 40
+    .line 41
+    iput v3, p0, Lev0;->d:I
+
+    .line 42
+    .line 43
+    invoke-virtual {v2, v0, p1}, Lfv0;->add(ILjava/lang/Object;)V
+
+    .line 44
+    .line 45
+    .line 46
+    iput v1, p0, Lev0;->e:I
+
+    .line 47
+    .line 48
+    invoke-static {v2}, Lfv0;->d(Lfv0;)I
+
+    .line 49
+    .line 50
+    .line 51
+    move-result p1
+
+    .line 52
+    iput p1, p0, Lev0;->f:I
+
+    .line 53
+    .line 54
+    return-void
+
+    .line 55
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final b()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lev0;->g:Lzz;
+
+    .line 2
+    .line 3
+    check-cast v0, Lgv0;
+
+    .line 4
+    .line 5
+    invoke-static {v0}, Lgv0;->d(Lgv0;)I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    iget p0, p0, Lev0;->f:I
+
+    .line 10
+    .line 11
+    if-ne v0, p0, :cond_0
+
+    .line 12
+    .line 13
+    return-void
+
+    .line 14
+    :cond_0
+    new-instance p0, Ljava/util/ConcurrentModificationException;
+
+    .line 15
+    .line 16
+    invoke-direct {p0}, Ljava/util/ConcurrentModificationException;-><init>()V
+
+    .line 17
+    .line 18
+    .line 19
+    throw p0
+.end method
+
+.method public final hasNext()Z
+    .locals 4
+
+    .line 1
+    iget-byte v0, p0, Lev0;->c:B
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    const/4 v2, 0x1
+
+    .line 5
+    iget-object v3, p0, Lev0;->g:Lzz;
+
+    .line 6
+    .line 7
+    packed-switch v0, :pswitch_data_0
+
+    .line 8
+    .line 9
+    .line 10
+    iget p0, p0, Lev0;->d:I
+
+    .line 11
+    .line 12
+    check-cast v3, Lgv0;
+
+    .line 13
+    .line 14
+    iget v0, v3, Lgv0;->d:I
+
+    .line 15
+    .line 16
+    if-ge p0, v0, :cond_0
+
+    .line 17
+    .line 18
+    move v1, v2
+
+    .line 19
+    :cond_0
+    return v1
+
+    .line 20
+    :pswitch_0
+    iget p0, p0, Lev0;->d:I
+
+    .line 21
+    .line 22
+    check-cast v3, Lfv0;
+
+    .line 23
+    .line 24
+    iget v0, v3, Lfv0;->e:I
+
+    .line 25
+    .line 26
+    if-ge p0, v0, :cond_1
+
+    .line 27
+    .line 28
+    move v1, v2
+
+    .line 29
+    :cond_1
+    return v1
+
+    .line 30
+    nop
+
+    .line 31
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final hasPrevious()Z
+    .locals 1
+
+    .line 1
+    iget-byte v0, p0, Lev0;->c:B
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget p0, p0, Lev0;->d:I
+
+    .line 7
+    .line 8
+    if-lez p0, :cond_0
+
+    .line 9
+    .line 10
+    const/4 p0, 0x1
+
+    .line 11
+    goto :goto_0
+
+    .line 12
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 13
+    :goto_0
+    return p0
+
+    .line 14
+    :pswitch_0
+    iget p0, p0, Lev0;->d:I
+
+    .line 15
+    .line 16
+    if-lez p0, :cond_1
+
+    .line 17
+    .line 18
+    const/4 p0, 0x1
+
+    .line 19
+    goto :goto_1
+
+    .line 20
+    :cond_1
+    const/4 p0, 0x0
+
+    .line 21
+    :goto_1
+    return p0
+
+    .line 22
+    nop
+
+    .line 23
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final next()Ljava/lang/Object;
+    .locals 4
+
+    .line 1
+    iget-byte v0, p0, Lev0;->c:B
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    iget-object v2, p0, Lev0;->g:Lzz;
+
+    .line 5
+    .line 6
+    packed-switch v0, :pswitch_data_0
+
+    .line 7
+    .line 8
+    .line 9
+    invoke-virtual {p0}, Lev0;->b()V
+
+    .line 10
+    .line 11
+    .line 12
+    iget v0, p0, Lev0;->d:I
+
+    .line 13
+    .line 14
+    check-cast v2, Lgv0;
+
+    .line 15
+    .line 16
+    iget v3, v2, Lgv0;->d:I
+
+    .line 17
+    .line 18
+    if-ge v0, v3, :cond_0
+
+    .line 19
+    .line 20
+    add-int/lit8 v1, v0, 0x1
+
+    .line 21
+    .line 22
+    iput v1, p0, Lev0;->d:I
+
+    .line 23
+    .line 24
+    iput v0, p0, Lev0;->e:I
+
+    .line 25
+    .line 26
+    iget-object p0, v2, Lgv0;->c:[Ljava/lang/Object;
+
+    .line 27
+    .line 28
+    aget-object v1, p0, v0
+
+    .line 29
+    .line 30
+    goto :goto_0
+
+    .line 31
+    :cond_0
+    invoke-static {}, Ln40;->kk()V
+
+    .line 32
+    .line 33
+    .line 34
+    :goto_0
+    return-object v1
+
+    .line 35
+    :pswitch_0
+    invoke-virtual {p0}, Lev0;->a()V
+
+    .line 36
+    .line 37
+    .line 38
+    iget v0, p0, Lev0;->d:I
+
+    .line 39
+    .line 40
+    check-cast v2, Lfv0;
+
+    .line 41
+    .line 42
+    iget v3, v2, Lfv0;->e:I
+
+    .line 43
+    .line 44
+    if-ge v0, v3, :cond_1
+
+    .line 45
+    .line 46
+    add-int/lit8 v1, v0, 0x1
+
+    .line 47
+    .line 48
+    iput v1, p0, Lev0;->d:I
+
+    .line 49
+    .line 50
+    iput v0, p0, Lev0;->e:I
+
+    .line 51
+    .line 52
+    iget-object p0, v2, Lfv0;->c:[Ljava/lang/Object;
+
+    .line 53
+    .line 54
+    iget v1, v2, Lfv0;->d:I
+
+    .line 55
+    .line 56
+    add-int/2addr v1, v0
+
+    .line 57
+    aget-object v1, p0, v1
+
+    .line 58
+    .line 59
+    goto :goto_1
+
+    .line 60
+    :cond_1
+    invoke-static {}, Ln40;->kk()V
+
+    .line 61
+    .line 62
+    .line 63
+    :goto_1
+    return-object v1
+
+    .line 64
+    nop
+
+    .line 65
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final nextIndex()I
+    .locals 1
+
+    .line 1
+    iget-byte v0, p0, Lev0;->c:B
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget p0, p0, Lev0;->d:I
+
+    .line 7
+    .line 8
+    return p0
+
+    .line 9
+    :pswitch_0
+    iget p0, p0, Lev0;->d:I
+
+    .line 10
+    .line 11
+    return p0
+
+    .line 12
+    nop
+
+    .line 13
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final previous()Ljava/lang/Object;
+    .locals 3
+
+    .line 1
+    iget-byte v0, p0, Lev0;->c:B
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    iget-object v2, p0, Lev0;->g:Lzz;
+
+    .line 5
+    .line 6
+    packed-switch v0, :pswitch_data_0
+
+    .line 7
+    .line 8
+    .line 9
+    invoke-virtual {p0}, Lev0;->b()V
+
+    .line 10
+    .line 11
+    .line 12
+    iget v0, p0, Lev0;->d:I
+
+    .line 13
+    .line 14
+    if-lez v0, :cond_0
+
+    .line 15
+    .line 16
+    add-int/lit8 v0, v0, -0x1
+
+    .line 17
+    .line 18
+    iput v0, p0, Lev0;->d:I
+
+    .line 19
+    .line 20
+    iput v0, p0, Lev0;->e:I
+
+    .line 21
+    .line 22
+    check-cast v2, Lgv0;
+
+    .line 23
+    .line 24
+    iget-object p0, v2, Lgv0;->c:[Ljava/lang/Object;
+
+    .line 25
+    .line 26
+    aget-object v1, p0, v0
+
+    .line 27
+    .line 28
+    goto :goto_0
+
+    .line 29
+    :cond_0
+    invoke-static {}, Ln40;->kk()V
+
+    .line 30
+    .line 31
+    .line 32
+    :goto_0
+    return-object v1
+
+    .line 33
+    :pswitch_0
+    invoke-virtual {p0}, Lev0;->a()V
+
+    .line 34
+    .line 35
+    .line 36
+    iget v0, p0, Lev0;->d:I
 
     .line 37
     .line 38
-    return-void
-.end method
+    if-lez v0, :cond_1
 
-.method public final b(I)Lw21;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lev0;->b:Lfv0;
-
-    .line 2
-    .line 3
-    iget-object v0, v0, Lfv0;->e:Lt21;
-
-    .line 4
-    .line 5
-    invoke-virtual {v0}, Lt21;->ii()V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object v0, v0, Lt21;->jj:Ljava/util/ArrayList;
-
-    .line 9
-    .line 10
-    iget p0, p0, Lev0;->a:I
-
-    .line 11
-    .line 12
-    if-ltz p0, :cond_0
-
-    .line 13
-    .line 14
-    if-lt p1, p0, :cond_0
-
-    .line 15
-    .line 16
-    add-int/lit8 p1, p1, 0x1
-
-    .line 17
-    .line 18
-    :cond_0
-    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object p0
-
-    .line 22
-    check-cast p0, Lw21;
-
-    .line 23
-    .line 24
-    return-object p0
-.end method
-
-.method public final getCount()I
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lev0;->b:Lfv0;
-
-    .line 2
-    .line 3
-    iget-object v0, v0, Lfv0;->e:Lt21;
-
-    .line 4
-    .line 5
-    invoke-virtual {v0}, Lt21;->ii()V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object v0, v0, Lt21;->jj:Ljava/util/ArrayList;
-
-    .line 9
-    .line 10
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
-    .line 11
-    .line 12
-    .line 13
-    move-result v0
-
-    .line 14
-    iget p0, p0, Lev0;->a:I
-
-    .line 15
-    .line 16
-    if-gez p0, :cond_0
-
-    .line 17
-    .line 18
-    return v0
-
-    .line 19
-    :cond_0
+    .line 39
+    .line 40
     add-int/lit8 v0, v0, -0x1
 
+    .line 41
+    .line 42
+    iput v0, p0, Lev0;->d:I
+
+    .line 43
+    .line 44
+    iput v0, p0, Lev0;->e:I
+
+    .line 45
+    .line 46
+    check-cast v2, Lfv0;
+
+    .line 47
+    .line 48
+    iget-object p0, v2, Lfv0;->c:[Ljava/lang/Object;
+
+    .line 49
+    .line 50
+    iget v1, v2, Lfv0;->d:I
+
+    .line 51
+    .line 52
+    add-int/2addr v1, v0
+
+    .line 53
+    aget-object v1, p0, v1
+
+    .line 54
+    .line 55
+    goto :goto_1
+
+    .line 56
+    :cond_1
+    invoke-static {}, Ln40;->kk()V
+
+    .line 57
+    .line 58
+    .line 59
+    :goto_1
+    return-object v1
+
+    .line 60
+    nop
+
+    .line 61
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final previousIndex()I
+    .locals 1
+
+    .line 1
+    iget-byte v0, p0, Lev0;->c:B
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget p0, p0, Lev0;->d:I
+
+    .line 7
+    .line 8
+    :goto_0
+    add-int/lit8 p0, p0, -0x1
+
+    .line 9
+    .line 10
+    return p0
+
+    .line 11
+    :pswitch_0
+    iget p0, p0, Lev0;->d:I
+
+    .line 12
+    .line 13
+    goto :goto_0
+
+    .line 14
+    nop
+
+    .line 15
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final remove()V
+    .locals 4
+
+    .line 1
+    iget-byte v0, p0, Lev0;->c:B
+
+    .line 2
+    .line 3
+    const-string v1, "Call next() or previous() before removing element from the iterator."
+
+    .line 4
+    .line 5
+    const/4 v2, -0x1
+
+    .line 6
+    iget-object v3, p0, Lev0;->g:Lzz;
+
+    .line 7
+    .line 8
+    packed-switch v0, :pswitch_data_0
+
+    .line 9
+    .line 10
+    .line 11
+    check-cast v3, Lgv0;
+
+    .line 12
+    .line 13
+    invoke-virtual {p0}, Lev0;->b()V
+
+    .line 14
+    .line 15
+    .line 16
+    iget v0, p0, Lev0;->e:I
+
+    .line 17
+    .line 18
+    if-eq v0, v2, :cond_0
+
+    .line 19
     .line 20
+    invoke-virtual {v3, v0}, Lgv0;->c(I)Ljava/lang/Object;
+
     .line 21
-    return v0
+    .line 22
+    .line 23
+    iget v0, p0, Lev0;->e:I
+
+    .line 24
+    .line 25
+    iput v0, p0, Lev0;->d:I
+
+    .line 26
+    .line 27
+    iput v2, p0, Lev0;->e:I
+
+    .line 28
+    .line 29
+    invoke-static {v3}, Lgv0;->d(Lgv0;)I
+
+    .line 30
+    .line 31
+    .line 32
+    move-result v0
+
+    .line 33
+    iput v0, p0, Lev0;->f:I
+
+    .line 34
+    .line 35
+    goto :goto_0
+
+    .line 36
+    :cond_0
+    invoke-static {v1}, Ln40;->f(Ljava/lang/String;)V
+
+    .line 37
+    .line 38
+    .line 39
+    :goto_0
+    return-void
+
+    .line 40
+    :pswitch_0
+    check-cast v3, Lfv0;
+
+    .line 41
+    .line 42
+    invoke-virtual {p0}, Lev0;->a()V
+
+    .line 43
+    .line 44
+    .line 45
+    iget v0, p0, Lev0;->e:I
+
+    .line 46
+    .line 47
+    if-eq v0, v2, :cond_1
+
+    .line 48
+    .line 49
+    invoke-virtual {v3, v0}, Lfv0;->c(I)Ljava/lang/Object;
+
+    .line 50
+    .line 51
+    .line 52
+    iget v0, p0, Lev0;->e:I
+
+    .line 53
+    .line 54
+    iput v0, p0, Lev0;->d:I
+
+    .line 55
+    .line 56
+    iput v2, p0, Lev0;->e:I
+
+    .line 57
+    .line 58
+    invoke-static {v3}, Lfv0;->d(Lfv0;)I
+
+    .line 59
+    .line 60
+    .line 61
+    move-result v0
+
+    .line 62
+    iput v0, p0, Lev0;->f:I
+
+    .line 63
+    .line 64
+    goto :goto_1
+
+    .line 65
+    :cond_1
+    invoke-static {v1}, Ln40;->f(Ljava/lang/String;)V
+
+    .line 66
+    .line 67
+    .line 68
+    :goto_1
+    return-void
+
+    .line 69
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method
 
-.method public final bridge synthetic getItem(I)Ljava/lang/Object;
-    .locals 0
+.method public final set(Ljava/lang/Object;)V
+    .locals 4
 
     .line 1
-    invoke-virtual {p0, p1}, Lev0;->b(I)Lw21;
+    iget-byte v0, p0, Lev0;->c:B
 
     .line 2
     .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public final getItemId(I)J
-    .locals 0
-
-    .line 1
-    int-to-long p0, p1
-
-    .line 2
-    return-wide p0
-.end method
-
-.method public final getView(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;
-    .locals 2
-
-    .line 1
-    if-nez p2, :cond_0
-
-    .line 2
-    .line 3
-    iget-object p2, p0, Lev0;->b:Lfv0;
+    const-string v1, "Call next() or previous() before replacing element from the iterator."
 
     .line 4
     .line 5
-    iget-object p2, p2, Lfv0;->d:Landroid/view/LayoutInflater;
+    iget-object v2, p0, Lev0;->g:Lzz;
 
     .line 6
     .line 7
-    const v0, 0x7f0d0010
+    const/4 v3, -0x1
 
     .line 8
+    packed-switch v0, :pswitch_data_0
+
     .line 9
     .line 10
-    const/4 v1, 0x0
-
     .line 11
-    invoke-virtual {p2, v0, p3, v1}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-virtual {p0}, Lev0;->b()V
 
     .line 12
     .line 13
     .line 14
-    move-result-object p2
+    iget p0, p0, Lev0;->e:I
 
     .line 15
-    :cond_0
-    move-object p3, p2
-
     .line 16
-    check-cast p3, Lk31;
+    if-eq p0, v3, :cond_0
 
     .line 17
     .line 18
-    invoke-virtual {p0, p1}, Lev0;->b(I)Lw21;
+    check-cast v2, Lgv0;
 
     .line 19
     .line 20
+    invoke-virtual {v2, p0, p1}, Lgv0;->set(ILjava/lang/Object;)Ljava/lang/Object;
+
     .line 21
-    move-result-object p0
-
     .line 22
-    invoke-interface {p3, p0}, Lk31;->a(Lw21;)V
-
     .line 23
+    goto :goto_0
+
     .line 24
+    :cond_0
+    invoke-static {v1}, Ln40;->f(Ljava/lang/String;)V
+
     .line 25
-    return-object p2
-.end method
+    .line 26
+    .line 27
+    :goto_0
+    return-void
 
-.method public final notifyDataSetChanged()V
-    .locals 0
-
-    .line 1
+    .line 28
+    :pswitch_0
     invoke-virtual {p0}, Lev0;->a()V
 
-    .line 2
-    .line 3
-    .line 4
-    invoke-super {p0}, Landroid/widget/BaseAdapter;->notifyDataSetChanged()V
+    .line 29
+    .line 30
+    .line 31
+    iget p0, p0, Lev0;->e:I
 
-    .line 5
-    .line 6
-    .line 7
+    .line 32
+    .line 33
+    if-eq p0, v3, :cond_1
+
+    .line 34
+    .line 35
+    check-cast v2, Lfv0;
+
+    .line 36
+    .line 37
+    invoke-virtual {v2, p0, p1}, Lfv0;->set(ILjava/lang/Object;)Ljava/lang/Object;
+
+    .line 38
+    .line 39
+    .line 40
+    goto :goto_1
+
+    .line 41
+    :cond_1
+    invoke-static {v1}, Ln40;->f(Ljava/lang/String;)V
+
+    .line 42
+    .line 43
+    .line 44
+    :goto_1
     return-void
+
+    .line 45
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

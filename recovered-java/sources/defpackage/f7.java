@@ -1,154 +1,236 @@
 package defpackage;
 
-import android.R;
 import android.content.Context;
-import android.content.res.ColorStateList;
-import android.graphics.PorterDuff;
-import android.graphics.drawable.Drawable;
-import android.text.InputFilter;
-import android.util.AttributeSet;
-import android.widget.ToggleButton;
+import android.content.res.Resources;
+import android.graphics.RectF;
+import android.os.Build;
+import android.text.Layout;
+import android.text.StaticLayout;
+import android.text.TextPaint;
+import android.text.method.TransformationMethod;
+import android.util.TypedValue;
+import android.widget.TextView;
+import java.lang.reflect.Method;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.concurrent.ConcurrentHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class f7 extends ToggleButton {
-    public final l1 c;
-    public final v6 d;
-    public t5 e;
+public final class f7 {
+    public static final RectF ll = new RectF();
+    public static final ConcurrentHashMap mm = new ConcurrentHashMap();
+    public int a = 0;
+    public boolean b = false;
+    public float c = -1.0f;
+    public float d = -1.0f;
+    public float e = -1.0f;
+    public int[] f = new int[0];
+    public boolean g = false;
+    public TextPaint h;
+    public final TextView ii;
+    public final Context jj;
+    public final c7 kk;
 
-    public f7(Context context, AttributeSet attributeSet) {
-        super(context, attributeSet, R.attr.buttonStyleToggle);
-        x72.a(this, getContext());
-        l1 l1Var = new l1(this);
-        this.c = l1Var;
-        l1Var.kk(attributeSet, R.attr.buttonStyleToggle);
-        v6 v6Var = new v6(this);
-        this.d = v6Var;
-        v6Var.f(attributeSet, R.attr.buttonStyleToggle);
-        getEmojiTextViewHelper().b(attributeSet, R.attr.buttonStyleToggle);
-    }
-
-    private t5 getEmojiTextViewHelper() {
-        t5 t5Var = this.e;
-        if (t5Var != null) {
-            return t5Var;
-        }
-        t5 t5Var2 = new t5(this);
-        this.e = t5Var2;
-        return t5Var2;
-    }
-
-    @Override // android.widget.ToggleButton, android.widget.CompoundButton, android.widget.TextView, android.view.View
-    public final void drawableStateChanged() {
-        super.drawableStateChanged();
-        l1 l1Var = this.c;
-        if (l1Var != null) {
-            l1Var.a();
-        }
-        v6 v6Var = this.d;
-        if (v6Var != null) {
-            v6Var.b();
+    public f7(TextView textView) {
+        this.ii = textView;
+        this.jj = textView.getContext();
+        if (Build.VERSION.SDK_INT >= 29) {
+            this.kk = new d7();
+        } else {
+            this.kk = new c7();
         }
     }
 
-    public ColorStateList getSupportBackgroundTintList() {
-        l1 l1Var = this.c;
-        if (l1Var != null) {
-            return l1Var.h();
+    public static int[] b(int[] iArr) {
+        int length = iArr.length;
+        if (length != 0) {
+            Arrays.sort(iArr);
+            ArrayList arrayList = new ArrayList();
+            for (int i : iArr) {
+                if (i > 0 && Collections.binarySearch(arrayList, Integer.valueOf(i)) < 0) {
+                    arrayList.add(Integer.valueOf(i));
+                }
+            }
+            if (length != arrayList.size()) {
+                int size = arrayList.size();
+                int[] iArr2 = new int[size];
+                for (int i2 = 0; i2 < size; i2++) {
+                    iArr2[i2] = ((Integer) arrayList.get(i2)).intValue();
+                }
+                return iArr2;
+            }
         }
-        return null;
+        return iArr;
     }
 
-    public PorterDuff.Mode getSupportBackgroundTintMode() {
-        l1 l1Var = this.c;
-        if (l1Var != null) {
-            return l1Var.ii();
-        }
-        return null;
-    }
-
-    public ColorStateList getSupportCompoundDrawablesTintList() {
-        return this.d.d();
-    }
-
-    public PorterDuff.Mode getSupportCompoundDrawablesTintMode() {
-        return this.d.e();
-    }
-
-    @Override // android.widget.TextView
-    public void setAllCaps(boolean z) {
-        super.setAllCaps(z);
-        getEmojiTextViewHelper().c(z);
-    }
-
-    @Override // android.widget.ToggleButton, android.view.View
-    public void setBackgroundDrawable(Drawable drawable) {
-        super.setBackgroundDrawable(drawable);
-        l1 l1Var = this.c;
-        if (l1Var != null) {
-            l1Var.nn();
+    public static Method d(String str) {
+        try {
+            ConcurrentHashMap concurrentHashMap = mm;
+            Method declaredMethod = (Method) concurrentHashMap.get(str);
+            if (declaredMethod == null && (declaredMethod = TextView.class.getDeclaredMethod(str, null)) != null) {
+                declaredMethod.setAccessible(true);
+                concurrentHashMap.put(str, declaredMethod);
+            }
+            return declaredMethod;
+        } catch (Exception unused) {
+            return null;
         }
     }
 
-    @Override // android.view.View
-    public void setBackgroundResource(int i) {
-        super.setBackgroundResource(i);
-        l1 l1Var = this.c;
-        if (l1Var != null) {
-            l1Var.oo(i);
+    public final void a() {
+        if (e()) {
+            if (this.b) {
+                if (this.ii.getMeasuredHeight() <= 0 || this.ii.getMeasuredWidth() <= 0) {
+                    return;
+                }
+                int measuredWidth = this.kk.b(this.ii) ? 1048576 : (this.ii.getMeasuredWidth() - this.ii.getTotalPaddingLeft()) - this.ii.getTotalPaddingRight();
+                int height = (this.ii.getHeight() - this.ii.getCompoundPaddingBottom()) - this.ii.getCompoundPaddingTop();
+                if (measuredWidth <= 0 || height <= 0) {
+                    return;
+                }
+                RectF rectF = ll;
+                synchronized (rectF) {
+                    rectF.setEmpty();
+                    rectF.right = measuredWidth;
+                    rectF.bottom = height;
+                    float fC = c(rectF);
+                    if (fC != this.ii.getTextSize()) {
+                        f(fC, 0);
+                    }
+                }
+            }
+            this.b = true;
         }
     }
 
-    @Override // android.widget.TextView
-    public final void setCompoundDrawables(Drawable drawable, Drawable drawable2, Drawable drawable3, Drawable drawable4) {
-        super.setCompoundDrawables(drawable, drawable2, drawable3, drawable4);
-        v6 v6Var = this.d;
-        if (v6Var != null) {
-            v6Var.b();
+    public final int c(RectF rectF) {
+        CharSequence transformation;
+        int length = this.f.length;
+        if (length == 0) {
+            n40.f("No available text sizes to choose from.");
+            return 0;
+        }
+        int i = length - 1;
+        int i2 = 0;
+        int i3 = 1;
+        while (true) {
+            int[] iArr = this.f;
+            if (i3 > i) {
+                return iArr[i2];
+            }
+            int i4 = (i3 + i) / 2;
+            int i5 = iArr[i4];
+            TextView textView = this.ii;
+            CharSequence text = textView.getText();
+            TransformationMethod transformationMethod = textView.getTransformationMethod();
+            CharSequence charSequence = (transformationMethod == null || (transformation = transformationMethod.getTransformation(text, textView)) == null) ? text : transformation;
+            int maxLines = textView.getMaxLines();
+            TextPaint textPaint = this.h;
+            if (textPaint == null) {
+                this.h = new TextPaint();
+            } else {
+                textPaint.reset();
+            }
+            this.h.set(textView.getPaint());
+            this.h.setTextSize(i5);
+            Object objInvoke = Layout.Alignment.ALIGN_NORMAL;
+            try {
+                objInvoke = d("getLayoutAlignment").invoke(textView, null);
+            } catch (Exception unused) {
+            }
+            StaticLayout staticLayoutA = b7.a(charSequence, (Layout.Alignment) objInvoke, Math.round(rectF.right), maxLines, this.ii, this.h, this.kk);
+            if ((maxLines == -1 || (staticLayoutA.getLineCount() <= maxLines && staticLayoutA.getLineEnd(staticLayoutA.getLineCount() - 1) == charSequence.length())) && staticLayoutA.getHeight() <= rectF.bottom) {
+                int i6 = i4 + 1;
+                i2 = i3;
+                i3 = i6;
+            } else {
+                i2 = i4 - 1;
+                i = i2;
+            }
         }
     }
 
-    @Override // android.widget.TextView
-    public final void setCompoundDrawablesRelative(Drawable drawable, Drawable drawable2, Drawable drawable3, Drawable drawable4) {
-        super.setCompoundDrawablesRelative(drawable, drawable2, drawable3, drawable4);
-        v6 v6Var = this.d;
-        if (v6Var != null) {
-            v6Var.b();
+    public final boolean e() {
+        return ii() && this.a != 0;
+    }
+
+    public final void f(float f, int i) {
+        Context context = this.jj;
+        float fApplyDimension = TypedValue.applyDimension(i, f, (context == null ? Resources.getSystem() : context.getResources()).getDisplayMetrics());
+        TextView textView = this.ii;
+        if (fApplyDimension != textView.getPaint().getTextSize()) {
+            textView.getPaint().setTextSize(fApplyDimension);
+            boolean zIsInLayout = textView.isInLayout();
+            if (textView.getLayout() != null) {
+                this.b = false;
+                try {
+                    Method methodD = d("nullLayouts");
+                    if (methodD != null) {
+                        methodD.invoke(textView, null);
+                    }
+                } catch (Exception unused) {
+                }
+                if (zIsInLayout) {
+                    textView.forceLayout();
+                } else {
+                    textView.requestLayout();
+                }
+                textView.invalidate();
+            }
         }
     }
 
-    public void setEmojiCompatEnabled(boolean z) {
-        getEmojiTextViewHelper().d(z);
-    }
-
-    @Override // android.widget.TextView
-    public void setFilters(InputFilter[] inputFilterArr) {
-        super.setFilters(getEmojiTextViewHelper().a(inputFilterArr));
-    }
-
-    public void setSupportBackgroundTintList(ColorStateList colorStateList) {
-        l1 l1Var = this.c;
-        if (l1Var != null) {
-            l1Var.tt(colorStateList);
+    public final boolean g() {
+        if (!ii() || this.a != 1) {
+            this.b = false;
+            return false;
         }
-    }
-
-    public void setSupportBackgroundTintMode(PorterDuff.Mode mode) {
-        l1 l1Var = this.c;
-        if (l1Var != null) {
-            l1Var.uu(mode);
+        if (!this.g || this.f.length == 0) {
+            int iFloor = ((int) Math.floor((this.e - this.d) / this.c)) + 1;
+            int[] iArr = new int[iFloor];
+            for (int i = 0; i < iFloor; i++) {
+                iArr[i] = Math.round((i * this.c) + this.d);
+            }
+            this.f = b(iArr);
         }
+        this.b = true;
+        return true;
     }
 
-    public void setSupportCompoundDrawablesTintList(ColorStateList colorStateList) {
-        v6 v6Var = this.d;
-        v6Var.ll(colorStateList);
-        v6Var.b();
+    public final boolean h() {
+        int[] iArr = this.f;
+        int length = iArr.length;
+        boolean z = length > 0;
+        this.g = z;
+        if (z) {
+            this.a = 1;
+            this.d = iArr[0];
+            this.e = iArr[length - 1];
+            this.c = -1.0f;
+        }
+        return z;
     }
 
-    public void setSupportCompoundDrawablesTintMode(PorterDuff.Mode mode) {
-        v6 v6Var = this.d;
-        v6Var.mm(mode);
-        v6Var.b();
+    public final boolean ii() {
+        return !(this.ii instanceof t5);
+    }
+
+    public final void jj(float f, float f2, float f3) {
+        if (f <= 0.0f) {
+            throw new IllegalArgumentException("Minimum auto-size text size (" + f + "px) is less or equal to (0px)");
+        }
+        if (f2 <= f) {
+            throw new IllegalArgumentException("Maximum auto-size text size (" + f2 + "px) is less or equal to minimum auto-size text size (" + f + "px)");
+        }
+        if (f3 <= 0.0f) {
+            throw new IllegalArgumentException("The auto-size step granularity (" + f3 + "px) is less or equal to (0px)");
+        }
+        this.a = 1;
+        this.d = f;
+        this.e = f2;
+        this.c = f3;
+        this.g = false;
     }
 }

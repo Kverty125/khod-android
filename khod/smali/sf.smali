@@ -1,56 +1,69 @@
 .class public final Lsf;
-.super Lf32;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Lrk0;
+.super Lu10;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# virtual methods
-.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+# instance fields
+.field public synthetic f:Ljava/lang/Object;
 
-    .line 1
-    check-cast p1, Ls10;
+.field public final synthetic g:Lzf;
 
-    .line 2
-    .line 3
-    new-instance p0, Lsf;
+.field public h:I
 
-    .line 4
-    .line 5
-    const/4 v0, 0x1
 
-    .line 6
-    invoke-direct {p0, v0, p1}, Lf32;-><init>(ILs10;)V
-
-    .line 7
-    .line 8
-    .line 9
-    sget-object p1, Lzb2;->a:Lzb2;
-
-    .line 10
-    .line 11
-    invoke-virtual {p0, p1}, Lsf;->kk(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 12
-    .line 13
-    .line 14
-    return-object p1
-.end method
-
-.method public final kk(Ljava/lang/Object;)Ljava/lang/Object;
+# direct methods
+.method public constructor <init>(Lzf;Lu10;)V
     .locals 0
 
     .line 1
-    invoke-static {p1}, Ljk2;->h3(Ljava/lang/Object;)V
+    iput-object p1, p0, Lsf;->g:Lzf;
 
     .line 2
     .line 3
-    .line 4
-    sget-object p0, Lzb2;->a:Lzb2;
+    invoke-direct {p0, p2}, Lu10;-><init>(Lt10;)V
 
+    .line 4
     .line 5
     .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final kk(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iput-object p1, p0, Lsf;->f:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    iget p1, p0, Lsf;->h:I
+
+    .line 4
+    .line 5
+    const/high16 v0, -0x80000000
+
+    .line 6
+    .line 7
+    or-int/2addr p1, v0
+
+    .line 8
+    iput p1, p0, Lsf;->h:I
+
+    .line 9
+    .line 10
+    iget-object p1, p0, Lsf;->g:Lzf;
+
+    .line 11
+    .line 12
+    invoke-virtual {p1, p0}, Lzf;->pp(Lu10;)Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object p0
+
+    .line 16
     return-object p0
 .end method

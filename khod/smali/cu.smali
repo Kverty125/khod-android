@@ -1,115 +1,136 @@
 .class public final synthetic Lcu;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Lrk0;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic c:B
+.field public final synthetic c:I
 
-.field public final synthetic d:Lxh2;
+.field public final synthetic d:Lra;
+
+.field public final synthetic e:Lcom/chess/assistant/ChessAccessibilityService;
+
+.field public final synthetic f:Lap;
+
+.field public final synthetic g:Lhk0;
+
+.field public final synthetic h:Ljava/util/List;
+
+.field public final synthetic ii:Lri2;
+
+.field public final synthetic jj:Landroid/os/Handler;
+
+.field public final synthetic kk:S
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/String;JLxh2;)V
+.method public synthetic constructor <init>(IJLra;Lap;Lhk0;Lri2;Landroid/os/Handler;Lcom/chess/assistant/ChessAccessibilityService;Ljava/util/List;)V
     .locals 0
 
     .line 1
-    const/4 p1, 0x0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    iput-byte p1, p0, Lcu;->c:B
-
     .line 3
     .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p1, p0, Lcu;->c:I
 
     .line 5
     .line 6
+    iput-object p4, p0, Lcu;->d:Lra;
+
     .line 7
-    iput-object p4, p0, Lcu;->d:Lxh2;
-
     .line 8
+    iput-object p9, p0, Lcu;->e:Lcom/chess/assistant/ChessAccessibilityService;
+
     .line 9
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Ljava/lang/String;Lxh2;)V
-    .locals 0
-
     .line 10
-    const/4 p1, 0x1
+    iput-object p5, p0, Lcu;->f:Lap;
 
-    iput-byte p1, p0, Lcu;->c:B
+    .line 11
+    .line 12
+    iput-object p6, p0, Lcu;->g:Lhk0;
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .line 13
+    .line 14
+    iput-object p10, p0, Lcu;->h:Ljava/util/List;
 
-    iput-object p2, p0, Lcu;->d:Lxh2;
+    .line 15
+    .line 16
+    iput-object p7, p0, Lcu;->ii:Lri2;
 
+    .line 17
+    .line 18
+    iput-object p8, p0, Lcu;->jj:Landroid/os/Handler;
+
+    .line 19
+    .line 20
+    long-to-int p1, p2
+
+    .line 21
+    iput-short p1, p0, Lcu;->kk:S
+
+    .line 22
+    .line 23
     return-void
 .end method
 
 
 # virtual methods
-.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 2
+.method public final run()V
+    .locals 11
 
     .line 1
-    iget-byte v0, p0, Lcu;->c:B
+    iget-short v0, p0, Lcu;->kk:S
 
     .line 2
     .line 3
-    sget-object v1, Lzb2;->a:Lzb2;
+    int-to-long v2, v0
 
     .line 4
+    iget v0, p0, Lcu;->c:I
+
     .line 5
-    iget-object p0, p0, Lcu;->d:Lxh2;
-
     .line 6
+    add-int/lit8 v1, v0, 0x1
+
     .line 7
-    check-cast p1, Ljava/lang/Boolean;
-
     .line 8
-    .line 9
-    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+    iget-object v4, p0, Lcu;->d:Lra;
 
+    .line 9
     .line 10
+    iget-object v5, p0, Lcu;->f:Lap;
+
     .line 11
     .line 12
-    move-result p1
+    iget-object v6, p0, Lcu;->g:Lhk0;
 
     .line 13
-    packed-switch v0, :pswitch_data_0
-
     .line 14
+    iget-object v7, p0, Lcu;->ii:Lri2;
+
     .line 15
     .line 16
-    invoke-static {p0, p1}, Lxh2;->f(Lxh2;Z)V
+    iget-object v8, p0, Lcu;->jj:Landroid/os/Handler;
 
     .line 17
     .line 18
-    .line 19
-    return-object v1
+    iget-object v9, p0, Lcu;->e:Lcom/chess/assistant/ChessAccessibilityService;
 
+    .line 19
     .line 20
-    :pswitch_0
-    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
+    iget-object v10, p0, Lcu;->h:Ljava/util/List;
 
     .line 21
     .line 22
-    .line 23
-    invoke-static {p0, p1}, Lxh2;->f(Lxh2;Z)V
+    invoke-static/range {v1 .. v10}, Lqs1;->up(IJLra;Lap;Lhk0;Lri2;Landroid/os/Handler;Lcom/chess/assistant/ChessAccessibilityService;Ljava/util/List;)V
 
+    .line 23
     .line 24
     .line 25
-    .line 26
-    return-object v1
-
-    .line 27
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-void
 .end method

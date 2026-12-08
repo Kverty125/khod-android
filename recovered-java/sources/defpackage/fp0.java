@@ -1,42 +1,27 @@
 package defpackage;
 
-import androidx.work.impl.WorkDatabase;
-import java.util.concurrent.Callable;
+import android.os.IBinder;
+import android.os.IInterface;
+import android.os.Parcel;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class fp0 implements Callable {
-    public final /* synthetic */ byte a;
-    public final /* synthetic */ gp0 b;
+public final class fp0 implements IInterface {
+    public IBinder a;
 
-    public /* synthetic */ fp0(gp0 gp0Var, byte b) {
-        this.a = b;
-        this.b = gp0Var;
+    @Override // android.os.IInterface
+    public final IBinder asBinder() {
+        return this.a;
     }
 
-    @Override // java.util.concurrent.Callable
-    public final Object call() {
-        byte b = this.a;
-        int i = 0;
-        gp0 gp0Var = this.b;
-        switch (b) {
-            case 0:
-                WorkDatabase workDatabase = gp0Var.a;
-                Long lTt = workDatabase.ll().tt("next_alarm_manager_id");
-                int iLongValue = lTt != null ? (int) lTt.longValue() : 0;
-                workDatabase.ll().vv(new zj1("next_alarm_manager_id", Long.valueOf(iLongValue != Integer.MAX_VALUE ? iLongValue + 1 : 0)));
-                return Integer.valueOf(iLongValue);
-            default:
-                WorkDatabase workDatabase2 = gp0Var.a;
-                Long lTt2 = workDatabase2.ll().tt("next_job_scheduler_id");
-                int iLongValue2 = lTt2 != null ? (int) lTt2.longValue() : 0;
-                workDatabase2.ll().vv(new zj1("next_job_scheduler_id", Long.valueOf(iLongValue2 == Integer.MAX_VALUE ? 0 : iLongValue2 + 1)));
-                if (iLongValue2 < 0 || iLongValue2 > Integer.MAX_VALUE) {
-                    workDatabase2.ll().vv(new zj1("next_job_scheduler_id", 1L));
-                } else {
-                    i = iLongValue2;
-                }
-                return Integer.valueOf(i);
+    public final void b(String[] strArr) {
+        Parcel parcelObtain = Parcel.obtain();
+        try {
+            parcelObtain.writeInterfaceToken("androidx.room.IMultiInstanceInvalidationCallback");
+            parcelObtain.writeStringArray(strArr);
+            this.a.transact(1, parcelObtain, null, 1);
+        } finally {
+            parcelObtain.recycle();
         }
     }
 }

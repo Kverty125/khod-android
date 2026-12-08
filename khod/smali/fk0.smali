@@ -1,62 +1,49 @@
 .class public final Lfk0;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Lek0;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Lt32;
 
 
 # instance fields
-.field public final a:Ljava/util/concurrent/Executor;
-
-.field public final b:Ljava/lang/Object;
-
-.field public c:Z
-
-.field public final d:Ljava/util/ArrayList;
+.field public final d:Landroid/database/sqlite/SQLiteStatement;
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/concurrent/Executor;Luz;)V
+.method public constructor <init>(Landroid/database/sqlite/SQLiteStatement;)V
     .locals 0
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-direct {p0, p1}, Lek0;-><init>(Landroid/database/sqlite/SQLiteProgram;)V
 
     .line 2
     .line 3
     .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lfk0;->d:Landroid/database/sqlite/SQLiteStatement;
 
     .line 5
     .line 6
-    .line 7
-    iput-object p1, p0, Lfk0;->a:Ljava/util/concurrent/Executor;
-
-    .line 8
-    .line 9
-    new-instance p1, Ljava/lang/Object;
-
-    .line 10
-    .line 11
-    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
-
-    .line 12
-    .line 13
-    .line 14
-    iput-object p1, p0, Lfk0;->b:Ljava/lang/Object;
-
-    .line 15
-    .line 16
-    new-instance p1, Ljava/util/ArrayList;
-
-    .line 17
-    .line 18
-    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
-
-    .line 19
-    .line 20
-    .line 21
-    iput-object p1, p0, Lfk0;->d:Ljava/util/ArrayList;
-
-    .line 22
-    .line 23
     return-void
+.end method
+
+
+# virtual methods
+.method public final a()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lfk0;->d:Landroid/database/sqlite/SQLiteStatement;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Landroid/database/sqlite/SQLiteStatement;->executeUpdateDelete()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
 .end method

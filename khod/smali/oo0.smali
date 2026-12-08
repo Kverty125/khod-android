@@ -1,80 +1,92 @@
 .class public final Loo0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final a:Lpo0;
+.field public final a:Ljava/lang/String;
 
-.field public final b:Lv42;
+.field public final b:Lyg;
 
-.field public final c:I
+.field public final c:Ljava/util/List;
 
-.field public final d:C
+.field public final d:Ljava/lang/String;
+
+.field public final e:Ljava/util/List;
+
+.field public final f:Lkx1;
+
+.field public final g:Lkx1;
+
+.field public final h:Z
 
 
 # direct methods
-.method public constructor <init>(Lpo0;Lv42;ICI)V
-    .locals 1
+.method public constructor <init>(Ljava/lang/String;Lyg;Ljava/util/List;Ljava/lang/String;Ljava/util/List;)V
+    .locals 0
 
     .line 1
-    and-int/lit8 v0, p5, 0x2
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    if-eqz v0, :cond_0
-
     .line 4
-    .line 5
-    const/4 p2, 0x0
+    iput-object p1, p0, Loo0;->a:Ljava/lang/String;
 
+    .line 5
     .line 6
-    :cond_0
-    and-int/lit8 v0, p5, 0x4
+    iput-object p2, p0, Loo0;->b:Lyg;
 
     .line 7
     .line 8
-    if-eqz v0, :cond_1
+    iput-object p3, p0, Loo0;->c:Ljava/util/List;
 
     .line 9
     .line 10
-    const/4 p3, -0x1
+    iput-object p4, p0, Loo0;->d:Ljava/lang/String;
 
     .line 11
-    :cond_1
-    and-int/lit8 p5, p5, 0x8
-
     .line 12
+    iput-object p5, p0, Loo0;->e:Ljava/util/List;
+
     .line 13
-    if-eqz p5, :cond_2
-
     .line 14
+    iget-object p1, p2, Lyg;->jj:Lkx1;
+
     .line 15
-    const/16 p4, 0x2e
-
     .line 16
-    .line 17
-    :cond_2
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 17
     .line 18
     .line 19
+    iput-object p1, p0, Loo0;->f:Lkx1;
+
     .line 20
-    iput-object p1, p0, Loo0;->a:Lpo0;
-
     .line 21
-    .line 22
-    iput-object p2, p0, Loo0;->b:Lv42;
+    invoke-virtual {p1}, Lkx1;->a()Lkx1;
 
+    .line 22
     .line 23
     .line 24
-    iput p3, p0, Loo0;->c:I
+    move-result-object p1
 
     .line 25
-    .line 26
-    iput-char p4, p0, Loo0;->d:C
+    iput-object p1, p0, Loo0;->g:Lkx1;
 
+    .line 26
     .line 27
+    invoke-virtual {p2}, Lyg;->qq()Z
+
     .line 28
+    .line 29
+    .line 30
+    move-result p1
+
+    .line 31
+    iput-boolean p1, p0, Loo0;->h:Z
+
+    .line 32
+    .line 33
     return-void
 .end method

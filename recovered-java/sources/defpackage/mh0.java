@@ -1,19 +1,19 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
-/* JADX INFO: loaded from: classes.dex */
-public final class mh0 extends t10 {
-    public ih0 f;
-    public dm1 g;
-    public aj h;
-    public boolean ii;
-    public /* synthetic */ Object jj;
-    public int kk;
+import java.util.List;
 
-    @Override // defpackage.gd
-    public final Object kk(Object obj) {
-        this.jj = obj;
-        this.kk |= Integer.MIN_VALUE;
-        return gn2.pp(null, null, false, this);
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
+/* JADX INFO: loaded from: classes.dex */
+public final class mh0 {
+    public final int a;
+    public final List b;
+    public final char c;
+    public final double d;
+
+    public mh0(int i, List list, char c, double d) {
+        this.a = i;
+        this.b = list;
+        this.c = c;
+        this.d = d;
     }
 }

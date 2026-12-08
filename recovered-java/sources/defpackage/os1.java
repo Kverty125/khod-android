@@ -1,24 +1,47 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import android.content.Context;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.HashSet;
+import java.util.LinkedHashSet;
+import java.util.concurrent.Executor;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class os1 extends yz1 {
-    @Override // defpackage.yz1
-    public final void ss(zw1 zw1Var, float f, float f2) {
-        float f3 = f2 * f;
-        zw1Var.d(f3, 180.0f, 90.0f);
-        float f4 = f3 * 2.0f;
-        vw1 vw1Var = new vw1(0.0f, 0.0f, f4, f4);
-        vw1Var.f = 180.0f;
-        vw1Var.g = 90.0f;
-        zw1Var.f.add(vw1Var);
-        tw1 tw1Var = new tw1(vw1Var);
-        zw1Var.a(180.0f);
-        zw1Var.g.add(tw1Var);
-        zw1Var.d = 270.0f;
-        float f5 = (0.0f + f4) * 0.5f;
-        float f6 = (f4 - 0.0f) / 2.0f;
-        zw1Var.b = (((float) Math.cos(Math.toRadians(270.0d))) * f6) + f5;
-        zw1Var.c = (f6 * ((float) Math.sin(Math.toRadians(270.0d)))) + f5;
+public final class os1 {
+    public final Context a;
+    public final String b;
+    public Executor f;
+    public Executor g;
+    public w7 h;
+    public boolean ii;
+    public boolean kk;
+    public HashSet nn;
+    public final ArrayList c = new ArrayList();
+    public final ArrayList d = new ArrayList();
+    public final ArrayList e = new ArrayList();
+    public boolean jj = true;
+    public final op0 ll = new op0((byte) 3);
+    public final LinkedHashSet mm = new LinkedHashSet();
+
+    public os1(Context context, String str) {
+        this.a = context;
+        this.b = str;
+    }
+
+    public final void a(x31... x31VarArr) {
+        if (this.nn == null) {
+            this.nn = new HashSet();
+        }
+        for (x31 x31Var : x31VarArr) {
+            HashSet hashSet = this.nn;
+            hashSet.getClass();
+            hashSet.add(Integer.valueOf(x31Var.a));
+            HashSet hashSet2 = this.nn;
+            hashSet2.getClass();
+            hashSet2.add(Integer.valueOf(x31Var.b));
+        }
+        this.ll.a((x31[]) Arrays.copyOf(x31VarArr, x31VarArr.length));
     }
 }

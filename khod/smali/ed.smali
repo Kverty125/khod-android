@@ -1,60 +1,91 @@
-.class public abstract synthetic Led;
+.class public final Led;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# static fields
-.field public static final synthetic a:[I
+# instance fields
+.field public final a:Lhd;
+
+.field public final b:Lr9;
+
+.field public final c:Lx;
+
+.field public final d:Lgp;
+
+.field public final e:F
+
+.field public f:F
+
+.field public g:F
+
+.field public h:I
+
+.field public ii:I
+
+.field public jj:Z
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public constructor <init>(Lhd;Lr9;Lx;Lgp;)V
+    .locals 0
 
     .line 1
-    invoke-static {}, Ldd;->values()[Ldd;
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
     .line 4
-    move-result-object v0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
-    array-length v0, v0
-
     .line 6
-    new-array v0, v0, [I
-
     .line 7
-    .line 8
-    const/4 v1, 0x1
+    iput-object p1, p0, Led;->a:Lhd;
 
+    .line 8
     .line 9
-    const/4 v2, 0x0
+    iput-object p2, p0, Led;->b:Lr9;
 
     .line 10
-    :try_start_0
-    aput v1, v0, v2
-    :try_end_0
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
-
     .line 11
-    .line 12
-    :catch_0
-    const/4 v2, 0x2
+    iput-object p3, p0, Led;->c:Lx;
 
+    .line 12
     .line 13
-    :try_start_1
-    aput v2, v0, v1
-    :try_end_1
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
+    iput-object p4, p0, Led;->d:Lgp;
 
     .line 14
     .line 15
-    :catch_1
-    sput-object v0, Led;->a:[I
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     .line 16
     .line 17
+    .line 18
+    move-result-object p1
+
+    .line 19
+    invoke-static {p1}, Landroid/view/ViewConfiguration;->get(Landroid/content/Context;)Landroid/view/ViewConfiguration;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object p1
+
+    .line 23
+    invoke-virtual {p1}, Landroid/view/ViewConfiguration;->getScaledTouchSlop()I
+
+    .line 24
+    .line 25
+    .line 26
+    move-result p1
+
+    .line 27
+    int-to-float p1, p1
+
+    .line 28
+    iput p1, p0, Led;->e:F
+
+    .line 29
+    .line 30
     return-void
 .end method

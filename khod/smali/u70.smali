@@ -1,134 +1,304 @@
-.class public abstract Lu70;
+.class public final Lu70;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# static fields
-.field public static final synthetic a:I
+# instance fields
+.field public final a:Ljava/util/Map;
+
+.field public final b:I
+
+.field public final c:I
+
+.field public final d:J
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 7
+.method public constructor <init>(Ljava/util/Map;IIJ)V
+    .locals 0
 
     .line 1
-    sget-object v0, Ll80;->pp:Ll80;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iget-object v0, v0, Ll80;->a:Ljava/lang/String;
+    .line 4
+    iput-object p1, p0, Lu70;->a:Ljava/util/Map;
+
+    .line 5
+    .line 6
+    iput p2, p0, Lu70;->b:I
+
+    .line 7
+    .line 8
+    iput p3, p0, Lu70;->c:I
+
+    .line 9
+    .line 10
+    iput-wide p4, p0, Lu70;->d:J
+
+    .line 11
+    .line 12
+    return-void
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
+
+    .line 1
+    if-eq p0, p1, :cond_1
+
+    .line 2
+    .line 3
+    instance-of v0, p1, Lu70;
 
     .line 4
     .line 5
-    new-instance v1, Lyg1;
+    if-eqz v0, :cond_0
 
     .line 6
     .line 7
-    const-string v2, "WCDF/ACF text not read; secondary sources disagree on a 40-move count"
+    check-cast p1, Lu70;
 
     .line 8
     .line 9
-    invoke-direct {v1, v0, v2}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    iget-object v0, p0, Lu70;->a:Ljava/util/Map;
 
     .line 10
     .line 11
+    iget-object v1, p1, Lu70;->a:Ljava/util/Map;
+
     .line 12
-    sget-object v0, Ll80;->vv:Ll80;
+    .line 13
+    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v0
+
+    .line 17
+    if-eqz v0, :cond_0
+
+    .line 18
+    .line 19
+    iget v0, p0, Lu70;->b:I
+
+    .line 20
+    .line 21
+    iget v1, p1, Lu70;->b:I
+
+    .line 22
+    .line 23
+    if-ne v0, v1, :cond_0
+
+    .line 24
+    .line 25
+    iget v0, p0, Lu70;->c:I
+
+    .line 26
+    .line 27
+    iget v1, p1, Lu70;->c:I
+
+    .line 28
+    .line 29
+    if-ne v0, v1, :cond_0
+
+    .line 30
+    .line 31
+    iget-wide v0, p0, Lu70;->d:J
+
+    .line 32
+    .line 33
+    iget-wide p0, p1, Lu70;->d:J
+
+    .line 34
+    .line 35
+    cmp-long p0, v0, p0
+
+    .line 36
+    .line 37
+    if-eqz p0, :cond_1
+
+    .line 38
+    .line 39
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 40
+    return p0
+
+    .line 41
+    :cond_1
+    const/4 p0, 0x1
+
+    .line 42
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lu70;->a:Ljava/util/Map;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    const/16 v1, 0x1f
+
+    .line 8
+    .line 9
+    mul-int/2addr v0, v1
+
+    .line 10
+    iget v2, p0, Lu70;->b:I
+
+    .line 11
+    .line 12
+    invoke-static {v2, v0, v1}, Lvj0;->d(III)I
 
     .line 13
     .line 14
-    iget-object v0, v0, Ll80;->a:Ljava/lang/String;
-
     .line 15
+    move-result v0
+
     .line 16
-    new-instance v2, Lyg1;
+    iget v2, p0, Lu70;->c:I
 
     .line 17
     .line 18
-    const-string v3, "FID regulation not reachable"
+    invoke-static {v2, v0, v1}, Lvj0;->d(III)I
 
     .line 19
     .line 20
-    invoke-direct {v2, v0, v3}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    .line 21
+    move-result v0
+
+    .line 22
+    iget-wide v1, p0, Lu70;->d:J
+
+    .line 23
+    .line 24
+    invoke-static {v1, v2}, Ljava/lang/Long;->hashCode(J)I
+
+    .line 25
+    .line 26
+    .line 27
+    move-result p0
+
+    .line 28
+    add-int/2addr p0, v0
+
+    .line 29
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 3
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "Preview(tones="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object v1, p0, Lu70;->a:Ljava/util/Map;
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 11
+    .line 12
+    .line 13
+    const-string v1, ", depth="
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    iget v1, p0, Lu70;->b:I
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     .line 21
     .line 22
     .line 23
-    sget-object v0, Ll80;->ww:Ll80;
+    const-string v1, ", confirmationDepth="
 
     .line 24
     .line 25
-    iget-object v0, v0, Ll80;->a:Ljava/lang/String;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 26
     .line 27
-    new-instance v3, Lyg1;
-
     .line 28
+    iget v1, p0, Lu70;->c:I
+
     .line 29
-    const-string v4, "Czech federation rules not reachable"
-
     .line 30
-    .line 31
-    invoke-direct {v3, v0, v4}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
+    .line 31
     .line 32
     .line 33
+    const-string v1, ", millis="
+
     .line 34
-    sget-object v0, Ll80;->xx:Ll80;
-
     .line 35
-    .line 36
-    iget-object v0, v0, Ll80;->a:Ljava/lang/String;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 36
     .line 37
     .line 38
-    new-instance v4, Lyg1;
+    iget-wide v1, p0, Lu70;->d:J
 
     .line 39
     .line 40
-    const-string v5, "counting rule depends on who counts and on the pieces; only a secondary source"
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
     .line 41
     .line 42
-    invoke-direct {v4, v0, v5}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
-
     .line 43
+    const-string p0, ")"
+
     .line 44
     .line 45
-    sget-object v0, Ll80;->yy:Ll80;
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 46
     .line 47
-    iget-object v0, v0, Ll80;->a:Ljava/lang/String;
-
     .line 48
-    .line 49
-    new-instance v5, Lyg1;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
+    .line 49
     .line 50
     .line 51
-    const-string v6, "no regulation found"
+    move-result-object p0
 
     .line 52
-    .line 53
-    invoke-direct {v5, v0, v6}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
-
-    .line 54
-    .line 55
-    .line 56
-    filled-new-array {v1, v2, v3, v4, v5}, [Lyg1;
-
-    .line 57
-    .line 58
-    .line 59
-    move-result-object v0
-
-    .line 60
-    invoke-static {v0}, Lx01;->h1([Lyg1;)Ljava/util/Map;
-
-    .line 61
-    .line 62
-    .line 63
-    return-void
+    return-object p0
 .end method

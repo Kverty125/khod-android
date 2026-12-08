@@ -1,23 +1,16 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public interface mr2 {
-    void a(Object obj);
+public final class mr2 {
+    public final Throwable a;
 
-    void b(Object obj, Object obj2);
+    static {
+        new mr2(new mm("Failure occurred while trying to finish a future.", (byte) 1));
+    }
 
-    int c(nq2 nq2Var);
-
-    nq2 d();
-
-    int e(nq2 nq2Var);
-
-    void f(Object obj, byte[] bArr, int i, int i2, ta taVar);
-
-    boolean g(nq2 nq2Var, nq2 nq2Var2);
-
-    boolean h(Object obj);
-
-    void ii(Object obj, y61 y61Var);
+    public mr2(Throwable th) {
+        boolean z = eu2.f;
+        this.a = th;
+    }
 }

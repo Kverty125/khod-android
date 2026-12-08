@@ -1,248 +1,391 @@
 .class public final Ldt0;
-.super Lf32;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Lv32;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Lvk0;
+.implements Lwk0;
 
 
 # instance fields
-.field public synthetic g:Ljava/lang/Object;
+.field public final synthetic g:B
 
-.field public final synthetic h:Ljava/lang/String;
+.field public final synthetic h:Lcom/chess/assistant/play/LibraryActivity;
 
 .field public final synthetic ii:Ljava/lang/String;
 
-.field public final synthetic jj:Ljava/lang/String;
-
-.field public final synthetic kk:Ljava/util/List;
-
-.field public final synthetic ll:Lcom/chess/assistant/play/LibraryActivity;
-
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Lcom/chess/assistant/play/LibraryActivity;Ls10;)V
+.method public synthetic constructor <init>(Lcom/chess/assistant/play/LibraryActivity;Ljava/lang/String;Lt10;B)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Ldt0;->h:Ljava/lang/String;
+    iput-byte p4, p0, Ldt0;->g:B
 
     .line 2
     .line 3
-    iput-object p2, p0, Ldt0;->ii:Ljava/lang/String;
+    iput-object p1, p0, Ldt0;->h:Lcom/chess/assistant/play/LibraryActivity;
 
     .line 4
     .line 5
-    iput-object p3, p0, Ldt0;->jj:Ljava/lang/String;
+    iput-object p2, p0, Ldt0;->ii:Ljava/lang/String;
 
     .line 6
     .line 7
-    iput-object p4, p0, Ldt0;->kk:Ljava/util/List;
-
-    .line 8
-    .line 9
-    iput-object p5, p0, Ldt0;->ll:Lcom/chess/assistant/play/LibraryActivity;
-
-    .line 10
-    .line 11
     const/4 p1, 0x2
 
-    .line 12
-    invoke-direct {p0, p1, p6}, Lf32;-><init>(ILs10;)V
+    .line 8
+    invoke-direct {p0, p1, p3}, Lv32;-><init>(ILt10;)V
 
-    .line 13
-    .line 14
-    .line 15
+    .line 9
+    .line 10
+    .line 11
     return-void
 .end method
 
 
 # virtual methods
 .method public final g(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 0
+    .locals 2
 
     .line 1
-    check-cast p1, Lv20;
+    iget-byte v0, p0, Ldt0;->g:B
 
     .line 2
     .line 3
-    check-cast p2, Ls10;
+    sget-object v1, Lqc2;->a:Lqc2;
 
     .line 4
     .line 5
-    invoke-virtual {p0, p2, p1}, Ldt0;->jj(Ls10;Ljava/lang/Object;)Ls10;
+    check-cast p1, Lw20;
 
     .line 6
     .line 7
+    check-cast p2, Lt10;
+
     .line 8
+    .line 9
+    packed-switch v0, :pswitch_data_0
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-virtual {p0, p2, p1}, Ldt0;->jj(Lt10;Ljava/lang/Object;)Lt10;
+
+    .line 13
+    .line 14
+    .line 15
     move-result-object p0
 
-    .line 9
+    .line 16
     check-cast p0, Ldt0;
 
-    .line 10
-    .line 11
-    sget-object p1, Lzb2;->a:Lzb2;
-
-    .line 12
-    .line 13
-    invoke-virtual {p0, p1}, Ldt0;->kk(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object p0
-
-    .line 17
-    return-object p0
-.end method
-
-.method public final jj(Ls10;Ljava/lang/Object;)Ls10;
-    .locals 7
-
-    .line 1
-    new-instance v0, Ldt0;
-
-    .line 2
-    .line 3
-    iget-object v4, p0, Ldt0;->kk:Ljava/util/List;
-
-    .line 4
-    .line 5
-    iget-object v5, p0, Ldt0;->ll:Lcom/chess/assistant/play/LibraryActivity;
-
-    .line 6
-    .line 7
-    iget-object v1, p0, Ldt0;->h:Ljava/lang/String;
-
-    .line 8
-    .line 9
-    iget-object v2, p0, Ldt0;->ii:Ljava/lang/String;
-
-    .line 10
-    .line 11
-    iget-object v3, p0, Ldt0;->jj:Ljava/lang/String;
-
-    .line 12
-    .line 13
-    move-object v6, p1
-
-    .line 14
-    invoke-direct/range {v0 .. v6}, Ldt0;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Lcom/chess/assistant/play/LibraryActivity;Ls10;)V
-
-    .line 15
-    .line 16
-    .line 17
-    iput-object p2, v0, Ldt0;->g:Ljava/lang/Object;
-
-    .line 18
-    .line 19
-    return-object v0
-.end method
-
-.method public final kk(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 4
-
-    .line 1
-    iget-object v0, p0, Ldt0;->g:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    check-cast v0, Lv20;
-
-    .line 4
-    .line 5
-    invoke-static {p1}, Ljk2;->h3(Ljava/lang/Object;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object p1, p0, Ldt0;->h:Ljava/lang/String;
-
-    .line 9
-    .line 10
-    iget-object v0, p0, Ldt0;->ii:Ljava/lang/String;
-
-    .line 11
-    .line 12
-    iget-object v1, p0, Ldt0;->jj:Ljava/lang/String;
-
-    .line 13
-    .line 14
-    iget-object v2, p0, Ldt0;->kk:Ljava/util/List;
-
-    .line 15
-    .line 16
-    iget-object p0, p0, Ldt0;->ll:Lcom/chess/assistant/play/LibraryActivity;
-
     .line 17
     .line 18
-    :try_start_0
-    sget-object v3, Lrm0;->a:Ljava/util/Map;
+    invoke-virtual {p0, v1}, Ldt0;->kk(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 19
     .line 20
-    const/4 v3, 0x0
-
     .line 21
-    invoke-static {p1, v0, v3, v1}, Lrm0;->c(Ljava/lang/String;Ljava/lang/String;ZLjava/lang/String;)Lgm0;
+    move-result-object p0
 
     .line 22
+    return-object p0
+
     .line 23
+    :pswitch_0
+    invoke-virtual {p0, p2, p1}, Ldt0;->jj(Lt10;Ljava/lang/Object;)Lt10;
+
     .line 24
-    move-result-object p1
-
     .line 25
-    sget v0, Lcom/chess/assistant/play/LibraryActivity;->f3:I
-
     .line 26
+    move-result-object p0
+
     .line 27
-    invoke-virtual {p0}, Lcom/chess/assistant/play/LibraryActivity;->a0()Ljava/util/List;
+    check-cast p0, Ldt0;
 
     .line 28
     .line 29
+    invoke-virtual {p0, v1}, Ldt0;->kk(Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 30
-    move-result-object p0
-
     .line 31
-    invoke-static {p1, v2, p0}, Lks1;->me(Lgm0;Ljava/util/List;Ljava/util/List;)Lht0;
-
     .line 32
-    .line 33
-    .line 34
     move-result-object p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 33
+    return-object p0
+
+    .line 34
+    nop
 
     .line 35
-    goto :goto_0
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
 
+.method public final jj(Lt10;Ljava/lang/Object;)Lt10;
+    .locals 2
+
+    .line 1
+    iget-byte p2, p0, Ldt0;->g:B
+
+    .line 2
+    .line 3
+    iget-object v0, p0, Ldt0;->ii:Ljava/lang/String;
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Ldt0;->h:Lcom/chess/assistant/play/LibraryActivity;
+
+    .line 6
+    .line 7
+    packed-switch p2, :pswitch_data_0
+
+    .line 8
+    .line 9
+    .line 10
+    new-instance p2, Ldt0;
+
+    .line 11
+    .line 12
+    const/4 v1, 0x1
+
+    .line 13
+    invoke-direct {p2, p0, v0, p1, v1}, Ldt0;-><init>(Lcom/chess/assistant/play/LibraryActivity;Ljava/lang/String;Lt10;B)V
+
+    .line 14
+    .line 15
+    .line 16
+    return-object p2
+
+    .line 17
+    :pswitch_0
+    new-instance p2, Ldt0;
+
+    .line 18
+    .line 19
+    const/4 v1, 0x0
+
+    .line 20
+    invoke-direct {p2, p0, v0, p1, v1}, Ldt0;-><init>(Lcom/chess/assistant/play/LibraryActivity;Ljava/lang/String;Lt10;B)V
+
+    .line 21
+    .line 22
+    .line 23
+    return-object p2
+
+    .line 24
+    nop
+
+    .line 25
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final kk(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 5
+
+    .line 1
+    iget-byte v0, p0, Ldt0;->g:B
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Ldt0;->ii:Ljava/lang/String;
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Ldt0;->h:Lcom/chess/assistant/play/LibraryActivity;
+
+    .line 6
+    .line 7
+    packed-switch v0, :pswitch_data_0
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-static {p1}, Ldl2;->h3(Ljava/lang/Object;)V
+
+    .line 11
+    .line 12
+    .line 13
+    const-string p1, "[a-f0-9-]{36}"
+
+    .line 14
+    .line 15
+    invoke-static {p1, v1}, Lty1;->ww(Ljava/lang/String;Ljava/lang/String;)Z
+
+    .line 16
+    .line 17
+    .line 18
+    move-result p1
+
+    .line 19
+    const/4 v0, 0x0
+
+    .line 20
+    if-eqz p1, :cond_1
+
+    .line 21
+    .line 22
+    new-instance p1, Landroid/util/AtomicFile;
+
+    .line 23
+    .line 24
+    new-instance v2, Ljava/io/File;
+
+    .line 25
+    .line 26
+    new-instance v3, Ljava/io/File;
+
+    .line 27
+    .line 28
+    invoke-virtual {p0}, Landroid/content/Context;->getCacheDir()Ljava/io/File;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object p0
+
+    .line 32
+    const-string v4, "native-imports"
+
+    .line 33
+    .line 34
+    invoke-direct {v3, p0, v4}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
+
+    .line 35
     .line 36
-    :catchall_0
-    move-exception p0
-
     .line 37
-    new-instance p1, Lor1;
+    const-string p0, ".txt"
 
     .line 38
     .line 39
-    invoke-direct {p1, p0}, Lor1;-><init>(Ljava/lang/Throwable;)V
+    invoke-virtual {v1, p0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 
     .line 40
     .line 41
     .line 42
-    move-object p0, p1
+    move-result-object p0
 
     .line 43
-    :goto_0
-    new-instance p1, Lpr1;
+    invoke-direct {v2, v3, p0}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
     .line 44
     .line 45
-    invoke-direct {p1, p0}, Lpr1;-><init>(Ljava/lang/Object;)V
-
     .line 46
+    invoke-direct {p1, v2}, Landroid/util/AtomicFile;-><init>(Ljava/io/File;)V
+
     .line 47
     .line 48
-    return-object p1
+    .line 49
+    :try_start_0
+    invoke-virtual {p1}, Landroid/util/AtomicFile;->readFully()[B
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object p0
+
+    .line 53
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 54
+    .line 55
+    .line 56
+    sget-object v1, Lzr;->a:Ljava/nio/charset/Charset;
+
+    .line 57
+    .line 58
+    new-instance v2, Ljava/lang/String;
+
+    .line 59
+    .line 60
+    invoke-direct {v2, p0, v1}, Ljava/lang/String;-><init>([BLjava/nio/charset/Charset;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 61
+    .line 62
+    .line 63
+    goto :goto_0
+
+    .line 64
+    :catchall_0
+    move-exception p0
+
+    .line 65
+    new-instance v2, Lur1;
+
+    .line 66
+    .line 67
+    invoke-direct {v2, p0}, Lur1;-><init>(Ljava/lang/Throwable;)V
+
+    .line 68
+    .line 69
+    .line 70
+    :goto_0
+    instance-of p0, v2, Lur1;
+
+    .line 71
+    .line 72
+    if-nez p0, :cond_0
+
+    .line 73
+    .line 74
+    move-object v0, v2
+
+    .line 75
+    :cond_0
+    check-cast v0, Ljava/lang/String;
+
+    .line 76
+    .line 77
+    invoke-virtual {p1}, Landroid/util/AtomicFile;->delete()V
+
+    .line 78
+    .line 79
+    .line 80
+    :cond_1
+    return-object v0
+
+    .line 81
+    :pswitch_0
+    invoke-static {p1}, Ldl2;->h3(Ljava/lang/Object;)V
+
+    .line 82
+    .line 83
+    .line 84
+    new-instance p1, Lg4;
+
+    .line 85
+    .line 86
+    invoke-direct {p1, p0}, Lg4;-><init>(Landroid/content/Context;)V
+
+    .line 87
+    .line 88
+    .line 89
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 90
+    .line 91
+    .line 92
+    invoke-virtual {p1, v1}, Lg4;->b(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 93
+    .line 94
+    .line 95
+    move-result-object p0
+
+    .line 96
+    return-object p0
+
+    .line 97
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

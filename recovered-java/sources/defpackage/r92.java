@@ -1,34 +1,33 @@
 package defpackage;
 
-import java.time.LocalDate;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class r92 {
-    public final LocalDate a;
-    public final int b;
+public final class r92 extends sb2 {
+    public boolean ll = false;
+    public final /* synthetic */ byte mm;
+    public final /* synthetic */ s92 nn;
 
-    public r92(LocalDate localDate, int i) {
-        this.a = localDate;
-        this.b = i;
+    /* JADX WARN: Multi-variable type inference failed */
+    public r92(s92 s92Var, int i) {
+        this.nn = s92Var;
+        this.mm = i;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // defpackage.uf2
+    public final void a() {
+        if (this.ll) {
+            return;
         }
-        if (!(obj instanceof r92)) {
-            return false;
-        }
-        r92 r92Var = (r92) obj;
-        return this.a.equals(r92Var.a) && this.b == r92Var.b;
+        this.nn.a.setVisibility(this.mm);
     }
 
-    public final int hashCode() {
-        return Integer.hashCode(this.b) + (this.a.hashCode() * 31);
+    @Override // defpackage.sb2, defpackage.uf2
+    public final void b() {
+        this.ll = true;
     }
 
-    public final String toString() {
-        return "Progress(day=" + this.a + ", streak=" + this.b + ")";
+    @Override // defpackage.sb2, defpackage.uf2
+    public final void c() {
+        this.nn.a.setVisibility(0);
     }
 }

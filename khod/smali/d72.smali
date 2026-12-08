@@ -1,532 +1,397 @@
-.class public final synthetic Ld72;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Lgk0;
+.class public final enum Ld72;
+.super Ljava/lang/Enum;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# instance fields
-.field public final synthetic c:B
+# static fields
+.field public static final enum c:Ld72;
 
-.field public final synthetic d:Lg72;
+.field public static final enum d:Ld72;
+
+.field public static final enum e:Ld72;
+
+.field public static final enum f:Ld72;
+
+.field public static final enum g:Ld72;
+
+.field public static final enum h:Ld72;
+
+.field public static final enum ii:Ld72;
+
+.field public static final enum jj:Ld72;
+
+.field public static final enum kk:Ld72;
+
+.field public static final enum ll:Ld72;
+
+.field public static final enum mm:Ld72;
+
+.field public static final enum nn:Ld72;
+
+.field public static final enum oo:Ld72;
+
+.field public static final synthetic pp:[Ld72;
+
+.field public static final synthetic qq:Lid0;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lg72;B)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 16
 
     .line 1
-    iput-byte p2, p0, Ld72;->c:B
+    new-instance v0, Ld72;
 
     .line 2
     .line 3
-    iput-object p1, p0, Ld72;->d:Lg72;
+    const-string v1, "PIECE"
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v2, 0x0
 
     .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a()Ljava/lang/Object;
-    .locals 15
-
-    .line 1
-    iget-byte v0, p0, Ld72;->c:B
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object p0, p0, Ld72;->d:Lg72;
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 7
     .line 8
-    sget-object v0, Lwc2;->vv:Lqq1;
-
     .line 9
+    sput-object v0, Ld72;->c:Ld72;
+
     .line 10
-    iget-object p0, p0, Lg72;->a:Landroid/content/Context;
-
     .line 11
-    .line 12
-    invoke-static {p0}, Lqq1;->kk(Landroid/content/Context;)Lyg1;
+    new-instance v1, Ld72;
 
+    .line 12
     .line 13
+    const-string v2, "SQUARE"
+
     .line 14
     .line 15
-    move-result-object p0
+    const/4 v3, 0x1
 
     .line 16
-    return-object p0
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 17
-    :pswitch_0
-    iget-object v2, p0, Ld72;->d:Lg72;
-
     .line 18
     .line 19
-    const-string p0, "https://chess.extension-bot.com"
+    sput-object v1, Ld72;->d:Ld72;
 
     .line 20
     .line 21
-    invoke-static {p0}, Le02;->m(Ljava/lang/CharSequence;)Z
+    new-instance v2, Ld72;
 
     .line 22
     .line 23
-    .line 24
-    move-result p0
+    const-string v3, "FROM"
 
+    .line 24
     .line 25
-    if-nez p0, :cond_7
+    const/4 v4, 0x2
 
     .line 26
-    .line 27
-    iget-object p0, v2, Lg72;->h:Lu91;
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 27
     .line 28
     .line 29
-    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+    sput-object v2, Ld72;->e:Ld72;
 
     .line 30
     .line 31
-    .line 32
-    move-result-wide v0
+    new-instance v3, Ld72;
 
+    .line 32
     .line 33
-    monitor-enter p0
+    const-string v4, "TO"
 
     .line 34
-    :try_start_0
-    iget-wide v3, p0, Lu91;->b:J
-
     .line 35
+    const/4 v5, 0x3
+
     .line 36
-    sub-long v5, v3, v0
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 37
     .line 38
-    const-wide/32 v8, 0x1b7740
-
     .line 39
+    new-instance v4, Ld72;
+
     .line 40
     .line 41
-    cmp-long v5, v5, v8
+    const-string v5, "FILE"
 
     .line 42
     .line 43
-    const-wide/16 v10, 0x0
+    const/4 v6, 0x4
 
     .line 44
-    .line 45
-    if-lez v5, :cond_0
+    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 45
     .line 46
     .line 47
-    iput-wide v10, p0, Lu91;->b:J
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_2
+    sput-object v4, Ld72;->f:Ld72;
 
     .line 48
     .line 49
-    move-wide v3, v10
+    new-instance v5, Ld72;
 
     .line 50
-    :cond_0
-    cmp-long v0, v0, v3
-
     .line 51
-    .line 52
-    const/4 v12, 0x1
+    const-string v6, "MOVE_SAN"
 
+    .line 52
     .line 53
-    const/4 v13, 0x0
+    const/4 v7, 0x5
 
     .line 54
-    if-ltz v0, :cond_1
+    invoke-direct {v5, v6, v7}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 55
     .line 56
-    move v0, v12
-
     .line 57
-    goto :goto_0
+    sput-object v5, Ld72;->g:Ld72;
 
     .line 58
-    :cond_1
-    move v0, v13
-
     .line 59
-    :goto_0
-    monitor-exit p0
+    new-instance v6, Ld72;
 
     .line 60
-    if-eqz v0, :cond_7
-
     .line 61
-    .line 62
-    new-instance p0, Lj72;
+    const-string v7, "N_MOVES"
 
+    .line 62
     .line 63
+    const/4 v8, 0x6
+
     .line 64
-    iget-object v14, v2, Lg72;->g:Lkv1;
+    invoke-direct {v6, v7, v8}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 65
     .line 66
-    sget-object v0, Le72;->jj:Le72;
-
     .line 67
+    sput-object v6, Ld72;->h:Ld72;
+
     .line 68
-    sget-object v0, Lf72;->jj:Lf72;
-
     .line 69
+    new-instance v7, Ld72;
+
     .line 70
-    new-instance v0, Lbv1;
-
     .line 71
-    .line 72
-    const-class v3, Lg72;
+    const-string v8, "OPENING"
 
+    .line 72
     .line 73
+    const/4 v9, 0x7
+
     .line 74
-    const-string v4, "post"
+    invoke-direct {v7, v8, v9}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 75
     .line 76
-    const-string v5, "post(Lorg/json/JSONArray;)Lcom/chess/assistant/TelemetryDelivery$Reply;"
-
     .line 77
-    .line 78
-    const/4 v6, 0x0
+    sput-object v7, Ld72;->ii:Ld72;
 
+    .line 78
     .line 79
-    const/4 v7, 0x3
+    new-instance v8, Ld72;
 
     .line 80
-    const/4 v1, 0x1
-
     .line 81
-    invoke-direct/range {v0 .. v7}, Lbv1;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;IB)V
+    const-string v9, "VARIATION"
 
     .line 82
     .line 83
-    .line 84
-    invoke-direct {p0, v14, v0}, Lj72;-><init>(Lkv1;Lbv1;)V
+    const/16 v10, 0x8
 
+    .line 84
     .line 85
+    invoke-direct {v8, v9, v10}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 86
     .line 87
-    :cond_2
-    iget-object v0, v2, Lg72;->c:Lv1;
-
     .line 88
-    .line 89
-    invoke-virtual {v0}, Lv1;->c()Ljava/util/List;
+    sput-object v8, Ld72;->jj:Ld72;
 
+    .line 89
     .line 90
+    new-instance v9, Ld72;
+
     .line 91
     .line 92
-    move-result-object v0
+    const-string v10, "NEXT_MOVES"
 
     .line 93
-    const/16 v1, 0x32
-
     .line 94
-    .line 95
-    invoke-static {v0, v1}, Lty;->E(Ljava/lang/Iterable;I)Ljava/util/List;
+    const/16 v11, 0x9
 
+    .line 95
     .line 96
+    invoke-direct {v9, v10, v11}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 97
     .line 98
-    move-result-object v0
-
     .line 99
-    invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
+    sput-object v9, Ld72;->kk:Ld72;
 
     .line 100
     .line 101
-    .line 102
-    move-result v3
+    new-instance v10, Ld72;
 
+    .line 102
     .line 103
-    if-nez v3, :cond_7
+    const-string v11, "SIDE"
 
     .line 104
     .line 105
-    invoke-virtual {p0, v0, v12}, Lj72;->a(Ljava/util/List;Z)Ljava/lang/Boolean;
+    const/16 v12, 0xa
 
     .line 106
     .line 107
+    invoke-direct {v10, v11, v12}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 108
-    move-result-object v3
-
     .line 109
-    if-eqz v3, :cond_3
-
     .line 110
-    .line 111
-    invoke-virtual {v3}, Ljava/lang/Boolean;->booleanValue()Z
+    sput-object v10, Ld72;->ll:Ld72;
 
+    .line 111
     .line 112
+    new-instance v11, Ld72;
+
     .line 113
     .line 114
-    move-result v3
+    const-string v12, "STYLE"
 
     .line 115
-    goto :goto_1
-
     .line 116
-    :cond_3
-    move v3, v13
+    const/16 v13, 0xb
 
     .line 117
-    :goto_1
-    if-nez v3, :cond_6
-
     .line 118
-    .line 119
-    iget-boolean p0, p0, Lj72;->d:Z
+    invoke-direct {v11, v12, v13}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 119
     .line 120
     .line 121
-    if-eqz p0, :cond_7
+    sput-object v11, Ld72;->mm:Ld72;
 
     .line 122
     .line 123
-    iget-object p0, v2, Lg72;->h:Lu91;
+    new-instance v12, Ld72;
 
     .line 124
     .line 125
-    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+    const-string v13, "BEST_SAN"
 
     .line 126
     .line 127
-    .line 128
-    move-result-wide v0
+    const/16 v14, 0xc
 
+    .line 128
     .line 129
-    monitor-enter p0
+    invoke-direct {v12, v13, v14}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 130
-    :try_start_1
-    iget v2, p0, Lu91;->a:I
-
     .line 131
     .line 132
-    add-int/2addr v2, v12
+    sput-object v12, Ld72;->nn:Ld72;
 
     .line 133
-    const/16 v3, 0x10
-
     .line 134
+    new-instance v13, Ld72;
+
     .line 135
-    if-le v2, v3, :cond_4
-
     .line 136
-    .line 137
-    move v2, v3
+    const-string v14, "TOTAL"
 
+    .line 137
     .line 138
-    :cond_4
-    iput v2, p0, Lu91;->a:I
+    const/16 v15, 0xd
 
     .line 139
     .line 140
-    sub-int/2addr v2, v12
+    invoke-direct {v13, v14, v15}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 141
-    const/16 v3, 0xa
-
     .line 142
     .line 143
-    invoke-static {v2, v13, v3}, Lv41;->jj(III)I
+    sput-object v13, Ld72;->oo:Ld72;
 
     .line 144
     .line 145
+    filled-new-array/range {v0 .. v13}, [Ld72;
+
     .line 146
-    move-result v2
-
     .line 147
-    const-wide/32 v3, 0xea60
-
     .line 148
-    .line 149
-    .line 150
-    shl-long/2addr v3, v2
+    move-result-object v0
 
+    .line 149
+    sput-object v0, Ld72;->pp:[Ld72;
+
+    .line 150
     .line 151
-    cmp-long v2, v3, v8
+    new-instance v1, Lid0;
 
     .line 152
     .line 153
-    if-gtz v2, :cond_5
+    invoke-direct {v1, v0}, Lid0;-><init>([Ljava/lang/Enum;)V
 
     .line 154
     .line 155
-    move-wide v8, v3
-
     .line 156
-    :cond_5
-    add-long/2addr v0, v8
+    sput-object v1, Ld72;->qq:Lid0;
 
     .line 157
-    iput-wide v0, p0, Lu91;->b:J
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
     .line 158
-    .line 159
-    monitor-exit p0
+    return-void
+.end method
 
-    .line 160
-    goto :goto_3
+.method public static valueOf(Ljava/lang/String;)Ld72;
+    .locals 1
 
-    .line 161
-    :goto_2
-    :try_start_2
-    monitor-exit p0
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+    .line 1
+    const-class v0, Ld72;
 
-    .line 162
-    throw v0
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
-    .line 163
-    :catchall_0
-    move-exception v0
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
 
-    .line 164
-    goto :goto_2
+    .line 7
+    check-cast p0, Ld72;
 
-    .line 165
-    :cond_6
-    iget-object v3, v2, Lg72;->h:Lu91;
-
-    .line 166
-    .line 167
-    monitor-enter v3
-
-    .line 168
-    :try_start_3
-    iput v13, v3, Lu91;->a:I
-
-    .line 169
-    .line 170
-    iput-wide v10, v3, Lu91;->b:J
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_1
-
-    .line 171
-    .line 172
-    monitor-exit v3
-
-    .line 173
-    iget-object v3, v2, Lg72;->c:Lv1;
-
-    .line 174
-    .line 175
-    invoke-interface {v0}, Ljava/util/List;->size()I
-
-    .line 176
-    .line 177
-    .line 178
-    move-result v4
-
-    .line 179
-    invoke-virtual {v3}, Lv1;->c()Ljava/util/List;
-
-    .line 180
-    .line 181
-    .line 182
-    move-result-object v5
-
-    .line 183
-    invoke-static {v5, v4}, Lty;->we(Ljava/lang/Iterable;I)Ljava/util/List;
-
-    .line 184
-    .line 185
-    .line 186
-    move-result-object v4
-
-    .line 187
-    invoke-virtual {v3, v4}, Lv1;->oo(Ljava/util/List;)V
-
-    .line 188
-    .line 189
-    .line 190
-    invoke-interface {v0}, Ljava/util/List;->size()I
-
-    .line 191
-    .line 192
-    .line 193
-    move-result v0
-
-    .line 194
-    if-ge v0, v1, :cond_2
-
-    .line 195
-    .line 196
-    :cond_7
-    :goto_3
-    sget-object p0, Lzb2;->a:Lzb2;
-
-    .line 197
-    .line 198
+    .line 8
+    .line 9
     return-object p0
+.end method
 
-    .line 199
-    :goto_4
-    :try_start_4
-    monitor-exit v3
-    :try_end_4
-    .catchall {:try_start_4 .. :try_end_4} :catchall_1
+.method public static values()[Ld72;
+    .locals 1
 
-    .line 200
-    throw p0
+    .line 1
+    sget-object v0, Ld72;->pp:[Ld72;
 
-    .line 201
-    :catchall_1
-    move-exception v0
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
 
-    .line 202
-    move-object p0, v0
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
 
-    .line 203
-    goto :goto_4
+    .line 7
+    check-cast v0, [Ld72;
 
-    .line 204
-    :goto_5
-    :try_start_5
-    monitor-exit p0
-    :try_end_5
-    .catchall {:try_start_5 .. :try_end_5} :catchall_2
-
-    .line 205
-    throw v0
-
-    .line 206
-    :catchall_2
-    move-exception v0
-
-    .line 207
-    goto :goto_5
-
-    .line 208
-    nop
-
-    .line 209
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 8
+    .line 9
+    return-object v0
 .end method

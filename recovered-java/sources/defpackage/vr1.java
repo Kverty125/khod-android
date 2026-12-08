@@ -1,49 +1,39 @@
 package defpackage;
 
-import org.json.JSONObject;
+import java.io.Serializable;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class vr1 {
-    public final String a;
-    public final String b;
-    public final int c;
-    public final int d;
+public final class vr1 implements Serializable {
+    public final Object c;
 
-    public vr1(int i, int i2, String str, String str2) {
-        this.a = str;
-        this.b = str2;
-        this.c = i;
-        this.d = i2;
-    }
-
-    public final String a() {
-        String string = new JSONObject().put("format", 1).put("token", this.a).put("signature", this.b).put("depth", this.c).put("plies", this.d).toString();
-        string.getClass();
-        return string;
+    public static final Throwable a(Object obj) {
+        if (obj instanceof ur1) {
+            return ((ur1) obj).c;
+        }
+        return null;
     }
 
     public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+        if (obj instanceof vr1) {
+            return zq0.a(this.c, ((vr1) obj).c);
         }
-        if (!(obj instanceof vr1)) {
-            return false;
-        }
-        vr1 vr1Var = (vr1) obj;
-        return this.a.equals(vr1Var.a) && this.b.equals(vr1Var.b) && this.c == vr1Var.c && this.d == vr1Var.d;
+        return false;
     }
 
     public final int hashCode() {
-        return Integer.hashCode(this.d) + uj0.d(this.c, uj0.f(this.a.hashCode() * 31, 31, this.b), 31);
+        Object obj = this.c;
+        if (obj == null) {
+            return 0;
+        }
+        return obj.hashCode();
     }
 
     public final String toString() {
-        StringBuilder sbSs = uj0.ss("ReviewGrant(token=", this.a, ", signature=", this.b, ", depth=");
-        sbSs.append(this.c);
-        sbSs.append(", plies=");
-        sbSs.append(this.d);
-        sbSs.append(")");
-        return sbSs.toString();
+        Object obj = this.c;
+        if (obj instanceof ur1) {
+            return ((ur1) obj).toString();
+        }
+        return "Success(" + obj + ')';
     }
 }

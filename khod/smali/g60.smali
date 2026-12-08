@@ -1,18 +1,20 @@
 .class public final Lg60;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Ljava/util/Map;
+.implements Les0;
 
 
 # instance fields
-.field public final a:I
+.field public final c:Ljava/util/LinkedHashMap;
 
-.field public final b:Z
-
-.field public final c:Ljava/lang/String;
+.field public final d:Z
 
 
 # direct methods
-.method public constructor <init>(ILjava/lang/String;Z)V
+.method public constructor <init>(Ljava/util/LinkedHashMap;Z)V
     .locals 0
 
     .line 1
@@ -21,222 +23,541 @@
     .line 2
     .line 3
     .line 4
-    iput p1, p0, Lg60;->a:I
+    iput-object p1, p0, Lg60;->c:Ljava/util/LinkedHashMap;
 
     .line 5
     .line 6
-    iput-boolean p3, p0, Lg60;->b:Z
+    iput-boolean p2, p0, Lg60;->d:Z
 
     .line 7
     .line 8
-    iput-object p2, p0, Lg60;->c:Ljava/lang/String;
-
-    .line 9
-    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 2
+.method public final clear()V
+    .locals 1
 
     .line 1
-    if-eq p0, p1, :cond_1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
 
     .line 2
     .line 3
-    instance-of v0, p1, Lg60;
+    const-string v0, "Operation is not supported for read-only collection"
 
     .line 4
     .line 5
-    if-eqz v0, :cond_0
+    invoke-direct {p0, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
 
     .line 6
     .line 7
-    check-cast p1, Lg60;
+    .line 8
+    throw p0
+.end method
+
+.method public final bridge synthetic compute(Ljava/lang/Object;Ljava/util/function/BiFunction;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string p1, "Operation is not supported for read-only collection"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
+.end method
+
+.method public final bridge synthetic computeIfAbsent(Ljava/lang/Object;Ljava/util/function/Function;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string p1, "Operation is not supported for read-only collection"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
+.end method
+
+.method public final bridge synthetic computeIfPresent(Ljava/lang/Object;Ljava/util/function/BiFunction;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string p1, "Operation is not supported for read-only collection"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
+.end method
+
+.method public final containsKey(Ljava/lang/Object;)Z
+    .locals 1
+
+    .line 1
+    instance-of v0, p1, Ljava/lang/Integer;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 p0, 0x0
+
+    .line 6
+    return p0
+
+    .line 7
+    :cond_0
+    check-cast p1, Ljava/lang/Number;
 
     .line 8
     .line 9
-    iget v0, p0, Lg60;->a:I
+    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
 
     .line 10
     .line 11
-    iget v1, p1, Lg60;->a:I
-
     .line 12
+    move-result p1
+
     .line 13
-    if-ne v0, v1, :cond_0
+    iget-object p0, p0, Lg60;->c:Ljava/util/LinkedHashMap;
 
     .line 14
     .line 15
-    iget-boolean v0, p0, Lg60;->b:Z
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 16
     .line 17
-    iget-boolean v1, p1, Lg60;->b:Z
-
     .line 18
+    move-result-object p1
+
     .line 19
-    if-ne v0, v1, :cond_0
+    invoke-interface {p0, p1}, Ljava/util/Map;->containsKey(Ljava/lang/Object;)Z
 
     .line 20
     .line 21
-    iget-object p0, p0, Lg60;->c:Ljava/lang/String;
-
     .line 22
-    .line 23
-    iget-object p1, p1, Lg60;->c:Ljava/lang/String;
-
-    .line 24
-    .line 25
-    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    .line 26
-    .line 27
-    .line 28
     move-result p0
 
-    .line 29
-    if-nez p0, :cond_1
-
-    .line 30
-    .line 31
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 32
-    return p0
-
-    .line 33
-    :cond_1
-    const/4 p0, 0x1
-
-    .line 34
+    .line 23
     return p0
 .end method
 
-.method public final hashCode()I
-    .locals 3
+.method public final containsValue(Ljava/lang/Object;)Z
+    .locals 1
 
     .line 1
-    iget v0, p0, Lg60;->a:I
+    instance-of v0, p1, Ljava/lang/Integer;
 
     .line 2
     .line 3
-    invoke-static {v0}, Ljava/lang/Integer;->hashCode(I)I
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 p0, 0x0
+
+    .line 6
+    return p0
+
+    .line 7
+    :cond_0
+    check-cast p1, Ljava/lang/Number;
+
+    .line 8
+    .line 9
+    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p1
+
+    .line 13
+    iget-object p0, p0, Lg60;->c:Ljava/util/LinkedHashMap;
+
+    .line 14
+    .line 15
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object p1
+
+    .line 19
+    invoke-virtual {p0, p1}, Ljava/util/LinkedHashMap;->containsValue(Ljava/lang/Object;)Z
+
+    .line 20
+    .line 21
+    .line 22
+    move-result p0
+
+    .line 23
+    return p0
+.end method
+
+.method public final entrySet()Ljava/util/Set;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lg60;->c:Ljava/util/LinkedHashMap;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/util/LinkedHashMap;->entrySet()Ljava/util/Set;
 
     .line 4
     .line 5
     .line 6
-    move-result v0
+    move-result-object p0
 
     .line 7
-    const/16 v1, 0x1f
+    return-object p0
+.end method
+
+.method public final get(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    instance-of v0, p1, Ljava/lang/Integer;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 p0, 0x0
+
+    .line 6
+    return-object p0
+
+    .line 7
+    :cond_0
+    check-cast p1, Ljava/lang/Number;
 
     .line 8
     .line 9
-    mul-int/2addr v0, v1
+    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
 
     .line 10
-    iget-boolean v2, p0, Lg60;->b:Z
-
     .line 11
     .line 12
-    invoke-static {v0, v1, v2}, Lfy1;->e(IIZ)I
+    move-result p1
 
     .line 13
+    iget-object p0, p0, Lg60;->c:Ljava/util/LinkedHashMap;
+
     .line 14
     .line 15
-    move-result v0
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 16
-    iget-object p0, p0, Lg60;->c:Ljava/lang/String;
-
     .line 17
     .line 18
-    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
+    move-result-object p1
 
     .line 19
+    invoke-virtual {p0, p1}, Ljava/util/LinkedHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 20
     .line 21
-    move-result p0
-
     .line 22
-    add-int/2addr p0, v0
+    move-result-object p0
 
     .line 23
+    check-cast p0, Ljava/lang/Integer;
+
+    .line 24
+    .line 25
+    return-object p0
+.end method
+
+.method public final isEmpty()Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lg60;->c:Ljava/util/LinkedHashMap;
+
+    .line 2
+    .line 3
+    invoke-interface {p0}, Ljava/util/Map;->isEmpty()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final keySet()Ljava/util/Set;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lg60;->c:Ljava/util/LinkedHashMap;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/util/LinkedHashMap;->keySet()Ljava/util/Set;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
+.end method
+
+.method public final bridge synthetic merge(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/function/BiFunction;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string p1, "Operation is not supported for read-only collection"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
+.end method
+
+.method public final bridge synthetic put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string p1, "Operation is not supported for read-only collection"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
+.end method
+
+.method public final putAll(Ljava/util/Map;)V
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string p1, "Operation is not supported for read-only collection"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
+.end method
+
+.method public final bridge synthetic putIfAbsent(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string p1, "Operation is not supported for read-only collection"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
+.end method
+
+.method public final remove(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string p1, "Operation is not supported for read-only collection"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
+.end method
+
+.method public final remove(Ljava/lang/Object;Ljava/lang/Object;)Z
+    .locals 0
+
+    .line 9
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    const-string p1, "Operation is not supported for read-only collection"
+
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+.method public final bridge synthetic replace(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string p1, "Operation is not supported for read-only collection"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
+.end method
+
+.method public final bridge synthetic replace(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Z
+    .locals 0
+
+    .line 9
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    const-string p1, "Operation is not supported for read-only collection"
+
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+.method public final replaceAll(Ljava/util/function/BiFunction;)V
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string p1, "Operation is not supported for read-only collection"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
+.end method
+
+.method public final size()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lg60;->c:Ljava/util/LinkedHashMap;
+
+    .line 2
+    .line 3
+    invoke-interface {p0}, Ljava/util/Map;->size()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
     return p0
 .end method
 
 .method public final toString()Ljava/lang/String;
-    .locals 2
+    .locals 0
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    iget-object p0, p0, Lg60;->c:Ljava/util/LinkedHashMap;
 
     .line 2
     .line 3
-    const-string v1, "Pressure(availMb="
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
     .line 6
-    .line 7
-    .line 8
-    iget v1, p0, Lg60;->a:I
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    const-string v1, ", lowMemory="
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    iget-boolean v1, p0, Lg60;->b:Z
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    .line 21
-    .line 22
-    .line 23
-    const-string v1, ", importance="
-
-    .line 24
-    .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 26
-    .line 27
-    .line 28
-    const-string v1, ")"
-
-    .line 29
-    .line 30
-    iget-object p0, p0, Lg60;->c:Ljava/lang/String;
-
-    .line 31
-    .line 32
-    invoke-static {v0, p0, v1}, Lfy1;->pp(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    .line 33
-    .line 34
-    .line 35
     move-result-object p0
 
-    .line 36
+    .line 7
+    return-object p0
+.end method
+
+.method public final values()Ljava/util/Collection;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lg60;->c:Ljava/util/LinkedHashMap;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/util/LinkedHashMap;->values()Ljava/util/Collection;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
     return-object p0
 .end method

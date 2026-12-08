@@ -17,16 +17,16 @@ import android.widget.LinearLayout;
 import android.widget.RadioButton;
 import android.widget.TextView;
 import com.aero.khod.R;
-import defpackage.do1;
-import defpackage.k31;
-import defpackage.ph2;
-import defpackage.t21;
-import defpackage.w21;
+import defpackage.b31;
+import defpackage.ji2;
+import defpackage.jo1;
+import defpackage.p31;
+import defpackage.y21;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public class ListMenuItemView extends LinearLayout implements k31, AbsListView.SelectionBoundsAdjuster {
-    public w21 c;
+public class ListMenuItemView extends LinearLayout implements p31, AbsListView.SelectionBoundsAdjuster {
+    public b31 c;
     public ImageView d;
     public RadioButton e;
     public TextView f;
@@ -46,16 +46,16 @@ public class ListMenuItemView extends LinearLayout implements k31, AbsListView.S
 
     public ListMenuItemView(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
-        ph2 ph2VarE2 = ph2.e2(R.attr.listMenuViewStyle, 0, getContext(), attributeSet, do1.rr);
-        this.ll = ph2VarE2.a2(5);
-        TypedArray typedArray = (TypedArray) ph2VarE2.e;
+        ji2 ji2VarE2 = ji2.e2(R.attr.listMenuViewStyle, 0, getContext(), attributeSet, jo1.rr);
+        this.ll = ji2VarE2.a2(5);
+        TypedArray typedArray = (TypedArray) ji2VarE2.e;
         this.mm = typedArray.getResourceId(1, -1);
         this.oo = typedArray.getBoolean(7, false);
         this.nn = context;
-        this.pp = ph2VarE2.a2(8);
+        this.pp = ji2VarE2.a2(8);
         TypedArray typedArrayObtainStyledAttributes = context.getTheme().obtainStyledAttributes(null, new int[]{android.R.attr.divider}, R.attr.dropDownListViewStyle, 0);
         this.qq = typedArrayObtainStyledAttributes.hasValue(0);
-        ph2VarE2.f3();
+        ji2VarE2.f3();
         typedArrayObtainStyledAttributes.recycle();
     }
 
@@ -78,19 +78,19 @@ public class ListMenuItemView extends LinearLayout implements k31, AbsListView.S
 
     /* JADX WARN: Code duplicated, block: B:14:0x0035  */
     /* JADX WARN: Code duplicated, block: B:24:0x0052  */
-    @Override // defpackage.k31
-    public final void a(w21 w21Var) {
+    @Override // defpackage.p31
+    public final void a(b31 b31Var) {
         boolean z;
         int i;
         String string;
-        this.c = w21Var;
-        boolean zIsVisible = w21Var.isVisible();
-        t21 t21Var = w21Var.nn;
+        this.c = b31Var;
+        boolean zIsVisible = b31Var.isVisible();
+        y21 y21Var = b31Var.nn;
         setVisibility(zIsVisible ? 0 : 8);
-        setTitle(w21Var.e);
-        setCheckable(w21Var.isCheckable());
-        if (t21Var.oo()) {
-            if ((t21Var.nn() ? w21Var.jj : w21Var.h) != 0) {
+        setTitle(b31Var.e);
+        setCheckable(b31Var.isCheckable());
+        if (y21Var.oo()) {
+            if ((y21Var.nn() ? b31Var.jj : b31Var.h) != 0) {
                 z = true;
             } else {
                 z = false;
@@ -98,20 +98,20 @@ public class ListMenuItemView extends LinearLayout implements k31, AbsListView.S
         } else {
             z = false;
         }
-        t21Var.nn();
+        y21Var.nn();
         if (z) {
-            w21 w21Var2 = this.c;
-            t21 t21Var2 = w21Var2.nn;
-            if (t21Var2.oo()) {
-                i = (t21Var2.nn() ? w21Var2.jj : w21Var2.h) == 0 ? 8 : 0;
+            b31 b31Var2 = this.c;
+            y21 y21Var2 = b31Var2.nn;
+            if (y21Var2.oo()) {
+                i = (y21Var2.nn() ? b31Var2.jj : b31Var2.h) == 0 ? 8 : 0;
             }
         }
         if (i == 0) {
             TextView textView = this.h;
-            w21 w21Var3 = this.c;
-            t21 t21Var3 = w21Var3.nn;
-            Context context = t21Var3.a;
-            char c = t21Var3.nn() ? w21Var3.jj : w21Var3.h;
+            b31 b31Var3 = this.c;
+            y21 y21Var3 = b31Var3.nn;
+            Context context = y21Var3.a;
+            char c = y21Var3.nn() ? b31Var3.jj : b31Var3.h;
             if (c == 0) {
                 string = "";
             } else {
@@ -120,13 +120,13 @@ public class ListMenuItemView extends LinearLayout implements k31, AbsListView.S
                 if (ViewConfiguration.get(context).hasPermanentMenuKey()) {
                     sb.append(resources.getString(R.string.abc_prepend_shortcut_label));
                 }
-                int i2 = t21Var3.nn() ? w21Var3.kk : w21Var3.ii;
-                w21.c(sb, i2, 65536, resources.getString(R.string.abc_menu_meta_shortcut_label));
-                w21.c(sb, i2, 4096, resources.getString(R.string.abc_menu_ctrl_shortcut_label));
-                w21.c(sb, i2, 2, resources.getString(R.string.abc_menu_alt_shortcut_label));
-                w21.c(sb, i2, 1, resources.getString(R.string.abc_menu_shift_shortcut_label));
-                w21.c(sb, i2, 4, resources.getString(R.string.abc_menu_sym_shortcut_label));
-                w21.c(sb, i2, 8, resources.getString(R.string.abc_menu_function_shortcut_label));
+                int i2 = y21Var3.nn() ? b31Var3.kk : b31Var3.ii;
+                b31.c(sb, i2, 65536, resources.getString(R.string.abc_menu_meta_shortcut_label));
+                b31.c(sb, i2, 4096, resources.getString(R.string.abc_menu_ctrl_shortcut_label));
+                b31.c(sb, i2, 2, resources.getString(R.string.abc_menu_alt_shortcut_label));
+                b31.c(sb, i2, 1, resources.getString(R.string.abc_menu_shift_shortcut_label));
+                b31.c(sb, i2, 4, resources.getString(R.string.abc_menu_sym_shortcut_label));
+                b31.c(sb, i2, 8, resources.getString(R.string.abc_menu_function_shortcut_label));
                 if (c == '\b') {
                     sb.append(resources.getString(R.string.abc_menu_delete_shortcut_label));
                 } else if (c == '\n') {
@@ -143,10 +143,10 @@ public class ListMenuItemView extends LinearLayout implements k31, AbsListView.S
         if (this.h.getVisibility() != i) {
             this.h.setVisibility(i);
         }
-        setIcon(w21Var.getIcon());
-        setEnabled(w21Var.isEnabled());
-        setSubMenuArrowVisible(w21Var.hasSubMenu());
-        setContentDescription(w21Var.qq);
+        setIcon(b31Var.getIcon());
+        setEnabled(b31Var.isEnabled());
+        setSubMenuArrowVisible(b31Var.hasSubMenu());
+        setContentDescription(b31Var.qq);
     }
 
     @Override // android.widget.AbsListView.SelectionBoundsAdjuster
@@ -159,8 +159,8 @@ public class ListMenuItemView extends LinearLayout implements k31, AbsListView.S
         rect.top = this.jj.getHeight() + layoutParams.topMargin + layoutParams.bottomMargin + rect.top;
     }
 
-    @Override // defpackage.k31
-    public w21 getItemData() {
+    @Override // defpackage.p31
+    public b31 getItemData() {
         return this.c;
     }
 
@@ -297,7 +297,7 @@ public class ListMenuItemView extends LinearLayout implements k31, AbsListView.S
     }
 
     public void setIcon(Drawable drawable) {
-        t21 t21Var = this.c.nn;
+        y21 y21Var = this.c.nn;
         boolean z = this.ss;
         if (z || this.oo) {
             ImageView imageView = this.d;

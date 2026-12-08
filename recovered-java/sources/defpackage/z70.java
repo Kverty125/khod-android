@@ -1,19 +1,15 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class z70 {
-    public final boolean a;
-    public final boolean b;
-    public final int c;
+    public final j80 a;
+    public final int b;
 
-    public z70(int i, int i2, boolean z, boolean z2) {
-        z = (i2 & 8) != 0 ? false : z;
-        z2 = (i2 & 16) != 0 ? true : z2;
-        i = (i2 & 32) != 0 ? 0 : i;
-        this.a = z;
-        this.b = z2;
-        this.c = i;
+    public z70(j80 j80Var, int i) {
+        j80Var.getClass();
+        this.a = j80Var;
+        this.b = i;
     }
 
     public final boolean equals(Object obj) {
@@ -24,19 +20,14 @@ public final class z70 {
             return false;
         }
         z70 z70Var = (z70) obj;
-        return this.a == z70Var.a && this.b == z70Var.b && this.c == z70Var.c;
+        return zq0.a(this.a, z70Var.a) && this.b == z70Var.b;
     }
 
     public final int hashCode() {
-        return ((Integer.hashCode(this.c) + fy1.e(fy1.e(38161 * 31, 31, this.a), 31, this.b)) * 31) + 1231;
+        return Integer.hashCode(this.b) + (this.a.hashCode() * 31);
     }
 
     public final String toString() {
-        StringBuilder sb = new StringBuilder("Tuning(kingValue=0, closeIn=true, reductions=null, simpleEval=");
-        sb.append(this.a);
-        sb.append(", captureExtension=");
-        sb.append(this.b);
-        sb.append(", aggression=");
-        return uj0.pp(sb, this.c, ", kingEndings=true)");
+        return "Scored(move=" + this.a + ", score=" + this.b + ")";
     }
 }

@@ -1,38 +1,37 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
-/* JADX INFO: loaded from: classes.dex */
-public final class hl1 extends km2 {
-    public final fl1 g;
-    public final long h;
+import java.util.Locale;
 
-    public hl1(fl1 fl1Var, long j) {
-        fl1Var.getClass();
-        this.g = fl1Var;
-        this.h = j;
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
+/* JADX INFO: loaded from: classes.dex */
+public final class hl1 {
+    public final dz1 a;
+    public final dz1 b;
+
+    public hl1(dz1 dz1Var, dz1 dz1Var2) {
+        this.a = dz1Var;
+        this.b = dz1Var2;
+    }
+
+    public final String a() {
+        String string = this.a.toString();
+        Locale locale = Locale.ROOT;
+        String lowerCase = string.toLowerCase(locale);
+        lowerCase.getClass();
+        String lowerCase2 = this.b.toString().toLowerCase(locale);
+        lowerCase2.getClass();
+        return lowerCase.concat(lowerCase2);
     }
 
     public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
         if (!(obj instanceof hl1)) {
             return false;
         }
         hl1 hl1Var = (hl1) obj;
-        return this.g == hl1Var.g && this.h == hl1Var.h;
+        return hl1Var.a == this.a && hl1Var.b == this.b;
     }
 
     public final int hashCode() {
-        return Long.hashCode(this.h) + (this.g.hashCode() * 31);
-    }
-
-    @Override // defpackage.km2
-    public final long mm() {
-        return this.h;
-    }
-
-    public final String toString() {
-        return "Rejected(reason=" + this.g + ", nodes=" + this.h + ")";
+        return this.b.hashCode() + (this.a.hashCode() * 31);
     }
 }

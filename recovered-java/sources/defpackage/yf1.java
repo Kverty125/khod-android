@@ -1,0 +1,155 @@
+package defpackage;
+
+import java.util.List;
+import java.util.Set;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
+/* JADX INFO: loaded from: classes.dex */
+public final class yf1 {
+    public static final List nn = vy.h3(0, -16718337, -65281, -1, -4698625, -25909);
+    public static final List oo = vy.h3("classic", "outlined", "dashed");
+    public static final List pp = vy.h3(70, 100, 140);
+    public static final float[] qq = {1.0f, 0.8f, 0.62f};
+    public static final List rr = vy.h3(new xf1(-14671312, -1, null), new xf1(-168101124, -15395041, 1711276032), new xf1(-16777216, -1, -1));
+    public static final Set ss = zv1.e1("uiArrowColor", "uiArrowWidth", "uiArrowOpacity", "uiArrowShape", "uiRankNumbers", "uiRankFade", "uiRankThin", "uiPanelScale", "uiPanelFont", "uiPanelTheme", "uiPanelBottom", "uiShowLabel", "uiShowThinking");
+    public final int a;
+    public final int b;
+    public final int c;
+    public final int d;
+    public final boolean e;
+    public final boolean f;
+    public final boolean g;
+    public final int h;
+    public final int ii;
+    public final int jj;
+    public final boolean kk;
+    public final boolean ll;
+    public final boolean mm;
+
+    public yf1(int i, int i2, int i3, int i4, boolean z, boolean z2, boolean z3, int i5, int i6, int i7, boolean z4, boolean z5, boolean z6) {
+        this.a = i;
+        this.b = i2;
+        this.c = i3;
+        this.d = i4;
+        this.e = z;
+        this.f = z2;
+        this.g = z3;
+        this.h = i5;
+        this.ii = i6;
+        this.jj = i7;
+        this.kk = z4;
+        this.ll = z5;
+        this.mm = z6;
+    }
+
+    public static yf1 b(yf1 yf1Var, int i, int i2, int i3, int i4, boolean z, boolean z2, boolean z3, int i5, int i6, int i7, boolean z4, boolean z5, boolean z6, int i8) {
+        if ((i8 & 1) != 0) {
+            i = yf1Var.a;
+        }
+        int i9 = i;
+        int i10 = (i8 & 2) != 0 ? yf1Var.b : i2;
+        int i11 = (i8 & 4) != 0 ? yf1Var.c : i3;
+        int i12 = (i8 & 8) != 0 ? yf1Var.d : i4;
+        boolean z7 = (i8 & 16) != 0 ? yf1Var.e : z;
+        boolean z8 = (i8 & 32) != 0 ? yf1Var.f : z2;
+        boolean z9 = (i8 & 64) != 0 ? yf1Var.g : z3;
+        int i13 = (i8 & 128) != 0 ? yf1Var.h : i5;
+        int i14 = (i8 & 256) != 0 ? yf1Var.ii : i6;
+        int i15 = (i8 & 512) != 0 ? yf1Var.jj : i7;
+        boolean z10 = (i8 & 1024) != 0 ? yf1Var.kk : z4;
+        boolean z11 = (i8 & 2048) != 0 ? yf1Var.ll : z5;
+        boolean z12 = (i8 & 4096) != 0 ? yf1Var.mm : z6;
+        yf1Var.getClass();
+        return new yf1(i9, i10, i11, i12, z7, z8, z9, i13, i14, i15, z10, z11, z12);
+    }
+
+    public final int a(int i) {
+        return a51.jj(yr.c0(((double) (i * this.c)) / 100.0d), 0, 255);
+    }
+
+    public final yf1 c(boolean z) {
+        return (z || (this.a == 0 && this.d == 0)) ? this : b(this, 0, 0, 0, 0, false, false, false, 0, 0, 0, false, false, false, 8182);
+    }
+
+    public final xf1 d() {
+        Integer numValueOf = Integer.valueOf(this.jj);
+        int iIntValue = numValueOf.intValue();
+        List list = rr;
+        if (iIntValue < 0 || iIntValue >= list.size()) {
+            numValueOf = null;
+        }
+        return (xf1) list.get(numValueOf != null ? numValueOf.intValue() : 0);
+    }
+
+    public final float e() {
+        return this.h / 100.0f;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof yf1)) {
+            return false;
+        }
+        yf1 yf1Var = (yf1) obj;
+        return this.a == yf1Var.a && this.b == yf1Var.b && this.c == yf1Var.c && this.d == yf1Var.d && this.e == yf1Var.e && this.f == yf1Var.f && this.g == yf1Var.g && this.h == yf1Var.h && this.ii == yf1Var.ii && this.jj == yf1Var.jj && this.kk == yf1Var.kk && this.ll == yf1Var.ll && this.mm == yf1Var.mm;
+    }
+
+    public final yf1 f() {
+        int i = this.a;
+        Integer numValueOf = Integer.valueOf(i);
+        Integer num = null;
+        if (i < 0 || i >= nn.size()) {
+            numValueOf = null;
+        }
+        int iIntValue = numValueOf != null ? numValueOf.intValue() : 0;
+        int iD2 = sb2.d2(this.b, 60, 180, 10);
+        int iD3 = sb2.d2(this.c, 40, 100, 5);
+        int i2 = this.d;
+        Integer numValueOf2 = Integer.valueOf(i2);
+        if (i2 < 0 || i2 >= oo.size()) {
+            numValueOf2 = null;
+        }
+        int iIntValue2 = numValueOf2 != null ? numValueOf2.intValue() : 0;
+        int iD4 = sb2.d2(this.h, 80, 160, 10);
+        int i3 = this.ii;
+        Integer numValueOf3 = Integer.valueOf(i3);
+        if (i3 < 0 || i3 >= 4) {
+            numValueOf3 = null;
+        }
+        int iIntValue3 = numValueOf3 != null ? numValueOf3.intValue() : 0;
+        int i4 = this.jj;
+        Integer numValueOf4 = Integer.valueOf(i4);
+        if (i4 >= 0 && i4 < rr.size()) {
+            num = numValueOf4;
+        }
+        return b(this, iIntValue, iD2, iD3, iIntValue2, false, false, false, iD4, iIntValue3, num != null ? num.intValue() : 0, false, false, false, 7280);
+    }
+
+    public final int g(int i, boolean z) {
+        int i2;
+        return (z || (i2 = this.a) == 0) ? i : ((Number) nn.get(i2)).intValue();
+    }
+
+    public final int hashCode() {
+        return Boolean.hashCode(this.mm) + ty1.e(ty1.e(vj0.d(this.jj, vj0.d(this.ii, vj0.d(this.h, ty1.e(ty1.e(ty1.e(vj0.d(this.d, vj0.d(this.c, vj0.d(this.b, Integer.hashCode(this.a) * 31, 31), 31), 31), 31, this.e), 31, this.f), 31, this.g), 31), 31), 31), 31, this.kk), 31, this.ll);
+    }
+
+    public final String toString() {
+        StringBuilder sbRr = vj0.rr("OverlayAppearance(arrowColor=", this.a, ", arrowWidth=", this.b, ", arrowOpacity=");
+        ty1.uu(sbRr, this.c, ", arrowShape=", this.d, ", rankNumbers=");
+        ty1.vv(sbRr, this.e, ", rankFade=", this.f, ", rankThin=");
+        sbRr.append(this.g);
+        sbRr.append(", panelScale=");
+        sbRr.append(this.h);
+        sbRr.append(", panelFont=");
+        ty1.uu(sbRr, this.ii, ", panelTheme=", this.jj, ", panelBottom=");
+        ty1.vv(sbRr, this.kk, ", showLabel=", this.ll, ", showThinking=");
+        return ty1.qq(sbRr, this.mm, ")");
+    }
+
+    public /* synthetic */ yf1() {
+        this(0, 100, 100, 0, true, true, false, 100, 0, 0, false, true, true);
+    }
+}

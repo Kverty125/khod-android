@@ -1,151 +1,170 @@
 .class public final Lyt2;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Ldp0;
-.implements Landroid/os/IInterface;
+.super Lxs2;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final a:Landroid/os/IBinder;
+.field public final synthetic d:Lp52;
+
+.field public final synthetic e:Lbr2;
+
+.field public final synthetic f:Lru2;
 
 
 # direct methods
-.method public constructor <init>(Landroid/os/IBinder;)V
+.method public constructor <init>(Lru2;Lp52;Lp52;Lbr2;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p3, p0, Lyt2;->d:Lp52;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lyt2;->a:Landroid/os/IBinder;
+    iput-object p4, p0, Lyt2;->e:Lbr2;
 
+    .line 4
     .line 5
+    iput-object p1, p0, Lyt2;->f:Lru2;
+
     .line 6
+    .line 7
+    invoke-direct {p0, p2}, Lxs2;-><init>(Lp52;)V
+
+    .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final asBinder()Landroid/os/IBinder;
-    .locals 0
+.method public final a()V
+    .locals 5
 
     .line 1
-    iget-object p0, p0, Lyt2;->a:Landroid/os/IBinder;
+    iget-object v0, p0, Lyt2;->f:Lru2;
 
     .line 2
     .line 3
-    return-object p0
-.end method
+    iget-object v0, v0, Lru2;->f:Ljava/lang/Object;
 
-.method public final b()Landroid/accounts/Account;
-    .locals 4
-
-    .line 1
-    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
-
-    .line 2
-    .line 3
     .line 4
-    move-result-object v0
-
     .line 5
-    const-string v1, "com.google.android.gms.common.internal.IAccountAccessor"
+    monitor-enter v0
 
     .line 6
-    .line 7
-    invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
+    :try_start_0
+    iget-object v1, p0, Lyt2;->f:Lru2;
 
+    .line 7
     .line 8
+    iget-object v2, p0, Lyt2;->d:Lp52;
+
     .line 9
     .line 10
-    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
+    iget-object v3, v1, Lru2;->e:Ljava/util/HashSet;
 
     .line 11
     .line 12
+    invoke-virtual {v3, v2}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
     .line 13
-    move-result-object v1
-
     .line 14
-    :try_start_0
-    iget-object p0, p0, Lyt2;->a:Landroid/os/IBinder;
-
     .line 15
-    .line 16
-    const/4 v2, 0x0
+    iget-object v3, v2, Lp52;->a:Lvu2;
 
+    .line 16
     .line 17
-    const/4 v3, 0x2
+    new-instance v4, Ld60;
 
     .line 18
-    invoke-interface {p0, v3, v0, v1, v2}, Landroid/os/IBinder;->transact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
-
     .line 19
+    invoke-direct {v4, v1, v2}, Ld60;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
     .line 20
     .line 21
-    invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
-    :try_end_0
-    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
     .line 22
+    invoke-virtual {v3, v4}, Lvu2;->a(Lvd1;)V
+
     .line 23
     .line 24
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
     .line 25
+    iget-object v1, p0, Lyt2;->f:Lru2;
+
     .line 26
     .line 27
-    sget-object p0, Landroid/accounts/Account;->CREATOR:Landroid/os/Parcelable$Creator;
+    iget-object v1, v1, Lru2;->kk:Ljava/util/concurrent/atomic/AtomicInteger;
 
     .line 28
     .line 29
-    invoke-static {v1, p0}, Lvn2;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Landroid/os/Parcelable;
+    invoke-virtual {v1}, Ljava/util/concurrent/atomic/AtomicInteger;->getAndIncrement()I
 
     .line 30
     .line 31
     .line 32
-    move-result-object p0
+    move-result v1
 
     .line 33
-    check-cast p0, Landroid/accounts/Account;
+    if-lez v1, :cond_0
 
     .line 34
     .line 35
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    iget-object v1, p0, Lyt2;->f:Lru2;
 
     .line 36
     .line 37
-    .line 38
-    return-object p0
+    iget-object v1, v1, Lru2;->b:Lon;
 
+    .line 38
     .line 39
-    :catch_0
-    move-exception p0
+    const-string v2, "Already connected to the service."
 
     .line 40
-    :try_start_1
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
-
     .line 41
-    .line 42
-    .line 43
-    throw p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    const/4 v3, 0x0
 
+    .line 42
+    new-array v3, v3, [Ljava/lang/Object;
+
+    .line 43
     .line 44
+    invoke-virtual {v1, v2, v3}, Lon;->g(Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 45
+    .line 46
+    .line 47
+    :cond_0
+    iget-object v1, p0, Lyt2;->f:Lru2;
+
+    .line 48
+    .line 49
+    iget-object p0, p0, Lyt2;->e:Lbr2;
+
+    .line 50
+    .line 51
+    invoke-static {v1, p0}, Lru2;->b(Lru2;Lbr2;)V
+
+    .line 52
+    .line 53
+    .line 54
+    monitor-exit v0
+
+    .line 55
+    return-void
+
+    .line 56
+    :goto_0
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 57
+    throw p0
+
+    .line 58
     :catchall_0
     move-exception p0
 
-    .line 45
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    .line 46
-    .line 47
-    .line 48
-    throw p0
+    .line 59
+    goto :goto_0
 .end method

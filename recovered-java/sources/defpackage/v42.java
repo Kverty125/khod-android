@@ -1,61 +1,34 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import android.app.job.JobParameters;
+import androidx.work.impl.background.systemjob.SystemJobService;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class v42 implements Comparable {
-    public final int c;
-    public final int d;
-
-    public v42(int i, int i2) {
-        this.c = i;
-        this.d = i2;
-    }
-
-    public final int a() {
-        int[][] iArr = v30.a;
-        return v30.e[this.c][this.d];
-    }
-
-    public final char b() {
-        return ".PNBRQKpnbrqk".charAt(a());
-    }
-
-    @Override // java.lang.Comparable
-    public final int compareTo(Object obj) {
-        v42 v42Var = (v42) obj;
-        v42Var.getClass();
-        int i = v42Var.c;
-        int i2 = this.c;
-        if (i2 != i) {
-            if (i2 < i) {
-                return -1;
-            }
-            return i2 == i ? 0 : 1;
+public abstract class v42 {
+    public static int a(JobParameters jobParameters) {
+        int stopReason = jobParameters.getStopReason();
+        String str = SystemJobService.g;
+        switch (stopReason) {
+            case 0:
+            case 1:
+            case 2:
+            case 3:
+            case 4:
+            case 5:
+            case 6:
+            case 7:
+            case 8:
+            case 9:
+            case 10:
+            case 11:
+            case 12:
+            case 13:
+            case 14:
+            case 15:
+                return stopReason;
+            default:
+                return -512;
         }
-        int i3 = v42Var.d;
-        int i4 = this.d;
-        if (i4 < i3) {
-            return -1;
-        }
-        return i4 == i3 ? 0 : 1;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof v42)) {
-            return false;
-        }
-        v42 v42Var = (v42) obj;
-        return this.c == v42Var.c && this.d == v42Var.d;
-    }
-
-    public final int hashCode() {
-        return Integer.hashCode(this.d) + (Integer.hashCode(this.c) * 31);
-    }
-
-    public final String toString() {
-        return uj0.oo("Target(color=", this.c, ", type=", this.d, ")");
     }
 }

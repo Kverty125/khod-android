@@ -1,177 +1,260 @@
 .class public final Los1;
-.super Lyz1;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# virtual methods
-.method public final ss(Lzw1;FF)V
-    .locals 4
+# instance fields
+.field public final a:Landroid/content/Context;
+
+.field public final b:Ljava/lang/String;
+
+.field public final c:Ljava/util/ArrayList;
+
+.field public final d:Ljava/util/ArrayList;
+
+.field public final e:Ljava/util/ArrayList;
+
+.field public f:Ljava/util/concurrent/Executor;
+
+.field public g:Ljava/util/concurrent/Executor;
+
+.field public h:Lw7;
+
+.field public ii:Z
+
+.field public jj:Z
+
+.field public kk:Z
+
+.field public final ll:Lop0;
+
+.field public final mm:Ljava/util/LinkedHashSet;
+
+.field public nn:Ljava/util/HashSet;
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;Ljava/lang/String;)V
+    .locals 0
 
     .line 1
-    mul-float/2addr p3, p2
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    const/high16 p0, 0x43340000    # 180.0f
-
     .line 3
     .line 4
-    const/high16 p2, 0x42b40000    # 90.0f
+    iput-object p1, p0, Los1;->a:Landroid/content/Context;
 
     .line 5
     .line 6
-    invoke-virtual {p1, p3, p0, p2}, Lzw1;->d(FFF)V
+    iput-object p2, p0, Los1;->b:Ljava/lang/String;
 
     .line 7
     .line 8
+    new-instance p1, Ljava/util/ArrayList;
+
     .line 9
-    const/high16 v0, 0x40000000    # 2.0f
-
     .line 10
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
+
     .line 11
-    mul-float/2addr p3, v0
-
     .line 12
-    new-instance v1, Lvw1;
-
     .line 13
-    .line 14
-    const/4 v2, 0x0
+    iput-object p1, p0, Los1;->c:Ljava/util/ArrayList;
 
+    .line 14
     .line 15
-    invoke-direct {v1, v2, v2, p3, p3}, Lvw1;-><init>(FFFF)V
+    new-instance p1, Ljava/util/ArrayList;
 
     .line 16
     .line 17
-    .line 18
-    iput p0, v1, Lvw1;->f:F
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
 
+    .line 18
     .line 19
     .line 20
-    iput p2, v1, Lvw1;->g:F
+    iput-object p1, p0, Los1;->d:Ljava/util/ArrayList;
 
     .line 21
     .line 22
-    iget-object p2, p1, Lzw1;->f:Ljava/util/ArrayList;
+    new-instance p1, Ljava/util/ArrayList;
 
     .line 23
     .line 24
-    invoke-virtual {p2, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
 
     .line 25
     .line 26
     .line 27
-    new-instance p2, Ltw1;
+    iput-object p1, p0, Los1;->e:Ljava/util/ArrayList;
 
     .line 28
     .line 29
-    invoke-direct {p2, v1}, Ltw1;-><init>(Lvw1;)V
+    const/4 p1, 0x1
+
+    .line 30
+    iput-boolean p1, p0, Los1;->jj:Z
+
+    .line 31
+    .line 32
+    new-instance p1, Lop0;
+
+    .line 33
+    .line 34
+    const/4 p2, 0x3
+
+    .line 35
+    invoke-direct {p1, p2}, Lop0;-><init>(B)V
+
+    .line 36
+    .line 37
+    .line 38
+    iput-object p1, p0, Los1;->ll:Lop0;
+
+    .line 39
+    .line 40
+    new-instance p1, Ljava/util/LinkedHashSet;
+
+    .line 41
+    .line 42
+    invoke-direct {p1}, Ljava/util/LinkedHashSet;-><init>()V
+
+    .line 43
+    .line 44
+    .line 45
+    iput-object p1, p0, Los1;->mm:Ljava/util/LinkedHashSet;
+
+    .line 46
+    .line 47
+    return-void
+.end method
+
+
+# virtual methods
+.method public final varargs a([Lx31;)V
+    .locals 5
+
+    .line 1
+    iget-object v0, p0, Los1;->nn:Ljava/util/HashSet;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    new-instance v0, Ljava/util/HashSet;
+
+    .line 6
+    .line 7
+    invoke-direct {v0}, Ljava/util/HashSet;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
+    iput-object v0, p0, Los1;->nn:Ljava/util/HashSet;
+
+    .line 11
+    .line 12
+    :cond_0
+    array-length v0, p1
+
+    .line 13
+    const/4 v1, 0x0
+
+    .line 14
+    :goto_0
+    if-ge v1, v0, :cond_1
+
+    .line 15
+    .line 16
+    aget-object v2, p1, v1
+
+    .line 17
+    .line 18
+    iget-object v3, p0, Los1;->nn:Ljava/util/HashSet;
+
+    .line 19
+    .line 20
+    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 21
+    .line 22
+    .line 23
+    iget-byte v4, v2, Lx31;->a:B
+
+    .line 24
+    .line 25
+    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object v4
+
+    .line 29
+    invoke-virtual {v3, v4}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
     .line 30
     .line 31
     .line 32
-    invoke-virtual {p1, p0}, Lzw1;->a(F)V
+    iget-object v3, p0, Los1;->nn:Ljava/util/HashSet;
 
     .line 33
     .line 34
-    .line 35
-    iget-object p0, p1, Lzw1;->g:Ljava/util/ArrayList;
+    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 35
     .line 36
     .line 37
-    invoke-virtual {p0, p2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    iget-byte v2, v2, Lx31;->b:B
 
     .line 38
     .line 39
-    .line 40
-    const/high16 p0, 0x43870000    # 270.0f
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
+    .line 40
     .line 41
     .line 42
-    iput p0, p1, Lzw1;->d:F
+    move-result-object v2
 
     .line 43
-    .line 44
-    add-float p0, v2, p3
+    invoke-virtual {v3, v2}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
+    .line 44
     .line 45
     .line 46
-    const/high16 p2, 0x3f000000    # 0.5f
+    add-int/lit8 v1, v1, 0x1
 
     .line 47
     .line 48
-    mul-float/2addr p0, p2
+    goto :goto_0
 
     .line 49
-    sub-float/2addr p3, v2
+    :cond_1
+    array-length v0, p1
 
     .line 50
-    div-float/2addr p3, v0
+    invoke-static {p1, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
 
     .line 51
-    const-wide v0, 0x4070e00000000000L    # 270.0
-
     .line 52
     .line 53
+    move-result-object p1
+
     .line 54
+    check-cast p1, [Lx31;
+
     .line 55
     .line 56
-    invoke-static {v0, v1}, Ljava/lang/Math;->toRadians(D)D
+    iget-object p0, p0, Los1;->ll:Lop0;
 
     .line 57
     .line 58
+    invoke-virtual {p0, p1}, Lop0;->a([Lx31;)V
+
     .line 59
-    move-result-wide v2
-
     .line 60
-    invoke-static {v2, v3}, Ljava/lang/Math;->cos(D)D
-
     .line 61
-    .line 62
-    .line 63
-    move-result-wide v2
-
-    .line 64
-    double-to-float p2, v2
-
-    .line 65
-    mul-float/2addr p2, p3
-
-    .line 66
-    add-float/2addr p2, p0
-
-    .line 67
-    iput p2, p1, Lzw1;->b:F
-
-    .line 68
-    .line 69
-    invoke-static {v0, v1}, Ljava/lang/Math;->toRadians(D)D
-
-    .line 70
-    .line 71
-    .line 72
-    move-result-wide v0
-
-    .line 73
-    invoke-static {v0, v1}, Ljava/lang/Math;->sin(D)D
-
-    .line 74
-    .line 75
-    .line 76
-    move-result-wide v0
-
-    .line 77
-    double-to-float p2, v0
-
-    .line 78
-    mul-float/2addr p3, p2
-
-    .line 79
-    add-float/2addr p3, p0
-
-    .line 80
-    iput p3, p1, Lzw1;->c:F
-
-    .line 81
-    .line 82
     return-void
 .end method

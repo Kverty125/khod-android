@@ -1,9 +1,24 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
-/* JADX INFO: loaded from: classes.dex */
-public interface fu1 {
-    void onScrollLimit(int i, int i2, int i3, boolean z);
+import java.util.concurrent.atomic.AtomicBoolean;
+import org.json.JSONException;
 
-    void onScrollProgress(int i, int i2, int i3, int i4);
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
+/* JADX INFO: loaded from: classes.dex */
+public final class fu1 implements AutoCloseable {
+    public final int[] c;
+    public final i4 d;
+    public final AtomicBoolean e = new AtomicBoolean(false);
+
+    public fu1(int[] iArr, i4 i4Var) {
+        this.c = iArr;
+        this.d = i4Var;
+    }
+
+    @Override // java.lang.AutoCloseable
+    public final void close() throws JSONException {
+        if (this.e.compareAndSet(false, true)) {
+            this.d.h(this.c);
+        }
+    }
 }

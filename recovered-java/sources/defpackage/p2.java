@@ -1,169 +1,89 @@
 package defpackage;
 
-import java.util.ArrayList;
-import java.util.Iterator;
-import java.util.LinkedHashMap;
-import java.util.List;
+import android.view.View;
+import java.io.File;
+import java.util.Comparator;
 import java.util.Map;
-import org.json.JSONArray;
-import org.json.JSONException;
-import org.json.JSONObject;
+import java.util.WeakHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class p2 implements wc {
-    public static final gq1 c = new gq1("[A-Za-z0-9-]{1,64}");
-    public final oh2 a;
-    public final ak1 b;
+public final class p2 implements Comparator {
+    public final /* synthetic */ byte a;
 
-    public p2(oh2 oh2Var, ak1 ak1Var) {
-        this.a = oh2Var;
-        this.b = ak1Var;
+    public /* synthetic */ p2(byte b) {
+        this.a = b;
     }
 
-    @Override // defpackage.wc
-    public final mu1 b(JSONObject jSONObject, n40 n40Var) throws JSONException {
-        Object or1Var;
-        jSONObject.getClass();
-        JSONArray jSONArray = jSONObject.getJSONArray("analyses");
-        if (jSONArray.length() > 20000) {
-            m40.qq("Too many analyses");
-            return null;
-        }
-        Map map = (Map) n40Var.a.get("games");
-        if (map == null) {
-            map = jb0.c;
-        }
-        LinkedHashMap linkedHashMap = new LinkedHashMap();
-        ArrayList arrayList = new ArrayList();
-        int length = jSONArray.length();
-        byte b = 0;
-        int i = 0;
-        int i2 = 0;
-        int i3 = 0;
-        for (int i4 = 0; i4 < length; i4++) {
-            JSONObject jSONObject2 = jSONArray.getJSONObject(i4);
-            String strOptString = jSONObject2.optString("id");
-            strOptString.getClass();
-            if (!c.e(strOptString)) {
-                arrayList.add(new qq1());
-            } else if (linkedHashMap.containsKey(strOptString)) {
-                arrayList.add(new qq1());
-            } else {
-                JSONObject jSONObjectOptJSONObject = jSONObject2.optJSONObject("book");
-                if (jSONObjectOptJSONObject == null) {
-                    arrayList.add(new qq1());
-                } else {
-                    vl0 vl0VarC = ((e61) this.a.c).c(strOptString);
-                    if (vl0VarC == null) {
-                        vl0VarC = (vl0) map.get(strOptString);
-                    }
-                    if (vl0VarC == null) {
-                        arrayList.add(new qq1());
-                    } else {
-                        try {
-                            or1Var = e(strOptString, jSONObjectOptJSONObject, vl0VarC);
-                        } catch (Throwable th) {
-                            or1Var = new or1(th);
-                        }
-                        Throwable thA = pr1.a(or1Var);
-                        if (thA == null) {
-                            linkedHashMap.put(strOptString, jSONObjectOptJSONObject);
-                            int iOrdinal = ((n2) or1Var).a.ordinal();
-                            if (iOrdinal == 0) {
-                                i++;
-                            } else if (iOrdinal == 1) {
-                                i2++;
-                            } else {
-                                if (iOrdinal != 2) {
-                                    m40.oo();
-                                    return null;
-                                }
-                                i3++;
-                            }
-                        } else {
-                            thA.getMessage();
-                            arrayList.add(new qq1());
-                        }
-                    }
+    @Override // java.util.Comparator
+    public final int compare(Object obj, Object obj2) {
+        switch (this.a) {
+            case 0:
+                return z80.kk(((wl0) obj).a, ((wl0) obj2).a);
+            case 1:
+                return Long.valueOf(((p7) obj).a).compareTo(Long.valueOf(((p7) obj2).a));
+            case 2:
+                return Long.valueOf(((ba) obj).c).compareTo(Long.valueOf(((ba) obj2).c));
+            case 3:
+                return Integer.valueOf(((bf) obj).e ? 1 : 0).compareTo(Integer.valueOf(((bf) obj2).e ? 1 : 0));
+            case 4:
+                return Float.valueOf(((nh) obj2).c).compareTo(Float.valueOf(((nh) obj).c));
+            case 5:
+                return Float.valueOf(((oh) obj2).e).compareTo(Float.valueOf(((oh) obj).e));
+            case 6:
+                return z80.kk((Float) ((dh1) obj2).c, (Float) ((dh1) obj).c);
+            case 7:
+                return Float.valueOf(((nh) obj2).c).compareTo(Float.valueOf(((nh) obj).c));
+            case 8:
+                return Integer.valueOf(((hc0) obj).a).compareTo(Integer.valueOf(((hc0) obj2).a));
+            case 9:
+                return Long.valueOf(((dm) obj2).b).compareTo(Long.valueOf(((dm) obj).b));
+            case 10:
+                return z80.kk(((mh1) obj).a, ((mh1) obj2).a);
+            case 11:
+                return z80.kk(((File) obj).getName(), ((File) obj2).getName());
+            case 12:
+                return z80.kk((Double) ((Map.Entry) obj2).getValue(), (Double) ((Map.Entry) obj).getValue());
+            case 13:
+                return Integer.valueOf(u02.j(".PNBRQKpnbrqk", ((Character) obj).charValue(), 0, 6)).compareTo(Integer.valueOf(u02.j(".PNBRQKpnbrqk", ((Character) obj2).charValue(), 0, 6)));
+            case 14:
+                return Integer.valueOf(u02.j(".PNBRQKpnbrqk", ((Character) obj).charValue(), 0, 6)).compareTo(Integer.valueOf(u02.j(".PNBRQKpnbrqk", ((Character) obj2).charValue(), 0, 6)));
+            case 15:
+                return Long.valueOf(((o81) obj).c).compareTo(Long.valueOf(((o81) obj2).c));
+            case 16:
+                return Long.valueOf(((x82) obj).a).compareTo(Long.valueOf(((x82) obj2).a));
+            case 17:
+                return Long.valueOf(((xp0) obj).a).compareTo(Long.valueOf(((xp0) obj2).a));
+            case 18:
+                return Boolean.valueOf(((xj1) obj2).e).compareTo(Boolean.valueOf(((xj1) obj).e));
+            case 19:
+                return z80.kk((Float) ((Map.Entry) obj).getValue(), (Float) ((Map.Entry) obj2).getValue());
+            case 20:
+                return Float.valueOf(((uw) obj).b).compareTo(Float.valueOf(((uw) obj2).b));
+            case 21:
+                return no1.qq(((j12) obj).b).compareTo(no1.qq(((j12) obj2).b));
+            case 22:
+                return Integer.valueOf(((el) obj).a).compareTo(Integer.valueOf(((el) obj2).a));
+            case 23:
+                return Integer.valueOf(u02.j("PNBRQKpnbrqk", ((Character) obj).charValue(), 0, 6)).compareTo(Integer.valueOf(u02.j("PNBRQKpnbrqk", ((Character) obj2).charValue(), 0, 6)));
+            case 24:
+                WeakHashMap weakHashMap = ff2.a;
+                float fE = xe2.e((View) obj);
+                float fE2 = xe2.e((View) obj2);
+                if (fE > fE2) {
+                    return -1;
                 }
-            }
+                return fE < fE2 ? 1 : 0;
+            case 25:
+                return Integer.valueOf(((z70) obj2).b).compareTo(Integer.valueOf(((z70) obj).b));
+            case 26:
+                return Boolean.valueOf(((xj1) obj2).e).compareTo(Boolean.valueOf(((xj1) obj).e));
+            case 27:
+                return Long.valueOf(((te0) obj).h).compareTo(Long.valueOf(((te0) obj2).h));
+            case 28:
+                return z80.kk(((te0) obj).a, ((te0) obj2).a);
+            default:
+                return z80.kk((Double) ((dh1) obj).c, (Double) ((dh1) obj2).c);
         }
-        return new mu1("analyses", i, i2, i3, 0, arrayList, new l2(linkedHashMap, this, b));
-    }
-
-    @Override // defpackage.wc
-    public final v5 c() throws JSONException {
-        JSONArray jSONArray = new JSONArray();
-        for (vl0 vl0Var : ty.B(((e61) this.a.c).b(), new o2((byte) 0))) {
-            String str = vl0Var.a;
-            ak1 ak1Var = this.b;
-            if (ak1Var.uu(str)) {
-                n61 n61VarC = ((o61) ak1Var.e).c(vl0Var);
-                if (!n61VarC.e.isEmpty()) {
-                    jSONArray.put(new JSONObject().put("id", vl0Var.a).put("book", new JSONObject(n61VarC.c())));
-                }
-            }
-        }
-        JSONObject jSONObjectPut = new JSONObject().put("analyses", jSONArray);
-        jSONObjectPut.getClass();
-        return new v5(jSONObjectPut, jSONArray.length(), ib0.c);
-    }
-
-    @Override // defpackage.wc
-    public final int d() {
-        return 1;
-    }
-
-    /* JADX WARN: Code duplicated, block: B:34:0x0068 A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:37:0x007c A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:40:0x003a A[SYNTHETIC] */
-    public final n2 e(String str, JSONObject jSONObject, vl0 vl0Var) throws JSONException {
-        Object or1Var;
-        gq1 gq1Var = n61.f;
-        String string = jSONObject.toString();
-        string.getClass();
-        n61 n61VarJj = bb2.jj(vl0Var, string);
-        List<i61> list = n61VarJj.e;
-        if (list.isEmpty()) {
-            return new n2(m2.e, n61VarJj);
-        }
-        ak1 ak1Var = this.b;
-        if (!ak1Var.uu(str)) {
-            return new n2(m2.c, n61VarJj);
-        }
-        n61 n61VarC = ((o61) ak1Var.e).c(vl0Var);
-        Object obj = n61VarC;
-        for (i61 i61Var : list) {
-            List list2 = ((n61) obj).e;
-            if (list2.isEmpty()) {
-                or1Var = ((n61) obj).e(i61Var);
-                if (!(or1Var instanceof or1)) {
-                    obj = or1Var;
-                }
-            } else {
-                Iterator it = list2.iterator();
-                while (true) {
-                    if (!it.hasNext()) {
-                        try {
-                            or1Var = ((n61) obj).e(i61Var);
-                        } catch (Throwable th) {
-                            or1Var = new or1(th);
-                        }
-                        if (!(or1Var instanceof or1)) {
-                            obj = or1Var;
-                        }
-                    } else if (((i61) it.next()).a == i61Var.a) {
-                    }
-                }
-            }
-        }
-        n61 n61Var = (n61) obj;
-        return new n2(n61Var.e.size() == n61VarC.e.size() ? m2.e : m2.d, n61Var);
-    }
-
-    @Override // defpackage.wc
-    public final String getId() {
-        return "analyses";
     }
 }

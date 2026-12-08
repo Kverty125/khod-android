@@ -1,23 +1,39 @@
-.class public final Lzw0;
+.class public final synthetic Lzw0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Ljava/util/Comparator;
+.implements Lhk0;
 
 
 # instance fields
-.field public final synthetic a:Ljava/lang/String;
+.field public final synthetic c:Lex0;
 
-.field public final synthetic b:Lbx0;
+.field public final synthetic d:Ljava/lang/String;
 
-.field public final synthetic c:Z
+.field public final synthetic e:I
 
-.field public final synthetic d:D
+.field public final synthetic f:S
+
+.field public final synthetic g:Ljava/lang/String;
+
+.field public final synthetic h:I
+
+.field public final synthetic ii:Z
+
+.field public final synthetic jj:I
+
+.field public final synthetic kk:Lou1;
+
+.field public final synthetic ll:Z
+
+.field public final synthetic mm:Z
+
+.field public final synthetic nn:Lsk0;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Lbx0;ZD)V
+.method public synthetic constructor <init>(Lex0;Ljava/lang/String;IJLjava/lang/String;IZILou1;ZZLsk0;)V
     .locals 0
 
     .line 1
@@ -26,81 +42,118 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lzw0;->a:Ljava/lang/String;
+    iput-object p1, p0, Lzw0;->c:Lex0;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lzw0;->b:Lbx0;
+    iput-object p2, p0, Lzw0;->d:Ljava/lang/String;
 
     .line 7
     .line 8
-    iput-boolean p3, p0, Lzw0;->c:Z
+    iput p3, p0, Lzw0;->e:I
 
     .line 9
     .line 10
-    iput-wide p4, p0, Lzw0;->d:D
+    long-to-int p1, p4
 
     .line 11
+    iput-short p1, p0, Lzw0;->f:S
+
     .line 12
+    .line 13
+    iput-object p6, p0, Lzw0;->g:Ljava/lang/String;
+
+    .line 14
+    .line 15
+    iput p7, p0, Lzw0;->h:I
+
+    .line 16
+    .line 17
+    iput-boolean p8, p0, Lzw0;->ii:Z
+
+    .line 18
+    .line 19
+    iput p9, p0, Lzw0;->jj:I
+
+    .line 20
+    .line 21
+    iput-object p10, p0, Lzw0;->kk:Lou1;
+
+    .line 22
+    .line 23
+    iput-boolean p11, p0, Lzw0;->ll:Z
+
+    .line 24
+    .line 25
+    iput-boolean p12, p0, Lzw0;->mm:Z
+
+    .line 26
+    .line 27
+    iput-object p13, p0, Lzw0;->nn:Lsk0;
+
+    .line 28
+    .line 29
     return-void
 .end method
 
 
 # virtual methods
-.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
-    .locals 11
+.method public final a()Ljava/lang/Object;
+    .locals 14
 
     .line 1
-    check-cast p2, Lgc0;
+    iget-short v0, p0, Lzw0;->f:S
 
     .line 2
     .line 3
-    iget-object v0, p0, Lzw0;->a:Ljava/lang/String;
+    int-to-long v4, v0
 
     .line 4
+    iget-boolean v12, p0, Lzw0;->mm:Z
+
     .line 5
-    iget-object v1, p0, Lzw0;->b:Lbx0;
-
     .line 6
+    iget-object v13, p0, Lzw0;->nn:Lsk0;
+
     .line 7
-    iget-boolean v2, p0, Lzw0;->c:Z
-
     .line 8
-    .line 9
-    invoke-static {v0, v1, v2, p2}, Lbx0;->g2(Ljava/lang/String;Lbx0;ZLgc0;)D
+    iget-object v1, p0, Lzw0;->c:Lex0;
 
+    .line 9
     .line 10
+    iget-object v2, p0, Lzw0;->d:Ljava/lang/String;
+
     .line 11
     .line 12
-    move-result-wide v3
+    iget v3, p0, Lzw0;->e:I
 
     .line 13
-    iget-wide v5, p0, Lzw0;->d:D
-
     .line 14
-    .line 15
-    invoke-static {v5, v6, p2}, Lbx0;->g3(DLgc0;)D
+    iget-object v6, p0, Lzw0;->g:Ljava/lang/String;
 
+    .line 15
     .line 16
+    iget v7, p0, Lzw0;->h:I
+
     .line 17
     .line 18
-    move-result-wide v7
+    iget-boolean v8, p0, Lzw0;->ii:Z
 
     .line 19
-    const-wide v9, 0x3fbeb851eb851eb8L    # 0.12
-
     .line 20
+    iget v9, p0, Lzw0;->jj:I
+
     .line 21
     .line 22
+    iget-object v10, p0, Lzw0;->kk:Lou1;
+
     .line 23
     .line 24
-    mul-double/2addr v7, v9
+    iget-boolean v11, p0, Lzw0;->ll:Z
 
     .line 25
-    sub-double/2addr v3, v7
-
     .line 26
-    invoke-static {v3, v4}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
+    invoke-virtual/range {v1 .. v13}, Lex0;->d(Ljava/lang/String;IJLjava/lang/String;IZILou1;ZZLsk0;)Lsb0;
 
     .line 27
     .line 28
@@ -108,47 +161,5 @@
     move-result-object p0
 
     .line 30
-    check-cast p1, Lgc0;
-
-    .line 31
-    .line 32
-    invoke-static {v0, v1, v2, p1}, Lbx0;->g2(Ljava/lang/String;Lbx0;ZLgc0;)D
-
-    .line 33
-    .line 34
-    .line 35
-    move-result-wide v0
-
-    .line 36
-    invoke-static {v5, v6, p1}, Lbx0;->g3(DLgc0;)D
-
-    .line 37
-    .line 38
-    .line 39
-    move-result-wide p1
-
-    .line 40
-    mul-double/2addr p1, v9
-
-    .line 41
-    sub-double/2addr v0, p1
-
-    .line 42
-    invoke-static {v0, v1}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
-
-    .line 43
-    .line 44
-    .line 45
-    move-result-object p1
-
-    .line 46
-    invoke-virtual {p0, p1}, Ljava/lang/Double;->compareTo(Ljava/lang/Object;)I
-
-    .line 47
-    .line 48
-    .line 49
-    move-result p0
-
-    .line 50
-    return p0
+    return-object p0
 .end method

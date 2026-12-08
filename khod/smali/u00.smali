@@ -1,123 +1,90 @@
 .class public final Lu00;
-.super Lgs0;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Lgk0;
+.implements Lmv1;
 
 
 # instance fields
-.field public final synthetic d:Lw00;
-
-.field public final synthetic e:Lv00;
+.field public final a:Ljava/util/concurrent/atomic/AtomicReference;
 
 
 # direct methods
-.method public constructor <init>(Lw00;Lv00;)V
-    .locals 0
+.method public constructor <init>(Lmv1;)V
+    .locals 1
 
     .line 1
-    iput-object p1, p0, Lu00;->d:Lw00;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p2, p0, Lu00;->e:Lv00;
-
     .line 4
-    .line 5
-    const/4 p1, 0x0
+    new-instance v0, Ljava/util/concurrent/atomic/AtomicReference;
 
+    .line 5
     .line 6
-    invoke-direct {p0, p1}, Lgs0;-><init>(I)V
+    invoke-direct {v0, p1}, Ljava/util/concurrent/atomic/AtomicReference;-><init>(Ljava/lang/Object;)V
 
     .line 7
     .line 8
     .line 9
+    iput-object v0, p0, Lu00;->a:Ljava/util/concurrent/atomic/AtomicReference;
+
+    .line 10
+    .line 11
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Ljava/lang/Object;
-    .locals 3
+.method public final iterator()Ljava/util/Iterator;
+    .locals 1
 
     .line 1
-    iget-object v0, p0, Lu00;->d:Lw00;
+    iget-object p0, p0, Lu00;->a:Ljava/util/concurrent/atomic/AtomicReference;
 
     .line 2
     .line 3
-    iget-object v0, v0, Lw00;->a:Ly00;
+    const/4 v0, 0x0
 
     .line 4
-    .line 5
-    iget-object p0, p0, Lu00;->e:Lv00;
+    invoke-virtual {p0, v0}, Ljava/util/concurrent/atomic/AtomicReference;->getAndSet(Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 5
     .line 6
     .line 7
-    iget-object v1, v0, Ly00;->c:Ljava/lang/Object;
+    move-result-object p0
 
     .line 8
-    .line 9
-    monitor-enter v1
+    check-cast p0, Lmv1;
 
+    .line 9
     .line 10
-    :try_start_0
-    iget-object v2, v0, Ly00;->d:Ljava/util/LinkedHashSet;
+    if-eqz p0, :cond_0
 
     .line 11
     .line 12
-    invoke-virtual {v2, p0}, Ljava/util/AbstractCollection;->remove(Ljava/lang/Object;)Z
+    invoke-interface {p0}, Lmv1;->iterator()Ljava/util/Iterator;
 
     .line 13
     .line 14
     .line 15
-    move-result p0
+    move-result-object p0
 
     .line 16
-    if-eqz p0, :cond_0
-
-    .line 17
-    .line 18
-    iget-object p0, v0, Ly00;->d:Ljava/util/LinkedHashSet;
-
-    .line 19
-    .line 20
-    invoke-virtual {p0}, Ljava/util/AbstractCollection;->isEmpty()Z
-
-    .line 21
-    .line 22
-    .line 23
-    move-result p0
-
-    .line 24
-    if-eqz p0, :cond_0
-
-    .line 25
-    .line 26
-    invoke-virtual {v0}, Ly00;->d()V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 27
-    .line 28
-    .line 29
-    :cond_0
-    monitor-exit v1
-
-    .line 30
-    sget-object p0, Lzb2;->a:Lzb2;
-
-    .line 31
-    .line 32
     return-object p0
 
-    .line 33
-    :catchall_0
-    move-exception p0
+    .line 17
+    :cond_0
+    const-string p0, "This sequence can be consumed only once."
 
-    .line 34
-    monitor-exit v1
+    .line 18
+    .line 19
+    invoke-static {p0}, Ln40;->f(Ljava/lang/String;)V
 
-    .line 35
-    throw p0
+    .line 20
+    .line 21
+    .line 22
+    return-object v0
 .end method

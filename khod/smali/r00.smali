@@ -1,14 +1,16 @@
 .class public final Lr00;
-.super Lyq0;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Lzq0;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
 .field public final f:I
 
+.field public final g:I
+
 
 # direct methods
-.method public constructor <init>(I)V
+.method public constructor <init>(II)V
     .locals 0
 
     .line 1
@@ -21,13 +23,17 @@
 
     .line 5
     .line 6
+    iput p2, p0, Lr00;->g:I
+
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
 .method public final equals(Ljava/lang/Object;)Z
-    .locals 3
+    .locals 4
 
     .line 1
     const/4 v0, 0x1
@@ -60,15 +66,15 @@
 
     .line 12
     .line 13
-    iget p0, p0, Lr00;->f:I
+    iget v1, p0, Lr00;->f:I
 
     .line 14
     .line 15
-    iget p1, p1, Lr00;->f:I
+    iget v3, p1, Lr00;->f:I
 
     .line 16
     .line 17
-    if-eq p0, p1, :cond_2
+    if-eq v1, v3, :cond_2
 
     .line 18
     .line 19
@@ -76,33 +82,68 @@
 
     .line 20
     :cond_2
+    iget p0, p0, Lr00;->g:I
+
+    .line 21
+    .line 22
+    iget p1, p1, Lr00;->g:I
+
+    .line 23
+    .line 24
+    if-eq p0, p1, :cond_3
+
+    .line 25
+    .line 26
+    return v2
+
+    .line 27
+    :cond_3
     return v0
 .end method
 
 .method public final hashCode()I
-    .locals 0
+    .locals 1
 
     .line 1
-    iget p0, p0, Lr00;->f:I
+    iget v0, p0, Lr00;->f:I
 
     .line 2
     .line 3
-    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
+    invoke-static {v0}, Ljava/lang/Integer;->hashCode(I)I
 
     .line 4
     .line 5
     .line 6
-    move-result p0
+    move-result v0
 
     .line 7
+    mul-int/lit8 v0, v0, 0x1f
+
+    .line 8
+    .line 9
+    iget p0, p0, Lr00;->g:I
+
+    .line 10
+    .line 11
+    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result p0
+
+    .line 15
+    add-int/2addr p0, v0
+
+    .line 16
     return p0
 .end method
 
 .method public final toString()Ljava/lang/String;
-    .locals 2
+    .locals 4
 
     .line 1
-    const-string v0, "ScoreLoss(centipawns="
+    const-string v0, ", taken="
 
     .line 2
     .line 3
@@ -110,17 +151,25 @@
 
     .line 4
     .line 5
-    iget p0, p0, Lr00;->f:I
+    const-string v2, "Sacrifice(given="
 
     .line 6
     .line 7
-    invoke-static {p0, v0, v1}, Lfy1;->kk(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    iget v3, p0, Lr00;->f:I
 
     .line 8
     .line 9
+    iget p0, p0, Lr00;->g:I
+
     .line 10
+    .line 11
+    invoke-static {v2, v3, v0, p0, v1}, Lvj0;->oo(Ljava/lang/String;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+
+    .line 12
+    .line 13
+    .line 14
     move-result-object p0
 
-    .line 11
+    .line 15
     return-object p0
 .end method

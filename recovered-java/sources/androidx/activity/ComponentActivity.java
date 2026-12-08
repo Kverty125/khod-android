@@ -14,67 +14,67 @@ import android.view.ViewGroup;
 import com.aero.khod.R;
 import defpackage.a00;
 import defpackage.b00;
-import defpackage.bj0;
-import defpackage.bu0;
-import defpackage.ds0;
-import defpackage.eo0;
-import defpackage.fk0;
-import defpackage.fu0;
+import defpackage.c00;
+import defpackage.cj0;
+import defpackage.cr1;
+import defpackage.dl2;
+import defpackage.dp1;
+import defpackage.e42;
+import defpackage.er1;
+import defpackage.eu0;
+import defpackage.ff2;
+import defpackage.fo0;
+import defpackage.fs0;
 import defpackage.gk0;
-import defpackage.h10;
-import defpackage.ho1;
+import defpackage.hk0;
+import defpackage.i10;
 import defpackage.iu0;
-import defpackage.jk2;
-import defpackage.ku0;
-import defpackage.le2;
-import defpackage.m40;
-import defpackage.m51;
-import defpackage.mt1;
-import defpackage.n51;
-import defpackage.o32;
-import defpackage.od1;
-import defpackage.p10;
-import defpackage.ph1;
-import defpackage.ph2;
-import defpackage.q0;
-import defpackage.r4;
-import defpackage.r40;
-import defpackage.sd1;
-import defpackage.sz;
-import defpackage.ue2;
-import defpackage.uz;
-import defpackage.v70;
-import defpackage.ve2;
+import defpackage.ji2;
+import defpackage.k1;
+import defpackage.lu0;
+import defpackage.n40;
+import defpackage.no1;
+import defpackage.nu0;
+import defpackage.of2;
+import defpackage.pf2;
+import defpackage.q10;
+import defpackage.r0;
+import defpackage.r51;
+import defpackage.s4;
+import defpackage.s40;
+import defpackage.s51;
+import defpackage.st1;
+import defpackage.td1;
+import defpackage.tz;
+import defpackage.uh1;
 import defpackage.vz;
-import defpackage.wq1;
+import defpackage.w70;
 import defpackage.wz;
-import defpackage.xo1;
-import defpackage.xq0;
+import defpackage.xd1;
 import defpackage.xz;
-import defpackage.y0;
 import defpackage.yq0;
-import defpackage.yq1;
 import defpackage.yz;
 import defpackage.z0;
+import defpackage.zq0;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.LinkedHashMap;
 import java.util.concurrent.CopyOnWriteArrayList;
 import java.util.concurrent.atomic.AtomicInteger;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class ComponentActivity extends Activity implements ve2, eo0, mt1, iu0, ds0 {
+public abstract class ComponentActivity extends Activity implements pf2, fo0, st1, lu0, fs0 {
     public static final /* synthetic */ int uu = 0;
-    public final ku0 c;
-    public final p10 d;
-    public final ph2 e;
-    public final v70 f;
-    public ue2 g;
-    public final a00 h;
-    public final o32 ii;
+    public final nu0 c;
+    public final q10 d;
+    public final ji2 e;
+    public final w70 f;
+    public of2 g;
+    public final b00 h;
+    public final e42 ii;
     public final AtomicInteger jj;
-    public final b00 kk;
+    public final c00 kk;
     public final CopyOnWriteArrayList ll;
     public final CopyOnWriteArrayList mm;
     public final CopyOnWriteArrayList nn;
@@ -83,54 +83,54 @@ public abstract class ComponentActivity extends Activity implements ve2, eo0, mt
     public final CopyOnWriteArrayList qq;
     public boolean rr;
     public boolean ss;
-    public final o32 tt;
+    public final e42 tt;
 
     public ComponentActivity() {
-        ku0 ku0Var = new ku0(this);
-        this.c = ku0Var;
-        this.d = new p10();
+        nu0 nu0Var = new nu0(this);
+        this.c = nu0Var;
+        this.d = new q10();
         byte b = 0;
-        this.e = new ph2(new sz(this, (byte) 0));
-        v70 v70Var = new v70(this);
-        this.f = v70Var;
-        this.h = new a00(this);
-        this.ii = new o32(new uz(this, (byte) 0));
+        this.e = new ji2(new tz(this, (byte) 0));
+        w70 w70Var = new w70(this);
+        this.f = w70Var;
+        this.h = new b00(this);
+        this.ii = new e42(new vz(this, (byte) 0));
         this.jj = new AtomicInteger();
-        this.kk = new b00(this);
+        this.kk = new c00(this);
         this.ll = new CopyOnWriteArrayList();
         this.mm = new CopyOnWriteArrayList();
         this.nn = new CopyOnWriteArrayList();
         this.oo = new CopyOnWriteArrayList();
         this.pp = new CopyOnWriteArrayList();
         this.qq = new CopyOnWriteArrayList();
-        ku0Var.a(new vz(this, b));
+        nu0Var.a(new wz(this, b));
         byte b2 = 1;
-        ku0Var.a(new vz(this, b2));
-        ku0Var.a(new xo1(this, b2));
-        v70Var.c();
-        ho1.ll(this);
-        ((r4) v70Var.c).e("android:support:activity-result", new wz(this, b));
-        f(new xz(this, b));
-        this.tt = new o32(new uz(this, (byte) 1));
+        nu0Var.a(new wz(this, b2));
+        nu0Var.a(new dp1(this, b2));
+        w70Var.c();
+        no1.ll(this);
+        ((s4) w70Var.c).e("android:support:activity-result", new xz(this, b));
+        f(new yz(this, b));
+        this.tt = new e42(new vz(this, (byte) 1));
     }
 
     public static final void ii(ComponentActivity componentActivity) {
         try {
             super.onBackPressed();
         } catch (IllegalStateException e) {
-            if (!yq0.a(e.getMessage(), "Can not perform this action after onSaveInstanceState")) {
+            if (!zq0.a(e.getMessage(), "Can not perform this action after onSaveInstanceState")) {
                 throw e;
             }
         } catch (NullPointerException e2) {
-            if (!yq0.a(e2.getMessage(), "Attempt to invoke virtual method 'android.os.Handler android.app.FragmentHostCallback.getHandler()' on a null object reference")) {
+            if (!zq0.a(e2.getMessage(), "Attempt to invoke virtual method 'android.os.Handler android.app.FragmentHostCallback.getHandler()' on a null object reference")) {
                 throw e2;
             }
         }
     }
 
-    @Override // defpackage.mt1
-    public final r4 a() {
-        return (r4) this.f.c;
+    @Override // defpackage.st1
+    public final s4 a() {
+        return (s4) this.f.c;
     }
 
     @Override // android.app.Activity
@@ -142,49 +142,49 @@ public abstract class ComponentActivity extends Activity implements ve2, eo0, mt
         super.addContentView(view, layoutParams);
     }
 
-    @Override // defpackage.ds0
+    @Override // defpackage.fs0
     public final boolean b(KeyEvent keyEvent) {
         keyEvent.getClass();
         return super.dispatchKeyEvent(keyEvent);
     }
 
-    @Override // defpackage.eo0
-    public final n51 c() {
-        n51 n51Var = new n51(0);
-        LinkedHashMap linkedHashMap = (LinkedHashMap) n51Var.a;
+    @Override // defpackage.fo0
+    public final s51 c() {
+        s51 s51Var = new s51(0);
+        LinkedHashMap linkedHashMap = (LinkedHashMap) s51Var.a;
         if (getApplication() != null) {
-            linkedHashMap.put(r40.d, getApplication());
+            linkedHashMap.put(s40.d, getApplication());
         }
-        linkedHashMap.put(ho1.d, this);
-        linkedHashMap.put(ho1.e, this);
+        linkedHashMap.put(no1.d, this);
+        linkedHashMap.put(no1.e, this);
         Intent intent = getIntent();
         Bundle extras = intent != null ? intent.getExtras() : null;
         if (extras != null) {
-            linkedHashMap.put(ho1.f, extras);
+            linkedHashMap.put(no1.f, extras);
         }
-        return n51Var;
+        return s51Var;
     }
 
-    @Override // defpackage.ve2
-    public final ue2 d() {
+    @Override // defpackage.pf2
+    public final of2 d() {
         if (getApplication() == null) {
-            m40.f("Your activity is not yet attached to the Application instance. You can't request ViewModel before onCreate call.");
+            n40.f("Your activity is not yet attached to the Application instance. You can't request ViewModel before onCreate call.");
             return null;
         }
-        ue2 ue2Var = this.g;
-        if (ue2Var == null) {
-            yz yzVar = (yz) getLastNonConfigurationInstance();
-            if (yzVar != null) {
-                this.g = yzVar.a;
+        of2 of2Var = this.g;
+        if (of2Var == null) {
+            a00 a00Var = (a00) getLastNonConfigurationInstance();
+            if (a00Var != null) {
+                this.g = a00Var.a;
             }
-            ue2Var = this.g;
-            if (ue2Var == null) {
-                ue2Var = new ue2();
-                this.g = ue2Var;
+            of2Var = this.g;
+            if (of2Var == null) {
+                of2Var = new of2();
+                this.g = of2Var;
             }
         }
-        ue2Var.getClass();
-        return ue2Var;
+        of2Var.getClass();
+        return of2Var;
     }
 
     @Override // android.app.Activity, android.view.Window.Callback
@@ -192,10 +192,10 @@ public abstract class ComponentActivity extends Activity implements ve2, eo0, mt
         keyEvent.getClass();
         View decorView = getWindow().getDecorView();
         decorView.getClass();
-        if (le2.e(decorView, keyEvent)) {
+        if (ff2.e(decorView, keyEvent)) {
             return true;
         }
-        return xq0.jj(this, decorView, this, keyEvent);
+        return yq0.jj(this, decorView, this, keyEvent);
     }
 
     @Override // android.app.Activity, android.view.Window.Callback
@@ -203,29 +203,29 @@ public abstract class ComponentActivity extends Activity implements ve2, eo0, mt
         keyEvent.getClass();
         View decorView = getWindow().getDecorView();
         decorView.getClass();
-        if (le2.e(decorView, keyEvent)) {
+        if (ff2.e(decorView, keyEvent)) {
             return true;
         }
         return super.dispatchKeyShortcutEvent(keyEvent);
     }
 
-    @Override // defpackage.iu0
-    public final ku0 e() {
+    @Override // defpackage.lu0
+    public final nu0 e() {
         return this.c;
     }
 
-    public final void f(sd1 sd1Var) {
-        p10 p10Var = this.d;
-        p10Var.getClass();
-        ComponentActivity componentActivity = p10Var.b;
+    public final void f(xd1 xd1Var) {
+        q10 q10Var = this.d;
+        q10Var.getClass();
+        ComponentActivity componentActivity = q10Var.b;
         if (componentActivity != null) {
-            sd1Var.a(componentActivity);
+            xd1Var.a(componentActivity);
         }
-        p10Var.a.add(sd1Var);
+        q10Var.a.add(xd1Var);
     }
 
-    public final od1 g() {
-        return (od1) this.tt.a();
+    public final td1 g() {
+        return (td1) this.tt.a();
     }
 
     public final void h() {
@@ -248,78 +248,78 @@ public abstract class ComponentActivity extends Activity implements ve2, eo0, mt
 
     public final void jj(Bundle bundle) {
         super.onCreate(bundle);
-        int i = yq1.d;
-        wq1.b(this);
+        int i = er1.d;
+        cr1.b(this);
     }
 
     public final void kk(Bundle bundle) {
         bundle.getClass();
-        ku0 ku0Var = this.c;
-        ku0Var.c("setCurrentState");
-        ku0Var.e(bu0.e);
+        nu0 nu0Var = this.c;
+        nu0Var.c("setCurrentState");
+        nu0Var.e(eu0.e);
         super.onSaveInstanceState(bundle);
     }
 
-    public final z0 ll(final q0 q0Var, final jk2 jk2Var) {
-        final b00 b00Var = this.kk;
-        b00Var.getClass();
+    public final k1 ll(final r0 r0Var, final dl2 dl2Var) {
+        final c00 c00Var = this.kk;
+        c00Var.getClass();
         final String str = "activity_rq#" + this.jj.getAndIncrement();
-        LinkedHashMap linkedHashMap = b00Var.c;
-        ku0 ku0Var = this.c;
-        if (ku0Var.c.compareTo(bu0.f) >= 0) {
+        LinkedHashMap linkedHashMap = c00Var.c;
+        nu0 nu0Var = this.c;
+        if (nu0Var.c.compareTo(eu0.f) >= 0) {
             StringBuilder sb = new StringBuilder("LifecycleOwner ");
             sb.append(this);
-            bu0 bu0Var = ku0Var.c;
+            eu0 eu0Var = nu0Var.c;
             sb.append(" is attempting to register while current state is ");
-            sb.append(bu0Var);
+            sb.append(eu0Var);
             sb.append(". LifecycleOwners must call register before they are STARTED.");
             throw new IllegalStateException(sb.toString().toString());
         }
-        b00Var.d(str);
-        y0 y0Var = (y0) linkedHashMap.get(str);
-        if (y0Var == null) {
-            y0Var = new y0(ku0Var);
+        c00Var.d(str);
+        z0 z0Var = (z0) linkedHashMap.get(str);
+        if (z0Var == null) {
+            z0Var = new z0(nu0Var);
         }
-        fu0 fu0Var = new fu0() { // from class: w0
-            @Override // defpackage.fu0
-            public final void g(iu0 iu0Var, au0 au0Var) {
-                au0 au0Var2 = au0.ON_START;
-                b00 b00Var2 = b00Var;
+        iu0 iu0Var = new iu0() { // from class: x0
+            @Override // defpackage.iu0
+            public final void g(lu0 lu0Var, du0 du0Var) {
+                du0 du0Var2 = du0.ON_START;
+                c00 c00Var2 = c00Var;
                 String str2 = str;
-                if (au0Var2 != au0Var) {
-                    if (au0.ON_STOP == au0Var) {
-                        b00Var2.e.remove(str2);
+                if (du0Var2 != du0Var) {
+                    if (du0.ON_STOP == du0Var) {
+                        c00Var2.e.remove(str2);
                         return;
                     } else {
-                        if (au0.ON_DESTROY == au0Var) {
-                            b00Var2.e(str2);
+                        if (du0.ON_DESTROY == du0Var) {
+                            c00Var2.e(str2);
                             return;
                         }
                         return;
                     }
                 }
-                LinkedHashMap linkedHashMap2 = b00Var2.e;
-                Bundle bundle = b00Var2.g;
-                LinkedHashMap linkedHashMap3 = b00Var2.f;
-                q0 q0Var2 = q0Var;
-                jk2 jk2Var2 = jk2Var;
-                linkedHashMap2.put(str2, new x0(q0Var2, jk2Var2));
+                LinkedHashMap linkedHashMap2 = c00Var2.e;
+                Bundle bundle = c00Var2.g;
+                LinkedHashMap linkedHashMap3 = c00Var2.f;
+                r0 r0Var2 = r0Var;
+                dl2 dl2Var2 = dl2Var;
+                linkedHashMap2.put(str2, new y0(r0Var2, dl2Var2));
                 if (linkedHashMap3.containsKey(str2)) {
                     Object obj = linkedHashMap3.get(str2);
                     linkedHashMap3.remove(str2);
-                    q0Var2.b(obj);
+                    r0Var2.b(obj);
                 }
-                p0 p0Var = (p0) r40.a0(bundle, str2);
-                if (p0Var != null) {
+                q0 q0Var = (q0) s40.a0(bundle, str2);
+                if (q0Var != null) {
                     bundle.remove(str2);
-                    q0Var2.b(jk2Var2.d3(p0Var.d, p0Var.c));
+                    r0Var2.b(dl2Var2.d3(q0Var.d, q0Var.c));
                 }
             }
         };
-        y0Var.a.a(fu0Var);
-        y0Var.b.add(fu0Var);
-        linkedHashMap.put(str, y0Var);
-        return new z0(b00Var, str, jk2Var, (byte) 0);
+        z0Var.a.a(iu0Var);
+        z0Var.b.add(iu0Var);
+        linkedHashMap.put(str, z0Var);
+        return new k1(c00Var, str, dl2Var, (byte) 0);
     }
 
     @Override // android.app.Activity
@@ -342,23 +342,23 @@ public abstract class ComponentActivity extends Activity implements ve2, eo0, mt
         Iterator it = this.ll.iterator();
         it.getClass();
         while (it.hasNext()) {
-            ((h10) it.next()).accept(configuration);
+            ((i10) it.next()).accept(configuration);
         }
     }
 
     @Override // android.app.Activity
     public void onCreate(Bundle bundle) {
         this.f.d(bundle);
-        p10 p10Var = this.d;
-        p10Var.getClass();
-        p10Var.b = this;
-        Iterator it = p10Var.a.iterator();
+        q10 q10Var = this.d;
+        q10Var.getClass();
+        q10Var.b = this;
+        Iterator it = q10Var.a.iterator();
         while (it.hasNext()) {
-            ((sd1) it.next()).a(this);
+            ((xd1) it.next()).a(this);
         }
         jj(bundle);
-        int i = yq1.d;
-        wq1.b(this);
+        int i = er1.d;
+        cr1.b(this);
     }
 
     @Override // android.app.Activity, android.view.Window.Callback
@@ -371,7 +371,7 @@ public abstract class ComponentActivity extends Activity implements ve2, eo0, mt
         getMenuInflater();
         Iterator it = ((CopyOnWriteArrayList) this.e.e).iterator();
         while (it.hasNext()) {
-            ((bj0) it.next()).a.jj();
+            ((cj0) it.next()).a.jj();
         }
         return true;
     }
@@ -385,7 +385,7 @@ public abstract class ComponentActivity extends Activity implements ve2, eo0, mt
         if (i == 0) {
             Iterator it = ((CopyOnWriteArrayList) this.e.e).iterator();
             while (it.hasNext()) {
-                if (((bj0) it.next()).a.oo()) {
+                if (((cj0) it.next()).a.oo()) {
                     return true;
                 }
             }
@@ -403,7 +403,7 @@ public abstract class ComponentActivity extends Activity implements ve2, eo0, mt
             Iterator it = this.oo.iterator();
             it.getClass();
             while (it.hasNext()) {
-                ((h10) it.next()).accept(new m51(z));
+                ((i10) it.next()).accept(new r51(z));
             }
         } catch (Throwable th) {
             this.rr = false;
@@ -418,7 +418,7 @@ public abstract class ComponentActivity extends Activity implements ve2, eo0, mt
         Iterator it = this.nn.iterator();
         it.getClass();
         while (it.hasNext()) {
-            ((h10) it.next()).accept(intent);
+            ((i10) it.next()).accept(intent);
         }
     }
 
@@ -427,7 +427,7 @@ public abstract class ComponentActivity extends Activity implements ve2, eo0, mt
         menu.getClass();
         Iterator it = ((CopyOnWriteArrayList) this.e.e).iterator();
         while (it.hasNext()) {
-            ((bj0) it.next()).a.pp();
+            ((cj0) it.next()).a.pp();
         }
         super.onPanelClosed(i, menu);
     }
@@ -442,7 +442,7 @@ public abstract class ComponentActivity extends Activity implements ve2, eo0, mt
             Iterator it = this.pp.iterator();
             it.getClass();
             while (it.hasNext()) {
-                ((h10) it.next()).accept(new ph1(z));
+                ((i10) it.next()).accept(new uh1(z));
             }
         } catch (Throwable th) {
             this.ss = false;
@@ -459,7 +459,7 @@ public abstract class ComponentActivity extends Activity implements ve2, eo0, mt
         super.onPreparePanel(i, view, menu);
         Iterator it = ((CopyOnWriteArrayList) this.e.e).iterator();
         while (it.hasNext()) {
-            ((bj0) it.next()).a.ss();
+            ((cj0) it.next()).a.ss();
         }
         return true;
     }
@@ -476,26 +476,26 @@ public abstract class ComponentActivity extends Activity implements ve2, eo0, mt
 
     @Override // android.app.Activity
     public final Object onRetainNonConfigurationInstance() {
-        yz yzVar;
-        ue2 ue2Var = this.g;
-        if (ue2Var == null && (yzVar = (yz) getLastNonConfigurationInstance()) != null) {
-            ue2Var = yzVar.a;
+        a00 a00Var;
+        of2 of2Var = this.g;
+        if (of2Var == null && (a00Var = (a00) getLastNonConfigurationInstance()) != null) {
+            of2Var = a00Var.a;
         }
-        if (ue2Var == null) {
+        if (of2Var == null) {
             return null;
         }
-        yz yzVar2 = new yz();
-        yzVar2.a = ue2Var;
-        return yzVar2;
+        a00 a00Var2 = new a00();
+        a00Var2.a = of2Var;
+        return a00Var2;
     }
 
     @Override // android.app.Activity
     public void onSaveInstanceState(Bundle bundle) {
         bundle.getClass();
-        ku0 ku0Var = this.c;
-        if (ku0Var != null) {
-            ku0Var.c("setCurrentState");
-            ku0Var.e(bu0.e);
+        nu0 nu0Var = this.c;
+        if (nu0Var != null) {
+            nu0Var.c("setCurrentState");
+            nu0Var.e(eu0.e);
         }
         kk(bundle);
         this.f.e(bundle);
@@ -507,7 +507,7 @@ public abstract class ComponentActivity extends Activity implements ve2, eo0, mt
         Iterator it = this.mm.iterator();
         it.getClass();
         while (it.hasNext()) {
-            ((h10) it.next()).accept(Integer.valueOf(i));
+            ((i10) it.next()).accept(Integer.valueOf(i));
         }
     }
 
@@ -524,22 +524,22 @@ public abstract class ComponentActivity extends Activity implements ve2, eo0, mt
     @Override // android.app.Activity
     public final void reportFullyDrawn() {
         try {
-            if (jk2.b0()) {
-                jk2.h("reportFullyDrawn() for ComponentActivity");
+            if (dl2.b0()) {
+                dl2.h("reportFullyDrawn() for ComponentActivity");
             }
             super.reportFullyDrawn();
-            fk0 fk0Var = (fk0) this.ii.a();
-            synchronized (fk0Var.b) {
-                fk0Var.c = true;
-                ArrayList arrayList = fk0Var.d;
+            gk0 gk0Var = (gk0) this.ii.a();
+            synchronized (gk0Var.b) {
+                gk0Var.c = true;
+                ArrayList arrayList = gk0Var.d;
                 int size = arrayList.size();
                 int i = 0;
                 while (i < size) {
                     Object obj = arrayList.get(i);
                     i++;
-                    ((gk0) obj).a();
+                    ((hk0) obj).a();
                 }
-                fk0Var.d.clear();
+                gk0Var.d.clear();
             }
             Trace.endSection();
         } catch (Throwable th) {
@@ -607,7 +607,7 @@ public abstract class ComponentActivity extends Activity implements ve2, eo0, mt
         Iterator it = this.oo.iterator();
         it.getClass();
         while (it.hasNext()) {
-            ((h10) it.next()).accept(new m51(z));
+            ((i10) it.next()).accept(new r51(z));
         }
     }
 
@@ -619,7 +619,7 @@ public abstract class ComponentActivity extends Activity implements ve2, eo0, mt
         Iterator it = this.pp.iterator();
         it.getClass();
         while (it.hasNext()) {
-            ((h10) it.next()).accept(new ph1(z));
+            ((i10) it.next()).accept(new uh1(z));
         }
     }
 }

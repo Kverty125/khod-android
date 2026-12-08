@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="ch_goal_mate_n">
+        <item quantity="one">Поставьте мат в %d ход.</item>
+        <item quantity="few">Поставьте мат в %d хода.</item>
+        <item quantity="many">Поставьте мат в %d ходов.</item>
+        <item quantity="other">Поставьте мат в %d хода.</item>
+    </plurals>
+    <plurals name="chat_unread_count">
+        <item quantity="one">%d новое сообщение</item>
+        <item quantity="few">%d новых сообщения</item>
+        <item quantity="many">%d новых сообщений</item>
+        <item quantity="other">%d нового сообщения</item>
+    </plurals>
+    <plurals name="fb_streak">
+        <item quantity="one">%d день подряд</item>
+        <item quantity="few">%d дня подряд</item>
+        <item quantity="many">%d дней подряд</item>
+        <item quantity="other">%d дня подряд</item>
+    </plurals>
+    <plurals name="native_legal">
+        <item quantity="one">Допустимых продолжений у этой фигуры: %d. Выберите отмеченное поле.</item>
+        <item quantity="few">Допустимых продолжений у этой фигуры: %d. Выберите отмеченное поле.</item>
+        <item quantity="many">Допустимых продолжений у этой фигуры: %d. Выберите отмеченное поле.</item>
+        <item quantity="other">Допустимых продолжений у этой фигуры: %d. Выберите отмеченное поле.</item>
+    </plurals>
+    <plurals name="stats_saved_games">
+        <item quantity="one">Сохранено партий — %1$s</item>
+        <item quantity="few">Сохранено партий — %1$s</item>
+        <item quantity="many">Сохранено партий — %1$s</item>
+        <item quantity="other">Сохранено партий — %1$s</item>
+    </plurals>
+    <plurals name="teach_ahead_back_rank_1">
+        <item quantity="one">Через %1$d ход может сказаться слабость вашей последней горизонтали. Поможет форточка для короля.</item>
+        <item quantity="few">Через %1$d хода может сказаться слабость вашей последней горизонтали. Поможет форточка для короля.</item>
+        <item quantity="many">Через %1$d ходов может сказаться слабость вашей последней горизонтали. Поможет форточка для короля.</item>
+        <item quantity="other">Через %1$d хода может сказаться слабость вашей последней горизонтали. Поможет форточка для короля.</item>
+    </plurals>
+    <plurals name="teach_ahead_discovered_1">
+        <item quantity="one">Через %1$d ход соперник может провести вскрытое нападение. Проверьте линии его фигур.</item>
+        <item quantity="few">Через %1$d хода соперник может провести вскрытое нападение. Проверьте линии его фигур.</item>
+        <item quantity="many">Через %1$d ходов соперник может провести вскрытое нападение. Проверьте линии его фигур.</item>
+        <item quantity="other">Через %1$d хода соперник может провести вскрытое нападение. Проверьте линии его фигур.</item>
+    </plurals>
+    <plurals name="teach_ahead_fork_1">
+        <item quantity="one">Осторожно: через %1$d ход возможна вилка. Держите фигуры под защитой.</item>
+        <item quantity="few">Осторожно: через %1$d хода возможна вилка. Держите фигуры под защитой.</item>
+        <item quantity="many">Осторожно: через %1$d ходов возможна вилка. Держите фигуры под защитой.</item>
+        <item quantity="other">Осторожно: через %1$d хода возможна вилка. Держите фигуры под защитой.</item>
+    </plurals>
+    <plurals name="teach_ahead_fork_2">
+        <item quantity="one">Через %1$d ход на %2$s возможна вилка. Подготовьтесь к ней уже сейчас.</item>
+        <item quantity="few">Через %1$d хода на %2$s возможна вилка. Подготовьтесь к ней уже сейчас.</item>
+        <item quantity="many">Через %1$d ходов на %2$s возможна вилка. Подготовьтесь к ней уже сейчас.</item>
+        <item quantity="other">Через %1$d хода на %2$s возможна вилка. Подготовьтесь к ней уже сейчас.</item>
+    </plurals>
+    <plurals name="teach_ahead_mate_1">
+        <item quantity="one">Соперник готовит матовую атаку: мат возможен через %1$d ход.</item>
+        <item quantity="few">Соперник готовит матовую атаку: мат возможен через %1$d хода.</item>
+        <item quantity="many">Соперник готовит матовую атаку: мат возможен через %1$d ходов.</item>
+        <item quantity="other">Соперник готовит матовую атаку: мат возможен через %1$d хода.</item>
+    </plurals>
+    <plurals name="teach_ahead_pin_1">
+        <item quantity="one">Осторожно: через %1$d ход ваша фигура может попасть в связку. Следите за линиями к вашему королю и ферзю.</item>
+        <item quantity="few">Осторожно: через %1$d хода ваша фигура может попасть в связку. Следите за линиями к вашему королю и ферзю.</item>
+        <item quantity="many">Осторожно: через %1$d ходов ваша фигура может попасть в связку. Следите за линиями к вашему королю и ферзю.</item>
+        <item quantity="other">Осторожно: через %1$d хода ваша фигура может попасть в связку. Следите за линиями к вашему королю и ферзю.</item>
+    </plurals>
+    <plurals name="teach_ahead_skewer_1">
+        <item quantity="one">Через %1$d ход возможен сквозной удар по двум вашим фигурам на одной линии.</item>
+        <item quantity="few">Через %1$d хода возможен сквозной удар по двум вашим фигурам на одной линии.</item>
+        <item quantity="many">Через %1$d ходов возможен сквозной удар по двум вашим фигурам на одной линии.</item>
+        <item quantity="other">Через %1$d хода возможен сквозной удар по двум вашим фигурам на одной линии.</item>
+    </plurals>
+    <plurals name="teach_praise_found_1">
+        <item quantity="one">Нашли! Уже %1$d подряд.</item>
+        <item quantity="few">Нашли! Уже %1$d подряд.</item>
+        <item quantity="many">Нашли! Уже %1$d подряд.</item>
+        <item quantity="other">Нашли! Уже %1$d подряд.</item>
+    </plurals>
+    <plurals name="teach_summary_mistakes_1">
+        <item quantity="one">Прошлая партия: %1$d ошибка, на которой стоит учиться. Нажмите, чтобы увидеть главную идею.</item>
+        <item quantity="few">Прошлая партия: %1$d ошибки, на которых стоит учиться. Нажмите, чтобы увидеть главную идею.</item>
+        <item quantity="many">Прошлая партия: %1$d ошибок, на которых стоит учиться. Нажмите, чтобы увидеть главную идею.</item>
+        <item quantity="other">Прошлая партия: %1$d ошибки, на которых стоит учиться. Нажмите, чтобы увидеть главную идею.</item>
+    </plurals>
+</resources>

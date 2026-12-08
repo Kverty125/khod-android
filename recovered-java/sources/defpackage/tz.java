@@ -1,27 +1,30 @@
 package defpackage;
 
-import android.window.OnBackInvokedDispatcher;
 import androidx.activity.ComponentActivity;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class tz implements fu0 {
-    public final /* synthetic */ od1 c;
+public final /* synthetic */ class tz implements Runnable {
+    public final /* synthetic */ byte c;
     public final /* synthetic */ ComponentActivity d;
 
-    public /* synthetic */ tz(od1 od1Var, ComponentActivity componentActivity) {
-        this.c = od1Var;
+    public /* synthetic */ tz(ComponentActivity componentActivity, byte b) {
+        this.c = b;
         this.d = componentActivity;
     }
 
-    @Override // defpackage.fu0
-    public final void g(iu0 iu0Var, au0 au0Var) {
-        int i = ComponentActivity.uu;
-        if (au0Var == au0.ON_CREATE) {
-            OnBackInvokedDispatcher onBackInvokedDispatcherA = f1.a(this.d);
-            od1 od1Var = this.c;
-            od1Var.e = onBackInvokedDispatcherA;
-            od1Var.d(od1Var.g);
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.c;
+        ComponentActivity componentActivity = this.d;
+        switch (b) {
+            case 0:
+                int i = ComponentActivity.uu;
+                componentActivity.invalidateOptionsMenu();
+                break;
+            default:
+                ComponentActivity.ii(componentActivity);
+                break;
         }
     }
 }

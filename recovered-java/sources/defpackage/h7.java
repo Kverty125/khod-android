@@ -1,61 +1,61 @@
 package defpackage;
 
-import android.R;
 import android.content.Context;
-import android.util.AttributeSet;
+import android.content.ContextWrapper;
 import android.view.View;
-import java.lang.reflect.Constructor;
+import java.lang.reflect.InvocationTargetException;
+import java.lang.reflect.Method;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public class h7 {
-    public static final Class[] b = {Context.class, AttributeSet.class};
-    public static final int[] c = {R.attr.onClick};
-    public static final int[] d = {R.attr.accessibilityHeading};
-    public static final int[] e = {R.attr.accessibilityPaneTitle};
-    public static final int[] f = {R.attr.screenReaderFocusable};
-    public static final String[] g = {"android.widget.", "android.view.", "android.webkit."};
-    public static final nx1 h = new nx1(0);
-    public final Object[] a = new Object[2];
+public final class h7 implements View.OnClickListener {
+    public final View c;
+    public final String d;
+    public Method e;
+    public Context f;
 
-    public m4 a(Context context, AttributeSet attributeSet) {
-        return new m4(context, attributeSet);
+    public h7(View view, String str) {
+        this.c = view;
+        this.d = str;
     }
 
-    public n4 b(Context context, AttributeSet attributeSet) {
-        return new n4(context, attributeSet, com.aero.khod.R.attr.buttonStyle);
-    }
-
-    public p4 c(Context context, AttributeSet attributeSet) {
-        return new p4(context, attributeSet);
-    }
-
-    public z5 d(Context context, AttributeSet attributeSet) {
-        return new z5(context, attributeSet);
-    }
-
-    public z6 e(Context context, AttributeSet attributeSet) {
-        return new z6(context, attributeSet);
-    }
-
-    public final View f(Context context, String str, String str2) {
-        String strConcat;
-        nx1 nx1Var = h;
-        Constructor constructor = (Constructor) nx1Var.get(str);
-        if (constructor == null) {
-            if (str2 != null) {
-                try {
-                    strConcat = str2.concat(str);
-                } catch (Exception unused) {
-                    return null;
+    @Override // android.view.View.OnClickListener
+    public final void onClick(View view) {
+        String str;
+        Method method;
+        Method method2 = this.e;
+        if (method2 == null) {
+            View view2 = this.c;
+            Context context = view2.getContext();
+            while (true) {
+                String str2 = this.d;
+                if (context == null) {
+                    int id = view2.getId();
+                    if (id == -1) {
+                        str = "";
+                    } else {
+                        str = " with id '" + view2.getContext().getResources().getResourceEntryName(id) + "'";
+                    }
+                    throw new IllegalStateException("Could not find method " + str2 + "(View) in a parent or ancestor Context for android:onClick attribute defined on view " + view2.getClass() + str);
                 }
-            } else {
-                strConcat = str;
+                try {
+                    if (!context.isRestricted() && (method = context.getClass().getMethod(str2, View.class)) != null) {
+                        this.e = method;
+                        this.f = context;
+                        method2 = method;
+                        break;
+                    }
+                } catch (NoSuchMethodException unused) {
+                }
+                context = context instanceof ContextWrapper ? ((ContextWrapper) context).getBaseContext() : null;
             }
-            constructor = Class.forName(strConcat, false, context.getClassLoader()).asSubclass(View.class).getConstructor(b);
-            nx1Var.put(str, constructor);
         }
-        constructor.setAccessible(true);
-        return (View) constructor.newInstance(this.a);
+        try {
+            method2.invoke(this.f, view);
+        } catch (IllegalAccessException e) {
+            throw new IllegalStateException("Could not execute non-public method for android:onClick", e);
+        } catch (InvocationTargetException e2) {
+            throw new IllegalStateException("Could not execute method for android:onClick", e2);
+        }
     }
 }

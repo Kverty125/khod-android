@@ -1,167 +1,97 @@
-.class public final enum Lai1;
-.super Ljava/lang/Enum;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final Lai1;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# static fields
-.field public static final enum c:Lai1;
+# instance fields
+.field public final a:I
 
-.field public static final enum d:Lai1;
+.field public final b:I
 
-.field public static final enum e:Lai1;
+.field public final c:[F
 
-.field public static final enum f:Lai1;
+.field public final d:I
 
-.field public static final synthetic g:[Lai1;
+.field public final e:[F
+
+.field public final f:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 6
+.method public constructor <init>(II[FI[FI)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lai1;
+    invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    const-string v1, "PIECE"
-
     .line 4
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 5
-    const/4 v2, 0x0
-
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 7
+    iput p1, p0, Lai1;->a:I
+
     .line 8
     .line 9
-    sput-object v0, Lai1;->c:Lai1;
+    iput p2, p0, Lai1;->b:I
 
     .line 10
     .line 11
-    new-instance v1, Lai1;
+    iput-object p3, p0, Lai1;->c:[F
 
     .line 12
     .line 13
-    const-string v2, "SCAN"
+    iput p4, p0, Lai1;->d:I
 
     .line 14
     .line 15
-    const/4 v3, 0x1
+    iput-object p5, p0, Lai1;->e:[F
 
     .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 17
+    iput p6, p0, Lai1;->f:I
+
     .line 18
     .line 19
-    sput-object v1, Lai1;->d:Lai1;
-
-    .line 20
-    .line 21
-    new-instance v2, Lai1;
-
-    .line 22
-    .line 23
-    const-string v3, "CHECK"
-
-    .line 24
-    .line 25
-    const/4 v4, 0x2
-
-    .line 26
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 27
-    .line 28
-    .line 29
-    sput-object v2, Lai1;->e:Lai1;
-
-    .line 30
-    .line 31
-    new-instance v3, Lai1;
-
-    .line 32
-    .line 33
-    const-string v4, "ALERT"
-
-    .line 34
-    .line 35
-    const/4 v5, 0x3
-
-    .line 36
-    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 37
-    .line 38
-    .line 39
-    sput-object v3, Lai1;->f:Lai1;
-
-    .line 40
-    .line 41
-    filled-new-array {v0, v1, v2, v3}, [Lai1;
-
-    .line 42
-    .line 43
-    .line 44
-    move-result-object v0
-
-    .line 45
-    sput-object v0, Lai1;->g:[Lai1;
-
-    .line 46
-    .line 47
-    invoke-static {v0}, Lr40;->qq([Ljava/lang/Enum;)Lhd0;
-
-    .line 48
-    .line 49
-    .line 50
     return-void
 .end method
 
-.method public static valueOf(Ljava/lang/String;)Lai1;
+
+# virtual methods
+.method public final a()Z
     .locals 1
 
     .line 1
-    const-class v0, Lai1;
+    const/4 v0, 0x3
 
     .line 2
-    .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    iget p0, p0, Lai1;->d:I
 
+    .line 3
     .line 4
+    if-eq p0, v0, :cond_0
+
     .line 5
     .line 6
-    move-result-object p0
+    const/4 v0, 0x4
 
     .line 7
-    check-cast p0, Lai1;
+    if-eq p0, v0, :cond_0
 
     .line 8
     .line 9
-    return-object p0
-.end method
+    const/4 p0, 0x0
 
-.method public static values()[Lai1;
-    .locals 1
+    .line 10
+    return p0
 
-    .line 1
-    sget-object v0, Lai1;->g:[Lai1;
+    .line 11
+    :cond_0
+    const/4 p0, 0x1
 
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    check-cast v0, [Lai1;
-
-    .line 8
-    .line 9
-    return-object v0
+    .line 12
+    return p0
 .end method

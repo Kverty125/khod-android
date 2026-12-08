@@ -1,261 +1,48 @@
 .class public final Lr9;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Landroid/view/WindowManager;
 
 
 # instance fields
-.field public a:Z
+.field public final synthetic c:Landroid/view/WindowManager;
 
-.field public b:Ljava/lang/Object;
+.field public final synthetic d:Landroid/view/WindowManager;
+
+.field public final synthetic e:Landroid/content/Context;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;)V
-    .locals 0
-
-    .line 9
-    iput-object p1, p0, Lr9;->b:Ljava/lang/Object;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Ljava/lang/Object;Z)V
+.method public constructor <init>(Landroid/view/WindowManager;Landroid/content/Context;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lr9;->b:Ljava/lang/Object;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-boolean p2, p0, Lr9;->a:Z
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lr9;->d:Landroid/view/WindowManager;
 
+    .line 5
     .line 6
+    iput-object p2, p0, Lr9;->e:Landroid/content/Context;
+
     .line 7
     .line 8
-    return-void
-.end method
+    iput-object p1, p0, Lr9;->c:Landroid/view/WindowManager;
 
-.method public constructor <init>(Lrn0;Z)V
-    .locals 0
-
+    .line 9
     .line 10
-    invoke-direct {p0, p1}, Lr9;-><init>(Ljava/lang/Object;)V
-
-    .line 11
-    iput-boolean p2, p0, Lr9;->a:Z
-
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Z
-    .locals 0
-
-    .line 1
-    iget-boolean p0, p0, Lr9;->a:Z
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final b(Ljava/lang/String;I)Z
+.method public final addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
     .locals 6
-
-    .line 1
-    if-ltz p2, :cond_6
-
-    .line 2
-    .line 3
-    invoke-virtual {p1}, Ljava/lang/String;->length()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    sub-int/2addr v0, p2
-
-    .line 8
-    if-ltz v0, :cond_6
-
-    .line 9
-    .line 10
-    iget-object v0, p0, Lr9;->b:Ljava/lang/Object;
-
-    .line 11
-    .line 12
-    check-cast v0, Lrn0;
-
-    .line 13
-    .line 14
-    if-nez v0, :cond_0
-
-    .line 15
-    .line 16
-    invoke-virtual {p0}, Lr9;->a()Z
-
-    .line 17
-    .line 18
-    .line 19
-    move-result p0
-
-    .line 20
-    return p0
-
-    .line 21
-    :cond_0
-    const/4 v0, 0x0
-
-    .line 22
-    const/4 v1, 0x2
-
-    .line 23
-    move v2, v0
-
-    .line 24
-    move v3, v1
-
-    .line 25
-    :goto_0
-    const/4 v4, 0x1
-
-    .line 26
-    if-ge v2, p2, :cond_3
-
-    .line 27
-    .line 28
-    if-ne v3, v1, :cond_3
-
-    .line 29
-    .line 30
-    invoke-virtual {p1, v2}, Ljava/lang/String;->charAt(I)C
-
-    .line 31
-    .line 32
-    .line 33
-    move-result v3
-
-    .line 34
-    invoke-static {v3}, Ljava/lang/Character;->getDirectionality(C)B
-
-    .line 35
-    .line 36
-    .line 37
-    move-result v3
-
-    .line 38
-    sget-object v5, Lm72;->a:Lr9;
-
-    .line 39
-    .line 40
-    if-eqz v3, :cond_2
-
-    .line 41
-    .line 42
-    if-eq v3, v4, :cond_1
-
-    .line 43
-    .line 44
-    if-eq v3, v1, :cond_1
-
-    .line 45
-    .line 46
-    packed-switch v3, :pswitch_data_0
-
-    .line 47
-    .line 48
-    .line 49
-    move v3, v1
-
-    .line 50
-    goto :goto_1
-
-    .line 51
-    :cond_1
-    :pswitch_0
-    move v3, v0
-
-    .line 52
-    goto :goto_1
-
-    .line 53
-    :cond_2
-    :pswitch_1
-    move v3, v4
-
-    .line 54
-    :goto_1
-    add-int/lit8 v2, v2, 0x1
-
-    .line 55
-    .line 56
-    goto :goto_0
-
-    .line 57
-    :cond_3
-    if-eqz v3, :cond_5
-
-    .line 58
-    .line 59
-    if-eq v3, v4, :cond_4
-
-    .line 60
-    .line 61
-    invoke-virtual {p0}, Lr9;->a()Z
-
-    .line 62
-    .line 63
-    .line 64
-    move-result p0
-
-    .line 65
-    return p0
-
-    .line 66
-    :cond_4
-    return v0
-
-    .line 67
-    :cond_5
-    return v4
-
-    .line 68
-    :cond_6
-    new-instance p0, Ljava/lang/IllegalArgumentException;
-
-    .line 69
-    .line 70
-    invoke-direct {p0}, Ljava/lang/IllegalArgumentException;-><init>()V
-
-    .line 71
-    .line 72
-    .line 73
-    throw p0
-
-    .line 74
-    nop
-
-    .line 75
-    :pswitch_data_0
-    .packed-switch 0xe
-        :pswitch_1
-        :pswitch_1
-        :pswitch_0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final c(Ljava/lang/String;)Z
-    .locals 3
 
     .line 1
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -263,55 +50,304 @@
     .line 2
     .line 3
     .line 4
-    sget-object v0, Lih;->a:Lgq1;
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 5
     .line 6
-    invoke-static {p1}, Lih;->tt(Ljava/lang/String;)Lwg;
-
     .line 7
+    sget-object v0, Ls9;->a:Ls9;
+
     .line 8
     .line 9
-    move-result-object p1
+    invoke-static {}, Ls9;->f()V
 
     .line 10
-    if-eqz p1, :cond_0
-
     .line 11
     .line 12
-    invoke-static {p1}, Lrn0;->go(Lwg;)I
+    invoke-virtual {p1, p2}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 13
     .line 14
     .line 15
-    move-result v0
+    iget-object p2, p0, Lr9;->e:Landroid/content/Context;
 
     .line 16
-    iget-object v1, p0, Lr9;->b:Ljava/lang/Object;
+    .line 17
+    invoke-static {p1, p2}, Ls9;->a(Landroid/view/View;Landroid/content/Context;)V
+
+    .line 18
+    .line 19
+    .line 20
+    sget-object v0, Ls9;->b:Lmq;
+
+    .line 21
+    .line 22
+    new-instance v1, Lo9;
+
+    .line 23
+    .line 24
+    new-instance v2, Lp9;
+
+    .line 25
+    .line 26
+    iget-object p0, p0, Lr9;->d:Landroid/view/WindowManager;
+
+    .line 27
+    .line 28
+    const/4 v3, 0x0
+
+    .line 29
+    invoke-direct {v2, p0, p1, p2, v3}, Lp9;-><init>(Landroid/view/WindowManager;Landroid/view/View;Landroid/content/Context;B)V
+
+    .line 30
+    .line 31
+    .line 32
+    new-instance v4, Lq9;
+
+    .line 33
+    .line 34
+    invoke-direct {v4, p0, p1, v3}, Lq9;-><init>(Landroid/view/WindowManager;Landroid/view/View;B)V
+
+    .line 35
+    .line 36
+    .line 37
+    new-instance v3, Lq9;
+
+    .line 38
+    .line 39
+    const/4 v5, 0x1
+
+    .line 40
+    invoke-direct {v3, p0, p1, v5}, Lq9;-><init>(Landroid/view/WindowManager;Landroid/view/View;B)V
+
+    .line 41
+    .line 42
+    .line 43
+    invoke-direct {v1, p2, v2, v4, v3}, Lo9;-><init>(Landroid/content/Context;Lhk0;Lhk0;Lhk0;)V
+
+    .line 44
+    .line 45
+    .line 46
+    iget-object p0, v0, Lmq;->h:Ljava/lang/Object;
+
+    .line 47
+    .line 48
+    check-cast p0, Ljava/util/LinkedHashMap;
+
+    .line 49
+    .line 50
+    invoke-interface {p0, p1}, Ljava/util/Map;->containsKey(Ljava/lang/Object;)Z
+
+    .line 51
+    .line 52
+    .line 53
+    move-result v2
+
+    .line 54
+    if-nez v2, :cond_1
+
+    .line 55
+    .line 56
+    iget-boolean v2, v0, Lmq;->c:Z
+
+    .line 57
+    .line 58
+    if-nez v2, :cond_0
+
+    .line 59
+    .line 60
+    iget-object v2, v0, Lmq;->d:Ljava/lang/Object;
+
+    .line 61
+    .line 62
+    check-cast v2, Lc8;
+
+    .line 63
+    .line 64
+    invoke-virtual {v2, p1, v1}, Lc8;->g(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 65
+    .line 66
+    .line 67
+    :cond_0
+    new-instance v2, Lyg1;
+
+    .line 68
+    .line 69
+    iget-boolean v0, v0, Lmq;->c:Z
+
+    .line 70
+    .line 71
+    xor-int/2addr v0, v5
+
+    .line 72
+    invoke-direct {v2}, Ljava/lang/Object;-><init>()V
+
+    .line 73
+    .line 74
+    .line 75
+    iput-object v1, v2, Lyg1;->a:Lo9;
+
+    .line 76
+    .line 77
+    iput-boolean v0, v2, Lyg1;->b:Z
+
+    .line 78
+    .line 79
+    invoke-interface {p0, p1, v2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 80
+    .line 81
+    .line 82
+    goto :goto_0
+
+    .line 83
+    :cond_1
+    const-string p0, "Window already registered"
+
+    .line 84
+    .line 85
+    invoke-static {p0}, Ln40;->f(Ljava/lang/String;)V
+
+    .line 86
+    .line 87
+    .line 88
+    :goto_0
+    sget-object p0, Ls9;->c:Ljava/util/LinkedHashMap;
+
+    .line 89
+    .line 90
+    invoke-interface {p0, p1, p2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 91
+    .line 92
+    .line 93
+    return-void
+.end method
+
+.method public final getCurrentWindowMetrics()Landroid/view/WindowMetrics;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lr9;->d:Landroid/view/WindowManager;
+
+    .line 2
+    .line 3
+    invoke-static {p0}, Ld1;->xx(Landroid/view/WindowManager;)Landroid/view/WindowMetrics;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    return-object p0
+.end method
+
+.method public final getDefaultDisplay()Landroid/view/Display;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lr9;->c:Landroid/view/WindowManager;
+
+    .line 2
+    .line 3
+    invoke-interface {p0}, Landroid/view/WindowManager;->getDefaultDisplay()Landroid/view/Display;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
+.end method
+
+.method public final getMaximumWindowMetrics()Landroid/view/WindowMetrics;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lr9;->d:Landroid/view/WindowManager;
+
+    .line 2
+    .line 3
+    invoke-static {p0}, Ld1;->ii(Landroid/view/WindowManager;)Landroid/view/WindowMetrics;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    return-object p0
+.end method
+
+.method public final removeView(Landroid/view/View;)V
+    .locals 2
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    sget-object p0, Ls9;->a:Ls9;
+
+    .line 5
+    .line 6
+    invoke-static {}, Ls9;->f()V
+
+    .line 7
+    .line 8
+    .line 9
+    sget-object p0, Ls9;->c:Ljava/util/LinkedHashMap;
+
+    .line 10
+    .line 11
+    invoke-virtual {p0, p1}, Ljava/util/AbstractMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 12
+    .line 13
+    .line 14
+    sget-object p0, Ls9;->b:Lmq;
+
+    .line 15
+    .line 16
+    iget-object v0, p0, Lmq;->h:Ljava/lang/Object;
 
     .line 17
     .line 18
-    check-cast v1, Ljava/lang/Integer;
+    check-cast v0, Ljava/util/LinkedHashMap;
 
     .line 19
     .line 20
-    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-virtual {v0, p1}, Ljava/util/AbstractMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 21
     .line 22
     .line 23
-    move-result-object v2
+    move-result-object v0
 
     .line 24
-    iput-object v2, p0, Lr9;->b:Ljava/lang/Object;
+    check-cast v0, Lyg1;
 
     .line 25
     .line 26
-    iget-boolean v2, p0, Lr9;->a:Z
+    if-eqz v0, :cond_0
 
     .line 27
     .line 28
-    if-nez v2, :cond_0
+    iget-boolean v1, v0, Lyg1;->b:Z
 
     .line 29
     .line 30
@@ -319,144 +355,270 @@
 
     .line 31
     .line 32
-    invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
+    iget-object p0, p0, Lmq;->e:Ljava/lang/Object;
 
     .line 33
     .line 34
-    .line 35
-    move-result v1
+    check-cast p0, Lc8;
 
+    .line 35
     .line 36
-    const/16 v2, 0x8
+    iget-object v0, v0, Lyg1;->a:Lo9;
 
     .line 37
     .line 38
-    if-le v1, v2, :cond_0
+    invoke-virtual {p0, p1, v0}, Lc8;->g(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 39
     .line 40
-    if-gt v0, v2, :cond_0
-
     .line 41
-    .line 42
-    invoke-virtual {p1}, Lwg;->pp()Z
-
-    .line 43
-    .line 44
-    .line 45
-    move-result v0
-
-    .line 46
-    if-nez v0, :cond_0
-
-    .line 47
-    .line 48
-    invoke-static {p1}, Lv41;->ss(Lwg;)Ljava/util/LinkedList;
-
-    .line 49
-    .line 50
-    .line 51
-    move-result-object p1
-
-    .line 52
-    invoke-interface {p1}, Ljava/util/List;->isEmpty()Z
-
-    .line 53
-    .line 54
-    .line 55
-    move-result p1
-
-    .line 56
-    if-nez p1, :cond_0
-
-    .line 57
-    .line 58
-    const/4 p1, 0x1
-
-    .line 59
-    iput-boolean p1, p0, Lr9;->a:Z
-
-    .line 60
-    .line 61
-    return p1
-
-    .line 62
     :cond_0
-    const/4 p0, 0x0
-
-    .line 63
-    return p0
+    return-void
 .end method
 
-.method public final d(Lus2;)V
-    .locals 3
+.method public final removeViewImmediate(Landroid/view/View;)V
+    .locals 0
 
     .line 1
-    iget-boolean v0, p0, Lr9;->a:Z
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    const/4 v1, 0x5
-
     .line 4
-    const-string v2, "BillingLogger"
+    invoke-virtual {p0, p1}, Lr9;->removeView(Landroid/view/View;)V
 
     .line 5
     .line 6
-    if-eqz v0, :cond_0
-
     .line 7
+    return-void
+.end method
+
+.method public final updateViewLayout(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+    .locals 7
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 5
+    .line 6
+    .line 7
+    sget-object v0, Ls9;->a:Ls9;
+
     .line 8
-    sget p0, Lwn2;->a:I
-
     .line 9
-    .line 10
-    invoke-static {v2, v1}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
+    invoke-static {}, Ls9;->f()V
 
+    .line 10
     .line 11
     .line 12
-    .line 13
-    return-void
+    instance-of v0, p2, Landroid/view/WindowManager$LayoutParams;
 
+    .line 13
     .line 14
-    :cond_0
-    :try_start_0
-    iget-object p0, p0, Lr9;->b:Ljava/lang/Object;
+    iget-object v1, p0, Lr9;->e:Landroid/content/Context;
 
     .line 15
     .line 16
-    check-cast p0, Lda2;
+    if-eqz v0, :cond_1
 
     .line 17
     .line 18
-    new-instance v0, Lqb;
+    move-object v0, p2
 
     .line 19
-    .line 20
-    invoke-direct {v0, p1}, Lqb;-><init>(Lus2;)V
+    check-cast v0, Landroid/view/WindowManager$LayoutParams;
 
+    .line 20
     .line 21
+    iget v2, v0, Landroid/view/WindowManager$LayoutParams;->flags:I
+
     .line 22
     .line 23
-    invoke-virtual {p0, v0}, Lda2;->b(Lqb;)V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 24
     .line 25
     .line 26
-    return-void
+    const-string v3, "chess_prefs"
 
     .line 27
-    :catchall_0
-    sget p0, Lwn2;->a:I
-
     .line 28
+    const/4 v4, 0x0
+
     .line 29
-    invoke-static {v2, v1}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
+    invoke-virtual {v1, v3, v4}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
 
     .line 30
     .line 31
     .line 32
+    move-result-object v3
+
+    .line 33
+    const-string v5, "hideInRecordings"
+
+    .line 34
+    .line 35
+    invoke-interface {v3, v5, v4}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+
+    .line 36
+    .line 37
+    .line 38
+    move-result v3
+
+    .line 39
+    sget v4, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    .line 40
+    .line 41
+    if-eqz v3, :cond_0
+
+    .line 42
+    .line 43
+    const/16 v3, 0x22
+
+    .line 44
+    .line 45
+    if-lt v4, v3, :cond_0
+
+    .line 46
+    .line 47
+    or-int/lit16 v2, v2, 0x2000
+
+    .line 48
+    .line 49
+    goto :goto_0
+
+    .line 50
+    :cond_0
+    and-int/lit16 v2, v2, -0x2001
+
+    .line 51
+    .line 52
+    :goto_0
+    iput v2, v0, Landroid/view/WindowManager$LayoutParams;->flags:I
+
+    .line 53
+    .line 54
+    :cond_1
+    sget-object v0, Ls9;->b:Lmq;
+
+    .line 55
+    .line 56
+    new-instance v2, Lo9;
+
+    .line 57
+    .line 58
+    new-instance v3, Lp9;
+
+    .line 59
+    .line 60
+    const/4 v4, 0x1
+
+    .line 61
+    iget-object p0, p0, Lr9;->d:Landroid/view/WindowManager;
+
+    .line 62
+    .line 63
+    invoke-direct {v3, p0, p1, v1, v4}, Lp9;-><init>(Landroid/view/WindowManager;Landroid/view/View;Landroid/content/Context;B)V
+
+    .line 64
+    .line 65
+    .line 66
+    new-instance v4, Lq9;
+
+    .line 67
+    .line 68
+    const/4 v5, 0x2
+
+    .line 69
+    invoke-direct {v4, p0, p1, v5}, Lq9;-><init>(Landroid/view/WindowManager;Landroid/view/View;B)V
+
+    .line 70
+    .line 71
+    .line 72
+    new-instance v5, Lq9;
+
+    .line 73
+    .line 74
+    const/4 v6, 0x3
+
+    .line 75
+    invoke-direct {v5, p0, p1, v6}, Lq9;-><init>(Landroid/view/WindowManager;Landroid/view/View;B)V
+
+    .line 76
+    .line 77
+    .line 78
+    invoke-direct {v2, v1, v3, v4, v5}, Lo9;-><init>(Landroid/content/Context;Lhk0;Lhk0;Lhk0;)V
+
+    .line 79
+    .line 80
+    .line 81
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 82
+    .line 83
+    .line 84
+    iget-object v0, v0, Lmq;->h:Ljava/lang/Object;
+
+    .line 85
+    .line 86
+    check-cast v0, Ljava/util/LinkedHashMap;
+
+    .line 87
+    .line 88
+    invoke-virtual {v0, p1}, Ljava/util/LinkedHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 89
+    .line 90
+    .line 91
+    move-result-object v0
+
+    .line 92
+    check-cast v0, Lyg1;
+
+    .line 93
+    .line 94
+    if-eqz v0, :cond_3
+
+    .line 95
+    .line 96
+    iget-boolean v3, v0, Lyg1;->b:Z
+
+    .line 97
+    .line 98
+    if-eqz v3, :cond_2
+
+    .line 99
+    .line 100
+    invoke-interface {p0, p1, p2}, Landroid/view/ViewManager;->updateViewLayout(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 101
+    .line 102
+    .line 103
+    :cond_2
+    iput-object v2, v0, Lyg1;->a:Lo9;
+
+    .line 104
+    .line 105
+    :cond_3
+    invoke-virtual {p1, p2}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 106
+    .line 107
+    .line 108
+    sget-object p0, Ls9;->c:Ljava/util/LinkedHashMap;
+
+    .line 109
+    .line 110
+    invoke-interface {p0, p1, v1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 111
+    .line 112
+    .line 113
     return-void
 .end method

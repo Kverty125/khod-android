@@ -1,38 +1,24 @@
 package defpackage;
 
-import java.util.List;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class eg {
-    public final ve a;
-    public final Object b;
-    public final List c;
+    public int a;
+    public int b;
+    public String c;
 
-    public eg(ve veVar, Object obj, List list) {
-        this.a = veVar;
-        this.b = obj;
-        this.c = list;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof eg)) {
-            return false;
-        }
-        eg egVar = (eg) obj;
-        return this.a == egVar.a && yq0.a(this.b, egVar.b) && this.c.equals(egVar.c);
-    }
-
-    public final int hashCode() {
-        int iHashCode = this.a.hashCode() * 31;
-        Object obj = this.b;
-        return this.c.hashCode() + ((iHashCode + (obj == null ? 0 : obj.hashCode())) * 31);
+    public static dg a() {
+        dg dgVar = new dg();
+        dgVar.b = 0;
+        dgVar.c = "";
+        return dgVar;
     }
 
     public final String toString() {
-        return "Entitlement(state=" + this.a + ", granted=" + this.b + ", toAcknowledge=" + this.c + ")";
+        int i = this.a;
+        int i2 = qo2.a;
+        cp2 cp2Var = zn2.e;
+        Integer numValueOf = Integer.valueOf(i);
+        return ty1.nn("Response Code: ", (!cp2Var.containsKey(numValueOf) ? zn2.d : (zn2) cp2Var.get(numValueOf)).toString(), ", Debug Message: ", this.c);
     }
 }

@@ -1,44 +1,39 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class wk1 {
-    public static final wk1 c;
-    public static final wk1 d;
-    public static final wk1 e;
-    public static final wk1 f;
-    public static final wk1 g;
-    public static final wk1 h;
-    public static final wk1 ii;
-    public static final /* synthetic */ wk1[] jj;
+public final class wk1 extends dl2 {
+    public final String ll;
+    public final boolean mm;
+    public final boolean nn;
 
-    static {
-        wk1 wk1Var = new wk1("NONE", 0);
-        c = wk1Var;
-        wk1 wk1Var2 = new wk1("SAME", 1);
-        d = wk1Var2;
-        wk1 wk1Var3 = new wk1("JUMP", 2);
-        e = wk1Var3;
-        wk1 wk1Var4 = new wk1("LATE", 3);
-        f = wk1Var4;
-        wk1 wk1Var5 = new wk1("SKIPPED", 4);
-        g = wk1Var5;
-        wk1 wk1Var6 = new wk1("MISS", 5);
-        h = wk1Var6;
-        wk1 wk1Var7 = new wk1("HIT", 6);
-        ii = wk1Var7;
-        wk1[] wk1VarArr = {wk1Var, wk1Var2, wk1Var3, wk1Var4, wk1Var5, wk1Var6, wk1Var7};
-        jj = wk1VarArr;
-        r40.qq(wk1VarArr);
+    public wk1(String str, boolean z, boolean z2) {
+        this.ll = str;
+        this.mm = z;
+        this.nn = z2;
     }
 
-    public static wk1 valueOf(String str) {
-        return (wk1) Enum.valueOf(wk1.class, str);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof wk1)) {
+            return false;
+        }
+        wk1 wk1Var = (wk1) obj;
+        return this.ll.equals(wk1Var.ll) && this.mm == wk1Var.mm && this.nn == wk1Var.nn;
     }
 
-    public static wk1[] values() {
-        return (wk1[]) jj.clone();
+    public final int hashCode() {
+        return Boolean.hashCode(this.nn) + ty1.e(this.ll.hashCode() * 31, 31, this.mm);
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("Missed(answer=");
+        sb.append(this.ll);
+        sb.append(", legal=");
+        sb.append(this.mm);
+        sb.append(", performed=");
+        return ty1.qq(sb, this.nn, ")");
     }
 }

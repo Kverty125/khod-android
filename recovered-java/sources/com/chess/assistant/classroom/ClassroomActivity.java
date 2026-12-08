@@ -17,101 +17,101 @@ import androidx.activity.EdgeToEdge;
 import com.aero.khod.R;
 import com.chess.assistant.classroom.ClassroomActivity;
 import com.google.android.material.button.MaterialButton;
-import defpackage.a9;
+import defpackage.a72;
+import defpackage.aa0;
+import defpackage.ao2;
 import defpackage.ay;
-import defpackage.az;
-import defpackage.bb2;
-import defpackage.bi;
-import defpackage.cq1;
-import defpackage.de2;
-import defpackage.dq;
-import defpackage.dy;
-import defpackage.e02;
+import defpackage.bz;
+import defpackage.c9;
+import defpackage.cp1;
+import defpackage.cy;
+import defpackage.d62;
+import defpackage.dh1;
+import defpackage.di;
 import defpackage.e61;
-import defpackage.ex;
-import defpackage.f4;
-import defpackage.f9;
-import defpackage.fr0;
-import defpackage.fy;
-import defpackage.fy1;
-import defpackage.gj;
-import defpackage.gk0;
-import defpackage.gn2;
-import defpackage.gr0;
+import defpackage.en2;
+import defpackage.ey;
+import defpackage.ff2;
+import defpackage.fq;
+import defpackage.fx;
+import defpackage.g4;
 import defpackage.gy;
-import defpackage.h4;
-import defpackage.ho1;
+import defpackage.h9;
+import defpackage.hk0;
 import defpackage.hr0;
 import defpackage.hy;
 import defpackage.i1;
-import defpackage.i41;
-import defpackage.ib0;
+import defpackage.i4;
 import defpackage.ii;
+import defpackage.ij;
+import defpackage.iq1;
 import defpackage.ir0;
 import defpackage.iy;
-import defpackage.j62;
-import defpackage.j8;
+import defpackage.j12;
+import defpackage.j61;
+import defpackage.jb0;
 import defpackage.jr0;
-import defpackage.k62;
-import defpackage.km2;
-import defpackage.kw0;
-import defpackage.kx;
-import defpackage.l2;
-import defpackage.l4;
-import defpackage.le2;
-import defpackage.lw0;
+import defpackage.jy;
+import defpackage.k0;
+import defpackage.k1;
+import defpackage.k12;
+import defpackage.kk2;
+import defpackage.kr0;
+import defpackage.l12;
+import defpackage.l8;
+import defpackage.lr0;
 import defpackage.lx;
-import defpackage.m40;
-import defpackage.ma;
-import defpackage.ms1;
+import defpackage.m12;
+import defpackage.m2;
+import defpackage.m4;
+import defpackage.m82;
 import defpackage.mx;
-import defpackage.n52;
-import defpackage.na;
-import defpackage.ns1;
+import defpackage.n40;
+import defpackage.n41;
+import defpackage.no1;
+import defpackage.nw0;
 import defpackage.nx;
-import defpackage.o0;
-import defpackage.o2;
-import defpackage.ok;
-import defpackage.or1;
-import defpackage.px;
-import defpackage.qj2;
-import defpackage.qr1;
+import defpackage.oa;
+import defpackage.ow0;
+import defpackage.ox;
+import defpackage.p0;
+import defpackage.p2;
+import defpackage.pa;
+import defpackage.qk;
 import defpackage.qx;
-import defpackage.r1;
-import defpackage.rk0;
 import defpackage.rx;
-import defpackage.rz;
-import defpackage.s0;
+import defpackage.s1;
+import defpackage.sb2;
+import defpackage.sk0;
+import defpackage.ss1;
 import defpackage.sx;
-import defpackage.t02;
-import defpackage.tp0;
+import defpackage.sz;
+import defpackage.t0;
+import defpackage.ts1;
 import defpackage.tx;
-import defpackage.ty;
+import defpackage.ty1;
 import defpackage.u02;
 import defpackage.up0;
+import defpackage.ur1;
 import defpackage.ux;
 import defpackage.uy;
-import defpackage.v02;
-import defpackage.v1;
-import defpackage.v7;
-import defpackage.vl0;
+import defpackage.vp0;
 import defpackage.vx;
 import defpackage.vy;
-import defpackage.w02;
-import defpackage.w72;
-import defpackage.wo1;
-import defpackage.wr;
+import defpackage.w1;
+import defpackage.w7;
+import defpackage.wl0;
+import defpackage.wr1;
 import defpackage.wx;
-import defpackage.x;
-import defpackage.y4;
-import defpackage.y80;
-import defpackage.yg1;
-import defpackage.yq0;
+import defpackage.wy;
+import defpackage.xe2;
+import defpackage.y;
+import defpackage.yr;
 import defpackage.yx;
-import defpackage.z;
-import defpackage.z0;
-import defpackage.z51;
-import defpackage.z90;
+import defpackage.z4;
+import defpackage.z62;
+import defpackage.z80;
+import defpackage.zq0;
 import defpackage.zx;
 import java.io.File;
 import java.io.IOException;
@@ -129,50 +129,50 @@ import java.util.WeakHashMap;
 import org.json.JSONArray;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ClassroomActivity extends l4 {
+public final class ClassroomActivity extends m4 {
     public static final /* synthetic */ int d0 = 0;
-    public f4 a1;
+    public g4 a1;
     public LinearLayout a2;
-    public ir0 b2;
+    public kr0 b2;
     public boolean c0;
-    public z51 c1;
+    public e61 c1;
     public TextView c2;
-    public k62 a3 = new k62();
-    public v02 b0 = new v02();
+    public a72 a3 = new a72();
+    public l12 b0 = new l12();
     public final ArrayList b1 = new ArrayList();
     public String b3 = "";
-    public final z0 c3 = ll(new v7(this, (byte) 6), new s0(1));
+    public final k1 c3 = ll(new w7(this, (byte) 6), new t0(1));
 
-    public static final void c0(ClassroomActivity classroomActivity, int i, int i2, String str, boolean z, gk0 gk0Var) {
+    public static final void c0(ClassroomActivity classroomActivity, int i, int i2, String str, boolean z, hk0 hk0Var) {
         LinearLayout linearLayout = classroomActivity.a2;
         if (linearLayout == null) {
-            yq0.d2("holder");
+            zq0.d2("holder");
             throw null;
         }
-        LinearLayout linearLayoutPp = z90.pp(classroomActivity);
+        LinearLayout linearLayoutPp = aa0.pp(classroomActivity);
         String string = classroomActivity.getString(i);
         string.getClass();
-        linearLayoutPp.addView(z90.Z(classroomActivity, string, 18.0f, 0, true, 8));
+        linearLayoutPp.addView(aa0.Y(classroomActivity, string, 18.0f, 0, true, 8));
         String string2 = classroomActivity.getString(i2);
         string2.getClass();
-        TextView textViewZ = z90.Z(classroomActivity, string2, 14.0f, classroomActivity.getColor(R.color.text_secondary), false, 16);
-        textViewZ.setPadding(0, classroomActivity.a1(4), 0, classroomActivity.a1(12));
-        linearLayoutPp.addView(textViewZ);
+        TextView textViewY = aa0.Y(classroomActivity, string2, 14.0f, classroomActivity.getColor(R.color.text_secondary), false, 16);
+        textViewY.setPadding(0, classroomActivity.a1(4), 0, classroomActivity.a1(12));
+        linearLayoutPp.addView(textViewY);
         String string3 = classroomActivity.getString(R.string.aj_continue);
         string3.getClass();
-        MaterialButton materialButtonS = z ? z90.s(classroomActivity, string3, gk0Var) : z90.o0(classroomActivity, string3, gk0Var);
-        materialButtonS.setContentDescription(classroomActivity.getString(i));
-        linearLayoutPp.addView(materialButtonS, new LinearLayout.LayoutParams(-1, -2));
+        MaterialButton materialButtonR = z ? aa0.r(classroomActivity, string3, hk0Var) : aa0.n0(classroomActivity, string3, hk0Var);
+        materialButtonR.setContentDescription(classroomActivity.getString(i));
+        linearLayoutPp.addView(materialButtonR, new LinearLayout.LayoutParams(-1, -2));
         linearLayoutPp.getChildAt(linearLayoutPp.getChildCount() - 1).setTag(str);
         LinearLayout.LayoutParams layoutParams = new LinearLayout.LayoutParams(-1, -2);
         layoutParams.topMargin = classroomActivity.a1(12);
         linearLayout.addView(linearLayoutPp, layoutParams);
     }
 
-    public static int e2(ns1 ns1Var) {
-        int iOrdinal = ns1Var.ordinal();
+    public static int e2(ts1 ts1Var) {
+        int iOrdinal = ts1Var.ordinal();
         if (iOrdinal == 0) {
             return R.string.classroom_err_name_taken;
         }
@@ -205,30 +205,30 @@ public final class ClassroomActivity extends l4 {
         if ((i & 8) != 0) {
             str2 = null;
         }
-        TextView textViewZ = z90.Z(classroomActivity, str, f2, 0, z, 8);
-        textViewZ.setPadding(0, classroomActivity.a1(4), 0, classroomActivity.a1(4));
+        TextView textViewY = aa0.Y(classroomActivity, str, f2, 0, z, 8);
+        textViewY.setPadding(0, classroomActivity.a1(4), 0, classroomActivity.a1(4));
         if (str2 != null) {
-            textViewZ.setTag(str2);
+            textViewY.setTag(str2);
         }
-        return textViewZ;
+        return textViewY;
     }
 
-    public final void a0(gk0 gk0Var, String str) {
-        v1 v1Var = new v1(this);
-        ((r1) v1Var.b).f = getString(R.string.classroom_remove_confirm, str);
-        v1Var.ll(R.string.classroom_remove, new bi(this, gk0Var, (byte) 2));
-        v1Var.jj(android.R.string.cancel, null);
-        v1Var.nn();
+    public final void a0(hk0 hk0Var, String str) {
+        w1 w1Var = new w1(this);
+        ((s1) w1Var.b).f = getString(R.string.classroom_remove_confirm, str);
+        w1Var.ll(R.string.classroom_remove, new di(this, hk0Var, (byte) 2));
+        w1Var.jj(android.R.string.cancel, null);
+        w1Var.nn();
     }
 
     public final int a1(int i) {
-        return wr.c1(i * getResources().getDisplayMetrics().density);
+        return yr.c1(i * getResources().getDisplayMetrics().density);
     }
 
     public final EditText a2(int i, String str, String str2) {
         String string = getString(i);
         string.getClass();
-        EditText editTextF2 = z90.f2(this, string);
+        EditText editTextF2 = aa0.f2(this, string);
         editTextF2.setTag(str);
         editTextF2.setText(str2);
         editTextF2.setMaxLines(1);
@@ -241,52 +241,52 @@ public final class ClassroomActivity extends l4 {
     public final void a3(String str, String str2) {
         String str3;
         try {
-            yg1 yg1VarJj = k62.jj(this.a3, str, str2, System.currentTimeMillis());
-            k62 k62Var = (k62) yg1VarJj.c;
-            String str4 = (String) yg1VarJj.d;
-            f0(k62Var);
-            n52 n52VarB = this.a3.b(str);
-            n52VarB.getClass();
-            String str5 = n52VarB.a.b;
+            dh1 dh1VarJj = a72.jj(this.a3, str, str2, System.currentTimeMillis());
+            a72 a72Var = (a72) dh1VarJj.c;
+            String str4 = (String) dh1VarJj.d;
+            f0(a72Var);
+            d62 d62VarB = this.a3.b(str);
+            d62VarB.getClass();
+            String str5 = d62VarB.a.b;
             if (str2 != null) {
-                t02 t02VarMm = this.a3.mm(str2);
-                t02VarMm.getClass();
-                str3 = "-" + t02VarMm.b;
+                j12 j12VarMm = this.a3.mm(str2);
+                j12VarMm.getClass();
+                str3 = "-" + j12VarMm.b;
             } else {
                 str3 = "";
             }
             String strConcat = str5.concat(str3);
             String string = getString(R.string.classroom_share_title);
             string.getClass();
-            ho1.b3(this, str4, strConcat, string);
-        } catch (ms1 e) {
+            no1.b3(this, str4, strConcat, string);
+        } catch (ss1 e) {
             d1(e2(e.c));
         } catch (IllegalArgumentException unused) {
             d1(R.string.classroom_err_generic);
         }
     }
 
-    @Override // defpackage.l4, android.app.Activity, android.view.ContextThemeWrapper, android.content.ContextWrapper
+    @Override // defpackage.m4, android.app.Activity, android.view.ContextThemeWrapper, android.content.ContextWrapper
     public final void attachBaseContext(Context context) {
         context.getClass();
         int i = context.getSharedPreferences("chess_prefs", 0).getBoolean("nightMode", true) ? 2 : 1;
-        if (y4.d != i) {
-            y4.kk(i);
+        if (z4.d != i) {
+            z4.kk(i);
         }
         super.attachBaseContext(context);
     }
 
-    public final void b0(o0 o0Var, String str) {
+    public final void b0(p0 p0Var, String str) {
         int i;
-        String str2 = o0Var.b;
+        String str2 = p0Var.b;
         ArrayList arrayList = this.b1;
         byte b = 2;
         try {
-            yg1 yg1VarA = this.a3.a(o0Var, str);
-            k62 k62Var = (k62) yg1VarA.c;
-            qr1 qr1Var = (qr1) yg1VarA.d;
-            f0(k62Var);
-            int iOrdinal = qr1Var.ordinal();
+            dh1 dh1VarA = this.a3.a(p0Var, str);
+            a72 a72Var = (a72) dh1VarA.c;
+            wr1 wr1Var = (wr1) dh1VarA.d;
+            f0(a72Var);
+            int iOrdinal = wr1Var.ordinal();
             if (iOrdinal == 0) {
                 i = R.string.classroom_result_added;
             } else if (iOrdinal == 1) {
@@ -295,33 +295,33 @@ public final class ClassroomActivity extends l4 {
                 i = R.string.classroom_result_duplicate;
             } else {
                 if (iOrdinal != 3) {
-                    throw new rz();
+                    throw new sz();
                 }
                 i = R.string.classroom_result_older;
             }
             Toast.makeText(this, i, 1).show();
             arrayList.clear();
-            arrayList.add(qx.c);
-            arrayList.add(qx.g);
-            arrayList.add(qx.a);
-            arrayList.add(new rx(str2));
-            b3(new ux(str2));
-        } catch (ms1 e) {
-            ns1 ns1Var = ns1.d;
-            ns1 ns1Var2 = e.c;
-            if (ns1Var2 != ns1Var || str != null) {
-                d1(e2(ns1Var2));
+            arrayList.add(rx.c);
+            arrayList.add(rx.g);
+            arrayList.add(rx.a);
+            arrayList.add(new sx(str2));
+            b3(new vx(str2));
+        } catch (ss1 e) {
+            ts1 ts1Var = ts1.d;
+            ts1 ts1Var2 = e.c;
+            if (ts1Var2 != ts1Var || str != null) {
+                d1(e2(ts1Var2));
                 return;
             }
-            n52 n52VarB = this.a3.b(str2);
-            if (n52VarB == null) {
+            d62 d62VarB = this.a3.b(str2);
+            if (d62VarB == null) {
                 d1(R.string.classroom_err_unknown_activity);
                 return;
             }
             List list = this.a3.a;
             ArrayList arrayList2 = new ArrayList();
             for (Object obj : list) {
-                if (n52VarB.b.contains(((t02) obj).a)) {
+                if (d62VarB.b.contains(((j12) obj).a)) {
                     arrayList2.add(obj);
                 }
             }
@@ -329,24 +329,24 @@ public final class ClassroomActivity extends l4 {
                 d1(R.string.classroom_err_not_assigned);
                 return;
             }
-            v1 v1Var = new v1(this);
-            ((r1) v1Var.b).d = getString(R.string.classroom_pick_student, o0Var.e);
-            ArrayList arrayList3 = new ArrayList(vy.j1(arrayList2, 10));
+            w1 w1Var = new w1(this);
+            ((s1) w1Var.b).d = getString(R.string.classroom_pick_student, p0Var.e);
+            ArrayList arrayList3 = new ArrayList(wy.j1(arrayList2, 10));
             int size = arrayList2.size();
             int i2 = 0;
             while (i2 < size) {
                 Object obj2 = arrayList2.get(i2);
                 i2++;
-                arrayList3.add(((t02) obj2).b);
+                arrayList3.add(((j12) obj2).b);
             }
-            v1Var.h((CharSequence[]) arrayList3.toArray(new String[0]), new na(this, o0Var, arrayList2, b));
-            v1Var.jj(android.R.string.cancel, null);
-            v1Var.nn();
+            w1Var.h((CharSequence[]) arrayList3.toArray(new String[0]), new pa(this, p0Var, arrayList2, b));
+            w1Var.jj(android.R.string.cancel, null);
+            w1Var.nn();
         }
     }
 
     public final String b1(String str) {
-        String string = getString(yq0.a(str, "chess") ? R.string.game_chess : R.string.game_draughts);
+        String string = getString(zq0.a(str, "chess") ? R.string.game_chess : R.string.game_draughts);
         string.getClass();
         return string;
     }
@@ -357,9 +357,9 @@ public final class ClassroomActivity extends l4 {
         materialButton.setLayoutParams(layoutParams);
     }
 
-    public final void b3(zx zxVar) {
+    public final void b3(ay ayVar) {
         c2();
-        this.b1.add(zxVar);
+        this.b1.add(ayVar);
         e0();
     }
 
@@ -367,35 +367,35 @@ public final class ClassroomActivity extends l4 {
     /* JADX WARN: Code duplicated, block: B:57:0x00d4  */
     public final void c1(Uri uri, boolean z) {
         String strNn;
-        Object or1Var;
+        Object ur1Var;
         String strF;
         try {
-            String strA2 = ho1.a2(this, uri);
+            String strA2 = no1.a2(this, uri);
             if (z) {
                 try {
                     Cursor cursorQuery = getContentResolver().query(uri, new String[]{"_display_name"}, null, null, null);
                     if (cursorQuery != null) {
                         try {
-                            or1Var = cursorQuery.moveToFirst() ? cursorQuery.getString(0) : null;
+                            ur1Var = cursorQuery.moveToFirst() ? cursorQuery.getString(0) : null;
                             cursorQuery.close();
                         } catch (Throwable th) {
                             try {
                                 throw th;
                             } catch (Throwable th2) {
-                                wr.h(cursorQuery, th);
+                                yr.h(cursorQuery, th);
                                 throw th2;
                             }
                         }
                     } else {
-                        or1Var = null;
+                        ur1Var = null;
                     }
                 } catch (Throwable th3) {
-                    or1Var = new or1(th3);
+                    ur1Var = new ur1(th3);
                 }
-                if (or1Var instanceof or1) {
-                    or1Var = null;
+                if (ur1Var instanceof ur1) {
+                    ur1Var = null;
                 }
-                String lastPathSegment = (String) or1Var;
+                String lastPathSegment = (String) ur1Var;
                 if (lastPathSegment == null) {
                     lastPathSegment = uri.getLastPathSegment();
                 }
@@ -410,9 +410,9 @@ public final class ClassroomActivity extends l4 {
                             sb.append(cCharAt);
                         }
                     }
-                    String string = e02.K(sb.toString()).toString();
+                    String string = u02.K(sb.toString()).toString();
                     if (string != null) {
-                        strNn = e02.F(string, 80);
+                        strNn = u02.F(string, 80);
                         if (strNn.length() <= 0) {
                             strNn = null;
                         }
@@ -431,10 +431,10 @@ public final class ClassroomActivity extends l4 {
                             sb2.append(cCharAt2);
                         }
                     }
-                    String string2 = e02.K(sb2.toString()).toString();
+                    String string2 = u02.K(sb2.toString()).toString();
                     if (string2 != null) {
-                        strF = e02.F(string2, 80);
-                        if (strF.length() <= 0 || !yq0.a(scheme, "content")) {
+                        strF = u02.F(string2, 80);
+                        if (strF.length() <= 0 || !zq0.a(scheme, "content")) {
                             strF = null;
                         }
                     } else {
@@ -446,35 +446,35 @@ public final class ClassroomActivity extends l4 {
                 if (strNn == null) {
                     strNn = strF;
                 } else if (strF != null) {
-                    strNn = fy1.nn(strNn, " (", strF, ")");
+                    strNn = ty1.nn(strNn, " (", strF, ")");
                 }
             } else {
                 strNn = null;
             }
             try {
-                hy hyVarH = km2.h(strA2);
-                if (!(hyVarH instanceof fy)) {
-                    if (!(hyVarH instanceof gy)) {
-                        m40.oo();
+                iy iyVarH = en2.h(strA2);
+                if (!(iyVarH instanceof gy)) {
+                    if (!(iyVarH instanceof hy)) {
+                        n40.oo();
                         return;
-                    } else if (bb2.tt(this)) {
-                        b0(((gy) hyVarH).a, null);
+                    } else if (sb2.tt(this)) {
+                        b0(((hy) iyVarH).a, null);
                         return;
                     } else {
                         d0();
                         return;
                     }
                 }
-                bb2.tt(this);
+                sb2.tt(this);
                 if (!z) {
-                    uu(strA2, ((fy) hyVarH).a);
+                    uu(strA2, ((gy) iyVarH).a);
                     return;
                 }
-                fy fyVar = (fy) hyVarH;
-                x xVar = fyVar.a;
-                f9 f9Var = new f9((Object) this, (Object) strA2, (Object) fyVar, (byte) 15);
-                StringBuilder sb3 = new StringBuilder(getString(R.string.apps_class_confirm_body, xVar.b, Integer.valueOf(xVar.c.size())));
-                String str = xVar.f;
+                gy gyVar = (gy) iyVarH;
+                y yVar = gyVar.a;
+                h9 h9Var = new h9((Object) this, (Object) strA2, (Object) gyVar, (byte) 15);
+                StringBuilder sb3 = new StringBuilder(getString(R.string.apps_class_confirm_body, yVar.b, Integer.valueOf(yVar.c.size())));
+                String str = yVar.f;
                 if (str != null) {
                     sb3.append('\n');
                     sb3.append(getString(R.string.apps_class_confirm_from, str));
@@ -483,17 +483,17 @@ public final class ClassroomActivity extends l4 {
                     sb3.append('\n');
                     sb3.append(getString(R.string.apps_class_confirm_file, strNn));
                 }
-                v1 v1Var = new v1(this);
-                v1Var.mm(R.string.apps_class_confirm_title);
-                ((r1) v1Var.b).f = sb3.toString();
-                v1Var.ll(R.string.apps_class_confirm_add, new ma(f9Var, (byte) 1));
-                v1Var.jj(android.R.string.cancel, null);
-                v1Var.nn();
-            } catch (dy e) {
+                w1 w1Var = new w1(this);
+                w1Var.mm(R.string.apps_class_confirm_title);
+                ((s1) w1Var.b).f = sb3.toString();
+                w1Var.ll(R.string.apps_class_confirm_add, new oa(h9Var, (byte) 1));
+                w1Var.jj(android.R.string.cancel, null);
+                w1Var.nn();
+            } catch (ey e) {
                 int iOrdinal = e.c.ordinal();
                 d1(iOrdinal != 1 ? iOrdinal != 3 ? R.string.classroom_err_corrupt : R.string.classroom_err_too_large : R.string.classroom_err_future);
             }
-        } catch (dy e2) {
+        } catch (ey e2) {
             int iOrdinal2 = e2.c.ordinal();
             d1(iOrdinal2 != 1 ? iOrdinal2 != 3 ? R.string.classroom_err_corrupt : R.string.classroom_err_too_large : R.string.classroom_err_future);
         } catch (Exception unused) {
@@ -502,15 +502,15 @@ public final class ClassroomActivity extends l4 {
     }
 
     public final void c2() {
-        ir0 ir0Var = this.b2;
-        if (ir0Var != null && !this.c0 && (ir0Var.d > 0 || ir0Var.e > 0 || ir0Var.f || ir0Var.a())) {
+        kr0 kr0Var = this.b2;
+        if (kr0Var != null && !this.c0 && (kr0Var.d > 0 || kr0Var.e > 0 || kr0Var.f || kr0Var.a())) {
             zz();
         }
         this.b2 = null;
     }
 
-    public final MaterialButton c3(String str, String str2, gk0 gk0Var) {
-        MaterialButton materialButtonXx = xx(str, str2, gk0Var);
+    public final MaterialButton c3(String str, String str2, hk0 hk0Var) {
+        MaterialButton materialButtonXx = xx(str, str2, hk0Var);
         materialButtonXx.setAllCaps(false);
         materialButtonXx.setGravity(8388627);
         materialButtonXx.setTextAlignment(5);
@@ -521,35 +521,35 @@ public final class ClassroomActivity extends l4 {
     }
 
     public final void d0() {
-        i41 i41Var = i41.a;
-        i41.a(this, "class_blocked", new yg1("area", "teacher"));
+        n41 n41Var = n41.a;
+        n41.a(this, "class_blocked", new dh1("area", "teacher"));
         String string = getString(R.string.classroom_needs_premium);
         string.getClass();
-        qj2.e3(this, string, "lock", "class_teacher");
+        kk2.e3(this, string, "lock", "class_teacher");
     }
 
     public final void d1(int i) {
-        v1 v1Var = new v1(this);
-        v1Var.ii(i);
-        v1Var.ll(android.R.string.ok, null);
-        v1Var.nn();
+        w1 w1Var = new w1(this);
+        w1Var.ii(i);
+        w1Var.ll(android.R.string.ok, null);
+        w1Var.nn();
     }
 
     public final void d2(String str) {
         LinearLayout linearLayout = this.a2;
         if (linearLayout != null) {
-            linearLayout.addView(z90.n0(this, str, new lx(this, (byte) 9), null, 8));
+            linearLayout.addView(aa0.m0(this, str, new mx(this, (byte) 9), null, 8));
         } else {
-            yq0.d2("holder");
+            zq0.d2("holder");
             throw null;
         }
     }
 
-    public final MaterialButton d3(int i, String str, gk0 gk0Var) {
+    public final MaterialButton d3(int i, String str, hk0 hk0Var) {
         String string = getString(i);
         string.getClass();
         MaterialButton materialButton = new MaterialButton(this);
-        z90.a3(materialButton, string, gk0Var);
+        aa0.a3(materialButton, string, hk0Var);
         materialButton.setBackgroundTintList(ColorStateList.valueOf(getColor(R.color.rb_ac)));
         materialButton.setTextColor(getColor(R.color.rb_on));
         materialButton.setTag(str);
@@ -559,20 +559,20 @@ public final class ClassroomActivity extends l4 {
 
     /* JADX WARN: Multi-variable type inference failed */
     public final void e0() {
-        z zVarA;
-        z zVarA2;
+        k0 k0VarA;
+        k0 k0VarA2;
         int i;
         int i2;
         LinearLayout linearLayout = this.a2;
         if (linearLayout == null) {
-            yq0.d2("holder");
+            zq0.d2("holder");
             throw null;
         }
         linearLayout.removeAllViews();
         this.c1 = null;
         this.c2 = null;
         ArrayList arrayList = this.b1;
-        zx zxVar = (zx) ty.i(arrayList);
+        ay ayVar = (ay) uy.i(arrayList);
         byte b = 2;
         byte b2 = 1;
         int i3 = 0;
@@ -580,11 +580,11 @@ public final class ClassroomActivity extends l4 {
         Object[] objArr2 = 0;
         Object[] objArr3 = 0;
         Object[] objArr4 = 0;
-        if (yq0.a(zxVar, qx.c)) {
+        if (zq0.a(ayVar, rx.c)) {
             f3(R.string.classroom_title);
             LinearLayout linearLayout2 = this.a2;
             if (linearLayout2 == null) {
-                yq0.d2("holder");
+                zq0.d2("holder");
                 throw null;
             }
             String string = getString(R.string.classroom_privacy);
@@ -592,18 +592,18 @@ public final class ClassroomActivity extends l4 {
             TextView textViewF2 = f2(this, string, 13.0f, null, 12);
             textViewF2.setTextColor(getColor(R.color.text_secondary));
             linearLayout2.addView(textViewF2);
-            c0(this, R.string.classroom_i_teach, R.string.an_class_teach_desc, "classroom/teacher", true, new lx(this, objArr4 == true ? 1 : 0));
-            c0(this, R.string.classroom_i_study, R.string.an_class_study_desc, "classroom/student", false, new lx(this, b2));
+            c0(this, R.string.classroom_i_teach, R.string.an_class_teach_desc, "classroom/teacher", true, new mx(this, objArr4 == true ? 1 : 0));
+            c0(this, R.string.classroom_i_study, R.string.an_class_study_desc, "classroom/student", false, new mx(this, b2));
             LinearLayout linearLayout3 = this.a2;
             if (linearLayout3 == null) {
-                yq0.d2("holder");
+                zq0.d2("holder");
                 throw null;
             }
             String string2 = getString(R.string.classroom_open_file);
             string2.getClass();
-            lx lxVar = new lx(this, b);
+            mx mxVar = new mx(this, b);
             MaterialButton materialButton = new MaterialButton(this, null, R.attr.borderlessButtonStyle);
-            z90.a3(materialButton, string2, lxVar);
+            aa0.a3(materialButton, string2, mxVar);
             materialButton.setTextColor(getColor(R.color.rb_ac_ink));
             materialButton.setTag("classroom/open-file");
             b2(materialButton, 12);
@@ -613,71 +613,71 @@ public final class ClassroomActivity extends l4 {
         byte b3 = 5;
         byte b4 = 6;
         byte b5 = 4;
-        if (yq0.a(zxVar, qx.g)) {
+        if (zq0.a(ayVar, rx.g)) {
             f3(R.string.classroom_i_teach);
             LinearLayout linearLayout4 = this.a2;
             if (linearLayout4 == null) {
-                yq0.d2("holder");
+                zq0.d2("holder");
                 throw null;
             }
-            linearLayout4.addView(c3(getString(R.string.classroom_students) + " (" + this.a3.a.size() + ")", "classroom/students", new lx(this, b5)));
+            linearLayout4.addView(c3(getString(R.string.classroom_students) + " (" + this.a3.a.size() + ")", "classroom/students", new mx(this, b5)));
             LinearLayout linearLayout5 = this.a2;
             if (linearLayout5 == null) {
-                yq0.d2("holder");
+                zq0.d2("holder");
                 throw null;
             }
-            linearLayout5.addView(c3(getString(R.string.classroom_classes) + " (" + this.a3.b.size() + ")", "classroom/classes", new lx(this, b3)));
+            linearLayout5.addView(c3(getString(R.string.classroom_classes) + " (" + this.a3.b.size() + ")", "classroom/classes", new mx(this, b3)));
             LinearLayout linearLayout6 = this.a2;
             if (linearLayout6 == null) {
-                yq0.d2("holder");
+                zq0.d2("holder");
                 throw null;
             }
-            linearLayout6.addView(c3(getString(R.string.classroom_activities) + " (" + this.a3.c.size() + ")", "classroom/activities", new lx(this, b4)));
+            linearLayout6.addView(c3(getString(R.string.classroom_activities) + " (" + this.a3.c.size() + ")", "classroom/activities", new mx(this, b4)));
             LinearLayout linearLayout7 = this.a2;
             if (linearLayout7 != null) {
-                linearLayout7.addView(ww(R.string.classroom_open_file, "classroom/open-file", new lx(this, (byte) 7)));
+                linearLayout7.addView(ww(R.string.classroom_open_file, "classroom/open-file", new mx(this, (byte) 7)));
                 return;
             } else {
-                yq0.d2("holder");
+                zq0.d2("holder");
                 throw null;
             }
         }
         int i4 = 14;
-        if (yq0.a(zxVar, qx.f)) {
+        if (zq0.a(ayVar, rx.f)) {
             f3(R.string.classroom_students);
             final EditText editTextA2 = a2(R.string.classroom_name_hint, "classroom/student-name", "");
             LinearLayout linearLayout8 = this.a2;
             if (linearLayout8 == null) {
-                yq0.d2("holder");
+                zq0.d2("holder");
                 throw null;
             }
             linearLayout8.addView(editTextA2);
             LinearLayout linearLayout9 = this.a2;
             if (linearLayout9 == null) {
-                yq0.d2("holder");
+                zq0.d2("holder");
                 throw null;
             }
             final Object[] objArr5 = objArr3 == true ? 1 : 0;
-            linearLayout9.addView(d3(R.string.classroom_add, "classroom/add-student", new gk0(this) { // from class: jx
+            linearLayout9.addView(d3(R.string.classroom_add, "classroom/add-student", new hk0(this) { // from class: kx
                 public final /* synthetic */ ClassroomActivity d;
 
                 {
                     this.d = this;
                 }
 
-                @Override // defpackage.gk0
+                @Override // defpackage.hk0
                 public final Object a() {
                     byte b6 = objArr5;
-                    zb2 zb2Var = zb2.a;
+                    qc2 qc2Var = qc2.a;
                     EditText editText = editTextA2;
                     ClassroomActivity classroomActivity = this.d;
                     switch (b6) {
                         case 0:
                             int i5 = ClassroomActivity.d0;
                             try {
-                                classroomActivity.f0(k62.e(classroomActivity.a3, editText.getText().toString(), System.currentTimeMillis()));
+                                classroomActivity.f0(a72.e(classroomActivity.a3, editText.getText().toString(), System.currentTimeMillis()));
                                 classroomActivity.e0();
-                            } catch (ms1 e) {
+                            } catch (ss1 e) {
                                 classroomActivity.d1(ClassroomActivity.e2(e.c));
                             } catch (IllegalArgumentException unused) {
                                 classroomActivity.d1(R.string.classroom_err_generic);
@@ -686,38 +686,38 @@ public final class ClassroomActivity extends l4 {
                         default:
                             int i6 = ClassroomActivity.d0;
                             try {
-                                classroomActivity.f0(k62.d(classroomActivity.a3, editText.getText().toString()));
+                                classroomActivity.f0(a72.d(classroomActivity.a3, editText.getText().toString()));
                                 classroomActivity.e0();
-                            } catch (ms1 e2) {
+                            } catch (ss1 e2) {
                                 classroomActivity.d1(ClassroomActivity.e2(e2.c));
                             } catch (IllegalArgumentException unused2) {
                                 classroomActivity.d1(R.string.classroom_err_generic);
                             }
                             break;
                     }
-                    return zb2Var;
-                    return zb2Var;
+                    return qc2Var;
+                    return qc2Var;
                 }
             }));
-            for (t02 t02Var : this.a3.a) {
+            for (j12 j12Var : this.a3.a) {
                 LinearLayout linearLayout10 = this.a2;
                 if (linearLayout10 == null) {
-                    yq0.d2("holder");
+                    zq0.d2("holder");
                     throw null;
                 }
                 LinearLayout linearLayout11 = new LinearLayout(this);
                 linearLayout11.setOrientation(0);
                 linearLayout11.setGravity(16);
-                linearLayout11.setBackground(z90.V(this, 2));
+                linearLayout11.setBackground(aa0.U(this, 2));
                 linearLayout11.setPadding(a1(i4), a1(4), a1(6), a1(4));
-                String str = t02Var.b;
-                String str2 = t02Var.a;
+                String str = j12Var.b;
+                String str2 = j12Var.a;
                 linearLayout11.addView(f2(this, str, 16.0f, "classroom/student/".concat(str2), 4), new LinearLayout.LayoutParams(0, -2, 1.0f));
                 String string3 = getString(R.string.classroom_remove);
                 string3.getClass();
-                MaterialButton materialButtonT = z90.t(this, string3, new kx(this, t02Var, objArr2 == true ? 1 : 0));
-                materialButtonT.setTag("classroom/remove-student/".concat(str2));
-                linearLayout11.addView(materialButtonT);
+                MaterialButton materialButtonS = aa0.s(this, string3, new lx(this, j12Var, objArr2 == true ? 1 : 0));
+                materialButtonS.setTag("classroom/remove-student/".concat(str2));
+                linearLayout11.addView(materialButtonS);
                 LinearLayout.LayoutParams layoutParams = new LinearLayout.LayoutParams(-1, -2);
                 layoutParams.topMargin = a1(8);
                 linearLayout10.addView(linearLayout11, layoutParams);
@@ -726,41 +726,41 @@ public final class ClassroomActivity extends l4 {
             return;
         }
         byte b6 = 3;
-        if (yq0.a(zxVar, qx.b)) {
+        if (zq0.a(ayVar, rx.b)) {
             f3(R.string.classroom_classes);
             final EditText editTextA3 = a2(R.string.classroom_name_hint, "classroom/class-name", "");
             LinearLayout linearLayout12 = this.a2;
             if (linearLayout12 == null) {
-                yq0.d2("holder");
+                zq0.d2("holder");
                 throw null;
             }
             linearLayout12.addView(editTextA3);
             LinearLayout linearLayout13 = this.a2;
             if (linearLayout13 == null) {
-                yq0.d2("holder");
+                zq0.d2("holder");
                 throw null;
             }
             final byte b7 = 1;
-            linearLayout13.addView(d3(R.string.classroom_add, "classroom/add-class", new gk0(this) { // from class: jx
+            linearLayout13.addView(d3(R.string.classroom_add, "classroom/add-class", new hk0(this) { // from class: kx
                 public final /* synthetic */ ClassroomActivity d;
 
                 {
                     this.d = this;
                 }
 
-                @Override // defpackage.gk0
+                @Override // defpackage.hk0
                 public final Object a() {
                     byte b8 = b7;
-                    zb2 zb2Var = zb2.a;
+                    qc2 qc2Var = qc2.a;
                     EditText editText = editTextA3;
                     ClassroomActivity classroomActivity = this.d;
                     switch (b8) {
                         case 0:
                             int i5 = ClassroomActivity.d0;
                             try {
-                                classroomActivity.f0(k62.e(classroomActivity.a3, editText.getText().toString(), System.currentTimeMillis()));
+                                classroomActivity.f0(a72.e(classroomActivity.a3, editText.getText().toString(), System.currentTimeMillis()));
                                 classroomActivity.e0();
-                            } catch (ms1 e) {
+                            } catch (ss1 e) {
                                 classroomActivity.d1(ClassroomActivity.e2(e.c));
                             } catch (IllegalArgumentException unused) {
                                 classroomActivity.d1(R.string.classroom_err_generic);
@@ -769,73 +769,73 @@ public final class ClassroomActivity extends l4 {
                         default:
                             int i6 = ClassroomActivity.d0;
                             try {
-                                classroomActivity.f0(k62.d(classroomActivity.a3, editText.getText().toString()));
+                                classroomActivity.f0(a72.d(classroomActivity.a3, editText.getText().toString()));
                                 classroomActivity.e0();
-                            } catch (ms1 e2) {
+                            } catch (ss1 e2) {
                                 classroomActivity.d1(ClassroomActivity.e2(e2.c));
                             } catch (IllegalArgumentException unused2) {
                                 classroomActivity.d1(R.string.classroom_err_generic);
                             }
                             break;
                     }
-                    return zb2Var;
-                    return zb2Var;
+                    return qc2Var;
+                    return qc2Var;
                 }
             }));
-            for (ex exVar : this.a3.b) {
+            for (fx fxVar : this.a3.b) {
                 LinearLayout linearLayout14 = this.a2;
                 if (linearLayout14 == null) {
-                    yq0.d2("holder");
+                    zq0.d2("holder");
                     throw null;
                 }
-                linearLayout14.addView(c3(fy1.yy(exVar.b, " · ", getString(R.string.classroom_members, Integer.valueOf(exVar.c.size()))), "classroom/class/".concat(exVar.a), new j8(this, exVar, b6)));
+                linearLayout14.addView(c3(ty1.yy(fxVar.b, " · ", getString(R.string.classroom_members, Integer.valueOf(fxVar.c.size()))), "classroom/class/".concat(fxVar.a), new l8(this, fxVar, b6)));
             }
             return;
         }
-        if (zxVar instanceof sx) {
-            String str3 = ((sx) zxVar).a;
-            ex exVarH = this.a3.h(str3);
-            if (exVarH == null) {
+        if (ayVar instanceof tx) {
+            String str3 = ((tx) ayVar).a;
+            fx fxVarH = this.a3.h(str3);
+            if (fxVarH == null) {
                 arrayList.remove(arrayList.size() - 1);
                 e0();
                 return;
             }
-            d2(exVarH.b);
-            for (t02 t02Var2 : this.a3.a) {
+            d2(fxVarH.b);
+            for (j12 j12Var2 : this.a3.a) {
                 LinearLayout linearLayout15 = this.a2;
                 if (linearLayout15 == null) {
-                    yq0.d2("holder");
+                    zq0.d2("holder");
                     throw null;
                 }
-                String str4 = t02Var2.b;
-                String str5 = t02Var2.a;
-                linearLayout15.addView(yy(str4, "classroom/member/".concat(str5), exVarH.c.contains(str5), new ok(this, str3, t02Var2, (byte) 3)));
+                String str4 = j12Var2.b;
+                String str5 = j12Var2.a;
+                linearLayout15.addView(yy(str4, "classroom/member/".concat(str5), fxVarH.c.contains(str5), new qk(this, str3, j12Var2, (byte) 3)));
             }
             LinearLayout linearLayout16 = this.a2;
             if (linearLayout16 != null) {
-                linearLayout16.addView(ww(R.string.classroom_remove, "classroom/remove-class", new mx(this, exVarH, str3)));
+                linearLayout16.addView(ww(R.string.classroom_remove, "classroom/remove-class", new nx(this, fxVarH, str3)));
                 return;
             } else {
-                yq0.d2("holder");
+                zq0.d2("holder");
                 throw null;
             }
         }
-        if (yq0.a(zxVar, qx.a)) {
+        if (zq0.a(ayVar, rx.a)) {
             f3(R.string.classroom_activities);
             LinearLayout linearLayout17 = this.a2;
             if (linearLayout17 == null) {
-                yq0.d2("holder");
+                zq0.d2("holder");
                 throw null;
             }
-            linearLayout17.addView(ww(R.string.classroom_new_activity, "classroom/new-activity", new lx(this, b6)));
-            for (n52 n52Var : this.a3.c) {
+            linearLayout17.addView(ww(R.string.classroom_new_activity, "classroom/new-activity", new mx(this, b6)));
+            for (d62 d62Var : this.a3.c) {
                 List list = this.a3.d;
                 if (list == null || !list.isEmpty()) {
                     Iterator it = list.iterator();
                     i2 = 0;
                     while (it.hasNext()) {
-                        if (((o0) it.next()).b.equals(n52Var.a.a) && (i2 = i2 + 1) < 0) {
-                            uy.i3();
+                        if (((p0) it.next()).b.equals(d62Var.a.a) && (i2 = i2 + 1) < 0) {
+                            vy.i3();
                             throw null;
                         }
                     }
@@ -844,20 +844,20 @@ public final class ClassroomActivity extends l4 {
                 }
                 LinearLayout linearLayout18 = this.a2;
                 if (linearLayout18 == null) {
-                    yq0.d2("holder");
+                    zq0.d2("holder");
                     throw null;
                 }
-                linearLayout18.addView(c3(fy1.oo(n52Var.a.b, " · ", getString(R.string.classroom_given_to, Integer.valueOf(n52Var.b.size())), " · ", getString(R.string.classroom_results_count, Integer.valueOf(i2))), "classroom/activity/".concat(n52Var.a.a), new j8(this, n52Var, b5)));
+                linearLayout18.addView(c3(ty1.oo(d62Var.a.b, " · ", getString(R.string.classroom_given_to, Integer.valueOf(d62Var.b.size())), " · ", getString(R.string.classroom_results_count, Integer.valueOf(i2))), "classroom/activity/".concat(d62Var.a.a), new l8(this, d62Var, b5)));
             }
             return;
         }
-        if (yq0.a(zxVar, qx.d)) {
+        if (zq0.a(ayVar, rx.d)) {
             f3(R.string.classroom_pick_game);
-            List<vl0> listB = new e61(this).b();
+            List<wl0> listB = new j61(this).b();
             if (listB.isEmpty()) {
                 LinearLayout linearLayout19 = this.a2;
                 if (linearLayout19 == null) {
-                    yq0.d2("holder");
+                    zq0.d2("holder");
                     throw null;
                 }
                 String string4 = getString(R.string.classroom_no_games);
@@ -865,83 +865,83 @@ public final class ClassroomActivity extends l4 {
                 linearLayout19.addView(f2(this, string4, 0.0f, "classroom/no-games", 6));
             }
             DateFormat dateInstance = DateFormat.getDateInstance(3);
-            for (vl0 vl0Var : listB) {
+            for (wl0 wl0Var : listB) {
                 LinearLayout linearLayout20 = this.a2;
                 if (linearLayout20 == null) {
-                    yq0.d2("holder");
+                    zq0.d2("holder");
                     throw null;
                 }
-                linearLayout20.addView(c3(fy1.oo(b1(vl0Var.b), " · ", getString(R.string.classroom_game_line, Integer.valueOf(vl0Var.e.size())), " · ", dateInstance.format(new Date(vl0Var.kk))), fy1.xx("classroom/game/", vl0Var.a), new j8(this, vl0Var, (byte) 5)));
+                linearLayout20.addView(c3(ty1.oo(b1(wl0Var.b), " · ", getString(R.string.classroom_game_line, Integer.valueOf(wl0Var.e.size())), " · ", dateInstance.format(new Date(wl0Var.kk))), ty1.xx("classroom/game/", wl0Var.a), new l8(this, wl0Var, (byte) 5)));
             }
             return;
         }
-        if (zxVar instanceof tx) {
-            vl0 vl0VarC = new e61(this).c(((tx) zxVar).a);
-            if (vl0VarC == null) {
+        if (ayVar instanceof ux) {
+            wl0 wl0VarC = new j61(this).c(((ux) ayVar).a);
+            if (wl0VarC == null) {
                 arrayList.remove(arrayList.size() - 1);
                 e0();
                 return;
             }
-            List list2 = vl0VarC.e;
+            List list2 = wl0VarC.e;
             f3(R.string.classroom_new_activity);
-            EditText editTextA4 = a2(R.string.classroom_activity_title_hint, "classroom/activity-title", fy1.mm(b1(vl0VarC.b), " · ", getString(R.string.classroom_game_line, Integer.valueOf(list2.size()))));
+            EditText editTextA4 = a2(R.string.classroom_activity_title_hint, "classroom/activity-title", ty1.mm(b1(wl0VarC.b), " · ", getString(R.string.classroom_game_line, Integer.valueOf(list2.size()))));
             LinearLayout linearLayout21 = this.a2;
             if (linearLayout21 == null) {
-                yq0.d2("holder");
+                zq0.d2("holder");
                 throw null;
             }
             linearLayout21.addView(editTextA4);
-            cq1 cq1Var = new cq1();
-            cq1Var.c = new gj(true, false, false);
+            iq1 iq1Var = new iq1();
+            iq1Var.c = new ij(true, false, false);
             LinearLayout linearLayout22 = this.a2;
             if (linearLayout22 == null) {
-                yq0.d2("holder");
+                zq0.d2("holder");
                 throw null;
             }
             String string5 = getString(R.string.classroom_opt_game);
             string5.getClass();
-            linearLayout22.addView(yy(string5, "classroom/opt-game", true, new dq(cq1Var, (byte) 2)));
+            linearLayout22.addView(yy(string5, "classroom/opt-game", true, new fq(iq1Var, (byte) 2)));
             LinearLayout linearLayout23 = this.a2;
             if (linearLayout23 == null) {
-                yq0.d2("holder");
+                zq0.d2("holder");
                 throw null;
             }
             String string6 = getString(R.string.classroom_opt_position);
             string6.getClass();
-            linearLayout23.addView(yy(string6, "classroom/opt-position", false, new dq(cq1Var, (byte) 3)));
+            linearLayout23.addView(yy(string6, "classroom/opt-position", false, new fq(iq1Var, (byte) 3)));
             if (!list2.isEmpty()) {
                 LinearLayout linearLayout24 = this.a2;
                 if (linearLayout24 == null) {
-                    yq0.d2("holder");
+                    zq0.d2("holder");
                     throw null;
                 }
                 String string7 = getString(R.string.classroom_opt_find_move);
                 string7.getClass();
-                linearLayout24.addView(yy(string7, "classroom/opt-find", false, new dq(cq1Var, (byte) 4)));
+                linearLayout24.addView(yy(string7, "classroom/opt-find", false, new fq(iq1Var, (byte) 4)));
             }
             LinearLayout linearLayout25 = this.a2;
             if (linearLayout25 != null) {
-                linearLayout25.addView(d3(R.string.classroom_create, "classroom/create-activity", new a9(cq1Var, this, vl0VarC, editTextA4, (byte) 6)));
+                linearLayout25.addView(d3(R.string.classroom_create, "classroom/create-activity", new c9(iq1Var, this, wl0VarC, editTextA4, (byte) 6)));
                 return;
             } else {
-                yq0.d2("holder");
+                zq0.d2("holder");
                 throw null;
             }
         }
         byte b8 = 9;
-        if (zxVar instanceof rx) {
-            String str6 = ((rx) zxVar).a;
-            n52 n52VarB = this.a3.b(str6);
-            if (n52VarB == null) {
+        if (ayVar instanceof sx) {
+            String str6 = ((sx) ayVar).a;
+            d62 d62VarB = this.a3.b(str6);
+            if (d62VarB == null) {
                 arrayList.remove(arrayList.size() - 1);
                 e0();
                 return;
             }
-            Set set = n52VarB.b;
-            d2(n52VarB.a.b);
+            Set set = d62VarB.b;
+            d2(d62VarB.a.b);
             LinearLayout linearLayout26 = this.a2;
             if (linearLayout26 == null) {
-                yq0.d2("holder");
+                zq0.d2("holder");
                 throw null;
             }
             String string8 = getString(R.string.classroom_given_to, Integer.valueOf(set.size()));
@@ -951,52 +951,52 @@ public final class ClassroomActivity extends l4 {
             linearLayout26.addView(textViewF3);
             LinearLayout linearLayout27 = this.a2;
             if (linearLayout27 == null) {
-                yq0.d2("holder");
+                zq0.d2("holder");
                 throw null;
             }
             String string9 = getString(R.string.classroom_students);
             string9.getClass();
-            linearLayout27.addView(z90.i1(this, string9));
-            LinearLayout linearLayoutPp = z90.pp(this);
+            linearLayout27.addView(aa0.i1(this, string9));
+            LinearLayout linearLayoutPp = aa0.pp(this);
             LinearLayout linearLayout28 = this.a2;
             if (linearLayout28 == null) {
-                yq0.d2("holder");
+                zq0.d2("holder");
                 throw null;
             }
             linearLayout28.addView(linearLayoutPp, new LinearLayout.LayoutParams(-1, -2));
-            for (ex exVar2 : this.a3.b) {
-                String string10 = getString(R.string.classroom_give_class, exVar2.b);
+            for (fx fxVar2 : this.a3.b) {
+                String string10 = getString(R.string.classroom_give_class, fxVar2.b);
                 string10.getClass();
-                linearLayoutPp.addView(xx(string10, "classroom/give-class/".concat(exVar2.a), new mx(this, str6, exVar2)));
+                linearLayoutPp.addView(xx(string10, "classroom/give-class/".concat(fxVar2.a), new nx(this, str6, fxVar2)));
             }
             LinkedHashSet linkedHashSet = new LinkedHashSet();
-            for (t02 t02Var3 : this.a3.a) {
-                linearLayoutPp.addView(yy(t02Var3.b, "classroom/pick/".concat(t02Var3.a), false, new l2(linkedHashSet, t02Var3, b8)));
+            for (j12 j12Var3 : this.a3.a) {
+                linearLayoutPp.addView(yy(j12Var3.b, "classroom/pick/".concat(j12Var3.a), false, new m2(linkedHashSet, j12Var3, b8)));
             }
             if (!this.a3.a.isEmpty()) {
-                linearLayoutPp.addView(d3(R.string.classroom_give_students, "classroom/give-students", new f9((Object) this, (Object) str6, (Object) linkedHashSet, (byte) 12)));
+                linearLayoutPp.addView(d3(R.string.classroom_give_students, "classroom/give-students", new h9((Object) this, (Object) str6, (Object) linkedHashSet, (byte) 12)));
             }
             if (!set.isEmpty()) {
                 LinearLayout linearLayout29 = this.a2;
                 if (linearLayout29 == null) {
-                    yq0.d2("holder");
+                    zq0.d2("holder");
                     throw null;
                 }
                 String string11 = getString(R.string.classroom_export_all);
                 string11.getClass();
-                linearLayout29.addView(z90.i1(this, string11));
-                LinearLayout linearLayoutPp2 = z90.pp(this);
+                linearLayout29.addView(aa0.i1(this, string11));
+                LinearLayout linearLayoutPp2 = aa0.pp(this);
                 LinearLayout linearLayout30 = this.a2;
                 if (linearLayout30 == null) {
-                    yq0.d2("holder");
+                    zq0.d2("holder");
                     throw null;
                 }
                 linearLayout30.addView(linearLayoutPp2, new LinearLayout.LayoutParams(-1, -2));
-                linearLayoutPp2.addView(ww(R.string.classroom_export_all, "classroom/export-all", new nx(this, str6, (byte) 0)));
+                linearLayoutPp2.addView(ww(R.string.classroom_export_all, "classroom/export-all", new ox(this, str6, (byte) 0)));
                 List list3 = this.a3.a;
                 ArrayList arrayList2 = new ArrayList();
                 for (Object obj : list3) {
-                    if (set.contains(((t02) obj).a)) {
+                    if (set.contains(((j12) obj).a)) {
                         arrayList2.add(obj);
                     }
                 }
@@ -1004,22 +1004,22 @@ public final class ClassroomActivity extends l4 {
                 while (i3 < size) {
                     Object obj2 = arrayList2.get(i3);
                     i3++;
-                    t02 t02Var4 = (t02) obj2;
-                    String string12 = getString(R.string.classroom_export_one, t02Var4.b);
+                    j12 j12Var4 = (j12) obj2;
+                    String string12 = getString(R.string.classroom_export_one, j12Var4.b);
                     string12.getClass();
-                    linearLayoutPp2.addView(xx(string12, "classroom/export/".concat(t02Var4.a), new f9((Object) this, (Object) str6, (Object) t02Var4, (byte) 13)));
+                    linearLayoutPp2.addView(xx(string12, "classroom/export/".concat(j12Var4.a), new h9((Object) this, (Object) str6, (Object) j12Var4, (byte) 13)));
                 }
             }
             LinearLayout linearLayout31 = this.a2;
             if (linearLayout31 == null) {
-                yq0.d2("holder");
+                zq0.d2("holder");
                 throw null;
             }
             String string13 = getString(R.string.classroom_report);
             string13.getClass();
-            nx nxVar = new nx(this, str6, (byte) 1);
+            ox oxVar = new ox(this, str6, (byte) 1);
             MaterialButton materialButton2 = new MaterialButton(this);
-            z90.a3(materialButton2, string13, nxVar);
+            aa0.a3(materialButton2, string13, oxVar);
             materialButton2.setBackgroundTintList(ColorStateList.valueOf(getColor(R.color.rb_ac_soft)));
             materialButton2.setTextColor(getColor(R.color.rb_ac_ink));
             materialButton2.setTag("classroom/report");
@@ -1027,14 +1027,14 @@ public final class ClassroomActivity extends l4 {
             linearLayout31.addView(materialButton2);
             LinearLayout linearLayout32 = this.a2;
             if (linearLayout32 == null) {
-                yq0.d2("holder");
+                zq0.d2("holder");
                 throw null;
             }
             String string14 = getString(R.string.classroom_remove);
             string14.getClass();
-            f9 f9Var = new f9((Object) this, (Object) n52VarB, (Object) str6, (byte) 14);
+            h9 h9Var = new h9((Object) this, (Object) d62VarB, (Object) str6, (byte) 14);
             MaterialButton materialButton3 = new MaterialButton(this, null, R.attr.borderlessButtonStyle);
-            z90.a3(materialButton3, string14, f9Var);
+            aa0.a3(materialButton3, string14, h9Var);
             materialButton3.setTextColor(getColor(R.color.rb_ac_ink));
             materialButton3.setTag("classroom/remove-activity");
             materialButton3.setTextColor(-30080);
@@ -1042,70 +1042,70 @@ public final class ClassroomActivity extends l4 {
             linearLayout32.addView(materialButton3);
             return;
         }
-        if (zxVar instanceof ux) {
-            e1(((ux) zxVar).a);
+        if (ayVar instanceof vx) {
+            e1(((vx) ayVar).a);
             return;
         }
-        if (yq0.a(zxVar, qx.e)) {
+        if (zq0.a(ayVar, rx.e)) {
             f3(R.string.classroom_i_study);
             if (this.b0.a.isEmpty()) {
                 LinearLayout linearLayout33 = this.a2;
                 if (linearLayout33 == null) {
-                    yq0.d2("holder");
+                    zq0.d2("holder");
                     throw null;
                 }
                 String string15 = getString(R.string.classroom_none_received);
                 string15.getClass();
                 linearLayout33.addView(f2(this, string15, 0.0f, "classroom/none-received", 6));
             }
-            for (wo1 wo1Var : this.b0.a) {
+            for (cp1 cp1Var : this.b0.a) {
                 LinearLayout linearLayout34 = this.a2;
                 if (linearLayout34 == null) {
-                    yq0.d2("holder");
+                    zq0.d2("holder");
                     throw null;
                 }
-                x xVar = wo1Var.a;
-                List list4 = xVar.c;
-                String str7 = xVar.b;
+                y yVar = cp1Var.a;
+                List list4 = yVar.c;
+                String str7 = yVar.b;
                 if (list4.isEmpty()) {
                     i = 0;
                 } else {
                     Iterator it2 = list4.iterator();
                     i = 0;
                     while (it2.hasNext()) {
-                        if (wo1Var.b(((z) it2.next()).a).b && (i = i + 1) < 0) {
-                            uy.i3();
+                        if (cp1Var.b(((k0) it2.next()).a).b && (i = i + 1) < 0) {
+                            vy.i3();
                             throw null;
                         }
                     }
                 }
-                linearLayout34.addView(c3(fy1.mm(str7, " · ", getString(R.string.classroom_progress, Integer.valueOf(i), Integer.valueOf(list4.size()))), "classroom/received/".concat(xVar.a), new j8(this, wo1Var, (byte) 6)));
+                linearLayout34.addView(c3(ty1.mm(str7, " · ", getString(R.string.classroom_progress, Integer.valueOf(i), Integer.valueOf(list4.size()))), "classroom/received/".concat(yVar.a), new l8(this, cp1Var, (byte) 6)));
             }
             LinearLayout linearLayout35 = this.a2;
             if (linearLayout35 != null) {
-                linearLayout35.addView(ww(R.string.classroom_open_file, "classroom/open-file", new lx(this, (byte) 8)));
+                linearLayout35.addView(ww(R.string.classroom_open_file, "classroom/open-file", new mx(this, (byte) 8)));
                 return;
             } else {
-                yq0.d2("holder");
+                zq0.d2("holder");
                 throw null;
             }
         }
-        if (zxVar instanceof wx) {
-            String str8 = ((wx) zxVar).a;
-            wo1 wo1VarC = this.b0.c(str8);
-            if (wo1VarC == null) {
+        if (ayVar instanceof yx) {
+            String str8 = ((yx) ayVar).a;
+            cp1 cp1VarC = this.b0.c(str8);
+            if (cp1VarC == null) {
                 arrayList.remove(arrayList.size() - 1);
                 e0();
                 return;
             }
-            String str9 = wo1VarC.d;
-            x xVar2 = wo1VarC.a;
-            d2(xVar2.b);
-            String str10 = xVar2.f;
+            String str9 = cp1VarC.d;
+            y yVar2 = cp1VarC.a;
+            d2(yVar2.b);
+            String str10 = yVar2.f;
             if (str10 != null) {
                 LinearLayout linearLayout36 = this.a2;
                 if (linearLayout36 == null) {
-                    yq0.d2("holder");
+                    zq0.d2("holder");
                     throw null;
                 }
                 linearLayout36.addView(f2(this, str10, 13.0f, null, 12));
@@ -1114,137 +1114,137 @@ public final class ClassroomActivity extends l4 {
                 EditText editTextA5 = a2(R.string.classroom_your_name, "classroom/your-name", "");
                 LinearLayout linearLayout37 = this.a2;
                 if (linearLayout37 == null) {
-                    yq0.d2("holder");
+                    zq0.d2("holder");
                     throw null;
                 }
                 linearLayout37.addView(editTextA5);
                 LinearLayout linearLayout38 = this.a2;
                 if (linearLayout38 == null) {
-                    yq0.d2("holder");
+                    zq0.d2("holder");
                     throw null;
                 }
-                linearLayout38.addView(d3(R.string.classroom_save, "classroom/save-name", new f9(this, str8, editTextA5, b8)));
+                linearLayout38.addView(d3(R.string.classroom_save, "classroom/save-name", new h9(this, str8, editTextA5, b8)));
             } else {
                 LinearLayout linearLayout39 = this.a2;
                 if (linearLayout39 == null) {
-                    yq0.d2("holder");
+                    zq0.d2("holder");
                     throw null;
                 }
                 linearLayout39.addView(f2(this, str9, 14.0f, "classroom/student-name-shown", 4));
             }
-            for (z zVar : xVar2.c) {
-                String str11 = zVar.a;
-                gr0 gr0VarB = wo1VarC.b(str11);
-                String string16 = getString(gr0VarB.a() ? R.string.classroom_status_clean : gr0VarB.b ? R.string.classroom_status_done : R.string.classroom_status_todo);
+            for (k0 k0Var : yVar2.c) {
+                String str11 = k0Var.a;
+                ir0 ir0VarB = cp1VarC.b(str11);
+                String string16 = getString(ir0VarB.a() ? R.string.classroom_status_clean : ir0VarB.b ? R.string.classroom_status_done : R.string.classroom_status_todo);
                 string16.getClass();
                 LinearLayout linearLayout40 = this.a2;
                 if (linearLayout40 == null) {
-                    yq0.d2("holder");
+                    zq0.d2("holder");
                     throw null;
                 }
-                String str12 = zVar.ii;
+                String str12 = k0Var.ii;
                 if (str12.length() == 0) {
                     str12 = str11;
                 }
-                linearLayout40.addView(c3(((Object) str12) + " · " + string16, "classroom/item/".concat(str11), new f9((Object) this, (Object) zVar, (Object) str8, (byte) 10)));
+                linearLayout40.addView(c3(((Object) str12) + " · " + string16, "classroom/item/".concat(str11), new h9((Object) this, (Object) k0Var, (Object) str8, (byte) 10)));
             }
             if (str9 != null) {
                 LinearLayout linearLayout41 = this.a2;
                 if (linearLayout41 != null) {
-                    linearLayout41.addView(d3(R.string.classroom_send_result, "classroom/send-result", new f9((Object) this, (Object) str8, (Object) wo1VarC, (byte) 11)));
+                    linearLayout41.addView(d3(R.string.classroom_send_result, "classroom/send-result", new h9((Object) this, (Object) str8, (Object) cp1VarC, (byte) 11)));
                     return;
                 } else {
-                    yq0.d2("holder");
+                    zq0.d2("holder");
                     throw null;
                 }
             }
             return;
         }
-        if (!(zxVar instanceof vx)) {
-            if (!(zxVar instanceof yx)) {
-                m40.oo();
+        if (!(ayVar instanceof wx)) {
+            if (!(ayVar instanceof zx)) {
+                n40.oo();
                 return;
             }
-            yx yxVar = (yx) zxVar;
-            String str13 = yxVar.a;
-            String str14 = yxVar.b;
-            wo1 wo1VarC2 = this.b0.c(str13);
-            if (wo1VarC2 == null || (zVarA = wo1VarC2.a.a(str14)) == null) {
+            zx zxVar = (zx) ayVar;
+            String str13 = zxVar.a;
+            String str14 = zxVar.b;
+            cp1 cp1VarC2 = this.b0.c(str13);
+            if (cp1VarC2 == null || (k0VarA = cp1VarC2.a.a(str14)) == null) {
                 arrayList.remove(arrayList.size() - 1);
                 e0();
                 return;
             }
-            String str15 = zVarA.ii;
+            String str15 = k0VarA.ii;
             if (str15.length() == 0) {
-                str15 = zVarA.a;
+                str15 = k0VarA.a;
             }
             d2(str15);
-            if (zVarA.b == jr0.e) {
+            if (k0VarA.b == lr0.e) {
                 LinearLayout linearLayout42 = this.a2;
                 if (linearLayout42 == null) {
-                    yq0.d2("holder");
+                    zq0.d2("holder");
                     throw null;
                 }
-                TextView textViewF4 = f2(this, zVarA.e, 13.0f, null, 12);
+                TextView textViewF4 = f2(this, k0VarA.e, 13.0f, null, 12);
                 textViewF4.setTextIsSelectable(true);
                 linearLayout42.addView(textViewF4);
             } else {
-                f1(zVarA.a(), false, new i1((byte) 27));
+                f1(k0VarA.a(), false, new i1((byte) 27));
             }
             LinearLayout linearLayout43 = this.a2;
             if (linearLayout43 != null) {
-                linearLayout43.addView(d3(R.string.classroom_mark_seen, "classroom/mark-seen", new f9((Object) this, (Object) str13, (Object) str14, (byte) 8)));
+                linearLayout43.addView(d3(R.string.classroom_mark_seen, "classroom/mark-seen", new h9((Object) this, (Object) str13, (Object) str14, (byte) 8)));
                 return;
             } else {
-                yq0.d2("holder");
+                zq0.d2("holder");
                 throw null;
             }
         }
-        vx vxVar = (vx) zxVar;
-        String str16 = vxVar.a;
-        String str17 = vxVar.b;
-        wo1 wo1VarC3 = this.b0.c(str16);
-        if (wo1VarC3 == null || (zVarA2 = wo1VarC3.a.a(str17)) == null) {
+        wx wxVar = (wx) ayVar;
+        String str16 = wxVar.a;
+        String str17 = wxVar.b;
+        cp1 cp1VarC3 = this.b0.c(str16);
+        if (cp1VarC3 == null || (k0VarA2 = cp1VarC3.a.a(str17)) == null) {
             arrayList.remove(arrayList.size() - 1);
             e0();
             return;
         }
-        final ir0 ir0Var = new ir0(zVarA2);
-        this.b2 = ir0Var;
+        final kr0 kr0Var = new kr0(k0VarA2);
+        this.b2 = kr0Var;
         this.b3 = str16;
         this.c0 = false;
-        String str18 = zVarA2.ii;
+        String str18 = k0VarA2.ii;
         if (str18.length() == 0) {
-            str18 = zVarA2.a;
+            str18 = k0VarA2.a;
         }
         d2(str18);
         LinearLayout linearLayout44 = this.a2;
         if (linearLayout44 == null) {
-            yq0.d2("holder");
+            zq0.d2("holder");
             throw null;
         }
         String string17 = getString(R.string.classroom_solve_prompt);
         string17.getClass();
         linearLayout44.addView(f2(this, string17, 14.0f, null, 12));
-        kw0 kw0Var = ir0Var.b;
-        f1(kw0Var, kw0Var.ii() == 1, new ii((Object) this, (byte) 5));
-        TextView textViewZ = z90.Z(this, "", 15.0f, 0, true, 8);
-        textViewZ.setPadding(0, a1(4), 0, a1(4));
-        textViewZ.setTag("classroom/feedback");
+        nw0 nw0Var = kr0Var.b;
+        f1(nw0Var, nw0Var.ii() == 1, new ii((Object) this, (byte) 5));
+        TextView textViewY = aa0.Y(this, "", 15.0f, 0, true, 8);
+        textViewY.setPadding(0, a1(4), 0, a1(4));
+        textViewY.setTag("classroom/feedback");
         LinearLayout linearLayout45 = this.a2;
         if (linearLayout45 == null) {
-            yq0.d2("holder");
+            zq0.d2("holder");
             throw null;
         }
-        linearLayout45.addView(textViewZ);
-        this.c2 = textViewZ;
+        linearLayout45.addView(textViewY);
+        this.c2 = textViewY;
         LinearLayout linearLayout46 = this.a2;
         if (linearLayout46 == null) {
-            yq0.d2("holder");
+            zq0.d2("holder");
             throw null;
         }
         final Object[] objArr6 = objArr == true ? 1 : 0;
-        linearLayout46.addView(ww(R.string.classroom_hint, "classroom/hint", new gk0() { // from class: ox
+        linearLayout46.addView(ww(R.string.classroom_hint, "classroom/hint", new hk0() { // from class: px
             /* JADX WARN: Code duplicated, block: B:18:0x0051  */
             /* JADX WARN: Code duplicated, block: B:20:0x005e A[LOOP:0: B:7:0x001e->B:20:0x005e, LOOP_END] */
             /* JADX WARN: Code duplicated, block: B:24:0x006f  */
@@ -1255,35 +1255,35 @@ public final class ClassroomActivity extends l4 {
             /*  JADX ERROR: JadxRuntimeException in pass: IfRegionVisitor
                 jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r5v7 java.lang.Object, still in use, count: 2, list:
                   (r5v7 java.lang.Object) from 0x00d5: PHI (r5 I:??) = (r5v4 java.lang.Object), (r5v7 java.lang.Object) binds: [B:42:0x00d4, B:58:0x00d5] A[DONT_GENERATE, DONT_INLINE]
-                  (r5v7 java.lang.Object) from 0x00bf: CHECK_CAST (lw0) (r5v7 java.lang.Object)
-                    at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
-                    at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
-                    at jadx.core.utils.InsnRemover.unbindInsn(InsnRemover.java:93)
-                    at jadx.core.dex.visitors.regions.TernaryMod.makeTernaryInsn(TernaryMod.java:132)
-                    at jadx.core.dex.visitors.regions.TernaryMod.processRegion(TernaryMod.java:67)
-                    at jadx.core.dex.visitors.regions.TernaryMod.enterRegion(TernaryMod.java:50)
-                    at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverseInternal(DepthRegionTraversal.java:96)
-                    at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverse(DepthRegionTraversal.java:27)
-                    at jadx.core.dex.visitors.regions.TernaryMod.process(TernaryMod.java:36)
-                    at jadx.core.dex.visitors.regions.IfRegionVisitor.process(IfRegionVisitor.java:44)
-                    at jadx.core.dex.visitors.regions.IfRegionVisitor.visit(IfRegionVisitor.java:30)
+                  (r5v7 java.lang.Object) from 0x00bf: CHECK_CAST (ow0) (r5v7 java.lang.Object)
+                	at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
+                	at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
+                	at jadx.core.utils.InsnRemover.unbindInsn(InsnRemover.java:93)
+                	at jadx.core.dex.visitors.regions.TernaryMod.makeTernaryInsn(TernaryMod.java:132)
+                	at jadx.core.dex.visitors.regions.TernaryMod.processRegion(TernaryMod.java:67)
+                	at jadx.core.dex.visitors.regions.TernaryMod.enterRegion(TernaryMod.java:50)
+                	at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverseInternal(DepthRegionTraversal.java:96)
+                	at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverse(DepthRegionTraversal.java:27)
+                	at jadx.core.dex.visitors.regions.TernaryMod.process(TernaryMod.java:36)
+                	at jadx.core.dex.visitors.regions.IfRegionVisitor.process(IfRegionVisitor.java:44)
+                	at jadx.core.dex.visitors.regions.IfRegionVisitor.visit(IfRegionVisitor.java:30)
                 */
-            @Override // defpackage.gk0
+            @Override // defpackage.hk0
             public final java.lang.Object a() {
                 /*
                     Method dump skipped, instruction units count: 242
                     To view this dump add '--comments-level debug' option
                 */
-                throw new UnsupportedOperationException("Method not decompiled: defpackage.ox.a():java.lang.Object");
+                throw new UnsupportedOperationException("Method not decompiled: defpackage.px.a():java.lang.Object");
             }
         }));
         LinearLayout linearLayout47 = this.a2;
         if (linearLayout47 == null) {
-            yq0.d2("holder");
+            zq0.d2("holder");
             throw null;
         }
         final byte b9 = 1;
-        linearLayout47.addView(ww(R.string.classroom_show_answer, "classroom/show-answer", new gk0() { // from class: ox
+        linearLayout47.addView(ww(R.string.classroom_show_answer, "classroom/show-answer", new hk0() { // from class: px
             /* JADX WARN: Code duplicated, block: B:18:0x0051  */
             /* JADX WARN: Code duplicated, block: B:20:0x005e A[LOOP:0: B:7:0x001e->B:20:0x005e, LOOP_END] */
             /* JADX WARN: Code duplicated, block: B:24:0x006f  */
@@ -1294,32 +1294,32 @@ public final class ClassroomActivity extends l4 {
             /*  JADX ERROR: JadxRuntimeException in pass: IfRegionVisitor
                 jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r5v7 java.lang.Object, still in use, count: 2, list:
                   (r5v7 java.lang.Object) from 0x00d5: PHI (r5 I:??) = (r5v4 java.lang.Object), (r5v7 java.lang.Object) binds: [B:42:0x00d4, B:58:0x00d5] A[DONT_GENERATE, DONT_INLINE]
-                  (r5v7 java.lang.Object) from 0x00bf: CHECK_CAST (lw0) (r5v7 java.lang.Object)
-                    at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
-                    at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
-                    at jadx.core.utils.InsnRemover.unbindInsn(InsnRemover.java:93)
-                    at jadx.core.dex.visitors.regions.TernaryMod.makeTernaryInsn(TernaryMod.java:132)
-                    at jadx.core.dex.visitors.regions.TernaryMod.processRegion(TernaryMod.java:67)
-                    at jadx.core.dex.visitors.regions.TernaryMod.enterRegion(TernaryMod.java:50)
-                    at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverseInternal(DepthRegionTraversal.java:96)
-                    at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverse(DepthRegionTraversal.java:27)
-                    at jadx.core.dex.visitors.regions.TernaryMod.process(TernaryMod.java:36)
-                    at jadx.core.dex.visitors.regions.IfRegionVisitor.process(IfRegionVisitor.java:44)
+                  (r5v7 java.lang.Object) from 0x00bf: CHECK_CAST (ow0) (r5v7 java.lang.Object)
+                	at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
+                	at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
+                	at jadx.core.utils.InsnRemover.unbindInsn(InsnRemover.java:93)
+                	at jadx.core.dex.visitors.regions.TernaryMod.makeTernaryInsn(TernaryMod.java:132)
+                	at jadx.core.dex.visitors.regions.TernaryMod.processRegion(TernaryMod.java:67)
+                	at jadx.core.dex.visitors.regions.TernaryMod.enterRegion(TernaryMod.java:50)
+                	at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverseInternal(DepthRegionTraversal.java:96)
+                	at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverse(DepthRegionTraversal.java:27)
+                	at jadx.core.dex.visitors.regions.TernaryMod.process(TernaryMod.java:36)
+                	at jadx.core.dex.visitors.regions.IfRegionVisitor.process(IfRegionVisitor.java:44)
                 */
-            @Override // defpackage.gk0
+            @Override // defpackage.hk0
             public final java.lang.Object a() {
                 /*
                     Method dump skipped, instruction units count: 242
                     To view this dump add '--comments-level debug' option
                 */
-                throw new UnsupportedOperationException("Method not decompiled: defpackage.ox.a():java.lang.Object");
+                throw new UnsupportedOperationException("Method not decompiled: defpackage.px.a():java.lang.Object");
             }
         }));
     }
 
     /* JADX WARN: Code duplicated, block: B:158:0x03c9  */
     /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r11v6, types: [ib0] */
+    /* JADX WARN: Type inference failed for: r11v6, types: [jb0] */
     /* JADX WARN: Type inference failed for: r11v7, types: [java.lang.Iterable] */
     /* JADX WARN: Type inference failed for: r11v8, types: [java.util.ArrayList] */
     /* JADX WARN: Type inference failed for: r17v1, types: [java.lang.String, java.lang.Throwable] */
@@ -1327,64 +1327,64 @@ public final class ClassroomActivity extends l4 {
         int i;
         int i2;
         ?? arrayList;
-        yg1 yg1Var;
+        dh1 dh1Var;
         int i3;
         int i4;
         boolean z;
         Object next;
         int i5;
         int i6;
-        w02 w02Var;
-        n52 n52VarB = this.a3.b(str);
-        if (n52VarB == null) {
+        m12 m12Var;
+        d62 d62VarB = this.a3.b(str);
+        if (d62VarB == null) {
             ArrayList arrayList2 = this.b1;
-            arrayList2.remove(uy.h2(arrayList2));
+            arrayList2.remove(vy.h2(arrayList2));
             e0();
             return;
         }
-        d2(n52VarB.a.b);
+        d2(d62VarB.a.b);
         LinearLayout linearLayout = this.a2;
         Object obj = null;
         if (linearLayout == null) {
-            yq0.d2("holder");
+            zq0.d2("holder");
             throw null;
         }
         String string = getString(R.string.classroom_students);
         string.getClass();
         linearLayout.addView(f2(this, string, 17.0f, null, 8));
-        k62 k62Var = this.a3;
-        k62Var.getClass();
-        n52 n52VarB2 = k62Var.b(str);
-        ns1 ns1Var = ns1.f;
-        if (n52VarB2 == null) {
-            throw new ms1(ns1Var);
+        a72 a72Var = this.a3;
+        a72Var.getClass();
+        d62 d62VarB2 = a72Var.b(str);
+        ts1 ts1Var = ts1.f;
+        if (d62VarB2 == null) {
+            throw new ss1(ts1Var);
         }
-        List list = n52VarB2.a.c;
-        List list2 = k62Var.a;
+        List list = d62VarB2.a.c;
+        List list2 = a72Var.a;
         ArrayList arrayList3 = new ArrayList();
         for (Object obj2 : list2) {
-            if (n52VarB2.b.contains(((t02) obj2).a)) {
+            if (d62VarB2.b.contains(((j12) obj2).a)) {
                 arrayList3.add(obj2);
             }
         }
-        List<t02> listB = ty.B(arrayList3, new o2((byte) 21));
-        ArrayList arrayList4 = new ArrayList(vy.j1(listB, 10));
-        for (t02 t02Var : listB) {
-            o0 o0VarLl = k62Var.ll(str, t02Var.a);
-            String str2 = t02Var.a;
-            if (o0VarLl == null) {
-                w02Var = new w02(str2, t02Var.b, false, 0, 0, 0, list.size());
+        List<j12> listB = uy.B(arrayList3, new p2((byte) 21));
+        ArrayList arrayList4 = new ArrayList(wy.j1(listB, 10));
+        for (j12 j12Var : listB) {
+            p0 p0VarLl = a72Var.ll(str, j12Var.a);
+            String str2 = j12Var.a;
+            if (p0VarLl == null) {
+                m12Var = new m12(str2, j12Var.b, false, 0, 0, 0, list.size());
             } else {
-                List list3 = o0VarLl.h;
-                String str3 = t02Var.b;
+                List list3 = p0VarLl.h;
+                String str3 = j12Var.b;
                 if (list3.isEmpty()) {
                     i5 = 0;
                 } else {
                     Iterator it = list3.iterator();
                     i5 = 0;
                     while (it.hasNext()) {
-                        if (((gr0) it.next()).b && (i5 = i5 + 1) < 0) {
-                            uy.i3();
+                        if (((ir0) it.next()).b && (i5 = i5 + 1) < 0) {
+                            vy.i3();
                             throw null;
                         }
                     }
@@ -1395,8 +1395,8 @@ public final class ClassroomActivity extends l4 {
                     Iterator it2 = list3.iterator();
                     int i7 = 0;
                     while (it2.hasNext()) {
-                        if (((gr0) it2.next()).a() && (i7 = i7 + 1) < 0) {
-                            uy.i3();
+                        if (((ir0) it2.next()).a() && (i7 = i7 + 1) < 0) {
+                            vy.i3();
                             throw null;
                         }
                     }
@@ -1405,72 +1405,72 @@ public final class ClassroomActivity extends l4 {
                 Iterator it3 = list3.iterator();
                 int i8 = 0;
                 while (it3.hasNext()) {
-                    i8 += ((gr0) it3.next()).c;
+                    i8 += ((ir0) it3.next()).c;
                 }
-                w02Var = new w02(str2, str3, true, i5, i6, i8, list.size());
+                m12Var = new m12(str2, str3, true, i5, i6, i8, list.size());
             }
-            arrayList4.add(w02Var);
+            arrayList4.add(m12Var);
         }
         int size = arrayList4.size();
         int i9 = 0;
         while (i9 < size) {
             Object obj3 = arrayList4.get(i9);
             i9++;
-            w02 w02Var2 = (w02) obj3;
-            boolean z2 = w02Var2.c;
-            String str4 = w02Var2.b;
-            String string2 = !z2 ? getString(R.string.classroom_report_not_answered, str4) : getString(R.string.classroom_report_student, str4, Integer.valueOf(w02Var2.d), Integer.valueOf(w02Var2.g), Integer.valueOf(w02Var2.e), Integer.valueOf(w02Var2.f));
+            m12 m12Var2 = (m12) obj3;
+            boolean z2 = m12Var2.c;
+            String str4 = m12Var2.b;
+            String string2 = !z2 ? getString(R.string.classroom_report_not_answered, str4) : getString(R.string.classroom_report_student, str4, Integer.valueOf(m12Var2.d), Integer.valueOf(m12Var2.g), Integer.valueOf(m12Var2.e), Integer.valueOf(m12Var2.f));
             string2.getClass();
             LinearLayout linearLayout2 = this.a2;
             if (linearLayout2 == null) {
-                yq0.d2("holder");
+                zq0.d2("holder");
                 throw obj;
             }
-            linearLayout2.addView(f2(this, string2, 0.0f, "classroom/report-student/".concat(w02Var2.a), 6));
+            linearLayout2.addView(f2(this, string2, 0.0f, "classroom/report-student/".concat(m12Var2.a), 6));
             obj = obj;
         }
         ?? r17 = obj;
         LinearLayout linearLayout3 = this.a2;
         if (linearLayout3 == null) {
-            yq0.d2("holder");
+            zq0.d2("holder");
             throw r17;
         }
         String string3 = getString(R.string.classroom_report_items);
         string3.getClass();
         linearLayout3.addView(f2(this, string3, 17.0f, r17, 8));
-        k62 k62Var2 = this.a3;
-        k62Var2.getClass();
-        n52 n52VarB3 = k62Var2.b(str);
-        if (n52VarB3 == null) {
-            throw new ms1(ns1Var);
+        a72 a72Var2 = this.a3;
+        a72Var2.getClass();
+        d62 d62VarB3 = a72Var2.b(str);
+        if (d62VarB3 == null) {
+            throw new ss1(ts1Var);
         }
-        List list4 = k62Var2.d;
+        List list4 = a72Var2.d;
         ArrayList arrayList5 = new ArrayList();
         for (Object obj4 : list4) {
-            if (((o0) obj4).b.equals(str)) {
+            if (((p0) obj4).b.equals(str)) {
                 arrayList5.add(obj4);
             }
         }
-        List<z> list5 = n52VarB3.a.c;
-        ArrayList arrayList6 = new ArrayList(vy.j1(list5, 10));
-        for (z zVar : list5) {
+        List<k0> list5 = d62VarB3.a.c;
+        ArrayList arrayList6 = new ArrayList(wy.j1(list5, 10));
+        for (k0 k0Var : list5) {
             ArrayList arrayList7 = new ArrayList();
             int size2 = arrayList5.size();
             int i10 = 0;
             while (i10 < size2) {
                 Object obj5 = arrayList5.get(i10);
                 i10++;
-                Iterator it4 = ((o0) obj5).h.iterator();
+                Iterator it4 = ((p0) obj5).h.iterator();
                 do {
                     if (!it4.hasNext()) {
                         next = null;
                         break;
                     }
                     next = it4.next();
-                } while (!yq0.a(((gr0) next).a, zVar.a));
-                gr0 gr0Var = (gr0) next;
-                if (gr0Var != null) {
-                    arrayList7.add(gr0Var);
+                } while (!zq0.a(((ir0) next).a, k0Var.a));
+                ir0 ir0Var = (ir0) next;
+                if (ir0Var != null) {
+                    arrayList7.add(ir0Var);
                 }
             }
             if (arrayList7.isEmpty()) {
@@ -1482,20 +1482,20 @@ public final class ClassroomActivity extends l4 {
                 while (i11 < size3) {
                     Object obj6 = arrayList7.get(i11);
                     i11++;
-                    if (((gr0) obj6).c > 0 && (i3 = i3 + 1) < 0) {
-                        uy.i3();
+                    if (((ir0) obj6).c > 0 && (i3 = i3 + 1) < 0) {
+                        vy.i3();
                         throw null;
                     }
                 }
             }
-            String str5 = zVar.a;
-            String str6 = zVar.ii;
+            String str5 = k0Var.a;
+            String str6 = k0Var.ii;
             if (str6.length() == 0) {
-                str6 = zVar.a;
+                str6 = k0Var.a;
             }
             String str7 = str6;
-            String str8 = zVar.h;
-            String str9 = zVar.c;
+            String str8 = k0Var.h;
+            String str9 = k0Var.c;
             if (arrayList7.isEmpty()) {
                 i4 = 0;
             } else {
@@ -1505,8 +1505,8 @@ public final class ClassroomActivity extends l4 {
                 while (i12 < size4) {
                     Object obj7 = arrayList7.get(i12);
                     i12++;
-                    if (((gr0) obj7).b && (i13 = i13 + 1) < 0) {
-                        uy.i3();
+                    if (((ir0) obj7).b && (i13 = i13 + 1) < 0) {
+                        vy.i3();
                         throw null;
                     }
                 }
@@ -1518,7 +1518,7 @@ public final class ClassroomActivity extends l4 {
             while (i14 < size5) {
                 Object obj8 = arrayList7.get(i14);
                 i14++;
-                i15 += ((gr0) obj8).c;
+                i15 += ((ir0) obj8).c;
             }
             if (i3 >= 2) {
                 z = true;
@@ -1530,7 +1530,7 @@ public final class ClassroomActivity extends l4 {
                         if (i16 < size6) {
                             Object obj9 = arrayList7.get(i16);
                             i16++;
-                            if (((gr0) obj9).c >= 3) {
+                            if (((ir0) obj9).c >= 3) {
                                 z = true;
                             }
                         }
@@ -1538,25 +1538,25 @@ public final class ClassroomActivity extends l4 {
                 }
                 z = false;
             }
-            arrayList6.add(new fr0(str5, str7, str8, str9, i4, i15, i3, z));
+            arrayList6.add(new hr0(str5, str7, str8, str9, i4, i15, i3, z));
         }
         int size7 = arrayList6.size();
         int i17 = 0;
         while (i17 < size7) {
             Object obj10 = arrayList6.get(i17);
             i17++;
-            fr0 fr0Var = (fr0) obj10;
-            String strZz = fy1.zz(getString(R.string.classroom_report_item, fr0Var.b, Integer.valueOf(fr0Var.e), Integer.valueOf(fr0Var.f)), fr0Var.h ? fy1.xx(" · ", getString(R.string.classroom_recurring)) : "");
+            hr0 hr0Var = (hr0) obj10;
+            String strZz = ty1.zz(getString(R.string.classroom_report_item, hr0Var.b, Integer.valueOf(hr0Var.e), Integer.valueOf(hr0Var.f)), hr0Var.h ? ty1.xx(" · ", getString(R.string.classroom_recurring)) : "");
             LinearLayout linearLayout4 = this.a2;
             if (linearLayout4 == null) {
-                yq0.d2("holder");
+                zq0.d2("holder");
                 throw null;
             }
-            linearLayout4.addView(f2(this, strZz, 0.0f, fy1.xx("classroom/report-item/", fr0Var.a), 6));
+            linearLayout4.addView(f2(this, strZz, 0.0f, ty1.xx("classroom/report-item/", hr0Var.a), 6));
         }
-        k62 k62Var3 = this.a3;
-        k62Var3.getClass();
-        List list6 = k62Var3.d;
+        a72 a72Var3 = this.a3;
+        a72Var3.getClass();
+        List list6 = a72Var3.d;
         ArrayList arrayList8 = new ArrayList();
         for (Object obj11 : list6) {
             arrayList8.add(obj11);
@@ -1567,34 +1567,34 @@ public final class ClassroomActivity extends l4 {
         while (i18 < size8) {
             Object obj12 = arrayList8.get(i18);
             i18++;
-            o0 o0Var = (o0) obj12;
-            n52 n52VarB4 = k62Var3.b(o0Var.b);
-            if (n52VarB4 != null) {
-                x xVar = n52VarB4.a;
-                List<gr0> list7 = o0Var.h;
+            p0 p0Var = (p0) obj12;
+            d62 d62VarB4 = a72Var3.b(p0Var.b);
+            if (d62VarB4 != null) {
+                y yVar = d62VarB4.a;
+                List<ir0> list7 = p0Var.h;
                 arrayList = new ArrayList();
-                for (gr0 gr0Var2 : list7) {
-                    z zVarA = xVar.a(gr0Var2.a);
-                    if (zVarA == null) {
-                        yg1Var = null;
+                for (ir0 ir0Var2 : list7) {
+                    k0 k0VarA = yVar.a(ir0Var2.a);
+                    if (k0VarA == null) {
+                        dh1Var = null;
                     } else {
-                        if (zVarA.g.isEmpty()) {
-                            zVarA = null;
+                        if (k0VarA.g.isEmpty()) {
+                            k0VarA = null;
                         }
-                        if (zVarA != null) {
-                            yg1Var = new yg1(zVarA, gr0Var2);
+                        if (k0VarA != null) {
+                            dh1Var = new dh1(k0VarA, ir0Var2);
                         } else {
-                            yg1Var = null;
+                            dh1Var = null;
                         }
                     }
-                    if (yg1Var != null) {
-                        arrayList.add(yg1Var);
+                    if (dh1Var != null) {
+                        arrayList.add(dh1Var);
                     }
                 }
             } else {
-                arrayList = ib0.c;
+                arrayList = jb0.c;
             }
-            az.go(arrayList9, arrayList);
+            bz.go(arrayList9, arrayList);
         }
         LinkedHashMap linkedHashMap = new LinkedHashMap();
         int size9 = arrayList9.size();
@@ -1602,21 +1602,21 @@ public final class ClassroomActivity extends l4 {
         while (i19 < size9) {
             Object obj13 = arrayList9.get(i19);
             i19++;
-            z zVar2 = (z) ((yg1) obj13).c;
-            yg1 yg1Var2 = new yg1(zVar2.c, zVar2.h);
-            Object arrayList10 = linkedHashMap.get(yg1Var2);
+            k0 k0Var2 = (k0) ((dh1) obj13).c;
+            dh1 dh1Var2 = new dh1(k0Var2.c, k0Var2.h);
+            Object arrayList10 = linkedHashMap.get(dh1Var2);
             if (arrayList10 == null) {
                 arrayList10 = new ArrayList();
-                linkedHashMap.put(yg1Var2, arrayList10);
+                linkedHashMap.put(dh1Var2, arrayList10);
             }
             ((List) arrayList10).add(obj13);
         }
         ArrayList arrayList11 = new ArrayList(linkedHashMap.size());
         for (Map.Entry entry : linkedHashMap.entrySet()) {
-            yg1 yg1Var3 = (yg1) entry.getKey();
+            dh1 dh1Var3 = (dh1) entry.getKey();
             List list8 = (List) entry.getValue();
-            String str10 = (String) yg1Var3.c;
-            String str11 = (String) yg1Var3.d;
+            String str10 = (String) dh1Var3.c;
+            String str11 = (String) dh1Var3.d;
             int size10 = list8.size();
             if (list8.isEmpty()) {
                 i = 0;
@@ -1624,8 +1624,8 @@ public final class ClassroomActivity extends l4 {
                 Iterator it5 = list8.iterator();
                 int i20 = 0;
                 while (it5.hasNext()) {
-                    if (((gr0) ((yg1) it5.next()).d).b && (i20 = i20 + 1) < 0) {
-                        uy.i3();
+                    if (((ir0) ((dh1) it5.next()).d).b && (i20 = i20 + 1) < 0) {
+                        vy.i3();
                         throw null;
                     }
                 }
@@ -1637,8 +1637,8 @@ public final class ClassroomActivity extends l4 {
                 Iterator it6 = list8.iterator();
                 int i21 = 0;
                 while (it6.hasNext()) {
-                    if (((gr0) ((yg1) it6.next()).d).a() && (i21 = i21 + 1) < 0) {
-                        uy.i3();
+                    if (((ir0) ((dh1) it6.next()).d).a() && (i21 = i21 + 1) < 0) {
+                        vy.i3();
                         throw null;
                     }
                 }
@@ -1647,106 +1647,106 @@ public final class ClassroomActivity extends l4 {
             Iterator it7 = list8.iterator();
             int i22 = 0;
             while (it7.hasNext()) {
-                i22 += ((gr0) ((yg1) it7.next()).d).c;
+                i22 += ((ir0) ((dh1) it7.next()).d).c;
             }
-            arrayList11.add(new w72(str10, str11, size10, i, i2, i22));
+            arrayList11.add(new m82(str10, str11, size10, i, i2, i22));
         }
-        List<w72> listB2 = ty.B(arrayList11, y80.jj(new i1((byte) 28), new i1((byte) 29), new iy((byte) 0)));
+        List<m82> listB2 = uy.B(arrayList11, z80.jj(new i1((byte) 28), new i1((byte) 29), new jy((byte) 0)));
         if (!listB2.isEmpty()) {
             LinearLayout linearLayout5 = this.a2;
             if (linearLayout5 == null) {
-                yq0.d2("holder");
+                zq0.d2("holder");
                 throw null;
             }
             String string4 = getString(R.string.classroom_report_themes);
             string4.getClass();
             linearLayout5.addView(f2(this, string4, 17.0f, null, 8));
         }
-        for (w72 w72Var : listB2) {
+        for (m82 m82Var : listB2) {
             LinearLayout linearLayout6 = this.a2;
             if (linearLayout6 == null) {
-                yq0.d2("holder");
+                zq0.d2("holder");
                 throw null;
             }
-            String str12 = w72Var.a;
-            String str13 = w72Var.b;
+            String str12 = m82Var.a;
+            String str13 = m82Var.b;
             String strB1 = b1(str12);
-            String string5 = yq0.a(str13, "ownGames") ? getString(R.string.classroom_theme_ownGames) : str13;
+            String string5 = zq0.a(str13, "ownGames") ? getString(R.string.classroom_theme_ownGames) : str13;
             string5.getClass();
-            String string6 = getString(R.string.classroom_theme_line, strB1, string5, Integer.valueOf(w72Var.e), Integer.valueOf(w72Var.c));
+            String string6 = getString(R.string.classroom_theme_line, strB1, string5, Integer.valueOf(m82Var.e), Integer.valueOf(m82Var.c));
             string6.getClass();
-            linearLayout6.addView(f2(this, string6, 0.0f, fy1.nn("classroom/report-theme/", w72Var.a, "/", str13), 6));
+            linearLayout6.addView(f2(this, string6, 0.0f, ty1.nn("classroom/report-theme/", m82Var.a, "/", str13), 6));
         }
     }
 
-    public final void e3(v02 v02Var) throws IOException {
-        f4 f4Var = this.a1;
-        if (f4Var == null) {
-            yq0.d2("store");
+    public final void e3(l12 l12Var) throws IOException {
+        g4 g4Var = this.a1;
+        if (g4Var == null) {
+            zq0.d2("store");
             throw null;
         }
-        v02Var.getClass();
-        f4Var.h("inbox.json", v02Var.a());
-        this.b0 = v02Var;
+        l12Var.getClass();
+        g4Var.h("inbox.json", l12Var.a());
+        this.b0 = l12Var;
     }
 
-    public final void f0(k62 k62Var) {
-        f4 f4Var = this.a1;
-        if (f4Var == null) {
-            yq0.d2("store");
+    public final void f0(a72 a72Var) {
+        g4 g4Var = this.a1;
+        if (g4Var == null) {
+            zq0.d2("store");
             throw null;
         }
-        k62Var.getClass();
+        a72Var.getClass();
         JSONObject jSONObject = new JSONObject();
         jSONObject.put("format", 1);
-        List<t02> list = k62Var.a;
-        ArrayList arrayList = new ArrayList(vy.j1(list, 10));
-        for (t02 t02Var : list) {
-            arrayList.add(new JSONObject().put("id", t02Var.a).put("name", t02Var.b).put("createdAt", t02Var.c).put("note", t02Var.d));
+        List<j12> list = a72Var.a;
+        ArrayList arrayList = new ArrayList(wy.j1(list, 10));
+        for (j12 j12Var : list) {
+            arrayList.add(new JSONObject().put("id", j12Var.a).put("name", j12Var.b).put("createdAt", j12Var.c).put("note", j12Var.d));
         }
         jSONObject.put("students", new JSONArray((Collection) arrayList));
-        List<ex> list2 = k62Var.b;
-        ArrayList arrayList2 = new ArrayList(vy.j1(list2, 10));
-        for (ex exVar : list2) {
-            arrayList2.add(new JSONObject().put("id", exVar.a).put("name", exVar.b).put("students", new JSONArray((Collection) exVar.c)));
+        List<fx> list2 = a72Var.b;
+        ArrayList arrayList2 = new ArrayList(wy.j1(list2, 10));
+        for (fx fxVar : list2) {
+            arrayList2.add(new JSONObject().put("id", fxVar.a).put("name", fxVar.b).put("students", new JSONArray((Collection) fxVar.c)));
         }
         jSONObject.put("classes", new JSONArray((Collection) arrayList2));
-        List<n52> list3 = k62Var.c;
-        ArrayList arrayList3 = new ArrayList(vy.j1(list3, 10));
-        for (n52 n52Var : list3) {
-            JSONObject jSONObjectPut = new JSONObject().put("activity", gn2.b(n52Var.a, null)).put("assignees", new JSONArray((Collection) ty.A(n52Var.b))).put("classIds", new JSONArray((Collection) n52Var.c));
-            Long l = n52Var.d;
+        List<d62> list3 = a72Var.c;
+        ArrayList arrayList3 = new ArrayList(wy.j1(list3, 10));
+        for (d62 d62Var : list3) {
+            JSONObject jSONObjectPut = new JSONObject().put("activity", ao2.b(d62Var.a, null)).put("assignees", new JSONArray((Collection) uy.A(d62Var.b))).put("classIds", new JSONArray((Collection) d62Var.c));
+            Long l = d62Var.d;
             if (l != null) {
                 jSONObjectPut.put("exportedAt", l.longValue());
             }
             arrayList3.add(jSONObjectPut);
         }
         jSONObject.put("activities", new JSONArray((Collection) arrayList3));
-        List list4 = k62Var.d;
-        ArrayList arrayList4 = new ArrayList(vy.j1(list4, 10));
+        List list4 = a72Var.d;
+        ArrayList arrayList4 = new ArrayList(wy.j1(list4, 10));
         Iterator it = list4.iterator();
         while (it.hasNext()) {
-            arrayList4.add(gn2.f1((o0) it.next()));
+            arrayList4.add(ao2.f1((p0) it.next()));
         }
         jSONObject.put("results", new JSONArray((Collection) arrayList4));
         String string = jSONObject.toString();
         string.getClass();
-        f4Var.h("roster.json", string);
-        this.a3 = k62Var;
+        g4Var.h("roster.json", string);
+        this.a3 = a72Var;
     }
 
-    public final void f1(kw0 kw0Var, boolean z, rk0 rk0Var) {
-        z51 z51Var = new z51(this);
-        z51Var.setGame(kw0Var);
-        z51Var.setFlipped(z);
-        z51Var.setOnSquare(rk0Var);
-        z51Var.setTag("classroom/board");
-        this.c1 = z51Var;
+    public final void f1(nw0 nw0Var, boolean z, sk0 sk0Var) {
+        e61 e61Var = new e61(this);
+        e61Var.setGame(nw0Var);
+        e61Var.setFlipped(z);
+        e61Var.setOnSquare(sk0Var);
+        e61Var.setTag("classroom/board");
+        this.c1 = e61Var;
         LinearLayout linearLayout = this.a2;
         if (linearLayout != null) {
-            linearLayout.addView(z51Var, new LinearLayout.LayoutParams(-1, -2));
+            linearLayout.addView(e61Var, new LinearLayout.LayoutParams(-1, -2));
         } else {
-            yq0.d2("holder");
+            zq0.d2("holder");
             throw null;
         }
     }
@@ -1757,19 +1757,19 @@ public final class ClassroomActivity extends l4 {
         d2(string);
     }
 
-    @Override // defpackage.l4, androidx.activity.ComponentActivity, android.app.Activity
+    @Override // defpackage.m4, androidx.activity.ComponentActivity, android.app.Activity
     public final void onCreate(Bundle bundle) {
         Uri data;
         super.onCreate(bundle);
-        f4 f4Var = new f4(new File(getFilesDir(), "classroom"));
-        this.a1 = f4Var;
-        this.a3 = (k62) f4Var.c("roster.json", new k62(), new h4(1, k62.e, j62.class, "decode", "decode(Ljava/lang/String;)Lcom/chess/assistant/classroom/TeacherRoster;", 0, (byte) 16));
-        f4 f4Var2 = this.a1;
-        if (f4Var2 == null) {
-            yq0.d2("store");
+        g4 g4Var = new g4(new File(getFilesDir(), "classroom"));
+        this.a1 = g4Var;
+        this.a3 = (a72) g4Var.c("roster.json", new a72(), new i4(1, a72.e, z62.class, "decode", "decode(Ljava/lang/String;)Lcom/chess/assistant/classroom/TeacherRoster;", 0, (byte) 16));
+        g4 g4Var2 = this.a1;
+        if (g4Var2 == null) {
+            zq0.d2("store");
             throw null;
         }
-        this.b0 = (v02) f4Var2.c("inbox.json", new v02(), new h4(1, v02.b, u02.class, "decode", "decode(Ljava/lang/String;)Lcom/chess/assistant/classroom/StudentInbox;", 0, (byte) 15));
+        this.b0 = (l12) g4Var2.c("inbox.json", new l12(), new i4(1, l12.b, k12.class, "decode", "decode(Ljava/lang/String;)Lcom/chess/assistant/classroom/StudentInbox;", 0, (byte) 15));
         LinearLayout linearLayout = new LinearLayout(this);
         linearLayout.setOrientation(1);
         linearLayout.setPadding(a1(16), a1(28), a1(16), a1(20));
@@ -1780,22 +1780,22 @@ public final class ClassroomActivity extends l4 {
         scrollView.setBackgroundColor(getColor(R.color.bg_primary));
         LinearLayout linearLayout2 = this.a2;
         if (linearLayout2 == null) {
-            yq0.d2("holder");
+            zq0.d2("holder");
             throw null;
         }
         scrollView.addView(linearLayout2);
         EdgeToEdge.enable$default(this, null, null, 3, null);
         FrameLayout frameLayout = new FrameLayout(this);
         frameLayout.addView(scrollView, new FrameLayout.LayoutParams(-1, -1));
-        m40 m40Var = new m40((byte) 20);
-        WeakHashMap weakHashMap = le2.a;
-        de2.ii(frameLayout, m40Var);
+        n40 n40Var = new n40((byte) 20);
+        WeakHashMap weakHashMap = ff2.a;
+        xe2.ii(frameLayout, n40Var);
         setContentView(frameLayout);
-        g().a(this, new ay(this));
-        this.b1.add(qx.c);
+        g().a(this, new cy(this));
+        this.b1.add(rx.c);
         e0();
         Intent intent = getIntent();
-        if (intent == null || (data = intent.getData()) == null || !yq0.a(intent.getAction(), "android.intent.action.VIEW")) {
+        if (intent == null || (data = intent.getData()) == null || !zq0.a(intent.getAction(), "android.intent.action.VIEW")) {
             return;
         }
         intent.setData(null);
@@ -1808,30 +1808,30 @@ public final class ClassroomActivity extends l4 {
         super.onNewIntent(intent);
         setIntent(intent);
         Uri data = intent.getData();
-        if (data == null || !yq0.a(intent.getAction(), "android.intent.action.VIEW")) {
+        if (data == null || !zq0.a(intent.getAction(), "android.intent.action.VIEW")) {
             return;
         }
         intent.setData(null);
         c1(data, true);
     }
 
-    @Override // defpackage.l4, android.app.Activity
+    @Override // defpackage.m4, android.app.Activity
     public final void onPause() {
         c2();
         super.onPause();
     }
 
-    public final void uu(String str, x xVar) throws IOException {
+    public final void uu(String str, y yVar) throws IOException {
         try {
-            e3((v02) v02.d(this.b0, str, System.currentTimeMillis()).c);
+            e3((l12) l12.d(this.b0, str, System.currentTimeMillis()).c);
             ArrayList arrayList = this.b1;
             arrayList.clear();
-            arrayList.add(qx.c);
-            arrayList.add(qx.e);
-            b3(new wx(xVar.a));
-        } catch (up0 unused) {
+            arrayList.add(rx.c);
+            arrayList.add(rx.e);
+            b3(new yx(yVar.a));
+        } catch (vp0 unused) {
             d1(R.string.apps_class_err_inbox_full);
-        } catch (tp0 unused2) {
+        } catch (up0 unused2) {
             d1(R.string.classroom_err_changed);
         } catch (IllegalArgumentException unused3) {
             d1(R.string.classroom_err_generic);
@@ -1839,59 +1839,59 @@ public final class ClassroomActivity extends l4 {
     }
 
     public final void vv(String str) {
-        hr0 hr0Var;
-        ir0 ir0Var = this.b2;
-        if (ir0Var != null) {
-            kw0 kw0Var = ir0Var.b;
-            z zVar = ir0Var.a;
+        jr0 jr0Var;
+        kr0 kr0Var = this.b2;
+        if (kr0Var != null) {
+            nw0 nw0Var = kr0Var.b;
+            k0 k0Var = kr0Var.a;
             str.getClass();
-            if (!ir0Var.a()) {
-                List listE = kw0Var.e();
+            if (!kr0Var.a()) {
+                List listE = nw0Var.e();
                 if (!listE.isEmpty()) {
                     Iterator it = listE.iterator();
                     while (true) {
                         if (!it.hasNext()) {
-                            hr0Var = hr0.d;
+                            jr0Var = jr0.d;
                             break;
                         }
-                        if (yq0.a(((lw0) it.next()).a, str)) {
-                            List list = zVar.g;
-                            if (!str.equals(list.get(ir0Var.c))) {
-                                ir0Var.d++;
-                                hr0Var = hr0.c;
+                        if (zq0.a(((ow0) it.next()).a, str)) {
+                            List list = k0Var.g;
+                            if (!str.equals(list.get(kr0Var.c))) {
+                                kr0Var.d++;
+                                jr0Var = jr0.c;
                                 break;
                             }
-                            if (!kw0Var.g(str)) {
-                                m40.f("Check failed.");
+                            if (!nw0Var.g(str)) {
+                                n40.f("Check failed.");
                                 return;
                             }
-                            int i = ir0Var.c + 1;
-                            ir0Var.c = i;
+                            int i = kr0Var.c + 1;
+                            kr0Var.c = i;
                             if (i < list.size()) {
-                                if (!kw0Var.g((String) list.get(ir0Var.c))) {
-                                    m40.f("Scripted reply is illegal");
+                                if (!nw0Var.g((String) list.get(kr0Var.c))) {
+                                    n40.f("Scripted reply is illegal");
                                     return;
                                 }
-                                ir0Var.c++;
+                                kr0Var.c++;
                             }
-                            if (!ir0Var.a()) {
-                                hr0Var = hr0.e;
+                            if (!kr0Var.a()) {
+                                jr0Var = jr0.e;
                                 break;
                             } else {
-                                hr0Var = hr0.f;
+                                jr0Var = jr0.f;
                                 break;
                             }
                         }
                     }
                 } else {
-                    hr0Var = hr0.d;
+                    jr0Var = jr0.d;
                     break;
                 }
             } else {
-                hr0Var = hr0.f;
+                jr0Var = jr0.f;
             }
-            z51 z51Var = this.c1;
-            int iOrdinal = hr0Var.ordinal();
+            e61 e61Var = this.c1;
+            int iOrdinal = jr0Var.ordinal();
             if (iOrdinal == 0) {
                 TextView textView = this.c2;
                 if (textView != null) {
@@ -1905,7 +1905,7 @@ public final class ClassroomActivity extends l4 {
                     }
                 } else {
                     if (iOrdinal != 3) {
-                        m40.oo();
+                        n40.oo();
                         return;
                     }
                     TextView textView3 = this.c2;
@@ -1915,21 +1915,21 @@ public final class ClassroomActivity extends l4 {
                     zz();
                 }
             }
-            if (z51Var != null) {
-                z51Var.setGame(kw0Var);
+            if (e61Var != null) {
+                e61Var.setGame(nw0Var);
             }
         }
     }
 
-    public final MaterialButton ww(int i, String str, gk0 gk0Var) {
+    public final MaterialButton ww(int i, String str, hk0 hk0Var) {
         String string = getString(i);
         string.getClass();
-        return xx(string, str, gk0Var);
+        return xx(string, str, hk0Var);
     }
 
-    public final MaterialButton xx(String str, String str2, gk0 gk0Var) {
+    public final MaterialButton xx(String str, String str2, hk0 hk0Var) {
         MaterialButton materialButton = new MaterialButton(this);
-        z90.a3(materialButton, str, gk0Var);
+        aa0.a3(materialButton, str, hk0Var);
         materialButton.setBackgroundTintList(ColorStateList.valueOf(getColor(R.color.rb_ac_soft)));
         materialButton.setTextColor(getColor(R.color.rb_ac_ink));
         materialButton.setTag(str2);
@@ -1937,7 +1937,7 @@ public final class ClassroomActivity extends l4 {
         return materialButton;
     }
 
-    public final CheckBox yy(String str, String str2, boolean z, rk0 rk0Var) {
+    public final CheckBox yy(String str, String str2, boolean z, sk0 sk0Var) {
         CheckBox checkBox = new CheckBox(this);
         checkBox.setText(str);
         checkBox.setTag(str2);
@@ -1945,18 +1945,18 @@ public final class ClassroomActivity extends l4 {
         checkBox.setTextSize(15.0f);
         checkBox.setMinimumHeight(a1(48));
         checkBox.setTextColor(getColor(R.color.text_primary));
-        checkBox.setOnCheckedChangeListener(new px(rk0Var, (byte) 0));
+        checkBox.setOnCheckedChangeListener(new qx(sk0Var, (byte) 0));
         return checkBox;
     }
 
     public final void zz() {
-        ir0 ir0Var = this.b2;
-        if (ir0Var == null || this.c0) {
+        kr0 kr0Var = this.b2;
+        if (kr0Var == null || this.c0) {
             return;
         }
         this.c0 = true;
         try {
-            e3(this.b0.f(this.b3, ir0Var));
+            e3(this.b0.f(this.b3, kr0Var));
         } catch (Throwable unused) {
         }
     }

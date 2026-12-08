@@ -1,12 +1,6 @@
 package defpackage;
 
-import android.os.Bundle;
-import android.os.IInterface;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public interface gq2 extends IInterface {
-    void a(String str, Bundle bundle, pt2 pt2Var);
-
-    void e(String str, Bundle bundle, ot2 ot2Var);
+public final class gq2 extends gr2 {
 }

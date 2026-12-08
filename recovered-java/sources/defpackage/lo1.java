@@ -1,32 +1,57 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class lo1 extends ho1 {
-    public final boolean g;
-    public final rk0 h;
+public abstract class lo1 {
+    public static final ko1 c = new ko1();
+    public static final a1 d;
 
-    public lo1(boolean z, rk0 rk0Var) {
-        this.g = z;
-        this.h = rk0Var;
+    static {
+        Integer num = nr0.a;
+        d = (num == null || num.intValue() >= 34) ? new mi1() : new tf0();
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    public int a(int i) {
+        return d.a(i);
+    }
+
+    public double b() {
+        return ((((long) a(26)) << 27) + ((long) a(27))) / 9.007199254740992E15d;
+    }
+
+    public int c() {
+        return d.c();
+    }
+
+    public int d(int i, int i2) {
+        int iC;
+        int i3;
+        int iA;
+        if (i2 <= i) {
+            throw new IllegalArgumentException(("Random range is empty: [" + Integer.valueOf(i) + ", " + Integer.valueOf(i2) + ").").toString());
         }
-        if (!(obj instanceof lo1)) {
-            return false;
+        int i4 = i2 - i;
+        if (i4 > 0 || i4 == Integer.MIN_VALUE) {
+            if (((-i4) & i4) == i4) {
+                iA = a(31 - Integer.numberOfLeadingZeros(i4));
+            } else {
+                do {
+                    iC = c() >>> 1;
+                    i3 = iC % i4;
+                } while ((i4 - 1) + (iC - i3) < 0);
+                iA = i3;
+            }
+            return i + iA;
         }
-        lo1 lo1Var = (lo1) obj;
-        return this.g == lo1Var.g && this.h.equals(lo1Var.h);
+        while (true) {
+            int iC2 = c();
+            if (i <= iC2 && iC2 < i2) {
+                return iC2;
+            }
+        }
     }
 
-    public final int hashCode() {
-        return this.h.hashCode() + (Boolean.hashCode(this.g) * 31);
-    }
-
-    public final String toString() {
-        return "Toggle(on=" + this.g + ", onChange=" + this.h + ")";
+    public long e() {
+        return (((long) c()) << 32) + ((long) c());
     }
 }

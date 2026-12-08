@@ -1,112 +1,166 @@
-.class public final enum Lle1;
-.super Ljava/lang/Enum;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final Lle1;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # static fields
-.field public static final enum c:Lle1;
+.field public static final e:Lmq1;
 
-.field public static final enum d:Lle1;
+.field public static final f:Lmq1;
 
-.field public static final enum e:Lle1;
+.field public static final g:Lmq1;
 
-.field public static final synthetic f:[Lle1;
+
+# instance fields
+.field public final a:Lhk0;
+
+.field public final b:Lhk0;
+
+.field public final c:Le42;
+
+.field public final d:Le42;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 5
+    .locals 2
 
     .line 1
-    new-instance v0, Lle1;
+    new-instance v0, Lmq1;
 
     .line 2
     .line 3
-    const-string v1, "WHITE"
+    const-string v1, "[A-Ea-e](\\d\\d?)?"
 
     .line 4
     .line 5
-    const/4 v2, 0x0
+    invoke-direct {v0, v1}, Lmq1;-><init>(Ljava/lang/String;)V
 
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    .line 7
+    .line 8
+    sput-object v0, Lle1;->e:Lmq1;
+
+    .line 9
+    .line 10
+    new-instance v0, Lmq1;
+
+    .line 11
+    .line 12
+    const-string v1, "[a-h][1-8][a-h][1-8][qrbn]?"
+
+    .line 13
+    .line 14
+    invoke-direct {v0, v1}, Lmq1;-><init>(Ljava/lang/String;)V
+
+    .line 15
+    .line 16
+    .line 17
+    sput-object v0, Lle1;->f:Lmq1;
+
+    .line 18
+    .line 19
+    new-instance v0, Lmq1;
+
+    .line 20
+    .line 21
+    const-string v1, "[A-E]\\d\\d"
+
+    .line 22
+    .line 23
+    invoke-direct {v0, v1}, Lmq1;-><init>(Ljava/lang/String;)V
+
+    .line 24
+    .line 25
+    .line 26
+    sput-object v0, Lle1;->g:Lmq1;
+
+    .line 27
+    .line 28
+    return-void
+.end method
+
+.method public constructor <init>(Lhk0;Lhk0;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lle1;->a:Lhk0;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Lle1;->b:Lhk0;
 
     .line 7
     .line 8
-    .line 9
-    sput-object v0, Lle1;->c:Lle1;
+    new-instance p1, Lke1;
 
+    .line 9
     .line 10
+    const/4 p2, 0x0
+
     .line 11
-    new-instance v1, Lle1;
+    invoke-direct {p1, p0, p2}, Lke1;-><init>(Lle1;B)V
 
     .line 12
     .line 13
-    const-string v2, "BLACK"
-
     .line 14
-    .line 15
-    const/4 v3, 0x1
+    new-instance p2, Le42;
 
+    .line 15
     .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {p2, p1}, Le42;-><init>(Lhk0;)V
 
     .line 17
     .line 18
     .line 19
-    sput-object v1, Lle1;->d:Lle1;
+    iput-object p2, p0, Lle1;->c:Le42;
 
     .line 20
     .line 21
-    new-instance v2, Lle1;
+    new-instance p1, Lke1;
 
     .line 22
     .line 23
-    const-string v3, "ANY"
+    const/4 p2, 0x1
 
     .line 24
+    invoke-direct {p1, p0, p2}, Lke1;-><init>(Lle1;B)V
+
     .line 25
-    const/4 v4, 0x2
-
     .line 26
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 27
+    new-instance p2, Le42;
+
     .line 28
     .line 29
-    sput-object v2, Lle1;->e:Lle1;
+    invoke-direct {p2, p1}, Le42;-><init>(Lhk0;)V
 
     .line 30
     .line 31
-    filled-new-array {v0, v1, v2}, [Lle1;
-
     .line 32
+    iput-object p2, p0, Lle1;->d:Le42;
+
     .line 33
     .line 34
-    move-result-object v0
-
-    .line 35
-    sput-object v0, Lle1;->f:[Lle1;
-
-    .line 36
-    .line 37
-    invoke-static {v0}, Lr40;->qq([Ljava/lang/Enum;)Lhd0;
-
-    .line 38
-    .line 39
-    .line 40
     return-void
 .end method
 
-.method public static valueOf(Ljava/lang/String;)Lle1;
-    .locals 1
+
+# virtual methods
+.method public final a()Ljava/util/List;
+    .locals 0
 
     .line 1
-    const-class v0, Lle1;
+    iget-object p0, p0, Lle1;->c:Le42;
 
     .line 2
     .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    invoke-virtual {p0}, Le42;->a()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -114,32 +168,104 @@
     move-result-object p0
 
     .line 7
-    check-cast p0, Lle1;
+    check-cast p0, Ljava/util/List;
 
     .line 8
     .line 9
     return-object p0
 .end method
 
-.method public static values()[Lle1;
-    .locals 1
+.method public final b(Ljava/lang/String;)Ljava/util/ArrayList;
+    .locals 3
 
     .line 1
-    sget-object v0, Lle1;->f:[Lle1;
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
-
     .line 4
+    invoke-virtual {p0}, Lle1;->a()Ljava/util/List;
+
     .line 5
     .line 6
-    move-result-object v0
-
     .line 7
-    check-cast v0, [Lle1;
+    move-result-object p0
 
     .line 8
+    new-instance v0, Ljava/util/ArrayList;
+
     .line 9
+    .line 10
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p0
+
+    .line 17
+    :cond_0
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v1
+
+    .line 21
+    if-eqz v1, :cond_1
+
+    .line 22
+    .line 23
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object v1
+
+    .line 27
+    move-object v2, v1
+
+    .line 28
+    check-cast v2, Lxe1;
+
+    .line 29
+    .line 30
+    invoke-virtual {v2}, Lxe1;->a()Ljava/lang/String;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object v2
+
+    .line 34
+    invoke-static {v2, p1}, Lzq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 35
+    .line 36
+    .line 37
+    move-result v2
+
+    .line 38
+    if-eqz v2, :cond_0
+
+    .line 39
+    .line 40
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 41
+    .line 42
+    .line 43
+    goto :goto_0
+
+    .line 44
+    :cond_1
     return-object v0
 .end method

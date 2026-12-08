@@ -1,83 +1,24 @@
 package defpackage;
 
-import android.content.ComponentName;
-import android.content.Context;
-import android.content.pm.PackageManager;
-import android.os.Bundle;
-import android.view.View;
-import android.view.ViewGroup;
-import java.lang.ref.WeakReference;
+import java.util.concurrent.Executor;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class y4 {
-    public static final w4 c = new w4(new x4((byte) 0));
-    public static int d = -100;
-    public static dx0 e = null;
-    public static dx0 f = null;
-    public static Boolean g = null;
-    public static boolean h = false;
-    public static final x8 ii = new x8(0);
-    public static final Object jj = new Object();
-    public static final Object kk = new Object();
+public final class y4 implements Executor {
+    public final /* synthetic */ byte c;
 
-    public static boolean a(Context context) {
-        if (g == null) {
-            try {
-                int i = n7.c;
-                Bundle bundle = context.getPackageManager().getServiceInfo(new ComponentName(context, (Class<?>) n7.class), m7.a() | 128).metaData;
-                if (bundle != null) {
-                    g = Boolean.valueOf(bundle.getBoolean("autoStoreLocales"));
-                }
-            } catch (PackageManager.NameNotFoundException unused) {
-                g = Boolean.FALSE;
-            }
-        }
-        return g.booleanValue();
-    }
-
-    public static void e(m5 m5Var) {
-        synchronized (jj) {
-            x8 x8Var = ii;
-            x8Var.getClass();
-            s8 s8Var = new s8(x8Var);
-            while (s8Var.hasNext()) {
-                y4 y4Var = (y4) ((WeakReference) s8Var.next()).get();
-                if (y4Var == m5Var || y4Var == null) {
-                    s8Var.remove();
-                }
-            }
+    @Override // java.util.concurrent.Executor
+    public final void execute(Runnable runnable) {
+        switch (this.c) {
+            case 0:
+                new Thread(runnable).start();
+                break;
+            case 1:
+                runnable.run();
+                break;
+            default:
+                runnable.run();
+                break;
         }
     }
-
-    public static void kk(int i) {
-        if ((i == -1 || i == 0 || i == 1 || i == 2 || i == 3) && d != i) {
-            d = i;
-            synchronized (jj) {
-                x8 x8Var = ii;
-                x8Var.getClass();
-                s8 s8Var = new s8(x8Var);
-                while (s8Var.hasNext()) {
-                    y4 y4Var = (y4) ((WeakReference) s8Var.next()).get();
-                    if (y4Var != null) {
-                        ((m5) y4Var).mm(true, true);
-                    }
-                }
-            }
-        }
-    }
-
-    public abstract void b();
-
-    public abstract void d();
-
-    public abstract boolean f(int i);
-
-    public abstract void h(int i);
-
-    public abstract void ii(View view);
-
-    public abstract void jj(View view, ViewGroup.LayoutParams layoutParams);
-
-    public abstract void ll(CharSequence charSequence);
 }

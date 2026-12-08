@@ -1,31 +1,40 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class cu0 implements fu0, v20 {
-    public final ku0 c;
-    public final m20 d;
+public abstract /* synthetic */ class cu0 {
+    public static final /* synthetic */ int[] a;
 
-    public cu0(ku0 ku0Var, m20 m20Var) {
-        m20Var.getClass();
-        this.c = ku0Var;
-        this.d = m20Var;
-        if (ku0Var.c == bu0.c) {
-            y80.g(m20Var, null);
+    static {
+        int[] iArr = new int[du0.values().length];
+        try {
+            iArr[du0.ON_CREATE.ordinal()] = 1;
+        } catch (NoSuchFieldError unused) {
         }
-    }
-
-    @Override // defpackage.v20
-    public final m20 b() {
-        return this.d;
-    }
-
-    @Override // defpackage.fu0
-    public final void g(iu0 iu0Var, au0 au0Var) {
-        ku0 ku0Var = this.c;
-        if (ku0Var.c.compareTo(bu0.c) <= 0) {
-            ku0Var.f(this);
-            y80.g(this.d, null);
+        try {
+            iArr[du0.ON_STOP.ordinal()] = 2;
+        } catch (NoSuchFieldError unused2) {
         }
+        try {
+            iArr[du0.ON_START.ordinal()] = 3;
+        } catch (NoSuchFieldError unused3) {
+        }
+        try {
+            iArr[du0.ON_PAUSE.ordinal()] = 4;
+        } catch (NoSuchFieldError unused4) {
+        }
+        try {
+            iArr[du0.ON_RESUME.ordinal()] = 5;
+        } catch (NoSuchFieldError unused5) {
+        }
+        try {
+            iArr[du0.ON_DESTROY.ordinal()] = 6;
+        } catch (NoSuchFieldError unused6) {
+        }
+        try {
+            iArr[du0.ON_ANY.ordinal()] = 7;
+        } catch (NoSuchFieldError unused7) {
+        }
+        a = iArr;
     }
 }

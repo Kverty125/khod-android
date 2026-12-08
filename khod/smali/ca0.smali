@@ -1,189 +1,324 @@
-.class public final enum Lca0;
-.super Ljava/lang/Enum;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final Lca0;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# static fields
-.field public static final enum c:Lca0;
+# instance fields
+.field public final a:Lea0;
 
-.field public static final enum d:Lca0;
+.field public final b:Z
 
-.field public static final enum e:Lca0;
-
-.field public static final enum f:Lca0;
-
-.field public static final enum g:Lca0;
-
-.field public static final synthetic h:[Lca0;
+.field public final c:Ljava/lang/String;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 7
+.method public constructor <init>(Lea0;ZLjava/lang/String;I)V
+    .locals 2
 
     .line 1
-    new-instance v0, Lca0;
+    and-int/lit8 v0, p4, 0x1
 
     .line 2
     .line 3
-    const-string v1, "IDLE"
+    const/4 v1, 0x0
 
     .line 4
-    .line 5
-    const/4 v2, 0x0
+    if-eqz v0, :cond_0
 
+    .line 5
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    move-object p1, v1
 
     .line 7
+    :cond_0
+    and-int/lit8 v0, p4, 0x2
+
     .line 8
     .line 9
-    sput-object v0, Lca0;->c:Lca0;
+    if-eqz v0, :cond_1
 
     .line 10
     .line 11
-    new-instance v1, Lca0;
+    const/4 p2, 0x1
 
     .line 12
+    :cond_1
+    and-int/lit8 p4, p4, 0x4
+
     .line 13
-    const-string v2, "HELP"
-
     .line 14
-    .line 15
-    const/4 v3, 0x1
+    if-eqz p4, :cond_2
 
+    .line 15
     .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    move-object p3, v1
 
     .line 17
+    :cond_2
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 18
     .line 19
-    sput-object v1, Lca0;->d:Lca0;
-
     .line 20
+    iput-object p1, p0, Lca0;->a:Lea0;
+
     .line 21
-    new-instance v2, Lca0;
-
     .line 22
+    iput-boolean p2, p0, Lca0;->b:Z
+
     .line 23
-    const-string v3, "RETURN"
-
     .line 24
+    iput-object p3, p0, Lca0;->c:Ljava/lang/String;
+
     .line 25
-    const/4 v4, 0x2
-
     .line 26
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 27
-    .line 28
-    .line 29
-    sput-object v2, Lca0;->e:Lca0;
-
-    .line 30
-    .line 31
-    new-instance v3, Lca0;
-
-    .line 32
-    .line 33
-    const-string v4, "VERIFIED"
-
-    .line 34
-    .line 35
-    const/4 v5, 0x3
-
-    .line 36
-    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 37
-    .line 38
-    .line 39
-    sput-object v3, Lca0;->f:Lca0;
-
-    .line 40
-    .line 41
-    new-instance v4, Lca0;
-
-    .line 42
-    .line 43
-    const-string v5, "FAILED"
-
-    .line 44
-    .line 45
-    const/4 v6, 0x4
-
-    .line 46
-    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 47
-    .line 48
-    .line 49
-    sput-object v4, Lca0;->g:Lca0;
-
-    .line 50
-    .line 51
-    filled-new-array {v0, v1, v2, v3, v4}, [Lca0;
-
-    .line 52
-    .line 53
-    .line 54
-    move-result-object v0
-
-    .line 55
-    sput-object v0, Lca0;->h:[Lca0;
-
-    .line 56
-    .line 57
-    invoke-static {v0}, Lr40;->qq([Ljava/lang/Enum;)Lhd0;
-
-    .line 58
-    .line 59
-    .line 60
     return-void
 .end method
 
-.method public static valueOf(Ljava/lang/String;)Lca0;
-    .locals 1
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
 
     .line 1
-    const-class v0, Lca0;
+    const/4 v0, 0x1
 
     .line 2
+    if-ne p0, p1, :cond_0
+
     .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
-
     .line 4
-    .line 5
-    .line 6
-    move-result-object p0
+    return v0
 
+    .line 5
+    :cond_0
+    instance-of v1, p1, Lca0;
+
+    .line 6
     .line 7
-    check-cast p0, Lca0;
+    const/4 v2, 0x0
 
     .line 8
+    if-nez v1, :cond_1
+
     .line 9
-    return-object p0
+    .line 10
+    return v2
+
+    .line 11
+    :cond_1
+    check-cast p1, Lca0;
+
+    .line 12
+    .line 13
+    iget-object v1, p0, Lca0;->a:Lea0;
+
+    .line 14
+    .line 15
+    iget-object v3, p1, Lca0;->a:Lea0;
+
+    .line 16
+    .line 17
+    invoke-static {v1, v3}, Lzq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v1
+
+    .line 21
+    if-nez v1, :cond_2
+
+    .line 22
+    .line 23
+    return v2
+
+    .line 24
+    :cond_2
+    iget-boolean v1, p0, Lca0;->b:Z
+
+    .line 25
+    .line 26
+    iget-boolean v3, p1, Lca0;->b:Z
+
+    .line 27
+    .line 28
+    if-eq v1, v3, :cond_3
+
+    .line 29
+    .line 30
+    return v2
+
+    .line 31
+    :cond_3
+    iget-object p0, p0, Lca0;->c:Ljava/lang/String;
+
+    .line 32
+    .line 33
+    iget-object p1, p1, Lca0;->c:Ljava/lang/String;
+
+    .line 34
+    .line 35
+    invoke-static {p0, p1}, Lzq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 36
+    .line 37
+    .line 38
+    move-result p0
+
+    .line 39
+    if-nez p0, :cond_4
+
+    .line 40
+    .line 41
+    return v2
+
+    .line 42
+    :cond_4
+    return v0
 .end method
 
-.method public static values()[Lca0;
-    .locals 1
+.method public final hashCode()I
+    .locals 4
 
     .line 1
-    sget-object v0, Lca0;->h:[Lca0;
+    const/4 v0, 0x0
+
+    .line 2
+    iget-object v1, p0, Lca0;->a:Lea0;
+
+    .line 3
+    .line 4
+    if-nez v1, :cond_0
+
+    .line 5
+    .line 6
+    move v1, v0
+
+    .line 7
+    goto :goto_0
+
+    .line 8
+    :cond_0
+    invoke-virtual {v1}, Lea0;->hashCode()I
+
+    .line 9
+    .line 10
+    .line 11
+    move-result v1
+
+    .line 12
+    :goto_0
+    const/16 v2, 0x1f
+
+    .line 13
+    .line 14
+    mul-int/2addr v1, v2
+
+    .line 15
+    iget-boolean v3, p0, Lca0;->b:Z
+
+    .line 16
+    .line 17
+    invoke-static {v1, v2, v3}, Lty1;->e(IIZ)I
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v1
+
+    .line 21
+    iget-object p0, p0, Lca0;->c:Ljava/lang/String;
+
+    .line 22
+    .line 23
+    if-eqz p0, :cond_1
+
+    .line 24
+    .line 25
+    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
+
+    .line 26
+    .line 27
+    .line 28
+    move-result v0
+
+    .line 29
+    :cond_1
+    add-int/2addr v1, v0
+
+    .line 30
+    return v1
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+    const-string v1, "Decision(tap="
 
     .line 4
     .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
     .line 6
-    move-result-object v0
-
     .line 7
-    check-cast v0, [Lca0;
-
     .line 8
+    iget-object v1, p0, Lca0;->a:Lea0;
+
     .line 9
-    return-object v0
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 11
+    .line 12
+    .line 13
+    const-string v1, ", block="
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    iget-boolean v1, p0, Lca0;->b:Z
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    .line 21
+    .line 22
+    .line 23
+    const-string v1, ", rules="
+
+    .line 24
+    .line 25
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    .line 28
+    const-string v1, ")"
+
+    .line 29
+    .line 30
+    iget-object p0, p0, Lca0;->c:Ljava/lang/String;
+
+    .line 31
+    .line 32
+    invoke-static {v0, p0, v1}, Lty1;->pp(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object p0
+
+    .line 36
+    return-object p0
 .end method

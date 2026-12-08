@@ -1,105 +1,15 @@
-.class public final Lse2;
+.class public final synthetic Lse2;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Lae1;
 
 
-# instance fields
-.field public final a:Llm1;
-
-.field public final b:Ljava/util/LinkedHashMap;
-
-.field public final c:Ljava/util/LinkedHashSet;
-
-.field public volatile d:Z
-
-
-# direct methods
-.method public constructor <init>()V
-    .locals 1
+# virtual methods
+.method public final a(Lp10;)Lp10;
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    new-instance v0, Llm1;
-
-    .line 5
-    .line 6
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    .line 7
-    .line 8
-    .line 9
-    iput-object v0, p0, Lse2;->a:Llm1;
-
-    .line 10
-    .line 11
-    new-instance v0, Ljava/util/LinkedHashMap;
-
-    .line 12
-    .line 13
-    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
-
-    .line 14
-    .line 15
-    .line 16
-    iput-object v0, p0, Lse2;->b:Ljava/util/LinkedHashMap;
-
-    .line 17
-    .line 18
-    new-instance v0, Ljava/util/LinkedHashSet;
-
-    .line 19
-    .line 20
-    invoke-direct {v0}, Ljava/util/LinkedHashSet;-><init>()V
-
-    .line 21
-    .line 22
-    .line 23
-    iput-object v0, p0, Lse2;->c:Ljava/util/LinkedHashSet;
-
-    .line 24
-    .line 25
-    return-void
-.end method
-
-.method public static a(Ljava/lang/AutoCloseable;)V
-    .locals 1
-
-    .line 1
-    if-eqz p0, :cond_0
-
-    .line 2
-    .line 3
-    :try_start_0
-    invoke-static {p0}, Luj0;->uu(Ljava/lang/AutoCloseable;)V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-
-    .line 7
-    :catch_0
-    move-exception p0
-
-    .line 8
-    new-instance v0, Ljava/lang/RuntimeException;
-
-    .line 9
-    .line 10
-    invoke-direct {v0, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
-
-    .line 11
-    .line 12
-    .line 13
-    throw v0
-
-    .line 14
-    :cond_0
-    return-void
+    return-object p1
 .end method

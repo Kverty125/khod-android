@@ -1,7 +1,56 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import android.graphics.Canvas;
+import android.graphics.LinearGradient;
+import android.graphics.Matrix;
+import android.graphics.Paint;
+import android.graphics.RectF;
+import android.graphics.Shader;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public interface ax1 {
-    void setShapeAppearanceModel(qw1 qw1Var);
+public final class ax1 extends ex1 {
+    public final cx1 c;
+    public final float d;
+    public final float e;
+
+    public ax1(cx1 cx1Var, float f, float f2) {
+        this.c = cx1Var;
+        this.d = f;
+        this.e = f2;
+    }
+
+    @Override // defpackage.ex1
+    public final void a(Matrix matrix, tw1 tw1Var, int i, Canvas canvas) {
+        cx1 cx1Var = this.c;
+        float f = cx1Var.c;
+        float f2 = this.e;
+        float f3 = cx1Var.b;
+        float f4 = this.d;
+        RectF rectF = new RectF(0.0f, 0.0f, (float) Math.hypot(f - f2, f3 - f4), 0.0f);
+        Matrix matrix2 = this.a;
+        matrix2.set(matrix);
+        matrix2.preTranslate(f4, f2);
+        matrix2.preRotate(b());
+        tw1Var.getClass();
+        rectF.bottom += i;
+        rectF.offset(0.0f, -i);
+        int i2 = tw1Var.f;
+        int[] iArr = tw1.ii;
+        iArr[0] = i2;
+        iArr[1] = tw1Var.e;
+        iArr[2] = tw1Var.d;
+        Paint paint = tw1Var.c;
+        float f5 = rectF.left;
+        paint.setShader(new LinearGradient(f5, rectF.top, f5, rectF.bottom, iArr, tw1.jj, Shader.TileMode.CLAMP));
+        canvas.save();
+        canvas.concat(matrix2);
+        canvas.drawRect(rectF, paint);
+        canvas.restore();
+    }
+
+    public final float b() {
+        cx1 cx1Var = this.c;
+        return (float) Math.toDegrees(Math.atan((cx1Var.c - this.e) / (cx1Var.b - this.d)));
+    }
 }

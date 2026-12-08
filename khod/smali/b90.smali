@@ -1,247 +1,138 @@
-.class public abstract Lb90;
+.class public final Lb90;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# static fields
-.field public static final a:Z
-
-.field public static final b:Ljava/lang/reflect/Method;
-
-.field public static final c:Ljava/lang/reflect/Field;
-
-.field public static final d:Ljava/lang/reflect/Field;
-
-.field public static final e:Ljava/lang/reflect/Field;
-
-.field public static final f:Ljava/lang/reflect/Field;
+# instance fields
+.field public final a:La90;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 9
+.method public constructor <init>(La90;)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    const/4 v1, 0x0
-
     .line 3
-    const/4 v2, 0x0
-
     .line 4
-    :try_start_0
-    const-string v3, "android.graphics.Insets"
+    iput-object p1, p0, Lb90;->a:La90;
 
     .line 5
     .line 6
-    invoke-static {v3}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+    return-void
+.end method
 
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 1
+
+    .line 1
+    if-eq p0, p1, :cond_1
+
+    .line 2
+    .line 3
+    instance-of v0, p1, Lb90;
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
     .line 7
+    check-cast p1, Lb90;
+
     .line 8
     .line 9
-    move-result-object v3
+    iget-object p0, p0, Lb90;->a:La90;
 
     .line 10
-    const-class v4, Landroid/graphics/drawable/Drawable;
+    .line 11
+    iget-object p1, p1, Lb90;->a:La90;
+
+    .line 12
+    .line 13
+    if-eq p0, p1, :cond_1
+
+    .line 14
+    .line 15
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 16
+    return p0
+
+    .line 17
+    :cond_1
+    const/4 p0, 0x1
+
+    .line 18
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lb90;->a:La90;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "DrawRisk(cause="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object p0, p0, Lb90;->a:La90;
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     .line 11
     .line 12
-    const-string v5, "getOpticalInsets"
-
     .line 13
-    .line 14
-    invoke-virtual {v4, v5, v1}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    const-string p0, ")"
 
+    .line 14
     .line 15
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 16
     .line 17
-    move-result-object v4
-    :try_end_0
-    .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_3
-    .catch Ljava/lang/ClassNotFoundException; {:try_start_0 .. :try_end_0} :catch_3
-    .catch Ljava/lang/NoSuchFieldException; {:try_start_0 .. :try_end_0} :catch_3
-
     .line 18
-    :try_start_1
-    const-string v5, "left"
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 19
     .line 20
-    invoke-virtual {v3, v5}, Ljava/lang/Class;->getField(Ljava/lang/String;)Ljava/lang/reflect/Field;
-
     .line 21
+    move-result-object p0
+
     .line 22
-    .line 23
-    move-result-object v5
-    :try_end_1
-    .catch Ljava/lang/NoSuchMethodException; {:try_start_1 .. :try_end_1} :catch_2
-    .catch Ljava/lang/ClassNotFoundException; {:try_start_1 .. :try_end_1} :catch_2
-    .catch Ljava/lang/NoSuchFieldException; {:try_start_1 .. :try_end_1} :catch_2
-
-    .line 24
-    :try_start_2
-    const-string v6, "top"
-
-    .line 25
-    .line 26
-    invoke-virtual {v3, v6}, Ljava/lang/Class;->getField(Ljava/lang/String;)Ljava/lang/reflect/Field;
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-object v6
-    :try_end_2
-    .catch Ljava/lang/NoSuchMethodException; {:try_start_2 .. :try_end_2} :catch_1
-    .catch Ljava/lang/ClassNotFoundException; {:try_start_2 .. :try_end_2} :catch_1
-    .catch Ljava/lang/NoSuchFieldException; {:try_start_2 .. :try_end_2} :catch_1
-
-    .line 30
-    :try_start_3
-    const-string v7, "right"
-
-    .line 31
-    .line 32
-    invoke-virtual {v3, v7}, Ljava/lang/Class;->getField(Ljava/lang/String;)Ljava/lang/reflect/Field;
-
-    .line 33
-    .line 34
-    .line 35
-    move-result-object v7
-    :try_end_3
-    .catch Ljava/lang/NoSuchMethodException; {:try_start_3 .. :try_end_3} :catch_0
-    .catch Ljava/lang/ClassNotFoundException; {:try_start_3 .. :try_end_3} :catch_0
-    .catch Ljava/lang/NoSuchFieldException; {:try_start_3 .. :try_end_3} :catch_0
-
-    .line 36
-    :try_start_4
-    const-string v8, "bottom"
-
-    .line 37
-    .line 38
-    invoke-virtual {v3, v8}, Ljava/lang/Class;->getField(Ljava/lang/String;)Ljava/lang/reflect/Field;
-
-    .line 39
-    .line 40
-    .line 41
-    move-result-object v3
-    :try_end_4
-    .catch Ljava/lang/NoSuchMethodException; {:try_start_4 .. :try_end_4} :catch_4
-    .catch Ljava/lang/ClassNotFoundException; {:try_start_4 .. :try_end_4} :catch_4
-    .catch Ljava/lang/NoSuchFieldException; {:try_start_4 .. :try_end_4} :catch_4
-
-    .line 42
-    move v8, v0
-
-    .line 43
-    goto :goto_3
-
-    .line 44
-    :catch_0
-    move-object v7, v1
-
-    .line 45
-    goto :goto_2
-
-    .line 46
-    :catch_1
-    move-object v6, v1
-
-    .line 47
-    :goto_0
-    move-object v7, v6
-
-    .line 48
-    goto :goto_2
-
-    .line 49
-    :catch_2
-    move-object v5, v1
-
-    .line 50
-    :goto_1
-    move-object v6, v5
-
-    .line 51
-    goto :goto_0
-
-    .line 52
-    :catch_3
-    move-object v4, v1
-
-    .line 53
-    move-object v5, v4
-
-    .line 54
-    goto :goto_1
-
-    .line 55
-    :catch_4
-    :goto_2
-    move-object v3, v1
-
-    .line 56
-    move v8, v2
-
-    .line 57
-    :goto_3
-    if-eqz v8, :cond_0
-
-    .line 58
-    .line 59
-    sput-object v4, Lb90;->b:Ljava/lang/reflect/Method;
-
-    .line 60
-    .line 61
-    sput-object v5, Lb90;->c:Ljava/lang/reflect/Field;
-
-    .line 62
-    .line 63
-    sput-object v6, Lb90;->d:Ljava/lang/reflect/Field;
-
-    .line 64
-    .line 65
-    sput-object v7, Lb90;->e:Ljava/lang/reflect/Field;
-
-    .line 66
-    .line 67
-    sput-object v3, Lb90;->f:Ljava/lang/reflect/Field;
-
-    .line 68
-    .line 69
-    sput-boolean v0, Lb90;->a:Z
-
-    .line 70
-    .line 71
-    goto :goto_4
-
-    .line 72
-    :cond_0
-    sput-object v1, Lb90;->b:Ljava/lang/reflect/Method;
-
-    .line 73
-    .line 74
-    sput-object v1, Lb90;->c:Ljava/lang/reflect/Field;
-
-    .line 75
-    .line 76
-    sput-object v1, Lb90;->d:Ljava/lang/reflect/Field;
-
-    .line 77
-    .line 78
-    sput-object v1, Lb90;->e:Ljava/lang/reflect/Field;
-
-    .line 79
-    .line 80
-    sput-object v1, Lb90;->f:Ljava/lang/reflect/Field;
-
-    .line 81
-    .line 82
-    sput-boolean v2, Lb90;->a:Z
-
-    .line 83
-    .line 84
-    :goto_4
-    return-void
+    return-object p0
 .end method

@@ -1,25 +1,15 @@
-.class public abstract Lp11;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final Lp11;
+.super Lyy;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final a:Landroid/view/animation/PathInterpolator;
-
-.field public final b:Landroid/view/View;
-
-.field public final c:I
-
-.field public final d:I
-
-.field public final e:I
-
-.field public f:Ldc;
+.field public final synthetic c:Lq11;
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/View;)V
-    .locals 4
+.method public constructor <init>(Lq11;)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -27,105 +17,172 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Landroid/view/animation/PathInterpolator;
+    iput-object p1, p0, Lp11;->c:Lq11;
 
     .line 5
     .line 6
-    const/4 v1, 0x0
+    return-void
+.end method
+
+
+# virtual methods
+.method public final b()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lp11;->c:Lq11;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lq11;->a:Ljava/util/regex/Matcher;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Ljava/util/regex/Matcher;->groupCount()I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result p0
+
+    .line 9
+    add-int/lit8 p0, p0, 0x1
+
+    .line 10
+    .line 11
+    return p0
+.end method
+
+.method public final bridge contains(Ljava/lang/Object;)Z
+    .locals 1
+
+    .line 1
+    instance-of v0, p1, Ljava/lang/String;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 p0, 0x0
+
+    .line 6
+    return p0
 
     .line 7
-    const/high16 v2, 0x3f800000    # 1.0f
+    :cond_0
+    check-cast p1, Ljava/lang/String;
 
     .line 8
     .line 9
-    const v3, 0x3dcccccd    # 0.1f
+    invoke-super {p0, p1}, Lyy;->contains(Ljava/lang/Object;)Z
 
     .line 10
     .line 11
     .line 12
-    invoke-direct {v0, v3, v3, v1, v2}, Landroid/view/animation/PathInterpolator;-><init>(FFFF)V
+    move-result p0
 
     .line 13
-    .line 14
-    .line 15
-    iput-object v0, p0, Lp11;->a:Landroid/view/animation/PathInterpolator;
+    return p0
+.end method
 
-    .line 16
-    .line 17
-    iput-object p1, p0, Lp11;->b:Landroid/view/View;
+.method public final get(I)Ljava/lang/Object;
+    .locals 0
 
-    .line 18
-    .line 19
-    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+    .line 1
+    iget-object p0, p0, Lp11;->c:Lq11;
 
-    .line 20
-    .line 21
-    .line 22
-    move-result-object p1
+    .line 2
+    .line 3
+    iget-object p0, p0, Lq11;->a:Ljava/util/regex/Matcher;
 
-    .line 23
-    const v0, 0x7f0403a9
+    .line 4
+    .line 5
+    invoke-virtual {p0, p1}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
 
-    .line 24
-    .line 25
-    .line 26
-    const/16 v1, 0x12c
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
 
-    .line 27
-    .line 28
-    invoke-static {p1, v0, v1}, Lbb2;->b1(Landroid/content/Context;II)I
+    .line 9
+    if-nez p0, :cond_0
 
-    .line 29
-    .line 30
-    .line 31
-    move-result v0
+    .line 10
+    .line 11
+    const-string p0, ""
 
-    .line 32
-    iput v0, p0, Lp11;->c:I
+    .line 12
+    .line 13
+    :cond_0
+    return-object p0
+.end method
 
-    .line 33
-    .line 34
-    const v0, 0x7f0403ae
+.method public final bridge indexOf(Ljava/lang/Object;)I
+    .locals 1
 
-    .line 35
-    .line 36
-    .line 37
-    const/16 v1, 0x96
+    .line 1
+    instance-of v0, p1, Ljava/lang/String;
 
-    .line 38
-    .line 39
-    invoke-static {p1, v0, v1}, Lbb2;->b1(Landroid/content/Context;II)I
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
 
-    .line 40
-    .line 41
-    .line 42
-    move-result v0
+    .line 4
+    .line 5
+    const/4 p0, -0x1
 
-    .line 43
-    iput v0, p0, Lp11;->d:I
+    .line 6
+    return p0
 
-    .line 44
-    .line 45
-    const v0, 0x7f0403ad
+    .line 7
+    :cond_0
+    check-cast p1, Ljava/lang/String;
 
-    .line 46
-    .line 47
-    .line 48
-    const/16 v1, 0x64
+    .line 8
+    .line 9
+    invoke-super {p0, p1}, Lyy;->indexOf(Ljava/lang/Object;)I
 
-    .line 49
-    .line 50
-    invoke-static {p1, v0, v1}, Lbb2;->b1(Landroid/content/Context;II)I
+    .line 10
+    .line 11
+    .line 12
+    move-result p0
 
-    .line 51
-    .line 52
-    .line 53
-    move-result p1
+    .line 13
+    return p0
+.end method
 
-    .line 54
-    iput p1, p0, Lp11;->e:I
+.method public final bridge lastIndexOf(Ljava/lang/Object;)I
+    .locals 1
 
-    .line 55
-    .line 56
-    return-void
+    .line 1
+    instance-of v0, p1, Ljava/lang/String;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 p0, -0x1
+
+    .line 6
+    return p0
+
+    .line 7
+    :cond_0
+    check-cast p1, Ljava/lang/String;
+
+    .line 8
+    .line 9
+    invoke-super {p0, p1}, Lyy;->lastIndexOf(Ljava/lang/Object;)I
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p0
+
+    .line 13
+    return p0
 .end method

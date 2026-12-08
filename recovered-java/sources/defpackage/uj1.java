@@ -1,35 +1,67 @@
 package defpackage;
 
-import java.util.ArrayList;
+import java.util.Iterator;
 import java.util.List;
+import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class uj1 {
-    public static final List a = uy.h3(new yg1(-2, -1), new yg1(-2, 1), new yg1(-1, -2), new yg1(-1, 2), new yg1(1, -2), new yg1(1, 2), new yg1(2, -1), new yg1(2, 1));
-    public static final List b = uy.h3(new yg1(-1, -1), new yg1(-1, 1), new yg1(1, -1), new yg1(1, 1));
-    public static final List c = uy.h3(new yg1(-1, 0), new yg1(1, 0), new yg1(0, -1), new yg1(0, 1));
+public final class uj1 implements vj1 {
+    public final String a;
+    public final int b;
+    public final List c;
+    public final boolean d;
+    public final boolean e;
+    public final Set f;
+    public final boolean g;
+    public final boolean h;
+    public final List ii;
 
-    public static final boolean a(int i, String str, boolean z) {
-        if (str.charAt(i) == '.') {
-            return true;
-        }
-        char cCharAt = str.charAt(i);
-        return z ? e02.an("pnbrqk", cCharAt) : e02.an("PNBRQK", cCharAt);
+    public uj1(String str, int i, List list, boolean z, boolean z2, Set set, boolean z3, boolean z4, List list2, rh rhVar) {
+        this.a = str;
+        this.b = i;
+        this.c = list;
+        this.d = z;
+        this.e = z2;
+        this.f = set;
+        this.g = z3;
+        this.h = z4;
+        this.ii = list2;
     }
 
-    public static void b(char c2, String str, int i, ArrayList arrayList, int i2, char c3, rk0 rk0Var, int i3) {
-        if ((i3 & 32) == 0) {
-            c2 = c3;
+    public final int a() {
+        List list = this.c;
+        int i = 0;
+        if (list.isEmpty()) {
+            return 0;
         }
-        if ((i3 & 64) != 0) {
-            rk0Var = new y91((byte) 23);
+        Iterator it = list.iterator();
+        while (it.hasNext()) {
+            if (((Character) it.next()).charValue() != '.' && (i = i + 1) < 0) {
+                vy.i3();
+                throw null;
+            }
         }
-        char[] charArray = str.toCharArray();
-        charArray.getClass();
-        charArray[i] = '.';
-        charArray[i2] = c2;
-        rk0Var.h(charArray);
-        arrayList.add(new String(charArray));
+        return i;
+    }
+
+    public final int b() {
+        List list = this.c;
+        int i = 0;
+        if (list.isEmpty()) {
+            return 0;
+        }
+        Iterator it = list.iterator();
+        while (it.hasNext()) {
+            char cCharValue = ((Character) it.next()).charValue();
+            if (cCharValue == 'X' || cCharValue == 'x') {
+                i++;
+                if (i < 0) {
+                    vy.i3();
+                    throw null;
+                }
+            }
+        }
+        return i;
     }
 }

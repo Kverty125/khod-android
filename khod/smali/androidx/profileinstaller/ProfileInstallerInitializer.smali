@@ -1,16 +1,16 @@
 .class public Landroidx/profileinstaller/ProfileInstallerInitializer;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Lgq0;
+.implements Lhq0;
 
 
 # annotations
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/Object;",
-        "Lgq0;"
+        "Lhq0;"
     }
 .end annotation
 
@@ -61,11 +61,11 @@
     move-result-object v0
 
     .line 9
-    new-instance v1, Lu3;
+    new-instance v1, Lv3;
 
     .line 10
     .line 11
-    invoke-direct {v1, p0, p1}, Lu3;-><init>(Landroidx/profileinstaller/ProfileInstallerInitializer;Landroid/content/Context;)V
+    invoke-direct {v1, p0, p1}, Lv3;-><init>(Landroidx/profileinstaller/ProfileInstallerInitializer;Landroid/content/Context;)V
 
     .line 12
     .line 13
@@ -75,7 +75,7 @@
     .line 15
     .line 16
     .line 17
-    new-instance p0, Lks1;
+    new-instance p0, Lqs1;
 
     .line 18
     .line 19

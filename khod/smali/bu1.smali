@@ -1,154 +1,308 @@
 .class public final Lbu1;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Ljava/lang/AutoCloseable;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public c:Ljava/util/concurrent/ThreadPoolExecutor;
+.field public final a:Ljava/lang/String;
 
-.field public d:I
-
-.field public e:Z
+.field public final b:D
 
 
-# virtual methods
-.method public final declared-synchronized a()V
-    .locals 2
+# direct methods
+.method public constructor <init>(DLjava/lang/String;)V
+    .locals 0
 
     .line 1
-    monitor-enter p0
+    invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
-    :try_start_0
-    iget v0, p0, Lbu1;->d:I
-
     .line 3
     .line 4
-    if-lez v0, :cond_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
     .line 6
-    add-int/lit8 v0, v0, -0x1
-
     .line 7
+    iput-object p3, p0, Lbu1;->a:Ljava/lang/String;
+
     .line 8
-    iput v0, p0, Lbu1;->d:I
-
     .line 9
+    iput-wide p1, p0, Lbu1;->b:D
+
     .line 10
-    :cond_0
-    iget-boolean v1, p0, Lbu1;->e:Z
-
     .line 11
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()I
+    .locals 5
+
+    .line 1
+    invoke-virtual {p0}, Lbu1;->b()Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    iget-wide v1, p0, Lbu1;->b:D
+
+    .line 6
+    .line 7
+    if-eqz v0, :cond_1
+
+    .line 8
+    .line 9
+    const-wide/16 v3, 0x0
+
+    .line 10
+    .line 11
+    cmpl-double p0, v1, v3
+
     .line 12
-    if-eqz v1, :cond_1
-
     .line 13
-    .line 14
-    if-nez v0, :cond_1
+    if-lez p0, :cond_0
 
+    .line 14
     .line 15
+    double-to-int p0, v1
+
     .line 16
-    iget-object v0, p0, Lbu1;->c:Ljava/util/concurrent/ThreadPoolExecutor;
+    rsub-int p0, p0, 0x2710
 
     .line 17
     .line 18
-    if-eqz v0, :cond_1
+    return p0
+
+    .line 19
+    :cond_0
+    double-to-int p0, v1
+
+    .line 20
+    rsub-int p0, p0, -0x2710
+
+    .line 21
+    .line 22
+    return p0
+
+    .line 23
+    :cond_1
+    double-to-int p0, v1
+
+    .line 24
+    return p0
+.end method
+
+.method public final b()Z
+    .locals 1
+
+    .line 1
+    iget-object p0, p0, Lbu1;->a:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    const-string v0, "mate"
+
+    .line 4
+    .line 5
+    invoke-static {p0, v0}, Lzq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result p0
+
+    .line 9
+    return p0
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 5
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    if-ne p0, p1, :cond_0
+
+    .line 3
+    .line 4
+    return v0
+
+    .line 5
+    :cond_0
+    instance-of v1, p1, Lbu1;
+
+    .line 6
+    .line 7
+    const/4 v2, 0x0
+
+    .line 8
+    if-nez v1, :cond_1
+
+    .line 9
+    .line 10
+    return v2
+
+    .line 11
+    :cond_1
+    check-cast p1, Lbu1;
+
+    .line 12
+    .line 13
+    iget-object v1, p0, Lbu1;->a:Ljava/lang/String;
+
+    .line 14
+    .line 15
+    iget-object v3, p1, Lbu1;->a:Ljava/lang/String;
+
+    .line 16
+    .line 17
+    invoke-static {v1, v3}, Lzq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v1
+
+    .line 21
+    if-nez v1, :cond_2
+
+    .line 22
+    .line 23
+    return v2
+
+    .line 24
+    :cond_2
+    iget-wide v3, p0, Lbu1;->b:D
+
+    .line 25
+    .line 26
+    iget-wide p0, p1, Lbu1;->b:D
+
+    .line 27
+    .line 28
+    invoke-static {v3, v4, p0, p1}, Ljava/lang/Double;->compare(DD)I
+
+    .line 29
+    .line 30
+    .line 31
+    move-result p0
+
+    .line 32
+    if-eqz p0, :cond_3
+
+    .line 33
+    .line 34
+    return v2
+
+    .line 35
+    :cond_3
+    return v0
+.end method
+
+.method public final hashCode()I
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lbu1;->a:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    mul-int/lit8 v0, v0, 0x1f
+
+    .line 8
+    .line 9
+    iget-wide v1, p0, Lbu1;->b:D
+
+    .line 10
+    .line 11
+    invoke-static {v1, v2}, Ljava/lang/Double;->hashCode(D)I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result p0
+
+    .line 15
+    add-int/2addr p0, v0
+
+    .line 16
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 3
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "Score(type="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object v1, p0, Lbu1;->a:Ljava/lang/String;
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 11
+    .line 12
+    .line 13
+    const-string v1, ", value="
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    iget-wide v1, p0, Lbu1;->b:D
 
     .line 19
     .line 20
-    invoke-virtual {v0}, Ljava/util/concurrent/ThreadPoolExecutor;->shutdown()V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
 
     .line 21
     .line 22
     .line 23
-    :cond_1
-    monitor-exit p0
+    const-string p0, ")"
 
     .line 24
-    return-void
-
     .line 25
-    :goto_0
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 26
-    throw v0
-
     .line 27
-    :catchall_0
-    move-exception v0
-
     .line 28
-    goto :goto_0
-.end method
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-.method public final declared-synchronized close()V
-    .locals 1
+    .line 29
+    .line 30
+    .line 31
+    move-result-object p0
 
-    .line 1
-    monitor-enter p0
-
-    .line 2
-    const/4 v0, 0x1
-
-    .line 3
-    :try_start_0
-    iput-boolean v0, p0, Lbu1;->e:Z
-
-    .line 4
-    .line 5
-    iget v0, p0, Lbu1;->d:I
-
-    .line 6
-    .line 7
-    if-nez v0, :cond_0
-
-    .line 8
-    .line 9
-    iget-object v0, p0, Lbu1;->c:Ljava/util/concurrent/ThreadPoolExecutor;
-
-    .line 10
-    .line 11
-    if-eqz v0, :cond_0
-
-    .line 12
-    .line 13
-    invoke-virtual {v0}, Ljava/util/concurrent/ThreadPoolExecutor;->shutdown()V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 14
-    .line 15
-    .line 16
-    :cond_0
-    monitor-exit p0
-
-    .line 17
-    return-void
-
-    .line 18
-    :goto_0
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 19
-    throw v0
-
-    .line 20
-    :catchall_0
-    move-exception v0
-
-    .line 21
-    goto :goto_0
+    .line 32
+    return-object p0
 .end method

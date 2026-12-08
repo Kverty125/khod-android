@@ -1,41 +1,32 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class kt implements rk0 {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ long d;
+public final class kt {
+    public static final kt c;
+    public static final kt d;
+    public static final kt e;
+    public static final /* synthetic */ kt[] f;
 
-    public /* synthetic */ kt(long j, byte b) {
-        this.c = b;
-        this.d = j;
+    static {
+        kt ktVar = new kt("TODAY", 0);
+        c = ktVar;
+        kt ktVar2 = new kt("YESTERDAY", 1);
+        d = ktVar2;
+        kt ktVar3 = new kt("DATE", 2);
+        e = ktVar3;
+        kt[] ktVarArr = {ktVar, ktVar2, ktVar3};
+        f = ktVarArr;
+        s40.qq(ktVarArr);
     }
 
-    @Override // defpackage.rk0
-    public final Object h(Object obj) {
-        byte b = this.c;
-        long j = this.d;
-        switch (b) {
-            case 0:
-                vp0 vp0Var = (vp0) obj;
-                vp0Var.getClass();
-                return vp0.a(vp0Var, 0L, 0L, 0, Math.max(vp0Var.e, j), 15);
-            case 1:
-                vp0 vp0Var2 = (vp0) obj;
-                vp0Var2.getClass();
-                return !vp0Var2.a ? vp0.a(vp0Var2, Math.max(vp0Var2.b, j), Math.max(vp0Var2.c, j), 0, 0L, 16) : vp0Var2;
-            case 2:
-                vp0 vp0Var3 = (vp0) obj;
-                vp0Var3.getClass();
-                return vp0.a(vp0Var3, Math.max(vp0Var3.b, j), Math.max(vp0Var3.c, j), 0, 0L, 16);
-            case 3:
-                vp0 vp0Var4 = (vp0) obj;
-                vp0Var4.getClass();
-                return !vp0Var4.a ? vp0.a(vp0Var4, Math.max(vp0Var4.b, j), Math.max(vp0Var4.c, j), 0, 0L, 16) : vp0Var4;
-            default:
-                vp0 vp0Var5 = (vp0) obj;
-                vp0Var5.getClass();
-                return !vp0Var5.a ? vp0.a(vp0Var5, Math.max(vp0Var5.b, j), Math.max(vp0Var5.c, j), 0, 0L, 16) : vp0Var5;
-        }
+    public static kt valueOf(String str) {
+        return (kt) Enum.valueOf(kt.class, str);
+    }
+
+    public static kt[] values() {
+        return (kt[]) f.clone();
     }
 }

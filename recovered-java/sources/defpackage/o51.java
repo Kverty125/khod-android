@@ -1,89 +1,68 @@
 package defpackage;
 
-import android.os.Looper;
+import java.util.LinkedHashMap;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class o51 {
-    public static final Object kk = new Object();
-    public final Object a = new Object();
-    public final bt1 b = new bt1();
-    public int c = 0;
-    public boolean d;
-    public volatile Object e;
-    public volatile Object f;
-    public int g;
-    public boolean h;
-    public boolean ii;
-    public final jb jj;
+    public final String a;
+    public final Map b;
+    public final hc0 c;
+    public final long d;
+    public final Map e;
+    public final long f;
+    public final boolean g;
 
-    public o51() {
-        Object obj = kk;
-        this.f = obj;
-        this.jj = new jb(this, (byte) 8);
-        this.e = obj;
-        this.g = -1;
+    public o51(String str, Map map, hc0 hc0Var, long j, LinkedHashMap linkedHashMap, long j2, boolean z, int i) {
+        hc0Var = (i & 4) != 0 ? null : hc0Var;
+        j = (i & 8) != 0 ? 0L : j;
+        Map map2 = (i & 16) != 0 ? kb0.c : linkedHashMap;
+        z = (i & 64) != 0 ? false : z;
+        str.getClass();
+        this.a = str;
+        this.b = map;
+        this.c = hc0Var;
+        this.d = j;
+        this.e = map2;
+        this.f = j2;
+        this.g = z;
     }
 
-    public static void a(String str) {
-        o8.i3().getClass();
-        if (Looper.getMainLooper().getThread() == Thread.currentThread()) {
-            return;
-        }
-        m40.f(fy1.mm("Cannot invoke ", str, " on a background thread"));
-    }
-
-    public final void b(aw0 aw0Var) {
-        if (aw0Var.b) {
-            int i = aw0Var.c;
-            int i2 = this.g;
-            if (i < i2) {
-                aw0Var.c = i2;
-                ag agVar = aw0Var.a;
-                Object obj = this.e;
-                agVar.getClass();
-                iu0 iu0Var = (iu0) obj;
-                r60 r60Var = (r60) agVar.d;
-                if (iu0Var == null || !r60Var.g0) {
-                    return;
-                }
-                throw new IllegalStateException("Fragment " + r60Var + " did not return a View from onCreateView() or this was called before onCreateView().");
+    public final LinkedHashMap a() {
+        LinkedHashMap linkedHashMap = new LinkedHashMap();
+        for (Map.Entry entry : this.b.entrySet()) {
+            String str = (String) entry.getKey();
+            String str2 = ((sb0) entry.getValue()).a;
+            String string = str2 != null ? u02.K(str2).toString() : null;
+            if (string == null) {
+                string = "";
+            }
+            if (string.length() > 0 && !string.equals("(none)")) {
+                linkedHashMap.put(str, string);
             }
         }
+        return linkedHashMap;
     }
 
-    public final void c(aw0 aw0Var) {
-        if (this.h) {
-            this.ii = true;
-            return;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        this.h = true;
-        do {
-            this.ii = false;
-            if (aw0Var != null) {
-                b(aw0Var);
-                aw0Var = null;
-            } else {
-                bt1 bt1Var = this.b;
-                bt1Var.getClass();
-                zs1 zs1Var = new zs1(bt1Var);
-                bt1Var.e.put(zs1Var, Boolean.FALSE);
-                while (zs1Var.hasNext()) {
-                    b((aw0) ((Map.Entry) zs1Var.next()).getValue());
-                    if (this.ii) {
-                        break;
-                    }
-                }
-            }
-        } while (this.ii);
-        this.h = false;
+        if (!(obj instanceof o51)) {
+            return false;
+        }
+        o51 o51Var = (o51) obj;
+        return zq0.a(this.a, o51Var.a) && this.b.equals(o51Var.b) && zq0.a(this.c, o51Var.c) && this.d == o51Var.d && this.e.equals(o51Var.e) && this.f == o51Var.f && this.g == o51Var.g;
     }
 
-    public final void d(Object obj) {
-        a("setValue");
-        this.g++;
-        this.e = obj;
-        c(null);
+    public final int hashCode() {
+        int iHashCode = (this.b.hashCode() + (this.a.hashCode() * 31)) * 31;
+        hc0 hc0Var = this.c;
+        return Boolean.hashCode(this.g) + vj0.h(this.f, (this.e.hashCode() + vj0.h(this.d, (iHashCode + (hc0Var == null ? 0 : hc0Var.hashCode())) * 31, 31)) * 31, 31);
+    }
+
+    public final String toString() {
+        return "MultiStyleAnalysis(principal=" + this.a + ", byStyle=" + this.b + ", bestLine=" + this.c + ", mainSearchMs=" + this.d + ", stepMs=" + this.e + ", totalMs=" + this.f + ", yielded=" + this.g + ")";
     }
 }

@@ -1,280 +1,726 @@
-.class public final Lid;
-.super Landroid/animation/AnimatorListenerAdapter;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public abstract Lid;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Lt10;
+.implements Ly20;
+.implements Ljava/io/Serializable;
 
 
 # instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:I
-
-.field public final synthetic c:Ltd;
+.field public final c:Lt10;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ltd;IB)V
+.method public constructor <init>(Lt10;)V
     .locals 0
 
     .line 1
-    iput-byte p3, p0, Lid;->a:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lid;->c:Ltd;
-
     .line 4
+    iput-object p1, p0, Lid;->c:Lt10;
+
     .line 5
-    iput p2, p0, Lid;->b:I
-
     .line 6
-    .line 7
-    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
-
-    .line 8
-    .line 9
-    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final onAnimationEnd(Landroid/animation/Animator;)V
+.method public final c()Ly20;
     .locals 1
 
     .line 1
-    iget-byte p1, p0, Lid;->a:B
+    iget-object p0, p0, Lid;->c:Lt10;
 
     .line 2
     .line 3
-    iget v0, p0, Lid;->b:I
+    instance-of v0, p0, Ly20;
 
     .line 4
     .line 5
-    iget-object p0, p0, Lid;->c:Ltd;
+    if-eqz v0, :cond_0
 
     .line 6
     .line 7
-    packed-switch p1, :pswitch_data_0
+    check-cast p0, Ly20;
 
     .line 8
     .line 9
+    return-object p0
+
     .line 10
-    invoke-virtual {p0, v0}, Ltd;->d(I)V
+    :cond_0
+    const/4 p0, 0x0
 
     .line 11
-    .line 12
-    .line 13
-    return-void
-
-    .line 14
-    :pswitch_0
-    invoke-virtual {p0, v0}, Ltd;->d(I)V
-
-    .line 15
-    .line 16
-    .line 17
-    return-void
-
-    .line 18
-    nop
-
-    .line 19
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-object p0
 .end method
 
-.method public final onAnimationStart(Landroid/animation/Animator;)V
-    .locals 7
+.method public final e(Ljava/lang/Object;)V
+    .locals 2
 
     .line 1
-    iget-byte v0, p0, Lid;->a:B
+    :goto_0
+    check-cast p0, Lid;
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    iget-object v0, p0, Lid;->c:Lt10;
 
     .line 4
     .line 5
-    .line 6
-    invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationStart(Landroid/animation/Animator;)V
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 6
     .line 7
     .line 8
+    :try_start_0
+    invoke-virtual {p0, p1}, Lid;->kk(Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 9
-    return-void
-
     .line 10
-    :pswitch_0
-    iget-object p0, p0, Lid;->c:Ltd;
-
     .line 11
+    move-result-object p1
+
     .line 12
-    iget-object p1, p0, Ltd;->jj:Lcom/google/android/material/snackbar/SnackbarContentLayout;
+    sget-object v1, Lx20;->c:Lx20;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 13
     .line 14
-    iget p0, p0, Ltd;->b:I
+    if-ne p1, v1, :cond_0
 
     .line 15
     .line 16
-    iget-object v0, p1, Lcom/google/android/material/snackbar/SnackbarContentLayout;->c:Landroid/widget/TextView;
+    return-void
 
     .line 17
+    :catchall_0
+    move-exception p1
+
     .line 18
-    const/high16 v1, 0x3f800000    # 1.0f
+    new-instance v1, Lur1;
 
     .line 19
     .line 20
-    invoke-virtual {v0, v1}, Landroid/view/View;->setAlpha(F)V
+    invoke-direct {v1, p1}, Lur1;-><init>(Ljava/lang/Throwable;)V
 
     .line 21
     .line 22
     .line 23
-    iget-object v0, p1, Lcom/google/android/material/snackbar/SnackbarContentLayout;->c:Landroid/widget/TextView;
+    move-object p1, v1
+
+    .line 24
+    :cond_0
+    invoke-virtual {p0}, Lid;->ll()V
+
+    .line 25
+    .line 26
+    .line 27
+    instance-of p0, v0, Lid;
+
+    .line 28
+    .line 29
+    if-eqz p0, :cond_1
+
+    .line 30
+    .line 31
+    move-object p0, v0
+
+    .line 32
+    goto :goto_0
+
+    .line 33
+    :cond_1
+    invoke-interface {v0, p1}, Lt10;->e(Ljava/lang/Object;)V
+
+    .line 34
+    .line 35
+    .line 36
+    return-void
+.end method
+
+.method public jj(Lt10;Ljava/lang/Object;)Lt10;
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string p1, "create(Any?;Continuation) has not been overridden"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
+.end method
+
+.method public kk(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    invoke-static {p1}, Ldl2;->h3(Ljava/lang/Object;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-object p1
+.end method
+
+.method public ll()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 10
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "Continuation at "
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v1
+
+    .line 12
+    const-class v2, Lr40;
+
+    .line 13
+    .line 14
+    invoke-virtual {v1, v2}, Ljava/lang/Class;->getAnnotation(Ljava/lang/Class;)Ljava/lang/annotation/Annotation;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object v1
+
+    .line 18
+    check-cast v1, Lr40;
+
+    .line 19
+    .line 20
+    const/4 v2, 0x0
+
+    .line 21
+    if-eqz v1, :cond_7
+
+    .line 22
+    .line 23
+    invoke-interface {v1}, Lr40;->v()I
 
     .line 24
     .line 25
-    invoke-virtual {v0}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
-
     .line 26
+    move-result v3
+
     .line 27
+    const/4 v4, 0x1
+
     .line 28
-    move-result-object v0
+    if-lt v3, v4, :cond_7
 
     .line 29
-    const/4 v2, 0x0
-
     .line 30
-    invoke-virtual {v0, v2}, Landroid/view/ViewPropertyAnimator;->alpha(F)Landroid/view/ViewPropertyAnimator;
+    const/4 v3, -0x1
 
     .line 31
+    :try_start_0
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 32
     .line 33
-    move-result-object v0
-
     .line 34
-    int-to-long v3, p0
+    move-result-object v5
 
     .line 35
-    invoke-virtual {v0, v3, v4}, Landroid/view/ViewPropertyAnimator;->setDuration(J)Landroid/view/ViewPropertyAnimator;
+    const-string v6, "label"
 
     .line 36
     .line 37
+    invoke-virtual {v5, v6}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
+
     .line 38
-    move-result-object p0
-
     .line 39
-    iget-object v0, p1, Lcom/google/android/material/snackbar/SnackbarContentLayout;->f:Landroid/animation/TimeInterpolator;
-
     .line 40
+    move-result-object v5
+
     .line 41
-    invoke-virtual {p0, v0}, Landroid/view/ViewPropertyAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)Landroid/view/ViewPropertyAnimator;
+    invoke-virtual {v5, v4}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
 
     .line 42
     .line 43
     .line 44
-    move-result-object p0
+    invoke-virtual {v5, p0}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 45
-    const-wide/16 v5, 0x0
-
     .line 46
     .line 47
-    invoke-virtual {p0, v5, v6}, Landroid/view/ViewPropertyAnimator;->setStartDelay(J)Landroid/view/ViewPropertyAnimator;
+    move-result-object v5
 
     .line 48
+    instance-of v6, v5, Ljava/lang/Integer;
+
     .line 49
     .line 50
-    move-result-object p0
+    if-eqz v6, :cond_0
 
     .line 51
-    invoke-virtual {p0}, Landroid/view/ViewPropertyAnimator;->start()V
-
     .line 52
+    check-cast v5, Ljava/lang/Integer;
+
     .line 53
     .line 54
-    iget-object p0, p1, Lcom/google/android/material/snackbar/SnackbarContentLayout;->d:Landroid/widget/Button;
+    goto :goto_0
 
     .line 55
+    :cond_0
+    move-object v5, v2
+
     .line 56
-    invoke-virtual {p0}, Landroid/view/View;->getVisibility()I
+    :goto_0
+    if-eqz v5, :cond_1
 
     .line 57
     .line 58
+    invoke-virtual {v5}, Ljava/lang/Integer;->intValue()I
+
     .line 59
-    move-result p0
-
     .line 60
-    if-nez p0, :cond_0
-
     .line 61
+    move-result v5
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
     .line 62
-    iget-object p0, p1, Lcom/google/android/material/snackbar/SnackbarContentLayout;->d:Landroid/widget/Button;
+    goto :goto_1
 
     .line 63
+    :cond_1
+    const/4 v5, 0x0
+
     .line 64
-    invoke-virtual {p0, v1}, Landroid/view/View;->setAlpha(F)V
+    :goto_1
+    sub-int/2addr v5, v4
 
     .line 65
+    goto :goto_2
+
     .line 66
+    :catch_0
+    move v5, v3
+
     .line 67
-    iget-object p0, p1, Lcom/google/android/material/snackbar/SnackbarContentLayout;->d:Landroid/widget/Button;
+    :goto_2
+    if-ltz v5, :cond_2
 
     .line 68
     .line 69
-    invoke-virtual {p0}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
+    invoke-interface {v1}, Lr40;->l()[I
 
     .line 70
     .line 71
     .line 72
-    move-result-object p0
+    move-result-object v3
 
     .line 73
-    invoke-virtual {p0, v2}, Landroid/view/ViewPropertyAnimator;->alpha(F)Landroid/view/ViewPropertyAnimator;
+    aget v3, v3, v5
 
     .line 74
     .line 75
-    .line 76
-    move-result-object p0
+    :cond_2
+    sget-object v4, Lo02;->b:Lji2;
 
+    .line 76
     .line 77
-    invoke-virtual {p0, v3, v4}, Landroid/view/ViewPropertyAnimator;->setDuration(J)Landroid/view/ViewPropertyAnimator;
+    sget-object v5, Lo02;->c:Lji2;
 
     .line 78
     .line 79
-    .line 80
-    move-result-object p0
+    if-nez v5, :cond_3
 
+    .line 80
     .line 81
-    invoke-virtual {p0, v0}, Landroid/view/ViewPropertyAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)Landroid/view/ViewPropertyAnimator;
+    :try_start_1
+    const-class v5, Ljava/lang/Class;
 
     .line 82
     .line 83
-    .line 84
-    move-result-object p0
+    const-string v6, "getModule"
 
+    .line 84
     .line 85
-    invoke-virtual {p0, v5, v6}, Landroid/view/ViewPropertyAnimator;->setStartDelay(J)Landroid/view/ViewPropertyAnimator;
+    invoke-virtual {v5, v6, v2}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     .line 86
     .line 87
     .line 88
-    move-result-object p0
+    move-result-object v5
 
     .line 89
-    invoke-virtual {p0}, Landroid/view/ViewPropertyAnimator;->start()V
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 90
     .line 91
     .line 92
-    :cond_0
-    return-void
+    move-result-object v6
 
     .line 93
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
+    invoke-virtual {v6}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
+
+    .line 94
+    .line 95
+    .line 96
+    move-result-object v6
+
+    .line 97
+    const-string v7, "java.lang.Module"
+
+    .line 98
+    .line 99
+    invoke-virtual {v6, v7}, Ljava/lang/ClassLoader;->loadClass(Ljava/lang/String;)Ljava/lang/Class;
+
+    .line 100
+    .line 101
+    .line 102
+    move-result-object v6
+
+    .line 103
+    const-string v7, "getDescriptor"
+
+    .line 104
+    .line 105
+    invoke-virtual {v6, v7, v2}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    .line 106
+    .line 107
+    .line 108
+    move-result-object v6
+
+    .line 109
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 110
+    .line 111
+    .line 112
+    move-result-object v7
+
+    .line 113
+    invoke-virtual {v7}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
+
+    .line 114
+    .line 115
+    .line 116
+    move-result-object v7
+
+    .line 117
+    const-string v8, "java.lang.module.ModuleDescriptor"
+
+    .line 118
+    .line 119
+    invoke-virtual {v7, v8}, Ljava/lang/ClassLoader;->loadClass(Ljava/lang/String;)Ljava/lang/Class;
+
+    .line 120
+    .line 121
+    .line 122
+    move-result-object v7
+
+    .line 123
+    const-string v8, "name"
+
+    .line 124
+    .line 125
+    invoke-virtual {v7, v8, v2}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    .line 126
+    .line 127
+    .line 128
+    move-result-object v7
+
+    .line 129
+    new-instance v8, Lji2;
+
+    .line 130
+    .line 131
+    const/16 v9, 0x13
+
+    .line 132
+    .line 133
+    invoke-direct {v8, v5, v6, v7, v9}, Lji2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+
+    .line 134
+    .line 135
+    .line 136
+    sput-object v8, Lo02;->c:Lji2;
+    :try_end_1
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
+
+    .line 137
+    .line 138
+    move-object v5, v8
+
+    .line 139
+    goto :goto_3
+
+    .line 140
+    :catch_1
+    sput-object v4, Lo02;->c:Lji2;
+
+    .line 141
+    .line 142
+    move-object v5, v4
+
+    .line 143
+    :cond_3
+    :goto_3
+    if-eq v5, v4, :cond_5
+
+    .line 144
+    .line 145
+    iget-object v4, v5, Lji2;->d:Ljava/lang/Object;
+
+    .line 146
+    .line 147
+    check-cast v4, Ljava/lang/reflect/Method;
+
+    .line 148
+    .line 149
+    if-eqz v4, :cond_5
+
+    .line 150
+    .line 151
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 152
+    .line 153
+    .line 154
+    move-result-object v6
+
+    .line 155
+    invoke-virtual {v4, v6, v2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 156
+    .line 157
+    .line 158
+    move-result-object v4
+
+    .line 159
+    if-eqz v4, :cond_5
+
+    .line 160
+    .line 161
+    iget-object v6, v5, Lji2;->e:Ljava/lang/Object;
+
+    .line 162
+    .line 163
+    check-cast v6, Ljava/lang/reflect/Method;
+
+    .line 164
+    .line 165
+    if-eqz v6, :cond_5
+
+    .line 166
+    .line 167
+    invoke-virtual {v6, v4, v2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 168
+    .line 169
+    .line 170
+    move-result-object v4
+
+    .line 171
+    if-eqz v4, :cond_5
+
+    .line 172
+    .line 173
+    iget-object v5, v5, Lji2;->f:Ljava/lang/Object;
+
+    .line 174
+    .line 175
+    check-cast v5, Ljava/lang/reflect/Method;
+
+    .line 176
+    .line 177
+    if-eqz v5, :cond_4
+
+    .line 178
+    .line 179
+    invoke-virtual {v5, v4, v2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 180
+    .line 181
+    .line 182
+    move-result-object v4
+
+    .line 183
+    goto :goto_4
+
+    .line 184
+    :cond_4
+    move-object v4, v2
+
+    .line 185
+    :goto_4
+    instance-of v5, v4, Ljava/lang/String;
+
+    .line 186
+    .line 187
+    if-eqz v5, :cond_5
+
+    .line 188
+    .line 189
+    move-object v2, v4
+
+    .line 190
+    check-cast v2, Ljava/lang/String;
+
+    .line 191
+    .line 192
+    :cond_5
+    if-nez v2, :cond_6
+
+    .line 193
+    .line 194
+    invoke-interface {v1}, Lr40;->c()Ljava/lang/String;
+
+    .line 195
+    .line 196
+    .line 197
+    move-result-object v2
+
+    .line 198
+    goto :goto_5
+
+    .line 199
+    :cond_6
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    .line 200
+    .line 201
+    invoke-direct {v4, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 202
+    .line 203
+    .line 204
+    const/16 v2, 0x2f
+
+    .line 205
+    .line 206
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 207
+    .line 208
+    .line 209
+    invoke-interface {v1}, Lr40;->c()Ljava/lang/String;
+
+    .line 210
+    .line 211
+    .line 212
+    move-result-object v2
+
+    .line 213
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 214
+    .line 215
+    .line 216
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 217
+    .line 218
+    .line 219
+    move-result-object v2
+
+    .line 220
+    :goto_5
+    new-instance v4, Ljava/lang/StackTraceElement;
+
+    .line 221
+    .line 222
+    invoke-interface {v1}, Lr40;->m()Ljava/lang/String;
+
+    .line 223
+    .line 224
+    .line 225
+    move-result-object v5
+
+    .line 226
+    invoke-interface {v1}, Lr40;->f()Ljava/lang/String;
+
+    .line 227
+    .line 228
+    .line 229
+    move-result-object v1
+
+    .line 230
+    invoke-direct {v4, v2, v5, v1, v3}, Ljava/lang/StackTraceElement;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
+
+    .line 231
+    .line 232
+    .line 233
+    move-object v2, v4
+
+    .line 234
+    :cond_7
+    if-nez v2, :cond_8
+
+    .line 235
+    .line 236
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 237
+    .line 238
+    .line 239
+    move-result-object p0
+
+    .line 240
+    invoke-virtual {p0}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    .line 241
+    .line 242
+    .line 243
+    move-result-object v2
+
+    .line 244
+    :cond_8
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 245
+    .line 246
+    .line 247
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 248
+    .line 249
+    .line 250
+    move-result-object p0
+
+    .line 251
+    return-object p0
 .end method

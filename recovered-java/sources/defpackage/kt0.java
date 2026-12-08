@@ -1,30 +1,20 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import java.util.ArrayList;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class kt0 {
-    public final int a;
-    public final int b;
+    public final ArrayList a;
+    public final ArrayList b;
     public final int c;
     public final int d;
 
-    public kt0(int i, int i2, int i3, int i4) {
-        this.a = i;
-        this.b = i2;
-        this.c = i3;
-        this.d = i4;
-    }
-
-    public final double a() {
-        return ((double) (this.b + this.d)) / 2.0d;
-    }
-
-    public final int b() {
-        return this.d - this.b;
-    }
-
-    public final int c() {
-        return this.c - this.a;
+    public kt0(ArrayList arrayList, ArrayList arrayList2, int i, int i2) {
+        this.a = arrayList;
+        this.b = arrayList2;
+        this.c = i;
+        this.d = i2;
     }
 
     public final boolean equals(Object obj) {
@@ -35,19 +25,14 @@ public final class kt0 {
             return false;
         }
         kt0 kt0Var = (kt0) obj;
-        return this.a == kt0Var.a && this.b == kt0Var.b && this.c == kt0Var.c && this.d == kt0Var.d;
+        return this.a.equals(kt0Var.a) && this.b.equals(kt0Var.b) && this.c == kt0Var.c && this.d == kt0Var.d;
     }
 
     public final int hashCode() {
-        return Integer.hashCode(this.d) + uj0.d(this.c, uj0.d(this.b, Integer.hashCode(this.a) * 31, 31), 31);
+        return Integer.hashCode(this.d) + vj0.d(this.c, vj0.jj(this.b, this.a.hashCode() * 31, 31), 31);
     }
 
     public final String toString() {
-        StringBuilder sbRr = uj0.rr("Box(left=", this.a, ", top=", this.b, ", right=");
-        sbRr.append(this.c);
-        sbRr.append(", bottom=");
-        sbRr.append(this.d);
-        sbRr.append(")");
-        return sbRr.toString();
+        return "Plan(fresh=" + this.a + ", duplicates=" + this.b + ", partial=" + this.c + ", failures=" + this.d + ")";
     }
 }

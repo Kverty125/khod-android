@@ -1,28 +1,43 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import java.io.File;
+import java.util.Iterator;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class yg0 {
-    public static final yg0 c;
-    public static final /* synthetic */ yg0[] d;
+public final class yg0 implements mv1 {
+    public final /* synthetic */ byte a;
+    public final Object b;
+    public final Object c;
 
-    /* JADX INFO: Fake field, exist only in values array */
-    yg0 EF0;
-
-    static {
-        yg0 yg0Var = new yg0("TOP_DOWN", 0);
-        yg0 yg0Var2 = new yg0("BOTTOM_UP", 1);
-        c = yg0Var2;
-        d = new yg0[]{yg0Var, yg0Var2};
+    public yg0(mv1 mv1Var, sk0 sk0Var) {
+        this.a = (byte) 2;
+        mv1Var.getClass();
+        this.b = mv1Var;
+        this.c = sk0Var;
     }
 
-    public static yg0 valueOf(String str) {
-        return (yg0) Enum.valueOf(yg0.class, str);
+    @Override // defpackage.mv1
+    public final Iterator iterator() {
+        switch (this.a) {
+            case 0:
+                return new wg0(this);
+            case 1:
+                return new cn0(this);
+            default:
+                return new sa2(this);
+        }
     }
 
-    public static yg0[] values() {
-        return (yg0[]) d.clone();
+    public yg0(File file) {
+        this.a = (byte) 0;
+        this.b = file;
+        this.c = zg0.c;
+    }
+
+    public yg0(hk0 hk0Var, sk0 sk0Var) {
+        this.a = (byte) 1;
+        this.b = hk0Var;
+        this.c = sk0Var;
     }
 }

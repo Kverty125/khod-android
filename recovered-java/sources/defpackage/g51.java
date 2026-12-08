@@ -1,46 +1,38 @@
 package defpackage;
 
-import android.content.SharedPreferences;
 import java.util.ArrayList;
-import java.util.List;
-import java.util.regex.Matcher;
+import java.util.LinkedHashMap;
+import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class g51 {
-    public static final List a = uy.h3(5, 10, 20);
+public final class g51 {
+    public final ArrayList a;
+    public final LinkedHashMap b;
+    public final Set c;
 
-    public static boolean a(SharedPreferences sharedPreferences, boolean z) {
-        sharedPreferences.getClass();
-        return z && sharedPreferences.getBoolean("varyMoves", false);
+    public g51(ArrayList arrayList, LinkedHashMap linkedHashMap, Set set) {
+        this.a = arrayList;
+        this.b = linkedHashMap;
+        this.c = set;
     }
 
-    public static long b(long j, String str) {
-        List listB3;
-        String strLl = fy1.ll(str, str);
-        Matcher matcherRr = fy1.rr(0, "\\s+", strLl, strLl);
-        if (matcherRr.find()) {
-            ArrayList arrayList = new ArrayList(10);
-            int iF = 0;
-            do {
-                iF = fy1.f(matcherRr, strLl, iF, arrayList);
-            } while (matcherRr.find());
-            fy1.ss(iF, strLl, arrayList);
-            listB3 = arrayList;
-        } else {
-            listB3 = r40.b3(strLl.toString());
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        String strAs = ty.as(ty.E(listB3, 4), " ", null, null, null, 62);
-        int length = strAs.length();
-        long jCharAt = -3750763034362895579L;
-        for (int i = 0; i < length; i++) {
-            jCharAt = (jCharAt ^ ((long) strAs.charAt(i))) * 1099511628211L;
+        if (!(obj instanceof g51)) {
+            return false;
         }
-        for (int i2 = 0; i2 < 8; i2++) {
-            jCharAt = (jCharAt ^ ((j >>> (i2 << 3)) & 255)) * 1099511628211L;
-        }
-        long j2 = (jCharAt ^ (jCharAt >>> 33)) * (-49064778989728563L);
-        long j3 = (j2 ^ (j2 >>> 33)) * (-4265267296055464877L);
-        return j3 ^ (j3 >>> 33);
+        g51 g51Var = (g51) obj;
+        return this.a.equals(g51Var.a) && this.b.equals(g51Var.b) && this.c.equals(g51Var.c);
+    }
+
+    public final int hashCode() {
+        return this.c.hashCode() + ((this.b.hashCode() + (this.a.hashCode() * 31)) * 31);
+    }
+
+    public final String toString() {
+        return "Plan(sprites=" + this.a + ", vanishing=" + this.b + ", hidden=" + this.c + ")";
     }
 }

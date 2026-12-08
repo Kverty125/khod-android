@@ -7,8 +7,8 @@ sdkInfo:
   minSdkVersion: 32
   targetSdkVersion: 36
 versionInfo:
-  versionCode: 4
-  versionName: 1.1.1
+  versionCode: 5
+  versionName: 1.2.0
 resourcesInfo:
   packageId: 127
   sparseEntries: true
@@ -69,8 +69,8 @@ doNotCompress:
 - META-INF/com.google.android.material_material.version
 - META-INF/kotlinx_coroutines_android.version
 - META-INF/kotlinx_coroutines_core.version
-- META-INF/services/m3
 - META-INF/services/n3
+- META-INF/services/o3
 - assets/boardmodel/draughts/square.tflite
 - assets/boardmodel/locator/locator.tflite
 - assets/boardmodel/v1all/square.tflite

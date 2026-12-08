@@ -1,35 +1,42 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class zv {
-    public final yg1 a;
-    public final yg1 b;
+public abstract /* synthetic */ class zv {
+    public static final /* synthetic */ int[] a;
 
-    public zv(yg1 yg1Var, yg1 yg1Var2) {
-        this.a = yg1Var;
-        this.b = yg1Var2;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    static {
+        int[] iArr = new int[di1.values().length];
+        try {
+            di1 di1Var = di1.d;
+            iArr[1] = 1;
+        } catch (NoSuchFieldError unused) {
         }
-        if (!(obj instanceof zv)) {
-            return false;
+        try {
+            di1 di1Var2 = di1.d;
+            iArr[2] = 2;
+        } catch (NoSuchFieldError unused2) {
         }
-        zv zvVar = (zv) obj;
-        return yq0.a(this.a, zvVar.a) && yq0.a(this.b, zvVar.b);
-    }
-
-    public final int hashCode() {
-        yg1 yg1Var = this.a;
-        int iHashCode = (yg1Var == null ? 0 : yg1Var.hashCode()) * 31;
-        yg1 yg1Var2 = this.b;
-        return iHashCode + (yg1Var2 != null ? yg1Var2.hashCode() : 0);
-    }
-
-    public final String toString() {
-        return "WorstAndKey(worst=" + this.a + ", key=" + this.b + ")";
+        try {
+            di1 di1Var3 = di1.d;
+            iArr[3] = 3;
+        } catch (NoSuchFieldError unused3) {
+        }
+        try {
+            di1 di1Var4 = di1.d;
+            iArr[4] = 4;
+        } catch (NoSuchFieldError unused4) {
+        }
+        try {
+            di1 di1Var5 = di1.d;
+            iArr[0] = 5;
+        } catch (NoSuchFieldError unused5) {
+        }
+        try {
+            di1 di1Var6 = di1.d;
+            iArr[5] = 6;
+        } catch (NoSuchFieldError unused6) {
+        }
+        a = iArr;
     }
 }

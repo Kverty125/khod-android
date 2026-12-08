@@ -1,50 +1,59 @@
 package defpackage;
 
-import android.os.Handler;
-import android.os.Looper;
-import java.util.concurrent.Executor;
-import java.util.concurrent.ExecutorService;
-import java.util.concurrent.RejectedExecutionException;
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class br1 implements Executor {
-    public final /* synthetic */ byte c;
-    public final Object d;
+public final class br1 {
+    public final List a;
 
-    public br1() {
-        this.c = (byte) 3;
-        dm2 dm2Var = new dm2(Looper.getMainLooper());
-        Looper.getMainLooper();
-        this.d = dm2Var;
+    public /* synthetic */ br1() {
+        this(jb0.c);
     }
 
-    @Override // java.util.concurrent.Executor
-    public final void execute(Runnable runnable) {
-        byte b = this.c;
-        Object obj = this.d;
-        switch (b) {
-            case 0:
-                Handler handler = (Handler) obj;
-                runnable.getClass();
-                if (handler.post(runnable)) {
-                    return;
-                }
-                throw new RejectedExecutionException(handler + " is shutting down");
-            case 1:
-                ((ExecutorService) obj).execute(new jb(runnable, (byte) 11));
-                return;
-            case 2:
-                ((Handler) ((a42) obj).e).post(runnable);
-                return;
-            default:
-                ((dm2) obj).post(runnable);
-                return;
+    public final boolean a(int i, List list) {
+        List<ar1> list2 = this.a;
+        if (list2 != null && list2.isEmpty()) {
+            return false;
         }
+        for (ar1 ar1Var : list2) {
+            if (ar1Var.c.equals(list) && ar1Var.d == i) {
+                return true;
+            }
+        }
+        return false;
     }
 
-    public /* synthetic */ br1(Object obj, byte b) {
-        this.c = b;
-        this.d = obj;
+    public final ArrayList b() {
+        ArrayList arrayList = new ArrayList();
+        Iterator it = this.a.iterator();
+        while (it.hasNext()) {
+            ae0 ae0VarRr = kk2.rr((ar1) it.next());
+            if (ae0VarRr != null) {
+                arrayList.add(ae0VarRr);
+            }
+        }
+        return arrayList;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        return (obj instanceof br1) && zq0.a(this.a, ((br1) obj).a);
+    }
+
+    public final int hashCode() {
+        return this.a.hashCode();
+    }
+
+    public final String toString() {
+        return "Repertoire(entries=" + this.a + ")";
+    }
+
+    public br1(List list) {
+        this.a = list;
     }
 }

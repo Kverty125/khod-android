@@ -1,372 +1,280 @@
-.class public final Log1;
+.class public final synthetic Log1;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
 
 
 # instance fields
-.field public final a:Landroid/graphics/RectF;
+.field public final synthetic a:B
 
-.field public final b:Landroid/graphics/RectF;
-
-.field public final c:Landroid/graphics/RectF;
-
-.field public final d:Lci1;
-
-.field public final e:Z
+.field public final synthetic b:Lxg1;
 
 
 # direct methods
-.method public constructor <init>(Landroid/graphics/RectF;Landroid/graphics/RectF;Landroid/graphics/RectF;Lci1;Z)V
+.method public synthetic constructor <init>(Lxg1;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p2, p0, Log1;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Log1;->b:Lxg1;
+
     .line 4
-    iput-object p1, p0, Log1;->a:Landroid/graphics/RectF;
-
     .line 5
-    .line 6
-    iput-object p2, p0, Log1;->b:Landroid/graphics/RectF;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    iput-object p3, p0, Log1;->c:Landroid/graphics/RectF;
-
-    .line 9
-    .line 10
-    iput-object p4, p0, Log1;->d:Lci1;
-
-    .line 11
-    .line 12
-    iput-boolean p5, p0, Log1;->e:Z
-
-    .line 13
-    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 2
+.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
+    .locals 4
 
     .line 1
-    if-eq p0, p1, :cond_1
+    iget-byte v0, p0, Log1;->a:B
 
     .line 2
     .line 3
-    instance-of v0, p1, Log1;
+    iget-object p0, p0, Log1;->b:Lxg1;
 
     .line 4
     .line 5
-    if-eqz v0, :cond_0
+    packed-switch v0, :pswitch_data_0
 
     .line 6
     .line 7
-    check-cast p1, Log1;
-
     .line 8
-    .line 9
-    iget-object v0, p0, Log1;->a:Landroid/graphics/RectF;
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 9
     .line 10
     .line 11
-    iget-object v1, p1, Log1;->a:Landroid/graphics/RectF;
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
     .line 12
     .line 13
-    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
     .line 14
+    move-result-object p1
+
     .line 15
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 16
-    move-result v0
-
     .line 17
-    if-eqz v0, :cond_0
-
     .line 18
+    check-cast p1, Ljava/lang/Float;
+
     .line 19
-    iget-object v0, p0, Log1;->b:Landroid/graphics/RectF;
-
     .line 20
-    .line 21
-    iget-object v1, p1, Log1;->b:Landroid/graphics/RectF;
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
 
+    .line 21
     .line 22
     .line 23
-    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+    move-result p1
 
     .line 24
+    const-wide v0, 0x400921fb54442d18L    # Math.PI
+
     .line 25
     .line 26
-    move-result v0
-
     .line 27
-    if-eqz v0, :cond_0
-
     .line 28
     .line 29
-    iget-object v0, p0, Log1;->c:Landroid/graphics/RectF;
+    float-to-double v2, p1
 
     .line 30
+    mul-double/2addr v2, v0
+
     .line 31
-    iget-object v1, p1, Log1;->c:Landroid/graphics/RectF;
+    invoke-static {v2, v3}, Ljava/lang/Math;->sin(D)D
 
     .line 32
     .line 33
-    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
     .line 34
+    move-result-wide v0
+
     .line 35
+    invoke-static {v0, v1}, Ljava/lang/Math;->abs(D)D
+
     .line 36
-    move-result v0
-
     .line 37
-    if-eqz v0, :cond_0
-
     .line 38
+    move-result-wide v0
+
     .line 39
-    iget-object v0, p0, Log1;->d:Lci1;
+    double-to-float p1, v0
 
     .line 40
+    iput p1, p0, Lxg1;->k:F
+
     .line 41
-    iget-object v1, p1, Log1;->d:Lci1;
-
     .line 42
-    .line 43
-    if-ne v0, v1, :cond_0
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
+    .line 43
     .line 44
     .line 45
-    iget-boolean p0, p0, Log1;->e:Z
+    return-void
 
     .line 46
-    .line 47
-    iget-boolean p1, p1, Log1;->e:Z
+    :pswitch_0
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 47
     .line 48
     .line 49
-    if-eq p0, p1, :cond_1
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedFraction()F
 
     .line 50
     .line 51
-    :cond_0
-    const/4 p0, 0x0
-
     .line 52
-    return p0
+    move-result p1
 
     .line 53
-    :cond_1
-    const/4 p0, 0x1
+    const/high16 v0, 0x3f400000    # 0.75f
 
-    .line 54
-    return p0
-.end method
-
-.method public final hashCode()I
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Log1;->a:Landroid/graphics/RectF;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Landroid/graphics/RectF;->hashCode()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    mul-int/lit8 v0, v0, 0x1f
-
-    .line 8
-    .line 9
-    iget-object v1, p0, Log1;->b:Landroid/graphics/RectF;
-
-    .line 10
-    .line 11
-    invoke-virtual {v1}, Landroid/graphics/RectF;->hashCode()I
-
-    .line 12
-    .line 13
-    .line 14
-    move-result v1
-
-    .line 15
-    add-int/2addr v1, v0
-
-    .line 16
-    mul-int/lit8 v1, v1, 0x1f
-
-    .line 17
-    .line 18
-    iget-object v0, p0, Log1;->c:Landroid/graphics/RectF;
-
-    .line 19
-    .line 20
-    invoke-virtual {v0}, Landroid/graphics/RectF;->hashCode()I
-
-    .line 21
-    .line 22
-    .line 23
-    move-result v0
-
-    .line 24
-    add-int/2addr v0, v1
-
-    .line 25
-    mul-int/lit8 v0, v0, 0x1f
-
-    .line 26
-    .line 27
-    iget-object v1, p0, Log1;->d:Lci1;
-
-    .line 28
-    .line 29
-    invoke-virtual {v1}, Ljava/lang/Object;->hashCode()I
-
-    .line 30
-    .line 31
-    .line 32
-    move-result v1
-
-    .line 33
-    add-int/2addr v1, v0
-
-    .line 34
-    mul-int/lit8 v1, v1, 0x1f
-
-    .line 35
-    .line 36
-    iget-boolean p0, p0, Log1;->e:Z
-
-    .line 37
-    .line 38
-    invoke-static {p0}, Ljava/lang/Boolean;->hashCode(Z)I
-
-    .line 39
-    .line 40
-    .line 41
-    move-result p0
-
-    .line 42
-    add-int/2addr p0, v1
-
-    .line 43
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "PinOutline(cell="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object v1, p0, Log1;->a:Landroid/graphics/RectF;
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    const-string v1, ", from="
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    iget-object v1, p0, Log1;->b:Landroid/graphics/RectF;
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 21
-    .line 22
-    .line 23
-    const-string v1, ", to="
-
-    .line 24
-    .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 26
-    .line 27
-    .line 28
-    iget-object v1, p0, Log1;->c:Landroid/graphics/RectF;
-
-    .line 29
-    .line 30
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 31
-    .line 32
-    .line 33
-    const-string v1, ", kind="
-
-    .line 34
-    .line 35
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 36
-    .line 37
-    .line 38
-    iget-object v1, p0, Log1;->d:Lci1;
-
-    .line 39
-    .line 40
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 41
-    .line 42
-    .line 43
-    const-string v1, ", own="
-
-    .line 44
-    .line 45
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 46
-    .line 47
-    .line 48
-    const-string v1, ")"
-
-    .line 49
-    .line 50
-    iget-boolean p0, p0, Log1;->e:Z
-
-    .line 51
-    .line 52
-    invoke-static {v0, p0, v1}, Lfy1;->qq(Ljava/lang/StringBuilder;ZLjava/lang/String;)Ljava/lang/String;
-
-    .line 53
     .line 54
     .line 55
-    move-result-object p0
+    cmpg-float v1, p1, v0
 
     .line 56
-    return-object p0
+    .line 57
+    const/high16 v2, 0x3f800000    # 1.0f
+
+    .line 58
+    .line 59
+    if-ltz v1, :cond_0
+
+    .line 60
+    .line 61
+    sub-float/2addr p1, v0
+
+    .line 62
+    const/high16 v0, 0x3e800000    # 0.25f
+
+    .line 63
+    .line 64
+    div-float/2addr p1, v0
+
+    .line 65
+    sub-float/2addr v2, p1
+
+    .line 66
+    :cond_0
+    iput v2, p0, Lxg1;->b2:F
+
+    .line 67
+    .line 68
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    .line 69
+    .line 70
+    .line 71
+    return-void
+
+    .line 72
+    :pswitch_1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 73
+    .line 74
+    .line 75
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+
+    .line 76
+    .line 77
+    .line 78
+    move-result-object p1
+
+    .line 79
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 80
+    .line 81
+    .line 82
+    check-cast p1, Ljava/lang/Float;
+
+    .line 83
+    .line 84
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+
+    .line 85
+    .line 86
+    .line 87
+    move-result p1
+
+    .line 88
+    iput p1, p0, Lxg1;->b3:F
+
+    .line 89
+    .line 90
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    .line 91
+    .line 92
+    .line 93
+    return-void
+
+    .line 94
+    :pswitch_2
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 95
+    .line 96
+    .line 97
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+
+    .line 98
+    .line 99
+    .line 100
+    move-result-object p1
+
+    .line 101
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 102
+    .line 103
+    .line 104
+    check-cast p1, Ljava/lang/Float;
+
+    .line 105
+    .line 106
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+
+    .line 107
+    .line 108
+    .line 109
+    move-result p1
+
+    .line 110
+    iput p1, p0, Lxg1;->vv:F
+
+    .line 111
+    .line 112
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    .line 113
+    .line 114
+    .line 115
+    return-void
+
+    .line 116
+    nop
+
+    .line 117
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

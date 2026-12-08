@@ -1,16 +1,6 @@
 package defpackage;
 
-import java.util.Collections;
-import java.util.Map;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class jq2 {
-    public static final jq2 a;
-
-    static {
-        jq2 jq2Var = new jq2();
-        Map map = Collections.EMPTY_MAP;
-        a = jq2Var;
-    }
+public final class jq2 extends gr2 {
 }

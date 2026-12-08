@@ -1,41 +1,29 @@
 package defpackage;
 
-import java.util.Locale;
-import java.util.regex.Matcher;
-import java.util.regex.Pattern;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class fh1 {
-    public static final fh1 a = new fh1();
+    public static final fh1 c;
+    public static final fh1 d;
+    public static final /* synthetic */ fh1[] e;
 
-    public static int a(String str) {
-        Pattern patternCompile = Pattern.compile("^P(\\d+)([DWMY])$");
-        patternCompile.getClass();
-        Locale locale = Locale.US;
-        locale.getClass();
-        String upperCase = str.toUpperCase(locale);
-        upperCase.getClass();
-        Matcher matcher = patternCompile.matcher(upperCase);
-        matcher.getClass();
-        m11 m11Var = !matcher.matches() ? null : new m11(matcher, upperCase);
-        if (m11Var == null) {
-            return 0;
-        }
-        int i = Integer.parseInt((String) ((l11) m11Var.a()).get(1));
-        String str2 = (String) ((l11) m11Var.a()).get(2);
-        int iHashCode = str2.hashCode();
-        if (iHashCode != 68) {
-            if (iHashCode != 77) {
-                if (iHashCode == 87 && str2.equals("W")) {
-                    return i * 7;
-                }
-            } else if (str2.equals("M")) {
-                return i * 30;
-            }
-        } else if (str2.equals("D")) {
-            return i;
-        }
-        return i * 365;
+    static {
+        fh1 fh1Var = new fh1("PLANS", 0);
+        c = fh1Var;
+        fh1 fh1Var2 = new fh1("NOTHING_TO_BUY", 1);
+        d = fh1Var2;
+        fh1[] fh1VarArr = {fh1Var, fh1Var2};
+        e = fh1VarArr;
+        s40.qq(fh1VarArr);
+    }
+
+    public static fh1 valueOf(String str) {
+        return (fh1) Enum.valueOf(fh1.class, str);
+    }
+
+    public static fh1[] values() {
+        return (fh1[]) e.clone();
     }
 }

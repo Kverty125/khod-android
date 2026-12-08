@@ -1,6 +1,6 @@
 .class public Lcom/google/android/material/appbar/AppBarLayout$ScrollingViewBehavior;
-.super Lwe2;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Lqf2;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
@@ -40,7 +40,7 @@
 
     .line 7
     .line 8
-    sget-object v0, Lco1;->qq:[I
+    sget-object v0, Lio1;->qq:[I
 
     .line 9
     .line 10
@@ -139,11 +139,11 @@
     move-result-object p1
 
     .line 5
-    check-cast p1, Lf20;
+    check-cast p1, Lg20;
 
     .line 6
     .line 7
-    iget-object p1, p1, Lf20;->a:Lc20;
+    iget-object p1, p1, Lg20;->a:Ld20;
 
     .line 8
     .line 9
@@ -204,7 +204,7 @@
     float-to-int p3, p3
 
     .line 33
-    invoke-static {p3, v0, p0}, Lr40;->ii(III)I
+    invoke-static {p3, v0, p0}, Ls40;->ii(III)I
 
     .line 34
     .line 35
@@ -216,7 +216,7 @@
     sub-int/2addr p1, p0
 
     .line 38
-    sget-object p0, Lle2;->a:Ljava/util/WeakHashMap;
+    sget-object p0, Lff2;->a:Ljava/util/WeakHashMap;
 
     .line 39
     .line 40

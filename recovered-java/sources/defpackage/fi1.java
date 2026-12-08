@@ -1,37 +1,35 @@
 package defpackage;
 
-import java.lang.reflect.Method;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class fi1 {
-    public static final Method a;
+public final class fi1 {
+    public static final fi1 c;
+    public static final fi1 d;
+    public static final fi1 e;
+    public static final fi1 f;
+    public static final /* synthetic */ fi1[] g;
 
     static {
-        Method method;
-        Method[] methods = Throwable.class.getMethods();
-        methods.getClass();
-        int length = methods.length;
-        int i = 0;
-        while (true) {
-            method = null;
-            if (i >= length) {
-                break;
-            }
-            Method method2 = methods[i];
-            if (yq0.a(method2.getName(), "addSuppressed")) {
-                Class<?>[] parameterTypes = method2.getParameterTypes();
-                parameterTypes.getClass();
-                if (yq0.a(parameterTypes.length == 1 ? parameterTypes[0] : null, Throwable.class)) {
-                    method = method2;
-                    break;
-                }
-            }
-            i++;
-        }
-        a = method;
-        int length2 = methods.length;
-        for (int i2 = 0; i2 < length2 && !yq0.a(methods[i2].getName(), "getSuppressed"); i2++) {
-        }
+        fi1 fi1Var = new fi1("PIECE", 0);
+        c = fi1Var;
+        fi1 fi1Var2 = new fi1("SCAN", 1);
+        d = fi1Var2;
+        fi1 fi1Var3 = new fi1("CHECK", 2);
+        e = fi1Var3;
+        fi1 fi1Var4 = new fi1("ALERT", 3);
+        f = fi1Var4;
+        fi1[] fi1VarArr = {fi1Var, fi1Var2, fi1Var3, fi1Var4};
+        g = fi1VarArr;
+        s40.qq(fi1VarArr);
+    }
+
+    public static fi1 valueOf(String str) {
+        return (fi1) Enum.valueOf(fi1.class, str);
+    }
+
+    public static fi1[] values() {
+        return (fi1[]) g.clone();
     }
 }

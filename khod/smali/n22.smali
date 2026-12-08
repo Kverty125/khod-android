@@ -1,33 +1,30 @@
-.class public final synthetic Ln22;
+.class public final Ln22;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Landroid/view/View$OnClickListener;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final synthetic c:B
+.field public final a:Z
 
-.field public final synthetic d:Lu22;
+.field public final b:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lu22;B)V
+.method public constructor <init>(IZ)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Ln22;->c:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Ln22;->d:Lu22;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-boolean p2, p0, Ln22;->a:Z
 
+    .line 5
     .line 6
+    iput p1, p0, Ln22;->b:I
+
     .line 7
     .line 8
     return-void
@@ -35,145 +32,162 @@
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 3
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
 
     .line 1
-    iget-byte p1, p0, Ln22;->c:B
+    if-eq p0, p1, :cond_1
 
     .line 2
     .line 3
-    iget-object p0, p0, Ln22;->d:Lu22;
+    instance-of v0, p1, Ln22;
 
     .line 4
     .line 5
-    packed-switch p1, :pswitch_data_0
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    check-cast p1, Ln22;
+
+    .line 8
+    .line 9
+    iget-boolean v0, p0, Ln22;->a:Z
+
+    .line 10
+    .line 11
+    iget-boolean v1, p1, Ln22;->a:Z
+
+    .line 12
+    .line 13
+    if-ne v0, v1, :cond_0
+
+    .line 14
+    .line 15
+    iget p0, p0, Ln22;->b:I
+
+    .line 16
+    .line 17
+    iget p1, p1, Ln22;->b:I
+
+    .line 18
+    .line 19
+    if-eq p0, p1, :cond_1
+
+    .line 20
+    .line 21
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 22
+    return p0
+
+    .line 23
+    :cond_1
+    const/4 p0, 0x1
+
+    .line 24
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Ln22;->a:Z
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Ljava/lang/Boolean;->hashCode(Z)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    mul-int/lit8 v0, v0, 0x1f
+
+    .line 8
+    .line 9
+    iget p0, p0, Ln22;->b:I
+
+    .line 10
+    .line 11
+    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result p0
+
+    .line 15
+    add-int/2addr p0, v0
+
+    .line 16
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "KingPressure(mateThreat="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 6
     .line 7
     .line 8
-    iget-object p1, p0, Lu22;->a:Lcom/chess/assistant/MainActivity;
+    iget-boolean v1, p0, Ln22;->a:Z
 
     .line 9
     .line 10
-    invoke-static {p1}, Lbb2;->ss(Liu0;)Lcu0;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
     .line 11
     .line 12
     .line 13
-    move-result-object p1
+    const-string v1, ", flightsTaken="
 
     .line 14
-    new-instance v0, Lee;
-
     .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 16
-    const/4 v1, 0x7
-
     .line 17
-    const/4 v2, 0x0
-
     .line 18
-    invoke-direct {v0, p0, v2, v1}, Lee;-><init>(Ljava/lang/Object;Ls10;B)V
+    iget p0, p0, Ln22;->b:I
 
     .line 19
     .line 20
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
     .line 21
-    const/4 p0, 0x3
-
     .line 22
-    invoke-static {p1, v2, v0, p0}, Lwr;->vv(Lv20;Lq20;Lvk0;I)Lyy1;
-
     .line 23
+    const-string p0, ")"
+
     .line 24
     .line 25
-    return-void
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 26
-    :pswitch_0
-    new-instance p1, Landroid/content/Intent;
-
     .line 27
     .line 28
-    const-string v0, "android.settings.APP_NOTIFICATION_SETTINGS"
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 29
     .line 30
-    invoke-direct {p1, v0}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
-
     .line 31
+    move-result-object p0
+
     .line 32
-    .line 33
-    iget-object p0, p0, Lu22;->a:Lcom/chess/assistant/MainActivity;
-
-    .line 34
-    .line 35
-    invoke-virtual {p0}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
-
-    .line 36
-    .line 37
-    .line 38
-    move-result-object v0
-
-    .line 39
-    const-string v1, "android.provider.extra.APP_PACKAGE"
-
-    .line 40
-    .line 41
-    invoke-virtual {p1, v1, v0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
-
-    .line 42
-    .line 43
-    .line 44
-    move-result-object p1
-
-    .line 45
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 46
-    .line 47
-    .line 48
-    :try_start_0
-    invoke-virtual {p0, p1}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 49
-    .line 50
-    .line 51
-    :catchall_0
-    return-void
-
-    .line 52
-    :pswitch_1
-    const/4 p1, 0x0
-
-    .line 53
-    invoke-virtual {p0, p1}, Lu22;->ii(Z)V
-
-    .line 54
-    .line 55
-    .line 56
-    return-void
-
-    .line 57
-    :pswitch_2
-    iget-object p0, p0, Lu22;->b:Luo0;
-
-    .line 58
-    .line 59
-    invoke-virtual {p0}, Luo0;->a()Ljava/lang/Object;
-
-    .line 60
-    .line 61
-    .line 62
-    return-void
-
-    .line 63
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    return-object p0
 .end method

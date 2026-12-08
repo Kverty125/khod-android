@@ -1,17 +1,10 @@
 package defpackage;
 
-import android.app.Notification;
-import android.app.Person;
-import android.os.Parcelable;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class b91 {
-    public static Parcelable a(Person person) {
-        return person;
-    }
-
-    public static Notification.MessagingStyle.Message b(CharSequence charSequence, long j, Person person) {
-        return new Notification.MessagingStyle.Message(charSequence, j, person);
+public final class b91 extends j91 {
+    @Override // defpackage.j91
+    public final String e() {
+        return "androidx.core.app.NotificationCompat$DecoratedCustomViewStyle";
     }
 }

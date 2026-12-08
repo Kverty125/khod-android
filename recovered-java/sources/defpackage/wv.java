@@ -1,24 +1,18 @@
 package defpackage;
 
-import java.util.ArrayList;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class wv {
-    public final ArrayList a;
-    public final ArrayList b;
-    public final ArrayList c;
-    public final ArrayList d;
-    public final ArrayList e;
-    public final ArrayList f;
+    public final String a;
+    public final boolean b;
+    public final int c;
+    public final boolean d;
 
-    public wv(ArrayList arrayList, ArrayList arrayList2, ArrayList arrayList3, ArrayList arrayList4, ArrayList arrayList5, ArrayList arrayList6) {
-        this.a = arrayList;
-        this.b = arrayList2;
-        this.c = arrayList3;
-        this.d = arrayList4;
-        this.e = arrayList5;
-        this.f = arrayList6;
+    public wv(String str, boolean z, int i, boolean z2) {
+        this.a = str;
+        this.b = z;
+        this.c = i;
+        this.d = z2;
     }
 
     public final boolean equals(Object obj) {
@@ -29,14 +23,14 @@ public final class wv {
             return false;
         }
         wv wvVar = (wv) obj;
-        return this.a.equals(wvVar.a) && this.b.equals(wvVar.b) && this.c.equals(wvVar.c) && this.d.equals(wvVar.d) && this.e.equals(wvVar.e) && this.f.equals(wvVar.f);
+        return this.a.equals(wvVar.a) && this.b == wvVar.b && this.c == wvVar.c && this.d == wvVar.d;
     }
 
     public final int hashCode() {
-        return this.f.hashCode() + uj0.jj(this.e, uj0.jj(this.d, uj0.jj(this.c, uj0.jj(this.b, this.a.hashCode() * 31, 31), 31), 31), 31);
+        return Boolean.hashCode(this.d) + vj0.d(this.c, ty1.e(this.a.hashCode() * 31, 31, this.b), 31);
     }
 
     public final String toString() {
-        return "Pawns(isolated=" + this.a + ", doubled=" + this.b + ", passed=" + this.c + ", backward=" + this.d + ", levers=" + this.e + ", tension=" + this.f + ")";
+        return "Outpost(square=" + this.a + ", supported=" + this.b + ", rank=" + this.c + ", central=" + this.d + ")";
     }
 }

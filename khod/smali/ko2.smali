@@ -1,97 +1,291 @@
 .class public final Lko2;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Lyk2;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Ljava/util/ListIterator;
 
 
 # instance fields
-.field public final c:Llp2;
+.field public final d:I
 
-.field public final d:Ljp2;
+.field public e:I
+
+.field public final f:Lno2;
 
 
 # direct methods
-.method public constructor <init>(Llp2;Ljp2;)V
-    .locals 0
+.method public constructor <init>(Lno2;I)V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {p1}, Ljava/util/AbstractCollection;->size()I
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lko2;->c:Llp2;
+    move-result v0
 
     .line 5
+    const/4 v1, 0x2
+
     .line 6
-    iput-object p2, p0, Lko2;->d:Ljp2;
+    invoke-direct {p0, v1}, Lyk2;-><init>(B)V
 
     .line 7
     .line 8
+    .line 9
+    invoke-static {p2, v0}, Lyr;->h0(II)V
+
+    .line 10
+    .line 11
+    .line 12
+    iput v0, p0, Lko2;->d:I
+
+    .line 13
+    .line 14
+    iput p2, p0, Lko2;->e:I
+
+    .line 15
+    .line 16
+    iput-object p1, p0, Lko2;->f:Lno2;
+
+    .line 17
+    .line 18
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 3
+.method public final a(I)Ljava/lang/Object;
+    .locals 0
 
     .line 1
-    iget-object v0, p0, Lko2;->c:Llp2;
+    iget-object p0, p0, Lko2;->f:Lno2;
 
     .line 2
     .line 3
-    iget-object v0, v0, Lto2;->c:Ljava/lang/Object;
+    invoke-interface {p0, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     .line 4
     .line 5
-    if-ne v0, p0, :cond_0
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
+.end method
+
+.method public final add(Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    throw p0
+.end method
+
+.method public final hasNext()Z
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lko2;->e:I
+
+    .line 2
+    .line 3
+    iget p0, p0, Lko2;->d:I
+
+    .line 4
+    .line 5
+    if-ge v0, p0, :cond_0
 
     .line 6
     .line 7
-    iget-object v0, p0, Lko2;->d:Ljp2;
+    const/4 p0, 0x1
+
+    .line 8
+    return p0
+
+    .line 9
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 10
+    return p0
+.end method
+
+.method public final hasPrevious()Z
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lko2;->e:I
+
+    .line 2
+    .line 3
+    if-lez p0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 p0, 0x1
+
+    .line 6
+    return p0
+
+    .line 7
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 8
+    return p0
+.end method
+
+.method public final next()Ljava/lang/Object;
+    .locals 2
+
+    .line 1
+    invoke-virtual {p0}, Lko2;->hasNext()Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    iget v0, p0, Lko2;->e:I
 
     .line 8
     .line 9
-    iget-object v1, p0, Lko2;->c:Llp2;
+    add-int/lit8 v1, v0, 0x1
 
     .line 10
     .line 11
-    invoke-static {v0}, Llp2;->h(Ljp2;)Ljava/lang/Object;
+    iput v1, p0, Lko2;->e:I
 
     .line 12
     .line 13
+    invoke-virtual {p0, v0}, Lko2;->a(I)Ljava/lang/Object;
+
     .line 14
-    move-result-object v0
-
     .line 15
-    sget-object v2, Lto2;->ii:Lyq0;
-
     .line 16
+    move-result-object p0
+
     .line 17
-    invoke-virtual {v2, v1, p0, v0}, Lyq0;->g0(Lto2;Ljava/lang/Object;Ljava/lang/Object;)Z
+    return-object p0
 
     .line 18
+    :cond_0
+    invoke-static {}, Ln40;->kk()V
+
     .line 19
     .line 20
-    move-result v0
-
     .line 21
-    if-eqz v0, :cond_0
+    const/4 p0, 0x0
 
     .line 22
-    .line 23
-    iget-object p0, p0, Lko2;->c:Llp2;
+    return-object p0
+.end method
 
-    .line 24
-    .line 25
-    invoke-static {p0}, Llp2;->jj(Llp2;)V
+.method public final nextIndex()I
+    .locals 0
 
-    .line 26
-    .line 27
-    .line 28
+    .line 1
+    iget p0, p0, Lko2;->e:I
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public final previous()Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lko2;->hasPrevious()Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    iget v0, p0, Lko2;->e:I
+
+    .line 8
+    .line 9
+    add-int/lit8 v0, v0, -0x1
+
+    .line 10
+    .line 11
+    iput v0, p0, Lko2;->e:I
+
+    .line 12
+    .line 13
+    invoke-virtual {p0, v0}, Lko2;->a(I)Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p0
+
+    .line 17
+    return-object p0
+
+    .line 18
     :cond_0
-    return-void
+    invoke-static {}, Ln40;->kk()V
+
+    .line 19
+    .line 20
+    .line 21
+    const/4 p0, 0x0
+
+    .line 22
+    return-object p0
+.end method
+
+.method public final previousIndex()I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lko2;->e:I
+
+    .line 2
+    .line 3
+    add-int/lit8 p0, p0, -0x1
+
+    .line 4
+    .line 5
+    return p0
+.end method
+
+.method public final set(Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    throw p0
 .end method

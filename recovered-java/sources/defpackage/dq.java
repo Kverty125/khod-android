@@ -1,65 +1,46 @@
 package defpackage;
 
 import com.chess.assistant.CaptureService;
-import com.chess.assistant.classroom.ClassroomActivity;
-import com.chess.assistant.engines.EngineMatchActivity;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class dq implements rk0 {
+public final /* synthetic */ class dq implements hk0 {
     public final /* synthetic */ byte c;
-    public final /* synthetic */ cq1 d;
+    public final /* synthetic */ CaptureService d;
 
-    public /* synthetic */ dq(cq1 cq1Var, byte b) {
+    public /* synthetic */ dq(CaptureService captureService, byte b) {
         this.c = b;
-        this.d = cq1Var;
+        this.d = captureService;
     }
 
-    @Override // defpackage.rk0
-    public final Object h(Object obj) {
+    @Override // defpackage.hk0
+    public final Object a() {
         byte b = this.c;
-        cq1 cq1Var = this.d;
+        CaptureService captureService = this.d;
         switch (b) {
             case 0:
-                hy1 hy1Var = (hy1) obj;
-                boolean z = CaptureService.M5;
-                hy1Var.getClass();
-                cq1Var.c = hy1Var;
-                break;
+                captureService.o5.a(false);
+                return qc2.a;
             case 1:
-                hy1 hy1Var2 = (hy1) obj;
-                boolean z2 = CaptureService.M5;
-                hy1Var2.getClass();
-                cq1Var.c = hy1Var2;
-                break;
+                captureService.u.post(new eo(captureService, (byte) 15));
+                return qc2.a;
             case 2:
-                boolean zBooleanValue = ((Boolean) obj).booleanValue();
-                int i = ClassroomActivity.d0;
-                cq1Var.c = gj.a((gj) cq1Var.c, zBooleanValue, false, false, 6);
-                break;
+                jw0 jw0Var = captureService.c;
+                if (jw0Var == null) {
+                    zq0.d2("localPipeline");
+                    throw null;
+                }
+                rf0 rf0Var = new rf0(jw0Var.c, new io(captureService, (byte) 10), new tn(captureService, (byte) 23), new zo(captureService, (byte) 3));
+                rf0Var.h = new zo(captureService, (byte) 4);
+                return rf0Var;
             case 3:
-                boolean zBooleanValue2 = ((Boolean) obj).booleanValue();
-                int i2 = ClassroomActivity.d0;
-                cq1Var.c = gj.a((gj) cq1Var.c, false, zBooleanValue2, false, 5);
-                break;
-            case 4:
-                boolean zBooleanValue3 = ((Boolean) obj).booleanValue();
-                int i3 = ClassroomActivity.d0;
-                cq1Var.c = gj.a((gj) cq1Var.c, false, false, zBooleanValue3, 3);
-                break;
-            case 5:
-                String str = (String) obj;
-                int i4 = EngineMatchActivity.f0;
-                str.getClass();
-                cq1Var.c = str;
-                break;
+                boolean z = CaptureService.M5;
+                j61 j61Var = new j61(captureService);
+                t61 t61Var = new t61(captureService);
+                return new t91(new i4(1, j61Var, j61.class, "load", "load(Ljava/lang/String;)Lcom/chess/assistant/play/GameRecord;", 0, (byte) 6), new i4(1, j61Var, j61.class, "save", "save(Lcom/chess/assistant/play/GameRecord;)V", 0, (byte) 7), new i4(1, t61Var, t61.class, "load", "load(Lcom/chess/assistant/play/GameRecord;)Lcom/chess/assistant/play/NativeReviewBook;", 0, (byte) 8), new h4(2, t61Var, t61.class, "save", "save(Lcom/chess/assistant/play/GameRecord;Lcom/chess/assistant/play/NativeReviewBook;)V", 0, (byte) 2), new io(captureService, (byte) 11), new i4(1, j61Var, j61.class, "remove", "remove(Ljava/lang/String;)V", 0, (byte) 9));
             default:
-                String str2 = (String) obj;
-                int i5 = EngineMatchActivity.f0;
-                str2.getClass();
-                cq1Var.c = str2;
-                break;
+                boolean z2 = CaptureService.M5;
+                return captureService.C0();
         }
-        return zb2.a;
     }
 }

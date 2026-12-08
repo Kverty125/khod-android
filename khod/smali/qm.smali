@@ -1,233 +1,228 @@
-.class public final Lqm;
-.super Landroid/view/View;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public abstract Lqm;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# instance fields
-.field public final synthetic c:B
-
-.field public final d:Ljava/lang/Object;
+# static fields
+.field public static final a:Lmq1;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Lrn;)V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    const/4 v0, 0x1
+    new-instance v0, Lmq1;
 
     .line 2
-    iput-byte v0, p0, Lqm;->c:B
-
     .line 3
-    .line 4
-    invoke-direct {p0, p1}, Landroid/view/View;-><init>(Landroid/content/Context;)V
+    const-string v1, "[0-9a-f]{16}\\.cbr"
 
+    .line 4
     .line 5
+    invoke-direct {v0, v1}, Lmq1;-><init>(Ljava/lang/String;)V
+
     .line 6
     .line 7
-    iput-object p2, p0, Lqm;->d:Ljava/lang/Object;
-
     .line 8
+    sput-object v0, Lqm;->a:Lmq1;
+
     .line 9
-    return-void
-.end method
-
-.method public constructor <init>(Lp5;Landroid/content/Context;)V
-    .locals 1
-
-    const/4 v0, 0x0
-
-    iput-byte v0, p0, Lqm;->c:B
-
-    iput-object p1, p0, Lqm;->d:Ljava/lang/Object;
-
     .line 10
-    invoke-direct {p0, p2}, Landroid/view/View;-><init>(Landroid/content/Context;)V
-
     return-void
 .end method
 
-
-# virtual methods
-.method public final onTouchEvent(Landroid/view/MotionEvent;)Z
-    .locals 4
+.method public static a([I[I)D
+    .locals 5
 
     .line 1
-    iget-byte v0, p0, Lqm;->c:B
-
-    .line 2
-    .line 3
-    iget-object v1, p0, Lqm;->d:Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    const/4 v2, 0x1
-
-    .line 6
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 2
+    .line 3
+    .line 4
+    array-length v0, p0
+
+    .line 5
+    const/4 v1, 0x6
+
+    .line 6
+    if-lt v0, v1, :cond_1
+
     .line 7
     .line 8
+    array-length v0, p1
+
     .line 9
-    packed-switch v0, :pswitch_data_0
+    if-lt v0, v1, :cond_1
 
     .line 10
     .line 11
+    const/4 v0, 0x0
+
     .line 12
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getAction()I
+    move v2, v0
 
     .line 13
+    :goto_0
+    if-ge v0, v1, :cond_0
+
     .line 14
     .line 15
-    move-result v0
+    aget v3, p0, v0
 
     .line 16
-    if-nez v0, :cond_0
-
     .line 17
-    .line 18
-    const/high16 v0, 0x3f000000    # 0.5f
+    aget v4, p1, v0
 
+    .line 18
     .line 19
+    sub-int/2addr v3, v4
+
     .line 20
-    invoke-virtual {p0, v0}, Landroid/view/View;->setAlpha(F)V
+    invoke-static {v3}, Ljava/lang/Math;->abs(I)I
 
     .line 21
     .line 22
     .line 23
-    :cond_0
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getAction()I
+    move-result v3
 
     .line 24
+    add-int/2addr v2, v3
+
     .line 25
+    add-int/lit8 v0, v0, 0x1
+
     .line 26
-    move-result v0
+    .line 27
+    goto :goto_0
+
+    .line 28
+    :cond_0
+    int-to-double p0, v2
+
+    .line 29
+    const-wide/high16 v0, 0x4018000000000000L    # 6.0
+
+    .line 30
+    .line 31
+    div-double/2addr p0, v0
+
+    .line 32
+    return-wide p0
+
+    .line 33
+    :cond_1
+    const-wide p0, 0x7fefffffffffffffL    # Double.MAX_VALUE
+
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    return-wide p0
+.end method
+
+.method public static b(Ljava/lang/String;Ljava/util/List;)Ljava/util/List;
+    .locals 3
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 5
+    .line 6
+    .line 7
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 8
+    .line 9
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-interface {p1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object p1
+
+    .line 16
+    :cond_0
+    :goto_0
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 17
+    .line 18
+    .line 19
+    move-result v1
+
+    .line 20
+    if-eqz v1, :cond_1
+
+    .line 21
+    .line 22
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object v1
+
+    .line 26
+    move-object v2, v1
 
     .line 27
-    if-eq v0, v2, :cond_1
+    check-cast v2, Ljava/lang/String;
 
     .line 28
     .line 29
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getAction()I
+    invoke-static {v2, p0}, Lzq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 30
     .line 31
     .line 32
-    move-result v0
+    move-result v2
 
     .line 33
-    const/4 v3, 0x3
+    if-nez v2, :cond_0
 
     .line 34
-    if-ne v0, v3, :cond_2
-
     .line 35
-    .line 36
-    :cond_1
-    const/high16 v0, 0x3f800000    # 1.0f
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
+    .line 36
     .line 37
     .line 38
-    invoke-virtual {p0, v0}, Landroid/view/View;->setAlpha(F)V
+    goto :goto_0
 
     .line 39
+    :cond_1
+    invoke-static {v0, p0}, Luy;->s(Ljava/util/Collection;Ljava/lang/Object;)Ljava/util/ArrayList;
+
     .line 40
     .line 41
-    :cond_2
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getAction()I
-
     .line 42
-    .line 43
-    .line 44
-    move-result p0
+    move-result-object p0
 
+    .line 43
+    const/16 p1, 0x40
+
+    .line 44
     .line 45
-    if-ne p0, v2, :cond_3
+    invoke-static {p1, p0}, Luy;->F(ILjava/util/List;)Ljava/util/List;
 
     .line 46
     .line 47
-    check-cast v1, Lrn;
-
     .line 48
+    move-result-object p0
+
     .line 49
-    invoke-virtual {v1}, Lrn;->a()Ljava/lang/Object;
-
-    .line 50
-    .line 51
-    .line 52
-    :cond_3
-    return v2
-
-    .line 53
-    :pswitch_0
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getActionMasked()I
-
-    .line 54
-    .line 55
-    .line 56
-    move-result p0
-
-    .line 57
-    if-nez p0, :cond_4
-
-    .line 58
-    .line 59
-    check-cast v1, Lp5;
-
-    .line 60
-    .line 61
-    iget-object p0, v1, Lp5;->d:Ljava/lang/Object;
-
-    .line 62
-    .line 63
-    check-cast p0, Ljk;
-
-    .line 64
-    .line 65
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getRawX()F
-
-    .line 66
-    .line 67
-    .line 68
-    move-result v0
-
-    .line 69
-    invoke-static {v0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    .line 70
-    .line 71
-    .line 72
-    move-result-object v0
-
-    .line 73
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getRawY()F
-
-    .line 74
-    .line 75
-    .line 76
-    move-result p1
-
-    .line 77
-    invoke-static {p1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    .line 78
-    .line 79
-    .line 80
-    move-result-object p1
-
-    .line 81
-    invoke-virtual {p0, v0, p1}, Ljk;->g(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 82
-    .line 83
-    .line 84
-    :cond_4
-    return v2
-
-    .line 85
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-object p0
 .end method

@@ -6,23 +6,23 @@ import androidx.work.Worker;
 import androidx.work.WorkerParameters;
 import androidx.work.impl.WorkDatabase;
 import androidx.work.impl.WorkDatabase_Impl;
-import defpackage.a42;
-import defpackage.c10;
-import defpackage.js1;
-import defpackage.lh2;
-import defpackage.n60;
-import defpackage.o40;
-import defpackage.oh2;
-import defpackage.r40;
-import defpackage.sv0;
-import defpackage.uh2;
-import defpackage.vh2;
-import defpackage.xh2;
-import defpackage.xq0;
-import defpackage.xx0;
+import defpackage.by0;
+import defpackage.d10;
+import defpackage.fi2;
+import defpackage.ii2;
+import defpackage.o60;
+import defpackage.oi2;
+import defpackage.p40;
+import defpackage.pi2;
+import defpackage.ps1;
+import defpackage.q42;
+import defpackage.ri2;
+import defpackage.s40;
+import defpackage.vv0;
+import defpackage.yq0;
 import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class DiagnosticsWorker extends Worker {
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
@@ -33,73 +33,73 @@ public final class DiagnosticsWorker extends Worker {
     }
 
     @Override // androidx.work.Worker
-    public final sv0 f() throws Throwable {
-        js1 js1Var;
-        a42 a42Var;
-        oh2 oh2Var;
-        xh2 xh2Var;
-        lh2 lh2VarA = lh2.a(this.c);
-        WorkDatabase workDatabase = lh2VarA.c;
+    public final vv0 f() throws Throwable {
+        ps1 ps1Var;
+        q42 q42Var;
+        ii2 ii2Var;
+        ri2 ri2Var;
+        fi2 fi2VarA = fi2.a(this.c);
+        WorkDatabase workDatabase = fi2VarA.c;
         workDatabase.getClass();
-        vh2 vh2VarTt = workDatabase.tt();
-        oh2 oh2VarRr = workDatabase.rr();
-        xh2 xh2VarUu = workDatabase.uu();
-        a42 a42VarPp = workDatabase.pp();
-        Object obj = lh2VarA.b.e;
+        pi2 pi2VarTt = workDatabase.tt();
+        ii2 ii2VarRr = workDatabase.rr();
+        ri2 ri2VarUu = workDatabase.uu();
+        q42 q42VarPp = workDatabase.pp();
+        Object obj = fi2VarA.b.e;
         long jCurrentTimeMillis = System.currentTimeMillis() - 86400000;
-        vh2VarTt.getClass();
-        js1 js1VarF = js1.f("SELECT * FROM workspec WHERE last_enqueue_time >= ? AND state IN (2, 3, 5) ORDER BY last_enqueue_time DESC", 1);
-        js1VarF.d(jCurrentTimeMillis, 1);
-        WorkDatabase_Impl workDatabase_Impl = vh2VarTt.a;
+        pi2VarTt.getClass();
+        ps1 ps1VarF = ps1.f("SELECT * FROM workspec WHERE last_enqueue_time >= ? AND state IN (2, 3, 5) ORDER BY last_enqueue_time DESC", 1);
+        ps1VarF.d(jCurrentTimeMillis, 1);
+        WorkDatabase_Impl workDatabase_Impl = pi2VarTt.a;
         workDatabase_Impl.b();
-        Cursor cursorMm = workDatabase_Impl.mm(js1VarF);
+        Cursor cursorMm = workDatabase_Impl.mm(ps1VarF);
         try {
-            int iVv = r40.vv(cursorMm, "id");
-            int iVv2 = r40.vv(cursorMm, "state");
-            int iVv3 = r40.vv(cursorMm, "worker_class_name");
-            int iVv4 = r40.vv(cursorMm, "input_merger_class_name");
-            int iVv5 = r40.vv(cursorMm, "input");
-            int iVv6 = r40.vv(cursorMm, "output");
-            int iVv7 = r40.vv(cursorMm, "initial_delay");
-            int iVv8 = r40.vv(cursorMm, "interval_duration");
-            int iVv9 = r40.vv(cursorMm, "flex_duration");
-            int iVv10 = r40.vv(cursorMm, "run_attempt_count");
-            int iVv11 = r40.vv(cursorMm, "backoff_policy");
-            js1Var = js1VarF;
+            int iVv = s40.vv(cursorMm, "id");
+            int iVv2 = s40.vv(cursorMm, "state");
+            int iVv3 = s40.vv(cursorMm, "worker_class_name");
+            int iVv4 = s40.vv(cursorMm, "input_merger_class_name");
+            int iVv5 = s40.vv(cursorMm, "input");
+            int iVv6 = s40.vv(cursorMm, "output");
+            int iVv7 = s40.vv(cursorMm, "initial_delay");
+            int iVv8 = s40.vv(cursorMm, "interval_duration");
+            int iVv9 = s40.vv(cursorMm, "flex_duration");
+            int iVv10 = s40.vv(cursorMm, "run_attempt_count");
+            int iVv11 = s40.vv(cursorMm, "backoff_policy");
+            ps1Var = ps1VarF;
             try {
-                int iVv12 = r40.vv(cursorMm, "backoff_delay_duration");
-                int iVv13 = r40.vv(cursorMm, "last_enqueue_time");
-                int iVv14 = r40.vv(cursorMm, "minimum_retention_duration");
-                int iVv15 = r40.vv(cursorMm, "schedule_requested_at");
-                int iVv16 = r40.vv(cursorMm, "run_in_foreground");
-                int iVv17 = r40.vv(cursorMm, "out_of_quota_policy");
-                int iVv18 = r40.vv(cursorMm, "period_count");
-                int iVv19 = r40.vv(cursorMm, "generation");
-                int iVv20 = r40.vv(cursorMm, "next_schedule_time_override");
-                int iVv21 = r40.vv(cursorMm, "next_schedule_time_override_generation");
-                int iVv22 = r40.vv(cursorMm, "stop_reason");
-                int iVv23 = r40.vv(cursorMm, "required_network_type");
-                int iVv24 = r40.vv(cursorMm, "requires_charging");
-                int iVv25 = r40.vv(cursorMm, "requires_device_idle");
-                int iVv26 = r40.vv(cursorMm, "requires_battery_not_low");
-                int iVv27 = r40.vv(cursorMm, "requires_storage_not_low");
-                int iVv28 = r40.vv(cursorMm, "trigger_content_update_delay");
-                int iVv29 = r40.vv(cursorMm, "trigger_max_content_delay");
-                int iVv30 = r40.vv(cursorMm, "content_uri_triggers");
+                int iVv12 = s40.vv(cursorMm, "backoff_delay_duration");
+                int iVv13 = s40.vv(cursorMm, "last_enqueue_time");
+                int iVv14 = s40.vv(cursorMm, "minimum_retention_duration");
+                int iVv15 = s40.vv(cursorMm, "schedule_requested_at");
+                int iVv16 = s40.vv(cursorMm, "run_in_foreground");
+                int iVv17 = s40.vv(cursorMm, "out_of_quota_policy");
+                int iVv18 = s40.vv(cursorMm, "period_count");
+                int iVv19 = s40.vv(cursorMm, "generation");
+                int iVv20 = s40.vv(cursorMm, "next_schedule_time_override");
+                int iVv21 = s40.vv(cursorMm, "next_schedule_time_override_generation");
+                int iVv22 = s40.vv(cursorMm, "stop_reason");
+                int iVv23 = s40.vv(cursorMm, "required_network_type");
+                int iVv24 = s40.vv(cursorMm, "requires_charging");
+                int iVv25 = s40.vv(cursorMm, "requires_device_idle");
+                int iVv26 = s40.vv(cursorMm, "requires_battery_not_low");
+                int iVv27 = s40.vv(cursorMm, "requires_storage_not_low");
+                int iVv28 = s40.vv(cursorMm, "trigger_content_update_delay");
+                int iVv29 = s40.vv(cursorMm, "trigger_max_content_delay");
+                int iVv30 = s40.vv(cursorMm, "content_uri_triggers");
                 int i = iVv14;
                 ArrayList arrayList = new ArrayList(cursorMm.getCount());
                 while (cursorMm.moveToNext()) {
                     String string = cursorMm.isNull(iVv) ? null : cursorMm.getString(iVv);
-                    int iSs = xq0.ss(cursorMm.getInt(iVv2));
+                    int iSs = yq0.ss(cursorMm.getInt(iVv2));
                     String string2 = cursorMm.isNull(iVv3) ? null : cursorMm.getString(iVv3);
                     String string3 = cursorMm.isNull(iVv4) ? null : cursorMm.getString(iVv4);
-                    o40 o40VarA = o40.a(cursorMm.isNull(iVv5) ? null : cursorMm.getBlob(iVv5));
-                    o40 o40VarA2 = o40.a(cursorMm.isNull(iVv6) ? null : cursorMm.getBlob(iVv6));
+                    p40 p40VarA = p40.a(cursorMm.isNull(iVv5) ? null : cursorMm.getBlob(iVv5));
+                    p40 p40VarA2 = p40.a(cursorMm.isNull(iVv6) ? null : cursorMm.getBlob(iVv6));
                     long j = cursorMm.getLong(iVv7);
                     long j2 = cursorMm.getLong(iVv8);
                     long j3 = cursorMm.getLong(iVv9);
                     int i2 = cursorMm.getInt(iVv10);
-                    int iPp = xq0.pp(cursorMm.getInt(iVv11));
+                    int iPp = yq0.pp(cursorMm.getInt(iVv11));
                     long j4 = cursorMm.getLong(iVv12);
                     long j5 = cursorMm.getLong(iVv13);
                     int i3 = i;
@@ -112,7 +112,7 @@ public final class DiagnosticsWorker extends Worker {
                     boolean z = cursorMm.getInt(i6) != 0;
                     iVv16 = i6;
                     int i7 = iVv17;
-                    int iRr = xq0.rr(cursorMm.getInt(i7));
+                    int iRr = yq0.rr(cursorMm.getInt(i7));
                     iVv17 = i7;
                     int i8 = iVv18;
                     int i9 = cursorMm.getInt(i8);
@@ -130,7 +130,7 @@ public final class DiagnosticsWorker extends Worker {
                     int i16 = cursorMm.getInt(i15);
                     iVv22 = i15;
                     int i17 = iVv23;
-                    int iQq = xq0.qq(cursorMm.getInt(i17));
+                    int iQq = yq0.qq(cursorMm.getInt(i17));
                     iVv23 = i17;
                     int i18 = iVv24;
                     boolean z2 = cursorMm.getInt(i18) != 0;
@@ -152,55 +152,55 @@ public final class DiagnosticsWorker extends Worker {
                     iVv29 = i23;
                     int i24 = iVv30;
                     iVv30 = i24;
-                    arrayList.add(new uh2(string, iSs, string2, string3, o40VarA, o40VarA2, j, j2, j3, new c10(iQq, z2, z3, z4, z5, j9, j10, xq0.f(cursorMm.isNull(i24) ? null : cursorMm.getBlob(i24))), i2, iPp, j4, j5, j6, j7, z, iRr, i9, i11, j8, i14, i16));
+                    arrayList.add(new oi2(string, iSs, string2, string3, p40VarA, p40VarA2, j, j2, j3, new d10(iQq, z2, z3, z4, z5, j9, j10, yq0.f(cursorMm.isNull(i24) ? null : cursorMm.getBlob(i24))), i2, iPp, j4, j5, j6, j7, z, iRr, i9, i11, j8, i14, i16));
                     iVv = i4;
                     i = i3;
                 }
                 cursorMm.close();
-                js1Var.g();
-                ArrayList arrayListE = vh2VarTt.e();
-                ArrayList arrayListB = vh2VarTt.b();
+                ps1Var.g();
+                ArrayList arrayListE = pi2VarTt.e();
+                ArrayList arrayListB = pi2VarTt.b();
                 if (arrayList.isEmpty()) {
-                    a42Var = a42VarPp;
-                    oh2Var = oh2VarRr;
-                    xh2Var = xh2VarUu;
+                    q42Var = q42VarPp;
+                    ii2Var = ii2VarRr;
+                    ri2Var = ri2VarUu;
                 } else {
-                    xx0 xx0VarC = xx0.c();
-                    int i25 = n60.a;
-                    xx0VarC.getClass();
-                    xx0 xx0VarC2 = xx0.c();
-                    a42Var = a42VarPp;
-                    oh2Var = oh2VarRr;
-                    xh2Var = xh2VarUu;
-                    n60.a(oh2Var, xh2Var, a42Var, arrayList);
-                    xx0VarC2.getClass();
+                    by0 by0VarC = by0.c();
+                    int i25 = o60.a;
+                    by0VarC.getClass();
+                    by0 by0VarC2 = by0.c();
+                    q42Var = q42VarPp;
+                    ii2Var = ii2VarRr;
+                    ri2Var = ri2VarUu;
+                    o60.a(ii2Var, ri2Var, q42Var, arrayList);
+                    by0VarC2.getClass();
                 }
                 if (!arrayListE.isEmpty()) {
-                    xx0 xx0VarC3 = xx0.c();
-                    int i26 = n60.a;
-                    xx0VarC3.getClass();
-                    xx0 xx0VarC4 = xx0.c();
-                    n60.a(oh2Var, xh2Var, a42Var, arrayListE);
-                    xx0VarC4.getClass();
+                    by0 by0VarC3 = by0.c();
+                    int i26 = o60.a;
+                    by0VarC3.getClass();
+                    by0 by0VarC4 = by0.c();
+                    o60.a(ii2Var, ri2Var, q42Var, arrayListE);
+                    by0VarC4.getClass();
                 }
                 if (!arrayListB.isEmpty()) {
-                    xx0 xx0VarC5 = xx0.c();
-                    int i27 = n60.a;
-                    xx0VarC5.getClass();
-                    xx0 xx0VarC6 = xx0.c();
-                    n60.a(oh2Var, xh2Var, a42Var, arrayListB);
-                    xx0VarC6.getClass();
+                    by0 by0VarC5 = by0.c();
+                    int i27 = o60.a;
+                    by0VarC5.getClass();
+                    by0 by0VarC6 = by0.c();
+                    o60.a(ii2Var, ri2Var, q42Var, arrayListB);
+                    by0VarC6.getClass();
                 }
-                return new sv0(o40.c);
+                return new vv0(p40.c);
             } catch (Throwable th) {
                 th = th;
                 cursorMm.close();
-                js1Var.g();
+                ps1Var.g();
                 throw th;
             }
         } catch (Throwable th2) {
             th = th2;
-            js1Var = js1VarF;
+            ps1Var = ps1VarF;
         }
     }
 }

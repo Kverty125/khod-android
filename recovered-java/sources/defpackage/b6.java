@@ -1,53 +1,31 @@
 package defpackage;
 
-import android.app.Activity;
-import android.content.ClipData;
-import android.os.Build;
-import android.text.Selection;
-import android.text.Spannable;
-import android.view.DragEvent;
+import android.content.Context;
+import android.graphics.Bitmap;
+import android.util.AttributeSet;
 import android.view.View;
-import android.widget.TextView;
+import android.widget.RatingBar;
+import com.aero.khod.R;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class b6 {
-    public static boolean a(DragEvent dragEvent, TextView textView, Activity activity) {
-        k10 j10Var;
-        activity.requestDragAndDropPermissions(dragEvent);
-        int offsetForPosition = textView.getOffsetForPosition(dragEvent.getX(), dragEvent.getY());
-        textView.beginBatchEdit();
-        try {
-            Selection.setSelection((Spannable) textView.getText(), offsetForPosition);
-            ClipData clipData = dragEvent.getClipData();
-            if (Build.VERSION.SDK_INT >= 31) {
-                j10Var = new j10(clipData, 3);
-            } else {
-                l10 l10Var = new l10();
-                l10Var.b = clipData;
-                l10Var.c = (byte) 3;
-                j10Var = l10Var;
-            }
-            le2.kk(textView, j10Var.build());
-            return true;
-        } finally {
-            textView.endBatchEdit();
-        }
+public final class b6 extends RatingBar {
+    public final d60 c;
+
+    public b6(Context context, AttributeSet attributeSet) {
+        super(context, attributeSet, R.attr.ratingBarStyle);
+        n82.a(this, getContext());
+        d60 d60Var = new d60(this);
+        this.c = d60Var;
+        d60Var.jj(attributeSet, R.attr.ratingBarStyle);
     }
 
-    public static boolean b(DragEvent dragEvent, View view, Activity activity) {
-        k10 j10Var;
-        activity.requestDragAndDropPermissions(dragEvent);
-        ClipData clipData = dragEvent.getClipData();
-        if (Build.VERSION.SDK_INT >= 31) {
-            j10Var = new j10(clipData, 3);
-        } else {
-            l10 l10Var = new l10();
-            l10Var.b = clipData;
-            l10Var.c = (byte) 3;
-            j10Var = l10Var;
+    @Override // android.widget.RatingBar, android.widget.AbsSeekBar, android.widget.ProgressBar, android.view.View
+    public final synchronized void onMeasure(int i, int i2) {
+        super.onMeasure(i, i2);
+        Bitmap bitmap = (Bitmap) this.c.d;
+        if (bitmap != null) {
+            setMeasuredDimension(View.resolveSizeAndState(bitmap.getWidth() * getNumStars(), i, 0), getMeasuredHeight());
         }
-        le2.kk(view, j10Var.build());
-        return true;
     }
 }

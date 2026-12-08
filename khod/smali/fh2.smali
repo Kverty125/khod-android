@@ -1,49 +1,60 @@
-.class public abstract Lfh2;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-
-# static fields
-.field public static final a:[Ljava/lang/String;
+.class public final Lfh2;
+.super Leh2;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public constructor <init>()V
+    .locals 0
 
     .line 1
-    const-string v0, "WrkDbPathHelper"
+    invoke-direct {p0}, Leh2;-><init>()V
 
     .line 2
     .line 3
-    invoke-static {v0}, Lxx0;->d(Ljava/lang/String;)Ljava/lang/String;
+    .line 4
+    return-void
+.end method
+
+.method public constructor <init>(Lrh2;)V
+    .locals 0
+
+    .line 5
+    invoke-direct {p0, p1}, Leh2;-><init>(Lrh2;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public c(ILmq0;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Ldh2;->c:Landroid/view/WindowInsets$Builder;
+
+    .line 2
+    .line 3
+    invoke-static {p1}, Lqh2;->a(I)I
 
     .line 4
     .line 5
     .line 6
-    const-string v0, "-shm"
+    move-result p1
 
     .line 7
-    .line 8
-    const-string v1, "-wal"
+    invoke-virtual {p2}, Lmq0;->e()Landroid/graphics/Insets;
 
+    .line 8
     .line 9
     .line 10
-    const-string v2, "-journal"
+    move-result-object p2
 
     .line 11
-    .line 12
-    filled-new-array {v2, v0, v1}, [Ljava/lang/String;
+    invoke-static {p0, p1, p2}, Luv1;->oo(Landroid/view/WindowInsets$Builder;ILandroid/graphics/Insets;)V
 
+    .line 12
     .line 13
     .line 14
-    .line 15
-    move-result-object v0
-
-    .line 16
-    sput-object v0, Lfh2;->a:[Ljava/lang/String;
-
-    .line 17
-    .line 18
     return-void
 .end method

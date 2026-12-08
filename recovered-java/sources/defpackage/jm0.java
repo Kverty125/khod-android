@@ -1,16 +1,14 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class jm0 {
-    public final vl0 a;
+    public final int a;
     public final String b;
-    public final int c;
 
-    public jm0(vl0 vl0Var, String str, int i) {
-        this.a = vl0Var;
+    public jm0(String str, int i) {
+        this.a = i;
         this.b = str;
-        this.c = i;
     }
 
     public final boolean equals(Object obj) {
@@ -21,21 +19,14 @@ public final class jm0 {
             return false;
         }
         jm0 jm0Var = (jm0) obj;
-        return this.a.equals(jm0Var.a) && yq0.a(this.b, jm0Var.b) && this.c == jm0Var.c;
+        return this.a == jm0Var.a && this.b.equals(jm0Var.b);
     }
 
     public final int hashCode() {
-        int iHashCode = this.a.hashCode() * 31;
-        String str = this.b;
-        return Integer.hashCode(this.c) + ((iHashCode + (str == null ? 0 : str.hashCode())) * 31);
+        return this.b.hashCode() + (Integer.hashCode(this.a) * 31);
     }
 
     public final String toString() {
-        StringBuilder sb = new StringBuilder("Parsed(record=");
-        sb.append(this.a);
-        sb.append(", partial=");
-        sb.append(this.b);
-        sb.append(", dropped=");
-        return uj0.pp(sb, this.c, ")");
+        return "Failure(index=" + this.a + ", message=" + this.b + ")";
     }
 }

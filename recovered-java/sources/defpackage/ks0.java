@@ -1,19 +1,33 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ks0 {
-    public boolean a;
-    public int b;
-    public int c;
-    public int d;
-    public int e;
-    public int f;
-    public int g;
-    public boolean h;
-    public boolean ii;
+    public final String a;
+    public final long b;
+
+    public ks0(long j, String str) {
+        str.getClass();
+        this.a = str;
+        this.b = j;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof ks0)) {
+            return false;
+        }
+        ks0 ks0Var = (ks0) obj;
+        return zq0.a(this.a, ks0Var.a) && this.b == ks0Var.b;
+    }
+
+    public final int hashCode() {
+        return Long.hashCode(this.b) + (this.a.hashCode() * 31);
+    }
 
     public final String toString() {
-        return "LayoutState{mAvailable=" + this.b + ", mCurrentPosition=" + this.c + ", mItemDirection=" + this.d + ", mLayoutDirection=" + this.e + ", mStartLine=" + this.f + ", mEndLine=" + this.g + '}';
+        return "Ticket(id=" + this.a + ", generation=" + this.b + ")";
     }
 }

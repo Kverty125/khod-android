@@ -1,23 +1,11 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public class x6 extends ag {
-    public final /* synthetic */ z6 f;
+public interface x6 {
+    void b(int i);
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public x6(z6 z6Var) {
-        super((Object) z6Var, (byte) 7);
-        this.f = z6Var;
-    }
+    void h(int i);
 
-    @Override // defpackage.ag, defpackage.w6
-    public final void b(int i) {
-        super/*android.widget.TextView*/.setLastBaselineToBottomHeight(i);
-    }
-
-    @Override // defpackage.ag, defpackage.w6
-    public final void h(int i) {
-        super/*android.widget.TextView*/.setFirstBaselineToTopHeight(i);
-    }
+    void ll(int i, float f);
 }

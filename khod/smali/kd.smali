@@ -1,74 +1,84 @@
 .class public final Lkd;
 .super Landroid/animation/AnimatorListenerAdapter;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Ltd;
+.field public final synthetic b:I
+
+.field public final synthetic c:Lvd;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ltd;B)V
+.method public synthetic constructor <init>(Lvd;IB)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lkd;->a:B
+    iput-byte p3, p0, Lkd;->a:B
 
     .line 2
     .line 3
-    iput-object p1, p0, Lkd;->b:Ltd;
+    iput-object p1, p0, Lkd;->c:Lvd;
 
     .line 4
     .line 5
-    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+    iput p2, p0, Lkd;->b:I
 
     .line 6
     .line 7
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+
     .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
 .method public final onAnimationEnd(Landroid/animation/Animator;)V
-    .locals 0
+    .locals 1
 
     .line 1
     iget-byte p1, p0, Lkd;->a:B
 
     .line 2
     .line 3
-    iget-object p0, p0, Lkd;->b:Ltd;
+    iget v0, p0, Lkd;->b:I
 
     .line 4
     .line 5
-    packed-switch p1, :pswitch_data_0
+    iget-object p0, p0, Lkd;->c:Lvd;
 
     .line 6
     .line 7
-    .line 8
-    invoke-virtual {p0}, Ltd;->e()V
+    packed-switch p1, :pswitch_data_0
 
+    .line 8
     .line 9
     .line 10
+    invoke-virtual {p0, v0}, Lvd;->d(I)V
+
     .line 11
-    return-void
-
     .line 12
-    :pswitch_0
-    invoke-virtual {p0}, Ltd;->e()V
-
     .line 13
-    .line 14
-    .line 15
     return-void
 
+    .line 14
+    :pswitch_0
+    invoke-virtual {p0, v0}, Lvd;->d(I)V
+
+    .line 15
     .line 16
+    .line 17
+    return-void
+
+    .line 18
     nop
 
-    .line 17
+    .line 19
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0
@@ -76,7 +86,7 @@
 .end method
 
 .method public final onAnimationStart(Landroid/animation/Animator;)V
-    .locals 8
+    .locals 7
 
     .line 1
     iget-byte v0, p0, Lkd;->a:B
@@ -97,180 +107,174 @@
 
     .line 10
     :pswitch_0
-    iget-object p0, p0, Lkd;->b:Ltd;
+    iget-object p0, p0, Lkd;->c:Lvd;
 
     .line 11
     .line 12
-    iget-object p1, p0, Ltd;->jj:Lcom/google/android/material/snackbar/SnackbarContentLayout;
+    iget-object p1, p0, Lvd;->jj:Lcom/google/android/material/snackbar/SnackbarContentLayout;
 
     .line 13
     .line 14
-    iget v0, p0, Ltd;->c:I
+    iget p0, p0, Lvd;->b:I
 
     .line 15
     .line 16
-    iget p0, p0, Ltd;->a:I
+    iget-object v0, p1, Lcom/google/android/material/snackbar/SnackbarContentLayout;->c:Landroid/widget/TextView;
 
     .line 17
     .line 18
-    sub-int/2addr v0, p0
+    const/high16 v1, 0x3f800000    # 1.0f
 
     .line 19
-    iget-object v1, p1, Lcom/google/android/material/snackbar/SnackbarContentLayout;->c:Landroid/widget/TextView;
-
     .line 20
+    invoke-virtual {v0, v1}, Landroid/view/View;->setAlpha(F)V
+
     .line 21
-    const/4 v2, 0x0
-
     .line 22
-    invoke-virtual {v1, v2}, Landroid/view/View;->setAlpha(F)V
-
     .line 23
+    iget-object v0, p1, Lcom/google/android/material/snackbar/SnackbarContentLayout;->c:Landroid/widget/TextView;
+
     .line 24
     .line 25
-    iget-object v1, p1, Lcom/google/android/material/snackbar/SnackbarContentLayout;->c:Landroid/widget/TextView;
+    invoke-virtual {v0}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
 
     .line 26
     .line 27
-    invoke-virtual {v1}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
-
     .line 28
+    move-result-object v0
+
     .line 29
+    const/4 v2, 0x0
+
     .line 30
-    move-result-object v1
+    invoke-virtual {v0, v2}, Landroid/view/ViewPropertyAnimator;->alpha(F)Landroid/view/ViewPropertyAnimator;
 
     .line 31
-    const/high16 v3, 0x3f800000    # 1.0f
-
     .line 32
     .line 33
-    invoke-virtual {v1, v3}, Landroid/view/ViewPropertyAnimator;->alpha(F)Landroid/view/ViewPropertyAnimator;
+    move-result-object v0
 
     .line 34
+    int-to-long v3, p0
+
     .line 35
+    invoke-virtual {v0, v3, v4}, Landroid/view/ViewPropertyAnimator;->setDuration(J)Landroid/view/ViewPropertyAnimator;
+
     .line 36
-    move-result-object v1
-
     .line 37
-    int-to-long v4, p0
-
     .line 38
-    invoke-virtual {v1, v4, v5}, Landroid/view/ViewPropertyAnimator;->setDuration(J)Landroid/view/ViewPropertyAnimator;
+    move-result-object p0
 
     .line 39
+    iget-object v0, p1, Lcom/google/android/material/snackbar/SnackbarContentLayout;->f:Landroid/animation/TimeInterpolator;
+
     .line 40
     .line 41
-    move-result-object p0
+    invoke-virtual {p0, v0}, Landroid/view/ViewPropertyAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)Landroid/view/ViewPropertyAnimator;
 
     .line 42
-    iget-object v1, p1, Lcom/google/android/material/snackbar/SnackbarContentLayout;->f:Landroid/animation/TimeInterpolator;
-
     .line 43
     .line 44
-    invoke-virtual {p0, v1}, Landroid/view/ViewPropertyAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)Landroid/view/ViewPropertyAnimator;
+    move-result-object p0
 
     .line 45
+    const-wide/16 v5, 0x0
+
     .line 46
     .line 47
-    move-result-object p0
+    invoke-virtual {p0, v5, v6}, Landroid/view/ViewPropertyAnimator;->setStartDelay(J)Landroid/view/ViewPropertyAnimator;
 
     .line 48
-    int-to-long v6, v0
-
     .line 49
-    invoke-virtual {p0, v6, v7}, Landroid/view/ViewPropertyAnimator;->setStartDelay(J)Landroid/view/ViewPropertyAnimator;
-
     .line 50
-    .line 51
-    .line 52
     move-result-object p0
 
-    .line 53
+    .line 51
     invoke-virtual {p0}, Landroid/view/ViewPropertyAnimator;->start()V
 
+    .line 52
+    .line 53
     .line 54
+    iget-object p0, p1, Lcom/google/android/material/snackbar/SnackbarContentLayout;->d:Landroid/widget/Button;
+
     .line 55
     .line 56
-    iget-object p0, p1, Lcom/google/android/material/snackbar/SnackbarContentLayout;->d:Landroid/widget/Button;
+    invoke-virtual {p0}, Landroid/view/View;->getVisibility()I
 
     .line 57
     .line 58
-    invoke-virtual {p0}, Landroid/view/View;->getVisibility()I
-
     .line 59
-    .line 60
-    .line 61
     move-result p0
 
-    .line 62
+    .line 60
     if-nez p0, :cond_0
+
+    .line 61
+    .line 62
+    iget-object p0, p1, Lcom/google/android/material/snackbar/SnackbarContentLayout;->d:Landroid/widget/Button;
 
     .line 63
     .line 64
-    iget-object p0, p1, Lcom/google/android/material/snackbar/SnackbarContentLayout;->d:Landroid/widget/Button;
+    invoke-virtual {p0, v1}, Landroid/view/View;->setAlpha(F)V
 
     .line 65
     .line 66
-    invoke-virtual {p0, v2}, Landroid/view/View;->setAlpha(F)V
-
     .line 67
+    iget-object p0, p1, Lcom/google/android/material/snackbar/SnackbarContentLayout;->d:Landroid/widget/Button;
+
     .line 68
     .line 69
-    iget-object p0, p1, Lcom/google/android/material/snackbar/SnackbarContentLayout;->d:Landroid/widget/Button;
+    invoke-virtual {p0}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
 
     .line 70
     .line 71
-    invoke-virtual {p0}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
-
     .line 72
+    move-result-object p0
+
     .line 73
+    invoke-virtual {p0, v2}, Landroid/view/ViewPropertyAnimator;->alpha(F)Landroid/view/ViewPropertyAnimator;
+
     .line 74
-    move-result-object p0
-
     .line 75
-    invoke-virtual {p0, v3}, Landroid/view/ViewPropertyAnimator;->alpha(F)Landroid/view/ViewPropertyAnimator;
-
     .line 76
+    move-result-object p0
+
     .line 77
+    invoke-virtual {p0, v3, v4}, Landroid/view/ViewPropertyAnimator;->setDuration(J)Landroid/view/ViewPropertyAnimator;
+
     .line 78
-    move-result-object p0
-
     .line 79
-    invoke-virtual {p0, v4, v5}, Landroid/view/ViewPropertyAnimator;->setDuration(J)Landroid/view/ViewPropertyAnimator;
-
     .line 80
+    move-result-object p0
+
     .line 81
+    invoke-virtual {p0, v0}, Landroid/view/ViewPropertyAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)Landroid/view/ViewPropertyAnimator;
+
     .line 82
-    move-result-object p0
-
     .line 83
-    invoke-virtual {p0, v1}, Landroid/view/ViewPropertyAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)Landroid/view/ViewPropertyAnimator;
-
     .line 84
+    move-result-object p0
+
     .line 85
+    invoke-virtual {p0, v5, v6}, Landroid/view/ViewPropertyAnimator;->setStartDelay(J)Landroid/view/ViewPropertyAnimator;
+
     .line 86
-    move-result-object p0
-
     .line 87
-    invoke-virtual {p0, v6, v7}, Landroid/view/ViewPropertyAnimator;->setStartDelay(J)Landroid/view/ViewPropertyAnimator;
-
     .line 88
-    .line 89
-    .line 90
     move-result-object p0
 
-    .line 91
+    .line 89
     invoke-virtual {p0}, Landroid/view/ViewPropertyAnimator;->start()V
 
+    .line 90
+    .line 91
     .line 92
-    .line 93
-    .line 94
     :cond_0
     return-void
 
-    .line 95
+    .line 93
     :pswitch_data_0
-    .packed-switch 0x0
+    .packed-switch 0x1
         :pswitch_0
     .end packed-switch
 .end method

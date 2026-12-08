@@ -1,34 +1,39 @@
 package defpackage;
 
-import java.util.ArrayList;
+import android.app.Notification;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class mi0 {
     public final int a;
-    public final ArrayList b;
+    public final int b;
+    public final Notification c;
 
-    public mi0(int i, ArrayList arrayList) {
+    public mi0(int i, Notification notification, int i2) {
         this.a = i;
-        this.b = arrayList;
+        this.c = notification;
+        this.b = i2;
     }
 
     public final boolean equals(Object obj) {
         if (this == obj) {
             return true;
         }
-        if (!(obj instanceof mi0)) {
+        if (obj == null || mi0.class != obj.getClass()) {
             return false;
         }
         mi0 mi0Var = (mi0) obj;
-        return this.a == mi0Var.a && this.b.equals(mi0Var.b);
+        if (this.a == mi0Var.a && this.b == mi0Var.b) {
+            return this.c.equals(mi0Var.c);
+        }
+        return false;
     }
 
     public final int hashCode() {
-        return this.b.hashCode() + (Integer.hashCode(this.a) * 31);
+        return this.c.hashCode() + (((this.a * 31) + this.b) * 31);
     }
 
     public final String toString() {
-        return "ForkMark(attacker=" + this.a + ", targets=" + this.b + ")";
+        return "ForegroundInfo{mNotificationId=" + this.a + ", mForegroundServiceType=" + this.b + ", mNotification=" + this.c + '}';
     }
 }

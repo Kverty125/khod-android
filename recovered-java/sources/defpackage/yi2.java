@@ -1,9 +1,44 @@
 package defpackage;
 
-import java.util.Map;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class yi2 {
-    public static final Map a = x01.h1(new yg1("aggressive", uy.h3("italian_white", "scotch_white", "ruy_lopez_white", "sicilian_white", "caro_kann_white", "sicilian_black", "italian_black", "kings_indian_black")), new yg1("trapper", uy.h3("italian_white", "ruy_lopez_white", "sicilian_white", "caro_kann_white", "qga_white", "ruy_lopez_black", "sicilian_black", "qgd_black")), new yg1("defensive", uy.h3("london_white", "queens_pawn_white", "italian_white", "qgd_white", "caro_kann_black", "petrov_black", "qgd_black", "slav_black")), new yg1("crazy", uy.h3("scotch_white", "italian_white", "sicilian_white", "kings_gambit_white", "italian_black", "ruy_lopez_black", "sicilian_black", "kings_indian_black")), new yg1("trader", uy.h3("scotch_white", "french_white", "caro_kann_white", "ruy_lopez_white", "qgd_white", "petrov_black", "caro_kann_black", "qgd_black")), new yg1("human", uy.h3("london_white", "queens_pawn_white", "italian_white", "qgd_white", "caro_kann_black", "ruy_lopez_black", "qgd_black", "slav_black")), new yg1("default", uy.h3("italian_white", "scotch_white", "ruy_lopez_white", "qgd_white", "italian_black", "caro_kann_black", "french_black", "qgd_black")));
+public final class yi2 {
+    public static final yi2 c;
+    public static final yi2 d;
+    public static final yi2 e;
+    public static final yi2 f;
+    public static final yi2 g;
+    public static final yi2 h;
+    public static final yi2 ii;
+    public static final /* synthetic */ yi2[] jj;
+
+    static {
+        yi2 yi2Var = new yi2("PLAN", 0);
+        c = yi2Var;
+        yi2 yi2Var2 = new yi2("ALERT", 1);
+        d = yi2Var2;
+        yi2 yi2Var3 = new yi2("PRAISE", 2);
+        e = yi2Var3;
+        yi2 yi2Var4 = new yi2("CORRECTION", 3);
+        f = yi2Var4;
+        yi2 yi2Var5 = new yi2("UNFIT", 4);
+        g = yi2Var5;
+        yi2 yi2Var6 = new yi2("OPENING", 5);
+        h = yi2Var6;
+        yi2 yi2Var7 = new yi2("ENDGAME", 6);
+        ii = yi2Var7;
+        yi2[] yi2VarArr = {yi2Var, yi2Var2, yi2Var3, yi2Var4, yi2Var5, yi2Var6, yi2Var7};
+        jj = yi2VarArr;
+        s40.qq(yi2VarArr);
+    }
+
+    public static yi2 valueOf(String str) {
+        return (yi2) Enum.valueOf(yi2.class, str);
+    }
+
+    public static yi2[] values() {
+        return (yi2[]) jj.clone();
+    }
 }

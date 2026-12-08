@@ -1,141 +1,65 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
-/* JADX INFO: loaded from: classes.dex */
-public final class wp2 {
-    public static final wp2 b = new wp2(0);
-    public static final wp2 c = new wp2(1);
-    public static final wp2 d = new wp2(2);
-    public static final wp2 e = new wp2(3);
-    public static final wp2 f = new wp2(4);
-    public static final wp2 g = new wp2(5);
-    public static final wp2 h = new wp2(6);
-    public static final wp2 ii = new wp2(7);
-    public final /* synthetic */ byte a;
+import android.os.Bundle;
+import android.os.IBinder;
+import android.os.Parcel;
+import android.util.Log;
+import com.google.android.gms.common.internal.a;
 
-    public /* synthetic */ wp2(byte b2) {
-        this.a = b2;
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
+/* JADX INFO: loaded from: classes.dex */
+public final class wp2 extends bl2 {
+    public a b;
+    public final int c;
+
+    public wp2(a aVar, int i) {
+        super("com.google.android.gms.common.internal.IGmsCallbacks", (byte) 3);
+        this.b = aVar;
+        this.c = i;
     }
 
-    public final boolean a(int i) {
-        js2 js2Var;
-        switch (this.a) {
-            case 0:
-                switch (i) {
-                    case 0:
-                    case 1:
-                    case 2:
-                    case 3:
-                    case 4:
-                    case 5:
-                    case 6:
-                    case 7:
-                    case 8:
-                        return true;
-                    default:
-                        return false;
-                }
-            case 1:
-                switch (i) {
-                    case 0:
-                    case 1:
-                    case 2:
-                    case 3:
-                    case 4:
-                    case 5:
-                    case 6:
-                    case 7:
-                    case 8:
-                    case 9:
-                    case 10:
-                    case 11:
-                    case 12:
-                    case 13:
-                    case 14:
-                    case 15:
-                        break;
-                    default:
-                        switch (i) {
-                            case 22:
-                            case 23:
-                            case 24:
-                            case 25:
-                            case 26:
-                            case 27:
-                            case 28:
-                            case 29:
-                            case 30:
-                            case 31:
-                            case 32:
-                            case 33:
-                            case 34:
-                            case 35:
-                            case 36:
-                                break;
-                            default:
-                                return false;
-                        }
-                        break;
-                }
-                return true;
-            case 2:
-                return uj0.b(i) != 0;
-            case 3:
-                if (i == 0) {
-                    js2Var = js2.d;
-                } else if (i == 1) {
-                    js2Var = js2.e;
-                } else if (i != 2) {
-                    js2Var = i != 3 ? null : js2.g;
-                } else {
-                    js2Var = js2.f;
-                }
-                return js2Var != null;
-            case 4:
-                return i == 0 || i == 1 || i == 2 || i == 3;
-            case 5:
-                switch (i) {
-                    case 0:
-                    case 1:
-                    case 2:
-                    case 3:
-                    case 4:
-                    case 5:
-                    case 6:
-                    case 7:
-                    case 8:
-                    case 9:
-                    case 10:
-                    case 11:
-                    case 12:
-                    case 13:
-                    case 17:
-                    case 18:
-                    case 19:
-                    case 20:
-                        return true;
-                    case 14:
-                    case 15:
-                    case 16:
-                    default:
-                        return false;
-                }
-            case 6:
-                switch (i) {
-                    case 0:
-                    case 1:
-                    case 2:
-                    case 3:
-                    case 4:
-                    case 5:
-                    case 6:
-                    case 7:
-                        return true;
-                    default:
-                        return false;
-                }
-            default:
-                return i == 0 || i == 1;
+    @Override // defpackage.bl2
+    public final boolean g(int i, Parcel parcel, Parcel parcel2) {
+        if (i == 1) {
+            int i2 = parcel.readInt();
+            IBinder strongBinder = parcel.readStrongBinder();
+            Bundle bundle = (Bundle) po2.a(parcel, Bundle.CREATOR);
+            po2.b(parcel);
+            no1.h(this.b, "onPostInitComplete can be called only once per call to getRemoteService");
+            a aVar = this.b;
+            int i3 = this.c;
+            aVar.getClass();
+            zq2 zq2Var = new zq2(aVar, i2, strongBinder, bundle);
+            yn2 yn2Var = aVar.e;
+            yn2Var.sendMessage(yn2Var.obtainMessage(1, i3, -1, zq2Var));
+            this.b = null;
+        } else if (i == 2) {
+            parcel.readInt();
+            po2.b(parcel);
+            Log.wtf("GmsClient", "received deprecated onAccountValidationComplete callback, ignoring", new Exception());
+        } else {
+            if (i != 3) {
+                return false;
+            }
+            int i4 = parcel.readInt();
+            IBinder strongBinder2 = parcel.readStrongBinder();
+            ts2 ts2Var = (ts2) po2.a(parcel, ts2.CREATOR);
+            po2.b(parcel);
+            a aVar2 = this.b;
+            no1.h(aVar2, "onPostInitCompleteWithConnectionInfo can be called only once per call togetRemoteService");
+            no1.g(ts2Var);
+            aVar2.uu = ts2Var;
+            Bundle bundle2 = ts2Var.c;
+            no1.h(this.b, "onPostInitComplete can be called only once per call to getRemoteService");
+            a aVar3 = this.b;
+            int i5 = this.c;
+            aVar3.getClass();
+            zq2 zq2Var2 = new zq2(aVar3, i4, strongBinder2, bundle2);
+            yn2 yn2Var2 = aVar3.e;
+            yn2Var2.sendMessage(yn2Var2.obtainMessage(1, i5, -1, zq2Var2));
+            this.b = null;
         }
+        parcel2.writeNoException();
+        return true;
     }
 }

@@ -1,84 +1,144 @@
 .class public final Lk50;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Lyd0;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # static fields
-.field public static final f:Ljava/util/logging/Logger;
+.field public static final f:Lk50;
 
 
 # instance fields
-.field public final a:Lph2;
-
-.field public final b:Ljava/util/concurrent/Executor;
-
-.field public final c:Ln31;
-
-.field public final d:Lvs1;
-
-.field public final e:Lvs1;
+.field public e:Lv20;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 1
+    .locals 7
 
     .line 1
-    const-class v0, Lea2;
+    new-instance v0, Lk50;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Ljava/lang/Class;->getName()Ljava/lang/String;
+    sget v2, Ls52;->c:I
 
     .line 4
     .line 5
-    .line 6
-    move-result-object v0
+    sget v3, Ls52;->d:I
 
+    .line 6
     .line 7
-    invoke-static {v0}, Ljava/util/logging/Logger;->getLogger(Ljava/lang/String;)Ljava/util/logging/Logger;
+    sget-wide v4, Ls52;->e:J
 
     .line 8
     .line 9
-    .line 10
-    move-result-object v0
+    sget-object v6, Ls52;->a:Ljava/lang/String;
 
+    .line 10
     .line 11
-    sput-object v0, Lk50;->f:Ljava/util/logging/Logger;
+    invoke-direct {v0}, Lr20;-><init>()V
 
     .line 12
     .line 13
+    .line 14
+    new-instance v1, Lv20;
+
+    .line 15
+    .line 16
+    invoke-direct/range {v1 .. v6}, Lv20;-><init>(IIJLjava/lang/String;)V
+
+    .line 17
+    .line 18
+    .line 19
+    iput-object v1, v0, Lk50;->e:Lv20;
+
+    .line 20
+    .line 21
+    sput-object v0, Lk50;->f:Lk50;
+
+    .line 22
+    .line 23
     return-void
 .end method
 
-.method public constructor <init>(Ljava/util/concurrent/Executor;Ln31;Lph2;Lvs1;Lvs1;)V
-    .locals 0
+
+# virtual methods
+.method public final close()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
 
     .line 2
     .line 3
+    const-string v0, "Dispatchers.Default cannot be closed"
+
     .line 4
-    iput-object p1, p0, Lk50;->b:Ljava/util/concurrent/Executor;
+    .line 5
+    invoke-direct {p0, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
+.end method
+
+.method public final mm(Ln20;Ljava/lang/Runnable;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lk50;->e:Lv20;
+
+    .line 2
+    .line 3
+    const/4 p1, 0x6
+
+    .line 4
+    invoke-static {p0, p2, p1}, Lv20;->f(Lv20;Ljava/lang/Runnable;I)V
 
     .line 5
     .line 6
-    iput-object p2, p0, Lk50;->c:Ln31;
-
     .line 7
-    .line 8
-    iput-object p3, p0, Lk50;->a:Lph2;
-
-    .line 9
-    .line 10
-    iput-object p4, p0, Lk50;->d:Lvs1;
-
-    .line 11
-    .line 12
-    iput-object p5, p0, Lk50;->e:Lvs1;
-
-    .line 13
-    .line 14
     return-void
+.end method
+
+.method public final nn(Ln20;Ljava/lang/Runnable;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lk50;->e:Lv20;
+
+    .line 2
+    .line 3
+    const/4 p1, 0x2
+
+    .line 4
+    invoke-static {p0, p2, p1}, Lv20;->f(Lv20;Ljava/lang/Runnable;I)V
+
+    .line 5
+    .line 6
+    .line 7
+    return-void
+.end method
+
+.method public final pp()Ljava/util/concurrent/Executor;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lk50;->e:Lv20;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "Dispatchers.Default"
+
+    .line 2
+    .line 3
+    return-object p0
 .end method

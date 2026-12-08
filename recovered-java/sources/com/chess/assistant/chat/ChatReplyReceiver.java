@@ -3,9 +3,9 @@ package com.chess.assistant.chat;
 import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
-import defpackage.v4;
+import defpackage.w4;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ChatReplyReceiver extends BroadcastReceiver {
     public static final /* synthetic */ int a = 0;
@@ -14,6 +14,6 @@ public final class ChatReplyReceiver extends BroadcastReceiver {
     public final void onReceive(Context context, Intent intent) {
         context.getClass();
         intent.getClass();
-        new Thread(new v4(context.getApplicationContext(), goAsync(), (byte) 16)).start();
+        new Thread(new w4(context.getApplicationContext(), goAsync(), (byte) 16)).start();
     }
 }

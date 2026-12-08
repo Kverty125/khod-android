@@ -1,41 +1,70 @@
 package defpackage;
 
-import android.view.KeyEvent;
-import android.view.MotionEvent;
-import androidx.appcompat.widget.ContentFrameLayout;
+import android.content.Context;
+import android.content.IntentFilter;
+import android.view.MenuItem;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class k5 extends ContentFrameLayout {
-    public final /* synthetic */ m5 kk;
+public abstract class k5 {
+    public Object a;
+    public Object b;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public k5(m5 m5Var, r10 r10Var) {
-        super(r10Var);
-        this.kk = m5Var;
+    public k5(Context context) {
+        this.a = context;
     }
 
-    @Override // android.view.ViewGroup, android.view.View
-    public final boolean dispatchKeyEvent(KeyEvent keyEvent) {
-        return this.kk.tt(keyEvent) || super.dispatchKeyEvent(keyEvent);
-    }
-
-    @Override // android.view.ViewGroup
-    public final boolean onInterceptTouchEvent(MotionEvent motionEvent) {
-        if (motionEvent.getAction() == 0) {
-            int x = (int) motionEvent.getX();
-            int y = (int) motionEvent.getY();
-            if (x < -5 || y < -5 || x > getWidth() + 5 || y > getHeight() + 5) {
-                m5 m5Var = this.kk;
-                m5Var.rr(m5Var.yy(0), true);
-                return true;
+    public final void c() {
+        j5 j5Var = (j5) this.a;
+        if (j5Var != null) {
+            try {
+                ((n5) this.b).mm.unregisterReceiver(j5Var);
+            } catch (IllegalArgumentException unused) {
             }
+            this.a = null;
         }
-        return super.onInterceptTouchEvent(motionEvent);
     }
 
-    @Override // android.view.View
-    public final void setBackgroundResource(int i) {
-        setBackgroundDrawable(yq0.pp(getContext(), i));
+    public abstract IntentFilter d();
+
+    public abstract int e();
+
+    public final MenuItem f(MenuItem menuItem) {
+        if (!(menuItem instanceof p32)) {
+            return menuItem;
+        }
+        p32 p32Var = (p32) menuItem;
+        by1 by1Var = (by1) this.b;
+        if (by1Var == null) {
+            by1Var = new by1(0);
+            this.b = by1Var;
+        }
+        MenuItem menuItem2 = (MenuItem) by1Var.get(p32Var);
+        if (menuItem2 != null) {
+            return menuItem2;
+        }
+        f31 f31Var = new f31((Context) this.a, p32Var);
+        ((by1) this.b).put(p32Var, f31Var);
+        return f31Var;
+    }
+
+    public abstract void g();
+
+    public final void h() {
+        c();
+        IntentFilter intentFilterD = d();
+        if (intentFilterD.countActions() == 0) {
+            return;
+        }
+        j5 j5Var = (j5) this.a;
+        if (j5Var == null) {
+            j5Var = new j5(this, (byte) 0);
+            this.a = j5Var;
+        }
+        ((n5) this.b).mm.registerReceiver(j5Var, intentFilterD);
+    }
+
+    public k5(n5 n5Var) {
+        this.b = n5Var;
     }
 }

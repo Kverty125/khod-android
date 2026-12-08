@@ -1,70 +1,46 @@
 package defpackage;
 
-import java.util.Set;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class sb0 {
     public final String a;
     public final String b;
-    public final yc0 c;
-    public final dc0 d;
-    public final Set e;
-    public final boolean f;
+    public final Double c;
+    public final List d;
+    public final int e;
+    public final int f;
     public final int g;
-    public final d02 h;
-    public final sq0 ii;
-    public final Set jj;
-    public final sq0 kk;
-    public final int ll;
-    public final Set mm;
-    public final String nn;
-    public final boolean oo;
-    public final String pp;
+    public final boolean h;
+    public final List ii;
+    public final String jj;
+    public final Boolean kk;
+    public final pg ll;
 
-    public sb0(String str, String str2, yc0 yc0Var, dc0 dc0Var, Set set, boolean z, int i, d02 d02Var, sq0 sq0Var, Set set2, sq0 sq0Var2, int i2, Set set3, String str3, boolean z2, String str4, int i3) {
-        sq0Var = (i3 & 512) != 0 ? null : sq0Var;
-        sq0Var2 = (i3 & 2048) != 0 ? null : sq0Var2;
-        int i4 = (i3 & 4096) != 0 ? 1 : i2;
-        Set set4 = (i3 & 8192) != 0 ? lb0.c : set3;
-        this.a = str;
-        this.b = str2;
-        this.c = yc0Var;
-        this.d = dc0Var;
-        this.e = set;
-        this.f = z;
-        this.g = i;
-        this.h = d02Var;
-        this.ii = sq0Var;
-        this.jj = set2;
-        this.kk = sq0Var2;
-        this.ll = i4;
-        this.mm = set4;
-        this.nn = str3;
-        this.oo = z2;
-        this.pp = str4;
+    /* JADX WARN: Illegal instructions before constructor call */
+    public /* synthetic */ sb0(String str, String str2, Double d, List list, int i, int i2, int i3, boolean z, List list2, String str3, pg pgVar, int i4) {
+        Boolean bool = Boolean.FALSE;
+        int i5 = i4 & 8;
+        jb0 jb0Var = jb0.c;
+        this(str, str2, d, i5 != 0 ? jb0Var : list, (i4 & 16) != 0 ? 0 : i, (i4 & 32) != 0 ? 0 : i2, (i4 & 64) != 0 ? 0 : i3, (i4 & 128) != 0 ? false : z, (i4 & 256) != 0 ? jb0Var : list2, (i4 & 512) != 0 ? null : str3, (i4 & 1024) != 0 ? null : bool, (i4 & 2048) != 0 ? null : pgVar);
     }
 
-    public final boolean a(dc0 dc0Var, String str, wc0 wc0Var) {
-        boolean z;
-        dc0Var.getClass();
-        str.getClass();
-        if (this.d == dc0Var && this.e.contains(str)) {
-            int iOrdinal = wc0Var.ordinal();
-            if (iOrdinal == 0) {
-                z = true;
-            } else {
-                if (iOrdinal != 1) {
-                    m40.oo();
-                    return false;
-                }
-                z = this.f;
-            }
-            if (z) {
-                return true;
-            }
-        }
-        return false;
+    public static sb0 a(sb0 sb0Var, String str, Boolean bool) {
+        String str2 = sb0Var.a;
+        String str3 = sb0Var.b;
+        Double d = sb0Var.c;
+        List list = sb0Var.d;
+        int i = sb0Var.e;
+        int i2 = sb0Var.f;
+        int i3 = sb0Var.g;
+        boolean z = sb0Var.h;
+        List list2 = sb0Var.ii;
+        pg pgVar = sb0Var.ll;
+        sb0Var.getClass();
+        list.getClass();
+        list2.getClass();
+        return new sb0(str2, str3, d, list, i, i2, i3, z, list2, str, bool, pgVar);
     }
 
     public final boolean equals(Object obj) {
@@ -75,47 +51,58 @@ public final class sb0 {
             return false;
         }
         sb0 sb0Var = (sb0) obj;
-        return this.a.equals(sb0Var.a) && this.b.equals(sb0Var.b) && this.c == sb0Var.c && this.d == sb0Var.d && this.e.equals(sb0Var.e) && this.f == sb0Var.f && this.g == sb0Var.g && this.h == sb0Var.h && yq0.a(this.ii, sb0Var.ii) && this.jj.equals(sb0Var.jj) && yq0.a(this.kk, sb0Var.kk) && this.ll == sb0Var.ll && this.mm.equals(sb0Var.mm) && this.nn.equals(sb0Var.nn) && this.oo == sb0Var.oo && this.pp.equals(sb0Var.pp);
+        return zq0.a(this.a, sb0Var.a) && zq0.a(this.b, sb0Var.b) && zq0.a(this.c, sb0Var.c) && zq0.a(this.d, sb0Var.d) && this.e == sb0Var.e && this.f == sb0Var.f && this.g == sb0Var.g && this.h == sb0Var.h && zq0.a(this.ii, sb0Var.ii) && zq0.a(this.jj, sb0Var.jj) && zq0.a(this.kk, sb0Var.kk) && zq0.a(this.ll, sb0Var.ll);
     }
 
     public final int hashCode() {
-        int iHashCode = (this.h.hashCode() + uj0.d(this.g, fy1.e((((this.e.hashCode() + ((this.d.hashCode() + ((this.c.hashCode() + uj0.f(this.a.hashCode() * 31, 31, this.b)) * 31)) * 31)) * 31) + 1231) * 31, 31, this.f), 31)) * 31;
-        sq0 sq0Var = this.ii;
-        int iHashCode2 = (this.jj.hashCode() + ((iHashCode + (sq0Var == null ? 0 : sq0Var.hashCode())) * 31)) * 31;
-        sq0 sq0Var2 = this.kk;
-        return this.pp.hashCode() + fy1.e(uj0.f((((this.mm.hashCode() + uj0.d(this.ll, (iHashCode2 + (sq0Var2 != null ? sq0Var2.hashCode() : 0)) * 31, 31)) * 31) + 1231) * 31, 31, this.nn), 31, this.oo);
+        String str = this.a;
+        int iHashCode = (str == null ? 0 : str.hashCode()) * 31;
+        String str2 = this.b;
+        int iHashCode2 = (iHashCode + (str2 == null ? 0 : str2.hashCode())) * 31;
+        Double d = this.c;
+        int iG = vj0.g(ty1.e(vj0.d(this.g, vj0.d(this.f, vj0.d(this.e, vj0.g((iHashCode2 + (d == null ? 0 : d.hashCode())) * 31, 31, this.d), 31), 31), 31), 31, this.h), 31, this.ii);
+        String str3 = this.jj;
+        int iHashCode3 = (iG + (str3 == null ? 0 : str3.hashCode())) * 31;
+        Boolean bool = this.kk;
+        int iHashCode4 = (iHashCode3 + (bool == null ? 0 : bool.hashCode())) * 31;
+        pg pgVar = this.ll;
+        return iHashCode4 + (pgVar != null ? pgVar.hashCode() : 0);
     }
 
     public final String toString() {
-        StringBuilder sbSs = uj0.ss("EngineCapabilities(id=", this.a, ", name=", this.b, ", source=");
+        StringBuilder sbSs = vj0.ss("EngineAnalysis(bestMove=", this.a, ", scoreType=", this.b, ", scoreValue=");
         sbSs.append(this.c);
-        sbSs.append(", game=");
+        sbSs.append(", lines=");
         sbSs.append(this.d);
-        sbSs.append(", rules=");
-        sbSs.append(this.e);
-        sbSs.append(", canPlay=true, canAnalyze=");
-        sbSs.append(this.f);
-        sbSs.append(", multiPvMax=");
+        sbSs.append(", wdlWin=");
+        ty1.uu(sbSs, this.e, ", wdlDraw=", this.f, ", wdlLoss=");
         sbSs.append(this.g);
-        sbSs.append(", strength=");
+        sbSs.append(", yielded=");
         sbSs.append(this.h);
-        sbSs.append(", strengthRange=");
+        sbSs.append(", ranked=");
         sbSs.append(this.ii);
-        sbSs.append(", tunables=");
+        sbSs.append(", engineId=");
         sbSs.append(this.jj);
-        sbSs.append(", hashMb=");
+        sbSs.append(", cold=");
         sbSs.append(this.kk);
-        sbSs.append(", threadsMax=");
+        sbSs.append(", blitz=");
         sbSs.append(this.ll);
-        sbSs.append(", unsupportedVariants=");
-        sbSs.append(this.mm);
-        sbSs.append(", offline=true, license=");
-        sbSs.append(this.nn);
-        sbSs.append(", licenseVerified=");
-        sbSs.append(this.oo);
-        sbSs.append(", notes=");
-        sbSs.append(this.pp);
         sbSs.append(")");
         return sbSs.toString();
+    }
+
+    public sb0(String str, String str2, Double d, List list, int i, int i2, int i3, boolean z, List list2, String str3, Boolean bool, pg pgVar) {
+        this.a = str;
+        this.b = str2;
+        this.c = d;
+        this.d = list;
+        this.e = i;
+        this.f = i2;
+        this.g = i3;
+        this.h = z;
+        this.ii = list2;
+        this.jj = str3;
+        this.kk = bool;
+        this.ll = pgVar;
     }
 }

@@ -1,94 +1,112 @@
 package defpackage;
 
-import java.util.concurrent.atomic.AtomicIntegerFieldUpdater;
-import java.util.concurrent.atomic.AtomicReferenceArray;
-import sun.misc.Unsafe;
+import android.os.Build;
+import android.view.View;
+import android.view.WindowInsets;
+import java.util.Objects;
+import java.util.WeakHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class rh2 {
-    public static final /* synthetic */ AtomicIntegerFieldUpdater b;
-    public static final /* synthetic */ AtomicIntegerFieldUpdater c;
-    public static final /* synthetic */ long d;
-    public static final /* synthetic */ long e;
-    public static final /* synthetic */ long f;
-    public static final /* synthetic */ long g;
-    public final AtomicReferenceArray a = new AtomicReferenceArray(128);
-    private volatile /* synthetic */ int blockingTasksInBuffer$volatile;
-    private volatile /* synthetic */ int consumerIndex$volatile;
-    private volatile /* synthetic */ Object lastScheduledTask$volatile;
-    private volatile /* synthetic */ int producerIndex$volatile;
+    public static final rh2 b;
+    public final oh2 a;
 
     static {
-        Unsafe unsafe = j9.a;
-        f = unsafe.objectFieldOffset(rh2.class.getDeclaredField("lastScheduledTask$volatile"));
-        b = AtomicIntegerFieldUpdater.newUpdater(rh2.class, "producerIndex$volatile");
-        g = unsafe.objectFieldOffset(rh2.class.getDeclaredField("producerIndex$volatile"));
-        e = unsafe.objectFieldOffset(rh2.class.getDeclaredField("consumerIndex$volatile"));
-        c = AtomicIntegerFieldUpdater.newUpdater(rh2.class, "blockingTasksInBuffer$volatile");
-        d = unsafe.objectFieldOffset(rh2.class.getDeclaredField("blockingTasksInBuffer$volatile"));
+        int i = Build.VERSION.SDK_INT;
+        if (i >= 34) {
+            b = nh2.ss;
+        } else if (i >= 30) {
+            b = mh2.rr;
+        } else {
+            b = oh2.b;
+        }
     }
 
-    public final y42 a(y42 y42Var) {
-        if (b() == 127) {
-            return y42Var;
+    public rh2(WindowInsets windowInsets) {
+        int i = Build.VERSION.SDK_INT;
+        if (i >= 34) {
+            this.a = new nh2(this, windowInsets);
+            return;
         }
-        if (y42Var.d.a) {
-            c.incrementAndGet(this);
+        if (i >= 30) {
+            this.a = new mh2(this, windowInsets);
+            return;
         }
-        int intVolatile = j9.a.getIntVolatile(this, g) & 127;
-        while (true) {
-            AtomicReferenceArray atomicReferenceArray = this.a;
-            if (atomicReferenceArray.get(intVolatile) == null) {
-                atomicReferenceArray.lazySet(intVolatile, y42Var);
-                b.incrementAndGet(this);
-                return null;
-            }
-            Thread.yield();
+        if (i >= 29) {
+            this.a = new lh2(this, windowInsets);
+        } else if (i >= 28) {
+            this.a = new kh2(this, windowInsets);
+        } else {
+            this.a = new ih2(this, windowInsets);
         }
+    }
+
+    public static mq0 e(mq0 mq0Var, int i, int i2, int i3, int i4) {
+        int iMax = Math.max(0, mq0Var.a - i);
+        int iMax2 = Math.max(0, mq0Var.b - i2);
+        int iMax3 = Math.max(0, mq0Var.c - i3);
+        int iMax4 = Math.max(0, mq0Var.d - i4);
+        return (iMax == i && iMax2 == i2 && iMax3 == i3 && iMax4 == i4) ? mq0Var : mq0.c(iMax, iMax2, iMax3, iMax4);
+    }
+
+    public static rh2 g(WindowInsets windowInsets, View view) {
+        windowInsets.getClass();
+        rh2 rh2Var = new rh2(windowInsets);
+        if (view != null && view.isAttachedToWindow()) {
+            WeakHashMap weakHashMap = ff2.a;
+            rh2 rh2VarA = ye2.a(view);
+            oh2 oh2Var = rh2Var.a;
+            oh2Var.qq(rh2VarA);
+            oh2Var.d(view.getRootView());
+            oh2Var.ss(view.getWindowSystemUiVisibility());
+        }
+        return rh2Var;
+    }
+
+    public final int a() {
+        return this.a.kk().d;
     }
 
     public final int b() {
-        return j9.a.getIntVolatile(this, g) - j9.a.getIntVolatile(this, e);
+        return this.a.kk().a;
     }
 
-    public final y42 c() {
-        y42 y42Var;
-        while (true) {
-            Unsafe unsafe = j9.a;
-            long j = e;
-            int intVolatile = unsafe.getIntVolatile(this, j);
-            if (intVolatile - unsafe.getIntVolatile(this, g) == 0) {
-                return null;
-            }
-            int i = intVolatile & 127;
-            rh2 rh2Var = this;
-            if (unsafe.compareAndSwapInt(rh2Var, j, intVolatile, intVolatile + 1) && (y42Var = (y42) rh2Var.a.getAndSet(i, null)) != null) {
-                if (y42Var.d.a) {
-                    c.decrementAndGet(rh2Var);
-                }
-                return y42Var;
-            }
-            this = rh2Var;
+    public final int c() {
+        return this.a.kk().c;
+    }
+
+    public final int d() {
+        return this.a.kk().b;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (obj instanceof rh2) {
+            return Objects.equals(this.a, ((rh2) obj).a);
+        }
+        return false;
     }
 
-    public final y42 d(int i, boolean z) {
-        int i2 = i & 127;
-        AtomicReferenceArray atomicReferenceArray = this.a;
-        y42 y42Var = (y42) atomicReferenceArray.get(i2);
-        if (y42Var != null) {
-            if ((y42Var.d.a) == z) {
-                while (!atomicReferenceArray.compareAndSet(i2, y42Var, null)) {
-                    if (atomicReferenceArray.get(i2) != y42Var) {
-                    }
-                }
-                if (z) {
-                    c.decrementAndGet(this);
-                }
-                return y42Var;
-            }
+    public final WindowInsets f() {
+        oh2 oh2Var = this.a;
+        if (oh2Var instanceof hh2) {
+            return ((hh2) oh2Var).c;
         }
         return null;
+    }
+
+    public final int hashCode() {
+        oh2 oh2Var = this.a;
+        if (oh2Var == null) {
+            return 0;
+        }
+        return oh2Var.hashCode();
+    }
+
+    public rh2() {
+        this.a = new oh2(this);
     }
 }

@@ -1,608 +1,536 @@
 .class public final synthetic Lj7;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Ljava/util/concurrent/ThreadFactory;
 
 
 # instance fields
-.field public final synthetic c:B
-
-.field public final synthetic d:Landroid/content/Context;
-
-.field public final synthetic e:Ljava/lang/String;
+.field public final synthetic a:B
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroid/content/Context;Ljava/lang/String;B)V
+.method public synthetic constructor <init>(B)V
     .locals 0
 
     .line 1
-    iput-byte p3, p0, Lj7;->c:B
+    iput-byte p1, p0, Lj7;->a:B
 
     .line 2
     .line 3
-    iput-object p1, p0, Lj7;->d:Landroid/content/Context;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    iput-object p2, p0, Lj7;->e:Ljava/lang/String;
-
     .line 6
-    .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 8
-    .line 9
-    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 13
+.method public final newThread(Ljava/lang/Runnable;)Ljava/lang/Thread;
+    .locals 3
 
     .line 1
-    iget-byte v0, p0, Lj7;->c:B
+    iget-byte p0, p0, Lj7;->a:B
 
     .line 2
     .line 3
-    const/4 v1, 0x1
+    const/4 v0, 0x1
 
     .line 4
-    packed-switch v0, :pswitch_data_0
+    packed-switch p0, :pswitch_data_0
 
     .line 5
     .line 6
     .line 7
-    iget-object v0, p0, Lj7;->d:Landroid/content/Context;
+    new-instance p0, Ljava/lang/Thread;
 
     .line 8
     .line 9
-    iget-object p0, p0, Lj7;->e:Ljava/lang/String;
+    const-string v1, "stripe-billing"
 
     .line 10
     .line 11
-    sget-object v2, Ls02;->a:Ls02;
+    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
 
     .line 12
     .line 13
-    invoke-virtual {v2, v0, p0, v1}, Ls02;->b(Landroid/content/Context;Ljava/lang/String;Z)Lr02;
-
     .line 14
+    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setDaemon(Z)V
+
     .line 15
     .line 16
-    return-void
-
     .line 17
-    :pswitch_0
-    iget-object v0, p0, Lj7;->d:Landroid/content/Context;
+    return-object p0
 
     .line 18
+    :pswitch_0
+    new-instance p0, Ljava/lang/Thread;
+
     .line 19
-    iget-object p0, p0, Lj7;->e:Ljava/lang/String;
-
     .line 20
+    const-string v1, "profile-report"
+
     .line 21
-    sget-object v1, Lsh1;->g:Lrn0;
-
     .line 22
-    .line 23
-    invoke-virtual {v1, v0, p0}, Lrn0;->h0(Landroid/content/Context;Ljava/lang/String;)Lsh1;
+    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
 
+    .line 23
     .line 24
     .line 25
+    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setDaemon(Z)V
+
     .line 26
-    return-void
-
     .line 27
-    :pswitch_1
-    iget-object v0, p0, Lj7;->d:Landroid/content/Context;
-
     .line 28
+    return-object p0
+
     .line 29
-    iget-object p0, p0, Lj7;->e:Ljava/lang/String;
+    :pswitch_1
+    new-instance p0, Ljava/lang/Thread;
 
     .line 30
     .line 31
-    const/4 v2, 0x0
+    const-string v1, "premium-check"
 
     .line 32
-    const/4 v3, 0x0
-
     .line 33
-    :try_start_0
-    invoke-static {v0, p0}, Ll7;->b(Landroid/content/Context;Ljava/lang/String;)Ljava/io/File;
+    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
 
     .line 34
     .line 35
     .line 36
-    move-result-object v4
+    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setDaemon(Z)V
 
     .line 37
-    invoke-virtual {v4}, Ljava/io/File;->isFile()Z
-
     .line 38
     .line 39
+    return-object p0
+
     .line 40
-    move-result v5
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_2
+    :pswitch_2
+    new-instance p0, Ljava/lang/Thread;
 
     .line 41
-    if-eqz v5, :cond_1
-
     .line 42
-    .line 43
-    :try_start_1
-    invoke-virtual {v4}, Ljava/io/File;->getPath()Ljava/lang/String;
+    const-string v1, "other-app-icons"
 
+    .line 43
     .line 44
+    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
+
     .line 45
     .line 46
-    move-result-object v5
-
     .line 47
-    invoke-static {v5}, Landroid/graphics/BitmapFactory;->decodeFile(Ljava/lang/String;)Landroid/graphics/Bitmap;
+    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setDaemon(Z)V
 
     .line 48
     .line 49
     .line 50
-    move-result-object v5
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    return-object p0
 
     .line 51
-    goto :goto_0
+    :pswitch_3
+    new-instance p0, Ljava/lang/Thread;
 
     .line 52
-    :catchall_0
-    move-exception v5
-
     .line 53
-    :try_start_2
-    new-instance v6, Lor1;
+    const-string v1, "offline-restore"
 
     .line 54
     .line 55
-    invoke-direct {v6, v5}, Lor1;-><init>(Ljava/lang/Throwable;)V
+    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
 
     .line 56
     .line 57
     .line 58
-    move-object v5, v6
+    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setDaemon(Z)V
 
     .line 59
-    :goto_0
-    nop
-
     .line 60
-    instance-of v6, v5, Lor1;
-
     .line 61
+    return-object p0
+
     .line 62
-    if-eqz v6, :cond_0
+    :pswitch_4
+    new-instance p0, Ljava/lang/Thread;
 
     .line 63
     .line 64
-    move-object v5, v2
+    const-string v1, "offline-engine-close"
 
     .line 65
-    :cond_0
-    check-cast v5, Landroid/graphics/Bitmap;
-
     .line 66
+    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
+
     .line 67
-    goto :goto_1
-
     .line 68
-    :cond_1
-    move-object v5, v2
-
     .line 69
-    :goto_1
-    if-eqz v5, :cond_4
+    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setDaemon(Z)V
 
     .line 70
     .line 71
-    invoke-virtual {v4}, Ljava/io/File;->lastModified()J
-
     .line 72
-    .line 73
-    .line 74
-    move-result-wide v6
+    return-object p0
 
+    .line 73
+    :pswitch_5
+    new-instance p0, Ljava/lang/Thread;
+
+    .line 74
     .line 75
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    const-string v1, "observed-archive"
 
     .line 76
     .line 77
+    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
+
     .line 78
-    move-result-wide v8
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_2
-
     .line 79
-    const-wide/16 v10, 0x0
-
     .line 80
-    .line 81
-    cmp-long v4, v6, v10
+    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setDaemon(Z)V
 
+    .line 81
     .line 82
     .line 83
-    if-lez v4, :cond_2
+    return-object p0
 
     .line 84
-    .line 85
-    sub-long/2addr v8, v6
+    :pswitch_6
+    new-instance p0, Ljava/lang/Thread;
 
+    .line 85
     .line 86
-    const-wide v6, 0x9a7ec800L
+    const-string v1, "offline-review-save"
 
     .line 87
     .line 88
+    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
+
     .line 89
     .line 90
     .line 91
-    cmp-long v4, v8, v6
+    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setDaemon(Z)V
 
     .line 92
     .line 93
-    if-gtz v4, :cond_3
-
     .line 94
+    return-object p0
+
     .line 95
-    :cond_2
-    move v1, v3
+    :pswitch_7
+    new-instance p0, Ljava/lang/Thread;
 
     .line 96
-    :cond_3
-    :try_start_3
-    new-instance v3, Landroid/graphics/drawable/BitmapDrawable;
-
     .line 97
-    .line 98
-    invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    const-string v1, "offline-game-save"
 
+    .line 98
     .line 99
+    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
+
     .line 100
     .line 101
-    move-result-object v4
-
     .line 102
-    invoke-direct {v3, v4, v5}, Landroid/graphics/drawable/BitmapDrawable;-><init>(Landroid/content/res/Resources;Landroid/graphics/Bitmap;)V
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_1
+    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setDaemon(Z)V
 
     .line 103
     .line 104
     .line 105
-    goto :goto_3
+    return-object p0
 
     .line 106
-    :catchall_1
-    move-exception v3
+    :pswitch_8
+    new-instance p0, Ljava/lang/Thread;
 
     .line 107
-    move-object v12, v3
-
     .line 108
-    move v3, v1
+    const-string v1, "setting-telemetry"
 
     .line 109
-    move-object v1, v12
-
     .line 110
-    goto :goto_2
+    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
 
     .line 111
-    :cond_4
-    :try_start_4
-    invoke-virtual {v4}, Ljava/io/File;->isFile()Z
-
     .line 112
     .line 113
+    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setDaemon(Z)V
+
     .line 114
-    move-result v1
-
     .line 115
-    if-eqz v1, :cond_5
-
     .line 116
+    return-object p0
+
     .line 117
-    invoke-virtual {v4}, Ljava/io/File;->delete()Z
+    :pswitch_9
+    sget p0, Lcom/chess/assistant/play/FeedbackStudyActivity;->e2:I
 
     .line 118
     .line 119
-    .line 120
-    :cond_5
-    invoke-static {v0, p0}, Ll7;->a(Landroid/content/Context;Ljava/lang/String;)Landroid/graphics/drawable/BitmapDrawable;
+    new-instance p0, Ljava/lang/Thread;
 
+    .line 120
     .line 121
+    const-string v1, "feedback-study"
+
     .line 122
     .line 123
-    move-result-object v1
-    :try_end_4
-    .catchall {:try_start_4 .. :try_end_4} :catchall_2
+    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
 
     .line 124
-    move v12, v3
-
     .line 125
-    move-object v3, v1
-
     .line 126
-    move v1, v12
+    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setDaemon(Z)V
 
     .line 127
-    goto :goto_3
-
     .line 128
-    :catchall_2
-    move-exception v1
-
     .line 129
-    :goto_2
-    new-instance v4, Lor1;
+    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setPriority(I)V
 
     .line 130
     .line 131
-    invoke-direct {v4, v1}, Lor1;-><init>(Ljava/lang/Throwable;)V
-
     .line 132
-    .line 133
-    .line 134
-    move v1, v3
+    return-object p0
 
+    .line 133
+    :pswitch_a
+    new-instance p0, Ljava/lang/Thread;
+
+    .line 134
     .line 135
-    move-object v3, v4
+    const-string v1, "engine-download"
 
     .line 136
-    :goto_3
-    nop
-
     .line 137
-    instance-of v4, v3, Lor1;
+    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
 
     .line 138
     .line 139
-    if-eqz v4, :cond_6
-
     .line 140
+    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setDaemon(Z)V
+
     .line 141
-    move-object v3, v2
-
     .line 142
-    :cond_6
-    check-cast v3, Landroid/graphics/drawable/Drawable;
-
     .line 143
+    return-object p0
+
     .line 144
-    new-instance v4, Lcq1;
+    :pswitch_b
+    new-instance p0, Ljava/lang/Thread;
 
     .line 145
     .line 146
-    invoke-direct {v4}, Ljava/lang/Object;-><init>()V
+    sget-object v1, Ls30;->c:Ljava/util/concurrent/atomic/AtomicInteger;
 
     .line 147
     .line 148
-    .line 149
-    sget-object v5, Ll7;->c:Ljava/util/HashMap;
+    invoke-virtual {v1}, Ljava/util/concurrent/atomic/AtomicInteger;->incrementAndGet()I
 
+    .line 149
     .line 150
     .line 151
-    monitor-enter v5
+    move-result v1
 
     .line 152
-    :try_start_5
-    sget-object v6, Ll7;->d:Ljava/util/HashMap;
+    const-string v2, "calib-par-"
 
     .line 153
     .line 154
-    invoke-virtual {v6, p0}, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v2, v1}, Lvj0;->nn(Ljava/lang/String;I)Ljava/lang/String;
 
     .line 155
     .line 156
     .line 157
-    move-result-object v6
+    move-result-object v1
 
     .line 158
-    check-cast v6, Ljava/util/List;
+    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
 
     .line 159
     .line 160
-    if-nez v6, :cond_7
-
     .line 161
-    .line 162
-    sget-object v6, Lib0;->c:Lib0;
+    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setDaemon(Z)V
 
+    .line 162
     .line 163
     .line 164
-    :cond_7
-    iput-object v6, v4, Lcq1;->c:Ljava/lang/Object;
+    return-object p0
 
     .line 165
+    :pswitch_c
+    sget-boolean p0, Lcom/chess/assistant/CaptureService;->M5:Z
+
     .line 166
-    sget-object v6, Ll7;->e:Ljava/util/HashMap;
-
     .line 167
+    new-instance p0, Ljava/lang/Thread;
+
     .line 168
-    if-nez v3, :cond_8
-
     .line 169
-    .line 170
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    const-string v1, "draughts-ponder"
 
+    .line 170
     .line 171
+    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
+
     .line 172
     .line 173
-    move-result-wide v7
-
     .line 174
-    invoke-static {v7, v8}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setPriority(I)V
 
     .line 175
     .line 176
     .line 177
-    move-result-object v7
+    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setDaemon(Z)V
 
     .line 178
-    invoke-virtual {v6, p0, v7}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
     .line 179
     .line 180
+    return-object p0
+
     .line 181
-    goto :goto_4
+    :pswitch_d
+    new-instance p0, Ljava/lang/Thread;
 
     .line 182
-    :cond_8
-    invoke-virtual {v6, p0}, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
-
     .line 183
+    const-string v1, "calib-sync"
+
     .line 184
     .line 185
-    invoke-virtual {v5, p0, v3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    :try_end_5
-    .catchall {:try_start_5 .. :try_end_5} :catchall_5
+    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
 
     .line 186
     .line 187
     .line 188
-    :goto_4
-    monitor-exit v5
+    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setDaemon(Z)V
 
     .line 189
-    sget-object v5, Ll7;->a:Landroid/os/Handler;
-
     .line 190
     .line 191
-    new-instance v6, Lv4;
+    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setPriority(I)V
 
     .line 192
     .line 193
-    const/4 v7, 0x2
-
     .line 194
-    invoke-direct {v6, v4, v3, v7}, Lv4;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    return-object p0
 
     .line 195
+    :pswitch_e
+    new-instance p0, Ljava/lang/Thread;
+
     .line 196
     .line 197
-    invoke-virtual {v5, v6}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    const-string v1, "calib-worker"
 
     .line 198
     .line 199
-    .line 200
-    if-eqz v1, :cond_a
+    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
 
+    .line 200
     .line 201
     .line 202
-    :try_start_6
-    invoke-static {v0, p0}, Ll7;->a(Landroid/content/Context;Ljava/lang/String;)Landroid/graphics/drawable/BitmapDrawable;
+    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setDaemon(Z)V
 
     .line 203
     .line 204
     .line 205
-    move-result-object v0
-    :try_end_6
-    .catchall {:try_start_6 .. :try_end_6} :catchall_3
+    const/4 p1, 0x4
 
     .line 206
-    goto :goto_5
+    invoke-virtual {p0, p1}, Ljava/lang/Thread;->setPriority(I)V
 
     .line 207
-    :catchall_3
-    move-exception v0
-
     .line 208
-    new-instance v1, Lor1;
-
     .line 209
+    return-object p0
+
     .line 210
-    invoke-direct {v1, v0}, Lor1;-><init>(Ljava/lang/Throwable;)V
+    :pswitch_f
+    new-instance p0, Ljava/lang/Thread;
 
     .line 211
     .line 212
-    .line 213
-    move-object v0, v1
+    const-string v1, "board-image-encode"
 
+    .line 213
     .line 214
-    :goto_5
-    nop
+    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
 
     .line 215
-    instance-of v1, v0, Lor1;
-
     .line 216
     .line 217
-    if-nez v1, :cond_9
+    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setDaemon(Z)V
 
     .line 218
     .line 219
-    move-object v2, v0
-
     .line 220
-    :cond_9
-    check-cast v2, Landroid/graphics/drawable/Drawable;
+    return-object p0
 
     .line 221
+    :pswitch_10
+    new-instance p0, Ljava/lang/Thread;
+
     .line 222
-    if-eqz v2, :cond_a
-
     .line 223
+    const-string v1, "board-diag"
+
     .line 224
-    sget-object v0, Ll7;->c:Ljava/util/HashMap;
-
     .line 225
+    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
+
     .line 226
-    monitor-enter v0
-
     .line 227
-    :try_start_7
-    invoke-virtual {v0, p0, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    :try_end_7
-    .catchall {:try_start_7 .. :try_end_7} :catchall_4
-
     .line 228
+    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setDaemon(Z)V
+
     .line 229
     .line 230
-    monitor-exit v0
-
     .line 231
-    goto :goto_6
+    return-object p0
 
     .line 232
-    :catchall_4
-    move-exception p0
+    :pswitch_11
+    new-instance p0, Ljava/lang/Thread;
 
     .line 233
-    monitor-exit v0
-
     .line 234
-    throw p0
+    const-string v1, "app-icons"
 
     .line 235
-    :cond_a
-    :goto_6
-    return-void
-
     .line 236
-    :catchall_5
-    move-exception p0
+    invoke-direct {p0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
 
     .line 237
-    monitor-exit v5
-
     .line 238
-    throw p0
-
     .line 239
+    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setDaemon(Z)V
+
+    .line 240
+    .line 241
+    .line 242
+    return-object p0
+
+    .line 243
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_11
+        :pswitch_10
+        :pswitch_f
+        :pswitch_e
+        :pswitch_d
+        :pswitch_c
+        :pswitch_b
+        :pswitch_a
+        :pswitch_9
+        :pswitch_8
+        :pswitch_7
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
         :pswitch_1
         :pswitch_0
     .end packed-switch

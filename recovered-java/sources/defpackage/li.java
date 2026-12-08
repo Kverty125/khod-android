@@ -1,35 +1,33 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class li {
-    public static final li c;
-    public static final li d;
-    public static final li e;
-    public static final li f;
-    public static final /* synthetic */ li[] g;
+    public final String a;
+    public final char b;
 
-    static {
-        li liVar = new li("SAME", 0);
-        c = liVar;
-        li liVar2 = new li("OTHER_CASTLING", 1);
-        d = liVar2;
-        li liVar3 = new li("OTHER_EN_PASSANT", 2);
-        e = liVar3;
-        li liVar4 = new li("UNVERIFIED", 3);
-        f = liVar4;
-        li[] liVarArr = {liVar, liVar2, liVar3, liVar4};
-        g = liVarArr;
-        r40.qq(liVarArr);
+    /* JADX WARN: Multi-variable type inference failed */
+    public li(String str, int i) {
+        this.a = str;
+        this.b = i;
     }
 
-    public static li valueOf(String str) {
-        return (li) Enum.valueOf(li.class, str);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof li)) {
+            return false;
+        }
+        li liVar = (li) obj;
+        return this.a.equals(liVar.a) && this.b == liVar.b;
     }
 
-    public static li[] values() {
-        return (li[]) g.clone();
+    public final int hashCode() {
+        return Integer.hashCode(this.b) + (this.a.hashCode() * 31);
+    }
+
+    public final String toString() {
+        return "BookEntry(move=" + this.a + ", weight=" + ((int) this.b) + ")";
     }
 }

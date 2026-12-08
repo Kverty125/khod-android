@@ -1,271 +1,48 @@
 .class public final Lnw1;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-
-# static fields
-.field public static final ii:[I
-
-.field public static final jj:[F
-
-.field public static final kk:[I
-
-.field public static final ll:[F
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final a:Landroid/graphics/Paint;
+.field public final a:Landroid/widget/LinearLayout;
 
-.field public final b:Landroid/graphics/Paint;
+.field public final b:Landroid/view/View;
 
-.field public final c:Landroid/graphics/Paint;
+.field public final c:Lhk0;
 
-.field public final d:I
-
-.field public final e:I
-
-.field public final f:I
-
-.field public final g:Landroid/graphics/Path;
-
-.field public final h:Landroid/graphics/Paint;
+.field public final d:Lhk0;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>(Landroid/widget/LinearLayout;Landroid/view/View;Lhk0;Lhk0;)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x3
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
-    new-array v1, v0, [I
-
     .line 3
     .line 4
-    sput-object v1, Lnw1;->ii:[I
-
-    .line 5
-    .line 6
-    new-array v0, v0, [F
-
-    .line 7
-    .line 8
-    fill-array-data v0, :array_0
-
-    .line 9
-    .line 10
-    .line 11
-    sput-object v0, Lnw1;->jj:[F
-
-    .line 12
-    .line 13
-    const/4 v0, 0x4
-
-    .line 14
-    new-array v1, v0, [I
-
-    .line 15
-    .line 16
-    sput-object v1, Lnw1;->kk:[I
-
-    .line 17
-    .line 18
-    new-array v0, v0, [F
-
-    .line 19
-    .line 20
-    fill-array-data v0, :array_1
-
-    .line 21
-    .line 22
-    .line 23
-    sput-object v0, Lnw1;->ll:[F
-
-    .line 24
-    .line 25
-    return-void
-
-    .line 26
-    nop
-
-    .line 27
-    :array_0
-    .array-data 4
-        0x0
-        0x3f000000    # 0.5f
-        0x3f800000    # 1.0f
-    .end array-data
-
-    .line 28
-    .line 29
-    .line 30
-    .line 31
-    .line 32
-    .line 33
-    .line 34
-    .line 35
-    .line 36
-    .line 37
-    :array_1
-    .array-data 4
-        0x0
-        0x0
-        0x3f000000    # 0.5f
-        0x3f800000    # 1.0f
-    .end array-data
-.end method
-
-.method public constructor <init>()V
-    .locals 4
-
-    .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 2
-    .line 3
-    .line 4
-    new-instance v0, Landroid/graphics/Path;
-
     .line 5
     .line 6
-    invoke-direct {v0}, Landroid/graphics/Path;-><init>()V
-
     .line 7
+    iput-object p1, p0, Lnw1;->a:Landroid/widget/LinearLayout;
+
     .line 8
     .line 9
-    iput-object v0, p0, Lnw1;->g:Landroid/graphics/Path;
+    iput-object p2, p0, Lnw1;->b:Landroid/view/View;
 
     .line 10
     .line 11
-    new-instance v0, Landroid/graphics/Paint;
+    iput-object p3, p0, Lnw1;->c:Lhk0;
 
     .line 12
     .line 13
-    invoke-direct {v0}, Landroid/graphics/Paint;-><init>()V
+    iput-object p4, p0, Lnw1;->d:Lhk0;
 
     .line 14
     .line 15
-    .line 16
-    iput-object v0, p0, Lnw1;->h:Landroid/graphics/Paint;
-
-    .line 17
-    .line 18
-    new-instance v1, Landroid/graphics/Paint;
-
-    .line 19
-    .line 20
-    invoke-direct {v1}, Landroid/graphics/Paint;-><init>()V
-
-    .line 21
-    .line 22
-    .line 23
-    iput-object v1, p0, Lnw1;->a:Landroid/graphics/Paint;
-
-    .line 24
-    .line 25
-    const/16 v2, 0x44
-
-    .line 26
-    .line 27
-    const/high16 v3, -0x1000000
-
-    .line 28
-    .line 29
-    invoke-static {v3, v2}, Ldz;->e(II)I
-
-    .line 30
-    .line 31
-    .line 32
-    move-result v2
-
-    .line 33
-    iput v2, p0, Lnw1;->d:I
-
-    .line 34
-    .line 35
-    const/16 v2, 0x14
-
-    .line 36
-    .line 37
-    invoke-static {v3, v2}, Ldz;->e(II)I
-
-    .line 38
-    .line 39
-    .line 40
-    move-result v2
-
-    .line 41
-    iput v2, p0, Lnw1;->e:I
-
-    .line 42
-    .line 43
-    const/4 v2, 0x0
-
-    .line 44
-    invoke-static {v3, v2}, Ldz;->e(II)I
-
-    .line 45
-    .line 46
-    .line 47
-    move-result v3
-
-    .line 48
-    iput v3, p0, Lnw1;->f:I
-
-    .line 49
-    .line 50
-    iget v3, p0, Lnw1;->d:I
-
-    .line 51
-    .line 52
-    invoke-virtual {v1, v3}, Landroid/graphics/Paint;->setColor(I)V
-
-    .line 53
-    .line 54
-    .line 55
-    invoke-virtual {v0, v2}, Landroid/graphics/Paint;->setColor(I)V
-
-    .line 56
-    .line 57
-    .line 58
-    new-instance v0, Landroid/graphics/Paint;
-
-    .line 59
-    .line 60
-    const/4 v1, 0x4
-
-    .line 61
-    invoke-direct {v0, v1}, Landroid/graphics/Paint;-><init>(I)V
-
-    .line 62
-    .line 63
-    .line 64
-    iput-object v0, p0, Lnw1;->b:Landroid/graphics/Paint;
-
-    .line 65
-    .line 66
-    sget-object v1, Landroid/graphics/Paint$Style;->FILL:Landroid/graphics/Paint$Style;
-
-    .line 67
-    .line 68
-    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
-
-    .line 69
-    .line 70
-    .line 71
-    new-instance v1, Landroid/graphics/Paint;
-
-    .line 72
-    .line 73
-    invoke-direct {v1, v0}, Landroid/graphics/Paint;-><init>(Landroid/graphics/Paint;)V
-
-    .line 74
-    .line 75
-    .line 76
-    iput-object v1, p0, Lnw1;->c:Landroid/graphics/Paint;
-
-    .line 77
-    .line 78
     return-void
 .end method

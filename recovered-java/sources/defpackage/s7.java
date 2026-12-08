@@ -1,22 +1,34 @@
 package defpackage;
 
-import android.app.PendingIntent;
+import android.app.Notification;
+import android.content.Context;
+import android.content.res.Resources;
+import android.graphics.Insets;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class s7 {
-    public final int a;
-    public final int b;
-    public final int c;
-    public final int d;
-    public final PendingIntent e;
-    public boolean f = false;
+public abstract class s7 {
+    public static String a(Context context) {
+        return context.getOpPackageName();
+    }
 
-    public s7(int i, int i2, int i3, int i4, long j, long j2, PendingIntent pendingIntent, PendingIntent pendingIntent2, PendingIntent pendingIntent3, PendingIntent pendingIntent4) {
-        this.a = i;
-        this.b = i2;
-        this.c = i3;
-        this.d = i4;
-        this.e = pendingIntent2;
+    public static Insets b(int i, int i2, int i3, int i4) {
+        return Insets.of(i, i2, i3, i4);
+    }
+
+    public static void c(Resources.Theme theme) {
+        theme.rebase();
+    }
+
+    public static void d(Notification.Builder builder, boolean z) {
+        builder.setAllowSystemGeneratedContextualActions(z);
+    }
+
+    public static void e(Notification.Builder builder) {
+        builder.setBubbleMetadata(null);
+    }
+
+    public static void f(Notification.Action.Builder builder) {
+        builder.setContextual(false);
     }
 }

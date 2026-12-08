@@ -1,57 +1,17 @@
 package defpackage;
 
-import java.util.ArrayList;
-import java.util.LinkedHashSet;
-import java.util.List;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class yu {
     public final String a;
-    public final List b;
-    public final LinkedHashSet c;
+    public final nt0 b;
+    public final String c;
 
-    public yu(String str, List list, LinkedHashSet linkedHashSet) {
+    public yu(String str, nt0 nt0Var, String str2) {
+        str.getClass();
         this.a = str;
-        this.b = list;
-        this.c = linkedHashSet;
-    }
-
-    public final boolean a() {
-        if (this.c.isEmpty()) {
-            int i = 0;
-            while (true) {
-                String str = this.a;
-                if (i >= str.length()) {
-                    List<su> list = this.b;
-                    ArrayList arrayList = new ArrayList(vy.j1(list, 10));
-                    for (su suVar : list) {
-                        arrayList.add(new yg1(Integer.valueOf(suVar.a), Integer.valueOf(suVar.b)));
-                    }
-                    if (ty.K(ty.N(arrayList)).size() == 64) {
-                        return true;
-                    }
-                } else {
-                    if (str.charAt(i) != '.') {
-                        break;
-                    }
-                    i++;
-                }
-            }
-        }
-        return false;
-    }
-
-    public final boolean b() {
-        if (!this.c.isEmpty()) {
-            return false;
-        }
-        List<su> list = this.b;
-        ArrayList arrayList = new ArrayList(vy.j1(list, 10));
-        for (su suVar : list) {
-            arrayList.add(new yg1(Integer.valueOf(suVar.a), Integer.valueOf(suVar.b)));
-        }
-        return qj2.d1(this.a, ty.K(ty.N(arrayList)).size());
+        this.b = nt0Var;
+        this.c = str2;
     }
 
     public final boolean equals(Object obj) {
@@ -62,14 +22,21 @@ public final class yu {
             return false;
         }
         yu yuVar = (yu) obj;
-        return this.a.equals(yuVar.a) && this.b.equals(yuVar.b) && this.c.equals(yuVar.c);
+        return zq0.a(this.a, yuVar.a) && this.b.equals(yuVar.b) && zq0.a(this.c, yuVar.c);
     }
 
     public final int hashCode() {
-        return this.c.hashCode() + uj0.g(this.a.hashCode() * 31, 31, this.b);
+        int iHashCode = (this.b.hashCode() + (this.a.hashCode() * 31)) * 31;
+        String str = this.c;
+        return iHashCode + (str == null ? 0 : str.hashCode());
     }
 
     public final String toString() {
-        return "Reading(pieces=" + this.a + ", cells=" + this.b + ", unread=" + this.c + ")";
+        StringBuilder sb = new StringBuilder("Node(label=");
+        sb.append(this.a);
+        sb.append(", box=");
+        sb.append(this.b);
+        sb.append(", resourceId=");
+        return ty1.pp(sb, this.c, ")");
     }
 }

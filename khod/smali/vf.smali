@@ -1,222 +1,78 @@
 .class public final Lvf;
-.super Lf32;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Lrk0;
+.super Lu10;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public g:Z
+.field public f:Ljava/lang/String;
 
-.field public final synthetic h:Lxf;
+.field public g:Ljava/lang/String;
 
-.field public final synthetic ii:Lcom/android/billingclient/api/Purchase;
+.field public h:Lpe;
 
-.field public final synthetic jj:Ljava/lang/String;
+.field public synthetic ii:Ljava/lang/Object;
 
-.field public final synthetic kk:Ljava/lang/String;
+.field public final synthetic jj:Lzf;
 
-.field public final synthetic ll:Ljava/lang/String;
+.field public kk:I
 
 
 # direct methods
-.method public constructor <init>(Lxf;Lcom/android/billingclient/api/Purchase;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ls10;)V
+.method public constructor <init>(Lzf;Lu10;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lvf;->h:Lxf;
+    iput-object p1, p0, Lvf;->jj:Lzf;
 
     .line 2
     .line 3
-    iput-object p2, p0, Lvf;->ii:Lcom/android/billingclient/api/Purchase;
+    invoke-direct {p0, p2}, Lu10;-><init>(Lt10;)V
 
     .line 4
     .line 5
-    iput-object p3, p0, Lvf;->jj:Ljava/lang/String;
-
     .line 6
-    .line 7
-    iput-object p4, p0, Lvf;->kk:Ljava/lang/String;
-
-    .line 8
-    .line 9
-    iput-object p5, p0, Lvf;->ll:Ljava/lang/String;
-
-    .line 10
-    .line 11
-    const/4 p1, 0x1
-
-    .line 12
-    invoke-direct {p0, p1, p6}, Lf32;-><init>(ILs10;)V
-
-    .line 13
-    .line 14
-    .line 15
     return-void
 .end method
 
 
 # virtual methods
-.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 7
-
-    .line 1
-    move-object v6, p1
-
-    .line 2
-    check-cast v6, Ls10;
-
-    .line 3
-    .line 4
-    new-instance v0, Lvf;
-
-    .line 5
-    .line 6
-    iget-object v4, p0, Lvf;->kk:Ljava/lang/String;
-
-    .line 7
-    .line 8
-    iget-object v5, p0, Lvf;->ll:Ljava/lang/String;
-
-    .line 9
-    .line 10
-    iget-object v1, p0, Lvf;->h:Lxf;
-
-    .line 11
-    .line 12
-    iget-object v2, p0, Lvf;->ii:Lcom/android/billingclient/api/Purchase;
-
-    .line 13
-    .line 14
-    iget-object v3, p0, Lvf;->jj:Ljava/lang/String;
-
-    .line 15
-    .line 16
-    invoke-direct/range {v0 .. v6}, Lvf;-><init>(Lxf;Lcom/android/billingclient/api/Purchase;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ls10;)V
-
-    .line 17
-    .line 18
-    .line 19
-    sget-object p0, Lzb2;->a:Lzb2;
-
-    .line 20
-    .line 21
-    invoke-virtual {v0, p0}, Lvf;->kk(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object p0
-
-    .line 25
-    return-object p0
-.end method
-
 .method public final kk(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 6
+    .locals 1
 
     .line 1
-    iget-boolean v0, p0, Lvf;->g:Z
+    iput-object p1, p0, Lvf;->ii:Ljava/lang/Object;
 
     .line 2
     .line 3
-    const/4 v1, 0x1
+    iget p1, p0, Lvf;->kk:I
 
     .line 4
-    if-eqz v0, :cond_1
-
     .line 5
-    .line 6
-    if-ne v0, v1, :cond_0
+    const/high16 v0, -0x80000000
 
+    .line 6
     .line 7
+    or-int/2addr p1, v0
+
     .line 8
-    invoke-static {p1}, Ljk2;->h3(Ljava/lang/Object;)V
+    iput p1, p0, Lvf;->kk:I
 
     .line 9
     .line 10
-    .line 11
-    goto :goto_0
+    iget-object p1, p0, Lvf;->jj:Lzf;
 
+    .line 11
     .line 12
-    :cond_0
-    const-string p0, "call to \'resume\' before \'invoke\' with coroutine"
+    const/4 v0, 0x0
 
     .line 13
-    .line 14
-    invoke-static {p0}, Lm40;->f(Ljava/lang/String;)V
+    invoke-virtual {p1, v0, v0, p0}, Lzf;->qq(Ljava/lang/String;Ljava/lang/String;Lu10;)Ljava/lang/Object;
 
+    .line 14
     .line 15
     .line 16
-    .line 17
-    const/4 p0, 0x0
-
-    .line 18
-    return-object p0
-
-    .line 19
-    :cond_1
-    invoke-static {p1}, Ljk2;->h3(Ljava/lang/Object;)V
-
-    .line 20
-    .line 21
-    .line 22
-    iput-boolean v1, p0, Lvf;->g:Z
-
-    .line 23
-    .line 24
-    sget-object p1, Lxf;->a0:Ljava/util/Set;
-
-    .line 25
-    .line 26
-    iget-object v0, p0, Lvf;->h:Lxf;
-
-    .line 27
-    .line 28
-    iget-object v1, p0, Lvf;->ii:Lcom/android/billingclient/api/Purchase;
-
-    .line 29
-    .line 30
-    iget-object v2, p0, Lvf;->jj:Ljava/lang/String;
-
-    .line 31
-    .line 32
-    iget-object v3, p0, Lvf;->kk:Ljava/lang/String;
-
-    .line 33
-    .line 34
-    iget-object v4, p0, Lvf;->ll:Ljava/lang/String;
-
-    .line 35
-    .line 36
-    move-object v5, p0
-
-    .line 37
-    invoke-virtual/range {v0 .. v5}, Lxf;->vv(Lcom/android/billingclient/api/Purchase;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lt10;)Ljava/lang/Object;
-
-    .line 38
-    .line 39
-    .line 40
     move-result-object p0
 
-    .line 41
-    sget-object p1, Lw20;->c:Lw20;
-
-    .line 42
-    .line 43
-    if-ne p0, p1, :cond_2
-
-    .line 44
-    .line 45
-    return-object p1
-
-    .line 46
-    :cond_2
-    :goto_0
-    sget-object p0, Lzb2;->a:Lzb2;
-
-    .line 47
-    .line 48
+    .line 17
     return-object p0
 .end method

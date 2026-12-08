@@ -1,29 +1,52 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class dc0 {
-    public static final dc0 c;
-    public static final dc0 d;
-    public static final /* synthetic */ dc0[] e;
+    public final String a;
+    public final String b;
+    public final zc0 c;
+    public final tb0 d;
+    public final String e;
 
-    static {
-        dc0 dc0Var = new dc0("CHESS", 0);
-        c = dc0Var;
-        dc0 dc0Var2 = new dc0("DRAUGHTS", 1);
-        d = dc0Var2;
-        dc0[] dc0VarArr = {dc0Var, dc0Var2};
-        e = dc0VarArr;
-        r40.qq(dc0VarArr);
+    public dc0(String str, String str2, zc0 zc0Var, tb0 tb0Var, String str3) {
+        this.a = str;
+        this.b = str2;
+        this.c = zc0Var;
+        this.d = tb0Var;
+        this.e = str3;
+        if ((tb0Var == null) == (str3 != null)) {
+            return;
+        }
+        n40.qq("an entry has capabilities or a problem");
+        throw null;
     }
 
-    public static dc0 valueOf(String str) {
-        return (dc0) Enum.valueOf(dc0.class, str);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof dc0)) {
+            return false;
+        }
+        dc0 dc0Var = (dc0) obj;
+        return zq0.a(this.a, dc0Var.a) && zq0.a(this.b, dc0Var.b) && this.c == dc0Var.c && zq0.a(this.d, dc0Var.d) && zq0.a(this.e, dc0Var.e);
     }
 
-    public static dc0[] values() {
-        return (dc0[]) e.clone();
+    public final int hashCode() {
+        int iHashCode = (this.c.hashCode() + vj0.f(this.a.hashCode() * 31, 31, this.b)) * 31;
+        tb0 tb0Var = this.d;
+        int iHashCode2 = (iHashCode + (tb0Var == null ? 0 : tb0Var.hashCode())) * 31;
+        String str = this.e;
+        return iHashCode2 + (str != null ? str.hashCode() : 0);
+    }
+
+    public final String toString() {
+        StringBuilder sbSs = vj0.ss("EngineEntry(id=", this.a, ", name=", this.b, ", source=");
+        sbSs.append(this.c);
+        sbSs.append(", caps=");
+        sbSs.append(this.d);
+        sbSs.append(", problem=");
+        return ty1.pp(sbSs, this.e, ")");
     }
 }

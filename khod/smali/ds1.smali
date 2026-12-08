@@ -1,122 +1,88 @@
-.class public final Lds1;
-.super Luu;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public abstract Lds1;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Landroid/os/Parcelable;
 
 
-# instance fields
-.field public e:I
-
-.field public f:I
-
-.field public final synthetic g:Les1;
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lds1;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # direct methods
-.method public constructor <init>(Les1;)V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lo0;
 
     .line 2
     .line 3
+    const/16 v1, 0x12
+
     .line 4
-    iput-object p1, p0, Lds1;->g:Les1;
-
     .line 5
-    .line 6
-    iget v0, p1, Les1;->f:I
+    invoke-direct {v0, v1}, Lo0;-><init>(B)V
 
+    .line 6
     .line 7
     .line 8
-    iput v0, p0, Lds1;->e:I
+    sput-object v0, Lds1;->CREATOR:Landroid/os/Parcelable$Creator;
 
     .line 9
     .line 10
-    iget p1, p1, Les1;->e:I
-
-    .line 11
-    .line 12
-    iput p1, p0, Lds1;->f:I
-
-    .line 13
-    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()V
-    .locals 4
+.method public final describeContents()I
+    .locals 0
 
     .line 1
-    iget v0, p0, Lds1;->e:I
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 1
+
+    .line 1
+    check-cast p0, Lan2;
 
     .line 2
     .line 3
-    if-nez v0, :cond_0
+    iget-object p2, p0, Lan2;->c:Landroid/app/PendingIntent;
 
     .line 4
     .line 5
-    const/4 v0, 0x2
+    const/4 v0, 0x0
 
     .line 6
-    iput-byte v0, p0, Luu;->c:B
+    invoke-virtual {p1, p2, v0}, Landroid/os/Parcel;->writeParcelable(Landroid/os/Parcelable;I)V
 
     .line 7
     .line 8
-    return-void
-
     .line 9
-    :cond_0
-    iget-object v1, p0, Lds1;->g:Les1;
+    iget-boolean p0, p0, Lan2;->d:Z
 
     .line 10
     .line 11
-    iget-object v2, v1, Les1;->c:[Ljava/lang/Object;
+    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
 
     .line 12
     .line 13
-    iget v3, p0, Lds1;->f:I
-
     .line 14
-    .line 15
-    aget-object v2, v2, v3
-
-    .line 16
-    .line 17
-    iput-object v2, p0, Luu;->d:Ljava/lang/Object;
-
-    .line 18
-    .line 19
-    const/4 v2, 0x1
-
-    .line 20
-    iput-byte v2, p0, Luu;->c:B
-
-    .line 21
-    .line 22
-    add-int/2addr v3, v2
-
-    .line 23
-    iget v1, v1, Les1;->d:I
-
-    .line 24
-    .line 25
-    rem-int/2addr v3, v1
-
-    .line 26
-    iput v3, p0, Lds1;->f:I
-
-    .line 27
-    .line 28
-    add-int/lit8 v0, v0, -0x1
-
-    .line 29
-    .line 30
-    iput v0, p0, Lds1;->e:I
-
-    .line 31
-    .line 32
     return-void
 .end method

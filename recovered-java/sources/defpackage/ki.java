@@ -1,32 +1,64 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
-/* JADX INFO: loaded from: classes.dex */
-public final class ki {
-    public final boolean a;
-    public final li b;
+import android.content.SharedPreferences;
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.List;
 
-    public ki(boolean z, li liVar) {
-        this.a = z;
-        this.b = liVar;
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class ki {
+    public static final List a = vy.h3("alertDanger", "alertLoose", "alertCapture");
+
+    public static ArrayList a() {
+        ji[] jiVarArrValues = ji.values();
+        ArrayList arrayList = new ArrayList();
+        for (ji jiVar : jiVarArrValues) {
+            List list = a;
+            ArrayList arrayList2 = new ArrayList(wy.j1(list, 10));
+            Iterator it = list.iterator();
+            while (it.hasNext()) {
+                arrayList2.add(c((String) it.next(), jiVar));
+            }
+            bz.go(arrayList, arrayList2);
+        }
+        return arrayList;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof ki)) {
+    public static boolean b(SharedPreferences sharedPreferences, String str, ji jiVar) {
+        sharedPreferences.getClass();
+        str.getClass();
+        return sharedPreferences.getBoolean(c(str, jiVar), sharedPreferences.getBoolean(str, !z1.a.contains(str)));
+    }
+
+    public static String c(String str, ji jiVar) {
+        str.getClass();
+        jiVar.getClass();
+        return ty1.mm(str, ".", jiVar.c);
+    }
+
+    public static boolean d(SharedPreferences sharedPreferences, ji jiVar) {
+        sharedPreferences.getClass();
+        List list = a;
+        if (list != null && list.isEmpty()) {
             return false;
         }
-        ki kiVar = (ki) obj;
-        return this.a == kiVar.a && this.b == kiVar.b;
+        Iterator it = list.iterator();
+        while (it.hasNext()) {
+            if (b(sharedPreferences, (String) it.next(), jiVar)) {
+                return true;
+            }
+        }
+        return false;
     }
 
-    public final int hashCode() {
-        return this.b.hashCode() + (Boolean.hashCode(this.a) * 31);
-    }
-
-    public final String toString() {
-        return "BookMatch(inBook=" + this.a + ", rights=" + this.b + ")";
+    public static void e(SharedPreferences sharedPreferences, ji jiVar, boolean z) {
+        sharedPreferences.getClass();
+        SharedPreferences.Editor editorEdit = sharedPreferences.edit();
+        Iterator it = a.iterator();
+        while (it.hasNext()) {
+            editorEdit.putBoolean(c((String) it.next(), jiVar), z);
+        }
+        editorEdit.apply();
     }
 }

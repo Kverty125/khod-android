@@ -1,102 +1,212 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import java.lang.reflect.InvocationTargetException;
+import java.lang.reflect.Method;
+import java.nio.charset.Charset;
+import java.util.Map;
+import java.util.concurrent.ConcurrentHashMap;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class hr2 implements mr2 {
-    public final xp2 a;
-    public final gt1 b;
+public abstract class hr2 extends rq2 {
+    private static final Map zzb = new ConcurrentHashMap();
+    protected ls2 zzc;
+    private int zzd;
 
-    public hr2(gt1 gt1Var, xp2 xp2Var) {
-        lm1 lm1Var = kq2.a;
-        this.b = gt1Var;
-        this.a = xp2Var;
+    public hr2() {
+        this.zza = 0;
+        this.zzd = -1;
+        this.zzc = ls2.f;
     }
 
-    @Override // defpackage.mr2
-    public final void a(Object obj) {
-        this.b.getClass();
-        rr2 rr2Var = ((nq2) obj).zzc;
-        if (rr2Var.e) {
-            rr2Var.e = false;
+    public static void f(Class cls, hr2 hr2Var) {
+        hr2Var.e();
+        zzb.put(cls, hr2Var);
+    }
+
+    public static final boolean ii(hr2 hr2Var, boolean z) {
+        byte bByteValue = ((Byte) hr2Var.jj(1)).byteValue();
+        if (bByteValue == 1) {
+            return true;
         }
-        lm1 lm1Var = kq2.a;
-        obj.getClass();
-        throw new ClassCastException();
+        if (bByteValue == 0) {
+            return false;
+        }
+        boolean zH = ds2.c.a(hr2Var.getClass()).h(hr2Var);
+        if (z) {
+            hr2Var.jj(2);
+        }
+        return zH;
     }
 
-    @Override // defpackage.mr2
-    public final void b(Object obj, Object obj2) {
-        nr2.pp(obj, obj2);
+    public static hr2 mm(Class cls) {
+        Map map = zzb;
+        hr2 hr2Var = (hr2) map.get(cls);
+        if (hr2Var == null) {
+            try {
+                Class.forName(cls.getName(), true, cls.getClassLoader());
+                hr2Var = (hr2) map.get(cls);
+            } catch (ClassNotFoundException e) {
+                throw new IllegalStateException("Class initialization cannot fail.", e);
+            }
+        }
+        if (hr2Var != null) {
+            return hr2Var;
+        }
+        try {
+            hr2 hr2Var2 = (hr2) ((hr2) ns2.a.allocateInstance(cls)).jj(6);
+            if (hr2Var2 == null) {
+                throw new IllegalStateException();
+            }
+            map.put(cls, hr2Var2);
+            return hr2Var2;
+        } catch (InstantiationException e2) {
+            throw new IllegalStateException(e2);
+        }
     }
 
-    @Override // defpackage.mr2
-    public final int c(nq2 nq2Var) {
-        rr2 rr2Var = nq2Var.zzc;
-        int i = rr2Var.d;
-        if (i != -1) {
+    public static Object oo(Method method, hr2 hr2Var, Object... objArr) {
+        try {
+            return method.invoke(hr2Var, objArr);
+        } catch (IllegalAccessException e) {
+            throw new RuntimeException("Couldn't use Java reflection to implement protocol message reflection.", e);
+        } catch (InvocationTargetException e2) {
+            Throwable cause = e2.getCause();
+            if (cause instanceof RuntimeException) {
+                throw ((RuntimeException) cause);
+            }
+            if (cause instanceof Error) {
+                throw ((Error) cause);
+            }
+            throw new RuntimeException("Unexpected exception thrown by generated accessor method.", cause);
+        }
+    }
+
+    @Override // defpackage.rq2
+    public final void a(yq2 yq2Var) {
+        gs2 gs2VarA = ds2.c.a(getClass());
+        d71 d71Var = yq2Var.a;
+        if (d71Var == null) {
+            d71Var = new d71();
+            Charset charset = or2.a;
+            d71Var.c = yq2Var;
+            yq2Var.a = d71Var;
+        }
+        gs2VarA.ii(this, d71Var);
+    }
+
+    @Override // defpackage.rq2
+    public final int c(gs2 gs2Var) {
+        if (h()) {
+            int iC = gs2Var.c(this);
+            if (iC >= 0) {
+                return iC;
+            }
+            n40.f(vj0.nn("serialized size must be non-negative, was ", iC));
+            return 0;
+        }
+        int i = this.zzd & Integer.MAX_VALUE;
+        if (i != Integer.MAX_VALUE) {
             return i;
         }
-        int iWw = 0;
-        for (int i2 = 0; i2 < rr2Var.a; i2++) {
-            int i3 = rr2Var.b[i2] >>> 3;
-            cq2 cq2Var = (cq2) rr2Var.c[i2];
-            int iNn = eq2.nn(8) << 1;
-            int iNn2 = eq2.nn(i3) + eq2.nn(16);
-            int iNn3 = eq2.nn(24);
-            int iE = cq2Var.e();
-            iWw += iNn + iNn2 + uj0.ww(iE, iE, iNn3);
+        int iC2 = gs2Var.c(this);
+        if (iC2 >= 0) {
+            this.zzd = (this.zzd & Integer.MIN_VALUE) | iC2;
+            return iC2;
         }
-        rr2Var.d = iWw;
-        return iWw;
+        n40.f(vj0.nn("serialized size must be non-negative, was ", iC2));
+        return 0;
     }
 
-    @Override // defpackage.mr2
-    public final nq2 d() {
-        xp2 xp2Var = this.a;
-        if (xp2Var instanceof nq2) {
-            return ((nq2) xp2Var).nn();
+    @Override // defpackage.rq2
+    public final int d() {
+        if (h()) {
+            int iC = ds2.c.a(getClass()).c(this);
+            if (iC >= 0) {
+                return iC;
+            }
+            n40.f(vj0.nn("serialized size must be non-negative, was ", iC));
+            return 0;
         }
-        mq2 mq2Var = (mq2) ((nq2) xp2Var).jj(5);
-        boolean zH = mq2Var.d.h();
-        nq2 nq2Var = mq2Var.d;
-        if (!zH) {
-            return nq2Var;
+        int i = this.zzd & Integer.MAX_VALUE;
+        if (i != Integer.MAX_VALUE) {
+            return i;
         }
-        nq2Var.getClass();
-        jr2.c.a(nq2Var.getClass()).a(nq2Var);
-        nq2Var.e();
-        return mq2Var.d;
-    }
-
-    @Override // defpackage.mr2
-    public final int e(nq2 nq2Var) {
-        return nq2Var.zzc.hashCode();
-    }
-
-    @Override // defpackage.mr2
-    public final void f(Object obj, byte[] bArr, int i, int i2, ta taVar) {
-        nq2 nq2Var = (nq2) obj;
-        if (nq2Var.zzc == rr2.f) {
-            nq2Var.zzc = rr2.b();
+        int iC2 = ds2.c.a(getClass()).c(this);
+        if (iC2 >= 0) {
+            this.zzd = (this.zzd & Integer.MIN_VALUE) | iC2;
+            return iC2;
         }
-        obj.getClass();
-        throw new ClassCastException();
+        n40.f(vj0.nn("serialized size must be non-negative, was ", iC2));
+        return 0;
     }
 
-    @Override // defpackage.mr2
-    public final boolean g(nq2 nq2Var, nq2 nq2Var2) {
-        return nq2Var.zzc.equals(nq2Var2.zzc);
+    public final void e() {
+        this.zzd &= Integer.MAX_VALUE;
     }
 
-    @Override // defpackage.mr2
-    public final boolean h(Object obj) {
-        obj.getClass();
-        throw new ClassCastException();
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj == null || getClass() != obj.getClass()) {
+            return false;
+        }
+        return ds2.c.a(getClass()).g(this, (hr2) obj);
     }
 
-    @Override // defpackage.mr2
-    public final void ii(Object obj, y61 y61Var) {
-        obj.getClass();
-        throw new ClassCastException();
+    public final void g() {
+        this.zzd = (this.zzd & Integer.MIN_VALUE) | Integer.MAX_VALUE;
+    }
+
+    public final boolean h() {
+        return (this.zzd & Integer.MIN_VALUE) != 0;
+    }
+
+    public final int hashCode() {
+        if (h()) {
+            return ds2.c.a(getClass()).e(this);
+        }
+        int i = this.zza;
+        if (i != 0) {
+            return i;
+        }
+        int iE = ds2.c.a(getClass()).e(this);
+        this.zza = iE;
+        return iE;
+    }
+
+    public abstract Object jj(int i);
+
+    public final gr2 kk() {
+        return (gr2) jj(5);
+    }
+
+    public final gr2 ll() {
+        gr2 gr2Var = (gr2) jj(5);
+        if (!gr2Var.c.equals(this)) {
+            if (!gr2Var.d.h()) {
+                hr2 hr2VarNn = gr2Var.c.nn();
+                ds2.c.a(hr2VarNn.getClass()).b(hr2VarNn, gr2Var.d);
+                gr2Var.d = hr2VarNn;
+            }
+            hr2 hr2Var = gr2Var.d;
+            ds2.c.a(hr2Var.getClass()).b(hr2Var, this);
+        }
+        return gr2Var;
+    }
+
+    public final hr2 nn() {
+        return (hr2) jj(4);
+    }
+
+    public final String toString() {
+        String string = super.toString();
+        char[] cArr = zr2.a;
+        StringBuilder sb = new StringBuilder();
+        sb.append("# ");
+        sb.append(string);
+        zr2.c(this, sb, 0);
+        return sb.toString();
     }
 }

@@ -1,34 +1,34 @@
 package defpackage;
 
-import android.app.Notification;
-import android.content.Context;
-import android.content.res.Resources;
-import android.graphics.Insets;
+import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class r7 {
-    public static String a(Context context) {
-        return context.getOpPackageName();
+public final class r7 {
+    public final long a;
+    public final ArrayList b;
+
+    public r7(long j, ArrayList arrayList) {
+        this.a = j;
+        this.b = arrayList;
     }
 
-    public static Insets b(int i, int i2, int i3, int i4) {
-        return Insets.of(i, i2, i3, i4);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof r7)) {
+            return false;
+        }
+        r7 r7Var = (r7) obj;
+        return this.a == r7Var.a && this.b.equals(r7Var.b);
     }
 
-    public static void c(Resources.Theme theme) {
-        theme.rebase();
+    public final int hashCode() {
+        return this.b.hashCode() + (Long.hashCode(this.a) * 31);
     }
 
-    public static void d(Notification.Builder builder, boolean z) {
-        builder.setAllowSystemGeneratedContextualActions(z);
-    }
-
-    public static void e(Notification.Builder builder) {
-        builder.setBubbleMetadata(null);
-    }
-
-    public static void f(Notification.Action.Builder builder) {
-        builder.setContextual(false);
+    public final String toString() {
+        return "Reply(latest=" + this.a + ", notices=" + this.b + ")";
     }
 }

@@ -14,84 +14,84 @@ import android.widget.TextView;
 import androidx.activity.EdgeToEdge;
 import com.aero.khod.R;
 import com.chess.assistant.play.FeedbackStudyActivity;
-import defpackage.bx0;
-import defpackage.cv1;
-import defpackage.de2;
-import defpackage.dw0;
-import defpackage.ev1;
-import defpackage.gk0;
-import defpackage.gq1;
-import defpackage.gw;
-import defpackage.ho1;
-import defpackage.i7;
-import defpackage.ig0;
-import defpackage.ih;
+import defpackage.a51;
+import defpackage.aa0;
+import defpackage.dh1;
+import defpackage.dz1;
+import defpackage.e42;
+import defpackage.e61;
+import defpackage.ex0;
+import defpackage.ff2;
+import defpackage.gw0;
+import defpackage.hk0;
+import defpackage.hw;
 import defpackage.ii;
-import defpackage.jb;
-import defpackage.kw0;
-import defpackage.l4;
-import defpackage.le2;
-import defpackage.m40;
-import defpackage.nl;
-import defpackage.o32;
-import defpackage.py1;
-import defpackage.ru0;
-import defpackage.v41;
-import defpackage.wr;
-import defpackage.y;
-import defpackage.y4;
-import defpackage.y80;
-import defpackage.yg1;
-import defpackage.yq0;
-import defpackage.z51;
-import defpackage.z90;
+import defpackage.j7;
+import defpackage.jg0;
+import defpackage.jv1;
+import defpackage.kh;
+import defpackage.lb;
+import defpackage.lv1;
+import defpackage.m4;
+import defpackage.mq1;
+import defpackage.n40;
+import defpackage.no1;
+import defpackage.nw0;
+import defpackage.pl;
+import defpackage.uu0;
+import defpackage.xe2;
+import defpackage.yr;
+import defpackage.z;
+import defpackage.z4;
+import defpackage.z80;
+import defpackage.zq0;
 import java.util.ArrayList;
 import java.util.Locale;
 import java.util.WeakHashMap;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class FeedbackStudyActivity extends l4 {
+public final class FeedbackStudyActivity extends m4 {
     public static final /* synthetic */ int e2 = 0;
     public volatile int a3;
     public Long b0;
-    public volatile bx0 b1;
-    public gw b3;
+    public volatile ex0 b1;
+    public hw b3;
     public int c0;
     public boolean c1;
     public boolean c2;
     public TextView c3;
-    public z51 d0;
+    public e61 d0;
     public TextView d1;
     public Button d2;
     public Button d3;
     public String e0;
-    public final ExecutorService a1 = Executors.newSingleThreadExecutor(new i7((byte) 8));
+    public final ExecutorService a1 = Executors.newSingleThreadExecutor(new j7((byte) 8));
     public final Handler a2 = new Handler(Looper.getMainLooper());
-    public final o32 b2 = new o32(new ig0(this, 0));
-    public final jb e1 = new jb(this, 5);
+    public final e42 b2 = new e42(new jg0(this, 0));
+    public final lb e1 = new lb(this, 5);
 
-    public static final Button vv(FeedbackStudyActivity feedbackStudyActivity, LinearLayout linearLayout, String str, gk0 gk0Var) {
+    public static final Button vv(FeedbackStudyActivity feedbackStudyActivity, LinearLayout linearLayout, String str, hk0 hk0Var) {
         Button button = new Button(feedbackStudyActivity);
         button.setText(str);
-        button.setOnClickListener(new nl(gk0Var, (byte) 3));
+        button.setOnClickListener(new pl(hk0Var, (byte) 3));
         linearLayout.addView(button, new LinearLayout.LayoutParams(0, -2, 1.0f));
         return button;
     }
 
-    @Override // defpackage.l4, android.app.Activity, android.view.ContextThemeWrapper, android.content.ContextWrapper
+    @Override // defpackage.m4, android.app.Activity, android.view.ContextThemeWrapper, android.content.ContextWrapper
     public final void attachBaseContext(Context context) {
         context.getClass();
         int i = context.getSharedPreferences("chess_prefs", 0).getBoolean("nightMode", true) ? 2 : 1;
-        if (y4.d != i) {
-            y4.kk(i);
+        if (z4.d != i) {
+            z4.kk(i);
         }
         super.attachBaseContext(context);
     }
 
-    @Override // defpackage.l4, androidx.activity.ComponentActivity, android.app.Activity
+    @Override // defpackage.m4, androidx.activity.ComponentActivity, android.app.Activity
     public final void onCreate(Bundle bundle) {
         ArrayList<String> stringArrayList;
         super.onCreate(bundle);
@@ -101,64 +101,64 @@ public final class FeedbackStudyActivity extends l4 {
             return;
         }
         this.e0 = stringExtra;
-        gq1 gq1Var = ih.a;
-        if (ih.tt(stringExtra) == null) {
+        mq1 mq1Var = kh.a;
+        if (kh.tt(stringExtra) == null) {
             finish();
             return;
         }
-        cv1 cv1Var = cv1.a;
-        cv1.f();
+        jv1 jv1Var = jv1.a;
+        jv1.f();
         final byte b = 1;
-        this.b0 = Long.valueOf(cv1.b.a(true));
+        this.b0 = Long.valueOf(jv1.b.a(true));
         LinearLayout linearLayout = new LinearLayout(this);
         linearLayout.setOrientation(1);
-        z51 z51Var = new z51(this);
+        e61 e61Var = new e61(this);
         String str = this.e0;
         if (str == null) {
-            yq0.d2("fen");
+            zq0.d2("fen");
             throw null;
         }
-        z51Var.setGame(new dw0(str));
-        kw0 game = z51Var.getGame();
+        e61Var.setGame(new gw0(str));
+        nw0 game = e61Var.getGame();
         final byte b2 = 0;
-        z51Var.setFlipped(game != null && game.ii() == 1);
-        z51Var.setEnabled(false);
-        this.d0 = z51Var;
+        e61Var.setFlipped(game != null && game.ii() == 1);
+        e61Var.setEnabled(false);
+        this.d0 = e61Var;
         String string = getString(R.string.bf_study_note);
         string.getClass();
-        TextView textViewZ = z90.Z(this, string, 14.0f, 0, false, 24);
-        textViewZ.setPadding(16, 12, 16, 12);
-        this.d1 = textViewZ;
-        z51 z51Var2 = this.d0;
-        if (z51Var2 == null) {
-            yq0.d2("board");
+        TextView textViewY = aa0.Y(this, string, 14.0f, 0, false, 24);
+        textViewY.setPadding(16, 12, 16, 12);
+        this.d1 = textViewY;
+        e61 e61Var2 = this.d0;
+        if (e61Var2 == null) {
+            zq0.d2("board");
             throw null;
         }
-        linearLayout.addView(z51Var2, new LinearLayout.LayoutParams(-1, -2));
-        TextView textViewZ2 = z90.Z(this, "", 14.0f, 0, false, 24);
-        textViewZ2.setPadding(16, 8, 16, 8);
-        this.c3 = textViewZ2;
-        linearLayout.addView(textViewZ2);
+        linearLayout.addView(e61Var2, new LinearLayout.LayoutParams(-1, -2));
+        TextView textViewY2 = aa0.Y(this, "", 14.0f, 0, false, 24);
+        textViewY2.setPadding(16, 8, 16, 8);
+        this.c3 = textViewY2;
+        linearLayout.addView(textViewY2);
         TextView textView = this.d1;
         if (textView == null) {
-            yq0.d2("status");
+            zq0.d2("status");
             throw null;
         }
         linearLayout.addView(textView);
         LinearLayout linearLayout2 = new LinearLayout(this);
         String string2 = getString(R.string.teacher_demo_previous);
         string2.getClass();
-        vv(this, linearLayout2, string2, new ig0(this, b));
+        vv(this, linearLayout2, string2, new jg0(this, b));
         String string3 = getString(R.string.bf_play);
         string3.getClass();
-        this.d2 = vv(this, linearLayout2, string3, new ig0(this, (byte) 2));
+        this.d2 = vv(this, linearLayout2, string3, new jg0(this, (byte) 2));
         String string4 = getString(R.string.teacher_demo_next);
         string4.getClass();
-        vv(this, linearLayout2, string4, new ig0(this, (byte) 3));
+        vv(this, linearLayout2, string4, new jg0(this, (byte) 3));
         linearLayout.addView(linearLayout2);
         Button button = new Button(this);
         button.setText(getString(R.string.bf_balance));
-        button.setOnClickListener(new View.OnClickListener(this) { // from class: jg0
+        button.setOnClickListener(new View.OnClickListener(this) { // from class: kg0
             public final /* synthetic */ FeedbackStudyActivity d;
 
             {
@@ -172,19 +172,19 @@ public final class FeedbackStudyActivity extends l4 {
                 switch (b3) {
                     case 0:
                         int i = FeedbackStudyActivity.e2;
-                        x51 x51Var = new x51(feedbackStudyActivity);
+                        c61 c61Var = new c61(feedbackStudyActivity);
                         String stringExtra2 = feedbackStudyActivity.getIntent().getStringExtra("game");
                         if (stringExtra2 == null) {
                             stringExtra2 = "feedback-study";
                         }
-                        if (x51Var.e(feedbackStudyActivity, stringExtra2, false)) {
+                        if (c61Var.e(feedbackStudyActivity, stringExtra2, false)) {
                             feedbackStudyActivity.xx();
                             feedbackStudyActivity.b3 = null;
                             feedbackStudyActivity.c0 = 0;
                             feedbackStudyActivity.ww();
                             Button button2 = feedbackStudyActivity.d3;
                             if (button2 == null) {
-                                yq0.d2("start");
+                                zq0.d2("start");
                                 throw null;
                             }
                             button2.setEnabled(false);
@@ -197,60 +197,60 @@ public final class FeedbackStudyActivity extends l4 {
                                     button4.setText(R.string.bf_stop);
                                     TextView textView2 = feedbackStudyActivity.d1;
                                     if (textView2 == null) {
-                                        yq0.d2("status");
+                                        zq0.d2("status");
                                         throw null;
                                     }
                                     textView2.setText(R.string.bf_working);
                                     feedbackStudyActivity.a3++;
                                     final int i2 = feedbackStudyActivity.a3;
-                                    final boolean zC = new x51(feedbackStudyActivity).c();
-                                    i41 i41Var = i41.a;
-                                    i41.a(feedbackStudyActivity, "balance_start", new yg1[0]);
-                                    feedbackStudyActivity.a1.execute(new Runnable() { // from class: fg0
+                                    final boolean zC = new c61(feedbackStudyActivity).c();
+                                    n41 n41Var = n41.a;
+                                    n41.a(feedbackStudyActivity, "balance_start", new dh1[0]);
+                                    feedbackStudyActivity.a1.execute(new Runnable() { // from class: gg0
                                         @Override // java.lang.Runnable
                                         public final void run() {
-                                            Object or1Var;
+                                            Object ur1Var;
                                             final FeedbackStudyActivity feedbackStudyActivity2 = feedbackStudyActivity;
                                             final int i3 = i2;
                                             boolean z = zC;
-                                            bx0 bx0Var = feedbackStudyActivity2.b1;
-                                            if (bx0Var == null) {
+                                            ex0 ex0Var = feedbackStudyActivity2.b1;
+                                            if (ex0Var == null) {
                                                 Context applicationContext = feedbackStudyActivity2.getApplicationContext();
                                                 applicationContext.getClass();
-                                                bx0Var = new bx0(applicationContext);
-                                                feedbackStudyActivity2.b1 = bx0Var;
+                                                ex0Var = new ex0(applicationContext);
+                                                feedbackStudyActivity2.b1 = ex0Var;
                                             }
                                             final long jElapsedRealtime = SystemClock.elapsedRealtime();
                                             try {
                                                 String str2 = feedbackStudyActivity2.e0;
                                                 if (str2 == null) {
-                                                    yq0.d2("fen");
+                                                    zq0.d2("fen");
                                                     throw null;
                                                 }
-                                                or1Var = pq0.f1(str2, new gg0(i3, feedbackStudyActivity2, jElapsedRealtime), new ry(bx0Var, z, (byte) 2));
-                                                Throwable thA = pr1.a(or1Var);
+                                                ur1Var = qq0.f1(str2, new hg0(i3, feedbackStudyActivity2, jElapsedRealtime), new sy(ex0Var, z, (byte) 2));
+                                                Throwable thA = vr1.a(ur1Var);
                                                 if (thA != null && i3 == feedbackStudyActivity2.a3) {
-                                                    ((b61) feedbackStudyActivity2.b2.a()).a("hint", "chess", thA, Long.valueOf(SystemClock.elapsedRealtime() - jElapsedRealtime));
+                                                    ((g61) feedbackStudyActivity2.b2.a()).a("hint", "chess", thA, Long.valueOf(SystemClock.elapsedRealtime() - jElapsedRealtime));
                                                 }
-                                                if (or1Var instanceof or1) {
-                                                    or1Var = null;
+                                                if (ur1Var instanceof ur1) {
+                                                    ur1Var = null;
                                                 }
-                                                final zc zcVar = (zc) or1Var;
+                                                final bd bdVar = (bd) ur1Var;
                                                 if (i3 == feedbackStudyActivity2.a3) {
-                                                    if ((zcVar != null ? zcVar.b : null) == yc.g) {
-                                                        ((b61) feedbackStudyActivity2.b2.a()).a("hint", "chess", null, Long.valueOf(SystemClock.elapsedRealtime() - jElapsedRealtime));
+                                                    if ((bdVar != null ? bdVar.b : null) == ad.g) {
+                                                        ((g61) feedbackStudyActivity2.b2.a()).a("hint", "chess", null, Long.valueOf(SystemClock.elapsedRealtime() - jElapsedRealtime));
                                                     }
                                                 }
-                                                feedbackStudyActivity2.runOnUiThread(new Runnable() { // from class: hg0
+                                                feedbackStudyActivity2.runOnUiThread(new Runnable() { // from class: ig0
                                                     @Override // java.lang.Runnable
                                                     public final void run() {
                                                         String lowerCase;
-                                                        gw gwVarIi;
+                                                        hw hwVarIi;
                                                         int i4;
                                                         String strName;
                                                         int i5 = i3;
                                                         FeedbackStudyActivity feedbackStudyActivity3 = feedbackStudyActivity2;
-                                                        zc zcVar2 = zcVar;
+                                                        bd bdVar2 = bdVar;
                                                         long j = jElapsedRealtime;
                                                         if (i5 != feedbackStudyActivity3.a3 || feedbackStudyActivity3.isFinishing() || feedbackStudyActivity3.isDestroyed()) {
                                                             return;
@@ -258,36 +258,36 @@ public final class FeedbackStudyActivity extends l4 {
                                                         feedbackStudyActivity3.c2 = false;
                                                         Button button5 = feedbackStudyActivity3.d3;
                                                         if (button5 == null) {
-                                                            yq0.d2("start");
+                                                            zq0.d2("start");
                                                             throw null;
                                                         }
                                                         button5.setEnabled(true);
-                                                        i41 i41Var2 = i41.a;
-                                                        if (zcVar2 == null || (strName = zcVar2.b.name()) == null) {
+                                                        n41 n41Var2 = n41.a;
+                                                        if (bdVar2 == null || (strName = bdVar2.b.name()) == null) {
                                                             lowerCase = "error";
                                                         } else {
                                                             lowerCase = strName.toLowerCase(Locale.ROOT);
                                                             lowerCase.getClass();
                                                         }
-                                                        i41.a(feedbackStudyActivity3, "balance_end", new yg1("end", lowerCase), new yg1("moves", Integer.valueOf(zcVar2 != null ? zcVar2.a.size() : 0)), new yg1("ms", Long.valueOf(SystemClock.elapsedRealtime() - j)));
-                                                        if (zcVar2 != null) {
+                                                        n41.a(feedbackStudyActivity3, "balance_end", new dh1("end", lowerCase), new dh1("moves", Integer.valueOf(bdVar2 != null ? bdVar2.a.size() : 0)), new dh1("ms", Long.valueOf(SystemClock.elapsedRealtime() - j)));
+                                                        if (bdVar2 != null) {
                                                             String str3 = feedbackStudyActivity3.e0;
                                                             if (str3 == null) {
-                                                                yq0.d2("fen");
+                                                                zq0.d2("fen");
                                                                 throw null;
                                                             }
-                                                            gwVarIi = y80.ii(str3, zcVar2.a, ru0.ii, 16);
+                                                            hwVarIi = z80.ii(str3, bdVar2.a, uu0.ii, 16);
                                                         } else {
-                                                            gwVarIi = null;
+                                                            hwVarIi = null;
                                                         }
-                                                        feedbackStudyActivity3.b3 = gwVarIi;
+                                                        feedbackStudyActivity3.b3 = hwVarIi;
                                                         TextView textView3 = feedbackStudyActivity3.d1;
                                                         if (textView3 == null) {
-                                                            yq0.d2("status");
+                                                            zq0.d2("status");
                                                             throw null;
                                                         }
-                                                        yc ycVar = zcVar2 != null ? zcVar2.b : null;
-                                                        int i6 = ycVar == null ? -1 : kg0.a[ycVar.ordinal()];
+                                                        ad adVar = bdVar2 != null ? bdVar2.b : null;
+                                                        int i6 = adVar == null ? -1 : lg0.a[adVar.ordinal()];
                                                         if (i6 == 1 || i6 == 2) {
                                                             i4 = R.string.bf_balanced;
                                                         } else {
@@ -302,7 +302,7 @@ public final class FeedbackStudyActivity extends l4 {
                                                         feedbackStudyActivity3.c1 = true;
                                                         Button button6 = feedbackStudyActivity3.d2;
                                                         if (button6 == null) {
-                                                            yq0.d2("play");
+                                                            zq0.d2("play");
                                                             throw null;
                                                         }
                                                         button6.setText(R.string.bf_stop);
@@ -310,14 +310,14 @@ public final class FeedbackStudyActivity extends l4 {
                                                     }
                                                 });
                                             } catch (Throwable th) {
-                                                or1Var = new or1(th);
+                                                ur1Var = new ur1(th);
                                             }
                                         }
                                     });
                                     return;
                                 }
                             }
-                            yq0.d2("play");
+                            zq0.d2("play");
                             throw null;
                         }
                         return;
@@ -332,7 +332,7 @@ public final class FeedbackStudyActivity extends l4 {
         linearLayout.addView(button);
         Button button2 = new Button(this);
         button2.setText(R.string.teacher_demo_close);
-        button2.setOnClickListener(new View.OnClickListener(this) { // from class: jg0
+        button2.setOnClickListener(new View.OnClickListener(this) { // from class: kg0
             public final /* synthetic */ FeedbackStudyActivity d;
 
             {
@@ -346,19 +346,19 @@ public final class FeedbackStudyActivity extends l4 {
                 switch (b3) {
                     case 0:
                         int i = FeedbackStudyActivity.e2;
-                        x51 x51Var = new x51(feedbackStudyActivity);
+                        c61 c61Var = new c61(feedbackStudyActivity);
                         String stringExtra2 = feedbackStudyActivity.getIntent().getStringExtra("game");
                         if (stringExtra2 == null) {
                             stringExtra2 = "feedback-study";
                         }
-                        if (x51Var.e(feedbackStudyActivity, stringExtra2, false)) {
+                        if (c61Var.e(feedbackStudyActivity, stringExtra2, false)) {
                             feedbackStudyActivity.xx();
                             feedbackStudyActivity.b3 = null;
                             feedbackStudyActivity.c0 = 0;
                             feedbackStudyActivity.ww();
                             Button button3 = feedbackStudyActivity.d3;
                             if (button3 == null) {
-                                yq0.d2("start");
+                                zq0.d2("start");
                                 throw null;
                             }
                             button3.setEnabled(false);
@@ -371,60 +371,60 @@ public final class FeedbackStudyActivity extends l4 {
                                     button5.setText(R.string.bf_stop);
                                     TextView textView2 = feedbackStudyActivity.d1;
                                     if (textView2 == null) {
-                                        yq0.d2("status");
+                                        zq0.d2("status");
                                         throw null;
                                     }
                                     textView2.setText(R.string.bf_working);
                                     feedbackStudyActivity.a3++;
                                     final int i2 = feedbackStudyActivity.a3;
-                                    final boolean zC = new x51(feedbackStudyActivity).c();
-                                    i41 i41Var = i41.a;
-                                    i41.a(feedbackStudyActivity, "balance_start", new yg1[0]);
-                                    feedbackStudyActivity.a1.execute(new Runnable() { // from class: fg0
+                                    final boolean zC = new c61(feedbackStudyActivity).c();
+                                    n41 n41Var = n41.a;
+                                    n41.a(feedbackStudyActivity, "balance_start", new dh1[0]);
+                                    feedbackStudyActivity.a1.execute(new Runnable() { // from class: gg0
                                         @Override // java.lang.Runnable
                                         public final void run() {
-                                            Object or1Var;
+                                            Object ur1Var;
                                             final FeedbackStudyActivity feedbackStudyActivity2 = feedbackStudyActivity;
                                             final int i3 = i2;
                                             boolean z = zC;
-                                            bx0 bx0Var = feedbackStudyActivity2.b1;
-                                            if (bx0Var == null) {
+                                            ex0 ex0Var = feedbackStudyActivity2.b1;
+                                            if (ex0Var == null) {
                                                 Context applicationContext = feedbackStudyActivity2.getApplicationContext();
                                                 applicationContext.getClass();
-                                                bx0Var = new bx0(applicationContext);
-                                                feedbackStudyActivity2.b1 = bx0Var;
+                                                ex0Var = new ex0(applicationContext);
+                                                feedbackStudyActivity2.b1 = ex0Var;
                                             }
                                             final long jElapsedRealtime = SystemClock.elapsedRealtime();
                                             try {
                                                 String str2 = feedbackStudyActivity2.e0;
                                                 if (str2 == null) {
-                                                    yq0.d2("fen");
+                                                    zq0.d2("fen");
                                                     throw null;
                                                 }
-                                                or1Var = pq0.f1(str2, new gg0(i3, feedbackStudyActivity2, jElapsedRealtime), new ry(bx0Var, z, (byte) 2));
-                                                Throwable thA = pr1.a(or1Var);
+                                                ur1Var = qq0.f1(str2, new hg0(i3, feedbackStudyActivity2, jElapsedRealtime), new sy(ex0Var, z, (byte) 2));
+                                                Throwable thA = vr1.a(ur1Var);
                                                 if (thA != null && i3 == feedbackStudyActivity2.a3) {
-                                                    ((b61) feedbackStudyActivity2.b2.a()).a("hint", "chess", thA, Long.valueOf(SystemClock.elapsedRealtime() - jElapsedRealtime));
+                                                    ((g61) feedbackStudyActivity2.b2.a()).a("hint", "chess", thA, Long.valueOf(SystemClock.elapsedRealtime() - jElapsedRealtime));
                                                 }
-                                                if (or1Var instanceof or1) {
-                                                    or1Var = null;
+                                                if (ur1Var instanceof ur1) {
+                                                    ur1Var = null;
                                                 }
-                                                final zc zcVar = (zc) or1Var;
+                                                final bd bdVar = (bd) ur1Var;
                                                 if (i3 == feedbackStudyActivity2.a3) {
-                                                    if ((zcVar != null ? zcVar.b : null) == yc.g) {
-                                                        ((b61) feedbackStudyActivity2.b2.a()).a("hint", "chess", null, Long.valueOf(SystemClock.elapsedRealtime() - jElapsedRealtime));
+                                                    if ((bdVar != null ? bdVar.b : null) == ad.g) {
+                                                        ((g61) feedbackStudyActivity2.b2.a()).a("hint", "chess", null, Long.valueOf(SystemClock.elapsedRealtime() - jElapsedRealtime));
                                                     }
                                                 }
-                                                feedbackStudyActivity2.runOnUiThread(new Runnable() { // from class: hg0
+                                                feedbackStudyActivity2.runOnUiThread(new Runnable() { // from class: ig0
                                                     @Override // java.lang.Runnable
                                                     public final void run() {
                                                         String lowerCase;
-                                                        gw gwVarIi;
+                                                        hw hwVarIi;
                                                         int i4;
                                                         String strName;
                                                         int i5 = i3;
                                                         FeedbackStudyActivity feedbackStudyActivity3 = feedbackStudyActivity2;
-                                                        zc zcVar2 = zcVar;
+                                                        bd bdVar2 = bdVar;
                                                         long j = jElapsedRealtime;
                                                         if (i5 != feedbackStudyActivity3.a3 || feedbackStudyActivity3.isFinishing() || feedbackStudyActivity3.isDestroyed()) {
                                                             return;
@@ -432,36 +432,36 @@ public final class FeedbackStudyActivity extends l4 {
                                                         feedbackStudyActivity3.c2 = false;
                                                         Button button6 = feedbackStudyActivity3.d3;
                                                         if (button6 == null) {
-                                                            yq0.d2("start");
+                                                            zq0.d2("start");
                                                             throw null;
                                                         }
                                                         button6.setEnabled(true);
-                                                        i41 i41Var2 = i41.a;
-                                                        if (zcVar2 == null || (strName = zcVar2.b.name()) == null) {
+                                                        n41 n41Var2 = n41.a;
+                                                        if (bdVar2 == null || (strName = bdVar2.b.name()) == null) {
                                                             lowerCase = "error";
                                                         } else {
                                                             lowerCase = strName.toLowerCase(Locale.ROOT);
                                                             lowerCase.getClass();
                                                         }
-                                                        i41.a(feedbackStudyActivity3, "balance_end", new yg1("end", lowerCase), new yg1("moves", Integer.valueOf(zcVar2 != null ? zcVar2.a.size() : 0)), new yg1("ms", Long.valueOf(SystemClock.elapsedRealtime() - j)));
-                                                        if (zcVar2 != null) {
+                                                        n41.a(feedbackStudyActivity3, "balance_end", new dh1("end", lowerCase), new dh1("moves", Integer.valueOf(bdVar2 != null ? bdVar2.a.size() : 0)), new dh1("ms", Long.valueOf(SystemClock.elapsedRealtime() - j)));
+                                                        if (bdVar2 != null) {
                                                             String str3 = feedbackStudyActivity3.e0;
                                                             if (str3 == null) {
-                                                                yq0.d2("fen");
+                                                                zq0.d2("fen");
                                                                 throw null;
                                                             }
-                                                            gwVarIi = y80.ii(str3, zcVar2.a, ru0.ii, 16);
+                                                            hwVarIi = z80.ii(str3, bdVar2.a, uu0.ii, 16);
                                                         } else {
-                                                            gwVarIi = null;
+                                                            hwVarIi = null;
                                                         }
-                                                        feedbackStudyActivity3.b3 = gwVarIi;
+                                                        feedbackStudyActivity3.b3 = hwVarIi;
                                                         TextView textView3 = feedbackStudyActivity3.d1;
                                                         if (textView3 == null) {
-                                                            yq0.d2("status");
+                                                            zq0.d2("status");
                                                             throw null;
                                                         }
-                                                        yc ycVar = zcVar2 != null ? zcVar2.b : null;
-                                                        int i6 = ycVar == null ? -1 : kg0.a[ycVar.ordinal()];
+                                                        ad adVar = bdVar2 != null ? bdVar2.b : null;
+                                                        int i6 = adVar == null ? -1 : lg0.a[adVar.ordinal()];
                                                         if (i6 == 1 || i6 == 2) {
                                                             i4 = R.string.bf_balanced;
                                                         } else {
@@ -476,7 +476,7 @@ public final class FeedbackStudyActivity extends l4 {
                                                         feedbackStudyActivity3.c1 = true;
                                                         Button button7 = feedbackStudyActivity3.d2;
                                                         if (button7 == null) {
-                                                            yq0.d2("play");
+                                                            zq0.d2("play");
                                                             throw null;
                                                         }
                                                         button7.setText(R.string.bf_stop);
@@ -484,14 +484,14 @@ public final class FeedbackStudyActivity extends l4 {
                                                     }
                                                 });
                                             } catch (Throwable th) {
-                                                or1Var = new or1(th);
+                                                ur1Var = new ur1(th);
                                             }
                                         }
                                     });
                                     return;
                                 }
                             }
-                            yq0.d2("play");
+                            zq0.d2("play");
                             throw null;
                         }
                         return;
@@ -508,27 +508,27 @@ public final class FeedbackStudyActivity extends l4 {
         EdgeToEdge.enable$default(this, null, null, 3, null);
         FrameLayout frameLayout = new FrameLayout(this);
         frameLayout.addView(scrollView, new FrameLayout.LayoutParams(-1, -1));
-        m40 m40Var = new m40((byte) 20);
-        WeakHashMap weakHashMap = le2.a;
-        de2.ii(frameLayout, m40Var);
+        n40 n40Var = new n40((byte) 20);
+        WeakHashMap weakHashMap = ff2.a;
+        xe2.ii(frameLayout, n40Var);
         setContentView(frameLayout);
         ArrayList<String> stringArrayListExtra = getIntent().getStringArrayListExtra("pv");
         if (stringArrayListExtra != null) {
             String str2 = this.e0;
             if (str2 == null) {
-                yq0.d2("fen");
+                zq0.d2("fen");
                 throw null;
             }
-            this.b3 = y80.ii(str2, stringArrayListExtra, ru0.e, 64);
+            this.b3 = z80.ii(str2, stringArrayListExtra, uu0.e, 64);
             Button button3 = this.d3;
             if (button3 == null) {
-                yq0.d2("start");
+                zq0.d2("start");
                 throw null;
             }
             button3.setVisibility(8);
             TextView textView2 = this.d1;
             if (textView2 == null) {
-                yq0.d2("status");
+                zq0.d2("status");
                 throw null;
             }
             textView2.setText(getString(R.string.bf_mate_help));
@@ -536,16 +536,16 @@ public final class FeedbackStudyActivity extends l4 {
         if (bundle != null && (stringArrayList = bundle.getStringArrayList("line")) != null) {
             String str3 = this.e0;
             if (str3 == null) {
-                yq0.d2("fen");
+                zq0.d2("fen");
                 throw null;
             }
-            this.b3 = y80.ii(str3, stringArrayList, ru0.ii, 64);
+            this.b3 = z80.ii(str3, stringArrayList, uu0.ii, 64);
             int i = bundle.getInt("shown");
-            gw gwVar = this.b3;
-            this.c0 = v41.jj(i, 0, gwVar != null ? gwVar.a1() : 0);
+            hw hwVar = this.b3;
+            this.c0 = a51.jj(i, 0, hwVar != null ? hwVar.a1() : 0);
             TextView textView3 = this.d1;
             if (textView3 == null) {
-                yq0.d2("status");
+                zq0.d2("status");
                 throw null;
             }
             CharSequence charSequence = bundle.getCharSequence("status");
@@ -558,39 +558,39 @@ public final class FeedbackStudyActivity extends l4 {
         ww();
     }
 
-    @Override // defpackage.l4, android.app.Activity
+    @Override // defpackage.m4, android.app.Activity
     public final void onDestroy() {
         this.a3++;
         xx();
-        bx0 bx0Var = this.b1;
-        if (bx0Var != null) {
-            bx0Var.d0();
+        ex0 ex0Var = this.b1;
+        if (ex0Var != null) {
+            ex0Var.d0();
         }
-        this.a1.execute(new y(this, (byte) 20));
+        this.a1.execute(new z(this, (byte) 20));
         this.a1.shutdown();
         Long l = this.b0;
         if (l != null) {
             long jLongValue = l.longValue();
-            cv1 cv1Var = cv1.a;
-            cv1.f();
-            ev1 ev1Var = cv1.b;
-            ev1Var.getClass();
-            ev1Var.b(ho1.b2(Long.valueOf(jLongValue)));
+            jv1 jv1Var = jv1.a;
+            jv1.f();
+            lv1 lv1Var = jv1.b;
+            lv1Var.getClass();
+            lv1Var.b(no1.b2(Long.valueOf(jLongValue)));
         }
         this.b0 = null;
         super.onDestroy();
     }
 
-    @Override // defpackage.l4, android.app.Activity
+    @Override // defpackage.m4, android.app.Activity
     public final void onPause() {
         if (this.c2) {
             uu();
         }
         xx();
         this.a3++;
-        bx0 bx0Var = this.b1;
-        if (bx0Var != null) {
-            bx0Var.d0();
+        ex0 ex0Var = this.b1;
+        if (ex0Var != null) {
+            ex0Var.d0();
         }
         Button button = this.d3;
         if (button != null) {
@@ -599,37 +599,37 @@ public final class FeedbackStudyActivity extends l4 {
         Long l = this.b0;
         if (l != null) {
             long jLongValue = l.longValue();
-            cv1 cv1Var = cv1.a;
-            cv1.f();
-            ev1 ev1Var = cv1.b;
-            ev1Var.getClass();
-            ev1Var.b(ho1.b2(Long.valueOf(jLongValue)));
+            jv1 jv1Var = jv1.a;
+            jv1.f();
+            lv1 lv1Var = jv1.b;
+            lv1Var.getClass();
+            lv1Var.b(no1.b2(Long.valueOf(jLongValue)));
         }
         this.b0 = null;
         super.onPause();
     }
 
-    @Override // defpackage.l4, android.app.Activity
+    @Override // defpackage.m4, android.app.Activity
     public final void onResume() {
         super.onResume();
         if (this.b0 == null) {
-            cv1 cv1Var = cv1.a;
-            cv1.f();
-            this.b0 = Long.valueOf(cv1.b.a(true));
+            jv1 jv1Var = jv1.a;
+            jv1.f();
+            this.b0 = Long.valueOf(jv1.b.a(true));
         }
     }
 
     @Override // androidx.activity.ComponentActivity, android.app.Activity
     public final void onSaveInstanceState(Bundle bundle) {
         bundle.getClass();
-        gw gwVar = this.b3;
-        if (gwVar != null) {
-            bundle.putStringArrayList("line", new ArrayList<>(gwVar.f));
+        hw hwVar = this.b3;
+        if (hwVar != null) {
+            bundle.putStringArrayList("line", new ArrayList<>(hwVar.f));
         }
         bundle.putInt("shown", this.c0);
         TextView textView = this.d1;
         if (textView == null) {
-            yq0.d2("status");
+            zq0.d2("status");
             throw null;
         }
         bundle.putCharSequence("status", textView.getText());
@@ -638,21 +638,21 @@ public final class FeedbackStudyActivity extends l4 {
 
     public final void uu() {
         this.a3++;
-        bx0 bx0Var = this.b1;
-        if (bx0Var != null) {
-            bx0Var.d0();
+        ex0 ex0Var = this.b1;
+        if (ex0Var != null) {
+            ex0Var.d0();
         }
         this.c2 = false;
         xx();
         Button button = this.d3;
         if (button == null) {
-            yq0.d2("start");
+            zq0.d2("start");
             throw null;
         }
         button.setEnabled(true);
         TextView textView = this.d1;
         if (textView == null) {
-            yq0.d2("status");
+            zq0.d2("status");
             throw null;
         }
         textView.setText(R.string.bf_cancelled);
@@ -660,77 +660,77 @@ public final class FeedbackStudyActivity extends l4 {
     }
 
     public final void ww() {
-        kw0 dw0Var;
-        yg1 yg1Var;
+        nw0 gw0Var;
+        dh1 dh1Var;
         String string;
         int i;
-        yg1 yg1VarC;
-        gw gwVar = this.b3;
-        z51 z51Var = this.d0;
-        if (z51Var == null) {
-            yq0.d2("board");
+        dh1 dh1VarC;
+        hw hwVar = this.b3;
+        e61 e61Var = this.d0;
+        if (e61Var == null) {
+            zq0.d2("board");
             throw null;
         }
-        if (gwVar == null || (dw0Var = wr.mm(gwVar, this.c0)) == null) {
+        if (hwVar == null || (gw0Var = yr.mm(hwVar, this.c0)) == null) {
             String str = this.e0;
             if (str == null) {
-                yq0.d2("fen");
+                zq0.d2("fen");
                 throw null;
             }
-            dw0Var = new dw0(str);
+            gw0Var = new gw0(str);
         }
-        z51Var.setGame(dw0Var);
-        z51 z51Var2 = this.d0;
-        if (z51Var2 == null) {
-            yq0.d2("board");
+        e61Var.setGame(gw0Var);
+        e61 e61Var2 = this.d0;
+        if (e61Var2 == null) {
+            zq0.d2("board");
             throw null;
         }
-        if (gwVar == null || (yg1VarC = gwVar.c(this.c0)) == null) {
-            yg1Var = null;
+        if (hwVar == null || (dh1VarC = hwVar.c(this.c0)) == null) {
+            dh1Var = null;
         } else {
-            py1 py1Var = (py1) yg1VarC.c;
-            py1 py1Var2 = (py1) yg1VarC.d;
-            py1Var.getClass();
-            Integer numValueOf = Integer.valueOf((py1Var.ordinal() % 8) + ((7 - (py1Var.ordinal() / 8)) << 3));
-            py1Var2.getClass();
-            yg1Var = new yg1(numValueOf, Integer.valueOf((py1Var2.ordinal() % 8) + ((7 - (py1Var2.ordinal() / 8)) << 3)));
+            dz1 dz1Var = (dz1) dh1VarC.c;
+            dz1 dz1Var2 = (dz1) dh1VarC.d;
+            dz1Var.getClass();
+            Integer numValueOf = Integer.valueOf((dz1Var.ordinal() % 8) + ((7 - (dz1Var.ordinal() / 8)) << 3));
+            dz1Var2.getClass();
+            dh1Var = new dh1(numValueOf, Integer.valueOf((dz1Var2.ordinal() % 8) + ((7 - (dz1Var2.ordinal() / 8)) << 3)));
         }
-        z51Var2.setBestArrow(yg1Var);
-        z51 z51Var3 = this.d0;
-        if (z51Var3 == null) {
-            yq0.d2("board");
+        e61Var2.setBestArrow(dh1Var);
+        e61 e61Var3 = this.d0;
+        if (e61Var3 == null) {
+            zq0.d2("board");
             throw null;
         }
-        if (gwVar != null) {
-            string = gwVar.c3();
+        if (hwVar != null) {
+            string = hwVar.c3();
         } else {
             string = getString(R.string.bf_study_note);
             string.getClass();
         }
-        z51Var3.setContentDescription(string);
-        z51 z51Var4 = this.d0;
-        if (z51Var4 != null) {
-            z51Var4.setSummary(new ii((Object) this, (byte) 9));
-            z51 z51Var5 = this.d0;
-            if (z51Var5 != null) {
-                z51Var5.h();
+        e61Var3.setContentDescription(string);
+        e61 e61Var4 = this.d0;
+        if (e61Var4 != null) {
+            e61Var4.setSummary(new ii((Object) this, (byte) 9));
+            e61 e61Var5 = this.d0;
+            if (e61Var5 != null) {
+                e61Var5.h();
                 Button button = this.d2;
                 if (button == null) {
-                    yq0.d2("play");
+                    zq0.d2("play");
                     throw null;
                 }
-                button.setEnabled(gwVar != null || this.c2);
+                button.setEnabled(hwVar != null || this.c2);
                 TextView textView = this.c3;
                 if (textView != null) {
-                    textView.setText((gwVar == null || (i = this.c0) <= 0) ? "" : getString(R.string.teacher_demo_step, Integer.valueOf(i), Integer.valueOf(gwVar.a1()), gwVar.g.get(this.c0 - 1)));
+                    textView.setText((hwVar == null || (i = this.c0) <= 0) ? "" : getString(R.string.teacher_demo_step, Integer.valueOf(i), Integer.valueOf(hwVar.a1()), hwVar.g.get(this.c0 - 1)));
                     return;
                 } else {
-                    yq0.d2("stepLabel");
+                    zq0.d2("stepLabel");
                     throw null;
                 }
             }
         }
-        yq0.d2("board");
+        zq0.d2("board");
         throw null;
     }
 
@@ -742,7 +742,7 @@ public final class FeedbackStudyActivity extends l4 {
             if (button != null) {
                 button.setText(R.string.bf_play);
             } else {
-                yq0.d2("play");
+                zq0.d2("play");
                 throw null;
             }
         }

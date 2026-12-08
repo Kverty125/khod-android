@@ -1,37 +1,40 @@
 package defpackage;
 
 import android.content.Context;
-import androidx.work.WorkerParameters;
+import android.os.Build;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ai2 {
-    public static final String a = xx0.d("WorkerFactory");
+public final class ai2 implements Runnable {
+    public static final /* synthetic */ int ii = 0;
+    public final aw1 c = new aw1();
+    public final Context d;
+    public final oi2 e;
+    public final xv0 f;
+    public final ci2 g;
+    public final q42 h;
 
-    public static uv0 a(Context context, String str, WorkerParameters workerParameters) {
-        Class clsAsSubclass;
-        uv0 uv0Var;
-        String str2 = a;
-        try {
-            clsAsSubclass = Class.forName(str).asSubclass(uv0.class);
-        } catch (Throwable th) {
-            xx0.c().b(str2, "Invalid class: " + str, th);
-            clsAsSubclass = null;
+    static {
+        by0.d("WorkForegroundRunnable");
+    }
+
+    public ai2(Context context, oi2 oi2Var, xv0 xv0Var, ci2 ci2Var, q42 q42Var) {
+        this.d = context;
+        this.e = oi2Var;
+        this.f = xv0Var;
+        this.g = ci2Var;
+        this.h = q42Var;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        hr1 hr1Var = (hr1) this.h.f;
+        if (!this.e.qq || Build.VERSION.SDK_INT >= 31) {
+            this.c.jj(null);
+            return;
         }
-        if (clsAsSubclass != null) {
-            try {
-                uv0Var = (uv0) clsAsSubclass.getDeclaredConstructor(Context.class, WorkerParameters.class).newInstance(context, workerParameters);
-            } catch (Throwable th2) {
-                xx0.c().b(str2, "Could not instantiate " + str, th2);
-                uv0Var = null;
-            }
-        } else {
-            uv0Var = null;
-        }
-        if (uv0Var == null || !uv0Var.f) {
-            return uv0Var;
-        }
-        m40.f(fy1.oo("WorkerFactory (", ai2.class.getName(), ") returned an instance of a ListenableWorker (", str, ") which has already been invoked. createWorker() must always return a new instance of a ListenableWorker."));
-        return null;
+        aw1 aw1Var = new aw1();
+        hr1Var.execute(new ub1((Object) this, (Object) aw1Var, (byte) 12));
+        aw1Var.a(new tp2(this, aw1Var, (byte) 14, false), hr1Var);
     }
 }

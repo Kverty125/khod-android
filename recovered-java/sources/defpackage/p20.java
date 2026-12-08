@@ -1,14 +1,37 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class p20 implements l20 {
-    public final rk0 c;
-    public final l20 d;
+public final class p20 extends js0 implements sk0 {
+    public static final p20 e;
+    public static final p20 f;
+    public final /* synthetic */ byte d;
 
-    public p20(l20 l20Var, rk0 rk0Var) {
-        l20Var.getClass();
-        this.c = rk0Var;
-        this.d = l20Var instanceof p20 ? ((p20) l20Var).d : l20Var;
+    static {
+        int i = 1;
+        e = new p20(i, (byte) 0);
+        f = new p20(i, (byte) 1);
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ p20(int i, byte b) {
+        super(i);
+        this.d = b;
+    }
+
+    @Override // defpackage.sk0
+    public final Object h(Object obj) {
+        switch (this.d) {
+            case 0:
+                l20 l20Var = (l20) obj;
+                if (l20Var instanceof r20) {
+                    return (r20) l20Var;
+                }
+                return null;
+            default:
+                x00 x00Var = (x00) obj;
+                x00Var.getClass();
+                return x00Var.getClass().getSimpleName();
+        }
     }
 }

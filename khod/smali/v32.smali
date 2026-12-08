@@ -1,101 +1,85 @@
-.class public final Lv32;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public abstract Lv32;
+.super Lu10;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Ldl0;
 
 
 # instance fields
-.field public final synthetic c:B
-
-.field public final synthetic d:I
-
-.field public final synthetic e:Ljava/lang/Object;
+.field public final f:B
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;IB)V
+.method public constructor <init>(ILt10;)V
     .locals 0
 
     .line 1
-    iput-byte p3, p0, Lv32;->c:B
+    invoke-direct {p0, p2}, Lu10;-><init>(Lt10;)V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lv32;->e:Ljava/lang/Object;
-
     .line 4
+    iput-byte p1, p0, Lv32;->f:B
+
     .line 5
-    iput p2, p0, Lv32;->d:I
-
     .line 6
-    .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 8
-    .line 9
-    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 2
+.method public final b()I
+    .locals 0
 
     .line 1
-    iget-byte v0, p0, Lv32;->c:B
+    iget-byte p0, p0, Lv32;->f:B
 
     .line 2
     .line 3
-    iget v1, p0, Lv32;->d:I
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lid;->c:Lt10;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
 
     .line 4
     .line 5
-    iget-object p0, p0, Lv32;->e:Ljava/lang/Object;
+    sget-object v0, Ljq1;->a:Lkq1;
 
     .line 6
     .line 7
-    packed-switch v0, :pswitch_data_0
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 8
     .line 9
     .line 10
-    check-cast p0, Lil2;
+    invoke-static {p0}, Lkq1;->a(Ldl0;)Ljava/lang/String;
 
     .line 11
     .line 12
-    invoke-virtual {p0, v1}, Lil2;->ii(I)V
-
     .line 13
+    move-result-object p0
+
     .line 14
+    return-object p0
+
     .line 15
-    return-void
+    :cond_0
+    invoke-super {p0}, Lid;->toString()Ljava/lang/String;
 
     .line 16
-    :pswitch_0
-    check-cast p0, Landroidx/work/impl/foreground/SystemForegroundService;
-
     .line 17
     .line 18
-    iget-object p0, p0, Landroidx/work/impl/foreground/SystemForegroundService;->g:Landroid/app/NotificationManager;
+    move-result-object p0
 
     .line 19
-    .line 20
-    invoke-virtual {p0, v1}, Landroid/app/NotificationManager;->cancel(I)V
-
-    .line 21
-    .line 22
-    .line 23
-    return-void
-
-    .line 24
-    nop
-
-    .line 25
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-object p0
 .end method

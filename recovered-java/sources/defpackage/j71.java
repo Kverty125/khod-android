@@ -1,19 +1,18 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import android.view.ViewGroup;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class j71 implements k71 {
-    public static final j71 a = new j71();
+public final class j71 {
+    public int a;
+    public int b;
 
-    public final boolean equals(Object obj) {
-        return this == obj || (obj instanceof j71);
-    }
-
-    public final int hashCode() {
-        return 154632617;
-    }
-
-    public final String toString() {
-        return "Unavailable";
+    public final void a(bq1 bq1Var) {
+        ViewGroup viewGroup = bq1Var.a;
+        this.a = viewGroup.getLeft();
+        this.b = viewGroup.getTop();
+        viewGroup.getRight();
+        viewGroup.getBottom();
     }
 }

@@ -1,35 +1,22 @@
 package defpackage;
 
-import java.util.concurrent.ThreadPoolExecutor;
+import android.os.Build;
+import android.os.Handler;
+import android.os.Looper;
+import androidx.emoji2.text.EmojiCompatInitializer;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class oa0 extends yz1 {
-    public final /* synthetic */ yz1 ii;
-    public final /* synthetic */ ThreadPoolExecutor jj;
+public final class oa0 implements g50 {
+    public final /* synthetic */ nu0 c;
 
-    public oa0(yz1 yz1Var, ThreadPoolExecutor threadPoolExecutor) {
-        this.ii = yz1Var;
-        this.jj = threadPoolExecutor;
+    public oa0(EmojiCompatInitializer emojiCompatInitializer, nu0 nu0Var) {
+        this.c = nu0Var;
     }
 
-    @Override // defpackage.yz1
-    public final void d3(Throwable th) {
-        ThreadPoolExecutor threadPoolExecutor = this.jj;
-        try {
-            this.ii.d3(th);
-        } finally {
-            threadPoolExecutor.shutdown();
-        }
-    }
-
-    @Override // defpackage.yz1
-    public final void e0(a42 a42Var) {
-        ThreadPoolExecutor threadPoolExecutor = this.jj;
-        try {
-            this.ii.e0(a42Var);
-        } finally {
-            threadPoolExecutor.shutdown();
-        }
+    @Override // defpackage.g50
+    public final void f(lu0 lu0Var) {
+        (Build.VERSION.SDK_INT >= 28 ? e00.a(Looper.getMainLooper()) : new Handler(Looper.getMainLooper())).postDelayed(new bn(), 500L);
+        this.c.f(this);
     }
 }

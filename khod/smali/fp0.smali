@@ -1,328 +1,87 @@
-.class public final synthetic Lfp0;
+.class public final Lfp0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Ljava/util/concurrent/Callable;
+.implements Landroid/os/IInterface;
 
 
 # instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Lgp0;
-
-
-# direct methods
-.method public synthetic constructor <init>(Lgp0;B)V
-    .locals 0
-
-    .line 1
-    iput-byte p2, p0, Lfp0;->a:B
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Lfp0;->b:Lgp0;
-
-    .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
+.field public a:Landroid/os/IBinder;
 
 
 # virtual methods
-.method public final call()Ljava/lang/Object;
-    .locals 9
+.method public final asBinder()Landroid/os/IBinder;
+    .locals 0
 
     .line 1
-    iget-byte v0, p0, Lfp0;->a:B
+    iget-object p0, p0, Lfp0;->a:Landroid/os/IBinder;
 
     .line 2
     .line 3
-    const v1, 0x7fffffff
+    return-object p0
+.end method
 
+.method public final b([Ljava/lang/String;)V
+    .locals 2
+
+    .line 1
+    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
+
+    .line 2
+    .line 3
     .line 4
-    .line 5
-    .line 6
-    const/4 v2, 0x0
+    move-result-object v0
 
+    .line 5
+    :try_start_0
+    const-string v1, "androidx.room.IMultiInstanceInvalidationCallback"
+
+    .line 6
     .line 7
-    iget-object p0, p0, Lfp0;->b:Lgp0;
+    invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
     .line 8
     .line 9
-    packed-switch v0, :pswitch_data_0
-
     .line 10
+    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeStringArray([Ljava/lang/String;)V
+
     .line 11
     .line 12
-    iget-object p0, p0, Lgp0;->a:Landroidx/work/impl/WorkDatabase;
-
     .line 13
-    .line 14
-    invoke-virtual {p0}, Landroidx/work/impl/WorkDatabase;->ll()Lak1;
+    iget-object p0, p0, Lfp0;->a:Landroid/os/IBinder;
 
+    .line 14
     .line 15
+    const/4 p1, 0x0
+
     .line 16
+    const/4 v1, 0x1
+
     .line 17
-    move-result-object v0
+    invoke-interface {p0, v1, v0, p1, v1}, Landroid/os/IBinder;->transact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 18
-    const-string v3, "next_job_scheduler_id"
-
     .line 19
     .line 20
-    invoke-virtual {v0, v3}, Lak1;->tt(Ljava/lang/String;)Ljava/lang/Long;
+    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
     .line 21
     .line 22
     .line 23
-    move-result-object v0
+    return-void
 
     .line 24
-    if-eqz v0, :cond_0
+    :catchall_0
+    move-exception p0
 
     .line 25
-    .line 26
-    invoke-virtual {v0}, Ljava/lang/Long;->longValue()J
+    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
+    .line 26
     .line 27
     .line 28
-    .line 29
-    move-result-wide v4
-
-    .line 30
-    long-to-int v0, v4
-
-    .line 31
-    goto :goto_0
-
-    .line 32
-    :cond_0
-    move v0, v2
-
-    .line 33
-    :goto_0
-    if-ne v0, v1, :cond_1
-
-    .line 34
-    .line 35
-    move v4, v2
-
-    .line 36
-    goto :goto_1
-
-    .line 37
-    :cond_1
-    add-int/lit8 v4, v0, 0x1
-
-    .line 38
-    .line 39
-    :goto_1
-    invoke-virtual {p0}, Landroidx/work/impl/WorkDatabase;->ll()Lak1;
-
-    .line 40
-    .line 41
-    .line 42
-    move-result-object v5
-
-    .line 43
-    new-instance v6, Lzj1;
-
-    .line 44
-    .line 45
-    int-to-long v7, v4
-
-    .line 46
-    invoke-static {v7, v8}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    .line 47
-    .line 48
-    .line 49
-    move-result-object v4
-
-    .line 50
-    invoke-direct {v6, v3, v4}, Lzj1;-><init>(Ljava/lang/String;Ljava/lang/Long;)V
-
-    .line 51
-    .line 52
-    .line 53
-    invoke-virtual {v5, v6}, Lak1;->vv(Lzj1;)V
-
-    .line 54
-    .line 55
-    .line 56
-    if-ltz v0, :cond_2
-
-    .line 57
-    .line 58
-    if-gt v0, v1, :cond_2
-
-    .line 59
-    .line 60
-    move v2, v0
-
-    .line 61
-    goto :goto_2
-
-    .line 62
-    :cond_2
-    invoke-virtual {p0}, Landroidx/work/impl/WorkDatabase;->ll()Lak1;
-
-    .line 63
-    .line 64
-    .line 65
-    move-result-object p0
-
-    .line 66
-    new-instance v0, Lzj1;
-
-    .line 67
-    .line 68
-    const-wide/16 v4, 0x1
-
-    .line 69
-    .line 70
-    invoke-static {v4, v5}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    .line 71
-    .line 72
-    .line 73
-    move-result-object v1
-
-    .line 74
-    invoke-direct {v0, v3, v1}, Lzj1;-><init>(Ljava/lang/String;Ljava/lang/Long;)V
-
-    .line 75
-    .line 76
-    .line 77
-    invoke-virtual {p0, v0}, Lak1;->vv(Lzj1;)V
-
-    .line 78
-    .line 79
-    .line 80
-    :goto_2
-    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 81
-    .line 82
-    .line 83
-    move-result-object p0
-
-    .line 84
-    return-object p0
-
-    .line 85
-    :pswitch_0
-    iget-object p0, p0, Lgp0;->a:Landroidx/work/impl/WorkDatabase;
-
-    .line 86
-    .line 87
-    invoke-virtual {p0}, Landroidx/work/impl/WorkDatabase;->ll()Lak1;
-
-    .line 88
-    .line 89
-    .line 90
-    move-result-object v0
-
-    .line 91
-    const-string v3, "next_alarm_manager_id"
-
-    .line 92
-    .line 93
-    invoke-virtual {v0, v3}, Lak1;->tt(Ljava/lang/String;)Ljava/lang/Long;
-
-    .line 94
-    .line 95
-    .line 96
-    move-result-object v0
-
-    .line 97
-    if-eqz v0, :cond_3
-
-    .line 98
-    .line 99
-    invoke-virtual {v0}, Ljava/lang/Long;->longValue()J
-
-    .line 100
-    .line 101
-    .line 102
-    move-result-wide v4
-
-    .line 103
-    long-to-int v0, v4
-
-    .line 104
-    goto :goto_3
-
-    .line 105
-    :cond_3
-    move v0, v2
-
-    .line 106
-    :goto_3
-    if-eq v0, v1, :cond_4
-
-    .line 107
-    .line 108
-    add-int/lit8 v2, v0, 0x1
-
-    .line 109
-    .line 110
-    :cond_4
-    invoke-virtual {p0}, Landroidx/work/impl/WorkDatabase;->ll()Lak1;
-
-    .line 111
-    .line 112
-    .line 113
-    move-result-object p0
-
-    .line 114
-    new-instance v1, Lzj1;
-
-    .line 115
-    .line 116
-    int-to-long v4, v2
-
-    .line 117
-    invoke-static {v4, v5}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    .line 118
-    .line 119
-    .line 120
-    move-result-object v2
-
-    .line 121
-    invoke-direct {v1, v3, v2}, Lzj1;-><init>(Ljava/lang/String;Ljava/lang/Long;)V
-
-    .line 122
-    .line 123
-    .line 124
-    invoke-virtual {p0, v1}, Lak1;->vv(Lzj1;)V
-
-    .line 125
-    .line 126
-    .line 127
-    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 128
-    .line 129
-    .line 130
-    move-result-object p0
-
-    .line 131
-    return-object p0
-
-    .line 132
-    nop
-
-    .line 133
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    throw p0
 .end method

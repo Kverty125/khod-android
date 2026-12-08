@@ -1,37 +1,17 @@
 package defpackage;
 
-import android.content.DialogInterface;
-import com.chess.assistant.classroom.ClassroomActivity;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class ma implements DialogInterface.OnClickListener {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ Object d;
+public final class ma implements p91 {
+    public static final ma a = new ma();
+    public static final mg0 b = mg0.a("networkType");
+    public static final mg0 c = mg0.a("mobileSubtype");
 
-    public /* synthetic */ ma(Object obj, byte b) {
-        this.c = b;
-        this.d = obj;
-    }
-
-    @Override // android.content.DialogInterface.OnClickListener
-    public final void onClick(DialogInterface dialogInterface, int i) throws Throwable {
-        byte b = this.c;
-        Object obj = this.d;
-        switch (b) {
-            case 0:
-                ((aq1) obj).c = i;
-                break;
-            case 1:
-                int i2 = ClassroomActivity.d0;
-                ((f9) obj).a();
-                break;
-            case 2:
-                ((yp1) obj).c = true;
-                break;
-            default:
-                ((ba1) obj).a();
-                break;
-        }
+    @Override // defpackage.ob0
+    public final void a(Object obj, Object obj2) {
+        z71 z71Var = (z71) obj;
+        q91 q91Var = (q91) obj2;
+        q91Var.a(b, ((zb) z71Var).a);
+        q91Var.a(c, ((zb) z71Var).b);
     }
 }

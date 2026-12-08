@@ -1,12 +1,12 @@
 package defpackage;
 
-import android.R;
-
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class zn1 {
-    public static final int[] a = {R.attr.color, R.attr.alpha, R.attr.lStar, com.aero.khod.R.attr.alpha, com.aero.khod.R.attr.lStar};
-    public static final int[] b = {com.aero.khod.R.attr.fontProviderAuthority, com.aero.khod.R.attr.fontProviderCerts, com.aero.khod.R.attr.fontProviderFallbackQuery, com.aero.khod.R.attr.fontProviderFetchStrategy, com.aero.khod.R.attr.fontProviderFetchTimeout, com.aero.khod.R.attr.fontProviderPackage, com.aero.khod.R.attr.fontProviderQuery, com.aero.khod.R.attr.fontProviderSystemFontFamily};
-    public static final int[] c = {R.attr.font, R.attr.fontWeight, R.attr.fontStyle, R.attr.ttcIndex, R.attr.fontVariationSettings, com.aero.khod.R.attr.font, com.aero.khod.R.attr.fontStyle, com.aero.khod.R.attr.fontVariationSettings, com.aero.khod.R.attr.fontWeight, com.aero.khod.R.attr.ttcIndex};
-    public static final int[] d = {R.attr.startColor, R.attr.endColor, R.attr.type, R.attr.centerX, R.attr.centerY, R.attr.gradientRadius, R.attr.tileMode, R.attr.centerColor, R.attr.startX, R.attr.startY, R.attr.endX, R.attr.endY};
-    public static final int[] e = {R.attr.color, R.attr.offset};
+public final /* synthetic */ class zn1 extends el0 implements sk0 {
+    public static final zn1 jj = new zn1(1, yq0.class, "red", "read$red(I)Z", 0);
+
+    @Override // defpackage.sk0
+    public final Object h(Object obj) {
+        return Boolean.valueOf(qq0.d2(((Number) obj).intValue(), 2));
+    }
 }

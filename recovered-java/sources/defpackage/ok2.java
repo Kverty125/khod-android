@@ -1,27 +1,23 @@
 package defpackage;
 
-import java.util.Objects;
+import android.content.Context;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class ok2 extends cl2 {
-    public final /* synthetic */ pk2 d;
+public final class ok2 implements al2 {
+    public final zk2 c;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ok2(pk2 pk2Var, z42 z42Var) {
-        super(z42Var);
-        Objects.requireNonNull(pk2Var);
-        this.d = pk2Var;
+    public ok2(Context context) {
+        zk2 zk2VarB = zk2.b(new ri2(new s0(context), zk2.b(z80.d), new rm1()));
+        this.c = zk2.b(new ii2(zk2VarB, zk2.b(new ok2(zk2VarB))));
     }
 
-    @Override // defpackage.cl2
-    public final void a(Exception exc) {
-        if (!(exc instanceof wj2)) {
-            super.a(exc);
-        } else if (pk2.d(this.d)) {
-            super.a(new zy1(-2, exc));
-        } else {
-            super.a(new zy1(-9, exc));
-        }
+    @Override // defpackage.al2
+    public final /* bridge */ /* synthetic */ Object a() {
+        return new nl2((jl2) this.c.a());
+    }
+
+    public ok2(zk2 zk2Var) {
+        this.c = zk2Var;
     }
 }

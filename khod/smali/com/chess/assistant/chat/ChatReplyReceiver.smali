@@ -1,6 +1,6 @@
 .class public final Lcom/chess/assistant/chat/ChatReplyReceiver;
 .super Landroid/content/BroadcastReceiver;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # static fields
@@ -56,7 +56,7 @@
 
     .line 16
     .line 17
-    new-instance v0, Lv4;
+    new-instance v0, Lw4;
 
     .line 18
     .line 19
@@ -64,7 +64,7 @@
 
     .line 20
     .line 21
-    invoke-direct {v0, p1, p0, v1}, Lv4;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v0, p1, p0, v1}, Lw4;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 22
     .line 23

@@ -1,90 +1,53 @@
 package defpackage;
 
-import android.content.Context;
-import android.graphics.Rect;
-import com.google.android.gms.common.internal.a;
-import java.util.LinkedHashMap;
-import java.util.Map;
+import java.net.URL;
+import java.util.ArrayList;
+import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class kq implements hd {
-    public boolean c;
-    public final Object d;
-    public final Object e;
-    public final Object f;
-    public final Object g;
-    public final Object h;
+public final class kq {
+    public int a;
+    public long b;
+    public Object c;
 
-    public kq(String str, Rect rect, String str2, boolean z, String str3, String str4) {
-        str.getClass();
-        str2.getClass();
-        str3.getClass();
-        str4.getClass();
-        this.d = str;
-        this.h = rect;
-        this.e = str2;
-        this.c = z;
-        this.f = str3;
-        this.g = str4;
+    public kq(int i, URL url, long j) {
+        this.a = i;
+        this.c = url;
+        this.b = j;
     }
 
-    public final int a() {
-        LinkedHashMap linkedHashMap = (LinkedHashMap) this.h;
-        int i = 0;
-        for (Map.Entry entry : x01.i0(linkedHashMap).entrySet()) {
-            Object key = entry.getKey();
-            tg1 tg1Var = (tg1) entry.getValue();
-            if (!tg1Var.b && linkedHashMap.get(key) == tg1Var) {
-                try {
-                    ((a8) this.d).g(key, tg1Var.a);
-                    tg1Var.b = true;
-                    i++;
-                } catch (Throwable th) {
-                    ((i1) this.g).h(th);
-                }
+    public final boolean a(ArrayList arrayList, int i, long j) {
+        Object next;
+        int iIntValue;
+        int iIntValue2;
+        ArrayList arrayList2 = (ArrayList) this.c;
+        if (arrayList2 == null || arrayList.size() > arrayList2.size() + 2) {
+            return false;
+        }
+        Iterator it = vy.h1(arrayList).iterator();
+        do {
+            sq0 sq0Var = (sq0) it;
+            if (!sq0Var.e) {
+                next = null;
+                break;
             }
+            next = sq0Var.next();
+            iIntValue2 = ((Number) next).intValue();
+            if (iIntValue2 >= arrayList2.size()) {
+                break;
+            }
+        } while (zq0.a(arrayList.get(iIntValue2), arrayList2.get(iIntValue2)));
+        Integer num = (Integer) next;
+        if (num == null || (iIntValue = num.intValue()) < arrayList2.size() - 2 || i < iIntValue) {
+            return false;
         }
-        return i;
-    }
-
-    public final void b(l00 l00Var) {
-        il2 il2Var = (il2) ((pn0) this.h).jj.get((b4) this.e);
-        if (il2Var != null) {
-            ho1.f(il2Var.kk.mm);
-            a aVar = il2Var.b;
-            aVar.a("onSignInFailed for " + aVar.getClass().getName() + " with " + String.valueOf(l00Var));
-            il2Var.oo(l00Var, null);
+        int i2 = this.a;
+        if (i2 == 0) {
+            this.b = j;
         }
-    }
-
-    @Override // defpackage.hd
-    public final void d(l00 l00Var) {
-        ((pn0) this.h).mm.post(new zo2(this, l00Var, (byte) 17, false));
-    }
-
-    public kq(Context context, xf xfVar, oh2 oh2Var) {
-        this.d = context;
-        this.e = xfVar;
-        this.f = oh2Var;
-        this.g = new du2(this, true);
-        this.h = new du2(this, false);
-    }
-
-    public kq(a8 a8Var, a8 a8Var2, a8 a8Var3, i1 i1Var) {
-        this.d = a8Var;
-        this.e = a8Var2;
-        this.f = a8Var3;
-        this.g = i1Var;
-        this.h = new LinkedHashMap();
-    }
-
-    public kq(pn0 pn0Var, a aVar, b4 b4Var) {
-        this.h = pn0Var;
-        this.f = null;
-        this.g = null;
-        this.c = false;
-        this.d = aVar;
-        this.e = b4Var;
+        int i3 = i2 + 1;
+        this.a = i3;
+        return i3 <= 5 && j - this.b <= 2000;
     }
 }

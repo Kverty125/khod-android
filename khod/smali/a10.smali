@@ -1,10 +1,10 @@
 .class public abstract La10;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # static fields
-.field public static final a:Ljava/lang/String;
+.field public static final synthetic a:I
 
 
 # direct methods
@@ -12,21 +12,14 @@
     .locals 1
 
     .line 1
-    const-string v0, "ConstraintTrkngWrkr"
+    const-string v0, "ConstraintTracker"
 
     .line 2
     .line 3
-    invoke-static {v0}, Lxx0;->d(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0}, Lby0;->d(Ljava/lang/String;)Ljava/lang/String;
 
     .line 4
     .line 5
     .line 6
-    move-result-object v0
-
-    .line 7
-    sput-object v0, La10;->a:Ljava/lang/String;
-
-    .line 8
-    .line 9
     return-void
 .end method

@@ -1,41 +1,67 @@
 package defpackage;
 
-import java.util.List;
+import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class kl0 {
-    public final String a;
-    public final List b;
-    public final boolean c;
-    public final Integer d;
+    public q41 a;
+    public q41 b;
+    public q41 c;
+    public q41 d;
+    public q41 e;
+    public q41 f;
+    public q41 g;
+    public q41 h;
+    public ArrayList ii;
+    public ArrayList jj;
+    public ArrayList kk;
+    public ArrayList ll;
+    public long mm;
+    public long nn;
+    public long oo;
+    public long pp;
+    public String qq;
 
-    public kl0(String str, List list, boolean z, Integer num) {
-        str.getClass();
-        this.a = str;
-        this.b = list;
-        this.c = z;
-        this.d = num;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    public static long d(ArrayList arrayList) {
+        int size = arrayList.size();
+        long jB = 0;
+        int i = 0;
+        while (i < size) {
+            Object obj = arrayList.get(i);
+            i++;
+            jB |= ((dz1) obj).b();
         }
-        if (!(obj instanceof kl0)) {
-            return false;
+        return jB;
+    }
+
+    public final q41 a(kx1 kx1Var, hr hrVar) {
+        boolean zEquals = kx1.c.equals(kx1Var);
+        hr hrVar2 = hr.d;
+        hr hrVar3 = hr.c;
+        if (zEquals) {
+            if (hrVar3.equals(hrVar)) {
+                return this.e;
+            }
+            if (hrVar2.equals(hrVar)) {
+                return this.f;
+            }
+            return null;
         }
-        kl0 kl0Var = (kl0) obj;
-        return yq0.a(this.a, kl0Var.a) && this.b.equals(kl0Var.b) && this.c == kl0Var.c && yq0.a(this.d, kl0Var.d);
+        if (hrVar3.equals(hrVar)) {
+            return this.g;
+        }
+        if (hrVar2.equals(hrVar)) {
+            return this.h;
+        }
+        return null;
     }
 
-    public final int hashCode() {
-        int iE = fy1.e(uj0.g(this.a.hashCode() * 31, 31, this.b), 31, this.c);
-        Integer num = this.d;
-        return iE + (num == null ? 0 : num.hashCode());
+    public final boolean b(q41 q41Var) {
+        return q41Var.equals(this.a) || q41Var.equals(this.b) || q41Var.equals(this.c) || q41Var.equals(this.d);
     }
 
-    public final String toString() {
-        return "Coverage(baseFen=" + this.a + ", moves=" + this.b + ", repetitions=" + this.c + ", halfmove=" + this.d + ")";
+    public final boolean c(q41 q41Var) {
+        return q41Var.equals(this.a) || q41Var.equals(this.c);
     }
 }

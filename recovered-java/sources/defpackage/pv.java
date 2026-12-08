@@ -1,14 +1,18 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class pv {
-    public final boolean a;
-    public final String b;
+    public final String a;
+    public final int b;
+    public final int c;
+    public final int d;
 
-    public pv(boolean z, String str) {
-        this.a = z;
-        this.b = str;
+    public pv(String str, int i, int i2, int i3) {
+        this.a = str;
+        this.b = i;
+        this.c = i2;
+        this.d = i3;
     }
 
     public final boolean equals(Object obj) {
@@ -19,16 +23,14 @@ public final class pv {
             return false;
         }
         pv pvVar = (pv) obj;
-        return this.a == pvVar.a && yq0.a(this.b, pvVar.b);
+        return this.a.equals(pvVar.a) && this.b == pvVar.b && this.c == pvVar.c && this.d == pvVar.d;
     }
 
     public final int hashCode() {
-        int iHashCode = Boolean.hashCode(this.a) * 31;
-        String str = this.b;
-        return iHashCode + (str == null ? 0 : str.hashCode());
+        return Integer.hashCode(this.d) + vj0.d(this.c, vj0.d(this.b, this.a.hashCode() * 31, 31), 31);
     }
 
     public final String toString() {
-        return "ColourComplex(weak=" + this.a + ", colour=" + this.b + ")";
+        return "BadBishop(square=" + this.a + ", sameColourPawns=" + this.b + ", fixedCentral=" + this.c + ", mobility=" + this.d + ")";
     }
 }

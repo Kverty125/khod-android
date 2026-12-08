@@ -1,51 +1,79 @@
 package defpackage;
 
-import android.content.Context;
-import android.util.AtomicFile;
-import java.io.File;
-import java.io.FileOutputStream;
-import java.util.LinkedHashMap;
-import java.util.Map;
+import android.widget.TextView;
+import com.aero.khod.R;
+import com.chess.assistant.play.TrainingActivity;
+import java.io.InputStream;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class aa2 {
-    public final AtomicFile a;
+public final /* synthetic */ class aa2 implements sk0 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ TrainingActivity d;
 
-    public aa2(Context context) {
-        File file = new File(context.getFilesDir(), "native-games");
-        file.mkdirs();
-        this.a = new AtomicFile(new File(file, "training.state"));
+    public /* synthetic */ aa2(w20 w20Var, TrainingActivity trainingActivity) {
+        this.c = (byte) 2;
+        this.d = trainingActivity;
     }
 
-    public final Map a() {
-        Object or1Var;
-        try {
-            ks1 ks1Var = ks1.g;
-            byte[] fully = this.a.readFully();
-            fully.getClass();
-            or1Var = ks1Var.pp(new String(fully, xr.a));
-        } catch (Throwable th) {
-            or1Var = new or1(th);
+    @Override // defpackage.sk0
+    public final Object h(Object obj) {
+        me2 me2Var;
+        Object ur1Var;
+        byte b = this.c;
+        qc2 qc2Var = qc2.a;
+        TrainingActivity trainingActivity = this.d;
+        switch (b) {
+            case 0:
+                ow0 ow0Var = (ow0) obj;
+                int i = TrainingActivity.e2;
+                ow0Var.getClass();
+                TrainingActivity trainingActivity2 = this.d;
+                ma2 ma2Var = trainingActivity2.c3;
+                if (ma2Var != null) {
+                    String str = ow0Var.a;
+                    str.getClass();
+                    if (ma2Var.h.contains(str)) {
+                        me2Var = me2.c;
+                    } else {
+                        me2Var = str.equals(ma2Var.ii) ? me2.d : me2.e;
+                    }
+                    if (me2Var != me2.e) {
+                        trainingActivity2.ww(ma2Var, ow0Var, me2Var, false);
+                    } else {
+                        trainingActivity2.d2 = true;
+                        TextView textView = trainingActivity2.b0;
+                        if (textView == null) {
+                            zq0.d2("feedback");
+                            throw null;
+                        }
+                        textView.setText(trainingActivity2.getString(R.string.train_checking));
+                        yr.vv(sb2.ss(trainingActivity2), null, new sc(trainingActivity2, ma2Var, ow0Var, (t10) null, (byte) 12), 3);
+                    }
+                }
+                return qc2Var;
+            case 1:
+                int iIntValue = ((Integer) obj).intValue();
+                fi fiVar = trainingActivity.a2;
+                if (fiVar != null) {
+                    fiVar.c(iIntValue);
+                    return qc2Var;
+                }
+                zq0.d2("input");
+                throw null;
+            default:
+                try {
+                    ur1Var = trainingActivity.getAssets().open((String) obj);
+                    break;
+                } catch (Throwable th) {
+                    ur1Var = new ur1(th);
+                }
+                return (InputStream) (ur1Var instanceof ur1 ? null : ur1Var);
         }
-        if (or1Var instanceof or1) {
-            or1Var = jb0.c;
-        }
-        return (Map) or1Var;
     }
 
-    public final void b(LinkedHashMap linkedHashMap) throws Exception {
-        linkedHashMap.getClass();
-        byte[] bytes = ks1.vv(linkedHashMap).getBytes(xr.a);
-        bytes.getClass();
-        AtomicFile atomicFile = this.a;
-        FileOutputStream fileOutputStreamStartWrite = atomicFile.startWrite();
-        try {
-            fileOutputStreamStartWrite.write(bytes);
-            atomicFile.finishWrite(fileOutputStreamStartWrite);
-        } catch (Exception e) {
-            atomicFile.failWrite(fileOutputStreamStartWrite);
-            throw e;
-        }
+    public /* synthetic */ aa2(TrainingActivity trainingActivity, byte b) {
+        this.c = b;
+        this.d = trainingActivity;
     }
 }

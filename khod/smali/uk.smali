@@ -1,75 +1,129 @@
-.class public final synthetic Luk;
-.super Ldl0;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Lgk0;
+.class public final Luk;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# static fields
-.field public static final jj:Luk;
+# instance fields
+.field public final a:I
+
+.field public final b:Lw10;
+
+.field public final c:Lzi;
+
+.field public final d:Ljava/util/List;
+
+.field public e:Lvk;
+
+.field public f:Z
+
+.field public g:Z
+
+.field public h:Z
+
+.field public ii:Z
+
+.field public jj:Z
+
+.field public kk:Z
+
+.field public ll:I
+
+.field public mm:I
+
+.field public final nn:J
+
+.field public oo:Z
+
+.field public pp:Ljava/lang/String;
+
+.field public qq:Z
+
+.field public rr:Ljava/lang/String;
+
+.field public volatile ss:J
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 6
+.method public constructor <init>(ILw10;Lzi;Ljava/util/List;Lvk;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Luk;
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    const-string v4, "elapsedRealtime()J"
-
     .line 4
+    invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 5
-    const/4 v5, 0x0
-
     .line 6
-    const/4 v1, 0x0
-
     .line 7
-    const-class v2, Landroid/os/SystemClock;
+    invoke-virtual {p4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 8
     .line 9
-    const-string v3, "elapsedRealtime"
-
     .line 10
-    .line 11
-    invoke-direct/range {v0 .. v5}, Ldl0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+    invoke-virtual {p5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 11
     .line 12
     .line 13
-    .line 14
-    sput-object v0, Luk;->jj:Luk;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 14
     .line 15
     .line 16
-    return-void
-.end method
+    iput p1, p0, Luk;->a:I
 
+    .line 17
+    .line 18
+    iput-object p2, p0, Luk;->b:Lw10;
 
-# virtual methods
-.method public final a()Ljava/lang/Object;
-    .locals 2
+    .line 19
+    .line 20
+    iput-object p3, p0, Luk;->c:Lzi;
 
-    .line 1
+    .line 21
+    .line 22
+    iput-object p4, p0, Luk;->d:Ljava/util/List;
+
+    .line 23
+    .line 24
+    iput-object p5, p0, Luk;->e:Lvk;
+
+    .line 25
+    .line 26
     invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
-    .line 2
-    .line 3
-    .line 4
-    move-result-wide v0
+    .line 27
+    .line 28
+    .line 29
+    move-result-wide p1
 
-    .line 5
-    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    .line 30
+    iput-wide p1, p0, Luk;->nn:J
 
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
+    .line 31
+    .line 32
+    const-string p1, "left"
 
-    .line 9
-    return-object p0
+    .line 33
+    .line 34
+    iput-object p1, p0, Luk;->rr:Ljava/lang/String;
+
+    .line 35
+    .line 36
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    .line 37
+    .line 38
+    .line 39
+    move-result-wide p1
+
+    .line 40
+    iput-wide p1, p0, Luk;->ss:J
+
+    .line 41
+    .line 42
+    return-void
 .end method

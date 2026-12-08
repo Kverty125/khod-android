@@ -1,34 +1,44 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
-/* JADX INFO: loaded from: classes.dex */
-public final class sr0 extends rr0 {
-    public final vr0 h;
-    public final tr0 ii;
-    public final bx jj;
-    public final Object kk;
+import java.util.concurrent.Executor;
+import java.util.concurrent.TimeUnit;
 
-    public sr0(vr0 vr0Var, tr0 tr0Var, bx bxVar, Object obj) {
-        this.h = vr0Var;
-        this.ii = tr0Var;
-        this.jj = bxVar;
-        this.kk = obj;
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
+/* JADX INFO: loaded from: classes.dex */
+public final class sr0 implements sv0 {
+    public final aw1 c = new aw1();
+
+    public sr0(qr0 qr0Var) {
+        qr0Var.c2(false, true, new vq0(new rr0(this, (byte) 0)));
     }
 
-    @Override // defpackage.vq0
-    public final void d(Throwable th) {
-        bx bxVarD3 = vr0.d3(this.jj);
-        vr0 vr0Var = this.h;
-        tr0 tr0Var = this.ii;
-        Object obj = this.kk;
-        if (bxVarD3 != null) {
-            while (y80.a2(bxVarD3.h, false, new sr0(vr0Var, tr0Var, bxVarD3, obj), 1) == h81.c) {
-                bxVarD3 = vr0.d3(bxVarD3);
-                if (bxVarD3 == null) {
-                }
-            }
-            return;
-        }
-        vr0Var.rr(vr0Var.a0(tr0Var, obj));
+    @Override // defpackage.sv0
+    public final void a(Runnable runnable, Executor executor) {
+        this.c.a(runnable, executor);
+    }
+
+    @Override // java.util.concurrent.Future
+    public final boolean cancel(boolean z) {
+        return this.c.cancel(z);
+    }
+
+    @Override // java.util.concurrent.Future
+    public final Object get() {
+        return this.c.get();
+    }
+
+    @Override // java.util.concurrent.Future
+    public final boolean isCancelled() {
+        return this.c.c instanceof ll;
+    }
+
+    @Override // java.util.concurrent.Future
+    public final boolean isDone() {
+        return this.c.isDone();
+    }
+
+    @Override // java.util.concurrent.Future
+    public final Object get(long j, TimeUnit timeUnit) {
+        return this.c.get(j, timeUnit);
     }
 }

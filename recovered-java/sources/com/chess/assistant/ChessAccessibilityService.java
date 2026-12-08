@@ -24,90 +24,90 @@ import android.view.accessibility.AccessibilityEvent;
 import android.view.accessibility.AccessibilityNodeInfo;
 import android.view.accessibility.AccessibilityWindowInfo;
 import defpackage.a;
-import defpackage.ag;
-import defpackage.ah;
-import defpackage.aq1;
-import defpackage.au1;
+import defpackage.a51;
+import defpackage.a9;
+import defpackage.ao2;
+import defpackage.au0;
 import defpackage.av;
-import defpackage.az;
-import defpackage.bh;
-import defpackage.bu1;
+import defpackage.az1;
+import defpackage.b11;
+import defpackage.b12;
 import defpackage.bv;
+import defpackage.bz;
 import defpackage.c;
-import defpackage.cq1;
-import defpackage.cy0;
+import defpackage.c12;
+import defpackage.cg;
+import defpackage.ch;
+import defpackage.cv;
+import defpackage.dh;
+import defpackage.dh1;
 import defpackage.du1;
-import defpackage.e02;
-import defpackage.fw;
-import defpackage.fy1;
-import defpackage.gn2;
+import defpackage.eq1;
+import defpackage.eu1;
+import defpackage.fu1;
 import defpackage.gq1;
-import defpackage.gt1;
-import defpackage.gv;
+import defpackage.gu1;
+import defpackage.gw;
+import defpackage.gy0;
+import defpackage.hu1;
 import defpackage.hv;
 import defpackage.i1;
 import defpackage.i3;
-import defpackage.ib0;
-import defpackage.iq;
+import defpackage.iq1;
+import defpackage.iv;
 import defpackage.j0;
 import defpackage.j2;
 import defpackage.jb0;
-import defpackage.jp0;
-import defpackage.js;
-import defpackage.jt0;
-import defpackage.k60;
-import defpackage.kt0;
-import defpackage.ky0;
-import defpackage.l02;
-import defpackage.l11;
-import defpackage.lb0;
-import defpackage.ll0;
-import defpackage.lt0;
-import defpackage.m02;
-import defpackage.m11;
-import defpackage.m40;
+import defpackage.ji2;
+import defpackage.ju1;
+import defpackage.kb0;
+import defpackage.kp0;
+import defpackage.kq;
+import defpackage.l60;
+import defpackage.mb0;
+import defpackage.ml0;
+import defpackage.mq1;
 import defpackage.mt0;
-import defpackage.my1;
+import defpackage.mt1;
 import defpackage.n40;
-import defpackage.np0;
 import defpackage.nt0;
-import defpackage.nu;
-import defpackage.oa;
-import defpackage.oq;
+import defpackage.o40;
+import defpackage.op0;
 import defpackage.ot0;
 import defpackage.ou;
-import defpackage.ph2;
+import defpackage.oy0;
+import defpackage.p11;
 import defpackage.pt0;
-import defpackage.qf1;
+import defpackage.pu;
+import defpackage.q11;
+import defpackage.qa;
 import defpackage.qt0;
-import defpackage.rk0;
-import defpackage.rq0;
+import defpackage.ri2;
+import defpackage.rq;
 import defpackage.rt0;
+import defpackage.sk0;
 import defpackage.sq0;
 import defpackage.st0;
-import defpackage.su;
-import defpackage.sv1;
+import defpackage.te;
+import defpackage.tq0;
+import defpackage.tt0;
 import defpackage.tu;
-import defpackage.ty;
+import defpackage.ty1;
+import defpackage.u02;
+import defpackage.ut0;
 import defpackage.uy;
-import defpackage.v41;
-import defpackage.v7;
+import defpackage.vf1;
+import defpackage.vt0;
+import defpackage.vu;
 import defpackage.vy;
-import defpackage.wr;
-import defpackage.wu;
-import defpackage.x01;
-import defpackage.xh2;
-import defpackage.xt0;
-import defpackage.xt1;
+import defpackage.w7;
+import defpackage.wy;
 import defpackage.xu;
-import defpackage.y8;
-import defpackage.yg1;
-import defpackage.yp1;
-import defpackage.yq0;
-import defpackage.yt1;
+import defpackage.yr;
 import defpackage.yu;
-import defpackage.zt1;
+import defpackage.zq0;
 import defpackage.zu;
+import defpackage.zv1;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.HashMap;
@@ -121,22 +121,22 @@ import java.util.Objects;
 import java.util.Set;
 import java.util.concurrent.atomic.AtomicBoolean;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ChessAccessibilityService extends AccessibilityService {
     public static volatile ChessAccessibilityService d2;
-    public static volatile v7 d3;
+    public static volatile w7 d3;
     public static volatile boolean e0;
-    public static volatile Set e1 = lb0.c;
-    public static final my1 e2 = new my1();
-    public static final gt1 e3 = new gt1();
-    public static final Set f0 = sv1.e1("pl.lukok.draughts:id/draughtsBoard", "pl.lukok.draughts:id/boardView");
-    public static final List f1 = uy.h3("Resign", "Desistir", "Abandonar", "Abandonner", "Aufgeben", "Abbandona", "Opgeven", "Poddaj się", "Сдаться", "Terk et", "Pes et", "Sumuko", "استسلام", "استسلم");
-    public static final gq1 f2 = new gq1("[^\\p{L}\\p{N}_-]+");
-    public static final gq1 f3 = new gq1("^(\\d+)\\.$");
-    public static final gq1 g0 = new gq1("^\\d+\\.?$");
-    public static final gq1 g1 = new gq1("^\\d+\\.\\s*([A-Za-z].*)$");
-    public static final gq1 g2 = new gq1("^([KQRBN♔♕♖♗♘♚♛♜♝♞]?[a-h]?[1-8]?x?[a-h][1-8](?:=[KQRBN♔♕♖♗♘♚♛♜♝♞])?[+#]?|O-O(?:-O)?[+#]?|0-0(?:-0)?[+#]?)$");
+    public static volatile Set e1 = mb0.c;
+    public static final az1 e2 = new az1();
+    public static final mt1 e3 = new mt1();
+    public static final Set f0 = zv1.e1("pl.lukok.draughts:id/draughtsBoard", "pl.lukok.draughts:id/boardView");
+    public static final List f1 = vy.h3("Resign", "Desistir", "Abandonar", "Abandonner", "Aufgeben", "Abbandona", "Opgeven", "Poddaj się", "Сдаться", "Terk et", "Pes et", "Sumuko", "استسلام", "استسلم");
+    public static final mq1 f2 = new mq1("[^\\p{L}\\p{N}_-]+");
+    public static final mq1 f3 = new mq1("^(\\d+)\\.$");
+    public static final mq1 g0 = new mq1("^\\d+\\.?$");
+    public static final mq1 g1 = new mq1("^\\d+\\.\\s*([A-Za-z].*)$");
+    public static final mq1 g2 = new mq1("^([KQRBN♔♕♖♗♘♚♛♜♝♞]?[a-h]?[1-8]?x?[a-h][1-8](?:=[KQRBN♔♕♖♗♘♚♛♜♝♞])?[+#]?|O-O(?:-O)?[+#]?|0-0(?:-0)?[+#]?)$");
     public int a0;
     public int a1;
     public boolean a2;
@@ -144,53 +144,53 @@ public final class ChessAccessibilityService extends AccessibilityService {
     public boolean b0;
     public double b1;
     public final Rect b2;
-    public final ag b3;
+    public final cg b3;
     public volatile boolean c;
-    public final bu1 c0;
-    public final au1 c1;
-    public final du1 c2;
+    public final hu1 c0;
+    public final gu1 c1;
+    public final ju1 c2;
     public volatile boolean c3;
     public int d;
     public volatile double d0;
     public volatile boolean d1;
-    public yg1 g;
+    public dh1 g;
     public Rect h;
-    public kt0 ii;
+    public nt0 ii;
     public boolean jj;
     public a mm;
-    public final lt0 pp;
+    public final ot0 pp;
     public volatile String qq;
     public volatile boolean rr;
     public volatile boolean ss;
     public volatile Map tt;
-    public volatile hv uu;
+    public volatile iv uu;
     public volatile String vv;
     public volatile String ww;
     public final AtomicBoolean xx;
     public volatile boolean yy;
     public volatile int zz;
-    public final np0 e = new np0((byte) 1);
-    public ph2 f = new ph2((byte) 3);
-    public final st0 kk = new st0();
-    public final iq ll = new iq();
-    public final xt0 nn = new xt0();
-    public final js oo = new js();
+    public final op0 e = new op0((byte) 1);
+    public ji2 f = new ji2((byte) 3);
+    public final vt0 kk = new vt0();
+    public final kq ll = new kq();
+    public final au0 nn = new au0();
+    public final te oo = new te();
 
     public ChessAccessibilityService() {
-        lt0 lt0Var = new lt0();
-        lt0Var.a = "";
-        lt0Var.e = Long.MIN_VALUE;
-        this.pp = lt0Var;
-        this.tt = jb0.c;
+        ot0 ot0Var = new ot0();
+        ot0Var.a = "";
+        ot0Var.e = Long.MIN_VALUE;
+        this.pp = ot0Var;
+        this.tt = kb0.c;
         this.vv = "";
         this.ww = "";
         this.xx = new AtomicBoolean(false);
         this.b1 = 1.0d;
         this.b2 = new Rect();
-        this.b3 = new ag((Object) this, (byte) 13);
-        this.c0 = new bu1();
-        this.c1 = new au1();
-        this.c2 = new du1();
+        this.b3 = new cg((Object) this, (byte) 13);
+        this.c0 = new hu1();
+        this.c1 = new gu1();
+        this.c2 = new ju1();
         this.d0 = 1.0d;
     }
 
@@ -222,7 +222,7 @@ public final class ChessAccessibilityService extends AccessibilityService {
             if (string == null) {
                 string = "";
             }
-            gq1 gq1Var = fw.a;
+            mq1 mq1Var = gw.a;
             String viewIdResourceName = accessibilityNodeInfo.getViewIdResourceName();
             Character chF = 'q';
             if (viewIdResourceName != null) {
@@ -295,13 +295,13 @@ public final class ChessAccessibilityService extends AccessibilityService {
                 if (j2.jj(str)) {
                     chF = j2.f(str, string, accessibilityNodeInfo.getViewIdResourceName());
                 } else {
-                    String strB = av.b(string);
-                    if (!av.a.a(strB)) {
-                        List list = av.f;
+                    String strB = bv.b(string);
+                    if (!bv.a.a(strB)) {
+                        List list = bv.f;
                         ArrayList arrayList3 = new ArrayList();
                         Iterator it = list.iterator();
                         while (it.hasNext()) {
-                            az.go(arrayList3, ((zu) it.next()).d);
+                            bz.go(arrayList3, ((av) it.next()).d);
                         }
                         ArrayList arrayList4 = new ArrayList();
                         int size = arrayList3.size();
@@ -309,20 +309,20 @@ public final class ChessAccessibilityService extends AccessibilityService {
                         while (i2 < size) {
                             Object obj = arrayList3.get(i2);
                             i2++;
-                            yg1 yg1Var = (yg1) obj;
-                            wu wuVar = (wu) yg1Var.c;
-                            Character ch2 = (Character) yg1Var.d;
+                            dh1 dh1Var = (dh1) obj;
+                            xu xuVar = (xu) dh1Var.c;
+                            Character ch2 = (Character) dh1Var.d;
                             ch2.getClass();
-                            wuVar.getClass();
-                            if (gq1.b(wuVar.b, strB) == null) {
+                            xuVar.getClass();
+                            if (mq1.b(xuVar.b, strB) == null) {
                                 ch2 = null;
                             }
                             if (ch2 != null) {
                                 arrayList4.add(ch2);
                             }
                         }
-                        Character ch3 = (Character) ty.y(ty.O(arrayList4));
-                        if (ch3 != null && e02.an("qnrb", ch3.charValue())) {
+                        Character ch3 = (Character) uy.y(uy.O(arrayList4));
+                        if (ch3 != null && u02.an("qnrb", ch3.charValue())) {
                             ch = ch3;
                         }
                     }
@@ -330,9 +330,9 @@ public final class ChessAccessibilityService extends AccessibilityService {
                 }
             }
             if (chF != null) {
-                yg1 yg1Var2 = new yg1(Integer.valueOf(rect.centerX()), Integer.valueOf(rect.centerY()));
+                dh1 dh1Var2 = new dh1(Integer.valueOf(rect.centerX()), Integer.valueOf(rect.centerY()));
                 linkedHashMap2 = linkedHashMap;
-                linkedHashMap2.put(chF, yg1Var2);
+                linkedHashMap2.put(chF, dh1Var2);
             }
             childCount = accessibilityNodeInfo.getChildCount();
             i = 0;
@@ -377,7 +377,7 @@ public final class ChessAccessibilityService extends AccessibilityService {
         int size = arrayList.size();
         String viewIdResourceName = accessibilityNodeInfo.getViewIdResourceName();
         CharSequence text = accessibilityNodeInfo.getText();
-        arrayList.add(new jp0(i, viewIdResourceName, text != null ? text.toString() : null, accessibilityNodeInfo.isVisibleToUser()));
+        arrayList.add(new kp0(i, viewIdResourceName, text != null ? text.toString() : null, accessibilityNodeInfo.isVisibleToUser()));
         int childCount = accessibilityNodeInfo.getChildCount();
         for (int i3 = 0; i3 < childCount; i3++) {
             AccessibilityNodeInfo child = accessibilityNodeInfo.getChild(i3);
@@ -398,11 +398,11 @@ public final class ChessAccessibilityService extends AccessibilityService {
         if (i <= 40) {
             CharSequence text = accessibilityNodeInfo.getText();
             if (text != null && (string = text.toString()) != null) {
-                if (e02.m(string)) {
+                if (u02.m(string)) {
                     string = null;
                 }
                 if (string != null) {
-                    arrayList.add(new yg1(accessibilityNodeInfo.getViewIdResourceName(), string));
+                    arrayList.add(new dh1(accessibilityNodeInfo.getViewIdResourceName(), string));
                 }
             }
             int childCount = accessibilityNodeInfo.getChildCount();
@@ -422,12 +422,12 @@ public final class ChessAccessibilityService extends AccessibilityService {
     }
 
     /* JADX WARN: Code duplicated, block: B:71:0x0170  */
-    public static final void b1(boolean z, ChessAccessibilityService chessAccessibilityService, double d, ArrayList arrayList, cq1 cq1Var, yp1 yp1Var, AccessibilityNodeInfo accessibilityNodeInfo, int i) {
+    public static final void b1(boolean z, ChessAccessibilityService chessAccessibilityService, double d, ArrayList arrayList, iq1 iq1Var, eq1 eq1Var, AccessibilityNodeInfo accessibilityNodeInfo, int i) {
         String str;
-        yp1 yp1Var2;
-        ky0 ky0Var;
+        eq1 eq1Var2;
+        oy0 oy0Var;
         double d4 = d;
-        cq1 cq1Var2 = cq1Var;
+        iq1 iq1Var2 = iq1Var;
         if (i <= 40) {
             int i2 = 33;
             if (z && Build.VERSION.SDK_INT < 33) {
@@ -440,7 +440,7 @@ public final class ChessAccessibilityService extends AccessibilityService {
             if (string == null) {
                 string = "";
             }
-            if (e02.m(string)) {
+            if (u02.m(string)) {
                 CharSequence contentDescription = accessibilityNodeInfo.getContentDescription();
                 String string2 = contentDescription != null ? contentDescription.toString() : null;
                 str = string2 != null ? string2 : "";
@@ -448,13 +448,13 @@ public final class ChessAccessibilityService extends AccessibilityService {
                 str = string;
             }
             ArrayList arrayList2 = arrayList;
-            arrayList2.add(new cy0(str, rect.left, rect.top, rect.right, rect.bottom, accessibilityNodeInfo.isCheckable() ? Boolean.valueOf(accessibilityNodeInfo.isChecked()) : null));
-            if (cq1Var2.c == null && accessibilityNodeInfo.getChildCount() >= 3) {
+            arrayList2.add(new gy0(str, rect.left, rect.top, rect.right, rect.bottom, accessibilityNodeInfo.isCheckable() ? Boolean.valueOf(accessibilityNodeInfo.isChecked()) : null));
+            if (iq1Var2.c == null && accessibilityNodeInfo.getChildCount() >= 3) {
                 Rect rect2 = new Rect();
                 c(accessibilityNodeInfo, rect2, d4);
                 int iWidth = rect2.width();
                 if (iWidth < 200 || Math.abs(iWidth - rect2.height()) > iWidth / 50) {
-                    ky0Var = null;
+                    oy0Var = null;
                 } else {
                     float f = iWidth / 8.0f;
                     ArrayList arrayList3 = new ArrayList();
@@ -493,45 +493,45 @@ public final class ChessAccessibilityService extends AccessibilityService {
                         i2 = 33;
                     }
                     if (i4 == 0 || arrayList3.size() < 2) {
-                        ky0Var = null;
+                        oy0Var = null;
                     } else {
-                        ky0Var = new ky0(new Rect(rect2), arrayList3, null);
+                        oy0Var = new oy0(new Rect(rect2), arrayList3, null);
                     }
                 }
-                cq1Var2.c = ky0Var;
+                iq1Var2.c = oy0Var;
             }
             if (accessibilityNodeInfo.getChildCount() == 0 && f0.contains(accessibilityNodeInfo.getViewIdResourceName())) {
-                yp1Var2 = yp1Var;
-                yp1Var2.c = true;
+                eq1Var2 = eq1Var;
+                eq1Var2.c = true;
             } else {
-                yp1Var2 = yp1Var;
+                eq1Var2 = eq1Var;
             }
             int childCount2 = accessibilityNodeInfo.getChildCount();
             int i14 = 0;
             while (i14 < childCount2) {
                 AccessibilityNodeInfo child2 = accessibilityNodeInfo.getChild(i14);
                 if (child2 != null) {
-                    b1(z, chessAccessibilityService, d4, arrayList2, cq1Var2, yp1Var2, child2, i + 1);
+                    b1(z, chessAccessibilityService, d4, arrayList2, iq1Var2, eq1Var2, child2, i + 1);
                     child2.recycle();
                 }
                 i14++;
                 d4 = d;
                 arrayList2 = arrayList;
-                cq1Var2 = cq1Var;
-                yp1Var2 = yp1Var;
+                iq1Var2 = iq1Var;
+                eq1Var2 = eq1Var;
             }
         }
     }
 
-    public static boolean b2(AccessibilityNodeInfo accessibilityNodeInfo, kt0 kt0Var, int i, double d, int i2) {
-        kt0 kt0Var2;
+    public static boolean b2(AccessibilityNodeInfo accessibilityNodeInfo, nt0 nt0Var, int i, double d, int i2) {
+        nt0 nt0Var2;
         int i3;
         double d4;
         if (i2 <= 30) {
             if (accessibilityNodeInfo.isScrollable()) {
                 Rect rect = new Rect();
                 c(accessibilityNodeInfo, rect, d);
-                if (c0(rect).equals(kt0Var)) {
+                if (c0(rect).equals(nt0Var)) {
                     return accessibilityNodeInfo.performAction(i);
                 }
             }
@@ -540,21 +540,21 @@ public final class ChessAccessibilityService extends AccessibilityService {
             while (i4 < childCount) {
                 AccessibilityNodeInfo child = accessibilityNodeInfo.getChild(i4);
                 if (child == null) {
-                    kt0Var2 = kt0Var;
+                    nt0Var2 = nt0Var;
                     i3 = i;
                     d4 = d;
                 } else {
-                    kt0Var2 = kt0Var;
+                    nt0Var2 = nt0Var;
                     i3 = i;
                     d4 = d;
-                    boolean zB2 = b2(child, kt0Var2, i3, d4, i2 + 1);
+                    boolean zB2 = b2(child, nt0Var2, i3, d4, i2 + 1);
                     child.recycle();
                     if (zB2) {
                         return true;
                     }
                 }
                 i4++;
-                kt0Var = kt0Var2;
+                nt0Var = nt0Var2;
                 i = i3;
                 d = d4;
             }
@@ -570,19 +570,19 @@ public final class ChessAccessibilityService extends AccessibilityService {
         while (i2 < size) {
             Object obj = arrayList.get(i2);
             i2++;
-            Set set = gv.a;
-            String str = ((nu) obj).d;
-            if (str != null && gv.a.contains(e02.B(str, '/', str))) {
+            Set set = hv.a;
+            String str = ((ou) obj).d;
+            if (str != null && hv.a.contains(u02.B(str, '/', str))) {
                 arrayList2.add(obj);
             }
         }
-        ArrayList arrayList3 = new ArrayList(vy.j1(arrayList2, 10));
+        ArrayList arrayList3 = new ArrayList(wy.j1(arrayList2, 10));
         int size2 = arrayList2.size();
         while (i < size2) {
             Object obj2 = arrayList2.get(i);
             i++;
-            nu nuVar = (nu) obj2;
-            arrayList3.add(new bv(nuVar.a, c0(nuVar.b), nuVar.d));
+            ou ouVar = (ou) obj2;
+            arrayList3.add(new cv(ouVar.a, c0(ouVar.b), ouVar.d));
         }
         return arrayList3;
     }
@@ -594,29 +594,29 @@ public final class ChessAccessibilityService extends AccessibilityService {
         }
         int iC0 = rect.left;
         if (d != 1.0d) {
-            iC0 = wr.c0(((double) iC0) * d);
+            iC0 = yr.c0(((double) iC0) * d);
         }
         int iC1 = rect.top;
         if (d != 1.0d) {
-            iC1 = wr.c0(((double) iC1) * d);
+            iC1 = yr.c0(((double) iC1) * d);
         }
         int iC2 = rect.right;
         if (d != 1.0d) {
-            iC2 = wr.c0(((double) iC2) * d);
+            iC2 = yr.c0(((double) iC2) * d);
         }
         int iC3 = rect.bottom;
         if (d != 1.0d) {
-            iC3 = wr.c0(((double) iC3) * d);
+            iC3 = yr.c0(((double) iC3) * d);
         }
         rect.set(iC0, iC1, iC2, iC3);
     }
 
-    public static kt0 c0(Rect rect) {
-        return new kt0(rect.left, rect.top, rect.right, rect.bottom);
+    public static nt0 c0(Rect rect) {
+        return new nt0(rect.left, rect.top, rect.right, rect.bottom);
     }
 
-    public static Rect c2(kt0 kt0Var) {
-        return new Rect(kt0Var.a, kt0Var.b, kt0Var.c, kt0Var.d);
+    public static Rect c2(nt0 nt0Var) {
+        return new Rect(nt0Var.a, nt0Var.b, nt0Var.c, nt0Var.d);
     }
 
     /* JADX WARN: Code duplicated, block: B:172:0x03a0  */
@@ -667,7 +667,7 @@ public final class ChessAccessibilityService extends AccessibilityService {
         String str2;
         boolean z;
         boolean z2;
-        kt0 kt0Var;
+        nt0 nt0Var;
         int iIntValue;
         Integer numValueOf;
         boolean z3;
@@ -677,10 +677,10 @@ public final class ChessAccessibilityService extends AccessibilityService {
         String strConcat;
         int i2;
         ArrayList arrayList4;
-        mt0 mt0VarB;
+        pt0 pt0VarB;
         boolean z4;
         int i3;
-        kt0 kt0Var2;
+        nt0 nt0Var2;
         int i4;
         Object obj;
         Object obj2;
@@ -697,14 +697,14 @@ public final class ChessAccessibilityService extends AccessibilityService {
         Boolean boolUu;
         String str4;
         boolean z6;
-        jt0 jt0Var;
+        mt0 mt0Var;
         int i5;
         Integer numValueOf2;
         int[] iArr;
         Object obj5;
         byte b;
         int i6;
-        nt0 nt0Var;
+        qt0 qt0Var;
         ArrayList arrayList5 = new ArrayList();
         ArrayList arrayList6 = new ArrayList();
         int size = arrayList.size();
@@ -717,16 +717,16 @@ public final class ChessAccessibilityService extends AccessibilityService {
             }
             Object obj6 = arrayList.get(i7);
             i7++;
-            nu nuVar = (nu) obj6;
-            String string = e02.K(nuVar.a).toString();
-            m11 m11VarD = f3.d(string);
-            if (m11VarD != null) {
-                Integer num = l02.to((String) ((l11) m11VarD.a()).get(1));
-                arrayList5.add(new pt0(num != null ? num.intValue() : 0, nuVar.b.centerY(), nuVar.b.centerX(), string, true));
-                arrayList6.add(c0(nuVar.b));
+            ou ouVar = (ou) obj6;
+            String string = u02.K(ouVar.a).toString();
+            q11 q11VarD = f3.d(string);
+            if (q11VarD != null) {
+                Integer num = b12.to((String) ((p11) q11VarD.a()).get(1));
+                arrayList5.add(new st0(num != null ? num.intValue() : 0, ouVar.b.centerY(), ouVar.b.centerX(), string, true));
+                arrayList6.add(c0(ouVar.b));
             } else if (g2.e(string)) {
-                arrayList5.add(new pt0(0, nuVar.b.centerY(), nuVar.b.centerX(), m02.he(m02.he(string, "+", ""), "#", ""), false));
-                arrayList6.add(c0(nuVar.b));
+                arrayList5.add(new st0(0, ouVar.b.centerY(), ouVar.b.centerX(), c12.he(c12.he(string, "+", ""), "#", ""), false));
+                arrayList6.add(c0(ouVar.b));
             }
         }
         if (arrayList5.isEmpty()) {
@@ -737,16 +737,16 @@ public final class ChessAccessibilityService extends AccessibilityService {
                     if (i8 < size2) {
                         Object obj7 = arrayList.get(i8);
                         i8++;
-                        nu nuVar2 = (nu) obj7;
-                        gq1 gq1Var = ot0.a;
-                        if (ot0.a(nuVar2.a) == null) {
+                        ou ouVar2 = (ou) obj7;
+                        mq1 mq1Var = rt0.a;
+                        if (rt0.a(ouVar2.a) == null) {
                             List list = f1;
                             if (list == null || !list.isEmpty()) {
                                 Iterator it = list.iterator();
                                 while (true) {
                                     if (!it.hasNext()) {
                                         continue;
-                                    } else if (m02.up(e02.K(nuVar2.a).toString(), (String) it.next())) {
+                                    } else if (c12.up(u02.K(ouVar2.a).toString(), (String) it.next())) {
                                     }
                                 }
                             }
@@ -760,24 +760,24 @@ public final class ChessAccessibilityService extends AccessibilityService {
             z2 = true;
         }
         chessAccessibilityService.ss = z2;
-        if (arrayList2 == null || (nt0Var = (nt0) ty.an(arrayList2)) == null) {
-            kt0Var = null;
+        if (arrayList2 == null || (qt0Var = (qt0) uy.an(arrayList2)) == null) {
+            nt0Var = null;
         } else {
-            kt0Var = nt0Var.a;
-            if (kt0Var.c() <= 0 || kt0Var.b() <= 0) {
-                kt0Var = null;
+            nt0Var = qt0Var.a;
+            if (nt0Var.c() <= 0 || nt0Var.b() <= 0) {
+                nt0Var = null;
             }
         }
-        if (kt0Var != null) {
-            iIntValue = kt0Var.c;
+        if (nt0Var != null) {
+            iIntValue = nt0Var.c;
         } else {
             iIntValue = chessAccessibilityService.d;
             if (iIntValue <= 0) {
                 Iterator it2 = arrayList.iterator();
                 if (it2.hasNext()) {
-                    numValueOf = Integer.valueOf(((nu) it2.next()).b.right);
+                    numValueOf = Integer.valueOf(((ou) it2.next()).b.right);
                     while (it2.hasNext()) {
-                        Integer numValueOf3 = Integer.valueOf(((nu) it2.next()).b.right);
+                        Integer numValueOf3 = Integer.valueOf(((ou) it2.next()).b.right);
                         if (numValueOf.compareTo(numValueOf3) < 0) {
                             numValueOf = numValueOf3;
                         }
@@ -788,41 +788,41 @@ public final class ChessAccessibilityService extends AccessibilityService {
                 iIntValue = numValueOf != null ? numValueOf.intValue() : 1080;
             }
         }
-        int i9 = kt0Var != null ? kt0Var.d : chessAccessibilityService.getResources().getDisplayMetrics().heightPixels;
+        int i9 = nt0Var != null ? nt0Var.d : chessAccessibilityService.getResources().getDisplayMetrics().heightPixels;
         float f = chessAccessibilityService.getResources().getDisplayMetrics().density;
-        nt0 nt0VarE = arrayList2 != null ? ot0.e(arrayList2, arrayList6, iIntValue, i9, f) : null;
-        chessAccessibilityService.yy = nt0VarE != null && nt0VarE.c;
-        qt0 qt0VarIi = chessAccessibilityService.e.ii(arrayList5, (nt0VarE == null || nt0VarE.c) ? false : true, nt0VarE != null && nt0VarE.c);
-        if (qt0VarIi.d) {
+        qt0 qt0VarE = arrayList2 != null ? rt0.e(arrayList2, arrayList6, iIntValue, i9, f) : null;
+        chessAccessibilityService.yy = qt0VarE != null && qt0VarE.c;
+        tt0 tt0VarIi = chessAccessibilityService.e.ii(arrayList5, (qt0VarE == null || qt0VarE.c) ? false : true, qt0VarE != null && qt0VarE.c);
+        if (tt0VarIi.d) {
             chessAccessibilityService.qq = "incomplete";
-            ty.as(ty.E(arrayList5, 16), " ", null, null, new i1((byte) 23), 30);
+            uy.as(uy.E(arrayList5, 16), " ", null, null, new i1((byte) 23), 30);
             return null;
         }
-        if (qt0VarIi.b != null) {
+        if (tt0VarIi.b != null) {
             chessAccessibilityService.nn();
         }
-        if (qt0VarIi.c > 0) {
-            Iterator it3 = qt0VarIi.a.iterator();
+        if (tt0VarIi.c > 0) {
+            Iterator it3 = tt0VarIi.a.iterator();
             if (!it3.hasNext()) {
-                m40.kk();
+                n40.kk();
                 return null;
             }
-            Integer numValueOf4 = Integer.valueOf(((Number) ((yg1) it3.next()).c).intValue());
+            Integer numValueOf4 = Integer.valueOf(((Number) ((dh1) it3.next()).c).intValue());
             while (it3.hasNext()) {
                 boolean z7 = z;
-                Integer numValueOf5 = Integer.valueOf(((Number) ((yg1) it3.next()).c).intValue());
+                Integer numValueOf5 = Integer.valueOf(((Number) ((dh1) it3.next()).c).intValue());
                 if (numValueOf4.compareTo(numValueOf5) < 0) {
                     numValueOf4 = numValueOf5;
                 }
                 z = z7;
             }
             z3 = z;
-            ArrayList arrayList7 = ll0.h;
-            ll0.ii++;
+            ArrayList arrayList7 = ml0.h;
+            ml0.ii++;
         } else {
             z3 = true;
         }
-        if (nt0VarE != null && arrayList5.isEmpty() && chessAccessibilityService.e.a.size() > 0 && !arrayList.isEmpty()) {
+        if (qt0VarE != null && arrayList5.isEmpty() && chessAccessibilityService.e.a.size() > 0 && !arrayList.isEmpty()) {
             int size3 = arrayList.size();
             int i10 = 0;
             loop4: while (true) {
@@ -832,14 +832,14 @@ public final class ChessAccessibilityService extends AccessibilityService {
                 }
                 Object obj8 = arrayList.get(i10);
                 i10++;
-                nu nuVar3 = (nu) obj8;
+                ou ouVar3 = (ou) obj8;
                 List list2 = f1;
                 if (list2 == null || !list2.isEmpty()) {
                     Iterator it4 = list2.iterator();
                     while (it4.hasNext()) {
                         str3 = str2;
                         int i11 = size3;
-                        if (m02.up(e02.K(nuVar3.a).toString(), (String) it4.next())) {
+                        if (c12.up(u02.K(ouVar3.a).toString(), (String) it4.next())) {
                             chessAccessibilityService.e.a.clear();
                             chessAccessibilityService.nn();
                             chessAccessibilityService.jj = z3;
@@ -858,7 +858,7 @@ public final class ChessAccessibilityService extends AccessibilityService {
             str3 = str2;
             break;
         }
-        if (!arrayList5.isEmpty() && (nt0VarE == null || !nt0VarE.c)) {
+        if (!arrayList5.isEmpty() && (qt0VarE == null || !qt0VarE.c)) {
             chessAccessibilityService.jj = true;
         }
         ArrayList arrayListD = chessAccessibilityService.e.d();
@@ -871,42 +871,42 @@ public final class ChessAccessibilityService extends AccessibilityService {
                 Object obj9 = arrayList5.get(i12);
                 i12++;
                 ArrayList arrayList8 = arrayList5;
-                if (!((pt0) obj9).b && (i13 = i13 + 1) < 0) {
-                    uy.i3();
+                if (!((st0) obj9).b && (i13 = i13 + 1) < 0) {
+                    vy.i3();
                     throw null;
                 }
                 arrayList5 = arrayList8;
             }
         }
         ArrayList arrayList9 = arrayList5;
-        qt0VarIi.a.size();
+        tt0VarIi.a.size();
         chessAccessibilityService.e.a.size();
         arrayListD.size();
-        ty.E(ty.A(chessAccessibilityService.e.a.keySet()), 6).toString();
-        if (nt0VarE != null) {
+        uy.E(uy.A(chessAccessibilityService.e.a.keySet()), 6).toString();
+        if (qt0VarE != null) {
             long jElapsedRealtime = SystemClock.elapsedRealtime();
-            List list3 = qt0VarIi.a;
+            List list3 = tt0VarIi.a;
             i = i9;
-            ArrayList arrayList10 = new ArrayList(vy.j1(list3, 10));
+            ArrayList arrayList10 = new ArrayList(wy.j1(list3, 10));
             Iterator it5 = list3.iterator();
             while (it5.hasNext()) {
-                arrayList10.add(Integer.valueOf(((Number) ((yg1) it5.next()).c).intValue()));
+                arrayList10.add(Integer.valueOf(((Number) ((dh1) it5.next()).c).intValue()));
             }
             boolean z8 = chessAccessibilityService.a1 < 40;
             boolean z9 = chessAccessibilityService.a0 > 0 || !chessAccessibilityService.jj;
-            xt0 xt0Var = chessAccessibilityService.nn;
+            au0 au0Var = chessAccessibilityService.nn;
             boolean z10 = z8;
             int size5 = arrayListD.size();
             boolean z11 = z9;
-            boolean z12 = nt0VarE.d;
-            boolean z13 = nt0VarE.c;
-            ArrayList arrayList11 = xt0Var.a;
+            boolean z12 = qt0VarE.d;
+            boolean z13 = qt0VarE.c;
+            ArrayList arrayList11 = au0Var.a;
             arrayList3 = arrayList6;
             if (arrayList11 != null) {
-                long j = jElapsedRealtime - xt0Var.b;
+                long j = jElapsedRealtime - au0Var.b;
                 if (j < 1200 && (arrayList10.equals(arrayList11) || j < 250)) {
                     b = 0;
-                } else if (zE == 0 && z10 && z13 && !arrayList10.isEmpty() && size5 > ((Number) ty.m(arrayList10)).intValue()) {
+                } else if (zE == 0 && z10 && z13 && !arrayList10.isEmpty() && size5 > ((Number) uy.m(arrayList10)).intValue()) {
                     b = 1;
                 } else if (zE == 0 && z10 && z12) {
                     b = -1;
@@ -935,10 +935,10 @@ public final class ChessAccessibilityService extends AccessibilityService {
             }
             if (i6 != 0) {
                 int i14 = i6;
-                if (b2(accessibilityNodeInfo, nt0VarE.a, i6, d, 0)) {
-                    xt0 xt0Var2 = chessAccessibilityService.nn;
-                    xt0Var2.a = arrayList10;
-                    xt0Var2.b = jElapsedRealtime;
+                if (b2(accessibilityNodeInfo, qt0VarE.a, i6, d, 0)) {
+                    au0 au0Var2 = chessAccessibilityService.nn;
+                    au0Var2.a = arrayList10;
+                    au0Var2.b = jElapsedRealtime;
                     chessAccessibilityService.a1++;
                     chessAccessibilityService.zz++;
                     if (i14 == 8192) {
@@ -946,21 +946,21 @@ public final class ChessAccessibilityService extends AccessibilityService {
                     }
                 }
             }
-            if (!zE && !nt0VarE.c) {
+            if (!zE && !qt0VarE.c) {
                 chessAccessibilityService.a0 = 0;
             }
         } else {
             arrayList3 = arrayList6;
             i = i9;
         }
-        yg1 yg1Var = new yg1("history", Integer.valueOf(chessAccessibilityService.e.a.size()));
-        yg1 yg1Var2 = new yg1("contiguous", Integer.valueOf(arrayListD.size()));
-        if (nt0VarE != null) {
-            strConcat = (nt0VarE.d ? "back" : str3).concat(nt0VarE.c ? "/fwd" : str3);
+        dh1 dh1Var = new dh1("history", Integer.valueOf(chessAccessibilityService.e.a.size()));
+        dh1 dh1Var2 = new dh1("contiguous", Integer.valueOf(arrayListD.size()));
+        if (qt0VarE != null) {
+            strConcat = (qt0VarE.d ? "back" : str3).concat(qt0VarE.c ? "/fwd" : str3);
         } else {
             strConcat = null;
         }
-        chessAccessibilityService.tt = x01.h1(yg1Var, yg1Var2, new yg1("strip", strConcat));
+        chessAccessibilityService.tt = b11.h1(dh1Var, dh1Var2, new dh1("strip", strConcat));
         if (arrayList.isEmpty()) {
             i2 = 0;
         } else {
@@ -970,9 +970,9 @@ public final class ChessAccessibilityService extends AccessibilityService {
             while (i15 < size6) {
                 Object obj10 = arrayList.get(i15);
                 i15++;
-                gq1 gq1Var2 = ot0.a;
-                if (ot0.a(((nu) obj10).a) != null && (i2 = i2 + 1) < 0) {
-                    uy.i3();
+                mq1 mq1Var2 = rt0.a;
+                if (rt0.a(((ou) obj10).a) != null && (i2 = i2 + 1) < 0) {
+                    vy.i3();
                     throw null;
                 }
             }
@@ -984,18 +984,18 @@ public final class ChessAccessibilityService extends AccessibilityService {
         if (arrayList9.isEmpty() && chessAccessibilityService.e.a.size() > 0) {
             return null;
         }
-        if (nt0VarE == null && arrayList9.isEmpty() && arrayList2 != null && !arrayList.isEmpty()) {
+        if (qt0VarE == null && arrayList9.isEmpty() && arrayList2 != null && !arrayList.isEmpty()) {
             int size7 = arrayList.size();
             int i16 = 0;
             while (i16 < size7) {
                 Object obj11 = arrayList.get(i16);
                 i16++;
-                nu nuVar4 = (nu) obj11;
+                ou ouVar4 = (ou) obj11;
                 List list4 = f1;
                 if (list4 == null || !list4.isEmpty()) {
                     Iterator it6 = list4.iterator();
                     while (it6.hasNext()) {
-                        if (m02.up(e02.K(nuVar4.a).toString(), (String) it6.next())) {
+                        if (c12.up(u02.K(ouVar4.a).toString(), (String) it6.next())) {
                             chessAccessibilityService.qq = "no_move_list";
                             return null;
                         }
@@ -1012,19 +1012,19 @@ public final class ChessAccessibilityService extends AccessibilityService {
             chessAccessibilityService.qq = "incomplete";
             return null;
         }
-        if (kt0Var != null && kt0Var.c() > kt0Var.b() && chessAccessibilityService.getResources().getDisplayMetrics().widthPixels > chessAccessibilityService.getResources().getDisplayMetrics().heightPixels && chessAccessibilityService.tt() == null) {
+        if (nt0Var != null && nt0Var.c() > nt0Var.b() && chessAccessibilityService.getResources().getDisplayMetrics().widthPixels > chessAccessibilityService.getResources().getDisplayMetrics().heightPixels && chessAccessibilityService.tt() == null) {
             chessAccessibilityService.qq = "landscape";
             return null;
         }
         try {
-            rt0 rt0VarA = chessAccessibilityService.oo.a(arrayListD);
+            ut0 ut0VarA = chessAccessibilityService.oo.a(arrayListD);
             int size8 = arrayListD.size();
-            int i17 = rt0VarA.b;
+            int i17 = ut0VarA.b;
             if (i17 == size8) {
-                st0 st0Var = chessAccessibilityService.kk;
-                st0Var.a = null;
-                st0Var.b = 0;
-                st0Var.d.clear();
+                vt0 vt0Var = chessAccessibilityService.kk;
+                vt0Var.a = null;
+                vt0Var.b = 0;
+                vt0Var.d.clear();
                 if (arrayListD.isEmpty()) {
                     if (!arrayList.isEmpty()) {
                         int size9 = arrayList.size();
@@ -1032,30 +1032,30 @@ public final class ChessAccessibilityService extends AccessibilityService {
                         while (i18 < size9) {
                             Object obj12 = arrayList.get(i18);
                             i18++;
-                            nu nuVar5 = (nu) obj12;
+                            ou ouVar5 = (ou) obj12;
                             List list5 = f1;
                             if (list5 == null || !list5.isEmpty()) {
                                 Iterator it7 = list5.iterator();
                                 while (true) {
                                     if (!it7.hasNext()) {
                                         continue;
-                                    } else if (m02.up(e02.K(nuVar5.a).toString(), (String) it7.next())) {
+                                    } else if (c12.up(u02.K(ouVar5.a).toString(), (String) it7.next())) {
                                     }
                                 }
                             }
                         }
                     }
                 }
-                int i19 = rt0VarA.b;
-                String str5 = rt0VarA.a;
-                boolean z14 = kt0Var == null || (kt0Var.a == 0 && kt0Var.b == 0 && Math.abs(kt0Var.c() - chessAccessibilityService.getResources().getDisplayMetrics().widthPixels) <= 2);
+                int i19 = ut0VarA.b;
+                String str5 = ut0VarA.a;
+                boolean z14 = nt0Var == null || (nt0Var.a == 0 && nt0Var.b == 0 && Math.abs(nt0Var.c() - chessAccessibilityService.getResources().getDisplayMetrics().widthPixels) <= 2);
                 Rect rectTt = chessAccessibilityService.tt();
                 if (!z14 || arrayList2 == null) {
                     arrayList4 = arrayList2;
-                    mt0VarB = null;
+                    pt0VarB = null;
                 } else {
                     arrayList4 = arrayList2;
-                    mt0VarB = ot0.b(arrayList4, arrayList3, iIntValue, i, f);
+                    pt0VarB = rt0.b(arrayList4, arrayList3, iIntValue, i, f);
                 }
                 if (arrayList4 != null) {
                     int size10 = arrayList4.size();
@@ -1070,49 +1070,49 @@ public final class ChessAccessibilityService extends AccessibilityService {
                         obj5 = arrayList4.get(i20);
                         i20++;
                         i3 = 100;
-                        nt0 nt0Var2 = (nt0) obj5;
-                        String str6 = nt0Var2.b;
+                        qt0 qt0Var2 = (qt0) obj5;
+                        String str6 = qt0Var2.b;
                         z4 = z14;
-                        if (e02.or(str6, "board", true) || e02.or(str6, "tabuleiro", true)) {
-                            kt0 kt0Var3 = nt0Var2.a;
-                            if (kt0Var3.c() > 200 && kt0Var3.c() >= (iIntValue * 6) / 10 && kt0Var3.b() >= (kt0Var3.c() * 85) / 100 && kt0Var3.b() <= (kt0Var3.c() * 115) / 100) {
+                        if (u02.or(str6, "board", true) || u02.or(str6, "tabuleiro", true)) {
+                            nt0 nt0Var3 = qt0Var2.a;
+                            if (nt0Var3.c() > 200 && nt0Var3.c() >= (iIntValue * 6) / 10 && nt0Var3.b() >= (nt0Var3.c() * 85) / 100 && nt0Var3.b() <= (nt0Var3.c() * 115) / 100) {
                                 break;
                             }
                         }
                         arrayList4 = arrayList2;
                         z14 = z4;
                     }
-                    nt0 nt0Var3 = (nt0) obj5;
-                    kt0Var2 = nt0Var3 != null ? nt0Var3.a : null;
-                    if (kt0Var2 == null) {
-                        rectTt = c2(kt0Var2);
+                    qt0 qt0Var3 = (qt0) obj5;
+                    nt0Var2 = qt0Var3 != null ? qt0Var3.a : null;
+                    if (nt0Var2 == null) {
+                        rectTt = c2(nt0Var2);
                         rectTt.toString();
                     } else {
                         if (rectTt != null || rectTt.width() <= i3) {
                             if (!z4) {
-                                Objects.toString(kt0Var);
+                                Objects.toString(nt0Var);
                                 obj = "board";
                                 rectTt = null;
-                            } else if (mt0VarB != null) {
-                                rectTt = c2(mt0VarB.a);
+                            } else if (pt0VarB != null) {
+                                rectTt = c2(pt0VarB.a);
                                 chessAccessibilityService.h = rectTt;
-                                chessAccessibilityService.ii = kt0Var;
+                                chessAccessibilityService.ii = nt0Var;
                                 rectTt.toString();
-                            } else if (chessAccessibilityService.h == null && yq0.a(chessAccessibilityService.ii, kt0Var)) {
+                            } else if (chessAccessibilityService.h == null && zq0.a(chessAccessibilityService.ii, nt0Var)) {
                                 rectTt = chessAccessibilityService.h;
                                 Objects.toString(rectTt);
                             } else {
                                 i4 = iIntValue;
-                                cq1 cq1Var = new cq1();
-                                aq1 aq1Var = new aq1();
-                                aq1Var.c = -1;
+                                iq1 iq1Var = new iq1();
+                                gq1 gq1Var = new gq1();
+                                gq1Var.c = -1;
                                 obj = "board";
-                                ll(chessAccessibilityService, d, i4, new aq1(), cq1Var, aq1Var, accessibilityNodeInfo, 0);
-                                obj2 = cq1Var.c;
+                                ll(chessAccessibilityService, d, i4, new gq1(), iq1Var, gq1Var, accessibilityNodeInfo, 0);
+                                obj2 = iq1Var.c;
                                 if (obj2 != null) {
                                     Objects.toString(obj2);
                                 }
-                                rect = (Rect) cq1Var.c;
+                                rect = (Rect) iq1Var.c;
                                 if (rect == null) {
                                     rectTt = jj(i4, arrayList);
                                     rectTt.toString();
@@ -1129,7 +1129,7 @@ public final class ChessAccessibilityService extends AccessibilityService {
                                     }
                                 }
                             }
-                            listY = e02.y(str5, new String[]{" "});
+                            listY = u02.y(str5, new String[]{" "});
                             String str7 = (String) listY.get(0);
                             if (2 < listY.size()) {
                                 obj3 = listY.get(2);
@@ -1142,29 +1142,29 @@ public final class ChessAccessibilityService extends AccessibilityService {
                             } else {
                                 obj4 = "w";
                             }
-                            chOf = e02.of((CharSequence) obj4);
+                            chOf = u02.of((CharSequence) obj4);
                             if (chOf != null) {
                                 cCharValue = chOf.charValue();
                             } else {
                                 cCharValue = 'w';
                             }
-                            lt0 lt0Var = chessAccessibilityService.pp;
+                            ot0 ot0Var = chessAccessibilityService.pp;
                             if (cCharValue == 'w') {
                                 z5 = true;
                             } else {
                                 z5 = false;
                             }
-                            if (mt0VarB != null) {
-                                d4 = mt0VarB.b;
+                            if (pt0VarB != null) {
+                                d4 = pt0VarB.b;
                             } else {
                                 d4 = null;
                             }
-                            if (mt0VarB != null) {
-                                d5 = mt0VarB.c;
+                            if (pt0VarB != null) {
+                                d5 = pt0VarB.c;
                             } else {
                                 d5 = null;
                             }
-                            boolA = lt0Var.a(str5, z5, d4, d5, SystemClock.elapsedRealtime());
+                            boolA = ot0Var.a(str5, z5, d4, d5, SystemClock.elapsedRealtime());
                             if (rectTt != null) {
                                 boolUu = uu(arrayList, rectTt, str);
                             } else {
@@ -1178,51 +1178,51 @@ public final class ChessAccessibilityService extends AccessibilityService {
                                 str4 = "bottom";
                             }
                             if (boolA == null) {
-                                jt0Var = new jt0("guess", str4, false, false);
+                                mt0Var = new mt0("guess", str4, false, false);
                                 z6 = true;
                             } else {
                                 z6 = true;
-                                jt0Var = new jt0("clock", str4, !boolA.booleanValue(), true);
+                                mt0Var = new mt0("clock", str4, !boolA.booleanValue(), true);
                             }
-                            boolean z15 = jt0Var.a;
-                            boolean z16 = jt0Var.b;
+                            boolean z15 = mt0Var.a;
+                            boolean z16 = mt0Var.b;
                             if (!chessAccessibilityService.d1 && i19 > 0) {
                                 chessAccessibilityService.d1 = z6;
                                 ii(accessibilityNodeInfo, 0);
                             }
-                            String str9 = jt0Var.c;
+                            String str9 = mt0Var.c;
                             int i21 = chessAccessibilityService.pp.g;
                             Objects.toString(rectTt);
                             Map map = chessAccessibilityService.tt;
-                            yg1 yg1VarH0 = gn2.h0("fen", str5);
-                            yg1 yg1VarH1 = gn2.h0("turn", String.valueOf(cCharValue));
-                            yg1 yg1VarH2 = gn2.h0("flipped", Boolean.valueOf(z15));
-                            yg1 yg1VarH3 = gn2.h0("flip", str9);
+                            dh1 dh1VarH0 = ao2.h0("fen", str5);
+                            dh1 dh1VarH1 = ao2.h0("turn", String.valueOf(cCharValue));
+                            dh1 dh1VarH2 = ao2.h0("flipped", Boolean.valueOf(z15));
+                            dh1 dh1VarH3 = ao2.h0("flip", str9);
                             i5 = chessAccessibilityService.pp.g;
                             numValueOf2 = Integer.valueOf(i5);
                             if (i5 <= 0) {
                                 numValueOf2 = null;
                             }
-                            yg1 yg1VarH4 = gn2.h0("clock_quiet", numValueOf2);
-                            yg1 yg1VarH5 = gn2.h0("name", jt0Var.d);
+                            dh1 dh1VarH4 = ao2.h0("clock_quiet", numValueOf2);
+                            dh1 dh1VarH5 = ao2.h0("name", mt0Var.d);
                             if (rectTt != null) {
                                 iArr = new int[]{rectTt.left, rectTt.top, rectTt.right, rectTt.bottom};
                             } else {
                                 iArr = null;
                             }
-                            chessAccessibilityService.tt = x01.h2(map, x01.h1(yg1VarH0, yg1VarH1, yg1VarH2, yg1VarH3, yg1VarH4, yg1VarH5, gn2.h0(obj, iArr)));
+                            chessAccessibilityService.tt = b11.h2(map, b11.h1(dh1VarH0, dh1VarH1, dh1VarH2, dh1VarH3, dh1VarH4, dh1VarH5, ao2.h0(obj, iArr)));
                             a aVar = new a(str7, str8, rectTt, z15, i19, z16, Character.valueOf(cCharValue), str5, false, null, null, 1792);
-                            iq iqVar = chessAccessibilityService.ll;
-                            iqVar.getClass();
-                            iqVar.c = new ArrayList(arrayListD);
-                            iqVar.a = 0;
+                            kq kqVar = chessAccessibilityService.ll;
+                            kqVar.getClass();
+                            kqVar.c = new ArrayList(arrayListD);
+                            kqVar.a = 0;
                             chessAccessibilityService.mm = aVar;
                             return aVar;
                         }
                         rectTt.toString();
                     }
                     obj = "board";
-                    listY = e02.y(str5, new String[]{" "});
+                    listY = u02.y(str5, new String[]{" "});
                     String str10 = (String) listY.get(0);
                     if (2 < listY.size()) {
                         obj3 = listY.get(2);
@@ -1235,29 +1235,29 @@ public final class ChessAccessibilityService extends AccessibilityService {
                     } else {
                         obj4 = "w";
                     }
-                    chOf = e02.of((CharSequence) obj4);
+                    chOf = u02.of((CharSequence) obj4);
                     if (chOf != null) {
                         cCharValue = chOf.charValue();
                     } else {
                         cCharValue = 'w';
                     }
-                    lt0 lt0Var2 = chessAccessibilityService.pp;
+                    ot0 ot0Var2 = chessAccessibilityService.pp;
                     if (cCharValue == 'w') {
                         z5 = true;
                     } else {
                         z5 = false;
                     }
-                    if (mt0VarB != null) {
-                        d4 = mt0VarB.b;
+                    if (pt0VarB != null) {
+                        d4 = pt0VarB.b;
                     } else {
                         d4 = null;
                     }
-                    if (mt0VarB != null) {
-                        d5 = mt0VarB.c;
+                    if (pt0VarB != null) {
+                        d5 = pt0VarB.c;
                     } else {
                         d5 = null;
                     }
-                    boolA = lt0Var2.a(str5, z5, d4, d5, SystemClock.elapsedRealtime());
+                    boolA = ot0Var2.a(str5, z5, d4, d5, SystemClock.elapsedRealtime());
                     if (rectTt != null) {
                         boolUu = uu(arrayList, rectTt, str);
                     } else {
@@ -1271,74 +1271,74 @@ public final class ChessAccessibilityService extends AccessibilityService {
                         str4 = "bottom";
                     }
                     if (boolA == null) {
-                        jt0Var = new jt0("guess", str4, false, false);
+                        mt0Var = new mt0("guess", str4, false, false);
                         z6 = true;
                     } else {
                         z6 = true;
-                        jt0Var = new jt0("clock", str4, !boolA.booleanValue(), true);
+                        mt0Var = new mt0("clock", str4, !boolA.booleanValue(), true);
                     }
-                    boolean z17 = jt0Var.a;
-                    boolean z18 = jt0Var.b;
+                    boolean z17 = mt0Var.a;
+                    boolean z18 = mt0Var.b;
                     if (!chessAccessibilityService.d1) {
                         chessAccessibilityService.d1 = z6;
                         ii(accessibilityNodeInfo, 0);
                     }
-                    String str12 = jt0Var.c;
+                    String str12 = mt0Var.c;
                     int i22 = chessAccessibilityService.pp.g;
                     Objects.toString(rectTt);
                     Map map2 = chessAccessibilityService.tt;
-                    yg1 yg1VarH6 = gn2.h0("fen", str5);
-                    yg1 yg1VarH7 = gn2.h0("turn", String.valueOf(cCharValue));
-                    yg1 yg1VarH8 = gn2.h0("flipped", Boolean.valueOf(z17));
-                    yg1 yg1VarH9 = gn2.h0("flip", str12);
+                    dh1 dh1VarH6 = ao2.h0("fen", str5);
+                    dh1 dh1VarH7 = ao2.h0("turn", String.valueOf(cCharValue));
+                    dh1 dh1VarH8 = ao2.h0("flipped", Boolean.valueOf(z17));
+                    dh1 dh1VarH9 = ao2.h0("flip", str12);
                     i5 = chessAccessibilityService.pp.g;
                     numValueOf2 = Integer.valueOf(i5);
                     if (i5 <= 0) {
                         numValueOf2 = null;
                     }
-                    yg1 yg1VarH10 = gn2.h0("clock_quiet", numValueOf2);
-                    yg1 yg1VarH11 = gn2.h0("name", jt0Var.d);
+                    dh1 dh1VarH10 = ao2.h0("clock_quiet", numValueOf2);
+                    dh1 dh1VarH11 = ao2.h0("name", mt0Var.d);
                     if (rectTt != null) {
                         iArr = new int[]{rectTt.left, rectTt.top, rectTt.right, rectTt.bottom};
                     } else {
                         iArr = null;
                     }
-                    chessAccessibilityService.tt = x01.h2(map2, x01.h1(yg1VarH6, yg1VarH7, yg1VarH8, yg1VarH9, yg1VarH10, yg1VarH11, gn2.h0(obj, iArr)));
+                    chessAccessibilityService.tt = b11.h2(map2, b11.h1(dh1VarH6, dh1VarH7, dh1VarH8, dh1VarH9, dh1VarH10, dh1VarH11, ao2.h0(obj, iArr)));
                     a aVar2 = new a(str10, str11, rectTt, z17, i19, z18, Character.valueOf(cCharValue), str5, false, null, null, 1792);
-                    iq iqVar2 = chessAccessibilityService.ll;
-                    iqVar2.getClass();
-                    iqVar2.c = new ArrayList(arrayListD);
-                    iqVar2.a = 0;
+                    kq kqVar2 = chessAccessibilityService.ll;
+                    kqVar2.getClass();
+                    kqVar2.c = new ArrayList(arrayListD);
+                    kqVar2.a = 0;
                     chessAccessibilityService.mm = aVar2;
                     return aVar2;
                 }
                 z4 = z14;
                 i3 = 100;
-                if (kt0Var2 == null) {
+                if (nt0Var2 == null) {
                     if (rectTt != null) {
                         if (!z4) {
-                            Objects.toString(kt0Var);
+                            Objects.toString(nt0Var);
                             obj = "board";
                             rectTt = null;
-                        } else if (mt0VarB != null) {
-                            rectTt = c2(mt0VarB.a);
+                        } else if (pt0VarB != null) {
+                            rectTt = c2(pt0VarB.a);
                             chessAccessibilityService.h = rectTt;
-                            chessAccessibilityService.ii = kt0Var;
+                            chessAccessibilityService.ii = nt0Var;
                             rectTt.toString();
                         } else {
                             if (chessAccessibilityService.h == null) {
                             }
                             i4 = iIntValue;
-                            cq1 cq1Var2 = new cq1();
-                            aq1 aq1Var2 = new aq1();
-                            aq1Var2.c = -1;
+                            iq1 iq1Var2 = new iq1();
+                            gq1 gq1Var2 = new gq1();
+                            gq1Var2.c = -1;
                             obj = "board";
-                            ll(chessAccessibilityService, d, i4, new aq1(), cq1Var2, aq1Var2, accessibilityNodeInfo, 0);
-                            obj2 = cq1Var2.c;
+                            ll(chessAccessibilityService, d, i4, new gq1(), iq1Var2, gq1Var2, accessibilityNodeInfo, 0);
+                            obj2 = iq1Var2.c;
                             if (obj2 != null) {
                                 Objects.toString(obj2);
                             }
-                            rect = (Rect) cq1Var2.c;
+                            rect = (Rect) iq1Var2.c;
                             if (rect == null) {
                                 rectTt = jj(i4, arrayList);
                                 rectTt.toString();
@@ -1356,28 +1356,28 @@ public final class ChessAccessibilityService extends AccessibilityService {
                             }
                         }
                     } else if (!z4) {
-                        Objects.toString(kt0Var);
+                        Objects.toString(nt0Var);
                         obj = "board";
                         rectTt = null;
-                    } else if (mt0VarB != null) {
-                        rectTt = c2(mt0VarB.a);
+                    } else if (pt0VarB != null) {
+                        rectTt = c2(pt0VarB.a);
                         chessAccessibilityService.h = rectTt;
-                        chessAccessibilityService.ii = kt0Var;
+                        chessAccessibilityService.ii = nt0Var;
                         rectTt.toString();
                     } else {
                         if (chessAccessibilityService.h == null) {
                         }
                         i4 = iIntValue;
-                        cq1 cq1Var3 = new cq1();
-                        aq1 aq1Var3 = new aq1();
-                        aq1Var3.c = -1;
+                        iq1 iq1Var3 = new iq1();
+                        gq1 gq1Var3 = new gq1();
+                        gq1Var3.c = -1;
                         obj = "board";
-                        ll(chessAccessibilityService, d, i4, new aq1(), cq1Var3, aq1Var3, accessibilityNodeInfo, 0);
-                        obj2 = cq1Var3.c;
+                        ll(chessAccessibilityService, d, i4, new gq1(), iq1Var3, gq1Var3, accessibilityNodeInfo, 0);
+                        obj2 = iq1Var3.c;
                         if (obj2 != null) {
                             Objects.toString(obj2);
                         }
-                        rect = (Rect) cq1Var3.c;
+                        rect = (Rect) iq1Var3.c;
                         if (rect == null) {
                             rectTt = jj(i4, arrayList);
                             rectTt.toString();
@@ -1394,7 +1394,7 @@ public final class ChessAccessibilityService extends AccessibilityService {
                             }
                         }
                     }
-                    listY = e02.y(str5, new String[]{" "});
+                    listY = u02.y(str5, new String[]{" "});
                     String str13 = (String) listY.get(0);
                     if (2 < listY.size()) {
                         obj3 = listY.get(2);
@@ -1407,29 +1407,29 @@ public final class ChessAccessibilityService extends AccessibilityService {
                     } else {
                         obj4 = "w";
                     }
-                    chOf = e02.of((CharSequence) obj4);
+                    chOf = u02.of((CharSequence) obj4);
                     if (chOf != null) {
                         cCharValue = chOf.charValue();
                     } else {
                         cCharValue = 'w';
                     }
-                    lt0 lt0Var3 = chessAccessibilityService.pp;
+                    ot0 ot0Var3 = chessAccessibilityService.pp;
                     if (cCharValue == 'w') {
                         z5 = true;
                     } else {
                         z5 = false;
                     }
-                    if (mt0VarB != null) {
-                        d4 = mt0VarB.b;
+                    if (pt0VarB != null) {
+                        d4 = pt0VarB.b;
                     } else {
                         d4 = null;
                     }
-                    if (mt0VarB != null) {
-                        d5 = mt0VarB.c;
+                    if (pt0VarB != null) {
+                        d5 = pt0VarB.c;
                     } else {
                         d5 = null;
                     }
-                    boolA = lt0Var3.a(str5, z5, d4, d5, SystemClock.elapsedRealtime());
+                    boolA = ot0Var3.a(str5, z5, d4, d5, SystemClock.elapsedRealtime());
                     if (rectTt != null) {
                         boolUu = uu(arrayList, rectTt, str);
                     } else {
@@ -1443,51 +1443,51 @@ public final class ChessAccessibilityService extends AccessibilityService {
                         str4 = "bottom";
                     }
                     if (boolA == null) {
-                        jt0Var = new jt0("guess", str4, false, false);
+                        mt0Var = new mt0("guess", str4, false, false);
                         z6 = true;
                     } else {
                         z6 = true;
-                        jt0Var = new jt0("clock", str4, !boolA.booleanValue(), true);
+                        mt0Var = new mt0("clock", str4, !boolA.booleanValue(), true);
                     }
-                    boolean z19 = jt0Var.a;
-                    boolean z110 = jt0Var.b;
+                    boolean z19 = mt0Var.a;
+                    boolean z110 = mt0Var.b;
                     if (!chessAccessibilityService.d1) {
                         chessAccessibilityService.d1 = z6;
                         ii(accessibilityNodeInfo, 0);
                     }
-                    String str15 = jt0Var.c;
+                    String str15 = mt0Var.c;
                     int i23 = chessAccessibilityService.pp.g;
                     Objects.toString(rectTt);
                     Map map3 = chessAccessibilityService.tt;
-                    yg1 yg1VarH12 = gn2.h0("fen", str5);
-                    yg1 yg1VarH13 = gn2.h0("turn", String.valueOf(cCharValue));
-                    yg1 yg1VarH14 = gn2.h0("flipped", Boolean.valueOf(z19));
-                    yg1 yg1VarH15 = gn2.h0("flip", str15);
+                    dh1 dh1VarH12 = ao2.h0("fen", str5);
+                    dh1 dh1VarH13 = ao2.h0("turn", String.valueOf(cCharValue));
+                    dh1 dh1VarH14 = ao2.h0("flipped", Boolean.valueOf(z19));
+                    dh1 dh1VarH15 = ao2.h0("flip", str15);
                     i5 = chessAccessibilityService.pp.g;
                     numValueOf2 = Integer.valueOf(i5);
                     if (i5 <= 0) {
                         numValueOf2 = null;
                     }
-                    yg1 yg1VarH16 = gn2.h0("clock_quiet", numValueOf2);
-                    yg1 yg1VarH17 = gn2.h0("name", jt0Var.d);
+                    dh1 dh1VarH16 = ao2.h0("clock_quiet", numValueOf2);
+                    dh1 dh1VarH17 = ao2.h0("name", mt0Var.d);
                     if (rectTt != null) {
                         iArr = new int[]{rectTt.left, rectTt.top, rectTt.right, rectTt.bottom};
                     } else {
                         iArr = null;
                     }
-                    chessAccessibilityService.tt = x01.h2(map3, x01.h1(yg1VarH12, yg1VarH13, yg1VarH14, yg1VarH15, yg1VarH16, yg1VarH17, gn2.h0(obj, iArr)));
+                    chessAccessibilityService.tt = b11.h2(map3, b11.h1(dh1VarH12, dh1VarH13, dh1VarH14, dh1VarH15, dh1VarH16, dh1VarH17, ao2.h0(obj, iArr)));
                     a aVar3 = new a(str13, str14, rectTt, z19, i19, z110, Character.valueOf(cCharValue), str5, false, null, null, 1792);
-                    iq iqVar3 = chessAccessibilityService.ll;
-                    iqVar3.getClass();
-                    iqVar3.c = new ArrayList(arrayListD);
-                    iqVar3.a = 0;
+                    kq kqVar3 = chessAccessibilityService.ll;
+                    kqVar3.getClass();
+                    kqVar3.c = new ArrayList(arrayListD);
+                    kqVar3.a = 0;
                     chessAccessibilityService.mm = aVar3;
                     return aVar3;
                 }
-                rectTt = c2(kt0Var2);
+                rectTt = c2(nt0Var2);
                 rectTt.toString();
                 obj = "board";
-                listY = e02.y(str5, new String[]{" "});
+                listY = u02.y(str5, new String[]{" "});
                 String str16 = (String) listY.get(0);
                 if (2 < listY.size()) {
                     obj3 = listY.get(2);
@@ -1500,29 +1500,29 @@ public final class ChessAccessibilityService extends AccessibilityService {
                 } else {
                     obj4 = "w";
                 }
-                chOf = e02.of((CharSequence) obj4);
+                chOf = u02.of((CharSequence) obj4);
                 if (chOf != null) {
                     cCharValue = chOf.charValue();
                 } else {
                     cCharValue = 'w';
                 }
-                lt0 lt0Var4 = chessAccessibilityService.pp;
+                ot0 ot0Var4 = chessAccessibilityService.pp;
                 if (cCharValue == 'w') {
                     z5 = true;
                 } else {
                     z5 = false;
                 }
-                if (mt0VarB != null) {
-                    d4 = mt0VarB.b;
+                if (pt0VarB != null) {
+                    d4 = pt0VarB.b;
                 } else {
                     d4 = null;
                 }
-                if (mt0VarB != null) {
-                    d5 = mt0VarB.c;
+                if (pt0VarB != null) {
+                    d5 = pt0VarB.c;
                 } else {
                     d5 = null;
                 }
-                boolA = lt0Var4.a(str5, z5, d4, d5, SystemClock.elapsedRealtime());
+                boolA = ot0Var4.a(str5, z5, d4, d5, SystemClock.elapsedRealtime());
                 if (rectTt != null) {
                     boolUu = uu(arrayList, rectTt, str);
                 } else {
@@ -1536,59 +1536,59 @@ public final class ChessAccessibilityService extends AccessibilityService {
                     str4 = "bottom";
                 }
                 if (boolA == null) {
-                    jt0Var = new jt0("guess", str4, false, false);
+                    mt0Var = new mt0("guess", str4, false, false);
                     z6 = true;
                 } else {
                     z6 = true;
-                    jt0Var = new jt0("clock", str4, !boolA.booleanValue(), true);
+                    mt0Var = new mt0("clock", str4, !boolA.booleanValue(), true);
                 }
-                boolean z111 = jt0Var.a;
-                boolean z112 = jt0Var.b;
+                boolean z111 = mt0Var.a;
+                boolean z112 = mt0Var.b;
                 if (!chessAccessibilityService.d1) {
                     chessAccessibilityService.d1 = z6;
                     ii(accessibilityNodeInfo, 0);
                 }
-                String str18 = jt0Var.c;
+                String str18 = mt0Var.c;
                 int i24 = chessAccessibilityService.pp.g;
                 Objects.toString(rectTt);
                 Map map4 = chessAccessibilityService.tt;
-                yg1 yg1VarH18 = gn2.h0("fen", str5);
-                yg1 yg1VarH19 = gn2.h0("turn", String.valueOf(cCharValue));
-                yg1 yg1VarH110 = gn2.h0("flipped", Boolean.valueOf(z111));
-                yg1 yg1VarH111 = gn2.h0("flip", str18);
+                dh1 dh1VarH18 = ao2.h0("fen", str5);
+                dh1 dh1VarH19 = ao2.h0("turn", String.valueOf(cCharValue));
+                dh1 dh1VarH110 = ao2.h0("flipped", Boolean.valueOf(z111));
+                dh1 dh1VarH111 = ao2.h0("flip", str18);
                 i5 = chessAccessibilityService.pp.g;
                 numValueOf2 = Integer.valueOf(i5);
                 if (i5 <= 0) {
                     numValueOf2 = null;
                 }
-                yg1 yg1VarH112 = gn2.h0("clock_quiet", numValueOf2);
-                yg1 yg1VarH113 = gn2.h0("name", jt0Var.d);
+                dh1 dh1VarH112 = ao2.h0("clock_quiet", numValueOf2);
+                dh1 dh1VarH113 = ao2.h0("name", mt0Var.d);
                 if (rectTt != null) {
                     iArr = new int[]{rectTt.left, rectTt.top, rectTt.right, rectTt.bottom};
                 } else {
                     iArr = null;
                 }
-                chessAccessibilityService.tt = x01.h2(map4, x01.h1(yg1VarH18, yg1VarH19, yg1VarH110, yg1VarH111, yg1VarH112, yg1VarH113, gn2.h0(obj, iArr)));
+                chessAccessibilityService.tt = b11.h2(map4, b11.h1(dh1VarH18, dh1VarH19, dh1VarH110, dh1VarH111, dh1VarH112, dh1VarH113, ao2.h0(obj, iArr)));
                 a aVar4 = new a(str16, str17, rectTt, z111, i19, z112, Character.valueOf(cCharValue), str5, false, null, null, 1792);
-                iq iqVar4 = chessAccessibilityService.ll;
-                iqVar4.getClass();
-                iqVar4.c = new ArrayList(arrayListD);
-                iqVar4.a = 0;
+                kq kqVar4 = chessAccessibilityService.ll;
+                kqVar4.getClass();
+                kqVar4.c = new ArrayList(arrayListD);
+                kqVar4.a = 0;
                 chessAccessibilityService.mm = aVar4;
                 return aVar4;
             }
-            iq iqVar5 = chessAccessibilityService.ll;
-            ArrayList arrayList12 = (ArrayList) iqVar5.c;
+            kq kqVar5 = chessAccessibilityService.ll;
+            ArrayList arrayList12 = (ArrayList) kqVar5.c;
             a aVar5 = chessAccessibilityService.mm;
-            if (arrayList12 != null && aVar5 != null && iqVar5.a(arrayListD, i17, SystemClock.elapsedRealtime())) {
-                Object obj13 = arrayListD.get(rt0VarA.b);
+            if (arrayList12 != null && aVar5 != null && kqVar5.a(arrayListD, i17, SystemClock.elapsedRealtime())) {
+                Object obj13 = arrayListD.get(ut0VarA.b);
                 arrayListD.size();
-                ty.as(qt0VarIi.a, " ", null, null, new i1((byte) 24), 30);
+                uy.as(tt0VarIi.a, " ", null, null, new i1((byte) 24), 30);
                 Objects.toString(obj13);
-                np0 np0Var = chessAccessibilityService.e;
-                np0Var.getClass();
+                op0 op0Var = chessAccessibilityService.e;
+                op0Var.getClass();
                 arrayList12.getClass();
-                LinkedHashMap linkedHashMap = np0Var.a;
+                LinkedHashMap linkedHashMap = op0Var.a;
                 linkedHashMap.clear();
                 int size11 = arrayList12.size();
                 int i25 = 0;
@@ -1598,7 +1598,7 @@ public final class ChessAccessibilityService extends AccessibilityService {
                     i25++;
                     int i27 = i26 + 1;
                     if (i26 < 0) {
-                        uy.j0();
+                        vy.j0();
                         throw null;
                     }
                     linkedHashMap.put(Integer.valueOf(i26), (String) obj14);
@@ -1607,18 +1607,18 @@ public final class ChessAccessibilityService extends AccessibilityService {
                 return aVar5;
             }
             chessAccessibilityService.qq = "replay_failed";
-            Object obj15 = arrayListD.get(rt0VarA.b);
+            Object obj15 = arrayListD.get(ut0VarA.b);
             arrayListD.size();
-            ty.as(qt0VarIi.a, " ", null, null, new i1((byte) 18), 30);
+            uy.as(tt0VarIi.a, " ", null, null, new i1((byte) 18), 30);
             Objects.toString(obj15);
-            if (chessAccessibilityService.kk.a(arrayListD, rt0VarA.b, SystemClock.elapsedRealtime())) {
+            if (chessAccessibilityService.kk.a(arrayListD, ut0VarA.b, SystemClock.elapsedRealtime())) {
                 chessAccessibilityService.e.a.clear();
                 chessAccessibilityService.jj = false;
                 chessAccessibilityService.a0 = 0;
                 chessAccessibilityService.a1 = 0;
-                iq iqVar6 = chessAccessibilityService.ll;
-                iqVar6.c = null;
-                iqVar6.a = 0;
+                kq kqVar6 = chessAccessibilityService.ll;
+                kqVar6.c = null;
+                kqVar6.a = 0;
                 chessAccessibilityService.mm = null;
                 return null;
             }
@@ -1633,7 +1633,7 @@ public final class ChessAccessibilityService extends AccessibilityService {
         if (i <= 30) {
             String viewIdResourceName = accessibilityNodeInfo.getViewIdResourceName();
             if (viewIdResourceName != null) {
-                String strA = e02.A(viewIdResourceName, ":id/", "");
+                String strA = u02.A(viewIdResourceName, ":id/", "");
                 if (strA.length() <= 0 || map.containsKey(strA)) {
                     strA = null;
                 }
@@ -1664,10 +1664,10 @@ public final class ChessAccessibilityService extends AccessibilityService {
         Rect rect = new Rect();
         accessibilityNodeInfo.getBoundsInScreen(rect);
         CharSequence text = accessibilityNodeInfo.getText();
-        String string3 = (text == null || (string2 = text.toString()) == null) ? null : e02.K(string2).toString();
+        String string3 = (text == null || (string2 = text.toString()) == null) ? null : u02.K(string2).toString();
         if (string3 == null || string3.length() == 0) {
             CharSequence contentDescription = accessibilityNodeInfo.getContentDescription();
-            string3 = (contentDescription == null || (string = contentDescription.toString()) == null) ? null : e02.K(string).toString();
+            string3 = (contentDescription == null || (string = contentDescription.toString()) == null) ? null : u02.K(string).toString();
             if (string3 == null) {
                 str = "";
             } else {
@@ -1677,7 +1677,7 @@ public final class ChessAccessibilityService extends AccessibilityService {
             str = string3;
         }
         String viewIdResourceName = accessibilityNodeInfo.getViewIdResourceName();
-        String strF = viewIdResourceName != null ? e02.F(e02.A(viewIdResourceName, ":id/", viewIdResourceName), 64) : null;
+        String strF = viewIdResourceName != null ? u02.F(u02.A(viewIdResourceName, ":id/", viewIdResourceName), 64) : null;
         String str2 = strF == null ? "" : strF;
         int i2 = rect.left;
         int i3 = rect.top;
@@ -1685,7 +1685,7 @@ public final class ChessAccessibilityService extends AccessibilityService {
         int i5 = rect.bottom;
         CharSequence className = accessibilityNodeInfo.getClassName();
         String string4 = className != null ? className.toString() : null;
-        arrayList.add(new k60(i2, i3, i4, i5, string4 == null ? "" : string4, str, str2));
+        arrayList.add(new l60(i2, i3, i4, i5, string4 == null ? "" : string4, str, str2));
         int childCount = accessibilityNodeInfo.getChildCount();
         for (int i6 = 0; i6 < childCount; i6++) {
             AccessibilityNodeInfo child = accessibilityNodeInfo.getChild(i6);
@@ -1697,7 +1697,7 @@ public final class ChessAccessibilityService extends AccessibilityService {
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r4v1, types: [ib0] */
+    /* JADX WARN: Type inference failed for: r4v1, types: [jb0] */
     /* JADX WARN: Type inference failed for: r4v2, types: [java.util.List] */
     /* JADX WARN: Type inference failed for: r4v4, types: [java.util.ArrayList] */
     public static void f(AccessibilityNodeInfo accessibilityNodeInfo, ArrayList arrayList, ArrayList arrayList2, double d) {
@@ -1705,36 +1705,36 @@ public final class ChessAccessibilityService extends AccessibilityService {
         String string;
         String string2;
         CharSequence text = accessibilityNodeInfo.getText();
-        String string3 = (text == null || (string2 = text.toString()) == null) ? null : e02.K(string2).toString();
+        String string3 = (text == null || (string2 = text.toString()) == null) ? null : u02.K(string2).toString();
         CharSequence contentDescription = accessibilityNodeInfo.getContentDescription();
-        String string4 = (contentDescription == null || (string = contentDescription.toString()) == null) ? null : e02.K(string).toString();
+        String string4 = (contentDescription == null || (string = contentDescription.toString()) == null) ? null : u02.K(string).toString();
         Rect rect = new Rect();
         c(accessibilityNodeInfo, rect, d);
         CharSequence className = accessibilityNodeInfo.getClassName();
         String string5 = className != null ? className.toString() : null;
         if (string3 != null && string3.length() != 0) {
-            arrayList.add(new nu(string3, new Rect(rect), string5, accessibilityNodeInfo.getViewIdResourceName()));
+            arrayList.add(new ou(string3, new Rect(rect), string5, accessibilityNodeInfo.getViewIdResourceName()));
         }
         if (string4 != null && string4.length() != 0 && !string4.equals(string3)) {
-            arrayList.add(new nu(string4, new Rect(rect), string5, accessibilityNodeInfo.getViewIdResourceName()));
+            arrayList.add(new ou(string4, new Rect(rect), string5, accessibilityNodeInfo.getViewIdResourceName()));
         }
         if (arrayList2 != null) {
             if (accessibilityNodeInfo.isScrollable()) {
                 List<AccessibilityNodeInfo.AccessibilityAction> actionList = accessibilityNodeInfo.getActionList();
                 actionList.getClass();
-                arrayList3 = new ArrayList(vy.j1(actionList, 10));
+                arrayList3 = new ArrayList(wy.j1(actionList, 10));
                 Iterator it = actionList.iterator();
                 while (it.hasNext()) {
                     arrayList3.add(Integer.valueOf(((AccessibilityNodeInfo.AccessibilityAction) it.next()).getId()));
                 }
             } else {
-                arrayList3 = ib0.c;
+                arrayList3 = jb0.c;
             }
-            kt0 kt0VarC0 = c0(rect);
+            nt0 nt0VarC0 = c0(rect);
             if (string3 == null || string3.length() == 0) {
                 string3 = string4 == null ? "" : string4;
             }
-            arrayList2.add(new nt0(kt0VarC0, string3, arrayList3.contains(4096), arrayList3.contains(8192)));
+            arrayList2.add(new qt0(nt0VarC0, string3, arrayList3.contains(4096), arrayList3.contains(8192)));
         }
         int childCount = accessibilityNodeInfo.getChildCount();
         for (int i = 0; i < childCount; i++) {
@@ -1754,9 +1754,9 @@ public final class ChessAccessibilityService extends AccessibilityService {
         while (i2 < size) {
             Object obj = arrayList.get(i2);
             i2++;
-            nu nuVar = (nu) obj;
-            String string = e02.K(nuVar.a).toString();
-            if (g1.e(string) || (g2.e(string) && (str = nuVar.c) != null && e02.or(str, "TextView", false))) {
+            ou ouVar = (ou) obj;
+            String string = u02.K(ouVar.a).toString();
+            if (g1.e(string) || (g2.e(string) && (str = ouVar.c) != null && u02.or(str, "TextView", false))) {
                 i++;
             }
         }
@@ -1774,16 +1774,16 @@ public final class ChessAccessibilityService extends AccessibilityService {
             rect.height();
             CharSequence className = accessibilityNodeInfo.getClassName();
             if (className != null && (string3 = className.toString()) != null) {
-                e02.B(string3, '.', string3);
+                u02.B(string3, '.', string3);
             }
             CharSequence text = accessibilityNodeInfo.getText();
             String strF = "";
-            String strF2 = (text == null || (string2 = text.toString()) == null) ? "" : e02.F(string2, 30);
+            String strF2 = (text == null || (string2 = text.toString()) == null) ? "" : u02.F(string2, 30);
             CharSequence contentDescription = accessibilityNodeInfo.getContentDescription();
             if (contentDescription != null && (string = contentDescription.toString()) != null) {
-                strF = e02.F(string, 30);
+                strF = u02.F(string, 30);
             }
-            m02.so("  ", i);
+            c12.so("  ", i);
             if (iWidth <= 200 && strF2.length() <= 0) {
                 strF.length();
             }
@@ -1806,12 +1806,12 @@ public final class ChessAccessibilityService extends AccessibilityService {
         Iterator it = arrayList.iterator();
         Integer num = null;
         if (!it.hasNext()) {
-            m40.kk();
+            n40.kk();
             return null;
         }
-        int i2 = ((nu) it.next()).b.bottom;
+        int i2 = ((ou) it.next()).b.bottom;
         while (it.hasNext()) {
-            int i3 = ((nu) it.next()).b.bottom;
+            int i3 = ((ou) it.next()).b.bottom;
             if (i2 < i3) {
                 i2 = i3;
             }
@@ -1823,16 +1823,16 @@ public final class ChessAccessibilityService extends AccessibilityService {
         while (i5 < size) {
             Object obj = arrayList.get(i5);
             i5++;
-            nu nuVar = (nu) obj;
-            if (kk(i, nuVar) && nuVar.b.centerY() < i4) {
+            ou ouVar = (ou) obj;
+            if (kk(i, ouVar) && ouVar.b.centerY() < i4) {
                 arrayList2.add(obj);
             }
         }
         Iterator it2 = arrayList2.iterator();
         if (it2.hasNext()) {
-            numValueOf = Integer.valueOf(((nu) it2.next()).b.bottom);
+            numValueOf = Integer.valueOf(((ou) it2.next()).b.bottom);
             while (it2.hasNext()) {
-                Integer numValueOf2 = Integer.valueOf(((nu) it2.next()).b.bottom);
+                Integer numValueOf2 = Integer.valueOf(((ou) it2.next()).b.bottom);
                 if (numValueOf.compareTo(numValueOf2) < 0) {
                     numValueOf = numValueOf2;
                 }
@@ -1846,21 +1846,21 @@ public final class ChessAccessibilityService extends AccessibilityService {
         while (i6 < size2) {
             Object obj2 = arrayList.get(i6);
             i6++;
-            nu nuVar2 = (nu) obj2;
-            if (kk(i, nuVar2) && nuVar2.b.centerY() > i4) {
+            ou ouVar2 = (ou) obj2;
+            if (kk(i, ouVar2) && ouVar2.b.centerY() > i4) {
                 arrayList3.add(obj2);
             }
         }
         Iterator it3 = arrayList3.iterator();
         if (it3.hasNext()) {
-            Integer numValueOf3 = Integer.valueOf(((nu) it3.next()).b.top);
+            Integer numValueOf3 = Integer.valueOf(((ou) it3.next()).b.top);
             loop3: while (true) {
                 num = numValueOf3;
                 do {
                     if (!it3.hasNext()) {
                         break loop3;
                     }
-                    numValueOf3 = Integer.valueOf(((nu) it3.next()).b.top);
+                    numValueOf3 = Integer.valueOf(((ou) it3.next()).b.top);
                 } while (num.compareTo(numValueOf3) <= 0);
             }
         }
@@ -1883,11 +1883,11 @@ public final class ChessAccessibilityService extends AccessibilityService {
         while (i9 < size3) {
             Object obj3 = arrayList.get(i9);
             i9++;
-            nu nuVar3 = (nu) obj3;
-            linkedHashSet.add(Integer.valueOf(nuVar3.b.top));
-            linkedHashSet.add(Integer.valueOf(nuVar3.b.bottom));
+            ou ouVar3 = (ou) obj3;
+            linkedHashSet.add(Integer.valueOf(ouVar3.b.top));
+            linkedHashSet.add(Integer.valueOf(ouVar3.b.bottom));
         }
-        List listA = ty.A(linkedHashSet);
+        List listA = uy.A(linkedHashSet);
         int i10 = (i << 1) / 5;
         int size4 = listA.size() - 1;
         int iIntValue3 = i;
@@ -1913,18 +1913,18 @@ public final class ChessAccessibilityService extends AccessibilityService {
         return new Rect(0, i15, i, iMin + i15);
     }
 
-    public static final boolean kk(int i, nu nuVar) {
-        String string = e02.K(nuVar.a).toString();
-        return nuVar.b.width() < (i * 3) / 4 && !g2.e(string) && !g0.e(string) && string.length() > 1;
+    public static final boolean kk(int i, ou ouVar) {
+        String string = u02.K(ouVar.a).toString();
+        return ouVar.b.width() < (i * 3) / 4 && !g2.e(string) && !g0.e(string) && string.length() > 1;
     }
 
     /* JADX WARN: Code duplicated, block: B:38:0x008b  */
-    public static final void ll(ChessAccessibilityService chessAccessibilityService, double d, int i, aq1 aq1Var, cq1 cq1Var, aq1 aq1Var2, AccessibilityNodeInfo accessibilityNodeInfo, int i2) {
+    public static final void ll(ChessAccessibilityService chessAccessibilityService, double d, int i, gq1 gq1Var, iq1 iq1Var, gq1 gq1Var2, AccessibilityNodeInfo accessibilityNodeInfo, int i2) {
         String string;
-        cq1 cq1Var2;
-        aq1 aq1Var3;
+        iq1 iq1Var2;
+        gq1 gq1Var3;
         int i3;
-        aq1 aq1Var4 = aq1Var;
+        gq1 gq1Var4 = gq1Var;
         Rect rect = new Rect();
         double d4 = d;
         c(accessibilityNodeInfo, rect, d4);
@@ -1934,10 +1934,10 @@ public final class ChessAccessibilityService extends AccessibilityService {
         if (contentDescription == null || (string = contentDescription.toString()) == null) {
             string = "";
         }
-        boolean z = e02.or(string, "board", true) || e02.or(string, "tabuleiro", true) || e02.or(string, "chessboard", true);
+        boolean z = u02.or(string, "board", true) || u02.or(string, "tabuleiro", true) || u02.or(string, "chessboard", true);
         if (iWidth <= 200 || iHeight <= 200) {
-            cq1Var2 = cq1Var;
-            aq1Var3 = aq1Var2;
+            iq1Var2 = iq1Var;
+            gq1Var3 = gq1Var2;
         } else {
             boolean z2 = iHeight >= (iWidth * 85) / 100 && iHeight <= (iWidth * 115) / 100;
             float f = iWidth / i;
@@ -1946,16 +1946,16 @@ public final class ChessAccessibilityService extends AccessibilityService {
             } else {
                 i3 = (!z2 || f < 0.9f || f > 1.1f) ? 0 : i2 + 50;
             }
-            if (i3 > aq1Var4.c) {
+            if (i3 > gq1Var4.c) {
                 Rect rect2 = new Rect(rect);
-                cq1Var2 = cq1Var;
-                cq1Var2.c = rect2;
-                aq1Var3 = aq1Var2;
-                aq1Var3.c = i2;
-                aq1Var4.c = i3;
+                iq1Var2 = iq1Var;
+                iq1Var2.c = rect2;
+                gq1Var3 = gq1Var2;
+                gq1Var3.c = i2;
+                gq1Var4.c = i3;
             } else {
-                cq1Var2 = cq1Var;
-                aq1Var3 = aq1Var2;
+                iq1Var2 = iq1Var;
+                gq1Var3 = gq1Var2;
             }
         }
         int childCount = accessibilityNodeInfo.getChildCount();
@@ -1963,14 +1963,14 @@ public final class ChessAccessibilityService extends AccessibilityService {
         while (i4 < childCount) {
             AccessibilityNodeInfo child = accessibilityNodeInfo.getChild(i4);
             if (child != null) {
-                ll(chessAccessibilityService, d4, i, aq1Var4, cq1Var2, aq1Var3, child, i2 + 1);
+                ll(chessAccessibilityService, d4, i, gq1Var4, iq1Var2, gq1Var3, child, i2 + 1);
                 child.recycle();
             }
             i4++;
             d4 = d;
-            aq1Var4 = aq1Var;
-            cq1Var2 = cq1Var;
-            aq1Var3 = aq1Var2;
+            gq1Var4 = gq1Var;
+            iq1Var2 = iq1Var;
+            gq1Var3 = gq1Var2;
         }
     }
 
@@ -1998,60 +1998,60 @@ public final class ChessAccessibilityService extends AccessibilityService {
     /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
     /* JADX WARN: Code duplicated, block: B:54:0x00ac A[RETURN] */
     /* JADX WARN: Code restructure failed: missing block: B:19:0x003c, code lost:
-
+    
         if (r5.equals("chessforall") == false) goto L54;
      */
     /* JADX WARN: Code restructure failed: missing block: B:22:0x0046, code lost:
-
+    
         if (r5.equals("gamovation") == false) goto L54;
      */
     /* JADX WARN: Code restructure failed: missing block: B:32:0x0067, code lost:
-
+    
         if (r5.equals("splend") == false) goto L54;
      */
     /* JADX WARN: Code restructure failed: missing block: B:35:0x006e, code lost:
-
+    
         if (r5.equals("jeroen") != false) goto L36;
      */
     /* JADX WARN: Code restructure failed: missing block: B:36:0x0070, code lost:
-
+    
         r4 = defpackage.j2.a;
      */
     /* JADX WARN: Code restructure failed: missing block: B:37:0x0076, code lost:
-
+    
         if (r5.equals("jeroen") == false) goto L39;
      */
     /* JADX WARN: Code restructure failed: missing block: B:38:0x0078, code lost:
-
+    
         r4 = "jwtc.android.chess";
      */
     /* JADX WARN: Code restructure failed: missing block: B:40:0x007f, code lost:
-
+    
         if (r5.equals("chessforall") == false) goto L42;
      */
     /* JADX WARN: Code restructure failed: missing block: B:41:0x0081, code lost:
-
+    
         r4 = "mkisly.chess";
      */
     /* JADX WARN: Code restructure failed: missing block: B:42:0x0084, code lost:
-
+    
         r4 = null;
      */
     /* JADX WARN: Code restructure failed: missing block: B:44:0x0089, code lost:
-
+    
         return r6.equals(r4);
      */
     /* JADX WARN: Code restructure failed: missing block: B:50:0x00a1, code lost:
-
+    
         if (r5.equals("aifactory") == false) goto L54;
      */
     /* JADX WARN: Code restructure failed: missing block: B:53:0x00aa, code lost:
-
+    
         if (r5.equals("chessprince") == false) goto L54;
      */
     /* JADX WARN: Code restructure failed: missing block: B:56:0x00b5, code lost:
-
-        return r6.equals(defpackage.fw.c(r5));
+    
+        return r6.equals(defpackage.gw.c(r5));
      */
     /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
     /*
@@ -2085,7 +2085,7 @@ public final class ChessAccessibilityService extends AccessibilityService {
                 string2 = string;
             }
         } else {
-            if (e02.m(string2)) {
+            if (u02.m(string2)) {
                 string2 = null;
             }
             if (string2 == null) {
@@ -2102,7 +2102,7 @@ public final class ChessAccessibilityService extends AccessibilityService {
         if (!accessibilityNodeInfo.isVisibleToUser() || !accessibilityNodeInfo.isEnabled() || !rect.contains(i, i2)) {
             return false;
         }
-        gq1 gq1Var = j2.a;
+        mq1 mq1Var = j2.a;
         return j2.c(string2, accessibilityNodeInfo.getViewIdResourceName(), str, ch);
     }
 
@@ -2134,7 +2134,7 @@ public final class ChessAccessibilityService extends AccessibilityService {
 
     public static Boolean uu(ArrayList arrayList, Rect rect, String str) {
         Object obj;
-        String string = str != null ? e02.K(str).toString() : null;
+        String string = str != null ? u02.K(str).toString() : null;
         if (string != null && string.length() != 0 && string.length() >= 3) {
             int size = arrayList.size();
             int i = 0;
@@ -2145,26 +2145,26 @@ public final class ChessAccessibilityService extends AccessibilityService {
                 }
                 obj = arrayList.get(i);
                 i++;
-                List listG = f2.g(((nu) obj).a);
+                List listG = f2.g(((ou) obj).a);
                 if (!listG.isEmpty()) {
                     Iterator it = listG.iterator();
                     while (it.hasNext()) {
-                        if (m02.up((String) it.next(), string)) {
+                        if (c12.up((String) it.next(), string)) {
                             break loop0;
                         }
                     }
                 }
             }
-            nu nuVar = (nu) obj;
-            if (nuVar != null) {
-                return Boolean.valueOf(nuVar.b.centerY() < rect.centerY());
+            ou ouVar = (ou) obj;
+            if (ouVar != null) {
+                return Boolean.valueOf(ouVar.b.centerY() < rect.centerY());
             }
         }
         return null;
     }
 
     public static final void vv(ChessAccessibilityService chessAccessibilityService, double d, ArrayList arrayList, AccessibilityNodeInfo accessibilityNodeInfo) {
-        if (accessibilityNodeInfo.isVisibleToUser() && accessibilityNodeInfo.isEnabled() && accessibilityNodeInfo.isClickable() && yq0.a(accessibilityNodeInfo.getViewIdResourceName(), "jwtc.android.chess:id/ButtonConfirmMove")) {
+        if (accessibilityNodeInfo.isVisibleToUser() && accessibilityNodeInfo.isEnabled() && accessibilityNodeInfo.isClickable() && zq0.a(accessibilityNodeInfo.getViewIdResourceName(), "jwtc.android.chess:id/ButtonConfirmMove")) {
             Rect rect = new Rect();
             chessAccessibilityService.getClass();
             c(accessibilityNodeInfo, rect, d);
@@ -2223,7 +2223,7 @@ public final class ChessAccessibilityService extends AccessibilityService {
                     string = "";
                 }
             } else {
-                if (e02.m(string)) {
+                if (u02.m(string)) {
                     string = null;
                 }
                 if (string == null) {
@@ -2248,7 +2248,7 @@ public final class ChessAccessibilityService extends AccessibilityService {
                         while (true) {
                             if (it.hasNext()) {
                                 if (((AccessibilityNodeInfo.AccessibilityAction) it.next()).getId() == 16) {
-                                    gq1 gq1Var = j2.a;
+                                    mq1 mq1Var = j2.a;
                                     ch2 = ch;
                                     str2 = str;
                                     if (!j2.c(string, accessibilityNodeInfo.getViewIdResourceName(), str2, ch2)) {
@@ -2331,7 +2331,7 @@ public final class ChessAccessibilityService extends AccessibilityService {
     }
 
     /* JADX WARN: Code duplicated, block: B:14:0x003a  */
-    public final yg1 a0(String str, String str2, Rect rect, boolean z) {
+    public final dh1 a0(String str, String str2, Rect rect, boolean z) {
         Character chValueOf;
         double d;
         Iterator it;
@@ -2346,30 +2346,30 @@ public final class ChessAccessibilityService extends AccessibilityService {
                 if (str2 == null) {
                     chValueOf = null;
                 } else {
-                    String str3 = fy1.ww("[a-h][27][a-h][18][qnrb]", str2) ? str2 : null;
+                    String str3 = ty1.ww("[a-h][27][a-h][18][qnrb]", str2) ? str2 : null;
                     if (str3 != null) {
-                        chValueOf = Character.valueOf(e02.n(str3));
+                        chValueOf = Character.valueOf(u02.n(str3));
                     } else {
                         chValueOf = null;
                     }
                 }
                 if (chValueOf != null) {
-                    if (linkedHashMap.keySet().containsAll(e02.I("qnrb"))) {
-                        return (yg1) linkedHashMap.get(chValueOf);
+                    if (linkedHashMap.keySet().containsAll(u02.I("qnrb"))) {
+                        return (dh1) linkedHashMap.get(chValueOf);
                     }
-                    if (yq0.a(str, "lichess") && rect != null) {
-                        kt0 kt0VarC0 = c0(rect);
+                    if (zq0.a(str, "lichess") && rect != null) {
+                        nt0 nt0VarC0 = c0(rect);
                         str2.getClass();
-                        int i = kt0VarC0.d;
-                        int i2 = kt0VarC0.b;
-                        int i3 = kt0VarC0.a;
-                        String str4 = fy1.ww("[a-h][27][a-h][18][qnrb]", str2) ? str2 : null;
-                        Character chValueOf2 = str4 != null ? Character.valueOf(e02.n(str4)) : null;
+                        int i = nt0VarC0.d;
+                        int i2 = nt0VarC0.b;
+                        int i3 = nt0VarC0.a;
+                        String str4 = ty1.ww("[a-h][27][a-h][18][qnrb]", str2) ? str2 : null;
+                        Character chValueOf2 = str4 != null ? Character.valueOf(u02.n(str4)) : null;
                         if (chValueOf2 != null) {
                             char cCharValue = chValueOf2.charValue();
-                            if (kt0VarC0.c() > 0 && kt0VarC0.b() > 0) {
-                                double dC = ((double) kt0VarC0.c()) / 8.0d;
-                                double dB = ((double) kt0VarC0.b()) / 8.0d;
+                            if (nt0VarC0.c() > 0 && nt0VarC0.b() > 0) {
+                                double dC = ((double) nt0VarC0.c()) / 8.0d;
+                                double dB = ((double) nt0VarC0.b()) / 8.0d;
                                 int iCharAt = str2.charAt(2) - 'a';
                                 boolean z2 = (str2.charAt(3) == '8') != z;
                                 double d4 = i3;
@@ -2377,18 +2377,18 @@ public final class ChessAccessibilityService extends AccessibilityService {
                                     iCharAt = 7 - iCharAt;
                                 }
                                 double d5 = ((((double) iCharAt) + 0.5d) * dC) + d4;
-                                List listK = ty.K(ty.N(arrayList));
+                                List listK = uy.K(uy.N(arrayList));
                                 ArrayList arrayList2 = new ArrayList();
                                 Iterator it2 = listK.iterator();
                                 while (it2.hasNext()) {
                                     Object next = it2.next();
-                                    kt0 kt0Var = (kt0) next;
+                                    nt0 nt0Var = (nt0) next;
                                     boolean z3 = z2;
-                                    if (kt0Var.a < i3 - 1 || kt0Var.b < i2 - 1 || kt0Var.c > kt0VarC0.c + 1 || kt0Var.d > i + 1) {
+                                    if (nt0Var.a < i3 - 1 || nt0Var.b < i2 - 1 || nt0Var.c > nt0VarC0.c + 1 || nt0Var.d > i + 1) {
                                         it = it2;
                                     } else {
                                         it = it2;
-                                        if (Math.abs(((double) kt0Var.c()) - dC) <= dC * 0.2d && Math.abs(((double) kt0Var.b()) - dB) <= 0.2d * dB) {
+                                        if (Math.abs(((double) nt0Var.c()) - dC) <= dC * 0.2d && Math.abs(((double) nt0Var.b()) - dB) <= 0.2d * dB) {
                                             arrayList2.add(next);
                                         }
                                     }
@@ -2399,16 +2399,16 @@ public final class ChessAccessibilityService extends AccessibilityService {
                                 if (arrayList2.size() != 4) {
                                     return null;
                                 }
-                                sq0 sq0Var = new sq0(0, 3, 1);
-                                ArrayList arrayList3 = new ArrayList(vy.j1(sq0Var, 10));
-                                Iterator it3 = sq0Var.iterator();
+                                tq0 tq0Var = new tq0(0, 3, 1);
+                                ArrayList arrayList3 = new ArrayList(wy.j1(tq0Var, 10));
+                                Iterator it3 = tq0Var.iterator();
                                 while (true) {
-                                    rq0 rq0Var = (rq0) it3;
-                                    if (!rq0Var.e) {
-                                        kt0 kt0Var2 = (kt0) arrayList3.get(e02.j("qnrb", cCharValue, 0, 6));
-                                        return new yg1(Integer.valueOf((kt0Var2.a + kt0Var2.c) / 2), Integer.valueOf(wr.c0(kt0Var2.a())));
+                                    sq0 sq0Var = (sq0) it3;
+                                    if (!sq0Var.e) {
+                                        nt0 nt0Var2 = (nt0) arrayList3.get(u02.j("qnrb", cCharValue, 0, 6));
+                                        return new dh1(Integer.valueOf((nt0Var2.a + nt0Var2.c) / 2), Integer.valueOf(yr.c0(nt0Var2.a())));
                                     }
-                                    int iNextInt = rq0Var.nextInt();
+                                    int iNextInt = sq0Var.nextInt();
                                     if (z4) {
                                         d = ((((double) iNextInt) + 0.5d) * dB) + ((double) i2);
                                     } else {
@@ -2429,10 +2429,10 @@ public final class ChessAccessibilityService extends AccessibilityService {
                                         Object obj2 = arrayList2.get(i4);
                                         i4++;
                                         it3 = it3;
-                                        kt0 kt0Var3 = (kt0) obj2;
+                                        nt0 nt0Var3 = (nt0) obj2;
                                         size = size;
                                         boolean z6 = z5;
-                                        if (Math.abs((((double) (kt0Var3.a + kt0Var3.c)) / 2.0d) - d5) >= dC * 0.2d || Math.abs(kt0Var3.a() - d) >= dB * 0.2d) {
+                                        if (Math.abs((((double) (nt0Var3.a + nt0Var3.c)) / 2.0d) - d5) >= dC * 0.2d || Math.abs(nt0Var3.a() - d) >= dB * 0.2d) {
                                             z5 = z6;
                                         } else if (!z6) {
                                             obj = obj2;
@@ -2441,11 +2441,11 @@ public final class ChessAccessibilityService extends AccessibilityService {
                                         obj = null;
                                         break;
                                     }
-                                    kt0 kt0Var4 = (kt0) obj;
-                                    if (kt0Var4 == null) {
+                                    nt0 nt0Var4 = (nt0) obj;
+                                    if (nt0Var4 == null) {
                                         return null;
                                     }
-                                    arrayList3.add(kt0Var4);
+                                    arrayList3.add(nt0Var4);
                                     it3 = it3;
                                     i = i;
                                 }
@@ -2474,13 +2474,13 @@ public final class ChessAccessibilityService extends AccessibilityService {
         Integer numValueOf4;
         String str4;
         Object next;
-        yu yuVar;
+        zu zuVar;
         Object next2;
         boolean z;
         Rect rect;
         Rect rect2;
         int[] iArr;
-        kt0 kt0VarC0;
+        nt0 nt0VarC0;
         int i;
         int i2;
         boolean z2;
@@ -2490,28 +2490,28 @@ public final class ChessAccessibilityService extends AccessibilityService {
         Character chOf;
         String str5;
         String str6;
-        yg1 yg1Var;
+        dh1 dh1Var;
         try {
             try {
                 double dXx = xx(accessibilityNodeInfo);
                 ArrayList arrayList = new ArrayList();
-                ArrayList arrayList2 = yq0.a(str2, "lichess") ? new ArrayList() : null;
+                ArrayList arrayList2 = zq0.a(str2, "lichess") ? new ArrayList() : null;
                 f(accessibilityNodeInfo, arrayList, arrayList2, dXx);
                 String str7 = "fen";
                 aVar = null;
                 try {
                     if (j2.jj(str2)) {
-                        ArrayList arrayList3 = new ArrayList(vy.j1(arrayList, 10));
+                        ArrayList arrayList3 = new ArrayList(wy.j1(arrayList, 10));
                         int size = arrayList.size();
                         int i4 = 0;
                         while (i4 < size) {
                             Object obj = arrayList.get(i4);
                             i4++;
-                            nu nuVar = (nu) obj;
-                            arrayList3.add(new i3(nuVar.a, c0(nuVar.b), nuVar.d));
+                            ou ouVar = (ou) obj;
+                            arrayList3.add(new i3(ouVar.a, c0(ouVar.b), ouVar.d));
                             arrayList = arrayList;
                         }
-                        gq1 gq1Var = j2.a;
+                        mq1 mq1Var = j2.a;
                         if (j2.b(str2, this.ww, arrayList3)) {
                             this.ss = false;
                         } else {
@@ -2525,9 +2525,9 @@ public final class ChessAccessibilityService extends AccessibilityService {
                                 while (i5 < size2) {
                                     Object obj2 = arrayList3.get(i5);
                                     i5++;
-                                    gq1 gq1Var2 = j2.a;
+                                    mq1 mq1Var2 = j2.a;
                                     if (j2.h(str2, ((i3) obj2).a) != null && (i3 = i3 + 1) < 0) {
-                                        uy.i3();
+                                        vy.i3();
                                         throw null;
                                     }
                                 }
@@ -2535,31 +2535,31 @@ public final class ChessAccessibilityService extends AccessibilityService {
                             this.ss = i3 >= 8;
                             if (j0VarG != null) {
                                 String strYy = this.f.yy(str2, arrayList3, j0VarG.a, j0VarG.c);
-                                if (strYy == null || (str6 = (String) ty.is(1, e02.x(strYy, new char[]{' '}, 0, 6))) == null || (chOf = e02.of(str6)) == null) {
+                                if (strYy == null || (str6 = (String) uy.is(1, u02.x(strYy, new char[]{' '}, 0, 6))) == null || (chOf = u02.of(str6)) == null) {
                                     chOf = j0VarG.c;
                                 }
                                 Character ch = chOf;
                                 Rect rectC2 = c2(j0VarG.b.a);
-                                this.tt = x01.h2(x01.h1(gn2.h0("fen", strYy == null ? j0VarG.a : strYy), gn2.h0("flip", "squares"), gn2.h0("flipped", Boolean.valueOf(j0VarG.b.b)), gn2.h0("board", new int[]{rectC2.left, rectC2.top, rectC2.right, rectC2.bottom})), ch != null ? x01.h0(gn2.h0("turn", String.valueOf(ch.charValue()))) : jb0.c);
+                                this.tt = b11.h2(b11.h1(ao2.h0("fen", strYy == null ? j0VarG.a : strYy), ao2.h0("flip", "squares"), ao2.h0("flipped", Boolean.valueOf(j0VarG.b.b)), ao2.h0("board", new int[]{rectC2.left, rectC2.top, rectC2.right, rectC2.bottom})), ch != null ? b11.h0(ao2.h0("turn", String.valueOf(ch.charValue()))) : kb0.c);
                                 rectC2.toString();
                                 String str8 = j0VarG.a;
-                                if (strYy == null || (str5 = (String) ty.is(2, e02.x(strYy, new char[]{' '}, 0, 6))) == null) {
+                                if (strYy == null || (str5 = (String) uy.is(2, u02.x(strYy, new char[]{' '}, 0, 6))) == null) {
                                     str5 = "-";
                                 }
                                 String str9 = str5;
                                 boolean z3 = j0VarG.b.b;
                                 boolean z4 = j0VarG.d;
                                 a aVar2 = new a(str8, str9, rectC2, z3, 0, false, ch, strYy, z4, !z4 ? j0VarG.e : null, null, 1056);
-                                this.g = gn2.h0(str2, aVar2);
+                                this.g = ao2.h0(str2, aVar2);
                                 accessibilityNodeInfo.recycle();
                                 return aVar2;
                             }
-                            if (j2.a(str2, arrayList3) && (yg1Var = this.g) != null) {
-                                if (!yq0.a(yg1Var.c, str2)) {
-                                    yg1Var = null;
+                            if (j2.a(str2, arrayList3) && (dh1Var = this.g) != null) {
+                                if (!zq0.a(dh1Var.c, str2)) {
+                                    dh1Var = null;
                                 }
-                                if (yg1Var != null) {
-                                    a aVarA = a.a((a) yg1Var.d, false, 1279);
+                                if (dh1Var != null) {
+                                    a aVarA = a.a((a) dh1Var.d, false, 1279);
                                     accessibilityNodeInfo.recycle();
                                     return aVarA;
                                 }
@@ -2567,19 +2567,19 @@ public final class ChessAccessibilityService extends AccessibilityService {
                             if (this.ss) {
                                 this.qq = "no_board";
                             }
-                            this.tt = x01.h0(gn2.h0("flip", "squares"));
+                            this.tt = b11.h0(ao2.h0("flip", "squares"));
                         }
                         accessibilityNodeInfo.recycle();
                         return null;
                     }
-                    if (yq0.a(str2, "lichess")) {
+                    if (zq0.a(str2, "lichess")) {
                         a aVarC3 = c3(this, arrayList, accessibilityNodeInfo, str, arrayList2, dXx);
                         if (aVarC3 != null) {
                             accessibilityNodeInfo.recycle();
                             return aVarC3;
                         }
                         if (!arrayList.isEmpty()) {
-                            ty.as(ty.E(arrayList, 20), " | ", null, null, new i1((byte) 21), 30);
+                            uy.as(uy.E(arrayList, 20), " | ", null, null, new i1((byte) 21), 30);
                             arrayList.size();
                         }
                     } else {
@@ -2588,9 +2588,9 @@ public final class ChessAccessibilityService extends AccessibilityService {
                         if (iIntValue <= 0) {
                             Iterator it = arrayList4.iterator();
                             if (it.hasNext()) {
-                                numValueOf5 = Integer.valueOf(((nu) it.next()).b.right);
+                                numValueOf5 = Integer.valueOf(((ou) it.next()).b.right);
                                 while (it.hasNext()) {
-                                    Integer numValueOf6 = Integer.valueOf(((nu) it.next()).b.right);
+                                    Integer numValueOf6 = Integer.valueOf(((ou) it.next()).b.right);
                                     if (numValueOf5.compareTo(numValueOf6) < 0) {
                                         numValueOf5 = numValueOf6;
                                     }
@@ -2600,21 +2600,21 @@ public final class ChessAccessibilityService extends AccessibilityService {
                             }
                             iIntValue = numValueOf5 != null ? numValueOf5.intValue() : 1080;
                         }
-                        gq1 gq1Var3 = av.a;
-                        ArrayList arrayList5 = new ArrayList(vy.j1(arrayList4, 10));
+                        mq1 mq1Var3 = bv.a;
+                        ArrayList arrayList5 = new ArrayList(wy.j1(arrayList4, 10));
                         int i6 = 0;
                         for (int size3 = arrayList4.size(); i6 < size3; size3 = size3) {
                             Object obj3 = arrayList4.get(i6);
                             i6++;
-                            nu nuVar2 = (nu) obj3;
-                            arrayList5.add(new xu(nuVar2.a, c0(nuVar2.b), nuVar2.d));
+                            ou ouVar2 = (ou) obj3;
+                            arrayList5.add(new yu(ouVar2.a, c0(ouVar2.b), ouVar2.d));
                         }
-                        yu yuVarD = av.d(iIntValue, arrayList5);
+                        zu zuVarD = bv.d(iIntValue, arrayList5);
                         int i7 = 8;
                         char[][] cArr = new char[8][];
                         int i8 = 0;
                         while (true) {
-                            str3 = yuVarD.a;
+                            str3 = zuVarD.a;
                             if (i8 >= i7) {
                                 break;
                             }
@@ -2631,12 +2631,12 @@ public final class ChessAccessibilityService extends AccessibilityService {
                                 i10++;
                             }
                         }
-                        List list = yuVarD.b;
+                        List list = zuVarD.b;
                         Iterator it2 = list.iterator();
                         if (it2.hasNext()) {
-                            numValueOf = Integer.valueOf(((su) it2.next()).c.a);
+                            numValueOf = Integer.valueOf(((tu) it2.next()).c.a);
                             while (it2.hasNext()) {
-                                Integer numValueOf7 = Integer.valueOf(((su) it2.next()).c.a);
+                                Integer numValueOf7 = Integer.valueOf(((tu) it2.next()).c.a);
                                 if (numValueOf.compareTo(numValueOf7) > 0) {
                                     numValueOf = numValueOf7;
                                 }
@@ -2647,10 +2647,10 @@ public final class ChessAccessibilityService extends AccessibilityService {
                         int iIntValue2 = numValueOf != null ? numValueOf.intValue() : Integer.MAX_VALUE;
                         Iterator it3 = list.iterator();
                         if (it3.hasNext()) {
-                            numValueOf2 = Integer.valueOf(((su) it3.next()).c.b);
+                            numValueOf2 = Integer.valueOf(((tu) it3.next()).c.b);
                             while (it3.hasNext()) {
                                 char[][] cArr2 = cArr;
-                                Integer numValueOf8 = Integer.valueOf(((su) it3.next()).c.b);
+                                Integer numValueOf8 = Integer.valueOf(((tu) it3.next()).c.b);
                                 if (numValueOf2.compareTo(numValueOf8) > 0) {
                                     numValueOf2 = numValueOf8;
                                 }
@@ -2663,10 +2663,10 @@ public final class ChessAccessibilityService extends AccessibilityService {
                         int iIntValue3 = numValueOf2 != null ? numValueOf2.intValue() : Integer.MAX_VALUE;
                         Iterator it4 = list.iterator();
                         if (it4.hasNext()) {
-                            numValueOf3 = Integer.valueOf(((su) it4.next()).c.c);
+                            numValueOf3 = Integer.valueOf(((tu) it4.next()).c.c);
                             while (it4.hasNext()) {
                                 Iterator it5 = it4;
-                                Integer numValueOf9 = Integer.valueOf(((su) it4.next()).c.c);
+                                Integer numValueOf9 = Integer.valueOf(((tu) it4.next()).c.c);
                                 if (numValueOf3.compareTo(numValueOf9) < 0) {
                                     numValueOf3 = numValueOf9;
                                 }
@@ -2678,10 +2678,10 @@ public final class ChessAccessibilityService extends AccessibilityService {
                         int iIntValue4 = numValueOf3 != null ? numValueOf3.intValue() : 0;
                         Iterator it6 = list.iterator();
                         if (it6.hasNext()) {
-                            numValueOf4 = Integer.valueOf(((su) it6.next()).c.d);
+                            numValueOf4 = Integer.valueOf(((tu) it6.next()).c.d);
                             while (it6.hasNext()) {
                                 Iterator it7 = it6;
-                                Integer numValueOf10 = Integer.valueOf(((su) it6.next()).c.d);
+                                Integer numValueOf10 = Integer.valueOf(((tu) it6.next()).c.d);
                                 if (numValueOf4.compareTo(numValueOf10) < 0) {
                                     numValueOf4 = numValueOf10;
                                 }
@@ -2700,34 +2700,34 @@ public final class ChessAccessibilityService extends AccessibilityService {
                             }
                             next = it8.next();
                             Iterator it9 = it8;
-                            su suVar = (su) next;
+                            tu tuVar = (tu) next;
                             str4 = str7;
-                            if (suVar.a == 0 && suVar.b == 0) {
+                            if (tuVar.a == 0 && tuVar.b == 0) {
                                 break;
                             }
                             it8 = it9;
                             str7 = str4;
                         }
-                        su suVar2 = (su) next;
-                        int i12 = suVar2 != null ? suVar2.c.a : -1;
+                        tu tuVar2 = (tu) next;
+                        int i12 = tuVar2 != null ? tuVar2.c.a : -1;
                         Iterator it10 = list.iterator();
                         while (true) {
                             if (!it10.hasNext()) {
-                                yuVar = yuVarD;
+                                zuVar = zuVarD;
                                 next2 = null;
                                 break;
                             }
                             next2 = it10.next();
-                            su suVar3 = (su) next2;
-                            yuVar = yuVarD;
-                            if (suVar3.a == 7 && suVar3.b == 0) {
+                            tu tuVar3 = (tu) next2;
+                            zuVar = zuVarD;
+                            if (tuVar3.a == 7 && tuVar3.b == 0) {
                                 break;
                             }
-                            yuVarD = yuVar;
+                            zuVarD = zuVar;
                         }
-                        su suVar4 = (su) next2;
-                        int i13 = suVar4 != null ? suVar4.c.a : -1;
-                        if (yuVar.b()) {
+                        tu tuVar4 = (tu) next2;
+                        int i13 = tuVar4 != null ? tuVar4.c.a : -1;
+                        if (zuVar.b()) {
                             Object obj4 = "board";
                             StringBuilder sb = new StringBuilder();
                             int i14 = 0;
@@ -2786,57 +2786,57 @@ public final class ChessAccessibilityService extends AccessibilityService {
                             }
                             String string = sb2.toString();
                             String string2 = sb.toString();
-                            tu tuVarMm = yq0.mm(yq0.d1(iIntValue, list));
-                            boolean z5 = tuVarMm != null ? tuVarMm.b : (i13 < 0 || i12 < 0 || i13 >= i12) ? z : true;
-                            if (tuVarMm == null) {
+                            vu vuVarMm = zq0.mm(zq0.d1(iIntValue, list));
+                            boolean z5 = vuVarMm != null ? vuVarMm.b : (i13 < 0 || i12 < 0 || i13 >= i12) ? z : true;
+                            if (vuVarMm == null) {
                                 if (iIntValue2 < iIntValue4) {
                                     rect2 = new Rect(iIntValue2, iIntValue3, iIntValue4, iIntValue5);
                                 } else {
                                     rect = null;
                                 }
                                 Objects.toString(rect);
-                                yg1 yg1VarH0 = gn2.h0(str4, string2);
-                                yg1 yg1VarH1 = gn2.h0("flipped", Boolean.valueOf(z5));
-                                yg1 yg1VarH2 = gn2.h0("flip", "squares");
+                                dh1 dh1VarH0 = ao2.h0(str4, string2);
+                                dh1 dh1VarH1 = ao2.h0("flipped", Boolean.valueOf(z5));
+                                dh1 dh1VarH2 = ao2.h0("flip", "squares");
                                 if (rect != null) {
                                     iArr = new int[]{rect.left, rect.top, rect.right, rect.bottom};
                                 } else {
                                     iArr = null;
                                 }
-                                this.tt = x01.h1(yg1VarH0, yg1VarH1, yg1VarH2, gn2.h0(obj6, iArr));
+                                this.tt = b11.h1(dh1VarH0, dh1VarH1, dh1VarH2, ao2.h0(obj6, iArr));
                                 int iG = g(arrayList4);
-                                Set set = gv.a;
+                                Set set = hv.a;
                                 ArrayList arrayListB3 = b3(arrayList4);
                                 if (rect != null) {
-                                    kt0VarC0 = c0(rect);
+                                    nt0VarC0 = c0(rect);
                                 } else {
-                                    kt0VarC0 = null;
+                                    nt0VarC0 = null;
                                 }
-                                a aVar3 = new a(string2, string, rect, z5, iG, false, null, null, false, null, gv.e(arrayListB3, string2, kt0VarC0, zz()), 992);
+                                a aVar3 = new a(string2, string, rect, z5, iG, false, null, null, false, null, hv.e(arrayListB3, string2, nt0VarC0, zz()), 992);
                                 accessibilityNodeInfo.recycle();
                                 return aVar3;
                             }
-                            rect2 = c2(tuVarMm.a);
+                            rect2 = c2(vuVarMm.a);
                             rect = rect2;
                             Objects.toString(rect);
-                            yg1 yg1VarH3 = gn2.h0(str4, string2);
-                            yg1 yg1VarH4 = gn2.h0("flipped", Boolean.valueOf(z5));
-                            yg1 yg1VarH5 = gn2.h0("flip", "squares");
+                            dh1 dh1VarH3 = ao2.h0(str4, string2);
+                            dh1 dh1VarH4 = ao2.h0("flipped", Boolean.valueOf(z5));
+                            dh1 dh1VarH5 = ao2.h0("flip", "squares");
                             if (rect != null) {
                                 iArr = new int[]{rect.left, rect.top, rect.right, rect.bottom};
                             } else {
                                 iArr = null;
                             }
-                            this.tt = x01.h1(yg1VarH3, yg1VarH4, yg1VarH5, gn2.h0(obj6, iArr));
+                            this.tt = b11.h1(dh1VarH3, dh1VarH4, dh1VarH5, ao2.h0(obj6, iArr));
                             int iG2 = g(arrayList4);
-                            Set set2 = gv.a;
+                            Set set2 = hv.a;
                             ArrayList arrayListB4 = b3(arrayList4);
                             if (rect != null) {
-                                kt0VarC0 = c0(rect);
+                                nt0VarC0 = c0(rect);
                             } else {
-                                kt0VarC0 = null;
+                                nt0VarC0 = null;
                             }
-                            a aVar4 = new a(string2, string, rect, z5, iG2, false, null, null, false, null, gv.e(arrayListB4, string2, kt0VarC0, zz()), 992);
+                            a aVar4 = new a(string2, string, rect, z5, iG2, false, null, null, false, null, hv.e(arrayListB4, string2, nt0VarC0, zz()), 992);
                             accessibilityNodeInfo.recycle();
                             return aVar4;
                         }
@@ -2850,12 +2850,12 @@ public final class ChessAccessibilityService extends AccessibilityService {
                                 Object obj7 = arrayList4.get(i20);
                                 i20++;
                                 int i21 = size4;
-                                nu nuVar3 = (nu) obj7;
-                                gq1 gq1Var4 = av.a;
-                                if (av.e(nuVar3.a) != null) {
+                                ou ouVar3 = (ou) obj7;
+                                mq1 mq1Var4 = bv.a;
+                                if (bv.e(ouVar3.a) != null) {
                                     int i22 = i19 + 1;
                                     if (i22 < 0) {
-                                        uy.i3();
+                                        vy.i3();
                                         throw null;
                                     }
                                     i19 = i22;
@@ -2874,8 +2874,8 @@ public final class ChessAccessibilityService extends AccessibilityService {
                                 Object obj8 = arrayList4.get(i23);
                                 int i25 = i23 + 1;
                                 int i26 = size5;
-                                if (g2.e(e02.K(((nu) obj8).a).toString()) && (i24 = i24 + 1) < 0) {
-                                    uy.i3();
+                                if (g2.e(u02.K(((ou) obj8).a).toString()) && (i24 = i24 + 1) < 0) {
+                                    vy.i3();
                                     throw null;
                                 }
                                 size5 = i26;
@@ -2884,7 +2884,7 @@ public final class ChessAccessibilityService extends AccessibilityService {
                             i2 = i24;
                         }
                         if (i >= 8 || i2 >= 2) {
-                            this.qq = yuVar.a() ? "empty_board" : "no_board";
+                            this.qq = zuVar.a() ? "empty_board" : "no_board";
                         }
                         if (i >= 8 || i2 >= 2) {
                             z2 = true;
@@ -2896,8 +2896,8 @@ public final class ChessAccessibilityService extends AccessibilityService {
                                     if (i27 < size6) {
                                         Object obj9 = arrayList4.get(i27);
                                         i27++;
-                                        gq1 gq1Var5 = ot0.a;
-                                        if (ot0.a(((nu) obj9).a) != null) {
+                                        mq1 mq1Var5 = rt0.a;
+                                        if (rt0.a(((ou) obj9).a) != null) {
                                             z2 = true;
                                         }
                                     }
@@ -2906,13 +2906,13 @@ public final class ChessAccessibilityService extends AccessibilityService {
                             z2 = false;
                         }
                         this.ss = z2;
-                        ArrayList arrayList6 = new ArrayList(vy.j1(list, 10));
+                        ArrayList arrayList6 = new ArrayList(wy.j1(list, 10));
                         Iterator it11 = list.iterator();
                         while (it11.hasNext()) {
-                            su suVar5 = (su) it11.next();
+                            tu tuVar5 = (tu) it11.next();
                             Iterator it12 = it11;
-                            int i28 = suVar5.a;
-                            char c = (char) (suVar5.b + 49);
+                            int i28 = tuVar5.a;
+                            char c = (char) (tuVar5.b + 49);
                             ArrayList arrayList7 = arrayList4;
                             StringBuilder sb3 = new StringBuilder();
                             sb3.append((char) (i28 + 97));
@@ -2922,33 +2922,33 @@ public final class ChessAccessibilityService extends AccessibilityService {
                             arrayList4 = arrayList7;
                         }
                         ArrayList arrayList8 = arrayList4;
-                        Set setO = ty.O(arrayList6);
-                        tu tuVarMm2 = yq0.mm(yq0.d1(iIntValue, list));
-                        boolean z6 = tuVarMm2 != null ? tuVarMm2.b : i13 >= 0 && i12 >= 0 && i13 < i12;
-                        kt0 kt0Var = tuVarMm2 != null ? tuVarMm2.a : iIntValue2 < iIntValue4 ? new kt0(iIntValue2, iIntValue3, iIntValue4, iIntValue5) : null;
-                        yg1 yg1VarH6 = gn2.h0("flip", "squares");
-                        yg1 yg1VarH7 = gn2.h0("flipped", Boolean.valueOf(z6));
-                        if (kt0Var != null) {
-                            Rect rectC3 = c2(kt0Var);
+                        Set setO = uy.O(arrayList6);
+                        vu vuVarMm2 = zq0.mm(zq0.d1(iIntValue, list));
+                        boolean z6 = vuVarMm2 != null ? vuVarMm2.b : i13 >= 0 && i12 >= 0 && i13 < i12;
+                        nt0 nt0Var = vuVarMm2 != null ? vuVarMm2.a : iIntValue2 < iIntValue4 ? new nt0(iIntValue2, iIntValue3, iIntValue4, iIntValue5) : null;
+                        dh1 dh1VarH6 = ao2.h0("flip", "squares");
+                        dh1 dh1VarH7 = ao2.h0("flipped", Boolean.valueOf(z6));
+                        if (nt0Var != null) {
+                            Rect rectC3 = c2(nt0Var);
                             iArr2 = new int[]{rectC3.left, rectC3.top, rectC3.right, rectC3.bottom};
                         } else {
                             iArr2 = null;
                         }
-                        yu yuVar2 = yuVar;
-                        this.tt = x01.h1(yg1VarH6, yg1VarH7, gn2.h0("board", iArr2), gn2.h0("read", v41.g0(setO, yuVar2.c, z6)));
-                        if (yq0.a(str2, "chesscom") && tuVarMm2 != null) {
-                            kt0 kt0Var2 = tuVarMm2.a;
-                            boolean z7 = tuVarMm2.b;
-                            String str10 = yuVar2.a;
-                            LinkedHashSet linkedHashSet = yuVar2.c;
+                        zu zuVar2 = zuVar;
+                        this.tt = b11.h1(dh1VarH6, dh1VarH7, ao2.h0("board", iArr2), ao2.h0("read", a51.g0(setO, zuVar2.c, z6)));
+                        if (zq0.a(str2, "chesscom") && vuVarMm2 != null) {
+                            nt0 nt0Var2 = vuVarMm2.a;
+                            boolean z7 = vuVarMm2.b;
+                            String str10 = zuVar2.a;
+                            LinkedHashSet linkedHashSet = zuVar2.c;
                             String str11 = this.qq;
                             int iG3 = g(arrayList8);
                             long jElapsedRealtime = SystemClock.elapsedRealtime();
-                            Set set3 = gv.a;
-                            this.uu = new hv(kt0Var2, z7, str10, setO, linkedHashSet, i10, str11, iG3, jElapsedRealtime, gv.c(b3(arrayList8), tuVarMm2.a, zz()));
+                            Set set3 = hv.a;
+                            this.uu = new iv(nt0Var2, z7, str10, setO, linkedHashSet, i10, str11, iG3, jElapsedRealtime, hv.c(b3(arrayList8), vuVarMm2.a, zz()));
                         }
                         if (!arrayList8.isEmpty()) {
-                            ty.as(ty.E(arrayList8, 20), " | ", null, null, new i1((byte) 22), 30);
+                            uy.as(uy.E(arrayList8, 20), " | ", null, null, new i1((byte) 22), 30);
                             arrayList8.size();
                         }
                     }
@@ -2977,12 +2977,12 @@ public final class ChessAccessibilityService extends AccessibilityService {
                 if (strArr == null) {
                     return;
                 }
-                listI = y8.i(strArr);
+                listI = a9.i(strArr);
                 this.a3 = listI;
             }
-            List listK = ty.K(ty.N(ty.r(listI, e1)));
+            List listK = uy.K(uy.N(uy.r(listI, e1)));
             String[] strArr2 = serviceInfo.packageNames;
-            if (yq0.a(strArr2 != null ? y8.i(strArr2) : null, listK)) {
+            if (zq0.a(strArr2 != null ? a9.i(strArr2) : null, listK)) {
                 return;
             }
             serviceInfo.packageNames = (String[]) listK.toArray(new String[0]);
@@ -2993,13 +2993,13 @@ public final class ChessAccessibilityService extends AccessibilityService {
     }
 
     /* JADX WARN: Code duplicated, block: B:18:0x005c  */
-    public final xt1 c1(AccessibilityService.ScreenshotResult screenshotResult, int i, int i2, boolean z, long j, Rect rect, double d) {
+    public final du1 c1(AccessibilityService.ScreenshotResult screenshotResult, int i, int i2, boolean z, long j, Rect rect, double d) {
         Bitmap bitmapCopy;
-        yg1 yg1Var;
+        dh1 dh1Var;
         Bitmap bitmapCreateScaledBitmap;
         Bitmap bitmap;
-        zt1 zt1VarA;
-        zt1 zt1Var;
+        fu1 fu1VarA;
+        fu1 fu1Var;
         Bitmap bitmapWrapHardwareBuffer = Bitmap.wrapHardwareBuffer(screenshotResult.getHardwareBuffer(), screenshotResult.getColorSpace());
         if (bitmapWrapHardwareBuffer != null) {
             try {
@@ -3014,18 +3014,18 @@ public final class ChessAccessibilityService extends AccessibilityService {
                     int height = bitmapCopy.getHeight();
                     int iWidth = rect.width();
                     if (d == 1.0d || iWidth <= 0 || width <= 0 || height <= 0 || Math.abs(width - iWidth) > 2) {
-                        yg1Var = null;
+                        dh1Var = null;
                     } else {
-                        yg1Var = new yg1(Integer.valueOf(wr.c0(((double) width) * d)), Integer.valueOf(wr.c0(((double) height) * d)));
+                        dh1Var = new dh1(Integer.valueOf(yr.c0(((double) width) * d)), Integer.valueOf(yr.c0(((double) height) * d)));
                     }
                 } else {
-                    yg1Var = null;
+                    dh1Var = null;
                 }
-                if (yg1Var == null) {
+                if (dh1Var == null) {
                     bitmap = bitmapCopy;
                 } else {
                     try {
-                        bitmapCreateScaledBitmap = Bitmap.createScaledBitmap(bitmapCopy, ((Number) yg1Var.c).intValue(), ((Number) yg1Var.d).intValue(), true);
+                        bitmapCreateScaledBitmap = Bitmap.createScaledBitmap(bitmapCopy, ((Number) dh1Var.c).intValue(), ((Number) dh1Var.d).intValue(), true);
                     } catch (OutOfMemoryError unused2) {
                         bitmapCreateScaledBitmap = null;
                     }
@@ -3040,30 +3040,30 @@ public final class ChessAccessibilityService extends AccessibilityService {
                     int width2 = bitmap.getWidth();
                     int height2 = bitmap.getHeight();
                     try {
-                        zt1VarA = this.c1.a(width2 * height2);
+                        fu1VarA = this.c1.a(width2 * height2);
                     } catch (OutOfMemoryError unused3) {
-                        zt1VarA = null;
+                        fu1VarA = null;
                     }
-                    if (zt1VarA == null) {
+                    if (fu1VarA == null) {
                         bitmap.recycle();
                         return null;
                     }
                     try {
-                        bitmap.getPixels(zt1VarA.c, 0, width2, 0, 0, width2, height2);
-                        yt1 yt1Var = new yt1(width2, height2, zt1VarA.c);
-                        zt1Var = zt1VarA;
+                        bitmap.getPixels(fu1VarA.c, 0, width2, 0, 0, width2, height2);
+                        eu1 eu1Var = new eu1(width2, height2, fu1VarA.c);
+                        fu1Var = fu1VarA;
                         try {
-                            xt1 xt1Var = new xt1(yt1Var, i, i2, z, new oq(0, zt1Var, zt1.class, "close", "close()V", 0, (byte) 1), j);
+                            du1 du1Var = new du1(eu1Var, i, i2, z, new rq(0, fu1Var, fu1.class, "close", "close()V", 0, (byte) 1), j);
                             bitmap.recycle();
-                            return xt1Var;
+                            return du1Var;
                         } catch (Throwable th) {
                             th = th;
-                            zt1Var.close();
+                            fu1Var.close();
                             throw th;
                         }
                     } catch (Throwable th2) {
                         th = th2;
-                        zt1Var = zt1VarA;
+                        fu1Var = fu1VarA;
                     }
                 } catch (Throwable th3) {
                     bitmap.recycle();
@@ -3074,14 +3074,14 @@ public final class ChessAccessibilityService extends AccessibilityService {
         return null;
     }
 
-    public final void h(float f, float f4, rk0 rk0Var, rk0 rk0Var2) {
-        xh2 xh2Var = new xh2(rk0Var2);
-        AtomicBoolean atomicBoolean = (AtomicBoolean) xh2Var.d;
+    public final void h(float f, float f4, sk0 sk0Var, sk0 sk0Var2) {
+        ri2 ri2Var = new ri2(sk0Var2);
+        AtomicBoolean atomicBoolean = (AtomicBoolean) ri2Var.d;
         byte b = 1;
         if (Math.abs(f) > Float.MAX_VALUE || Math.abs(f4) > Float.MAX_VALUE) {
             if (atomicBoolean.compareAndSet(false, true)) {
-                rk0Var.h(oa.oo);
-                rk0Var2.h(Boolean.FALSE);
+                sk0Var.h(qa.oo);
+                sk0Var2.h(Boolean.FALSE);
                 return;
             }
             return;
@@ -3091,8 +3091,8 @@ public final class ChessAccessibilityService extends AccessibilityService {
         int i2 = displayMetrics.heightPixels;
         if (Math.abs(f) > Float.MAX_VALUE || Math.abs(f4) > Float.MAX_VALUE || f < 0.0f || f4 < 0.0f || f >= i || f4 >= i2) {
             if (atomicBoolean.compareAndSet(false, true)) {
-                rk0Var.h(oa.pp);
-                rk0Var2.h(Boolean.FALSE);
+                sk0Var.h(qa.pp);
+                sk0Var2.h(Boolean.FALSE);
                 return;
             }
             return;
@@ -3100,43 +3100,43 @@ public final class ChessAccessibilityService extends AccessibilityService {
         try {
             Path path = new Path();
             path.moveTo(f, f4);
-            if (dispatchGesture(new GestureDescription.Builder().addStroke(new GestureDescription.StrokeDescription(path, 0L, 50L)).build(), new ou(xh2Var, rk0Var, b), new Handler(Looper.getMainLooper()))) {
+            if (dispatchGesture(new GestureDescription.Builder().addStroke(new GestureDescription.StrokeDescription(path, 0L, 50L)).build(), new pu(ri2Var, sk0Var, b), new Handler(Looper.getMainLooper()))) {
                 return;
             }
-            oa oaVar = oa.qq;
+            qa qaVar = qa.qq;
             if (atomicBoolean.compareAndSet(false, true)) {
-                rk0Var.h(oaVar);
-                rk0Var2.h(Boolean.FALSE);
+                sk0Var.h(qaVar);
+                sk0Var2.h(Boolean.FALSE);
             }
         } catch (RuntimeException unused) {
             if (atomicBoolean.compareAndSet(false, true)) {
-                rk0Var.h(oa.ss);
-                ((rk0) xh2Var.c).h(Boolean.FALSE);
+                sk0Var.h(qa.ss);
+                ((sk0) ri2Var.c).h(Boolean.FALSE);
             }
         }
     }
 
     public final void nn() {
-        lt0 lt0Var = this.pp;
-        lt0Var.a = "";
-        lt0Var.b = null;
-        lt0Var.c = null;
-        lt0Var.d = 0;
-        lt0Var.f = null;
-        lt0Var.e = Long.MIN_VALUE;
-        lt0Var.g = 0;
+        ot0 ot0Var = this.pp;
+        ot0Var.a = "";
+        ot0Var.b = null;
+        ot0Var.c = null;
+        ot0Var.d = 0;
+        ot0Var.f = null;
+        ot0Var.e = Long.MIN_VALUE;
+        ot0Var.g = 0;
         this.a0 = 0;
         this.a1 = 0;
         this.h = null;
         this.ii = null;
         this.jj = false;
-        st0 st0Var = this.kk;
-        st0Var.a = null;
-        st0Var.b = 0;
-        st0Var.d.clear();
-        iq iqVar = this.ll;
-        iqVar.c = null;
-        iqVar.a = 0;
+        vt0 vt0Var = this.kk;
+        vt0Var.a = null;
+        vt0Var.b = 0;
+        vt0Var.d.clear();
+        kq kqVar = this.ll;
+        kqVar.c = null;
+        kqVar.a = 0;
         this.mm = null;
         this.nn.a = null;
         this.d1 = false;
@@ -3156,19 +3156,19 @@ public final class ChessAccessibilityService extends AccessibilityService {
         if (accessibilityEvent != null) {
             CharSequence packageName = accessibilityEvent.getPackageName();
             String str = null;
-            yq0.a(packageName != null ? packageName.toString() : null, "com.splendapps.checkmate");
+            zq0.a(packageName != null ? packageName.toString() : null, "com.splendapps.checkmate");
             if (accessibilityEvent.getEventType() == 32) {
                 CharSequence className = accessibilityEvent.getClassName();
-                String strF = (className == null || (string = className.toString()) == null) ? null : e02.F(string, 160);
+                String strF = (className == null || (string = className.toString()) == null) ? null : u02.F(string, 160);
                 if (strF != null && strF.length() != 0) {
                     this.ww = strF;
-                    if (e02.or(strF, "Activity", false)) {
+                    if (u02.or(strF, "Activity", false)) {
                         this.vv = strF;
                     }
                 }
             }
-            v7 v7Var = d3;
-            if (v7Var != null) {
+            w7 w7Var = d3;
+            if (w7Var != null) {
                 CharSequence packageName2 = accessibilityEvent.getPackageName();
                 String string2 = packageName2 != null ? packageName2.toString() : null;
                 if (string2 == null) {
@@ -3177,7 +3177,7 @@ public final class ChessAccessibilityService extends AccessibilityService {
                 int eventType = accessibilityEvent.getEventType();
                 int contentChangeTypes = accessibilityEvent.getContentChangeTypes();
                 long eventTime = accessibilityEvent.getEventTime();
-                CaptureService captureService = (CaptureService) v7Var.d;
+                CaptureService captureService = (CaptureService) w7Var.d;
                 boolean z = CaptureService.M5;
                 captureService.s.incrementAndGet();
                 if (captureService.y || captureService.Q || captureService.up == null) {
@@ -3189,7 +3189,7 @@ public final class ChessAccessibilityService extends AccessibilityService {
                     case -2072950711:
                         if (!str2.equals("chessprince")) {
                         }
-                        if (string2.equals(fw.c(str2))) {
+                        if (string2.equals(gw.c(str2))) {
                             if (eventType != 2048 && eventType != 32) {
                             }
                             captureService.K1.incrementAndGet();
@@ -3197,14 +3197,14 @@ public final class ChessAccessibilityService extends AccessibilityService {
                             captureService.or.incrementAndGet();
                             captureService.n.compareAndSet(0L, eventTime);
                             if (captureService.we) {
-                                captureService.P0();
+                                captureService.Q0();
                             }
                         }
                         break;
                     case -2009815070:
                         if (!str2.equals("aifactory")) {
                         }
-                        if (string2.equals(fw.c(str2))) {
+                        if (string2.equals(gw.c(str2))) {
                             if (eventType != 2048) {
                             }
                             captureService.K1.incrementAndGet();
@@ -3212,12 +3212,12 @@ public final class ChessAccessibilityService extends AccessibilityService {
                             captureService.or.incrementAndGet();
                             captureService.n.compareAndSet(0L, eventTime);
                             if (captureService.we) {
-                                captureService.P0();
+                                captureService.Q0();
                             }
                         }
                         break;
                     case -1909194008:
-                        if (str2.equals("chessvision") && qf1.b().contains(string2)) {
+                        if (str2.equals("chessvision") && vf1.b().contains(string2)) {
                             if (eventType != 2048 && eventType != 32) {
                             }
                             captureService.K1.incrementAndGet();
@@ -3225,7 +3225,7 @@ public final class ChessAccessibilityService extends AccessibilityService {
                             captureService.or.incrementAndGet();
                             captureService.n.compareAndSet(0L, eventTime);
                             if (captureService.we) {
-                                captureService.P0();
+                                captureService.Q0();
                             }
                             break;
                         }
@@ -3233,7 +3233,7 @@ public final class ChessAccessibilityService extends AccessibilityService {
                     case -1163495583:
                         if (!str2.equals("jeroen")) {
                         }
-                        gq1 gq1Var = j2.a;
+                        mq1 mq1Var = j2.a;
                         if (str2.equals("jeroen")) {
                             str = "jwtc.android.chess";
                         } else if (str2.equals("chessforall")) {
@@ -3247,12 +3247,12 @@ public final class ChessAccessibilityService extends AccessibilityService {
                             captureService.or.incrementAndGet();
                             captureService.n.compareAndSet(0L, eventTime);
                             if (captureService.we) {
-                                captureService.P0();
+                                captureService.Q0();
                             }
                         }
                         break;
                     case -895862580:
-                        if (str2.equals("splend") && string2.equals(fw.c(str2))) {
+                        if (str2.equals("splend") && string2.equals(gw.c(str2))) {
                             if (eventType != 32) {
                                 if (eventType == 2048) {
                                     if (contentChangeTypes != 0 && (contentChangeTypes & 1) == 0) {
@@ -3264,7 +3264,7 @@ public final class ChessAccessibilityService extends AccessibilityService {
                             captureService.or.incrementAndGet();
                             captureService.n.compareAndSet(0L, eventTime);
                             if (captureService.we) {
-                                captureService.P0();
+                                captureService.Q0();
                             }
                             break;
                         }
@@ -3278,7 +3278,7 @@ public final class ChessAccessibilityService extends AccessibilityService {
                             captureService.or.incrementAndGet();
                             captureService.n.compareAndSet(0L, eventTime);
                             if (captureService.we) {
-                                captureService.P0();
+                                captureService.Q0();
                             }
                             break;
                         }
@@ -3292,7 +3292,7 @@ public final class ChessAccessibilityService extends AccessibilityService {
                             captureService.or.incrementAndGet();
                             captureService.n.compareAndSet(0L, eventTime);
                             if (captureService.we) {
-                                captureService.P0();
+                                captureService.Q0();
                             }
                             break;
                         }
@@ -3306,7 +3306,7 @@ public final class ChessAccessibilityService extends AccessibilityService {
                             captureService.or.incrementAndGet();
                             captureService.n.compareAndSet(0L, eventTime);
                             if (captureService.we) {
-                                captureService.P0();
+                                captureService.Q0();
                             }
                             break;
                         }
@@ -3314,7 +3314,7 @@ public final class ChessAccessibilityService extends AccessibilityService {
                     case 1897362235:
                         if (!str2.equals("gamovation")) {
                         }
-                        if (string2.equals(fw.c(str2))) {
+                        if (string2.equals(gw.c(str2))) {
                             if (eventType != 2048) {
                             }
                             captureService.K1.incrementAndGet();
@@ -3322,14 +3322,14 @@ public final class ChessAccessibilityService extends AccessibilityService {
                             captureService.or.incrementAndGet();
                             captureService.n.compareAndSet(0L, eventTime);
                             if (captureService.we) {
-                                captureService.P0();
+                                captureService.Q0();
                             }
                         }
                         break;
                     case 1933210424:
                         if (!str2.equals("chessforall")) {
                         }
-                        gq1 gq1Var2 = j2.a;
+                        mq1 mq1Var2 = j2.a;
                         if (str2.equals("jeroen")) {
                             str = "jwtc.android.chess";
                         } else if (str2.equals("chessforall")) {
@@ -3343,7 +3343,7 @@ public final class ChessAccessibilityService extends AccessibilityService {
                             captureService.or.incrementAndGet();
                             captureService.n.compareAndSet(0L, eventTime);
                             if (captureService.we) {
-                                captureService.P0();
+                                captureService.Q0();
                             }
                         }
                         break;
@@ -3377,7 +3377,7 @@ public final class ChessAccessibilityService extends AccessibilityService {
         this.c = true;
         d2 = this;
         this.a2 = false;
-        n40 n40Var = c.a;
+        o40 o40Var = c.a;
         Context applicationContext = getApplicationContext();
         try {
             NotificationManager notificationManager = (NotificationManager) applicationContext.getSystemService(NotificationManager.class);
@@ -3505,12 +3505,12 @@ public final class ChessAccessibilityService extends AccessibilityService {
     }
 
     public final Rect tt() {
-        int i = ah.ww;
+        int i = ch.ww;
         Context applicationContext = getApplicationContext();
         applicationContext.getClass();
-        bh bhVarD1 = v41.d1(applicationContext, "lichess");
-        if (bhVarD1 != null) {
-            return new Rect(bhVarD1.a, bhVarD1.b, bhVarD1.c, bhVarD1.d);
+        dh dhVarD1 = a51.d1(applicationContext, "lichess");
+        if (dhVarD1 != null) {
+            return new Rect(dhVarD1.a, dhVarD1.b, dhVarD1.c, dhVarD1.d);
         }
         return null;
     }
@@ -3518,12 +3518,12 @@ public final class ChessAccessibilityService extends AccessibilityService {
     public final double ww(Rect rect) {
         double d = 1.0d;
         try {
-            int i = ah.ww;
+            int i = ch.ww;
             Context applicationContext = getApplicationContext();
             applicationContext.getClass();
-            yg1 yg1VarC3 = v41.c3(applicationContext);
-            int iIntValue = ((Number) yg1VarC3.c).intValue();
-            int iIntValue2 = ((Number) yg1VarC3.d).intValue();
+            dh1 dh1VarC3 = a51.c3(applicationContext);
+            int iIntValue = ((Number) dh1VarC3.c).intValue();
+            int iIntValue2 = ((Number) dh1VarC3.d).intValue();
             int i2 = rect.left;
             int i3 = rect.top;
             int i4 = rect.right - i2;
@@ -3572,8 +3572,8 @@ public final class ChessAccessibilityService extends AccessibilityService {
                 while (i < size) {
                     Object obj = arrayList.get(i);
                     i++;
-                    kt0 kt0Var = (kt0) obj;
-                    if (kt0Var.c > d4 && kt0Var.d > d5) {
+                    nt0 nt0Var = (nt0) obj;
+                    if (nt0Var.c > d4 && nt0Var.d > d5) {
                         if (this.c3) {
                             return 1.0d;
                         }

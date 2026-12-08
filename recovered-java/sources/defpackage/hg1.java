@@ -1,24 +1,27 @@
 package defpackage;
 
-import android.view.View;
-import android.view.accessibility.AccessibilityNodeInfo;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class hg1 extends View.AccessibilityDelegate {
-    public final /* synthetic */ fg1 a;
+public final /* synthetic */ class hg1 implements Runnable {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ h00 d;
 
-    public hg1(fg1 fg1Var) {
-        this.a = fg1Var;
+    public /* synthetic */ hg1(h00 h00Var, byte b) {
+        this.c = b;
+        this.d = h00Var;
     }
 
-    @Override // android.view.View.AccessibilityDelegate
-    public final void onInitializeAccessibilityNodeInfo(View view, AccessibilityNodeInfo accessibilityNodeInfo) {
-        view.getClass();
-        accessibilityNodeInfo.getClass();
-        super.onInitializeAccessibilityNodeInfo(view, accessibilityNodeInfo);
-        accessibilityNodeInfo.setClassName("android.widget.Switch");
-        accessibilityNodeInfo.setCheckable(true);
-        accessibilityNodeInfo.setChecked(this.a.d);
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.c;
+        h00 h00Var = this.d;
+        switch (b) {
+            case 0:
+                h00Var.f();
+                break;
+            default:
+                h00Var.f();
+                break;
+        }
     }
 }

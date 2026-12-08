@@ -1,42 +1,76 @@
 package defpackage;
 
 import android.app.Notification;
-import android.app.PendingIntent;
-import android.app.Person;
-import android.graphics.drawable.Icon;
+import android.os.Bundle;
+import java.util.ArrayList;
+import java.util.Collections;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class t81 {
-    public static Notification.CallStyle a(Person person, PendingIntent pendingIntent, PendingIntent pendingIntent2) {
-        return Notification.CallStyle.forIncomingCall(person, pendingIntent, pendingIntent2);
+public final class t81 extends j91 {
+    public final /* synthetic */ byte e;
+    public Object f;
+
+    public t81(byte b) {
+        this.e = b;
+        switch (b) {
+            case 1:
+                this.f = new ArrayList();
+                break;
+        }
     }
 
-    public static Notification.CallStyle b(Person person, PendingIntent pendingIntent) {
-        return Notification.CallStyle.forOngoingCall(person, pendingIntent);
+    @Override // defpackage.j91
+    public final void b(q42 q42Var) {
+        switch (this.e) {
+            case 0:
+                Notification.BigTextStyle bigTextStyleBigText = new Notification.BigTextStyle((Notification.Builder) q42Var.d).setBigContentTitle((CharSequence) this.c).bigText((CharSequence) this.f);
+                if (this.a) {
+                    bigTextStyleBigText.setSummaryText((CharSequence) this.d);
+                }
+                break;
+            default:
+                Notification.InboxStyle bigContentTitle = new Notification.InboxStyle((Notification.Builder) q42Var.d).setBigContentTitle((CharSequence) this.c);
+                if (this.a) {
+                    bigContentTitle.setSummaryText((CharSequence) this.d);
+                }
+                ArrayList arrayList = (ArrayList) this.f;
+                int size = arrayList.size();
+                int i = 0;
+                while (i < size) {
+                    Object obj = arrayList.get(i);
+                    i++;
+                    bigContentTitle.addLine((CharSequence) obj);
+                }
+                break;
+        }
     }
 
-    public static Notification.CallStyle c(Person person, PendingIntent pendingIntent, PendingIntent pendingIntent2) {
-        return Notification.CallStyle.forScreeningCall(person, pendingIntent, pendingIntent2);
+    @Override // defpackage.j91
+    public final String e() {
+        switch (this.e) {
+            case 0:
+                return "androidx.core.app.NotificationCompat$BigTextStyle";
+            default:
+                return "androidx.core.app.NotificationCompat$InboxStyle";
+        }
     }
 
-    public static Notification.CallStyle d(Notification.CallStyle callStyle, int i) {
-        return callStyle.setAnswerButtonColorHint(i);
-    }
-
-    public static Notification.CallStyle e(Notification.CallStyle callStyle, int i) {
-        return callStyle.setDeclineButtonColorHint(i);
-    }
-
-    public static Notification.CallStyle f(Notification.CallStyle callStyle, boolean z) {
-        return callStyle.setIsVideo(z);
-    }
-
-    public static Notification.CallStyle g(Notification.CallStyle callStyle, Icon icon) {
-        return callStyle.setVerificationIcon(icon);
-    }
-
-    public static Notification.CallStyle h(Notification.CallStyle callStyle, CharSequence charSequence) {
-        return callStyle.setVerificationText(charSequence);
+    @Override // defpackage.j91
+    public final void f(Bundle bundle) {
+        switch (this.e) {
+            case 0:
+                super.f(bundle);
+                this.f = bundle.getCharSequence("android.bigText");
+                break;
+            default:
+                super.f(bundle);
+                ArrayList arrayList = (ArrayList) this.f;
+                arrayList.clear();
+                if (bundle.containsKey("android.textLines")) {
+                    Collections.addAll(arrayList, bundle.getCharSequenceArray("android.textLines"));
+                }
+                break;
+        }
     }
 }

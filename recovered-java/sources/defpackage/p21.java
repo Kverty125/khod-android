@@ -1,40 +1,47 @@
 package defpackage;
 
-import android.content.Context;
-import android.content.res.TypedArray;
-import android.util.TypedValue;
-import com.aero.khod.R;
+import com.google.android.material.button.MaterialButton;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class p21 extends z6 {
-    public static int g(Context context, TypedArray typedArray, int... iArr) {
-        int dimensionPixelSize = -1;
-        for (int i = 0; i < iArr.length && dimensionPixelSize < 0; i++) {
-            int i2 = iArr[i];
-            TypedValue typedValue = new TypedValue();
-            if (typedArray.getValue(i2, typedValue) && typedValue.type == 2) {
-                TypedArray typedArrayObtainStyledAttributes = context.getTheme().obtainStyledAttributes(new int[]{typedValue.data});
-                int dimensionPixelSize2 = typedArrayObtainStyledAttributes.getDimensionPixelSize(0, -1);
-                typedArrayObtainStyledAttributes.recycle();
-                dimensionPixelSize = dimensionPixelSize2;
-            } else {
-                dimensionPixelSize = typedArray.getDimensionPixelSize(i2, -1);
-            }
-        }
-        return dimensionPixelSize;
+public final class p21 extends en2 {
+    public final int g;
+
+    public p21(int i) {
+        this.g = i;
     }
 
-    @Override // defpackage.z6, android.widget.TextView
-    public final void setTextAppearance(Context context, int i) {
-        super.setTextAppearance(context, i);
-        if (bb2.b0(context.getTheme(), R.attr.textAppearanceLineHeightEnabled, true)) {
-            TypedArray typedArrayObtainStyledAttributes = context.getTheme().obtainStyledAttributes(i, co1.oo);
-            int iG = g(getContext(), typedArrayObtainStyledAttributes, 2, 4);
-            typedArrayObtainStyledAttributes.recycle();
-            if (iG >= 0) {
-                setLineHeight(iG);
+    @Override // defpackage.en2
+    public final void c0(gx1 gx1Var, float f) {
+        q21 q21Var = (q21) gx1Var;
+        float[] fArr = q21Var.a3;
+        if (fArr != null) {
+            int i = this.g;
+            if (fArr[i] != f) {
+                fArr[i] = f;
+                w7 w7Var = q21Var.b1;
+                if (w7Var != null) {
+                    float fE = q21Var.e();
+                    MaterialButton materialButton = (MaterialButton) w7Var.d;
+                    int[] iArr = MaterialButton.d3;
+                    int i2 = (int) (fE * 0.11f);
+                    if (materialButton.b2 != i2) {
+                        materialButton.b2 = i2;
+                        materialButton.ww();
+                        materialButton.invalidate();
+                    }
+                }
+                q21Var.invalidateSelf();
             }
         }
+    }
+
+    @Override // defpackage.en2
+    public final float nn(gx1 gx1Var) {
+        float[] fArr = ((q21) gx1Var).a3;
+        if (fArr != null) {
+            return fArr[this.g];
+        }
+        return 0.0f;
     }
 }

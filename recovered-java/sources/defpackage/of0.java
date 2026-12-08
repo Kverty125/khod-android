@@ -1,37 +1,28 @@
 package defpackage;
 
-import java.util.Map;
+import java.util.LinkedHashMap;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class of0 {
     public final String a;
-    public final int b;
-    public final Map c;
+    public final l80 b;
+    public final List c;
+    public final LinkedHashMap d;
 
-    public of0(String str, int i, Map map) {
-        str.getClass();
+    public of0(String str, l80 l80Var, List list, LinkedHashMap linkedHashMap) {
         this.a = str;
-        this.b = i;
-        this.c = map;
+        this.b = l80Var;
+        this.c = list;
+        this.d = linkedHashMap;
     }
 
     public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof of0)) {
-            return false;
-        }
-        of0 of0Var = (of0) obj;
-        return yq0.a(this.a, of0Var.a) && this.b == of0Var.b && this.c.equals(of0Var.c);
+        return (obj instanceof of0) && ((of0) obj).a.equals(this.a);
     }
 
     public final int hashCode() {
-        return this.c.hashCode() + uj0.d(this.b, this.a.hashCode() * 31, 31);
-    }
-
-    public final String toString() {
-        return "Reading(fen=" + this.a + ", from=" + this.b + ", tones=" + this.c + ")";
+        return this.a.hashCode();
     }
 }

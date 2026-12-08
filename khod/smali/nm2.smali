@@ -1,266 +1,194 @@
-.class public final synthetic Lnm2;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Ljava/util/concurrent/Callable;
+.class public final Lnm2;
+.super Lxm2;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final synthetic a:Lje;
+.field public final a:Landroid/content/Context;
 
-.field public final synthetic b:B
-
-.field public final synthetic c:Ljava/lang/String;
-
-.field public final synthetic d:Ljava/lang/String;
-
-.field public final synthetic e:Landroid/os/Bundle;
+.field public final synthetic b:Lmn0;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lje;ILjava/lang/String;Ljava/lang/String;Lre;Landroid/os/Bundle;)V
-    .locals 0
+.method public constructor <init>(Lmn0;Landroid/content/Context;)V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lnm2;->b:Lmn0;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lnm2;->a:Lje;
+    invoke-static {}, Landroid/os/Looper;->myLooper()Landroid/os/Looper;
 
+    .line 4
     .line 5
     .line 6
-    iput-byte p2, p0, Lnm2;->b:B
+    move-result-object p1
 
     .line 7
+    if-nez p1, :cond_0
+
     .line 8
-    iput-object p3, p0, Lnm2;->c:Ljava/lang/String;
-
     .line 9
-    .line 10
-    iput-object p4, p0, Lnm2;->d:Ljava/lang/String;
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
 
+    .line 10
     .line 11
     .line 12
-    iput-object p6, p0, Lnm2;->e:Landroid/os/Bundle;
+    move-result-object p1
 
     .line 13
+    goto :goto_0
+
     .line 14
+    :cond_0
+    invoke-static {}, Landroid/os/Looper;->myLooper()Landroid/os/Looper;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object p1
+
+    .line 18
+    :goto_0
+    const/4 v0, 0x0
+
+    .line 19
+    invoke-direct {p0, p1, v0}, Lxm2;-><init>(Landroid/os/Looper;B)V
+
+    .line 20
+    .line 21
+    .line 22
+    invoke-virtual {p2}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object p1
+
+    .line 26
+    iput-object p1, p0, Lnm2;->a:Landroid/content/Context;
+
+    .line 27
+    .line 28
     return-void
 .end method
 
 
 # virtual methods
-.method public final call()Ljava/lang/Object;
-    .locals 7
+.method public final handleMessage(Landroid/os/Message;)V
+    .locals 4
 
     .line 1
-    iget-object v0, p0, Lnm2;->a:Lje;
+    iget p1, p1, Landroid/os/Message;->what:I
 
     .line 2
     .line 3
-    iget-byte v2, p0, Lnm2;->b:B
+    const/4 v0, 0x1
 
     .line 4
+    if-ne p1, v0, :cond_0
+
     .line 5
-    iget-object v4, p0, Lnm2;->c:Ljava/lang/String;
-
     .line 6
+    sget p1, Lnn0;->a:I
+
     .line 7
-    iget-object v5, p0, Lnm2;->d:Ljava/lang/String;
-
     .line 8
+    iget-object v1, p0, Lnm2;->b:Lmn0;
+
     .line 9
-    iget-object v6, p0, Lnm2;->e:Landroid/os/Bundle;
-
     .line 10
-    .line 11
-    const/4 p0, 0x5
+    iget-object p0, p0, Lnm2;->a:Landroid/content/Context;
 
+    .line 11
     .line 12
-    :try_start_0
-    iget-object v1, v0, Lje;->a:Ljava/lang/Object;
+    invoke-virtual {v1, p0, p1}, Lnn0;->b(Landroid/content/Context;I)I
 
     .line 13
     .line 14
-    monitor-enter v1
-    :try_end_0
-    .catch Landroid/os/DeadObjectException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
     .line 15
-    :try_start_1
-    iget-object v3, v0, Lje;->ii:Lym2;
+    move-result p1
 
     .line 16
-    .line 17
-    monitor-exit v1
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    sget v2, Lrn0;->c:I
 
+    .line 17
     .line 18
-    if-nez v3, :cond_0
+    if-eq p1, v0, :cond_1
 
     .line 19
     .line 20
-    :try_start_2
-    sget-object v0, Lip2;->jj:Lcg;
+    const/4 v0, 0x2
 
     .line 21
-    .line 22
-    const/16 v1, 0x6b
+    if-eq p1, v0, :cond_1
 
+    .line 22
     .line 23
+    const/4 v0, 0x3
+
     .line 24
-    invoke-static {v0, v1}, Lwn2;->c(Lcg;I)Landroid/os/Bundle;
+    if-eq p1, v0, :cond_1
 
     .line 25
     .line 26
-    .line 27
-    move-result-object p0
+    const/16 v0, 0x9
 
+    .line 27
     .line 28
-    return-object p0
+    if-eq p1, v0, :cond_1
 
     .line 29
-    :cond_0
-    iget-object v0, v0, Lje;->g:Landroid/content/Context;
-
     .line 30
+    :cond_0
+    return-void
+
     .line 31
-    invoke-virtual {v0}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+    :cond_1
+    const-string v0, "n"
 
     .line 32
     .line 33
+    invoke-virtual {v1, p1, p0, v0}, Lmn0;->a(ILandroid/content/Context;Ljava/lang/String;)Landroid/content/Intent;
+
     .line 34
-    move-result-object v0
-
     .line 35
-    move-object v1, v3
-
     .line 36
-    check-cast v1, Lwm2;
+    move-result-object v0
 
     .line 37
-    .line 38
-    move-object v3, v0
+    if-nez v0, :cond_2
 
+    .line 38
     .line 39
-    invoke-virtual/range {v1 .. v6}, Lwm2;->g(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Landroid/os/Bundle;)Landroid/os/Bundle;
+    const/4 v0, 0x0
 
     .line 40
-    .line 41
-    .line 42
-    move-result-object p0
-    :try_end_2
-    .catch Landroid/os/DeadObjectException; {:try_start_2 .. :try_end_2} :catch_1
-    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_0
-
-    .line 43
-    return-object p0
-
-    .line 44
-    :goto_0
-    :try_start_3
-    monitor-exit v1
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_0
-
-    .line 45
-    :try_start_4
-    throw v0
-    :try_end_4
-    .catch Landroid/os/DeadObjectException; {:try_start_4 .. :try_end_4} :catch_1
-    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_0
-
-    .line 46
-    :catchall_0
-    move-exception v0
-
-    .line 47
     goto :goto_0
 
+    .line 41
+    :cond_2
+    const/high16 v2, 0xc000000
+
+    .line 42
+    .line 43
+    const/4 v3, 0x0
+
+    .line 44
+    invoke-static {p0, v3, v0, v2}, Landroid/app/PendingIntent;->getActivity(Landroid/content/Context;ILandroid/content/Intent;I)Landroid/app/PendingIntent;
+
+    .line 45
+    .line 46
+    .line 47
+    move-result-object v0
+
     .line 48
-    :catch_0
-    move-exception v0
+    :goto_0
+    invoke-virtual {v1, p0, p1, v0}, Lmn0;->f(Landroid/content/Context;ILandroid/app/PendingIntent;)V
 
     .line 49
-    sget-object v1, Lip2;->h:Lcg;
-
     .line 50
     .line 51
-    invoke-static {v0}, Lap2;->a(Ljava/lang/Exception;)Ljava/lang/String;
-
-    .line 52
-    .line 53
-    .line 54
-    move-result-object v0
-
-    .line 55
-    invoke-static {v1, p0}, Lwn2;->c(Lcg;I)Landroid/os/Bundle;
-
-    .line 56
-    .line 57
-    .line 58
-    move-result-object p0
-
-    .line 59
-    if-eqz v0, :cond_1
-
-    .line 60
-    .line 61
-    const-string v1, "ADDITIONAL_LOG_DETAILS"
-
-    .line 62
-    .line 63
-    invoke-virtual {p0, v1, v0}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
-
-    .line 64
-    .line 65
-    .line 66
-    goto :goto_1
-
-    .line 67
-    :catch_1
-    move-exception v0
-
-    .line 68
-    sget-object v1, Lip2;->jj:Lcg;
-
-    .line 69
-    .line 70
-    invoke-static {v0}, Lap2;->a(Ljava/lang/Exception;)Ljava/lang/String;
-
-    .line 71
-    .line 72
-    .line 73
-    move-result-object v0
-
-    .line 74
-    invoke-static {v1, p0}, Lwn2;->c(Lcg;I)Landroid/os/Bundle;
-
-    .line 75
-    .line 76
-    .line 77
-    move-result-object p0
-
-    .line 78
-    if-eqz v0, :cond_1
-
-    .line 79
-    .line 80
-    const-string v1, "ADDITIONAL_LOG_DETAILS"
-
-    .line 81
-    .line 82
-    invoke-virtual {p0, v1, v0}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
-
-    .line 83
-    .line 84
-    .line 85
-    :cond_1
-    :goto_1
-    return-object p0
+    return-void
 .end method

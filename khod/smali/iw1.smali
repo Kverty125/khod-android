@@ -1,137 +1,139 @@
-.class public final Liw1;
+.class public final synthetic Liw1;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Landroid/text/TextWatcher;
+.implements Lhk0;
 
 
 # instance fields
-.field public final synthetic c:Ljw1;
+.field public final synthetic c:B
 
-.field public final synthetic d:Landroid/widget/TextView;
+.field public final synthetic d:Lpw1;
 
-.field public final synthetic e:Landroid/widget/TextView;
-
-.field public final synthetic f:Landroid/widget/LinearLayout;
-
-.field public final synthetic g:Lmo1;
-
-.field public final synthetic h:Lgk0;
+.field public final synthetic e:Lso1;
 
 
 # direct methods
-.method public constructor <init>(Ljw1;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/LinearLayout;Lmo1;Lgk0;)V
+.method public synthetic constructor <init>(Lpw1;Lso1;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p3, p0, Liw1;->c:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Liw1;->d:Lpw1;
+
     .line 4
-    iput-object p1, p0, Liw1;->c:Ljw1;
-
     .line 5
+    iput-object p2, p0, Liw1;->e:Lso1;
+
     .line 6
-    iput-object p2, p0, Liw1;->d:Landroid/widget/TextView;
-
     .line 7
-    .line 8
-    iput-object p3, p0, Liw1;->e:Landroid/widget/TextView;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 8
     .line 9
     .line 10
-    iput-object p4, p0, Liw1;->f:Landroid/widget/LinearLayout;
-
-    .line 11
-    .line 12
-    iput-object p5, p0, Liw1;->g:Lmo1;
-
-    .line 13
-    .line 14
-    iput-object p6, p0, Liw1;->h:Lgk0;
-
-    .line 15
-    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final afterTextChanged(Landroid/text/Editable;)V
+.method public final a()Ljava/lang/Object;
     .locals 3
 
     .line 1
-    iget-object p1, p0, Liw1;->e:Landroid/widget/TextView;
+    iget-byte v0, p0, Liw1;->c:B
 
     .line 2
     .line 3
-    invoke-virtual {p1}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
+    sget-object v1, Lqc2;->a:Lqc2;
 
     .line 4
     .line 5
-    .line 6
-    move-result-object p1
+    iget-object v2, p0, Liw1;->e:Lso1;
 
+    .line 6
     .line 7
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-object p0, p0, Liw1;->d:Lpw1;
 
     .line 8
     .line 9
-    .line 10
-    iget-object v0, p0, Liw1;->d:Landroid/widget/TextView;
+    packed-switch v0, :pswitch_data_0
 
+    .line 10
     .line 11
     .line 12
-    invoke-static {v0, p1}, Ljw1;->kk(Landroid/widget/TextView;Ljava/lang/CharSequence;)V
+    iget-object v0, v2, Lso1;->c:Landroid/widget/TextView;
 
     .line 13
     .line 14
-    .line 15
-    new-instance p1, Lpb1;
+    invoke-static {p0}, Lpw1;->a(Lpw1;)Ljava/lang/String;
 
+    .line 15
     .line 16
     .line 17
-    iget-object v0, p0, Liw1;->c:Ljw1;
+    move-result-object p0
 
     .line 18
-    .line 19
-    iget-object v1, p0, Liw1;->g:Lmo1;
+    invoke-static {v0, p0}, Lpw1;->kk(Landroid/widget/TextView;Ljava/lang/CharSequence;)V
 
+    .line 19
     .line 20
     .line 21
-    iget-object v2, p0, Liw1;->h:Lgk0;
+    return-object v1
 
     .line 22
-    .line 23
-    invoke-direct {p1, v0, v1, v2}, Lpb1;-><init>(Ljw1;Lmo1;Lgk0;)V
+    :pswitch_0
+    iget-object v0, v2, Lso1;->c:Landroid/widget/TextView;
 
+    .line 23
     .line 24
+    invoke-static {p0}, Lpw1;->f(Lpw1;)Ljava/lang/String;
+
     .line 25
     .line 26
-    iget-object p0, p0, Liw1;->f:Landroid/widget/LinearLayout;
-
     .line 27
+    move-result-object p0
+
     .line 28
-    invoke-virtual {p0, p1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+    invoke-static {v0, p0}, Lpw1;->kk(Landroid/widget/TextView;Ljava/lang/CharSequence;)V
 
     .line 29
     .line 30
     .line 31
-    return-void
-.end method
+    return-object v1
 
-.method public final beforeTextChanged(Ljava/lang/CharSequence;III)V
-    .locals 0
+    .line 32
+    :pswitch_1
+    iget-object v0, v2, Lso1;->c:Landroid/widget/TextView;
 
-    .line 1
-    return-void
-.end method
+    .line 33
+    .line 34
+    invoke-static {p0}, Lpw1;->b(Lpw1;)Ljava/lang/String;
 
-.method public final onTextChanged(Ljava/lang/CharSequence;III)V
-    .locals 0
+    .line 35
+    .line 36
+    .line 37
+    move-result-object p0
 
-    .line 1
-    return-void
+    .line 38
+    invoke-static {v0, p0}, Lpw1;->kk(Landroid/widget/TextView;Ljava/lang/CharSequence;)V
+
+    .line 39
+    .line 40
+    .line 41
+    return-object v1
+
+    .line 42
+    nop
+
+    .line 43
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

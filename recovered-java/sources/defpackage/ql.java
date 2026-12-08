@@ -1,49 +1,41 @@
 package defpackage;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.RectF;
-import android.view.View;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ql extends View {
-    public char c;
-    public final sh1 d;
-    public final RectF e;
+public abstract /* synthetic */ class ql {
+    public static final /* synthetic */ int[] a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ql(Context context, char c) {
-        super(context);
-        context.getClass();
-        this.c = c;
-        this.d = pq0.f0(context);
-        this.e = new RectF();
-    }
-
-    public final char getPiece() {
-        return this.c;
-    }
-
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        canvas.getClass();
-        int width = (getWidth() - getPaddingLeft()) - getPaddingRight();
-        int height = (getHeight() - getPaddingTop()) - getPaddingBottom();
-        float fMin = Math.min(width, height);
-        float paddingLeft = ((width - fMin) / 2.0f) + getPaddingLeft();
-        float paddingTop = ((height - fMin) / 2.0f) + getPaddingTop();
-        RectF rectF = this.e;
-        rectF.set(paddingLeft, paddingTop, paddingLeft + fMin, fMin + paddingTop);
-        sh1 sh1Var = this.d;
-        if (sh1Var != null) {
-            char c = this.c;
-            rn0 rn0Var = sh1.g;
-            sh1Var.a(canvas, c, rectF, 255);
+    static {
+        int[] iArr = new int[fi1.values().length];
+        try {
+            iArr[2] = 1;
+        } catch (NoSuchFieldError unused) {
         }
-    }
-
-    public final void setPiece(char c) {
-        this.c = c;
+        try {
+            fi1 fi1Var = fi1.c;
+            iArr[3] = 2;
+        } catch (NoSuchFieldError unused2) {
+        }
+        try {
+            fi1 fi1Var2 = fi1.c;
+            iArr[0] = 3;
+        } catch (NoSuchFieldError unused3) {
+        }
+        a = iArr;
+        int[] iArr2 = new int[uj.values().length];
+        try {
+            iArr2[0] = 1;
+        } catch (NoSuchFieldError unused4) {
+        }
+        try {
+            uj ujVar = uj.c;
+            iArr2[1] = 2;
+        } catch (NoSuchFieldError unused5) {
+        }
+        try {
+            uj ujVar2 = uj.c;
+            iArr2[2] = 3;
+        } catch (NoSuchFieldError unused6) {
+        }
     }
 }

@@ -1,49 +1,21 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class e41 {
-    public final int a;
-    public final int b;
-    public final int c;
-    public final int d;
+    public final dz1 a;
+    public final dz1 b;
+    public final dz1 c;
+    public final dz1 d;
+    public final boolean e;
 
-    public e41(int i, int i2, int i3, int i4) {
-        this.a = i;
-        this.b = i2;
-        this.c = i3;
-        this.d = i4;
-    }
-
-    public final int a() {
-        int i = this.c;
-        if (i < 0) {
-            i = 0;
-        }
-        return (int) ((Math.sqrt(((((double) i) / 25.0d) * 4.0d) + 1.0d) + 1.0d) / 2.0d);
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof e41)) {
-            return false;
-        }
-        e41 e41Var = (e41) obj;
-        return this.a == e41Var.a && this.b == e41Var.b && this.c == e41Var.c && this.d == e41Var.d;
-    }
-
-    public final int hashCode() {
-        return Integer.hashCode(this.d) + uj0.d(this.c, uj0.d(this.b, Integer.hashCode(this.a) * 31, 31), 31);
-    }
-
-    public final String toString() {
-        StringBuilder sbRr = uj0.rr("ModeProgress(rating=", this.a, ", plays=", this.b, ", xp=");
-        sbRr.append(this.c);
-        sbRr.append(", clean=");
-        sbRr.append(this.d);
-        sbRr.append(")");
-        return sbRr.toString();
+    public e41(dz1 dz1Var, dz1 dz1Var2, dz1 dz1Var3, dz1 dz1Var4, boolean z) {
+        dz1Var.getClass();
+        dz1Var2.getClass();
+        this.a = dz1Var;
+        this.b = dz1Var2;
+        this.c = dz1Var3;
+        this.d = dz1Var4;
+        this.e = z;
     }
 }

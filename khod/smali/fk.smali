@@ -1,123 +1,242 @@
 .class public final synthetic Lfk;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Lgk0;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
 .field public final synthetic c:B
 
-.field public final synthetic d:Lwk;
-
-.field public final synthetic e:Ljava/lang/String;
-
-.field public final synthetic f:[[B
+.field public final synthetic d:Lyk;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lwk;Ljava/lang/String;[[BB)V
+.method public synthetic constructor <init>(Lyk;B)V
     .locals 0
 
     .line 1
-    iput-byte p4, p0, Lfk;->c:B
+    iput-byte p2, p0, Lfk;->c:B
 
     .line 2
     .line 3
-    iput-object p1, p0, Lfk;->d:Lwk;
+    iput-object p1, p0, Lfk;->d:Lyk;
 
     .line 4
     .line 5
-    iput-object p2, p0, Lfk;->e:Ljava/lang/String;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
     .line 7
-    iput-object p3, p0, Lfk;->f:[[B
-
     .line 8
-    .line 9
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 10
-    .line 11
-    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Ljava/lang/Object;
-    .locals 5
+.method public final run()V
+    .locals 2
 
     .line 1
     iget-byte v0, p0, Lfk;->c:B
 
     .line 2
     .line 3
-    sget-object v1, Lzb2;->a:Lzb2;
+    const/4 v1, 0x0
 
     .line 4
-    .line 5
-    const/4 v2, 0x0
+    iget-object p0, p0, Lfk;->d:Lyk;
 
+    .line 5
     .line 6
-    iget-object v3, p0, Lfk;->f:[[B
+    packed-switch v0, :pswitch_data_0
 
     .line 7
     .line 8
-    iget-object v4, p0, Lfk;->e:Ljava/lang/String;
-
     .line 9
-    .line 10
-    iget-object p0, p0, Lfk;->d:Lwk;
+    :try_start_0
+    invoke-virtual {p0, v1}, Lyk;->ll(Z)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    .line 10
     .line 11
     .line 12
-    packed-switch v0, :pswitch_data_0
+    :catchall_0
+    return-void
 
     .line 13
-    .line 14
-    .line 15
-    new-instance v0, Lfk;
+    :pswitch_0
+    const/4 v0, 0x1
 
+    .line 14
+    invoke-virtual {p0, v0}, Lyk;->a2(Z)V
+
+    .line 15
     .line 16
     .line 17
-    invoke-direct {v0, p0, v4, v3, v2}, Lfk;-><init>(Lwk;Ljava/lang/String;[[BB)V
+    return-void
 
     .line 18
+    :pswitch_1
+    invoke-virtual {p0}, Lyk;->c2()V
+
     .line 19
     .line 20
-    invoke-virtual {p0, v0}, Lwk;->c3(Lgk0;)V
-
     .line 21
+    return-void
+
     .line 22
+    :pswitch_2
+    invoke-virtual {p0, v1}, Lyk;->ll(Z)V
+
     .line 23
-    return-object v1
-
     .line 24
-    :pswitch_0
-    iget-object p0, p0, Lwk;->b:Lwl;
-
     .line 25
-    .line 26
-    aget-object v0, v3, v2
+    invoke-virtual {p0}, Lyk;->c2()V
 
+    .line 26
     .line 27
     .line 28
-    invoke-interface {p0, v4, v0}, Lwl;->d(Ljava/lang/String;[B)V
+    return-void
 
     .line 29
+    :pswitch_3
+    invoke-virtual {p0, v1}, Lyk;->ll(Z)V
+
     .line 30
     .line 31
-    return-object v1
-
     .line 32
-    nop
+    return-void
 
     .line 33
+    :pswitch_4
+    invoke-virtual {p0, v1}, Lyk;->ll(Z)V
+
+    .line 34
+    .line 35
+    .line 36
+    return-void
+
+    .line 37
+    :pswitch_5
+    invoke-virtual {p0}, Lyk;->c2()V
+
+    .line 38
+    .line 39
+    .line 40
+    return-void
+
+    .line 41
+    :pswitch_6
+    invoke-virtual {p0, v1}, Lyk;->ll(Z)V
+
+    .line 42
+    .line 43
+    .line 44
+    iget-object v0, p0, Lyk;->f:Landroid/os/Handler;
+
+    .line 45
+    .line 46
+    const/4 v1, 0x0
+
+    .line 47
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->removeCallbacksAndMessages(Ljava/lang/Object;)V
+
+    .line 48
+    .line 49
+    .line 50
+    iget-object v0, p0, Lyk;->g:Landroid/os/Handler;
+
+    .line 51
+    .line 52
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->removeCallbacksAndMessages(Ljava/lang/Object;)V
+
+    .line 53
+    .line 54
+    .line 55
+    iget-object v0, p0, Lyk;->ll:Lq42;
+
+    .line 56
+    .line 57
+    invoke-virtual {v0}, Lq42;->ww()V
+
+    .line 58
+    .line 59
+    .line 60
+    iget-object v0, p0, Lyk;->nn:Ljava/util/concurrent/ExecutorService;
+
+    .line 61
+    .line 62
+    if-eqz v0, :cond_0
+
+    .line 63
+    .line 64
+    invoke-interface {v0}, Ljava/util/concurrent/ExecutorService;->shutdownNow()Ljava/util/List;
+
+    .line 65
+    .line 66
+    .line 67
+    :cond_0
+    iput-object v1, p0, Lyk;->nn:Ljava/util/concurrent/ExecutorService;
+
+    .line 68
+    .line 69
+    return-void
+
+    .line 70
+    :pswitch_7
+    invoke-virtual {p0, v1}, Lyk;->ll(Z)V
+
+    .line 71
+    .line 72
+    .line 73
+    return-void
+
+    .line 74
+    :pswitch_8
+    invoke-virtual {p0, v1}, Lyk;->ll(Z)V
+
+    .line 75
+    .line 76
+    .line 77
+    return-void
+
+    .line 78
+    :pswitch_9
+    invoke-virtual {p0}, Lyk;->c2()V
+
+    .line 79
+    .line 80
+    .line 81
+    return-void
+
+    .line 82
+    :pswitch_a
+    invoke-virtual {p0}, Lyk;->c2()V
+
+    .line 83
+    .line 84
+    .line 85
+    return-void
+
+    .line 86
+    nop
+
+    .line 87
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_a
+        :pswitch_9
+        :pswitch_8
+        :pswitch_7
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

@@ -1,35 +1,51 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import android.util.JsonReader;
+import android.util.JsonToken;
+import java.io.BufferedReader;
+import java.io.IOException;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class yb {
     public final long a;
-    public final bc b;
-    public final rb c;
 
-    public yb(long j, bc bcVar, rb rbVar) {
+    public yb(long j) {
         this.a = j;
-        this.b = bcVar;
-        this.c = rbVar;
+    }
+
+    public static yb a(BufferedReader bufferedReader) throws IOException {
+        JsonReader jsonReader = new JsonReader(bufferedReader);
+        try {
+            jsonReader.beginObject();
+            while (jsonReader.hasNext()) {
+                if (jsonReader.nextName().equals("nextRequestWaitMillis")) {
+                    yb ybVar = jsonReader.peek() == JsonToken.STRING ? new yb(Long.parseLong(jsonReader.nextString())) : new yb(jsonReader.nextLong());
+                    jsonReader.close();
+                    return ybVar;
+                }
+                jsonReader.skipValue();
+            }
+            throw new IOException("Response is missing nextRequestWaitMillis field.");
+        } catch (Throwable th) {
+            jsonReader.close();
+            throw th;
+        }
     }
 
     public final boolean equals(Object obj) {
         if (obj == this) {
             return true;
         }
-        if (!(obj instanceof yb)) {
-            return false;
-        }
-        yb ybVar = (yb) obj;
-        return this.a == ybVar.a && this.b.equals(ybVar.b) && this.c.equals(ybVar.c);
+        return (obj instanceof yb) && this.a == ((yb) obj).a;
     }
 
     public final int hashCode() {
         long j = this.a;
-        return ((((((int) ((j >>> 32) ^ j)) ^ 1000003) * 1000003) ^ this.b.hashCode()) * 1000003) ^ this.c.hashCode();
+        return 1000003 ^ ((int) ((j >>> 32) ^ j));
     }
 
     public final String toString() {
-        return "PersistedEvent{id=" + this.a + ", transportContext=" + this.b + ", event=" + this.c + "}";
+        return "LogResponse{nextRequestWaitMillis=" + this.a + "}";
     }
 }

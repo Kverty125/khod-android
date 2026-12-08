@@ -1,31 +1,22 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
-/* JADX INFO: loaded from: classes.dex */
-public final class ds1 extends uu {
-    public int e;
-    public int f;
-    public final /* synthetic */ es1 g;
+import android.os.Parcel;
+import android.os.Parcelable;
 
-    public ds1(es1 es1Var) {
-        this.g = es1Var;
-        this.e = es1Var.f;
-        this.f = es1Var.e;
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class ds1 implements Parcelable {
+    public static final Parcelable.Creator<ds1> CREATOR = new o0((byte) 18);
+
+    @Override // android.os.Parcelable
+    public final int describeContents() {
+        return 0;
     }
 
-    @Override // defpackage.uu
-    public final void a() {
-        int i = this.e;
-        if (i == 0) {
-            this.c = (byte) 2;
-            return;
-        }
-        es1 es1Var = this.g;
-        Object[] objArr = es1Var.c;
-        int i2 = this.f;
-        this.d = objArr[i2];
-        this.c = (byte) 1;
-        this.f = (i2 + 1) % es1Var.d;
-        this.e = i - 1;
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        an2 an2Var = (an2) this;
+        parcel.writeParcelable(an2Var.c, 0);
+        parcel.writeInt(an2Var.d ? 1 : 0);
     }
 }

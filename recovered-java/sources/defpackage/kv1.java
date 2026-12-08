@@ -1,32 +1,40 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class kv1 {
-    public long a;
-    public long b;
-    public long c;
+    public boolean a;
+    public final boolean b;
+    public boolean c = false;
 
-    public final synchronized void a(long j, long j2, long j3) {
-        if (j <= 0) {
-            return;
-        }
-        this.a = j - j2;
-        this.b = j2;
-        this.c = j3;
+    public kv1(boolean z, boolean z2) {
+        this.a = z;
+        this.b = z2;
     }
 
-    public final synchronized long b(long j, long j2) {
-        long j3 = this.b;
-        if (j3 == 0) {
-            return 0L;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        if (Math.abs((j - j3) - (j2 - this.c)) <= 60000) {
-            return Math.abs(this.a) >= 60000 ? this.a : 0L;
+        if (!(obj instanceof kv1)) {
+            return false;
         }
-        this.a = 0L;
-        this.b = 0L;
-        this.c = 0L;
-        return 0L;
+        kv1 kv1Var = (kv1) obj;
+        return this.a == kv1Var.a && this.b == kv1Var.b && this.c == kv1Var.c;
+    }
+
+    public final int hashCode() {
+        return Boolean.hashCode(this.c) + ty1.e(Boolean.hashCode(this.a) * 31, 31, this.b);
+    }
+
+    public final String toString() {
+        boolean z = this.a;
+        boolean z2 = this.c;
+        StringBuilder sb = new StringBuilder("Flow(departed=");
+        sb.append(z);
+        sb.append(", retainUntilClosed=");
+        sb.append(this.b);
+        sb.append(", finished=");
+        return ty1.qq(sb, z2, ")");
     }
 }

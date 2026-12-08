@@ -1,40 +1,107 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class b12 {
-    public final d12 a;
-    public final byte b;
-    public final String c;
-    public final String d;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public b12(d12 d12Var, int i, String str, String str2) {
-        d12Var.getClass();
-        this.a = d12Var;
-        this.b = i;
-        this.c = str;
-        this.d = str2;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+public abstract class b12 extends a12 {
+    public static Long on(String str) {
+        boolean z;
+        str.getClass();
+        yr.f(10);
+        int length = str.length();
+        if (length == 0) {
+            return null;
         }
-        if (!(obj instanceof b12)) {
-            return false;
+        int i = 0;
+        char cCharAt = str.charAt(0);
+        long j = -9223372036854775807L;
+        if (cCharAt < '0') {
+            z = true;
+            if (length == 1) {
+                return null;
+            }
+            if (cCharAt == '+') {
+                z = false;
+                i = 1;
+            } else {
+                if (cCharAt != '-') {
+                    return null;
+                }
+                j = Long.MIN_VALUE;
+                i = 1;
+            }
+        } else {
+            z = false;
         }
-        b12 b12Var = (b12) obj;
-        return this.a == b12Var.a && this.b == b12Var.b && this.c.equals(b12Var.c) && yq0.a(this.d, b12Var.d);
+        long j2 = 0;
+        long j3 = -256204778801521550L;
+        while (i < length) {
+            int iDigit = Character.digit((int) str.charAt(i), 10);
+            if (iDigit < 0) {
+                return null;
+            }
+            if (j2 < j3) {
+                if (j3 != -256204778801521550L) {
+                    return null;
+                }
+                j3 = j / 10;
+                if (j2 < j3) {
+                    return null;
+                }
+            }
+            long j4 = j2 * 10;
+            long j5 = iDigit;
+            if (j4 < j + j5) {
+                return null;
+            }
+            j2 = j4 - j5;
+            i++;
+        }
+        return z ? Long.valueOf(j2) : Long.valueOf(-j2);
     }
 
-    public final int hashCode() {
-        int iF = uj0.f(uj0.d(this.b, this.a.hashCode() * 31, 31), 31, this.c);
-        String str = this.d;
-        return iF + (str == null ? 0 : str.hashCode());
-    }
-
-    public final String toString() {
-        return "StudyHint(id=" + this.a + ", priority=" + ((int) this.b) + ", subject=" + this.c + ", move=" + this.d + ")";
+    public static Integer to(String str) {
+        boolean z;
+        int i;
+        int i2;
+        str.getClass();
+        yr.f(10);
+        int length = str.length();
+        if (length == 0) {
+            return null;
+        }
+        int i3 = 0;
+        char cCharAt = str.charAt(0);
+        int i4 = -2147483647;
+        if (cCharAt < '0') {
+            i = 1;
+            if (length == 1) {
+                return null;
+            }
+            if (cCharAt == '+') {
+                z = false;
+            } else {
+                if (cCharAt != '-') {
+                    return null;
+                }
+                i4 = Integer.MIN_VALUE;
+                z = true;
+            }
+        } else {
+            z = false;
+            i = 0;
+        }
+        int i5 = -59652323;
+        while (i < length) {
+            int iDigit = Character.digit((int) str.charAt(i), 10);
+            if (iDigit < 0) {
+                return null;
+            }
+            if ((i3 < i5 && (i5 != -59652323 || i3 < (i5 = i4 / 10))) || (i2 = i3 * 10) < i4 + iDigit) {
+                return null;
+            }
+            i3 = i2 - iDigit;
+            i++;
+        }
+        return z ? Integer.valueOf(i3) : Integer.valueOf(-i3);
     }
 }

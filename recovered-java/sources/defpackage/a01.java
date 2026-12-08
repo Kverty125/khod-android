@@ -1,68 +1,117 @@
 package defpackage;
 
-import android.widget.SeekBar;
-import android.widget.Toast;
 import com.aero.khod.R;
 import com.chess.assistant.MainActivity;
 import java.util.LinkedHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class a01 implements SeekBar.OnSeekBarChangeListener {
-    public final /* synthetic */ MainActivity a;
+public final class a01 extends v32 implements wk0 {
+    public final /* synthetic */ byte g;
+    public boolean h;
+    public final /* synthetic */ iq1 ii;
+    public final /* synthetic */ MainActivity jj;
 
-    public a01(MainActivity mainActivity) {
-        this.a = mainActivity;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ a01(iq1 iq1Var, MainActivity mainActivity, t10 t10Var, byte b) {
+        super(2, t10Var);
+        this.g = b;
+        this.ii = iq1Var;
+        this.jj = mainActivity;
     }
 
-    @Override // android.widget.SeekBar.OnSeekBarChangeListener
-    public final void onProgressChanged(SeekBar seekBar, int i, boolean z) {
-        MainActivity mainActivity = this.a;
-        if (z) {
-            LinkedHashMap linkedHashMap = MainActivity.J;
-            if (!mainActivity.g0() && i > 6) {
-                if (seekBar != null) {
-                    seekBar.setProgress(6);
+    @Override // defpackage.wk0
+    public final Object g(Object obj, Object obj2) {
+        byte b = this.g;
+        qc2 qc2Var = qc2.a;
+        w20 w20Var = (w20) obj;
+        t10 t10Var = (t10) obj2;
+        switch (b) {
+            case 0:
+                break;
+            case 1:
+                break;
+        }
+        return ((a01) jj(t10Var, w20Var)).kk(qc2Var);
+    }
+
+    @Override // defpackage.id
+    public final t10 jj(t10 t10Var, Object obj) {
+        byte b = this.g;
+        MainActivity mainActivity = this.jj;
+        iq1 iq1Var = this.ii;
+        switch (b) {
+            case 0:
+                return new a01(iq1Var, mainActivity, t10Var, (byte) 0);
+            case 1:
+                return new a01(iq1Var, mainActivity, t10Var, (byte) 1);
+            default:
+                return new a01(iq1Var, mainActivity, t10Var, (byte) 2);
+        }
+    }
+
+    @Override // defpackage.id
+    public final Object kk(Object obj) {
+        byte b = this.g;
+        qc2 qc2Var = qc2.a;
+        MainActivity mainActivity = this.jj;
+        iq1 iq1Var = this.ii;
+        x20 x20Var = x20.c;
+        switch (b) {
+            case 0:
+                boolean z = this.h;
+                if (!z) {
+                    dl2.h3(obj);
+                    this.h = true;
+                    if (zq0.ii(400L, this) == x20Var) {
+                        return x20Var;
+                    }
+                } else {
+                    if (!z) {
+                        n40.f("call to 'resume' before 'invoke' with coroutine");
+                        return null;
+                    }
+                    dl2.h3(obj);
                 }
-                if (mainActivity.d2) {
-                    return;
+                LinkedHashMap linkedHashMap = MainActivity.I;
+                iq1Var.c = mainActivity.d3(R.string.stripe_checking);
+                return qc2Var;
+            case 1:
+                boolean z2 = this.h;
+                if (!z2) {
+                    dl2.h3(obj);
+                    this.h = true;
+                    if (zq0.ii(400L, this) == x20Var) {
+                        return x20Var;
+                    }
+                } else {
+                    if (!z2) {
+                        n40.f("call to 'resume' before 'invoke' with coroutine");
+                        return null;
+                    }
+                    dl2.h3(obj);
                 }
-                i41.c(i41.a, mainActivity, "depth", Integer.valueOf(i), 0, 16);
-                mainActivity.n0();
-                mainActivity.d2 = true;
-                return;
-            }
+                LinkedHashMap linkedHashMap2 = MainActivity.I;
+                iq1Var.c = mainActivity.d3(R.string.stripe_opening);
+                return qc2Var;
+            default:
+                boolean z3 = this.h;
+                if (!z3) {
+                    dl2.h3(obj);
+                    this.h = true;
+                    if (zq0.ii(400L, this) == x20Var) {
+                        return x20Var;
+                    }
+                } else {
+                    if (!z3) {
+                        n40.f("call to 'resume' before 'invoke' with coroutine");
+                        return null;
+                    }
+                    dl2.h3(obj);
+                }
+                LinkedHashMap linkedHashMap3 = MainActivity.I;
+                iq1Var.c = mainActivity.d3(R.string.billing_connecting);
+                return qc2Var;
         }
-        k0 k0Var = mainActivity.a1;
-        if (k0Var == null) {
-            yq0.d2("binding");
-            throw null;
-        }
-        k0Var.h3.setText(String.valueOf(i));
-        k0 k0Var2 = mainActivity.a1;
-        if (k0Var2 == null) {
-            yq0.d2("binding");
-            throw null;
-        }
-        le2.rr(k0Var2.c0, String.valueOf(i));
-        mainActivity.P0(i);
-        if (!z || i <= 12 || mainActivity.d3) {
-            return;
-        }
-        mainActivity.d3 = true;
-        Toast.makeText(mainActivity, R.string.depth_high_warning, 1).show();
-    }
-
-    @Override // android.widget.SeekBar.OnSeekBarChangeListener
-    public final void onStartTrackingTouch(SeekBar seekBar) {
-        MainActivity mainActivity = this.a;
-        mainActivity.d2 = false;
-        mainActivity.d3 = false;
-    }
-
-    @Override // android.widget.SeekBar.OnSeekBarChangeListener
-    public final void onStopTrackingTouch(SeekBar seekBar) {
-        LinkedHashMap linkedHashMap = MainActivity.J;
-        this.a.A();
     }
 }

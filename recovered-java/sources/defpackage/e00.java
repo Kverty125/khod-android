@@ -1,20 +1,12 @@
 package defpackage;
 
-import java.lang.reflect.Method;
-import java.util.concurrent.ScheduledThreadPoolExecutor;
+import android.os.Handler;
+import android.os.Looper;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class e00 {
-    public static final Method a;
-
-    static {
-        Method method;
-        try {
-            method = ScheduledThreadPoolExecutor.class.getMethod("setRemoveOnCancelPolicy", Boolean.TYPE);
-        } catch (Throwable unused) {
-            method = null;
-        }
-        a = method;
+    public static Handler a(Looper looper) {
+        return Handler.createAsync(looper);
     }
 }

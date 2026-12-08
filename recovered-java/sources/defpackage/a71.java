@@ -1,25 +1,43 @@
 package defpackage;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-import android.view.View;
+import java.util.Comparator;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class a71 extends View.BaseSavedState {
-    public static final Parcelable.Creator<a71> CREATOR = new n0((byte) 10);
-    public int c;
+public final class a71 implements Comparator {
+    public static final a71 b = new a71(0);
+    public static final a71 c = new a71(1);
+    public final /* synthetic */ byte a;
 
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("HorizontalScrollView.SavedState{");
-        sb.append(Integer.toHexString(System.identityHashCode(this)));
-        sb.append(" scrollPosition=");
-        return uj0.pp(sb, this.c, "}");
+    public /* synthetic */ a71(byte b2) {
+        this.a = b2;
     }
 
-    @Override // android.view.View.BaseSavedState, android.view.AbsSavedState, android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        super.writeToParcel(parcel, i);
-        parcel.writeInt(this.c);
+    @Override // java.util.Comparator
+    public final int compare(Object obj, Object obj2) {
+        switch (this.a) {
+            case 0:
+                Comparable comparable = (Comparable) obj;
+                Comparable comparable2 = (Comparable) obj2;
+                comparable.getClass();
+                comparable2.getClass();
+                return comparable.compareTo(comparable2);
+            default:
+                Comparable comparable3 = (Comparable) obj;
+                Comparable comparable4 = (Comparable) obj2;
+                comparable3.getClass();
+                comparable4.getClass();
+                return comparable4.compareTo(comparable3);
+        }
+    }
+
+    @Override // java.util.Comparator
+    public final Comparator reversed() {
+        switch (this.a) {
+            case 0:
+                return c;
+            default:
+                return b;
+        }
     }
 }

@@ -4,35 +4,35 @@ import android.view.MotionEvent;
 import android.view.View;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import com.google.android.material.behavior.SwipeDismissBehavior;
-import defpackage.a42;
-import defpackage.ag;
-import defpackage.pd;
-import defpackage.sd;
+import defpackage.cg;
+import defpackage.q42;
+import defpackage.rd;
+import defpackage.ud;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public class BaseTransientBottomBar$Behavior extends SwipeDismissBehavior<View> {
-    public final ag ii;
+    public final cg ii;
 
     public BaseTransientBottomBar$Behavior() {
-        ag agVar = new ag((byte) 9);
+        cg cgVar = new cg((byte) 9);
         this.f = 0.1f;
         this.g = 0.6f;
         this.e = (byte) 0;
-        this.ii = agVar;
+        this.ii = cgVar;
     }
 
-    @Override // com.google.android.material.behavior.SwipeDismissBehavior, defpackage.c20
+    @Override // com.google.android.material.behavior.SwipeDismissBehavior, defpackage.d20
     public final boolean jj(CoordinatorLayout coordinatorLayout, View view, MotionEvent motionEvent) {
-        ag agVar = this.ii;
-        agVar.getClass();
+        cg cgVar = this.ii;
+        cgVar.getClass();
         int actionMasked = motionEvent.getActionMasked();
         if (actionMasked != 0) {
             if (actionMasked == 1 || actionMasked == 3) {
-                a42.mm().yy((pd) agVar.d);
+                q42.mm().yy((rd) cgVar.d);
             }
         } else if (coordinatorLayout.nn(view, (int) motionEvent.getX(), (int) motionEvent.getY())) {
-            a42.mm().vv((pd) agVar.d);
+            q42.mm().vv((rd) cgVar.d);
         }
         return super.jj(coordinatorLayout, view, motionEvent);
     }
@@ -40,6 +40,6 @@ public class BaseTransientBottomBar$Behavior extends SwipeDismissBehavior<View> 
     @Override // com.google.android.material.behavior.SwipeDismissBehavior
     public final boolean vv(View view) {
         this.ii.getClass();
-        return view instanceof sd;
+        return view instanceof ud;
     }
 }

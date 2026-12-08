@@ -7,16 +7,16 @@ import android.graphics.drawable.Drawable;
 import android.util.AttributeSet;
 import android.view.View;
 import android.view.ViewGroup;
-import defpackage.sd;
+import defpackage.ud;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class Snackbar$SnackbarLayout extends sd {
+public final class Snackbar$SnackbarLayout extends ud {
     public Snackbar$SnackbarLayout(Context context) {
         super(context, null);
     }
 
-    @Override // defpackage.sd, android.widget.FrameLayout, android.view.View
+    @Override // defpackage.ud, android.widget.FrameLayout, android.view.View
     public final void onMeasure(int i, int i2) {
         super.onMeasure(i, i2);
         int childCount = getChildCount();
@@ -29,32 +29,32 @@ public final class Snackbar$SnackbarLayout extends sd {
         }
     }
 
-    @Override // defpackage.sd, android.view.View
+    @Override // defpackage.ud, android.view.View
     public /* bridge */ /* synthetic */ void setBackground(Drawable drawable) {
         super.setBackground(drawable);
     }
 
-    @Override // defpackage.sd, android.view.View
+    @Override // defpackage.ud, android.view.View
     public /* bridge */ /* synthetic */ void setBackgroundDrawable(Drawable drawable) {
         super.setBackgroundDrawable(drawable);
     }
 
-    @Override // defpackage.sd, android.view.View
+    @Override // defpackage.ud, android.view.View
     public /* bridge */ /* synthetic */ void setBackgroundTintList(ColorStateList colorStateList) {
         super.setBackgroundTintList(colorStateList);
     }
 
-    @Override // defpackage.sd, android.view.View
+    @Override // defpackage.ud, android.view.View
     public /* bridge */ /* synthetic */ void setBackgroundTintMode(PorterDuff.Mode mode) {
         super.setBackgroundTintMode(mode);
     }
 
-    @Override // defpackage.sd, android.view.View
+    @Override // defpackage.ud, android.view.View
     public /* bridge */ /* synthetic */ void setLayoutParams(ViewGroup.LayoutParams layoutParams) {
         super.setLayoutParams(layoutParams);
     }
 
-    @Override // defpackage.sd, android.view.View
+    @Override // defpackage.ud, android.view.View
     public /* bridge */ /* synthetic */ void setOnClickListener(View.OnClickListener onClickListener) {
         super.setOnClickListener(onClickListener);
     }

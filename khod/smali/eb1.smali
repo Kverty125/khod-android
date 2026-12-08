@@ -1,23 +1,27 @@
 .class public final synthetic Leb1;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Landroid/view/View$OnClickListener;
+.implements Landroid/content/DialogInterface$OnClickListener;
 
 
 # instance fields
-.field public final synthetic c:Lbd1;
+.field public final synthetic c:Lgd1;
 
-.field public final synthetic d:C
+.field public final synthetic d:Lnw0;
 
-.field public final synthetic e:Ljava/util/LinkedHashMap;
+.field public final synthetic e:Ljava/lang/String;
 
-.field public final synthetic f:Luh1;
+.field public final synthetic f:Ljava/lang/String;
+
+.field public final synthetic g:I
+
+.field public final synthetic h:Low0;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lbd1;CLjava/util/LinkedHashMap;Luh1;)V
+.method public synthetic constructor <init>(Lgd1;Lnw0;Ljava/lang/String;Ljava/lang/String;ILow0;)V
     .locals 0
 
     .line 1
@@ -26,115 +30,195 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Leb1;->c:Lbd1;
+    iput-object p1, p0, Leb1;->c:Lgd1;
 
     .line 5
     .line 6
-    iput-char p2, p0, Leb1;->d:C
+    iput-object p2, p0, Leb1;->d:Lnw0;
 
     .line 7
     .line 8
-    iput-object p3, p0, Leb1;->e:Ljava/util/LinkedHashMap;
+    iput-object p3, p0, Leb1;->e:Ljava/lang/String;
 
     .line 9
     .line 10
-    iput-object p4, p0, Leb1;->f:Luh1;
+    iput-object p4, p0, Leb1;->f:Ljava/lang/String;
 
     .line 11
     .line 12
+    iput p5, p0, Leb1;->g:I
+
+    .line 13
+    .line 14
+    iput-object p6, p0, Leb1;->h:Low0;
+
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 2
+.method public final onClick(Landroid/content/DialogInterface;I)V
+    .locals 3
 
     .line 1
-    iget-object p1, p0, Leb1;->c:Lbd1;
+    iget-object p1, p0, Leb1;->c:Lgd1;
 
     .line 2
     .line 3
-    iget-char v0, p0, Leb1;->d:C
+    iget-object p2, p1, Lgd1;->qq:Lnw0;
 
     .line 4
     .line 5
-    iput-char v0, p1, Lbd1;->to:C
+    const/4 v0, 0x0
 
     .line 6
+    const-string v1, "game"
+
     .line 7
-    iget-object p1, p0, Leb1;->e:Ljava/util/LinkedHashMap;
-
     .line 8
-    .line 9
-    invoke-virtual {p1}, Ljava/util/LinkedHashMap;->values()Ljava/util/Collection;
+    if-eqz p2, :cond_2
 
+    .line 9
     .line 10
+    iget-object v2, p0, Leb1;->d:Lnw0;
+
     .line 11
     .line 12
-    move-result-object p1
+    if-ne p2, v2, :cond_1
 
     .line 13
-    invoke-interface {p1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
-
     .line 14
+    iget-object p2, p1, Lgd1;->rr:Lwl0;
+
     .line 15
     .line 16
-    move-result-object p1
+    if-eqz p2, :cond_0
 
     .line 17
-    :goto_0
-    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
-
     .line 18
+    iget-object p2, p2, Lwl0;->a:Ljava/lang/String;
+
     .line 19
     .line 20
-    move-result v0
+    iget-object v2, p0, Leb1;->e:Ljava/lang/String;
 
     .line 21
-    if-eqz v0, :cond_1
-
     .line 22
-    .line 23
-    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-static {p2, v2}, Lzq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
+    .line 23
     .line 24
     .line 25
+    move-result p2
+
     .line 26
-    move-result-object v0
+    if-eqz p2, :cond_1
 
     .line 27
-    check-cast v0, Luh1;
-
     .line 28
+    iget-object p2, p1, Lgd1;->qq:Lnw0;
+
     .line 29
-    iget-object v1, p0, Leb1;->f:Luh1;
-
     .line 30
+    if-eqz p2, :cond_2
+
     .line 31
-    if-ne v0, v1, :cond_0
-
     .line 32
+    invoke-interface {p2}, Lnw0;->h()Ljava/lang/String;
+
     .line 33
-    const/4 v1, 0x1
-
     .line 34
-    goto :goto_1
-
     .line 35
-    :cond_0
-    const/4 v1, 0x0
+    move-result-object p2
 
     .line 36
-    :goto_1
-    invoke-virtual {v0, v1}, Luh1;->setChosen(Z)V
+    iget-object v2, p0, Leb1;->f:Ljava/lang/String;
 
     .line 37
     .line 38
-    .line 39
-    goto :goto_0
+    invoke-virtual {p2, v2}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
+    .line 39
     .line 40
+    .line 41
+    move-result p2
+
+    .line 42
+    if-eqz p2, :cond_1
+
+    .line 43
+    .line 44
+    iget-object p2, p1, Lgd1;->qq:Lnw0;
+
+    .line 45
+    .line 46
+    if-eqz p2, :cond_2
+
+    .line 47
+    .line 48
+    invoke-interface {p2}, Lnw0;->a()Ljava/util/List;
+
+    .line 49
+    .line 50
+    .line 51
+    move-result-object p2
+
+    .line 52
+    invoke-interface {p2}, Ljava/util/List;->size()I
+
+    .line 53
+    .line 54
+    .line 55
+    move-result p2
+
+    .line 56
+    iget v0, p0, Leb1;->g:I
+
+    .line 57
+    .line 58
+    if-ne p2, v0, :cond_1
+
+    .line 59
+    .line 60
+    const/4 p2, 0x1
+
+    .line 61
+    iget-object p0, p0, Leb1;->h:Low0;
+
+    .line 62
+    .line 63
+    invoke-virtual {p1, p0, p2}, Lgd1;->or(Low0;Z)V
+
+    .line 64
+    .line 65
+    .line 66
+    return-void
+
+    .line 67
+    :cond_0
+    const-string p0, "record"
+
+    .line 68
+    .line 69
+    invoke-static {p0}, Lzq0;->d2(Ljava/lang/String;)V
+
+    .line 70
+    .line 71
+    .line 72
+    throw v0
+
+    .line 73
     :cond_1
     return-void
+
+    .line 74
+    :cond_2
+    invoke-static {v1}, Lzq0;->d2(Ljava/lang/String;)V
+
+    .line 75
+    .line 76
+    .line 77
+    throw v0
 .end method

@@ -1,33 +1,20 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import java.util.ArrayList;
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class jl1 {
-    public final String a;
-    public final int b;
+    public final ArrayList a;
+    public final double b;
+    public final boolean c;
+    public final int d;
 
-    public jl1(String str, int i) {
-        str.getClass();
-        this.a = str;
-        this.b = i;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof jl1)) {
-            return false;
-        }
-        jl1 jl1Var = (jl1) obj;
-        return yq0.a(this.a, jl1Var.a) && this.b == jl1Var.b;
-    }
-
-    public final int hashCode() {
-        return Integer.hashCode(this.b) + (this.a.hashCode() * 31);
-    }
-
-    public final String toString() {
-        return "Scored(move=" + this.a + ", cp=" + this.b + ")";
+    public jl1(List list, ArrayList arrayList, double d, boolean z, int i) {
+        this.a = arrayList;
+        this.b = d;
+        this.c = z;
+        this.d = i;
     }
 }

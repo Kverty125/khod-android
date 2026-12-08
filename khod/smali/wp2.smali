@@ -1,662 +1,351 @@
 .class public final Lwp2;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-
-# static fields
-.field public static final b:Lwp2;
-
-.field public static final c:Lwp2;
-
-.field public static final d:Lwp2;
-
-.field public static final e:Lwp2;
-
-.field public static final f:Lwp2;
-
-.field public static final g:Lwp2;
-
-.field public static final h:Lwp2;
-
-.field public static final ii:Lwp2;
+.super Lbl2;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public b:Lcom/google/android/gms/common/internal/a;
+
+.field public final c:I
 
 
 # direct methods
-.method static synthetic constructor <clinit>()V
+.method public constructor <init>(Lcom/google/android/gms/common/internal/a;I)V
     .locals 2
 
     .line 1
-    new-instance v0, Lwp2;
+    const-string v0, "com.google.android.gms.common.internal.IGmsCallbacks"
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    const/4 v1, 0x3
 
     .line 4
-    invoke-direct {v0, v1}, Lwp2;-><init>(B)V
+    invoke-direct {p0, v0, v1}, Lbl2;-><init>(Ljava/lang/String;B)V
 
     .line 5
     .line 6
     .line 7
-    sput-object v0, Lwp2;->b:Lwp2;
+    iput-object p1, p0, Lwp2;->b:Lcom/google/android/gms/common/internal/a;
 
     .line 8
     .line 9
-    new-instance v0, Lwp2;
+    iput p2, p0, Lwp2;->c:I
 
     .line 10
     .line 11
-    const/4 v1, 0x1
-
-    .line 12
-    invoke-direct {v0, v1}, Lwp2;-><init>(B)V
-
-    .line 13
-    .line 14
-    .line 15
-    sput-object v0, Lwp2;->c:Lwp2;
-
-    .line 16
-    .line 17
-    new-instance v0, Lwp2;
-
-    .line 18
-    .line 19
-    const/4 v1, 0x2
-
-    .line 20
-    invoke-direct {v0, v1}, Lwp2;-><init>(B)V
-
-    .line 21
-    .line 22
-    .line 23
-    sput-object v0, Lwp2;->d:Lwp2;
-
-    .line 24
-    .line 25
-    new-instance v0, Lwp2;
-
-    .line 26
-    .line 27
-    const/4 v1, 0x3
-
-    .line 28
-    invoke-direct {v0, v1}, Lwp2;-><init>(B)V
-
-    .line 29
-    .line 30
-    .line 31
-    sput-object v0, Lwp2;->e:Lwp2;
-
-    .line 32
-    .line 33
-    new-instance v0, Lwp2;
-
-    .line 34
-    .line 35
-    const/4 v1, 0x4
-
-    .line 36
-    invoke-direct {v0, v1}, Lwp2;-><init>(B)V
-
-    .line 37
-    .line 38
-    .line 39
-    sput-object v0, Lwp2;->f:Lwp2;
-
-    .line 40
-    .line 41
-    new-instance v0, Lwp2;
-
-    .line 42
-    .line 43
-    const/4 v1, 0x5
-
-    .line 44
-    invoke-direct {v0, v1}, Lwp2;-><init>(B)V
-
-    .line 45
-    .line 46
-    .line 47
-    sput-object v0, Lwp2;->g:Lwp2;
-
-    .line 48
-    .line 49
-    new-instance v0, Lwp2;
-
-    .line 50
-    .line 51
-    const/4 v1, 0x6
-
-    .line 52
-    invoke-direct {v0, v1}, Lwp2;-><init>(B)V
-
-    .line 53
-    .line 54
-    .line 55
-    sput-object v0, Lwp2;->h:Lwp2;
-
-    .line 56
-    .line 57
-    new-instance v0, Lwp2;
-
-    .line 58
-    .line 59
-    const/4 v1, 0x7
-
-    .line 60
-    invoke-direct {v0, v1}, Lwp2;-><init>(B)V
-
-    .line 61
-    .line 62
-    .line 63
-    sput-object v0, Lwp2;->ii:Lwp2;
-
-    .line 64
-    .line 65
-    return-void
-.end method
-
-.method public synthetic constructor <init>(B)V
-    .locals 0
-
-    .line 1
-    iput-byte p1, p0, Lwp2;->a:B
-
-    .line 2
-    .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(I)Z
-    .locals 4
+.method public final g(ILandroid/os/Parcel;Landroid/os/Parcel;)Z
+    .locals 7
 
     .line 1
-    iget-byte p0, p0, Lwp2;->a:B
+    const/4 v0, 0x0
 
     .line 2
+    const/4 v1, -0x1
+
     .line 3
-    const/4 v0, 0x3
+    const-string v2, "onPostInitComplete can be called only once per call to getRemoteService"
 
     .line 4
-    const/4 v1, 0x2
-
     .line 5
-    const/4 v2, 0x0
-
-    .line 6
     const/4 v3, 0x1
 
+    .line 6
+    if-eq p1, v3, :cond_2
+
     .line 7
-    packed-switch p0, :pswitch_data_0
-
     .line 8
-    .line 9
-    .line 10
-    if-eqz p1, :cond_0
+    const/4 v4, 0x2
 
+    .line 9
+    if-eq p1, v4, :cond_1
+
+    .line 10
     .line 11
+    const/4 v4, 0x3
+
     .line 12
-    if-ne p1, v3, :cond_1
+    if-eq p1, v4, :cond_0
 
     .line 13
     .line 14
-    :cond_0
-    move v2, v3
+    const/4 p0, 0x0
 
     .line 15
-    :cond_1
-    return v2
+    return p0
 
     .line 16
-    :pswitch_0
-    packed-switch p1, :pswitch_data_1
+    :cond_0
+    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     .line 17
     .line 18
     .line 19
-    goto :goto_0
+    move-result p1
 
     .line 20
-    :pswitch_1
-    move v2, v3
+    invoke-virtual {p2}, Landroid/os/Parcel;->readStrongBinder()Landroid/os/IBinder;
 
     .line 21
-    :goto_0
-    return v2
-
     .line 22
-    :pswitch_2
-    packed-switch p1, :pswitch_data_2
-
     .line 23
-    .line 24
-    .line 25
-    :pswitch_3
-    goto :goto_1
+    move-result-object v4
 
+    .line 24
+    sget-object v5, Lts2;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 25
     .line 26
-    :pswitch_4
-    move v2, v3
+    invoke-static {p2, v5}, Lpo2;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Landroid/os/Parcelable;
 
     .line 27
-    :goto_1
-    return v2
-
     .line 28
-    :pswitch_5
-    if-eqz p1, :cond_2
-
     .line 29
+    move-result-object v5
+
     .line 30
-    if-eq p1, v3, :cond_2
+    check-cast v5, Lts2;
 
     .line 31
     .line 32
-    if-eq p1, v1, :cond_2
+    invoke-static {p2}, Lpo2;->b(Landroid/os/Parcel;)V
 
     .line 33
     .line 34
-    if-ne p1, v0, :cond_3
-
     .line 35
-    .line 36
-    :cond_2
-    move v2, v3
+    iget-object p2, p0, Lwp2;->b:Lcom/google/android/gms/common/internal/a;
 
+    .line 36
     .line 37
-    :cond_3
-    return v2
+    const-string v6, "onPostInitCompleteWithConnectionInfo can be called only once per call togetRemoteService"
 
     .line 38
-    :pswitch_6
-    if-eqz p1, :cond_7
-
     .line 39
-    .line 40
-    if-eq p1, v3, :cond_6
+    invoke-static {p2, v6}, Lno1;->h(Ljava/lang/Object;Ljava/lang/String;)V
 
+    .line 40
     .line 41
     .line 42
-    if-eq p1, v1, :cond_5
+    invoke-static {v5}, Lno1;->g(Ljava/lang/Object;)V
 
     .line 43
     .line 44
-    if-eq p1, v0, :cond_4
-
     .line 45
-    .line 46
-    const/4 p0, 0x0
+    iput-object v5, p2, Lcom/google/android/gms/common/internal/a;->uu:Lts2;
 
+    .line 46
     .line 47
-    goto :goto_2
+    iget-object p2, v5, Lts2;->c:Landroid/os/Bundle;
 
     .line 48
-    :cond_4
-    sget-object p0, Ljs2;->g:Ljs2;
-
     .line 49
-    .line 50
-    goto :goto_2
+    iget-object v5, p0, Lwp2;->b:Lcom/google/android/gms/common/internal/a;
 
+    .line 50
     .line 51
-    :cond_5
-    sget-object p0, Ljs2;->f:Ljs2;
+    invoke-static {v5, v2}, Lno1;->h(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 52
     .line 53
-    goto :goto_2
-
     .line 54
-    :cond_6
-    sget-object p0, Ljs2;->e:Ljs2;
+    iget-object v2, p0, Lwp2;->b:Lcom/google/android/gms/common/internal/a;
 
     .line 55
     .line 56
-    goto :goto_2
+    iget v5, p0, Lwp2;->c:I
 
     .line 57
-    :cond_7
-    sget-object p0, Ljs2;->d:Ljs2;
-
     .line 58
-    .line 59
-    :goto_2
-    if-eqz p0, :cond_8
+    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 59
     .line 60
     .line 61
-    move v2, v3
+    new-instance v6, Lzq2;
 
     .line 62
-    :cond_8
-    return v2
-
     .line 63
-    :pswitch_7
-    invoke-static {p1}, Luj0;->b(I)I
+    invoke-direct {v6, v2, p1, v4, p2}, Lzq2;-><init>(Lcom/google/android/gms/common/internal/a;ILandroid/os/IBinder;Landroid/os/Bundle;)V
 
     .line 64
     .line 65
     .line 66
-    move-result p0
+    iget-object p1, v2, Lcom/google/android/gms/common/internal/a;->e:Lyn2;
 
     .line 67
-    if-eqz p0, :cond_9
-
     .line 68
+    invoke-virtual {p1, v3, v5, v1, v6}, Landroid/os/Handler;->obtainMessage(IIILjava/lang/Object;)Landroid/os/Message;
+
     .line 69
-    move v2, v3
-
     .line 70
-    :cond_9
-    return v2
-
     .line 71
-    :pswitch_8
-    packed-switch p1, :pswitch_data_3
+    move-result-object p2
 
     .line 72
+    invoke-virtual {p1, p2}, Landroid/os/Handler;->sendMessage(Landroid/os/Message;)Z
+
     .line 73
     .line 74
-    packed-switch p1, :pswitch_data_4
-
     .line 75
+    iput-object v0, p0, Lwp2;->b:Lcom/google/android/gms/common/internal/a;
+
     .line 76
     .line 77
-    goto :goto_3
+    goto :goto_0
 
     .line 78
-    :pswitch_9
-    move v2, v3
+    :cond_1
+    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     .line 79
-    :goto_3
-    return v2
-
     .line 80
-    :pswitch_a
-    packed-switch p1, :pswitch_data_5
-
     .line 81
+    sget-object p0, Landroid/os/Bundle;->CREATOR:Landroid/os/Parcelable$Creator;
+
     .line 82
     .line 83
-    goto :goto_4
+    invoke-static {p2, p0}, Lpo2;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Landroid/os/Parcelable;
 
     .line 84
-    :pswitch_b
-    move v2, v3
-
     .line 85
-    :goto_4
-    return v2
-
     .line 86
-    nop
+    move-result-object p0
 
     .line 87
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_a
-        :pswitch_8
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
-        :pswitch_2
-        :pswitch_0
-    .end packed-switch
+    check-cast p0, Landroid/os/Bundle;
 
     .line 88
     .line 89
+    invoke-static {p2}, Lpo2;->b(Landroid/os/Parcel;)V
+
     .line 90
     .line 91
     .line 92
+    new-instance p0, Ljava/lang/Exception;
+
     .line 93
     .line 94
+    invoke-direct {p0}, Ljava/lang/Exception;-><init>()V
+
     .line 95
     .line 96
     .line 97
+    const-string p1, "GmsClient"
+
     .line 98
     .line 99
+    const-string p2, "received deprecated onAccountValidationComplete callback, ignoring"
+
     .line 100
     .line 101
+    invoke-static {p1, p2, p0}, Landroid/util/Log;->wtf(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
     .line 102
     .line 103
     .line 104
+    goto :goto_0
+
     .line 105
-    :pswitch_data_1
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_1
-        :pswitch_1
-        :pswitch_1
-        :pswitch_1
-        :pswitch_1
-        :pswitch_1
-        :pswitch_1
-    .end packed-switch
+    :cond_2
+    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     .line 106
     .line 107
     .line 108
+    move-result p1
+
     .line 109
+    invoke-virtual {p2}, Landroid/os/Parcel;->readStrongBinder()Landroid/os/IBinder;
+
     .line 110
     .line 111
     .line 112
+    move-result-object v4
+
     .line 113
+    sget-object v5, Landroid/os/Bundle;->CREATOR:Landroid/os/Parcelable$Creator;
+
     .line 114
     .line 115
+    invoke-static {p2, v5}, Lpo2;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Landroid/os/Parcelable;
+
     .line 116
     .line 117
     .line 118
+    move-result-object v5
+
     .line 119
+    check-cast v5, Landroid/os/Bundle;
+
     .line 120
     .line 121
+    invoke-static {p2}, Lpo2;->b(Landroid/os/Parcel;)V
+
     .line 122
     .line 123
     .line 124
-    .line 125
-    :pswitch_data_2
-    .packed-switch 0x0
-        :pswitch_4
-        :pswitch_4
-        :pswitch_4
-        :pswitch_4
-        :pswitch_4
-        :pswitch_4
-        :pswitch_4
-        :pswitch_4
-        :pswitch_4
-        :pswitch_4
-        :pswitch_4
-        :pswitch_4
-        :pswitch_4
-        :pswitch_4
-        :pswitch_3
-        :pswitch_3
-        :pswitch_3
-        :pswitch_4
-        :pswitch_4
-        :pswitch_4
-        :pswitch_4
-    .end packed-switch
+    iget-object p2, p0, Lwp2;->b:Lcom/google/android/gms/common/internal/a;
 
+    .line 125
     .line 126
+    invoke-static {p2, v2}, Lno1;->h(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 127
     .line 128
     .line 129
+    iget-object p2, p0, Lwp2;->b:Lcom/google/android/gms/common/internal/a;
+
     .line 130
     .line 131
+    iget v2, p0, Lwp2;->c:I
+
     .line 132
     .line 133
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 134
     .line 135
     .line 136
+    new-instance v6, Lzq2;
+
     .line 137
     .line 138
+    invoke-direct {v6, p2, p1, v4, v5}, Lzq2;-><init>(Lcom/google/android/gms/common/internal/a;ILandroid/os/IBinder;Landroid/os/Bundle;)V
+
     .line 139
     .line 140
     .line 141
+    iget-object p1, p2, Lcom/google/android/gms/common/internal/a;->e:Lyn2;
+
     .line 142
     .line 143
+    invoke-virtual {p1, v3, v2, v1, v6}, Landroid/os/Handler;->obtainMessage(IIILjava/lang/Object;)Landroid/os/Message;
+
     .line 144
     .line 145
     .line 146
+    move-result-object p2
+
     .line 147
+    invoke-virtual {p1, p2}, Landroid/os/Handler;->sendMessage(Landroid/os/Message;)Z
+
     .line 148
     .line 149
     .line 150
+    iput-object v0, p0, Lwp2;->b:Lcom/google/android/gms/common/internal/a;
+
     .line 151
     .line 152
+    :goto_0
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
     .line 153
     .line 154
     .line 155
-    .line 156
-    .line 157
-    .line 158
-    .line 159
-    .line 160
-    .line 161
-    .line 162
-    .line 163
-    .line 164
-    .line 165
-    .line 166
-    .line 167
-    .line 168
-    .line 169
-    .line 170
-    .line 171
-    :pswitch_data_3
-    .packed-switch 0x0
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-    .end packed-switch
-
-    .line 172
-    .line 173
-    .line 174
-    .line 175
-    .line 176
-    .line 177
-    .line 178
-    .line 179
-    .line 180
-    .line 181
-    .line 182
-    .line 183
-    .line 184
-    .line 185
-    .line 186
-    .line 187
-    .line 188
-    .line 189
-    .line 190
-    .line 191
-    .line 192
-    .line 193
-    .line 194
-    .line 195
-    .line 196
-    .line 197
-    .line 198
-    .line 199
-    .line 200
-    .line 201
-    .line 202
-    .line 203
-    .line 204
-    .line 205
-    .line 206
-    .line 207
-    :pswitch_data_4
-    .packed-switch 0x16
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-    .end packed-switch
-
-    .line 208
-    .line 209
-    .line 210
-    .line 211
-    .line 212
-    .line 213
-    .line 214
-    .line 215
-    .line 216
-    .line 217
-    .line 218
-    .line 219
-    .line 220
-    .line 221
-    .line 222
-    .line 223
-    .line 224
-    .line 225
-    .line 226
-    .line 227
-    .line 228
-    .line 229
-    .line 230
-    .line 231
-    .line 232
-    .line 233
-    .line 234
-    .line 235
-    .line 236
-    .line 237
-    .line 238
-    .line 239
-    .line 240
-    .line 241
-    :pswitch_data_5
-    .packed-switch 0x0
-        :pswitch_b
-        :pswitch_b
-        :pswitch_b
-        :pswitch_b
-        :pswitch_b
-        :pswitch_b
-        :pswitch_b
-        :pswitch_b
-        :pswitch_b
-    .end packed-switch
+    return v3
 .end method

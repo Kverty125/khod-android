@@ -1,36 +1,26 @@
 .class public final Lhf;
-.super Lt10;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Lu10;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public f:Landroid/app/Activity;
+.field public synthetic f:Ljava/lang/Object;
 
-.field public g:Ljava/lang/String;
+.field public final synthetic g:Lzf;
 
-.field public h:Ljava/lang/String;
-
-.field public ii:Ljava/lang/String;
-
-.field public jj:J
-
-.field public synthetic kk:Ljava/lang/Object;
-
-.field public final synthetic ll:Lxf;
-
-.field public mm:I
+.field public h:I
 
 
 # direct methods
-.method public constructor <init>(Lxf;Lt10;)V
+.method public constructor <init>(Lzf;Lu10;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lhf;->ll:Lxf;
+    iput-object p1, p0, Lhf;->g:Lzf;
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, Lt10;-><init>(Ls10;)V
+    invoke-direct {p0, p2}, Lu10;-><init>(Lt10;)V
 
     .line 4
     .line 5
@@ -41,14 +31,14 @@
 
 # virtual methods
 .method public final kk(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 6
+    .locals 2
 
     .line 1
-    iput-object p1, p0, Lhf;->kk:Ljava/lang/Object;
+    iput-object p1, p0, Lhf;->f:Ljava/lang/Object;
 
     .line 2
     .line 3
-    iget p1, p0, Lhf;->mm:I
+    iget p1, p0, Lhf;->h:I
 
     .line 4
     .line 5
@@ -59,36 +49,25 @@
     or-int/2addr p1, v0
 
     .line 8
-    iput p1, p0, Lhf;->mm:I
+    iput p1, p0, Lhf;->h:I
 
     .line 9
     .line 10
-    const/4 v3, 0x0
+    iget-object p1, p0, Lhf;->g:Lzf;
 
     .line 11
-    const/4 v4, 0x0
-
     .line 12
-    iget-object v0, p0, Lhf;->ll:Lxf;
+    const-wide/16 v0, 0x0
 
     .line 13
     .line 14
-    const/4 v1, 0x0
+    invoke-virtual {p1, v0, v1, p0}, Lzf;->d(JLu10;)Ljava/lang/Object;
 
     .line 15
-    const/4 v2, 0x0
-
     .line 16
-    move-object v5, p0
-
     .line 17
-    invoke-virtual/range {v0 .. v5}, Lxf;->g(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lt10;)Ljava/lang/Object;
-
-    .line 18
-    .line 19
-    .line 20
     move-result-object p0
 
-    .line 21
+    .line 18
     return-object p0
 .end method

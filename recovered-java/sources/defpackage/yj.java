@@ -1,136 +1,125 @@
 package defpackage;
 
-import java.util.Arrays;
+import com.aero.khod.R;
+import com.chess.assistant.CaptureService;
+import com.chess.assistant.ChessAccessibilityService;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class yj implements gk0 {
+public final /* synthetic */ class yj implements hk0 {
     public final /* synthetic */ byte c;
-    public final /* synthetic */ wk d;
-    public final /* synthetic */ byte[] e;
-    public final /* synthetic */ String f;
+    public final /* synthetic */ yk d;
+    public final /* synthetic */ zi e;
 
-    public /* synthetic */ yj(wk wkVar, byte[] bArr, String str) {
-        this.c = (byte) 1;
-        this.d = wkVar;
-        this.e = bArr;
-        this.f = str;
+    public /* synthetic */ yj(yk ykVar, zi ziVar, byte b) {
+        this.c = b;
+        this.d = ykVar;
+        this.e = ziVar;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    @Override // defpackage.gk0
+    /* JADX WARN: Code duplicated, block: B:43:0x00fe  */
+    @Override // defpackage.hk0
     public final Object a() {
-        int[] iArr;
-        boolean z = true;
-        byte b = 2;
-        Object[] objArr = 0;
+        double d;
+        double d2;
+        Object ur1Var;
+        double d3;
+        double d4;
         switch (this.c) {
             case 0:
-                wk wkVar = this.d;
-                String str = this.f;
-                byte[] bArr = this.e;
-                synchronized (wkVar.zz) {
-                    if (wkVar.zz.get(str) == bArr) {
-                        wkVar.zz.remove(str);
-                    } else {
-                        z = false;
-                    }
-                    break;
-                }
-                if (z) {
-                    wkVar.a1.incrementAndGet(2);
-                    wl wlVar = wkVar.b;
-                    char[] cArr = new char[64];
-                    for (int i = 0; i < 64; i++) {
-                        cArr[i] = '.';
-                    }
-                    wlVar.e(str, new xl(cArr, bArr, -1, -1, '.', false), ib0.c);
-                    wkVar.a1(str);
-                }
-                return zb2.a;
-            case 1:
-                wk wkVar2 = this.d;
-                byte[] bArr2 = this.e;
-                String str2 = this.f;
-                if (wkVar2.oo != null) {
-                    if (bArr2.length != 786432) {
-                        iArr = null;
-                    } else {
-                        float[] fArr = new float[3072];
-                        float[] fArr2 = new float[192];
-                        for (int i2 = 0; i2 < 64; i2++) {
-                            yz1.ll(bArr2, i2 * 12288, fArr, fArr2, i2 * 3);
-                        }
-                        int[] iArr2 = new int[6];
-                        float[] fArr3 = new float[32];
-                        for (int i3 = 0; i3 < 2; i3++) {
-                            for (int i4 = 0; i4 < 3; i4++) {
-                                int i5 = 0;
-                                for (int i6 = 0; i6 < 64; i6++) {
-                                    if (uj0.e(i6, 8, i6 / 8, 2) == i3) {
-                                        fArr3[i5] = fArr2[(i6 * 3) + i4];
-                                        i5++;
+                yk ykVar = this.d;
+                zi ziVar = this.e;
+                fk1 fk1Var = ykVar.a;
+                fk1Var.getClass();
+                mq1 mq1Var = gw.a;
+                String strC = gw.c(((CaptureService) fk1Var.e).k2);
+                if (strC != null) {
+                    ChessAccessibilityService chessAccessibilityService = ChessAccessibilityService.d2;
+                    du1 du1VarC1 = qs1.c1(strC, false);
+                    if (du1VarC1 != null) {
+                        try {
+                            eu1 eu1Var = du1VarC1.c;
+                            int i = eu1Var.a;
+                            int i2 = eu1Var.b;
+                            float f = ziVar.a;
+                            float f2 = du1VarC1.d;
+                            double d5 = f - f2;
+                            float f3 = ziVar.b;
+                            float f4 = du1VarC1.e;
+                            double d6 = f3 - f4;
+                            double d7 = ziVar.c - f2;
+                            double d8 = ziVar.d - f4;
+                            double d9 = ((d8 - d6) + (d7 - d5)) / 2.0d;
+                            try {
+                                double[] dArr = px0.a;
+                                d = d5;
+                                d2 = d6;
+                                try {
+                                    ur1Var = px0.f(eu1Var, d, d2, d7, d8);
+                                } catch (Throwable th) {
+                                    th = th;
+                                    ur1Var = new ur1(th);
+                                }
+                            } catch (Throwable th2) {
+                                th = th2;
+                                d = d5;
+                                d2 = d6;
+                            }
+                            if (ur1Var instanceof ur1) {
+                                ur1Var = null;
+                            }
+                            lx0 lx0Var = (lx0) ur1Var;
+                            if (lx0Var == null || lx0Var.d < 5.0d || lx0Var.e < 0.8d || lx0Var.f > 0.25d) {
+                                d3 = d;
+                                d4 = d2;
+                            } else {
+                                double d10 = lx0Var.c;
+                                if (d10 <= 8.0d || Math.abs(d10 - d9) > 0.15d * d9) {
+                                    d3 = d;
+                                    d4 = d2;
+                                } else {
+                                    double d11 = 0.1d * d9;
+                                    if (Math.abs(lx0Var.a - d) > d11 || Math.abs(lx0Var.b - d2) > d11) {
+                                        d3 = d;
+                                        d4 = d2;
+                                    } else {
+                                        double d12 = lx0Var.a;
+                                        d4 = lx0Var.b;
+                                        d3 = d12;
+                                        d9 = lx0Var.c;
                                     }
                                 }
-                                Arrays.sort(fArr3, 0, i5);
-                                int i7 = i5 % 2;
-                                int i8 = i5 / 2;
-                                int iRint = (int) Math.rint(i7 == 1 ? fArr3[i8] : (fArr3[i8 - 1] + fArr3[i8]) / 2.0f);
-                                int i9 = (i3 * 3) + i4;
-                                if (iRint < 0) {
-                                    iRint = 0;
-                                } else if (iRint > 255) {
-                                    iRint = 255;
-                                }
-                                iArr2[i9] = iRint;
                             }
+                            double dMin = Math.min(i, i2);
+                            if (d9 <= dMin) {
+                                dMin = d9;
+                            }
+                            double dH = a51.h(d3, 0.0d, ((double) i) - dMin);
+                            double dH2 = a51.h(d4, 0.0d, ((double) i2) - dMin);
+                            float f5 = (float) (dMin / 8.0d);
+                            gn0 gn0Var = ((CaptureService) fk1Var.e).Y2;
+                            rh rhVar = new rh((float) dH, (float) dH2, f5, f5, 0, 48);
+                            gn0Var.getClass();
+                            gn0Var.rr = new dh1(rhVar, new dh1(Integer.valueOf(i), Integer.valueOf(i2)));
+                            ((CaptureService) fk1Var.e).U0(strC);
+                            double d13 = du1VarC1.d;
+                            double d14 = du1VarC1.e;
+                            ziVar = new zi((float) (dH + d13), (float) (dH2 + d14), (float) (dH + dMin + d13), (float) (dH2 + dMin + d14));
+                        } finally {
+                            du1VarC1.close();
                         }
-                        iArr = iArr2;
-                    }
-                    if (iArr != null) {
-                        try {
-                            wkVar2.b.a(str2, iArr);
-                            break;
-                        } catch (Throwable unused) {
-                        }
-                    }
-                }
-                return zb2.a;
-            case 2:
-                wk wkVar3 = this.d;
-                String str3 = this.f;
-                Object obj = this.e;
-                synchronized (wkVar3.zz) {
-                    if (wkVar3.zz.get(str3) == obj) {
-                        wkVar3.zz.remove(str3);
-                    } else {
-                        z = false;
                     }
                     break;
                 }
-                if (z) {
-                    wkVar3.a1.incrementAndGet(3);
-                    u10 u10Var = wkVar3.oo;
-                    if (u10Var != null) {
-                        wkVar3.vv(str3, u10Var);
-                    }
-                }
-                return zb2.a;
-            case 3:
-                wk wkVar4 = this.d;
-                wkVar4.c3(new yj(wkVar4, this.f, this.e, objArr == true ? 1 : 0));
-                return zb2.a;
+                return new dh1(ziVar, ykVar.a.d(ziVar));
+            case 1:
+                return this.d.a.d(this.e);
             default:
-                wk wkVar5 = this.d;
-                wkVar5.c3(new yj(wkVar5, this.f, this.e, b));
-                return zb2.a;
+                yk ykVar2 = this.d;
+                zi ziVar2 = this.e;
+                ykVar2.ll(false);
+                yk.a3(ykVar2, new gi1(fi1.f, ykVar2.b3(R.string.calib_unread, new Object[0]), null, (char) 0, null, 60), ziVar2);
+                return qc2.a;
         }
-    }
-
-    public /* synthetic */ yj(wk wkVar, String str, byte[] bArr, byte b) {
-        this.c = b;
-        this.d = wkVar;
-        this.f = str;
-        this.e = bArr;
     }
 }

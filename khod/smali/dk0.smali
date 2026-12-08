@@ -1,131 +1,213 @@
-.class public Ldk0;
+.class public final Ldk0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Ld32;
+.implements Ls32;
 
 
 # instance fields
-.field public final c:Landroid/database/sqlite/SQLiteProgram;
+.field public final c:Landroid/content/Context;
+
+.field public final d:Ljava/lang/String;
+
+.field public final e:Lw5;
+
+.field public final f:Z
+
+.field public final g:Z
+
+.field public final h:Le42;
+
+.field public ii:Z
 
 
 # direct methods
-.method public constructor <init>(Landroid/database/sqlite/SQLiteProgram;)V
+.method public constructor <init>(Landroid/content/Context;Ljava/lang/String;Lw5;ZZ)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Ldk0;->c:Landroid/database/sqlite/SQLiteProgram;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
     .line 6
+    .line 7
+    iput-object p1, p0, Ldk0;->c:Landroid/content/Context;
+
+    .line 8
+    .line 9
+    iput-object p2, p0, Ldk0;->d:Ljava/lang/String;
+
+    .line 10
+    .line 11
+    iput-object p3, p0, Ldk0;->e:Lw5;
+
+    .line 12
+    .line 13
+    iput-boolean p4, p0, Ldk0;->f:Z
+
+    .line 14
+    .line 15
+    iput-boolean p5, p0, Ldk0;->g:Z
+
+    .line 16
+    .line 17
+    new-instance p1, Lck0;
+
+    .line 18
+    .line 19
+    const/4 p2, 0x0
+
+    .line 20
+    invoke-direct {p1, p0, p2}, Lck0;-><init>(Ljava/lang/Object;B)V
+
+    .line 21
+    .line 22
+    .line 23
+    new-instance p2, Le42;
+
+    .line 24
+    .line 25
+    invoke-direct {p2, p1}, Le42;-><init>(Lhk0;)V
+
+    .line 26
+    .line 27
+    .line 28
+    iput-object p2, p0, Ldk0;->h:Le42;
+
+    .line 29
+    .line 30
     return-void
 .end method
 
 
 # virtual methods
-.method public final b(DI)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ldk0;->c:Landroid/database/sqlite/SQLiteProgram;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, p3, p1, p2}, Landroid/database/sqlite/SQLiteProgram;->bindDouble(ID)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final c(I)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ldk0;->c:Landroid/database/sqlite/SQLiteProgram;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1}, Landroid/database/sqlite/SQLiteProgram;->bindNull(I)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
 .method public final close()V
-    .locals 0
+    .locals 1
 
     .line 1
-    iget-object p0, p0, Ldk0;->c:Landroid/database/sqlite/SQLiteProgram;
+    iget-object p0, p0, Ldk0;->h:Le42;
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Landroid/database/sqlite/SQLiteClosable;->close()V
+    invoke-virtual {p0}, Le42;->b()Z
 
     .line 4
     .line 5
     .line 6
-    return-void
-.end method
-
-.method public final d(JI)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ldk0;->c:Landroid/database/sqlite/SQLiteProgram;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, p3, p1, p2}, Landroid/database/sqlite/SQLiteProgram;->bindLong(IJ)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final ii(I[B)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ldk0;->c:Landroid/database/sqlite/SQLiteProgram;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1, p2}, Landroid/database/sqlite/SQLiteProgram;->bindBlob(I[B)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final jj(Ljava/lang/String;I)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Ldk0;->c:Landroid/database/sqlite/SQLiteProgram;
-
-    .line 5
-    .line 6
-    invoke-virtual {p0, p2, p1}, Landroid/database/sqlite/SQLiteProgram;->bindString(ILjava/lang/String;)V
+    move-result v0
 
     .line 7
+    if-eqz v0, :cond_0
+
     .line 8
     .line 9
+    invoke-virtual {p0}, Le42;->a()Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p0
+
+    .line 13
+    check-cast p0, Lbk0;
+
+    .line 14
+    .line 15
+    invoke-virtual {p0}, Lbk0;->close()V
+
+    .line 16
+    .line 17
+    .line 18
+    :cond_0
+    return-void
+.end method
+
+.method public final kk()Lyj0;
+    .locals 1
+
+    .line 1
+    iget-object p0, p0, Ldk0;->h:Le42;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Le42;->a()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Lbk0;
+
+    .line 8
+    .line 9
+    const/4 v0, 0x1
+
+    .line 10
+    invoke-virtual {p0, v0}, Lbk0;->a(Z)Lyj0;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p0
+
+    .line 14
+    return-object p0
+.end method
+
+.method public final setWriteAheadLoggingEnabled(Z)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Ldk0;->h:Le42;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Le42;->b()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v1
+
+    .line 7
+    if-eqz v1, :cond_0
+
+    .line 8
+    .line 9
+    invoke-virtual {v0}, Le42;->a()Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v0
+
+    .line 13
+    check-cast v0, Lbk0;
+
+    .line 14
+    .line 15
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-virtual {v0, p1}, Landroid/database/sqlite/SQLiteOpenHelper;->setWriteAheadLoggingEnabled(Z)V
+
+    .line 19
+    .line 20
+    .line 21
+    :cond_0
+    iput-boolean p1, p0, Ldk0;->ii:Z
+
+    .line 22
+    .line 23
     return-void
 .end method

@@ -1,377 +1,463 @@
-.class public final Lsj2;
-.super Lcl2;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public abstract Lsj2;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# instance fields
-.field public final synthetic d:B
-
-.field public final synthetic e:Ljava/lang/Object;
+# static fields
+.field public static final a:Ljava/util/Map;
 
 
 # direct methods
-.method public constructor <init>(Ltj2;)V
-    .locals 1
-
-    const/4 v0, 0x0
-
-    iput-byte v0, p0, Lsj2;->d:B
-
-    .line 13
-    iput-object p1, p0, Lsj2;->e:Ljava/lang/Object;
-
-    invoke-direct {p0}, Lcl2;-><init>()V
-
-    return-void
-.end method
-
-.method public constructor <init>(Lvj2;)V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 16
 
     .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    iput-byte v0, p0, Lsj2;->d:B
-
-    .line 3
-    .line 4
-    invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 5
-    .line 6
-    .line 7
-    iput-object p1, p0, Lsj2;->e:Ljava/lang/Object;
-
-    .line 8
-    .line 9
-    invoke-direct {p0}, Lcl2;-><init>()V
-
-    .line 10
-    .line 11
-    .line 12
-    return-void
-.end method
-
-
-# virtual methods
-.method public final b()V
-    .locals 7
-
-    .line 1
-    iget-byte v0, p0, Lsj2;->d:B
+    const-string v6, "italian_black"
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    const-string v7, "kings_indian_black"
 
     .line 4
-    const/4 v2, 0x0
-
     .line 5
-    packed-switch v0, :pswitch_data_0
+    const-string v0, "italian_white"
 
     .line 6
     .line 7
+    const-string v1, "scotch_white"
+
     .line 8
-    iget-object p0, p0, Lsj2;->e:Ljava/lang/Object;
-
     .line 9
+    const-string v2, "ruy_lopez_white"
+
     .line 10
-    check-cast p0, Lvj2;
-
     .line 11
-    .line 12
-    iget-object v0, p0, Lvj2;->f:Ljava/lang/Object;
+    const-string v3, "sicilian_white"
 
+    .line 12
     .line 13
+    const-string v4, "caro_kann_white"
+
     .line 14
-    monitor-enter v0
-
     .line 15
-    :try_start_0
-    iget-object v3, p0, Lvj2;->ll:Ljava/util/concurrent/atomic/AtomicInteger;
+    const-string v5, "sicilian_black"
 
     .line 16
     .line 17
-    invoke-virtual {v3}, Ljava/util/concurrent/atomic/AtomicInteger;->get()I
+    filled-new-array/range {v0 .. v7}, [Ljava/lang/String;
 
     .line 18
     .line 19
     .line 20
-    move-result v3
+    move-result-object v0
 
     .line 21
-    if-lez v3, :cond_0
+    invoke-static {v0}, Lvy;->h3([Ljava/lang/Object;)Ljava/util/List;
 
     .line 22
     .line 23
-    iget-object v3, p0, Lvj2;->ll:Ljava/util/concurrent/atomic/AtomicInteger;
-
     .line 24
+    move-result-object v0
+
     .line 25
-    invoke-virtual {v3}, Ljava/util/concurrent/atomic/AtomicInteger;->decrementAndGet()I
+    new-instance v1, Ldh1;
 
     .line 26
     .line 27
-    .line 28
-    move-result v3
+    const-string v2, "aggressive"
 
+    .line 28
     .line 29
-    if-lez v3, :cond_0
+    invoke-direct {v1, v2, v0}, Ldh1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 30
     .line 31
-    iget-object p0, p0, Lvj2;->b:Lbl2;
-
     .line 32
+    const-string v9, "sicilian_black"
+
     .line 33
-    const-string v2, "Leaving the connection open for other ongoing calls."
-
     .line 34
+    const-string v10, "qgd_black"
+
     .line 35
-    new-array v1, v1, [Ljava/lang/Object;
-
     .line 36
-    .line 37
-    invoke-virtual {p0, v2, v1}, Lbl2;->b(Ljava/lang/String;[Ljava/lang/Object;)V
+    const-string v3, "italian_white"
 
+    .line 37
     .line 38
+    const-string v4, "ruy_lopez_white"
+
     .line 39
     .line 40
-    monitor-exit v0
+    const-string v5, "sicilian_white"
 
     .line 41
-    goto :goto_1
-
     .line 42
-    :cond_0
-    iget-object v3, p0, Lvj2;->nn:Lyk2;
+    const-string v6, "caro_kann_white"
 
     .line 43
     .line 44
-    if-eqz v3, :cond_1
+    const-string v7, "qga_white"
 
     .line 45
     .line 46
-    iget-object v3, p0, Lvj2;->b:Lbl2;
+    const-string v8, "ruy_lopez_black"
 
     .line 47
     .line 48
-    const-string v4, "Unbind from service."
+    filled-new-array/range {v3 .. v10}, [Ljava/lang/String;
 
     .line 49
     .line 50
-    new-array v5, v1, [Ljava/lang/Object;
-
     .line 51
+    move-result-object v0
+
     .line 52
-    invoke-virtual {v3, v4, v5}, Lbl2;->b(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v0}, Lvy;->h3([Ljava/lang/Object;)Ljava/util/List;
 
     .line 53
     .line 54
     .line 55
-    iget-object v3, p0, Lvj2;->a:Landroid/content/Context;
+    move-result-object v0
 
     .line 56
+    new-instance v2, Ldh1;
+
     .line 57
-    iget-object v4, p0, Lvj2;->mm:Ltj2;
-
     .line 58
-    .line 59
-    invoke-virtual {v3, v4}, Landroid/content/Context;->unbindService(Landroid/content/ServiceConnection;)V
+    const-string v3, "trapper"
 
+    .line 59
     .line 60
+    invoke-direct {v2, v3, v0}, Ldh1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
     .line 61
     .line 62
-    iput-boolean v1, p0, Lvj2;->g:Z
-
     .line 63
+    const-string v10, "qgd_black"
+
     .line 64
-    iput-object v2, p0, Lvj2;->nn:Lyk2;
-
     .line 65
+    const-string v11, "slav_black"
+
     .line 66
-    iput-object v2, p0, Lvj2;->mm:Ltj2;
-
     .line 67
+    const-string v4, "london_white"
+
     .line 68
-    :cond_1
-    iget-object v1, p0, Lvj2;->e:Ljava/util/HashSet;
-
     .line 69
-    .line 70
-    invoke-virtual {v1}, Ljava/util/HashSet;->iterator()Ljava/util/Iterator;
+    const-string v5, "queens_pawn_white"
 
+    .line 70
     .line 71
+    const-string v6, "italian_white"
+
     .line 72
     .line 73
-    move-result-object v2
+    const-string v7, "qgd_white"
 
     .line 74
-    :goto_0
-    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
-
     .line 75
+    const-string v8, "caro_kann_black"
+
     .line 76
     .line 77
-    move-result v3
+    const-string v9, "petrov_black"
 
     .line 78
-    if-eqz v3, :cond_2
-
     .line 79
-    .line 80
-    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    filled-new-array/range {v4 .. v11}, [Ljava/lang/String;
 
+    .line 80
     .line 81
     .line 82
+    move-result-object v0
+
     .line 83
-    move-result-object v3
+    invoke-static {v0}, Lvy;->h3([Ljava/lang/Object;)Ljava/util/List;
 
     .line 84
-    check-cast v3, Lz42;
-
     .line 85
     .line 86
-    iget-object v4, p0, Lvj2;->c:Ljava/lang/String;
+    move-result-object v0
 
     .line 87
-    .line 88
-    invoke-static {v4}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+    new-instance v3, Ldh1;
 
+    .line 88
     .line 89
+    const-string v4, "defensive"
+
     .line 90
     .line 91
-    move-result-object v4
+    invoke-direct {v3, v4, v0}, Ldh1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 92
-    const-string v5, " : Binder has died."
-
     .line 93
     .line 94
-    new-instance v6, Landroid/os/RemoteException;
+    const-string v11, "sicilian_black"
 
     .line 95
     .line 96
-    invoke-virtual {v4, v5}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    const-string v12, "kings_indian_black"
 
     .line 97
     .line 98
-    .line 99
-    move-result-object v4
+    const-string v5, "scotch_white"
 
+    .line 99
     .line 100
-    invoke-direct {v6, v4}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
+    const-string v6, "italian_white"
 
     .line 101
     .line 102
-    .line 103
-    invoke-virtual {v3, v6}, Lz42;->a(Ljava/lang/Exception;)V
+    const-string v7, "sicilian_white"
 
+    .line 103
     .line 104
+    const-string v8, "kings_gambit_white"
+
     .line 105
     .line 106
-    goto :goto_0
+    const-string v9, "italian_black"
 
     .line 107
-    :cond_2
-    invoke-virtual {v1}, Ljava/util/HashSet;->clear()V
-
     .line 108
+    const-string v10, "ruy_lopez_black"
+
     .line 109
     .line 110
-    monitor-exit v0
+    filled-new-array/range {v5 .. v12}, [Ljava/lang/String;
 
     .line 111
-    :goto_1
-    return-void
-
     .line 112
-    :goto_2
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
     .line 113
-    throw p0
+    move-result-object v0
 
     .line 114
-    :catchall_0
-    move-exception p0
+    invoke-static {v0}, Lvy;->h3([Ljava/lang/Object;)Ljava/util/List;
 
     .line 115
-    goto :goto_2
-
     .line 116
-    :pswitch_0
-    iget-object p0, p0, Lsj2;->e:Ljava/lang/Object;
-
     .line 117
+    move-result-object v0
+
     .line 118
-    check-cast p0, Ltj2;
+    new-instance v4, Ldh1;
 
     .line 119
     .line 120
-    iget-object p0, p0, Ltj2;->b:Ljava/lang/Object;
+    const-string v5, "crazy"
 
     .line 121
     .line 122
-    check-cast p0, Lvj2;
+    invoke-direct {v4, v5, v0}, Ldh1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 123
     .line 124
-    iget-object v0, p0, Lvj2;->b:Lbl2;
-
     .line 125
+    const-string v12, "caro_kann_black"
+
     .line 126
-    const-string v3, "unlinkToDeath"
-
     .line 127
+    const-string v13, "qgd_black"
+
     .line 128
-    new-array v4, v1, [Ljava/lang/Object;
-
     .line 129
-    .line 130
-    invoke-virtual {v0, v3, v4}, Lbl2;->b(Ljava/lang/String;[Ljava/lang/Object;)V
+    const-string v6, "scotch_white"
 
+    .line 130
     .line 131
+    const-string v7, "french_white"
+
     .line 132
     .line 133
-    iget-object v0, p0, Lvj2;->nn:Lyk2;
+    const-string v8, "caro_kann_white"
 
     .line 134
     .line 135
-    invoke-interface {v0}, Landroid/os/IInterface;->asBinder()Landroid/os/IBinder;
+    const-string v9, "ruy_lopez_white"
 
     .line 136
     .line 137
-    .line 138
-    move-result-object v0
+    const-string v10, "qgd_white"
 
+    .line 138
     .line 139
-    iget-object v3, p0, Lvj2;->kk:Ldl2;
+    const-string v11, "petrov_black"
 
     .line 140
     .line 141
-    invoke-interface {v0, v3, v1}, Landroid/os/IBinder;->unlinkToDeath(Landroid/os/IBinder$DeathRecipient;I)Z
+    filled-new-array/range {v6 .. v13}, [Ljava/lang/String;
 
     .line 142
     .line 143
     .line 144
-    iput-object v2, p0, Lvj2;->nn:Lyk2;
+    move-result-object v0
 
     .line 145
-    .line 146
-    iput-boolean v1, p0, Lvj2;->g:Z
+    invoke-static {v0}, Lvy;->h3([Ljava/lang/Object;)Ljava/util/List;
 
+    .line 146
     .line 147
     .line 148
-    return-void
+    move-result-object v0
 
     .line 149
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    new-instance v5, Ldh1;
+
+    .line 150
+    .line 151
+    const-string v6, "trader"
+
+    .line 152
+    .line 153
+    invoke-direct {v5, v6, v0}, Ldh1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    .line 154
+    .line 155
+    .line 156
+    const-string v13, "qgd_black"
+
+    .line 157
+    .line 158
+    const-string v14, "slav_black"
+
+    .line 159
+    .line 160
+    const-string v7, "london_white"
+
+    .line 161
+    .line 162
+    const-string v8, "queens_pawn_white"
+
+    .line 163
+    .line 164
+    const-string v9, "italian_white"
+
+    .line 165
+    .line 166
+    const-string v10, "qgd_white"
+
+    .line 167
+    .line 168
+    const-string v11, "caro_kann_black"
+
+    .line 169
+    .line 170
+    const-string v12, "ruy_lopez_black"
+
+    .line 171
+    .line 172
+    filled-new-array/range {v7 .. v14}, [Ljava/lang/String;
+
+    .line 173
+    .line 174
+    .line 175
+    move-result-object v0
+
+    .line 176
+    invoke-static {v0}, Lvy;->h3([Ljava/lang/Object;)Ljava/util/List;
+
+    .line 177
+    .line 178
+    .line 179
+    move-result-object v0
+
+    .line 180
+    new-instance v6, Ldh1;
+
+    .line 181
+    .line 182
+    const-string v7, "human"
+
+    .line 183
+    .line 184
+    invoke-direct {v6, v7, v0}, Ldh1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    .line 185
+    .line 186
+    .line 187
+    const-string v14, "french_black"
+
+    .line 188
+    .line 189
+    const-string v15, "qgd_black"
+
+    .line 190
+    .line 191
+    const-string v8, "italian_white"
+
+    .line 192
+    .line 193
+    const-string v9, "scotch_white"
+
+    .line 194
+    .line 195
+    const-string v10, "ruy_lopez_white"
+
+    .line 196
+    .line 197
+    const-string v11, "qgd_white"
+
+    .line 198
+    .line 199
+    const-string v12, "italian_black"
+
+    .line 200
+    .line 201
+    const-string v13, "caro_kann_black"
+
+    .line 202
+    .line 203
+    filled-new-array/range {v8 .. v15}, [Ljava/lang/String;
+
+    .line 204
+    .line 205
+    .line 206
+    move-result-object v0
+
+    .line 207
+    invoke-static {v0}, Lvy;->h3([Ljava/lang/Object;)Ljava/util/List;
+
+    .line 208
+    .line 209
+    .line 210
+    move-result-object v0
+
+    .line 211
+    new-instance v7, Ldh1;
+
+    .line 212
+    .line 213
+    const-string v8, "default"
+
+    .line 214
+    .line 215
+    invoke-direct {v7, v8, v0}, Ldh1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    .line 216
+    .line 217
+    .line 218
+    filled-new-array/range {v1 .. v7}, [Ldh1;
+
+    .line 219
+    .line 220
+    .line 221
+    move-result-object v0
+
+    .line 222
+    invoke-static {v0}, Lb11;->h1([Ldh1;)Ljava/util/Map;
+
+    .line 223
+    .line 224
+    .line 225
+    move-result-object v0
+
+    .line 226
+    sput-object v0, Lsj2;->a:Ljava/util/Map;
+
+    .line 227
+    .line 228
+    return-void
 .end method

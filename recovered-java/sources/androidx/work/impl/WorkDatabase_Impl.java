@@ -1,22 +1,22 @@
 package androidx.work.impl;
 
-import defpackage.a32;
-import defpackage.a42;
-import defpackage.ak1;
-import defpackage.b60;
-import defpackage.c32;
 import defpackage.c60;
-import defpackage.cr0;
-import defpackage.ho1;
-import defpackage.oh2;
-import defpackage.p40;
-import defpackage.ph2;
-import defpackage.t31;
-import defpackage.v5;
-import defpackage.vh2;
-import defpackage.xh2;
-import defpackage.y61;
-import defpackage.z32;
+import defpackage.d60;
+import defpackage.d71;
+import defpackage.er0;
+import defpackage.fk1;
+import defpackage.ii2;
+import defpackage.ji2;
+import defpackage.no1;
+import defpackage.p42;
+import defpackage.pi2;
+import defpackage.q32;
+import defpackage.q40;
+import defpackage.q42;
+import defpackage.ri2;
+import defpackage.s32;
+import defpackage.w5;
+import defpackage.y31;
 import java.util.Arrays;
 import java.util.Collections;
 import java.util.HashMap;
@@ -26,48 +26,48 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class WorkDatabase_Impl extends WorkDatabase {
-    public volatile vh2 kk;
-    public volatile c60 ll;
-    public volatile xh2 mm;
-    public volatile a42 nn;
-    public volatile oh2 oo;
-    public volatile ph2 pp;
-    public volatile ak1 qq;
+    public volatile pi2 kk;
+    public volatile d60 ll;
+    public volatile ri2 mm;
+    public volatile q42 nn;
+    public volatile ii2 oo;
+    public volatile ji2 pp;
+    public volatile fk1 qq;
 
     @Override // androidx.work.impl.WorkDatabase
-    public final cr0 d() {
-        return new cr0(this, new HashMap(0), new HashMap(0), "Dependency", "WorkSpec", "WorkTag", "SystemIdInfo", "WorkName", "WorkProgress", "Preference");
+    public final er0 d() {
+        return new er0(this, new HashMap(0), new HashMap(0), "Dependency", "WorkSpec", "WorkTag", "SystemIdInfo", "WorkName", "WorkProgress", "Preference");
     }
 
     @Override // androidx.work.impl.WorkDatabase
-    public final c32 e(p40 p40Var) {
-        y61 y61Var = new y61(this);
-        v5 v5Var = new v5();
-        v5Var.a = 20;
-        v5Var.b = p40Var;
-        v5Var.c = y61Var;
-        return p40Var.c.a(new a32(p40Var.a, p40Var.b, v5Var, false, false));
+    public final s32 e(q40 q40Var) {
+        d71 d71Var = new d71(this);
+        w5 w5Var = new w5();
+        w5Var.a = 20;
+        w5Var.b = q40Var;
+        w5Var.c = d71Var;
+        return q40Var.c.a(new q32(q40Var.a, q40Var.b, w5Var, false, false));
     }
 
     @Override // androidx.work.impl.WorkDatabase
-    public final c60 f() {
-        c60 c60Var;
+    public final d60 f() {
+        d60 d60Var;
         if (this.ll != null) {
             return this.ll;
         }
         synchronized (this) {
             if (this.ll == null) {
-                c60 c60Var2 = new c60();
-                c60Var2.c = this;
-                c60Var2.d = new b60(this, (byte) 0);
-                this.ll = c60Var2;
+                d60 d60Var2 = new d60();
+                d60Var2.c = this;
+                d60Var2.d = new c60(this, (byte) 0);
+                this.ll = d60Var2;
             }
-            c60Var = this.ll;
+            d60Var = this.ll;
         }
-        return c60Var;
+        return d60Var;
     }
 
     @Override // androidx.work.impl.WorkDatabase
@@ -76,7 +76,7 @@ public final class WorkDatabase_Impl extends WorkDatabase {
         byte b2 = 14;
         int i = 17;
         int i2 = 18;
-        return Arrays.asList(new t31(b, b2, (byte) 10), new t31((byte) 11), new t31(16, i, (byte) 12), new t31(i, i2, b), new t31(i2, 19, b2), new t31((byte) 15));
+        return Arrays.asList(new y31(b, b2, (byte) 10), new y31((byte) 11), new y31(16, i, (byte) 12), new y31(i, i2, b), new y31(i2, 19, b2), new y31((byte) 15));
     }
 
     @Override // androidx.work.impl.WorkDatabase
@@ -88,116 +88,112 @@ public final class WorkDatabase_Impl extends WorkDatabase {
     public final Map jj() {
         HashMap map = new HashMap();
         List list = Collections.EMPTY_LIST;
-        map.put(vh2.class, list);
-        map.put(c60.class, list);
-        map.put(xh2.class, list);
-        map.put(a42.class, list);
-        map.put(oh2.class, list);
-        map.put(ph2.class, list);
-        map.put(ak1.class, list);
-        map.put(ho1.class, list);
+        map.put(pi2.class, list);
+        map.put(d60.class, list);
+        map.put(ri2.class, list);
+        map.put(q42.class, list);
+        map.put(ii2.class, list);
+        map.put(ji2.class, list);
+        map.put(fk1.class, list);
+        map.put(no1.class, list);
         return map;
     }
 
     @Override // androidx.work.impl.WorkDatabase
-    public final ak1 ll() {
-        ak1 ak1Var;
+    public final fk1 ll() {
+        fk1 fk1Var;
         if (this.qq != null) {
             return this.qq;
         }
         synchronized (this) {
             if (this.qq == null) {
-                this.qq = new ak1(this);
+                this.qq = new fk1(this);
             }
-            ak1Var = this.qq;
+            fk1Var = this.qq;
         }
-        return ak1Var;
+        return fk1Var;
     }
 
     @Override // androidx.work.impl.WorkDatabase
-    public final a42 pp() {
-        a42 a42Var;
+    public final q42 pp() {
+        q42 q42Var;
         if (this.nn != null) {
             return this.nn;
         }
         synchronized (this) {
             if (this.nn == null) {
-                a42 a42Var2 = new a42();
-                a42Var2.c = this;
-                a42Var2.d = new b60(this, (byte) 2);
-                a42Var2.e = new z32(this, (byte) 0);
-                a42Var2.f = new z32(this, (byte) 1);
-                this.nn = a42Var2;
+                q42 q42Var2 = new q42();
+                q42Var2.c = this;
+                q42Var2.d = new c60(this, (byte) 2);
+                q42Var2.e = new p42(this, (byte) 0);
+                q42Var2.f = new p42(this, (byte) 1);
+                this.nn = q42Var2;
             }
-            a42Var = this.nn;
+            q42Var = this.nn;
         }
-        return a42Var;
+        return q42Var;
     }
 
     @Override // androidx.work.impl.WorkDatabase
-    public final oh2 rr() {
-        oh2 oh2Var;
+    public final ii2 rr() {
+        ii2 ii2Var;
         if (this.oo != null) {
             return this.oo;
         }
         synchronized (this) {
             if (this.oo == null) {
-                oh2 oh2Var2 = new oh2();
-                oh2Var2.c = this;
-                oh2Var2.d = new b60(this, (byte) 3);
-                this.oo = oh2Var2;
+                ii2 ii2Var2 = new ii2();
+                ii2Var2.c = this;
+                ii2Var2.d = new c60(this, (byte) 3);
+                this.oo = ii2Var2;
             }
-            oh2Var = this.oo;
+            ii2Var = this.oo;
         }
-        return oh2Var;
+        return ii2Var;
     }
 
     @Override // androidx.work.impl.WorkDatabase
-    public final ph2 ss() {
-        ph2 ph2Var;
+    public final ji2 ss() {
+        ji2 ji2Var;
         if (this.pp != null) {
             return this.pp;
         }
         synchronized (this) {
             if (this.pp == null) {
-                this.pp = new ph2(this);
+                this.pp = new ji2(this);
             }
-            ph2Var = this.pp;
+            ji2Var = this.pp;
         }
-        return ph2Var;
+        return ji2Var;
     }
 
     @Override // androidx.work.impl.WorkDatabase
-    public final vh2 tt() {
-        vh2 vh2Var;
+    public final pi2 tt() {
+        pi2 pi2Var;
         if (this.kk != null) {
             return this.kk;
         }
         synchronized (this) {
             if (this.kk == null) {
-                this.kk = new vh2(this);
+                this.kk = new pi2(this);
             }
-            vh2Var = this.kk;
+            pi2Var = this.kk;
         }
-        return vh2Var;
+        return pi2Var;
     }
 
     @Override // androidx.work.impl.WorkDatabase
-    public final xh2 uu() {
-        xh2 xh2Var;
+    public final ri2 uu() {
+        ri2 ri2Var;
         if (this.mm != null) {
             return this.mm;
         }
         synchronized (this) {
             if (this.mm == null) {
-                xh2 xh2Var2 = new xh2();
-                xh2Var2.c = this;
-                xh2Var2.d = new b60(this, (byte) 6);
-                new z32(this, (byte) 20);
-                this.mm = xh2Var2;
+                this.mm = new ri2(this);
             }
-            xh2Var = this.mm;
+            ri2Var = this.mm;
         }
-        return xh2Var;
+        return ri2Var;
     }
 }

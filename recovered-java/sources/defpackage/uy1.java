@@ -1,38 +1,19 @@
 package defpackage;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-import java.util.Arrays;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class uy1 implements Parcelable {
-    public static final Parcelable.Creator<uy1> CREATOR = new n0((byte) 12);
-    public int c;
-    public int d;
-    public int[] e;
-    public boolean f;
+public final class uy1 {
+    public final String a;
+    public final String b;
+    public final String c;
+    public final nt0 d;
+    public final boolean e;
 
-    @Override // android.os.Parcelable
-    public final int describeContents() {
-        return 0;
-    }
-
-    public final String toString() {
-        return "FullSpanItem{mPosition=" + this.c + ", mGapDir=" + this.d + ", mHasUnwantedGapAfter=" + this.f + ", mGapPerSpan=" + Arrays.toString(this.e) + '}';
-    }
-
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        parcel.writeInt(this.c);
-        parcel.writeInt(this.d);
-        parcel.writeInt(this.f ? 1 : 0);
-        int[] iArr = this.e;
-        if (iArr == null || iArr.length <= 0) {
-            parcel.writeInt(0);
-        } else {
-            parcel.writeInt(iArr.length);
-            parcel.writeIntArray(this.e);
-        }
+    public uy1(String str, String str2, String str3, nt0 nt0Var, boolean z) {
+        this.a = str;
+        this.b = str2;
+        this.c = str3;
+        this.d = nt0Var;
+        this.e = z;
     }
 }

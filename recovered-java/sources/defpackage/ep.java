@@ -1,277 +1,155 @@
 package defpackage;
 
-import android.widget.LinearLayout;
-import android.widget.TextView;
-import com.aero.khod.R;
+import android.graphics.Rect;
 import com.chess.assistant.CaptureService;
-import java.util.Iterator;
+import com.chess.assistant.ChessAccessibilityService;
+import java.util.Map;
+import java.util.Objects;
+import java.util.concurrent.RejectedExecutionException;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class ep implements vk0 {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ Object d;
-    public final /* synthetic */ Object e;
+public final /* synthetic */ class ep implements wk0 {
+    public final /* synthetic */ CaptureService c;
+    public final /* synthetic */ String d;
+    public final /* synthetic */ Rect e;
+    public final /* synthetic */ boolean f;
+    public final /* synthetic */ ap g;
 
-    public /* synthetic */ ep(Object obj, Object obj2, byte b) {
-        this.c = b;
-        this.d = obj;
-        this.e = obj2;
+    public /* synthetic */ ep(CaptureService captureService, String str, Rect rect, boolean z, ap apVar) {
+        this.c = captureService;
+        this.d = str;
+        this.e = rect;
+        this.f = z;
+        this.g = apVar;
     }
 
-    /* JADX WARN: Code duplicated, block: B:31:0x00ef  */
-    /* JADX WARN: Code duplicated, block: B:48:0x018e  */
-    /* JADX WARN: Code duplicated, block: B:74:0x01a8 A[SYNTHETIC] */
-    @Override // defpackage.vk0
+    @Override // defpackage.wk0
     public final Object g(Object obj, Object obj2) {
-        boolean z;
-        float f;
-        final byte b = 1;
-        int i = 4;
-        final byte b2 = 0;
-        final byte b3 = 2;
-        switch (this.c) {
-            case 0:
-                CaptureService captureService = (CaptureService) this.d;
-                fd fdVar = (fd) this.e;
-                int iIntValue = ((Integer) obj).intValue();
-                int iIntValue2 = ((Integer) obj2).intValue();
-                boolean z2 = CaptureService.M5;
-                captureService.getSharedPreferences("chess_prefs", 0).edit().putInt("teacherBandX", iIntValue).putInt("teacherBandY", iIntValue2).apply();
-                captureService.m0(fdVar);
-                return zb2.a;
-            case 1:
-                a30 a30Var = (a30) this.d;
-                ph phVar = (ph) this.e;
-                float fFloatValue = ((Float) obj).floatValue();
-                float fFloatValue2 = ((Float) obj2).floatValue();
-                float f2 = phVar.c;
-                Iterator it = a30Var.a.iterator();
-                while (true) {
-                    if (!it.hasNext()) {
-                        Iterator it2 = a30Var.b.iterator();
-                        while (true) {
-                            if (it2.hasNext()) {
-                                float[] fArr = (float[]) it2.next();
-                                if (fArr.length >= 2) {
-                                    int i2 = 0;
-                                    while (true) {
-                                        int i3 = i2 + 3;
-                                        if (i3 < fArr.length) {
-                                            if (i2 == 0) {
-                                                float f3 = fArr[0];
-                                                float f4 = fArr[b];
-                                                if (((fArr[3] - f4) * (fFloatValue2 - f4)) + ((fArr[2] - f3) * (fFloatValue - f3)) < 0.0f) {
-                                                    f = 0.11f;
-                                                } else {
-                                                    f = 0.15f;
-                                                }
-                                            } else {
-                                                f = 0.15f;
-                                            }
-                                            float f5 = f;
-                                            int i4 = i2;
-                                            int i5 = i4 + 2;
-                                            if (a30.b(fFloatValue, fFloatValue2, fArr[i4], fArr[i4 + 1], fArr[i5], fArr[i3]) > f5 * f2) {
-                                                i2 = i5;
-                                            }
-                                        } else if (fArr.length >= i) {
-                                            float f6 = fArr[fArr.length - 2];
-                                            float f7 = fArr[fArr.length - b];
-                                            float f8 = fArr[fArr.length - i] - f6;
-                                            float f9 = fArr[fArr.length - 3] - f7;
-                                            float fHypot = (float) Math.hypot(f8, f9);
-                                            if (fHypot >= 1.0f) {
-                                                float f10 = fFloatValue - f6;
-                                                float f11 = fFloatValue2 - f7;
-                                                float f12 = ((f11 * f9) + (f10 * f8)) / fHypot;
-                                                float fAbs = Math.abs((f10 * f9) - (f11 * f8)) / fHypot;
-                                                float fMin = Math.min(0.3f * f2, fHypot * 0.5f);
-                                                if (f12 >= (-0.07f) * f2) {
-                                                    float f13 = 0.07f * f2;
-                                                    if (f12 <= fMin + f13) {
-                                                        if (fAbs > ((v41.ii(f12, 0.0f, fMin) / fMin) * f2 * 0.21f) + f13) {
-                                                            if (((float) Math.hypot(fFloatValue - ((f8 / 3.0f) + f6), fFloatValue2 - ((f9 / 3.0f) + f7))) <= 0.2f * f2) {
-                                                            }
-                                                        }
-                                                    } else if (((float) Math.hypot(fFloatValue - ((f8 / 3.0f) + f6), fFloatValue2 - ((f9 / 3.0f) + f7))) <= 0.2f * f2) {
-                                                    }
-                                                } else if (((float) Math.hypot(fFloatValue - ((f8 / 3.0f) + f6), fFloatValue2 - ((f9 / 3.0f) + f7))) <= 0.2f * f2) {
-                                                }
-                                            }
-                                            b = 1;
-                                            i = 4;
-                                        } else if (((float) Math.hypot(fFloatValue - fArr[0], fFloatValue2 - fArr[b])) <= 0.21f * f2) {
+        final CaptureService captureService = this.c;
+        final String str = this.d;
+        final Rect rect = this.e;
+        final boolean z = this.f;
+        final ap apVar = this.g;
+        final char cCharValue = ((Character) obj).charValue();
+        final sk0 sk0Var = (sk0) obj2;
+        boolean z2 = CaptureService.M5;
+        sk0Var.getClass();
+        mq1 mq1Var = gw.a;
+        final String strC = gw.c(captureService.k2);
+        final String str2 = captureService.k2;
+        try {
+            captureService.j3.execute(new Runnable() { // from class: xp
+                @Override // java.lang.Runnable
+                public final void run() throws InterruptedException {
+                    int i;
+                    d60 d60Var;
+                    CaptureService captureService2;
+                    int i2;
+                    Map map;
+                    CaptureService captureService3 = captureService;
+                    ap apVar2 = apVar;
+                    String str3 = strC;
+                    String str4 = str2;
+                    String str5 = str;
+                    Rect rect2 = rect;
+                    boolean z3 = z;
+                    char c = cCharValue;
+                    sk0 sk0Var2 = sk0Var;
+                    int i3 = 0;
+                    int i4 = 0;
+                    while (i4 < 8 && !captureService3.y && ((Boolean) apVar2.a()).booleanValue() && str3 != null && zq0.a(captureService3.k2, str4)) {
+                        ChessAccessibilityService chessAccessibilityService = ChessAccessibilityService.d2;
+                        str4.getClass();
+                        str5.getClass();
+                        ChessAccessibilityService chessAccessibilityService2 = ChessAccessibilityService.d2;
+                        dh1 dh1VarA0 = chessAccessibilityService2 != null ? chessAccessibilityService2.a0(str4, str5, rect2, z3) : null;
+                        if (dh1VarA0 != null) {
+                            qs1.C(((Number) dh1VarA0.c).intValue(), ((Number) dh1VarA0.d).intValue(), sk0Var2);
+                            i3 = 1;
+                        }
+                        if (i3 != 0) {
+                            return;
+                        }
+                        mq1 mq1Var2 = gw.a;
+                        Float fValueOf = Float.valueOf(0.4696f);
+                        if (str4.equals("gamovation")) {
+                            i = 1;
+                            d60Var = new d60(b11.h1(new dh1('n', new dh1(Float.valueOf(0.1315f), fValueOf)), new dh1('b', new dh1(Float.valueOf(0.3768f), fValueOf)), new dh1('r', new dh1(Float.valueOf(0.6241f), fValueOf)), new dh1('q', new dh1(Float.valueOf(0.8714f), fValueOf))), new dh1(Float.valueOf(0.5f), Float.valueOf(0.7167f)));
+                        } else {
+                            i = 1;
+                            d60Var = null;
+                        }
+                        du1 du1VarC1 = qs1.c1(str3, false);
+                        if (du1VarC1 != null) {
+                            try {
+                                zw zwVarA = captureService3.T2.a(du1VarC1.c, du1VarC1.f ? captureService3.Y(captureService3.H3) : b30.c);
+                                float[] fArr = (zwVarA == null || (map = zwVarA.e) == null) ? null : (float[]) map.get(Character.valueOf(c));
+                                if (fArr != null) {
+                                    int iRint = (int) Math.rint(fArr[0] + du1VarC1.d);
+                                    int iRint2 = (int) Math.rint(fArr[i] + du1VarC1.e);
+                                    float[] fArr2 = (float[]) zwVarA.e.get('o');
+                                    dh1 dh1Var = fArr2 != null ? new dh1(Integer.valueOf((int) Math.rint(fArr2[0] + du1VarC1.d)), Integer.valueOf((int) Math.rint(fArr2[i] + du1VarC1.e))) : null;
+                                    Objects.toString(dh1Var);
+                                    CaptureService captureService4 = captureService3;
+                                    sk0Var2 = sk0Var2;
+                                    rect2 = rect2;
+                                    captureService4.m0(iRint, iRint2, d60Var, rect2, sk0Var2, dh1Var);
+                                    captureService2 = captureService4;
+                                    i2 = i;
+                                } else {
+                                    int i5 = i;
+                                    CaptureService captureService5 = captureService3;
+                                    rect2 = rect2;
+                                    sk0Var2 = sk0Var2;
+                                    if (d60Var == null || rect2 == null || i4 < i5 || !(zwVarA == null || zwVarA.f)) {
+                                        captureService2 = captureService5;
+                                        i2 = i3;
+                                    } else {
+                                        dh1 dh1Var2 = (dh1) ((Map) d60Var.c).get(Character.valueOf(c));
+                                        if (dh1Var2 == null) {
+                                            captureService2 = captureService5;
+                                        } else {
+                                            float fFloatValue = ((Number) dh1Var2.c).floatValue();
+                                            float fFloatValue2 = ((Number) dh1Var2.d).floatValue();
+                                            int iRint3 = (int) Math.rint((fFloatValue * rect2.width()) + rect2.left);
+                                            int iRint4 = (int) Math.rint((fFloatValue2 * rect2.height()) + rect2.top);
+                                            captureService2 = captureService5;
+                                            captureService2.m0(iRint3, iRint4, d60Var, rect2, sk0Var2, null);
+                                            i2 = 1;
                                         }
+                                        en2.f(du1VarC1, null);
                                     }
                                 }
-                            } else {
-                                z = false;
+                                i3 = i2;
+                                en2.f(du1VarC1, null);
+                            } catch (Throwable th) {
+                                try {
+                                    throw th;
+                                } catch (Throwable th2) {
+                                    en2.f(du1VarC1, th);
+                                    throw th2;
+                                }
                             }
+                        } else {
+                            captureService2 = captureService3;
+                            rect2 = rect2;
+                            sk0Var2 = sk0Var2;
                         }
-                        return Boolean.valueOf(z);
+                        if (i3 != 0) {
+                            return;
+                        }
+                        Thread.sleep(200L);
+                        i4++;
+                        captureService3 = captureService2;
+                        i3 = i3;
                     }
-                    float[] fArr2 = (float[]) it.next();
-                    if (fFloatValue < fArr2[0] || fFloatValue > fArr2[2] || fFloatValue2 < fArr2[1] || fFloatValue2 > fArr2[3]) {
-                    }
+                    captureService3.u.post(new z(sk0Var2, (byte) 5));
                 }
-                z = true;
-                return Boolean.valueOf(z);
-            default:
-                final bd1 bd1Var = (bd1) this.d;
-                final vl0 vl0Var = (vl0) this.e;
-                LinearLayout linearLayout = (LinearLayout) obj;
-                wi wiVar = (wi) obj2;
-                linearLayout.getClass();
-                wiVar.getClass();
-                TextView textViewZ = z90.Z(bd1Var, bd1Var.E(vl0Var), 17.0f, 0, true, 8);
-                textViewZ.setPadding(bd1Var.pp(4), bd1Var.pp(6), bd1Var.pp(4), bd1Var.pp(2));
-                linearLayout.addView(textViewZ);
-                bd1.C(linearLayout, bd1Var, wiVar, R.string.native_resume, new gk0() { // from class: rb1
-                    @Override // defpackage.gk0
-                    public final Object a() throws Throwable {
-                        byte b4 = b2;
-                        byte b5 = 1;
-                        zb2 zb2Var = zb2.a;
-                        s10 s10Var = null;
-                        vl0 vl0Var2 = vl0Var;
-                        bd1 bd1Var2 = bd1Var;
-                        switch (b4) {
-                            case 0:
-                                if (bd1Var2.b0().c()) {
-                                    bd1Var2.b0().f();
-                                }
-                                if (bd1Var2.c2().g) {
-                                    bd1Var2.c2().b();
-                                }
-                                bd1Var2.Y = null;
-                                bd1Var2.W = null;
-                                bd1Var2.X = null;
-                                bd1Var2.d3(vl0Var2, false, null, null);
-                                return zb2Var;
-                            case 1:
-                                bd1Var2.q();
-                                bd1Var2.go = true;
-                                bd1Var2.d3(vl0Var2, true, null, null);
-                                bd1Var2.W = zh.SAVED;
-                                bd1Var2.X = null;
-                                bd1Var2.w(vl0Var2.e.size());
-                                return zb2Var;
-                            default:
-                                e61 e61Var = bd1Var2.ss;
-                                if (e61Var == null) {
-                                    yq0.d2("store");
-                                    throw null;
-                                }
-                                String str = vl0Var2.a;
-                                e61Var.d(str);
-                                bd1Var2.me.add(str);
-                                if (yq0.a(bd1Var2.c0().getString("last", null), str)) {
-                                    bd1Var2.c0().edit().remove("last").apply();
-                                }
-                                bd1Var2.z();
-                                wr.vv(bb2.ss(bd1Var2.a), null, new ad1(bd1Var2, s10Var, b5), 3);
-                                return zb2Var;
-                        }
-                    }
-                });
-                bd1.C(linearLayout, bd1Var, wiVar, R.string.native_review, new gk0() { // from class: rb1
-                    @Override // defpackage.gk0
-                    public final Object a() throws Throwable {
-                        byte b4 = b;
-                        byte b5 = 1;
-                        zb2 zb2Var = zb2.a;
-                        s10 s10Var = null;
-                        vl0 vl0Var2 = vl0Var;
-                        bd1 bd1Var2 = bd1Var;
-                        switch (b4) {
-                            case 0:
-                                if (bd1Var2.b0().c()) {
-                                    bd1Var2.b0().f();
-                                }
-                                if (bd1Var2.c2().g) {
-                                    bd1Var2.c2().b();
-                                }
-                                bd1Var2.Y = null;
-                                bd1Var2.W = null;
-                                bd1Var2.X = null;
-                                bd1Var2.d3(vl0Var2, false, null, null);
-                                return zb2Var;
-                            case 1:
-                                bd1Var2.q();
-                                bd1Var2.go = true;
-                                bd1Var2.d3(vl0Var2, true, null, null);
-                                bd1Var2.W = zh.SAVED;
-                                bd1Var2.X = null;
-                                bd1Var2.w(vl0Var2.e.size());
-                                return zb2Var;
-                            default:
-                                e61 e61Var = bd1Var2.ss;
-                                if (e61Var == null) {
-                                    yq0.d2("store");
-                                    throw null;
-                                }
-                                String str = vl0Var2.a;
-                                e61Var.d(str);
-                                bd1Var2.me.add(str);
-                                if (yq0.a(bd1Var2.c0().getString("last", null), str)) {
-                                    bd1Var2.c0().edit().remove("last").apply();
-                                }
-                                bd1Var2.z();
-                                wr.vv(bb2.ss(bd1Var2.a), null, new ad1(bd1Var2, s10Var, b5), 3);
-                                return zb2Var;
-                        }
-                    }
-                });
-                bd1.C(linearLayout, bd1Var, wiVar, R.string.native_delete, new gk0() { // from class: rb1
-                    @Override // defpackage.gk0
-                    public final Object a() throws Throwable {
-                        byte b4 = b3;
-                        byte b5 = 1;
-                        zb2 zb2Var = zb2.a;
-                        s10 s10Var = null;
-                        vl0 vl0Var2 = vl0Var;
-                        bd1 bd1Var2 = bd1Var;
-                        switch (b4) {
-                            case 0:
-                                if (bd1Var2.b0().c()) {
-                                    bd1Var2.b0().f();
-                                }
-                                if (bd1Var2.c2().g) {
-                                    bd1Var2.c2().b();
-                                }
-                                bd1Var2.Y = null;
-                                bd1Var2.W = null;
-                                bd1Var2.X = null;
-                                bd1Var2.d3(vl0Var2, false, null, null);
-                                return zb2Var;
-                            case 1:
-                                bd1Var2.q();
-                                bd1Var2.go = true;
-                                bd1Var2.d3(vl0Var2, true, null, null);
-                                bd1Var2.W = zh.SAVED;
-                                bd1Var2.X = null;
-                                bd1Var2.w(vl0Var2.e.size());
-                                return zb2Var;
-                            default:
-                                e61 e61Var = bd1Var2.ss;
-                                if (e61Var == null) {
-                                    yq0.d2("store");
-                                    throw null;
-                                }
-                                String str = vl0Var2.a;
-                                e61Var.d(str);
-                                bd1Var2.me.add(str);
-                                if (yq0.a(bd1Var2.c0().getString("last", null), str)) {
-                                    bd1Var2.c0().edit().remove("last").apply();
-                                }
-                                bd1Var2.z();
-                                wr.vv(bb2.ss(bd1Var2.a), null, new ad1(bd1Var2, s10Var, b5), 3);
-                                return zb2Var;
-                        }
-                    }
-                });
-                return zb2.a;
+            });
+        } catch (RejectedExecutionException unused) {
+            sk0Var.h(Boolean.FALSE);
         }
+        return qc2.a;
     }
 }

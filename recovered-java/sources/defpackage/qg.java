@@ -1,32 +1,41 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class qg {
-    public final boolean a;
-    public final String b;
+    public static final qg c;
+    public static final qg d;
+    public static final qg e;
+    public static final qg f;
+    public static final qg g;
+    public static final qg h;
+    public static final /* synthetic */ qg[] ii;
 
-    public qg(boolean z, String str) {
-        this.a = z;
-        this.b = str;
+    static {
+        qg qgVar = new qg("FORCED", 0);
+        c = qgVar;
+        qg qgVar2 = new qg("STABLE", 1);
+        d = qgVar2;
+        qg qgVar3 = new qg("BUDGET", 2);
+        e = qgVar3;
+        qg qgVar4 = new qg("NODES", 3);
+        f = qgVar4;
+        qg qgVar5 = new qg("DEPTH", 4);
+        g = qgVar5;
+        qg qgVar6 = new qg("TIME", 5);
+        h = qgVar6;
+        qg[] qgVarArr = {qgVar, qgVar2, qgVar3, qgVar4, qgVar5, qgVar6};
+        ii = qgVarArr;
+        s40.qq(qgVarArr);
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof qg)) {
-            return false;
-        }
-        qg qgVar = (qg) obj;
-        return this.a == qgVar.a && this.b.equals(qgVar.b);
+    public static qg valueOf(String str) {
+        return (qg) Enum.valueOf(qg.class, str);
     }
 
-    public final int hashCode() {
-        return this.b.hashCode() + (Boolean.hashCode(this.a) * 31);
-    }
-
-    public final String toString() {
-        return "Verdict(ran=" + this.a + ", off=" + this.b + ")";
+    public static qg[] values() {
+        return (qg[]) ii.clone();
     }
 }

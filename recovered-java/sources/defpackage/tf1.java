@@ -1,155 +1,163 @@
 package defpackage;
 
+import android.content.pm.PackageManager;
+import android.graphics.drawable.Drawable;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.BaseAdapter;
+import android.widget.ImageView;
+import android.widget.LinearLayout;
+import android.widget.RadioButton;
+import android.widget.TextView;
+import com.aero.khod.R;
+import com.chess.assistant.MainActivity;
+import java.util.HashMap;
+import java.util.HashSet;
 import java.util.List;
-import java.util.Set;
+import java.util.concurrent.ExecutorService;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class tf1 {
-    public static final List nn = uy.h3(0, -16718337, -65281, -1, -4698625, -25909);
-    public static final List oo = uy.h3("classic", "outlined", "dashed");
-    public static final List pp = uy.h3(70, 100, 140);
-    public static final float[] qq = {1.0f, 0.8f, 0.62f};
-    public static final List rr = uy.h3(new sf1(-14671312, -1, null), new sf1(-168101124, -15395041, 1711276032), new sf1(-16777216, -1, -1));
-    public static final Set ss = sv1.e1("uiArrowColor", "uiArrowWidth", "uiArrowOpacity", "uiArrowShape", "uiRankNumbers", "uiRankFade", "uiRankThin", "uiPanelScale", "uiPanelFont", "uiPanelTheme", "uiPanelBottom", "uiShowLabel", "uiShowThinking");
-    public final int a;
-    public final int b;
-    public final int c;
-    public final int d;
-    public final boolean e;
-    public final boolean f;
-    public final boolean g;
-    public final int h;
-    public final int ii;
-    public final int jj;
-    public final boolean kk;
-    public final boolean ll;
-    public final boolean mm;
+public final class tf1 extends BaseAdapter {
+    public final /* synthetic */ iq1 a;
+    public final /* synthetic */ MainActivity b;
+    public final /* synthetic */ iq1 c;
+    public final /* synthetic */ float d;
+    public final /* synthetic */ HashMap e;
+    public final /* synthetic */ eq1 f;
+    public final /* synthetic */ HashSet g;
+    public final /* synthetic */ ExecutorService h;
+    public final /* synthetic */ PackageManager ii;
 
-    public tf1(int i, int i2, int i3, int i4, boolean z, boolean z2, boolean z3, int i5, int i6, int i7, boolean z4, boolean z5, boolean z6) {
-        this.a = i;
-        this.b = i2;
-        this.c = i3;
-        this.d = i4;
-        this.e = z;
-        this.f = z2;
-        this.g = z3;
-        this.h = i5;
-        this.ii = i6;
-        this.jj = i7;
-        this.kk = z4;
-        this.ll = z5;
-        this.mm = z6;
+    public tf1(iq1 iq1Var, MainActivity mainActivity, iq1 iq1Var2, float f, HashMap map, eq1 eq1Var, HashSet hashSet, ExecutorService executorService, PackageManager packageManager) {
+        this.a = iq1Var;
+        this.b = mainActivity;
+        this.c = iq1Var2;
+        this.d = f;
+        this.e = map;
+        this.f = eq1Var;
+        this.g = hashSet;
+        this.h = executorService;
+        this.ii = packageManager;
     }
 
-    public static tf1 b(tf1 tf1Var, int i, int i2, int i3, int i4, boolean z, boolean z2, boolean z3, int i5, int i6, int i7, boolean z4, boolean z5, boolean z6, int i8) {
-        if ((i8 & 1) != 0) {
-            i = tf1Var.a;
+    @Override // android.widget.Adapter
+    public final int getCount() {
+        return ((List) this.a.c).size();
+    }
+
+    @Override // android.widget.Adapter
+    public final Object getItem(int i) {
+        return (rf1) ((List) this.a.c).get(i);
+    }
+
+    @Override // android.widget.Adapter
+    public final long getItemId(int i) {
+        return i;
+    }
+
+    @Override // android.widget.BaseAdapter, android.widget.Adapter
+    public final int getItemViewType(int i) {
+        return !(((List) this.a.c).get(i) instanceof qf1) ? 1 : 0;
+    }
+
+    @Override // android.widget.Adapter
+    public final View getView(int i, View view, ViewGroup viewGroup) {
+        Object ur1Var;
+        viewGroup.getClass();
+        rf1 rf1Var = (rf1) ((List) this.a.c).get(i);
+        boolean z = rf1Var instanceof qf1;
+        float f = this.d;
+        MainActivity mainActivity = this.b;
+        if (z) {
+            TextView textView = view instanceof TextView ? (TextView) view : null;
+            if (textView == null) {
+                textView = new TextView(mainActivity);
+                textView.setTextSize(12.0f);
+                textView.setTypeface(textView.getTypeface(), 1);
+                textView.setTextColor(mainActivity.getColor(R.color.text_secondary));
+                int i2 = (int) (8.0f * f);
+                textView.setPadding(i2, (int) (12.0f * f), i2, (int) (4.0f * f));
+            }
+            textView.setText(((qf1) rf1Var).a);
+            return textView;
         }
-        int i9 = i;
-        int i10 = (i8 & 2) != 0 ? tf1Var.b : i2;
-        int i11 = (i8 & 4) != 0 ? tf1Var.c : i3;
-        int i12 = (i8 & 8) != 0 ? tf1Var.d : i4;
-        boolean z7 = (i8 & 16) != 0 ? tf1Var.e : z;
-        boolean z8 = (i8 & 32) != 0 ? tf1Var.f : z2;
-        boolean z9 = (i8 & 64) != 0 ? tf1Var.g : z3;
-        int i13 = (i8 & 128) != 0 ? tf1Var.h : i5;
-        int i14 = (i8 & 256) != 0 ? tf1Var.ii : i6;
-        int i15 = (i8 & 512) != 0 ? tf1Var.jj : i7;
-        boolean z10 = (i8 & 1024) != 0 ? tf1Var.kk : z4;
-        boolean z11 = (i8 & 2048) != 0 ? tf1Var.ll : z5;
-        boolean z12 = (i8 & 4096) != 0 ? tf1Var.mm : z6;
-        tf1Var.getClass();
-        return new tf1(i9, i10, i11, i12, z7, z8, z9, i13, i14, i15, z10, z11, z12);
-    }
-
-    public final int a(int i) {
-        return v41.jj(wr.c0(((double) (i * this.c)) / 100.0d), 0, 255);
-    }
-
-    public final tf1 c(boolean z) {
-        return (z || (this.a == 0 && this.d == 0)) ? this : b(this, 0, 0, 0, 0, false, false, false, 0, 0, 0, false, false, false, 8182);
-    }
-
-    public final sf1 d() {
-        Integer numValueOf = Integer.valueOf(this.jj);
-        int iIntValue = numValueOf.intValue();
-        List list = rr;
-        if (iIntValue < 0 || iIntValue >= list.size()) {
-            numValueOf = null;
+        rf1Var.getClass();
+        pf1 pf1Var = (pf1) rf1Var;
+        LinearLayout linearLayoutIi = view instanceof LinearLayout ? (LinearLayout) view : null;
+        if (linearLayoutIi == null) {
+            linearLayoutIi = ty1.ii(mainActivity, 0, 16);
+            linearLayoutIi.setMinimumHeight((int) (56.0f * f));
+            int i3 = (int) (8.0f * f);
+            int i4 = (int) (6.0f * f);
+            linearLayoutIi.setPadding(i3, i4, i3, i4);
+            RadioButton radioButton = new RadioButton(mainActivity);
+            radioButton.setClickable(false);
+            radioButton.setFocusable(false);
+            ImageView imageView = new ImageView(mainActivity);
+            imageView.setImportantForAccessibility(2);
+            TextView textView2 = new TextView(mainActivity);
+            textView2.setTextSize(15.0f);
+            textView2.setTextColor(mainActivity.getColor(R.color.text_primary));
+            linearLayoutIi.addView(radioButton);
+            int i5 = (int) (36.0f * f);
+            LinearLayout.LayoutParams layoutParams = new LinearLayout.LayoutParams(i5, i5);
+            layoutParams.setMarginStart((int) (4.0f * f));
+            linearLayoutIi.addView(imageView, layoutParams);
+            LinearLayout.LayoutParams layoutParams2 = new LinearLayout.LayoutParams(0, -2, 1.0f);
+            layoutParams2.setMarginStart((int) (12.0f * f));
+            linearLayoutIi.addView(textView2, layoutParams2);
+            linearLayoutIi.setTag(new ib2(radioButton, imageView, textView2));
         }
-        return (sf1) list.get(numValueOf != null ? numValueOf.intValue() : 0);
-    }
-
-    public final float e() {
-        return this.h / 100.0f;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+        Object tag = linearLayoutIi.getTag();
+        tag.getClass();
+        ib2 ib2Var = (ib2) tag;
+        RadioButton radioButton2 = (RadioButton) ib2Var.c;
+        ImageView imageView2 = (ImageView) ib2Var.d;
+        TextView textView3 = (TextView) ib2Var.e;
+        uf1 uf1Var = pf1Var.a;
+        String str = uf1Var.a;
+        String str2 = uf1Var.a;
+        String str3 = uf1Var.b;
+        iq1 iq1Var = this.c;
+        radioButton2.setChecked(str.equals(iq1Var.c));
+        linearLayoutIi.setSelected(radioButton2.isChecked());
+        ExecutorService executorService = this.h;
+        PackageManager packageManager = this.ii;
+        imageView2.setTag(str2);
+        HashMap map = this.e;
+        if (map.containsKey(str2)) {
+            imageView2.setImageDrawable((Drawable) map.get(str2));
+        } else {
+            imageView2.setImageDrawable(null);
+            eq1 eq1Var = this.f;
+            if (!eq1Var.c) {
+                HashSet hashSet = this.g;
+                if (hashSet.add(str2)) {
+                    try {
+                        executorService.execute(new of1(mainActivity, packageManager, str2, map, hashSet, eq1Var, imageView2));
+                        ur1Var = qc2.a;
+                    } catch (Throwable th) {
+                        ur1Var = new ur1(th);
+                    }
+                    if (vr1.a(ur1Var) != null) {
+                        hashSet.remove(str2);
+                    }
+                }
+            }
         }
-        if (!(obj instanceof tf1)) {
-            return false;
-        }
-        tf1 tf1Var = (tf1) obj;
-        return this.a == tf1Var.a && this.b == tf1Var.b && this.c == tf1Var.c && this.d == tf1Var.d && this.e == tf1Var.e && this.f == tf1Var.f && this.g == tf1Var.g && this.h == tf1Var.h && this.ii == tf1Var.ii && this.jj == tf1Var.jj && this.kk == tf1Var.kk && this.ll == tf1Var.ll && this.mm == tf1Var.mm;
+        textView3.setText(str3);
+        linearLayoutIi.setContentDescription(str3.concat(str2.equals(iq1Var.c) ? ty1.xx(", ", mainActivity.getString(R.string.other_app_selected)) : ""));
+        return linearLayoutIi;
     }
 
-    public final tf1 f() {
-        int i = this.a;
-        Integer numValueOf = Integer.valueOf(i);
-        Integer num = null;
-        if (i < 0 || i >= nn.size()) {
-            numValueOf = null;
-        }
-        int iIntValue = numValueOf != null ? numValueOf.intValue() : 0;
-        int iD2 = bb2.d2(this.b, 60, 180, 10);
-        int iD3 = bb2.d2(this.c, 40, 100, 5);
-        int i2 = this.d;
-        Integer numValueOf2 = Integer.valueOf(i2);
-        if (i2 < 0 || i2 >= oo.size()) {
-            numValueOf2 = null;
-        }
-        int iIntValue2 = numValueOf2 != null ? numValueOf2.intValue() : 0;
-        int iD4 = bb2.d2(this.h, 80, 160, 10);
-        int i3 = this.ii;
-        Integer numValueOf3 = Integer.valueOf(i3);
-        if (i3 < 0 || i3 >= 4) {
-            numValueOf3 = null;
-        }
-        int iIntValue3 = numValueOf3 != null ? numValueOf3.intValue() : 0;
-        int i4 = this.jj;
-        Integer numValueOf4 = Integer.valueOf(i4);
-        if (i4 >= 0 && i4 < rr.size()) {
-            num = numValueOf4;
-        }
-        return b(this, iIntValue, iD2, iD3, iIntValue2, false, false, false, iD4, iIntValue3, num != null ? num.intValue() : 0, false, false, false, 7280);
+    @Override // android.widget.BaseAdapter, android.widget.Adapter
+    public final int getViewTypeCount() {
+        return 2;
     }
 
-    public final int g(int i, boolean z) {
-        int i2;
-        return (z || (i2 = this.a) == 0) ? i : ((Number) nn.get(i2)).intValue();
-    }
-
-    public final int hashCode() {
-        return Boolean.hashCode(this.mm) + fy1.e(fy1.e(uj0.d(this.jj, uj0.d(this.ii, uj0.d(this.h, fy1.e(fy1.e(fy1.e(uj0.d(this.d, uj0.d(this.c, uj0.d(this.b, Integer.hashCode(this.a) * 31, 31), 31), 31), 31, this.e), 31, this.f), 31, this.g), 31), 31), 31), 31, this.kk), 31, this.ll);
-    }
-
-    public final String toString() {
-        StringBuilder sbRr = uj0.rr("OverlayAppearance(arrowColor=", this.a, ", arrowWidth=", this.b, ", arrowOpacity=");
-        fy1.uu(sbRr, this.c, ", arrowShape=", this.d, ", rankNumbers=");
-        fy1.vv(sbRr, this.e, ", rankFade=", this.f, ", rankThin=");
-        sbRr.append(this.g);
-        sbRr.append(", panelScale=");
-        sbRr.append(this.h);
-        sbRr.append(", panelFont=");
-        fy1.uu(sbRr, this.ii, ", panelTheme=", this.jj, ", panelBottom=");
-        fy1.vv(sbRr, this.kk, ", showLabel=", this.ll, ", showThinking=");
-        return fy1.qq(sbRr, this.mm, ")");
-    }
-
-    public /* synthetic */ tf1() {
-        this(0, 100, 100, 0, true, true, false, 100, 0, 0, false, true, true);
+    @Override // android.widget.BaseAdapter, android.widget.ListAdapter
+    public final boolean isEnabled(int i) {
+        return ((List) this.a.c).get(i) instanceof pf1;
     }
 }

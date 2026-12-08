@@ -1,187 +1,149 @@
 .class public final synthetic Ldw1;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Lgk0;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
 .field public final synthetic c:B
 
-.field public final synthetic d:Ljw1;
-
-.field public final synthetic e:Lmo1;
-
-.field public final synthetic f:Ljava/util/ArrayList;
+.field public final synthetic d:Lpw1;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljw1;Lmo1;Ljava/util/ArrayList;B)V
+.method public synthetic constructor <init>(Lpw1;B)V
     .locals 0
 
     .line 1
-    iput-byte p4, p0, Ldw1;->c:B
+    iput-byte p2, p0, Ldw1;->c:B
 
     .line 2
     .line 3
-    iput-object p1, p0, Ldw1;->d:Ljw1;
+    iput-object p1, p0, Ldw1;->d:Lpw1;
 
     .line 4
     .line 5
-    iput-object p2, p0, Ldw1;->e:Lmo1;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
     .line 7
-    iput-object p3, p0, Ldw1;->f:Ljava/util/ArrayList;
-
     .line 8
-    .line 9
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 10
-    .line 11
-    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Ljava/lang/Object;
-    .locals 6
+.method public final run()V
+    .locals 1
 
     .line 1
     iget-byte v0, p0, Ldw1;->c:B
 
     .line 2
     .line 3
-    sget-object v1, Lzb2;->a:Lzb2;
+    iget-object p0, p0, Ldw1;->d:Lpw1;
 
     .line 4
     .line 5
-    iget-object v2, p0, Ldw1;->f:Ljava/util/ArrayList;
+    packed-switch v0, :pswitch_data_0
 
     .line 6
     .line 7
-    iget-object v3, p0, Ldw1;->e:Lmo1;
-
     .line 8
-    .line 9
-    iget-object p0, p0, Ldw1;->d:Ljw1;
+    invoke-virtual {p0}, Lpw1;->ii()V
 
+    .line 9
     .line 10
     .line 11
-    packed-switch v0, :pswitch_data_0
+    return-void
 
     .line 12
+    :pswitch_0
+    invoke-virtual {p0}, Lpw1;->ii()V
+
     .line 13
     .line 14
-    iget-object v0, v3, Lmo1;->c:Landroid/widget/TextView;
-
     .line 15
+    return-void
+
     .line 16
-    sget-object v3, Lti1;->a:Ljava/util/List;
+    :pswitch_1
+    invoke-virtual {p0}, Lpw1;->ii()V
 
     .line 17
     .line 18
-    iget-object p0, p0, Ljw1;->e:Landroid/content/SharedPreferences;
-
     .line 19
+    return-void
+
     .line 20
-    const-string v4, "playedAs"
+    :pswitch_2
+    invoke-virtual {p0}, Lpw1;->nn()V
 
     .line 21
     .line 22
-    const/4 v5, 0x0
-
     .line 23
-    invoke-interface {p0, v4, v5}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    return-void
 
     .line 24
+    :pswitch_3
+    invoke-virtual {p0}, Lpw1;->nn()V
+
     .line 25
     .line 26
-    move-result-object p0
-
     .line 27
-    invoke-static {p0}, Lti1;->b(Ljava/lang/String;)Ljava/lang/String;
+    return-void
 
     .line 28
+    :pswitch_4
+    invoke-virtual {p0}, Lpw1;->nn()V
+
     .line 29
     .line 30
-    move-result-object p0
-
     .line 31
-    invoke-interface {v3, p0}, Ljava/util/List;->indexOf(Ljava/lang/Object;)I
+    return-void
 
     .line 32
+    :pswitch_5
+    invoke-virtual {p0}, Lpw1;->ii()V
+
     .line 33
     .line 34
-    move-result p0
-
     .line 35
-    invoke-virtual {v2, p0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    return-void
 
     .line 36
+    :pswitch_6
+    invoke-virtual {p0}, Lpw1;->ii()V
+
     .line 37
     .line 38
-    move-result-object p0
-
     .line 39
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    return-void
 
     .line 40
+    :pswitch_7
+    invoke-virtual {p0}, Lpw1;->ii()V
+
     .line 41
     .line 42
-    check-cast p0, Ljava/lang/CharSequence;
-
     .line 43
+    return-void
+
     .line 44
-    invoke-static {v0, p0}, Ljw1;->kk(Landroid/widget/TextView;Ljava/lang/CharSequence;)V
-
-    .line 45
-    .line 46
-    .line 47
-    return-object v1
-
-    .line 48
-    :pswitch_0
-    iget-object v0, v3, Lmo1;->c:Landroid/widget/TextView;
-
-    .line 49
-    .line 50
-    invoke-static {p0}, Ljw1;->pp(Ljw1;)I
-
-    .line 51
-    .line 52
-    .line 53
-    move-result p0
-
-    .line 54
-    invoke-virtual {v2, p0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 55
-    .line 56
-    .line 57
-    move-result-object p0
-
-    .line 58
-    check-cast p0, Ljava/lang/CharSequence;
-
-    .line 59
-    .line 60
-    invoke-static {v0, p0}, Ljw1;->kk(Landroid/widget/TextView;Ljava/lang/CharSequence;)V
-
-    .line 61
-    .line 62
-    .line 63
-    return-object v1
-
-    .line 64
     nop
 
-    .line 65
+    .line 45
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_7
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

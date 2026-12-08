@@ -1,6 +1,6 @@
 .class public Lcom/google/android/material/snackbar/BaseTransientBottomBar$Behavior;
 .super Lcom/google/android/material/behavior/SwipeDismissBehavior;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # annotations
@@ -14,7 +14,7 @@
 
 
 # instance fields
-.field public final ii:Lag;
+.field public final ii:Lcg;
 
 
 # direct methods
@@ -27,7 +27,7 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lag;
+    new-instance v0, Lcg;
 
     .line 5
     .line 6
@@ -35,7 +35,7 @@
 
     .line 7
     .line 8
-    invoke-direct {v0, v1}, Lag;-><init>(B)V
+    invoke-direct {v0, v1}, Lcg;-><init>(B)V
 
     .line 9
     .line 10
@@ -65,7 +65,7 @@
 
     .line 23
     .line 24
-    iput-object v0, p0, Lcom/google/android/material/snackbar/BaseTransientBottomBar$Behavior;->ii:Lag;
+    iput-object v0, p0, Lcom/google/android/material/snackbar/BaseTransientBottomBar$Behavior;->ii:Lcg;
 
     .line 25
     .line 26
@@ -78,7 +78,7 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/snackbar/BaseTransientBottomBar$Behavior;->ii:Lag;
+    iget-object v0, p0, Lcom/google/android/material/snackbar/BaseTransientBottomBar$Behavior;->ii:Lcg;
 
     .line 2
     .line 3
@@ -114,7 +114,7 @@
     .line 17
     .line 18
     :cond_0
-    invoke-static {}, La42;->mm()La42;
+    invoke-static {}, Lq42;->mm()Lq42;
 
     .line 19
     .line 20
@@ -122,15 +122,15 @@
     move-result-object v1
 
     .line 22
-    iget-object v0, v0, Lag;->d:Ljava/lang/Object;
+    iget-object v0, v0, Lcg;->d:Ljava/lang/Object;
 
     .line 23
     .line 24
-    check-cast v0, Lpd;
+    check-cast v0, Lrd;
 
     .line 25
     .line 26
-    invoke-virtual {v1, v0}, La42;->yy(Lpd;)V
+    invoke-virtual {v1, v0}, Lq42;->yy(Lrd;)V
 
     .line 27
     .line 28
@@ -173,7 +173,7 @@
 
     .line 45
     .line 46
-    invoke-static {}, La42;->mm()La42;
+    invoke-static {}, Lq42;->mm()Lq42;
 
     .line 47
     .line 48
@@ -181,15 +181,15 @@
     move-result-object v1
 
     .line 50
-    iget-object v0, v0, Lag;->d:Ljava/lang/Object;
+    iget-object v0, v0, Lcg;->d:Ljava/lang/Object;
 
     .line 51
     .line 52
-    check-cast v0, Lpd;
+    check-cast v0, Lrd;
 
     .line 53
     .line 54
-    invoke-virtual {v1, v0}, La42;->vv(Lpd;)V
+    invoke-virtual {v1, v0}, Lq42;->vv(Lrd;)V
 
     .line 55
     .line 56
@@ -211,7 +211,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/snackbar/BaseTransientBottomBar$Behavior;->ii:Lag;
+    iget-object p0, p0, Lcom/google/android/material/snackbar/BaseTransientBottomBar$Behavior;->ii:Lcg;
 
     .line 2
     .line 3
@@ -220,7 +220,7 @@
     .line 4
     .line 5
     .line 6
-    instance-of p0, p1, Lsd;
+    instance-of p0, p1, Lud;
 
     .line 7
     .line 8

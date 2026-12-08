@@ -1,133 +1,40 @@
-.class public abstract Lnf2;
+.class public interface abstract Lnf2;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# static fields
-.field public static final synthetic a:I
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 1
+# virtual methods
+.method public a(Ljava/lang/Class;)Llf2;
+    .locals 0
 
     .line 1
-    const-string v0, "WakeLocks"
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
 
     .line 2
     .line 3
-    invoke-static {v0}, Lxx0;->d(Ljava/lang/String;)Ljava/lang/String;
+    const-string p1, "`Factory.create(String, CreationExtras)` is not implemented. You may need to override the method and provide a custom implementation. Note that using `Factory.create(String)` is not supported and considered an error."
 
     .line 4
     .line 5
-    .line 6
-    return-void
-.end method
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
 
-.method public static final a(Landroid/content/Context;Ljava/lang/String;)Landroid/os/PowerManager$WakeLock;
-    .locals 2
-
-    .line 1
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-virtual {p0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
-
-    .line 5
     .line 6
     .line 7
-    move-result-object p0
-
     .line 8
-    const-string v0, "power"
-
-    .line 9
-    .line 10
-    invoke-virtual {p0, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object p0
-
-    .line 14
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 15
-    .line 16
-    .line 17
-    check-cast p0, Landroid/os/PowerManager;
-
-    .line 18
-    .line 19
-    const-string v0, "WorkManager: "
-
-    .line 20
-    .line 21
-    invoke-virtual {v0, p1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object p1
-
-    .line 25
-    const/4 v0, 0x1
-
-    .line 26
-    invoke-virtual {p0, v0, p1}, Landroid/os/PowerManager;->newWakeLock(ILjava/lang/String;)Landroid/os/PowerManager$WakeLock;
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-object p0
-
-    .line 30
-    sget-object v0, Lof2;->a:Lof2;
-
-    .line 31
-    .line 32
-    monitor-enter v0
-
-    .line 33
-    :try_start_0
-    sget-object v1, Lof2;->b:Ljava/util/WeakHashMap;
-
-    .line 34
-    .line 35
-    invoke-virtual {v1, p0, p1}, Ljava/util/WeakHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 36
-    .line 37
-    .line 38
-    move-result-object p1
-
-    .line 39
-    check-cast p1, Ljava/lang/String;
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 40
-    .line 41
-    monitor-exit v0
-
-    .line 42
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 43
-    .line 44
-    .line 45
-    return-object p0
-
-    .line 46
-    :catchall_0
-    move-exception p0
-
-    .line 47
-    monitor-exit v0
-
-    .line 48
     throw p0
+.end method
+
+.method public b(Ljava/lang/Class;Ls51;)Llf2;
+    .locals 0
+
+    .line 1
+    invoke-interface {p0, p1}, Lnf2;->a(Ljava/lang/Class;)Llf2;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
 .end method

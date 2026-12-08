@@ -1,12 +1,11 @@
 {
-  "version": "1.1.1",
-  "versionCode": 4,
-  "upstream": "2.2.13 (87)",
-  "file": "khod-1.1.1-arm64.apk",
-  "sha256": "4458b66c3e8ad7d21ba40c78df723582d4f44077c421e2507e1790ba31daa664",
-  "bytes": 20344473,
+  "version": "1.2.0",
+  "versionCode": 5,
+  "upstream": "2.3.1 (91)",
+  "file": "khod-1.2.0-arm64.apk",
+  "bytes": 20364953,
+  "sha256": "d77753963dab4e3d59fa0637da210cb3b6e90946c5991e61e5f2710896f357a0",
   "static_checks": "passed",
-  "runtime_test": "user confirmed 1.1.0 overall functioning; new fixes await phone check",
-  "certificate_sha256": "7b1325a77e1ea4b5616accddbd71e6bd6fbc3e243cb63fbfb07f5393fb418a6f",
-  "crop_action_highlight": "selected=false; crop data/callback preserved"
+  "runtime_test": "installed over 1.1.1; cold start/settings/depth18/draughts settings passed; see runtime-1.2.0.json for limits",
+  "certificate_sha256": "7b1325a77e1ea4b5616accddbd71e6bd6fbc3e243cb63fbfb07f5393fb418a6f"
 }

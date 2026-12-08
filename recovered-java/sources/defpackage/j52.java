@@ -1,18 +1,34 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public interface j52 {
-    void a(g52 g52Var, y52 y52Var, boolean z);
+public final class j52 {
+    public final int a;
+    public final int b;
+    public final int c;
 
-    default boolean b(g52 g52Var, y52 y52Var) {
-        y52Var.getClass();
-        return true;
+    public j52(int i, int i2, int i3) {
+        this.a = i;
+        this.b = i2;
+        this.c = i3;
     }
 
-    default String g(g52 g52Var, String str) {
-        return str;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof j52)) {
+            return false;
+        }
+        j52 j52Var = (j52) obj;
+        return this.a == j52Var.a && this.b == j52Var.b && this.c == j52Var.c;
     }
 
-    void h(r40 r40Var, int i);
+    public final int hashCode() {
+        return Integer.hashCode(this.c) + vj0.d(this.b, Integer.hashCode(this.a) * 31, 31);
+    }
+
+    public final String toString() {
+        return vj0.pp(vj0.rr("Visit(sec=", this.a, ", taps=", this.b, ", misses="), this.c, ")");
+    }
 }

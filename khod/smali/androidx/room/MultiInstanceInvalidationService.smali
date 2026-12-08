@@ -1,6 +1,6 @@
 .class public final Landroidx/room/MultiInstanceInvalidationService;
 .super Landroid/app/Service;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
@@ -8,9 +8,9 @@
 
 .field public final d:Ljava/util/LinkedHashMap;
 
-.field public final e:Li51;
+.field public final e:Ln51;
 
-.field public final f:Lh51;
+.field public final f:Lm51;
 
 
 # direct methods
@@ -36,29 +36,29 @@
 
     .line 10
     .line 11
-    new-instance v0, Li51;
+    new-instance v0, Ln51;
 
     .line 12
     .line 13
-    invoke-direct {v0, p0}, Li51;-><init>(Landroidx/room/MultiInstanceInvalidationService;)V
+    invoke-direct {v0, p0}, Ln51;-><init>(Landroidx/room/MultiInstanceInvalidationService;)V
 
     .line 14
     .line 15
     .line 16
-    iput-object v0, p0, Landroidx/room/MultiInstanceInvalidationService;->e:Li51;
+    iput-object v0, p0, Landroidx/room/MultiInstanceInvalidationService;->e:Ln51;
 
     .line 17
     .line 18
-    new-instance v0, Lh51;
+    new-instance v0, Lm51;
 
     .line 19
     .line 20
-    invoke-direct {v0, p0}, Lh51;-><init>(Landroidx/room/MultiInstanceInvalidationService;)V
+    invoke-direct {v0, p0}, Lm51;-><init>(Landroidx/room/MultiInstanceInvalidationService;)V
 
     .line 21
     .line 22
     .line 23
-    iput-object v0, p0, Landroidx/room/MultiInstanceInvalidationService;->f:Lh51;
+    iput-object v0, p0, Landroidx/room/MultiInstanceInvalidationService;->f:Lm51;
 
     .line 24
     .line 25
@@ -76,7 +76,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object p0, p0, Landroidx/room/MultiInstanceInvalidationService;->f:Lh51;
+    iget-object p0, p0, Landroidx/room/MultiInstanceInvalidationService;->f:Lm51;
 
     .line 5
     .line 6

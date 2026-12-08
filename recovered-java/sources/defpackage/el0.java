@@ -1,52 +1,73 @@
 package defpackage;
 
-import java.util.List;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class el0 {
-    public final String a;
-    public final String b;
-    public final fl0 c;
-    public final List d;
-    public final int e;
-    public final boolean f;
+public abstract class el0 extends wm implements dl0, ds0, cl0 {
+    public final byte ii;
 
-    public el0(String str, String str2, fl0 fl0Var, List list, int i, boolean z) {
-        fl0Var.getClass();
-        this.a = str;
-        this.b = str2;
-        this.c = fl0Var;
-        this.d = list;
-        this.e = i;
-        this.f = z;
+    /* JADX WARN: Multi-variable type inference failed */
+    public el0(int i, Object obj, Class cls, String str, String str2, int i2) {
+        super(obj, cls, str, str2, (i2 & 1) == 1);
+        this.ii = i;
     }
 
+    @Override // defpackage.dl0
+    public final int b() {
+        return this.ii;
+    }
+
+    public final ds0 d() {
+        jq1.a.getClass();
+        return this;
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Type inference failed for: r2v11 */
+    /* JADX WARN: Type inference failed for: r2v3 */
+    /* JADX WARN: Type inference failed for: r2v4, types: [java.lang.Object] */
+    /* JADX WARN: Type inference failed for: r3v0, types: [java.lang.Object] */
     public final boolean equals(Object obj) {
-        if (this == obj) {
+        ?? r2;
+        if (obj == this) {
             return true;
+        }
+        if (obj instanceof el0) {
+            el0 el0Var = (el0) obj;
+            return this.f.equals(el0Var.f) && this.g.equals(el0Var.g) && zq0.a(this.d, el0Var.d) && zq0.a(c(), el0Var.c());
         }
         if (!(obj instanceof el0)) {
             return false;
         }
-        el0 el0Var = (el0) obj;
-        return yq0.a(this.a, el0Var.a) && yq0.a(this.b, el0Var.b) && this.c == el0Var.c && yq0.a(this.d, el0Var.d) && this.e == el0Var.e && this.f == el0Var.f;
+        ds0 ds0Var = this.c;
+        if (ds0Var == null) {
+            d();
+            this.c = this;
+            this = this;
+        } else {
+            r2 = ds0Var;
+        }
+        return obj.equals(r2);
     }
 
     public final int hashCode() {
-        return Boolean.hashCode(this.f) + uj0.d(this.e, uj0.g((this.c.hashCode() + uj0.f(this.a.hashCode() * 31, 31, this.b)) * 31, 31, this.d), 31);
+        return this.g.hashCode() + vj0.f(c() == null ? 0 : c().hashCode() * 31, 31, this.f);
     }
 
     public final String toString() {
-        StringBuilder sbSs = uj0.ss("App(key=", this.a, ", platform=", this.b, ", game=");
-        sbSs.append(this.c);
-        sbSs.append(", packages=");
-        sbSs.append(this.d);
-        sbSs.append(", name=");
-        sbSs.append(this.e);
-        sbSs.append(", screenRead=");
-        sbSs.append(this.f);
-        sbSs.append(")");
-        return sbSs.toString();
+        ds0 ds0Var = this.c;
+        if (ds0Var == null) {
+            d();
+            this.c = this;
+            ds0Var = this;
+        }
+        if (ds0Var != this) {
+            return ds0Var.toString();
+        }
+        String str = this.f;
+        return "<init>".equals(str) ? "constructor (Kotlin reflection is not available)" : ty1.mm("function ", str, " (Kotlin reflection is not available)");
+    }
+
+    public el0(int i, Class cls, String str, String str2, int i2) {
+        this(i, vm.c, cls, str, str2, i2);
     }
 }

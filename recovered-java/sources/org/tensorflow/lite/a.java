@@ -1,19 +1,19 @@
 package org.tensorflow.lite;
 
-import defpackage.l72;
-import defpackage.m40;
-import defpackage.wq0;
+import defpackage.b82;
+import defpackage.n40;
+import defpackage.xq0;
 import java.io.IOException;
 import java.nio.ByteBuffer;
 import java.util.HashMap;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class a implements AutoCloseable {
     public NativeInterpreterWrapperExperimental c;
 
-    public a(ByteBuffer byteBuffer, wq0 wq0Var) {
-        this.c = new NativeInterpreterWrapperExperimental(byteBuffer, wq0Var);
+    public a(ByteBuffer byteBuffer, xq0 xq0Var) {
+        this.c = new NativeInterpreterWrapperExperimental(byteBuffer, xq0Var);
         e();
         this.c.g();
     }
@@ -36,10 +36,10 @@ public final class a implements AutoCloseable {
         if (this.c != null) {
             return;
         }
-        m40.f("Internal error: The Interpreter has already been closed.");
+        n40.f("Internal error: The Interpreter has already been closed.");
     }
 
-    public final l72 f() {
+    public final b82 f() {
         e();
         return this.c.e(0);
     }
@@ -52,7 +52,7 @@ public final class a implements AutoCloseable {
         }
     }
 
-    public final l72 g(int i) {
+    public final b82 g(int i) {
         e();
         return this.c.f(i);
     }

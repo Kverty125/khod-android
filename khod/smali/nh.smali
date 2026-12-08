@@ -1,20 +1,24 @@
 .class public final Lnh;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
 .field public final a:F
 
-.field public final b:I
+.field public final b:F
 
-.field public final c:I
+.field public final c:F
 
 .field public final d:I
 
+.field public final e:I
+
+.field public final f:Z
+
 
 # direct methods
-.method public constructor <init>(FIII)V
+.method public constructor <init>(FFFIIZ)V
     .locals 0
 
     .line 1
@@ -27,11 +31,11 @@
 
     .line 5
     .line 6
-    iput p2, p0, Lnh;->b:I
+    iput p2, p0, Lnh;->b:F
 
     .line 7
     .line 8
-    iput p3, p0, Lnh;->c:I
+    iput p3, p0, Lnh;->c:F
 
     .line 9
     .line 10
@@ -39,5 +43,13 @@
 
     .line 11
     .line 12
+    iput p5, p0, Lnh;->e:I
+
+    .line 13
+    .line 14
+    iput-boolean p6, p0, Lnh;->f:Z
+
+    .line 15
+    .line 16
     return-void
 .end method

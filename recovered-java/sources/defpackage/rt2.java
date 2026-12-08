@@ -1,115 +1,51 @@
 package defpackage;
 
-import android.content.Context;
-import android.content.Intent;
-import android.content.pm.PackageManager;
-import android.content.pm.Signature;
-import android.os.Build;
-import android.os.Bundle;
-import android.util.Base64;
-import android.util.Log;
-import java.security.MessageDigest;
-import java.security.NoSuchAlgorithmException;
-import java.util.HashMap;
-import java.util.Map;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class rt2 {
-    public static final on e = new on("AppUpdateService", (byte) 8);
-    public static final Intent f = new Intent("com.google.android.play.core.install.BIND_UPDATE_SERVICE").setPackage("com.android.vending");
-    public final cu2 a;
-    public final String b;
-    public final Context c;
-    public final vt2 d;
+public final class rt2 extends hr2 {
+    private static final rt2 zzb;
+    private int zzd;
+    private bt2 zze;
+    private long zzf;
 
-    public rt2(Context context, vt2 vt2Var) {
-        String strEncodeToString;
-        this.b = context.getPackageName();
-        this.c = context;
-        this.d = vt2Var;
-        on onVar = jm2.a;
-        try {
-            if (context.getPackageManager().getApplicationInfo("com.android.vending", 0).enabled) {
-                Signature[] signatureArr = context.getPackageManager().getPackageInfo("com.android.vending", 64).signatures;
-                if (signatureArr == null || (signatureArr.length) == 0) {
-                    on onVar2 = jm2.a;
-                    Object[] objArr = new Object[0];
-                    onVar2.getClass();
-                    if (Log.isLoggable("PlayCore", 5)) {
-                        on.jj(onVar2.d, "Phonesky package is not signed -- possibly self-built package. Could not verify.", objArr);
-                        return;
-                    }
-                    return;
-                }
-                for (Signature signature : signatureArr) {
-                    byte[] byteArray = signature.toByteArray();
-                    try {
-                        MessageDigest messageDigest = MessageDigest.getInstance("SHA-256");
-                        messageDigest.update(byteArray);
-                        strEncodeToString = Base64.encodeToString(messageDigest.digest(), 11);
-                    } catch (NoSuchAlgorithmException unused) {
-                        strEncodeToString = "";
-                    }
-                    if (!"8P1sW0EPJcslw7UzRsiXL64w-O50Ed-RBICtay1g24M".equals(strEncodeToString)) {
-                        String str = Build.TAGS;
-                        if ((!str.contains("dev-keys") && !str.contains("test-keys")) || !"GXWy8XF3vIml3_MfnmSmyuKBpT3B0dWbHRR_4cgq-gA".equals(strEncodeToString)) {
-                        }
-                    }
-                    Context applicationContext = context.getApplicationContext();
-                    this.a = new cu2(applicationContext != null ? applicationContext : context, e, f);
-                    return;
-                }
-            }
-        } catch (PackageManager.NameNotFoundException unused2) {
-        }
+    static {
+        rt2 rt2Var = new rt2();
+        zzb = rt2Var;
+        hr2.f(rt2.class, rt2Var);
     }
 
-    public static Bundle a(rt2 rt2Var, String str) {
-        Integer numValueOf;
-        Bundle bundle = new Bundle();
-        bundle.putAll(b());
-        bundle.putString("package.name", str);
-        try {
-            numValueOf = Integer.valueOf(rt2Var.c.getPackageManager().getPackageInfo(rt2Var.c.getPackageName(), 0).versionCode);
-        } catch (PackageManager.NameNotFoundException unused) {
-            Object[] objArr = new Object[0];
-            on onVar = e;
-            onVar.getClass();
-            if (Log.isLoggable("PlayCore", 6)) {
-                Log.e("PlayCore", on.jj(onVar.d, "The current version of the app could not be retrieved", objArr));
-            }
-            numValueOf = null;
-        }
-        if (numValueOf != null) {
-            bundle.putInt("app.version.code", numValueOf.intValue());
-        }
-        return bundle;
+    public static qt2 pp() {
+        return (qt2) zzb.kk();
     }
 
-    public static Bundle b() {
-        Map map;
-        Bundle bundle = new Bundle();
-        Bundle bundle2 = new Bundle();
-        HashMap map2 = or2.a;
-        synchronized (or2.class) {
-            HashMap map3 = or2.a;
-            if (!map3.containsKey("app_update")) {
-                HashMap map4 = new HashMap();
-                map4.put("java", 11004);
-                map3.put("app_update", map4);
-            }
-            map = (Map) map3.get("app_update");
+    public static /* synthetic */ void qq(rt2 rt2Var, bt2 bt2Var) {
+        rt2Var.zze = bt2Var;
+        rt2Var.zzd |= 1;
+    }
+
+    public static /* synthetic */ void rr(rt2 rt2Var, long j) {
+        rt2Var.zzd |= 2;
+        rt2Var.zzf = j;
+    }
+
+    @Override // defpackage.hr2
+    public final Object jj(int i) {
+        int i2 = i - 1;
+        if (i2 == 0) {
+            return (byte) 1;
         }
-        bundle2.putInt("playcore_version_code", ((Integer) map.get("java")).intValue());
-        if (map.containsKey("native")) {
-            bundle2.putInt("playcore_native_version", ((Integer) map.get("native")).intValue());
+        if (i2 == 2) {
+            return new fs2(zzb, "\u0004\u0002\u0000\u0001\u0001\u0002\u0002\u0000\u0000\u0000\u0001ဉ\u0000\u0002ဂ\u0001", new Object[]{"zzd", "zze", "zzf"});
         }
-        if (map.containsKey("unity")) {
-            bundle2.putInt("playcore_unity_version", ((Integer) map.get("unity")).intValue());
+        if (i2 == 3) {
+            return new rt2();
         }
-        bundle.putAll(bundle2);
-        bundle.putInt("playcore.version.code", 11004);
-        return bundle;
+        if (i2 == 4) {
+            return new qt2(zzb);
+        }
+        if (i2 == 5) {
+            return zzb;
+        }
+        throw null;
     }
 }

@@ -1,32 +1,27 @@
 package defpackage;
 
-import androidx.work.impl.foreground.SystemForegroundService;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class v32 implements Runnable {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ int d;
-    public final /* synthetic */ Object e;
+public abstract class v32 extends u10 implements dl0 {
+    public final byte f;
 
-    public /* synthetic */ v32(Object obj, int i, byte b) {
-        this.c = b;
-        this.e = obj;
-        this.d = i;
+    /* JADX WARN: Multi-variable type inference failed */
+    public v32(int i, t10 t10Var) {
+        super(t10Var);
+        this.f = i;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.c;
-        int i = this.d;
-        Object obj = this.e;
-        switch (b) {
-            case 0:
-                ((SystemForegroundService) obj).g.cancel(i);
-                break;
-            default:
-                ((il2) obj).ii(i);
-                break;
+    @Override // defpackage.dl0
+    public final int b() {
+        return this.f;
+    }
+
+    @Override // defpackage.id
+    public final String toString() {
+        if (this.c != null) {
+            return super.toString();
         }
+        jq1.a.getClass();
+        return kq1.a(this);
     }
 }

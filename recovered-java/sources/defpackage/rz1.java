@@ -1,41 +1,28 @@
 package defpackage;
 
-import java.time.LocalDate;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class rz1 {
-    public final LocalDate a;
-    public final LocalDate b;
-    public final int c;
+public final class rz1 extends u10 {
+    public sz1 f;
+    public jh0 g;
+    public tz1 h;
+    public xr0 ii;
+    public Object jj;
+    public /* synthetic */ Object kk;
+    public final /* synthetic */ sz1 ll;
+    public int mm;
 
-    public rz1(LocalDate localDate, LocalDate localDate2, int i) {
-        this.a = localDate;
-        this.b = localDate2;
-        this.c = i;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public rz1(sz1 sz1Var, u10 u10Var) {
+        super(u10Var);
+        this.ll = sz1Var;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof rz1)) {
-            return false;
-        }
-        rz1 rz1Var = (rz1) obj;
-        return this.a.equals(rz1Var.a) && this.b.equals(rz1Var.b) && this.c == rz1Var.c;
-    }
-
-    public final int hashCode() {
-        return Integer.hashCode(this.c) + ((this.b.hashCode() + (this.a.hashCode() * 31)) * 31);
-    }
-
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("ActivityBucket(start=");
-        sb.append(this.a);
-        sb.append(", end=");
-        sb.append(this.b);
-        sb.append(", games=");
-        return uj0.pp(sb, this.c, ")");
+    @Override // defpackage.id
+    public final Object kk(Object obj) throws Throwable {
+        this.kk = obj;
+        this.mm |= Integer.MIN_VALUE;
+        this.ll.a(null, this);
+        return x20.c;
     }
 }

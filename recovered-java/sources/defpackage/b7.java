@@ -1,20 +1,24 @@
 package defpackage;
 
+import android.text.Layout;
 import android.text.StaticLayout;
-import android.text.TextDirectionHeuristic;
-import android.text.TextDirectionHeuristics;
+import android.text.TextPaint;
 import android.widget.TextView;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public class b7 extends d7 {
-    @Override // defpackage.d7
-    public void a(StaticLayout.Builder builder, TextView textView) {
-        Object objInvoke = TextDirectionHeuristics.FIRSTSTRONG_LTR;
-        try {
-            objInvoke = e7.d("getTextDirectionHeuristic").invoke(textView, null);
-        } catch (Exception unused) {
+public abstract class b7 {
+    public static StaticLayout a(CharSequence charSequence, Layout.Alignment alignment, int i, int i2, TextView textView, TextPaint textPaint, e7 e7Var) {
+        StaticLayout.Builder builderObtain = StaticLayout.Builder.obtain(charSequence, 0, charSequence.length(), textPaint, i);
+        StaticLayout.Builder hyphenationFrequency = builderObtain.setAlignment(alignment).setLineSpacing(textView.getLineSpacingExtra(), textView.getLineSpacingMultiplier()).setIncludePad(textView.getIncludeFontPadding()).setBreakStrategy(textView.getBreakStrategy()).setHyphenationFrequency(textView.getHyphenationFrequency());
+        if (i2 == -1) {
+            i2 = Integer.MAX_VALUE;
         }
-        builder.setTextDirection((TextDirectionHeuristic) objInvoke);
+        hyphenationFrequency.setMaxLines(i2);
+        try {
+            e7Var.a(builderObtain, textView);
+        } catch (ClassCastException unused) {
+        }
+        return builderObtain.build();
     }
 }

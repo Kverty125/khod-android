@@ -1,198 +1,228 @@
-.class public final Lop2;
-.super Lnq2;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final synthetic Lop2;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
-
-# static fields
-.field private static final zzb:Lop2;
+# interfaces
+.implements Ljava/security/PrivilegedExceptionAction;
 
 
 # instance fields
-.field private zzd:I
-
-.field private zze:Lvp2;
-
-.field private zzf:Lvp2;
-
-.field private zzg:I
+.field public final synthetic a:B
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public synthetic constructor <init>(B)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lop2;
+    iput-byte p1, p0, Lop2;->a:B
 
     .line 2
     .line 3
-    invoke-direct {v0}, Lnq2;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
     .line 6
-    sput-object v0, Lop2;->zzb:Lop2;
-
-    .line 7
-    .line 8
-    const-class v1, Lop2;
-
-    .line 9
-    .line 10
-    invoke-static {v1, v0}, Lnq2;->f(Ljava/lang/Class;Lnq2;)V
-
-    .line 11
-    .line 12
-    .line 13
     return-void
 .end method
 
 
 # virtual methods
-.method public final jj(I)Ljava/lang/Object;
-    .locals 3
+.method public final run()Ljava/lang/Object;
+    .locals 7
 
     .line 1
-    add-int/lit8 p1, p1, -0x1
+    iget-byte p0, p0, Lop2;->a:B
 
     .line 2
     .line 3
-    if-eqz p1, :cond_4
+    const/4 v0, 0x0
 
     .line 4
-    .line 5
-    const/4 p0, 0x2
+    const-class v1, Lsun/misc/Unsafe;
 
+    .line 5
     .line 6
-    if-eq p1, p0, :cond_3
+    const/4 v2, 0x1
 
     .line 7
+    const/4 v3, 0x0
+
     .line 8
-    const/4 p0, 0x3
+    packed-switch p0, :pswitch_data_0
 
     .line 9
-    if-eq p1, p0, :cond_2
-
     .line 10
     .line 11
-    const/4 p0, 0x4
+    invoke-virtual {v1}, Ljava/lang/Class;->getDeclaredFields()[Ljava/lang/reflect/Field;
 
     .line 12
-    if-eq p1, p0, :cond_1
-
     .line 13
     .line 14
-    const/4 p0, 0x5
+    move-result-object p0
 
     .line 15
-    if-ne p1, p0, :cond_0
+    array-length v4, p0
 
     .line 16
+    :goto_0
+    if-ge v0, v4, :cond_1
+
     .line 17
-    sget-object p0, Lop2;->zzb:Lop2;
-
     .line 18
-    .line 19
-    return-object p0
+    aget-object v5, p0, v0
 
+    .line 19
     .line 20
-    :cond_0
-    const/4 p0, 0x0
+    invoke-virtual {v5, v2}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
 
     .line 21
-    throw p0
-
     .line 22
-    :cond_1
-    new-instance p0, Lmp2;
-
     .line 23
-    .line 24
-    sget-object p1, Lop2;->zzb:Lop2;
+    invoke-virtual {v5, v3}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 24
     .line 25
     .line 26
-    invoke-direct {p0, p1}, Lmq2;-><init>(Lnq2;)V
+    move-result-object v5
 
     .line 27
+    invoke-virtual {v1, v5}, Ljava/lang/Class;->isInstance(Ljava/lang/Object;)Z
+
     .line 28
     .line 29
-    return-object p0
-
     .line 30
-    :cond_2
-    new-instance p0, Lop2;
+    move-result v6
 
     .line 31
-    .line 32
-    invoke-direct {p0}, Lnq2;-><init>()V
+    if-eqz v6, :cond_0
 
+    .line 32
     .line 33
+    invoke-virtual {v1, v5}, Ljava/lang/Class;->cast(Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 34
     .line 35
-    return-object p0
-
     .line 36
-    :cond_3
-    const-string p0, "zzg"
+    move-result-object p0
 
     .line 37
+    move-object v3, p0
+
     .line 38
-    sget-object p1, Lwp2;->b:Lwp2;
+    check-cast v3, Lsun/misc/Unsafe;
 
     .line 39
     .line 40
-    const-string v0, "zzd"
+    goto :goto_1
 
     .line 41
-    .line 42
-    const-string v1, "zze"
+    :cond_0
+    add-int/lit8 v0, v0, 0x1
 
+    .line 42
     .line 43
+    goto :goto_0
+
     .line 44
-    const-string v2, "zzf"
+    :cond_1
+    :goto_1
+    return-object v3
 
     .line 45
-    .line 46
-    filled-new-array {v0, v1, v2, p0, p1}, [Ljava/lang/Object;
+    :pswitch_0
+    sget-object p0, Llp2;->f:Lsun/misc/Unsafe;
 
+    .line 46
     .line 47
+    invoke-virtual {v1}, Ljava/lang/Class;->getDeclaredFields()[Ljava/lang/reflect/Field;
+
     .line 48
     .line 49
+    .line 50
     move-result-object p0
 
-    .line 50
-    sget-object p1, Lop2;->zzb:Lop2;
-
     .line 51
+    array-length v4, p0
+
     .line 52
-    new-instance v0, Llr2;
+    :goto_2
+    if-ge v0, v4, :cond_3
 
     .line 53
     .line 54
-    const-string v1, "\u0004\u0003\u0000\u0001\u0001\u0003\u0003\u0000\u0000\u0000\u0001\u1009\u0000\u0002\u1009\u0001\u0003\u180c\u0002"
+    aget-object v5, p0, v0
 
     .line 55
     .line 56
-    invoke-direct {v0, p1, v1, p0}, Llr2;-><init>(Lxp2;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v5, v2}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
 
     .line 57
     .line 58
     .line 59
-    return-object v0
+    invoke-virtual {v5, v3}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 60
-    :cond_4
-    const/4 p0, 0x1
-
     .line 61
-    invoke-static {p0}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
-
     .line 62
+    move-result-object v5
+
     .line 63
+    invoke-virtual {v1, v5}, Ljava/lang/Class;->isInstance(Ljava/lang/Object;)Z
+
     .line 64
+    .line 65
+    .line 66
+    move-result v6
+
+    .line 67
+    if-eqz v6, :cond_2
+
+    .line 68
+    .line 69
+    invoke-virtual {v1, v5}, Ljava/lang/Class;->cast(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 70
+    .line 71
+    .line 72
     move-result-object p0
 
-    .line 65
+    .line 73
+    check-cast p0, Lsun/misc/Unsafe;
+
+    .line 74
+    .line 75
     return-object p0
+
+    .line 76
+    :cond_2
+    add-int/lit8 v0, v0, 0x1
+
+    .line 77
+    .line 78
+    goto :goto_2
+
+    .line 79
+    :cond_3
+    new-instance p0, Ljava/lang/NoSuchFieldError;
+
+    .line 80
+    .line 81
+    const-string v0, "the Unsafe"
+
+    .line 82
+    .line 83
+    invoke-direct {p0, v0}, Ljava/lang/NoSuchFieldError;-><init>(Ljava/lang/String;)V
+
+    .line 84
+    .line 85
+    .line 86
+    throw p0
+
+    .line 87
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -1,281 +1,171 @@
-.class public Lah2;
-.super Lwr;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final Lah2;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final ss:Landroid/view/WindowInsetsController;
-
-.field public final tt:Landroid/view/Window;
+.field public a:Lzg2;
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/Window;)V
-    .locals 1
+.method public constructor <init>(ILandroid/view/animation/Interpolator;J)V
+    .locals 2
 
     .line 1
-    invoke-static {p1}, Lnv1;->kk(Landroid/view/Window;)Landroid/view/WindowInsetsController;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 6
-    .line 7
-    .line 8
-    iput-object v0, p0, Lah2;->ss:Landroid/view/WindowInsetsController;
-
-    .line 9
-    .line 10
-    iput-object p1, p0, Lah2;->tt:Landroid/view/Window;
-
-    .line 11
-    .line 12
-    return-void
-.end method
-
-
-# virtual methods
-.method public final c2(Z)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lah2;->tt:Landroid/view/Window;
-
     .line 2
     .line 3
-    if-eqz p1, :cond_1
-
     .line 4
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
     .line 5
-    if-eqz v0, :cond_0
-
     .line 6
-    .line 7
-    invoke-virtual {v0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
+    const/16 v1, 0x1e
 
+    .line 7
     .line 8
+    if-lt v0, v1, :cond_0
+
     .line 9
     .line 10
-    move-result-object p1
+    new-instance v0, Lyg2;
 
     .line 11
-    invoke-virtual {p1}, Landroid/view/View;->getSystemUiVisibility()I
-
     .line 12
+    invoke-static {p1, p2, p3, p4}, Luv1;->ii(ILandroid/view/animation/Interpolator;J)Landroid/view/WindowInsetsAnimation;
+
     .line 13
     .line 14
-    move-result v0
-
     .line 15
-    or-int/lit8 v0, v0, 0x10
+    move-result-object p1
 
     .line 16
-    .line 17
-    invoke-virtual {p1, v0}, Landroid/view/View;->setSystemUiVisibility(I)V
+    invoke-direct {v0, p1}, Lyg2;-><init>(Landroid/view/WindowInsetsAnimation;)V
 
+    .line 17
     .line 18
     .line 19
-    .line 20
-    :cond_0
-    iget-object p0, p0, Lah2;->ss:Landroid/view/WindowInsetsController;
+    iput-object v0, p0, Lah2;->a:Lzg2;
 
+    .line 20
     .line 21
+    return-void
+
     .line 22
-    invoke-static {p0}, Lnv1;->yy(Landroid/view/WindowInsetsController;)V
+    :cond_0
+    new-instance v0, Lwg2;
 
     .line 23
     .line 24
+    invoke-direct {v0, p1, p2, p3, p4}, Lzg2;-><init>(ILandroid/view/animation/Interpolator;J)V
+
     .line 25
+    .line 26
+    .line 27
+    iput-object v0, p0, Lah2;->a:Lzg2;
+
+    .line 28
+    .line 29
+    return-void
+.end method
+
+.method public static a(Landroid/view/View;Lf30;)V
+    .locals 2
+
+    .line 1
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    .line 2
+    .line 3
+    const/16 v1, 0x1e
+
+    .line 4
+    .line 5
+    if-lt v0, v1, :cond_0
+
+    .line 6
+    .line 7
+    new-instance v0, Lxg2;
+
+    .line 8
+    .line 9
+    invoke-direct {v0, p1}, Lxg2;-><init>(Lf30;)V
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-static {p0, v0}, Luv1;->nn(Landroid/view/View;Lxg2;)V
+
+    .line 13
+    .line 14
+    .line 15
     return-void
 
+    .line 16
+    :cond_0
+    sget-object v0, Lwg2;->e:Landroid/view/animation/PathInterpolator;
+
+    .line 17
+    .line 18
+    new-instance v0, Lvg2;
+
+    .line 19
+    .line 20
+    invoke-direct {v0, p0, p1}, Lvg2;-><init>(Landroid/view/View;Lf30;)V
+
+    .line 21
+    .line 22
+    .line 23
+    const p1, 0x7f0a024a
+
+    .line 24
+    .line 25
     .line 26
-    :cond_1
-    if-eqz v0, :cond_2
+    invoke-virtual {p0, p1, v0}, Landroid/view/View;->setTag(ILjava/lang/Object;)V
 
     .line 27
     .line 28
-    invoke-virtual {v0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
-
     .line 29
+    const p1, 0x7f0a0240
+
     .line 30
     .line 31
-    move-result-object p1
-
     .line 32
-    invoke-virtual {p1}, Landroid/view/View;->getSystemUiVisibility()I
+    invoke-virtual {p0, p1}, Landroid/view/View;->getTag(I)Ljava/lang/Object;
 
     .line 33
     .line 34
     .line 35
-    move-result v0
+    move-result-object p1
 
     .line 36
-    and-int/lit8 v0, v0, -0x11
+    if-nez p1, :cond_1
 
     .line 37
     .line 38
-    invoke-virtual {p1, v0}, Landroid/view/View;->setSystemUiVisibility(I)V
+    const p1, 0x7f0a0241
 
     .line 39
     .line 40
     .line 41
-    :cond_2
-    iget-object p0, p0, Lah2;->ss:Landroid/view/WindowInsetsController;
+    invoke-virtual {p0, p1}, Landroid/view/View;->getTag(I)Ljava/lang/Object;
 
     .line 42
     .line 43
-    invoke-static {p0}, Lzg2;->c(Landroid/view/WindowInsetsController;)V
-
     .line 44
-    .line 45
-    .line 46
-    return-void
-.end method
-
-.method public final c3(Z)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lah2;->tt:Landroid/view/Window;
-
-    .line 2
-    .line 3
-    if-eqz p1, :cond_1
-
-    .line 4
-    .line 5
-    if-eqz v0, :cond_0
-
-    .line 6
-    .line 7
-    invoke-virtual {v0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
-
-    .line 8
-    .line 9
-    .line 10
     move-result-object p1
 
-    .line 11
-    invoke-virtual {p1}, Landroid/view/View;->getSystemUiVisibility()I
+    .line 45
+    if-nez p1, :cond_1
 
-    .line 12
-    .line 13
-    .line 14
-    move-result v0
+    .line 46
+    .line 47
+    invoke-virtual {p0, v0}, Landroid/view/View;->setOnApplyWindowInsetsListener(Landroid/view/View$OnApplyWindowInsetsListener;)V
 
-    .line 15
-    or-int/lit16 v0, v0, 0x2000
-
-    .line 16
-    .line 17
-    invoke-virtual {p1, v0}, Landroid/view/View;->setSystemUiVisibility(I)V
-
-    .line 18
-    .line 19
-    .line 20
-    :cond_0
-    iget-object p0, p0, Lah2;->ss:Landroid/view/WindowInsetsController;
-
-    .line 21
-    .line 22
-    invoke-static {p0}, Lnv1;->qq(Landroid/view/WindowInsetsController;)V
-
-    .line 23
-    .line 24
-    .line 25
-    return-void
-
-    .line 26
+    .line 48
+    .line 49
+    .line 50
     :cond_1
-    if-eqz v0, :cond_2
-
-    .line 27
-    .line 28
-    invoke-virtual {v0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
-
-    .line 29
-    .line 30
-    .line 31
-    move-result-object p1
-
-    .line 32
-    invoke-virtual {p1}, Landroid/view/View;->getSystemUiVisibility()I
-
-    .line 33
-    .line 34
-    .line 35
-    move-result v0
-
-    .line 36
-    and-int/lit16 v0, v0, -0x2001
-
-    .line 37
-    .line 38
-    invoke-virtual {p1, v0}, Landroid/view/View;->setSystemUiVisibility(I)V
-
-    .line 39
-    .line 40
-    .line 41
-    :cond_2
-    iget-object p0, p0, Lah2;->ss:Landroid/view/WindowInsetsController;
-
-    .line 42
-    .line 43
-    invoke-static {p0}, Lnv1;->vv(Landroid/view/WindowInsetsController;)V
-
-    .line 44
-    .line 45
-    .line 46
     return-void
-.end method
-
-.method public pp()Z
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lah2;->ss:Landroid/view/WindowInsetsController;
-
-    .line 2
-    .line 3
-    invoke-static {v0}, Lzg2;->d(Landroid/view/WindowInsetsController;)V
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object p0, p0, Lah2;->ss:Landroid/view/WindowInsetsController;
-
-    .line 7
-    .line 8
-    invoke-static {p0}, Lzg2;->a(Landroid/view/WindowInsetsController;)I
-
-    .line 9
-    .line 10
-    .line 11
-    move-result p0
-
-    .line 12
-    and-int/lit8 p0, p0, 0x8
-
-    .line 13
-    .line 14
-    if-eqz p0, :cond_0
-
-    .line 15
-    .line 16
-    const/4 p0, 0x1
-
-    .line 17
-    return p0
-
-    .line 18
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 19
-    return p0
 .end method

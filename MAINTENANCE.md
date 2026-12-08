@@ -136,3 +136,16 @@ khod_overlay_icon, без AdaptiveIconDrawable. Старый circular Canvas cli
 Lg00 перед конструктором Lfg1 для tag rb.ov.crop передаёт selected=false
 (v22), остальные параметры и callback Lxf1 не меняются. Saved crop/
 распознавание/меню выбора/отмена не затрагиваются. Это действие, а не toggle.
+
+
+## База 2.3.1 / Ход 1.2.0 (2026-12-08)
+
+Новый комплект из пяти APK получен через ADB, сохранён локально отдельно.
+5523 исходных resource ID, 16 ARM64 libs, 36 assets. Объединение ресурсов
+и восстановление ссылок выполнено заново по нетронутому новому комплекту.
+Карта: provenance/method-map-2.3.1.json; x22 вместо h22, zf вместо xf,
+Lu10 continuation, Lsk0 callback, Lxe/Lye result/enum, li0 forced updater,
+MainActivity.k0 purchase UI. ACTIVE подтверждён как Lye.c.
+Иконка overlay использует новый свободный drawable ID из таблицы этой версии;
+конструкторы z10/h00. rb.ov.crop создаётся с selected=false перед Lkg1.
+Собирается Smali; Java — только декомпиляция для чтения.

@@ -1,112 +1,72 @@
 package defpackage;
 
 import android.os.Build;
-import android.view.View;
 import android.view.WindowInsets;
-import java.util.Objects;
-import java.util.WeakHashMap;
+import android.view.WindowInsetsAnimation;
+import android.view.WindowInsetsAnimation$Callback;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.HashMap;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class xg2 {
-    public static final xg2 b;
-    public final ug2 a;
+public final class xg2 extends WindowInsetsAnimation$Callback {
+    public final f30 a;
+    public List b;
+    public ArrayList c;
+    public final HashMap d;
 
-    static {
-        int i = Build.VERSION.SDK_INT;
-        if (i >= 34) {
-            b = tg2.ss;
-        } else if (i >= 30) {
-            b = sg2.rr;
+    public xg2(f30 f30Var) {
+        super(0);
+        this.d = new HashMap();
+        this.a = f30Var;
+    }
+
+    public final ah2 a(WindowInsetsAnimation windowInsetsAnimation) {
+        HashMap map = this.d;
+        ah2 ah2Var = (ah2) map.get(windowInsetsAnimation);
+        if (ah2Var == null) {
+            ah2Var = new ah2(0, null, 0L);
+            if (Build.VERSION.SDK_INT >= 30) {
+                ah2Var.a = new yg2(windowInsetsAnimation);
+            }
+            map.put(windowInsetsAnimation, ah2Var);
+        }
+        return ah2Var;
+    }
+
+    public final void onEnd(WindowInsetsAnimation windowInsetsAnimation) {
+        this.a.a(a(windowInsetsAnimation));
+        this.d.remove(windowInsetsAnimation);
+    }
+
+    public final void onPrepare(WindowInsetsAnimation windowInsetsAnimation) {
+        this.a.b(a(windowInsetsAnimation));
+    }
+
+    public final WindowInsets onProgress(WindowInsets windowInsets, List list) {
+        ArrayList arrayList = this.c;
+        if (arrayList == null) {
+            ArrayList arrayList2 = new ArrayList(list.size());
+            this.c = arrayList2;
+            this.b = Collections.unmodifiableList(arrayList2);
         } else {
-            b = ug2.b;
+            arrayList.clear();
         }
-    }
-
-    public xg2(WindowInsets windowInsets) {
-        int i = Build.VERSION.SDK_INT;
-        if (i >= 34) {
-            this.a = new tg2(this, windowInsets);
-            return;
+        for (int size = list.size() - 1; size >= 0; size--) {
+            WindowInsetsAnimation windowInsetsAnimationJj = uv1.jj(list.get(size));
+            ah2 ah2VarA = a(windowInsetsAnimationJj);
+            ah2VarA.a.e(windowInsetsAnimationJj.getFraction());
+            this.c.add(ah2VarA);
         }
-        if (i >= 30) {
-            this.a = new sg2(this, windowInsets);
-            return;
-        }
-        if (i >= 29) {
-            this.a = new rg2(this, windowInsets);
-        } else if (i >= 28) {
-            this.a = new qg2(this, windowInsets);
-        } else {
-            this.a = new og2(this, windowInsets);
-        }
+        return this.a.c(rh2.g(windowInsets, null), this.b).f();
     }
 
-    public static lq0 e(lq0 lq0Var, int i, int i2, int i3, int i4) {
-        int iMax = Math.max(0, lq0Var.a - i);
-        int iMax2 = Math.max(0, lq0Var.b - i2);
-        int iMax3 = Math.max(0, lq0Var.c - i3);
-        int iMax4 = Math.max(0, lq0Var.d - i4);
-        return (iMax == i && iMax2 == i2 && iMax3 == i3 && iMax4 == i4) ? lq0Var : lq0.c(iMax, iMax2, iMax3, iMax4);
-    }
-
-    public static xg2 g(WindowInsets windowInsets, View view) {
-        windowInsets.getClass();
-        xg2 xg2Var = new xg2(windowInsets);
-        if (view != null && view.isAttachedToWindow()) {
-            WeakHashMap weakHashMap = le2.a;
-            xg2 xg2VarA = ee2.a(view);
-            ug2 ug2Var = xg2Var.a;
-            ug2Var.qq(xg2VarA);
-            ug2Var.d(view.getRootView());
-            ug2Var.ss(view.getWindowSystemUiVisibility());
-        }
-        return xg2Var;
-    }
-
-    public final int a() {
-        return this.a.kk().d;
-    }
-
-    public final int b() {
-        return this.a.kk().a;
-    }
-
-    public final int c() {
-        return this.a.kk().c;
-    }
-
-    public final int d() {
-        return this.a.kk().b;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (obj instanceof xg2) {
-            return Objects.equals(this.a, ((xg2) obj).a);
-        }
-        return false;
-    }
-
-    public final WindowInsets f() {
-        ug2 ug2Var = this.a;
-        if (ug2Var instanceof ng2) {
-            return ((ng2) ug2Var).c;
-        }
-        return null;
-    }
-
-    public final int hashCode() {
-        ug2 ug2Var = this.a;
-        if (ug2Var == null) {
-            return 0;
-        }
-        return ug2Var.hashCode();
-    }
-
-    public xg2() {
-        this.a = new ug2(this);
+    public final WindowInsetsAnimation.Bounds onStart(WindowInsetsAnimation windowInsetsAnimation, WindowInsetsAnimation.Bounds bounds) {
+        l11 l11VarD = this.a.d(a(windowInsetsAnimation), new l11(bounds));
+        l11VarD.getClass();
+        uv1.mm();
+        return uv1.h(((mq0) l11VarD.d).e(), ((mq0) l11VarD.e).e());
     }
 }

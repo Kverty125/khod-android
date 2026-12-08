@@ -1,726 +1,455 @@
 package defpackage;
 
-import android.content.res.ColorStateList;
-import android.content.res.Resources;
-import android.content.res.TypedArray;
-import android.graphics.Bitmap;
-import android.graphics.Canvas;
-import android.graphics.ColorFilter;
-import android.graphics.Matrix;
-import android.graphics.Paint;
-import android.graphics.PorterDuff;
-import android.graphics.PorterDuffColorFilter;
-import android.graphics.Rect;
-import android.graphics.drawable.Drawable;
-import android.util.AttributeSet;
-import android.util.Log;
-import android.util.TypedValue;
-import java.io.IOException;
-import java.util.ArrayDeque;
-import org.xmlpull.v1.XmlPullParser;
-import org.xmlpull.v1.XmlPullParserException;
+import java.util.HashMap;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.RejectedExecutionException;
+import java.util.concurrent.atomic.AtomicBoolean;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class od2 extends fd2 {
-    public static final PorterDuff.Mode ll = PorterDuff.Mode.SRC_IN;
-    public md2 d;
-    public PorterDuffColorFilter e;
-    public ColorFilter f;
-    public boolean g;
-    public boolean h;
-    public final float[] ii;
-    public final Matrix jj;
-    public final Rect kk;
+public final class od2 {
+    public static final wq1 ww = new wq1();
+    public static final mq1 xx = new mq1("\\bE[A-Z][A-Z0-9_]{2,15}\\b");
+    public static final HashMap yy = new HashMap();
+    public static final Object zz = new Object();
+    public final String a;
+    public final kd2 b;
+    public final v10 c;
+    public final ExecutorService d;
+    public final ni1 e;
+    public final sk0 f;
+    public final jd2 g;
+    public final hk0 h;
+    public final hk0 ii;
+    public final hk0 jj;
+    public final Object kk;
+    public nd2 ll;
+    public final AtomicBoolean mm;
+    public int nn;
+    public long oo;
+    public long pp;
+    public final long qq;
+    public boolean rr;
+    public boolean ss;
+    public boolean tt;
+    public int uu;
+    public long vv;
 
-    public od2() {
-        this.h = true;
-        this.ii = new float[9];
-        this.jj = new Matrix();
-        this.kk = new Rect();
-        md2 md2Var = new md2();
-        md2Var.c = null;
-        md2Var.d = ll;
-        md2Var.b = new ld2();
-        this.d = md2Var;
+    public od2(String str, kd2 kd2Var, v10 v10Var, ExecutorService executorService, ni1 ni1Var, h02 h02Var, jd2 jd2Var, mt mtVar) {
+        uu1 uu1Var = new uu1((byte) 11);
+        dd2 dd2Var = dd2.jj;
+        this.a = str;
+        this.b = kd2Var;
+        this.c = v10Var;
+        this.d = executorService;
+        this.e = ni1Var;
+        this.f = h02Var;
+        this.g = jd2Var;
+        this.h = mtVar;
+        this.ii = uu1Var;
+        this.jj = dd2Var;
+        this.kk = new Object();
+        this.ll = kd2Var.a();
+        this.mm = new AtomicBoolean(false);
+        this.qq = ((Number) dd2Var.a()).longValue();
     }
 
-    public final PorterDuffColorFilter a(ColorStateList colorStateList, PorterDuff.Mode mode) {
-        if (colorStateList == null || mode == null) {
-            return null;
-        }
-        return new PorterDuffColorFilter(colorStateList.getColorForState(getState(), 0), mode);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final boolean canApplyTheme() {
-        Drawable drawable = this.c;
-        if (drawable == null) {
-            return false;
-        }
-        drawable.canApplyTheme();
-        return false;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void draw(Canvas canvas) {
-        Paint paint;
-        Drawable drawable = this.c;
-        if (drawable != null) {
-            drawable.draw(canvas);
-            return;
-        }
-        Rect rect = this.kk;
-        copyBounds(rect);
-        if (rect.width() <= 0 || rect.height() <= 0) {
-            return;
-        }
-        ColorFilter colorFilter = this.f;
-        if (colorFilter == null) {
-            colorFilter = this.e;
-        }
-        Matrix matrix = this.jj;
-        canvas.getMatrix(matrix);
-        float[] fArr = this.ii;
-        matrix.getValues(fArr);
-        float fAbs = Math.abs(fArr[0]);
-        float fAbs2 = Math.abs(fArr[4]);
-        float fAbs3 = Math.abs(fArr[1]);
-        float fAbs4 = Math.abs(fArr[3]);
-        if (fAbs3 != 0.0f || fAbs4 != 0.0f) {
-            fAbs = 1.0f;
-            fAbs2 = 1.0f;
-        }
-        int iWidth = (int) (rect.width() * fAbs);
-        int iHeight = (int) (rect.height() * fAbs2);
-        int iMin = Math.min(2048, iWidth);
-        int iMin2 = Math.min(2048, iHeight);
-        if (iMin <= 0 || iMin2 <= 0) {
-            return;
-        }
-        int iSave = canvas.save();
-        canvas.translate(rect.left, rect.top);
-        if (isAutoMirrored() && getLayoutDirection() == 1) {
-            canvas.translate(rect.width(), 0.0f);
-            canvas.scale(-1.0f, 1.0f);
-        }
-        rect.offsetTo(0, 0);
-        md2 md2Var = this.d;
-        Bitmap bitmap = md2Var.f;
-        if (bitmap == null || iMin != bitmap.getWidth() || iMin2 != md2Var.f.getHeight()) {
-            md2Var.f = Bitmap.createBitmap(iMin, iMin2, Bitmap.Config.ARGB_8888);
-            md2Var.kk = true;
-        }
-        boolean z = this.h;
-        md2 md2Var2 = this.d;
-        if (!z) {
-            md2Var2.f.eraseColor(0);
-            Canvas canvas2 = new Canvas(md2Var2.f);
-            ld2 ld2Var = md2Var2.b;
-            ld2Var.a(ld2Var.g, ld2.pp, canvas2, iMin, iMin2);
-        } else if (md2Var2.kk || md2Var2.g != md2Var2.c || md2Var2.h != md2Var2.d || md2Var2.jj != md2Var2.e || md2Var2.ii != md2Var2.b.getRootAlpha()) {
-            md2 md2Var3 = this.d;
-            md2Var3.f.eraseColor(0);
-            Canvas canvas3 = new Canvas(md2Var3.f);
-            ld2 ld2Var2 = md2Var3.b;
-            ld2Var2.a(ld2Var2.g, ld2.pp, canvas3, iMin, iMin2);
-            md2 md2Var4 = this.d;
-            md2Var4.g = md2Var4.c;
-            md2Var4.h = md2Var4.d;
-            md2Var4.ii = md2Var4.b.getRootAlpha();
-            md2Var4.jj = md2Var4.e;
-            md2Var4.kk = false;
-        }
-        md2 md2Var5 = this.d;
-        if (md2Var5.b.getRootAlpha() < 255 || colorFilter != null) {
-            if (md2Var5.ll == null) {
-                Paint paint2 = new Paint();
-                md2Var5.ll = paint2;
-                paint2.setFilterBitmap(true);
-            }
-            md2Var5.ll.setAlpha(md2Var5.b.getRootAlpha());
-            md2Var5.ll.setColorFilter(colorFilter);
-            paint = md2Var5.ll;
-        } else {
-            paint = null;
-        }
-        canvas.drawBitmap(md2Var5.f, (Rect) null, rect, paint);
-        canvas.restoreToCount(iSave);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getAlpha() {
-        Drawable drawable = this.c;
-        return drawable != null ? drawable.getAlpha() : this.d.b.getRootAlpha();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getChangingConfigurations() {
-        Drawable drawable = this.c;
-        return drawable != null ? drawable.getChangingConfigurations() : super.getChangingConfigurations() | this.d.getChangingConfigurations();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final ColorFilter getColorFilter() {
-        Drawable drawable = this.c;
-        return drawable != null ? drawable.getColorFilter() : this.f;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final Drawable.ConstantState getConstantState() {
-        if (this.c != null) {
-            return new nd2(this.c.getConstantState());
-        }
-        this.d.a = getChangingConfigurations();
-        return this.d;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getIntrinsicHeight() {
-        Drawable drawable = this.c;
-        return drawable != null ? drawable.getIntrinsicHeight() : (int) this.d.b.ii;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getIntrinsicWidth() {
-        Drawable drawable = this.c;
-        return drawable != null ? drawable.getIntrinsicWidth() : (int) this.d.b.h;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getOpacity() {
-        Drawable drawable = this.c;
-        if (drawable != null) {
-            return drawable.getOpacity();
-        }
-        return -3;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void inflate(Resources resources, XmlPullParser xmlPullParser, AttributeSet attributeSet, Resources.Theme theme) throws XmlPullParserException, IOException {
+    /* JADX WARN: Code duplicated, block: B:26:0x0062 A[Catch: all -> 0x0080, TryCatch #0 {, blocks: (B:4:0x0003, B:6:0x0009, B:8:0x0013, B:10:0x001b, B:12:0x0020, B:14:0x002c, B:15:0x002f, B:17:0x003b, B:19:0x0047, B:21:0x004d, B:23:0x0051, B:25:0x005f, B:26:0x0062, B:28:0x0067, B:32:0x0075, B:34:0x007a), top: B:42:0x0003 }] */
+    /* JADX WARN: Code duplicated, block: B:28:0x0067 A[Catch: all -> 0x0080, TryCatch #0 {, blocks: (B:4:0x0003, B:6:0x0009, B:8:0x0013, B:10:0x001b, B:12:0x0020, B:14:0x002c, B:15:0x002f, B:17:0x003b, B:19:0x0047, B:21:0x004d, B:23:0x0051, B:25:0x005f, B:26:0x0062, B:28:0x0067, B:32:0x0075, B:34:0x007a), top: B:42:0x0003 }] */
+    /* JADX WARN: Code duplicated, block: B:30:0x0071  */
+    /* JADX WARN: Code duplicated, block: B:31:0x0074  */
+    /* JADX WARN: Code duplicated, block: B:34:0x007a A[Catch: all -> 0x0080, TRY_LEAVE, TryCatch #0 {, blocks: (B:4:0x0003, B:6:0x0009, B:8:0x0013, B:10:0x001b, B:12:0x0020, B:14:0x002c, B:15:0x002f, B:17:0x003b, B:19:0x0047, B:21:0x004d, B:23:0x0051, B:25:0x005f, B:26:0x0062, B:28:0x0067, B:32:0x0075, B:34:0x007a), top: B:42:0x0003 }] */
+    /* JADX WARN: Code duplicated, block: B:36:0x007d  */
+    public final id2 a() {
+        id2 id2Var;
+        long jE;
         int i;
-        int i2;
-        Paint.Cap cap;
-        Paint.Join join;
-        Drawable drawable = this.c;
-        if (drawable != null) {
-            drawable.inflate(resources, xmlPullParser, attributeSet, theme);
-            return;
-        }
-        md2 md2Var = this.d;
-        md2Var.b = new ld2();
-        TypedArray typedArrayD0 = r40.d0(resources, theme, attributeSet, wr.a);
-        md2 md2Var2 = this.d;
-        ld2 ld2Var = md2Var2.b;
-        int i3 = !r40.b2(xmlPullParser, "tintMode") ? -1 : typedArrayD0.getInt(6, -1);
-        PorterDuff.Mode mode = PorterDuff.Mode.SRC_IN;
-        if (i3 == 3) {
-            mode = PorterDuff.Mode.SRC_OVER;
-        } else if (i3 != 5) {
-            if (i3 != 9) {
-                switch (i3) {
-                    case 14:
-                        mode = PorterDuff.Mode.MULTIPLY;
-                        break;
-                    case 15:
-                        mode = PorterDuff.Mode.SCREEN;
-                        break;
-                    case 16:
-                        mode = PorterDuff.Mode.ADD;
-                        break;
+        String str;
+        synchronized (this.kk) {
+            nd2 nd2Var = this.ll;
+            boolean z = nd2Var.d;
+            if (z && zq0.a(nd2Var.g, "update") && this.ll.h == 91) {
+                id2Var = id2.e;
+            } else if (z) {
+                if (zq0.a(this.ll.g, "integrity")) {
+                    id2Var = id2.f;
+                } else if (!zq0.a(this.ll.g, "update") && !zq0.a(this.ll.g, "integrity") && ((str = this.ll.e) == null || this.rr || str.compareTo((String) this.ii.a()) >= 0)) {
+                    id2Var = id2.c;
+                } else if (this.ss) {
+                    id2Var = null;
+                } else {
+                    jE = e();
+                    if (this.ll.f) {
+                        i = 30;
+                    } else {
+                        i = 3;
+                    }
+                    if (jE >= i) {
+                        id2Var = id2.d;
+                    } else {
+                        id2Var = null;
+                    }
+                }
+            } else if (this.ss) {
+                jE = e();
+                if (this.ll.f) {
+                    i = 30;
+                } else {
+                    i = 3;
+                }
+                if (jE >= i) {
+                    id2Var = id2.d;
+                } else {
+                    id2Var = null;
                 }
             } else {
-                mode = PorterDuff.Mode.SRC_ATOP;
+                id2Var = null;
             }
         }
-        md2Var2.d = mode;
-        ColorStateList colorStateListA = null;
-        int i4 = 1;
-        if (xmlPullParser.getAttributeValue("http://schemas.android.com/apk/res/android", "tint") != null) {
-            TypedValue typedValue = new TypedValue();
-            typedArrayD0.getValue(1, typedValue);
-            int i5 = typedValue.type;
-            if (i5 == 2) {
-                throw new UnsupportedOperationException("Failed to resolve attribute at index 1: " + typedValue);
-            }
-            if (i5 < 28 || i5 > 31) {
-                Resources resources2 = typedArrayD0.getResources();
-                int resourceId = typedArrayD0.getResourceId(1, 0);
-                ThreadLocal threadLocal = cz.a;
-                try {
-                    colorStateListA = cz.a(resources2, resources2.getXml(resourceId), theme);
-                } catch (Exception e) {
-                    Log.e("CSLCompat", "Failed to inflate ColorStateList.", e);
-                }
+        return id2Var;
+    }
+
+    public final void b() {
+        synchronized (this.kk) {
+            nd2 nd2Var = this.ll;
+            nd2 nd2VarA = nd2.a(nd2Var, nd2Var.b + 1, 0L, false, null, null, 0, 253);
+            this.ll = nd2VarA;
+            this.b.b(nd2VarA);
+        }
+        d();
+    }
+
+    /* JADX WARN: Code duplicated, block: B:100:0x019c A[DONT_INVERT] */
+    /* JADX WARN: Code duplicated, block: B:101:0x019e  */
+    /* JADX WARN: Code duplicated, block: B:102:0x01a1  */
+    /* JADX WARN: Code duplicated, block: B:105:0x01b6  */
+    /* JADX WARN: Code duplicated, block: B:108:0x01bd  */
+    /* JADX WARN: Code duplicated, block: B:109:0x01c0  */
+    /* JADX WARN: Code duplicated, block: B:123:0x017e A[EXC_TOP_SPLITTER, SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:127:0x0186 A[EXC_TOP_SPLITTER, SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:130:0x00e8 A[EXC_TOP_SPLITTER, SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:61:0x00f6 A[Catch: all -> 0x01c8, TryCatch #8 {, blocks: (B:59:0x00e8, B:61:0x00f6, B:66:0x010e, B:70:0x011a, B:73:0x0120, B:79:0x012f, B:80:0x0134, B:82:0x0153, B:85:0x015b, B:89:0x0166), top: B:130:0x00e8 }] */
+    /* JADX WARN: Code duplicated, block: B:63:0x0107  */
+    /* JADX WARN: Code duplicated, block: B:65:0x010c  */
+    /* JADX WARN: Code duplicated, block: B:68:0x0116  */
+    /* JADX WARN: Code duplicated, block: B:69:0x0119  */
+    /* JADX WARN: Code duplicated, block: B:72:0x011f  */
+    /* JADX WARN: Code duplicated, block: B:75:0x0128  */
+    /* JADX WARN: Code duplicated, block: B:78:0x012e  */
+    /* JADX WARN: Code duplicated, block: B:80:0x0134 A[Catch: all -> 0x01c8, TryCatch #8 {, blocks: (B:59:0x00e8, B:61:0x00f6, B:66:0x010e, B:70:0x011a, B:73:0x0120, B:79:0x012f, B:80:0x0134, B:82:0x0153, B:85:0x015b, B:89:0x0166), top: B:130:0x00e8 }] */
+    /* JADX WARN: Code duplicated, block: B:82:0x0153 A[Catch: all -> 0x01c8, TryCatch #8 {, blocks: (B:59:0x00e8, B:61:0x00f6, B:66:0x010e, B:70:0x011a, B:73:0x0120, B:79:0x012f, B:80:0x0134, B:82:0x0153, B:85:0x015b, B:89:0x0166), top: B:130:0x00e8 }] */
+    /* JADX WARN: Code duplicated, block: B:85:0x015b A[Catch: all -> 0x01c8, TryCatch #8 {, blocks: (B:59:0x00e8, B:61:0x00f6, B:66:0x010e, B:70:0x011a, B:73:0x0120, B:79:0x012f, B:80:0x0134, B:82:0x0153, B:85:0x015b, B:89:0x0166), top: B:130:0x00e8 }] */
+    /* JADX WARN: Code duplicated, block: B:86:0x0160  */
+    /* JADX WARN: Code duplicated, block: B:88:0x0164  */
+    /* JADX WARN: Code duplicated, block: B:99:0x0199  */
+    /* JADX WARN: Instruction removed from duplicated block: B:80:0x0134, please report this as an issue */
+    public final boolean c() throws Throwable {
+        String str;
+        long j;
+        long j2;
+        boolean z;
+        boolean z2;
+        hd2 hd2VarA;
+        String strF;
+        ld2 ld2VarC;
+        boolean z3;
+        long jLongValue;
+        boolean z4;
+        String str2;
+        String str3;
+        String str4;
+        long jLongValue2;
+        String str5;
+        long jE;
+        int i;
+        long j3;
+        long j4;
+        long jLongValue3 = ((Number) this.jj.a()).longValue();
+        synchronized (this.kk) {
+            nd2 nd2Var = this.ll;
+            str = nd2Var.a;
+            j = nd2Var.b;
+            j2 = nd2Var.c;
+            long jLongValue4 = ((Number) this.jj.a()).longValue();
+            if (this.tt) {
+                z = true;
+                z = true;
+                z2 = jLongValue4 >= this.vv;
+                str.getClass();
             } else {
-                colorStateListA = ColorStateList.valueOf(typedValue.data);
+                z = true;
             }
-        }
-        ColorStateList colorStateList = colorStateListA;
-        if (colorStateList != null) {
-            md2Var2.c = colorStateList;
-        }
-        boolean z = md2Var2.e;
-        if (xmlPullParser.getAttributeValue("http://schemas.android.com/apk/res/android", "autoMirrored") != null) {
-            z = typedArrayD0.getBoolean(5, z);
-        }
-        md2Var2.e = z;
-        float f = ld2Var.jj;
-        if (xmlPullParser.getAttributeValue("http://schemas.android.com/apk/res/android", "viewportWidth") != null) {
-            f = typedArrayD0.getFloat(7, f);
-        }
-        ld2Var.jj = f;
-        float f2 = ld2Var.kk;
-        if (xmlPullParser.getAttributeValue("http://schemas.android.com/apk/res/android", "viewportHeight") != null) {
-            f2 = typedArrayD0.getFloat(8, f2);
-        }
-        ld2Var.kk = f2;
-        if (ld2Var.jj <= 0.0f) {
-            throw new XmlPullParserException(typedArrayD0.getPositionDescription() + "<vector> tag requires viewportWidth > 0");
-        }
-        if (f2 <= 0.0f) {
-            throw new XmlPullParserException(typedArrayD0.getPositionDescription() + "<vector> tag requires viewportHeight > 0");
-        }
-        ld2Var.h = typedArrayD0.getDimension(3, ld2Var.h);
-        float dimension = typedArrayD0.getDimension(2, ld2Var.ii);
-        ld2Var.ii = dimension;
-        if (ld2Var.h <= 0.0f) {
-            throw new XmlPullParserException(typedArrayD0.getPositionDescription() + "<vector> tag requires width > 0");
-        }
-        if (dimension <= 0.0f) {
-            throw new XmlPullParserException(typedArrayD0.getPositionDescription() + "<vector> tag requires height > 0");
-        }
-        float alpha = ld2Var.getAlpha();
-        if (xmlPullParser.getAttributeValue("http://schemas.android.com/apk/res/android", "alpha") != null) {
-            alpha = typedArrayD0.getFloat(4, alpha);
-        }
-        ld2Var.setAlpha(alpha);
-        String string = typedArrayD0.getString(0);
-        if (string != null) {
-            ld2Var.mm = string;
-            ld2Var.oo.put(string, ld2Var);
-        }
-        typedArrayD0.recycle();
-        md2Var.a = getChangingConfigurations();
-        md2Var.kk = true;
-        md2 md2Var3 = this.d;
-        ld2 ld2Var2 = md2Var3.b;
-        ArrayDeque arrayDeque = new ArrayDeque();
-        id2 id2Var = ld2Var2.g;
-        w8 w8Var = ld2Var2.oo;
-        arrayDeque.push(id2Var);
-        int eventType = xmlPullParser.getEventType();
-        int depth = xmlPullParser.getDepth() + 1;
-        boolean z2 = true;
-        while (eventType != i4 && (xmlPullParser.getDepth() >= depth || eventType != 3)) {
-            if (eventType == 2) {
-                String name = xmlPullParser.getName();
-                id2 id2Var2 = (id2) arrayDeque.peek();
-                i = depth;
-                if ("path".equals(name)) {
-                    hd2 hd2Var = new hd2();
-                    hd2Var.e = 0.0f;
-                    hd2Var.g = 1.0f;
-                    hd2Var.h = 1.0f;
-                    hd2Var.ii = 0.0f;
-                    hd2Var.jj = 1.0f;
-                    hd2Var.kk = 0.0f;
-                    Paint.Cap cap2 = Paint.Cap.BUTT;
-                    hd2Var.ll = cap2;
-                    Paint.Join join2 = Paint.Join.MITER;
-                    hd2Var.mm = join2;
-                    hd2Var.nn = 4.0f;
-                    TypedArray typedArrayD1 = r40.d0(resources, theme, attributeSet, wr.c);
-                    if (xmlPullParser.getAttributeValue("http://schemas.android.com/apk/res/android", "pathData") != null) {
-                        String string2 = typedArrayD1.getString(0);
-                        if (string2 != null) {
-                            hd2Var.b = string2;
-                        }
-                        String string3 = typedArrayD1.getString(2);
-                        if (string3 != null) {
-                            hd2Var.a = gn2.jj(string3);
-                        }
-                        hd2Var.f = r40.zz(typedArrayD1, xmlPullParser, theme, "fillColor", 1);
-                        float f3 = hd2Var.h;
-                        if (xmlPullParser.getAttributeValue("http://schemas.android.com/apk/res/android", "fillAlpha") != null) {
-                            f3 = typedArrayD1.getFloat(12, f3);
-                        }
-                        hd2Var.h = f3;
-                        int i6 = xmlPullParser.getAttributeValue("http://schemas.android.com/apk/res/android", "strokeLineCap") != null ? typedArrayD1.getInt(8, -1) : -1;
-                        Paint.Cap cap3 = hd2Var.ll;
-                        if (i6 == 0) {
-                            cap = cap2;
-                        } else if (i6 != 1) {
-                            cap = i6 != 2 ? cap3 : Paint.Cap.SQUARE;
-                        } else {
-                            cap = Paint.Cap.ROUND;
-                        }
-                        hd2Var.ll = cap;
-                        int i7 = xmlPullParser.getAttributeValue("http://schemas.android.com/apk/res/android", "strokeLineJoin") != null ? typedArrayD1.getInt(9, -1) : -1;
-                        Paint.Join join3 = hd2Var.mm;
-                        if (i7 == 0) {
-                            join = join2;
-                        } else if (i7 != 1) {
-                            join = i7 != 2 ? join3 : Paint.Join.BEVEL;
-                        } else {
-                            join = Paint.Join.ROUND;
-                        }
-                        hd2Var.mm = join;
-                        float f4 = hd2Var.nn;
-                        if (xmlPullParser.getAttributeValue("http://schemas.android.com/apk/res/android", "strokeMiterLimit") != null) {
-                            f4 = typedArrayD1.getFloat(10, f4);
-                        }
-                        hd2Var.nn = f4;
-                        hd2Var.d = r40.zz(typedArrayD1, xmlPullParser, theme, "strokeColor", 3);
-                        float f5 = hd2Var.g;
-                        if (xmlPullParser.getAttributeValue("http://schemas.android.com/apk/res/android", "strokeAlpha") != null) {
-                            f5 = typedArrayD1.getFloat(11, f5);
-                        }
-                        hd2Var.g = f5;
-                        float f6 = hd2Var.e;
-                        if (xmlPullParser.getAttributeValue("http://schemas.android.com/apk/res/android", "strokeWidth") != null) {
-                            f6 = typedArrayD1.getFloat(4, f6);
-                        }
-                        hd2Var.e = f6;
-                        float f7 = hd2Var.jj;
-                        if (xmlPullParser.getAttributeValue("http://schemas.android.com/apk/res/android", "trimPathEnd") != null) {
-                            f7 = typedArrayD1.getFloat(6, f7);
-                        }
-                        hd2Var.jj = f7;
-                        float f8 = hd2Var.kk;
-                        if (xmlPullParser.getAttributeValue("http://schemas.android.com/apk/res/android", "trimPathOffset") != null) {
-                            f8 = typedArrayD1.getFloat(7, f8);
-                        }
-                        hd2Var.kk = f8;
-                        float f9 = hd2Var.ii;
-                        if (xmlPullParser.getAttributeValue("http://schemas.android.com/apk/res/android", "trimPathStart") != null) {
-                            f9 = typedArrayD1.getFloat(5, f9);
-                        }
-                        hd2Var.ii = f9;
-                        int i8 = hd2Var.c;
-                        if (xmlPullParser.getAttributeValue("http://schemas.android.com/apk/res/android", "fillType") != null) {
-                            i8 = typedArrayD1.getInt(13, i8);
-                        }
-                        hd2Var.c = i8;
-                    }
-                    typedArrayD1.recycle();
-                    id2Var2.b.add(hd2Var);
-                    if (hd2Var.getPathName() != null) {
-                        w8Var.put(hd2Var.getPathName(), hd2Var);
-                    }
-                    md2Var3.a = md2Var3.a;
-                    z2 = false;
-                } else if ("clip-path".equals(name)) {
-                    gd2 gd2Var = new gd2();
-                    if (xmlPullParser.getAttributeValue("http://schemas.android.com/apk/res/android", "pathData") != null) {
-                        TypedArray typedArrayD2 = r40.d0(resources, theme, attributeSet, wr.d);
-                        String string4 = typedArrayD2.getString(0);
-                        if (string4 != null) {
-                            gd2Var.b = string4;
-                        }
-                        String string5 = typedArrayD2.getString(1);
-                        if (string5 != null) {
-                            gd2Var.a = gn2.jj(string5);
-                        }
-                        gd2Var.c = !r40.b2(xmlPullParser, "fillType") ? 0 : typedArrayD2.getInt(2, 0);
-                        typedArrayD2.recycle();
-                    }
-                    id2Var2.b.add(gd2Var);
-                    if (gd2Var.getPathName() != null) {
-                        w8Var.put(gd2Var.getPathName(), gd2Var);
-                    }
-                    md2Var3.a = md2Var3.a;
-                } else if ("group".equals(name)) {
-                    id2 id2Var3 = new id2();
-                    TypedArray typedArrayD3 = r40.d0(resources, theme, attributeSet, wr.b);
-                    float f10 = id2Var3.c;
-                    if (xmlPullParser.getAttributeValue("http://schemas.android.com/apk/res/android", "rotation") != null) {
-                        f10 = typedArrayD3.getFloat(5, f10);
-                    }
-                    id2Var3.c = f10;
-                    id2Var3.d = typedArrayD3.getFloat(1, id2Var3.d);
-                    id2Var3.e = typedArrayD3.getFloat(2, id2Var3.e);
-                    float f11 = id2Var3.f;
-                    if (xmlPullParser.getAttributeValue("http://schemas.android.com/apk/res/android", "scaleX") != null) {
-                        f11 = typedArrayD3.getFloat(3, f11);
-                    }
-                    id2Var3.f = f11;
-                    float f12 = id2Var3.g;
-                    if (xmlPullParser.getAttributeValue("http://schemas.android.com/apk/res/android", "scaleY") != null) {
-                        f12 = typedArrayD3.getFloat(4, f12);
-                    }
-                    id2Var3.g = f12;
-                    float f13 = id2Var3.h;
-                    if (xmlPullParser.getAttributeValue("http://schemas.android.com/apk/res/android", "translateX") != null) {
-                        f13 = typedArrayD3.getFloat(6, f13);
-                    }
-                    id2Var3.h = f13;
-                    float f14 = id2Var3.ii;
-                    if (xmlPullParser.getAttributeValue("http://schemas.android.com/apk/res/android", "translateY") != null) {
-                        f14 = typedArrayD3.getFloat(7, f14);
-                    }
-                    id2Var3.ii = f14;
-                    String string6 = typedArrayD3.getString(0);
-                    if (string6 != null) {
-                        id2Var3.kk = string6;
-                    }
-                    id2Var3.c();
-                    typedArrayD3.recycle();
-                    id2Var2.b.add(id2Var3);
-                    arrayDeque.push(id2Var3);
-                    if (id2Var3.getGroupName() != null) {
-                        w8Var.put(id2Var3.getGroupName(), id2Var3);
-                    }
-                    md2Var3.a = md2Var3.a;
-                }
-                i2 = 1;
-            } else {
-                i = depth;
-                i2 = 1;
-                if (eventType == 3 && "group".equals(xmlPullParser.getName())) {
-                    arrayDeque.pop();
-                }
-            }
-            eventType = xmlPullParser.next();
-            i4 = i2;
-            depth = i;
+            str.getClass();
         }
         if (z2) {
-            throw new XmlPullParserException("no path defined");
-        }
-        this.e = a(md2Var.c, md2Var.d);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void invalidateSelf() {
-        Drawable drawable = this.c;
-        if (drawable != null) {
-            drawable.invalidateSelf();
-        } else {
-            super.invalidateSelf();
-        }
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final boolean isAutoMirrored() {
-        Drawable drawable = this.c;
-        return drawable != null ? drawable.isAutoMirrored() : this.d.e;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final boolean isStateful() {
-        Drawable drawable = this.c;
-        if (drawable != null) {
-            return drawable.isStateful();
-        }
-        if (super.isStateful()) {
-            return true;
-        }
-        md2 md2Var = this.d;
-        if (md2Var == null) {
-            return false;
-        }
-        ld2 ld2Var = md2Var.b;
-        Boolean boolValueOf = ld2Var.nn;
-        if (boolValueOf == null) {
-            boolValueOf = Boolean.valueOf(ld2Var.g.a());
-            ld2Var.nn = boolValueOf;
-        }
-        if (boolValueOf.booleanValue()) {
-            return true;
-        }
-        ColorStateList colorStateList = this.d.c;
-        return colorStateList != null && colorStateList.isStateful();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final Drawable mutate() {
-        Drawable drawable = this.c;
-        if (drawable != null) {
-            drawable.mutate();
-            return this;
-        }
-        if (!this.g && super.mutate() == this) {
-            md2 md2Var = this.d;
-            md2 md2Var2 = new md2();
-            md2Var2.c = null;
-            md2Var2.d = ll;
-            if (md2Var != null) {
-                md2Var2.a = md2Var.a;
-                ld2 ld2Var = new ld2(md2Var.b);
-                md2Var2.b = ld2Var;
-                if (md2Var.b.e != null) {
-                    ld2Var.e = new Paint(md2Var.b.e);
-                }
-                if (md2Var.b.d != null) {
-                    md2Var2.b.d = new Paint(md2Var.b.d);
-                }
-                md2Var2.c = md2Var.c;
-                md2Var2.d = md2Var.d;
-                md2Var2.e = md2Var.e;
+            try {
+                hd2VarA = this.e.a(wq1.nn("chess-usage-v1|" + this.a + "|" + str + "|" + j));
+            } catch (Exception unused) {
+                hd2VarA = gd2.a;
             }
-            this.d = md2Var2;
-            this.g = true;
-        }
-        return this;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void onBoundsChange(Rect rect) {
-        Drawable drawable = this.c;
-        if (drawable != null) {
-            drawable.setBounds(rect);
-        }
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final boolean onStateChange(int[] iArr) {
-        boolean z;
-        PorterDuff.Mode mode;
-        Drawable drawable = this.c;
-        if (drawable != null) {
-            return drawable.setState(iArr);
-        }
-        md2 md2Var = this.d;
-        ColorStateList colorStateList = md2Var.c;
-        if (colorStateList == null || (mode = md2Var.d) == null) {
-            z = false;
         } else {
-            this.e = a(colorStateList, mode);
-            invalidateSelf();
-            z = true;
+            hd2VarA = null;
         }
-        ld2 ld2Var = md2Var.b;
-        Boolean boolValueOf = ld2Var.nn;
-        if (boolValueOf == null) {
-            boolValueOf = Boolean.valueOf(ld2Var.g.a());
-            ld2Var.nn = boolValueOf;
-        }
-        if (boolValueOf.booleanValue()) {
-            boolean zB = md2Var.b.g.b(iArr);
-            md2Var.kk |= zB;
-            if (zB) {
-                invalidateSelf();
-                return true;
+        if (hd2VarA != null) {
+            synchronized (this.kk) {
+                if (hd2VarA.equals(gd2.a)) {
+                    this.uu += z ? 1 : 0;
+                    long jLongValue5 = ((Number) this.jj.a()).longValue();
+                    int i2 = this.uu;
+                    if (i2 > 6) {
+                        i2 = 6;
+                    }
+                    long j5 = 15000 << i2;
+                    if (j5 > 600000) {
+                        j5 = 600000;
+                    }
+                    this.vv = jLongValue5 + j5;
+                } else {
+                    this.uu = 0;
+                    this.vv = 0L;
+                }
             }
+        }
+        long j6 = 0;
+        try {
+            try {
+                try {
+                    ld2VarC = this.c.c(this.a, str, j, j2, !zq0.a(hd2VarA, gd2.a) ? hd2VarA : null);
+                    strF = ld2VarC == null ? (String) this.c.c : null;
+                } catch (md2 e) {
+                    e = e;
+                    strF = vj0.nn("http_", e.c);
+                    z3 = z ? 1 : 0;
+                    ld2VarC = null;
+                    synchronized (this.kk) {
+                        jLongValue = ((Number) this.jj.a()).longValue();
+                        if (ld2VarC == null) {
+                            this.nn += z ? 1 : 0;
+                            this.ss = z3;
+                            jE = e();
+                            if (this.ll.f) {
+                                i = 30;
+                            } else {
+                                i = 3;
+                            }
+                            if (jE >= i) {
+                                j3 = 10000;
+                            } else {
+                                j3 = 60000;
+                            }
+                            int i3 = this.nn;
+                            long j7 = 1000 << (i3 <= 6 ? i3 : 6);
+                            j4 = j7 <= 60000 ? j7 : 60000L;
+                            if (j4 <= j3) {
+                                j3 = j4;
+                            }
+                            this.oo = jLongValue + j3;
+                            z = false;
+                        } else {
+                            this.nn = 0;
+                            this.oo = j6;
+                            this.pp = jLongValue;
+                            this.rr = z;
+                            this.ss = false;
+                            this.tt = ld2VarC.d;
+                            nd2 nd2Var2 = this.ll;
+                            long jMax = Math.max(nd2Var2.c, j);
+                            z4 = ld2VarC.a;
+                            str2 = ld2VarC.b;
+                            if (str2 == null) {
+                                str2 = this.ll.e;
+                            }
+                            String str6 = str2;
+                            if (z4) {
+                                str3 = ld2VarC.c;
+                            } else {
+                                str3 = null;
+                            }
+                            nd2 nd2VarA = nd2.a(nd2Var2, 0L, jMax, z4, str6, str3, z4 ? 91 : 0, 3);
+                            this.ll = nd2VarA;
+                            this.b.b(nd2VarA);
+                        }
+                        if (ld2VarC != null) {
+                            try {
+                                this.f.h(ld2VarC);
+                            } catch (Throwable unused2) {
+                            }
+                        }
+                        synchronized (this.kk) {
+                            Integer numValueOf = Integer.valueOf(this.nn);
+                            Long lValueOf = Long.valueOf(e());
+                            jd2 jd2Var = this.g;
+                            if (z) {
+                                str4 = "ok";
+                            } else if (z3) {
+                                str4 = "server_error";
+                            } else {
+                                str4 = "unavailable";
+                            }
+                            String str7 = str4;
+                            jLongValue2 = ((Number) this.jj.a()).longValue() - jLongValue3;
+                            if (jLongValue2 < j6) {
+                                jLongValue2 = j6;
+                            }
+                            Long lValueOf2 = Long.valueOf(jLongValue2);
+                            if (z) {
+                                str5 = null;
+                            } else {
+                                str5 = strF;
+                            }
+                            jd2Var.c(str7, lValueOf2, numValueOf, lValueOf, str5);
+                            return z;
+                        }
+                    }
+                } catch (Exception e2) {
+                    e = e2;
+                    strF = wq1.f(e, "call");
+                    ld2VarC = null;
+                }
+            } catch (md2 e3) {
+                e = e3;
+                j6 = 0;
+            } catch (Exception e4) {
+                e = e4;
+                j6 = 0;
+            }
+            jd2 jd2Var2 = this.g;
+            if (z) {
+                str4 = "ok";
+            } else if (z3) {
+                str4 = "server_error";
+            } else {
+                str4 = "unavailable";
+            }
+            String str8 = str4;
+            jLongValue2 = ((Number) this.jj.a()).longValue() - jLongValue3;
+            if (jLongValue2 < j6) {
+                jLongValue2 = j6;
+            }
+            Long lValueOf3 = Long.valueOf(jLongValue2);
+            if (z) {
+                str5 = strF;
+            } else {
+                str5 = null;
+            }
+            jd2Var2.c(str8, lValueOf3, numValueOf, lValueOf, str5);
+        } catch (Throwable unused3) {
+        }
+        z3 = false;
+        synchronized (this.kk) {
+            jLongValue = ((Number) this.jj.a()).longValue();
+            if (ld2VarC == null) {
+                this.nn += z ? 1 : 0;
+                this.ss = z3;
+                jE = e();
+                if (this.ll.f) {
+                    i = 30;
+                } else {
+                    i = 3;
+                }
+                if (jE >= i) {
+                    j3 = 10000;
+                } else {
+                    j3 = 60000;
+                }
+                int i4 = this.nn;
+                long j8 = 1000 << (i4 <= 6 ? i4 : 6);
+                if (j8 <= 60000) {
+                }
+                if (j4 <= j3) {
+                    j3 = j4;
+                }
+                this.oo = jLongValue + j3;
+                z = false;
+            } else {
+                this.nn = 0;
+                this.oo = j6;
+                this.pp = jLongValue;
+                this.rr = z;
+                this.ss = false;
+                this.tt = ld2VarC.d;
+                nd2 nd2Var3 = this.ll;
+                long jMax2 = Math.max(nd2Var3.c, j);
+                z4 = ld2VarC.a;
+                str2 = ld2VarC.b;
+                if (str2 == null) {
+                    str2 = this.ll.e;
+                }
+                String str9 = str2;
+                if (z4) {
+                    str3 = ld2VarC.c;
+                } else {
+                    str3 = null;
+                }
+                nd2 nd2VarA2 = nd2.a(nd2Var3, 0L, jMax2, z4, str9, str3, z4 ? 91 : 0, 3);
+                this.ll = nd2VarA2;
+                this.b.b(nd2VarA2);
+            }
+        }
+        if (ld2VarC != null) {
+            this.f.h(ld2VarC);
+        }
+        synchronized (this.kk) {
+            Integer numValueOf2 = Integer.valueOf(this.nn);
+            Long lValueOf4 = Long.valueOf(e());
         }
         return z;
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void scheduleSelf(Runnable runnable, long j) {
-        Drawable drawable = this.c;
-        if (drawable != null) {
-            drawable.scheduleSelf(runnable, j);
-        } else {
-            super.scheduleSelf(runnable, j);
+    /* JADX WARN: Code duplicated, block: B:28:0x0076 A[Catch: all -> 0x00ad, TryCatch #1 {, blocks: (B:4:0x000f, B:6:0x0027, B:8:0x002d, B:10:0x0031, B:15:0x003c, B:31:0x007e, B:18:0x0043, B:20:0x004a, B:23:0x0058, B:25:0x0062, B:28:0x0076), top: B:49:0x000f }] */
+    /* JADX WARN: Code duplicated, block: B:30:0x007c  */
+    /* JADX WARN: Code duplicated, block: B:31:0x007e A[Catch: all -> 0x00ad, TRY_LEAVE, TryCatch #1 {, blocks: (B:4:0x000f, B:6:0x0027, B:8:0x002d, B:10:0x0031, B:15:0x003c, B:31:0x007e, B:18:0x0043, B:20:0x004a, B:23:0x0058, B:25:0x0062, B:28:0x0076), top: B:49:0x000f }] */
+    public final void d() {
+        boolean z;
+        boolean zBooleanValue = ((Boolean) this.h.a()).booleanValue();
+        synchronized (this.kk) {
+            long jLongValue = ((Number) this.jj.a()).longValue();
+            if (e() < 10) {
+                nd2 nd2Var = this.ll;
+                if (nd2Var.f) {
+                    if (this.tt && jLongValue >= this.vv) {
+                        if (jLongValue < this.oo) {
+                            if (zBooleanValue || jLongValue < Math.max(this.oo, this.pp + 300000)) {
+                                z = false;
+                            }
+                        }
+                    } else if (nd2Var.d) {
+                        if (jLongValue < Math.max(this.oo, this.pp + 60000)) {
+                            if (zBooleanValue) {
+                            }
+                            z = false;
+                        }
+                    } else if (e() <= 0 || jLongValue < Math.max(this.oo, Math.max(this.pp, this.qq) + 60000)) {
+                        if (zBooleanValue) {
+                        }
+                        z = false;
+                    }
+                } else if (jLongValue < this.oo) {
+                    if (zBooleanValue) {
+                    }
+                    z = false;
+                }
+            } else if (jLongValue < this.oo) {
+                if (zBooleanValue) {
+                }
+                z = false;
+            }
+            z = true;
+        }
+        if (z) {
+            AtomicBoolean atomicBoolean = this.mm;
+            if (atomicBoolean.compareAndSet(false, true)) {
+                try {
+                    this.d.execute(new db1(this, (byte) 8));
+                } catch (RejectedExecutionException unused) {
+                    atomicBoolean.set(false);
+                }
+            }
         }
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void setAlpha(int i) {
-        Drawable drawable = this.c;
-        if (drawable != null) {
-            drawable.setAlpha(i);
-        } else if (this.d.b.getRootAlpha() != i) {
-            this.d.b.setRootAlpha(i);
-            invalidateSelf();
-        }
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setAutoMirrored(boolean z) {
-        Drawable drawable = this.c;
-        if (drawable != null) {
-            drawable.setAutoMirrored(z);
-        } else {
-            this.d.e = z;
-        }
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setColorFilter(ColorFilter colorFilter) {
-        Drawable drawable = this.c;
-        if (drawable != null) {
-            drawable.setColorFilter(colorFilter);
-        } else {
-            this.f = colorFilter;
-            invalidateSelf();
-        }
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setTint(int i) {
-        Drawable drawable = this.c;
-        if (drawable != null) {
-            drawable.setTint(i);
-        } else {
-            setTintList(ColorStateList.valueOf(i));
-        }
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setTintList(ColorStateList colorStateList) {
-        Drawable drawable = this.c;
-        if (drawable != null) {
-            drawable.setTintList(colorStateList);
-            return;
-        }
-        md2 md2Var = this.d;
-        if (md2Var.c != colorStateList) {
-            md2Var.c = colorStateList;
-            this.e = a(colorStateList, md2Var.d);
-            invalidateSelf();
-        }
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setTintMode(PorterDuff.Mode mode) {
-        Drawable drawable = this.c;
-        if (drawable != null) {
-            drawable.setTintMode(mode);
-            return;
-        }
-        md2 md2Var = this.d;
-        if (md2Var.d != mode) {
-            md2Var.d = mode;
-            this.e = a(md2Var.c, mode);
-            invalidateSelf();
-        }
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final boolean setVisible(boolean z, boolean z2) {
-        Drawable drawable = this.c;
-        return drawable != null ? drawable.setVisible(z, z2) : super.setVisible(z, z2);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void unscheduleSelf(Runnable runnable) {
-        Drawable drawable = this.c;
-        if (drawable != null) {
-            drawable.unscheduleSelf(runnable);
-        } else {
-            super.unscheduleSelf(runnable);
-        }
-    }
-
-    public od2(md2 md2Var) {
-        this.h = true;
-        this.ii = new float[9];
-        this.jj = new Matrix();
-        this.kk = new Rect();
-        this.d = md2Var;
-        this.e = a(md2Var.c, md2Var.d);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void inflate(Resources resources, XmlPullParser xmlPullParser, AttributeSet attributeSet) throws XmlPullParserException, IOException {
-        Drawable drawable = this.c;
-        if (drawable != null) {
-            drawable.inflate(resources, xmlPullParser, attributeSet);
-        } else {
-            inflate(resources, xmlPullParser, attributeSet, null);
-        }
+    public final long e() {
+        nd2 nd2Var = this.ll;
+        return nd2Var.b - nd2Var.c;
     }
 }

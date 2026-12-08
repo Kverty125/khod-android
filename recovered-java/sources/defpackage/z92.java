@@ -1,48 +1,69 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import com.chess.assistant.play.TrainingActivity;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class z92 {
-    public final int a;
-    public final long b;
-    public final int c;
-    public final int d;
-    public final sd2 e;
+public final /* synthetic */ class z92 implements hk0 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ TrainingActivity d;
 
-    public z92(int i, long j, int i2, int i3, sd2 sd2Var) {
-        this.a = i;
-        this.b = j;
-        this.c = i2;
-        this.d = i3;
-        this.e = sd2Var;
-        if (i < 0 || i >= 6 || i2 < 0 || i3 < 0 || i3 > i2) {
-            m40.qq("Failed requirement.");
-            throw null;
-        }
+    public /* synthetic */ z92(TrainingActivity trainingActivity, byte b) {
+        this.c = b;
+        this.d = trainingActivity;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof z92)) {
-            return false;
-        }
-        z92 z92Var = (z92) obj;
-        return this.a == z92Var.a && this.b == z92Var.b && this.c == z92Var.c && this.d == z92Var.d && this.e == z92Var.e;
-    }
-
-    public final int hashCode() {
-        int iD = uj0.d(this.d, uj0.d(this.c, uj0.h(this.b, Integer.hashCode(this.a) * 31, 31), 31), 31);
-        sd2 sd2Var = this.e;
-        return iD + (sd2Var == null ? 0 : sd2Var.hashCode());
-    }
-
-    public final String toString() {
-        return "TrainingState(box=" + this.a + ", due=" + this.b + ", attempts=" + this.c + ", correct=" + this.d + ", last=" + this.e + ")";
-    }
-
-    public /* synthetic */ z92() {
-        this(0, 0L, 0, 0, null);
+    /* JADX WARN: Code duplicated, block: B:144:0x008b A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:147:0x0056 A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:35:0x0085  */
+    /* JADX WARN: Code duplicated, block: B:36:0x0088  */
+    /* JADX WARN: Code duplicated, block: B:61:0x0119  */
+    /* JADX WARN: Code duplicated, block: B:63:0x011d  */
+    /* JADX WARN: Code duplicated, block: B:65:0x012c  */
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Type inference failed for: r10v18 */
+    /* JADX WARN: Type inference failed for: r10v19 */
+    /* JADX WARN: Type inference failed for: r10v20 */
+    /* JADX WARN: Type inference failed for: r10v21 */
+    /* JADX WARN: Type inference failed for: r10v3, types: [int] */
+    /* JADX WARN: Type inference failed for: r10v5, types: [int] */
+    /* JADX WARN: Type inference failed for: r10v6 */
+    /* JADX WARN: Type inference failed for: r10v7, types: [int] */
+    /* JADX WARN: Type inference failed for: r10v8 */
+    /* JADX WARN: Type inference failed for: r10v9, types: [int] */
+    /* JADX WARN: Type inference failed for: r13v0 */
+    /* JADX WARN: Type inference failed for: r13v1, types: [int] */
+    /* JADX WARN: Type inference failed for: r13v3 */
+    /* JADX WARN: Type inference failed for: r14v0 */
+    /* JADX WARN: Type inference failed for: r14v1, types: [int] */
+    /* JADX WARN: Type inference failed for: r14v6, types: [java.lang.Object[], java.lang.String[]] */
+    /* JADX WARN: Type inference failed for: r14v7 */
+    /* JADX WARN: Type inference failed for: r15v2 */
+    /* JADX WARN: Type inference failed for: r15v4, types: [int] */
+    /* JADX WARN: Type inference failed for: r15v5 */
+    /* JADX WARN: Type inference failed for: r9v4, types: [java.util.ArrayList] */
+    /*  JADX ERROR: JadxRuntimeException in pass: IfRegionVisitor
+        jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r11v9 java.lang.Object, still in use, count: 2, list:
+          (r11v9 java.lang.Object) from 0x0081: PHI (r11 I:??) = (r11v6 java.lang.Object), (r11v9 java.lang.Object) binds: [B:32:0x0080, B:150:0x0081] A[DONT_GENERATE, DONT_INLINE]
+          (r11v9 java.lang.Object) from 0x0075: CHECK_CAST (ow0) (r11v9 java.lang.Object)
+        	at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
+        	at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
+        	at jadx.core.utils.InsnRemover.unbindInsn(InsnRemover.java:93)
+        	at jadx.core.dex.visitors.regions.TernaryMod.makeTernaryInsn(TernaryMod.java:132)
+        	at jadx.core.dex.visitors.regions.TernaryMod.processRegion(TernaryMod.java:67)
+        	at jadx.core.dex.visitors.regions.TernaryMod.enterRegion(TernaryMod.java:50)
+        	at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverseInternal(DepthRegionTraversal.java:96)
+        	at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverse(DepthRegionTraversal.java:27)
+        	at jadx.core.dex.visitors.regions.TernaryMod.process(TernaryMod.java:36)
+        	at jadx.core.dex.visitors.regions.IfRegionVisitor.process(IfRegionVisitor.java:44)
+        	at jadx.core.dex.visitors.regions.IfRegionVisitor.visit(IfRegionVisitor.java:30)
+        */
+    @Override // defpackage.hk0
+    public final java.lang.Object a() {
+        /*
+            Method dump skipped, instruction units count: 786
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.z92.a():java.lang.Object");
     }
 }

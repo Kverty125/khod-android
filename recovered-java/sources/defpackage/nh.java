@@ -1,17 +1,21 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class nh {
     public final float a;
-    public final int b;
-    public final int c;
+    public final float b;
+    public final float c;
     public final int d;
+    public final int e;
+    public final boolean f;
 
-    public nh(float f, int i, int i2, int i3) {
+    public nh(float f, float f2, float f3, int i, int i2, boolean z) {
         this.a = f;
-        this.b = i;
-        this.c = i2;
-        this.d = i3;
+        this.b = f2;
+        this.c = f3;
+        this.d = i;
+        this.e = i2;
+        this.f = z;
     }
 }

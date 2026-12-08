@@ -1,14 +1,86 @@
-.class public interface abstract Laf2;
+.class public abstract Laf2;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# virtual methods
-.method public abstract a()V
+# direct methods
+.method public static a(Landroid/view/View;)Ljava/lang/CharSequence;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/View;->getAccessibilityPaneTitle()Ljava/lang/CharSequence;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
 .end method
 
-.method public abstract b()V
+.method public static b(Landroid/view/View;)Z
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/View;->isAccessibilityHeading()Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
 .end method
 
-.method public abstract c()V
+.method public static c(Landroid/view/View;)Z
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/View;->isScreenReaderFocusable()Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public static d(Landroid/view/View;Z)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/view/View;->setAccessibilityHeading(Z)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static e(Landroid/view/View;Ljava/lang/CharSequence;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/view/View;->setAccessibilityPaneTitle(Ljava/lang/CharSequence;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static f(Landroid/view/View;Z)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/view/View;->setScreenReaderFocusable(Z)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
 .end method

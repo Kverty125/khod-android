@@ -1,12 +1,17 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class fh2 {
-    public static final String[] a;
+public final class fh2 extends eh2 {
+    public fh2() {
+    }
 
-    static {
-        xx0.d("WrkDbPathHelper");
-        a = new String[]{"-journal", "-shm", "-wal"};
+    @Override // defpackage.eh2, defpackage.gh2
+    public void c(int i, mq0 mq0Var) {
+        this.c.setInsets(qh2.a(i), mq0Var.e());
+    }
+
+    public fh2(rh2 rh2Var) {
+        super(rh2Var);
     }
 }

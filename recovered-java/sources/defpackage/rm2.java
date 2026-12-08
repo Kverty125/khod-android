@@ -1,53 +1,48 @@
 package defpackage;
 
-import java.util.Objects;
-import java.util.concurrent.Callable;
+import android.os.DeadObjectException;
+import android.os.RemoteException;
+import com.google.android.gms.common.api.Status;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class rm2 implements Callable {
-    public final /* synthetic */ byte a;
-    public final /* synthetic */ je b;
-    public final /* synthetic */ Object c;
-    public final /* synthetic */ Object d;
+public final class rm2 extends im2 {
+    public final p52 b;
 
-    public rm2(je jeVar, se seVar, String str) {
-        this.a = (byte) 3;
-        this.d = seVar;
-        this.c = str;
-        Objects.requireNonNull(jeVar);
-        this.b = jeVar;
+    public rm2(p52 p52Var) {
+        super(4);
+        this.b = p52Var;
     }
 
-    /* JADX WARN: Bottom block not found for handler: all -> 0x0216 */
-    /* JADX WARN: Code duplicated, block: B:104:0x0239  */
-    /* JADX WARN: Code duplicated, block: B:105:0x023d  */
-    /* JADX WARN: Code duplicated, block: B:266:0x0163 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:267:0x01f9 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:270:0x01be A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:67:0x0169  */
-    /* JADX WARN: Code duplicated, block: B:70:0x0183  */
-    /* JADX WARN: Code duplicated, block: B:74:0x01b7  */
-    /* JADX WARN: Code duplicated, block: B:80:0x01d4  */
-    /* JADX WARN: Code duplicated, block: B:81:0x01dc  */
-    /* JADX WARN: Code duplicated, block: B:85:0x0202 A[LOOP:0: B:17:0x0093->B:85:0x0202, LOOP_END] */
-    @Override // java.util.concurrent.Callable
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
-    */
-    public final java.lang.Object call() throws java.lang.Throwable {
-        /*
-            Method dump skipped, instruction units count: 1512
-            To view this dump add '--comments-level debug' option
-        */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.rm2.call():java.lang.Object");
+    @Override // defpackage.im2
+    public final void c(Status status) {
+        this.b.a(new b4(status));
     }
 
-    public /* synthetic */ rm2(je jeVar, Object obj, Object obj2, byte b) {
-        this.a = b;
-        this.b = jeVar;
-        this.c = obj;
-        this.d = obj2;
+    @Override // defpackage.im2
+    public final void d(RuntimeException runtimeException) {
+        this.b.a(runtimeException);
+    }
+
+    @Override // defpackage.im2
+    public final void e(cm2 cm2Var) throws DeadObjectException {
+        try {
+            h(cm2Var);
+        } catch (DeadObjectException e) {
+            c(im2.g(e));
+            throw e;
+        } catch (RemoteException e2) {
+            c(im2.g(e2));
+        } catch (RuntimeException e3) {
+            this.b.a(e3);
+        }
+    }
+
+    public final void h(cm2 cm2Var) {
+        if (cm2Var.f.remove(null) == null) {
+            this.b.b(Boolean.FALSE);
+        } else {
+            n40.a();
+        }
     }
 }

@@ -1,28 +1,74 @@
 package defpackage;
 
-import java.util.TreeMap;
+import android.content.res.AssetManager;
+import android.os.Build;
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.FileNotFoundException;
+import java.io.Serializable;
+import java.util.concurrent.Executor;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class j60 {
-    public final String a;
-    public final String b;
-    public final long c;
-    public long d = 0;
-    public int e;
-    public final int f;
-    public final int g;
-    public int[] h;
-    public final TreeMap ii;
+    public final Executor a;
+    public final om1 b;
+    public final byte[] c;
+    public final File d;
+    public final String e;
+    public boolean f = false;
+    public k60[] g;
+    public byte[] h;
 
-    public j60(String str, String str2, long j, int i, int i2, int i3, int[] iArr, TreeMap treeMap) {
-        this.a = str;
-        this.b = str2;
-        this.c = j;
-        this.e = i;
-        this.f = i2;
-        this.g = i3;
-        this.h = iArr;
-        this.ii = treeMap;
+    public j60(AssetManager assetManager, Executor executor, om1 om1Var, String str, File file) {
+        byte[] bArr;
+        this.a = executor;
+        this.b = om1Var;
+        this.e = str;
+        this.d = file;
+        int i = Build.VERSION.SDK_INT;
+        if (i < 31) {
+            switch (i) {
+                case 26:
+                    bArr = yr.ll;
+                    break;
+                case 27:
+                    bArr = yr.kk;
+                    break;
+                case 28:
+                case 29:
+                case 30:
+                    bArr = yr.jj;
+                    break;
+                default:
+                    bArr = null;
+                    break;
+            }
+        } else {
+            bArr = yr.ii;
+        }
+        this.c = bArr;
+    }
+
+    public final FileInputStream a(AssetManager assetManager, String str) {
+        try {
+            return assetManager.openFd(str).createInputStream();
+        } catch (FileNotFoundException e) {
+            String message = e.getMessage();
+            if (message == null) {
+                return null;
+            }
+            message.contains("compressed");
+            return null;
+        }
+    }
+
+    public final void b(final int i, final Serializable serializable) {
+        this.a.execute(new Runnable() { // from class: i60
+            @Override // java.lang.Runnable
+            public final void run() {
+                this.c.b.d(i, serializable);
+            }
+        });
     }
 }

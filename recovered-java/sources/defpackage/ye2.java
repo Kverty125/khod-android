@@ -1,41 +1,24 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import android.view.View;
+import android.view.WindowInsets;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ye2 extends bb2 {
-    public boolean ll = false;
-    public int mm = 0;
-    public final /* synthetic */ ze2 nn;
-
-    public ye2(ze2 ze2Var) {
-        this.nn = ze2Var;
+public abstract class ye2 {
+    public static rh2 a(View view) {
+        WindowInsets rootWindowInsets = view.getRootWindowInsets();
+        if (rootWindowInsets == null) {
+            return null;
+        }
+        rh2 rh2VarG = rh2.g(rootWindowInsets, null);
+        oh2 oh2Var = rh2VarG.a;
+        oh2Var.qq(rh2VarG);
+        oh2Var.d(view.getRootView());
+        return rh2VarG;
     }
 
-    @Override // defpackage.af2
-    public final void a() {
-        int i = this.mm + 1;
-        this.mm = i;
-        ze2 ze2Var = this.nn;
-        if (i == ze2Var.a.size()) {
-            bb2 bb2Var = ze2Var.d;
-            if (bb2Var != null) {
-                bb2Var.a();
-            }
-            this.mm = 0;
-            this.ll = false;
-            ze2Var.e = false;
-        }
-    }
-
-    @Override // defpackage.bb2, defpackage.af2
-    public final void c() {
-        if (this.ll) {
-            return;
-        }
-        this.ll = true;
-        bb2 bb2Var = this.nn.d;
-        if (bb2Var != null) {
-            bb2Var.c();
-        }
+    public static void b(View view, int i, int i2) {
+        view.setScrollIndicators(i, i2);
     }
 }

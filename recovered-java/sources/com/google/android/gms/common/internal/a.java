@@ -9,80 +9,80 @@ import android.os.Looper;
 import android.os.RemoteException;
 import android.util.Log;
 import com.google.android.gms.common.api.Scope;
-import defpackage.cp2;
-import defpackage.dp0;
-import defpackage.eh0;
-import defpackage.em2;
-import defpackage.en2;
-import defpackage.fq2;
-import defpackage.ft2;
-import defpackage.h11;
-import defpackage.hd;
-import defpackage.hn0;
-import defpackage.ho1;
-import defpackage.im2;
-import defpackage.l00;
-import defpackage.ln0;
-import defpackage.m40;
+import defpackage.ag0;
+import defpackage.cn2;
+import defpackage.d71;
+import defpackage.ep0;
+import defpackage.fh0;
+import defpackage.in0;
+import defpackage.jd;
+import defpackage.ku2;
+import defpackage.l11;
+import defpackage.lq2;
+import defpackage.lr2;
+import defpackage.m00;
 import defpackage.mn0;
+import defpackage.n40;
 import defpackage.nn0;
+import defpackage.no1;
 import defpackage.on0;
-import defpackage.pq0;
-import defpackage.qt2;
-import defpackage.rp2;
-import defpackage.rq2;
-import defpackage.y61;
-import defpackage.zf0;
-import defpackage.zr2;
+import defpackage.pn0;
+import defpackage.qq0;
+import defpackage.ts2;
+import defpackage.wp2;
+import defpackage.ym2;
+import defpackage.yn2;
+import defpackage.zq2;
+import defpackage.zt2;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.Set;
 import java.util.concurrent.atomic.AtomicInteger;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class a {
-    public static final zf0[] xx = new zf0[0];
+    public static final ag0[] xx = new ag0[0];
     public volatile String a;
-    public eh0 b;
+    public fh0 b;
     public final Context c;
-    public final qt2 d;
-    public final en2 e;
+    public final ku2 d;
+    public final yn2 e;
     public final Object f;
     public final Object g;
-    public im2 h;
-    public hd ii;
+    public cn2 h;
+    public jd ii;
     public IInterface jj;
     public final ArrayList kk;
-    public rp2 ll;
+    public lq2 ll;
     public byte mm;
-    public final y61 nn;
-    public final y61 oo;
+    public final d71 nn;
+    public final d71 oo;
     public final short pp;
     public final String qq;
     public volatile String rr;
-    public l00 ss;
+    public m00 ss;
     public boolean tt;
-    public volatile zr2 uu;
+    public volatile ts2 uu;
     public final AtomicInteger vv;
     public final Set ww;
 
     /* JADX WARN: Multi-variable type inference failed */
-    public a(Context context, Looper looper, int i, h11 h11Var, nn0 nn0Var, on0 on0Var) {
-        qt2 qt2Var;
-        synchronized (qt2.g) {
-            qt2Var = qt2.h;
-            if (qt2Var == null) {
-                qt2Var = new qt2(context.getApplicationContext(), context.getMainLooper());
-                qt2.h = qt2Var;
+    public a(Context context, Looper looper, int i, l11 l11Var, on0 on0Var, pn0 pn0Var) {
+        ku2 ku2Var;
+        synchronized (ku2.g) {
+            ku2Var = ku2.h;
+            if (ku2Var == null) {
+                ku2Var = new ku2(context.getApplicationContext(), context.getMainLooper());
+                ku2.h = ku2Var;
             }
         }
-        Object obj = ln0.b;
-        ho1.g(nn0Var);
-        ho1.g(on0Var);
-        y61 y61Var = new y61(nn0Var);
-        y61 y61Var2 = new y61(on0Var);
-        String str = (String) h11Var.e;
+        Object obj = mn0.b;
+        no1.g(on0Var);
+        no1.g(pn0Var);
+        d71 d71Var = new d71(on0Var);
+        d71 d71Var2 = new d71(pn0Var);
+        String str = (String) l11Var.e;
         this.a = null;
         this.f = new Object();
         this.g = new Object();
@@ -92,20 +92,20 @@ public abstract class a {
         this.tt = false;
         this.uu = null;
         this.vv = new AtomicInteger(0);
-        ho1.h(context, "Context must not be null");
+        no1.h(context, "Context must not be null");
         this.c = context;
-        ho1.h(looper, "Looper must not be null");
-        this.d = qt2Var;
-        this.e = new en2(this, looper);
+        no1.h(looper, "Looper must not be null");
+        this.d = ku2Var;
+        this.e = new yn2(this, looper);
         this.pp = i;
-        this.nn = y61Var;
-        this.oo = y61Var2;
+        this.nn = d71Var;
+        this.oo = d71Var2;
         this.qq = str;
-        Set set = (Set) h11Var.d;
+        Set set = (Set) l11Var.d;
         Iterator it = set.iterator();
         while (it.hasNext()) {
             if (!set.contains((Scope) it.next())) {
-                m40.f("Expanding scopes is not permitted, use implied scopes instead");
+                n40.f("Expanding scopes is not permitted, use implied scopes instead");
                 throw null;
             }
         }
@@ -119,10 +119,10 @@ public abstract class a {
         synchronized (arrayList) {
             int size = arrayList.size();
             for (int i = 0; i < size; i++) {
-                em2 em2Var = (em2) arrayList.get(i);
-                synchronized (em2Var) {
+                ym2 ym2Var = (ym2) arrayList.get(i);
+                synchronized (ym2Var) {
                     try {
-                        em2Var.a = null;
+                        ym2Var.a = null;
                     } catch (Throwable th) {
                         throw th;
                     }
@@ -142,46 +142,46 @@ public abstract class a {
         return 203400000;
     }
 
-    public final void d(dp0 dp0Var, Set set) {
+    public final void d(ep0 ep0Var, Set set) {
         Bundle bundleB = b();
         String str = this.rr;
         short s = this.pp;
-        int i = mn0.a;
-        Scope[] scopeArr = hn0.qq;
+        int i = nn0.a;
+        Scope[] scopeArr = in0.qq;
         Bundle bundle = new Bundle();
-        zf0[] zf0VarArr = hn0.rr;
-        hn0 hn0Var = new hn0(6, s, i, null, null, scopeArr, bundle, null, zf0VarArr, zf0VarArr, true, 0, false, str);
-        hn0Var.f = this.c.getPackageName();
-        hn0Var.ii = bundleB;
+        ag0[] ag0VarArr = in0.rr;
+        in0 in0Var = new in0(6, s, i, null, null, scopeArr, bundle, null, ag0VarArr, ag0VarArr, true, 0, false, str);
+        in0Var.f = this.c.getPackageName();
+        in0Var.ii = bundleB;
         if (set != null) {
-            hn0Var.h = (Scope[]) set.toArray(new Scope[0]);
+            in0Var.h = (Scope[]) set.toArray(new Scope[0]);
         }
         if (ii()) {
-            hn0Var.jj = new Account("<<default account>>", "com.google");
-            if (dp0Var != null) {
-                hn0Var.g = dp0Var.asBinder();
+            in0Var.jj = new Account("<<default account>>", "com.google");
+            if (ep0Var != null) {
+                in0Var.g = ep0Var.asBinder();
             }
         }
-        hn0Var.kk = xx;
-        hn0Var.ll = pq0.pp;
+        in0Var.kk = xx;
+        in0Var.ll = qq0.pp;
         try {
             try {
                 synchronized (this.g) {
-                    im2 im2Var = this.h;
-                    if (im2Var != null) {
-                        im2Var.b(new cp2(this, this.vv.get()), hn0Var);
+                    cn2 cn2Var = this.h;
+                    if (cn2Var != null) {
+                        cn2Var.b(new wp2(this, this.vv.get()), in0Var);
                     }
                 }
             } catch (RemoteException | RuntimeException unused) {
                 int i2 = this.vv.get();
-                fq2 fq2Var = new fq2(this, 8, null, null);
-                en2 en2Var = this.e;
-                en2Var.sendMessage(en2Var.obtainMessage(1, i2, -1, fq2Var));
+                zq2 zq2Var = new zq2(this, 8, null, null);
+                yn2 yn2Var = this.e;
+                yn2Var.sendMessage(yn2Var.obtainMessage(1, i2, -1, zq2Var));
             }
         } catch (DeadObjectException unused2) {
             int i3 = this.vv.get();
-            en2 en2Var2 = this.e;
-            en2Var2.sendMessage(en2Var2.obtainMessage(6, i3, 3));
+            yn2 yn2Var2 = this.e;
+            yn2Var2.sendMessage(yn2Var2.obtainMessage(6, i3, 3));
         } catch (SecurityException e) {
             throw e;
         }
@@ -230,7 +230,7 @@ public abstract class a {
 
     /* JADX WARN: Multi-variable type inference failed */
     public final void kk(int i, IInterface iInterface) {
-        eh0 eh0Var;
+        fh0 fh0Var;
         if ((i == 4) != (iInterface != null)) {
             throw new IllegalArgumentException();
         }
@@ -239,69 +239,69 @@ public abstract class a {
             this.jj = iInterface;
             Bundle bundle = null;
             if (i == 1) {
-                rp2 rp2Var = this.ll;
-                if (rp2Var != null) {
-                    qt2 qt2Var = this.d;
+                lq2 lq2Var = this.ll;
+                if (lq2Var != null) {
+                    ku2 ku2Var = this.d;
                     String str = this.b.b;
-                    ho1.g(str);
+                    no1.g(str);
                     this.b.getClass();
                     if (this.qq == null) {
                         this.c.getClass();
                     }
-                    qt2Var.b(str, rp2Var, this.b.a);
+                    ku2Var.b(str, lq2Var, this.b.a);
                     this.ll = null;
                 }
             } else if (i == 2 || i == 3) {
-                rp2 rp2Var2 = this.ll;
-                if (rp2Var2 != null && (eh0Var = this.b) != null) {
-                    String str2 = eh0Var.b;
+                lq2 lq2Var2 = this.ll;
+                if (lq2Var2 != null && (fh0Var = this.b) != null) {
+                    String str2 = fh0Var.b;
                     StringBuilder sb = new StringBuilder(String.valueOf(str2).length() + 92);
                     sb.append("Calling connect() while still connected, missing disconnect() for ");
                     sb.append(str2);
                     sb.append(" on com.google.android.gms");
                     Log.e("GmsClient", sb.toString());
-                    qt2 qt2Var2 = this.d;
+                    ku2 ku2Var2 = this.d;
                     String str3 = this.b.b;
-                    ho1.g(str3);
+                    no1.g(str3);
                     this.b.getClass();
                     if (this.qq == null) {
                         this.c.getClass();
                     }
-                    qt2Var2.b(str3, rp2Var2, this.b.a);
+                    ku2Var2.b(str3, lq2Var2, this.b.a);
                     this.vv.incrementAndGet();
                 }
-                rp2 rp2Var3 = new rp2(this, this.vv.get());
-                this.ll = rp2Var3;
-                this.b = new eh0("com.google.android.gms.common.telemetry.service.START", true);
+                lq2 lq2Var3 = new lq2(this, this.vv.get());
+                this.ll = lq2Var3;
+                this.b = new fh0("com.google.android.gms.common.telemetry.service.START", true);
                 if (c() < 17895000) {
                     throw new IllegalStateException("Internal Error, the minimum apk version of this BaseGmsClient is too low to support dynamic lookup. Start service action: ".concat(String.valueOf(this.b.b)));
                 }
-                qt2 qt2Var3 = this.d;
+                ku2 ku2Var3 = this.d;
                 String str4 = this.b.b;
-                ho1.g(str4);
+                no1.g(str4);
                 this.b.getClass();
                 String name = this.qq;
                 if (name == null) {
                     name = this.c.getClass().getName();
                 }
-                l00 l00VarA = qt2Var3.a(new ft2(str4, this.b.a), rp2Var3, name);
-                if (!(l00VarA.d == 0)) {
+                m00 m00VarA = ku2Var3.a(new zt2(str4, this.b.a), lq2Var3, name);
+                if (!(m00VarA.d == 0)) {
                     new StringBuilder(String.valueOf(this.b.b).length() + 56);
-                    int i2 = l00VarA.d;
+                    int i2 = m00VarA.d;
                     if (i2 == -1) {
                         i2 = 16;
                     }
-                    if (l00VarA.e != null) {
+                    if (m00VarA.e != null) {
                         bundle = new Bundle();
-                        bundle.putParcelable("pendingIntent", l00VarA.e);
+                        bundle.putParcelable("pendingIntent", m00VarA.e);
                     }
                     int i3 = this.vv.get();
-                    rq2 rq2Var = new rq2(this, i2, bundle);
-                    en2 en2Var = this.e;
-                    en2Var.sendMessage(en2Var.obtainMessage(7, i3, -1, rq2Var));
+                    lr2 lr2Var = new lr2(this, i2, bundle);
+                    yn2 yn2Var = this.e;
+                    yn2Var.sendMessage(yn2Var.obtainMessage(7, i3, -1, lr2Var));
                 }
             } else if (i == 4) {
-                ho1.g(iInterface);
+                no1.g(iInterface);
                 System.currentTimeMillis();
             }
         }

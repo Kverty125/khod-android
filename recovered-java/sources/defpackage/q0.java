@@ -1,7 +1,50 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import android.content.Intent;
+import android.os.Parcel;
+import android.os.Parcelable;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public interface q0 {
-    void b(Object obj);
+public final class q0 implements Parcelable {
+    public static final Parcelable.Creator<q0> CREATOR = new o0(0);
+    public final int c;
+    public final Intent d;
+
+    public q0(Intent intent, int i) {
+        this.c = i;
+        this.d = intent;
+    }
+
+    @Override // android.os.Parcelable
+    public final int describeContents() {
+        return 0;
+    }
+
+    public final String toString() {
+        String strValueOf;
+        StringBuilder sb = new StringBuilder("ActivityResult{resultCode=");
+        int i = this.c;
+        if (i != -1) {
+            strValueOf = i != 0 ? String.valueOf(i) : "RESULT_CANCELED";
+        } else {
+            strValueOf = "RESULT_OK";
+        }
+        sb.append(strValueOf);
+        sb.append(", data=");
+        sb.append(this.d);
+        sb.append('}');
+        return sb.toString();
+    }
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        parcel.getClass();
+        parcel.writeInt(this.c);
+        Intent intent = this.d;
+        parcel.writeInt(intent == null ? 0 : 1);
+        if (intent != null) {
+            intent.writeToParcel(parcel, i);
+        }
+    }
 }

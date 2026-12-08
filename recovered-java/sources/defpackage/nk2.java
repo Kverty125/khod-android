@@ -1,51 +1,91 @@
 package defpackage;
 
-import android.os.Bundle;
+import android.content.ComponentName;
+import android.content.ServiceConnection;
+import android.os.IBinder;
 import android.os.IInterface;
+import android.util.Log;
 import java.util.Objects;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class nk2 extends hk2 implements IInterface {
-    public final z42 b;
-    public final /* synthetic */ pk2 c;
-    public final /* synthetic */ byte d;
-    public final bl2 e;
-    public final /* synthetic */ pk2 f;
+public final class nk2 implements ServiceConnection {
+    public final /* synthetic */ byte a;
+    public final /* synthetic */ Object b;
 
-    /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
-    public nk2(pk2 pk2Var, z42 z42Var, byte b) {
-        this(pk2Var, z42Var, (char) 0);
-        this.d = b;
-        switch (b) {
+    public /* synthetic */ nk2(pk2 pk2Var) {
+        this.a = (byte) 0;
+        Objects.requireNonNull(pk2Var);
+        this.b = pk2Var;
+    }
+
+    @Override // android.content.ServiceConnection
+    public final void onServiceConnected(ComponentName componentName, IBinder iBinder) {
+        xn2 vn2Var;
+        switch (this.a) {
+            case 0:
+                pk2 pk2Var = (pk2) this.b;
+                pk2Var.b.b("ServiceConnectionImpl.onServiceConnected(%s)", componentName);
+                pk2Var.a().post(new lk2(this, iBinder));
+                break;
             case 1:
-                Objects.requireNonNull(pk2Var);
-                this.f = pk2Var;
-                this(pk2Var, z42Var, (char) 0);
-                this.e = new bl2("OnWarmUpIntegrityTokenCallback");
+                qo2.g("BillingClientTesting", "Billing Override Service connected.");
+                sp2 sp2Var = (sp2) this.b;
+                int i = wn2.b;
+                if (iBinder == null) {
+                    vn2Var = null;
+                } else {
+                    IInterface iInterfaceQueryLocalInterface = iBinder.queryLocalInterface("com.google.android.apps.play.billingtestcompanion.aidl.IBillingOverrideService");
+                    vn2Var = iInterfaceQueryLocalInterface instanceof xn2 ? (xn2) iInterfaceQueryLocalInterface : new vn2(iBinder, "com.google.android.apps.play.billingtestcompanion.aidl.IBillingOverrideService");
+                }
+                sp2Var.b3 = vn2Var;
+                sp2Var.b2 = (byte) 2;
+                sp2Var.d0(26);
+                break;
+            case 2:
+                ru2 ru2Var = (ru2) this.b;
+                ru2Var.b.g("ServiceConnectionImpl.onServiceConnected(%s)", componentName);
+                ru2Var.a().post(new br2(this, iBinder));
                 break;
             default:
-                Objects.requireNonNull(pk2Var);
-                this.f = pk2Var;
-                this.e = new bl2("OnRequestIntegrityTokenCallback");
+                wu2 wu2Var = (wu2) this.b;
+                wu2Var.b.h("ServiceConnectionImpl.onServiceConnected(%s)", componentName);
+                wu2Var.a().post(new qu2(this, iBinder));
                 break;
         }
     }
 
-    public final void h(Bundle bundle) {
-        this.c.e.c(this.b);
+    @Override // android.content.ServiceConnection
+    public final void onServiceDisconnected(ComponentName componentName) {
+        byte b = 1;
+        switch (this.a) {
+            case 0:
+                pk2 pk2Var = (pk2) this.b;
+                pk2Var.b.b("ServiceConnectionImpl.onServiceDisconnected(%s)", componentName);
+                pk2Var.a().post(new mk2(this));
+                break;
+            case 1:
+                int i = qo2.a;
+                Log.isLoggable("BillingClientTesting", 5);
+                sp2 sp2Var = (sp2) this.b;
+                sp2Var.b3 = null;
+                sp2Var.b2 = (byte) 0;
+                break;
+            case 2:
+                ru2 ru2Var = (ru2) this.b;
+                ru2Var.b.g("ServiceConnectionImpl.onServiceDisconnected(%s)", componentName);
+                ru2Var.a().post(new bu2(this, b));
+                break;
+            default:
+                wu2 wu2Var = (wu2) this.b;
+                wu2Var.b.h("ServiceConnectionImpl.onServiceDisconnected(%s)", componentName);
+                wu2Var.a().post(new mu2(this, (byte) 1));
+                break;
+        }
     }
 
-    public final void ii(Bundle bundle) {
-        this.c.e.c(this.b);
-    }
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public nk2(pk2 pk2Var, z42 z42Var, char c) {
-        super((byte) 0);
-        Objects.requireNonNull(pk2Var);
-        this.c = pk2Var;
-        attachInterface(this, "com.google.android.play.core.integrity.protocol.IExpressIntegrityServiceCallback");
-        this.b = z42Var;
+    public /* synthetic */ nk2(Object obj, byte b) {
+        this.a = b;
+        this.b = obj;
     }
 }

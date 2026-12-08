@@ -1,19 +1,21 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class fi0 implements ci0 {
-    public final vh0 a;
-    public final vh0 b;
-    public final int c;
-    public final int d;
-    public final String e;
+public final class fi0 {
+    public final String a;
+    public final int b;
+    public final boolean c;
+    public final String d;
+    public final int e;
+    public final int f;
 
-    public fi0(vh0 vh0Var, vh0 vh0Var2, int i, int i2, String str) {
-        this.a = vh0Var;
-        this.b = vh0Var2;
-        this.d = i;
-        this.c = i2;
-        this.e = str;
+    public fi0(String str, int i, boolean z, String str2, int i2, int i3) {
+        this.a = str;
+        this.b = i;
+        this.c = z;
+        this.d = str2;
+        this.e = i2;
+        this.f = i3;
     }
 }

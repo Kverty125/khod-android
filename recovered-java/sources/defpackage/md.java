@@ -1,103 +1,58 @@
 package defpackage;
 
-import android.animation.AnimatorSet;
-import android.animation.ValueAnimator;
-import android.graphics.Point;
-import android.graphics.Rect;
-import android.os.Build;
-import android.view.Display;
-import android.view.ViewGroup;
-import android.view.WindowManager;
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+import android.animation.TimeInterpolator;
+import android.view.ViewPropertyAnimator;
+import com.google.android.material.snackbar.SnackbarContentLayout;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class md implements Runnable {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ td d;
+public final class md extends AnimatorListenerAdapter {
+    public final /* synthetic */ byte a;
+    public final /* synthetic */ vd b;
 
-    public /* synthetic */ md(td tdVar, byte b) {
-        this.c = b;
-        this.d = tdVar;
+    public /* synthetic */ md(vd vdVar, byte b) {
+        this.a = b;
+        this.b = vdVar;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        Rect rect;
-        byte b = this.c;
-        td tdVar = this.d;
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        byte b = this.a;
+        vd vdVar = this.b;
         switch (b) {
             case 0:
-                sd sdVar = tdVar.ii;
-                if (sdVar != null) {
-                    WindowManager windowManager = (WindowManager) tdVar.h.getSystemService("window");
-                    if (Build.VERSION.SDK_INT >= 30) {
-                        rect = windowManager.getCurrentWindowMetrics().getBounds();
-                    } else {
-                        Display defaultDisplay = windowManager.getDefaultDisplay();
-                        Point point = new Point();
-                        defaultDisplay.getRealSize(point);
-                        rect = new Rect();
-                        rect.right = point.x;
-                        rect.bottom = point.y;
-                    }
-                    int iHeight = rect.height();
-                    int[] iArr = new int[2];
-                    sdVar.getLocationInWindow(iArr);
-                    int height = (iHeight - (sdVar.getHeight() + iArr[1])) + ((int) sdVar.getTranslationY());
-                    int i = tdVar.rr;
-                    if (height < i) {
-                        ViewGroup.LayoutParams layoutParams = sdVar.getLayoutParams();
-                        if (!(layoutParams instanceof ViewGroup.MarginLayoutParams)) {
-                            tf0 tf0Var = td.xx;
-                        } else {
-                            int i2 = tdVar.rr;
-                            tdVar.ss = i2;
-                            ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) layoutParams;
-                            marginLayoutParams.bottomMargin = (i2 - height) + marginLayoutParams.bottomMargin;
-                            sdVar.requestLayout();
-                        }
-                    } else {
-                        tdVar.ss = i;
-                    }
-                }
-                break;
-            case 1:
-                tdVar.d(3);
+                vdVar.e();
                 break;
             default:
-                sd sdVar2 = tdVar.ii;
-                if (sdVar2 != null) {
-                    if (sdVar2.getParent() != null) {
-                        sdVar2.setVisibility(0);
-                    }
-                    if (sdVar2.getAnimationMode() != 1) {
-                        int height2 = sdVar2.getHeight();
-                        ViewGroup.LayoutParams layoutParams2 = sdVar2.getLayoutParams();
-                        if (layoutParams2 instanceof ViewGroup.MarginLayoutParams) {
-                            height2 += ((ViewGroup.MarginLayoutParams) layoutParams2).bottomMargin;
-                        }
-                        sdVar2.setTranslationY(height2);
-                        ValueAnimator valueAnimator = new ValueAnimator();
-                        valueAnimator.setIntValues(height2, 0);
-                        valueAnimator.setInterpolator(tdVar.e);
-                        valueAnimator.setDuration(tdVar.c);
-                        valueAnimator.addListener(new kd(tdVar, (byte) 0));
-                        valueAnimator.addUpdateListener(new jd(tdVar, (byte) 2));
-                        valueAnimator.start();
-                    } else {
-                        ValueAnimator valueAnimatorOfFloat = ValueAnimator.ofFloat(0.0f, 1.0f);
-                        valueAnimatorOfFloat.setInterpolator(tdVar.d);
-                        valueAnimatorOfFloat.addUpdateListener(new jd(tdVar, (byte) 0));
-                        ValueAnimator valueAnimatorOfFloat2 = ValueAnimator.ofFloat(0.8f, 1.0f);
-                        valueAnimatorOfFloat2.setInterpolator(tdVar.f);
-                        valueAnimatorOfFloat2.addUpdateListener(new jd(tdVar, (byte) 1));
-                        AnimatorSet animatorSet = new AnimatorSet();
-                        animatorSet.playTogether(valueAnimatorOfFloat, valueAnimatorOfFloat2);
-                        animatorSet.setDuration(tdVar.a);
-                        animatorSet.addListener(new kd(tdVar, (byte) 1));
-                        animatorSet.start();
-                    }
+                vdVar.e();
+                break;
+        }
+    }
+
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationStart(Animator animator) {
+        switch (this.a) {
+            case 0:
+                vd vdVar = this.b;
+                SnackbarContentLayout snackbarContentLayout = vdVar.jj;
+                int i = vdVar.c;
+                int i2 = vdVar.a;
+                int i3 = i - i2;
+                snackbarContentLayout.c.setAlpha(0.0f);
+                long j = i2;
+                ViewPropertyAnimator duration = snackbarContentLayout.c.animate().alpha(1.0f).setDuration(j);
+                TimeInterpolator timeInterpolator = snackbarContentLayout.f;
+                long j2 = i3;
+                duration.setInterpolator(timeInterpolator).setStartDelay(j2).start();
+                if (snackbarContentLayout.d.getVisibility() == 0) {
+                    snackbarContentLayout.d.setAlpha(0.0f);
+                    snackbarContentLayout.d.animate().alpha(1.0f).setDuration(j).setInterpolator(timeInterpolator).setStartDelay(j2).start();
                 }
+                break;
+            default:
+                super.onAnimationStart(animator);
                 break;
         }
     }

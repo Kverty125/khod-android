@@ -1,94 +1,52 @@
 package defpackage;
 
-import sun.misc.Unsafe;
+import java.util.concurrent.CancellationException;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class rr0 extends nx0 implements vq0, f70, xp0 {
-    public vr0 g;
+public final class rr0 extends js0 implements sk0 {
+    public final /* synthetic */ byte d;
+    public final /* synthetic */ Object e;
 
-    @Override // defpackage.f70
-    public final void a() {
-        rr0 rr0Var;
-        Unsafe unsafe;
-        long j;
-        vr0 vr0VarLl = ll();
-        while (true) {
-            Object objB2 = vr0VarLl.b2();
-            if (objB2 instanceof rr0) {
-                if (objB2 != this) {
-                    return;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ rr0(Object obj, byte b) {
+        super(1);
+        this.d = b;
+        this.e = obj;
+    }
+
+    @Override // defpackage.sk0
+    public final Object h(Object obj) {
+        byte b = this.d;
+        qc2 qc2Var = qc2.a;
+        Object obj2 = this.e;
+        switch (b) {
+            case 0:
+                Throwable th = (Throwable) obj;
+                aw1 aw1Var = ((sr0) obj2).c;
+                if (th == null) {
+                    if (aw1Var.isDone()) {
+                        return qc2Var;
+                    }
+                    n40.qq("Failed requirement.");
+                    return null;
                 }
-                cb0 cb0Var = pq0.ll;
-                do {
-                    unsafe = j9.a;
-                    j = vr0.d;
-                    if (unsafe.compareAndSwapObject(vr0VarLl, j, objB2, cb0Var)) {
-                        return;
-                    }
-                } while (unsafe.getObjectVolatile(vr0VarLl, j) == objB2);
-            } else {
-                if (!(objB2 instanceof xp0) || ((xp0) objB2).e() == null) {
-                    return;
+                if (th instanceof CancellationException) {
+                    aw1Var.cancel(true);
+                    return qc2Var;
                 }
-                while (true) {
-                    Object objH = this.h();
-                    if (objH instanceof pq1) {
-                        return;
-                    }
-                    if (objH == this) {
-                        return;
-                    }
-                    objH.getClass();
-                    nx0 nx0Var = (nx0) objH;
-                    Unsafe unsafe2 = j9.a;
-                    long j2 = nx0.f;
-                    pq1 pq1Var = (pq1) unsafe2.getObjectVolatile(nx0Var, j2);
-                    if (pq1Var == null) {
-                        pq1Var = new pq1(nx0Var);
-                        unsafe2.putObjectVolatile(nx0Var, j2, pq1Var);
-                    }
-                    pq1 pq1Var2 = pq1Var;
-                    while (true) {
-                        Unsafe unsafe3 = j9.a;
-                        long j3 = nx0.d;
-                        rr0Var = this;
-                        if (unsafe3.compareAndSwapObject(rr0Var, j3, objH, pq1Var2)) {
-                            nx0Var.f();
-                            return;
-                        } else if (unsafe3.getObjectVolatile(rr0Var, j3) != objH) {
-                            break;
-                        } else {
-                            this = rr0Var;
-                        }
-                    }
-                    this = rr0Var;
+                Throwable cause = th.getCause();
+                if (cause != null) {
+                    th = cause;
                 }
-            }
+                aw1Var.kk(th);
+                return qc2Var;
+            case 1:
+                ((hn) obj2).e(qc2Var);
+                return qc2Var;
+            default:
+                ((av1) obj2).b();
+                return qc2Var;
         }
-    }
-
-    @Override // defpackage.xp0
-    public final boolean b() {
-        return true;
-    }
-
-    @Override // defpackage.xp0
-    public final g81 e() {
-        return null;
-    }
-
-    public final vr0 ll() {
-        vr0 vr0Var = this.g;
-        if (vr0Var != null) {
-            return vr0Var;
-        }
-        yq0.d2("job");
-        throw null;
-    }
-
-    @Override // defpackage.nx0
-    public final String toString() {
-        return getClass().getSimpleName() + '@' + r40.ww(this) + "[job@" + r40.ww(ll()) + ']';
     }
 }

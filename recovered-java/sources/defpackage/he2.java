@@ -1,18 +1,46 @@
 package defpackage;
 
-import android.content.Context;
-import android.content.res.TypedArray;
-import android.util.AttributeSet;
-import android.view.View;
+import android.content.res.Resources;
+import android.graphics.drawable.Drawable;
+import android.graphics.drawable.VectorDrawable;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class he2 {
-    public static View.AccessibilityDelegate a(View view) {
-        return view.getAccessibilityDelegate();
+public final class he2 extends Drawable.ConstantState {
+    public final Drawable.ConstantState a;
+
+    public he2(Drawable.ConstantState constantState) {
+        this.a = constantState;
     }
 
-    public static void b(View view, Context context, int[] iArr, AttributeSet attributeSet, TypedArray typedArray, int i, int i2) {
-        view.saveAttributeDataForStyleable(context, iArr, attributeSet, typedArray, i, i2);
+    @Override // android.graphics.drawable.Drawable.ConstantState
+    public final boolean canApplyTheme() {
+        return this.a.canApplyTheme();
+    }
+
+    @Override // android.graphics.drawable.Drawable.ConstantState
+    public int getChangingConfigurations() {
+        return this.a.getChangingConfigurations();
+    }
+
+    @Override // android.graphics.drawable.Drawable.ConstantState
+    public final Drawable newDrawable() {
+        ie2 ie2Var = new ie2();
+        ie2Var.c = (VectorDrawable) this.a.newDrawable();
+        return ie2Var;
+    }
+
+    @Override // android.graphics.drawable.Drawable.ConstantState
+    public final Drawable newDrawable(Resources resources) {
+        ie2 ie2Var = new ie2();
+        ie2Var.c = (VectorDrawable) this.a.newDrawable(resources);
+        return ie2Var;
+    }
+
+    @Override // android.graphics.drawable.Drawable.ConstantState
+    public final Drawable newDrawable(Resources resources, Resources.Theme theme) {
+        ie2 ie2Var = new ie2();
+        ie2Var.c = (VectorDrawable) this.a.newDrawable(resources, theme);
+        return ie2Var;
     }
 }

@@ -1,48 +1,14 @@
 package defpackage;
 
-import android.os.Looper;
-import java.util.Arrays;
-import java.util.Iterator;
-import java.util.ServiceConfigurationError;
+import android.os.SystemClock;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class p01 {
-    public static final co0 a;
+public final /* synthetic */ class p01 extends el0 implements hk0 {
+    public static final p01 jj = new p01(0, SystemClock.class, "elapsedRealtime", "elapsedRealtime()J", 0);
 
-    static {
-        Object obj;
-        int i = g42.a;
-        try {
-            System.getProperty("kotlinx.coroutines.fast.service.loader");
-        } catch (SecurityException unused) {
-        }
-        try {
-            Iterator it = hv1.h1(hv1.g2(Arrays.asList(new m3()).iterator())).iterator();
-            if (it.hasNext()) {
-                Object next = it.next();
-                if (it.hasNext()) {
-                    ((m3) next).getClass();
-                    do {
-                        ((m3) it.next()).getClass();
-                    } while (it.hasNext());
-                }
-                obj = next;
-            } else {
-                obj = null;
-            }
-            if (((m3) obj) == null) {
-                m40.f("Module with the Main dispatcher is missing. Add dependency providing the Main dispatcher, e.g. 'kotlinx-coroutines-android' and ensure it has the same version as 'kotlinx-coroutines-core'");
-                return;
-            }
-            Looper mainLooper = Looper.getMainLooper();
-            if (mainLooper != null) {
-                a = new co0(do0.a(mainLooper), false);
-            } else {
-                m40.f("The main looper is not available");
-            }
-        } catch (Throwable th) {
-            throw new ServiceConfigurationError(th.getMessage(), th);
-        }
+    @Override // defpackage.hk0
+    public final Object a() {
+        return Long.valueOf(SystemClock.elapsedRealtime());
     }
 }

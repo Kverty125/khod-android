@@ -1,54 +1,110 @@
 package defpackage;
 
+import android.database.DataSetObserver;
 import android.view.View;
-import android.widget.AdapterView;
+import android.view.ViewGroup;
+import android.widget.ListAdapter;
+import android.widget.SpinnerAdapter;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class j6 implements AdapterView.OnItemClickListener {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ Object d;
+public final class j6 implements ListAdapter, SpinnerAdapter {
+    public SpinnerAdapter a;
+    public ListAdapter b;
 
-    public /* synthetic */ j6(Object obj, byte b) {
-        this.c = b;
-        this.d = obj;
+    @Override // android.widget.ListAdapter
+    public final boolean areAllItemsEnabled() {
+        ListAdapter listAdapter = this.b;
+        if (listAdapter != null) {
+            return listAdapter.areAllItemsEnabled();
+        }
+        return true;
     }
 
-    @Override // android.widget.AdapterView.OnItemClickListener
-    public final void onItemClick(AdapterView adapterView, View view, int i, long j) {
-        Object item;
-        byte b = this.c;
-        Object obj = this.d;
-        switch (b) {
-            case 0:
-                l6 l6Var = (l6) obj;
-                o6 o6Var = l6Var.c0;
-                o6Var.setSelection(i);
-                if (o6Var.getOnItemClickListener() != null) {
-                    o6Var.performItemClick(view, i, l6Var.b1.getItemId(i));
-                }
-                l6Var.dismiss();
-                break;
-            default:
-                o11 o11Var = (o11) obj;
-                mv0 mv0Var = o11Var.g;
-                if (i < 0) {
-                    item = !mv0Var.a1.isShowing() ? null : mv0Var.e.getSelectedItem();
-                } else {
-                    item = o11Var.getAdapter().getItem(i);
-                }
-                o11Var.setText(o11Var.convertSelectionToString(item), false);
-                AdapterView.OnItemClickListener onItemClickListener = o11Var.getOnItemClickListener();
-                if (onItemClickListener != null) {
-                    if (view == null || i < 0) {
-                        view = !mv0Var.a1.isShowing() ? null : mv0Var.e.getSelectedView();
-                        i = !mv0Var.a1.isShowing() ? -1 : mv0Var.e.getSelectedItemPosition();
-                        j = !mv0Var.a1.isShowing() ? Long.MIN_VALUE : mv0Var.e.getSelectedItemId();
-                    }
-                    onItemClickListener.onItemClick(mv0Var.e, view, i, j);
-                }
-                mv0Var.dismiss();
-                break;
+    @Override // android.widget.Adapter
+    public final int getCount() {
+        SpinnerAdapter spinnerAdapter = this.a;
+        if (spinnerAdapter == null) {
+            return 0;
+        }
+        return spinnerAdapter.getCount();
+    }
+
+    @Override // android.widget.SpinnerAdapter
+    public final View getDropDownView(int i, View view, ViewGroup viewGroup) {
+        SpinnerAdapter spinnerAdapter = this.a;
+        if (spinnerAdapter == null) {
+            return null;
+        }
+        return spinnerAdapter.getDropDownView(i, view, viewGroup);
+    }
+
+    @Override // android.widget.Adapter
+    public final Object getItem(int i) {
+        SpinnerAdapter spinnerAdapter = this.a;
+        if (spinnerAdapter == null) {
+            return null;
+        }
+        return spinnerAdapter.getItem(i);
+    }
+
+    @Override // android.widget.Adapter
+    public final long getItemId(int i) {
+        SpinnerAdapter spinnerAdapter = this.a;
+        if (spinnerAdapter == null) {
+            return -1L;
+        }
+        return spinnerAdapter.getItemId(i);
+    }
+
+    @Override // android.widget.Adapter
+    public final int getItemViewType(int i) {
+        return 0;
+    }
+
+    @Override // android.widget.Adapter
+    public final View getView(int i, View view, ViewGroup viewGroup) {
+        return getDropDownView(i, view, viewGroup);
+    }
+
+    @Override // android.widget.Adapter
+    public final int getViewTypeCount() {
+        return 1;
+    }
+
+    @Override // android.widget.Adapter
+    public final boolean hasStableIds() {
+        SpinnerAdapter spinnerAdapter = this.a;
+        return spinnerAdapter != null && spinnerAdapter.hasStableIds();
+    }
+
+    @Override // android.widget.Adapter
+    public final boolean isEmpty() {
+        return getCount() == 0;
+    }
+
+    @Override // android.widget.ListAdapter
+    public final boolean isEnabled(int i) {
+        ListAdapter listAdapter = this.b;
+        if (listAdapter != null) {
+            return listAdapter.isEnabled(i);
+        }
+        return true;
+    }
+
+    @Override // android.widget.Adapter
+    public final void registerDataSetObserver(DataSetObserver dataSetObserver) {
+        SpinnerAdapter spinnerAdapter = this.a;
+        if (spinnerAdapter != null) {
+            spinnerAdapter.registerDataSetObserver(dataSetObserver);
+        }
+    }
+
+    @Override // android.widget.Adapter
+    public final void unregisterDataSetObserver(DataSetObserver dataSetObserver) {
+        SpinnerAdapter spinnerAdapter = this.a;
+        if (spinnerAdapter != null) {
+            spinnerAdapter.unregisterDataSetObserver(dataSetObserver);
         }
     }
 }

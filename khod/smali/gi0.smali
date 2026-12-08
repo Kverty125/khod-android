@@ -1,22 +1,25 @@
 .class public final Lgi0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Ldi0;
 
 
 # instance fields
-.field public final a:Landroid/net/Uri;
+.field public final a:Lwh0;
 
-.field public final b:I
+.field public final b:Lwh0;
 
 .field public final c:I
 
-.field public final d:Z
+.field public final d:I
 
-.field public final e:I
+.field public final e:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(Landroid/net/Uri;IIZI)V
+.method public constructor <init>(Lwh0;Lwh0;IILjava/lang/String;)V
     .locals 0
 
     .line 1
@@ -25,30 +28,25 @@
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iput-object p1, p0, Lgi0;->a:Lwh0;
 
     .line 5
     .line 6
+    iput-object p2, p0, Lgi0;->b:Lwh0;
+
     .line 7
-    iput-object p1, p0, Lgi0;->a:Landroid/net/Uri;
-
     .line 8
+    iput p3, p0, Lgi0;->d:I
+
     .line 9
-    iput p2, p0, Lgi0;->b:I
-
     .line 10
+    iput p4, p0, Lgi0;->c:I
+
     .line 11
-    iput p3, p0, Lgi0;->c:I
-
     .line 12
+    iput-object p5, p0, Lgi0;->e:Ljava/lang/String;
+
     .line 13
-    iput-boolean p4, p0, Lgi0;->d:Z
-
     .line 14
-    .line 15
-    iput p5, p0, Lgi0;->e:I
-
-    .line 16
-    .line 17
     return-void
 .end method

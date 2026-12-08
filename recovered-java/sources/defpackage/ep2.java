@@ -1,53 +1,23 @@
 package defpackage;
 
-import android.os.Bundle;
-import android.os.IBinder;
-import android.os.IInterface;
-import android.os.Parcel;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ep2 implements gq2, IInterface {
-    public final IBinder a;
+public final class ep2 implements Runnable {
+    public final fq2 c;
+    public final dq2 d;
 
-    public ep2(IBinder iBinder) {
-        this.a = iBinder;
+    public ep2(fq2 fq2Var, dq2 dq2Var) {
+        this.c = fq2Var;
+        this.d = dq2Var;
     }
 
-    @Override // defpackage.gq2
-    public final void a(String str, Bundle bundle, pt2 pt2Var) {
-        Parcel parcelObtain = Parcel.obtain();
-        parcelObtain.writeInterfaceToken("com.google.android.play.core.appupdate.protocol.IAppUpdateService");
-        parcelObtain.writeString(str);
-        int i = yn2.a;
-        parcelObtain.writeInt(1);
-        bundle.writeToParcel(parcelObtain, 0);
-        parcelObtain.writeStrongBinder(pt2Var);
-        try {
-            this.a.transact(2, parcelObtain, null, 1);
-        } finally {
-            parcelObtain.recycle();
-        }
-    }
-
-    @Override // android.os.IInterface
-    public final IBinder asBinder() {
-        return this.a;
-    }
-
-    @Override // defpackage.gq2
-    public final void e(String str, Bundle bundle, ot2 ot2Var) {
-        Parcel parcelObtain = Parcel.obtain();
-        parcelObtain.writeInterfaceToken("com.google.android.play.core.appupdate.protocol.IAppUpdateService");
-        parcelObtain.writeString(str);
-        int i = yn2.a;
-        parcelObtain.writeInt(1);
-        bundle.writeToParcel(parcelObtain, 0);
-        parcelObtain.writeStrongBinder(ot2Var);
-        try {
-            this.a.transact(3, parcelObtain, null, 1);
-        } finally {
-            parcelObtain.recycle();
+    @Override // java.lang.Runnable
+    public final void run() {
+        if (this.c.c == this) {
+            dq2 dq2Var = this.d;
+            if (np2.ii.g0(this.c, this, fq2.h(dq2Var))) {
+                fq2.jj(this.c);
+            }
         }
     }
 }

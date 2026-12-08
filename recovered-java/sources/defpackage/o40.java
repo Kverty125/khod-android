@@ -1,246 +1,130 @@
 package defpackage;
 
-import android.util.Log;
-import java.io.ByteArrayInputStream;
-import java.io.ByteArrayOutputStream;
-import java.io.IOException;
-import java.io.ObjectInputStream;
-import java.io.ObjectOutputStream;
-import java.util.Arrays;
 import java.util.HashMap;
 import java.util.Map;
-import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class o40 {
-    public static final String b = xx0.d("Data");
-    public static final o40 c;
     public final HashMap a;
 
-    static {
-        o40 o40Var = new o40(new HashMap());
-        b(o40Var);
-        c = o40Var;
-    }
-
-    public o40(o40 o40Var) {
-        this.a = new HashMap(o40Var.a);
-    }
-
-    /* JADX WARN: Code duplicated, block: B:49:0x003f A[EXC_TOP_SPLITTER, PHI: r8
-      0x003f: PHI (r8v11 java.io.ObjectInputStream) = (r8v8 java.io.ObjectInputStream), (r8v13 java.io.ObjectInputStream) binds: [B:21:0x003d, B:7:0x001d] A[DONT_GENERATE, DONT_INLINE], SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:51:0x0059 A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Multi-variable type inference failed */
-    public static o40 a(byte[] bArr) throws Throwable {
-        Throwable e;
-        ObjectInputStream objectInputStream;
-        String str = b;
-        ObjectInputStream objectInputStream2 = 0;
-        if (bArr.length > 10240) {
-            m40.f("Data cannot occupy more than 10240 bytes when serialized");
-            return null;
+    public o40(byte b) {
+        switch (b) {
+            case 1:
+                this.a = new HashMap();
+                break;
+            case 2:
+                this.a = new HashMap();
+                break;
+            case 3:
+                this.a = new HashMap();
+                break;
+            case 4:
+                this.a = new HashMap();
+                break;
+            default:
+                this.a = new HashMap();
+                break;
         }
-        HashMap map = new HashMap();
-        ByteArrayInputStream byteArrayInputStream = new ByteArrayInputStream(bArr);
-        try {
-            try {
-                try {
-                    try {
-                        objectInputStream = new ObjectInputStream(byteArrayInputStream);
-                        try {
-                            for (int i = objectInputStream.readInt(); i > 0; i--) {
-                                map.put(objectInputStream.readUTF(), objectInputStream.readObject());
-                            }
-                        } catch (IOException e2) {
-                            e = e2;
-                            Log.e(str, "Error in Data#fromByteArray: ", e);
-                            if (objectInputStream != null) {
-                            }
-                            byteArrayInputStream.close();
-                            return new o40(map);
-                        } catch (ClassNotFoundException e3) {
-                            e = e3;
-                            Log.e(str, "Error in Data#fromByteArray: ", e);
-                            if (objectInputStream != null) {
-                            }
-                            byteArrayInputStream.close();
-                            return new o40(map);
-                        }
-                    } catch (Throwable th) {
-                        th = th;
-                        objectInputStream2 = bArr;
-                        if (objectInputStream2 != 0) {
-                            try {
-                                objectInputStream2.close();
-                            } catch (IOException e4) {
-                                Log.e(str, "Error in Data#fromByteArray: ", e4);
-                            }
-                        }
-                        try {
-                            byteArrayInputStream.close();
-                            throw th;
-                        } catch (IOException e5) {
-                            Log.e(str, "Error in Data#fromByteArray: ", e5);
-                            throw th;
-                        }
-                    }
-                } catch (IOException e6) {
-                    e = e6;
-                    e = e;
-                    objectInputStream = null;
-                    Log.e(str, "Error in Data#fromByteArray: ", e);
-                    if (objectInputStream != null) {
-                        objectInputStream.close();
-                    }
-                    byteArrayInputStream.close();
-                    return new o40(map);
-                } catch (ClassNotFoundException e7) {
-                    e = e7;
-                    e = e;
-                    objectInputStream = null;
-                    Log.e(str, "Error in Data#fromByteArray: ", e);
-                    if (objectInputStream != null) {
-                        objectInputStream.close();
-                    }
-                    byteArrayInputStream.close();
-                    return new o40(map);
-                } catch (Throwable th2) {
-                    th = th2;
-                    if (objectInputStream2 != 0) {
-                        objectInputStream2.close();
-                    }
-                    byteArrayInputStream.close();
-                    throw th;
-                }
-                byteArrayInputStream.close();
-            } catch (IOException e8) {
-                Log.e(str, "Error in Data#fromByteArray: ", e8);
+    }
+
+    public final synchronized Integer a(String str, long j, boolean z) {
+        xq1 xq1Var = (xq1) this.a.get(str);
+        if (xq1Var != null && !z) {
+            long j2 = xq1Var.a;
+            if (j >= j2 && j - j2 < 60000) {
+                xq1Var.b++;
+                return null;
             }
-            objectInputStream.close();
-        } catch (IOException e9) {
-            Log.e(str, "Error in Data#fromByteArray: ", e9);
         }
-        return new o40(map);
-    }
-
-    public static byte[] b(o40 o40Var) throws Throwable {
-        String str = b;
-        ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-        ObjectOutputStream objectOutputStream = null;
-        try {
-            try {
-                ObjectOutputStream objectOutputStream2 = new ObjectOutputStream(byteArrayOutputStream);
-                try {
-                    objectOutputStream2.writeInt(o40Var.a.size());
-                    for (Map.Entry entry : o40Var.a.entrySet()) {
-                        objectOutputStream2.writeUTF((String) entry.getKey());
-                        objectOutputStream2.writeObject(entry.getValue());
-                    }
-                    try {
-                        objectOutputStream2.close();
-                    } catch (IOException e) {
-                        Log.e(str, "Error in Data#toByteArray: ", e);
-                    }
-                    try {
-                        byteArrayOutputStream.close();
-                    } catch (IOException e2) {
-                        Log.e(str, "Error in Data#toByteArray: ", e2);
-                    }
-                    if (byteArrayOutputStream.size() <= 10240) {
-                        return byteArrayOutputStream.toByteArray();
-                    }
-                    m40.f("Data cannot occupy more than 10240 bytes when serialized");
-                    return null;
-                } catch (IOException e3) {
-                    e = e3;
-                    objectOutputStream = objectOutputStream2;
-                    Log.e(str, "Error in Data#toByteArray: ", e);
-                    byte[] byteArray = byteArrayOutputStream.toByteArray();
-                    if (objectOutputStream != null) {
-                        try {
-                            objectOutputStream.close();
-                        } catch (IOException e4) {
-                            Log.e(str, "Error in Data#toByteArray: ", e4);
-                        }
-                    }
-                    try {
-                        byteArrayOutputStream.close();
-                    } catch (IOException e5) {
-                        Log.e(str, "Error in Data#toByteArray: ", e5);
-                    }
-                    return byteArray;
-                } catch (Throwable th) {
-                    th = th;
-                    objectOutputStream = objectOutputStream2;
-                    if (objectOutputStream != null) {
-                        try {
-                            objectOutputStream.close();
-                        } catch (IOException e6) {
-                            Log.e(str, "Error in Data#toByteArray: ", e6);
-                        }
-                    }
-                    try {
-                        byteArrayOutputStream.close();
-                        throw th;
-                    } catch (IOException e7) {
-                        Log.e(str, "Error in Data#toByteArray: ", e7);
-                        throw th;
-                    }
-                }
-            } catch (Throwable th2) {
-                th = th2;
-            }
-        } catch (IOException e8) {
-            e = e8;
+        int i = xq1Var != null ? xq1Var.b : 0;
+        if (xq1Var == null) {
+            HashMap map = this.a;
+            xq1 xq1Var2 = new xq1();
+            xq1Var2.a = j;
+            xq1Var2.b = 0;
+            map.put(str, xq1Var2);
+        } else {
+            xq1Var.a = j;
+            xq1Var.b = 0;
         }
+        return Integer.valueOf(i);
     }
 
-    public final boolean equals(Object obj) {
-        if (this != obj) {
-            if (obj != null && o40.class == obj.getClass()) {
-                HashMap map = ((o40) obj).a;
-                HashMap map2 = this.a;
-                Set<String> setKeySet = map2.keySet();
-                if (setKeySet.equals(map.keySet())) {
-                    for (String str : setKeySet) {
-                        Object obj2 = map2.get(str);
-                        Object obj3 = map.get(str);
-                        if (!((obj2 == null || obj3 == null) ? obj2 == obj3 : ((obj2 instanceof Object[]) && (obj3 instanceof Object[])) ? Arrays.deepEquals((Object[]) obj2, (Object[]) obj3) : obj2.equals(obj3))) {
-                        }
-                    }
-                }
-            }
-            return false;
-        }
-        return true;
-    }
-
-    public final int hashCode() {
-        return this.a.hashCode() * 31;
-    }
-
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("Data {");
-        HashMap map = this.a;
-        if (!map.isEmpty()) {
-            for (String str : map.keySet()) {
-                sb.append(str);
-                sb.append(" : ");
-                Object obj = map.get(str);
-                if (obj instanceof Object[]) {
-                    sb.append(Arrays.toString((Object[]) obj));
+    public final void b(HashMap map) {
+        for (Map.Entry entry : map.entrySet()) {
+            String str = (String) entry.getKey();
+            Object value = entry.getValue();
+            HashMap map2 = this.a;
+            if (value == null) {
+                map2.put(str, null);
+            } else {
+                Class<?> cls = value.getClass();
+                if (cls == Boolean.class || cls == Byte.class || cls == Integer.class || cls == Long.class || cls == Float.class || cls == Double.class || cls == String.class || cls == Boolean[].class || cls == Byte[].class || cls == Integer[].class || cls == Long[].class || cls == Float[].class || cls == Double[].class || cls == String[].class) {
+                    map2.put(str, value);
                 } else {
-                    sb.append(obj);
+                    int i = 0;
+                    if (cls == boolean[].class) {
+                        boolean[] zArr = (boolean[]) value;
+                        String str2 = p40.b;
+                        Boolean[] boolArr = new Boolean[zArr.length];
+                        while (i < zArr.length) {
+                            boolArr[i] = Boolean.valueOf(zArr[i]);
+                            i++;
+                        }
+                        map2.put(str, boolArr);
+                    } else if (cls == byte[].class) {
+                        byte[] bArr = (byte[]) value;
+                        String str3 = p40.b;
+                        Byte[] bArr2 = new Byte[bArr.length];
+                        while (i < bArr.length) {
+                            bArr2[i] = Byte.valueOf(bArr[i]);
+                            i++;
+                        }
+                        map2.put(str, bArr2);
+                    } else if (cls == int[].class) {
+                        int[] iArr = (int[]) value;
+                        String str4 = p40.b;
+                        Integer[] numArr = new Integer[iArr.length];
+                        while (i < iArr.length) {
+                            numArr[i] = Integer.valueOf(iArr[i]);
+                            i++;
+                        }
+                        map2.put(str, numArr);
+                    } else if (cls == long[].class) {
+                        long[] jArr = (long[]) value;
+                        String str5 = p40.b;
+                        Long[] lArr = new Long[jArr.length];
+                        while (i < jArr.length) {
+                            lArr[i] = Long.valueOf(jArr[i]);
+                            i++;
+                        }
+                        map2.put(str, lArr);
+                    } else if (cls == float[].class) {
+                        float[] fArr = (float[]) value;
+                        String str6 = p40.b;
+                        Float[] fArr2 = new Float[fArr.length];
+                        while (i < fArr.length) {
+                            fArr2[i] = Float.valueOf(fArr[i]);
+                            i++;
+                        }
+                        map2.put(str, fArr2);
+                    } else {
+                        if (cls != double[].class) {
+                            n40.ii("Key ", str, " has invalid type ", cls);
+                            return;
+                        }
+                        double[] dArr = (double[]) value;
+                        String str7 = p40.b;
+                        Double[] dArr2 = new Double[dArr.length];
+                        while (i < dArr.length) {
+                            dArr2[i] = Double.valueOf(dArr[i]);
+                            i++;
+                        }
+                        map2.put(str, dArr2);
+                    }
                 }
-                sb.append(", ");
             }
         }
-        sb.append("}");
-        return sb.toString();
-    }
-
-    public o40(HashMap map) {
-        this.a = new HashMap(map);
     }
 }

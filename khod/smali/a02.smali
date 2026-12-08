@@ -1,314 +1,185 @@
-.class public final La02;
+.class public final synthetic La02;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Lhk0;
 
 
 # instance fields
-.field public final c:Lbm1;
+.field public final synthetic c:B
 
-.field public final d:Lbz1;
-
-.field public final e:Z
-
-.field public final f:I
+.field public final synthetic d:Ld02;
 
 
 # direct methods
-.method public constructor <init>(Lbm1;Lbz1;ZI)V
+.method public synthetic constructor <init>(Ld02;B)V
     .locals 0
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iput-byte p2, p0, La02;->c:B
 
     .line 2
     .line 3
-    .line 4
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iput-object p1, p0, La02;->d:Ld02;
 
+    .line 4
     .line 5
-    .line 6
-    .line 7
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
+    .line 7
     .line 8
-    .line 9
-    .line 10
-    iput-object p1, p0, La02;->c:Lbm1;
-
-    .line 11
-    .line 12
-    iput-object p2, p0, La02;->d:Lbz1;
-
-    .line 13
-    .line 14
-    iput-boolean p3, p0, La02;->e:Z
-
-    .line 15
-    .line 16
-    iput p4, p0, La02;->f:I
-
-    .line 17
-    .line 18
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 6
+.method public final a()Ljava/lang/Object;
+    .locals 5
 
     .line 1
-    iget-boolean v0, p0, La02;->e:Z
+    iget-byte v0, p0, La02;->c:B
 
     .line 2
     .line 3
-    iget-object v1, p0, La02;->c:Lbm1;
+    sget-object v1, Lqc2;->a:Lqc2;
 
     .line 4
     .line 5
-    iget-object v2, p0, La02;->d:Lbz1;
+    iget-object p0, p0, La02;->d:Ld02;
 
     .line 6
     .line 7
-    if-eqz v0, :cond_0
+    packed-switch v0, :pswitch_data_0
 
     .line 8
     .line 9
-    iget v0, p0, La02;->f:I
-
     .line 10
-    .line 11
-    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    const-string v0, "auto_best"
 
+    .line 11
     .line 12
+    invoke-virtual {p0, v0}, Ld02;->h(Ljava/lang/String;)V
+
     .line 13
     .line 14
-    iget-object v2, v2, Lbz1;->a:Ljh2;
-
     .line 15
+    return-object v1
+
     .line 16
-    iget-object v2, v2, Ljh2;->a:Ljava/lang/String;
+    :pswitch_0
+    iget-object v0, p0, Ld02;->a:Lcom/chess/assistant/MainActivity;
 
     .line 17
     .line 18
-    iget-object v3, v1, Lbm1;->kk:Ljava/lang/Object;
+    new-instance v2, Landroid/content/Intent;
 
     .line 19
     .line 20
-    monitor-enter v3
+    iget-object p0, p0, Ld02;->a:Lcom/chess/assistant/MainActivity;
 
     .line 21
-    :try_start_0
-    invoke-virtual {v1, v2}, Lbm1;->b(Ljava/lang/String;)Lbi2;
-
     .line 22
+    const-class v3, Lcom/chess/assistant/play/LibraryActivity;
+
     .line 23
     .line 24
-    move-result-object v1
+    invoke-direct {v2, p0, v3}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
 
     .line 25
-    monitor-exit v3
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
     .line 26
-    invoke-static {v1, v0}, Lbm1;->d(Lbi2;I)Z
-
     .line 27
+    invoke-virtual {v0, v2}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
+
     .line 28
     .line 29
-    goto :goto_1
-
     .line 30
-    :goto_0
-    :try_start_1
-    monitor-exit v3
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    return-object v1
 
     .line 31
-    throw p0
+    :pswitch_1
+    iget-object v0, p0, Ld02;->a:Lcom/chess/assistant/MainActivity;
 
     .line 32
-    :catchall_0
-    move-exception p0
-
     .line 33
-    goto :goto_0
+    new-instance v2, Landroid/content/Intent;
 
     .line 34
-    :cond_0
-    iget v0, p0, La02;->f:I
-
     .line 35
-    .line 36
-    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-object v3, p0, Ld02;->a:Lcom/chess/assistant/MainActivity;
 
+    .line 36
     .line 37
+    const-class v4, Lcom/chess/assistant/play/NativeGameActivity;
+
     .line 38
     .line 39
-    iget-object v3, v2, Lbz1;->a:Ljh2;
+    invoke-direct {v2, v3, v4}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
 
     .line 40
     .line 41
-    iget-object v3, v3, Ljh2;->a:Ljava/lang/String;
-
     .line 42
+    const-string v3, "homeAction"
+
     .line 43
-    iget-object v4, v1, Lbm1;->kk:Ljava/lang/Object;
-
     .line 44
-    .line 45
-    monitor-enter v4
+    const-string v4, "new"
 
+    .line 45
     .line 46
-    :try_start_2
-    iget-object v5, v1, Lbm1;->f:Ljava/util/HashMap;
+    invoke-virtual {v2, v3, v4}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
 
     .line 47
     .line 48
-    invoke-virtual {v5, v3}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
     .line 49
-    .line 50
-    .line 51
-    move-result-object v5
+    move-result-object v2
 
+    .line 50
+    iget-boolean p0, p0, Ld02;->jj:Z
+
+    .line 51
     .line 52
-    if-eqz v5, :cond_1
+    if-eqz p0, :cond_0
 
     .line 53
     .line 54
-    invoke-static {}, Lxx0;->c()Lxx0;
+    const-string p0, "draughts"
 
     .line 55
     .line 56
+    goto :goto_0
+
     .line 57
-    move-result-object v0
+    :cond_0
+    const-string p0, "chess"
 
     .line 58
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 59
+    :goto_0
+    const-string v3, "homeKind"
+
     .line 60
     .line 61
-    monitor-exit v4
+    invoke-virtual {v2, v3, p0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
 
     .line 62
-    goto :goto_1
-
     .line 63
-    :cond_1
-    iget-object v5, v1, Lbm1;->h:Ljava/util/HashMap;
-
     .line 64
+    move-result-object p0
+
     .line 65
-    invoke-virtual {v5, v3}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p0}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
 
     .line 66
     .line 67
     .line 68
-    move-result-object v5
+    return-object v1
 
     .line 69
-    check-cast v5, Ljava/util/Set;
-
-    .line 70
-    .line 71
-    if-eqz v5, :cond_2
-
-    .line 72
-    .line 73
-    invoke-interface {v5, v2}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
-
-    .line 74
-    .line 75
-    .line 76
-    move-result v2
-
-    .line 77
-    if-eqz v2, :cond_2
-
-    .line 78
-    .line 79
-    invoke-virtual {v1, v3}, Lbm1;->b(Ljava/lang/String;)Lbi2;
-
-    .line 80
-    .line 81
-    .line 82
-    move-result-object v1
-
-    .line 83
-    monitor-exit v4
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_1
-
-    .line 84
-    invoke-static {v1, v0}, Lbm1;->d(Lbi2;I)Z
-
-    .line 85
-    .line 86
-    .line 87
-    goto :goto_1
-
-    .line 88
-    :cond_2
-    :try_start_3
-    monitor-exit v4
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_1
-
-    .line 89
-    :goto_1
-    invoke-static {}, Lxx0;->c()Lxx0;
-
-    .line 90
-    .line 91
-    .line 92
-    move-result-object v0
-
-    .line 93
-    const-string v1, "StopWorkRunnable"
-
-    .line 94
-    .line 95
-    invoke-static {v1}, Lxx0;->d(Ljava/lang/String;)Ljava/lang/String;
-
-    .line 96
-    .line 97
-    .line 98
-    iget-object p0, p0, La02;->d:Lbz1;
-
-    .line 99
-    .line 100
-    iget-object p0, p0, Lbz1;->a:Ljh2;
-
-    .line 101
-    .line 102
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 103
-    .line 104
-    .line 105
-    return-void
-
-    .line 106
-    :goto_2
-    :try_start_4
-    monitor-exit v4
-    :try_end_4
-    .catchall {:try_start_4 .. :try_end_4} :catchall_1
-
-    .line 107
-    throw p0
-
-    .line 108
-    :catchall_1
-    move-exception p0
-
-    .line 109
-    goto :goto_2
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

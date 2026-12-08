@@ -2,9 +2,9 @@ package defpackage;
 
 import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class uu implements Iterator, cs0 {
+public abstract class uu implements Iterator, es0 {
     public byte c;
     public Object d;
 
@@ -24,7 +24,7 @@ public abstract class uu implements Iterator, cs0 {
         if (b == 2) {
             return false;
         }
-        m40.qq("hasNext called when the iterator is in the FAILED state.");
+        n40.qq("hasNext called when the iterator is in the FAILED state.");
         return false;
     }
 
@@ -43,7 +43,7 @@ public abstract class uu implements Iterator, cs0 {
                 return this.d;
             }
         }
-        m40.kk();
+        n40.kk();
         return null;
     }
 

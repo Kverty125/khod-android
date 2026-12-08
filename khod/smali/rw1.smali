@@ -1,29 +1,43 @@
-.class public abstract Lrw1;
+.class public final Lrw1;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# static fields
-.field public static final a:Lwh1;
+# instance fields
+.field public final a:Ljava/lang/String;
+
+.field public final b:I
+
+.field public final c:I
+
+.field public final d:Ljava/lang/Boolean;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(Ljava/lang/String;IILjava/lang/Boolean;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lwh1;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {v0}, Lwh1;-><init>()V
-
     .line 4
+    iput-object p1, p0, Lrw1;->a:Ljava/lang/String;
+
     .line 5
     .line 6
-    sput-object v0, Lrw1;->a:Lwh1;
+    iput p2, p0, Lrw1;->b:I
 
     .line 7
     .line 8
+    iput p3, p0, Lrw1;->c:I
+
+    .line 9
+    .line 10
+    iput-object p4, p0, Lrw1;->d:Ljava/lang/Boolean;
+
+    .line 11
+    .line 12
     return-void
 .end method

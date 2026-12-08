@@ -1,21 +1,131 @@
-.class public final Lt11;
-.super Lr11;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public abstract Lt11;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# virtual methods
-.method public final a(Lq11;)Landroid/window/OnBackInvokedCallback;
-    .locals 1
+# instance fields
+.field public final a:Landroid/view/animation/PathInterpolator;
+
+.field public final b:Landroid/view/View;
+
+.field public final c:I
+
+.field public final d:I
+
+.field public final e:I
+
+.field public f:Lfc;
+
+
+# direct methods
+.method public constructor <init>(Landroid/view/View;)V
+    .locals 4
 
     .line 1
-    new-instance v0, Ls11;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {v0, p0, p1}, Ls11;-><init>(Lt11;Lq11;)V
-
     .line 4
+    new-instance v0, Landroid/view/animation/PathInterpolator;
+
     .line 5
     .line 6
-    return-object v0
+    const/4 v1, 0x0
+
+    .line 7
+    const/high16 v2, 0x3f800000    # 1.0f
+
+    .line 8
+    .line 9
+    const v3, 0x3dcccccd    # 0.1f
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-direct {v0, v3, v3, v1, v2}, Landroid/view/animation/PathInterpolator;-><init>(FFFF)V
+
+    .line 13
+    .line 14
+    .line 15
+    iput-object v0, p0, Lt11;->a:Landroid/view/animation/PathInterpolator;
+
+    .line 16
+    .line 17
+    iput-object p1, p0, Lt11;->b:Landroid/view/View;
+
+    .line 18
+    .line 19
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object p1
+
+    .line 23
+    const v0, 0x7f0403a9
+
+    .line 24
+    .line 25
+    .line 26
+    const/16 v1, 0x12c
+
+    .line 27
+    .line 28
+    invoke-static {p1, v0, v1}, Lsb2;->b1(Landroid/content/Context;II)I
+
+    .line 29
+    .line 30
+    .line 31
+    move-result v0
+
+    .line 32
+    iput v0, p0, Lt11;->c:I
+
+    .line 33
+    .line 34
+    const v0, 0x7f0403ae
+
+    .line 35
+    .line 36
+    .line 37
+    const/16 v1, 0x96
+
+    .line 38
+    .line 39
+    invoke-static {p1, v0, v1}, Lsb2;->b1(Landroid/content/Context;II)I
+
+    .line 40
+    .line 41
+    .line 42
+    move-result v0
+
+    .line 43
+    iput v0, p0, Lt11;->d:I
+
+    .line 44
+    .line 45
+    const v0, 0x7f0403ad
+
+    .line 46
+    .line 47
+    .line 48
+    const/16 v1, 0x64
+
+    .line 49
+    .line 50
+    invoke-static {p1, v0, v1}, Lsb2;->b1(Landroid/content/Context;II)I
+
+    .line 51
+    .line 52
+    .line 53
+    move-result p1
+
+    .line 54
+    iput p1, p0, Lt11;->e:I
+
+    .line 55
+    .line 56
+    return-void
 .end method

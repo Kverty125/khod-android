@@ -1,32 +1,15 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class qb2 implements Runnable {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ ub2 d;
-    public final /* synthetic */ tb2 e;
+public final class qb2 {
+    public final int a;
+    public final double b;
+    public final l3 c;
 
-    public /* synthetic */ qb2(ub2 ub2Var, tb2 tb2Var, byte b) {
-        this.c = b;
-        this.d = ub2Var;
-        this.e = tb2Var;
-    }
-
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.c;
-        tb2 tb2Var = this.e;
-        ub2 ub2Var = this.d;
-        switch (b) {
-            case 0:
-                ub2Var.a(tb2Var);
-                tb2Var.c.removeCallbacksAndMessages(null);
-                tb2Var.b.quitSafely();
-                break;
-            default:
-                ub2Var.a(tb2Var);
-                break;
-        }
+    public qb2(int i, double d, l3 l3Var, am0 am0Var) {
+        this.a = i;
+        this.b = d;
+        this.c = l3Var;
     }
 }

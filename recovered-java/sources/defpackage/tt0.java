@@ -1,16 +1,20 @@
 package defpackage;
 
-import java.util.Set;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class tt0 {
-    public final int a;
-    public final Set b;
+    public final List a;
+    public final String b;
+    public final int c;
+    public final boolean d;
 
-    public tt0(int i, Set set) {
-        this.a = i;
-        this.b = set;
+    public tt0(List list, String str, int i, boolean z) {
+        this.a = list;
+        this.b = str;
+        this.c = i;
+        this.d = z;
     }
 
     public final boolean equals(Object obj) {
@@ -21,14 +25,16 @@ public final class tt0 {
             return false;
         }
         tt0 tt0Var = (tt0) obj;
-        return this.a == tt0Var.a && this.b.equals(tt0Var.b);
+        return this.a.equals(tt0Var.a) && zq0.a(this.b, tt0Var.b) && this.c == tt0Var.c && this.d == tt0Var.d;
     }
 
     public final int hashCode() {
-        return this.b.hashCode() + (Integer.hashCode(this.a) * 31);
+        int iHashCode = this.a.hashCode() * 31;
+        String str = this.b;
+        return Boolean.hashCode(this.d) + vj0.d(this.c, (iHashCode + (str == null ? 0 : str.hashCode())) * 31, 31);
     }
 
     public final String toString() {
-        return "Selection(square=" + this.a + ", highlightedDestinations=" + this.b + ")";
+        return "Update(numbered=" + this.a + ", reset=" + this.b + ", takenBack=" + this.c + ", incoherent=" + this.d + ")";
     }
 }

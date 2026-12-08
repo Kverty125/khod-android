@@ -1,18 +1,16 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import java.util.LinkedHashSet;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class jv {
-    public final Integer a;
-    public final Integer b;
-    public final Integer c;
-    public final Integer d;
+    public final int a;
+    public final LinkedHashSet b;
 
-    public jv(Integer num, Integer num2, Integer num3, Integer num4) {
-        this.a = num;
-        this.b = num2;
-        this.c = num3;
-        this.d = num4;
+    public jv(int i, LinkedHashSet linkedHashSet) {
+        this.a = i;
+        this.b = linkedHashSet;
     }
 
     public final boolean equals(Object obj) {
@@ -23,21 +21,14 @@ public final class jv {
             return false;
         }
         jv jvVar = (jv) obj;
-        return yq0.a(this.a, jvVar.a) && yq0.a(this.b, jvVar.b) && yq0.a(this.c, jvVar.c) && yq0.a(this.d, jvVar.d);
+        return this.a == jvVar.a && this.b.equals(jvVar.b);
     }
 
     public final int hashCode() {
-        Integer num = this.a;
-        int iHashCode = (num == null ? 0 : num.hashCode()) * 31;
-        Integer num2 = this.b;
-        int iHashCode2 = (iHashCode + (num2 == null ? 0 : num2.hashCode())) * 31;
-        Integer num3 = this.c;
-        int iHashCode3 = (iHashCode2 + (num3 == null ? 0 : num3.hashCode())) * 31;
-        Integer num4 = this.d;
-        return iHashCode3 + (num4 != null ? num4.hashCode() : 0);
+        return this.b.hashCode() + (Integer.hashCode(this.a) * 31);
     }
 
     public final String toString() {
-        return "Tile(corner=" + this.a + ", inner=" + this.b + ", centre=" + this.c + ", around=" + this.d + ")";
+        return "Selection(square=" + this.a + ", markedDestinations=" + this.b + ")";
     }
 }

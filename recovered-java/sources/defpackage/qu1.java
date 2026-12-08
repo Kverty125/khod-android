@@ -1,54 +1,96 @@
 package defpackage;
 
-import java.util.concurrent.atomic.AtomicIntegerFieldUpdater;
-import sun.misc.Unsafe;
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class qu1 extends f00 implements i81 {
-    public static final /* synthetic */ AtomicIntegerFieldUpdater e = AtomicIntegerFieldUpdater.newUpdater(qu1.class, "cleanedAndPointers$volatile");
-    public static final /* synthetic */ long f = j9.a.objectFieldOffset(qu1.class.getDeclaredField("cleanedAndPointers$volatile"));
-    private volatile /* synthetic */ int cleanedAndPointers$volatile;
-    public final long d;
+public final class qu1 {
+    public final byte a;
+    public final boolean b;
+    public final ArrayList c = new ArrayList();
+    public final ArrayList d = new ArrayList();
+    public int e;
 
-    public qu1(long j, qu1 qu1Var, int i) {
-        super(qu1Var);
-        this.d = j;
-        this.cleanedAndPointers$volatile = i << 16;
+    /* JADX WARN: Multi-variable type inference failed */
+    public qu1(int i, boolean z) {
+        this.a = i;
+        this.b = z;
     }
 
-    @Override // defpackage.f00
-    public final boolean c() {
-        return j9.a.getIntVolatile(this, f) == f() && b() != null;
-    }
-
-    public final boolean e() {
-        return e.addAndGet(this, -65536) == f() && b() != null;
-    }
-
-    public abstract int f();
-
-    public abstract void g(int i, m20 m20Var);
-
-    public final void h() {
-        if (e.incrementAndGet(this) == f()) {
-            d();
+    public final boolean a(int i, int i2, String str) {
+        str.getClass();
+        boolean z = this.b;
+        ArrayList arrayList = this.d;
+        ArrayList arrayList2 = this.c;
+        if (z && i == this.e && !arrayList2.isEmpty()) {
+            arrayList2.set(arrayList2.size() - 1, str);
+            arrayList.set(arrayList.size() - 1, Integer.valueOf(i2));
+            return true;
         }
+        if (i <= this.e) {
+            return false;
+        }
+        this.e = i;
+        arrayList2.add(str);
+        arrayList.add(Integer.valueOf(i2));
+        return true;
     }
 
-    public final boolean ii() {
-        while (true) {
-            Unsafe unsafe = j9.a;
-            long j = f;
-            int intVolatile = unsafe.getIntVolatile(this, j);
-            if (intVolatile == this.f() && this.b() != null) {
-                return false;
+    /* JADX WARN: Multi-variable type inference failed */
+    public final boolean b() {
+        ArrayList arrayList = this.c;
+        int size = arrayList.size();
+        byte b = this.a;
+        if (size >= b) {
+            int i = size - b;
+            int i2 = i + 1;
+            while (true) {
+                ArrayList arrayList2 = this.d;
+                if (i2 >= size) {
+                    List listSubList = arrayList2.subList(i, size);
+                    listSubList.getClass();
+                    if (listSubList.isEmpty()) {
+                        return true;
+                    }
+                    Iterator it = listSubList.iterator();
+                    while (it.hasNext()) {
+                        if (((Integer) it.next()).intValue() < 9000) {
+                            int iIntValue = ((Number) uy.m(listSubList)).intValue();
+                            Iterator it2 = listSubList.iterator();
+                            if (!it2.hasNext()) {
+                                n40.kk();
+                                return false;
+                            }
+                            Comparable comparable = (Comparable) it2.next();
+                            while (it2.hasNext()) {
+                                Comparable comparable2 = (Comparable) it2.next();
+                                if (comparable.compareTo(comparable2) > 0) {
+                                    comparable = comparable2;
+                                }
+                            }
+                            comparable.getClass();
+                            if (iIntValue - ((Number) comparable).intValue() > 25) {
+                                break;
+                            }
+                            return true;
+                        }
+                    }
+                    return true;
+                }
+                if (!zq0.a(arrayList.get(i2), arrayList.get(i))) {
+                    break;
+                }
+                int iIntValue2 = ((Number) arrayList2.get(i2)).intValue();
+                Object obj = arrayList2.get(i2 - 1);
+                obj.getClass();
+                if (iIntValue2 - ((Number) obj).intValue() < -40) {
+                    break;
+                }
+                i2++;
             }
-            qu1 qu1Var = this;
-            if (unsafe.compareAndSwapInt(qu1Var, j, intVolatile, intVolatile + 65536)) {
-                return true;
-            }
-            this = qu1Var;
         }
+        return false;
     }
 }

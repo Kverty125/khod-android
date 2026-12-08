@@ -1,150 +1,134 @@
-.class public final synthetic Lew0;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public Lew0;
+.super Llf2;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
-# interfaces
-.implements Lrk0;
+
+# static fields
+.field public static final c:Lkj0;
 
 
 # instance fields
-.field public final synthetic c:Lop;
-
-.field public final synthetic d:Lgw0;
-
-.field public final synthetic e:Ljava/lang/String;
-
-.field public final synthetic f:Z
-
-.field public final synthetic g:I
-
-.field public final synthetic h:I
-
-.field public final synthetic ii:I
-
-.field public final synthetic jj:Z
-
-.field public final synthetic kk:Ljava/lang/String;
+.field public final b:Lry1;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lop;Lgw0;Ljava/lang/String;ZIIIZLjava/lang/String;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lkj0;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x1
+
+    .line 4
+    invoke-direct {v0, v1}, Lkj0;-><init>(B)V
+
+    .line 5
+    .line 6
+    .line 7
+    sput-object v0, Lew0;->c:Lkj0;
+
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Llf2;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lew0;->c:Lop;
+    new-instance v0, Lry1;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lew0;->d:Lgw0;
+    invoke-direct {v0}, Lry1;-><init>()V
 
     .line 7
     .line 8
-    iput-object p3, p0, Lew0;->e:Ljava/lang/String;
-
     .line 9
+    iput-object v0, p0, Lew0;->b:Lry1;
+
     .line 10
-    iput-boolean p4, p0, Lew0;->f:Z
-
     .line 11
-    .line 12
-    iput p5, p0, Lew0;->g:I
-
-    .line 13
-    .line 14
-    iput p6, p0, Lew0;->h:I
-
-    .line 15
-    .line 16
-    iput p7, p0, Lew0;->ii:I
-
-    .line 17
-    .line 18
-    iput-boolean p8, p0, Lew0;->jj:Z
-
-    .line 19
-    .line 20
-    iput-object p9, p0, Lew0;->kk:Ljava/lang/String;
-
-    .line 21
-    .line 22
     return-void
 .end method
 
 
 # virtual methods
-.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 9
+.method public final b()V
+    .locals 5
 
     .line 1
-    move-object v7, p1
+    iget-object p0, p0, Lew0;->b:Lry1;
 
     .line 2
-    check-cast v7, Lr90;
-
     .line 3
-    .line 4
-    invoke-virtual {v7}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget v0, p0, Lry1;->e:I
 
+    .line 4
     .line 5
+    iget-object v1, p0, Lry1;->d:[Ljava/lang/Object;
+
     .line 6
     .line 7
-    iget-object v0, p0, Lew0;->d:Lgw0;
+    const/4 v2, 0x0
 
     .line 8
-    .line 9
-    iget-object v1, p0, Lew0;->e:Ljava/lang/String;
+    if-gtz v0, :cond_1
 
+    .line 9
     .line 10
+    move v3, v2
+
     .line 11
-    iget-boolean v2, p0, Lew0;->f:Z
+    :goto_0
+    if-ge v3, v0, :cond_0
 
     .line 12
     .line 13
-    iget v3, p0, Lew0;->g:I
+    const/4 v4, 0x0
 
     .line 14
+    aput-object v4, v1, v3
+
     .line 15
-    iget v4, p0, Lew0;->h:I
-
     .line 16
-    .line 17
-    iget v5, p0, Lew0;->ii:I
+    add-int/lit8 v3, v3, 0x1
 
+    .line 17
     .line 18
+    goto :goto_0
+
     .line 19
-    iget-boolean v6, p0, Lew0;->jj:Z
+    :cond_0
+    iput v2, p0, Lry1;->e:I
 
     .line 20
     .line 21
-    iget-object v8, p0, Lew0;->kk:Ljava/lang/String;
+    return-void
 
     .line 22
-    .line 23
-    invoke-virtual/range {v0 .. v8}, Lgw0;->e(Ljava/lang/String;ZIIIZLr90;Ljava/lang/String;)Li22;
+    :cond_1
+    aget-object p0, v1, v2
 
+    .line 23
     .line 24
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 25
     .line 26
-    move-result-object p1
-
     .line 27
-    iget-object p0, p0, Lew0;->c:Lop;
+    invoke-static {}, Ln40;->a()V
 
     .line 28
     .line 29
-    invoke-virtual {p0, p1}, Lop;->h(Ljava/lang/Object;)Ljava/lang/Object;
-
     .line 30
-    .line 31
-    .line 32
-    sget-object p0, Lzb2;->a:Lzb2;
-
-    .line 33
-    .line 34
-    return-object p0
+    return-void
 .end method

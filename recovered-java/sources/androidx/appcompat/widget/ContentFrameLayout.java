@@ -7,16 +7,16 @@ import android.util.DisplayMetrics;
 import android.util.TypedValue;
 import android.view.View;
 import android.widget.FrameLayout;
-import defpackage.a5;
-import defpackage.c92;
+import defpackage.b5;
 import defpackage.i;
-import defpackage.i10;
 import defpackage.in;
-import defpackage.m5;
-import defpackage.t21;
-import defpackage.xe2;
+import defpackage.j10;
+import defpackage.n5;
+import defpackage.rf2;
+import defpackage.s92;
+import defpackage.y21;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public class ContentFrameLayout extends FrameLayout {
     public TypedValue c;
@@ -26,7 +26,7 @@ public class ContentFrameLayout extends FrameLayout {
     public TypedValue g;
     public TypedValue h;
     public final Rect ii;
-    public i10 jj;
+    public j10 jj;
 
     public ContentFrameLayout(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, 0);
@@ -96,9 +96,9 @@ public class ContentFrameLayout extends FrameLayout {
     @Override // android.view.ViewGroup, android.view.View
     public final void onAttachedToWindow() {
         super.onAttachedToWindow();
-        i10 i10Var = this.jj;
-        if (i10Var != null) {
-            i10Var.getClass();
+        j10 j10Var = this.jj;
+        if (j10Var != null) {
+            j10Var.getClass();
         }
     }
 
@@ -106,13 +106,13 @@ public class ContentFrameLayout extends FrameLayout {
     public final void onDetachedFromWindow() {
         i iVar;
         super.onDetachedFromWindow();
-        i10 i10Var = this.jj;
-        if (i10Var != null) {
-            m5 m5Var = ((a5) i10Var).d;
-            ActionBarOverlayLayout actionBarOverlayLayout = m5Var.ss;
+        j10 j10Var = this.jj;
+        if (j10Var != null) {
+            n5 n5Var = ((b5) j10Var).d;
+            ActionBarOverlayLayout actionBarOverlayLayout = n5Var.ss;
             if (actionBarOverlayLayout != null) {
                 actionBarOverlayLayout.kk();
-                ActionMenuView actionMenuView = ((c92) actionBarOverlayLayout.g).a.c;
+                ActionMenuView actionMenuView = ((s92) actionBarOverlayLayout.g).a.c;
                 if (actionMenuView != null && (iVar = actionMenuView.vv) != null) {
                     iVar.d();
                     in inVar = iVar.vv;
@@ -121,23 +121,23 @@ public class ContentFrameLayout extends FrameLayout {
                     }
                 }
             }
-            if (m5Var.xx != null) {
-                m5Var.nn.getDecorView().removeCallbacks(m5Var.yy);
-                if (m5Var.xx.isShowing()) {
+            if (n5Var.xx != null) {
+                n5Var.nn.getDecorView().removeCallbacks(n5Var.yy);
+                if (n5Var.xx.isShowing()) {
                     try {
-                        m5Var.xx.dismiss();
+                        n5Var.xx.dismiss();
                     } catch (IllegalArgumentException unused) {
                     }
                 }
-                m5Var.xx = null;
+                n5Var.xx = null;
             }
-            xe2 xe2Var = m5Var.zz;
-            if (xe2Var != null) {
-                xe2Var.b();
+            rf2 rf2Var = n5Var.zz;
+            if (rf2Var != null) {
+                rf2Var.b();
             }
-            t21 t21Var = m5Var.yy(0).h;
-            if (t21Var != null) {
-                t21Var.c(true);
+            y21 y21Var = n5Var.yy(0).h;
+            if (y21Var != null) {
+                y21Var.c(true);
             }
         }
     }
@@ -279,8 +279,8 @@ public class ContentFrameLayout extends FrameLayout {
         }
     }
 
-    public void setAttachListener(i10 i10Var) {
-        this.jj = i10Var;
+    public void setAttachListener(j10 j10Var) {
+        this.jj = j10Var;
     }
 
     public ContentFrameLayout(Context context) {

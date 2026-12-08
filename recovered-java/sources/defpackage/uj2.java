@@ -1,28 +1,12 @@
 package defpackage;
 
-import android.content.Context;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class uj2 implements gk2 {
-    public final fk2 c;
+public abstract class uj2 {
+    public static final /* synthetic */ int a = 0;
 
-    public uj2(Context context) {
-        r0 r0Var = new r0(context);
-        fk2 fk2VarB = fk2.b(y80.d);
-        xh2 xh2Var = new xh2();
-        xh2Var.c = r0Var;
-        xh2Var.d = fk2VarB;
-        fk2 fk2VarB2 = fk2.b(xh2Var);
-        this.c = fk2.b(new oh2(fk2VarB2, fk2.b(new uj2(fk2VarB2))));
-    }
-
-    @Override // defpackage.gk2
-    public final /* bridge */ /* synthetic */ Object a() {
-        return new tk2((pk2) this.c.a());
-    }
-
-    public uj2(fk2 fk2Var) {
-        this.c = fk2Var;
+    static {
+        zv1.e1("OPPOSITE_CASTLING", "THEIR_KING_CENTRE", "CLOSED_CENTRE", "IQP_US", "IQP_THEM", "CARLSBAD", "ENDGAME", "AHEAD", "BEHIND", "UNDER_ATTACK", "OPENING", "PAWN_DOWN");
+        zv1.e1("CASTLED", "DEVELOPED", "STORM_STARTED", "FILE_OPEN_AT_KING", "HEAVY_ON_KING_FILE", "ATTACK_RIPE", "CENTRE_OPENED", "PAWN_TENSION", "QUEENS_OFF", "PIECES_TRADED", "ENDGAME_REACHED", "KING_ACTIVE", "ROOK_7TH", "PASSER_US", "PASSER_ADVANCED", "BLOCKADE", "OUTPOST_OCCUPIED", "WORST_IMPROVED", "ATTACK_CONTAINED", "BAD_BISHOP_GONE", "MINORITY_STARTED", "IQP_BLOCKADED", "IQP_ADVANCED", "SPACE_EQUAL", "MATERIAL_AHEAD");
     }
 }

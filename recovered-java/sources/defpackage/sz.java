@@ -1,30 +1,20 @@
 package defpackage;
 
-import androidx.activity.ComponentActivity;
+import android.os.Parcel;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class sz implements Runnable {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ ComponentActivity d;
-
-    public /* synthetic */ sz(ComponentActivity componentActivity, byte b) {
-        this.c = b;
-        this.d = componentActivity;
-    }
-
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.c;
-        ComponentActivity componentActivity = this.d;
-        switch (b) {
-            case 0:
-                int i = ComponentActivity.uu;
-                componentActivity.invalidateOptionsMenu();
-                break;
-            default:
-                ComponentActivity.ii(componentActivity);
-                break;
-        }
+public final class sz extends RuntimeException {
+    public sz(String str, Parcel parcel) {
+        int iDataPosition = parcel.dataPosition();
+        int iDataSize = parcel.dataSize();
+        int length = str.length();
+        StringBuilder sb = new StringBuilder(length + 13 + String.valueOf(iDataPosition).length() + 6 + String.valueOf(iDataSize).length());
+        sb.append(str);
+        sb.append(" Parcel: pos=");
+        sb.append(iDataPosition);
+        sb.append(" size=");
+        sb.append(iDataSize);
+        super(sb.toString());
     }
 }

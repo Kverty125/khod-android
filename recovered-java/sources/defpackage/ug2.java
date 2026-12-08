@@ -1,119 +1,58 @@
 package defpackage;
 
+import android.animation.ValueAnimator;
 import android.os.Build;
 import android.view.View;
-import java.util.Objects;
+import android.view.animation.PathInterpolator;
+import java.util.Collections;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public class ug2 {
-    public static final xg2 b;
-    public final xg2 a;
+public final class ug2 implements ValueAnimator.AnimatorUpdateListener {
+    public final /* synthetic */ ah2 a;
+    public final /* synthetic */ rh2 b;
+    public final /* synthetic */ rh2 c;
+    public final /* synthetic */ int d;
+    public final /* synthetic */ View e;
 
-    static {
-        mg2 jg2Var;
+    public ug2(ah2 ah2Var, rh2 rh2Var, rh2 rh2Var2, int i, View view) {
+        this.a = ah2Var;
+        this.b = rh2Var;
+        this.c = rh2Var2;
+        this.d = i;
+        this.e = view;
+    }
+
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+        gh2 dh2Var;
+        float animatedFraction = valueAnimator.getAnimatedFraction();
+        ah2 ah2Var = this.a;
+        zg2 zg2Var = ah2Var.a;
+        zg2Var.e(animatedFraction);
+        float fC = zg2Var.c();
+        PathInterpolator pathInterpolator = wg2.e;
         int i = Build.VERSION.SDK_INT;
+        rh2 rh2Var = this.b;
         if (i >= 34) {
-            jg2Var = new lg2();
+            dh2Var = new fh2(rh2Var);
         } else if (i >= 30) {
-            jg2Var = new kg2();
+            dh2Var = new eh2(rh2Var);
         } else {
-            jg2Var = i >= 29 ? new jg2() : new hg2();
+            dh2Var = i >= 29 ? new dh2(rh2Var) : new bh2(rh2Var);
         }
-        b = jg2Var.b().a.a().a.b().a.c();
-    }
-
-    public ug2(xg2 xg2Var) {
-        this.a = xg2Var;
-    }
-
-    public xg2 a() {
-        return this.a;
-    }
-
-    public xg2 b() {
-        return this.a;
-    }
-
-    public xg2 c() {
-        return this.a;
-    }
-
-    public void d(View view) {
-    }
-
-    public z60 e() {
-        return null;
-    }
-
-    public boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+        for (int i2 = 1; i2 <= 512; i2 <<= 1) {
+            int i3 = this.d & i2;
+            oh2 oh2Var = rh2Var.a;
+            if (i3 == 0) {
+                dh2Var.c(i2, oh2Var.f(i2));
+            } else {
+                mq0 mq0VarF = oh2Var.f(i2);
+                mq0 mq0VarF2 = this.c.a.f(i2);
+                float f = 1.0f - fC;
+                dh2Var.c(i2, rh2.e(mq0VarF, (int) (((double) ((mq0VarF.a - mq0VarF2.a) * f)) + 0.5d), (int) (((double) ((mq0VarF.b - mq0VarF2.b) * f)) + 0.5d), (int) (((double) ((mq0VarF.c - mq0VarF2.c) * f)) + 0.5d), (int) (((double) ((mq0VarF.d - mq0VarF2.d) * f)) + 0.5d)));
+            }
         }
-        if (!(obj instanceof ug2)) {
-            return false;
-        }
-        ug2 ug2Var = (ug2) obj;
-        return oo() == ug2Var.oo() && nn() == ug2Var.nn() && Objects.equals(kk(), ug2Var.kk()) && Objects.equals(ii(), ug2Var.ii()) && Objects.equals(e(), ug2Var.e());
-    }
-
-    public lq0 f(int i) {
-        return lq0.e;
-    }
-
-    public lq0 g(int i) {
-        if ((i & 8) == 0) {
-            return lq0.e;
-        }
-        m40.qq("Unable to query the maximum insets for IME");
-        return null;
-    }
-
-    public lq0 h() {
-        return kk();
-    }
-
-    public int hashCode() {
-        return Objects.hash(Boolean.valueOf(oo()), Boolean.valueOf(nn()), kk(), ii(), e());
-    }
-
-    public lq0 ii() {
-        return lq0.e;
-    }
-
-    public lq0 jj() {
-        return kk();
-    }
-
-    public lq0 kk() {
-        return lq0.e;
-    }
-
-    public lq0 ll() {
-        return kk();
-    }
-
-    public xg2 mm(int i, int i2, int i3, int i4) {
-        return b;
-    }
-
-    public boolean nn() {
-        return false;
-    }
-
-    public boolean oo() {
-        return false;
-    }
-
-    public void pp(lq0[] lq0VarArr) {
-    }
-
-    public void qq(xg2 xg2Var) {
-    }
-
-    public void rr(lq0 lq0Var) {
-    }
-
-    public void ss(int i) {
+        wg2.h(this.e, dh2Var.b(), Collections.singletonList(ah2Var));
     }
 }

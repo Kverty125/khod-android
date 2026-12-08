@@ -1,44 +1,28 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import java.util.HashMap;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class di1 {
-    public final int a;
-    public final ci1 b;
-    public final int c;
-    public final int d;
-    public final boolean e;
+public enum di1 {
+    d(""),
+    e("N"),
+    f("B"),
+    g("R"),
+    h("Q"),
+    ii("K"),
+    jj("NONE");
 
-    public di1(int i, ci1 ci1Var, int i2, int i3, boolean z) {
-        this.a = i;
-        this.b = ci1Var;
-        this.c = i2;
-        this.d = i3;
-        this.e = z;
-    }
+    public static final HashMap kk = new HashMap(7);
+    public final String c;
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    static {
+        for (di1 di1Var : values()) {
+            kk.put(di1Var.c, di1Var);
         }
-        if (!(obj instanceof di1)) {
-            return false;
-        }
-        di1 di1Var = (di1) obj;
-        return this.a == di1Var.a && this.b == di1Var.b && this.c == di1Var.c && this.d == di1Var.d && this.e == di1Var.e;
     }
 
-    public final int hashCode() {
-        return Boolean.hashCode(this.e) + uj0.d(this.d, uj0.d(this.c, (this.b.hashCode() + (Integer.hashCode(this.a) * 31)) * 31, 31), 31);
-    }
-
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("PinMark(square=");
-        sb.append(this.a);
-        sb.append(", kind=");
-        sb.append(this.b);
-        sb.append(", pinner=");
-        fy1.uu(sb, this.c, ", anchor=", this.d, ", own=");
-        return fy1.qq(sb, this.e, ")");
+    di1(String str) {
+        this.c = str;
     }
 }

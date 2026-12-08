@@ -1,166 +1,98 @@
 package defpackage;
 
-import java.util.ArrayList;
-import java.util.Iterator;
-import java.util.List;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class m80 {
-    public final l80 a;
-    public final List b;
+    public static final m80 pp;
+    public static final m80 qq;
+    public static final m80 rr;
+    public static final m80 ss;
+    public static final m80 tt;
+    public static final m80 uu;
+    public static final m80 vv;
+    public static final m80 ww;
+    public static final m80 xx;
+    public static final m80 yy;
+    public static final m80 zz;
+    public final String a;
+    public final boolean b;
     public final boolean c;
+    public final boolean d;
+    public final kn e;
+    public final tm1 f;
+    public final boolean g;
+    public final boolean h;
+    public final int ii;
+    public final boolean jj;
+    public final boolean kk;
+    public final boolean ll;
+    public final boolean mm;
+    public final byte nn;
+    public final byte oo;
 
-    public m80(l80 l80Var, List list, boolean z) {
-        l80Var.getClass();
-        this.a = l80Var;
-        this.b = list;
-        this.c = z;
-        int size = list.size();
-        byte b = l80Var.oo;
-        if (size == b * b) {
-            return;
-        }
-        m40.qq("Failed requirement.");
-        throw null;
+    static {
+        kn knVar = kn.c;
+        m80 m80Var = new m80("american", false, false, knVar, tm1.c, true, false, 32578);
+        pp = m80Var;
+        kn knVar2 = kn.d;
+        tm1 tm1Var = tm1.d;
+        m80 m80Var2 = new m80("brazilian", true, true, knVar2, tm1Var, false, false, 32578);
+        qq = m80Var2;
+        rr = a(m80Var2, "international-10", null, false, 0, 4, 8190);
+        String str = "russian";
+        boolean z = true;
+        boolean z2 = true;
+        ss = new m80(str, z, z2, knVar, tm1.e, false, false, 32578);
+        m80 m80Var3 = new m80("spanish", false, true, kn.e, tm1Var, false, false, 32322);
+        tt = m80Var3;
+        uu = a(m80Var3, "spanish-max", knVar2, false, 0, 0, 32750);
+        vv = a(m80Var, "italian", kn.g, false, 0, 0, 31342);
+        ww = a(m80Var, "czech", kn.f, false, 0, 0, 32614);
+        xx = a(m80Var, "thai", null, true, 0, 2, 18358);
+        m80 m80Var4 = new m80("turkish", false, true, knVar2, tm1Var, false, false, 32512);
+        yy = m80Var4;
+        zz = a(m80Var4, null, null, false, 0, 0, 32703);
     }
 
-    public final iw0 a() {
-        List listB = b();
-        if (!listB.isEmpty()) {
-            Iterator it = listB.iterator();
-            while (it.hasNext()) {
-                if (((sj1) it.next()).e) {
-                    return null;
-                }
-            }
-        }
-        int[] iArrC = c();
-        boolean z = this.c;
-        l80 l80Var = this.a;
-        return new iw0(new k80(l80Var, iArrC, z), l80Var);
+    /* JADX WARN: Illegal instructions before constructor call */
+    public /* synthetic */ m80(String str, boolean z, boolean z2, kn knVar, tm1 tm1Var, boolean z3, boolean z4, int i) {
+        boolean z5 = (i & 2) == 0;
+        boolean z6 = (i & 64) == 0;
+        this(str, z5, z, z2, knVar, tm1Var, z6, z3, (i & 256) != 0 ? 1 : 0, (i & 512) != 0 ? false : z4, true, false, z6, 3, 8);
     }
 
-    /* JADX WARN: Code duplicated, block: B:75:0x0160  */
-    /* JADX WARN: Code duplicated, block: B:77:0x0166  */
-    public final List b() {
-        int i;
-        int i2;
-        int i3;
-        ArrayList arrayList = new ArrayList();
-        l80 l80Var = this.a;
-        byte b = l80Var.oo;
-        List list = this.b;
-        Iterator it = list.iterator();
-        int i4 = 0;
-        while (it.hasNext()) {
-            int i5 = i4 + 1;
-            if (((Character) it.next()).charValue() != '.' && !l80Var.b(i4)) {
-                arrayList.add(new sj1(rj1.oo, 0, 0, i4, 22));
-            }
-            i4 = i5;
-        }
-        Iterator it2 = list.iterator();
-        int i6 = 0;
-        while (it2.hasNext()) {
-            int i7 = i6 + 1;
-            char cCharValue = ((Character) it2.next()).charValue();
-            if (cCharValue == 'm' && i6 / b == b - 1) {
-                arrayList.add(new sj1(rj1.pp, 1, 0, i6, 20));
-            }
-            if (cCharValue == 'w' && i6 / b == 0) {
-                arrayList.add(new sj1(rj1.pp, 0, 0, i6, 20));
-            }
-            i6 = i7;
-        }
-        int i8 = 0;
-        for (int i9 : r40.f2(l80Var).b) {
-            if (i9 > 0) {
-                i8++;
-            }
-        }
-        if (list.isEmpty()) {
-            i = 0;
-        } else {
-            Iterator it3 = list.iterator();
-            i = 0;
-            while (it3.hasNext()) {
-                char cCharValue2 = ((Character) it3.next()).charValue();
-                if (cCharValue2 == 'm' || cCharValue2 == 'M') {
-                    i++;
-                    if (i < 0) {
-                        uy.i3();
-                        throw null;
-                    }
-                }
-            }
-        }
-        if (list.isEmpty()) {
-            i2 = 0;
-        } else {
-            Iterator it4 = list.iterator();
-            i2 = 0;
-            while (it4.hasNext()) {
-                char cCharValue3 = ((Character) it4.next()).charValue();
-                if (cCharValue3 == 'w' || cCharValue3 == 'W') {
-                    i2++;
-                    if (i2 < 0) {
-                        uy.i3();
-                        throw null;
-                    }
-                }
-            }
-        }
-        if (i > i8) {
-            arrayList.add(new sj1(rj1.qq, 1, i, 0, 24));
-        }
-        if (i2 > i8) {
-            i3 = i2;
-            arrayList.add(new sj1(rj1.qq, 0, i3, 0, 24));
-        } else {
-            i3 = i2;
-        }
-        if (!arrayList.isEmpty()) {
-            int size = arrayList.size();
-            int i10 = 0;
-            while (i10 < size) {
-                Object obj = arrayList.get(i10);
-                i10++;
-                if (((sj1) obj).e) {
-                }
-            }
-            if (i != 0 || i3 == 0) {
-                arrayList.add(new sj1(rj1.rr, i == 0 ? 1 : 0, 0, 0, 12));
-            } else if (new k80(l80Var, c(), this.c).jj().isEmpty()) {
-                arrayList.add(new sj1(rj1.ss, this.c ? 1 : 0, 0, 0, 12));
-            }
-        } else if (i != 0) {
-            arrayList.add(new sj1(rj1.rr, i == 0 ? 1 : 0, 0, 0, 12));
-        } else {
-            arrayList.add(new sj1(rj1.rr, i == 0 ? 1 : 0, 0, 0, 12));
-        }
-        return ty.B(arrayList, new o2((byte) 26));
+    public static m80 a(m80 m80Var, String str, kn knVar, boolean z, int i, int i2, int i3) {
+        String str2 = (i3 & 1) != 0 ? m80Var.a : str;
+        boolean z2 = m80Var.b;
+        boolean z3 = m80Var.c;
+        boolean z4 = (i3 & 8) != 0 ? m80Var.d : true;
+        kn knVar2 = (i3 & 16) != 0 ? m80Var.e : knVar;
+        tm1 tm1Var = m80Var.f;
+        boolean z5 = (i3 & 64) != 0 ? m80Var.g : z;
+        boolean z6 = (i3 & 128) != 0 ? m80Var.h : false;
+        int i4 = (i3 & 256) != 0 ? m80Var.ii : i;
+        boolean z7 = (i3 & 512) != 0 ? m80Var.jj : true;
+        boolean z8 = (i3 & 1024) != 0 ? m80Var.kk : false;
+        boolean z9 = (i3 & 2048) != 0 ? m80Var.ll : true;
+        boolean z10 = (i3 & 4096) != 0 ? m80Var.mm : false;
+        int i5 = (i3 & 8192) != 0 ? m80Var.nn : i2;
+        byte b = (i3 & 16384) != 0 ? m80Var.oo : (byte) 10;
+        m80Var.getClass();
+        str2.getClass();
+        knVar2.getClass();
+        tm1Var.getClass();
+        return new m80(str2, z2, z3, z4, knVar2, tm1Var, z5, z6, i4, z7, z8, z9, z10, i5, b);
     }
 
-    public final int[] c() {
-        int i;
-        List list = this.b;
-        ArrayList arrayList = new ArrayList(vy.j1(list, 10));
-        Iterator it = list.iterator();
-        while (it.hasNext()) {
-            char cCharValue = ((Character) it.next()).charValue();
-            if (cCharValue == 'M') {
-                i = 2;
-            } else if (cCharValue == 'W') {
-                i = -2;
-            } else if (cCharValue != 'm') {
-                i = cCharValue != 'w' ? 0 : -1;
-            } else {
-                i = 1;
-            }
-            arrayList.add(Integer.valueOf(i));
+    public final boolean b(int i) {
+        if (i < 0) {
+            return false;
         }
-        return ty.J(arrayList);
+        byte b = this.oo;
+        if (i < b * b) {
+            return this.b || vj0.e(i, b, i / b, 2) == this.ii;
+        }
+        return false;
     }
 
     public final boolean equals(Object obj) {
@@ -171,19 +103,58 @@ public final class m80 {
             return false;
         }
         m80 m80Var = (m80) obj;
-        return yq0.a(this.a, m80Var.a) && this.b.equals(m80Var.b) && this.c == m80Var.c;
+        return zq0.a(this.a, m80Var.a) && this.b == m80Var.b && this.c == m80Var.c && this.d == m80Var.d && this.e == m80Var.e && this.f == m80Var.f && this.g == m80Var.g && this.h == m80Var.h && this.ii == m80Var.ii && this.jj == m80Var.jj && this.kk == m80Var.kk && this.ll == m80Var.ll && this.mm == m80Var.mm && this.nn == m80Var.nn && this.oo == m80Var.oo;
     }
 
     public final int hashCode() {
-        return Boolean.hashCode(this.c) + uj0.g(this.a.hashCode() * 31, 31, this.b);
+        return Integer.hashCode(this.oo) + vj0.d(this.nn, ty1.e(ty1.e(ty1.e(ty1.e(vj0.d(this.ii, ty1.e(ty1.e((this.f.hashCode() + ((this.e.hashCode() + ty1.e(ty1.e(ty1.e(this.a.hashCode() * 31, 31, this.b), 31, this.c), 31, this.d)) * 31)) * 31, 31, this.g), 31, this.h), 31), 31, this.jj), 31, this.kk), 31, this.ll), 31, this.mm), 31);
     }
 
     public final String toString() {
-        StringBuilder sb = new StringBuilder("DraughtsSetup(rules=");
+        StringBuilder sb = new StringBuilder("DraughtsRules(id=");
         sb.append(this.a);
-        sb.append(", cells=");
+        sb.append(", orthogonal=");
         sb.append(this.b);
-        sb.append(", topToMove=");
-        return fy1.qq(sb, this.c, ")");
+        sb.append(", menCaptureBackward=");
+        ty1.vv(sb, this.c, ", flyingKings=", this.d, ", capture=");
+        sb.append(this.e);
+        sb.append(", promotion=");
+        sb.append(this.f);
+        sb.append(", removeCapturedAtOnce=");
+        ty1.vv(sb, this.g, ", topMovesFirst=", this.h, ", playableParity=");
+        sb.append(this.ii);
+        sb.append(", capturesOptional=");
+        sb.append(this.jj);
+        sb.append(", menCanCaptureKings=");
+        ty1.vv(sb, this.kk, ", kingCaptureImmediateLanding=", this.ll, ", forbidCaptureReverse=");
+        sb.append(this.mm);
+        sb.append(", initialRows=");
+        sb.append((int) this.nn);
+        sb.append(", boardSize=");
+        return vj0.pp(sb, this.oo, ")");
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public m80(String str, boolean z, boolean z2, boolean z3, kn knVar, tm1 tm1Var, boolean z4, boolean z5, int i, boolean z6, boolean z7, boolean z8, boolean z9, int i2, int i3) {
+        this.a = str;
+        this.b = z;
+        this.c = z2;
+        this.d = z3;
+        this.e = knVar;
+        this.f = tm1Var;
+        this.g = z4;
+        this.h = z5;
+        this.ii = i;
+        this.jj = z6;
+        this.kk = z7;
+        this.ll = z8;
+        this.mm = z9;
+        this.nn = i2;
+        this.oo = i3;
+        if (i3 == 8 || i3 == 10) {
+            return;
+        }
+        n40.qq("Draughts boards must have 8 or 10 rows");
+        throw null;
     }
 }

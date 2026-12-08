@@ -1,49 +1,35 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class xl0 {
-    public final int a;
-    public final int b;
-    public final wl0 c;
-    public final Double d;
-    public final Double e;
+    public static final xl0 c;
+    public static final xl0 d;
+    public static final xl0 e;
+    public static final xl0 f;
+    public static final /* synthetic */ xl0[] g;
 
-    public xl0(int i, int i2, wl0 wl0Var, Double d, Double d2) {
-        this.a = i;
-        this.b = i2;
-        this.c = wl0Var;
-        this.d = d;
-        this.e = d2;
+    static {
+        xl0 xl0Var = new xl0("LOSS", 0);
+        c = xl0Var;
+        xl0 xl0Var2 = new xl0("MISSED", 1);
+        d = xl0Var2;
+        xl0 xl0Var3 = new xl0("BRILLIANT", 2);
+        e = xl0Var3;
+        xl0 xl0Var4 = new xl0("GREAT", 3);
+        f = xl0Var4;
+        xl0[] xl0VarArr = {xl0Var, xl0Var2, xl0Var3, xl0Var4};
+        g = xl0VarArr;
+        s40.qq(xl0VarArr);
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof xl0)) {
-            return false;
-        }
-        xl0 xl0Var = (xl0) obj;
-        return this.a == xl0Var.a && this.b == xl0Var.b && this.c == xl0Var.c && yq0.a(this.d, xl0Var.d) && yq0.a(this.e, xl0Var.e);
+    public static xl0 valueOf(String str) {
+        return (xl0) Enum.valueOf(xl0.class, str);
     }
 
-    public final int hashCode() {
-        int iHashCode = (this.c.hashCode() + uj0.d(this.b, Integer.hashCode(this.a) * 31, 31)) * 31;
-        Double d = this.d;
-        int iHashCode2 = (iHashCode + (d == null ? 0 : d.hashCode())) * 31;
-        Double d2 = this.e;
-        return iHashCode2 + (d2 != null ? d2.hashCode() : 0);
-    }
-
-    public final String toString() {
-        StringBuilder sbRr = uj0.rr("Moment(ply=", this.a, ", side=", this.b, ", kind=");
-        sbRr.append(this.c);
-        sbRr.append(", swing=");
-        sbRr.append(this.d);
-        sbRr.append(", loss=");
-        sbRr.append(this.e);
-        sbRr.append(")");
-        return sbRr.toString();
+    public static xl0[] values() {
+        return (xl0[]) g.clone();
     }
 }

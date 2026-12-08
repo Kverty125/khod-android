@@ -1,262 +1,129 @@
-.class public final Lau1;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public Lau1;
+.super Ljj;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Ljava/lang/AutoCloseable;
+.implements Ly20;
 
 
 # instance fields
-.field public c:[I
-
-.field public d:Z
+.field public final f:Lt10;
 
 
-# virtual methods
-.method public final declared-synchronized a(I)Lzt1;
-    .locals 9
+# direct methods
+.method public constructor <init>(Lt10;Ln20;)V
+    .locals 1
 
     .line 1
-    monitor-enter p0
+    const/4 v0, 0x1
 
     .line 2
-    :try_start_0
-    iget-boolean v0, p0, Lau1;->d:Z
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_3
+    invoke-direct {p0, p2, v0}, Ljj;-><init>(Ln20;Z)V
 
     .line 3
     .line 4
-    const/4 v1, 0x0
+    .line 5
+    iput-object p1, p0, Lau1;->f:Lt10;
 
+    .line 6
+    .line 7
+    return-void
+.end method
+
+
+# virtual methods
+.method public final c()Ly20;
+    .locals 1
+
+    .line 1
+    iget-object p0, p0, Lau1;->f:Lt10;
+
+    .line 2
+    .line 3
+    instance-of v0, p0, Ly20;
+
+    .line 4
     .line 5
     if-eqz v0, :cond_0
 
     .line 6
     .line 7
-    monitor-exit p0
+    check-cast p0, Ly20;
 
     .line 8
-    return-object v1
-
     .line 9
-    :cond_0
-    :try_start_1
-    iget-object v0, p0, Lau1;->c:[I
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_3
+    return-object p0
 
     .line 10
+    :cond_0
+    const/4 p0, 0x0
+
     .line 11
-    if-eqz v0, :cond_2
-
-    .line 12
-    .line 13
-    :try_start_2
-    array-length v2, v0
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
-
-    .line 14
-    if-ge v2, p1, :cond_1
-
-    .line 15
-    .line 16
-    move-object v0, v1
-
-    .line 17
-    :cond_1
-    if-nez v0, :cond_3
-
-    .line 18
-    .line 19
-    goto :goto_0
-
-    .line 20
-    :catchall_0
-    move-exception v0
-
-    .line 21
-    move-object p1, v0
-
-    .line 22
-    move-object v3, p0
-
-    .line 23
-    goto :goto_4
-
-    .line 24
-    :cond_2
-    :goto_0
-    :try_start_3
-    new-array v0, p1, [I
-
-    .line 25
-    .line 26
-    :cond_3
-    iput-object v1, p0, Lau1;->c:[I
-
-    .line 27
-    .line 28
-    new-instance p1, Lzt1;
-
-    .line 29
-    .line 30
-    new-instance v1, Lh4;
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_3
-
-    .line 31
-    .line 32
-    :try_start_4
-    const-class v4, Lau1;
-
-    .line 33
-    .line 34
-    const-string v5, "release"
-
-    .line 35
-    .line 36
-    const-string v6, "release([I)V"
-    :try_end_4
-    .catchall {:try_start_4 .. :try_end_4} :catchall_2
-
-    .line 37
-    .line 38
-    const/4 v7, 0x0
-
-    .line 39
-    const/16 v8, 0x1d
-
-    .line 40
-    .line 41
-    const/4 v2, 0x1
-
-    .line 42
-    move-object v3, p0
-
-    .line 43
-    :try_start_5
-    invoke-direct/range {v1 .. v8}, Lh4;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;IB)V
-    :try_end_5
-    .catchall {:try_start_5 .. :try_end_5} :catchall_1
-
-    .line 44
-    .line 45
-    .line 46
-    :try_start_6
-    invoke-direct {p1, v0, v1}, Lzt1;-><init>([ILh4;)V
-    :try_end_6
-    .catchall {:try_start_6 .. :try_end_6} :catchall_4
-
-    .line 47
-    .line 48
-    .line 49
-    monitor-exit v3
-
-    .line 50
-    return-object p1
-
-    .line 51
-    :catchall_1
-    move-exception v0
-
-    .line 52
-    goto :goto_2
-
-    .line 53
-    :goto_1
-    move-object p1, p0
-
-    .line 54
-    goto :goto_4
-
-    .line 55
-    :catchall_2
-    move-exception v0
-
-    .line 56
-    move-object v3, p0
-
-    .line 57
-    :goto_2
-    move-object p0, v0
-
-    .line 58
-    goto :goto_1
-
-    .line 59
-    :catchall_3
-    move-exception v0
-
-    .line 60
-    move-object v3, p0
-
-    .line 61
-    :goto_3
-    move-object p1, v0
-
-    .line 62
-    :goto_4
-    :try_start_7
-    monitor-exit v3
-    :try_end_7
-    .catchall {:try_start_7 .. :try_end_7} :catchall_4
-
-    .line 63
-    throw p1
-
-    .line 64
-    :catchall_4
-    move-exception v0
-
-    .line 65
-    goto :goto_3
+    return-object p0
 .end method
 
-.method public final declared-synchronized close()V
-    .locals 1
+.method public final d0()Z
+    .locals 0
 
     .line 1
-    monitor-enter p0
+    const/4 p0, 0x1
 
     .line 2
-    const/4 v0, 0x1
+    return p0
+.end method
 
+.method public rr(Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lau1;->f:Lt10;
+
+    .line 2
     .line 3
-    :try_start_0
-    iput-boolean v0, p0, Lau1;->d:Z
+    invoke-static {p0}, Lyr;->oo(Lt10;)Lt10;
 
     .line 4
     .line 5
-    const/4 v0, 0x0
-
     .line 6
-    iput-object v0, p0, Lau1;->c:[I
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    move-result-object p0
 
     .line 7
+    invoke-static {p1}, Lqq0;->e3(Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 8
-    monitor-exit p0
-
     .line 9
-    return-void
-
     .line 10
-    :goto_0
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    move-result-object p1
 
     .line 11
-    throw v0
+    invoke-static {p0, p1}, Len2;->b1(Lt10;Ljava/lang/Object;)V
 
     .line 12
-    :catchall_0
-    move-exception v0
-
     .line 13
-    goto :goto_0
+    .line 14
+    return-void
+.end method
+
+.method public ss(Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lau1;->f:Lt10;
+
+    .line 2
+    .line 3
+    invoke-static {p1}, Lqq0;->e3(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    invoke-interface {p0, p1}, Lt10;->e(Ljava/lang/Object;)V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
 .end method

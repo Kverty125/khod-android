@@ -1,15 +1,16 @@
-.class public final enum Lwo2;
-.super Ljava/lang/Enum;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Ljava/util/concurrent/Executor;
+.class public final Lwo2;
+.super Lno2;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # static fields
-.field public static final enum c:Lwo2;
+.field public static final g:Lwo2;
 
-.field public static final synthetic d:[Lwo2;
+
+# instance fields
+.field public final transient e:[Ljava/lang/Object;
+
+.field public final transient f:I
 
 
 # direct methods
@@ -21,81 +22,148 @@
 
     .line 2
     .line 3
-    const-string v1, "INSTANCE"
+    const/4 v1, 0x0
 
     .line 4
-    .line 5
-    const/4 v2, 0x0
+    new-array v2, v1, [Ljava/lang/Object;
 
+    .line 5
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, v1, v2}, Lwo2;-><init>(I[Ljava/lang/Object;)V
 
     .line 7
     .line 8
     .line 9
-    sput-object v0, Lwo2;->c:Lwo2;
+    sput-object v0, Lwo2;->g:Lwo2;
 
     .line 10
     .line 11
-    filled-new-array {v0}, [Lwo2;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object v0
-
-    .line 15
-    sput-object v0, Lwo2;->d:[Lwo2;
-
-    .line 16
-    .line 17
     return-void
 .end method
 
-.method public static values()[Lwo2;
-    .locals 1
+.method public constructor <init>(I[Ljava/lang/Object;)V
+    .locals 0
 
     .line 1
-    sget-object v0, Lwo2;->d:[Lwo2;
+    invoke-direct {p0}, Ljava/util/AbstractCollection;-><init>()V
 
     .line 2
     .line 3
-    invoke-virtual {v0}, [Lwo2;->clone()Ljava/lang/Object;
-
     .line 4
+    iput-object p2, p0, Lwo2;->e:[Ljava/lang/Object;
+
     .line 5
     .line 6
-    move-result-object v0
+    iput p1, p0, Lwo2;->f:I
 
     .line 7
-    check-cast v0, [Lwo2;
-
     .line 8
-    .line 9
-    return-object v0
+    return-void
 .end method
 
 
 # virtual methods
-.method public final execute(Ljava/lang/Runnable;)V
+.method public final b([Ljava/lang/Object;)I
+    .locals 2
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    iget-object v1, p0, Lwo2;->e:[Ljava/lang/Object;
+
+    .line 3
+    .line 4
+    iget p0, p0, Lwo2;->f:I
+
+    .line 5
+    .line 6
+    invoke-static {v1, v0, p1, v0, p0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    .line 7
+    .line 8
+    .line 9
+    return p0
+.end method
+
+.method public final c()I
     .locals 0
 
     .line 1
-    invoke-interface {p1}, Ljava/lang/Runnable;->run()V
+    iget p0, p0, Lwo2;->f:I
 
     .line 2
     .line 3
-    .line 4
-    return-void
+    return p0
 .end method
 
-.method public final toString()Ljava/lang/String;
+.method public final d()I
     .locals 0
 
     .line 1
-    const-string p0, "MoreExecutors.directExecutor()"
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final f()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final g()[Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lwo2;->e:[Ljava/lang/Object;
 
     .line 2
     .line 3
     return-object p0
+.end method
+
+.method public final get(I)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lwo2;->f:I
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lyr;->g1(II)V
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object p0, p0, Lwo2;->e:[Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    aget-object p0, p0, p1
+
+    .line 9
+    .line 10
+    invoke-static {p0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 11
+    .line 12
+    .line 13
+    return-object p0
+.end method
+
+.method public final size()I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lwo2;->f:I
+
+    .line 2
+    .line 3
+    return p0
 .end method

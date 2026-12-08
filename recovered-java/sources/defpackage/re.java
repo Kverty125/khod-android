@@ -1,41 +1,53 @@
 package defpackage;
 
-import java.io.Serializable;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class re {
-    public boolean a;
-    public Object b;
-    public Serializable c;
-    public Object d;
+    public final Integer a;
+    public final String b;
+    public final int c;
+    public final int d;
+    public final int e;
+    public final Integer f;
 
-    public final int[] a() {
-        synchronized (this) {
-            if (!this.a) {
-                return null;
-            }
-            long[] jArr = (long[]) this.b;
-            int length = jArr.length;
-            int i = 0;
-            int i2 = 0;
-            while (i < length) {
-                int i3 = i2 + 1;
-                boolean z = jArr[i] > 0;
-                boolean[] zArr = (boolean[]) this.c;
-                boolean z2 = zArr[i2];
-                int[] iArr = (int[]) this.d;
-                if (z != z2) {
-                    iArr[i2] = z ? 1 : 2;
-                } else {
-                    iArr[i2] = 0;
-                }
-                zArr[i2] = z;
-                i++;
-                i2 = i3;
-            }
-            this.a = false;
-            return (int[]) ((int[]) this.d).clone();
+    public re(Integer num, String str, int i, int i2, int i3, Integer num2) {
+        this.a = num;
+        this.b = str;
+        this.c = i;
+        this.d = i2;
+        this.e = i3;
+        this.f = num2;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (!(obj instanceof re)) {
+            return false;
+        }
+        re reVar = (re) obj;
+        return zq0.a(this.a, reVar.a) && zq0.a(this.b, reVar.b) && this.c == reVar.c && this.d == reVar.d && this.e == reVar.e && zq0.a(this.f, reVar.f);
+    }
+
+    public final int hashCode() {
+        Integer num = this.a;
+        int iD = vj0.d(this.e, vj0.d(this.d, vj0.d(this.c, vj0.f((num == null ? 0 : num.hashCode()) * 31, 31, this.b), 31), 31), 31);
+        Integer num2 = this.f;
+        return iD + (num2 != null ? num2.hashCode() : 0);
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("Query(code=");
+        sb.append(this.a);
+        sb.append(", outcome=");
+        sb.append(this.b);
+        sb.append(", returned=");
+        ty1.uu(sb, this.c, ", offers=", this.d, ", unfetched=");
+        sb.append(this.e);
+        sb.append(", status=");
+        sb.append(this.f);
+        sb.append(")");
+        return sb.toString();
     }
 }

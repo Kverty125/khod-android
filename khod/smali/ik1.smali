@@ -1,129 +1,159 @@
 .class public final synthetic Lik1;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Landroid/content/DialogInterface$OnCancelListener;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic c:Lyp1;
+.field public final synthetic c:B
 
-.field public final synthetic d:Landroid/app/Activity;
+.field public final synthetic d:Landroid/content/Context;
 
-.field public final synthetic e:I
+.field public final synthetic e:Ljava/lang/String;
+
+.field public final synthetic f:Ljava/lang/String;
+
+.field public final synthetic g:Ljava/lang/String;
+
+.field public final synthetic h:Ljava/lang/String;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lyp1;Landroid/app/Activity;I)V
+.method public synthetic constructor <init>(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p6, p0, Lik1;->c:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lik1;->d:Landroid/content/Context;
+
     .line 4
-    iput-object p1, p0, Lik1;->c:Lyp1;
-
     .line 5
+    iput-object p2, p0, Lik1;->e:Ljava/lang/String;
+
     .line 6
-    iput-object p2, p0, Lik1;->d:Landroid/app/Activity;
-
     .line 7
-    .line 8
-    iput p3, p0, Lik1;->e:I
+    iput-object p3, p0, Lik1;->f:Ljava/lang/String;
 
+    .line 8
     .line 9
+    iput-object p4, p0, Lik1;->g:Ljava/lang/String;
+
     .line 10
+    .line 11
+    iput-object p5, p0, Lik1;->h:Ljava/lang/String;
+
+    .line 12
+    .line 13
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 14
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final onCancel(Landroid/content/DialogInterface;)V
-    .locals 3
+.method public final run()V
+    .locals 13
 
     .line 1
-    iget-object p1, p0, Lik1;->c:Lyp1;
+    iget-byte v0, p0, Lik1;->c:B
 
     .line 2
     .line 3
-    iget-boolean p1, p1, Lyp1;->c:Z
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    if-nez p1, :cond_0
-
     .line 6
-    .line 7
-    sget-object p1, Li41;->a:Li41;
+    sget-object v0, Ljk1;->a:Ljava/util/concurrent/ExecutorService;
 
+    .line 7
     .line 8
+    const/4 v6, 0x1
+
     .line 9
-    iget p1, p0, Lik1;->e:I
+    iget-object v1, p0, Lik1;->d:Landroid/content/Context;
 
     .line 10
     .line 11
-    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    iget-object v2, p0, Lik1;->e:Ljava/lang/String;
 
     .line 12
     .line 13
-    .line 14
-    move-result-object p1
+    iget-object v3, p0, Lik1;->f:Ljava/lang/String;
 
+    .line 14
     .line 15
-    new-instance v0, Lyg1;
+    iget-object v4, p0, Lik1;->g:Ljava/lang/String;
 
     .line 16
     .line 17
-    const-string v1, "analyses"
+    iget-object v5, p0, Lik1;->h:Ljava/lang/String;
 
     .line 18
     .line 19
-    invoke-direct {v0, v1, p1}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-static/range {v1 .. v6}, Ljk1;->a(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
 
     .line 20
     .line 21
     .line 22
-    new-instance p1, Lyg1;
+    return-void
 
     .line 23
+    :pswitch_0
+    iget-object v7, p0, Lik1;->d:Landroid/content/Context;
+
     .line 24
-    const-string v1, "how"
-
     .line 25
+    iget-object v8, p0, Lik1;->e:Ljava/lang/String;
+
     .line 26
-    const-string v2, "back"
-
     .line 27
-    .line 28
-    invoke-direct {p1, v1, v2}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    iget-object v9, p0, Lik1;->f:Ljava/lang/String;
 
+    .line 28
     .line 29
+    iget-object v10, p0, Lik1;->g:Ljava/lang/String;
+
     .line 30
     .line 31
-    filled-new-array {v0, p1}, [Lyg1;
+    iget-object v11, p0, Lik1;->h:Ljava/lang/String;
 
     .line 32
     .line 33
-    .line 34
-    move-result-object p1
+    :try_start_0
+    sget-object p0, Ljk1;->a:Ljava/util/concurrent/ExecutorService;
 
+    .line 34
     .line 35
-    iget-object p0, p0, Lik1;->d:Landroid/app/Activity;
+    invoke-virtual {v7}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 36
     .line 37
-    const-string v0, "success_offer_dismiss"
-
     .line 38
+    const/4 v12, 0x0
+
     .line 39
-    invoke-static {p0, v0, p1}, Li41;->a(Landroid/content/Context;Ljava/lang/String;[Lyg1;)V
+    invoke-static/range {v7 .. v12}, Ljk1;->a(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 40
     .line 41
     .line 42
-    :cond_0
+    :catch_0
     return-void
+
+    .line 43
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

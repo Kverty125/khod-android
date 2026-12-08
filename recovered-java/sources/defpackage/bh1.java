@@ -1,32 +1,32 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class bh1 {
-    public static final bh1 c;
-    public static final bh1 d;
-    public static final bh1 e;
-    public static final /* synthetic */ bh1[] f;
+public final class bh1 implements ex {
+    public final Class a;
 
-    static {
-        bh1 bh1Var = new bh1("YEARLY_BEST_VALUE", 0);
-        c = bh1Var;
-        bh1 bh1Var2 = new bh1("YEARLY", 1);
-        d = bh1Var2;
-        bh1 bh1Var3 = new bh1("MONTHLY", 2);
-        e = bh1Var3;
-        bh1[] bh1VarArr = {bh1Var, bh1Var2, bh1Var3};
-        f = bh1VarArr;
-        r40.qq(bh1VarArr);
+    public bh1(Class cls) {
+        cls.getClass();
+        this.a = cls;
     }
 
-    public static bh1 valueOf(String str) {
-        return (bh1) Enum.valueOf(bh1.class, str);
+    @Override // defpackage.ex
+    public final Class a() {
+        return this.a;
     }
 
-    public static bh1[] values() {
-        return (bh1[]) f.clone();
+    public final boolean equals(Object obj) {
+        if (obj instanceof bh1) {
+            return zq0.a(this.a, ((bh1) obj).a);
+        }
+        return false;
+    }
+
+    public final int hashCode() {
+        return this.a.hashCode();
+    }
+
+    public final String toString() {
+        return this.a.toString() + " (Kotlin reflection is not available)";
     }
 }

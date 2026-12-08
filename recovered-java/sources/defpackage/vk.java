@@ -1,14 +1,23 @@
 package defpackage;
 
-import android.os.SystemClock;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class vk extends dl0 implements gk0 {
-    public static final vk jj = new vk(0, SystemClock.class, "elapsedRealtime", "elapsedRealtime()J", 0);
+public final class vk {
+    public final List a;
+    public final rl b;
+    public final tl c;
+    public final int d;
+    public final int e;
+    public final boolean f;
 
-    @Override // defpackage.gk0
-    public final Object a() {
-        return Long.valueOf(SystemClock.elapsedRealtime());
+    public vk(List list, rl rlVar, tl tlVar, int i, int i2, boolean z) {
+        this.a = list;
+        this.b = rlVar;
+        this.c = tlVar;
+        this.d = i;
+        this.e = i2;
+        this.f = z;
     }
 }

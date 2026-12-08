@@ -1,130 +1,161 @@
 package defpackage;
 
 import android.content.Context;
-import android.content.DialogInterface;
-import android.content.res.TypedArray;
-import android.graphics.drawable.Drawable;
-import android.os.Message;
 import android.view.View;
 import android.view.ViewGroup;
-import android.view.ViewParent;
-import android.view.ViewStub;
-import android.view.Window;
-import android.widget.Button;
-import android.widget.ImageView;
-import android.widget.ListAdapter;
+import android.widget.ArrayAdapter;
 import android.widget.TextView;
-import androidx.appcompat.app.AlertController$RecycleListView;
-import androidx.core.widget.NestedScrollView;
 import com.aero.khod.R;
-import java.lang.ref.WeakReference;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class u1 {
-    public final Context a;
-    public final int a0;
-    public final int a1;
-    public final int a2;
-    public final boolean a3;
-    public final w1 b;
-    public final s1 b0;
-    public final Window c;
-    public CharSequence d;
-    public CharSequence e;
-    public AlertController$RecycleListView f;
-    public ViewGroup g;
-    public Button ii;
-    public CharSequence jj;
-    public Message kk;
-    public Button ll;
-    public CharSequence mm;
-    public Message nn;
-    public Button oo;
-    public CharSequence pp;
-    public Message qq;
-    public NestedScrollView rr;
-    public Drawable ss;
-    public ImageView tt;
-    public TextView uu;
-    public TextView vv;
-    public View ww;
-    public ListAdapter xx;
-    public final int zz;
-    public boolean h = false;
-    public int yy = -1;
-    public final up b1 = new up(this, 1);
+public final class u1 extends ArrayAdapter {
+    public final /* synthetic */ byte a;
 
-    public u1(Context context, w1 w1Var, Window window) {
-        this.a = context;
-        this.b = w1Var;
-        this.c = window;
-        s1 s1Var = new s1();
-        s1Var.a = new WeakReference(w1Var);
-        this.b0 = s1Var;
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(null, do1.e, R.attr.alertDialogStyle, 0);
-        this.zz = typedArrayObtainStyledAttributes.getResourceId(0, 0);
-        typedArrayObtainStyledAttributes.getResourceId(2, 0);
-        this.a0 = typedArrayObtainStyledAttributes.getResourceId(4, 0);
-        typedArrayObtainStyledAttributes.getResourceId(5, 0);
-        this.a1 = typedArrayObtainStyledAttributes.getResourceId(7, 0);
-        this.a2 = typedArrayObtainStyledAttributes.getResourceId(3, 0);
-        this.a3 = typedArrayObtainStyledAttributes.getBoolean(6, true);
-        typedArrayObtainStyledAttributes.getDimensionPixelSize(1, 0);
-        typedArrayObtainStyledAttributes.recycle();
-        w1Var.d().f(1);
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ u1(Context context, int i, int i2, Object[] objArr) {
+        super(context, i, i2, objArr);
+        this.a = (byte) 0;
     }
 
-    public static boolean a(View view) {
-        if (view.onCheckIsTextEditor()) {
-            return true;
+    @Override // android.widget.ArrayAdapter, android.widget.BaseAdapter, android.widget.SpinnerAdapter
+    public final View getDropDownView(int i, View view, ViewGroup viewGroup) {
+        TextView textView;
+        switch (this.a) {
+            case 1:
+                viewGroup.getClass();
+                View dropDownView = super.getDropDownView(i, view, viewGroup);
+                textView = dropDownView instanceof TextView ? (TextView) dropDownView : null;
+                if (textView != null) {
+                    textView.setTextColor(getContext().getColor(R.color.text_primary));
+                }
+                dropDownView.getClass();
+                return dropDownView;
+            case 2:
+                viewGroup.getClass();
+                View dropDownView2 = super.getDropDownView(i, view, viewGroup);
+                textView = dropDownView2 instanceof TextView ? (TextView) dropDownView2 : null;
+                if (textView != null) {
+                    textView.setTextColor(getContext().getColor(R.color.text_primary));
+                }
+                dropDownView2.getClass();
+                return dropDownView2;
+            case 3:
+                viewGroup.getClass();
+                View dropDownView3 = super.getDropDownView(i, view, viewGroup);
+                textView = dropDownView3 instanceof TextView ? (TextView) dropDownView3 : null;
+                if (textView != null) {
+                    textView.setTextColor(getContext().getColor(R.color.text_primary));
+                }
+                dropDownView3.getClass();
+                return dropDownView3;
+            case 4:
+                viewGroup.getClass();
+                View dropDownView4 = super.getDropDownView(i, view, viewGroup);
+                textView = dropDownView4 instanceof TextView ? (TextView) dropDownView4 : null;
+                if (textView != null) {
+                    textView.setTextColor(getContext().getColor(R.color.text_primary));
+                }
+                dropDownView4.getClass();
+                return dropDownView4;
+            case 5:
+                viewGroup.getClass();
+                View dropDownView5 = super.getDropDownView(i, view, viewGroup);
+                textView = dropDownView5 instanceof TextView ? (TextView) dropDownView5 : null;
+                if (textView != null) {
+                    textView.setTextColor(getContext().getColor(R.color.text_primary));
+                }
+                dropDownView5.getClass();
+                return dropDownView5;
+            default:
+                return super.getDropDownView(i, view, viewGroup);
         }
-        if (!(view instanceof ViewGroup)) {
-            return false;
+    }
+
+    @Override // android.widget.ArrayAdapter, android.widget.Adapter
+    public final long getItemId(int i) {
+        switch (this.a) {
+            case 0:
+                return i;
+            default:
+                return super.getItemId(i);
         }
-        ViewGroup viewGroup = (ViewGroup) view;
-        int childCount = viewGroup.getChildCount();
-        while (childCount > 0) {
-            childCount--;
-            if (a(viewGroup.getChildAt(childCount))) {
+    }
+
+    @Override // android.widget.ArrayAdapter, android.widget.Adapter
+    public final View getView(int i, View view, ViewGroup viewGroup) {
+        TextView textView;
+        switch (this.a) {
+            case 1:
+                viewGroup.getClass();
+                View view2 = super.getView(i, view, viewGroup);
+                view2.getClass();
+                textView = view2 instanceof TextView ? (TextView) view2 : null;
+                if (textView != null) {
+                    textView.setTextColor(getContext().getColor(R.color.text_primary));
+                }
+                return view2;
+            case 2:
+                viewGroup.getClass();
+                View view3 = super.getView(i, view, viewGroup);
+                view3.getClass();
+                textView = view3 instanceof TextView ? (TextView) view3 : null;
+                if (textView != null) {
+                    textView.setTextColor(getContext().getColor(R.color.text_primary));
+                }
+                return view3;
+            case 3:
+                viewGroup.getClass();
+                View view4 = super.getView(i, view, viewGroup);
+                view4.getClass();
+                textView = view4 instanceof TextView ? (TextView) view4 : null;
+                if (textView != null) {
+                    textView.setTextColor(getContext().getColor(R.color.text_primary));
+                }
+                return view4;
+            case 4:
+                viewGroup.getClass();
+                View view5 = super.getView(i, view, viewGroup);
+                view5.getClass();
+                textView = view5 instanceof TextView ? (TextView) view5 : null;
+                if (textView != null) {
+                    textView.setTextColor(getContext().getColor(R.color.text_primary));
+                }
+                return view5;
+            case 5:
+                viewGroup.getClass();
+                View view6 = super.getView(i, view, viewGroup);
+                view6.getClass();
+                textView = view6 instanceof TextView ? (TextView) view6 : null;
+                if (textView != null) {
+                    textView.setTextColor(getContext().getColor(R.color.text_primary));
+                }
+                return view6;
+            default:
+                return super.getView(i, view, viewGroup);
+        }
+    }
+
+    @Override // android.widget.BaseAdapter, android.widget.Adapter
+    public final boolean hasStableIds() {
+        switch (this.a) {
+            case 0:
                 return true;
-            }
+            default:
+                return super.hasStableIds();
         }
-        return false;
     }
 
-    public static ViewGroup b(View view, View view2) {
-        if (view == null) {
-            if (view2 instanceof ViewStub) {
-                view2 = ((ViewStub) view2).inflate();
-            }
-            return (ViewGroup) view2;
-        }
-        if (view2 != null) {
-            ViewParent parent = view2.getParent();
-            if (parent instanceof ViewGroup) {
-                ((ViewGroup) parent).removeView(view2);
-            }
-        }
-        if (view instanceof ViewStub) {
-            view = ((ViewStub) view).inflate();
-        }
-        return (ViewGroup) view;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ u1(Context context, int i, List list, byte b) {
+        super(context, i, list);
+        this.a = b;
     }
 
-    public final void c(int i, CharSequence charSequence, DialogInterface.OnClickListener onClickListener) {
-        Message messageObtainMessage = onClickListener != null ? this.b0.obtainMessage(i, onClickListener) : null;
-        if (i == -3) {
-            this.pp = charSequence;
-            this.qq = messageObtainMessage;
-        } else if (i == -2) {
-            this.mm = charSequence;
-            this.nn = messageObtainMessage;
-        } else if (i != -1) {
-            m40.qq("Button does not exist");
-        } else {
-            this.jj = charSequence;
-            this.kk = messageObtainMessage;
-        }
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ u1(Context context, int i, Object[] objArr, byte b) {
+        super(context, i, objArr);
+        this.a = b;
     }
 }

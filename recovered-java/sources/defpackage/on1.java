@@ -1,12 +1,27 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class on1 extends dl0 implements rk0 {
-    public static final on1 jj = new on1(1, xq0.class, "red", "read$red(I)Z", 0);
+public final class on1 {
+    public final long a;
+    public final x9 b;
+    public final String c;
+    public final long d;
+    public final String e;
+    public String f;
+    public yc2 g;
+    public int h;
+    public String ii;
+    public String jj;
 
-    @Override // defpackage.rk0
-    public final Object h(Object obj) {
-        return Boolean.valueOf(pq0.d2(((Number) obj).intValue(), 2));
+    public on1(long j, x9 x9Var, String str, long j2, String str2, String str3) {
+        str3.getClass();
+        this.a = j;
+        this.b = x9Var;
+        this.c = str;
+        this.d = j2;
+        this.e = str2;
+        this.f = str3;
+        this.g = yc2.c;
     }
 }

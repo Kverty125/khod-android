@@ -1,280 +1,770 @@
 .class public final Lr31;
-.super Lc1;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Lk5;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
-
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lr31;",
-            ">;"
-        }
-    .end annotation
-.end field
+# interfaces
+.implements Landroid/view/Menu;
 
 
 # instance fields
-.field public final c:I
-
-.field public final d:I
-
-.field public final e:I
-
-.field public final f:J
-
-.field public final g:J
-
-.field public final h:Ljava/lang/String;
-
-.field public final ii:Ljava/lang/String;
-
-.field public final jj:I
-
-.field public final kk:I
+.field public final c:Ly21;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Ln0;
-
-    .line 2
-    .line 3
-    const/16 v1, 0xf
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ln0;-><init>(B)V
-
-    .line 6
-    .line 7
-    .line 8
-    sput-object v0, Lr31;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 9
-    .line 10
-    return-void
-.end method
-
-.method public constructor <init>(IIIJJLjava/lang/String;Ljava/lang/String;II)V
+.method public constructor <init>(Landroid/content/Context;Ly21;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, p1}, Lk5;-><init>(Landroid/content/Context;)V
 
     .line 2
     .line 3
     .line 4
-    iput p1, p0, Lr31;->c:I
+    if-eqz p2, :cond_0
 
     .line 5
     .line 6
-    iput p2, p0, Lr31;->d:I
+    iput-object p2, p0, Lr31;->c:Ly21;
 
     .line 7
     .line 8
-    iput p3, p0, Lr31;->e:I
+    return-void
 
     .line 9
+    :cond_0
+    const-string p0, "Wrapped Object can not be null."
+
     .line 10
-    iput-wide p4, p0, Lr31;->f:J
-
     .line 11
-    .line 12
-    iput-wide p6, p0, Lr31;->g:J
+    invoke-static {p0}, Ln40;->qq(Ljava/lang/String;)V
 
+    .line 12
     .line 13
     .line 14
-    iput-object p8, p0, Lr31;->h:Ljava/lang/String;
+    const/4 p0, 0x0
 
     .line 15
-    .line 16
-    iput-object p9, p0, Lr31;->ii:Ljava/lang/String;
-
-    .line 17
-    .line 18
-    iput p10, p0, Lr31;->jj:I
-
-    .line 19
-    .line 20
-    iput p11, p0, Lr31;->kk:I
-
-    .line 21
-    .line 22
-    return-void
+    throw p0
 .end method
 
 
 # virtual methods
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 4
+.method public final add(I)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 13
+    iget-object v0, p0, Lr31;->c:Ly21;
+
+    invoke-virtual {v0, p1}, Ly21;->add(I)Landroid/view/MenuItem;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Lk5;->f(Landroid/view/MenuItem;)Landroid/view/MenuItem;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final add(IIII)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 17
+    iget-object v0, p0, Lr31;->c:Ly21;
+
+    invoke-virtual {v0, p1, p2, p3, p4}, Ly21;->add(IIII)Landroid/view/MenuItem;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Lk5;->f(Landroid/view/MenuItem;)Landroid/view/MenuItem;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final add(IIILjava/lang/CharSequence;)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 14
+    iget-object v0, p0, Lr31;->c:Ly21;
+
+    .line 15
+    invoke-virtual {v0, p1, p2, p3, p4}, Ly21;->a(IIILjava/lang/CharSequence;)Lb31;
+
+    move-result-object p1
+
+    .line 16
+    invoke-virtual {p0, p1}, Lk5;->f(Landroid/view/MenuItem;)Landroid/view/MenuItem;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final add(Ljava/lang/CharSequence;)Landroid/view/MenuItem;
+    .locals 2
 
     .line 1
-    const/16 p2, 0x4f45
+    iget-object v0, p0, Lr31;->c:Ly21;
 
     .line 2
     .line 3
-    invoke-static {p1, p2}, Lwr;->g3(Landroid/os/Parcel;I)I
+    const/4 v1, 0x0
+
+    .line 4
+    invoke-virtual {v0, v1, v1, v1, p1}, Ly21;->a(IIILjava/lang/CharSequence;)Lb31;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p1
+
+    .line 8
+    invoke-virtual {p0, p1}, Lk5;->f(Landroid/view/MenuItem;)Landroid/view/MenuItem;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object p0
+
+    .line 12
+    return-object p0
+.end method
+
+.method public final addIntentOptions(IIILandroid/content/ComponentName;[Landroid/content/Intent;Landroid/content/Intent;I[Landroid/view/MenuItem;)I
+    .locals 11
+
+    .line 1
+    move-object/from16 v0, p8
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    array-length v1, v0
+
+    .line 6
+    new-array v1, v1, [Landroid/view/MenuItem;
+
+    .line 7
+    .line 8
+    :goto_0
+    move-object v10, v1
+
+    .line 9
+    goto :goto_1
+
+    .line 10
+    :cond_0
+    const/4 v1, 0x0
+
+    .line 11
+    goto :goto_0
+
+    .line 12
+    :goto_1
+    iget-object v2, p0, Lr31;->c:Ly21;
+
+    .line 13
+    .line 14
+    move v3, p1
+
+    .line 15
+    move v4, p2
+
+    .line 16
+    move v5, p3
+
+    .line 17
+    move-object v6, p4
+
+    .line 18
+    move-object/from16 v7, p5
+
+    .line 19
+    .line 20
+    move-object/from16 v8, p6
+
+    .line 21
+    .line 22
+    move/from16 v9, p7
+
+    .line 23
+    .line 24
+    invoke-virtual/range {v2 .. v10}, Ly21;->addIntentOptions(IIILandroid/content/ComponentName;[Landroid/content/Intent;Landroid/content/Intent;I[Landroid/view/MenuItem;)I
+
+    .line 25
+    .line 26
+    .line 27
+    move-result p1
+
+    .line 28
+    if-eqz v10, :cond_1
+
+    .line 29
+    .line 30
+    array-length p2, v10
+
+    .line 31
+    const/4 p3, 0x0
+
+    .line 32
+    :goto_2
+    if-ge p3, p2, :cond_1
+
+    .line 33
+    .line 34
+    aget-object p4, v10, p3
+
+    .line 35
+    .line 36
+    invoke-virtual {p0, p4}, Lk5;->f(Landroid/view/MenuItem;)Landroid/view/MenuItem;
+
+    .line 37
+    .line 38
+    .line 39
+    move-result-object p4
+
+    .line 40
+    aput-object p4, v0, p3
+
+    .line 41
+    .line 42
+    add-int/lit8 p3, p3, 0x1
+
+    .line 43
+    .line 44
+    goto :goto_2
+
+    .line 45
+    :cond_1
+    return p1
+.end method
+
+.method public final addSubMenu(I)Landroid/view/SubMenu;
+    .locals 0
+
+    .line 9
+    iget-object p0, p0, Lr31;->c:Ly21;
+
+    invoke-virtual {p0, p1}, Ly21;->addSubMenu(I)Landroid/view/SubMenu;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final addSubMenu(IIII)Landroid/view/SubMenu;
+    .locals 0
+
+    .line 11
+    iget-object p0, p0, Lr31;->c:Ly21;
+
+    .line 12
+    invoke-virtual {p0, p1, p2, p3, p4}, Ly21;->addSubMenu(IIII)Landroid/view/SubMenu;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final addSubMenu(IIILjava/lang/CharSequence;)Landroid/view/SubMenu;
+    .locals 0
+
+    .line 10
+    iget-object p0, p0, Lr31;->c:Ly21;
+
+    invoke-virtual {p0, p1, p2, p3, p4}, Ly21;->addSubMenu(IIILjava/lang/CharSequence;)Landroid/view/SubMenu;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final addSubMenu(Ljava/lang/CharSequence;)Landroid/view/SubMenu;
+    .locals 1
+
+    .line 1
+    iget-object p0, p0, Lr31;->c:Ly21;
+
+    .line 2
+    .line 3
+    const/4 v0, 0x0
+
+    .line 4
+    invoke-virtual {p0, v0, v0, v0, p1}, Ly21;->addSubMenu(IIILjava/lang/CharSequence;)Landroid/view/SubMenu;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p0
+
+    .line 8
+    return-object p0
+.end method
+
+.method public final clear()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lk5;->b:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    check-cast v0, Lby1;
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    invoke-virtual {v0}, Lby1;->clear()V
+
+    .line 8
+    .line 9
+    .line 10
+    :cond_0
+    iget-object p0, p0, Lr31;->c:Ly21;
+
+    .line 11
+    .line 12
+    invoke-virtual {p0}, Ly21;->clear()V
+
+    .line 13
+    .line 14
+    .line 15
+    return-void
+.end method
+
+.method public final close()V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lr31;->c:Ly21;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ly21;->close()V
 
     .line 4
     .line 5
     .line 6
-    move-result p2
+    return-void
+.end method
+
+.method public final findItem(I)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lr31;->c:Ly21;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1}, Ly21;->findItem(I)Landroid/view/MenuItem;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
 
     .line 7
-    const/4 v0, 0x1
+    invoke-virtual {p0, p1}, Lk5;->f(Landroid/view/MenuItem;)Landroid/view/MenuItem;
 
     .line 8
-    const/4 v1, 0x4
+    .line 9
+    .line 10
+    move-result-object p0
+
+    .line 11
+    return-object p0
+.end method
+
+.method public final getItem(I)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lr31;->c:Ly21;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1}, Ly21;->getItem(I)Landroid/view/MenuItem;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    invoke-virtual {p0, p1}, Lk5;->f(Landroid/view/MenuItem;)Landroid/view/MenuItem;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p0
+
+    .line 11
+    return-object p0
+.end method
+
+.method public final hasVisibleItems()Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lr31;->c:Ly21;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ly21;->hasVisibleItems()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final isShortcutKey(ILandroid/view/KeyEvent;)Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lr31;->c:Ly21;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1, p2}, Ly21;->isShortcutKey(ILandroid/view/KeyEvent;)Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final performIdentifierAction(II)Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lr31;->c:Ly21;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1, p2}, Ly21;->performIdentifierAction(II)Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final performShortcut(ILandroid/view/KeyEvent;I)Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lr31;->c:Ly21;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1, p2, p3}, Ly21;->performShortcut(ILandroid/view/KeyEvent;I)Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final removeGroup(I)V
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lk5;->b:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    check-cast v0, Lby1;
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_1
+
+    .line 6
+    .line 7
+    const/4 v0, 0x0
+
+    .line 8
+    :goto_0
+    iget-object v1, p0, Lk5;->b:Ljava/lang/Object;
 
     .line 9
-    invoke-static {p1, v0, v1}, Lwr;->g2(Landroid/os/Parcel;II)V
-
     .line 10
+    check-cast v1, Lby1;
+
     .line 11
     .line 12
-    iget v0, p0, Lr31;->c:I
+    iget v2, v1, Lby1;->e:I
 
     .line 13
     .line 14
-    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+    if-ge v0, v2, :cond_1
 
     .line 15
     .line 16
+    invoke-virtual {v1, v0}, Lby1;->e(I)Ljava/lang/Object;
+
     .line 17
-    const/4 v0, 0x2
-
     .line 18
-    invoke-static {p1, v0, v1}, Lwr;->g2(Landroid/os/Parcel;II)V
-
     .line 19
+    move-result-object v1
+
     .line 20
+    check-cast v1, Lp32;
+
     .line 21
-    iget v0, p0, Lr31;->d:I
-
     .line 22
-    .line 23
-    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-interface {v1}, Landroid/view/MenuItem;->getGroupId()I
 
+    .line 23
     .line 24
     .line 25
+    move-result v1
+
     .line 26
-    const/4 v0, 0x3
+    if-ne v1, p1, :cond_0
 
     .line 27
-    invoke-static {p1, v0, v1}, Lwr;->g2(Landroid/os/Parcel;II)V
-
     .line 28
+    iget-object v1, p0, Lk5;->b:Ljava/lang/Object;
+
     .line 29
     .line 30
-    iget v0, p0, Lr31;->e:I
+    check-cast v1, Lby1;
 
     .line 31
     .line 32
-    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {v1, v0}, Lby1;->f(I)Ljava/lang/Object;
 
     .line 33
     .line 34
     .line 35
-    const/16 v0, 0x8
+    add-int/lit8 v0, v0, -0x1
 
     .line 36
     .line 37
-    invoke-static {p1, v1, v0}, Lwr;->g2(Landroid/os/Parcel;II)V
+    :cond_0
+    add-int/lit8 v0, v0, 0x1
 
     .line 38
     .line 39
+    goto :goto_0
+
     .line 40
-    iget-wide v2, p0, Lr31;->f:J
+    :cond_1
+    iget-object p0, p0, Lr31;->c:Ly21;
 
     .line 41
     .line 42
-    invoke-virtual {p1, v2, v3}, Landroid/os/Parcel;->writeLong(J)V
+    invoke-virtual {p0, p1}, Ly21;->removeGroup(I)V
 
     .line 43
     .line 44
     .line 45
-    const/4 v2, 0x5
-
-    .line 46
-    invoke-static {p1, v2, v0}, Lwr;->g2(Landroid/os/Parcel;II)V
-
-    .line 47
-    .line 48
-    .line 49
-    iget-wide v2, p0, Lr31;->g:J
-
-    .line 50
-    .line 51
-    invoke-virtual {p1, v2, v3}, Landroid/os/Parcel;->writeLong(J)V
-
-    .line 52
-    .line 53
-    .line 54
-    const/4 v2, 0x6
-
-    .line 55
-    iget-object v3, p0, Lr31;->h:Ljava/lang/String;
-
-    .line 56
-    .line 57
-    invoke-static {p1, v2, v3}, Lwr;->f2(Landroid/os/Parcel;ILjava/lang/String;)V
-
-    .line 58
-    .line 59
-    .line 60
-    const/4 v2, 0x7
-
-    .line 61
-    iget-object v3, p0, Lr31;->ii:Ljava/lang/String;
-
-    .line 62
-    .line 63
-    invoke-static {p1, v2, v3}, Lwr;->f2(Landroid/os/Parcel;ILjava/lang/String;)V
-
-    .line 64
-    .line 65
-    .line 66
-    invoke-static {p1, v0, v1}, Lwr;->g2(Landroid/os/Parcel;II)V
-
-    .line 67
-    .line 68
-    .line 69
-    iget v0, p0, Lr31;->jj:I
-
-    .line 70
-    .line 71
-    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
-
-    .line 72
-    .line 73
-    .line 74
-    const/16 v0, 0x9
-
-    .line 75
-    .line 76
-    invoke-static {p1, v0, v1}, Lwr;->g2(Landroid/os/Parcel;II)V
-
-    .line 77
-    .line 78
-    .line 79
-    iget p0, p0, Lr31;->kk:I
-
-    .line 80
-    .line 81
-    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
-
-    .line 82
-    .line 83
-    .line 84
-    invoke-static {p1, p2}, Lwr;->h2(Landroid/os/Parcel;I)V
-
-    .line 85
-    .line 86
-    .line 87
     return-void
+.end method
+
+.method public final removeItem(I)V
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lk5;->b:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    check-cast v0, Lby1;
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_1
+
+    .line 6
+    .line 7
+    const/4 v0, 0x0
+
+    .line 8
+    :goto_0
+    iget-object v1, p0, Lk5;->b:Ljava/lang/Object;
+
+    .line 9
+    .line 10
+    check-cast v1, Lby1;
+
+    .line 11
+    .line 12
+    iget v2, v1, Lby1;->e:I
+
+    .line 13
+    .line 14
+    if-ge v0, v2, :cond_1
+
+    .line 15
+    .line 16
+    invoke-virtual {v1, v0}, Lby1;->e(I)Ljava/lang/Object;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v1
+
+    .line 20
+    check-cast v1, Lp32;
+
+    .line 21
+    .line 22
+    invoke-interface {v1}, Landroid/view/MenuItem;->getItemId()I
+
+    .line 23
+    .line 24
+    .line 25
+    move-result v1
+
+    .line 26
+    if-ne v1, p1, :cond_0
+
+    .line 27
+    .line 28
+    iget-object v1, p0, Lk5;->b:Ljava/lang/Object;
+
+    .line 29
+    .line 30
+    check-cast v1, Lby1;
+
+    .line 31
+    .line 32
+    invoke-virtual {v1, v0}, Lby1;->f(I)Ljava/lang/Object;
+
+    .line 33
+    .line 34
+    .line 35
+    goto :goto_1
+
+    .line 36
+    :cond_0
+    add-int/lit8 v0, v0, 0x1
+
+    .line 37
+    .line 38
+    goto :goto_0
+
+    .line 39
+    :cond_1
+    :goto_1
+    iget-object p0, p0, Lr31;->c:Ly21;
+
+    .line 40
+    .line 41
+    invoke-virtual {p0, p1}, Ly21;->removeItem(I)V
+
+    .line 42
+    .line 43
+    .line 44
+    return-void
+.end method
+
+.method public final setGroupCheckable(IZZ)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lr31;->c:Ly21;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1, p2, p3}, Ly21;->setGroupCheckable(IZZ)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final setGroupEnabled(IZ)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lr31;->c:Ly21;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1, p2}, Ly21;->setGroupEnabled(IZ)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final setGroupVisible(IZ)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lr31;->c:Ly21;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1, p2}, Ly21;->setGroupVisible(IZ)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final setQwertyMode(Z)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lr31;->c:Ly21;
+
+    .line 2
+    .line 3
+    invoke-interface {p0, p1}, Landroid/view/Menu;->setQwertyMode(Z)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final size()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lr31;->c:Ly21;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Ly21;->f:Ljava/util/ArrayList;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result p0
+
+    .line 9
+    return p0
 .end method

@@ -1,14 +1,12 @@
 package defpackage;
 
-import android.app.NotificationManager;
-import android.content.DialogInterface;
-import android.content.Intent;
+import com.aero.khod.R;
 import com.chess.assistant.MainActivity;
 import java.util.LinkedHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class ry0 implements DialogInterface.OnClickListener {
+public final /* synthetic */ class ry0 implements wk0 {
     public final /* synthetic */ byte c;
     public final /* synthetic */ MainActivity d;
 
@@ -17,40 +15,36 @@ public final /* synthetic */ class ry0 implements DialogInterface.OnClickListene
         this.d = mainActivity;
     }
 
-    @Override // android.content.DialogInterface.OnClickListener
-    public final void onClick(DialogInterface dialogInterface, int i) {
+    @Override // defpackage.wk0
+    public final Object g(Object obj, Object obj2) {
         byte b = this.c;
+        qc2 qc2Var = qc2.a;
         MainActivity mainActivity = this.d;
         switch (b) {
             case 0:
-                LinkedHashMap linkedHashMap = MainActivity.J;
-                mainActivity.D();
-                break;
-            case 1:
-                LinkedHashMap linkedHashMap2 = MainActivity.J;
-                fh fhVar = fh.a;
-                if (!fh.d(mainActivity)) {
-                    mainActivity.s();
-                } else {
-                    mainActivity.g3().d("a11y_tutorial", new yg1("opened_settings", Boolean.TRUE));
-                    mainActivity.L("video", false);
-                }
-                break;
-            case 2:
-                LinkedHashMap linkedHashMap3 = MainActivity.J;
-                mainActivity.so("reminders");
+                String str = (String) obj;
+                String str2 = (String) obj2;
+                LinkedHashMap linkedHashMap = MainActivity.I;
+                str.getClass();
+                str2.getClass();
+                mainActivity.g3().d("ui_action", new dh1("target", "review_flow"), new dh1("state", str), new dh1("reason", str2));
                 break;
             default:
-                LinkedHashMap linkedHashMap4 = MainActivity.J;
-                NotificationManager notificationManager = (NotificationManager) mainActivity.getSystemService(NotificationManager.class);
-                Intent intentPutExtra = (notificationManager != null ? notificationManager.getNotificationChannel("chess_play_reminders") : null) != null ? new Intent("android.settings.CHANNEL_NOTIFICATION_SETTINGS").putExtra("android.provider.extra.APP_PACKAGE", mainActivity.getPackageName()).putExtra("android.provider.extra.CHANNEL_ID", "chess_play_reminders") : new Intent("android.settings.APP_NOTIFICATION_SETTINGS").putExtra("android.provider.extra.APP_PACKAGE", mainActivity.getPackageName());
-                intentPutExtra.getClass();
-                try {
-                    mainActivity.startActivity(intentPutExtra);
-                } catch (Throwable unused) {
-                    return;
+                fg fgVar = (fg) obj;
+                String str3 = (String) obj2;
+                LinkedHashMap linkedHashMap2 = MainActivity.I;
+                fgVar.getClass();
+                if (!mainActivity.isFinishing() && !mainActivity.isDestroyed() && !mainActivity.d1) {
+                    ng ngVar = ng.a;
+                    fg fgVar2 = fg.f;
+                    if (fgVar == fgVar2) {
+                        MainActivity.p0(mainActivity, fgVar, str3);
+                    } else {
+                        mainActivity.me(fgVar == fgVar2 ? R.string.purchase_pending_title : R.string.purchase_fail_title, ng.b(fgVar), str3 == null ? "button" : str3, new h9((Object) mainActivity, (Object) fgVar, (Object) str3, (byte) 22));
+                    }
                 }
                 break;
         }
+        return qc2Var;
     }
 }

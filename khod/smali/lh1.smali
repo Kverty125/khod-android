@@ -1,75 +1,146 @@
-.class public final synthetic Llh1;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final enum Llh1;
+.super Ljava/lang/Enum;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
-# interfaces
-.implements Landroid/content/DialogInterface$OnCancelListener;
+
+# static fields
+.field public static final enum d:Llh1;
+
+.field public static final enum e:Llh1;
+
+.field public static final synthetic f:[Llh1;
 
 
 # instance fields
-.field public final synthetic c:Lyp1;
-
-.field public final synthetic d:Lgk0;
+.field public final c:C
 
 
 # direct methods
-.method public synthetic constructor <init>(Lyp1;Lgk0;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 5
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Llh1;
 
     .line 2
     .line 3
+    const/4 v1, 0x0
+
     .line 4
-    iput-object p1, p0, Llh1;->c:Lyp1;
+    const/16 v2, 0x72
 
     .line 5
     .line 6
-    iput-object p2, p0, Llh1;->d:Lgk0;
+    const-string v3, "RECORD"
 
     .line 7
     .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final onCancel(Landroid/content/DialogInterface;)V
-    .locals 1
-
-    .line 1
-    iget-object p1, p0, Llh1;->c:Lyp1;
-
-    .line 2
-    .line 3
-    iget-boolean v0, p1, Lyp1;->c:Z
-
-    .line 4
-    .line 5
-    if-eqz v0, :cond_0
-
-    .line 6
-    .line 7
-    return-void
-
-    .line 8
-    :cond_0
-    const/4 v0, 0x1
+    invoke-direct {v0, v3, v1, v2}, Llh1;-><init>(Ljava/lang/String;IC)V
 
     .line 9
-    iput-boolean v0, p1, Lyp1;->c:Z
-
     .line 10
     .line 11
-    iget-object p0, p0, Llh1;->d:Lgk0;
+    sput-object v0, Llh1;->d:Llh1;
 
     .line 12
     .line 13
-    invoke-interface {p0}, Lgk0;->a()Ljava/lang/Object;
+    new-instance v1, Llh1;
 
     .line 14
     .line 15
+    const/4 v2, 0x1
+
     .line 16
+    const/16 v3, 0x63
+
+    .line 17
+    .line 18
+    const-string v4, "CONFIRM"
+
+    .line 19
+    .line 20
+    invoke-direct {v1, v4, v2, v3}, Llh1;-><init>(Ljava/lang/String;IC)V
+
+    .line 21
+    .line 22
+    .line 23
+    sput-object v1, Llh1;->e:Llh1;
+
+    .line 24
+    .line 25
+    filled-new-array {v0, v1}, [Llh1;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object v0
+
+    .line 29
+    sput-object v0, Llh1;->f:[Llh1;
+
+    .line 30
+    .line 31
     return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;IC)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-char p3, p0, Llh1;->c:C
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Llh1;
+    .locals 1
+
+    .line 1
+    const-class v0, Llh1;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Llh1;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[Llh1;
+    .locals 1
+
+    .line 1
+    sget-object v0, Llh1;->f:[Llh1;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Llh1;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

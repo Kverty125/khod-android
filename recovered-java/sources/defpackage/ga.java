@@ -1,13 +1,32 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ga implements k91 {
-    public static final ga a = new ga();
-    public static final lg0 b = lg0.a("logRequest");
+public final class ga {
+    public final int a;
+    public final int b;
 
-    @Override // defpackage.nb0
-    public final void a(Object obj, Object obj2) {
-        ((l91) obj2).a(b, ((nb) ((ud) obj)).a);
+    public ga(int i, int i2) {
+        this.a = i;
+        this.b = i2;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof ga)) {
+            return false;
+        }
+        ga gaVar = (ga) obj;
+        return this.a == gaVar.a && this.b == gaVar.b;
+    }
+
+    public final int hashCode() {
+        return Integer.hashCode(this.b) + (Integer.hashCode(this.a) * 31);
+    }
+
+    public final String toString() {
+        return vj0.oo("AttackPath(from=", this.a, ", to=", this.b, ")");
     }
 }

@@ -1,107 +1,61 @@
 package defpackage;
 
-import android.content.res.ColorStateList;
-import android.graphics.drawable.ColorDrawable;
-import android.graphics.drawable.Drawable;
-import android.os.Build;
 import android.view.View;
-import android.view.Window;
 import com.google.android.material.bottomsheet.BottomSheetBehavior;
+import com.google.android.material.sidesheet.SideSheetBehavior;
+import java.lang.ref.WeakReference;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class vi extends ri {
-    public final Boolean a;
-    public final xg2 b;
-    public Window c;
-    public boolean d;
+public final class vi {
+    public final /* synthetic */ byte a;
+    public byte b;
+    public boolean c;
+    public final Runnable d;
+    public final /* synthetic */ d20 e;
 
-    public vi(View view, xg2 xg2Var) {
-        this.b = xg2Var;
-        m21 m21Var = BottomSheetBehavior.a1(view).jj;
-        ColorStateList backgroundTintList = m21Var != null ? m21Var.d.c : view.getBackgroundTintList();
-        if (backgroundTintList != null) {
-            this.a = Boolean.valueOf(qj2.a0(backgroundTintList.getDefaultColor()));
-            return;
-        }
-        Drawable background = view.getBackground();
-        ColorStateList colorStateListValueOf = background instanceof ColorDrawable ? ColorStateList.valueOf(((ColorDrawable) background).getColor()) : (Build.VERSION.SDK_INT < 29 || !e0.qq(background)) ? null : e0.g(background).getColorStateList();
-        Integer numValueOf = colorStateListValueOf != null ? Integer.valueOf(colorStateListValueOf.getDefaultColor()) : null;
-        if (numValueOf != null) {
-            this.a = Boolean.valueOf(qj2.a0(numValueOf.intValue()));
-        } else {
-            this.a = null;
-        }
+    public vi(SideSheetBehavior sideSheetBehavior) {
+        this.a = (byte) 1;
+        this.e = sideSheetBehavior;
+        this.d = new db1((Object) this, (byte) 4);
     }
 
-    @Override // defpackage.ri
-    public final void a(View view) {
-        d(view);
-    }
-
-    @Override // defpackage.ri
-    public final void b(View view) {
-        d(view);
-    }
-
-    @Override // defpackage.ri
-    public final void c(View view, int i) {
-        d(view);
-    }
-
-    public final void d(View view) {
-        wr ah2Var;
-        wr ah2Var2;
-        int top = view.getTop();
-        xg2 xg2Var = this.b;
-        if (top < xg2Var.d()) {
-            Window window = this.c;
-            if (window != null) {
-                Boolean bool = this.a;
-                boolean zBooleanValue = bool == null ? this.d : bool.booleanValue();
-                window.getDecorView();
-                int i = Build.VERSION.SDK_INT;
-                if (i >= 35) {
-                    ah2Var2 = new bh2(window);
-                } else {
-                    ah2Var2 = i >= 30 ? new ah2(window) : new yg2(window);
+    /* JADX WARN: Multi-variable type inference failed */
+    public final void a(int i) {
+        byte b = this.a;
+        Runnable runnable = this.d;
+        d20 d20Var = this.e;
+        switch (b) {
+            case 0:
+                BottomSheetBehavior bottomSheetBehavior = (BottomSheetBehavior) d20Var;
+                WeakReference weakReference = bottomSheetBehavior.g0;
+                if (weakReference != null && weakReference.get() != null) {
+                    this.b = i;
+                    if (!this.c) {
+                        ((View) bottomSheetBehavior.g0.get()).postOnAnimation((lb) runnable);
+                        this.c = true;
+                    }
+                    break;
                 }
-                ah2Var2.c3(zBooleanValue);
-            }
-            view.setPadding(view.getPaddingLeft(), xg2Var.d() - view.getTop(), view.getPaddingRight(), view.getPaddingBottom());
-            return;
-        }
-        if (view.getTop() != 0) {
-            Window window2 = this.c;
-            if (window2 != null) {
-                boolean z = this.d;
-                window2.getDecorView();
-                int i2 = Build.VERSION.SDK_INT;
-                if (i2 >= 35) {
-                    ah2Var = new bh2(window2);
-                } else {
-                    ah2Var = i2 >= 30 ? new ah2(window2) : new yg2(window2);
+                break;
+            default:
+                SideSheetBehavior sideSheetBehavior = (SideSheetBehavior) d20Var;
+                WeakReference weakReference2 = sideSheetBehavior.pp;
+                if (weakReference2 != null && weakReference2.get() != null) {
+                    this.b = i;
+                    if (!this.c) {
+                        ((View) sideSheetBehavior.pp.get()).postOnAnimation((db1) runnable);
+                        this.c = true;
+                    }
+                    break;
                 }
-                ah2Var.c3(z);
-            }
-            view.setPadding(view.getPaddingLeft(), 0, view.getPaddingRight(), view.getPaddingBottom());
+                break;
         }
     }
 
-    public final void e(Window window) {
-        wr ah2Var;
-        if (this.c != window) {
-            this.c = window;
-            if (window != null) {
-                window.getDecorView();
-                int i = Build.VERSION.SDK_INT;
-                if (i >= 35) {
-                    ah2Var = new bh2(window);
-                } else {
-                    ah2Var = i >= 30 ? new ah2(window) : new yg2(window);
-                }
-                this.d = ah2Var.pp();
-            }
-        }
+    public vi(BottomSheetBehavior bottomSheetBehavior) {
+        this.a = (byte) 0;
+        this.e = bottomSheetBehavior;
+        this.d = new lb(this, (byte) 1);
     }
 }

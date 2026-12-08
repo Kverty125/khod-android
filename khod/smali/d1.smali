@@ -1,6 +1,6 @@
 .class public abstract synthetic Ld1;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # direct methods
@@ -338,7 +338,7 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic rr(Lz51;Ljava/lang/String;)V
+.method public static bridge synthetic rr(Le61;Ljava/lang/String;)V
     .locals 0
 
     .line 1
@@ -350,7 +350,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic ss(Lwi1;Ljava/lang/CharSequence;)V
+.method public static bridge synthetic ss(Lbj1;Ljava/lang/CharSequence;)V
     .locals 0
 
     .line 1

@@ -1,152 +1,33 @@
 package defpackage;
 
-import android.content.Context;
-import android.content.res.TypedArray;
-import android.graphics.Rect;
-import android.text.TextUtils;
-import android.util.AttributeSet;
 import android.view.View;
 import android.view.ViewGroup;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
-import java.lang.reflect.Constructor;
-import java.util.HashMap;
-import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class f20 extends ViewGroup.MarginLayoutParams {
-    public c20 a;
-    public boolean b;
-    public final int c;
-    public final int d;
-    public final int e;
-    public final int f;
-    public int g;
-    public int h;
-    public int ii;
-    public int jj;
-    public View kk;
-    public View ll;
-    public boolean mm;
-    public boolean nn;
-    public final Rect oo;
+public final class f20 implements ViewGroup.OnHierarchyChangeListener {
+    public final /* synthetic */ CoordinatorLayout a;
 
-    public f20(Context context, AttributeSet attributeSet) {
-        c20 c20Var;
-        super(context, attributeSet);
-        this.b = false;
-        this.c = 0;
-        this.d = 0;
-        this.e = -1;
-        this.f = -1;
-        this.g = 0;
-        this.h = 0;
-        this.oo = new Rect();
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, yn1.b);
-        this.c = typedArrayObtainStyledAttributes.getInteger(0, 0);
-        this.f = typedArrayObtainStyledAttributes.getResourceId(1, -1);
-        this.d = typedArrayObtainStyledAttributes.getInteger(2, 0);
-        this.e = typedArrayObtainStyledAttributes.getInteger(6, -1);
-        this.g = typedArrayObtainStyledAttributes.getInt(5, 0);
-        this.h = typedArrayObtainStyledAttributes.getInt(4, 0);
-        boolean zHasValue = typedArrayObtainStyledAttributes.hasValue(3);
-        this.b = zHasValue;
-        if (zHasValue) {
-            String string = typedArrayObtainStyledAttributes.getString(3);
-            String str = CoordinatorLayout.vv;
-            if (TextUtils.isEmpty(string)) {
-                c20Var = null;
-            } else {
-                if (string.startsWith(".")) {
-                    string = context.getPackageName() + string;
-                } else if (string.indexOf(46) < 0) {
-                    String str2 = CoordinatorLayout.vv;
-                    if (!TextUtils.isEmpty(str2)) {
-                        string = str2 + '.' + string;
-                    }
-                }
-                try {
-                    ThreadLocal threadLocal = CoordinatorLayout.xx;
-                    Map map = (Map) threadLocal.get();
-                    if (map == null) {
-                        map = new HashMap();
-                        threadLocal.set(map);
-                    }
-                    Constructor<?> constructor = (Constructor) map.get(string);
-                    if (constructor == null) {
-                        constructor = Class.forName(string, false, context.getClassLoader()).getConstructor(CoordinatorLayout.ww);
-                        constructor.setAccessible(true);
-                        map.put(string, constructor);
-                    }
-                    c20Var = (c20) constructor.newInstance(context, attributeSet);
-                } catch (Exception e) {
-                    throw new RuntimeException("Could not inflate Behavior subclass ".concat(string), e);
-                }
-            }
-            this.a = c20Var;
-        }
-        typedArrayObtainStyledAttributes.recycle();
-        c20 c20Var2 = this.a;
-        if (c20Var2 != null) {
-            c20Var2.g(this);
+    public f20(CoordinatorLayout coordinatorLayout) {
+        this.a = coordinatorLayout;
+    }
+
+    @Override // android.view.ViewGroup.OnHierarchyChangeListener
+    public final void onChildViewAdded(View view, View view2) {
+        ViewGroup.OnHierarchyChangeListener onHierarchyChangeListener = this.a.ss;
+        if (onHierarchyChangeListener != null) {
+            onHierarchyChangeListener.onChildViewAdded(view, view2);
         }
     }
 
-    public final boolean a(int i) {
-        if (i == 0) {
-            return this.mm;
+    @Override // android.view.ViewGroup.OnHierarchyChangeListener
+    public final void onChildViewRemoved(View view, View view2) {
+        CoordinatorLayout coordinatorLayout = this.a;
+        coordinatorLayout.oo(2);
+        ViewGroup.OnHierarchyChangeListener onHierarchyChangeListener = coordinatorLayout.ss;
+        if (onHierarchyChangeListener != null) {
+            onHierarchyChangeListener.onChildViewRemoved(view, view2);
         }
-        if (i != 1) {
-            return false;
-        }
-        return this.nn;
-    }
-
-    public f20(int i, int i2) {
-        super(i, i2);
-        this.b = false;
-        this.c = 0;
-        this.d = 0;
-        this.e = -1;
-        this.f = -1;
-        this.g = 0;
-        this.h = 0;
-        this.oo = new Rect();
-    }
-
-    public f20(f20 f20Var) {
-        super((ViewGroup.MarginLayoutParams) f20Var);
-        this.b = false;
-        this.c = 0;
-        this.d = 0;
-        this.e = -1;
-        this.f = -1;
-        this.g = 0;
-        this.h = 0;
-        this.oo = new Rect();
-    }
-
-    public f20(ViewGroup.MarginLayoutParams marginLayoutParams) {
-        super(marginLayoutParams);
-        this.b = false;
-        this.c = 0;
-        this.d = 0;
-        this.e = -1;
-        this.f = -1;
-        this.g = 0;
-        this.h = 0;
-        this.oo = new Rect();
-    }
-
-    public f20(ViewGroup.LayoutParams layoutParams) {
-        super(layoutParams);
-        this.b = false;
-        this.c = 0;
-        this.d = 0;
-        this.e = -1;
-        this.f = -1;
-        this.g = 0;
-        this.h = 0;
-        this.oo = new Rect();
     }
 }

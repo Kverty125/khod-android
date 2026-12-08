@@ -1,72 +1,42 @@
 package defpackage;
 
-import java.util.concurrent.ExecutorService;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class dk implements Runnable {
+public final /* synthetic */ class dk implements hk0 {
     public final /* synthetic */ byte c;
-    public final /* synthetic */ wk d;
+    public final /* synthetic */ uk d;
+    public final /* synthetic */ yk e;
+    public final /* synthetic */ String f;
+    public final /* synthetic */ int g;
 
-    public /* synthetic */ dk(wk wkVar, byte b) {
+    public /* synthetic */ dk(uk ukVar, yk ykVar, String str, int i, byte b) {
         this.c = b;
-        this.d = wkVar;
+        this.d = ukVar;
+        this.e = ykVar;
+        this.f = str;
+        this.g = i;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
+    @Override // defpackage.hk0
+    public final Object a() {
         byte b = this.c;
-        wk wkVar = this.d;
+        qc2 qc2Var = qc2.a;
+        int i = this.g;
+        String str = this.f;
+        yk ykVar = this.e;
+        uk ukVar = this.d;
         switch (b) {
             case 0:
-                wkVar.c2();
-                break;
-            case 1:
-                wkVar.c2();
-                break;
-            case 2:
-                wkVar.ll(false);
-                break;
-            case 3:
-                wkVar.ll(false);
-                break;
-            case 4:
-                wkVar.ll(false);
-                wkVar.f.removeCallbacksAndMessages(null);
-                wkVar.g.removeCallbacksAndMessages(null);
-                wkVar.ll.ww();
-                ExecutorService executorService = wkVar.nn;
-                if (executorService != null) {
-                    executorService.shutdownNow();
-                }
-                wkVar.nn = null;
-                break;
-            case 5:
-                wkVar.c2();
-                break;
-            case 6:
-                wkVar.ll(false);
-                break;
-            case 7:
-                wkVar.ll(false);
-                break;
-            case 8:
-                wkVar.ll(false);
-                wkVar.c2();
-                break;
-            case 9:
-                wkVar.c2();
-                break;
-            case 10:
-                wkVar.a2(true);
+                ykVar.b.e(str, ukVar.b.a(true), ukVar.d);
+                ykVar.a1(str);
+                ykVar.c1(i, new wj(ykVar, ukVar, (byte) 4));
                 break;
             default:
-                try {
-                    wkVar.ll(false);
-                } catch (Throwable unused) {
-                    return;
-                }
+                ykVar.b.e(str, ukVar.b.a(false), ukVar.d);
+                ykVar.a1(str);
+                ykVar.c1(i, new ek(ykVar, (byte) 2));
                 break;
         }
+        return qc2Var;
     }
 }

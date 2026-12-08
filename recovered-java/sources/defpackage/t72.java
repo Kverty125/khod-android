@@ -1,58 +1,76 @@
 package defpackage;
 
-import android.content.ClipData;
-import android.content.Context;
-import android.text.Editable;
-import android.text.Selection;
-import android.text.Spanned;
-import android.util.Log;
-import android.view.View;
-import android.widget.TextView;
-import java.util.Objects;
+import android.os.SystemClock;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class t72 {
-    public static o10 a(View view, o10 o10Var) {
-        CharSequence charSequenceCoerceToStyledText;
-        if (Log.isLoggable("ReceiveContent", 3)) {
-            Objects.toString(o10Var);
-        }
-        n10 n10Var = o10Var.a;
-        if (n10Var.e() == 2) {
-            return o10Var;
-        }
-        ClipData clipDataA = n10Var.a();
-        int iB = n10Var.b();
-        TextView textView = (TextView) view;
-        Editable editable = (Editable) textView.getText();
-        Context context = textView.getContext();
-        boolean z = false;
-        for (int i = 0; i < clipDataA.getItemCount(); i++) {
-            ClipData.Item itemAt = clipDataA.getItemAt(i);
-            if ((iB & 1) != 0) {
-                charSequenceCoerceToStyledText = itemAt.coerceToText(context);
-                if (charSequenceCoerceToStyledText instanceof Spanned) {
-                    charSequenceCoerceToStyledText = charSequenceCoerceToStyledText.toString();
+public final /* synthetic */ class t72 implements hk0 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ w72 d;
+
+    public /* synthetic */ t72(w72 w72Var, byte b) {
+        this.c = b;
+        this.d = w72Var;
+    }
+
+    @Override // defpackage.hk0
+    public final Object a() {
+        boolean z;
+        List listE;
+        switch (this.c) {
+            case 0:
+                w72 w72Var = this.d;
+                if (!u02.m("https://chess.extension-bot.com")) {
+                    z91 z91Var = w72Var.h;
+                    long jElapsedRealtime = SystemClock.elapsedRealtime();
+                    synchronized (z91Var) {
+                        long j = z91Var.b;
+                        if (j - jElapsedRealtime > 1800000) {
+                            z91Var.b = 0L;
+                            j = 0;
+                        }
+                        z = jElapsedRealtime >= j;
+                    }
+                    if (z) {
+                        rv1 rv1Var = w72Var.g;
+                        u72 u72Var = u72.jj;
+                        v72 v72Var = v72.jj;
+                        z72 z72Var = new z72(rv1Var, new iv1(1, w72Var, w72.class, "post", "post(Lorg/json/JSONArray;)Lcom/chess/assistant/TelemetryDelivery$Reply;", 0, (byte) 3));
+                        do {
+                            listE = uy.E(w72Var.c.c(), 50);
+                            if (!listE.isEmpty()) {
+                                Boolean boolA = z72Var.a(listE, true);
+                                if (boolA != null ? boolA.booleanValue() : false) {
+                                    z91 z91Var2 = w72Var.h;
+                                    synchronized (z91Var2) {
+                                        z91Var2.a = 0;
+                                        z91Var2.b = 0L;
+                                    }
+                                    w1 w1Var = w72Var.c;
+                                    w1Var.oo(uy.we(w1Var.c(), listE.size()));
+                                } else if (z72Var.d) {
+                                    z91 z91Var3 = w72Var.h;
+                                    long jElapsedRealtime2 = SystemClock.elapsedRealtime();
+                                    synchronized (z91Var3) {
+                                        int i = z91Var3.a + 1;
+                                        if (i > 16) {
+                                            i = 16;
+                                        }
+                                        z91Var3.a = i;
+                                        long jJj = 60000 << a51.jj(i - 1, 0, 10);
+                                        z91Var3.b = jElapsedRealtime2 + (jJj <= 1800000 ? jJj : 1800000L);
+                                    }
+                                }
+                            }
+                        } while (listE.size() >= 50);
+                    }
                 }
-            } else {
-                charSequenceCoerceToStyledText = itemAt.coerceToStyledText(context);
-            }
-            if (charSequenceCoerceToStyledText != null) {
-                if (z) {
-                    editable.insert(Selection.getSelectionEnd(editable), "\n");
-                    editable.insert(Selection.getSelectionEnd(editable), charSequenceCoerceToStyledText);
-                } else {
-                    int selectionStart = Selection.getSelectionStart(editable);
-                    int selectionEnd = Selection.getSelectionEnd(editable);
-                    int iMax = Math.max(0, Math.min(selectionStart, selectionEnd));
-                    int iMax2 = Math.max(0, Math.max(selectionStart, selectionEnd));
-                    Selection.setSelection(editable, iMax2);
-                    editable.replace(iMax, iMax2, charSequenceCoerceToStyledText);
-                    z = true;
-                }
-            }
+                return qc2.a;
+            default:
+                w72 w72Var2 = this.d;
+                wq1 wq1Var = od2.ww;
+                return wq1.kk(w72Var2.a);
         }
-        return null;
     }
 }

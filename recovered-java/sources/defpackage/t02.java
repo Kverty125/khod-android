@@ -1,58 +1,33 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class t02 {
-    public final String a;
-    public final String b;
-    public final long c;
-    public final String d;
+    public static final t02 c;
+    public static final t02 d;
+    public static final t02 e;
+    public static final t02 f;
+    public static final /* synthetic */ t02[] g;
 
-    public t02(long j, String str, String str2, String str3) {
-        str2.getClass();
-        this.a = str;
-        this.b = str2;
-        this.c = j;
-        this.d = str3;
-        if (ey.a.e(str)) {
-            int length = e02.K(str2).toString().length();
-            if (1 <= length && length < 41) {
-                for (int i = 0; i < str2.length(); i++) {
-                    if (!Character.isISOControl(str2.charAt(i))) {
-                    }
-                }
-                if (str3.length() <= 200) {
-                    return;
-                }
-            }
-            m40.qq("Bad name");
-            throw null;
-        }
-        m40.qq("Failed requirement.");
-        throw null;
+    static {
+        t02 t02Var = new t02("NONE", 0);
+        c = t02Var;
+        t02 t02Var2 = new t02("LEVELS", 1);
+        d = t02Var2;
+        t02 t02Var3 = new t02("SKILL_LEVEL", 2);
+        e = t02Var3;
+        t02 t02Var4 = new t02("UCI_ELO", 3);
+        f = t02Var4;
+        g = new t02[]{t02Var, t02Var2, t02Var3, t02Var4, new t02("NODES", 4)};
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof t02)) {
-            return false;
-        }
-        t02 t02Var = (t02) obj;
-        return this.a.equals(t02Var.a) && yq0.a(this.b, t02Var.b) && this.c == t02Var.c && this.d.equals(t02Var.d);
+    public static t02 valueOf(String str) {
+        return (t02) Enum.valueOf(t02.class, str);
     }
 
-    public final int hashCode() {
-        return this.d.hashCode() + uj0.h(this.c, uj0.f(this.a.hashCode() * 31, 31, this.b), 31);
-    }
-
-    public final String toString() {
-        StringBuilder sbSs = uj0.ss("Student(id=", this.a, ", name=", this.b, ", createdAt=");
-        sbSs.append(this.c);
-        sbSs.append(", note=");
-        sbSs.append(this.d);
-        sbSs.append(")");
-        return sbSs.toString();
+    public static t02[] values() {
+        return (t02[]) g.clone();
     }
 }

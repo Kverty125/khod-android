@@ -1,45 +1,62 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import java.util.Iterator;
+import java.util.Set;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class kr {
-    public final int a;
-    public final int b;
-    public final int c;
+    public static final Set e = zv1.e1("mateIn1", "mateIn2", "mateIn3", "mateIn4", "mateIn5", "backRankMate", "smotheredMate");
+    public final String a;
+    public final jr b;
+    public final Set c;
     public final int d;
-    public final int e;
-    public final int f;
-    public final int g;
 
-    public kr(int i, int i2, int i3, int i4, int i5, int i6, int i7) {
-        this.a = i;
-        this.b = i2;
-        this.c = i3;
-        this.d = i4;
-        this.e = i5;
-        this.f = i6;
-        this.g = i7;
+    public kr(String str, jr jrVar, Set set, int i) {
+        this.a = str;
+        this.b = jrVar;
+        this.c = set;
+        this.d = i;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    public final boolean a(dn1 dn1Var) {
+        Set set;
+        Integer numA;
+        dn1Var.getClass();
+        Set set2 = dn1Var.e;
+        jr jrVar = this.b;
+        int i = this.d;
+        if (i > 0) {
+            int iOrdinal = jrVar.ordinal();
+            if (iOrdinal != 0) {
+                if (iOrdinal != 1 || (numA = dn1Var.a()) == null || numA.intValue() != i || set2.contains("unchecked")) {
+                    return false;
+                }
+            } else if (dn1Var.a() != null || set2.contains("mate") || dn1Var.c.size() / 2 != i) {
+                return false;
+            }
+        } else {
+            Set set3 = this.c;
+            if (!set3.isEmpty()) {
+                if (jrVar != jr.d && ((set = e) == null || !set.isEmpty())) {
+                    Iterator it = set.iterator();
+                    while (it.hasNext()) {
+                        if (set2.contains((String) it.next())) {
+                            return false;
+                        }
+                    }
+                }
+                if (set3.isEmpty()) {
+                    return false;
+                }
+                Iterator it2 = set3.iterator();
+                while (it2.hasNext()) {
+                    if (set2.contains((String) it2.next())) {
+                    }
+                }
+                return false;
+            }
         }
-        if (!(obj instanceof kr)) {
-            return false;
-        }
-        kr krVar = (kr) obj;
-        return this.a == krVar.a && this.b == krVar.b && this.c == krVar.c && this.d == krVar.d && this.e == krVar.e && this.f == krVar.f && this.g == krVar.g;
-    }
-
-    public final int hashCode() {
-        return Integer.hashCode(this.g) + uj0.d(this.f, uj0.d(this.e, uj0.d(this.d, uj0.d(this.c, uj0.d(this.b, Integer.hashCode(this.a) * 31, 31), 31), 31), 31), 31);
-    }
-
-    public final String toString() {
-        StringBuilder sbRr = uj0.rr("ChallengeOutcome(xp=", this.a, ", ratingBefore=", this.b, ", ratingAfter=");
-        fy1.uu(sbRr, this.c, ", levelBefore=", this.d, ", levelAfter=");
-        fy1.uu(sbRr, this.e, ", totalLevelBefore=", this.f, ", totalLevelAfter=");
-        return uj0.pp(sbRr, this.g, ")");
+        return true;
     }
 }

@@ -1,41 +1,29 @@
 package defpackage;
 
 import android.content.DialogInterface;
-import android.graphics.drawable.Drawable;
-import android.view.ContextThemeWrapper;
-import android.view.LayoutInflater;
 import android.view.View;
-import android.view.ViewGroup;
-import android.widget.ListAdapter;
+import android.widget.AdapterView;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class r1 {
-    public final ContextThemeWrapper a;
-    public final LayoutInflater b;
-    public Drawable c;
-    public CharSequence d;
-    public View e;
-    public CharSequence f;
-    public CharSequence g;
-    public DialogInterface.OnClickListener h;
-    public CharSequence ii;
-    public DialogInterface.OnClickListener jj;
-    public CharSequence kk;
-    public DialogInterface.OnClickListener ll;
-    public DialogInterface.OnCancelListener nn;
-    public dh0 oo;
-    public u21 pp;
-    public CharSequence[] qq;
-    public ListAdapter rr;
-    public DialogInterface.OnClickListener ss;
-    public ViewGroup tt;
-    public boolean uu;
-    public int vv = -1;
-    public boolean mm = true;
+public final class r1 implements AdapterView.OnItemClickListener {
+    public final /* synthetic */ v1 c;
+    public final /* synthetic */ s1 d;
 
-    public r1(ContextThemeWrapper contextThemeWrapper) {
-        this.a = contextThemeWrapper;
-        this.b = (LayoutInflater) contextThemeWrapper.getSystemService("layout_inflater");
+    public r1(s1 s1Var, v1 v1Var) {
+        this.d = s1Var;
+        this.c = v1Var;
+    }
+
+    @Override // android.widget.AdapterView.OnItemClickListener
+    public final void onItemClick(AdapterView adapterView, View view, int i, long j) {
+        s1 s1Var = this.d;
+        DialogInterface.OnClickListener onClickListener = s1Var.ss;
+        v1 v1Var = this.c;
+        onClickListener.onClick(v1Var.b, i);
+        if (s1Var.uu) {
+            return;
+        }
+        v1Var.b.dismiss();
     }
 }

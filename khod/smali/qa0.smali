@@ -1,27 +1,71 @@
-.class public abstract Lqa0;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final Lqa0;
+.super Landroid/text/Editable$Factory;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+
+# static fields
+.field public static final a:Ljava/lang/Object;
+
+.field public static volatile b:Lqa0;
+
+.field public static c:Ljava/lang/Class;
 
 
 # direct methods
-.method public static a()Ljava/util/Set;
+.method static constructor <clinit>()V
     .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()",
-            "Ljava/util/Set<",
-            "[I>;"
-        }
-    .end annotation
 
     .line 1
-    invoke-static {}, Lbb2;->rr()Ljava/util/Set;
+    new-instance v0, Ljava/lang/Object;
 
     .line 2
     .line 3
-    .line 4
-    move-result-object v0
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
+    .line 4
     .line 5
-    return-object v0
+    .line 6
+    sput-object v0, Lqa0;->a:Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final newEditable(Ljava/lang/CharSequence;)Landroid/text/Editable;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lqa0;->c:Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    new-instance p0, Lqy1;
+
+    .line 6
+    .line 7
+    invoke-direct {p0, v0, p1}, Lqy1;-><init>(Ljava/lang/Class;Ljava/lang/CharSequence;)V
+
+    .line 8
+    .line 9
+    .line 10
+    return-object p0
+
+    .line 11
+    :cond_0
+    invoke-super {p0, p1}, Landroid/text/Editable$Factory;->newEditable(Ljava/lang/CharSequence;)Landroid/text/Editable;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p0
+
+    .line 15
+    return-object p0
 .end method

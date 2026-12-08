@@ -1,42 +1,24 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class l70 implements vm1 {
-    public static final Object e = new Object();
-    public volatile vm1 c;
-    public volatile Object d;
+public final class l70 {
+    public static final l70 c;
+    public static final /* synthetic */ l70[] d;
 
-    public static vm1 a(vm1 vm1Var) {
-        if (vm1Var instanceof l70) {
-            return vm1Var;
-        }
-        l70 l70Var = new l70();
-        l70Var.d = e;
-        l70Var.c = vm1Var;
-        return l70Var;
+    static {
+        l70 l70Var = new l70("ALL", 0);
+        c = l70Var;
+        d = new l70[]{l70Var, new l70("SPECIFIC", 1)};
     }
 
-    @Override // defpackage.vm1
-    public final Object get() {
-        Object obj;
-        Object obj2 = this.d;
-        Object obj3 = e;
-        if (obj2 != obj3) {
-            return obj2;
-        }
-        synchronized (this) {
-            obj = this.d;
-            if (obj == obj3) {
-                obj = this.c.get();
-                Object obj4 = this.d;
-                if (obj4 != obj3 && obj4 != obj) {
-                    throw new IllegalStateException("Scoped provider was invoked recursively returning different results: " + obj4 + " & " + obj + ". This is likely due to a circular dependency.");
-                }
-                this.d = obj;
-                this.c = null;
-            }
-        }
-        return obj;
+    public static l70 valueOf(String str) {
+        return (l70) Enum.valueOf(l70.class, str);
+    }
+
+    public static l70[] values() {
+        return (l70[]) d.clone();
     }
 }

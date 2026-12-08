@@ -1,85 +1,107 @@
 package defpackage;
 
-import java.util.Arrays;
-import java.util.Collection;
-import java.util.ConcurrentModificationException;
 import java.util.Iterator;
 import java.util.Map;
-import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class w8 extends nx1 implements Map {
-    public r8 f;
-    public t8 g;
-    public v8 h;
+public final class w8 implements Iterator, Map.Entry {
+    public int c;
+    public int d = -1;
+    public boolean e;
+    public final /* synthetic */ y8 f;
 
-    @Override // java.util.Map
-    public final Set entrySet() {
-        r8 r8Var = this.f;
-        if (r8Var != null) {
-            return r8Var;
-        }
-        r8 r8Var2 = new r8(this);
-        this.f = r8Var2;
-        return r8Var2;
+    public w8(y8 y8Var) {
+        this.f = y8Var;
+        this.c = y8Var.e - 1;
     }
 
-    public final boolean ii(Collection collection) {
-        Iterator it = collection.iterator();
-        while (it.hasNext()) {
-            if (!super.containsKey(it.next())) {
-                return false;
+    @Override // java.util.Map.Entry
+    public final boolean equals(Object obj) {
+        if (!this.e) {
+            n40.f("This container does not support retaining Map.Entry objects");
+            return false;
+        }
+        if (obj instanceof Map.Entry) {
+            Map.Entry entry = (Map.Entry) obj;
+            Object key = entry.getKey();
+            int i = this.d;
+            y8 y8Var = this.f;
+            if (zq0.a(key, y8Var.e(i)) && zq0.a(entry.getValue(), y8Var.h(this.d))) {
+                return true;
             }
         }
-        return true;
+        return false;
     }
 
-    public final boolean jj(Collection collection) {
-        int i = this.e;
-        Iterator it = collection.iterator();
-        while (it.hasNext()) {
-            super.remove(it.next());
+    @Override // java.util.Map.Entry
+    public final Object getKey() {
+        if (this.e) {
+            return this.f.e(this.d);
         }
-        return i != this.e;
+        n40.f("This container does not support retaining Map.Entry objects");
+        return null;
     }
 
-    @Override // java.util.Map
-    public final Set keySet() {
-        t8 t8Var = this.g;
-        if (t8Var != null) {
-            return t8Var;
+    @Override // java.util.Map.Entry
+    public final Object getValue() {
+        if (this.e) {
+            return this.f.h(this.d);
         }
-        t8 t8Var2 = new t8(this);
-        this.g = t8Var2;
-        return t8Var2;
+        n40.f("This container does not support retaining Map.Entry objects");
+        return null;
     }
 
-    @Override // java.util.Map
-    public final void putAll(Map map) {
-        int size = map.size() + this.e;
-        int i = this.e;
-        int[] iArr = this.c;
-        if (iArr.length < size) {
-            this.c = Arrays.copyOf(iArr, size);
-            this.d = Arrays.copyOf(this.d, size << 1);
-        }
-        if (this.e != i) {
-            throw new ConcurrentModificationException();
-        }
-        for (Map.Entry entry : map.entrySet()) {
-            put(entry.getKey(), entry.getValue());
-        }
+    @Override // java.util.Iterator
+    public final boolean hasNext() {
+        return this.d < this.c;
     }
 
-    @Override // java.util.Map
-    public final Collection values() {
-        v8 v8Var = this.h;
-        if (v8Var != null) {
-            return v8Var;
+    @Override // java.util.Map.Entry
+    public final int hashCode() {
+        if (!this.e) {
+            n40.f("This container does not support retaining Map.Entry objects");
+            return 0;
         }
-        v8 v8Var2 = new v8(this);
-        this.h = v8Var2;
-        return v8Var2;
+        int i = this.d;
+        y8 y8Var = this.f;
+        Object objE = y8Var.e(i);
+        Object objH = y8Var.h(this.d);
+        return (objE == null ? 0 : objE.hashCode()) ^ (objH != null ? objH.hashCode() : 0);
+    }
+
+    @Override // java.util.Iterator
+    public final Object next() {
+        if (!hasNext()) {
+            n40.kk();
+            return null;
+        }
+        this.d++;
+        this.e = true;
+        return this;
+    }
+
+    @Override // java.util.Iterator
+    public final void remove() {
+        if (!this.e) {
+            throw new IllegalStateException();
+        }
+        this.f.f(this.d);
+        this.d--;
+        this.c--;
+        this.e = false;
+    }
+
+    @Override // java.util.Map.Entry
+    public final Object setValue(Object obj) {
+        if (this.e) {
+            return this.f.g(this.d, obj);
+        }
+        n40.f("This container does not support retaining Map.Entry objects");
+        return null;
+    }
+
+    public final String toString() {
+        return getKey() + "=" + getValue();
     }
 }

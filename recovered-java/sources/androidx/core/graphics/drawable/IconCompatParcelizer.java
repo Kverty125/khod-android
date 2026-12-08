@@ -4,25 +4,25 @@ import android.content.res.ColorStateList;
 import android.graphics.PorterDuff;
 import android.os.Parcel;
 import android.os.Parcelable;
-import defpackage.m40;
-import defpackage.td2;
-import defpackage.ud2;
+import defpackage.n40;
+import defpackage.ne2;
+import defpackage.oe2;
 import java.nio.charset.Charset;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public class IconCompatParcelizer {
     /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
-    public static IconCompat read(td2 td2Var) {
+    public static IconCompat read(ne2 ne2Var) {
         IconCompat iconCompat = new IconCompat();
         int i = iconCompat.a;
-        if (td2Var.e(1)) {
-            i = ((ud2) td2Var).e.readInt();
+        if (ne2Var.e(1)) {
+            i = ((oe2) ne2Var).e.readInt();
         }
         iconCompat.a = i;
         byte[] bArr = iconCompat.c;
-        if (td2Var.e(2)) {
-            Parcel parcel = ((ud2) td2Var).e;
+        if (ne2Var.e(2)) {
+            Parcel parcel = ((oe2) ne2Var).e;
             int i2 = parcel.readInt();
             if (i2 < 0) {
                 bArr = null;
@@ -33,26 +33,26 @@ public class IconCompatParcelizer {
             }
         }
         iconCompat.c = bArr;
-        iconCompat.d = td2Var.f(iconCompat.d, 3);
+        iconCompat.d = ne2Var.f(iconCompat.d, 3);
         int i3 = iconCompat.e;
-        if (td2Var.e(4)) {
-            i3 = ((ud2) td2Var).e.readInt();
+        if (ne2Var.e(4)) {
+            i3 = ((oe2) ne2Var).e.readInt();
         }
         iconCompat.e = i3;
         int i4 = iconCompat.f;
-        if (td2Var.e(5)) {
-            i4 = ((ud2) td2Var).e.readInt();
+        if (ne2Var.e(5)) {
+            i4 = ((oe2) ne2Var).e.readInt();
         }
         iconCompat.f = i4;
-        iconCompat.g = (ColorStateList) td2Var.f(iconCompat.g, 6);
+        iconCompat.g = (ColorStateList) ne2Var.f(iconCompat.g, 6);
         String string = iconCompat.ii;
-        if (td2Var.e(7)) {
-            string = ((ud2) td2Var).e.readString();
+        if (ne2Var.e(7)) {
+            string = ((oe2) ne2Var).e.readString();
         }
         iconCompat.ii = string;
         String string2 = iconCompat.jj;
-        if (td2Var.e(8)) {
-            string2 = ((ud2) td2Var).e.readString();
+        if (ne2Var.e(8)) {
+            string2 = ((oe2) ne2Var).e.readString();
         }
         iconCompat.jj = string2;
         iconCompat.h = PorterDuff.Mode.valueOf(iconCompat.ii);
@@ -63,7 +63,7 @@ public class IconCompatParcelizer {
                     iconCompat.b = parcelable;
                     return iconCompat;
                 }
-                m40.qq("Invalid icon");
+                n40.qq("Invalid icon");
                 return null;
             case 0:
             default:
@@ -96,8 +96,8 @@ public class IconCompatParcelizer {
         }
     }
 
-    public static void write(IconCompat iconCompat, td2 td2Var) {
-        td2Var.getClass();
+    public static void write(IconCompat iconCompat, ne2 ne2Var) {
+        ne2Var.getClass();
         iconCompat.ii = iconCompat.h.name();
         switch (iconCompat.a) {
             case -1:
@@ -120,45 +120,45 @@ public class IconCompatParcelizer {
         }
         int i = iconCompat.a;
         if (-1 != i) {
-            td2Var.h(1);
-            ((ud2) td2Var).e.writeInt(i);
+            ne2Var.h(1);
+            ((oe2) ne2Var).e.writeInt(i);
         }
         byte[] bArr = iconCompat.c;
         if (bArr != null) {
-            td2Var.h(2);
-            Parcel parcel = ((ud2) td2Var).e;
+            ne2Var.h(2);
+            Parcel parcel = ((oe2) ne2Var).e;
             parcel.writeInt(bArr.length);
             parcel.writeByteArray(bArr);
         }
         Parcelable parcelable = iconCompat.d;
         if (parcelable != null) {
-            td2Var.h(3);
-            ((ud2) td2Var).e.writeParcelable(parcelable, 0);
+            ne2Var.h(3);
+            ((oe2) ne2Var).e.writeParcelable(parcelable, 0);
         }
         int i2 = iconCompat.e;
         if (i2 != 0) {
-            td2Var.h(4);
-            ((ud2) td2Var).e.writeInt(i2);
+            ne2Var.h(4);
+            ((oe2) ne2Var).e.writeInt(i2);
         }
         int i3 = iconCompat.f;
         if (i3 != 0) {
-            td2Var.h(5);
-            ((ud2) td2Var).e.writeInt(i3);
+            ne2Var.h(5);
+            ((oe2) ne2Var).e.writeInt(i3);
         }
         ColorStateList colorStateList = iconCompat.g;
         if (colorStateList != null) {
-            td2Var.h(6);
-            ((ud2) td2Var).e.writeParcelable(colorStateList, 0);
+            ne2Var.h(6);
+            ((oe2) ne2Var).e.writeParcelable(colorStateList, 0);
         }
         String str = iconCompat.ii;
         if (str != null) {
-            td2Var.h(7);
-            ((ud2) td2Var).e.writeString(str);
+            ne2Var.h(7);
+            ((oe2) ne2Var).e.writeString(str);
         }
         String str2 = iconCompat.jj;
         if (str2 != null) {
-            td2Var.h(8);
-            ((ud2) td2Var).e.writeString(str2);
+            ne2Var.h(8);
+            ((oe2) ne2Var).e.writeString(str2);
         }
     }
 }

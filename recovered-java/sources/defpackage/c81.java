@@ -1,38 +1,71 @@
 package defpackage;
 
-import java.util.ArrayList;
-import java.util.List;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class c81 {
-    public static final List a = uy.h3(null, new oy(300000, 0, 30), new oy(600000, 0, 30), new oy(600000, 5000, 28), new oy(60000, 0, 30), new oy(180000, 2000, 28), new oy(900000, 10000, 28), new oy(1800000, 0, 30));
-    public static final List b;
-    public static final List c;
+    public final boolean a;
+    public final boolean b;
+    public final boolean c;
+    public final boolean d;
 
-    static {
-        a81 a81Var = a81.c;
-        b81 b81Var = new b81(a81Var, 1, 0);
-        b81 b81Var2 = new b81(a81Var, 1, 1);
-        b81 b81Var3 = new b81(a81Var, 2, 1);
-        a81 a81Var2 = a81.d;
-        b81 b81Var4 = new b81(a81Var2, 3, 0);
-        b81 b81Var5 = new b81(a81Var2, 3, 2);
-        b81 b81Var6 = new b81(a81Var2, 5, 0);
-        b81 b81Var7 = new b81(a81Var2, 5, 5);
-        a81 a81Var3 = a81.e;
-        b = uy.h3(b81Var, b81Var2, b81Var3, b81Var4, b81Var5, b81Var6, b81Var7, new b81(a81Var3, 10, 0), new b81(a81Var3, 15, 10), new b81(a81Var3, 30, 0), new b81(a81.f, 60, 0));
-        c = y8.i(a81.values());
+    public c81(boolean z, boolean z2, boolean z3, boolean z4) {
+        this.a = z;
+        this.b = z2;
+        this.c = z3;
+        this.d = z4;
     }
 
-    public static ArrayList a(a81 a81Var) {
-        a81Var.getClass();
-        ArrayList arrayList = new ArrayList();
-        for (Object obj : b) {
-            if (((b81) obj).a == a81Var) {
-                arrayList.add(obj);
-            }
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        return arrayList;
+        if (!(obj instanceof c81)) {
+            return false;
+        }
+        c81 c81Var = (c81) obj;
+        return this.a == c81Var.a && this.b == c81Var.b && this.c == c81Var.c && this.d == c81Var.d;
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Type inference failed for: r0v0 */
+    /* JADX WARN: Type inference failed for: r0v1, types: [int] */
+    /* JADX WARN: Type inference failed for: r0v2 */
+    /* JADX WARN: Type inference failed for: r1v1, types: [int] */
+    /* JADX WARN: Type inference failed for: r1v3, types: [int] */
+    /* JADX WARN: Type inference failed for: r1v5, types: [int] */
+    /* JADX WARN: Type inference failed for: r1v7, types: [int] */
+    /* JADX WARN: Type inference failed for: r1v8 */
+    /* JADX WARN: Type inference failed for: r1v9 */
+    /* JADX WARN: Type inference failed for: r2v1, types: [int] */
+    /* JADX WARN: Type inference failed for: r2v3, types: [int] */
+    /* JADX WARN: Type inference failed for: r2v4 */
+    /* JADX WARN: Type inference failed for: r2v5 */
+    /* JADX WARN: Type inference failed for: r2v6 */
+    /* JADX WARN: Type inference failed for: r2v7 */
+    public final int hashCode() {
+        boolean z = this.a;
+        ?? r1 = z;
+        if (z) {
+            r1 = 1;
+        }
+        int i = r1 * 31;
+        boolean z2 = this.b;
+        ?? r2 = z2;
+        if (z2) {
+            r2 = 1;
+        }
+        int i2 = (i + r2) * 31;
+        boolean z3 = this.c;
+        ?? r3 = z3;
+        if (z3) {
+            r3 = 1;
+        }
+        int i3 = (i2 + r3) * 31;
+        boolean z4 = this.d;
+        return i3 + (z4 ? 1 : z4);
+    }
+
+    public final String toString() {
+        return "NetworkState(isConnected=" + this.a + ", isValidated=" + this.b + ", isMetered=" + this.c + ", isNotRoaming=" + this.d + ')';
     }
 }

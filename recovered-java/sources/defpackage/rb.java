@@ -1,94 +1,64 @@
 package defpackage;
 
-import java.util.HashMap;
+import android.content.Context;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class rb {
-    public final String a;
-    public final Integer b;
-    public final mb0 c;
-    public final long d;
-    public final long e;
-    public final HashMap f;
+public final class rb extends c30 {
+    public final Context a;
+    public final oy b;
+    public final oy c;
+    public final String d;
 
-    public rb(String str, Integer num, mb0 mb0Var, long j, long j2, HashMap map) {
-        this.a = str;
-        this.b = num;
-        this.c = mb0Var;
-        this.d = j;
-        this.e = j2;
-        this.f = map;
-    }
-
-    public final String a(String str) {
-        String str2 = (String) this.f.get(str);
-        return str2 == null ? "" : str2;
-    }
-
-    public final int b(String str) {
-        String str2 = (String) this.f.get(str);
-        if (str2 == null) {
-            return 0;
+    public rb(Context context, oy oyVar, oy oyVar2, String str) {
+        if (context == null) {
+            n40.ss("Null applicationContext");
+            throw null;
         }
-        return Integer.valueOf(str2).intValue();
-    }
-
-    public final p5 c() {
-        p5 p5Var = new p5((byte) 2);
-        String str = this.a;
-        if (str == null) {
-            m40.ss("Null transportName");
-            return null;
+        this.a = context;
+        if (oyVar == null) {
+            n40.ss("Null wallClock");
+            throw null;
         }
-        p5Var.b = str;
-        p5Var.c = this.b;
-        mb0 mb0Var = this.c;
-        if (mb0Var == null) {
-            m40.ss("Null encodedPayload");
-            return null;
+        this.b = oyVar;
+        if (oyVar2 == null) {
+            n40.ss("Null monotonicClock");
+            throw null;
         }
-        p5Var.d = mb0Var;
-        p5Var.e = Long.valueOf(this.d);
-        p5Var.f = Long.valueOf(this.e);
-        p5Var.g = new HashMap(this.f);
-        return p5Var;
+        this.c = oyVar2;
+        if (str != null) {
+            this.d = str;
+        } else {
+            n40.ss("Null backendName");
+            throw null;
+        }
     }
 
     public final boolean equals(Object obj) {
         if (obj == this) {
             return true;
         }
-        if (!(obj instanceof rb)) {
-            return false;
-        }
-        rb rbVar = (rb) obj;
-        if (!this.a.equals(rbVar.a)) {
-            return false;
-        }
-        Integer num = rbVar.b;
-        Integer num2 = this.b;
-        if (num2 == null) {
-            if (num != null) {
-                return false;
+        if (obj instanceof c30) {
+            rb rbVar = (rb) ((c30) obj);
+            if (this.a.equals(rbVar.a) && this.b.equals(rbVar.b) && this.c.equals(rbVar.c) && this.d.equals(rbVar.d)) {
+                return true;
             }
-        } else if (!num2.equals(num)) {
-            return false;
         }
-        return this.c.equals(rbVar.c) && this.d == rbVar.d && this.e == rbVar.e && this.f.equals(rbVar.f);
+        return false;
     }
 
     public final int hashCode() {
-        int iHashCode = (this.a.hashCode() ^ 1000003) * 1000003;
-        Integer num = this.b;
-        int iHashCode2 = (((iHashCode ^ (num == null ? 0 : num.hashCode())) * 1000003) ^ this.c.hashCode()) * 1000003;
-        long j = this.d;
-        int i = (iHashCode2 ^ ((int) ((j >>> 32) ^ j))) * 1000003;
-        long j2 = this.e;
-        return ((i ^ ((int) ((j2 >>> 32) ^ j2))) * 1000003) ^ this.f.hashCode();
+        return ((((((this.a.hashCode() ^ 1000003) * 1000003) ^ this.b.hashCode()) * 1000003) ^ this.c.hashCode()) * 1000003) ^ this.d.hashCode();
     }
 
     public final String toString() {
-        return "EventInternal{transportName=" + this.a + ", code=" + this.b + ", encodedPayload=" + this.c + ", eventMillis=" + this.d + ", uptimeMillis=" + this.e + ", autoMetadata=" + this.f + "}";
+        StringBuilder sb = new StringBuilder("CreationContext{applicationContext=");
+        sb.append(this.a);
+        sb.append(", wallClock=");
+        sb.append(this.b);
+        sb.append(", monotonicClock=");
+        sb.append(this.c);
+        sb.append(", backendName=");
+        return ty1.pp(sb, this.d, "}");
     }
 }

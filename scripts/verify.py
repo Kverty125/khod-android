@@ -12,7 +12,7 @@ def check(condition, message):
 
 def main():
     (ROOT / 'reports').mkdir(exist_ok=True)
-    apk = ROOT / 'dist/khod-1.1.1-arm64.apk'
+    apk = ROOT / 'dist/khod-1.2.0-arm64.apk'
     with zipfile.ZipFile(apk) as built:
         check(built.testzip() is None, 'APK ZIP integrity')
         names = set(built.namelist())
@@ -84,26 +84,26 @@ def main():
         check(match is not None, 'Missing method: ' + signature)
         return re.sub(r'\\u([0-9a-fA-F]{4})', lambda m: chr(int(m[1], 16)), match[1])
     version=(verify_dir/'apktool.yml').read_text()
-    check('versionName: 1.1.1' in version and 'versionCode: 4' in version,'Version identity')
-    entitlement = method('h22.smali','public final e()Z')
+    check('versionName: 1.2.0' in version and 'versionCode: 5' in version,'Version identity')
+    entitlement = method('x22.smali','public final e()Z')
     check('const/4 v0, 0x1' in entitlement and 'return v0' in entitlement and 'invoke-' not in entitlement, 'Entitlement is not constant full access')
-    connect = method('xf.smali','public final ss(Z)V')
+    connect = method('zf.smali','public final ss(Z)V')
     check('return-void' in connect and 'invoke-' not in connect, 'Billing connection still active')
-    refresh = method('xf.smali','public final nn(ZJLt10;)Ljava/lang/Object;')
-    check('Lue;-><init>(ZLve;)V' in refresh and 'Lrk0;->h(Ljava/lang/Object;)Ljava/lang/Object;' in refresh, 'Refresh callback contract')
-    paywall = method('com/chess/assistant/MainActivity.smali','public final Z(Ljava/lang/String;Ljava/util/List;Z)V')
-    check('Все функции доступны бесплатно' in paywall and 'Lxf;' not in paywall, 'Paywall not removed')
-    update = method('ki0.smali','public final a()V')
+    refresh = method('zf.smali','public final nn(ZJLu10;)Ljava/lang/Object;')
+    check('Lxe;-><init>(ZLye;)V' in refresh and 'Lsk0;->h(Ljava/lang/Object;)Ljava/lang/Object;' in refresh, 'Refresh callback contract')
+    paywall = method('com/chess/assistant/MainActivity.smali','public final k0(Ljava/lang/String;Ljava/util/List;Z)V')
+    check('Все функции доступны бесплатно' in paywall and 'Lzf;' not in paywall, 'Paywall not removed')
+    update = method('li0.smali','public final a()V')
     check('return-void' in update and 'invoke-' not in update, 'Legacy forced update still active')
-    crop_source=(verify_dir/'smali/g00.smali').read_text()
+    crop_source=(verify_dir/'smali/h00.smali').read_text()
     crop_tag=crop_source.index('const-string v21, "rb.ov.crop"')
-    crop_call=crop_source.index('Lfg1;-><init>',crop_tag)
+    crop_call=crop_source.index('Lkg1;-><init>',crop_tag)
     check('const/16 v22, 0x0' in crop_source[crop_tag:crop_call],'Crop action must not persist selected highlight')
     overlay=ET.parse(verify_dir/'res/drawable/khod_overlay_icon.xml').getroot()
     check(overlay.tag=='vector','Overlay must not be adaptive-icon')
     check(overlay.find('path') is not None,'Overlay background missing')
     overlay_id=new_resources[('drawable','khod_overlay_icon')]
-    for cls in ['y10', 'g00']:
+    for cls in ['z10', 'h00']:
         text=(verify_dir/'smali'/(cls+'.smali')).read_text()
         check(overlay_id in text,'Overlay constructor resource missing: '+cls)
         check('0x7f0f0004' not in text,'Adaptive launcher icon still used by overlay: '+cls)

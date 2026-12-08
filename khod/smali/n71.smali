@@ -1,32 +1,30 @@
 .class public final Ln71;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Lo71;
+.implements Lp71;
 
 
-# instance fields
-.field public final a:Ljava/lang/String;
-
-.field public final b:Ljava/lang/String;
+# static fields
+.field public static final a:Ln71;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Ln71;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Ln71;->a:Ljava/lang/String;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
+    .line 4
     .line 5
     .line 6
-    iput-object p2, p0, Ln71;->b:Ljava/lang/String;
+    sput-object v0, Ln71;->a:Ln71;
 
     .line 7
     .line 8
@@ -36,148 +34,57 @@
 
 # virtual methods
 .method public final equals(Ljava/lang/Object;)Z
-    .locals 2
-
-    .line 1
-    if-eq p0, p1, :cond_1
-
-    .line 2
-    .line 3
-    instance-of v0, p1, Ln71;
-
-    .line 4
-    .line 5
-    if-eqz v0, :cond_0
-
-    .line 6
-    .line 7
-    check-cast p1, Ln71;
-
-    .line 8
-    .line 9
-    iget-object v0, p0, Ln71;->a:Ljava/lang/String;
-
-    .line 10
-    .line 11
-    iget-object v1, p1, Ln71;->a:Ljava/lang/String;
-
-    .line 12
-    .line 13
-    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    .line 14
-    .line 15
-    .line 16
-    move-result v0
-
-    .line 17
-    if-eqz v0, :cond_0
-
-    .line 18
-    .line 19
-    iget-object p0, p0, Ln71;->b:Ljava/lang/String;
-
-    .line 20
-    .line 21
-    iget-object p1, p1, Ln71;->b:Ljava/lang/String;
-
-    .line 22
-    .line 23
-    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    .line 24
-    .line 25
-    .line 26
-    move-result p0
-
-    .line 27
-    if-nez p0, :cond_1
-
-    .line 28
-    .line 29
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 30
-    return p0
-
-    .line 31
-    :cond_1
-    const/4 p0, 0x1
-
-    .line 32
-    return p0
-.end method
-
-.method public final hashCode()I
     .locals 1
 
     .line 1
-    iget-object v0, p0, Ln71;->a:Ljava/lang/String;
+    const/4 v0, 0x1
 
     .line 2
+    if-ne p0, p1, :cond_0
+
     .line 3
-    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
-
     .line 4
-    .line 5
-    .line 6
-    move-result v0
+    return v0
 
+    .line 5
+    :cond_0
+    instance-of p0, p1, Ln71;
+
+    .line 6
     .line 7
-    mul-int/lit8 v0, v0, 0x1f
+    if-nez p0, :cond_1
 
     .line 8
     .line 9
-    iget-object p0, p0, Ln71;->b:Ljava/lang/String;
+    const/4 p0, 0x0
 
     .line 10
+    return p0
+
     .line 11
-    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
+    :cond_1
+    return v0
+.end method
 
-    .line 12
-    .line 13
-    .line 14
-    move-result p0
+.method public final hashCode()I
+    .locals 0
 
-    .line 15
-    add-int/2addr p0, v0
+    .line 1
+    const p0, 0x250a60a9
 
-    .line 16
+    .line 2
+    .line 3
+    .line 4
     return p0
 .end method
 
 .method public final toString()Ljava/lang/String;
-    .locals 4
+    .locals 0
 
     .line 1
-    const-string v0, ", authorization="
+    const-string p0, "Refused"
 
     .line 2
     .line 3
-    const-string v1, ")"
-
-    .line 4
-    .line 5
-    const-string v2, "Server(url="
-
-    .line 6
-    .line 7
-    iget-object v3, p0, Ln71;->a:Ljava/lang/String;
-
-    .line 8
-    .line 9
-    iget-object p0, p0, Ln71;->b:Ljava/lang/String;
-
-    .line 10
-    .line 11
-    invoke-static {v2, v3, v0, p0, v1}, Lfy1;->oo(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object p0
-
-    .line 15
     return-object p0
 .end method

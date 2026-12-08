@@ -1,74 +1,155 @@
 package defpackage;
 
-import android.net.Uri;
-import com.aero.khod.R;
+import android.view.View;
+import android.widget.AdapterView;
+import android.widget.LinearLayout;
+import android.widget.SeekBar;
+import android.widget.Spinner;
+import android.widget.TextView;
+import com.google.android.material.button.MaterialButton;
+import com.google.android.material.switchmaterial.SwitchMaterial;
+import java.util.LinkedHashMap;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class vc1 extends f32 implements vk0 {
-    public int g;
-    public boolean h;
-    public final /* synthetic */ bd1 ii;
-    public final /* synthetic */ Uri jj;
+public final class vc1 implements AdapterView.OnItemSelectedListener {
+    public final /* synthetic */ MaterialButton a0;
+    public final /* synthetic */ TextView a1;
+    public final /* synthetic */ LinearLayout a2;
+    public final /* synthetic */ iq1 a3;
+    public final /* synthetic */ TextView b0;
+    public final /* synthetic */ Spinner b1;
+    public final /* synthetic */ TextView b2;
+    public final /* synthetic */ Spinner b3;
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ TextView c0;
+    public final /* synthetic */ dh1 c1;
+    public final /* synthetic */ TextView c2;
+    public final /* synthetic */ Spinner c3;
+    public final /* synthetic */ iq1 d;
+    public final /* synthetic */ TextView d0;
+    public final /* synthetic */ Spinner d1;
+    public final /* synthetic */ CharSequence d2;
+    public final /* synthetic */ Spinner d3;
+    public final /* synthetic */ Spinner e;
+    public final /* synthetic */ String e0;
+    public final /* synthetic */ LinearLayout e1;
+    public final /* synthetic */ View e2;
+    public final /* synthetic */ LinearLayout e3;
+    public final /* synthetic */ Spinner f;
+    public final /* synthetic */ LinkedHashMap f0;
+    public final /* synthetic */ TextView f1;
+    public final /* synthetic */ SwitchMaterial f2;
+    public final /* synthetic */ TextView f3;
+    public final /* synthetic */ iq1 g;
+    public final /* synthetic */ iq1 g0;
+    public final /* synthetic */ gq1 g1;
+    public final /* synthetic */ LinearLayout g2;
+    public final /* synthetic */ LinearLayout g3;
+    public final /* synthetic */ gd1 h;
+    public final /* synthetic */ List h0;
+    public final /* synthetic */ Spinner ii;
+    public final /* synthetic */ TextView jj;
+    public final /* synthetic */ SeekBar kk;
+    public final /* synthetic */ iq1 ll;
+    public final /* synthetic */ TextView mm;
+    public final /* synthetic */ SeekBar nn;
+    public final /* synthetic */ TextView oo;
+    public final /* synthetic */ TextView pp;
+    public final /* synthetic */ Spinner qq;
+    public final /* synthetic */ Spinner rr;
+    public final /* synthetic */ SwitchMaterial ss;
+    public final /* synthetic */ TextView tt;
+    public final /* synthetic */ LinearLayout uu;
+    public final /* synthetic */ TextView vv;
+    public final /* synthetic */ TextView ww;
+    public final /* synthetic */ Spinner xx;
+    public final /* synthetic */ TextView yy;
+    public final /* synthetic */ Spinner zz;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public vc1(bd1 bd1Var, Uri uri, s10 s10Var) {
-        super(2, s10Var);
-        this.ii = bd1Var;
-        this.jj = uri;
+    public /* synthetic */ vc1(iq1 iq1Var, Spinner spinner, Spinner spinner2, iq1 iq1Var2, gd1 gd1Var, Spinner spinner3, TextView textView, SeekBar seekBar, iq1 iq1Var3, TextView textView2, SeekBar seekBar2, TextView textView3, TextView textView4, Spinner spinner4, Spinner spinner5, SwitchMaterial switchMaterial, TextView textView5, LinearLayout linearLayout, TextView textView6, TextView textView7, Spinner spinner6, TextView textView8, Spinner spinner7, MaterialButton materialButton, TextView textView9, LinearLayout linearLayout2, iq1 iq1Var4, TextView textView10, Spinner spinner8, TextView textView11, Spinner spinner9, TextView textView12, dh1 dh1Var, TextView textView13, Spinner spinner10, TextView textView14, Spinner spinner11, CharSequence charSequence, Spinner spinner12, String str, LinearLayout linearLayout3, View view, LinearLayout linearLayout4, LinkedHashMap linkedHashMap, TextView textView15, SwitchMaterial switchMaterial2, TextView textView16, iq1 iq1Var5, gq1 gq1Var, LinearLayout linearLayout5, LinearLayout linearLayout6, LinearLayout linearLayout7, List list, byte b) {
+        this.c = b;
+        this.d = iq1Var;
+        this.e = spinner;
+        this.f = spinner2;
+        this.g = iq1Var2;
+        this.h = gd1Var;
+        this.ii = spinner3;
+        this.jj = textView;
+        this.kk = seekBar;
+        this.ll = iq1Var3;
+        this.mm = textView2;
+        this.nn = seekBar2;
+        this.oo = textView3;
+        this.pp = textView4;
+        this.qq = spinner4;
+        this.rr = spinner5;
+        this.ss = switchMaterial;
+        this.tt = textView5;
+        this.uu = linearLayout;
+        this.vv = textView6;
+        this.ww = textView7;
+        this.xx = spinner6;
+        this.yy = textView8;
+        this.zz = spinner7;
+        this.a0 = materialButton;
+        this.a1 = textView9;
+        this.a2 = linearLayout2;
+        this.a3 = iq1Var4;
+        this.b0 = textView10;
+        this.b1 = spinner8;
+        this.b2 = textView11;
+        this.b3 = spinner9;
+        this.c0 = textView12;
+        this.c1 = dh1Var;
+        this.c2 = textView13;
+        this.c3 = spinner10;
+        this.d0 = textView14;
+        this.d1 = spinner11;
+        this.d2 = charSequence;
+        this.d3 = spinner12;
+        this.e0 = str;
+        this.e1 = linearLayout3;
+        this.e2 = view;
+        this.e3 = linearLayout4;
+        this.f0 = linkedHashMap;
+        this.f1 = textView15;
+        this.f2 = switchMaterial2;
+        this.f3 = textView16;
+        this.g0 = iq1Var5;
+        this.g1 = gq1Var;
+        this.g2 = linearLayout6;
+        this.g3 = linearLayout7;
+        this.h0 = list;
     }
 
-    @Override // defpackage.vk0
-    public final Object g(Object obj, Object obj2) {
-        return ((vc1) jj((s10) obj2, (v20) obj)).kk(zb2.a);
+    private final void a(AdapterView adapterView) {
     }
 
-    @Override // defpackage.gd
-    public final s10 jj(s10 s10Var, Object obj) {
-        return new vc1(this.ii, this.jj, s10Var);
+    private final void b(AdapterView adapterView) {
     }
 
-    @Override // defpackage.gd
-    public final Object kk(Object obj) throws Throwable {
-        int i;
-        w20 w20Var = w20.c;
-        boolean z = this.h;
-        if (!z) {
-            jk2.h3(obj);
-            bd1 bd1Var = this.ii;
-            is0 is0Var = bd1.t0;
-            bd1Var.ll();
-            int i2 = this.ii.j1;
-            x40 x40Var = y60.b;
-            uc1 uc1Var = new uc1(this.ii, this.jj, null, (byte) 0);
-            this.g = i2;
-            this.h = true;
-            Object objE3 = wr.e3(x40Var, uc1Var, this);
-            if (objE3 == w20Var) {
-                return w20Var;
-            }
-            i = i2;
-            obj = objE3;
-        } else {
-            if (!z) {
-                m40.f("call to 'resume' before 'invoke' with coroutine");
-                return null;
-            }
-            i = this.g;
-            jk2.h3(obj);
+    private final void c(AdapterView adapterView) {
+    }
+
+    @Override // android.widget.AdapterView.OnItemSelectedListener
+    public final void onItemSelected(AdapterView adapterView, View view, int i, long j) {
+        switch (this.c) {
+            case 0:
+                gd1.j0(this.d, this.e, this.f, this.g, this.h, this.ii, this.jj, this.kk, this.ll, this.mm, this.nn, this.oo, this.pp, this.qq, this.rr, this.ss, this.tt, this.uu, this.vv, this.ww, this.xx, this.yy, this.zz, this.a0, this.a1, this.a2, this.a3, this.b0, this.b1, this.b2, this.b3, this.c0, this.c1, this.c2, this.c3, this.d0, this.d1, this.d2, this.d3, this.e0, this.e1, this.e2, this.e3, this.f0, this.f1, this.f2, this.f3, this.g0, this.g1, this.g2, this.g3, this.h0);
+                break;
+            case 1:
+                gd1.j0(this.d, this.e, this.f, this.g, this.h, this.ii, this.jj, this.kk, this.ll, this.mm, this.nn, this.oo, this.pp, this.qq, this.rr, this.ss, this.tt, this.uu, this.vv, this.ww, this.xx, this.yy, this.zz, this.a0, this.a1, this.a2, this.a3, this.b0, this.b1, this.b2, this.b3, this.c0, this.c1, this.c2, this.c3, this.d0, this.d1, this.d2, this.d3, this.e0, this.e1, this.e2, this.e3, this.f0, this.f1, this.f2, this.f3, this.g0, this.g1, this.g2, this.g3, this.h0);
+                break;
+            default:
+                gd1.j0(this.d, this.e, this.f, this.g, this.h, this.ii, this.jj, this.kk, this.ll, this.mm, this.nn, this.oo, this.pp, this.qq, this.rr, this.ss, this.tt, this.uu, this.vv, this.ww, this.xx, this.yy, this.zz, this.a0, this.a1, this.a2, this.a3, this.b0, this.b1, this.b2, this.b3, this.c0, this.c1, this.c2, this.c3, this.d0, this.d1, this.d2, this.d3, this.e0, this.e1, this.e2, this.e3, this.f0, this.f1, this.f2, this.f3, this.g0, this.g1, this.g2, this.g3, this.h0);
+                break;
         }
-        Object obj2 = ((pr1) obj).c;
-        if (i == this.ii.j1) {
-            bd1 bd1Var2 = this.ii;
-            if (!(obj2 instanceof or1)) {
-                bd1Var2.d0((String) obj2, null);
-            }
-            bd1 bd1Var3 = this.ii;
-            if (pr1.a(obj2) != null) {
-                bd1Var3.Y(R.string.native_invalid);
-                bd1Var3.M();
-            }
-        }
-        return zb2.a;
+    }
+
+    @Override // android.widget.AdapterView.OnItemSelectedListener
+    public final void onNothingSelected(AdapterView adapterView) {
+        byte b = this.c;
     }
 }

@@ -1,37 +1,220 @@
 .class public final Ll5;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Landroidx/appcompat/widget/ContentFrameLayout;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public a:I
+.field public final synthetic kk:Ln5;
 
-.field public b:I
 
-.field public c:B
+# direct methods
+.method public constructor <init>(Ln5;Ls10;)V
+    .locals 0
 
-.field public d:I
+    .line 1
+    iput-object p1, p0, Ll5;->kk:Ln5;
 
-.field public e:Lk5;
+    .line 2
+    .line 3
+    invoke-direct {p0, p2}, Landroidx/appcompat/widget/ContentFrameLayout;-><init>(Landroid/content/Context;)V
 
-.field public f:Landroid/view/View;
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
 
-.field public g:Landroid/view/View;
 
-.field public h:Lt21;
+# virtual methods
+.method public final dispatchKeyEvent(Landroid/view/KeyEvent;)Z
+    .locals 1
 
-.field public ii:Lfv0;
+    .line 1
+    iget-object v0, p0, Ll5;->kk:Ln5;
 
-.field public jj:Lr10;
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1}, Ln5;->tt(Landroid/view/KeyEvent;)Z
 
-.field public kk:Z
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
 
-.field public ll:Z
+    .line 7
+    if-nez v0, :cond_0
 
-.field public mm:Z
+    .line 8
+    .line 9
+    invoke-super {p0, p1}, Landroid/view/View;->dispatchKeyEvent(Landroid/view/KeyEvent;)Z
 
-.field public nn:Z
+    .line 10
+    .line 11
+    .line 12
+    move-result p0
 
-.field public oo:Z
+    .line 13
+    if-nez p0, :cond_0
 
-.field public pp:Landroid/os/Bundle;
+    .line 14
+    .line 15
+    const/4 p0, 0x0
+
+    .line 16
+    return p0
+
+    .line 17
+    :cond_0
+    const/4 p0, 0x1
+
+    .line 18
+    return p0
+.end method
+
+.method public final onInterceptTouchEvent(Landroid/view/MotionEvent;)Z
+    .locals 3
+
+    .line 1
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getAction()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    if-nez v0, :cond_1
+
+    .line 6
+    .line 7
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getX()F
+
+    .line 8
+    .line 9
+    .line 10
+    move-result v0
+
+    .line 11
+    float-to-int v0, v0
+
+    .line 12
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getY()F
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v1
+
+    .line 16
+    float-to-int v1, v1
+
+    .line 17
+    const/4 v2, -0x5
+
+    .line 18
+    if-lt v0, v2, :cond_0
+
+    .line 19
+    .line 20
+    if-lt v1, v2, :cond_0
+
+    .line 21
+    .line 22
+    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
+
+    .line 23
+    .line 24
+    .line 25
+    move-result v2
+
+    .line 26
+    add-int/lit8 v2, v2, 0x5
+
+    .line 27
+    .line 28
+    if-gt v0, v2, :cond_0
+
+    .line 29
+    .line 30
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    .line 31
+    .line 32
+    .line 33
+    move-result v0
+
+    .line 34
+    add-int/lit8 v0, v0, 0x5
+
+    .line 35
+    .line 36
+    if-le v1, v0, :cond_1
+
+    .line 37
+    .line 38
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 39
+    iget-object p0, p0, Ll5;->kk:Ln5;
+
+    .line 40
+    .line 41
+    invoke-virtual {p0, p1}, Ln5;->yy(I)Lm5;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object p1
+
+    .line 45
+    const/4 v0, 0x1
+
+    .line 46
+    invoke-virtual {p0, p1, v0}, Ln5;->rr(Lm5;Z)V
+
+    .line 47
+    .line 48
+    .line 49
+    return v0
+
+    .line 50
+    :cond_1
+    invoke-super {p0, p1}, Landroid/view/ViewGroup;->onInterceptTouchEvent(Landroid/view/MotionEvent;)Z
+
+    .line 51
+    .line 52
+    .line 53
+    move-result p0
+
+    .line 54
+    return p0
+.end method
+
+.method public final setBackgroundResource(I)V
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-static {v0, p1}, Lzq0;->pp(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p1
+
+    .line 9
+    invoke-virtual {p0, p1}, Landroid/view/View;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
+.end method

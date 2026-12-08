@@ -1,22 +1,75 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import android.content.Context;
+import android.content.Intent;
+import android.content.pm.PackageManager;
+import android.content.pm.Signature;
+import android.os.Build;
+import android.util.Base64;
+import java.security.MessageDigest;
+import java.security.NoSuchAlgorithmException;
+import java.util.ArrayList;
+import java.util.Iterator;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public enum js2 {
-    d("BROADCAST_ACTION_UNSPECIFIED"),
-    e("PURCHASES_UPDATED_ACTION"),
-    f("LOCAL_PURCHASES_UPDATED_ACTION"),
-    g("ALTERNATIVE_BILLING_ACTION");
+public final class js2 {
+    public static final on c = new on("ReviewService", (byte) 7);
+    public final ru2 a;
+    public final String b;
 
-    public final byte c;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    js2(String str) {
-        this.c = i;
-    }
-
-    @Override // java.lang.Enum
-    public final String toString() {
-        return Integer.toString(this.c);
+    public js2(Context context) {
+        String strEncodeToString;
+        this.b = context.getPackageName();
+        on onVar = uu2.a;
+        try {
+            if (!context.getPackageManager().getApplicationInfo("com.android.vending", 0).enabled) {
+                onVar.h("Play Store package is disabled.", new Object[0]);
+                return;
+            }
+            try {
+                Signature[] signatureArr = context.getPackageManager().getPackageInfo("com.android.vending", 64).signatures;
+                if (signatureArr == null || (signatureArr.length) == 0) {
+                    onVar.h("Play Store package is not signed -- possibly self-built package. Could not verify.", new Object[0]);
+                    return;
+                }
+                ArrayList arrayList = new ArrayList();
+                for (Signature signature : signatureArr) {
+                    byte[] byteArray = signature.toByteArray();
+                    try {
+                        MessageDigest messageDigest = MessageDigest.getInstance("SHA-256");
+                        messageDigest.update(byteArray);
+                        strEncodeToString = Base64.encodeToString(messageDigest.digest(), 11);
+                    } catch (NoSuchAlgorithmException unused) {
+                        strEncodeToString = "";
+                    }
+                    arrayList.add(strEncodeToString);
+                    if (!"8P1sW0EPJcslw7UzRsiXL64w-O50Ed-RBICtay1g24M".equals(strEncodeToString)) {
+                        String str = Build.TAGS;
+                        if ((!str.contains("dev-keys") && !str.contains("test-keys")) || !"GXWy8XF3vIml3_MfnmSmyuKBpT3B0dWbHRR_4cgq-gA".equals(strEncodeToString)) {
+                        }
+                    }
+                    this.a = new ru2(context, c, new Intent("com.google.android.finsky.BIND_IN_APP_REVIEW_SERVICE").setPackage("com.android.vending"));
+                    return;
+                }
+                StringBuilder sb = new StringBuilder();
+                Iterator it = arrayList.iterator();
+                if (it.hasNext()) {
+                    while (true) {
+                        sb.append((CharSequence) it.next());
+                        if (!it.hasNext()) {
+                            break;
+                        } else {
+                            sb.append((CharSequence) ", ");
+                        }
+                    }
+                }
+                onVar.h(ty1.mm("Play Store package certs are not valid. Found these sha256 certs: [", sb.toString(), "]."), new Object[0]);
+            } catch (PackageManager.NameNotFoundException unused2) {
+                onVar.h("Play Store package is not found.", new Object[0]);
+            }
+        } catch (PackageManager.NameNotFoundException unused3) {
+            onVar.h("Play Store package is not found.", new Object[0]);
+        }
     }
 }

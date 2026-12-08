@@ -1,32 +1,20 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class po0 {
-    public static final po0 c;
-    public static final po0 d;
-    public static final po0 e;
-    public static final /* synthetic */ po0[] f;
+    public final qo0 a;
+    public final l52 b;
+    public final int c;
+    public final char d;
 
-    static {
-        po0 po0Var = new po0("NONE", 0);
-        c = po0Var;
-        po0 po0Var2 = new po0("CORRECT", 1);
-        d = po0Var2;
-        po0 po0Var3 = new po0("REBASE", 2);
-        e = po0Var3;
-        po0[] po0VarArr = {po0Var, po0Var2, po0Var3};
-        f = po0VarArr;
-        r40.qq(po0VarArr);
-    }
-
-    public static po0 valueOf(String str) {
-        return (po0) Enum.valueOf(po0.class, str);
-    }
-
-    public static po0[] values() {
-        return (po0[]) f.clone();
+    public po0(qo0 qo0Var, l52 l52Var, int i, char c, int i2) {
+        l52Var = (i2 & 2) != 0 ? null : l52Var;
+        i = (i2 & 4) != 0 ? -1 : i;
+        c = (i2 & 8) != 0 ? '.' : c;
+        this.a = qo0Var;
+        this.b = l52Var;
+        this.c = i;
+        this.d = c;
     }
 }

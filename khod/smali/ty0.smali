@@ -1,167 +1,222 @@
 .class public final synthetic Lty0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Landroid/content/DialogInterface$OnClickListener;
 
 
 # instance fields
-.field public final synthetic c:I
+.field public final synthetic c:B
 
-.field public final synthetic d:Lcom/chess/assistant/MainActivity;
+.field public final synthetic d:Ljava/lang/String;
 
-.field public final synthetic e:Ljava/lang/Long;
-
-.field public final synthetic f:I
-
-.field public final synthetic g:Z
+.field public final synthetic e:Lcom/chess/assistant/MainActivity;
 
 
 # direct methods
-.method public synthetic constructor <init>(ILcom/chess/assistant/MainActivity;Ljava/lang/Long;IZ)V
+.method public synthetic constructor <init>(Lcom/chess/assistant/MainActivity;Ljava/lang/String;B)V
     .locals 0
 
-    .line 1
+    .line 12
+    iput-byte p3, p0, Lty0;->c:B
+
+    iput-object p1, p0, Lty0;->e:Lcom/chess/assistant/MainActivity;
+
+    iput-object p2, p0, Lty0;->d:Ljava/lang/String;
+
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Ljava/lang/String;Lcom/chess/assistant/MainActivity;)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x1
+
     .line 2
+    iput-byte v0, p0, Lty0;->c:B
+
     .line 3
     .line 4
-    iput p1, p0, Lty0;->c:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
     .line 6
-    iput-object p2, p0, Lty0;->d:Lcom/chess/assistant/MainActivity;
-
     .line 7
+    iput-object p1, p0, Lty0;->d:Ljava/lang/String;
+
     .line 8
-    iput-object p3, p0, Lty0;->e:Ljava/lang/Long;
-
     .line 9
+    iput-object p2, p0, Lty0;->e:Lcom/chess/assistant/MainActivity;
+
     .line 10
-    iput p4, p0, Lty0;->f:I
-
     .line 11
-    .line 12
-    iput-boolean p5, p0, Lty0;->g:Z
-
-    .line 13
-    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 4
+.method public final onClick(Landroid/content/DialogInterface;I)V
+    .locals 2
 
     .line 1
-    iget-object v0, p0, Lty0;->d:Lcom/chess/assistant/MainActivity;
+    iget-byte p1, p0, Lty0;->c:B
 
     .line 2
     .line 3
-    iget v1, v0, Lcom/chess/assistant/MainActivity;->h3:I
+    iget-object p2, p0, Lty0;->d:Ljava/lang/String;
 
     .line 4
     .line 5
-    iget v2, p0, Lty0;->c:I
+    iget-object p0, p0, Lty0;->e:Lcom/chess/assistant/MainActivity;
 
     .line 6
     .line 7
-    if-ne v2, v1, :cond_0
+    packed-switch p1, :pswitch_data_0
 
     .line 8
     .line 9
-    invoke-virtual {v0}, Landroid/app/Activity;->isFinishing()Z
-
     .line 10
+    sget-object p1, Lcom/chess/assistant/MainActivity;->I:Ljava/util/LinkedHashMap;
+
     .line 11
     .line 12
-    move-result v1
+    invoke-virtual {p0, p2}, Lcom/chess/assistant/MainActivity;->h3(Ljava/lang/String;)V
 
     .line 13
-    if-nez v1, :cond_0
-
     .line 14
     .line 15
-    invoke-virtual {v0}, Landroid/app/Activity;->isDestroyed()Z
+    return-void
 
     .line 16
+    :pswitch_0
+    sget-object p1, Lcom/chess/assistant/MainActivity;->I:Ljava/util/LinkedHashMap;
+
     .line 17
     .line 18
-    move-result v1
+    invoke-virtual {p0, p2}, Lcom/chess/assistant/MainActivity;->h3(Ljava/lang/String;)V
 
     .line 19
-    if-nez v1, :cond_0
-
     .line 20
     .line 21
-    iget-object v1, v0, Landroidx/activity/ComponentActivity;->c:Lku0;
+    return-void
 
     .line 22
+    :pswitch_1
+    sget-object p1, Lcom/chess/assistant/MainActivity;->I:Ljava/util/LinkedHashMap;
+
     .line 23
-    iget-object v1, v1, Lku0;->c:Lbu0;
-
     .line 24
+    if-nez p2, :cond_0
+
     .line 25
-    sget-object v2, Lbu0;->g:Lbu0;
-
     .line 26
-    .line 27
-    invoke-virtual {v1, v2}, Ljava/lang/Enum;->compareTo(Ljava/lang/Enum;)I
+    const-string p2, "button"
 
+    .line 27
     .line 28
+    :cond_0
+    invoke-virtual {p0, p2}, Lcom/chess/assistant/MainActivity;->h3(Ljava/lang/String;)V
+
     .line 29
     .line 30
-    move-result v1
-
     .line 31
-    if-ltz v1, :cond_0
+    return-void
 
     .line 32
-    .line 33
-    const/4 v1, 0x0
+    :pswitch_2
+    sget-object p1, Lcom/chess/assistant/MainActivity;->I:Ljava/util/LinkedHashMap;
 
+    .line 33
     .line 34
-    iput-object v1, v0, Lcom/chess/assistant/MainActivity;->g2:Lt;
+    const-string p1, "limit"
 
     .line 35
     .line 36
-    iget-object v1, v0, Lcom/chess/assistant/MainActivity;->f2:Lbg;
+    invoke-static {p2, p1}, Lzq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 37
     .line 38
-    invoke-virtual {v1}, Lbg;->c()V
-
     .line 39
-    .line 40
-    .line 41
-    invoke-static {v0}, Lyz1;->we(Landroid/content/Context;)Ld2;
+    move-result p2
 
+    .line 40
+    if-eqz p2, :cond_1
+
+    .line 41
     .line 42
+    invoke-virtual {p0, p1}, Lcom/chess/assistant/MainActivity;->so(Ljava/lang/String;)V
+
     .line 43
     .line 44
-    move-result-object v1
-
     .line 45
-    iget-object v2, p0, Lty0;->e:Ljava/lang/Long;
+    :cond_1
+    return-void
 
     .line 46
+    :pswitch_3
+    sget-object p1, Lcom/chess/assistant/MainActivity;->I:Ljava/util/LinkedHashMap;
+
     .line 47
-    iget v3, p0, Lty0;->f:I
-
     .line 48
+    iget-boolean p1, p0, Lcom/chess/assistant/MainActivity;->o:Z
+
     .line 49
-    iget-boolean p0, p0, Lty0;->g:Z
-
     .line 50
-    .line 51
-    invoke-static {v0, v2, v3, p0, v1}, Lcom/chess/assistant/MainActivity;->h2(Lcom/chess/assistant/MainActivity;Ljava/lang/Long;IZLd2;)V
+    if-nez p1, :cond_2
 
+    .line 51
     .line 52
+    const/4 p1, 0x1
+
     .line 53
+    iput-boolean p1, p0, Lcom/chess/assistant/MainActivity;->o:Z
+
     .line 54
-    :cond_0
+    .line 55
+    invoke-static {p0}, Lsb2;->ss(Llu0;)Lfu0;
+
+    .line 56
+    .line 57
+    .line 58
+    move-result-object p1
+
+    .line 59
+    new-instance v0, Lf01;
+
+    .line 60
+    .line 61
+    const/4 v1, 0x0
+
+    .line 62
+    invoke-direct {v0, p0, p2, v1}, Lf01;-><init>(Lcom/chess/assistant/MainActivity;Ljava/lang/String;Lt10;)V
+
+    .line 63
+    .line 64
+    .line 65
+    const/4 p0, 0x3
+
+    .line 66
+    invoke-static {p1, v1, v0, p0}, Lyr;->vv(Lw20;Lr20;Lwk0;I)Lmz1;
+
+    .line 67
+    .line 68
+    .line 69
+    :cond_2
     return-void
+
+    .line 70
+    nop
+
+    .line 71
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

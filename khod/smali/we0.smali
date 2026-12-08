@@ -1,134 +1,89 @@
-.class public final enum Lwe0;
-.super Ljava/lang/Enum;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final Lwe0;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# static fields
-.field public static final enum c:Lwe0;
-
-.field public static final enum d:Lwe0;
-
-.field public static final enum e:Lwe0;
-
-.field public static final enum f:Lwe0;
-
-.field public static final synthetic g:[Lwe0;
+# instance fields
+.field public final a:Landroid/util/AtomicFile;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 6
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 2
 
     .line 1
-    new-instance v0, Lwe0;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const-string v1, "WRONG"
-
     .line 4
-    .line 5
-    const/4 v2, 0x0
+    new-instance v0, Ljava/io/File;
 
+    .line 5
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    invoke-virtual {p1}, Landroid/content/Context;->getFilesDir()Ljava/io/File;
 
     .line 7
     .line 8
     .line 9
-    sput-object v0, Lwe0;->c:Lwe0;
+    move-result-object p1
 
     .line 10
+    const-string v1, "study"
+
     .line 11
-    new-instance v1, Lwe0;
-
     .line 12
-    .line 13
-    const-string v2, "ILLEGAL"
+    invoke-direct {v0, p1, v1}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
+    .line 13
     .line 14
     .line 15
-    const/4 v3, 0x1
+    invoke-virtual {v0}, Ljava/io/File;->mkdirs()Z
 
     .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 17
     .line 18
+    new-instance p1, Ljava/io/File;
+
     .line 19
-    sput-object v1, Lwe0;->d:Lwe0;
-
     .line 20
+    const-string v1, "progress.json"
+
     .line 21
-    new-instance v2, Lwe0;
-
     .line 22
-    .line 23
-    const-string v3, "CONTINUE"
+    invoke-direct {p1, v0, v1}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
+    .line 23
     .line 24
     .line 25
-    const/4 v4, 0x2
+    new-instance v0, Landroid/util/AtomicFile;
 
     .line 26
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 27
+    invoke-direct {v0, p1}, Landroid/util/AtomicFile;-><init>(Ljava/io/File;)V
+
     .line 28
     .line 29
-    sput-object v2, Lwe0;->e:Lwe0;
-
     .line 30
+    iput-object v0, p0, Lwe0;->a:Landroid/util/AtomicFile;
+
     .line 31
-    new-instance v3, Lwe0;
-
     .line 32
-    .line 33
-    const-string v4, "SOLVED"
-
-    .line 34
-    .line 35
-    const/4 v5, 0x3
-
-    .line 36
-    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 37
-    .line 38
-    .line 39
-    sput-object v3, Lwe0;->f:Lwe0;
-
-    .line 40
-    .line 41
-    filled-new-array {v0, v1, v2, v3}, [Lwe0;
-
-    .line 42
-    .line 43
-    .line 44
-    move-result-object v0
-
-    .line 45
-    sput-object v0, Lwe0;->g:[Lwe0;
-
-    .line 46
-    .line 47
-    invoke-static {v0}, Lr40;->qq([Ljava/lang/Enum;)Lhd0;
-
-    .line 48
-    .line 49
-    .line 50
     return-void
 .end method
 
-.method public static valueOf(Ljava/lang/String;)Lwe0;
-    .locals 1
+
+# virtual methods
+.method public final a()Lve0;
+    .locals 2
 
     .line 1
-    const-class v0, Lwe0;
+    :try_start_0
+    iget-object p0, p0, Lwe0;->a:Landroid/util/AtomicFile;
 
     .line 2
     .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    invoke-virtual {p0}, Landroid/util/AtomicFile;->readFully()[B
 
     .line 4
     .line 5
@@ -136,32 +91,153 @@
     move-result-object p0
 
     .line 7
-    check-cast p0, Lwe0;
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 8
     .line 9
+    .line 10
+    sget-object v0, Lzr;->a:Ljava/nio/charset/Charset;
+
+    .line 11
+    .line 12
+    new-instance v1, Ljava/lang/String;
+
+    .line 13
+    .line 14
+    invoke-direct {v1, p0, v0}, Ljava/lang/String;-><init>([BLjava/nio/charset/Charset;)V
+
+    .line 15
+    .line 16
+    .line 17
+    invoke-static {v1}, Lzq0;->h(Ljava/lang/String;)Lve0;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 21
+    goto :goto_0
+
+    .line 22
+    :catchall_0
+    move-exception p0
+
+    .line 23
+    new-instance v0, Lur1;
+
+    .line 24
+    .line 25
+    invoke-direct {v0, p0}, Lur1;-><init>(Ljava/lang/Throwable;)V
+
+    .line 26
+    .line 27
+    .line 28
+    move-object p0, v0
+
+    .line 29
+    :goto_0
+    invoke-static {p0}, Lvr1;->a(Ljava/lang/Object;)Ljava/lang/Throwable;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object v0
+
+    .line 33
+    if-eqz v0, :cond_0
+
+    .line 34
+    .line 35
+    new-instance p0, Lve0;
+
+    .line 36
+    .line 37
+    invoke-direct {p0}, Lve0;-><init>()V
+
+    .line 38
+    .line 39
+    .line 40
+    :cond_0
+    check-cast p0, Lve0;
+
+    .line 41
+    .line 42
     return-object p0
 .end method
 
-.method public static values()[Lwe0;
-    .locals 1
+.method public final b(Lve0;)V
+    .locals 2
 
     .line 1
-    sget-object v0, Lwe0;->g:[Lwe0;
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
-
     .line 4
+    iget-object p0, p0, Lwe0;->a:Landroid/util/AtomicFile;
+
     .line 5
     .line 6
-    move-result-object v0
+    invoke-virtual {p0}, Landroid/util/AtomicFile;->startWrite()Ljava/io/FileOutputStream;
 
     .line 7
-    check-cast v0, [Lwe0;
-
     .line 8
     .line 9
-    return-object v0
+    move-result-object v0
+
+    .line 10
+    :try_start_0
+    invoke-virtual {p1}, Lve0;->b()Ljava/lang/String;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p1
+
+    .line 14
+    sget-object v1, Lzr;->a:Ljava/nio/charset/Charset;
+
+    .line 15
+    .line 16
+    invoke-virtual {p1, v1}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object p1
+
+    .line 20
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 21
+    .line 22
+    .line 23
+    invoke-virtual {v0, p1}, Ljava/io/FileOutputStream;->write([B)V
+
+    .line 24
+    .line 25
+    .line 26
+    invoke-virtual {p0, v0}, Landroid/util/AtomicFile;->finishWrite(Ljava/io/FileOutputStream;)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 27
+    .line 28
+    .line 29
+    return-void
+
+    .line 30
+    :catch_0
+    move-exception p1
+
+    .line 31
+    invoke-virtual {p0, v0}, Landroid/util/AtomicFile;->failWrite(Ljava/io/FileOutputStream;)V
+
+    .line 32
+    .line 33
+    .line 34
+    throw p1
 .end method

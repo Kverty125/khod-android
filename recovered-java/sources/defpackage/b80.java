@@ -2,299 +2,1245 @@ package defpackage;
 
 import java.util.ArrayList;
 import java.util.Arrays;
-import java.util.HashSet;
 import java.util.Iterator;
 import java.util.List;
-import java.util.Map;
+import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class b80 {
-    public static final Map a;
+public final class b80 {
+    public static final long[] uu;
+    public static final long vv;
+    public final m80 a;
+    public final a80 b;
+    public final int c;
+    public final long[] d;
+    public final long[] e;
+    public long f;
+    public long g;
+    public long h;
+    public boolean ii;
+    public hk0 jj;
+    public boolean kk;
+    public final byte ll;
+    public final int mm;
+    public final byte nn;
+    public final int[] oo;
+    public final int[] pp;
+    public final short qq;
+    public final boolean rr;
+    public final long[] ss;
+    public long[] tt;
 
     static {
-        z52 z52Var = z52.Y;
-        s80 s80Var = s80.c;
-        a = x01.h1(new yg1(z52Var, s80Var), new yg1(z52.Z, s80Var), new yg1(z52.l0, s80.d), new yg1(z52.m0, s80.e), new yg1(z52.n0, s80.f), new yg1(z52.p0, s80.h), new yg1(z52.q0, s80.ii), new yg1(z52.o0, s80.g));
+        ik2 ik2Var = new ik2(20260930, 0);
+        long[] jArr = new long[500];
+        for (int i = 0; i < 500; i++) {
+            jArr[i] = ik2Var.e();
+        }
+        uu = jArr;
+        vv = new ik2(1, 0).e();
     }
 
-    public static t52 a(q80 q80Var, k80 k80Var, boolean z, k80 k80Var2) {
-        i80 i80Var;
-        q80Var.getClass();
-        int i = q80Var.e;
-        i80 i80Var2 = q80Var.b;
-        if (i80Var2 == null) {
-            return null;
+    public b80(m80 m80Var, int i, a80 a80Var) {
+        m80Var.getClass();
+        this.a = m80Var;
+        this.b = a80Var;
+        int i2 = 1 << i;
+        this.c = i2;
+        this.d = new long[i2];
+        this.e = new long[i2];
+        this.g = Long.MAX_VALUE;
+        this.jj = new i2((byte) 22);
+        this.kk = true;
+        byte b = m80Var.oo;
+        this.ll = b;
+        this.mm = b * b;
+        this.nn = b == 10 ? (byte) 40 : (byte) 24;
+        int[] iArr = new int[256];
+        for (int i3 = 0; i3 < 256; i3++) {
+            iArr[i3] = -1;
         }
-        l80 l80Var = k80Var.a;
-        int[] iArr = k80Var.b;
-        k80 k80Var3 = new k80(l80Var, Arrays.copyOf(iArr, iArr.length), !k80Var.c);
-        switch (q80Var.a.ordinal()) {
-            case 0:
-                return c(k80Var, i80Var2, ru0.e, zd.c, z);
-            case 1:
-                return c(k80Var3, i80Var2, ru0.d, zd.d, z);
-            case 2:
-                e80 e80VarSs = y80.ss(k80Var3, r40.b3(i80Var2), ru0.d, z);
-                return new t52(e80VarSs, (e80) null, e80VarSs != null ? new p00(0, i80Var2.b.length, zd.d) : null, 10);
-            case 3:
-                List listJj = k80Var.jj();
-                ArrayList arrayList = new ArrayList();
-                for (Object obj : listJj) {
-                    if (((i80) obj).c()) {
-                        arrayList.add(obj);
-                    }
-                }
-                HashSet hashSet = new HashSet();
-                ArrayList arrayList2 = new ArrayList();
-                int size = arrayList.size();
-                int i2 = 0;
-                while (i2 < size) {
-                    Object obj2 = arrayList.get(i2);
-                    i2++;
-                    if (hashSet.add(((i80) obj2).a())) {
-                        arrayList2.add(obj2);
-                    }
-                }
-                return arrayList2.size() != 1 ? new t52((e80) null, (e80) null, new p00(0, i, zd.c), 11) : new t52(y80.ss(k80Var, arrayList2, ru0.e, z), (e80) null, new p00(0, i, zd.c), 10);
-            case 4:
-                t52 t52VarC = c(k80Var, i80Var2, ru0.c, zd.d, z);
-                return new t52(t52VarC.a, (k80Var2 == null || (i80Var = q80Var.g) == null) ? null : y80.ss(k80Var2, r40.b3(i80Var), ru0.jj, z), t52VarC.c, (u52) null);
-            case 5:
-                List listB3 = q80Var.f;
-                if (listB3.isEmpty()) {
-                    listB3 = r40.b3(i80Var2);
-                }
-                return new t52(y80.ss(k80Var, listB3, ru0.e, z), (e80) null, (p00) null, 14);
-            case 6:
-                return new t52(y80.ss(k80Var, r40.b3(i80Var2), ru0.e, z), (e80) null, (p00) null, 14);
-            default:
-                m40.oo();
-                return null;
-        }
+        this.oo = iArr;
+        int i4 = this.mm;
+        this.pp = new int[i4 * i4];
+        this.b.getClass();
+        boolean z = this.a.d;
+        this.qq = z ? (short) 450 : (short) 150;
+        this.rr = !z;
+        this.ss = new long[129];
+        this.tt = new long[0];
     }
 
-    public static t52 b(y52 y52Var, k80 k80Var, k80 k80Var2, boolean z, q80 q80Var) {
-        i80 i80Var;
-        Object next;
-        Object next2;
-        y52Var.getClass();
-        int iOrdinal = y52Var.a.ordinal();
-        if (iOrdinal == 68) {
-            y52 y52Var2 = y52Var.f;
-            String str = y52Var2 != null ? y52Var2.b : null;
-            if (k80Var == null || str == null) {
-                i80Var = null;
-            } else {
-                Iterator it = k80Var.jj().iterator();
-                do {
-                    if (!it.hasNext()) {
-                        next = null;
-                        break;
-                    }
-                    next = it.next();
-                } while (!((i80) next).a().equals(str));
-                i80Var = (i80) next;
-            }
-            if (i80Var != null) {
-                k80Var.getClass();
-                return c(k80Var, i80Var, ru0.f, zd.c, z);
-            }
-        } else if (iOrdinal == 117) {
-            if (q80Var != null && q80Var.a == s80.g) {
-                return a(q80Var, k80Var2, z, k80Var);
-            }
-            Iterator it2 = k80Var2.jj().iterator();
-            do {
-                if (!it2.hasNext()) {
-                    next2 = null;
-                    break;
-                }
-                next2 = it2.next();
-            } while (!((i80) next2).a().equals(y52Var.b));
-            i80 i80Var2 = (i80) next2;
-            if (i80Var2 != null) {
-                return c(k80Var2, i80Var2, ru0.c, zd.d, z);
-            }
-        }
-        return null;
+    public static List b(b80 b80Var, l80 l80Var, long j, List list, long j2, Set set, int i) {
+        Set set2 = (i & 32) != 0 ? null : set;
+        b80Var.getClass();
+        l80Var.getClass();
+        list.getClass();
+        return c(b80Var, l80Var, j, 60, list, j2, set2, 0, null, 192).a;
     }
 
-    /* JADX WARN: Code duplicated, block: B:51:0x014f  */
-    public static t52 c(k80 k80Var, i80 i80Var, ru0 ru0Var, zd zdVar, boolean z) {
-        Object next;
-        Integer numValueOf;
-        List listH3;
-        p00 p00Var;
-        k80Var.getClass();
-        i80Var.getClass();
-        Iterator it = k80Var.jj().iterator();
-        do {
+    public static x70 c(b80 b80Var, l80 l80Var, long j, int i, List list, long j2, Set set, int i2, hk0 hk0Var, int i3) {
+        int i4;
+        int i5;
+        int i6;
+        List list2;
+        List list3;
+        List list4;
+        ArrayList arrayList;
+        int i7;
+        hk0 hk0Var2;
+        int i8;
+        l80 l80Var2 = l80Var;
+        Set set2 = (i3 & 32) != 0 ? null : set;
+        boolean z = true;
+        int i9 = (i3 & 64) != 0 ? 1 : i2;
+        hk0 i2Var = (i3 & 128) != 0 ? new i2((byte) 22) : hk0Var;
+        b80Var.getClass();
+        l80Var2.getClass();
+        long jCurrentTimeMillis = System.currentTimeMillis();
+        b80Var.d(j, l80Var2, list);
+        List listKk = kk(l80Var2, set2);
+        ArrayList arrayList2 = new ArrayList(wy.j1(listKk, 10));
+        Iterator it = listKk.iterator();
+        while (true) {
+            i4 = 0;
             if (!it.hasNext()) {
-                next = null;
                 break;
             }
-            next = it.next();
-        } while (!((i80) next).a().equals(i80Var.a()));
-        i80 i80Var2 = (i80) next;
-        if (i80Var2 == null) {
-            listH3 = ib0.c;
-        } else {
-            k80 k80VarKk = k80Var.kk(i80Var2);
-            i80 i80Var3 = (i80) ty.z(k80VarKk.jj());
-            if (i80Var3 == null) {
-                listH3 = r40.b3(i80Var2);
-            } else {
-                List listJj = k80VarKk.kk(i80Var3).jj();
-                ArrayList arrayList = new ArrayList();
-                for (Object obj : listJj) {
-                    if (((i80) obj).c()) {
-                        arrayList.add(obj);
-                    }
-                }
-                Iterator it2 = arrayList.iterator();
-                if (it2.hasNext()) {
-                    numValueOf = Integer.valueOf(((i80) it2.next()).b.length);
-                    while (it2.hasNext()) {
-                        Integer numValueOf2 = Integer.valueOf(((i80) it2.next()).b.length);
-                        if (numValueOf.compareTo(numValueOf2) < 0) {
-                            numValueOf = numValueOf2;
+            arrayList2.add(new z70((j80) it.next(), 0));
+        }
+        int size = listKk.size();
+        jb0 jb0Var = jb0.c;
+        if (size <= 1) {
+            return new x70(arrayList2, 0, b80Var.f, System.currentTimeMillis() - jCurrentTimeMillis, jb0Var, 0);
+        }
+        b80Var.jj = i2Var;
+        if (1 <= i) {
+            List list5 = arrayList2;
+            int i10 = 0;
+            int i11 = 0;
+            int i12 = 1;
+            List list6 = jb0Var;
+            while (true) {
+                try {
+                    if (((Boolean) i2Var.a()).booleanValue()) {
+                        ArrayList arrayList3 = new ArrayList(listKk.size());
+                        Iterator it2 = list5.iterator();
+                        while (true) {
+                            if (it2.hasNext()) {
+                                z70 z70Var = (z70) it2.next();
+                                if (((Boolean) i2Var.a()).booleanValue()) {
+                                    j80 j80Var = z70Var.a;
+                                    j80 j80Var2 = z70Var.a;
+                                    l80 l80VarKk = l80Var2.kk(j80Var);
+                                    int i13 = i4;
+                                    list4 = listKk;
+                                    i7 = i12;
+                                    arrayList = arrayList3;
+                                    hk0Var2 = i2Var;
+                                    i8 = i13;
+                                    int i14 = -b80Var.ll(l80VarKk, f(b80Var.ss[i13], l80Var2, j80Var2, l80VarKk), i12 - 1, -101000, 101000, 1);
+                                    if (b80Var.ii) {
+                                        break;
+                                    }
+                                    arrayList.add(new z70(j80Var2, i14));
+                                    l80Var2 = l80Var;
+                                    arrayList3 = arrayList;
+                                    i12 = i7;
+                                    i4 = i8;
+                                    listKk = list4;
+                                    i2Var = hk0Var2;
+                                    z = true;
+                                } else {
+                                    b80Var.ii = z;
+                                }
+                            }
+                            list4 = listKk;
+                            arrayList = arrayList3;
+                            i7 = i12;
+                            hk0Var2 = i2Var;
+                            i8 = i4;
+                            break;
+                        }
+                        if (!b80Var.ii) {
+                            if (i7 == 1) {
+                                b80Var.g = j2;
+                            }
+                            List list7 = i11 > 0 ? list5 : jb0Var;
+                            List listB = uy.B(arrayList, new p2((byte) 25));
+                            if ((i7 < (i9 < 1 ? 1 : i9) || Math.abs(((z70) listB.get(i8)).b) <= 99800) && i7 != i) {
+                                i12 = i7 + 1;
+                                list5 = listB;
+                                z = true;
+                                i4 = i8;
+                                i10 = i11;
+                                listKk = list4;
+                                i2Var = hk0Var2;
+                                l80Var2 = l80Var;
+                                i11 = i7;
+                                list6 = list7;
+                            } else {
+                                list3 = listB;
+                                i6 = i7;
+                                list2 = list7;
+                                i5 = i11;
+                            }
                         }
                     }
-                } else {
-                    numValueOf = null;
-                }
-                if (numValueOf != null) {
-                    int iIntValue = numValueOf.intValue();
-                    ArrayList arrayList2 = new ArrayList();
-                    int size = arrayList.size();
-                    int i = 0;
-                    while (i < size) {
-                        Object obj2 = arrayList.get(i);
-                        i++;
-                        if (((i80) obj2).b.length == iIntValue) {
-                            arrayList2.add(obj2);
-                        }
-                    }
-                    HashSet hashSet = new HashSet();
-                    ArrayList arrayList3 = new ArrayList();
-                    int size2 = arrayList2.size();
-                    int i2 = 0;
-                    while (i2 < size2) {
-                        Object obj3 = arrayList2.get(i2);
-                        i2++;
-                        if (hashSet.add(((i80) obj3).a())) {
-                            arrayList3.add(obj3);
-                        }
-                    }
-                    listH3 = y8.to(new i80[]{i80Var2, i80Var3, (i80) ty.z(arrayList3)});
-                } else {
-                    listH3 = uy.h3(i80Var2, i80Var3);
+                    list3 = list5;
+                    list2 = list6;
+                    i5 = i10;
+                    i6 = i11;
+                } catch (Throwable th) {
+                    b80Var.jj = new i2((byte) 22);
+                    throw th;
                 }
             }
-        }
-        e80 e80VarSs = y80.ss(k80Var, listH3, ru0Var, z);
-        if (e80VarSs != null) {
-            ArrayList arrayList4 = e80VarSs.f;
-            if (arrayList4.size() >= 3) {
-                p00Var = new p00(((i80) arrayList4.get(1)).b.length, ((i80) arrayList4.get(2)).b.length, zdVar);
-            } else if (((i80) ty.or(arrayList4)).c()) {
-                p00Var = new p00(0, ((i80) ty.or(arrayList4)).b.length, zdVar);
-            } else {
-                p00Var = null;
-            }
         } else {
-            p00Var = null;
+            i5 = 0;
+            i6 = 0;
+            list2 = jb0Var;
+            list3 = arrayList2;
         }
-        return new t52(e80VarSs, (e80) null, p00Var, 10);
+        x70 x70Var = new x70(list3, i6, b80Var.f, System.currentTimeMillis() - jCurrentTimeMillis, list2, i5);
+        b80Var.jj = new i2((byte) 22);
+        return x70Var;
     }
 
-    /* JADX WARN: Code restructure failed: missing block: B:35:0x0090, code lost:
+    /* JADX WARN: Code duplicated, block: B:48:0x015d A[EDGE_INSN: B:48:0x015d->B:49:0x015e BREAK  A[LOOP:2: B:27:0x00a8->B:75:0x00a8], PHI: r0 r11 r12 r23
+      0x015d: PHI (r0v3 b80) = (r0v2 b80), (r0v7 b80), (r0v7 b80) binds: [B:46:0x0151, B:39:0x011b, B:40:0x011d] A[DONT_GENERATE, DONT_INLINE]
+      0x015d: PHI (r11v1 int) = (r11v0 int), (r11v5 int), (r11v5 int) binds: [B:46:0x0151, B:39:0x011b, B:40:0x011d] A[DONT_GENERATE, DONT_INLINE]
+      0x015d: PHI (r12v4 int) = (r12v3 int), (r12v8 int), (r12v8 int) binds: [B:46:0x0151, B:39:0x011b, B:40:0x011d] A[DONT_GENERATE, DONT_INLINE]
+      0x015d: PHI (r23v1 long) = (r23v0 long), (r12v2 long), (r12v2 long) binds: [B:46:0x0151, B:39:0x011b, B:40:0x011d] A[DONT_GENERATE, DONT_INLINE]] */
+    public static y70 e(b80 b80Var, l80 l80Var, long j, List list, Set set, int i) {
+        int i2;
+        dh1 dh1Var;
+        int i3;
+        int i4;
+        j80 j80Var;
+        b80 b80Var2 = b80Var;
+        l80Var = l80Var;
+        long j2 = (i & 16) != 0 ? Long.MAX_VALUE : 400000L;
+        Set set2 = (i & 32) != 0 ? null : set;
+        list.getClass();
+        long jCurrentTimeMillis = System.currentTimeMillis();
+        b80Var2.d(j, l80Var, list);
+        List listKk = kk(l80Var, set2);
+        if (listKk.isEmpty()) {
+            return new y70(null, -100000, 0, 0L, 0L);
+        }
+        int i5 = 0;
+        if (listKk.size() == 1) {
+            return new y70((j80) listKk.get(0), 0, 0, 1L, 0L);
+        }
+        j80 j80Var2 = (j80) listKk.get(0);
+        int i6 = 1;
+        int iIntValue = 0;
+        int i7 = 0;
+        while (true) {
+            List listB3 = s40.b3(j80Var2);
+            ArrayList arrayList = new ArrayList();
+            for (Object obj : listKk) {
+                if (!((j80) obj).a().equals(j80Var2.a())) {
+                    arrayList.add(obj);
+                }
+            }
+            ArrayList arrayListR = uy.r(listB3, arrayList);
+            int size = arrayListR.size();
+            int i8 = -101000;
+            int i9 = i5;
+            j80 j80Var3 = null;
+            while (true) {
+                if (i9 >= size) {
+                    i6 = i6;
+                    int i10 = i8;
+                    j80 j80Var4 = j80Var3;
+                    jCurrentTimeMillis = jCurrentTimeMillis;
+                    i2 = 1;
+                    if (j80Var4 == null) {
+                        dh1Var = null;
+                        break;
+                    }
+                    dh1Var = new dh1(j80Var4, Integer.valueOf(i10));
+                    break;
+                }
+                i9++;
+                j80 j80Var5 = (j80) arrayListR.get(i9);
+                int i11 = i6;
+                l80 l80VarKk = l80Var.kk(j80Var5);
+                arrayListR = arrayListR;
+                size = size;
+                long jF = f(b80Var2.ss[i5], l80Var, j80Var5, l80VarKk);
+                if (j80Var3 == null) {
+                    i4 = i8;
+                    i6 = i11;
+                    j80Var = j80Var3;
+                    i2 = 1;
+                    i8 = -b80Var2.ll(l80VarKk, jF, i11 - 1, -101000, -i8, 1);
+                    b80Var2 = b80Var;
+                } else {
+                    i4 = i8;
+                    j80Var = j80Var3;
+                    i6 = i11;
+                    i2 = 1;
+                    int i12 = -i4;
+                    b80Var2 = b80Var;
+                    i8 = -b80Var2.ll(l80VarKk, jF, i6 - 1, i12 - 1, i12, 1);
+                }
+                if (j80Var != null && i8 > i4 && !b80Var2.ii) {
+                    i8 = -b80Var2.ll(l80VarKk, jF, i6 - 1, -101000, -i4, 1);
+                }
+                if (b80Var2.ii) {
+                    if (j80Var != null && i6 > i2) {
+                        dh1Var = new dh1(j80Var, Integer.valueOf(i4));
+                        break;
+                    }
+                    dh1Var = null;
+                    break;
+                }
+                if (i8 > i4) {
+                    j80Var3 = j80Var5;
+                    i5 = 0;
+                } else {
+                    j80Var3 = j80Var;
+                    i8 = i4;
+                    i5 = 0;
+                }
+            }
+            if (dh1Var == null) {
+                i3 = i7;
+                break;
+            }
+            j80Var2 = (j80) dh1Var.c;
+            iIntValue = ((Number) dh1Var.d).intValue();
+            if (i6 == i2) {
+                b80Var2.g = j2;
+            }
+            if (Math.abs(iIntValue) > 99800 || i6 == 60) {
+                i3 = i6;
+                break;
+            }
+            i6++;
+            l80Var = l80Var;
+            i7 = i6;
+            jCurrentTimeMillis = jCurrentTimeMillis;
+            i5 = 0;
+        }
+        return new y70(j80Var2, iIntValue, i3, b80Var2.f, System.currentTimeMillis() - jCurrentTimeMillis);
+    }
 
-        if (r1 == null) goto L36;
-     */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
-    */
-    public static defpackage.t52 d(defpackage.y52 r5, defpackage.k80 r6, java.util.List r7, boolean r8, defpackage.o80 r9) {
-        /*
-            java.lang.String r0 = r5.b
-            z52 r5 = r5.a
-            v52 r1 = r5.d
-            v52 r2 = defpackage.v52.ll
-            r3 = 0
-            if (r1 != r2) goto L3d
-            if (r9 == 0) goto L3d
-            i80 r5 = r9.d
-            i80 r7 = r9.b
-            java.util.List r9 = defpackage.r40.b3(r7)
-            ru0 r0 = defpackage.ru0.e
-            e80 r9 = defpackage.y80.ss(r6, r9, r0, r8)
-            java.lang.String r7 = r7.a()
-            java.lang.String r0 = r5.a()
-            boolean r7 = r7.equals(r0)
-            if (r7 == 0) goto L2b
-            r5 = r3
-            goto L35
-        L2b:
-            java.util.List r5 = defpackage.r40.b3(r5)
-            ru0 r7 = defpackage.ru0.jj
-            e80 r5 = defpackage.y80.ss(r6, r5, r7, r8)
-        L35:
-            t52 r6 = new t52
-            r7 = 12
-            r6.<init>(r9, r5, r3, r7)
-            return r6
-        L3d:
-            java.util.Map r9 = defpackage.b80.a
-            java.lang.Object r5 = r9.get(r5)
-            s80 r5 = (defpackage.s80) r5
-            if (r5 == 0) goto L92
-            java.util.Iterator r9 = r7.iterator()
-        L4b:
-            boolean r1 = r9.hasNext()
-            if (r1 == 0) goto L71
-            java.lang.Object r1 = r9.next()
-            r2 = r1
-            q80 r2 = (defpackage.q80) r2
-            s80 r4 = r2.a
-            i80 r2 = r2.b
-            if (r4 != r5) goto L4b
-            if (r2 == 0) goto L72
-            int r4 = r0.length()
-            if (r4 == 0) goto L72
-            java.lang.String r2 = r2.a()
-            boolean r2 = r2.equals(r0)
-            if (r2 == 0) goto L4b
-            goto L72
-        L71:
-            r1 = r3
-        L72:
-            q80 r1 = (defpackage.q80) r1
-            if (r1 != 0) goto L93
-            java.util.Iterator r7 = r7.iterator()
-        L7a:
-            boolean r9 = r7.hasNext()
-            if (r9 == 0) goto L8c
-            java.lang.Object r9 = r7.next()
-            r0 = r9
-            q80 r0 = (defpackage.q80) r0
-            s80 r0 = r0.a
-            if (r0 != r5) goto L7a
-            goto L8d
-        L8c:
-            r9 = r3
-        L8d:
-            r1 = r9
-            q80 r1 = (defpackage.q80) r1
-            if (r1 != 0) goto L93
-        L92:
-            return r3
-        L93:
-            t52 r5 = a(r1, r6, r8, r3)
-            return r5
-        */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.b80.d(y52, k80, java.util.List, boolean, o80):t52");
+    public static long f(long j, l80 l80Var, j80 j80Var, l80 l80Var2) {
+        long j2 = j ^ vv;
+        int i = j80Var.a[0];
+        int i2 = (i * 5) + l80Var.b[i] + 2;
+        long[] jArr = uu;
+        long j3 = (j2 ^ jArr[i2]) ^ jArr[((j80Var.b() * 5) + l80Var2.b[j80Var.b()]) + 2];
+        for (int i3 : j80Var.b) {
+            j3 ^= jArr[((i3 * 5) + l80Var.b[i3]) + 2];
+        }
+        return j3;
+    }
+
+    public static long jj(l80 l80Var) {
+        boolean z = l80Var.c;
+        int[] iArr = l80Var.b;
+        long j = z ? vv : 0L;
+        int length = iArr.length;
+        for (int i = 0; i < length; i++) {
+            int i2 = iArr[i];
+            if (i2 != 0) {
+                j ^= uu[((i * 5) + i2) + 2];
+            }
+        }
+        return j;
+    }
+
+    public static List kk(l80 l80Var, Set set) {
+        List listJj = l80Var.jj();
+        if (set != null) {
+            ArrayList arrayList = new ArrayList();
+            for (Object obj : listJj) {
+                if (set.contains(((j80) obj).a())) {
+                    arrayList.add(obj);
+                }
+            }
+            if (arrayList.isEmpty()) {
+                arrayList = null;
+            }
+            if (arrayList != null) {
+                return arrayList;
+            }
+        }
+        return listJj;
+    }
+
+    public final int a(l80 l80Var, j80 j80Var) {
+        int[] iArr = l80Var.b;
+        int[] iArr2 = j80Var.a;
+        int i = iArr[iArr2[0]];
+        if (i != -1 && i != 1) {
+            return 0;
+        }
+        int iB = j80Var.b();
+        byte b = this.ll;
+        return Math.abs((iB / b) - (iArr2[0] / b));
+    }
+
+    public final void d(long j, l80 l80Var, List list) {
+        if (l80Var.a.oo != this.ll) {
+            n40.qq("Engine and position board sizes differ");
+            return;
+        }
+        this.h = System.currentTimeMillis() + j;
+        this.f = 0L;
+        this.g = Long.MAX_VALUE;
+        this.ii = false;
+        this.jj = new i2((byte) 22);
+        this.kk = l80Var.c;
+        ArrayList arrayList = new ArrayList();
+        for (Object obj : list) {
+            l80 l80Var2 = (l80) obj;
+            m80 m80Var = l80Var2.a;
+            int[] iArr = l80Var2.b;
+            if (m80Var.oo == l80Var.a.oo) {
+                int length = iArr.length;
+                int i = 0;
+                int i2 = 0;
+                while (true) {
+                    if (i >= length) {
+                        if (i2 != 0) {
+                            break;
+                        }
+                        arrayList.add(obj);
+                        break;
+                    }
+                    int i3 = iArr[i];
+                    int i4 = l80Var.b[i];
+                    if ((i3 == 1 || i3 == -1 || i4 == 1 || i4 == -1) && i3 != i4) {
+                        break;
+                    }
+                    if (i3 != 0) {
+                        i2++;
+                    }
+                    if (i4 != 0) {
+                        i2--;
+                    }
+                    i++;
+                }
+            }
+        }
+        ArrayList arrayList2 = new ArrayList(wy.j1(arrayList, 10));
+        int size = arrayList.size();
+        int i5 = 0;
+        while (i5 < size) {
+            Object obj2 = arrayList.get(i5);
+            i5++;
+            arrayList2.add(Long.valueOf(jj((l80) obj2)));
+        }
+        long[] jArr = new long[arrayList2.size()];
+        int size2 = arrayList2.size();
+        int i6 = 0;
+        int i7 = 0;
+        while (i7 < size2) {
+            Object obj3 = arrayList2.get(i7);
+            i7++;
+            jArr[i6] = ((Number) obj3).longValue();
+            i6++;
+        }
+        this.tt = jArr;
+        this.ss[0] = jj(l80Var);
+        int[] iArr2 = this.pp;
+        int length2 = iArr2.length;
+        for (int i8 = 0; i8 < length2; i8++) {
+            iArr2[i8] = iArr2[i8] >> 2;
+        }
+    }
+
+    public final void g() {
+        long[] jArr = this.d;
+        Arrays.fill(jArr, 0, jArr.length, 0L);
+        long[] jArr2 = this.e;
+        Arrays.fill(jArr2, 0, jArr2.length, 0L);
+        a9.j3(this.oo, -1);
+        a9.j3(this.pp, 0);
+    }
+
+    public final int h(l80 l80Var, boolean z) {
+        int i = z ? 2 : -2;
+        int[] iArr = l80Var.b;
+        int length = iArr.length;
+        int i2 = 0;
+        for (int i3 = 0; i3 < length; i3++) {
+            if (iArr[i3] == i) {
+                byte b = this.ll;
+                int i4 = b - 1;
+                int length2 = iArr.length;
+                int iMin = i4;
+                for (int i5 = 0; i5 < length2; i5++) {
+                    int i6 = iArr[i5];
+                    if (i6 != 0) {
+                        if ((i6 > 0) != z) {
+                            iMin = Math.min(iMin, Math.max(Math.abs((i3 / b) - (i5 / b)), Math.abs((i3 % b) - (i5 % b))));
+                        }
+                    }
+                }
+                i2 += (i4 - iMin) << 2;
+            }
+        }
+        return i2;
+    }
+
+    /* JADX WARN: Code duplicated, block: B:106:0x0146  */
+    /* JADX WARN: Code duplicated, block: B:132:0x018f  */
+    /* JADX WARN: Code duplicated, block: B:134:0x0193  */
+    /* JADX WARN: Code duplicated, block: B:135:0x0195  */
+    /* JADX WARN: Code duplicated, block: B:138:0x0199  */
+    /* JADX WARN: Code duplicated, block: B:139:0x019c  */
+    /* JADX WARN: Code duplicated, block: B:141:0x019f A[DONT_INVERT] */
+    /* JADX WARN: Code duplicated, block: B:142:0x01a1  */
+    /* JADX WARN: Code duplicated, block: B:143:0x01a4  */
+    /* JADX WARN: Code duplicated, block: B:149:0x01af  */
+    /* JADX WARN: Code duplicated, block: B:183:0x0084 A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:20:0x003f  */
+    /* JADX WARN: Code duplicated, block: B:22:0x0042  */
+    /* JADX WARN: Code duplicated, block: B:24:0x0045  */
+    /* JADX WARN: Code duplicated, block: B:26:0x0048  */
+    /* JADX WARN: Code duplicated, block: B:27:0x004e  */
+    /* JADX WARN: Code duplicated, block: B:30:0x005a  */
+    /* JADX WARN: Code duplicated, block: B:32:0x0060  */
+    /* JADX WARN: Code duplicated, block: B:35:0x0072  */
+    /* JADX WARN: Code duplicated, block: B:37:0x0078  */
+    public final int ii(l80 l80Var) {
+        short s;
+        byte b;
+        int i;
+        boolean z;
+        int i2;
+        boolean z2;
+        int i3;
+        int i4;
+        int i5;
+        int i6;
+        int i7;
+        int i8;
+        int i9;
+        boolean z3;
+        int i10;
+        int i11;
+        short s2;
+        a80 a80Var = this.b;
+        boolean z4 = a80Var.a;
+        int[] iArr = l80Var.b;
+        int length = iArr.length;
+        int i12 = 0;
+        int i13 = 0;
+        int i14 = 0;
+        int i15 = 0;
+        int i16 = 0;
+        int iH = 0;
+        while (true) {
+            s = this.qq;
+            b = this.ll;
+            if (i12 >= length) {
+                break;
+            }
+            int i17 = iArr[i12];
+            if (i17 != 0) {
+                int i18 = i12 / b;
+                z3 = z4;
+                int i19 = i12 % b;
+                i10 = length;
+                if (z3 || 2 > i19) {
+                    i11 = i12;
+                } else {
+                    i11 = i12;
+                    int i20 = b - 2;
+                    if (i19 < i20 && 2 <= i18 && i18 < i20) {
+                        s2 = 6;
+                    }
+                    if (i17 != -2) {
+                        i16++;
+                        iH -= s + s2;
+                    } else if (i17 != -1) {
+                        i14++;
+                        int i21 = b - 1;
+                        iH -= ((((i21 - i18) << 2) + 100) + s2) + ((z3 && i18 == i21) ? 8 : 0);
+                    } else if (i17 != 1) {
+                        i13++;
+                        iH += (i18 << 2) + 100 + s2 + ((z3 && i18 == 0) ? 8 : 0);
+                    } else if (i17 == 2) {
+                        i15++;
+                        iH += s + s2;
+                    }
+                }
+                s2 = 0;
+                if (i17 != -2) {
+                    i16++;
+                    iH -= s + s2;
+                } else if (i17 != -1) {
+                    i14++;
+                    int i22 = b - 1;
+                    iH -= ((((i22 - i18) << 2) + 100) + s2) + ((z3 && i18 == i22) ? 8 : 0);
+                } else if (i17 != 1) {
+                    i13++;
+                    iH += (i18 << 2) + 100 + s2 + ((z3 && i18 == 0) ? 8 : 0);
+                } else if (i17 == 2) {
+                    i15++;
+                    iH += s + s2;
+                }
+            } else {
+                z3 = z4;
+                i10 = length;
+                i11 = i12;
+            }
+            i12 = i11 + 1;
+            z4 = z3;
+            length = i10;
+        }
+        boolean z5 = z4;
+        int i23 = i13 + i14 + i15 + i16;
+        int i24 = ((i15 - i16) * s) + ((i13 - i14) * 100);
+        if (!z5) {
+            a80Var.getClass();
+            if (i23 <= 10 && i24 != 0) {
+                iH += i24 > 0 ? h(l80Var, true) : -h(l80Var, false);
+            }
+        }
+        byte b2 = this.nn;
+        int i25 = (((b2 + 16) - (i23 > b2 ? b2 : i23)) * iH) / 16;
+        m80 m80Var = this.a;
+        if (!z5) {
+            a80Var.getClass();
+            if (m80Var.d && !m80Var.b && i13 == 0 && i14 == 0 && i15 > 0 && i16 > 0) {
+                int iMin = Math.min(i15, i16);
+                int iMax = Math.max(i15, i16);
+                if (iMin == iMax) {
+                    i8 = 4;
+                } else {
+                    i8 = 1;
+                    if (iMin <= 1) {
+                        if (iMax <= 2) {
+                            i8 = 8;
+                        } else {
+                            if (iMax == 3) {
+                                int i26 = i15 == 1 ? 2 : -2;
+                                int length2 = iArr.length;
+                                int i27 = 0;
+                                while (true) {
+                                    if (i27 < length2) {
+                                        if (iArr[i27] == i26) {
+                                            int i28 = i27 / b;
+                                            int i29 = i27 % b;
+                                            i9 = i26;
+                                            if (m80Var.ii == i8) {
+                                                if (i28 + i29 == b - 1) {
+                                                    i8 = 8;
+                                                }
+                                            } else if (i28 == i29) {
+                                                i8 = 8;
+                                            }
+                                        } else {
+                                            i9 = i26;
+                                        }
+                                        i27++;
+                                        i26 = i9;
+                                        i8 = 1;
+                                    }
+                                }
+                            }
+                            i8 = 1;
+                        }
+                    }
+                }
+                i25 /= i8;
+            }
+        }
+        if (a80Var.c != 0) {
+            boolean z6 = this.kk;
+            if (!z6) {
+                i24 = -i24;
+            }
+            int i30 = z6 ? 2 : -2;
+            int length3 = iArr.length;
+            int i31 = 0;
+            int i32 = 0;
+            int i33 = 0;
+            int i34 = 0;
+            boolean z7 = false;
+            while (true) {
+                i = i24;
+                if (i32 >= length3) {
+                    break;
+                }
+                int i35 = iArr[i32];
+                int i36 = length3;
+                if (i35 == 0) {
+                    z = z6;
+                    i2 = i32;
+                } else {
+                    if ((i35 > 0) != z6) {
+                        z = z6;
+                    } else {
+                        i34++;
+                        int i37 = i32 / b;
+                        z = z6;
+                        int i38 = i32 % b;
+                        if (i35 == i30) {
+                            int i39 = i31 + 1;
+                            if (m80Var.ii != 1 ? i37 == i38 : i37 + i38 == b - 1) {
+                                z7 = true;
+                            }
+                            i31 = i39;
+                        } else {
+                            int i40 = z ? i37 : (b - 1) - i37;
+                            i30 = i30;
+                            if (2 <= i38) {
+                                i2 = i32;
+                                int i41 = b - 2;
+                                if (i38 < i41 && 2 <= i37 && i37 < i41) {
+                                    z2 = true;
+                                }
+                                if (a80Var.c > 0) {
+                                    int i42 = i40 << 1;
+                                    if (z2) {
+                                        i6 = 6;
+                                    } else {
+                                        i6 = 0;
+                                    }
+                                    int i43 = i42 + i6;
+                                    if (i40 == 0) {
+                                        i7 = 4;
+                                    } else {
+                                        i7 = 0;
+                                    }
+                                    i5 = i43 - i7;
+                                } else {
+                                    if (i40 == 0) {
+                                        i3 = 8;
+                                    } else {
+                                        i3 = 0;
+                                    }
+                                    if (i23 > b2 / 2 || i40 < b / 2) {
+                                        i4 = 0;
+                                    } else {
+                                        i4 = 3;
+                                    }
+                                    i5 = i3 - i4;
+                                }
+                                i33 += i5;
+                            } else {
+                                i2 = i32;
+                            }
+                            z2 = false;
+                            if (a80Var.c > 0) {
+                                int i44 = i40 << 1;
+                                if (z2) {
+                                    i6 = 6;
+                                } else {
+                                    i6 = 0;
+                                }
+                                int i45 = i44 + i6;
+                                if (i40 == 0) {
+                                    i7 = 4;
+                                } else {
+                                    i7 = 0;
+                                }
+                                i5 = i45 - i7;
+                            } else {
+                                if (i40 == 0) {
+                                    i3 = 8;
+                                } else {
+                                    i3 = 0;
+                                }
+                                if (i23 > b2 / 2) {
+                                    i4 = 0;
+                                } else {
+                                    i4 = 0;
+                                }
+                                i5 = i3 - i4;
+                            }
+                            i33 += i5;
+                        }
+                    }
+                    i2 = i32;
+                }
+                i32 = i2 + 1;
+                i30 = i30;
+                i24 = i;
+                length3 = i36;
+                z6 = z;
+            }
+            if (a80Var.c <= 0) {
+                if (i > 0) {
+                    if (i23 > b2) {
+                        i23 = b2;
+                    }
+                    i33 += ((b2 - i23) * i) / 48;
+                }
+                if (m80Var.d && !m80Var.b && i < 0 && i34 == 1 && i31 == 1 && z7) {
+                    i33 += 40;
+                }
+            } else if (Math.abs(i) <= 50) {
+                i33 += i34 << 1;
+            }
+            int i46 = (int) (((double) i33) * 1.0d);
+            if (!this.kk) {
+                i46 = -i46;
+            }
+            i25 += i46;
+        }
+        return l80Var.c ? i25 : -i25;
+    }
+
+    /* JADX WARN: Code duplicated, block: B:187:0x031b  */
+    /* JADX WARN: Code duplicated, block: B:204:0x0353 A[DONT_INVERT] */
+    /* JADX WARN: Code duplicated, block: B:205:0x0355  */
+    /* JADX WARN: Code duplicated, block: B:206:0x0359  */
+    /* JADX WARN: Code duplicated, block: B:208:0x035e  */
+    /* JADX WARN: Code duplicated, block: B:212:0x0367  */
+    /* JADX WARN: Code duplicated, block: B:214:0x0376  */
+    /* JADX WARN: Code duplicated, block: B:216:0x037e  */
+    /* JADX WARN: Code duplicated, block: B:218:0x0388  */
+    /* JADX WARN: Code duplicated, block: B:220:0x038c A[LOOP:10: B:167:0x029b->B:220:0x038c, LOOP_END] */
+    /* JADX WARN: Code duplicated, block: B:270:0x0352 A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:271:0x0361 A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:96:0x0136  */
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Type inference failed for: r10v13 */
+    /* JADX WARN: Type inference failed for: r10v14, types: [boolean] */
+    /* JADX WARN: Type inference failed for: r10v16 */
+    /* JADX WARN: Type inference failed for: r3v14 */
+    /* JADX WARN: Type inference failed for: r3v15 */
+    /* JADX WARN: Type inference failed for: r3v25 */
+    public final int ll(l80 l80Var, long j, int i, int i2, int i3, int i4) {
+        a80 a80Var;
+        boolean z;
+        int i5;
+        List list;
+        long[] jArr;
+        int i6;
+        int i7;
+        int[] iArr;
+        int i8;
+        int[] iArr2;
+        int i9;
+        b80 b80Var;
+        int i10;
+        j80 j80Var;
+        int[] iArr3;
+        int i11;
+        int[] iArr4;
+        int i12;
+        int i13;
+        int i14;
+        int i15;
+        int iLl;
+        int iB;
+        int i16;
+        int i17;
+        int i18;
+        long[] jArr2;
+        int length;
+        int iA;
+        int i19;
+        boolean zIi;
+        byte b;
+        int i20 = i4;
+        boolean z2 = l80Var.c;
+        long j2 = this.f + 1;
+        this.f = j2;
+        char c = 1;
+        if ((j2 & 1023) == 0 && (System.currentTimeMillis() >= this.h || !((Boolean) this.jj.a()).booleanValue())) {
+            this.ii = true;
+        }
+        if (this.f >= this.g) {
+            this.ii = true;
+        }
+        boolean z3 = false;
+        int i21 = 0;
+        if (this.ii) {
+            return 0;
+        }
+        long[] jArr3 = this.ss;
+        jArr3[i20] = j;
+        int i22 = i20 - 2;
+        while (true) {
+            a80Var = this.b;
+            if (i22 < 0) {
+                long[] jArr4 = this.tt;
+                int length2 = jArr4.length;
+                int i23 = 0;
+                while (true) {
+                    if (i23 >= length2) {
+                        int i24 = 2;
+                        if (i <= 0 && (!(zIi = l80Var.ii()) || !a80Var.b || i20 >= 126)) {
+                            if (!zIi) {
+                                m80 m80Var = l80Var.a;
+                                int[] iArr5 = l80Var.b;
+                                int length3 = iArr5.length;
+                                int i25 = 0;
+                                while (i25 < length3) {
+                                    int i26 = iArr5[i25];
+                                    if (i26 != 0) {
+                                        if ((i26 > 0 ? c : z3 ? 1 : 0) == z2) {
+                                            byte b2 = m80Var.oo;
+                                            int i27 = i25 / b2;
+                                            int i28 = i25 % b2;
+                                            int[][] iArrH = l80.h(l80Var, (i26 == i24 || i26 == -2) ? c : z3 ? 1 : 0, z3);
+                                            int length4 = iArrH.length;
+                                            int i29 = z3 ? 1 : 0;
+                                            ?? r3 = z3;
+                                            while (i29 < length4) {
+                                                int[] iArr6 = iArrH[i29];
+                                                int i30 = i27 + iArr6[r3];
+                                                char c2 = c;
+                                                int i31 = i28 + iArr6[c];
+                                                if (i30 < 0 || i30 >= (b = m80Var.oo) || i31 < 0 || i31 >= b || iArr5[(i30 * b) + i31] != 0) {
+                                                    i29++;
+                                                    c = c2;
+                                                    r3 = 0;
+                                                }
+                                            }
+                                        } else {
+                                            continue;
+                                        }
+                                    }
+                                    i25++;
+                                    c = c;
+                                    z3 = false;
+                                    i24 = 2;
+                                }
+                                return i20 - 100000;
+                            }
+                            return ii(l80Var);
+                        }
+                        List listJj = l80Var.jj();
+                        m80 m80Var2 = this.a;
+                        if (i > 0 || !m80Var2.jj || listJj.isEmpty()) {
+                            z = false;
+                            break;
+                        }
+                        Iterator it = listJj.iterator();
+                        while (true) {
+                            if (!it.hasNext()) {
+                                z = false;
+                                break;
+                            }
+                            if (!((j80) it.next()).c()) {
+                                z = true;
+                                break;
+                            }
+                        }
+                        int iIi = z ? ii(l80Var) : -101000;
+                        if (!z) {
+                            i5 = i2;
+                        } else {
+                            if (iIi >= i3) {
+                                return iIi;
+                            }
+                            if (iIi > i2) {
+                                i5 = iIi;
+                            } else {
+                                i5 = i2;
+                            }
+                        }
+                        if (i > 0 || !m80Var2.jj) {
+                            list = listJj;
+                        } else {
+                            ArrayList arrayList = new ArrayList();
+                            for (Object obj : listJj) {
+                                if (((j80) obj).c()) {
+                                    arrayList.add(obj);
+                                }
+                            }
+                            list = arrayList;
+                        }
+                        if (list.isEmpty()) {
+                            return i20 - 100000;
+                        }
+                        boolean zC = ((j80) list.get(0)).c();
+                        int i32 = (int) (j & ((long) (this.c - 1)));
+                        long[] jArr5 = this.d;
+                        long j3 = jArr5[i32];
+                        long[] jArr6 = this.e;
+                        if (j3 == j) {
+                            long j4 = jArr6[i32];
+                            int i33 = ((int) (j4 >>> 40)) & 255;
+                            i6 = 3;
+                            jArr = jArr6;
+                            int i34 = ((int) (j4 >>> 38)) & 3;
+                            int i35 = ((int) ((j4 >>> 16) & 4194303)) - 2097152;
+                            if (i35 > 99800) {
+                                i35 -= i20;
+                            } else if (i35 < -99800) {
+                                i35 += i20;
+                            }
+                            i7 = (int) (j4 & 65535);
+                            if (i33 >= i && (i34 == 0 || (i34 == 1 ? i35 >= i3 : !(i34 != 2 || i35 > i5)))) {
+                                return i35;
+                            }
+                        } else {
+                            jArr = jArr6;
+                            i6 = 3;
+                            i7 = -1;
+                        }
+                        int size = list.size();
+                        int[] iArr7 = new int[size];
+                        for (int i36 = 0; i36 < size; i36++) {
+                            iArr7[i36] = i36;
+                        }
+                        int[] iArr8 = new int[size];
+                        int i37 = 0;
+                        while (true) {
+                            iArr = this.pp;
+                            i8 = this.mm;
+                            iArr2 = this.oo;
+                            if (i37 >= size) {
+                                break;
+                            }
+                            j80 j80Var2 = (j80) list.get(i37);
+                            int i38 = i32;
+                            int iB2 = j80Var2.b() + (j80Var2.a[0] * i8);
+                            if (i37 == i7) {
+                                i19 = 1000000;
+                                jArr2 = jArr5;
+                            } else {
+                                if (j80Var2.c()) {
+                                    jArr2 = jArr5;
+                                } else {
+                                    jArr2 = jArr5;
+                                    if (iB2 == iArr2[i20 << 1]) {
+                                        i19 = 900000;
+                                    }
+                                }
+                                if (j80Var2.c() || iB2 != iArr2[(i20 << 1) + 1]) {
+                                    if (j80Var2.c()) {
+                                        length = j80Var2.b.length * 1000;
+                                        iA = a(l80Var, j80Var2);
+                                    } else {
+                                        length = iArr[iB2] << 2;
+                                        iA = a(l80Var, j80Var2);
+                                    }
+                                    i19 = length + iA;
+                                } else {
+                                    i19 = 800000;
+                                }
+                            }
+                            iArr8[i37] = i19;
+                            i37++;
+                            i32 = i38;
+                            jArr5 = jArr2;
+                        }
+                        int i39 = i32;
+                        long[] jArr7 = jArr5;
+                        int i40 = 2;
+                        for (int i41 = 1; i41 < size; i41++) {
+                            int i42 = iArr7[i41];
+                            int i43 = iArr8[i41];
+                            int i44 = i41 - 1;
+                            while (i44 >= 0 && iArr8[i44] < i43) {
+                                int i45 = i44 + 1;
+                                iArr7[i45] = iArr7[i44];
+                                iArr8[i45] = iArr8[i44];
+                                i44--;
+                            }
+                            int i46 = i44 + 1;
+                            iArr7[i46] = i42;
+                            iArr8[i46] = i43;
+                        }
+                        int i47 = iArr7[0];
+                        int i48 = i5;
+                        int i49 = 0;
+                        while (true) {
+                            if (i49 >= size) {
+                                i9 = i40;
+                                i47 = i47;
+                                break;
+                            }
+                            int i50 = iArr7[i49];
+                            j80 j80Var3 = (j80) list.get(i50);
+                            l80 l80VarKk = l80Var.kk(j80Var3);
+                            int[] iArr9 = j80Var3.a;
+                            int i51 = i49;
+                            int i52 = size;
+                            int i53 = i47;
+                            long jF = f(j, l80Var, j80Var3, l80VarKk);
+                            if (i51 == 0) {
+                                j80Var = j80Var3;
+                                iArr3 = iArr9;
+                                b80Var = this;
+                                i11 = i51;
+                                i10 = iIi;
+                                i9 = i40;
+                                iArr4 = iArr2;
+                                i12 = i48;
+                                iLl = b80Var.ll(l80VarKk, jF, i - 1, -i3, -i48, i20 + 1);
+                            } else {
+                                b80Var = this;
+                                i10 = iIi;
+                                j80Var = j80Var3;
+                                iArr3 = iArr9;
+                                int i54 = i6;
+                                i11 = i51;
+                                i9 = i40;
+                                iArr4 = iArr2;
+                                i12 = i48;
+                                int iB3 = j80Var.b() + (iArr3[0] * i8);
+                                if (!b80Var.rr || zC || i < i54 || i11 < i54) {
+                                    i13 = 0;
+                                } else {
+                                    int i55 = i4 << 1;
+                                    if (iB3 == iArr4[i55] || iB3 == iArr4[i55 + 1]) {
+                                        i13 = 0;
+                                    } else {
+                                        i13 = (i11 < 8 || i < 5) ? 1 : i9;
+                                    }
+                                }
+                                int i56 = i - 1;
+                                int i57 = -i12;
+                                int i58 = i57 - 1;
+                                int i59 = i4 + 1;
+                                int i60 = -b80Var.ll(l80VarKk, jF, i56 - i13, i58, i57, i59);
+                                if (i60 <= i12 || i13 <= 0 || b80Var.ii) {
+                                    i14 = i60;
+                                    i15 = i56;
+                                } else {
+                                    i15 = i56;
+                                    i14 = -b80Var.ll(l80VarKk, jF, i15, i58, i57, i59);
+                                }
+                                if (i14 <= i12 || i14 >= i3 || b80Var.ii) {
+                                    i48 = i14;
+                                } else {
+                                    iLl = b80Var.ll(l80VarKk, jF, i15, -i3, i57, i59);
+                                }
+                                if (b80Var.ii) {
+                                    return 0;
+                                }
+                                if (i48 > i10) {
+                                    iIi = i48;
+                                    i47 = i50;
+                                } else {
+                                    iIi = i10;
+                                    i47 = i53;
+                                }
+                                if (i48 <= i12) {
+                                    i48 = i12;
+                                }
+                                if (i48 >= i3) {
+                                    if (j80Var.c()) {
+                                        iB = j80Var.b() + (iArr3[0] * i8);
+                                        i16 = i4 << 1;
+                                        i17 = iArr4[i16];
+                                        if (i17 != iB) {
+                                            iArr4[i16 + 1] = i17;
+                                            iArr4[i16] = iB;
+                                        }
+                                        if (i > 0) {
+                                            break;
+                                        }
+                                        i18 = (i * i) + iArr[iB];
+                                        if (i18 > 100000) {
+                                            i18 = 100000;
+                                        }
+                                        iArr[iB] = i18;
+                                        break;
+                                    }
+                                    break;
+                                }
+                                i20 = i4;
+                                i49 = i11 + 1;
+                                iArr2 = iArr4;
+                                i40 = i9;
+                                size = i52;
+                                i6 = 3;
+                            }
+                            i48 = -iLl;
+                            if (b80Var.ii) {
+                                return 0;
+                            }
+                            if (i48 > i10) {
+                                iIi = i48;
+                                i47 = i50;
+                            } else {
+                                iIi = i10;
+                                i47 = i53;
+                            }
+                            if (i48 <= i12) {
+                                i48 = i12;
+                            }
+                            if (i48 >= i3) {
+                                if (j80Var.c()) {
+                                    break;
+                                }
+                                iB = j80Var.b() + (iArr3[0] * i8);
+                                i16 = i4 << 1;
+                                i17 = iArr4[i16];
+                                if (i17 != iB) {
+                                    iArr4[i16 + 1] = i17;
+                                    iArr4[i16] = iB;
+                                }
+                                if (i > 0) {
+                                    break;
+                                }
+                                i18 = (i * i) + iArr[iB];
+                                if (i18 > 100000) {
+                                    i18 = 100000;
+                                }
+                                iArr[iB] = i18;
+                                break;
+                            }
+                            i20 = i4;
+                            i49 = i11 + 1;
+                            iArr2 = iArr4;
+                            i40 = i9;
+                            size = i52;
+                            i6 = 3;
+                        }
+                        int i61 = iIi <= i2 ? i9 : iIi >= i3 ? 1 : 0;
+                        jArr7[i39] = j;
+                        long jJj = (((long) a51.jj(i, 0, 255)) << 40) | (((long) i61) << 38) | ((((long) ((iIi > 99800 ? iIi + i4 : iIi < -99800 ? iIi - i4 : iIi) + 2097152)) & 4194303) << 16);
+                        if (i47 > 65535) {
+                            i47 = 65535;
+                        }
+                        jArr[i39] = jJj | ((long) i47);
+                        return iIi;
+                    }
+                    if (jArr4[i23] == j) {
+                        break;
+                    }
+                    i23++;
+                }
+            } else {
+                if (jArr3[i22] == j) {
+                    break;
+                }
+                i22 -= 2;
+            }
+        }
+        int i62 = a80Var.c;
+        if (i62 > 0) {
+            i21 = -25;
+        } else if (i62 < 0) {
+            i21 = 10;
+        }
+        return z2 == this.kk ? i21 : -i21;
+    }
+
+    public final j80 mm(l80 l80Var) {
+        long jJj = jj(l80Var);
+        int i = (int) (((long) (this.c - 1)) & jJj);
+        if (this.d[i] != jJj) {
+            return null;
+        }
+        long j = this.e[i];
+        if ((((int) (j >>> 40)) & 255) < 1) {
+            return null;
+        }
+        return (j80) uy.is((int) (j & 65535), l80Var.jj());
+    }
+
+    public /* synthetic */ b80(m80 m80Var) {
+        this(m80Var, 16, new a80(0, 127, false, false));
     }
 }

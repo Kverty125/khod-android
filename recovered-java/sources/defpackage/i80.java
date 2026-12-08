@@ -1,64 +1,34 @@
 package defpackage;
 
-import java.util.Arrays;
-import java.util.List;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class i80 {
-    public final int[] a;
-    public final int[] b;
-    public final byte c;
-    public String d;
+public final /* synthetic */ class i80 implements sk0 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ j80 d;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    public i80(int[] iArr, int[] iArr2, int i) {
-        this.a = iArr;
-        this.b = iArr2;
-        this.c = i;
+    public /* synthetic */ i80(j80 j80Var, byte b) {
+        this.c = b;
+        this.d = j80Var;
     }
 
-    public final String a() {
-        String str = this.d;
-        if (str != null) {
-            return str;
+    @Override // defpackage.sk0
+    public final Object h(Object obj) {
+        byte b = this.c;
+        j80 j80Var = this.d;
+        int iIntValue = ((Integer) obj).intValue();
+        switch (b) {
+            case 0:
+                if (j80Var.c != 10) {
+                    return vj0.ll((char) ((iIntValue % 8) + 97), 8 - (iIntValue / 8));
+                }
+                return String.valueOf(((iIntValue % 10) / 2) + ((iIntValue / 10) * 5) + 1);
+            default:
+                byte b2 = j80Var.c;
+                int i = ((b2 * b2) - 1) - iIntValue;
+                if (b2 != 10) {
+                    return vj0.ll((char) ((i % 8) + 97), 8 - (i / 8));
+                }
+                return String.valueOf(((i % 10) / 2) + ((i / 10) * 5) + 1);
         }
-        int i = this.a[0];
-        int iB = b();
-        int[] iArr = this.b;
-        Integer[] numArr = new Integer[iArr.length];
-        int length = iArr.length;
-        for (int i2 = 0; i2 < length; i2++) {
-            numArr[i2] = Integer.valueOf(iArr[i2]);
-        }
-        Integer[] numArr2 = numArr;
-        if (numArr2.length > 1) {
-            Arrays.sort(numArr2);
-        }
-        List listAsList = Arrays.asList(numArr);
-        listAsList.getClass();
-        String str2 = i + "-" + iB + ":" + ty.as(listAsList, ",", null, null, null, 62);
-        this.d = str2;
-        return str2;
-    }
-
-    public final int b() {
-        int[] iArr = this.a;
-        return iArr[iArr.length - 1];
-    }
-
-    public final boolean c() {
-        return !(this.b.length == 0);
-    }
-
-    public final String d(boolean z) {
-        if (z) {
-            return y8.we(this.a, c() ? "x" : "-", new h80(this, (byte) 1), 30);
-        }
-        return toString();
-    }
-
-    public final String toString() {
-        return y8.we(this.a, c() ? "x" : "-", new h80(this, (byte) 0), 30);
     }
 }

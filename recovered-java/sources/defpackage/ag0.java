@@ -1,48 +1,63 @@
 package defpackage;
 
-import android.widget.FrameLayout;
-import android.widget.LinearLayout;
-import com.aero.khod.R;
-import com.chess.assistant.MainActivity;
-import java.util.Locale;
-import java.util.WeakHashMap;
+import android.os.Parcel;
+import android.os.Parcelable;
+import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class ag0 {
-    public static final WeakHashMap a = new WeakHashMap();
+public final class ag0 extends c1 {
+    public static final Parcelable.Creator<ag0> CREATOR = new o0((byte) 19);
+    public final String c;
+    public final int d;
+    public final long e;
+    public final boolean f;
 
-    public static FrameLayout a(MainActivity mainActivity, z50 z50Var, String str, LinearLayout linearLayout) {
-        String string;
-        rn0 rn0Var = sh1.g;
-        rn0.up(mainActivity);
-        float f = mainActivity.getResources().getDisplayMetrics().density;
-        FrameLayout frameLayout = new FrameLayout(mainActivity);
-        int i = (int) (24.0f * f);
-        frameLayout.addView(new h9(mainActivity, (byte) 1), new FrameLayout.LayoutParams(i, i, 17));
-        int i2 = (int) (48.0f * f);
-        frameLayout.setMinimumWidth(i2);
-        frameLayout.setMinimumHeight(i2);
-        frameLayout.setClickable(true);
-        frameLayout.setFocusable(true);
-        String strName = z50Var.name();
-        Locale locale = Locale.US;
-        locale.getClass();
-        String lowerCase = strName.toLowerCase(locale);
-        lowerCase.getClass();
-        frameLayout.setTag("demo.".concat(lowerCase));
-        if (str == null) {
-            string = mainActivity.getString(R.string.demo_show);
-            string.getClass();
-        } else {
-            string = str;
+    public ag0(int i, long j, String str, boolean z) {
+        this.c = str;
+        this.d = i;
+        this.e = j;
+        this.f = z;
+    }
+
+    public final long a() {
+        long j = this.e;
+        return j == -1 ? this.d : j;
+    }
+
+    public final boolean equals(Object obj) {
+        if (obj instanceof ag0) {
+            ag0 ag0Var = (ag0) obj;
+            if (ao2.tt(this.c, ag0Var.c) && a() == ag0Var.a() && this.f == ag0Var.f) {
+                return true;
+            }
         }
-        frameLayout.setContentDescription(string);
-        if (str != null) {
-            d92.a(frameLayout, str);
-            frameLayout.setOnLongClickListener(new pc0((byte) 1, frameLayout, str));
-        }
-        frameLayout.setOnClickListener(new y7(linearLayout, z50Var, (byte) 2));
-        return frameLayout;
+        return false;
+    }
+
+    public final int hashCode() {
+        return Arrays.hashCode(new Object[]{this.c, Long.valueOf(a()), Boolean.valueOf(this.f)});
+    }
+
+    public final String toString() {
+        fk1 fk1Var = new fk1(this);
+        fk1Var.b(this.c, "name");
+        fk1Var.b(Long.valueOf(a()), "version");
+        fk1Var.b(Boolean.valueOf(this.f), "is_fully_rolled_out");
+        return fk1Var.toString();
+    }
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int iG3 = yr.g3(parcel, 20293);
+        yr.f2(parcel, 1, this.c);
+        yr.g2(parcel, 2, 4);
+        parcel.writeInt(this.d);
+        long jA = a();
+        yr.g2(parcel, 3, 8);
+        parcel.writeLong(jA);
+        yr.g2(parcel, 4, 4);
+        parcel.writeInt(this.f ? 1 : 0);
+        yr.h2(parcel, iG3);
     }
 }

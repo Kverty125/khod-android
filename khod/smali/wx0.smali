@@ -1,167 +1,248 @@
-.class public final Lwx0;
-.super Ljava/io/Writer;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final enum Lwx0;
+.super Ljava/lang/Enum;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+
+# static fields
+.field public static final enum d:Lwx0;
+
+.field public static final enum e:Lwx0;
+
+.field public static final enum f:Lwx0;
+
+.field public static final enum g:Lwx0;
+
+.field public static final enum h:Lwx0;
+
+.field public static final enum ii:Lwx0;
+
+.field public static final enum jj:Lwx0;
+
+.field public static final synthetic kk:[Lwx0;
 
 
 # instance fields
-.field public final c:Ljava/lang/StringBuilder;
+.field public final c:B
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 2
+.method static constructor <clinit>()V
+    .locals 9
 
     .line 1
-    invoke-direct {p0}, Ljava/io/Writer;-><init>()V
+    new-instance v0, Lwx0;
 
     .line 2
     .line 3
-    .line 4
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 5
-    .line 6
-    const/16 v1, 0x80
-
-    .line 7
-    .line 8
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(I)V
-
-    .line 9
-    .line 10
-    .line 11
-    iput-object v0, p0, Lwx0;->c:Ljava/lang/StringBuilder;
-
-    .line 12
-    .line 13
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a()V
-    .locals 2
-
-    .line 1
-    iget-object p0, p0, Lwx0;->c:Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->length()I
+    const-string v1, "REASON_UNKNOWN"
 
     .line 4
     .line 5
+    const/4 v2, 0x0
+
     .line 6
-    move-result v0
+    invoke-direct {v0, v2, v2, v1}, Lwx0;-><init>(IILjava/lang/String;)V
 
     .line 7
-    if-lez v0, :cond_0
-
     .line 8
     .line 9
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    sput-object v0, Lwx0;->d:Lwx0;
 
     .line 10
     .line 11
-    .line 12
-    const/4 v0, 0x0
+    new-instance v1, Lwx0;
 
+    .line 12
     .line 13
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->length()I
+    const-string v2, "MESSAGE_TOO_OLD"
 
     .line 14
     .line 15
-    .line 16
-    move-result v1
-
-    .line 17
-    invoke-virtual {p0, v0, v1}, Ljava/lang/StringBuilder;->delete(II)Ljava/lang/StringBuilder;
-
-    .line 18
-    .line 19
-    .line 20
-    :cond_0
-    return-void
-.end method
-
-.method public final close()V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Lwx0;->a()V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public final flush()V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Lwx0;->a()V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public final write([CII)V
-    .locals 3
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    :goto_0
-    if-ge v0, p3, :cond_1
-
-    .line 3
-    .line 4
-    add-int v1, p2, v0
-
-    .line 5
-    .line 6
-    aget-char v1, p1, v1
-
-    .line 7
-    .line 8
-    const/16 v2, 0xa
-
-    .line 9
-    .line 10
-    if-ne v1, v2, :cond_0
-
-    .line 11
-    .line 12
-    invoke-virtual {p0}, Lwx0;->a()V
-
-    .line 13
-    .line 14
-    .line 15
-    goto :goto_1
+    const/4 v3, 0x1
 
     .line 16
-    :cond_0
-    iget-object v2, p0, Lwx0;->c:Ljava/lang/StringBuilder;
+    invoke-direct {v1, v3, v3, v2}, Lwx0;-><init>(IILjava/lang/String;)V
 
     .line 17
     .line 18
-    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
     .line 19
+    sput-object v1, Lwx0;->e:Lwx0;
+
     .line 20
     .line 21
-    :goto_1
-    add-int/lit8 v0, v0, 0x1
+    new-instance v2, Lwx0;
 
     .line 22
     .line 23
-    goto :goto_0
+    const-string v3, "CACHE_FULL"
 
     .line 24
-    :cond_1
+    .line 25
+    const/4 v4, 0x2
+
+    .line 26
+    invoke-direct {v2, v4, v4, v3}, Lwx0;-><init>(IILjava/lang/String;)V
+
+    .line 27
+    .line 28
+    .line 29
+    sput-object v2, Lwx0;->f:Lwx0;
+
+    .line 30
+    .line 31
+    new-instance v3, Lwx0;
+
+    .line 32
+    .line 33
+    const-string v4, "PAYLOAD_TOO_BIG"
+
+    .line 34
+    .line 35
+    const/4 v5, 0x3
+
+    .line 36
+    invoke-direct {v3, v5, v5, v4}, Lwx0;-><init>(IILjava/lang/String;)V
+
+    .line 37
+    .line 38
+    .line 39
+    sput-object v3, Lwx0;->g:Lwx0;
+
+    .line 40
+    .line 41
+    new-instance v4, Lwx0;
+
+    .line 42
+    .line 43
+    const-string v5, "MAX_RETRIES_REACHED"
+
+    .line 44
+    .line 45
+    const/4 v6, 0x4
+
+    .line 46
+    invoke-direct {v4, v6, v6, v5}, Lwx0;-><init>(IILjava/lang/String;)V
+
+    .line 47
+    .line 48
+    .line 49
+    sput-object v4, Lwx0;->h:Lwx0;
+
+    .line 50
+    .line 51
+    new-instance v5, Lwx0;
+
+    .line 52
+    .line 53
+    const-string v6, "INVALID_PAYLOD"
+
+    .line 54
+    .line 55
+    const/4 v7, 0x5
+
+    .line 56
+    invoke-direct {v5, v7, v7, v6}, Lwx0;-><init>(IILjava/lang/String;)V
+
+    .line 57
+    .line 58
+    .line 59
+    sput-object v5, Lwx0;->ii:Lwx0;
+
+    .line 60
+    .line 61
+    new-instance v6, Lwx0;
+
+    .line 62
+    .line 63
+    const-string v7, "SERVER_ERROR"
+
+    .line 64
+    .line 65
+    const/4 v8, 0x6
+
+    .line 66
+    invoke-direct {v6, v8, v8, v7}, Lwx0;-><init>(IILjava/lang/String;)V
+
+    .line 67
+    .line 68
+    .line 69
+    sput-object v6, Lwx0;->jj:Lwx0;
+
+    .line 70
+    .line 71
+    filled-new-array/range {v0 .. v6}, [Lwx0;
+
+    .line 72
+    .line 73
+    .line 74
+    move-result-object v0
+
+    .line 75
+    sput-object v0, Lwx0;->kk:[Lwx0;
+
+    .line 76
+    .line 77
     return-void
+.end method
+
+.method public constructor <init>(IILjava/lang/String;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p3, p1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-byte p2, p0, Lwx0;->c:B
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lwx0;
+    .locals 1
+
+    .line 1
+    const-class v0, Lwx0;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Lwx0;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[Lwx0;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lwx0;->kk:[Lwx0;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, [Lwx0;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lwx0;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

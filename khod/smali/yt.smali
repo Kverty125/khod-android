@@ -1,125 +1,135 @@
 .class public final synthetic Lyt;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Lsk0;
 
 
 # instance fields
-.field public final synthetic c:Lpa;
+.field public final synthetic c:B
 
-.field public final synthetic d:Lcom/chess/assistant/ChessAccessibilityService;
-
-.field public final synthetic e:Lyo;
-
-.field public final synthetic f:Lgk0;
-
-.field public final synthetic g:Ljava/util/List;
-
-.field public final synthetic h:Lxh2;
-
-.field public final synthetic ii:Landroid/os/Handler;
-
-.field public final synthetic jj:S
+.field public final synthetic d:Lsk0;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lpa;Lcom/chess/assistant/ChessAccessibilityService;Lyo;Lgk0;Ljava/util/List;Lxh2;Landroid/os/Handler;J)V
+.method public synthetic constructor <init>(Ljava/lang/String;Ljava/lang/Character;Lsk0;)V
     .locals 0
 
-    .line 1
+    .line 10
+    const/4 p1, 0x0
+
+    iput-byte p1, p0, Lyt;->c:B
+
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    iput-object p3, p0, Lyt;->d:Lsk0;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lsk0;)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x1
+
     .line 2
+    iput-byte v0, p0, Lyt;->c:B
+
     .line 3
     .line 4
-    iput-object p1, p0, Lyt;->c:Lpa;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
     .line 6
-    iput-object p2, p0, Lyt;->d:Lcom/chess/assistant/ChessAccessibilityService;
-
     .line 7
+    iput-object p1, p0, Lyt;->d:Lsk0;
+
     .line 8
-    iput-object p3, p0, Lyt;->e:Lyo;
-
     .line 9
-    .line 10
-    iput-object p4, p0, Lyt;->f:Lgk0;
-
-    .line 11
-    .line 12
-    iput-object p5, p0, Lyt;->g:Ljava/util/List;
-
-    .line 13
-    .line 14
-    iput-object p6, p0, Lyt;->h:Lxh2;
-
-    .line 15
-    .line 16
-    iput-object p7, p0, Lyt;->ii:Landroid/os/Handler;
-
-    .line 17
-    .line 18
-    long-to-int p1, p8
-
-    .line 19
-    iput-short p1, p0, Lyt;->jj:S
-
-    .line 20
-    .line 21
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 11
+.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
 
     .line 1
-    iget-short v0, p0, Lyt;->jj:S
+    iget-byte v0, p0, Lyt;->c:B
 
     .line 2
     .line 3
-    int-to-long v2, v0
+    iget-object p0, p0, Lyt;->d:Lsk0;
 
     .line 4
-    const/4 v1, 0x0
-
     .line 5
-    iget-object v4, p0, Lyt;->c:Lpa;
+    packed-switch v0, :pswitch_data_0
 
     .line 6
     .line 7
-    iget-object v5, p0, Lyt;->e:Lyo;
-
     .line 8
+    check-cast p1, Lwp0;
+
     .line 9
-    iget-object v6, p0, Lyt;->f:Lgk0;
-
     .line 10
-    .line 11
-    iget-object v7, p0, Lyt;->h:Lxh2;
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 11
     .line 12
     .line 13
-    iget-object v8, p0, Lyt;->ii:Landroid/os/Handler;
+    invoke-interface {p0, p1}, Lsk0;->h(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 14
     .line 15
-    iget-object v9, p0, Lyt;->d:Lcom/chess/assistant/ChessAccessibilityService;
-
     .line 16
+    move-result-object p0
+
     .line 17
-    iget-object v10, p0, Lyt;->g:Ljava/util/List;
+    check-cast p0, Lwp0;
 
     .line 18
     .line 19
-    invoke-static/range {v1 .. v10}, Lks1;->up(IJLpa;Lyo;Lgk0;Lxh2;Landroid/os/Handler;Lcom/chess/assistant/ChessAccessibilityService;Ljava/util/List;)V
+    new-instance p1, Ldh1;
 
     .line 20
     .line 21
+    invoke-direct {p1, p0, p0}, Ldh1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
     .line 22
-    return-void
+    .line 23
+    .line 24
+    return-object p1
+
+    .line 25
+    :pswitch_0
+    check-cast p1, Ljava/lang/Boolean;
+
+    .line 26
+    .line 27
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 28
+    .line 29
+    .line 30
+    invoke-interface {p0, p1}, Lsk0;->h(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 31
+    .line 32
+    .line 33
+    sget-object p0, Lqc2;->a:Lqc2;
+
+    .line 34
+    .line 35
+    return-object p0
+
+    .line 36
+    nop
+
+    .line 37
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

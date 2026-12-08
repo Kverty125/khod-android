@@ -1,28 +1,13 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ia implements k91 {
+public final class ia implements p91 {
     public static final ia a = new ia();
-    public static final lg0 b = lg0.a("eventTimeMs");
-    public static final lg0 c = lg0.a("eventCode");
-    public static final lg0 d = lg0.a("eventUptimeMs");
-    public static final lg0 e = lg0.a("sourceExtension");
-    public static final lg0 f = lg0.a("sourceExtensionJsonProto3");
-    public static final lg0 g = lg0.a("timezoneOffsetSeconds");
-    public static final lg0 h = lg0.a("networkConnectionInfo");
+    public static final mg0 b = mg0.a("logRequest");
 
-    @Override // defpackage.nb0
+    @Override // defpackage.ob0
     public final void a(Object obj, Object obj2) {
-        rx0 rx0Var = (rx0) obj;
-        l91 l91Var = (l91) obj2;
-        l91Var.d(b, ((ub) rx0Var).a);
-        ub ubVar = (ub) rx0Var;
-        l91Var.a(c, ubVar.b);
-        l91Var.d(d, ubVar.c);
-        l91Var.a(e, ubVar.d);
-        l91Var.a(f, ubVar.e);
-        l91Var.d(g, ubVar.f);
-        l91Var.a(h, ubVar.g);
+        ((q91) obj2).a(b, ((pb) ((wd) obj)).a);
     }
 }

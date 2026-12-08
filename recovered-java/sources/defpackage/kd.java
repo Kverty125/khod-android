@@ -6,27 +6,30 @@ import android.animation.TimeInterpolator;
 import android.view.ViewPropertyAnimator;
 import com.google.android.material.snackbar.SnackbarContentLayout;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class kd extends AnimatorListenerAdapter {
     public final /* synthetic */ byte a;
-    public final /* synthetic */ td b;
+    public final /* synthetic */ int b;
+    public final /* synthetic */ vd c;
 
-    public /* synthetic */ kd(td tdVar, byte b) {
+    public /* synthetic */ kd(vd vdVar, int i, byte b) {
         this.a = b;
-        this.b = tdVar;
+        this.c = vdVar;
+        this.b = i;
     }
 
     @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
     public final void onAnimationEnd(Animator animator) {
         byte b = this.a;
-        td tdVar = this.b;
+        int i = this.b;
+        vd vdVar = this.c;
         switch (b) {
             case 0:
-                tdVar.e();
+                vdVar.d(i);
                 break;
             default:
-                tdVar.e();
+                vdVar.d(i);
                 break;
         }
     }
@@ -34,21 +37,18 @@ public final class kd extends AnimatorListenerAdapter {
     @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
     public final void onAnimationStart(Animator animator) {
         switch (this.a) {
-            case 0:
-                td tdVar = this.b;
-                SnackbarContentLayout snackbarContentLayout = tdVar.jj;
-                int i = tdVar.c;
-                int i2 = tdVar.a;
-                int i3 = i - i2;
-                snackbarContentLayout.c.setAlpha(0.0f);
-                long j = i2;
-                ViewPropertyAnimator duration = snackbarContentLayout.c.animate().alpha(1.0f).setDuration(j);
+            case 1:
+                vd vdVar = this.c;
+                SnackbarContentLayout snackbarContentLayout = vdVar.jj;
+                int i = vdVar.b;
+                snackbarContentLayout.c.setAlpha(1.0f);
+                long j = i;
+                ViewPropertyAnimator duration = snackbarContentLayout.c.animate().alpha(0.0f).setDuration(j);
                 TimeInterpolator timeInterpolator = snackbarContentLayout.f;
-                long j2 = i3;
-                duration.setInterpolator(timeInterpolator).setStartDelay(j2).start();
+                duration.setInterpolator(timeInterpolator).setStartDelay(0L).start();
                 if (snackbarContentLayout.d.getVisibility() == 0) {
-                    snackbarContentLayout.d.setAlpha(0.0f);
-                    snackbarContentLayout.d.animate().alpha(1.0f).setDuration(j).setInterpolator(timeInterpolator).setStartDelay(j2).start();
+                    snackbarContentLayout.d.setAlpha(1.0f);
+                    snackbarContentLayout.d.animate().alpha(0.0f).setDuration(j).setInterpolator(timeInterpolator).setStartDelay(0L).start();
                 }
                 break;
             default:

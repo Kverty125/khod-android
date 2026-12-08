@@ -1,136 +1,75 @@
 package defpackage;
 
 import java.util.List;
+import org.json.JSONException;
+import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class tc {
-    public final /* synthetic */ byte a;
-    public long b;
-    public Object c;
+public final /* synthetic */ class tc implements sk0 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ JSONObject d;
 
-    public tc(long j) {
-        this.a = (byte) 2;
-        this.b = j < 0 ? 0L : j;
+    public /* synthetic */ tc(qs1 qs1Var, JSONObject jSONObject) {
+        this.c = (byte) 2;
+        this.d = jSONObject;
     }
 
-    public final void a(int i) {
-        if (i < 64) {
-            this.b &= ~(1 << i);
-            return;
-        }
-        tc tcVar = (tc) this.c;
-        if (tcVar != null) {
-            tcVar.a(i - 64);
-        }
-    }
-
-    public final int b(int i) {
-        tc tcVar = (tc) this.c;
-        if (tcVar == null) {
-            long j = this.b;
-            return i >= 64 ? Long.bitCount(j) : Long.bitCount(j & ((1 << i) - 1));
-        }
-        if (i < 64) {
-            return Long.bitCount(this.b & ((1 << i) - 1));
-        }
-        return Long.bitCount(this.b) + tcVar.b(i - 64);
-    }
-
-    public final void c() {
-        if (((tc) this.c) == null) {
-            this.c = new tc();
-        }
-    }
-
-    public final boolean d(int i) {
-        if (i < 64) {
-            return (this.b & (1 << i)) != 0;
-        }
-        c();
-        return ((tc) this.c).d(i - 64);
-    }
-
-    public final void e(int i, boolean z) {
-        if (i >= 64) {
-            c();
-            ((tc) this.c).e(i - 64, z);
-            return;
-        }
-        long j = this.b;
-        boolean z2 = (Long.MIN_VALUE & j) != 0;
-        long j2 = (1 << i) - 1;
-        this.b = (j & j2) | ((j & (~j2)) << 1);
-        if (z) {
-            h(i);
-        } else {
-            a(i);
-        }
-        if (z2 || ((tc) this.c) != null) {
-            c();
-            ((tc) this.c).e(0, z2);
-        }
-    }
-
-    public final boolean f(int i) {
-        if (i >= 64) {
-            c();
-            return ((tc) this.c).f(i - 64);
-        }
-        long j = 1 << i;
-        long j2 = this.b;
-        boolean z = (j2 & j) != 0;
-        long j3 = j2 & (~j);
-        this.b = j3;
-        long j4 = j - 1;
-        this.b = (j3 & j4) | Long.rotateRight(j3 & (~j4), 1);
-        tc tcVar = (tc) this.c;
-        if (tcVar != null) {
-            if (tcVar.d(0)) {
-                h(63);
-            }
-            ((tc) this.c).f(0);
-        }
-        return z;
-    }
-
-    public final void g() {
-        this.b = 0L;
-        tc tcVar = (tc) this.c;
-        if (tcVar != null) {
-            tcVar.g();
-        }
-    }
-
-    public final void h(int i) {
-        if (i < 64) {
-            this.b |= 1 << i;
-        } else {
-            c();
-            ((tc) this.c).h(i - 64);
-        }
-    }
-
-    public final String toString() {
-        switch (this.a) {
-            case 1:
-                if (((tc) this.c) == null) {
-                    return Long.toBinaryString(this.b);
+    @Override // defpackage.sk0
+    public final Object h(Object obj) throws JSONException, uc {
+        Object ur1Var;
+        me2 me2VarValueOf;
+        byte b = this.c;
+        JSONObject jSONObject = this.d;
+        String str = (String) obj;
+        switch (b) {
+            case 0:
+                str.getClass();
+                if (!wc.a.e(str)) {
+                    throw new uc(xc.d, "Bad section id");
                 }
-                return ((tc) this.c).toString() + "xx" + Long.toBinaryString(this.b);
+                JSONObject jSONObject2 = jSONObject.getJSONObject(str);
+                Object objOpt = jSONObject2.opt("version");
+                Number number = objOpt instanceof Number ? (Number) objOpt : null;
+                if (number != null) {
+                    int iIntValue = number.intValue();
+                    Integer numValueOf = iIntValue >= 1 ? Integer.valueOf(iIntValue) : null;
+                    if (numValueOf != null) {
+                        int iIntValue2 = numValueOf.intValue();
+                        JSONObject jSONObject3 = jSONObject2.getJSONObject("data");
+                        jSONObject3.getClass();
+                        return new zc(iIntValue2, str, jSONObject3);
+                    }
+                }
+                throw new uc(xc.d, "Bad section version");
+            case 1:
+                List list = n02.a;
+                return ty1.yy(str, "=", n02.g(jSONObject.opt(str)));
             default:
-                return super.toString();
+                try {
+                    JSONObject jSONObject4 = jSONObject.getJSONObject(str);
+                    int i = jSONObject4.getInt("box");
+                    long j = jSONObject4.getLong("due");
+                    int i2 = jSONObject4.getInt("attempts");
+                    int i3 = jSONObject4.getInt("correct");
+                    if (jSONObject4.has("last")) {
+                        String string = jSONObject4.getString("last");
+                        string.getClass();
+                        me2VarValueOf = me2.valueOf(string);
+                    } else {
+                        me2VarValueOf = null;
+                    }
+                    ur1Var = new dh1(str, new qa2(i, j, i2, i3, me2VarValueOf));
+                    break;
+                } catch (Throwable th) {
+                    ur1Var = new ur1(th);
+                }
+                return (dh1) (ur1Var instanceof ur1 ? null : ur1Var);
         }
     }
 
-    public tc(long j, int i, List list) {
-        this.a = (byte) 0;
-        this.b = j;
-        this.c = list;
-    }
-
-    public tc() {
-        this.a = (byte) 1;
-        this.b = 0L;
+    public /* synthetic */ tc(JSONObject jSONObject, byte b) {
+        this.c = b;
+        this.d = jSONObject;
     }
 }

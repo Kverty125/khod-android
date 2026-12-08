@@ -1,6 +1,6 @@
 .class public final enum Lgh;
 .super Ljava/lang/Enum;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # static fields
@@ -10,19 +10,21 @@
 
 .field public static final enum e:Lgh;
 
-.field public static final synthetic f:[Lgh;
+.field public static final enum f:Lgh;
+
+.field public static final synthetic g:[Lgh;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 5
+    .locals 6
 
     .line 1
     new-instance v0, Lgh;
 
     .line 2
     .line 3
-    const-string v1, "ON_MOVE"
+    const-string v1, "ACCEPTED"
 
     .line 4
     .line 5
@@ -42,7 +44,7 @@
 
     .line 12
     .line 13
-    const-string v2, "ON_UNDO_MOVE"
+    const-string v2, "RETRY"
 
     .line 14
     .line 15
@@ -62,7 +64,7 @@
 
     .line 22
     .line 23
-    const-string v3, "ON_LOAD"
+    const-string v3, "FAILED"
 
     .line 24
     .line 25
@@ -78,18 +80,43 @@
 
     .line 30
     .line 31
-    filled-new-array {v0, v1, v2}, [Lgh;
+    new-instance v3, Lgh;
 
     .line 32
     .line 33
-    .line 34
-    move-result-object v0
+    const-string v4, "FULL"
 
+    .line 34
     .line 35
-    sput-object v0, Lgh;->f:[Lgh;
+    const/4 v5, 0x3
 
     .line 36
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 37
+    .line 38
+    .line 39
+    sput-object v3, Lgh;->f:Lgh;
+
+    .line 40
+    .line 41
+    filled-new-array {v0, v1, v2, v3}, [Lgh;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object v0
+
+    .line 45
+    sput-object v0, Lgh;->g:[Lgh;
+
+    .line 46
+    .line 47
+    invoke-static {v0}, Ls40;->qq([Ljava/lang/Enum;)Lid0;
+
+    .line 48
+    .line 49
+    .line 50
     return-void
 .end method
 
@@ -120,11 +147,11 @@
     .locals 1
 
     .line 1
-    sget-object v0, Lgh;->f:[Lgh;
+    sget-object v0, Lgh;->g:[Lgh;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, [Lgh;->clone()Ljava/lang/Object;
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
 
     .line 4
     .line 5

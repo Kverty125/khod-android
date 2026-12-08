@@ -1,30 +1,30 @@
 .class public final Lc22;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Landroid/text/style/ClickableSpan;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final a:I
+.field public final synthetic c:Lcom/chess/assistant/play/StudyTreeActivity;
 
-.field public final b:I
+.field public final synthetic d:Ljava/util/ArrayList;
 
 
 # direct methods
-.method public constructor <init>(II)V
+.method public constructor <init>(Lcom/chess/assistant/play/StudyTreeActivity;Ljava/util/ArrayList;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lc22;->c:Lcom/chess/assistant/play/StudyTreeActivity;
 
     .line 2
     .line 3
+    iput-object p2, p0, Lc22;->d:Ljava/util/ArrayList;
+
     .line 4
-    iput p1, p0, Lc22;->a:I
-
     .line 5
-    .line 6
-    iput p2, p0, Lc22;->b:I
+    invoke-direct {p0}, Landroid/text/style/ClickableSpan;-><init>()V
 
+    .line 6
     .line 7
     .line 8
     return-void
@@ -32,144 +32,73 @@
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 4
+.method public final onClick(Landroid/view/View;)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
-    if-ne p0, p1, :cond_0
-
     .line 3
     .line 4
-    return v0
+    sget p1, Lcom/chess/assistant/play/StudyTreeActivity;->d2:I
 
     .line 5
-    :cond_0
-    instance-of v1, p1, Lc22;
-
     .line 6
-    .line 7
-    const/4 v2, 0x0
+    iget-object p1, p0, Lc22;->c:Lcom/chess/assistant/play/StudyTreeActivity;
 
+    .line 7
     .line 8
-    if-nez v1, :cond_1
+    iget-object p0, p0, Lc22;->d:Ljava/util/ArrayList;
 
     .line 9
     .line 10
-    return v2
+    invoke-virtual {p1, p0}, Lcom/chess/assistant/play/StudyTreeActivity;->xx(Ljava/util/List;)V
 
     .line 11
-    :cond_1
-    check-cast p1, Lc22;
-
     .line 12
     .line 13
-    iget v1, p0, Lc22;->a:I
-
-    .line 14
-    .line 15
-    iget v3, p1, Lc22;->a:I
-
-    .line 16
-    .line 17
-    if-eq v1, v3, :cond_2
-
-    .line 18
-    .line 19
-    return v2
-
-    .line 20
-    :cond_2
-    iget p0, p0, Lc22;->b:I
-
-    .line 21
-    .line 22
-    iget p1, p1, Lc22;->b:I
-
-    .line 23
-    .line 24
-    if-eq p0, p1, :cond_3
-
-    .line 25
-    .line 26
-    return v2
-
-    .line 27
-    :cond_3
-    return v0
+    return-void
 .end method
 
-.method public final hashCode()I
+.method public final updateDrawState(Landroid/text/TextPaint;)V
     .locals 1
 
     .line 1
-    iget v0, p0, Lc22;->a:I
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    invoke-static {v0}, Ljava/lang/Integer;->hashCode(I)I
-
     .line 4
+    iget-object p0, p0, Lc22;->c:Lcom/chess/assistant/play/StudyTreeActivity;
+
     .line 5
     .line 6
-    move-result v0
+    const v0, 0x7f0603ff
 
     .line 7
-    mul-int/lit8 v0, v0, 0x1f
-
     .line 8
     .line 9
-    iget p0, p0, Lc22;->b:I
+    invoke-virtual {p0, v0}, Landroid/content/Context;->getColor(I)I
 
     .line 10
     .line 11
-    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
-
     .line 12
-    .line 13
-    .line 14
     move-result p0
 
-    .line 15
-    add-int/2addr p0, v0
-
-    .line 16
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 4
-
-    .line 1
-    const-string v0, ", index="
-
-    .line 2
-    .line 3
-    const-string v1, ")"
-
-    .line 4
-    .line 5
-    const-string v2, "Saved(mask="
-
-    .line 6
-    .line 7
-    iget v3, p0, Lc22;->a:I
-
-    .line 8
-    .line 9
-    iget p0, p0, Lc22;->b:I
-
-    .line 10
-    .line 11
-    invoke-static {v2, v3, v0, p0, v1}, Luj0;->oo(Ljava/lang/String;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/String;
-
-    .line 12
     .line 13
-    .line 14
-    move-result-object p0
+    invoke-virtual {p1, p0}, Landroid/graphics/Paint;->setColor(I)V
 
+    .line 14
     .line 15
-    return-object p0
+    .line 16
+    const/4 p0, 0x0
+
+    .line 17
+    invoke-virtual {p1, p0}, Landroid/graphics/Paint;->setUnderlineText(Z)V
+
+    .line 18
+    .line 19
+    .line 20
+    return-void
 .end method

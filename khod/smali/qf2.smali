@@ -1,271 +1,158 @@
-.class public final Lqf2;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public abstract Lqf2;
+.super Ld20;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final a:D
-
-.field public final b:D
-
-.field public final c:S
-
-
-# direct methods
-.method public constructor <init>(DDI)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-wide p1, p0, Lqf2;->a:D
-
-    .line 5
-    .line 6
-    iput-wide p3, p0, Lqf2;->b:D
-
-    .line 7
-    .line 8
-    iput-short p5, p0, Lqf2;->c:S
-
-    .line 9
-    .line 10
-    return-void
-.end method
+.field public a:Ldg;
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 4
+.method public kk(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;I)Z
+    .locals 0
 
     .line 1
-    if-eq p0, p1, :cond_1
+    invoke-virtual {p0, p1, p2, p3}, Lqf2;->vv(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;I)V
 
     .line 2
     .line 3
-    instance-of v0, p1, Lqf2;
-
     .line 4
+    iget-object p1, p0, Lqf2;->a:Ldg;
+
     .line 5
-    if-eqz v0, :cond_0
-
     .line 6
+    if-nez p1, :cond_0
+
     .line 7
-    check-cast p1, Lqf2;
-
     .line 8
+    new-instance p1, Ldg;
+
     .line 9
-    iget-wide v0, p0, Lqf2;->a:D
-
     .line 10
-    .line 11
-    iget-wide v2, p1, Lqf2;->a:D
+    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
+    .line 11
     .line 12
     .line 13
-    invoke-static {v0, v1, v2, v3}, Ljava/lang/Double;->compare(DD)I
+    iput-object p2, p1, Ldg;->c:Ljava/lang/Object;
 
     .line 14
     .line 15
+    iput-object p1, p0, Lqf2;->a:Ldg;
+
     .line 16
-    move-result v0
-
     .line 17
-    if-nez v0, :cond_0
-
-    .line 18
-    .line 19
-    iget-wide v0, p0, Lqf2;->b:D
-
-    .line 20
-    .line 21
-    iget-wide v2, p1, Lqf2;->b:D
-
-    .line 22
-    .line 23
-    invoke-static {v0, v1, v2, v3}, Ljava/lang/Double;->compare(DD)I
-
-    .line 24
-    .line 25
-    .line 26
-    move-result v0
-
-    .line 27
-    if-nez v0, :cond_0
-
-    .line 28
-    .line 29
-    iget-short p0, p0, Lqf2;->c:S
-
-    .line 30
-    .line 31
-    iget-short p1, p1, Lqf2;->c:S
-
-    .line 32
-    .line 33
-    if-eq p0, p1, :cond_1
-
-    .line 34
-    .line 35
     :cond_0
-    const/4 p0, 0x0
-
-    .line 36
-    return p0
-
-    .line 37
-    :cond_1
-    const/4 p0, 0x1
-
-    .line 38
-    return p0
-.end method
-
-.method public final hashCode()I
-    .locals 4
-
-    .line 1
-    iget-wide v0, p0, Lqf2;->a:D
-
-    .line 2
-    .line 3
-    invoke-static {v0, v1}, Ljava/lang/Double;->hashCode(D)I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    const/16 v1, 0x1f
-
-    .line 8
-    .line 9
-    mul-int/2addr v0, v1
-
-    .line 10
-    const v2, 0x4082c000    # 4.0859375f
-
-    .line 11
-    .line 12
-    .line 13
-    add-int/2addr v0, v2
-
-    .line 14
-    mul-int/2addr v0, v1
-
-    .line 15
-    iget-wide v2, p0, Lqf2;->b:D
-
-    .line 16
-    .line 17
-    invoke-static {v2, v3, v0, v1}, Lfy1;->d(DII)I
+    iget-object p2, p1, Ldg;->c:Ljava/lang/Object;
 
     .line 18
     .line 19
-    .line 20
-    move-result v0
+    check-cast p2, Landroid/view/View;
 
+    .line 20
     .line 21
-    iget-short p0, p0, Lqf2;->c:S
+    invoke-virtual {p2}, Landroid/view/View;->getTop()I
 
     .line 22
     .line 23
-    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
-
     .line 24
+    move-result p3
+
     .line 25
-    .line 26
-    move-result p0
-
-    .line 27
-    add-int/2addr p0, v0
-
-    .line 28
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 3
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "Level(tauCp="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-wide v1, p0, Lqf2;->a:D
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    const-string v1, ", capCp=600.0, pRandom="
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    iget-wide v1, p0, Lqf2;->b:D
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
-
-    .line 21
-    .line 22
-    .line 23
-    const-string v1, ", rawElo="
-
-    .line 24
-    .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iput p3, p1, Ldg;->a:I
 
     .line 26
     .line 27
-    .line 28
-    iget-short p0, p0, Lqf2;->c:S
+    invoke-virtual {p2}, Landroid/view/View;->getLeft()I
 
+    .line 28
     .line 29
     .line 30
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    move-result p2
 
     .line 31
+    iput p2, p1, Ldg;->b:I
+
     .line 32
     .line 33
-    const-string p0, ")"
+    iget-object p0, p0, Lqf2;->a:Ldg;
 
     .line 34
     .line 35
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iget-object p1, p0, Ldg;->c:Ljava/lang/Object;
 
     .line 36
     .line 37
-    .line 38
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    check-cast p1, Landroid/view/View;
 
+    .line 38
     .line 39
+    invoke-virtual {p1}, Landroid/view/View;->getTop()I
+
     .line 40
     .line 41
-    move-result-object p0
-
     .line 42
-    return-object p0
+    move-result p2
+
+    .line 43
+    iget p3, p0, Ldg;->a:I
+
+    .line 44
+    .line 45
+    sub-int/2addr p2, p3
+
+    .line 46
+    rsub-int/lit8 p2, p2, 0x0
+
+    .line 47
+    .line 48
+    sget-object p3, Lff2;->a:Ljava/util/WeakHashMap;
+
+    .line 49
+    .line 50
+    invoke-virtual {p1, p2}, Landroid/view/View;->offsetTopAndBottom(I)V
+
+    .line 51
+    .line 52
+    .line 53
+    invoke-virtual {p1}, Landroid/view/View;->getLeft()I
+
+    .line 54
+    .line 55
+    .line 56
+    move-result p2
+
+    .line 57
+    iget p0, p0, Ldg;->b:I
+
+    .line 58
+    .line 59
+    sub-int/2addr p2, p0
+
+    .line 60
+    rsub-int/lit8 p0, p2, 0x0
+
+    .line 61
+    .line 62
+    invoke-virtual {p1, p0}, Landroid/view/View;->offsetLeftAndRight(I)V
+
+    .line 63
+    .line 64
+    .line 65
+    const/4 p0, 0x1
+
+    .line 66
+    return p0
+.end method
+
+.method public vv(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;I)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1, p2, p3}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->pp(Landroid/view/View;I)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
 .end method

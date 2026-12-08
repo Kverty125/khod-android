@@ -1,32 +1,57 @@
 package defpackage;
 
-import java.util.concurrent.Executor;
+import java.util.Objects;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class wo2 implements Executor {
-    public static final wo2 c;
-    public static final /* synthetic */ wo2[] d;
+public final class wo2 extends no2 {
+    public static final wo2 g = new wo2(0, new Object[0]);
+    public final transient Object[] e;
+    public final transient int f;
 
-    static {
-        wo2 wo2Var = new wo2("INSTANCE", 0);
-        c = wo2Var;
-        d = new wo2[]{wo2Var};
+    public wo2(int i, Object[] objArr) {
+        this.e = objArr;
+        this.f = i;
     }
 
-    public static wo2[] values() {
-        return (wo2[]) d.clone();
+    @Override // defpackage.no2, defpackage.io2
+    public final int b(Object[] objArr) {
+        Object[] objArr2 = this.e;
+        int i = this.f;
+        System.arraycopy(objArr2, 0, objArr, 0, i);
+        return i;
     }
 
-    @Override // java.util.concurrent.Executor
-    public final void execute(Runnable runnable) {
-        runnable.run();
+    @Override // defpackage.io2
+    public final int c() {
+        return this.f;
     }
 
-    @Override // java.lang.Enum
-    public final String toString() {
-        return "MoreExecutors.directExecutor()";
+    @Override // defpackage.io2
+    public final int d() {
+        return 0;
+    }
+
+    @Override // defpackage.io2
+    public final boolean f() {
+        return false;
+    }
+
+    @Override // defpackage.io2
+    public final Object[] g() {
+        return this.e;
+    }
+
+    @Override // java.util.List
+    public final Object get(int i) {
+        yr.g1(i, this.f);
+        Object obj = this.e[i];
+        Objects.requireNonNull(obj);
+        return obj;
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final int size() {
+        return this.f;
     }
 }

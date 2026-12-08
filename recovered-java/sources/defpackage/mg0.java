@@ -1,26 +1,39 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import java.util.Collections;
+import java.util.Map;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public enum mg0 {
-    d("A"),
-    e("B"),
-    /* JADX INFO: Fake field, exist only in values array */
-    EF2("C"),
-    /* JADX INFO: Fake field, exist only in values array */
-    EF3("D"),
-    /* JADX INFO: Fake field, exist only in values array */
-    EF4("E"),
-    /* JADX INFO: Fake field, exist only in values array */
-    EF5("F"),
-    f("G"),
-    g("H"),
-    h("");
+public final class mg0 {
+    public final String a;
+    public final Map b;
 
-    public static final mg0[] ii = values();
-    public final String c;
+    public mg0(String str, Map map) {
+        this.a = str;
+        this.b = map;
+    }
 
-    mg0(String str) {
-        this.c = str;
+    public static mg0 a(String str) {
+        return new mg0(str, Collections.EMPTY_MAP);
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof mg0)) {
+            return false;
+        }
+        mg0 mg0Var = (mg0) obj;
+        return this.a.equals(mg0Var.a) && this.b.equals(mg0Var.b);
+    }
+
+    public final int hashCode() {
+        return this.b.hashCode() + (this.a.hashCode() * 31);
+    }
+
+    public final String toString() {
+        return "FieldDescriptor{name=" + this.a + ", properties=" + this.b.values() + "}";
     }
 }

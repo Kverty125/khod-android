@@ -1,28 +1,29 @@
 package defpackage;
 
-import java.util.List;
-import java.util.Set;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class hy1 {
-    public final kt0 a;
-    public final Boolean b;
-    public final Set c;
-    public final Set d;
-    public final yg1 e;
-    public final Character f;
-    public final boolean g;
-    public final List h;
+    public static final hy1 c;
+    public static final hy1 d;
+    public static final /* synthetic */ hy1[] e;
 
-    public hy1(kt0 kt0Var, Boolean bool, Set set, Set set2, yg1 yg1Var, Character ch, boolean z, List list) {
-        this.a = kt0Var;
-        this.b = bool;
-        this.c = set;
-        this.d = set2;
-        this.e = yg1Var;
-        this.f = ch;
-        this.g = z;
-        this.h = list;
+    static {
+        hy1 hy1Var = new hy1("KNIGHT", 0);
+        c = hy1Var;
+        hy1 hy1Var2 = new hy1("DISCS", 1);
+        d = hy1Var2;
+        hy1[] hy1VarArr = {hy1Var, hy1Var2};
+        e = hy1VarArr;
+        s40.qq(hy1VarArr);
+    }
+
+    public static hy1 valueOf(String str) {
+        return (hy1) Enum.valueOf(hy1.class, str);
+    }
+
+    public static hy1[] values() {
+        return (hy1[]) e.clone();
     }
 }

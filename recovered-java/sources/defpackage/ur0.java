@@ -1,47 +1,34 @@
 package defpackage;
 
-import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ur0 extends t9 {
-    public final rr0 b;
-    public nx0 c;
-    public final /* synthetic */ vr0 d;
-    public final /* synthetic */ xp0 e;
+public final class ur0 extends tr0 {
+    public final xr0 h;
+    public final vr0 ii;
+    public final cx jj;
+    public final Object kk;
 
-    public ur0(rr0 rr0Var, vr0 vr0Var, xp0 xp0Var) {
-        this.d = vr0Var;
-        this.e = xp0Var;
-        this.b = rr0Var;
+    public ur0(xr0 xr0Var, vr0 vr0Var, cx cxVar, Object obj) {
+        this.h = xr0Var;
+        this.ii = vr0Var;
+        this.jj = cxVar;
+        this.kk = obj;
     }
 
-    @Override // defpackage.t9
-    public final void a(Object obj, Object obj2) {
-        nx0 nx0Var = (nx0) obj;
-        boolean z = obj2 == null;
-        rr0 rr0Var = this.b;
-        nx0 nx0Var2 = z ? rr0Var : this.c;
-        if (nx0Var2 != null) {
-            AtomicReferenceFieldUpdater atomicReferenceFieldUpdater = nx0.c;
-            while (!atomicReferenceFieldUpdater.compareAndSet(nx0Var, this, nx0Var2)) {
-                if (atomicReferenceFieldUpdater.get(nx0Var) != this) {
-                    return;
+    @Override // defpackage.wq0
+    public final void d(Throwable th) {
+        cx cxVarD3 = xr0.d3(this.jj);
+        xr0 xr0Var = this.h;
+        vr0 vr0Var = this.ii;
+        Object obj = this.kk;
+        if (cxVarD3 != null) {
+            while (z80.a2(cxVarD3.h, false, new ur0(xr0Var, vr0Var, cxVarD3, obj), 1) == m81.c) {
+                cxVarD3 = xr0.d3(cxVarD3);
+                if (cxVarD3 == null) {
                 }
             }
-            if (z) {
-                nx0 nx0Var3 = this.c;
-                nx0Var3.getClass();
-                rr0Var.g(nx0Var3);
-            }
+            return;
         }
-    }
-
-    @Override // defpackage.t9
-    public final on c(Object obj) {
-        if (this.d.b2() == this.e) {
-            return null;
-        }
-        return yq0.b;
+        xr0Var.rr(xr0Var.a0(vr0Var, obj));
     }
 }

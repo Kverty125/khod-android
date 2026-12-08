@@ -1,163 +1,178 @@
 .class public final Lel2;
-.super Lcl2;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final synthetic d:Lz42;
+.field public final a:Ljl2;
 
-.field public final synthetic e:Lok2;
-
-.field public final synthetic f:Lvj2;
+.field public final b:Lnl2;
 
 
 # direct methods
-.method public constructor <init>(Lvj2;Lz42;Lz42;Lok2;)V
+.method public constructor <init>(Ljl2;Lnl2;)V
     .locals 0
 
     .line 1
-    iput-object p3, p0, Lel2;->d:Lz42;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p4, p0, Lel2;->e:Lok2;
-
     .line 4
-    .line 5
-    invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+    iput-object p1, p0, Lel2;->a:Ljl2;
 
+    .line 5
     .line 6
+    iput-object p2, p0, Lel2;->b:Lnl2;
+
     .line 7
     .line 8
-    iput-object p1, p0, Lel2;->f:Lvj2;
-
-    .line 9
-    .line 10
-    invoke-direct {p0, p2}, Lcl2;-><init>(Lz42;)V
-
-    .line 11
-    .line 12
-    .line 13
     return-void
 .end method
 
 
 # virtual methods
-.method public final b()V
-    .locals 6
+.method public final a(Ltl2;)Lvu2;
+    .locals 4
 
     .line 1
-    iget-object v0, p0, Lel2;->f:Lvj2;
+    const-wide v0, 0x10568009c9L
 
     .line 2
     .line 3
-    iget-object v1, v0, Lvj2;->f:Ljava/lang/Object;
-
     .line 4
     .line 5
-    monitor-enter v1
-
     .line 6
-    :try_start_0
-    iget-object v2, p0, Lel2;->d:Lz42;
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
     .line 7
     .line 8
-    iget-object v3, v0, Lvj2;->e:Ljava/util/HashSet;
-
     .line 9
+    move-result-object v0
+
     .line 10
-    invoke-virtual {v3, v2}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+    filled-new-array {v0}, [Ljava/lang/Object;
 
     .line 11
     .line 12
     .line 13
-    iget-object v3, v2, Lz42;->a:Lbu2;
+    move-result-object v0
 
     .line 14
+    iget-object v1, p0, Lel2;->a:Ljl2;
+
     .line 15
-    new-instance v4, Lh11;
-
     .line 16
+    iget-object v2, v1, Ljl2;->a:Lvl2;
+
     .line 17
-    const/16 v5, 0xb
-
     .line 18
-    .line 19
-    invoke-direct {v4, v0, v2, v5}, Lh11;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    const-string v3, "warmUpIntegrityToken(%s)"
 
+    .line 19
     .line 20
+    invoke-virtual {v2, v3, v0}, Lvl2;->b(Ljava/lang/String;[Ljava/lang/Object;)V
+
     .line 21
     .line 22
-    invoke-virtual {v3, v4}, Lbu2;->a(Lqd1;)V
-
     .line 23
+    new-instance v0, Lp52;
+
     .line 24
     .line 25
-    iget-object v2, v0, Lvj2;->ll:Ljava/util/concurrent/atomic/AtomicInteger;
+    invoke-direct {v0}, Lp52;-><init>()V
 
     .line 26
     .line 27
-    invoke-virtual {v2}, Ljava/util/concurrent/atomic/AtomicInteger;->getAndIncrement()I
-
     .line 28
+    new-instance v2, Lfl2;
+
     .line 29
     .line 30
-    move-result v2
+    invoke-direct {v2, v1, v0, v0}, Lfl2;-><init>(Ljl2;Lp52;Lp52;)V
 
     .line 31
-    if-lez v2, :cond_0
-
     .line 32
     .line 33
-    iget-object v2, v0, Lvj2;->b:Lbl2;
+    iget-object v1, v1, Ljl2;->e:Lpk2;
 
     .line 34
     .line 35
-    const-string v3, "Already connected to the service."
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 36
     .line 37
-    const/4 v4, 0x0
-
     .line 38
-    new-array v4, v4, [Ljava/lang/Object;
+    new-instance v3, Lyl2;
 
     .line 39
     .line 40
-    invoke-virtual {v2, v3, v4}, Lbl2;->b(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-direct {v3, v1, v0, v0, v2}, Lyl2;-><init>(Lpk2;Lp52;Lp52;Lil2;)V
 
     .line 41
     .line 42
     .line 43
-    :cond_0
-    iget-object p0, p0, Lel2;->e:Lok2;
+    invoke-virtual {v1}, Lpk2;->a()Landroid/os/Handler;
 
     .line 44
     .line 45
-    invoke-static {v0, p0}, Lvj2;->b(Lvj2;Lok2;)V
-
     .line 46
+    move-result-object v1
+
     .line 47
+    invoke-virtual {v1, v3}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
     .line 48
-    monitor-exit v1
-
     .line 49
-    return-void
-
     .line 50
-    :goto_0
-    monitor-exit v1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    new-instance v1, Ld71;
 
     .line 51
-    throw p0
-
     .line 52
-    :catchall_0
-    move-exception p0
+    invoke-direct {v1, p0, p1}, Ld71;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 53
-    goto :goto_0
+    .line 54
+    .line 55
+    sget-object p0, Lq52;->a:Lhr1;
+
+    .line 56
+    .line 57
+    new-instance p1, Lvu2;
+
+    .line 58
+    .line 59
+    invoke-direct {p1}, Lvu2;-><init>()V
+
+    .line 60
+    .line 61
+    .line 62
+    new-instance v2, Lxr2;
+
+    .line 63
+    .line 64
+    invoke-direct {v2, p0, v1, p1}, Lxr2;-><init>(Lhr1;Ld71;Lvu2;)V
+
+    .line 65
+    .line 66
+    .line 67
+    iget-object p0, v0, Lp52;->a:Lvu2;
+
+    .line 68
+    .line 69
+    iget-object v0, p0, Lvu2;->b:Lw70;
+
+    .line 70
+    .line 71
+    invoke-virtual {v0, v2}, Lw70;->f(Lxr2;)V
+
+    .line 72
+    .line 73
+    .line 74
+    invoke-virtual {p0}, Lvu2;->h()V
+
+    .line 75
+    .line 76
+    .line 77
+    return-object p1
 .end method

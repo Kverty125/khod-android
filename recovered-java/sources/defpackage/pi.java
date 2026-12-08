@@ -1,44 +1,21 @@
 package defpackage;
 
-import android.animation.ValueAnimator;
-import com.google.android.material.bottomsheet.BottomSheetBehavior;
+import android.app.ForegroundServiceStartNotAllowedException;
+import android.content.ClipData;
+import android.view.ContentInfo;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class pi implements ValueAnimator.AnimatorUpdateListener {
-    public final /* synthetic */ byte a;
-    public final /* synthetic */ Object b;
-
-    public /* synthetic */ pi(Object obj, byte b) {
-        this.a = b;
-        this.b = obj;
+public abstract /* synthetic */ class pi {
+    public static /* synthetic */ ContentInfo.Builder f(ClipData clipData, int i) {
+        return new ContentInfo.Builder(clipData, i);
     }
 
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-        byte b = this.a;
-        Object obj = this.b;
-        switch (b) {
-            case 0:
-                float fFloatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                m21 m21Var = ((BottomSheetBehavior) obj).jj;
-                if (m21Var != null) {
-                    k21 k21Var = m21Var.d;
-                    if (k21Var.ii != fFloatValue) {
-                        k21Var.ii = fFloatValue;
-                        m21Var.h = true;
-                        m21Var.ii = true;
-                        m21Var.invalidateSelf();
-                    }
-                }
-                break;
-            default:
-                int iFloatValue = (int) (((Float) valueAnimator.getAnimatedValue()).floatValue() * 255.0f);
-                xf0 xf0Var = (xf0) obj;
-                xf0Var.c.setAlpha(iFloatValue);
-                xf0Var.d.setAlpha(iFloatValue);
-                xf0Var.ss.invalidate();
-                break;
-        }
+    public static /* bridge */ /* synthetic */ ContentInfo h(Object obj) {
+        return (ContentInfo) obj;
+    }
+
+    public static /* bridge */ /* synthetic */ boolean oo(IllegalStateException illegalStateException) {
+        return illegalStateException instanceof ForegroundServiceStartNotAllowedException;
     }
 }

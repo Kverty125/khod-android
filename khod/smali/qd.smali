@@ -1,288 +1,412 @@
 .class public final Lqd;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Landroid/view/View$OnAttachStateChangeListener;
-.implements Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;
+.super Ld0;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final c:Ljava/lang/ref/WeakReference;
+.field public final synthetic d:B
 
-.field public final d:Ljava/lang/ref/WeakReference;
+.field public final synthetic e:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Ltd;Landroid/widget/LinearLayout;)V
-    .locals 1
+.method public synthetic constructor <init>(Ljava/lang/Object;B)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p2, p0, Lqd;->d:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lqd;->e:Ljava/lang/Object;
+
     .line 4
-    new-instance v0, Ljava/lang/ref/WeakReference;
-
     .line 5
-    .line 6
-    invoke-direct {v0, p1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
+    invoke-direct {p0}, Ld0;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    .line 9
-    iput-object v0, p0, Lqd;->c:Ljava/lang/ref/WeakReference;
-
-    .line 10
-    .line 11
-    new-instance p1, Ljava/lang/ref/WeakReference;
-
-    .line 12
-    .line 13
-    invoke-direct {p1, p2}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
-
-    .line 14
-    .line 15
-    .line 16
-    iput-object p1, p0, Lqd;->d:Ljava/lang/ref/WeakReference;
-
-    .line 17
-    .line 18
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()V
-    .locals 2
+.method public final d(Landroid/view/View;Lf3;)V
+    .locals 10
 
     .line 1
-    iget-object v0, p0, Lqd;->d:Ljava/lang/ref/WeakReference;
+    iget-byte v0, p0, Lqd;->d:B
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+    const/high16 v1, 0x100000
 
     .line 4
     .line 5
+    const/4 v2, 0x0
+
     .line 6
-    move-result-object v1
+    iget-object v3, p0, Lqd;->e:Ljava/lang/Object;
 
     .line 7
-    if-eqz v1, :cond_0
-
     .line 8
+    const/4 v4, 0x1
+
     .line 9
-    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+    iget-object p0, p0, Ld0;->a:Landroid/view/View$AccessibilityDelegate;
 
     .line 10
     .line 11
+    packed-switch v0, :pswitch_data_0
+
     .line 12
-    move-result-object v1
-
     .line 13
-    check-cast v1, Landroid/view/View;
-
     .line 14
-    .line 15
-    invoke-virtual {v1, p0}, Landroid/view/View;->removeOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
+    iget-object p2, p2, Lf3;->a:Landroid/view/accessibility/AccessibilityNodeInfo;
 
+    .line 15
     .line 16
+    invoke-virtual {p0, p1, p2}, Landroid/view/View$AccessibilityDelegate;->onInitializeAccessibilityNodeInfo(Landroid/view/View;Landroid/view/accessibility/AccessibilityNodeInfo;)V
+
     .line 17
     .line 18
-    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
-
     .line 19
+    check-cast v3, Lcom/google/android/material/button/MaterialButtonToggleGroup;
+
     .line 20
     .line 21
-    move-result-object v1
+    sget p0, Lcom/google/android/material/button/MaterialButtonToggleGroup;->uu:I
 
     .line 22
-    check-cast v1, Landroid/view/View;
-
     .line 23
-    .line 24
-    if-eqz v1, :cond_0
+    instance-of p0, p1, Lcom/google/android/material/button/MaterialButton;
 
+    .line 24
     .line 25
+    const/4 v0, -0x1
+
     .line 26
-    invoke-virtual {v1}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
+    if-eqz p0, :cond_2
 
     .line 27
     .line 28
+    move p0, v2
+
     .line 29
-    move-result-object v1
+    :goto_0
+    invoke-virtual {v3}, Landroid/view/ViewGroup;->getChildCount()I
 
     .line 30
-    invoke-virtual {v1, p0}, Landroid/view/ViewTreeObserver;->removeOnGlobalLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
-
     .line 31
     .line 32
+    move-result v1
+
     .line 33
-    :cond_0
-    invoke-virtual {v0}, Ljava/lang/ref/Reference;->clear()V
+    if-ge v2, v1, :cond_2
 
     .line 34
     .line 35
-    .line 36
-    iget-object p0, p0, Lqd;->c:Ljava/lang/ref/WeakReference;
+    invoke-virtual {v3, v2}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
+    .line 36
     .line 37
     .line 38
-    invoke-virtual {p0}, Ljava/lang/ref/Reference;->clear()V
-
-    .line 39
-    .line 40
-    .line 41
-    return-void
-.end method
-
-.method public final onGlobalLayout()V
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lqd;->c:Ljava/lang/ref/WeakReference;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
     move-result-object v1
 
-    .line 7
-    if-nez v1, :cond_0
+    .line 39
+    if-ne v1, p1, :cond_0
 
-    .line 8
-    .line 9
-    invoke-virtual {p0}, Lqd;->a()V
+    .line 40
+    .line 41
+    move v6, p0
 
-    .line 10
-    .line 11
-    .line 12
-    return-void
+    .line 42
+    goto :goto_1
 
-    .line 13
+    .line 43
     :cond_0
-    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+    invoke-virtual {v3, v2}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
-    .line 14
-    .line 15
-    .line 16
+    .line 44
+    .line 45
+    .line 46
+    move-result-object v1
+
+    .line 47
+    instance-of v1, v1, Lcom/google/android/material/button/MaterialButton;
+
+    .line 48
+    .line 49
+    if-eqz v1, :cond_1
+
+    .line 50
+    .line 51
+    invoke-virtual {v3, v2}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object v1
+
+    .line 55
+    invoke-virtual {v1}, Landroid/view/View;->getVisibility()I
+
+    .line 56
+    .line 57
+    .line 58
+    move-result v1
+
+    .line 59
+    const/16 v4, 0x8
+
+    .line 60
+    .line 61
+    if-eq v1, v4, :cond_1
+
+    .line 62
+    .line 63
+    add-int/lit8 p0, p0, 0x1
+
+    .line 64
+    .line 65
+    :cond_1
+    add-int/lit8 v2, v2, 0x1
+
+    .line 66
+    .line 67
+    goto :goto_0
+
+    .line 68
+    :cond_2
+    move v6, v0
+
+    .line 69
+    :goto_1
+    check-cast p1, Lcom/google/android/material/button/MaterialButton;
+
+    .line 70
+    .line 71
+    iget-boolean v9, p1, Lcom/google/android/material/button/MaterialButton;->ww:Z
+
+    .line 72
+    .line 73
+    const/4 v8, 0x0
+
+    .line 74
+    const/4 v4, 0x0
+
+    .line 75
+    const/4 v5, 0x1
+
+    .line 76
+    const/4 v7, 0x1
+
+    .line 77
+    invoke-static/range {v4 .. v9}, Landroid/view/accessibility/AccessibilityNodeInfo$CollectionItemInfo;->obtain(IIIIZZ)Landroid/view/accessibility/AccessibilityNodeInfo$CollectionItemInfo;
+
+    .line 78
+    .line 79
+    .line 80
     move-result-object p0
 
-    .line 17
-    check-cast p0, Ltd;
+    .line 81
+    invoke-virtual {p2, p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->setCollectionItemInfo(Landroid/view/accessibility/AccessibilityNodeInfo$CollectionItemInfo;)V
 
-    .line 18
-    .line 19
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 20
-    .line 21
-    .line 22
+    .line 82
+    .line 83
+    .line 84
     return-void
+
+    .line 85
+    :pswitch_0
+    iget-object v0, p2, Lf3;->a:Landroid/view/accessibility/AccessibilityNodeInfo;
+
+    .line 86
+    .line 87
+    invoke-virtual {p0, p1, v0}, Landroid/view/View$AccessibilityDelegate;->onInitializeAccessibilityNodeInfo(Landroid/view/View;Landroid/view/accessibility/AccessibilityNodeInfo;)V
+
+    .line 88
+    .line 89
+    .line 90
+    check-cast v3, Lyi;
+
+    .line 91
+    .line 92
+    iget-boolean p0, v3, Lyi;->ll:Z
+
+    .line 93
+    .line 94
+    if-eqz p0, :cond_3
+
+    .line 95
+    .line 96
+    invoke-virtual {p2, v1}, Lf3;->a(I)V
+
+    .line 97
+    .line 98
+    .line 99
+    invoke-virtual {v0, v4}, Landroid/view/accessibility/AccessibilityNodeInfo;->setDismissable(Z)V
+
+    .line 100
+    .line 101
+    .line 102
+    goto :goto_2
+
+    .line 103
+    :cond_3
+    invoke-virtual {v0, v2}, Landroid/view/accessibility/AccessibilityNodeInfo;->setDismissable(Z)V
+
+    .line 104
+    .line 105
+    .line 106
+    :goto_2
+    return-void
+
+    .line 107
+    :pswitch_1
+    iget-object v0, p2, Lf3;->a:Landroid/view/accessibility/AccessibilityNodeInfo;
+
+    .line 108
+    .line 109
+    invoke-virtual {p0, p1, v0}, Landroid/view/View$AccessibilityDelegate;->onInitializeAccessibilityNodeInfo(Landroid/view/View;Landroid/view/accessibility/AccessibilityNodeInfo;)V
+
+    .line 110
+    .line 111
+    .line 112
+    invoke-virtual {p2, v1}, Lf3;->a(I)V
+
+    .line 113
+    .line 114
+    .line 115
+    invoke-virtual {v0, v4}, Landroid/view/accessibility/AccessibilityNodeInfo;->setDismissable(Z)V
+
+    .line 116
+    .line 117
+    .line 118
+    return-void
+
+    .line 119
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method
 
-.method public final onViewAttachedToWindow(Landroid/view/View;)V
-    .locals 1
+.method public final g(Landroid/view/View;ILandroid/os/Bundle;)Z
+    .locals 4
 
     .line 1
-    iget-object v0, p0, Lqd;->c:Ljava/lang/ref/WeakReference;
+    iget-byte v0, p0, Lqd;->d:B
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+    const/4 v1, 0x1
 
     .line 4
+    iget-object v2, p0, Lqd;->e:Ljava/lang/Object;
+
     .line 5
     .line 6
-    move-result-object v0
+    const/high16 v3, 0x100000
 
     .line 7
-    if-nez v0, :cond_0
-
     .line 8
-    .line 9
-    invoke-virtual {p0}, Lqd;->a()V
+    packed-switch v0, :pswitch_data_0
 
+    .line 9
     .line 10
     .line 11
+    invoke-super {p0, p1, p2, p3}, Ld0;->g(Landroid/view/View;ILandroid/os/Bundle;)Z
+
     .line 12
-    return-void
-
     .line 13
-    :cond_0
-    if-eqz p1, :cond_1
-
     .line 14
+    move-result p0
+
     .line 15
-    invoke-virtual {p1}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
+    return p0
 
     .line 16
+    :pswitch_0
+    if-ne p2, v3, :cond_0
+
     .line 17
     .line 18
-    move-result-object p1
+    check-cast v2, Lyi;
 
     .line 19
-    invoke-virtual {p1, p0}, Landroid/view/ViewTreeObserver;->addOnGlobalLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
-
     .line 20
+    iget-boolean v0, v2, Lyi;->ll:Z
+
     .line 21
     .line 22
-    :cond_1
-    return-void
-.end method
+    if-eqz v0, :cond_0
 
-.method public final onViewDetachedFromWindow(Landroid/view/View;)V
-    .locals 1
+    .line 23
+    .line 24
+    invoke-virtual {v2}, Lyi;->cancel()V
 
-    .line 1
-    iget-object v0, p0, Lqd;->c:Ljava/lang/ref/WeakReference;
+    .line 25
+    .line 26
+    .line 27
+    goto :goto_0
 
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    if-nez v0, :cond_0
-
-    .line 8
-    .line 9
-    invoke-virtual {p0}, Lqd;->a()V
-
-    .line 10
-    .line 11
-    .line 12
-    return-void
-
-    .line 13
+    .line 28
     :cond_0
-    if-eqz p1, :cond_1
+    invoke-super {p0, p1, p2, p3}, Ld0;->g(Landroid/view/View;ILandroid/os/Bundle;)Z
 
-    .line 14
-    .line 15
-    invoke-virtual {p1}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
+    .line 29
+    .line 30
+    .line 31
+    move-result v1
 
-    .line 16
-    .line 17
-    .line 18
-    move-result-object p1
+    .line 32
+    :goto_0
+    return v1
 
-    .line 19
-    invoke-virtual {p1, p0}, Landroid/view/ViewTreeObserver;->removeOnGlobalLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
+    .line 33
+    :pswitch_1
+    if-ne p2, v3, :cond_1
 
-    .line 20
-    .line 21
-    .line 22
+    .line 34
+    .line 35
+    check-cast v2, Lvd;
+
+    .line 36
+    .line 37
+    check-cast v2, Lly1;
+
+    .line 38
+    .line 39
+    const/4 p0, 0x3
+
+    .line 40
+    invoke-virtual {v2, p0}, Lvd;->a(I)V
+
+    .line 41
+    .line 42
+    .line 43
+    goto :goto_1
+
+    .line 44
     :cond_1
-    return-void
+    invoke-super {p0, p1, p2, p3}, Ld0;->g(Landroid/view/View;ILandroid/os/Bundle;)Z
+
+    .line 45
+    .line 46
+    .line 47
+    move-result v1
+
+    .line 48
+    :goto_1
+    return v1
+
+    .line 49
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

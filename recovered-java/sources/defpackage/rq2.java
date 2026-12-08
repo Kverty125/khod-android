@@ -1,28 +1,30 @@
 package defpackage;
 
-import android.os.Bundle;
-import com.google.android.gms.common.internal.a;
+import java.io.IOException;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class rq2 extends em2 {
-    public final /* synthetic */ a g;
+public abstract class rq2 {
+    protected transient int zza;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public rq2(a aVar, int i, Bundle bundle) {
-        super(aVar, i, bundle);
-        this.g = aVar;
+    public abstract void a(yq2 yq2Var);
+
+    public final byte[] b() {
+        try {
+            int iD = d();
+            byte[] bArr = new byte[iD];
+            yq2 yq2Var = new yq2(iD, bArr);
+            a(yq2Var);
+            if (iD - yq2Var.d == 0) {
+                return bArr;
+            }
+            throw new IllegalStateException("Did not write as much data as expected.");
+        } catch (IOException e) {
+            throw new RuntimeException(ty1.mm("Serializing ", getClass().getName(), " to a byte array threw an IOException (should never happen)."), e);
+        }
     }
 
-    @Override // defpackage.em2
-    public final boolean a() {
-        this.g.ii.d(l00.h);
-        return true;
-    }
+    public abstract int c(gs2 gs2Var);
 
-    @Override // defpackage.em2
-    public final void b(l00 l00Var) {
-        this.g.ii.d(l00Var);
-        System.currentTimeMillis();
-    }
+    public abstract int d();
 }

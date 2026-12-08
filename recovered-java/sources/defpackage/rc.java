@@ -1,69 +1,60 @@
 package defpackage;
 
-import org.json.JSONException;
-import org.json.JSONObject;
+import android.text.Editable;
+import android.text.TextWatcher;
+import android.widget.TextView;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class rc implements rk0 {
-    public final /* synthetic */ byte c = 1;
-    public final /* synthetic */ JSONObject d;
+public final class rc implements TextWatcher {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ TextView d;
 
-    public /* synthetic */ rc(ks1 ks1Var, JSONObject jSONObject) {
-        this.d = jSONObject;
+    public /* synthetic */ rc(TextView textView, byte b) {
+        this.c = b;
+        this.d = textView;
     }
 
-    @Override // defpackage.rk0
-    public final Object h(Object obj) throws sc, JSONException {
-        Object or1Var;
-        sd2 sd2VarValueOf;
+    private final void a(int i, int i2, int i3, CharSequence charSequence) {
+    }
+
+    private final void b(int i, int i2, int i3, CharSequence charSequence) {
+    }
+
+    private final void c(int i, int i2, int i3, CharSequence charSequence) {
+    }
+
+    private final void d(int i, int i2, int i3, CharSequence charSequence) {
+    }
+
+    @Override // android.text.TextWatcher
+    public final void afterTextChanged(Editable editable) {
         byte b = this.c;
-        JSONObject jSONObject = this.d;
-        String str = (String) obj;
+        int i = 8;
+        TextView textView = this.d;
         switch (b) {
             case 0:
-                str.getClass();
-                if (!uc.a.e(str)) {
-                    throw new sc(vc.d, "Bad section id");
+                if (editable != null && editable.length() != 0) {
+                    i = 0;
                 }
-                JSONObject jSONObject2 = jSONObject.getJSONObject(str);
-                Object objOpt = jSONObject2.opt("version");
-                Number number = objOpt instanceof Number ? (Number) objOpt : null;
-                if (number != null) {
-                    int iIntValue = number.intValue();
-                    Integer numValueOf = iIntValue >= 1 ? Integer.valueOf(iIntValue) : null;
-                    if (numValueOf != null) {
-                        int iIntValue2 = numValueOf.intValue();
-                        JSONObject jSONObject3 = jSONObject2.getJSONObject("data");
-                        jSONObject3.getClass();
-                        return new xc(iIntValue2, str, jSONObject3);
-                    }
-                }
-                throw new sc(vc.d, "Bad section version");
+                textView.setVisibility(i);
+                break;
             default:
-                try {
-                    JSONObject jSONObject4 = jSONObject.getJSONObject(str);
-                    int i = jSONObject4.getInt("box");
-                    long j = jSONObject4.getLong("due");
-                    int i2 = jSONObject4.getInt("attempts");
-                    int i3 = jSONObject4.getInt("correct");
-                    if (jSONObject4.has("last")) {
-                        String string = jSONObject4.getString("last");
-                        string.getClass();
-                        sd2VarValueOf = sd2.valueOf(string);
-                    } else {
-                        sd2VarValueOf = null;
-                    }
-                    or1Var = new yg1(str, new z92(i, j, i2, i3, sd2VarValueOf));
-                    break;
-                } catch (Throwable th) {
-                    or1Var = new or1(th);
+                if (editable != null && editable.length() != 0) {
+                    i = 0;
                 }
-                return (yg1) (or1Var instanceof or1 ? null : or1Var);
+                textView.setVisibility(i);
+                break;
         }
     }
 
-    public /* synthetic */ rc(JSONObject jSONObject) {
-        this.d = jSONObject;
+    @Override // android.text.TextWatcher
+    public final void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+        byte b = this.c;
+    }
+
+    @Override // android.text.TextWatcher
+    public final void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+        byte b = this.c;
     }
 }

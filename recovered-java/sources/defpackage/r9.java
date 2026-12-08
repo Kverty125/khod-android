@@ -1,99 +1,120 @@
 package defpackage;
 
-import android.util.Log;
+import android.content.Context;
+import android.os.Build;
+import android.view.Display;
+import android.view.View;
+import android.view.ViewGroup;
+import android.view.WindowManager;
+import android.view.WindowMetrics;
+import java.util.LinkedHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class r9 {
-    public boolean a;
-    public Object b;
+public final class r9 implements WindowManager {
+    public final /* synthetic */ WindowManager c;
+    public final /* synthetic */ WindowManager d;
+    public final /* synthetic */ Context e;
 
-    public /* synthetic */ r9(Object obj, boolean z) {
-        this.b = obj;
-        this.a = z;
+    public r9(WindowManager windowManager, Context context) {
+        this.d = windowManager;
+        this.e = context;
+        this.c = windowManager;
     }
 
-    public final boolean a() {
-        return this.a;
-    }
-
-    /* JADX WARN: Code duplicated, block: B:20:0x0034  */
-    public final boolean b(String str, int i) {
-        if (i < 0 || str.length() - i < 0) {
-            throw new IllegalArgumentException();
-        }
-        if (((rn0) this.b) == null) {
-            return a();
-        }
-        char c = 0;
-        c = 2;
-        for (int i2 = 0; i2 < i && c == 2; i2++) {
-            byte directionality = Character.getDirectionality(str.charAt(i2));
-            r9 r9Var = m72.a;
-            if (directionality == 0) {
-                c = 1;
-                continue;
-            } else if (directionality != 1 && directionality != 2) {
-                switch (directionality) {
-                    case 14:
-                    case 15:
-                        c = 1;
-                        continue;
-                    case 16:
-                    case 17:
-                        break;
-                    default:
-                        c = 2;
-                        continue;
-                }
-            }
-        }
-        if (c == 0) {
-            return true;
-        }
-        if (c != 1) {
-            return a();
-        }
-        return false;
-    }
-
-    public final boolean c(String str) {
-        str.getClass();
-        gq1 gq1Var = ih.a;
-        wg wgVarTt = ih.tt(str);
-        if (wgVarTt == null) {
-            return false;
-        }
-        int iGo = rn0.go(wgVarTt);
-        Integer num = (Integer) this.b;
-        this.b = Integer.valueOf(iGo);
-        if (this.a || num == null || num.intValue() <= 8 || iGo > 8 || wgVarTt.pp() || v41.ss(wgVarTt).isEmpty()) {
-            return false;
-        }
-        this.a = true;
-        return true;
-    }
-
-    public final void d(us2 us2Var) {
-        if (this.a) {
-            int i = wn2.a;
-            Log.isLoggable("BillingLogger", 5);
+    @Override // android.view.ViewManager
+    public final void addView(View view, ViewGroup.LayoutParams layoutParams) {
+        view.getClass();
+        layoutParams.getClass();
+        s9 s9Var = s9.a;
+        s9.f();
+        view.setLayoutParams(layoutParams);
+        Context context = this.e;
+        s9.a(view, context);
+        mq mqVar = s9.b;
+        WindowManager windowManager = this.d;
+        o9 o9Var = new o9(context, new p9(windowManager, view, context, (byte) 0), new q9(windowManager, view, (byte) 0), new q9(windowManager, view, (byte) 1));
+        LinkedHashMap linkedHashMap = (LinkedHashMap) mqVar.h;
+        if (linkedHashMap.containsKey(view)) {
+            n40.f("Window already registered");
         } else {
-            try {
-                ((da2) this.b).b(new qb(us2Var));
-            } catch (Throwable unused) {
-                int i2 = wn2.a;
-                Log.isLoggable("BillingLogger", 5);
+            if (!mqVar.c) {
+                ((c8) mqVar.d).g(view, o9Var);
             }
+            boolean z = !mqVar.c;
+            yg1 yg1Var = new yg1();
+            yg1Var.a = o9Var;
+            yg1Var.b = z;
+            linkedHashMap.put(view, yg1Var);
         }
+        s9.c.put(view, context);
     }
 
-    public /* synthetic */ r9(Object obj) {
-        this.b = obj;
+    @Override // android.view.WindowManager
+    public final WindowMetrics getCurrentWindowMetrics() {
+        WindowMetrics currentWindowMetrics = this.d.getCurrentWindowMetrics();
+        currentWindowMetrics.getClass();
+        return currentWindowMetrics;
     }
 
-    public r9(rn0 rn0Var, boolean z) {
-        this(rn0Var);
-        this.a = z;
+    @Override // android.view.WindowManager
+    public final Display getDefaultDisplay() {
+        return this.c.getDefaultDisplay();
+    }
+
+    @Override // android.view.WindowManager
+    public final WindowMetrics getMaximumWindowMetrics() {
+        WindowMetrics maximumWindowMetrics = this.d.getMaximumWindowMetrics();
+        maximumWindowMetrics.getClass();
+        return maximumWindowMetrics;
+    }
+
+    @Override // android.view.ViewManager
+    public final void removeView(View view) {
+        view.getClass();
+        s9 s9Var = s9.a;
+        s9.f();
+        s9.c.remove(view);
+        mq mqVar = s9.b;
+        yg1 yg1Var = (yg1) ((LinkedHashMap) mqVar.h).remove(view);
+        if (yg1Var == null || !yg1Var.b) {
+            return;
+        }
+        ((c8) mqVar.e).g(view, yg1Var.a);
+    }
+
+    @Override // android.view.WindowManager
+    public final void removeViewImmediate(View view) {
+        view.getClass();
+        removeView(view);
+    }
+
+    @Override // android.view.ViewManager
+    public final void updateViewLayout(View view, ViewGroup.LayoutParams layoutParams) {
+        view.getClass();
+        layoutParams.getClass();
+        s9 s9Var = s9.a;
+        s9.f();
+        boolean z = layoutParams instanceof WindowManager.LayoutParams;
+        Context context = this.e;
+        if (z) {
+            WindowManager.LayoutParams layoutParams2 = (WindowManager.LayoutParams) layoutParams;
+            int i = layoutParams2.flags;
+            context.getClass();
+            layoutParams2.flags = (!context.getSharedPreferences("chess_prefs", 0).getBoolean("hideInRecordings", false) || Build.VERSION.SDK_INT < 34) ? i & (-8193) : i | 8192;
+        }
+        mq mqVar = s9.b;
+        WindowManager windowManager = this.d;
+        o9 o9Var = new o9(context, new p9(windowManager, view, context, (byte) 1), new q9(windowManager, view, (byte) 2), new q9(windowManager, view, (byte) 3));
+        mqVar.getClass();
+        yg1 yg1Var = (yg1) ((LinkedHashMap) mqVar.h).get(view);
+        if (yg1Var != null) {
+            if (yg1Var.b) {
+                windowManager.updateViewLayout(view, layoutParams);
+            }
+            yg1Var.a = o9Var;
+        }
+        view.setLayoutParams(layoutParams);
+        s9.c.put(view, context);
     }
 }

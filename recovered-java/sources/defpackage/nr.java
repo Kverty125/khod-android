@@ -1,258 +1,192 @@
 package defpackage;
 
-import android.content.Context;
-import android.content.SharedPreferences;
 import java.util.ArrayList;
 import java.util.Iterator;
-import java.util.LinkedHashMap;
 import java.util.List;
-import java.util.Locale;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class nr {
-    public final SharedPreferences a;
+    public final Map a;
+    public final List b;
+    public final long c;
+    public final long d;
+    public final int e;
 
-    public nr(Context context) {
-        this.a = context.getSharedPreferences("challenges", 0);
+    public nr(Map map, List list, long j, long j2, int i) {
+        this.a = map;
+        this.b = list;
+        this.c = j;
+        this.d = j2;
+        this.e = i;
     }
 
-    /* JADX WARN: Code duplicated, block: B:20:0x0076  */
-    public final i92 a(hr hrVar, lr lrVar, boolean z) {
-        i92 i92Var;
-        Integer num;
-        hrVar.getClass();
-        String strName = hrVar.name();
-        Locale locale = Locale.ROOT;
-        locale.getClass();
-        String lowerCase = strName.toLowerCase(locale);
-        lowerCase.getClass();
-        Object obj = null;
-        String string = this.a.getString("level_".concat(lowerCase), null);
-        if (string != null) {
-            List listX = e02.x(string, new char[]{'|'}, 0, 6);
-            if (listX.size() != 3 || (num = l02.to((String) listX.get(0))) == null) {
-                i92Var = null;
-            } else {
-                int iIntValue = num.intValue();
-                Integer num2 = l02.to((String) listX.get(1));
-                if (num2 != null) {
-                    int iIntValue2 = num2.intValue();
-                    Integer num3 = l02.to((String) listX.get(2));
-                    if (num3 != null) {
-                        int iIntValue3 = num3.intValue();
-                        if (iIntValue < 1) {
-                            iIntValue = 1;
-                        }
-                        if (iIntValue2 < 0) {
-                            iIntValue2 = 0;
-                        }
-                        if (iIntValue3 < 0) {
-                            iIntValue3 = 0;
-                        }
-                        i92Var = new i92(iIntValue, iIntValue2, iIntValue3);
-                    } else {
-                        i92Var = null;
-                    }
-                } else {
-                    i92Var = null;
-                }
-            }
+    public static nr a(nr nrVar, Map map, List list, long j, long j2, int i, int i2) {
+        if ((i2 & 1) != 0) {
+            map = nrVar.a;
+        }
+        Map map2 = map;
+        if ((i2 & 2) != 0) {
+            list = nrVar.b;
+        }
+        List list2 = list;
+        if ((i2 & 4) != 0) {
+            j = nrVar.c;
+        }
+        long j3 = j;
+        if ((i2 & 8) != 0) {
+            j2 = nrVar.d;
+        }
+        long j4 = j2;
+        if ((i2 & 16) != 0) {
+            i = nrVar.e;
+        }
+        return new nr(map2, list2, j3, j4, i);
+    }
+
+    public final int b() {
+        int iC = c();
+        if (iC < 0) {
+            iC = 0;
+        }
+        return (int) ((Math.sqrt(((((double) iC) / 25.0d) * 4.0d) + 1.0d) + 1.0d) / 2.0d);
+    }
+
+    public final int c() {
+        Iterator it = this.a.values().iterator();
+        long j = 0;
+        while (it.hasNext()) {
+            j += (long) ((j41) it.next()).c;
+        }
+        return (int) a51.ll(j + ((long) this.e), 0L, 2147483647L);
+    }
+
+    public final j41 d(String str) {
+        str.getClass();
+        j41 j41Var = (j41) this.a.get(str);
+        return j41Var == null ? new j41(800, 0, 0, 0) : j41Var;
+    }
+
+    /* JADX WARN: Code duplicated, block: B:41:0x00ed  */
+    /* JADX WARN: Code duplicated, block: B:42:0x00ef  */
+    /* JADX WARN: Code duplicated, block: B:46:0x0115  */
+    /* JADX WARN: Code duplicated, block: B:52:0x0122 A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:54:0x010f A[SYNTHETIC] */
+    public final dh1 e(String str, dn1 dn1Var, pr prVar, long j) {
+        double d;
+        double d2;
+        double d3;
+        int i;
+        ArrayList arrayList;
+        str.getClass();
+        dn1Var.getClass();
+        String str2 = dn1Var.a;
+        j41 j41VarD = d(str);
+        int i2 = j41VarD.b;
+        int i3 = dn1Var.d;
+        int i4 = j41VarD.a;
+        double dPow = 1.0d / (Math.pow(10.0d, ((double) (i3 - i4)) / 400.0d) + 1.0d);
+        pr prVar2 = pr.c;
+        if (prVar == prVar2) {
+            d = 1.0d;
+            d2 = 1.0d;
         } else {
-            i92Var = null;
+            d = 0.0d;
+            d2 = 1.0d;
         }
-        if (i92Var == null) {
-            Iterator it = (hrVar == hr.d ? jr.a : jr.b).iterator();
-            while (true) {
-                rq0 rq0Var = (rq0) it;
-                if (!rq0Var.e) {
-                    break;
-                }
-                Object next = rq0Var.next();
-                int iIntValue4 = ((Number) next).intValue();
-                sq0 sq0Var = jr.a;
-                if (lrVar.d(jr.d(hrVar, iIntValue4).a).c > 0) {
-                    obj = next;
-                }
-            }
-            Integer num4 = (Integer) obj;
-            i92Var = new i92(num4 != null ? num4.intValue() : 1, 0, 0);
-        }
-        return km2.e(i92Var, hrVar, z);
-    }
-
-    public final lr b() {
-        Integer num;
-        String string = this.a.getString("progress", null);
-        List listF = ib0.c;
-        if (string == null || e02.m(string)) {
-            return new lr(jb0.c, listF, Long.MIN_VALUE, 0L, 0);
-        }
-        LinkedHashMap linkedHashMap = new LinkedHashMap();
-        zu0 zu0Var = new zu0(string);
-        int i = 0;
-        long jLongValue = Long.MIN_VALUE;
-        int i2 = 0;
-        long jLongValue2 = 0;
-        while (zu0Var.hasNext()) {
-            String str = (String) zu0Var.next();
-            char[] cArr = new char[1];
-            cArr[i] = '|';
-            List listX = e02.x(str, cArr, i, 6);
-            String str2 = (String) ty.an(listX);
-            if (str2 == null) {
-                zu0Var = zu0Var;
-                i2 = i2;
-                listF = listF;
-                i2 = i2;
-                listF = listF;
-                zu0Var = zu0Var;
+        int iJj = a51.jj((int) (((d - dPow) * ((double) (i2 < 20 ? 60 : 24))) + ((double) i4)), 400, 3000);
+        int iOrdinal = prVar.ordinal();
+        int iC0 = 0;
+        if (iOrdinal == 0) {
+            int iJj2 = a51.jj((i3 - 400) / 100, 0, 30) + 10;
+            if (j <= 0) {
+                iC0 = iJj2;
             } else {
-                int iHashCode = str2.hashCode();
-                if (iHashCode != 98) {
-                    int i3 = i;
-                    if (iHashCode != 100) {
-                        if (iHashCode != 109) {
-                            if (iHashCode != 115) {
-                                zu0Var = zu0Var;
-                                listF = listF;
-                                listF = listF;
-                                zu0Var = zu0Var;
-                            } else if (str2.equals("s") && listX.size() >= 2) {
-                                CharSequence charSequence = (CharSequence) listX.get(1);
-                                char[] cArr2 = new char[1];
-                                cArr2[i3] = ',';
-                                List listX2 = e02.x(charSequence, cArr2, i3, 6);
-                                ArrayList arrayList = new ArrayList();
-                                for (Object obj : listX2) {
-                                    if (!e02.m((String) obj)) {
-                                        arrayList.add(obj);
-                                    }
-                                }
-                                listF = ty.F(3000, arrayList);
-                            }
-                        } else if (str2.equals("m") && listX.size() >= 5) {
-                            Integer num2 = l02.to((String) listX.get(2));
-                            Integer num3 = l02.to((String) listX.get(3));
-                            Integer num4 = l02.to((String) listX.get(4));
-                            String str3 = (String) ty.is(5, listX);
-                            int iIntValue = (str3 == null || (num = l02.to(str3)) == null) ? (num3 != null ? num3.intValue() : 0) / 2 : num.intValue();
-                            if (num2 != null && num3 != null && num4 != null) {
-                                sq0 sq0Var = jr.a;
-                                String str4 = (String) listX.get(1);
-                                str4.getClass();
-                                if (str4.equals("t_opening")) {
-                                    str4 = "t_tactic";
-                                } else {
-                                    String str5 = (String) jr.g.get(str4);
-                                    if (str5 != null) {
-                                        str4 = str5;
-                                    }
-                                }
-                                int iJj = v41.jj(num2.intValue(), 400, 3000);
-                                int iIntValue2 = num3.intValue();
-                                int i4 = iIntValue2 < 0 ? 0 : iIntValue2;
-                                int iIntValue3 = num4.intValue();
-                                if (iIntValue3 < 0) {
-                                    iIntValue3 = 0;
-                                }
-                                int iIntValue4 = num3.intValue();
-                                if (iIntValue4 < 0) {
-                                    iIntValue4 = 0;
-                                }
-                                int iJj2 = v41.jj(iIntValue, 0, iIntValue4);
-                                e41 e41Var = new e41(iJj, i4, iIntValue3, iJj2);
-                                e41 e41Var2 = (e41) linkedHashMap.get(str4);
-                                if (e41Var2 != null) {
-                                    long j = e41Var2.b;
-                                    long j2 = i4;
-                                    long j3 = j + j2;
-                                    e41Var = new e41(v41.jj((int) ((((j2 + 1) * ((long) iJj)) + ((j + 1) * ((long) e41Var2.a))) / (j3 + 2)), 400, 3000), (int) v41.ll(j3, 0L, 2147483647L), (int) v41.ll(((long) e41Var2.c) + ((long) iIntValue3), 0L, 2147483647L), (int) v41.ll(((long) e41Var2.d) + ((long) iJj2), 0L, 2147483647L));
-                                }
-                                linkedHashMap.put(str4, e41Var);
-                            }
-                        }
-                        zu0Var = zu0Var;
-                        i2 = i2;
-                        listF = listF;
-                    } else {
-                        zu0Var = zu0Var;
-                        i2 = i2;
-                        listF = listF;
-                        if (str2.equals("d") && listX.size() >= 3) {
-                            Long lOn = l02.on((String) listX.get(1));
-                            if (lOn != null) {
-                                jLongValue = lOn.longValue();
-                            }
-                            Long lOn2 = l02.on((String) listX.get(2));
-                            jLongValue2 = lOn2 != null ? lOn2.longValue() : 0L;
-                        }
-                    }
-                    i2 = i2;
-                    listF = listF;
-                    zu0Var = zu0Var;
+                double d4 = iJj2;
+                long jJj = (((long) (a51.jj(i3, 400, 3000) - 400)) * 12) + 12000;
+                if (j <= 0 || jJj <= 0) {
+                    d3 = d2;
                 } else {
-                    zu0Var = zu0Var;
-                    i2 = i2;
-                    listF = listF;
-                    if (!str2.equals("b") || listX.size() < 2) {
-                        i2 = i2;
+                    double d5 = j / jJj;
+                    if (d5 <= 0.4d) {
+                        d3 = 1.75d;
+                    } else if (d5 < d2) {
+                        d3 = 1.75d - ((d5 - 0.4d) * 1.25d);
                     } else {
-                        Integer num5 = l02.to((String) listX.get(1));
-                        int iIntValue5 = num5 != null ? num5.intValue() : i2;
-                        i2 = iIntValue5 < 0 ? 0 : iIntValue5;
+                        d3 = d5 <= 2.5d ? d2 - ((d5 - d2) * 0.3333333333333333d) : 0.5d;
                     }
-                    listF = listF;
-                    zu0Var = zu0Var;
+                }
+                iC0 = yr.c0(d4 * d3);
+            }
+            int iLl = (int) a51.ll(((long) i2) + 1, 0L, 2147483647L);
+            int iLl2 = (int) a51.ll(((long) j41VarD.c) + ((long) iC0), 0L, 2147483647L);
+            long j2 = j41VarD.d;
+            if (prVar == prVar2) {
+                i = 1;
+            } else {
+                i = 0;
+            }
+            j41 j41Var = new j41(iJj, iLl, iLl2, (int) a51.ll(j2 + ((long) i), 0L, 2147483647L));
+            arrayList = new ArrayList();
+            for (Object obj : this.b) {
+                if (!zq0.a((String) obj, str2)) {
+                    arrayList.add(obj);
                 }
             }
+            nr nrVarA = a(this, b11.h3(this.a, new dh1(str, j41Var)), uy.F(3000, uy.s(arrayList, str2)), 0L, 0L, 0, 28);
+            return new dh1(nrVarA, new mr(iC0, j41VarD.a, iJj, j41VarD.a(), j41Var.a(), b(), nrVarA.b()));
+        }
+        if (iOrdinal == 1) {
+            iC0 = 4;
+        } else if (iOrdinal != 2) {
+            n40.oo();
+            return null;
+        }
+        int iLl3 = (int) a51.ll(((long) i2) + 1, 0L, 2147483647L);
+        int iLl4 = (int) a51.ll(((long) j41VarD.c) + ((long) iC0), 0L, 2147483647L);
+        long j3 = j41VarD.d;
+        if (prVar == prVar2) {
+            i = 1;
+        } else {
             i = 0;
         }
-        return new lr(linkedHashMap, listF, jLongValue, jLongValue2, i2);
+        j41 j41Var2 = new j41(iJj, iLl3, iLl4, (int) a51.ll(j3 + ((long) i), 0L, 2147483647L));
+        arrayList = new ArrayList();
+        while (r2.hasNext()) {
+            if (!zq0.a((String) obj, str2)) {
+                arrayList.add(obj);
+            }
+        }
+        nr nrVarA2 = a(this, b11.h3(this.a, new dh1(str, j41Var2)), uy.F(3000, uy.s(arrayList, str2)), 0L, 0L, 0, 28);
+        return new dh1(nrVarA2, new mr(iC0, j41VarD.a, iJj, j41VarD.a(), j41Var2.a(), b(), nrVarA2.b()));
     }
 
-    public final void c(lr lrVar, rk0 rk0Var) {
-        lrVar.getClass();
-        List list = lrVar.b;
-        SharedPreferences.Editor editorEdit = this.a.edit();
-        int i = lrVar.e;
-        long j = lrVar.c;
-        StringBuilder sb = new StringBuilder();
-        for (Map.Entry entry : lrVar.a.entrySet()) {
-            String str = (String) entry.getKey();
-            e41 e41Var = (e41) entry.getValue();
-            sb.append("m|");
-            sb.append(str);
-            sb.append('|');
-            sb.append(e41Var.a);
-            sb.append('|');
-            sb.append(e41Var.b);
-            sb.append('|');
-            sb.append(e41Var.c);
-            sb.append('|');
-            sb.append(e41Var.d);
-            sb.append('\n');
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        if (!list.isEmpty()) {
-            sb.append("s|");
-            sb.append(ty.as(list, ",", null, null, null, 62));
-            sb.append('\n');
+        if (!(obj instanceof nr)) {
+            return false;
         }
-        if (j != Long.MIN_VALUE) {
-            sb.append("d|");
-            sb.append(j);
-            sb.append('|');
-            sb.append(lrVar.d);
-            sb.append('\n');
-        }
-        if (i != 0) {
-            sb.append("b|");
-            sb.append(i);
-            sb.append('\n');
-        }
-        SharedPreferences.Editor editorPutString = editorEdit.putString("progress", sb.toString());
-        rk0Var.h(editorPutString);
-        editorPutString.apply();
+        nr nrVar = (nr) obj;
+        return this.a.equals(nrVar.a) && this.b.equals(nrVar.b) && this.c == nrVar.c && this.d == nrVar.d && this.e == nrVar.e;
+    }
+
+    public final int hashCode() {
+        return Integer.hashCode(this.e) + vj0.h(this.d, vj0.h(this.c, vj0.g(this.a.hashCode() * 31, 31, this.b), 31), 31);
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("ChallengeProgress(modes=");
+        sb.append(this.a);
+        sb.append(", seen=");
+        sb.append(this.b);
+        sb.append(", dailyDay=");
+        sb.append(this.c);
+        sb.append(", dailyMs=");
+        sb.append(this.d);
+        sb.append(", bonus=");
+        return vj0.pp(sb, this.e, ")");
     }
 }

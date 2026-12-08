@@ -1,17 +1,50 @@
-.class public abstract Ll81;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final Ll81;
+.super Lrx0;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Lyp0;
 
 
-# direct methods
-.method public static a(Landroid/app/Notification$BigPictureStyle;Landroid/graphics/drawable/Icon;)V
+# virtual methods
+.method public final b()Z
     .locals 0
 
     .line 1
-    invoke-virtual {p0, p1}, Landroid/app/Notification$BigPictureStyle;->bigLargeIcon(Landroid/graphics/drawable/Icon;)Landroid/app/Notification$BigPictureStyle;
+    const/4 p0, 0x1
+
+    .line 2
+    return p0
+.end method
+
+.method public final e()Ll81;
+    .locals 0
+
+    .line 1
+    return-object p0
+.end method
+
+.method public final kk()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    invoke-super {p0}, Lrx0;->toString()Ljava/lang/String;
 
     .line 2
     .line 3
     .line 4
-    return-void
+    move-result-object p0
+
+    .line 5
+    return-object p0
 .end method

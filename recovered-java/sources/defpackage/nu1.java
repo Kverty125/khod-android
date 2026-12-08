@@ -1,18 +1,9 @@
 package defpackage;
 
-import java.util.List;
+import android.widget.AdapterView;
+import android.widget.HorizontalScrollView;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class nu1 {
-    public final int a;
-    public final int b;
-    public final List c;
-
-    public nu1(String str, int i, int i2, List list) {
-        str.getClass();
-        this.a = i;
-        this.b = i2;
-        this.c = list;
-    }
+public abstract class nu1 extends HorizontalScrollView implements AdapterView.OnItemSelectedListener {
 }

@@ -1,35 +1,29 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class zc0 {
-    public final String a;
-    public final String b;
+    public static final zc0 c;
+    public static final zc0 d;
+    public static final /* synthetic */ zc0[] e;
 
-    public zc0(String str, String str2) {
-        str.getClass();
-        this.a = str;
-        this.b = str2;
+    static {
+        zc0 zc0Var = new zc0("EMBEDDED", 0);
+        c = zc0Var;
+        zc0 zc0Var2 = new zc0("EXTERNAL_OEX", 1);
+        d = zc0Var2;
+        zc0[] zc0VarArr = {zc0Var, zc0Var2};
+        e = zc0VarArr;
+        s40.qq(zc0VarArr);
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof zc0)) {
-            return false;
-        }
-        zc0 zc0Var = (zc0) obj;
-        return yq0.a(this.a, zc0Var.a) && yq0.a(this.b, zc0Var.b);
+    public static zc0 valueOf(String str) {
+        return (zc0) Enum.valueOf(zc0.class, str);
     }
 
-    public final int hashCode() {
-        int iHashCode = this.a.hashCode() * 31;
-        String str = this.b;
-        return iHashCode + (str == null ? 0 : str.hashCode());
-    }
-
-    public final String toString() {
-        return fy1.oo("Played(engine=", this.a, ", strength=", this.b, ")");
+    public static zc0[] values() {
+        return (zc0[]) e.clone();
     }
 }

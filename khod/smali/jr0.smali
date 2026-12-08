@@ -1,6 +1,6 @@
 .class public final enum Ljr0;
 .super Ljava/lang/Enum;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # static fields
@@ -10,19 +10,21 @@
 
 .field public static final enum e:Ljr0;
 
-.field public static final synthetic f:[Ljr0;
+.field public static final enum f:Ljr0;
+
+.field public static final synthetic g:[Ljr0;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 5
+    .locals 6
 
     .line 1
     new-instance v0, Ljr0;
 
     .line 2
     .line 3
-    const-string v1, "POSITION"
+    const-string v1, "WRONG"
 
     .line 4
     .line 5
@@ -42,7 +44,7 @@
 
     .line 12
     .line 13
-    const-string v2, "EXERCISE"
+    const-string v2, "ILLEGAL"
 
     .line 14
     .line 15
@@ -62,7 +64,7 @@
 
     .line 22
     .line 23
-    const-string v3, "GAME"
+    const-string v3, "CONTINUE"
 
     .line 24
     .line 25
@@ -78,23 +80,43 @@
 
     .line 30
     .line 31
-    filled-new-array {v0, v1, v2}, [Ljr0;
+    new-instance v3, Ljr0;
 
     .line 32
     .line 33
-    .line 34
-    move-result-object v0
+    const-string v4, "SOLVED"
 
+    .line 34
     .line 35
-    sput-object v0, Ljr0;->f:[Ljr0;
+    const/4 v5, 0x3
 
     .line 36
-    .line 37
-    invoke-static {v0}, Lr40;->qq([Ljava/lang/Enum;)Lhd0;
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 37
     .line 38
     .line 39
+    sput-object v3, Ljr0;->f:Ljr0;
+
     .line 40
+    .line 41
+    filled-new-array {v0, v1, v2, v3}, [Ljr0;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object v0
+
+    .line 45
+    sput-object v0, Ljr0;->g:[Ljr0;
+
+    .line 46
+    .line 47
+    invoke-static {v0}, Ls40;->qq([Ljava/lang/Enum;)Lid0;
+
+    .line 48
+    .line 49
+    .line 50
     return-void
 .end method
 
@@ -125,7 +147,7 @@
     .locals 1
 
     .line 1
-    sget-object v0, Ljr0;->f:[Ljr0;
+    sget-object v0, Ljr0;->g:[Ljr0;
 
     .line 2
     .line 3

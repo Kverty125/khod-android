@@ -1,233 +1,177 @@
-.class public final synthetic Lh80;
+.class public final Lh80;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Lrk0;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final synthetic c:B
+.field public a:Ljava/lang/String;
 
-.field public final synthetic d:Li80;
-
-
-# direct methods
-.method public synthetic constructor <init>(Li80;B)V
-    .locals 0
-
-    .line 1
-    iput-byte p2, p0, Lh80;->c:B
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Lh80;->d:Li80;
-
-    .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
+.field public b:I
 
 
 # virtual methods
-.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 2
+.method public final a(Ljava/lang/String;Ljava/lang/String;Z)Lyh1;
+    .locals 3
 
     .line 1
-    iget-byte v0, p0, Lh80;->c:B
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    const/16 v1, 0xa
-
     .line 4
-    .line 5
-    iget-object p0, p0, Lh80;->d:Li80;
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 5
     .line 6
     .line 7
-    check-cast p1, Ljava/lang/Integer;
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
 
     .line 8
     .line 9
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
-
     .line 10
+    move-result v0
+
     .line 11
+    const/4 v1, 0x0
+
     .line 12
-    move-result p1
+    const-string v2, ""
 
     .line 13
-    packed-switch v0, :pswitch_data_0
-
     .line 14
+    if-eqz v0, :cond_3
+
     .line 15
     .line 16
-    iget-byte p0, p0, Li80;->c:B
+    invoke-static {p1}, Lqq0;->jj(Ljava/lang/String;)I
 
     .line 17
     .line 18
-    mul-int v0, p0, p0
-
     .line 19
+    move-result p1
+
     .line 20
-    add-int/lit8 v0, v0, -0x1
+    invoke-static {p2}, Lqq0;->jj(Ljava/lang/String;)I
 
     .line 21
     .line 22
-    sub-int/2addr v0, p1
-
     .line 23
-    if-ne p0, v1, :cond_0
+    move-result v0
 
     .line 24
+    add-int/lit8 p1, p1, -0x8
+
     .line 25
-    div-int/lit8 p0, v0, 0xa
-
     .line 26
+    if-ge v0, p1, :cond_3
+
     .line 27
-    mul-int/lit8 p0, p0, 0x5
-
     .line 28
-    .line 29
-    rem-int/2addr v0, v1
+    const/16 p1, 0x14
 
+    .line 29
     .line 30
-    div-int/lit8 v0, v0, 0x2
+    if-ge v0, p1, :cond_3
 
     .line 31
     .line 32
-    add-int/2addr v0, p0
+    if-nez p3, :cond_0
 
     .line 33
-    add-int/lit8 v0, v0, 0x1
-
     .line 34
+    sget-object p0, Lyh1;->d:Lyh1;
+
     .line 35
-    invoke-static {v0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
-
     .line 36
-    .line 37
-    .line 38
-    move-result-object p0
+    return-object p0
 
+    .line 37
+    :cond_0
+    iget-object p1, p0, Lh80;->a:Ljava/lang/String;
+
+    .line 38
     .line 39
-    goto :goto_0
+    invoke-virtual {p2, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     .line 40
-    :cond_0
-    rem-int/lit8 p0, v0, 0x8
-
     .line 41
     .line 42
-    add-int/lit8 p0, p0, 0x61
+    move-result p1
 
     .line 43
+    const/4 p3, 0x1
+
     .line 44
-    int-to-char p0, p0
+    if-eqz p1, :cond_1
 
     .line 45
-    div-int/lit8 v0, v0, 0x8
-
     .line 46
-    .line 47
-    rsub-int/lit8 p1, v0, 0x8
+    iget p1, p0, Lh80;->b:I
 
+    .line 47
     .line 48
+    add-int/2addr p3, p1
+
     .line 49
-    invoke-static {p0, p1}, Luj0;->ll(CI)Ljava/lang/String;
+    iput p3, p0, Lh80;->b:I
 
     .line 50
     .line 51
+    goto :goto_0
+
     .line 52
-    move-result-object p0
+    :cond_1
+    iput-object p2, p0, Lh80;->a:Ljava/lang/String;
 
     .line 53
-    :goto_0
-    return-object p0
-
     .line 54
-    :pswitch_0
-    iget-byte p0, p0, Li80;->c:B
+    iput p3, p0, Lh80;->b:I
 
     .line 55
     .line 56
-    if-ne p0, v1, :cond_1
+    :goto_0
+    const/4 p1, 0x3
 
     .line 57
+    if-ge p3, p1, :cond_2
+
     .line 58
-    div-int/lit8 p0, p1, 0xa
-
     .line 59
-    .line 60
-    mul-int/lit8 p0, p0, 0x5
+    sget-object p0, Lyh1;->d:Lyh1;
 
+    .line 60
     .line 61
+    return-object p0
+
     .line 62
-    rem-int/2addr p1, v1
+    :cond_2
+    iput-object v2, p0, Lh80;->a:Ljava/lang/String;
 
     .line 63
-    div-int/lit8 p1, p1, 0x2
-
     .line 64
-    .line 65
-    add-int/2addr p1, p0
+    iput v1, p0, Lh80;->b:I
 
+    .line 65
     .line 66
-    add-int/lit8 p1, p1, 0x1
+    sget-object p0, Lyh1;->e:Lyh1;
 
     .line 67
     .line 68
-    invoke-static {p1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+    return-object p0
 
     .line 69
+    :cond_3
+    iput-object v2, p0, Lh80;->a:Ljava/lang/String;
+
     .line 70
     .line 71
-    move-result-object p0
+    iput v1, p0, Lh80;->b:I
 
     .line 72
-    goto :goto_1
-
     .line 73
-    :cond_1
-    rem-int/lit8 p0, p1, 0x8
+    sget-object p0, Lyh1;->c:Lyh1;
 
     .line 74
     .line 75
-    add-int/lit8 p0, p0, 0x61
-
-    .line 76
-    .line 77
-    int-to-char p0, p0
-
-    .line 78
-    div-int/lit8 p1, p1, 0x8
-
-    .line 79
-    .line 80
-    rsub-int/lit8 p1, p1, 0x8
-
-    .line 81
-    .line 82
-    invoke-static {p0, p1}, Luj0;->ll(CI)Ljava/lang/String;
-
-    .line 83
-    .line 84
-    .line 85
-    move-result-object p0
-
-    .line 86
-    :goto_1
     return-object p0
-
-    .line 87
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

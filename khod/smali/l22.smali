@@ -1,323 +1,324 @@
 .class public final Ll22;
-.super Landroid/view/ActionMode;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final a:Landroid/content/Context;
+.field public final a:Lhc0;
 
-.field public final b:Lm;
+.field public final b:D
+
+.field public final c:Ljava/lang/String;
+
+.field public final d:D
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Lm;)V
+.method public constructor <init>(Lhc0;DLjava/lang/String;D)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Landroid/view/ActionMode;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Ll22;->a:Landroid/content/Context;
+    iput-object p1, p0, Ll22;->a:Lhc0;
 
     .line 5
     .line 6
-    iput-object p2, p0, Ll22;->b:Lm;
+    iput-wide p2, p0, Ll22;->b:D
 
     .line 7
     .line 8
+    iput-object p4, p0, Ll22;->c:Ljava/lang/String;
+
+    .line 9
+    .line 10
+    iput-wide p5, p0, Ll22;->d:D
+
+    .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final finish()V
-    .locals 0
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
 
     .line 1
-    iget-object p0, p0, Ll22;->b:Lm;
+    if-eq p0, p1, :cond_1
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lm;->a()V
+    instance-of v0, p1, Ll22;
 
     .line 4
     .line 5
+    if-eqz v0, :cond_0
+
     .line 6
-    return-void
+    .line 7
+    check-cast p1, Ll22;
+
+    .line 8
+    .line 9
+    iget-object v0, p0, Ll22;->a:Lhc0;
+
+    .line 10
+    .line 11
+    iget-object v1, p1, Ll22;->a:Lhc0;
+
+    .line 12
+    .line 13
+    invoke-virtual {v0, v1}, Lhc0;->equals(Ljava/lang/Object;)Z
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v0
+
+    .line 17
+    if-eqz v0, :cond_0
+
+    .line 18
+    .line 19
+    iget-wide v0, p0, Ll22;->b:D
+
+    .line 20
+    .line 21
+    iget-wide v2, p1, Ll22;->b:D
+
+    .line 22
+    .line 23
+    invoke-static {v0, v1, v2, v3}, Ljava/lang/Double;->compare(DD)I
+
+    .line 24
+    .line 25
+    .line 26
+    move-result v0
+
+    .line 27
+    if-nez v0, :cond_0
+
+    .line 28
+    .line 29
+    iget-object v0, p0, Ll22;->c:Ljava/lang/String;
+
+    .line 30
+    .line 31
+    iget-object v1, p1, Ll22;->c:Ljava/lang/String;
+
+    .line 32
+    .line 33
+    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 34
+    .line 35
+    .line 36
+    move-result v0
+
+    .line 37
+    if-eqz v0, :cond_0
+
+    .line 38
+    .line 39
+    iget-wide v0, p0, Ll22;->d:D
+
+    .line 40
+    .line 41
+    iget-wide p0, p1, Ll22;->d:D
+
+    .line 42
+    .line 43
+    invoke-static {v0, v1, p0, p1}, Ljava/lang/Double;->compare(DD)I
+
+    .line 44
+    .line 45
+    .line 46
+    move-result p0
+
+    .line 47
+    if-eqz p0, :cond_1
+
+    .line 48
+    .line 49
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 50
+    return p0
+
+    .line 51
+    :cond_1
+    const/4 p0, 0x1
+
+    .line 52
+    return p0
 .end method
 
-.method public final getCustomView()Landroid/view/View;
-    .locals 0
+.method public final hashCode()I
+    .locals 4
 
     .line 1
-    iget-object p0, p0, Ll22;->b:Lm;
+    iget-object v0, p0, Ll22;->a:Lhc0;
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lm;->b()Landroid/view/View;
+    invoke-virtual {v0}, Lhc0;->hashCode()I
 
     .line 4
     .line 5
     .line 6
-    move-result-object p0
+    move-result v0
 
     .line 7
-    return-object p0
+    const/16 v1, 0x1f
+
+    .line 8
+    .line 9
+    mul-int/2addr v0, v1
+
+    .line 10
+    iget-wide v2, p0, Ll22;->b:D
+
+    .line 11
+    .line 12
+    invoke-static {v2, v3, v0, v1}, Lty1;->d(DII)I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v0
+
+    .line 16
+    iget-object v2, p0, Ll22;->c:Ljava/lang/String;
+
+    .line 17
+    .line 18
+    invoke-static {v0, v1, v2}, Lvj0;->f(IILjava/lang/String;)I
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v0
+
+    .line 22
+    iget-wide v1, p0, Ll22;->d:D
+
+    .line 23
+    .line 24
+    invoke-static {v1, v2}, Ljava/lang/Double;->hashCode(D)I
+
+    .line 25
+    .line 26
+    .line 27
+    move-result p0
+
+    .line 28
+    add-int/2addr p0, v0
+
+    .line 29
+    return p0
 .end method
 
-.method public final getMenu()Landroid/view/Menu;
-    .locals 2
+.method public final toString()Ljava/lang/String;
+    .locals 3
 
     .line 1
-    new-instance v0, Lm31;
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 2
     .line 3
-    iget-object v1, p0, Ll22;->b:Lm;
+    const-string v1, "Lure(line="
 
     .line 4
     .line 5
-    invoke-virtual {v1}, Lm;->d()Lt21;
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 6
     .line 7
     .line 8
-    move-result-object v1
+    iget-object v1, p0, Ll22;->a:Lhc0;
 
     .line 9
-    iget-object p0, p0, Ll22;->a:Landroid/content/Context;
-
     .line 10
-    .line 11
-    invoke-direct {v0, p0, v1}, Lm31;-><init>(Landroid/content/Context;Lt21;)V
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
+    .line 11
     .line 12
     .line 13
+    const-string v1, ", loss="
+
     .line 14
-    return-object v0
-.end method
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-.method public final getMenuInflater()Landroid/view/MenuInflater;
-    .locals 0
+    .line 16
+    .line 17
+    .line 18
+    iget-wide v1, p0, Ll22;->b:D
 
-    .line 1
-    iget-object p0, p0, Ll22;->b:Lm;
+    .line 19
+    .line 20
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
 
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Lm;->e()Landroid/view/MenuInflater;
+    .line 21
+    .line 22
+    .line 23
+    const-string v1, ", natural="
 
-    .line 4
-    .line 5
-    .line 6
+    .line 24
+    .line 25
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    .line 28
+    iget-object v1, p0, Ll22;->c:Ljava/lang/String;
+
+    .line 29
+    .line 30
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 31
+    .line 32
+    .line 33
+    const-string v1, ", gain="
+
+    .line 34
+    .line 35
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 36
+    .line 37
+    .line 38
+    iget-wide v1, p0, Ll22;->d:D
+
+    .line 39
+    .line 40
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
+
+    .line 41
+    .line 42
+    .line 43
+    const-string p0, ")"
+
+    .line 44
+    .line 45
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 46
+    .line 47
+    .line 48
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 49
+    .line 50
+    .line 51
     move-result-object p0
 
-    .line 7
+    .line 52
     return-object p0
-.end method
-
-.method public final getSubtitle()Ljava/lang/CharSequence;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ll22;->b:Lm;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Lm;->f()Ljava/lang/CharSequence;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    return-object p0
-.end method
-
-.method public final getTag()Ljava/lang/Object;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ll22;->b:Lm;
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lm;->c:Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    return-object p0
-.end method
-
-.method public final getTitle()Ljava/lang/CharSequence;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ll22;->b:Lm;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Lm;->h()Ljava/lang/CharSequence;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    return-object p0
-.end method
-
-.method public final getTitleOptionalHint()Z
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ll22;->b:Lm;
-
-    .line 2
-    .line 3
-    iget-boolean p0, p0, Lm;->d:Z
-
-    .line 4
-    .line 5
-    return p0
-.end method
-
-.method public final invalidate()V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ll22;->b:Lm;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Lm;->ii()V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final isTitleOptional()Z
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ll22;->b:Lm;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Lm;->jj()Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    return p0
-.end method
-
-.method public final setCustomView(Landroid/view/View;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ll22;->b:Lm;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1}, Lm;->kk(Landroid/view/View;)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final setSubtitle(I)V
-    .locals 0
-
-    .line 7
-    iget-object p0, p0, Ll22;->b:Lm;
-
-    invoke-virtual {p0, p1}, Lm;->ll(I)V
-
-    return-void
-.end method
-
-.method public final setSubtitle(Ljava/lang/CharSequence;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ll22;->b:Lm;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1}, Lm;->mm(Ljava/lang/CharSequence;)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final setTag(Ljava/lang/Object;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ll22;->b:Lm;
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Lm;->c:Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    return-void
-.end method
-
-.method public final setTitle(I)V
-    .locals 0
-
-    .line 7
-    iget-object p0, p0, Ll22;->b:Lm;
-
-    invoke-virtual {p0, p1}, Lm;->nn(I)V
-
-    return-void
-.end method
-
-.method public final setTitle(Ljava/lang/CharSequence;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ll22;->b:Lm;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1}, Lm;->oo(Ljava/lang/CharSequence;)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final setTitleOptionalHint(Z)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ll22;->b:Lm;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1}, Lm;->pp(Z)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
 .end method

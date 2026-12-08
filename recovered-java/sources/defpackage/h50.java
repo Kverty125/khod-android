@@ -1,64 +1,40 @@
 package defpackage;
 
-import java.util.HashMap;
-import java.util.List;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class h50 implements fu0 {
-    public final /* synthetic */ byte c;
-    public final Object d;
-    public final Object e;
+public abstract /* synthetic */ class h50 {
+    public static final /* synthetic */ int[] a;
 
-    public h50(Object obj) {
-        this.c = (byte) 2;
-        this.d = obj;
-        ix ixVar = ix.c;
-        Class<?> cls = obj.getClass();
-        gx gxVar = (gx) ixVar.a.get(cls);
-        this.e = gxVar == null ? ixVar.a(cls, null) : gxVar;
-    }
-
-    @Override // defpackage.fu0
-    public final void g(iu0 iu0Var, au0 au0Var) {
-        byte b = this.c;
-        Object obj = this.d;
-        Object obj2 = this.e;
-        switch (b) {
-            case 0:
-                f50 f50Var = (f50) obj;
-                int i = g50.a[au0Var.ordinal()];
-                if (i == 3) {
-                    f50Var.f(iu0Var);
-                } else if (i == 4) {
-                    f50Var.a(iu0Var);
-                } else if (i == 6) {
-                    f50Var.e(iu0Var);
-                } else if (i == 7) {
-                    m40.qq("ON_ANY must not been send by anybody");
-                }
-                fu0 fu0Var = (fu0) obj2;
-                if (fu0Var != null) {
-                    fu0Var.g(iu0Var, au0Var);
-                }
-                break;
-            case 1:
-                if (au0Var == au0.ON_START) {
-                    ((ku0) obj).f(this);
-                    ((r4) obj2).f();
-                }
-                break;
-            default:
-                HashMap map = ((gx) obj2).a;
-                gx.a((List) map.get(au0Var), iu0Var, au0Var, obj);
-                gx.a((List) map.get(au0.ON_ANY), iu0Var, au0Var, obj);
-                break;
+    static {
+        int[] iArr = new int[du0.values().length];
+        try {
+            iArr[du0.ON_CREATE.ordinal()] = 1;
+        } catch (NoSuchFieldError unused) {
         }
-    }
-
-    public /* synthetic */ h50(Object obj, Object obj2, byte b) {
-        this.c = b;
-        this.d = obj;
-        this.e = obj2;
+        try {
+            iArr[du0.ON_START.ordinal()] = 2;
+        } catch (NoSuchFieldError unused2) {
+        }
+        try {
+            iArr[du0.ON_RESUME.ordinal()] = 3;
+        } catch (NoSuchFieldError unused3) {
+        }
+        try {
+            iArr[du0.ON_PAUSE.ordinal()] = 4;
+        } catch (NoSuchFieldError unused4) {
+        }
+        try {
+            iArr[du0.ON_STOP.ordinal()] = 5;
+        } catch (NoSuchFieldError unused5) {
+        }
+        try {
+            iArr[du0.ON_DESTROY.ordinal()] = 6;
+        } catch (NoSuchFieldError unused6) {
+        }
+        try {
+            iArr[du0.ON_ANY.ordinal()] = 7;
+        } catch (NoSuchFieldError unused7) {
+        }
+        a = iArr;
     }
 }

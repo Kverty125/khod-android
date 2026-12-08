@@ -1,22 +1,18 @@
 .class public final Lei1;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public a:J
+.field public final a:Ljava/lang/String;
 
-.field public b:J
+.field public final b:Luj;
 
-.field public c:Ljava/util/List;
-
-.field public d:Ljava/util/List;
-
-.field public e:J
+.field public final c:Lhk0;
 
 
 # direct methods
-.method public constructor <init>(JJLjava/util/List;Ljava/util/List;J)V
+.method public constructor <init>(Ljava/lang/String;Luj;Lhk0;)V
     .locals 0
 
     .line 1
@@ -25,25 +21,17 @@
     .line 2
     .line 3
     .line 4
-    iput-wide p1, p0, Lei1;->a:J
+    iput-object p1, p0, Lei1;->a:Ljava/lang/String;
 
     .line 5
     .line 6
-    iput-wide p3, p0, Lei1;->b:J
+    iput-object p2, p0, Lei1;->b:Luj;
 
     .line 7
     .line 8
-    iput-object p5, p0, Lei1;->c:Ljava/util/List;
+    iput-object p3, p0, Lei1;->c:Lhk0;
 
     .line 9
     .line 10
-    iput-object p6, p0, Lei1;->d:Ljava/util/List;
-
-    .line 11
-    .line 12
-    iput-wide p7, p0, Lei1;->e:J
-
-    .line 13
-    .line 14
     return-void
 .end method

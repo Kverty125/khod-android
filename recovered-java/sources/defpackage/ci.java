@@ -1,27 +1,17 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract /* synthetic */ class ci {
-    public static final /* synthetic */ int[] a;
+public final class ci {
+    public final String a;
+    public final int b;
+    public final int c;
+    public final float d;
 
-    static {
-        int[] iArr = new int[hp0.values().length];
-        try {
-            hp0 hp0Var = hp0.c;
-            iArr[0] = 1;
-        } catch (NoSuchFieldError unused) {
-        }
-        try {
-            hp0 hp0Var2 = hp0.c;
-            iArr[1] = 2;
-        } catch (NoSuchFieldError unused2) {
-        }
-        try {
-            hp0 hp0Var3 = hp0.c;
-            iArr[2] = 3;
-        } catch (NoSuchFieldError unused3) {
-        }
-        a = iArr;
+    public ci(float f, int i, int i2, String str) {
+        this.a = str;
+        this.b = i;
+        this.c = i2;
+        this.d = f;
     }
 }

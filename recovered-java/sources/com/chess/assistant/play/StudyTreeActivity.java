@@ -9,6 +9,7 @@ import android.text.method.LinkMovementMethod;
 import android.text.style.BackgroundColorSpan;
 import android.text.style.ImageSpan;
 import android.text.style.StyleSpan;
+import android.view.View;
 import android.widget.Button;
 import android.widget.FrameLayout;
 import android.widget.LinearLayout;
@@ -17,79 +18,79 @@ import android.widget.TextView;
 import android.widget.Toast;
 import androidx.activity.EdgeToEdge;
 import com.aero.khod.R;
-import defpackage.de2;
-import defpackage.di;
-import defpackage.dw0;
-import defpackage.e02;
+import defpackage.a22;
+import defpackage.a51;
+import defpackage.a9;
+import defpackage.ao2;
+import defpackage.b12;
+import defpackage.bb2;
+import defpackage.c12;
+import defpackage.c22;
+import defpackage.dh1;
+import defpackage.e42;
 import defpackage.e61;
-import defpackage.gk0;
-import defpackage.gn2;
+import defpackage.ff2;
+import defpackage.fi;
 import defpackage.gw0;
-import defpackage.i12;
-import defpackage.i61;
-import defpackage.ib0;
-import defpackage.iw0;
-import defpackage.j12;
+import defpackage.hk0;
+import defpackage.j61;
 import defpackage.jb0;
-import defpackage.jv1;
-import defpackage.k12;
-import defpackage.k3;
-import defpackage.ka2;
-import defpackage.kw0;
-import defpackage.l02;
-import defpackage.l4;
-import defpackage.l80;
-import defpackage.le2;
+import defpackage.jw0;
+import defpackage.kb0;
+import defpackage.kk2;
+import defpackage.l3;
 import defpackage.lw0;
-import defpackage.m02;
-import defpackage.m12;
-import defpackage.m40;
+import defpackage.m4;
+import defpackage.m72;
+import defpackage.m80;
+import defpackage.n40;
 import defpackage.n61;
-import defpackage.nl;
-import defpackage.o32;
-import defpackage.o61;
-import defpackage.or1;
-import defpackage.pr1;
-import defpackage.q2;
-import defpackage.qj2;
-import defpackage.ty;
-import defpackage.uj0;
-import defpackage.um0;
+import defpackage.nw0;
+import defpackage.o62;
+import defpackage.ow0;
+import defpackage.pl;
+import defpackage.qc2;
+import defpackage.qv1;
+import defpackage.r2;
+import defpackage.s61;
+import defpackage.t61;
+import defpackage.u02;
+import defpackage.ur1;
 import defpackage.uy;
-import defpackage.v41;
-import defpackage.vl0;
-import defpackage.w62;
-import defpackage.wr;
-import defpackage.y4;
-import defpackage.y52;
-import defpackage.y8;
-import defpackage.yg1;
-import defpackage.yq0;
-import defpackage.z51;
-import defpackage.zb2;
+import defpackage.vj0;
+import defpackage.vm0;
+import defpackage.vr1;
+import defpackage.vy;
+import defpackage.wl0;
+import defpackage.xe2;
+import defpackage.y12;
+import defpackage.yr;
+import defpackage.z12;
+import defpackage.z4;
+import defpackage.zq0;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 import java.util.WeakHashMap;
 import java.util.regex.Pattern;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class StudyTreeActivity extends l4 {
+public final class StudyTreeActivity extends m4 {
     public static final /* synthetic */ int d2 = 0;
-    public e61 a1;
-    public vl0 a2;
-    public um0 a3;
-    public z51 b1;
-    public di b2;
+    public j61 a1;
+    public wl0 a2;
+    public vm0 a3;
+    public e61 b1;
+    public fi b2;
     public TextView b3;
     public TextView c0;
-    public n61 c1;
+    public s61 c1;
     public boolean c2;
     public boolean d0;
-    public List b0 = ib0.c;
-    public final o32 c3 = new o32(new i12(this, 0));
-    public final o32 d1 = new o32(new i12(this, 8));
+    public List b0 = jb0.c;
+    public final e42 c3 = new e42(new y12(this, 0));
+    public final e42 d1 = new e42(new y12(this, 8));
 
     public static String b1(String str) {
         if (str == null) {
@@ -99,7 +100,7 @@ public final class StudyTreeActivity extends l4 {
         patternCompile.getClass();
         String strReplaceAll = patternCompile.matcher(str).replaceAll("");
         strReplaceAll.getClass();
-        String string = e02.K(strReplaceAll).toString();
+        String string = u02.K(strReplaceAll).toString();
         if (string == null || string.length() <= 0) {
             return null;
         }
@@ -121,7 +122,7 @@ public final class StudyTreeActivity extends l4 {
             case 6:
                 return "?!";
             default:
-                return uj0.nn("$", i);
+                return vj0.nn("$", i);
         }
     }
 
@@ -134,9 +135,9 @@ public final class StudyTreeActivity extends l4 {
     /* JADX WARN: Code duplicated, block: B:43:0x0144 A[LOOP:3: B:41:0x013e->B:43:0x0144, LOOP_END] */
     /* JADX WARN: Code duplicated, block: B:46:0x0198 A[LOOP:0: B:3:0x0014->B:46:0x0198, LOOP_END] */
     /* JADX WARN: Code duplicated, block: B:53:0x01a7 A[EDGE_INSN: B:53:0x01a7->B:48:0x01a7 BREAK  A[LOOP:0: B:3:0x0014->B:46:0x0198], SYNTHETIC] */
-    public static final void yy(kw0 kw0Var, int i, int i2, SpannableStringBuilder spannableStringBuilder, StudyTreeActivity studyTreeActivity, List list, List list2, int i3, int i4, int i5) {
+    public static final void yy(nw0 nw0Var, int i, int i2, SpannableStringBuilder spannableStringBuilder, StudyTreeActivity studyTreeActivity, List list, List list2, int i3, int i4, int i5) {
         int i6;
-        kw0 kw0Var2;
+        nw0 nw0Var2;
         Object next;
         String str;
         String string;
@@ -160,29 +161,29 @@ public final class StudyTreeActivity extends l4 {
         while (true) {
             if (!it2.hasNext()) {
                 i6 = i12;
-                kw0Var2 = kw0Var;
+                nw0Var2 = nw0Var;
                 break;
             }
             int i13 = i11 + 1;
-            ka2 ka2Var = (ka2) it2.next();
+            bb2 bb2Var = (bb2) it2.next();
             int i14 = i4 + i11;
-            ArrayList arrayListS = ty.s(list2, Integer.valueOf(i3));
+            ArrayList arrayListS = uy.s(list2, Integer.valueOf(i3));
             ArrayList arrayList2 = new ArrayList(i11);
             for (int i15 = i10; i15 < i11; i15++) {
                 arrayList2.add(0);
             }
-            ArrayList arrayListR = ty.r(arrayListS, arrayList2);
-            Iterator it3 = kw0Var.e().iterator();
+            ArrayList arrayListR = uy.r(arrayListS, arrayList2);
+            Iterator it3 = nw0Var.e().iterator();
             do {
                 if (!it3.hasNext()) {
                     next = null;
                     break;
                 }
                 next = it3.next();
-            } while (!yq0.a(((lw0) next).a, ka2Var.a));
-            lw0 lw0Var = (lw0) next;
-            if (lw0Var == null || (str = lw0Var.c) == null) {
-                str = ka2Var.a;
+            } while (!zq0.a(((ow0) next).a, bb2Var.a));
+            ow0 ow0Var = (ow0) next;
+            if (ow0Var == null || (str = ow0Var.c) == null) {
+                str = bb2Var.a;
             }
             int i16 = i2 + i14;
             int i17 = (i16 / 2) + i;
@@ -195,15 +196,15 @@ public final class StudyTreeActivity extends l4 {
                     string = "";
                 }
                 length = spannableStringBuilder.length();
-                spannableStringBuilder.append((CharSequence) string).append((CharSequence) str).append((CharSequence) ty.as(ka2Var.b, "", null, null, new jv1(studyTreeActivity, (byte) 7), 30));
+                spannableStringBuilder.append((CharSequence) string).append((CharSequence) str).append((CharSequence) uy.as(bb2Var.b, "", null, null, new qv1(studyTreeActivity, (byte) 7), 30));
                 length2 = spannableStringBuilder.length();
-                spannableStringBuilder.setSpan(new m12(studyTreeActivity, arrayListR), length, length2, 33);
+                spannableStringBuilder.setSpan(new c22(studyTreeActivity, arrayListR), length, length2, 33);
                 if (arrayListR.equals(studyTreeActivity.b0)) {
                     spannableStringBuilder.setSpan(new StyleSpan(1), length, length2, 33);
                     spannableStringBuilder.setSpan(new BackgroundColorSpan(1430031871), length, length2, 33);
                 }
                 spannableStringBuilder.append(' ');
-                strB1 = b1(ka2Var.c);
+                strB1 = b1(bb2Var.c);
                 if (strB1 != null) {
                     int length3 = spannableStringBuilder.length();
                     spannableStringBuilder.append("{").append((CharSequence) strB1).append("} ");
@@ -215,34 +216,34 @@ public final class StudyTreeActivity extends l4 {
                 if (i11 == 0) {
                     listR = list2;
                 } else {
-                    ArrayList arrayListS2 = ty.s(list2, Integer.valueOf(i3));
+                    ArrayList arrayListS2 = uy.s(list2, Integer.valueOf(i3));
                     i7 = i11 - 1;
                     arrayList = new ArrayList(i7);
                     for (i8 = 0; i8 < i7; i8++) {
                         arrayList.add(0);
                     }
-                    listR = ty.r(arrayListS2, arrayList);
+                    listR = uy.r(arrayListS2, arrayList);
                 }
-                it = ka2Var.e.iterator();
+                it = bb2Var.e.iterator();
                 z2 = z;
                 i9 = 0;
                 while (it.hasNext()) {
                     int i18 = i9 + 1;
                     List list3 = (List) it.next();
                     int i19 = i5 + 1;
-                    spannableStringBuilder.append("\n").append((CharSequence) m02.so("    ", i19)).append("( ");
-                    yy(kw0Var, i, i2, spannableStringBuilder, studyTreeActivity, list3, listR, i18, i14, i19);
-                    spannableStringBuilder.append(")\n").append((CharSequence) m02.so("    ", i5));
+                    spannableStringBuilder.append("\n").append((CharSequence) c12.so("    ", i19)).append("( ");
+                    yy(nw0Var, i, i2, spannableStringBuilder, studyTreeActivity, list3, listR, i18, i14, i19);
+                    spannableStringBuilder.append(")\n").append((CharSequence) c12.so("    ", i5));
                     studyTreeActivity = studyTreeActivity;
                     i9 = i18;
                     i12 = i12;
-                    ka2Var = ka2Var;
+                    bb2Var = bb2Var;
                     it = it;
                     z2 = true;
                 }
                 i6 = i12;
-                kw0Var2 = kw0Var;
-                if (kw0Var2.g(ka2Var.a)) {
+                nw0Var2 = nw0Var;
+                if (nw0Var2.g(bb2Var.a)) {
                     break;
                 }
                 i12 = i6 + 1;
@@ -256,15 +257,15 @@ public final class StudyTreeActivity extends l4 {
             sb.append(str2);
             string = sb.toString();
             length = spannableStringBuilder.length();
-            spannableStringBuilder.append((CharSequence) string).append((CharSequence) str).append((CharSequence) ty.as(ka2Var.b, "", null, null, new jv1(studyTreeActivity, (byte) 7), 30));
+            spannableStringBuilder.append((CharSequence) string).append((CharSequence) str).append((CharSequence) uy.as(bb2Var.b, "", null, null, new qv1(studyTreeActivity, (byte) 7), 30));
             length2 = spannableStringBuilder.length();
-            spannableStringBuilder.setSpan(new m12(studyTreeActivity, arrayListR), length, length2, 33);
+            spannableStringBuilder.setSpan(new c22(studyTreeActivity, arrayListR), length, length2, 33);
             if (arrayListR.equals(studyTreeActivity.b0)) {
                 spannableStringBuilder.setSpan(new StyleSpan(1), length, length2, 33);
                 spannableStringBuilder.setSpan(new BackgroundColorSpan(1430031871), length, length2, 33);
             }
             spannableStringBuilder.append(' ');
-            strB1 = b1(ka2Var.c);
+            strB1 = b1(bb2Var.c);
             if (strB1 != null) {
                 int length4 = spannableStringBuilder.length();
                 spannableStringBuilder.append("{").append((CharSequence) strB1).append("} ");
@@ -276,34 +277,34 @@ public final class StudyTreeActivity extends l4 {
             if (i11 == 0) {
                 listR = list2;
             } else {
-                ArrayList arrayListS3 = ty.s(list2, Integer.valueOf(i3));
+                ArrayList arrayListS3 = uy.s(list2, Integer.valueOf(i3));
                 i7 = i11 - 1;
                 arrayList = new ArrayList(i7);
                 while (i8 < i7) {
                     arrayList.add(0);
                 }
-                listR = ty.r(arrayListS3, arrayList);
+                listR = uy.r(arrayListS3, arrayList);
             }
-            it = ka2Var.e.iterator();
+            it = bb2Var.e.iterator();
             z2 = z;
             i9 = 0;
             while (it.hasNext()) {
                 int i110 = i9 + 1;
                 List list4 = (List) it.next();
                 int i111 = i5 + 1;
-                spannableStringBuilder.append("\n").append((CharSequence) m02.so("    ", i111)).append("( ");
-                yy(kw0Var, i, i2, spannableStringBuilder, studyTreeActivity, list4, listR, i110, i14, i111);
-                spannableStringBuilder.append(")\n").append((CharSequence) m02.so("    ", i5));
+                spannableStringBuilder.append("\n").append((CharSequence) c12.so("    ", i111)).append("( ");
+                yy(nw0Var, i, i2, spannableStringBuilder, studyTreeActivity, list4, listR, i110, i14, i111);
+                spannableStringBuilder.append(")\n").append((CharSequence) c12.so("    ", i5));
                 studyTreeActivity = studyTreeActivity;
                 i9 = i110;
                 i12 = i12;
-                ka2Var = ka2Var;
+                bb2Var = bb2Var;
                 it = it;
                 z2 = true;
             }
             i6 = i12;
-            kw0Var2 = kw0Var;
-            if (kw0Var2.g(ka2Var.a)) {
+            nw0Var2 = nw0Var;
+            if (nw0Var2.g(bb2Var.a)) {
                 break;
                 break;
             } else {
@@ -313,71 +314,71 @@ public final class StudyTreeActivity extends l4 {
             }
         }
         for (int i20 = 0; i20 < i6; i20++) {
-            kw0Var2.f();
+            nw0Var2.f();
         }
     }
 
     /* JADX WARN: Code duplicated, block: B:34:0x006e  */
     /* JADX WARN: Code duplicated, block: B:61:0x00d2  */
     public final void a0() {
-        i61 i61Var;
+        n61 n61Var;
         String strG;
         int i;
         String strAs;
         Integer num;
-        l80 l80Var;
+        m80 m80Var;
         List list;
-        y52 y52Var;
-        k3 k3Var;
+        o62 o62Var;
+        l3 l3Var;
         String str;
-        n61 n61Var;
+        s61 s61Var;
         Object next;
-        um0 um0Var = this.a3;
-        if (um0Var == null) {
-            yq0.d2("tree");
+        vm0 vm0Var = this.a3;
+        if (vm0Var == null) {
+            zq0.d2("tree");
             throw null;
         }
-        ka2 ka2VarH = um0Var.h(this.b0);
-        um0 um0Var2 = this.a3;
-        if (um0Var2 == null) {
-            yq0.d2("tree");
+        bb2 bb2VarH = vm0Var.h(this.b0);
+        vm0 vm0Var2 = this.a3;
+        if (vm0Var2 == null) {
+            zq0.d2("tree");
             throw null;
         }
-        boolean zE = um0Var2.e(this.b0);
+        boolean zE = vm0Var2.e(this.b0);
         int size = this.b0.size();
         int i2 = size - 1;
-        if (!zE || i2 < 0 || (n61Var = this.c1) == null) {
-            i61Var = null;
+        if (!zE || i2 < 0 || (s61Var = this.c1) == null) {
+            n61Var = null;
         } else {
-            vl0 vl0Var = this.a2;
-            if (vl0Var == null) {
-                yq0.d2("record");
+            wl0 wl0Var = this.a2;
+            if (wl0Var == null) {
+                zq0.d2("record");
                 throw null;
             }
-            Iterator it = n61Var.a(vl0Var).e.iterator();
+            Iterator it = s61Var.a(wl0Var).e.iterator();
             do {
                 if (!it.hasNext()) {
                     next = null;
                     break;
                 }
                 next = it.next();
-            } while (((i61) next).a != i2);
-            i61Var = (i61) next;
+            } while (((n61) next).a != i2);
+            n61Var = (n61) next;
         }
-        if (i61Var == null || (k3Var = i61Var.f) == null || (str = k3Var.b) == null) {
+        if (n61Var == null || (l3Var = n61Var.f) == null || (str = l3Var.b) == null) {
             strG = null;
         } else {
             if (str.equals("unknown")) {
                 str = null;
             }
             if (str != null) {
-                strG = wr.g(this, str, str);
+                strG = yr.g(this, str, str);
             } else {
                 strG = null;
             }
         }
-        String strD = (i61Var == null || (y52Var = i61Var.g) == null) ? null : w62.d(this, y52Var, size);
-        if (ka2VarH == null) {
+        String strD = (n61Var == null || (o62Var = n61Var.g) == null) ? null : m72.d(this, o62Var, size);
+        if (bb2VarH == null) {
             i = R.string.tree_at_start;
         } else {
             i = zE ? R.string.tree_game_line : R.string.tree_variation;
@@ -386,128 +387,128 @@ public final class StudyTreeActivity extends l4 {
         string.getClass();
         TextView textView = this.c0;
         if (textView == null) {
-            yq0.d2("info");
+            zq0.d2("info");
             throw null;
         }
-        String strAs2 = ty.as(y8.to(new String[]{strG, strD}), ": ", null, null, null, 62);
+        String strAs2 = uy.as(a9.to(new String[]{strG, strD}), ": ", null, null, null, 62);
         if (strAs2.length() <= 0) {
             strAs2 = null;
         }
         byte b = 6;
-        if (ka2VarH == null || (list = ka2VarH.b) == null) {
+        if (bb2VarH == null || (list = bb2VarH.b) == null) {
             strAs = null;
         } else {
             List list2 = !list.isEmpty() ? list : null;
             if (list2 != null) {
-                strAs = ty.as(list2, " ", null, null, new jv1(this, b), 30);
+                strAs = uy.as(list2, " ", null, null, new qv1(this, b), 30);
             } else {
                 strAs = null;
             }
         }
-        textView.setText(ty.as(y8.to(new String[]{string, strAs2, strAs, b1(ka2VarH != null ? ka2VarH.c : null)}), "\n", null, null, null, 62));
+        textView.setText(uy.as(a9.to(new String[]{string, strAs2, strAs, b1(bb2VarH != null ? bb2VarH.c : null)}), "\n", null, null, null, 62));
         TextView textView2 = this.b3;
         if (textView2 == null) {
-            yq0.d2("movesView");
+            zq0.d2("movesView");
             throw null;
         }
         SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder();
-        kw0 kw0VarA2 = a2();
-        iw0 iw0Var = kw0VarA2 instanceof iw0 ? (iw0) kw0VarA2 : null;
+        nw0 nw0VarA2 = a2();
+        lw0 lw0Var = nw0VarA2 instanceof lw0 ? (lw0) nw0VarA2 : null;
         int iIntValue = 1;
-        int i3 = kw0VarA2.ii() == ((iw0Var == null || (l80Var = iw0Var.a) == null) ? false : l80Var.h) ? 0 : 1;
-        if (kw0VarA2 instanceof dw0) {
-            vl0 vl0Var2 = this.a2;
-            if (vl0Var2 == null) {
-                yq0.d2("record");
+        int i3 = nw0VarA2.ii() == ((lw0Var == null || (m80Var = lw0Var.a) == null) ? false : m80Var.h) ? 0 : 1;
+        if (nw0VarA2 instanceof gw0) {
+            wl0 wl0Var2 = this.a2;
+            if (wl0Var2 == null) {
+                zq0.d2("record");
                 throw null;
             }
-            String str2 = (String) ty.is(5, e02.x(vl0Var2.d, new char[]{' '}, 0, 6));
-            if (str2 != null && (num = l02.to(str2)) != null) {
+            String str2 = (String) uy.is(5, u02.x(wl0Var2.d, new char[]{' '}, 0, 6));
+            if (str2 != null && (num = b12.to(str2)) != null) {
                 iIntValue = num.intValue();
             }
         }
-        um0 um0Var3 = this.a3;
-        if (um0Var3 == null) {
-            yq0.d2("tree");
+        vm0 vm0Var3 = this.a3;
+        if (vm0Var3 == null) {
+            zq0.d2("tree");
             throw null;
         }
-        String strB1 = b1(um0Var3.a);
+        String strB1 = b1(vm0Var3.a);
         if (strB1 != null) {
             spannableStringBuilder.append((CharSequence) strB1).append((CharSequence) "\n");
         }
-        um0 um0Var4 = this.a3;
-        if (um0Var4 != null) {
-            if (!um0Var4.b.isEmpty()) {
-                um0 um0Var5 = this.a3;
-                if (um0Var5 != null) {
-                    yy(kw0VarA2, iIntValue, i3, spannableStringBuilder, this, um0Var5.b, ib0.c, 0, 0, 0);
+        vm0 vm0Var4 = this.a3;
+        if (vm0Var4 != null) {
+            if (!vm0Var4.b.isEmpty()) {
+                vm0 vm0Var5 = this.a3;
+                if (vm0Var5 != null) {
+                    yy(nw0VarA2, iIntValue, i3, spannableStringBuilder, this, vm0Var5.b, jb0.c, 0, 0, 0);
                 }
             }
             textView2.setText(spannableStringBuilder);
-            z51 z51Var = this.b1;
-            if (z51Var != null) {
-                z51Var.h();
+            e61 e61Var = this.b1;
+            if (e61Var != null) {
+                e61Var.h();
                 return;
             } else {
-                yq0.d2("board");
+                zq0.d2("board");
                 throw null;
             }
         }
-        yq0.d2("tree");
+        zq0.d2("tree");
         throw null;
     }
 
-    public final boolean a1(um0 um0Var) {
-        Object or1Var;
-        Object or1Var2;
+    public final boolean a1(vm0 vm0Var) {
+        Object ur1Var;
+        Object ur1Var2;
         try {
-            vl0 vl0Var = this.a2;
-            if (vl0Var == null) {
-                yq0.d2("record");
+            wl0 wl0Var = this.a2;
+            if (wl0Var == null) {
+                zq0.d2("record");
                 throw null;
             }
             long jCurrentTimeMillis = System.currentTimeMillis();
-            um0Var.getClass();
-            if (!um0Var.d().equals(vl0Var.e)) {
+            vm0Var.getClass();
+            if (!vm0Var.d().equals(wl0Var.e)) {
                 throw new IllegalArgumentException("Failed requirement.");
             }
-            vl0 vl0VarA = vl0.a(vl0Var, null, null, 0, 0, 0, null, null, 0L, null, null, null, null, qj2.b2(um0Var), jCurrentTimeMillis, null, null, null, null, 0, 4091903);
-            um0Var.kk(vl0VarA);
-            or1Var = vl0VarA;
-            if (pr1.a(or1Var) != null) {
+            wl0 wl0VarA = wl0.a(wl0Var, null, null, 0, 0, 0, null, null, 0L, null, null, null, null, kk2.b2(vm0Var), jCurrentTimeMillis, null, null, null, null, 0, 4091903);
+            vm0Var.kk(wl0VarA);
+            ur1Var = wl0VarA;
+            if (vr1.a(ur1Var) != null) {
                 b0(R.string.native_invalid);
                 return false;
             }
-            vl0 vl0Var2 = (vl0) or1Var;
+            wl0 wl0Var2 = (wl0) ur1Var;
             try {
-                e61 e61Var = this.a1;
-                if (e61Var == null) {
-                    yq0.d2("store");
+                j61 j61Var = this.a1;
+                if (j61Var == null) {
+                    zq0.d2("store");
                     throw null;
                 }
-                e61Var.e(vl0Var2);
-                or1Var2 = zb2.a;
-                if (or1Var2 instanceof or1) {
+                j61Var.e(wl0Var2);
+                ur1Var2 = qc2.a;
+                if (ur1Var2 instanceof ur1) {
                     b0(R.string.native_save_failed);
                     return false;
                 }
-                this.a2 = vl0Var2;
-                this.a3 = um0Var;
+                this.a2 = wl0Var2;
+                this.a3 = vm0Var;
                 return true;
             } catch (Throwable th) {
-                or1Var2 = new or1(th);
+                ur1Var2 = new ur1(th);
             }
         } catch (Throwable th2) {
-            or1Var = new or1(th2);
+            ur1Var = new ur1(th2);
         }
     }
 
-    public final kw0 a2() {
-        vl0 vl0Var = this.a2;
-        if (vl0Var != null) {
-            return vl0.a(vl0Var, null, ib0.c, 0, 0, 0, null, null, 0L, null, null, null, null, null, 0L, null, null, null, null, 0, 4151279).c();
+    public final nw0 a2() {
+        wl0 wl0Var = this.a2;
+        if (wl0Var != null) {
+            return wl0.a(wl0Var, null, jb0.c, 0, 0, 0, null, null, 0L, null, null, null, null, null, 0L, null, null, null, null, 0, 4151279).c();
         }
-        yq0.d2("record");
+        zq0.d2("record");
         throw null;
     }
 
@@ -519,12 +520,12 @@ public final class StudyTreeActivity extends l4 {
         return textView;
     }
 
-    @Override // defpackage.l4, android.app.Activity, android.view.ContextThemeWrapper, android.content.ContextWrapper
+    @Override // defpackage.m4, android.app.Activity, android.view.ContextThemeWrapper, android.content.ContextWrapper
     public final void attachBaseContext(Context context) {
         context.getClass();
         int i = context.getSharedPreferences("chess_prefs", 0).getBoolean("nightMode", true) ? 2 : 1;
-        if (y4.d != i) {
-            y4.kk(i);
+        if (z4.d != i) {
+            z4.kk(i);
         }
         super.attachBaseContext(context);
     }
@@ -538,90 +539,80 @@ public final class StudyTreeActivity extends l4 {
     /* JADX WARN: Code duplicated, block: B:34:0x008f A[LOOP:3: B:33:0x008d->B:34:0x008f, LOOP_END] */
     /* JADX WARN: Code duplicated, block: B:71:0x03a5  */
     /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r0v51, types: [android.view.View, android.widget.ScrollView] */
-    /* JADX WARN: Type inference failed for: r10v1, types: [android.view.View, android.view.ViewGroup, android.widget.LinearLayout] */
-    /* JADX WARN: Type inference failed for: r25v0, types: [android.app.Activity, android.content.Context, android.content.ContextWrapper, androidx.activity.ComponentActivity, com.chess.assistant.play.StudyTreeActivity, l4] */
-    /* JADX WARN: Type inference failed for: r2v20, types: [android.view.View, android.view.ViewGroup, android.widget.LinearLayout] */
-    /* JADX WARN: Type inference failed for: r2v26, types: [android.view.View, android.view.ViewGroup, android.widget.FrameLayout] */
-    /* JADX WARN: Type inference failed for: r3v37 */
-    /* JADX WARN: Type inference failed for: r3v38 */
-    /* JADX WARN: Type inference failed for: r3v41 */
-    /* JADX WARN: Type inference failed for: r3v7, types: [java.util.ArrayList] */
-    /* JADX WARN: Type inference failed for: r3v8, types: [java.util.List] */
     /* JADX WARN: Type inference fix 'apply assigned field type' failed
     java.lang.UnsupportedOperationException: ArgType.getObject(), call class: class jadx.core.dex.instructions.args.ArgType$UnknownArg
-        at jadx.core.dex.instructions.args.ArgType.getObject(ArgType.java:596)
-        at jadx.core.dex.attributes.nodes.ClassTypeVarsAttr.getTypeVarsMapFor(ClassTypeVarsAttr.java:35)
-        at jadx.core.dex.nodes.utils.TypeUtils.replaceClassGenerics(TypeUtils.java:177)
-        at jadx.core.dex.visitors.typeinference.FixTypesVisitor.insertExplicitUseCast(FixTypesVisitor.java:397)
-        at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryFieldTypeWithNewCasts(FixTypesVisitor.java:359)
-        at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
-        at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
+    	at jadx.core.dex.instructions.args.ArgType.getObject(ArgType.java:596)
+    	at jadx.core.dex.attributes.nodes.ClassTypeVarsAttr.getTypeVarsMapFor(ClassTypeVarsAttr.java:35)
+    	at jadx.core.dex.nodes.utils.TypeUtils.replaceClassGenerics(TypeUtils.java:177)
+    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.insertExplicitUseCast(FixTypesVisitor.java:397)
+    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryFieldTypeWithNewCasts(FixTypesVisitor.java:359)
+    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
+    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
      */
-    @Override // defpackage.l4, androidx.activity.ComponentActivity, android.app.Activity
+    @Override // defpackage.m4, androidx.activity.ComponentActivity, android.app.Activity
     public final void onCreate(Bundle bundle) {
-        Object or1Var;
-        um0 um0Var;
+        Object ur1Var;
+        vm0 vm0Var;
         int iJj;
-        ?? arrayList;
+        ArrayList arrayList;
         int i;
         boolean z;
         int[] intArray;
         super.onCreate(bundle);
-        e61 e61Var = new e61(this);
-        this.a1 = e61Var;
+        j61 j61Var = new j61(this);
+        this.a1 = j61Var;
         String stringExtra = getIntent().getStringExtra("record");
         if (stringExtra == null) {
             stringExtra = "";
         }
-        vl0 vl0VarC = e61Var.c(stringExtra);
+        wl0 wl0VarC = j61Var.c(stringExtra);
         byte b = 1;
-        if (vl0VarC == null) {
-            Toast.makeText((Context) this, R.string.native_invalid, 1).show();
+        if (wl0VarC == null) {
+            Toast.makeText(this, R.string.native_invalid, 1).show();
             finish();
             return;
         }
-        this.a2 = vl0VarC;
-        this.a3 = gn2.b2(vl0VarC);
+        this.a2 = wl0VarC;
+        this.a3 = ao2.b2(wl0VarC);
         try {
-            or1Var = new o61(this).c(vl0VarC);
+            ur1Var = new t61(this).c(wl0VarC);
         } catch (Throwable th) {
-            or1Var = new or1(th);
+            ur1Var = new ur1(th);
         }
-        if (or1Var instanceof or1) {
-            or1Var = null;
+        if (ur1Var instanceof ur1) {
+            ur1Var = null;
         }
-        this.c1 = (n61) or1Var;
+        this.c1 = (s61) ur1Var;
         if (bundle == null || (intArray = bundle.getIntArray("path")) == null) {
-            um0Var = this.a3;
-            if (um0Var != null) {
-                yq0.d2("tree");
+            vm0Var = this.a3;
+            if (vm0Var != null) {
+                zq0.d2("tree");
                 throw null;
             }
-            iJj = v41.jj(0, 0, um0Var.b.size());
+            iJj = a51.jj(0, 0, vm0Var.b.size());
             arrayList = new ArrayList(iJj);
             for (i = 0; i < iJj; i++) {
                 arrayList.add(0);
             }
         } else {
-            List listAs = y8.as(intArray);
-            um0 um0Var2 = this.a3;
-            if (um0Var2 == null) {
-                yq0.d2("tree");
+            List listAs = a9.as(intArray);
+            vm0 vm0Var2 = this.a3;
+            if (vm0Var2 == null) {
+                zq0.d2("tree");
                 throw null;
             }
-            ArrayList arrayListG = um0Var2.g(listAs);
+            ArrayList arrayListG = vm0Var2.g(listAs);
             arrayList = listAs;
             if (arrayListG == null) {
                 arrayList = 0;
             }
             if (arrayList == 0) {
-                um0Var = this.a3;
-                if (um0Var != null) {
-                    yq0.d2("tree");
+                vm0Var = this.a3;
+                if (vm0Var != null) {
+                    zq0.d2("tree");
                     throw null;
                 }
-                iJj = v41.jj(0, 0, um0Var.b.size());
+                iJj = a51.jj(0, 0, vm0Var.b.size());
                 arrayList = new ArrayList(iJj);
                 while (i < iJj) {
                     arrayList.add(0);
@@ -629,7 +620,7 @@ public final class StudyTreeActivity extends l4 {
             }
         }
         this.b0 = arrayList;
-        ?? linearLayout = new LinearLayout(this);
+        LinearLayout linearLayout = new LinearLayout(this);
         linearLayout.setOrientation(1);
         byte b2 = 12;
         int i2 = 20;
@@ -640,40 +631,40 @@ public final class StudyTreeActivity extends l4 {
         TextView textViewA3 = a3(string, 20.0f);
         textViewA3.setTypeface(null, 1);
         linearLayout.addView(textViewA3);
-        z51 z51Var = new z51(this);
+        e61 e61Var = new e61(this);
         if (bundle != null) {
             z = bundle.getBoolean("flipped");
         } else {
-            vl0 vl0Var = this.a2;
-            if (vl0Var == null) {
-                yq0.d2("record");
+            wl0 wl0Var = this.a2;
+            if (wl0Var == null) {
+                zq0.d2("record");
                 throw null;
             }
-            z = vl0Var.f == 1;
+            z = wl0Var.f == 1;
         }
-        z51Var.setFlipped(z);
-        this.b1 = z51Var;
+        e61Var.setFlipped(z);
+        this.b1 = e61Var;
         byte b3 = 2;
-        this.b2 = new di(this, z51Var, new i12(this, (byte) 9), true, new j12(this, b3));
-        z51 z51Var2 = this.b1;
-        if (z51Var2 == null) {
-            yq0.d2("board");
+        this.b2 = new fi(this, e61Var, new y12(this, (byte) 9), true, new z12(this, b3));
+        e61 e61Var2 = this.b1;
+        if (e61Var2 == null) {
+            zq0.d2("board");
             throw null;
         }
         byte b4 = 3;
-        z51Var2.setOnSquare(new j12(this, b4));
-        z51 z51Var3 = this.b1;
-        if (z51Var3 == null) {
-            yq0.d2("board");
+        e61Var2.setOnSquare(new z12(this, b4));
+        View view = this.b1;
+        if (view == null) {
+            zq0.d2("board");
             throw null;
         }
         int i3 = -2;
-        linearLayout.addView(z51Var3, new LinearLayout.LayoutParams(-1, -2));
-        List<k12> listH3 = uy.h3(new k12(R.drawable.lc_chevrons_left, R.string.tree_start, new i12(this, b)), new k12(R.drawable.lc_chevron_left, R.string.native_previous, new i12(this, b3)), new k12(R.drawable.lc_chevron_right, R.string.native_next, new i12(this, b4)), new k12(R.drawable.lc_chevrons_right, R.string.tree_end, new i12(this, (byte) 4)));
+        linearLayout.addView(view, new LinearLayout.LayoutParams(-1, -2));
+        List<a22> listH3 = vy.h3(new a22(R.drawable.lc_chevrons_left, R.string.tree_start, new y12(this, b)), new a22(R.drawable.lc_chevron_left, R.string.native_previous, new y12(this, b3)), new a22(R.drawable.lc_chevron_right, R.string.native_next, new y12(this, b4)), new a22(R.drawable.lc_chevrons_right, R.string.tree_end, new y12(this, (byte) 4)));
         LinearLayout linearLayout2 = new LinearLayout(this);
         linearLayout2.setOrientation(0);
-        for (k12 k12Var : listH3) {
-            int i4 = k12Var.a;
+        for (a22 a22Var : listH3) {
+            int i4 = a22Var.a;
             int color = getColor(R.color.text_primary);
             int iVv = vv(i2);
             Drawable drawable = getDrawable(i4);
@@ -684,19 +675,19 @@ public final class StudyTreeActivity extends l4 {
             int i5 = Build.VERSION.SDK_INT >= 29 ? 2 : 1;
             SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder("￼");
             spannableStringBuilder.setSpan(new ImageSpan(drawableMutate, i5), 0, 1, 33);
-            String string2 = getString(k12Var.b);
+            String string2 = getString(a22Var.b);
             string2.getClass();
-            Button buttonUu = uu(spannableStringBuilder, string2, k12Var.c);
+            Button buttonUu = uu(spannableStringBuilder, string2, a22Var.c);
             LinearLayout.LayoutParams layoutParams = new LinearLayout.LayoutParams(0, -2, 1.0f);
             layoutParams.setMarginEnd(vv(4));
             linearLayout2.addView(buttonUu, layoutParams);
             i2 = 20;
         }
         linearLayout.addView(linearLayout2);
-        List listH4 = uy.h3(new yg1(Integer.valueOf(R.string.tree_main_line), new i12(this, (byte) 5)), new yg1(Integer.valueOf(R.string.native_flip), new i12(this, (byte) 6)), new yg1(Integer.valueOf(R.string.tree_comment), new i12(this, (byte) 7)), new yg1(Integer.valueOf(R.string.tree_nag), new i12(this, (byte) 10)), new yg1(Integer.valueOf(R.string.tree_delete), new i12(this, (byte) 11)), new yg1(Integer.valueOf(R.string.tree_promote), new i12(this, b2)), new yg1(Integer.valueOf(R.string.tree_engine), new i12(this, (byte) 13)), new yg1(Integer.valueOf(R.string.library_share_file), new i12(this, (byte) 14)));
-        ?? linearLayout3 = new LinearLayout(this);
+        List listH4 = vy.h3(new dh1(Integer.valueOf(R.string.tree_main_line), new y12(this, (byte) 5)), new dh1(Integer.valueOf(R.string.native_flip), new y12(this, (byte) 6)), new dh1(Integer.valueOf(R.string.tree_comment), new y12(this, (byte) 7)), new dh1(Integer.valueOf(R.string.tree_nag), new y12(this, (byte) 10)), new dh1(Integer.valueOf(R.string.tree_delete), new y12(this, (byte) 11)), new dh1(Integer.valueOf(R.string.tree_promote), new y12(this, b2)), new dh1(Integer.valueOf(R.string.tree_engine), new y12(this, (byte) 13)), new dh1(Integer.valueOf(R.string.library_share_file), new y12(this, (byte) 14)));
+        LinearLayout linearLayout3 = new LinearLayout(this);
         linearLayout3.setOrientation(1);
-        ArrayList arrayListUp = ty.up(listH4, 2);
+        ArrayList arrayListUp = uy.up(listH4, 2);
         int size = arrayListUp.size();
         int i6 = 0;
         while (i6 < size) {
@@ -704,14 +695,14 @@ public final class StudyTreeActivity extends l4 {
             i6++;
             LinearLayout linearLayout4 = new LinearLayout(this);
             linearLayout4.setOrientation(0);
-            for (yg1 yg1Var : (List) obj) {
-                int iIntValue = ((Number) yg1Var.c).intValue();
-                gk0 gk0Var = (gk0) yg1Var.d;
+            for (dh1 dh1Var : (List) obj) {
+                int iIntValue = ((Number) dh1Var.c).intValue();
+                hk0 hk0Var = (hk0) dh1Var.d;
                 String string3 = getString(iIntValue);
                 string3.getClass();
                 String string4 = getString(iIntValue);
                 string4.getClass();
-                Button buttonUu2 = uu(string3, string4, gk0Var);
+                Button buttonUu2 = uu(string3, string4, hk0Var);
                 LinearLayout.LayoutParams layoutParams2 = new LinearLayout.LayoutParams(0, i3, 1.0f);
                 layoutParams2.setMarginEnd(vv(4));
                 linearLayout4.addView(buttonUu2, layoutParams2);
@@ -734,27 +725,27 @@ public final class StudyTreeActivity extends l4 {
         String string5 = getString(R.string.tree_note);
         string5.getClass();
         linearLayout.addView(a3(string5, 12.0f));
-        ?? scrollView = new ScrollView(this);
+        ScrollView scrollView = new ScrollView(this);
         scrollView.addView(linearLayout);
         EdgeToEdge.enable$default(this, null, null, 3, null);
-        ?? frameLayout = new FrameLayout(this);
+        FrameLayout frameLayout = new FrameLayout(this);
         frameLayout.addView(scrollView, new FrameLayout.LayoutParams(-1, -1));
-        m40 m40Var = new m40((byte) 20);
-        WeakHashMap weakHashMap = le2.a;
-        de2.ii(frameLayout, m40Var);
+        n40 n40Var = new n40((byte) 20);
+        WeakHashMap weakHashMap = ff2.a;
+        xe2.ii(frameLayout, n40Var);
         setContentView(frameLayout);
         xx(this.b0);
     }
 
-    @Override // defpackage.l4, android.app.Activity
+    @Override // defpackage.m4, android.app.Activity
     public final void onDestroy() {
         try {
-            ((q2) this.d1.a()).b();
+            ((r2) this.d1.a()).b();
         } catch (Throwable unused) {
         }
         if (this.c2) {
             try {
-                ((gw0) this.c3.a()).c.mm();
+                ((jw0) this.c3.a()).c.mm();
             } catch (Throwable unused2) {
             }
         }
@@ -765,18 +756,18 @@ public final class StudyTreeActivity extends l4 {
     public final void onSaveInstanceState(Bundle bundle) {
         bundle.getClass();
         if (this.a3 != null) {
-            bundle.putIntArray("path", ty.J(this.b0));
-            z51 z51Var = this.b1;
-            if (z51Var == null) {
-                yq0.d2("board");
+            bundle.putIntArray("path", uy.J(this.b0));
+            e61 e61Var = this.b1;
+            if (e61Var == null) {
+                zq0.d2("board");
                 throw null;
             }
-            bundle.putBoolean("flipped", z51Var.getFlipped());
+            bundle.putBoolean("flipped", e61Var.getFlipped());
         }
         super.onSaveInstanceState(bundle);
     }
 
-    public final Button uu(CharSequence charSequence, String str, gk0 gk0Var) {
+    public final Button uu(CharSequence charSequence, String str, hk0 hk0Var) {
         Button button = new Button(this);
         button.setText(charSequence);
         button.setContentDescription(str);
@@ -785,66 +776,66 @@ public final class StudyTreeActivity extends l4 {
         button.setMaxLines(2);
         button.setMinimumHeight(vv(48));
         button.setTextColor(getColor(R.color.text_primary));
-        button.setOnClickListener(new nl(gk0Var, (byte) 11));
+        button.setOnClickListener(new pl(hk0Var, (byte) 11));
         return button;
     }
 
     public final int vv(int i) {
-        return wr.c1(i * getResources().getDisplayMetrics().density);
+        return yr.c1(i * getResources().getDisplayMetrics().density);
     }
 
     public final void xx(List list) {
         this.b0 = list;
-        z51 z51Var = this.b1;
-        if (z51Var == null) {
-            yq0.d2("board");
+        e61 e61Var = this.b1;
+        if (e61Var == null) {
+            zq0.d2("board");
             throw null;
         }
-        z51Var.setGame(zz(list));
-        di diVar = this.b2;
-        if (diVar == null) {
-            yq0.d2("input");
+        e61Var.setGame(zz(list));
+        fi fiVar = this.b2;
+        if (fiVar == null) {
+            zq0.d2("input");
             throw null;
         }
-        diVar.a();
-        z51 z51Var2 = this.b1;
-        if (z51Var2 != null) {
-            z51Var2.setTones(jb0.c);
-            z51 z51Var3 = this.b1;
-            if (z51Var3 != null) {
-                ib0 ib0Var = ib0.c;
-                z51Var3.setAlerts(ib0Var);
-                z51 z51Var4 = this.b1;
-                if (z51Var4 != null) {
-                    z51Var4.setTeacherMarks(ib0Var);
+        fiVar.a();
+        e61 e61Var2 = this.b1;
+        if (e61Var2 != null) {
+            e61Var2.setTones(kb0.c);
+            e61 e61Var3 = this.b1;
+            if (e61Var3 != null) {
+                jb0 jb0Var = jb0.c;
+                e61Var3.setAlerts(jb0Var);
+                e61 e61Var4 = this.b1;
+                if (e61Var4 != null) {
+                    e61Var4.setTeacherMarks(jb0Var);
                     a0();
                     return;
                 }
             }
         }
-        yq0.d2("board");
+        zq0.d2("board");
         throw null;
     }
 
-    public final kw0 zz(List list) {
-        kw0 kw0VarA2 = a2();
-        um0 um0Var = this.a3;
-        if (um0Var == null) {
-            yq0.d2("tree");
+    public final nw0 zz(List list) {
+        nw0 nw0VarA2 = a2();
+        vm0 vm0Var = this.a3;
+        if (vm0Var == null) {
+            zq0.d2("tree");
             throw null;
         }
-        ArrayList arrayListG = um0Var.g(list);
+        ArrayList arrayListG = vm0Var.g(list);
         arrayListG.getClass();
         int size = arrayListG.size();
         int i = 0;
         while (i < size) {
             Object obj = arrayListG.get(i);
             i++;
-            if (!kw0VarA2.g((String) obj)) {
-                m40.f("Check failed.");
+            if (!nw0VarA2.g((String) obj)) {
+                n40.f("Check failed.");
                 return null;
             }
         }
-        return kw0VarA2;
+        return nw0VarA2;
     }
 }

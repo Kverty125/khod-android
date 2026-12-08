@@ -1,6 +1,6 @@
 .class public final Landroid/support/v4/app/RemoteActionCompatParcelizer;
 .super Landroidx/core/app/RemoteActionCompatParcelizer;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # direct methods
@@ -16,11 +16,11 @@
     return-void
 .end method
 
-.method public static read(Ltd2;)Landroidx/core/app/RemoteActionCompat;
+.method public static read(Lne2;)Landroidx/core/app/RemoteActionCompat;
     .locals 0
 
     .line 1
-    invoke-static {p0}, Landroidx/core/app/RemoteActionCompatParcelizer;->read(Ltd2;)Landroidx/core/app/RemoteActionCompat;
+    invoke-static {p0}, Landroidx/core/app/RemoteActionCompatParcelizer;->read(Lne2;)Landroidx/core/app/RemoteActionCompat;
 
     .line 2
     .line 3
@@ -31,11 +31,11 @@
     return-object p0
 .end method
 
-.method public static write(Landroidx/core/app/RemoteActionCompat;Ltd2;)V
+.method public static write(Landroidx/core/app/RemoteActionCompat;Lne2;)V
     .locals 0
 
     .line 1
-    invoke-static {p0, p1}, Landroidx/core/app/RemoteActionCompatParcelizer;->write(Landroidx/core/app/RemoteActionCompat;Ltd2;)V
+    invoke-static {p0, p1}, Landroidx/core/app/RemoteActionCompatParcelizer;->write(Landroidx/core/app/RemoteActionCompat;Lne2;)V
 
     .line 2
     .line 3

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <include
+        domain="sharedpref"
+        path="chess_usage.xml"/>
+    <include
+        domain="sharedpref"
+        path="native_play.xml"/>
+    <include
+        domain="file"
+        path="native-games/"/>
+    <include
+        domain="file"
+        path="study/"/>
+    <include
+        domain="file"
+        path="classroom/"/>
+    <include
+        domain="sharedpref"
+        path="study.xml"/>
+</full-backup-content>

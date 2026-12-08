@@ -1,326 +1,197 @@
 .class public final Lst2;
-.super Lgt2;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Lhr2;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+
+# static fields
+.field private static final zzb:Lst2;
 
 
 # instance fields
-.field public final synthetic d:B
+.field private zzd:I
 
-.field public final synthetic e:Ljava/lang/Object;
+.field private zze:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;B)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    iput-byte p2, p0, Lst2;->d:B
+    new-instance v0, Lst2;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lst2;->e:Ljava/lang/Object;
+    invoke-direct {v0}, Lhr2;-><init>()V
 
     .line 4
     .line 5
-    invoke-direct {p0}, Lgt2;-><init>()V
-
     .line 6
+    sput-object v0, Lst2;->zzb:Lst2;
+
     .line 7
     .line 8
+    const-class v1, Lst2;
+
+    .line 9
+    .line 10
+    invoke-static {v1, v0}, Lhr2;->f(Ljava/lang/Class;Lhr2;)V
+
+    .line 11
+    .line 12
+    .line 13
     return-void
+.end method
+
+.method public static pp()Lst2;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lst2;->zzb:Lst2;
+
+    .line 2
+    .line 3
+    return-object v0
 .end method
 
 
 # virtual methods
-.method public final a()V
-    .locals 6
+.method public final jj(I)Ljava/lang/Object;
+    .locals 2
 
     .line 1
-    iget-byte v0, p0, Lst2;->d:B
+    add-int/lit8 p1, p1, -0x1
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    if-eqz p1, :cond_4
 
     .line 4
-    const/4 v2, 0x0
-
     .line 5
-    packed-switch v0, :pswitch_data_0
+    const/4 p0, 0x2
 
     .line 6
+    if-eq p1, p0, :cond_3
+
     .line 7
     .line 8
-    iget-object p0, p0, Lst2;->e:Ljava/lang/Object;
+    const/4 p0, 0x3
 
     .line 9
-    .line 10
-    check-cast p0, Ltj2;
+    if-eq p1, p0, :cond_2
 
+    .line 10
     .line 11
+    const/4 p0, 0x4
+
     .line 12
-    iget-object p0, p0, Ltj2;->b:Ljava/lang/Object;
+    if-eq p1, p0, :cond_1
 
     .line 13
     .line 14
-    check-cast p0, Lcu2;
+    const/4 p0, 0x5
 
     .line 15
+    if-ne p1, p0, :cond_0
+
     .line 16
-    iget-object v0, p0, Lcu2;->b:Lon;
-
     .line 17
-    .line 18
-    const-string v3, "unlinkToDeath"
+    sget-object p0, Lst2;->zzb:Lst2;
 
+    .line 18
     .line 19
+    return-object p0
+
     .line 20
-    new-array v4, v2, [Ljava/lang/Object;
+    :cond_0
+    const/4 p0, 0x0
 
     .line 21
+    throw p0
+
     .line 22
-    invoke-virtual {v0, v3, v4}, Lon;->h(Ljava/lang/String;[Ljava/lang/Object;)V
+    :cond_1
+    new-instance p0, Lgq2;
 
     .line 23
     .line 24
+    sget-object p1, Lst2;->zzb:Lst2;
+
     .line 25
-    iget-object v0, p0, Lcu2;->mm:Lgq2;
-
     .line 26
-    .line 27
-    invoke-interface {v0}, Landroid/os/IInterface;->asBinder()Landroid/os/IBinder;
+    invoke-direct {p0, p1}, Lgr2;-><init>(Lhr2;)V
 
+    .line 27
     .line 28
     .line 29
+    return-object p0
+
     .line 30
-    move-result-object v0
+    :cond_2
+    new-instance p0, Lst2;
 
     .line 31
-    iget-object v3, p0, Lcu2;->jj:Ldl2;
-
     .line 32
-    .line 33
-    invoke-interface {v0, v3, v2}, Landroid/os/IBinder;->unlinkToDeath(Landroid/os/IBinder$DeathRecipient;I)Z
+    invoke-direct {p0}, Lhr2;-><init>()V
 
+    .line 33
     .line 34
     .line 35
+    return-object p0
+
     .line 36
-    iput-object v1, p0, Lcu2;->mm:Lgq2;
+    :cond_3
+    const-string p0, "zze"
 
     .line 37
     .line 38
-    iput-boolean v2, p0, Lcu2;->g:Z
+    sget-object p1, Lqq2;->ii:Lqq2;
 
     .line 39
     .line 40
-    return-void
+    const-string v0, "zzd"
 
     .line 41
-    :pswitch_0
-    iget-object v0, p0, Lst2;->e:Ljava/lang/Object;
-
     .line 42
-    .line 43
-    check-cast v0, Lcu2;
+    filled-new-array {v0, p0, p1}, [Ljava/lang/Object;
 
+    .line 43
     .line 44
     .line 45
-    iget-object v0, v0, Lcu2;->f:Ljava/lang/Object;
+    move-result-object p0
 
     .line 46
-    .line 47
-    monitor-enter v0
+    sget-object p1, Lst2;->zzb:Lst2;
 
+    .line 47
     .line 48
-    :try_start_0
-    iget-object v3, p0, Lst2;->e:Ljava/lang/Object;
+    new-instance v0, Lfs2;
 
     .line 49
     .line 50
-    check-cast v3, Lcu2;
+    const-string v1, "\u0004\u0001\u0000\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0001\u180c\u0000"
 
     .line 51
     .line 52
-    iget-object v3, v3, Lcu2;->kk:Ljava/util/concurrent/atomic/AtomicInteger;
+    invoke-direct {v0, p1, v1, p0}, Lfs2;-><init>(Lrq2;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 53
     .line 54
-    invoke-virtual {v3}, Ljava/util/concurrent/atomic/AtomicInteger;->get()I
-
     .line 55
+    return-object v0
+
     .line 56
+    :cond_4
+    const/4 p0, 0x1
+
     .line 57
-    move-result v3
+    invoke-static {p0}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
 
     .line 58
-    if-lez v3, :cond_0
-
     .line 59
     .line 60
-    iget-object v3, p0, Lst2;->e:Ljava/lang/Object;
+    move-result-object p0
 
     .line 61
-    .line 62
-    check-cast v3, Lcu2;
-
-    .line 63
-    .line 64
-    iget-object v3, v3, Lcu2;->kk:Ljava/util/concurrent/atomic/AtomicInteger;
-
-    .line 65
-    .line 66
-    invoke-virtual {v3}, Ljava/util/concurrent/atomic/AtomicInteger;->decrementAndGet()I
-
-    .line 67
-    .line 68
-    .line 69
-    move-result v3
-
-    .line 70
-    if-lez v3, :cond_0
-
-    .line 71
-    .line 72
-    iget-object p0, p0, Lst2;->e:Ljava/lang/Object;
-
-    .line 73
-    .line 74
-    check-cast p0, Lcu2;
-
-    .line 75
-    .line 76
-    iget-object p0, p0, Lcu2;->b:Lon;
-
-    .line 77
-    .line 78
-    const-string v1, "Leaving the connection open for other ongoing calls."
-
-    .line 79
-    .line 80
-    new-array v2, v2, [Ljava/lang/Object;
-
-    .line 81
-    .line 82
-    invoke-virtual {p0, v1, v2}, Lon;->h(Ljava/lang/String;[Ljava/lang/Object;)V
-
-    .line 83
-    .line 84
-    .line 85
-    monitor-exit v0
-
-    .line 86
-    goto :goto_0
-
-    .line 87
-    :cond_0
-    iget-object v3, p0, Lst2;->e:Ljava/lang/Object;
-
-    .line 88
-    .line 89
-    check-cast v3, Lcu2;
-
-    .line 90
-    .line 91
-    iget-object v4, v3, Lcu2;->mm:Lgq2;
-
-    .line 92
-    .line 93
-    if-eqz v4, :cond_1
-
-    .line 94
-    .line 95
-    iget-object v3, v3, Lcu2;->b:Lon;
-
-    .line 96
-    .line 97
-    const-string v4, "Unbind from service."
-
-    .line 98
-    .line 99
-    new-array v5, v2, [Ljava/lang/Object;
-
-    .line 100
-    .line 101
-    invoke-virtual {v3, v4, v5}, Lon;->h(Ljava/lang/String;[Ljava/lang/Object;)V
-
-    .line 102
-    .line 103
-    .line 104
-    iget-object v3, p0, Lst2;->e:Ljava/lang/Object;
-
-    .line 105
-    .line 106
-    check-cast v3, Lcu2;
-
-    .line 107
-    .line 108
-    iget-object v4, v3, Lcu2;->a:Landroid/content/Context;
-
-    .line 109
-    .line 110
-    iget-object v3, v3, Lcu2;->ll:Ltj2;
-
-    .line 111
-    .line 112
-    invoke-virtual {v4, v3}, Landroid/content/Context;->unbindService(Landroid/content/ServiceConnection;)V
-
-    .line 113
-    .line 114
-    .line 115
-    iget-object p0, p0, Lst2;->e:Ljava/lang/Object;
-
-    .line 116
-    .line 117
-    move-object v3, p0
-
-    .line 118
-    check-cast v3, Lcu2;
-
-    .line 119
-    .line 120
-    iput-boolean v2, v3, Lcu2;->g:Z
-
-    .line 121
-    .line 122
-    iput-object v1, v3, Lcu2;->mm:Lgq2;
-
-    .line 123
-    .line 124
-    iput-object v1, v3, Lcu2;->ll:Ltj2;
-
-    .line 125
-    .line 126
-    :cond_1
-    invoke-virtual {v3}, Lcu2;->d()V
-
-    .line 127
-    .line 128
-    .line 129
-    monitor-exit v0
-
-    .line 130
-    :goto_0
-    return-void
-
-    .line 131
-    :goto_1
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 132
-    throw p0
-
-    .line 133
-    :catchall_0
-    move-exception p0
-
-    .line 134
-    goto :goto_1
-
-    .line 135
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-object p0
 .end method

@@ -1,45 +1,33 @@
 package defpackage;
 
-import java.util.List;
+import android.graphics.drawable.ColorDrawable;
+import android.graphics.drawable.Drawable;
+import android.view.ViewGroup;
+import java.util.ArrayList;
+import java.util.WeakHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class i42 {
-    public final String a;
-    public final String b;
-    public final String c;
-    public final List d;
-    public final List e;
+    public final j9 a;
+    public final ArrayList b = new ArrayList();
+    public mq0 c;
+    public mq0 d;
+    public int e;
 
-    public i42(String str, String str2, String str3, List list, List list2) {
-        list.getClass();
-        list2.getClass();
-        this.a = str;
-        this.b = str2;
-        this.c = str3;
-        this.d = list;
-        this.e = list2;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof i42)) {
-            return false;
-        }
-        i42 i42Var = (i42) obj;
-        if (this.a.equals(i42Var.a) && this.b.equals(i42Var.b) && this.c.equals(i42Var.c) && yq0.a(this.d, i42Var.d)) {
-            return yq0.a(this.e, i42Var.e);
-        }
-        return false;
-    }
-
-    public final int hashCode() {
-        return this.e.hashCode() + uj0.g(uj0.f(uj0.f(this.a.hashCode() * 31, 31, this.b), 31, this.c), 31, this.d);
-    }
-
-    public final String toString() {
-        return "ForeignKey{referenceTable='" + this.a + "', onDelete='" + this.b + " +', onUpdate='" + this.c + "', columnNames=" + this.d + ", referenceColumnNames=" + this.e + '}';
+    public i42(ViewGroup viewGroup) {
+        mq0 mq0Var = mq0.e;
+        this.c = mq0Var;
+        this.d = mq0Var;
+        Drawable background = viewGroup.getBackground();
+        this.e = background instanceof ColorDrawable ? ((ColorDrawable) background).getColor() : 0;
+        j9 j9Var = new j9(this, viewGroup.getContext(), viewGroup);
+        this.a = j9Var;
+        j9Var.setWillNotDraw(true);
+        w7 w7Var = new w7(this, (byte) 14);
+        WeakHashMap weakHashMap = ff2.a;
+        xe2.ii(j9Var, w7Var);
+        ah2.a(j9Var, new h42(this));
+        viewGroup.addView(j9Var, 0);
     }
 }

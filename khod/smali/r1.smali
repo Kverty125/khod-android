@@ -1,57 +1,20 @@
 .class public final Lr1;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Landroid/widget/AdapterView$OnItemClickListener;
 
 
 # instance fields
-.field public final a:Landroid/view/ContextThemeWrapper;
+.field public final synthetic c:Lv1;
 
-.field public final b:Landroid/view/LayoutInflater;
-
-.field public c:Landroid/graphics/drawable/Drawable;
-
-.field public d:Ljava/lang/CharSequence;
-
-.field public e:Landroid/view/View;
-
-.field public f:Ljava/lang/CharSequence;
-
-.field public g:Ljava/lang/CharSequence;
-
-.field public h:Landroid/content/DialogInterface$OnClickListener;
-
-.field public ii:Ljava/lang/CharSequence;
-
-.field public jj:Landroid/content/DialogInterface$OnClickListener;
-
-.field public kk:Ljava/lang/CharSequence;
-
-.field public ll:Landroid/content/DialogInterface$OnClickListener;
-
-.field public mm:Z
-
-.field public nn:Landroid/content/DialogInterface$OnCancelListener;
-
-.field public oo:Ldh0;
-
-.field public pp:Lu21;
-
-.field public qq:[Ljava/lang/CharSequence;
-
-.field public rr:Landroid/widget/ListAdapter;
-
-.field public ss:Landroid/content/DialogInterface$OnClickListener;
-
-.field public tt:Landroid/view/ViewGroup;
-
-.field public uu:Z
-
-.field public vv:I
+.field public final synthetic d:Ls1;
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/ContextThemeWrapper;)V
-    .locals 1
+.method public constructor <init>(Ls1;Lv1;)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -59,43 +22,61 @@
     .line 2
     .line 3
     .line 4
-    const/4 v0, -0x1
+    iput-object p1, p0, Lr1;->d:Ls1;
 
     .line 5
-    iput v0, p0, Lr1;->vv:I
+    .line 6
+    iput-object p2, p0, Lr1;->c:Lv1;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onItemClick(Landroid/widget/AdapterView;Landroid/view/View;IJ)V
+    .locals 0
+
+    .line 1
+    iget-object p1, p0, Lr1;->d:Ls1;
+
+    .line 2
+    .line 3
+    iget-object p2, p1, Ls1;->ss:Landroid/content/DialogInterface$OnClickListener;
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Lr1;->c:Lv1;
 
     .line 6
     .line 7
-    iput-object p1, p0, Lr1;->a:Landroid/view/ContextThemeWrapper;
+    iget-object p4, p0, Lv1;->b:Lx1;
 
     .line 8
     .line 9
-    const/4 v0, 0x1
+    invoke-interface {p2, p4, p3}, Landroid/content/DialogInterface$OnClickListener;->onClick(Landroid/content/DialogInterface;I)V
 
     .line 10
-    iput-boolean v0, p0, Lr1;->mm:Z
-
     .line 11
     .line 12
-    const-string v0, "layout_inflater"
+    iget-boolean p1, p1, Ls1;->uu:Z
 
     .line 13
     .line 14
-    invoke-virtual {p1, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+    if-nez p1, :cond_0
 
     .line 15
     .line 16
-    .line 17
-    move-result-object p1
+    iget-object p0, p0, Lv1;->b:Lx1;
 
+    .line 17
     .line 18
-    check-cast p1, Landroid/view/LayoutInflater;
+    invoke-virtual {p0}, Lp5;->dismiss()V
 
     .line 19
     .line 20
-    iput-object p1, p0, Lr1;->b:Landroid/view/LayoutInflater;
-
     .line 21
-    .line 22
+    :cond_0
     return-void
 .end method

@@ -1,93 +1,60 @@
 package defpackage;
 
-import java.io.Serializable;
-import java.util.AbstractCollection;
-import java.util.Arrays;
-import java.util.Collection;
-import java.util.Spliterator;
-import java.util.Spliterators;
+import android.app.PendingIntent;
+import android.content.ContentProviderClient;
+import android.content.Context;
+import android.content.Intent;
+import android.net.Uri;
+import android.os.Bundle;
+import android.os.RemoteException;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class on2 extends AbstractCollection implements Serializable {
-    public static final Object[] c = new Object[0];
+public abstract class on2 {
+    public static final Uri a = new Uri.Builder().scheme("content").authority("com.google.android.gms.chimera").build();
 
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final boolean add(Object obj) {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final boolean addAll(Collection collection) {
-        throw new UnsupportedOperationException();
-    }
-
-    public abstract int b(Object[] objArr);
-
-    public int c() {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final void clear() {
-        throw new UnsupportedOperationException();
-    }
-
-    public int d() {
-        throw new UnsupportedOperationException();
-    }
-
-    public abstract tn2 e();
-
-    public abstract boolean f();
-
-    public Object[] g() {
-        return null;
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final boolean remove(Object obj) {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final boolean removeAll(Collection collection) {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final boolean retainAll(Collection collection) {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.Collection, java.lang.Iterable
-    public final Spliterator spliterator() {
-        return Spliterators.spliterator(this, 1296);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final Object[] toArray(Object[] objArr) {
-        objArr.getClass();
-        int size = size();
-        int length = objArr.length;
-        if (length < size) {
-            Object[] objArrG = g();
-            if (objArrG != null) {
-                return Arrays.copyOfRange(objArrG, d(), c(), objArr.getClass());
-            }
-            if (length != 0) {
-                objArr = Arrays.copyOf(objArr, 0);
-            }
-            objArr = Arrays.copyOf(objArr, size);
-        } else if (length > size) {
-            objArr[size] = null;
+    public static Intent a(Context context, zt2 zt2Var) throws in2 {
+        Bundle bundleCall;
+        String str = zt2Var.a;
+        Intent intent = null;
+        if (str == null) {
+            return new Intent().setComponent(null);
         }
-        b(objArr);
-        return objArr;
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final Object[] toArray() {
-        return toArray(c);
+        if (zt2Var.b) {
+            Bundle bundle = new Bundle();
+            bundle.putString("serviceActionBundleKey", str);
+            try {
+                ContentProviderClient contentProviderClientAcquireUnstableContentProviderClient = context.getContentResolver().acquireUnstableContentProviderClient(a);
+                if (contentProviderClientAcquireUnstableContentProviderClient == null) {
+                    throw new RemoteException("Failed to acquire ContentProviderClient");
+                }
+                try {
+                    bundleCall = contentProviderClientAcquireUnstableContentProviderClient.call("serviceIntentCall", null, bundle);
+                    contentProviderClientAcquireUnstableContentProviderClient.release();
+                    if (bundleCall != null) {
+                        Intent intent2 = (Intent) bundleCall.getParcelable("serviceResponseIntentKey");
+                        if (intent2 != null) {
+                            intent = intent2;
+                        } else {
+                            PendingIntent pendingIntent = (PendingIntent) bundleCall.getParcelable("serviceMissingResolutionIntentKey");
+                            if (pendingIntent != null) {
+                                new StringBuilder(str.length() + 72);
+                                throw new in2(new m00(25, pendingIntent, null));
+                            }
+                        }
+                    }
+                    if (intent == null) {
+                        "Dynamic lookup for intent failed for action: ".concat(str);
+                    }
+                } catch (Throwable th) {
+                    contentProviderClientAcquireUnstableContentProviderClient.release();
+                    throw th;
+                }
+            } catch (RemoteException | IllegalArgumentException e) {
+                "Dynamic intent resolution failed: ".concat(e.toString());
+                bundleCall = null;
+            }
+        }
+        return intent == null ? new Intent(str).setPackage("com.google.android.gms") : intent;
     }
 }

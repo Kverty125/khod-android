@@ -1,90 +1,71 @@
 package defpackage;
 
 import android.app.Activity;
-import android.content.res.Configuration;
-import android.os.Build;
-import android.os.Handler;
-import android.os.IBinder;
-import android.os.Looper;
-import java.lang.reflect.Field;
-import java.lang.reflect.Method;
-import java.util.List;
+import android.app.Application;
+import android.os.Bundle;
+import android.util.Log;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class m0 {
-    public static final Class a;
-    public static final Field b;
-    public static final Field c;
-    public static final Method d;
-    public static final Method e;
-    public static final Method f;
-    public static final Handler g = new Handler(Looper.getMainLooper());
+public final class m0 implements Application.ActivityLifecycleCallbacks {
+    public Object c;
+    public Activity d;
+    public final int e;
+    public boolean f = false;
+    public boolean g = false;
+    public boolean h = false;
 
-    static {
-        Class<?> cls;
-        Field declaredField;
-        Field declaredField2;
-        Method declaredMethod;
-        Method declaredMethod2;
-        Method method = null;
+    public m0(Activity activity) {
+        this.d = activity;
+        this.e = activity.hashCode();
+    }
+
+    @Override // android.app.Application.ActivityLifecycleCallbacks
+    public final void onActivityCreated(Activity activity, Bundle bundle) {
+    }
+
+    @Override // android.app.Application.ActivityLifecycleCallbacks
+    public final void onActivityDestroyed(Activity activity) {
+        if (this.d == activity) {
+            this.d = null;
+            this.g = true;
+        }
+    }
+
+    @Override // android.app.Application.ActivityLifecycleCallbacks
+    public final void onActivityPaused(Activity activity) {
+        if (!this.g || this.h || this.f) {
+            return;
+        }
+        Object obj = this.c;
         try {
-            cls = Class.forName("android.app.ActivityThread");
-        } catch (Throwable unused) {
-            cls = null;
-        }
-        a = cls;
-        try {
-            declaredField = Activity.class.getDeclaredField("mMainThread");
-            declaredField.setAccessible(true);
-        } catch (Throwable unused2) {
-            declaredField = null;
-        }
-        b = declaredField;
-        try {
-            declaredField2 = Activity.class.getDeclaredField("mToken");
-            declaredField2.setAccessible(true);
-        } catch (Throwable unused3) {
-            declaredField2 = null;
-        }
-        c = declaredField2;
-        Class cls2 = a;
-        Class cls3 = Boolean.TYPE;
-        if (cls2 != null) {
-            try {
-                declaredMethod = cls2.getDeclaredMethod("performStopActivity", IBinder.class, cls3, String.class);
-                declaredMethod.setAccessible(true);
-            } catch (Throwable unused4) {
-                declaredMethod = null;
+            Object obj2 = n0.c.get(activity);
+            if (obj2 == obj && activity.hashCode() == this.e) {
+                n0.g.postAtFrontOfQueue(new tp2(n0.b.get(activity), obj2, (byte) 4));
+                this.h = true;
+                this.c = null;
             }
-        } else {
-            declaredMethod = null;
+        } catch (Throwable th) {
+            Log.e("ActivityRecreator", "Exception while fetching field values", th);
         }
-        d = declaredMethod;
-        Class cls4 = a;
-        if (cls4 != null) {
-            try {
-                declaredMethod2 = cls4.getDeclaredMethod("performStopActivity", IBinder.class, cls3);
-                declaredMethod2.setAccessible(true);
-            } catch (Throwable unused5) {
-                declaredMethod2 = null;
-            }
-        } else {
-            declaredMethod2 = null;
+    }
+
+    @Override // android.app.Application.ActivityLifecycleCallbacks
+    public final void onActivityResumed(Activity activity) {
+    }
+
+    @Override // android.app.Application.ActivityLifecycleCallbacks
+    public final void onActivitySaveInstanceState(Activity activity, Bundle bundle) {
+    }
+
+    @Override // android.app.Application.ActivityLifecycleCallbacks
+    public final void onActivityStarted(Activity activity) {
+        if (this.d == activity) {
+            this.f = true;
         }
-        e = declaredMethod2;
-        Class cls5 = a;
-        int i = Build.VERSION.SDK_INT;
-        if ((i == 26 || i == 27) && cls5 != null) {
-            try {
-                Class cls6 = Integer.TYPE;
-                Class cls7 = Boolean.TYPE;
-                Method declaredMethod3 = cls5.getDeclaredMethod("requestRelaunchActivity", IBinder.class, List.class, List.class, cls6, cls7, Configuration.class, Configuration.class, cls7, cls7);
-                declaredMethod3.setAccessible(true);
-                method = declaredMethod3;
-            } catch (Throwable unused6) {
-            }
-        }
-        f = method;
+    }
+
+    @Override // android.app.Application.ActivityLifecycleCallbacks
+    public final void onActivityStopped(Activity activity) {
     }
 }

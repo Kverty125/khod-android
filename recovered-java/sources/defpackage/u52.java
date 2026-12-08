@@ -1,42 +1,32 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class u52 {
-    public final ul0 a;
-    public final Integer b;
-    public final boolean c;
-    public final w42 d;
-    public final s41 e;
+    public static final u52 c;
+    public static final u52 d;
+    public static final u52 e;
+    public static final /* synthetic */ u52[] f;
 
-    public u52(ul0 ul0Var, Integer num, boolean z, w42 w42Var, s41 s41Var) {
-        this.a = ul0Var;
-        this.b = num;
-        this.c = z;
-        this.d = w42Var;
-        this.e = s41Var;
+    static {
+        u52 u52Var = new u52("UNLIMITED", 0);
+        c = u52Var;
+        u52 u52Var2 = new u52("USE", 1);
+        d = u52Var2;
+        u52 u52Var3 = new u52("BLOCKED", 2);
+        e = u52Var3;
+        u52[] u52VarArr = {u52Var, u52Var2, u52Var3};
+        f = u52VarArr;
+        s40.qq(u52VarArr);
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof u52)) {
-            return false;
-        }
-        u52 u52Var = (u52) obj;
-        return this.a == u52Var.a && this.b.equals(u52Var.b) && this.c == u52Var.c && yq0.a(this.d, u52Var.d) && yq0.a(this.e, u52Var.e);
+    public static u52 valueOf(String str) {
+        return (u52) Enum.valueOf(u52.class, str);
     }
 
-    public final int hashCode() {
-        int iE = fy1.e((this.b.hashCode() + (this.a.hashCode() * 31)) * 31, 31, this.c);
-        w42 w42Var = this.d;
-        int iHashCode = (iE + (w42Var == null ? 0 : w42Var.hashCode())) * 31;
-        s41 s41Var = this.e;
-        return iHashCode + (s41Var != null ? s41Var.hashCode() : 0);
-    }
-
-    public final String toString() {
-        return "TeacherFacts(phase=" + this.a + ", material=" + this.b + ", inCheck=" + this.c + ", target=" + this.d + ", move=" + this.e + ")";
+    public static u52[] values() {
+        return (u52[]) f.clone();
     }
 }

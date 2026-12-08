@@ -1,32 +1,34 @@
 package defpackage;
 
-import android.os.Build;
-import android.view.View;
-import android.view.Window;
-import androidx.activity.SystemBarStyle;
+import android.content.Context;
+import android.util.AttributeSet;
+import android.widget.EdgeEffect;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public class v90 {
-    public void a(Window window) {
+public abstract class v90 {
+    public static EdgeEffect a(Context context, AttributeSet attributeSet) {
+        try {
+            return new EdgeEffect(context, attributeSet);
+        } catch (Throwable unused) {
+            return new EdgeEffect(context);
+        }
     }
 
-    public void b(SystemBarStyle systemBarStyle, SystemBarStyle systemBarStyle2, Window window, View view, boolean z, boolean z2) {
-        wr ah2Var;
-        systemBarStyle.getClass();
-        systemBarStyle2.getClass();
-        window.getClass();
-        view.getClass();
-        km2.b3(window, false);
-        window.setStatusBarColor(z ? systemBarStyle.b : systemBarStyle.a);
-        window.setNavigationBarColor(z2 ? systemBarStyle2.b : systemBarStyle2.a);
-        int i = Build.VERSION.SDK_INT;
-        if (i >= 35) {
-            ah2Var = new bh2(window);
-        } else {
-            ah2Var = i >= 30 ? new ah2(window) : new yg2(window);
+    public static float b(EdgeEffect edgeEffect) {
+        try {
+            return edgeEffect.getDistance();
+        } catch (Throwable unused) {
+            return 0.0f;
         }
-        ah2Var.c3(!z);
-        ah2Var.c2(!z2);
+    }
+
+    public static float c(EdgeEffect edgeEffect, float f, float f2) {
+        try {
+            return edgeEffect.onPullDistance(f, f2);
+        } catch (Throwable unused) {
+            edgeEffect.onPull(f, f2);
+            return 0.0f;
+        }
     }
 }

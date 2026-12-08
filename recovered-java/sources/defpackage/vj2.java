@@ -1,94 +1,9 @@
 package defpackage;
 
-import android.content.Context;
-import android.content.Intent;
-import android.os.Handler;
-import android.os.HandlerThread;
-import java.lang.ref.WeakReference;
-import java.util.ArrayList;
-import java.util.HashMap;
-import java.util.HashSet;
-import java.util.concurrent.atomic.AtomicInteger;
+import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class vj2 {
-    public static final HashMap oo = new HashMap();
-    public final Context a;
-    public final bl2 b;
-    public boolean g;
-    public final Intent h;
-    public final gt1 ii;
-    public tj2 mm;
-    public yk2 nn;
-    public final ArrayList d = new ArrayList();
-    public final HashSet e = new HashSet();
-    public final Object f = new Object();
-    public final dl2 kk = new dl2(this, 0);
-    public final AtomicInteger ll = new AtomicInteger(0);
-    public final String c = "ExpressIntegrityService";
-    public final WeakReference jj = new WeakReference(null);
-
-    public vj2(Context context, bl2 bl2Var, Intent intent, gt1 gt1Var) {
-        this.a = context;
-        this.b = bl2Var;
-        this.h = intent;
-        this.ii = gt1Var;
-    }
-
-    public static void b(vj2 vj2Var, ok2 ok2Var) {
-        yk2 yk2Var = vj2Var.nn;
-        ArrayList arrayList = vj2Var.d;
-        bl2 bl2Var = vj2Var.b;
-        int i = 0;
-        if (yk2Var != null || vj2Var.g) {
-            if (!vj2Var.g) {
-                ok2Var.run();
-                return;
-            } else {
-                bl2Var.b("Waiting to bind to the service.", new Object[0]);
-                arrayList.add(ok2Var);
-                return;
-            }
-        }
-        bl2Var.b("Initiate binding to the service.", new Object[0]);
-        arrayList.add(ok2Var);
-        tj2 tj2Var = new tj2(vj2Var);
-        vj2Var.mm = tj2Var;
-        vj2Var.g = true;
-        if (vj2Var.a.bindService(vj2Var.h, tj2Var, 1)) {
-            return;
-        }
-        bl2Var.b("Failed to bind to the service.", new Object[0]);
-        vj2Var.g = false;
-        int size = arrayList.size();
-        while (i < size) {
-            Object obj = arrayList.get(i);
-            i++;
-            ((cl2) obj).a(new wj2("Failed to bind to the service."));
-        }
-        arrayList.clear();
-    }
-
-    public final Handler a() {
-        Handler handler;
-        HashMap map = oo;
-        synchronized (map) {
-            String str = this.c;
-            if (!map.containsKey(str)) {
-                HandlerThread handlerThread = new HandlerThread(str, 10);
-                handlerThread.start();
-                map.put(str, new Handler(handlerThread.getLooper()));
-            }
-            handler = (Handler) map.get(str);
-        }
-        return handler;
-    }
-
-    public final void c(z42 z42Var) {
-        synchronized (this.f) {
-            this.e.remove(z42Var);
-        }
-        a().post(new sj2(this));
-    }
+public abstract class vj2 {
+    public static final Map a = b11.h1(new dh1("aggressive", vy.h3(new xj2("agr_roques", s40.b3("OPPOSITE_CASTLING"), vy.h3("ATTACK_CONTAINED", "STORM_STARTED", "FILE_OPEN_AT_KING", "HEAVY_ON_KING_FILE")), new xj2("agr_fechado", s40.b3("CLOSED_CENTRE"), vy.h3("STORM_STARTED", "FILE_OPEN_AT_KING", "HEAVY_ON_KING_FILE", "ATTACK_RIPE")), new xj2("agr_reicentro", s40.b3("THEIR_KING_CENTRE"), vy.h3("PAWN_TENSION", "CENTRE_OPENED", "HEAVY_ON_KING_FILE", "ATTACK_RIPE")), new xj2("agr_iqp", s40.b3("IQP_US"), vy.h3("OUTPOST_OCCUPIED", "ATTACK_RIPE", "IQP_ADVANCED")), new xj2("agr_final", s40.b3("ENDGAME"), vy.h3("ROOK_7TH", "KING_ACTIVE", "PASSER_US", "PASSER_ADVANCED")))), new dh1("trapper", vy.h3(new xj2("arm_tensao", s40.b3("OPENING"), vy.h3("DEVELOPED", "CASTLED", "PAWN_TENSION")), new xj2("arm_perpetuo", s40.b3("BEHIND"), vy.h3("WORST_IMPROVED", "FILE_OPEN_AT_KING", "HEAVY_ON_KING_FILE")), new xj2("arm_ruptura", vy.h3("ENDGAME", "BEHIND"), vy.h3("WORST_IMPROVED", "PAWN_TENSION", "PASSER_US", "PASSER_ADVANCED")))), new dh1("defensive", vy.h3(new xj2("def_iqp", s40.b3("IQP_THEM"), vy.h3("IQP_BLOCKADED", "ATTACK_CONTAINED", "PIECES_TRADED", "ENDGAME_REACHED")), new xj2("def_solida", s40.b3("OPENING"), vy.h3("DEVELOPED", "CASTLED", "PAWN_TENSION")), new xj2("def_cadeia", s40.b3("CLOSED_CENTRE"), vy.h3("CASTLED", "PAWN_TENSION", "ATTACK_CONTAINED")), new xj2("def_roques", s40.b3("OPPOSITE_CASTLING"), vy.h3("ATTACK_CONTAINED", "STORM_STARTED", "FILE_OPEN_AT_KING")), new xj2("def_final", vy.h3("ENDGAME", "BEHIND"), vy.h3("KING_ACTIVE", "BLOCKADE", "WORST_IMPROVED")))), new dh1("crazy", vy.h3(new xj2("lou_roques", s40.b3("OPPOSITE_CASTLING"), vy.h3("STORM_STARTED", "FILE_OPEN_AT_KING", "HEAVY_ON_KING_FILE")), new xj2("lou_reicentro", s40.b3("THEIR_KING_CENTRE"), vy.h3("PAWN_TENSION", "CENTRE_OPENED", "HEAVY_ON_KING_FILE")), new xj2("lou_fechado", s40.b3("CLOSED_CENTRE"), vy.h3("PAWN_TENSION", "STORM_STARTED", "FILE_OPEN_AT_KING")), new xj2("lou_gambito", vy.h3("OPENING", "PAWN_DOWN"), vy.h3("DEVELOPED", "CASTLED", "FILE_OPEN_AT_KING", "HEAVY_ON_KING_FILE")), new xj2("lou_final", s40.b3("ENDGAME"), vy.h3("KING_ACTIVE", "PASSER_US", "PASSER_ADVANCED")))), new dh1("trader", vy.h3(new xj2("tro_carlsbad", s40.b3("CARLSBAD"), vy.h3("MINORITY_STARTED", "QUEENS_OFF", "PIECES_TRADED", "ENDGAME_REACHED")), new xj2("tro_iqp", s40.b3("IQP_THEM"), vy.h3("IQP_BLOCKADED", "QUEENS_OFF", "PIECES_TRADED", "ENDGAME_REACHED")), new xj2("tro_vantagem", s40.b3("AHEAD"), vy.h3("QUEENS_OFF", "PIECES_TRADED", "ENDGAME_REACHED", "PASSER_US")), new xj2("tro_final", s40.b3("ENDGAME"), vy.h3("KING_ACTIVE", "PASSER_US", "PASSER_ADVANCED")), new xj2("tro_fechado", s40.b3("CLOSED_CENTRE"), vy.h3("BAD_BISHOP_GONE", "PIECES_TRADED", "ENDGAME_REACHED")))), new dh1("human", vy.h3(new xj2("hum_sistema", s40.b3("OPENING"), vy.h3("DEVELOPED", "CASTLED", "WORST_IMPROVED")), new xj2("hum_vantagem", s40.b3("AHEAD"), vy.h3("ATTACK_CONTAINED", "PIECES_TRADED", "ENDGAME_REACHED")), new xj2("hum_pior", s40.b3("BEHIND"), vy.h3("ATTACK_CONTAINED", "WORST_IMPROVED", "BLOCKADE")))), new dh1("default", vy.h3(new xj2("pad_abertura", s40.b3("OPENING"), vy.h3("SPACE_EQUAL", "DEVELOPED", "CASTLED")), new xj2("pad_reicentro", s40.b3("THEIR_KING_CENTRE"), vy.h3("CASTLED", "PAWN_TENSION", "CENTRE_OPENED", "HEAVY_ON_KING_FILE")), new xj2("pad_iqp", s40.b3("IQP_US"), vy.h3("WORST_IMPROVED", "OUTPOST_OCCUPIED", "IQP_ADVANCED")), new xj2("pad_fechado", s40.b3("CLOSED_CENTRE"), vy.h3("OUTPOST_OCCUPIED", "WORST_IMPROVED", "PAWN_TENSION")), new xj2("pad_final", s40.b3("ENDGAME"), vy.h3("KING_ACTIVE", "WORST_IMPROVED", "PASSER_US", "PASSER_ADVANCED")))));
 }

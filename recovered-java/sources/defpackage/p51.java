@@ -1,32 +1,38 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class p51 extends gs0 implements rk0 {
-    public final /* synthetic */ byte d;
-    public final /* synthetic */ r51 e;
+public final class p51 {
+    public static final p51 c;
+    public static final p51 d;
+    public static final p51 e;
+    public static final p51 f;
+    public static final p51 g;
+    public static final /* synthetic */ p51[] h;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ p51(r51 r51Var, q51 q51Var, byte b) {
-        super(1);
-        this.d = b;
-        this.e = r51Var;
+    static {
+        p51 p51Var = new p51("SACRIFICES", 0);
+        c = p51Var;
+        p51 p51Var2 = new p51("TRAPPER", 1);
+        d = p51Var2;
+        p51 p51Var3 = new p51("TRADES", 2);
+        e = p51Var3;
+        p51 p51Var4 = new p51("CASTLING", 3);
+        f = p51Var4;
+        p51 p51Var5 = new p51("CHOICES", 4);
+        g = p51Var5;
+        p51[] p51VarArr = {p51Var, p51Var2, p51Var3, p51Var4, p51Var5};
+        h = p51VarArr;
+        s40.qq(p51VarArr);
     }
 
-    @Override // defpackage.rk0
-    public final Object h(Object obj) {
-        byte b = this.d;
-        zb2 zb2Var = zb2.a;
-        r51 r51Var = this.e;
-        switch (b) {
-            case 0:
-                r51Var.d(null);
-                break;
-            default:
-                r51.ii.set(r51Var, null);
-                r51Var.d(null);
-                break;
-        }
-        return zb2Var;
+    public static p51 valueOf(String str) {
+        return (p51) Enum.valueOf(p51.class, str);
+    }
+
+    public static p51[] values() {
+        return (p51[]) h.clone();
     }
 }

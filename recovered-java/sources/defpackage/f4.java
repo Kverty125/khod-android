@@ -1,244 +1,141 @@
 package defpackage;
 
 import android.content.Context;
-import android.util.AtomicFile;
-import com.chess.assistant.MainActivity;
-import java.io.File;
-import java.io.FileOutputStream;
-import java.io.IOException;
-import java.io.OutputStream;
-import java.nio.file.Files;
-import java.nio.file.StandardCopyOption;
+import android.content.pm.PackageManager;
+import android.content.pm.Signature;
+import android.content.pm.SigningInfo;
+import android.os.Build;
+import java.security.MessageDigest;
 import java.util.ArrayList;
-import java.util.UUID;
-import java.util.regex.Pattern;
+import java.util.Arrays;
+import java.util.Iterator;
+import java.util.List;
+import java.util.Locale;
+import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class f4 {
-    public final File a;
+public abstract class f4 {
+    public static final mq1 a = new mq1("^[0-9a-f]{64}$");
+    public static volatile d4 b;
+    public static volatile String c;
 
-    public f4(MainActivity mainActivity) {
-        this.a = new File(mainActivity.getApplicationContext().getCacheDir(), "chat-files");
-    }
-
-    public final AtomicFile a(String str) {
-        Pattern patternCompile = Pattern.compile("[a-f0-9-]{36}");
-        patternCompile.getClass();
-        str.getClass();
-        if (patternCompile.matcher(str).matches()) {
-            return new AtomicFile(new File(this.a, str.concat(".txt")));
-        }
-        m40.qq("Failed requirement.");
-        return null;
-    }
-
-    public final String b(String str) throws Exception {
-        str.getClass();
-        byte[] bytes = str.getBytes(xr.a);
-        bytes.getClass();
-        if (bytes.length > 1048576) {
-            m40.qq("Failed requirement.");
-            return null;
-        }
-        File file = this.a;
-        if (!file.isDirectory() && !file.mkdirs()) {
-            m40.f("Check failed.");
-            return null;
-        }
-        String string = UUID.randomUUID().toString();
-        string.getClass();
-        AtomicFile atomicFileA = a(string);
-        FileOutputStream fileOutputStreamStartWrite = atomicFileA.startWrite();
-        try {
-            fileOutputStreamStartWrite.write(bytes);
-            atomicFileA.finishWrite(fileOutputStreamStartWrite);
-            return string;
-        } catch (Exception e) {
-            atomicFileA.failWrite(fileOutputStreamStartWrite);
-            throw e;
-        }
-    }
-
-    public final Object c(String str, Object obj, rk0 rk0Var) {
-        Object or1Var;
-        File file = this.a;
-        file.mkdirs();
-        File file2 = new File(file, str);
-        if (file2.isFile()) {
-            if (file2.length() <= 8388608) {
-                try {
-                    or1Var = rk0Var.h(new String(zg0.j2(file2), xr.a));
-                } catch (Throwable th) {
-                    or1Var = new or1(th);
-                }
-                if (pr1.a(or1Var) == null) {
-                    return or1Var;
-                }
-                if (file2.length() <= 0) {
-                    return obj;
-                }
-                try {
-                    zg0.i3(file2, new File(file2.getParentFile(), str.concat(".corrupt")), 4);
-                    return obj;
-                } catch (Throwable unused) {
-                    return obj;
-                }
-            }
-            File file3 = new File(file2.getParentFile(), str.concat(".large"));
-            if (!file3.exists()) {
-                try {
-                    zg0.i3(file2, file3, 6);
-                } catch (Throwable unused2) {
-                }
-            }
-        }
-        return obj;
-    }
-
-    public final String d() {
-        Object or1Var;
-        File file = this.a;
-        if (!file.isFile()) {
-            return null;
-        }
-        try {
-            byte[] fully = new AtomicFile(file).readFully();
-            fully.getClass();
-            or1Var = new String(fully, xr.a);
-        } catch (Throwable th) {
-            or1Var = new or1(th);
-        }
-        return (String) (or1Var instanceof or1 ? null : or1Var);
-    }
-
-    public final File e(String str, String str2) {
-        int[] iArr = ba.a;
-        if (ba.c(str)) {
-            return new File(new File(this.a, str), ba.g(str2));
-        }
-        return null;
-    }
-
-    public final void f() {
-        long jLongValue;
-        Long lValueOf;
-        File file = this.a;
-        File[] fileArrListFiles = file.listFiles();
-        if (fileArrListFiles != null) {
-            ArrayList arrayList = new ArrayList();
+    public static d4 a(Context context) {
+        e4 e4Var;
+        context.getClass();
+        d4 d4Var = b;
+        if (d4Var == null) {
+            List listC = c(context);
             int i = 0;
-            for (File file2 : fileArrListFiles) {
-                if (file2.isDirectory()) {
-                    arrayList.add(file2);
+            List listX = u02.x("38a0bd3d2fdf696701cd4b0d421e829d5cd574df797902e4f63f47bb145ba345", new char[]{',', ';', ' '}, 0, 6);
+            ArrayList arrayList = new ArrayList();
+            Iterator it = listX.iterator();
+            while (it.hasNext()) {
+                String strB = b((String) it.next());
+                if (strB != null) {
+                    arrayList.add(strB);
                 }
             }
-            ArrayList arrayList2 = new ArrayList(vy.j1(arrayList, 10));
-            int size = arrayList.size();
-            int i2 = 0;
-            while (true) {
-                jLongValue = 0;
-                if (i2 >= size) {
-                    break;
+            Set setO = uy.O(arrayList);
+            if (!setO.isEmpty()) {
+                ArrayList arrayList2 = new ArrayList();
+                Iterator it2 = listC.iterator();
+                while (it2.hasNext()) {
+                    String strB2 = b((String) it2.next());
+                    if (strB2 != null) {
+                        arrayList2.add(strB2);
+                    }
                 }
-                Object obj = arrayList.get(i2);
-                i2++;
-                File file3 = (File) obj;
-                File[] fileArrListFiles2 = file3.listFiles();
-                if (fileArrListFiles2 == null) {
-                    fileArrListFiles2 = new File[0];
-                }
-                String name = file3.getName();
-                name.getClass();
-                long length = 0;
-                for (File file4 : fileArrListFiles2) {
-                    length += file4.length();
-                }
-                if (fileArrListFiles2.length != 0) {
-                    lValueOf = Long.valueOf(fileArrListFiles2[0].lastModified());
-                    int i3 = 1;
-                    int length2 = fileArrListFiles2.length - 1;
-                    if (1 <= length2) {
+                if (!arrayList2.isEmpty()) {
+                    if (!arrayList2.isEmpty()) {
+                        int size = arrayList2.size();
                         while (true) {
-                            Long lValueOf2 = Long.valueOf(fileArrListFiles2[i3].lastModified());
-                            if (lValueOf.compareTo(lValueOf2) < 0) {
-                                lValueOf = lValueOf2;
-                            }
-                            if (i3 == length2) {
+                            if (i >= size) {
+                                e4Var = e4.c;
                                 break;
-                            } else {
-                                i3++;
+                            }
+                            Object obj = arrayList2.get(i);
+                            i++;
+                            if (!setO.contains((String) obj)) {
+                                e4Var = e4.d;
+                                break;
                             }
                         }
+                    } else {
+                        e4Var = e4.c;
+                        break;
                     }
                 } else {
-                    lValueOf = null;
+                    e4Var = e4.f;
                 }
-                if (lValueOf != null) {
-                    jLongValue = lValueOf.longValue();
-                }
-                arrayList2.add(new z9(length, jLongValue, name));
+            } else {
+                e4Var = e4.e;
             }
-            int[] iArr = ba.a;
-            int size2 = arrayList2.size();
-            int i4 = 0;
-            while (i4 < size2) {
-                Object obj2 = arrayList2.get(i4);
-                i4++;
-                jLongValue += ((z9) obj2).b;
-            }
-            ArrayList arrayList3 = new ArrayList();
-            for (z9 z9Var : ty.B(arrayList2, new o2((byte) 2))) {
-                if (jLongValue <= 50331648) {
-                    break;
-                }
-                arrayList3.add(z9Var.a);
-                jLongValue -= z9Var.b;
-            }
-            int size3 = arrayList3.size();
-            while (i < size3) {
-                Object obj3 = arrayList3.get(i);
-                i++;
-                zg0.j0(new File(file, (String) obj3));
-            }
+            String str = (String) uy.an(listC);
+            d4Var = new d4(e4Var, str != null ? u02.F(str, 16) : null);
+            b = d4Var;
         }
+        return d4Var;
     }
 
-    public final void g(String str, OutputStream outputStream) throws IOException {
+    public static String b(String str) {
         str.getClass();
-        AtomicFile atomicFileA = a(str);
-        if (atomicFileA.getBaseFile().length() > 1048576) {
-            m40.qq("Failed requirement.");
-            return;
+        String lowerCase = c12.he(u02.K(str).toString(), ":", "").toLowerCase(Locale.ROOT);
+        lowerCase.getClass();
+        if (a.e(lowerCase)) {
+            return lowerCase;
         }
-        byte[] fully = atomicFileA.readFully();
-        if (fully.length <= 1048576) {
-            outputStream.write(fully);
-        } else {
-            m40.qq("Failed requirement.");
-        }
+        return null;
     }
 
-    public final void h(String str, String str2) throws IOException {
-        File file = this.a;
-        file.mkdirs();
-        File file2 = new File(file, str);
-        File file3 = new File(file2.getParentFile(), str.concat(".tmp"));
-        byte[] bytes = str2.getBytes(xr.a);
-        bytes.getClass();
-        if (bytes.length > 8388608) {
-            m40.b(str.concat(" is over the size limit"));
-        } else {
-            zg0.go(file3, bytes);
-            Files.move(file3.toPath(), file2.toPath(), StandardCopyOption.REPLACE_EXISTING, StandardCopyOption.ATOMIC_MOVE);
+    /* JADX WARN: Code duplicated, block: B:20:0x004d A[Catch: Exception -> 0x00bc, TryCatch #0 {Exception -> 0x00bc, blocks: (B:3:0x0003, B:5:0x000f, B:23:0x0060, B:24:0x0062, B:26:0x006c, B:28:0x008e, B:30:0x0093, B:31:0x0096, B:32:0x00ae, B:8:0x0021, B:10:0x0027, B:11:0x002c, B:13:0x0032, B:15:0x0035, B:17:0x0041, B:16:0x003a, B:20:0x004d, B:21:0x0052), top: B:37:0x0003 }] */
+    public static List c(Context context) {
+        Signature[] apkContentsSigners;
+        Signature[] signingCertificateHistory;
+        context.getClass();
+        try {
+            PackageManager packageManager = context.getPackageManager();
+            if (Build.VERSION.SDK_INT >= 28) {
+                SigningInfo signingInfo = packageManager.getPackageInfo(context.getPackageName(), 134217728).signingInfo;
+                if (signingInfo == null) {
+                    apkContentsSigners = null;
+                } else if (signingInfo.hasMultipleSigners() || (signingCertificateHistory = signingInfo.getSigningCertificateHistory()) == null) {
+                    apkContentsSigners = signingInfo.getApkContentsSigners();
+                } else {
+                    int length = signingCertificateHistory.length;
+                    Signature[] signatureArr = (Signature[]) (1 >= length ? a9.i(signingCertificateHistory) : s40.b3(signingCertificateHistory[length - 1])).toArray(new Signature[0]);
+                    if (signatureArr != null) {
+                        apkContentsSigners = signatureArr;
+                    } else {
+                        apkContentsSigners = signingInfo.getApkContentsSigners();
+                    }
+                }
+            } else {
+                apkContentsSigners = packageManager.getPackageInfo(context.getPackageName(), 64).signatures;
+            }
+            if (apkContentsSigners == null) {
+                apkContentsSigners = new Signature[0];
+            }
+            ArrayList arrayList = new ArrayList(apkContentsSigners.length);
+            for (Signature signature : apkContentsSigners) {
+                byte[] bArrDigest = MessageDigest.getInstance("SHA-256").digest(signature.toByteArray());
+                bArrDigest.getClass();
+                StringBuilder sb = new StringBuilder();
+                sb.append((CharSequence) "");
+                int i = 0;
+                for (byte b2 : bArrDigest) {
+                    i++;
+                    if (i > 1) {
+                        sb.append((CharSequence) "");
+                    }
+                    sb.append((CharSequence) String.format("%02x", Arrays.copyOf(new Object[]{Byte.valueOf(b2)}, 1)));
+                }
+                sb.append((CharSequence) "");
+                arrayList.add(sb.toString());
+            }
+            return arrayList;
+        } catch (Exception unused) {
+            return jb0.c;
         }
-    }
-
-    public f4(Context context) {
-        this.a = new File(context.getCacheDir(), "native-exports");
-    }
-
-    public /* synthetic */ f4(File file) {
-        this.a = file;
     }
 }

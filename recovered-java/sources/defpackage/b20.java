@@ -1,75 +1,67 @@
 package defpackage;
 
-import android.content.SharedPreferences;
-import android.os.CountDownTimer;
-import android.widget.TextView;
-import com.aero.khod.R;
 import com.chess.assistant.home.CoordinatesActivity;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class b20 extends CountDownTimer {
-    public final /* synthetic */ CoordinatesActivity a;
+public final /* synthetic */ class b20 implements sk0 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ CoordinatesActivity d;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public b20(CoordinatesActivity coordinatesActivity) {
-        super(30000L, 250L);
-        this.a = coordinatesActivity;
+    public /* synthetic */ b20(CoordinatesActivity coordinatesActivity, byte b) {
+        this.c = b;
+        this.d = coordinatesActivity;
     }
 
-    @Override // android.os.CountDownTimer
-    public final void onFinish() {
-        String string;
-        int i = CoordinatesActivity.c2;
-        CoordinatesActivity coordinatesActivity = this.a;
-        coordinatesActivity.b2 = false;
-        SharedPreferences sharedPreferences = coordinatesActivity.getSharedPreferences("coords_trainer", 0);
-        String str = coordinatesActivity.c1 ? "best_white" : "best_black";
-        boolean z = coordinatesActivity.b3 > sharedPreferences.getInt(str, 0);
-        if (z) {
-            sharedPreferences.edit().putInt(str, coordinatesActivity.b3).apply();
-        }
-        TextView textView = coordinatesActivity.a2;
-        if (textView == null) {
-            yq0.d2("prompt");
-            throw null;
-        }
-        textView.setText(coordinatesActivity.getString(R.string.rb_coords_score, Integer.valueOf(coordinatesActivity.b3)));
-        TextView textView2 = coordinatesActivity.a3;
-        if (textView2 == null) {
-            yq0.d2("info");
-            throw null;
-        }
-        if (z) {
-            string = coordinatesActivity.getString(R.string.rb_coords_record);
-        } else {
-            string = coordinatesActivity.getString(R.string.rb_coords_best, Integer.valueOf(coordinatesActivity.getSharedPreferences("coords_trainer", 0).getInt(coordinatesActivity.c1 ? "best_white" : "best_black", 0)));
-        }
-        textView2.setText(string);
-        TextView textView3 = coordinatesActivity.b0;
-        if (textView3 == null) {
-            yq0.d2("start");
-            throw null;
-        }
-        textView3.setText(coordinatesActivity.getString(R.string.rb_coords_again));
-        TextView textView4 = coordinatesActivity.b0;
-        if (textView4 != null) {
-            textView4.setVisibility(0);
-        } else {
-            yq0.d2("start");
-            throw null;
-        }
-    }
-
-    @Override // android.os.CountDownTimer
-    public final void onTick(long j) {
-        CoordinatesActivity coordinatesActivity = this.a;
-        TextView textView = coordinatesActivity.a3;
-        if (textView != null) {
-            textView.setText(coordinatesActivity.getString(R.string.rb_coords_running, Integer.valueOf(coordinatesActivity.b3), Integer.valueOf((int) ((j + 999) / 1000))));
-        } else {
-            yq0.d2("info");
-            throw null;
+    @Override // defpackage.sk0
+    public final Object h(Object obj) {
+        byte b = this.c;
+        qc2 qc2Var = qc2.a;
+        CoordinatesActivity coordinatesActivity = this.d;
+        switch (b) {
+            case 0:
+                int iIntValue = ((Integer) obj).intValue();
+                int i = CoordinatesActivity.c2;
+                boolean z = iIntValue == 0;
+                coordinatesActivity.c1 = z;
+                gb0 gb0Var = coordinatesActivity.a1;
+                if (gb0Var == null) {
+                    zq0.d2("board");
+                    throw null;
+                }
+                gb0Var.setWhite(z);
+                coordinatesActivity.vv();
+                return qc2Var;
+            default:
+                String str = (String) obj;
+                int i2 = CoordinatesActivity.c2;
+                str.getClass();
+                if (coordinatesActivity.b2) {
+                    boolean zEquals = str.equals(coordinatesActivity.c0);
+                    gb0 gb0Var2 = coordinatesActivity.a1;
+                    if (gb0Var2 == null) {
+                        zq0.d2("board");
+                        throw null;
+                    }
+                    gb0Var2.setFlash(new dh1(str, Boolean.valueOf(zEquals)));
+                    gb0 gb0Var3 = coordinatesActivity.a1;
+                    if (gb0Var3 == null) {
+                        zq0.d2("board");
+                        throw null;
+                    }
+                    gb0Var3.invalidate();
+                    gb0 gb0Var4 = coordinatesActivity.a1;
+                    if (gb0Var4 == null) {
+                        zq0.d2("board");
+                        throw null;
+                    }
+                    gb0Var4.postDelayed(new z(coordinatesActivity, (byte) 14), 220L);
+                    if (zEquals) {
+                        coordinatesActivity.b3++;
+                        coordinatesActivity.uu();
+                    }
+                }
+                return qc2Var;
         }
     }
 }

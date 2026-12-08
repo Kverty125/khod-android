@@ -1,75 +1,87 @@
-.class public final Lze1;
-.super Lho1;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final synthetic Lze1;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Lhk0;
 
 
 # instance fields
-.field public final g:Ljava/lang/Throwable;
+.field public final synthetic c:B
+
+.field public final synthetic d:Lcom/chess/assistant/home/OpeningsActivity;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/Throwable;)V
+.method public synthetic constructor <init>(Lcom/chess/assistant/home/OpeningsActivity;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p2, p0, Lze1;->c:B
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lze1;->g:Ljava/lang/Throwable;
+    iput-object p1, p0, Lze1;->d:Lcom/chess/assistant/home/OpeningsActivity;
 
+    .line 4
     .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 6
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final toString()Ljava/lang/String;
-    .locals 2
+.method public final a()Ljava/lang/Object;
+    .locals 1
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    iget-byte v0, p0, Lze1;->c:B
 
     .line 2
     .line 3
-    const-string v1, "FAILURE ("
+    iget-object p0, p0, Lze1;->d:Lcom/chess/assistant/home/OpeningsActivity;
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    packed-switch v0, :pswitch_data_0
 
     .line 6
     .line 7
     .line 8
-    iget-object p0, p0, Lze1;->g:Ljava/lang/Throwable;
+    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
 
     .line 9
     .line 10
-    invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
-
     .line 11
+    sget-object p0, Lqc2;->a:Lqc2;
+
     .line 12
     .line 13
-    move-result-object p0
+    return-object p0
 
     .line 14
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    :pswitch_0
+    sget v0, Lcom/chess/assistant/home/OpeningsActivity;->b1:I
 
     .line 15
     .line 16
-    .line 17
-    const-string p0, ")"
+    invoke-virtual {p0}, Landroid/content/Context;->getAssets()Landroid/content/res/AssetManager;
 
+    .line 17
     .line 18
     .line 19
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object p0
 
     .line 20
+    const-string v0, "openings/transpositions.tsv"
+
     .line 21
     .line 22
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {p0, v0}, Landroid/content/res/AssetManager;->open(Ljava/lang/String;)Ljava/io/InputStream;
 
     .line 23
     .line 24
@@ -77,5 +89,79 @@
     move-result-object p0
 
     .line 26
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 27
+    .line 28
+    .line 29
     return-object p0
+
+    .line 30
+    :pswitch_1
+    sget v0, Lcom/chess/assistant/home/OpeningsActivity;->b1:I
+
+    .line 31
+    .line 32
+    invoke-virtual {p0}, Landroid/content/Context;->getAssets()Landroid/content/res/AssetManager;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object p0
+
+    .line 36
+    const-string v0, "openings/lines.tsv"
+
+    .line 37
+    .line 38
+    invoke-virtual {p0, v0}, Landroid/content/res/AssetManager;->open(Ljava/lang/String;)Ljava/io/InputStream;
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-object p0
+
+    .line 42
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 43
+    .line 44
+    .line 45
+    return-object p0
+
+    .line 46
+    :pswitch_2
+    sget v0, Lcom/chess/assistant/home/OpeningsActivity;->b1:I
+
+    .line 47
+    .line 48
+    new-instance v0, Landroid/widget/LinearLayout;
+
+    .line 49
+    .line 50
+    invoke-direct {v0, p0}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
+
+    .line 51
+    .line 52
+    .line 53
+    const/4 p0, 0x1
+
+    .line 54
+    invoke-virtual {v0, p0}, Landroid/widget/LinearLayout;->setOrientation(I)V
+
+    .line 55
+    .line 56
+    .line 57
+    return-object v0
+
+    .line 58
+    nop
+
+    .line 59
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -1,130 +1,122 @@
 .class public final Lrx;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Lzx;
+.implements Lay;
 
 
-# instance fields
-.field public final a:Ljava/lang/String;
+# static fields
+.field public static final a:Lrx;
+
+.field public static final b:Lrx;
+
+.field public static final c:Lrx;
+
+.field public static final d:Lrx;
+
+.field public static final e:Lrx;
+
+.field public static final f:Lrx;
+
+.field public static final g:Lrx;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lrx;->a:Ljava/lang/String;
-
-    .line 5
-    .line 6
-    return-void
-.end method
-
-
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
+.method static synthetic constructor <clinit>()V
     .locals 1
 
     .line 1
-    if-eq p0, p1, :cond_1
+    new-instance v0, Lrx;
 
     .line 2
     .line 3
-    instance-of v0, p1, Lrx;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    if-eqz v0, :cond_0
-
     .line 6
+    sput-object v0, Lrx;->a:Lrx;
+
     .line 7
-    check-cast p1, Lrx;
-
     .line 8
+    new-instance v0, Lrx;
+
     .line 9
-    iget-object p0, p0, Lrx;->a:Ljava/lang/String;
-
     .line 10
-    .line 11
-    iget-object p1, p1, Lrx;->a:Ljava/lang/String;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
+    .line 11
     .line 12
     .line 13
-    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+    sput-object v0, Lrx;->b:Lrx;
 
     .line 14
     .line 15
-    .line 16
-    move-result p0
+    new-instance v0, Lrx;
 
+    .line 16
     .line 17
-    if-nez p0, :cond_1
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 18
     .line 19
-    :cond_0
-    const/4 p0, 0x0
-
     .line 20
-    return p0
+    sput-object v0, Lrx;->c:Lrx;
 
     .line 21
-    :cond_1
-    const/4 p0, 0x1
-
     .line 22
-    return p0
-.end method
+    new-instance v0, Lrx;
 
-.method public final hashCode()I
-    .locals 0
+    .line 23
+    .line 24
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    .line 1
-    iget-object p0, p0, Lrx;->a:Ljava/lang/String;
+    .line 25
+    .line 26
+    .line 27
+    sput-object v0, Lrx;->d:Lrx;
 
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
+    .line 28
+    .line 29
+    new-instance v0, Lrx;
 
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
+    .line 30
+    .line 31
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    .line 7
-    return p0
-.end method
+    .line 32
+    .line 33
+    .line 34
+    sput-object v0, Lrx;->e:Lrx;
 
-.method public final toString()Ljava/lang/String;
-    .locals 2
+    .line 35
+    .line 36
+    new-instance v0, Lrx;
 
-    .line 1
-    const-string v0, "ActivityDetail(id="
+    .line 37
+    .line 38
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    .line 2
-    .line 3
-    const-string v1, ")"
+    .line 39
+    .line 40
+    .line 41
+    sput-object v0, Lrx;->f:Lrx;
 
-    .line 4
-    .line 5
-    iget-object p0, p0, Lrx;->a:Ljava/lang/String;
+    .line 42
+    .line 43
+    new-instance v0, Lrx;
 
-    .line 6
-    .line 7
-    invoke-static {v0, p0, v1}, Lfy1;->mm(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .line 44
+    .line 45
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    .line 8
-    .line 9
-    .line 10
-    move-result-object p0
+    .line 46
+    .line 47
+    .line 48
+    sput-object v0, Lrx;->g:Lrx;
 
-    .line 11
-    return-object p0
+    .line 49
+    .line 50
+    return-void
 .end method

@@ -1,130 +1,112 @@
 package defpackage;
 
-import java.util.HashMap;
-import java.util.Map;
+import android.view.View;
+import java.util.NoSuchElementException;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class n40 {
-    public final HashMap a;
+public final /* synthetic */ class n40 implements md1 {
+    public final /* synthetic */ byte c;
 
-    public n40(byte b) {
-        switch (b) {
-            case 1:
-                this.a = new HashMap();
-                break;
-            case 2:
-                this.a = new HashMap();
-                break;
-            case 3:
-                this.a = new HashMap();
-                break;
-            case 4:
-                this.a = new HashMap();
-                break;
+    public static /* synthetic */ void a() {
+        throw new ClassCastException();
+    }
+
+    public static /* synthetic */ void b(Object obj) {
+        throw new IllegalArgumentException(obj.toString());
+    }
+
+    public static /* synthetic */ void c(Object obj, Object obj2) {
+        throw new z22("Fragment " + obj + obj2);
+    }
+
+    public static /* synthetic */ void d(Object obj, String str) {
+        throw new IllegalStateException(str + obj);
+    }
+
+    public static /* synthetic */ void f(String str) {
+        throw new IllegalStateException(str);
+    }
+
+    public static /* synthetic */ void g(String str, int i, Object obj, Object obj2, Object obj3) {
+        throw new IllegalArgumentException((str + i + obj + obj2 + obj3).toString());
+    }
+
+    public static /* synthetic */ void h(String str, Object obj, Object obj2) {
+        throw new IllegalStateException((str + obj + obj2).toString());
+    }
+
+    public static /* synthetic */ void ii(String str, Object obj, Object obj2, Object obj3) {
+        throw new IllegalArgumentException(str + obj + obj2 + obj3);
+    }
+
+    public static /* synthetic */ void jj(String str, Object obj, Object obj2, Object obj3, Object obj4) {
+        throw new IllegalStateException((str + obj + obj2 + obj3 + obj4).toString());
+    }
+
+    public static /* synthetic */ void kk() {
+        throw new NoSuchElementException();
+    }
+
+    public static /* synthetic */ void ll(Object obj, String str) {
+        throw new IllegalStateException((str + obj).toString());
+    }
+
+    public static /* synthetic */ void mm(String str) {
+        throw new IndexOutOfBoundsException(str);
+    }
+
+    public static /* synthetic */ void nn(String str, Object obj, Object obj2) {
+        throw new IllegalStateException(str + obj + obj2);
+    }
+
+    public static /* synthetic */ void oo() {
+        throw new sz();
+    }
+
+    public static /* synthetic */ void pp(Object obj, String str) {
+        throw new IllegalArgumentException(str + obj);
+    }
+
+    public static /* synthetic */ void qq(String str) {
+        throw new IllegalArgumentException(str);
+    }
+
+    public static /* synthetic */ void rr(Object obj, String str) {
+        throw new IllegalStateException(str + obj);
+    }
+
+    public static /* synthetic */ void ss(String str) {
+        throw new NullPointerException(str);
+    }
+
+    public static /* synthetic */ void tt(String str) {
+        throw new NoSuchElementException(str);
+    }
+
+    public static /* synthetic */ void uu(String str) throws qr2 {
+        throw new qr2(str);
+    }
+
+    @Override // defpackage.md1
+    public final rh2 e(View view, rh2 rh2Var) {
+        switch (this.c) {
+            case 14:
+                view.getClass();
+                mq0 mq0VarF = rh2Var.a.f(647);
+                mq0VarF.getClass();
+                view.setPadding(mq0VarF.a, mq0VarF.b, mq0VarF.c, mq0VarF.d);
+                return rh2Var;
             default:
-                this.a = new HashMap();
-                break;
-        }
-    }
-
-    public final synchronized Integer a(String str, long j, boolean z) {
-        rq1 rq1Var = (rq1) this.a.get(str);
-        if (rq1Var != null && !z) {
-            long j2 = rq1Var.a;
-            if (j >= j2 && j - j2 < 60000) {
-                rq1Var.b++;
-                return null;
-            }
-        }
-        int i = rq1Var != null ? rq1Var.b : 0;
-        if (rq1Var == null) {
-            HashMap map = this.a;
-            rq1 rq1Var2 = new rq1();
-            rq1Var2.a = j;
-            rq1Var2.b = 0;
-            map.put(str, rq1Var2);
-        } else {
-            rq1Var.a = j;
-            rq1Var.b = 0;
-        }
-        return Integer.valueOf(i);
-    }
-
-    public final void b(HashMap map) {
-        for (Map.Entry entry : map.entrySet()) {
-            String str = (String) entry.getKey();
-            Object value = entry.getValue();
-            HashMap map2 = this.a;
-            if (value == null) {
-                map2.put(str, null);
-            } else {
-                Class<?> cls = value.getClass();
-                if (cls == Boolean.class || cls == Byte.class || cls == Integer.class || cls == Long.class || cls == Float.class || cls == Double.class || cls == String.class || cls == Boolean[].class || cls == Byte[].class || cls == Integer[].class || cls == Long[].class || cls == Float[].class || cls == Double[].class || cls == String[].class) {
-                    map2.put(str, value);
-                } else {
-                    int i = 0;
-                    if (cls == boolean[].class) {
-                        boolean[] zArr = (boolean[]) value;
-                        String str2 = o40.b;
-                        Boolean[] boolArr = new Boolean[zArr.length];
-                        while (i < zArr.length) {
-                            boolArr[i] = Boolean.valueOf(zArr[i]);
-                            i++;
-                        }
-                        map2.put(str, boolArr);
-                    } else if (cls == byte[].class) {
-                        byte[] bArr = (byte[]) value;
-                        String str3 = o40.b;
-                        Byte[] bArr2 = new Byte[bArr.length];
-                        while (i < bArr.length) {
-                            bArr2[i] = Byte.valueOf(bArr[i]);
-                            i++;
-                        }
-                        map2.put(str, bArr2);
-                    } else if (cls == int[].class) {
-                        int[] iArr = (int[]) value;
-                        String str4 = o40.b;
-                        Integer[] numArr = new Integer[iArr.length];
-                        while (i < iArr.length) {
-                            numArr[i] = Integer.valueOf(iArr[i]);
-                            i++;
-                        }
-                        map2.put(str, numArr);
-                    } else if (cls == long[].class) {
-                        long[] jArr = (long[]) value;
-                        String str5 = o40.b;
-                        Long[] lArr = new Long[jArr.length];
-                        while (i < jArr.length) {
-                            lArr[i] = Long.valueOf(jArr[i]);
-                            i++;
-                        }
-                        map2.put(str, lArr);
-                    } else if (cls == float[].class) {
-                        float[] fArr = (float[]) value;
-                        String str6 = o40.b;
-                        Float[] fArr2 = new Float[fArr.length];
-                        while (i < fArr.length) {
-                            fArr2[i] = Float.valueOf(fArr[i]);
-                            i++;
-                        }
-                        map2.put(str, fArr2);
-                    } else {
-                        if (cls != double[].class) {
-                            m40.ii("Key ", str, " has invalid type ", cls);
-                            return;
-                        }
-                        double[] dArr = (double[]) value;
-                        String str7 = o40.b;
-                        Double[] dArr2 = new Double[dArr.length];
-                        while (i < dArr.length) {
-                            dArr2[i] = Double.valueOf(dArr[i]);
-                            i++;
-                        }
-                        map2.put(str, dArr2);
-                    }
-                }
-            }
+                view.getClass();
+                oh2 oh2Var = rh2Var.a;
+                mq0 mq0VarF2 = oh2Var.f(647);
+                mq0VarF2.getClass();
+                mq0 mq0VarF3 = oh2Var.f(8);
+                mq0VarF3.getClass();
+                mq0 mq0VarC = mq0.c(mq0VarF2.a, mq0VarF2.b, mq0VarF2.c, Math.max(mq0VarF2.d, mq0VarF3.d));
+                view.setPadding(mq0VarC.a, mq0VarC.b, mq0VarC.c, mq0VarC.d);
+                return rh2.b;
         }
     }
 }

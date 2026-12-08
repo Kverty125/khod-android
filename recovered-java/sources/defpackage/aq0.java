@@ -1,27 +1,34 @@
 package defpackage;
 
-import java.util.Iterator;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class aq0 implements Iterable, cs0 {
-    public final /* synthetic */ byte c;
-    public final Object d;
+public final class aq0 {
+    public final int a;
+    public final Object b;
 
-    public /* synthetic */ aq0(Object obj, byte b) {
-        this.c = b;
-        this.d = obj;
+    public aq0(int i, Object obj) {
+        this.a = i;
+        this.b = obj;
     }
 
-    @Override // java.lang.Iterable
-    public final Iterator iterator() {
-        byte b = this.c;
-        Object obj = this.d;
-        switch (b) {
-            case 0:
-                return new bq0((Iterator) ((gk0) obj).a());
-            default:
-                return new w50((x50) obj);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (!(obj instanceof aq0)) {
+            return false;
+        }
+        aq0 aq0Var = (aq0) obj;
+        return this.a == aq0Var.a && zq0.a(this.b, aq0Var.b);
+    }
+
+    public final int hashCode() {
+        int iHashCode = Integer.hashCode(this.a) * 31;
+        Object obj = this.b;
+        return iHashCode + (obj == null ? 0 : obj.hashCode());
+    }
+
+    public final String toString() {
+        return "IndexedValue(index=" + this.a + ", value=" + this.b + ')';
     }
 }

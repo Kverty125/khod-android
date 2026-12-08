@@ -7,30 +7,30 @@ import android.content.res.TypedArray;
 import android.util.AttributeSet;
 import android.view.View;
 import android.view.ViewParent;
-import defpackage.aa0;
-import defpackage.bb2;
-import defpackage.co1;
-import defpackage.ho1;
-import defpackage.j32;
-import defpackage.jk2;
-import defpackage.qj2;
+import defpackage.ba0;
+import defpackage.dl2;
+import defpackage.io1;
+import defpackage.kk2;
+import defpackage.no1;
+import defpackage.sb2;
+import defpackage.z32;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public class SwitchMaterial extends j32 {
+public class SwitchMaterial extends z32 {
     public static final int[][] g1 = {new int[]{R.attr.state_enabled, R.attr.state_checked}, new int[]{R.attr.state_enabled, -16842912}, new int[]{-16842910, R.attr.state_checked}, new int[]{-16842910, -16842912}};
-    public final aa0 f1;
+    public final ba0 f1;
     public ColorStateList f2;
     public ColorStateList f3;
     public boolean g0;
 
     public SwitchMaterial(Context context, AttributeSet attributeSet) {
-        super(ho1.c3(context, attributeSet, com.aero.khod.R.attr.switchStyle, com.aero.khod.R.style.Widget_MaterialComponents_CompoundButton_Switch), attributeSet);
+        super(no1.c3(context, attributeSet, com.aero.khod.R.attr.switchStyle, com.aero.khod.R.style.Widget_MaterialComponents_CompoundButton_Switch), attributeSet);
         Context context2 = getContext();
-        this.f1 = new aa0(context2);
-        jk2.jj(context2, attributeSet, com.aero.khod.R.attr.switchStyle, com.aero.khod.R.style.Widget_MaterialComponents_CompoundButton_Switch);
-        int[] iArr = co1.vv;
-        jk2.kk(context2, attributeSet, iArr, com.aero.khod.R.attr.switchStyle, com.aero.khod.R.style.Widget_MaterialComponents_CompoundButton_Switch, new int[0]);
+        this.f1 = new ba0(context2);
+        dl2.jj(context2, attributeSet, com.aero.khod.R.attr.switchStyle, com.aero.khod.R.style.Widget_MaterialComponents_CompoundButton_Switch);
+        int[] iArr = io1.vv;
+        dl2.kk(context2, attributeSet, iArr, com.aero.khod.R.attr.switchStyle, com.aero.khod.R.style.Widget_MaterialComponents_CompoundButton_Switch, new int[0]);
         TypedArray typedArrayObtainStyledAttributes = context2.obtainStyledAttributes(attributeSet, iArr, com.aero.khod.R.attr.switchStyle, com.aero.khod.R.style.Widget_MaterialComponents_CompoundButton_Switch);
         this.g0 = typedArrayObtainStyledAttributes.getBoolean(0, false);
         typedArrayObtainStyledAttributes.recycle();
@@ -41,19 +41,19 @@ public class SwitchMaterial extends j32 {
         if (colorStateList != null) {
             return colorStateList;
         }
-        int iD2 = qj2.d2(getContext(), bb2.b2(this, com.aero.khod.R.attr.colorSurface));
-        int iD3 = qj2.d2(getContext(), bb2.b2(this, com.aero.khod.R.attr.colorControlActivated));
+        int iD2 = kk2.d2(getContext(), sb2.b2(this, com.aero.khod.R.attr.colorSurface));
+        int iD3 = kk2.d2(getContext(), sb2.b2(this, com.aero.khod.R.attr.colorControlActivated));
         float dimension = getResources().getDimension(com.aero.khod.R.dimen.mtrl_switch_thumb_elevation);
-        aa0 aa0Var = this.f1;
-        if (aa0Var.a) {
+        ba0 ba0Var = this.f1;
+        if (ba0Var.a) {
             float elevation = 0.0f;
             for (ViewParent parent = getParent(); parent instanceof View; parent = parent.getParent()) {
                 elevation += ((View) parent).getElevation();
             }
             dimension += elevation;
         }
-        int iA = aa0Var.a(dimension, iD2);
-        ColorStateList colorStateList2 = new ColorStateList(g1, new int[]{qj2.a2(iD2, iD3, 1.0f), iA, qj2.a2(iD2, iD3, 0.38f), iA});
+        int iA = ba0Var.a(dimension, iD2);
+        ColorStateList colorStateList2 = new ColorStateList(g1, new int[]{kk2.a2(iD2, iD3, 1.0f), iA, kk2.a2(iD2, iD3, 0.38f), iA});
         this.f2 = colorStateList2;
         return colorStateList2;
     }
@@ -63,10 +63,10 @@ public class SwitchMaterial extends j32 {
         if (colorStateList != null) {
             return colorStateList;
         }
-        int iD2 = qj2.d2(getContext(), bb2.b2(this, com.aero.khod.R.attr.colorSurface));
-        int iD3 = qj2.d2(getContext(), bb2.b2(this, com.aero.khod.R.attr.colorControlActivated));
-        int iD4 = qj2.d2(getContext(), bb2.b2(this, com.aero.khod.R.attr.colorOnSurface));
-        ColorStateList colorStateList2 = new ColorStateList(g1, new int[]{qj2.a2(iD2, iD3, 0.54f), qj2.a2(iD2, iD4, 0.32f), qj2.a2(iD2, iD3, 0.12f), qj2.a2(iD2, iD4, 0.12f)});
+        int iD2 = kk2.d2(getContext(), sb2.b2(this, com.aero.khod.R.attr.colorSurface));
+        int iD3 = kk2.d2(getContext(), sb2.b2(this, com.aero.khod.R.attr.colorControlActivated));
+        int iD4 = kk2.d2(getContext(), sb2.b2(this, com.aero.khod.R.attr.colorOnSurface));
+        ColorStateList colorStateList2 = new ColorStateList(g1, new int[]{kk2.a2(iD2, iD3, 0.54f), kk2.a2(iD2, iD4, 0.32f), kk2.a2(iD2, iD3, 0.12f), kk2.a2(iD2, iD4, 0.12f)});
         this.f3 = colorStateList2;
         return colorStateList2;
     }

@@ -1,19 +1,32 @@
 package defpackage;
 
-import android.view.View;
-import com.google.android.material.bottomappbar.BottomAppBar$Behavior;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class mi implements View.OnLayoutChangeListener {
-    public final /* synthetic */ BottomAppBar$Behavior a;
+public final class mi {
+    public final boolean a;
+    public final ni b;
 
-    public mi(BottomAppBar$Behavior bottomAppBar$Behavior) {
-        this.a = bottomAppBar$Behavior;
+    public mi(boolean z, ni niVar) {
+        this.a = z;
+        this.b = niVar;
     }
 
-    @Override // android.view.View.OnLayoutChangeListener
-    public final void onLayoutChange(View view, int i, int i2, int i3, int i4, int i5, int i6, int i7, int i8) {
-        throw null;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof mi)) {
+            return false;
+        }
+        mi miVar = (mi) obj;
+        return this.a == miVar.a && this.b == miVar.b;
+    }
+
+    public final int hashCode() {
+        return this.b.hashCode() + (Boolean.hashCode(this.a) * 31);
+    }
+
+    public final String toString() {
+        return "BookMatch(inBook=" + this.a + ", rights=" + this.b + ")";
     }
 }

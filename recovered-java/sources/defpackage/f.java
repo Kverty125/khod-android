@@ -3,7 +3,7 @@ package defpackage;
 import android.os.Parcel;
 import android.os.Parcelable;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class f implements Parcelable.ClassLoaderCreator {
     public final /* synthetic */ byte a;
@@ -19,20 +19,20 @@ public final class f implements Parcelable.ClassLoaderCreator {
                 if (parcel.readParcelable(classLoader) == null) {
                     return g.d;
                 }
-                m40.f("superState must be null");
+                n40.f("superState must be null");
                 return null;
             case 1:
-                return new si(parcel, classLoader);
+                return new ui(parcel, classLoader);
             case 2:
-                return new h20(parcel, classLoader);
+                return new i20(parcel, classLoader);
             case 3:
-                return new y11(parcel, classLoader);
+                return new c21(parcel, classLoader);
             case 4:
-                return new rp1(parcel, classLoader);
+                return new xp1(parcel, classLoader);
             case 5:
-                return new ix1(parcel, classLoader);
+                return new ox1(parcel, classLoader);
             default:
-                return new z82(parcel, classLoader);
+                return new p92(parcel, classLoader);
         }
     }
 
@@ -42,17 +42,17 @@ public final class f implements Parcelable.ClassLoaderCreator {
             case 0:
                 return new g[i];
             case 1:
-                return new si[i];
+                return new ui[i];
             case 2:
-                return new h20[i];
+                return new i20[i];
             case 3:
-                return new y11[i];
+                return new c21[i];
             case 4:
-                return new rp1[i];
+                return new xp1[i];
             case 5:
-                return new ix1[i];
+                return new ox1[i];
             default:
-                return new z82[i];
+                return new p92[i];
         }
     }
 
@@ -63,20 +63,20 @@ public final class f implements Parcelable.ClassLoaderCreator {
                 if (parcel.readParcelable(null) == null) {
                     return g.d;
                 }
-                m40.f("superState must be null");
+                n40.f("superState must be null");
                 return null;
             case 1:
-                return new si(parcel, null);
+                return new ui(parcel, null);
             case 2:
-                return new h20(parcel, null);
+                return new i20(parcel, null);
             case 3:
-                return new y11(parcel, null);
+                return new c21(parcel, null);
             case 4:
-                return new rp1(parcel, null);
+                return new xp1(parcel, null);
             case 5:
-                return new ix1(parcel, null);
+                return new ox1(parcel, null);
             default:
-                return new z82(parcel, null);
+                return new p92(parcel, null);
         }
     }
 }

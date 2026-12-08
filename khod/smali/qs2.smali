@@ -1,53 +1,104 @@
 .class public final Lqs2;
-.super Les2;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Lgr2;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# instance fields
-.field public final c:[B
-
-
-# direct methods
-.method public constructor <init>([B)V
-    .locals 2
+# virtual methods
+.method public final c(Lat2;)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x0
+    invoke-virtual {p0}, Lgr2;->b()V
 
     .line 2
-    const/16 v1, 0x19
-
     .line 3
     .line 4
-    invoke-static {p1, v0, v1}, Ljava/util/Arrays;->copyOfRange([BII)[B
+    iget-object p0, p0, Lgr2;->d:Lhr2;
 
     .line 5
     .line 6
-    .line 7
-    move-result-object v0
+    check-cast p0, Lrs2;
 
+    .line 7
     .line 8
-    invoke-direct {p0, v0}, Les2;-><init>([B)V
+    invoke-virtual {p1}, Lgr2;->a()Lhr2;
 
     .line 9
     .line 10
     .line 11
-    iput-object p1, p0, Lqs2;->c:[B
+    move-result-object p1
 
     .line 12
+    check-cast p1, Lbt2;
+
     .line 13
+    .line 14
+    invoke-static {p0, p1}, Lrs2;->ww(Lrs2;Lbt2;)V
+
+    .line 15
+    .line 16
+    .line 17
     return-void
 .end method
 
-
-# virtual methods
-.method public final h()[B
+.method public final d(Ltt2;)V
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lqs2;->c:[B
+    invoke-virtual {p0}, Lgr2;->b()V
 
     .line 2
     .line 3
-    return-object p0
+    .line 4
+    iget-object p0, p0, Lgr2;->d:Lhr2;
+
+    .line 5
+    .line 6
+    check-cast p0, Lrs2;
+
+    .line 7
+    .line 8
+    invoke-virtual {p1}, Lgr2;->a()Lhr2;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object p1
+
+    .line 12
+    check-cast p1, Lut2;
+
+    .line 13
+    .line 14
+    invoke-static {p0, p1}, Lrs2;->qq(Lrs2;Lut2;)V
+
+    .line 15
+    .line 16
+    .line 17
+    return-void
+.end method
+
+.method public final e(I)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Lgr2;->b()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lgr2;->d:Lhr2;
+
+    .line 5
+    .line 6
+    check-cast p0, Lrs2;
+
+    .line 7
+    .line 8
+    invoke-static {p0, p1}, Lrs2;->rr(Lrs2;I)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
 .end method

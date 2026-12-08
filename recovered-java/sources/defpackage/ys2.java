@@ -1,40 +1,68 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import android.os.IInterface;
+import android.os.Parcel;
+import android.os.RemoteException;
+import android.util.Log;
+import java.io.UnsupportedEncodingException;
+import java.util.Arrays;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ys2 extends nq2 {
-    private static final ys2 zzb;
-    private int zzd;
-    private int zze;
+public abstract class ys2 extends bl2 implements IInterface {
+    public final int b;
 
-    static {
-        ys2 ys2Var = new ys2();
-        zzb = ys2Var;
-        nq2.f(ys2.class, ys2Var);
+    public ys2(byte[] bArr) {
+        super("com.google.android.gms.common.internal.ICertData", (byte) 3);
+        if (bArr.length != 25) {
+            throw new IllegalArgumentException();
+        }
+        this.b = Arrays.hashCode(bArr);
     }
 
-    public static ys2 pp() {
-        return zzb;
+    public static byte[] ii(String str) {
+        try {
+            return str.getBytes("ISO-8859-1");
+        } catch (UnsupportedEncodingException e) {
+            throw new AssertionError(e);
+        }
     }
 
-    @Override // defpackage.nq2
-    public final Object jj(int i) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
+    public final boolean equals(Object obj) {
+        if (obj instanceof ys2) {
+            try {
+                ys2 ys2Var = (ys2) obj;
+                if (ys2Var.b == this.b) {
+                    return Arrays.equals(h(), new r91(ys2Var.h()).b);
+                }
+            } catch (RemoteException e) {
+                Log.e("GoogleCertificates", "Failed to get Google certificates from remote", e);
+                return false;
+            }
         }
-        if (i2 == 2) {
-            return new lr2(zzb, "\u0004\u0001\u0000\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0001᠌\u0000", new Object[]{"zzd", "zze", wp2.ii});
+        return false;
+    }
+
+    @Override // defpackage.bl2
+    public final boolean g(int i, Parcel parcel, Parcel parcel2) {
+        if (i != 1) {
+            if (i != 2) {
+                return false;
+            }
+            parcel2.writeNoException();
+            parcel2.writeInt(this.b);
+            return true;
         }
-        if (i2 == 3) {
-            return new ys2();
-        }
-        if (i2 == 4) {
-            return new mp2(zzb);
-        }
-        if (i2 == 5) {
-            return zzb;
-        }
-        throw null;
+        r91 r91Var = new r91(h());
+        parcel2.writeNoException();
+        int i2 = po2.a;
+        parcel2.writeStrongBinder(r91Var);
+        return true;
+    }
+
+    public abstract byte[] h();
+
+    public final int hashCode() {
+        return this.b;
     }
 }

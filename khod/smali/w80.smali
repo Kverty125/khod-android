@@ -1,239 +1,369 @@
 .class public final Lw80;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Ljava/util/Comparator;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final a:F
 
-.field public final synthetic b:[F
+.field public final b:I
+
+.field public final c:[[F
+
+.field public final d:[[F
+
+.field public final e:[[F
+
+.field public final f:[[F
+
+.field public final g:[[F
+
+.field public final h:[[F
+
+.field public final ii:[[F
+
+.field public final jj:[[F
+
+.field public final kk:[F
+
+.field public final ll:[F
 
 
 # direct methods
-.method public synthetic constructor <init>([FB)V
-    .locals 0
+.method public constructor <init>(FI)V
+    .locals 4
 
     .line 1
-    iput-byte p2, p0, Lw80;->a:B
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Lw80;->b:[F
-
-    .line 4
-    .line 5
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
-    .locals 1
-
-    .line 1
-    iget-byte v0, p0, Lw80;->a:B
-
     .line 2
     .line 3
-    iget-object p0, p0, Lw80;->b:[F
-
     .line 4
-    .line 5
-    packed-switch v0, :pswitch_data_0
+    iput p1, p0, Lw80;->a:F
 
+    .line 5
     .line 6
+    iput p2, p0, Lw80;->b:I
+
     .line 7
     .line 8
-    check-cast p1, Ljava/lang/Number;
+    new-array p1, p2, [[F
 
     .line 9
     .line 10
-    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+    const/4 v0, 0x0
 
     .line 11
-    .line 12
-    .line 13
-    move-result p1
+    move v1, v0
 
+    .line 12
+    :goto_0
+    const/16 v2, 0x30
+
+    .line 13
     .line 14
-    aget p1, p0, p1
+    if-ge v1, p2, :cond_0
 
     .line 15
     .line 16
-    invoke-static {p1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+    new-array v2, v2, [F
 
     .line 17
     .line 18
-    .line 19
-    move-result-object p1
+    aput-object v2, p1, v1
 
+    .line 19
     .line 20
-    check-cast p2, Ljava/lang/Number;
+    add-int/lit8 v1, v1, 0x1
 
     .line 21
     .line 22
-    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
+    goto :goto_0
 
     .line 23
+    :cond_0
+    iput-object p1, p0, Lw80;->c:[[F
+
     .line 24
     .line 25
-    move-result p2
+    iget p1, p0, Lw80;->b:I
 
     .line 26
-    aget p0, p0, p2
-
     .line 27
+    new-array p2, p1, [[F
+
     .line 28
-    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
     .line 29
-    .line 30
-    .line 31
-    move-result-object p0
+    move v1, v0
 
+    .line 30
+    :goto_1
+    if-ge v1, p1, :cond_1
+
+    .line 31
     .line 32
-    invoke-virtual {p1, p0}, Ljava/lang/Float;->compareTo(Ljava/lang/Object;)I
+    new-array v3, v2, [F
 
     .line 33
     .line 34
-    .line 35
-    move-result p0
+    aput-object v3, p2, v1
 
+    .line 35
     .line 36
-    return p0
+    add-int/lit8 v1, v1, 0x1
 
     .line 37
-    :pswitch_0
-    check-cast p1, Ljava/lang/Number;
-
     .line 38
+    goto :goto_1
+
     .line 39
-    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+    :cond_1
+    iput-object p2, p0, Lw80;->d:[[F
 
     .line 40
     .line 41
-    .line 42
-    move-result p1
+    iget p1, p0, Lw80;->b:I
 
+    .line 42
     .line 43
-    aget p1, p0, p1
+    new-array p2, p1, [[F
 
     .line 44
     .line 45
-    invoke-static {p1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+    move v1, v0
 
     .line 46
+    :goto_2
+    if-ge v1, p1, :cond_2
+
     .line 47
     .line 48
-    move-result-object p1
+    new-array v3, v2, [F
 
     .line 49
-    check-cast p2, Ljava/lang/Number;
-
     .line 50
-    .line 51
-    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
+    aput-object v3, p2, v1
 
+    .line 51
     .line 52
+    add-int/lit8 v1, v1, 0x1
+
     .line 53
     .line 54
-    move-result p2
+    goto :goto_2
 
     .line 55
-    aget p0, p0, p2
+    :cond_2
+    iput-object p2, p0, Lw80;->e:[[F
 
     .line 56
     .line 57
-    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+    iget p1, p0, Lw80;->b:I
 
     .line 58
     .line 59
-    .line 60
-    move-result-object p0
+    new-array p2, p1, [[F
 
+    .line 60
     .line 61
-    invoke-virtual {p1, p0}, Ljava/lang/Float;->compareTo(Ljava/lang/Object;)I
+    move v1, v0
 
     .line 62
+    :goto_3
+    const/16 v2, 0x10
+
     .line 63
     .line 64
-    move-result p0
+    if-ge v1, p1, :cond_3
 
     .line 65
-    return p0
-
     .line 66
-    :pswitch_1
-    check-cast p1, Ljava/lang/Number;
+    new-array v2, v2, [F
 
     .line 67
     .line 68
-    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+    aput-object v2, p2, v1
 
     .line 69
     .line 70
-    .line 71
-    move-result p1
+    add-int/lit8 v1, v1, 0x1
 
+    .line 71
     .line 72
-    aget p1, p0, p1
+    goto :goto_3
 
     .line 73
-    .line 74
-    invoke-static {p1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+    :cond_3
+    iput-object p2, p0, Lw80;->f:[[F
 
+    .line 74
     .line 75
+    iget p1, p0, Lw80;->b:I
+
     .line 76
     .line 77
-    move-result-object p1
+    new-array p2, p1, [[F
 
     .line 78
-    check-cast p2, Ljava/lang/Number;
-
     .line 79
+    move v1, v0
+
     .line 80
-    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
+    :goto_4
+    if-ge v1, p1, :cond_4
 
     .line 81
     .line 82
-    .line 83
-    move-result p2
+    new-array v3, v2, [F
 
+    .line 83
     .line 84
-    aget p0, p0, p2
+    aput-object v3, p2, v1
 
     .line 85
     .line 86
-    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+    add-int/lit8 v1, v1, 0x1
 
     .line 87
     .line 88
+    goto :goto_4
+
     .line 89
-    move-result-object p0
+    :cond_4
+    iput-object p2, p0, Lw80;->g:[[F
 
     .line 90
-    invoke-virtual {p1, p0}, Ljava/lang/Float;->compareTo(Ljava/lang/Object;)I
-
     .line 91
+    iget p1, p0, Lw80;->b:I
+
     .line 92
     .line 93
-    move-result p0
+    new-array p2, p1, [[F
 
     .line 94
-    return p0
-
     .line 95
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    move v1, v0
+
+    .line 96
+    :goto_5
+    if-ge v1, p1, :cond_5
+
+    .line 97
+    .line 98
+    new-array v3, v2, [F
+
+    .line 99
+    .line 100
+    aput-object v3, p2, v1
+
+    .line 101
+    .line 102
+    add-int/lit8 v1, v1, 0x1
+
+    .line 103
+    .line 104
+    goto :goto_5
+
+    .line 105
+    :cond_5
+    iput-object p2, p0, Lw80;->h:[[F
+
+    .line 106
+    .line 107
+    iget p1, p0, Lw80;->b:I
+
+    .line 108
+    .line 109
+    new-array p2, p1, [[F
+
+    .line 110
+    .line 111
+    move v1, v0
+
+    .line 112
+    :goto_6
+    const/4 v2, 0x3
+
+    .line 113
+    if-ge v1, p1, :cond_6
+
+    .line 114
+    .line 115
+    new-array v2, v2, [F
+
+    .line 116
+    .line 117
+    aput-object v2, p2, v1
+
+    .line 118
+    .line 119
+    add-int/lit8 v1, v1, 0x1
+
+    .line 120
+    .line 121
+    goto :goto_6
+
+    .line 122
+    :cond_6
+    iput-object p2, p0, Lw80;->ii:[[F
+
+    .line 123
+    .line 124
+    iget p1, p0, Lw80;->b:I
+
+    .line 125
+    .line 126
+    new-array p2, p1, [[F
+
+    .line 127
+    .line 128
+    :goto_7
+    if-ge v0, p1, :cond_7
+
+    .line 129
+    .line 130
+    new-array v1, v2, [F
+
+    .line 131
+    .line 132
+    aput-object v1, p2, v0
+
+    .line 133
+    .line 134
+    add-int/lit8 v0, v0, 0x1
+
+    .line 135
+    .line 136
+    goto :goto_7
+
+    .line 137
+    :cond_7
+    iput-object p2, p0, Lw80;->jj:[[F
+
+    .line 138
+    .line 139
+    iget p1, p0, Lw80;->b:I
+
+    .line 140
+    .line 141
+    new-array p1, p1, [F
+
+    .line 142
+    .line 143
+    iput-object p1, p0, Lw80;->kk:[F
+
+    .line 144
+    .line 145
+    const/4 p1, 0x2
+
+    .line 146
+    new-array p1, p1, [F
+
+    .line 147
+    .line 148
+    iput-object p1, p0, Lw80;->ll:[F
+
+    .line 149
+    .line 150
+    return-void
 .end method

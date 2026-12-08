@@ -1,83 +1,47 @@
-.class public final synthetic Lse;
+.class public final Lse;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final synthetic a:Lrk0;
+.field public final a:Lnm1;
+
+.field public final b:Ljava/lang/String;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lrk0;)V
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Lse;->a:Lrk0;
-
-    .line 2
-    .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a(Lcg;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lse;->a:Lrk0;
-
-    .line 5
-    .line 6
-    invoke-interface {p0, p1}, Lrk0;->h(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public final b(Lcg;Ljava/util/List;)V
+.method public synthetic constructor <init>(Ld60;)V
     .locals 1
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-object v0, p1, Ld60;->c:Ljava/lang/Object;
 
     .line 5
     .line 6
+    check-cast v0, Lnm1;
+
     .line 7
-    new-instance v0, Lcf;
-
     .line 8
-    .line 9
-    invoke-direct {v0, p1, p2}, Lcf;-><init>(Lcg;Ljava/util/List;)V
+    iput-object v0, p0, Lse;->a:Lnm1;
 
+    .line 9
     .line 10
+    iget-object p1, p1, Ld60;->d:Ljava/lang/Object;
+
     .line 11
     .line 12
-    iget-object p0, p0, Lse;->a:Lrk0;
+    check-cast p1, Ljava/lang/String;
 
     .line 13
     .line 14
-    invoke-interface {p0, v0}, Lrk0;->h(Ljava/lang/Object;)Ljava/lang/Object;
+    iput-object p1, p0, Lse;->b:Ljava/lang/String;
 
     .line 15
     .line 16
-    .line 17
     return-void
 .end method

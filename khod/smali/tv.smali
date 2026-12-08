@@ -1,18 +1,18 @@
 .class public final Ltv;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final a:C
+.field public final a:Ljava/util/ArrayList;
 
-.field public final b:Z
+.field public final b:I
 
 .field public final c:Ljava/util/ArrayList;
 
 
 # direct methods
-.method public constructor <init>(CZLjava/util/ArrayList;)V
+.method public constructor <init>(ILjava/util/ArrayList;Ljava/util/ArrayList;)V
     .locals 0
 
     .line 1
@@ -21,11 +21,11 @@
     .line 2
     .line 3
     .line 4
-    iput-char p1, p0, Ltv;->a:C
+    iput-object p2, p0, Ltv;->a:Ljava/util/ArrayList;
 
     .line 5
     .line 6
-    iput-boolean p2, p0, Ltv;->b:Z
+    iput p1, p0, Ltv;->b:I
 
     .line 7
     .line 8
@@ -38,6 +38,121 @@
 
 
 # virtual methods
+.method public final a()Z
+    .locals 5
+
+    .line 1
+    iget-object p0, p0, Ltv;->a:Ljava/util/ArrayList;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/util/ArrayList;->isEmpty()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    const/4 v1, 0x0
+
+    .line 8
+    if-nez v0, :cond_1
+
+    .line 9
+    .line 10
+    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v0
+
+    .line 14
+    move v2, v1
+
+    .line 15
+    :cond_0
+    if-ge v2, v0, :cond_1
+
+    .line 16
+    .line 17
+    invoke-virtual {p0, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object v3
+
+    .line 21
+    add-int/lit8 v2, v2, 0x1
+
+    .line 22
+    .line 23
+    check-cast v3, Ljava/lang/String;
+
+    .line 24
+    .line 25
+    const-string v4, "Q"
+
+    .line 26
+    .line 27
+    invoke-static {v3, v4}, Lc12;->me(Ljava/lang/String;Ljava/lang/String;)Z
+
+    .line 28
+    .line 29
+    .line 30
+    move-result v3
+
+    .line 31
+    if-eqz v3, :cond_0
+
+    .line 32
+    .line 33
+    const/4 p0, 0x1
+
+    .line 34
+    return p0
+
+    .line 35
+    :cond_1
+    return v1
+.end method
+
+.method public final b()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ltv;->a:Ljava/util/ArrayList;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    iget-object p0, p0, Ltv;->c:Ljava/util/ArrayList;
+
+    .line 8
+    .line 9
+    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p0
+
+    .line 13
+    sub-int/2addr v0, p0
+
+    .line 14
+    return v0
+.end method
+
 .method public final equals(Ljava/lang/Object;)Z
     .locals 2
 
@@ -58,61 +173,69 @@
 
     .line 8
     .line 9
-    iget-char v0, p0, Ltv;->a:C
+    iget-object v0, p0, Ltv;->a:Ljava/util/ArrayList;
 
     .line 10
     .line 11
-    iget-char v1, p1, Ltv;->a:C
+    iget-object v1, p1, Ltv;->a:Ljava/util/ArrayList;
 
     .line 12
     .line 13
-    if-ne v0, v1, :cond_0
+    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     .line 14
     .line 15
-    iget-boolean v0, p0, Ltv;->b:Z
-
     .line 16
+    move-result v0
+
     .line 17
-    iget-boolean v1, p1, Ltv;->b:Z
+    if-eqz v0, :cond_0
 
     .line 18
     .line 19
-    if-ne v0, v1, :cond_0
+    iget v0, p0, Ltv;->b:I
 
     .line 20
     .line 21
-    iget-object p0, p0, Ltv;->c:Ljava/util/ArrayList;
+    iget v1, p1, Ltv;->b:I
 
     .line 22
     .line 23
-    iget-object p1, p1, Ltv;->c:Ljava/util/ArrayList;
+    if-ne v0, v1, :cond_0
 
     .line 24
     .line 25
-    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+    iget-object p0, p0, Ltv;->c:Ljava/util/ArrayList;
 
     .line 26
     .line 27
-    .line 28
-    move-result p0
+    iget-object p1, p1, Ltv;->c:Ljava/util/ArrayList;
 
+    .line 28
     .line 29
-    if-nez p0, :cond_1
+    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     .line 30
     .line 31
+    .line 32
+    move-result p0
+
+    .line 33
+    if-nez p0, :cond_1
+
+    .line 34
+    .line 35
     :cond_0
     const/4 p0, 0x0
 
-    .line 32
+    .line 36
     return p0
 
-    .line 33
+    .line 37
     :cond_1
     const/4 p0, 0x1
 
-    .line 34
+    .line 38
     return p0
 .end method
 
@@ -120,11 +243,11 @@
     .locals 3
 
     .line 1
-    iget-char v0, p0, Ltv;->a:C
+    iget-object v0, p0, Ltv;->a:Ljava/util/ArrayList;
 
     .line 2
     .line 3
-    invoke-static {v0}, Ljava/lang/Character;->hashCode(C)I
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
 
     .line 4
     .line 5
@@ -139,11 +262,11 @@
     mul-int/2addr v0, v1
 
     .line 10
-    iget-boolean v2, p0, Ltv;->b:Z
+    iget v2, p0, Ltv;->b:I
 
     .line 11
     .line 12
-    invoke-static {v0, v1, v2}, Lfy1;->e(IIZ)I
+    invoke-static {v2, v0, v1}, Lvj0;->d(III)I
 
     .line 13
     .line 14
@@ -177,7 +300,7 @@
 
     .line 2
     .line 3
-    const-string v1, "KingLine(file="
+    const-string v1, "KingAttack(attackers="
 
     .line 4
     .line 5
@@ -186,16 +309,16 @@
     .line 6
     .line 7
     .line 8
-    iget-char v1, p0, Ltv;->a:C
+    iget-object v1, p0, Ltv;->a:Ljava/util/ArrayList;
 
     .line 9
     .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     .line 11
     .line 12
     .line 13
-    const-string v1, ", open="
+    const-string v1, ", weight="
 
     .line 14
     .line 15
@@ -204,16 +327,16 @@
     .line 16
     .line 17
     .line 18
-    iget-boolean v1, p0, Ltv;->b:Z
+    iget v1, p0, Ltv;->b:I
 
     .line 19
     .line 20
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     .line 21
     .line 22
     .line 23
-    const-string v1, ", heavy="
+    const-string v1, ", defenders="
 
     .line 24
     .line 25

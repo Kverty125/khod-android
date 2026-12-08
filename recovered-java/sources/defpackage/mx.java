@@ -1,52 +1,71 @@
 package defpackage;
 
-import com.aero.khod.R;
 import com.chess.assistant.classroom.ClassroomActivity;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class mx implements gk0 {
-    public final /* synthetic */ byte c = 0;
+public final /* synthetic */ class mx implements hk0 {
+    public final /* synthetic */ byte c;
     public final /* synthetic */ ClassroomActivity d;
-    public final /* synthetic */ String e;
-    public final /* synthetic */ ex f;
 
-    public /* synthetic */ mx(ClassroomActivity classroomActivity, ex exVar, String str) {
+    public /* synthetic */ mx(ClassroomActivity classroomActivity, byte b) {
+        this.c = b;
         this.d = classroomActivity;
-        this.f = exVar;
-        this.e = str;
     }
 
-    @Override // defpackage.gk0
+    @Override // defpackage.hk0
     public final Object a() {
         byte b = this.c;
-        zb2 zb2Var = zb2.a;
-        ex exVar = this.f;
-        String str = this.e;
+        qc2 qc2Var = qc2.a;
         ClassroomActivity classroomActivity = this.d;
         switch (b) {
             case 0:
                 int i = ClassroomActivity.d0;
-                classroomActivity.a0(new nx(classroomActivity, str, (byte) 3), exVar.b);
-                break;
-            default:
-                int i2 = ClassroomActivity.d0;
-                try {
-                    classroomActivity.f0(k62.g(classroomActivity.a3, str, exVar.a, null, 4));
-                    classroomActivity.e0();
-                } catch (ms1 e) {
-                    classroomActivity.d1(ClassroomActivity.e2(e.c));
-                } catch (IllegalArgumentException unused) {
-                    classroomActivity.d1(R.string.classroom_err_generic);
+                if (!sb2.tt(classroomActivity)) {
+                    classroomActivity.d0();
+                } else {
+                    n41 n41Var = n41.a;
+                    n41.a(classroomActivity, "class_open", new dh1("area", "teacher"));
+                    classroomActivity.b3(rx.g);
                 }
                 break;
+            case 1:
+                int i2 = ClassroomActivity.d0;
+                sb2.tt(classroomActivity);
+                n41 n41Var2 = n41.a;
+                n41.a(classroomActivity, "class_open", new dh1("area", "student"));
+                classroomActivity.b3(rx.e);
+                break;
+            case 2:
+                classroomActivity.c3.go(new String[]{"*/*"});
+                break;
+            case 3:
+                int i3 = ClassroomActivity.d0;
+                classroomActivity.b3(rx.d);
+                break;
+            case 4:
+                int i4 = ClassroomActivity.d0;
+                classroomActivity.b3(rx.f);
+                break;
+            case 5:
+                int i5 = ClassroomActivity.d0;
+                classroomActivity.b3(rx.b);
+                break;
+            case 6:
+                int i6 = ClassroomActivity.d0;
+                classroomActivity.b3(rx.a);
+                break;
+            case 7:
+                classroomActivity.c3.go(new String[]{"*/*"});
+                break;
+            case 8:
+                classroomActivity.c3.go(new String[]{"*/*"});
+                break;
+            default:
+                int i7 = ClassroomActivity.d0;
+                classroomActivity.g().c();
+                break;
         }
-        return zb2Var;
-    }
-
-    public /* synthetic */ mx(ClassroomActivity classroomActivity, String str, ex exVar) {
-        this.d = classroomActivity;
-        this.e = str;
-        this.f = exVar;
+        return qc2Var;
     }
 }

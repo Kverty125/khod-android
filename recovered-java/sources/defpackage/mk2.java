@@ -1,61 +1,57 @@
 package defpackage;
 
-import android.os.Bundle;
-import android.os.Parcel;
 import android.os.RemoteException;
+import java.util.HashSet;
+import java.util.Iterator;
 import java.util.Objects;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class mk2 extends ok2 {
-    public final /* synthetic */ al2 e;
-    public final /* synthetic */ long f;
-    public final /* synthetic */ z42 g;
-    public final /* synthetic */ pk2 h;
+public final class mk2 extends wl2 {
+    public final /* synthetic */ byte d = 0;
+    public final /* synthetic */ Object e;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public mk2(pk2 pk2Var, z42 z42Var, al2 al2Var, long j, z42 z42Var2) {
-        super(pk2Var, z42Var);
-        this.e = al2Var;
-        this.f = j;
-        this.g = z42Var2;
+    public mk2(pk2 pk2Var) {
         Objects.requireNonNull(pk2Var);
-        this.h = pk2Var;
+        this.e = pk2Var;
     }
 
-    @Override // defpackage.cl2
+    @Override // defpackage.wl2
     public final void b() {
-        al2 al2Var = this.e;
-        z42 z42Var = this.g;
-        pk2 pk2Var = this.h;
-        if (pk2.d(pk2Var)) {
-            a(new zy1(-2, null));
-            return;
+        switch (this.d) {
+            case 0:
+                pk2 pk2Var = (pk2) ((nk2) this.e).b;
+                pk2Var.b.b("unlinkToDeath", new Object[0]);
+                pk2Var.nn.asBinder().unlinkToDeath(pk2Var.kk, 0);
+                pk2Var.nn = null;
+                pk2Var.g = false;
+                return;
+            default:
+                pk2 pk2Var2 = (pk2) this.e;
+                synchronized (pk2Var2.f) {
+                    if (pk2Var2.ll.get() > 0 && pk2Var2.ll.decrementAndGet() > 0) {
+                        pk2Var2.b.b("Leaving the connection open for other ongoing calls.", new Object[0]);
+                        return;
+                    }
+                    if (pk2Var2.nn != null) {
+                        pk2Var2.b.b("Unbind from service.", new Object[0]);
+                        pk2Var2.a.unbindService(pk2Var2.mm);
+                        pk2Var2.g = false;
+                        pk2Var2.nn = null;
+                        pk2Var2.mm = null;
+                    }
+                    HashSet hashSet = pk2Var2.e;
+                    Iterator it = hashSet.iterator();
+                    while (it.hasNext()) {
+                        ((p52) it.next()).a(new RemoteException(String.valueOf(pk2Var2.c).concat(" : Binder has died.")));
+                    }
+                    hashSet.clear();
+                    return;
+                }
         }
-        if (pk2.c(pk2Var)) {
-            a(new zy1(-14, null));
-            return;
-        }
-        try {
-            yk2 yk2Var = pk2Var.e.nn;
-            Bundle bundleA = pk2.a(pk2Var, al2Var, this.f);
-            nk2 nk2Var = new nk2(pk2Var, z42Var, (byte) 0);
-            wk2 wk2Var = (wk2) yk2Var;
-            wk2Var.getClass();
-            Parcel parcelObtain = Parcel.obtain();
-            parcelObtain.writeInterfaceToken("com.google.android.play.core.integrity.protocol.IExpressIntegrityService");
-            int i = uk2.a;
-            parcelObtain.writeInt(1);
-            bundleA.writeToParcel(parcelObtain, 0);
-            parcelObtain.writeStrongBinder(nk2Var);
-            try {
-                wk2Var.a.transact(3, parcelObtain, null, 1);
-            } finally {
-                parcelObtain.recycle();
-            }
-        } catch (RemoteException e) {
-            pk2Var.a.a(e, "requestExpressIntegrityToken(%s, %s, %s)", al2Var.a, al2Var.b, 70170708425L);
-            z42Var.a(new zy1(-100, e));
-        }
+    }
+
+    public mk2(nk2 nk2Var) {
+        this.e = nk2Var;
     }
 }

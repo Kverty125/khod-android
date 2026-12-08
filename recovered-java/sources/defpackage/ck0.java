@@ -1,49 +1,52 @@
 package defpackage;
 
 import android.content.Context;
+import androidx.work.impl.WorkDatabase_Impl;
+import java.io.File;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ck0 implements c32 {
-    public final Context c;
-    public final String d;
-    public final v5 e;
-    public final boolean f;
-    public final boolean g;
-    public final o32 h;
-    public boolean ii;
+public final class ck0 extends js0 implements hk0 {
+    public final /* synthetic */ byte d;
+    public final /* synthetic */ Object e;
 
-    public ck0(Context context, String str, v5 v5Var, boolean z, boolean z2) {
-        v5Var.getClass();
-        this.c = context;
-        this.d = str;
-        this.e = v5Var;
-        this.f = z;
-        this.g = z2;
-        this.h = new o32(new bk0(this, (byte) 0));
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ ck0(Object obj, byte b) {
+        super(0);
+        this.d = b;
+        this.e = obj;
     }
 
-    @Override // java.io.Closeable, java.lang.AutoCloseable
-    public final void close() {
-        o32 o32Var = this.h;
-        if (o32Var.b()) {
-            ((ak0) o32Var.a()).close();
+    @Override // defpackage.hk0
+    public final Object a() {
+        bk0 bk0Var;
+        byte b = this.d;
+        Object obj = this.e;
+        switch (b) {
+            case 0:
+                dk0 dk0Var = (dk0) obj;
+                Context context = dk0Var.c;
+                String str = dk0Var.d;
+                if (str == null || !dk0Var.f) {
+                    bk0Var = new bk0(context, dk0Var.d, new cg((byte) 22), dk0Var.e, dk0Var.g);
+                } else {
+                    File noBackupFilesDir = context.getNoBackupFilesDir();
+                    noBackupFilesDir.getClass();
+                    bk0Var = new bk0(context, new File(noBackupFilesDir, str).getAbsolutePath(), new cg((byte) 22), dk0Var.e, dk0Var.g);
+                }
+                bk0Var.setWriteAheadLoggingEnabled(dk0Var.ii);
+                return bk0Var;
+            case 1:
+                return no1.oo((pf2) obj);
+            case 2:
+                ix1 ix1Var = (ix1) obj;
+                String strB = ix1Var.b();
+                WorkDatabase_Impl workDatabase_Impl = ix1Var.a;
+                workDatabase_Impl.a();
+                workDatabase_Impl.b();
+                return workDatabase_Impl.h().kk().f(strB);
+            default:
+                return new h10[((ih0[]) obj).length];
         }
-    }
-
-    @Override // defpackage.c32
-    public final xj0 kk() {
-        return ((ak0) this.h.a()).a(true);
-    }
-
-    @Override // defpackage.c32
-    public final void setWriteAheadLoggingEnabled(boolean z) {
-        o32 o32Var = this.h;
-        if (o32Var.b()) {
-            ak0 ak0Var = (ak0) o32Var.a();
-            ak0Var.getClass();
-            ak0Var.setWriteAheadLoggingEnabled(z);
-        }
-        this.ii = z;
     }
 }

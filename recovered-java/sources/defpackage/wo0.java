@@ -1,39 +1,47 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
-/* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class wo0 implements Runnable {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ bp0 d;
+import com.aero.khod.R;
+import com.chess.assistant.MainActivity;
+import java.util.LinkedHashMap;
 
-    public /* synthetic */ wo0(bp0 bp0Var, byte b) {
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
+/* JADX INFO: loaded from: classes.dex */
+public final /* synthetic */ class wo0 implements sk0 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ cp0 d;
+
+    public /* synthetic */ wo0(cp0 cp0Var, byte b) {
         this.c = b;
-        this.d = bp0Var;
+        this.d = cp0Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
+    @Override // defpackage.sk0
+    public final Object h(Object obj) {
         byte b = this.c;
-        bp0 bp0Var = this.d;
+        qc2 qc2Var = qc2.a;
+        cp0 cp0Var = this.d;
         switch (b) {
             case 0:
-                bp0Var.kk();
-                break;
-            case 1:
-                bp0Var.kk();
-                break;
-            case 2:
-                bp0Var.kk();
-                break;
-            case 3:
-                bp0Var.kk();
-                break;
-            case 4:
-                bp0Var.kk();
+                uz0 uz0Var = cp0Var.c;
+                int iIntValue = ((Integer) obj).intValue();
+                if ((iIntValue == 1) != uz0Var.c()) {
+                    boolean z = iIntValue == 1;
+                    MainActivity mainActivity = uz0Var.a;
+                    LinkedHashMap linkedHashMap = MainActivity.I;
+                    mainActivity.g1().uu.ll(z ? R.id.btnGameDraughts : R.id.btnGameChess, true);
+                    cp0Var.e.post(new xo0(cp0Var, (byte) 1));
+                }
                 break;
             default:
-                bp0Var.kk();
+                boolean zBooleanValue = ((Boolean) obj).booleanValue();
+                uz0 uz0Var2 = cp0Var.c;
+                if (zBooleanValue != uz0Var2.b()) {
+                    MainActivity mainActivity2 = uz0Var2.a;
+                    LinkedHashMap linkedHashMap2 = MainActivity.I;
+                    no1.c0(mainActivity2);
+                }
                 break;
         }
+        return qc2Var;
     }
 }

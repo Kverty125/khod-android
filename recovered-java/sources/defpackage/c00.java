@@ -1,147 +1,196 @@
 package defpackage;
 
-import android.app.Dialog;
-import android.content.Context;
+import android.content.Intent;
+import android.content.IntentSender;
 import android.os.Build;
 import android.os.Bundle;
-import android.view.View;
-import android.view.ViewGroup;
-import android.view.Window;
-import android.window.OnBackInvokedDispatcher;
-import com.aero.khod.R;
+import android.os.Handler;
+import android.os.Looper;
+import android.text.TextUtils;
+import androidx.activity.ComponentActivity;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.HashSet;
+import java.util.LinkedHashMap;
+import java.util.Objects;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public class c00 extends Dialog implements iu0, mt1 {
-    public ku0 c;
-    public final v70 d;
-    public final od1 e;
+public final class c00 {
+    public final LinkedHashMap a = new LinkedHashMap();
+    public final LinkedHashMap b = new LinkedHashMap();
+    public final LinkedHashMap c = new LinkedHashMap();
+    public final ArrayList d = new ArrayList();
+    public final transient LinkedHashMap e = new LinkedHashMap();
+    public final LinkedHashMap f = new LinkedHashMap();
+    public final Bundle g = new Bundle();
+    public final /* synthetic */ ComponentActivity h;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public c00(Context context, int i) {
-        super(context, i);
-        context.getClass();
-        this.d = new v70(this);
-        this.e = new od1(new y(this, (byte) 11));
+    public c00(ComponentActivity componentActivity) {
+        this.h = componentActivity;
     }
 
-    public static final void c(c00 c00Var) {
-        super.onBackPressed();
-    }
-
-    @Override // defpackage.mt1
-    public final r4 a() {
-        return (r4) this.d.c;
-    }
-
-    @Override // android.app.Dialog
-    public void addContentView(View view, ViewGroup.LayoutParams layoutParams) {
-        view.getClass();
-        b();
-        super.addContentView(view, layoutParams);
-    }
-
-    public final void b() {
-        Window window = getWindow();
-        window.getClass();
-        View decorView = window.getDecorView();
-        decorView.getClass();
-        decorView.setTag(R.id.view_tree_lifecycle_owner, this);
-        Window window2 = getWindow();
-        window2.getClass();
-        View decorView2 = window2.getDecorView();
-        decorView2.getClass();
-        decorView2.setTag(R.id.view_tree_on_back_pressed_dispatcher_owner, this);
-        Window window3 = getWindow();
-        window3.getClass();
-        View decorView3 = window3.getDecorView();
-        decorView3.getClass();
-        decorView3.setTag(R.id.view_tree_saved_state_registry_owner, this);
-    }
-
-    @Override // defpackage.iu0
-    public final ku0 e() {
-        ku0 ku0Var = this.c;
-        if (ku0Var != null) {
-            return ku0Var;
+    public final boolean a(int i, int i2, Intent intent) {
+        String str = (String) this.a.get(Integer.valueOf(i));
+        if (str == null) {
+            return false;
         }
-        ku0 ku0Var2 = new ku0(this);
-        this.c = ku0Var2;
-        return ku0Var2;
-    }
-
-    @Override // android.app.Dialog
-    public final void onBackPressed() {
-        this.e.c();
-    }
-
-    @Override // android.app.Dialog
-    public void onCreate(Bundle bundle) {
-        super.onCreate(bundle);
-        if (Build.VERSION.SDK_INT >= 33) {
-            OnBackInvokedDispatcher onBackInvokedDispatcher = getOnBackInvokedDispatcher();
-            onBackInvokedDispatcher.getClass();
-            od1 od1Var = this.e;
-            od1Var.e = onBackInvokedDispatcher;
-            od1Var.d(od1Var.g);
+        y0 y0Var = (y0) this.e.get(str);
+        if ((y0Var != null ? y0Var.a : null) != null) {
+            ArrayList arrayList = this.d;
+            if (arrayList.contains(str)) {
+                y0Var.a.b(y0Var.b.d3(intent, i2));
+                arrayList.remove(str);
+                return true;
+            }
         }
-        this.d.d(bundle);
-        ku0 ku0Var = this.c;
-        if (ku0Var == null) {
-            ku0Var = new ku0(this);
-            this.c = ku0Var;
+        this.f.remove(str);
+        this.g.putParcelable(str, new q0(intent, i2));
+        return true;
+    }
+
+    public final void b(int i, dl2 dl2Var, Object obj) {
+        Bundle bundleExtra;
+        int i2;
+        ComponentActivity componentActivity = this.h;
+        s0 s0VarA1 = dl2Var.a1(componentActivity, obj);
+        if (s0VarA1 != null) {
+            new Handler(Looper.getMainLooper()).post(new nk(this, i, s0VarA1, (byte) 2));
+            return;
         }
-        ku0Var.d(au0.ON_CREATE);
-    }
-
-    @Override // android.app.Dialog
-    public final Bundle onSaveInstanceState() {
-        Bundle bundleOnSaveInstanceState = super.onSaveInstanceState();
-        bundleOnSaveInstanceState.getClass();
-        this.d.e(bundleOnSaveInstanceState);
-        return bundleOnSaveInstanceState;
-    }
-
-    @Override // android.app.Dialog
-    public void onStart() {
-        super.onStart();
-        ku0 ku0Var = this.c;
-        if (ku0Var == null) {
-            ku0Var = new ku0(this);
-            this.c = ku0Var;
+        Intent intentUu = dl2Var.uu(componentActivity, obj);
+        if (intentUu.getExtras() != null) {
+            Bundle extras = intentUu.getExtras();
+            extras.getClass();
+            if (extras.getClassLoader() == null) {
+                intentUu.setExtrasClassLoader(componentActivity.getClassLoader());
+            }
         }
-        ku0Var.d(au0.ON_RESUME);
-    }
-
-    @Override // android.app.Dialog
-    public void onStop() {
-        ku0 ku0Var = this.c;
-        if (ku0Var == null) {
-            ku0Var = new ku0(this);
-            this.c = ku0Var;
+        if (intentUu.hasExtra("androidx.activity.result.contract.extra.ACTIVITY_OPTIONS_BUNDLE")) {
+            bundleExtra = intentUu.getBundleExtra("androidx.activity.result.contract.extra.ACTIVITY_OPTIONS_BUNDLE");
+            intentUu.removeExtra("androidx.activity.result.contract.extra.ACTIVITY_OPTIONS_BUNDLE");
+        } else {
+            bundleExtra = null;
         }
-        ku0Var.d(au0.ON_DESTROY);
-        this.c = null;
-        super.onStop();
+        Bundle bundle = bundleExtra;
+        if ("androidx.activity.result.contract.action.REQUEST_PERMISSIONS".equals(intentUu.getAction())) {
+            String[] stringArrayExtra = intentUu.getStringArrayExtra("androidx.activity.result.contract.extra.PERMISSIONS");
+            if (stringArrayExtra == null) {
+                stringArrayExtra = new String[0];
+            }
+            HashSet hashSet = new HashSet();
+            for (int i3 = 0; i3 < stringArrayExtra.length; i3++) {
+                if (TextUtils.isEmpty(stringArrayExtra[i3])) {
+                    n40.qq(ty1.pp(new StringBuilder("Permission request for permissions "), Arrays.toString(stringArrayExtra), " must not contain null or empty values"));
+                    return;
+                }
+                if (Build.VERSION.SDK_INT < 33 && TextUtils.equals(stringArrayExtra[i3], "android.permission.POST_NOTIFICATIONS")) {
+                    hashSet.add(Integer.valueOf(i3));
+                }
+            }
+            int size = hashSet.size();
+            String[] strArr = size > 0 ? new String[stringArrayExtra.length - size] : stringArrayExtra;
+            if (size > 0) {
+                if (size == stringArrayExtra.length) {
+                    return;
+                }
+                int i4 = 0;
+                for (int i5 = 0; i5 < stringArrayExtra.length; i5++) {
+                    if (!hashSet.contains(Integer.valueOf(i5))) {
+                        strArr[i4] = stringArrayExtra[i5];
+                        i4++;
+                    }
+                }
+            }
+            componentActivity.requestPermissions(stringArrayExtra, i);
+            return;
+        }
+        if (!"androidx.activity.result.contract.action.INTENT_SENDER_REQUEST".equals(intentUu.getAction())) {
+            componentActivity.startActivityForResult(intentUu, i, bundle);
+            return;
+        }
+        uq0 uq0Var = (uq0) intentUu.getParcelableExtra("androidx.activity.result.contract.extra.INTENT_SENDER_REQUEST");
+        try {
+            uq0Var.getClass();
+            i2 = i;
+            try {
+                componentActivity.startIntentSenderForResult(uq0Var.c, i2, uq0Var.d, uq0Var.e, uq0Var.f, 0, bundle);
+            } catch (IntentSender.SendIntentException e) {
+                e = e;
+                new Handler(Looper.getMainLooper()).post(new nk(this, i2, e, (byte) 3));
+            }
+        } catch (IntentSender.SendIntentException e2) {
+            e = e2;
+            i2 = i;
+        }
     }
 
-    @Override // android.app.Dialog
-    public void setContentView(View view) {
-        view.getClass();
-        b();
-        super.setContentView(view);
+    public final k1 c(String str, dl2 dl2Var, r0 r0Var) {
+        d(str);
+        this.e.put(str, new y0(r0Var, dl2Var));
+        LinkedHashMap linkedHashMap = this.f;
+        if (linkedHashMap.containsKey(str)) {
+            Object obj = linkedHashMap.get(str);
+            linkedHashMap.remove(str);
+            r0Var.b(obj);
+        }
+        Bundle bundle = this.g;
+        q0 q0Var = (q0) s40.a0(bundle, str);
+        if (q0Var != null) {
+            bundle.remove(str);
+            r0Var.b(dl2Var.d3(q0Var.d, q0Var.c));
+        }
+        return new k1(this, str, dl2Var, (byte) 1);
     }
 
-    @Override // android.app.Dialog
-    public void setContentView(int i) {
-        b();
-        super.setContentView(i);
+    public final void d(String str) {
+        LinkedHashMap linkedHashMap = this.b;
+        if (((Integer) linkedHashMap.get(str)) != null) {
+            return;
+        }
+        i2 i2Var = new i2((byte) 4);
+        for (Number number : new u00(new yg0(i2Var, new ii((Object) i2Var, (byte) 19)))) {
+            Integer numValueOf = Integer.valueOf(number.intValue());
+            LinkedHashMap linkedHashMap2 = this.a;
+            if (!linkedHashMap2.containsKey(numValueOf)) {
+                int iIntValue = number.intValue();
+                linkedHashMap2.put(Integer.valueOf(iIntValue), str);
+                linkedHashMap.put(str, Integer.valueOf(iIntValue));
+                return;
+            }
+        }
+        n40.tt("Sequence contains no element matching the predicate.");
     }
 
-    @Override // android.app.Dialog
-    public void setContentView(View view, ViewGroup.LayoutParams layoutParams) {
-        view.getClass();
-        b();
-        super.setContentView(view, layoutParams);
+    public final void e(String str) {
+        Integer num;
+        if (!this.d.contains(str) && (num = (Integer) this.b.remove(str)) != null) {
+            this.a.remove(num);
+        }
+        this.e.remove(str);
+        LinkedHashMap linkedHashMap = this.f;
+        if (linkedHashMap.containsKey(str)) {
+            Objects.toString(linkedHashMap.get(str));
+            linkedHashMap.remove(str);
+        }
+        Bundle bundle = this.g;
+        if (bundle.containsKey(str)) {
+            Objects.toString((q0) s40.a0(bundle, str));
+            bundle.remove(str);
+        }
+        LinkedHashMap linkedHashMap2 = this.c;
+        z0 z0Var = (z0) linkedHashMap2.get(str);
+        if (z0Var != null) {
+            ArrayList arrayList = z0Var.b;
+            int size = arrayList.size();
+            int i = 0;
+            while (i < size) {
+                Object obj = arrayList.get(i);
+                i++;
+                z0Var.a.f((iu0) obj);
+            }
+            arrayList.clear();
+            linkedHashMap2.remove(str);
+        }
     }
 }

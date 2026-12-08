@@ -1,24 +1,17 @@
 .class public final Lei0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Ldi0;
 
 
 # instance fields
-.field public final a:Ljava/lang/String;
-
-.field public final b:I
-
-.field public final c:Z
-
-.field public final d:Ljava/lang/String;
-
-.field public final e:I
-
-.field public final f:I
+.field public final a:[Lfi0;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;IZLjava/lang/String;II)V
+.method public constructor <init>([Lfi0;)V
     .locals 0
 
     .line 1
@@ -27,29 +20,9 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lei0;->a:Ljava/lang/String;
+    iput-object p1, p0, Lei0;->a:[Lfi0;
 
     .line 5
     .line 6
-    iput p2, p0, Lei0;->b:I
-
-    .line 7
-    .line 8
-    iput-boolean p3, p0, Lei0;->c:Z
-
-    .line 9
-    .line 10
-    iput-object p4, p0, Lei0;->d:Ljava/lang/String;
-
-    .line 11
-    .line 12
-    iput p5, p0, Lei0;->e:I
-
-    .line 13
-    .line 14
-    iput p6, p0, Lei0;->f:I
-
-    .line 15
-    .line 16
     return-void
 .end method

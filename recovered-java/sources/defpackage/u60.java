@@ -1,95 +1,36 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import java.util.concurrent.Executor;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class u60 extends w60 implements x20, s10 {
-    public static final /* synthetic */ long jj = j9.a.objectFieldOffset(u60.class.getDeclaredField("_reusableCancellableContinuation$volatile"));
-    private volatile /* synthetic */ Object _reusableCancellableContinuation$volatile;
-    public final q20 f;
-    public final t10 g;
-    public Object h;
-    public final Object ii;
+public final class u60 implements Executor {
+    public static final u60 c;
+    public static final /* synthetic */ u60[] d;
 
-    public u60(q20 q20Var, t10 t10Var) {
-        super(-1);
-        this.f = q20Var;
-        this.g = t10Var;
-        this.h = km2.a;
-        m20 m20Var = t10Var.d;
-        m20Var.getClass();
-        Object objF = m20Var.f(0, n20.g);
-        objF.getClass();
-        this.ii = objF;
+    static {
+        u60 u60Var = new u60("INSTANCE", 0);
+        c = u60Var;
+        d = new u60[]{u60Var};
     }
 
-    @Override // defpackage.x20
-    public final x20 c() {
-        return this.g;
+    public static u60 valueOf(String str) {
+        return (u60) Enum.valueOf(u60.class, str);
     }
 
-    @Override // defpackage.s10
-    public final m20 d() {
-        m20 m20Var = this.g.d;
-        m20Var.getClass();
-        return m20Var;
+    public static u60[] values() {
+        return (u60[]) d.clone();
     }
 
-    @Override // defpackage.s10
-    public final void e(Object obj) {
-        t10 t10Var = this.g;
-        m20 m20Var = t10Var.d;
-        m20Var.getClass();
-        Throwable thA = pr1.a(obj);
-        Object pzVar = thA == null ? obj : new pz(thA, false);
-        q20 q20Var = this.f;
-        if (q20Var.oo()) {
-            this.h = pzVar;
-            this.e = 0;
-            q20Var.mm(m20Var, this);
-            return;
-        }
-        pd0 pd0VarA = y72.a();
-        if (pd0VarA.e >= 4294967296L) {
-            this.h = pzVar;
-            this.e = 0;
-            pd0VarA.qq(this);
-            return;
-        }
-        pd0VarA.rr(true);
-        try {
-            m20Var.getClass();
-            Object objF0 = km2.f0(m20Var, this.ii);
-            try {
-                t10Var.e(obj);
-                km2.a3(m20Var, objF0);
-                while (pd0VarA.tt()) {
-                }
-            } catch (Throwable th) {
-                km2.a3(m20Var, objF0);
-                throw th;
-            }
-        } catch (Throwable th2) {
-            try {
-                ii(th2, null);
-            } finally {
-                pd0VarA.pp(true);
-            }
-        }
+    @Override // java.util.concurrent.Executor
+    public final void execute(Runnable runnable) {
+        runnable.run();
     }
 
-    @Override // defpackage.w60
-    public final s10 f() {
-        return this;
-    }
-
-    @Override // defpackage.w60
-    public final Object jj() {
-        Object obj = this.h;
-        this.h = km2.a;
-        return obj;
-    }
-
+    @Override // java.lang.Enum
     public final String toString() {
-        return "DispatchedContinuation[" + this.f + ", " + r40.f3(this.g) + ']';
+        return "DirectExecutor";
     }
 }

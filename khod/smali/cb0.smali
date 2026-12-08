@@ -1,17 +1,17 @@
 .class public final Lcb0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Lxp0;
+.implements Landroid/text/method/TransformationMethod;
 
 
 # instance fields
-.field public final c:Z
+.field public final c:Landroid/text/method/TransformationMethod;
 
 
 # direct methods
-.method public constructor <init>(Z)V
+.method public constructor <init>(Landroid/text/method/TransformationMethod;)V
     .locals 0
 
     .line 1
@@ -20,7 +20,7 @@
     .line 2
     .line 3
     .line 4
-    iput-boolean p1, p0, Lcb0;->c:Z
+    iput-object p1, p0, Lcb0;->c:Landroid/text/method/TransformationMethod;
 
     .line 5
     .line 6
@@ -29,86 +29,126 @@
 
 
 # virtual methods
-.method public final b()Z
-    .locals 0
+.method public final getTransformation(Ljava/lang/CharSequence;Landroid/view/View;)Ljava/lang/CharSequence;
+    .locals 1
 
     .line 1
-    iget-boolean p0, p0, Lcb0;->c:Z
+    invoke-virtual {p2}, Landroid/view/View;->isInEditMode()Z
 
     .line 2
     .line 3
-    return p0
-.end method
-
-.method public final e()Lg81;
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return-object p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "Empty{"
-
     .line 4
+    move-result v0
+
     .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    if-eqz v0, :cond_0
 
     .line 6
     .line 7
+    return-object p1
+
     .line 8
-    iget-boolean p0, p0, Lcb0;->c:Z
+    :cond_0
+    iget-object p0, p0, Lcb0;->c:Landroid/text/method/TransformationMethod;
 
     .line 9
     .line 10
-    if-eqz p0, :cond_0
+    if-eqz p0, :cond_1
 
     .line 11
     .line 12
-    const-string p0, "Active"
+    invoke-interface {p0, p1, p2}, Landroid/text/method/TransformationMethod;->getTransformation(Ljava/lang/CharSequence;Landroid/view/View;)Ljava/lang/CharSequence;
 
     .line 13
     .line 14
-    goto :goto_0
-
     .line 15
-    :cond_0
-    const-string p0, "New"
+    move-result-object p1
 
     .line 16
-    .line 17
-    :goto_0
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    :cond_1
+    if-eqz p1, :cond_2
 
+    .line 17
     .line 18
+    invoke-static {}, Lna0;->a()Lna0;
+
     .line 19
     .line 20
-    const/16 p0, 0x7d
-
     .line 21
+    move-result-object p0
+
     .line 22
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    invoke-virtual {p0}, Lna0;->b()I
 
     .line 23
     .line 24
     .line 25
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result p0
 
     .line 26
+    const/4 p2, 0x1
+
     .line 27
+    if-ne p0, p2, :cond_2
+
     .line 28
+    .line 29
+    invoke-static {}, Lna0;->a()Lna0;
+
+    .line 30
+    .line 31
+    .line 32
     move-result-object p0
 
-    .line 29
+    .line 33
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 34
+    .line 35
+    .line 36
+    invoke-interface {p1}, Ljava/lang/CharSequence;->length()I
+
+    .line 37
+    .line 38
+    .line 39
+    move-result p2
+
+    .line 40
+    const/4 v0, 0x0
+
+    .line 41
+    invoke-virtual {p0, p1, v0, p2}, Lna0;->e(Ljava/lang/CharSequence;II)Ljava/lang/CharSequence;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object p0
+
+    .line 45
     return-object p0
+
+    .line 46
+    :cond_2
+    return-object p1
+.end method
+
+.method public final onFocusChanged(Landroid/view/View;Ljava/lang/CharSequence;ZILandroid/graphics/Rect;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcb0;->c:Landroid/text/method/TransformationMethod;
+
+    .line 2
+    .line 3
+    if-eqz p0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-interface/range {p0 .. p5}, Landroid/text/method/TransformationMethod;->onFocusChanged(Landroid/view/View;Ljava/lang/CharSequence;ZILandroid/graphics/Rect;)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_0
+    return-void
 .end method

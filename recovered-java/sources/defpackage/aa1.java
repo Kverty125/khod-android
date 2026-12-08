@@ -1,271 +1,297 @@
 package defpackage;
 
-import android.content.SharedPreferences;
-import android.media.AudioAttributes;
-import android.media.AudioFormat;
-import android.media.AudioTrack;
-import android.os.Handler;
-import android.os.Looper;
-import android.widget.LinearLayout;
-import android.widget.TextView;
-import android.widget.Toast;
-import com.aero.khod.R;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Locale;
+import java.util.Map;
+import java.util.TreeMap;
+import java.util.UUID;
+import java.util.regex.Matcher;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class aa1 implements vk0 {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ bd1 d;
+public final class aa1 {
+    public final hk0 a;
+    public final hk0 b;
+    public long c;
+    public int d;
+    public gw0 e;
+    public String f;
+    public String g;
+    public boolean h;
+    public boolean ii;
+    public long jj;
+    public final ArrayList kk;
+    public final HashMap ll;
 
-    public /* synthetic */ aa1(bd1 bd1Var, byte b) {
-        this.c = b;
-        this.d = bd1Var;
+    public aa1() {
+        fz0 fz0Var = new fz0((byte) 6);
+        fz0 fz0Var2 = new fz0((byte) 7);
+        this.a = fz0Var;
+        this.b = fz0Var2;
+        this.d = ((Number) fz0Var.a()).intValue();
+        String string = UUID.randomUUID().toString();
+        string.getClass();
+        this.f = string;
+        this.ii = true;
+        this.kk = new ArrayList();
+        this.ll = new HashMap();
     }
 
-    /* JADX WARN: Code duplicated, block: B:51:0x011a  */
-    /* JADX WARN: Code duplicated, block: B:52:0x0123  */
-    /* JADX WARN: Code duplicated, block: B:55:0x0129 A[ADDED_TO_REGION] */
-    /* JADX WARN: Code duplicated, block: B:57:0x0132  */
-    /* JADX WARN: Code duplicated, block: B:60:0x0163  */
-    /* JADX WARN: Code duplicated, block: B:61:0x0167  */
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r1v16 */
-    /* JADX WARN: Type inference failed for: r1v17, types: [java.lang.String] */
-    /* JADX WARN: Type inference failed for: r1v22 */
-    /* JADX WARN: Type inference failed for: r3v16, types: [java.lang.Number] */
-    /* JADX WARN: Type inference failed for: r3v17 */
-    /* JADX WARN: Type inference failed for: r3v18, types: [java.lang.String] */
-    /* JADX WARN: Type inference failed for: r3v26 */
-    /* JADX WARN: Type inference failed for: r3v28 */
-    /* JADX WARN: Type inference failed for: r3v29 */
-    /* JADX WARN: Type inference failed for: r3v30 */
-    @Override // defpackage.vk0
-    public final Object g(Object obj, Object obj2) {
-        Throwable th;
-        String str;
-        int i;
-        ?? ValueOf;
-        ?? string;
-        ?? Of;
-        String string2;
-        z51 z51Var;
-        int i2;
-        byte b = this.c;
-        bd1 bd1Var = this.d;
-        zb2 zb2Var = zb2.a;
-        int i3 = 0;
-        switch (b) {
-            case 0:
-                LinearLayout linearLayout = (LinearLayout) obj;
-                wi wiVar = (wi) obj2;
-                linearLayout.getClass();
-                wiVar.getClass();
-                bd1 bd1Var2 = this.d;
-                String string3 = bd1Var2.getString(R.string.aj_more_options);
-                string3.getClass();
-                TextView textViewZ = z90.Z(bd1Var2, string3, 18.0f, 0, true, 8);
-                textViewZ.setPadding(bd1Var2.pp(4), bd1Var2.pp(4), 0, bd1Var2.pp(4));
-                linearLayout.addView(textViewZ);
-                bd1.H(linearLayout, bd1Var2, wiVar, R.string.native_edit, R.string.r8_d_edit, new ba1(bd1Var2, (byte) 28));
-                bd1.H(linearLayout, bd1Var2, wiVar, R.string.native_import, R.string.r8_d_import, new ba1(bd1Var2, (byte) 29));
-                bd1.H(linearLayout, bd1Var2, wiVar, R.string.native_export, R.string.r8_d_export, new ab1(bd1Var2, (byte) 0));
-                kw0 kw0Var = bd1Var2.qq;
-                if (kw0Var == null) {
-                    yq0.d2("game");
-                    throw null;
-                }
-                if ((kw0Var instanceof dw0) || (kw0Var instanceof cw0)) {
-                    bd1.H(linearLayout, bd1Var2, wiVar, R.string.native_auto_promotion, R.string.native_auto_promotion_tip, new ab1(bd1Var2, (byte) 1));
-                }
-                kw0 kw0Var2 = bd1Var2.qq;
-                if (kw0Var2 == null) {
-                    yq0.d2("game");
-                    throw null;
-                }
-                if (!kw0Var2.a().isEmpty() && !bd1Var2.d1()) {
-                    bd1.H(linearLayout, bd1Var2, wiVar, R.string.r5_move_list, R.string.r8_d_moves, new ab1(bd1Var2, (byte) 2));
-                    n61 n61Var = bd1Var2.b3;
-                    if (n61Var == null) {
-                        yq0.d2("reviewBook");
-                        throw null;
-                    }
-                    if (!n61Var.a(bd1Var2.x()).e.isEmpty()) {
-                        bd1.H(linearLayout, bd1Var2, wiVar, R.string.native_analysis_redo, R.string.r8_d_redo, new ab1(bd1Var2, (byte) 3));
-                    }
-                }
-                return zb2Var;
-            case 1:
-                kw0 kw0Var3 = (kw0) obj;
-                int iIntValue = ((Integer) obj2).intValue();
-                kw0Var3.getClass();
-                List list = k61.a;
-                String strD = kw0Var3.d();
-                vl0 vl0Var = bd1Var.rr;
-                if (vl0Var == null) {
-                    yq0.d2("record");
-                    throw null;
-                }
-                String strB = k61.b(strD, vl0Var.jj);
-                bd1Var.at = null;
-                bd1Var.on = null;
-                z51 z51Var2 = bd1Var.tt;
-                if (z51Var2 != null) {
-                    z51Var2.setEditCells(null);
-                    z51 z51Var3 = bd1Var.tt;
-                    if (z51Var3 != null) {
-                        z51Var3.setEditMarks(lb0.c);
-                        bd1Var.go = false;
-                        vl0 vl0VarH0 = z90.h0(kw0Var3, null);
-                        vl0 vl0Var2 = bd1Var.rr;
-                        if (vl0Var2 == null) {
-                            yq0.d2("record");
-                            throw null;
-                        }
-                        vl0 vl0VarA = vl0.a(vl0VarH0, null, null, iIntValue, vl0Var2.g, 0, "computer", strB, 0L, null, null, null, null, null, 0L, null, null, null, null, 0, 4185247);
-                        bd1Var.d3(vl0VarA, false, null, null);
-                        bd1Var.u(vl0VarA, "editor", false);
-                        Toast.makeText(bd1Var, bd1Var.getString(R.string.native_you_play, bd1Var.J(iIntValue)), 1).show();
-                        return zb2Var;
-                    }
-                }
-                yq0.d2("board");
-                throw null;
-            default:
-                qi1 qi1Var = (qi1) obj;
-                a51 a51Var = (a51) obj2;
-                qi1Var.getClass();
-                a51Var.getClass();
-                List list2 = xh.a;
-                SharedPreferences sharedPreferencesC0 = bd1Var.c0();
-                sharedPreferencesC0.getClass();
-                bd1Var.a3().c();
-                uh uhVarB = xh.b(sharedPreferencesC0);
-                if (uhVarB.d) {
-                    try {
-                        short[] sArrOr = rn0.or(a51Var);
-                        th = null;
-                        try {
-                            AudioTrack audioTrackBuild = new AudioTrack.Builder().setAudioAttributes(new AudioAttributes.Builder().setUsage(14).setContentType(4).build()).setAudioFormat(new AudioFormat.Builder().setEncoding(2).setSampleRate(22050).setChannelMask(4).build()).setTransferMode(0).setBufferSizeInBytes(sArrOr.length << 1).build();
-                            audioTrackBuild.getClass();
-                            audioTrackBuild.write(sArrOr, 0, sArrOr.length);
-                            audioTrackBuild.play();
-                            str = "board";
-                            try {
-                                new Handler(Looper.getMainLooper()).postDelayed(new y(audioTrackBuild, (byte) 4), ((((long) sArrOr.length) * 1000) / 22050) + 150);
-                                break;
-                            } catch (Throwable unused) {
-                            }
-                        } catch (Throwable unused2) {
-                            str = "board";
-                        }
-                    } catch (Throwable unused3) {
-                        str = "board";
-                        th = null;
-                    }
-                } else {
-                    str = "board";
-                    th = null;
-                }
-                if (uhVarB.e) {
-                    z51 z51Var4 = bd1Var.tt;
-                    if (z51Var4 == null) {
-                        yq0.d2(str);
-                        throw th;
-                    }
-                    int iOrdinal = a51Var.ordinal();
-                    if (iOrdinal == 0) {
-                        i3 = 4;
-                    } else if (iOrdinal == 1 || iOrdinal == 2 || iOrdinal == 3) {
-                        i3 = 1;
-                    } else if (iOrdinal != 4 && iOrdinal != 5) {
-                        m40.oo();
-                        return th;
-                    }
-                    z51Var4.performHapticFeedback(i3);
-                }
-                if (!uhVarB.g) {
-                    return zb2Var;
-                }
-                kw0 kw0Var4 = bd1Var.qq;
-                if (kw0Var4 == null) {
-                    yq0.d2("game");
-                    throw th;
-                }
-                mw0 result = kw0Var4.getResult();
-                int iOrdinal2 = a51Var.ordinal();
-                if (iOrdinal2 != 1) {
-                    if (iOrdinal2 != 2) {
-                        if (iOrdinal2 == 3) {
-                            i2 = R.string.board_cue_promotion;
-                        } else if (iOrdinal2 != 4) {
-                            ValueOf = th;
-                        } else {
-                            i = R.string.board_cue_check;
-                        }
-                        if (ValueOf != 0) {
-                            string = bd1Var.getString(ValueOf.intValue());
-                        } else {
-                            string = th;
-                        }
-                        if (a51Var == a51.h || result == null) {
-                            Of = th;
-                        } else {
-                            Of = bd1Var.of(result.b);
-                        }
-                        string2 = bd1Var.getString(R.string.board_announce_move, bd1Var.J(qi1Var.b), ty.as(y8.to(new String[]{qi1Var.a.c, string, Of}), ", ", null, null, null, 62));
-                        string2.getClass();
-                        z51Var = bd1Var.tt;
-                        if (z51Var != null) {
-                            z51Var.announceForAccessibility(string2);
-                            return zb2Var;
-                        }
-                        yq0.d2(str);
-                        throw th;
-                    }
-                    i2 = R.string.board_cue_castle;
-                    ValueOf = Integer.valueOf(i2);
-                    if (ValueOf != 0) {
-                        string = bd1Var.getString(ValueOf.intValue());
-                    } else {
-                        string = th;
-                    }
-                    if (a51Var == a51.h) {
-                        Of = th;
-                    } else {
-                        Of = th;
-                    }
-                    string2 = bd1Var.getString(R.string.board_announce_move, bd1Var.J(qi1Var.b), ty.as(y8.to(new String[]{qi1Var.a.c, string, Of}), ", ", null, null, null, 62));
-                    string2.getClass();
-                    z51Var = bd1Var.tt;
-                    if (z51Var != null) {
-                        z51Var.announceForAccessibility(string2);
-                        return zb2Var;
-                    }
-                    yq0.d2(str);
-                    throw th;
-                }
-                i = R.string.board_cue_capture;
-                ValueOf = Integer.valueOf(i);
-                if (ValueOf != 0) {
-                    string = bd1Var.getString(ValueOf.intValue());
-                } else {
-                    string = th;
-                }
-                if (a51Var == a51.h) {
-                    Of = th;
-                } else {
-                    Of = th;
-                }
-                string2 = bd1Var.getString(R.string.board_announce_move, bd1Var.J(qi1Var.b), ty.as(y8.to(new String[]{qi1Var.a.c, string, Of}), ", ", null, null, null, 62));
-                string2.getClass();
-                z51Var = bd1Var.tt;
-                if (z51Var != null) {
-                    z51Var.announceForAccessibility(string2);
-                    return zb2Var;
-                }
-                yq0.d2(str);
-                throw th;
+    public static String b(String str) {
+        List listB3;
+        String string = u02.K(str).toString();
+        int iF = 0;
+        Matcher matcherRr = ty1.rr(0, "\\s+", string, string);
+        if (matcherRr.find()) {
+            ArrayList arrayList = new ArrayList(10);
+            do {
+                iF = ty1.f(matcherRr, string, iF, arrayList);
+            } while (matcherRr.find());
+            ty1.ss(iF, string, arrayList);
+            listB3 = arrayList;
+        } else {
+            listB3 = s40.b3(string.toString());
         }
+        return uy.as(uy.E(listB3, 2), " ", null, null, null, 62);
+    }
+
+    public static List c(gw0 gw0Var, String str) {
+        Object ur1Var;
+        Object ur1Var2;
+        yg ygVar = gw0Var.b;
+        ArrayList arrayList = new ArrayList();
+        ygVar.getClass();
+        for (q41 q41Var : a51.ss(ygVar)) {
+            try {
+                ur1Var = Boolean.valueOf(ygVar.b(q41Var, false));
+            } catch (Throwable th) {
+                ur1Var = new ur1(th);
+            }
+            Object obj = Boolean.FALSE;
+            if (ur1Var instanceof ur1) {
+                ur1Var = obj;
+            }
+            if (((Boolean) ur1Var).booleanValue()) {
+                try {
+                    String strIi = ygVar.ii();
+                    strIi.getClass();
+                    if (b(strIi).equals(str)) {
+                        q41Var.getClass();
+                        String string = q41Var.toString();
+                        Locale locale = Locale.US;
+                        locale.getClass();
+                        String lowerCase = string.toLowerCase(locale);
+                        lowerCase.getClass();
+                        arrayList.add(s40.b3(lowerCase));
+                    } else {
+                        for (q41 q41Var2 : a51.ss(ygVar)) {
+                            ur1Var2 = Boolean.valueOf(ygVar.b(q41Var2, false));
+                            Object obj2 = Boolean.FALSE;
+                            if (ur1Var2 instanceof ur1) {
+                                ur1Var2 = obj2;
+                            }
+                            if (((Boolean) ur1Var2).booleanValue()) {
+                                String strIi2 = ygVar.ii();
+                                strIi2.getClass();
+                                if (b(strIi2).equals(str)) {
+                                    q41Var.getClass();
+                                    String string2 = q41Var.toString();
+                                    Locale locale2 = Locale.US;
+                                    locale2.getClass();
+                                    String lowerCase2 = string2.toLowerCase(locale2);
+                                    lowerCase2.getClass();
+                                    q41Var2.getClass();
+                                    String string3 = q41Var2.toString();
+                                    locale2.getClass();
+                                    String lowerCase3 = string3.toLowerCase(locale2);
+                                    lowerCase3.getClass();
+                                    arrayList.add(vy.h3(lowerCase2, lowerCase3));
+                                }
+                                ygVar.a1();
+                            }
+                        }
+                    }
+                    ygVar.a1();
+                    if (arrayList.size() > 1) {
+                        return null;
+                    }
+                } catch (Throwable th2) {
+                    ur1Var2 = new ur1(th2);
+                } finally {
+                    ygVar.a1();
+                }
+            }
+        }
+        return (List) uy.z(arrayList);
+    }
+
+    /* JADX WARN: Code duplicated, block: B:22:0x0038  */
+    public static y91 f(aa1 aa1Var, String str, Integer num) {
+        Object ur1Var;
+        String strF;
+        int iIntValue;
+        long jCurrentTimeMillis = System.currentTimeMillis();
+        synchronized (aa1Var) {
+            gw0 gw0Var = aa1Var.e;
+            if (gw0Var == null) {
+                return null;
+            }
+            if (aa1Var.kk.size() < 2) {
+                return null;
+            }
+            if (str != null) {
+                try {
+                    String string = u02.K(str).toString();
+                    if (string != null) {
+                        strF = u02.F(string, 64);
+                        if (strF.length() <= 0) {
+                            strF = null;
+                        }
+                        if (strF == null) {
+                            strF = "?";
+                        }
+                    } else {
+                        strF = "?";
+                    }
+                } catch (Throwable th) {
+                    ur1Var = new ur1(th);
+                }
+            } else {
+                strF = "?";
+            }
+            Map mapSingletonMap = Collections.singletonMap("Event", strF);
+            mapSingletonMap.getClass();
+            String str2 = aa1Var.f;
+            String str3 = gw0Var.a;
+            wl0 wl0Var = new wl0(str2, "chess", "standard", str3, uy.K(aa1Var.kk), 0, 0, 0, "local", null, jCurrentTimeMillis, null, null, null, new sl0(mapSingletonMap, "observed", (aa1Var.h && aa1Var.ii) ? null : "observed", num, 14), null, 0L, null, null, null, null, 0, 4176608);
+            wl0Var.c();
+            str3.getClass();
+            yg ygVar = new yg();
+            String strMm = o02.mm(str3);
+            if (strMm == null) {
+                throw new IllegalArgumentException("Invalid chess position");
+            }
+            ygVar.vv(strMm);
+            vy.i1(ygVar.ii());
+            int i = ygVar.jj == kx1.c ? 0 : 1;
+            mq1 mq1Var = s61.f;
+            s61 s61VarNn = sb2.nn(wl0Var);
+            for (Map.Entry entry : new TreeMap(aa1Var.ll).entrySet()) {
+                Integer num2 = (Integer) entry.getKey();
+                dh1 dh1Var = (dh1) entry.getValue();
+                l3 l3Var = (l3) dh1Var.c;
+                Integer num3 = (Integer) dh1Var.d;
+                num2.getClass();
+                s61VarNn = s61VarNn.e(new n61(num2.intValue(), (String) wl0Var.e.get(num2.intValue()), (num2.intValue() + i) % 2, "Stockfish:external-observed" + (num3 != null ? ":depth" + num3.intValue() : ""), (num3 == null || 1 > (iIntValue = num3.intValue()) || iIntValue >= 65) ? null : num3, l3Var, null, null));
+            }
+            ur1Var = new y91(wl0Var, s61VarNn);
+            return (y91) (ur1Var instanceof ur1 ? null : ur1Var);
+        }
+    }
+
+    public final synchronized boolean a(z91 z91Var, l3 l3Var, Integer num) {
+        Double d;
+        z91Var.getClass();
+        if (z91Var.b == this.c) {
+            int size = this.kk.size();
+            int i = z91Var.a;
+            if (i >= 0 && i < size && !this.ll.containsKey(Integer.valueOf(i))) {
+                if (!zq0.a(l3Var.b, "unknown") && (d = l3Var.kk) != null && Math.abs(d.doubleValue()) <= Double.MAX_VALUE) {
+                    double dDoubleValue = l3Var.kk.doubleValue();
+                    if (0.0d <= dDoubleValue && dDoubleValue <= 100.0d) {
+                        this.ll.put(Integer.valueOf(z91Var.a), new dh1(l3Var, num));
+                        return true;
+                    }
+                }
+                return false;
+            }
+        }
+        return false;
+    }
+
+    public final synchronized void d() {
+        this.c++;
+        this.e = null;
+        this.g = null;
+        this.h = false;
+        this.ii = true;
+        this.kk.clear();
+        this.ll.clear();
+        String string = UUID.randomUUID().toString();
+        string.getClass();
+        this.f = string;
+    }
+
+    public final synchronized z91 e(String str) {
+        String str2;
+        str.getClass();
+        if (((Number) this.a.a()).intValue() != this.d) {
+            this.d = ((Number) this.a.a()).intValue();
+            d();
+        }
+        long jLongValue = ((Number) this.b.a()).longValue();
+        gw0 gw0Var = this.e;
+        z91 z91Var = null;
+        if ((gw0Var != null ? gw0Var.getResult() : null) == null && this.e != null && jLongValue - this.jj > 30000) {
+            this.ii = false;
+        }
+        this.jj = jLongValue;
+        String strMm = o02.mm(str);
+        if (strMm == null) {
+            d();
+            return null;
+        }
+        String strB = b(strMm);
+        gw0 gw0Var2 = this.e;
+        if (gw0Var2 == null || (str2 = this.g) == null) {
+            g(strMm);
+            return null;
+        }
+        if (strB.equals(str2)) {
+            return null;
+        }
+        if (this.kk.size() >= 2046) {
+            g(strMm);
+            return null;
+        }
+        List<String> listC = c(gw0Var2, strB);
+        if (listC == null) {
+            g(strMm);
+            return null;
+        }
+        for (String str3 : listC) {
+            if (!gw0Var2.g(str3)) {
+                g(strMm);
+                return null;
+            }
+            this.kk.add(str3);
+        }
+        String strIi = gw0Var2.b.ii();
+        strIi.getClass();
+        this.g = b(strIi);
+        if (listC.size() == 1) {
+            long j = this.c;
+            int size = this.kk.size() - 1;
+            z91Var = new z91();
+            z91Var.b = j;
+            z91Var.a = size;
+        }
+        return z91Var;
+    }
+
+    public final void g(String str) {
+        this.c++;
+        this.e = new gw0(str);
+        this.g = b(str);
+        this.h = b(str).equals("rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w");
+        this.ii = true;
+        this.kk.clear();
+        this.ll.clear();
+        String string = UUID.randomUUID().toString();
+        string.getClass();
+        this.f = string;
     }
 }

@@ -1,26 +1,38 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class n91 {
-    public final boolean a;
+    public static final n91 c;
+    public static final n91 d;
+    public static final n91 e;
+    public static final n91 f;
+    public static final n91 g;
+    public static final /* synthetic */ n91[] h;
 
-    public n91(boolean z) {
-        this.a = z;
+    static {
+        n91 n91Var = new n91("NONE", 0);
+        c = n91Var;
+        n91 n91Var2 = new n91("ARM", 1);
+        d = n91Var2;
+        n91 n91Var3 = new n91("REARM", 2);
+        e = n91Var3;
+        n91 n91Var4 = new n91("CANCEL", 3);
+        f = n91Var4;
+        n91 n91Var5 = new n91("POST", 4);
+        g = n91Var5;
+        n91[] n91VarArr = {n91Var, n91Var2, n91Var3, n91Var4, n91Var5};
+        h = n91VarArr;
+        s40.qq(n91VarArr);
     }
 
-    public final boolean equals(Object obj) {
-        if (this != obj) {
-            return (obj instanceof n91) && this.a == ((n91) obj).a;
-        }
-        return true;
+    public static n91 valueOf(String str) {
+        return (n91) Enum.valueOf(n91.class, str);
     }
 
-    public final int hashCode() {
-        return Boolean.hashCode(this.a);
-    }
-
-    public final String toString() {
-        return "Saved(created=" + this.a + ")";
+    public static n91[] values() {
+        return (n91[]) h.clone();
     }
 }

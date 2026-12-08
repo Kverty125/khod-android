@@ -1,13 +1,38 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ct2 {
-    public static final ct2 c = new ct2();
-    public volatile Thread a;
-    public volatile ct2 b;
+public final class ct2 extends hr2 {
+    private static final ct2 zzb;
 
-    public ct2() {
-        kt2.h.n(this, Thread.currentThread());
+    static {
+        ct2 ct2Var = new ct2();
+        zzb = ct2Var;
+        hr2.f(ct2.class, ct2Var);
+    }
+
+    public static ct2 pp() {
+        return zzb;
+    }
+
+    @Override // defpackage.hr2
+    public final Object jj(int i) {
+        int i2 = i - 1;
+        if (i2 == 0) {
+            return (byte) 1;
+        }
+        if (i2 == 2) {
+            return new fs2(zzb, "\u0004\u0000", null);
+        }
+        if (i2 == 3) {
+            return new ct2();
+        }
+        if (i2 == 4) {
+            return new gq2(zzb);
+        }
+        if (i2 == 5) {
+            return zzb;
+        }
+        throw null;
     }
 }

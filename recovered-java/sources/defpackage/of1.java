@@ -2,162 +2,109 @@ package defpackage;
 
 import android.content.pm.PackageManager;
 import android.graphics.drawable.Drawable;
-import android.view.View;
-import android.view.ViewGroup;
-import android.widget.BaseAdapter;
 import android.widget.ImageView;
-import android.widget.LinearLayout;
-import android.widget.RadioButton;
-import android.widget.TextView;
-import com.aero.khod.R;
 import com.chess.assistant.MainActivity;
+import com.chess.assistant.study.StudyActivity;
+import java.io.Serializable;
+import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.HashSet;
-import java.util.List;
-import java.util.concurrent.ExecutorService;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class of1 extends BaseAdapter {
-    public final /* synthetic */ cq1 a;
-    public final /* synthetic */ MainActivity b;
-    public final /* synthetic */ cq1 c;
-    public final /* synthetic */ float d;
-    public final /* synthetic */ HashMap e;
-    public final /* synthetic */ yp1 f;
-    public final /* synthetic */ HashSet g;
-    public final /* synthetic */ ExecutorService h;
-    public final /* synthetic */ PackageManager ii;
+public final /* synthetic */ class of1 implements Runnable {
+    public final /* synthetic */ byte c = 0;
+    public final /* synthetic */ Serializable d;
+    public final /* synthetic */ String e;
+    public final /* synthetic */ Serializable f;
+    public final /* synthetic */ Object g;
+    public final /* synthetic */ m4 h;
+    public final /* synthetic */ Object ii;
+    public final /* synthetic */ Object jj;
 
-    public of1(cq1 cq1Var, MainActivity mainActivity, cq1 cq1Var2, float f, HashMap map, yp1 yp1Var, HashSet hashSet, ExecutorService executorService, PackageManager packageManager) {
-        this.a = cq1Var;
-        this.b = mainActivity;
-        this.c = cq1Var2;
-        this.d = f;
-        this.e = map;
-        this.f = yp1Var;
-        this.g = hashSet;
-        this.h = executorService;
-        this.ii = packageManager;
+    public /* synthetic */ of1(MainActivity mainActivity, PackageManager packageManager, String str, HashMap map, HashSet hashSet, eq1 eq1Var, ImageView imageView) {
+        this.h = mainActivity;
+        this.jj = packageManager;
+        this.e = str;
+        this.d = map;
+        this.f = hashSet;
+        this.g = eq1Var;
+        this.ii = imageView;
     }
 
-    @Override // android.widget.Adapter
-    public final int getCount() {
-        return ((List) this.a.c).size();
-    }
-
-    @Override // android.widget.Adapter
-    public final Object getItem(int i) {
-        return (mf1) ((List) this.a.c).get(i);
-    }
-
-    @Override // android.widget.Adapter
-    public final long getItemId(int i) {
-        return i;
-    }
-
-    @Override // android.widget.BaseAdapter, android.widget.Adapter
-    public final int getItemViewType(int i) {
-        return !(((List) this.a.c).get(i) instanceof lf1) ? 1 : 0;
-    }
-
-    @Override // android.widget.Adapter
-    public final View getView(int i, View view, ViewGroup viewGroup) {
-        Object or1Var;
-        viewGroup.getClass();
-        mf1 mf1Var = (mf1) ((List) this.a.c).get(i);
-        boolean z = mf1Var instanceof lf1;
-        float f = this.d;
-        MainActivity mainActivity = this.b;
-        if (z) {
-            TextView textView = view instanceof TextView ? (TextView) view : null;
-            if (textView == null) {
-                textView = new TextView(mainActivity);
-                textView.setTextSize(12.0f);
-                textView.setTypeface(textView.getTypeface(), 1);
-                textView.setTextColor(mainActivity.getColor(R.color.text_secondary));
-                int i2 = (int) (8.0f * f);
-                textView.setPadding(i2, (int) (12.0f * f), i2, (int) (4.0f * f));
-            }
-            textView.setText(((lf1) mf1Var).a);
-            return textView;
-        }
-        mf1Var.getClass();
-        kf1 kf1Var = (kf1) mf1Var;
-        LinearLayout linearLayoutIi = view instanceof LinearLayout ? (LinearLayout) view : null;
-        if (linearLayoutIi == null) {
-            linearLayoutIi = fy1.ii(mainActivity, 0, 16);
-            linearLayoutIi.setMinimumHeight((int) (56.0f * f));
-            int i3 = (int) (8.0f * f);
-            int i4 = (int) (6.0f * f);
-            linearLayoutIi.setPadding(i3, i4, i3, i4);
-            RadioButton radioButton = new RadioButton(mainActivity);
-            radioButton.setClickable(false);
-            radioButton.setFocusable(false);
-            ImageView imageView = new ImageView(mainActivity);
-            imageView.setImportantForAccessibility(2);
-            TextView textView2 = new TextView(mainActivity);
-            textView2.setTextSize(15.0f);
-            textView2.setTextColor(mainActivity.getColor(R.color.text_primary));
-            linearLayoutIi.addView(radioButton);
-            int i5 = (int) (36.0f * f);
-            LinearLayout.LayoutParams layoutParams = new LinearLayout.LayoutParams(i5, i5);
-            layoutParams.setMarginStart((int) (4.0f * f));
-            linearLayoutIi.addView(imageView, layoutParams);
-            LinearLayout.LayoutParams layoutParams2 = new LinearLayout.LayoutParams(0, -2, 1.0f);
-            layoutParams2.setMarginStart((int) (12.0f * f));
-            linearLayoutIi.addView(textView2, layoutParams2);
-            linearLayoutIi.setTag(new ra2(radioButton, imageView, textView2));
-        }
-        Object tag = linearLayoutIi.getTag();
-        tag.getClass();
-        ra2 ra2Var = (ra2) tag;
-        RadioButton radioButton2 = (RadioButton) ra2Var.c;
-        ImageView imageView2 = (ImageView) ra2Var.d;
-        TextView textView3 = (TextView) ra2Var.e;
-        pf1 pf1Var = kf1Var.a;
-        String str = pf1Var.a;
-        String str2 = pf1Var.a;
-        String str3 = pf1Var.b;
-        cq1 cq1Var = this.c;
-        radioButton2.setChecked(str.equals(cq1Var.c));
-        linearLayoutIi.setSelected(radioButton2.isChecked());
-        ExecutorService executorService = this.h;
-        PackageManager packageManager = this.ii;
-        imageView2.setTag(str2);
-        HashMap map = this.e;
-        if (map.containsKey(str2)) {
-            imageView2.setImageDrawable((Drawable) map.get(str2));
-        } else {
-            imageView2.setImageDrawable(null);
-            yp1 yp1Var = this.f;
-            if (!yp1Var.c) {
-                HashSet hashSet = this.g;
-                if (hashSet.add(str2)) {
-                    try {
-                        executorService.execute(new jf1(mainActivity, packageManager, str2, map, hashSet, yp1Var, imageView2));
-                        or1Var = zb2.a;
-                    } catch (Throwable th) {
-                        or1Var = new or1(th);
-                    }
-                    if (pr1.a(or1Var) != null) {
-                        hashSet.remove(str2);
-                    }
+    @Override // java.lang.Runnable
+    public final void run() {
+        Object ur1Var;
+        byte b = this.c;
+        String str = this.e;
+        Object obj = this.ii;
+        Object obj2 = this.g;
+        Serializable serializable = this.f;
+        Serializable serializable2 = this.d;
+        Object obj3 = this.jj;
+        m4 m4Var = this.h;
+        switch (b) {
+            case 0:
+                MainActivity mainActivity = (MainActivity) m4Var;
+                PackageManager packageManager = (PackageManager) obj3;
+                String str2 = this.e;
+                HashMap map = (HashMap) serializable2;
+                HashSet hashSet = (HashSet) serializable;
+                eq1 eq1Var = (eq1) obj2;
+                ImageView imageView = (ImageView) obj;
+                try {
+                    ur1Var = packageManager.getApplicationIcon(str2);
+                } catch (Throwable th) {
+                    ur1Var = new ur1(th);
                 }
-            }
+                if (ur1Var instanceof ur1) {
+                    ur1Var = null;
+                }
+                mainActivity.runOnUiThread(new of1(map, str2, (Drawable) ur1Var, hashSet, eq1Var, mainActivity, imageView));
+                break;
+            case 1:
+                Drawable drawable = (Drawable) obj3;
+                MainActivity mainActivity2 = (MainActivity) m4Var;
+                ImageView imageView2 = (ImageView) obj;
+                ((HashMap) serializable2).put(str, drawable);
+                ((HashSet) serializable).remove(str);
+                if (!((eq1) obj2).c && !mainActivity2.isFinishing() && !mainActivity2.isDestroyed() && zq0.a(imageView2.getTag(), str)) {
+                    imageView2.setImageDrawable(drawable);
+                    break;
+                }
+                break;
+            default:
+                StudyActivity studyActivity = (StudyActivity) m4Var;
+                wq1 wq1Var = StudyActivity.e3;
+                de0 de0VarXx = studyActivity.xx();
+                ArrayList arrayListR = uy.r(studyActivity.xx().a(), studyActivity.zz());
+                de0VarXx.getClass();
+                ArrayList arrayListC = de0.c(arrayListR, str, (String) obj3, (be0) serializable2, (Integer) serializable);
+                de0 de0VarXx2 = studyActivity.xx();
+                long jCurrentTimeMillis = System.currentTimeMillis();
+                de0VarXx2.getClass();
+                studyActivity.runOnUiThread(new ub1(de0.b(arrayListC, (ve0) obj2, jCurrentTimeMillis, (String) obj), studyActivity, (byte) 8));
+                break;
         }
-        textView3.setText(str3);
-        linearLayoutIi.setContentDescription(str3.concat(str2.equals(cq1Var.c) ? fy1.xx(", ", mainActivity.getString(R.string.other_app_selected)) : ""));
-        return linearLayoutIi;
     }
 
-    @Override // android.widget.BaseAdapter, android.widget.Adapter
-    public final int getViewTypeCount() {
-        return 2;
+    public /* synthetic */ of1(StudyActivity studyActivity, String str, String str2, be0 be0Var, Integer num, ve0 ve0Var, String str3) {
+        this.h = studyActivity;
+        this.e = str;
+        this.jj = str2;
+        this.d = be0Var;
+        this.f = num;
+        this.g = ve0Var;
+        this.ii = str3;
     }
 
-    @Override // android.widget.BaseAdapter, android.widget.ListAdapter
-    public final boolean isEnabled(int i) {
-        return ((List) this.a.c).get(i) instanceof kf1;
+    public /* synthetic */ of1(HashMap map, String str, Drawable drawable, HashSet hashSet, eq1 eq1Var, MainActivity mainActivity, ImageView imageView) {
+        this.d = map;
+        this.e = str;
+        this.jj = drawable;
+        this.f = hashSet;
+        this.g = eq1Var;
+        this.h = mainActivity;
+        this.ii = imageView;
     }
 }

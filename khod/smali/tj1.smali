@@ -1,119 +1,90 @@
-.class public final synthetic Ltj1;
+.class public final Ltj1;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Lrk0;
+.implements Lvj1;
 
 
-# instance fields
-.field public final synthetic c:I
-
-.field public final synthetic d:B
-
-.field public final synthetic e:I
-
-.field public final synthetic f:I
-
-.field public final synthetic g:C
+# static fields
+.field public static final a:Ltj1;
 
 
 # direct methods
-.method public synthetic constructor <init>(IIIIC)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Ltj1;
 
     .line 2
     .line 3
-    .line 4
-    iput p1, p0, Ltj1;->c:I
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
+    .line 4
     .line 5
     .line 6
-    iput-byte p2, p0, Ltj1;->d:B
+    sput-object v0, Ltj1;->a:Ltj1;
 
     .line 7
     .line 8
-    iput p3, p0, Ltj1;->e:I
-
-    .line 9
-    .line 10
-    iput p4, p0, Ltj1;->f:I
-
-    .line 11
-    .line 12
-    iput-char p5, p0, Ltj1;->g:C
-
-    .line 13
-    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 3
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 1
 
     .line 1
-    check-cast p1, [C
+    const/4 v0, 0x1
+
+    .line 2
+    if-ne p0, p1, :cond_0
+
+    .line 3
+    .line 4
+    return v0
+
+    .line 5
+    :cond_0
+    instance-of p0, p1, Ltj1;
+
+    .line 6
+    .line 7
+    if-nez p0, :cond_1
+
+    .line 8
+    .line 9
+    const/4 p0, 0x0
+
+    .line 10
+    return p0
+
+    .line 11
+    :cond_1
+    return v0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    .line 1
+    const p0, 0x4d13475d    # 1.5443298E8f
 
     .line 2
     .line 3
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 4
-    .line 5
-    .line 6
-    iget v0, p0, Ltj1;->c:I
+    return p0
+.end method
 
-    .line 7
-    .line 8
-    shl-int/lit8 v0, v0, 0x3
+.method public final toString()Ljava/lang/String;
+    .locals 0
 
-    .line 9
-    .line 10
-    iget-byte v1, p0, Ltj1;->d:B
+    .line 1
+    const-string p0, "NoBoard"
 
-    .line 11
-    .line 12
-    add-int/2addr v1, v0
-
-    .line 13
-    const/16 v2, 0x2e
-
-    .line 14
-    .line 15
-    aput-char v2, p1, v1
-
-    .line 16
-    .line 17
-    iget v1, p0, Ltj1;->e:I
-
-    .line 18
-    .line 19
-    add-int/2addr v0, v1
-
-    .line 20
-    iget v1, p0, Ltj1;->f:I
-
-    .line 21
-    .line 22
-    add-int/2addr v0, v1
-
-    .line 23
-    iget-char p0, p0, Ltj1;->g:C
-
-    .line 24
-    .line 25
-    aput-char p0, p1, v0
-
-    .line 26
-    .line 27
-    sget-object p0, Lzb2;->a:Lzb2;
-
-    .line 28
-    .line 29
+    .line 2
+    .line 3
     return-object p0
 .end method

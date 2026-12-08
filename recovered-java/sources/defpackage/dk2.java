@@ -1,92 +1,28 @@
 package defpackage;
 
-import java.util.Iterator;
-import java.util.Set;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class dk2 extends yj2 implements Set {
-    public static final Object[] ii;
-    public static final dk2 jj;
-    public transient ck2 f;
-    public final transient Object[] g;
-    public final transient Object[] h;
+public final class dk2 {
+    public final rj2 a;
+    public final String b;
+    public final q41 c;
+    public final String d;
+    public final String e;
+    public final double f;
+    public final double g;
+    public final dz1 h;
+    public final di1 ii;
 
-    static {
-        Object[] objArr = new Object[0];
-        ii = objArr;
-        jj = new dk2(objArr, objArr);
-    }
-
-    public dk2(Object[] objArr, Object[] objArr2) {
-        super((byte) 0);
-        this.g = objArr;
-        this.h = objArr2;
-    }
-
-    @Override // defpackage.yj2
-    public final int b(Object[] objArr) {
-        System.arraycopy(this.g, 0, objArr, 0, 0);
-        return 0;
-    }
-
-    @Override // defpackage.yj2
-    public final int c() {
-        return 0;
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final boolean contains(Object obj) {
-        if (obj == null) {
-            return false;
-        }
-        int length = this.h.length;
-        return false;
-    }
-
-    @Override // defpackage.yj2
-    public final int d() {
-        return 0;
-    }
-
-    @Override // defpackage.yj2
-    public final Object[] e() {
-        return this.g;
-    }
-
-    @Override // java.util.Collection, java.util.Set
-    public final boolean equals(Object obj) {
-        if (obj == this) {
-            return true;
-        }
-        if (obj instanceof Set) {
-            Set set = (Set) obj;
-            try {
-                return set.size() == 0 && containsAll(set);
-            } catch (ClassCastException | NullPointerException unused) {
-            }
-        }
-        return false;
-    }
-
-    @Override // java.util.Collection, java.util.Set
-    public final int hashCode() {
-        return 0;
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.Set
-    public final Iterator iterator() {
-        ck2 ck2Var = this.f;
-        if (ck2Var == null) {
-            zj2 zj2Var = bk2.f;
-            ck2Var = ck2.h;
-            this.f = ck2Var;
-        }
-        return ck2Var.listIterator(0);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final int size() {
-        return 0;
+    public dk2(rj2 rj2Var, String str, q41 q41Var, String str2, String str3, double d, double d2, dz1 dz1Var, di1 di1Var) {
+        rj2Var.getClass();
+        this.a = rj2Var;
+        this.b = str;
+        this.c = q41Var;
+        this.d = str2;
+        this.e = str3;
+        this.f = d;
+        this.g = d2;
+        this.h = dz1Var;
+        this.ii = di1Var;
     }
 }

@@ -1,31 +1,8 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class sr extends tr {
-    public final Throwable a;
-
-    public sr(Throwable th) {
-        this.a = th;
-    }
-
-    public final boolean equals(Object obj) {
-        if (obj instanceof sr) {
-            return yq0.a(this.a, ((sr) obj).a);
-        }
-        return false;
-    }
-
-    public final int hashCode() {
-        Throwable th = this.a;
-        if (th != null) {
-            return th.hashCode();
-        }
-        return 0;
-    }
-
-    @Override // defpackage.tr
-    public final String toString() {
-        return "Closed(" + this.a + ')';
-    }
+public final class sr {
+    public static final /* synthetic */ sr a = new sr();
+    public static final int b = (int) a51.e2("kotlinx.coroutines.channels.defaultBuffer", 64, 1, 2147483646);
 }

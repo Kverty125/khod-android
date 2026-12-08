@@ -1,26 +1,17 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import android.view.View;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class h71 implements k71 {
-    public final String a;
+public interface h71 {
+    void a(View view, View view2, int i, int i2);
 
-    public h71(String str) {
-        this.a = str;
-    }
+    void b(View view, int i);
 
-    public final boolean equals(Object obj) {
-        if (this != obj) {
-            return (obj instanceof h71) && this.a.equals(((h71) obj).a);
-        }
-        return true;
-    }
+    void c(View view, int i, int i2, int[] iArr, int i3);
 
-    public final int hashCode() {
-        return this.a.hashCode();
-    }
+    void e(View view, int i, int i2, int i3, int i4, int i5);
 
-    public final String toString() {
-        return fy1.mm("Header(value=", this.a, ")");
-    }
+    boolean f(View view, View view2, int i, int i2);
 }

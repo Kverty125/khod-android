@@ -1,79 +1,85 @@
 package defpackage;
 
-import java.util.AbstractCollection;
-import java.util.Collection;
-import java.util.Iterator;
+import java.util.ConcurrentModificationException;
+import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class w01 extends AbstractCollection implements Collection, cs0 {
-    public final u01 c;
+public final class w01 implements Map.Entry, es0 {
+    public final y01 c;
+    public final int d;
+    public final int e;
 
-    public w01(u01 u01Var) {
-        this.c = u01Var;
+    public w01(y01 y01Var, int i) {
+        y01Var.getClass();
+        this.c = y01Var;
+        this.d = i;
+        this.e = y01Var.jj;
     }
 
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final boolean add(Object obj) {
-        throw new UnsupportedOperationException();
+    public final void a() {
+        if (this.c.jj != this.e) {
+            throw new ConcurrentModificationException("The backing map has been modified after this entry was obtained.");
+        }
     }
 
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final boolean addAll(Collection collection) {
-        collection.getClass();
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final void clear() {
-        this.c.clear();
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final boolean contains(Object obj) {
-        return this.c.containsValue(obj);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final boolean isEmpty() {
-        return this.c.isEmpty();
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable
-    public final Iterator iterator() {
-        u01 u01Var = this.c;
-        u01Var.getClass();
-        return new r01(u01Var, (byte) 2);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final boolean remove(Object obj) {
-        u01 u01Var = this.c;
-        u01Var.c();
-        int iH = u01Var.h(obj);
-        if (iH < 0) {
+    @Override // java.util.Map.Entry
+    public final boolean equals(Object obj) {
+        if (!(obj instanceof Map.Entry)) {
             return false;
         }
-        u01Var.kk(iH);
-        return true;
+        Map.Entry entry = (Map.Entry) obj;
+        return zq0.a(entry.getKey(), getKey()) && zq0.a(entry.getValue(), getValue());
     }
 
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final boolean removeAll(Collection collection) {
-        collection.getClass();
-        this.c.c();
-        return super.removeAll(collection);
+    @Override // java.util.Map.Entry
+    public final Object getKey() {
+        a();
+        return this.c.c[this.d];
     }
 
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final boolean retainAll(Collection collection) {
-        collection.getClass();
-        this.c.c();
-        return super.retainAll(collection);
+    @Override // java.util.Map.Entry
+    public final Object getValue() {
+        a();
+        Object[] objArr = this.c.d;
+        objArr.getClass();
+        return objArr[this.d];
     }
 
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final int size() {
-        return this.c.kk;
+    @Override // java.util.Map.Entry
+    public final int hashCode() {
+        Object key = getKey();
+        int iHashCode = key != null ? key.hashCode() : 0;
+        Object value = getValue();
+        return iHashCode ^ (value != null ? value.hashCode() : 0);
+    }
+
+    @Override // java.util.Map.Entry
+    public final Object setValue(Object obj) {
+        a();
+        y01 y01Var = this.c;
+        y01Var.c();
+        Object[] objArr = y01Var.d;
+        if (objArr == null) {
+            int length = y01Var.c.length;
+            if (length < 0) {
+                n40.qq("capacity must be non-negative.");
+                return null;
+            }
+            objArr = new Object[length];
+            y01Var.d = objArr;
+        }
+        int i = this.d;
+        Object obj2 = objArr[i];
+        objArr[i] = obj;
+        return obj2;
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder();
+        sb.append(getKey());
+        sb.append('=');
+        sb.append(getValue());
+        return sb.toString();
     }
 }

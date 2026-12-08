@@ -1,320 +1,236 @@
 .class public final Ljt0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Landroid/text/TextWatcher;
 
 
 # instance fields
-.field public final a:Z
+.field public final synthetic c:B
 
-.field public final b:Z
-
-.field public final c:Ljava/lang/String;
-
-.field public final d:Ljava/lang/String;
+.field public final synthetic d:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;ZZ)V
+.method public synthetic constructor <init>(Ljava/lang/Object;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p2, p0, Ljt0;->c:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Ljt0;->d:Ljava/lang/Object;
+
     .line 4
-    iput-boolean p3, p0, Ljt0;->a:Z
-
     .line 5
-    .line 6
-    iput-boolean p4, p0, Ljt0;->b:Z
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    iput-object p1, p0, Ljt0;->c:Ljava/lang/String;
+    return-void
+.end method
 
-    .line 9
-    .line 10
-    iput-object p2, p0, Ljt0;->d:Ljava/lang/String;
+.method private final a(IIILjava/lang/CharSequence;)V
+    .locals 0
 
-    .line 11
-    .line 12
+    .line 1
+    return-void
+.end method
+
+.method private final b(IIILjava/lang/CharSequence;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method private final c(IIILjava/lang/CharSequence;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method private final d(IIILjava/lang/CharSequence;)V
+    .locals 0
+
+    .line 1
     return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 2
+.method public final afterTextChanged(Landroid/text/Editable;)V
+    .locals 4
 
     .line 1
-    if-eq p0, p1, :cond_1
+    iget-byte v0, p0, Ljt0;->c:B
 
     .line 2
     .line 3
-    instance-of v0, p1, Ljt0;
+    iget-object p0, p0, Ljt0;->d:Ljava/lang/Object;
 
     .line 4
     .line 5
-    if-eqz v0, :cond_0
+    packed-switch v0, :pswitch_data_0
 
     .line 6
     .line 7
-    check-cast p1, Ljt0;
-
     .line 8
-    .line 9
-    iget-boolean v0, p0, Ljt0;->a:Z
+    invoke-static {p1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
 
+    .line 9
     .line 10
     .line 11
-    iget-boolean v1, p1, Ljt0;->a:Z
+    move-result-object v0
 
     .line 12
+    check-cast p0, Lk32;
+
     .line 13
-    if-ne v0, v1, :cond_0
-
     .line 14
+    iget-object v1, p0, Lk32;->e:Landroid/content/SharedPreferences;
+
     .line 15
-    iget-boolean v0, p0, Ljt0;->b:Z
-
     .line 16
+    const-string v2, ""
+
     .line 17
-    iget-boolean v1, p1, Ljt0;->b:Z
-
     .line 18
+    const-string v3, "draft"
+
     .line 19
-    if-ne v0, v1, :cond_0
-
     .line 20
-    .line 21
-    iget-object v0, p0, Ljt0;->c:Ljava/lang/String;
+    invoke-interface {v1, v3, v2}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
+    .line 21
     .line 22
     .line 23
-    iget-object v1, p1, Ljt0;->c:Ljava/lang/String;
+    move-result-object v2
 
     .line 24
-    .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v2}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
+    .line 25
     .line 26
     .line 27
-    .line 28
     move-result v0
 
+    .line 28
+    if-nez v0, :cond_0
+
     .line 29
-    if-eqz v0, :cond_0
-
     .line 30
-    .line 31
-    iget-object p0, p0, Ljt0;->d:Ljava/lang/String;
+    invoke-interface {v1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
+    .line 31
     .line 32
     .line 33
-    iget-object p1, p1, Ljt0;->d:Ljava/lang/String;
+    move-result-object v0
 
     .line 34
-    .line 35
-    invoke-static {p0, p1}, Lyq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
 
+    .line 35
     .line 36
     .line 37
+    move-result-object p1
+
     .line 38
-    move-result p0
-
-    .line 39
-    if-nez p0, :cond_1
-
-    .line 40
-    .line 41
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 42
-    return p0
-
-    .line 43
-    :cond_1
-    const/4 p0, 0x1
-
-    .line 44
-    return p0
-.end method
-
-.method public final hashCode()I
-    .locals 3
-
-    .line 1
-    iget-boolean v0, p0, Ljt0;->a:Z
-
-    .line 2
-    .line 3
-    invoke-static {v0}, Ljava/lang/Boolean;->hashCode(Z)I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    const/16 v1, 0x1f
-
-    .line 8
-    .line 9
-    mul-int/2addr v0, v1
-
-    .line 10
-    iget-boolean v2, p0, Ljt0;->b:Z
-
-    .line 11
-    .line 12
-    invoke-static {v0, v1, v2}, Lfy1;->e(IIZ)I
-
-    .line 13
-    .line 14
-    .line 15
-    move-result v0
-
-    .line 16
-    iget-object v2, p0, Ljt0;->c:Ljava/lang/String;
-
-    .line 17
-    .line 18
-    invoke-static {v0, v1, v2}, Luj0;->f(IILjava/lang/String;)I
-
-    .line 19
-    .line 20
-    .line 21
-    move-result v0
-
-    .line 22
-    iget-object p0, p0, Ljt0;->d:Ljava/lang/String;
-
-    .line 23
-    .line 24
-    if-nez p0, :cond_0
-
-    .line 25
-    .line 26
-    const/4 p0, 0x0
-
-    .line 27
-    goto :goto_0
-
-    .line 28
-    :cond_0
-    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
-
-    .line 29
-    .line 30
-    .line 31
-    move-result p0
-
-    .line 32
-    :goto_0
-    add-int/2addr v0, p0
-
-    .line 33
-    return v0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "Orientation(flipped="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-boolean v1, p0, Ljt0;->a:Z
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    const-string v1, ", known="
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    iget-boolean v1, p0, Ljt0;->b:Z
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    .line 21
-    .line 22
-    .line 23
-    const-string v1, ", source="
-
-    .line 24
-    .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 26
-    .line 27
-    .line 28
-    iget-object v1, p0, Ljt0;->c:Ljava/lang/String;
-
-    .line 29
-    .line 30
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 31
-    .line 32
-    .line 33
-    const-string v1, ", name="
-
-    .line 34
-    .line 35
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 36
-    .line 37
-    .line 38
-    iget-object p0, p0, Ljt0;->d:Ljava/lang/String;
+    invoke-interface {v0, v3, p1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
     .line 39
     .line 40
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 41
-    .line 42
-    .line 43
-    const-string p0, ")"
+    move-result-object p1
 
+    .line 42
+    invoke-static {}, Ljava/util/UUID;->randomUUID()Ljava/util/UUID;
+
+    .line 43
     .line 44
     .line 45
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object v0
 
     .line 46
+    invoke-virtual {v0}, Ljava/util/UUID;->toString()Ljava/lang/String;
+
     .line 47
     .line 48
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
     .line 49
-    .line 50
-    .line 51
-    move-result-object p0
+    move-result-object v0
 
+    .line 50
+    const-string v1, "nonce"
+
+    .line 51
     .line 52
-    return-object p0
+    invoke-interface {p1, v1, v0}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    .line 53
+    .line 54
+    .line 55
+    move-result-object p1
+
+    .line 56
+    invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    .line 57
+    .line 58
+    .line 59
+    :cond_0
+    invoke-virtual {p0}, Lk32;->b()V
+
+    .line 60
+    .line 61
+    .line 62
+    return-void
+
+    .line 63
+    :pswitch_0
+    check-cast p0, Lcom/chess/assistant/play/LibraryActivity;
+
+    .line 64
+    .line 65
+    sget p1, Lcom/chess/assistant/play/LibraryActivity;->f3:I
+
+    .line 66
+    .line 67
+    invoke-virtual {p0}, Lcom/chess/assistant/play/LibraryActivity;->a3()V
+
+    .line 68
+    .line 69
+    .line 70
+    return-void
+
+    .line 71
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final beforeTextChanged(Ljava/lang/CharSequence;III)V
+    .locals 0
+
+    .line 1
+    iget-byte p0, p0, Ljt0;->c:B
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public final onTextChanged(Ljava/lang/CharSequence;III)V
+    .locals 0
+
+    .line 1
+    iget-byte p0, p0, Ljt0;->c:B
+
+    .line 2
+    .line 3
+    return-void
 .end method

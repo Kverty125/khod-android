@@ -1,58 +1,89 @@
-.class public final Ls7;
+.class public abstract Ls7;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-
-# instance fields
-.field public final a:I
-
-.field public final b:I
-
-.field public final c:I
-
-.field public final d:I
-
-.field public final e:Landroid/app/PendingIntent;
-
-.field public f:Z
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # direct methods
-.method public constructor <init>(IIIIJJLandroid/app/PendingIntent;Landroid/app/PendingIntent;Landroid/app/PendingIntent;Landroid/app/PendingIntent;)V
+.method public static a(Landroid/content/Context;)Ljava/lang/String;
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {p0}, Landroid/content/Context;->getOpPackageName()Ljava/lang/String;
 
     .line 2
     .line 3
     .line 4
-    const/4 p5, 0x0
+    move-result-object p0
 
     .line 5
-    iput-boolean p5, p0, Ls7;->f:Z
+    return-object p0
+.end method
 
-    .line 6
-    .line 7
-    iput p1, p0, Ls7;->a:I
+.method public static b(IIII)Landroid/graphics/Insets;
+    .locals 0
 
-    .line 8
-    .line 9
-    iput p2, p0, Ls7;->b:I
+    .line 1
+    invoke-static {p0, p1, p2, p3}, Landroid/graphics/Insets;->of(IIII)Landroid/graphics/Insets;
 
-    .line 10
-    .line 11
-    iput p3, p0, Ls7;->c:I
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
 
-    .line 12
-    .line 13
-    iput p4, p0, Ls7;->d:I
+    .line 5
+    return-object p0
+.end method
 
-    .line 14
-    .line 15
-    iput-object p10, p0, Ls7;->e:Landroid/app/PendingIntent;
+.method public static c(Landroid/content/res/Resources$Theme;)V
+    .locals 0
 
-    .line 16
-    .line 17
+    .line 1
+    invoke-virtual {p0}, Landroid/content/res/Resources$Theme;->rebase()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static d(Landroid/app/Notification$Builder;Z)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/app/Notification$Builder;->setAllowSystemGeneratedContextualActions(Z)Landroid/app/Notification$Builder;
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static e(Landroid/app/Notification$Builder;)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-virtual {p0, v0}, Landroid/app/Notification$Builder;->setBubbleMetadata(Landroid/app/Notification$BubbleMetadata;)Landroid/app/Notification$Builder;
+
+    .line 3
+    .line 4
+    .line 5
+    return-void
+.end method
+
+.method public static f(Landroid/app/Notification$Action$Builder;)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-virtual {p0, v0}, Landroid/app/Notification$Action$Builder;->setContextual(Z)Landroid/app/Notification$Action$Builder;
+
+    .line 3
+    .line 4
+    .line 5
     return-void
 .end method

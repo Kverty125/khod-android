@@ -1,70 +1,90 @@
-.class public abstract Lyn1;
-.super Ljava/lang/Object;
+.class public final synthetic Lyn1;
+.super Lel0;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Lsk0;
 
 
 # static fields
-.field public static final a:[I
-
-.field public static final b:[I
+.field public static final jj:Lyn1;
 
 
 # direct methods
-.method public static constructor <clinit>()V
-    .locals 2
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    const v0, 0x7f0402c4
+    new-instance v0, Lyn1;
 
     .line 2
     .line 3
-    .line 4
-    const v1, 0x7f04049a
+    const-string v4, "read$white(I)Z"
 
+    .line 4
     .line 5
+    const/4 v5, 0x0
+
     .line 6
+    const/4 v1, 0x1
+
     .line 7
-    filled-new-array {v0, v1}, [I
+    const-class v2, Lyq0;
 
     .line 8
     .line 9
-    .line 10
-    move-result-object v0
+    const-string v3, "white"
 
+    .line 10
     .line 11
-    sput-object v0, Lyn1;->a:[I
+    invoke-direct/range {v0 .. v5}, Lel0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
 
     .line 12
     .line 13
-    const/4 v0, 0x7
-
     .line 14
-    new-array v0, v0, [I
+    sput-object v0, Lyn1;->jj:Lyn1;
 
     .line 15
     .line 16
-    fill-array-data v0, :array_0
-
-    .line 17
-    .line 18
-    .line 19
-    sput-object v0, Lyn1;->b:[I
-
-    .line 20
-    .line 21
     return-void
+.end method
 
-    .line 22
-    nop
 
-    .line 23
-    :array_0
-    .array-data 4
-        0x10100b3
-        0x7f0402d3
-        0x7f0402d4
-        0x7f0402d5
-        0x7f040306
-        0x7f040310
-        0x7f040311
-    .end array-data
+# virtual methods
+.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p1, Ljava/lang/Number;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    const/4 p1, 0x0
+
+    .line 8
+    invoke-static {p0, p1}, Lqq0;->d2(II)Z
+
+    .line 9
+    .line 10
+    .line 11
+    move-result p0
+
+    .line 12
+    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object p0
+
+    .line 16
+    return-object p0
 .end method

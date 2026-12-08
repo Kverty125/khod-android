@@ -1,14 +1,23 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class zn0 {
-    public final float a;
-    public float b;
-    public float c;
-    public boolean d;
+    public final List a;
+    public final List b;
+    public final List c;
+    public final boolean d;
+    public final boolean e;
+    public final int f;
 
-    public zn0(float f) {
-        this.a = f;
+    public zn0(List list, int[] iArr, List list2, List list3, boolean z, boolean z2, int i) {
+        this.a = list;
+        this.b = list2;
+        this.c = list3;
+        this.d = z;
+        this.e = z2;
+        this.f = i;
     }
 }

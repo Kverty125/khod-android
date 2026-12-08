@@ -1,46 +1,32 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class bh {
-    public final int a;
-    public final int b;
-    public final int c;
-    public final int d;
-    public final int e;
-    public final int f;
+    public static final bh c;
+    public static final bh d;
+    public static final bh e;
+    public static final /* synthetic */ bh[] f;
 
-    public bh(int i, int i2, int i3, int i4, int i5, int i6) {
-        this.a = i;
-        this.b = i2;
-        this.c = i3;
-        this.d = i4;
-        this.e = i5;
-        this.f = i6;
+    static {
+        bh bhVar = new bh("NONE", 0);
+        c = bhVar;
+        bh bhVar2 = new bh("MOVE", 1);
+        d = bhVar2;
+        bh bhVar3 = new bh("RESIZE", 2);
+        e = bhVar3;
+        bh[] bhVarArr = {bhVar, bhVar2, bhVar3};
+        f = bhVarArr;
+        s40.qq(bhVarArr);
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof bh)) {
-            return false;
-        }
-        bh bhVar = (bh) obj;
-        return this.a == bhVar.a && this.b == bhVar.b && this.c == bhVar.c && this.d == bhVar.d && this.e == bhVar.e && this.f == bhVar.f;
+    public static bh valueOf(String str) {
+        return (bh) Enum.valueOf(bh.class, str);
     }
 
-    public final int hashCode() {
-        return Integer.hashCode(this.f) + uj0.d(this.e, uj0.d(this.d, uj0.d(this.c, uj0.d(this.b, Integer.hashCode(this.a) * 31, 31), 31), 31), 31);
-    }
-
-    public final String toString() {
-        StringBuilder sbRr = uj0.rr("Crop(left=", this.a, ", top=", this.b, ", right=");
-        fy1.uu(sbRr, this.c, ", bottom=", this.d, ", screenW=");
-        sbRr.append(this.e);
-        sbRr.append(", screenH=");
-        sbRr.append(this.f);
-        sbRr.append(")");
-        return sbRr.toString();
+    public static bh[] values() {
+        return (bh[]) f.clone();
     }
 }

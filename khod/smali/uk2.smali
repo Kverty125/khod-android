@@ -1,57 +1,149 @@
-.class public abstract Luk2;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final Luk2;
+.super Lvk2;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# static fields
-.field public static final synthetic a:I
+# instance fields
+.field public final transient g:I
+
+.field public final transient h:I
+
+.field public final synthetic ii:Lvk2;
 
 
 # direct methods
-.method static constructor <clinit>()V
+.method public constructor <init>(Lvk2;II)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Luk2;->ii:Lvk2;
+
+    .line 2
+    .line 3
+    const/4 p1, 0x0
+
+    .line 4
+    invoke-direct {p0, p1}, Lsk2;-><init>(B)V
+
+    .line 5
+    .line 6
+    .line 7
+    iput p2, p0, Luk2;->g:I
+
+    .line 8
+    .line 9
+    iput p3, p0, Luk2;->h:I
+
+    .line 10
+    .line 11
+    return-void
+.end method
+
+
+# virtual methods
+.method public final c()I
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Luk2;->ii:Lvk2;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lsk2;->d()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    iget v1, p0, Luk2;->g:I
+
+    .line 8
+    .line 9
+    add-int/2addr v0, v1
+
+    .line 10
+    iget p0, p0, Luk2;->h:I
+
+    .line 11
+    .line 12
+    add-int/2addr v0, p0
+
+    .line 13
+    return v0
+.end method
+
+.method public final d()I
     .locals 1
 
     .line 1
-    const-class v0, Luk2;
+    iget-object v0, p0, Luk2;->ii:Lvk2;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
+    invoke-virtual {v0}, Lsk2;->d()I
 
     .line 4
     .line 5
     .line 6
-    return-void
-.end method
-
-.method public static a(Landroid/os/Parcel;)Landroid/os/Parcelable;
-    .locals 2
-
-    .line 1
-    sget-object v0, Landroid/os/Bundle;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Landroid/os/Parcel;->readInt()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v1
+    move-result v0
 
     .line 7
-    if-nez v1, :cond_0
+    iget p0, p0, Luk2;->g:I
 
     .line 8
     .line 9
-    const/4 p0, 0x0
+    add-int/2addr v0, p0
 
     .line 10
-    return-object p0
+    return v0
+.end method
 
+.method public final e()[Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Luk2;->ii:Lvk2;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lsk2;->e()[Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
+.end method
+
+.method public final get(I)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget v0, p0, Luk2;->h:I
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkk2;->a(II)V
+
+    .line 4
+    .line 5
+    .line 6
+    iget v0, p0, Luk2;->g:I
+
+    .line 7
+    .line 8
+    add-int/2addr p1, v0
+
+    .line 9
+    iget-object p0, p0, Luk2;->ii:Lvk2;
+
+    .line 10
     .line 11
-    :cond_0
-    invoke-interface {v0, p0}, Landroid/os/Parcelable$Creator;->createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     .line 12
     .line 13
@@ -59,42 +151,37 @@
     move-result-object p0
 
     .line 15
-    check-cast p0, Landroid/os/Parcelable;
-
-    .line 16
-    .line 17
     return-object p0
 .end method
 
-.method public static b(Landroid/os/Parcel;)V
-    .locals 2
+.method public final jj(II)Lvk2;
+    .locals 1
 
     .line 1
-    invoke-virtual {p0}, Landroid/os/Parcel;->dataAvail()I
+    iget v0, p0, Luk2;->h:I
 
     .line 2
     .line 3
+    invoke-static {p1, p2, v0}, Lkk2;->ii(III)V
+
     .line 4
-    move-result p0
-
     .line 5
-    if-gtz p0, :cond_0
-
     .line 6
-    .line 7
-    return-void
+    iget v0, p0, Luk2;->g:I
 
+    .line 7
     .line 8
-    :cond_0
-    new-instance v0, Landroid/os/BadParcelableException;
+    add-int/2addr p1, v0
 
     .line 9
+    add-int/2addr p2, v0
+
     .line 10
-    const-string v1, "Parcel data not fully consumed, unread size: "
+    iget-object p0, p0, Luk2;->ii:Lvk2;
 
     .line 11
     .line 12
-    invoke-static {v1, p0}, Luj0;->nn(Ljava/lang/String;I)Ljava/lang/String;
+    invoke-virtual {p0, p1, p2}, Lvk2;->jj(II)Lvk2;
 
     .line 13
     .line 14
@@ -102,10 +189,31 @@
     move-result-object p0
 
     .line 16
-    invoke-direct {v0, p0}, Landroid/os/BadParcelableException;-><init>(Ljava/lang/String;)V
+    return-object p0
+.end method
 
-    .line 17
-    .line 18
-    .line 19
-    throw v0
+.method public final size()I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Luk2;->h:I
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public final bridge synthetic subList(II)Ljava/util/List;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1, p2}, Luk2;->jj(II)Lvk2;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
 .end method

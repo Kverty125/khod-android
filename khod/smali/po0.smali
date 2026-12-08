@@ -1,145 +1,80 @@
-.class public final enum Lpo0;
-.super Ljava/lang/Enum;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final Lpo0;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# static fields
-.field public static final enum c:Lpo0;
+# instance fields
+.field public final a:Lqo0;
 
-.field public static final enum d:Lpo0;
+.field public final b:Ll52;
 
-.field public static final enum e:Lpo0;
+.field public final c:I
 
-.field public static final synthetic f:[Lpo0;
+.field public final d:C
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 5
+.method public constructor <init>(Lqo0;Ll52;ICI)V
+    .locals 1
 
     .line 1
-    new-instance v0, Lpo0;
+    and-int/lit8 v0, p5, 0x2
 
     .line 2
     .line 3
-    const-string v1, "NONE"
+    if-eqz v0, :cond_0
 
     .line 4
     .line 5
-    const/4 v2, 0x0
+    const/4 p2, 0x0
 
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    :cond_0
+    and-int/lit8 v0, p5, 0x4
 
     .line 7
     .line 8
-    .line 9
-    sput-object v0, Lpo0;->c:Lpo0;
+    if-eqz v0, :cond_1
 
+    .line 9
     .line 10
+    const/4 p3, -0x1
+
     .line 11
-    new-instance v1, Lpo0;
+    :cond_1
+    and-int/lit8 p5, p5, 0x8
 
     .line 12
     .line 13
-    const-string v2, "CORRECT"
+    if-eqz p5, :cond_2
 
     .line 14
     .line 15
-    const/4 v3, 0x1
+    const/16 p4, 0x2e
 
     .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 17
+    :cond_2
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 18
     .line 19
-    sput-object v1, Lpo0;->d:Lpo0;
-
     .line 20
+    iput-object p1, p0, Lpo0;->a:Lqo0;
+
     .line 21
-    new-instance v2, Lpo0;
-
     .line 22
+    iput-object p2, p0, Lpo0;->b:Ll52;
+
     .line 23
-    const-string v3, "REBASE"
-
     .line 24
-    .line 25
-    const/4 v4, 0x2
+    iput p3, p0, Lpo0;->c:I
 
+    .line 25
     .line 26
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    iput-char p4, p0, Lpo0;->d:C
 
     .line 27
     .line 28
-    .line 29
-    sput-object v2, Lpo0;->e:Lpo0;
-
-    .line 30
-    .line 31
-    filled-new-array {v0, v1, v2}, [Lpo0;
-
-    .line 32
-    .line 33
-    .line 34
-    move-result-object v0
-
-    .line 35
-    sput-object v0, Lpo0;->f:[Lpo0;
-
-    .line 36
-    .line 37
-    invoke-static {v0}, Lr40;->qq([Ljava/lang/Enum;)Lhd0;
-
-    .line 38
-    .line 39
-    .line 40
     return-void
-.end method
-
-.method public static valueOf(Ljava/lang/String;)Lpo0;
-    .locals 1
-
-    .line 1
-    const-class v0, Lpo0;
-
-    .line 2
-    .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    check-cast p0, Lpo0;
-
-    .line 8
-    .line 9
-    return-object p0
-.end method
-
-.method public static values()[Lpo0;
-    .locals 1
-
-    .line 1
-    sget-object v0, Lpo0;->f:[Lpo0;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    check-cast v0, [Lpo0;
-
-    .line 8
-    .line 9
-    return-object v0
 .end method

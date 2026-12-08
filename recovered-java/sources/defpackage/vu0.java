@@ -1,79 +1,32 @@
 package defpackage;
 
-import android.view.View;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class vu0 {
-    public ff1 a;
-    public int b;
-    public int c;
-    public boolean d;
-    public boolean e;
+    public static final vu0 c;
+    public static final vu0 d;
+    public static final vu0 e;
+    public static final /* synthetic */ vu0[] f;
 
-    public vu0() {
-        c();
+    static {
+        vu0 vu0Var = new vu0("TEXT", 0);
+        c = vu0Var;
+        vu0 vu0Var2 = new vu0("IMAGE", 1);
+        d = vu0Var2;
+        vu0 vu0Var3 = new vu0("FILE", 2);
+        e = vu0Var3;
+        vu0[] vu0VarArr = {vu0Var, vu0Var2, vu0Var3};
+        f = vu0VarArr;
+        s40.qq(vu0VarArr);
     }
 
-    public final void a() {
-        boolean z = this.d;
-        ff1 ff1Var = this.a;
-        this.c = z ? ff1Var.g() : ff1Var.jj();
+    public static vu0 valueOf(String str) {
+        return (vu0) Enum.valueOf(vu0.class, str);
     }
 
-    public final void b(View view, int i) {
-        ff1 ff1Var = this.a;
-        int iKk = Integer.MIN_VALUE == ff1Var.b ? 0 : ff1Var.kk() - ff1Var.b;
-        if (iKk >= 0) {
-            boolean z = this.d;
-            ff1 ff1Var2 = this.a;
-            if (z) {
-                int iB = ff1Var2.b(view);
-                ff1 ff1Var3 = this.a;
-                this.c = (Integer.MIN_VALUE != ff1Var3.b ? ff1Var3.kk() - ff1Var3.b : 0) + iB;
-            } else {
-                this.c = ff1Var2.e(view);
-            }
-            this.b = i;
-            return;
-        }
-        this.b = i;
-        boolean z2 = this.d;
-        ff1 ff1Var4 = this.a;
-        if (!z2) {
-            int iE = ff1Var4.e(view);
-            int iJj = iE - this.a.jj();
-            this.c = iE;
-            if (iJj > 0) {
-                int iG = (this.a.g() - Math.min(0, (this.a.g() - iKk) - this.a.b(view))) - (this.a.c(view) + iE);
-                if (iG < 0) {
-                    this.c -= Math.min(iJj, -iG);
-                    return;
-                }
-                return;
-            }
-            return;
-        }
-        int iG2 = (ff1Var4.g() - iKk) - this.a.b(view);
-        this.c = this.a.g() - iG2;
-        if (iG2 > 0) {
-            int iC = this.c - this.a.c(view);
-            int iJj2 = this.a.jj();
-            int iMin = iC - (Math.min(this.a.e(view) - iJj2, 0) + iJj2);
-            if (iMin < 0) {
-                this.c = Math.min(iG2, -iMin) + this.c;
-            }
-        }
-    }
-
-    public final void c() {
-        this.b = -1;
-        this.c = Integer.MIN_VALUE;
-        this.d = false;
-        this.e = false;
-    }
-
-    public final String toString() {
-        return "AnchorInfo{mPosition=" + this.b + ", mCoordinate=" + this.c + ", mLayoutFromEnd=" + this.d + ", mValid=" + this.e + '}';
+    public static vu0[] values() {
+        return (vu0[]) f.clone();
     }
 }

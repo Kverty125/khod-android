@@ -1,156 +1,98 @@
 package defpackage;
 
-import android.app.Activity;
-import android.view.View;
-import android.widget.FrameLayout;
-import android.widget.Toast;
-import com.aero.khod.R;
-import com.chess.assistant.MainActivity;
 import java.util.ArrayList;
-import java.util.Collection;
-import java.util.LinkedHashMap;
 import java.util.List;
-import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class hc0 implements View.OnClickListener {
-    public final /* synthetic */ byte c = 2;
-    public final /* synthetic */ boolean d;
-    public final /* synthetic */ Activity e;
-    public final /* synthetic */ cq1 f;
-    public final /* synthetic */ Object g;
-    public final /* synthetic */ Object h;
-    public final /* synthetic */ Object ii;
+public final class hc0 {
+    public final int a;
+    public final String b;
+    public final String c;
+    public final Double d;
+    public final int e;
+    public final int f;
+    public final int g;
+    public final int h;
+    public final List ii;
 
-    public /* synthetic */ hc0(cq1 cq1Var, String str, boolean z, MainActivity mainActivity, ArrayList arrayList, MainActivity mainActivity2) {
-        this.f = cq1Var;
-        this.g = str;
-        this.d = z;
-        this.h = mainActivity;
-        this.ii = arrayList;
-        this.e = mainActivity2;
+    public hc0(int i, String str, String str2, Double d, int i2, int i3, int i4, int i5, List list) {
+        str.getClass();
+        list.getClass();
+        this.a = i;
+        this.b = str;
+        this.c = str2;
+        this.d = d;
+        this.e = i2;
+        this.f = i3;
+        this.g = i4;
+        this.h = i5;
+        this.ii = list;
     }
 
-    @Override // android.view.View.OnClickListener
-    public final void onClick(View view) {
-        d22 d22Var;
-        byte b = this.c;
-        int i = 0;
-        Activity activity = this.e;
-        Object obj = this.ii;
-        Object obj2 = this.h;
-        boolean z = this.d;
-        Object obj3 = this.g;
-        cq1 cq1Var = this.f;
-        switch (b) {
-            case 0:
-                if0 if0Var = (if0) obj3;
-                cc0 cc0Var = (cc0) obj2;
-                na1 na1Var = (na1) obj;
-                if (!z) {
-                    v1 v1Var = new v1(activity);
-                    ((r1) v1Var.b).d = cc0Var.b;
-                    v1Var.ii(R.string.native_engine_ext_warning);
-                    v1Var.ll(R.string.native_engine_allow, new e8(if0Var, cc0Var, cq1Var, na1Var));
-                    v1Var.jj(R.string.native_cancel, null);
-                    v1Var.nn();
-                    return;
-                }
-                String str = cc0Var.a;
-                str.getClass();
-                if0Var.b.a.edit().remove("ok:".concat(str)).apply();
-                w1 w1Var = (w1) cq1Var.c;
-                if (w1Var != null) {
-                    w1Var.dismiss();
-                }
-                na1Var.a();
-                return;
-            case 1:
-                rk0 rk0Var = (rk0) obj3;
-                kj kjVar = (kj) obj2;
-                gk0 gk0Var = (gk0) obj;
-                if (!z) {
-                    rk0Var.h(kjVar);
-                    return;
-                }
-                List list = oj.a;
-                if (!oj.h(activity, kjVar)) {
-                    Toast.makeText(activity, R.string.engine_download_first, 0).show();
-                    return;
-                }
-                activity.getSharedPreferences("engines", 0).edit().putString("selected", kjVar.a).apply();
-                gk0Var.a();
-                wi wiVar = (wi) cq1Var.c;
-                if (wiVar != null) {
-                    wiVar.dismiss();
-                    return;
-                }
-                return;
-            default:
-                String str2 = (String) obj3;
-                MainActivity mainActivity = (MainActivity) obj2;
-                ArrayList arrayList = (ArrayList) obj;
-                MainActivity mainActivity2 = (MainActivity) activity;
-                LinkedHashMap linkedHashMap = MainActivity.J;
-                Set set = e22.a;
-                Collection collection = (Collection) cq1Var.c;
-                boolean zWe = mainActivity.we();
-                collection.getClass();
-                List listB0 = v41.b0(collection);
-                String strA = ni1.a(str2);
-                if (listB0.contains(strA)) {
-                    d22Var = listB0.size() == 1 ? new d22(listB0, b22.e) : new d22(ty.p(listB0, strA));
-                } else if (e22.f(strA, z)) {
-                    int i2 = (z && zWe) ? 3 : 1;
-                    d22Var = i2 == 1 ? new d22(r40.b3(strA)) : listB0.size() >= i2 ? new d22(listB0, b22.d) : new d22(v41.b0(ty.s(listB0, strA)));
-                } else {
-                    d22Var = new d22(listB0, b22.c);
-                }
-                b22 b22Var = d22Var.b;
-                int i3 = b22Var == null ? -1 : nz0.a[b22Var.ordinal()];
-                if (i3 != -1) {
-                    if (i3 == 1) {
-                        i41.c(i41.a, mainActivity, "style", str2, 0, 16);
-                        mainActivity.n0();
-                    } else if (i3 == 2) {
-                        Toast.makeText(mainActivity, R.string.style_pick_max, 0).show();
-                    } else if (i3 != 3) {
-                        m40.oo();
-                        return;
-                    }
-                }
-                cq1Var.c = d22Var.a;
-                for (Object obj4 : ni1.a) {
-                    int i4 = i + 1;
-                    if (i < 0) {
-                        uy.j0();
-                        throw null;
-                    }
-                    Object obj5 = arrayList.get(i);
-                    obj5.getClass();
-                    MainActivity.u0(mainActivity2, mainActivity, (FrameLayout) obj5, ((List) cq1Var.c).contains((String) obj4));
-                    i = i4;
-                }
-                return;
+    public static hc0 a(hc0 hc0Var, int i, String str, ArrayList arrayList, int i2) {
+        if ((i2 & 1) != 0) {
+            i = hc0Var.a;
         }
+        int i3 = i;
+        if ((i2 & 2) != 0) {
+            str = hc0Var.b;
+        }
+        String str2 = str;
+        String str3 = hc0Var.c;
+        Double d = hc0Var.d;
+        int i4 = hc0Var.e;
+        int i5 = hc0Var.f;
+        int i6 = hc0Var.g;
+        int i7 = hc0Var.h;
+        List list = arrayList;
+        if ((i2 & 256) != 0) {
+            list = hc0Var.ii;
+        }
+        List list2 = list;
+        hc0Var.getClass();
+        str2.getClass();
+        list2.getClass();
+        return new hc0(i3, str2, str3, d, i4, i5, i6, i7, list2);
     }
 
-    public /* synthetic */ hc0(boolean z, if0 if0Var, cc0 cc0Var, cq1 cq1Var, na1 na1Var, Activity activity) {
-        this.d = z;
-        this.g = if0Var;
-        this.h = cc0Var;
-        this.f = cq1Var;
-        this.ii = na1Var;
-        this.e = activity;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof hc0)) {
+            return false;
+        }
+        hc0 hc0Var = (hc0) obj;
+        return this.a == hc0Var.a && zq0.a(this.b, hc0Var.b) && zq0.a(this.c, hc0Var.c) && zq0.a(this.d, hc0Var.d) && this.e == hc0Var.e && this.f == hc0Var.f && this.g == hc0Var.g && this.h == hc0Var.h && zq0.a(this.ii, hc0Var.ii);
     }
 
-    public /* synthetic */ hc0(boolean z, rk0 rk0Var, kj kjVar, Activity activity, gk0 gk0Var, cq1 cq1Var) {
-        this.d = z;
-        this.g = rk0Var;
-        this.h = kjVar;
-        this.e = activity;
-        this.ii = gk0Var;
-        this.f = cq1Var;
+    public final int hashCode() {
+        int iF = vj0.f(Integer.hashCode(this.a) * 31, 31, this.b);
+        String str = this.c;
+        int iHashCode = (iF + (str == null ? 0 : str.hashCode())) * 31;
+        Double d = this.d;
+        return this.ii.hashCode() + vj0.d(this.h, vj0.d(this.g, vj0.d(this.f, vj0.d(this.e, (iHashCode + (d != null ? d.hashCode() : 0)) * 31, 31), 31), 31), 31);
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("EngineLine(multipv=");
+        sb.append(this.a);
+        sb.append(", moveUci=");
+        sb.append(this.b);
+        sb.append(", scoreType=");
+        sb.append(this.c);
+        sb.append(", scoreValue=");
+        sb.append(this.d);
+        sb.append(", depth=");
+        ty1.uu(sb, this.e, ", wdlWin=", this.f, ", wdlDraw=");
+        ty1.uu(sb, this.g, ", wdlLoss=", this.h, ", pvLine=");
+        sb.append(this.ii);
+        sb.append(")");
+        return sb.toString();
+    }
+
+    public /* synthetic */ hc0(int i, String str, String str2, Double d, int i2, int i3, int i4, int i5, List list, int i6) {
+        this(i, str, str2, d, i2, (i6 & 32) != 0 ? 0 : i3, (i6 & 64) != 0 ? 0 : i4, (i6 & 128) != 0 ? 0 : i5, (i6 & 256) != 0 ? jb0.c : list);
     }
 }

@@ -1,348 +1,121 @@
 .class public final Lrp2;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Landroid/content/ServiceConnection;
+.super Lbl2;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final a:I
-
-.field public final synthetic b:Lcom/google/android/gms/common/internal/a;
+.field public final b:Lhu2;
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/android/gms/common/internal/a;I)V
-    .locals 0
+.method public constructor <init>(Lhu2;)V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-string v0, "com.google.android.apps.play.billingtestcompanion.aidl.IBillingOverrideServiceCallback"
 
     .line 2
     .line 3
+    const/4 v1, 0x2
+
     .line 4
-    iput-object p1, p0, Lrp2;->b:Lcom/google/android/gms/common/internal/a;
+    invoke-direct {p0, v0, v1}, Lbl2;-><init>(Ljava/lang/String;B)V
 
     .line 5
     .line 6
-    iput p2, p0, Lrp2;->a:I
-
     .line 7
+    iput-object p1, p0, Lrp2;->b:Lhu2;
+
     .line 8
+    .line 9
     return-void
 .end method
 
 
 # virtual methods
-.method public final onServiceConnected(Landroid/content/ComponentName;Landroid/os/IBinder;)V
-    .locals 3
+.method public final f(ILandroid/os/Parcel;Landroid/os/Parcel;)Z
+    .locals 1
 
     .line 1
-    iget-object p1, p0, Lrp2;->b:Lcom/google/android/gms/common/internal/a;
+    const/4 p3, 0x1
 
     .line 2
+    if-ne p1, p3, :cond_1
+
     .line 3
-    if-nez p2, :cond_1
-
     .line 4
-    .line 5
-    iget-object v0, p1, Lcom/google/android/gms/common/internal/a;->f:Ljava/lang/Object;
+    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
+    .line 5
     .line 6
     .line 7
-    monitor-enter v0
+    move-result p1
 
     .line 8
-    :try_start_0
-    iget-byte p0, p1, Lcom/google/android/gms/common/internal/a;->mm:B
+    sget v0, Lun2;->a:I
 
     .line 9
     .line 10
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    invoke-virtual {p2}, Landroid/os/Parcel;->dataAvail()I
 
     .line 11
-    const/4 p2, 0x3
-
     .line 12
-    if-ne p0, p2, :cond_0
-
     .line 13
+    move-result p2
+
     .line 14
-    const/4 p0, 0x1
+    if-gtz p2, :cond_0
 
     .line 15
-    iput-boolean p0, p1, Lcom/google/android/gms/common/internal/a;->tt:Z
-
     .line 16
-    .line 17
-    const/4 p0, 0x5
+    iget-object p0, p0, Lrp2;->b:Lhu2;
 
+    .line 17
     .line 18
-    goto :goto_0
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 19
-    :cond_0
-    const/4 p0, 0x4
-
     .line 20
-    :goto_0
-    iget-object p2, p1, Lcom/google/android/gms/common/internal/a;->e:Len2;
-
     .line 21
+    move-result-object p1
+
     .line 22
-    iget-object p1, p1, Lcom/google/android/gms/common/internal/a;->vv:Ljava/util/concurrent/atomic/AtomicInteger;
+    invoke-virtual {p0, p1}, Lhu2;->a(Ljava/lang/Object;)V
 
     .line 23
     .line 24
-    invoke-virtual {p1}, Ljava/util/concurrent/atomic/AtomicInteger;->get()I
-
     .line 25
-    .line 26
-    .line 27
-    move-result p1
+    return p3
 
+    .line 26
+    :cond_0
+    new-instance p0, Landroid/os/BadParcelableException;
+
+    .line 27
     .line 28
-    const/16 v0, 0x10
+    const-string p1, "Parcel data not fully consumed, unread size: "
 
     .line 29
     .line 30
-    invoke-virtual {p2, p0, p1, v0}, Landroid/os/Handler;->obtainMessage(III)Landroid/os/Message;
+    invoke-static {p1, p2}, Lvj0;->nn(Ljava/lang/String;I)Ljava/lang/String;
 
     .line 31
     .line 32
     .line 33
-    move-result-object p0
+    move-result-object p1
 
     .line 34
-    invoke-virtual {p2, p0}, Landroid/os/Handler;->sendMessage(Landroid/os/Message;)Z
+    invoke-direct {p0, p1}, Landroid/os/BadParcelableException;-><init>(Ljava/lang/String;)V
 
     .line 35
     .line 36
     .line 37
-    return-void
+    throw p0
 
     .line 38
-    :goto_1
-    :try_start_1
-    monitor-exit v0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    :cond_1
+    const/4 p0, 0x0
 
     .line 39
-    throw p0
-
-    .line 40
-    :catchall_0
-    move-exception p0
-
-    .line 41
-    goto :goto_1
-
-    .line 42
-    :cond_1
-    iget-object v0, p1, Lcom/google/android/gms/common/internal/a;->g:Ljava/lang/Object;
-
-    .line 43
-    .line 44
-    monitor-enter v0
-
-    .line 45
-    :try_start_2
-    const-string v1, "com.google.android.gms.common.internal.IGmsServiceBroker"
-
-    .line 46
-    .line 47
-    invoke-interface {p2, v1}, Landroid/os/IBinder;->queryLocalInterface(Ljava/lang/String;)Landroid/os/IInterface;
-
-    .line 48
-    .line 49
-    .line 50
-    move-result-object v1
-
-    .line 51
-    if-eqz v1, :cond_2
-
-    .line 52
-    .line 53
-    instance-of v2, v1, Lim2;
-
-    .line 54
-    .line 55
-    if-eqz v2, :cond_2
-
-    .line 56
-    .line 57
-    check-cast v1, Lim2;
-
-    .line 58
-    .line 59
-    goto :goto_2
-
-    .line 60
-    :cond_2
-    new-instance v1, Lim2;
-
-    .line 61
-    .line 62
-    invoke-direct {v1, p2}, Lim2;-><init>(Landroid/os/IBinder;)V
-
-    .line 63
-    .line 64
-    .line 65
-    :goto_2
-    iput-object v1, p1, Lcom/google/android/gms/common/internal/a;->h:Lim2;
-
-    .line 66
-    .line 67
-    monitor-exit v0
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_1
-
-    .line 68
-    iget-object p1, p0, Lrp2;->b:Lcom/google/android/gms/common/internal/a;
-
-    .line 69
-    .line 70
-    iget p0, p0, Lrp2;->a:I
-
-    .line 71
-    .line 72
-    new-instance p2, Lrq2;
-
-    .line 73
-    .line 74
-    const/4 v0, 0x0
-
-    .line 75
-    const/4 v1, 0x0
-
-    .line 76
-    invoke-direct {p2, p1, v0, v1}, Lrq2;-><init>(Lcom/google/android/gms/common/internal/a;ILandroid/os/Bundle;)V
-
-    .line 77
-    .line 78
-    .line 79
-    iget-object p1, p1, Lcom/google/android/gms/common/internal/a;->e:Len2;
-
-    .line 80
-    .line 81
-    const/4 v0, 0x7
-
-    .line 82
-    const/4 v1, -0x1
-
-    .line 83
-    invoke-virtual {p1, v0, p0, v1, p2}, Landroid/os/Handler;->obtainMessage(IIILjava/lang/Object;)Landroid/os/Message;
-
-    .line 84
-    .line 85
-    .line 86
-    move-result-object p0
-
-    .line 87
-    invoke-virtual {p1, p0}, Landroid/os/Handler;->sendMessage(Landroid/os/Message;)Z
-
-    .line 88
-    .line 89
-    .line 90
-    return-void
-
-    .line 91
-    :goto_3
-    :try_start_3
-    monitor-exit v0
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_1
-
-    .line 92
-    throw p0
-
-    .line 93
-    :catchall_1
-    move-exception p0
-
-    .line 94
-    goto :goto_3
-.end method
-
-.method public final onServiceDisconnected(Landroid/content/ComponentName;)V
-    .locals 2
-
-    .line 1
-    iget-object p1, p0, Lrp2;->b:Lcom/google/android/gms/common/internal/a;
-
-    .line 2
-    .line 3
-    iget-object v0, p1, Lcom/google/android/gms/common/internal/a;->g:Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    monitor-enter v0
-
-    .line 6
-    const/4 v1, 0x0
-
-    .line 7
-    :try_start_0
-    iput-object v1, p1, Lcom/google/android/gms/common/internal/a;->h:Lim2;
-
-    .line 8
-    .line 9
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 10
-    iget-object p1, p0, Lrp2;->b:Lcom/google/android/gms/common/internal/a;
-
-    .line 11
-    .line 12
-    iget p0, p0, Lrp2;->a:I
-
-    .line 13
-    .line 14
-    iget-object p1, p1, Lcom/google/android/gms/common/internal/a;->e:Len2;
-
-    .line 15
-    .line 16
-    const/4 v0, 0x6
-
-    .line 17
-    const/4 v1, 0x1
-
-    .line 18
-    invoke-virtual {p1, v0, p0, v1}, Landroid/os/Handler;->obtainMessage(III)Landroid/os/Message;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object p0
-
-    .line 22
-    invoke-virtual {p1, p0}, Landroid/os/Handler;->sendMessage(Landroid/os/Message;)Z
-
-    .line 23
-    .line 24
-    .line 25
-    return-void
-
-    .line 26
-    :goto_0
-    :try_start_1
-    monitor-exit v0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 27
-    throw p0
-
-    .line 28
-    :catchall_0
-    move-exception p0
-
-    .line 29
-    goto :goto_0
+    return p0
 .end method

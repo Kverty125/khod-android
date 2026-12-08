@@ -1,320 +1,174 @@
 package defpackage;
 
-import android.content.Context;
-import android.os.Looper;
-import android.os.SystemClock;
-import android.util.Log;
-import android.widget.FrameLayout;
+import android.content.ContextWrapper;
+import android.graphics.Bitmap;
+import android.graphics.Rect;
+import android.widget.TextView;
 import com.aero.khod.R;
 import com.chess.assistant.CaptureService;
 import com.chess.assistant.ChessAccessibilityService;
-import com.chess.assistant.study.StudyActivity;
-import java.io.InputStream;
-import java.util.concurrent.ThreadPoolExecutor;
+import com.chess.assistant.engines.EngineMatchActivity;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class rn implements gk0 {
+public final /* synthetic */ class rn implements Runnable {
     public final /* synthetic */ byte c;
-    public final /* synthetic */ CaptureService d;
+    public final /* synthetic */ String d;
+    public final /* synthetic */ String e;
+    public final /* synthetic */ Object f;
+    public final /* synthetic */ ContextWrapper g;
+    public final /* synthetic */ Object h;
+    public final /* synthetic */ Object ii;
 
-    public /* synthetic */ rn(CaptureService captureService, byte b) {
-        this.c = b;
-        this.d = captureService;
+    public /* synthetic */ rn(CaptureService captureService, String str, Rect rect, String str2, String str3, String str4) {
+        this.c = (byte) 0;
+        this.g = captureService;
+        this.d = str;
+        this.ii = rect;
+        this.e = str2;
+        this.f = str3;
+        this.h = str4;
     }
 
-    /* JADX WARN: Code duplicated, block: B:36:0x008e  */
-    @Override // defpackage.gk0
-    public final Object a() {
-        v1 v1Var;
-        ThreadPoolExecutor threadPoolExecutor;
-        Object or1Var;
-        sg1 sg1Var;
-        byte b = this.c;
-        boolean z = false;
-        CaptureService captureService = this.d;
-        switch (b) {
+    @Override // java.lang.Runnable
+    public final void run() throws Throwable {
+        du1 du1Var;
+        cu1 cu1Var;
+        switch (this.c) {
             case 0:
-                captureService.R = true;
-                i41 i41Var = i41.a;
-                i41.b(captureService, "overlay_eye", new yg1("platform", captureService.k2));
-                captureService.u.post(new bo(captureService, (byte) 17));
-                return zb2.a;
-            case 1:
-                boolean z2 = CaptureService.M5;
-                return new mo0(captureService);
-            case 2:
-                wk wkVar = captureService.d5;
-                if (wkVar == null) {
-                    try {
-                        wkVar = new wk(captureService.j5, captureService.vv(), new rn(captureService, (byte) 9));
-                        captureService.d5 = wkVar;
-                    } catch (Throwable unused) {
-                        captureService.f5 = true;
-                        return null;
-                    }
-                    break;
-                }
-                return wkVar;
-            case 3:
-                boolean z3 = CaptureService.M5;
-                return Boolean.valueOf(ho1.pp(captureService));
-            case 4:
-                uf1 uf1Var = captureService.o5;
-                uf1Var.a(!uf1Var.b);
-                return zb2.a;
-            case 5:
-                boolean z4 = CaptureService.M5;
-                qq1 qq1Var = StudyActivity.e3;
-                Context applicationContext = captureService.getApplicationContext();
-                applicationContext.getClass();
-                return new oe1(qq1Var.c(applicationContext));
-            case 6:
-                boolean z5 = CaptureService.M5;
-                return new c72(captureService, new rn(captureService, (byte) 24));
-            case 7:
-                boolean z6 = CaptureService.M5;
-                return new pi1(captureService);
-            case 8:
-                boolean z7 = CaptureService.M5;
-                return new ee1(new rn(captureService, (byte) 21), new rn(captureService, (byte) 22), 4);
-            case 9:
-                boolean z8 = CaptureService.M5;
-                try {
-                    Object obj = r30.a;
-                    boolean zPp = ho1.pp(captureService);
-                    if (r30.d != zPp) {
-                        r30.d = zPp;
-                        synchronized (r30.a) {
-                            v1Var = r30.b;
-                            r30.b = null;
-                        }
-                        if (v1Var != null && (threadPoolExecutor = (ThreadPoolExecutor) v1Var.b) != null) {
-                            threadPoolExecutor.shutdown();
-                        }
-                    }
-                    InputStream inputStreamOpen = captureService.getApplicationContext().getAssets().open("calib_tables.bin");
-                    try {
-                        inputStreamOpen.getClass();
-                        byte[] bArrE2 = y80.e2(inputStreamOpen);
-                        inputStreamOpen.close();
-                        return xk.a(bArrE2);
-                    } catch (Throwable th) {
-                        try {
-                            throw th;
-                        } catch (Throwable th2) {
-                            wr.h(inputStreamOpen, th);
-                            throw th2;
-                        }
-                    }
-                } catch (Throwable unused2) {
-                    return null;
-                }
-            case 10:
-                boolean z9 = CaptureService.M5;
-                return new te1(captureService.no());
-            case 11:
-                boolean z10 = CaptureService.M5;
-                qq1 qq1Var2 = wc2.vv;
-                Context applicationContext2 = captureService.getApplicationContext();
-                applicationContext2.getClass();
-                return (String) qq1.kk(applicationContext2).c;
-            case 12:
-                wv0 wv0Var = captureService.G2;
-                if (wv0Var != null) {
-                    return wv0Var;
-                }
-                if (captureService.H2 || captureService.y) {
-                    return null;
-                }
-                try {
-                    or1Var = new wv0(captureService);
-                    break;
-                } catch (Throwable th3) {
-                    or1Var = new or1(th3);
-                }
-                Throwable thA = pr1.a(or1Var);
-                if (thA != null) {
-                    captureService.H2 = true;
-                    Log.e("ChessAssist", "draughts model: could not be loaded", thA);
-                }
-                wv0 wv0Var2 = (wv0) (or1Var instanceof or1 ? null : or1Var);
-                captureService.G2 = wv0Var2;
-                return wv0Var2;
-            case 13:
-                boolean z11 = CaptureService.M5;
-                if (!e02.m("https://chess.extension-bot.com")) {
-                    fh fhVar = fh.a;
-                    Context applicationContext3 = captureService.getApplicationContext();
-                    applicationContext3.getClass();
-                    if (fh.h(applicationContext3)) {
-                        Context applicationContext4 = captureService.getApplicationContext();
-                        applicationContext4.getClass();
-                        if (fh.d(applicationContext4)) {
-                            z = true;
-                        }
-                    }
-                }
-                return Boolean.valueOf(z);
-            case 14:
-                captureService.v = "";
-                captureService.b0(true);
-                captureService.a0();
-                captureService.u.post(new zp(captureService, (byte) 13));
-                return zb2.a;
-            case 15:
-                boolean z12 = CaptureService.M5;
-                return captureService.qq();
-            case 16:
-                boolean z13 = CaptureService.M5;
+                CaptureService captureService = (CaptureService) this.g;
+                String str = this.d;
+                Rect rect = (Rect) this.ii;
+                String str2 = this.e;
+                String str3 = (String) this.f;
+                String str4 = (String) this.h;
                 if (captureService.y) {
-                    return null;
+                    return;
                 }
-                yv0 yv0Var = captureService.l3;
-                if (yv0Var == null) {
-                    if (captureService.m3) {
-                        return null;
-                    }
-                    try {
-                        yv0Var = new yv0(captureService);
-                        captureService.l3 = yv0Var;
-                    } catch (Throwable th4) {
-                        captureService.m3 = true;
-                        Log.e("ChessAssist", "board locator: the network could not be loaded", th4);
-                        return null;
-                    }
-                    break;
+                ChessAccessibilityService chessAccessibilityService = ChessAccessibilityService.d2;
+                du1 du1VarC1 = qs1.c1(str, false);
+                if (du1VarC1 == null) {
+                    return;
                 }
-                return yv0Var;
-            case 17:
-                if (captureService.v.length() > 0 || ((sg1Var = captureService.u4) != null && sg1Var.getHasArrow())) {
-                    captureService.h0.incrementAndGet();
-                    captureService.v = "";
-                    captureService.b0(true);
-                    captureService.a0();
-                    captureService.u.post(new zp(captureService, (byte) 10));
-                }
-                return zb2.a;
-            case 18:
-                captureService.d1.incrementAndGet();
-                if (rn0.b1(captureService)) {
-                    rn0.c(captureService);
-                }
-                if (!captureService.in()) {
-                    wc2 wc2Var = captureService.e;
-                    if (wc2Var == null) {
-                        yq0.d2("usageSync");
-                        throw null;
-                    }
-                    wc2Var.b();
-                }
-                return zb2.a;
-            case 19:
-                captureService.d1.incrementAndGet();
-                if (rn0.b1(captureService)) {
-                    rn0.c(captureService);
-                }
-                if (!captureService.in()) {
-                    wc2 wc2Var2 = captureService.f;
-                    if (wc2Var2 == null) {
-                        yq0.d2("draughtsUsageSync");
-                        throw null;
-                    }
-                    wc2Var2.b();
-                }
-                return zb2.a;
-            case 20:
-                boolean z14 = CaptureService.M5;
-                i41 i41Var2 = i41.a;
-                i41.c = "app";
-                captureService.c3();
-                wk wkVar2 = captureService.d5;
-                if (wkVar2 == null) {
-                    return null;
-                }
-                if (yq0.a(Looper.myLooper(), Looper.getMainLooper())) {
-                    wkVar2.ll(false);
-                } else {
-                    wkVar2.g.post(new dk(wkVar2, (byte) 7));
-                }
-                return zb2.a;
-            case 21:
-                boolean z15 = CaptureService.M5;
-                InputStream inputStreamOpen2 = captureService.getAssets().open("openings/openings.tsv");
-                inputStreamOpen2.getClass();
-                return inputStreamOpen2;
-            case 22:
-                boolean z16 = CaptureService.M5;
-                InputStream inputStreamOpen3 = captureService.getAssets().open("openings/popularity.tsv");
-                inputStreamOpen3.getClass();
-                return inputStreamOpen3;
-            case 23:
-                boolean z17 = CaptureService.M5;
-                return Boolean.valueOf(captureService.or());
-            case 24:
-                captureService.u.post(new zp(captureService, (byte) 27));
-                return zb2.a;
-            case 25:
-                zb2 zb2Var = zb2.a;
-                if (!captureService.y && !captureService.Q && captureService.l4.length() != 0) {
-                    String str = captureService.l4;
-                    boolean zA = yq0.a(captureService.k4, captureService.v2);
-                    String str2 = captureService.u2;
-                    captureService.U1(str, zA, Boolean.parseBoolean(e02.C(str2, '/', str2)));
-                }
-                return zb2Var;
-            case 26:
-                if (!captureService.y) {
-                    gq1 gq1Var = fw.a;
-                    if (fw.b(captureService.k2)) {
-                        captureService.j2 = true;
-                        captureService.Z0(captureService.getString(R.string.hint_secure_window, captureService.a2()), jq.d);
-                    } else if (yq0.a(captureService.k2, "draughts")) {
-                        ChessAccessibilityService chessAccessibilityService = ChessAccessibilityService.d2;
-                        String strC = ks1.c();
-                        if (strC != null && (CaptureService.P5.containsKey(strC) || rf1.a().contains(strC))) {
-                            captureService.j2 = true;
-                            captureService.Z0(captureService.getString(R.string.hint_secure_window, captureService.a2()), jq.d);
+                try {
+                    if (!du1VarC1.f) {
+                        r6 r6VarN = CaptureService.n(du1VarC1.c, new rh(rect.left - du1VarC1.d, rect.top - du1VarC1.e, rect.width() / 8.0f, rect.height() / 8.0f, 0, 48));
+                        if (r6VarN != null) {
+                            du1Var = du1VarC1;
+                            try {
+                                sh shVar = new sh(8, (int[]) r6VarN.d, r6VarN.a, r6VarN.b, null, str2, 0, null, str3, str4);
+                                hh hhVar = hh.a;
+                                hh.oo(captureService, captureService.k2, str, (Bitmap) r6VarN.c, shVar);
+                                du1Var.close();
+                                return;
+                            } catch (Throwable th) {
+                                th = th;
+                                du1Var.close();
+                                throw th;
+                            }
                         }
                     }
+                    du1VarC1.close();
+                    return;
+                } catch (Throwable th2) {
+                    th = th2;
+                    du1Var = du1VarC1;
                 }
-                return zb2.a;
-            case 27:
-                captureService.s0.b();
-                u62 u62Var = captureService.s0;
-                u62Var.qq = 0;
-                u62Var.rr = 0;
-                captureService.y0 = null;
-                captureService.A0 = null;
-                captureService.C0 = null;
-                ad adVar = captureService.S0;
-                synchronized (adVar) {
-                    adVar.a.clear();
-                    adVar.b = 0;
+                break;
+            case 1:
+                EngineMatchActivity engineMatchActivity = (EngineMatchActivity) this.g;
+                String str5 = this.d;
+                String str6 = this.e;
+                String str7 = (String) this.f;
+                n11 n11Var = (n11) this.h;
+                m11 m11Var = (m11) this.ii;
+                TextView textView = engineMatchActivity.b0;
+                if (textView == null) {
+                    zq0.d2("info");
+                    throw null;
                 }
-                return zb2.a;
-            case 28:
-                u62 u62Var2 = captureService.s0;
-                u62Var2.qq = 0;
-                u62Var2.rr = 0;
-                return zb2.a;
-            default:
-                g00 g00Var = captureService.s5;
-                if (g00Var != null) {
-                    try {
-                        q9 q9Var = q9.a;
-                        q9.ii(captureService).removeView((FrameLayout) g00Var.g);
-                        break;
-                    } catch (Throwable unused3) {
+                textView.setText(ty1.oo("A: ", str5, "\nB: ", str6, str7));
+                if (n11Var == null || (cu1Var = n11Var.f) == null) {
+                    cu1Var = new cu1(0, 0, 0, 0);
+                }
+                engineMatchActivity.yy(cu1Var, n11Var != null ? n11Var.g : 0, m11Var.a, str5, str6);
+                return;
+            case 2:
+                EngineMatchActivity engineMatchActivity2 = (EngineMatchActivity) this.g;
+                o11 o11Var = (o11) this.f;
+                n11 n11Var2 = (n11) this.h;
+                m11 m11Var2 = (m11) this.ii;
+                String str8 = this.d;
+                String str9 = this.e;
+                int i = EngineMatchActivity.f0;
+                engineMatchActivity2.yy(o11Var.a, o11Var.b.size() + (n11Var2 != null ? n11Var2.g : 0), m11Var2.a, str8, str9);
+                int iOrdinal = o11Var.c.ordinal();
+                if (iOrdinal == 0) {
+                    engineMatchActivity2.uu().edit().remove("state").apply();
+                    TextView textView2 = engineMatchActivity2.b0;
+                    if (textView2 != null) {
+                        textView2.setText(engineMatchActivity2.getString(R.string.native_match_done));
+                        return;
+                    } else {
+                        zq0.d2("info");
+                        throw null;
                     }
                 }
-                if (captureService.s5 != null) {
-                    captureService.t5 = SystemClock.uptimeMillis();
-                    i41 i41Var3 = i41.a;
-                    i41.c = "app";
+                if (iOrdinal == 1) {
+                    TextView textView3 = engineMatchActivity2.b0;
+                    if (textView3 != null) {
+                        textView3.setText(engineMatchActivity2.getString(R.string.native_match_stopped));
+                        return;
+                    } else {
+                        zq0.d2("info");
+                        throw null;
+                    }
                 }
-                captureService.s5 = null;
-                return zb2.a;
+                if (iOrdinal != 2) {
+                    n40.oo();
+                    return;
+                }
+                engineMatchActivity2.uu().edit().remove("state").apply();
+                TextView textView4 = engineMatchActivity2.b0;
+                if (textView4 != null) {
+                    textView4.setText(engineMatchActivity2.getString(R.string.native_match_failed));
+                    return;
+                } else {
+                    zq0.d2("info");
+                    throw null;
+                }
+            default:
+                EngineMatchActivity engineMatchActivity3 = (EngineMatchActivity) this.g;
+                cu1 cu1Var2 = (cu1) this.f;
+                gq1 gq1Var = (gq1) this.h;
+                m11 m11Var3 = (m11) this.ii;
+                String str10 = this.d;
+                String str11 = this.e;
+                int i2 = gq1Var.c;
+                int i3 = m11Var3.a;
+                int i4 = EngineMatchActivity.f0;
+                engineMatchActivity3.yy(cu1Var2, i2, i3, str10, str11);
+                return;
         }
+    }
+
+    public /* synthetic */ rn(EngineMatchActivity engineMatchActivity, Object obj, Object obj2, m11 m11Var, String str, String str2, byte b) {
+        this.c = b;
+        this.g = engineMatchActivity;
+        this.f = obj;
+        this.h = obj2;
+        this.ii = m11Var;
+        this.d = str;
+        this.e = str2;
+    }
+
+    public /* synthetic */ rn(EngineMatchActivity engineMatchActivity, String str, String str2, String str3, n11 n11Var, m11 m11Var) {
+        this.c = (byte) 1;
+        this.g = engineMatchActivity;
+        this.d = str;
+        this.e = str2;
+        this.f = str3;
+        this.h = n11Var;
+        this.ii = m11Var;
     }
 }

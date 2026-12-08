@@ -1,87 +1,232 @@
-.class public final synthetic Lsh0;
+.class public final Lsh0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
 .implements Ljava/util/Comparator;
 
 
-# virtual methods
-.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
-    .locals 3
+# instance fields
+.field public final a:Landroid/graphics/Rect;
+
+.field public final b:Landroid/graphics/Rect;
+
+.field public final c:Z
+
+.field public final d:Lsn0;
+
+
+# direct methods
+.method public constructor <init>(Lsn0;Z)V
+    .locals 1
 
     .line 1
-    check-cast p1, [B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    check-cast p2, [B
-
     .line 4
-    .line 5
-    array-length p0, p1
+    new-instance v0, Landroid/graphics/Rect;
 
+    .line 5
     .line 6
-    array-length v0, p2
+    invoke-direct {v0}, Landroid/graphics/Rect;-><init>()V
 
     .line 7
-    if-eq p0, v0, :cond_0
-
     .line 8
     .line 9
-    array-length p0, p1
+    iput-object v0, p0, Lsh0;->a:Landroid/graphics/Rect;
 
     .line 10
-    array-length p1, p2
-
     .line 11
-    sub-int/2addr p0, p1
+    new-instance v0, Landroid/graphics/Rect;
 
     .line 12
-    return p0
-
     .line 13
-    :cond_0
-    const/4 p0, 0x0
+    invoke-direct {v0}, Landroid/graphics/Rect;-><init>()V
 
     .line 14
-    move v0, p0
-
     .line 15
-    :goto_0
-    array-length v1, p1
-
     .line 16
-    if-ge v0, v1, :cond_2
+    iput-object v0, p0, Lsh0;->b:Landroid/graphics/Rect;
 
     .line 17
     .line 18
-    aget-byte v1, p1, v0
+    iput-boolean p2, p0, Lsh0;->c:Z
 
     .line 19
     .line 20
-    aget-byte v2, p2, v0
+    iput-object p1, p0, Lsh0;->d:Lsn0;
 
     .line 21
     .line 22
-    if-eq v1, v2, :cond_1
+    return-void
+.end method
 
+
+# virtual methods
+.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lsh0;->d:Lsn0;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 4
+    .line 5
+    .line 6
+    check-cast p1, Lf3;
+
+    .line 7
+    .line 8
+    iget-object p1, p1, Lf3;->a:Landroid/view/accessibility/AccessibilityNodeInfo;
+
+    .line 9
+    .line 10
+    iget-object v0, p0, Lsh0;->a:Landroid/graphics/Rect;
+
+    .line 11
+    .line 12
+    invoke-virtual {p1, v0}, Landroid/view/accessibility/AccessibilityNodeInfo;->getBoundsInScreen(Landroid/graphics/Rect;)V
+
+    .line 13
+    .line 14
+    .line 15
+    check-cast p2, Lf3;
+
+    .line 16
+    .line 17
+    iget-object p1, p2, Lf3;->a:Landroid/view/accessibility/AccessibilityNodeInfo;
+
+    .line 18
+    .line 19
+    iget-object p2, p0, Lsh0;->b:Landroid/graphics/Rect;
+
+    .line 20
+    .line 21
+    invoke-virtual {p1, p2}, Landroid/view/accessibility/AccessibilityNodeInfo;->getBoundsInScreen(Landroid/graphics/Rect;)V
+
+    .line 22
     .line 23
     .line 24
-    sub-int/2addr v1, v2
+    iget p1, v0, Landroid/graphics/Rect;->top:I
 
     .line 25
-    return v1
-
     .line 26
-    :cond_1
-    add-int/lit8 v0, v0, 0x1
+    iget v1, p2, Landroid/graphics/Rect;->top:I
 
     .line 27
     .line 28
-    goto :goto_0
+    if-lt p1, v1, :cond_3
 
     .line 29
+    .line 30
+    if-gt p1, v1, :cond_4
+
+    .line 31
+    .line 32
+    iget p1, v0, Landroid/graphics/Rect;->left:I
+
+    .line 33
+    .line 34
+    iget v1, p2, Landroid/graphics/Rect;->left:I
+
+    .line 35
+    .line 36
+    iget-boolean p0, p0, Lsh0;->c:Z
+
+    .line 37
+    .line 38
+    if-ge p1, v1, :cond_0
+
+    .line 39
+    .line 40
+    if-eqz p0, :cond_3
+
+    .line 41
+    .line 42
+    goto :goto_1
+
+    .line 43
+    :cond_0
+    if-le p1, v1, :cond_1
+
+    .line 44
+    .line 45
+    if-eqz p0, :cond_4
+
+    .line 46
+    .line 47
+    goto :goto_0
+
+    .line 48
+    :cond_1
+    iget p1, v0, Landroid/graphics/Rect;->bottom:I
+
+    .line 49
+    .line 50
+    iget v1, p2, Landroid/graphics/Rect;->bottom:I
+
+    .line 51
+    .line 52
+    if-lt p1, v1, :cond_3
+
+    .line 53
+    .line 54
+    if-gt p1, v1, :cond_4
+
+    .line 55
+    .line 56
+    iget p1, v0, Landroid/graphics/Rect;->right:I
+
+    .line 57
+    .line 58
+    iget p2, p2, Landroid/graphics/Rect;->right:I
+
+    .line 59
+    .line 60
+    if-ge p1, p2, :cond_2
+
+    .line 61
+    .line 62
+    if-eqz p0, :cond_3
+
+    .line 63
+    .line 64
+    goto :goto_1
+
+    .line 65
     :cond_2
+    if-le p1, p2, :cond_5
+
+    .line 66
+    .line 67
+    if-eqz p0, :cond_4
+
+    .line 68
+    .line 69
+    :cond_3
+    :goto_0
+    const/4 p0, -0x1
+
+    .line 70
+    return p0
+
+    .line 71
+    :cond_4
+    :goto_1
+    const/4 p0, 0x1
+
+    .line 72
+    return p0
+
+    .line 73
+    :cond_5
+    const/4 p0, 0x0
+
+    .line 74
     return p0
 .end method

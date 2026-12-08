@@ -1,67 +1,44 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class fs2 extends nq2 {
-    private static final fs2 zzb;
-    private int zzd;
-    private int zze = 0;
-    private Object zzf;
-    private int zzg;
-    private int zzh;
+public final class fs2 {
+    public final rq2 a;
+    public final String b;
+    public final Object[] c;
+    public final int d;
 
-    static {
-        fs2 fs2Var = new fs2();
-        zzb = fs2Var;
-        nq2.f(fs2.class, fs2Var);
-    }
-
-    public static /* synthetic */ void pp(fs2 fs2Var, int i) {
-        fs2Var.zzg = i - 1;
-        fs2Var.zzd |= 1;
-    }
-
-    public static yr2 qq() {
-        return (yr2) zzb.kk();
-    }
-
-    public static void ss(fs2 fs2Var, js2 js2Var) {
-        fs2Var.zzh = js2Var.c;
-        fs2Var.zzd |= 2;
-    }
-
-    public static /* synthetic */ void tt(fs2 fs2Var, ss2 ss2Var) {
-        fs2Var.zzf = ss2Var;
-        fs2Var.zze = 4;
-    }
-
-    public static /* synthetic */ void uu(fs2 fs2Var, at2 at2Var) {
-        fs2Var.zzf = at2Var;
-        fs2Var.zze = 3;
-    }
-
-    @Override // defpackage.nq2
-    public final Object jj(int i) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
+    public fs2(rq2 rq2Var, String str, Object[] objArr) {
+        this.a = rq2Var;
+        this.b = str;
+        this.c = objArr;
+        char cCharAt = str.charAt(0);
+        if (cCharAt < 55296) {
+            this.d = cCharAt;
+            return;
         }
-        if (i2 == 2) {
-            return new lr2(zzb, "\u0004\u0005\u0001\u0001\u0001\u0005\u0005\u0000\u0000\u0000\u0001᠌\u0000\u0002<\u0000\u0003<\u0000\u0004<\u0000\u0005᠌\u0001", new Object[]{"zzf", "zze", "zzd", "zzg", wp2.c, os2.class, at2.class, ss2.class, "zzh", wp2.e});
+        int i = cCharAt & 8191;
+        int i2 = 1;
+        int i3 = 13;
+        while (true) {
+            int i4 = i2 + 1;
+            char cCharAt2 = str.charAt(i2);
+            if (cCharAt2 < 55296) {
+                this.d = i | (cCharAt2 << i3);
+                return;
+            } else {
+                i |= (cCharAt2 & 8191) << i3;
+                i3 += 13;
+                i2 = i4;
+            }
         }
-        if (i2 == 3) {
-            return new fs2();
-        }
-        if (i2 == 4) {
-            return new yr2(zzb);
-        }
-        if (i2 == 5) {
-            return zzb;
-        }
-        throw null;
     }
 
-    public final ss2 rr() {
-        return this.zze == 4 ? (ss2) this.zzf : ss2.pp();
+    public final int a() {
+        int i = this.d;
+        if ((i & 1) != 0) {
+            return 1;
+        }
+        return (i & 4) == 4 ? 3 : 2;
     }
 }

@@ -1,17 +1,81 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
-/* JADX INFO: loaded from: classes.dex */
-public final class po1 implements cz1, hh0 {
-    public final /* synthetic */ ez1 a;
+import android.content.Context;
+import android.content.DialogInterface;
+import android.graphics.drawable.GradientDrawable;
+import android.view.View;
+import com.aero.khod.R;
 
-    public po1(ez1 ez1Var) {
-        this.a = ez1Var;
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
+/* JADX INFO: loaded from: classes.dex */
+public final /* synthetic */ class po1 implements DialogInterface.OnShowListener {
+    public final /* synthetic */ byte a;
+    public final /* synthetic */ yi b;
+    public final /* synthetic */ Context c;
+
+    public /* synthetic */ po1(yi yiVar, Context context, byte b) {
+        this.a = b;
+        this.b = yiVar;
+        this.c = context;
     }
 
-    @Override // defpackage.hh0
-    public final Object a(ih0 ih0Var, s10 s10Var) throws Throwable {
-        this.a.a(ih0Var, s10Var);
-        return w20.c;
+    @Override // android.content.DialogInterface.OnShowListener
+    public final void onShow(DialogInterface dialogInterface) {
+        byte b = this.a;
+        Context context = this.c;
+        yi yiVar = this.b;
+        switch (b) {
+            case 0:
+                View viewFindViewById = yiVar.findViewById(R.id.design_bottom_sheet);
+                if (viewFindViewById != null) {
+                    GradientDrawable gradientDrawable = new GradientDrawable();
+                    context.getClass();
+                    gradientDrawable.setColor(context.getColor(R.color.rb_card));
+                    float f = 28.0f * context.getResources().getDisplayMetrics().density;
+                    gradientDrawable.setCornerRadii(new float[]{f, f, f, f, 0.0f, 0.0f, 0.0f, 0.0f});
+                    viewFindViewById.setBackground(gradientDrawable);
+                }
+                yiVar.ii().c2(3);
+                yiVar.ii().c2 = true;
+                break;
+            case 1:
+                View viewFindViewById2 = yiVar.findViewById(R.id.design_bottom_sheet);
+                if (viewFindViewById2 != null) {
+                    GradientDrawable gradientDrawable2 = new GradientDrawable();
+                    context.getClass();
+                    gradientDrawable2.setColor(context.getColor(R.color.rb_card));
+                    float f2 = 28.0f * context.getResources().getDisplayMetrics().density;
+                    gradientDrawable2.setCornerRadii(new float[]{f2, f2, f2, f2, 0.0f, 0.0f, 0.0f, 0.0f});
+                    viewFindViewById2.setBackground(gradientDrawable2);
+                }
+                yiVar.ii().c2(3);
+                yiVar.ii().c2 = true;
+                break;
+            case 2:
+                View viewFindViewById3 = yiVar.findViewById(R.id.design_bottom_sheet);
+                if (viewFindViewById3 != null) {
+                    GradientDrawable gradientDrawable3 = new GradientDrawable();
+                    gradientDrawable3.setColor(context.getColor(R.color.rb_card));
+                    float fE1 = aa0.e1(context, 28.0f);
+                    gradientDrawable3.setCornerRadii(new float[]{fE1, fE1, fE1, fE1, 0.0f, 0.0f, 0.0f, 0.0f});
+                    viewFindViewById3.setBackground(gradientDrawable3);
+                }
+                yiVar.ii().c2(3);
+                yiVar.ii().c2 = true;
+                break;
+            default:
+                View viewFindViewById4 = yiVar.findViewById(R.id.design_bottom_sheet);
+                if (viewFindViewById4 != null) {
+                    context.getClass();
+                    GradientDrawable gradientDrawable4 = new GradientDrawable();
+                    gradientDrawable4.setColor(context.getColor(R.color.rb_card));
+                    float fE2 = aa0.e1(context, 28.0f);
+                    gradientDrawable4.setCornerRadii(new float[]{fE2, fE2, fE2, fE2, 0.0f, 0.0f, 0.0f, 0.0f});
+                    viewFindViewById4.setBackground(gradientDrawable4);
+                }
+                yiVar.ii().c2(3);
+                yiVar.ii().c2 = true;
+                break;
+        }
     }
 }

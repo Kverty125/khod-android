@@ -1,36 +1,44 @@
 package defpackage;
 
-import android.os.IBinder;
-import android.os.IInterface;
-import android.os.Parcel;
+import android.os.RemoteException;
+import com.google.android.gms.common.api.Status;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class im2 implements IInterface {
-    public final IBinder a;
+public abstract class im2 {
+    public final byte a;
 
-    public im2(IBinder iBinder) {
-        this.a = iBinder;
+    /* JADX WARN: Multi-variable type inference failed */
+    public im2(int i) {
+        this.a = i;
     }
 
-    @Override // android.os.IInterface
-    public final IBinder asBinder() {
-        return this.a;
+    public static Status g(RemoteException remoteException) {
+        return new Status(19, remoteException.getClass().getSimpleName() + ": " + remoteException.getLocalizedMessage(), null, null);
     }
 
-    public final void b(cp2 cp2Var, hn0 hn0Var) {
-        Parcel parcelObtain = Parcel.obtain();
-        Parcel parcelObtain2 = Parcel.obtain();
-        try {
-            parcelObtain.writeInterfaceToken("com.google.android.gms.common.internal.IGmsServiceBroker");
-            parcelObtain.writeStrongBinder(cp2Var);
-            parcelObtain.writeInt(1);
-            n0.a(hn0Var, parcelObtain, 0);
-            this.a.transact(46, parcelObtain, parcelObtain2, 0);
-            parcelObtain2.readException();
-        } finally {
-            parcelObtain2.recycle();
-            parcelObtain.recycle();
+    public boolean a(cm2 cm2Var) {
+        if (cm2Var.f.get(null) == null) {
+            return false;
         }
+        n40.a();
+        return false;
+    }
+
+    public ag0[] b(cm2 cm2Var) {
+        if (cm2Var.f.get(null) == null) {
+            return null;
+        }
+        n40.a();
+        return null;
+    }
+
+    public abstract void c(Status status);
+
+    public abstract void d(RuntimeException runtimeException);
+
+    public abstract void e(cm2 cm2Var);
+
+    public /* bridge */ /* synthetic */ void f(ii2 ii2Var, boolean z) {
     }
 }

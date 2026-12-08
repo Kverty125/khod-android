@@ -1,91 +1,61 @@
-.class public final synthetic Lsu1;
-.super Ldl0;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Lvk0;
+.class public final Lsu1;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# static fields
-.field public static final jj:Lsu1;
+# instance fields
+.field public final a:Ljava/lang/String;
+
+.field public final b:I
+
+.field public final c:I
+
+.field public final d:I
+
+.field public final e:I
+
+.field public final f:Ljava/util/List;
+
+.field public final g:Lsk0;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 6
+.method public constructor <init>(Ljava/lang/String;IIIILjava/util/List;Lsk0;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lsu1;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const-string v4, "createSegment(JLkotlinx/coroutines/sync/SemaphoreSegment;)Lkotlinx/coroutines/sync/SemaphoreSegment;"
-
     .line 4
-    .line 5
-    const/4 v5, 0x1
+    iput-object p1, p0, Lsu1;->a:Ljava/lang/String;
 
+    .line 5
     .line 6
-    const/4 v1, 0x2
+    iput p2, p0, Lsu1;->b:I
 
     .line 7
-    const-class v2, Luu1;
-
     .line 8
+    iput p3, p0, Lsu1;->c:I
+
     .line 9
-    const-string v3, "createSegment"
-
     .line 10
-    .line 11
-    invoke-direct/range {v0 .. v5}, Ldl0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+    iput p4, p0, Lsu1;->d:I
 
+    .line 11
     .line 12
+    iput p5, p0, Lsu1;->e:I
+
     .line 13
     .line 14
-    sput-object v0, Lsu1;->jj:Lsu1;
+    iput-object p6, p0, Lsu1;->f:Ljava/util/List;
 
     .line 15
     .line 16
-    return-void
-.end method
+    iput-object p7, p0, Lsu1;->g:Lsk0;
 
-
-# virtual methods
-.method public final g(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 2
-
-    .line 1
-    check-cast p1, Ljava/lang/Number;
-
-    .line 2
-    .line 3
-    invoke-virtual {p1}, Ljava/lang/Number;->longValue()J
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-wide p0
-
-    .line 7
-    check-cast p2, Lvu1;
-
-    .line 8
-    .line 9
-    sget v0, Luu1;->a:I
-
-    .line 10
-    .line 11
-    new-instance v0, Lvu1;
-
-    .line 12
-    .line 13
-    const/4 v1, 0x0
-
-    .line 14
-    invoke-direct {v0, p0, p1, p2, v1}, Lvu1;-><init>(JLvu1;I)V
-
-    .line 15
-    .line 16
     .line 17
-    return-object v0
+    .line 18
+    return-void
 .end method

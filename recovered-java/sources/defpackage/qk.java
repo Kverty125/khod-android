@@ -1,203 +1,195 @@
 package defpackage;
 
-import android.content.ContextWrapper;
-import android.graphics.Rect;
+import android.app.Activity;
+import android.content.SharedPreferences;
+import android.widget.Spinner;
+import android.widget.TextView;
 import com.aero.khod.R;
 import com.chess.assistant.CaptureService;
-import com.chess.assistant.ChessAccessibilityService;
-import java.util.Arrays;
+import com.chess.assistant.MainActivity;
+import com.chess.assistant.classroom.ClassroomActivity;
+import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Locale;
 import java.util.Map;
+import java.util.concurrent.ConcurrentHashMap;
+import java.util.concurrent.atomic.AtomicBoolean;
+import java.util.concurrent.atomic.AtomicInteger;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class qk implements gk0 {
+public final /* synthetic */ class qk implements sk0 {
     public final /* synthetic */ byte c;
-    public final /* synthetic */ int d;
-    public final /* synthetic */ String e;
+    public final /* synthetic */ Object d;
+    public final /* synthetic */ Object e;
     public final /* synthetic */ Object f;
-    public final /* synthetic */ Object g;
-    public final /* synthetic */ Object h;
 
-    public /* synthetic */ qk(wk wkVar, int i, String str, xi xiVar, rk rkVar) {
-        this.c = (byte) 0;
-        this.f = wkVar;
-        this.d = i;
+    public /* synthetic */ qk(l80 l80Var, m80 m80Var, String str) {
+        this.c = (byte) 6;
+        this.d = l80Var;
+        this.f = m80Var;
         this.e = str;
-        this.g = xiVar;
-        this.h = rkVar;
     }
 
-    @Override // defpackage.gk0
-    public final Object a() {
-        v10 v10Var;
-        int i;
-        tk1 tk1VarB;
-        qp0 qp0VarV;
-        byte b = 0;
+    /* JADX WARN: Code duplicated, block: B:14:0x0089  */
+    /* JADX WARN: Code duplicated, block: B:8:0x0049  */
+    @Override // defpackage.sk0
+    public final Object h(Object obj) {
         switch (this.c) {
             case 0:
-                wk wkVar = (wk) this.f;
-                int i2 = this.d;
-                String str = this.e;
-                xi xiVar = (xi) this.g;
-                rk rkVar = (rk) this.h;
-                yg1 yg1Var = (yg1) wkVar.kk(new wj(wkVar, xiVar, b));
-                xi xiVar2 = (xi) yg1Var.c;
-                yl ylVar = (yl) yg1Var.d;
-                wkVar.c1(i2, new a9(wkVar, rkVar, xiVar, xiVar2, (byte) 1));
-                u10 u10Var = wkVar.oo;
-                List listF = wkVar.b.f(str);
-                if (u10Var == null || ylVar == null) {
-                    v10Var = null;
-                } else {
-                    v10 v10VarD = u10Var.d(ylVar.a, ylVar.b, ylVar.c, listF, str, true, wkVar.b.ii(str, listF));
-                    listF = listF;
-                    v10Var = v10VarD;
-                }
-                wkVar.c1(i2, new xj(rkVar, v10Var, v10Var != null ? wk.b1(v10Var) : null, xiVar2, listF, wkVar));
-                return zb2.a;
+                yk ykVar = (yk) this.d;
+                String str = (String) this.e;
+                byte[][] bArr = (byte[][]) this.f;
+                byte[] bArr2 = (byte[]) obj;
+                bArr2.getClass();
+                ykVar.c3(new c9(ykVar, str, bArr, bArr2, (byte) 3));
+                return qc2.a;
             case 1:
+                AtomicBoolean atomicBoolean = (AtomicBoolean) this.d;
+                AtomicInteger atomicInteger = (AtomicInteger) this.e;
                 CaptureService captureService = (CaptureService) this.f;
-                int i3 = this.d;
-                kq kqVar = (kq) this.g;
-                String str2 = this.e;
-                vk1 vk1Var = (vk1) this.h;
-                zi1 zi1Var = captureService.yy;
-                synchronized (zi1Var) {
-                    i = zi1Var.g;
+                boolean zBooleanValue = ((Boolean) obj).booleanValue();
+                boolean z = CaptureService.M5;
+                if (zBooleanValue) {
+                    atomicBoolean.set(true);
                 }
-                if (i3 == i) {
-                    if (vk1Var == null) {
-                        captureService.zz.b(null);
-                    } else {
-                        zi1 zi1Var2 = captureService.yy;
-                        synchronized (zi1Var2) {
-                            if (i3 == zi1Var2.g && zi1Var2.a.length() != 0) {
-                                zi1Var2.d = vk1Var;
-                                captureService.zz.b(vk1Var);
-                                vk1Var.c.size();
-                                vk1Var.e.size();
-                                String.format("%.2f", Arrays.copyOf(new Object[]{Double.valueOf(vk1Var.a().b)}, 1));
-                                tk1 tk1VarB2 = vk1Var.b();
-                                if (tk1VarB2 != null && (tk1VarB = vk1Var.b()) != null && ((vk1Var.b == 1 || ((vk1Var.a().b >= 0.599999999d && vk1Var.d >= 80) || (tk1VarB.h && vk1Var.a().b >= 0.499999999d))) && !captureService.m0 && captureService.T && !captureService.V && !captureService.r3 && !captureService.oo() && captureService.u0() && (((qp0VarV = captureService.V()) == null || !qp0VarV.c(str2)) && !captureService.y && !captureService.Q && yq0.a(captureService.k2, (String) kqVar.d) && yq0.a(captureService.j4, (String) kqVar.e) && yq0.a(captureService.u2, (String) kqVar.f) && yq0.a(captureService.G, (Rect) kqVar.h) && captureService.q2 && captureService.q0 == 0))) {
-                                    List listAs = y8.as(CaptureService.x(tk1VarB2.c, (Rect) kqVar.h, kqVar.c));
-                                    int iIntValue = ((Number) listAs.get(0)).intValue();
-                                    int iIntValue2 = ((Number) listAs.get(1)).intValue();
-                                    int iIntValue3 = ((Number) listAs.get(2)).intValue();
-                                    int iIntValue4 = ((Number) listAs.get(3)).intValue();
-                                    tf1 tf1VarKk = CaptureService.kk(captureService);
-                                    float f = iIntValue4;
-                                    List list = n12.a;
-                                    int iG = tf1VarKk.g(n12.c((String) kqVar.g), false);
-                                    String string = captureService.getString(R.string.rb_s_conditional_label, captureService.j2(str2, tk1VarB2.a), captureService.j2(tk1VarB2.f, tk1VarB2.c));
-                                    string.getClass();
-                                    captureService.u.post(new hk(captureService, i3, tk1VarB2, new lg1(iIntValue, iIntValue2, iIntValue3, f, iG, string, ((Rect) kqVar.h).width() / 8.0f)));
-                                }
-                            }
-                        }
-                    }
+                if (atomicInteger.decrementAndGet() == 0) {
+                    captureService.q1(atomicBoolean.get());
                 }
-                return zb2.a;
+                return qc2.a;
             case 2:
-                int i4 = this.d;
-                CaptureService captureService2 = (CaptureService) this.f;
-                String str3 = this.e;
-                mq mqVar = (mq) this.g;
-                Exception exc = (Exception) this.h;
-                zb2 zb2Var = zb2.a;
-                if (i4 == captureService2.on.get()) {
-                    g72 g72Var = captureService2.jj;
-                    if (g72Var == null) {
-                        yq0.d2("telemetry");
-                        throw null;
-                    }
-                    if (yq0.a(str3, g72Var.f)) {
-                        captureService2.no = "";
-                        captureService2.c(exc, mqVar.a, "search");
-                    }
+                sk0 sk0Var = (sk0) this.d;
+                CaptureService captureService2 = (CaptureService) this.e;
+                dh1 dh1Var = (dh1) this.f;
+                if (((Boolean) obj).booleanValue()) {
+                    captureService2.u.postDelayed(new w4(dh1Var, sk0Var, (byte) 14), 450L);
+                } else {
+                    boolean z2 = CaptureService.M5;
+                    sk0Var.h(Boolean.FALSE);
                 }
-                return zb2Var;
+                return qc2.a;
             case 3:
-                CaptureService captureService3 = (CaptureService) this.f;
-                mq mqVar2 = (mq) this.g;
-                i22 i22Var = (i22) this.h;
-                int i5 = this.d;
-                String str4 = this.e;
-                g72 g72Var2 = captureService3.jj;
-                if (g72Var2 == null) {
-                    yq0.d2("telemetry");
-                    throw null;
+                ClassroomActivity classroomActivity = (ClassroomActivity) this.d;
+                String str2 = (String) this.e;
+                String str3 = ((j12) this.f).a;
+                boolean zBooleanValue2 = ((Boolean) obj).booleanValue();
+                int i = ClassroomActivity.d0;
+                try {
+                    a72 a72Var = classroomActivity.a3;
+                    classroomActivity.f0(zBooleanValue2 ? a72Var.f(str2, str3) : a72Var.kk(str2, str3));
+                    break;
+                } catch (ss1 e) {
+                    classroomActivity.d1(ClassroomActivity.e2(e.c));
+                } catch (IllegalArgumentException unused) {
+                    classroomActivity.d1(R.string.classroom_err_generic);
                 }
-                if (yq0.a(str4, g72Var2.f) && i5 == captureService3.on.get() && !captureService3.Q) {
-                    ChessAccessibilityService chessAccessibilityService = ChessAccessibilityService.d2;
-                    if (ks1.d3() && yq0.a(mqVar2.a, captureService3.l4) && i22Var.d.length() >= 4) {
-                        try {
-                            captureService3.ii(mqVar2, i22Var, true, false);
-                            break;
-                        } catch (Exception unused) {
-                        }
+                classroomActivity.e0();
+                return qc2.a;
+            case 4:
+                Activity activity = (Activity) this.d;
+                iq1 iq1Var = (iq1) this.e;
+                iq1 iq1Var2 = (iq1) this.f;
+                ((String) obj).getClass();
+                if (activity.isDestroyed()) {
+                    ConcurrentHashMap concurrentHashMap = cc0.a;
+                    Object obj2 = iq1Var.c;
+                    if (obj2 == null) {
+                        zq0.d2("listener");
+                        throw null;
                     }
+                    cc0.e.remove((sk0) obj2);
+                } else if (!activity.isFinishing()) {
+                    Object obj3 = iq1Var2.c;
+                    if (obj3 == null) {
+                        zq0.d2("build");
+                        throw null;
+                    }
+                    ((hk0) obj3).a();
                 }
-                return zb2.a;
+                return qc2.a;
+            case 5:
+                y92 y92Var = (y92) this.d;
+                se0 se0Var = (se0) this.e;
+                kr krVar = (kr) this.f;
+                SharedPreferences.Editor editor = (SharedPreferences.Editor) obj;
+                editor.getClass();
+                if (y92Var != null) {
+                    qr qrVarD = se0Var.d();
+                    jr jrVar = krVar.b;
+                    qrVarD.getClass();
+                    jrVar.getClass();
+                    String strName = jrVar.name();
+                    Locale locale = Locale.ROOT;
+                    locale.getClass();
+                    String lowerCase = strName.toLowerCase(locale);
+                    lowerCase.getClass();
+                    editor.putString("level_".concat(lowerCase), y92Var.a + "|" + y92Var.b + "|" + y92Var.c);
+                }
+                return qc2.a;
+            case 6:
+                l80 l80Var = (l80) this.d;
+                m80 m80Var = (m80) this.f;
+                String str4 = (String) this.e;
+                int iIntValue = ((Integer) obj).intValue();
+                String str5 = Math.abs(l80Var.b[iIntValue]) == 2 ? "K" : "";
+                Map map = sm0.a;
+                return ty1.xx(str5, sm0.h(iIntValue, m80Var, str4));
+            case 7:
+                MainActivity mainActivity = (MainActivity) this.d;
+                String str6 = (String) this.e;
+                gl0 gl0Var = (gl0) this.f;
+                String str7 = (String) obj;
+                str7.getClass();
+                fl0 fl0VarIi = jl0.ii(str6, gl0Var, str7);
+                LinkedHashMap linkedHashMap = MainActivity.I;
+                return str7.concat(mainActivity.j1(fl0VarIi) ? "+" : "-");
+            case 8:
+                Spinner spinner = (Spinner) this.d;
+                iq1 iq1Var3 = (iq1) this.e;
+                TextView textView = (TextView) this.f;
+                Integer num = (Integer) obj;
+                spinner.setSelection(num.intValue());
+                ((sk0) iq1Var3.c).h(num);
+                Object selectedItem = spinner.getSelectedItem();
+                String string = selectedItem != null ? selectedItem.toString() : null;
+                textView.setText(string != null ? string : "");
+                return qc2.a;
+            case 9:
+                List list = (List) this.d;
+                gd1 gd1Var = (gd1) this.e;
+                hb1 hb1Var = (hb1) this.f;
+                int iIntValue2 = ((Integer) obj).intValue();
+                qc2 qc2Var = qc2.a;
+                int iIntValue3 = ((Number) list.get(iIntValue2)).intValue();
+                if (iIntValue3 > 1) {
+                    if (!gd1Var.a3().nn(gd1Var.a, "level_" + iIntValue3)) {
+                        hb1Var.h(Integer.valueOf(iIntValue3));
+                    }
+                } else {
+                    hb1Var.h(Integer.valueOf(iIntValue3));
+                }
+                return qc2Var;
             default:
-                int i6 = this.d;
-                bd1 bd1Var = (bd1) this.f;
-                String str5 = this.e;
-                Integer num = (Integer) this.g;
-                Map<String, a90> map = (Map) this.h;
-                if (i6 == bd1Var.j1 && bd1Var.j3) {
-                    kw0 kw0Var = bd1Var.qq;
-                    if (kw0Var == null) {
-                        yq0.d2("game");
-                        throw null;
-                    }
-                    if (kw0Var.h().equals(str5)) {
-                        z51 z51Var = bd1Var.tt;
-                        if (z51Var != null) {
-                            if (yq0.a(z51Var.getSelected(), num) && bd1Var.c(x91.e)) {
-                                z51 z51Var2 = bd1Var.tt;
-                                if (z51Var2 != null) {
-                                    z51Var2.setDrawRisks(map);
-                                    z51 z51Var3 = bd1Var.tt;
-                                    if (z51Var3 != null) {
-                                        z51Var3.h();
-                                    }
-                                }
-                            }
-                        }
-                        yq0.d2("board");
-                        throw null;
+                List list2 = (List) this.d;
+                gd1 gd1Var2 = (gd1) this.e;
+                hb1 hb1Var2 = (hb1) this.f;
+                int iIntValue4 = ((Integer) obj).intValue();
+                qc2 qc2Var2 = qc2.a;
+                if (zq0.a(list2.get(iIntValue4), "default")) {
+                    hb1Var2.h(list2.get(iIntValue4));
+                } else {
+                    if (!gd1Var2.a3().nn(gd1Var2.a, "style_" + list2.get(iIntValue4))) {
+                        hb1Var2.h(list2.get(iIntValue4));
                     }
                 }
-                return zb2.a;
+                return qc2Var2;
         }
     }
 
-    public /* synthetic */ qk(int i, ContextWrapper contextWrapper, String str, Object obj, Object obj2, byte b) {
+    public /* synthetic */ qk(Object obj, Object obj2, Object obj3, byte b) {
         this.c = b;
-        this.d = i;
-        this.f = contextWrapper;
-        this.e = str;
-        this.g = obj;
-        this.h = obj2;
-    }
-
-    public /* synthetic */ qk(CaptureService captureService, int i, kq kqVar, String str, vk1 vk1Var) {
-        this.c = (byte) 1;
-        this.f = captureService;
-        this.d = i;
-        this.g = kqVar;
-        this.e = str;
-        this.h = vk1Var;
-    }
-
-    public /* synthetic */ qk(CaptureService captureService, mq mqVar, i22 i22Var, int i, String str) {
-        this.c = (byte) 3;
-        this.f = captureService;
-        this.g = mqVar;
-        this.h = i22Var;
-        this.d = i;
-        this.e = str;
+        this.d = obj;
+        this.e = obj2;
+        this.f = obj3;
     }
 }

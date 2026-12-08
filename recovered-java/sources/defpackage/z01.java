@@ -1,35 +1,182 @@
 package defpackage;
 
-import java.util.List;
+import java.util.Collection;
+import java.util.Iterator;
+import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class z01 implements g11 {
-    public final y01 a;
+public final class z01 extends a0 {
+    public final /* synthetic */ byte c;
+    public final y01 d;
 
-    public z01(y01 y01Var, String str) {
-        str.getClass();
-        this.a = y01Var;
+    public /* synthetic */ z01(y01 y01Var, byte b) {
+        this.c = b;
+        this.d = y01Var;
     }
 
-    @Override // defpackage.g11
-    public final String a(kw0 kw0Var, long j, gk0 gk0Var) {
-        i80 i80VarA;
-        iw0 iw0Var = kw0Var instanceof iw0 ? (iw0) kw0Var : null;
-        if (iw0Var != null) {
-            List list = y01.e;
-            if (v41.c0(iw0Var.a) && (i80VarA = this.a.a(iw0Var.mm(), j)) != null) {
-                return y8.we(i80VarA.a, "-", null, 62);
-            }
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean add(Object obj) {
+        switch (this.c) {
+            case 0:
+                ((Map.Entry) obj).getClass();
+                throw new UnsupportedOperationException();
+            default:
+                throw new UnsupportedOperationException();
         }
-        return null;
     }
 
-    @Override // defpackage.g11
-    public final void close() {
-        y01 y01Var = this.a;
-        synchronized (y01Var) {
-            y01Var.c();
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean addAll(Collection collection) {
+        byte b = this.c;
+        collection.getClass();
+        switch (b) {
+            case 0:
+                throw new UnsupportedOperationException();
+            default:
+                throw new UnsupportedOperationException();
         }
+    }
+
+    @Override // defpackage.a0
+    public final int b() {
+        switch (this.c) {
+            case 0:
+                break;
+        }
+        return this.d.kk;
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final void clear() {
+        switch (this.c) {
+            case 0:
+                this.d.clear();
+                break;
+            default:
+                this.d.clear();
+                break;
+        }
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean contains(Object obj) {
+        byte b = this.c;
+        y01 y01Var = this.d;
+        switch (b) {
+            case 0:
+                if (!(obj instanceof Map.Entry)) {
+                    return false;
+                }
+                Map.Entry entry = (Map.Entry) obj;
+                y01Var.getClass();
+                int iG = y01Var.g(entry.getKey());
+                if (iG < 0) {
+                    return false;
+                }
+                Object[] objArr = y01Var.d;
+                objArr.getClass();
+                return zq0.a(objArr[iG], entry.getValue());
+            default:
+                return y01Var.containsKey(obj);
+        }
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean containsAll(Collection collection) {
+        switch (this.c) {
+            case 0:
+                collection.getClass();
+                return this.d.e(collection);
+            default:
+                return super.containsAll(collection);
+        }
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean isEmpty() {
+        switch (this.c) {
+            case 0:
+                break;
+        }
+        return this.d.isEmpty();
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.Set
+    public final Iterator iterator() {
+        byte b = this.c;
+        y01 y01Var = this.d;
+        switch (b) {
+            case 0:
+                y01Var.getClass();
+                return new v01(y01Var, (byte) 0);
+            default:
+                y01Var.getClass();
+                return new v01(y01Var, (byte) 1);
+        }
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean remove(Object obj) {
+        byte b = this.c;
+        y01 y01Var = this.d;
+        switch (b) {
+            case 0:
+                if (obj instanceof Map.Entry) {
+                    Map.Entry entry = (Map.Entry) obj;
+                    y01Var.getClass();
+                    y01Var.c();
+                    int iG = y01Var.g(entry.getKey());
+                    if (iG >= 0) {
+                        Object[] objArr = y01Var.d;
+                        objArr.getClass();
+                        if (zq0.a(objArr[iG], entry.getValue())) {
+                            y01Var.kk(iG);
+                            return true;
+                        }
+                    }
+                }
+                return false;
+            default:
+                y01Var.c();
+                int iG2 = y01Var.g(obj);
+                if (iG2 < 0) {
+                    return false;
+                }
+                y01Var.kk(iG2);
+                return true;
+        }
+    }
+
+    @Override // java.util.AbstractSet, java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean removeAll(Collection collection) {
+        byte b = this.c;
+        y01 y01Var = this.d;
+        collection.getClass();
+        switch (b) {
+            case 0:
+                y01Var.c();
+                break;
+            default:
+                y01Var.c();
+                break;
+        }
+        return super.removeAll(collection);
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean retainAll(Collection collection) {
+        byte b = this.c;
+        y01 y01Var = this.d;
+        collection.getClass();
+        switch (b) {
+            case 0:
+                y01Var.c();
+                break;
+            default:
+                y01Var.c();
+                break;
+        }
+        return super.retainAll(collection);
     }
 }

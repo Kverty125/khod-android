@@ -1,10 +1,10 @@
 package org.tensorflow.lite;
 
-import defpackage.fy1;
+import defpackage.ty1;
 import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.logging.Logger;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class TensorFlowLite {
     public static final UnsatisfiedLinkError b;
@@ -32,8 +32,8 @@ public abstract class TensorFlowLite {
             }
         }
         b = unsatisfiedLinkError;
-        d = new AtomicBoolean[fy1.a2(3).length];
-        for (int i2 = 0; i2 < fy1.a2(3).length; i2++) {
+        d = new AtomicBoolean[ty1.a2(3).length];
+        for (int i2 = 0; i2 < ty1.a2(3).length; i2++) {
             d[i2] = new AtomicBoolean();
         }
     }

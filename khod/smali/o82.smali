@@ -1,54 +1,79 @@
-.class public final Lo82;
-.super Lt10;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public abstract Lo82;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# instance fields
-.field public f:Lcq1;
-
-.field public synthetic g:Ljava/lang/Object;
-
-.field public h:I
+# static fields
+.field public static final a:Ljava/lang/ThreadLocal;
 
 
-# virtual methods
-.method public final kk(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 2
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    iput-object p1, p0, Lo82;->g:Ljava/lang/Object;
+    new-instance v0, Ljava/lang/ThreadLocal;
 
     .line 2
     .line 3
-    iget p1, p0, Lo82;->h:I
+    invoke-direct {v0}, Ljava/lang/ThreadLocal;-><init>()V
 
     .line 4
     .line 5
-    const/high16 v0, -0x80000000
-
     .line 6
+    sput-object v0, Lo82;->a:Ljava/lang/ThreadLocal;
+
     .line 7
-    or-int/2addr p1, v0
+    .line 8
+    return-void
+.end method
+
+.method public static a()Lqd0;
+    .locals 3
+
+    .line 1
+    sget-object v0, Lo82;->a:Ljava/lang/ThreadLocal;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/ThreadLocal;->get()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v1
+
+    .line 7
+    check-cast v1, Lqd0;
 
     .line 8
-    iput p1, p0, Lo82;->h:I
-
     .line 9
+    if-nez v1, :cond_0
+
     .line 10
-    const-wide/16 v0, 0x0
-
     .line 11
-    .line 12
-    const/4 p1, 0x0
+    new-instance v1, Lug;
 
+    .line 12
     .line 13
-    invoke-static {v0, v1, p1, p0}, Lqj2;->g2(JLvk0;Lt10;)Ljava/lang/Object;
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
     .line 14
     .line 15
     .line 16
-    move-result-object p0
+    move-result-object v2
 
     .line 17
-    return-object p0
+    invoke-direct {v1, v2}, Lug;-><init>(Ljava/lang/Thread;)V
+
+    .line 18
+    .line 19
+    .line 20
+    invoke-virtual {v0, v1}, Ljava/lang/ThreadLocal;->set(Ljava/lang/Object;)V
+
+    .line 21
+    .line 22
+    .line 23
+    :cond_0
+    return-object v1
 .end method

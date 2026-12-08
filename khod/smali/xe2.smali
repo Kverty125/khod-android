@@ -1,65 +1,68 @@
-.class public final Lxe2;
+.class public abstract Lxe2;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-
-# instance fields
-.field public final a:Ljava/lang/ref/WeakReference;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/View;)V
+.method public static a(Landroid/view/WindowInsets;Landroid/view/View;)V
     .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const v0, 0x7f0a024a
 
     .line 2
     .line 3
     .line 4
-    new-instance v0, Ljava/lang/ref/WeakReference;
+    invoke-virtual {p1, v0}, Landroid/view/View;->getTag(I)Ljava/lang/Object;
 
     .line 5
     .line 6
-    invoke-direct {v0, p1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
-
     .line 7
-    .line 8
-    .line 9
-    iput-object v0, p0, Lxe2;->a:Ljava/lang/ref/WeakReference;
+    move-result-object v0
 
+    .line 8
+    check-cast v0, Landroid/view/View$OnApplyWindowInsetsListener;
+
+    .line 9
     .line 10
+    if-eqz v0, :cond_0
+
     .line 11
+    .line 12
+    invoke-interface {v0, p1, p0}, Landroid/view/View$OnApplyWindowInsetsListener;->onApplyWindowInsets(Landroid/view/View;Landroid/view/WindowInsets;)Landroid/view/WindowInsets;
+
+    .line 13
+    .line 14
+    .line 15
+    :cond_0
     return-void
 .end method
 
-
-# virtual methods
-.method public final a(F)V
-    .locals 0
+.method public static b(Landroid/view/View;Lrh2;Landroid/graphics/Rect;)Lrh2;
+    .locals 1
 
     .line 1
-    iget-object p0, p0, Lxe2;->a:Ljava/lang/ref/WeakReference;
+    invoke-virtual {p1}, Lrh2;->f()Landroid/view/WindowInsets;
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
-
     .line 4
-    .line 5
-    .line 6
-    move-result-object p0
+    move-result-object v0
 
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
     .line 7
-    check-cast p0, Landroid/view/View;
+    invoke-virtual {p0, v0, p2}, Landroid/view/View;->computeSystemWindowInsets(Landroid/view/WindowInsets;Landroid/graphics/Rect;)Landroid/view/WindowInsets;
 
     .line 8
     .line 9
-    if-eqz p0, :cond_0
-
     .line 10
+    move-result-object p1
+
     .line 11
-    invoke-virtual {p0}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
+    invoke-static {p1, p0}, Lrh2;->g(Landroid/view/WindowInsets;Landroid/view/View;)Lrh2;
 
     .line 12
     .line 13
@@ -67,208 +70,214 @@
     move-result-object p0
 
     .line 15
-    invoke-virtual {p0, p1}, Landroid/view/ViewPropertyAnimator;->alpha(F)Landroid/view/ViewPropertyAnimator;
+    return-object p0
 
     .line 16
+    :cond_0
+    invoke-virtual {p2}, Landroid/graphics/Rect;->setEmpty()V
+
     .line 17
     .line 18
-    :cond_0
-    return-void
+    .line 19
+    return-object p1
 .end method
 
-.method public final b()V
+.method public static c(Landroid/view/View;)Landroid/content/res/ColorStateList;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lxe2;->a:Ljava/lang/ref/WeakReference;
+    invoke-virtual {p0}, Landroid/view/View;->getBackgroundTintList()Landroid/content/res/ColorStateList;
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
-
     .line 4
+    move-result-object p0
+
     .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    check-cast p0, Landroid/view/View;
-
-    .line 8
-    .line 9
-    if-eqz p0, :cond_0
-
-    .line 10
-    .line 11
-    invoke-virtual {p0}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object p0
-
-    .line 15
-    invoke-virtual {p0}, Landroid/view/ViewPropertyAnimator;->cancel()V
-
-    .line 16
-    .line 17
-    .line 18
-    :cond_0
-    return-void
+    return-object p0
 .end method
 
-.method public final c(J)V
+.method public static d(Landroid/view/View;)Landroid/graphics/PorterDuff$Mode;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lxe2;->a:Ljava/lang/ref/WeakReference;
+    invoke-virtual {p0}, Landroid/view/View;->getBackgroundTintMode()Landroid/graphics/PorterDuff$Mode;
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
-
     .line 4
+    move-result-object p0
+
     .line 5
-    .line 6
-    move-result-object p0
+    return-object p0
+.end method
 
-    .line 7
-    check-cast p0, Landroid/view/View;
+.method public static e(Landroid/view/View;)F
+    .locals 0
 
-    .line 8
-    .line 9
-    if-eqz p0, :cond_0
+    .line 1
+    invoke-virtual {p0}, Landroid/view/View;->getZ()F
 
-    .line 10
-    .line 11
-    invoke-virtual {p0}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
 
-    .line 12
-    .line 13
-    .line 14
-    move-result-object p0
+    .line 5
+    return p0
+.end method
 
-    .line 15
-    invoke-virtual {p0, p1, p2}, Landroid/view/ViewPropertyAnimator;->setDuration(J)Landroid/view/ViewPropertyAnimator;
+.method public static f(Landroid/view/View;Landroid/content/res/ColorStateList;)V
+    .locals 0
 
-    .line 16
-    .line 17
-    .line 18
-    :cond_0
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/view/View;->setBackgroundTintList(Landroid/content/res/ColorStateList;)V
+
+    .line 2
+    .line 3
+    .line 4
     return-void
 .end method
 
-.method public final d(Laf2;)V
+.method public static g(Landroid/view/View;Landroid/graphics/PorterDuff$Mode;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/view/View;->setBackgroundTintMode(Landroid/graphics/PorterDuff$Mode;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static h(Landroid/view/View;F)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/view/View;->setElevation(F)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static ii(Landroid/view/View;Lmd1;)V
     .locals 2
 
     .line 1
-    iget-object p0, p0, Lxe2;->a:Ljava/lang/ref/WeakReference;
+    if-eqz p1, :cond_0
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+    new-instance v0, Lwe2;
 
     .line 4
     .line 5
+    invoke-direct {v0, p0, p1}, Lwe2;-><init>(Landroid/view/View;Lmd1;)V
+
     .line 6
-    move-result-object p0
-
     .line 7
-    check-cast p0, Landroid/view/View;
-
     .line 8
+    goto :goto_0
+
     .line 9
-    if-eqz p0, :cond_1
+    :cond_0
+    const/4 v0, 0x0
 
     .line 10
+    :goto_0
+    sget p1, Landroid/os/Build$VERSION;->SDK_INT:I
+
     .line 11
-    if-eqz p1, :cond_0
-
     .line 12
-    .line 13
-    invoke-virtual {p0}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
+    const/16 v1, 0x1e
 
+    .line 13
     .line 14
+    if-ge p1, v1, :cond_1
+
     .line 15
     .line 16
-    move-result-object v0
+    const p1, 0x7f0a0241
 
     .line 17
-    new-instance v1, Lso;
-
     .line 18
     .line 19
-    invoke-direct {v1, p1, p0}, Lso;-><init>(Laf2;Landroid/view/View;)V
+    invoke-virtual {p0, p1, v0}, Landroid/view/View;->setTag(ILjava/lang/Object;)V
 
     .line 20
     .line 21
     .line 22
-    invoke-virtual {v0, v1}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
+    :cond_1
+    const p1, 0x7f0a0240
 
     .line 23
     .line 24
     .line 25
-    return-void
+    invoke-virtual {p0, p1}, Landroid/view/View;->getTag(I)Ljava/lang/Object;
 
     .line 26
-    :cond_0
-    invoke-virtual {p0}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
-
     .line 27
     .line 28
+    move-result-object p1
+
     .line 29
-    move-result-object p0
+    if-eqz p1, :cond_2
 
     .line 30
-    const/4 p1, 0x0
-
     .line 31
-    invoke-virtual {p0, p1}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
+    return-void
 
     .line 32
+    :cond_2
+    if-eqz v0, :cond_3
+
     .line 33
     .line 34
-    :cond_1
+    invoke-virtual {p0, v0}, Landroid/view/View;->setOnApplyWindowInsetsListener(Landroid/view/View$OnApplyWindowInsetsListener;)V
+
+    .line 35
+    .line 36
+    .line 37
+    return-void
+
+    .line 38
+    :cond_3
+    const p1, 0x7f0a024a
+
+    .line 39
+    .line 40
+    .line 41
+    invoke-virtual {p0, p1}, Landroid/view/View;->getTag(I)Ljava/lang/Object;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object p1
+
+    .line 45
+    check-cast p1, Landroid/view/View$OnApplyWindowInsetsListener;
+
+    .line 46
+    .line 47
+    invoke-virtual {p0, p1}, Landroid/view/View;->setOnApplyWindowInsetsListener(Landroid/view/View$OnApplyWindowInsetsListener;)V
+
+    .line 48
+    .line 49
+    .line 50
     return-void
 .end method
 
-.method public final e(F)V
+.method public static jj(Landroid/view/View;)V
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lxe2;->a:Ljava/lang/ref/WeakReference;
+    invoke-virtual {p0}, Landroid/view/View;->stopNestedScroll()V
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
-
     .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    check-cast p0, Landroid/view/View;
-
-    .line 8
-    .line 9
-    if-eqz p0, :cond_0
-
-    .line 10
-    .line 11
-    invoke-virtual {p0}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object p0
-
-    .line 15
-    invoke-virtual {p0, p1}, Landroid/view/ViewPropertyAnimator;->translationY(F)Landroid/view/ViewPropertyAnimator;
-
-    .line 16
-    .line 17
-    .line 18
-    :cond_0
     return-void
 .end method

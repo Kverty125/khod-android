@@ -1,228 +1,182 @@
-.class public final synthetic Lhj1;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Landroid/view/View$OnClickListener;
+.class public final enum Lhj1;
+.super Ljava/lang/Enum;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# instance fields
-.field public final synthetic c:Lcq1;
+# static fields
+.field public static final c:Lsn0;
 
-.field public final synthetic d:Lcq1;
+.field public static final enum d:Lhj1;
 
-.field public final synthetic e:Lz91;
+.field public static final enum e:Lhj1;
 
-.field public final synthetic f:Lyp1;
+.field public static final enum f:Lhj1;
 
-.field public final synthetic g:Landroid/widget/Spinner;
+.field public static final enum g:Lhj1;
 
-.field public final synthetic h:Ljava/util/ArrayList;
-
-.field public final synthetic ii:Lcq1;
-
-.field public final synthetic jj:Lbd1;
-
-.field public final synthetic kk:Lcq1;
-
-.field public final synthetic ll:Landroid/widget/Spinner;
-
-.field public final synthetic mm:Landroid/widget/EditText;
-
-.field public final synthetic nn:Landroid/widget/EditText;
-
-.field public final synthetic oo:Landroid/widget/EditText;
-
-.field public final synthetic pp:Landroid/widget/TextView;
-
-.field public final synthetic qq:I
+.field public static final synthetic h:[Lhj1;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcq1;Lcq1;Lz91;Lyp1;Landroid/widget/Spinner;Ljava/util/ArrayList;Lcq1;Lbd1;Lcq1;Landroid/widget/Spinner;Landroid/widget/EditText;Landroid/widget/EditText;Landroid/widget/EditText;Landroid/widget/TextView;I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lhj1;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lhj1;->c:Lcq1;
-
-    .line 5
-    .line 6
-    iput-object p2, p0, Lhj1;->d:Lcq1;
-
-    .line 7
-    .line 8
-    iput-object p3, p0, Lhj1;->e:Lz91;
-
-    .line 9
-    .line 10
-    iput-object p4, p0, Lhj1;->f:Lyp1;
-
-    .line 11
-    .line 12
-    iput-object p5, p0, Lhj1;->g:Landroid/widget/Spinner;
-
-    .line 13
-    .line 14
-    iput-object p6, p0, Lhj1;->h:Ljava/util/ArrayList;
-
-    .line 15
-    .line 16
-    iput-object p7, p0, Lhj1;->ii:Lcq1;
-
-    .line 17
-    .line 18
-    iput-object p8, p0, Lhj1;->jj:Lbd1;
-
-    .line 19
-    .line 20
-    iput-object p9, p0, Lhj1;->kk:Lcq1;
-
-    .line 21
-    .line 22
-    iput-object p10, p0, Lhj1;->ll:Landroid/widget/Spinner;
-
-    .line 23
-    .line 24
-    iput-object p11, p0, Lhj1;->mm:Landroid/widget/EditText;
-
-    .line 25
-    .line 26
-    iput-object p12, p0, Lhj1;->nn:Landroid/widget/EditText;
-
-    .line 27
-    .line 28
-    iput-object p13, p0, Lhj1;->oo:Landroid/widget/EditText;
-
-    .line 29
-    .line 30
-    iput-object p14, p0, Lhj1;->pp:Landroid/widget/TextView;
-
-    .line 31
-    .line 32
-    iput p15, p0, Lhj1;->qq:I
-
-    .line 33
-    .line 34
-    return-void
-.end method
-
-
-# virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 14
-
-    .line 1
-    iget-object v2, p0, Lhj1;->c:Lcq1;
-
-    .line 2
-    .line 3
-    iget-object p1, v2, Lcq1;->c:Ljava/lang/Object;
+    const-string v1, "MAIN"
 
     .line 4
     .line 5
-    check-cast p1, Ljw;
+    const/4 v2, 0x0
 
     .line 6
-    .line 7
-    invoke-virtual {p1}, Ljw;->f()Ldw0;
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 7
     .line 8
     .line 9
-    .line 10
-    move-result-object p1
+    sput-object v0, Lhj1;->d:Lhj1;
 
+    .line 10
     .line 11
-    iget-object v13, p0, Lhj1;->d:Lcq1;
+    new-instance v1, Lhj1;
 
     .line 12
     .line 13
-    if-eqz p1, :cond_0
+    const-string v2, "EITHER"
 
     .line 14
     .line 15
-    iget-object v0, v13, Lcq1;->c:Ljava/lang/Object;
+    const/4 v3, 0x1
 
     .line 16
-    .line 17
-    check-cast v0, Lw1;
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 17
     .line 18
     .line 19
-    invoke-virtual {v0}, Lo5;->dismiss()V
+    sput-object v1, Lhj1;->e:Lhj1;
 
     .line 20
     .line 21
+    new-instance v2, Lhj1;
+
     .line 22
-    iget-object p0, p0, Lhj1;->e:Lz91;
-
     .line 23
+    const-string v3, "OFTEN"
+
     .line 24
-    invoke-virtual {p0, p1}, Lz91;->h(Ljava/lang/Object;)Ljava/lang/Object;
-
     .line 25
+    const/4 v4, 0x2
+
     .line 26
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 27
-    return-void
-
     .line 28
-    :cond_0
-    iget-object v0, p0, Lhj1;->f:Lyp1;
-
     .line 29
+    sput-object v2, Lhj1;->f:Lhj1;
+
     .line 30
-    iget-object v1, p0, Lhj1;->g:Landroid/widget/Spinner;
-
     .line 31
+    new-instance v3, Lhj1;
+
     .line 32
-    iget-object v3, p0, Lhj1;->h:Ljava/util/ArrayList;
-
     .line 33
-    .line 34
-    iget-object v4, p0, Lhj1;->ii:Lcq1;
+    const-string v4, "NONE"
 
+    .line 34
     .line 35
+    const/4 v5, 0x3
+
     .line 36
-    iget-object v5, p0, Lhj1;->jj:Lbd1;
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 37
     .line 38
-    iget-object v6, p0, Lhj1;->kk:Lcq1;
-
     .line 39
+    sput-object v3, Lhj1;->g:Lhj1;
+
     .line 40
-    iget-object v7, p0, Lhj1;->ll:Landroid/widget/Spinner;
-
     .line 41
-    .line 42
-    iget-object v8, p0, Lhj1;->mm:Landroid/widget/EditText;
+    filled-new-array {v0, v1, v2, v3}, [Lhj1;
 
+    .line 42
     .line 43
     .line 44
-    iget-object v9, p0, Lhj1;->nn:Landroid/widget/EditText;
+    move-result-object v0
 
     .line 45
+    sput-object v0, Lhj1;->h:[Lhj1;
+
     .line 46
-    iget-object v10, p0, Lhj1;->oo:Landroid/widget/EditText;
-
     .line 47
-    .line 48
-    iget-object v11, p0, Lhj1;->pp:Landroid/widget/TextView;
+    invoke-static {v0}, Ls40;->qq([Ljava/lang/Enum;)Lid0;
 
+    .line 48
     .line 49
     .line 50
-    iget v12, p0, Lhj1;->qq:I
+    new-instance v0, Lsn0;
 
     .line 51
     .line 52
-    invoke-static/range {v0 .. v13}, Lyq0;->c1(Lyp1;Landroid/widget/Spinner;Lcq1;Ljava/util/List;Lcq1;Landroid/content/Context;Lcq1;Landroid/widget/Spinner;Landroid/widget/EditText;Landroid/widget/EditText;Landroid/widget/EditText;Landroid/widget/TextView;ILcq1;)V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 53
     .line 54
     .line 55
+    sput-object v0, Lhj1;->c:Lsn0;
+
+    .line 56
+    .line 57
     return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lhj1;
+    .locals 1
+
+    .line 1
+    const-class v0, Lhj1;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Lhj1;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[Lhj1;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lhj1;->h:[Lhj1;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lhj1;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

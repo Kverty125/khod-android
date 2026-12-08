@@ -1,27 +1,24 @@
 package defpackage;
 
-import java.util.List;
-import java.util.Objects;
+import java.util.Comparator;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class th0 {
-    public String a;
-    public String b;
-    public List c;
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+public final /* synthetic */ class th0 implements Comparator {
+    @Override // java.util.Comparator
+    public final int compare(Object obj, Object obj2) {
+        byte[] bArr = (byte[]) obj;
+        byte[] bArr2 = (byte[]) obj2;
+        if (bArr.length != bArr2.length) {
+            return bArr.length - bArr2.length;
         }
-        if (!(obj instanceof th0)) {
-            return false;
+        for (int i = 0; i < bArr.length; i++) {
+            byte b = bArr[i];
+            byte b2 = bArr2[i];
+            if (b != b2) {
+                return b - b2;
+            }
         }
-        th0 th0Var = (th0) obj;
-        return Objects.equals(this.a, th0Var.a) && Objects.equals(this.b, th0Var.b) && Objects.equals(this.c, th0Var.c);
-    }
-
-    public final int hashCode() {
-        return Objects.hash(this.a, this.b, this.c);
+        return 0;
     }
 }

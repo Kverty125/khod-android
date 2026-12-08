@@ -1,53 +1,31 @@
 package defpackage;
 
-import java.net.URL;
-import java.util.ArrayList;
-import java.util.Iterator;
+import java.util.concurrent.ThreadFactory;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class iq {
-    public int a;
-    public long b;
-    public Object c;
+public final /* synthetic */ class iq implements ThreadFactory {
+    public final /* synthetic */ byte a;
+    public final /* synthetic */ String b;
 
-    public iq(int i, URL url, long j) {
-        this.a = i;
-        this.c = url;
-        this.b = j;
+    public /* synthetic */ iq(String str, byte b) {
+        this.a = b;
+        this.b = str;
     }
 
-    public final boolean a(ArrayList arrayList, int i, long j) {
-        Object next;
-        int iIntValue;
-        int iIntValue2;
-        ArrayList arrayList2 = (ArrayList) this.c;
-        if (arrayList2 == null || arrayList.size() > arrayList2.size() + 2) {
-            return false;
+    @Override // java.util.concurrent.ThreadFactory
+    public final Thread newThread(Runnable runnable) {
+        byte b = this.a;
+        String str = this.b;
+        switch (b) {
+            case 0:
+                Thread thread = new Thread(runnable, str);
+                thread.setUncaughtExceptionHandler(new jq());
+                return thread;
+            default:
+                Thread thread2 = new Thread(runnable, str);
+                thread2.setPriority(10);
+                return thread2;
         }
-        Iterator it = uy.h1(arrayList).iterator();
-        do {
-            rq0 rq0Var = (rq0) it;
-            if (!rq0Var.e) {
-                next = null;
-                break;
-            }
-            next = rq0Var.next();
-            iIntValue2 = ((Number) next).intValue();
-            if (iIntValue2 >= arrayList2.size()) {
-                break;
-            }
-        } while (yq0.a(arrayList.get(iIntValue2), arrayList2.get(iIntValue2)));
-        Integer num = (Integer) next;
-        if (num == null || (iIntValue = num.intValue()) < arrayList2.size() - 2 || i < iIntValue) {
-            return false;
-        }
-        int i2 = this.a;
-        if (i2 == 0) {
-            this.b = j;
-        }
-        int i3 = i2 + 1;
-        this.a = i3;
-        return i3 <= 5 && j - this.b <= 2000;
     }
 }

@@ -1,653 +1,220 @@
 package defpackage;
 
-import android.view.LayoutInflater;
-import android.view.View;
-import android.view.ViewGroup;
-import android.widget.Button;
-import android.widget.FrameLayout;
-import android.widget.ImageButton;
-import android.widget.LinearLayout;
-import android.widget.SeekBar;
-import android.widget.Spinner;
-import android.widget.TextView;
-import androidx.coordinatorlayout.widget.CoordinatorLayout;
-import androidx.core.widget.NestedScrollView;
-import com.aero.khod.R;
-import com.google.android.material.button.MaterialButton;
-import com.google.android.material.button.MaterialButtonToggleGroup;
-import com.google.android.material.switchmaterial.SwitchMaterial;
+import java.util.Iterator;
+import java.util.List;
+import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class k0 {
-    public final CoordinatorLayout a;
-    public final LinearLayout a0;
-    public final LinearLayout a1;
-    public final LinearLayout a2;
-    public final LinearLayout a3;
-    public final TextView at;
-    public final wd2 b;
-    public final LinearLayout b0;
-    public final LinearLayout b1;
-    public final LinearLayout b2;
-    public final LinearLayout b3;
-    public final LinearLayout c;
-    public final SeekBar c0;
-    public final SeekBar c1;
-    public final Spinner c2;
-    public final Spinner c3;
-    public final FrameLayout d;
-    public final Spinner d0;
-    public final Spinner d1;
-    public final Spinner d2;
-    public final Spinner d3;
-    public final NestedScrollView e;
-    public final SwitchMaterial e0;
-    public final SwitchMaterial e1;
-    public final SwitchMaterial e2;
-    public final SwitchMaterial e3;
-    public final LinearLayout f;
-    public final SwitchMaterial f0;
-    public final SwitchMaterial f1;
-    public final SwitchMaterial f2;
-    public final SwitchMaterial f3;
-    public final ImageButton g;
-    public final SwitchMaterial g0;
-    public final TextView g1;
-    public final TextView g2;
-    public final TextView g3;
-    public final TextView go;
-    public final Button h;
-    public final TextView h0;
-    public final TextView h1;
-    public final TextView h2;
-    public final TextView h3;
-    public final TextView i0;
-    public final TextView i1;
-    public final TextView i2;
-    public final TextView i3;
-    public final Button ii;
-    public final TextView j0;
-    public final TextView j1;
-    public final TextView j2;
-    public final TextView j3;
-    public final LinearLayout jj;
-    public final View kk;
-    public final NestedScrollView ll;
-    public final LinearLayout mm;
-    public final FrameLayout nn;
-    public final TextView no;
-    public final TextView on;
-    public final CoordinatorLayout oo;
-    public final LinearLayout pp;
-    public final LinearLayout qq;
-    public final LinearLayout rr;
-    public final TextView so;
-    public final LinearLayout ss;
-    public final TextView to;
-    public final LinearLayout tt;
-    public final TextView up;
-    public final LinearLayout uu;
-    public final LinearLayout vv;
-    public final LinearLayout ww;
-    public final LinearLayout xx;
-    public final LinearLayout yy;
-    public final LinearLayout zz;
+    public static final mq1 ll = new mq1("[A-Za-z0-9_-]{1,40}");
+    public static final mq1 mm = new mq1("[a-z][a-zA-Z0-9_]{0,39}");
+    public static final mq1 nn = new mq1("[a-z]+:[A-Za-z0-9_.:-]{1,96}");
+    public final String a;
+    public final lr0 b;
+    public final String c;
+    public final String d;
+    public final String e;
+    public final List f;
+    public final List g;
+    public final String h;
+    public final String ii;
+    public final String jj;
+    public final String kk;
 
-    public k0(CoordinatorLayout coordinatorLayout, wd2 wd2Var, LinearLayout linearLayout, FrameLayout frameLayout, NestedScrollView nestedScrollView, LinearLayout linearLayout2, ImageButton imageButton, Button button, Button button2, LinearLayout linearLayout3, View view, NestedScrollView nestedScrollView2, LinearLayout linearLayout4, FrameLayout frameLayout2, CoordinatorLayout coordinatorLayout2, LinearLayout linearLayout5, LinearLayout linearLayout6, LinearLayout linearLayout7, LinearLayout linearLayout8, LinearLayout linearLayout9, LinearLayout linearLayout10, LinearLayout linearLayout11, LinearLayout linearLayout12, LinearLayout linearLayout13, LinearLayout linearLayout14, LinearLayout linearLayout15, LinearLayout linearLayout16, LinearLayout linearLayout17, LinearLayout linearLayout18, LinearLayout linearLayout19, LinearLayout linearLayout20, LinearLayout linearLayout21, LinearLayout linearLayout22, LinearLayout linearLayout23, SeekBar seekBar, SeekBar seekBar2, Spinner spinner, Spinner spinner2, Spinner spinner3, Spinner spinner4, Spinner spinner5, Spinner spinner6, SwitchMaterial switchMaterial, SwitchMaterial switchMaterial2, SwitchMaterial switchMaterial3, SwitchMaterial switchMaterial4, SwitchMaterial switchMaterial5, SwitchMaterial switchMaterial6, SwitchMaterial switchMaterial7, SwitchMaterial switchMaterial8, SwitchMaterial switchMaterial9, TextView textView, TextView textView2, TextView textView3, TextView textView4, TextView textView5, TextView textView6, TextView textView7, TextView textView8, TextView textView9, TextView textView10, TextView textView11, TextView textView12, TextView textView13, TextView textView14, TextView textView15, TextView textView16, TextView textView17, TextView textView18, TextView textView19, TextView textView20, TextView textView21, TextView textView22) {
-        this.a = coordinatorLayout;
-        this.b = wd2Var;
-        this.c = linearLayout;
-        this.d = frameLayout;
-        this.e = nestedScrollView;
-        this.f = linearLayout2;
-        this.g = imageButton;
-        this.h = button;
-        this.ii = button2;
-        this.jj = linearLayout3;
-        this.kk = view;
-        this.ll = nestedScrollView2;
-        this.mm = linearLayout4;
-        this.nn = frameLayout2;
-        this.oo = coordinatorLayout2;
-        this.pp = linearLayout5;
-        this.qq = linearLayout6;
-        this.rr = linearLayout7;
-        this.ss = linearLayout8;
-        this.tt = linearLayout9;
-        this.uu = linearLayout10;
-        this.vv = linearLayout11;
-        this.ww = linearLayout12;
-        this.xx = linearLayout13;
-        this.yy = linearLayout14;
-        this.zz = linearLayout15;
-        this.a0 = linearLayout16;
-        this.a1 = linearLayout17;
-        this.a2 = linearLayout18;
-        this.a3 = linearLayout19;
-        this.b0 = linearLayout20;
-        this.b1 = linearLayout21;
-        this.b2 = linearLayout22;
-        this.b3 = linearLayout23;
-        this.c0 = seekBar;
-        this.c1 = seekBar2;
-        this.c2 = spinner;
-        this.c3 = spinner2;
-        this.d0 = spinner3;
-        this.d1 = spinner4;
-        this.d2 = spinner5;
-        this.d3 = spinner6;
-        this.e0 = switchMaterial;
-        this.e1 = switchMaterial2;
-        this.e2 = switchMaterial3;
-        this.e3 = switchMaterial4;
-        this.f0 = switchMaterial5;
-        this.f1 = switchMaterial6;
-        this.f2 = switchMaterial7;
-        this.f3 = switchMaterial8;
-        this.g0 = switchMaterial9;
-        this.g1 = textView;
-        this.g2 = textView2;
-        this.g3 = textView3;
-        this.h0 = textView4;
-        this.h1 = textView5;
-        this.h2 = textView6;
-        this.h3 = textView7;
-        this.i0 = textView8;
-        this.i1 = textView9;
-        this.i2 = textView10;
-        this.i3 = textView11;
-        this.j0 = textView12;
-        this.j1 = textView13;
-        this.j2 = textView14;
-        this.j3 = textView15;
-        this.go = textView16;
-        this.at = textView17;
-        this.to = textView18;
-        this.on = textView19;
-        this.no = textView20;
-        this.up = textView21;
-        this.so = textView22;
-    }
-
-    public static k0 a(LayoutInflater layoutInflater) {
-        View viewInflate = layoutInflater.inflate(R.layout.activity_main, (ViewGroup) null, false);
-        int i = R.id.assistantHeader;
-        View viewNn = ho1.nn(viewInflate, R.id.assistantHeader);
-        if (viewNn != null) {
-            int i2 = R.id.activationCard;
-            LinearLayout linearLayout = (LinearLayout) ho1.nn(viewNn, R.id.activationCard);
-            if (linearLayout != null) {
-                i2 = R.id.assistantCard;
-                LinearLayout linearLayout2 = (LinearLayout) ho1.nn(viewNn, R.id.assistantCard);
-                if (linearLayout2 != null) {
-                    i2 = R.id.btnActivationLater;
-                    Button button = (Button) ho1.nn(viewNn, R.id.btnActivationLater);
-                    if (button != null) {
-                        i2 = R.id.btnActivationRetry;
-                        Button button2 = (Button) ho1.nn(viewNn, R.id.btnActivationRetry);
-                        if (button2 != null) {
-                            i2 = R.id.btnGameChess;
-                            MaterialButton materialButton = (MaterialButton) ho1.nn(viewNn, R.id.btnGameChess);
-                            if (materialButton != null) {
-                                i2 = R.id.btnGameDraughts;
-                                MaterialButton materialButton2 = (MaterialButton) ho1.nn(viewNn, R.id.btnGameDraughts);
-                                if (materialButton2 != null) {
-                                    i2 = R.id.btnGameOffline;
-                                    MaterialButton materialButton3 = (MaterialButton) ho1.nn(viewNn, R.id.btnGameOffline);
-                                    if (materialButton3 != null) {
-                                        i2 = R.id.btnGuideCard;
-                                        Button button3 = (Button) ho1.nn(viewNn, R.id.btnGuideCard);
-                                        if (button3 != null) {
-                                            i2 = R.id.btnKeepAliveLater;
-                                            Button button4 = (Button) ho1.nn(viewNn, R.id.btnKeepAliveLater);
-                                            if (button4 != null) {
-                                                i2 = R.id.btnKeepAliveSettings;
-                                                Button button5 = (Button) ho1.nn(viewNn, R.id.btnKeepAliveSettings);
-                                                if (button5 != null) {
-                                                    i2 = R.id.btnMenu;
-                                                    ImageButton imageButton = (ImageButton) ho1.nn(viewNn, R.id.btnMenu);
-                                                    if (imageButton != null) {
-                                                        i2 = R.id.btnStartStop;
-                                                        Button button6 = (Button) ho1.nn(viewNn, R.id.btnStartStop);
-                                                        if (button6 != null) {
-                                                            i2 = R.id.engineRow;
-                                                            LinearLayout linearLayout3 = (LinearLayout) ho1.nn(viewNn, R.id.engineRow);
-                                                            if (linearLayout3 != null) {
-                                                                i2 = R.id.firstSessionCard;
-                                                                LinearLayout linearLayout4 = (LinearLayout) ho1.nn(viewNn, R.id.firstSessionCard);
-                                                                if (linearLayout4 != null) {
-                                                                    i2 = R.id.guideCard;
-                                                                    LinearLayout linearLayout5 = (LinearLayout) ho1.nn(viewNn, R.id.guideCard);
-                                                                    if (linearLayout5 != null) {
-                                                                        i2 = R.id.keepAliveCard;
-                                                                        LinearLayout linearLayout6 = (LinearLayout) ho1.nn(viewNn, R.id.keepAliveCard);
-                                                                        if (linearLayout6 != null) {
-                                                                            i2 = R.id.planBadgeTouch;
-                                                                            FrameLayout frameLayout = (FrameLayout) ho1.nn(viewNn, R.id.planBadgeTouch);
-                                                                            if (frameLayout != null) {
-                                                                                i2 = R.id.statusDot;
-                                                                                View viewNn2 = ho1.nn(viewNn, R.id.statusDot);
-                                                                                if (viewNn2 != null) {
-                                                                                    i2 = R.id.statusRow;
-                                                                                    LinearLayout linearLayout7 = (LinearLayout) ho1.nn(viewNn, R.id.statusRow);
-                                                                                    if (linearLayout7 != null) {
-                                                                                        i2 = R.id.toggleGame;
-                                                                                        MaterialButtonToggleGroup materialButtonToggleGroup = (MaterialButtonToggleGroup) ho1.nn(viewNn, R.id.toggleGame);
-                                                                                        if (materialButtonToggleGroup != null) {
-                                                                                            i2 = R.id.topBar;
-                                                                                            LinearLayout linearLayout8 = (LinearLayout) ho1.nn(viewNn, R.id.topBar);
-                                                                                            if (linearLayout8 != null) {
-                                                                                                i2 = R.id.tvActivationCardText;
-                                                                                                TextView textView = (TextView) ho1.nn(viewNn, R.id.tvActivationCardText);
-                                                                                                if (textView != null) {
-                                                                                                    i2 = R.id.tvActivationCardTitle;
-                                                                                                    TextView textView2 = (TextView) ho1.nn(viewNn, R.id.tvActivationCardTitle);
-                                                                                                    if (textView2 != null) {
-                                                                                                        i2 = R.id.tvEngineName;
-                                                                                                        TextView textView3 = (TextView) ho1.nn(viewNn, R.id.tvEngineName);
-                                                                                                        if (textView3 != null) {
-                                                                                                            i2 = R.id.tvEngineState;
-                                                                                                            TextView textView4 = (TextView) ho1.nn(viewNn, R.id.tvEngineState);
-                                                                                                            if (textView4 != null) {
-                                                                                                                i2 = R.id.tvFirstSessionCoach;
-                                                                                                                TextView textView5 = (TextView) ho1.nn(viewNn, R.id.tvFirstSessionCoach);
-                                                                                                                if (textView5 != null) {
-                                                                                                                    i2 = R.id.tvGuideCard;
-                                                                                                                    TextView textView6 = (TextView) ho1.nn(viewNn, R.id.tvGuideCard);
-                                                                                                                    if (textView6 != null) {
-                                                                                                                        i2 = R.id.tvKeepAliveSteps;
-                                                                                                                        TextView textView7 = (TextView) ho1.nn(viewNn, R.id.tvKeepAliveSteps);
-                                                                                                                        if (textView7 != null) {
-                                                                                                                            i2 = R.id.tvKeepAliveTitle;
-                                                                                                                            TextView textView8 = (TextView) ho1.nn(viewNn, R.id.tvKeepAliveTitle);
-                                                                                                                            if (textView8 != null) {
-                                                                                                                                i2 = R.id.tvMove;
-                                                                                                                                TextView textView9 = (TextView) ho1.nn(viewNn, R.id.tvMove);
-                                                                                                                                if (textView9 != null) {
-                                                                                                                                    i2 = R.id.tvPlanBadge;
-                                                                                                                                    TextView textView10 = (TextView) ho1.nn(viewNn, R.id.tvPlanBadge);
-                                                                                                                                    if (textView10 != null) {
-                                                                                                                                        i2 = R.id.tvSetupHint;
-                                                                                                                                        TextView textView11 = (TextView) ho1.nn(viewNn, R.id.tvSetupHint);
-                                                                                                                                        if (textView11 != null) {
-                                                                                                                                            i2 = R.id.tvStatus;
-                                                                                                                                            TextView textView12 = (TextView) ho1.nn(viewNn, R.id.tvStatus);
-                                                                                                                                            if (textView12 != null) {
-                                                                                                                                                i2 = R.id.tvTrialLeft;
-                                                                                                                                                TextView textView13 = (TextView) ho1.nn(viewNn, R.id.tvTrialLeft);
-                                                                                                                                                if (textView13 != null) {
-                                                                                                                                                    i2 = R.id.tvUsageLabel;
-                                                                                                                                                    TextView textView14 = (TextView) ho1.nn(viewNn, R.id.tvUsageLabel);
-                                                                                                                                                    if (textView14 != null) {
-                                                                                                                                                        i2 = R.id.usageRow;
-                                                                                                                                                        LinearLayout linearLayout9 = (LinearLayout) ho1.nn(viewNn, R.id.usageRow);
-                                                                                                                                                        if (linearLayout9 != null) {
-                                                                                                                                                            wd2 wd2Var = new wd2((LinearLayout) viewNn, linearLayout, linearLayout2, button, button2, materialButton, materialButton2, materialButton3, button3, button4, button5, imageButton, button6, linearLayout3, linearLayout4, linearLayout5, linearLayout6, frameLayout, viewNn2, linearLayout7, materialButtonToggleGroup, linearLayout8, textView, textView2, textView3, textView4, textView5, textView6, textView7, textView8, textView9, textView10, textView11, textView12, textView13, textView14, linearLayout9);
-                                                                                                                                                            i = R.id.assistantSettingsGroup;
-                                                                                                                                                            LinearLayout linearLayout10 = (LinearLayout) ho1.nn(viewInflate, R.id.assistantSettingsGroup);
-                                                                                                                                                            if (linearLayout10 != null) {
-                                                                                                                                                                i = R.id.boardHost;
-                                                                                                                                                                FrameLayout frameLayout2 = (FrameLayout) ho1.nn(viewInflate, R.id.boardHost);
-                                                                                                                                                                if (frameLayout2 != null) {
-                                                                                                                                                                    i = R.id.bottomSheet;
-                                                                                                                                                                    NestedScrollView nestedScrollView = (NestedScrollView) ho1.nn(viewInflate, R.id.bottomSheet);
-                                                                                                                                                                    if (nestedScrollView != null) {
-                                                                                                                                                                        i = R.id.bottomSheetContent;
-                                                                                                                                                                        LinearLayout linearLayout11 = (LinearLayout) ho1.nn(viewInflate, R.id.bottomSheetContent);
-                                                                                                                                                                        if (linearLayout11 != null) {
-                                                                                                                                                                            i = R.id.btnAutoPlayEdit;
-                                                                                                                                                                            ImageButton imageButton2 = (ImageButton) ho1.nn(viewInflate, R.id.btnAutoPlayEdit);
-                                                                                                                                                                            if (imageButton2 != null) {
-                                                                                                                                                                                i = R.id.btnBoardCrop;
-                                                                                                                                                                                Button button7 = (Button) ho1.nn(viewInflate, R.id.btnBoardCrop);
-                                                                                                                                                                                if (button7 != null) {
-                                                                                                                                                                                    i = R.id.btnBoardCropClear;
-                                                                                                                                                                                    Button button8 = (Button) ho1.nn(viewInflate, R.id.btnBoardCropClear);
-                                                                                                                                                                                    if (button8 != null) {
-                                                                                                                                                                                        i = R.id.communityRow;
-                                                                                                                                                                                        LinearLayout linearLayout12 = (LinearLayout) ho1.nn(viewInflate, R.id.communityRow);
-                                                                                                                                                                                        if (linearLayout12 != null) {
-                                                                                                                                                                                            i = R.id.contentHost;
-                                                                                                                                                                                            if (((FrameLayout) ho1.nn(viewInflate, R.id.contentHost)) != null) {
-                                                                                                                                                                                                i = R.id.dividerStyleMode;
-                                                                                                                                                                                                View viewNn3 = ho1.nn(viewInflate, R.id.dividerStyleMode);
-                                                                                                                                                                                                if (viewNn3 != null) {
-                                                                                                                                                                                                    i = R.id.homeBody;
-                                                                                                                                                                                                    if (((LinearLayout) ho1.nn(viewInflate, R.id.homeBody)) != null) {
-                                                                                                                                                                                                        i = R.id.mainContent;
-                                                                                                                                                                                                        if (((LinearLayout) ho1.nn(viewInflate, R.id.mainContent)) != null) {
-                                                                                                                                                                                                            i = R.id.mainScroll;
-                                                                                                                                                                                                            NestedScrollView nestedScrollView2 = (NestedScrollView) ho1.nn(viewInflate, R.id.mainScroll);
-                                                                                                                                                                                                            if (nestedScrollView2 != null) {
-                                                                                                                                                                                                                i = R.id.moreSettingsHost;
-                                                                                                                                                                                                                LinearLayout linearLayout13 = (LinearLayout) ho1.nn(viewInflate, R.id.moreSettingsHost);
-                                                                                                                                                                                                                if (linearLayout13 != null) {
-                                                                                                                                                                                                                    i = R.id.offlineSettingsHost;
-                                                                                                                                                                                                                    FrameLayout frameLayout3 = (FrameLayout) ho1.nn(viewInflate, R.id.offlineSettingsHost);
-                                                                                                                                                                                                                    if (frameLayout3 != null) {
-                                                                                                                                                                                                                        CoordinatorLayout coordinatorLayout = (CoordinatorLayout) viewInflate;
-                                                                                                                                                                                                                        i = R.id.rowAnalyzeMoves;
-                                                                                                                                                                                                                        LinearLayout linearLayout14 = (LinearLayout) ho1.nn(viewInflate, R.id.rowAnalyzeMoves);
-                                                                                                                                                                                                                        if (linearLayout14 != null) {
-                                                                                                                                                                                                                            i = R.id.rowAutoPlay;
-                                                                                                                                                                                                                            LinearLayout linearLayout15 = (LinearLayout) ho1.nn(viewInflate, R.id.rowAutoPlay);
-                                                                                                                                                                                                                            if (linearLayout15 != null) {
-                                                                                                                                                                                                                                i = R.id.rowBoardCrop;
-                                                                                                                                                                                                                                LinearLayout linearLayout16 = (LinearLayout) ho1.nn(viewInflate, R.id.rowBoardCrop);
-                                                                                                                                                                                                                                if (linearLayout16 != null) {
-                                                                                                                                                                                                                                    i = R.id.rowDepth;
-                                                                                                                                                                                                                                    LinearLayout linearLayout17 = (LinearLayout) ho1.nn(viewInflate, R.id.rowDepth);
-                                                                                                                                                                                                                                    if (linearLayout17 != null) {
-                                                                                                                                                                                                                                        i = R.id.rowDraughtsLevel;
-                                                                                                                                                                                                                                        LinearLayout linearLayout18 = (LinearLayout) ho1.nn(viewInflate, R.id.rowDraughtsLevel);
-                                                                                                                                                                                                                                        if (linearLayout18 != null) {
-                                                                                                                                                                                                                                            i = R.id.rowDraughtsRules;
-                                                                                                                                                                                                                                            LinearLayout linearLayout19 = (LinearLayout) ho1.nn(viewInflate, R.id.rowDraughtsRules);
-                                                                                                                                                                                                                                            if (linearLayout19 != null) {
-                                                                                                                                                                                                                                                i = R.id.rowDraughtsStyle;
-                                                                                                                                                                                                                                                LinearLayout linearLayout20 = (LinearLayout) ho1.nn(viewInflate, R.id.rowDraughtsStyle);
-                                                                                                                                                                                                                                                if (linearLayout20 != null) {
-                                                                                                                                                                                                                                                    i = R.id.rowDraughtsVision;
-                                                                                                                                                                                                                                                    LinearLayout linearLayout21 = (LinearLayout) ho1.nn(viewInflate, R.id.rowDraughtsVision);
-                                                                                                                                                                                                                                                    if (linearLayout21 != null) {
-                                                                                                                                                                                                                                                        i = R.id.rowEloSpeed;
-                                                                                                                                                                                                                                                        LinearLayout linearLayout22 = (LinearLayout) ho1.nn(viewInflate, R.id.rowEloSpeed);
-                                                                                                                                                                                                                                                        if (linearLayout22 != null) {
-                                                                                                                                                                                                                                                            i = R.id.rowEndgameBoost;
-                                                                                                                                                                                                                                                            LinearLayout linearLayout23 = (LinearLayout) ho1.nn(viewInflate, R.id.rowEndgameBoost);
-                                                                                                                                                                                                                                                            if (linearLayout23 != null) {
-                                                                                                                                                                                                                                                                i = R.id.rowHideSuggestions;
-                                                                                                                                                                                                                                                                LinearLayout linearLayout24 = (LinearLayout) ho1.nn(viewInflate, R.id.rowHideSuggestions);
-                                                                                                                                                                                                                                                                if (linearLayout24 != null) {
-                                                                                                                                                                                                                                                                    i = R.id.rowLichessOrientation;
-                                                                                                                                                                                                                                                                    LinearLayout linearLayout25 = (LinearLayout) ho1.nn(viewInflate, R.id.rowLichessOrientation);
-                                                                                                                                                                                                                                                                    if (linearLayout25 != null) {
-                                                                                                                                                                                                                                                                        i = R.id.rowNotation;
-                                                                                                                                                                                                                                                                        LinearLayout linearLayout26 = (LinearLayout) ho1.nn(viewInflate, R.id.rowNotation);
-                                                                                                                                                                                                                                                                        if (linearLayout26 != null) {
-                                                                                                                                                                                                                                                                            i = R.id.rowShowArrows;
-                                                                                                                                                                                                                                                                            LinearLayout linearLayout27 = (LinearLayout) ho1.nn(viewInflate, R.id.rowShowArrows);
-                                                                                                                                                                                                                                                                            if (linearLayout27 != null) {
-                                                                                                                                                                                                                                                                                i = R.id.rowShowEnemy;
-                                                                                                                                                                                                                                                                                LinearLayout linearLayout28 = (LinearLayout) ho1.nn(viewInflate, R.id.rowShowEnemy);
-                                                                                                                                                                                                                                                                                if (linearLayout28 != null) {
-                                                                                                                                                                                                                                                                                    i = R.id.rowShowEval;
-                                                                                                                                                                                                                                                                                    LinearLayout linearLayout29 = (LinearLayout) ho1.nn(viewInflate, R.id.rowShowEval);
-                                                                                                                                                                                                                                                                                    if (linearLayout29 != null) {
-                                                                                                                                                                                                                                                                                        i = R.id.rowStyleMode;
-                                                                                                                                                                                                                                                                                        LinearLayout linearLayout30 = (LinearLayout) ho1.nn(viewInflate, R.id.rowStyleMode);
-                                                                                                                                                                                                                                                                                        if (linearLayout30 != null) {
-                                                                                                                                                                                                                                                                                            i = R.id.rowTeacherMode;
-                                                                                                                                                                                                                                                                                            LinearLayout linearLayout31 = (LinearLayout) ho1.nn(viewInflate, R.id.rowTeacherMode);
-                                                                                                                                                                                                                                                                                            if (linearLayout31 != null) {
-                                                                                                                                                                                                                                                                                                i = R.id.rowTopMoves;
-                                                                                                                                                                                                                                                                                                LinearLayout linearLayout32 = (LinearLayout) ho1.nn(viewInflate, R.id.rowTopMoves);
-                                                                                                                                                                                                                                                                                                if (linearLayout32 != null) {
-                                                                                                                                                                                                                                                                                                    i = R.id.seekDepth;
-                                                                                                                                                                                                                                                                                                    SeekBar seekBar = (SeekBar) ho1.nn(viewInflate, R.id.seekDepth);
-                                                                                                                                                                                                                                                                                                    if (seekBar != null) {
-                                                                                                                                                                                                                                                                                                        i = R.id.seekDraughtsLevel;
-                                                                                                                                                                                                                                                                                                        SeekBar seekBar2 = (SeekBar) ho1.nn(viewInflate, R.id.seekDraughtsLevel);
-                                                                                                                                                                                                                                                                                                        if (seekBar2 != null) {
-                                                                                                                                                                                                                                                                                                            i = R.id.spinnerDraughtsRules;
-                                                                                                                                                                                                                                                                                                            Spinner spinner = (Spinner) ho1.nn(viewInflate, R.id.spinnerDraughtsRules);
-                                                                                                                                                                                                                                                                                                            if (spinner != null) {
-                                                                                                                                                                                                                                                                                                                i = R.id.spinnerDraughtsStyle;
-                                                                                                                                                                                                                                                                                                                Spinner spinner2 = (Spinner) ho1.nn(viewInflate, R.id.spinnerDraughtsStyle);
-                                                                                                                                                                                                                                                                                                                if (spinner2 != null) {
-                                                                                                                                                                                                                                                                                                                    i = R.id.spinnerLichessOrientation;
-                                                                                                                                                                                                                                                                                                                    Spinner spinner3 = (Spinner) ho1.nn(viewInflate, R.id.spinnerLichessOrientation);
-                                                                                                                                                                                                                                                                                                                    if (spinner3 != null) {
-                                                                                                                                                                                                                                                                                                                        i = R.id.spinnerNotation;
-                                                                                                                                                                                                                                                                                                                        Spinner spinner4 = (Spinner) ho1.nn(viewInflate, R.id.spinnerNotation);
-                                                                                                                                                                                                                                                                                                                        if (spinner4 != null) {
-                                                                                                                                                                                                                                                                                                                            i = R.id.spinnerStyleMode;
-                                                                                                                                                                                                                                                                                                                            Spinner spinner5 = (Spinner) ho1.nn(viewInflate, R.id.spinnerStyleMode);
-                                                                                                                                                                                                                                                                                                                            if (spinner5 != null) {
-                                                                                                                                                                                                                                                                                                                                i = R.id.spinnerTeacherLevel;
-                                                                                                                                                                                                                                                                                                                                Spinner spinner6 = (Spinner) ho1.nn(viewInflate, R.id.spinnerTeacherLevel);
-                                                                                                                                                                                                                                                                                                                                if (spinner6 != null) {
-                                                                                                                                                                                                                                                                                                                                    i = R.id.switchAnalyzeMoves;
-                                                                                                                                                                                                                                                                                                                                    SwitchMaterial switchMaterial = (SwitchMaterial) ho1.nn(viewInflate, R.id.switchAnalyzeMoves);
-                                                                                                                                                                                                                                                                                                                                    if (switchMaterial != null) {
-                                                                                                                                                                                                                                                                                                                                        i = R.id.switchAutoPlay;
-                                                                                                                                                                                                                                                                                                                                        SwitchMaterial switchMaterial2 = (SwitchMaterial) ho1.nn(viewInflate, R.id.switchAutoPlay);
-                                                                                                                                                                                                                                                                                                                                        if (switchMaterial2 != null) {
-                                                                                                                                                                                                                                                                                                                                            i = R.id.switchDraughtsVision;
-                                                                                                                                                                                                                                                                                                                                            SwitchMaterial switchMaterial3 = (SwitchMaterial) ho1.nn(viewInflate, R.id.switchDraughtsVision);
-                                                                                                                                                                                                                                                                                                                                            if (switchMaterial3 != null) {
-                                                                                                                                                                                                                                                                                                                                                i = R.id.switchEndgameBoost;
-                                                                                                                                                                                                                                                                                                                                                SwitchMaterial switchMaterial4 = (SwitchMaterial) ho1.nn(viewInflate, R.id.switchEndgameBoost);
-                                                                                                                                                                                                                                                                                                                                                if (switchMaterial4 != null) {
-                                                                                                                                                                                                                                                                                                                                                    i = R.id.switchHideSuggestions;
-                                                                                                                                                                                                                                                                                                                                                    SwitchMaterial switchMaterial5 = (SwitchMaterial) ho1.nn(viewInflate, R.id.switchHideSuggestions);
-                                                                                                                                                                                                                                                                                                                                                    if (switchMaterial5 != null) {
-                                                                                                                                                                                                                                                                                                                                                        i = R.id.switchShowArrows;
-                                                                                                                                                                                                                                                                                                                                                        SwitchMaterial switchMaterial6 = (SwitchMaterial) ho1.nn(viewInflate, R.id.switchShowArrows);
-                                                                                                                                                                                                                                                                                                                                                        if (switchMaterial6 != null) {
-                                                                                                                                                                                                                                                                                                                                                            i = R.id.switchShowEnemy;
-                                                                                                                                                                                                                                                                                                                                                            SwitchMaterial switchMaterial7 = (SwitchMaterial) ho1.nn(viewInflate, R.id.switchShowEnemy);
-                                                                                                                                                                                                                                                                                                                                                            if (switchMaterial7 != null) {
-                                                                                                                                                                                                                                                                                                                                                                i = R.id.switchShowEval;
-                                                                                                                                                                                                                                                                                                                                                                SwitchMaterial switchMaterial8 = (SwitchMaterial) ho1.nn(viewInflate, R.id.switchShowEval);
-                                                                                                                                                                                                                                                                                                                                                                if (switchMaterial8 != null) {
-                                                                                                                                                                                                                                                                                                                                                                    i = R.id.switchTopMoves;
-                                                                                                                                                                                                                                                                                                                                                                    SwitchMaterial switchMaterial9 = (SwitchMaterial) ho1.nn(viewInflate, R.id.switchTopMoves);
-                                                                                                                                                                                                                                                                                                                                                                    if (switchMaterial9 != null) {
-                                                                                                                                                                                                                                                                                                                                                                        i = R.id.tvAdvanced;
-                                                                                                                                                                                                                                                                                                                                                                        if (((TextView) ho1.nn(viewInflate, R.id.tvAdvanced)) != null) {
-                                                                                                                                                                                                                                                                                                                                                                            i = R.id.tvAnalysis;
-                                                                                                                                                                                                                                                                                                                                                                            TextView textView15 = (TextView) ho1.nn(viewInflate, R.id.tvAnalysis);
-                                                                                                                                                                                                                                                                                                                                                                            if (textView15 != null) {
-                                                                                                                                                                                                                                                                                                                                                                                i = R.id.tvAnalyzeCreditNote;
-                                                                                                                                                                                                                                                                                                                                                                                TextView textView16 = (TextView) ho1.nn(viewInflate, R.id.tvAnalyzeCreditNote);
-                                                                                                                                                                                                                                                                                                                                                                                if (textView16 != null) {
-                                                                                                                                                                                                                                                                                                                                                                                    i = R.id.tvAnalyzeTitle;
-                                                                                                                                                                                                                                                                                                                                                                                    if (((TextView) ho1.nn(viewInflate, R.id.tvAnalyzeTitle)) != null) {
-                                                                                                                                                                                                                                                                                                                                                                                        i = R.id.tvAutoPlayLock;
-                                                                                                                                                                                                                                                                                                                                                                                        TextView textView17 = (TextView) ho1.nn(viewInflate, R.id.tvAutoPlayLock);
-                                                                                                                                                                                                                                                                                                                                                                                        if (textView17 != null) {
-                                                                                                                                                                                                                                                                                                                                                                                            i = R.id.tvAutoPlayTitle;
-                                                                                                                                                                                                                                                                                                                                                                                            if (((TextView) ho1.nn(viewInflate, R.id.tvAutoPlayTitle)) != null) {
-                                                                                                                                                                                                                                                                                                                                                                                                i = R.id.tvBoardCropTitle;
-                                                                                                                                                                                                                                                                                                                                                                                                TextView textView18 = (TextView) ho1.nn(viewInflate, R.id.tvBoardCropTitle);
-                                                                                                                                                                                                                                                                                                                                                                                                if (textView18 != null) {
-                                                                                                                                                                                                                                                                                                                                                                                                    i = R.id.tvBotElo;
-                                                                                                                                                                                                                                                                                                                                                                                                    TextView textView19 = (TextView) ho1.nn(viewInflate, R.id.tvBotElo);
-                                                                                                                                                                                                                                                                                                                                                                                                    if (textView19 != null) {
-                                                                                                                                                                                                                                                                                                                                                                                                        i = R.id.tvCommunityNew;
-                                                                                                                                                                                                                                                                                                                                                                                                        TextView textView20 = (TextView) ho1.nn(viewInflate, R.id.tvCommunityNew);
-                                                                                                                                                                                                                                                                                                                                                                                                        if (textView20 != null) {
-                                                                                                                                                                                                                                                                                                                                                                                                            i = R.id.tvDepthValue;
-                                                                                                                                                                                                                                                                                                                                                                                                            TextView textView21 = (TextView) ho1.nn(viewInflate, R.id.tvDepthValue);
-                                                                                                                                                                                                                                                                                                                                                                                                            if (textView21 != null) {
-                                                                                                                                                                                                                                                                                                                                                                                                                i = R.id.tvDraughtsLevelValue;
-                                                                                                                                                                                                                                                                                                                                                                                                                TextView textView22 = (TextView) ho1.nn(viewInflate, R.id.tvDraughtsLevelValue);
-                                                                                                                                                                                                                                                                                                                                                                                                                if (textView22 != null) {
-                                                                                                                                                                                                                                                                                                                                                                                                                    i = R.id.tvDraughtsStyleDesc;
-                                                                                                                                                                                                                                                                                                                                                                                                                    TextView textView23 = (TextView) ho1.nn(viewInflate, R.id.tvDraughtsStyleDesc);
-                                                                                                                                                                                                                                                                                                                                                                                                                    if (textView23 != null) {
-                                                                                                                                                                                                                                                                                                                                                                                                                        i = R.id.tvDraughtsStyleTitle;
-                                                                                                                                                                                                                                                                                                                                                                                                                        TextView textView24 = (TextView) ho1.nn(viewInflate, R.id.tvDraughtsStyleTitle);
-                                                                                                                                                                                                                                                                                                                                                                                                                        if (textView24 != null) {
-                                                                                                                                                                                                                                                                                                                                                                                                                            i = R.id.tvEndgameBoostLock;
-                                                                                                                                                                                                                                                                                                                                                                                                                            TextView textView25 = (TextView) ho1.nn(viewInflate, R.id.tvEndgameBoostLock);
-                                                                                                                                                                                                                                                                                                                                                                                                                            if (textView25 != null) {
-                                                                                                                                                                                                                                                                                                                                                                                                                                i = R.id.tvEndgameTitle;
-                                                                                                                                                                                                                                                                                                                                                                                                                                if (((TextView) ho1.nn(viewInflate, R.id.tvEndgameTitle)) != null) {
-                                                                                                                                                                                                                                                                                                                                                                                                                                    i = R.id.tvFen;
-                                                                                                                                                                                                                                                                                                                                                                                                                                    if (((TextView) ho1.nn(viewInflate, R.id.tvFen)) != null) {
-                                                                                                                                                                                                                                                                                                                                                                                                                                        i = R.id.tvHideSuggestionsTitle;
-                                                                                                                                                                                                                                                                                                                                                                                                                                        if (((TextView) ho1.nn(viewInflate, R.id.tvHideSuggestionsTitle)) != null) {
-                                                                                                                                                                                                                                                                                                                                                                                                                                            i = R.id.tvNotationTitle;
-                                                                                                                                                                                                                                                                                                                                                                                                                                            if (((TextView) ho1.nn(viewInflate, R.id.tvNotationTitle)) != null) {
-                                                                                                                                                                                                                                                                                                                                                                                                                                                i = R.id.tvSettingsTitle;
-                                                                                                                                                                                                                                                                                                                                                                                                                                                TextView textView26 = (TextView) ho1.nn(viewInflate, R.id.tvSettingsTitle);
-                                                                                                                                                                                                                                                                                                                                                                                                                                                if (textView26 != null) {
-                                                                                                                                                                                                                                                                                                                                                                                                                                                    i = R.id.tvShowArrowsTitle;
-                                                                                                                                                                                                                                                                                                                                                                                                                                                    if (((TextView) ho1.nn(viewInflate, R.id.tvShowArrowsTitle)) != null) {
-                                                                                                                                                                                                                                                                                                                                                                                                                                                        i = R.id.tvShowEnemyLock;
-                                                                                                                                                                                                                                                                                                                                                                                                                                                        TextView textView27 = (TextView) ho1.nn(viewInflate, R.id.tvShowEnemyLock);
-                                                                                                                                                                                                                                                                                                                                                                                                                                                        if (textView27 != null) {
-                                                                                                                                                                                                                                                                                                                                                                                                                                                            i = R.id.tvShowEnemyTitle;
-                                                                                                                                                                                                                                                                                                                                                                                                                                                            if (((TextView) ho1.nn(viewInflate, R.id.tvShowEnemyTitle)) != null) {
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                i = R.id.tvShowEvalTitle;
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                if (((TextView) ho1.nn(viewInflate, R.id.tvShowEvalTitle)) != null) {
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                    i = R.id.tvStrengthSpeed;
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                    TextView textView28 = (TextView) ho1.nn(viewInflate, R.id.tvStrengthSpeed);
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                    if (textView28 != null) {
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                        i = R.id.tvStyleModeDesc;
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                        TextView textView29 = (TextView) ho1.nn(viewInflate, R.id.tvStyleModeDesc);
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                        if (textView29 != null) {
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                            i = R.id.tvStyleModeLock;
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                            TextView textView30 = (TextView) ho1.nn(viewInflate, R.id.tvStyleModeLock);
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                            if (textView30 != null) {
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                i = R.id.tvStyleModeTitle;
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                TextView textView31 = (TextView) ho1.nn(viewInflate, R.id.tvStyleModeTitle);
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                if (textView31 != null) {
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    i = R.id.tvStylePick;
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    TextView textView32 = (TextView) ho1.nn(viewInflate, R.id.tvStylePick);
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    if (textView32 != null) {
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        i = R.id.tvTeacherHint;
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        TextView textView33 = (TextView) ho1.nn(viewInflate, R.id.tvTeacherHint);
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        if (textView33 != null) {
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            i = R.id.tvTeacherLockedNote;
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            TextView textView34 = (TextView) ho1.nn(viewInflate, R.id.tvTeacherLockedNote);
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            if (textView34 != null) {
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                i = R.id.tvTeacherTitle;
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                TextView textView35 = (TextView) ho1.nn(viewInflate, R.id.tvTeacherTitle);
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                if (textView35 != null) {
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    i = R.id.tvTopMovesLock;
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    TextView textView36 = (TextView) ho1.nn(viewInflate, R.id.tvTopMovesLock);
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    if (textView36 != null) {
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        i = R.id.tvTopMovesTitle;
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        if (((TextView) ho1.nn(viewInflate, R.id.tvTopMovesTitle)) != null) {
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            return new k0(coordinatorLayout, wd2Var, linearLayout10, frameLayout2, nestedScrollView, linearLayout11, imageButton2, button7, button8, linearLayout12, viewNn3, nestedScrollView2, linearLayout13, frameLayout3, coordinatorLayout, linearLayout14, linearLayout15, linearLayout16, linearLayout17, linearLayout18, linearLayout19, linearLayout20, linearLayout21, linearLayout22, linearLayout23, linearLayout24, linearLayout25, linearLayout26, linearLayout27, linearLayout28, linearLayout29, linearLayout30, linearLayout31, linearLayout32, seekBar, seekBar2, spinner, spinner2, spinner3, spinner4, spinner5, spinner6, switchMaterial, switchMaterial2, switchMaterial3, switchMaterial4, switchMaterial5, switchMaterial6, switchMaterial7, switchMaterial8, switchMaterial9, textView15, textView16, textView17, textView18, textView19, textView20, textView21, textView22, textView23, textView24, textView25, textView26, textView27, textView28, textView29, textView30, textView31, textView32, textView33, textView34, textView35, textView36);
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        }
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    }
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                }
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            }
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        }
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    }
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                }
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                            }
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                        }
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                    }
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                }
-                                                                                                                                                                                                                                                                                                                                                                                                                                                            }
-                                                                                                                                                                                                                                                                                                                                                                                                                                                        }
-                                                                                                                                                                                                                                                                                                                                                                                                                                                    }
-                                                                                                                                                                                                                                                                                                                                                                                                                                                }
-                                                                                                                                                                                                                                                                                                                                                                                                                                            }
-                                                                                                                                                                                                                                                                                                                                                                                                                                        }
-                                                                                                                                                                                                                                                                                                                                                                                                                                    }
-                                                                                                                                                                                                                                                                                                                                                                                                                                }
-                                                                                                                                                                                                                                                                                                                                                                                                                            }
-                                                                                                                                                                                                                                                                                                                                                                                                                        }
-                                                                                                                                                                                                                                                                                                                                                                                                                    }
-                                                                                                                                                                                                                                                                                                                                                                                                                }
-                                                                                                                                                                                                                                                                                                                                                                                                            }
-                                                                                                                                                                                                                                                                                                                                                                                                        }
-                                                                                                                                                                                                                                                                                                                                                                                                    }
-                                                                                                                                                                                                                                                                                                                                                                                                }
-                                                                                                                                                                                                                                                                                                                                                                                            }
-                                                                                                                                                                                                                                                                                                                                                                                        }
-                                                                                                                                                                                                                                                                                                                                                                                    }
-                                                                                                                                                                                                                                                                                                                                                                                }
-                                                                                                                                                                                                                                                                                                                                                                            }
-                                                                                                                                                                                                                                                                                                                                                                        }
-                                                                                                                                                                                                                                                                                                                                                                    }
-                                                                                                                                                                                                                                                                                                                                                                }
-                                                                                                                                                                                                                                                                                                                                                            }
-                                                                                                                                                                                                                                                                                                                                                        }
-                                                                                                                                                                                                                                                                                                                                                    }
-                                                                                                                                                                                                                                                                                                                                                }
-                                                                                                                                                                                                                                                                                                                                            }
-                                                                                                                                                                                                                                                                                                                                        }
-                                                                                                                                                                                                                                                                                                                                    }
-                                                                                                                                                                                                                                                                                                                                }
-                                                                                                                                                                                                                                                                                                                            }
-                                                                                                                                                                                                                                                                                                                        }
-                                                                                                                                                                                                                                                                                                                    }
-                                                                                                                                                                                                                                                                                                                }
-                                                                                                                                                                                                                                                                                                            }
-                                                                                                                                                                                                                                                                                                        }
-                                                                                                                                                                                                                                                                                                    }
-                                                                                                                                                                                                                                                                                                }
-                                                                                                                                                                                                                                                                                            }
-                                                                                                                                                                                                                                                                                        }
-                                                                                                                                                                                                                                                                                    }
-                                                                                                                                                                                                                                                                                }
-                                                                                                                                                                                                                                                                            }
-                                                                                                                                                                                                                                                                        }
-                                                                                                                                                                                                                                                                    }
-                                                                                                                                                                                                                                                                }
-                                                                                                                                                                                                                                                            }
-                                                                                                                                                                                                                                                        }
-                                                                                                                                                                                                                                                    }
-                                                                                                                                                                                                                                                }
-                                                                                                                                                                                                                                            }
-                                                                                                                                                                                                                                        }
-                                                                                                                                                                                                                                    }
-                                                                                                                                                                                                                                }
-                                                                                                                                                                                                                            }
-                                                                                                                                                                                                                        }
-                                                                                                                                                                                                                    }
-                                                                                                                                                                                                                }
-                                                                                                                                                                                                            }
-                                                                                                                                                                                                        }
-                                                                                                                                                                                                    }
-                                                                                                                                                                                                }
-                                                                                                                                                                                            }
-                                                                                                                                                                                        }
-                                                                                                                                                                                    }
-                                                                                                                                                                                }
-                                                                                                                                                                            }
-                                                                                                                                                                        }
-                                                                                                                                                                    }
-                                                                                                                                                                }
-                                                                                                                                                            }
-                                                                                                                                                        }
-                                                                                                                                                    }
-                                                                                                                                                }
-                                                                                                                                            }
-                                                                                                                                        }
-                                                                                                                                    }
-                                                                                                                                }
-                                                                                                                            }
-                                                                                                                        }
-                                                                                                                    }
-                                                                                                                }
-                                                                                                            }
-                                                                                                        }
-                                                                                                    }
-                                                                                                }
-                                                                                            }
-                                                                                        }
-                                                                                    }
-                                                                                }
-                                                                            }
-                                                                        }
-                                                                    }
-                                                                }
-                                                            }
-                                                        }
-                                                    }
-                                                }
-                                            }
-                                        }
-                                    }
-                                }
-                            }
+    /* JADX WARN: Code duplicated, block: B:46:0x00c6  */
+    public k0(String str, lr0 lr0Var, String str2, String str3, String str4, List list, List list2, String str5, String str6, String str7, String str8) {
+        List<String> list3;
+        int length;
+        int iOrdinal;
+        int length2;
+        lr0Var.getClass();
+        str2.getClass();
+        str3.getClass();
+        str4.getClass();
+        this.a = str;
+        this.b = lr0Var;
+        this.c = str2;
+        this.d = str3;
+        this.e = str4;
+        this.f = list;
+        this.g = list2;
+        this.h = str5;
+        this.ii = str6;
+        this.jj = str7;
+        this.kk = str8;
+        if (!ll.e(str)) {
+            n40.qq("Bad item id");
+            throw null;
+        }
+        if (!str2.equals("chess") && !str2.equals("draughts")) {
+            n40.qq("Unknown game");
+            throw null;
+        }
+        if (!mm.e(str5)) {
+            n40.qq("Bad theme");
+            throw null;
+        }
+        if (str6.length() > 80 || str7.length() > 300) {
+            n40.qq("Text too long");
+            throw null;
+        }
+        if (str8 != null && !nn.e(str8)) {
+            n40.qq("Bad exercise reference");
+            throw null;
+        }
+        if (list2.size() > 24 || list.size() > 2048) {
+            n40.qq("Too many moves");
+            throw null;
+        }
+        int i = 0;
+        if (list2.isEmpty()) {
+            list3 = this.f;
+            if (list3 != null) {
+            }
+            for (String str9 : list3) {
+                length = str9.length();
+                if (1 > length) {
+                }
+            }
+            iOrdinal = this.b.ordinal();
+            if (iOrdinal == 0) {
+            }
+            length2 = this.e.length();
+            if (1 <= length2) {
+            }
+            n40.qq("Position text");
+            throw null;
+        }
+        Iterator it = list2.iterator();
+        while (it.hasNext()) {
+            String str10 = (String) it.next();
+            int length3 = str10.length();
+            if (1 <= length3 && length3 < 65) {
+                for (int i2 = 0; i2 < str10.length(); i2++) {
+                    if (!yr.uu(str10.charAt(i2))) {
+                    }
+                }
+            }
+        }
+        list3 = this.f;
+        if (list3 != null || !list3.isEmpty()) {
+            while (r1.hasNext()) {
+                length = str9.length();
+                if (1 > length && length < 65) {
+                    for (int i3 = 0; i3 < str9.length(); i3++) {
+                        if (!yr.uu(str9.charAt(i3))) {
                         }
                     }
                 }
             }
-            m40.ss("Missing required view with ID: ".concat(viewNn.getResources().getResourceName(i2)));
+        }
+        iOrdinal = this.b.ordinal();
+        if (iOrdinal == 0 && iOrdinal != 1) {
+            if (iOrdinal != 2) {
+                n40.oo();
+                throw null;
+            }
+            int length4 = this.e.length();
+            if (1 > length4 || length4 >= 65537) {
+                n40.qq("Game text size");
+                throw null;
+            }
+            if (!this.f.isEmpty() || !this.g.isEmpty()) {
+                n40.qq("A game has no answer");
+                throw null;
+            }
+            Set set = h82.a;
+            wl0 wl0VarB = h82.b(this.e, zq0.a(this.c, "draughts") ? this.d : null);
+            if (zq0.a(wl0VarB.b, this.c) && zq0.a(wl0VarB.c, this.d)) {
+                return;
+            }
+            n40.qq("Rules conflict with the game");
+            throw null;
+        }
+        length2 = this.e.length();
+        if (1 <= length2 || length2 >= 401 || u02.an(this.e, '\n')) {
+            n40.qq("Position text");
+            throw null;
+        }
+        if (this.b == lr0.d && this.g.isEmpty()) {
+            n40.qq("An exercise needs its answer");
+            throw null;
+        }
+        nw0 nw0VarA = a();
+        for (String str11 : this.g) {
+            i++;
+            if (nw0VarA.getResult() != null) {
+                n40.b(vj0.nn("Game over before answer move ", i));
+                throw null;
+            }
+            if (!nw0VarA.g(str11)) {
+                n40.b(ty1.kk(i, "Answer move ", " is illegal"));
+                throw null;
+            }
+        }
+        return;
+        n40.qq("Failed requirement.");
+        throw null;
+    }
+
+    public final nw0 a() {
+        if (this.b == lr0.e) {
+            n40.qq("Failed requirement.");
             return null;
         }
-        m40.ss("Missing required view with ID: ".concat(viewInflate.getResources().getResourceName(i)));
+        Set set = h82.a;
+        String str = this.c;
+        boolean zA = zq0.a(str, "draughts");
+        String str2 = this.d;
+        wl0 wl0VarB = h82.b(this.e, zA ? str2 : null);
+        if (zq0.a(wl0VarB.b, str) && zq0.a(wl0VarB.c, str2)) {
+            return wl0.a(wl0VarB, null, this.f, 0, 0, 0, "local", null, 0L, null, null, null, null, null, 0L, null, null, null, null, 0, 4194031).c();
+        }
+        n40.qq("Position does not belong to the item's rules");
         return null;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof k0)) {
+            return false;
+        }
+        k0 k0Var = (k0) obj;
+        return zq0.a(this.a, k0Var.a) && this.b == k0Var.b && zq0.a(this.c, k0Var.c) && zq0.a(this.d, k0Var.d) && zq0.a(this.e, k0Var.e) && zq0.a(this.f, k0Var.f) && zq0.a(this.g, k0Var.g) && zq0.a(this.h, k0Var.h) && zq0.a(this.ii, k0Var.ii) && zq0.a(this.jj, k0Var.jj) && zq0.a(this.kk, k0Var.kk);
+    }
+
+    public final int hashCode() {
+        int iF = vj0.f(vj0.f(vj0.f(vj0.g(vj0.g(vj0.f(vj0.f(vj0.f((this.b.hashCode() + (this.a.hashCode() * 31)) * 31, 31, this.c), 31, this.d), 31, this.e), 31, this.f), 31, this.g), 31, this.h), 31, this.ii), 31, this.jj);
+        String str = this.kk;
+        return iF + (str == null ? 0 : str.hashCode());
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("ActivityItem(id=");
+        sb.append(this.a);
+        sb.append(", type=");
+        sb.append(this.b);
+        sb.append(", kind=");
+        vj0.vv(sb, this.c, ", rule=", this.d, ", content=");
+        sb.append(this.e);
+        sb.append(", setup=");
+        sb.append(this.f);
+        sb.append(", solution=");
+        sb.append(this.g);
+        sb.append(", theme=");
+        sb.append(this.h);
+        sb.append(", title=");
+        vj0.vv(sb, this.ii, ", note=", this.jj, ", ref=");
+        return ty1.pp(sb, this.kk, ")");
+    }
+
+    /* JADX WARN: Illegal instructions before constructor call */
+    public /* synthetic */ k0(String str, lr0 lr0Var, String str2, String str3, String str4, List list, String str5, int i) {
+        int i2 = i & 64;
+        jb0 jb0Var = jb0.c;
+        this(str, lr0Var, str2, str3, str4, jb0Var, i2 != 0 ? jb0Var : list, "ownGames", str5, "", null);
     }
 }

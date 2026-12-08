@@ -1,70 +1,43 @@
 package defpackage;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
-import android.graphics.Bitmap;
 import android.view.View;
-import android.view.ViewGroup;
-import android.view.ViewParent;
+import android.view.accessibility.AccessibilityManager;
 import com.google.android.material.behavior.HideBottomViewOnScrollBehavior;
 import com.google.android.material.behavior.HideViewOnScrollBehavior;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class go0 extends AnimatorListenerAdapter {
+public final /* synthetic */ class go0 implements AccessibilityManager.TouchExplorationStateChangeListener {
     public final /* synthetic */ byte a;
     public final /* synthetic */ View b;
-    public final /* synthetic */ Object c;
+    public final /* synthetic */ d20 c;
 
-    public go0(v72 v72Var, Bitmap bitmap) {
-        this.a = (byte) 2;
-        this.b = v72Var;
-        this.c = bitmap;
+    public /* synthetic */ go0(d20 d20Var, View view, byte b) {
+        this.a = b;
+        this.c = d20Var;
+        this.b = view;
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
+    @Override // android.view.accessibility.AccessibilityManager.TouchExplorationStateChangeListener
+    public final void onTouchExplorationStateChanged(boolean z) {
         byte b = this.a;
         View view = this.b;
-        Object obj = this.c;
+        d20 d20Var = this.c;
         switch (b) {
             case 0:
-                HideBottomViewOnScrollBehavior hideBottomViewOnScrollBehavior = (HideBottomViewOnScrollBehavior) obj;
-                hideBottomViewOnScrollBehavior.kk = null;
-                if (hideBottomViewOnScrollBehavior.jj == 1 && view.getVisibility() == 0) {
-                    view.setVisibility(4);
+                HideBottomViewOnScrollBehavior hideBottomViewOnScrollBehavior = (HideBottomViewOnScrollBehavior) d20Var;
+                if (z && hideBottomViewOnScrollBehavior.jj == 1) {
+                    hideBottomViewOnScrollBehavior.vv(view);
                     break;
                 }
-                break;
-            case 1:
-                HideViewOnScrollBehavior hideViewOnScrollBehavior = (HideViewOnScrollBehavior) obj;
-                hideViewOnScrollBehavior.kk = null;
-                if (hideViewOnScrollBehavior.jj == 1 && view.getVisibility() == 0) {
-                    view.setVisibility(4);
-                    break;
-                }
-                break;
-            case 2:
-                animator.getClass();
-                v72 v72Var = (v72) view;
-                ViewParent parent = v72Var.getParent();
-                ViewGroup viewGroup = parent instanceof ViewGroup ? (ViewGroup) parent : null;
-                if (viewGroup != null) {
-                    viewGroup.removeView(v72Var);
-                }
-                ((Bitmap) obj).recycle();
                 break;
             default:
-                gg2 gg2Var = (gg2) obj;
-                gg2Var.a.e(1.0f);
-                cg2.f(view, gg2Var);
+                HideViewOnScrollBehavior hideViewOnScrollBehavior = (HideViewOnScrollBehavior) d20Var;
+                if (z && hideViewOnScrollBehavior.jj == 1) {
+                    hideViewOnScrollBehavior.ww(view);
+                    break;
+                }
                 break;
         }
-    }
-
-    public /* synthetic */ go0(byte b, View view, Object obj) {
-        this.a = b;
-        this.c = obj;
-        this.b = view;
     }
 }

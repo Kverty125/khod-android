@@ -1,106 +1,167 @@
-.class public final Llq;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final enum Llq;
+.super Ljava/lang/Enum;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# instance fields
-.field public final a:Ljava/lang/String;
+# static fields
+.field public static final enum c:Llq;
 
-.field public final b:I
+.field public static final enum d:Llq;
 
-.field public final c:Z
+.field public static final enum e:Llq;
 
-.field public final d:Ljava/io/Serializable;
+.field public static final enum f:Llq;
 
-.field public final e:Ljava/io/Serializable;
-
-.field public final f:Ljava/io/Serializable;
-
-.field public final g:Ljava/lang/Object;
+.field public static final synthetic g:[Llq;
 
 
 # direct methods
-.method public constructor <init>(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Landroid/graphics/Rect;Ljava/lang/String;Z)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    new-instance v0, Llq;
 
     .line 2
     .line 3
+    const-string v1, "NONE"
+
     .line 4
-    invoke-virtual {p4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 5
-    .line 6
-    .line 7
-    invoke-virtual {p6}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    const/4 v2, 0x0
 
+    .line 6
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 7
     .line 8
     .line 9
-    .line 10
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    sput-object v0, Llq;->c:Llq;
 
+    .line 10
     .line 11
+    new-instance v1, Llq;
+
     .line 12
     .line 13
-    iput p1, p0, Llq;->b:I
+    const-string v2, "NO_BOARD"
 
     .line 14
     .line 15
-    iput-object p2, p0, Llq;->a:Ljava/lang/String;
+    const/4 v3, 0x1
 
     .line 16
-    .line 17
-    iput-object p3, p0, Llq;->d:Ljava/io/Serializable;
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 17
     .line 18
     .line 19
-    iput-object p4, p0, Llq;->e:Ljava/io/Serializable;
+    sput-object v1, Llq;->d:Llq;
 
     .line 20
     .line 21
-    iput-object p5, p0, Llq;->g:Ljava/lang/Object;
+    new-instance v2, Llq;
 
     .line 22
     .line 23
-    iput-object p6, p0, Llq;->f:Ljava/io/Serializable;
+    const-string v3, "PAUSE"
 
     .line 24
     .line 25
-    iput-boolean p7, p0, Llq;->c:Z
+    const/4 v4, 0x2
 
     .line 26
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 27
+    .line 28
+    .line 29
+    sput-object v2, Llq;->e:Llq;
+
+    .line 30
+    .line 31
+    new-instance v3, Llq;
+
+    .line 32
+    .line 33
+    const-string v4, "DRAUGHTS_RULE"
+
+    .line 34
+    .line 35
+    const/4 v5, 0x3
+
+    .line 36
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 37
+    .line 38
+    .line 39
+    sput-object v3, Llq;->f:Llq;
+
+    .line 40
+    .line 41
+    filled-new-array {v0, v1, v2, v3}, [Llq;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object v0
+
+    .line 45
+    sput-object v0, Llq;->g:[Llq;
+
+    .line 46
+    .line 47
+    invoke-static {v0}, Ls40;->qq([Ljava/lang/Enum;)Lid0;
+
+    .line 48
+    .line 49
+    .line 50
     return-void
 .end method
 
-.method public constructor <init>([C[B[FLjava/lang/String;Lph;IZ)V
-    .locals 0
+.method public static valueOf(Ljava/lang/String;)Llq;
+    .locals 1
 
-    .line 28
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .line 1
+    const-class v0, Llq;
 
-    .line 29
-    iput-object p1, p0, Llq;->d:Ljava/io/Serializable;
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
-    .line 30
-    iput-object p2, p0, Llq;->e:Ljava/io/Serializable;
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
 
-    .line 31
-    iput-object p3, p0, Llq;->f:Ljava/io/Serializable;
+    .line 7
+    check-cast p0, Llq;
 
-    .line 32
-    iput-object p4, p0, Llq;->a:Ljava/lang/String;
+    .line 8
+    .line 9
+    return-object p0
+.end method
 
-    .line 33
-    iput-object p5, p0, Llq;->g:Ljava/lang/Object;
+.method public static values()[Llq;
+    .locals 1
 
-    .line 34
-    iput p6, p0, Llq;->b:I
+    .line 1
+    sget-object v0, Llq;->g:[Llq;
 
-    .line 35
-    iput-boolean p7, p0, Llq;->c:Z
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
 
-    return-void
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Llq;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

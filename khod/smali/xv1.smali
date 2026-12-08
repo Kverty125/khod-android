@@ -1,219 +1,546 @@
-.class public final synthetic Lxv1;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final enum Lxv1;
+.super Ljava/lang/Enum;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
-# interfaces
-.implements Lgk0;
+
+# static fields
+.field public static final enum d:Lxv1;
+
+.field public static final enum e:Lxv1;
+
+.field public static final enum f:Lxv1;
+
+.field public static final enum g:Lxv1;
+
+.field public static final enum h:Lxv1;
+
+.field public static final enum ii:Lxv1;
+
+.field public static final enum jj:Lxv1;
+
+.field public static final enum kk:Lxv1;
+
+.field public static final enum ll:Lxv1;
+
+.field public static final enum mm:Lxv1;
+
+.field public static final enum nn:Lxv1;
+
+.field public static final enum oo:Lxv1;
+
+.field public static final enum pp:Lxv1;
+
+.field public static final enum qq:Lxv1;
+
+.field public static final enum rr:Lxv1;
+
+.field public static final enum ss:Lxv1;
+
+.field public static final synthetic tt:[Lxv1;
 
 
 # instance fields
-.field public final synthetic c:B
-
-.field public final synthetic d:Lmo1;
-
-.field public final synthetic e:Ljw1;
-
-.field public final synthetic f:Landroid/widget/TextView;
+.field public final c:Ljava/lang/String;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lmo1;Ljw1;Landroid/widget/TextView;B)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 19
 
     .line 1
-    iput-byte p4, p0, Lxv1;->c:B
+    new-instance v1, Lxv1;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lxv1;->d:Lmo1;
+    const/4 v0, 0x0
 
     .line 4
+    const-string v2, "starting"
+
     .line 5
-    iput-object p2, p0, Lxv1;->e:Ljw1;
-
     .line 6
+    const-string v3, "STARTING"
+
     .line 7
-    iput-object p3, p0, Lxv1;->f:Landroid/widget/TextView;
-
     .line 8
-    .line 9
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v1, v0, v3, v2}, Lxv1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
 
+    .line 9
     .line 10
     .line 11
-    .line 12
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a()Ljava/lang/Object;
-    .locals 5
-
-    .line 1
-    iget-byte v0, p0, Lxv1;->c:B
-
-    .line 2
-    .line 3
-    sget-object v1, Lzb2;->a:Lzb2;
-
-    .line 4
-    .line 5
-    iget-object v2, p0, Lxv1;->f:Landroid/widget/TextView;
-
-    .line 6
-    .line 7
-    iget-object v3, p0, Lxv1;->e:Ljw1;
-
-    .line 8
-    .line 9
-    iget-object p0, p0, Lxv1;->d:Lmo1;
-
-    .line 10
-    .line 11
-    packed-switch v0, :pswitch_data_0
+    sput-object v1, Lxv1;->d:Lxv1;
 
     .line 12
     .line 13
-    .line 14
-    iget-object p0, p0, Lmo1;->d:Lj32;
+    new-instance v2, Lxv1;
 
+    .line 14
     .line 15
+    const/4 v0, 0x1
+
     .line 16
-    if-eqz p0, :cond_0
+    const-string v3, "no_board"
 
     .line 17
     .line 18
-    invoke-virtual {p0}, Landroid/widget/CompoundButton;->isChecked()Z
+    const-string v4, "NO_BOARD"
 
     .line 19
     .line 20
+    invoke-direct {v2, v0, v4, v3}, Lxv1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+
     .line 21
-    move-result v0
-
     .line 22
-    invoke-static {v3}, Ljw1;->h(Ljw1;)Z
-
     .line 23
+    sput-object v2, Lxv1;->e:Lxv1;
+
     .line 24
     .line 25
-    move-result v4
+    new-instance v3, Lxv1;
 
     .line 26
-    if-eq v0, v4, :cond_0
-
     .line 27
+    const/4 v0, 0x2
+
     .line 28
-    invoke-static {v3}, Ljw1;->h(Ljw1;)Z
+    const-string v4, "a11y_unavailable"
 
     .line 29
     .line 30
-    .line 31
-    move-result v0
+    const-string v5, "A11Y"
 
+    .line 31
     .line 32
-    invoke-virtual {p0, v0}, Lj32;->setChecked(Z)V
+    invoke-direct {v3, v0, v5, v4}, Lxv1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
 
     .line 33
     .line 34
     .line 35
-    :cond_0
-    iget-object p0, v3, Ljw1;->d:Lcom/chess/assistant/MainActivity;
+    sput-object v3, Lxv1;->f:Lxv1;
 
     .line 36
     .line 37
-    invoke-static {p0}, Lbb2;->tt(Landroid/content/Context;)Z
+    new-instance v4, Lxv1;
 
     .line 38
     .line 39
+    const/4 v0, 0x3
+
     .line 40
-    move-result p0
+    const-string v5, "paused"
 
     .line 41
-    xor-int/lit8 p0, p0, 0x1
-
     .line 42
-    .line 43
-    invoke-static {v2, p0}, Ljw1;->ll(Landroid/view/View;Z)V
+    const-string v6, "PAUSED"
 
+    .line 43
     .line 44
+    invoke-direct {v4, v0, v6, v5}, Lxv1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+
     .line 45
     .line 46
-    return-object v1
-
     .line 47
-    :pswitch_0
-    iget-object p0, p0, Lmo1;->d:Lj32;
+    sput-object v4, Lxv1;->g:Lxv1;
 
     .line 48
     .line 49
-    if-eqz p0, :cond_1
+    new-instance v5, Lxv1;
 
     .line 50
     .line 51
-    invoke-virtual {p0}, Landroid/widget/CompoundButton;->isChecked()Z
+    const/4 v0, 0x4
 
     .line 52
+    const-string v6, "incomplete"
+
     .line 53
     .line 54
-    move-result v0
+    const-string v7, "INCOMPLETE"
 
     .line 55
-    invoke-static {v3}, Ljw1;->qq(Ljw1;)Z
-
     .line 56
+    invoke-direct {v5, v0, v7, v6}, Lxv1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+
     .line 57
     .line 58
-    move-result v4
-
     .line 59
-    if-eq v0, v4, :cond_1
+    sput-object v5, Lxv1;->h:Lxv1;
 
     .line 60
     .line 61
-    invoke-static {v3}, Ljw1;->qq(Ljw1;)Z
+    new-instance v6, Lxv1;
 
     .line 62
     .line 63
+    const/4 v0, 0x5
+
     .line 64
-    move-result v0
+    const-string v7, "settling"
 
     .line 65
-    invoke-virtual {p0, v0}, Lj32;->setChecked(Z)V
-
     .line 66
+    const-string v8, "SETTLING"
+
     .line 67
     .line 68
-    :cond_1
-    iget-object p0, v3, Ljw1;->d:Lcom/chess/assistant/MainActivity;
+    invoke-direct {v6, v0, v8, v7}, Lxv1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
 
     .line 69
     .line 70
-    invoke-static {p0}, Lbb2;->tt(Landroid/content/Context;)Z
-
     .line 71
+    sput-object v6, Lxv1;->ii:Lxv1;
+
     .line 72
     .line 73
-    move-result p0
+    new-instance v7, Lxv1;
 
     .line 74
-    xor-int/lit8 p0, p0, 0x1
-
     .line 75
+    const/4 v0, 0x6
+
     .line 76
-    invoke-static {v2, p0}, Ljw1;->ll(Landroid/view/View;Z)V
+    const-string v8, "game_over"
 
     .line 77
     .line 78
-    .line 79
-    return-object v1
+    const-string v9, "GAME_OVER"
 
+    .line 79
     .line 80
-    nop
+    invoke-direct {v7, v0, v9, v8}, Lxv1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
 
     .line 81
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 82
+    .line 83
+    sput-object v7, Lxv1;->jj:Lxv1;
+
+    .line 84
+    .line 85
+    new-instance v8, Lxv1;
+
+    .line 86
+    .line 87
+    const/4 v0, 0x7
+
+    .line 88
+    const-string v9, "opponent"
+
+    .line 89
+    .line 90
+    const-string v10, "OPPONENT"
+
+    .line 91
+    .line 92
+    invoke-direct {v8, v0, v10, v9}, Lxv1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+
+    .line 93
+    .line 94
+    .line 95
+    sput-object v8, Lxv1;->kk:Lxv1;
+
+    .line 96
+    .line 97
+    new-instance v9, Lxv1;
+
+    .line 98
+    .line 99
+    const/16 v0, 0x8
+
+    .line 100
+    .line 101
+    const-string v10, "teacher"
+
+    .line 102
+    .line 103
+    const-string v11, "TEACHER"
+
+    .line 104
+    .line 105
+    invoke-direct {v9, v0, v11, v10}, Lxv1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+
+    .line 106
+    .line 107
+    .line 108
+    sput-object v9, Lxv1;->ll:Lxv1;
+
+    .line 109
+    .line 110
+    new-instance v10, Lxv1;
+
+    .line 111
+    .line 112
+    const/16 v0, 0x9
+
+    .line 113
+    .line 114
+    const-string v11, "hidden"
+
+    .line 115
+    .line 116
+    const-string v12, "HIDDEN"
+
+    .line 117
+    .line 118
+    invoke-direct {v10, v0, v12, v11}, Lxv1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+
+    .line 119
+    .line 120
+    .line 121
+    sput-object v10, Lxv1;->mm:Lxv1;
+
+    .line 122
+    .line 123
+    new-instance v11, Lxv1;
+
+    .line 124
+    .line 125
+    const/16 v0, 0xa
+
+    .line 126
+    .line 127
+    const-string v12, "quota"
+
+    .line 128
+    .line 129
+    const-string v13, "QUOTA"
+
+    .line 130
+    .line 131
+    invoke-direct {v11, v0, v13, v12}, Lxv1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+
+    .line 132
+    .line 133
+    .line 134
+    sput-object v11, Lxv1;->nn:Lxv1;
+
+    .line 135
+    .line 136
+    new-instance v12, Lxv1;
+
+    .line 137
+    .line 138
+    const/16 v0, 0xb
+
+    .line 139
+    .line 140
+    const-string v13, "searching"
+
+    .line 141
+    .line 142
+    const-string v14, "SEARCHING"
+
+    .line 143
+    .line 144
+    invoke-direct {v12, v0, v14, v13}, Lxv1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+
+    .line 145
+    .line 146
+    .line 147
+    sput-object v12, Lxv1;->oo:Lxv1;
+
+    .line 148
+    .line 149
+    new-instance v13, Lxv1;
+
+    .line 150
+    .line 151
+    const/16 v0, 0xc
+
+    .line 152
+    .line 153
+    const-string v14, "cancelled"
+
+    .line 154
+    .line 155
+    const-string v15, "CANCELLED"
+
+    .line 156
+    .line 157
+    invoke-direct {v13, v0, v15, v14}, Lxv1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+
+    .line 158
+    .line 159
+    .line 160
+    sput-object v13, Lxv1;->pp:Lxv1;
+
+    .line 161
+    .line 162
+    new-instance v14, Lxv1;
+
+    .line 163
+    .line 164
+    const/16 v0, 0xd
+
+    .line 165
+    .line 166
+    const-string v15, "empty_answer"
+
+    .line 167
+    .line 168
+    move-object/from16 v16, v1
+
+    .line 169
+    .line 170
+    const-string v1, "EMPTY"
+
+    .line 171
+    .line 172
+    invoke-direct {v14, v0, v1, v15}, Lxv1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+
+    .line 173
+    .line 174
+    .line 175
+    sput-object v14, Lxv1;->qq:Lxv1;
+
+    .line 176
+    .line 177
+    new-instance v15, Lxv1;
+
+    .line 178
+    .line 179
+    const/16 v0, 0xe
+
+    .line 180
+    .line 181
+    const-string v1, "failed"
+
+    .line 182
+    .line 183
+    move-object/from16 v17, v2
+
+    .line 184
+    .line 185
+    const-string v2, "FAILED"
+
+    .line 186
+    .line 187
+    invoke-direct {v15, v0, v2, v1}, Lxv1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+
+    .line 188
+    .line 189
+    .line 190
+    sput-object v15, Lxv1;->rr:Lxv1;
+
+    .line 191
+    .line 192
+    new-instance v0, Lxv1;
+
+    .line 193
+    .line 194
+    const/16 v1, 0xf
+
+    .line 195
+    .line 196
+    const-string v2, "ready"
+
+    .line 197
+    .line 198
+    move-object/from16 v18, v3
+
+    .line 199
+    .line 200
+    const-string v3, "READY"
+
+    .line 201
+    .line 202
+    invoke-direct {v0, v1, v3, v2}, Lxv1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+
+    .line 203
+    .line 204
+    .line 205
+    sput-object v0, Lxv1;->ss:Lxv1;
+
+    .line 206
+    .line 207
+    move-object/from16 v1, v16
+
+    .line 208
+    .line 209
+    move-object/from16 v2, v17
+
+    .line 210
+    .line 211
+    move-object/from16 v3, v18
+
+    .line 212
+    .line 213
+    move-object/from16 v16, v0
+
+    .line 214
+    .line 215
+    filled-new-array/range {v1 .. v16}, [Lxv1;
+
+    .line 216
+    .line 217
+    .line 218
+    move-result-object v0
+
+    .line 219
+    sput-object v0, Lxv1;->tt:[Lxv1;
+
+    .line 220
+    .line 221
+    return-void
+.end method
+
+.method public constructor <init>(ILjava/lang/String;Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p2, p1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p3, p0, Lxv1;->c:Ljava/lang/String;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lxv1;
+    .locals 1
+
+    .line 1
+    const-class v0, Lxv1;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Lxv1;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[Lxv1;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lxv1;->tt:[Lxv1;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lxv1;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

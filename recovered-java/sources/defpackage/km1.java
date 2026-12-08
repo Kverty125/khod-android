@@ -1,78 +1,90 @@
 package defpackage;
 
-import java.io.DataInputStream;
-import java.io.DataOutputStream;
-import java.io.File;
-import java.io.FileInputStream;
-import java.io.FileOutputStream;
-import java.io.IOException;
-import java.util.Objects;
+import java.util.ArrayList;
+import org.json.JSONArray;
+import org.json.JSONException;
+import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class km1 {
-    public final int a;
-    public final int b;
-    public final long c;
-    public final long d;
+    public final String a;
+    public final ArrayList b;
+    public final String c;
+    public final mt1 d;
 
-    public km1(int i, int i2, long j, long j2) {
-        this.a = i;
-        this.b = i2;
-        this.c = j;
-        this.d = j2;
-    }
-
-    public static km1 a(File file) throws IOException {
-        DataInputStream dataInputStream = new DataInputStream(new FileInputStream(file));
-        try {
-            km1 km1Var = new km1(dataInputStream.readInt(), dataInputStream.readInt(), dataInputStream.readLong(), dataInputStream.readLong());
-            dataInputStream.close();
-            return km1Var;
-        } catch (Throwable th) {
-            try {
-                dataInputStream.close();
-                throw th;
-            } catch (Throwable th2) {
-                th.addSuppressed(th2);
-                throw th;
+    public km1(JSONObject jSONObject) throws JSONException {
+        jSONObject.optString("formattedPrice");
+        jSONObject.optLong("priceAmountMicros");
+        jSONObject.optString("priceCurrencyCode");
+        String strOptString = jSONObject.optString("offerIdToken");
+        mt1 mt1Var = null;
+        this.a = true == strOptString.isEmpty() ? null : strOptString;
+        jSONObject.optString("offerId").getClass();
+        jSONObject.optString("purchaseOptionId").getClass();
+        jSONObject.optInt("offerType");
+        JSONArray jSONArrayOptJSONArray = jSONObject.optJSONArray("offerTags");
+        this.b = new ArrayList();
+        if (jSONArrayOptJSONArray != null) {
+            for (int i = 0; i < jSONArrayOptJSONArray.length(); i++) {
+                this.b.add(jSONArrayOptJSONArray.getString(i));
             }
         }
-    }
-
-    public final void b(File file) throws IOException {
-        file.delete();
-        DataOutputStream dataOutputStream = new DataOutputStream(new FileOutputStream(file));
-        try {
-            dataOutputStream.writeInt(this.a);
-            dataOutputStream.writeInt(this.b);
-            dataOutputStream.writeLong(this.c);
-            dataOutputStream.writeLong(this.d);
-            dataOutputStream.close();
-        } catch (Throwable th) {
-            try {
-                dataOutputStream.close();
-            } catch (Throwable th2) {
-                th.addSuppressed(th2);
+        if (jSONObject.has("fullPriceMicros")) {
+            jSONObject.optLong("fullPriceMicros");
+        }
+        JSONObject jSONObjectOptJSONObject = jSONObject.optJSONObject("discountDisplayInfo");
+        if (jSONObjectOptJSONObject != null) {
+            if (jSONObjectOptJSONObject.has("percentageDiscount")) {
+                jSONObjectOptJSONObject.optInt("percentageDiscount");
             }
-            throw th;
-        }
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (obj != null && (obj instanceof km1)) {
-            km1 km1Var = (km1) obj;
-            if (this.b == km1Var.b && this.c == km1Var.c && this.a == km1Var.a && this.d == km1Var.d) {
-                return true;
+            JSONObject jSONObjectOptJSONObject2 = jSONObjectOptJSONObject.optJSONObject("discountAmount");
+            if (jSONObjectOptJSONObject2 != null) {
+                jSONObjectOptJSONObject2.optString("formattedDiscountAmount");
+                jSONObjectOptJSONObject2.optLong("discountAmountMicros");
+                jSONObjectOptJSONObject2.optString("discountAmountCurrencyCode");
             }
         }
-        return false;
-    }
-
-    public final int hashCode() {
-        return Objects.hash(Integer.valueOf(this.b), Long.valueOf(this.c), Integer.valueOf(this.a), Long.valueOf(this.d));
+        JSONObject jSONObjectOptJSONObject3 = jSONObject.optJSONObject("validTimeWindow");
+        if (jSONObjectOptJSONObject3 != null) {
+            if (jSONObjectOptJSONObject3.has("startTimeMillis")) {
+                jSONObjectOptJSONObject3.optLong("startTimeMillis");
+            }
+            if (jSONObjectOptJSONObject3.has("endTimeMillis")) {
+                jSONObjectOptJSONObject3.optLong("endTimeMillis");
+            }
+        }
+        JSONObject jSONObjectOptJSONObject4 = jSONObject.optJSONObject("limitedQuantityInfo");
+        if (jSONObjectOptJSONObject4 != null) {
+            jSONObjectOptJSONObject4.getInt("maximumQuantity");
+            jSONObjectOptJSONObject4.getInt("remainingQuantity");
+        }
+        this.c = jSONObject.optString("serializedDocid");
+        JSONObject jSONObjectOptJSONObject5 = jSONObject.optJSONObject("preorderDetails");
+        if (jSONObjectOptJSONObject5 != null) {
+            jSONObjectOptJSONObject5.getLong("preorderReleaseTimeMillis");
+            jSONObjectOptJSONObject5.getLong("preorderPresaleEndTimeMillis");
+        }
+        JSONObject jSONObjectOptJSONObject6 = jSONObject.optJSONObject("rentalDetails");
+        if (jSONObjectOptJSONObject6 != null) {
+            jSONObjectOptJSONObject6.getString("rentalPeriod");
+            jSONObjectOptJSONObject6.optString("rentalExpirationPeriod").getClass();
+        }
+        JSONObject jSONObjectOptJSONObject7 = jSONObject.optJSONObject("autoPayDetails");
+        if (jSONObjectOptJSONObject7 != null) {
+            mt1Var = new mt1();
+            jSONObjectOptJSONObject7.getString("type");
+        }
+        this.d = mt1Var;
+        JSONArray jSONArrayOptJSONArray2 = jSONObject.optJSONArray("pricingPhases");
+        if (jSONArrayOptJSONArray2 != null) {
+            ArrayList arrayList = new ArrayList();
+            for (int i2 = 0; i2 < jSONArrayOptJSONArray2.length(); i2++) {
+                JSONObject jSONObjectOptJSONObject8 = jSONArrayOptJSONArray2.optJSONObject(i2);
+                if (jSONObjectOptJSONObject8 != null) {
+                    arrayList.add(new lm1(jSONObjectOptJSONObject8));
+                }
+            }
+        }
     }
 }

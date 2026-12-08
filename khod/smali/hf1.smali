@@ -1,180 +1,223 @@
-.class public final synthetic Lhf1;
+.class public final Lhf1;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Landroid/widget/AdapterView$OnItemClickListener;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final synthetic c:Lcq1;
+.field public final a:Lyg;
 
-.field public final synthetic d:Lcq1;
+.field public final b:Lyg;
 
-.field public final synthetic e:Lof1;
+.field public final c:Lq41;
 
-.field public final synthetic f:Lcq1;
+.field public final d:Lkx1;
+
+.field public final e:Lkx1;
+
+.field public final f:Ldi1;
+
+.field public final g:Z
+
+.field public final h:Z
+
+.field public final ii:Ljava/lang/String;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcq1;Lcq1;Lof1;Lcq1;)V
-    .locals 0
+.method public constructor <init>(Ljava/lang/String;Lyg;Lyg;Lq41;)V
+    .locals 2
 
     .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lhf1;->c:Lcq1;
-
     .line 5
     .line 6
-    iput-object p2, p0, Lhf1;->d:Lcq1;
-
     .line 7
-    .line 8
-    iput-object p3, p0, Lhf1;->e:Lof1;
-
-    .line 9
-    .line 10
-    iput-object p4, p0, Lhf1;->f:Lcq1;
-
-    .line 11
-    .line 12
-    return-void
-.end method
-
-
-# virtual methods
-.method public final onItemClick(Landroid/widget/AdapterView;Landroid/view/View;IJ)V
-    .locals 0
-
-    .line 1
-    iget-object p1, p0, Lhf1;->c:Lcq1;
-
-    .line 2
-    .line 3
-    iget-object p1, p1, Lcq1;->c:Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    check-cast p1, Ljava/util/List;
-
-    .line 6
-    .line 7
-    invoke-static {p3, p1}, Lty;->is(ILjava/util/List;)Ljava/lang/Object;
+    iput-object p2, p0, Lhf1;->a:Lyg;
 
     .line 8
     .line 9
-    .line 10
-    move-result-object p1
+    iput-object p3, p0, Lhf1;->b:Lyg;
 
+    .line 10
     .line 11
-    instance-of p2, p1, Lkf1;
+    iput-object p4, p0, Lhf1;->c:Lq41;
 
     .line 12
     .line 13
-    if-eqz p2, :cond_0
+    iget-object p3, p2, Lyg;->jj:Lkx1;
 
     .line 14
     .line 15
-    check-cast p1, Lkf1;
+    invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 16
     .line 17
-    goto :goto_0
-
     .line 18
-    :cond_0
-    const/4 p1, 0x0
+    iput-object p3, p0, Lhf1;->d:Lkx1;
 
     .line 19
-    :goto_0
-    if-eqz p1, :cond_2
-
     .line 20
-    .line 21
-    iget-object p1, p1, Lkf1;->a:Lpf1;
+    invoke-virtual {p3}, Lkx1;->a()Lkx1;
 
+    .line 21
     .line 22
     .line 23
-    iget-object p1, p1, Lpf1;->a:Ljava/lang/String;
+    move-result-object p3
 
     .line 24
+    iput-object p3, p0, Lhf1;->e:Lkx1;
+
     .line 25
-    iget-object p2, p0, Lhf1;->d:Lcq1;
-
     .line 26
+    iget-object p3, p4, Lq41;->a:Ldz1;
+
     .line 27
-    iput-object p1, p2, Lcq1;->c:Ljava/lang/Object;
-
     .line 28
-    .line 29
-    iget-object p1, p0, Lhf1;->e:Lof1;
+    invoke-virtual {p2, p3}, Lyg;->kk(Ldz1;)Lvh1;
 
+    .line 29
     .line 30
     .line 31
-    invoke-virtual {p1}, Landroid/widget/BaseAdapter;->notifyDataSetChanged()V
+    move-result-object v0
 
     .line 32
+    iget-object v0, v0, Lvh1;->d:Ldi1;
+
     .line 33
     .line 34
-    iget-object p0, p0, Lhf1;->f:Lcq1;
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 35
     .line 36
-    iget-object p0, p0, Lcq1;->c:Ljava/lang/Object;
-
     .line 37
+    iput-object v0, p0, Lhf1;->f:Ldi1;
+
     .line 38
-    check-cast p0, Lw1;
-
     .line 39
+    sget-object v1, Lkh;->a:Lmq1;
+
     .line 40
-    if-eqz p0, :cond_2
-
     .line 41
+    invoke-static {p2, p4}, Lkh;->mm(Lyg;Lq41;)Z
+
     .line 42
-    const/4 p1, -0x1
-
     .line 43
-    invoke-virtual {p0, p1}, Lw1;->h(I)Landroid/widget/Button;
-
     .line 44
-    .line 45
-    .line 46
-    move-result-object p0
+    move-result p2
 
+    .line 45
+    iput-boolean p2, p0, Lhf1;->g:Z
+
+    .line 46
     .line 47
-    if-eqz p0, :cond_2
+    sget-object p2, Ldi1;->ii:Ldi1;
 
     .line 48
     .line 49
-    iget-object p1, p2, Lcq1;->c:Ljava/lang/Object;
+    if-ne v0, p2, :cond_0
 
     .line 50
     .line 51
-    if-eqz p1, :cond_1
+    iget-object p2, p4, Lq41;->b:Ldz1;
 
     .line 52
     .line 53
-    const/4 p1, 0x1
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 54
-    goto :goto_1
-
     .line 55
-    :cond_1
-    const/4 p1, 0x0
-
     .line 56
-    :goto_1
-    invoke-virtual {p0, p1}, Landroid/view/View;->setEnabled(Z)V
+    invoke-static {p2}, Lkh;->ii(Ldz1;)I
 
     .line 57
     .line 58
     .line 59
-    :cond_2
+    move-result p2
+
+    .line 60
+    invoke-static {p3}, Lkh;->ii(Ldz1;)I
+
+    .line 61
+    .line 62
+    .line 63
+    move-result p3
+
+    .line 64
+    sub-int/2addr p2, p3
+
+    .line 65
+    invoke-static {p2}, Ljava/lang/Math;->abs(I)I
+
+    .line 66
+    .line 67
+    .line 68
+    move-result p2
+
+    .line 69
+    const/4 p3, 0x2
+
+    .line 70
+    if-ne p2, p3, :cond_0
+
+    .line 71
+    .line 72
+    const/4 p2, 0x1
+
+    .line 73
+    goto :goto_0
+
+    .line 74
+    :cond_0
+    const/4 p2, 0x0
+
+    .line 75
+    :goto_0
+    iput-boolean p2, p0, Lhf1;->h:Z
+
+    .line 76
+    .line 77
+    sget-object p2, Lb72;->a:Lb72;
+
+    .line 78
+    .line 79
+    invoke-virtual {p4}, Lq41;->toString()Ljava/lang/String;
+
+    .line 80
+    .line 81
+    .line 82
+    move-result-object p3
+
+    .line 83
+    invoke-virtual {p2, p1, p3}, Lb72;->c(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 84
+    .line 85
+    .line 86
+    move-result-object p1
+
+    .line 87
+    if-nez p1, :cond_1
+
+    .line 88
+    .line 89
+    invoke-virtual {p4}, Lq41;->toString()Ljava/lang/String;
+
+    .line 90
+    .line 91
+    .line 92
+    move-result-object p1
+
+    .line 93
+    :cond_1
+    iput-object p1, p0, Lhf1;->ii:Ljava/lang/String;
+
+    .line 94
+    .line 95
     return-void
 .end method

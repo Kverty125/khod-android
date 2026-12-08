@@ -1,36 +1,50 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class zl0 {
-    public static final zl0 c;
-    public static final zl0 d;
-    public static final zl0 e;
-    public static final zl0 f;
-    public static final /* synthetic */ zl0[] g;
-    public static final /* synthetic */ hd0 h;
+    public final int a;
+    public final int b;
+    public final am0 c;
+    public final l3 d;
+    public final g80 e;
 
-    static {
-        zl0 zl0Var = new zl0("OPENING", 0);
-        c = zl0Var;
-        zl0 zl0Var2 = new zl0("MIDDLEGAME", 1);
-        d = zl0Var2;
-        zl0 zl0Var3 = new zl0("ENDGAME", 2);
-        e = zl0Var3;
-        zl0 zl0Var4 = new zl0("UNKNOWN", 3);
-        f = zl0Var4;
-        zl0[] zl0VarArr = {zl0Var, zl0Var2, zl0Var3, zl0Var4};
-        g = zl0VarArr;
-        h = r40.qq(zl0VarArr);
+    public zl0(int i, int i2, am0 am0Var, l3 l3Var, g80 g80Var) {
+        am0Var.getClass();
+        this.a = i;
+        this.b = i2;
+        this.c = am0Var;
+        this.d = l3Var;
+        this.e = g80Var;
     }
 
-    public static zl0 valueOf(String str) {
-        return (zl0) Enum.valueOf(zl0.class, str);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof zl0)) {
+            return false;
+        }
+        zl0 zl0Var = (zl0) obj;
+        return this.a == zl0Var.a && this.b == zl0Var.b && this.c == zl0Var.c && zq0.a(this.d, zl0Var.d) && zq0.a(this.e, zl0Var.e);
     }
 
-    public static zl0[] values() {
-        return (zl0[]) g.clone();
+    public final int hashCode() {
+        int iHashCode = (this.c.hashCode() + vj0.d(this.b, Integer.hashCode(this.a) * 31, 31)) * 31;
+        l3 l3Var = this.d;
+        int iHashCode2 = (iHashCode + (l3Var == null ? 0 : l3Var.hashCode())) * 31;
+        g80 g80Var = this.e;
+        return iHashCode2 + (g80Var != null ? g80Var.hashCode() : 0);
+    }
+
+    public final String toString() {
+        StringBuilder sbRr = vj0.rr("Move(ply=", this.a, ", side=", this.b, ", phase=");
+        sbRr.append(this.c);
+        sbRr.append(", chess=");
+        sbRr.append(this.d);
+        sbRr.append(", draughts=");
+        sbRr.append(this.e);
+        sbRr.append(")");
+        return sbRr.toString();
     }
 }

@@ -1,78 +1,57 @@
 package defpackage;
 
-import java.util.Comparator;
+import java.util.LinkedHashSet;
+import java.util.List;
+import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class d62 implements Comparator {
-    public final /* synthetic */ byte a;
+public final class d62 {
+    public final y a;
+    public final Set b;
+    public final List c;
+    public final Long d;
 
-    public /* synthetic */ d62(byte b) {
-        this.a = b;
+    public d62(y yVar, Set set, List list, Long l) {
+        this.a = yVar;
+        this.b = set;
+        this.c = list;
+        this.d = l;
     }
 
-    @Override // java.util.Comparator
-    public final int compare(Object obj, Object obj2) {
-        Integer num;
-        switch (this.a) {
-            case 0:
-                gq1 gq1Var = ih.a;
-                return Integer.valueOf(Math.abs((ih.ii((py1) obj) << 1) - 7)).compareTo(Integer.valueOf(Math.abs((ih.ii((py1) obj2) << 1) - 7)));
-            case 1:
-                return y80.kk((Comparable) ((yg1) obj2).d, (Comparable) ((yg1) obj).d);
-            case 2:
-                Integer num2 = 0;
-                int iOrdinal = ((d82) obj).ordinal();
-                if (iOrdinal == 0) {
-                    num = num2;
-                } else if (iOrdinal == 1) {
-                    num = 2;
-                } else {
-                    if (iOrdinal != 2) {
-                        if (iOrdinal == 3) {
-                            num = 3;
-                        }
-                        m40.oo();
-                        return 0;
-                    }
-                    num = 1;
-                }
-                int iOrdinal2 = ((d82) obj2).ordinal();
-                if (iOrdinal2 != 0) {
-                    if (iOrdinal2 == 1) {
-                        num2 = 2;
-                    } else {
-                        if (iOrdinal2 != 2) {
-                            if (iOrdinal2 == 3) {
-                                num2 = 3;
-                            }
-                            m40.oo();
-                            return 0;
-                        }
-                        num2 = 1;
-                    }
-                }
-                return num.compareTo(num2);
-            case 3:
-                y92 y92Var = (y92) obj2;
-                y92 y92Var2 = (y92) obj;
-                return Integer.valueOf(y92Var.c - y92Var.d).compareTo(Integer.valueOf(y92Var2.c - y92Var2.d));
-            case 4:
-                return Integer.valueOf(((lb2) obj).a).compareTo(Integer.valueOf(((lb2) obj2).a));
-            case 5:
-                return Integer.valueOf(((lb2) obj).a).compareTo(Integer.valueOf(((lb2) obj2).a));
-            case 6:
-                return y80.kk((Double) ((yg1) obj2).d, (Double) ((yg1) obj).d);
-            case 7:
-                return Character.valueOf(((String) obj).charAt(1)).compareTo(Character.valueOf(((String) obj2).charAt(1)));
-            case 8:
-                return Double.valueOf(((xi2) obj).f()).compareTo(Double.valueOf(((xi2) obj2).f()));
-            case 9:
-                return Integer.valueOf(((ej2) obj2).c).compareTo(Integer.valueOf(((ej2) obj).c));
-            case 10:
-                return Integer.valueOf(((fj2) obj2).c).compareTo(Integer.valueOf(((fj2) obj).c));
-            default:
-                return Integer.valueOf(((gc0) obj).a).compareTo(Integer.valueOf(((gc0) obj2).a));
+    public static d62 a(d62 d62Var, LinkedHashSet linkedHashSet, List list, Long l, int i) {
+        y yVar = d62Var.a;
+        Set set = linkedHashSet;
+        if ((i & 2) != 0) {
+            set = d62Var.b;
         }
+        if ((i & 4) != 0) {
+            list = d62Var.c;
+        }
+        if ((i & 8) != 0) {
+            l = d62Var.d;
+        }
+        return new d62(yVar, set, list, l);
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof d62)) {
+            return false;
+        }
+        d62 d62Var = (d62) obj;
+        return this.a.equals(d62Var.a) && this.b.equals(d62Var.b) && this.c.equals(d62Var.c) && zq0.a(this.d, d62Var.d);
+    }
+
+    public final int hashCode() {
+        int iG = vj0.g((this.b.hashCode() + (this.a.hashCode() * 31)) * 31, 31, this.c);
+        Long l = this.d;
+        return iG + (l == null ? 0 : l.hashCode());
+    }
+
+    public final String toString() {
+        return "TeacherActivity(activity=" + this.a + ", assignees=" + this.b + ", classIds=" + this.c + ", exportedAt=" + this.d + ")";
     }
 }

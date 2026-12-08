@@ -3,9 +3,9 @@ package com.chess.assistant;
 import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
-import defpackage.rn0;
+import defpackage.sn0;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ReminderReceiver extends BroadcastReceiver {
     @Override // android.content.BroadcastReceiver
@@ -13,7 +13,7 @@ public final class ReminderReceiver extends BroadcastReceiver {
         context.getClass();
         intent.getClass();
         try {
-            rn0.h2(context);
+            sn0.h1(context);
         } catch (Throwable unused) {
         }
     }

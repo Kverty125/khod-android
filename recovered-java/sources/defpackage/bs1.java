@@ -1,24 +1,26 @@
 package defpackage;
 
-import java.util.ArrayList;
+import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class bs1 {
-    public final int a;
-    public final int b;
+    public final String a;
+    public final String b;
     public final int c;
     public final int d;
-    public final boolean e;
-    public final ArrayList f;
 
-    public bs1(int i, int i2, int i3, int i4, boolean z, ArrayList arrayList) {
-        this.a = i;
-        this.b = i2;
-        this.c = i3;
-        this.d = i4;
-        this.e = z;
-        this.f = arrayList;
+    public bs1(int i, int i2, String str, String str2) {
+        this.a = str;
+        this.b = str2;
+        this.c = i;
+        this.d = i2;
+    }
+
+    public final String a() {
+        String string = new JSONObject().put("format", 1).put("token", this.a).put("signature", this.b).put("depth", this.c).put("plies", this.d).toString();
+        string.getClass();
+        return string;
     }
 
     public final boolean equals(Object obj) {
@@ -29,20 +31,19 @@ public final class bs1 {
             return false;
         }
         bs1 bs1Var = (bs1) obj;
-        return this.a == bs1Var.a && this.b == bs1Var.b && this.c == bs1Var.c && this.d == bs1Var.d && this.e == bs1Var.e && this.f.equals(bs1Var.f);
+        return this.a.equals(bs1Var.a) && this.b.equals(bs1Var.b) && this.c == bs1Var.c && this.d == bs1Var.d;
     }
 
     public final int hashCode() {
-        return this.f.hashCode() + fy1.e(uj0.d(this.d, uj0.d(this.c, uj0.d(this.b, Integer.hashCode(this.a) * 31, 31), 31), 31), 31, this.e);
+        return Integer.hashCode(this.d) + vj0.d(this.c, vj0.f(this.a.hashCode() * 31, 31, this.b), 31);
     }
 
     public final String toString() {
-        StringBuilder sbRr = uj0.rr("Signals(goodSessions=", this.a, ", goodDays=", this.b, ", suggestions=");
-        fy1.uu(sbRr, this.c, ", autoPlayOk=", this.d, ", paid=");
-        sbRr.append(this.e);
-        sbRr.append(", troubles=");
-        sbRr.append(this.f);
-        sbRr.append(")");
-        return sbRr.toString();
+        StringBuilder sbSs = vj0.ss("ReviewGrant(token=", this.a, ", signature=", this.b, ", depth=");
+        sbSs.append(this.c);
+        sbSs.append(", plies=");
+        sbSs.append(this.d);
+        sbSs.append(")");
+        return sbSs.toString();
     }
 }

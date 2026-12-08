@@ -1,74 +1,141 @@
-.class public final synthetic Lds;
+.class public final Lds;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Landroid/view/ViewTreeObserver$OnScrollChangedListener;
+.implements Lsk0;
 
 
 # instance fields
-.field public final synthetic a:Lcq1;
+.field public final synthetic c:B
+
+.field public final synthetic d:Lji2;
+
+.field public final synthetic e:Ljava/net/HttpURLConnection;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcq1;)V
+.method public synthetic constructor <init>(Lji2;Ljava/net/HttpURLConnection;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p3, p0, Lds;->c:B
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lds;->a:Lcq1;
+    iput-object p1, p0, Lds;->d:Lji2;
 
+    .line 4
     .line 5
+    iput-object p2, p0, Lds;->e:Ljava/net/HttpURLConnection;
+
     .line 6
+    .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final onScrollChanged()V
-    .locals 0
+.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 3
 
     .line 1
-    iget-object p0, p0, Lds;->a:Lcq1;
+    iget-byte v0, p0, Lds;->c:B
 
     .line 2
     .line 3
-    iget-object p0, p0, Lcq1;->c:Ljava/lang/Object;
+    sget-object v1, Lqc2;->a:Lqc2;
 
     .line 4
     .line 5
-    if-eqz p0, :cond_0
+    iget-object v2, p0, Lds;->e:Ljava/net/HttpURLConnection;
 
     .line 6
     .line 7
-    check-cast p0, Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;
+    iget-object p0, p0, Lds;->d:Lji2;
 
     .line 8
     .line 9
-    invoke-interface {p0}, Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;->onGlobalLayout()V
+    packed-switch v0, :pswitch_data_0
 
     .line 10
     .line 11
     .line 12
-    return-void
+    check-cast p1, Ljava/lang/Throwable;
 
     .line 13
-    :cond_0
-    const-string p0, "onChange"
-
     .line 14
-    .line 15
-    invoke-static {p0}, Lyq0;->d2(Ljava/lang/String;)V
+    iget-object p0, p0, Lji2;->f:Ljava/lang/Object;
 
+    .line 15
     .line 16
+    check-cast p0, Ljava/util/concurrent/Executor;
+
     .line 17
     .line 18
-    const/4 p0, 0x0
+    new-instance p1, Lcs;
 
     .line 19
-    throw p0
+    .line 20
+    const/4 v0, 0x1
+
+    .line 21
+    invoke-direct {p1, v2, v0}, Lcs;-><init>(Ljava/net/HttpURLConnection;B)V
+
+    .line 22
+    .line 23
+    .line 24
+    invoke-interface {p0, p1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+
+    .line 25
+    .line 26
+    .line 27
+    return-object v1
+
+    .line 28
+    :pswitch_0
+    check-cast p1, Ljava/lang/Throwable;
+
+    .line 29
+    .line 30
+    iget-object p0, p0, Lji2;->f:Ljava/lang/Object;
+
+    .line 31
+    .line 32
+    check-cast p0, Ljava/util/concurrent/Executor;
+
+    .line 33
+    .line 34
+    new-instance p1, Lcs;
+
+    .line 35
+    .line 36
+    const/4 v0, 0x0
+
+    .line 37
+    invoke-direct {p1, v2, v0}, Lcs;-><init>(Ljava/net/HttpURLConnection;B)V
+
+    .line 38
+    .line 39
+    .line 40
+    invoke-interface {p0, p1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+
+    .line 41
+    .line 42
+    .line 43
+    return-object v1
+
+    .line 44
+    nop
+
+    .line 45
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

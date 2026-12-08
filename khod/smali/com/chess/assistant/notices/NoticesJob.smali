@@ -1,6 +1,6 @@
 .class public final Lcom/chess/assistant/notices/NoticesJob;
 .super Landroid/app/job/JobService;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # static fields
@@ -54,7 +54,7 @@
 
     .line 12
     .line 13
-    new-instance v3, Lg9;
+    new-instance v3, Li9;
 
     .line 14
     .line 15
@@ -62,7 +62,7 @@
 
     .line 16
     .line 17
-    invoke-direct {v3, v1, p0, p1, v4}, Lg9;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v3, v1, p0, p1, v4}, Li9;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 18
     .line 19

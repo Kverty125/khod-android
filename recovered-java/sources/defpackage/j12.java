@@ -1,89 +1,58 @@
 package defpackage;
 
-import com.aero.khod.R;
-import com.chess.assistant.play.StudyTreeActivity;
-import java.util.ArrayList;
-import java.util.List;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class j12 implements rk0 {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ StudyTreeActivity d;
+public final class j12 {
+    public final String a;
+    public final String b;
+    public final long c;
+    public final String d;
 
-    public /* synthetic */ j12(StudyTreeActivity studyTreeActivity, byte b) {
-        this.c = b;
-        this.d = studyTreeActivity;
+    public j12(long j, String str, String str2, String str3) {
+        str2.getClass();
+        this.a = str;
+        this.b = str2;
+        this.c = j;
+        this.d = str3;
+        if (fy.a.e(str)) {
+            int length = u02.K(str2).toString().length();
+            if (1 <= length && length < 41) {
+                for (int i = 0; i < str2.length(); i++) {
+                    if (!Character.isISOControl(str2.charAt(i))) {
+                    }
+                }
+                if (str3.length() <= 200) {
+                    return;
+                }
+            }
+            n40.qq("Bad name");
+            throw null;
+        }
+        n40.qq("Failed requirement.");
+        throw null;
     }
 
-    @Override // defpackage.rk0
-    public final Object h(Object obj) {
-        byte b = this.c;
-        zb2 zb2Var = zb2.a;
-        StudyTreeActivity studyTreeActivity = this.d;
-        switch (b) {
-            case 0:
-                i61 i61Var = (i61) obj;
-                int i = StudyTreeActivity.d2;
-                i61Var.getClass();
-                y52 y52Var = i61Var.g;
-                if (y52Var == null) {
-                    return null;
-                }
-                ArrayList arrayList = w62.a;
-                return w62.d(studyTreeActivity, y52Var, i61Var.a + 1);
-            case 1:
-                String str = (String) obj;
-                int i2 = StudyTreeActivity.d2;
-                str.getClass();
-                return wr.g(studyTreeActivity, str, str);
-            case 2:
-                lw0 lw0Var = (lw0) obj;
-                int i3 = StudyTreeActivity.d2;
-                lw0Var.getClass();
-                String str2 = lw0Var.a;
-                um0 um0Var = studyTreeActivity.a3;
-                if (um0Var == null) {
-                    yq0.d2("tree");
-                    throw null;
-                }
-                yg1 yg1VarIi = um0Var.ii(str2, studyTreeActivity.b0);
-                if (yg1VarIi == null) {
-                    studyTreeActivity.b0(R.string.tree_end_of_game);
-                    z51 z51Var = studyTreeActivity.b1;
-                    if (z51Var == null) {
-                        yq0.d2("board");
-                        throw null;
-                    }
-                    z51Var.h();
-                } else {
-                    Object obj2 = yg1VarIi.c;
-                    um0 um0Var2 = studyTreeActivity.a3;
-                    if (um0Var2 == null) {
-                        yq0.d2("tree");
-                        throw null;
-                    }
-                    if (yq0.a(obj2, um0Var2) || studyTreeActivity.a1((um0) obj2)) {
-                        studyTreeActivity.xx((List) yg1VarIi.d);
-                    } else {
-                        z51 z51Var2 = studyTreeActivity.b1;
-                        if (z51Var2 == null) {
-                            yq0.d2("board");
-                            throw null;
-                        }
-                        z51Var2.h();
-                    }
-                }
-                return zb2Var;
-            default:
-                int iIntValue = ((Integer) obj).intValue();
-                di diVar = studyTreeActivity.b2;
-                if (diVar != null) {
-                    diVar.c(iIntValue);
-                    return zb2Var;
-                }
-                yq0.d2("input");
-                throw null;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (!(obj instanceof j12)) {
+            return false;
+        }
+        j12 j12Var = (j12) obj;
+        return this.a.equals(j12Var.a) && zq0.a(this.b, j12Var.b) && this.c == j12Var.c && this.d.equals(j12Var.d);
+    }
+
+    public final int hashCode() {
+        return this.d.hashCode() + vj0.h(this.c, vj0.f(this.a.hashCode() * 31, 31, this.b), 31);
+    }
+
+    public final String toString() {
+        StringBuilder sbSs = vj0.ss("Student(id=", this.a, ", name=", this.b, ", createdAt=");
+        sbSs.append(this.c);
+        sbSs.append(", note=");
+        sbSs.append(this.d);
+        sbSs.append(")");
+        return sbSs.toString();
     }
 }

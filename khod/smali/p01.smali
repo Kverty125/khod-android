@@ -1,273 +1,75 @@
-.class public abstract Lp01;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final synthetic Lp01;
+.super Lel0;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Lhk0;
 
 
 # static fields
-.field public static final a:Lco0;
+.field public static final jj:Lp01;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 3
+    .locals 6
 
     .line 1
-    const-string v0, "kotlinx.coroutines.fast.service.loader"
+    new-instance v0, Lp01;
 
     .line 2
     .line 3
-    sget v1, Lg42;->a:I
+    const-string v4, "elapsedRealtime()J"
 
     .line 4
     .line 5
-    :try_start_0
-    invoke-static {v0}, Ljava/lang/System;->getProperty(Ljava/lang/String;)Ljava/lang/String;
-    :try_end_0
-    .catch Ljava/lang/SecurityException; {:try_start_0 .. :try_end_0} :catch_0
+    const/4 v5, 0x0
+
+    .line 6
+    const/4 v1, 0x0
+
+    .line 7
+    const-class v2, Landroid/os/SystemClock;
+
+    .line 8
+    .line 9
+    const-string v3, "elapsedRealtime"
+
+    .line 10
+    .line 11
+    invoke-direct/range {v0 .. v5}, Lel0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    .line 12
+    .line 13
+    .line 14
+    sput-object v0, Lp01;->jj:Lp01;
+
+    .line 15
+    .line 16
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Ljava/lang/Object;
+    .locals 2
+
+    .line 1
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-wide v0
+
+    .line 5
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
     .line 6
     .line 7
     .line 8
-    :catch_0
-    :try_start_1
-    new-instance v0, Lm3;
+    move-result-object p0
 
     .line 9
-    .line 10
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    .line 11
-    .line 12
-    .line 13
-    filled-new-array {v0}, [Lm3;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object v0
-
-    .line 17
-    invoke-static {v0}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
-
-    .line 18
-    .line 19
-    .line 20
-    move-result-object v0
-
-    .line 21
-    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object v0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 25
-    invoke-static {v0}, Lhv1;->g2(Ljava/util/Iterator;)Lfv1;
-
-    .line 26
-    .line 27
-    .line 28
-    move-result-object v0
-
-    .line 29
-    invoke-static {v0}, Lhv1;->h1(Lfv1;)Ljava/util/List;
-
-    .line 30
-    .line 31
-    .line 32
-    move-result-object v0
-
-    .line 33
-    invoke-interface {v0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
-
-    .line 34
-    .line 35
-    .line 36
-    move-result-object v0
-
-    .line 37
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 38
-    .line 39
-    .line 40
-    move-result v1
-
-    .line 41
-    if-nez v1, :cond_0
-
-    .line 42
-    .line 43
-    const/4 v0, 0x0
-
-    .line 44
-    goto :goto_0
-
-    .line 45
-    :cond_0
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    .line 46
-    .line 47
-    .line 48
-    move-result-object v1
-
-    .line 49
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 50
-    .line 51
-    .line 52
-    move-result v2
-
-    .line 53
-    if-eqz v2, :cond_2
-
-    .line 54
-    .line 55
-    move-object v2, v1
-
-    .line 56
-    check-cast v2, Lm3;
-
-    .line 57
-    .line 58
-    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 59
-    .line 60
-    .line 61
-    :cond_1
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    .line 62
-    .line 63
-    .line 64
-    move-result-object v2
-
-    .line 65
-    check-cast v2, Lm3;
-
-    .line 66
-    .line 67
-    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 68
-    .line 69
-    .line 70
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 71
-    .line 72
-    .line 73
-    move-result v2
-
-    .line 74
-    if-nez v2, :cond_1
-
-    .line 75
-    .line 76
-    :cond_2
-    move-object v0, v1
-
-    .line 77
-    :goto_0
-    check-cast v0, Lm3;
-
-    .line 78
-    .line 79
-    if-eqz v0, :cond_4
-
-    .line 80
-    .line 81
-    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
-
-    .line 82
-    .line 83
-    .line 84
-    move-result-object v0
-
-    .line 85
-    if-eqz v0, :cond_3
-
-    .line 86
-    .line 87
-    new-instance v1, Lco0;
-
-    .line 88
-    .line 89
-    invoke-static {v0}, Ldo0;->a(Landroid/os/Looper;)Landroid/os/Handler;
-
-    .line 90
-    .line 91
-    .line 92
-    move-result-object v0
-
-    .line 93
-    const/4 v2, 0x0
-
-    .line 94
-    invoke-direct {v1, v0, v2}, Lco0;-><init>(Landroid/os/Handler;Z)V
-
-    .line 95
-    .line 96
-    .line 97
-    sput-object v1, Lp01;->a:Lco0;
-
-    .line 98
-    .line 99
-    return-void
-
-    .line 100
-    :cond_3
-    const-string v0, "The main looper is not available"
-
-    .line 101
-    .line 102
-    invoke-static {v0}, Lm40;->f(Ljava/lang/String;)V
-
-    .line 103
-    .line 104
-    .line 105
-    return-void
-
-    .line 106
-    :cond_4
-    const-string v0, "Module with the Main dispatcher is missing. Add dependency providing the Main dispatcher, e.g. \'kotlinx-coroutines-android\' and ensure it has the same version as \'kotlinx-coroutines-core\'"
-
-    .line 107
-    .line 108
-    invoke-static {v0}, Lm40;->f(Ljava/lang/String;)V
-
-    .line 109
-    .line 110
-    .line 111
-    return-void
-
-    .line 112
-    :catchall_0
-    move-exception v0
-
-    .line 113
-    new-instance v1, Ljava/util/ServiceConfigurationError;
-
-    .line 114
-    .line 115
-    invoke-virtual {v0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
-
-    .line 116
-    .line 117
-    .line 118
-    move-result-object v2
-
-    .line 119
-    invoke-direct {v1, v2, v0}, Ljava/util/ServiceConfigurationError;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    .line 120
-    .line 121
-    .line 122
-    throw v1
+    return-object p0
 .end method

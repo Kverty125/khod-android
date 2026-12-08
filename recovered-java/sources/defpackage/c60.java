@@ -1,387 +1,261 @@
 package defpackage;
 
-import android.R;
-import android.content.ComponentName;
-import android.content.Context;
-import android.content.pm.PackageManager;
-import android.content.pm.ServiceInfo;
-import android.database.Cursor;
-import android.graphics.Bitmap;
-import android.graphics.BitmapShader;
-import android.graphics.Shader;
-import android.graphics.drawable.AnimationDrawable;
-import android.graphics.drawable.BitmapDrawable;
-import android.graphics.drawable.ClipDrawable;
-import android.graphics.drawable.Drawable;
-import android.graphics.drawable.LayerDrawable;
-import android.graphics.drawable.ShapeDrawable;
-import android.graphics.drawable.shapes.RoundRectShape;
-import android.os.Bundle;
-import android.os.Looper;
-import android.text.Spannable;
-import android.text.SpannableString;
-import android.util.AttributeSet;
-import android.view.Choreographer;
-import android.view.View;
-import android.view.ViewGroup;
-import android.widget.AbsSeekBar;
+import android.os.Build;
 import androidx.work.impl.WorkDatabase_Impl;
-import com.google.android.datatransport.cct.CctBackendFactory;
-import com.google.android.datatransport.runtime.backends.TransportBackendDiscovery;
-import com.google.android.material.bottomsheet.BottomSheetBehavior;
-import java.lang.reflect.InvocationTargetException;
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.HashMap;
-import java.util.Iterator;
-import java.util.LinkedHashMap;
-import java.util.List;
-import java.util.Map;
+import java.io.ByteArrayOutputStream;
+import java.io.ObjectOutputStream;
 import java.util.Set;
-import java.util.concurrent.atomic.AtomicInteger;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public class c60 implements va0, hd1, qd1 {
-    public static final int[] e = {R.attr.indeterminateDrawable, R.attr.progressDrawable};
-    public Object c;
-    public Object d;
+public final class c60 extends ix1 {
+    public final /* synthetic */ byte d;
 
-    public c60(byte b) {
-        switch (b) {
-            case 6:
-                this.c = new AtomicInteger(0);
-                this.d = new AtomicInteger(0);
-                break;
-            case 9:
-                this.c = new Object();
-                this.d = new LinkedHashMap();
-                break;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ c60(WorkDatabase_Impl workDatabase_Impl, byte b) {
+        super(workDatabase_Impl);
+        this.d = b;
+    }
+
+    @Override // defpackage.ix1
+    public final String b() {
+        switch (this.d) {
+            case 0:
+                return "INSERT OR IGNORE INTO `Dependency` (`work_spec_id`,`prerequisite_id`) VALUES (?,?)";
+            case 1:
+                return "INSERT OR REPLACE INTO `Preference` (`key`,`long_value`) VALUES (?,?)";
+            case 2:
+                return "INSERT OR REPLACE INTO `SystemIdInfo` (`work_spec_id`,`generation`,`system_id`) VALUES (?,?,?)";
+            case 3:
+                return "INSERT OR IGNORE INTO `WorkName` (`name`,`work_spec_id`) VALUES (?,?)";
+            case 4:
+                return "INSERT OR REPLACE INTO `WorkProgress` (`work_spec_id`,`progress`) VALUES (?,?)";
+            case 5:
+                return "INSERT OR IGNORE INTO `WorkSpec` (`id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`run_attempt_count`,`backoff_policy`,`backoff_delay_duration`,`last_enqueue_time`,`minimum_retention_duration`,`schedule_requested_at`,`run_in_foreground`,`out_of_quota_policy`,`period_count`,`generation`,`next_schedule_time_override`,`next_schedule_time_override_generation`,`stop_reason`,`required_network_type`,`requires_charging`,`requires_device_idle`,`requires_battery_not_low`,`requires_storage_not_low`,`trigger_content_update_delay`,`trigger_max_content_delay`,`content_uri_triggers`) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)";
             default:
-                this.c = Choreographer.getInstance();
-                this.d = Looper.myLooper();
-                break;
+                return "INSERT OR IGNORE INTO `WorkTag` (`tag`,`work_spec_id`) VALUES (?,?)";
         }
     }
 
-    @Override // defpackage.qd1
-    public final void a(bu2 bu2Var) {
-        xt2 xt2Var = (xt2) this.c;
-        z42 z42Var = (z42) this.d;
-        synchronized (xt2Var.f) {
-            xt2Var.e.remove(z42Var);
-        }
-    }
-
-    @Override // defpackage.va0
-    public final boolean b(CharSequence charSequence, int i, int i2, gb2 gb2Var) {
-        if ((gb2Var.c & 4) > 0) {
-            return true;
-        }
-        if (((cc2) this.c) == null) {
-            this.c = new cc2(charSequence instanceof Spannable ? (Spannable) charSequence : new SpannableString(charSequence));
-        }
-        ((z90) this.d).getClass();
-        ((cc2) this.c).setSpan(new hb2(gb2Var), i, i2, 33);
-        return true;
-    }
-
-    public final al2 c() {
-        Set set = (Set) this.d;
-        if (set != null) {
-            return new al2((String) this.c, set);
-        }
-        m40.f("Missing required properties: verdictOptOut");
-        return null;
-    }
-
-    public final boolean d(jh2 jh2Var) {
-        boolean zContainsKey;
-        synchronized (this.c) {
-            zContainsKey = ((LinkedHashMap) this.d).containsKey(jh2Var);
-        }
-        return zContainsKey;
-    }
-
-    /* JADX WARN: Code duplicated, block: B:36:0x0090  */
-    @Override // defpackage.hd1
-    public final xg2 e(View view, xg2 xg2Var) {
-        boolean z;
-        r9 r9Var = (r9) this.c;
-        xg xgVar = (xg) this.d;
-        int i = xgVar.a;
-        int i2 = xgVar.b;
-        int i3 = xgVar.c;
-        ug2 ug2Var = xg2Var.a;
-        lq0 lq0VarF = ug2Var.f(519);
-        lq0 lq0VarF2 = ug2Var.f(32);
-        BottomSheetBehavior bottomSheetBehavior = (BottomSheetBehavior) r9Var.b;
-        int i4 = lq0VarF.b;
-        int i5 = lq0VarF.c;
-        int i6 = lq0VarF.a;
-        bottomSheetBehavior.xx = i4;
-        boolean z2 = true;
-        boolean z3 = view.getLayoutDirection() == 1;
-        int paddingBottom = view.getPaddingBottom();
-        int paddingLeft = view.getPaddingLeft();
-        int paddingRight = view.getPaddingRight();
-        boolean z4 = bottomSheetBehavior.pp;
-        if (z4) {
-            int iA = xg2Var.a();
-            bottomSheetBehavior.ww = iA;
-            paddingBottom = iA + i3;
-        }
-        if (bottomSheetBehavior.qq) {
-            paddingLeft = (z3 ? i2 : i) + i6;
-        }
-        if (bottomSheetBehavior.rr) {
-            if (!z3) {
-                i = i2;
-            }
-            paddingRight = i + i5;
-        }
-        int i7 = paddingRight;
-        ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) view.getLayoutParams();
-        if (!bottomSheetBehavior.tt || marginLayoutParams.leftMargin == i6) {
-            z = false;
-        } else {
-            marginLayoutParams.leftMargin = i6;
-            z = true;
-        }
-        if (bottomSheetBehavior.uu && marginLayoutParams.rightMargin != i5) {
-            marginLayoutParams.rightMargin = i5;
-            z = true;
-        }
-        if (bottomSheetBehavior.vv) {
-            int i8 = marginLayoutParams.topMargin;
-            int i9 = lq0VarF.b;
-            if (i8 != i9) {
-                marginLayoutParams.topMargin = i9;
-            } else {
-                z2 = z;
-            }
-        } else {
-            z2 = z;
-        }
-        if (z2) {
-            view.setLayoutParams(marginLayoutParams);
-        }
-        view.setPadding(paddingLeft, view.getPaddingTop(), i7, paddingBottom);
-        boolean z5 = r9Var.a;
-        if (z5) {
-            bottomSheetBehavior.nn = lq0VarF2.d;
-        }
-        if (!z4 && !z5) {
-            return xg2Var;
-        }
-        bottomSheetBehavior.e1();
-        return xg2Var;
-    }
-
-    public final int f() {
-        return ((AtomicInteger) this.c).incrementAndGet();
-    }
-
-    public final CctBackendFactory g(String str) {
-        Bundle bundle;
-        ServiceInfo serviceInfo;
-        Map map = (Map) this.d;
-        if (map == null) {
-            Context context = (Context) this.c;
-            try {
-                PackageManager packageManager = context.getPackageManager();
-                bundle = (packageManager == null || (serviceInfo = packageManager.getServiceInfo(new ComponentName(context, (Class<?>) TransportBackendDiscovery.class), 128)) == null) ? null : serviceInfo.metaData;
-            } catch (PackageManager.NameNotFoundException unused) {
-            }
-            if (bundle == null) {
-                map = Collections.EMPTY_MAP;
-            } else {
-                HashMap map2 = new HashMap();
-                for (String str2 : bundle.keySet()) {
-                    Object obj = bundle.get(str2);
-                    if ((obj instanceof String) && str2.startsWith("backend:")) {
-                        for (String str3 : ((String) obj).split(",", -1)) {
-                            String strTrim = str3.trim();
-                            if (!strTrim.isEmpty()) {
-                                map2.put(strTrim, str2.substring(8));
+    public final void d(fk0 fk0Var, Object obj) throws Throwable {
+        int i;
+        int i2;
+        byte[] byteArray;
+        int i3 = 3;
+        switch (this.d) {
+            case 0:
+                b60 b60Var = (b60) obj;
+                fk0Var.jj(b60Var.a, 1);
+                String str = b60Var.b;
+                if (str == null) {
+                    fk0Var.c(2);
+                    return;
+                } else {
+                    fk0Var.jj(str, 2);
+                    return;
+                }
+            case 1:
+                ek1 ek1Var = (ek1) obj;
+                fk0Var.jj(ek1Var.a, 1);
+                fk0Var.d(ek1Var.b.longValue(), 2);
+                return;
+            case 2:
+                o42 o42Var = (o42) obj;
+                String str2 = o42Var.a;
+                if (str2 == null) {
+                    fk0Var.c(1);
+                } else {
+                    fk0Var.jj(str2, 1);
+                }
+                fk0Var.d(o42Var.b, 2);
+                fk0Var.d(o42Var.c, 3);
+                return;
+            case 3:
+                hi2 hi2Var = (hi2) obj;
+                fk0Var.jj(hi2Var.a, 1);
+                fk0Var.jj(hi2Var.b, 2);
+                return;
+            case 4:
+                throw new ClassCastException();
+            case 5:
+                oi2 oi2Var = (oi2) obj;
+                String str3 = oi2Var.a;
+                if (str3 == null) {
+                    fk0Var.c(1);
+                } else {
+                    fk0Var.jj(str3, 1);
+                }
+                fk0Var.d(yq0.d2(oi2Var.b), 2);
+                String str4 = oi2Var.c;
+                if (str4 == null) {
+                    fk0Var.c(3);
+                } else {
+                    fk0Var.jj(str4, 3);
+                }
+                String str5 = oi2Var.d;
+                if (str5 == null) {
+                    fk0Var.c(4);
+                } else {
+                    fk0Var.jj(str5, 4);
+                }
+                byte[] bArrB = p40.b(oi2Var.e);
+                if (bArrB == null) {
+                    fk0Var.c(5);
+                } else {
+                    fk0Var.ii(5, bArrB);
+                }
+                byte[] bArrB2 = p40.b(oi2Var.f);
+                if (bArrB2 == null) {
+                    fk0Var.c(6);
+                } else {
+                    fk0Var.ii(6, bArrB2);
+                }
+                fk0Var.d(oi2Var.g, 7);
+                fk0Var.d(oi2Var.h, 8);
+                fk0Var.d(oi2Var.ii, 9);
+                fk0Var.d(oi2Var.kk, 10);
+                int i4 = oi2Var.ll;
+                if (i4 == 0) {
+                    throw null;
+                }
+                int iA0 = ty1.a0(i4);
+                if (iA0 == 0) {
+                    i = 0;
+                } else {
+                    if (iA0 != 1) {
+                        n40.oo();
+                        return;
+                    }
+                    i = 1;
+                }
+                fk0Var.d(i, 11);
+                fk0Var.d(oi2Var.mm, 12);
+                fk0Var.d(oi2Var.nn, 13);
+                fk0Var.d(oi2Var.oo, 14);
+                fk0Var.d(oi2Var.pp, 15);
+                fk0Var.d(oi2Var.qq ? 1L : 0L, 16);
+                int i5 = oi2Var.rr;
+                if (i5 == 0) {
+                    throw null;
+                }
+                int iA1 = ty1.a0(i5);
+                if (iA1 == 0) {
+                    i2 = 0;
+                } else {
+                    if (iA1 != 1) {
+                        n40.oo();
+                        return;
+                    }
+                    i2 = 1;
+                }
+                fk0Var.d(i2, 17);
+                fk0Var.d(oi2Var.ss, 18);
+                fk0Var.d(oi2Var.tt, 19);
+                fk0Var.d(oi2Var.uu, 20);
+                fk0Var.d(oi2Var.vv, 21);
+                fk0Var.d(oi2Var.ww, 22);
+                d10 d10Var = oi2Var.jj;
+                if (d10Var == null) {
+                    fk0Var.c(23);
+                    fk0Var.c(24);
+                    fk0Var.c(25);
+                    fk0Var.c(26);
+                    fk0Var.c(27);
+                    fk0Var.c(28);
+                    fk0Var.c(29);
+                    fk0Var.c(30);
+                    return;
+                }
+                int i6 = d10Var.a;
+                if (i6 == 0) {
+                    throw null;
+                }
+                int iA2 = ty1.a0(i6);
+                if (iA2 == 0) {
+                    i3 = 0;
+                } else if (iA2 == 1) {
+                    i3 = 1;
+                } else if (iA2 == 2) {
+                    i3 = 2;
+                } else if (iA2 != 3) {
+                    if (iA2 == 4) {
+                        i3 = 4;
+                    } else {
+                        if (Build.VERSION.SDK_INT < 30 || i6 != 6) {
+                            throw new IllegalArgumentException("Could not convert " + vj0.zz(i6) + " to int");
+                        }
+                        i3 = 5;
+                    }
+                }
+                fk0Var.d(i3, 23);
+                fk0Var.d(d10Var.b ? 1L : 0L, 24);
+                fk0Var.d(d10Var.c ? 1L : 0L, 25);
+                fk0Var.d(d10Var.d ? 1L : 0L, 26);
+                fk0Var.d(d10Var.e ? 1L : 0L, 27);
+                fk0Var.d(d10Var.f, 28);
+                fk0Var.d(d10Var.g, 29);
+                Set<c10> set = d10Var.h;
+                if (set.isEmpty()) {
+                    byteArray = new byte[0];
+                } else {
+                    ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
+                    try {
+                        ObjectOutputStream objectOutputStream = new ObjectOutputStream(byteArrayOutputStream);
+                        try {
+                            objectOutputStream.writeInt(set.size());
+                            for (c10 c10Var : set) {
+                                objectOutputStream.writeUTF(c10Var.a.toString());
+                                objectOutputStream.writeBoolean(c10Var.b);
                             }
+                            objectOutputStream.close();
+                            byteArrayOutputStream.close();
+                            byteArray = byteArrayOutputStream.toByteArray();
+                            byteArray.getClass();
+                        } catch (Throwable th) {
+                            try {
+                                throw th;
+                            } catch (Throwable th2) {
+                                yr.h(objectOutputStream, th);
+                                throw th2;
+                            }
+                        }
+                    } catch (Throwable th3) {
+                        try {
+                            throw th3;
+                        } catch (Throwable th4) {
+                            yr.h(byteArrayOutputStream, th3);
+                            throw th4;
                         }
                     }
                 }
-                map = map2;
-            }
-            this.d = map;
-        }
-        String str4 = (String) map.get(str);
-        if (str4 == null) {
-            return null;
-        }
-        try {
-            return (CctBackendFactory) Class.forName(str4).asSubclass(CctBackendFactory.class).getDeclaredConstructor(null).newInstance(null);
-        } catch (ClassNotFoundException unused2) {
-            StringBuilder sb = new StringBuilder("Class ");
-            sb.append(str4);
-            sb.append(" is not found.");
-            return null;
-        } catch (IllegalAccessException unused3) {
-            StringBuilder sb2 = new StringBuilder("Could not instantiate ");
-            sb2.append(str4);
-            sb2.append(".");
-            return null;
-        } catch (InstantiationException unused4) {
-            StringBuilder sb3 = new StringBuilder("Could not instantiate ");
-            sb3.append(str4);
-            sb3.append(".");
-            return null;
-        } catch (NoSuchMethodException unused5) {
-            "Could not instantiate ".concat(str4);
-            return null;
-        } catch (InvocationTargetException unused6) {
-            "Could not instantiate ".concat(str4);
-            return null;
+                fk0Var.ii(30, byteArray);
+                return;
+            default:
+                qi2 qi2Var = (qi2) obj;
+                String str6 = qi2Var.a;
+                if (str6 == null) {
+                    fk0Var.c(1);
+                } else {
+                    fk0Var.jj(str6, 1);
+                }
+                String str7 = qi2Var.b;
+                if (str7 == null) {
+                    fk0Var.c(2);
+                    return;
+                } else {
+                    fk0Var.jj(str7, 2);
+                    return;
+                }
         }
     }
 
-    @Override // defpackage.va0
-    public final Object getResult() {
-        return (cc2) this.c;
-    }
-
-    public final ArrayList h(String str) {
-        WorkDatabase_Impl workDatabase_Impl = (WorkDatabase_Impl) this.c;
-        js1 js1VarF = js1.f("SELECT work_spec_id FROM dependency WHERE prerequisite_id=?", 1);
-        if (str == null) {
-            js1VarF.c(1);
-        } else {
-            js1VarF.jj(str, 1);
-        }
-        workDatabase_Impl.b();
-        Cursor cursorMm = workDatabase_Impl.mm(js1VarF);
+    public final void e(Object obj) {
+        fk0 fk0VarA = a();
         try {
-            ArrayList arrayList = new ArrayList(cursorMm.getCount());
-            while (cursorMm.moveToNext()) {
-                arrayList.add(cursorMm.isNull(0) ? null : cursorMm.getString(0));
-            }
-            return arrayList;
+            d(fk0VarA, obj);
+            fk0VarA.d.executeInsert();
         } finally {
-            cursorMm.close();
-            js1VarF.g();
+            c(fk0VarA);
         }
-    }
-
-    public void ii(AttributeSet attributeSet, int i) {
-        AbsSeekBar absSeekBar = (AbsSeekBar) this.c;
-        ph2 ph2VarE2 = ph2.e2(i, 0, absSeekBar.getContext(), attributeSet, e);
-        Drawable drawableA3 = ph2VarE2.a3(0);
-        if (drawableA3 != null) {
-            if (drawableA3 instanceof AnimationDrawable) {
-                AnimationDrawable animationDrawable = (AnimationDrawable) drawableA3;
-                int numberOfFrames = animationDrawable.getNumberOfFrames();
-                AnimationDrawable animationDrawable2 = new AnimationDrawable();
-                animationDrawable2.setOneShot(animationDrawable.isOneShot());
-                for (int i2 = 0; i2 < numberOfFrames; i2++) {
-                    Drawable drawableLl = ll(animationDrawable.getFrame(i2), true);
-                    drawableLl.setLevel(10000);
-                    animationDrawable2.addFrame(drawableLl, animationDrawable.getDuration(i2));
-                }
-                animationDrawable2.setLevel(10000);
-                drawableA3 = animationDrawable2;
-            }
-            absSeekBar.setIndeterminateDrawable(drawableA3);
-        }
-        Drawable drawableA4 = ph2VarE2.a3(1);
-        if (drawableA4 != null) {
-            absSeekBar.setProgressDrawable(ll(drawableA4, false));
-        }
-        ph2VarE2.f3();
-    }
-
-    public final bz1 jj(jh2 jh2Var) {
-        bz1 bz1Var;
-        synchronized (this.c) {
-            bz1Var = (bz1) ((LinkedHashMap) this.d).remove(jh2Var);
-        }
-        return bz1Var;
-    }
-
-    public final List kk(String str) {
-        List listK;
-        str.getClass();
-        synchronized (this.c) {
-            LinkedHashMap linkedHashMap = (LinkedHashMap) this.d;
-            LinkedHashMap linkedHashMap2 = new LinkedHashMap();
-            for (Map.Entry entry : linkedHashMap.entrySet()) {
-                if (yq0.a(((jh2) entry.getKey()).a, str)) {
-                    linkedHashMap2.put(entry.getKey(), entry.getValue());
-                }
-            }
-            Iterator it = linkedHashMap2.keySet().iterator();
-            while (it.hasNext()) {
-                ((LinkedHashMap) this.d).remove((jh2) it.next());
-            }
-            listK = ty.K(linkedHashMap2.values());
-        }
-        return listK;
-    }
-
-    public final Drawable ll(Drawable drawable, boolean z) {
-        if (!(drawable instanceof LayerDrawable)) {
-            if (!(drawable instanceof BitmapDrawable)) {
-                return drawable;
-            }
-            BitmapDrawable bitmapDrawable = (BitmapDrawable) drawable;
-            Bitmap bitmap = bitmapDrawable.getBitmap();
-            if (((Bitmap) this.d) == null) {
-                this.d = bitmap;
-            }
-            ShapeDrawable shapeDrawable = new ShapeDrawable(new RoundRectShape(new float[]{5.0f, 5.0f, 5.0f, 5.0f, 5.0f, 5.0f, 5.0f, 5.0f}, null, null));
-            shapeDrawable.getPaint().setShader(new BitmapShader(bitmap, Shader.TileMode.REPEAT, Shader.TileMode.CLAMP));
-            shapeDrawable.getPaint().setColorFilter(bitmapDrawable.getPaint().getColorFilter());
-            return z ? new ClipDrawable(shapeDrawable, 3, 1) : shapeDrawable;
-        }
-        LayerDrawable layerDrawable = (LayerDrawable) drawable;
-        int numberOfLayers = layerDrawable.getNumberOfLayers();
-        Drawable[] drawableArr = new Drawable[numberOfLayers];
-        for (int i = 0; i < numberOfLayers; i++) {
-            int id = layerDrawable.getId(i);
-            drawableArr[i] = ll(layerDrawable.getDrawable(i), id == 16908301 || id == 16908303);
-        }
-        LayerDrawable layerDrawable2 = new LayerDrawable(drawableArr);
-        for (int i2 = 0; i2 < numberOfLayers; i2++) {
-            layerDrawable2.setId(i2, layerDrawable.getId(i2));
-            layerDrawable2.setLayerGravity(i2, layerDrawable.getLayerGravity(i2));
-            layerDrawable2.setLayerWidth(i2, layerDrawable.getLayerWidth(i2));
-            layerDrawable2.setLayerHeight(i2, layerDrawable.getLayerHeight(i2));
-            layerDrawable2.setLayerInsetLeft(i2, layerDrawable.getLayerInsetLeft(i2));
-            layerDrawable2.setLayerInsetRight(i2, layerDrawable.getLayerInsetRight(i2));
-            layerDrawable2.setLayerInsetTop(i2, layerDrawable.getLayerInsetTop(i2));
-            layerDrawable2.setLayerInsetBottom(i2, layerDrawable.getLayerInsetBottom(i2));
-            layerDrawable2.setLayerInsetStart(i2, layerDrawable.getLayerInsetStart(i2));
-            layerDrawable2.setLayerInsetEnd(i2, layerDrawable.getLayerInsetEnd(i2));
-        }
-        return layerDrawable2;
-    }
-
-    public final bz1 mm(jh2 jh2Var) {
-        bz1 bz1Var;
-        synchronized (this.c) {
-            LinkedHashMap linkedHashMap = (LinkedHashMap) this.d;
-            Object bz1Var2 = linkedHashMap.get(jh2Var);
-            if (bz1Var2 == null) {
-                bz1Var2 = new bz1(jh2Var);
-                linkedHashMap.put(jh2Var, bz1Var2);
-            }
-            bz1Var = (bz1) bz1Var2;
-        }
-        return bz1Var;
-    }
-
-    public c60(AbsSeekBar absSeekBar) {
-        this.c = absSeekBar;
-    }
-
-    public /* synthetic */ c60(Object obj, Object obj2) {
-        this.c = obj;
-        this.d = obj2;
     }
 }

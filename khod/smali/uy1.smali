@@ -1,252 +1,49 @@
 .class public final Luy1;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Landroid/os/Parcelable;
-
-
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Luy1;",
-            ">;"
-        }
-    .end annotation
-.end field
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public c:I
+.field public final a:Ljava/lang/String;
 
-.field public d:I
+.field public final b:Ljava/lang/String;
 
-.field public e:[I
+.field public final c:Ljava/lang/String;
 
-.field public f:Z
+.field public final d:Lnt0;
+
+.field public final e:Z
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Ln0;
-
-    .line 2
-    .line 3
-    const/16 v1, 0xc
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ln0;-><init>(B)V
-
-    .line 6
-    .line 7
-    .line 8
-    sput-object v0, Luy1;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 9
-    .line 10
-    return-void
-.end method
-
-
-# virtual methods
-.method public final describeContents()I
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lnt0;Z)V
     .locals 0
 
     .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const-string v1, "FullSpanItem{mPosition="
-
     .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    iput-object p1, p0, Luy1;->a:Ljava/lang/String;
 
-    .line 6
-    .line 7
-    .line 8
-    iget v1, p0, Luy1;->c:I
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    const-string v1, ", mGapDir="
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    iget v1, p0, Luy1;->d:I
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 21
-    .line 22
-    .line 23
-    const-string v1, ", mHasUnwantedGapAfter="
-
-    .line 24
-    .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 26
-    .line 27
-    .line 28
-    iget-boolean v1, p0, Luy1;->f:Z
-
-    .line 29
-    .line 30
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    .line 31
-    .line 32
-    .line 33
-    const-string v1, ", mGapPerSpan="
-
-    .line 34
-    .line 35
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 36
-    .line 37
-    .line 38
-    iget-object p0, p0, Luy1;->e:[I
-
-    .line 39
-    .line 40
-    invoke-static {p0}, Ljava/util/Arrays;->toString([I)Ljava/lang/String;
-
-    .line 41
-    .line 42
-    .line 43
-    move-result-object p0
-
-    .line 44
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 45
-    .line 46
-    .line 47
-    const/16 p0, 0x7d
-
-    .line 48
-    .line 49
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 50
-    .line 51
-    .line 52
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 53
-    .line 54
-    .line 55
-    move-result-object p0
-
-    .line 56
-    return-object p0
-.end method
-
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 1
-
-    .line 1
-    iget p2, p0, Luy1;->c:I
-
-    .line 2
-    .line 3
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
-
-    .line 4
     .line 5
     .line 6
-    iget p2, p0, Luy1;->d:I
+    iput-object p2, p0, Luy1;->b:Ljava/lang/String;
 
     .line 7
     .line 8
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+    iput-object p3, p0, Luy1;->c:Ljava/lang/String;
 
     .line 9
     .line 10
+    iput-object p4, p0, Luy1;->d:Lnt0;
+
     .line 11
-    iget-boolean p2, p0, Luy1;->f:Z
-
     .line 12
+    iput-boolean p5, p0, Luy1;->e:Z
+
     .line 13
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
-
     .line 14
-    .line 15
-    .line 16
-    iget-object p2, p0, Luy1;->e:[I
-
-    .line 17
-    .line 18
-    if-eqz p2, :cond_0
-
-    .line 19
-    .line 20
-    array-length v0, p2
-
-    .line 21
-    if-lez v0, :cond_0
-
-    .line 22
-    .line 23
-    array-length p2, p2
-
-    .line 24
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
-
-    .line 25
-    .line 26
-    .line 27
-    iget-object p0, p0, Luy1;->e:[I
-
-    .line 28
-    .line 29
-    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeIntArray([I)V
-
-    .line 30
-    .line 31
-    .line 32
-    return-void
-
-    .line 33
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 34
-    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
-
-    .line 35
-    .line 36
-    .line 37
     return-void
 .end method

@@ -1,26 +1,31 @@
 .class public final Lnm0;
-.super Lqm0;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Lrm0;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final a:I
+.field public final a:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(I)V
+.method public constructor <init>(Ljava/lang/String;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
     .line 4
-    iput p1, p0, Lnm0;->a:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
     .line 6
+    .line 7
+    iput-object p1, p0, Lnm0;->a:Ljava/lang/String;
+
+    .line 8
+    .line 9
     return-void
 .end method
 
@@ -60,21 +65,29 @@
 
     .line 12
     .line 13
-    iget p0, p0, Lnm0;->a:I
+    iget-object p0, p0, Lnm0;->a:Ljava/lang/String;
 
     .line 14
     .line 15
-    iget p1, p1, Lnm0;->a:I
+    iget-object p1, p1, Lnm0;->a:Ljava/lang/String;
 
     .line 16
     .line 17
-    if-eq p0, p1, :cond_2
+    invoke-static {p0, p1}, Lzq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 18
     .line 19
+    .line 20
+    move-result p0
+
+    .line 21
+    if-nez p0, :cond_2
+
+    .line 22
+    .line 23
     return v2
 
-    .line 20
+    .line 24
     :cond_2
     return v0
 .end method
@@ -83,11 +96,11 @@
     .locals 0
 
     .line 1
-    iget p0, p0, Lnm0;->a:I
+    iget-object p0, p0, Lnm0;->a:Ljava/lang/String;
 
     .line 2
     .line 3
-    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
+    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
 
     .line 4
     .line 5
@@ -102,7 +115,7 @@
     .locals 2
 
     .line 1
-    const-string v0, "Nag(value="
+    const-string v0, "Comment(text="
 
     .line 2
     .line 3
@@ -110,11 +123,11 @@
 
     .line 4
     .line 5
-    iget p0, p0, Lnm0;->a:I
+    iget-object p0, p0, Lnm0;->a:Ljava/lang/String;
 
     .line 6
     .line 7
-    invoke-static {p0, v0, v1}, Lfy1;->kk(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, Lty1;->mm(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 8
     .line 9

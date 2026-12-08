@@ -1,127 +1,62 @@
 package defpackage;
 
-import java.security.KeyFactory;
-import java.security.MessageDigest;
-import java.security.NoSuchAlgorithmException;
-import java.security.PublicKey;
-import java.security.Signature;
-import java.security.spec.X509EncodedKeySpec;
-import java.util.Arrays;
-import java.util.Base64;
-import java.util.Collections;
-import java.util.Iterator;
-import java.util.List;
-import java.util.Map;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class lk1 {
-    public static final gq1 a = new gq1("^[0-9a-f]{64}$");
-    public static final gq1 b = new gq1("^\\d{1,16}$");
-    public static final Map c;
+public final class lk1 {
+    public final String a;
+    public final long b;
+    public final long c;
+    public final String d;
+    public final String e;
+    public final String f;
+    public final long g;
+    public final long h;
 
-    static {
-        Map mapSingletonMap = Collections.singletonMap("premium_monthly_chess", "subs");
-        mapSingletonMap.getClass();
-        c = mapSingletonMap;
-    }
-
-    public static yg1 a(List list) {
-        Object next;
-        Iterator it = c.entrySet().iterator();
-        do {
-            if (!it.hasNext()) {
-                next = null;
-                break;
-            }
-            next = it.next();
-        } while (!list.contains(((Map.Entry) next).getKey()));
-        Map.Entry entry = (Map.Entry) next;
-        if (entry != null) {
-            return new yg1(entry.getKey(), entry.getValue());
-        }
-        return null;
-    }
-
-    public static PublicKey b() {
-        try {
-            if (e02.m("MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEC8bcJE31G3eC1jvPOC6auiUwz7QKUQ5weO3cdP2rr1b8yR+QJuqPNUqzx4aX4Ih/AGXOKtijDzIbgmMlRAtC1A==")) {
-                return null;
-            }
-            return KeyFactory.getInstance("EC").generatePublic(new X509EncodedKeySpec(Base64.getDecoder().decode(e02.K("MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEC8bcJE31G3eC1jvPOC6auiUwz7QKUQ5weO3cdP2rr1b8yR+QJuqPNUqzx4aX4Ih/AGXOKtijDzIbgmMlRAtC1A==").toString())));
-        } catch (Exception unused) {
-            return null;
-        }
-    }
-
-    public static String c(String str) throws NoSuchAlgorithmException {
-        MessageDigest messageDigest = MessageDigest.getInstance("SHA-256");
-        byte[] bytes = str.getBytes(xr.a);
-        bytes.getClass();
-        byte[] bArrDigest = messageDigest.digest(bytes);
-        bArrDigest.getClass();
-        StringBuilder sb = new StringBuilder();
-        sb.append((CharSequence) "");
-        int i = 0;
-        for (byte b2 : bArrDigest) {
-            i++;
-            if (i > 1) {
-                sb.append((CharSequence) "");
-            }
-            sb.append((CharSequence) String.format("%02x", Arrays.copyOf(new Object[]{Byte.valueOf(b2)}, 1)));
-        }
-        sb.append((CharSequence) "");
-        return sb.toString();
-    }
-
-    public static boolean d(String str, String str2, PublicKey publicKey) {
-        if (publicKey == null || str.length() == 0 || str2.length() == 0) {
-            return false;
-        }
-        try {
-            Signature signature = Signature.getInstance("SHA256withECDSA");
-            signature.initVerify(publicKey);
-            byte[] bytes = str.getBytes(xr.a);
-            bytes.getClass();
-            signature.update(bytes);
-            return signature.verify(Base64.getDecoder().decode(str2));
-        } catch (Exception unused) {
-            return false;
-        }
-    }
-
-    /* JADX WARN: Code duplicated, block: B:21:0x00a2  */
-    public static kk1 e(String str, String str2, PublicKey publicKey, String str3, String str4) {
-        kk1 kk1Var;
+    public lk1(String str, long j, long j2, String str2, String str3, String str4, long j3, long j4) {
+        str.getClass();
+        str2.getClass();
         str3.getClass();
-        if (d(str, str2, publicKey)) {
-            List listX = e02.x(str, new char[]{'|'}, 0, 6);
-            if (listX.size() == 7 && yq0.a(listX.get(0), "chess-entitlement-v1")) {
-                List listSubList = listX.subList(1, 5);
-                String str5 = (String) listSubList.get(0);
-                String str6 = (String) listSubList.get(1);
-                String str7 = (String) listSubList.get(2);
-                String str8 = (String) listSubList.get(3);
-                String str9 = (String) listX.get(5);
-                String str10 = (String) listX.get(6);
-                gq1 gq1Var = a;
-                if (gq1Var.e(str5) && sv1.e1("0", "1").contains(str6)) {
-                    gq1 gq1Var2 = b;
-                    if (gq1Var2.e(str7) && gq1Var2.e(str8) && c.containsKey(str9) && gq1Var.e(str10)) {
-                        kk1Var = new kk1(Long.parseLong(str7), Long.parseLong(str8), str5, str9, str10, yq0.a(str6, "1"));
-                    } else {
-                        kk1Var = null;
-                    }
-                } else {
-                    kk1Var = null;
-                }
-            } else {
-                kk1Var = null;
-            }
-            if (kk1Var != null && yq0.a(kk1Var.a, str3) && yq0.a(kk1Var.f, str4)) {
-                return kk1Var;
-            }
+        str4.getClass();
+        this.a = str;
+        this.b = j;
+        this.c = j2;
+        this.d = str2;
+        this.e = str3;
+        this.f = str4;
+        this.g = j3;
+        this.h = j4;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        return null;
+        if (!(obj instanceof lk1)) {
+            return false;
+        }
+        lk1 lk1Var = (lk1) obj;
+        return zq0.a(this.a, lk1Var.a) && this.b == lk1Var.b && this.c == lk1Var.c && zq0.a(this.d, lk1Var.d) && zq0.a(this.e, lk1Var.e) && zq0.a(this.f, lk1Var.f) && this.g == lk1Var.g && this.h == lk1Var.h;
+    }
+
+    public final int hashCode() {
+        return Long.hashCode(this.h) + vj0.h(this.g, vj0.f(vj0.f(vj0.f(vj0.h(this.c, vj0.h(this.b, this.a.hashCode() * 31, 31), 31), 31, this.d), 31, this.e), 31, this.f), 31);
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("Grant(device=");
+        sb.append(this.a);
+        sb.append(", until=");
+        sb.append(this.b);
+        sb.append(", issuedAt=");
+        sb.append(this.c);
+        sb.append(", productId=");
+        vj0.vv(sb, this.d, ", purchase=", this.e, ", level=");
+        sb.append(this.f);
+        sb.append(", firstSeenAt=");
+        sb.append(this.g);
+        sb.append(", expiresAt=");
+        sb.append(this.h);
+        sb.append(")");
+        return sb.toString();
     }
 }

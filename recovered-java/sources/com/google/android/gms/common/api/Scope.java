@@ -5,20 +5,20 @@ import android.os.Parcelable;
 import android.text.TextUtils;
 import com.google.android.gms.common.internal.ReflectedParcelable;
 import defpackage.c1;
-import defpackage.m40;
-import defpackage.n0;
-import defpackage.wr;
+import defpackage.n40;
+import defpackage.o0;
+import defpackage.yr;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class Scope extends c1 implements ReflectedParcelable {
-    public static final Parcelable.Creator<Scope> CREATOR = new n0((byte) 20);
+    public static final Parcelable.Creator<Scope> CREATOR = new o0((byte) 20);
     public final int c;
     public final String d;
 
     public Scope(String str, int i) {
         if (TextUtils.isEmpty(str)) {
-            m40.qq("scopeUri must not be null or empty");
+            n40.qq("scopeUri must not be null or empty");
             throw null;
         }
         this.c = i;
@@ -45,10 +45,10 @@ public final class Scope extends c1 implements ReflectedParcelable {
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
-        int iG3 = wr.g3(parcel, 20293);
-        wr.g2(parcel, 1, 4);
+        int iG3 = yr.g3(parcel, 20293);
+        yr.g2(parcel, 1, 4);
         parcel.writeInt(this.c);
-        wr.f2(parcel, 2, this.d);
-        wr.h2(parcel, iG3);
+        yr.f2(parcel, 2, this.d);
+        yr.h2(parcel, iG3);
     }
 }

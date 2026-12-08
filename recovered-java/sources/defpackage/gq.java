@@ -1,31 +1,72 @@
 package defpackage;
 
-import java.util.concurrent.ThreadFactory;
+import com.chess.assistant.CaptureService;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class gq implements ThreadFactory {
-    public final /* synthetic */ byte a;
-    public final /* synthetic */ String b;
+public final /* synthetic */ class gq implements Runnable {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ CaptureService d;
 
-    public /* synthetic */ gq(String str, byte b) {
-        this.a = b;
-        this.b = str;
+    public /* synthetic */ gq(CaptureService captureService, byte b) {
+        this.c = b;
+        this.d = captureService;
     }
 
-    @Override // java.util.concurrent.ThreadFactory
-    public final Thread newThread(Runnable runnable) {
-        byte b = this.a;
-        String str = this.b;
+    @Override // java.lang.Runnable
+    public final void run() {
+        yk ykVar;
+        byte b = this.c;
+        CaptureService captureService = this.d;
         switch (b) {
             case 0:
-                Thread thread = new Thread(runnable, str);
-                thread.setUncaughtExceptionHandler(new hq());
-                return thread;
+                xg1 xg1Var = captureService.u4;
+                if (xg1Var != null) {
+                    int i = xg1.P;
+                    xg1Var.b(false);
+                }
+                xg1 xg1Var2 = captureService.u4;
+                if (xg1Var2 != null) {
+                    xg1Var2.c();
+                }
+                break;
+            case 1:
+                xg1 xg1Var3 = captureService.u4;
+                if (xg1Var3 != null) {
+                    int i2 = xg1.P;
+                    xg1Var3.b(false);
+                }
+                xg1 xg1Var4 = captureService.u4;
+                if (xg1Var4 != null) {
+                    xg1Var4.c();
+                }
+                break;
+            case 2:
+                xg1 xg1Var5 = captureService.u4;
+                if (xg1Var5 != null) {
+                    int i3 = xg1.P;
+                    xg1Var5.b(false);
+                }
+                break;
+            case 3:
+                xg1 xg1Var6 = captureService.u4;
+                if (xg1Var6 != null) {
+                    int i4 = xg1.P;
+                    xg1Var6.b(false);
+                }
+                break;
+            case 4:
+                if (!captureService.y && (ykVar = captureService.d5) != null) {
+                    ykVar.zz();
+                    break;
+                }
+                break;
             default:
-                Thread thread2 = new Thread(runnable, str);
-                thread2.setPriority(10);
-                return thread2;
+                xg1 xg1Var7 = captureService.u4;
+                if (xg1Var7 != null) {
+                    xg1Var7.b(true);
+                }
+                break;
         }
     }
 }

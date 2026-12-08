@@ -1,305 +1,390 @@
-.class public final enum Lx91;
-.super Ljava/lang/Enum;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-
-# static fields
-.field public static final enum d:Lx91;
-
-.field public static final enum e:Lx91;
-
-.field public static final enum f:Lx91;
-
-.field public static final enum g:Lx91;
-
-.field public static final enum h:Lx91;
-
-.field public static final enum ii:Lx91;
-
-.field public static final synthetic jj:[Lx91;
-
-.field public static final synthetic kk:Lhd0;
+.class public final Lx91;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final c:Ljava/lang/String;
+.field public a:J
+
+.field public b:Llw0;
+
+.field public c:Ljava/lang/String;
+
+.field public d:Z
+
+.field public e:Z
+
+.field public final f:Ljava/util/ArrayList;
+
+.field public final g:Ljava/util/HashMap;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 9
+.method public constructor <init>()V
+    .locals 1
 
     .line 1
-    new-instance v0, Lx91;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const/4 v1, 0x0
-
     .line 4
-    const-string v2, "offlineHintsOn"
+    invoke-static {}, Ljava/util/UUID;->randomUUID()Ljava/util/UUID;
 
     .line 5
     .line 6
-    const-string v3, "HINTS"
-
     .line 7
+    move-result-object v0
+
     .line 8
-    invoke-direct {v0, v1, v3, v2}, Lx91;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v0}, Ljava/util/UUID;->toString()Ljava/lang/String;
 
     .line 9
     .line 10
     .line 11
-    sput-object v0, Lx91;->d:Lx91;
+    move-result-object v0
 
     .line 12
-    .line 13
-    new-instance v1, Lx91;
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 13
     .line 14
     .line 15
-    const/4 v2, 0x1
+    iput-object v0, p0, Lx91;->c:Ljava/lang/String;
 
     .line 16
-    const-string v3, "offlinePositionAnalysisOn"
-
     .line 17
+    const/4 v0, 0x1
+
     .line 18
-    const-string v4, "POSITION"
+    iput-boolean v0, p0, Lx91;->e:Z
 
     .line 19
     .line 20
-    invoke-direct {v1, v2, v4, v3}, Lx91;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+    new-instance v0, Ljava/util/ArrayList;
 
     .line 21
     .line 22
-    .line 23
-    sput-object v1, Lx91;->e:Lx91;
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
+    .line 23
     .line 24
     .line 25
-    new-instance v2, Lx91;
+    iput-object v0, p0, Lx91;->f:Ljava/util/ArrayList;
 
     .line 26
     .line 27
-    const/4 v3, 0x2
+    new-instance v0, Ljava/util/HashMap;
 
     .line 28
-    const-string v4, "offlineMoveReviewOn"
-
     .line 29
-    .line 30
-    const-string v5, "MOVE_REVIEW"
+    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
 
+    .line 30
     .line 31
     .line 32
-    invoke-direct {v2, v3, v5, v4}, Lx91;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+    iput-object v0, p0, Lx91;->g:Ljava/util/HashMap;
 
     .line 33
     .line 34
-    .line 35
-    sput-object v2, Lx91;->f:Lx91;
-
-    .line 36
-    .line 37
-    new-instance v3, Lx91;
-
-    .line 38
-    .line 39
-    const/4 v4, 0x3
-
-    .line 40
-    const-string v5, "offlineEngineLines"
-
-    .line 41
-    .line 42
-    const-string v6, "ENGINE_LINES"
-
-    .line 43
-    .line 44
-    invoke-direct {v3, v4, v6, v5}, Lx91;-><init>(ILjava/lang/String;Ljava/lang/String;)V
-
-    .line 45
-    .line 46
-    .line 47
-    sput-object v3, Lx91;->g:Lx91;
-
-    .line 48
-    .line 49
-    new-instance v4, Lx91;
-
-    .line 50
-    .line 51
-    const/4 v5, 0x4
-
-    .line 52
-    const-string v6, "offlineMoveMarks"
-
-    .line 53
-    .line 54
-    const-string v7, "MOVE_MARKS"
-
-    .line 55
-    .line 56
-    invoke-direct {v4, v5, v7, v6}, Lx91;-><init>(ILjava/lang/String;Ljava/lang/String;)V
-
-    .line 57
-    .line 58
-    .line 59
-    sput-object v4, Lx91;->h:Lx91;
-
-    .line 60
-    .line 61
-    new-instance v5, Lx91;
-
-    .line 62
-    .line 63
-    const/4 v6, 0x5
-
-    .line 64
-    const-string v7, "offlineTeacherOn"
-
-    .line 65
-    .line 66
-    const-string v8, "TEACHER"
-
-    .line 67
-    .line 68
-    invoke-direct {v5, v6, v8, v7}, Lx91;-><init>(ILjava/lang/String;Ljava/lang/String;)V
-
-    .line 69
-    .line 70
-    .line 71
-    sput-object v5, Lx91;->ii:Lx91;
-
-    .line 72
-    .line 73
-    filled-new-array/range {v0 .. v5}, [Lx91;
-
-    .line 74
-    .line 75
-    .line 76
-    move-result-object v0
-
-    .line 77
-    sput-object v0, Lx91;->jj:[Lx91;
-
-    .line 78
-    .line 79
-    new-instance v1, Lhd0;
-
-    .line 80
-    .line 81
-    invoke-direct {v1, v0}, Lhd0;-><init>([Ljava/lang/Enum;)V
-
-    .line 82
-    .line 83
-    .line 84
-    sput-object v1, Lx91;->kk:Lhd0;
-
-    .line 85
-    .line 86
     return-void
 .end method
 
-.method public constructor <init>(ILjava/lang/String;Ljava/lang/String;)V
-    .locals 0
+.method public static b(Ll80;Ll80;)Z
+    .locals 2
 
     .line 1
-    invoke-direct {p0, p2, p1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    iget-boolean v0, p0, Ll80;->c:Z
 
     .line 2
     .line 3
-    .line 4
-    iput-object p3, p0, Lx91;->c:Ljava/lang/String;
-
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public static valueOf(Ljava/lang/String;)Lx91;
-    .locals 1
-
-    .line 1
-    const-class v0, Lx91;
-
-    .line 2
-    .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    iget-boolean v1, p1, Ll80;->c:Z
 
     .line 4
     .line 5
-    .line 6
-    move-result-object p0
+    if-ne v0, v1, :cond_0
 
+    .line 6
     .line 7
-    check-cast p0, Lx91;
+    iget-object p0, p0, Ll80;->b:[I
 
     .line 8
     .line 9
-    return-object p0
-.end method
+    iget-object p1, p1, Ll80;->b:[I
 
-.method public static values()[Lx91;
-    .locals 1
+    .line 10
+    .line 11
+    invoke-static {p0, p1}, Ljava/util/Arrays;->equals([I[I)Z
 
-    .line 1
-    sget-object v0, Lx91;->jj:[Lx91;
+    .line 12
+    .line 13
+    .line 14
+    move-result p0
 
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+    .line 15
+    if-eqz p0, :cond_0
 
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
+    .line 16
+    .line 17
+    const/4 p0, 0x1
 
-    .line 7
-    check-cast v0, [Lx91;
+    .line 18
+    return p0
 
-    .line 8
-    .line 9
-    return-object v0
+    .line 19
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 20
+    return p0
 .end method
 
 
 # virtual methods
-.method public final a(Landroid/content/SharedPreferences;)Z
-    .locals 1
+.method public final declared-synchronized a()V
+    .locals 4
 
     .line 1
-    sget-object v0, Lx91;->h:Lx91;
+    monitor-enter p0
 
     .line 2
+    :try_start_0
+    iget-wide v0, p0, Lx91;->a:J
+
     .line 3
-    if-ne p0, v0, :cond_0
-
     .line 4
-    .line 5
-    const/4 v0, 0x1
+    const-wide/16 v2, 0x1
 
+    .line 5
     .line 6
-    goto :goto_0
+    add-long/2addr v0, v2
 
     .line 7
-    :cond_0
-    const/4 v0, 0x0
+    iput-wide v0, p0, Lx91;->a:J
 
     .line 8
-    :goto_0
-    iget-object p0, p0, Lx91;->c:Ljava/lang/String;
-
     .line 9
+    const/4 v0, 0x0
+
     .line 10
-    invoke-interface {p1, p0, v0}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+    iput-object v0, p0, Lx91;->b:Llw0;
 
     .line 11
     .line 12
+    const/4 v0, 0x0
+
     .line 13
-    move-result p0
+    iput-boolean v0, p0, Lx91;->d:Z
 
     .line 14
-    return p0
+    .line 15
+    const/4 v0, 0x1
+
+    .line 16
+    iput-boolean v0, p0, Lx91;->e:Z
+
+    .line 17
+    .line 18
+    iget-object v0, p0, Lx91;->f:Ljava/util/ArrayList;
+
+    .line 19
+    .line 20
+    invoke-virtual {v0}, Ljava/util/ArrayList;->clear()V
+
+    .line 21
+    .line 22
+    .line 23
+    iget-object v0, p0, Lx91;->g:Ljava/util/HashMap;
+
+    .line 24
+    .line 25
+    invoke-virtual {v0}, Ljava/util/HashMap;->clear()V
+
+    .line 26
+    .line 27
+    .line 28
+    invoke-static {}, Ljava/util/UUID;->randomUUID()Ljava/util/UUID;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object v0
+
+    .line 32
+    invoke-virtual {v0}, Ljava/util/UUID;->toString()Ljava/lang/String;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object v0
+
+    .line 36
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 37
+    .line 38
+    .line 39
+    iput-object v0, p0, Lx91;->c:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 40
+    .line 41
+    monitor-exit p0
+
+    .line 42
+    return-void
+
+    .line 43
+    :goto_0
+    :try_start_1
+    monitor-exit p0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 44
+    throw v0
+
+    .line 45
+    :catchall_0
+    move-exception v0
+
+    .line 46
+    goto :goto_0
+.end method
+
+.method public final c(Ll80;Z)V
+    .locals 5
+
+    .line 1
+    iget-object v0, p1, Ll80;->a:Lm80;
+
+    .line 2
+    .line 3
+    iget-wide v1, p0, Lx91;->a:J
+
+    .line 4
+    .line 5
+    const-wide/16 v3, 0x1
+
+    .line 6
+    .line 7
+    add-long/2addr v1, v3
+
+    .line 8
+    iput-wide v1, p0, Lx91;->a:J
+
+    .line 9
+    .line 10
+    const/4 v1, 0x1
+
+    .line 11
+    if-nez p2, :cond_0
+
+    .line 12
+    .line 13
+    invoke-static {v0}, Ls40;->f2(Lm80;)Ll80;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p2
+
+    .line 17
+    invoke-static {p1, p2}, Lx91;->b(Ll80;Ll80;)Z
+
+    .line 18
+    .line 19
+    .line 20
+    move-result p2
+
+    .line 21
+    if-nez p2, :cond_0
+
+    .line 22
+    .line 23
+    const/4 p2, 0x0
+
+    .line 24
+    goto :goto_0
+
+    .line 25
+    :cond_0
+    move p2, v1
+
+    .line 26
+    :goto_0
+    iput-boolean p2, p0, Lx91;->d:Z
+
+    .line 27
+    .line 28
+    iput-boolean v1, p0, Lx91;->e:Z
+
+    .line 29
+    .line 30
+    new-instance p2, Llw0;
+
+    .line 31
+    .line 32
+    invoke-virtual {p1}, Ll80;->f()Ll80;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object p1
+
+    .line 36
+    invoke-direct {p2, p1, v0}, Llw0;-><init>(Ll80;Lm80;)V
+
+    .line 37
+    .line 38
+    .line 39
+    iput-object p2, p0, Lx91;->b:Llw0;
+
+    .line 40
+    .line 41
+    iget-object p1, p0, Lx91;->f:Ljava/util/ArrayList;
+
+    .line 42
+    .line 43
+    invoke-virtual {p1}, Ljava/util/ArrayList;->clear()V
+
+    .line 44
+    .line 45
+    .line 46
+    iget-object p1, p0, Lx91;->g:Ljava/util/HashMap;
+
+    .line 47
+    .line 48
+    invoke-virtual {p1}, Ljava/util/HashMap;->clear()V
+
+    .line 49
+    .line 50
+    .line 51
+    invoke-static {}, Ljava/util/UUID;->randomUUID()Ljava/util/UUID;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object p1
+
+    .line 55
+    invoke-virtual {p1}, Ljava/util/UUID;->toString()Ljava/lang/String;
+
+    .line 56
+    .line 57
+    .line 58
+    move-result-object p1
+
+    .line 59
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 60
+    .line 61
+    .line 62
+    iput-object p1, p0, Lx91;->c:Ljava/lang/String;
+
+    .line 63
+    .line 64
+    return-void
 .end method

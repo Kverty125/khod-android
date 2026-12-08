@@ -1,138 +1,162 @@
 .class public final synthetic Ljz0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Landroid/view/View$OnClickListener;
+.implements Landroid/view/View$OnLayoutChangeListener;
 
 
 # instance fields
-.field public final synthetic c:Lyp1;
+.field public final synthetic a:B
 
-.field public final synthetic d:Lcq1;
-
-.field public final synthetic e:Z
-
-.field public final synthetic f:Lcom/chess/assistant/MainActivity;
-
-.field public final synthetic g:Lel0;
-
-.field public final synthetic h:Z
+.field public final synthetic b:Lcom/chess/assistant/MainActivity;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lyp1;Lcq1;ZLcom/chess/assistant/MainActivity;Lel0;Z)V
+.method public synthetic constructor <init>(Lcom/chess/assistant/MainActivity;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p2, p0, Ljz0;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Ljz0;->b:Lcom/chess/assistant/MainActivity;
+
     .line 4
-    iput-object p1, p0, Ljz0;->c:Lyp1;
-
     .line 5
-    .line 6
-    iput-object p2, p0, Ljz0;->d:Lcq1;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    iput-boolean p3, p0, Ljz0;->e:Z
-
-    .line 9
-    .line 10
-    iput-object p4, p0, Ljz0;->f:Lcom/chess/assistant/MainActivity;
-
-    .line 11
-    .line 12
-    iput-object p5, p0, Ljz0;->g:Lel0;
-
-    .line 13
-    .line 14
-    iput-boolean p6, p0, Ljz0;->h:Z
-
-    .line 15
-    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 2
+.method public final onLayoutChange(Landroid/view/View;IIIIIIII)V
+    .locals 0
 
     .line 1
-    sget-object p1, Lcom/chess/assistant/MainActivity;->J:Ljava/util/LinkedHashMap;
+    iget-byte p1, p0, Ljz0;->a:B
 
     .line 2
     .line 3
-    const/4 p1, 0x1
+    iget-object p0, p0, Ljz0;->b:Lcom/chess/assistant/MainActivity;
 
     .line 4
-    iget-object v0, p0, Ljz0;->c:Lyp1;
-
     .line 5
-    .line 6
-    iput-boolean p1, v0, Lyp1;->c:Z
+    packed-switch p1, :pswitch_data_0
 
+    .line 6
     .line 7
     .line 8
-    iget-object p1, p0, Ljz0;->d:Lcq1;
+    invoke-static {p0}, Lcom/chess/assistant/MainActivity;->G(Lcom/chess/assistant/MainActivity;)V
 
     .line 9
     .line 10
-    iget-object p1, p1, Lcq1;->c:Ljava/lang/Object;
-
     .line 11
+    return-void
+
     .line 12
-    check-cast p1, Landroid/app/Dialog;
+    :pswitch_0
+    invoke-static {p0}, Lcom/chess/assistant/MainActivity;->H(Lcom/chess/assistant/MainActivity;)V
 
     .line 13
     .line 14
-    if-eqz p1, :cond_0
-
     .line 15
-    .line 16
-    invoke-virtual {p1}, Landroid/app/Dialog;->dismiss()V
+    invoke-static {p0}, Lcom/chess/assistant/MainActivity;->G(Lcom/chess/assistant/MainActivity;)V
 
+    .line 16
     .line 17
     .line 18
+    return-void
+
     .line 19
-    :cond_0
-    iget-boolean p1, p0, Ljz0;->e:Z
+    :pswitch_1
+    iget-boolean p1, p0, Lcom/chess/assistant/MainActivity;->A:Z
 
     .line 20
     .line 21
-    iget-object v0, p0, Ljz0;->f:Lcom/chess/assistant/MainActivity;
+    if-eqz p1, :cond_1
 
     .line 22
     .line 23
-    iget-object v1, p0, Ljz0;->g:Lel0;
+    iget-boolean p1, p0, Lcom/chess/assistant/MainActivity;->F:Z
 
     .line 24
     .line 25
-    if-eqz p1, :cond_1
+    if-nez p1, :cond_1
 
     .line 26
     .line 27
-    invoke-virtual {v0, v1}, Lcom/chess/assistant/MainActivity;->of(Lel0;)V
+    const/4 p1, 0x1
 
     .line 28
+    iput-boolean p1, p0, Lcom/chess/assistant/MainActivity;->F:Z
+
     .line 29
     .line 30
-    return-void
+    iget-object p1, p0, Lcom/chess/assistant/MainActivity;->a1:Ll0;
 
     .line 31
-    :cond_1
-    iget-boolean p0, p0, Ljz0;->h:Z
-
     .line 32
-    .line 33
-    invoke-virtual {v0, v1, p0}, Lcom/chess/assistant/MainActivity;->or(Lel0;Z)V
+    if-eqz p1, :cond_0
 
+    .line 33
     .line 34
+    iget-object p1, p1, Ll0;->a:Landroidx/coordinatorlayout/widget/CoordinatorLayout;
+
     .line 35
     .line 36
+    new-instance p2, Lyy0;
+
+    .line 37
+    .line 38
+    const/4 p3, 0x2
+
+    .line 39
+    invoke-direct {p2, p0, p3}, Lyy0;-><init>(Lcom/chess/assistant/MainActivity;B)V
+
+    .line 40
+    .line 41
+    .line 42
+    invoke-virtual {p1, p2}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+
+    .line 43
+    .line 44
+    .line 45
+    goto :goto_0
+
+    .line 46
+    :cond_0
+    const-string p0, "binding"
+
+    .line 47
+    .line 48
+    invoke-static {p0}, Lzq0;->d2(Ljava/lang/String;)V
+
+    .line 49
+    .line 50
+    .line 51
+    const/4 p0, 0x0
+
+    .line 52
+    throw p0
+
+    .line 53
+    :cond_1
+    :goto_0
     return-void
+
+    .line 54
+    nop
+
+    .line 55
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

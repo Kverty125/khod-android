@@ -1,7 +1,27 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public interface kb {
-    void setAutoSizeTextTypeUniformWithConfiguration(int i, int i2, int i3, int i4);
+public final class kb {
+    public short a;
+    public short b;
+    public float c;
+    public long d;
+    public long e;
+    public long f;
+    public float g;
+    public int h;
+
+    public final float a(long j) {
+        long j2 = this.d;
+        if (j < j2) {
+            return 0.0f;
+        }
+        long j3 = this.f;
+        if (j3 < 0 || j < j3) {
+            return qv0.b((j - j2) / this.a, 0.0f, 1.0f) * 0.5f;
+        }
+        float f = this.g;
+        return (qv0.b((j - j3) / this.h, 0.0f, 1.0f) * f) + (1.0f - f);
+    }
 }

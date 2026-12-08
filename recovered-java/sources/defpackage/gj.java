@@ -1,53 +1,17 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class gj {
-    public final boolean a;
-    public final boolean b;
-    public final boolean c;
+public final /* synthetic */ class gj extends el0 implements wk0 {
+    public static final gj jj = new gj(2, hj.class, "createSegment", "createSegment(JLkotlinx/coroutines/channels/ChannelSegment;)Lkotlinx/coroutines/channels/ChannelSegment;", 1);
 
-    public gj(boolean z, boolean z2, boolean z3) {
-        this.a = z;
-        this.b = z2;
-        this.c = z3;
-    }
-
-    public static gj a(gj gjVar, boolean z, boolean z2, boolean z3, int i) {
-        if ((i & 1) != 0) {
-            z = gjVar.a;
-        }
-        if ((i & 2) != 0) {
-            z2 = gjVar.b;
-        }
-        if ((i & 4) != 0) {
-            z3 = gjVar.c;
-        }
-        gjVar.getClass();
-        return new gj(z, z2, z3);
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof gj)) {
-            return false;
-        }
-        gj gjVar = (gj) obj;
-        return this.a == gjVar.a && this.b == gjVar.b && this.c == gjVar.c;
-    }
-
-    public final int hashCode() {
-        return Boolean.hashCode(this.c) + fy1.e(Boolean.hashCode(this.a) * 31, 31, this.b);
-    }
-
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("BuildOptions(game=");
-        sb.append(this.a);
-        sb.append(", finalPosition=");
-        sb.append(this.b);
-        sb.append(", findLastMove=");
-        return fy1.qq(sb, this.c, ")");
+    @Override // defpackage.wk0
+    public final Object g(Object obj, Object obj2) {
+        long jLongValue = ((Number) obj).longValue();
+        xr xrVar = (xr) obj2;
+        xr xrVar2 = hj.a;
+        fj fjVar = xrVar.g;
+        fjVar.getClass();
+        return new xr(jLongValue, xrVar, fjVar, 0);
     }
 }

@@ -1,130 +1,188 @@
-.class public final synthetic Lto0;
+.class public abstract Lto0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Landroid/view/View$OnLayoutChangeListener;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# instance fields
-.field public final synthetic a:F
-
-.field public final synthetic b:Landroid/view/View;
+# static fields
+.field public static final a:Ljava/util/List;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroid/view/View;F)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 8
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-string v6, "about"
 
     .line 2
     .line 3
-    .line 4
-    iput p2, p0, Lto0;->a:F
-
-    .line 5
-    .line 6
-    iput-object p1, p0, Lto0;->b:Landroid/view/View;
-
-    .line 7
-    .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final onLayoutChange(Landroid/view/View;IIIIIIII)V
-    .locals 0
-
-    .line 1
-    sub-int/2addr p4, p2
-
-    .line 2
-    sub-int/2addr p8, p6
-
-    .line 3
-    if-eq p4, p8, :cond_0
+    const-string v7, "discord"
 
     .line 4
     .line 5
-    int-to-float p2, p4
+    const-string v0, "help_appearance"
 
     .line 6
-    const/4 p3, 0x0
-
     .line 7
-    const/high16 p4, 0x3f800000    # 1.0f
+    const-string v1, "backup"
 
     .line 8
     .line 9
-    iget p5, p0, Lto0;->a:F
+    const-string v2, "plans"
 
     .line 10
     .line 11
-    invoke-static {p5, p3, p4}, Lv41;->ii(FFF)F
+    const-string v3, "classroom"
 
     .line 12
     .line 13
-    .line 14
-    move-result p3
+    const-string v4, "reminder"
 
+    .line 14
     .line 15
-    mul-float/2addr p3, p2
+    const-string v5, "theme"
 
     .line 16
-    float-to-int p2, p3
-
     .line 17
-    iget-object p0, p0, Lto0;->b:Landroid/view/View;
+    filled-new-array/range {v0 .. v7}, [Ljava/lang/String;
 
     .line 18
     .line 19
-    invoke-virtual {p0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
     .line 20
+    move-result-object v0
+
     .line 21
+    invoke-static {v0}, Lvy;->h3([Ljava/lang/Object;)Ljava/util/List;
+
     .line 22
-    move-result-object p3
-
     .line 23
-    invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 24
+    new-instance v0, Lso0;
+
     .line 25
     .line 26
-    check-cast p3, Landroid/widget/FrameLayout$LayoutParams;
+    const v1, 0x7f1205db
 
     .line 27
     .line 28
-    iput p2, p3, Landroid/widget/FrameLayout$LayoutParams;->width:I
-
     .line 29
-    .line 30
-    invoke-virtual {p0, p3}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+    const v2, 0x7f0800e2
 
+    .line 30
     .line 31
     .line 32
+    const-string v3, "help_appearance"
+
     .line 33
-    new-instance p2, Ly;
-
     .line 34
-    .line 35
-    const/16 p3, 0x18
+    const v4, 0x7f12050c
 
+    .line 35
     .line 36
     .line 37
-    invoke-direct {p2, p0, p3}, Ly;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v0, v3, v4, v1, v2}, Lso0;-><init>(Ljava/lang/String;III)V
 
     .line 38
     .line 39
     .line 40
-    invoke-virtual {p1, p2}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+    new-instance v1, Lso0;
 
     .line 41
     .line 42
+    const-string v2, "reminder"
+
     .line 43
-    :cond_0
+    .line 44
+    const v3, 0x7f1206b4
+
+    .line 45
+    .line 46
+    .line 47
+    const v4, 0x7f1206b3
+
+    .line 48
+    .line 49
+    .line 50
+    const v5, 0x7f0800d2
+
+    .line 51
+    .line 52
+    .line 53
+    invoke-direct {v1, v2, v3, v4, v5}, Lso0;-><init>(Ljava/lang/String;III)V
+
+    .line 54
+    .line 55
+    .line 56
+    new-instance v2, Lso0;
+
+    .line 57
+    .line 58
+    const v3, 0x7f12032b
+
+    .line 59
+    .line 60
+    .line 61
+    const v4, 0x7f1205d8
+
+    .line 62
+    .line 63
+    .line 64
+    const-string v6, "about"
+
+    .line 65
+    .line 66
+    invoke-direct {v2, v6, v3, v4, v5}, Lso0;-><init>(Ljava/lang/String;III)V
+
+    .line 67
+    .line 68
+    .line 69
+    new-instance v3, Lso0;
+
+    .line 70
+    .line 71
+    const v4, 0x7f12026c
+
+    .line 72
+    .line 73
+    .line 74
+    const v5, 0x7f0800c6
+
+    .line 75
+    .line 76
+    .line 77
+    const-string v6, "discord"
+
+    .line 78
+    .line 79
+    const v7, 0x7f12026b
+
+    .line 80
+    .line 81
+    .line 82
+    invoke-direct {v3, v6, v7, v4, v5}, Lso0;-><init>(Ljava/lang/String;III)V
+
+    .line 83
+    .line 84
+    .line 85
+    filled-new-array {v0, v1, v2, v3}, [Lso0;
+
+    .line 86
+    .line 87
+    .line 88
+    move-result-object v0
+
+    .line 89
+    invoke-static {v0}, Lvy;->h3([Ljava/lang/Object;)Ljava/util/List;
+
+    .line 90
+    .line 91
+    .line 92
+    move-result-object v0
+
+    .line 93
+    sput-object v0, Lto0;->a:Ljava/util/List;
+
+    .line 94
+    .line 95
     return-void
 .end method

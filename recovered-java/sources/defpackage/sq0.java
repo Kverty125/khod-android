@@ -1,45 +1,52 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import java.util.Iterator;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class sq0 extends qq0 {
-    public static final sq0 f = new sq0(1, 0, 1);
+public final class sq0 implements Iterator, es0 {
+    public final int c;
+    public final int d;
+    public boolean e;
+    public int f;
 
-    public final Comparable b() {
-        return Integer.valueOf(this.d);
-    }
-
-    public final Comparable c() {
-        return Integer.valueOf(this.c);
-    }
-
-    @Override // defpackage.qq0
-    public final boolean equals(Object obj) {
-        if (!(obj instanceof sq0)) {
-            return false;
+    public sq0(int i, int i2, int i3) {
+        this.c = i3;
+        this.d = i2;
+        boolean z = false;
+        if (i3 <= 0 ? i >= i2 : i <= i2) {
+            z = true;
         }
-        if (isEmpty() && ((sq0) obj).isEmpty()) {
-            return true;
+        this.e = z;
+        this.f = z ? i : i2;
+    }
+
+    @Override // java.util.Iterator
+    public final boolean hasNext() {
+        return this.e;
+    }
+
+    @Override // java.util.Iterator
+    public final /* bridge */ /* synthetic */ Object next() {
+        return Integer.valueOf(nextInt());
+    }
+
+    public final int nextInt() {
+        int i = this.f;
+        if (i != this.d) {
+            this.f = this.c + i;
+            return i;
         }
-        sq0 sq0Var = (sq0) obj;
-        return this.c == sq0Var.c && this.d == sq0Var.d;
-    }
-
-    @Override // defpackage.qq0
-    public final int hashCode() {
-        if (isEmpty()) {
-            return -1;
+        if (this.e) {
+            this.e = false;
+            return i;
         }
-        return (this.c * 31) + this.d;
+        n40.kk();
+        return 0;
     }
 
-    @Override // defpackage.qq0
-    public final boolean isEmpty() {
-        return this.c > this.d;
-    }
-
-    @Override // defpackage.qq0
-    public final String toString() {
-        return this.c + ".." + this.d;
+    @Override // java.util.Iterator
+    public final void remove() {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
     }
 }

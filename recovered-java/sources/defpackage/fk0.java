@@ -1,20 +1,18 @@
 package defpackage;
 
-import java.util.ArrayList;
-import java.util.concurrent.Executor;
+import android.database.sqlite.SQLiteStatement;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class fk0 {
-    public final Executor a;
-    public final Object b;
-    public boolean c;
-    public final ArrayList d;
+public final class fk0 extends ek0 implements t32 {
+    public final SQLiteStatement d;
 
-    public fk0(Executor executor, uz uzVar) {
-        executor.getClass();
-        this.a = executor;
-        this.b = new Object();
-        this.d = new ArrayList();
+    public fk0(SQLiteStatement sQLiteStatement) {
+        super(sQLiteStatement);
+        this.d = sQLiteStatement;
+    }
+
+    public final int a() {
+        return this.d.executeUpdateDelete();
     }
 }

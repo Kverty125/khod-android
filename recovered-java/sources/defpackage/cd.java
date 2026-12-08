@@ -1,27 +1,16 @@
 package defpackage;
 
-import android.view.ViewConfiguration;
+import java.util.LinkedHashSet;
+import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class cd {
-    public final fd a;
-    public final p9 b;
-    public final w c;
-    public final ep d;
-    public final float e;
-    public float f;
-    public float g;
-    public int h;
-    public int ii;
-    public boolean jj;
+    public static final Set c = zv1.e1(p62.q, p62.r, p62.i1, p62.i0, p62.i3, p62.we, p62.an, p62.in, p62.p);
+    public final LinkedHashSet a = new LinkedHashSet();
+    public int b;
 
-    public cd(fd fdVar, p9 p9Var, w wVar, ep epVar) {
-        fdVar.getClass();
-        this.a = fdVar;
-        this.b = p9Var;
-        this.c = wVar;
-        this.d = epVar;
-        this.e = ViewConfiguration.get(fdVar.getContext()).getScaledTouchSlop();
+    public final synchronized boolean a(String str, boolean z, boolean z2) {
+        return !this.a.contains(str) || (z && z2);
     }
 }

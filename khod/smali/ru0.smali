@@ -1,231 +1,189 @@
-.class public final enum Lru0;
-.super Ljava/lang/Enum;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final Lru0;
+.super Lr20;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Ls50;
 
 
 # static fields
-.field public static final enum c:Lru0;
+.field public static final synthetic jj:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
 
-.field public static final enum d:Lru0;
+.field public static final synthetic kk:J
 
-.field public static final enum e:Lru0;
 
-.field public static final enum f:Lru0;
+# instance fields
+.field public final e:Lr20;
 
-.field public static final enum g:Lru0;
+.field public final f:I
 
-.field public static final enum h:Lru0;
+.field public final synthetic g:Ls50;
 
-.field public static final enum ii:Lru0;
+.field public final h:Lsx0;
 
-.field public static final enum jj:Lru0;
+.field public final ii:Ljava/lang/Object;
 
-.field public static final synthetic kk:[Lru0;
-
-.field public static final synthetic ll:Lhd0;
+.field private volatile synthetic runningWorkers$volatile:I
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 10
-
-    .line 1
-    new-instance v0, Lru0;
-
-    .line 2
-    .line 3
-    const-string v1, "REFUTATION"
-
-    .line 4
-    .line 5
-    const/4 v2, 0x0
-
-    .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 7
-    .line 8
-    .line 9
-    sput-object v0, Lru0;->c:Lru0;
-
-    .line 10
-    .line 11
-    new-instance v1, Lru0;
-
-    .line 12
-    .line 13
-    const-string v2, "THREAT"
-
-    .line 14
-    .line 15
-    const/4 v3, 0x1
-
-    .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 17
-    .line 18
-    .line 19
-    sput-object v1, Lru0;->d:Lru0;
-
-    .line 20
-    .line 21
-    new-instance v2, Lru0;
-
-    .line 22
-    .line 23
-    const-string v3, "SOLUTION"
-
-    .line 24
-    .line 25
-    const/4 v4, 0x2
-
-    .line 26
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 27
-    .line 28
-    .line 29
-    sput-object v2, Lru0;->e:Lru0;
-
-    .line 30
-    .line 31
-    new-instance v3, Lru0;
-
-    .line 32
-    .line 33
-    const-string v4, "MISSED"
-
-    .line 34
-    .line 35
-    const/4 v5, 0x3
-
-    .line 36
-    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 37
-    .line 38
-    .line 39
-    sput-object v3, Lru0;->f:Lru0;
-
-    .line 40
-    .line 41
-    new-instance v4, Lru0;
-
-    .line 42
-    .line 43
-    const-string v5, "DEFENSE"
-
-    .line 44
-    .line 45
-    const/4 v6, 0x4
-
-    .line 46
-    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 47
-    .line 48
-    .line 49
-    sput-object v4, Lru0;->g:Lru0;
-
-    .line 50
-    .line 51
-    new-instance v5, Lru0;
-
-    .line 52
-    .line 53
-    const-string v6, "SECOND"
-
-    .line 54
-    .line 55
-    const/4 v7, 0x5
-
-    .line 56
-    invoke-direct {v5, v6, v7}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 57
-    .line 58
-    .line 59
-    sput-object v5, Lru0;->h:Lru0;
-
-    .line 60
-    .line 61
-    new-instance v6, Lru0;
-
-    .line 62
-    .line 63
-    const-string v7, "CONTINUATION"
-
-    .line 64
-    .line 65
-    const/4 v8, 0x6
-
-    .line 66
-    invoke-direct {v6, v7, v8}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 67
-    .line 68
-    .line 69
-    sput-object v6, Lru0;->ii:Lru0;
-
-    .line 70
-    .line 71
-    new-instance v7, Lru0;
-
-    .line 72
-    .line 73
-    const-string v8, "BETTER"
-
-    .line 74
-    .line 75
-    const/4 v9, 0x7
-
-    .line 76
-    invoke-direct {v7, v8, v9}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 77
-    .line 78
-    .line 79
-    sput-object v7, Lru0;->jj:Lru0;
-
-    .line 80
-    .line 81
-    filled-new-array/range {v0 .. v7}, [Lru0;
-
-    .line 82
-    .line 83
-    .line 84
-    move-result-object v0
-
-    .line 85
-    sput-object v0, Lru0;->kk:[Lru0;
-
-    .line 86
-    .line 87
-    invoke-static {v0}, Lr40;->qq([Ljava/lang/Enum;)Lhd0;
-
-    .line 88
-    .line 89
-    .line 90
-    move-result-object v0
-
-    .line 91
-    sput-object v0, Lru0;->ll:Lhd0;
-
-    .line 92
-    .line 93
-    return-void
-.end method
-
-.method public static valueOf(Ljava/lang/String;)Lru0;
-    .locals 1
+    .locals 3
 
     .line 1
     const-class v0, Lru0;
 
     .line 2
     .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    const-string v1, "runningWorkers$volatile"
+
+    .line 4
+    .line 5
+    invoke-static {v0, v1}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v2
+
+    .line 9
+    sput-object v2, Lru0;->jj:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
+
+    .line 10
+    .line 11
+    sget-object v2, Ll9;->a:Lsun/misc/Unsafe;
+
+    .line 12
+    .line 13
+    invoke-virtual {v0, v1}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v0
+
+    .line 17
+    invoke-virtual {v2, v0}, Lsun/misc/Unsafe;->objectFieldOffset(Ljava/lang/reflect/Field;)J
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-wide v0
+
+    .line 21
+    sput-wide v0, Lru0;->kk:J
+
+    .line 22
+    .line 23
+    return-void
+.end method
+
+.method public constructor <init>(Lr20;I)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lr20;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lru0;->e:Lr20;
+
+    .line 5
+    .line 6
+    iput p2, p0, Lru0;->f:I
+
+    .line 7
+    .line 8
+    instance-of p2, p1, Ls50;
+
+    .line 9
+    .line 10
+    if-eqz p2, :cond_0
+
+    .line 11
+    .line 12
+    check-cast p1, Ls50;
+
+    .line 13
+    .line 14
+    goto :goto_0
+
+    .line 15
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 16
+    :goto_0
+    if-nez p1, :cond_1
+
+    .line 17
+    .line 18
+    sget-object p1, Lw40;->a:Ls50;
+
+    .line 19
+    .line 20
+    :cond_1
+    iput-object p1, p0, Lru0;->g:Ls50;
+
+    .line 21
+    .line 22
+    new-instance p1, Lsx0;
+
+    .line 23
+    .line 24
+    invoke-direct {p1}, Lsx0;-><init>()V
+
+    .line 25
+    .line 26
+    .line 27
+    iput-object p1, p0, Lru0;->h:Lsx0;
+
+    .line 28
+    .line 29
+    new-instance p1, Ljava/lang/Object;
+
+    .line 30
+    .line 31
+    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
+
+    .line 32
+    .line 33
+    .line 34
+    iput-object p1, p0, Lru0;->ii:Ljava/lang/Object;
+
+    .line 35
+    .line 36
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(JLhn;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lru0;->g:Ls50;
+
+    .line 2
+    .line 3
+    invoke-interface {p0, p1, p2, p3}, Ls50;->a(JLhn;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final e(JLjava/lang/Runnable;Ln20;)Lg70;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lru0;->g:Ls50;
+
+    .line 2
+    .line 3
+    invoke-interface {p0, p1, p2, p3, p4}, Ls50;->e(JLjava/lang/Runnable;Ln20;)Lg70;
 
     .line 4
     .line 5
@@ -233,22 +191,199 @@
     move-result-object p0
 
     .line 7
-    check-cast p0, Lru0;
-
-    .line 8
-    .line 9
     return-object p0
 .end method
 
-.method public static values()[Lru0;
-    .locals 1
+.method public final mm(Ln20;Ljava/lang/Runnable;)V
+    .locals 2
 
     .line 1
-    sget-object v0, Lru0;->kk:[Lru0;
+    iget-object p1, p0, Lru0;->h:Lsx0;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+    invoke-virtual {p1, p2}, Lsx0;->a(Ljava/lang/Runnable;)Z
+
+    .line 4
+    .line 5
+    .line 6
+    sget-object p1, Ll9;->a:Lsun/misc/Unsafe;
+
+    .line 7
+    .line 8
+    sget-wide v0, Lru0;->kk:J
+
+    .line 9
+    .line 10
+    invoke-virtual {p1, p0, v0, v1}, Lsun/misc/Unsafe;->getIntVolatile(Ljava/lang/Object;J)I
+
+    .line 11
+    .line 12
+    .line 13
+    move-result p1
+
+    .line 14
+    iget p2, p0, Lru0;->f:I
+
+    .line 15
+    .line 16
+    if-ge p1, p2, :cond_0
+
+    .line 17
+    .line 18
+    invoke-virtual {p0}, Lru0;->qq()Z
+
+    .line 19
+    .line 20
+    .line 21
+    move-result p1
+
+    .line 22
+    if-eqz p1, :cond_0
+
+    .line 23
+    .line 24
+    invoke-virtual {p0}, Lru0;->pp()Ljava/lang/Runnable;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object p1
+
+    .line 28
+    if-eqz p1, :cond_0
+
+    .line 29
+    .line 30
+    new-instance p2, Ltp2;
+
+    .line 31
+    .line 32
+    const/16 v0, 0x8
+
+    .line 33
+    .line 34
+    const/4 v1, 0x0
+
+    .line 35
+    invoke-direct {p2, p0, p1, v0, v1}, Ltp2;-><init>(Ljava/lang/Object;Ljava/lang/Object;BZ)V
+
+    .line 36
+    .line 37
+    .line 38
+    iget-object p1, p0, Lru0;->e:Lr20;
+
+    .line 39
+    .line 40
+    invoke-virtual {p1, p0, p2}, Lr20;->mm(Ln20;Ljava/lang/Runnable;)V
+
+    .line 41
+    .line 42
+    .line 43
+    :cond_0
+    return-void
+.end method
+
+.method public final nn(Ln20;Ljava/lang/Runnable;)V
+    .locals 2
+
+    .line 1
+    iget-object p1, p0, Lru0;->h:Lsx0;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1, p2}, Lsx0;->a(Ljava/lang/Runnable;)Z
+
+    .line 4
+    .line 5
+    .line 6
+    sget-object p1, Ll9;->a:Lsun/misc/Unsafe;
+
+    .line 7
+    .line 8
+    sget-wide v0, Lru0;->kk:J
+
+    .line 9
+    .line 10
+    invoke-virtual {p1, p0, v0, v1}, Lsun/misc/Unsafe;->getIntVolatile(Ljava/lang/Object;J)I
+
+    .line 11
+    .line 12
+    .line 13
+    move-result p1
+
+    .line 14
+    iget p2, p0, Lru0;->f:I
+
+    .line 15
+    .line 16
+    if-ge p1, p2, :cond_0
+
+    .line 17
+    .line 18
+    invoke-virtual {p0}, Lru0;->qq()Z
+
+    .line 19
+    .line 20
+    .line 21
+    move-result p1
+
+    .line 22
+    if-eqz p1, :cond_0
+
+    .line 23
+    .line 24
+    invoke-virtual {p0}, Lru0;->pp()Ljava/lang/Runnable;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object p1
+
+    .line 28
+    if-eqz p1, :cond_0
+
+    .line 29
+    .line 30
+    new-instance p2, Ltp2;
+
+    .line 31
+    .line 32
+    const/16 v0, 0x8
+
+    .line 33
+    .line 34
+    const/4 v1, 0x0
+
+    .line 35
+    invoke-direct {p2, p0, p1, v0, v1}, Ltp2;-><init>(Ljava/lang/Object;Ljava/lang/Object;BZ)V
+
+    .line 36
+    .line 37
+    .line 38
+    iget-object p1, p0, Lru0;->e:Lr20;
+
+    .line 39
+    .line 40
+    invoke-virtual {p1, p0, p2}, Lr20;->nn(Ln20;Ljava/lang/Runnable;)V
+
+    .line 41
+    .line 42
+    .line 43
+    :cond_0
+    return-void
+.end method
+
+.method public final pp()Ljava/lang/Runnable;
+    .locals 3
+
+    .line 1
+    :goto_0
+    iget-object v0, p0, Lru0;->h:Lsx0;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lsx0;->d()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -256,9 +391,162 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, [Lru0;
+    check-cast v0, Ljava/lang/Runnable;
 
     .line 8
     .line 9
+    if-nez v0, :cond_1
+
+    .line 10
+    .line 11
+    iget-object v0, p0, Lru0;->ii:Ljava/lang/Object;
+
+    .line 12
+    .line 13
+    monitor-enter v0
+
+    .line 14
+    :try_start_0
+    sget-object v1, Lru0;->jj:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
+
+    .line 15
+    .line 16
+    invoke-virtual {v1, p0}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->decrementAndGet(Ljava/lang/Object;)I
+
+    .line 17
+    .line 18
+    .line 19
+    iget-object v2, p0, Lru0;->h:Lsx0;
+
+    .line 20
+    .line 21
+    invoke-virtual {v2}, Lsx0;->c()I
+
+    .line 22
+    .line 23
+    .line 24
+    move-result v2
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 25
+    if-nez v2, :cond_0
+
+    .line 26
+    .line 27
+    monitor-exit v0
+
+    .line 28
+    const/4 p0, 0x0
+
+    .line 29
+    return-object p0
+
+    .line 30
+    :cond_0
+    :try_start_1
+    invoke-virtual {v1, p0}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->incrementAndGet(Ljava/lang/Object;)I
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 31
+    .line 32
+    .line 33
+    monitor-exit v0
+
+    .line 34
+    goto :goto_0
+
+    .line 35
+    :catchall_0
+    move-exception p0
+
+    .line 36
+    monitor-exit v0
+
+    .line 37
+    throw p0
+
+    .line 38
+    :cond_1
     return-object v0
+.end method
+
+.method public final qq()Z
+    .locals 5
+
+    .line 1
+    iget-object v0, p0, Lru0;->ii:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    monitor-enter v0
+
+    .line 4
+    :try_start_0
+    sget-object v1, Lru0;->jj:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
+
+    .line 5
+    .line 6
+    sget-object v2, Ll9;->a:Lsun/misc/Unsafe;
+
+    .line 7
+    .line 8
+    sget-wide v3, Lru0;->kk:J
+
+    .line 9
+    .line 10
+    invoke-virtual {v2, p0, v3, v4}, Lsun/misc/Unsafe;->getIntVolatile(Ljava/lang/Object;J)I
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v2
+
+    .line 14
+    iget v3, p0, Lru0;->f:I
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 15
+    .line 16
+    if-lt v2, v3, :cond_0
+
+    .line 17
+    .line 18
+    monitor-exit v0
+
+    .line 19
+    const/4 p0, 0x0
+
+    .line 20
+    return p0
+
+    .line 21
+    :cond_0
+    :try_start_1
+    invoke-virtual {v1, p0}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->incrementAndGet(Ljava/lang/Object;)I
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 22
+    .line 23
+    .line 24
+    monitor-exit v0
+
+    .line 25
+    const/4 p0, 0x1
+
+    .line 26
+    return p0
+
+    .line 27
+    :catchall_0
+    move-exception p0
+
+    .line 28
+    monitor-exit v0
+
+    .line 29
+    throw p0
 .end method

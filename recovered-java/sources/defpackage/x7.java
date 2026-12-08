@@ -1,96 +1,65 @@
 package defpackage;
 
-import android.content.Context;
-import android.content.SharedPreferences;
+import android.content.Intent;
+import android.net.Uri;
+import android.util.Log;
 import android.view.View;
-import com.aero.khod.R;
 import com.chess.assistant.MainActivity;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class x7 {
-    public final MainActivity a;
-    public final dz0 b;
-    public final dz0 c;
-    public final tq2 d;
-    public final SharedPreferences e;
-    public boolean f;
-    public xx1 g;
-    public xx1 h;
-    public xx1 ii;
-    public final z0 jj;
-    public final u7 kk;
+public final /* synthetic */ class x7 implements View.OnClickListener {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ y7 d;
 
-    public x7(MainActivity mainActivity, dz0 dz0Var, dz0 dz0Var2) {
-        bs2 bs2Var;
-        this.a = mainActivity;
-        this.b = dz0Var;
-        this.c = dz0Var2;
-        synchronized (gn2.class) {
-            bs2Var = gn2.a;
-            if (bs2Var == null) {
-                Context applicationContext = mainActivity.getApplicationContext();
-                bs2 bs2Var2 = new bs2(new x30(applicationContext == null ? mainActivity : applicationContext, false));
-                gn2.a = bs2Var2;
-                bs2Var = bs2Var2;
-            }
-        }
-        tq2 tq2Var = (tq2) bs2Var.c.ii();
-        tq2Var.getClass();
-        this.d = tq2Var;
-        this.e = mainActivity.getSharedPreferences("chess_app_update", 0);
-        this.jj = mainActivity.ll(new t7(this), new s0((byte) 8));
-        this.kk = new u7(this);
+    public /* synthetic */ x7(y7 y7Var, byte b) {
+        this.c = b;
+        this.d = y7Var;
     }
 
-    public final void a() {
-        xx1 xx1Var = this.ii;
-        byte b = 1;
-        if (xx1Var == null || !xx1Var.h()) {
-            xx1 xx1Var2 = this.h;
-            if (xx1Var2 != null) {
-                xx1Var2.a(3);
-            }
-            View view = (View) this.b.a();
-            int[] iArr = xx1.b0;
-            xx1 xx1VarJj = xx1.jj(view, view.getResources().getText(R.string.update_failed), -2);
-            xx1VarJj.kk(R.string.forced_update_button, new w7(this, b));
-            xx1VarJj.ll();
-            this.ii = xx1VarJj;
-        }
-    }
-
-    public final void b() {
-        xx1 xx1Var = this.g;
-        if (xx1Var == null || !xx1Var.h()) {
-            xx1 xx1Var2 = this.h;
-            if (xx1Var2 != null) {
-                xx1Var2.a(3);
-            }
-            i41 i41Var = i41.a;
-            i41.a(this.a, "app_update", new yg1("state", "downloaded"));
-            View view = (View) this.b.a();
-            int[] iArr = xx1.b0;
-            xx1 xx1VarJj = xx1.jj(view, view.getResources().getText(R.string.update_downloaded), -2);
-            xx1VarJj.kk(R.string.update_install, new w7(this, (byte) 0));
-            xx1VarJj.ll();
-            this.g = xx1VarJj;
-        }
-    }
-
-    public final void c() {
-        xx1 xx1Var = this.h;
-        if (xx1Var == null || !xx1Var.h()) {
-            xx1 xx1Var2 = this.g;
-            if (xx1Var2 == null || !xx1Var2.h()) {
-                i41 i41Var = i41.a;
-                i41.a(this.a, "app_update", new yg1("state", "downloading"));
-                View view = (View) this.b.a();
-                int[] iArr = xx1.b0;
-                xx1 xx1VarJj = xx1.jj(view, view.getResources().getText(R.string.update_downloading), 0);
-                xx1VarJj.ll();
-                this.h = xx1VarJj;
-            }
+    @Override // android.view.View.OnClickListener
+    public final void onClick(View view) {
+        Object ur1Var;
+        byte b = this.c;
+        y7 y7Var = this.d;
+        switch (b) {
+            case 0:
+                n41 n41Var = n41.a;
+                n41.a(y7Var.a, "app_update", new dh1("state", "install"));
+                nr2 nr2Var = y7Var.d;
+                lu2 lu2Var = nr2Var.a;
+                String packageName = nr2Var.c.getPackageName();
+                wu2 wu2Var = lu2Var.a;
+                if (wu2Var != null) {
+                    lu2.e.h("completeUpdate(%s)", packageName);
+                    p52 p52Var = new p52();
+                    wu2Var.a().post(new xt2(wu2Var, p52Var, p52Var, new xt2(lu2Var, p52Var, p52Var, packageName, (byte) 1), (byte) 2));
+                } else {
+                    on onVar = lu2.e;
+                    Object[] objArr = {-9};
+                    onVar.getClass();
+                    if (Log.isLoggable("PlayCore", 6)) {
+                        Log.e("PlayCore", on.jj(onVar.d, "onError(%d)", objArr));
+                    }
+                    new vu2().e(new pq0(-9));
+                }
+                break;
+            default:
+                MainActivity mainActivity = y7Var.a;
+                try {
+                    mainActivity.startActivity(new Intent("android.intent.action.VIEW", Uri.parse("market://details?id=com.chess.assistant")));
+                    ur1Var = qc2.a;
+                } catch (Throwable th) {
+                    ur1Var = new ur1(th);
+                }
+                if (vr1.a(ur1Var) != null) {
+                    try {
+                        mainActivity.startActivity(new Intent("android.intent.action.VIEW", Uri.parse("https://play.google.com/store/apps/details?id=com.chess.assistant")));
+                    } catch (Throwable unused) {
+                        return;
+                    }
+                }
+                break;
         }
     }
 }

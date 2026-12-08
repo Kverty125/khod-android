@@ -1,122 +1,229 @@
-.class public final Lvo2;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public abstract Lvo2;
+.super Lio2;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Ljava/util/Set;
 
 
 # instance fields
-.field public final synthetic a:Lh10;
-
-.field public final synthetic b:Ljava/lang/Runnable;
-
-.field public final synthetic c:Lyo2;
-
-.field public final synthetic d:B
-
-
-# direct methods
-.method public constructor <init>(Lyo2;ILh10;Ljava/lang/Runnable;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-byte p2, p0, Lvo2;->d:B
-
-    .line 5
-    .line 6
-    iput-object p3, p0, Lvo2;->a:Lh10;
-
-    .line 7
-    .line 8
-    iput-object p4, p0, Lvo2;->b:Ljava/lang/Runnable;
-
-    .line 9
-    .line 10
-    iput-object p1, p0, Lvo2;->c:Lyo2;
-
-    .line 11
-    .line 12
-    return-void
-.end method
+.field public transient d:Lno2;
 
 
 # virtual methods
-.method public final a(Ljava/lang/Throwable;)V
-    .locals 4
+.method public e()Lno2;
+    .locals 1
 
     .line 1
-    instance-of p1, p1, Ljava/util/concurrent/TimeoutException;
+    iget-object v0, p0, Lvo2;->d:Lno2;
 
     .line 2
     .line 3
-    const/16 v0, 0x1c
+    if-nez v0, :cond_0
 
     .line 4
     .line 5
-    const-string v1, "BillingClientTesting"
+    invoke-virtual {p0}, Lvo2;->h()Lno2;
 
     .line 6
     .line 7
-    iget-object v2, p0, Lvo2;->c:Lyo2;
-
     .line 8
+    move-result-object v0
+
     .line 9
-    if-eqz p1, :cond_0
+    iput-object v0, p0, Lvo2;->d:Lno2;
 
     .line 10
     .line 11
-    const/16 p1, 0x66
+    :cond_0
+    return-object v0
+.end method
 
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    if-eq p1, p0, :cond_3
+
+    .line 3
+    .line 4
+    if-ne p1, p0, :cond_0
+
+    .line 5
+    .line 6
+    return v0
+
+    .line 7
+    :cond_0
+    instance-of v1, p1, Ljava/util/Set;
+
+    .line 8
+    .line 9
+    const/4 v2, 0x0
+
+    .line 10
+    if-eqz v1, :cond_2
+
+    .line 11
     .line 12
+    check-cast p1, Ljava/util/Set;
+
     .line 13
-    sget-object v3, Lip2;->ss:Lcg;
-
     .line 14
-    .line 15
-    invoke-virtual {v2, p1, v0, v3}, Lyo2;->c3(IILcg;)V
+    :try_start_0
+    invoke-interface {p0}, Ljava/util/Set;->size()I
 
+    .line 15
     .line 16
     .line 17
+    move-result v1
+
     .line 18
-    invoke-static {v1}, Lwn2;->h(Ljava/lang/String;)V
+    invoke-interface {p1}, Ljava/util/Set;->size()I
 
     .line 19
     .line 20
     .line 21
-    goto :goto_0
+    move-result v3
 
     .line 22
-    :cond_0
-    const/16 p1, 0x5f
+    if-ne v1, v3, :cond_2
 
     .line 23
     .line 24
-    sget-object v3, Lip2;->ss:Lcg;
+    invoke-interface {p0, p1}, Ljava/util/Set;->containsAll(Ljava/util/Collection;)Z
 
     .line 25
     .line 26
-    invoke-virtual {v2, p1, v0, v3}, Lyo2;->c3(IILcg;)V
-
     .line 27
-    .line 28
-    .line 29
-    invoke-static {v1}, Lwn2;->h(Ljava/lang/String;)V
+    move-result p0
+    :try_end_0
+    .catch Ljava/lang/NullPointerException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/ClassCastException; {:try_start_0 .. :try_end_0} :catch_0
 
+    .line 28
+    if-nez p0, :cond_1
+
+    .line 29
     .line 30
+    return v2
+
     .line 31
+    :cond_1
+    return v0
+
     .line 32
-    :goto_0
-    iget-object p0, p0, Lvo2;->b:Ljava/lang/Runnable;
+    :catch_0
+    :cond_2
+    return v2
 
     .line 33
-    .line 34
-    invoke-interface {p0}, Ljava/lang/Runnable;->run()V
+    :cond_3
+    return v0
+.end method
 
-    .line 35
-    .line 36
-    .line 37
-    return-void
+.method public h()Lno2;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lio2;->c:[Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, v0}, Lio2;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    sget-object v0, Lno2;->d:Lko2;
+
+    .line 8
+    .line 9
+    array-length v0, p0
+
+    .line 10
+    invoke-static {v0, p0}, Lno2;->ii(I[Ljava/lang/Object;)Lwo2;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p0
+
+    .line 14
+    return-object p0
+.end method
+
+.method public final hashCode()I
+    .locals 3
+
+    .line 1
+    invoke-interface {p0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    const/4 v0, 0x0
+
+    .line 6
+    move v1, v0
+
+    .line 7
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 8
+    .line 9
+    .line 10
+    move-result v2
+
+    .line 11
+    if-eqz v2, :cond_1
+
+    .line 12
+    .line 13
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v2
+
+    .line 17
+    if-eqz v2, :cond_0
+
+    .line 18
+    .line 19
+    invoke-virtual {v2}, Ljava/lang/Object;->hashCode()I
+
+    .line 20
+    .line 21
+    .line 22
+    move-result v2
+
+    .line 23
+    goto :goto_1
+
+    .line 24
+    :cond_0
+    move v2, v0
+
+    .line 25
+    :goto_1
+    add-int/2addr v1, v2
+
+    .line 26
+    goto :goto_0
+
+    .line 27
+    :cond_1
+    return v1
 .end method

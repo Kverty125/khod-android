@@ -1,10 +1,10 @@
 .class public final Lon;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Lva0;
-.implements Le32;
+.implements Lwa0;
+.implements Lu32;
 
 
 # instance fields
@@ -88,7 +88,7 @@
     move-result v3
 
     .line 23
-    invoke-static {v2, p2, v1, v3, v0}, Luj0;->oo(Ljava/lang/String;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, p2, v1, v3, v0}, Lvj0;->oo(Ljava/lang/String;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/String;
 
     .line 24
     .line 25
@@ -133,7 +133,7 @@
     move-result v3
 
     .line 45
-    invoke-static {v2, p2, v1, v3, v0}, Luj0;->oo(Ljava/lang/String;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, p2, v1, v3, v0}, Lvj0;->oo(Ljava/lang/String;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/String;
 
     .line 46
     .line 47
@@ -270,7 +270,7 @@
 
     .line 32
     .line 33
-    invoke-static {p1, v0, p2, v1}, Lfy1;->nn(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0, p2, v1}, Lty1;->nn(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 34
     .line 35
@@ -284,7 +284,7 @@
 
     .line 38
     .line 39
-    invoke-static {p0, p2, p1}, Lfy1;->mm(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p2, p1}, Lty1;->mm(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 40
     .line 41
@@ -369,7 +369,7 @@
 
     .line 32
     .line 33
-    invoke-static {p1, v0, p2, v1}, Lfy1;->nn(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0, p2, v1}, Lty1;->nn(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 34
     .line 35
@@ -383,7 +383,7 @@
 
     .line 38
     .line 39
-    invoke-static {p0, p2, p1}, Lfy1;->mm(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p2, p1}, Lty1;->mm(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 40
     .line 41
@@ -407,7 +407,7 @@
     return-object p0
 .end method
 
-.method public final b(Ljava/lang/CharSequence;IILgb2;)Z
+.method public final b(Ljava/lang/CharSequence;IILxb2;)Z
     .locals 0
 
     .line 1
@@ -435,7 +435,7 @@
 
     .line 12
     .line 13
-    iget p0, p4, Lgb2;->c:I
+    iget p0, p4, Lxb2;->c:I
 
     .line 14
     .line 15
@@ -447,7 +447,7 @@
 
     .line 18
     .line 19
-    iput p0, p4, Lgb2;->c:I
+    iput p0, p4, Lxb2;->c:I
 
     .line 20
     .line 21
@@ -464,8 +464,8 @@
     return p0
 .end method
 
-.method public final c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lq92;
-    .locals 4
+.method public final c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lha2;
+    .locals 5
 
     .line 1
     const-string v0, "/v1/training/complete"
@@ -486,7 +486,7 @@
 
     .line 10
     .line 11
-    invoke-static {p0}, Le02;->m(Ljava/lang/CharSequence;)Z
+    invoke-static {p0}, Lu02;->m(Ljava/lang/CharSequence;)Z
 
     .line 12
     .line 13
@@ -494,7 +494,7 @@
     move-result v1
 
     .line 15
-    sget-object v2, Ll92;->a:Ll92;
+    sget-object v2, Lba2;->a:Lba2;
 
     .line 16
     .line 17
@@ -546,11 +546,11 @@
     move-exception p0
 
     .line 39
-    new-instance v0, Lor1;
+    new-instance v0, Lur1;
 
     .line 40
     .line 41
-    invoke-direct {v0, p0}, Lor1;-><init>(Ljava/lang/Throwable;)V
+    invoke-direct {v0, p0}, Lur1;-><init>(Ljava/lang/Throwable;)V
 
     .line 42
     .line 43
@@ -562,7 +562,7 @@
     nop
 
     .line 46
-    instance-of v0, p0, Lor1;
+    instance-of v0, p0, Lur1;
 
     .line 47
     .line 48
@@ -622,91 +622,91 @@
     .line 72
     .line 73
     .line 74
-    const-string v0, "Content-Type"
+    const-string v3, "Content-Type"
 
     .line 75
     .line 76
-    const-string v3, "application/json"
+    const-string v4, "application/json"
 
     .line 77
     .line 78
-    invoke-virtual {p0, v0, v3}, Ljava/net/URLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p0, v3, v4}, Ljava/net/URLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 79
     .line 80
     .line 81
-    const-string v0, "User-Agent"
+    const-string v3, "User-Agent"
 
     .line 82
     .line 83
-    const-string v3, "Khod/1.1.0"
+    const-string v4, "Khod/1.2.0"
 
     .line 84
     .line 85
-    invoke-virtual {p0, v0, v3}, Ljava/net/URLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p0, v3, v4}, Ljava/net/URLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 86
     .line 87
     .line 88
-    new-instance v0, Lorg/json/JSONObject;
+    new-instance v3, Lorg/json/JSONObject;
 
     .line 89
     .line 90
-    invoke-direct {v0}, Lorg/json/JSONObject;-><init>()V
+    invoke-direct {v3}, Lorg/json/JSONObject;-><init>()V
 
     .line 91
     .line 92
     .line 93
-    const-string v3, "device"
+    const-string v4, "device"
 
     .line 94
     .line 95
-    invoke-virtual {v0, v3, p1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
+    invoke-virtual {v3, v4, p1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
     .line 96
     .line 97
     .line 98
-    move-result-object p1
+    move-result-object v3
 
     .line 99
-    const-string v0, "install"
+    const-string v4, "install"
 
     .line 100
     .line 101
-    invoke-virtual {p1, v0, p2}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
+    invoke-virtual {v3, v4, p2}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
     .line 102
     .line 103
     .line 104
-    move-result-object p1
+    move-result-object p2
 
     .line 105
-    const-string p2, "app"
+    const-string v3, "app"
 
     .line 106
     .line 107
-    const/16 v0, 0x57
+    const/16 v4, 0x5b
 
     .line 108
     .line 109
-    invoke-virtual {p1, p2, v0}, Lorg/json/JSONObject;->put(Ljava/lang/String;I)Lorg/json/JSONObject;
+    invoke-virtual {p2, v3, v4}, Lorg/json/JSONObject;->put(Ljava/lang/String;I)Lorg/json/JSONObject;
 
     .line 110
     .line 111
     .line 112
-    move-result-object p1
+    move-result-object p2
 
     .line 113
-    const-string p2, "day"
+    const-string v3, "day"
 
     .line 114
     .line 115
-    invoke-virtual {p1, p2, p3}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
+    invoke-virtual {p2, v3, p3}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
     .line 116
     .line 117
     .line 118
-    move-result-object p1
+    move-result-object p2
 
     .line 119
     invoke-virtual {p0}, Ljava/net/URLConnection;->getOutputStream()Ljava/io/OutputStream;
@@ -714,44 +714,44 @@
     .line 120
     .line 121
     .line 122
-    move-result-object p2
+    move-result-object p3
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
     .catchall {:try_start_1 .. :try_end_1} :catchall_5
 
     .line 123
     :try_start_2
-    invoke-virtual {p1}, Lorg/json/JSONObject;->toString()Ljava/lang/String;
+    invoke-virtual {p2}, Lorg/json/JSONObject;->toString()Ljava/lang/String;
 
     .line 124
     .line 125
     .line 126
-    move-result-object p1
+    move-result-object p2
 
     .line 127
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 128
     .line 129
     .line 130
-    sget-object p3, Lxr;->a:Ljava/nio/charset/Charset;
+    sget-object v3, Lzr;->a:Ljava/nio/charset/Charset;
 
     .line 131
     .line 132
-    invoke-virtual {p1, p3}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+    invoke-virtual {p2, v3}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
 
     .line 133
     .line 134
     .line 135
-    move-result-object p1
+    move-result-object p2
 
     .line 136
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 137
     .line 138
     .line 139
-    invoke-virtual {p2, p1}, Ljava/io/OutputStream;->write([B)V
+    invoke-virtual {p3, p2}, Ljava/io/OutputStream;->write([B)V
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_3
 
@@ -759,7 +759,7 @@
     .line 141
     .line 142
     :try_start_3
-    invoke-interface {p2}, Ljava/io/Closeable;->close()V
+    invoke-interface {p3}, Ljava/io/Closeable;->close()V
 
     .line 143
     .line 144
@@ -769,14 +769,14 @@
     .line 146
     .line 147
     .line 148
-    move-result p1
+    move-result p2
 
     .line 149
-    const/16 p2, 0xc8
+    const/16 p3, 0xc8
 
     .line 150
     .line 151
-    if-ne p1, p2, :cond_3
+    if-ne p2, p3, :cond_3
 
     .line 152
     .line 153
@@ -785,7 +785,7 @@
     .line 154
     .line 155
     .line 156
-    move-result-object p2
+    move-result-object p3
 
     .line 157
     goto :goto_1
@@ -797,32 +797,32 @@
     .line 159
     .line 160
     .line 161
-    move-result-object p2
+    move-result-object p3
 
     .line 162
     :goto_1
-    if-eqz p2, :cond_4
+    if-eqz p3, :cond_4
 
     .line 163
     .line 164
-    new-instance v0, Ljava/io/InputStreamReader;
+    new-instance v1, Ljava/io/InputStreamReader;
 
     .line 165
     .line 166
-    invoke-direct {v0, p2, p3}, Ljava/io/InputStreamReader;-><init>(Ljava/io/InputStream;Ljava/nio/charset/Charset;)V
+    invoke-direct {v1, p3, v3}, Ljava/io/InputStreamReader;-><init>(Ljava/io/InputStream;Ljava/nio/charset/Charset;)V
 
     .line 167
     .line 168
     .line 169
-    new-instance p2, Ljava/io/BufferedReader;
+    new-instance p3, Ljava/io/BufferedReader;
 
     .line 170
     .line 171
-    const/16 p3, 0x2000
+    const/16 v3, 0x2000
 
     .line 172
     .line 173
-    invoke-direct {p2, v0, p3}, Ljava/io/BufferedReader;-><init>(Ljava/io/Reader;I)V
+    invoke-direct {p3, v1, v3}, Ljava/io/BufferedReader;-><init>(Ljava/io/Reader;I)V
     :try_end_3
     .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_0
     .catchall {:try_start_3 .. :try_end_3} :catchall_5
@@ -831,7 +831,7 @@
     .line 175
     .line 176
     :try_start_4
-    invoke-static {p2}, Lho1;->a3(Ljava/io/Reader;)Ljava/lang/String;
+    invoke-static {p3}, Lno1;->a3(Ljava/io/Reader;)Ljava/lang/String;
 
     .line 177
     .line 178
@@ -842,7 +842,7 @@
 
     .line 180
     :try_start_5
-    invoke-interface {p2}, Ljava/io/Closeable;->close()V
+    invoke-interface {p3}, Ljava/io/Closeable;->close()V
     :try_end_5
     .catch Ljava/lang/Exception; {:try_start_5 .. :try_end_5} :catch_0
     .catchall {:try_start_5 .. :try_end_5} :catchall_5
@@ -864,79 +864,88 @@
 
     .line 186
     :catchall_2
-    move-exception p3
+    move-exception p2
 
     .line 187
     :try_start_7
-    invoke-static {p2, p1}, Lwr;->h(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p3, p1}, Lyr;->h(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     .line 188
     .line 189
     .line 190
-    throw p3
+    throw p2
 
     .line 191
     :cond_4
     :goto_2
-    invoke-static {v1, p1}, Ls92;->a(Ljava/lang/String;I)Lq92;
+    new-instance p3, Lh02;
 
     .line 192
     .line 193
+    invoke-direct {p3, p1, p0, v0}, Lh02;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+
     .line 194
+    .line 195
+    .line 196
+    invoke-static {p2, v1, p3}, Lja2;->a(ILjava/lang/String;Lh02;)Lha2;
+
+    .line 197
+    .line 198
+    .line 199
     move-result-object v2
     :try_end_7
     .catch Ljava/lang/Exception; {:try_start_7 .. :try_end_7} :catch_0
     .catchall {:try_start_7 .. :try_end_7} :catchall_5
 
-    .line 195
+    .line 200
     goto :goto_3
 
-    .line 196
+    .line 201
     :catchall_3
     move-exception p1
 
-    .line 197
+    .line 202
     :try_start_8
     throw p1
     :try_end_8
     .catchall {:try_start_8 .. :try_end_8} :catchall_4
 
-    .line 198
-    :catchall_4
-    move-exception p3
-
-    .line 199
-    :try_start_9
-    invoke-static {p2, p1}, Lwr;->h(Ljava/io/Closeable;Ljava/lang/Throwable;)V
-
-    .line 200
-    .line 201
-    .line 202
-    throw p3
-    :try_end_9
-    .catch Ljava/lang/Exception; {:try_start_9 .. :try_end_9} :catch_0
-    .catchall {:try_start_9 .. :try_end_9} :catchall_5
-
     .line 203
-    :catchall_5
-    move-exception p1
+    :catchall_4
+    move-exception p2
 
     .line 204
-    invoke-virtual {p0}, Ljava/net/HttpURLConnection;->disconnect()V
+    :try_start_9
+    invoke-static {p3, p1}, Lyr;->h(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     .line 205
     .line 206
     .line 207
-    throw p1
+    throw p2
+    :try_end_9
+    .catch Ljava/lang/Exception; {:try_start_9 .. :try_end_9} :catch_0
+    .catchall {:try_start_9 .. :try_end_9} :catchall_5
 
     .line 208
+    :catchall_5
+    move-exception p1
+
+    .line 209
+    invoke-virtual {p0}, Ljava/net/HttpURLConnection;->disconnect()V
+
+    .line 210
+    .line 211
+    .line 212
+    throw p1
+
+    .line 213
     :catch_0
     :goto_3
     invoke-virtual {p0}, Ljava/net/HttpURLConnection;->disconnect()V
 
-    .line 209
-    .line 210
-    .line 211
+    .line 214
+    .line 215
+    .line 216
     return-object v2
 .end method
 
@@ -976,7 +985,7 @@
     return-void
 .end method
 
-.method public final e(Ld32;)V
+.method public final e(Lt32;)V
     .locals 0
 
     .line 1

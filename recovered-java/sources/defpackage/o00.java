@@ -1,14 +1,14 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class o00 extends yq0 {
+public final class o00 extends zq0 {
     public final int f;
-    public final zd g;
+    public final ce g;
 
-    public o00(int i, zd zdVar) {
+    public o00(int i, ce ceVar) {
         this.f = i;
-        this.g = zdVar;
+        this.g = ceVar;
     }
 
     public final boolean equals(Object obj) {
@@ -27,6 +27,6 @@ public final class o00 extends yq0 {
     }
 
     public final String toString() {
-        return "Material(points=" + this.f + ", side=" + this.g + ")";
+        return "Mate(moves=" + this.f + ", side=" + this.g + ")";
     }
 }

@@ -1,29 +1,8 @@
-.class public abstract Lxd0;
-.super Lq20;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Ljava/io/Closeable;
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 1
-
-    .line 1
-    sget-object v0, Lq20;->d:Lp20;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
+.class public interface abstract Lxd0;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # virtual methods
-.method public abstract pp()Ljava/util/concurrent/Executor;
+.method public abstract d(Ldi2;Z)V
 .end method

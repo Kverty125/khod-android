@@ -1,18 +1,18 @@
 .class public final Lay1;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final a:Ljava/lang/Object;
+.field public final a:I
 
-.field public final b:Lrk0;
+.field public final b:I
 
-.field public final c:Lrk0;
+.field public final c:D
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/Object;Lrk0;Lrk0;)V
+.method public constructor <init>(DII)V
     .locals 0
 
     .line 1
@@ -21,15 +21,15 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lay1;->a:Ljava/lang/Object;
+    iput p3, p0, Lay1;->a:I
 
     .line 5
     .line 6
-    iput-object p2, p0, Lay1;->b:Lrk0;
+    iput p4, p0, Lay1;->b:I
 
     .line 7
     .line 8
-    iput-object p3, p0, Lay1;->c:Lrk0;
+    iput-wide p1, p0, Lay1;->c:D
 
     .line 9
     .line 10

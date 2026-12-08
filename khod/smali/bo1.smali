@@ -1,49 +1,90 @@
-.class public abstract Lbo1;
-.super Ljava/lang/Object;
+.class public final synthetic Lbo1;
+.super Lel0;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Lsk0;
 
 
 # static fields
-.field public static final a:[I
+.field public static final jj:Lbo1;
 
 
 # direct methods
-.method public static constructor <clinit>()V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    const/16 v0, 0xc
+    new-instance v0, Lbo1;
 
     .line 2
     .line 3
-    new-array v0, v0, [I
+    const-string v4, "read$white(I)Z"
 
     .line 4
     .line 5
-    fill-array-data v0, :array_0
+    const/4 v5, 0x0
 
     .line 6
+    const/4 v1, 0x1
+
     .line 7
+    const-class v2, Lyq0;
+
     .line 8
-    sput-object v0, Lbo1;->a:[I
+    .line 9
+    const-string v3, "white"
+
+    .line 10
+    .line 11
+    invoke-direct/range {v0 .. v5}, Lel0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    .line 12
+    .line 13
+    .line 14
+    sput-object v0, Lbo1;->jj:Lbo1;
+
+    .line 15
+    .line 16
+    return-void
+.end method
+
+
+# virtual methods
+.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p1, Ljava/lang/Number;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    const/4 p1, 0x0
+
+    .line 8
+    invoke-static {p0, p1}, Lqq0;->d2(II)Z
 
     .line 9
     .line 10
-    return-void
-
     .line 11
-    :array_0
-    .array-data 4
-        0x10100c4
-        0x10100eb
-        0x10100f1
-        0x7f04020e
-        0x7f04020f
-        0x7f040210
-        0x7f040211
-        0x7f040212
-        0x7f0402d2
-        0x7f04042e
-        0x7f040479
-        0x7f040484
-    .end array-data
+    move-result p0
+
+    .line 12
+    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object p0
+
+    .line 16
+    return-object p0
 .end method

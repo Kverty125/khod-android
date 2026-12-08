@@ -1,303 +1,99 @@
-.class public final Lmr0;
-.super Ljava/util/concurrent/CancellationException;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public abstract Lmr0;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# instance fields
-.field public final transient c:Lvr0;
+# static fields
+.field public static final a:Ljava/lang/Integer;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Ljava/lang/Throwable;Lvr0;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0, p1}, Ljava/util/concurrent/CancellationException;-><init>(Ljava/lang/String;)V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p3, p0, Lmr0;->c:Lvr0;
-
-    .line 5
-    .line 6
-    if-eqz p2, :cond_0
-
-    .line 7
-    .line 8
-    invoke-virtual {p0, p2}, Ljava/lang/Throwable;->initCause(Ljava/lang/Throwable;)Ljava/lang/Throwable;
-
-    .line 9
-    .line 10
-    .line 11
-    :cond_0
-    return-void
-.end method
-
-
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 2
-
-    .line 1
-    if-eq p1, p0, :cond_1
-
-    .line 2
-    .line 3
-    instance-of v0, p1, Lmr0;
-
-    .line 4
-    .line 5
-    if-eqz v0, :cond_0
-
-    .line 6
-    .line 7
-    check-cast p1, Lmr0;
-
-    .line 8
-    .line 9
-    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object v0
-
-    .line 13
-    invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object v1
-
-    .line 17
-    invoke-static {v0, v1}, Lyq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 18
-    .line 19
-    .line 20
-    move-result v0
-
-    .line 21
-    if-eqz v0, :cond_0
-
-    .line 22
-    .line 23
-    iget-object v0, p1, Lmr0;->c:Lvr0;
-
-    .line 24
-    .line 25
-    iget-object v1, p0, Lmr0;->c:Lvr0;
-
-    .line 26
-    .line 27
-    invoke-static {v0, v1}, Lyq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 28
-    .line 29
-    .line 30
-    move-result v0
-
-    .line 31
-    if-eqz v0, :cond_0
-
-    .line 32
-    .line 33
-    invoke-virtual {p1}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
-
-    .line 34
-    .line 35
-    .line 36
-    move-result-object p1
-
-    .line 37
-    invoke-virtual {p0}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
-
-    .line 38
-    .line 39
-    .line 40
-    move-result-object p0
-
-    .line 41
-    invoke-static {p1, p0}, Lyq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 42
-    .line 43
-    .line 44
-    move-result p0
-
-    .line 45
-    if-nez p0, :cond_1
-
-    .line 46
-    .line 47
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 48
-    return p0
-
-    .line 49
-    :cond_1
-    const/4 p0, 0x1
-
-    .line 50
-    return p0
-.end method
-
-.method public final fillInStackTrace()Ljava/lang/Throwable;
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 3
 
     .line 1
     const/4 v0, 0x0
 
     .line 2
-    new-array v0, v0, [Ljava/lang/StackTraceElement;
+    :try_start_0
+    const-string v1, "android.os.Build$VERSION"
 
     .line 3
     .line 4
-    invoke-virtual {p0, v0}, Ljava/lang/Throwable;->setStackTrace([Ljava/lang/StackTraceElement;)V
+    invoke-static {v1}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
 
     .line 5
     .line 6
     .line 7
-    return-object p0
-.end method
-
-.method public final hashCode()I
-    .locals 2
-
-    .line 1
-    invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 6
-    .line 7
-    .line 8
-    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
-
-    .line 9
-    .line 10
-    .line 11
-    move-result v0
-
-    .line 12
-    mul-int/lit8 v0, v0, 0x1f
-
-    .line 13
-    .line 14
-    iget-object v1, p0, Lmr0;->c:Lvr0;
-
-    .line 15
-    .line 16
-    invoke-virtual {v1}, Ljava/lang/Object;->hashCode()I
-
-    .line 17
-    .line 18
-    .line 19
-    move-result v1
-
-    .line 20
-    add-int/2addr v1, v0
-
-    .line 21
-    mul-int/lit8 v1, v1, 0x1f
-
-    .line 22
-    .line 23
-    invoke-virtual {p0}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
-
-    .line 24
-    .line 25
-    .line 26
-    move-result-object p0
-
-    .line 27
-    if-eqz p0, :cond_0
-
-    .line 28
-    .line 29
-    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
-
-    .line 30
-    .line 31
-    .line 32
-    move-result p0
-
-    .line 33
-    goto :goto_0
-
-    .line 34
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 35
-    :goto_0
-    add-int/2addr v1, p0
-
-    .line 36
-    return v1
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
-    .line 7
-    .line 8
-    .line 9
     move-result-object v1
 
+    .line 8
+    const-string v2, "SDK_INT"
+
+    .line 9
     .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v2}, Ljava/lang/Class;->getField(Ljava/lang/String;)Ljava/lang/reflect/Field;
 
     .line 11
     .line 12
     .line 13
-    const-string v1, "; job="
+    move-result-object v1
 
     .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v0}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 15
     .line 16
     .line 17
+    move-result-object v1
+
     .line 18
-    iget-object p0, p0, Lmr0;->c:Lvr0;
+    instance-of v2, v1, Ljava/lang/Integer;
 
     .line 19
     .line 20
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    if-eqz v2, :cond_0
 
     .line 21
     .line 22
-    .line 23
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    check-cast v1, Ljava/lang/Integer;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    .line 23
     .line 24
+    goto :goto_0
+
     .line 25
+    :catchall_0
+    :cond_0
+    move-object v1, v0
+
     .line 26
-    move-result-object p0
+    :goto_0
+    if-eqz v1, :cond_1
 
     .line 27
-    return-object p0
+    .line 28
+    invoke-virtual {v1}, Ljava/lang/Number;->intValue()I
+
+    .line 29
+    .line 30
+    .line 31
+    move-result v2
+
+    .line 32
+    if-lez v2, :cond_1
+
+    .line 33
+    .line 34
+    move-object v0, v1
+
+    .line 35
+    :cond_1
+    sput-object v0, Lmr0;->a:Ljava/lang/Integer;
+
+    .line 36
+    .line 37
+    return-void
 .end method

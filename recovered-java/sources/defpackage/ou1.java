@@ -1,35 +1,40 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ou1 {
-    public static final ou1 c;
-    public static final ou1 d;
-    public static final ou1 e;
-    public static final ou1 f;
-    public static final /* synthetic */ ou1[] g;
+    public static final mq1 c = new mq1("^[a-h][1-8][a-h][1-8][qrbn]?$");
+    public final String a;
+    public final List b;
 
-    static {
-        ou1 ou1Var = new ou1("SAFE", 0);
-        c = ou1Var;
-        ou1 ou1Var2 = new ou1("MEDIUM", 1);
-        d = ou1Var2;
-        ou1 ou1Var3 = new ou1("HIGH", 2);
-        e = ou1Var3;
-        ou1 ou1Var4 = new ou1("CRITICAL", 3);
-        f = ou1Var4;
-        ou1[] ou1VarArr = {ou1Var, ou1Var2, ou1Var3, ou1Var4};
-        g = ou1VarArr;
-        r40.qq(ou1VarArr);
+    public ou1(String str, List list) {
+        str.getClass();
+        this.a = str;
+        this.b = list;
     }
 
-    public static ou1 valueOf(String str) {
-        return (ou1) Enum.valueOf(ou1.class, str);
+    public final String a() {
+        return ty1.nn("position fen ", this.a, " moves ", uy.as(this.b, " ", null, null, null, 62));
     }
 
-    public static ou1[] values() {
-        return (ou1[]) g.clone();
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof ou1)) {
+            return false;
+        }
+        ou1 ou1Var = (ou1) obj;
+        return zq0.a(this.a, ou1Var.a) && this.b.equals(ou1Var.b);
+    }
+
+    public final int hashCode() {
+        return this.b.hashCode() + (this.a.hashCode() * 31);
+    }
+
+    public final String toString() {
+        return "SearchHistory(baseFen=" + this.a + ", moves=" + this.b + ")";
     }
 }

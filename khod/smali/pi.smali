@@ -1,196 +1,247 @@
-.class public final Lpi;
+.class public abstract synthetic Lpi;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
-
-
-# instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;B)V
+.method public static bridge synthetic a(Landroid/hardware/input/InputManager;)F
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lpi;->a:B
+    invoke-virtual {p0}, Landroid/hardware/input/InputManager;->getMaximumObscuringOpacityForTouch()F
 
     .line 2
     .line 3
-    iput-object p1, p0, Lpi;->b:Ljava/lang/Object;
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public static bridge synthetic b(Landroid/view/ContentInfo;)I
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/ContentInfo;->getFlags()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public static bridge synthetic c(Landroid/view/RoundedCorner;)I
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/RoundedCorner;->getRadius()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public static bridge synthetic d(Landroid/view/ContentInfo;)Landroid/content/ClipData;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/ContentInfo;->getClip()Landroid/content/ClipData;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic e(Landroid/os/StrictMode$VmPolicy$Builder;)Landroid/os/StrictMode$VmPolicy$Builder;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/os/StrictMode$VmPolicy$Builder;->permitUnsafeIntentLaunch()Landroid/os/StrictMode$VmPolicy$Builder;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static synthetic f(Landroid/content/ClipData;I)Landroid/view/ContentInfo$Builder;
+    .locals 1
+
+    .line 1
+    new-instance v0, Landroid/view/ContentInfo$Builder;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p0, p1}, Landroid/view/ContentInfo$Builder;-><init>(Landroid/content/ClipData;I)V
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .line 6
+    return-object v0
+.end method
+
+.method public static bridge synthetic g(Landroid/view/ContentInfo$Builder;)Landroid/view/ContentInfo;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/ContentInfo$Builder;->build()Landroid/view/ContentInfo;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic h(Ljava/lang/Object;)Landroid/view/ContentInfo;
+    .locals 0
+
+    .line 1
+    check-cast p0, Landroid/view/ContentInfo;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public static bridge synthetic ii(Landroid/view/WindowInsets;)Landroid/view/RoundedCorner;
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-virtual {p0, v0}, Landroid/view/WindowInsets;->getRoundedCorner(I)Landroid/view/RoundedCorner;
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-object p0
 
     .line 6
-    .line 7
-    .line 8
+    return-object p0
+.end method
+
+.method public static bridge synthetic jj(Landroid/app/Notification$CallStyle;Landroid/app/Notification$Builder;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/app/Notification$CallStyle;->setBuilder(Landroid/app/Notification$Builder;)V
+
+    .line 2
+    .line 3
+    .line 4
     return-void
 .end method
 
-
-# virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
-    .locals 2
+.method public static bridge synthetic kk(Landroid/app/job/JobInfo$Builder;)V
+    .locals 1
 
     .line 1
-    iget-byte v0, p0, Lpi;->a:B
+    const/4 v0, 0x1
+
+    .line 2
+    invoke-virtual {p0, v0}, Landroid/app/job/JobInfo$Builder;->setExpedited(Z)Landroid/app/job/JobInfo$Builder;
+
+    .line 3
+    .line 4
+    .line 5
+    return-void
+.end method
+
+.method public static bridge synthetic ll(Landroid/view/ContentInfo$Builder;I)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/view/ContentInfo$Builder;->setFlags(I)Landroid/view/ContentInfo$Builder;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lpi;->b:Ljava/lang/Object;
+    .line 4
+    return-void
+.end method
 
+.method public static bridge synthetic mm(Landroid/view/ContentInfo$Builder;Landroid/net/Uri;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/view/ContentInfo$Builder;->setLinkUri(Landroid/net/Uri;)Landroid/view/ContentInfo$Builder;
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic nn(Landroid/view/ContentInfo$Builder;Landroid/os/Bundle;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/view/ContentInfo$Builder;->setExtras(Landroid/os/Bundle;)Landroid/view/ContentInfo$Builder;
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic oo(Ljava/lang/IllegalStateException;)Z
+    .locals 0
+
+    .line 1
+    instance-of p0, p0, Landroid/app/ForegroundServiceStartNotAllowedException;
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public static bridge synthetic pp(Landroid/view/ContentInfo;)I
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/ContentInfo;->getSource()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public static bridge synthetic qq(Landroid/view/WindowInsets;)Landroid/view/RoundedCorner;
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    invoke-virtual {p0, v0}, Landroid/view/WindowInsets;->getRoundedCorner(I)Landroid/view/RoundedCorner;
+
+    .line 3
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
+    move-result-object p0
 
     .line 6
-    .line 7
-    .line 8
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
-
-    .line 9
-    .line 10
-    .line 11
-    move-result-object p1
-
-    .line 12
-    check-cast p1, Ljava/lang/Float;
-
-    .line 13
-    .line 14
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
-
-    .line 15
-    .line 16
-    .line 17
-    move-result p1
-
-    .line 18
-    const/high16 v0, 0x437f0000    # 255.0f
-
-    .line 19
-    .line 20
-    mul-float/2addr p1, v0
-
-    .line 21
-    float-to-int p1, p1
-
-    .line 22
-    check-cast p0, Lxf0;
-
-    .line 23
-    .line 24
-    iget-object v0, p0, Lxf0;->c:Landroid/graphics/drawable/StateListDrawable;
-
-    .line 25
-    .line 26
-    invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->setAlpha(I)V
-
-    .line 27
-    .line 28
-    .line 29
-    iget-object v0, p0, Lxf0;->d:Landroid/graphics/drawable/Drawable;
-
-    .line 30
-    .line 31
-    invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->setAlpha(I)V
-
-    .line 32
-    .line 33
-    .line 34
-    iget-object p0, p0, Lxf0;->ss:Lwp1;
-
-    .line 35
-    .line 36
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
-
-    .line 37
-    .line 38
-    .line 39
-    return-void
-
-    .line 40
-    :pswitch_0
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
-
-    .line 41
-    .line 42
-    .line 43
-    move-result-object p1
-
-    .line 44
-    check-cast p1, Ljava/lang/Float;
-
-    .line 45
-    .line 46
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
-
-    .line 47
-    .line 48
-    .line 49
-    move-result p1
-
-    .line 50
-    check-cast p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;
-
-    .line 51
-    .line 52
-    iget-object p0, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->jj:Lm21;
-
-    .line 53
-    .line 54
-    if-eqz p0, :cond_0
-
-    .line 55
-    .line 56
-    iget-object v0, p0, Lm21;->d:Lk21;
-
-    .line 57
-    .line 58
-    iget v1, v0, Lk21;->ii:F
-
-    .line 59
-    .line 60
-    cmpl-float v1, v1, p1
-
-    .line 61
-    .line 62
-    if-eqz v1, :cond_0
-
-    .line 63
-    .line 64
-    iput p1, v0, Lk21;->ii:F
-
-    .line 65
-    .line 66
-    const/4 p1, 0x1
-
-    .line 67
-    iput-boolean p1, p0, Lm21;->h:Z
-
-    .line 68
-    .line 69
-    iput-boolean p1, p0, Lm21;->ii:Z
-
-    .line 70
-    .line 71
-    invoke-virtual {p0}, Lm21;->invalidateSelf()V
-
-    .line 72
-    .line 73
-    .line 74
-    :cond_0
-    return-void
-
-    .line 75
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-object p0
 .end method

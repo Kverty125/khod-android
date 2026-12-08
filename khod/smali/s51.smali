@@ -1,101 +1,54 @@
-.class public final synthetic Ls51;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Lgk0;
-
-
-# instance fields
-.field public final synthetic c:B
-
-.field public final synthetic d:Lcom/chess/assistant/play/MyGamesActivity;
+.class public final Ls51;
+.super Lf30;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/chess/assistant/play/MyGamesActivity;B)V
+.method public synthetic constructor <init>(I)V
     .locals 0
 
-    .line 1
-    iput-byte p2, p0, Ls51;->c:B
+    .line 19
+    sget-object p1, Le30;->b:Le30;
 
-    .line 2
-    .line 3
-    iput-object p1, p0, Ls51;->d:Lcom/chess/assistant/play/MyGamesActivity;
+    invoke-direct {p0, p1}, Ls51;-><init>(Lf30;)V
 
-    .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 6
-    .line 7
-    .line 8
     return-void
 .end method
 
-
-# virtual methods
-.method public final a()Ljava/lang/Object;
-    .locals 3
+.method public constructor <init>(Lf30;)V
+    .locals 0
 
     .line 1
-    iget-byte v0, p0, Ls51;->c:B
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    sget-object v1, Lzb2;->a:Lzb2;
-
     .line 4
-    .line 5
-    iget-object p0, p0, Ls51;->d:Lcom/chess/assistant/play/MyGamesActivity;
+    invoke-direct {p0}, Lf30;-><init>()V
 
+    .line 5
     .line 6
     .line 7
-    packed-switch v0, :pswitch_data_0
+    iget-object p0, p0, Lf30;->a:Ljava/lang/Object;
 
     .line 8
     .line 9
+    check-cast p0, Ljava/util/LinkedHashMap;
+
     .line 10
-    sget v0, Lcom/chess/assistant/play/MyGamesActivity;->c2:I
-
     .line 11
+    iget-object p1, p1, Lf30;->a:Ljava/lang/Object;
+
     .line 12
-    new-instance v0, Landroid/content/Intent;
-
     .line 13
+    check-cast p1, Ljava/util/LinkedHashMap;
+
     .line 14
-    const-class v2, Lcom/chess/assistant/play/LibraryActivity;
-
     .line 15
-    .line 16
-    invoke-direct {v0, p0, v2}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+    invoke-interface {p0, p1}, Ljava/util/Map;->putAll(Ljava/util/Map;)V
 
+    .line 16
     .line 17
     .line 18
-    .line 19
-    invoke-virtual {p0, v0}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
-
-    .line 20
-    .line 21
-    .line 22
-    return-object v1
-
-    .line 23
-    :pswitch_0
-    sget v0, Lcom/chess/assistant/play/MyGamesActivity;->c2:I
-
-    .line 24
-    .line 25
-    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
-
-    .line 26
-    .line 27
-    .line 28
-    return-object v1
-
-    .line 29
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-void
 .end method

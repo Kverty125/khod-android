@@ -1,20 +1,20 @@
 package defpackage;
 
-import android.app.Notification;
-import android.graphics.drawable.Icon;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class m81 {
-    public static void a(Notification.BigPictureStyle bigPictureStyle, Icon icon) {
-        bigPictureStyle.bigPicture(icon);
+public final class m81 implements g70, bx {
+    public static final m81 c = new m81();
+
+    @Override // defpackage.g70
+    public final void a() {
     }
 
-    public static void b(Notification.BigPictureStyle bigPictureStyle, CharSequence charSequence) {
-        bigPictureStyle.setContentDescription(charSequence);
+    @Override // defpackage.bx
+    public final boolean c(Throwable th) {
+        return false;
     }
 
-    public static void c(Notification.BigPictureStyle bigPictureStyle, boolean z) {
-        bigPictureStyle.showBigPictureWhenCollapsed(z);
+    public final String toString() {
+        return "NonDisposableHandle";
     }
 }

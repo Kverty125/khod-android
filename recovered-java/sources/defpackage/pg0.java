@@ -1,45 +1,35 @@
 package defpackage;
 
-import android.net.Uri;
-import androidx.core.content.FileProvider;
-import java.io.File;
-import java.io.IOException;
-import java.util.HashMap;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class pg0 {
-    public final String a;
-    public final HashMap b = new HashMap();
+    public static final pg0 c;
+    public static final pg0 d;
+    public static final pg0 e;
+    public static final pg0 f;
+    public static final /* synthetic */ pg0[] g;
 
-    public pg0(String str) {
-        this.a = str;
+    static {
+        pg0 pg0Var = new pg0("CORRUPT", 0);
+        c = pg0Var;
+        pg0 pg0Var2 = new pg0("FUTURE_VERSION", 1);
+        d = pg0Var2;
+        pg0 pg0Var3 = new pg0("WRONG_TYPE", 2);
+        e = pg0Var3;
+        pg0 pg0Var4 = new pg0("TOO_LARGE", 3);
+        f = pg0Var4;
+        pg0[] pg0VarArr = {pg0Var, pg0Var2, pg0Var3, pg0Var4};
+        g = pg0VarArr;
+        s40.qq(pg0VarArr);
     }
 
-    public final File a(Uri uri) {
-        String encodedPath = uri.getEncodedPath();
-        int iIndexOf = encodedPath.indexOf(47, 1);
-        if (iIndexOf == -1) {
-            m40.pp(uri, "Unable to find path from root: ");
-            return null;
-        }
-        String strDecode = Uri.decode(encodedPath.substring(1, iIndexOf));
-        String strDecode2 = Uri.decode(encodedPath.substring(iIndexOf + 1));
-        File file = (File) this.b.get(strDecode);
-        if (file == null) {
-            m40.pp(uri, "Unable to find configured root for ");
-            return null;
-        }
-        File file2 = new File(file, strDecode2);
-        try {
-            File canonicalFile = file2.getCanonicalFile();
-            if (FileProvider.e(canonicalFile.getPath()).startsWith(FileProvider.e(file.getPath()).concat("/"))) {
-                return canonicalFile;
-            }
-            throw new SecurityException("Resolved path jumped beyond configured root");
-        } catch (IOException unused) {
-            m40.pp(file2, "Failed to resolve canonical path for ");
-            return null;
-        }
+    public static pg0 valueOf(String str) {
+        return (pg0) Enum.valueOf(pg0.class, str);
+    }
+
+    public static pg0[] values() {
+        return (pg0[]) g.clone();
     }
 }

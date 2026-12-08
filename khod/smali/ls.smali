@@ -1,225 +1,81 @@
 .class public final Lls;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Landroid/view/View$OnAttachStateChangeListener;
+.super Lu10;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final synthetic c:Lyp1;
+.field public f:Lte;
 
-.field public final synthetic d:Lcq1;
+.field public g:Ljava/io/File;
 
-.field public final synthetic e:Lcq1;
+.field public h:Z
 
-.field public final synthetic f:Lds;
+.field public synthetic ii:Ljava/lang/Object;
 
-.field public final synthetic g:Lcq1;
+.field public final synthetic jj:Lul;
+
+.field public kk:I
 
 
 # direct methods
-.method public constructor <init>(Lyp1;Lcq1;Lcq1;Lds;Lcq1;)V
+.method public constructor <init>(Lul;Lu10;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lls;->jj:Lul;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lls;->c:Lyp1;
+    invoke-direct {p0, p2}, Lu10;-><init>(Lt10;)V
 
+    .line 4
     .line 5
     .line 6
-    iput-object p2, p0, Lls;->d:Lcq1;
-
-    .line 7
-    .line 8
-    iput-object p3, p0, Lls;->e:Lcq1;
-
-    .line 9
-    .line 10
-    iput-object p4, p0, Lls;->f:Lds;
-
-    .line 11
-    .line 12
-    iput-object p5, p0, Lls;->g:Lcq1;
-
-    .line 13
-    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final onViewAttachedToWindow(Landroid/view/View;)V
-    .locals 4
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object v0, p0, Lls;->c:Lyp1;
-
-    .line 5
-    .line 6
-    iget-boolean v0, v0, Lyp1;->c:Z
-
-    .line 7
-    .line 8
-    if-eqz v0, :cond_0
-
-    .line 9
-    .line 10
-    return-void
-
-    .line 11
-    :cond_0
-    iget-object v0, p0, Lls;->d:Lcq1;
-
-    .line 12
-    .line 13
-    iget-object v1, p0, Lls;->e:Lcq1;
-
-    .line 14
-    .line 15
-    iget-object p0, p0, Lls;->f:Lds;
-
-    .line 16
-    .line 17
-    invoke-static {v0, v1, p0}, Lsl;->b(Lcq1;Lcq1;Lds;)V
-
-    .line 18
-    .line 19
-    .line 20
-    invoke-virtual {p1}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-object v2
-
-    .line 24
-    iget-object v3, v1, Lcq1;->c:Ljava/lang/Object;
-
-    .line 25
-    .line 26
-    if-eqz v3, :cond_1
-
-    .line 27
-    .line 28
-    check-cast v3, Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;
-
-    .line 29
-    .line 30
-    invoke-virtual {v2, v3}, Landroid/view/ViewTreeObserver;->addOnGlobalLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
-
-    .line 31
-    .line 32
-    .line 33
-    invoke-virtual {v2, p0}, Landroid/view/ViewTreeObserver;->addOnScrollChangedListener(Landroid/view/ViewTreeObserver$OnScrollChangedListener;)V
-
-    .line 34
-    .line 35
-    .line 36
-    iput-object v2, v0, Lcq1;->c:Ljava/lang/Object;
-
-    .line 37
-    .line 38
-    new-instance p0, Ly;
-
-    .line 39
-    .line 40
-    const/16 v0, 0x9
-
-    .line 41
-    .line 42
-    invoke-direct {p0, v1, v0}, Ly;-><init>(Ljava/lang/Object;B)V
-
-    .line 43
-    .line 44
-    .line 45
-    invoke-virtual {p1, p0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
-
-    .line 46
-    .line 47
-    .line 48
-    return-void
-
-    .line 49
-    :cond_1
-    const-string p0, "onChange"
-
-    .line 50
-    .line 51
-    invoke-static {p0}, Lyq0;->d2(Ljava/lang/String;)V
-
-    .line 52
-    .line 53
-    .line 54
-    const/4 p0, 0x0
-
-    .line 55
-    throw p0
-.end method
-
-.method public final onViewDetachedFromWindow(Landroid/view/View;)V
+.method public final kk(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 2
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iput-object p1, p0, Lls;->ii:Ljava/lang/Object;
 
     .line 2
     .line 3
+    iget p1, p0, Lls;->kk:I
+
     .line 4
-    iget-object p1, p0, Lls;->g:Lcq1;
-
     .line 5
-    .line 6
-    iget-object v0, p1, Lcq1;->c:Ljava/lang/Object;
+    const/high16 v0, -0x80000000
 
+    .line 6
     .line 7
+    or-int/2addr p1, v0
+
     .line 8
-    check-cast v0, Lvr0;
+    iput p1, p0, Lls;->kk:I
 
     .line 9
     .line 10
-    const/4 v1, 0x0
+    const/4 p1, 0x0
 
     .line 11
-    if-eqz v0, :cond_0
+    const/4 v0, 0x0
 
     .line 12
-    .line 13
-    invoke-virtual {v0, v1}, Lvr0;->kk(Ljava/util/concurrent/CancellationException;)V
+    iget-object v1, p0, Lls;->jj:Lul;
 
+    .line 13
     .line 14
+    invoke-virtual {v1, p1, v0, p0}, Lul;->a(Lte;ZLu10;)Ljava/lang/Object;
+
     .line 15
     .line 16
-    :cond_0
-    iput-object v1, p1, Lcq1;->c:Ljava/lang/Object;
-
     .line 17
+    move-result-object p0
+
     .line 18
-    iget-object p1, p0, Lls;->e:Lcq1;
-
-    .line 19
-    .line 20
-    iget-object v0, p0, Lls;->f:Lds;
-
-    .line 21
-    .line 22
-    iget-object p0, p0, Lls;->d:Lcq1;
-
-    .line 23
-    .line 24
-    invoke-static {p0, p1, v0}, Lsl;->b(Lcq1;Lcq1;Lds;)V
-
-    .line 25
-    .line 26
-    .line 27
-    return-void
+    return-object p0
 .end method

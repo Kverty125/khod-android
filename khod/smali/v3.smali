@@ -1,198 +1,195 @@
-.class public final Lv3;
+.class public final synthetic Lv3;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
-
-# static fields
-.field public static final ii:Ljava/lang/ThreadLocal;
+# interfaces
+.implements Landroid/view/Choreographer$FrameCallback;
 
 
 # instance fields
-.field public final a:Lnx1;
+.field public final synthetic a:B
 
-.field public final b:Ljava/util/ArrayList;
-
-.field public final c:Lag;
-
-.field public final d:Ly;
-
-.field public final e:Lc60;
-
-.field public f:Z
-
-.field public g:F
-
-.field public h:Lxh2;
+.field public final synthetic b:Ljava/lang/Object;
 
 
 # direct methods
-.method static constructor <clinit>()V
+.method public synthetic constructor <init>(Landroidx/profileinstaller/ProfileInstallerInitializer;Landroid/content/Context;)V
+    .locals 0
+
+    .line 10
+    const/4 p1, 0x1
+
+    iput-byte p1, p0, Lv3;->a:B
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p2, p0, Lv3;->b:Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lz;)V
     .locals 1
 
     .line 1
-    new-instance v0, Ljava/lang/ThreadLocal;
+    const/4 v0, 0x0
 
     .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/lang/ThreadLocal;-><init>()V
+    iput-byte v0, p0, Lv3;->a:B
 
+    .line 3
     .line 4
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 5
     .line 6
-    sput-object v0, Lv3;->ii:Ljava/lang/ThreadLocal;
-
     .line 7
+    iput-object p1, p0, Lv3;->b:Ljava/lang/Object;
+
     .line 8
+    .line 9
     return-void
 .end method
 
-.method public constructor <init>(Lc60;)V
+
+# virtual methods
+.method public final doFrame(J)V
     .locals 3
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iget-byte p1, p0, Lv3;->a:B
 
     .line 2
     .line 3
+    iget-object p0, p0, Lv3;->b:Ljava/lang/Object;
+
     .line 4
-    new-instance v0, Lnx1;
-
     .line 5
+    packed-switch p1, :pswitch_data_0
+
     .line 6
-    const/4 v1, 0x0
-
     .line 7
-    invoke-direct {v0, v1}, Lnx1;-><init>(I)V
-
     .line 8
+    check-cast p0, Landroid/content/Context;
+
     .line 9
     .line 10
-    iput-object v0, p0, Lv3;->a:Lnx1;
+    sget p1, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 11
     .line 12
-    new-instance v0, Ljava/util/ArrayList;
+    const/16 p2, 0x1c
 
     .line 13
     .line 14
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    if-lt p1, p2, :cond_0
 
     .line 15
     .line 16
-    .line 17
-    iput-object v0, p0, Lv3;->b:Ljava/util/ArrayList;
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
 
+    .line 17
     .line 18
     .line 19
-    new-instance v0, Lag;
+    move-result-object p1
 
     .line 20
+    invoke-static {p1}, Ld3;->g(Landroid/os/Looper;)Landroid/os/Handler;
+
     .line 21
-    const/4 v2, 0x5
-
     .line 22
-    invoke-direct {v0, p0, v2}, Lag;-><init>(Ljava/lang/Object;B)V
-
     .line 23
+    move-result-object p1
+
     .line 24
+    goto :goto_0
+
     .line 25
-    iput-object v0, p0, Lv3;->c:Lag;
+    :cond_0
+    new-instance p1, Landroid/os/Handler;
 
     .line 26
     .line 27
-    new-instance v0, Ly;
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
 
     .line 28
     .line 29
-    const/4 v2, 0x1
-
     .line 30
-    invoke-direct {v0, p0, v2}, Ly;-><init>(Ljava/lang/Object;B)V
+    move-result-object p2
 
     .line 31
+    invoke-direct {p1, p2}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+
     .line 32
     .line 33
-    iput-object v0, p0, Lv3;->d:Ly;
-
     .line 34
+    :goto_0
+    new-instance p2, Ljava/util/Random;
+
     .line 35
-    iput-boolean v1, p0, Lv3;->f:Z
-
     .line 36
-    .line 37
-    const/high16 v0, 0x3f800000    # 1.0f
+    invoke-direct {p2}, Ljava/util/Random;-><init>()V
 
+    .line 37
     .line 38
     .line 39
-    iput v0, p0, Lv3;->g:F
+    const/16 v0, 0x3e8
 
     .line 40
     .line 41
-    iput-object p1, p0, Lv3;->e:Lc60;
+    invoke-virtual {p2, v0}, Ljava/util/Random;->nextInt(I)I
 
     .line 42
     .line 43
+    .line 44
+    move-result p2
+
+    .line 45
+    new-instance v0, Lt4;
+
+    .line 46
+    .line 47
+    const/4 v1, 0x2
+
+    .line 48
+    invoke-direct {v0, p0, v1}, Lt4;-><init>(Landroid/content/Context;B)V
+
+    .line 49
+    .line 50
+    .line 51
+    add-int/lit16 p2, p2, 0x1388
+
+    .line 52
+    .line 53
+    int-to-long v1, p2
+
+    .line 54
+    invoke-virtual {p1, v0, v1, v2}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
+
+    .line 55
+    .line 56
+    .line 57
     return-void
-.end method
 
-.method public static a()Lv3;
-    .locals 4
+    .line 58
+    :pswitch_0
+    check-cast p0, Lz;
 
-    .line 1
-    sget-object v0, Lv3;->ii:Ljava/lang/ThreadLocal;
+    .line 59
+    .line 60
+    invoke-virtual {p0}, Lz;->run()V
 
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/ThreadLocal;->get()Ljava/lang/Object;
+    .line 61
+    .line 62
+    .line 63
+    return-void
 
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v1
+    .line 64
+    nop
 
-    .line 7
-    if-nez v1, :cond_0
-
-    .line 8
-    .line 9
-    new-instance v1, Lv3;
-
-    .line 10
-    .line 11
-    new-instance v2, Lc60;
-
-    .line 12
-    .line 13
-    const/4 v3, 0x2
-
-    .line 14
-    invoke-direct {v2, v3}, Lc60;-><init>(B)V
-
-    .line 15
-    .line 16
-    .line 17
-    invoke-direct {v1, v2}, Lv3;-><init>(Lc60;)V
-
-    .line 18
-    .line 19
-    .line 20
-    invoke-virtual {v0, v1}, Ljava/lang/ThreadLocal;->set(Ljava/lang/Object;)V
-
-    .line 21
-    .line 22
-    .line 23
-    :cond_0
-    invoke-virtual {v0}, Ljava/lang/ThreadLocal;->get()Ljava/lang/Object;
-
-    .line 24
-    .line 25
-    .line 26
-    move-result-object v0
-
-    .line 27
-    check-cast v0, Lv3;
-
-    .line 28
-    .line 29
-    return-object v0
+    .line 65
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

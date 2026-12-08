@@ -1,38 +1,54 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
-/* JADX INFO: loaded from: classes.dex */
-public final class fa implements k91 {
-    public static final fa a = new fa();
-    public static final lg0 b = lg0.a("sdkVersion");
-    public static final lg0 c = lg0.a("model");
-    public static final lg0 d = lg0.a("hardware");
-    public static final lg0 e = lg0.a("device");
-    public static final lg0 f = lg0.a("product");
-    public static final lg0 g = lg0.a("osBuild");
-    public static final lg0 h = lg0.a("manufacturer");
-    public static final lg0 ii = lg0.a("fingerprint");
-    public static final lg0 jj = lg0.a("locale");
-    public static final lg0 kk = lg0.a("country");
-    public static final lg0 ll = lg0.a("mccMnc");
-    public static final lg0 mm = lg0.a("applicationBuild");
+import android.graphics.Bitmap;
+import android.graphics.BitmapFactory;
+import java.io.File;
 
-    @Override // defpackage.nb0
-    public final void a(Object obj, Object obj2) {
-        l3 l3Var = (l3) obj;
-        l91 l91Var = (l91) obj2;
-        l91Var.a(b, ((lb) l3Var).a);
-        lb lbVar = (lb) l3Var;
-        l91Var.a(c, lbVar.b);
-        l91Var.a(d, lbVar.c);
-        l91Var.a(e, lbVar.d);
-        l91Var.a(f, lbVar.e);
-        l91Var.a(g, lbVar.f);
-        l91Var.a(h, lbVar.g);
-        l91Var.a(ii, lbVar.h);
-        l91Var.a(jj, lbVar.ii);
-        l91Var.a(kk, lbVar.jj);
-        l91Var.a(ll, lbVar.kk);
-        l91Var.a(mm, lbVar.ll);
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class fa {
+    public static final ea a = new ea(a51.jj((int) ((Runtime.getRuntime().maxMemory() / 1024) / 16), 2048, 8192));
+
+    public static Bitmap a(String str, File file, int i) {
+        ea eaVar = a;
+        Bitmap bitmap = (Bitmap) eaVar.get(str);
+        if (bitmap != null) {
+            return bitmap;
+        }
+        try {
+            BitmapFactory.Options options = new BitmapFactory.Options();
+            int i2 = 1;
+            options.inJustDecodeBounds = true;
+            BitmapFactory.decodeFile(file.getPath(), options);
+            if (options.outWidth <= 0 || options.outHeight <= 0) {
+                return null;
+            }
+            BitmapFactory.Options options2 = new BitmapFactory.Options();
+            int[] iArr = da.a;
+            int i3 = options.outWidth;
+            int i4 = options.outHeight;
+            if (i3 > 0 && i4 > 0 && i > 0) {
+                int iMax = Math.max(i3, i4);
+                while (true) {
+                    int i5 = i2 << 1;
+                    if (iMax / i5 < i) {
+                        break;
+                    }
+                    i2 = i5;
+                }
+            }
+            options2.inSampleSize = i2;
+            Bitmap bitmapDecodeFile = BitmapFactory.decodeFile(file.getPath(), options2);
+            if (bitmapDecodeFile == null) {
+                return null;
+            }
+            eaVar.put(str, bitmapDecodeFile);
+            return bitmapDecodeFile;
+        } catch (Exception unused) {
+            return null;
+        } catch (OutOfMemoryError unused2) {
+            eaVar.evictAll();
+            return null;
+        }
     }
 }

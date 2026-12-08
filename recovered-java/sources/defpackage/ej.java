@@ -1,17 +1,23 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class ej extends dl0 implements vk0 {
-    public static final ej jj = new ej(2, fj.class, "createSegment", "createSegment(JLkotlinx/coroutines/channels/ChannelSegment;)Lkotlinx/coroutines/channels/ChannelSegment;", 1);
+public final class ej extends u10 {
+    public /* synthetic */ Object f;
+    public final /* synthetic */ fj g;
+    public int h;
 
-    @Override // defpackage.vk0
-    public final Object g(Object obj, Object obj2) {
-        long jLongValue = ((Number) obj).longValue();
-        vr vrVar = (vr) obj2;
-        vr vrVar2 = fj.a;
-        dj djVar = vrVar.g;
-        djVar.getClass();
-        return new vr(jLongValue, vrVar, djVar, 0);
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public ej(fj fjVar, u10 u10Var) {
+        super(u10Var);
+        this.g = fjVar;
+    }
+
+    @Override // defpackage.id
+    public final Object kk(Object obj) {
+        this.f = obj;
+        this.h |= Integer.MIN_VALUE;
+        Object objA2 = this.g.a2(null, 0, 0L, this);
+        return objA2 == x20.c ? objA2 : new wr(objA2);
     }
 }

@@ -1,31 +1,68 @@
 package defpackage;
 
-import java.util.Iterator;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class re2 {
-    public final se2 a = new se2();
+public final class re2 {
+    public int a;
+    public int b;
+    public int c;
+    public int d;
+    public int e;
 
-    public final void a() {
-        se2 se2Var = this.a;
-        if (!se2Var.d) {
-            se2Var.d = true;
-            synchronized (se2Var.a) {
-                Iterator it = se2Var.b.values().iterator();
-                while (it.hasNext()) {
-                    se2.a((AutoCloseable) it.next());
-                }
-                Iterator it2 = se2Var.c.iterator();
-                while (it2.hasNext()) {
-                    se2.a((AutoCloseable) it2.next());
-                }
-                se2Var.c.clear();
+    public final boolean a() {
+        int i;
+        int i2;
+        int i3;
+        int i4 = this.a;
+        int i5 = 2;
+        if ((i4 & 7) != 0) {
+            int i6 = this.d;
+            int i7 = this.b;
+            if (i6 > i7) {
+                i3 = 1;
+            } else {
+                i3 = i6 == i7 ? 2 : 4;
+            }
+            if ((i3 & i4) == 0) {
+                return false;
             }
         }
-        b();
-    }
-
-    public void b() {
+        if ((i4 & 112) != 0) {
+            int i8 = this.d;
+            int i9 = this.c;
+            if (i8 > i9) {
+                i2 = 1;
+            } else {
+                i2 = i8 == i9 ? 2 : 4;
+            }
+            if (((i2 << 4) & i4) == 0) {
+                return false;
+            }
+        }
+        if ((i4 & 1792) != 0) {
+            int i10 = this.e;
+            int i11 = this.b;
+            if (i10 > i11) {
+                i = 1;
+            } else {
+                i = i10 == i11 ? 2 : 4;
+            }
+            if (((i << 8) & i4) == 0) {
+                return false;
+            }
+        }
+        if ((i4 & 28672) != 0) {
+            int i12 = this.e;
+            int i13 = this.c;
+            if (i12 > i13) {
+                i5 = 1;
+            } else if (i12 != i13) {
+                i5 = 4;
+            }
+            if ((i4 & (i5 << 12)) == 0) {
+                return false;
+            }
+        }
+        return true;
     }
 }

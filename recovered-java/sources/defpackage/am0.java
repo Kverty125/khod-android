@@ -1,42 +1,36 @@
 package defpackage;
 
-import java.util.ArrayList;
-import java.util.List;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class am0 {
-    public final cm0 a;
-    public final ArrayList b;
-    public final List c;
-    public final ArrayList d;
-    public final List e;
+    public static final am0 c;
+    public static final am0 d;
+    public static final am0 e;
+    public static final am0 f;
+    public static final /* synthetic */ am0[] g;
+    public static final /* synthetic */ id0 h;
 
-    public am0(String str, cm0 cm0Var, ArrayList arrayList, List list, ArrayList arrayList2, List list2) {
-        str.getClass();
-        this.a = cm0Var;
-        this.b = arrayList;
-        this.c = list;
-        this.d = arrayList2;
-        this.e = list2;
+    static {
+        am0 am0Var = new am0("OPENING", 0);
+        c = am0Var;
+        am0 am0Var2 = new am0("MIDDLEGAME", 1);
+        d = am0Var2;
+        am0 am0Var3 = new am0("ENDGAME", 2);
+        e = am0Var3;
+        am0 am0Var4 = new am0("UNKNOWN", 3);
+        f = am0Var4;
+        am0[] am0VarArr = {am0Var, am0Var2, am0Var3, am0Var4};
+        g = am0VarArr;
+        h = s40.qq(am0VarArr);
     }
 
-    public final int a() {
-        ArrayList arrayList = this.b;
-        int i = 0;
-        if (arrayList.isEmpty()) {
-            return 0;
-        }
-        int size = arrayList.size();
-        int i2 = 0;
-        while (i2 < size) {
-            Object obj = arrayList.get(i2);
-            i2++;
-            if (((bm0) obj).d != null && (i = i + 1) < 0) {
-                uy.i3();
-                throw null;
-            }
-        }
-        return i;
+    public static am0 valueOf(String str) {
+        return (am0) Enum.valueOf(am0.class, str);
+    }
+
+    public static am0[] values() {
+        return (am0[]) g.clone();
     }
 }

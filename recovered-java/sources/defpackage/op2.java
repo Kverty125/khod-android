@@ -1,38 +1,45 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import java.lang.reflect.Field;
+import java.security.PrivilegedExceptionAction;
+import sun.misc.Unsafe;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class op2 extends nq2 {
-    private static final op2 zzb;
-    private int zzd;
-    private vp2 zze;
-    private vp2 zzf;
-    private int zzg;
+public final /* synthetic */ class op2 implements PrivilegedExceptionAction {
+    public final /* synthetic */ byte a;
 
-    static {
-        op2 op2Var = new op2();
-        zzb = op2Var;
-        nq2.f(op2.class, op2Var);
-    }
-
-    @Override // defpackage.nq2
-    public final Object jj(int i) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
+    @Override // java.security.PrivilegedExceptionAction
+    public final Object run() throws IllegalAccessException {
+        int i = 0;
+        switch (this.a) {
+            case 0:
+                Unsafe unsafe = lp2.f;
+                Field[] declaredFields = Unsafe.class.getDeclaredFields();
+                int length = declaredFields.length;
+                while (i < length) {
+                    Field field = declaredFields[i];
+                    field.setAccessible(true);
+                    Object obj = field.get(null);
+                    if (Unsafe.class.isInstance(obj)) {
+                        return (Unsafe) Unsafe.class.cast(obj);
+                    }
+                    i++;
+                }
+                throw new NoSuchFieldError("the Unsafe");
+            default:
+                Field[] declaredFields2 = Unsafe.class.getDeclaredFields();
+                int length2 = declaredFields2.length;
+                while (i < length2) {
+                    Field field2 = declaredFields2[i];
+                    field2.setAccessible(true);
+                    Object obj2 = field2.get(null);
+                    if (Unsafe.class.isInstance(obj2)) {
+                        return (Unsafe) Unsafe.class.cast(obj2);
+                    }
+                    i++;
+                }
+                return null;
         }
-        if (i2 == 2) {
-            return new lr2(zzb, "\u0004\u0003\u0000\u0001\u0001\u0003\u0003\u0000\u0000\u0000\u0001ဉ\u0000\u0002ဉ\u0001\u0003᠌\u0002", new Object[]{"zzd", "zze", "zzf", "zzg", wp2.b});
-        }
-        if (i2 == 3) {
-            return new op2();
-        }
-        if (i2 == 4) {
-            return new mp2(zzb);
-        }
-        if (i2 == 5) {
-            return zzb;
-        }
-        throw null;
     }
 }

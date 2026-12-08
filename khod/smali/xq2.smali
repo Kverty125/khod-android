@@ -1,348 +1,391 @@
-.class public final enum Lxq2;
-.super Ljava/lang/Enum;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-
-# static fields
-.field public static final enum d:Lxq2;
-
-.field public static final enum e:Lxq2;
-
-.field public static final enum f:Lxq2;
-
-.field public static final enum g:Lxq2;
-
-.field public static final enum h:Lxq2;
-
-.field public static final enum ii:Lxq2;
-
-.field public static final enum jj:Lxq2;
-
-.field public static final enum kk:Lxq2;
-
-.field public static final enum ll:Lxq2;
-
-.field public static final enum mm:Lxq2;
-
-.field public static final synthetic nn:[Lxq2;
+.class public final Lxq2;
+.super Lwq2;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final c:Ljava/lang/Class;
+.field public final e:[B
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 13
+.method public constructor <init>([B)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lxq2;
+    invoke-direct {p0}, Lwq2;-><init>()V
 
     .line 2
     .line 3
-    const-string v1, "VOID"
+    .line 4
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 5
+    .line 6
+    .line 7
+    iput-object p1, p0, Lxq2;->e:[B
+
+    .line 8
+    .line 9
+    return-void
+.end method
+
+
+# virtual methods
+.method public final b(I)B
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lxq2;->e:[B
+
+    .line 2
+    .line 3
+    aget-byte p0, p0, p1
 
     .line 4
     .line 5
-    const/4 v2, 0x0
+    return p0
+.end method
+
+.method public final c(I)B
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lxq2;->e:[B
+
+    .line 2
+    .line 3
+    aget-byte p0, p0, p1
+
+    .line 4
+    .line 5
+    return p0
+.end method
+
+.method public final d(II)I
+    .locals 1
+
+    .line 1
+    iget-object p0, p0, Lxq2;->e:[B
+
+    .line 2
+    .line 3
+    const/4 v0, 0x0
+
+    .line 4
+    invoke-static {p1, p0, v0, p2}, Lor2;->a(I[BII)I
+
+    .line 5
+    .line 6
+    .line 7
+    move-result p0
+
+    .line 8
+    return p0
+.end method
+
+.method public final e()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lxq2;->e:[B
+
+    .line 2
+    .line 3
+    array-length p0, p0
+
+    .line 4
+    return p0
+.end method
+
+.method public final f(II)Lwq2;
+    .locals 1
+
+    .line 1
+    iget-object p0, p0, Lxq2;->e:[B
+
+    .line 2
+    .line 3
+    array-length p1, p0
+
+    .line 4
+    const/4 v0, 0x0
+
+    .line 5
+    invoke-static {v0, p2, p1}, Lwq2;->ii(III)I
 
     .line 6
-    const-class v3, Ljava/lang/Void;
-
     .line 7
     .line 8
-    invoke-direct {v0, v1, v2, v3}, Lxq2;-><init>(Ljava/lang/String;ILjava/lang/Class;)V
+    move-result p1
 
     .line 9
+    if-nez p1, :cond_0
+
     .line 10
     .line 11
-    sput-object v0, Lxq2;->d:Lxq2;
+    sget-object p0, Lwq2;->d:Lxq2;
 
     .line 12
     .line 13
-    new-instance v1, Lxq2;
+    return-object p0
 
     .line 14
+    :cond_0
+    new-instance p2, Lvq2;
+
     .line 15
-    const-string v2, "INT"
+    .line 16
+    invoke-direct {p2, p0, v0, p1}, Lvq2;-><init>([BII)V
+
+    .line 17
+    .line 18
+    .line 19
+    return-object p2
+.end method
+
+.method public final g(Lyq2;)V
+    .locals 2
+
+    .line 1
+    iget-object p0, p0, Lxq2;->e:[B
+
+    .line 2
+    .line 3
+    array-length v0, p0
+
+    .line 4
+    const/4 v1, 0x0
+
+    .line 5
+    invoke-virtual {p1, p0, v1, v0}, Lyq2;->b([BII)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public final h(Lwq2;)Z
+    .locals 7
+
+    .line 1
+    instance-of v0, p1, Lxq2;
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lxq2;->e:[B
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    check-cast p1, Lxq2;
+
+    .line 8
+    .line 9
+    iget-object p0, p1, Lxq2;->e:[B
+
+    .line 10
+    .line 11
+    invoke-static {v1, p0}, Ljava/util/Arrays;->equals([B[B)Z
+
+    .line 12
+    .line 13
+    .line 14
+    move-result p0
+
+    .line 15
+    return p0
 
     .line 16
-    .line 17
-    const/4 v3, 0x1
+    :cond_0
+    instance-of v2, p1, Lvq2;
 
+    .line 17
     .line 18
-    const-class v4, Ljava/lang/Integer;
+    if-eqz v2, :cond_5
 
     .line 19
     .line 20
-    invoke-direct {v1, v2, v3, v4}, Lxq2;-><init>(Ljava/lang/String;ILjava/lang/Class;)V
+    move-object v3, p1
 
     .line 21
+    check-cast v3, Lvq2;
+
     .line 22
     .line 23
-    sput-object v1, Lxq2;->e:Lxq2;
+    iget v4, v3, Lvq2;->g:I
 
     .line 24
     .line 25
-    new-instance v2, Lxq2;
+    array-length v5, v1
 
     .line 26
-    .line 27
-    const-string v3, "LONG"
+    if-gt v5, v4, :cond_4
 
+    .line 27
     .line 28
+    const/4 v6, 0x0
+
     .line 29
-    const/4 v5, 0x2
+    if-gt v5, v4, :cond_3
 
     .line 30
-    const-class v6, Ljava/lang/Long;
-
     .line 31
-    .line 32
-    invoke-direct {v2, v3, v5, v6}, Lxq2;-><init>(Ljava/lang/String;ILjava/lang/Class;)V
+    if-eqz v0, :cond_1
 
+    .line 32
     .line 33
+    check-cast p1, Lxq2;
+
     .line 34
     .line 35
-    sput-object v2, Lxq2;->f:Lxq2;
+    iget-object p0, p1, Lxq2;->e:[B
 
     .line 36
     .line 37
-    new-instance v3, Lxq2;
+    invoke-static {v1, v6, p0, v6, v5}, Lwq2;->kk([BI[BII)Z
 
     .line 38
     .line 39
-    const-string v5, "FLOAT"
-
     .line 40
+    move-result p0
+
     .line 41
-    const/4 v6, 0x3
+    return p0
 
     .line 42
-    const-class v7, Ljava/lang/Float;
+    :cond_1
+    if-eqz v2, :cond_2
 
     .line 43
     .line 44
-    invoke-direct {v3, v5, v6, v7}, Lxq2;-><init>(Ljava/lang/String;ILjava/lang/Class;)V
+    iget-object p0, v3, Lvq2;->e:[B
 
     .line 45
     .line 46
+    iget p1, v3, Lvq2;->f:I
+
     .line 47
-    sput-object v3, Lxq2;->g:Lxq2;
-
     .line 48
+    invoke-static {v1, v6, p0, p1, v5}, Lwq2;->kk([BI[BII)Z
+
     .line 49
-    move-object v5, v4
-
     .line 50
-    new-instance v4, Lxq2;
-
     .line 51
+    move-result p0
+
     .line 52
-    const-string v6, "DOUBLE"
+    return p0
 
     .line 53
+    :cond_2
+    invoke-virtual {p1, v6, v5}, Lwq2;->f(II)Lwq2;
+
     .line 54
-    const/4 v7, 0x4
-
     .line 55
-    const-class v8, Ljava/lang/Double;
-
     .line 56
+    move-result-object p1
+
     .line 57
-    invoke-direct {v4, v6, v7, v8}, Lxq2;-><init>(Ljava/lang/String;ILjava/lang/Class;)V
+    invoke-virtual {p0, v6, v5}, Lxq2;->f(II)Lwq2;
 
     .line 58
     .line 59
     .line 60
-    sput-object v4, Lxq2;->h:Lxq2;
+    move-result-object p0
 
     .line 61
+    invoke-virtual {p1, p0}, Lwq2;->equals(Ljava/lang/Object;)Z
+
     .line 62
-    move-object v6, v5
-
     .line 63
-    new-instance v5, Lxq2;
-
     .line 64
+    move-result p0
+
     .line 65
-    const-string v7, "BOOLEAN"
+    return p0
 
     .line 66
-    .line 67
-    const/4 v8, 0x5
+    :cond_3
+    const-string p0, "Ran off end of other: 0, "
 
+    .line 67
     .line 68
-    const-class v9, Ljava/lang/Boolean;
+    const-string p1, ", "
 
     .line 69
     .line 70
-    invoke-direct {v5, v7, v8, v9}, Lxq2;-><init>(Ljava/lang/String;ILjava/lang/Class;)V
+    invoke-static {v5, v4, p0, p1}, Lvj0;->mm(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 71
     .line 72
     .line 73
-    sput-object v5, Lxq2;->ii:Lxq2;
+    move-result-object p0
 
     .line 74
+    invoke-static {p0}, Ln40;->qq(Ljava/lang/String;)V
+
     .line 75
-    move-object v7, v6
-
     .line 76
-    new-instance v6, Lxq2;
-
     .line 77
+    return v6
+
     .line 78
-    const-string v8, "STRING"
+    :cond_4
+    new-instance p0, Ljava/lang/IllegalArgumentException;
 
     .line 79
     .line 80
-    const/4 v9, 0x6
+    new-instance p1, Ljava/lang/StringBuilder;
 
     .line 81
-    const-class v10, Ljava/lang/String;
-
     .line 82
-    .line 83
-    invoke-direct {v6, v8, v9, v10}, Lxq2;-><init>(Ljava/lang/String;ILjava/lang/Class;)V
+    const-string v0, "Length too large: "
 
+    .line 83
     .line 84
+    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
     .line 85
     .line 86
-    sput-object v6, Lxq2;->jj:Lxq2;
-
     .line 87
+    invoke-virtual {p1, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
     .line 88
-    move-object v8, v7
-
     .line 89
-    new-instance v7, Lxq2;
-
     .line 90
-    .line 91
-    sget-object v9, Lcq2;->d:Ldq2;
+    invoke-virtual {p1, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
+    .line 91
     .line 92
     .line 93
-    const-string v9, "BYTE_STRING"
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 94
     .line 95
-    const/4 v10, 0x7
-
     .line 96
-    const-class v11, Lcq2;
+    move-result-object p1
 
     .line 97
-    .line 98
-    invoke-direct {v7, v9, v10, v11}, Lxq2;-><init>(Ljava/lang/String;ILjava/lang/Class;)V
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
+    .line 98
     .line 99
     .line 100
+    throw p0
+
     .line 101
-    sput-object v7, Lxq2;->kk:Lxq2;
+    :cond_5
+    invoke-virtual {p1, p0}, Lwq2;->h(Lwq2;)Z
 
     .line 102
     .line 103
-    move-object v9, v8
-
     .line 104
-    new-instance v8, Lxq2;
+    move-result p0
 
     .line 105
-    .line 106
-    const-string v10, "ENUM"
-
-    .line 107
-    .line 108
-    const/16 v11, 0x8
-
-    .line 109
-    .line 110
-    invoke-direct {v8, v10, v11, v9}, Lxq2;-><init>(Ljava/lang/String;ILjava/lang/Class;)V
-
-    .line 111
-    .line 112
-    .line 113
-    sput-object v8, Lxq2;->ll:Lxq2;
-
-    .line 114
-    .line 115
-    new-instance v9, Lxq2;
-
-    .line 116
-    .line 117
-    const-string v10, "MESSAGE"
-
-    .line 118
-    .line 119
-    const/16 v11, 0x9
-
-    .line 120
-    .line 121
-    const-class v12, Ljava/lang/Object;
-
-    .line 122
-    .line 123
-    invoke-direct {v9, v10, v11, v12}, Lxq2;-><init>(Ljava/lang/String;ILjava/lang/Class;)V
-
-    .line 124
-    .line 125
-    .line 126
-    sput-object v9, Lxq2;->mm:Lxq2;
-
-    .line 127
-    .line 128
-    filled-new-array/range {v0 .. v9}, [Lxq2;
-
-    .line 129
-    .line 130
-    .line 131
-    move-result-object v0
-
-    .line 132
-    sput-object v0, Lxq2;->nn:[Lxq2;
-
-    .line 133
-    .line 134
-    return-void
-.end method
-
-.method public constructor <init>(Ljava/lang/String;ILjava/lang/Class;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p3, p0, Lxq2;->c:Ljava/lang/Class;
-
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public static values()[Lxq2;
-    .locals 1
-
-    .line 1
-    sget-object v0, Lxq2;->nn:[Lxq2;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, [Lxq2;->clone()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    check-cast v0, [Lxq2;
-
-    .line 8
-    .line 9
-    return-object v0
+    return p0
 .end method

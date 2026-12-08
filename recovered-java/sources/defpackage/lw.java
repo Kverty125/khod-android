@@ -1,78 +1,61 @@
 package defpackage;
 
-import java.util.Comparator;
-import java.util.LinkedHashMap;
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class lw implements Comparator {
-    public final /* synthetic */ byte a;
-    public final /* synthetic */ Object b;
-    public final /* synthetic */ Object c;
+public final class lw implements k11 {
+    public final ac2 a;
+    public final yc0 b;
 
-    public /* synthetic */ lw(Object obj, Object obj2, byte b) {
-        this.a = b;
-        this.b = obj;
-        this.c = obj2;
+    public lw(String str, String str2, ac2 ac2Var, yc0 yc0Var) {
+        str.getClass();
+        str2.getClass();
+        this.a = ac2Var;
+        this.b = yc0Var;
+        ac2Var.e("ucinewgame");
     }
 
-    @Override // java.util.Comparator
-    public final int compare(Object obj, Object obj2) {
-        byte b = this.a;
-        Object obj3 = this.b;
-        Object obj4 = this.c;
-        switch (b) {
-            case 0:
-                float[] fArr = (float[]) obj4;
-                float[][] fArr2 = ((mw) obj3).b;
-                int iIntValue = ((Number) obj).intValue();
-                float fAbs = 0.0f;
-                float fAbs2 = 0.0f;
-                for (int i = 0; i < 256; i++) {
-                    float[] fArr3 = fArr2[iIntValue];
-                    int i2 = i * 3;
-                    fArr3.getClass();
-                    fArr.getClass();
-                    fAbs2 += Math.abs(fArr3[i2 + 2] - fArr[2]) + fy1.c(fArr3[i2 + 1], fArr[1], Math.abs(fArr3[i2] - fArr[0]));
+    @Override // defpackage.k11
+    public final String a(nw0 nw0Var, long j, hk0 hk0Var) {
+        yc0 yc0VarB = yc0.b(this.b, a51.ll(j, 10L, 600000L), null, 0, 0, 0, null, 126);
+        if (nw0Var instanceof fw0) {
+            bc2 bc2Var = this.a.e;
+            if ((bc2Var != null ? bc2Var.b("UCI_Chess960") : null) != null) {
+                this.a.f("UCI_Chess960", "true");
+                ac2 ac2Var = this.a;
+                fw0 fw0Var = (fw0) nw0Var;
+                String str = fw0Var.a;
+                List listK = uy.K(fw0Var.e);
+                ArrayList arrayList = new ArrayList(wy.j1(listK, 10));
+                Iterator it = listK.iterator();
+                while (it.hasNext()) {
+                    arrayList.add(((vi1) it.next()).a.a);
                 }
-                Float fValueOf = Float.valueOf(fAbs2);
-                int iIntValue2 = ((Number) obj2).intValue();
-                for (int i3 = 0; i3 < 256; i3++) {
-                    float[] fArr4 = fArr2[iIntValue2];
-                    int i4 = i3 * 3;
-                    fArr4.getClass();
-                    fArr.getClass();
-                    fAbs += Math.abs(fArr4[i4 + 2] - fArr[2]) + fy1.c(fArr4[i4 + 1], fArr[1], Math.abs(fArr4[i4] - fArr[0]));
+                return ac2Var.d(str, arrayList, yc0VarB, hk0Var).a;
+            }
+        } else {
+            gw0 gw0Var = nw0Var instanceof gw0 ? (gw0) nw0Var : null;
+            if (gw0Var != null) {
+                this.a.f("UCI_Chess960", "false");
+                ac2 ac2Var2 = this.a;
+                String str2 = gw0Var.a;
+                List listK2 = uy.K(gw0Var.c);
+                ArrayList arrayList2 = new ArrayList(wy.j1(listK2, 10));
+                Iterator it2 = listK2.iterator();
+                while (it2.hasNext()) {
+                    arrayList2.add(((vi1) it2.next()).a.a);
                 }
-                return fValueOf.compareTo(Float.valueOf(fAbs));
-            case 1:
-                ex1 ex1Var = ((no0) obj4).f;
-                int iCompare = ((d62) obj3).compare(obj, obj2);
-                if (iCompare != 0) {
-                    return iCompare;
-                }
-                gq1 gq1Var = ih.a;
-                return Integer.valueOf(ih.b1(ex1Var, (py1) obj)).compareTo(Integer.valueOf(ih.b1(ex1Var, (py1) obj2)));
-            case 2:
-                LinkedHashMap linkedHashMap = (LinkedHashMap) obj4;
-                int iCompare2 = ((cm) obj3).compare(obj, obj2);
-                if (iCompare2 != 0) {
-                    return iCompare2;
-                }
-                z92 z92Var = (z92) linkedHashMap.get(((v92) obj).a);
-                Integer numValueOf = z92Var != null ? Integer.valueOf(z92Var.a) : 0;
-                z92 z92Var2 = (z92) linkedHashMap.get(((v92) obj2).a);
-                return numValueOf.compareTo(z92Var2 != null ? Integer.valueOf(z92Var2.a) : 0);
-            default:
-                LinkedHashMap linkedHashMap2 = (LinkedHashMap) obj4;
-                int iCompare3 = ((lw) obj3).compare(obj, obj2);
-                if (iCompare3 != 0) {
-                    return iCompare3;
-                }
-                z92 z92Var3 = (z92) linkedHashMap2.get(((v92) obj).a);
-                Long lValueOf = z92Var3 != null ? Long.valueOf(z92Var3.b) : 0L;
-                z92 z92Var4 = (z92) linkedHashMap2.get(((v92) obj2).a);
-                return lValueOf.compareTo(z92Var4 != null ? Long.valueOf(z92Var4.b) : 0L);
+                return ac2Var2.d(str2, arrayList2, yc0VarB, hk0Var).a;
+            }
         }
+        return null;
+    }
+
+    @Override // defpackage.k11
+    public final void close() {
+        this.a.a();
     }
 }

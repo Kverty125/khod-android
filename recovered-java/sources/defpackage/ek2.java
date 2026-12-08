@@ -1,21 +1,23 @@
 package defpackage;
 
-import java.util.Iterator;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class ek2 implements Iterator {
-    public final /* synthetic */ byte c;
+public final class ek2 {
+    public final String a;
+    public final String b;
+    public final dz1 c;
+    public final di1 d;
+    public final double e;
+    public final String f;
 
-    @Override // java.util.Iterator
-    public final void remove() {
-        switch (this.c) {
-            case 0:
-                throw new UnsupportedOperationException();
-            case 1:
-                throw new UnsupportedOperationException();
-            default:
-                throw new UnsupportedOperationException();
-        }
+    public ek2(String str, String str2, dz1 dz1Var, di1 di1Var, double d, String str3) {
+        dz1Var.getClass();
+        di1Var.getClass();
+        this.a = str;
+        this.b = str2;
+        this.c = dz1Var;
+        this.d = di1Var;
+        this.e = d;
+        this.f = str3;
     }
 }

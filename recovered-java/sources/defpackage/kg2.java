@@ -1,17 +1,35 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public class kg2 extends jg2 {
-    public kg2() {
+public final class kg2 {
+    public final double a;
+    public final double b;
+    public final short c;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public kg2(double d, double d2, int i) {
+        this.a = d;
+        this.b = d2;
+        this.c = i;
     }
 
-    @Override // defpackage.mg2
-    public void c(int i, lq0 lq0Var) {
-        this.c.setInsets(vg2.a(i), lq0Var.e());
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof kg2)) {
+            return false;
+        }
+        kg2 kg2Var = (kg2) obj;
+        return Double.compare(this.a, kg2Var.a) == 0 && Double.compare(this.b, kg2Var.b) == 0 && this.c == kg2Var.c;
     }
 
-    public kg2(xg2 xg2Var) {
-        super(xg2Var);
+    public final int hashCode() {
+        return Integer.hashCode(this.c) + ty1.d(this.b, ((Double.hashCode(this.a) * 31) + 1082310656) * 31, 31);
+    }
+
+    public final String toString() {
+        return "Level(tauCp=" + this.a + ", capCp=600.0, pRandom=" + this.b + ", rawElo=" + ((int) this.c) + ")";
     }
 }

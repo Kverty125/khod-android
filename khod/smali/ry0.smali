@@ -1,9 +1,9 @@
 .class public final synthetic Lry0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Landroid/content/DialogInterface$OnClickListener;
+.implements Lwk0;
 
 
 # instance fields
@@ -35,289 +35,262 @@
 
 
 # virtual methods
-.method public final onClick(Landroid/content/DialogInterface;I)V
-    .locals 2
+.method public final g(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 6
 
     .line 1
-    iget-byte p1, p0, Lry0;->c:B
+    iget-byte v0, p0, Lry0;->c:B
 
     .line 2
     .line 3
-    iget-object p0, p0, Lry0;->d:Lcom/chess/assistant/MainActivity;
+    sget-object v1, Lqc2;->a:Lqc2;
 
     .line 4
     .line 5
-    packed-switch p1, :pswitch_data_0
+    iget-object p0, p0, Lry0;->d:Lcom/chess/assistant/MainActivity;
 
     .line 6
     .line 7
-    .line 8
-    sget-object p1, Lcom/chess/assistant/MainActivity;->J:Ljava/util/LinkedHashMap;
+    packed-switch v0, :pswitch_data_0
 
+    .line 8
     .line 9
     .line 10
-    const-class p1, Landroid/app/NotificationManager;
+    check-cast p1, Lfg;
 
     .line 11
     .line 12
-    invoke-virtual {p0, p1}, Landroid/content/Context;->getSystemService(Ljava/lang/Class;)Ljava/lang/Object;
+    check-cast p2, Ljava/lang/String;
 
     .line 13
     .line 14
-    .line 15
-    move-result-object p1
+    sget-object v0, Lcom/chess/assistant/MainActivity;->I:Ljava/util/LinkedHashMap;
 
+    .line 15
     .line 16
-    check-cast p1, Landroid/app/NotificationManager;
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 17
     .line 18
-    const-string p2, "chess_play_reminders"
-
     .line 19
-    .line 20
-    if-eqz p1, :cond_0
+    invoke-virtual {p0}, Landroid/app/Activity;->isFinishing()Z
 
+    .line 20
     .line 21
     .line 22
-    invoke-virtual {p1, p2}, Landroid/app/NotificationManager;->getNotificationChannel(Ljava/lang/String;)Landroid/app/NotificationChannel;
+    move-result v0
 
     .line 23
+    if-nez v0, :cond_3
+
     .line 24
     .line 25
-    move-result-object p1
+    invoke-virtual {p0}, Landroid/app/Activity;->isDestroyed()Z
 
     .line 26
-    goto :goto_0
-
     .line 27
-    :cond_0
-    const/4 p1, 0x0
-
     .line 28
-    :goto_0
-    const-string v0, "android.provider.extra.APP_PACKAGE"
+    move-result v0
 
     .line 29
+    if-nez v0, :cond_3
+
     .line 30
-    if-eqz p1, :cond_1
-
     .line 31
+    iget-boolean v0, p0, Lcom/chess/assistant/MainActivity;->d1:Z
+
     .line 32
-    new-instance p1, Landroid/content/Intent;
-
     .line 33
+    if-nez v0, :cond_3
+
     .line 34
-    const-string v1, "android.settings.CHANNEL_NOTIFICATION_SETTINGS"
-
     .line 35
-    .line 36
-    invoke-direct {p1, v1}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+    sget-object v0, Lng;->a:Lng;
 
+    .line 36
     .line 37
+    sget-object v0, Lfg;->f:Lfg;
+
     .line 38
     .line 39
-    invoke-virtual {p0}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+    if-eq p1, v0, :cond_2
 
     .line 40
     .line 41
-    .line 42
-    move-result-object v1
+    if-ne p1, v0, :cond_0
 
+    .line 42
     .line 43
-    invoke-virtual {p1, v0, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+    const v0, 0x7f120598
 
     .line 44
     .line 45
     .line 46
-    move-result-object p1
+    goto :goto_0
 
     .line 47
-    const-string v0, "android.provider.extra.CHANNEL_ID"
+    :cond_0
+    const v0, 0x7f120596
 
     .line 48
     .line 49
-    invoke-virtual {p1, v0, p2}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
-
     .line 50
+    :goto_0
+    invoke-static {p1}, Lng;->b(Lfg;)I
+
     .line 51
     .line 52
-    move-result-object p1
-
     .line 53
-    goto :goto_1
+    move-result v2
 
     .line 54
-    :cond_1
-    new-instance p1, Landroid/content/Intent;
+    if-nez p2, :cond_1
 
     .line 55
     .line 56
-    const-string p2, "android.settings.APP_NOTIFICATION_SETTINGS"
+    const-string v3, "button"
 
     .line 57
     .line 58
-    invoke-direct {p1, p2}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+    goto :goto_1
 
     .line 59
-    .line 60
-    .line 61
-    invoke-virtual {p0}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+    :cond_1
+    move-object v3, p2
 
+    .line 60
+    :goto_1
+    new-instance v4, Lh9;
+
+    .line 61
     .line 62
+    const/16 v5, 0x16
+
     .line 63
     .line 64
-    move-result-object p2
+    invoke-direct {v4, p0, p1, p2, v5}, Lh9;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 65
-    invoke-virtual {p1, v0, p2}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
-
     .line 66
     .line 67
+    invoke-virtual {p0, v0, v2, v3, v4}, Lcom/chess/assistant/MainActivity;->me(IILjava/lang/String;Lhk0;)V
+
     .line 68
-    move-result-object p1
-
     .line 69
-    :goto_1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 70
-    .line 71
-    .line 72
-    :try_start_0
-    invoke-virtual {p0, p1}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    goto :goto_2
 
+    .line 71
+    :cond_2
+    invoke-static {p0, p1, p2}, Lcom/chess/assistant/MainActivity;->p0(Lcom/chess/assistant/MainActivity;Lfg;Ljava/lang/String;)V
+
+    .line 72
     .line 73
     .line 74
+    :cond_3
+    :goto_2
+    return-object v1
+
     .line 75
-    :catchall_0
-    return-void
+    :pswitch_0
+    check-cast p1, Ljava/lang/String;
 
     .line 76
-    :pswitch_0
-    sget-object p1, Lcom/chess/assistant/MainActivity;->J:Ljava/util/LinkedHashMap;
-
     .line 77
+    check-cast p2, Ljava/lang/String;
+
     .line 78
-    const-string p1, "reminders"
-
     .line 79
-    .line 80
-    invoke-virtual {p0, p1}, Lcom/chess/assistant/MainActivity;->so(Ljava/lang/String;)V
+    sget-object v0, Lcom/chess/assistant/MainActivity;->I:Ljava/util/LinkedHashMap;
 
+    .line 80
     .line 81
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 82
     .line 83
-    return-void
-
     .line 84
-    :pswitch_1
-    sget-object p1, Lcom/chess/assistant/MainActivity;->J:Ljava/util/LinkedHashMap;
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 85
     .line 86
-    sget-object p1, Lfh;->a:Lfh;
-
     .line 87
-    .line 88
-    invoke-static {p0}, Lfh;->d(Landroid/content/Context;)Z
+    invoke-virtual {p0}, Lcom/chess/assistant/MainActivity;->g3()Lw72;
 
+    .line 88
     .line 89
     .line 90
+    move-result-object p0
+
     .line 91
-    move-result p1
+    new-instance v0, Ldh1;
 
     .line 92
-    if-eqz p1, :cond_2
-
     .line 93
-    .line 94
-    invoke-virtual {p0}, Lcom/chess/assistant/MainActivity;->g3()Lg72;
+    const-string v2, "target"
 
+    .line 94
     .line 95
+    const-string v3, "review_flow"
+
     .line 96
     .line 97
-    move-result-object p1
+    invoke-direct {v0, v2, v3}, Ldh1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 98
-    sget-object p2, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-
     .line 99
     .line 100
-    new-instance v0, Lyg1;
+    new-instance v2, Ldh1;
 
     .line 101
     .line 102
-    const-string v1, "opened_settings"
+    const-string v3, "state"
 
     .line 103
     .line 104
-    invoke-direct {v0, v1, p2}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, v3, p1}, Ldh1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 105
     .line 106
     .line 107
-    filled-new-array {v0}, [Lyg1;
+    new-instance p1, Ldh1;
 
     .line 108
     .line 109
-    .line 110
-    move-result-object p2
+    const-string v3, "reason"
 
+    .line 110
     .line 111
-    const-string v0, "a11y_tutorial"
+    invoke-direct {p1, v3, p2}, Ldh1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 112
     .line 113
-    invoke-virtual {p1, v0, p2}, Lg72;->d(Ljava/lang/String;[Lyg1;)V
-
     .line 114
+    filled-new-array {v0, v2, p1}, [Ldh1;
+
     .line 115
     .line 116
-    const/4 p1, 0x0
-
     .line 117
-    const-string p2, "video"
+    move-result-object p1
 
     .line 118
-    .line 119
-    invoke-virtual {p0, p2, p1}, Lcom/chess/assistant/MainActivity;->L(Ljava/lang/String;Z)V
+    const-string p2, "ui_action"
 
+    .line 119
     .line 120
+    invoke-virtual {p0, p2, p1}, Lw72;->d(Ljava/lang/String;[Ldh1;)V
+
     .line 121
     .line 122
-    goto :goto_2
-
     .line 123
-    :cond_2
-    invoke-virtual {p0}, Lcom/chess/assistant/MainActivity;->s()V
+    return-object v1
 
     .line 124
+    nop
+
     .line 125
-    .line 126
-    :goto_2
-    return-void
-
-    .line 127
-    :pswitch_2
-    sget-object p1, Lcom/chess/assistant/MainActivity;->J:Ljava/util/LinkedHashMap;
-
-    .line 128
-    .line 129
-    invoke-virtual {p0}, Lcom/chess/assistant/MainActivity;->D()V
-
-    .line 130
-    .line 131
-    .line 132
-    return-void
-
-    .line 133
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

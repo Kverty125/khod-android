@@ -1,16 +1,18 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class o82 extends t10 {
-    public cq1 f;
-    public /* synthetic */ Object g;
-    public int h;
+public abstract class o82 {
+    public static final ThreadLocal a = new ThreadLocal();
 
-    @Override // defpackage.gd
-    public final Object kk(Object obj) {
-        this.g = obj;
-        this.h |= Integer.MIN_VALUE;
-        return qj2.g2(0L, null, this);
+    public static qd0 a() {
+        ThreadLocal threadLocal = a;
+        qd0 qd0Var = (qd0) threadLocal.get();
+        if (qd0Var != null) {
+            return qd0Var;
+        }
+        ug ugVar = new ug(Thread.currentThread());
+        threadLocal.set(ugVar);
+        return ugVar;
     }
 }

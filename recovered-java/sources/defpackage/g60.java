@@ -1,39 +1,138 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
-/* JADX INFO: loaded from: classes.dex */
-public final class g60 {
-    public final int a;
-    public final boolean b;
-    public final String c;
+import java.util.Collection;
+import java.util.LinkedHashMap;
+import java.util.Map;
+import java.util.Set;
+import java.util.function.BiFunction;
+import java.util.function.Function;
 
-    public g60(int i, String str, boolean z) {
-        this.a = i;
-        this.b = z;
-        this.c = str;
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
+/* JADX INFO: loaded from: classes.dex */
+public final class g60 implements Map, es0 {
+    public final LinkedHashMap c;
+    public final boolean d;
+
+    public g60(LinkedHashMap linkedHashMap, boolean z) {
+        this.c = linkedHashMap;
+        this.d = z;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof g60)) {
+    @Override // java.util.Map
+    public final void clear() {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.Map
+    public final /* bridge */ /* synthetic */ Object compute(Object obj, BiFunction biFunction) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.Map
+    public final /* bridge */ /* synthetic */ Object computeIfAbsent(Object obj, Function function) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.Map
+    public final /* bridge */ /* synthetic */ Object computeIfPresent(Object obj, BiFunction biFunction) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.Map
+    public final boolean containsKey(Object obj) {
+        if (!(obj instanceof Integer)) {
             return false;
         }
-        g60 g60Var = (g60) obj;
-        return this.a == g60Var.a && this.b == g60Var.b && this.c.equals(g60Var.c);
+        return this.c.containsKey(Integer.valueOf(((Number) obj).intValue()));
     }
 
-    public final int hashCode() {
-        return this.c.hashCode() + fy1.e(Integer.hashCode(this.a) * 31, 31, this.b);
+    @Override // java.util.Map
+    public final boolean containsValue(Object obj) {
+        if (!(obj instanceof Integer)) {
+            return false;
+        }
+        return this.c.containsValue(Integer.valueOf(((Number) obj).intValue()));
+    }
+
+    @Override // java.util.Map
+    public final Set entrySet() {
+        return this.c.entrySet();
+    }
+
+    @Override // java.util.Map
+    public final Object get(Object obj) {
+        if (!(obj instanceof Integer)) {
+            return null;
+        }
+        return (Integer) this.c.get(Integer.valueOf(((Number) obj).intValue()));
+    }
+
+    @Override // java.util.Map
+    public final boolean isEmpty() {
+        return this.c.isEmpty();
+    }
+
+    @Override // java.util.Map
+    public final Set keySet() {
+        return this.c.keySet();
+    }
+
+    @Override // java.util.Map
+    public final /* bridge */ /* synthetic */ Object merge(Object obj, Object obj2, BiFunction biFunction) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.Map
+    public final /* bridge */ /* synthetic */ Object put(Object obj, Object obj2) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.Map
+    public final void putAll(Map map) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.Map
+    public final /* bridge */ /* synthetic */ Object putIfAbsent(Object obj, Object obj2) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.Map
+    public final Object remove(Object obj) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.Map
+    public final /* bridge */ /* synthetic */ Object replace(Object obj, Object obj2) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.Map
+    public final void replaceAll(BiFunction biFunction) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.Map
+    public final int size() {
+        return this.c.size();
     }
 
     public final String toString() {
-        StringBuilder sb = new StringBuilder("Pressure(availMb=");
-        sb.append(this.a);
-        sb.append(", lowMemory=");
-        sb.append(this.b);
-        sb.append(", importance=");
-        return fy1.pp(sb, this.c, ")");
+        return this.c.toString();
+    }
+
+    @Override // java.util.Map
+    public final Collection values() {
+        return this.c.values();
+    }
+
+    @Override // java.util.Map
+    public final boolean remove(Object obj, Object obj2) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.Map
+    public final /* bridge */ /* synthetic */ boolean replace(Object obj, Object obj2, Object obj3) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
     }
 }

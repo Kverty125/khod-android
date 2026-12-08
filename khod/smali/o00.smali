@@ -1,16 +1,16 @@
 .class public final Lo00;
-.super Lyq0;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Lzq0;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
 .field public final f:I
 
-.field public final g:Lzd;
+.field public final g:Lce;
 
 
 # direct methods
-.method public constructor <init>(ILzd;)V
+.method public constructor <init>(ILce;)V
     .locals 0
 
     .line 1
@@ -23,7 +23,7 @@
 
     .line 5
     .line 6
-    iput-object p2, p0, Lo00;->g:Lzd;
+    iput-object p2, p0, Lo00;->g:Lce;
 
     .line 7
     .line 8
@@ -64,11 +64,11 @@
 
     .line 14
     .line 15
-    iget-object p0, p0, Lo00;->g:Lzd;
+    iget-object p0, p0, Lo00;->g:Lce;
 
     .line 16
     .line 17
-    iget-object p1, p1, Lo00;->g:Lzd;
+    iget-object p1, p1, Lo00;->g:Lce;
 
     .line 18
     .line 19
@@ -110,7 +110,7 @@
 
     .line 8
     .line 9
-    iget-object p0, p0, Lo00;->g:Lzd;
+    iget-object p0, p0, Lo00;->g:Lce;
 
     .line 10
     .line 11
@@ -136,7 +136,7 @@
 
     .line 2
     .line 3
-    const-string v1, "Material(points="
+    const-string v1, "Mate(moves="
 
     .line 4
     .line 5
@@ -163,7 +163,7 @@
     .line 16
     .line 17
     .line 18
-    iget-object p0, p0, Lo00;->g:Lzd;
+    iget-object p0, p0, Lo00;->g:Lce;
 
     .line 19
     .line 20

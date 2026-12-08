@@ -8,10 +8,10 @@ import android.net.Uri;
 import android.os.Bundle;
 import android.os.Parcelable;
 import androidx.versionedparcelable.CustomVersionedParcelable;
-import defpackage.m40;
-import defpackage.v41;
+import defpackage.a51;
+import defpackage.n40;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public class IconCompat extends CustomVersionedParcelable {
     public static final PorterDuff.Mode kk = PorterDuff.Mode.SRC_IN;
@@ -72,7 +72,7 @@ public class IconCompat extends CustomVersionedParcelable {
     public static IconCompat b(Resources resources, String str, int i) {
         str.getClass();
         if (i == 0) {
-            m40.qq("Drawable resource ID must not be 0");
+            n40.qq("Drawable resource ID must not be 0");
             return null;
         }
         IconCompat iconCompat = new IconCompat(2);
@@ -81,7 +81,7 @@ public class IconCompat extends CustomVersionedParcelable {
             try {
                 iconCompat.b = resources.getResourceName(i);
             } catch (Resources.NotFoundException unused) {
-                m40.qq("Icon resource cannot be found");
+                n40.qq("Icon resource cannot be found");
                 return null;
             }
         } else {
@@ -94,24 +94,24 @@ public class IconCompat extends CustomVersionedParcelable {
     public final int c() {
         int i = this.a;
         if (i == -1) {
-            return v41.vv(this.b);
+            return a51.vv(this.b);
         }
         if (i == 2) {
             return this.e;
         }
-        m40.d(this, "called getResId() on ");
+        n40.d(this, "called getResId() on ");
         return 0;
     }
 
     public final Uri d() {
         int i = this.a;
         if (i == -1) {
-            return v41.yy(this.b);
+            return a51.yy(this.b);
         }
         if (i == 4 || i == 6) {
             return Uri.parse((String) this.b);
         }
-        m40.d(this, "called getUri() on ");
+        n40.d(this, "called getUri() on ");
         return null;
     }
 

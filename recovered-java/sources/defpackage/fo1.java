@@ -1,57 +1,12 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import android.R;
+
 /* JADX INFO: loaded from: classes.dex */
 public abstract class fo1 {
-    public static final eo1 c = new eo1();
-    public static final a1 d;
-
-    static {
-        Integer num = lr0.a;
-        d = (num == null || num.intValue() >= 34) ? new hi1() : new sf0();
-    }
-
-    public int a(int i) {
-        return d.a(i);
-    }
-
-    public double b() {
-        return ((((long) a(26)) << 27) + ((long) a(27))) / 9.007199254740992E15d;
-    }
-
-    public int c() {
-        return d.c();
-    }
-
-    public int d(int i, int i2) {
-        int iC;
-        int i3;
-        int iA;
-        if (i2 <= i) {
-            throw new IllegalArgumentException(("Random range is empty: [" + Integer.valueOf(i) + ", " + Integer.valueOf(i2) + ").").toString());
-        }
-        int i4 = i2 - i;
-        if (i4 > 0 || i4 == Integer.MIN_VALUE) {
-            if (((-i4) & i4) == i4) {
-                iA = a(31 - Integer.numberOfLeadingZeros(i4));
-            } else {
-                do {
-                    iC = c() >>> 1;
-                    i3 = iC % i4;
-                } while ((i4 - 1) + (iC - i3) < 0);
-                iA = i3;
-            }
-            return i + iA;
-        }
-        while (true) {
-            int iC2 = c();
-            if (i <= iC2 && iC2 < i2) {
-                return iC2;
-            }
-        }
-    }
-
-    public long e() {
-        return (((long) c()) << 32) + ((long) c());
-    }
+    public static final int[] a = {R.attr.color, R.attr.alpha, R.attr.lStar, com.aero.khod.R.attr.alpha, com.aero.khod.R.attr.lStar};
+    public static final int[] b = {com.aero.khod.R.attr.fontProviderAuthority, com.aero.khod.R.attr.fontProviderCerts, com.aero.khod.R.attr.fontProviderFallbackQuery, com.aero.khod.R.attr.fontProviderFetchStrategy, com.aero.khod.R.attr.fontProviderFetchTimeout, com.aero.khod.R.attr.fontProviderPackage, com.aero.khod.R.attr.fontProviderQuery, com.aero.khod.R.attr.fontProviderSystemFontFamily};
+    public static final int[] c = {R.attr.font, R.attr.fontWeight, R.attr.fontStyle, R.attr.ttcIndex, R.attr.fontVariationSettings, com.aero.khod.R.attr.font, com.aero.khod.R.attr.fontStyle, com.aero.khod.R.attr.fontVariationSettings, com.aero.khod.R.attr.fontWeight, com.aero.khod.R.attr.ttcIndex};
+    public static final int[] d = {R.attr.startColor, R.attr.endColor, R.attr.type, R.attr.centerX, R.attr.centerY, R.attr.gradientRadius, R.attr.tileMode, R.attr.centerColor, R.attr.startX, R.attr.startY, R.attr.endX, R.attr.endY};
+    public static final int[] e = {R.attr.color, R.attr.offset};
 }

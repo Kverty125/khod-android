@@ -1,116 +1,56 @@
 package defpackage;
 
-import android.content.res.ColorStateList;
-import android.graphics.Bitmap;
-import android.widget.ImageView;
-import com.aero.khod.R;
-import com.chess.assistant.MainActivity;
-import java.io.File;
+import android.view.View;
+import android.view.ViewTreeObserver;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ms extends f32 implements vk0 {
-    public File g;
-    public byte h;
-    public final /* synthetic */ sl ii;
-    public final /* synthetic */ yp1 jj;
-    public final /* synthetic */ ImageView kk;
-    public final /* synthetic */ js ll;
-    public final /* synthetic */ String mm;
+public final class ms implements View.OnAttachStateChangeListener {
+    public final /* synthetic */ eq1 c;
+    public final /* synthetic */ iq1 d;
+    public final /* synthetic */ iq1 e;
+    public final /* synthetic */ fs f;
+    public final /* synthetic */ iq1 g;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ms(sl slVar, yp1 yp1Var, ImageView imageView, js jsVar, String str, s10 s10Var) {
-        super(2, s10Var);
-        this.ii = slVar;
-        this.jj = yp1Var;
-        this.kk = imageView;
-        this.ll = jsVar;
-        this.mm = str;
+    public ms(eq1 eq1Var, iq1 iq1Var, iq1 iq1Var2, fs fsVar, iq1 iq1Var3) {
+        this.c = eq1Var;
+        this.d = iq1Var;
+        this.e = iq1Var2;
+        this.f = fsVar;
+        this.g = iq1Var3;
     }
 
-    @Override // defpackage.vk0
-    public final Object g(Object obj, Object obj2) {
-        return ((ms) jj((s10) obj2, (v20) obj)).kk(zb2.a);
+    @Override // android.view.View.OnAttachStateChangeListener
+    public final void onViewAttachedToWindow(View view) {
+        view.getClass();
+        if (this.c.c) {
+            return;
+        }
+        iq1 iq1Var = this.d;
+        iq1 iq1Var2 = this.e;
+        fs fsVar = this.f;
+        ul.b(iq1Var, iq1Var2, fsVar);
+        ViewTreeObserver viewTreeObserver = view.getViewTreeObserver();
+        Object obj = iq1Var2.c;
+        if (obj == null) {
+            zq0.d2("onChange");
+            throw null;
+        }
+        viewTreeObserver.addOnGlobalLayoutListener((ViewTreeObserver.OnGlobalLayoutListener) obj);
+        viewTreeObserver.addOnScrollChangedListener(fsVar);
+        iq1Var.c = viewTreeObserver;
+        view.post(new z(iq1Var2, (byte) 9));
     }
 
-    @Override // defpackage.gd
-    public final s10 jj(s10 s10Var, Object obj) {
-        return new ms(this.ii, this.jj, this.kk, this.ll, this.mm, s10Var);
-    }
-
-    /* JADX WARN: Code duplicated, block: B:21:0x005e  */
-    /* JADX WARN: Code duplicated, block: B:22:0x0062  */
-    /* JADX WARN: Code duplicated, block: B:24:0x0081  */
-    @Override // defpackage.gd
-    public final Object kk(Object obj) throws Throwable {
-        File file;
-        File file2;
-        ImageView imageView;
-        byte b = this.h;
-        Bitmap bitmap = null;
-        sl slVar = this.ii;
-        w20 w20Var = w20.c;
-        if (b == 0) {
-            jk2.h3(obj);
-            ag agVar = (ag) slVar.g;
-            df dfVar = new df(slVar, this.ll, null, (byte) 3);
-            this.h = (byte) 1;
-            obj = agVar.tt(dfVar, this);
-            if (obj != w20Var) {
-            }
-            return w20Var;
+    @Override // android.view.View.OnAttachStateChangeListener
+    public final void onViewDetachedFromWindow(View view) {
+        view.getClass();
+        iq1 iq1Var = this.g;
+        xr0 xr0Var = (xr0) iq1Var.c;
+        if (xr0Var != null) {
+            xr0Var.kk(null);
         }
-        if (b == 1) {
-            jk2.h3(obj);
-        } else {
-            if (b != 2) {
-                m40.f("call to 'resume' before 'invoke' with coroutine");
-                return null;
-            }
-            file2 = this.g;
-            jk2.h3(obj);
-        }
-        bitmap = (Bitmap) obj;
-        file = file2;
-        this.jj.c = true;
-        imageView = this.kk;
-        if (bitmap != null) {
-            imageView.setImageBitmap(bitmap);
-        } else {
-            imageView.setScaleType(ImageView.ScaleType.CENTER_INSIDE);
-            imageView.setImageResource(R.drawable.ic_attach_file);
-            imageView.setImageTintList(ColorStateList.valueOf(((MainActivity) slVar.a).getColor(R.color.rb_sub)));
-            if (file != null) {
-                ((g72) ((o32) slVar.e).a()).d("chat_attach_fail_load", new yg1("kind", "image"), new yg1("reason", "server"));
-            }
-        }
-        return zb2.a;
-        file = (File) obj;
-        if (file != null) {
-            x40 x40Var = y60.b;
-            u9 u9Var = new u9(this.mm, file, slVar, (s10) null, (byte) 3);
-            this.g = file;
-            this.h = (byte) 2;
-            obj = wr.e3(x40Var, u9Var, this);
-            if (obj != w20Var) {
-                file2 = file;
-                bitmap = (Bitmap) obj;
-                file = file2;
-            }
-            return w20Var;
-        }
-        this.jj.c = true;
-        imageView = this.kk;
-        if (bitmap != null) {
-            imageView.setImageBitmap(bitmap);
-        } else {
-            imageView.setScaleType(ImageView.ScaleType.CENTER_INSIDE);
-            imageView.setImageResource(R.drawable.ic_attach_file);
-            imageView.setImageTintList(ColorStateList.valueOf(((MainActivity) slVar.a).getColor(R.color.rb_sub)));
-            if (file != null) {
-                ((g72) ((o32) slVar.e).a()).d("chat_attach_fail_load", new yg1("kind", "image"), new yg1("reason", "server"));
-            }
-        }
-        return zb2.a;
+        iq1Var.c = null;
+        ul.b(this.d, this.e, this.f);
     }
 }

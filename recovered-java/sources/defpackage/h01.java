@@ -1,120 +1,174 @@
 package defpackage;
 
-import android.content.SharedPreferences;
-import android.view.View;
-import android.widget.AdapterView;
-import android.widget.Toast;
-import com.aero.khod.R;
+import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import com.chess.assistant.MainActivity;
 import java.util.LinkedHashMap;
-import java.util.List;
-import java.util.Set;
+import java.util.WeakHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class h01 implements AdapterView.OnItemSelectedListener {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ MainActivity d;
+public final class h01 extends v32 implements wk0 {
+    public int g;
+    public byte h;
+    public final /* synthetic */ MainActivity ii;
 
-    public /* synthetic */ h01(MainActivity mainActivity, byte b) {
-        this.c = b;
-        this.d = mainActivity;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public h01(MainActivity mainActivity, t10 t10Var) {
+        super(2, t10Var);
+        this.ii = mainActivity;
     }
 
-    private final void a(AdapterView adapterView) {
+    @Override // defpackage.wk0
+    public final Object g(Object obj, Object obj2) {
+        return ((h01) jj((t10) obj2, (w20) obj)).kk(qc2.a);
     }
 
-    private final void b(AdapterView adapterView) {
+    @Override // defpackage.id
+    public final t10 jj(t10 t10Var, Object obj) {
+        return new h01(this.ii, t10Var);
     }
 
-    private final void c(AdapterView adapterView) {
-    }
-
-    private final void d(AdapterView adapterView) {
-    }
-
-    @Override // android.widget.AdapterView.OnItemSelectedListener
-    public final void onItemSelected(AdapterView adapterView, View view, int i, long j) {
-        byte b = this.c;
-        MainActivity mainActivity = this.d;
-        switch (b) {
-            case 0:
-                List list = ti1.a;
-                String str = (String) list.get(v41.jj(i, 0, list.size() - 1));
-                SharedPreferences sharedPreferences = mainActivity.a2;
-                if (sharedPreferences == null) {
-                    yq0.d2("prefs");
-                    throw null;
+    /* JADX WARN: Code duplicated, block: B:21:0x0050 A[Catch: all -> 0x006c, TryCatch #0 {all -> 0x006c, blocks: (B:19:0x004c, B:21:0x0050, B:22:0x0054, B:24:0x005c, B:25:0x0064, B:26:0x0069), top: B:62:0x004c }] */
+    /* JADX WARN: Code duplicated, block: B:24:0x005c A[Catch: all -> 0x006c, TryCatch #0 {all -> 0x006c, blocks: (B:19:0x004c, B:21:0x0050, B:22:0x0054, B:24:0x005c, B:25:0x0064, B:26:0x0069), top: B:62:0x004c }] */
+    /* JADX WARN: Code duplicated, block: B:25:0x0064 A[Catch: all -> 0x006c, TryCatch #0 {all -> 0x006c, blocks: (B:19:0x004c, B:21:0x0050, B:22:0x0054, B:24:0x005c, B:25:0x0064, B:26:0x0069), top: B:62:0x004c }] */
+    /* JADX WARN: Code duplicated, block: B:30:0x006e A[Catch: all -> 0x00cf, TRY_ENTER, TryCatch #1 {all -> 0x00cf, blocks: (B:7:0x0014, B:15:0x002a, B:17:0x003c, B:30:0x006e, B:32:0x0072, B:35:0x0079, B:36:0x007c, B:38:0x0080, B:40:0x0085, B:42:0x0089, B:46:0x0090, B:48:0x009f, B:51:0x00a8, B:12:0x0020), top: B:63:0x000c }] */
+    /* JADX WARN: Code duplicated, block: B:32:0x0072 A[Catch: all -> 0x00cf, TryCatch #1 {all -> 0x00cf, blocks: (B:7:0x0014, B:15:0x002a, B:17:0x003c, B:30:0x006e, B:32:0x0072, B:35:0x0079, B:36:0x007c, B:38:0x0080, B:40:0x0085, B:42:0x0089, B:46:0x0090, B:48:0x009f, B:51:0x00a8, B:12:0x0020), top: B:63:0x000c }] */
+    /* JADX WARN: Code duplicated, block: B:38:0x0080 A[Catch: all -> 0x00cf, TryCatch #1 {all -> 0x00cf, blocks: (B:7:0x0014, B:15:0x002a, B:17:0x003c, B:30:0x006e, B:32:0x0072, B:35:0x0079, B:36:0x007c, B:38:0x0080, B:40:0x0085, B:42:0x0089, B:46:0x0090, B:48:0x009f, B:51:0x00a8, B:12:0x0020), top: B:63:0x000c }] */
+    /* JADX WARN: Code duplicated, block: B:62:0x004c A[EXC_TOP_SPLITTER, SYNTHETIC] */
+    /* JADX WARN: Unsupported multi-entry loop pattern (BACK_EDGE: B:54:0x00c2 -> B:15:0x002a). Please report as a decompilation issue!!! */
+    @Override // defpackage.id
+    public final Object kk(Object obj) throws Throwable {
+        int i;
+        Object objE3;
+        boolean z;
+        k02 k02Var;
+        k02 k02Var2;
+        ly1 ly1Var;
+        l0 l0Var;
+        byte b = this.h;
+        t10 t10Var = null;
+        boolean z2 = false;
+        MainActivity mainActivity = this.ii;
+        x20 x20Var = x20.c;
+        try {
+            if (b == 0) {
+                dl2.h3(obj);
+                i = 0;
+            } else {
+                if (b == 1) {
+                    i = this.g;
+                    dl2.h3(obj);
+                    objE3 = obj;
+                    l02 l02Var = (l02) objE3;
+                    zx1 zx1Var = zx1.a;
+                    z = zx1.e(mainActivity, System.currentTimeMillis()).a;
+                    k02Var = l02Var.a;
+                    k02Var2 = k02.c;
+                    if (k02Var != k02Var2) {
+                        if (!mainActivity.d1) {
+                            k02Var.getClass();
+                            if (k02Var != k02Var2 && !z) {
+                                mainActivity.w0(k02Var);
+                            }
+                        }
+                        if (!mainActivity.d1) {
+                            k02Var.getClass();
+                            if (z && ((k02Var == k02.d || k02Var == k02.e) && i < 5)) {
+                                int i2 = i + 1;
+                                Long l = l02Var.b;
+                                long jMax = Math.max(yr.pp[a51.jj(i, 0, 4)], a51.ll(l != null ? l.longValue() : 0L, 0L, 120L) * 1000);
+                                this.g = i2;
+                                this.h = (byte) 2;
+                                if (zq0.ii(jMax, this) != x20Var) {
+                                    i = i2;
+                                }
+                                return x20Var;
+                            }
+                        }
+                        LinkedHashMap linkedHashMap = MainActivity.I;
+                    } else {
+                        try {
+                            ly1Var = mainActivity.go;
+                            if (ly1Var != null) {
+                                ly1Var.a(3);
+                            }
+                            mainActivity.go = null;
+                            mainActivity.to = 0;
+                            l0Var = mainActivity.a1;
+                            if (l0Var != null) {
+                                zq0.d2("binding");
+                                throw null;
+                            }
+                            CoordinatorLayout coordinatorLayout = l0Var.a;
+                            WeakHashMap weakHashMap = ff2.a;
+                            ve2.c(coordinatorLayout);
+                        } catch (Throwable th) {
+                            th = th;
+                            z2 = true;
+                            if (!z2) {
+                                LinkedHashMap linkedHashMap2 = MainActivity.I;
+                            }
+                            throw th;
+                        }
+                    }
+                    LinkedHashMap linkedHashMap3 = MainActivity.I;
+                    mainActivity.a3();
+                    return qc2.a;
                 }
-                if (yq0.a(str, ti1.b(sharedPreferences.getString("lichessOrientation", null)))) {
-                    return;
+                if (b != 2) {
+                    n40.f("call to 'resume' before 'invoke' with coroutine");
+                    return null;
                 }
-                SharedPreferences sharedPreferences2 = mainActivity.a2;
-                if (sharedPreferences2 != null) {
-                    sharedPreferences2.edit().putString("lichessOrientation", str).apply();
-                    return;
+                i = this.g;
+                dl2.h3(obj);
+            }
+            y40 y40Var = z60.b;
+            zz0 zz0Var = new zz0(mainActivity, t10Var, (byte) 6);
+            this.g = i;
+            this.h = (byte) 1;
+            objE3 = yr.e3(y40Var, zz0Var, this);
+            if (objE3 != x20Var) {
+                l02 l02Var2 = (l02) objE3;
+                zx1 zx1Var2 = zx1.a;
+                z = zx1.e(mainActivity, System.currentTimeMillis()).a;
+                k02Var = l02Var2.a;
+                k02Var2 = k02.c;
+                if (k02Var != k02Var2) {
+                    if (!mainActivity.d1) {
+                        k02Var.getClass();
+                        if (k02Var != k02Var2) {
+                            mainActivity.w0(k02Var);
+                        }
+                    }
+                    if (!mainActivity.d1) {
+                        k02Var.getClass();
+                        if (z) {
+                        }
+                    }
+                    LinkedHashMap linkedHashMap4 = MainActivity.I;
                 } else {
-                    yq0.d2("prefs");
-                    throw null;
-                }
-            case 1:
-                LinkedHashMap linkedHashMap = MainActivity.J;
-                mainActivity.A();
-                return;
-            case 2:
-                Set set = e22.a;
-                String strB = ni1.b(i);
-                LinkedHashMap linkedHashMap2 = MainActivity.J;
-                MainActivity mainActivity2 = this.d;
-                if (e22.f(strB, mainActivity2.g0())) {
-                    mainActivity2.W0(i);
-                    mainActivity2.A();
-                    return;
-                }
-                i41.c(i41.a, mainActivity2, "style", ni1.b(i), 0, 16);
-                mainActivity2.n0();
-                k0 k0Var = mainActivity2.a1;
-                if (k0Var != null) {
-                    k0Var.d2.setSelection(ni1.a.indexOf(ty.or(mainActivity2.H0())));
-                    return;
-                } else {
-                    yq0.d2("binding");
-                    throw null;
-                }
-            default:
-                MainActivity mainActivity3 = this.d;
-                if (mainActivity3.d0) {
-                    return;
-                }
-                if (!mainActivity3.g0() && i > 1) {
-                    i41.c(i41.a, mainActivity3, "teacher", Integer.valueOf(i), 0, 16);
-                    k0 k0Var2 = mainActivity3.a1;
-                    if (k0Var2 == null) {
-                        yq0.d2("binding");
+                    ly1Var = mainActivity.go;
+                    if (ly1Var != null) {
+                        ly1Var.a(3);
+                    }
+                    mainActivity.go = null;
+                    mainActivity.to = 0;
+                    l0Var = mainActivity.a1;
+                    if (l0Var != null) {
+                        zq0.d2("binding");
                         throw null;
                     }
-                    k0Var2.d3.setSelection(1);
-                    mainActivity3.n0();
-                    return;
+                    CoordinatorLayout coordinatorLayout2 = l0Var.a;
+                    WeakHashMap weakHashMap2 = ff2.a;
+                    ve2.c(coordinatorLayout2);
                 }
-                if (i != mainActivity3.x0()) {
-                    if (i == 1 && mainActivity3.e2()) {
-                        Toast.makeText(mainActivity3, R.string.teacher_draughts_levels, 1).show();
-                    }
-                    SharedPreferences sharedPreferences3 = mainActivity3.a2;
-                    if (sharedPreferences3 == null) {
-                        yq0.d2("prefs");
-                        throw null;
-                    }
-                    sharedPreferences3.edit().putInt("teacherLevel", i).apply();
-                }
-                mainActivity3.a1();
-                return;
+                LinkedHashMap linkedHashMap5 = MainActivity.I;
+                mainActivity.a3();
+                return qc2.a;
+            }
+            return x20Var;
+        } catch (Throwable th2) {
+            th = th2;
         }
-    }
-
-    @Override // android.widget.AdapterView.OnItemSelectedListener
-    public final void onNothingSelected(AdapterView adapterView) {
-        byte b = this.c;
     }
 }

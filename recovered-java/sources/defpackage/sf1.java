@@ -1,39 +1,43 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import android.text.Editable;
+import android.text.TextWatcher;
+import android.widget.EditText;
+import android.widget.TextView;
+import com.chess.assistant.MainActivity;
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class sf1 {
-    public final int a;
-    public final int b;
-    public final Integer c;
+public final class sf1 implements TextWatcher {
+    public final /* synthetic */ iq1 c;
+    public final /* synthetic */ EditText d;
+    public final /* synthetic */ tf1 e;
+    public final /* synthetic */ TextView f;
+    public final /* synthetic */ List g;
+    public final /* synthetic */ boolean h;
+    public final /* synthetic */ MainActivity ii;
 
-    public sf1(int i, int i2, Integer num) {
-        this.a = i;
-        this.b = i2;
-        this.c = num;
+    public sf1(iq1 iq1Var, EditText editText, tf1 tf1Var, TextView textView, List list, boolean z, MainActivity mainActivity) {
+        this.c = iq1Var;
+        this.d = editText;
+        this.e = tf1Var;
+        this.f = textView;
+        this.g = list;
+        this.h = z;
+        this.ii = mainActivity;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof sf1)) {
-            return false;
-        }
-        sf1 sf1Var = (sf1) obj;
-        return this.a == sf1Var.a && this.b == sf1Var.b && yq0.a(this.c, sf1Var.c);
+    @Override // android.text.TextWatcher
+    public final void afterTextChanged(Editable editable) {
+        qs1.an(this.c, this.d, this.e, this.f, this.g, this.h, this.ii);
     }
 
-    public final int hashCode() {
-        int iD = uj0.d(this.b, Integer.hashCode(this.a) * 31, 31);
-        Integer num = this.c;
-        return iD + (num == null ? 0 : num.hashCode());
+    @Override // android.text.TextWatcher
+    public final void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
     }
 
-    public final String toString() {
-        StringBuilder sbRr = uj0.rr("PanelColors(background=", this.a, ", text=", this.b, ", border=");
-        sbRr.append(this.c);
-        sbRr.append(")");
-        return sbRr.toString();
+    @Override // android.text.TextWatcher
+    public final void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
     }
 }

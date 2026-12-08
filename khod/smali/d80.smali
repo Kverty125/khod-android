@@ -1,546 +1,64 @@
-.class public final enum Ld80;
-.super Ljava/lang/Enum;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-
-# static fields
-.field public static final h:Lrn0;
-
-.field public static final ii:Ld80;
-
-.field public static final enum jj:Ld80;
-
-.field public static final enum kk:Ld80;
-
-.field public static final enum ll:Ld80;
-
-.field public static final enum mm:Ld80;
-
-.field public static final enum nn:Ld80;
-
-.field public static final enum oo:Ld80;
-
-.field public static final synthetic pp:[Ld80;
-
-.field public static final synthetic qq:Lhd0;
-
-
-# instance fields
-.field public final c:J
-
-.field public final d:Z
-
-.field public final e:Z
-
-.field public final f:S
-
-.field public final g:Z
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 18
-
-    .line 1
-    new-instance v0, Ld80;
-
-    .line 2
-    .line 3
-    const/16 v7, 0x12c
-
-    .line 4
-    .line 5
-    const/4 v8, 0x0
-
-    .line 6
-    const-string v1, "BEGINNER"
-
-    .line 7
-    .line 8
-    const/4 v2, 0x0
-
-    .line 9
-    const-wide/16 v3, 0x1e
-
-    .line 10
-    .line 11
-    const/4 v5, 0x1
-
-    .line 12
-    const/4 v6, 0x0
-
-    .line 13
-    invoke-direct/range {v0 .. v8}, Ld80;-><init>(Ljava/lang/String;IJZZIZ)V
-
-    .line 14
-    .line 15
-    .line 16
-    new-instance v1, Ld80;
-
-    .line 17
-    .line 18
-    const/16 v8, 0xfa
-
-    .line 19
-    .line 20
-    const/4 v9, 0x1
-
-    .line 21
-    const-string v2, "EASY"
-
-    .line 22
-    .line 23
-    const/4 v3, 0x1
-
-    .line 24
-    const-wide/16 v4, 0x3c
-
-    .line 25
-    .line 26
-    const/4 v6, 0x1
-
-    .line 27
-    const/4 v7, 0x0
-
-    .line 28
-    invoke-direct/range {v1 .. v9}, Ld80;-><init>(Ljava/lang/String;IJZZIZ)V
-
-    .line 29
-    .line 30
-    .line 31
-    sput-object v1, Ld80;->jj:Ld80;
-
-    .line 32
-    .line 33
-    new-instance v2, Ld80;
-
-    .line 34
-    .line 35
-    const/16 v9, 0xb4
-
-    .line 36
-    .line 37
-    const/4 v10, 0x1
-
-    .line 38
-    const-string v3, "MEDIUM"
-
-    .line 39
-    .line 40
-    const/4 v4, 0x2
-
-    .line 41
-    const-wide/16 v5, 0x96
-
-    .line 42
-    .line 43
-    const/4 v7, 0x1
-
-    .line 44
-    const/4 v8, 0x0
-
-    .line 45
-    invoke-direct/range {v2 .. v10}, Ld80;-><init>(Ljava/lang/String;IJZZIZ)V
-
-    .line 46
-    .line 47
-    .line 48
-    sput-object v2, Ld80;->kk:Ld80;
-
-    .line 49
-    .line 50
-    new-instance v3, Ld80;
-
-    .line 51
-    .line 52
-    const/16 v10, 0x6e
-
-    .line 53
-    .line 54
-    const/4 v11, 0x0
-
-    .line 55
-    const-string v4, "INTERMEDIATE"
-
-    .line 56
-    .line 57
-    const/4 v5, 0x3
-
-    .line 58
-    const-wide/16 v6, 0x1f4
-
-    .line 59
-    .line 60
-    const/4 v8, 0x1
-
-    .line 61
-    const/4 v9, 0x0
-
-    .line 62
-    invoke-direct/range {v3 .. v11}, Ld80;-><init>(Ljava/lang/String;IJZZIZ)V
-
-    .line 63
-    .line 64
-    .line 65
-    sput-object v3, Ld80;->ll:Ld80;
-
-    .line 66
-    .line 67
-    new-instance v4, Ld80;
-
-    .line 68
-    .line 69
-    const/16 v11, 0x3c
-
-    .line 70
-    .line 71
-    const/4 v12, 0x1
-
-    .line 72
-    const-string v5, "HARD"
-
-    .line 73
-    .line 74
-    const/4 v6, 0x4
-
-    .line 75
-    const-wide/16 v7, 0x7d0
-
-    .line 76
-    .line 77
-    const/4 v9, 0x1
-
-    .line 78
-    const/4 v10, 0x1
-
-    .line 79
-    invoke-direct/range {v4 .. v12}, Ld80;-><init>(Ljava/lang/String;IJZZIZ)V
-
-    .line 80
-    .line 81
-    .line 82
-    new-instance v5, Ld80;
-
-    .line 83
-    .line 84
-    const/16 v12, 0x1e
-
-    .line 85
-    .line 86
-    const/4 v13, 0x0
-
-    .line 87
-    const-string v6, "ADVANCED"
-
-    .line 88
-    .line 89
-    const/4 v7, 0x5
-
-    .line 90
-    const-wide/16 v8, 0x1f40
-
-    .line 91
-    .line 92
-    const/4 v11, 0x1
-
-    .line 93
-    invoke-direct/range {v5 .. v13}, Ld80;-><init>(Ljava/lang/String;IJZZIZ)V
-
-    .line 94
-    .line 95
-    .line 96
-    new-instance v6, Ld80;
-
-    .line 97
-    .line 98
-    const/16 v13, 0xf
-
-    .line 99
-    .line 100
-    const/4 v14, 0x1
-
-    .line 101
-    const-string v7, "EXPERT"
-
-    .line 102
-    .line 103
-    const/4 v8, 0x6
-
-    .line 104
-    const-wide/16 v9, 0x7530
-
-    .line 105
-    .line 106
-    const/4 v11, 0x0
-
-    .line 107
-    const/4 v12, 0x1
-
-    .line 108
-    invoke-direct/range {v6 .. v14}, Ld80;-><init>(Ljava/lang/String;IJZZIZ)V
-
-    .line 109
-    .line 110
-    .line 111
-    sput-object v6, Ld80;->mm:Ld80;
-
-    .line 112
-    .line 113
-    new-instance v7, Ld80;
-
-    .line 114
-    .line 115
-    const/16 v14, 0x8
-
-    .line 116
-    .line 117
-    const/4 v15, 0x1
-
-    .line 118
-    const-string v8, "MASTER"
-
-    .line 119
-    .line 120
-    const/4 v9, 0x7
-
-    .line 121
-    const-wide/32 v10, 0x1d4c0
-
-    .line 122
-    .line 123
-    .line 124
-    const/4 v12, 0x0
-
-    .line 125
-    const/4 v13, 0x1
-
-    .line 126
-    invoke-direct/range {v7 .. v15}, Ld80;-><init>(Ljava/lang/String;IJZZIZ)V
-
-    .line 127
-    .line 128
-    .line 129
-    new-instance v8, Ld80;
-
-    .line 130
-    .line 131
-    const/4 v15, 0x3
-
-    .line 132
-    const/16 v16, 0x1
-
-    .line 133
-    .line 134
-    const-string v9, "GRANDMASTER"
-
-    .line 135
-    .line 136
-    const/16 v10, 0x8
-
-    .line 137
-    .line 138
-    const-wide/32 v11, 0x7a120
-
-    .line 139
-    .line 140
-    .line 141
-    const/4 v13, 0x0
-
-    .line 142
-    const/4 v14, 0x1
-
-    .line 143
-    invoke-direct/range {v8 .. v16}, Ld80;-><init>(Ljava/lang/String;IJZZIZ)V
-
-    .line 144
-    .line 145
-    .line 146
-    sput-object v8, Ld80;->nn:Ld80;
-
-    .line 147
-    .line 148
-    new-instance v9, Ld80;
-
-    .line 149
-    .line 150
-    const/16 v16, 0x0
-
-    .line 151
-    .line 152
-    const/16 v17, 0x1
-
-    .line 153
-    .line 154
-    const-string v10, "MAXIMUM"
-
-    .line 155
-    .line 156
-    const/16 v11, 0x9
-
-    .line 157
-    .line 158
-    const-wide v12, 0x7fffffffffffffffL
-
-    .line 159
-    .line 160
-    .line 161
-    .line 162
-    .line 163
-    const/4 v14, 0x0
-
-    .line 164
-    const/4 v15, 0x1
-
-    .line 165
-    invoke-direct/range {v9 .. v17}, Ld80;-><init>(Ljava/lang/String;IJZZIZ)V
-
-    .line 166
-    .line 167
-    .line 168
-    sput-object v9, Ld80;->oo:Ld80;
-
-    .line 169
-    .line 170
-    filled-new-array/range {v0 .. v9}, [Ld80;
-
-    .line 171
-    .line 172
-    .line 173
-    move-result-object v0
-
-    .line 174
-    sput-object v0, Ld80;->pp:[Ld80;
-
-    .line 175
-    .line 176
-    new-instance v1, Lhd0;
-
-    .line 177
-    .line 178
-    invoke-direct {v1, v0}, Lhd0;-><init>([Ljava/lang/Enum;)V
-
-    .line 179
-    .line 180
-    .line 181
-    sput-object v1, Ld80;->qq:Lhd0;
-
-    .line 182
-    .line 183
-    new-instance v0, Lrn0;
-
-    .line 184
-    .line 185
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    .line 186
-    .line 187
-    .line 188
-    sput-object v0, Ld80;->h:Lrn0;
-
-    .line 189
-    .line 190
-    sput-object v2, Ld80;->ii:Ld80;
-
-    .line 191
-    .line 192
-    return-void
-.end method
-
-.method public constructor <init>(Ljava/lang/String;IJZZIZ)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-wide p3, p0, Ld80;->c:J
-
-    .line 5
-    .line 6
-    iput-boolean p5, p0, Ld80;->d:Z
-
-    .line 7
-    .line 8
-    iput-boolean p6, p0, Ld80;->e:Z
-
-    .line 9
-    .line 10
-    iput-short p7, p0, Ld80;->f:S
-
-    .line 11
-    .line 12
-    iput-boolean p8, p0, Ld80;->g:Z
-
-    .line 13
-    .line 14
-    return-void
-.end method
-
-.method public static valueOf(Ljava/lang/String;)Ld80;
-    .locals 1
-
-    .line 1
-    const-class v0, Ld80;
-
-    .line 2
-    .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    check-cast p0, Ld80;
-
-    .line 8
-    .line 9
-    return-object p0
-.end method
-
-.method public static values()[Ld80;
-    .locals 1
-
-    .line 1
-    sget-object v0, Ld80;->pp:[Ld80;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    check-cast v0, [Ld80;
-
-    .line 8
-    .line 9
-    return-object v0
-.end method
+.class public interface abstract Ld80;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # virtual methods
-.method public final a()I
-    .locals 0
+.method public abstract a()Ljava/util/ArrayList;
+.end method
+
+.method public abstract b()Ljava/util/Set;
+.end method
+
+.method public abstract c()I
+.end method
+
+.method public d()Z
+    .locals 2
 
     .line 1
-    invoke-virtual {p0}, Ljava/lang/Enum;->ordinal()I
+    invoke-interface {p0}, Ld80;->b()Ljava/util/Set;
 
     .line 2
     .line 3
     .line 4
-    move-result p0
+    move-result-object p0
 
     .line 5
-    add-int/lit8 p0, p0, 0x1
+    const/4 v0, 0x0
 
     .line 6
+    const/4 v1, 0x1
+
     .line 7
-    return p0
+    if-eqz p0, :cond_0
+
+    .line 8
+    .line 9
+    invoke-interface {p0}, Ljava/util/Set;->isEmpty()Z
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p0
+
+    .line 13
+    if-ne p0, v1, :cond_0
+
+    .line 14
+    .line 15
+    move v0, v1
+
+    .line 16
+    :cond_0
+    xor-int/2addr v0, v1
+
+    .line 17
+    return v0
+.end method
+
+.method public abstract getPosition()Ll80;
+.end method
+
+.method public abstract reset()V
 .end method

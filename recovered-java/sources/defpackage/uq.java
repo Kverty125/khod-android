@@ -1,44 +1,68 @@
 package defpackage;
 
-import android.content.Context;
-import java.util.Arrays;
+import android.graphics.Rect;
+import com.chess.assistant.CaptureService;
+import java.util.Locale;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class uq {
-    public static final oo2 a = new oo2(32);
-    public static final oo2 b = new oo2(32);
-    public static final rp0 c = new rp0();
-    public static volatile rn d;
+public final class uq implements z52 {
+    public final /* synthetic */ CaptureService c;
 
-    public static void a(Context context, String str, Integer num) {
-        boolean z;
-        rn rnVar;
-        try {
-            if (str.equals("refused") && num != null && num.intValue() == 6) {
-                rp0 rp0Var = c;
-                synchronized (rp0Var) {
-                    int i = rp0Var.a + 1;
-                    rp0Var.a = i;
-                    z = i == 1;
-                }
-                if (!z || (rnVar = d) == null) {
-                    return;
-                }
-                rnVar.a();
-                return;
-            }
-            Integer numA = a.a(str + ":" + (num == null ? "" : num));
-            if (numA != null) {
-                gt1 gt1Var = g72.ii;
-                Context applicationContext = context.getApplicationContext();
-                applicationContext.getClass();
-                g72 g72VarC = gt1Var.c(applicationContext);
-                yg1[] yg1VarArr = (yg1[]) uy.h3(new yg1("target", "capture_fail"), new yg1("code", str), new yg1("detail", num), new yg1("n", numA)).toArray(new yg1[0]);
-                g72VarC.d("ui_action", (yg1[]) Arrays.copyOf(yg1VarArr, yg1VarArr.length));
-                g72VarC.c();
-            }
-        } catch (Throwable unused) {
+    public uq(CaptureService captureService) {
+        this.c = captureService;
+    }
+
+    @Override // defpackage.z52
+    public final void a(w52 w52Var, o62 o62Var, boolean z) {
+        o62Var.getClass();
+        n41 n41Var = n41.a;
+        dh1 dh1Var = new dh1("action", w52Var.c);
+        dh1 dh1Var2 = new dh1("id", o62Var.a.c);
+        dh1 dh1Var3 = new dh1("found", Boolean.valueOf(z));
+        CaptureService captureService = this.c;
+        n41.b(captureService, "teacher_action", dh1Var, dh1Var2, dh1Var3, new dh1("game", zq0.a(captureService.k2, "draughts") ? "draughts" : "chess"), new dh1("level", Integer.valueOf(captureService.q0)));
+    }
+
+    @Override // defpackage.z52
+    public final void h(s40 s40Var, final int i) {
+        int i2;
+        dh1 dh1VarC;
+        CaptureService captureService = this.c;
+        if (s40Var == null) {
+            captureService.u.post(new gq(captureService, (byte) 5));
+            return;
         }
+        final Rect rect = captureService.G;
+        if (rect == null || (dh1VarC = s40Var.c((i2 = i - 1))) == null) {
+            return;
+        }
+        dz1 dz1Var = (dz1) dh1VarC.c;
+        dz1 dz1Var2 = (dz1) dh1VarC.d;
+        boolean z = s40Var instanceof f80 ? false : this.c.X0;
+        String strName = dz1Var.name();
+        Locale locale = Locale.US;
+        locale.getClass();
+        String lowerCase = strName.toLowerCase(locale);
+        lowerCase.getClass();
+        dh1 dh1VarC1 = CaptureService.C1(lowerCase, rect, z);
+        final int iIntValue = ((Number) dh1VarC1.c).intValue();
+        final int iIntValue2 = ((Number) dh1VarC1.d).intValue();
+        String lowerCase2 = dz1Var2.name().toLowerCase(locale);
+        lowerCase2.getClass();
+        dh1 dh1VarC2 = CaptureService.C1(lowerCase2, rect, z);
+        final int iIntValue3 = ((Number) dh1VarC2.c).intValue();
+        final int iIntValue4 = ((Number) dh1VarC2.d).intValue();
+        final int iK1 = this.c.K1(s40Var.f(i2) ? g11.d : g11.c);
+        final CaptureService captureService2 = this.c;
+        captureService2.u.post(new Runnable() { // from class: tq
+            @Override // java.lang.Runnable
+            public final void run() {
+                xg1 xg1Var = captureService2.u4;
+                if (xg1Var != null) {
+                    xg1.a0(xg1Var, iIntValue, iIntValue2, iIntValue3, iIntValue4, "", false, null, iK1, s40.b3(Integer.valueOf(i)), null, rect.width() / 8.0f, false, 6720);
+                }
+            }
+        });
     }
 }

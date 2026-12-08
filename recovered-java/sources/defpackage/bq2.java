@@ -1,84 +1,59 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import java.util.concurrent.Executor;
+import java.util.concurrent.TimeUnit;
+import java.util.logging.Level;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class bq2 extends cq2 {
-    public final byte[] e;
-    public final int f;
-    public final int g;
+public final class bq2 implements dq2 {
+    public static final v10 d = new v10(bq2.class);
+    public final Object c;
 
-    public bq2(byte[] bArr, int i, int i2) {
-        cq2.ii(i, i + i2, bArr.length);
-        this.e = bArr;
-        this.f = i;
-        this.g = i2;
+    public bq2(Object obj) {
+        this.c = obj;
     }
 
-    @Override // defpackage.cq2
-    public final byte b(int i) {
-        int i2 = this.g;
-        if (((i2 - (i + 1)) | i) >= 0) {
-            return this.e[this.f + i];
+    @Override // defpackage.dq2
+    public final void b(Runnable runnable, Executor executor) {
+        if (executor == null) {
+            n40.ss("Executor was null.");
+            return;
         }
-        if (i < 0) {
-            throw new ArrayIndexOutOfBoundsException(uj0.nn("Index < 0: ", i));
+        try {
+            executor.execute(runnable);
+        } catch (Exception e) {
+            d.e().logp(Level.SEVERE, "com.google.common.util.concurrent.ImmediateFuture", "addListener", ty1.nn("RuntimeException while executing runnable ", runnable.toString(), " with executor ", String.valueOf(executor)), (Throwable) e);
         }
-        throw new ArrayIndexOutOfBoundsException(uj0.mm(i, i2, "Index > length: ", ", "));
     }
 
-    @Override // defpackage.cq2
-    public final byte c(int i) {
-        return this.e[this.f + i];
+    @Override // java.util.concurrent.Future
+    public final boolean cancel(boolean z) {
+        return false;
     }
 
-    @Override // defpackage.cq2
-    public final int d(int i, int i2) {
-        return uq2.a(i, this.e, this.f, i2);
+    @Override // java.util.concurrent.Future
+    public final Object get(long j, TimeUnit timeUnit) {
+        timeUnit.getClass();
+        return this.c;
     }
 
-    @Override // defpackage.cq2
-    public final int e() {
-        return this.g;
+    @Override // java.util.concurrent.Future
+    public final boolean isCancelled() {
+        return false;
     }
 
-    @Override // defpackage.cq2
-    public final cq2 f(int i, int i2) {
-        int iIi = cq2.ii(i, i2, this.g);
-        if (iIi == 0) {
-            return cq2.d;
-        }
-        return new bq2(this.e, this.f + i, iIi);
+    @Override // java.util.concurrent.Future
+    public final boolean isDone() {
+        return true;
     }
 
-    @Override // defpackage.cq2
-    public final void g(eq2 eq2Var) {
-        eq2Var.b(this.e, this.f, this.g);
+    public final String toString() {
+        return super.toString() + "[status=SUCCESS, result=[" + this.c.toString() + "]]";
     }
 
-    @Override // defpackage.cq2
-    public final boolean h(cq2 cq2Var) {
-        boolean z = cq2Var instanceof dq2;
-        if (!z && !(cq2Var instanceof bq2)) {
-            return cq2Var.h(this);
-        }
-        int iE = cq2Var.e();
-        int i = this.g;
-        if (i > iE) {
-            throw new IllegalArgumentException("Length too large: " + i + i);
-        }
-        if (i > cq2Var.e()) {
-            m40.qq(uj0.mm(i, cq2Var.e(), "Ran off end of other: 0, ", ", "));
-            return false;
-        }
-        byte[] bArr = this.e;
-        int i2 = this.f;
-        if (z) {
-            return cq2.kk(bArr, i2, ((dq2) cq2Var).e, 0, i);
-        }
-        if (!(cq2Var instanceof bq2)) {
-            return cq2Var.f(0, i).equals(f(i2, i + i2));
-        }
-        bq2 bq2Var = (bq2) cq2Var;
-        return cq2.kk(bArr, i2, bq2Var.e, bq2Var.f, i);
+    @Override // java.util.concurrent.Future
+    public final Object get() {
+        return this.c;
     }
 }

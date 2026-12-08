@@ -5,38 +5,38 @@ import android.content.res.TypedArray;
 import android.util.AttributeSet;
 import android.view.View;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
-import defpackage.c20;
-import defpackage.co1;
-import defpackage.f20;
+import defpackage.d20;
+import defpackage.g20;
+import defpackage.io1;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public class ExtendedFloatingActionButton$ExtendedFloatingActionButtonBehavior<T> extends c20 {
+public class ExtendedFloatingActionButton$ExtendedFloatingActionButtonBehavior<T> extends d20 {
     public ExtendedFloatingActionButton$ExtendedFloatingActionButtonBehavior(Context context, AttributeSet attributeSet) {
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, co1.c);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, io1.c);
         typedArrayObtainStyledAttributes.getBoolean(0, false);
         typedArrayObtainStyledAttributes.getBoolean(1, true);
         typedArrayObtainStyledAttributes.recycle();
     }
 
-    @Override // defpackage.c20
+    @Override // defpackage.d20
     public final /* synthetic */ boolean e(View view) {
         throw new ClassCastException();
     }
 
-    @Override // defpackage.c20
-    public final void g(f20 f20Var) {
-        if (f20Var.h == 0) {
-            f20Var.h = 80;
+    @Override // defpackage.d20
+    public final void g(g20 g20Var) {
+        if (g20Var.h == 0) {
+            g20Var.h = 80;
         }
     }
 
-    @Override // defpackage.c20
+    @Override // defpackage.d20
     public final boolean h(CoordinatorLayout coordinatorLayout, View view, View view2) {
         throw new ClassCastException();
     }
 
-    @Override // defpackage.c20
+    @Override // defpackage.d20
     public final boolean kk(CoordinatorLayout coordinatorLayout, View view, int i) {
         throw new ClassCastException();
     }

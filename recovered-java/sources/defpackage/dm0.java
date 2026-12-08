@@ -1,34 +1,29 @@
 package defpackage;
 
-import java.util.LinkedHashMap;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class dm0 {
-    public final em0 a;
-    public final LinkedHashMap b;
+    public static final dm0 c;
+    public static final dm0 d;
+    public static final /* synthetic */ dm0[] e;
 
-    public dm0(em0 em0Var, LinkedHashMap linkedHashMap) {
-        this.a = em0Var;
-        this.b = linkedHashMap;
+    static {
+        dm0 dm0Var = new dm0("CHESS_CENTIPAWNS", 0);
+        c = dm0Var;
+        dm0 dm0Var2 = new dm0("DRAUGHTS_MEN", 1);
+        d = dm0Var2;
+        dm0[] dm0VarArr = {dm0Var, dm0Var2};
+        e = dm0VarArr;
+        s40.qq(dm0VarArr);
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof dm0)) {
-            return false;
-        }
-        dm0 dm0Var = (dm0) obj;
-        return this.a.equals(dm0Var.a) && this.b.equals(dm0Var.b);
+    public static dm0 valueOf(String str) {
+        return (dm0) Enum.valueOf(dm0.class, str);
     }
 
-    public final int hashCode() {
-        return this.b.hashCode() + (this.a.hashCode() * 31);
-    }
-
-    public final String toString() {
-        return "SideReport(total=" + this.a + ", phases=" + this.b + ")";
+    public static dm0[] values() {
+        return (dm0[]) e.clone();
     }
 }

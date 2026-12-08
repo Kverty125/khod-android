@@ -1,24 +1,14 @@
 .class public final Lix0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final a:I
-
-.field public final b:I
-
-.field public final c:I
-
-.field public final d:I
-
-.field public final e:[[F
-
-.field public final f:I
+.field public final a:Landroid/os/LocaleList;
 
 
 # direct methods
-.method public constructor <init>(IIII[[F)V
+.method public constructor <init>(Landroid/os/LocaleList;)V
     .locals 0
 
     .line 1
@@ -27,33 +17,76 @@
     .line 2
     .line 3
     .line 4
-    iput p1, p0, Lix0;->a:I
+    iput-object p1, p0, Lix0;->a:Landroid/os/LocaleList;
 
     .line 5
     .line 6
-    iput p2, p0, Lix0;->b:I
+    return-void
+.end method
 
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 0
+
+    .line 1
+    check-cast p1, Lix0;
+
+    .line 2
+    .line 3
+    iget-object p1, p1, Lix0;->a:Landroid/os/LocaleList;
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Lix0;->a:Landroid/os/LocaleList;
+
+    .line 6
     .line 7
-    .line 8
-    iput p3, p0, Lix0;->c:I
+    invoke-virtual {p0, p1}, Landroid/os/LocaleList;->equals(Ljava/lang/Object;)Z
 
+    .line 8
     .line 9
     .line 10
-    iput p4, p0, Lix0;->d:I
+    move-result p0
 
     .line 11
-    .line 12
-    iput-object p5, p0, Lix0;->e:[[F
+    return p0
+.end method
 
-    .line 13
-    .line 14
-    add-int/lit8 p1, p1, 0x1
+.method public final hashCode()I
+    .locals 0
 
-    .line 15
-    .line 16
-    iput p1, p0, Lix0;->f:I
+    .line 1
+    iget-object p0, p0, Lix0;->a:Landroid/os/LocaleList;
 
-    .line 17
-    .line 18
-    return-void
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Landroid/os/LocaleList;->hashCode()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lix0;->a:Landroid/os/LocaleList;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Landroid/os/LocaleList;->toString()Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
 .end method

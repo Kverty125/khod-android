@@ -1,17 +1,24 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public enum ra {
-    d("source"),
-    e("destination"),
-    f("promotion"),
-    g("confirm"),
-    h("path");
+public final class ra {
+    public volatile ta a = ta.d;
+    public volatile int b;
+    public volatile sa c;
+    public volatile int d;
 
-    public final String c;
+    public static void a(ra raVar, ta taVar) {
+        synchronized (raVar) {
+            raVar.a = taVar;
+            raVar.b = 0;
+        }
+    }
 
-    ra(String str) {
-        this.c = str;
+    public final synchronized void b(qa qaVar) {
+        qaVar.getClass();
+        if (this.c == null) {
+            this.c = new sa(qaVar, this.a, this.b);
+        }
     }
 }

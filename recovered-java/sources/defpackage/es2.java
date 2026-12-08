@@ -1,68 +1,118 @@
 package defpackage;
 
-import android.os.IInterface;
-import android.os.Parcel;
-import android.os.RemoteException;
-import android.util.Log;
-import java.io.UnsupportedEncodingException;
+import java.util.AbstractList;
 import java.util.Arrays;
+import java.util.RandomAccess;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class es2 extends hk2 implements IInterface {
-    public final int b;
+public final class es2 extends sq2 implements RandomAccess {
+    public static final Object[] f;
+    public static final es2 g;
+    public Object[] d;
+    public int e;
 
-    public es2(byte[] bArr) {
-        super("com.google.android.gms.common.internal.ICertData", (byte) 3);
-        if (bArr.length != 25) {
-            throw new IllegalArgumentException();
-        }
-        this.b = Arrays.hashCode(bArr);
+    static {
+        Object[] objArr = new Object[0];
+        f = objArr;
+        g = new es2(objArr, 0, false);
     }
 
-    public static byte[] ii(String str) {
-        try {
-            return str.getBytes("ISO-8859-1");
-        } catch (UnsupportedEncodingException e) {
-            throw new AssertionError(e);
+    public es2(Object[] objArr, int i, boolean z) {
+        super(z);
+        this.d = objArr;
+        this.e = i;
+    }
+
+    @Override // defpackage.kr2
+    public final /* bridge */ /* synthetic */ kr2 a(int i) {
+        if (i >= this.e) {
+            return new es2(i == 0 ? f : Arrays.copyOf(this.d, i), this.e, true);
+        }
+        throw new IllegalArgumentException();
+    }
+
+    @Override // java.util.AbstractList, java.util.List
+    public final void add(int i, Object obj) {
+        int i2;
+        b();
+        if (i < 0 || i > (i2 = this.e)) {
+            n40.mm(vj0.mm(i, this.e, "Index:", ", Size:"));
+            return;
+        }
+        int i3 = i + 1;
+        Object[] objArr = this.d;
+        int length = objArr.length;
+        if (i2 < length) {
+            System.arraycopy(objArr, i, objArr, i3, i2 - i);
+        } else {
+            Object[] objArr2 = new Object[Math.max(((length * 3) / 2) + 1, 10)];
+            System.arraycopy(this.d, 0, objArr2, 0, i);
+            System.arraycopy(this.d, i, objArr2, i3, this.e - i);
+            this.d = objArr2;
+        }
+        this.d[i] = obj;
+        this.e++;
+        ((AbstractList) this).modCount++;
+    }
+
+    public final void c(int i) {
+        if (i < 0 || i >= this.e) {
+            n40.mm(vj0.mm(i, this.e, "Index:", ", Size:"));
         }
     }
 
-    public final boolean equals(Object obj) {
-        if (obj instanceof es2) {
-            try {
-                es2 es2Var = (es2) obj;
-                if (es2Var.b == this.b) {
-                    return Arrays.equals(h(), new m91(es2Var.h()).b);
-                }
-            } catch (RemoteException e) {
-                Log.e("GoogleCertificates", "Failed to get Google certificates from remote", e);
-                return false;
-            }
-        }
-        return false;
+    @Override // java.util.AbstractList, java.util.List
+    public final Object get(int i) {
+        c(i);
+        return this.d[i];
     }
 
-    @Override // defpackage.hk2
-    public final boolean g(int i, Parcel parcel, Parcel parcel2) {
-        if (i != 1) {
-            if (i != 2) {
-                return false;
-            }
-            parcel2.writeNoException();
-            parcel2.writeInt(this.b);
-            return true;
+    @Override // defpackage.sq2, java.util.AbstractList, java.util.List
+    public final Object remove(int i) {
+        b();
+        c(i);
+        Object[] objArr = this.d;
+        Object obj = objArr[i];
+        int i2 = this.e;
+        if (i < i2 - 1) {
+            System.arraycopy(objArr, i + 1, objArr, i, (i2 - i) - 1);
         }
-        m91 m91Var = new m91(h());
-        parcel2.writeNoException();
-        int i2 = vn2.a;
-        parcel2.writeStrongBinder(m91Var);
+        this.e--;
+        ((AbstractList) this).modCount++;
+        return obj;
+    }
+
+    @Override // java.util.AbstractList, java.util.List
+    public final Object set(int i, Object obj) {
+        b();
+        c(i);
+        Object[] objArr = this.d;
+        Object obj2 = objArr[i];
+        objArr[i] = obj;
+        ((AbstractList) this).modCount++;
+        return obj2;
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final int size() {
+        return this.e;
+    }
+
+    @Override // java.util.AbstractList, java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final boolean add(Object obj) {
+        b();
+        int i = this.e;
+        Object[] objArrCopyOf = this.d;
+        int length = objArrCopyOf.length;
+        if (i == length) {
+            objArrCopyOf = Arrays.copyOf(this.d, Math.max(((length * 3) / 2) + 1, 10));
+            this.d = objArrCopyOf;
+        }
+        int i2 = this.e;
+        this.e = i2 + 1;
+        objArrCopyOf[i2] = obj;
+        ((AbstractList) this).modCount++;
         return true;
-    }
-
-    public abstract byte[] h();
-
-    public final int hashCode() {
-        return this.b;
     }
 }

@@ -1,55 +1,29 @@
 package defpackage;
 
 import java.util.Iterator;
-import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class u8 implements Iterator, Map.Entry {
+public final class u8 implements Iterator, es0 {
     public int c;
-    public int d = -1;
+    public int d;
     public boolean e;
-    public final /* synthetic */ w8 f;
+    public final /* synthetic */ byte f;
+    public final /* synthetic */ Object g;
 
-    public u8(w8 w8Var) {
-        this.f = w8Var;
-        this.c = w8Var.e - 1;
-    }
-
-    @Override // java.util.Map.Entry
-    public final boolean equals(Object obj) {
-        if (!this.e) {
-            m40.f("This container does not support retaining Map.Entry objects");
-            return false;
+    /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
+    public u8(y8 y8Var, byte b) {
+        this(y8Var.e);
+        this.f = b;
+        switch (b) {
+            case 1:
+                this.g = y8Var;
+                this(y8Var.e);
+                break;
+            default:
+                this.g = y8Var;
+                break;
         }
-        if (obj instanceof Map.Entry) {
-            Map.Entry entry = (Map.Entry) obj;
-            Object key = entry.getKey();
-            int i = this.d;
-            w8 w8Var = this.f;
-            if (yq0.a(key, w8Var.e(i)) && yq0.a(entry.getValue(), w8Var.h(this.d))) {
-                return true;
-            }
-        }
-        return false;
-    }
-
-    @Override // java.util.Map.Entry
-    public final Object getKey() {
-        if (this.e) {
-            return this.f.e(this.d);
-        }
-        m40.f("This container does not support retaining Map.Entry objects");
-        return null;
-    }
-
-    @Override // java.util.Map.Entry
-    public final Object getValue() {
-        if (this.e) {
-            return this.f.h(this.d);
-        }
-        m40.f("This container does not support retaining Map.Entry objects");
-        return null;
     }
 
     @Override // java.util.Iterator
@@ -57,51 +31,65 @@ public final class u8 implements Iterator, Map.Entry {
         return this.d < this.c;
     }
 
-    @Override // java.util.Map.Entry
-    public final int hashCode() {
-        if (!this.e) {
-            m40.f("This container does not support retaining Map.Entry objects");
-            return 0;
-        }
-        int i = this.d;
-        w8 w8Var = this.f;
-        Object objE = w8Var.e(i);
-        Object objH = w8Var.h(this.d);
-        return (objE == null ? 0 : objE.hashCode()) ^ (objH != null ? objH.hashCode() : 0);
-    }
-
     @Override // java.util.Iterator
     public final Object next() {
+        Object objE;
         if (!hasNext()) {
-            m40.kk();
+            n40.kk();
             return null;
+        }
+        int i = this.d;
+        byte b = this.f;
+        Object obj = this.g;
+        switch (b) {
+            case 0:
+                objE = ((y8) obj).e(i);
+                break;
+            case 1:
+                objE = ((y8) obj).h(i);
+                break;
+            default:
+                objE = ((z8) obj).d[i];
+                break;
         }
         this.d++;
         this.e = true;
-        return this;
+        return objE;
     }
 
     @Override // java.util.Iterator
     public final void remove() {
         if (!this.e) {
-            throw new IllegalStateException();
+            n40.f("Call next() before removing an element.");
+            return;
         }
-        this.f.f(this.d);
-        this.d--;
+        int i = this.d - 1;
+        this.d = i;
+        byte b = this.f;
+        Object obj = this.g;
+        switch (b) {
+            case 0:
+                ((y8) obj).f(i);
+                break;
+            case 1:
+                ((y8) obj).f(i);
+                break;
+            default:
+                ((z8) obj).b(i);
+                break;
+        }
         this.c--;
         this.e = false;
     }
 
-    @Override // java.util.Map.Entry
-    public final Object setValue(Object obj) {
-        if (this.e) {
-            return this.f.g(this.d, obj);
-        }
-        m40.f("This container does not support retaining Map.Entry objects");
-        return null;
+    /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
+    public u8(z8 z8Var) {
+        this(z8Var.e);
+        this.f = (byte) 2;
+        this.g = z8Var;
     }
 
-    public final String toString() {
-        return getKey() + "=" + getValue();
+    public u8(int i) {
+        this.c = i;
     }
 }

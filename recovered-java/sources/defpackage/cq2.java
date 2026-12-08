@@ -1,126 +1,194 @@
 package defpackage;
 
-import java.io.Serializable;
-import java.util.Iterator;
-import java.util.Locale;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class cq2 implements Iterable, Serializable {
-    public static final dq2 d = new dq2(uq2.b);
-    public int c = 0;
+public abstract class cq2 {
+    public static final eg a;
+    public static final eg b;
+    public static final eg c;
+    public static final eg d;
+    public static final eg e;
+    public static final eg f;
+    public static final eg g;
+    public static final eg h;
+    public static final eg ii;
+    public static final eg jj;
+    public static final eg kk;
+    public static final eg ll;
+    public static final eg mm;
+    public static final eg nn;
+    public static final eg oo;
+    public static final eg pp;
+    public static final eg qq;
+    public static final eg rr;
+    public static final eg ss;
 
     static {
-        int i = zp2.a;
+        dg dgVarA = eg.a();
+        dgVarA.a = 3;
+        dgVarA.c = "Google Play In-app Billing API version is less than 3";
+        dgVarA.a();
+        dg dgVarA2 = eg.a();
+        dgVarA2.a = 3;
+        dgVarA2.c = "Google Play In-app Billing API version is less than 9";
+        a = dgVarA2.a();
+        dg dgVarA3 = eg.a();
+        dgVarA3.a = 3;
+        dgVarA3.c = "Billing service unavailable on device.";
+        b = dgVarA3.a();
+        dg dgVarA4 = eg.a();
+        dgVarA4.a = 2;
+        dgVarA4.c = "Billing service unavailable on device.";
+        c = dgVarA4.a();
+        dg dgVarA5 = eg.a();
+        dgVarA5.a = 5;
+        dgVarA5.c = "Client is already in the process of connecting to billing service.";
+        d = dgVarA5.a();
+        dg dgVarA6 = eg.a();
+        dgVarA6.a = 5;
+        dgVarA6.c = "The list of SKUs can't be empty.";
+        dgVarA6.a();
+        dg dgVarA7 = eg.a();
+        dgVarA7.a = 5;
+        dgVarA7.c = "SKU type can't be empty.";
+        dgVarA7.a();
+        dg dgVarA8 = eg.a();
+        dgVarA8.a = 5;
+        dgVarA8.c = "Product type can't be empty.";
+        e = dgVarA8.a();
+        dg dgVarA9 = eg.a();
+        dgVarA9.a = -2;
+        dgVarA9.c = "Client does not support extra params.";
+        f = dgVarA9.a();
+        dg dgVarA10 = eg.a();
+        dgVarA10.a = 5;
+        dgVarA10.c = "Invalid purchase token.";
+        g = dgVarA10.a();
+        dg dgVarA11 = eg.a();
+        dgVarA11.a = 6;
+        dgVarA11.c = "An internal error occurred.";
+        h = dgVarA11.a();
+        dg dgVarA12 = eg.a();
+        dgVarA12.a = 5;
+        dgVarA12.c = "SKU can't be null.";
+        dgVarA12.a();
+        dg dgVarA13 = eg.a();
+        dgVarA13.a = 0;
+        ii = dgVarA13.a();
+        dg dgVarA14 = eg.a();
+        dgVarA14.a = -1;
+        dgVarA14.c = "Service connection is disconnected.";
+        jj = dgVarA14.a();
+        dg dgVarA15 = eg.a();
+        dgVarA15.a = 2;
+        dgVarA15.c = "Timeout communicating with service.";
+        kk = dgVarA15.a();
+        dg dgVarA16 = eg.a();
+        dgVarA16.a = -2;
+        dgVarA16.c = "Client does not support subscriptions.";
+        ll = dgVarA16.a();
+        dg dgVarA17 = eg.a();
+        dgVarA17.a = -2;
+        dgVarA17.c = "Client does not support subscriptions update.";
+        dgVarA17.a();
+        dg dgVarA18 = eg.a();
+        dgVarA18.a = -2;
+        dgVarA18.c = "Client does not support get purchase history.";
+        dgVarA18.a();
+        dg dgVarA19 = eg.a();
+        dgVarA19.a = -2;
+        dgVarA19.c = "Client does not support price change confirmation.";
+        dgVarA19.a();
+        dg dgVarA20 = eg.a();
+        dgVarA20.a = -2;
+        dgVarA20.c = "Play Store version installed does not support cross selling products.";
+        dgVarA20.a();
+        dg dgVarA21 = eg.a();
+        dgVarA21.a = -2;
+        dgVarA21.c = "Client does not support multi-item purchases.";
+        mm = dgVarA21.a();
+        dg dgVarA22 = eg.a();
+        dgVarA22.a = -2;
+        dgVarA22.c = "Client does not support offer_id_token.";
+        nn = dgVarA22.a();
+        dg dgVarA23 = eg.a();
+        dgVarA23.a = -2;
+        dgVarA23.c = "Client does not support ProductDetails.";
+        oo = dgVarA23.a();
+        dg dgVarA24 = eg.a();
+        dgVarA24.a = -2;
+        dgVarA24.c = "Client does not support in-app messages.";
+        pp = dgVarA24.a();
+        dg dgVarA25 = eg.a();
+        dgVarA25.a = -2;
+        dgVarA25.c = "Client does not support user choice billing.";
+        dgVarA25.a();
+        dg dgVarA26 = eg.a();
+        dgVarA26.a = -2;
+        dgVarA26.c = "Play Store version installed does not support external offer.";
+        dgVarA26.a();
+        dg dgVarA27 = eg.a();
+        dgVarA27.a = -2;
+        dgVarA27.c = "Play Store version installed does not support multi-item purchases with season pass in one cart.";
+        dgVarA27.a();
+        dg dgVarA28 = eg.a();
+        dgVarA28.a = -2;
+        dgVarA28.c = "Play Store version installed does not support querying AutoPay plan purchase.";
+        dgVarA28.a();
+        dg dgVarA29 = eg.a();
+        dgVarA29.a = -2;
+        dgVarA29.c = "Play Store version installed does not support including suspended subscriptions.";
+        dgVarA29.a();
+        dg dgVarA30 = eg.a();
+        dgVarA30.a = 5;
+        dgVarA30.c = "Unknown feature";
+        dgVarA30.a();
+        dg dgVarA31 = eg.a();
+        dgVarA31.a = -2;
+        dgVarA31.c = "Play Store version installed does not support get billing config.";
+        dgVarA31.a();
+        dg dgVarA32 = eg.a();
+        dgVarA32.a = -2;
+        dgVarA32.c = "Query product details with serialized docid is not supported.";
+        dgVarA32.a();
+        dg dgVarA33 = eg.a();
+        dgVarA33.a = -2;
+        dgVarA33.c = "Play Store version installed does not support launching external offer flow.";
+        dgVarA33.a();
+        dg dgVarA34 = eg.a();
+        dgVarA34.a = 4;
+        dgVarA34.c = "Item is unavailable for purchase.";
+        qq = dgVarA34.a();
+        dg dgVarA35 = eg.a();
+        dgVarA35.a = -2;
+        dgVarA35.c = "Query product details with developer specified account is not supported.";
+        dgVarA35.a();
+        dg dgVarA36 = eg.a();
+        dgVarA36.a = -2;
+        dgVarA36.c = "Play Store version installed does not support alternative billing only.";
+        dgVarA36.a();
+        dg dgVarA37 = eg.a();
+        dgVarA37.a = 5;
+        dgVarA37.c = "To use this API you must specify a PurchasesUpdateListener when initializing a BillingClient.";
+        rr = dgVarA37.a();
+        dg dgVarA38 = eg.a();
+        dgVarA38.a = 6;
+        dgVarA38.c = "An error occurred while retrieving billing override.";
+        ss = dgVarA38.a();
+        dg dgVarA39 = eg.a();
+        dgVarA39.a = -2;
+        dgVarA39.c = "Play Store version installed does not support the provided billing program.";
+        dgVarA39.a();
+        dg dgVarA40 = eg.a();
+        dgVarA40.a = -2;
+        dgVarA40.c = "Play Store version installed does not support launching external links.";
+        dgVarA40.a();
     }
 
-    public static int ii(int i, int i2, int i3) {
-        int i4 = i2 - i;
-        if ((i | i2 | i4 | (i3 - i2)) >= 0) {
-            return i4;
-        }
-        if (i < 0) {
-            m40.mm(fy1.kk(i, "Beginning index: ", " < 0"));
-            return 0;
-        }
-        if (i2 < i) {
-            m40.mm(uj0.mm(i, i2, "Beginning index larger than ending index: ", ", "));
-            return 0;
-        }
-        m40.mm(uj0.mm(i2, i3, "End index: ", " >= "));
-        return 0;
-    }
-
-    public static dq2 jj(byte[] bArr, int i, int i2) {
-        try {
-            ii(i, i + i2, bArr.length);
-            byte[] bArr2 = new byte[i2];
-            System.arraycopy(bArr, i, bArr2, 0, i2);
-            return new dq2(bArr2);
-        } catch (wq2 e) {
-            throw new AssertionError("Expected no InvalidProtocolBufferException as data UTF8 validity is not checked.", e);
-        }
-    }
-
-    public static /* bridge */ /* synthetic */ boolean kk(byte[] bArr, int i, byte[] bArr2, int i2, int i3) {
-        int i4 = i + i3;
-        ii(i, i4, bArr.length);
-        ii(i2, i3 + i2, bArr2.length);
-        while (i < i4) {
-            if (bArr[i] != bArr2[i2]) {
-                return false;
-            }
-            i++;
-            i2++;
-        }
-        return true;
-    }
-
-    public abstract byte b(int i);
-
-    public abstract byte c(int i);
-
-    public abstract int d(int i, int i2);
-
-    public abstract int e();
-
-    public final boolean equals(Object obj) {
-        if (obj == this) {
-            return true;
-        }
-        if (!(obj instanceof cq2)) {
-            return false;
-        }
-        cq2 cq2Var = (cq2) obj;
-        int iE = e();
-        if (iE != cq2Var.e()) {
-            return false;
-        }
-        if (iE == 0) {
-            return true;
-        }
-        int i = this.c;
-        int i2 = cq2Var.c;
-        if (i == 0 || i2 == 0 || i == i2) {
-            return h(cq2Var);
-        }
-        return false;
-    }
-
-    public abstract cq2 f(int i, int i2);
-
-    public abstract void g(eq2 eq2Var);
-
-    public abstract boolean h(cq2 cq2Var);
-
-    public final int hashCode() {
-        int iD = this.c;
-        if (iD == 0) {
-            int iE = e();
-            iD = d(iE, iE);
-            if (iD == 0) {
-                iD = 1;
-            }
-            this.c = iD;
-        }
-        return iD;
-    }
-
-    @Override // java.lang.Iterable
-    public final /* synthetic */ Iterator iterator() {
-        return new aq2(this);
-    }
-
-    public final String toString() {
-        Locale locale = Locale.ROOT;
-        String hexString = Integer.toHexString(System.identityHashCode(this));
-        int iE = e();
-        String strI2 = e() <= 50 ? jk2.i2(this) : jk2.i2(f(0, 47)).concat("...");
-        StringBuilder sb = new StringBuilder("<ByteString@");
-        sb.append(hexString);
-        sb.append(" size=");
-        sb.append(iE);
-        sb.append(" contents=\"");
-        return fy1.pp(sb, strI2, "\">");
+    public static eg a(String str, int i) {
+        dg dgVarA = eg.a();
+        dgVarA.a = i;
+        dgVarA.c = str;
+        return dgVarA.a();
     }
 }

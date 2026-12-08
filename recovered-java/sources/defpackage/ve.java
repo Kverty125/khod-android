@@ -1,41 +1,43 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ve {
-    public static final ve c;
-    public static final ve d;
-    public static final ve e;
-    public static final ve f;
-    public static final ve g;
-    public static final ve h;
-    public static final /* synthetic */ ve[] ii;
+    public final String a;
+    public final String b;
+    public final String c;
+    public final int d;
+    public final boolean e;
 
-    static {
-        ve veVar = new ve("ACTIVE", 0);
-        c = veVar;
-        ve veVar2 = new ve("INACTIVE", 1);
-        d = veVar2;
-        ve veVar3 = new ve("BILLING_UNAVAILABLE", 2);
-        e = veVar3;
-        ve veVar4 = new ve("QUERY_FAILED", 3);
-        f = veVar4;
-        ve veVar5 = new ve("INVALID_PURCHASE", 4);
-        g = veVar5;
-        ve veVar6 = new ve("NOT_CONNECTED", 5);
-        h = veVar6;
-        ve[] veVarArr = {veVar, veVar2, veVar3, veVar4, veVar5, veVar6};
-        ii = veVarArr;
-        r40.qq(veVarArr);
+    public ve(String str, String str2, String str3, int i, boolean z) {
+        this.a = str;
+        this.b = str2;
+        this.c = str3;
+        this.d = i;
+        this.e = z;
     }
 
-    public static ve valueOf(String str) {
-        return (ve) Enum.valueOf(ve.class, str);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof ve)) {
+            return false;
+        }
+        ve veVar = (ve) obj;
+        return this.a.equals(veVar.a) && this.b.equals(veVar.b) && this.c.equals(veVar.c) && this.d == veVar.d && this.e == veVar.e;
     }
 
-    public static ve[] values() {
-        return (ve[]) ii.clone();
+    public final int hashCode() {
+        return Boolean.hashCode(this.e) + vj0.d(this.d, vj0.f(vj0.f(this.a.hashCode() * 31, 31, this.b), 31, this.c), 31);
+    }
+
+    public final String toString() {
+        StringBuilder sbSs = vj0.ss("ComebackPlan(offerToken=", this.a, ", introPrice=", this.b, ", regularPrice=");
+        sbSs.append(this.c);
+        sbSs.append(", percentOff=");
+        sbSs.append(this.d);
+        sbSs.append(", firstMonthOnly=");
+        return ty1.qq(sbSs, this.e, ")");
     }
 }

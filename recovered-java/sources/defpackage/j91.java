@@ -1,88 +1,68 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import android.app.Notification;
+import android.os.Bundle;
+import java.util.UUID;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class j91 {
-    public static final ThreadLocal a = ThreadLocal.withInitial(new tg((byte) 1));
+    public boolean a = false;
+    public Object b;
+    public Object c;
+    public Object d;
 
-    public static double a(double[] dArr, int i) {
-        dArr.getClass();
-        if (i == 0) {
-            return Double.NEGATIVE_INFINITY;
+    public void a(Bundle bundle) {
+        if (this.a) {
+            bundle.putCharSequence("android.summaryText", (CharSequence) this.d);
         }
-        double d = dArr[0];
-        for (int i2 = 1; i2 < i; i2++) {
-            double d2 = dArr[i2];
-            if (d2 > d) {
-                d = d2;
-            }
+        CharSequence charSequence = (CharSequence) this.c;
+        if (charSequence != null) {
+            bundle.putCharSequence("android.title.big", charSequence);
         }
-        if (Math.abs(d) > Double.MAX_VALUE) {
-            return Double.NEGATIVE_INFINITY;
-        }
-        Object obj = a.get();
-        obj.getClass();
-        o70 o70Var = (o70) obj;
-        double[] dArr2 = o70Var.b;
-        if (dArr2.length < i) {
-            dArr2 = new double[Math.max(i, dArr2.length << 1)];
-            o70Var.b = dArr2;
-        }
-        for (int i3 = 0; i3 < i; i3++) {
-            double d3 = dArr[i3] - d;
-            dArr2[i3] = d3 < -760.0d ? 0.0d : Math.exp(d3);
-        }
-        return Math.log(b(dArr2, 0, i)) + d;
+        bundle.putString("androidx.core.app.extra.COMPAT_TEMPLATE", e());
     }
 
-    public static double b(double[] dArr, int i, int i2) {
-        if (i2 < 8) {
-            double d = 0.0d;
-            for (int i3 = 0; i3 < i2; i3++) {
-                d += dArr[i + i3];
+    public void b(q42 q42Var) {
+        ((Notification.Builder) q42Var.d).setStyle(a91.a());
+    }
+
+    public final mi2 c() {
+        mi2 mi2VarD = d();
+        d10 d10Var = ((oi2) this.c).jj;
+        boolean z = !d10Var.h.isEmpty() || d10Var.d || d10Var.b || d10Var.c;
+        oi2 oi2Var = (oi2) this.c;
+        if (oi2Var.qq) {
+            if (z) {
+                n40.qq("Expedited jobs only support network and storage constraints");
+                return null;
             }
-            return d;
+            if (oi2Var.g > 0) {
+                n40.qq("Expedited jobs cannot be delayed");
+                return null;
+            }
         }
-        if (i2 > 128) {
-            int i4 = i2 / 2;
-            int i5 = i4 - (i4 % 8);
-            return b(dArr, i + i5, i2 - i5) + b(dArr, i, i5);
+        UUID uuidRandomUUID = UUID.randomUUID();
+        uuidRandomUUID.getClass();
+        this.b = uuidRandomUUID;
+        String string = uuidRandomUUID.toString();
+        string.getClass();
+        oi2 oi2Var2 = (oi2) this.c;
+        this.c = new oi2(string, oi2Var2.b, oi2Var2.c, oi2Var2.d, new p40(oi2Var2.e), new p40(oi2Var2.f), oi2Var2.g, oi2Var2.h, oi2Var2.ii, new d10(oi2Var2.jj), oi2Var2.kk, oi2Var2.ll, oi2Var2.mm, oi2Var2.nn, oi2Var2.oo, oi2Var2.pp, oi2Var2.qq, oi2Var2.rr, oi2Var2.ss, oi2Var2.uu, oi2Var2.vv, oi2Var2.ww, 524288);
+        return mi2VarD;
+    }
+
+    public abstract mi2 d();
+
+    public String e() {
+        return "androidx.core.app.NotificationCompat$BigPictureStyle";
+    }
+
+    public void f(Bundle bundle) {
+        if (bundle.containsKey("android.summaryText")) {
+            this.d = bundle.getCharSequence("android.summaryText");
+            this.a = true;
         }
-        double d2 = dArr[i];
-        double d3 = dArr[i + 1];
-        double d4 = dArr[i + 2];
-        double d5 = dArr[i + 3];
-        double d6 = dArr[i + 4];
-        double d7 = dArr[i + 5];
-        double d8 = dArr[i + 6];
-        int i6 = i2 - (i2 % 8);
-        double d9 = dArr[i + 7];
-        double d10 = d8;
-        double d11 = d7;
-        double d12 = d6;
-        double d13 = d5;
-        double d14 = d4;
-        double d15 = d3;
-        double d16 = d2;
-        int i7 = 8;
-        while (i7 < i6) {
-            int i8 = i + i7;
-            d16 += dArr[i8];
-            d15 += dArr[i8 + 1];
-            d14 += dArr[i8 + 2];
-            d13 += dArr[i8 + 3];
-            d12 += dArr[i8 + 4];
-            d11 += dArr[i8 + 5];
-            d10 += dArr[i8 + 6];
-            d9 += dArr[i8 + 7];
-            i7 += 8;
-        }
-        double d17 = d10 + d9 + d12 + d11;
-        double d18 = d17 + d14 + d13 + d16 + d15;
-        while (i7 < i2) {
-            d18 += dArr[i + i7];
-            i7++;
-        }
-        return d18;
+        this.c = bundle.getCharSequence("android.title.big");
     }
 }

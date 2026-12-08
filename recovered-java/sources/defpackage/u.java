@@ -1,6 +1,6 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class u {
     public long a;
@@ -18,11 +18,11 @@ public final class u {
             j2 = 0;
         }
         this.e = j2;
-        if (str == null || e02.m(str)) {
+        if (str == null || u02.m(str)) {
             str = null;
         }
         this.f = str;
-        if (str2 == null || e02.m(str2)) {
+        if (str2 == null || u02.m(str2)) {
             str2 = null;
         }
         this.g = str2;

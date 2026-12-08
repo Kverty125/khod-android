@@ -1,42 +1,36 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import java.util.regex.Pattern;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class xu {
     public final String a;
-    public final kt0 b;
-    public final String c;
+    public final mq1 b;
 
-    public xu(String str, kt0 kt0Var, String str2) {
+    public xu(String str) {
+        String strMm;
         str.getClass();
-        this.a = str;
-        this.b = kt0Var;
-        this.c = str2;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+        String strB = bv.b(str);
+        this.a = strB;
+        boolean z = false;
+        for (int i = 0; i < strB.length(); i++) {
+            if (zv1.e1(Character.UnicodeScript.HAN, Character.UnicodeScript.HIRAGANA, Character.UnicodeScript.KATAKANA).contains(Character.UnicodeScript.of(strB.charAt(i)))) {
+                z = true;
+                break;
+            }
         }
-        if (!(obj instanceof xu)) {
-            return false;
+        String str2 = this.a;
+        if (z) {
+            str2.getClass();
+            strMm = Pattern.quote(str2);
+            strMm.getClass();
+        } else {
+            str2.getClass();
+            String strQuote = Pattern.quote(str2);
+            strQuote.getClass();
+            strMm = ty1.mm("(?<![\\p{L}\\p{M}])", strQuote, "(?![\\p{L}\\p{M}])");
         }
-        xu xuVar = (xu) obj;
-        return yq0.a(this.a, xuVar.a) && this.b.equals(xuVar.b) && yq0.a(this.c, xuVar.c);
-    }
-
-    public final int hashCode() {
-        int iHashCode = (this.b.hashCode() + (this.a.hashCode() * 31)) * 31;
-        String str = this.c;
-        return iHashCode + (str == null ? 0 : str.hashCode());
-    }
-
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("Node(label=");
-        sb.append(this.a);
-        sb.append(", box=");
-        sb.append(this.b);
-        sb.append(", resourceId=");
-        return fy1.pp(sb, this.c, ")");
+        this.b = new mq1(strMm);
     }
 }

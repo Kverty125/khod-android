@@ -1,181 +1,171 @@
 .class public final synthetic Lla1;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Landroid/view/View$OnClickListener;
+.implements Landroid/content/DialogInterface$OnClickListener;
 
 
 # instance fields
 .field public final synthetic c:B
 
-.field public final synthetic d:I
-
-.field public final synthetic e:Ljava/lang/Object;
-
-.field public final synthetic f:Ljava/lang/Object;
-
-.field public final synthetic g:Ljava/lang/Object;
+.field public final synthetic d:Lgd1;
 
 
 # direct methods
-.method public synthetic constructor <init>(ILrk0;Ljava/util/ArrayList;Ll4;)V
-    .locals 1
+.method public synthetic constructor <init>(Lgd1;B)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x1
+    iput-byte p2, p0, Lla1;->c:B
 
     .line 2
-    iput-byte v0, p0, Lla1;->c:B
-
     .line 3
+    iput-object p1, p0, Lla1;->d:Lgd1;
+
     .line 4
+    .line 5
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 5
     .line 6
     .line 7
-    iput p1, p0, Lla1;->d:I
-
     .line 8
-    .line 9
-    iput-object p2, p0, Lla1;->e:Ljava/lang/Object;
-
-    .line 10
-    .line 11
-    iput-object p3, p0, Lla1;->f:Ljava/lang/Object;
-
-    .line 12
-    .line 13
-    iput-object p4, p0, Lla1;->g:Ljava/lang/Object;
-
-    .line 14
-    .line 15
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Landroid/widget/Spinner;ILbd1;Ljava/util/List;)V
-    .locals 1
-
-    .line 16
-    const/4 v0, 0x0
-
-    iput-byte v0, p0, Lla1;->c:B
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lla1;->e:Ljava/lang/Object;
-
-    iput p2, p0, Lla1;->d:I
-
-    iput-object p3, p0, Lla1;->f:Ljava/lang/Object;
-
-    iput-object p4, p0, Lla1;->g:Ljava/lang/Object;
-
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 3
+.method public final onClick(Landroid/content/DialogInterface;I)V
+    .locals 1
 
     .line 1
-    iget-byte p1, p0, Lla1;->c:B
+    iget-byte v0, p0, Lla1;->c:B
 
     .line 2
     .line 3
-    iget-object v0, p0, Lla1;->g:Ljava/lang/Object;
+    iget-object p0, p0, Lla1;->d:Lgd1;
 
     .line 4
     .line 5
-    iget-object v1, p0, Lla1;->f:Ljava/lang/Object;
+    packed-switch v0, :pswitch_data_0
 
     .line 6
     .line 7
-    iget-object v2, p0, Lla1;->e:Ljava/lang/Object;
-
     .line 8
+    const-string p1, "cancel"
+
     .line 9
-    iget p0, p0, Lla1;->d:I
-
     .line 10
-    .line 11
-    packed-switch p1, :pswitch_data_0
+    invoke-virtual {p0, p1}, Lgd1;->qq(Ljava/lang/String;)V
 
+    .line 11
     .line 12
     .line 13
+    return-void
+
     .line 14
-    check-cast v2, Lrk0;
+    :pswitch_0
+    invoke-virtual {p0}, Lgd1;->c0()Landroid/content/SharedPreferences;
 
     .line 15
     .line 16
-    check-cast v1, Ljava/util/ArrayList;
-
     .line 17
+    move-result-object p0
+
     .line 18
-    check-cast v0, Ll4;
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
     .line 19
     .line 20
-    invoke-static {v1, v0, p0}, Lz90;->M(Ljava/util/ArrayList;Ll4;I)V
-
     .line 21
-    .line 22
-    .line 23
-    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 24
-    .line 25
-    .line 26
     move-result-object p0
 
+    .line 22
+    sget-object v0, Lcb;->a:Ljava/util/List;
+
+    .line 23
+    .line 24
+    invoke-interface {v0, p2}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    .line 25
+    .line 26
     .line 27
-    invoke-interface {v2, p0}, Lrk0;->h(Ljava/lang/Object;)Ljava/lang/Object;
+    move-result-object p2
 
     .line 28
+    check-cast p2, Ljava/lang/String;
+
     .line 29
     .line 30
-    return-void
+    const-string v0, "autoPromotion"
 
     .line 31
-    :pswitch_0
-    check-cast v2, Landroid/widget/Spinner;
-
     .line 32
-    .line 33
-    check-cast v1, Lbd1;
+    invoke-interface {p0, v0, p2}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
+    .line 33
     .line 34
     .line 35
-    check-cast v0, Ljava/util/List;
+    move-result-object p0
 
     .line 36
-    .line 37
-    invoke-virtual {v2, p0}, Landroid/widget/AdapterView;->setSelection(I)V
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
 
+    .line 37
     .line 38
     .line 39
-    .line 40
-    invoke-static {v0, v2}, Lbd1;->i0(Ljava/util/List;Landroid/widget/Spinner;)V
+    invoke-interface {p1}, Landroid/content/DialogInterface;->dismiss()V
 
+    .line 40
     .line 41
     .line 42
+    return-void
+
     .line 43
-    iget-object p0, v1, Lbd1;->v:Lgk0;
+    :pswitch_1
+    new-instance p1, Lfb1;
 
     .line 44
     .line 45
-    invoke-interface {p0}, Lgk0;->a()Ljava/lang/Object;
+    const/4 p2, 0x5
 
     .line 46
+    invoke-direct {p1, p0, p2}, Lfb1;-><init>(Lgd1;B)V
+
     .line 47
     .line 48
+    .line 49
+    invoke-virtual {p0, p1}, Lgd1;->f2(Lhk0;)V
+
+    .line 50
+    .line 51
+    .line 52
     return-void
 
-    .line 49
+    .line 53
+    :pswitch_2
+    const/4 p1, 0x0
+
+    .line 54
+    iput-boolean p1, p0, Lgd1;->g2:Z
+
+    .line 55
+    .line 56
+    invoke-virtual {p0}, Lgd1;->v()V
+
+    .line 57
+    .line 58
+    .line 59
+    return-void
+
+    .line 60
+    nop
+
+    .line 61
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

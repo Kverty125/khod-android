@@ -1,9 +1,9 @@
 .class public Lcom/google/android/material/sidesheet/SideSheetBehavior;
-.super Lc20;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Ld20;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Lq11;
+.implements Lu11;
 
 
 # annotations
@@ -12,22 +12,22 @@
         "<V:",
         "Landroid/view/View;",
         ">",
-        "Lc20;",
-        "Lq11;"
+        "Ld20;",
+        "Lu11;"
     }
 .end annotation
 
 
 # instance fields
-.field public a:Lyz1;
+.field public a:Lo02;
 
-.field public final b:Lm21;
+.field public final b:Lq21;
 
 .field public final c:Landroid/content/res/ColorStateList;
 
-.field public final d:Lqw1;
+.field public final d:Lww1;
 
-.field public final e:Lti;
+.field public final e:Lvi;
 
 .field public final f:F
 
@@ -35,7 +35,7 @@
 
 .field public h:I
 
-.field public ii:Lne2;
+.field public ii:Lhf2;
 
 .field public jj:Z
 
@@ -57,13 +57,13 @@
 
 .field public ss:Landroid/view/VelocityTracker;
 
-.field public tt:Lo21;
+.field public tt:Ls21;
 
 .field public uu:I
 
 .field public final vv:Ljava/util/LinkedHashSet;
 
-.field public final ww:Lqi;
+.field public final ww:Lsi;
 
 
 # direct methods
@@ -74,11 +74,11 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 205
-    new-instance v0, Lti;
+    new-instance v0, Lvi;
 
-    invoke-direct {v0, p0}, Lti;-><init>(Lcom/google/android/material/sidesheet/SideSheetBehavior;)V
+    invoke-direct {v0, p0}, Lvi;-><init>(Lcom/google/android/material/sidesheet/SideSheetBehavior;)V
 
-    iput-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->e:Lti;
+    iput-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->e:Lvi;
 
     const/4 v0, 0x1
 
@@ -108,13 +108,13 @@
     iput-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->vv:Ljava/util/LinkedHashSet;
 
     .line 211
-    new-instance v0, Lqi;
+    new-instance v0, Lsi;
 
     const/4 v1, 0x1
 
-    invoke-direct {v0, p0, v1}, Lqi;-><init>(Lc20;B)V
+    invoke-direct {v0, p0, v1}, Lsi;-><init>(Ld20;B)V
 
-    iput-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->ww:Lqi;
+    iput-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->ww:Lsi;
 
     return-void
 .end method
@@ -128,16 +128,16 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lti;
+    new-instance v0, Lvi;
 
     .line 5
     .line 6
-    invoke-direct {v0, p0}, Lti;-><init>(Lcom/google/android/material/sidesheet/SideSheetBehavior;)V
+    invoke-direct {v0, p0}, Lvi;-><init>(Lcom/google/android/material/sidesheet/SideSheetBehavior;)V
 
     .line 7
     .line 8
     .line 9
-    iput-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->e:Lti;
+    iput-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->e:Lvi;
 
     .line 10
     .line 11
@@ -184,20 +184,20 @@
 
     .line 31
     .line 32
-    new-instance v3, Lqi;
+    new-instance v3, Lsi;
 
     .line 33
     .line 34
-    invoke-direct {v3, p0, v0}, Lqi;-><init>(Lc20;B)V
+    invoke-direct {v3, p0, v0}, Lsi;-><init>(Ld20;B)V
 
     .line 35
     .line 36
     .line 37
-    iput-object v3, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->ww:Lqi;
+    iput-object v3, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->ww:Lsi;
 
     .line 38
     .line 39
-    sget-object v3, Lco1;->ss:[I
+    sget-object v3, Lio1;->ss:[I
 
     .line 40
     .line 41
@@ -224,7 +224,7 @@
 
     .line 51
     .line 52
-    invoke-static {p1, v3, v4}, Lkm2;->ll(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {p1, v3, v4}, Len2;->ll(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
     .line 53
     .line 54
@@ -260,7 +260,7 @@
     .line 67
     .line 68
     .line 69
-    invoke-static {p1, p2, v4, v5}, Lqw1;->e(Landroid/content/Context;Landroid/util/AttributeSet;II)Lpw1;
+    invoke-static {p1, p2, v4, v5}, Lww1;->e(Landroid/content/Context;Landroid/util/AttributeSet;II)Lvw1;
 
     .line 70
     .line 71
@@ -268,7 +268,7 @@
     move-result-object p2
 
     .line 73
-    invoke-virtual {p2}, Lpw1;->a()Lqw1;
+    invoke-virtual {p2}, Lvw1;->a()Lww1;
 
     .line 74
     .line 75
@@ -276,7 +276,7 @@
     move-result-object p2
 
     .line 77
-    iput-object p2, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->d:Lqw1;
+    iput-object p2, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->d:Lww1;
 
     .line 78
     .line 79
@@ -368,7 +368,7 @@
     .line 121
     .line 122
     :cond_3
-    iget-object p2, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->d:Lqw1;
+    iget-object p2, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->d:Lww1;
 
     .line 123
     .line 124
@@ -376,37 +376,37 @@
 
     .line 125
     .line 126
-    new-instance v1, Lm21;
+    new-instance v1, Lq21;
 
     .line 127
     .line 128
-    invoke-direct {v1, p2}, Lm21;-><init>(Lqw1;)V
+    invoke-direct {v1, p2}, Lq21;-><init>(Lww1;)V
 
     .line 129
     .line 130
     .line 131
-    iput-object v1, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->b:Lm21;
+    iput-object v1, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->b:Lq21;
 
     .line 132
     .line 133
-    iget-object p2, v1, Lm21;->d:Lk21;
+    iget-object p2, v1, Lq21;->d:Lo21;
 
     .line 134
     .line 135
-    new-instance v2, Laa0;
+    new-instance v2, Lba0;
 
     .line 136
     .line 137
-    invoke-direct {v2, p1}, Laa0;-><init>(Landroid/content/Context;)V
+    invoke-direct {v2, p1}, Lba0;-><init>(Landroid/content/Context;)V
 
     .line 138
     .line 139
     .line 140
-    iput-object v2, p2, Lk21;->b:Laa0;
+    iput-object v2, p2, Lo21;->b:Lba0;
 
     .line 141
     .line 142
-    invoke-virtual {v1}, Lm21;->qq()V
+    invoke-virtual {v1}, Lq21;->qq()V
 
     .line 143
     .line 144
@@ -419,11 +419,11 @@
 
     .line 148
     .line 149
-    iget-object v1, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->b:Lm21;
+    iget-object v1, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->b:Lq21;
 
     .line 150
     .line 151
-    invoke-virtual {v1, p2}, Lm21;->ll(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {v1, p2}, Lq21;->ll(Landroid/content/res/ColorStateList;)V
 
     .line 152
     .line 153
@@ -459,7 +459,7 @@
     .line 168
     .line 169
     .line 170
-    iget-object v1, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->b:Lm21;
+    iget-object v1, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->b:Lq21;
 
     .line 171
     .line 172
@@ -467,7 +467,7 @@
 
     .line 173
     .line 174
-    invoke-virtual {v1, p2}, Lm21;->setTint(I)V
+    invoke-virtual {v1, p2}, Lq21;->setTint(I)V
 
     .line 175
     .line 176
@@ -535,7 +535,7 @@
     .locals 12
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->tt:Lo21;
+    iget-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->tt:Ls21;
 
     .line 2
     .line 3
@@ -547,14 +547,14 @@
 
     .line 6
     :cond_0
-    iget-object v1, v0, Lp11;->f:Ldc;
+    iget-object v1, v0, Lt11;->f:Lfc;
 
     .line 7
     .line 8
     const/4 v2, 0x0
 
     .line 9
-    iput-object v2, v0, Lp11;->f:Ldc;
+    iput-object v2, v0, Lt11;->f:Lfc;
 
     .line 10
     .line 11
@@ -577,7 +577,7 @@
 
     .line 19
     .line 20
-    iget-object v4, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lyz1;
+    iget-object v4, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lo02;
 
     .line 21
     .line 22
@@ -588,7 +588,7 @@
 
     .line 24
     .line 25
-    invoke-virtual {v4}, Lyz1;->a0()I
+    invoke-virtual {v4}, Lo02;->a0()I
 
     .line 26
     .line 27
@@ -664,11 +664,11 @@
 
     .line 59
     .line 60
-    iget-object v2, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lyz1;
+    iget-object v2, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lo02;
 
     .line 61
     .line 62
-    invoke-virtual {v2, v7}, Lyz1;->rr(Landroid/view/ViewGroup$MarginLayoutParams;)I
+    invoke-virtual {v2, v7}, Lo02;->rr(Landroid/view/ViewGroup$MarginLayoutParams;)I
 
     .line 63
     .line 64
@@ -676,11 +676,11 @@
     move-result v2
 
     .line 66
-    new-instance v8, Lhx1;
+    new-instance v8, Lnx1;
 
     .line 67
     .line 68
-    invoke-direct {v8, p0, v7, v2, v6}, Lhx1;-><init>(Lcom/google/android/material/sidesheet/SideSheetBehavior;Landroid/view/ViewGroup$MarginLayoutParams;ILandroid/view/View;)V
+    invoke-direct {v8, p0, v7, v2, v6}, Lnx1;-><init>(Lcom/google/android/material/sidesheet/SideSheetBehavior;Landroid/view/ViewGroup$MarginLayoutParams;ILandroid/view/View;)V
 
     .line 69
     .line 70
@@ -689,11 +689,11 @@
 
     .line 72
     :cond_3
-    iget-object p0, v0, Lp11;->b:Landroid/view/View;
+    iget-object p0, v0, Lt11;->b:Landroid/view/View;
 
     .line 73
     .line 74
-    iget v6, v1, Ldc;->d:I
+    iget v6, v1, Lfc;->d:I
 
     .line 75
     .line 76
@@ -862,11 +862,11 @@
     .line 145
     .line 146
     :cond_9
-    new-instance v2, Ltf0;
+    new-instance v2, Luf0;
 
     .line 147
     .line 148
-    invoke-direct {v2, v7}, Ltf0;-><init>(B)V
+    invoke-direct {v2, v7}, Luf0;-><init>(B)V
 
     .line 149
     .line 150
@@ -876,19 +876,19 @@
     .line 152
     .line 153
     .line 154
-    iget v2, v0, Lp11;->c:I
+    iget v2, v0, Lt11;->c:I
 
     .line 155
     .line 156
-    iget v5, v0, Lp11;->d:I
+    iget v5, v0, Lt11;->d:I
 
     .line 157
     .line 158
-    iget v1, v1, Ldc;->c:F
+    iget v1, v1, Lfc;->c:F
 
     .line 159
     .line 160
-    invoke-static {v2, v5, v1}, Lw3;->b(IIF)I
+    invoke-static {v2, v5, v1}, Lx3;->b(IIF)I
 
     .line 161
     .line 162
@@ -904,11 +904,11 @@
     .line 166
     .line 167
     .line 168
-    new-instance v1, Ln21;
+    new-instance v1, Lr21;
 
     .line 169
     .line 170
-    invoke-direct {v1, v0, v6, v3}, Ln21;-><init>(Lo21;ZI)V
+    invoke-direct {v1, v0, v6, v3}, Lr21;-><init>(Ls21;ZI)V
 
     .line 171
     .line 172
@@ -940,11 +940,11 @@
     return-void
 .end method
 
-.method public final b(Ldc;)V
+.method public final b(Lfc;)V
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->tt:Lo21;
+    iget-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->tt:Ls21;
 
     .line 2
     .line 3
@@ -952,7 +952,7 @@
 
     .line 4
     .line 5
-    iget-object v1, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lyz1;
+    iget-object v1, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lo02;
 
     .line 6
     .line 7
@@ -960,7 +960,7 @@
 
     .line 8
     .line 9
-    invoke-virtual {v1}, Lyz1;->a0()I
+    invoke-virtual {v1}, Lo02;->a0()I
 
     .line 10
     .line 11
@@ -983,11 +983,11 @@
 
     .line 18
     :goto_0
-    iget-object v2, v0, Lp11;->f:Ldc;
+    iget-object v2, v0, Lt11;->f:Lfc;
 
     .line 19
     .line 20
-    iput-object p1, v0, Lp11;->f:Ldc;
+    iput-object p1, v0, Lt11;->f:Lfc;
 
     .line 21
     .line 22
@@ -995,7 +995,7 @@
 
     .line 23
     .line 24
-    iget v2, p1, Ldc;->d:I
+    iget v2, p1, Lfc;->d:I
 
     .line 25
     .line 26
@@ -1014,11 +1014,11 @@
 
     .line 31
     :goto_1
-    iget p1, p1, Ldc;->c:F
+    iget p1, p1, Lfc;->c:F
 
     .line 32
     .line 33
-    invoke-virtual {v0, p1, v2, v1}, Lo21;->a(FZI)V
+    invoke-virtual {v0, p1, v2, v1}, Ls21;->a(FZI)V
 
     .line 34
     .line 35
@@ -1139,11 +1139,11 @@
     float-to-int p1, p1
 
     .line 89
-    iget-object p0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lyz1;
+    iget-object p0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lo02;
 
     .line 90
     .line 91
-    invoke-virtual {p0, v1, p1}, Lyz1;->as(Landroid/view/ViewGroup$MarginLayoutParams;I)V
+    invoke-virtual {p0, v1, p1}, Lo02;->as(Landroid/view/ViewGroup$MarginLayoutParams;I)V
 
     .line 92
     .line 93
@@ -1157,11 +1157,11 @@
     return-void
 .end method
 
-.method public final c(Ldc;)V
+.method public final c(Lfc;)V
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->tt:Lo21;
+    iget-object p0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->tt:Ls21;
 
     .line 2
     .line 3
@@ -1173,7 +1173,7 @@
 
     .line 6
     :cond_0
-    iput-object p1, p0, Lp11;->f:Ldc;
+    iput-object p1, p0, Lt11;->f:Lfc;
 
     .line 7
     .line 8
@@ -1184,7 +1184,7 @@
     .locals 9
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->tt:Lo21;
+    iget-object p0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->tt:Ls21;
 
     .line 2
     .line 3
@@ -1192,18 +1192,18 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Lp11;->b:Landroid/view/View;
+    iget-object v0, p0, Lt11;->b:Landroid/view/View;
 
     .line 6
     .line 7
-    iget-object v1, p0, Lp11;->f:Ldc;
+    iget-object v1, p0, Lt11;->f:Lfc;
 
     .line 8
     .line 9
     const/4 v2, 0x0
 
     .line 10
-    iput-object v2, p0, Lp11;->f:Ldc;
+    iput-object v2, p0, Lt11;->f:Lfc;
 
     .line 11
     .line 12
@@ -1372,7 +1372,7 @@
 
     .line 91
     :cond_2
-    iget p0, p0, Lp11;->e:I
+    iget p0, p0, Lt11;->e:I
 
     .line 92
     .line 93
@@ -1392,7 +1392,7 @@
     return-void
 .end method
 
-.method public final g(Lf20;)V
+.method public final g(Lg20;)V
     .locals 0
 
     .line 1
@@ -1403,11 +1403,11 @@
 
     .line 3
     .line 4
-    iput-object p1, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->ii:Lne2;
+    iput-object p1, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->ii:Lhf2;
 
     .line 5
     .line 6
-    iput-object p1, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->tt:Lo21;
+    iput-object p1, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->tt:Ls21;
 
     .line 7
     .line 8
@@ -1425,11 +1425,11 @@
 
     .line 3
     .line 4
-    iput-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->ii:Lne2;
+    iput-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->ii:Lhf2;
 
     .line 5
     .line 6
-    iput-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->tt:Lo21;
+    iput-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->tt:Ls21;
 
     .line 7
     .line 8
@@ -1458,7 +1458,7 @@
 
     .line 8
     .line 9
-    invoke-static {p2}, Lle2;->g(Landroid/view/View;)Ljava/lang/CharSequence;
+    invoke-static {p2}, Lff2;->g(Landroid/view/View;)Ljava/lang/CharSequence;
 
     .line 10
     .line 11
@@ -1594,7 +1594,7 @@
 
     .line 72
     .line 73
-    iget-object p0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->ii:Lne2;
+    iget-object p0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->ii:Lhf2;
 
     .line 74
     .line 75
@@ -1602,7 +1602,7 @@
 
     .line 76
     .line 77
-    invoke-virtual {p0, p3}, Lne2;->oo(Landroid/view/MotionEvent;)Z
+    invoke-virtual {p0, p3}, Lhf2;->oo(Landroid/view/MotionEvent;)Z
 
     .line 78
     .line 79
@@ -1670,7 +1670,7 @@
 
     .line 18
     .line 19
-    iget-object v2, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->b:Lm21;
+    iget-object v2, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->b:Lq21;
 
     .line 20
     .line 21
@@ -1697,16 +1697,16 @@
 
     .line 31
     .line 32
-    new-instance v0, Lo21;
+    new-instance v0, Ls21;
 
     .line 33
     .line 34
-    invoke-direct {v0, p2}, Lo21;-><init>(Landroid/view/View;)V
+    invoke-direct {v0, p2}, Ls21;-><init>(Landroid/view/View;)V
 
     .line 35
     .line 36
     .line 37
-    iput-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->tt:Lo21;
+    iput-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->tt:Ls21;
 
     .line 38
     .line 39
@@ -1744,7 +1744,7 @@
 
     .line 56
     :cond_1
-    invoke-virtual {v2, v5}, Lm21;->kk(F)V
+    invoke-virtual {v2, v5}, Lq21;->kk(F)V
 
     .line 57
     .line 58
@@ -1761,11 +1761,11 @@
 
     .line 63
     .line 64
-    sget-object v5, Lle2;->a:Ljava/util/WeakHashMap;
+    sget-object v5, Lff2;->a:Ljava/util/WeakHashMap;
 
     .line 65
     .line 66
-    invoke-static {p2, v0}, Lde2;->f(Landroid/view/View;Landroid/content/res/ColorStateList;)V
+    invoke-static {p2, v0}, Lxe2;->f(Landroid/view/View;Landroid/content/res/ColorStateList;)V
 
     .line 67
     .line 68
@@ -1832,7 +1832,7 @@
     .line 96
     .line 97
     :cond_6
-    invoke-static {p2}, Lle2;->g(Landroid/view/View;)Ljava/lang/CharSequence;
+    invoke-static {p2}, Lff2;->g(Landroid/view/View;)Ljava/lang/CharSequence;
 
     .line 98
     .line 99
@@ -1852,7 +1852,7 @@
     move-result-object v0
 
     .line 107
-    const v5, 0x7f1206f6
+    const v5, 0x7f1206f7
 
     .line 108
     .line 109
@@ -1865,7 +1865,7 @@
     move-result-object v0
 
     .line 114
-    invoke-static {p2, v0}, Lle2;->qq(Landroid/view/View;Ljava/lang/CharSequence;)V
+    invoke-static {p2, v0}, Lff2;->qq(Landroid/view/View;Ljava/lang/CharSequence;)V
 
     .line 115
     .line 116
@@ -1879,11 +1879,11 @@
     move-result-object v0
 
     .line 121
-    check-cast v0, Lf20;
+    check-cast v0, Lg20;
 
     .line 122
     .line 123
-    iget v0, v0, Lf20;->c:I
+    iget v0, v0, Lg20;->c:I
 
     .line 124
     .line 125
@@ -1913,7 +1913,7 @@
 
     .line 135
     :goto_2
-    iget-object v6, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lyz1;
+    iget-object v6, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lo02;
 
     .line 136
     .line 137
@@ -1921,7 +1921,7 @@
 
     .line 138
     .line 139
-    invoke-virtual {v6}, Lyz1;->a0()I
+    invoke-virtual {v6}, Lo02;->a0()I
 
     .line 140
     .line 141
@@ -1940,7 +1940,7 @@
     const/4 v7, 0x0
 
     .line 147
-    iget-object v8, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->d:Lqw1;
+    iget-object v8, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->d:Lww1;
 
     .line 148
     .line 149
@@ -1948,16 +1948,16 @@
 
     .line 150
     .line 151
-    new-instance v0, Lls0;
+    new-instance v0, Los0;
 
     .line 152
     .line 153
-    invoke-direct {v0, p0, v1}, Lls0;-><init>(Lcom/google/android/material/sidesheet/SideSheetBehavior;B)V
+    invoke-direct {v0, p0, v1}, Los0;-><init>(Lcom/google/android/material/sidesheet/SideSheetBehavior;B)V
 
     .line 154
     .line 155
     .line 156
-    iput-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lyz1;
+    iput-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lo02;
 
     .line 157
     .line 158
@@ -1997,7 +1997,7 @@
     move-result-object v9
 
     .line 176
-    instance-of v9, v9, Lf20;
+    instance-of v9, v9, Lg20;
 
     .line 177
     .line 178
@@ -2016,7 +2016,7 @@
     move-object v6, v0
 
     .line 185
-    check-cast v6, Lf20;
+    check-cast v6, Lg20;
 
     .line 186
     .line 187
@@ -2034,7 +2034,7 @@
     .line 192
     .line 193
     :cond_b
-    invoke-virtual {v8}, Lqw1;->ii()Lpw1;
+    invoke-virtual {v8}, Lww1;->ii()Lvw1;
 
     .line 194
     .line 195
@@ -2051,7 +2051,7 @@
     .line 200
     .line 201
     .line 202
-    iput-object v6, v0, Lpw1;->f:Lj20;
+    iput-object v6, v0, Lvw1;->f:Lk20;
 
     .line 203
     .line 204
@@ -2064,11 +2064,11 @@
     .line 207
     .line 208
     .line 209
-    iput-object v6, v0, Lpw1;->g:Lj20;
+    iput-object v6, v0, Lvw1;->g:Lk20;
 
     .line 210
     .line 211
-    invoke-virtual {v0}, Lpw1;->a()Lqw1;
+    invoke-virtual {v0}, Lvw1;->a()Lww1;
 
     .line 212
     .line 213
@@ -2080,7 +2080,7 @@
 
     .line 216
     .line 217
-    invoke-virtual {v2, v0}, Lm21;->setShapeAppearanceModel(Lqw1;)V
+    invoke-virtual {v2, v0}, Lq21;->setShapeAppearanceModel(Lww1;)V
 
     .line 218
     .line 219
@@ -2093,16 +2093,16 @@
 
     .line 222
     .line 223
-    new-instance v0, Lls0;
+    new-instance v0, Los0;
 
     .line 224
     .line 225
-    invoke-direct {v0, p0, v4}, Lls0;-><init>(Lcom/google/android/material/sidesheet/SideSheetBehavior;B)V
+    invoke-direct {v0, p0, v4}, Los0;-><init>(Lcom/google/android/material/sidesheet/SideSheetBehavior;B)V
 
     .line 226
     .line 227
     .line 228
-    iput-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lyz1;
+    iput-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lo02;
 
     .line 229
     .line 230
@@ -2142,7 +2142,7 @@
     move-result-object v9
 
     .line 248
-    instance-of v9, v9, Lf20;
+    instance-of v9, v9, Lg20;
 
     .line 249
     .line 250
@@ -2161,7 +2161,7 @@
     move-object v6, v0
 
     .line 257
-    check-cast v6, Lf20;
+    check-cast v6, Lg20;
 
     .line 258
     .line 259
@@ -2179,7 +2179,7 @@
     .line 264
     .line 265
     :cond_e
-    invoke-virtual {v8}, Lqw1;->ii()Lpw1;
+    invoke-virtual {v8}, Lww1;->ii()Lvw1;
 
     .line 266
     .line 267
@@ -2196,7 +2196,7 @@
     .line 272
     .line 273
     .line 274
-    iput-object v6, v0, Lpw1;->e:Lj20;
+    iput-object v6, v0, Lvw1;->e:Lk20;
 
     .line 275
     .line 276
@@ -2209,11 +2209,11 @@
     .line 279
     .line 280
     .line 281
-    iput-object v6, v0, Lpw1;->h:Lj20;
+    iput-object v6, v0, Lvw1;->h:Lk20;
 
     .line 282
     .line 283
-    invoke-virtual {v0}, Lpw1;->a()Lqw1;
+    invoke-virtual {v0}, Lvw1;->a()Lww1;
 
     .line 284
     .line 285
@@ -2225,14 +2225,14 @@
 
     .line 288
     .line 289
-    invoke-virtual {v2, v0}, Lm21;->setShapeAppearanceModel(Lqw1;)V
+    invoke-virtual {v2, v0}, Lq21;->setShapeAppearanceModel(Lww1;)V
 
     .line 290
     .line 291
     .line 292
     :cond_f
     :goto_3
-    iget-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->ii:Lne2;
+    iget-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->ii:Lhf2;
 
     .line 293
     .line 294
@@ -2240,7 +2240,7 @@
 
     .line 295
     .line 296
-    new-instance v0, Lne2;
+    new-instance v0, Lhf2;
 
     .line 297
     .line 298
@@ -2252,25 +2252,25 @@
     move-result-object v2
 
     .line 302
-    iget-object v6, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->ww:Lqi;
+    iget-object v6, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->ww:Lsi;
 
     .line 303
     .line 304
-    invoke-direct {v0, v2, p1, v6}, Lne2;-><init>(Landroid/content/Context;Landroid/view/ViewGroup;Lyz1;)V
+    invoke-direct {v0, v2, p1, v6}, Lhf2;-><init>(Landroid/content/Context;Landroid/view/ViewGroup;Lo02;)V
 
     .line 305
     .line 306
     .line 307
-    iput-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->ii:Lne2;
+    iput-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->ii:Lhf2;
 
     .line 308
     .line 309
     :cond_10
-    iget-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lyz1;
+    iget-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lo02;
 
     .line 310
     .line 311
-    invoke-virtual {v0, p2}, Lyz1;->yy(Landroid/view/View;)I
+    invoke-virtual {v0, p2}, Lo02;->yy(Landroid/view/View;)I
 
     .line 312
     .line 313
@@ -2295,11 +2295,11 @@
 
     .line 323
     .line 324
-    iget-object p3, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lyz1;
+    iget-object p3, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lo02;
 
     .line 325
     .line 326
-    invoke-virtual {p3, p1}, Lyz1;->zz(Landroidx/coordinatorlayout/widget/CoordinatorLayout;)I
+    invoke-virtual {p3, p1}, Lo02;->zz(Landroidx/coordinatorlayout/widget/CoordinatorLayout;)I
 
     .line 327
     .line 328
@@ -2339,11 +2339,11 @@
 
     .line 345
     .line 346
-    iget-object v2, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lyz1;
+    iget-object v2, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lo02;
 
     .line 347
     .line 348
-    invoke-virtual {v2, p3}, Lyz1;->d(Landroid/view/ViewGroup$MarginLayoutParams;)I
+    invoke-virtual {v2, p3}, Lo02;->d(Landroid/view/ViewGroup$MarginLayoutParams;)I
 
     .line 349
     .line 350
@@ -2386,11 +2386,11 @@
 
     .line 366
     .line 367
-    iget-object p3, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lyz1;
+    iget-object p3, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lo02;
 
     .line 368
     .line 369
-    invoke-virtual {p3}, Lyz1;->uu()I
+    invoke-virtual {p3}, Lo02;->uu()I
 
     .line 370
     .line 371
@@ -2452,11 +2452,11 @@
 
     .line 398
     :cond_14
-    iget-object p3, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lyz1;
+    iget-object p3, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lo02;
 
     .line 399
     .line 400
-    invoke-virtual {p3, p2}, Lyz1;->yy(Landroid/view/View;)I
+    invoke-virtual {p3, p2}, Lo02;->yy(Landroid/view/View;)I
 
     .line 401
     .line 402
@@ -2469,7 +2469,7 @@
     .line 405
     .line 406
     :goto_5
-    sget-object v0, Lle2;->a:Ljava/util/WeakHashMap;
+    sget-object v0, Lff2;->a:Ljava/util/WeakHashMap;
 
     .line 407
     .line 408
@@ -2560,7 +2560,7 @@
 
     .line 450
     .line 451
-    invoke-static {}, Lm40;->a()V
+    invoke-static {}, Ln40;->a()V
 
     .line 452
     .line 453
@@ -2581,7 +2581,7 @@
 
     .line 459
     .line 460
-    invoke-static {v0, p0, p1}, Lfy1;->kk(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, p1}, Lty1;->kk(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 461
     .line 462
@@ -2589,7 +2589,7 @@
     move-result-object p0
 
     .line 464
-    invoke-static {p0}, Lm40;->qq(Ljava/lang/String;)V
+    invoke-static {p0}, Ln40;->qq(Ljava/lang/String;)V
 
     .line 465
     .line 466
@@ -2721,11 +2721,11 @@
     .locals 0
 
     .line 1
-    check-cast p2, Lix1;
+    check-cast p2, Lox1;
 
     .line 2
     .line 3
-    iget p1, p2, Lix1;->e:I
+    iget p1, p2, Lox1;->e:I
 
     .line 4
     .line 5
@@ -2759,7 +2759,7 @@
     .locals 1
 
     .line 1
-    new-instance p1, Lix1;
+    new-instance p1, Lox1;
 
     .line 2
     .line 3
@@ -2767,7 +2767,7 @@
 
     .line 4
     .line 5
-    invoke-direct {p1, p0}, Lix1;-><init>(Lcom/google/android/material/sidesheet/SideSheetBehavior;)V
+    invoke-direct {p1, p0}, Lox1;-><init>(Lcom/google/android/material/sidesheet/SideSheetBehavior;)V
 
     .line 6
     .line 7
@@ -2837,11 +2837,11 @@
 
     .line 26
     .line 27
-    iget-object v1, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->ii:Lne2;
+    iget-object v1, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->ii:Lhf2;
 
     .line 28
     .line 29
-    invoke-virtual {v1, p2}, Lne2;->ii(Landroid/view/MotionEvent;)V
+    invoke-virtual {v1, p2}, Lhf2;->ii(Landroid/view/MotionEvent;)V
 
     .line 30
     .line 31
@@ -2963,11 +2963,11 @@
     move-result v0
 
     .line 88
-    iget-object v1, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->ii:Lne2;
+    iget-object v1, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->ii:Lhf2;
 
     .line 89
     .line 90
-    iget v3, v1, Lne2;->b:I
+    iget v3, v1, Lhf2;->b:I
 
     .line 91
     .line 92
@@ -2998,7 +2998,7 @@
     move-result p2
 
     .line 105
-    invoke-virtual {v1, p1, p2}, Lne2;->b(Landroid/view/View;I)V
+    invoke-virtual {v1, p1, p2}, Lhf2;->b(Landroid/view/View;I)V
 
     .line 106
     .line 107
@@ -3068,11 +3068,11 @@
 
     .line 24
     .line 25
-    new-instance v1, Lgx1;
+    new-instance v1, Lmx1;
 
     .line 26
     .line 27
-    invoke-direct {v1, p0, p1}, Lgx1;-><init>(Lcom/google/android/material/sidesheet/SideSheetBehavior;I)V
+    invoke-direct {v1, p0, p1}, Lmx1;-><init>(Lcom/google/android/material/sidesheet/SideSheetBehavior;I)V
 
     .line 28
     .line 29
@@ -3122,7 +3122,7 @@
 
     .line 52
     :cond_0
-    invoke-virtual {v1}, Lgx1;->run()V
+    invoke-virtual {v1}, Lmx1;->run()V
 
     .line 53
     .line 54
@@ -3178,7 +3178,7 @@
 
     .line 77
     .line 78
-    invoke-static {v1, p1, v0}, Lfy1;->pp(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p1, v0}, Lty1;->pp(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 79
     .line 80
@@ -3325,7 +3325,7 @@
     .line 58
     .line 59
     .line 60
-    invoke-static {}, Lm40;->a()V
+    invoke-static {}, Ln40;->a()V
 
     .line 61
     .line 62
@@ -3337,7 +3337,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->ii:Lne2;
+    iget-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->ii:Lhf2;
 
     .line 2
     .line 3
@@ -3393,11 +3393,11 @@
 
     .line 6
     .line 7
-    iget-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lyz1;
+    iget-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lo02;
 
     .line 8
     .line 9
-    invoke-virtual {v0}, Lyz1;->uu()I
+    invoke-virtual {v0}, Lo02;->uu()I
 
     .line 10
     .line 11
@@ -3413,7 +3413,7 @@
 
     .line 15
     .line 16
-    invoke-static {p0, p2}, Luj0;->nn(Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {p0, p2}, Lvj0;->nn(Ljava/lang/String;I)Ljava/lang/String;
 
     .line 17
     .line 18
@@ -3421,7 +3421,7 @@
     move-result-object p0
 
     .line 20
-    invoke-static {p0}, Lm40;->qq(Ljava/lang/String;)V
+    invoke-static {p0}, Ln40;->qq(Ljava/lang/String;)V
 
     .line 21
     .line 22
@@ -3430,11 +3430,11 @@
 
     .line 24
     :cond_1
-    iget-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lyz1;
+    iget-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lo02;
 
     .line 25
     .line 26
-    invoke-virtual {v0}, Lyz1;->tt()I
+    invoke-virtual {v0}, Lo02;->tt()I
 
     .line 27
     .line 28
@@ -3443,7 +3443,7 @@
 
     .line 30
     :goto_0
-    iget-object v1, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->ii:Lne2;
+    iget-object v1, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->ii:Lhf2;
 
     .line 31
     .line 32
@@ -3463,7 +3463,7 @@
     move-result p1
 
     .line 40
-    invoke-virtual {v1, v0, p1}, Lne2;->nn(II)Z
+    invoke-virtual {v1, v0, p1}, Lhf2;->nn(II)Z
 
     .line 41
     .line 42
@@ -3487,21 +3487,21 @@
     move-result p3
 
     .line 51
-    iput-object p1, v1, Lne2;->rr:Landroid/view/View;
+    iput-object p1, v1, Lhf2;->rr:Landroid/view/View;
 
     .line 52
     .line 53
     const/4 p1, -0x1
 
     .line 54
-    iput p1, v1, Lne2;->c:I
+    iput p1, v1, Lhf2;->c:I
 
     .line 55
     .line 56
     const/4 p1, 0x0
 
     .line 57
-    invoke-virtual {v1, v0, p3, p1, p1}, Lne2;->h(IIII)Z
+    invoke-virtual {v1, v0, p3, p1, p1}, Lhf2;->h(IIII)Z
 
     .line 58
     .line 59
@@ -3513,7 +3513,7 @@
 
     .line 62
     .line 63
-    iget-byte p3, v1, Lne2;->a:B
+    iget-byte p3, v1, Lhf2;->a:B
 
     .line 64
     .line 65
@@ -3521,7 +3521,7 @@
 
     .line 66
     .line 67
-    iget-object p3, v1, Lne2;->rr:Landroid/view/View;
+    iget-object p3, v1, Lhf2;->rr:Landroid/view/View;
 
     .line 68
     .line 69
@@ -3532,7 +3532,7 @@
     const/4 p3, 0x0
 
     .line 72
-    iput-object p3, v1, Lne2;->rr:Landroid/view/View;
+    iput-object p3, v1, Lhf2;->rr:Landroid/view/View;
 
     .line 73
     .line 74
@@ -3550,11 +3550,11 @@
     .line 78
     .line 79
     .line 80
-    iget-object p0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->e:Lti;
+    iget-object p0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->e:Lvi;
 
     .line 81
     .line 82
-    invoke-virtual {p0, p2}, Lti;->a(I)V
+    invoke-virtual {p0, p2}, Lvi;->a(I)V
 
     .line 83
     .line 84
@@ -3603,7 +3603,7 @@
 
     .line 14
     .line 15
-    invoke-static {v0, v1}, Lle2;->ll(Landroid/view/View;I)V
+    invoke-static {v0, v1}, Lff2;->ll(Landroid/view/View;I)V
 
     .line 16
     .line 17
@@ -3611,7 +3611,7 @@
     const/4 v1, 0x0
 
     .line 19
-    invoke-static {v0, v1}, Lle2;->jj(Landroid/view/View;I)V
+    invoke-static {v0, v1}, Lff2;->jj(Landroid/view/View;I)V
 
     .line 20
     .line 21
@@ -3620,12 +3620,12 @@
 
     .line 23
     .line 24
-    invoke-static {v0, v2}, Lle2;->ll(Landroid/view/View;I)V
+    invoke-static {v0, v2}, Lff2;->ll(Landroid/view/View;I)V
 
     .line 25
     .line 26
     .line 27
-    invoke-static {v0, v1}, Lle2;->jj(Landroid/view/View;I)V
+    invoke-static {v0, v1}, Lff2;->jj(Landroid/view/View;I)V
 
     .line 28
     .line 29
@@ -3645,16 +3645,16 @@
 
     .line 36
     .line 37
-    new-instance v3, Lfx1;
+    new-instance v3, Llx1;
 
     .line 38
     .line 39
-    invoke-direct {v3, p0, v2}, Lfx1;-><init>(Lcom/google/android/material/sidesheet/SideSheetBehavior;I)V
+    invoke-direct {v3, p0, v2}, Llx1;-><init>(Lcom/google/android/material/sidesheet/SideSheetBehavior;I)V
 
     .line 40
     .line 41
     .line 42
-    invoke-static {v0, v1, v3}, Lle2;->mm(Landroid/view/View;Le3;Li0;)V
+    invoke-static {v0, v1, v3}, Lff2;->mm(Landroid/view/View;Le3;Li0;)V
 
     .line 43
     .line 44
@@ -3675,16 +3675,16 @@
 
     .line 51
     .line 52
-    new-instance v3, Lfx1;
+    new-instance v3, Llx1;
 
     .line 53
     .line 54
-    invoke-direct {v3, p0, v2}, Lfx1;-><init>(Lcom/google/android/material/sidesheet/SideSheetBehavior;I)V
+    invoke-direct {v3, p0, v2}, Llx1;-><init>(Lcom/google/android/material/sidesheet/SideSheetBehavior;I)V
 
     .line 55
     .line 56
     .line 57
-    invoke-static {v0, v1, v3}, Lle2;->mm(Landroid/view/View;Le3;Li0;)V
+    invoke-static {v0, v1, v3}, Lff2;->mm(Landroid/view/View;Le3;Li0;)V
 
     .line 58
     .line 59

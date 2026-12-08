@@ -1,55 +1,40 @@
 package defpackage;
 
-import android.content.ClipData;
-import android.os.Build;
-import android.os.Bundle;
-import android.view.inputmethod.InputConnection;
-import android.view.inputmethod.InputConnectionWrapper;
-import android.view.inputmethod.InputContentInfo;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class iq0 extends InputConnectionWrapper {
-    public final /* synthetic */ v7 a;
+public final class iq0 {
+    public final List a;
+    public final List b;
+    public final List c;
+    public final List d;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public iq0(InputConnection inputConnection, v7 v7Var) {
-        super(inputConnection, false);
-        this.a = v7Var;
+    public iq0(List list, List list2, List list3, List list4) {
+        this.a = list;
+        this.b = list2;
+        this.c = list3;
+        this.d = list4;
     }
 
-    @Override // android.view.inputmethod.InputConnectionWrapper, android.view.inputmethod.InputConnection
-    public final boolean commitContent(InputContentInfo inputContentInfo, int i, Bundle bundle) {
-        Bundle bundle2;
-        k10 j10Var;
-        ag agVar = inputContentInfo == null ? null : new ag((Object) new ag((Object) inputContentInfo, (byte) 24), (byte) 25);
-        s5 s5Var = (s5) this.a.d;
-        if ((i & 1) != 0) {
-            try {
-                ((InputContentInfo) ((ag) agVar.d).d).requestPermission();
-                InputContentInfo inputContentInfo2 = (InputContentInfo) ((ag) agVar.d).d;
-                bundle2 = bundle == null ? new Bundle() : new Bundle(bundle);
-                bundle2.putParcelable("androidx.core.view.extra.INPUT_CONTENT_INFO", inputContentInfo2);
-            } catch (Exception unused) {
-            }
-        } else {
-            bundle2 = bundle;
-        }
-        InputContentInfo inputContentInfo3 = (InputContentInfo) ((ag) agVar.d).d;
-        ClipData clipData = new ClipData(inputContentInfo3.getDescription(), new ClipData.Item(inputContentInfo3.getContentUri()));
-        if (Build.VERSION.SDK_INT >= 31) {
-            j10Var = new j10(clipData, 2);
-        } else {
-            l10 l10Var = new l10();
-            l10Var.b = clipData;
-            l10Var.c = (byte) 2;
-            j10Var = l10Var;
-        }
-        j10Var.d(inputContentInfo3.getLinkUri());
-        j10Var.setExtras(bundle2);
-        if (le2.kk(s5Var, j10Var.build()) == null) {
+    public final boolean equals(Object obj) {
+        if (this == obj) {
             return true;
         }
-        return super.commitContent(inputContentInfo, i, bundle);
+        if (!(obj instanceof iq0)) {
+            return false;
+        }
+        iq0 iq0Var = (iq0) obj;
+        return this.a.equals(iq0Var.a) && this.b.equals(iq0Var.b) && this.c.equals(iq0Var.c) && zq0.a(this.d, iq0Var.d);
+    }
+
+    public final int hashCode() {
+        int iG = vj0.g(vj0.g(this.a.hashCode() * 31, 31, this.b), 31, this.c);
+        List list = this.d;
+        return iG + (list == null ? 0 : list.hashCode());
+    }
+
+    public final String toString() {
+        return "InjectionCandidates(castling=" + this.a + ", sacrifices=" + this.b + ", trades=" + this.c + ", crazySacrifices=" + this.d + ")";
     }
 }

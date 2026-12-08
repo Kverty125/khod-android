@@ -1,103 +1,73 @@
-.class public final synthetic Ltg;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Ljava/util/function/Supplier;
+.class public final Ltg;
+.super Ljj;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final f:Ljava/lang/Thread;
+
+.field public final g:Lqd0;
 
 
 # direct methods
-.method public synthetic constructor <init>(B)V
-    .locals 0
+.method public constructor <init>(Ln20;Ljava/lang/Thread;Lqd0;)V
+    .locals 1
 
     .line 1
-    iput-byte p1, p0, Ltg;->a:B
+    const/4 v0, 0x1
 
     .line 2
-    .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, p1, v0}, Ljj;-><init>(Ln20;Z)V
 
+    .line 3
     .line 4
     .line 5
+    iput-object p2, p0, Ltg;->f:Ljava/lang/Thread;
+
     .line 6
+    .line 7
+    iput-object p3, p0, Ltg;->g:Lqd0;
+
+    .line 8
+    .line 9
     return-void
 .end method
 
 
 # virtual methods
-.method public final get()Ljava/lang/Object;
-    .locals 2
+.method public final rr(Ljava/lang/Object;)V
+    .locals 0
 
     .line 1
-    iget-byte p0, p0, Ltg;->a:B
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
     .line 2
     .line 3
-    packed-switch p0, :pswitch_data_0
-
     .line 4
+    move-result-object p1
+
     .line 5
+    iget-object p0, p0, Ltg;->f:Ljava/lang/Thread;
+
     .line 6
-    new-instance p0, Lo70;
-
     .line 7
-    .line 8
-    invoke-direct {p0}, Lo70;-><init>()V
+    invoke-static {p1, p0}, Lzq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
+    .line 8
     .line 9
     .line 10
+    move-result p1
+
     .line 11
-    return-object p0
+    if-nez p1, :cond_0
 
     .line 12
-    :pswitch_0
-    new-instance p0, Lvg;
-
     .line 13
+    invoke-static {p0}, Ljava/util/concurrent/locks/LockSupport;->unpark(Ljava/lang/Thread;)V
+
     .line 14
-    const/4 v0, 0x1
-
     .line 15
-    invoke-direct {p0, v0}, Lvg;-><init>(B)V
-
     .line 16
-    .line 17
-    .line 18
-    const/4 v0, 0x0
-
-    .line 19
-    invoke-static {v0, p0}, Ljava/util/stream/IntStream;->iterate(ILjava/util/function/IntUnaryOperator;)Ljava/util/stream/IntStream;
-
-    .line 20
-    .line 21
-    .line 22
-    move-result-object p0
-
-    .line 23
-    const-wide/16 v0, 0x8
-
-    .line 24
-    .line 25
-    invoke-interface {p0, v0, v1}, Ljava/util/stream/IntStream;->limit(J)Ljava/util/stream/IntStream;
-
-    .line 26
-    .line 27
-    .line 28
-    move-result-object p0
-
-    .line 29
-    return-object p0
-
-    .line 30
-    nop
-
-    .line 31
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    :cond_0
+    return-void
 .end method

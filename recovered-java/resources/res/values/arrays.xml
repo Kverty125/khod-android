@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="appearance_arrow_colors">
+        <item>Style color (default)</item>
+        <item>Cyan</item>
+        <item>Magenta</item>
+        <item>White</item>
+    </array>
+    <array name="appearance_fonts">
+        <item>Default</item>
+        <item>Bold</item>
+        <item>Condensed</item>
+        <item>Monospace</item>
+    </array>
+    <array name="appearance_preview_backgrounds">
+        <item>Green board (Chess.com)</item>
+        <item>Brown board (Lichess)</item>
+        <item>Light</item>
+        <item>Dark</item>
+    </array>
+    <array name="appearance_themes">
+        <item>Dark (default)</item>
+        <item>Light</item>
+        <item>High contrast</item>
+    </array>
+    <array name="draughts_rules_choices">
+        <item>Automatic</item>
+        <item>International (Brazilian)</item>
+        <item>American</item>
+        <item>Russian</item>
+        <item>Spanish</item>
+        <item>Turkish</item>
+        <item>Italian</item>
+        <item>Czech</item>
+        <item>Thai</item>
+    </array>
+    <array name="draughts_style_descriptions">
+        <item>The best move the engine finds at the chosen level.</item>
+        <item>Takes the centre and space, keeps pieces on the board and avoids draws.</item>
+        <item>Keeps the back row and a solid structure, trades when ahead, and holds lost endings on the long diagonal.</item>
+        <item>Picks moves almost as good as the best where the opponent\'s natural replies walk into a combination, checked with a deeper search.</item>
+        <item>Varies among good moves like a real player, without giving pieces away.</item>
+    </array>
+    <array name="draughts_styles">
+        <item>Normal</item>
+        <item>Aggressive</item>
+        <item>Defensive</item>
+        <item>Trapper</item>
+        <item>Human</item>
+    </array>
+    <array name="fb_praise">
+        <item>Great!</item>
+        <item>Nice move!</item>
+        <item>Excellent!</item>
+        <item>Well played!</item>
+    </array>
+    <array name="library_filters">
+        <item>All</item>
+        <item>Favorites</item>
+        <item>Partial games</item>
+        <item>Duplicates</item>
+    </array>
+    <array name="library_outcomes">
+        <item>Any result</item>
+        <item>Light won</item>
+        <item>Dark won</item>
+        <item>Draw</item>
+        <item>Unfinished</item>
+        <item>I won</item>
+        <item>I lost</item>
+    </array>
+    <array name="library_periods">
+        <item>Any date</item>
+        <item>Last 7 days</item>
+        <item>Last 30 days</item>
+        <item>Last year</item>
+    </array>
+    <array name="library_platform_choices">
+        <item>Lichess: games of a user</item>
+        <item>Lichess: one game by link</item>
+        <item>Chess.com: latest month of a user</item>
+    </array>
+    <array name="lichess_orientations">
+        <item>Automatic</item>
+        <item>White at the bottom</item>
+        <item>Black at the bottom</item>
+    </array>
+    <array name="my_colors">
+        <item>Automatic</item>
+        <item>White</item>
+        <item>Black</item>
+    </array>
+    <array name="native_piece_names">
+        <item>Pawn</item>
+        <item>Knight</item>
+        <item>Bishop</item>
+        <item>Rook</item>
+        <item>Queen</item>
+        <item>King</item>
+        <item>Checker</item>
+        <item>Crowned checker</item>
+    </array>
+    <array name="notation_modes">
+        <item>SAN (Nf3)</item>
+        <item>UCI (g1f3)</item>
+    </array>
+    <array name="style_modes">
+        <item>Default</item>
+        <item>Aggressive</item>
+        <item>Defensive</item>
+        <item>Trader</item>
+        <item>Human</item>
+        <item>Crazy</item>
+        <item>Trapper</item>
+    </array>
+    <array name="teacher_levels">
+        <item>Off</item>
+        <item>Just hints</item>
+        <item>Game assistance</item>
+        <item>Teaching</item>
+    </array>
+</resources>

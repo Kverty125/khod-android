@@ -1,117 +1,122 @@
-.class public final synthetic Lma;
+.class public final Lma;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Landroid/content/DialogInterface$OnClickListener;
+.implements Lp91;
 
 
-# instance fields
-.field public final synthetic c:B
+# static fields
+.field public static final a:Lma;
 
-.field public final synthetic d:Ljava/lang/Object;
+.field public static final b:Lmg0;
+
+.field public static final c:Lmg0;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;B)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    iput-byte p2, p0, Lma;->c:B
+    new-instance v0, Lma;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lma;->d:Ljava/lang/Object;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 6
+    sput-object v0, Lma;->a:Lma;
+
     .line 7
     .line 8
+    const-string v0, "networkType"
+
+    .line 9
+    .line 10
+    invoke-static {v0}, Lmg0;->a(Ljava/lang/String;)Lmg0;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object v0
+
+    .line 14
+    sput-object v0, Lma;->b:Lmg0;
+
+    .line 15
+    .line 16
+    const-string v0, "mobileSubtype"
+
+    .line 17
+    .line 18
+    invoke-static {v0}, Lmg0;->a(Ljava/lang/String;)Lmg0;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object v0
+
+    .line 22
+    sput-object v0, Lma;->c:Lmg0;
+
+    .line 23
+    .line 24
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/content/DialogInterface;I)V
-    .locals 0
+.method public final a(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 1
 
     .line 1
-    iget-byte p1, p0, Lma;->c:B
+    check-cast p1, Lz71;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lma;->d:Ljava/lang/Object;
+    check-cast p2, Lq91;
 
     .line 4
     .line 5
-    packed-switch p1, :pswitch_data_0
+    move-object p0, p1
 
     .line 6
+    check-cast p0, Lzb;
+
     .line 7
     .line 8
-    check-cast p0, Lba1;
+    iget-object p0, p0, Lzb;->a:Ly71;
 
     .line 9
     .line 10
-    invoke-virtual {p0}, Lba1;->a()Ljava/lang/Object;
+    sget-object v0, Lma;->b:Lmg0;
 
     .line 11
     .line 12
+    invoke-interface {p2, v0, p0}, Lq91;->a(Lmg0;Ljava/lang/Object;)Lq91;
+
     .line 13
-    return-void
-
     .line 14
-    :pswitch_0
-    check-cast p0, Lyp1;
-
     .line 15
-    .line 16
-    const/4 p1, 0x1
+    check-cast p1, Lzb;
 
+    .line 16
     .line 17
-    iput-boolean p1, p0, Lyp1;->c:Z
+    iget-object p0, p1, Lzb;->b:Lx71;
 
     .line 18
     .line 19
-    return-void
+    sget-object p1, Lma;->c:Lmg0;
 
     .line 20
-    :pswitch_1
-    check-cast p0, Lf9;
-
     .line 21
-    .line 22
-    sget p1, Lcom/chess/assistant/classroom/ClassroomActivity;->d0:I
+    invoke-interface {p2, p1, p0}, Lq91;->a(Lmg0;Ljava/lang/Object;)Lq91;
 
+    .line 22
     .line 23
     .line 24
-    invoke-virtual {p0}, Lf9;->a()Ljava/lang/Object;
-
-    .line 25
-    .line 26
-    .line 27
     return-void
-
-    .line 28
-    :pswitch_2
-    check-cast p0, Laq1;
-
-    .line 29
-    .line 30
-    iput p2, p0, Laq1;->c:I
-
-    .line 31
-    .line 32
-    return-void
-
-    .line 33
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

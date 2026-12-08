@@ -1,69 +1,122 @@
-.class public abstract synthetic Lzg2;
+.class public abstract Lzg2;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+
+# instance fields
+.field public final a:I
+
+.field public b:F
+
+.field public final c:Landroid/view/animation/Interpolator;
+
+.field public final d:S
 
 
 # direct methods
-.method public static bridge synthetic a(Landroid/view/WindowInsetsController;)I
+.method public constructor <init>(ILandroid/view/animation/Interpolator;J)V
     .locals 0
 
     .line 1
-    invoke-interface {p0}, Landroid/view/WindowInsetsController;->getSystemBarsAppearance()I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic b(Landroid/view/WindowManager;)Landroid/view/WindowMetrics;
-    .locals 0
-
-    .line 1
-    invoke-interface {p0}, Landroid/view/WindowManager;->getCurrentWindowMetrics()Landroid/view/WindowMetrics;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic c(Landroid/view/WindowInsetsController;)V
-    .locals 2
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    const/16 v1, 0x10
-
-    .line 3
-    .line 4
-    invoke-interface {p0, v0, v1}, Landroid/view/WindowInsetsController;->setSystemBarsAppearance(II)V
+    iput p1, p0, Lzg2;->a:I
 
     .line 5
     .line 6
+    iput-object p2, p0, Lzg2;->c:Landroid/view/animation/Interpolator;
+
     .line 7
+    .line 8
+    long-to-int p1, p3
+
+    .line 9
+    iput-short p1, p0, Lzg2;->d:S
+
+    .line 10
+    .line 11
     return-void
 .end method
 
-.method public static bridge synthetic d(Landroid/view/WindowInsetsController;)V
+
+# virtual methods
+.method public a()F
+    .locals 0
+
+    .line 1
+    const/high16 p0, 0x3f800000    # 1.0f
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public b()J
+    .locals 2
+
+    .line 1
+    iget-short p0, p0, Lzg2;->d:S
+
+    .line 2
+    .line 3
+    int-to-long v0, p0
+
+    .line 4
+    return-wide v0
+.end method
+
+.method public c()F
     .locals 1
 
     .line 1
-    const/4 v0, 0x0
+    iget v0, p0, Lzg2;->b:F
 
     .line 2
-    invoke-interface {p0, v0, v0}, Landroid/view/WindowInsetsController;->setSystemBarsAppearance(II)V
-
     .line 3
+    iget-object p0, p0, Lzg2;->c:Landroid/view/animation/Interpolator;
+
     .line 4
     .line 5
+    if-eqz p0, :cond_0
+
+    .line 6
+    .line 7
+    invoke-interface {p0, v0}, Landroid/animation/TimeInterpolator;->getInterpolation(F)F
+
+    .line 8
+    .line 9
+    .line 10
+    move-result p0
+
+    .line 11
+    return p0
+
+    .line 12
+    :cond_0
+    return v0
+.end method
+
+.method public d()I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lzg2;->a:I
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public e(F)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lzg2;->b:F
+
+    .line 2
+    .line 3
     return-void
 .end method

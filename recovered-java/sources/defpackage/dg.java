@@ -1,35 +1,63 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import java.util.HashMap;
+import java.util.HashSet;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class dg {
-    public static final dg c;
-    public static final dg d;
-    public static final dg e;
-    public static final dg f;
-    public static final /* synthetic */ dg[] g;
+    public int a;
+    public int b;
+    public Object c;
 
-    static {
-        dg dgVar = new dg("PAYMENT", 0);
-        c = dgVar;
-        dg dgVar2 = new dg("NETWORK", 1);
-        d = dgVar2;
-        dg dgVar3 = new dg("PLAY", 2);
-        e = dgVar3;
-        dg dgVar4 = new dg("PENDING", 3);
-        f = dgVar4;
-        dg[] dgVarArr = {dgVar, dgVar2, dgVar3, dgVar4};
-        g = dgVarArr;
-        r40.qq(dgVarArr);
+    public dg(byte b) {
+        switch (b) {
+            case 3:
+                this.b = -1;
+                this.c = new HashMap();
+                break;
+            default:
+                this.c = new HashSet();
+                break;
+        }
     }
 
-    public static dg valueOf(String str) {
-        return (dg) Enum.valueOf(dg.class, str);
+    public final eg a() {
+        eg egVar = new eg();
+        egVar.a = this.a;
+        egVar.b = this.b;
+        egVar.c = (String) this.c;
+        return egVar;
     }
 
-    public static dg[] values() {
-        return (dg[]) g.clone();
+    public final boolean b(hk0 hk0Var, String str) {
+        boolean zBooleanValue;
+        synchronized (this) {
+            if (this.b != this.a) {
+                ((HashMap) this.c).clear();
+                this.b = this.a;
+            }
+            HashMap map = (HashMap) this.c;
+            Object obj = map.get(str);
+            if (obj == null) {
+                obj = (Boolean) hk0Var.a();
+                obj.getClass();
+                map.put(str, obj);
+            }
+            zBooleanValue = ((Boolean) obj).booleanValue();
+        }
+        return zBooleanValue;
+    }
+
+    public final void c() {
+        synchronized (this) {
+            this.a++;
+        }
+    }
+
+    public dg(byte[] bArr, int i, int i2) {
+        this.a = i;
+        this.b = i2;
+        this.c = bArr;
     }
 }

@@ -1046,6 +1046,8 @@
     <string name="ng_optional">Необязательно</string>
     <string name="ng_step_setup">Какой будет партия?</string>
     <string name="ng_your_side">Ваш цвет</string>
+    <string name="notif_ask_limit_at">Мы сообщим, когда вернутся ваши бесплатные ходы, в %1$s.</string>
+    <string name="notif_ask_title">Прислать уведомление?</string>
     <string name="notif_ask_yes">Да, уведомлять</string>
     <string name="notif_content">Глубина: %d | Слежу за доской</string>
     <string name="notification_title">Ход активен</string>

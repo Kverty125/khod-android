@@ -1,6 +1,6 @@
 .class public final enum Lla2;
 .super Ljava/lang/Enum;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # static fields
@@ -8,19 +8,23 @@
 
 .field public static final enum d:Lla2;
 
-.field public static final synthetic e:[Lla2;
+.field public static final enum e:Lla2;
+
+.field public static final enum f:Lla2;
+
+.field public static final synthetic g:[Lla2;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 4
+    .locals 6
 
     .line 1
     new-instance v0, Lla2;
 
     .line 2
     .line 3
-    const-string v1, "NOTIFICATION"
+    const-string v1, "MISTAKE"
 
     .line 4
     .line 5
@@ -40,7 +44,7 @@
 
     .line 12
     .line 13
-    const-string v2, "BANNER"
+    const-string v2, "MISSED"
 
     .line 14
     .line 15
@@ -56,23 +60,63 @@
 
     .line 20
     .line 21
-    filled-new-array {v0, v1}, [Lla2;
+    new-instance v2, Lla2;
 
     .line 22
     .line 23
-    .line 24
-    move-result-object v0
+    const-string v3, "GOOD"
 
+    .line 24
     .line 25
-    sput-object v0, Lla2;->e:[Lla2;
+    const/4 v4, 0x2
 
     .line 26
-    .line 27
-    invoke-static {v0}, Lr40;->qq([Ljava/lang/Enum;)Lhd0;
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 27
     .line 28
     .line 29
+    sput-object v2, Lla2;->e:Lla2;
+
     .line 30
+    .line 31
+    new-instance v3, Lla2;
+
+    .line 32
+    .line 33
+    const-string v4, "CURATED"
+
+    .line 34
+    .line 35
+    const/4 v5, 0x3
+
+    .line 36
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 37
+    .line 38
+    .line 39
+    sput-object v3, Lla2;->f:Lla2;
+
+    .line 40
+    .line 41
+    filled-new-array {v0, v1, v2, v3}, [Lla2;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object v0
+
+    .line 45
+    sput-object v0, Lla2;->g:[Lla2;
+
+    .line 46
+    .line 47
+    invoke-static {v0}, Ls40;->qq([Ljava/lang/Enum;)Lid0;
+
+    .line 48
+    .line 49
+    .line 50
     return-void
 .end method
 
@@ -103,7 +147,7 @@
     .locals 1
 
     .line 1
-    sget-object v0, Lla2;->e:[Lla2;
+    sget-object v0, Lla2;->g:[Lla2;
 
     .line 2
     .line 3

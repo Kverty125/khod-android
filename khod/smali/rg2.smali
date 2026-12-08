@@ -1,199 +1,189 @@
-.class public Lrg2;
-.super Lqg2;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final Lrg2;
+.super Lsb2;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public oo:Llq0;
+.field public final synthetic ll:B
 
-.field public pp:Llq0;
-
-.field public qq:Llq0;
+.field public final synthetic mm:Ltg2;
 
 
 # direct methods
-.method public constructor <init>(Lxg2;Landroid/view/WindowInsets;)V
+.method public synthetic constructor <init>(Ltg2;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2}, Lqg2;-><init>(Lxg2;Landroid/view/WindowInsets;)V
+    iput-byte p2, p0, Lrg2;->ll:B
 
     .line 2
     .line 3
-    .line 4
-    const/4 p1, 0x0
+    iput-object p1, p0, Lrg2;->mm:Ltg2;
 
+    .line 4
     .line 5
-    iput-object p1, p0, Lrg2;->oo:Llq0;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
     .line 7
-    iput-object p1, p0, Lrg2;->pp:Llq0;
-
     .line 8
-    .line 9
-    iput-object p1, p0, Lrg2;->qq:Llq0;
-
-    .line 10
-    .line 11
     return-void
 .end method
 
 
 # virtual methods
-.method public h()Llq0;
-    .locals 1
+.method public final a()V
+    .locals 3
 
     .line 1
-    iget-object v0, p0, Lrg2;->pp:Llq0;
+    iget-byte v0, p0, Lrg2;->ll:B
 
     .line 2
     .line 3
-    if-nez v0, :cond_0
+    const/4 v1, 0x0
 
     .line 4
+    iget-object p0, p0, Lrg2;->mm:Ltg2;
+
     .line 5
-    iget-object v0, p0, Lng2;->c:Landroid/view/WindowInsets;
-
     .line 6
-    .line 7
-    invoke-static {v0}, Lig2;->g(Landroid/view/WindowInsets;)Landroid/graphics/Insets;
+    packed-switch v0, :pswitch_data_0
 
+    .line 7
     .line 8
     .line 9
-    .line 10
-    move-result-object v0
+    iput-object v1, p0, Ltg2;->ss:Ltf2;
 
+    .line 10
     .line 11
-    invoke-static {v0}, Llq0;->d(Landroid/graphics/Insets;)Llq0;
+    iget-object p0, p0, Ltg2;->d:Landroidx/appcompat/widget/ActionBarContainer;
 
     .line 12
     .line 13
+    invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
+
     .line 14
-    move-result-object v0
-
     .line 15
-    iput-object v0, p0, Lrg2;->pp:Llq0;
-
     .line 16
-    .line 17
-    :cond_0
-    return-object v0
-.end method
-
-.method public jj()Llq0;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lrg2;->oo:Llq0;
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    iget-object v0, p0, Lng2;->c:Landroid/view/WindowInsets;
-
-    .line 6
-    .line 7
-    invoke-static {v0}, Lig2;->ii(Landroid/view/WindowInsets;)Landroid/graphics/Insets;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object v0
-
-    .line 11
-    invoke-static {v0}, Llq0;->d(Landroid/graphics/Insets;)Llq0;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object v0
-
-    .line 15
-    iput-object v0, p0, Lrg2;->oo:Llq0;
-
-    .line 16
-    .line 17
-    :cond_0
-    return-object v0
-.end method
-
-.method public ll()Llq0;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lrg2;->qq:Llq0;
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    iget-object v0, p0, Lng2;->c:Landroid/view/WindowInsets;
-
-    .line 6
-    .line 7
-    invoke-static {v0}, Lig2;->a(Landroid/view/WindowInsets;)Landroid/graphics/Insets;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object v0
-
-    .line 11
-    invoke-static {v0}, Llq0;->d(Landroid/graphics/Insets;)Llq0;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object v0
-
-    .line 15
-    iput-object v0, p0, Lrg2;->qq:Llq0;
-
-    .line 16
-    .line 17
-    :cond_0
-    return-object v0
-.end method
-
-.method public mm(IIII)Lxg2;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lng2;->c:Landroid/view/WindowInsets;
-
-    .line 2
-    .line 3
-    invoke-static {p0, p1, p2, p3, p4}, Lig2;->e(Landroid/view/WindowInsets;IIII)Landroid/view/WindowInsets;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    const/4 p1, 0x0
-
-    .line 8
-    invoke-static {p0, p1}, Lxg2;->g(Landroid/view/WindowInsets;Landroid/view/View;)Lxg2;
-
-    .line 9
-    .line 10
-    .line 11
-    move-result-object p0
-
-    .line 12
-    return-object p0
-.end method
-
-.method public rr(Llq0;)V
-    .locals 0
-
-    .line 1
     return-void
+
+    .line 17
+    :pswitch_0
+    iget-boolean v0, p0, Ltg2;->oo:Z
+
+    .line 18
+    .line 19
+    if-eqz v0, :cond_0
+
+    .line 20
+    .line 21
+    iget-object v0, p0, Ltg2;->g:Landroid/view/View;
+
+    .line 22
+    .line 23
+    if-eqz v0, :cond_0
+
+    .line 24
+    .line 25
+    const/4 v2, 0x0
+
+    .line 26
+    invoke-virtual {v0, v2}, Landroid/view/View;->setTranslationY(F)V
+
+    .line 27
+    .line 28
+    .line 29
+    iget-object v0, p0, Ltg2;->d:Landroidx/appcompat/widget/ActionBarContainer;
+
+    .line 30
+    .line 31
+    invoke-virtual {v0, v2}, Landroid/view/View;->setTranslationY(F)V
+
+    .line 32
+    .line 33
+    .line 34
+    :cond_0
+    iget-object v0, p0, Ltg2;->d:Landroidx/appcompat/widget/ActionBarContainer;
+
+    .line 35
+    .line 36
+    const/16 v2, 0x8
+
+    .line 37
+    .line 38
+    invoke-virtual {v0, v2}, Landroidx/appcompat/widget/ActionBarContainer;->setVisibility(I)V
+
+    .line 39
+    .line 40
+    .line 41
+    iget-object v0, p0, Ltg2;->d:Landroidx/appcompat/widget/ActionBarContainer;
+
+    .line 42
+    .line 43
+    const/4 v2, 0x0
+
+    .line 44
+    invoke-virtual {v0, v2}, Landroidx/appcompat/widget/ActionBarContainer;->setTransitioning(Z)V
+
+    .line 45
+    .line 46
+    .line 47
+    iput-object v1, p0, Ltg2;->ss:Ltf2;
+
+    .line 48
+    .line 49
+    iget-object v0, p0, Ltg2;->kk:Ll11;
+
+    .line 50
+    .line 51
+    if-eqz v0, :cond_1
+
+    .line 52
+    .line 53
+    iget-object v2, p0, Ltg2;->jj:Lsg2;
+
+    .line 54
+    .line 55
+    invoke-virtual {v0, v2}, Ll11;->h(Lm;)V
+
+    .line 56
+    .line 57
+    .line 58
+    iput-object v1, p0, Ltg2;->jj:Lsg2;
+
+    .line 59
+    .line 60
+    iput-object v1, p0, Ltg2;->kk:Ll11;
+
+    .line 61
+    .line 62
+    :cond_1
+    iget-object p0, p0, Ltg2;->c:Landroidx/appcompat/widget/ActionBarOverlayLayout;
+
+    .line 63
+    .line 64
+    if-eqz p0, :cond_2
+
+    .line 65
+    .line 66
+    sget-object v0, Lff2;->a:Ljava/util/WeakHashMap;
+
+    .line 67
+    .line 68
+    invoke-static {p0}, Lve2;->c(Landroid/view/View;)V
+
+    .line 69
+    .line 70
+    .line 71
+    :cond_2
+    return-void
+
+    .line 72
+    nop
+
+    .line 73
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

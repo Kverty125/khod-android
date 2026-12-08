@@ -1,19 +1,10 @@
 package defpackage;
 
-import android.os.IBinder;
-import android.os.IInterface;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class fp2 implements iq2, IInterface {
-    public final IBinder a;
-
-    public fp2(IBinder iBinder) {
-        this.a = iBinder;
-    }
-
-    @Override // android.os.IInterface
-    public final IBinder asBinder() {
-        return this.a;
+public final class fp2 extends Throwable {
+    @Override // java.lang.Throwable
+    public final Throwable fillInStackTrace() {
+        return this;
     }
 }

@@ -1,158 +1,219 @@
 .class public final synthetic Lew1;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Lgk0;
+.implements Lhk0;
 
 
 # instance fields
 .field public final synthetic c:B
 
+.field public final synthetic d:Lso1;
+
+.field public final synthetic e:Lpw1;
+
+.field public final synthetic f:Landroid/widget/TextView;
+
 
 # direct methods
-.method public synthetic constructor <init>(B)V
+.method public synthetic constructor <init>(Lso1;Lpw1;Landroid/widget/TextView;B)V
     .locals 0
 
     .line 1
-    iput-byte p1, p0, Lew1;->c:B
+    iput-byte p4, p0, Lew1;->c:B
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lew1;->d:Lso1;
 
     .line 4
     .line 5
+    iput-object p2, p0, Lew1;->e:Lpw1;
+
     .line 6
+    .line 7
+    iput-object p3, p0, Lew1;->f:Landroid/widget/TextView;
+
+    .line 8
+    .line 9
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 10
+    .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
 .method public final a()Ljava/lang/Object;
-    .locals 2
+    .locals 5
 
     .line 1
-    iget-byte p0, p0, Lew1;->c:B
+    iget-byte v0, p0, Lew1;->c:B
 
     .line 2
     .line 3
-    sget-object v0, Lzb2;->a:Lzb2;
+    sget-object v1, Lqc2;->a:Lqc2;
 
     .line 4
     .line 5
-    packed-switch p0, :pswitch_data_0
+    iget-object v2, p0, Lew1;->f:Landroid/widget/TextView;
 
     .line 6
     .line 7
+    iget-object v3, p0, Lew1;->e:Lpw1;
+
     .line 8
-    sget-object p0, Ljava/time/ZoneOffset;->UTC:Ljava/time/ZoneOffset;
-
     .line 9
-    .line 10
-    invoke-static {p0}, Ljava/time/LocalDate;->now(Ljava/time/ZoneId;)Ljava/time/LocalDate;
+    iget-object p0, p0, Lew1;->d:Lso1;
 
+    .line 10
     .line 11
+    packed-switch v0, :pswitch_data_0
+
     .line 12
     .line 13
-    move-result-object p0
-
     .line 14
-    invoke-virtual {p0}, Ljava/time/LocalDate;->toString()Ljava/lang/String;
+    iget-object p0, p0, Lso1;->d:Lz32;
 
     .line 15
     .line 16
-    .line 17
-    move-result-object p0
+    if-eqz p0, :cond_0
 
+    .line 17
     .line 18
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {p0}, Landroid/widget/CompoundButton;->isChecked()Z
 
     .line 19
     .line 20
     .line 21
-    return-object p0
+    move-result v0
 
     .line 22
-    :pswitch_0
-    invoke-static {}, Ls92;->nn()Ljava/lang/String;
+    invoke-static {v3}, Lpw1;->h(Lpw1;)Z
 
     .line 23
     .line 24
     .line 25
-    move-result-object p0
+    move-result v4
 
     .line 26
-    return-object p0
+    if-eq v0, v4, :cond_0
 
     .line 27
-    :pswitch_1
-    return-object v0
-
     .line 28
-    :pswitch_2
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    invoke-static {v3}, Lpw1;->h(Lpw1;)Z
 
     .line 29
     .line 30
     .line 31
-    move-result-wide v0
+    move-result v0
 
     .line 32
-    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-virtual {p0, v0}, Lz32;->setChecked(Z)V
 
     .line 33
     .line 34
     .line 35
-    move-result-object p0
+    :cond_0
+    iget-object p0, v3, Lpw1;->d:Lcom/chess/assistant/MainActivity;
 
     .line 36
-    return-object p0
-
     .line 37
-    :pswitch_3
-    const-wide/high16 v0, 0x3fe0000000000000L    # 0.5
+    invoke-static {p0}, Lsb2;->tt(Landroid/content/Context;)Z
 
     .line 38
     .line 39
-    invoke-static {v0, v1}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
-
     .line 40
-    .line 41
-    .line 42
-    move-result-object p0
+    move-result p0
 
+    .line 41
+    xor-int/lit8 p0, p0, 0x1
+
+    .line 42
     .line 43
-    return-object p0
+    invoke-static {v2, p0}, Lpw1;->ll(Landroid/view/View;Z)V
 
     .line 44
-    :pswitch_4
-    invoke-static {}, Llk1;->b()Ljava/security/PublicKey;
-
     .line 45
     .line 46
+    return-object v1
+
     .line 47
-    move-result-object p0
+    :pswitch_0
+    iget-object p0, p0, Lso1;->d:Lz32;
 
     .line 48
-    return-object p0
-
     .line 49
-    :pswitch_5
-    return-object v0
+    if-eqz p0, :cond_1
 
     .line 50
+    .line 51
+    invoke-virtual {p0}, Landroid/widget/CompoundButton;->isChecked()Z
+
+    .line 52
+    .line 53
+    .line 54
+    move-result v0
+
+    .line 55
+    invoke-static {v3}, Lpw1;->qq(Lpw1;)Z
+
+    .line 56
+    .line 57
+    .line 58
+    move-result v4
+
+    .line 59
+    if-eq v0, v4, :cond_1
+
+    .line 60
+    .line 61
+    invoke-static {v3}, Lpw1;->qq(Lpw1;)Z
+
+    .line 62
+    .line 63
+    .line 64
+    move-result v0
+
+    .line 65
+    invoke-virtual {p0, v0}, Lz32;->setChecked(Z)V
+
+    .line 66
+    .line 67
+    .line 68
+    :cond_1
+    iget-object p0, v3, Lpw1;->d:Lcom/chess/assistant/MainActivity;
+
+    .line 69
+    .line 70
+    invoke-static {p0}, Lsb2;->tt(Landroid/content/Context;)Z
+
+    .line 71
+    .line 72
+    .line 73
+    move-result p0
+
+    .line 74
+    xor-int/lit8 p0, p0, 0x1
+
+    .line 75
+    .line 76
+    invoke-static {v2, p0}, Lpw1;->ll(Landroid/view/View;Z)V
+
+    .line 77
+    .line 78
+    .line 79
+    return-object v1
+
+    .line 80
     nop
 
-    .line 51
+    .line 81
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_5
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

@@ -1,79 +1,208 @@
-.class public abstract Ly72;
+.class public final Ly72;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# static fields
-.field public static final a:Ljava/lang/ThreadLocal;
+# instance fields
+.field public final a:I
+
+.field public final b:J
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(JI)V
+    .locals 0
 
     .line 1
-    new-instance v0, Ljava/lang/ThreadLocal;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/ThreadLocal;-><init>()V
-
     .line 4
+    iput p3, p0, Ly72;->a:I
+
     .line 5
     .line 6
-    sput-object v0, Ly72;->a:Ljava/lang/ThreadLocal;
+    iput-wide p1, p0, Ly72;->b:J
 
     .line 7
     .line 8
     return-void
 .end method
 
-.method public static a()Lpd0;
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 5
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    if-ne p0, p1, :cond_0
+
+    .line 3
+    .line 4
+    return v0
+
+    .line 5
+    :cond_0
+    instance-of v1, p1, Ly72;
+
+    .line 6
+    .line 7
+    const/4 v2, 0x0
+
+    .line 8
+    if-nez v1, :cond_1
+
+    .line 9
+    .line 10
+    return v2
+
+    .line 11
+    :cond_1
+    check-cast p1, Ly72;
+
+    .line 12
+    .line 13
+    iget v1, p0, Ly72;->a:I
+
+    .line 14
+    .line 15
+    iget v3, p1, Ly72;->a:I
+
+    .line 16
+    .line 17
+    if-eq v1, v3, :cond_2
+
+    .line 18
+    .line 19
+    return v2
+
+    .line 20
+    :cond_2
+    iget-wide v3, p0, Ly72;->b:J
+
+    .line 21
+    .line 22
+    iget-wide p0, p1, Ly72;->b:J
+
+    .line 23
+    .line 24
+    cmp-long p0, v3, p0
+
+    .line 25
+    .line 26
+    if-eqz p0, :cond_3
+
+    .line 27
+    .line 28
+    return v2
+
+    .line 29
+    :cond_3
+    return v0
+.end method
+
+.method public final hashCode()I
     .locals 3
 
     .line 1
-    sget-object v0, Ly72;->a:Ljava/lang/ThreadLocal;
+    iget v0, p0, Ly72;->a:I
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Ljava/lang/ThreadLocal;->get()Ljava/lang/Object;
+    invoke-static {v0}, Ljava/lang/Integer;->hashCode(I)I
 
     .line 4
     .line 5
     .line 6
-    move-result-object v1
+    move-result v0
 
     .line 7
-    check-cast v1, Lpd0;
+    mul-int/lit8 v0, v0, 0x1f
 
     .line 8
     .line 9
-    if-nez v1, :cond_0
+    iget-wide v1, p0, Ly72;->b:J
 
     .line 10
     .line 11
-    new-instance v1, Lsg;
+    invoke-static {v1, v2}, Ljava/lang/Long;->hashCode(J)I
 
     .line 12
     .line 13
-    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+    .line 14
+    move-result p0
+
+    .line 15
+    add-int/2addr p0, v0
+
+    .line 16
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 3
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "Reply(status="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget v1, p0, Ly72;->a:I
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 11
+    .line 12
+    .line 13
+    const-string v1, ", serverDate="
 
     .line 14
     .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 16
-    move-result-object v2
-
     .line 17
-    invoke-direct {v1, v2}, Lsg;-><init>(Ljava/lang/Thread;)V
-
     .line 18
+    iget-wide v1, p0, Ly72;->b:J
+
     .line 19
     .line 20
-    invoke-virtual {v0, v1}, Ljava/lang/ThreadLocal;->set(Ljava/lang/Object;)V
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
     .line 21
     .line 22
     .line 23
-    :cond_0
-    return-object v1
+    const-string p0, ")"
+
+    .line 24
+    .line 25
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    .line 28
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object p0
+
+    .line 32
+    return-object p0
 .end method

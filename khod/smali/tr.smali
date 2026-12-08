@@ -1,16 +1,38 @@
-.class public Ltr;
+.class public interface abstract Ltr;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Ldv1;
 
 
-# virtual methods
-.method public toString()Ljava/lang/String;
-    .locals 0
+# static fields
+.field public static final a:Lsr;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    const-string p0, "Failed"
+    sget-object v0, Lsr;->a:Lsr;
 
     .line 2
     .line 3
-    return-object p0
+    sput-object v0, Ltr;->a:Lsr;
+
+    .line 4
+    .line 5
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract ii()Ljava/lang/Object;
+.end method
+
+.method public abstract kk(Ljava/util/concurrent/CancellationException;)V
+.end method
+
+.method public abstract mm(Liz;)Ljava/lang/Object;
 .end method

@@ -1,30 +1,25 @@
 package defpackage;
 
-import java.io.IOException;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class xp2 {
-    protected transient int zza;
+public final class xp2 implements kn2 {
+    public final /* synthetic */ byte c;
+    public final d71 d;
 
-    public abstract void a(eq2 eq2Var);
-
-    public final byte[] b() {
-        try {
-            int iD = d();
-            byte[] bArr = new byte[iD];
-            eq2 eq2Var = new eq2(iD, bArr);
-            a(eq2Var);
-            if (iD - eq2Var.d == 0) {
-                return bArr;
-            }
-            throw new IllegalStateException("Did not write as much data as expected.");
-        } catch (IOException e) {
-            throw new RuntimeException(fy1.mm("Serializing ", getClass().getName(), " to a byte array threw an IOException (should never happen)."), e);
-        }
+    public /* synthetic */ xp2(d71 d71Var, byte b) {
+        this.c = b;
+        this.d = d71Var;
     }
 
-    public abstract int c(mr2 mr2Var);
-
-    public abstract int d();
+    @Override // defpackage.kn2
+    public final Object ii() {
+        byte b = this.c;
+        d71 d71Var = this.d;
+        switch (b) {
+            case 0:
+                return new ro2(((y30) d71Var.c).a);
+            default:
+                return new pu2(((y30) d71Var.c).a);
+        }
+    }
 }

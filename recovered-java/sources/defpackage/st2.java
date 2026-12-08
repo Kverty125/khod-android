@@ -1,45 +1,40 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class st2 extends gt2 {
-    public final /* synthetic */ byte d;
-    public final /* synthetic */ Object e;
+public final class st2 extends hr2 {
+    private static final st2 zzb;
+    private int zzd;
+    private int zze;
 
-    public /* synthetic */ st2(Object obj, byte b) {
-        this.d = b;
-        this.e = obj;
+    static {
+        st2 st2Var = new st2();
+        zzb = st2Var;
+        hr2.f(st2.class, st2Var);
     }
 
-    @Override // defpackage.gt2
-    public final void a() {
-        switch (this.d) {
-            case 0:
-                synchronized (((cu2) this.e).f) {
-                    if (((cu2) this.e).kk.get() > 0 && ((cu2) this.e).kk.decrementAndGet() > 0) {
-                        ((cu2) this.e).b.h("Leaving the connection open for other ongoing calls.", new Object[0]);
-                        return;
-                    }
-                    cu2 cu2Var = (cu2) this.e;
-                    if (cu2Var.mm != null) {
-                        cu2Var.b.h("Unbind from service.", new Object[0]);
-                        cu2 cu2Var2 = (cu2) this.e;
-                        cu2Var2.a.unbindService(cu2Var2.ll);
-                        cu2Var = (cu2) this.e;
-                        cu2Var.g = false;
-                        cu2Var.mm = null;
-                        cu2Var.ll = null;
-                    }
-                    cu2Var.d();
-                    return;
-                }
-            default:
-                cu2 cu2Var3 = (cu2) ((tj2) this.e).b;
-                cu2Var3.b.h("unlinkToDeath", new Object[0]);
-                cu2Var3.mm.asBinder().unlinkToDeath(cu2Var3.jj, 0);
-                cu2Var3.mm = null;
-                cu2Var3.g = false;
-                return;
+    public static st2 pp() {
+        return zzb;
+    }
+
+    @Override // defpackage.hr2
+    public final Object jj(int i) {
+        int i2 = i - 1;
+        if (i2 == 0) {
+            return (byte) 1;
         }
+        if (i2 == 2) {
+            return new fs2(zzb, "\u0004\u0001\u0000\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0001᠌\u0000", new Object[]{"zzd", "zze", qq2.ii});
+        }
+        if (i2 == 3) {
+            return new st2();
+        }
+        if (i2 == 4) {
+            return new gq2(zzb);
+        }
+        if (i2 == 5) {
+            return zzb;
+        }
+        throw null;
     }
 }

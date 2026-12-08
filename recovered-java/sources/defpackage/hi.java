@@ -1,81 +1,39 @@
 package defpackage;
 
-import android.content.SharedPreferences;
-import java.util.ArrayList;
-import java.util.Iterator;
-import java.util.List;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class hi {
-    public static final List a = uy.h3("alertDanger", "alertLoose", "alertCapture");
+public final class hi {
+    public final short a;
+    public final double b;
+    public final short c;
+    public final double d;
+    public final double e;
 
-    public static ArrayList a() {
-        gi[] giVarArrValues = gi.values();
-        ArrayList arrayList = new ArrayList();
-        for (gi giVar : giVarArrValues) {
-            List list = a;
-            ArrayList arrayList2 = new ArrayList(vy.j1(list, 10));
-            Iterator it = list.iterator();
-            while (it.hasNext()) {
-                arrayList2.add(c((String) it.next(), giVar));
-            }
-            az.go(arrayList, arrayList2);
+    /* JADX WARN: Multi-variable type inference failed */
+    public hi(int i, double d, int i2, double d2, double d3) {
+        this.a = i;
+        this.b = d;
+        this.c = i2;
+        this.d = d2;
+        this.e = d3;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        return arrayList;
-    }
-
-    public static boolean b(SharedPreferences sharedPreferences, String str, gi giVar) {
-        sharedPreferences.getClass();
-        str.getClass();
-        return sharedPreferences.getBoolean(c(str, giVar), sharedPreferences.getBoolean(str, !y1.a.contains(str)));
-    }
-
-    public static String c(String str, gi giVar) {
-        str.getClass();
-        giVar.getClass();
-        return fy1.mm(str, ".", giVar.c);
-    }
-
-    public static void d(SharedPreferences sharedPreferences) {
-        sharedPreferences.getClass();
-        if (sharedPreferences.getBoolean("warningsMigrated", false)) {
-            return;
-        }
-        SharedPreferences.Editor editorEdit = sharedPreferences.edit();
-        for (gi giVar : gi.values()) {
-            for (String str : a) {
-                if (!sharedPreferences.contains(c(str, giVar))) {
-                    editorEdit.putBoolean(c(str, giVar), sharedPreferences.getBoolean(str, !y1.a.contains(str)));
-                }
-            }
-        }
-        editorEdit.putBoolean("warningsMigrated", true);
-        editorEdit.apply();
-    }
-
-    public static boolean e(SharedPreferences sharedPreferences, gi giVar) {
-        sharedPreferences.getClass();
-        List list = a;
-        if (list != null && list.isEmpty()) {
+        if (!(obj instanceof hi)) {
             return false;
         }
-        Iterator it = list.iterator();
-        while (it.hasNext()) {
-            if (b(sharedPreferences, (String) it.next(), giVar)) {
-                return true;
-            }
-        }
-        return false;
+        hi hiVar = (hi) obj;
+        return this.a == hiVar.a && Double.compare(this.b, hiVar.b) == 0 && this.c == hiVar.c && Double.compare(this.d, hiVar.d) == 0 && Double.compare(this.e, hiVar.e) == 0;
     }
 
-    public static void f(SharedPreferences sharedPreferences, gi giVar, boolean z) {
-        sharedPreferences.getClass();
-        SharedPreferences.Editor editorEdit = sharedPreferences.edit();
-        Iterator it = a.iterator();
-        while (it.hasNext()) {
-            editorEdit.putBoolean(c((String) it.next(), giVar), z);
-        }
-        editorEdit.apply();
+    public final int hashCode() {
+        return Double.hashCode(this.e) + ty1.d(this.d, vj0.d(this.c, ty1.d(this.b, Integer.hashCode(this.a) * 31, 31), 31), 31);
+    }
+
+    public final String toString() {
+        return "Tone(startMs=" + ((int) this.a) + ", hz=" + this.b + ", lengthMs=" + ((int) this.c) + ", gain=" + this.d + ", noise=" + this.e + ")";
     }
 }

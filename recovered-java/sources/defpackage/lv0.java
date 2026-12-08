@@ -1,35 +1,36 @@
 package defpackage;
 
-import android.os.Handler;
-import android.view.MotionEvent;
-import android.view.View;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class lv0 implements View.OnTouchListener {
-    public final /* synthetic */ mv0 c;
+public final class lv0 implements Runnable {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ pv0 d;
 
-    public lv0(mv0 mv0Var) {
-        this.c = mv0Var;
+    public /* synthetic */ lv0(pv0 pv0Var, byte b) {
+        this.c = b;
+        this.d = pv0Var;
     }
 
-    @Override // android.view.View.OnTouchListener
-    public final boolean onTouch(View view, MotionEvent motionEvent) {
-        mv0 mv0Var = this.c;
-        iv0 iv0Var = mv0Var.tt;
-        Handler handler = mv0Var.xx;
-        y5 y5Var = mv0Var.a1;
-        int action = motionEvent.getAction();
-        int x = (int) motionEvent.getX();
-        int y = (int) motionEvent.getY();
-        if (action == 0 && y5Var != null && y5Var.isShowing() && x >= 0 && x < y5Var.getWidth() && y >= 0 && y < y5Var.getHeight()) {
-            handler.postDelayed(iv0Var, 250L);
-            return false;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.c;
+        pv0 pv0Var = this.d;
+        switch (b) {
+            case 0:
+                o90 o90Var = pv0Var.e;
+                if (o90Var != null) {
+                    o90Var.setListSelectionHidden(true);
+                    o90Var.requestLayout();
+                }
+                break;
+            default:
+                o90 o90Var2 = pv0Var.e;
+                if (o90Var2 != null && o90Var2.isAttachedToWindow() && pv0Var.e.getCount() > pv0Var.e.getChildCount() && pv0Var.e.getChildCount() <= pv0Var.oo) {
+                    pv0Var.a1.setInputMethodMode(2);
+                    pv0Var.d();
+                    break;
+                }
+                break;
         }
-        if (action != 1) {
-            return false;
-        }
-        handler.removeCallbacks(iv0Var);
-        return false;
     }
 }

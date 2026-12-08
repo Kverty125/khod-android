@@ -1,52 +1,42 @@
 package defpackage;
 
-import android.util.Base64;
-import java.util.Arrays;
+import java.util.HashMap;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class bc {
-    public final String a;
-    public final byte[] b;
-    public final ol1 c;
+    public final oy a;
+    public final HashMap b;
 
-    public bc(String str, byte[] bArr, ol1 ol1Var) {
-        this.a = str;
-        this.b = bArr;
-        this.c = ol1Var;
+    public bc(oy oyVar, HashMap map) {
+        this.a = oyVar;
+        this.b = map;
     }
 
-    public static ph2 a() {
-        ph2 ph2Var = new ph2((byte) 4, false);
-        ph2Var.f = ol1.c;
-        return ph2Var;
+    public final long a(ul1 ul1Var, long j, int i) {
+        long jB = j - this.a.b();
+        cc ccVar = (cc) this.b.get(ul1Var);
+        long j2 = ccVar.a;
+        int i2 = i - 1;
+        return Math.min(Math.max((long) (Math.pow(3.0d, i2) * j2 * Math.max(1.0d, 9.210340371976184d / Math.log((j2 > 1 ? j2 : 2L) * ((long) i2)))), jB), ccVar.b);
     }
 
     public final boolean equals(Object obj) {
         if (obj == this) {
             return true;
         }
-        if (obj instanceof bc) {
-            bc bcVar = (bc) obj;
-            if (this.a.equals(bcVar.a) && Arrays.equals(this.b, bcVar.b) && this.c.equals(bcVar.c)) {
-                return true;
-            }
+        if (!(obj instanceof bc)) {
+            return false;
         }
-        return false;
+        bc bcVar = (bc) obj;
+        return this.a.equals(bcVar.a) && this.b.equals(bcVar.b);
     }
 
     public final int hashCode() {
-        return ((((this.a.hashCode() ^ 1000003) * 1000003) ^ Arrays.hashCode(this.b)) * 1000003) ^ this.c.hashCode();
+        return ((this.a.hashCode() ^ 1000003) * 1000003) ^ this.b.hashCode();
     }
 
     public final String toString() {
-        byte[] bArr = this.b;
-        String strEncodeToString = bArr == null ? "" : Base64.encodeToString(bArr, 2);
-        StringBuilder sb = new StringBuilder("TransportContext(");
-        sb.append(this.a);
-        sb.append(", ");
-        sb.append(this.c);
-        sb.append(", ");
-        return fy1.pp(sb, strEncodeToString, ")");
+        return "SchedulerConfig{clock=" + this.a + ", values=" + this.b + "}";
     }
 }

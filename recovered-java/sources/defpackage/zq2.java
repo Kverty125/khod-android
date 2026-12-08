@@ -1,114 +1,62 @@
 package defpackage;
 
-import java.nio.charset.Charset;
-import java.util.Arrays;
-import java.util.Collections;
-import java.util.LinkedHashMap;
-import java.util.Map;
-import java.util.Set;
+import android.os.Bundle;
+import android.os.IBinder;
+import android.os.IInterface;
+import android.os.RemoteException;
+import com.google.android.gms.common.internal.a;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class zq2 extends LinkedHashMap {
-    public static final zq2 d;
-    public boolean c = true;
+public final class zq2 extends ym2 {
+    public final IBinder g;
+    public final /* synthetic */ a h;
 
-    static {
-        zq2 zq2Var = new zq2();
-        d = zq2Var;
-        zq2Var.c = false;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public zq2(a aVar, int i, IBinder iBinder, Bundle bundle) {
+        super(aVar, i, bundle);
+        this.h = aVar;
+        this.g = iBinder;
     }
 
-    public static int a(Object obj) {
-        if (!(obj instanceof byte[])) {
-            if (obj instanceof js2) {
-                throw new UnsupportedOperationException();
-            }
-            return obj.hashCode();
-        }
-        byte[] bArr = (byte[]) obj;
-        int length = bArr.length;
-        int iA = uq2.a(length, bArr, 0, length);
-        if (iA == 0) {
-            return 1;
-        }
-        return iA;
-    }
-
-    public final void b() {
-        if (!this.c) {
-            throw new UnsupportedOperationException();
-        }
-    }
-
-    @Override // java.util.LinkedHashMap, java.util.HashMap, java.util.AbstractMap, java.util.Map
-    public final void clear() {
-        b();
-        super.clear();
-    }
-
-    @Override // java.util.LinkedHashMap, java.util.HashMap, java.util.AbstractMap, java.util.Map
-    public final Set entrySet() {
-        return isEmpty() ? Collections.EMPTY_SET : super.entrySet();
-    }
-
-    @Override // java.util.AbstractMap, java.util.Map
-    public final boolean equals(Object obj) {
-        if (!(obj instanceof Map)) {
-            return false;
-        }
-        Map map = (Map) obj;
-        if (this == map) {
-            return true;
-        }
-        if (size() != map.size()) {
-            return false;
-        }
-        for (Map.Entry entry : entrySet()) {
-            if (!map.containsKey(entry.getKey())) {
+    @Override // defpackage.ym2
+    public final boolean a() {
+        sm2 sm2Var;
+        IBinder iBinder = this.g;
+        try {
+            no1.g(iBinder);
+            String interfaceDescriptor = iBinder.getInterfaceDescriptor();
+            a aVar = this.h;
+            if (!aVar.e().equals(interfaceDescriptor)) {
+                new StringBuilder(aVar.e().length() + 34 + String.valueOf(interfaceDescriptor).length());
                 return false;
             }
-            Object value = entry.getValue();
-            Object obj2 = map.get(entry.getKey());
-            if (!(((value instanceof byte[]) && (obj2 instanceof byte[])) ? Arrays.equals((byte[]) value, (byte[]) obj2) : value.equals(obj2))) {
-                return false;
+            if (iBinder == null) {
+                sm2Var = null;
+            } else {
+                IInterface iInterfaceQueryLocalInterface = iBinder.queryLocalInterface("com.google.android.gms.common.internal.service.IClientTelemetryService");
+                sm2Var = iInterfaceQueryLocalInterface instanceof sm2 ? (sm2) iInterfaceQueryLocalInterface : new sm2(iBinder, "com.google.android.gms.common.internal.service.IClientTelemetryService");
             }
+            if (sm2Var != null && (aVar.jj(2, 4, sm2Var) || aVar.jj(3, 4, sm2Var))) {
+                aVar.ss = null;
+                d71 d71Var = aVar.nn;
+                if (d71Var == null) {
+                    return true;
+                }
+                ((on0) d71Var.c).d();
+                return true;
+            }
+            return false;
+        } catch (RemoteException unused) {
         }
-        return true;
     }
 
-    @Override // java.util.AbstractMap, java.util.Map
-    public final int hashCode() {
-        int iA = 0;
-        for (Map.Entry entry : entrySet()) {
-            iA += a(entry.getKey()) ^ a(entry.getValue());
+    @Override // defpackage.ym2
+    public final void b(m00 m00Var) {
+        d71 d71Var = this.h.oo;
+        if (d71Var != null) {
+            ((pn0) d71Var.c).c(m00Var);
         }
-        return iA;
-    }
-
-    @Override // java.util.HashMap, java.util.AbstractMap, java.util.Map
-    public final Object put(Object obj, Object obj2) {
-        b();
-        Charset charset = uq2.a;
-        obj.getClass();
-        obj2.getClass();
-        return super.put(obj, obj2);
-    }
-
-    @Override // java.util.HashMap, java.util.AbstractMap, java.util.Map
-    public final void putAll(Map map) {
-        b();
-        for (Object obj : map.keySet()) {
-            Charset charset = uq2.a;
-            obj.getClass();
-            map.get(obj).getClass();
-        }
-        super.putAll(map);
-    }
-
-    @Override // java.util.HashMap, java.util.AbstractMap, java.util.Map
-    public final Object remove(Object obj) {
-        b();
-        return super.remove(obj);
+        System.currentTimeMillis();
     }
 }

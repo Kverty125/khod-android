@@ -1,153 +1,190 @@
-.class public final Luj2;
+.class public abstract Luj2;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Lgk2;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# instance fields
-.field public final c:Lfk2;
+# static fields
+.field public static final synthetic a:I
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;)V
-    .locals 2
+.method static constructor <clinit>()V
+    .locals 26
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-string v10, "OPENING"
 
     .line 2
     .line 3
+    const-string v11, "PAWN_DOWN"
+
     .line 4
-    new-instance v0, Lr0;
-
     .line 5
-    .line 6
-    invoke-direct {v0, p1}, Lr0;-><init>(Ljava/lang/Object;)V
+    const-string v0, "OPPOSITE_CASTLING"
 
+    .line 6
     .line 7
+    const-string v1, "THEIR_KING_CENTRE"
+
     .line 8
     .line 9
-    sget-object p1, Ly80;->d:Lqq1;
+    const-string v2, "CLOSED_CENTRE"
 
     .line 10
     .line 11
-    invoke-static {p1}, Lfk2;->b(Lgk2;)Lfk2;
+    const-string v3, "IQP_US"
 
     .line 12
     .line 13
-    .line 14
-    move-result-object p1
+    const-string v4, "IQP_THEM"
 
+    .line 14
     .line 15
-    new-instance v1, Lxh2;
+    const-string v5, "CARLSBAD"
 
     .line 16
     .line 17
-    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+    const-string v6, "ENDGAME"
 
     .line 18
     .line 19
+    const-string v7, "AHEAD"
+
     .line 20
-    iput-object v0, v1, Lxh2;->c:Ljava/lang/Object;
-
     .line 21
+    const-string v8, "BEHIND"
+
     .line 22
-    iput-object p1, v1, Lxh2;->d:Ljava/lang/Object;
-
     .line 23
-    .line 24
-    invoke-static {v1}, Lfk2;->b(Lgk2;)Lfk2;
+    const-string v9, "UNDER_ATTACK"
 
+    .line 24
     .line 25
+    filled-new-array/range {v0 .. v11}, [Ljava/lang/String;
+
     .line 26
     .line 27
-    move-result-object p1
-
     .line 28
-    new-instance v0, Luj2;
-
-    .line 29
-    .line 30
-    invoke-direct {v0, p1}, Luj2;-><init>(Lfk2;)V
-
-    .line 31
-    .line 32
-    .line 33
-    invoke-static {v0}, Lfk2;->b(Lgk2;)Lfk2;
-
-    .line 34
-    .line 35
-    .line 36
     move-result-object v0
 
+    .line 29
+    invoke-static {v0}, Lzv1;->e1([Ljava/lang/Object;)Ljava/util/Set;
+
+    .line 30
+    .line 31
+    .line 32
+    const-string v24, "SPACE_EQUAL"
+
+    .line 33
+    .line 34
+    const-string v25, "MATERIAL_AHEAD"
+
+    .line 35
+    .line 36
+    const-string v1, "CASTLED"
+
     .line 37
-    new-instance v1, Loh2;
-
     .line 38
-    .line 39
-    invoke-direct {v1, p1, v0}, Loh2;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    const-string v2, "DEVELOPED"
 
+    .line 39
     .line 40
+    const-string v3, "STORM_STARTED"
+
     .line 41
     .line 42
-    invoke-static {v1}, Lfk2;->b(Lgk2;)Lfk2;
+    const-string v4, "FILE_OPEN_AT_KING"
 
     .line 43
     .line 44
-    .line 45
-    move-result-object p1
+    const-string v5, "HEAVY_ON_KING_FILE"
 
+    .line 45
     .line 46
-    iput-object p1, p0, Luj2;->c:Lfk2;
+    const-string v6, "ATTACK_RIPE"
 
     .line 47
     .line 48
-    return-void
-.end method
-
-.method public constructor <init>(Lfk2;)V
-    .locals 0
+    const-string v7, "CENTRE_OPENED"
 
     .line 49
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .line 50
+    const-string v8, "PAWN_TENSION"
 
-    iput-object p1, p0, Luj2;->c:Lfk2;
+    .line 51
+    .line 52
+    const-string v9, "QUEENS_OFF"
 
+    .line 53
+    .line 54
+    const-string v10, "PIECES_TRADED"
+
+    .line 55
+    .line 56
+    const-string v11, "ENDGAME_REACHED"
+
+    .line 57
+    .line 58
+    const-string v12, "KING_ACTIVE"
+
+    .line 59
+    .line 60
+    const-string v13, "ROOK_7TH"
+
+    .line 61
+    .line 62
+    const-string v14, "PASSER_US"
+
+    .line 63
+    .line 64
+    const-string v15, "PASSER_ADVANCED"
+
+    .line 65
+    .line 66
+    const-string v16, "BLOCKADE"
+
+    .line 67
+    .line 68
+    const-string v17, "OUTPOST_OCCUPIED"
+
+    .line 69
+    .line 70
+    const-string v18, "WORST_IMPROVED"
+
+    .line 71
+    .line 72
+    const-string v19, "ATTACK_CONTAINED"
+
+    .line 73
+    .line 74
+    const-string v20, "BAD_BISHOP_GONE"
+
+    .line 75
+    .line 76
+    const-string v21, "MINORITY_STARTED"
+
+    .line 77
+    .line 78
+    const-string v22, "IQP_BLOCKADED"
+
+    .line 79
+    .line 80
+    const-string v23, "IQP_ADVANCED"
+
+    .line 81
+    .line 82
+    filled-new-array/range {v1 .. v25}, [Ljava/lang/String;
+
+    .line 83
+    .line 84
+    .line 85
+    move-result-object v0
+
+    .line 86
+    invoke-static {v0}, Lzv1;->e1([Ljava/lang/Object;)Ljava/util/Set;
+
+    .line 87
+    .line 88
+    .line 89
     return-void
-.end method
-
-
-# virtual methods
-.method public final bridge synthetic a()Ljava/lang/Object;
-    .locals 1
-
-    .line 1
-    iget-object p0, p0, Luj2;->c:Lfk2;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Lfk2;->a()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    new-instance v0, Ltk2;
-
-    .line 8
-    .line 9
-    check-cast p0, Lpk2;
-
-    .line 10
-    .line 11
-    invoke-direct {v0, p0}, Ltk2;-><init>(Lpk2;)V
-
-    .line 12
-    .line 13
-    .line 14
-    return-object v0
 .end method

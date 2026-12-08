@@ -1,237 +1,83 @@
-.class public final Llg0;
+.class public abstract synthetic Llg0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# instance fields
-.field public final a:Ljava/lang/String;
-
-.field public final b:Ljava/util/Map;
+# static fields
+.field public static final synthetic a:[I
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Ljava/util/Map;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 4
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-static {}, Lad;->values()[Lad;
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Llg0;->a:Ljava/lang/String;
+    move-result-object v0
 
     .line 5
+    array-length v0, v0
+
     .line 6
-    iput-object p2, p0, Llg0;->b:Ljava/util/Map;
+    new-array v0, v0, [I
 
     .line 7
     .line 8
+    const/4 v1, 0x1
+
+    .line 9
+    :try_start_0
+    sget-object v2, Lad;->c:Lad;
+
+    .line 10
+    .line 11
+    const/4 v2, 0x0
+
+    .line 12
+    aput v1, v0, v2
+    :try_end_0
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 13
+    .line 14
+    :catch_0
+    const/4 v2, 0x2
+
+    .line 15
+    :try_start_1
+    sget-object v3, Lad;->c:Lad;
+
+    .line 16
+    .line 17
+    aput v2, v0, v1
+    :try_end_1
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
+
+    .line 18
+    .line 19
+    :catch_1
+    :try_start_2
+    sget-object v1, Lad;->c:Lad;
+
+    .line 20
+    .line 21
+    const/4 v1, 0x3
+
+    .line 22
+    aput v1, v0, v2
+    :try_end_2
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
+
+    .line 23
+    .line 24
+    :catch_2
+    sput-object v0, Llg0;->a:[I
+
+    .line 25
+    .line 26
     return-void
-.end method
-
-.method public static a(Ljava/lang/String;)Llg0;
-    .locals 2
-
-    .line 1
-    new-instance v0, Llg0;
-
-    .line 2
-    .line 3
-    sget-object v1, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
-
-    .line 4
-    .line 5
-    invoke-direct {v0, p0, v1}, Llg0;-><init>(Ljava/lang/String;Ljava/util/Map;)V
-
-    .line 6
-    .line 7
-    .line 8
-    return-object v0
-.end method
-
-
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 2
-
-    .line 1
-    if-eq p0, p1, :cond_0
-
-    .line 2
-    .line 3
-    instance-of v0, p1, Llg0;
-
-    .line 4
-    .line 5
-    if-eqz v0, :cond_1
-
-    .line 6
-    .line 7
-    check-cast p1, Llg0;
-
-    .line 8
-    .line 9
-    iget-object v0, p0, Llg0;->a:Ljava/lang/String;
-
-    .line 10
-    .line 11
-    iget-object v1, p1, Llg0;->a:Ljava/lang/String;
-
-    .line 12
-    .line 13
-    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    .line 14
-    .line 15
-    .line 16
-    move-result v0
-
-    .line 17
-    if-eqz v0, :cond_1
-
-    .line 18
-    .line 19
-    iget-object p0, p0, Llg0;->b:Ljava/util/Map;
-
-    .line 20
-    .line 21
-    iget-object p1, p1, Llg0;->b:Ljava/util/Map;
-
-    .line 22
-    .line 23
-    invoke-interface {p0, p1}, Ljava/util/Map;->equals(Ljava/lang/Object;)Z
-
-    .line 24
-    .line 25
-    .line 26
-    move-result p0
-
-    .line 27
-    if-eqz p0, :cond_1
-
-    .line 28
-    .line 29
-    :cond_0
-    const/4 p0, 0x1
-
-    .line 30
-    return p0
-
-    .line 31
-    :cond_1
-    const/4 p0, 0x0
-
-    .line 32
-    return p0
-.end method
-
-.method public final hashCode()I
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Llg0;->a:Ljava/lang/String;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    mul-int/lit8 v0, v0, 0x1f
-
-    .line 8
-    .line 9
-    iget-object p0, p0, Llg0;->b:Ljava/util/Map;
-
-    .line 10
-    .line 11
-    invoke-interface {p0}, Ljava/util/Map;->hashCode()I
-
-    .line 12
-    .line 13
-    .line 14
-    move-result p0
-
-    .line 15
-    add-int/2addr p0, v0
-
-    .line 16
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "FieldDescriptor{name="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object v1, p0, Llg0;->a:Ljava/lang/String;
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    const-string v1, ", properties="
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    iget-object p0, p0, Llg0;->b:Ljava/util/Map;
-
-    .line 19
-    .line 20
-    invoke-interface {p0}, Ljava/util/Map;->values()Ljava/util/Collection;
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-object p0
-
-    .line 24
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 25
-    .line 26
-    .line 27
-    const-string p0, "}"
-
-    .line 28
-    .line 29
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 30
-    .line 31
-    .line 32
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 33
-    .line 34
-    .line 35
-    move-result-object p0
-
-    .line 36
-    return-object p0
 .end method

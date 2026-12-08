@@ -1,13 +1,25 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
-/* JADX INFO: loaded from: classes.dex */
-public abstract class y60 {
-    public static final j50 a = j50.f;
-    public static final x40 b;
+import java.util.concurrent.Executor;
 
-    static {
-        int i = vb2.e;
-        b = x40.e;
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
+/* JADX INFO: loaded from: classes.dex */
+public final class y60 implements Executor {
+    public final y40 c;
+
+    public y60(y40 y40Var) {
+        this.c = y40Var;
+    }
+
+    @Override // java.util.concurrent.Executor
+    public final void execute(Runnable runnable) {
+        y40 y40Var = this.c;
+        y40Var.getClass();
+        y40Var.mm(hb0.c, runnable);
+    }
+
+    public final String toString() {
+        this.c.getClass();
+        return "Dispatchers.IO";
     }
 }

@@ -1,18 +1,19 @@
 .class public final Lep2;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Lgq2;
-.implements Landroid/os/IInterface;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final a:Landroid/os/IBinder;
+.field public final c:Lfq2;
+
+.field public final d:Ldq2;
 
 
 # direct methods
-.method public constructor <init>(Landroid/os/IBinder;)V
+.method public constructor <init>(Lfq2;Ldq2;)V
     .locals 0
 
     .line 1
@@ -21,200 +22,76 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lep2;->a:Landroid/os/IBinder;
+    iput-object p1, p0, Lep2;->c:Lfq2;
 
     .line 5
     .line 6
+    iput-object p2, p0, Lep2;->d:Ldq2;
+
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/String;Landroid/os/Bundle;Lpt2;)V
-    .locals 2
+.method public final run()V
+    .locals 3
 
     .line 1
-    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
+    iget-object v0, p0, Lep2;->c:Lfq2;
 
     .line 2
     .line 3
-    .line 4
-    move-result-object v0
+    iget-object v0, v0, Lnp2;->c:Ljava/lang/Object;
 
+    .line 4
     .line 5
-    const-string v1, "com.google.android.play.core.appupdate.protocol.IAppUpdateService"
+    if-ne v0, p0, :cond_0
 
     .line 6
     .line 7
-    invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
+    iget-object v0, p0, Lep2;->d:Ldq2;
 
     .line 8
     .line 9
-    .line 10
-    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+    iget-object v1, p0, Lep2;->c:Lfq2;
 
+    .line 10
     .line 11
+    invoke-static {v0}, Lfq2;->h(Ldq2;)Ljava/lang/Object;
+
     .line 12
     .line 13
-    sget p1, Lyn2;->a:I
-
     .line 14
-    .line 15
-    const/4 p1, 0x1
-
-    .line 16
-    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
-
-    .line 17
-    .line 18
-    .line 19
-    const/4 v1, 0x0
-
-    .line 20
-    invoke-virtual {p2, v0, v1}, Landroid/os/Bundle;->writeToParcel(Landroid/os/Parcel;I)V
-
-    .line 21
-    .line 22
-    .line 23
-    invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeStrongBinder(Landroid/os/IBinder;)V
-
-    .line 24
-    .line 25
-    .line 26
-    :try_start_0
-    iget-object p0, p0, Lep2;->a:Landroid/os/IBinder;
-
-    .line 27
-    .line 28
-    const/4 p2, 0x0
-
-    .line 29
-    const/4 p3, 0x2
-
-    .line 30
-    invoke-interface {p0, p3, v0, p2, p1}, Landroid/os/IBinder;->transact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 31
-    .line 32
-    .line 33
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    .line 34
-    .line 35
-    .line 36
-    return-void
-
-    .line 37
-    :catchall_0
-    move-exception p0
-
-    .line 38
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    .line 39
-    .line 40
-    .line 41
-    throw p0
-.end method
-
-.method public final asBinder()Landroid/os/IBinder;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lep2;->a:Landroid/os/IBinder;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public final e(Ljava/lang/String;Landroid/os/Bundle;Lot2;)V
-    .locals 2
-
-    .line 1
-    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
-
-    .line 2
-    .line 3
-    .line 4
     move-result-object v0
 
-    .line 5
-    const-string v1, "com.google.android.play.core.appupdate.protocol.IAppUpdateService"
-
-    .line 6
-    .line 7
-    invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
-
-    .line 8
-    .line 9
-    .line 10
-    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
-
-    .line 11
-    .line 12
-    .line 13
-    sget p1, Lyn2;->a:I
-
-    .line 14
     .line 15
-    const/4 p1, 0x1
+    sget-object v2, Lnp2;->ii:Lzq0;
 
     .line 16
-    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
-
     .line 17
+    invoke-virtual {v2, v1, p0, v0}, Lzq0;->g0(Lnp2;Ljava/lang/Object;Ljava/lang/Object;)Z
+
     .line 18
     .line 19
-    const/4 v1, 0x0
-
     .line 20
-    invoke-virtual {p2, v0, v1}, Landroid/os/Bundle;->writeToParcel(Landroid/os/Parcel;I)V
+    move-result v0
 
     .line 21
+    if-eqz v0, :cond_0
+
     .line 22
     .line 23
-    invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeStrongBinder(Landroid/os/IBinder;)V
+    iget-object p0, p0, Lep2;->c:Lfq2;
 
     .line 24
     .line 25
-    .line 26
-    :try_start_0
-    iget-object p0, p0, Lep2;->a:Landroid/os/IBinder;
+    invoke-static {p0}, Lfq2;->jj(Lfq2;)V
 
+    .line 26
     .line 27
     .line 28
-    const/4 p2, 0x0
-
-    .line 29
-    const/4 p3, 0x3
-
-    .line 30
-    invoke-interface {p0, p3, v0, p2, p1}, Landroid/os/IBinder;->transact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 31
-    .line 32
-    .line 33
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    .line 34
-    .line 35
-    .line 36
+    :cond_0
     return-void
-
-    .line 37
-    :catchall_0
-    move-exception p0
-
-    .line 38
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    .line 39
-    .line 40
-    .line 41
-    throw p0
 .end method

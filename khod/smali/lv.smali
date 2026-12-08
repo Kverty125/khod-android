@@ -1,9 +1,9 @@
 .class public final synthetic Llv;
-.super Ldl0;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Lel0;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Lrk0;
+.implements Lsk0;
 
 
 # static fields
@@ -19,7 +19,7 @@
 
     .line 2
     .line 3
-    const-string v4, "isLowerCase(C)Z"
+    const-string v4, "isUpperCase(C)Z"
 
     .line 4
     .line 5
@@ -29,15 +29,15 @@
     const/4 v1, 0x1
 
     .line 7
-    const-class v2, Lwr;
+    const-class v2, Lyr;
 
     .line 8
     .line 9
-    const-string v3, "isLowerCase"
+    const-string v3, "isUpperCase"
 
     .line 10
     .line 11
-    invoke-direct/range {v0 .. v5}, Ldl0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+    invoke-direct/range {v0 .. v5}, Lel0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
 
     .line 12
     .line 13
@@ -67,7 +67,7 @@
     move-result p0
 
     .line 7
-    invoke-static {p0}, Ljava/lang/Character;->isLowerCase(C)Z
+    invoke-static {p0}, Ljava/lang/Character;->isUpperCase(C)Z
 
     .line 8
     .line 9

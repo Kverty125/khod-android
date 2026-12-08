@@ -1,6 +1,6 @@
 .class public final enum Lhr;
 .super Ljava/lang/Enum;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # static fields
@@ -12,21 +12,19 @@
 
 .field public static final enum f:Lhr;
 
-.field public static final enum g:Lhr;
-
-.field public static final synthetic h:[Lhr;
+.field public static final synthetic g:[Lhr;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 7
+    .locals 6
 
     .line 1
     new-instance v0, Lhr;
 
     .line 2
     .line 3
-    const-string v1, "BEST"
+    const-string v1, "KING_SIDE"
 
     .line 4
     .line 5
@@ -46,7 +44,7 @@
 
     .line 12
     .line 13
-    const-string v2, "MATE"
+    const-string v2, "QUEEN_SIDE"
 
     .line 14
     .line 15
@@ -66,7 +64,7 @@
 
     .line 22
     .line 23
-    const-string v3, "TACTIC"
+    const-string v3, "KING_AND_QUEEN_SIDE"
 
     .line 24
     .line 25
@@ -86,7 +84,7 @@
 
     .line 32
     .line 33
-    const-string v4, "OTHER"
+    const-string v4, "NONE"
 
     .line 34
     .line 35
@@ -102,43 +100,18 @@
 
     .line 40
     .line 41
-    new-instance v4, Lhr;
+    filled-new-array {v0, v1, v2, v3}, [Lhr;
 
     .line 42
     .line 43
-    const-string v5, "ENDGAME"
-
     .line 44
-    .line 45
-    const/4 v6, 0x4
-
-    .line 46
-    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 47
-    .line 48
-    .line 49
-    sput-object v4, Lhr;->g:Lhr;
-
-    .line 50
-    .line 51
-    filled-new-array {v0, v1, v2, v3, v4}, [Lhr;
-
-    .line 52
-    .line 53
-    .line 54
     move-result-object v0
 
-    .line 55
-    sput-object v0, Lhr;->h:[Lhr;
+    .line 45
+    sput-object v0, Lhr;->g:[Lhr;
 
-    .line 56
-    .line 57
-    invoke-static {v0}, Lr40;->qq([Ljava/lang/Enum;)Lhd0;
-
-    .line 58
-    .line 59
-    .line 60
+    .line 46
+    .line 47
     return-void
 .end method
 
@@ -169,11 +142,11 @@
     .locals 1
 
     .line 1
-    sget-object v0, Lhr;->h:[Lhr;
+    sget-object v0, Lhr;->g:[Lhr;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+    invoke-virtual {v0}, [Lhr;->clone()Ljava/lang/Object;
 
     .line 4
     .line 5

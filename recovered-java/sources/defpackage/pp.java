@@ -2,9 +2,9 @@ package defpackage;
 
 import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class pp extends yq0 {
+public final class pp extends zq0 {
     public final AtomicReferenceFieldUpdater f;
     public final AtomicReferenceFieldUpdater g;
     public final AtomicReferenceFieldUpdater h;
@@ -19,17 +19,17 @@ public final class pp extends yq0 {
         this.jj = atomicReferenceFieldUpdater5;
     }
 
-    @Override // defpackage.yq0
+    @Override // defpackage.zq0
     public final void a0(ss ssVar, ss ssVar2) {
         this.g.lazySet(ssVar, ssVar2);
     }
 
-    @Override // defpackage.yq0
+    @Override // defpackage.zq0
     public final void a1(ss ssVar, Thread thread) {
         this.f.lazySet(ssVar, thread);
     }
 
-    @Override // defpackage.yq0
+    @Override // defpackage.zq0
     public final boolean b(tt ttVar, oo ooVar, oo ooVar2) {
         AtomicReferenceFieldUpdater atomicReferenceFieldUpdater;
         do {
@@ -41,7 +41,7 @@ public final class pp extends yq0 {
         return false;
     }
 
-    @Override // defpackage.yq0
+    @Override // defpackage.zq0
     public final boolean c(tt ttVar, Object obj, Object obj2) {
         AtomicReferenceFieldUpdater atomicReferenceFieldUpdater;
         do {
@@ -53,7 +53,7 @@ public final class pp extends yq0 {
         return false;
     }
 
-    @Override // defpackage.yq0
+    @Override // defpackage.zq0
     public final boolean d(tt ttVar, ss ssVar, ss ssVar2) {
         AtomicReferenceFieldUpdater atomicReferenceFieldUpdater;
         do {

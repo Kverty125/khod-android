@@ -1,238 +1,310 @@
 .class public final Lmb0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Ljava/util/Set;
+.implements Ljava/io/Serializable;
+.implements Les0;
 
 
-# instance fields
-.field public final a:Lpb0;
-
-.field public final b:[B
+# static fields
+.field public static final c:Lmb0;
 
 
 # direct methods
-.method public constructor <init>(Lpb0;[B)V
+.method static constructor <clinit>()V
     .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lmb0;
 
     .line 2
     .line 3
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
     .line 4
-    const/4 v0, 0x0
-
     .line 5
-    if-eqz p1, :cond_1
-
     .line 6
+    sput-object v0, Lmb0;->c:Lmb0;
+
     .line 7
-    if-eqz p2, :cond_0
-
     .line 8
-    .line 9
-    iput-object p1, p0, Lmb0;->a:Lpb0;
-
-    .line 10
-    .line 11
-    iput-object p2, p0, Lmb0;->b:[B
-
-    .line 12
-    .line 13
     return-void
-
-    .line 14
-    :cond_0
-    const-string p0, "bytes is null"
-
-    .line 15
-    .line 16
-    invoke-static {p0}, Lm40;->ss(Ljava/lang/String;)V
-
-    .line 17
-    .line 18
-    .line 19
-    throw v0
-
-    .line 20
-    :cond_1
-    const-string p0, "encoding is null"
-
-    .line 21
-    .line 22
-    invoke-static {p0}, Lm40;->ss(Ljava/lang/String;)V
-
-    .line 23
-    .line 24
-    .line 25
-    throw v0
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 3
+.method public final bridge synthetic add(Ljava/lang/Object;)Z
+    .locals 0
 
     .line 1
-    if-ne p0, p1, :cond_0
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
 
     .line 2
     .line 3
-    const/4 p0, 0x1
+    const-string p1, "Operation is not supported for read-only collection"
 
     .line 4
-    return p0
-
     .line 5
-    :cond_0
-    instance-of v0, p1, Lmb0;
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
 
     .line 6
     .line 7
-    const/4 v1, 0x0
+    .line 8
+    throw p0
+.end method
+
+.method public final addAll(Ljava/util/Collection;)Z
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string p1, "Operation is not supported for read-only collection"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
+.end method
+
+.method public final clear()V
+    .locals 1
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string v0, "Operation is not supported for read-only collection"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
+.end method
+
+.method public final bridge contains(Ljava/lang/Object;)Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final containsAll(Ljava/util/Collection;)Z
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1}, Ljava/util/Collection;->isEmpty()Z
+
+    .line 5
+    .line 6
+    .line 7
+    move-result p0
 
     .line 8
-    if-nez v0, :cond_1
+    return p0
+.end method
 
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 0
+
+    .line 1
+    instance-of p0, p1, Ljava/util/Set;
+
+    .line 2
+    .line 3
+    if-eqz p0, :cond_0
+
+    .line 4
+    .line 5
+    check-cast p1, Ljava/util/Set;
+
+    .line 6
+    .line 7
+    invoke-interface {p1}, Ljava/util/Set;->isEmpty()Z
+
+    .line 8
     .line 9
     .line 10
-    return v1
+    move-result p0
 
     .line 11
-    :cond_1
-    check-cast p1, Lmb0;
+    if-eqz p0, :cond_0
 
     .line 12
     .line 13
-    iget-object v0, p0, Lmb0;->a:Lpb0;
+    const/4 p0, 0x1
 
     .line 14
+    return p0
+
     .line 15
-    iget-object v2, p1, Lmb0;->a:Lpb0;
+    :cond_0
+    const/4 p0, 0x0
 
     .line 16
-    .line 17
-    invoke-virtual {v0, v2}, Lpb0;->equals(Ljava/lang/Object;)Z
-
-    .line 18
-    .line 19
-    .line 20
-    move-result v0
-
-    .line 21
-    if-nez v0, :cond_2
-
-    .line 22
-    .line 23
-    return v1
-
-    .line 24
-    :cond_2
-    iget-object p0, p0, Lmb0;->b:[B
-
-    .line 25
-    .line 26
-    iget-object p1, p1, Lmb0;->b:[B
-
-    .line 27
-    .line 28
-    invoke-static {p0, p1}, Ljava/util/Arrays;->equals([B[B)Z
-
-    .line 29
-    .line 30
-    .line 31
-    move-result p0
-
-    .line 32
     return p0
 .end method
 
 .method public final hashCode()I
-    .locals 2
+    .locals 0
 
     .line 1
-    iget-object v0, p0, Lmb0;->a:Lpb0;
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final isEmpty()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x1
+
+    .line 2
+    return p0
+.end method
+
+.method public final iterator()Ljava/util/Iterator;
+    .locals 0
+
+    .line 1
+    sget-object p0, Lib0;->c:Lib0;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lpb0;->hashCode()I
+    return-object p0
+.end method
+
+.method public final remove(Ljava/lang/Object;)Z
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string p1, "Operation is not supported for read-only collection"
 
     .line 4
     .line 5
-    .line 6
-    move-result v0
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
 
+    .line 6
     .line 7
-    const v1, 0xf4243
+    .line 8
+    throw p0
+.end method
+
+.method public final removeAll(Ljava/util/Collection;)Z
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string p1, "Operation is not supported for read-only collection"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
+.end method
+
+.method public final retainAll(Ljava/util/Collection;)Z
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string p1, "Operation is not supported for read-only collection"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
+.end method
+
+.method public final size()I
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final toArray()[Ljava/lang/Object;
+    .locals 0
+
+    .line 9
+    invoke-static {p0}, Lo02;->an(Ljava/util/Collection;)[Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-static {p0, p1}, Lo02;->be(Ljava/util/Collection;[Ljava/lang/Object;)[Ljava/lang/Object;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p0
 
     .line 8
-    .line 9
-    .line 10
-    xor-int/2addr v0, v1
-
-    .line 11
-    mul-int/2addr v0, v1
-
-    .line 12
-    iget-object p0, p0, Lmb0;->b:[B
-
-    .line 13
-    .line 14
-    invoke-static {p0}, Ljava/util/Arrays;->hashCode([B)I
-
-    .line 15
-    .line 16
-    .line 17
-    move-result p0
-
-    .line 18
-    xor-int/2addr v0, p0
-
-    .line 19
-    return v0
+    return-object p0
 .end method
 
 .method public final toString()Ljava/lang/String;
-    .locals 2
+    .locals 0
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    const-string p0, "[]"
 
     .line 2
     .line 3
-    const-string v1, "EncodedPayload{encoding="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object p0, p0, Lmb0;->a:Lpb0;
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    const-string p0, ", bytes=[...]}"
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object p0
-
-    .line 22
     return-object p0
 .end method

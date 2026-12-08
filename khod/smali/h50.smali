@@ -1,317 +1,196 @@
-.class public final Lh50;
+.class public abstract synthetic Lh50;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Lfu0;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# instance fields
-.field public final synthetic c:B
-
-.field public final d:Ljava/lang/Object;
-
-.field public final e:Ljava/lang/Object;
+# static fields
+.field public static final synthetic a:[I
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/Object;)V
-    .locals 2
-
-    .line 1
-    const/4 v0, 0x2
-
-    .line 2
-    iput-byte v0, p0, Lh50;->c:B
-
-    .line 3
-    .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 5
-    .line 6
-    .line 7
-    iput-object p1, p0, Lh50;->d:Ljava/lang/Object;
-
-    .line 8
-    .line 9
-    sget-object v0, Lix;->c:Lix;
-
-    .line 10
-    .line 11
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object p1
-
-    .line 15
-    iget-object v1, v0, Lix;->a:Ljava/util/HashMap;
-
-    .line 16
-    .line 17
-    invoke-virtual {v1, p1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 18
-    .line 19
-    .line 20
-    move-result-object v1
-
-    .line 21
-    check-cast v1, Lgx;
-
-    .line 22
-    .line 23
-    if-nez v1, :cond_0
-
-    .line 24
-    .line 25
-    const/4 v1, 0x0
-
-    .line 26
-    invoke-virtual {v0, p1, v1}, Lix;->a(Ljava/lang/Class;[Ljava/lang/reflect/Method;)Lgx;
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-object v1
-
-    .line 30
-    :cond_0
-    iput-object v1, p0, Lh50;->e:Ljava/lang/Object;
-
-    .line 31
-    .line 32
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Ljava/lang/Object;Ljava/lang/Object;B)V
-    .locals 0
-
-    .line 33
-    iput-byte p3, p0, Lh50;->c:B
-
-    iput-object p1, p0, Lh50;->d:Ljava/lang/Object;
-
-    iput-object p2, p0, Lh50;->e:Ljava/lang/Object;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final g(Liu0;Lau0;)V
+.method static constructor <clinit>()V
     .locals 3
 
     .line 1
-    iget-byte v0, p0, Lh50;->c:B
+    invoke-static {}, Ldu0;->values()[Ldu0;
 
     .line 2
     .line 3
-    iget-object v1, p0, Lh50;->d:Ljava/lang/Object;
-
     .line 4
+    move-result-object v0
+
     .line 5
-    iget-object v2, p0, Lh50;->e:Ljava/lang/Object;
+    array-length v0, v0
 
     .line 6
-    .line 7
-    packed-switch v0, :pswitch_data_0
+    new-array v0, v0, [I
 
+    .line 7
     .line 8
+    :try_start_0
+    sget-object v1, Ldu0;->ON_CREATE:Ldu0;
+
     .line 9
     .line 10
-    check-cast v2, Lgx;
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
     .line 11
     .line 12
-    iget-object p0, v2, Lgx;->a:Ljava/util/HashMap;
-
     .line 13
+    move-result v1
+
     .line 14
-    invoke-virtual {p0, p2}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    const/4 v2, 0x1
 
     .line 15
+    aput v2, v0, v1
+    :try_end_0
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
+
     .line 16
     .line 17
-    move-result-object v0
+    :catch_0
+    :try_start_1
+    sget-object v1, Ldu0;->ON_START:Ldu0;
 
     .line 18
-    check-cast v0, Ljava/util/List;
-
     .line 19
-    .line 20
-    invoke-static {v0, p1, p2, v1}, Lgx;->a(Ljava/util/List;Liu0;Lau0;Ljava/lang/Object;)V
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
+    .line 20
     .line 21
     .line 22
+    move-result v1
+
     .line 23
-    sget-object v0, Lau0;->ON_ANY:Lau0;
+    const/4 v2, 0x2
 
     .line 24
-    .line 25
-    invoke-virtual {p0, v0}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    aput v2, v0, v1
+    :try_end_1
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
 
+    .line 25
     .line 26
+    :catch_1
+    :try_start_2
+    sget-object v1, Ldu0;->ON_RESUME:Ldu0;
+
     .line 27
     .line 28
-    move-result-object p0
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
     .line 29
-    check-cast p0, Ljava/util/List;
-
     .line 30
     .line 31
-    invoke-static {p0, p1, p2, v1}, Lgx;->a(Ljava/util/List;Liu0;Lau0;Ljava/lang/Object;)V
+    move-result v1
 
     .line 32
-    .line 33
-    .line 34
-    return-void
+    const/4 v2, 0x3
 
+    .line 33
+    aput v2, v0, v1
+    :try_end_2
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
+
+    .line 34
     .line 35
-    :pswitch_0
-    sget-object p1, Lau0;->ON_START:Lau0;
+    :catch_2
+    :try_start_3
+    sget-object v1, Ldu0;->ON_PAUSE:Ldu0;
 
     .line 36
     .line 37
-    if-ne p2, p1, :cond_0
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
     .line 38
     .line 39
-    check-cast v1, Lku0;
-
     .line 40
+    move-result v1
+
     .line 41
-    invoke-virtual {v1, p0}, Lku0;->f(Lhu0;)V
+    const/4 v2, 0x4
 
     .line 42
+    aput v2, v0, v1
+    :try_end_3
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_3 .. :try_end_3} :catch_3
+
     .line 43
     .line 44
-    check-cast v2, Lr4;
+    :catch_3
+    :try_start_4
+    sget-object v1, Ldu0;->ON_STOP:Ldu0;
 
     .line 45
     .line 46
-    invoke-virtual {v2}, Lr4;->f()V
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
     .line 47
     .line 48
     .line 49
-    :cond_0
-    return-void
+    move-result v1
 
     .line 50
-    :pswitch_1
-    check-cast v1, Lf50;
+    const/4 v2, 0x5
 
     .line 51
+    aput v2, v0, v1
+    :try_end_4
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_4 .. :try_end_4} :catch_4
+
     .line 52
-    sget-object p0, Lg50;->a:[I
-
     .line 53
-    .line 54
-    invoke-virtual {p2}, Ljava/lang/Enum;->ordinal()I
+    :catch_4
+    :try_start_5
+    sget-object v1, Ldu0;->ON_DESTROY:Ldu0;
 
+    .line 54
     .line 55
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
     .line 56
     .line 57
-    move-result v0
-
     .line 58
-    aget p0, p0, v0
+    move-result v1
 
     .line 59
+    const/4 v2, 0x6
+
     .line 60
-    const/4 v0, 0x3
+    aput v2, v0, v1
+    :try_end_5
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_5 .. :try_end_5} :catch_5
 
     .line 61
-    if-eq p0, v0, :cond_3
-
     .line 62
-    .line 63
-    const/4 v0, 0x4
+    :catch_5
+    :try_start_6
+    sget-object v1, Ldu0;->ON_ANY:Ldu0;
 
+    .line 63
     .line 64
-    if-eq p0, v0, :cond_2
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
     .line 65
     .line 66
-    const/4 v0, 0x6
-
     .line 67
-    if-eq p0, v0, :cond_1
+    move-result v1
 
     .line 68
+    const/4 v2, 0x7
+
     .line 69
-    const/4 v0, 0x7
+    aput v2, v0, v1
+    :try_end_6
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_6 .. :try_end_6} :catch_6
 
     .line 70
-    if-ne p0, v0, :cond_4
-
     .line 71
+    :catch_6
+    sput-object v0, Lh50;->a:[I
+
     .line 72
-    const-string p0, "ON_ANY must not been send by anybody"
-
     .line 73
-    .line 74
-    invoke-static {p0}, Lm40;->qq(Ljava/lang/String;)V
-
-    .line 75
-    .line 76
-    .line 77
-    goto :goto_1
-
-    .line 78
-    :cond_1
-    invoke-interface {v1, p1}, Lf50;->e(Liu0;)V
-
-    .line 79
-    .line 80
-    .line 81
-    goto :goto_0
-
-    .line 82
-    :cond_2
-    invoke-interface {v1, p1}, Lf50;->a(Liu0;)V
-
-    .line 83
-    .line 84
-    .line 85
-    goto :goto_0
-
-    .line 86
-    :cond_3
-    invoke-interface {v1, p1}, Lf50;->f(Liu0;)V
-
-    .line 87
-    .line 88
-    .line 89
-    :cond_4
-    :goto_0
-    check-cast v2, Lfu0;
-
-    .line 90
-    .line 91
-    if-eqz v2, :cond_5
-
-    .line 92
-    .line 93
-    invoke-interface {v2, p1, p2}, Lfu0;->g(Liu0;Lau0;)V
-
-    .line 94
-    .line 95
-    .line 96
-    :cond_5
-    :goto_1
     return-void
-
-    .line 97
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

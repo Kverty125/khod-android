@@ -1,20 +1,20 @@
 .class public final Llh0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
 .field public final a:I
 
-.field public final b:Ljava/util/List;
+.field public b:Ljava/util/List;
 
-.field public final c:C
+.field public c:I
 
-.field public final d:D
+.field public d:I
 
 
 # direct methods
-.method public constructor <init>(ILjava/util/List;CD)V
+.method public constructor <init>(ILjava/util/List;II)V
     .locals 0
 
     .line 1
@@ -31,11 +31,11 @@
 
     .line 7
     .line 8
-    iput-char p3, p0, Llh0;->c:C
+    iput p3, p0, Llh0;->c:I
 
     .line 9
     .line 10
-    iput-wide p4, p0, Llh0;->d:D
+    iput p4, p0, Llh0;->d:I
 
     .line 11
     .line 12

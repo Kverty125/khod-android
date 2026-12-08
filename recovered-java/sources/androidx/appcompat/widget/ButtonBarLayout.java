@@ -6,11 +6,11 @@ import android.util.AttributeSet;
 import android.view.View;
 import android.widget.LinearLayout;
 import com.aero.khod.R;
-import defpackage.do1;
-import defpackage.le2;
+import defpackage.ff2;
+import defpackage.jo1;
 import java.util.WeakHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public class ButtonBarLayout extends LinearLayout {
     public boolean c;
@@ -20,9 +20,9 @@ public class ButtonBarLayout extends LinearLayout {
     public ButtonBarLayout(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
         this.e = -1;
-        int[] iArr = do1.kk;
+        int[] iArr = jo1.kk;
         TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, iArr);
-        le2.nn(this, context, iArr, attributeSet, typedArrayObtainStyledAttributes, 0);
+        ff2.nn(this, context, iArr, attributeSet, typedArrayObtainStyledAttributes, 0);
         this.c = typedArrayObtainStyledAttributes.getBoolean(0, true);
         typedArrayObtainStyledAttributes.recycle();
         if (getOrientation() == 1) {
@@ -105,7 +105,7 @@ public class ButtonBarLayout extends LinearLayout {
                 paddingBottom = getPaddingBottom() + measuredHeight;
             }
         }
-        WeakHashMap weakHashMap = le2.a;
+        WeakHashMap weakHashMap = ff2.a;
         if (getMinimumHeight() != paddingBottom) {
             setMinimumHeight(paddingBottom);
             if (i2 == 0) {

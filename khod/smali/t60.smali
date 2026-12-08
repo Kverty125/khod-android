@@ -1,124 +1,78 @@
-.class public final enum Lt60;
-.super Ljava/lang/Enum;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Ljava/util/concurrent/Executor;
+.class public final Lt60;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# static fields
-.field public static final enum c:Lt60;
+# instance fields
+.field public final a:Landroid/content/Context;
 
-.field public static final synthetic d:[Lt60;
+.field public final b:Ld71;
+
+.field public c:Landroid/view/VelocityTracker;
+
+.field public d:F
+
+.field public e:I
+
+.field public f:I
+
+.field public g:I
+
+.field public final h:[I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public constructor <init>(Landroid/content/Context;Ld71;)V
+    .locals 2
 
     .line 1
-    new-instance v0, Lt60;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const-string v1, "INSTANCE"
-
     .line 4
+    const/4 v0, -0x1
+
     .line 5
-    const/4 v2, 0x0
+    iput v0, p0, Lt60;->e:I
 
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 7
+    iput v0, p0, Lt60;->f:I
+
     .line 8
     .line 9
-    sput-object v0, Lt60;->c:Lt60;
+    iput v0, p0, Lt60;->g:I
 
     .line 10
     .line 11
-    filled-new-array {v0}, [Lt60;
+    const v0, 0x7fffffff
 
     .line 12
     .line 13
     .line 14
-    move-result-object v0
+    const/4 v1, 0x0
 
     .line 15
-    sput-object v0, Lt60;->d:[Lt60;
+    filled-new-array {v0, v1}, [I
 
     .line 16
     .line 17
-    return-void
-.end method
-
-.method public static valueOf(Ljava/lang/String;)Lt60;
-    .locals 1
-
-    .line 1
-    const-class v0, Lt60;
-
-    .line 2
-    .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    check-cast p0, Lt60;
-
-    .line 8
-    .line 9
-    return-object p0
-.end method
-
-.method public static values()[Lt60;
-    .locals 1
-
-    .line 1
-    sget-object v0, Lt60;->d:[Lt60;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, [Lt60;->clone()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
+    .line 18
     move-result-object v0
 
-    .line 7
-    check-cast v0, [Lt60;
+    .line 19
+    iput-object v0, p0, Lt60;->h:[I
 
-    .line 8
-    .line 9
-    return-object v0
-.end method
+    .line 20
+    .line 21
+    iput-object p1, p0, Lt60;->a:Landroid/content/Context;
 
+    .line 22
+    .line 23
+    iput-object p2, p0, Lt60;->b:Ld71;
 
-# virtual methods
-.method public final execute(Ljava/lang/Runnable;)V
-    .locals 0
-
-    .line 1
-    invoke-interface {p1}, Ljava/lang/Runnable;->run()V
-
-    .line 2
-    .line 3
-    .line 4
+    .line 24
+    .line 25
     return-void
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 0
-
-    .line 1
-    const-string p0, "DirectExecutor"
-
-    .line 2
-    .line 3
-    return-object p0
 .end method

@@ -1,21 +1,12 @@
 package defpackage;
 
-import com.google.android.gms.common.api.Status;
+import android.window.BackEvent;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public class a4 extends Exception {
-    public final Status c;
-
-    public a4(Status status) {
-        int i = status.c;
-        String str = status.d;
-        str = str == null ? "" : str;
-        StringBuilder sb = new StringBuilder(String.valueOf(i).length() + 2 + String.valueOf(str).length());
-        sb.append(i);
-        sb.append(": ");
-        sb.append(str);
-        super(sb.toString());
-        this.c = status;
+public abstract class a4 {
+    public static long a(BackEvent backEvent) {
+        backEvent.getClass();
+        return backEvent.getFrameTimeMillis();
     }
 }

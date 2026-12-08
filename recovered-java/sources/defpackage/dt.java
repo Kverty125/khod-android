@@ -1,32 +1,22 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class dt {
-    public final long a;
-    public final String b;
+public final class dt extends u10 {
+    public /* synthetic */ Object f;
+    public final /* synthetic */ sn0 g;
+    public int h;
 
-    public dt(long j, String str) {
-        this.a = j;
-        this.b = str;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public dt(sn0 sn0Var, u10 u10Var) {
+        super(u10Var);
+        this.g = sn0Var;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof dt)) {
-            return false;
-        }
-        dt dtVar = (dt) obj;
-        return this.a == dtVar.a && this.b.equals(dtVar.b);
-    }
-
-    public final int hashCode() {
-        return this.b.hashCode() + (Long.hashCode(this.a) * 31);
-    }
-
-    public final String toString() {
-        return "News(seq=" + this.a + ", emoji=" + this.b + ")";
+    @Override // defpackage.id
+    public final Object kk(Object obj) {
+        this.f = obj;
+        this.h |= Integer.MIN_VALUE;
+        return this.g.pp(null, this);
     }
 }

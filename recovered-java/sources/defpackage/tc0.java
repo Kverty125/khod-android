@@ -1,35 +1,46 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import android.app.Dialog;
+import com.chess.assistant.MainActivity;
+import java.util.LinkedHashMap;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class tc0 {
-    public final sl1 a;
-    public final sl1 b;
+public final /* synthetic */ class tc0 implements hk0 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ iq1 d;
 
-    public tc0(sl1 sl1Var, sl1 sl1Var2) {
-        this.a = sl1Var;
-        this.b = sl1Var2;
+    public /* synthetic */ tc0(iq1 iq1Var, byte b) {
+        this.c = b;
+        this.d = iq1Var;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // defpackage.hk0
+    public final Object a() {
+        byte b = this.c;
+        qc2 qc2Var = qc2.a;
+        iq1 iq1Var = this.d;
+        switch (b) {
+            case 0:
+                yi yiVar = (yi) iq1Var.c;
+                if (yiVar != null) {
+                    yiVar.dismiss();
+                }
+                return qc2Var;
+            case 1:
+                LinkedHashMap linkedHashMap = MainActivity.I;
+                Dialog dialog = (Dialog) iq1Var.c;
+                if (dialog != null) {
+                    dialog.dismiss();
+                }
+                return qc2Var;
+            case 2:
+                ((hk0) iq1Var.c).a();
+                return qc2Var;
+            case 3:
+                return ((kw) iq1Var.c).f();
+            default:
+                return ((n80) iq1Var.c).a();
         }
-        if (!(obj instanceof tc0)) {
-            return false;
-        }
-        tc0 tc0Var = (tc0) obj;
-        return yq0.a(this.a, tc0Var.a) && yq0.a(this.b, tc0Var.b);
-    }
-
-    public final int hashCode() {
-        sl1 sl1Var = this.a;
-        int iHashCode = (sl1Var == null ? 0 : sl1Var.a.hashCode()) * 31;
-        sl1 sl1Var2 = this.b;
-        return iHashCode + (sl1Var2 != null ? sl1Var2.a.hashCode() : 0);
-    }
-
-    public final String toString() {
-        return "EngineProbe(s1=" + this.a + ", s2=" + this.b + ")";
     }
 }

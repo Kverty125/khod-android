@@ -1,9 +1,8 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import java.io.IOException;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class qr2 extends RuntimeException {
-    public qr2() {
-        super("Message was missing required fields.  (Lite runtime could not determine which fields were missing).");
-    }
+public class qr2 extends IOException {
 }

@@ -1,13 +1,27 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
-/* JADX INFO: loaded from: classes.dex */
-public final class uo1 {
-    public final double a;
-    public final int b;
+import android.content.Context;
+import android.graphics.drawable.ColorDrawable;
 
-    public uo1(double d, int i, String str, double d2) {
-        this.a = d;
-        this.b = i;
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
+/* JADX INFO: loaded from: classes.dex */
+public final class uo1 extends ColorDrawable {
+    public final /* synthetic */ Context a;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public uo1(Context context, int i) {
+        super(i);
+        this.a = context;
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final int getIntrinsicHeight() {
+        Context context = this.a;
+        context.getClass();
+        int i = (int) ((1.0f * context.getResources().getDisplayMetrics().density) + 0.5f);
+        if (i < 1) {
+            return 1;
+        }
+        return i;
     }
 }

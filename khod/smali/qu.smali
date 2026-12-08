@@ -1,473 +1,640 @@
 .class public final Lqu;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Landroid/app/Application$ActivityLifecycleCallbacks;
+.implements Landroid/accessibilityservice/AccessibilityService$TakeScreenshotCallback;
 
 
 # instance fields
-.field public c:I
+.field public final synthetic a:Lcom/chess/assistant/ChessAccessibilityService;
+
+.field public final synthetic b:Landroid/graphics/Rect;
+
+.field public final synthetic c:Liq1;
+
+.field public final synthetic d:Lhq1;
+
+.field public final synthetic e:Landroid/graphics/Rect;
+
+.field public final synthetic f:D
+
+.field public final synthetic g:Liu1;
+
+.field public final synthetic h:Ljava/util/concurrent/CountDownLatch;
 
 
-# virtual methods
-.method public final onActivityCreated(Landroid/app/Activity;Landroid/os/Bundle;)V
+# direct methods
+.method public constructor <init>(Lcom/chess/assistant/ChessAccessibilityService;Landroid/graphics/Rect;Liq1;Lhq1;Landroid/graphics/Rect;DLiu1;Ljava/util/concurrent/CountDownLatch;)V
     .locals 0
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    return-void
-.end method
-
-.method public final onActivityDestroyed(Landroid/app/Activity;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public final onActivityPaused(Landroid/app/Activity;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public final onActivityResumed(Landroid/app/Activity;)V
-    .locals 7
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    sget-object v2, Lbb2;->e:Landroid/graphics/Bitmap;
+    iput-object p1, p0, Lqu;->a:Lcom/chess/assistant/ChessAccessibilityService;
 
     .line 5
     .line 6
-    if-nez v2, :cond_0
+    iput-object p2, p0, Lqu;->b:Landroid/graphics/Rect;
 
     .line 7
     .line 8
-    return-void
+    iput-object p3, p0, Lqu;->c:Liq1;
 
     .line 9
-    :cond_0
-    const/4 p0, 0x0
-
     .line 10
-    sput-object p0, Lbb2;->e:Landroid/graphics/Bitmap;
+    iput-object p4, p0, Lqu;->d:Lhq1;
 
     .line 11
     .line 12
-    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
+    iput-object p5, p0, Lqu;->e:Landroid/graphics/Rect;
 
     .line 13
     .line 14
-    .line 15
-    move-result-wide v0
+    iput-wide p6, p0, Lqu;->f:D
 
+    .line 15
     .line 16
-    sget-wide v3, Lbb2;->f:J
+    iput-object p8, p0, Lqu;->g:Liu1;
 
     .line 17
     .line 18
-    sub-long/2addr v0, v3
+    iput-object p9, p0, Lqu;->h:Ljava/util/concurrent/CountDownLatch;
 
     .line 19
-    const-wide/16 v3, 0xfa0
+    .line 20
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onFailure(I)V
+    .locals 6
+
+    .line 1
+    iget-object v0, p0, Lqu;->a:Lcom/chess/assistant/ChessAccessibilityService;
+
+    .line 2
+    .line 3
+    iget-object v0, v0, Lcom/chess/assistant/ChessAccessibilityService;->c2:Lju1;
+
+    .line 4
+    .line 5
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-wide v1
+
+    .line 9
+    iput-wide v1, v0, Lju1;->b:J
+
+    .line 10
+    .line 11
+    const/4 v0, 0x3
+
+    .line 12
+    if-ne p1, v0, :cond_1
+
+    .line 13
+    .line 14
+    iget-object v0, p0, Lqu;->a:Lcom/chess/assistant/ChessAccessibilityService;
+
+    .line 15
+    .line 16
+    iget-object v0, v0, Lcom/chess/assistant/ChessAccessibilityService;->c2:Lju1;
+
+    .line 17
+    .line 18
+    monitor-enter v0
+
+    .line 19
+    :try_start_0
+    iget-wide v1, v0, Lju1;->c:J
 
     .line 20
     .line 21
-    cmp-long v0, v0, v3
+    const-wide/16 v3, 0x78
 
     .line 22
     .line 23
-    if-gtz v0, :cond_5
+    add-long/2addr v1, v3
 
     .line 24
-    .line 25
-    invoke-static {}, Landroid/animation/ValueAnimator;->areAnimatorsEnabled()Z
+    const-wide/16 v3, 0x1e0
 
+    .line 25
     .line 26
+    cmp-long v5, v1, v3
+
     .line 27
     .line 28
-    move-result v0
+    if-lez v5, :cond_0
 
     .line 29
-    if-eqz v0, :cond_5
-
     .line 30
+    move-wide v1, v3
+
     .line 31
-    invoke-virtual {p1}, Landroid/app/Activity;->isFinishing()Z
+    :cond_0
+    iput-wide v1, v0, Lju1;->c:J
 
     .line 32
     .line 33
+    const/4 v1, 0x0
+
     .line 34
-    move-result v0
+    iput v1, v0, Lju1;->d:I
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 35
-    if-nez v0, :cond_5
-
     .line 36
+    monitor-exit v0
+
     .line 37
-    invoke-virtual {p1}, Landroid/app/Activity;->isDestroyed()Z
+    goto :goto_1
 
     .line 38
+    :goto_0
+    :try_start_1
+    monitor-exit v0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
     .line 39
+    throw p0
+
     .line 40
-    move-result v0
+    :catchall_0
+    move-exception p0
 
     .line 41
-    if-nez v0, :cond_5
-
-    .line 42
-    .line 43
-    invoke-virtual {p1}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
-
-    .line 44
-    .line 45
-    .line 46
-    move-result-object v0
-
-    .line 47
-    if-eqz v0, :cond_1
-
-    .line 48
-    .line 49
-    invoke-virtual {v0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
-
-    .line 50
-    .line 51
-    .line 52
-    move-result-object v0
-
-    .line 53
     goto :goto_0
 
-    .line 54
+    .line 42
     :cond_1
-    move-object v0, p0
+    :goto_1
+    sget-object v0, Lwq;->a:Lip2;
 
+    .line 43
+    .line 44
+    iget-object v0, p0, Lqu;->a:Lcom/chess/assistant/ChessAccessibilityService;
+
+    .line 45
+    .line 46
+    const-string v1, "refused"
+
+    .line 47
+    .line 48
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 49
+    .line 50
+    .line 51
+    move-result-object p1
+
+    .line 52
+    invoke-static {v0, v1, p1}, Lwq;->a(Landroid/content/Context;Ljava/lang/String;Ljava/lang/Integer;)V
+
+    .line 53
+    .line 54
     .line 55
-    :goto_0
-    instance-of v1, v0, Landroid/view/ViewGroup;
+    iget-object p1, p0, Lqu;->a:Lcom/chess/assistant/ChessAccessibilityService;
 
     .line 56
     .line 57
-    if-eqz v1, :cond_2
+    iget-object p1, p1, Lcom/chess/assistant/ChessAccessibilityService;->c0:Lhu1;
 
     .line 58
     .line 59
-    move-object p0, v0
+    invoke-virtual {p1}, Lhu1;->a()V
 
     .line 60
-    check-cast p0, Landroid/view/ViewGroup;
-
     .line 61
     .line 62
-    :cond_2
-    if-nez p0, :cond_3
+    iget-object p0, p0, Lqu;->h:Ljava/util/concurrent/CountDownLatch;
 
     .line 63
     .line 64
-    invoke-virtual {v2}, Landroid/graphics/Bitmap;->recycle()V
+    invoke-virtual {p0}, Ljava/util/concurrent/CountDownLatch;->countDown()V
 
     .line 65
     .line 66
     .line 67
     return-void
+.end method
+
+.method public final onSuccess(Landroid/accessibilityservice/AccessibilityService$ScreenshotResult;)V
+    .locals 16
+
+    .line 1
+    move-object/from16 v1, p0
+
+    .line 2
+    .line 3
+    invoke-virtual/range {p1 .. p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, v1, Lqu;->a:Lcom/chess/assistant/ChessAccessibilityService;
+
+    .line 7
+    .line 8
+    iget-object v0, v0, Lcom/chess/assistant/ChessAccessibilityService;->c2:Lju1;
+
+    .line 9
+    .line 10
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-wide v2
+
+    .line 14
+    iput-wide v2, v0, Lju1;->b:J
+
+    .line 15
+    .line 16
+    iget-object v0, v1, Lqu;->a:Lcom/chess/assistant/ChessAccessibilityService;
+
+    .line 17
+    .line 18
+    iget-object v2, v0, Lcom/chess/assistant/ChessAccessibilityService;->c2:Lju1;
+
+    .line 19
+    .line 20
+    monitor-enter v2
+
+    .line 21
+    :try_start_0
+    iget v0, v2, Lju1;->d:I
+
+    .line 22
+    .line 23
+    const/4 v3, 0x1
+
+    .line 24
+    add-int/2addr v0, v3
+
+    .line 25
+    iput v0, v2, Lju1;->d:I
+
+    .line 26
+    .line 27
+    iget v0, v2, Lju1;->d:I
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_2
+
+    .line 28
+    .line 29
+    const/4 v4, 0x5
+
+    .line 30
+    const/4 v5, 0x0
+
+    .line 31
+    if-ge v0, v4, :cond_0
+
+    .line 32
+    .line 33
+    monitor-exit v2
+
+    .line 34
+    goto :goto_0
+
+    .line 35
+    :cond_0
+    :try_start_1
+    iput v5, v2, Lju1;->d:I
+
+    .line 36
+    .line 37
+    iget-wide v6, v2, Lju1;->c:J
+
+    .line 38
+    .line 39
+    const-wide/16 v8, 0x78
+
+    .line 40
+    .line 41
+    sub-long/2addr v6, v8
+
+    .line 42
+    const-wide/16 v8, 0x0
+
+    .line 43
+    .line 44
+    cmp-long v0, v6, v8
+
+    .line 45
+    .line 46
+    if-gez v0, :cond_1
+
+    .line 47
+    .line 48
+    move-wide v6, v8
+
+    .line 49
+    :cond_1
+    iput-wide v6, v2, Lju1;->c:J
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_2
+
+    .line 50
+    .line 51
+    monitor-exit v2
+
+    .line 52
+    :goto_0
+    const/4 v2, 0x0
+
+    .line 53
+    :try_start_2
+    iget-object v0, v1, Lqu;->a:Lcom/chess/assistant/ChessAccessibilityService;
+
+    .line 54
+    .line 55
+    iget-object v4, v0, Lcom/chess/assistant/ChessAccessibilityService;->c0:Lhu1;
+
+    .line 56
+    .line 57
+    monitor-enter v4
+    :try_end_2
+    .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_0
+    .catchall {:try_start_2 .. :try_end_2} :catchall_1
+
+    .line 58
+    :try_start_3
+    iget-boolean v0, v4, Lhu1;->e:Z
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_0
+
+    .line 59
+    .line 60
+    :try_start_4
+    monitor-exit v4
+
+    .line 61
+    if-nez v0, :cond_4
+
+    .line 62
+    .line 63
+    iget-object v6, v1, Lqu;->a:Lcom/chess/assistant/ChessAccessibilityService;
+
+    .line 64
+    .line 65
+    iget-object v0, v1, Lqu;->b:Landroid/graphics/Rect;
+
+    .line 66
+    .line 67
+    iget v8, v0, Landroid/graphics/Rect;->left:I
 
     .line 68
-    :cond_3
-    const-string v6, "theme.crossfade"
-
     .line 69
-    .line 70
-    invoke-virtual {p0, v6}, Landroid/view/View;->findViewWithTag(Ljava/lang/Object;)Landroid/view/View;
+    iget v9, v0, Landroid/graphics/Rect;->top:I
 
+    .line 70
     .line 71
+    iget-object v0, v1, Lqu;->c:Liq1;
+
     .line 72
     .line 73
-    move-result-object v0
+    iget-object v0, v0, Liq1;->c:Ljava/lang/Object;
 
     .line 74
-    if-eqz v0, :cond_4
-
     .line 75
-    .line 76
-    invoke-virtual {v2}, Landroid/graphics/Bitmap;->recycle()V
+    if-nez v0, :cond_2
 
+    .line 76
     .line 77
+    move v10, v3
+
     .line 78
+    goto :goto_1
+
     .line 79
-    return-void
+    :cond_2
+    move v10, v5
 
     .line 80
-    :cond_4
-    new-instance v0, Lv72;
+    :goto_1
+    iget-object v0, v1, Lqu;->d:Lhq1;
 
     .line 81
     .line 82
-    sget v3, Lbb2;->h:F
+    iget-wide v11, v0, Lhq1;->c:J
 
     .line 83
     .line 84
-    sget v4, Lbb2;->ii:F
+    iget-object v13, v1, Lqu;->e:Landroid/graphics/Rect;
 
     .line 85
     .line 86
-    sget-boolean v5, Lbb2;->g:Z
+    iget-wide v14, v1, Lqu;->f:D
 
     .line 87
     .line 88
-    move-object v1, p1
+    move-object/from16 v7, p1
 
     .line 89
-    invoke-direct/range {v0 .. v5}, Lv72;-><init>(Landroid/app/Activity;Landroid/graphics/Bitmap;FFZ)V
-
     .line 90
+    invoke-virtual/range {v6 .. v15}, Lcom/chess/assistant/ChessAccessibilityService;->c1(Landroid/accessibilityservice/AccessibilityService$ScreenshotResult;IIZJLandroid/graphics/Rect;D)Ldu1;
+
     .line 91
     .line 92
-    invoke-virtual {v0, v6}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
-
     .line 93
+    move-result-object v0
+
     .line 94
+    if-nez v0, :cond_3
+
     .line 95
-    new-instance p1, Landroid/widget/FrameLayout$LayoutParams;
-
     .line 96
-    .line 97
-    const/4 v1, -0x1
+    sget-object v3, Lwq;->a:Lip2;
 
+    .line 97
     .line 98
-    invoke-direct {p1, v1, v1}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
+    iget-object v3, v1, Lqu;->a:Lcom/chess/assistant/ChessAccessibilityService;
 
     .line 99
     .line 100
-    .line 101
-    invoke-virtual {p0, v0, p1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+    const-string v4, "empty"
 
+    .line 101
     .line 102
+    invoke-static {v3, v4, v2}, Lwq;->a(Landroid/content/Context;Ljava/lang/String;Ljava/lang/Integer;)V
+
     .line 103
     .line 104
-    const/4 p0, 0x2
-
     .line 105
-    new-array p0, p0, [F
+    :cond_3
+    iget-object v3, v1, Lqu;->g:Liu1;
 
     .line 106
     .line 107
-    fill-array-data p0, :array_0
+    invoke-virtual {v3, v0}, Liu1;->a(Ldu1;)V
+    :try_end_4
+    .catch Ljava/lang/RuntimeException; {:try_start_4 .. :try_end_4} :catch_0
+    .catchall {:try_start_4 .. :try_end_4} :catchall_1
 
     .line 108
     .line 109
     .line 110
-    invoke-static {p0}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
+    goto :goto_3
 
     .line 111
+    :goto_2
+    :try_start_5
+    monitor-exit v4
+    :try_end_5
+    .catchall {:try_start_5 .. :try_end_5} :catchall_0
+
     .line 112
+    :try_start_6
+    throw v0
+    :try_end_6
+    .catch Ljava/lang/RuntimeException; {:try_start_6 .. :try_end_6} :catch_0
+    .catchall {:try_start_6 .. :try_end_6} :catchall_1
+
     .line 113
-    move-result-object p0
+    :catchall_0
+    move-exception v0
 
     .line 114
-    const-wide/16 v3, 0x47e
+    goto :goto_2
 
     .line 115
+    :catch_0
+    move-exception v0
+
     .line 116
-    invoke-virtual {p0, v3, v4}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+    :try_start_7
+    invoke-virtual {v0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
 
     .line 117
     .line 118
     .line 119
-    new-instance p1, Landroid/view/animation/PathInterpolator;
+    sget-object v0, Lwq;->a:Lip2;
 
     .line 120
     .line 121
-    const v1, 0x3f0ccccd    # 0.55f
+    iget-object v0, v1, Lqu;->a:Lcom/chess/assistant/ChessAccessibilityService;
 
     .line 122
     .line 123
-    .line 124
-    const v3, 0x3e4ccccd    # 0.2f
+    const-string v3, "unreadable"
 
+    .line 124
     .line 125
+    invoke-static {v0, v3, v2}, Lwq;->a(Landroid/content/Context;Ljava/lang/String;Ljava/lang/Integer;)V
+    :try_end_7
+    .catchall {:try_start_7 .. :try_end_7} :catchall_1
+
     .line 126
     .line 127
-    const/4 v4, 0x0
-
     .line 128
-    const/high16 v5, 0x3f800000    # 1.0f
+    :cond_4
+    :goto_3
+    invoke-static/range {p1 .. p1}, Ld1;->h(Landroid/accessibilityservice/AccessibilityService$ScreenshotResult;)Landroid/hardware/HardwareBuffer;
 
     .line 129
     .line 130
-    invoke-direct {p1, v1, v4, v3, v5}, Landroid/view/animation/PathInterpolator;-><init>(FFFF)V
-
     .line 131
-    .line 132
-    .line 133
-    invoke-virtual {p0, p1}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+    move-result-object v0
 
+    .line 132
+    invoke-virtual {v0}, Landroid/hardware/HardwareBuffer;->close()V
+
+    .line 133
     .line 134
     .line 135
+    iget-object v0, v1, Lqu;->a:Lcom/chess/assistant/ChessAccessibilityService;
+
     .line 136
-    new-instance p1, Lx10;
-
     .line 137
-    .line 138
-    const/4 v1, 0x5
+    iget-object v0, v0, Lcom/chess/assistant/ChessAccessibilityService;->c0:Lhu1;
 
+    .line 138
     .line 139
-    invoke-direct {p1, v0, v1}, Lx10;-><init>(Landroid/view/View;B)V
+    invoke-virtual {v0}, Lhu1;->a()V
 
     .line 140
     .line 141
     .line 142
-    invoke-virtual {p0, p1}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+    iget-object v0, v1, Lqu;->h:Ljava/util/concurrent/CountDownLatch;
 
     .line 143
     .line 144
-    .line 145
-    new-instance p1, Lgo0;
+    invoke-virtual {v0}, Ljava/util/concurrent/CountDownLatch;->countDown()V
 
+    .line 145
     .line 146
     .line 147
-    invoke-direct {p1, v0, v2}, Lgo0;-><init>(Lv72;Landroid/graphics/Bitmap;)V
+    return-void
 
     .line 148
-    .line 149
-    .line 150
-    invoke-virtual {p0, p1}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+    :catchall_1
+    move-exception v0
 
+    .line 149
+    invoke-static/range {p1 .. p1}, Ld1;->h(Landroid/accessibilityservice/AccessibilityService$ScreenshotResult;)Landroid/hardware/HardwareBuffer;
+
+    .line 150
     .line 151
     .line 152
+    move-result-object v2
+
     .line 153
-    invoke-virtual {p0}, Landroid/animation/ValueAnimator;->start()V
+    invoke-virtual {v2}, Landroid/hardware/HardwareBuffer;->close()V
 
     .line 154
     .line 155
     .line 156
-    return-void
+    iget-object v2, v1, Lqu;->a:Lcom/chess/assistant/ChessAccessibilityService;
 
     .line 157
-    :cond_5
-    invoke-virtual {v2}, Landroid/graphics/Bitmap;->recycle()V
-
     .line 158
+    iget-object v2, v2, Lcom/chess/assistant/ChessAccessibilityService;->c0:Lhu1;
+
     .line 159
     .line 160
-    return-void
+    invoke-virtual {v2}, Lhu1;->a()V
 
     .line 161
-    :array_0
-    .array-data 4
-        0x0
-        0x3f800000    # 1.0f
-    .end array-data
-.end method
+    .line 162
+    .line 163
+    iget-object v1, v1, Lqu;->h:Ljava/util/concurrent/CountDownLatch;
 
-.method public final onActivitySaveInstanceState(Landroid/app/Activity;Landroid/os/Bundle;)V
-    .locals 0
+    .line 164
+    .line 165
+    invoke-virtual {v1}, Ljava/util/concurrent/CountDownLatch;->countDown()V
 
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    .line 166
+    .line 167
+    .line 168
+    throw v0
 
-    .line 2
-    .line 3
-    .line 4
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    .line 169
+    :goto_4
+    :try_start_8
+    monitor-exit v2
+    :try_end_8
+    .catchall {:try_start_8 .. :try_end_8} :catchall_2
 
-    .line 5
-    .line 6
-    .line 7
-    return-void
-.end method
+    .line 170
+    throw v0
 
-.method public final onActivityStarted(Landroid/app/Activity;)V
-    .locals 1
+    .line 171
+    :catchall_2
+    move-exception v0
 
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    iget p1, p0, Lqu;->c:I
-
-    .line 5
-    .line 6
-    const/4 v0, 0x1
-
-    .line 7
-    add-int/2addr p1, v0
-
-    .line 8
-    iput p1, p0, Lqu;->c:I
-
-    .line 9
-    .line 10
-    sput-boolean v0, Lrn0;->h:Z
-
-    .line 11
-    .line 12
-    return-void
-.end method
-
-.method public final onActivityStopped(Landroid/app/Activity;)V
-    .locals 1
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    iget p1, p0, Lqu;->c:I
-
-    .line 5
-    .line 6
-    add-int/lit8 p1, p1, -0x1
-
-    .line 7
-    .line 8
-    const/4 v0, 0x0
-
-    .line 9
-    if-gez p1, :cond_0
-
-    .line 10
-    .line 11
-    move p1, v0
-
-    .line 12
-    :cond_0
-    iput p1, p0, Lqu;->c:I
-
-    .line 13
-    .line 14
-    if-nez p1, :cond_1
-
-    .line 15
-    .line 16
-    sput-boolean v0, Lrn0;->h:Z
-
-    .line 17
-    .line 18
-    :cond_1
-    return-void
+    .line 172
+    goto :goto_4
 .end method

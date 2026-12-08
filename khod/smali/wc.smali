@@ -1,28 +1,33 @@
-.class public interface abstract Lwc;
+.class public abstract Lwc;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# virtual methods
-.method public a()Ljava/util/Map;
-    .locals 0
+# static fields
+.field public static final a:Lmq1;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    sget-object p0, Ljb0;->c:Ljb0;
+    new-instance v0, Lmq1;
 
     .line 2
     .line 3
-    return-object p0
-.end method
+    const-string v1, "[a-z][a-z0-9_]{0,31}"
 
-.method public abstract b(Lorg/json/JSONObject;Ln40;)Lmu1;
-.end method
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Lmq1;-><init>(Ljava/lang/String;)V
 
-.method public abstract c()Lv5;
-.end method
+    .line 6
+    .line 7
+    .line 8
+    sput-object v0, Lwc;->a:Lmq1;
 
-.method public abstract d()I
-.end method
-
-.method public abstract getId()Ljava/lang/String;
+    .line 9
+    .line 10
+    return-void
 .end method

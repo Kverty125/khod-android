@@ -1,35 +1,29 @@
 package defpackage;
 
-import java.util.List;
+import android.graphics.Paint;
+import android.graphics.Typeface;
+import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class c51 {
-    public final char a;
-    public final List b;
+public abstract class c51 {
+    public static final Set a = zv1.e1("brilliant", "great", "best", "excellent", "good", "inaccuracy", "mistake", "missed", "blunder");
+    public static final Set b = zv1.e1("brilliant", "great", "inaccuracy", "mistake", "missed", "blunder");
+    public static final Paint c = new Paint(1);
+    public static final Paint d;
+    public static final Paint e;
 
-    public c51(char c, List list) {
-        list.getClass();
-        this.a = c;
-        this.b = list;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof c51)) {
-            return false;
-        }
-        c51 c51Var = (c51) obj;
-        return this.a == c51Var.a && yq0.a(this.b, c51Var.b);
-    }
-
-    public final int hashCode() {
-        return this.b.hashCode() + (Character.hashCode(this.a) * 31);
-    }
-
-    public final String toString() {
-        return "Sprite(piece=" + this.a + ", path=" + this.b + ")";
+    static {
+        Paint paint = new Paint(1);
+        paint.setStyle(Paint.Style.STROKE);
+        paint.setStrokeCap(Paint.Cap.ROUND);
+        paint.setStrokeJoin(Paint.Join.ROUND);
+        paint.setColor(-1);
+        d = paint;
+        Paint paint2 = new Paint(1);
+        paint2.setTypeface(Typeface.DEFAULT_BOLD);
+        paint2.setTextAlign(Paint.Align.CENTER);
+        paint2.setColor(-1);
+        e = paint2;
     }
 }

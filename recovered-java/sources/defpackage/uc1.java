@@ -1,117 +1,69 @@
 package defpackage;
 
-import android.net.Uri;
-import java.io.ByteArrayOutputStream;
-import java.io.InputStream;
+import android.view.View;
+import android.widget.AdapterView;
+import android.widget.Spinner;
+import java.util.ArrayList;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class uc1 extends f32 implements vk0 {
-    public final /* synthetic */ byte g;
-    public /* synthetic */ Object h;
-    public final /* synthetic */ bd1 ii;
-    public final /* synthetic */ Uri jj;
+public final class uc1 implements AdapterView.OnItemSelectedListener {
+    public final /* synthetic */ byte c = 1;
+    public final /* synthetic */ Spinner d;
+    public final /* synthetic */ gd1 e;
+    public final /* synthetic */ Object f;
+    public final /* synthetic */ Object g;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ uc1(bd1 bd1Var, Uri uri, s10 s10Var, byte b) {
-        super(2, s10Var);
-        this.g = b;
-        this.ii = bd1Var;
-        this.jj = uri;
+    public uc1(g81 g81Var, Spinner spinner, Spinner spinner2, gd1 gd1Var) {
+        this.f = g81Var;
+        this.d = spinner;
+        this.g = spinner2;
+        this.e = gd1Var;
     }
 
-    @Override // defpackage.vk0
-    public final Object g(Object obj, Object obj2) {
-        byte b = this.g;
-        zb2 zb2Var = zb2.a;
-        v20 v20Var = (v20) obj;
-        s10 s10Var = (s10) obj2;
-        switch (b) {
-            case 0:
-                break;
-        }
-        return ((uc1) jj(s10Var, v20Var)).kk(zb2Var);
+    private final void a(AdapterView adapterView) {
     }
 
-    @Override // defpackage.gd
-    public final s10 jj(s10 s10Var, Object obj) {
-        byte b = this.g;
-        Uri uri = this.jj;
-        bd1 bd1Var = this.ii;
-        switch (b) {
-            case 0:
-                uc1 uc1Var = new uc1(bd1Var, uri, s10Var, (byte) 0);
-                uc1Var.h = obj;
-                return uc1Var;
-            default:
-                uc1 uc1Var2 = new uc1(bd1Var, uri, s10Var, (byte) 1);
-                uc1Var2.h = obj;
-                return uc1Var2;
-        }
+    private final void b(AdapterView adapterView) {
     }
 
-    @Override // defpackage.gd
-    public final Object kk(Object obj) {
-        Object or1Var;
-        Object or1Var2;
-        byte b = this.g;
-        Uri uri = this.jj;
-        bd1 bd1Var = this.ii;
+    @Override // android.widget.AdapterView.OnItemSelectedListener
+    public final void onItemSelected(AdapterView adapterView, View view, int i, long j) {
+        byte b = this.c;
+        Object obj = this.f;
+        gd1 gd1Var = this.e;
+        Object obj2 = this.g;
+        Spinner spinner = this.d;
         switch (b) {
             case 0:
-                jk2.h3(obj);
-                try {
-                    InputStream inputStreamOpenInputStream = bd1Var.getContentResolver().openInputStream(uri);
-                    if (inputStreamOpenInputStream != null) {
-                        try {
-                            ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-                            byte[] bArr = new byte[8192];
-                            while (true) {
-                                int i = inputStreamOpenInputStream.read(bArr);
-                                if (i < 0) {
-                                    byte[] byteArray = byteArrayOutputStream.toByteArray();
-                                    inputStreamOpenInputStream.close();
-                                    if (byteArray != null) {
-                                        if (byteArray.length > 1048576) {
-                                            throw new IllegalArgumentException("Failed requirement.");
-                                        }
-                                        or1Var = new String(byteArray, xr.a);
-                                        return new pr1(or1Var);
-                                    }
-                                } else {
-                                    if (byteArrayOutputStream.size() + i > 1048576) {
-                                        throw new IllegalArgumentException("Failed requirement.");
-                                    }
-                                    byteArrayOutputStream.write(bArr, 0, i);
-                                }
-                            }
-                        } catch (Throwable th) {
-                            try {
-                                throw th;
-                            } catch (Throwable th2) {
-                                wr.h(inputStreamOpenInputStream, th);
-                                throw th2;
-                            }
-                        }
-                    }
-                    throw new IllegalStateException("No input");
-                } catch (Throwable th3) {
-                    or1Var = new or1(th3);
-                }
+                ((sk0) ((iq1) obj).c).h(Integer.valueOf(i));
+                gd1.h3((ArrayList) obj2, spinner, gd1Var);
                 break;
             default:
-                jk2.h3(obj);
-                try {
-                    yt1 yt1VarNn = v41.nn(bd1Var, uri);
-                    or1Var2 = yt1VarNn != null ? ks1.as(yt1VarNn) : null;
-                    break;
-                } catch (Throwable th4) {
-                    or1Var2 = new or1(th4);
+                Spinner spinner2 = (Spinner) obj2;
+                List list = h81.c;
+                g81 g81Var = (g81) obj;
+                String strA = null;
+                f81 f81Var = g81Var != null ? g81Var.a : null;
+                list.getClass();
+                if (i == list.indexOf(f81Var) && g81Var != null) {
+                    strA = g81Var.a();
                 }
-                if (or1Var2 instanceof or1) {
-                    return null;
-                }
-                return or1Var2;
+                gd1.g0(spinner, spinner2, gd1Var, strA);
+                break;
         }
+    }
+
+    @Override // android.widget.AdapterView.OnItemSelectedListener
+    public final void onNothingSelected(AdapterView adapterView) {
+        byte b = this.c;
+    }
+
+    public uc1(iq1 iq1Var, ArrayList arrayList, Spinner spinner, gd1 gd1Var) {
+        this.f = iq1Var;
+        this.g = arrayList;
+        this.d = spinner;
+        this.e = gd1Var;
     }
 }

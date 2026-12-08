@@ -1,145 +1,124 @@
-.class public final enum Lsj;
-.super Ljava/lang/Enum;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final Lsj;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# static fields
-.field public static final enum c:Lsj;
+# instance fields
+.field public final a:Lmj;
 
-.field public static final enum d:Lsj;
+.field public b:Ljava/lang/Process;
 
-.field public static final enum e:Lsj;
+.field public c:Ljava/io/BufferedWriter;
 
-.field public static final synthetic f:[Lsj;
+.field public final d:Ljava/util/concurrent/LinkedBlockingQueue;
+
+.field public final e:Ljava/util/HashSet;
+
+.field public final f:Ljava/util/HashMap;
+
+.field public g:Z
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 5
+.method public constructor <init>(Lmj;)V
+    .locals 1
 
     .line 1
-    new-instance v0, Lsj;
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    const-string v1, "PRIMARY"
-
     .line 4
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 5
-    const/4 v2, 0x0
-
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 7
+    iput-object p1, p0, Lsj;->a:Lmj;
+
     .line 8
     .line 9
-    sput-object v0, Lsj;->c:Lsj;
+    new-instance p1, Ljava/util/concurrent/LinkedBlockingQueue;
 
     .line 10
     .line 11
-    new-instance v1, Lsj;
+    const/16 v0, 0x1000
 
     .line 12
     .line 13
-    const-string v2, "NEUTRAL"
+    invoke-direct {p1, v0}, Ljava/util/concurrent/LinkedBlockingQueue;-><init>(I)V
 
     .line 14
     .line 15
-    const/4 v3, 0x1
-
     .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    iput-object p1, p0, Lsj;->d:Ljava/util/concurrent/LinkedBlockingQueue;
 
     .line 17
     .line 18
+    new-instance p1, Ljava/util/HashSet;
+
     .line 19
-    sput-object v1, Lsj;->d:Lsj;
-
     .line 20
-    .line 21
-    new-instance v2, Lsj;
+    invoke-direct {p1}, Ljava/util/HashSet;-><init>()V
 
+    .line 21
     .line 22
     .line 23
-    const-string v3, "TEXT"
+    iput-object p1, p0, Lsj;->e:Ljava/util/HashSet;
 
     .line 24
     .line 25
-    const/4 v4, 0x2
+    new-instance p1, Ljava/util/HashMap;
 
     .line 26
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 27
+    invoke-direct {p1}, Ljava/util/HashMap;-><init>()V
+
     .line 28
     .line 29
-    sput-object v2, Lsj;->e:Lsj;
-
     .line 30
+    iput-object p1, p0, Lsj;->f:Ljava/util/HashMap;
+
     .line 31
-    filled-new-array {v0, v1, v2}, [Lsj;
-
     .line 32
-    .line 33
-    .line 34
-    move-result-object v0
-
-    .line 35
-    sput-object v0, Lsj;->f:[Lsj;
-
-    .line 36
-    .line 37
-    invoke-static {v0}, Lr40;->qq([Ljava/lang/Enum;)Lhd0;
-
-    .line 38
-    .line 39
-    .line 40
     return-void
 .end method
 
-.method public static valueOf(Ljava/lang/String;)Lsj;
-    .locals 1
+
+# virtual methods
+.method public final a()Z
+    .locals 2
 
     .line 1
-    const-class v0, Lsj;
+    iget-object p0, p0, Lsj;->b:Ljava/lang/Process;
 
     .line 2
     .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    const/4 v0, 0x0
 
     .line 4
+    if-eqz p0, :cond_0
+
     .line 5
     .line 6
-    move-result-object p0
+    invoke-virtual {p0}, Ljava/lang/Process;->isAlive()Z
 
     .line 7
-    check-cast p0, Lsj;
-
     .line 8
     .line 9
-    return-object p0
-.end method
+    move-result p0
 
-.method public static values()[Lsj;
-    .locals 1
+    .line 10
+    const/4 v1, 0x1
 
-    .line 1
-    sget-object v0, Lsj;->f:[Lsj;
+    .line 11
+    if-ne p0, v1, :cond_0
 
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+    .line 12
+    .line 13
+    return v1
 
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    check-cast v0, [Lsj;
-
-    .line 8
-    .line 9
-    return-object v0
+    .line 14
+    :cond_0
+    return v0
 .end method

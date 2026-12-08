@@ -1,51 +1,56 @@
 package defpackage;
 
-import android.content.SharedPreferences;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.HashMap;
+import java.util.UUID;
 
-/* JADX WARN: Enum visitor error
-jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r0v1 x91[], still in use, count: 1, list:
-  (r0v1 x91[]) from 0x0050: CONSTRUCTOR (r0v1 x91[]) A[MD:(java.lang.Enum[]):void (m), WRAPPED] (LINE:81) call: hd0.<init>(java.lang.Enum[]):void type: CONSTRUCTOR
-    at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
-    at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
-    at jadx.core.utils.InsnRemover.lambda$unbindInsns$1(InsnRemover.java:101)
-    at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-    at jadx.core.utils.InsnRemover.unbindInsns(InsnRemover.java:100)
-    at jadx.core.utils.InsnRemover.removeAllAndUnbind(InsnRemover.java:257)
-    at jadx.core.dex.visitors.EnumVisitor.convertToEnum(EnumVisitor.java:187)
-    at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:102)
- */
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class x91 {
-    d("offlineHintsOn"),
-    e("offlinePositionAnalysisOn"),
-    f("offlineMoveReviewOn"),
-    g("offlineEngineLines"),
-    h("offlineMoveMarks"),
-    ii("offlineTeacherOn");
+    public long a;
+    public lw0 b;
+    public String c;
+    public boolean d;
+    public boolean e;
+    public final ArrayList f;
+    public final HashMap g;
 
-    public static final /* synthetic */ hd0 kk;
-    public final String c;
-
-    static {
-        kk = new hd0(x91VarArr);
+    public x91() {
+        String string = UUID.randomUUID().toString();
+        string.getClass();
+        this.c = string;
+        this.e = true;
+        this.f = new ArrayList();
+        this.g = new HashMap();
     }
 
-    public x91(String str) {
-        super(str, i);
-        this.c = str;
+    public static boolean b(l80 l80Var, l80 l80Var2) {
+        return l80Var.c == l80Var2.c && Arrays.equals(l80Var.b, l80Var2.b);
     }
 
-    public static x91 valueOf(String str) {
-        return (x91) Enum.valueOf(x91.class, str);
+    public final synchronized void a() {
+        this.a++;
+        this.b = null;
+        this.d = false;
+        this.e = true;
+        this.f.clear();
+        this.g.clear();
+        String string = UUID.randomUUID().toString();
+        string.getClass();
+        this.c = string;
     }
 
-    public static x91[] values() {
-        return (x91[]) jj.clone();
-    }
-
-    public final boolean a(SharedPreferences sharedPreferences) {
-        return sharedPreferences.getBoolean(this.c, this == h);
+    public final void c(l80 l80Var, boolean z) {
+        m80 m80Var = l80Var.a;
+        this.a++;
+        this.d = z || b(l80Var, s40.f2(m80Var));
+        this.e = true;
+        this.b = new lw0(l80Var.f(), m80Var);
+        this.f.clear();
+        this.g.clear();
+        String string = UUID.randomUUID().toString();
+        string.getClass();
+        this.c = string;
     }
 }

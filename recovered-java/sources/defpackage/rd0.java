@@ -1,21 +1,24 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class rd0 extends sd0 {
-    public final Runnable e;
+public final class rd0 extends td0 {
+    public final hn e;
+    public final /* synthetic */ vd0 f;
 
-    public rd0(Runnable runnable, long j) {
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public rd0(vd0 vd0Var, long j, hn hnVar) {
         super(j);
-        this.e = runnable;
+        this.f = vd0Var;
+        this.e = hnVar;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        this.e.run();
+        this.e.a3(this.f);
     }
 
-    @Override // defpackage.sd0
+    @Override // defpackage.td0
     public final String toString() {
         return super.toString() + this.e;
     }

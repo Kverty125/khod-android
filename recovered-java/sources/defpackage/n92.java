@@ -1,19 +1,21 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import android.view.ViewGroup;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class n92 implements q92 {
-    public static final n92 a = new n92();
+public final class n92 extends ViewGroup.MarginLayoutParams {
+    public int a;
+    public byte b;
 
-    public final boolean equals(Object obj) {
-        return this == obj || (obj instanceof n92);
+    public n92(n92 n92Var) {
+        super((ViewGroup.MarginLayoutParams) n92Var);
+        this.a = 0;
+        this.a = n92Var.a;
     }
 
-    public final int hashCode() {
-        return -151911269;
-    }
-
-    public final String toString() {
-        return "Invalid";
+    public n92(ViewGroup.LayoutParams layoutParams) {
+        super(layoutParams);
+        this.a = 0;
     }
 }

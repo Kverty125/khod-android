@@ -1,91 +1,94 @@
-.class public final Loo1;
-.super Landroid/graphics/drawable/ColorDrawable;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final synthetic Loo1;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
 
 
 # instance fields
-.field public final synthetic a:Landroid/content/Context;
+.field public final synthetic c:Lyi;
+
+.field public final synthetic d:I
+
+.field public final synthetic e:I
+
+.field public final synthetic f:Lsk0;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;I)V
+.method public synthetic constructor <init>(Lyi;IILsk0;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Loo1;->a:Landroid/content/Context;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, Landroid/graphics/drawable/ColorDrawable;-><init>(I)V
-
     .line 4
+    iput-object p1, p0, Loo1;->c:Lyi;
+
     .line 5
     .line 6
+    iput p2, p0, Loo1;->d:I
+
+    .line 7
+    .line 8
+    iput p3, p0, Loo1;->e:I
+
+    .line 9
+    .line 10
+    iput-object p4, p0, Loo1;->f:Lsk0;
+
+    .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final getIntrinsicHeight()I
+.method public final onClick(Landroid/view/View;)V
     .locals 1
 
     .line 1
-    iget-object p0, p0, Loo1;->a:Landroid/content/Context;
+    iget-object p1, p0, Loo1;->c:Lyi;
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {p1}, Lp5;->dismiss()V
 
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    iget p1, p0, Loo1;->d:I
 
     .line 7
     .line 8
-    .line 9
-    move-result-object p0
+    iget v0, p0, Loo1;->e:I
 
+    .line 9
     .line 10
-    invoke-virtual {p0}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+    if-eq p1, v0, :cond_0
 
     .line 11
     .line 12
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
     .line 13
-    move-result-object p0
-
     .line 14
-    iget p0, p0, Landroid/util/DisplayMetrics;->density:F
-
     .line 15
+    move-result-object p1
+
     .line 16
-    const/high16 v0, 0x3f800000    # 1.0f
+    iget-object p0, p0, Loo1;->f:Lsk0;
 
     .line 17
     .line 18
-    mul-float/2addr v0, p0
+    invoke-interface {p0, p1}, Lsk0;->h(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 19
-    const/high16 p0, 0x3f000000    # 0.5f
-
     .line 20
     .line 21
-    add-float/2addr v0, p0
-
-    .line 22
-    float-to-int p0, v0
-
-    .line 23
-    const/4 v0, 0x1
-
-    .line 24
-    if-ge p0, v0, :cond_0
-
-    .line 25
-    .line 26
-    return v0
-
-    .line 27
     :cond_0
-    return p0
+    return-void
 .end method

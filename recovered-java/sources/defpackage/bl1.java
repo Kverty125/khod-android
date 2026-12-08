@@ -1,37 +1,43 @@
 package defpackage;
 
-import java.util.Locale;
+import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class bl1 {
-    public final py1 a;
-    public final py1 b;
+    public final String a;
+    public final int b;
+    public final ArrayList c;
+    public final int d;
+    public final ArrayList e;
+    public final long f;
 
-    public bl1(py1 py1Var, py1 py1Var2) {
-        this.a = py1Var;
-        this.b = py1Var2;
+    public bl1(String str, String str2, int i, ArrayList arrayList, int i2, ArrayList arrayList2, long j) {
+        this.a = str2;
+        this.b = i;
+        this.c = arrayList;
+        this.d = i2;
+        this.e = arrayList2;
+        this.f = j;
     }
 
-    public final String a() {
-        String string = this.a.toString();
-        Locale locale = Locale.ROOT;
-        String lowerCase = string.toLowerCase(locale);
-        lowerCase.getClass();
-        String lowerCase2 = this.b.toString().toLowerCase(locale);
-        lowerCase2.getClass();
-        return lowerCase.concat(lowerCase2);
+    public final el1 a() {
+        return (el1) uy.or(this.c);
     }
 
-    public final boolean equals(Object obj) {
-        if (!(obj instanceof bl1)) {
-            return false;
+    public final zk1 b() {
+        Object obj;
+        ArrayList arrayList = this.e;
+        int size = arrayList.size();
+        int i = 0;
+        while (i < size) {
+            obj = arrayList.get(i);
+            i++;
+            if (zq0.a(((zk1) obj).a, a().a)) {
+                return (zk1) obj;
+            }
         }
-        bl1 bl1Var = (bl1) obj;
-        return bl1Var.a == this.a && bl1Var.b == this.b;
-    }
-
-    public final int hashCode() {
-        return this.b.hashCode() + (this.a.hashCode() * 31);
+        obj = null;
+        return (zk1) obj;
     }
 }

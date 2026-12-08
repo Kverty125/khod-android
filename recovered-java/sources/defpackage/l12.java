@@ -1,106 +1,229 @@
 package defpackage;
 
-import com.aero.khod.R;
-import com.chess.assistant.play.StudyTreeActivity;
 import java.util.ArrayList;
+import java.util.Collection;
 import java.util.Iterator;
 import java.util.List;
-import java.util.Locale;
+import java.util.Map;
+import java.util.UUID;
+import org.json.JSONArray;
+import org.json.JSONException;
+import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class l12 extends f32 implements vk0 {
-    public boolean g;
-    public final /* synthetic */ StudyTreeActivity h;
-    public final /* synthetic */ List ii;
-    public final /* synthetic */ kw0 jj;
-    public final /* synthetic */ int kk;
-    public final /* synthetic */ boolean ll;
+public final class l12 {
+    public static final k12 b = new k12();
+    public final List a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public l12(StudyTreeActivity studyTreeActivity, List list, kw0 kw0Var, int i, boolean z, s10 s10Var) {
-        super(2, s10Var);
-        this.h = studyTreeActivity;
-        this.ii = list;
-        this.jj = kw0Var;
-        this.kk = i;
-        this.ll = z;
+    public /* synthetic */ l12() {
+        this(jb0.c);
     }
 
-    @Override // defpackage.vk0
-    public final Object g(Object obj, Object obj2) {
-        return ((l12) jj((s10) obj2, (v20) obj)).kk(zb2.a);
+    public static dh1 b(l12 l12Var, String str, long j) {
+        String string = UUID.randomUUID().toString();
+        string.getClass();
+        l12Var.getClass();
+        cp1 cp1VarC = l12Var.c(str);
+        if (cp1VarC == null) {
+            throw new up0("Unknown activity");
+        }
+        int i = cp1VarC.f;
+        y yVar = cp1VarC.a;
+        String str2 = cp1VarC.d;
+        if (str2 == null) {
+            throw new up0("Say your name first");
+        }
+        String str3 = yVar.a;
+        String str4 = (String) yVar.g.a();
+        m9 m9Var = cp1VarC.b;
+        String str5 = m9Var != null ? m9Var.a : null;
+        int i2 = i + 1;
+        List list = yVar.c;
+        ArrayList arrayList = new ArrayList(wy.j1(list, 10));
+        Iterator it = list.iterator();
+        while (it.hasNext()) {
+            arrayList.add(cp1VarC.b(((k0) it.next()).a));
+        }
+        return new dh1(l12Var.h(cp1.a(cp1VarC, null, null, i2, 31)), en2.jj("result", j, ao2.f1(new p0(string, str3, str4, str5, str2, i2, j, arrayList))));
     }
 
-    @Override // defpackage.gd
-    public final s10 jj(s10 s10Var, Object obj) {
-        return new l12(this.h, this.ii, this.jj, this.kk, this.ll, s10Var);
+    public static dh1 d(l12 l12Var, String str, long j) {
+        List list = l12Var.a;
+        iy iyVarH = en2.h(str);
+        gy gyVar = iyVarH instanceof gy ? (gy) iyVarH : null;
+        if (gyVar == null) {
+            throw new ey(pg0.e, "This is a result, not an activity");
+        }
+        y yVar = gyVar.a;
+        cp1 cp1VarC = l12Var.c(yVar.a);
+        if (cp1VarC != null) {
+            if (zq0.a((String) cp1VarC.a.g.a(), (String) yVar.g.a())) {
+                return new dh1(l12Var, qp0.d);
+            }
+            throw new up0("The activity changed since it was imported");
+        }
+        if (list.size() >= 300) {
+            throw new vp0("Too many activities");
+        }
+        m9 m9Var = gyVar.b;
+        l12 l12Var2 = new l12(uy.s(list, new cp1(yVar, m9Var, j, m9Var != null ? m9Var.b : null, kb0.c, 0)));
+        byte[] bytes = l12Var2.a().getBytes(zr.a);
+        bytes.getClass();
+        if (bytes.length <= 6291456) {
+            return new dh1(l12Var2, qp0.c);
+        }
+        throw new vp0("The inbox is full");
     }
 
-    @Override // defpackage.gd
-    public final Object kk(Object obj) throws Throwable {
+    public final String a() throws JSONException {
+        JSONObject jSONObjectPut = new JSONObject().put("format", 1);
+        List<cp1> list = this.a;
+        ArrayList arrayList = new ArrayList(wy.j1(list, 10));
+        for (cp1 cp1Var : list) {
+            JSONObject jSONObjectPut2 = new JSONObject().put("activity", ao2.b(cp1Var.a, cp1Var.b)).put("receivedAt", cp1Var.c).put("exported", cp1Var.f);
+            Collection collectionValues = cp1Var.e.values();
+            ArrayList arrayList2 = new ArrayList(wy.j1(collectionValues, 10));
+            Iterator it = collectionValues.iterator();
+            while (it.hasNext()) {
+                arrayList2.add(ao2.a1((ir0) it.next()));
+            }
+            JSONObject jSONObjectPut3 = jSONObjectPut2.put("progress", new JSONArray((Collection) arrayList2));
+            String str = cp1Var.d;
+            if (str != null) {
+                jSONObjectPut3.put("studentName", str);
+            }
+            arrayList.add(jSONObjectPut3);
+        }
+        String string = jSONObjectPut.put("received", new JSONArray((Collection) arrayList)).toString();
+        string.getClass();
+        return string;
+    }
+
+    public final cp1 c(String str) {
         Object next;
-        String str;
-        String lowerCase;
-        boolean z = this.g;
-        kw0 kw0Var = this.jj;
-        StudyTreeActivity studyTreeActivity = this.h;
-        if (!z) {
-            jk2.h3(obj);
-            j50 j50Var = y60.a;
-            gz gzVar = new gz(kw0Var, studyTreeActivity, this.kk, this.ll, (s10) null);
-            this.g = true;
-            obj = wr.e3(j50Var, gzVar, this);
-            w20 w20Var = w20.c;
-            if (obj == w20Var) {
-                return w20Var;
+        str.getClass();
+        Iterator it = this.a.iterator();
+        while (it.hasNext()) {
+            next = it.next();
+            if (((cp1) next).a.a.equals(str)) {
+                return (cp1) next;
             }
-        } else {
-            if (!z) {
-                m40.f("call to 'resume' before 'invoke' with coroutine");
-                return null;
-            }
-            jk2.h3(obj);
         }
-        List<String> list = (List) obj;
-        studyTreeActivity.d0 = false;
-        boolean zIsDestroyed = studyTreeActivity.isDestroyed();
-        zb2 zb2Var = zb2.a;
-        if (!zIsDestroyed && yq0.a(studyTreeActivity.b0, this.ii)) {
-            kw0 kw0VarZz = studyTreeActivity.zz(studyTreeActivity.b0);
-            ArrayList arrayList = new ArrayList();
-            for (String str2 : list) {
-                Iterator it = kw0VarZz.e().iterator();
-                do {
-                    if (!it.hasNext()) {
-                        next = null;
-                        break;
-                    }
-                    next = it.next();
-                    str = ((lw0) next).a;
-                    lowerCase = str2.toLowerCase(Locale.ROOT);
-                    lowerCase.getClass();
-                } while (!yq0.a(str, lowerCase));
-                lw0 lw0Var = (lw0) next;
-                if (lw0Var == null) {
-                    break;
+        next = null;
+        return (cp1) next;
+    }
+
+    public final l12 e(String str, String str2) {
+        str2.getClass();
+        cp1 cp1VarC = c(str);
+        if (cp1VarC == null) {
+            throw new up0("Unknown activity");
+        }
+        k0 k0VarA = cp1VarC.a.a(str2);
+        if (k0VarA == null) {
+            throw new up0("Unknown item");
+        }
+        if (!k0VarA.g.isEmpty()) {
+            n40.qq("A checked item is done by answering it");
+            return null;
+        }
+        Map map = cp1VarC.e;
+        ir0 ir0VarB = cp1VarC.b(str2);
+        String str3 = ir0VarB.a;
+        int i = ir0VarB.c;
+        int i2 = ir0VarB.d;
+        boolean z = ir0VarB.e;
+        str3.getClass();
+        return h(cp1.a(cp1VarC, null, b11.h3(map, new dh1(str2, new ir0(str3, true, i, i2, z))), 0, 47));
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        return (obj instanceof l12) && zq0.a(this.a, ((l12) obj).a);
+    }
+
+    public final l12 f(String str, kr0 kr0Var) {
+        str.getClass();
+        kr0Var.getClass();
+        String str2 = kr0Var.a.a;
+        cp1 cp1VarC = c(str);
+        if (cp1VarC == null) {
+            throw new up0("Unknown activity");
+        }
+        if (cp1VarC.a.a(str2) == null) {
+            n40.qq("Failed requirement.");
+            return null;
+        }
+        ir0 ir0VarB = cp1VarC.b(str2);
+        if (ir0VarB.b) {
+            return this;
+        }
+        boolean zA = kr0Var.a();
+        int i = kr0Var.d;
+        int i2 = kr0Var.e;
+        boolean z = kr0Var.f;
+        str2.getClass();
+        if (!k0.ll.e(str2)) {
+            n40.qq("Failed requirement.");
+            return null;
+        }
+        if (i < 0 || i >= 10001 || i2 < 0 || i2 >= 10001) {
+            n40.qq("Failed requirement.");
+            return null;
+        }
+        int i3 = ir0VarB.c + i;
+        if (i3 > 10000) {
+            i3 = 10000;
+        }
+        int i4 = ir0VarB.d + i2;
+        return h(cp1.a(cp1VarC, null, b11.h3(cp1VarC.e, new dh1(str2, new ir0(str2, zA, i3, i4 > 10000 ? 10000 : i4, ir0VarB.e || z))), 0, 47));
+    }
+
+    public final l12 g(String str, String str2) {
+        str2.getClass();
+        cp1 cp1VarC = c(str);
+        if (cp1VarC == null) {
+            throw new up0("Unknown activity");
+        }
+        if (cp1VarC.b != null) {
+            throw new up0("The teacher already named you in this file");
+        }
+        int length = u02.K(str2).toString().length();
+        if (1 <= length && length < 41) {
+            for (int i = 0; i < str2.length(); i++) {
+                if (!Character.isISOControl(str2.charAt(i))) {
                 }
-                String str3 = lw0Var.a;
-                arrayList.add(new yg1(str3, lw0Var.c));
-                kw0VarZz.g(str3);
             }
-            studyTreeActivity.a0();
-            if (arrayList.isEmpty()) {
-                studyTreeActivity.b0(R.string.native_failed);
-                return zb2Var;
-            }
-            v1 v1Var = new v1(studyTreeActivity);
-            v1Var.mm(R.string.tree_engine);
-            ((r1) v1Var.b).f = fy1.mm(ty.as(arrayList, " ", null, null, new jv1((byte) 8), 30), "\n\n", studyTreeActivity.getString(kw0Var instanceof dw0 ? R.string.tree_engine_chess : R.string.tree_engine_draughts));
-            v1Var.ll(R.string.tree_engine_add, new bi(studyTreeActivity, arrayList, (byte) 14));
-            v1Var.jj(R.string.native_cancel, null);
-            v1Var.nn();
+            return h(cp1.a(cp1VarC, u02.K(str2).toString(), null, 0, 55));
         }
-        return zb2Var;
+        n40.qq("Bad name");
+        return null;
+    }
+
+    public final l12 h(cp1 cp1Var) {
+        List<cp1> list = this.a;
+        ArrayList arrayList = new ArrayList(wy.j1(list, 10));
+        for (cp1 cp1Var2 : list) {
+            if (cp1Var2.a.a.equals(cp1Var.a.a)) {
+                cp1Var2 = cp1Var;
+            }
+            arrayList.add(cp1Var2);
+        }
+        return new l12(arrayList);
+    }
+
+    public final int hashCode() {
+        return this.a.hashCode();
+    }
+
+    public final String toString() {
+        return "StudentInbox(received=" + this.a + ")";
+    }
+
+    public l12(List list) {
+        this.a = list;
     }
 }

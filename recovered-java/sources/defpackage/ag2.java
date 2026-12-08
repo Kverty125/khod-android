@@ -1,58 +1,71 @@
 package defpackage;
 
-import android.animation.ValueAnimator;
-import android.os.Build;
-import android.view.View;
-import android.view.animation.PathInterpolator;
-import java.util.Collections;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ag2 implements ValueAnimator.AnimatorUpdateListener {
-    public final /* synthetic */ gg2 a;
-    public final /* synthetic */ xg2 b;
-    public final /* synthetic */ xg2 c;
-    public final /* synthetic */ int d;
-    public final /* synthetic */ View e;
+public final class ag2 {
+    public static final ag2 kk;
+    public final float a;
+    public final float b;
+    public final float c;
+    public final float d;
+    public final float e;
+    public final float f;
+    public final float[] g;
+    public final float h;
+    public final float ii;
+    public final float jj;
 
-    public ag2(gg2 gg2Var, xg2 xg2Var, xg2 xg2Var2, int i, View view) {
-        this.a = gg2Var;
-        this.b = xg2Var;
-        this.c = xg2Var2;
-        this.d = i;
-        this.e = view;
+    static {
+        float[] fArr = yq0.c;
+        float fD3 = (float) ((((double) yq0.d3()) * 63.66197723675813d) / 100.0d);
+        float[][] fArr2 = yq0.a;
+        float f = fArr[0];
+        float[] fArr3 = fArr2[0];
+        float f2 = fArr3[0] * f;
+        float f3 = fArr[1];
+        float f4 = (fArr3[1] * f3) + f2;
+        float f5 = fArr[2];
+        float f6 = (fArr3[2] * f5) + f4;
+        float[] fArr4 = fArr2[1];
+        float f7 = (fArr4[2] * f5) + (fArr4[1] * f3) + (fArr4[0] * f);
+        float[] fArr5 = fArr2[2];
+        float f8 = (f5 * fArr5[2]) + (f3 * fArr5[1]) + (f * fArr5[0]);
+        float fExp = (1.0f - (((float) Math.exp(((-fD3) - 42.0f) / 92.0f)) * 0.2777778f)) * 1.0f;
+        double d = fExp;
+        if (d > 1.0d) {
+            fExp = 1.0f;
+        } else if (d < 0.0d) {
+            fExp = 0.0f;
+        }
+        float[] fArr6 = {(((100.0f / f6) * fExp) + 1.0f) - fExp, (((100.0f / f7) * fExp) + 1.0f) - fExp, (((100.0f / f8) * fExp) + 1.0f) - fExp};
+        float f9 = 1.0f / ((5.0f * fD3) + 1.0f);
+        float f10 = f9 * f9 * f9 * f9;
+        float f11 = 1.0f - f10;
+        float fCbrt = (0.1f * f11 * f11 * ((float) Math.cbrt(((double) fD3) * 5.0d))) + (f10 * fD3);
+        float fD4 = yq0.d3() / fArr[1];
+        double d2 = fD4;
+        float fSqrt = ((float) Math.sqrt(d2)) + 1.48f;
+        float fPow = 0.725f / ((float) Math.pow(d2, 0.2d));
+        float[] fArr7 = {(float) Math.pow(((double) ((fArr6[0] * fCbrt) * f6)) / 100.0d, 0.42d), (float) Math.pow(((double) ((fArr6[1] * fCbrt) * f7)) / 100.0d, 0.42d), (float) Math.pow(((double) ((fArr6[2] * fCbrt) * f8)) / 100.0d, 0.42d)};
+        float f12 = fArr7[0];
+        float f13 = (f12 * 400.0f) / (f12 + 27.13f);
+        float f14 = fArr7[1];
+        float f15 = (f14 * 400.0f) / (f14 + 27.13f);
+        float f16 = fArr7[2];
+        float[] fArr8 = {f13, f15, (400.0f * f16) / (f16 + 27.13f)};
+        kk = new ag2(fD4, ((fArr8[2] * 0.05f) + (fArr8[0] * 2.0f) + fArr8[1]) * fPow, fPow, fPow, 0.69f, 1.0f, fArr6, fCbrt, (float) Math.pow(fCbrt, 0.25d), fSqrt);
     }
 
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-        mg2 jg2Var;
-        float animatedFraction = valueAnimator.getAnimatedFraction();
-        gg2 gg2Var = this.a;
-        fg2 fg2Var = gg2Var.a;
-        fg2Var.e(animatedFraction);
-        float fC = fg2Var.c();
-        PathInterpolator pathInterpolator = cg2.e;
-        int i = Build.VERSION.SDK_INT;
-        xg2 xg2Var = this.b;
-        if (i >= 34) {
-            jg2Var = new lg2(xg2Var);
-        } else if (i >= 30) {
-            jg2Var = new kg2(xg2Var);
-        } else {
-            jg2Var = i >= 29 ? new jg2(xg2Var) : new hg2(xg2Var);
-        }
-        for (int i2 = 1; i2 <= 512; i2 <<= 1) {
-            int i3 = this.d & i2;
-            ug2 ug2Var = xg2Var.a;
-            if (i3 == 0) {
-                jg2Var.c(i2, ug2Var.f(i2));
-            } else {
-                lq0 lq0VarF = ug2Var.f(i2);
-                lq0 lq0VarF2 = this.c.a.f(i2);
-                float f = 1.0f - fC;
-                jg2Var.c(i2, xg2.e(lq0VarF, (int) (((double) ((lq0VarF.a - lq0VarF2.a) * f)) + 0.5d), (int) (((double) ((lq0VarF.b - lq0VarF2.b) * f)) + 0.5d), (int) (((double) ((lq0VarF.c - lq0VarF2.c) * f)) + 0.5d), (int) (((double) ((lq0VarF.d - lq0VarF2.d) * f)) + 0.5d)));
-            }
-        }
-        cg2.h(this.e, jg2Var.b(), Collections.singletonList(gg2Var));
+    public ag2(float f, float f2, float f3, float f4, float f5, float f6, float[] fArr, float f7, float f8, float f9) {
+        this.f = f;
+        this.a = f2;
+        this.b = f3;
+        this.c = f4;
+        this.d = f5;
+        this.e = f6;
+        this.g = fArr;
+        this.h = f7;
+        this.ii = f8;
+        this.jj = f9;
     }
 }

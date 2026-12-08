@@ -1,16 +1,16 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class i3 {
     public final String a;
-    public final kt0 b;
+    public final nt0 b;
     public final String c;
 
-    public i3(String str, kt0 kt0Var, String str2) {
+    public i3(String str, nt0 nt0Var, String str2) {
         str.getClass();
         this.a = str;
-        this.b = kt0Var;
+        this.b = nt0Var;
         this.c = str2;
     }
 
@@ -22,7 +22,7 @@ public final class i3 {
             return false;
         }
         i3 i3Var = (i3) obj;
-        return yq0.a(this.a, i3Var.a) && this.b.equals(i3Var.b) && yq0.a(this.c, i3Var.c);
+        return zq0.a(this.a, i3Var.a) && this.b.equals(i3Var.b) && zq0.a(this.c, i3Var.c);
     }
 
     public final int hashCode() {
@@ -37,6 +37,6 @@ public final class i3 {
         sb.append(", box=");
         sb.append(this.b);
         sb.append(", id=");
-        return fy1.pp(sb, this.c, ")");
+        return ty1.pp(sb, this.c, ")");
     }
 }

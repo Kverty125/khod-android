@@ -1,30 +1,39 @@
 package defpackage;
 
-import android.content.ComponentName;
-import android.content.Context;
+import android.graphics.RectF;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class vg1 {
-    static {
-        xx0.d("PackageManagerHelper");
+public final class vg1 {
+    public final RectF a;
+    public final t82 b;
+    public final boolean c;
+    public final boolean d;
+
+    public vg1(RectF rectF, t82 t82Var, boolean z, boolean z2) {
+        t82Var.getClass();
+        this.a = rectF;
+        this.b = t82Var;
+        this.c = z;
+        this.d = z2;
     }
 
-    public static void a(Context context, Class cls, boolean z) {
-        try {
-            int componentEnabledSetting = context.getPackageManager().getComponentEnabledSetting(new ComponentName(context, cls.getName()));
-            boolean z2 = false;
-            if (componentEnabledSetting != 0 && componentEnabledSetting == 1) {
-                z2 = true;
-            }
-            if (z == z2) {
-                xx0.c().getClass();
-            } else {
-                context.getPackageManager().setComponentEnabledSetting(new ComponentName(context, cls.getName()), z ? 1 : 2, 1);
-                xx0.c().getClass();
-            }
-        } catch (Exception unused) {
-            xx0.c().getClass();
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (!(obj instanceof vg1)) {
+            return false;
+        }
+        vg1 vg1Var = (vg1) obj;
+        return this.a.equals(vg1Var.a) && this.b == vg1Var.b && this.c == vg1Var.c && this.d == vg1Var.d;
+    }
+
+    public final int hashCode() {
+        return Boolean.hashCode(this.d) + ty1.e((this.b.hashCode() + (this.a.hashCode() * 31)) * 31, 31, this.c);
+    }
+
+    public final String toString() {
+        return "ThreatOutline(cell=" + this.a + ", kind=" + this.b + ", shield=" + this.c + ", outline=" + this.d + ")";
     }
 }

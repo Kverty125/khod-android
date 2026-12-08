@@ -1,34 +1,32 @@
 package defpackage;
 
-import java.util.List;
-import java.util.Set;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class en0 {
-    public final zv0 a;
-    public final List b;
-    public final ph c;
-    public final Set d;
-    public final Boolean e;
-    public final byte[] f;
-    public final lq g;
-    public final int h;
-    public final float ii;
-    public final dn0 jj;
-    public final yw kk;
+    public static final en0 c;
+    public static final en0 d;
+    public static final en0 e;
+    public static final /* synthetic */ en0[] f;
 
-    public en0(zv0 zv0Var, List list, ph phVar, Set set, Boolean bool, byte[] bArr, lq lqVar, int i, float f, dn0 dn0Var, yw ywVar) {
-        this.a = zv0Var;
-        this.b = list;
-        this.c = phVar;
-        this.d = set;
-        this.e = bool;
-        this.f = bArr;
-        this.g = lqVar;
-        this.h = i;
-        this.ii = f;
-        this.jj = dn0Var;
-        this.kk = ywVar;
+    static {
+        en0 en0Var = new en0("NO_BOARD", 0);
+        c = en0Var;
+        en0 en0Var2 = new en0("UNCERTAIN", 1);
+        d = en0Var2;
+        en0 en0Var3 = new en0("READ", 2);
+        e = en0Var3;
+        en0[] en0VarArr = {en0Var, en0Var2, en0Var3};
+        f = en0VarArr;
+        s40.qq(en0VarArr);
+    }
+
+    public static en0 valueOf(String str) {
+        return (en0) Enum.valueOf(en0.class, str);
+    }
+
+    public static en0[] values() {
+        return (en0[]) f.clone();
     }
 }

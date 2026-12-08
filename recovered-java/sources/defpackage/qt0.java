@@ -1,20 +1,19 @@
 package defpackage;
 
-import java.util.List;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class qt0 {
-    public final List a;
+    public final nt0 a;
     public final String b;
-    public final int c;
+    public final boolean c;
     public final boolean d;
 
-    public qt0(List list, String str, int i, boolean z) {
-        this.a = list;
+    public qt0(nt0 nt0Var, String str, boolean z, boolean z2) {
+        str.getClass();
+        this.a = nt0Var;
         this.b = str;
-        this.c = i;
-        this.d = z;
+        this.c = z;
+        this.d = z2;
     }
 
     public final boolean equals(Object obj) {
@@ -25,16 +24,14 @@ public final class qt0 {
             return false;
         }
         qt0 qt0Var = (qt0) obj;
-        return this.a.equals(qt0Var.a) && yq0.a(this.b, qt0Var.b) && this.c == qt0Var.c && this.d == qt0Var.d;
+        return this.a.equals(qt0Var.a) && zq0.a(this.b, qt0Var.b) && this.c == qt0Var.c && this.d == qt0Var.d;
     }
 
     public final int hashCode() {
-        int iHashCode = this.a.hashCode() * 31;
-        String str = this.b;
-        return Boolean.hashCode(this.d) + uj0.d(this.c, (iHashCode + (str == null ? 0 : str.hashCode())) * 31, 31);
+        return Boolean.hashCode(this.d) + ty1.e(vj0.f(this.a.hashCode() * 31, 31, this.b), 31, this.c);
     }
 
     public final String toString() {
-        return "Update(numbered=" + this.a + ", reset=" + this.b + ", takenBack=" + this.c + ", incoherent=" + this.d + ")";
+        return "Node(box=" + this.a + ", label=" + this.b + ", scrollForward=" + this.c + ", scrollBackward=" + this.d + ")";
     }
 }

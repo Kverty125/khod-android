@@ -1,11 +1,36 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
-/* JADX INFO: loaded from: classes.dex */
-public interface bp2 {
-    public static final /* synthetic */ int b = 0;
+import java.util.Objects;
 
-    static {
-        io2.a(3, new Object[]{"com.android.vending.billing.PURCHASES_UPDATED", js2.e, "com.android.vending.billing.LOCAL_BROADCAST_PURCHASES_UPDATED", js2.f, "com.android.vending.billing.ALTERNATIVE_BILLING", js2.g}, null);
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
+/* JADX INFO: loaded from: classes.dex */
+public final class bp2 extends no2 {
+    public final transient Object[] e;
+    public final transient boolean f;
+    public final transient int g;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public bp2(Object[] objArr, int i, int i2) {
+        this.e = objArr;
+        this.f = i;
+        this.g = i2;
+    }
+
+    @Override // defpackage.io2
+    public final boolean f() {
+        return true;
+    }
+
+    @Override // java.util.List
+    public final Object get(int i) {
+        yr.g1(i, this.g);
+        Object obj = this.e[(i << 1) + (this.f ? 1 : 0)];
+        Objects.requireNonNull(obj);
+        return obj;
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final int size() {
+        return this.g;
     }
 }

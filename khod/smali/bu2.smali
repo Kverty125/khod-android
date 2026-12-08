@@ -1,683 +1,326 @@
 .class public final Lbu2;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Lxs2;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final a:Ljava/lang/Object;
+.field public final synthetic d:B
 
-.field public final b:Lv70;
-
-.field public c:Z
-
-.field public volatile d:Z
-
-.field public e:Ljava/lang/Object;
-
-.field public f:Ljava/lang/Exception;
+.field public final synthetic e:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 2
+.method public synthetic constructor <init>(Ljava/lang/Object;B)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p2, p0, Lbu2;->d:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lbu2;->e:Ljava/lang/Object;
+
     .line 4
-    new-instance v0, Ljava/lang/Object;
-
     .line 5
-    .line 6
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Lxs2;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    .line 9
-    iput-object v0, p0, Lbu2;->a:Ljava/lang/Object;
-
-    .line 10
-    .line 11
-    new-instance v0, Lv70;
-
-    .line 12
-    .line 13
-    const/4 v1, 0x6
-
-    .line 14
-    invoke-direct {v0, v1}, Lv70;-><init>(B)V
-
-    .line 15
-    .line 16
-    .line 17
-    iput-object v0, p0, Lbu2;->b:Lv70;
-
-    .line 18
-    .line 19
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Lqd1;)V
-    .locals 2
+.method public final a()V
+    .locals 6
 
     .line 1
-    sget-object v0, La52;->a:Lbr1;
+    iget-byte v0, p0, Lbu2;->d:B
 
     .line 2
     .line 3
-    new-instance v1, Ldr2;
+    const/4 v1, 0x0
 
     .line 4
-    .line 5
-    invoke-direct {v1, v0, p1}, Ldr2;-><init>(Ljava/util/concurrent/Executor;Lqd1;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object p1, p0, Lbu2;->b:Lv70;
-
-    .line 9
-    .line 10
-    invoke-virtual {p1, v1}, Lv70;->f(Ldr2;)V
-
-    .line 11
-    .line 12
-    .line 13
-    invoke-virtual {p0}, Lbu2;->h()V
-
-    .line 14
-    .line 15
-    .line 16
-    return-void
-.end method
-
-.method public final b()Ljava/lang/Exception;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lbu2;->a:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    monitor-enter v0
-
-    .line 4
-    :try_start_0
-    iget-object p0, p0, Lbu2;->f:Ljava/lang/Exception;
-
-    .line 5
-    .line 6
-    monitor-exit v0
-
-    .line 7
-    return-object p0
-
-    .line 8
-    :goto_0
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 9
-    throw p0
-
-    .line 10
-    :catchall_0
-    move-exception p0
-
-    .line 11
-    goto :goto_0
-.end method
-
-.method public final c()Ljava/lang/Object;
-    .locals 3
-
-    .line 1
-    iget-object v0, p0, Lbu2;->a:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    monitor-enter v0
-
-    .line 4
-    :try_start_0
-    iget-boolean v1, p0, Lbu2;->c:Z
-
-    .line 5
-    .line 6
-    const-string v2, "Task is not yet complete"
-
-    .line 7
-    .line 8
-    if-eqz v1, :cond_2
-
-    .line 9
-    .line 10
-    iget-boolean v1, p0, Lbu2;->d:Z
-
-    .line 11
-    .line 12
-    if-nez v1, :cond_1
-
-    .line 13
-    .line 14
-    iget-object v1, p0, Lbu2;->f:Ljava/lang/Exception;
-
-    .line 15
-    .line 16
-    if-nez v1, :cond_0
-
-    .line 17
-    .line 18
-    iget-object p0, p0, Lbu2;->e:Ljava/lang/Object;
-
-    .line 19
-    .line 20
-    monitor-exit v0
-
-    .line 21
-    return-object p0
-
-    .line 22
-    :cond_0
-    new-instance p0, Lqs1;
-
-    .line 23
-    .line 24
-    invoke-direct {p0, v1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
-
-    .line 25
-    .line 26
-    .line 27
-    throw p0
-
-    .line 28
-    :cond_1
-    new-instance p0, Ljava/util/concurrent/CancellationException;
-
-    .line 29
-    .line 30
-    const-string v1, "Task is already canceled."
-
-    .line 31
-    .line 32
-    invoke-direct {p0, v1}, Ljava/util/concurrent/CancellationException;-><init>(Ljava/lang/String;)V
-
-    .line 33
-    .line 34
-    .line 35
-    throw p0
-
-    .line 36
-    :cond_2
-    new-instance p0, Ljava/lang/IllegalStateException;
-
-    .line 37
-    .line 38
-    invoke-direct {p0, v2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    .line 39
-    .line 40
-    .line 41
-    throw p0
-
-    .line 42
-    :goto_0
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 43
-    throw p0
-
-    .line 44
-    :catchall_0
-    move-exception p0
-
-    .line 45
-    goto :goto_0
-.end method
-
-.method public final d()Z
-    .locals 3
-
-    .line 1
-    iget-object v0, p0, Lbu2;->a:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    monitor-enter v0
-
-    .line 4
-    :try_start_0
-    iget-boolean v1, p0, Lbu2;->c:Z
-
-    .line 5
-    .line 6
     const/4 v2, 0x0
 
-    .line 7
-    if-eqz v1, :cond_0
-
-    .line 8
-    .line 9
-    iget-boolean v1, p0, Lbu2;->d:Z
-
-    .line 10
-    .line 11
-    if-nez v1, :cond_0
-
-    .line 12
-    .line 13
-    iget-object p0, p0, Lbu2;->f:Ljava/lang/Exception;
-
-    .line 14
-    .line 15
-    if-nez p0, :cond_0
-
-    .line 16
-    .line 17
-    const/4 v2, 0x1
-
-    .line 18
-    :cond_0
-    monitor-exit v0
-
-    .line 19
-    return v2
-
-    .line 20
-    :goto_0
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 21
-    throw p0
-
-    .line 22
-    :catchall_0
-    move-exception p0
-
-    .line 23
-    goto :goto_0
-.end method
-
-.method public final e(Ljava/lang/Exception;)V
-    .locals 2
-
-    .line 1
-    const-string v0, "Exception must not be null"
-
-    .line 2
-    .line 3
-    invoke-static {p1, v0}, Lho1;->h(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 4
     .line 5
-    .line 6
-    iget-object v0, p0, Lbu2;->a:Ljava/lang/Object;
-
-    .line 7
-    .line 8
-    monitor-enter v0
-
-    .line 9
-    :try_start_0
-    invoke-virtual {p0}, Lbu2;->g()V
-
-    .line 10
-    .line 11
-    .line 12
-    const/4 v1, 0x1
-
-    .line 13
-    iput-boolean v1, p0, Lbu2;->c:Z
-
-    .line 14
-    .line 15
-    iput-object p1, p0, Lbu2;->f:Ljava/lang/Exception;
-
-    .line 16
-    .line 17
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 18
-    iget-object p1, p0, Lbu2;->b:Lv70;
-
-    .line 19
-    .line 20
-    invoke-virtual {p1, p0}, Lv70;->g(Lbu2;)V
-
-    .line 21
-    .line 22
-    .line 23
-    return-void
-
-    .line 24
-    :goto_0
-    :try_start_1
-    monitor-exit v0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 25
-    throw p0
-
-    .line 26
-    :catchall_0
-    move-exception p0
-
-    .line 27
-    goto :goto_0
-.end method
-
-.method public final f(Ljava/lang/Object;)V
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lbu2;->a:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    monitor-enter v0
-
-    .line 4
-    :try_start_0
-    invoke-virtual {p0}, Lbu2;->g()V
-
-    .line 5
-    .line 6
-    .line 7
-    const/4 v1, 0x1
-
-    .line 8
-    iput-boolean v1, p0, Lbu2;->c:Z
-
-    .line 9
-    .line 10
-    iput-object p1, p0, Lbu2;->e:Ljava/lang/Object;
-
-    .line 11
-    .line 12
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 13
-    iget-object p1, p0, Lbu2;->b:Lv70;
-
-    .line 14
-    .line 15
-    invoke-virtual {p1, p0}, Lv70;->g(Lbu2;)V
-
-    .line 16
-    .line 17
-    .line 18
-    return-void
-
-    .line 19
-    :goto_0
-    :try_start_1
-    monitor-exit v0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 20
-    throw p0
-
-    .line 21
-    :catchall_0
-    move-exception p0
-
-    .line 22
-    goto :goto_0
-.end method
-
-.method public final g()V
-    .locals 3
-
-    .line 1
-    iget-boolean v0, p0, Lbu2;->c:Z
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_4
-
-    .line 4
-    .line 5
-    iget-object v0, p0, Lbu2;->a:Ljava/lang/Object;
+    packed-switch v0, :pswitch_data_0
 
     .line 6
     .line 7
-    monitor-enter v0
-
     .line 8
-    :try_start_0
-    iget-boolean v1, p0, Lbu2;->c:Z
+    iget-object p0, p0, Lbu2;->e:Ljava/lang/Object;
 
     .line 9
     .line 10
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    check-cast p0, Lnk2;
 
     .line 11
-    if-eqz v1, :cond_3
-
     .line 12
-    .line 13
-    invoke-virtual {p0}, Lbu2;->b()Ljava/lang/Exception;
+    iget-object p0, p0, Lnk2;->b:Ljava/lang/Object;
 
+    .line 13
     .line 14
+    check-cast p0, Lru2;
+
     .line 15
     .line 16
-    move-result-object v0
+    iget-object v0, p0, Lru2;->b:Lon;
 
     .line 17
-    if-nez v0, :cond_2
-
     .line 18
-    .line 19
-    invoke-virtual {p0}, Lbu2;->d()Z
+    const-string v3, "unlinkToDeath"
 
+    .line 19
     .line 20
+    new-array v4, v2, [Ljava/lang/Object;
+
     .line 21
     .line 22
-    move-result v1
+    invoke-virtual {v0, v3, v4}, Lon;->g(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 23
-    if-nez v1, :cond_1
-
     .line 24
     .line 25
-    iget-boolean p0, p0, Lbu2;->d:Z
+    iget-object v0, p0, Lru2;->mm:Lcr2;
 
     .line 26
     .line 27
-    if-eqz p0, :cond_0
+    invoke-interface {v0}, Landroid/os/IInterface;->asBinder()Landroid/os/IBinder;
 
     .line 28
     .line 29
-    const-string p0, "cancellation"
-
     .line 30
+    move-result-object v0
+
     .line 31
-    goto :goto_0
+    iget-object v3, p0, Lru2;->jj:Lxl2;
 
     .line 32
-    :cond_0
-    const-string p0, "unknown issue"
-
     .line 33
+    invoke-interface {v0, v3, v2}, Landroid/os/IBinder;->unlinkToDeath(Landroid/os/IBinder$DeathRecipient;I)Z
+
     .line 34
-    goto :goto_0
-
     .line 35
-    :cond_1
-    invoke-virtual {p0}, Lbu2;->c()Ljava/lang/Object;
-
     .line 36
+    iput-object v1, p0, Lru2;->mm:Lcr2;
+
     .line 37
     .line 38
-    move-result-object p0
+    iput-boolean v2, p0, Lru2;->g:Z
 
     .line 39
-    invoke-static {p0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
-
     .line 40
-    .line 41
-    .line 42
-    move-result-object p0
+    return-void
 
+    .line 41
+    :pswitch_0
+    iget-object v0, p0, Lbu2;->e:Ljava/lang/Object;
+
+    .line 42
     .line 43
-    const-string v1, "result "
+    check-cast v0, Lru2;
 
     .line 44
     .line 45
-    invoke-virtual {v1, p0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    iget-object v0, v0, Lru2;->f:Ljava/lang/Object;
 
     .line 46
     .line 47
+    monitor-enter v0
+
     .line 48
-    move-result-object p0
+    :try_start_0
+    iget-object v3, p0, Lbu2;->e:Ljava/lang/Object;
 
     .line 49
-    goto :goto_0
-
     .line 50
-    :cond_2
-    const-string p0, "failure"
+    check-cast v3, Lru2;
 
     .line 51
     .line 52
-    :goto_0
-    const-string v1, "Complete with: "
+    iget-object v3, v3, Lru2;->kk:Ljava/util/concurrent/atomic/AtomicInteger;
 
     .line 53
     .line 54
-    new-instance v2, Lqy;
+    invoke-virtual {v3}, Ljava/util/concurrent/atomic/AtomicInteger;->get()I
 
     .line 55
     .line 56
-    invoke-virtual {v1, p0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
     .line 57
-    .line 58
-    .line 59
-    move-result-object p0
+    move-result v3
 
+    .line 58
+    if-lez v3, :cond_0
+
+    .line 59
     .line 60
-    invoke-direct {v2, p0, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+    iget-object v3, p0, Lbu2;->e:Ljava/lang/Object;
 
     .line 61
     .line 62
-    .line 63
-    goto :goto_1
+    check-cast v3, Lru2;
 
+    .line 63
     .line 64
-    :cond_3
-    new-instance v2, Ljava/lang/IllegalStateException;
+    iget-object v3, v3, Lru2;->kk:Ljava/util/concurrent/atomic/AtomicInteger;
 
     .line 65
     .line 66
-    const-string p0, "DuplicateTaskCompletionException can only be created from completed Task."
+    invoke-virtual {v3}, Ljava/util/concurrent/atomic/AtomicInteger;->decrementAndGet()I
 
     .line 67
     .line 68
-    invoke-direct {v2, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
     .line 69
-    .line 70
-    .line 71
-    :goto_1
-    throw v2
+    move-result v3
 
+    .line 70
+    if-lez v3, :cond_0
+
+    .line 71
     .line 72
-    :goto_2
-    :try_start_1
-    monitor-exit v0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    iget-object p0, p0, Lbu2;->e:Ljava/lang/Object;
 
     .line 73
-    throw p0
-
     .line 74
-    :catchall_0
-    move-exception p0
+    check-cast p0, Lru2;
 
     .line 75
-    goto :goto_2
-
     .line 76
-    :cond_4
-    return-void
-.end method
+    iget-object p0, p0, Lru2;->b:Lon;
 
-.method public final h()V
-    .locals 2
+    .line 77
+    .line 78
+    const-string v1, "Leaving the connection open for other ongoing calls."
 
-    .line 1
-    iget-object v0, p0, Lbu2;->a:Ljava/lang/Object;
+    .line 79
+    .line 80
+    new-array v2, v2, [Ljava/lang/Object;
 
-    .line 2
-    .line 3
-    monitor-enter v0
+    .line 81
+    .line 82
+    invoke-virtual {p0, v1, v2}, Lon;->g(Ljava/lang/String;[Ljava/lang/Object;)V
 
-    .line 4
-    :try_start_0
-    iget-boolean v1, p0, Lbu2;->c:Z
-
-    .line 5
-    .line 6
-    if-nez v1, :cond_0
-
-    .line 7
-    .line 8
+    .line 83
+    .line 84
+    .line 85
     monitor-exit v0
 
-    .line 9
+    .line 86
+    goto :goto_0
+
+    .line 87
+    :cond_0
+    iget-object v3, p0, Lbu2;->e:Ljava/lang/Object;
+
+    .line 88
+    .line 89
+    check-cast v3, Lru2;
+
+    .line 90
+    .line 91
+    iget-object v4, v3, Lru2;->mm:Lcr2;
+
+    .line 92
+    .line 93
+    if-eqz v4, :cond_1
+
+    .line 94
+    .line 95
+    iget-object v3, v3, Lru2;->b:Lon;
+
+    .line 96
+    .line 97
+    const-string v4, "Unbind from service."
+
+    .line 98
+    .line 99
+    new-array v5, v2, [Ljava/lang/Object;
+
+    .line 100
+    .line 101
+    invoke-virtual {v3, v4, v5}, Lon;->g(Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 102
+    .line 103
+    .line 104
+    iget-object v3, p0, Lbu2;->e:Ljava/lang/Object;
+
+    .line 105
+    .line 106
+    check-cast v3, Lru2;
+
+    .line 107
+    .line 108
+    iget-object v4, v3, Lru2;->a:Landroid/content/Context;
+
+    .line 109
+    .line 110
+    iget-object v3, v3, Lru2;->ll:Lnk2;
+
+    .line 111
+    .line 112
+    invoke-virtual {v4, v3}, Landroid/content/Context;->unbindService(Landroid/content/ServiceConnection;)V
+
+    .line 113
+    .line 114
+    .line 115
+    iget-object p0, p0, Lbu2;->e:Ljava/lang/Object;
+
+    .line 116
+    .line 117
+    move-object v3, p0
+
+    .line 118
+    check-cast v3, Lru2;
+
+    .line 119
+    .line 120
+    iput-boolean v2, v3, Lru2;->g:Z
+
+    .line 121
+    .line 122
+    iput-object v1, v3, Lru2;->mm:Lcr2;
+
+    .line 123
+    .line 124
+    iput-object v1, v3, Lru2;->ll:Lnk2;
+
+    .line 125
+    .line 126
+    :cond_1
+    invoke-virtual {v3}, Lru2;->c()V
+
+    .line 127
+    .line 128
+    .line 129
+    monitor-exit v0
+
+    .line 130
+    :goto_0
     return-void
 
-    .line 10
-    :cond_0
+    .line 131
+    :goto_1
     monitor-exit v0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 11
-    iget-object v0, p0, Lbu2;->b:Lv70;
-
-    .line 12
-    .line 13
-    invoke-virtual {v0, p0}, Lv70;->g(Lbu2;)V
-
-    .line 14
-    .line 15
-    .line 16
-    return-void
-
-    .line 17
-    :goto_0
-    :try_start_1
-    monitor-exit v0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 18
+    .line 132
     throw p0
 
-    .line 19
+    .line 133
     :catchall_0
     move-exception p0
 
-    .line 20
-    goto :goto_0
+    .line 134
+    goto :goto_1
+
+    .line 135
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

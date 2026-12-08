@@ -1,18 +1,18 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import java.util.ArrayList;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class uv {
-    public final String a;
+    public final char a;
     public final boolean b;
-    public final int c;
-    public final boolean d;
+    public final ArrayList c;
 
-    public uv(String str, boolean z, int i, boolean z2) {
-        this.a = str;
+    public uv(char c, boolean z, ArrayList arrayList) {
+        this.a = c;
         this.b = z;
-        this.c = i;
-        this.d = z2;
+        this.c = arrayList;
     }
 
     public final boolean equals(Object obj) {
@@ -23,14 +23,14 @@ public final class uv {
             return false;
         }
         uv uvVar = (uv) obj;
-        return this.a.equals(uvVar.a) && this.b == uvVar.b && this.c == uvVar.c && this.d == uvVar.d;
+        return this.a == uvVar.a && this.b == uvVar.b && this.c.equals(uvVar.c);
     }
 
     public final int hashCode() {
-        return Boolean.hashCode(this.d) + uj0.d(this.c, fy1.e(this.a.hashCode() * 31, 31, this.b), 31);
+        return this.c.hashCode() + ty1.e(Character.hashCode(this.a) * 31, 31, this.b);
     }
 
     public final String toString() {
-        return "Outpost(square=" + this.a + ", supported=" + this.b + ", rank=" + this.c + ", central=" + this.d + ")";
+        return "KingLine(file=" + this.a + ", open=" + this.b + ", heavy=" + this.c + ")";
     }
 }

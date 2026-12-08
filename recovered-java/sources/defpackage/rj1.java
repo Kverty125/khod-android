@@ -1,74 +1,50 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import android.widget.EditText;
+import android.widget.Spinner;
+import android.widget.TextView;
+import java.util.ArrayList;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class rj1 {
-    public static final rj1 c;
-    public static final rj1 d;
-    public static final rj1 e;
-    public static final rj1 f;
-    public static final rj1 g;
-    public static final rj1 h;
-    public static final rj1 ii;
-    public static final rj1 jj;
-    public static final rj1 kk;
-    public static final rj1 ll;
-    public static final rj1 mm;
-    public static final rj1 nn;
-    public static final rj1 oo;
-    public static final rj1 pp;
-    public static final rj1 qq;
-    public static final rj1 rr;
-    public static final rj1 ss;
-    public static final /* synthetic */ rj1[] tt;
+public final /* synthetic */ class rj1 extends el0 implements hk0 {
+    public final /* synthetic */ eq1 jj;
+    public final /* synthetic */ Spinner kk;
+    public final /* synthetic */ iq1 ll;
+    public final /* synthetic */ ArrayList mm;
+    public final /* synthetic */ iq1 nn;
+    public final /* synthetic */ gd1 oo;
+    public final /* synthetic */ iq1 pp;
+    public final /* synthetic */ Spinner qq;
+    public final /* synthetic */ EditText rr;
+    public final /* synthetic */ EditText ss;
+    public final /* synthetic */ EditText tt;
+    public final /* synthetic */ TextView uu;
+    public final /* synthetic */ int vv;
+    public final /* synthetic */ iq1 ww;
 
-    static {
-        rj1 rj1Var = new rj1("UNRESOLVED", 0);
-        c = rj1Var;
-        rj1 rj1Var2 = new rj1("NO_KING", 1);
-        d = rj1Var2;
-        rj1 rj1Var3 = new rj1("EXTRA_KING", 2);
-        e = rj1Var3;
-        rj1 rj1Var4 = new rj1("PAWN_ON_BACK_RANK", 3);
-        f = rj1Var4;
-        rj1 rj1Var5 = new rj1("TOO_MANY_PAWNS", 4);
-        g = rj1Var5;
-        rj1 rj1Var6 = new rj1("TOO_MANY_PROMOTED", 5);
-        h = rj1Var6;
-        rj1 rj1Var7 = new rj1("KINGS_ADJACENT", 6);
-        ii = rj1Var7;
-        rj1 rj1Var8 = new rj1("OPPONENT_IN_CHECK", 7);
-        jj = rj1Var8;
-        rj1 rj1Var9 = new rj1("COUNTERS", 8);
-        kk = rj1Var9;
-        rj1 rj1Var10 = new rj1("CASTLING_DROPPED", 9);
-        ll = rj1Var10;
-        rj1 rj1Var11 = new rj1("EN_PASSANT_DROPPED", 10);
-        mm = rj1Var11;
-        rj1 rj1Var12 = new rj1("GAME_OVER", 11);
-        nn = rj1Var12;
-        rj1 rj1Var13 = new rj1("NOT_PLAYABLE_SQUARE", 12);
-        oo = rj1Var13;
-        rj1 rj1Var14 = new rj1("MAN_ON_CROWN_ROW", 13);
-        pp = rj1Var14;
-        rj1 rj1Var15 = new rj1("TOO_MANY_PIECES", 14);
-        qq = rj1Var15;
-        rj1 rj1Var16 = new rj1("NO_PIECES", 15);
-        rr = rj1Var16;
-        rj1 rj1Var17 = new rj1("NO_MOVES", 16);
-        ss = rj1Var17;
-        rj1[] rj1VarArr = {rj1Var, rj1Var2, rj1Var3, rj1Var4, rj1Var5, rj1Var6, rj1Var7, rj1Var8, rj1Var9, rj1Var10, rj1Var11, rj1Var12, rj1Var13, rj1Var14, rj1Var15, rj1Var16, rj1Var17};
-        tt = rj1VarArr;
-        r40.qq(rj1VarArr);
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public rj1(eq1 eq1Var, iq1 iq1Var, Spinner spinner, ArrayList arrayList, iq1 iq1Var2, gd1 gd1Var, iq1 iq1Var3, Spinner spinner2, EditText editText, EditText editText2, EditText editText3, TextView textView, int i, iq1 iq1Var4) {
+        super(0, yq0.class, "render", "showFinish$render(Lkotlin/jvm/internal/Ref$BooleanRef;Landroid/widget/Spinner;Lkotlin/jvm/internal/Ref$ObjectRef;Ljava/util/List;Lkotlin/jvm/internal/Ref$ObjectRef;Landroid/content/Context;Lkotlin/jvm/internal/Ref$ObjectRef;Landroid/widget/Spinner;Landroid/widget/EditText;Landroid/widget/EditText;Landroid/widget/EditText;Landroid/widget/TextView;ILkotlin/jvm/internal/Ref$ObjectRef;)V", 0);
+        this.jj = eq1Var;
+        this.kk = spinner;
+        this.ll = iq1Var;
+        this.mm = arrayList;
+        this.nn = iq1Var2;
+        this.oo = gd1Var;
+        this.pp = iq1Var3;
+        this.qq = spinner2;
+        this.rr = editText;
+        this.ss = editText2;
+        this.tt = editText3;
+        this.uu = textView;
+        this.vv = i;
+        this.ww = iq1Var4;
     }
 
-    public static rj1 valueOf(String str) {
-        return (rj1) Enum.valueOf(rj1.class, str);
-    }
-
-    public static rj1[] values() {
-        return (rj1[]) tt.clone();
+    @Override // defpackage.hk0
+    public final Object a() {
+        zq0.c1(this.jj, this.kk, this.ll, this.mm, this.nn, this.oo, this.pp, this.qq, this.rr, this.ss, this.tt, this.uu, this.vv, this.ww);
+        return qc2.a;
     }
 }

@@ -1,188 +1,118 @@
 .class public final Lfo2;
-.super Lbo2;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Ljava/util/concurrent/ThreadFactory;
 
 
 # instance fields
-.field public final transient e:Lio2;
+.field public final a:Ljava/util/concurrent/ThreadFactory;
 
-.field public final transient f:[Ljava/lang/Object;
-
-.field public final transient g:I
+.field public final b:Ljava/util/concurrent/atomic/AtomicInteger;
 
 
 # direct methods
-.method public constructor <init>(Lio2;[Ljava/lang/Object;I)V
-    .locals 0
+.method public constructor <init>(Lle;)V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/util/AbstractCollection;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lfo2;->e:Lio2;
+    invoke-static {}, Ljava/util/concurrent/Executors;->defaultThreadFactory()Ljava/util/concurrent/ThreadFactory;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lfo2;->f:[Ljava/lang/Object;
-
     .line 7
+    move-result-object p1
+
     .line 8
-    iput p3, p0, Lfo2;->g:I
+    iput-object p1, p0, Lfo2;->a:Ljava/util/concurrent/ThreadFactory;
 
     .line 9
     .line 10
+    new-instance p1, Ljava/util/concurrent/atomic/AtomicInteger;
+
+    .line 11
+    .line 12
+    const/4 v0, 0x1
+
+    .line 13
+    invoke-direct {p1, v0}, Ljava/util/concurrent/atomic/AtomicInteger;-><init>(I)V
+
+    .line 14
+    .line 15
+    .line 16
+    iput-object p1, p0, Lfo2;->b:Ljava/util/concurrent/atomic/AtomicInteger;
+
+    .line 17
+    .line 18
     return-void
 .end method
 
 
 # virtual methods
-.method public final b([Ljava/lang/Object;)I
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Lbo2;->e()Ltn2;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    invoke-virtual {p0, p1}, Ltn2;->b([Ljava/lang/Object;)I
-
-    .line 6
-    .line 7
-    .line 8
-    move-result p0
-
-    .line 9
-    return p0
-.end method
-
-.method public final contains(Ljava/lang/Object;)Z
+.method public final newThread(Ljava/lang/Runnable;)Ljava/lang/Thread;
     .locals 2
 
     .line 1
-    instance-of v0, p1, Ljava/util/Map$Entry;
+    iget-object v0, p0, Lfo2;->a:Ljava/util/concurrent/ThreadFactory;
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    invoke-interface {v0, p1}, Ljava/util/concurrent/ThreadFactory;->newThread(Ljava/lang/Runnable;)Ljava/lang/Thread;
 
     .line 4
-    if-eqz v0, :cond_0
-
     .line 5
     .line 6
-    check-cast p1, Ljava/util/Map$Entry;
-
-    .line 7
-    .line 8
-    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
-
-    .line 9
-    .line 10
-    .line 11
-    move-result-object v0
-
-    .line 12
-    invoke-interface {p1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
-
-    .line 13
-    .line 14
-    .line 15
     move-result-object p1
 
+    .line 7
+    iget-object p0, p0, Lfo2;->b:Ljava/util/concurrent/atomic/AtomicInteger;
+
+    .line 8
+    .line 9
+    invoke-virtual {p0}, Ljava/util/concurrent/atomic/AtomicInteger;->getAndIncrement()I
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p0
+
+    .line 13
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 14
+    .line 15
+    const-string v1, "PlayBillingLibrary-"
+
     .line 16
-    if-eqz p1, :cond_0
-
     .line 17
-    .line 18
-    iget-object p0, p0, Lfo2;->e:Lio2;
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
+    .line 18
     .line 19
     .line 20
-    invoke-virtual {p0, v0}, Lio2;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     .line 21
     .line 22
     .line 23
-    move-result-object p0
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 24
-    invoke-virtual {p1, p0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
     .line 25
     .line 26
+    move-result-object p0
+
     .line 27
-    move-result p0
+    invoke-virtual {p1, p0}, Ljava/lang/Thread;->setName(Ljava/lang/String;)V
 
     .line 28
-    if-eqz p0, :cond_0
-
     .line 29
     .line 30
-    const/4 p0, 0x1
-
-    .line 31
-    return p0
-
-    .line 32
-    :cond_0
-    return v1
-.end method
-
-.method public final h()Ltn2;
-    .locals 1
-
-    .line 1
-    new-instance v0, Ldo2;
-
-    .line 2
-    .line 3
-    invoke-direct {v0, p0}, Ldo2;-><init>(Lfo2;)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-object v0
-.end method
-
-.method public final synthetic iterator()Ljava/util/Iterator;
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0}, Lbo2;->e()Ltn2;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    const/4 v0, 0x0
-
-    .line 6
-    invoke-virtual {p0, v0}, Ltn2;->kk(I)Lqn2;
-
-    .line 7
-    .line 8
-    .line 9
-    move-result-object p0
-
-    .line 10
-    return-object p0
-.end method
-
-.method public final size()I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lfo2;->g:I
-
-    .line 2
-    .line 3
-    return p0
+    return-object p1
 .end method

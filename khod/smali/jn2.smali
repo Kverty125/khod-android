@@ -1,211 +1,291 @@
-.class public final synthetic Ljn2;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Ljava/util/concurrent/Callable;
+.class public final Ljn2;
+.super Lnn2;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final synthetic a:Lje;
-
-.field public final synthetic b:Landroid/os/Bundle;
-
-.field public final synthetic c:Landroid/app/Activity;
-
-.field public final synthetic d:Lnn2;
+.field public final transient g:Lnn2;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lje;Landroid/os/Bundle;Landroid/app/Activity;Lnn2;)V
-    .locals 0
+.method public constructor <init>(Lnn2;)V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v0, 0x1
 
     .line 2
+    invoke-direct {p0, v0}, Lsk2;-><init>(B)V
+
     .line 3
     .line 4
-    iput-object p1, p0, Ljn2;->a:Lje;
-
     .line 5
+    iput-object p1, p0, Ljn2;->g:Lnn2;
+
     .line 6
-    iput-object p2, p0, Ljn2;->b:Landroid/os/Bundle;
-
     .line 7
-    .line 8
-    iput-object p3, p0, Ljn2;->c:Landroid/app/Activity;
-
-    .line 9
-    .line 10
-    iput-object p4, p0, Ljn2;->d:Lnn2;
-
-    .line 11
-    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final call()Ljava/lang/Object;
-    .locals 10
+.method public final contains(Ljava/lang/Object;)Z
+    .locals 0
 
     .line 1
-    iget-object v0, p0, Ljn2;->a:Lje;
+    iget-object p0, p0, Ljn2;->g:Lnn2;
 
     .line 2
     .line 3
-    iget-object v1, p0, Ljn2;->b:Landroid/os/Bundle;
+    invoke-virtual {p0, p1}, Lnn2;->contains(Ljava/lang/Object;)Z
 
     .line 4
     .line 5
-    iget-object v2, p0, Ljn2;->c:Landroid/app/Activity;
-
     .line 6
+    move-result p0
+
     .line 7
-    iget-object p0, p0, Ljn2;->d:Lnn2;
+    return p0
+.end method
+
+.method public final get(I)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget-object p0, p0, Ljn2;->g:Lnn2;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/util/AbstractCollection;->size()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    invoke-static {p1, v0}, Lyr;->h1(II)V
 
     .line 8
     .line 9
-    const/16 v3, 0x6a
-
     .line 10
+    invoke-virtual {p0}, Ljava/util/AbstractCollection;->size()I
+
     .line 11
-    const/4 v4, -0x1
-
     .line 12
-    const/4 v5, 0x0
-
     .line 13
-    :try_start_0
-    iget-object v6, v0, Lje;->a:Ljava/lang/Object;
+    move-result v0
 
     .line 14
-    .line 15
-    monitor-enter v6
-    :try_end_0
-    .catch Landroid/os/DeadObjectException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    add-int/lit8 v0, v0, -0x1
 
+    .line 15
     .line 16
-    :try_start_1
-    iget-object v7, v0, Lje;->ii:Lym2;
+    sub-int/2addr v0, p1
 
     .line 17
+    invoke-interface {p0, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
     .line 18
-    monitor-exit v6
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    .line 19
+    .line 20
+    move-result-object p0
+
+    .line 21
+    return-object p0
+.end method
+
+.method public final indexOf(Ljava/lang/Object;)I
+    .locals 1
+
+    .line 1
+    iget-object p0, p0, Ljn2;->g:Lnn2;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Lnn2;->lastIndexOf(Ljava/lang/Object;)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p1
+
+    .line 7
+    const/4 v0, -0x1
+
+    .line 8
+    if-ltz p1, :cond_0
+
+    .line 9
+    .line 10
+    invoke-virtual {p0}, Ljava/util/AbstractCollection;->size()I
+
+    .line 11
+    .line 12
+    .line 13
+    move-result p0
+
+    .line 14
+    add-int/2addr p0, v0
+
+    .line 15
+    sub-int/2addr p0, p1
+
+    .line 16
+    return p0
+
+    .line 17
+    :cond_0
+    return v0
+.end method
+
+.method public final jj()Lnn2;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Ljn2;->g:Lnn2;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final kk(II)Lnn2;
+    .locals 1
+
+    .line 1
+    iget-object p0, p0, Ljn2;->g:Lnn2;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/util/AbstractCollection;->size()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    invoke-static {p1, p2, v0}, Lyr;->i0(III)V
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-virtual {p0}, Ljava/util/AbstractCollection;->size()I
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v0
+
+    .line 14
+    sub-int/2addr v0, p2
+
+    .line 15
+    invoke-virtual {p0}, Ljava/util/AbstractCollection;->size()I
+
+    .line 16
+    .line 17
+    .line 18
+    move-result p2
 
     .line 19
-    if-nez v7, :cond_0
+    sub-int/2addr p2, p1
 
     .line 20
-    .line 21
-    const/16 p0, 0x6b
+    invoke-virtual {p0, v0, p2}, Lnn2;->kk(II)Lnn2;
 
+    .line 21
     .line 22
     .line 23
-    :try_start_2
-    invoke-virtual {v0, v4, p0, v5}, Lje;->rr(IILjava/lang/Exception;)V
+    move-result-object p0
 
     .line 24
+    invoke-virtual {p0}, Lnn2;->jj()Lnn2;
+
     .line 25
     .line 26
-    return-object v5
-
     .line 27
-    :cond_0
-    iget-object v6, v0, Lje;->g:Landroid/content/Context;
+    move-result-object p0
 
     .line 28
-    .line 29
-    invoke-virtual {v6}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+    return-object p0
+.end method
 
-    .line 30
-    .line 31
-    .line 32
-    move-result-object v6
+.method public final lastIndexOf(Ljava/lang/Object;)I
+    .locals 1
 
-    .line 33
-    new-instance v8, Leo2;
+    .line 1
+    iget-object p0, p0, Ljn2;->g:Lnn2;
 
-    .line 34
-    .line 35
-    new-instance v9, Ljava/lang/ref/WeakReference;
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Lnn2;->indexOf(Ljava/lang/Object;)I
 
-    .line 36
-    .line 37
-    invoke-direct {v9, v2}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
+    .line 4
+    .line 5
+    .line 6
+    move-result p1
 
-    .line 38
-    .line 39
-    .line 40
-    invoke-direct {v8, v9, p0}, Leo2;-><init>(Ljava/lang/ref/WeakReference;Lnn2;)V
+    .line 7
+    const/4 v0, -0x1
 
-    .line 41
-    .line 42
-    .line 43
-    check-cast v7, Lwm2;
+    .line 8
+    if-ltz p1, :cond_0
 
-    .line 44
-    .line 45
-    invoke-virtual {v7, v6, v1, v8}, Lwm2;->kk(Ljava/lang/String;Landroid/os/Bundle;Leo2;)V
-    :try_end_2
-    .catch Landroid/os/DeadObjectException; {:try_start_2 .. :try_end_2} :catch_1
-    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_0
+    .line 9
+    .line 10
+    invoke-virtual {p0}, Ljava/util/AbstractCollection;->size()I
 
-    .line 46
-    .line 47
-    .line 48
-    return-object v5
+    .line 11
+    .line 12
+    .line 13
+    move-result p0
 
-    .line 49
-    :goto_0
-    :try_start_3
-    monitor-exit v6
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_0
+    .line 14
+    add-int/2addr p0, v0
 
-    .line 50
-    :try_start_4
-    throw p0
-    :try_end_4
-    .catch Landroid/os/DeadObjectException; {:try_start_4 .. :try_end_4} :catch_1
-    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_0
+    .line 15
+    sub-int/2addr p0, p1
 
-    .line 51
-    :catchall_0
-    move-exception p0
+    .line 16
+    return p0
 
-    .line 52
-    goto :goto_0
+    .line 17
+    :cond_0
+    return v0
+.end method
 
-    .line 53
-    :catch_0
-    move-exception p0
+.method public final size()I
+    .locals 0
 
-    .line 54
-    const/4 v1, 0x6
+    .line 1
+    iget-object p0, p0, Ljn2;->g:Lnn2;
 
-    .line 55
-    invoke-virtual {v0, v1, v3, p0}, Lje;->rr(IILjava/lang/Exception;)V
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/util/AbstractCollection;->size()I
 
-    .line 56
-    .line 57
-    .line 58
-    goto :goto_1
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
 
-    .line 59
-    :catch_1
-    move-exception p0
+    .line 7
+    return p0
+.end method
 
-    .line 60
-    invoke-virtual {v0, v4, v3, p0}, Lje;->rr(IILjava/lang/Exception;)V
+.method public final bridge synthetic subList(II)Ljava/util/List;
+    .locals 0
 
-    .line 61
-    .line 62
-    .line 63
-    :goto_1
-    return-object v5
+    .line 1
+    invoke-virtual {p0, p1, p2}, Ljn2;->kk(II)Lnn2;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
 .end method

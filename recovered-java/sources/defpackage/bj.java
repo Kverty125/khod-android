@@ -1,23 +1,32 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class bj extends t10 {
-    public /* synthetic */ Object f;
-    public final /* synthetic */ dj g;
-    public int h;
+public final class bj {
+    public static final bj c;
+    public static final bj d;
+    public static final bj e;
+    public static final /* synthetic */ bj[] f;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public bj(dj djVar, t10 t10Var) {
-        super(t10Var);
-        this.g = djVar;
+    static {
+        bj bjVar = new bj("SUSPEND", 0);
+        c = bjVar;
+        bj bjVar2 = new bj("DROP_OLDEST", 1);
+        d = bjVar2;
+        bj bjVar3 = new bj("DROP_LATEST", 2);
+        e = bjVar3;
+        bj[] bjVarArr = {bjVar, bjVar2, bjVar3};
+        f = bjVarArr;
+        s40.qq(bjVarArr);
     }
 
-    @Override // defpackage.gd
-    public final Object kk(Object obj) {
-        this.f = obj;
-        this.h |= Integer.MIN_VALUE;
-        Object objA1 = dj.a1(this.g, this);
-        return objA1 == w20.c ? objA1 : new ur(objA1);
+    public static bj valueOf(String str) {
+        return (bj) Enum.valueOf(bj.class, str);
+    }
+
+    public static bj[] values() {
+        return (bj[]) f.clone();
     }
 }

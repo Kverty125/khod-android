@@ -1,29 +1,25 @@
 .class public final Liy0;
-.super Lpq0;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Lqq0;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# static fields
-.field public static final rr:Liy0;
+# instance fields
+.field public final rr:Ljava/util/List;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(Ljava/util/List;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Liy0;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    iput-object p1, p0, Liy0;->rr:Ljava/util/List;
+
     .line 5
     .line 6
-    sput-object v0, Liy0;->rr:Liy0;
-
-    .line 7
-    .line 8
     return-void
 .end method

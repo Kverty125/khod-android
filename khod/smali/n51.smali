@@ -1,51 +1,62 @@
 .class public final Ln51;
-.super Le30;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Landroid/os/RemoteCallbackList;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+
+# instance fields
+.field public final synthetic a:Landroidx/room/MultiInstanceInvalidationService;
 
 
 # direct methods
-.method public synthetic constructor <init>(I)V
-    .locals 0
-
-    .line 19
-    sget-object p1, Ld30;->b:Ld30;
-
-    invoke-direct {p0, p1}, Ln51;-><init>(Le30;)V
-
-    return-void
-.end method
-
-.method public constructor <init>(Le30;)V
+.method public constructor <init>(Landroidx/room/MultiInstanceInvalidationService;)V
     .locals 0
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iput-object p1, p0, Ln51;->a:Landroidx/room/MultiInstanceInvalidationService;
 
     .line 2
     .line 3
-    .line 4
-    invoke-direct {p0}, Le30;-><init>()V
+    invoke-direct {p0}, Landroid/os/RemoteCallbackList;-><init>()V
 
+    .line 4
     .line 5
     .line 6
-    .line 7
-    iget-object p0, p0, Le30;->a:Ljava/lang/Object;
+    return-void
+.end method
 
+
+# virtual methods
+.method public final onCallbackDied(Landroid/os/IInterface;Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    check-cast p1, Lfp0;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 7
     .line 8
     .line 9
-    check-cast p0, Ljava/util/LinkedHashMap;
+    iget-object p0, p0, Ln51;->a:Landroidx/room/MultiInstanceInvalidationService;
 
     .line 10
     .line 11
-    iget-object p1, p1, Le30;->a:Ljava/lang/Object;
+    iget-object p0, p0, Landroidx/room/MultiInstanceInvalidationService;->d:Ljava/util/LinkedHashMap;
 
     .line 12
     .line 13
-    check-cast p1, Ljava/util/LinkedHashMap;
+    check-cast p2, Ljava/lang/Integer;
 
     .line 14
     .line 15
-    invoke-interface {p0, p1}, Ljava/util/Map;->putAll(Ljava/util/Map;)V
+    invoke-interface {p0, p2}, Ljava/util/Map;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 16
     .line 17

@@ -1,193 +1,67 @@
 .class public final Lvy1;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Landroid/os/Parcelable;
-
-
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lvy1;",
-            ">;"
-        }
-    .end annotation
-.end field
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public c:I
+.field public final a:Lnt0;
 
-.field public d:I
+.field public final b:Ljava/lang/Boolean;
 
-.field public e:I
+.field public final c:Ljava/util/Set;
 
-.field public f:[I
+.field public final d:Ljava/util/Set;
 
-.field public g:I
+.field public final e:Ldh1;
 
-.field public h:[I
+.field public final f:Ljava/lang/Character;
 
-.field public ii:Ljava/util/ArrayList;
+.field public final g:Z
 
-.field public jj:Z
-
-.field public kk:Z
-
-.field public ll:Z
+.field public final h:Ljava/util/List;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Ln0;
-
-    .line 2
-    .line 3
-    const/16 v1, 0xd
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ln0;-><init>(B)V
-
-    .line 6
-    .line 7
-    .line 8
-    sput-object v0, Lvy1;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 9
-    .line 10
-    return-void
-.end method
-
-
-# virtual methods
-.method public final describeContents()I
+.method public constructor <init>(Lnt0;Ljava/lang/Boolean;Ljava/util/Set;Ljava/util/Set;Ldh1;Ljava/lang/Character;ZLjava/util/List;)V
     .locals 0
 
     .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 0
-
-    .line 1
-    iget p2, p0, Lvy1;->c:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
-
     .line 4
+    iput-object p1, p0, Lvy1;->a:Lnt0;
+
     .line 5
     .line 6
-    iget p2, p0, Lvy1;->d:I
+    iput-object p2, p0, Lvy1;->b:Ljava/lang/Boolean;
 
     .line 7
     .line 8
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+    iput-object p3, p0, Lvy1;->c:Ljava/util/Set;
 
     .line 9
     .line 10
+    iput-object p4, p0, Lvy1;->d:Ljava/util/Set;
+
     .line 11
-    iget p2, p0, Lvy1;->e:I
-
     .line 12
-    .line 13
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+    iput-object p5, p0, Lvy1;->e:Ldh1;
 
+    .line 13
     .line 14
+    iput-object p6, p0, Lvy1;->f:Ljava/lang/Character;
+
     .line 15
     .line 16
-    iget p2, p0, Lvy1;->e:I
+    iput-boolean p7, p0, Lvy1;->g:Z
 
     .line 17
     .line 18
-    if-lez p2, :cond_0
+    iput-object p8, p0, Lvy1;->h:Ljava/util/List;
 
     .line 19
     .line 20
-    iget-object p2, p0, Lvy1;->f:[I
-
-    .line 21
-    .line 22
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeIntArray([I)V
-
-    .line 23
-    .line 24
-    .line 25
-    :cond_0
-    iget p2, p0, Lvy1;->g:I
-
-    .line 26
-    .line 27
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
-
-    .line 28
-    .line 29
-    .line 30
-    iget p2, p0, Lvy1;->g:I
-
-    .line 31
-    .line 32
-    if-lez p2, :cond_1
-
-    .line 33
-    .line 34
-    iget-object p2, p0, Lvy1;->h:[I
-
-    .line 35
-    .line 36
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeIntArray([I)V
-
-    .line 37
-    .line 38
-    .line 39
-    :cond_1
-    iget-boolean p2, p0, Lvy1;->jj:Z
-
-    .line 40
-    .line 41
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
-
-    .line 42
-    .line 43
-    .line 44
-    iget-boolean p2, p0, Lvy1;->kk:Z
-
-    .line 45
-    .line 46
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
-
-    .line 47
-    .line 48
-    .line 49
-    iget-boolean p2, p0, Lvy1;->ll:Z
-
-    .line 50
-    .line 51
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
-
-    .line 52
-    .line 53
-    .line 54
-    iget-object p0, p0, Lvy1;->ii:Ljava/util/ArrayList;
-
-    .line 55
-    .line 56
-    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeList(Ljava/util/List;)V
-
-    .line 57
-    .line 58
-    .line 59
     return-void
 .end method

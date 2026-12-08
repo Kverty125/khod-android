@@ -1,68 +1,51 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
-/* JADX INFO: loaded from: classes.dex */
-public final class xd2 {
-    public int a;
-    public int b;
-    public int c;
-    public int d;
-    public int e;
+import java.util.ArrayList;
 
-    public final boolean a() {
-        int i;
-        int i2;
-        int i3;
-        int i4 = this.a;
-        int i5 = 2;
-        if ((i4 & 7) != 0) {
-            int i6 = this.d;
-            int i7 = this.b;
-            if (i6 > i7) {
-                i3 = 1;
-            } else {
-                i3 = i6 == i7 ? 2 : 4;
-            }
-            if ((i3 & i4) == 0) {
-                return false;
-            }
-        }
-        if ((i4 & 112) != 0) {
-            int i8 = this.d;
-            int i9 = this.c;
-            if (i8 > i9) {
-                i2 = 1;
-            } else {
-                i2 = i8 == i9 ? 2 : 4;
-            }
-            if (((i2 << 4) & i4) == 0) {
-                return false;
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class xd2 {
+    public static final double[] a;
+    public static final int[] b;
+    public static final int[] c;
+    public static final int d;
+
+    static {
+        ArrayList arrayList = new ArrayList();
+        ArrayList arrayList2 = new ArrayList();
+        ArrayList arrayList3 = new ArrayList();
+        Double dValueOf = Double.valueOf(1.0d);
+        arrayList.add(dValueOf);
+        int i = 0;
+        arrayList2.add(0);
+        arrayList3.add(0);
+        for (int i2 = -2; i2 < 3; i2++) {
+            for (int i3 = -2; i3 < 3; i3++) {
+                if (i2 != 0 || i3 != 0) {
+                    arrayList.add(dValueOf);
+                    arrayList2.add(Integer.valueOf(i2));
+                    arrayList3.add(Integer.valueOf(i3));
+                }
             }
         }
-        if ((i4 & 1792) != 0) {
-            int i10 = this.e;
-            int i11 = this.b;
-            if (i10 > i11) {
-                i = 1;
-            } else {
-                i = i10 == i11 ? 2 : 4;
-            }
-            if (((i << 8) & i4) == 0) {
-                return false;
-            }
+        arrayList.add(Double.valueOf(0.92d));
+        arrayList2.add(0);
+        arrayList3.add(0);
+        arrayList.add(Double.valueOf(1.08d));
+        arrayList2.add(0);
+        arrayList3.add(0);
+        double[] dArr = new double[arrayList.size()];
+        int size = arrayList.size();
+        int i4 = 0;
+        while (i4 < size) {
+            Object obj = arrayList.get(i4);
+            i4++;
+            dArr[i] = ((Number) obj).doubleValue();
+            i++;
         }
-        if ((i4 & 28672) != 0) {
-            int i12 = this.e;
-            int i13 = this.c;
-            if (i12 > i13) {
-                i5 = 1;
-            } else if (i12 != i13) {
-                i5 = 4;
-            }
-            if ((i4 & (i5 << 12)) == 0) {
-                return false;
-            }
-        }
-        return true;
+        a = dArr;
+        b = uy.J(arrayList2);
+        c = uy.J(arrayList3);
+        d = arrayList.size();
     }
 }

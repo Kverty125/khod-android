@@ -1,866 +1,1494 @@
 package defpackage;
 
 import android.content.Context;
-import android.content.res.ColorStateList;
-import android.widget.LinearLayout;
-import android.widget.ProgressBar;
-import android.widget.TextView;
+import android.content.SharedPreferences;
 import android.widget.Toast;
 import com.aero.khod.R;
-import java.util.ArrayList;
-import java.util.Arrays;
 import java.util.Iterator;
-import java.util.List;
-import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class re0 {
-    public final d41 a;
-    public long a0;
-    public int a1;
-    public int a2;
-    public int a3;
-    public xe0 b;
-    public final ArrayList b0;
-    public final o32 b1;
-    public final o32 b2;
-    public List b3;
-    public String c;
-    public int c0;
-    public u31 c1;
-    public int c2;
-    public boolean c3;
-    public String d;
-    public String e;
-    public z30 f;
-    public boolean g;
-    public zd0 h;
-    public int ii;
-    public boolean jj;
-    public boolean kk;
-    public ue0 ll;
-    public final o32 mm;
-    public final o32 nn;
-    public final o32 oo;
-    public final List pp;
-    public int qq;
-    public int rr;
-    public int ss;
-    public int tt;
-    public String uu;
-    public xm1 vv;
-    public ir ww;
-    public boolean xx;
-    public long yy;
-    public final List zz;
+public final class re0 extends v32 implements wk0 {
+    public Context g;
+    public dn1 h;
+    public a40 ii;
+    public Iterator jj;
+    public long kk;
+    public long ll;
+    public boolean mm;
+    public byte nn;
+    public final /* synthetic */ se0 oo;
+    public final /* synthetic */ k41 pp;
+    public final /* synthetic */ hk0 qq;
 
-    public re0(d41 d41Var) {
-        d41Var.getClass();
-        this.a = d41Var;
-        this.c = "";
-        this.d = "";
-        this.e = "";
-        this.ii = -1;
-        this.ll = new ue0();
-        this.mm = new o32(new de0(this, (byte) 0));
-        this.nn = new o32(new de0(this, (byte) 4));
-        this.oo = new o32(new de0(this, (byte) 11));
-        uy.h3(Integer.valueOf(R.string.native_rule_brazilian), Integer.valueOf(R.string.native_rule_american), Integer.valueOf(R.string.native_rule_international), Integer.valueOf(R.string.native_rule_russian), Integer.valueOf(R.string.native_rule_spanish), Integer.valueOf(R.string.native_rule_italian), Integer.valueOf(R.string.native_rule_czech), Integer.valueOf(R.string.native_rule_thai), Integer.valueOf(R.string.native_rule_turkish));
-        this.pp = uy.h3(null, ae0.c, ae0.d, ae0.e, ae0.f, ae0.g);
-        this.zz = uy.h3(3000L, 7000L, 15000L);
-        this.b0 = new ArrayList();
-        this.b1 = new o32(new de0(this, (byte) 13));
-        this.b2 = new o32(new de0(this, (byte) 14));
-        this.b3 = ib0.c;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public re0(se0 se0Var, k41 k41Var, hk0 hk0Var, t10 t10Var) {
+        super(2, t10Var);
+        this.oo = se0Var;
+        this.pp = k41Var;
+        this.qq = hk0Var;
     }
 
-    public static String tt(String str) {
-        Object obj;
-        Object obj2;
-        sq0 sq0Var = jr.a;
-        str.getClass();
-        if (str.equals("t_opening")) {
-            str = "t_tactic";
-        } else {
-            String str2 = (String) jr.g.get(str);
-            if (str2 != null) {
-                str = str2;
-            }
-        }
-        if (jr.b(str) != null) {
-            return str;
-        }
-        ArrayList arrayList = jr.e;
-        int size = arrayList.size();
-        int i = 0;
-        int i2 = 0;
-        do {
-            obj = null;
-            if (i2 >= size) {
-                obj2 = null;
-                break;
-            }
-            obj2 = arrayList.get(i2);
-            i2++;
-        } while (!yq0.a(((ir) obj2).a, str));
-        ir irVar = (ir) obj2;
-        if (irVar != null) {
-            if (irVar.d <= 0) {
-                irVar = null;
-            }
-            if (irVar != null) {
-                sq0 sq0Var2 = jr.a;
-                return jr.a(irVar.b);
-            }
-        }
-        ArrayList arrayList2 = jr.e;
-        int size2 = arrayList2.size();
-        while (i < size2) {
-            Object obj3 = arrayList2.get(i);
-            i++;
-            if (yq0.a(((ir) obj3).a, str)) {
-                obj = obj3;
-                break;
-            }
-        }
-        ir irVar2 = (ir) obj;
-        return irVar2 != null ? irVar2.a : "auto_best";
+    @Override // defpackage.wk0
+    public final Object g(Object obj, Object obj2) {
+        return ((re0) jj((t10) obj2, (w20) obj)).kk(qc2.a);
     }
 
-    public final long a() {
-        if (yq0.a(this.uu, "daily")) {
-            z30 z30Var = this.f;
-            if (z30Var != null) {
-                return v41.ll((System.currentTimeMillis() + z30Var.c) - z30Var.b, 0L, 3600000L);
-            }
-        } else if (this.a0 > 0) {
-            long jCurrentTimeMillis = System.currentTimeMillis() - this.a0;
-            if (jCurrentTimeMillis >= 0) {
-                return jCurrentTimeMillis;
-            }
-        }
-        return 0L;
+    @Override // defpackage.id
+    public final t10 jj(t10 t10Var, Object obj) {
+        return new re0(this.oo, this.pp, this.qq, t10Var);
     }
 
-    public final void b() {
-        xe0 xe0Var;
-        Object or1Var;
-        if (this.c3 || (xe0Var = this.b) == null) {
-            return;
-        }
-        String str = this.uu;
-        if (str != null) {
-            if (str.equals("daily") || !this.jj || xe0Var.c()) {
-                return;
-            }
-            mm(mr.e, false);
-            return;
-        }
-        if (this.kk) {
-            return;
-        }
-        if (this.jj || xe0Var.h || xe0Var.g != 0) {
-            this.kk = true;
-            this.ll = this.ll.c(xe0Var.a, xe0Var.b(), System.currentTimeMillis());
-            try {
-                ((ve0) this.mm.a()).b(this.ll);
-                or1Var = zb2.a;
-            } catch (Throwable th) {
-                or1Var = new or1(th);
-            }
-            if (pr1.a(or1Var) != null) {
-                Toast.makeText(this.a.a, R.string.native_save_failed, 1).show();
-            }
-        }
-    }
-
-    public final boolean c() {
-        return this.b != null;
-    }
-
-    public final nr d() {
-        return (nr) this.b1.a();
-    }
-
-    public final void e() throws Throwable {
-        xe0 xe0Var = this.b;
-        if (xe0Var == null || xe0Var.c()) {
-            return;
-        }
-        d41 d41Var = this.a;
-        dg0 dg0Var = d41Var.h;
-        dg0 dg0Var2 = d41Var.h;
-        Context context = d41Var.a;
-        z51 z51Var = d41Var.b;
-        dg0Var.b();
-        if (this.ii != xe0Var.e) {
-            Integer numD = xe0Var.d();
-            if (numD != null) {
-                int iIntValue = numD.intValue();
-                this.ii = xe0Var.e;
-                z51Var.setTeacherMarks(r40.b3(new yh(iIntValue, xe0Var.b.jj(), c11.d)));
-                z51Var.h();
-                String string = context.getString(R.string.study_hint_shown);
-                string.getClass();
-                oo(string);
-                return;
-            }
-            return;
-        }
-        xe0 xe0Var2 = this.b;
-        if (xe0Var2 == null || xe0Var2.c()) {
-            return;
-        }
-        ArrayList arrayListF = xe0Var2.f();
-        dg0Var2.b();
-        z51Var.setGame(xe0Var2.b);
-        z51Var.h();
-        String string2 = context.getString(R.string.study_answer_line, ty.as(arrayListF, " ", null, null, null, 62));
-        string2.getClass();
-        this.c = string2;
-        if (this.c3) {
-            dg0Var2.c(new bg0(false, string2, "", context.getString(R.string.mistakes_next), new de0(this, (byte) 16), null, null, null, null, 992));
-        } else if (this.uu != null) {
-            mm(mr.e, true);
-        } else {
-            z91 z91Var = d41Var.e;
-            Map map = h12.a;
-            z91Var.h(h12.a(context, xe0Var2.a, null));
-        }
-        if (yq0.a(this.uu, "daily")) {
-            context.getApplicationContext().getSharedPreferences("challenges", 0).edit().putLong("daily_done_day", this.yy).remove("daily_attempt_day").remove("daily_attempt_start").remove("daily_attempt_offset").remove("daily_attempt_server").remove("daily_attempt_attest").apply();
-            this.f = null;
-        }
-        b();
-        d41Var.d.a();
-    }
-
-    public final void f() {
-        b();
-        d41 d41Var = this.a;
-        d41Var.h.b();
-        this.b = null;
-        this.c = "";
-        this.d = "";
-        this.e = "";
-        this.g = false;
-        this.h = null;
-        this.uu = null;
-        this.vv = null;
-        this.ww = null;
-        this.a0 = 0L;
-        this.f = null;
-        this.yy = 0L;
-        this.c3 = false;
-        this.b3 = ib0.c;
-        this.c0 = 0;
-        this.c1 = null;
-        this.c2 = 0;
-        d41Var.e.h("");
-    }
-
-    public final String g(String str) {
-        Object obj;
-        sq0 sq0Var = jr.a;
-        hr hrVarB = jr.b(str);
-        d41 d41Var = this.a;
-        if (hrVarB != null) {
-            lm1 lm1Var = h92.f;
-            Context context = d41Var.a;
-            lm1Var.getClass();
-            return lm1.c(context, hrVarB);
-        }
-        ArrayList arrayList = jr.f;
-        int size = arrayList.size();
-        int i = 0;
-        do {
-            if (i >= size) {
-                obj = null;
-                break;
-            }
-            obj = arrayList.get(i);
-            i++;
-        } while (!yq0.a(((ir) obj).a, str));
-        ir irVar = (ir) obj;
-        if (irVar == null) {
-            String string = d41Var.a.getString(R.string.ch_for_you);
-            string.getClass();
-            return string;
-        }
-        lm1 lm1Var2 = h92.f;
-        Context context2 = d41Var.a;
-        hr hrVar = irVar.b;
-        lm1Var2.getClass();
-        return lm1.c(context2, hrVar);
-    }
-
-    public final String h(xe0 xe0Var) {
-        Context context = this.a.a;
-        String string = context.getString(R.string.study_remaining, context.getString(xe0Var.d == 0 ? R.string.native_light : R.string.native_dark), Integer.valueOf(((xe0Var.a.ii.size() - xe0Var.e) + 1) / 2));
-        string.getClass();
-        return string;
-    }
-
-    public final void ii() {
+    /* JADX WARN: Code duplicated, block: B:101:0x0336  */
+    /* JADX WARN: Code duplicated, block: B:108:0x034e  */
+    /* JADX WARN: Code duplicated, block: B:115:0x0366  */
+    /* JADX WARN: Code duplicated, block: B:117:0x0388  */
+    /* JADX WARN: Code duplicated, block: B:120:0x039a  */
+    /* JADX WARN: Code duplicated, block: B:124:0x03ba  */
+    /* JADX WARN: Code duplicated, block: B:127:0x03ea  */
+    /* JADX WARN: Code duplicated, block: B:130:0x03fe  */
+    /* JADX WARN: Code duplicated, block: B:141:0x044f  */
+    /* JADX WARN: Code duplicated, block: B:145:? A[ADDED_TO_REGION, RETURN, SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:24:0x011a  */
+    /* JADX WARN: Code duplicated, block: B:26:0x0128  */
+    /* JADX WARN: Code duplicated, block: B:28:0x0135  */
+    /* JADX WARN: Code duplicated, block: B:30:0x015a  */
+    /* JADX WARN: Code duplicated, block: B:33:0x016e  */
+    /* JADX WARN: Code duplicated, block: B:37:0x0180  */
+    /* JADX WARN: Code duplicated, block: B:39:0x0195  */
+    /* JADX WARN: Code duplicated, block: B:40:0x019e  */
+    /* JADX WARN: Code duplicated, block: B:43:0x01b7  */
+    /* JADX WARN: Code duplicated, block: B:44:0x01b9  */
+    /* JADX WARN: Code duplicated, block: B:60:0x023d  */
+    /* JADX WARN: Code duplicated, block: B:62:0x0249  */
+    /* JADX WARN: Code duplicated, block: B:63:0x024b  */
+    /* JADX WARN: Code duplicated, block: B:66:0x026b  */
+    /* JADX WARN: Code duplicated, block: B:67:0x026d  */
+    /* JADX WARN: Code duplicated, block: B:69:0x0270 A[ADDED_TO_REGION] */
+    /* JADX WARN: Code duplicated, block: B:79:0x02c1  */
+    /* JADX WARN: Code duplicated, block: B:84:0x02d1 A[DONT_INVERT] */
+    /* JADX WARN: Code duplicated, block: B:85:0x02d3  */
+    /* JADX WARN: Code duplicated, block: B:86:0x02ea  */
+    /* JADX WARN: Code duplicated, block: B:87:0x02ed  */
+    /* JADX WARN: Code duplicated, block: B:90:0x02f7  */
+    /* JADX WARN: Code duplicated, block: B:92:0x0308  */
+    /* JADX WARN: Code duplicated, block: B:93:0x030b  */
+    /* JADX WARN: Code duplicated, block: B:95:0x030f  */
+    /* JADX WARN: Code duplicated, block: B:98:0x0317  */
+    /* JADX WARN: Unsupported multi-entry loop pattern (BACK_EDGE: B:127:0x03ea -> B:128:0x03ee). Please report as a decompilation issue!!! */
+    @Override // defpackage.id
+    public final Object kk(Object obj) throws Throwable {
+        Context context;
+        long jW0;
+        Object objE3;
+        dn1 dn1Var;
+        String strMe;
+        SharedPreferences sharedPreferences;
+        Boolean boolValueOf;
         String str;
-        zd0 zd0Var;
-        if (this.c3) {
-            ll();
-            return;
-        }
-        b();
-        if (this.uu != null) {
-            kk();
-            return;
-        }
-        String str2 = this.qq == 0 ? "chess" : "draughts";
-        if (str2.equals("draughts")) {
-            List list = jw0.a;
-            str = ((l80) list.get(v41.jj(this.rr, 0, list.size() - 1))).a;
-        } else {
-            str = null;
-        }
-        int i = this.tt;
-        Integer numValueOf = i > 0 ? Integer.valueOf(i) : null;
-        ae0 ae0Var = (ae0) this.pp.get(this.ss);
-        ue0 ue0Var = this.ll;
-        xe0 xe0Var = this.b;
-        wr.vv(this.a.c, null, new he0(this, str2, str, ae0Var, numValueOf, ue0Var, (xe0Var == null || (zd0Var = xe0Var.a) == null) ? null : zd0Var.a, null), 3);
-    }
-
-    public final void jj() {
-        String str = this.uu;
-        if (str == null) {
-            return;
-        }
-        wr.vv(this.a.c, null, new fe((Object) this, (Object) str, (s10) null, (byte) 7), 3);
-    }
-
-    /* JADX WARN: Code duplicated, block: B:18:0x00cb  */
-    public final void kk() {
-        yg1 yg1Var;
-        String string;
-        if (yq0.a(this.uu, "daily")) {
-            qq("auto");
-            return;
-        }
-        if (this.a1 < 5) {
-            jj();
-            return;
-        }
-        d41 d41Var = this.a;
-        Context context = d41Var.a;
-        int i = this.a1;
-        int i2 = this.a2;
-        int i3 = this.a3;
-        ArrayList arrayList = this.b0;
-        List<yg1> listK = ty.K(arrayList);
-        this.a1 = 0;
-        this.a2 = 0;
-        this.a3 = 0;
-        arrayList.clear();
-        d41Var.h.b();
-        lr lrVarB = d().b();
-        String str = this.uu;
-        if (str == null) {
-            str = "auto";
-        }
-        LinearLayout linearLayout = new LinearLayout(context);
-        linearLayout.setOrientation(1);
-        String string2 = context.getString(R.string.ch_round_body, Integer.valueOf(i2), Integer.valueOf(i), Integer.valueOf(i3));
-        string2.getClass();
-        TextView textViewX = z90.X(context, string2, 17.0f, 800, R.color.rb_ink);
-        LinearLayout.LayoutParams layoutParamsHe = z90.he(context, 0, 0, 0, 14);
-        layoutParamsHe.setMarginStart(z90.e0(context, 4));
-        linearLayout.addView(textViewX, layoutParamsHe);
-        if (str.equals("auto") || str.equals("daily")) {
-            yg1Var = new yg1(context.getString(R.string.ch_overall, Integer.valueOf(lrVarB.b()), Integer.valueOf(lrVarB.c())), Integer.valueOf(lrVarB.c()));
-        } else {
-            sq0 sq0Var = jr.a;
-            if (jr.b(str) == null) {
-                e41 e41VarD = lrVarB.d(str);
-                yg1Var = new yg1(context.getString(R.string.ch_level_line, g(str), Integer.valueOf(e41VarD.a())), Integer.valueOf(e41VarD.c));
-            } else {
-                yg1Var = new yg1(context.getString(R.string.ch_overall, Integer.valueOf(lrVarB.b()), Integer.valueOf(lrVarB.c())), Integer.valueOf(lrVarB.c()));
-            }
-        }
-        Object obj = yg1Var.c;
-        obj.getClass();
-        int iIntValue = ((Number) yg1Var.d).intValue();
-        TextView textViewX2 = z90.X(context, (String) obj, 13.0f, 500, R.color.rb_sub);
-        LinearLayout.LayoutParams layoutParamsHe2 = z90.he(context, 14, 0, 0, 12);
-        layoutParamsHe2.setMarginStart(z90.e0(context, 4));
-        linearLayout.addView(textViewX2, layoutParamsHe2);
-        int iSqrt = (int) ((Math.sqrt(((((double) (iIntValue < 0 ? 0 : iIntValue)) / 25.0d) * 4.0d) + 1.0d) + 1.0d) / 2.0d);
-        long j = iSqrt;
-        long j2 = j * 25 * ((long) (iSqrt - 1));
-        long j3 = ((long) (iSqrt + 1)) * 25 * j;
-        ProgressBar progressBar = new ProgressBar(context, null, android.R.attr.progressBarStyleHorizontal);
-        progressBar.setMax((int) (j3 - j2));
-        progressBar.setProgress((int) (((long) iIntValue) - j2));
-        progressBar.setProgressTintList(ColorStateList.valueOf(context.getColor(R.color.rb_ac)));
-        progressBar.setProgressBackgroundTintList(ColorStateList.valueOf(context.getColor(R.color.rb_line)));
-        progressBar.setContentDescription(iIntValue + " / " + j3 + " XP");
-        linearLayout.addView(progressBar, z90.he(context, 6, 0, z90.e0(context, 8), 4));
-        for (yg1 yg1Var2 : listK) {
-            String str2 = (String) yg1Var2.c;
-            int iIntValue2 = ((Number) yg1Var2.d).intValue();
-            int color = context.getColor(R.color.rb_ac);
-            int iE0 = z90.e0(context, 16);
-            String string3 = context.getString(R.string.ch_level_up, Integer.valueOf(iIntValue2), g(str2));
-            string3.getClass();
-            TextView textViewX3 = z90.X(context, z90.z0(context, R.drawable.lc_star, color, iE0, string3), 14.0f, 700, R.color.rb_ac_ink);
-            LinearLayout.LayoutParams layoutParamsHe3 = z90.he(context, 10, 0, 0, 12);
-            layoutParamsHe3.setMarginStart(z90.e0(context, 4));
-            linearLayout.addView(textViewX3, layoutParamsHe3);
-        }
-        l40 l40VarY = ks1.y(context, ks1.E());
-        int i4 = l40VarY.b;
-        if (l40VarY.a() == 0) {
-            string = fy1.zz(context.getString(R.string.fb_goal_done), i4 > 0 ? fy1.xx(" · ", context.getResources().getQuantityString(R.plurals.fb_streak, i4, Integer.valueOf(i4))) : "");
-        } else {
-            string = context.getString(R.string.fb_daily, Integer.valueOf(l40VarY.a), 5);
-            string.getClass();
-        }
-        TextView textViewX4 = z90.X(context, z90.z0(context, R.drawable.lc_flame, context.getColor(R.color.rb_warm), z90.e0(context, 16), string), 14.0f, 700, R.color.rb_ink);
-        LinearLayout.LayoutParams layoutParamsHe4 = z90.he(context, 14, 0, 0, 12);
-        layoutParamsHe4.setMarginStart(z90.e0(context, 4));
-        linearLayout.addView(textViewX4, layoutParamsHe4);
-        cq1 cq1Var = new cq1();
-        String string4 = context.getString(R.string.ch_more);
-        string4.getClass();
-        TextView textViewMm = z90.mm(8, new fe0(cq1Var, this, (byte) 2), context, string4);
-        textViewMm.setTag("ch.more");
-        linearLayout.addView(textViewMm, z90.he(context, 20, 0, 0, 12));
-        String string5 = context.getString(R.string.ch_back);
-        string5.getClass();
-        TextView textViewLl = z90.ll(context, string5, true, true, new fe0(cq1Var, this, (byte) 3));
-        textViewLl.setTag("ch.back");
-        linearLayout.addView(textViewLl, z90.he(context, 8, 0, 0, 12));
-        String string6 = context.getString(R.string.ch_round_title);
-        string6.getClass();
-        wi wiVarP = z90.P(context, string6, linearLayout, null);
-        cq1Var.c = wiVarP;
-        wiVarP.show();
-    }
-
-    public final void ll() {
-        zd0 zd0Var;
-        u31 u31Var = (u31) ty.is(this.c0, this.b3);
-        byte b = 1;
-        byte b2 = 0;
-        d41 d41Var = this.a;
-        String str = null;
-        if (u31Var != null) {
-            String str2 = u31Var.f;
-            this.c1 = u31Var;
-            String str3 = "mistake:" + u31Var.a + ":" + u31Var.b;
-            pp(new zd0(str3, ae0.d, "mistakes", 2, u31Var.c, ib0.c, r40.b3(u31Var.d), null, "own game", u31Var.h, 512), false);
-            xe0 xe0Var = this.b;
-            if (xe0Var != null && (zd0Var = xe0Var.a) != null) {
-                str = zd0Var.a;
-            }
-            if (!yq0.a(str, str3)) {
-                this.c0++;
-                ll();
-                return;
-            }
-            Context context = d41Var.a;
-            String string = !e02.m(str2) ? context.getString(R.string.mistakes_objective_played, str2) : context.getString(R.string.mistakes_objective);
-            string.getClass();
-            this.e = string;
-            this.d = string;
-            d41Var.d.a();
-            return;
-        }
-        Context context2 = d41Var.a;
-        int i = this.c2;
-        int size = this.b3.size();
-        ss(uy.h3(new yg1("target", "mistakes_done"), new yg1("right", Integer.valueOf(v41.jj(i, 0, 999))), new yg1("total", Integer.valueOf(v41.jj(size, 0, 999)))));
-        d41Var.h.b();
-        LinearLayout linearLayout = new LinearLayout(context2);
-        linearLayout.setOrientation(1);
-        String string2 = context2.getString(R.string.mistakes_done_body, Integer.valueOf(i), Integer.valueOf(size));
-        string2.getClass();
-        TextView textViewX = z90.X(context2, string2, 17.0f, 800, R.color.rb_ink);
-        LinearLayout.LayoutParams layoutParamsHe = z90.he(context2, 0, 0, 0, 14);
-        layoutParamsHe.setMarginStart(z90.e0(context2, 4));
-        linearLayout.addView(textViewX, layoutParamsHe);
-        cq1 cq1Var = new cq1();
-        String string3 = context2.getString(R.string.mistakes_again);
-        string3.getClass();
-        TextView textViewMm = z90.mm(8, new fe0(cq1Var, this, b2), context2, string3);
-        textViewMm.setTag("ms.again");
-        linearLayout.addView(textViewMm, z90.he(context2, 20, 0, 0, 12));
-        String string4 = context2.getString(R.string.ch_back);
-        string4.getClass();
-        TextView textViewLl = z90.ll(context2, string4, true, true, new fe0(cq1Var, this, b));
-        textViewLl.setTag("ms.back");
-        linearLayout.addView(textViewLl, z90.he(context2, 8, 0, 0, 12));
-        String string5 = context2.getString(R.string.mistakes_done);
-        string5.getClass();
-        wi wiVarP = z90.P(context2, string5, linearLayout, null);
-        cq1Var.c = wiVarP;
-        wiVarP.show();
-    }
-
-    /* JADX WARN: Code duplicated, block: B:46:0x0097  */
-    public final kr mm(mr mrVar, boolean z) {
-        xm1 xm1Var;
-        ir irVar;
-        Object or1Var;
-        mr mrVar2;
-        Object or1Var2;
-        lr lrVar;
-        d41 d41Var;
-        i92 i92Var;
-        Object or1Var3;
-        z30 z30Var;
-        i92 i92Var2;
-        lr lrVarA;
-        if (!this.xx && (xm1Var = this.vv) != null && (irVar = this.ww) != null) {
-            String str = irVar.a;
-            hr hrVar = irVar.b;
-            int i = irVar.d;
-            this.xx = true;
-            long jA = a();
-            d41 d41Var2 = this.a;
-            if (z) {
-                try {
-                    ks1.l(d41Var2.a);
-                } catch (Throwable unused) {
+        boolean z;
+        Context context2;
+        dn1 dn1Var2;
+        long j;
+        Context context3;
+        dn1 dn1Var3;
+        long j2;
+        hn hnVar;
+        long j3;
+        SharedPreferences sharedPreferences2;
+        a40 a40Var;
+        boolean z2;
+        Context context4;
+        dn1 dn1Var4;
+        long j4;
+        a40 a40Var2;
+        Object objE4;
+        a40 a40Var3;
+        boolean z3;
+        long j5;
+        long j6;
+        a40 a40Var4;
+        String str2;
+        k41 k41Var;
+        a40 a40Var5;
+        Iterator it;
+        dn1 dn1Var5;
+        long j7;
+        Iterator it2;
+        boolean z4;
+        long jLongValue;
+        long j8;
+        Context context5;
+        dn1 dn1Var6;
+        String str3;
+        String str4;
+        qc2 qc2Var;
+        long j9;
+        Object objE5;
+        boolean z5;
+        se0 se0Var = this.oo;
+        i41 i41Var = se0Var.a;
+        byte b = this.nn;
+        qc2 qc2Var2 = qc2.a;
+        x20 x20Var = x20.c;
+        switch (b) {
+            case 0:
+                dl2.h3(obj);
+                context = i41Var.a;
+                jW0 = aa0.w0();
+                if (aa0.g1(context, jW0)) {
+                    se0Var.ss(aa0.c0("done"));
+                    eg0 eg0Var = i41Var.h;
+                    String string = context.getString(R.string.ch_daily);
+                    string.getClass();
+                    String string2 = context.getString(R.string.ch_daily_next, aa0.b2(aa0.v0()));
+                    string2.getClass();
+                    eg0Var.c(new cg0(true, string, string2, context.getString(R.string.ch_back), new ee0(se0Var, (byte) 18), null, null, null, null, 992));
+                    return qc2Var2;
                 }
-            }
-            try {
-                or1Var = d().b();
-            } catch (Throwable th) {
-                or1Var = new or1(th);
-            }
-            if (or1Var instanceof or1) {
-                or1Var = null;
-            }
-            lr lrVar2 = (lr) or1Var;
-            if (lrVar2 != null) {
-                try {
-                    mrVar2 = mrVar;
-                    try {
-                        or1Var2 = lrVar2.e(irVar.a, xm1Var, mrVar2, jA);
-                        jA = jA;
-                    } catch (Throwable th2) {
-                        th = th2;
-                        jA = jA;
-                        or1Var2 = new or1(th);
-                    }
-                } catch (Throwable th3) {
-                    th = th3;
-                    mrVar2 = mrVar;
-                }
-                if (or1Var2 instanceof or1) {
-                    or1Var2 = null;
-                }
-                yg1 yg1Var = (yg1) or1Var2;
-                if (yg1Var != null) {
-                    lr lrVar3 = (lr) yg1Var.c;
-                    kr krVar = (kr) yg1Var.d;
-                    if (!yq0.a(this.uu, "daily") || mrVar2 == mr.e) {
-                        lrVar = lrVar3;
-                        d41Var = d41Var2;
-                    } else {
-                        long j = this.yy;
-                        if (j == lrVar3.c) {
-                            long j2 = lrVar3.d;
-                            if (1 > j2 || j2 > jA) {
-                                d41Var = d41Var2;
-                                lrVarA = lr.a(lrVar3, null, null, j, jA, 0, 19);
-                            } else {
-                                lrVarA = lrVar3;
-                                d41Var = d41Var2;
+                y40 y40Var = z60.b;
+                pe0 pe0Var = new pe0(se0Var, jW0, null);
+                this.g = context;
+                this.kk = jW0;
+                this.nn = (byte) 1;
+                objE3 = yr.e3(y40Var, pe0Var, this);
+                if (objE3 != x20Var) {
+                    dn1Var = (dn1) objE3;
+                    if (((Boolean) i41Var.f.a()).booleanValue() && zq0.a(se0Var.uu, "daily")) {
+                        if (dn1Var == null) {
+                            String string3 = context.getString(R.string.ch_none);
+                            string3.getClass();
+                            se0Var.oo(string3);
+                            return qc2Var2;
+                        }
+                        se0Var.yy = jW0;
+                        context.getClass();
+                        if (!aa0.C(context).d) {
+                            this.g = context;
+                            this.h = dn1Var;
+                            this.kk = jW0;
+                            this.nn = (byte) 2;
+                            hnVar = new hn(1, yr.oo(this));
+                            hnVar.vv();
+                            ne0 ne0Var = new ne0(hnVar, (byte) 0);
+                            sn0.h(context, ne0Var, ne0Var, true);
+                            if (hnVar.tt() != x20Var) {
+                                long j10 = jW0;
+                                context3 = context;
+                                dn1Var3 = dn1Var;
+                                j3 = j10;
+                                if (((Boolean) i41Var.f.a()).booleanValue() && zq0.a(se0Var.uu, "daily")) {
+                                    j = j3;
+                                    str = "daily_done_day";
+                                    dn1Var2 = dn1Var3;
+                                    context2 = context3;
+                                    context2.getClass();
+                                    sharedPreferences2 = context2.getApplicationContext().getSharedPreferences("challenges", 0);
+                                    if (sharedPreferences2.getLong("daily_attempt_day", Long.MIN_VALUE) == j) {
+                                        j5 = sharedPreferences2.getLong("daily_attempt_start", 0L);
+                                        if (j5 <= 0) {
+                                            a40Var = null;
+                                        } else {
+                                            a40Var = new a40(j, j5, sharedPreferences2.getLong("daily_attempt_offset", 0L), sharedPreferences2.getBoolean("daily_attempt_server", false), sharedPreferences2.getBoolean("daily_attempt_attest", false));
+                                        }
+                                    } else {
+                                        a40Var = null;
+                                    }
+                                    if (aa0.me(context2) != null) {
+                                        z2 = true;
+                                    } else {
+                                        z2 = false;
+                                    }
+                                    if (z2 || (a40Var != null && a40Var.d)) {
+                                        context4 = context2;
+                                        dn1Var4 = dn1Var2;
+                                        j4 = j;
+                                        a40Var2 = null;
+                                        if (((Boolean) i41Var.f.a()).booleanValue() && zq0.a(se0Var.uu, "daily") && !aa0.g1(context4, j4)) {
+                                            if (a40Var2 != null) {
+                                                j6 = j4;
+                                                a40Var = a40Var2;
+                                            } else if (a40Var == null) {
+                                                j6 = j4;
+                                                a40Var = new a40(j6, System.currentTimeMillis(), 0L, false, false);
+                                                aa0.H(context4, a40Var);
+                                            } else {
+                                                j6 = j4;
+                                            }
+                                            se0Var.f = a40Var;
+                                            if (a40Var.e) {
+                                                yr.vv(i41Var.c, z60.b, new oe0(context4, null, (byte) 0), 2);
+                                            }
+                                            if (z2) {
+                                                a40Var4 = se0Var.f;
+                                                if (a40Var4 == null && a40Var4.d) {
+                                                    str2 = "ranked";
+                                                } else {
+                                                    str2 = "pending";
+                                                }
+                                            } else {
+                                                str2 = "unranked";
+                                            }
+                                            se0Var.ss(aa0.c0(str2));
+                                            tq0 tq0Var = lr.a;
+                                            se0Var.rr(dn1Var4, lr.c("best"), context4.getString(R.string.ch_daily));
+                                            k41Var = this.pp;
+                                            if (k41Var != null && zq0.a(k41Var.c, dn1Var4.a) && !k41Var.ii) {
+                                                se0Var.nn(k41Var);
+                                            }
+                                            this.qq.a();
+                                            if (z2 && ((a40Var5 = se0Var.f) == null || !a40Var5.d)) {
+                                                it = se0Var.zz.iterator();
+                                                dn1Var5 = dn1Var4;
+                                                j7 = j6;
+                                                if (it.hasNext()) {
+                                                    qc2 qc2Var3 = qc2Var2;
+                                                    se0Var.ss(aa0.c0("no_rank"));
+                                                    Toast.makeText(context4, R.string.ch_daily_no_rank, 1).show();
+                                                    return qc2Var3;
+                                                }
+                                                jLongValue = ((Number) it.next()).longValue();
+                                                this.g = context4;
+                                                this.h = dn1Var5;
+                                                this.ii = null;
+                                                this.jj = it;
+                                                this.kk = j7;
+                                                this.mm = z2;
+                                                this.ll = jLongValue;
+                                                this.nn = (byte) 5;
+                                                if (zq0.ii(jLongValue, this) != x20Var) {
+                                                    it2 = it;
+                                                    z4 = z2;
+                                                    j8 = j7;
+                                                    context5 = context4;
+                                                    dn1Var6 = dn1Var5;
+                                                    if (((Boolean) i41Var.f.a()).booleanValue() && zq0.a(se0Var.uu, "daily")) {
+                                                        context5.getClass();
+                                                        str3 = str;
+                                                        if (context5.getApplicationContext().getSharedPreferences("challenges", 0).getLong(str3, Long.MIN_VALUE) != j8) {
+                                                            y40 y40Var2 = z60.b;
+                                                            qe0 qe0Var = new qe0(context5, j8, dn1Var6, null, (byte) 0);
+                                                            str4 = str3;
+                                                            qc2Var = qc2Var2;
+                                                            j9 = j8;
+                                                            dn1Var5 = dn1Var6;
+                                                            this.g = context5;
+                                                            this.h = dn1Var5;
+                                                            this.ii = null;
+                                                            this.jj = it2;
+                                                            this.kk = j9;
+                                                            this.mm = z4;
+                                                            this.ll = jLongValue;
+                                                            this.nn = (byte) 6;
+                                                            objE5 = yr.e3(y40Var2, qe0Var, this);
+                                                            if (objE5 != x20Var) {
+                                                                z5 = z4;
+                                                                it = it2;
+                                                                context4 = context5;
+                                                                a40 a40Var6 = (a40) objE5;
+                                                                if (((Boolean) i41Var.f.a()).booleanValue() || !zq0.a(se0Var.uu, "daily")) {
+                                                                    return qc2Var;
+                                                                }
+                                                                context4.getClass();
+                                                                long j11 = j9;
+                                                                String str5 = str4;
+                                                                if (context4.getApplicationContext().getSharedPreferences("challenges", 0).getLong(str5, Long.MIN_VALUE) == j11) {
+                                                                    return qc2Var;
+                                                                }
+                                                                if (a40Var6 != null) {
+                                                                    se0Var.ss(aa0.c0("ranked_late"));
+                                                                    se0Var.f = a40Var6;
+                                                                    if (a40Var6.e) {
+                                                                        yr.vv(i41Var.c, z60.b, new oe0(context4, null, (byte) 1), 2);
+                                                                    }
+                                                                    i41Var.d.a();
+                                                                    return qc2Var;
+                                                                }
+                                                                z2 = z5;
+                                                                str = str5;
+                                                                j7 = j11;
+                                                                qc2Var2 = qc2Var;
+                                                                if (it.hasNext()) {
+                                                                    qc2 qc2Var4 = qc2Var2;
+                                                                    se0Var.ss(aa0.c0("no_rank"));
+                                                                    Toast.makeText(context4, R.string.ch_daily_no_rank, 1).show();
+                                                                    return qc2Var4;
+                                                                }
+                                                                jLongValue = ((Number) it.next()).longValue();
+                                                                this.g = context4;
+                                                                this.h = dn1Var5;
+                                                                this.ii = null;
+                                                                this.jj = it;
+                                                                this.kk = j7;
+                                                                this.mm = z2;
+                                                                this.ll = jLongValue;
+                                                                this.nn = (byte) 5;
+                                                                if (zq0.ii(jLongValue, this) != x20Var) {
+                                                                    it2 = it;
+                                                                    z4 = z2;
+                                                                    j8 = j7;
+                                                                    context5 = context4;
+                                                                    dn1Var6 = dn1Var5;
+                                                                    if (((Boolean) i41Var.f.a()).booleanValue()) {
+                                                                        context5.getClass();
+                                                                        str3 = str;
+                                                                        if (context5.getApplicationContext().getSharedPreferences("challenges", 0).getLong(str3, Long.MIN_VALUE) != j8) {
+                                                                            y40 y40Var3 = z60.b;
+                                                                            qe0 qe0Var2 = new qe0(context5, j8, dn1Var6, null, (byte) 0);
+                                                                            str4 = str3;
+                                                                            qc2Var = qc2Var2;
+                                                                            j9 = j8;
+                                                                            dn1Var5 = dn1Var6;
+                                                                            this.g = context5;
+                                                                            this.h = dn1Var5;
+                                                                            this.ii = null;
+                                                                            this.jj = it2;
+                                                                            this.kk = j9;
+                                                                            this.mm = z4;
+                                                                            this.ll = jLongValue;
+                                                                            this.nn = (byte) 6;
+                                                                            objE5 = yr.e3(y40Var3, qe0Var2, this);
+                                                                            if (objE5 != x20Var) {
+                                                                                z5 = z4;
+                                                                                it = it2;
+                                                                                context4 = context5;
+                                                                                a40 a40Var7 = (a40) objE5;
+                                                                                if (((Boolean) i41Var.f.a()).booleanValue()) {
+                                                                                    return qc2Var;
+                                                                                }
+                                                                                return qc2Var;
+                                                                            }
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    } else {
+                                        y40 y40Var4 = z60.b;
+                                        long j12 = j;
+                                        qe0 qe0Var3 = new qe0(context2, j12, dn1Var2, null, (byte) 1);
+                                        context4 = context2;
+                                        j4 = j12;
+                                        dn1Var4 = dn1Var2;
+                                        this.g = context4;
+                                        this.h = dn1Var4;
+                                        this.ii = a40Var;
+                                        this.kk = j4;
+                                        this.mm = z2;
+                                        this.nn = (byte) 4;
+                                        objE4 = yr.e3(y40Var4, qe0Var3, this);
+                                        if (objE4 != x20Var) {
+                                            boolean z6 = z2;
+                                            a40Var3 = a40Var;
+                                            z3 = z6;
+                                            a40Var2 = (a40) objE4;
+                                            a40 a40Var8 = a40Var3;
+                                            z2 = z3;
+                                            a40Var = a40Var8;
+                                            if (((Boolean) i41Var.f.a()).booleanValue()) {
+                                                if (a40Var2 != null) {
+                                                    j6 = j4;
+                                                    a40Var = a40Var2;
+                                                } else if (a40Var == null) {
+                                                    j6 = j4;
+                                                    a40Var = new a40(j6, System.currentTimeMillis(), 0L, false, false);
+                                                    aa0.H(context4, a40Var);
+                                                } else {
+                                                    j6 = j4;
+                                                }
+                                                se0Var.f = a40Var;
+                                                if (a40Var.e) {
+                                                    yr.vv(i41Var.c, z60.b, new oe0(context4, null, (byte) 0), 2);
+                                                }
+                                                if (z2) {
+                                                    str2 = "unranked";
+                                                } else {
+                                                    a40Var4 = se0Var.f;
+                                                    if (a40Var4 == null) {
+                                                        str2 = "pending";
+                                                    } else {
+                                                        str2 = "pending";
+                                                    }
+                                                }
+                                                se0Var.ss(aa0.c0(str2));
+                                                tq0 tq0Var2 = lr.a;
+                                                se0Var.rr(dn1Var4, lr.c("best"), context4.getString(R.string.ch_daily));
+                                                k41Var = this.pp;
+                                                if (k41Var != null) {
+                                                    se0Var.nn(k41Var);
+                                                }
+                                                this.qq.a();
+                                                if (z2) {
+                                                    it = se0Var.zz.iterator();
+                                                    dn1Var5 = dn1Var4;
+                                                    j7 = j6;
+                                                    if (it.hasNext()) {
+                                                        qc2 qc2Var5 = qc2Var2;
+                                                        se0Var.ss(aa0.c0("no_rank"));
+                                                        Toast.makeText(context4, R.string.ch_daily_no_rank, 1).show();
+                                                        return qc2Var5;
+                                                    }
+                                                    jLongValue = ((Number) it.next()).longValue();
+                                                    this.g = context4;
+                                                    this.h = dn1Var5;
+                                                    this.ii = null;
+                                                    this.jj = it;
+                                                    this.kk = j7;
+                                                    this.mm = z2;
+                                                    this.ll = jLongValue;
+                                                    this.nn = (byte) 5;
+                                                    if (zq0.ii(jLongValue, this) != x20Var) {
+                                                        it2 = it;
+                                                        z4 = z2;
+                                                        j8 = j7;
+                                                        context5 = context4;
+                                                        dn1Var6 = dn1Var5;
+                                                        if (((Boolean) i41Var.f.a()).booleanValue()) {
+                                                            context5.getClass();
+                                                            str3 = str;
+                                                            if (context5.getApplicationContext().getSharedPreferences("challenges", 0).getLong(str3, Long.MIN_VALUE) != j8) {
+                                                                y40 y40Var5 = z60.b;
+                                                                qe0 qe0Var4 = new qe0(context5, j8, dn1Var6, null, (byte) 0);
+                                                                str4 = str3;
+                                                                qc2Var = qc2Var2;
+                                                                j9 = j8;
+                                                                dn1Var5 = dn1Var6;
+                                                                this.g = context5;
+                                                                this.h = dn1Var5;
+                                                                this.ii = null;
+                                                                this.jj = it2;
+                                                                this.kk = j9;
+                                                                this.mm = z4;
+                                                                this.ll = jLongValue;
+                                                                this.nn = (byte) 6;
+                                                                objE5 = yr.e3(y40Var5, qe0Var4, this);
+                                                                if (objE5 != x20Var) {
+                                                                    z5 = z4;
+                                                                    it = it2;
+                                                                    context4 = context5;
+                                                                    a40 a40Var9 = (a40) objE5;
+                                                                    if (((Boolean) i41Var.f.a()).booleanValue()) {
+                                                                        return qc2Var;
+                                                                    }
+                                                                    return qc2Var;
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
                             }
                         } else {
-                            d41Var = d41Var2;
-                            lrVarA = lr.a(lrVar3, null, null, j, jA, 0, 19);
+                            strMe = aa0.me(context);
+                            mq1 mq1Var = b70.a;
+                            sharedPreferences = context.getSharedPreferences("display_name", 0);
+                            if (sharedPreferences.contains("rank_opt_out")) {
+                                boolValueOf = Boolean.valueOf(sharedPreferences.getBoolean("rank_opt_out", false));
+                            } else {
+                                boolValueOf = null;
+                            }
+                            str = "daily_done_day";
+                            if (context.getApplicationContext().getSharedPreferences("challenges", 0).getLong("daily_name_asked_day", Long.MIN_VALUE) == jW0) {
+                                z = true;
+                            } else {
+                                z = false;
+                            }
+                            if (strMe == null || zq0.a(boolValueOf, Boolean.TRUE) || z) {
+                                context2 = context;
+                                dn1Var2 = dn1Var;
+                                j = jW0;
+                                context2.getClass();
+                                sharedPreferences2 = context2.getApplicationContext().getSharedPreferences("challenges", 0);
+                                if (sharedPreferences2.getLong("daily_attempt_day", Long.MIN_VALUE) == j) {
+                                    j5 = sharedPreferences2.getLong("daily_attempt_start", 0L);
+                                    if (j5 <= 0) {
+                                        a40Var = null;
+                                    } else {
+                                        a40Var = new a40(j, j5, sharedPreferences2.getLong("daily_attempt_offset", 0L), sharedPreferences2.getBoolean("daily_attempt_server", false), sharedPreferences2.getBoolean("daily_attempt_attest", false));
+                                    }
+                                } else {
+                                    a40Var = null;
+                                }
+                                if (aa0.me(context2) != null) {
+                                    z2 = true;
+                                } else {
+                                    z2 = false;
+                                }
+                                if (z2) {
+                                }
+                                context4 = context2;
+                                dn1Var4 = dn1Var2;
+                                j4 = j;
+                                a40Var2 = null;
+                                if (((Boolean) i41Var.f.a()).booleanValue()) {
+                                    if (a40Var2 != null) {
+                                        j6 = j4;
+                                        a40Var = a40Var2;
+                                    } else if (a40Var == null) {
+                                        j6 = j4;
+                                        a40Var = new a40(j6, System.currentTimeMillis(), 0L, false, false);
+                                        aa0.H(context4, a40Var);
+                                    } else {
+                                        j6 = j4;
+                                    }
+                                    se0Var.f = a40Var;
+                                    if (a40Var.e) {
+                                        yr.vv(i41Var.c, z60.b, new oe0(context4, null, (byte) 0), 2);
+                                    }
+                                    if (z2) {
+                                        str2 = "unranked";
+                                    } else {
+                                        a40Var4 = se0Var.f;
+                                        if (a40Var4 == null) {
+                                            str2 = "pending";
+                                        } else {
+                                            str2 = "pending";
+                                        }
+                                    }
+                                    se0Var.ss(aa0.c0(str2));
+                                    tq0 tq0Var3 = lr.a;
+                                    se0Var.rr(dn1Var4, lr.c("best"), context4.getString(R.string.ch_daily));
+                                    k41Var = this.pp;
+                                    if (k41Var != null) {
+                                        se0Var.nn(k41Var);
+                                    }
+                                    this.qq.a();
+                                    if (z2) {
+                                        it = se0Var.zz.iterator();
+                                        dn1Var5 = dn1Var4;
+                                        j7 = j6;
+                                        if (it.hasNext()) {
+                                            qc2 qc2Var6 = qc2Var2;
+                                            se0Var.ss(aa0.c0("no_rank"));
+                                            Toast.makeText(context4, R.string.ch_daily_no_rank, 1).show();
+                                            return qc2Var6;
+                                        }
+                                        jLongValue = ((Number) it.next()).longValue();
+                                        this.g = context4;
+                                        this.h = dn1Var5;
+                                        this.ii = null;
+                                        this.jj = it;
+                                        this.kk = j7;
+                                        this.mm = z2;
+                                        this.ll = jLongValue;
+                                        this.nn = (byte) 5;
+                                        if (zq0.ii(jLongValue, this) != x20Var) {
+                                            it2 = it;
+                                            z4 = z2;
+                                            j8 = j7;
+                                            context5 = context4;
+                                            dn1Var6 = dn1Var5;
+                                            if (((Boolean) i41Var.f.a()).booleanValue()) {
+                                                context5.getClass();
+                                                str3 = str;
+                                                if (context5.getApplicationContext().getSharedPreferences("challenges", 0).getLong(str3, Long.MIN_VALUE) != j8) {
+                                                    y40 y40Var6 = z60.b;
+                                                    qe0 qe0Var5 = new qe0(context5, j8, dn1Var6, null, (byte) 0);
+                                                    str4 = str3;
+                                                    qc2Var = qc2Var2;
+                                                    j9 = j8;
+                                                    dn1Var5 = dn1Var6;
+                                                    this.g = context5;
+                                                    this.h = dn1Var5;
+                                                    this.ii = null;
+                                                    this.jj = it2;
+                                                    this.kk = j9;
+                                                    this.mm = z4;
+                                                    this.ll = jLongValue;
+                                                    this.nn = (byte) 6;
+                                                    objE5 = yr.e3(y40Var6, qe0Var5, this);
+                                                    if (objE5 != x20Var) {
+                                                        z5 = z4;
+                                                        it = it2;
+                                                        context4 = context5;
+                                                        a40 a40Var10 = (a40) objE5;
+                                                        if (((Boolean) i41Var.f.a()).booleanValue()) {
+                                                            return qc2Var;
+                                                        }
+                                                        return qc2Var;
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            } else {
+                                context.getApplicationContext().getSharedPreferences("challenges", 0).edit().putLong("daily_name_asked_day", jW0).apply();
+                                this.g = context;
+                                this.h = dn1Var;
+                                this.kk = jW0;
+                                this.nn = (byte) 3;
+                                hn hnVar2 = new hn(1, yr.oo(this));
+                                hnVar2.vv();
+                                ne0 ne0Var2 = new ne0(hnVar2, (byte) 1);
+                                sn0.h(context, ne0Var2, ne0Var2, false);
+                                if (hnVar2.tt() != x20Var) {
+                                    long j13 = jW0;
+                                    context3 = context;
+                                    dn1Var3 = dn1Var;
+                                    j2 = j13;
+                                    if (((Boolean) i41Var.f.a()).booleanValue() && zq0.a(se0Var.uu, "daily")) {
+                                        j = j2;
+                                        dn1Var2 = dn1Var3;
+                                        context2 = context3;
+                                        context2.getClass();
+                                        sharedPreferences2 = context2.getApplicationContext().getSharedPreferences("challenges", 0);
+                                        if (sharedPreferences2.getLong("daily_attempt_day", Long.MIN_VALUE) == j) {
+                                            j5 = sharedPreferences2.getLong("daily_attempt_start", 0L);
+                                            if (j5 <= 0) {
+                                                a40Var = null;
+                                            } else {
+                                                a40Var = new a40(j, j5, sharedPreferences2.getLong("daily_attempt_offset", 0L), sharedPreferences2.getBoolean("daily_attempt_server", false), sharedPreferences2.getBoolean("daily_attempt_attest", false));
+                                            }
+                                        } else {
+                                            a40Var = null;
+                                        }
+                                        if (aa0.me(context2) != null) {
+                                            z2 = true;
+                                        } else {
+                                            z2 = false;
+                                        }
+                                        if (z2) {
+                                        }
+                                        context4 = context2;
+                                        dn1Var4 = dn1Var2;
+                                        j4 = j;
+                                        a40Var2 = null;
+                                        if (((Boolean) i41Var.f.a()).booleanValue()) {
+                                            if (a40Var2 != null) {
+                                                j6 = j4;
+                                                a40Var = a40Var2;
+                                            } else if (a40Var == null) {
+                                                j6 = j4;
+                                                a40Var = new a40(j6, System.currentTimeMillis(), 0L, false, false);
+                                                aa0.H(context4, a40Var);
+                                            } else {
+                                                j6 = j4;
+                                            }
+                                            se0Var.f = a40Var;
+                                            if (a40Var.e) {
+                                                yr.vv(i41Var.c, z60.b, new oe0(context4, null, (byte) 0), 2);
+                                            }
+                                            if (z2) {
+                                                str2 = "unranked";
+                                            } else {
+                                                a40Var4 = se0Var.f;
+                                                if (a40Var4 == null) {
+                                                    str2 = "pending";
+                                                } else {
+                                                    str2 = "pending";
+                                                }
+                                            }
+                                            se0Var.ss(aa0.c0(str2));
+                                            tq0 tq0Var4 = lr.a;
+                                            se0Var.rr(dn1Var4, lr.c("best"), context4.getString(R.string.ch_daily));
+                                            k41Var = this.pp;
+                                            if (k41Var != null) {
+                                                se0Var.nn(k41Var);
+                                            }
+                                            this.qq.a();
+                                            if (z2) {
+                                                it = se0Var.zz.iterator();
+                                                dn1Var5 = dn1Var4;
+                                                j7 = j6;
+                                                if (it.hasNext()) {
+                                                    qc2 qc2Var7 = qc2Var2;
+                                                    se0Var.ss(aa0.c0("no_rank"));
+                                                    Toast.makeText(context4, R.string.ch_daily_no_rank, 1).show();
+                                                    return qc2Var7;
+                                                }
+                                                jLongValue = ((Number) it.next()).longValue();
+                                                this.g = context4;
+                                                this.h = dn1Var5;
+                                                this.ii = null;
+                                                this.jj = it;
+                                                this.kk = j7;
+                                                this.mm = z2;
+                                                this.ll = jLongValue;
+                                                this.nn = (byte) 5;
+                                                if (zq0.ii(jLongValue, this) != x20Var) {
+                                                    it2 = it;
+                                                    z4 = z2;
+                                                    j8 = j7;
+                                                    context5 = context4;
+                                                    dn1Var6 = dn1Var5;
+                                                    if (((Boolean) i41Var.f.a()).booleanValue()) {
+                                                        context5.getClass();
+                                                        str3 = str;
+                                                        if (context5.getApplicationContext().getSharedPreferences("challenges", 0).getLong(str3, Long.MIN_VALUE) != j8) {
+                                                            y40 y40Var7 = z60.b;
+                                                            qe0 qe0Var6 = new qe0(context5, j8, dn1Var6, null, (byte) 0);
+                                                            str4 = str3;
+                                                            qc2Var = qc2Var2;
+                                                            j9 = j8;
+                                                            dn1Var5 = dn1Var6;
+                                                            this.g = context5;
+                                                            this.h = dn1Var5;
+                                                            this.ii = null;
+                                                            this.jj = it2;
+                                                            this.kk = j9;
+                                                            this.mm = z4;
+                                                            this.ll = jLongValue;
+                                                            this.nn = (byte) 6;
+                                                            objE5 = yr.e3(y40Var7, qe0Var6, this);
+                                                            if (objE5 != x20Var) {
+                                                                z5 = z4;
+                                                                it = it2;
+                                                                context4 = context5;
+                                                                a40 a40Var11 = (a40) objE5;
+                                                                if (((Boolean) i41Var.f.a()).booleanValue()) {
+                                                                    return qc2Var;
+                                                                }
+                                                                return qc2Var;
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
                         }
-                        lrVar = lrVarA;
                     }
-                    boolean zTt = bb2.tt(d41Var.a);
-                    i92 i92VarA = (yq0.a(this.uu, "daily") || i <= 0) ? null : d().a(hrVar, lrVar2, zTt);
-                    if (i92VarA == null) {
-                        i92Var = null;
-                    } else if (i92VarA.a == i) {
-                        boolean z2 = mrVar2 == mr.c;
-                        hrVar.getClass();
-                        i92 i92VarE = km2.e(i92VarA, hrVar, zTt);
-                        int i2 = i92VarE.a;
-                        int iD = km2.d(hrVar, zTt);
+                    return qc2Var2;
+                }
+                return x20Var;
+            case 1:
+                long j14 = this.kk;
+                Context context6 = this.g;
+                dl2.h3(obj);
+                context = context6;
+                jW0 = j14;
+                objE3 = obj;
+                dn1Var = (dn1) objE3;
+                if (((Boolean) i41Var.f.a()).booleanValue()) {
+                    if (dn1Var == null) {
+                        String string4 = context.getString(R.string.ch_none);
+                        string4.getClass();
+                        se0Var.oo(string4);
+                        return qc2Var2;
+                    }
+                    se0Var.yy = jW0;
+                    context.getClass();
+                    if (!aa0.C(context).d) {
+                        strMe = aa0.me(context);
+                        mq1 mq1Var2 = b70.a;
+                        sharedPreferences = context.getSharedPreferences("display_name", 0);
+                        if (sharedPreferences.contains("rank_opt_out")) {
+                            boolValueOf = Boolean.valueOf(sharedPreferences.getBoolean("rank_opt_out", false));
+                        } else {
+                            boolValueOf = null;
+                        }
+                        str = "daily_done_day";
+                        if (context.getApplicationContext().getSharedPreferences("challenges", 0).getLong("daily_name_asked_day", Long.MIN_VALUE) == jW0) {
+                            z = true;
+                        } else {
+                            z = false;
+                        }
+                        if (strMe == null) {
+                        }
+                        context2 = context;
+                        dn1Var2 = dn1Var;
+                        j = jW0;
+                        context2.getClass();
+                        sharedPreferences2 = context2.getApplicationContext().getSharedPreferences("challenges", 0);
+                        if (sharedPreferences2.getLong("daily_attempt_day", Long.MIN_VALUE) == j) {
+                            j5 = sharedPreferences2.getLong("daily_attempt_start", 0L);
+                            if (j5 <= 0) {
+                                a40Var = null;
+                            } else {
+                                a40Var = new a40(j, j5, sharedPreferences2.getLong("daily_attempt_offset", 0L), sharedPreferences2.getBoolean("daily_attempt_server", false), sharedPreferences2.getBoolean("daily_attempt_attest", false));
+                            }
+                        } else {
+                            a40Var = null;
+                        }
+                        if (aa0.me(context2) != null) {
+                            z2 = true;
+                        } else {
+                            z2 = false;
+                        }
                         if (z2) {
-                            int i3 = i92VarE.b + 1;
-                            if (i3 < 3) {
-                                i92Var2 = new i92(i2, i3, 0);
+                        }
+                        context4 = context2;
+                        dn1Var4 = dn1Var2;
+                        j4 = j;
+                        a40Var2 = null;
+                        if (((Boolean) i41Var.f.a()).booleanValue()) {
+                            if (a40Var2 != null) {
+                                j6 = j4;
+                                a40Var = a40Var2;
+                            } else if (a40Var == null) {
+                                j6 = j4;
+                                a40Var = new a40(j6, System.currentTimeMillis(), 0L, false, false);
+                                aa0.H(context4, a40Var);
                             } else {
-                                i92Var2 = i2 < iD ? new i92(i2 + 1, 0, 0) : new i92(i2, 0, 0);
+                                j6 = j4;
                             }
-                        } else {
-                            int i4 = i92VarE.c + 1;
-                            if (i4 < 2) {
-                                i92Var2 = new i92(i2, 0, i4);
+                            se0Var.f = a40Var;
+                            if (a40Var.e) {
+                                yr.vv(i41Var.c, z60.b, new oe0(context4, null, (byte) 0), 2);
+                            }
+                            if (z2) {
+                                str2 = "unranked";
                             } else {
-                                i92Var2 = i2 > 1 ? new i92(i2 - 1, 0, 0) : new i92(i2, 0, 0);
+                                a40Var4 = se0Var.f;
+                                if (a40Var4 == null) {
+                                    str2 = "pending";
+                                } else {
+                                    str2 = "pending";
+                                }
+                            }
+                            se0Var.ss(aa0.c0(str2));
+                            tq0 tq0Var5 = lr.a;
+                            se0Var.rr(dn1Var4, lr.c("best"), context4.getString(R.string.ch_daily));
+                            k41Var = this.pp;
+                            if (k41Var != null) {
+                                se0Var.nn(k41Var);
+                            }
+                            this.qq.a();
+                            if (z2) {
+                                it = se0Var.zz.iterator();
+                                dn1Var5 = dn1Var4;
+                                j7 = j6;
+                                if (it.hasNext()) {
+                                    qc2 qc2Var8 = qc2Var2;
+                                    se0Var.ss(aa0.c0("no_rank"));
+                                    Toast.makeText(context4, R.string.ch_daily_no_rank, 1).show();
+                                    return qc2Var8;
+                                }
+                                jLongValue = ((Number) it.next()).longValue();
+                                this.g = context4;
+                                this.h = dn1Var5;
+                                this.ii = null;
+                                this.jj = it;
+                                this.kk = j7;
+                                this.mm = z2;
+                                this.ll = jLongValue;
+                                this.nn = (byte) 5;
+                                if (zq0.ii(jLongValue, this) != x20Var) {
+                                    it2 = it;
+                                    z4 = z2;
+                                    j8 = j7;
+                                    context5 = context4;
+                                    dn1Var6 = dn1Var5;
+                                    if (((Boolean) i41Var.f.a()).booleanValue()) {
+                                        context5.getClass();
+                                        str3 = str;
+                                        if (context5.getApplicationContext().getSharedPreferences("challenges", 0).getLong(str3, Long.MIN_VALUE) != j8) {
+                                            y40 y40Var8 = z60.b;
+                                            qe0 qe0Var7 = new qe0(context5, j8, dn1Var6, null, (byte) 0);
+                                            str4 = str3;
+                                            qc2Var = qc2Var2;
+                                            j9 = j8;
+                                            dn1Var5 = dn1Var6;
+                                            this.g = context5;
+                                            this.h = dn1Var5;
+                                            this.ii = null;
+                                            this.jj = it2;
+                                            this.kk = j9;
+                                            this.mm = z4;
+                                            this.ll = jLongValue;
+                                            this.nn = (byte) 6;
+                                            objE5 = yr.e3(y40Var8, qe0Var7, this);
+                                            if (objE5 != x20Var) {
+                                                z5 = z4;
+                                                it = it2;
+                                                context4 = context5;
+                                                a40 a40Var12 = (a40) objE5;
+                                                if (((Boolean) i41Var.f.a()).booleanValue()) {
+                                                    return qc2Var;
+                                                }
+                                                return qc2Var;
+                                            }
+                                        }
+                                    }
+                                }
                             }
                         }
-                        i92Var = i92Var2;
+                        break;
                     } else {
-                        i92Var = i92VarA;
-                    }
-                    try {
-                        d().c(lrVar, new ok(i92Var, this, irVar, (byte) 5));
-                        or1Var3 = zb2.a;
-                    } catch (Throwable th4) {
-                        or1Var3 = new or1(th4);
-                    }
-                    if (pr1.a(or1Var3) != null) {
-                        Toast.makeText(d41Var.a, R.string.native_save_failed, 1).show();
-                    }
-                    this.a1++;
-                    if (mrVar2 == mr.c) {
-                        this.a2++;
-                    }
-                    int i5 = this.a3;
-                    int i6 = krVar.a;
-                    int i7 = krVar.d;
-                    int i8 = krVar.e;
-                    this.a3 = i5 + i6;
-                    if (i8 > i7) {
-                        this.b0.add(new yg1(str, Integer.valueOf(i8)));
-                    }
-                    String strName = mrVar2.name();
-                    boolean zA = yq0.a(this.uu, "daily");
-                    boolean z3 = yq0.a(this.uu, "daily") && (z30Var = this.f) != null && z30Var.d;
-                    int i9 = krVar.a;
-                    boolean z4 = i8 > i7;
-                    str.getClass();
-                    strName.getClass();
-                    yg1 yg1Var2 = new yg1("target", "train_done");
-                    yg1 yg1Var3 = new yg1("track", z90.a1(str));
-                    yg1 yg1Var4 = new yg1("result", z90.a1(strName));
-                    yg1 yg1Var5 = new yg1("daily", Boolean.valueOf(zA));
-                    yg1 yg1Var6 = new yg1("ranked", Boolean.valueOf(z3));
-                    if (jA < 0) {
-                        jA = 0;
-                    }
-                    long j3 = (jA + 500) / 1000;
-                    ss(uy.h3(yg1Var2, yg1Var3, yg1Var4, yg1Var5, yg1Var6, new yg1("sec", Integer.valueOf((int) (j3 <= 3600 ? j3 : 3600L))), new yg1("xp", Integer.valueOf(v41.jj(i9, 0, 9999))), new yg1("level_up", Boolean.valueOf(z4))));
-                    return krVar;
-                }
-            }
-        }
-        return null;
-    }
-
-    public final void nn(f41 f41Var) throws Throwable {
-        Object or1Var;
-        xe0 xe0Var = this.b;
-        if (xe0Var != null) {
-            try {
-                xe0Var.e(f41Var.f, f41Var.g, f41Var.h);
-                or1Var = zb2.a;
-            } catch (Throwable th) {
-                or1Var = new or1(th);
-            }
-            if (pr1.a(or1Var) != null) {
-                return;
-            }
-            this.jj = f41Var.f > 0 || f41Var.g > 0 || f41Var.h > 0;
-            d41 d41Var = this.a;
-            d41Var.b.setGame(xe0Var.b);
-            d41Var.b.h();
-            d41Var.d.a();
-        }
-    }
-
-    public final void oo(String str) {
-        this.c = str;
-        this.a.d.a();
-    }
-
-    public final void pp(zd0 zd0Var, boolean z) {
-        Object or1Var;
-        String strC;
-        try {
-            or1Var = new xe0(zd0Var);
-        } catch (Throwable th) {
-            or1Var = new or1(th);
-        }
-        Throwable thA = pr1.a(or1Var);
-        d41 d41Var = this.a;
-        if (thA != null) {
-            String string = d41Var.a.getString(R.string.study_empty);
-            string.getClass();
-            oo(string);
-            return;
-        }
-        xe0 xe0Var = (xe0) or1Var;
-        if (this.b == null) {
-            d41Var.g.a();
-        }
-        this.g = z;
-        this.ii = -1;
-        this.b = xe0Var;
-        this.jj = false;
-        this.kk = false;
-        this.xx = false;
-        dg0 dg0Var = d41Var.h;
-        Context context = d41Var.a;
-        z51 z51Var = d41Var.b;
-        dg0Var.b();
-        z51Var.setSelected((Integer) null);
-        ib0 ib0Var = ib0.c;
-        z51Var.setChoices(ib0Var);
-        jb0 jb0Var = jb0.c;
-        z51Var.setTones(jb0Var);
-        z51Var.setDrawRisks(jb0Var);
-        z51Var.setAlerts(ib0Var);
-        z51Var.setEditCells(null);
-        z51Var.setGame(xe0Var.b);
-        int i = xe0Var.d;
-        z51Var.setFlipped(i == 1);
-        z51Var.setTeacherMarks(ib0Var);
-        this.c = "";
-        if (z) {
-            strC = context.getString(R.string.r5_drill_instr);
-            strC.getClass();
-        } else {
-            Map map = h12.a;
-            strC = h12.c(context, zd0Var, i);
-        }
-        this.e = strC;
-        this.d = strC;
-        d41Var.e.h("");
-        d41Var.d.a();
-        z51Var.h();
-    }
-
-    public final void qq(String str) {
-        str.getClass();
-        b();
-        if (!str.equals("auto") && !str.equals("daily")) {
-            str = tt(str);
-        }
-        this.uu = str;
-        this.a1 = 0;
-        this.a2 = 0;
-        this.a3 = 0;
-        this.b0.clear();
-        jj();
-    }
-
-    public final void rr(xm1 xm1Var, ir irVar, String str) {
-        Object or1Var;
-        String string;
-        Object or1Var2;
-        mw0 result;
-        Integer num;
-        try {
-            or1Var = pq0.ll(xm1Var, irVar);
-        } catch (Throwable th) {
-            or1Var = new or1(th);
-        }
-        if (or1Var instanceof or1) {
-            or1Var = null;
-        }
-        zd0 zd0Var = (zd0) or1Var;
-        d41 d41Var = this.a;
-        if (zd0Var == null) {
-            String string2 = d41Var.a.getString(R.string.ch_none);
-            string2.getClass();
-            oo(string2);
-            return;
-        }
-        this.vv = xm1Var;
-        this.ww = irVar;
-        boolean z = false;
-        pp(zd0Var, false);
-        xe0 xe0Var = this.b;
-        if (xe0Var == null) {
-            return;
-        }
-        this.a0 = System.currentTimeMillis();
-        Context context = d41Var.a;
-        String string3 = context.getString(xe0Var.d == 0 ? R.string.native_light : R.string.native_dark);
-        string3.getClass();
-        boolean z2 = xm1Var.a() != null;
-        List list = zd0Var.ii;
-        if (z2 && yq0.a(zd0Var.b, "chess")) {
-            try {
-                or1Var2 = zd0Var.a();
-            } catch (Throwable th2) {
-                or1Var2 = new or1(th2);
-            }
-            if (or1Var2 instanceof or1) {
-                or1Var2 = null;
-            }
-            kw0 kw0Var = (kw0) or1Var2;
-            if (kw0Var != null) {
-                int iIi = kw0Var.ii();
-                Iterator it = list.iterator();
-                do {
-                    if (!it.hasNext()) {
-                        mw0 result2 = kw0Var.getResult();
-                        if (!yq0.a(result2 != null ? result2.b : null, "checkmate") || (result = kw0Var.getResult()) == null || (num = result.a) == null || num.intValue() != iIi) {
-                            break;
-                            break;
-                            break;
-                            break;
+                        this.g = context;
+                        this.h = dn1Var;
+                        this.kk = jW0;
+                        this.nn = (byte) 2;
+                        hnVar = new hn(1, yr.oo(this));
+                        hnVar.vv();
+                        ne0 ne0Var3 = new ne0(hnVar, (byte) 0);
+                        sn0.h(context, ne0Var3, ne0Var3, true);
+                        if (hnVar.tt() != x20Var) {
+                            long j15 = jW0;
+                            context3 = context;
+                            dn1Var3 = dn1Var;
+                            j3 = j15;
+                            if (((Boolean) i41Var.f.a()).booleanValue()) {
+                                j = j3;
+                                str = "daily_done_day";
+                                dn1Var2 = dn1Var3;
+                                context2 = context3;
+                                context2.getClass();
+                                sharedPreferences2 = context2.getApplicationContext().getSharedPreferences("challenges", 0);
+                                if (sharedPreferences2.getLong("daily_attempt_day", Long.MIN_VALUE) == j) {
+                                    j5 = sharedPreferences2.getLong("daily_attempt_start", 0L);
+                                    if (j5 <= 0) {
+                                        a40Var = null;
+                                    } else {
+                                        a40Var = new a40(j, j5, sharedPreferences2.getLong("daily_attempt_offset", 0L), sharedPreferences2.getBoolean("daily_attempt_server", false), sharedPreferences2.getBoolean("daily_attempt_attest", false));
+                                    }
+                                } else {
+                                    a40Var = null;
+                                }
+                                if (aa0.me(context2) != null) {
+                                    z2 = true;
+                                } else {
+                                    z2 = false;
+                                }
+                                if (z2) {
+                                }
+                                context4 = context2;
+                                dn1Var4 = dn1Var2;
+                                j4 = j;
+                                a40Var2 = null;
+                                if (((Boolean) i41Var.f.a()).booleanValue()) {
+                                    if (a40Var2 != null) {
+                                        j6 = j4;
+                                        a40Var = a40Var2;
+                                    } else if (a40Var == null) {
+                                        j6 = j4;
+                                        a40Var = new a40(j6, System.currentTimeMillis(), 0L, false, false);
+                                        aa0.H(context4, a40Var);
+                                    } else {
+                                        j6 = j4;
+                                    }
+                                    se0Var.f = a40Var;
+                                    if (a40Var.e) {
+                                        yr.vv(i41Var.c, z60.b, new oe0(context4, null, (byte) 0), 2);
+                                    }
+                                    if (z2) {
+                                        str2 = "unranked";
+                                    } else {
+                                        a40Var4 = se0Var.f;
+                                        if (a40Var4 == null) {
+                                            str2 = "pending";
+                                        } else {
+                                            str2 = "pending";
+                                        }
+                                    }
+                                    se0Var.ss(aa0.c0(str2));
+                                    tq0 tq0Var6 = lr.a;
+                                    se0Var.rr(dn1Var4, lr.c("best"), context4.getString(R.string.ch_daily));
+                                    k41Var = this.pp;
+                                    if (k41Var != null) {
+                                        se0Var.nn(k41Var);
+                                    }
+                                    this.qq.a();
+                                    if (z2) {
+                                        it = se0Var.zz.iterator();
+                                        dn1Var5 = dn1Var4;
+                                        j7 = j6;
+                                        if (it.hasNext()) {
+                                            qc2 qc2Var9 = qc2Var2;
+                                            se0Var.ss(aa0.c0("no_rank"));
+                                            Toast.makeText(context4, R.string.ch_daily_no_rank, 1).show();
+                                            return qc2Var9;
+                                        }
+                                        jLongValue = ((Number) it.next()).longValue();
+                                        this.g = context4;
+                                        this.h = dn1Var5;
+                                        this.ii = null;
+                                        this.jj = it;
+                                        this.kk = j7;
+                                        this.mm = z2;
+                                        this.ll = jLongValue;
+                                        this.nn = (byte) 5;
+                                        if (zq0.ii(jLongValue, this) != x20Var) {
+                                            it2 = it;
+                                            z4 = z2;
+                                            j8 = j7;
+                                            context5 = context4;
+                                            dn1Var6 = dn1Var5;
+                                            if (((Boolean) i41Var.f.a()).booleanValue()) {
+                                                context5.getClass();
+                                                str3 = str;
+                                                if (context5.getApplicationContext().getSharedPreferences("challenges", 0).getLong(str3, Long.MIN_VALUE) != j8) {
+                                                    y40 y40Var9 = z60.b;
+                                                    qe0 qe0Var8 = new qe0(context5, j8, dn1Var6, null, (byte) 0);
+                                                    str4 = str3;
+                                                    qc2Var = qc2Var2;
+                                                    j9 = j8;
+                                                    dn1Var5 = dn1Var6;
+                                                    this.g = context5;
+                                                    this.h = dn1Var5;
+                                                    this.ii = null;
+                                                    this.jj = it2;
+                                                    this.kk = j9;
+                                                    this.mm = z4;
+                                                    this.ll = jLongValue;
+                                                    this.nn = (byte) 6;
+                                                    objE5 = yr.e3(y40Var9, qe0Var8, this);
+                                                    if (objE5 != x20Var) {
+                                                        z5 = z4;
+                                                        it = it2;
+                                                        context4 = context5;
+                                                        a40 a40Var13 = (a40) objE5;
+                                                        if (((Boolean) i41Var.f.a()).booleanValue()) {
+                                                            return qc2Var;
+                                                        }
+                                                        return qc2Var;
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
                         }
-                        z = true;
                         break;
                     }
-                } while (kw0Var.g((String) it.next()));
-            }
-        }
-        int size = (list.size() + 1) / 2;
-        if (z) {
-            string = context.getResources().getQuantityString(R.plurals.ch_goal_mate_n, size, Integer.valueOf(size));
-            string.getClass();
-        } else if (size > 1) {
-            string = context.getString(R.string.ch_goal_best_n, Integer.valueOf(size));
-            string.getClass();
-        } else {
-            string = context.getString(R.string.ch_goal_best_1);
-            string.getClass();
-        }
-        String string4 = context.getString(R.string.ch_play_side, string3, string);
-        string4.getClass();
-        this.e = string4;
-        if (str != null) {
-            string4 = fy1.mm(str, " · ", string4);
-        }
-        this.d = string4;
-        d41Var.d.a();
-    }
-
-    public final void ss(List list) {
-        try {
-            g72 g72VarC = g72.ii.c(this.a.a);
-            yg1[] yg1VarArr = (yg1[]) list.toArray(new yg1[0]);
-            g72VarC.d("ui_action", (yg1[]) Arrays.copyOf(yg1VarArr, yg1VarArr.length));
-        } catch (Throwable unused) {
-        }
-    }
-
-    public final String uu(String str) {
-        xe0 xe0Var = this.b;
-        if (xe0Var != null && !e02.m(str) && !xe0Var.c()) {
-            kw0 kw0Var = xe0Var.b;
-            if (kw0Var instanceof dw0) {
-                dw0 dw0Var = (dw0) kw0Var;
-                if (dw0Var.getResult() == null && dw0Var.b.qq()) {
-                    String string = this.a.a.getString(R.string.study_in_check, str);
-                    string.getClass();
-                    return string;
+                    return x20Var;
                 }
-            }
+                return qc2Var2;
+            case 2:
+                j3 = this.kk;
+                dn1Var3 = this.h;
+                context3 = this.g;
+                dl2.h3(obj);
+                if (((Boolean) i41Var.f.a()).booleanValue()) {
+                    j = j3;
+                    str = "daily_done_day";
+                    dn1Var2 = dn1Var3;
+                    context2 = context3;
+                    context2.getClass();
+                    sharedPreferences2 = context2.getApplicationContext().getSharedPreferences("challenges", 0);
+                    if (sharedPreferences2.getLong("daily_attempt_day", Long.MIN_VALUE) == j) {
+                        j5 = sharedPreferences2.getLong("daily_attempt_start", 0L);
+                        if (j5 <= 0) {
+                            a40Var = null;
+                        } else {
+                            a40Var = new a40(j, j5, sharedPreferences2.getLong("daily_attempt_offset", 0L), sharedPreferences2.getBoolean("daily_attempt_server", false), sharedPreferences2.getBoolean("daily_attempt_attest", false));
+                        }
+                    } else {
+                        a40Var = null;
+                    }
+                    if (aa0.me(context2) != null) {
+                        z2 = true;
+                    } else {
+                        z2 = false;
+                    }
+                    if (z2) {
+                    }
+                    context4 = context2;
+                    dn1Var4 = dn1Var2;
+                    j4 = j;
+                    a40Var2 = null;
+                    if (((Boolean) i41Var.f.a()).booleanValue()) {
+                        if (a40Var2 != null) {
+                            j6 = j4;
+                            a40Var = a40Var2;
+                        } else if (a40Var == null) {
+                            j6 = j4;
+                            a40Var = new a40(j6, System.currentTimeMillis(), 0L, false, false);
+                            aa0.H(context4, a40Var);
+                        } else {
+                            j6 = j4;
+                        }
+                        se0Var.f = a40Var;
+                        if (a40Var.e) {
+                            yr.vv(i41Var.c, z60.b, new oe0(context4, null, (byte) 0), 2);
+                        }
+                        if (z2) {
+                            str2 = "unranked";
+                        } else {
+                            a40Var4 = se0Var.f;
+                            if (a40Var4 == null) {
+                                str2 = "pending";
+                            } else {
+                                str2 = "pending";
+                            }
+                        }
+                        se0Var.ss(aa0.c0(str2));
+                        tq0 tq0Var7 = lr.a;
+                        se0Var.rr(dn1Var4, lr.c("best"), context4.getString(R.string.ch_daily));
+                        k41Var = this.pp;
+                        if (k41Var != null) {
+                            se0Var.nn(k41Var);
+                        }
+                        this.qq.a();
+                        if (z2) {
+                            it = se0Var.zz.iterator();
+                            dn1Var5 = dn1Var4;
+                            j7 = j6;
+                            if (it.hasNext()) {
+                                qc2 qc2Var10 = qc2Var2;
+                                se0Var.ss(aa0.c0("no_rank"));
+                                Toast.makeText(context4, R.string.ch_daily_no_rank, 1).show();
+                                return qc2Var10;
+                            }
+                            jLongValue = ((Number) it.next()).longValue();
+                            this.g = context4;
+                            this.h = dn1Var5;
+                            this.ii = null;
+                            this.jj = it;
+                            this.kk = j7;
+                            this.mm = z2;
+                            this.ll = jLongValue;
+                            this.nn = (byte) 5;
+                            if (zq0.ii(jLongValue, this) != x20Var) {
+                                it2 = it;
+                                z4 = z2;
+                                j8 = j7;
+                                context5 = context4;
+                                dn1Var6 = dn1Var5;
+                                if (((Boolean) i41Var.f.a()).booleanValue()) {
+                                    context5.getClass();
+                                    str3 = str;
+                                    if (context5.getApplicationContext().getSharedPreferences("challenges", 0).getLong(str3, Long.MIN_VALUE) != j8) {
+                                        y40 y40Var10 = z60.b;
+                                        qe0 qe0Var9 = new qe0(context5, j8, dn1Var6, null, (byte) 0);
+                                        str4 = str3;
+                                        qc2Var = qc2Var2;
+                                        j9 = j8;
+                                        dn1Var5 = dn1Var6;
+                                        this.g = context5;
+                                        this.h = dn1Var5;
+                                        this.ii = null;
+                                        this.jj = it2;
+                                        this.kk = j9;
+                                        this.mm = z4;
+                                        this.ll = jLongValue;
+                                        this.nn = (byte) 6;
+                                        objE5 = yr.e3(y40Var10, qe0Var9, this);
+                                        if (objE5 != x20Var) {
+                                            z5 = z4;
+                                            it = it2;
+                                            context4 = context5;
+                                            a40 a40Var14 = (a40) objE5;
+                                            if (((Boolean) i41Var.f.a()).booleanValue()) {
+                                                return qc2Var;
+                                            }
+                                            return qc2Var;
+                                        }
+                                    }
+                                }
+                            }
+                            return x20Var;
+                        }
+                    }
+                    break;
+                }
+                return qc2Var2;
+            case 3:
+                j2 = this.kk;
+                dn1Var3 = this.h;
+                context3 = this.g;
+                dl2.h3(obj);
+                str = "daily_done_day";
+                if (((Boolean) i41Var.f.a()).booleanValue()) {
+                    j = j2;
+                    dn1Var2 = dn1Var3;
+                    context2 = context3;
+                    context2.getClass();
+                    sharedPreferences2 = context2.getApplicationContext().getSharedPreferences("challenges", 0);
+                    if (sharedPreferences2.getLong("daily_attempt_day", Long.MIN_VALUE) == j) {
+                        j5 = sharedPreferences2.getLong("daily_attempt_start", 0L);
+                        if (j5 <= 0) {
+                            a40Var = null;
+                        } else {
+                            a40Var = new a40(j, j5, sharedPreferences2.getLong("daily_attempt_offset", 0L), sharedPreferences2.getBoolean("daily_attempt_server", false), sharedPreferences2.getBoolean("daily_attempt_attest", false));
+                        }
+                    } else {
+                        a40Var = null;
+                    }
+                    if (aa0.me(context2) != null) {
+                        z2 = true;
+                    } else {
+                        z2 = false;
+                    }
+                    if (z2) {
+                    }
+                    context4 = context2;
+                    dn1Var4 = dn1Var2;
+                    j4 = j;
+                    a40Var2 = null;
+                    if (((Boolean) i41Var.f.a()).booleanValue()) {
+                        if (a40Var2 != null) {
+                            j6 = j4;
+                            a40Var = a40Var2;
+                        } else if (a40Var == null) {
+                            j6 = j4;
+                            a40Var = new a40(j6, System.currentTimeMillis(), 0L, false, false);
+                            aa0.H(context4, a40Var);
+                        } else {
+                            j6 = j4;
+                        }
+                        se0Var.f = a40Var;
+                        if (a40Var.e) {
+                            yr.vv(i41Var.c, z60.b, new oe0(context4, null, (byte) 0), 2);
+                        }
+                        if (z2) {
+                            str2 = "unranked";
+                        } else {
+                            a40Var4 = se0Var.f;
+                            if (a40Var4 == null) {
+                                str2 = "pending";
+                            } else {
+                                str2 = "pending";
+                            }
+                        }
+                        se0Var.ss(aa0.c0(str2));
+                        tq0 tq0Var8 = lr.a;
+                        se0Var.rr(dn1Var4, lr.c("best"), context4.getString(R.string.ch_daily));
+                        k41Var = this.pp;
+                        if (k41Var != null) {
+                            se0Var.nn(k41Var);
+                        }
+                        this.qq.a();
+                        if (z2) {
+                            it = se0Var.zz.iterator();
+                            dn1Var5 = dn1Var4;
+                            j7 = j6;
+                            if (it.hasNext()) {
+                                qc2 qc2Var11 = qc2Var2;
+                                se0Var.ss(aa0.c0("no_rank"));
+                                Toast.makeText(context4, R.string.ch_daily_no_rank, 1).show();
+                                return qc2Var11;
+                            }
+                            jLongValue = ((Number) it.next()).longValue();
+                            this.g = context4;
+                            this.h = dn1Var5;
+                            this.ii = null;
+                            this.jj = it;
+                            this.kk = j7;
+                            this.mm = z2;
+                            this.ll = jLongValue;
+                            this.nn = (byte) 5;
+                            if (zq0.ii(jLongValue, this) != x20Var) {
+                                it2 = it;
+                                z4 = z2;
+                                j8 = j7;
+                                context5 = context4;
+                                dn1Var6 = dn1Var5;
+                                if (((Boolean) i41Var.f.a()).booleanValue()) {
+                                    context5.getClass();
+                                    str3 = str;
+                                    if (context5.getApplicationContext().getSharedPreferences("challenges", 0).getLong(str3, Long.MIN_VALUE) != j8) {
+                                        y40 y40Var11 = z60.b;
+                                        qe0 qe0Var10 = new qe0(context5, j8, dn1Var6, null, (byte) 0);
+                                        str4 = str3;
+                                        qc2Var = qc2Var2;
+                                        j9 = j8;
+                                        dn1Var5 = dn1Var6;
+                                        this.g = context5;
+                                        this.h = dn1Var5;
+                                        this.ii = null;
+                                        this.jj = it2;
+                                        this.kk = j9;
+                                        this.mm = z4;
+                                        this.ll = jLongValue;
+                                        this.nn = (byte) 6;
+                                        objE5 = yr.e3(y40Var11, qe0Var10, this);
+                                        if (objE5 != x20Var) {
+                                            z5 = z4;
+                                            it = it2;
+                                            context4 = context5;
+                                            a40 a40Var15 = (a40) objE5;
+                                            if (((Boolean) i41Var.f.a()).booleanValue()) {
+                                                return qc2Var;
+                                            }
+                                            return qc2Var;
+                                        }
+                                    }
+                                }
+                            }
+                            return x20Var;
+                        }
+                    }
+                    break;
+                }
+                return qc2Var2;
+            case 4:
+                z3 = this.mm;
+                j4 = this.kk;
+                a40Var3 = this.ii;
+                dn1Var4 = this.h;
+                context4 = this.g;
+                dl2.h3(obj);
+                str = "daily_done_day";
+                objE4 = obj;
+                a40Var2 = (a40) objE4;
+                a40 a40Var16 = a40Var3;
+                z2 = z3;
+                a40Var = a40Var16;
+                if (((Boolean) i41Var.f.a()).booleanValue()) {
+                    if (a40Var2 != null) {
+                        j6 = j4;
+                        a40Var = a40Var2;
+                    } else if (a40Var == null) {
+                        j6 = j4;
+                        a40Var = new a40(j6, System.currentTimeMillis(), 0L, false, false);
+                        aa0.H(context4, a40Var);
+                    } else {
+                        j6 = j4;
+                    }
+                    se0Var.f = a40Var;
+                    if (a40Var.e) {
+                        yr.vv(i41Var.c, z60.b, new oe0(context4, null, (byte) 0), 2);
+                    }
+                    if (z2) {
+                        str2 = "unranked";
+                    } else {
+                        a40Var4 = se0Var.f;
+                        if (a40Var4 == null) {
+                            str2 = "pending";
+                        } else {
+                            str2 = "pending";
+                        }
+                    }
+                    se0Var.ss(aa0.c0(str2));
+                    tq0 tq0Var9 = lr.a;
+                    se0Var.rr(dn1Var4, lr.c("best"), context4.getString(R.string.ch_daily));
+                    k41Var = this.pp;
+                    if (k41Var != null) {
+                        se0Var.nn(k41Var);
+                    }
+                    this.qq.a();
+                    if (z2) {
+                        it = se0Var.zz.iterator();
+                        dn1Var5 = dn1Var4;
+                        j7 = j6;
+                        if (it.hasNext()) {
+                            qc2 qc2Var12 = qc2Var2;
+                            se0Var.ss(aa0.c0("no_rank"));
+                            Toast.makeText(context4, R.string.ch_daily_no_rank, 1).show();
+                            return qc2Var12;
+                        }
+                        jLongValue = ((Number) it.next()).longValue();
+                        this.g = context4;
+                        this.h = dn1Var5;
+                        this.ii = null;
+                        this.jj = it;
+                        this.kk = j7;
+                        this.mm = z2;
+                        this.ll = jLongValue;
+                        this.nn = (byte) 5;
+                        if (zq0.ii(jLongValue, this) != x20Var) {
+                            it2 = it;
+                            z4 = z2;
+                            j8 = j7;
+                            context5 = context4;
+                            dn1Var6 = dn1Var5;
+                            if (((Boolean) i41Var.f.a()).booleanValue()) {
+                                context5.getClass();
+                                str3 = str;
+                                if (context5.getApplicationContext().getSharedPreferences("challenges", 0).getLong(str3, Long.MIN_VALUE) != j8) {
+                                    y40 y40Var12 = z60.b;
+                                    qe0 qe0Var11 = new qe0(context5, j8, dn1Var6, null, (byte) 0);
+                                    str4 = str3;
+                                    qc2Var = qc2Var2;
+                                    j9 = j8;
+                                    dn1Var5 = dn1Var6;
+                                    this.g = context5;
+                                    this.h = dn1Var5;
+                                    this.ii = null;
+                                    this.jj = it2;
+                                    this.kk = j9;
+                                    this.mm = z4;
+                                    this.ll = jLongValue;
+                                    this.nn = (byte) 6;
+                                    objE5 = yr.e3(y40Var12, qe0Var11, this);
+                                    if (objE5 != x20Var) {
+                                        z5 = z4;
+                                        it = it2;
+                                        context4 = context5;
+                                        a40 a40Var17 = (a40) objE5;
+                                        if (((Boolean) i41Var.f.a()).booleanValue()) {
+                                            return qc2Var;
+                                        }
+                                        return qc2Var;
+                                    }
+                                }
+                            }
+                        }
+                        return x20Var;
+                    }
+                }
+                return qc2Var2;
+            case 5:
+                long j16 = this.ll;
+                boolean z7 = this.mm;
+                j7 = this.kk;
+                it2 = this.jj;
+                dn1Var5 = this.h;
+                context4 = this.g;
+                dl2.h3(obj);
+                str = "daily_done_day";
+                z4 = z7;
+                jLongValue = j16;
+                j8 = j7;
+                context5 = context4;
+                dn1Var6 = dn1Var5;
+                if (((Boolean) i41Var.f.a()).booleanValue()) {
+                    context5.getClass();
+                    str3 = str;
+                    if (context5.getApplicationContext().getSharedPreferences("challenges", 0).getLong(str3, Long.MIN_VALUE) != j8) {
+                        y40 y40Var13 = z60.b;
+                        qe0 qe0Var12 = new qe0(context5, j8, dn1Var6, null, (byte) 0);
+                        str4 = str3;
+                        qc2Var = qc2Var2;
+                        j9 = j8;
+                        dn1Var5 = dn1Var6;
+                        this.g = context5;
+                        this.h = dn1Var5;
+                        this.ii = null;
+                        this.jj = it2;
+                        this.kk = j9;
+                        this.mm = z4;
+                        this.ll = jLongValue;
+                        this.nn = (byte) 6;
+                        objE5 = yr.e3(y40Var13, qe0Var12, this);
+                        if (objE5 != x20Var) {
+                            z5 = z4;
+                            it = it2;
+                            context4 = context5;
+                            a40 a40Var18 = (a40) objE5;
+                            if (((Boolean) i41Var.f.a()).booleanValue()) {
+                                return qc2Var;
+                            }
+                            return qc2Var;
+                        }
+                        return x20Var;
+                    }
+                }
+                return qc2Var2;
+            case 6:
+                boolean z8 = this.mm;
+                j9 = this.kk;
+                Iterator it3 = this.jj;
+                dn1 dn1Var7 = this.h;
+                Context context7 = this.g;
+                dl2.h3(obj);
+                context4 = context7;
+                str4 = "daily_done_day";
+                dn1Var5 = dn1Var7;
+                qc2Var = qc2Var2;
+                objE5 = obj;
+                z5 = z8;
+                it = it3;
+                a40 a40Var19 = (a40) objE5;
+                if (((Boolean) i41Var.f.a()).booleanValue()) {
+                    return qc2Var;
+                }
+                return qc2Var;
+            default:
+                n40.f("call to 'resume' before 'invoke' with coroutine");
+                return null;
         }
-        return str;
     }
 }

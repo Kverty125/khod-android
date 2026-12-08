@@ -1,9 +1,9 @@
 .class public final synthetic Llc;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Landroid/content/DialogInterface$OnClickListener;
+.implements Landroid/view/View$OnClickListener;
 
 
 # instance fields
@@ -11,15 +11,13 @@
 
 .field public final synthetic d:Lcom/chess/assistant/backup/BackupActivity;
 
-.field public final synthetic e:Llr1;
-
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/chess/assistant/backup/BackupActivity;Llr1;B)V
+.method public synthetic constructor <init>(Lcom/chess/assistant/backup/BackupActivity;B)V
     .locals 0
 
     .line 1
-    iput-byte p3, p0, Llc;->c:B
+    iput-byte p2, p0, Llc;->c:B
 
     .line 2
     .line 3
@@ -27,172 +25,181 @@
 
     .line 4
     .line 5
-    iput-object p2, p0, Llc;->e:Llr1;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
     .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 8
-    .line 9
-    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/content/DialogInterface;I)V
-    .locals 7
+.method public final onClick(Landroid/view/View;)V
+    .locals 3
 
     .line 1
     iget-byte p1, p0, Llc;->c:B
 
     .line 2
     .line 3
-    const/4 p2, 0x3
+    iget-object p0, p0, Llc;->d:Lcom/chess/assistant/backup/BackupActivity;
 
     .line 4
-    const/4 v0, 0x1
-
     .line 5
     packed-switch p1, :pswitch_data_0
 
     .line 6
     .line 7
     .line 8
-    sget p1, Lcom/chess/assistant/backup/BackupActivity;->b3:I
+    iget-boolean p1, p0, Lcom/chess/assistant/backup/BackupActivity;->b0:Z
 
     .line 9
     .line 10
-    sget-object v4, Lj00;->c:Lj00;
+    if-nez p1, :cond_0
 
     .line 11
     .line 12
-    iget-object v2, p0, Llc;->d:Lcom/chess/assistant/backup/BackupActivity;
+    iget-object p0, p0, Lcom/chess/assistant/backup/BackupActivity;->b2:Lk1;
 
     .line 13
     .line 14
-    invoke-virtual {v2, v0}, Lcom/chess/assistant/backup/BackupActivity;->ww(Z)V
+    const-string p1, "*/*"
 
     .line 15
     .line 16
-    .line 17
-    invoke-static {v2}, Lbb2;->ss(Liu0;)Lcu0;
+    filled-new-array {p1}, [Ljava/lang/String;
 
+    .line 17
     .line 18
     .line 19
-    .line 20
     move-result-object p1
 
-    .line 21
-    new-instance v1, Lqc;
+    .line 20
+    invoke-virtual {p0, p1}, Lk1;->go(Ljava/lang/Object;)V
 
+    .line 21
     .line 22
     .line 23
-    const/4 v6, 0x0
+    :cond_0
+    return-void
 
     .line 24
-    iget-object v3, p0, Llc;->e:Llr1;
+    :pswitch_0
+    iget-boolean p1, p0, Lcom/chess/assistant/backup/BackupActivity;->b0:Z
 
     .line 25
     .line 26
-    const/4 v5, 0x0
+    if-nez p1, :cond_1
 
     .line 27
-    invoke-direct/range {v1 .. v6}, Lqc;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ls10;B)V
-
     .line 28
+    iget-object p0, p0, Lcom/chess/assistant/backup/BackupActivity;->b1:Lk1;
+
     .line 29
     .line 30
-    invoke-static {p1, v5, v1, p2}, Lwr;->vv(Lv20;Lq20;Lvk0;I)Lyy1;
+    sget-object p1, Lwc;->a:Lmq1;
 
     .line 31
     .line 32
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
     .line 33
-    return-void
-
     .line 34
-    :pswitch_0
-    sget p1, Lcom/chess/assistant/backup/BackupActivity;->b3:I
-
     .line 35
+    move-result-wide v0
+
     .line 36
-    iget-object v3, p0, Llc;->e:Llr1;
+    invoke-static {}, Ljava/time/ZoneId;->systemDefault()Ljava/time/ZoneId;
 
     .line 37
     .line 38
-    invoke-virtual {v3}, Llr1;->c()I
-
     .line 39
+    move-result-object p1
+
     .line 40
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 41
-    move-result p1
-
     .line 42
-    if-lez p1, :cond_0
-
     .line 43
+    const-string v2, "yyyyMMdd-HHmm"
+
     .line 44
-    sget-object p1, Lj00;->d:Lj00;
-
     .line 45
+    invoke-static {v2}, Ljava/time/format/DateTimeFormatter;->ofPattern(Ljava/lang/String;)Ljava/time/format/DateTimeFormatter;
+
     .line 46
-    :goto_0
-    move-object v4, p1
-
     .line 47
-    goto :goto_1
-
     .line 48
-    :cond_0
-    sget-object p1, Lj00;->c:Lj00;
+    move-result-object v2
 
     .line 49
+    invoke-virtual {v2, p1}, Ljava/time/format/DateTimeFormatter;->withZone(Ljava/time/ZoneId;)Ljava/time/format/DateTimeFormatter;
+
     .line 50
-    goto :goto_0
-
     .line 51
-    :goto_1
-    iget-object v2, p0, Llc;->d:Lcom/chess/assistant/backup/BackupActivity;
-
     .line 52
+    move-result-object p1
+
     .line 53
-    invoke-virtual {v2, v0}, Lcom/chess/assistant/backup/BackupActivity;->ww(Z)V
+    invoke-static {v0, v1}, Ljava/time/Instant;->ofEpochMilli(J)Ljava/time/Instant;
 
     .line 54
     .line 55
     .line 56
-    invoke-static {v2}, Lbb2;->ss(Liu0;)Lcu0;
+    move-result-object v0
 
     .line 57
+    invoke-virtual {p1, v0}, Ljava/time/format/DateTimeFormatter;->format(Ljava/time/temporal/TemporalAccessor;)Ljava/lang/String;
+
     .line 58
     .line 59
-    move-result-object p0
-
     .line 60
-    new-instance v1, Lqc;
+    move-result-object p1
 
     .line 61
-    .line 62
-    const/4 v6, 0x0
+    const-string v0, "chess-assistant-backup-"
 
+    .line 62
     .line 63
-    const/4 v5, 0x0
+    const-string v1, ".json"
 
     .line 64
-    invoke-direct/range {v1 .. v6}, Lqc;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ls10;B)V
-
     .line 65
+    invoke-static {v0, p1, v1}, Lty1;->mm(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
     .line 66
     .line 67
-    invoke-static {p0, v5, v1, p2}, Lwr;->vv(Lv20;Lq20;Lvk0;I)Lyy1;
-
     .line 68
+    move-result-object p1
+
     .line 69
+    new-instance v0, Ldh1;
+
     .line 70
+    .line 71
+    const-string v1, "application/json"
+
+    .line 72
+    .line 73
+    invoke-direct {v0, p1, v1}, Ldh1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    .line 74
+    .line 75
+    .line 76
+    invoke-virtual {p0, v0}, Lk1;->go(Ljava/lang/Object;)V
+
+    .line 77
+    .line 78
+    .line 79
+    :cond_1
     return-void
 
-    .line 71
+    .line 80
+    nop
+
+    .line 81
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

@@ -11,24 +11,24 @@ import android.util.AttributeSet;
 import android.view.MotionEvent;
 import android.view.View;
 import android.widget.Button;
+import defpackage.a7;
+import defpackage.b31;
 import defpackage.be;
-import defpackage.d92;
-import defpackage.do1;
 import defpackage.is;
 import defpackage.j;
-import defpackage.k31;
-import defpackage.s21;
-import defpackage.t21;
-import defpackage.w21;
-import defpackage.z6;
+import defpackage.jo1;
+import defpackage.p31;
+import defpackage.t92;
+import defpackage.x21;
+import defpackage.y21;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public class ActionMenuItemView extends z6 implements k31, View.OnClickListener, j {
-    public w21 jj;
+public class ActionMenuItemView extends a7 implements p31, View.OnClickListener, j {
+    public b31 jj;
     public CharSequence kk;
     public Drawable ll;
-    public s21 mm;
+    public x21 mm;
     public be nn;
     public is oo;
     public boolean pp;
@@ -41,7 +41,7 @@ public class ActionMenuItemView extends z6 implements k31, View.OnClickListener,
         super(context, attributeSet, 0);
         Resources resources = context.getResources();
         this.pp = g();
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, do1.c, 0, 0);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, jo1.c, 0, 0);
         this.rr = typedArrayObtainStyledAttributes.getDimensionPixelSize(0, 0);
         typedArrayObtainStyledAttributes.recycle();
         this.tt = (int) ((resources.getDisplayMetrics().density * 32.0f) + 0.5f);
@@ -50,15 +50,15 @@ public class ActionMenuItemView extends z6 implements k31, View.OnClickListener,
         setSaveEnabled(false);
     }
 
-    @Override // defpackage.k31
-    public final void a(w21 w21Var) {
-        this.jj = w21Var;
-        setIcon(w21Var.getIcon());
-        setTitle(w21Var.getTitleCondensed());
-        setId(w21Var.a);
-        setVisibility(w21Var.isVisible() ? 0 : 8);
-        setEnabled(w21Var.isEnabled());
-        if (w21Var.hasSubMenu() && this.nn == null) {
+    @Override // defpackage.p31
+    public final void a(b31 b31Var) {
+        this.jj = b31Var;
+        setIcon(b31Var.getIcon());
+        setTitle(b31Var.getTitleCondensed());
+        setId(b31Var.a);
+        setVisibility(b31Var.isVisible() ? 0 : 8);
+        setEnabled(b31Var.isEnabled());
+        if (b31Var.hasSubMenu() && this.nn == null) {
             this.nn = new be(this);
         }
     }
@@ -88,8 +88,8 @@ public class ActionMenuItemView extends z6 implements k31, View.OnClickListener,
         return Button.class.getName();
     }
 
-    @Override // defpackage.k31
-    public w21 getItemData() {
+    @Override // defpackage.p31
+    public b31 getItemData() {
         return this.jj;
     }
 
@@ -109,17 +109,17 @@ public class ActionMenuItemView extends z6 implements k31, View.OnClickListener,
         }
         CharSequence charSequence2 = this.jj.rr;
         if (TextUtils.isEmpty(charSequence2)) {
-            d92.a(this, z3 ? null : this.jj.e);
+            t92.a(this, z3 ? null : this.jj.e);
         } else {
-            d92.a(this, charSequence2);
+            t92.a(this, charSequence2);
         }
     }
 
     @Override // android.view.View.OnClickListener
     public final void onClick(View view) {
-        s21 s21Var = this.mm;
-        if (s21Var != null) {
-            s21Var.a(this.jj);
+        x21 x21Var = this.mm;
+        if (x21Var != null) {
+            x21Var.a(this.jj);
         }
     }
 
@@ -130,7 +130,7 @@ public class ActionMenuItemView extends z6 implements k31, View.OnClickListener,
         h();
     }
 
-    @Override // defpackage.z6, android.widget.TextView, android.view.View
+    @Override // defpackage.a7, android.widget.TextView, android.view.View
     public final void onMeasure(int i, int i2) {
         int i3;
         boolean zIsEmpty = TextUtils.isEmpty(getText());
@@ -175,11 +175,11 @@ public class ActionMenuItemView extends z6 implements k31, View.OnClickListener,
     public void setExpandedFormat(boolean z) {
         if (this.qq != z) {
             this.qq = z;
-            w21 w21Var = this.jj;
-            if (w21Var != null) {
-                t21 t21Var = w21Var.nn;
-                t21Var.kk = true;
-                t21Var.pp(true);
+            b31 b31Var = this.jj;
+            if (b31Var != null) {
+                y21 y21Var = b31Var.nn;
+                y21Var.kk = true;
+                y21Var.pp(true);
             }
         }
     }
@@ -205,8 +205,8 @@ public class ActionMenuItemView extends z6 implements k31, View.OnClickListener,
         h();
     }
 
-    public void setItemInvoker(s21 s21Var) {
-        this.mm = s21Var;
+    public void setItemInvoker(x21 x21Var) {
+        this.mm = x21Var;
     }
 
     @Override // android.widget.TextView, android.view.View

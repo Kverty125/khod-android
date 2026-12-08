@@ -1,9 +1,9 @@
 .class public final Lsx;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Lzx;
+.implements Lay;
 
 
 # instance fields
@@ -106,7 +106,7 @@
     .locals 2
 
     .line 1
-    const-string v0, "ClassDetail(id="
+    const-string v0, "ActivityDetail(id="
 
     .line 2
     .line 3
@@ -118,7 +118,7 @@
 
     .line 6
     .line 7
-    invoke-static {v0, p0, v1}, Lfy1;->mm(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, Lty1;->mm(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 8
     .line 9

@@ -1,42 +1,52 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import android.content.Context;
+import android.net.ConnectivityManager;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class d81 {
-    public final String a;
-    public final boolean b;
-    public final String c;
-    public final boolean d;
+public final class d81 extends z00 {
+    public final ConnectivityManager f;
+    public final sq g;
 
-    public d81(int i, String str, String str2) {
-        boolean z = (i & 2) == 0;
-        str2 = (i & 4) != 0 ? null : str2;
-        boolean z2 = (i & 8) == 0;
-        this.a = str;
-        this.b = z;
-        this.c = str2;
-        this.d = z2;
+    public d81(Context context, q42 q42Var) {
+        super(context, q42Var);
+        Object systemService = this.b.getSystemService("connectivity");
+        systemService.getClass();
+        this.f = (ConnectivityManager) systemService;
+        this.g = new sq(this, (byte) 2);
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // defpackage.z00
+    public final Object a() {
+        return e81.a(this.f);
+    }
+
+    @Override // defpackage.z00
+    public final void c() {
+        try {
+            by0 by0VarC = by0.c();
+            String str = e81.a;
+            by0VarC.getClass();
+            w71.a(this.f, this.g);
+        } catch (IllegalArgumentException e) {
+            by0.c().b(e81.a, "Received exception while registering network callback", e);
+        } catch (SecurityException e2) {
+            by0.c().b(e81.a, "Received exception while registering network callback", e2);
         }
-        if (!(obj instanceof d81)) {
-            return false;
+    }
+
+    @Override // defpackage.z00
+    public final void d() {
+        try {
+            by0 by0VarC = by0.c();
+            String str = e81.a;
+            by0VarC.getClass();
+            u71.c(this.f, this.g);
+        } catch (IllegalArgumentException e) {
+            by0.c().b(e81.a, "Received exception while unregistering network callback", e);
+        } catch (SecurityException e2) {
+            by0.c().b(e81.a, "Received exception while unregistering network callback", e2);
         }
-        d81 d81Var = (d81) obj;
-        return yq0.a(this.a, d81Var.a) && this.b == d81Var.b && yq0.a(this.c, d81Var.c) && this.d == d81Var.d;
-    }
-
-    public final int hashCode() {
-        String str = this.a;
-        int iE = fy1.e((str == null ? 0 : str.hashCode()) * 31, 31, this.b);
-        String str2 = this.c;
-        return Boolean.hashCode(this.d) + ((iE + (str2 != null ? str2.hashCode() : 0)) * 31);
-    }
-
-    public final String toString() {
-        return "Result(nick=" + this.a + ", saveToRanking=" + this.b + ", saveToDisplay=" + this.c + ", askConsent=" + this.d + ")";
     }
 }

@@ -1,32 +1,75 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import android.accessibilityservice.AccessibilityServiceInfo;
+import android.content.Context;
+import android.content.ContextWrapper;
+import android.content.SharedPreferences;
+import android.content.pm.ResolveInfo;
+import android.content.pm.ServiceInfo;
+import android.view.View;
+import android.view.accessibility.AccessibilityManager;
+import java.util.Iterator;
+import java.util.List;
+import java.util.Set;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class z1 {
-    public static final z1 c;
-    public static final z1 d;
-    public static final z1 e;
-    public static final /* synthetic */ z1[] f;
+public abstract class z1 {
+    public static final Set a = zv1.e1("alertVoice", "alertVibrate", "externalColors", "alertLoose", "evalBar", "evalBarCompact", "alertThreats", "alertPins", "alertLineRisk");
 
-    static {
-        z1 z1Var = new z1("LOOSE", 0);
-        c = z1Var;
-        z1 z1Var2 = new z1("DANGER", 1);
-        d = z1Var2;
-        z1 z1Var3 = new z1("CAPTURE", 2);
-        e = z1Var3;
-        z1[] z1VarArr = {z1Var, z1Var2, z1Var3};
-        f = z1VarArr;
-        r40.qq(z1VarArr);
+    public static void a(ContextWrapper contextWrapper, String str, sk0 sk0Var, View view) {
+        Set setB;
+        if (u02.m(str)) {
+            return;
+        }
+        SharedPreferences sharedPreferences = contextWrapper.getSharedPreferences("chess_prefs", 0);
+        boolean z = sharedPreferences.getBoolean("alertVoice", false);
+        boolean z2 = sharedPreferences.getBoolean("alertVibrate", false);
+        if (z || z2) {
+            boolean zB = b(contextWrapper);
+            yv1 yv1Var = new yv1();
+            if (z && !zB) {
+                yv1Var.add(y1.c);
+            }
+            if (z2) {
+                yv1Var.add(y1.d);
+            }
+            setB = no1.b(yv1Var);
+        } else {
+            setB = mb0.c;
+        }
+        if (setB.contains(y1.c)) {
+            sk0Var.h(str);
+        }
+        y1 y1Var = y1.d;
+        if (setB.contains(y1Var)) {
+            if (view == null || !view.performHapticFeedback(0)) {
+                zv1.d1(setB, y1Var);
+            }
+        }
     }
 
-    public static z1 valueOf(String str) {
-        return (z1) Enum.valueOf(z1.class, str);
-    }
-
-    public static z1[] values() {
-        return (z1[]) f.clone();
+    public static boolean b(Context context) {
+        ServiceInfo serviceInfo;
+        Object systemService = context.getSystemService("accessibility");
+        AccessibilityManager accessibilityManager = systemService instanceof AccessibilityManager ? (AccessibilityManager) systemService : null;
+        if (accessibilityManager == null || !accessibilityManager.isEnabled()) {
+            return false;
+        }
+        if (!accessibilityManager.isTouchExplorationEnabled()) {
+            List<AccessibilityServiceInfo> enabledAccessibilityServiceList = accessibilityManager.getEnabledAccessibilityServiceList(1);
+            enabledAccessibilityServiceList.getClass();
+            if (enabledAccessibilityServiceList.isEmpty()) {
+                return false;
+            }
+            Iterator<T> it = enabledAccessibilityServiceList.iterator();
+            while (it.hasNext()) {
+                ResolveInfo resolveInfo = ((AccessibilityServiceInfo) it.next()).getResolveInfo();
+                if (!zq0.a((resolveInfo == null || (serviceInfo = resolveInfo.serviceInfo) == null) ? null : serviceInfo.packageName, context.getPackageName())) {
+                }
+            }
+            return false;
+        }
+        return true;
     }
 }

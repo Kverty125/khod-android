@@ -1,118 +1,64 @@
 package defpackage;
 
-import android.os.Build;
-import android.window.OnBackInvokedCallback;
-import android.window.OnBackInvokedDispatcher;
-import java.util.Iterator;
 import java.util.ListIterator;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class od1 {
-    public final Runnable a;
-    public final q8 b = new q8();
-    public id1 c;
-    public final OnBackInvokedCallback d;
-    public OnBackInvokedDispatcher e;
-    public boolean f;
-    public boolean g;
+public final /* synthetic */ class od1 implements sk0 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ td1 d;
 
-    public od1(Runnable runnable) {
-        this.a = runnable;
-        int i = Build.VERSION.SDK_INT;
-        if (i >= 33) {
-            this.d = i >= 34 ? y80.qq(new jd1(this, (byte) 0), new jd1(this, (byte) 1), new kd1(this, (byte) 0), new kd1(this, (byte) 1)) : new e5(new kd1(this, (byte) 2), (byte) 2);
-        }
+    public /* synthetic */ od1(td1 td1Var, byte b) {
+        this.c = b;
+        this.d = td1Var;
     }
 
-    public final void a(iu0 iu0Var, id1 id1Var) {
-        id1Var.getClass();
-        ku0 ku0VarE = iu0Var.e();
-        if (ku0VarE.c == bu0.c) {
-            return;
-        }
-        id1Var.b.add(new md1(this, ku0VarE, id1Var));
-        e();
-        id1Var.c = new oq(0, this, od1.class, "updateEnabledCallbacks", "updateEnabledCallbacks()V", 0, (byte) 6);
-    }
-
-    public final void b() {
-        Object objPrevious;
-        if (this.c == null) {
-            q8 q8Var = this.b;
-            ListIterator<E> listIterator = q8Var.listIterator(q8Var.size());
-            do {
-                if (!listIterator.hasPrevious()) {
-                    objPrevious = null;
-                    break;
+    /* JADX WARN: Code duplicated, block: B:22:0x0057  */
+    @Override // defpackage.sk0
+    public final Object h(Object obj) {
+        byte b = this.c;
+        qc2 qc2Var = qc2.a;
+        Object obj2 = null;
+        td1 td1Var = this.d;
+        fc fcVar = (fc) obj;
+        switch (b) {
+            case 0:
+                fcVar.getClass();
+                s8 s8Var = td1Var.b;
+                ListIterator listIterator = s8Var.listIterator(s8Var.b());
+                while (listIterator.hasPrevious()) {
+                    Object objPrevious = listIterator.previous();
+                    if (((nd1) objPrevious).a) {
+                        obj2 = objPrevious;
+                        nd1 nd1Var = (nd1) obj2;
+                        if (td1Var.c != null) {
+                            td1Var.b();
+                        }
+                        td1Var.c = nd1Var;
+                        break;
+                    }
                 }
-                objPrevious = listIterator.previous();
-            } while (!((id1) objPrevious).a);
-        }
-        this.c = null;
-    }
-
-    public final void c() {
-        Object objPrevious;
-        id1 id1Var = this.c;
-        if (id1Var == null) {
-            q8 q8Var = this.b;
-            ListIterator listIterator = q8Var.listIterator(q8Var.b());
-            do {
-                if (!listIterator.hasPrevious()) {
-                    objPrevious = null;
-                    break;
+                nd1 nd1Var2 = (nd1) obj2;
+                if (td1Var.c != null) {
+                    td1Var.b();
                 }
-                objPrevious = listIterator.previous();
-            } while (!((id1) objPrevious).a);
-            id1Var = (id1) objPrevious;
-        }
-        this.c = null;
-        if (id1Var != null) {
-            id1Var.a();
-        } else {
-            this.a.run();
-        }
-    }
-
-    public final void d(boolean z) {
-        OnBackInvokedCallback onBackInvokedCallback;
-        OnBackInvokedDispatcher onBackInvokedDispatcher = this.e;
-        if (onBackInvokedDispatcher == null || (onBackInvokedCallback = this.d) == null) {
-            return;
-        }
-        boolean z2 = this.f;
-        if (z) {
-            if (z2) {
-                return;
-            }
-            f1.f(onBackInvokedDispatcher, onBackInvokedCallback);
-            this.f = true;
-            return;
-        }
-        if (z2) {
-            f1.g(onBackInvokedDispatcher, onBackInvokedCallback);
-            this.f = false;
-        }
-    }
-
-    public final void e() {
-        boolean z = this.g;
-        boolean z2 = false;
-        q8 q8Var = this.b;
-        if (q8Var == null || !q8Var.isEmpty()) {
-            Iterator it = q8Var.iterator();
-            while (it.hasNext()) {
-                if (((id1) it.next()).a) {
-                    z2 = true;
-                    break;
+                td1Var.c = nd1Var2;
+                break;
+            default:
+                fcVar.getClass();
+                if (td1Var.c == null) {
+                    s8 s8Var2 = td1Var.b;
+                    ListIterator listIterator2 = s8Var2.listIterator(s8Var2.b());
+                    while (listIterator2.hasPrevious()) {
+                        Object objPrevious2 = listIterator2.previous();
+                        if (((nd1) objPrevious2).a) {
+                            obj2 = objPrevious2;
+                            break;
+                        }
+                    }
                 }
-            }
+                break;
         }
-        this.g = z2;
-        if (z2 == z || Build.VERSION.SDK_INT < 33) {
-            return;
-        }
-        d(z2);
+        return qc2Var;
     }
 }

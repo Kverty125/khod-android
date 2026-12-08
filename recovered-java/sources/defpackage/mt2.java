@@ -1,20 +1,47 @@
 package defpackage;
 
-import android.content.Context;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class mt2 {
-    public static final gp2 a;
-    public static final gp2 b;
-    public static Context c;
+public final class mt2 extends hr2 {
+    private static final mt2 zzb;
+    private int zzd;
+    private kr2 zze = es2.g;
+    private String zzf = "";
+    private boolean zzg;
 
     static {
-        new gp2(es2.ii("0\u0082\u0005È0\u0082\u0003° \u0003\u0002\u0001\u0002\u0002\u0014\u007f¢fú§p\u0085xb±"), (byte) 0);
-        new gp2(es2.ii("0\u0082\u0006\u00040\u0082\u0003ì \u0003\u0002\u0001\u0002\u0002\u0014QÕÛ\u0004÷XçB\u0086<"), (byte) 1);
-        new gp2(es2.ii("0\u0082\u0005È0\u0082\u0003° \u0003\u0002\u0001\u0002\u0002\u0014\u0010\u008ae\bsù/\u008eQí"), (byte) 2);
-        new gp2(es2.ii("0\u0082\u0006\u00040\u0082\u0003ì \u0003\u0002\u0001\u0002\u0002\u0014\u0003£²\u00ad×árÊkì"), (byte) 3);
-        a = new gp2(es2.ii("0\u0082\u0004C0\u0082\u0003+ \u0003\u0002\u0001\u0002\u0002\t\u0000Âà\u0087FdJ0\u008d0"), (byte) 4);
-        b = new gp2(es2.ii("0\u0082\u0004¨0\u0082\u0003\u0090 \u0003\u0002\u0001\u0002\u0002\t\u0000Õ\u0085¸l}ÓNõ0"), (byte) 5);
+        mt2 mt2Var = new mt2();
+        zzb = mt2Var;
+        hr2.f(mt2.class, mt2Var);
+    }
+
+    public static mt2 pp() {
+        return zzb;
+    }
+
+    public static /* synthetic */ void qq(mt2 mt2Var, boolean z) {
+        mt2Var.zzd |= 2;
+        mt2Var.zzg = z;
+    }
+
+    @Override // defpackage.hr2
+    public final Object jj(int i) {
+        int i2 = i - 1;
+        if (i2 == 0) {
+            return (byte) 1;
+        }
+        if (i2 == 2) {
+            return new fs2(zzb, "\u0004\u0003\u0000\u0001\u0001\u0003\u0003\u0000\u0001\u0000\u0001\u001b\u0002ဈ\u0000\u0003ဇ\u0001", new Object[]{"zzd", "zze", lt2.class, "zzf", "zzg"});
+        }
+        if (i2 == 3) {
+            return new mt2();
+        }
+        if (i2 == 4) {
+            return new jt2(zzb);
+        }
+        if (i2 == 5) {
+            return zzb;
+        }
+        throw null;
     }
 }

@@ -1,119 +1,61 @@
 package defpackage;
 
-import android.content.SharedPreferences;
-import java.util.Iterator;
-import java.util.List;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class xh {
-    public static final List a = uy.h3(new wh(0, -1251372, -9072787), new wh(1, -992843, -4880285), new wh(2, -328966, -12820342), new wh(3, -3550759, -11838613), new wh(4, -1, -10855846), new wh(5, -922116, -7569959));
-    public static final List b = uy.h3(new vh(0, -1303, -14339028, -12628676, -15983852, 1.0f, -4937589, -8613259, -10068930, -727113, null), new vh(1, -1, -16777216, -16777216, -1, 2.2f, -16777216, -1, -16777216, -1, null), new vh(2, -594997, -12965860, -10795472, -2506085, 1.3f, -3558004, -7640245, -9744598, -991832, null), new vh(3, -1, -14736600, -14736600, -855310, 1.1f, -4209461, -9735296, -14736600, -855310, "cburnett"), new vh(4, -1, -14736600, -14736600, -855310, 1.1f, -4209461, -9735296, -14736600, -855310, "chessnut"));
+public final class xh {
+    public final byte a;
+    public final int b;
+    public final int c;
+    public final int d;
+    public final int e;
+    public final float f;
+    public final int g;
+    public final int h;
+    public final int ii;
+    public final int jj;
+    public final String kk;
 
-    public static vh a(int i) {
-        Object next;
-        List<vh> list = b;
-        Iterator it = list.iterator();
-        do {
-            if (!it.hasNext()) {
-                next = null;
-                break;
-            }
-            next = it.next();
-        } while (((vh) next).a != i);
-        vh vhVar = (vh) next;
-        if (vhVar != null) {
-            return vhVar;
-        }
-        for (vh vhVar2 : list) {
-            if (vhVar2.a == 3) {
-                return vhVar2;
-            }
-        }
-        m40.tt("Collection contains no element matching the predicate.");
-        return null;
+    /* JADX WARN: Multi-variable type inference failed */
+    public xh(int i, int i2, int i3, int i4, int i5, float f, int i6, int i7, int i8, int i9, String str) {
+        this.a = i;
+        this.b = i2;
+        this.c = i3;
+        this.d = i4;
+        this.e = i5;
+        this.f = f;
+        this.g = i6;
+        this.h = i7;
+        this.ii = i8;
+        this.jj = i9;
+        this.kk = str;
     }
 
-    public static uh b(final SharedPreferences sharedPreferences) {
-        final byte b2 = 0;
-        rk0 rk0Var = new rk0() { // from class: th
-            @Override // defpackage.rk0
-            public final Object h(Object obj) {
-                int i;
-                byte b3 = b2;
-                SharedPreferences sharedPreferences2 = sharedPreferences;
-                String str = (String) obj;
-                switch (b3) {
-                    case 0:
-                        List list = xh.a;
-                        str.getClass();
-                        if (str.equals("boardPieces")) {
-                            i = 3;
-                            if (sharedPreferences2.contains("boardPieces")) {
-                                i = sharedPreferences2.getInt("boardPieces", 3);
-                            }
-                        } else if (str.equals("boardTheme")) {
-                            i = 5;
-                            if (sharedPreferences2.contains("boardTheme")) {
-                                i = sharedPreferences2.getInt("boardTheme", 5);
-                            }
-                        } else {
-                            i = sharedPreferences2.getInt(str, 0);
-                        }
-                        return Integer.valueOf(i);
-                    default:
-                        str.getClass();
-                        return Boolean.valueOf(sharedPreferences2.getBoolean(str, str.equals("boardAnimate") || str.equals("boardSound")));
-                }
-            }
-        };
-        final byte b3 = 1;
-        rk0 rk0Var2 = new rk0() { // from class: th
-            @Override // defpackage.rk0
-            public final Object h(Object obj) {
-                int i;
-                byte b4 = b3;
-                SharedPreferences sharedPreferences2 = sharedPreferences;
-                String str = (String) obj;
-                switch (b4) {
-                    case 0:
-                        List list = xh.a;
-                        str.getClass();
-                        if (str.equals("boardPieces")) {
-                            i = 3;
-                            if (sharedPreferences2.contains("boardPieces")) {
-                                i = sharedPreferences2.getInt("boardPieces", 3);
-                            }
-                        } else if (str.equals("boardTheme")) {
-                            i = 5;
-                            if (sharedPreferences2.contains("boardTheme")) {
-                                i = sharedPreferences2.getInt("boardTheme", 5);
-                            }
-                        } else {
-                            i = sharedPreferences2.getInt(str, 0);
-                        }
-                        return Integer.valueOf(i);
-                    default:
-                        str.getClass();
-                        return Boolean.valueOf(sharedPreferences2.getBoolean(str, str.equals("boardAnimate") || str.equals("boardSound")));
-                }
-            }
-        };
-        return new uh(c(((Number) rk0Var.h("boardTheme")).intValue()), a(((Number) rk0Var.h("boardPieces")).intValue()), ((Boolean) rk0Var2.h("boardAnimate")).booleanValue(), ((Boolean) rk0Var2.h("boardSound")).booleanValue(), ((Boolean) rk0Var2.h("boardHaptic")).booleanValue(), ((Boolean) rk0Var2.h("boardDrag")).booleanValue(), ((Boolean) rk0Var2.h("boardAnnounce")).booleanValue());
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof xh)) {
+            return false;
+        }
+        xh xhVar = (xh) obj;
+        return this.a == xhVar.a && this.b == xhVar.b && this.c == xhVar.c && this.d == xhVar.d && this.e == xhVar.e && Float.compare(this.f, xhVar.f) == 0 && this.g == xhVar.g && this.h == xhVar.h && this.ii == xhVar.ii && this.jj == xhVar.jj && zq0.a(this.kk, xhVar.kk);
     }
 
-    public static wh c(int i) {
-        Object next;
-        List list = a;
-        Iterator it = list.iterator();
-        do {
-            if (!it.hasNext()) {
-                next = null;
-                break;
-            }
-            next = it.next();
-        } while (((wh) next).a != i);
-        wh whVar = (wh) next;
-        return whVar == null ? (wh) ty.or(list) : whVar;
+    public final int hashCode() {
+        int iD = vj0.d(this.jj, vj0.d(this.ii, vj0.d(this.h, vj0.d(this.g, (Float.hashCode(this.f) + vj0.d(this.e, vj0.d(this.d, vj0.d(this.c, vj0.d(this.b, Integer.hashCode(this.a) * 31, 31), 31), 31), 31)) * 31, 31), 31), 31), 31);
+        String str = this.kk;
+        return iD + (str == null ? 0 : str.hashCode());
+    }
+
+    public final String toString() {
+        StringBuilder sbRr = vj0.rr("PieceSet(id=", this.a, ", whiteFill=", this.b, ", blackFill=");
+        ty1.uu(sbRr, this.c, ", whiteLine=", this.d, ", blackLine=");
+        sbRr.append(this.e);
+        sbRr.append(", lineScale=");
+        sbRr.append(this.f);
+        sbRr.append(", whiteRing=");
+        ty1.uu(sbRr, this.g, ", blackRing=", this.h, ", whiteCrown=");
+        ty1.uu(sbRr, this.ii, ", blackCrown=", this.jj, ", art=");
+        return ty1.pp(sbRr, this.kk, ")");
     }
 }

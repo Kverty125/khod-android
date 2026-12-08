@@ -1,105 +1,61 @@
 package defpackage;
 
-import java.util.Collections;
-import java.util.Iterator;
-import java.util.LinkedHashMap;
-import java.util.List;
-import java.util.Map;
-import java.util.NoSuchElementException;
+import java.nio.ByteBuffer;
+import java.util.ConcurrentModificationException;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class x01 extends yq0 {
-    public static Object g2(Map map, Object obj) {
-        map.getClass();
-        Object obj2 = map.get(obj);
-        if (obj2 != null || map.containsKey(obj)) {
-            return obj2;
+public abstract class x01 {
+    public int c;
+    public int d;
+    public int e;
+    public Object f;
+
+    public x01() {
+        if (mt1.c == null) {
+            mt1.c = new mt1();
         }
-        throw new NoSuchElementException("Key " + obj + " is missing in the map.");
     }
 
-    public static int g3(int i) {
-        if (i < 0) {
-            return i;
+    public final int a(int i) {
+        if (i < this.e) {
+            return ((ByteBuffer) this.f).getShort(this.d + i);
         }
-        if (i < 3) {
-            return i + 1;
-        }
-        if (i < 1073741824) {
-            return (int) ((i / 0.75f) + 1.0f);
-        }
-        return Integer.MAX_VALUE;
+        return 0;
     }
 
-    public static Map h0(yg1 yg1Var) {
-        yg1Var.getClass();
-        Map mapSingletonMap = Collections.singletonMap(yg1Var.c, yg1Var.d);
-        mapSingletonMap.getClass();
-        return mapSingletonMap;
+    public final void b() {
+        if (((y01) this.f).jj != this.e) {
+            throw new ConcurrentModificationException();
+        }
     }
 
-    public static Map h1(yg1... yg1VarArr) {
-        if (yg1VarArr.length <= 0) {
-            return jb0.c;
+    public final void c() {
+        while (true) {
+            int i = this.c;
+            y01 y01Var = (y01) this.f;
+            if (i >= y01Var.h || y01Var.e[i] >= 0) {
+                return;
+            } else {
+                this.c = i + 1;
+            }
         }
-        LinkedHashMap linkedHashMap = new LinkedHashMap(g3(yg1VarArr.length));
-        i2(yg1VarArr, linkedHashMap);
-        return linkedHashMap;
     }
 
-    public static LinkedHashMap h2(Map map, Map map2) {
-        map.getClass();
-        LinkedHashMap linkedHashMap = new LinkedHashMap(map);
-        linkedHashMap.putAll(map2);
-        return linkedHashMap;
+    public final boolean hasNext() {
+        return this.c < ((y01) this.f).h;
     }
 
-    public static Map h3(Map map, yg1 yg1Var) {
-        map.getClass();
-        if (map.isEmpty()) {
-            return h0(yg1Var);
+    public final void remove() {
+        y01 y01Var = (y01) this.f;
+        b();
+        if (this.d == -1) {
+            n40.f("Call next() before removing element from the iterator.");
+            return;
         }
-        LinkedHashMap linkedHashMap = new LinkedHashMap(map);
-        linkedHashMap.put(yg1Var.c, yg1Var.d);
-        return linkedHashMap;
-    }
-
-    public static Map i0(LinkedHashMap linkedHashMap) {
-        linkedHashMap.getClass();
-        int size = linkedHashMap.size();
-        if (size == 0) {
-            return jb0.c;
-        }
-        if (size != 1) {
-            return new LinkedHashMap(linkedHashMap);
-        }
-        Map.Entry entry = (Map.Entry) linkedHashMap.entrySet().iterator().next();
-        Map mapSingletonMap = Collections.singletonMap(entry.getKey(), entry.getValue());
-        mapSingletonMap.getClass();
-        return mapSingletonMap;
-    }
-
-    public static Map i1(List list) {
-        int size = list.size();
-        if (size == 0) {
-            return jb0.c;
-        }
-        if (size == 1) {
-            return h0((yg1) list.get(0));
-        }
-        LinkedHashMap linkedHashMap = new LinkedHashMap(g3(list.size()));
-        Iterator it = list.iterator();
-        while (it.hasNext()) {
-            yg1 yg1Var = (yg1) it.next();
-            linkedHashMap.put(yg1Var.c, yg1Var.d);
-        }
-        return linkedHashMap;
-    }
-
-    public static final void i2(yg1[] yg1VarArr, LinkedHashMap linkedHashMap) {
-        for (yg1 yg1Var : yg1VarArr) {
-            linkedHashMap.put(yg1Var.c, yg1Var.d);
-        }
+        y01Var.c();
+        y01Var.kk(this.d);
+        this.d = -1;
+        this.e = y01Var.jj;
     }
 }

@@ -1,12 +1,35 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class r52 extends dl0 implements vk0 {
-    public static final r52 jj = new r52(2, Integer.TYPE, "plus", "plus(I)I", 0);
+public final class r52 extends o52 {
+    public final Runnable e;
 
-    @Override // defpackage.vk0
-    public final Object g(Object obj, Object obj2) {
-        return Integer.valueOf(((Number) obj2).intValue() + ((Number) obj).intValue());
+    public r52(Runnable runnable, long j, xi1 xi1Var) {
+        super(j, xi1Var);
+        this.e = runnable;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        try {
+            this.e.run();
+        } finally {
+            this.d.getClass();
+        }
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("Task[");
+        Runnable runnable = this.e;
+        sb.append(runnable.getClass().getSimpleName());
+        sb.append('@');
+        sb.append(s40.ww(runnable));
+        sb.append(", ");
+        sb.append(this.c);
+        sb.append(", ");
+        sb.append(this.d);
+        sb.append(']');
+        return sb.toString();
     }
 }

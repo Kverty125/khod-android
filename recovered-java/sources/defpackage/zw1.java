@@ -1,71 +1,68 @@
 package defpackage;
 
+import android.graphics.Canvas;
 import android.graphics.Matrix;
+import android.graphics.Paint;
 import android.graphics.Path;
-import java.util.ArrayList;
+import android.graphics.RadialGradient;
+import android.graphics.RectF;
+import android.graphics.Region;
+import android.graphics.Shader;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class zw1 {
-    public float a;
-    public float b;
-    public float c;
-    public float d;
-    public float e;
-    public final ArrayList f = new ArrayList();
-    public final ArrayList g = new ArrayList();
+public final class zw1 extends ex1 {
+    public final bx1 c;
 
-    public zw1() {
-        d(0.0f, 270.0f, 0.0f);
+    public zw1(bx1 bx1Var) {
+        this.c = bx1Var;
     }
 
-    public final void a(float f) {
-        float f2 = this.d;
-        if (f2 != f) {
-            float f3 = ((f - f2) + 360.0f) % 360.0f;
-            if (f3 > 180.0f) {
-                return;
-            }
-            float f4 = this.b;
-            float f5 = this.c;
-            vw1 vw1Var = new vw1(f4, f5, f4, f5);
-            vw1Var.f = this.d;
-            vw1Var.g = f3;
-            this.g.add(new tw1(vw1Var));
-            this.d = f;
+    @Override // defpackage.ex1
+    public final void a(Matrix matrix, tw1 tw1Var, int i, Canvas canvas) {
+        RectF rectF = bx1.h;
+        bx1 bx1Var = this.c;
+        float f = bx1Var.f;
+        float f2 = bx1Var.g;
+        RectF rectF2 = new RectF(bx1Var.b, bx1Var.c, bx1Var.d, bx1Var.e);
+        Paint paint = tw1Var.b;
+        boolean z = f2 < 0.0f;
+        Path path = tw1Var.g;
+        int[] iArr = tw1.kk;
+        if (z) {
+            iArr[0] = 0;
+            iArr[1] = tw1Var.f;
+            iArr[2] = tw1Var.e;
+            iArr[3] = tw1Var.d;
+        } else {
+            path.rewind();
+            path.moveTo(rectF2.centerX(), rectF2.centerY());
+            path.arcTo(rectF2, f, f2);
+            path.close();
+            float f3 = -i;
+            rectF2.inset(f3, f3);
+            iArr[0] = 0;
+            iArr[1] = tw1Var.d;
+            iArr[2] = tw1Var.e;
+            iArr[3] = tw1Var.f;
         }
-    }
-
-    public final void b(Matrix matrix, Path path) {
-        ArrayList arrayList = this.f;
-        int size = arrayList.size();
-        for (int i = 0; i < size; i++) {
-            ((xw1) arrayList.get(i)).a(matrix, path);
+        float fWidth = rectF2.width() / 2.0f;
+        if (fWidth <= 0.0f) {
+            return;
         }
-    }
-
-    public final void c(float f, float f2) {
-        ww1 ww1Var = new ww1();
-        ww1Var.b = f;
-        ww1Var.c = f2;
-        this.f.add(ww1Var);
-        uw1 uw1Var = new uw1(ww1Var, this.b, this.c);
-        float fB = uw1Var.b() + 270.0f;
-        float fB2 = uw1Var.b() + 270.0f;
-        a(fB);
-        this.g.add(uw1Var);
-        this.d = fB2;
-        this.b = f;
-        this.c = f2;
-    }
-
-    public final void d(float f, float f2, float f3) {
-        this.a = f;
-        this.b = 0.0f;
-        this.c = f;
-        this.d = f2;
-        this.e = (f2 + f3) % 360.0f;
-        this.f.clear();
-        this.g.clear();
+        float f4 = 1.0f - (i / fWidth);
+        float[] fArr = tw1.ll;
+        fArr[1] = f4;
+        fArr[2] = ((1.0f - f4) / 2.0f) + f4;
+        paint.setShader(new RadialGradient(rectF2.centerX(), rectF2.centerY(), fWidth, iArr, fArr, Shader.TileMode.CLAMP));
+        canvas.save();
+        canvas.concat(matrix);
+        canvas.scale(1.0f, rectF2.height() / rectF2.width());
+        if (!z) {
+            canvas.clipPath(path, Region.Op.DIFFERENCE);
+            canvas.drawPath(path, tw1Var.h);
+        }
+        canvas.drawArc(rectF2, f, f2, true, paint);
+        canvas.restore();
     }
 }

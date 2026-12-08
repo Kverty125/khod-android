@@ -1,17 +1,15 @@
 .class public final Lp10;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final a:Ljava/util/concurrent/CopyOnWriteArraySet;
-
-.field public volatile b:Landroidx/activity/ComponentActivity;
+.field public final a:Lo10;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 1
+.method public constructor <init>(Lo10;)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -19,18 +17,30 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Ljava/util/concurrent/CopyOnWriteArraySet;
+    iput-object p1, p0, Lp10;->a:Lo10;
 
     .line 5
     .line 6
-    invoke-direct {v0}, Ljava/util/concurrent/CopyOnWriteArraySet;-><init>()V
+    return-void
+.end method
+
+
+# virtual methods
+.method public final toString()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lp10;->a:Lo10;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
 
     .line 7
-    .line 8
-    .line 9
-    iput-object v0, p0, Lp10;->a:Ljava/util/concurrent/CopyOnWriteArraySet;
-
-    .line 10
-    .line 11
-    return-void
+    return-object p0
 .end method

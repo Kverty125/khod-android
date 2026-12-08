@@ -1,51 +1,26 @@
 package defpackage;
 
-import java.util.ArrayList;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class ed2 {
-    public static final double[] a;
-    public static final int[] b;
-    public static final int[] c;
-    public static final int d;
+public final class ed2 implements hd2 {
+    public final int a;
 
-    static {
-        ArrayList arrayList = new ArrayList();
-        ArrayList arrayList2 = new ArrayList();
-        ArrayList arrayList3 = new ArrayList();
-        Double dValueOf = Double.valueOf(1.0d);
-        arrayList.add(dValueOf);
-        int i = 0;
-        arrayList2.add(0);
-        arrayList3.add(0);
-        for (int i2 = -2; i2 < 3; i2++) {
-            for (int i3 = -2; i3 < 3; i3++) {
-                if (i2 != 0 || i3 != 0) {
-                    arrayList.add(dValueOf);
-                    arrayList2.add(Integer.valueOf(i2));
-                    arrayList3.add(Integer.valueOf(i3));
-                }
-            }
+    public ed2(int i) {
+        this.a = i;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        arrayList.add(Double.valueOf(0.92d));
-        arrayList2.add(0);
-        arrayList3.add(0);
-        arrayList.add(Double.valueOf(1.08d));
-        arrayList2.add(0);
-        arrayList3.add(0);
-        double[] dArr = new double[arrayList.size()];
-        int size = arrayList.size();
-        int i4 = 0;
-        while (i4 < size) {
-            Object obj = arrayList.get(i4);
-            i4++;
-            dArr[i] = ((Number) obj).doubleValue();
-            i++;
-        }
-        a = dArr;
-        b = ty.J(arrayList2);
-        c = ty.J(arrayList3);
-        d = arrayList.size();
+        return (obj instanceof ed2) && this.a == ((ed2) obj).a;
+    }
+
+    public final int hashCode() {
+        return Integer.hashCode(this.a);
+    }
+
+    public final String toString() {
+        return ty1.kk(this.a, "Error(code=", ")");
     }
 }

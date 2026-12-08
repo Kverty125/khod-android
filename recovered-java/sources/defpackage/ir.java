@@ -1,62 +1,148 @@
 package defpackage;
 
-import java.util.Iterator;
-import java.util.Set;
+import android.content.Context;
+import android.content.pm.PackageManager;
+import android.net.ConnectivityManager;
+import android.net.NetworkInfo;
+import android.os.Build;
+import android.telephony.TelephonyManager;
+import android.util.SparseArray;
+import java.net.MalformedURLException;
+import java.net.URL;
+import java.util.Calendar;
+import java.util.HashMap;
+import java.util.Locale;
+import java.util.TimeZone;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ir {
-    public static final Set e = sv1.e1("mateIn1", "mateIn2", "mateIn3", "mateIn4", "mateIn5", "backRankMate", "smotheredMate");
-    public final String a;
-    public final hr b;
-    public final Set c;
-    public final int d;
+public final class ir implements ta2 {
+    public final cg a;
+    public final ConnectivityManager b;
+    public final Context c;
+    public final URL d;
+    public final oy e;
+    public final oy f;
 
-    public ir(String str, hr hrVar, Set set, int i) {
-        this.a = str;
-        this.b = hrVar;
-        this.c = set;
-        this.d = i;
+    public ir(Context context, oy oyVar, oy oyVar2) {
+        bs0 bs0Var = new bs0();
+        ia iaVar = ia.a;
+        bs0Var.a(wd.class, iaVar);
+        bs0Var.a(pb.class, iaVar);
+        la laVar = la.a;
+        bs0Var.a(yx0.class, laVar);
+        bs0Var.a(xb.class, laVar);
+        ja jaVar = ja.a;
+        bs0Var.a(my.class, jaVar);
+        bs0Var.a(qb.class, jaVar);
+        ha haVar = ha.a;
+        bs0Var.a(m3.class, haVar);
+        bs0Var.a(nb.class, haVar);
+        ka kaVar = ka.a;
+        bs0Var.a(vx0.class, kaVar);
+        bs0Var.a(wb.class, kaVar);
+        ma maVar = ma.a;
+        bs0Var.a(z71.class, maVar);
+        bs0Var.a(zb.class, maVar);
+        bs0Var.d = true;
+        this.a = new cg((Object) bs0Var, (byte) 26);
+        this.c = context;
+        this.b = (ConnectivityManager) context.getSystemService("connectivity");
+        this.d = b(vj.c);
+        this.e = oyVar2;
+        this.f = oyVar;
     }
 
-    public final boolean a(xm1 xm1Var) {
-        Set set;
-        Integer numA;
-        xm1Var.getClass();
-        Set set2 = xm1Var.e;
-        hr hrVar = this.b;
-        int i = this.d;
-        if (i > 0) {
-            int iOrdinal = hrVar.ordinal();
-            if (iOrdinal != 0) {
-                if (iOrdinal != 1 || (numA = xm1Var.a()) == null || numA.intValue() != i || set2.contains("unchecked")) {
-                    return false;
-                }
-            } else if (xm1Var.a() != null || set2.contains("mate") || xm1Var.c.size() / 2 != i) {
-                return false;
-            }
-        } else {
-            Set set3 = this.c;
-            if (!set3.isEmpty()) {
-                if (hrVar != hr.d && ((set = e) == null || !set.isEmpty())) {
-                    Iterator it = set.iterator();
-                    while (it.hasNext()) {
-                        if (set2.contains((String) it.next())) {
-                            return false;
-                        }
-                    }
-                }
-                if (set3.isEmpty()) {
-                    return false;
-                }
-                Iterator it2 = set3.iterator();
-                while (it2.hasNext()) {
-                    if (set2.contains((String) it2.next())) {
-                    }
-                }
-                return false;
-            }
+    public static URL b(String str) {
+        try {
+            return new URL(str);
+        } catch (MalformedURLException e) {
+            throw new IllegalArgumentException(ty1.xx("Invalid url: ", str), e);
         }
-        return true;
+    }
+
+    /* JADX WARN: Code duplicated, block: B:23:0x00b0  */
+    /* JADX WARN: Code duplicated, block: B:30:0x010b  */
+    public final tb a(tb tbVar) {
+        int type;
+        int subtype;
+        HashMap map;
+        NetworkInfo activeNetworkInfo = this.b.getActiveNetworkInfo();
+        q5 q5VarC = tbVar.c();
+        int i = Build.VERSION.SDK_INT;
+        HashMap map2 = (HashMap) q5VarC.g;
+        if (map2 == null) {
+            n40.f("Property \"autoMetadata\" has not been set");
+            return null;
+        }
+        map2.put("sdk-version", String.valueOf(i));
+        q5VarC.a("model", Build.MODEL);
+        q5VarC.a("hardware", Build.HARDWARE);
+        q5VarC.a("device", Build.DEVICE);
+        q5VarC.a("product", Build.PRODUCT);
+        q5VarC.a("os-uild", Build.ID);
+        q5VarC.a("manufacturer", Build.MANUFACTURER);
+        q5VarC.a("fingerprint", Build.FINGERPRINT);
+        Calendar.getInstance();
+        long offset = TimeZone.getDefault().getOffset(Calendar.getInstance().getTimeInMillis()) / 1000;
+        HashMap map3 = (HashMap) q5VarC.g;
+        if (map3 == null) {
+            n40.f("Property \"autoMetadata\" has not been set");
+            return null;
+        }
+        map3.put("tz-offset", String.valueOf(offset));
+        int i2 = -1;
+        if (activeNetworkInfo == null) {
+            SparseArray sparseArray = y71.c;
+            type = -1;
+        } else {
+            type = activeNetworkInfo.getType();
+        }
+        HashMap map4 = (HashMap) q5VarC.g;
+        if (map4 == null) {
+            n40.f("Property \"autoMetadata\" has not been set");
+            return null;
+        }
+        map4.put("net-type", String.valueOf(type));
+        if (activeNetworkInfo != null) {
+            subtype = activeNetworkInfo.getSubtype();
+            if (subtype == -1) {
+                SparseArray sparseArray2 = x71.c;
+                subtype = 100;
+            } else if (((x71) x71.c.get(subtype)) == null) {
+            }
+            map = (HashMap) q5VarC.g;
+            if (map != null) {
+                n40.f("Property \"autoMetadata\" has not been set");
+                return null;
+            }
+            map.put("mobile-subtype", String.valueOf(subtype));
+            q5VarC.a("country", Locale.getDefault().getCountry());
+            q5VarC.a("locale", Locale.getDefault().getLanguage());
+            Context context = this.c;
+            q5VarC.a("mcc_mnc", ((TelephonyManager) context.getSystemService("phone")).getSimOperator());
+            try {
+                i2 = context.getPackageManager().getPackageInfo(context.getPackageName(), 0).versionCode;
+            } catch (PackageManager.NameNotFoundException e) {
+                s40.pp(e, "CctTransportBackend", "Unable to find version code for package");
+            }
+            q5VarC.a("application_build", Integer.toString(i2));
+            return q5VarC.c();
+        }
+        SparseArray sparseArray3 = x71.c;
+        subtype = 0;
+        map = (HashMap) q5VarC.g;
+        if (map != null) {
+            n40.f("Property \"autoMetadata\" has not been set");
+            return null;
+        }
+        map.put("mobile-subtype", String.valueOf(subtype));
+        q5VarC.a("country", Locale.getDefault().getCountry());
+        q5VarC.a("locale", Locale.getDefault().getLanguage());
+        Context context2 = this.c;
+        q5VarC.a("mcc_mnc", ((TelephonyManager) context2.getSystemService("phone")).getSimOperator());
+        i2 = context2.getPackageManager().getPackageInfo(context2.getPackageName(), 0).versionCode;
+        q5VarC.a("application_build", Integer.toString(i2));
+        return q5VarC.c();
     }
 }

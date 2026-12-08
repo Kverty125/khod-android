@@ -3,21 +3,21 @@ package defpackage;
 import android.app.Dialog;
 import android.content.DialogInterface;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class p60 implements DialogInterface.OnDismissListener {
-    public final /* synthetic */ r60 c;
+public final class p60 implements DialogInterface.OnCancelListener {
+    public final /* synthetic */ s60 c;
 
-    public p60(r60 r60Var) {
-        this.c = r60Var;
+    public p60(s60 s60Var) {
+        this.c = s60Var;
     }
 
-    @Override // android.content.DialogInterface.OnDismissListener
-    public final void onDismiss(DialogInterface dialogInterface) {
-        r60 r60Var = this.c;
-        Dialog dialog = r60Var.h0;
+    @Override // android.content.DialogInterface.OnCancelListener
+    public final void onCancel(DialogInterface dialogInterface) {
+        s60 s60Var = this.c;
+        Dialog dialog = s60Var.h0;
         if (dialog != null) {
-            r60Var.onDismiss(dialog);
+            s60Var.onCancel(dialog);
         }
     }
 }

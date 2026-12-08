@@ -1,55 +1,69 @@
 package defpackage;
 
-import java.util.ArrayList;
-import java.util.LinkedHashMap;
+import android.util.StateSet;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class vz1 {
-    public final int a;
-    public final ArrayList b;
-    public final uz1 c;
-    public final uz1 d;
-    public final Integer e;
-    public final sz1 f;
-    public final LinkedHashMap g;
-    public final lr h;
-    public final uz1 ii;
+    public int a;
+    public ww1 b;
+    public int[][] c;
+    public ww1[] d;
+    public uz1 e;
+    public uz1 f;
+    public uz1 g;
+    public uz1 h;
 
-    public vz1(int i, ArrayList arrayList, uz1 uz1Var, uz1 uz1Var2, Integer num, sz1 sz1Var, LinkedHashMap linkedHashMap, lr lrVar) {
-        this.a = i;
-        this.b = arrayList;
-        this.c = uz1Var;
-        this.d = uz1Var2;
-        this.e = num;
-        this.f = sz1Var;
-        this.g = linkedHashMap;
-        this.h = lrVar;
-        this.ii = new uz1(uz1Var.a + uz1Var2.a, uz1Var.b + uz1Var2.b, uz1Var.c + uz1Var2.c);
+    public vz1(ww1 ww1Var) {
+        c();
+        a(StateSet.WILD_CARD, ww1Var);
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    public final void a(int[] iArr, ww1 ww1Var) {
+        int i = this.a;
+        if (i == 0 || iArr.length == 0) {
+            this.b = ww1Var;
         }
-        if (!(obj instanceof vz1)) {
-            return false;
+        int[][] iArr2 = this.c;
+        if (i >= iArr2.length) {
+            int i2 = i + 10;
+            int[][] iArr3 = new int[i2][];
+            System.arraycopy(iArr2, 0, iArr3, 0, i);
+            this.c = iArr3;
+            ww1[] ww1VarArr = new ww1[i2];
+            System.arraycopy(this.d, 0, ww1VarArr, 0, i);
+            this.d = ww1VarArr;
         }
-        vz1 vz1Var = (vz1) obj;
-        return this.a == vz1Var.a && this.b.equals(vz1Var.b) && this.c.equals(vz1Var.c) && this.d.equals(vz1Var.d) && yq0.a(this.e, vz1Var.e) && yq0.a(this.f, vz1Var.f) && this.g.equals(vz1Var.g) && yq0.a(this.h, vz1Var.h);
+        int[][] iArr4 = this.c;
+        int i3 = this.a;
+        iArr4[i3] = iArr;
+        this.d[i3] = ww1Var;
+        this.a = i3 + 1;
     }
 
-    public final int hashCode() {
-        int iHashCode = (this.d.hashCode() + ((this.c.hashCode() + uj0.jj(this.b, Integer.hashCode(this.a) * 31, 31)) * 31)) * 31;
-        Integer num = this.e;
-        int iHashCode2 = (iHashCode + (num == null ? 0 : num.hashCode())) * 31;
-        sz1 sz1Var = this.f;
-        int iHashCode3 = (this.g.hashCode() + ((iHashCode2 + (sz1Var == null ? 0 : sz1Var.hashCode())) * 31)) * 31;
-        lr lrVar = this.h;
-        return iHashCode3 + (lrVar != null ? lrVar.hashCode() : 0);
+    public final wz1 b() {
+        if (this.a == 0) {
+            return null;
+        }
+        return new wz1(this);
     }
 
-    public final String toString() {
-        return "StatsSnapshot(savedGames=" + this.a + ", activity=" + this.b + ", white=" + this.c + ", black=" + this.d + ", bestLevel=" + this.e + ", accuracy=" + this.f + ", phases=" + this.g + ", progress=" + this.h + ")";
+    public final void c() {
+        ww1 ww1Var = new ww1();
+        ww1Var.a = new us1();
+        ww1Var.b = new us1();
+        ww1Var.c = new us1();
+        ww1Var.d = new us1();
+        ww1Var.e = new h(0.0f);
+        ww1Var.f = new h(0.0f);
+        ww1Var.g = new h(0.0f);
+        ww1Var.h = new h(0.0f);
+        ww1Var.ii = new aa0();
+        ww1Var.jj = new aa0();
+        ww1Var.kk = new aa0();
+        ww1Var.ll = new aa0();
+        this.b = ww1Var;
+        this.c = new int[10][];
+        this.d = new ww1[10];
     }
 }

@@ -1,39 +1,18 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class xz1 {
-    public final wz1 a;
-    public final Long b;
+    public final float a;
+    public final int b;
 
-    public xz1(wz1 wz1Var) {
-        this.a = wz1Var;
-        this.b = null;
+    public xz1(float f, int i) {
+        this.a = f;
+        this.b = i;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof xz1)) {
-            return false;
-        }
-        xz1 xz1Var = (xz1) obj;
-        return this.a == xz1Var.a && yq0.a(this.b, xz1Var.b);
-    }
-
-    public final int hashCode() {
-        int iHashCode = this.a.hashCode() * 31;
-        Long l = this.b;
-        return iHashCode + (l == null ? 0 : l.hashCode());
-    }
-
-    public final String toString() {
-        return "StatusResult(outcome=" + this.a + ", retryAfterSec=" + this.b + ")";
-    }
-
-    public xz1(wz1 wz1Var, Long l) {
-        this.a = wz1Var;
-        this.b = l;
+    public xz1(int i, float f) {
+        this.b = i;
+        this.a = f;
     }
 }

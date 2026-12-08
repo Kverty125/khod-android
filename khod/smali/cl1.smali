@@ -1,6 +1,6 @@
 .class public final enum Lcl1;
 .super Ljava/lang/Enum;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # static fields
@@ -12,134 +12,177 @@
 
 .field public static final enum f:Lcl1;
 
-.field public static final synthetic g:[Lcl1;
+.field public static final enum g:Lcl1;
+
+.field public static final enum h:Lcl1;
+
+.field public static final enum ii:Lcl1;
+
+.field public static final synthetic jj:[Lcl1;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 7
+    .locals 9
 
     .line 1
     new-instance v0, Lcl1;
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    const-string v1, "NONE"
 
     .line 4
-    const-string v2, "single"
-
     .line 5
+    const/4 v2, 0x0
+
     .line 6
-    const-string v3, "SINGLE"
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 7
     .line 8
-    invoke-direct {v0, v1, v3, v2}, Lcl1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
-
     .line 9
+    sput-object v0, Lcl1;->c:Lcl1;
+
     .line 10
     .line 11
-    sput-object v0, Lcl1;->c:Lcl1;
+    new-instance v1, Lcl1;
 
     .line 12
     .line 13
-    new-instance v1, Lcl1;
+    const-string v2, "SAME"
 
     .line 14
     .line 15
-    const/4 v2, 0x1
+    const/4 v3, 0x1
 
     .line 16
-    const-string v3, "few"
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 17
     .line 18
-    const-string v4, "FEW"
-
     .line 19
-    .line 20
-    invoke-direct {v1, v2, v4, v3}, Lcl1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+    sput-object v1, Lcl1;->d:Lcl1;
 
+    .line 20
     .line 21
+    new-instance v2, Lcl1;
+
     .line 22
     .line 23
-    sput-object v1, Lcl1;->d:Lcl1;
+    const-string v3, "JUMP"
 
     .line 24
     .line 25
-    new-instance v2, Lcl1;
+    const/4 v4, 0x2
 
     .line 26
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 27
-    const/4 v3, 0x2
-
     .line 28
-    const-string v4, "enum"
-
     .line 29
-    .line 30
-    const-string v5, "ENUMERATED"
-
-    .line 31
-    .line 32
-    invoke-direct {v2, v3, v5, v4}, Lcl1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
-
-    .line 33
-    .line 34
-    .line 35
     sput-object v2, Lcl1;->e:Lcl1;
 
-    .line 36
-    .line 37
+    .line 30
+    .line 31
     new-instance v3, Lcl1;
 
+    .line 32
+    .line 33
+    const-string v4, "LATE"
+
+    .line 34
+    .line 35
+    const/4 v5, 0x3
+
+    .line 36
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 37
     .line 38
     .line 39
-    const/4 v4, 0x3
-
-    .line 40
-    const-string v5, "recapture"
-
-    .line 41
-    .line 42
-    const-string v6, "RECAPTURE"
-
-    .line 43
-    .line 44
-    invoke-direct {v3, v4, v6, v5}, Lcl1;-><init>(ILjava/lang/String;Ljava/lang/String;)V
-
-    .line 45
-    .line 46
-    .line 47
     sput-object v3, Lcl1;->f:Lcl1;
 
+    .line 40
+    .line 41
+    new-instance v4, Lcl1;
+
+    .line 42
+    .line 43
+    const-string v5, "SKIPPED"
+
+    .line 44
+    .line 45
+    const/4 v6, 0x4
+
+    .line 46
+    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 47
     .line 48
     .line 49
-    filled-new-array {v0, v1, v2, v3}, [Lcl1;
+    sput-object v4, Lcl1;->g:Lcl1;
 
     .line 50
     .line 51
-    .line 52
-    move-result-object v0
+    new-instance v5, Lcl1;
 
+    .line 52
     .line 53
-    sput-object v0, Lcl1;->g:[Lcl1;
+    const-string v6, "MISS"
 
     .line 54
     .line 55
-    return-void
-.end method
+    const/4 v7, 0x5
 
-.method public constructor <init>(ILjava/lang/String;Ljava/lang/String;)V
-    .locals 0
+    .line 56
+    invoke-direct {v5, v6, v7}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-    .line 1
-    invoke-direct {p0, p2, p1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    .line 57
+    .line 58
+    .line 59
+    sput-object v5, Lcl1;->h:Lcl1;
 
-    .line 2
-    .line 3
-    .line 4
+    .line 60
+    .line 61
+    new-instance v6, Lcl1;
+
+    .line 62
+    .line 63
+    const-string v7, "HIT"
+
+    .line 64
+    .line 65
+    const/4 v8, 0x6
+
+    .line 66
+    invoke-direct {v6, v7, v8}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 67
+    .line 68
+    .line 69
+    sput-object v6, Lcl1;->ii:Lcl1;
+
+    .line 70
+    .line 71
+    filled-new-array/range {v0 .. v6}, [Lcl1;
+
+    .line 72
+    .line 73
+    .line 74
+    move-result-object v0
+
+    .line 75
+    sput-object v0, Lcl1;->jj:[Lcl1;
+
+    .line 76
+    .line 77
+    invoke-static {v0}, Ls40;->qq([Ljava/lang/Enum;)Lid0;
+
+    .line 78
+    .line 79
+    .line 80
     return-void
 .end method
 
@@ -170,7 +213,7 @@
     .locals 1
 
     .line 1
-    sget-object v0, Lcl1;->g:[Lcl1;
+    sget-object v0, Lcl1;->jj:[Lcl1;
 
     .line 2
     .line 3

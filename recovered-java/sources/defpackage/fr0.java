@@ -1,55 +1,20 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class fr0 {
-    public final String a;
-    public final String b;
-    public final String c;
-    public final String d;
-    public final int e;
-    public final int f;
-    public final int g;
-    public final boolean h;
+public final class fr0 extends pr0 {
+    public static final /* synthetic */ long ii = l9.a.objectFieldOffset(fr0.class.getDeclaredField("_invoked$volatile"));
+    private volatile /* synthetic */ int _invoked$volatile;
+    public final wq0 h;
 
-    public fr0(String str, String str2, String str3, String str4, int i, int i2, int i3, boolean z) {
-        str.getClass();
-        str2.getClass();
-        str3.getClass();
-        str4.getClass();
-        this.a = str;
-        this.b = str2;
-        this.c = str3;
-        this.d = str4;
-        this.e = i;
-        this.f = i2;
-        this.g = i3;
-        this.h = z;
+    public fr0(wq0 wq0Var) {
+        this.h = wq0Var;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // defpackage.wq0
+    public final void d(Throwable th) {
+        if (l9.a.compareAndSwapInt(this, ii, 0, 1)) {
+            this.h.d(th);
         }
-        if (!(obj instanceof fr0)) {
-            return false;
-        }
-        fr0 fr0Var = (fr0) obj;
-        return yq0.a(this.a, fr0Var.a) && yq0.a(this.b, fr0Var.b) && yq0.a(this.c, fr0Var.c) && yq0.a(this.d, fr0Var.d) && this.e == fr0Var.e && this.f == fr0Var.f && this.g == fr0Var.g && this.h == fr0Var.h;
-    }
-
-    public final int hashCode() {
-        return Boolean.hashCode(this.h) + uj0.d(this.g, uj0.d(this.f, uj0.d(this.e, uj0.f(uj0.f(uj0.f(this.a.hashCode() * 31, 31, this.b), 31, this.c), 31, this.d), 31), 31), 31);
-    }
-
-    public final String toString() {
-        StringBuilder sbSs = uj0.ss("ItemLine(itemId=", this.a, ", title=", this.b, ", theme=");
-        uj0.vv(sbSs, this.c, ", kind=", this.d, ", done=");
-        fy1.uu(sbSs, this.e, ", tries=", this.f, ", studentsWithMistakes=");
-        sbSs.append(this.g);
-        sbSs.append(", recurring=");
-        sbSs.append(this.h);
-        sbSs.append(")");
-        return sbSs.toString();
     }
 }

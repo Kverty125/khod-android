@@ -15,16 +15,16 @@ import com.chess.assistant.CaptureService;
 import com.chess.assistant.ChessAccessibilityService;
 import com.chess.assistant.MainActivity;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class c {
-    public static final n40 a = new n40((byte) 3);
+    public static final o40 a = new o40((byte) 3);
 
     public static void a(Context context) {
-        Object or1Var;
+        Object ur1Var;
         Context applicationContext = context.getApplicationContext();
         applicationContext.getClass();
-        d2 d2VarWe = yz1.we(applicationContext);
+        d2 d2VarWe = o02.we(applicationContext);
         long jCurrentTimeMillis = System.currentTimeMillis();
         c(applicationContext, d2VarWe, jCurrentTimeMillis);
         boolean z = false;
@@ -42,24 +42,24 @@ public abstract class c {
                     if (notificationManager.getNotificationChannel("chess_assistant_channel") != null) {
                         int i = d2VarWe == d2.d ? R.string.a11y_stuck_text : R.string.help_a11y_off;
                         PendingIntent activity = PendingIntent.getActivity(applicationContext, 9, new Intent(applicationContext, (Class<?>) MainActivity.class).putExtra("com.aero.khod.HELP", "switch_on").addFlags(872415232), 201326592);
-                        p81 p81Var = new p81(applicationContext, "chess_assistant_channel");
-                        p81Var.tt.icon = R.drawable.ic_stat_knight;
-                        p81Var.e = p81.c(applicationContext.getString(R.string.a11y_off_title));
-                        p81Var.f = p81.c(applicationContext.getString(i));
-                        o81 o81Var = new o81((byte) 0);
-                        o81Var.f = p81.c(applicationContext.getString(i));
-                        p81Var.e(o81Var);
-                        p81Var.g = activity;
-                        p81Var.d(16);
-                        Notification notificationB = p81Var.b();
+                        u81 u81Var = new u81(applicationContext, "chess_assistant_channel");
+                        u81Var.tt.icon = R.drawable.ic_stat_knight;
+                        u81Var.e = u81.c(applicationContext.getString(R.string.a11y_off_title));
+                        u81Var.f = u81.c(applicationContext.getString(i));
+                        t81 t81Var = new t81((byte) 0);
+                        t81Var.f = u81.c(applicationContext.getString(i));
+                        u81Var.e(t81Var);
+                        u81Var.g = activity;
+                        u81Var.d(16);
+                        Notification notificationB = u81Var.b();
                         notificationB.getClass();
                         try {
                             notificationManager.notify(9, notificationB);
-                            or1Var = zb2.a;
+                            ur1Var = qc2.a;
                         } catch (Throwable th) {
-                            or1Var = new or1(th);
+                            ur1Var = new ur1(th);
                         }
-                        z = !(or1Var instanceof or1);
+                        z = !(ur1Var instanceof ur1);
                     }
                 }
                 if (z) {
@@ -69,15 +69,15 @@ public abstract class c {
         }
         Integer numA = a.a("check:".concat(g(d2VarWe)), jCurrentTimeMillis, z);
         if (numA != null) {
-            g72 g72VarC = g72.ii.c(applicationContext);
-            yg1 yg1Var = new yg1("state", g(d2VarWe));
-            yg1 yg1Var2 = new yg1("notified", Boolean.valueOf(z));
-            yg1 yg1Var3 = new yg1("source", "check");
+            w72 w72VarC = w72.ii.c(applicationContext);
+            dh1 dh1Var = new dh1("state", g(d2VarWe));
+            dh1 dh1Var2 = new dh1("notified", Boolean.valueOf(z));
+            dh1 dh1Var3 = new dh1("source", "check");
             if (numA.intValue() <= 0) {
                 numA = null;
             }
-            g72VarC.d("a11y_watchdog", yg1Var, yg1Var2, yg1Var3, new yg1("suppressed", numA));
-            g72VarC.b();
+            w72VarC.d("a11y_watchdog", dh1Var, dh1Var2, dh1Var3, new dh1("suppressed", numA));
+            w72VarC.b();
         }
         if (d2VarWe == d2.e && b(applicationContext, jCurrentTimeMillis)) {
             d(applicationContext);
@@ -113,18 +113,18 @@ public abstract class c {
 
     public static void e(ChessAccessibilityService chessAccessibilityService, String str) {
         d(chessAccessibilityService);
-        c(chessAccessibilityService, yz1.we(chessAccessibilityService), System.currentTimeMillis());
+        c(chessAccessibilityService, o02.we(chessAccessibilityService), System.currentTimeMillis());
         Integer numA = a.a(str.concat(":lost"), System.currentTimeMillis(), false);
         if (numA != null) {
-            g72 g72VarC = g72.ii.c(chessAccessibilityService);
-            yg1 yg1Var = new yg1("state", "lost");
-            yg1 yg1Var2 = new yg1("notified", Boolean.FALSE);
-            yg1 yg1Var3 = new yg1("source", str);
+            w72 w72VarC = w72.ii.c(chessAccessibilityService);
+            dh1 dh1Var = new dh1("state", "lost");
+            dh1 dh1Var2 = new dh1("notified", Boolean.FALSE);
+            dh1 dh1Var3 = new dh1("source", str);
             if (numA.intValue() <= 0) {
                 numA = null;
             }
-            g72VarC.d("a11y_watchdog", yg1Var, yg1Var2, yg1Var3, new yg1("suppressed", numA));
-            g72VarC.b();
+            w72VarC.d("a11y_watchdog", dh1Var, dh1Var2, dh1Var3, new dh1("suppressed", numA));
+            w72VarC.b();
         }
     }
 
@@ -159,7 +159,7 @@ public abstract class c {
         if (iOrdinal == 2) {
             return "on";
         }
-        m40.oo();
+        n40.oo();
         return null;
     }
 }

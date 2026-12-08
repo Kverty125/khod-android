@@ -1,77 +1,152 @@
 .class public final Ljj0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Lte2;
+.implements Landroid/os/Parcelable;
+
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Ljj0;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # instance fields
-.field public final synthetic a:B
+.field public c:Ljava/util/ArrayList;
+
+.field public d:Ljava/util/ArrayList;
+
+.field public e:[Lhc;
+
+.field public f:I
+
+.field public g:Ljava/lang/String;
+
+.field public h:Ljava/util/ArrayList;
+
+.field public ii:Ljava/util/ArrayList;
+
+.field public jj:Ljava/util/ArrayList;
 
 
 # direct methods
-.method public synthetic constructor <init>(B)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    iput-byte p1, p0, Ljj0;->a:B
+    new-instance v0, Lo0;
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v1, 0x5
 
     .line 4
+    invoke-direct {v0, v1}, Lo0;-><init>(B)V
+
     .line 5
     .line 6
+    .line 7
+    sput-object v0, Ljj0;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 8
+    .line 9
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/Class;)Lre2;
+.method public final describeContents()I
     .locals 0
 
     .line 1
-    iget-byte p0, p0, Ljj0;->a:B
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ljj0;->c:Ljava/util/ArrayList;
 
     .line 2
     .line 3
-    packed-switch p0, :pswitch_data_0
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeStringList(Ljava/util/List;)V
 
     .line 4
     .line 5
     .line 6
-    new-instance p0, Lbw0;
+    iget-object v0, p0, Ljj0;->d:Ljava/util/ArrayList;
 
     .line 7
     .line 8
-    invoke-direct {p0}, Lbw0;-><init>()V
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeStringList(Ljava/util/List;)V
 
     .line 9
     .line 10
     .line 11
-    return-object p0
+    iget-object v0, p0, Ljj0;->e:[Lhc;
 
     .line 12
-    :pswitch_0
-    new-instance p0, Lkj0;
-
     .line 13
+    invoke-virtual {p1, v0, p2}, Landroid/os/Parcel;->writeTypedArray([Landroid/os/Parcelable;I)V
+
     .line 14
-    const/4 p1, 0x1
-
     .line 15
-    invoke-direct {p0, p1}, Lkj0;-><init>(Z)V
-
     .line 16
+    iget p2, p0, Ljj0;->f:I
+
     .line 17
     .line 18
-    return-object p0
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
 
     .line 19
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 20
+    .line 21
+    iget-object p2, p0, Ljj0;->g:Ljava/lang/String;
+
+    .line 22
+    .line 23
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 24
+    .line 25
+    .line 26
+    iget-object p2, p0, Ljj0;->h:Ljava/util/ArrayList;
+
+    .line 27
+    .line 28
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeStringList(Ljava/util/List;)V
+
+    .line 29
+    .line 30
+    .line 31
+    iget-object p2, p0, Ljj0;->ii:Ljava/util/ArrayList;
+
+    .line 32
+    .line 33
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeTypedList(Ljava/util/List;)V
+
+    .line 34
+    .line 35
+    .line 36
+    iget-object p0, p0, Ljj0;->jj:Ljava/util/ArrayList;
+
+    .line 37
+    .line 38
+    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeTypedList(Ljava/util/List;)V
+
+    .line 39
+    .line 40
+    .line 41
+    return-void
 .end method

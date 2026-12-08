@@ -1,7 +1,29 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class au2 {
-    public static final on a = new on("PhoneskyVerificationUtils", (byte) 7);
+public abstract class au2 implements Runnable {
+    public final p52 c;
+
+    public au2() {
+        this.c = null;
+    }
+
+    public abstract void a();
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        try {
+            a();
+        } catch (Exception e) {
+            p52 p52Var = this.c;
+            if (p52Var != null) {
+                p52Var.a(e);
+            }
+        }
+    }
+
+    public au2(p52 p52Var) {
+        this.c = p52Var;
+    }
 }

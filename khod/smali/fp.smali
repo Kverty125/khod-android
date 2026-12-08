@@ -1,27 +1,27 @@
 .class public final synthetic Lfp;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Landroid/view/View$OnClickListener;
+.implements Landroid/view/View$OnLayoutChangeListener;
 
 
 # instance fields
-.field public final synthetic c:B
+.field public final synthetic a:B
 
-.field public final synthetic d:Lcom/chess/assistant/CaptureService;
+.field public final synthetic b:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/chess/assistant/CaptureService;B)V
+.method public synthetic constructor <init>(Ljava/lang/Object;B)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lfp;->c:B
+    iput-byte p2, p0, Lfp;->a:B
 
     .line 2
     .line 3
-    iput-object p1, p0, Lfp;->d:Lcom/chess/assistant/CaptureService;
+    iput-object p1, p0, Lfp;->b:Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -35,161 +35,108 @@
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 2
+.method public final onLayoutChange(Landroid/view/View;IIIIIIII)V
+    .locals 1
 
     .line 1
-    iget-byte p1, p0, Lfp;->c:B
+    iget-byte v0, p0, Lfp;->a:B
 
     .line 2
     .line 3
-    iget-object p0, p0, Lfp;->d:Lcom/chess/assistant/CaptureService;
+    iget-object p0, p0, Lfp;->b:Ljava/lang/Object;
 
     .line 4
     .line 5
-    packed-switch p1, :pswitch_data_0
+    packed-switch v0, :pswitch_data_0
 
     .line 6
     .line 7
     .line 8
-    sget-boolean p1, Lcom/chess/assistant/CaptureService;->M5:Z
+    check-cast p0, Lcom/google/android/material/carousel/CarouselLayoutManager;
 
     .line 9
     .line 10
-    invoke-virtual {p0}, Lcom/chess/assistant/CaptureService;->L0()V
+    sub-int/2addr p4, p2
 
     .line 11
-    .line 12
-    .line 13
-    return-void
+    sub-int/2addr p8, p6
 
+    .line 12
+    if-ne p4, p8, :cond_0
+
+    .line 13
     .line 14
-    :pswitch_0
-    sget-boolean p1, Lcom/chess/assistant/CaptureService;->M5:Z
+    sub-int/2addr p5, p3
 
     .line 15
+    sub-int/2addr p9, p7
+
     .line 16
-    invoke-virtual {p0}, Lcom/chess/assistant/CaptureService;->L0()V
+    if-eq p5, p9, :cond_1
 
     .line 17
     .line 18
-    .line 19
-    invoke-virtual {p0}, Lcom/chess/assistant/CaptureService;->c2()V
+    :cond_0
+    new-instance p2, Lz;
 
+    .line 19
     .line 20
+    const/16 p3, 0x8
+
     .line 21
     .line 22
-    sget-object p1, Li41;->a:Li41;
+    invoke-direct {p2, p0, p3}, Lz;-><init>(Ljava/lang/Object;B)V
 
     .line 23
     .line 24
-    const/4 p1, 0x0
-
     .line 25
-    new-array p1, p1, [Lyg1;
+    invoke-virtual {p1, p2}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
     .line 26
     .line 27
-    const-string v0, "lock_see_plans"
-
     .line 28
+    :cond_1
+    return-void
+
     .line 29
-    invoke-static {p0, v0, p1}, Li41;->b(Landroid/content/Context;Ljava/lang/String;[Lyg1;)V
+    :pswitch_0
+    check-cast p0, Lcom/chess/assistant/CaptureService;
 
     .line 30
     .line 31
-    .line 32
-    :try_start_0
-    new-instance p1, Landroid/content/Intent;
+    sget-boolean p2, Lcom/chess/assistant/CaptureService;->M5:Z
 
+    .line 32
     .line 33
+    sub-int/2addr p5, p3
+
     .line 34
-    const-class v0, Lcom/chess/assistant/MainActivity;
+    sub-int/2addr p9, p7
 
     .line 35
-    .line 36
-    invoke-direct {p1, p0, v0}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+    if-eq p5, p9, :cond_2
 
+    .line 36
     .line 37
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 38
     .line 39
-    const-string v0, "com.aero.khod.SHOW_PAYWALL"
-
     .line 40
+    invoke-virtual {p0, p1}, Lcom/chess/assistant/CaptureService;->n0(Landroid/view/View;)V
+
     .line 41
-    const/4 v1, 0x1
-
     .line 42
-    invoke-virtual {p1, v0, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Z)Landroid/content/Intent;
-
     .line 43
+    :cond_2
+    return-void
+
     .line 44
-    .line 45
-    move-result-object p1
-
-    .line 46
-    const-string v0, "com.aero.khod.PAYWALL_SOURCE"
-
-    .line 47
-    .line 48
-    const-string v1, "lock"
-
-    .line 49
-    .line 50
-    invoke-virtual {p1, v0, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
-
-    .line 51
-    .line 52
-    .line 53
-    move-result-object p1
-
-    .line 54
-    const/high16 v0, 0x34000000
-
-    .line 55
-    .line 56
-    invoke-virtual {p1, v0}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
-
-    .line 57
-    .line 58
-    .line 59
-    move-result-object p1
-
-    .line 60
-    invoke-virtual {p0, p1}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 61
-    .line 62
-    .line 63
-    :catchall_0
-    return-void
-
-    .line 64
-    :pswitch_1
-    sget-boolean p1, Lcom/chess/assistant/CaptureService;->M5:Z
-
-    .line 65
-    .line 66
-    const-string p1, "button"
-
-    .line 67
-    .line 68
-    invoke-virtual {p0, p1}, Lcom/chess/assistant/CaptureService;->c1(Ljava/lang/String;)V
-
-    .line 69
-    .line 70
-    .line 71
-    return-void
-
-    .line 72
     nop
 
-    .line 73
+    .line 45
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

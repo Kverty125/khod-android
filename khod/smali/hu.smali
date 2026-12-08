@@ -1,45 +1,49 @@
 .class public final synthetic Lhu;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Lrk0;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic c:Ljava/lang/String;
+.field public final synthetic c:Lra;
 
-.field public final synthetic d:Landroid/os/Handler;
+.field public final synthetic d:I
 
-.field public final synthetic e:J
+.field public final synthetic e:I
 
 .field public final synthetic f:Ljava/lang/String;
 
-.field public final synthetic g:Lxh2;
+.field public final synthetic g:Lcom/chess/assistant/ChessAccessibilityService;
 
-.field public final synthetic h:Lpa;
+.field public final synthetic h:Lap;
 
-.field public final synthetic ii:Lcom/chess/assistant/ChessAccessibilityService;
+.field public final synthetic ii:Lhk0;
 
-.field public final synthetic jj:Landroid/graphics/Rect;
+.field public final synthetic jj:Lap;
 
-.field public final synthetic kk:Z
+.field public final synthetic kk:Lhk0;
 
-.field public final synthetic ll:Lcp;
+.field public final synthetic ll:Lri2;
 
-.field public final synthetic mm:Lyo;
+.field public final synthetic mm:Landroid/os/Handler;
 
-.field public final synthetic nn:Lgk0;
+.field public final synthetic nn:J
 
-.field public final synthetic oo:Lyo;
+.field public final synthetic oo:Ljava/lang/String;
 
-.field public final synthetic pp:Lgk0;
+.field public final synthetic pp:Landroid/graphics/Rect;
 
 .field public final synthetic qq:Z
 
+.field public final synthetic rr:Lep;
+
+.field public final synthetic ss:Z
+
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/String;Landroid/os/Handler;JLjava/lang/String;Lxh2;Lpa;Lcom/chess/assistant/ChessAccessibilityService;Landroid/graphics/Rect;ZLcp;Lyo;Lgk0;Lyo;Lgk0;Z)V
+.method public synthetic constructor <init>(IIJLra;Lap;Lap;Lep;Lhk0;Lhk0;Lri2;Landroid/graphics/Rect;Landroid/os/Handler;Lcom/chess/assistant/ChessAccessibilityService;Ljava/lang/String;Ljava/lang/String;ZZ)V
     .locals 0
 
     .line 1
@@ -48,344 +52,463 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lhu;->c:Ljava/lang/String;
+    iput-object p5, p0, Lhu;->c:Lra;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lhu;->d:Landroid/os/Handler;
+    iput p1, p0, Lhu;->d:I
 
     .line 7
     .line 8
-    iput-wide p3, p0, Lhu;->e:J
+    iput p2, p0, Lhu;->e:I
 
     .line 9
     .line 10
-    iput-object p5, p0, Lhu;->f:Ljava/lang/String;
+    iput-object p15, p0, Lhu;->f:Ljava/lang/String;
 
     .line 11
     .line 12
-    iput-object p6, p0, Lhu;->g:Lxh2;
+    iput-object p14, p0, Lhu;->g:Lcom/chess/assistant/ChessAccessibilityService;
 
     .line 13
     .line 14
-    iput-object p7, p0, Lhu;->h:Lpa;
+    iput-object p6, p0, Lhu;->h:Lap;
 
     .line 15
     .line 16
-    iput-object p8, p0, Lhu;->ii:Lcom/chess/assistant/ChessAccessibilityService;
+    iput-object p9, p0, Lhu;->ii:Lhk0;
 
     .line 17
     .line 18
-    iput-object p9, p0, Lhu;->jj:Landroid/graphics/Rect;
+    iput-object p7, p0, Lhu;->jj:Lap;
 
     .line 19
     .line 20
-    iput-boolean p10, p0, Lhu;->kk:Z
+    iput-object p10, p0, Lhu;->kk:Lhk0;
 
     .line 21
     .line 22
-    iput-object p11, p0, Lhu;->ll:Lcp;
+    iput-object p11, p0, Lhu;->ll:Lri2;
 
     .line 23
     .line 24
-    iput-object p12, p0, Lhu;->mm:Lyo;
+    iput-object p13, p0, Lhu;->mm:Landroid/os/Handler;
 
     .line 25
     .line 26
-    iput-object p13, p0, Lhu;->nn:Lgk0;
+    iput-wide p3, p0, Lhu;->nn:J
 
     .line 27
     .line 28
-    iput-object p14, p0, Lhu;->oo:Lyo;
+    move-object/from16 p1, p16
 
     .line 29
     .line 30
-    iput-object p15, p0, Lhu;->pp:Lgk0;
+    iput-object p1, p0, Lhu;->oo:Ljava/lang/String;
 
     .line 31
     .line 32
-    move/from16 p1, p16
+    iput-object p12, p0, Lhu;->pp:Landroid/graphics/Rect;
 
     .line 33
     .line 34
-    iput-boolean p1, p0, Lhu;->qq:Z
+    move/from16 p1, p17
 
     .line 35
     .line 36
+    iput-boolean p1, p0, Lhu;->qq:Z
+
+    .line 37
+    .line 38
+    iput-object p8, p0, Lhu;->rr:Lep;
+
+    .line 39
+    .line 40
+    move/from16 p1, p18
+
+    .line 41
+    .line 42
+    iput-boolean p1, p0, Lhu;->ss:Z
+
+    .line 43
+    .line 44
     return-void
 .end method
 
 
 # virtual methods
-.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 17
+.method public final run()V
+    .locals 20
 
     .line 1
     move-object/from16 v0, p0
 
     .line 2
     .line 3
-    move-object/from16 v1, p1
+    iget-object v3, v0, Lhu;->c:Lra;
 
     .line 4
     .line 5
-    check-cast v1, Ljava/lang/Boolean;
+    sget-object v1, Lta;->e:Lta;
 
     .line 6
     .line 7
-    invoke-virtual {v1}, Ljava/lang/Boolean;->booleanValue()Z
+    invoke-static {v3, v1}, Lra;->a(Lra;Lta;)V
 
     .line 8
     .line 9
     .line 10
-    move-result v1
+    const/4 v7, 0x0
 
     .line 11
-    iget-object v15, v0, Lhu;->g:Lxh2;
+    iget-object v1, v0, Lhu;->g:Lcom/chess/assistant/ChessAccessibilityService;
 
     .line 12
     .line 13
-    if-nez v1, :cond_0
+    iget-object v2, v0, Lhu;->h:Lap;
 
     .line 14
     .line 15
-    const/4 v0, 0x0
+    iget-object v6, v0, Lhu;->ii:Lhk0;
 
     .line 16
-    invoke-static {v15, v0}, Lxh2;->f(Lxh2;Z)V
-
     .line 17
+    iget-object v15, v0, Lhu;->jj:Lap;
+
     .line 18
     .line 19
-    goto/16 :goto_1
+    iget-object v5, v0, Lhu;->kk:Lhk0;
 
     .line 20
     .line 21
-    :cond_0
-    iget-object v6, v0, Lhu;->c:Ljava/lang/String;
+    move-object v4, v6
 
     .line 22
+    move-object v6, v3
+
     .line 23
-    const/4 v1, 0x0
+    move-object v3, v4
 
     .line 24
-    if-eqz v6, :cond_2
+    move-object v4, v15
 
     .line 25
-    .line 26
-    const-string v2, "[a-h][27][a-h][18][qnrb]"
+    invoke-static/range {v1 .. v7}, Lqs1;->to(Lcom/chess/assistant/ChessAccessibilityService;Lap;Lhk0;Lap;Lhk0;Lra;Z)Z
 
+    .line 26
     .line 27
     .line 28
-    invoke-static {v2, v6}, Lfy1;->ww(Ljava/lang/String;Ljava/lang/String;)Z
+    move-result v7
 
     .line 29
+    move-object v15, v6
+
     .line 30
+    move-object v6, v3
+
     .line 31
-    move-result v2
+    move-object v3, v15
 
     .line 32
-    if-eqz v2, :cond_1
+    move-object v15, v4
 
     .line 33
-    .line 34
-    move-object v2, v6
+    move-object/from16 v16, v5
 
+    .line 34
     .line 35
-    goto :goto_0
+    move v4, v7
 
     .line 36
-    :cond_1
-    move-object v2, v1
+    iget-object v7, v0, Lhu;->ll:Lri2;
 
     .line 37
-    :goto_0
-    if-eqz v2, :cond_2
-
     .line 38
+    const/4 v5, 0x0
+
     .line 39
-    invoke-static {v2}, Le02;->n(Ljava/lang/CharSequence;)C
+    if-nez v4, :cond_0
 
     .line 40
     .line 41
+    invoke-static {v7, v5}, Lri2;->d(Lri2;Z)V
+
     .line 42
-    move-result v1
-
     .line 43
-    invoke-static {v1}, Ljava/lang/Character;->valueOf(C)Ljava/lang/Character;
-
     .line 44
+    return-void
+
     .line 45
+    :cond_0
+    move-object v13, v2
+
     .line 46
-    move-result-object v1
+    iget-object v2, v0, Lhu;->f:Ljava/lang/String;
 
     .line 47
-    :cond_2
-    iget-object v10, v0, Lhu;->d:Landroid/os/Handler;
-
     .line 48
+    const/4 v4, 0x0
+
     .line 49
-    iget-object v5, v0, Lhu;->f:Ljava/lang/String;
+    if-eqz v2, :cond_2
 
     .line 50
     .line 51
-    iget-object v3, v0, Lhu;->h:Lpa;
+    invoke-virtual {v2}, Ljava/lang/String;->length()I
 
     .line 52
     .line 53
-    iget-object v4, v0, Lhu;->ii:Lcom/chess/assistant/ChessAccessibilityService;
-
     .line 54
+    move-result v8
+
     .line 55
-    iget-object v8, v0, Lhu;->mm:Lyo;
+    const/4 v9, 0x2
 
     .line 56
+    const/4 v10, 0x4
+
     .line 57
-    iget-object v9, v0, Lhu;->nn:Lgk0;
+    if-lt v8, v10, :cond_1
 
     .line 58
     .line 59
-    iget-object v13, v0, Lhu;->oo:Lyo;
+    invoke-virtual {v2, v5}, Ljava/lang/String;->charAt(I)C
 
     .line 60
     .line 61
-    iget-object v14, v0, Lhu;->pp:Lgk0;
-
     .line 62
+    move-result v5
+
     .line 63
-    if-eqz v1, :cond_3
+    const/16 v8, 0x61
 
     .line 64
     .line 65
-    new-instance v2, Lku;
+    if-gt v8, v5, :cond_1
 
     .line 66
     .line 67
-    iget-object v7, v0, Lhu;->jj:Landroid/graphics/Rect;
+    const/16 v11, 0x69
 
     .line 68
     .line 69
-    move-object v11, v8
+    if-ge v5, v11, :cond_1
 
     .line 70
-    iget-boolean v8, v0, Lhu;->kk:Z
-
     .line 71
+    const/4 v5, 0x1
+
     .line 72
-    move-object v12, v9
+    invoke-virtual {v2, v5}, Ljava/lang/String;->charAt(I)C
 
     .line 73
-    iget-object v9, v0, Lhu;->ll:Lcp;
-
     .line 74
     .line 75
-    iget-boolean v1, v0, Lhu;->qq:Z
+    move-result v5
 
     .line 76
+    const/16 v12, 0x31
+
     .line 77
-    move/from16 v16, v1
-
     .line 78
-    .line 79
-    invoke-direct/range {v2 .. v16}, Lku;-><init>(Lpa;Lcom/chess/assistant/ChessAccessibilityService;Ljava/lang/String;Ljava/lang/String;Landroid/graphics/Rect;ZLcp;Landroid/os/Handler;Lyo;Lgk0;Lyo;Lgk0;Lxh2;Z)V
+    if-gt v12, v5, :cond_1
 
+    .line 79
     .line 80
+    const/16 v14, 0x39
+
     .line 81
     .line 82
-    move-object v1, v10
+    if-ge v5, v14, :cond_1
 
     .line 83
-    iget-wide v3, v0, Lhu;->e:J
-
     .line 84
-    .line 85
-    invoke-virtual {v1, v2, v3, v4}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
+    invoke-virtual {v2, v9}, Ljava/lang/String;->charAt(I)C
 
+    .line 85
     .line 86
     .line 87
+    move-result v5
+
     .line 88
-    goto :goto_1
+    if-gt v8, v5, :cond_1
 
     .line 89
-    :cond_3
-    move-object v11, v8
-
     .line 90
-    move-object v12, v9
+    if-ge v5, v11, :cond_1
 
     .line 91
-    move-object v1, v10
-
     .line 92
-    move-object v10, v13
+    const/4 v5, 0x3
 
     .line 93
-    const-string v0, "jeroen"
+    invoke-virtual {v2, v5}, Ljava/lang/String;->charAt(I)C
 
     .line 94
     .line 95
-    invoke-static {v5, v0}, Lyq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
-
     .line 96
-    .line 97
-    .line 98
-    move-result v0
+    move-result v5
 
+    .line 97
+    if-gt v12, v5, :cond_1
+
+    .line 98
     .line 99
-    if-eqz v0, :cond_4
+    if-ge v5, v14, :cond_1
 
     .line 100
     .line 101
-    if-eqz v6, :cond_4
+    move-object v5, v2
 
     .line 102
+    goto :goto_0
+
     .line 103
-    new-instance v2, Llu;
+    :cond_1
+    move-object v5, v4
 
     .line 104
-    .line 105
-    move-object v8, v11
+    :goto_0
+    if-eqz v5, :cond_2
 
+    .line 105
     .line 106
-    move-object v9, v12
+    invoke-virtual {v5, v9, v10}, Ljava/lang/String;->substring(II)Ljava/lang/String;
 
     .line 107
-    move-object v11, v14
-
     .line 108
-    move-object v7, v15
-
     .line 109
-    invoke-direct/range {v2 .. v11}, Llu;-><init>(Lpa;Lcom/chess/assistant/ChessAccessibilityService;Ljava/lang/String;Ljava/lang/String;Lxh2;Lyo;Lgk0;Lyo;Lgk0;)V
+    move-result-object v4
 
     .line 110
+    :cond_2
+    move-object v9, v1
+
     .line 111
+    move-object/from16 v18, v4
+
     .line 112
-    const-wide/16 v3, 0x50
-
     .line 113
-    .line 114
-    invoke-virtual {v1, v2, v3, v4}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
+    new-instance v1, Liu;
 
+    .line 114
     .line 115
+    iget-object v4, v0, Lhu;->mm:Landroid/os/Handler;
+
     .line 116
     .line 117
-    goto :goto_1
+    move-object v8, v3
 
     .line 118
-    :cond_4
-    const/4 v0, 0x1
+    move-object v3, v4
 
     .line 119
-    invoke-static {v15, v0}, Lxh2;->f(Lxh2;Z)V
+    iget-wide v4, v0, Lhu;->nn:J
 
     .line 120
     .line 121
+    move-object v14, v6
+
     .line 122
-    :goto_1
-    sget-object v0, Lzb2;->a:Lzb2;
+    iget-object v6, v0, Lhu;->oo:Ljava/lang/String;
 
     .line 123
     .line 124
-    return-object v0
+    iget-object v10, v0, Lhu;->pp:Landroid/graphics/Rect;
+
+    .line 125
+    .line 126
+    iget-boolean v11, v0, Lhu;->qq:Z
+
+    .line 127
+    .line 128
+    iget-object v12, v0, Lhu;->rr:Lep;
+
+    .line 129
+    .line 130
+    move-object/from16 v17, v1
+
+    .line 131
+    .line 132
+    iget-boolean v1, v0, Lhu;->ss:Z
+
+    .line 133
+    .line 134
+    move-object/from16 v19, v17
+
+    .line 135
+    .line 136
+    move/from16 v17, v1
+
+    .line 137
+    .line 138
+    move-object/from16 v1, v19
+
+    .line 139
+    .line 140
+    invoke-direct/range {v1 .. v17}, Liu;-><init>(Ljava/lang/String;Landroid/os/Handler;JLjava/lang/String;Lri2;Lra;Lcom/chess/assistant/ChessAccessibilityService;Landroid/graphics/Rect;ZLep;Lap;Lhk0;Lap;Lhk0;Z)V
+
+    .line 141
+    .line 142
+    .line 143
+    move-object v4, v3
+
+    .line 144
+    move-object v5, v6
+
+    .line 145
+    move-object v3, v8
+
+    .line 146
+    move-object v6, v14
+
+    .line 147
+    const/16 v14, 0x1000
+
+    .line 148
+    .line 149
+    move-object v2, v9
+
+    .line 150
+    iget v9, v0, Lhu;->d:I
+
+    .line 151
+    .line 152
+    iget v10, v0, Lhu;->e:I
+
+    .line 153
+    .line 154
+    const/4 v12, 0x0
+
+    .line 155
+    move-object v0, v5
+
+    .line 156
+    move-object v5, v13
+
+    .line 157
+    move-object v7, v15
+
+    .line 158
+    move-object/from16 v8, v16
+
+    .line 159
+    .line 160
+    move-object/from16 v11, v18
+
+    .line 161
+    .line 162
+    move-object v13, v1
+
+    .line 163
+    move/from16 v1, v17
+
+    .line 164
+    .line 165
+    invoke-static/range {v0 .. v14}, Lqs1;->at(Ljava/lang/String;ZLcom/chess/assistant/ChessAccessibilityService;Lra;Landroid/os/Handler;Lap;Lhk0;Lap;Lhk0;IILjava/lang/String;Ljava/lang/Character;Lsk0;I)V
+
+    .line 166
+    .line 167
+    .line 168
+    return-void
 .end method

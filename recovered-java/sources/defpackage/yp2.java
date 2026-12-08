@@ -1,100 +1,53 @@
 package defpackage;
 
-import java.util.AbstractList;
-import java.util.Collection;
-import java.util.List;
-import java.util.RandomAccess;
+import android.os.Bundle;
+import android.os.IBinder;
+import android.os.IInterface;
+import android.os.Parcel;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class yp2 extends AbstractList implements qq2 {
-    public boolean c;
+public final class yp2 implements ar2, IInterface {
+    public final IBinder a;
 
-    public yp2(boolean z) {
-        this.c = z;
+    public yp2(IBinder iBinder) {
+        this.a = iBinder;
     }
 
-    @Override // java.util.AbstractList, java.util.List
-    public final boolean addAll(int i, Collection collection) {
-        b();
-        return super.addAll(i, collection);
-    }
-
-    public final void b() {
-        if (!this.c) {
-            throw new UnsupportedOperationException();
+    @Override // defpackage.ar2
+    public final void a(String str, Bundle bundle, ju2 ju2Var) {
+        Parcel parcelObtain = Parcel.obtain();
+        parcelObtain.writeInterfaceToken("com.google.android.play.core.appupdate.protocol.IAppUpdateService");
+        parcelObtain.writeString(str);
+        int i = so2.a;
+        parcelObtain.writeInt(1);
+        bundle.writeToParcel(parcelObtain, 0);
+        parcelObtain.writeStrongBinder(ju2Var);
+        try {
+            this.a.transact(2, parcelObtain, null, 1);
+        } finally {
+            parcelObtain.recycle();
         }
     }
 
-    @Override // java.util.AbstractList, java.util.AbstractCollection, java.util.Collection, java.util.List
-    public final void clear() {
-        b();
-        super.clear();
+    @Override // android.os.IInterface
+    public final IBinder asBinder() {
+        return this.a;
     }
 
-    @Override // java.util.AbstractList, java.util.Collection, java.util.List
-    public boolean equals(Object obj) {
-        if (obj == this) {
-            return true;
+    @Override // defpackage.ar2
+    public final void e(String str, Bundle bundle, iu2 iu2Var) {
+        Parcel parcelObtain = Parcel.obtain();
+        parcelObtain.writeInterfaceToken("com.google.android.play.core.appupdate.protocol.IAppUpdateService");
+        parcelObtain.writeString(str);
+        int i = so2.a;
+        parcelObtain.writeInt(1);
+        bundle.writeToParcel(parcelObtain, 0);
+        parcelObtain.writeStrongBinder(iu2Var);
+        try {
+            this.a.transact(3, parcelObtain, null, 1);
+        } finally {
+            parcelObtain.recycle();
         }
-        if (!(obj instanceof List)) {
-            return false;
-        }
-        if (!(obj instanceof RandomAccess)) {
-            return super.equals(obj);
-        }
-        List list = (List) obj;
-        int size = size();
-        if (size != list.size()) {
-            return false;
-        }
-        for (int i = 0; i < size; i++) {
-            if (!get(i).equals(list.get(i))) {
-                return false;
-            }
-        }
-        return true;
-    }
-
-    @Override // java.util.AbstractList, java.util.Collection, java.util.List
-    public int hashCode() {
-        int size = size();
-        int iHashCode = 1;
-        for (int i = 0; i < size; i++) {
-            iHashCode = (iHashCode * 31) + get(i).hashCode();
-        }
-        return iHashCode;
-    }
-
-    @Override // java.util.AbstractList, java.util.List
-    public abstract Object remove(int i);
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
-    public final boolean remove(Object obj) {
-        b();
-        int iIndexOf = indexOf(obj);
-        if (iIndexOf == -1) {
-            return false;
-        }
-        remove(iIndexOf);
-        return true;
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
-    public final boolean removeAll(Collection collection) {
-        b();
-        return super.removeAll(collection);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
-    public final boolean retainAll(Collection collection) {
-        b();
-        return super.retainAll(collection);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
-    public boolean addAll(Collection collection) {
-        b();
-        return super.addAll(collection);
     }
 }

@@ -1,6 +1,6 @@
 .class public final Landroidx/work/impl/workers/CombineContinuationsWorker;
 .super Landroidx/work/Worker;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # direct methods
@@ -28,23 +28,23 @@
 
 
 # virtual methods
-.method public final f()Lsv0;
+.method public final f()Lvv0;
     .locals 1
 
     .line 1
-    iget-object p0, p0, Luv0;->d:Landroidx/work/WorkerParameters;
+    iget-object p0, p0, Lxv0;->d:Landroidx/work/WorkerParameters;
 
     .line 2
     .line 3
-    iget-object p0, p0, Landroidx/work/WorkerParameters;->b:Lo40;
+    iget-object p0, p0, Landroidx/work/WorkerParameters;->b:Lp40;
 
     .line 4
     .line 5
-    new-instance v0, Lsv0;
+    new-instance v0, Lvv0;
 
     .line 6
     .line 7
-    invoke-direct {v0, p0}, Lsv0;-><init>(Lo40;)V
+    invoke-direct {v0, p0}, Lvv0;-><init>(Lp40;)V
 
     .line 8
     .line 9

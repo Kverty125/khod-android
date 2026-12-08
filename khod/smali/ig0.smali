@@ -1,292 +1,535 @@
 .class public final synthetic Lig0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Lgk0;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic c:B
+.field public final synthetic c:I
 
 .field public final synthetic d:Lcom/chess/assistant/play/FeedbackStudyActivity;
 
+.field public final synthetic e:Lbd;
+
+.field public final synthetic f:J
+
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/chess/assistant/play/FeedbackStudyActivity;B)V
+.method public synthetic constructor <init>(ILcom/chess/assistant/play/FeedbackStudyActivity;Lbd;J)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lig0;->c:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lig0;->d:Lcom/chess/assistant/play/FeedbackStudyActivity;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p1, p0, Lig0;->c:I
 
+    .line 5
     .line 6
+    iput-object p2, p0, Lig0;->d:Lcom/chess/assistant/play/FeedbackStudyActivity;
+
     .line 7
     .line 8
+    iput-object p3, p0, Lig0;->e:Lbd;
+
+    .line 9
+    .line 10
+    iput-wide p4, p0, Lig0;->f:J
+
+    .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Ljava/lang/Object;
-    .locals 4
+.method public final run()V
+    .locals 10
 
     .line 1
-    iget-byte v0, p0, Lig0;->c:B
+    iget v0, p0, Lig0;->c:I
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    iget-object v1, p0, Lig0;->d:Lcom/chess/assistant/play/FeedbackStudyActivity;
 
     .line 4
-    sget-object v2, Lzb2;->a:Lzb2;
-
     .line 5
-    .line 6
-    const/4 v3, 0x1
+    iget-object v2, p0, Lig0;->e:Lbd;
 
+    .line 6
     .line 7
-    iget-object p0, p0, Lig0;->d:Lcom/chess/assistant/play/FeedbackStudyActivity;
+    iget-wide v3, p0, Lig0;->f:J
 
     .line 8
     .line 9
-    packed-switch v0, :pswitch_data_0
+    iget p0, v1, Lcom/chess/assistant/play/FeedbackStudyActivity;->a3:I
 
     .line 10
     .line 11
+    if-ne v0, p0, :cond_c
+
     .line 12
-    sget v0, Lcom/chess/assistant/play/FeedbackStudyActivity;->e2:I
-
     .line 13
-    .line 14
-    invoke-virtual {p0}, Lcom/chess/assistant/play/FeedbackStudyActivity;->xx()V
+    invoke-virtual {v1}, Landroid/app/Activity;->isFinishing()Z
 
+    .line 14
     .line 15
     .line 16
+    move-result p0
+
     .line 17
-    iget v0, p0, Lcom/chess/assistant/play/FeedbackStudyActivity;->c0:I
+    if-nez p0, :cond_c
 
     .line 18
     .line 19
-    add-int/2addr v0, v3
+    invoke-virtual {v1}, Landroid/app/Activity;->isDestroyed()Z
 
     .line 20
-    iget-object v3, p0, Lcom/chess/assistant/play/FeedbackStudyActivity;->b3:Lgw;
-
     .line 21
     .line 22
-    if-eqz v3, :cond_0
+    move-result p0
 
     .line 23
+    if-nez p0, :cond_c
+
     .line 24
-    invoke-virtual {v3}, Lr40;->a1()I
-
     .line 25
-    .line 26
-    .line 27
-    move-result v1
+    const/4 p0, 0x0
 
+    .line 26
+    iput-boolean p0, v1, Lcom/chess/assistant/play/FeedbackStudyActivity;->c2:Z
+
+    .line 27
     .line 28
-    :cond_0
-    if-le v0, v1, :cond_1
+    iget-object v0, v1, Lcom/chess/assistant/play/FeedbackStudyActivity;->d3:Landroid/widget/Button;
 
     .line 29
     .line 30
-    move v0, v1
+    const/4 v5, 0x0
 
     .line 31
-    :cond_1
-    iput v0, p0, Lcom/chess/assistant/play/FeedbackStudyActivity;->c0:I
+    if-eqz v0, :cond_b
 
     .line 32
     .line 33
-    invoke-virtual {p0}, Lcom/chess/assistant/play/FeedbackStudyActivity;->ww()V
+    const/4 v6, 0x1
 
     .line 34
+    invoke-virtual {v0, v6}, Landroid/view/View;->setEnabled(Z)V
+
     .line 35
     .line 36
-    return-object v2
-
     .line 37
-    :pswitch_0
-    iget-boolean v0, p0, Lcom/chess/assistant/play/FeedbackStudyActivity;->c2:Z
+    sget-object v0, Ln41;->a:Ln41;
 
     .line 38
     .line 39
-    if-eqz v0, :cond_2
+    if-eqz v2, :cond_0
 
     .line 40
     .line 41
-    invoke-virtual {p0}, Lcom/chess/assistant/play/FeedbackStudyActivity;->uu()V
+    iget-object v0, v2, Lbd;->b:Lad;
 
     .line 42
     .line 43
+    invoke-virtual {v0}, Ljava/lang/Enum;->name()Ljava/lang/String;
+
     .line 44
-    goto :goto_0
-
     .line 45
-    :cond_2
-    iget-boolean v0, p0, Lcom/chess/assistant/play/FeedbackStudyActivity;->c1:Z
-
     .line 46
+    move-result-object v0
+
     .line 47
-    if-eqz v0, :cond_3
+    if-eqz v0, :cond_0
 
     .line 48
     .line 49
-    invoke-virtual {p0}, Lcom/chess/assistant/play/FeedbackStudyActivity;->xx()V
+    sget-object v7, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
 
     .line 50
     .line 51
+    invoke-virtual {v0, v7}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+
     .line 52
-    goto :goto_0
-
     .line 53
-    :cond_3
-    iput-boolean v3, p0, Lcom/chess/assistant/play/FeedbackStudyActivity;->c1:Z
-
     .line 54
+    move-result-object v0
+
     .line 55
-    iget-object v0, p0, Lcom/chess/assistant/play/FeedbackStudyActivity;->d2:Landroid/widget/Button;
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 56
     .line 57
-    if-eqz v0, :cond_4
-
     .line 58
+    goto :goto_0
+
     .line 59
-    const v1, 0x7f120103
+    :cond_0
+    const-string v0, "error"
 
     .line 60
     .line 61
-    .line 62
-    invoke-virtual {p0, v1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+    :goto_0
+    new-instance v7, Ldh1;
 
+    .line 62
     .line 63
+    const-string v8, "end"
+
     .line 64
     .line 65
-    move-result-object v1
+    invoke-direct {v7, v8, v0}, Ldh1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 66
-    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
     .line 67
     .line 68
+    if-eqz v2, :cond_1
+
     .line 69
-    iget-object v0, p0, Lcom/chess/assistant/play/FeedbackStudyActivity;->a2:Landroid/os/Handler;
-
     .line 70
+    iget-object p0, v2, Lbd;->a:Ljava/util/List;
+
     .line 71
-    iget-object p0, p0, Lcom/chess/assistant/play/FeedbackStudyActivity;->e1:Ljb;
-
     .line 72
-    .line 73
-    invoke-virtual {v0, p0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    invoke-interface {p0}, Ljava/util/List;->size()I
 
+    .line 73
     .line 74
     .line 75
+    move-result p0
+
     .line 76
-    :goto_0
-    return-object v2
+    :cond_1
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 77
-    :cond_4
-    const-string p0, "play"
-
     .line 78
     .line 79
-    invoke-static {p0}, Lyq0;->d2(Ljava/lang/String;)V
+    move-result-object p0
 
     .line 80
+    new-instance v0, Ldh1;
+
     .line 81
     .line 82
-    const/4 p0, 0x0
+    const-string v8, "moves"
 
     .line 83
-    throw p0
-
     .line 84
-    :pswitch_1
-    sget v0, Lcom/chess/assistant/play/FeedbackStudyActivity;->e2:I
+    invoke-direct {v0, v8, p0}, Ldh1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 85
     .line 86
-    invoke-virtual {p0}, Lcom/chess/assistant/play/FeedbackStudyActivity;->xx()V
-
     .line 87
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
     .line 88
     .line 89
-    iget v0, p0, Lcom/chess/assistant/play/FeedbackStudyActivity;->c0:I
-
     .line 90
+    move-result-wide v8
+
     .line 91
-    sub-int/2addr v0, v3
+    sub-long/2addr v8, v3
 
     .line 92
-    if-ltz v0, :cond_5
+    invoke-static {v8, v9}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
     .line 93
     .line 94
-    move v1, v0
-
     .line 95
-    :cond_5
-    iput v1, p0, Lcom/chess/assistant/play/FeedbackStudyActivity;->c0:I
+    move-result-object p0
 
     .line 96
-    .line 97
-    invoke-virtual {p0}, Lcom/chess/assistant/play/FeedbackStudyActivity;->ww()V
+    new-instance v3, Ldh1;
 
+    .line 97
     .line 98
+    const-string v4, "ms"
+
     .line 99
     .line 100
-    return-object v2
+    invoke-direct {v3, v4, p0}, Ldh1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 101
-    :pswitch_2
-    sget v0, Lcom/chess/assistant/play/FeedbackStudyActivity;->e2:I
-
     .line 102
     .line 103
-    new-instance v0, Lb61;
+    filled-new-array {v7, v0, v3}, [Ldh1;
 
     .line 104
     .line 105
-    invoke-virtual {p0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
-
     .line 106
-    .line 107
-    .line 108
     move-result-object p0
 
+    .line 107
+    const-string v0, "balance_end"
+
+    .line 108
     .line 109
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-static {v1, v0, p0}, Ln41;->a(Landroid/content/Context;Ljava/lang/String;[Ldh1;)V
 
     .line 110
     .line 111
     .line 112
-    invoke-direct {v0, p0}, Lb61;-><init>(Landroid/content/Context;)V
+    if-eqz v2, :cond_3
 
     .line 113
     .line 114
-    .line 115
-    return-object v0
+    iget-object p0, v1, Lcom/chess/assistant/play/FeedbackStudyActivity;->e0:Ljava/lang/String;
 
+    .line 115
     .line 116
-    nop
+    if-eqz p0, :cond_2
 
     .line 117
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 118
+    iget-object v0, v2, Lbd;->a:Ljava/util/List;
+
+    .line 119
+    .line 120
+    sget-object v3, Luu0;->ii:Luu0;
+
+    .line 121
+    .line 122
+    const/16 v4, 0x10
+
+    .line 123
+    .line 124
+    invoke-static {p0, v0, v3, v4}, Lz80;->ii(Ljava/lang/String;Ljava/util/List;Luu0;I)Lhw;
+
+    .line 125
+    .line 126
+    .line 127
+    move-result-object p0
+
+    .line 128
+    goto :goto_1
+
+    .line 129
+    :cond_2
+    const-string p0, "fen"
+
+    .line 130
+    .line 131
+    invoke-static {p0}, Lzq0;->d2(Ljava/lang/String;)V
+
+    .line 132
+    .line 133
+    .line 134
+    throw v5
+
+    .line 135
+    :cond_3
+    move-object p0, v5
+
+    .line 136
+    :goto_1
+    iput-object p0, v1, Lcom/chess/assistant/play/FeedbackStudyActivity;->b3:Lhw;
+
+    .line 137
+    .line 138
+    iget-object p0, v1, Lcom/chess/assistant/play/FeedbackStudyActivity;->d1:Landroid/widget/TextView;
+
+    .line 139
+    .line 140
+    if-eqz p0, :cond_a
+
+    .line 141
+    .line 142
+    if-eqz v2, :cond_4
+
+    .line 143
+    .line 144
+    iget-object v0, v2, Lbd;->b:Lad;
+
+    .line 145
+    .line 146
+    goto :goto_2
+
+    .line 147
+    :cond_4
+    move-object v0, v5
+
+    .line 148
+    :goto_2
+    if-nez v0, :cond_5
+
+    .line 149
+    .line 150
+    const/4 v0, -0x1
+
+    .line 151
+    goto :goto_3
+
+    .line 152
+    :cond_5
+    sget-object v2, Llg0;->a:[I
+
+    .line 153
+    .line 154
+    invoke-virtual {v0}, Ljava/lang/Enum;->ordinal()I
+
+    .line 155
+    .line 156
+    .line 157
+    move-result v0
+
+    .line 158
+    aget v0, v2, v0
+
+    .line 159
+    .line 160
+    :goto_3
+    if-eq v0, v6, :cond_7
+
+    .line 161
+    .line 162
+    const/4 v2, 0x2
+
+    .line 163
+    if-eq v0, v2, :cond_7
+
+    .line 164
+    .line 165
+    const/4 v2, 0x3
+
+    .line 166
+    if-eq v0, v2, :cond_6
+
+    .line 167
+    .line 168
+    const v0, 0x7f1200fc
+
+    .line 169
+    .line 170
+    .line 171
+    goto :goto_4
+
+    .line 172
+    :cond_6
+    const v0, 0x7f120106
+
+    .line 173
+    .line 174
+    .line 175
+    goto :goto_4
+
+    .line 176
+    :cond_7
+    const v0, 0x7f1200f4
+
+    .line 177
+    .line 178
+    .line 179
+    :goto_4
+    invoke-virtual {p0, v0}, Landroid/widget/TextView;->setText(I)V
+
+    .line 180
+    .line 181
+    .line 182
+    invoke-virtual {v1}, Lcom/chess/assistant/play/FeedbackStudyActivity;->ww()V
+
+    .line 183
+    .line 184
+    .line 185
+    iget-object p0, v1, Lcom/chess/assistant/play/FeedbackStudyActivity;->b3:Lhw;
+
+    .line 186
+    .line 187
+    if-eqz p0, :cond_9
+
+    .line 188
+    .line 189
+    iput-boolean v6, v1, Lcom/chess/assistant/play/FeedbackStudyActivity;->c1:Z
+
+    .line 190
+    .line 191
+    iget-object p0, v1, Lcom/chess/assistant/play/FeedbackStudyActivity;->d2:Landroid/widget/Button;
+
+    .line 192
+    .line 193
+    if-eqz p0, :cond_8
+
+    .line 194
+    .line 195
+    const v0, 0x7f120103
+
+    .line 196
+    .line 197
+    .line 198
+    invoke-virtual {p0, v0}, Landroid/widget/TextView;->setText(I)V
+
+    .line 199
+    .line 200
+    .line 201
+    iget-object p0, v1, Lcom/chess/assistant/play/FeedbackStudyActivity;->a2:Landroid/os/Handler;
+
+    .line 202
+    .line 203
+    iget-object v0, v1, Lcom/chess/assistant/play/FeedbackStudyActivity;->e1:Llb;
+
+    .line 204
+    .line 205
+    invoke-virtual {p0, v0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    .line 206
+    .line 207
+    .line 208
+    return-void
+
+    .line 209
+    :cond_8
+    const-string p0, "play"
+
+    .line 210
+    .line 211
+    invoke-static {p0}, Lzq0;->d2(Ljava/lang/String;)V
+
+    .line 212
+    .line 213
+    .line 214
+    throw v5
+
+    .line 215
+    :cond_9
+    invoke-virtual {v1}, Lcom/chess/assistant/play/FeedbackStudyActivity;->xx()V
+
+    .line 216
+    .line 217
+    .line 218
+    return-void
+
+    .line 219
+    :cond_a
+    const-string p0, "status"
+
+    .line 220
+    .line 221
+    invoke-static {p0}, Lzq0;->d2(Ljava/lang/String;)V
+
+    .line 222
+    .line 223
+    .line 224
+    throw v5
+
+    .line 225
+    :cond_b
+    const-string p0, "start"
+
+    .line 226
+    .line 227
+    invoke-static {p0}, Lzq0;->d2(Ljava/lang/String;)V
+
+    .line 228
+    .line 229
+    .line 230
+    throw v5
+
+    .line 231
+    :cond_c
+    return-void
 .end method

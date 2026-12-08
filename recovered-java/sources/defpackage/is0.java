@@ -1,26 +1,32 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class is0 {
-    public long a;
-    public long b;
+public final class is0 extends zq0 {
+    public final int f;
+    public final long g;
 
-    public final synchronized void a(hs0 hs0Var, rk0 rk0Var) {
-        hs0Var.getClass();
-        long j = hs0Var.b;
-        if (j < this.b || j > this.a) {
-            return;
-        }
-        rk0Var.h(hs0Var.a);
-        this.b = hs0Var.b;
+    public is0(long j, int i) {
+        this.f = i;
+        this.g = j;
     }
 
-    public final synchronized hs0 b(String str) {
-        long j;
-        str.getClass();
-        j = this.a + 1;
-        this.a = j;
-        return new hs0(j, str);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof is0)) {
+            return false;
+        }
+        is0 is0Var = (is0) obj;
+        return this.f == is0Var.f && this.g == is0Var.g;
+    }
+
+    public final int hashCode() {
+        return Long.hashCode(this.g) + (Integer.hashCode(this.f) * 31);
+    }
+
+    public final String toString() {
+        return "Resume(streak=" + this.f + ", waitMs=" + this.g + ")";
     }
 }

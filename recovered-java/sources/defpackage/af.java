@@ -1,21 +1,18 @@
 package defpackage;
 
-import java.util.List;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class af {
-    public final cg a;
-    public final List b;
-    public final List c;
+    public final boolean a;
+    public final ze b;
+    public final Integer c;
+    public final String d;
 
-    public af(cg cgVar, List list, List list2) {
-        cgVar.getClass();
-        list.getClass();
-        list2.getClass();
-        this.a = cgVar;
-        this.b = list;
-        this.c = list2;
+    public af(boolean z, ze zeVar, Integer num, String str) {
+        this.a = z;
+        this.b = zeVar;
+        this.c = num;
+        this.d = str;
     }
 
     public final boolean equals(Object obj) {
@@ -26,14 +23,24 @@ public final class af {
             return false;
         }
         af afVar = (af) obj;
-        return yq0.a(this.a, afVar.a) && yq0.a(this.b, afVar.b) && yq0.a(this.c, afVar.c);
+        return this.a == afVar.a && this.b == afVar.b && zq0.a(this.c, afVar.c) && zq0.a(this.d, afVar.d);
     }
 
     public final int hashCode() {
-        return this.c.hashCode() + uj0.g(this.a.hashCode() * 31, 31, this.b);
+        int iHashCode = Boolean.hashCode(this.a) * 31;
+        ze zeVar = this.b;
+        int iHashCode2 = (iHashCode + (zeVar == null ? 0 : zeVar.hashCode())) * 31;
+        Integer num = this.c;
+        int iHashCode3 = (iHashCode2 + (num == null ? 0 : num.hashCode())) * 31;
+        String str = this.d;
+        return iHashCode3 + (str != null ? str.hashCode() : 0);
     }
 
     public final String toString() {
-        return "ProductDetailsQuery(billingResult=" + this.a + ", productDetails=" + this.b + ", unfetched=" + this.c + ")";
+        return "LaunchResult(launched=" + this.a + ", failure=" + this.b + ", responseCode=" + this.c + ", debugMessage=" + this.d + ")";
+    }
+
+    public /* synthetic */ af(boolean z, ze zeVar, int i) {
+        this(z, (i & 2) != 0 ? null : zeVar, null, null);
     }
 }

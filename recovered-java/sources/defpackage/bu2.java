@@ -1,104 +1,45 @@
 package defpackage;
 
-import java.util.concurrent.CancellationException;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class bu2 {
-    public final Object a = new Object();
-    public final v70 b = new v70((byte) 6);
-    public boolean c;
-    public volatile boolean d;
-    public Object e;
-    public Exception f;
+public final class bu2 extends xs2 {
+    public final /* synthetic */ byte d;
+    public final /* synthetic */ Object e;
 
-    public final void a(qd1 qd1Var) {
-        this.b.f(new dr2(a52.a, qd1Var));
-        h();
+    public /* synthetic */ bu2(Object obj, byte b) {
+        this.d = b;
+        this.e = obj;
     }
 
-    public final Exception b() {
-        Exception exc;
-        synchronized (this.a) {
-            exc = this.f;
-        }
-        return exc;
-    }
-
-    public final Object c() {
-        Object obj;
-        synchronized (this.a) {
-            if (!this.c) {
-                throw new IllegalStateException("Task is not yet complete");
-            }
-            if (this.d) {
-                throw new CancellationException("Task is already canceled.");
-            }
-            Exception exc = this.f;
-            if (exc != null) {
-                throw new qs1(exc);
-            }
-            obj = this.e;
-        }
-        return obj;
-    }
-
-    public final boolean d() {
-        boolean z;
-        synchronized (this.a) {
-            z = false;
-            if (this.c && !this.d && this.f == null) {
-                z = true;
-            }
-        }
-        return z;
-    }
-
-    public final void e(Exception exc) {
-        ho1.h(exc, "Exception must not be null");
-        synchronized (this.a) {
-            g();
-            this.c = true;
-            this.f = exc;
-        }
-        this.b.g(this);
-    }
-
-    public final void f(Object obj) {
-        synchronized (this.a) {
-            g();
-            this.c = true;
-            this.e = obj;
-        }
-        this.b.g(this);
-    }
-
-    public final void g() {
-        boolean z;
-        String strConcat;
-        if (this.c) {
-            synchronized (this.a) {
-                z = this.c;
-            }
-            if (!z) {
-                throw new IllegalStateException("DuplicateTaskCompletionException can only be created from completed Task.");
-            }
-            Exception excB = b();
-            if (excB != null) {
-                strConcat = "failure";
-            } else if (d()) {
-                strConcat = "result ".concat(String.valueOf(c()));
-            } else {
-                strConcat = this.d ? "cancellation" : "unknown issue";
-            }
-        }
-    }
-
-    public final void h() {
-        synchronized (this.a) {
-            if (this.c) {
-                this.b.g(this);
-            }
+    @Override // defpackage.xs2
+    public final void a() {
+        switch (this.d) {
+            case 0:
+                synchronized (((ru2) this.e).f) {
+                    if (((ru2) this.e).kk.get() > 0 && ((ru2) this.e).kk.decrementAndGet() > 0) {
+                        ((ru2) this.e).b.g("Leaving the connection open for other ongoing calls.", new Object[0]);
+                        return;
+                    }
+                    ru2 ru2Var = (ru2) this.e;
+                    if (ru2Var.mm != null) {
+                        ru2Var.b.g("Unbind from service.", new Object[0]);
+                        ru2 ru2Var2 = (ru2) this.e;
+                        ru2Var2.a.unbindService(ru2Var2.ll);
+                        ru2Var = (ru2) this.e;
+                        ru2Var.g = false;
+                        ru2Var.mm = null;
+                        ru2Var.ll = null;
+                    }
+                    ru2Var.c();
+                    return;
+                }
+            default:
+                ru2 ru2Var3 = (ru2) ((nk2) this.e).b;
+                ru2Var3.b.g("unlinkToDeath", new Object[0]);
+                ru2Var3.mm.asBinder().unlinkToDeath(ru2Var3.jj, 0);
+                ru2Var3.mm = null;
+                ru2Var3.g = false;
+                return;
         }
     }
 }

@@ -1,51 +1,22 @@
 package defpackage;
 
-import java.util.Iterator;
-import java.util.Map;
+import java.util.concurrent.Executors;
+import java.util.concurrent.ThreadFactory;
+import java.util.concurrent.atomic.AtomicInteger;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class fo2 extends bo2 {
-    public final transient io2 e;
-    public final transient Object[] f;
-    public final transient int g;
+public final class fo2 implements ThreadFactory {
+    public final ThreadFactory a = Executors.defaultThreadFactory();
+    public final AtomicInteger b = new AtomicInteger(1);
 
-    public fo2(io2 io2Var, Object[] objArr, int i) {
-        this.e = io2Var;
-        this.f = objArr;
-        this.g = i;
+    public fo2(le leVar) {
     }
 
-    @Override // defpackage.on2
-    public final int b(Object[] objArr) {
-        return e().b(objArr);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final boolean contains(Object obj) {
-        if (obj instanceof Map.Entry) {
-            Map.Entry entry = (Map.Entry) obj;
-            Object key = entry.getKey();
-            Object value = entry.getValue();
-            if (value != null && value.equals(this.e.get(key))) {
-                return true;
-            }
-        }
-        return false;
-    }
-
-    @Override // defpackage.bo2
-    public final tn2 h() {
-        return new do2(this);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.Set
-    public final /* synthetic */ Iterator iterator() {
-        return e().listIterator(0);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final int size() {
-        return this.g;
+    @Override // java.util.concurrent.ThreadFactory
+    public final Thread newThread(Runnable runnable) {
+        Thread threadNewThread = this.a.newThread(runnable);
+        threadNewThread.setName("PlayBillingLibrary-" + this.b.getAndIncrement());
+        return threadNewThread;
     }
 }

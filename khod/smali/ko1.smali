@@ -1,44 +1,54 @@
 .class public final Lko1;
-.super Lho1;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Llo1;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Ljava/io/Serializable;
 
 
-# static fields
-.field public static final g:Lko1;
-
-.field public static final h:Lko1;
-
-
-# direct methods
-.method static synthetic constructor <clinit>()V
-    .locals 1
+# virtual methods
+.method public final b()D
+    .locals 2
 
     .line 1
-    new-instance v0, Lko1;
+    sget-object p0, Llo1;->d:La1;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {p0}, La1;->b()D
 
     .line 4
     .line 5
     .line 6
-    sput-object v0, Lko1;->g:Lko1;
+    move-result-wide v0
 
     .line 7
-    .line 8
-    new-instance v0, Lko1;
+    return-wide v0
+.end method
 
-    .line 9
-    .line 10
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+.method public final d(II)I
+    .locals 0
 
-    .line 11
-    .line 12
-    .line 13
-    sput-object v0, Lko1;->h:Lko1;
+    .line 1
+    sget-object p0, Llo1;->d:La1;
 
-    .line 14
-    .line 15
-    return-void
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1, p2}, Llo1;->d(II)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final e()J
+    .locals 0
+
+    const/4 p0, 0x0
+
+    throw p0
 .end method

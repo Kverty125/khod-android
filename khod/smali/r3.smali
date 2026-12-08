@@ -1,165 +1,58 @@
 .class public final Lr3;
 .super Landroid/graphics/drawable/Drawable$ConstantState;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final a:Landroid/graphics/drawable/Drawable$ConstantState;
+.field public a:Lie2;
 
+.field public b:Landroid/animation/AnimatorSet;
 
-# direct methods
-.method public constructor <init>(Landroid/graphics/drawable/Drawable$ConstantState;)V
-    .locals 0
+.field public c:Ljava/util/ArrayList;
 
-    .line 1
-    invoke-direct {p0}, Landroid/graphics/drawable/Drawable$ConstantState;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lr3;->a:Landroid/graphics/drawable/Drawable$ConstantState;
-
-    .line 5
-    .line 6
-    return-void
-.end method
+.field public d:Ly8;
 
 
 # virtual methods
-.method public final canApplyTheme()Z
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lr3;->a:Landroid/graphics/drawable/Drawable$ConstantState;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable$ConstantState;->canApplyTheme()Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    return p0
-.end method
-
 .method public final getChangingConfigurations()I
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lr3;->a:Landroid/graphics/drawable/Drawable$ConstantState;
+    const/4 p0, 0x0
 
     .line 2
-    .line 3
-    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable$ConstantState;->getChangingConfigurations()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
     return p0
 .end method
 
 .method public final newDrawable()Landroid/graphics/drawable/Drawable;
-    .locals 2
+    .locals 1
 
     .line 1
-    new-instance v0, Ls3;
+    new-instance p0, Ljava/lang/IllegalStateException;
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    const-string v0, "No constant state support for SDK < 24."
 
     .line 4
-    invoke-direct {v0, v1}, Ls3;-><init>(Landroid/content/Context;)V
-
     .line 5
+    invoke-direct {p0, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
     .line 6
     .line 7
-    iget-object p0, p0, Lr3;->a:Landroid/graphics/drawable/Drawable$ConstantState;
-
     .line 8
-    .line 9
-    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable$ConstantState;->newDrawable()Landroid/graphics/drawable/Drawable;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object p0
-
-    .line 13
-    iput-object p0, v0, Lfd2;->c:Landroid/graphics/drawable/Drawable;
-
-    .line 14
-    .line 15
-    iget-object v1, v0, Ls3;->h:Lp3;
-
-    .line 16
-    .line 17
-    invoke-virtual {p0, v1}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
-
-    .line 18
-    .line 19
-    .line 20
-    return-object v0
+    throw p0
 .end method
 
 .method public final newDrawable(Landroid/content/res/Resources;)Landroid/graphics/drawable/Drawable;
-    .locals 2
+    .locals 0
 
-    .line 21
-    new-instance v0, Ls3;
+    .line 9
+    new-instance p0, Ljava/lang/IllegalStateException;
 
-    const/4 v1, 0x0
+    const-string p1, "No constant state support for SDK < 24."
 
-    .line 22
-    invoke-direct {v0, v1}, Ls3;-><init>(Landroid/content/Context;)V
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
-    .line 23
-    iget-object p0, p0, Lr3;->a:Landroid/graphics/drawable/Drawable$ConstantState;
-
-    invoke-virtual {p0, p1}, Landroid/graphics/drawable/Drawable$ConstantState;->newDrawable(Landroid/content/res/Resources;)Landroid/graphics/drawable/Drawable;
-
-    move-result-object p0
-
-    iput-object p0, v0, Lfd2;->c:Landroid/graphics/drawable/Drawable;
-
-    .line 24
-    iget-object p1, v0, Ls3;->h:Lp3;
-
-    invoke-virtual {p0, p1}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
-
-    return-object v0
-.end method
-
-.method public final newDrawable(Landroid/content/res/Resources;Landroid/content/res/Resources$Theme;)Landroid/graphics/drawable/Drawable;
-    .locals 2
-
-    .line 25
-    new-instance v0, Ls3;
-
-    const/4 v1, 0x0
-
-    .line 26
-    invoke-direct {v0, v1}, Ls3;-><init>(Landroid/content/Context;)V
-
-    .line 27
-    iget-object p0, p0, Lr3;->a:Landroid/graphics/drawable/Drawable$ConstantState;
-
-    invoke-virtual {p0, p1, p2}, Landroid/graphics/drawable/Drawable$ConstantState;->newDrawable(Landroid/content/res/Resources;Landroid/content/res/Resources$Theme;)Landroid/graphics/drawable/Drawable;
-
-    move-result-object p0
-
-    iput-object p0, v0, Lfd2;->c:Landroid/graphics/drawable/Drawable;
-
-    .line 28
-    iget-object p1, v0, Ls3;->h:Lp3;
-
-    invoke-virtual {p0, p1}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
-
-    return-object v0
+    throw p0
 .end method

@@ -1,76 +1,68 @@
 package defpackage;
 
-import android.content.SharedPreferences;
 import android.widget.SeekBar;
+import android.widget.Toast;
+import com.aero.khod.R;
 import com.chess.assistant.MainActivity;
 import java.util.LinkedHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class e01 implements SeekBar.OnSeekBarChangeListener {
     public final /* synthetic */ MainActivity a;
-    public final /* synthetic */ d80 b;
-    public final /* synthetic */ yp1 c;
 
-    public e01(MainActivity mainActivity, d80 d80Var, yp1 yp1Var) {
+    public e01(MainActivity mainActivity) {
         this.a = mainActivity;
-        this.b = d80Var;
-        this.c = yp1Var;
     }
 
     @Override // android.widget.SeekBar.OnSeekBarChangeListener
     public final void onProgressChanged(SeekBar seekBar, int i, boolean z) {
+        MainActivity mainActivity = this.a;
         if (z) {
-            d80.h.getClass();
-            d80 d80VarH1 = rn0.h1(i);
-            LinkedHashMap linkedHashMap = MainActivity.J;
-            MainActivity mainActivity = this.a;
-            if (!mainActivity.g0()) {
-                d80 d80Var = this.b;
-                if (d80VarH1.compareTo(d80Var) > 0) {
-                    if (seekBar != null) {
-                        seekBar.setProgress(d80Var.a());
-                    }
-                    yp1 yp1Var = this.c;
-                    boolean z2 = yp1Var.c;
-                    if (!z2) {
-                        if (!z2) {
-                            i41.c(i41.a, mainActivity, "d_level", Integer.valueOf(i), 0, 16);
-                        }
-                        mainActivity.n0();
-                        yp1Var.c = true;
-                    }
-                    d80VarH1 = d80Var;
+            LinkedHashMap linkedHashMap = MainActivity.I;
+            if (!mainActivity.g0() && i > 6) {
+                if (seekBar != null) {
+                    seekBar.setProgress(6);
                 }
-            }
-            k0 k0Var = mainActivity.a1;
-            if (k0Var == null) {
-                yq0.d2("binding");
-                throw null;
-            }
-            k0Var.i0.setText(String.valueOf(d80VarH1.a()));
-            k0 k0Var2 = mainActivity.a1;
-            if (k0Var2 == null) {
-                yq0.d2("binding");
-                throw null;
-            }
-            le2.rr(k0Var2.c1, String.valueOf(d80VarH1.a()));
-            SharedPreferences sharedPreferences = mainActivity.a2;
-            if (sharedPreferences != null) {
-                sharedPreferences.edit().putString("draughtsLevel", d80VarH1.name()).apply();
-            } else {
-                yq0.d2("prefs");
-                throw null;
+                if (mainActivity.d2) {
+                    return;
+                }
+                n41.c(n41.a, mainActivity, "depth", Integer.valueOf(i), 0, 16);
+                mainActivity.o0();
+                mainActivity.d2 = true;
+                return;
             }
         }
+        l0 l0Var = mainActivity.a1;
+        if (l0Var == null) {
+            zq0.d2("binding");
+            throw null;
+        }
+        l0Var.h3.setText(String.valueOf(i));
+        l0 l0Var2 = mainActivity.a1;
+        if (l0Var2 == null) {
+            zq0.d2("binding");
+            throw null;
+        }
+        ff2.rr(l0Var2.c0, String.valueOf(i));
+        mainActivity.Q0(i);
+        if (!z || i <= 12 || mainActivity.d3) {
+            return;
+        }
+        mainActivity.d3 = true;
+        Toast.makeText(mainActivity, R.string.depth_high_warning, 1).show();
     }
 
     @Override // android.widget.SeekBar.OnSeekBarChangeListener
     public final void onStartTrackingTouch(SeekBar seekBar) {
-        this.c.c = false;
+        MainActivity mainActivity = this.a;
+        mainActivity.d2 = false;
+        mainActivity.d3 = false;
     }
 
     @Override // android.widget.SeekBar.OnSeekBarChangeListener
     public final void onStopTrackingTouch(SeekBar seekBar) {
+        LinkedHashMap linkedHashMap = MainActivity.I;
+        this.a.A();
     }
 }

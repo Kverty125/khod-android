@@ -1,13 +1,33 @@
 package defpackage;
 
-import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
+import android.os.BadParcelableException;
+import android.os.Parcel;
+import android.os.Parcelable;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class po2 extends yq0 {
-    public static final AtomicReferenceFieldUpdater f = AtomicReferenceFieldUpdater.newUpdater(so2.class, Thread.class, "a");
-    public static final AtomicReferenceFieldUpdater g = AtomicReferenceFieldUpdater.newUpdater(so2.class, so2.class, "b");
-    public static final AtomicReferenceFieldUpdater h = AtomicReferenceFieldUpdater.newUpdater(to2.class, so2.class, "e");
-    public static final AtomicReferenceFieldUpdater ii = AtomicReferenceFieldUpdater.newUpdater(to2.class, no2.class, "d");
-    public static final AtomicReferenceFieldUpdater jj = AtomicReferenceFieldUpdater.newUpdater(to2.class, Object.class, "c");
+public abstract class po2 {
+    public static final /* synthetic */ int a = 0;
+
+    static {
+        po2.class.getClassLoader();
+    }
+
+    public static Parcelable a(Parcel parcel, Parcelable.Creator creator) {
+        if (parcel.readInt() == 0) {
+            return null;
+        }
+        return (Parcelable) creator.createFromParcel(parcel);
+    }
+
+    public static void b(Parcel parcel) {
+        int iDataAvail = parcel.dataAvail();
+        if (iDataAvail <= 0) {
+            return;
+        }
+        StringBuilder sb = new StringBuilder(String.valueOf(iDataAvail).length() + 45);
+        sb.append("Parcel data not fully consumed, unread size: ");
+        sb.append(iDataAvail);
+        throw new BadParcelableException(sb.toString());
+    }
 }

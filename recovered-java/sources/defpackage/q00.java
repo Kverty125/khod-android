@@ -1,14 +1,16 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class q00 extends yq0 {
+public final class q00 extends zq0 {
     public final int f;
     public final int g;
+    public final ce h;
 
-    public q00(int i, int i2) {
+    public q00(int i, int i2, ce ceVar) {
         this.f = i;
         this.g = i2;
+        this.h = ceVar;
     }
 
     public final boolean equals(Object obj) {
@@ -19,14 +21,17 @@ public final class q00 extends yq0 {
             return false;
         }
         q00 q00Var = (q00) obj;
-        return this.f == q00Var.f && this.g == q00Var.g;
+        return this.f == q00Var.f && this.g == q00Var.g && this.h == q00Var.h;
     }
 
     public final int hashCode() {
-        return Integer.hashCode(this.g) + (Integer.hashCode(this.f) * 31);
+        return this.h.hashCode() + vj0.d(this.g, Integer.hashCode(this.f) * 31, 31);
     }
 
     public final String toString() {
-        return uj0.oo("Sacrifice(given=", this.f, ", taken=", this.g, ")");
+        StringBuilder sbRr = vj0.rr("Pieces(given=", this.f, ", taken=", this.g, ", side=");
+        sbRr.append(this.h);
+        sbRr.append(")");
+        return sbRr.toString();
     }
 }

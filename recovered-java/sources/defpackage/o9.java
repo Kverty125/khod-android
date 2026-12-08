@@ -1,55 +1,20 @@
 package defpackage;
 
-import android.view.View;
-import android.view.WindowManager;
+import android.content.Context;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class o9 implements gk0 {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ WindowManager d;
-    public final /* synthetic */ View e;
+public final class o9 {
+    public final Context a;
+    public final hk0 b;
+    public final hk0 c;
+    public final hk0 d;
 
-    public /* synthetic */ o9(WindowManager windowManager, View view, byte b) {
-        this.c = b;
-        this.d = windowManager;
-        this.e = view;
-    }
-
-    @Override // defpackage.gk0
-    public final Object a() {
-        byte b = this.c;
-        zb2 zb2Var = zb2.a;
-        View view = this.e;
-        WindowManager windowManager = this.d;
-        switch (b) {
-            case 0:
-                q9 q9Var = q9.a;
-                try {
-                    windowManager.removeViewImmediate(view);
-                    break;
-                } catch (IllegalArgumentException unused) {
-                }
-                q9.g(view);
-                break;
-            case 1:
-                q9 q9Var2 = q9.a;
-                q9.h(windowManager, view);
-                break;
-            case 2:
-                q9 q9Var3 = q9.a;
-                try {
-                    windowManager.removeViewImmediate(view);
-                    break;
-                } catch (IllegalArgumentException unused2) {
-                }
-                q9.g(view);
-                break;
-            default:
-                q9 q9Var4 = q9.a;
-                q9.h(windowManager, view);
-                break;
-        }
-        return zb2Var;
+    public o9(Context context, hk0 hk0Var, hk0 hk0Var2, hk0 hk0Var3) {
+        context.getClass();
+        this.a = context;
+        this.b = hk0Var;
+        this.c = hk0Var2;
+        this.d = hk0Var3;
     }
 }

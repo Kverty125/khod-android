@@ -1,26 +1,43 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class na2 {
-    public final int a;
+public final /* synthetic */ class na2 implements hk0 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ oa2 d;
 
-    public na2(int i) {
-        this.a = i;
+    public /* synthetic */ na2(oa2 oa2Var, byte b) {
+        this.c = b;
+        this.d = oa2Var;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // defpackage.hk0
+    public final Object a() {
+        byte b = this.c;
+        qc2 qc2Var = qc2.a;
+        oa2 oa2Var = this.d;
+        switch (b) {
+            case 0:
+                oa2Var.a.jj.a();
+                return qc2Var;
+            case 1:
+                oa2Var.a.ii.a();
+                return qc2Var;
+            case 2:
+                return new ra2(oa2Var.a.a);
+            case 3:
+                i41 i41Var = oa2Var.a;
+                return new fi(i41Var.a, i41Var.b, new na2(oa2Var, (byte) 4), true, new ii(oa2Var, (byte) 22));
+            case 4:
+                return Boolean.valueOf((oa2Var.f == null || oa2Var.jj || oa2Var.h) ? false : true);
+            case 5:
+                oa2Var.c();
+                return qc2Var;
+            case 6:
+                oa2Var.e();
+                return qc2Var;
+            default:
+                return (Boolean) oa2Var.a.f.a();
         }
-        return (obj instanceof na2) && this.a == ((na2) obj).a;
-    }
-
-    public final int hashCode() {
-        return Integer.hashCode(this.a);
-    }
-
-    public final String toString() {
-        return fy1.kk(this.a, "Days(days=", ")");
     }
 }

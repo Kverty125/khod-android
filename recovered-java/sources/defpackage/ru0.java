@@ -1,48 +1,84 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import java.util.concurrent.atomic.AtomicIntegerFieldUpdater;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ru0 {
-    public static final ru0 c;
-    public static final ru0 d;
-    public static final ru0 e;
-    public static final ru0 f;
-    public static final ru0 g;
-    public static final ru0 h;
-    public static final ru0 ii;
-    public static final ru0 jj;
-    public static final /* synthetic */ ru0[] kk;
-    public static final /* synthetic */ hd0 ll;
+public final class ru0 extends r20 implements s50 {
+    public static final /* synthetic */ AtomicIntegerFieldUpdater jj = AtomicIntegerFieldUpdater.newUpdater(ru0.class, "runningWorkers$volatile");
+    public static final /* synthetic */ long kk = l9.a.objectFieldOffset(ru0.class.getDeclaredField("runningWorkers$volatile"));
+    public final r20 e;
+    public final int f;
+    public final /* synthetic */ s50 g;
+    public final sx0 h;
+    public final Object ii;
+    private volatile /* synthetic */ int runningWorkers$volatile;
 
-    static {
-        ru0 ru0Var = new ru0("REFUTATION", 0);
-        c = ru0Var;
-        ru0 ru0Var2 = new ru0("THREAT", 1);
-        d = ru0Var2;
-        ru0 ru0Var3 = new ru0("SOLUTION", 2);
-        e = ru0Var3;
-        ru0 ru0Var4 = new ru0("MISSED", 3);
-        f = ru0Var4;
-        ru0 ru0Var5 = new ru0("DEFENSE", 4);
-        g = ru0Var5;
-        ru0 ru0Var6 = new ru0("SECOND", 5);
-        h = ru0Var6;
-        ru0 ru0Var7 = new ru0("CONTINUATION", 6);
-        ii = ru0Var7;
-        ru0 ru0Var8 = new ru0("BETTER", 7);
-        jj = ru0Var8;
-        ru0[] ru0VarArr = {ru0Var, ru0Var2, ru0Var3, ru0Var4, ru0Var5, ru0Var6, ru0Var7, ru0Var8};
-        kk = ru0VarArr;
-        ll = r40.qq(ru0VarArr);
+    /* JADX WARN: Multi-variable type inference failed */
+    public ru0(r20 r20Var, int i) {
+        this.e = r20Var;
+        this.f = i;
+        s50 s50Var = r20Var instanceof s50 ? (s50) r20Var : null;
+        this.g = s50Var == null ? w40.a : s50Var;
+        this.h = new sx0();
+        this.ii = new Object();
     }
 
-    public static ru0 valueOf(String str) {
-        return (ru0) Enum.valueOf(ru0.class, str);
+    @Override // defpackage.s50
+    public final void a(long j, hn hnVar) {
+        this.g.a(j, hnVar);
     }
 
-    public static ru0[] values() {
-        return (ru0[]) kk.clone();
+    @Override // defpackage.s50
+    public final g70 e(long j, Runnable runnable, n20 n20Var) {
+        return this.g.e(j, runnable, n20Var);
+    }
+
+    @Override // defpackage.r20
+    public final void mm(n20 n20Var, Runnable runnable) {
+        Runnable runnablePp;
+        this.h.a(runnable);
+        if (l9.a.getIntVolatile(this, kk) >= this.f || !qq() || (runnablePp = pp()) == null) {
+            return;
+        }
+        this.e.mm(this, new tp2(this, runnablePp, (byte) 8, false));
+    }
+
+    @Override // defpackage.r20
+    public final void nn(n20 n20Var, Runnable runnable) {
+        Runnable runnablePp;
+        this.h.a(runnable);
+        if (l9.a.getIntVolatile(this, kk) >= this.f || !qq() || (runnablePp = pp()) == null) {
+            return;
+        }
+        this.e.nn(this, new tp2(this, runnablePp, (byte) 8, false));
+    }
+
+    public final Runnable pp() {
+        while (true) {
+            Runnable runnable = (Runnable) this.h.d();
+            if (runnable != null) {
+                return runnable;
+            }
+            synchronized (this.ii) {
+                AtomicIntegerFieldUpdater atomicIntegerFieldUpdater = jj;
+                atomicIntegerFieldUpdater.decrementAndGet(this);
+                if (this.h.c() == 0) {
+                    return null;
+                }
+                atomicIntegerFieldUpdater.incrementAndGet(this);
+            }
+        }
+    }
+
+    public final boolean qq() {
+        synchronized (this.ii) {
+            AtomicIntegerFieldUpdater atomicIntegerFieldUpdater = jj;
+            if (l9.a.getIntVolatile(this, kk) >= this.f) {
+                return false;
+            }
+            atomicIntegerFieldUpdater.incrementAndGet(this);
+            return true;
+        }
     }
 }

@@ -1,35 +1,47 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class p80 {
-    public static final p80 c;
-    public static final p80 d;
-    public static final p80 e;
-    public static final p80 f;
-    public static final /* synthetic */ p80[] g;
+    public final o80 a;
+    public final j80 b;
+    public final q80 c;
+    public final j80 d;
+    public final j80 e;
+    public final List f;
 
-    static {
-        p80 p80Var = new p80("CENTRE", 0);
-        c = p80Var;
-        p80 p80Var2 = new p80("TRADE", 1);
-        d = p80Var2;
-        p80 p80Var3 = new p80("BACK_ROW", 2);
-        e = p80Var3;
-        p80 p80Var4 = new p80("BAIT", 3);
-        f = p80Var4;
-        p80[] p80VarArr = {p80Var, p80Var2, p80Var3, p80Var4};
-        g = p80VarArr;
-        r40.qq(p80VarArr);
+    public p80(o80 o80Var, j80 j80Var, q80 q80Var, j80 j80Var2, j80 j80Var3, List list) {
+        j80Var.getClass();
+        q80Var.getClass();
+        j80Var2.getClass();
+        this.a = o80Var;
+        this.b = j80Var;
+        this.c = q80Var;
+        this.d = j80Var2;
+        this.e = j80Var3;
+        this.f = list;
     }
 
-    public static p80 valueOf(String str) {
-        return (p80) Enum.valueOf(p80.class, str);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof p80)) {
+            return false;
+        }
+        p80 p80Var = (p80) obj;
+        return this.a == p80Var.a && zq0.a(this.b, p80Var.b) && this.c == p80Var.c && zq0.a(this.d, p80Var.d) && zq0.a(this.e, p80Var.e) && this.f.equals(p80Var.f);
     }
 
-    public static p80[] values() {
-        return (p80[]) g.clone();
+    public final int hashCode() {
+        int iHashCode = (this.d.hashCode() + ((this.c.hashCode() + ((this.b.hashCode() + (this.a.hashCode() * 31)) * 31)) * 31)) * 31;
+        j80 j80Var = this.e;
+        return this.f.hashCode() + ((iHashCode + (j80Var == null ? 0 : j80Var.hashCode())) * 31);
+    }
+
+    public final String toString() {
+        return "Pick(style=" + this.a + ", move=" + this.b + ", reason=" + this.c + ", best=" + this.d + ", reply=" + this.e + ", margins=" + this.f + ")";
     }
 }

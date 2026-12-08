@@ -1,75 +1,70 @@
 .class public final Ln21;
-.super Landroid/animation/AnimatorListenerAdapter;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final synthetic a:Z
-
-.field public final synthetic b:I
-
-.field public final synthetic c:Lo21;
+.field public final synthetic a:Lq21;
 
 
 # direct methods
-.method public constructor <init>(Lo21;ZI)V
+.method public synthetic constructor <init>(Lq21;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Ln21;->c:Lo21;
+    iput-object p1, p0, Ln21;->a:Lq21;
 
     .line 2
     .line 3
-    iput-boolean p2, p0, Ln21;->a:Z
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    iput p3, p0, Ln21;->b:I
-
     .line 6
-    .line 7
-    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
-
-    .line 8
-    .line 9
-    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final onAnimationEnd(Landroid/animation/Animator;)V
-    .locals 2
+.method public final a(Lk20;)Lk20;
+    .locals 1
 
     .line 1
-    iget-object p1, p0, Ln21;->c:Lo21;
+    instance-of v0, p1, Loq1;
 
     .line 2
     .line 3
-    iget-object v0, p1, Lp11;->b:Landroid/view/View;
+    if-eqz v0, :cond_0
 
     .line 4
     .line 5
-    const/4 v1, 0x0
+    return-object p1
 
     .line 6
-    invoke-virtual {v0, v1}, Landroid/view/View;->setTranslationX(F)V
+    :cond_0
+    new-instance v0, Ln1;
 
     .line 7
     .line 8
+    iget-object p0, p0, Ln21;->a:Lq21;
+
     .line 9
-    iget-boolean v0, p0, Ln21;->a:Z
-
     .line 10
-    .line 11
-    iget p0, p0, Ln21;->b:I
+    invoke-virtual {p0}, Lq21;->f()F
 
+    .line 11
     .line 12
     .line 13
-    invoke-virtual {p1, v1, v0, p0}, Lo21;->a(FZI)V
+    move-result p0
 
     .line 14
+    neg-float p0, p0
+
     .line 15
+    invoke-direct {v0, p0, p1}, Ln1;-><init>(FLk20;)V
+
     .line 16
-    return-void
+    .line 17
+    .line 18
+    return-object v0
 .end method

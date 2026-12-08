@@ -1,21 +1,16 @@
 package defpackage;
 
-import android.os.SystemClock;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class in2 {
-    public static final y80 a;
+public final class in2 extends Exception {
+    public final m00 c;
 
-    static {
-        hn2 hn2Var;
-        try {
-            SystemClock.elapsedRealtimeNanos();
-            hn2Var = new hn2((byte) 0);
-        } catch (Throwable unused) {
-            SystemClock.elapsedRealtime();
-            hn2Var = new hn2((byte) 1);
+    public in2(m00 m00Var) {
+        if ((m00Var.d == 0 || m00Var.e == null) ? false : true) {
+            this.c = m00Var;
+        } else {
+            n40.qq("ResolvableConnectionException can only be created with a connection result containing a resolution.");
+            throw null;
         }
-        a = hn2Var;
     }
 }

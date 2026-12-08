@@ -1,36 +1,38 @@
 .class public final Lkg;
-.super Lt10;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Lu10;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public f:Lvk0;
+.field public f:Lsk0;
 
-.field public g:Lgk0;
+.field public g:Ljava/util/List;
 
-.field public h:Lrk0;
+.field public h:Lwk0;
 
-.field public ii:Ljava/util/Iterator;
+.field public ii:Lsk0;
 
-.field public jj:J
+.field public jj:Ljava/util/Iterator;
 
-.field public synthetic kk:Ljava/lang/Object;
+.field public kk:J
 
-.field public final synthetic ll:Llg;
+.field public synthetic ll:Ljava/lang/Object;
 
-.field public mm:I
+.field public final synthetic mm:Lng;
+
+.field public nn:I
 
 
 # direct methods
-.method public constructor <init>(Llg;Lt10;)V
+.method public constructor <init>(Lng;Lu10;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lkg;->ll:Llg;
+    iput-object p1, p0, Lkg;->mm:Lng;
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, Lt10;-><init>(Ls10;)V
+    invoke-direct {p0, p2}, Lu10;-><init>(Lt10;)V
 
     .line 4
     .line 5
@@ -44,11 +46,11 @@
     .locals 6
 
     .line 1
-    iput-object p1, p0, Lkg;->kk:Ljava/lang/Object;
+    iput-object p1, p0, Lkg;->ll:Ljava/lang/Object;
 
     .line 2
     .line 3
-    iget p1, p0, Lkg;->mm:I
+    iget p1, p0, Lkg;->nn:I
 
     .line 4
     .line 5
@@ -59,7 +61,7 @@
     or-int/2addr p1, v0
 
     .line 8
-    iput p1, p0, Lkg;->mm:I
+    iput p1, p0, Lkg;->nn:I
 
     .line 9
     .line 10
@@ -69,7 +71,7 @@
     const/4 v4, 0x0
 
     .line 12
-    iget-object v0, p0, Lkg;->ll:Llg;
+    iget-object v0, p0, Lkg;->mm:Lng;
 
     .line 13
     .line 14
@@ -82,7 +84,7 @@
     move-object v5, p0
 
     .line 17
-    invoke-virtual/range {v0 .. v5}, Llg;->h(Ljava/util/List;Ljg;Lj8;Li01;Lt10;)Ljava/lang/Object;
+    invoke-virtual/range {v0 .. v5}, Lng;->a(Lsk0;Ljava/util/List;Llg;Lsk0;Lu10;)Ljava/lang/Object;
 
     .line 18
     .line 19

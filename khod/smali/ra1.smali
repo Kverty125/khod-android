@@ -1,6 +1,6 @@
 .class public final synthetic Lra1;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
 .implements Landroid/view/View$OnClickListener;
@@ -9,115 +9,1142 @@
 # instance fields
 .field public final synthetic c:B
 
-.field public final synthetic d:Lcq1;
+.field public final synthetic d:Lgd1;
+
+.field public final synthetic e:Liq1;
+
+.field public final synthetic f:Landroid/widget/LinearLayout;
+
+.field public final synthetic g:Landroid/widget/Spinner;
+
+.field public final synthetic h:Landroid/view/View;
+
+.field public final synthetic ii:Landroid/widget/LinearLayout;
+
+.field public final synthetic jj:Ljava/util/LinkedHashMap;
+
+.field public final synthetic kk:Landroid/widget/TextView;
+
+.field public final synthetic ll:Lcom/google/android/material/switchmaterial/SwitchMaterial;
+
+.field public final synthetic mm:Landroid/widget/TextView;
+
+.field public final synthetic nn:Lcom/google/android/material/switchmaterial/SwitchMaterial;
+
+.field public final synthetic oo:Landroid/widget/Spinner;
+
+.field public final synthetic pp:Lgq1;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcq1;B)V
-    .locals 0
+.method public synthetic constructor <init>(Lgd1;Landroid/widget/Spinner;Lgq1;Landroid/widget/LinearLayout;Landroid/widget/Spinner;Landroid/view/View;Landroid/widget/LinearLayout;Ljava/util/LinkedHashMap;Landroid/widget/TextView;Lcom/google/android/material/switchmaterial/SwitchMaterial;Landroid/widget/TextView;Liq1;Lcom/google/android/material/switchmaterial/SwitchMaterial;)V
+    .locals 1
 
-    .line 1
-    iput-byte p2, p0, Lra1;->c:B
+    .line 34
+    const/4 v0, 0x0
 
-    .line 2
-    .line 3
-    iput-object p1, p0, Lra1;->d:Lcq1;
+    iput-byte v0, p0, Lra1;->c:B
 
-    .line 4
-    .line 5
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    iput-object p1, p0, Lra1;->d:Lgd1;
+
+    iput-object p2, p0, Lra1;->g:Landroid/widget/Spinner;
+
+    iput-object p3, p0, Lra1;->pp:Lgq1;
+
+    iput-object p4, p0, Lra1;->f:Landroid/widget/LinearLayout;
+
+    iput-object p5, p0, Lra1;->oo:Landroid/widget/Spinner;
+
+    iput-object p6, p0, Lra1;->h:Landroid/view/View;
+
+    iput-object p7, p0, Lra1;->ii:Landroid/widget/LinearLayout;
+
+    iput-object p8, p0, Lra1;->jj:Ljava/util/LinkedHashMap;
+
+    iput-object p9, p0, Lra1;->kk:Landroid/widget/TextView;
+
+    iput-object p10, p0, Lra1;->ll:Lcom/google/android/material/switchmaterial/SwitchMaterial;
+
+    iput-object p11, p0, Lra1;->mm:Landroid/widget/TextView;
+
+    iput-object p12, p0, Lra1;->e:Liq1;
+
+    iput-object p13, p0, Lra1;->nn:Lcom/google/android/material/switchmaterial/SwitchMaterial;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lgd1;Liq1;Landroid/widget/LinearLayout;Landroid/widget/Spinner;Landroid/view/View;Landroid/widget/LinearLayout;Ljava/util/LinkedHashMap;Landroid/widget/TextView;Lcom/google/android/material/switchmaterial/SwitchMaterial;Landroid/widget/TextView;Lcom/google/android/material/switchmaterial/SwitchMaterial;Landroid/widget/Spinner;Lgq1;)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    iput-byte v0, p0, Lra1;->c:B
+
+    .line 3
+    .line 4
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 5
     .line 6
     .line 7
+    iput-object p1, p0, Lra1;->d:Lgd1;
+
     .line 8
+    .line 9
+    iput-object p2, p0, Lra1;->e:Liq1;
+
+    .line 10
+    .line 11
+    iput-object p3, p0, Lra1;->f:Landroid/widget/LinearLayout;
+
+    .line 12
+    .line 13
+    iput-object p4, p0, Lra1;->g:Landroid/widget/Spinner;
+
+    .line 14
+    .line 15
+    iput-object p5, p0, Lra1;->h:Landroid/view/View;
+
+    .line 16
+    .line 17
+    iput-object p6, p0, Lra1;->ii:Landroid/widget/LinearLayout;
+
+    .line 18
+    .line 19
+    iput-object p7, p0, Lra1;->jj:Ljava/util/LinkedHashMap;
+
+    .line 20
+    .line 21
+    iput-object p8, p0, Lra1;->kk:Landroid/widget/TextView;
+
+    .line 22
+    .line 23
+    iput-object p9, p0, Lra1;->ll:Lcom/google/android/material/switchmaterial/SwitchMaterial;
+
+    .line 24
+    .line 25
+    iput-object p10, p0, Lra1;->mm:Landroid/widget/TextView;
+
+    .line 26
+    .line 27
+    iput-object p11, p0, Lra1;->nn:Lcom/google/android/material/switchmaterial/SwitchMaterial;
+
+    .line 28
+    .line 29
+    iput-object p12, p0, Lra1;->oo:Landroid/widget/Spinner;
+
+    .line 30
+    .line 31
+    iput-object p13, p0, Lra1;->pp:Lgq1;
+
+    .line 32
+    .line 33
     return-void
 .end method
 
 
 # virtual methods
 .method public final onClick(Landroid/view/View;)V
-    .locals 0
+    .locals 34
 
     .line 1
-    iget-byte p1, p0, Lra1;->c:B
+    move-object/from16 v0, p0
 
     .line 2
     .line 3
-    iget-object p0, p0, Lra1;->d:Lcq1;
+    iget-byte v1, v0, Lra1;->c:B
 
     .line 4
     .line 5
-    packed-switch p1, :pswitch_data_0
+    const/16 v4, 0xa
 
     .line 6
     .line 7
-    .line 8
-    iget-object p0, p0, Lcq1;->c:Ljava/lang/Object;
+    packed-switch v1, :pswitch_data_0
 
+    .line 8
     .line 9
     .line 10
-    check-cast p0, Lj32;
+    iget-object v6, v0, Lra1;->e:Liq1;
 
     .line 11
     .line 12
-    invoke-virtual {p0}, Lj32;->toggle()V
+    iget-object v1, v6, Liq1;->c:Ljava/lang/Object;
 
     .line 13
     .line 14
-    .line 15
-    return-void
+    check-cast v1, Ljava/lang/String;
 
+    .line 15
     .line 16
-    :pswitch_0
-    iget-object p0, p0, Lcq1;->c:Ljava/lang/Object;
+    new-instance v5, Lhb1;
 
     .line 17
     .line 18
-    check-cast p0, Lgk0;
+    iget-object v7, v0, Lra1;->f:Landroid/widget/LinearLayout;
 
     .line 19
     .line 20
-    if-eqz p0, :cond_0
+    iget-object v8, v0, Lra1;->g:Landroid/widget/Spinner;
 
     .line 21
     .line 22
-    invoke-interface {p0}, Lgk0;->a()Ljava/lang/Object;
+    iget-object v9, v0, Lra1;->h:Landroid/view/View;
 
     .line 23
     .line 24
-    .line 25
-    :cond_0
-    return-void
+    iget-object v10, v0, Lra1;->ii:Landroid/widget/LinearLayout;
 
+    .line 25
     .line 26
-    :pswitch_1
-    iget-object p0, p0, Lcq1;->c:Ljava/lang/Object;
+    iget-object v11, v0, Lra1;->jj:Ljava/util/LinkedHashMap;
 
     .line 27
     .line 28
-    check-cast p0, Landroid/app/Dialog;
+    iget-object v12, v0, Lra1;->kk:Landroid/widget/TextView;
 
     .line 29
     .line 30
-    if-eqz p0, :cond_1
+    iget-object v13, v0, Lra1;->d:Lgd1;
 
     .line 31
     .line 32
-    invoke-virtual {p0}, Landroid/app/Dialog;->dismiss()V
+    iget-object v14, v0, Lra1;->ll:Lcom/google/android/material/switchmaterial/SwitchMaterial;
 
     .line 33
     .line 34
-    .line 35
-    :cond_1
-    return-void
+    iget-object v15, v0, Lra1;->mm:Landroid/widget/TextView;
 
+    .line 35
     .line 36
-    nop
+    iget-object v3, v0, Lra1;->nn:Lcom/google/android/material/switchmaterial/SwitchMaterial;
 
     .line 37
+    .line 38
+    iget-object v2, v0, Lra1;->oo:Landroid/widget/Spinner;
+
+    .line 39
+    .line 40
+    iget-object v0, v0, Lra1;->pp:Lgq1;
+
+    .line 41
+    .line 42
+    move-object/from16 v18, v0
+
+    .line 43
+    .line 44
+    move-object/from16 v17, v2
+
+    .line 45
+    .line 46
+    move-object/from16 v16, v3
+
+    .line 47
+    .line 48
+    invoke-direct/range {v5 .. v18}, Lhb1;-><init>(Liq1;Landroid/widget/LinearLayout;Landroid/widget/Spinner;Landroid/view/View;Landroid/widget/LinearLayout;Ljava/util/LinkedHashMap;Landroid/widget/TextView;Lgd1;Lcom/google/android/material/switchmaterial/SwitchMaterial;Landroid/widget/TextView;Lcom/google/android/material/switchmaterial/SwitchMaterial;Landroid/widget/Spinner;Lgq1;)V
+
+    .line 49
+    .line 50
+    .line 51
+    sget-object v0, Lsi1;->a:Ljava/util/List;
+
+    .line 52
+    .line 53
+    iget-object v6, v13, Lgd1;->a:Lm4;
+
+    .line 54
+    .line 55
+    const v2, 0x7f12054b
+
+    .line 56
+    .line 57
+    .line 58
+    invoke-virtual {v13, v2}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    .line 59
+    .line 60
+    .line 61
+    move-result-object v7
+
+    .line 62
+    invoke-virtual {v7}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 63
+    .line 64
+    .line 65
+    new-instance v8, Ljava/util/ArrayList;
+
+    .line 66
+    .line 67
+    invoke-static {v0, v4}, Lwy;->j1(Ljava/lang/Iterable;I)I
+
+    .line 68
+    .line 69
+    .line 70
+    move-result v2
+
+    .line 71
+    invoke-direct {v8, v2}, Ljava/util/ArrayList;-><init>(I)V
+
+    .line 72
+    .line 73
+    .line 74
+    invoke-interface {v0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    .line 75
+    .line 76
+    .line 77
+    move-result-object v2
+
+    .line 78
+    :goto_0
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 79
+    .line 80
+    .line 81
+    move-result v3
+
+    .line 82
+    if-eqz v3, :cond_1
+
+    .line 83
+    .line 84
+    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 85
+    .line 86
+    .line 87
+    move-result-object v3
+
+    .line 88
+    check-cast v3, Ljava/lang/String;
+
+    .line 89
+    .line 90
+    invoke-virtual {v13}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    .line 91
+    .line 92
+    .line 93
+    move-result-object v9
+
+    .line 94
+    const v10, 0x7f030016
+
+    .line 95
+    .line 96
+    .line 97
+    invoke-virtual {v9, v10}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
+
+    .line 98
+    .line 99
+    .line 100
+    move-result-object v9
+
+    .line 101
+    invoke-virtual {v9}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 102
+    .line 103
+    .line 104
+    sget-object v10, Lsi1;->a:Ljava/util/List;
+
+    .line 105
+    .line 106
+    invoke-interface {v10, v3}, Ljava/util/List;->indexOf(Ljava/lang/Object;)I
+
+    .line 107
+    .line 108
+    .line 109
+    move-result v10
+
+    .line 110
+    if-ltz v10, :cond_0
+
+    .line 111
+    .line 112
+    array-length v11, v9
+
+    .line 113
+    if-ge v10, v11, :cond_0
+
+    .line 114
+    .line 115
+    aget-object v3, v9, v10
+
+    .line 116
+    .line 117
+    :cond_0
+    invoke-virtual {v8, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 118
+    .line 119
+    .line 120
+    goto :goto_0
+
+    .line 121
+    :cond_1
+    invoke-interface {v0, v1}, Ljava/util/List;->indexOf(Ljava/lang/Object;)I
+
+    .line 122
+    .line 123
+    .line 124
+    move-result v1
+
+    .line 125
+    if-gez v1, :cond_2
+
+    .line 126
+    .line 127
+    const/4 v9, 0x0
+
+    .line 128
+    goto :goto_1
+
+    .line 129
+    :cond_2
+    move v9, v1
+
+    .line 130
+    :goto_1
+    new-instance v10, Ljava/util/ArrayList;
+
+    .line 131
+    .line 132
+    invoke-static {v0, v4}, Lwy;->j1(Ljava/lang/Iterable;I)I
+
+    .line 133
+    .line 134
+    .line 135
+    move-result v1
+
+    .line 136
+    invoke-direct {v10, v1}, Ljava/util/ArrayList;-><init>(I)V
+
+    .line 137
+    .line 138
+    .line 139
+    invoke-interface {v0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    .line 140
+    .line 141
+    .line 142
+    move-result-object v1
+
+    .line 143
+    :goto_2
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 144
+    .line 145
+    .line 146
+    move-result v2
+
+    .line 147
+    if-eqz v2, :cond_5
+
+    .line 148
+    .line 149
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 150
+    .line 151
+    .line 152
+    move-result-object v2
+
+    .line 153
+    check-cast v2, Ljava/lang/String;
+
+    .line 154
+    .line 155
+    invoke-virtual {v2}, Ljava/lang/String;->hashCode()I
+
+    .line 156
+    .line 157
+    .line 158
+    move-result v3
+
+    .line 159
+    sparse-switch v3, :sswitch_data_0
+
+    .line 160
+    .line 161
+    .line 162
+    goto :goto_3
+
+    .line 163
+    :sswitch_0
+    const-string v3, "aggressive"
+
+    .line 164
+    .line 165
+    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 166
+    .line 167
+    .line 168
+    move-result v2
+
+    .line 169
+    if-eqz v2, :cond_3
+
+    .line 170
+    .line 171
+    const v2, 0x7f12078b
+
+    .line 172
+    .line 173
+    .line 174
+    goto :goto_4
+
+    .line 175
+    :sswitch_1
+    const-string v3, "human"
+
+    .line 176
+    .line 177
+    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 178
+    .line 179
+    .line 180
+    move-result v2
+
+    .line 181
+    if-eqz v2, :cond_3
+
+    .line 182
+    .line 183
+    const v2, 0x7f12078f
+
+    .line 184
+    .line 185
+    .line 186
+    goto :goto_4
+
+    .line 187
+    :sswitch_2
+    const-string v3, "crazy"
+
+    .line 188
+    .line 189
+    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 190
+    .line 191
+    .line 192
+    move-result v2
+
+    .line 193
+    if-eqz v2, :cond_3
+
+    .line 194
+    .line 195
+    const v2, 0x7f12078c
+
+    .line 196
+    .line 197
+    .line 198
+    goto :goto_4
+
+    .line 199
+    :sswitch_3
+    const-string v3, "trader"
+
+    .line 200
+    .line 201
+    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 202
+    .line 203
+    .line 204
+    move-result v2
+
+    .line 205
+    if-eqz v2, :cond_3
+
+    .line 206
+    .line 207
+    const v2, 0x7f120790
+
+    .line 208
+    .line 209
+    .line 210
+    goto :goto_4
+
+    .line 211
+    :sswitch_4
+    const-string v3, "trapper"
+
+    .line 212
+    .line 213
+    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 214
+    .line 215
+    .line 216
+    move-result v2
+
+    .line 217
+    if-eqz v2, :cond_3
+
+    .line 218
+    .line 219
+    const v2, 0x7f120791
+
+    .line 220
+    .line 221
+    .line 222
+    goto :goto_4
+
+    .line 223
+    :sswitch_5
+    const-string v3, "defensive"
+
+    .line 224
+    .line 225
+    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 226
+    .line 227
+    .line 228
+    move-result v2
+
+    .line 229
+    if-nez v2, :cond_4
+
+    .line 230
+    .line 231
+    :cond_3
+    :goto_3
+    const v2, 0x7f12078d
+
+    .line 232
+    .line 233
+    .line 234
+    goto :goto_4
+
+    .line 235
+    :cond_4
+    const v2, 0x7f12078e
+
+    .line 236
+    .line 237
+    .line 238
+    :goto_4
+    invoke-virtual {v13, v2}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    .line 239
+    .line 240
+    .line 241
+    move-result-object v2
+
+    .line 242
+    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 243
+    .line 244
+    .line 245
+    invoke-virtual {v10, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 246
+    .line 247
+    .line 248
+    goto :goto_2
+
+    .line 249
+    :cond_5
+    new-instance v11, Lpb1;
+
+    .line 250
+    .line 251
+    const/4 v1, 0x1
+
+    .line 252
+    invoke-direct {v11, v0, v13, v1}, Lpb1;-><init>(Ljava/util/List;Lgd1;B)V
+
+    .line 253
+    .line 254
+    .line 255
+    new-instance v12, Lqk;
+
+    .line 256
+    .line 257
+    invoke-direct {v12, v0, v13, v5, v4}, Lqk;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+
+    .line 258
+    .line 259
+    .line 260
+    invoke-static/range {v6 .. v12}, Laa0;->vv(Landroid/content/Context;Ljava/lang/CharSequence;Ljava/util/List;ILjava/util/List;Lsk0;Lsk0;)V
+
+    .line 261
+    .line 262
+    .line 263
+    return-void
+
+    .line 264
+    :pswitch_0
+    iget-object v1, v0, Lra1;->g:Landroid/widget/Spinner;
+
+    .line 265
+    .line 266
+    invoke-virtual {v1}, Landroid/widget/AdapterView;->getSelectedItemPosition()I
+
+    .line 267
+    .line 268
+    .line 269
+    move-result v2
+
+    .line 270
+    if-nez v2, :cond_6
+
+    .line 271
+    .line 272
+    const/4 v2, 0x1
+
+    .line 273
+    goto :goto_5
+
+    .line 274
+    :cond_6
+    const/4 v2, 0x0
+
+    .line 275
+    :goto_5
+    iget-object v3, v0, Lra1;->pp:Lgq1;
+
+    .line 276
+    .line 277
+    iget-object v5, v0, Lra1;->d:Lgd1;
+
+    .line 278
+    .line 279
+    invoke-static {v3, v5, v1}, Lgd1;->j3(Lgq1;Lgd1;Landroid/widget/Spinner;)I
+
+    .line 280
+    .line 281
+    .line 282
+    move-result v6
+
+    .line 283
+    new-instance v20, Lhb1;
+
+    .line 284
+    .line 285
+    iget-object v7, v0, Lra1;->f:Landroid/widget/LinearLayout;
+
+    .line 286
+    .line 287
+    iget-object v8, v0, Lra1;->oo:Landroid/widget/Spinner;
+
+    .line 288
+    .line 289
+    iget-object v9, v0, Lra1;->h:Landroid/view/View;
+
+    .line 290
+    .line 291
+    iget-object v10, v0, Lra1;->ii:Landroid/widget/LinearLayout;
+
+    .line 292
+    .line 293
+    iget-object v11, v0, Lra1;->jj:Ljava/util/LinkedHashMap;
+
+    .line 294
+    .line 295
+    iget-object v12, v0, Lra1;->kk:Landroid/widget/TextView;
+
+    .line 296
+    .line 297
+    iget-object v13, v0, Lra1;->ll:Lcom/google/android/material/switchmaterial/SwitchMaterial;
+
+    .line 298
+    .line 299
+    iget-object v14, v0, Lra1;->mm:Landroid/widget/TextView;
+
+    .line 300
+    .line 301
+    iget-object v15, v0, Lra1;->e:Liq1;
+
+    .line 302
+    .line 303
+    iget-object v0, v0, Lra1;->nn:Lcom/google/android/material/switchmaterial/SwitchMaterial;
+
+    .line 304
+    .line 305
+    move-object/from16 v32, v0
+
+    .line 306
+    .line 307
+    move-object/from16 v33, v1
+
+    .line 308
+    .line 309
+    move-object/from16 v21, v3
+
+    .line 310
+    .line 311
+    move-object/from16 v28, v5
+
+    .line 312
+    .line 313
+    move-object/from16 v22, v7
+
+    .line 314
+    .line 315
+    move-object/from16 v23, v8
+
+    .line 316
+    .line 317
+    move-object/from16 v24, v9
+
+    .line 318
+    .line 319
+    move-object/from16 v25, v10
+
+    .line 320
+    .line 321
+    move-object/from16 v26, v11
+
+    .line 322
+    .line 323
+    move-object/from16 v27, v12
+
+    .line 324
+    .line 325
+    move-object/from16 v29, v13
+
+    .line 326
+    .line 327
+    move-object/from16 v30, v14
+
+    .line 328
+    .line 329
+    move-object/from16 v31, v15
+
+    .line 330
+    .line 331
+    invoke-direct/range {v20 .. v33}, Lhb1;-><init>(Lgq1;Landroid/widget/LinearLayout;Landroid/widget/Spinner;Landroid/view/View;Landroid/widget/LinearLayout;Ljava/util/LinkedHashMap;Landroid/widget/TextView;Lgd1;Lcom/google/android/material/switchmaterial/SwitchMaterial;Landroid/widget/TextView;Liq1;Lcom/google/android/material/switchmaterial/SwitchMaterial;Landroid/widget/Spinner;)V
+
+    .line 332
+    .line 333
+    .line 334
+    move-object/from16 v0, v20
+
+    .line 335
+    .line 336
+    move-object/from16 v1, v28
+
+    .line 337
+    .line 338
+    const/4 v3, 0x3
+
+    .line 339
+    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 340
+    .line 341
+    .line 342
+    move-result-object v3
+
+    .line 343
+    const/4 v5, 0x2
+
+    .line 344
+    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 345
+    .line 346
+    .line 347
+    move-result-object v5
+
+    .line 348
+    if-eqz v2, :cond_7
+
+    .line 349
+    .line 350
+    const/16 v19, 0x1
+
+    .line 351
+    .line 352
+    invoke-static/range {v19 .. v19}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 353
+    .line 354
+    .line 355
+    move-result-object v2
+
+    .line 356
+    filled-new-array {v2, v5, v3}, [Ljava/lang/Integer;
+
+    .line 357
+    .line 358
+    .line 359
+    move-result-object v2
+
+    .line 360
+    invoke-static {v2}, Lvy;->h3([Ljava/lang/Object;)Ljava/util/List;
+
+    .line 361
+    .line 362
+    .line 363
+    move-result-object v2
+
+    .line 364
+    goto :goto_6
+
+    .line 365
+    :cond_7
+    filled-new-array {v5, v3}, [Ljava/lang/Integer;
+
+    .line 366
+    .line 367
+    .line 368
+    move-result-object v2
+
+    .line 369
+    invoke-static {v2}, Lvy;->h3([Ljava/lang/Object;)Ljava/util/List;
+
+    .line 370
+    .line 371
+    .line 372
+    move-result-object v2
+
+    .line 373
+    :goto_6
+    iget-object v7, v1, Lgd1;->a:Lm4;
+
+    .line 374
+    .line 375
+    const v3, 0x7f120515
+
+    .line 376
+    .line 377
+    .line 378
+    invoke-virtual {v1, v3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    .line 379
+    .line 380
+    .line 381
+    move-result-object v8
+
+    .line 382
+    invoke-virtual {v8}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 383
+    .line 384
+    .line 385
+    new-instance v9, Ljava/util/ArrayList;
+
+    .line 386
+    .line 387
+    invoke-static {v2, v4}, Lwy;->j1(Ljava/lang/Iterable;I)I
+
+    .line 388
+    .line 389
+    .line 390
+    move-result v3
+
+    .line 391
+    invoke-direct {v9, v3}, Ljava/util/ArrayList;-><init>(I)V
+
+    .line 392
+    .line 393
+    .line 394
+    invoke-interface {v2}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    .line 395
+    .line 396
+    .line 397
+    move-result-object v3
+
+    .line 398
+    :goto_7
+    invoke-interface {v3}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 399
+    .line 400
+    .line 401
+    move-result v4
+
+    .line 402
+    if-eqz v4, :cond_9
+
+    .line 403
+    .line 404
+    invoke-interface {v3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 405
+    .line 406
+    .line 407
+    move-result-object v4
+
+    .line 408
+    check-cast v4, Ljava/lang/Number;
+
+    .line 409
+    .line 410
+    invoke-virtual {v4}, Ljava/lang/Number;->intValue()I
+
+    .line 411
+    .line 412
+    .line 413
+    move-result v4
+
+    .line 414
+    invoke-virtual {v1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    .line 415
+    .line 416
+    .line 417
+    move-result-object v5
+
+    .line 418
+    const v10, 0x7f030017
+
+    .line 419
+    .line 420
+    .line 421
+    invoke-virtual {v5, v10}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
+
+    .line 422
+    .line 423
+    .line 424
+    move-result-object v5
+
+    .line 425
+    invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 426
+    .line 427
+    .line 428
+    if-ltz v4, :cond_8
+
+    .line 429
+    .line 430
+    array-length v10, v5
+
+    .line 431
+    if-ge v4, v10, :cond_8
+
+    .line 432
+    .line 433
+    aget-object v4, v5, v4
+
+    .line 434
+    .line 435
+    goto :goto_8
+
+    .line 436
+    :cond_8
+    const-string v4, ""
+
+    .line 437
+    .line 438
+    :goto_8
+    invoke-virtual {v9, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 439
+    .line 440
+    .line 441
+    goto :goto_7
+
+    .line 442
+    :cond_9
+    invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 443
+    .line 444
+    .line 445
+    move-result-object v3
+
+    .line 446
+    invoke-interface {v2, v3}, Ljava/util/List;->indexOf(Ljava/lang/Object;)I
+
+    .line 447
+    .line 448
+    .line 449
+    move-result v3
+
+    .line 450
+    if-gez v3, :cond_a
+
+    .line 451
+    .line 452
+    const/4 v10, 0x0
+
+    .line 453
+    goto :goto_9
+
+    .line 454
+    :cond_a
+    move v10, v3
+
+    .line 455
+    :goto_9
+    new-instance v11, Lpb1;
+
+    .line 456
+    .line 457
+    const/4 v3, 0x0
+
+    .line 458
+    invoke-direct {v11, v2, v1, v3}, Lpb1;-><init>(Ljava/util/List;Lgd1;B)V
+
+    .line 459
+    .line 460
+    .line 461
+    new-instance v12, Lqk;
+
+    .line 462
+    .line 463
+    const/16 v3, 0x9
+
+    .line 464
+    .line 465
+    invoke-direct {v12, v2, v1, v0, v3}, Lqk;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+
+    .line 466
+    .line 467
+    .line 468
+    const/16 v13, 0x10
+
+    .line 469
+    .line 470
+    invoke-static/range {v7 .. v13}, Laa0;->ww(Landroid/content/Context;Ljava/lang/CharSequence;Ljava/util/List;ILsk0;Lsk0;I)V
+
+    .line 471
+    .line 472
+    .line 473
+    return-void
+
+    .line 474
+    nop
+
+    .line 475
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_1
         :pswitch_0
     .end packed-switch
+
+    .line 476
+    .line 477
+    .line 478
+    .line 479
+    .line 480
+    .line 481
+    :sswitch_data_0
+    .sparse-switch
+        -0x5314e40d -> :sswitch_5
+        -0x3f992d30 -> :sswitch_4
+        -0x3399c472 -> :sswitch_3
+        0x5a86491 -> :sswitch_2
+        0x5f0612d -> :sswitch_1
+        0x445fdc04 -> :sswitch_0
+    .end sparse-switch
 .end method

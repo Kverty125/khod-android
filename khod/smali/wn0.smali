@@ -1,61 +1,47 @@
 .class public final Lwn0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 1
+# instance fields
+.field public final a:[I
+
+.field public final b:I
+
+.field public final c:I
+
+
+# direct methods
+.method public constructor <init>([III[F)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
-    if-ne p0, p1, :cond_0
-
     .line 3
     .line 4
-    return v0
+    invoke-virtual {p4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 5
-    :cond_0
-    instance-of p0, p1, Lwn0;
-
     .line 6
     .line 7
-    if-nez p0, :cond_1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 8
     .line 9
-    const/4 p0, 0x0
-
     .line 10
-    return p0
+    iput-object p1, p0, Lwn0;->a:[I
 
     .line 11
-    :cond_1
-    return v0
-.end method
+    .line 12
+    iput p2, p0, Lwn0;->b:I
 
-.method public final hashCode()I
-    .locals 0
+    .line 13
+    .line 14
+    iput p3, p0, Lwn0;->c:I
 
-    .line 1
-    const p0, -0x63f989f2
-
-    .line 2
-    .line 3
-    .line 4
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 0
-
-    .line 1
-    const-string p0, "GroupLimits(pixelLevel=40, pixel=0.025, minArea=12.0, iouMin=0.8, parEqual=0.3, parCross=0.5, moldPairs=true, pwFirm=0.8, minColor=25.0)"
-
-    .line 2
-    .line 3
-    return-object p0
+    .line 15
+    .line 16
+    return-void
 .end method

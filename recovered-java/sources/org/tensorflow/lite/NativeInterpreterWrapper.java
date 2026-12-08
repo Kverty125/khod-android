@@ -1,8 +1,8 @@
 package org.tensorflow.lite;
 
-import defpackage.m40;
-import defpackage.uj0;
-import defpackage.wq0;
+import defpackage.n40;
+import defpackage.vj0;
+import defpackage.xq0;
 import java.io.IOException;
 import java.lang.reflect.InvocationTargetException;
 import java.nio.Buffer;
@@ -18,7 +18,7 @@ import java.util.List;
 import java.util.Map;
 import org.tensorflow.lite.nnapi.NnApiDelegateImpl;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 abstract class NativeInterpreterWrapper implements AutoCloseable {
     public long c;
@@ -32,7 +32,7 @@ abstract class NativeInterpreterWrapper implements AutoCloseable {
     public final ArrayList jj;
     public final ArrayList kk;
 
-    public NativeInterpreterWrapper(ByteBuffer byteBuffer, wq0 wq0Var) {
+    public NativeInterpreterWrapper(ByteBuffer byteBuffer, xq0 xq0Var) {
         int i = 0;
         this.ii = false;
         ArrayList arrayList = new ArrayList();
@@ -40,17 +40,17 @@ abstract class NativeInterpreterWrapper implements AutoCloseable {
         this.kk = new ArrayList();
         TensorFlowLite.a();
         if (!(byteBuffer instanceof MappedByteBuffer) && (!byteBuffer.isDirect() || byteBuffer.order() != ByteOrder.nativeOrder())) {
-            m40.qq("Model ByteBuffer should be either a MappedByteBuffer of the model file, or a direct ByteBuffer using ByteOrder.nativeOrder() which contains bytes of model content.");
+            n40.qq("Model ByteBuffer should be either a MappedByteBuffer of the model file, or a direct ByteBuffer using ByteOrder.nativeOrder() which contains bytes of model content.");
             throw null;
         }
         this.f = byteBuffer;
         long jCreateErrorReporter = createErrorReporter(512);
         long jCreateModelWithBuffer = createModelWithBuffer(this.f, jCreateErrorReporter);
-        ArrayList arrayList2 = wq0Var.a;
+        ArrayList arrayList2 = xq0Var.a;
         this.c = jCreateErrorReporter;
         this.e = jCreateModelWithBuffer;
         ArrayList arrayList3 = new ArrayList();
-        long jCreateInterpreter = createInterpreter(jCreateModelWithBuffer, jCreateErrorReporter, wq0Var.c, true, false, arrayList3);
+        long jCreateInterpreter = createInterpreter(jCreateModelWithBuffer, jCreateErrorReporter, xq0Var.c, true, false, arrayList3);
         this.d = jCreateInterpreter;
         if (hasUnresolvedFlexOp(jCreateInterpreter)) {
             List listUnmodifiableList = Collections.unmodifiableList(arrayList2);
@@ -69,10 +69,10 @@ abstract class NativeInterpreterWrapper implements AutoCloseable {
         while (it2.hasNext()) {
             arrayList.add((NnApiDelegateImpl) it2.next());
         }
-        Iterator it3 = Collections.unmodifiableList(wq0Var.b).iterator();
+        Iterator it3 = Collections.unmodifiableList(xq0Var.b).iterator();
         if (it3.hasNext()) {
             it3.next().getClass();
-            m40.a();
+            n40.a();
             throw null;
         }
         new InterpreterFactoryImpl();
@@ -92,7 +92,7 @@ abstract class NativeInterpreterWrapper implements AutoCloseable {
         }
         if (!arrayList3.isEmpty()) {
             delete(0L, 0L, this.d);
-            this.d = createInterpreter(jCreateModelWithBuffer, jCreateErrorReporter, wq0Var.c, true, false, arrayList3);
+            this.d = createInterpreter(jCreateModelWithBuffer, jCreateErrorReporter, xq0Var.c, true, false, arrayList3);
         }
         this.g = new TensorImpl[getInputCount(this.d)];
         this.h = new TensorImpl[getOutputCount(this.d)];
@@ -203,7 +203,7 @@ abstract class NativeInterpreterWrapper implements AutoCloseable {
                 return tensorImplJj;
             }
         }
-        m40.qq(uj0.nn("Invalid input Tensor index: ", i));
+        n40.qq(vj0.nn("Invalid input Tensor index: ", i));
         return null;
     }
 
@@ -221,7 +221,7 @@ abstract class NativeInterpreterWrapper implements AutoCloseable {
                 return tensorImplJj;
             }
         }
-        m40.qq(uj0.nn("Invalid output Tensor index: ", i));
+        n40.qq(vj0.nn("Invalid output Tensor index: ", i));
         return null;
     }
 
@@ -242,7 +242,7 @@ abstract class NativeInterpreterWrapper implements AutoCloseable {
     public final void ll(Object[] objArr, HashMap map) {
         this.inferenceDurationNanoseconds = -1L;
         if (objArr.length == 0) {
-            m40.qq("Input error: Inputs should not be null or empty.");
+            n40.qq("Input error: Inputs should not be null or empty.");
             return;
         }
         for (int i = 0; i < objArr.length; i++) {

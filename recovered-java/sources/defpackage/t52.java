@@ -1,47 +1,47 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX WARN: Enum visitor error
+jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r0v1 t52[], still in use, count: 1, list:
+  (r0v1 t52[]) from 0x003e: INVOKE (r0v1 t52[]) STATIC call: s40.qq(java.lang.Enum[]):id0 A[MD:(java.lang.Enum[]):id0 (m)] (LINE:63)
+	at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
+	at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
+	at jadx.core.utils.InsnRemover.lambda$unbindInsns$1(InsnRemover.java:101)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at jadx.core.utils.InsnRemover.unbindInsns(InsnRemover.java:100)
+	at jadx.core.utils.InsnRemover.removeAllAndUnbind(InsnRemover.java:257)
+	at jadx.core.dex.visitors.EnumVisitor.convertToEnum(EnumVisitor.java:187)
+	at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:102)
+ */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class t52 {
-    public final r40 a;
-    public final r40 b;
-    public final yq0 c;
-    public final u52 d;
+    SCAN("scan", 1, false),
+    REVIEW("review", 1, false),
+    ANSWER("answer", 1, true),
+    HINT("hint", 3, true);
 
-    public /* synthetic */ t52(e80 e80Var, e80 e80Var2, p00 p00Var, int i) {
-        this((i & 1) != 0 ? null : e80Var, (i & 2) != 0 ? null : e80Var2, (i & 4) != 0 ? null : p00Var, (u52) null);
+    public final String c;
+    public final byte d;
+    public final boolean e;
+
+    static {
+        s40.qq(t52VarArr);
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof t52)) {
-            return false;
-        }
-        t52 t52Var = (t52) obj;
-        return yq0.a(this.a, t52Var.a) && yq0.a(this.b, t52Var.b) && yq0.a(this.c, t52Var.c) && yq0.a(this.d, t52Var.d);
+    /* JADX WARN: Multi-variable type inference failed */
+    public t52(String str, int i, boolean z) {
+        super(str, i);
+        this.c = str;
+        this.d = i;
+        this.e = z;
     }
 
-    public final int hashCode() {
-        r40 r40Var = this.a;
-        int iHashCode = (r40Var == null ? 0 : r40Var.hashCode()) * 31;
-        r40 r40Var2 = this.b;
-        int iHashCode2 = (iHashCode + (r40Var2 == null ? 0 : r40Var2.hashCode())) * 31;
-        yq0 yq0Var = this.c;
-        int iHashCode3 = (iHashCode2 + (yq0Var == null ? 0 : yq0Var.hashCode())) * 31;
-        u52 u52Var = this.d;
-        return iHashCode3 + (u52Var != null ? u52Var.hashCode() : 0);
+    public static t52 valueOf(String str) {
+        return (t52) Enum.valueOf(t52.class, str);
     }
 
-    public final String toString() {
-        return "TeacherEvidence(answer=" + this.a + ", alternative=" + this.b + ", consequence=" + this.c + ", facts=" + this.d + ")";
-    }
-
-    public t52(r40 r40Var, r40 r40Var2, yq0 yq0Var, u52 u52Var) {
-        this.a = r40Var;
-        this.b = r40Var2;
-        this.c = yq0Var;
-        this.d = u52Var;
+    public static t52[] values() {
+        return (t52[]) jj.clone();
     }
 }

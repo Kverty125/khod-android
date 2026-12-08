@@ -1,32 +1,52 @@
 package defpackage;
 
-import android.os.Build;
-import android.window.BackEvent;
+import android.util.Base64;
+import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class dc {
-    public final float a;
-    public final float b;
-    public final float c;
-    public final int d;
-    public final long e;
+    public final String a;
+    public final byte[] b;
+    public final ul1 c;
 
-    public dc(BackEvent backEvent) {
-        backEvent.getClass();
-        float fKk = f2.kk(backEvent);
-        float fLl = f2.ll(backEvent);
-        float fH = f2.h(backEvent);
-        int iJj = f2.jj(backEvent);
-        long jA = Build.VERSION.SDK_INT >= 36 ? z3.a(backEvent) : 0L;
-        this.a = fKk;
-        this.b = fLl;
-        this.c = fH;
-        this.d = iJj;
-        this.e = jA;
+    public dc(String str, byte[] bArr, ul1 ul1Var) {
+        this.a = str;
+        this.b = bArr;
+        this.c = ul1Var;
+    }
+
+    public static ji2 a() {
+        ji2 ji2Var = new ji2((byte) 4, false);
+        ji2Var.f = ul1.c;
+        return ji2Var;
+    }
+
+    public final boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (obj instanceof dc) {
+            dc dcVar = (dc) obj;
+            if (this.a.equals(dcVar.a) && Arrays.equals(this.b, dcVar.b) && this.c.equals(dcVar.c)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    public final int hashCode() {
+        return ((((this.a.hashCode() ^ 1000003) * 1000003) ^ Arrays.hashCode(this.b)) * 1000003) ^ this.c.hashCode();
     }
 
     public final String toString() {
-        return "BackEventCompat{touchX=" + this.a + ", touchY=" + this.b + ", progress=" + this.c + ", swipeEdge=" + this.d + ", frameTimeMillis=" + this.e + '}';
+        byte[] bArr = this.b;
+        String strEncodeToString = bArr == null ? "" : Base64.encodeToString(bArr, 2);
+        StringBuilder sb = new StringBuilder("TransportContext(");
+        sb.append(this.a);
+        sb.append(", ");
+        sb.append(this.c);
+        sb.append(", ");
+        return ty1.pp(sb, strEncodeToString, ")");
     }
 }

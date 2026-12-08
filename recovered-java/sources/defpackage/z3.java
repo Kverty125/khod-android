@@ -1,12 +1,15 @@
 package defpackage;
 
-import android.window.BackEvent;
+import android.app.Application;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class z3 {
-    public static long a(BackEvent backEvent) {
-        backEvent.getClass();
-        return backEvent.getFrameTimeMillis();
+public final class z3 {
+    public static final z3 a = new z3();
+
+    public final String a() {
+        String processName = Application.getProcessName();
+        processName.getClass();
+        return processName;
     }
 }

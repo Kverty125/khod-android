@@ -1,20 +1,17 @@
 .class public final Lta0;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Landroid/text/InputFilter;
+.super Lka0;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final a:Landroid/widget/TextView;
+.field public final a:Ljava/lang/ref/WeakReference;
 
-.field public b:Lsa0;
+.field public final b:Ljava/lang/ref/WeakReference;
 
 
 # direct methods
-.method public constructor <init>(Landroid/widget/TextView;)V
-    .locals 0
+.method public constructor <init>(Landroid/widget/TextView;Lua0;)V
+    .locals 1
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -22,206 +19,259 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lta0;->a:Landroid/widget/TextView;
+    new-instance v0, Ljava/lang/ref/WeakReference;
 
     .line 5
     .line 6
+    invoke-direct {v0, p1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
+
+    .line 7
+    .line 8
+    .line 9
+    iput-object v0, p0, Lta0;->a:Ljava/lang/ref/WeakReference;
+
+    .line 10
+    .line 11
+    new-instance p1, Ljava/lang/ref/WeakReference;
+
+    .line 12
+    .line 13
+    invoke-direct {p1, p2}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
+
+    .line 14
+    .line 15
+    .line 16
+    iput-object p1, p0, Lta0;->b:Ljava/lang/ref/WeakReference;
+
+    .line 17
+    .line 18
     return-void
 .end method
 
 
 # virtual methods
-.method public final filter(Ljava/lang/CharSequence;IILandroid/text/Spanned;II)Ljava/lang/CharSequence;
-    .locals 3
+.method public final b()V
+    .locals 5
 
     .line 1
-    iget-object v0, p0, Lta0;->a:Landroid/widget/TextView;
+    iget-object v0, p0, Lta0;->a:Ljava/lang/ref/WeakReference;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Landroid/view/View;->isInEditMode()Z
+    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
 
     .line 4
     .line 5
     .line 6
-    move-result v1
+    move-result-object v0
 
     .line 7
-    if-nez v1, :cond_4
+    check-cast v0, Landroid/widget/TextView;
 
     .line 8
     .line 9
-    invoke-static {}, Lma0;->a()Lma0;
+    iget-object p0, p0, Lta0;->b:Ljava/lang/ref/WeakReference;
 
     .line 10
     .line 11
+    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
     .line 12
-    move-result-object v1
-
     .line 13
-    invoke-virtual {v1}, Lma0;->b()I
-
     .line 14
-    .line 15
-    .line 16
-    move-result v1
+    move-result-object p0
 
+    .line 15
+    check-cast p0, Landroid/text/InputFilter;
+
+    .line 16
     .line 17
-    if-eqz v1, :cond_5
+    if-eqz p0, :cond_4
 
     .line 18
     .line 19
-    const/4 v2, 0x1
+    if-eqz v0, :cond_4
 
     .line 20
-    if-eq v1, v2, :cond_0
-
     .line 21
+    invoke-virtual {v0}, Landroid/widget/TextView;->getFilters()[Landroid/text/InputFilter;
+
     .line 22
-    const/4 p2, 0x3
-
     .line 23
-    if-eq v1, p2, :cond_5
-
     .line 24
+    move-result-object v1
+
     .line 25
-    goto :goto_0
+    if-eqz v1, :cond_4
 
     .line 26
-    :cond_0
-    if-nez p6, :cond_1
-
     .line 27
+    const/4 v2, 0x0
+
     .line 28
-    if-nez p5, :cond_1
+    move v3, v2
 
     .line 29
+    :goto_0
+    array-length v4, v1
+
     .line 30
-    invoke-interface {p4}, Ljava/lang/CharSequence;->length()I
+    if-ge v3, v4, :cond_4
 
     .line 31
     .line 32
-    .line 33
-    move-result p0
+    aget-object v4, v1, v3
 
+    .line 33
     .line 34
-    if-nez p0, :cond_1
+    if-ne v4, p0, :cond_3
 
     .line 35
     .line 36
-    invoke-virtual {v0}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
+    invoke-virtual {v0}, Landroid/view/View;->isAttachedToWindow()Z
 
     .line 37
     .line 38
     .line 39
-    move-result-object p0
+    move-result p0
 
     .line 40
-    if-eq p1, p0, :cond_4
+    if-eqz p0, :cond_4
 
     .line 41
     .line 42
-    :cond_1
-    if-eqz p1, :cond_4
+    invoke-virtual {v0}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
 
     .line 43
     .line 44
-    if-nez p2, :cond_2
-
     .line 45
+    move-result-object p0
+
     .line 46
-    invoke-interface {p1}, Ljava/lang/CharSequence;->length()I
+    invoke-static {}, Lna0;->a()Lna0;
 
     .line 47
     .line 48
     .line 49
-    move-result p0
+    move-result-object v1
 
     .line 50
-    if-eq p3, p0, :cond_3
+    if-nez p0, :cond_0
 
     .line 51
     .line 52
-    :cond_2
-    invoke-interface {p1, p2, p3}, Ljava/lang/CharSequence;->subSequence(II)Ljava/lang/CharSequence;
+    move v3, v2
 
     .line 53
+    goto :goto_1
+
     .line 54
+    :cond_0
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 55
-    move-result-object p1
-
     .line 56
-    :cond_3
-    invoke-static {}, Lma0;->a()Lma0;
-
     .line 57
+    invoke-interface {p0}, Ljava/lang/CharSequence;->length()I
+
     .line 58
     .line 59
-    move-result-object p0
-
     .line 60
-    invoke-interface {p1}, Ljava/lang/CharSequence;->length()I
+    move-result v3
 
     .line 61
+    :goto_1
+    invoke-virtual {v1, p0, v2, v3}, Lna0;->e(Ljava/lang/CharSequence;II)Ljava/lang/CharSequence;
+
     .line 62
     .line 63
-    move-result p2
-
     .line 64
-    const/4 p3, 0x0
+    move-result-object v1
 
     .line 65
-    invoke-virtual {p0, p1, p3, p2}, Lma0;->e(Ljava/lang/CharSequence;II)Ljava/lang/CharSequence;
+    if-eq p0, v1, :cond_4
 
     .line 66
     .line 67
+    invoke-static {v1}, Landroid/text/Selection;->getSelectionStart(Ljava/lang/CharSequence;)I
+
     .line 68
-    move-result-object p0
-
     .line 69
-    return-object p0
-
     .line 70
-    :cond_4
-    :goto_0
-    return-object p1
+    move-result p0
 
     .line 71
-    :cond_5
-    invoke-static {}, Lma0;->a()Lma0;
+    invoke-static {v1}, Landroid/text/Selection;->getSelectionEnd(Ljava/lang/CharSequence;)I
 
     .line 72
     .line 73
     .line 74
-    move-result-object p2
+    move-result v2
 
     .line 75
-    iget-object p3, p0, Lta0;->b:Lsa0;
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     .line 76
     .line 77
-    if-nez p3, :cond_6
-
     .line 78
+    instance-of v0, v1, Landroid/text/Spannable;
+
     .line 79
-    new-instance p3, Lsa0;
-
     .line 80
-    .line 81
-    invoke-direct {p3, v0, p0}, Lsa0;-><init>(Landroid/widget/TextView;Lta0;)V
+    if-eqz v0, :cond_4
 
+    .line 81
     .line 82
+    check-cast v1, Landroid/text/Spannable;
+
     .line 83
     .line 84
-    iput-object p3, p0, Lta0;->b:Lsa0;
+    if-ltz p0, :cond_2
 
     .line 85
     .line 86
-    :cond_6
-    invoke-virtual {p2, p3}, Lma0;->f(Lja0;)V
+    if-ltz v2, :cond_1
 
     .line 87
     .line 88
+    invoke-static {v1, p0, v2}, Landroid/text/Selection;->setSelection(Landroid/text/Spannable;II)V
+
     .line 89
-    return-object p1
+    .line 90
+    .line 91
+    return-void
+
+    .line 92
+    :cond_1
+    invoke-static {v1, p0}, Landroid/text/Selection;->setSelection(Landroid/text/Spannable;I)V
+
+    .line 93
+    .line 94
+    .line 95
+    return-void
+
+    .line 96
+    :cond_2
+    if-ltz v2, :cond_4
+
+    .line 97
+    .line 98
+    invoke-static {v1, v2}, Landroid/text/Selection;->setSelection(Landroid/text/Spannable;I)V
+
+    .line 99
+    .line 100
+    .line 101
+    return-void
+
+    .line 102
+    :cond_3
+    add-int/lit8 v3, v3, 0x1
+
+    .line 103
+    .line 104
+    goto :goto_0
+
+    .line 105
+    :cond_4
+    return-void
 .end method

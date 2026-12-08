@@ -1,77 +1,66 @@
 package defpackage;
 
-import java.util.ArrayList;
-import java.util.LinkedHashMap;
-import java.util.List;
-import java.util.Set;
-import java.util.TreeMap;
+import android.content.Context;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class oe0 extends f32 implements vk0 {
-    public final /* synthetic */ re0 g;
-    public final /* synthetic */ long h;
+public final class oe0 extends v32 implements wk0 {
+    public final /* synthetic */ byte g;
+    public final /* synthetic */ Context h;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public oe0(re0 re0Var, long j, s10 s10Var) {
-        super(2, s10Var);
-        this.g = re0Var;
-        this.h = j;
+    public /* synthetic */ oe0(Context context, t10 t10Var, byte b) {
+        super(2, t10Var);
+        this.g = b;
+        this.h = context;
     }
 
-    @Override // defpackage.vk0
+    @Override // defpackage.wk0
     public final Object g(Object obj, Object obj2) {
-        return ((oe0) jj((s10) obj2, (v20) obj)).kk(zb2.a);
+        byte b = this.g;
+        qc2 qc2Var = qc2.a;
+        w20 w20Var = (w20) obj;
+        t10 t10Var = (t10) obj2;
+        switch (b) {
+            case 0:
+                ((oe0) jj(t10Var, w20Var)).kk(qc2Var);
+                break;
+            default:
+                ((oe0) jj(t10Var, w20Var)).kk(qc2Var);
+                break;
+        }
+        return qc2Var;
     }
 
-    @Override // defpackage.gd
-    public final s10 jj(s10 s10Var, Object obj) {
-        return new oe0(this.g, this.h, s10Var);
+    @Override // defpackage.id
+    public final t10 jj(t10 t10Var, Object obj) {
+        byte b = this.g;
+        Context context = this.h;
+        switch (b) {
+            case 0:
+                return new oe0(context, t10Var, (byte) 0);
+            default:
+                return new oe0(context, t10Var, (byte) 1);
+        }
     }
 
-    @Override // defpackage.gd
+    @Override // defpackage.id
     public final Object kk(Object obj) {
-        Integer numA;
-        int iIntValue;
-        int i;
-        jk2.h3(obj);
-        List list = (List) ((ym1) this.g.b2.a()).b.a();
-        ArrayList arrayList = new ArrayList();
-        for (Object obj2 : list) {
-            xm1 xm1Var = (xm1) obj2;
-            if (xm1Var.e.contains("daily") && (numA = xm1Var.a()) != null && 1 <= (iIntValue = numA.intValue()) && iIntValue < 6 && 1000 <= (i = xm1Var.d) && i < 2001) {
-                arrayList.add(obj2);
-            }
+        byte b = this.g;
+        qc2 qc2Var = qc2.a;
+        Context context = this.h;
+        switch (b) {
+            case 0:
+                dl2.h3(obj);
+                wq1 wq1Var = od2.ww;
+                od2.ww.oo(context, null).e.c();
+                break;
+            default:
+                dl2.h3(obj);
+                wq1 wq1Var2 = od2.ww;
+                od2.ww.oo(context, null).e.c();
+                break;
         }
-        LinkedHashMap linkedHashMap = new LinkedHashMap();
-        int size = arrayList.size();
-        int i2 = 0;
-        while (i2 < size) {
-            Object obj3 = arrayList.get(i2);
-            i2++;
-            Integer numA2 = ((xm1) obj3).a();
-            numA2.getClass();
-            Object arrayList2 = linkedHashMap.get(numA2);
-            if (arrayList2 == null) {
-                arrayList2 = new ArrayList();
-                linkedHashMap.put(numA2, arrayList2);
-            }
-            ((List) arrayList2).add(obj3);
-        }
-        TreeMap treeMap = new TreeMap(linkedHashMap);
-        if (treeMap.isEmpty()) {
-            return null;
-        }
-        Set setKeySet = treeMap.keySet();
-        setKeySet.getClass();
-        List listK = ty.K(setKeySet);
-        long size2 = listK.size();
-        long j = this.h;
-        Object objG2 = x01.g2(treeMap, listK.get((int) Math.floorMod(j, size2)));
-        objG2.getClass();
-        List listB = ty.B((Iterable) objG2, new yc1((byte) 14));
-        long j2 = (j * (-7046029254386353131L)) + 2685821657736338717L;
-        long j3 = (j2 ^ (j2 >>> 33)) * (-49064778989728563L);
-        return (xm1) listB.get((int) Math.floorMod(j3 ^ (j3 >>> 29), listB.size()));
+        return qc2Var;
     }
 }

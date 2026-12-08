@@ -1,44 +1,25 @@
-.class public abstract Lbm2;
+.class public final Lbm2;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# static fields
-.field public static final a:I
+# instance fields
+.field public final synthetic a:Lqn0;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>(Lqn0;)V
+    .locals 0
 
     .line 1
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const/16 v1, 0x1f
-
     .line 4
+    iput-object p1, p0, Lbm2;->a:Lqn0;
+
     .line 5
-    if-lt v0, v1, :cond_0
-
     .line 6
-    .line 7
-    const/high16 v0, 0x2000000
-
-    .line 8
-    .line 9
-    goto :goto_0
-
-    .line 10
-    :cond_0
-    const/4 v0, 0x0
-
-    .line 11
-    :goto_0
-    sput v0, Lbm2;->a:I
-
-    .line 12
-    .line 13
     return-void
 .end method

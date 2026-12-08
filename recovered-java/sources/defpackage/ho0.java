@@ -1,56 +1,70 @@
 package defpackage;
 
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+import android.graphics.Bitmap;
 import android.view.View;
 import android.view.ViewGroup;
-import android.view.ViewPropertyAnimator;
+import android.view.ViewParent;
+import com.google.android.material.behavior.HideBottomViewOnScrollBehavior;
+import com.google.android.material.behavior.HideViewOnScrollBehavior;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ho0 extends r40 {
-    public final /* synthetic */ byte e;
+public final class ho0 extends AnimatorListenerAdapter {
+    public final /* synthetic */ byte a;
+    public final /* synthetic */ View b;
+    public final /* synthetic */ Object c;
 
-    @Override // defpackage.r40
-    public final int a2(View view, ViewGroup.MarginLayoutParams marginLayoutParams) {
-        int measuredHeight;
-        int i;
-        switch (this.e) {
-            case 0:
-                measuredHeight = view.getMeasuredHeight();
-                i = marginLayoutParams.bottomMargin;
-                break;
-            case 1:
-                measuredHeight = view.getMeasuredWidth();
-                i = marginLayoutParams.leftMargin;
-                break;
-            default:
-                measuredHeight = view.getMeasuredWidth();
-                i = marginLayoutParams.rightMargin;
-                break;
-        }
-        return measuredHeight + i;
+    public ho0(l82 l82Var, Bitmap bitmap) {
+        this.a = (byte) 2;
+        this.b = l82Var;
+        this.c = bitmap;
     }
 
-    @Override // defpackage.r40
-    public final int b0() {
-        switch (this.e) {
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        byte b = this.a;
+        View view = this.b;
+        Object obj = this.c;
+        switch (b) {
             case 0:
-                return 1;
+                HideBottomViewOnScrollBehavior hideBottomViewOnScrollBehavior = (HideBottomViewOnScrollBehavior) obj;
+                hideBottomViewOnScrollBehavior.kk = null;
+                if (hideBottomViewOnScrollBehavior.jj == 1 && view.getVisibility() == 0) {
+                    view.setVisibility(4);
+                    break;
+                }
+                break;
             case 1:
-                return 2;
+                HideViewOnScrollBehavior hideViewOnScrollBehavior = (HideViewOnScrollBehavior) obj;
+                hideViewOnScrollBehavior.kk = null;
+                if (hideViewOnScrollBehavior.jj == 1 && view.getVisibility() == 0) {
+                    view.setVisibility(4);
+                    break;
+                }
+                break;
+            case 2:
+                animator.getClass();
+                l82 l82Var = (l82) view;
+                ViewParent parent = l82Var.getParent();
+                ViewGroup viewGroup = parent instanceof ViewGroup ? (ViewGroup) parent : null;
+                if (viewGroup != null) {
+                    viewGroup.removeView(l82Var);
+                }
+                ((Bitmap) obj).recycle();
+                break;
             default:
-                return 0;
+                ah2 ah2Var = (ah2) obj;
+                ah2Var.a.e(1.0f);
+                wg2.f(view, ah2Var);
+                break;
         }
     }
 
-    @Override // defpackage.r40
-    public final ViewPropertyAnimator b1(View view, int i) {
-        switch (this.e) {
-            case 0:
-                return view.animate().translationY(i);
-            case 1:
-                return view.animate().translationX(-i);
-            default:
-                return view.animate().translationX(i);
-        }
+    public /* synthetic */ ho0(byte b, View view, Object obj) {
+        this.a = b;
+        this.c = obj;
+        this.b = view;
     }
 }

@@ -1,6 +1,6 @@
 .class public final Lcom/chess/assistant/ReminderBootReceiver;
 .super Landroid/content/BroadcastReceiver;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # direct methods
@@ -78,7 +78,7 @@
     .line 29
     :cond_0
     :try_start_0
-    invoke-static {p1}, Lrn0;->is(Landroid/content/Context;)V
+    invoke-static {p1}, Lsn0;->be(Landroid/content/Context;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -95,7 +95,7 @@
     move-result-wide v0
 
     .line 36
-    invoke-static {p1, v0, v1}, Lks1;->o(Landroid/content/Context;J)V
+    invoke-static {p1, v0, v1}, Lqs1;->o(Landroid/content/Context;J)V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 

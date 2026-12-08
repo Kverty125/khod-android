@@ -1,0 +1,36 @@
+{
+  "base_version": "2.3.1 (91)",
+  "khod_version": "1.2.0 (5)",
+  "entitlement": {
+    "class": "x22",
+    "methods": [
+      "d()Z",
+      "e()Z",
+      "c()Z"
+    ],
+    "evidence": [
+      "premiumPurchaseData/premiumPurchaseSignature/premiumPurchaseToken/premiumRefreshedAt strings",
+      "e() calls d() then checks signed entitlement/refusedAt",
+      "MainActivity and CaptureService call x22.e()"
+    ]
+  },
+  "billing": {
+    "class": "zf",
+    "connect": "ss(Z)V",
+    "queries": [
+      "ii(Lu10;)Ljava/lang/Object;",
+      "pp(Lu10;)Ljava/lang/Object;"
+    ],
+    "refresh": "nn(ZJLu10;)Ljava/lang/Object;",
+    "callback": "Lsk0;->h(Ljava/lang/Object;)Ljava/lang/Object;",
+    "result": "Lxe;-><init>(ZLye;)V",
+    "active_enum": "Lye;->c:Lye; (ACTIVE)"
+  },
+  "purchase_ui": "MainActivity.k0(Ljava/lang/String;Ljava/util/List;Z)V",
+  "forced_update": "li0.a()V (compares minimum version with 91, creates mandatory update dialog)",
+  "overlay_classes": [
+    "z10",
+    "h00"
+  ],
+  "crop_constructor": "Lkg1;-><init>(IILjava/lang/String;ZZLsk0;)V; rb.ov.crop; selected register v22"
+}

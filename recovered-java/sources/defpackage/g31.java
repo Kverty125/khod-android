@@ -1,90 +1,82 @@
 package defpackage;
 
 import android.content.Context;
-import android.graphics.drawable.Drawable;
-import android.view.KeyEvent;
-import android.view.MotionEvent;
+import android.graphics.Rect;
+import android.view.MenuItem;
+import android.view.View;
+import android.widget.AdapterView;
+import android.widget.FrameLayout;
 import android.widget.HeaderViewListAdapter;
 import android.widget.ListAdapter;
-import androidx.appcompat.view.menu.ListMenuItemView;
+import android.widget.PopupWindow;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class g31 extends n90 {
-    public final byte oo;
-    public final byte pp;
-    public v21 qq;
-    public w21 rr;
+public abstract class g31 implements jx1, o31, AdapterView.OnItemClickListener {
+    public Rect c;
 
-    public g31(Context context, boolean z) {
-        super(context, z);
-        if (1 == context.getResources().getConfiguration().getLayoutDirection()) {
-            this.oo = (byte) 21;
-            this.pp = (byte) 22;
-        } else {
-            this.oo = (byte) 22;
-            this.pp = (byte) 21;
-        }
-    }
-
-    @Override // defpackage.n90, android.view.View
-    public final boolean onHoverEvent(MotionEvent motionEvent) {
-        q21 q21Var;
-        int headersCount;
-        int iPointToPosition;
-        int i;
-        if (this.qq != null) {
-            ListAdapter adapter = getAdapter();
-            if (adapter instanceof HeaderViewListAdapter) {
-                HeaderViewListAdapter headerViewListAdapter = (HeaderViewListAdapter) adapter;
-                headersCount = headerViewListAdapter.getHeadersCount();
-                q21Var = (q21) headerViewListAdapter.getWrappedAdapter();
-            } else {
-                q21Var = (q21) adapter;
-                headersCount = 0;
+    public static int mm(ListAdapter listAdapter, Context context, int i) {
+        int count = listAdapter.getCount();
+        FrameLayout frameLayout = null;
+        View view = null;
+        int i2 = 0;
+        int i3 = 0;
+        for (int i4 = 0; i4 < count; i4++) {
+            int itemViewType = listAdapter.getItemViewType(i4);
+            if (itemViewType != i3) {
+                view = null;
+                i3 = itemViewType;
             }
-            w21 w21VarB = (motionEvent.getAction() == 10 || (iPointToPosition = pointToPosition((int) motionEvent.getX(), (int) motionEvent.getY())) == -1 || (i = iPointToPosition - headersCount) < 0 || i >= q21Var.getCount()) ? null : q21Var.getItem(i);
-            w21 w21Var = this.rr;
-            if (w21Var != w21VarB) {
-                t21 t21Var = q21Var.a;
-                if (w21Var != null) {
-                    this.qq.ii(t21Var, w21Var);
-                }
-                this.rr = w21VarB;
-                if (w21VarB != null) {
-                    this.qq.jj(t21Var, w21VarB);
-                }
+            if (frameLayout == null) {
+                frameLayout = new FrameLayout(context);
+            }
+            view = listAdapter.getView(i4, view, frameLayout);
+            view.measure(0, 0);
+            int measuredWidth = view.getMeasuredWidth();
+            if (measuredWidth >= i) {
+                return i;
+            }
+            if (measuredWidth > i2) {
+                i2 = measuredWidth;
             }
         }
-        return super.onHoverEvent(motionEvent);
+        return i2;
     }
 
-    @Override // android.widget.ListView, android.widget.AbsListView, android.view.View, android.view.KeyEvent.Callback
-    public final boolean onKeyDown(int i, KeyEvent keyEvent) {
-        ListMenuItemView listMenuItemView = (ListMenuItemView) getSelectedView();
-        if (listMenuItemView != null) {
-            if (i == this.oo) {
-                if (listMenuItemView.isEnabled() && listMenuItemView.getItemData().hasSubMenu()) {
-                    performItemClick(listMenuItemView, getSelectedItemPosition(), getSelectedItemId());
-                }
-                return true;
-            }
-            if (i == this.pp) {
-                setSelection(-1);
-                ListAdapter adapter = getAdapter();
-                (adapter instanceof HeaderViewListAdapter ? (q21) ((HeaderViewListAdapter) adapter).getWrappedAdapter() : (q21) adapter).a.c(false);
-                return true;
-            }
-        }
-        return super.onKeyDown(i, keyEvent);
+    @Override // defpackage.o31
+    public final boolean c(b31 b31Var) {
+        return false;
     }
 
-    public void setHoverListener(v21 v21Var) {
-        this.qq = v21Var;
+    @Override // defpackage.o31
+    public final boolean f(b31 b31Var) {
+        return false;
     }
 
-    @Override // defpackage.n90, android.widget.AbsListView
-    public /* bridge */ /* synthetic */ void setSelector(Drawable drawable) {
-        super.setSelector(drawable);
+    @Override // defpackage.o31
+    public final void ii(Context context, y21 y21Var) {
     }
+
+    public void ll(y21 y21Var) {
+    }
+
+    public abstract void nn(View view);
+
+    @Override // android.widget.AdapterView.OnItemClickListener
+    public final void onItemClick(AdapterView adapterView, View view, int i, long j) {
+        ListAdapter listAdapter = (ListAdapter) adapterView.getAdapter();
+        (listAdapter instanceof HeaderViewListAdapter ? (v21) ((HeaderViewListAdapter) listAdapter).getWrappedAdapter() : (v21) listAdapter).a.qq((MenuItem) listAdapter.getItem(i), this, !(this instanceof gr) ? 0 : 4);
+    }
+
+    public abstract void oo(boolean z);
+
+    public abstract void pp(int i);
+
+    public abstract void qq(int i);
+
+    public abstract void rr(PopupWindow.OnDismissListener onDismissListener);
+
+    public abstract void ss(boolean z);
+
+    public abstract void tt(int i);
 }

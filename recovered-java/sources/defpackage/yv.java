@@ -1,42 +1,47 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
-/* JADX INFO: loaded from: classes.dex */
-public abstract /* synthetic */ class yv {
-    public static final /* synthetic */ int[] a;
+import java.util.List;
 
-    static {
-        int[] iArr = new int[yh1.values().length];
-        try {
-            yh1 yh1Var = yh1.d;
-            iArr[1] = 1;
-        } catch (NoSuchFieldError unused) {
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
+/* JADX INFO: loaded from: classes.dex */
+public final class yv {
+    public final int a;
+    public final int b;
+    public final List c;
+    public final boolean d;
+    public final List e;
+
+    public yv(int i, int i2, List list, boolean z, List list2) {
+        this.a = i;
+        this.b = i2;
+        this.c = list;
+        this.d = z;
+        this.e = list2;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        try {
-            yh1 yh1Var2 = yh1.d;
-            iArr[2] = 2;
-        } catch (NoSuchFieldError unused2) {
+        if (!(obj instanceof yv)) {
+            return false;
         }
-        try {
-            yh1 yh1Var3 = yh1.d;
-            iArr[3] = 3;
-        } catch (NoSuchFieldError unused3) {
-        }
-        try {
-            yh1 yh1Var4 = yh1.d;
-            iArr[4] = 4;
-        } catch (NoSuchFieldError unused4) {
-        }
-        try {
-            yh1 yh1Var5 = yh1.d;
-            iArr[0] = 5;
-        } catch (NoSuchFieldError unused5) {
-        }
-        try {
-            yh1 yh1Var6 = yh1.d;
-            iArr[5] = 6;
-        } catch (NoSuchFieldError unused6) {
-        }
-        a = iArr;
+        yv yvVar = (yv) obj;
+        return this.a == yvVar.a && this.b == yvVar.b && this.c.equals(yvVar.c) && this.d == yvVar.d && this.e.equals(yvVar.e);
+    }
+
+    public final int hashCode() {
+        return this.e.hashCode() + ty1.e(vj0.g(vj0.d(this.b, Integer.hashCode(this.a) * 31, 31), 31, this.c), 31, this.d);
+    }
+
+    public final String toString() {
+        StringBuilder sbRr = vj0.rr("Shield(points=", this.a, ", maxPoints=", this.b, ", holes=");
+        sbRr.append(this.c);
+        sbRr.append(", kingHome=");
+        sbRr.append(this.d);
+        sbRr.append(", advanced=");
+        sbRr.append(this.e);
+        sbRr.append(")");
+        return sbRr.toString();
     }
 }

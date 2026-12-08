@@ -1,25 +1,37 @@
 package defpackage;
 
-import java.util.Map;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class f81 {
-    public static final Map a = x01.h1(new yg1("plentychess", new e81(new long[]{27, 36, 48, 66, 93, 140, 200, 280, 390, 540, 750, 1040, 1440, 2010, 2790, 3880, 5400}, new int[]{1357, 1471, 1471, 1510, 1563, 1617, 1670, 1759, 1847, 1936, 2010, 2083, 2157, 2235, 2313, 2391, 2469})), new yg1("alexandria", new e81(new long[]{58, 77, 110, 150, 210, 300, 420, 590, 820, 1150, 1610, 2240, 3140, 4390, 6140, 8580, 12000}, new int[]{1434, 1490, 1490, 1528, 1582, 1637, 1691, 1763, 1836, 1908, 2012, 2115, 2219, 2283, 2348, 2412, 2476})), new yg1("stormphrax", new e81(new long[]{44, 58, 78, 110, 160, 230, 330, 460, 640, 880, 1230, 1700, 2370, 3290, 4560, 6340, 8800}, new int[]{1246, 1300, 1398, 1411, 1477, 1542, 1608, 1692, 1776, 1860, 1944, 2028, 2112, 2187, 2262, 2336, 2411})), new yg1("berserk", new e81(new long[]{76, 100, 140, 190, 270, 380, 540, 750, 1050, 1460, 2040, 2850, 3970, 5530, 7720, 10800, 15000}, new int[]{1394, 1485, 1523, 1581, 1626, 1672, 1717, 1773, 1828, 1884, 1996, 2107, 2219, 2290, 2361, 2432, 2503})), new yg1("caissa", new e81(new long[]{81, 110, 150, 200, 280, 400, 560, 750, 1020, 1370, 1840, 2480, 3340, 4500, 6060, 8170, 11000}, new int[]{1474, 1479, 1489, 1496, 1578, 1659, 1741, 1808, 1874, 1941, 2029, 2116, 2204, 2269, 2334, 2400, 2465})), new yg1("halogen", new e81(new long[]{84, 110, 150, 200, 280, 400, 560, 750, 1000, 1330, 1770, 2370, 3160, 4210, 5620, 7500, 10000}, new int[]{1514, 1514, 1552, 1552, 1601, 1651, 1701, 1772, 1843, 1914, 1997, 2079, 2162, 2216, 2271, 2326, 2380})), new yg1("clover", new e81(new long[]{42, 56, 75, 100, 140, 200, 280, 390, 550, 780, 1090, 1530, 2160, 3030, 4260, 5980, 8400}, new int[]{1506, 1518, 1518, 1555, 1581, 1608, 1634, 1684, 1734, 1784, 1904, 2024, 2144, 2210, 2276, 2342, 2408})), new yg1("rubichess", new e81(new long[]{59, 77, 110, 150, 210, 300, 420, 570, 780, 1060, 1450, 1980, 2690, 3670, 5000, 6820, 9300}, new int[]{1482, 1581, 1599, 1621, 1648, 1674, 1701, 1722, 1742, 1763, 1826, 1889, 1952, 2049, 2146, 2244, 2341})), new yg1("koivisto", new e81(new long[]{60, 79, 110, 150, 210, 300, 420, 590, 820, 1150, 1610, 2240, 3140, 4390, 6140, 8580, 12000}, new int[]{1343, 1448, 1545, 1648, 1665, 1683, 1700, 1745, 1789, 1834, 1911, 1989, 2066, 2142, 2217, 2292, 2368})));
+public final class f81 {
+    public static final f81 c;
+    public static final f81 d;
+    public static final f81 e;
+    public static final f81 f;
+    public static final /* synthetic */ f81[] g;
+
+    /* JADX INFO: Fake field, exist only in values array */
+    f81 EF0;
 
     static {
-        sv1.e1(1, 2, 3, 4, 7, 10, 13, 17);
+        f81 f81Var = new f81("NONE", 0);
+        f81 f81Var2 = new f81("BULLET", 1);
+        c = f81Var2;
+        f81 f81Var3 = new f81("BLITZ", 2);
+        d = f81Var3;
+        f81 f81Var4 = new f81("RAPID", 3);
+        e = f81Var4;
+        f81 f81Var5 = new f81("CLASSICAL", 4);
+        f = f81Var5;
+        g = new f81[]{f81Var, f81Var2, f81Var3, f81Var4, f81Var5};
     }
 
-    public static Long a(String str, int i) {
-        if (i >= 18) {
-            return null;
-        }
-        Map map = a;
-        e81 e81Var = (e81) map.get(str);
-        if (e81Var == null) {
-            e81Var = (e81) x01.g2(map, "berserk");
-        }
-        return Long.valueOf(e81Var.a[v41.jj(i, 1, 17) - 1]);
+    public static f81 valueOf(String str) {
+        return (f81) Enum.valueOf(f81.class, str);
+    }
+
+    public static f81[] values() {
+        return (f81[]) g.clone();
     }
 }

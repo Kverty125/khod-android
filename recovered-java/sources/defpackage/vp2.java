@@ -1,36 +1,11 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class vp2 extends nq2 {
-    private static final vp2 zzb;
-    private int zzd;
-    private String zze = "";
+public interface vp2 {
+    public static final /* synthetic */ int b = 0;
 
     static {
-        vp2 vp2Var = new vp2();
-        zzb = vp2Var;
-        nq2.f(vp2.class, vp2Var);
-    }
-
-    @Override // defpackage.nq2
-    public final Object jj(int i) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
-        }
-        if (i2 == 2) {
-            return new lr2(zzb, "\u0004\u0001\u0000\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0001ဈ\u0000", new Object[]{"zzd", "zze"});
-        }
-        if (i2 == 3) {
-            return new vp2();
-        }
-        if (i2 == 4) {
-            return new mp2(zzb);
-        }
-        if (i2 == 5) {
-            return zzb;
-        }
-        throw null;
+        cp2.a(3, new Object[]{"com.android.vending.billing.PURCHASES_UPDATED", dt2.e, "com.android.vending.billing.LOCAL_BROADCAST_PURCHASES_UPDATED", dt2.f, "com.android.vending.billing.ALTERNATIVE_BILLING", dt2.g}, null);
     }
 }

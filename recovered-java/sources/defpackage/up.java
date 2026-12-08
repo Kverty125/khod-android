@@ -6,7 +6,7 @@ import android.os.Message;
 import android.view.View;
 import androidx.appcompat.widget.Toolbar;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class up implements View.OnClickListener {
     public final /* synthetic */ byte c;
@@ -31,39 +31,39 @@ public final class up implements View.OnClickListener {
                 ((m) obj).a();
                 break;
             case 1:
-                u1 u1Var = (u1) obj;
-                if (view == u1Var.ii && (message3 = u1Var.kk) != null) {
+                v1 v1Var = (v1) obj;
+                if (view == v1Var.ii && (message3 = v1Var.kk) != null) {
                     messageObtain = Message.obtain(message3);
-                } else if (view == u1Var.ll && (message2 = u1Var.nn) != null) {
+                } else if (view == v1Var.ll && (message2 = v1Var.nn) != null) {
                     messageObtain = Message.obtain(message2);
-                } else if (view == u1Var.oo && (message = u1Var.qq) != null) {
+                } else if (view == v1Var.oo && (message = v1Var.qq) != null) {
                     messageObtain = Message.obtain(message);
                 }
                 if (messageObtain != null) {
                     messageObtain.sendToTarget();
                 }
-                u1Var.b0.obtainMessage(1, u1Var.b).sendToTarget();
+                v1Var.b0.obtainMessage(1, v1Var.b).sendToTarget();
                 break;
             case 2:
-                wi wiVar = (wi) obj;
-                if (wiVar.ll && wiVar.isShowing()) {
-                    if (!wiVar.nn) {
-                        TypedArray typedArrayObtainStyledAttributes = wiVar.getContext().obtainStyledAttributes(new int[]{R.attr.windowCloseOnTouchOutside});
-                        wiVar.mm = typedArrayObtainStyledAttributes.getBoolean(0, true);
+                yi yiVar = (yi) obj;
+                if (yiVar.ll && yiVar.isShowing()) {
+                    if (!yiVar.nn) {
+                        TypedArray typedArrayObtainStyledAttributes = yiVar.getContext().obtainStyledAttributes(new int[]{R.attr.windowCloseOnTouchOutside});
+                        yiVar.mm = typedArrayObtainStyledAttributes.getBoolean(0, true);
                         typedArrayObtainStyledAttributes.recycle();
-                        wiVar.nn = true;
+                        yiVar.nn = true;
                     }
-                    if (wiVar.mm) {
-                        wiVar.cancel();
+                    if (yiVar.mm) {
+                        yiVar.cancel();
                     }
                     break;
                 }
                 break;
             default:
-                w82 w82Var = ((Toolbar) obj).d1;
-                w21 w21Var = w82Var != null ? w82Var.d : null;
-                if (w21Var != null) {
-                    w21Var.collapseActionView();
+                m92 m92Var = ((Toolbar) obj).d1;
+                b31 b31Var = m92Var != null ? m92Var.d : null;
+                if (b31Var != null) {
+                    b31Var.collapseActionView();
                 }
                 break;
         }

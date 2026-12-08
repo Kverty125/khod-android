@@ -17,32 +17,32 @@ import android.widget.RadioButton;
 import android.widget.ToggleButton;
 import com.aero.khod.R;
 import com.chess.assistant.MainActivity;
-import defpackage.b21;
-import defpackage.bd1;
-import defpackage.bu0;
-import defpackage.co1;
-import defpackage.el0;
-import defpackage.fd1;
+import defpackage.bz0;
+import defpackage.c01;
+import defpackage.dh1;
+import defpackage.dl2;
+import defpackage.eu0;
+import defpackage.f21;
+import defpackage.ff2;
 import defpackage.fl0;
-import defpackage.fy1;
-import defpackage.g72;
-import defpackage.gk0;
-import defpackage.gz1;
+import defpackage.gd1;
+import defpackage.gl0;
 import defpackage.h;
-import defpackage.h4;
-import defpackage.ho1;
-import defpackage.i41;
-import defpackage.il0;
-import defpackage.is0;
-import defpackage.jk2;
-import defpackage.k0;
-import defpackage.le2;
-import defpackage.od;
-import defpackage.q70;
-import defpackage.xy0;
-import defpackage.yg1;
-import defpackage.yq0;
-import defpackage.yz0;
+import defpackage.hk0;
+import defpackage.i4;
+import defpackage.io1;
+import defpackage.jl0;
+import defpackage.kd1;
+import defpackage.l0;
+import defpackage.ls0;
+import defpackage.n41;
+import defpackage.no1;
+import defpackage.qd;
+import defpackage.r70;
+import defpackage.ty1;
+import defpackage.uz1;
+import defpackage.w72;
+import defpackage.zq0;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.HashSet;
@@ -52,9 +52,9 @@ import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public class MaterialButtonToggleGroup extends b21 {
+public class MaterialButtonToggleGroup extends f21 {
     public static final /* synthetic */ int uu = 0;
     public final LinkedHashSet oo;
     public boolean pp;
@@ -64,20 +64,20 @@ public class MaterialButtonToggleGroup extends b21 {
     public HashSet tt;
 
     public MaterialButtonToggleGroup(Context context, AttributeSet attributeSet) {
-        super(ho1.c3(context, attributeSet, R.attr.materialButtonToggleGroupStyle, R.style.Widget_MaterialComponents_MaterialButtonToggleGroup), attributeSet);
+        super(no1.c3(context, attributeSet, R.attr.materialButtonToggleGroupStyle, R.style.Widget_MaterialComponents_MaterialButtonToggleGroup), attributeSet);
         this.oo = new LinkedHashSet();
         this.pp = false;
         this.tt = new HashSet();
         Context context2 = getContext();
-        jk2.jj(context2, attributeSet, R.attr.materialButtonToggleGroupStyle, R.style.Widget_MaterialComponents_MaterialButtonToggleGroup);
-        int[] iArr = co1.jj;
-        jk2.kk(context2, attributeSet, iArr, R.attr.materialButtonToggleGroupStyle, R.style.Widget_MaterialComponents_MaterialButtonToggleGroup, new int[0]);
+        dl2.jj(context2, attributeSet, R.attr.materialButtonToggleGroupStyle, R.style.Widget_MaterialComponents_MaterialButtonToggleGroup);
+        int[] iArr = io1.jj;
+        dl2.kk(context2, attributeSet, iArr, R.attr.materialButtonToggleGroupStyle, R.style.Widget_MaterialComponents_MaterialButtonToggleGroup, new int[0]);
         TypedArray typedArrayObtainStyledAttributes = context2.obtainStyledAttributes(attributeSet, iArr, R.attr.materialButtonToggleGroupStyle, R.style.Widget_MaterialComponents_MaterialButtonToggleGroup);
         setSingleSelection(typedArrayObtainStyledAttributes.getBoolean(7, false));
         this.ss = typedArrayObtainStyledAttributes.getResourceId(2, -1);
         this.rr = typedArrayObtainStyledAttributes.getBoolean(4, false);
         if (this.h == null) {
-            this.h = gz1.b(new h(0.0f));
+            this.h = uz1.b(new h(0.0f));
         }
         setEnabled(typedArrayObtainStyledAttributes.getBoolean(0, true));
         typedArrayObtainStyledAttributes.recycle();
@@ -105,7 +105,7 @@ public class MaterialButtonToggleGroup extends b21 {
         materialButton.setA11yClassName(getChildrenA11yClassName());
     }
 
-    @Override // defpackage.b21, android.view.ViewGroup
+    @Override // defpackage.f21, android.view.ViewGroup
     public final void addView(View view, int i, ViewGroup.LayoutParams layoutParams) {
         if (!(view instanceof MaterialButton)) {
             Log.e("MButtonToggleGroup", "Child views must be of type MaterialButton.");
@@ -115,7 +115,7 @@ public class MaterialButtonToggleGroup extends b21 {
         MaterialButton materialButton = (MaterialButton) view;
         setupButtonChild(materialButton);
         ll(materialButton.getId(), materialButton.ww);
-        le2.oo(materialButton, new od(this, (byte) 2));
+        ff2.oo(materialButton, new qd(this, (byte) 2));
     }
 
     public int getCheckedButtonId() {
@@ -209,36 +209,36 @@ public class MaterialButtonToggleGroup extends b21 {
     /* JADX WARN: Code duplicated, block: B:97:0x0170  */
     /* JADX WARN: Code duplicated, block: B:99:0x0174  */
     public final void mm(Set set) {
-        bd1 bd1Var;
+        gd1 gd1Var;
         int i;
         SharedPreferences sharedPreferences;
-        yz0 yz0Var;
+        c01 c01Var;
         String str;
         int i2;
-        k0 k0Var;
+        l0 l0Var;
         int i3;
-        k0 k0Var2;
+        l0 l0Var2;
         int i4;
-        k0 k0Var3;
-        k0 k0Var4;
+        l0 l0Var3;
+        l0 l0Var4;
         int i5;
         int i6;
-        k0 k0Var5;
-        bd1 bd1Var2;
-        bd1 bd1Var3;
-        k0 k0Var6;
+        l0 l0Var5;
+        gd1 gd1Var2;
+        gd1 gd1Var3;
+        l0 l0Var6;
         FrameLayout frameLayout;
-        k0 k0Var7;
+        l0 l0Var7;
         FrameLayout frameLayout2;
         ViewGroup.MarginLayoutParams marginLayoutParams;
         int i7;
-        k0 k0Var8;
+        l0 l0Var8;
         FrameLayout frameLayout3;
         LinearLayout linearLayout;
-        fd1 fd1Var;
+        kd1 kd1Var;
         SharedPreferences sharedPreferences2;
-        gk0 gk0Var;
-        fd1 fd1Var2;
+        hk0 hk0Var;
+        kd1 kd1Var2;
         HashSet hashSet = this.tt;
         this.tt = new HashSet(set);
         boolean z = false;
@@ -257,39 +257,39 @@ public class MaterialButtonToggleGroup extends b21 {
                 boolean zContains2 = set.contains(Integer.valueOf(id));
                 Iterator it = this.oo.iterator();
                 while (it.hasNext()) {
-                    MainActivity mainActivity = ((xy0) it.next()).a;
-                    LinkedHashMap linkedHashMap = MainActivity.J;
+                    MainActivity mainActivity = ((bz0) it.next()).a;
+                    LinkedHashMap linkedHashMap = MainActivity.I;
                     if (zContains2) {
                         boolean z3 = id == R.id.btnGameOffline ? z2 : z;
                         String strA = null;
-                        if (mainActivity.B == z3) {
+                        if (mainActivity.A == z3) {
                             i8 = i8;
                         } else {
-                            mainActivity.B = z3;
-                            is0 is0Var = mainActivity.f0;
+                            mainActivity.A = z3;
+                            ls0 ls0Var = mainActivity.f0;
                             long jUptimeMillis = SystemClock.uptimeMillis();
-                            long j = is0Var.b;
+                            long j = ls0Var.b;
                             if (!z3) {
                                 if (j >= 0) {
                                     long j2 = jUptimeMillis - j;
-                                    is0Var.a += j2 >= 0 ? j2 : 0L;
-                                    is0Var.b = -1L;
+                                    ls0Var.a += j2 >= 0 ? j2 : 0L;
+                                    ls0Var.b = -1L;
                                 }
                                 mainActivity.h0().b(mainActivity.o());
-                                bd1Var = mainActivity.C;
-                                if (bd1Var != null) {
-                                    fd1Var2 = bd1Var.oo;
-                                    if (fd1Var2.a != z3) {
-                                        fd1Var2.a = z3;
-                                        if (z3 || !fd1Var2.b) {
-                                            bd1Var.he();
+                                gd1Var = mainActivity.B;
+                                if (gd1Var != null) {
+                                    kd1Var2 = gd1Var.oo;
+                                    if (kd1Var2.a != z3) {
+                                        kd1Var2.a = z3;
+                                        if (z3 || !kd1Var2.b) {
+                                            gd1Var.he();
                                         } else {
-                                            bd1Var.v();
+                                            gd1Var.v();
                                         }
                                     }
                                 }
                                 LinearLayout linearLayout2 = mainActivity.g1().c;
-                                if (mainActivity.B || !mainActivity.F) {
+                                if (mainActivity.A || !mainActivity.E) {
                                     i = 0;
                                 } else {
                                     i = 8;
@@ -297,25 +297,25 @@ public class MaterialButtonToggleGroup extends b21 {
                                 linearLayout2.setVisibility(i);
                                 sharedPreferences = mainActivity.a2;
                                 if (sharedPreferences != null) {
-                                    yq0.d2("prefs");
+                                    zq0.d2("prefs");
                                     throw null;
                                 }
-                                fy1.tt(sharedPreferences, "homeOfflineTab", z3);
-                                yz0Var = mainActivity.E;
-                                if (yz0Var != null) {
-                                    yz0Var.a = z3;
-                                    gk0Var = yz0Var.c;
-                                    if (gk0Var != null) {
-                                        gk0Var.a();
+                                ty1.tt(sharedPreferences, "homeOfflineTab", z3);
+                                c01Var = mainActivity.D;
+                                if (c01Var != null) {
+                                    c01Var.a = z3;
+                                    hk0Var = c01Var.c;
+                                    if (hk0Var != null) {
+                                        hk0Var.a();
                                     }
                                 }
-                                i41 i41Var = i41.a;
+                                n41 n41Var = n41.a;
                                 if (z3) {
                                     str = "offline_tab";
                                 } else {
                                     str = "assistant_tab";
                                 }
-                                i41.a(mainActivity, str, new yg1[0]);
+                                n41.a(mainActivity, str, new dh1[0]);
                                 if (z3) {
                                     i2 = 8;
                                 } else {
@@ -323,18 +323,18 @@ public class MaterialButtonToggleGroup extends b21 {
                                 }
                                 mainActivity.g1().tt.setVisibility(i2);
                                 mainActivity.a0();
-                                k0Var = mainActivity.a1;
-                                if (k0Var != null) {
-                                    yq0.d2("binding");
+                                l0Var = mainActivity.a1;
+                                if (l0Var != null) {
+                                    zq0.d2("binding");
                                     throw null;
                                 }
-                                LinearLayout linearLayout3 = k0Var.jj;
+                                LinearLayout linearLayout3 = l0Var.jj;
                                 if (z3) {
                                     i3 = 8;
                                 } else {
                                     sharedPreferences2 = mainActivity.a2;
                                     if (sharedPreferences2 != null) {
-                                        yq0.d2("prefs");
+                                        zq0.d2("prefs");
                                         throw null;
                                     }
                                     if (sharedPreferences2.getBoolean("communityDiscordOpened", false)) {
@@ -344,30 +344,30 @@ public class MaterialButtonToggleGroup extends b21 {
                                     }
                                 }
                                 linearLayout3.setVisibility(i3);
-                                k0Var2 = mainActivity.a1;
-                                if (k0Var2 != null) {
-                                    yq0.d2("binding");
+                                l0Var2 = mainActivity.a1;
+                                if (l0Var2 != null) {
+                                    zq0.d2("binding");
                                     throw null;
                                 }
-                                FrameLayout frameLayout4 = k0Var2.d;
+                                FrameLayout frameLayout4 = l0Var2.d;
                                 if (z3) {
                                     i4 = 0;
                                 } else {
                                     i4 = 8;
                                 }
                                 frameLayout4.setVisibility(i4);
-                                k0Var3 = mainActivity.a1;
-                                if (k0Var3 != null) {
-                                    yq0.d2("binding");
+                                l0Var3 = mainActivity.a1;
+                                if (l0Var3 != null) {
+                                    zq0.d2("binding");
                                     throw null;
                                 }
-                                k0Var3.c.setVisibility(i2);
-                                k0Var4 = mainActivity.a1;
-                                if (k0Var4 != null) {
-                                    yq0.d2("binding");
+                                l0Var3.c.setVisibility(i2);
+                                l0Var4 = mainActivity.a1;
+                                if (l0Var4 != null) {
+                                    zq0.d2("binding");
                                     throw null;
                                 }
-                                FrameLayout frameLayout5 = k0Var4.nn;
+                                FrameLayout frameLayout5 = l0Var4.nn;
                                 if (z3) {
                                     i5 = 0;
                                 } else {
@@ -375,14 +375,14 @@ public class MaterialButtonToggleGroup extends b21 {
                                 }
                                 frameLayout5.setVisibility(i5);
                                 if (z3) {
-                                    bd1Var2 = mainActivity.C;
-                                    if (bd1Var2 != null) {
-                                        k0Var7 = mainActivity.a1;
-                                        if (k0Var7 != null) {
-                                            yq0.d2("binding");
+                                    gd1Var2 = mainActivity.B;
+                                    if (gd1Var2 != null) {
+                                        l0Var7 = mainActivity.a1;
+                                        if (l0Var7 != null) {
+                                            zq0.d2("binding");
                                             throw null;
                                         }
-                                        frameLayout2 = k0Var7.d;
+                                        frameLayout2 = l0Var7.d;
                                         ViewGroup.LayoutParams layoutParams = frameLayout2.getLayoutParams();
                                         layoutParams.getClass();
                                         marginLayoutParams = (ViewGroup.MarginLayoutParams) layoutParams;
@@ -394,43 +394,43 @@ public class MaterialButtonToggleGroup extends b21 {
                                             i7 = 0;
                                         }
                                         frameLayout2.setPadding(i7, i7, i7, i7);
-                                        if (!bd1Var2.g3 && bd1Var2.qq == null) {
-                                            bd1Var2.oo(mainActivity.D);
-                                            k0Var8 = mainActivity.a1;
-                                            if (k0Var8 != null) {
-                                                yq0.d2("binding");
+                                        if (!gd1Var2.g3 && gd1Var2.qq == null) {
+                                            gd1Var2.oo(mainActivity.C);
+                                            l0Var8 = mainActivity.a1;
+                                            if (l0Var8 != null) {
+                                                zq0.d2("binding");
                                                 throw null;
                                             }
-                                            frameLayout3 = k0Var8.d;
-                                            linearLayout = bd1Var2.ll;
+                                            frameLayout3 = l0Var8.d;
+                                            linearLayout = gd1Var2.ll;
                                             if (linearLayout != null) {
-                                                yq0.d2("content");
+                                                zq0.d2("content");
                                                 throw null;
                                             }
                                             frameLayout3.addView(linearLayout, new ViewGroup.LayoutParams(-1, -2));
-                                            bd1Var2.n(false);
-                                            if (mainActivity.c.c.compareTo(bu0.g) >= 0) {
-                                                fd1Var = bd1Var2.oo;
-                                                if (fd1Var.a && fd1Var.b) {
-                                                    bd1Var2.v();
+                                            gd1Var2.n(false);
+                                            if (mainActivity.c.c.compareTo(eu0.g) >= 0) {
+                                                kd1Var = gd1Var2.oo;
+                                                if (kd1Var.a && kd1Var.b) {
+                                                    gd1Var2.v();
                                                 }
                                             }
                                         }
                                     }
-                                    bd1Var3 = mainActivity.C;
-                                    if (bd1Var3 != null) {
-                                        k0Var6 = mainActivity.a1;
-                                        if (k0Var6 != null) {
-                                            yq0.d2("binding");
+                                    gd1Var3 = mainActivity.B;
+                                    if (gd1Var3 != null) {
+                                        l0Var6 = mainActivity.a1;
+                                        if (l0Var6 != null) {
+                                            zq0.d2("binding");
                                             throw null;
                                         }
-                                        frameLayout = k0Var6.nn;
+                                        frameLayout = l0Var6.nn;
                                         frameLayout.setPadding(0, frameLayout.getPaddingTop(), 0, 0);
                                         if (frameLayout.getChildCount() == 0) {
-                                            frameLayout.addView(bd1Var3.nn, new ViewGroup.LayoutParams(-1, -2));
+                                            frameLayout.addView(gd1Var3.nn, new ViewGroup.LayoutParams(-1, -2));
                                         }
-                                        is0 is0Var2 = bd1.t0;
-                                        bd1Var3.n(false);
+                                        ls0 ls0Var2 = gd1.t0;
+                                        gd1Var3.n(false);
                                     }
                                     mainActivity.g1().mm.setText(mainActivity.getString(R.string.as_new_game));
                                     mainActivity.g1().mm.setBackgroundResource(R.drawable.bg_button_start);
@@ -444,35 +444,35 @@ public class MaterialButtonToggleGroup extends b21 {
                                         mainActivity.g1().mm.setText(mainActivity.getString(R.string.as_turn_off));
                                         mainActivity.g1().mm.setBackgroundResource(R.drawable.bg_button_stop);
                                     }
-                                    mainActivity.N0();
+                                    mainActivity.O0();
                                     i6 = 0;
                                     mainActivity.b3(false);
                                 }
-                                mainActivity.U0();
-                                k0Var5 = mainActivity.a1;
-                                if (k0Var5 != null) {
-                                    yq0.d2("binding");
+                                mainActivity.V0();
+                                l0Var5 = mainActivity.a1;
+                                if (l0Var5 != null) {
+                                    zq0.d2("binding");
                                     throw null;
                                 }
-                                k0Var5.e.scrollTo(i6, i6);
+                                l0Var5.e.scrollTo(i6, i6);
                             } else if (j < 0) {
-                                is0Var.b = jUptimeMillis;
+                                ls0Var.b = jUptimeMillis;
                             }
                             mainActivity.h0().b(mainActivity.o());
-                            bd1Var = mainActivity.C;
-                            if (bd1Var != null) {
-                                fd1Var2 = bd1Var.oo;
-                                if (fd1Var2.a != z3) {
-                                    fd1Var2.a = z3;
+                            gd1Var = mainActivity.B;
+                            if (gd1Var != null) {
+                                kd1Var2 = gd1Var.oo;
+                                if (kd1Var2.a != z3) {
+                                    kd1Var2.a = z3;
                                     if (z3) {
-                                        bd1Var.he();
+                                        gd1Var.he();
                                     } else {
-                                        bd1Var.he();
+                                        gd1Var.he();
                                     }
                                 }
                             }
                             LinearLayout linearLayout4 = mainActivity.g1().c;
-                            if (mainActivity.B) {
+                            if (mainActivity.A) {
                                 i = 0;
                             } else {
                                 i = 0;
@@ -480,25 +480,25 @@ public class MaterialButtonToggleGroup extends b21 {
                             linearLayout4.setVisibility(i);
                             sharedPreferences = mainActivity.a2;
                             if (sharedPreferences != null) {
-                                yq0.d2("prefs");
+                                zq0.d2("prefs");
                                 throw null;
                             }
-                            fy1.tt(sharedPreferences, "homeOfflineTab", z3);
-                            yz0Var = mainActivity.E;
-                            if (yz0Var != null) {
-                                yz0Var.a = z3;
-                                gk0Var = yz0Var.c;
-                                if (gk0Var != null) {
-                                    gk0Var.a();
+                            ty1.tt(sharedPreferences, "homeOfflineTab", z3);
+                            c01Var = mainActivity.D;
+                            if (c01Var != null) {
+                                c01Var.a = z3;
+                                hk0Var = c01Var.c;
+                                if (hk0Var != null) {
+                                    hk0Var.a();
                                 }
                             }
-                            i41 i41Var2 = i41.a;
+                            n41 n41Var2 = n41.a;
                             if (z3) {
                                 str = "offline_tab";
                             } else {
                                 str = "assistant_tab";
                             }
-                            i41.a(mainActivity, str, new yg1[0]);
+                            n41.a(mainActivity, str, new dh1[0]);
                             if (z3) {
                                 i2 = 8;
                             } else {
@@ -506,18 +506,18 @@ public class MaterialButtonToggleGroup extends b21 {
                             }
                             mainActivity.g1().tt.setVisibility(i2);
                             mainActivity.a0();
-                            k0Var = mainActivity.a1;
-                            if (k0Var != null) {
-                                yq0.d2("binding");
+                            l0Var = mainActivity.a1;
+                            if (l0Var != null) {
+                                zq0.d2("binding");
                                 throw null;
                             }
-                            LinearLayout linearLayout5 = k0Var.jj;
+                            LinearLayout linearLayout5 = l0Var.jj;
                             if (z3) {
                                 i3 = 8;
                             } else {
                                 sharedPreferences2 = mainActivity.a2;
                                 if (sharedPreferences2 != null) {
-                                    yq0.d2("prefs");
+                                    zq0.d2("prefs");
                                     throw null;
                                 }
                                 if (sharedPreferences2.getBoolean("communityDiscordOpened", false)) {
@@ -527,30 +527,30 @@ public class MaterialButtonToggleGroup extends b21 {
                                 }
                             }
                             linearLayout5.setVisibility(i3);
-                            k0Var2 = mainActivity.a1;
-                            if (k0Var2 != null) {
-                                yq0.d2("binding");
+                            l0Var2 = mainActivity.a1;
+                            if (l0Var2 != null) {
+                                zq0.d2("binding");
                                 throw null;
                             }
-                            FrameLayout frameLayout6 = k0Var2.d;
+                            FrameLayout frameLayout6 = l0Var2.d;
                             if (z3) {
                                 i4 = 0;
                             } else {
                                 i4 = 8;
                             }
                             frameLayout6.setVisibility(i4);
-                            k0Var3 = mainActivity.a1;
-                            if (k0Var3 != null) {
-                                yq0.d2("binding");
+                            l0Var3 = mainActivity.a1;
+                            if (l0Var3 != null) {
+                                zq0.d2("binding");
                                 throw null;
                             }
-                            k0Var3.c.setVisibility(i2);
-                            k0Var4 = mainActivity.a1;
-                            if (k0Var4 != null) {
-                                yq0.d2("binding");
+                            l0Var3.c.setVisibility(i2);
+                            l0Var4 = mainActivity.a1;
+                            if (l0Var4 != null) {
+                                zq0.d2("binding");
                                 throw null;
                             }
-                            FrameLayout frameLayout7 = k0Var4.nn;
+                            FrameLayout frameLayout7 = l0Var4.nn;
                             if (z3) {
                                 i5 = 0;
                             } else {
@@ -558,14 +558,14 @@ public class MaterialButtonToggleGroup extends b21 {
                             }
                             frameLayout7.setVisibility(i5);
                             if (z3) {
-                                bd1Var2 = mainActivity.C;
-                                if (bd1Var2 != null) {
-                                    k0Var7 = mainActivity.a1;
-                                    if (k0Var7 != null) {
-                                        yq0.d2("binding");
+                                gd1Var2 = mainActivity.B;
+                                if (gd1Var2 != null) {
+                                    l0Var7 = mainActivity.a1;
+                                    if (l0Var7 != null) {
+                                        zq0.d2("binding");
                                         throw null;
                                     }
-                                    frameLayout2 = k0Var7.d;
+                                    frameLayout2 = l0Var7.d;
                                     ViewGroup.LayoutParams layoutParams2 = frameLayout2.getLayoutParams();
                                     layoutParams2.getClass();
                                     marginLayoutParams = (ViewGroup.MarginLayoutParams) layoutParams2;
@@ -579,43 +579,43 @@ public class MaterialButtonToggleGroup extends b21 {
                                         frameLayout2.setLayoutParams(marginLayoutParams);
                                     }
                                     frameLayout2.setPadding(i7, i7, i7, i7);
-                                    if (!bd1Var2.g3) {
-                                        bd1Var2.oo(mainActivity.D);
-                                        k0Var8 = mainActivity.a1;
-                                        if (k0Var8 != null) {
-                                            yq0.d2("binding");
+                                    if (!gd1Var2.g3) {
+                                        gd1Var2.oo(mainActivity.C);
+                                        l0Var8 = mainActivity.a1;
+                                        if (l0Var8 != null) {
+                                            zq0.d2("binding");
                                             throw null;
                                         }
-                                        frameLayout3 = k0Var8.d;
-                                        linearLayout = bd1Var2.ll;
+                                        frameLayout3 = l0Var8.d;
+                                        linearLayout = gd1Var2.ll;
                                         if (linearLayout != null) {
-                                            yq0.d2("content");
+                                            zq0.d2("content");
                                             throw null;
                                         }
                                         frameLayout3.addView(linearLayout, new ViewGroup.LayoutParams(-1, -2));
-                                        bd1Var2.n(false);
-                                        if (mainActivity.c.c.compareTo(bu0.g) >= 0) {
-                                            fd1Var = bd1Var2.oo;
-                                            if (fd1Var.a) {
-                                                bd1Var2.v();
+                                        gd1Var2.n(false);
+                                        if (mainActivity.c.c.compareTo(eu0.g) >= 0) {
+                                            kd1Var = gd1Var2.oo;
+                                            if (kd1Var.a) {
+                                                gd1Var2.v();
                                             }
                                         }
                                     }
                                 }
-                                bd1Var3 = mainActivity.C;
-                                if (bd1Var3 != null) {
-                                    k0Var6 = mainActivity.a1;
-                                    if (k0Var6 != null) {
-                                        yq0.d2("binding");
+                                gd1Var3 = mainActivity.B;
+                                if (gd1Var3 != null) {
+                                    l0Var6 = mainActivity.a1;
+                                    if (l0Var6 != null) {
+                                        zq0.d2("binding");
                                         throw null;
                                     }
-                                    frameLayout = k0Var6.nn;
+                                    frameLayout = l0Var6.nn;
                                     frameLayout.setPadding(0, frameLayout.getPaddingTop(), 0, 0);
                                     if (frameLayout.getChildCount() == 0) {
-                                        frameLayout.addView(bd1Var3.nn, new ViewGroup.LayoutParams(-1, -2));
+                                        frameLayout.addView(gd1Var3.nn, new ViewGroup.LayoutParams(-1, -2));
                                     }
-                                    is0 is0Var3 = bd1.t0;
-                                    bd1Var3.n(false);
+                                    ls0 ls0Var3 = gd1.t0;
+                                    gd1Var3.n(false);
                                 }
                                 mainActivity.g1().mm.setText(mainActivity.getString(R.string.as_new_game));
                                 mainActivity.g1().mm.setBackgroundResource(R.drawable.bg_button_start);
@@ -629,37 +629,37 @@ public class MaterialButtonToggleGroup extends b21 {
                                     mainActivity.g1().mm.setText(mainActivity.getString(R.string.as_turn_off));
                                     mainActivity.g1().mm.setBackgroundResource(R.drawable.bg_button_stop);
                                 }
-                                mainActivity.N0();
+                                mainActivity.O0();
                                 i6 = 0;
                                 mainActivity.b3(false);
                             }
-                            mainActivity.U0();
-                            k0Var5 = mainActivity.a1;
-                            if (k0Var5 != null) {
-                                yq0.d2("binding");
+                            mainActivity.V0();
+                            l0Var5 = mainActivity.a1;
+                            if (l0Var5 != null) {
+                                zq0.d2("binding");
                                 throw null;
                             }
-                            k0Var5.e.scrollTo(i6, i6);
+                            l0Var5.e.scrollTo(i6, i6);
                         }
                         mainActivity.a0();
                         if (id != R.id.btnGameOffline) {
-                            fl0 fl0Var = fl0.e;
-                            fl0 fl0Var2 = id == R.id.btnGameDraughts ? fl0Var : fl0.d;
-                            if (fl0Var2 != mainActivity.r()) {
-                                List list = il0.a;
-                                el0 el0VarKk = il0.kk(fl0Var2, mainActivity.j3(fl0Var2), MainActivity.B(), new h4(1, mainActivity, MainActivity.class, "isAppInstalled", "isAppInstalled(Lcom/chess/assistant/GameApps$App;)Z", 0, (byte) 20));
-                                g72 g72VarG3 = mainActivity.g3();
-                                yg1 yg1Var = new yg1("platform", el0VarKk.b);
-                                yg1 yg1Var2 = new yg1("app", el0VarKk.a);
-                                yg1 yg1Var3 = new yg1("from", "game");
-                                if (fl0Var2 == fl0Var) {
-                                    LinkedHashMap linkedHashMap2 = q70.a;
+                            gl0 gl0Var = gl0.e;
+                            gl0 gl0Var2 = id == R.id.btnGameDraughts ? gl0Var : gl0.d;
+                            if (gl0Var2 != mainActivity.r()) {
+                                List list = jl0.a;
+                                fl0 fl0VarKk = jl0.kk(gl0Var2, mainActivity.j3(gl0Var2), MainActivity.B(), new i4(1, mainActivity, MainActivity.class, "isAppInstalled", "isAppInstalled(Lcom/chess/assistant/GameApps$App;)Z", 0, (byte) 20));
+                                w72 w72VarG3 = mainActivity.g3();
+                                dh1 dh1Var = new dh1("platform", fl0VarKk.b);
+                                dh1 dh1Var2 = new dh1("app", fl0VarKk.a);
+                                dh1 dh1Var3 = new dh1("from", "game");
+                                if (gl0Var2 == gl0Var) {
+                                    LinkedHashMap linkedHashMap2 = r70.a;
                                     PackageManager packageManager = mainActivity.getPackageManager();
                                     packageManager.getClass();
-                                    strA = q70.a(packageManager);
+                                    strA = r70.a(packageManager);
                                 }
-                                g72VarG3.d("platform_pick", yg1Var, yg1Var2, yg1Var3, new yg1("apps", strA));
-                                mainActivity.q(el0VarKk.b);
+                                w72VarG3.d("platform_pick", dh1Var, dh1Var2, dh1Var3, new dh1("apps", strA));
+                                mainActivity.q(fl0VarKk.b);
                             }
                         }
                     } else {

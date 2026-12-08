@@ -1,390 +1,140 @@
 .class public final Lus2;
-.super Lnq2;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-
-# static fields
-.field private static final zzb:Lus2;
+.super Lo02;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field private zzd:I
+.field public final ii:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
-.field private zze:I
+.field public final jj:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
-.field private zzf:Ljava/lang/Object;
+.field public final kk:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
-.field private zzg:Lms2;
+.field public final ll:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
-.field private zzh:Lns2;
+.field public final mm:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>(Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lus2;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {v0}, Lus2;-><init>()V
-
     .line 4
+    iput-object p1, p0, Lus2;->ii:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
     .line 5
     .line 6
-    sput-object v0, Lus2;->zzb:Lus2;
+    iput-object p2, p0, Lus2;->jj:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
     .line 7
     .line 8
-    const-class v1, Lus2;
+    iput-object p3, p0, Lus2;->kk:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
     .line 9
     .line 10
-    invoke-static {v1, v0}, Lnq2;->f(Ljava/lang/Class;Lnq2;)V
+    iput-object p4, p0, Lus2;->ll:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
     .line 11
     .line 12
+    iput-object p5, p0, Lus2;->mm:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
     .line 13
-    return-void
-.end method
-
-.method public constructor <init>()V
-    .locals 1
-
-    .line 1
-    invoke-direct {p0}, Lnq2;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    const/4 v0, 0x0
-
-    .line 5
-    iput v0, p0, Lus2;->zze:I
-
-    .line 6
-    .line 7
-    return-void
-.end method
-
-.method public static synthetic pp(Lus2;Lys2;)V
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Lus2;->zzf:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    const/4 p1, 0x4
-
-    .line 4
-    iput p1, p0, Lus2;->zze:I
-
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public static qq()Lts2;
-    .locals 1
-
-    .line 1
-    sget-object v0, Lus2;->zzb:Lus2;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Lnq2;->kk()Lmq2;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    check-cast v0, Lts2;
-
-    .line 8
-    .line 9
-    return-object v0
-.end method
-
-.method public static synthetic rr(Lus2;Lxr2;)V
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Lus2;->zzf:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    const/4 p1, 0x2
-
-    .line 4
-    iput p1, p0, Lus2;->zze:I
-
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public static synthetic ss(Lus2;Lfs2;)V
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Lus2;->zzf:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    const/4 p1, 0x3
-
-    .line 4
-    iput p1, p0, Lus2;->zze:I
-
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public static synthetic tt(Lus2;Lis2;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lus2;->zzf:Ljava/lang/Object;
-
-    .line 5
-    .line 6
-    const/4 p1, 0x7
-
-    .line 7
-    iput p1, p0, Lus2;->zze:I
-
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public static synthetic uu(Lus2;Lms2;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lus2;->zzg:Lms2;
-
-    .line 5
-    .line 6
-    iget p1, p0, Lus2;->zzd:I
-
-    .line 7
-    .line 8
-    or-int/lit8 p1, p1, 0x1
-
-    .line 9
-    .line 10
-    iput p1, p0, Lus2;->zzd:I
-
-    .line 11
-    .line 12
-    return-void
-.end method
-
-.method public static synthetic vv(Lus2;Lxs2;)V
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Lus2;->zzf:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    const/16 p1, 0x8
-
-    .line 4
-    .line 5
-    iput p1, p0, Lus2;->zze:I
-
-    .line 6
-    .line 7
+    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final jj(I)Ljava/lang/Object;
-    .locals 11
+.method public final m(Lwt2;Lwt2;)V
+    .locals 0
 
     .line 1
-    add-int/lit8 p1, p1, -0x1
+    iget-object p0, p0, Lus2;->jj:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
     .line 2
     .line 3
-    if-eqz p1, :cond_4
+    invoke-virtual {p0, p1, p2}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->lazySet(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 4
     .line 5
-    const/4 p0, 0x2
-
     .line 6
-    if-eq p1, p0, :cond_3
+    return-void
+.end method
+
+.method public final n(Lwt2;Ljava/lang/Thread;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lus2;->ii:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1, p2}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->lazySet(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final o(Leu2;Lwr2;Lwr2;)Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lus2;->ll:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
+    .line 2
+    .line 3
+    invoke-static {p0, p1, p2, p3}, Len2;->g0(Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Leu2;Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
 
     .line 7
-    .line 8
-    const/4 p0, 0x3
+    return p0
+.end method
 
-    .line 9
-    if-eq p1, p0, :cond_2
+.method public final p(Leu2;Ljava/lang/Object;Ljava/lang/Object;)Z
+    .locals 0
 
-    .line 10
-    .line 11
-    const/4 p0, 0x4
+    .line 1
+    iget-object p0, p0, Lus2;->mm:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
-    .line 12
-    if-eq p1, p0, :cond_1
+    .line 2
+    .line 3
+    invoke-static {p0, p1, p2, p3}, Len2;->g0(Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Leu2;Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    .line 13
-    .line 14
-    const/4 p0, 0x5
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
 
-    .line 15
-    if-ne p1, p0, :cond_0
+    .line 7
+    return p0
+.end method
 
-    .line 16
-    .line 17
-    sget-object p0, Lus2;->zzb:Lus2;
+.method public final q(Leu2;Lwt2;Lwt2;)Z
+    .locals 0
 
-    .line 18
-    .line 19
-    return-object p0
+    .line 1
+    iget-object p0, p0, Lus2;->kk:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
-    .line 20
-    :cond_0
-    const/4 p0, 0x0
+    .line 2
+    .line 3
+    invoke-static {p0, p1, p2, p3}, Len2;->g0(Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Leu2;Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    .line 21
-    throw p0
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
 
-    .line 22
-    :cond_1
-    new-instance p0, Lts2;
-
-    .line 23
-    .line 24
-    sget-object p1, Lus2;->zzb:Lus2;
-
-    .line 25
-    .line 26
-    invoke-direct {p0, p1}, Lmq2;-><init>(Lnq2;)V
-
-    .line 27
-    .line 28
-    .line 29
-    return-object p0
-
-    .line 30
-    :cond_2
-    new-instance p0, Lus2;
-
-    .line 31
-    .line 32
-    invoke-direct {p0}, Lus2;-><init>()V
-
-    .line 33
-    .line 34
-    .line 35
-    return-object p0
-
-    .line 36
-    :cond_3
-    const-class v9, Lis2;
-
-    .line 37
-    .line 38
-    const-class v10, Lxs2;
-
-    .line 39
-    .line 40
-    const-string v0, "zzf"
-
-    .line 41
-    .line 42
-    const-string v1, "zze"
-
-    .line 43
-    .line 44
-    const-string v2, "zzd"
-
-    .line 45
-    .line 46
-    const-string v3, "zzg"
-
-    .line 47
-    .line 48
-    const-class v4, Lxr2;
-
-    .line 49
-    .line 50
-    const-class v5, Lfs2;
-
-    .line 51
-    .line 52
-    const-class v6, Lys2;
-
-    .line 53
-    .line 54
-    const-class v7, Lks2;
-
-    .line 55
-    .line 56
-    const-string v8, "zzh"
-
-    .line 57
-    .line 58
-    filled-new-array/range {v0 .. v10}, [Ljava/lang/Object;
-
-    .line 59
-    .line 60
-    .line 61
-    move-result-object p0
-
-    .line 62
-    sget-object p1, Lus2;->zzb:Lus2;
-
-    .line 63
-    .line 64
-    new-instance v0, Llr2;
-
-    .line 65
-    .line 66
-    const-string v1, "\u0004\u0008\u0001\u0001\u0001\u0008\u0008\u0000\u0000\u0000\u0001\u1009\u0000\u0002<\u0000\u0003<\u0000\u0004<\u0000\u0005<\u0000\u0006\u1009\u0001\u0007<\u0000\u0008<\u0000"
-
-    .line 67
-    .line 68
-    invoke-direct {v0, p1, v1, p0}, Llr2;-><init>(Lxp2;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    .line 69
-    .line 70
-    .line 71
-    return-object v0
-
-    .line 72
-    :cond_4
-    const/4 p0, 0x1
-
-    .line 73
-    invoke-static {p0}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
-
-    .line 74
-    .line 75
-    .line 76
-    move-result-object p0
-
-    .line 77
-    return-object p0
+    .line 7
+    return p0
 .end method

@@ -1,53 +1,185 @@
 package defpackage;
 
-import android.os.Parcel;
-import android.os.Parcelable;
+import android.content.ComponentName;
+import android.content.Context;
+import android.content.Intent;
+import android.view.KeyEvent;
+import android.view.Menu;
+import android.view.MenuItem;
+import android.view.SubMenu;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class r31 extends c1 {
-    public static final Parcelable.Creator<r31> CREATOR = new n0((byte) 15);
-    public final int c;
-    public final int d;
-    public final int e;
-    public final long f;
-    public final long g;
-    public final String h;
-    public final String ii;
-    public final int jj;
-    public final int kk;
+public final class r31 extends k5 implements Menu {
+    public final y21 c;
 
-    public r31(int i, int i2, int i3, long j, long j2, String str, String str2, int i4, int i5) {
-        this.c = i;
-        this.d = i2;
-        this.e = i3;
-        this.f = j;
-        this.g = j2;
-        this.h = str;
-        this.ii = str2;
-        this.jj = i4;
-        this.kk = i5;
+    public r31(Context context, y21 y21Var) {
+        super(context);
+        if (y21Var != null) {
+            this.c = y21Var;
+        } else {
+            n40.qq("Wrapped Object can not be null.");
+            throw null;
+        }
     }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int iG3 = wr.g3(parcel, 20293);
-        wr.g2(parcel, 1, 4);
-        parcel.writeInt(this.c);
-        wr.g2(parcel, 2, 4);
-        parcel.writeInt(this.d);
-        wr.g2(parcel, 3, 4);
-        parcel.writeInt(this.e);
-        wr.g2(parcel, 4, 8);
-        parcel.writeLong(this.f);
-        wr.g2(parcel, 5, 8);
-        parcel.writeLong(this.g);
-        wr.f2(parcel, 6, this.h);
-        wr.f2(parcel, 7, this.ii);
-        wr.g2(parcel, 8, 4);
-        parcel.writeInt(this.jj);
-        wr.g2(parcel, 9, 4);
-        parcel.writeInt(this.kk);
-        wr.h2(parcel, iG3);
+    @Override // android.view.Menu
+    public final MenuItem add(CharSequence charSequence) {
+        return f(this.c.a(0, 0, 0, charSequence));
+    }
+
+    @Override // android.view.Menu
+    public final int addIntentOptions(int i, int i2, int i3, ComponentName componentName, Intent[] intentArr, Intent intent, int i4, MenuItem[] menuItemArr) {
+        MenuItem[] menuItemArr2 = menuItemArr != null ? new MenuItem[menuItemArr.length] : null;
+        int iAddIntentOptions = this.c.addIntentOptions(i, i2, i3, componentName, intentArr, intent, i4, menuItemArr2);
+        if (menuItemArr2 != null) {
+            int length = menuItemArr2.length;
+            for (int i5 = 0; i5 < length; i5++) {
+                menuItemArr[i5] = f(menuItemArr2[i5]);
+            }
+        }
+        return iAddIntentOptions;
+    }
+
+    @Override // android.view.Menu
+    public final SubMenu addSubMenu(CharSequence charSequence) {
+        return this.c.addSubMenu(0, 0, 0, charSequence);
+    }
+
+    @Override // android.view.Menu
+    public final void clear() {
+        by1 by1Var = (by1) this.b;
+        if (by1Var != null) {
+            by1Var.clear();
+        }
+        this.c.clear();
+    }
+
+    @Override // android.view.Menu
+    public final void close() {
+        this.c.close();
+    }
+
+    @Override // android.view.Menu
+    public final MenuItem findItem(int i) {
+        return f(this.c.findItem(i));
+    }
+
+    @Override // android.view.Menu
+    public final MenuItem getItem(int i) {
+        return f(this.c.getItem(i));
+    }
+
+    @Override // android.view.Menu
+    public final boolean hasVisibleItems() {
+        return this.c.hasVisibleItems();
+    }
+
+    @Override // android.view.Menu
+    public final boolean isShortcutKey(int i, KeyEvent keyEvent) {
+        return this.c.isShortcutKey(i, keyEvent);
+    }
+
+    @Override // android.view.Menu
+    public final boolean performIdentifierAction(int i, int i2) {
+        return this.c.performIdentifierAction(i, i2);
+    }
+
+    @Override // android.view.Menu
+    public final boolean performShortcut(int i, KeyEvent keyEvent, int i2) {
+        return this.c.performShortcut(i, keyEvent, i2);
+    }
+
+    @Override // android.view.Menu
+    public final void removeGroup(int i) {
+        if (((by1) this.b) != null) {
+            int i2 = 0;
+            while (true) {
+                by1 by1Var = (by1) this.b;
+                if (i2 >= by1Var.e) {
+                    break;
+                }
+                if (((p32) by1Var.e(i2)).getGroupId() == i) {
+                    ((by1) this.b).f(i2);
+                    i2--;
+                }
+                i2++;
+            }
+        }
+        this.c.removeGroup(i);
+    }
+
+    @Override // android.view.Menu
+    public final void removeItem(int i) {
+        if (((by1) this.b) != null) {
+            int i2 = 0;
+            while (true) {
+                by1 by1Var = (by1) this.b;
+                if (i2 >= by1Var.e) {
+                    break;
+                }
+                if (((p32) by1Var.e(i2)).getItemId() == i) {
+                    ((by1) this.b).f(i2);
+                    break;
+                }
+                i2++;
+            }
+        }
+        this.c.removeItem(i);
+    }
+
+    @Override // android.view.Menu
+    public final void setGroupCheckable(int i, boolean z, boolean z2) {
+        this.c.setGroupCheckable(i, z, z2);
+    }
+
+    @Override // android.view.Menu
+    public final void setGroupEnabled(int i, boolean z) {
+        this.c.setGroupEnabled(i, z);
+    }
+
+    @Override // android.view.Menu
+    public final void setGroupVisible(int i, boolean z) {
+        this.c.setGroupVisible(i, z);
+    }
+
+    @Override // android.view.Menu
+    public final void setQwertyMode(boolean z) {
+        this.c.setQwertyMode(z);
+    }
+
+    @Override // android.view.Menu
+    public final int size() {
+        return this.c.f.size();
+    }
+
+    @Override // android.view.Menu
+    public final SubMenu addSubMenu(int i) {
+        return this.c.addSubMenu(i);
+    }
+
+    @Override // android.view.Menu
+    public final SubMenu addSubMenu(int i, int i2, int i3, CharSequence charSequence) {
+        return this.c.addSubMenu(i, i2, i3, charSequence);
+    }
+
+    @Override // android.view.Menu
+    public final SubMenu addSubMenu(int i, int i2, int i3, int i4) {
+        return this.c.addSubMenu(i, i2, i3, i4);
+    }
+
+    @Override // android.view.Menu
+    public final MenuItem add(int i) {
+        return f(this.c.add(i));
+    }
+
+    @Override // android.view.Menu
+    public final MenuItem add(int i, int i2, int i3, CharSequence charSequence) {
+        return f(this.c.a(i, i2, i3, charSequence));
+    }
+
+    @Override // android.view.Menu
+    public final MenuItem add(int i, int i2, int i3, int i4) {
+        return f(this.c.add(i, i2, i3, i4));
     }
 }

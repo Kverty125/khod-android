@@ -1,13 +1,25 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
-/* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class su1 extends dl0 implements vk0 {
-    public static final su1 jj = new su1(2, uu1.class, "createSegment", "createSegment(JLkotlinx/coroutines/sync/SemaphoreSegment;)Lkotlinx/coroutines/sync/SemaphoreSegment;", 1);
+import java.util.List;
 
-    @Override // defpackage.vk0
-    public final Object g(Object obj, Object obj2) {
-        int i = uu1.a;
-        return new vu1(((Number) obj).longValue(), (vu1) obj2, 0);
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
+/* JADX INFO: loaded from: classes.dex */
+public final class su1 {
+    public final String a;
+    public final int b;
+    public final int c;
+    public final int d;
+    public final int e;
+    public final List f;
+    public final sk0 g;
+
+    public su1(String str, int i, int i2, int i3, int i4, List list, sk0 sk0Var) {
+        this.a = str;
+        this.b = i;
+        this.c = i2;
+        this.d = i3;
+        this.e = i4;
+        this.f = list;
+        this.g = sk0Var;
     }
 }

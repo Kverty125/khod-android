@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="ch_goal_mate_n">
+        <item quantity="one">Checkmate in %d move.</item>
+        <item quantity="other">Checkmate in %d moves.</item>
+    </plurals>
+    <plurals name="chat_unread_count">
+        <item quantity="one">%d new message</item>
+        <item quantity="other">%d new messages</item>
+    </plurals>
+    <plurals name="fb_streak">
+        <item quantity="one">%d-day streak</item>
+        <item quantity="other">%d-day streak</item>
+    </plurals>
+    <plurals name="native_legal">
+        <item quantity="one">This piece has %d legal continuation. Select a marked square.</item>
+        <item quantity="other">This piece has %d legal continuations. Select a marked square.</item>
+    </plurals>
+    <plurals name="stats_saved_games">
+        <item quantity="one">%1$s saved game</item>
+        <item quantity="other">%1$s saved games</item>
+    </plurals>
+    <plurals name="teach_ahead_back_rank_1">
+        <item quantity="one">In %1$d move your back rank could become a problem. A flight square would help.</item>
+        <item quantity="other">In %1$d moves your back rank could become a problem. A flight square would help.</item>
+    </plurals>
+    <plurals name="teach_ahead_discovered_1">
+        <item quantity="one">In %1$d move your opponent could unmask a discovered attack. Check their lines.</item>
+        <item quantity="other">In %1$d moves your opponent could unmask a discovered attack. Check their lines.</item>
+    </plurals>
+    <plurals name="teach_ahead_fork_1">
+        <item quantity="one">Careful: a fork could come in %1$d move. Keep your pieces protected.</item>
+        <item quantity="other">Careful: a fork could come in %1$d moves. Keep your pieces protected.</item>
+    </plurals>
+    <plurals name="teach_ahead_fork_2">
+        <item quantity="one">A fork on %2$s could appear in %1$d move. Plan for it now.</item>
+        <item quantity="other">A fork on %2$s could appear in %1$d moves. Plan for it now.</item>
+    </plurals>
+    <plurals name="teach_ahead_mate_1">
+        <item quantity="one">Your opponent is building a mating attack: mate could come in %1$d move.</item>
+        <item quantity="other">Your opponent is building a mating attack: mate could come in %1$d moves.</item>
+    </plurals>
+    <plurals name="teach_ahead_pin_1">
+        <item quantity="one">Careful: in %1$d move a piece of yours could get pinned. Watch the lines to your king and queen.</item>
+        <item quantity="other">Careful: in %1$d moves a piece of yours could get pinned. Watch the lines to your king and queen.</item>
+    </plurals>
+    <plurals name="teach_ahead_skewer_1">
+        <item quantity="one">In %1$d move a skewer could hit two of your pieces on one line.</item>
+        <item quantity="other">In %1$d moves a skewer could hit two of your pieces on one line.</item>
+    </plurals>
+    <plurals name="teach_praise_found_1">
+        <item quantity="one">You found it! That is %1$d in a row.</item>
+        <item quantity="other">You found it! That is %1$d in a row.</item>
+    </plurals>
+    <plurals name="teach_summary_mistakes_1">
+        <item quantity="one">Last game: one mistake to learn from. Tap for the idea behind it.</item>
+        <item quantity="other">Last game: %1$d mistakes to learn from. Tap for the idea that came up most.</item>
+    </plurals>
+</resources>

@@ -1,63 +1,29 @@
 .class public abstract Ld5;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # direct methods
-.method public static a(Landroid/content/res/Configuration;Landroid/content/res/Configuration;Landroid/content/res/Configuration;)V
-    .locals 1
+.method public static a(Landroid/os/PowerManager;)Z
+    .locals 0
 
     .line 1
-    invoke-virtual {p0}, Landroid/content/res/Configuration;->getLocales()Landroid/os/LocaleList;
+    invoke-virtual {p0}, Landroid/os/PowerManager;->isPowerSaveMode()Z
 
     .line 2
     .line 3
     .line 4
-    move-result-object p0
-
-    .line 5
-    invoke-virtual {p1}, Landroid/content/res/Configuration;->getLocales()Landroid/os/LocaleList;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object v0
-
-    .line 9
-    invoke-virtual {p0, v0}, Landroid/os/LocaleList;->equals(Ljava/lang/Object;)Z
-
-    .line 10
-    .line 11
-    .line 12
     move-result p0
 
-    .line 13
-    if-nez p0, :cond_0
-
-    .line 14
-    .line 15
-    invoke-virtual {p2, v0}, Landroid/content/res/Configuration;->setLocales(Landroid/os/LocaleList;)V
-
-    .line 16
-    .line 17
-    .line 18
-    iget-object p0, p1, Landroid/content/res/Configuration;->locale:Ljava/util/Locale;
-
-    .line 19
-    .line 20
-    iput-object p0, p2, Landroid/content/res/Configuration;->locale:Ljava/util/Locale;
-
-    .line 21
-    .line 22
-    :cond_0
-    return-void
+    .line 5
+    return p0
 .end method
 
-.method public static b(Landroid/content/res/Configuration;)Ldx0;
+.method public static b(Ljava/util/Locale;)Ljava/lang/String;
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Landroid/content/res/Configuration;->getLocales()Landroid/os/LocaleList;
+    invoke-virtual {p0}, Ljava/util/Locale;->toLanguageTag()Ljava/lang/String;
 
     .line 2
     .line 3
@@ -65,93 +31,5 @@
     move-result-object p0
 
     .line 5
-    invoke-virtual {p0}, Landroid/os/LocaleList;->toLanguageTags()Ljava/lang/String;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    invoke-static {p0}, Ldx0;->a(Ljava/lang/String;)Ldx0;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object p0
-
-    .line 13
     return-object p0
-.end method
-
-.method public static c(Ldx0;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ldx0;->a:Lex0;
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lex0;->a:Landroid/os/LocaleList;
-
-    .line 4
-    .line 5
-    invoke-virtual {p0}, Landroid/os/LocaleList;->toLanguageTags()Ljava/lang/String;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    invoke-static {p0}, Landroid/os/LocaleList;->forLanguageTags(Ljava/lang/String;)Landroid/os/LocaleList;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object p0
-
-    .line 13
-    invoke-static {p0}, Landroid/os/LocaleList;->setDefault(Landroid/os/LocaleList;)V
-
-    .line 14
-    .line 15
-    .line 16
-    return-void
-.end method
-
-.method public static d(Landroid/content/res/Configuration;Ldx0;)V
-    .locals 0
-
-    .line 1
-    iget-object p1, p1, Ldx0;->a:Lex0;
-
-    .line 2
-    .line 3
-    iget-object p1, p1, Lex0;->a:Landroid/os/LocaleList;
-
-    .line 4
-    .line 5
-    invoke-virtual {p1}, Landroid/os/LocaleList;->toLanguageTags()Ljava/lang/String;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p1
-
-    .line 9
-    invoke-static {p1}, Landroid/os/LocaleList;->forLanguageTags(Ljava/lang/String;)Landroid/os/LocaleList;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object p1
-
-    .line 13
-    invoke-virtual {p0, p1}, Landroid/content/res/Configuration;->setLocales(Landroid/os/LocaleList;)V
-
-    .line 14
-    .line 15
-    .line 16
-    return-void
 .end method

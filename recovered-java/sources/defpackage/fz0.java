@@ -1,51 +1,92 @@
 package defpackage;
 
-import android.widget.TextView;
+import com.chess.assistant.CaptureService;
 import com.chess.assistant.MainActivity;
+import java.time.LocalDate;
+import java.util.ArrayList;
 import java.util.LinkedHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class fz0 implements vk0 {
-    public final /* synthetic */ MainActivity c;
-    public final /* synthetic */ boolean d;
+public final /* synthetic */ class fz0 implements hk0 {
+    public final /* synthetic */ byte c;
 
-    public /* synthetic */ fz0(MainActivity mainActivity, boolean z) {
-        this.c = mainActivity;
-        this.d = z;
+    public /* synthetic */ fz0(byte b) {
+        this.c = b;
     }
 
-    @Override // defpackage.vk0
-    public final Object g(Object obj, Object obj2) {
-        String str = (String) obj;
-        boolean zBooleanValue = ((Boolean) obj2).booleanValue();
-        LinkedHashMap linkedHashMap = MainActivity.J;
-        MainActivity mainActivity = this.c;
-        a70.d(mainActivity, str);
-        String strYy = str != null ? z90.yy(str) : null;
-        if (strYy != null) {
-            a70.e(mainActivity, !zBooleanValue);
-        } else {
-            mainActivity.getSharedPreferences("display_name", 0).edit().remove("rank_opt_out").apply();
+    @Override // defpackage.hk0
+    public final Object a() {
+        switch (this.c) {
+            case 0:
+                LinkedHashMap linkedHashMap = MainActivity.I;
+                return qc2.a;
+            case 1:
+                LinkedHashMap linkedHashMap2 = MainActivity.I;
+                return qc2.a;
+            case 2:
+                LinkedHashMap linkedHashMap3 = MainActivity.I;
+                boolean z = CaptureService.M5;
+                return Boolean.valueOf(CaptureService.M5);
+            case 3:
+                LinkedHashMap linkedHashMap4 = MainActivity.I;
+                return qc2.a;
+            case 4:
+                LinkedHashMap linkedHashMap5 = MainActivity.I;
+                return qc2.a;
+            case 5:
+                return qc2.a;
+            case 6:
+                ArrayList arrayList = ml0.h;
+                return Integer.valueOf(ml0.ii);
+            case 7:
+                return Long.valueOf(System.currentTimeMillis());
+            case 8:
+                return qc2.a;
+            case 9:
+                return qc2.a;
+            case 10:
+                return qc2.a;
+            case 11:
+                return qc2.a;
+            case 12:
+                return qc2.a;
+            case 13:
+                return qc2.a;
+            case 14:
+                return qc2.a;
+            case 15:
+                return qc2.a;
+            case 16:
+                return qc2.a;
+            case 17:
+                return qc2.a;
+            case 18:
+                return qc2.a;
+            case 19:
+                return qc2.a;
+            case 20:
+                return qc2.a;
+            case 21:
+                return qc2.a;
+            case 22:
+                return qc2.a;
+            case 23:
+                return qc2.a;
+            case 24:
+                return qc2.a;
+            case 25:
+                return qc2.a;
+            case 26:
+                return qc2.a;
+            case 27:
+                return qc2.a;
+            case 28:
+                return rk1.b();
+            default:
+                String string = LocalDate.now().toString();
+                string.getClass();
+                return string;
         }
-        if (zBooleanValue && strYy != null) {
-            mainActivity.getApplicationContext().getSharedPreferences("challenges", 0).edit().putString("nick", strYy).apply();
-        } else if (this.d) {
-            mainActivity.getApplicationContext().getSharedPreferences("challenges", 0).edit().remove("nick").apply();
-        }
-        bp0 bp0Var = mainActivity.n;
-        if (bp0Var != null) {
-            TextView textView = bp0Var.tt;
-            if (textView == null) {
-                yq0.d2("greeting");
-                throw null;
-            }
-            textView.setText(bp0Var.e());
-            jw1 jw1Var = bp0Var.d3;
-            if (jw1Var != null) {
-                jw1Var.ii();
-            }
-        }
-        return zb2.a;
     }
 }

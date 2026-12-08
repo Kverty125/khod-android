@@ -1,31 +1,242 @@
-.class public final synthetic Llz1;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final Llz1;
+.super Lm;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Lrk0;
+.implements Lw21;
 
 
 # instance fields
-.field public final synthetic c:B
+.field public e:Landroid/content/Context;
 
-.field public final synthetic d:Lpz1;
+.field public f:Landroidx/appcompat/widget/ActionBarContextView;
+
+.field public g:Ll11;
+
+.field public h:Ljava/lang/ref/WeakReference;
+
+.field public ii:Z
+
+.field public jj:Ly21;
 
 
-# direct methods
-.method public synthetic constructor <init>(Lpz1;B)V
-    .locals 0
+# virtual methods
+.method public final a()V
+    .locals 1
 
     .line 1
-    iput-byte p2, p0, Llz1;->c:B
+    iget-boolean v0, p0, Llz1;->ii:Z
 
     .line 2
     .line 3
-    iput-object p1, p0, Llz1;->d:Lpz1;
+    if-eqz v0, :cond_0
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    return-void
+
+    .line 6
+    :cond_0
+    const/4 v0, 0x1
+
+    .line 7
+    iput-boolean v0, p0, Llz1;->ii:Z
+
+    .line 8
+    .line 9
+    iget-object v0, p0, Llz1;->g:Ll11;
+
+    .line 10
+    .line 11
+    invoke-virtual {v0, p0}, Ll11;->h(Lm;)V
+
+    .line 12
+    .line 13
+    .line 14
+    return-void
+.end method
+
+.method public final b()Landroid/view/View;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Llz1;->h:Ljava/lang/ref/WeakReference;
+
+    .line 2
+    .line 3
+    if-eqz p0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    check-cast p0, Landroid/view/View;
+
+    .line 10
+    .line 11
+    return-object p0
+
+    .line 12
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 13
+    return-object p0
+.end method
+
+.method public final c(Ly21;Landroid/view/MenuItem;)Z
+    .locals 0
+
+    .line 1
+    iget-object p1, p0, Llz1;->g:Ll11;
+
+    .line 2
+    .line 3
+    iget-object p1, p1, Ll11;->d:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    check-cast p1, Lq42;
+
+    .line 6
+    .line 7
+    invoke-virtual {p1, p0, p2}, Lq42;->tt(Lm;Landroid/view/MenuItem;)Z
+
+    .line 8
+    .line 9
+    .line 10
+    move-result p0
+
+    .line 11
+    return p0
+.end method
+
+.method public final d()Ly21;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Llz1;->jj:Ly21;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final e()Landroid/view/MenuInflater;
+    .locals 1
+
+    .line 1
+    new-instance v0, Lo32;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Llz1;->f:Landroidx/appcompat/widget/ActionBarContextView;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    invoke-direct {v0, p0}, Lo32;-><init>(Landroid/content/Context;)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-object v0
+.end method
+
+.method public final f()Ljava/lang/CharSequence;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Llz1;->f:Landroidx/appcompat/widget/ActionBarContextView;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Landroidx/appcompat/widget/ActionBarContextView;->getSubtitle()Ljava/lang/CharSequence;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
+.end method
+
+.method public final g(Ly21;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Llz1;->ii()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Llz1;->f:Landroidx/appcompat/widget/ActionBarContextView;
+
+    .line 5
+    .line 6
+    iget-object p0, p0, Landroidx/appcompat/widget/ActionBarContextView;->f:Li;
+
+    .line 7
+    .line 8
+    if-eqz p0, :cond_0
+
+    .line 9
+    .line 10
+    invoke-virtual {p0}, Li;->ll()Z
+
+    .line 11
+    .line 12
+    .line 13
+    :cond_0
+    return-void
+.end method
+
+.method public final h()Ljava/lang/CharSequence;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Llz1;->f:Landroidx/appcompat/widget/ActionBarContextView;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Landroidx/appcompat/widget/ActionBarContextView;->getTitle()Ljava/lang/CharSequence;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
+.end method
+
+.method public final ii()V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Llz1;->g:Ll11;
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Llz1;->jj:Ly21;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p0, v1}, Ll11;->ii(Lm;Ly21;)Z
 
     .line 6
     .line 7
@@ -33,120 +244,158 @@
     return-void
 .end method
 
-
-# virtual methods
-.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 3
+.method public final jj()Z
+    .locals 0
 
     .line 1
-    iget-byte v0, p0, Llz1;->c:B
+    iget-object p0, p0, Llz1;->f:Landroidx/appcompat/widget/ActionBarContextView;
 
     .line 2
     .line 3
-    sget-object v1, Lzb2;->a:Lzb2;
+    iget-boolean p0, p0, Landroidx/appcompat/widget/ActionBarContextView;->uu:Z
 
     .line 4
     .line 5
-    const/4 v2, 0x0
+    return p0
+.end method
 
+.method public final kk(Landroid/view/View;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Llz1;->f:Landroidx/appcompat/widget/ActionBarContextView;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1}, Landroidx/appcompat/widget/ActionBarContextView;->setCustomView(Landroid/view/View;)V
+
+    .line 4
+    .line 5
     .line 6
-    iget-object p0, p0, Llz1;->d:Lpz1;
+    if-eqz p1, :cond_0
 
     .line 7
     .line 8
-    check-cast p1, Ljava/lang/Integer;
+    new-instance v0, Ljava/lang/ref/WeakReference;
 
     .line 9
     .line 10
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+    invoke-direct {v0, p1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
 
     .line 11
     .line 12
     .line 13
-    move-result p1
+    goto :goto_0
 
     .line 14
-    packed-switch v0, :pswitch_data_0
+    :cond_0
+    const/4 v0, 0x0
 
     .line 15
+    :goto_0
+    iput-object v0, p0, Llz1;->h:Ljava/lang/ref/WeakReference;
+
     .line 16
     .line 17
-    iget v0, p0, Lpz1;->kk:I
+    return-void
+.end method
 
-    .line 18
-    .line 19
-    if-eq p1, v0, :cond_0
+.method public final ll(I)V
+    .locals 1
 
-    .line 20
-    .line 21
-    iput p1, p0, Lpz1;->kk:I
+    .line 1
+    iget-object v0, p0, Llz1;->e:Landroid/content/Context;
 
-    .line 22
-    .line 23
-    iput-boolean v2, p0, Lpz1;->nn:Z
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
-    .line 24
-    .line 25
-    invoke-virtual {p0}, Lpz1;->ii()V
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
 
-    .line 26
-    .line 27
-    .line 28
-    :cond_0
-    return-object v1
+    .line 7
+    invoke-virtual {p0, p1}, Llz1;->mm(Ljava/lang/CharSequence;)V
 
-    .line 29
-    :pswitch_0
-    const/4 v0, 0x1
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method
 
-    .line 30
-    if-eq p1, v0, :cond_1
+.method public final mm(Ljava/lang/CharSequence;)V
+    .locals 0
 
-    .line 31
-    .line 32
-    move v0, v2
+    .line 1
+    iget-object p0, p0, Llz1;->f:Landroidx/appcompat/widget/ActionBarContextView;
 
-    .line 33
-    :cond_1
-    iget-boolean p1, p0, Lpz1;->jj:Z
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Landroidx/appcompat/widget/ActionBarContextView;->setSubtitle(Ljava/lang/CharSequence;)V
 
-    .line 34
-    .line 35
-    if-eq v0, p1, :cond_2
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
 
-    .line 36
-    .line 37
-    iput-boolean v0, p0, Lpz1;->jj:Z
+.method public final nn(I)V
+    .locals 1
 
-    .line 38
-    .line 39
-    iget-object p1, p0, Lpz1;->d:Landroid/widget/LinearLayout;
+    .line 1
+    iget-object v0, p0, Llz1;->e:Landroid/content/Context;
 
-    .line 40
-    .line 41
-    invoke-virtual {p1}, Landroid/view/ViewGroup;->removeAllViews()V
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
-    .line 42
-    .line 43
-    .line 44
-    iput-boolean v2, p0, Lpz1;->nn:Z
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
 
-    .line 45
-    .line 46
-    invoke-virtual {p0}, Lpz1;->ii()V
+    .line 7
+    invoke-virtual {p0, p1}, Llz1;->oo(Ljava/lang/CharSequence;)V
 
-    .line 47
-    .line 48
-    .line 49
-    :cond_2
-    return-object v1
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method
 
-    .line 50
-    nop
+.method public final oo(Ljava/lang/CharSequence;)V
+    .locals 0
 
-    .line 51
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 1
+    iget-object p0, p0, Llz1;->f:Landroidx/appcompat/widget/ActionBarContextView;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Landroidx/appcompat/widget/ActionBarContextView;->setTitle(Ljava/lang/CharSequence;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final pp(Z)V
+    .locals 0
+
+    .line 1
+    iput-boolean p1, p0, Lm;->d:Z
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Llz1;->f:Landroidx/appcompat/widget/ActionBarContextView;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0, p1}, Landroidx/appcompat/widget/ActionBarContextView;->setTitleOptional(Z)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
 .end method

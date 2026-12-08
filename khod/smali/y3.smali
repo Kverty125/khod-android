@@ -1,6 +1,6 @@
 .class public final Ly3;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # static fields
@@ -30,22 +30,27 @@
 
 
 # virtual methods
-.method public final a()Ljava/lang/String;
+.method public final a(Landroid/content/Context;)Ljava/io/File;
     .locals 0
 
     .line 1
-    invoke-static {}, Landroid/app/Application;->getProcessName()Ljava/lang/String;
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
     .line 4
-    move-result-object p0
+    invoke-virtual {p1}, Landroid/content/Context;->getNoBackupFilesDir()Ljava/io/File;
 
     .line 5
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 6
     .line 7
+    move-result-object p0
+
     .line 8
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 9
+    .line 10
+    .line 11
     return-object p0
 .end method

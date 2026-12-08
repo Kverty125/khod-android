@@ -15,20 +15,20 @@ import android.widget.LinearLayout;
 import android.widget.TextView;
 import com.aero.khod.R;
 import defpackage.d;
-import defpackage.do1;
 import defpackage.ff2;
 import defpackage.i;
 import defpackage.in;
-import defpackage.l31;
-import defpackage.le2;
+import defpackage.jo1;
 import defpackage.m;
-import defpackage.m40;
-import defpackage.t21;
+import defpackage.n40;
+import defpackage.q31;
+import defpackage.rf2;
 import defpackage.up;
-import defpackage.xe2;
-import defpackage.yq0;
+import defpackage.y21;
+import defpackage.zf2;
+import defpackage.zq0;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public class ActionBarContextView extends ViewGroup {
     public final d c;
@@ -36,7 +36,7 @@ public class ActionBarContextView extends ViewGroup {
     public ActionMenuView e;
     public i f;
     public int g;
-    public xe2 h;
+    public rf2 h;
     public boolean ii;
     public boolean jj;
     public CharSequence kk;
@@ -62,8 +62,8 @@ public class ActionBarContextView extends ViewGroup {
         } else {
             this.d = new ContextThemeWrapper(context, typedValue.resourceId);
         }
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, do1.d, R.attr.actionModeStyle, 0);
-        setBackground((!typedArrayObtainStyledAttributes.hasValue(0) || (resourceId = typedArrayObtainStyledAttributes.getResourceId(0, 0)) == 0) ? typedArrayObtainStyledAttributes.getDrawable(0) : yq0.pp(context, resourceId));
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, jo1.d, R.attr.actionModeStyle, 0);
+        setBackground((!typedArrayObtainStyledAttributes.hasValue(0) || (resourceId = typedArrayObtainStyledAttributes.getResourceId(0, 0)) == 0) ? typedArrayObtainStyledAttributes.getDrawable(0) : zq0.pp(context, resourceId));
         this.ss = typedArrayObtainStyledAttributes.getResourceId(5, 0);
         this.tt = typedArrayObtainStyledAttributes.getResourceId(4, 0);
         this.g = typedArrayObtainStyledAttributes.getLayoutDimension(3, 0);
@@ -101,7 +101,7 @@ public class ActionBarContextView extends ViewGroup {
         View viewFindViewById = this.mm.findViewById(R.id.action_mode_close_button);
         this.nn = viewFindViewById;
         viewFindViewById.setOnClickListener(new up(mVar, b));
-        t21 t21VarD = mVar.d();
+        y21 y21VarD = mVar.d();
         i iVar = this.f;
         if (iVar != null) {
             iVar.d();
@@ -115,20 +115,20 @@ public class ActionBarContextView extends ViewGroup {
         iVar2.nn = true;
         iVar2.oo = true;
         ViewGroup.LayoutParams layoutParams = new ViewGroup.LayoutParams(-2, -1);
-        t21VarD.b(this.f, this.d);
+        y21VarD.b(this.f, this.d);
         i iVar3 = this.f;
-        l31 l31Var = iVar3.jj;
-        if (l31Var == null) {
-            l31 l31Var2 = (l31) iVar3.f.inflate(iVar3.h, (ViewGroup) this, false);
-            iVar3.jj = l31Var2;
-            l31Var2.b(iVar3.e);
+        q31 q31Var = iVar3.jj;
+        if (q31Var == null) {
+            q31 q31Var2 = (q31) iVar3.f.inflate(iVar3.h, (ViewGroup) this, false);
+            iVar3.jj = q31Var2;
+            q31Var2.b(iVar3.e);
             iVar3.g();
         }
-        l31 l31Var3 = iVar3.jj;
-        if (l31Var != l31Var3) {
-            ((ActionMenuView) l31Var3).setPresenter(iVar3);
+        q31 q31Var3 = iVar3.jj;
+        if (q31Var != q31Var3) {
+            ((ActionMenuView) q31Var3).setPresenter(iVar3);
         }
-        ActionMenuView actionMenuView = (ActionMenuView) l31Var3;
+        ActionMenuView actionMenuView = (ActionMenuView) q31Var3;
         this.e = actionMenuView;
         actionMenuView.setBackground(null);
         addView(this.e, layoutParams);
@@ -202,47 +202,47 @@ public class ActionBarContextView extends ViewGroup {
     /* JADX INFO: renamed from: h, reason: merged with bridge method [inline-methods] */
     public final void setVisibility(int i) {
         if (i != getVisibility()) {
-            xe2 xe2Var = this.h;
-            if (xe2Var != null) {
-                xe2Var.b();
+            rf2 rf2Var = this.h;
+            if (rf2Var != null) {
+                rf2Var.b();
             }
             super.setVisibility(i);
         }
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    public final xe2 ii(long j, int i) {
-        xe2 xe2Var = this.h;
-        if (xe2Var != null) {
-            xe2Var.b();
+    public final rf2 ii(long j, int i) {
+        rf2 rf2Var = this.h;
+        if (rf2Var != null) {
+            rf2Var.b();
         }
         d dVar = this.c;
         if (i != 0) {
-            xe2 xe2VarB = le2.b(this);
-            xe2VarB.a(0.0f);
-            xe2VarB.c(j);
-            dVar.c.h = xe2VarB;
+            rf2 rf2VarB = ff2.b(this);
+            rf2VarB.a(0.0f);
+            rf2VarB.c(j);
+            dVar.c.h = rf2VarB;
             dVar.b = i;
-            xe2VarB.d(dVar);
-            return xe2VarB;
+            rf2VarB.d(dVar);
+            return rf2VarB;
         }
         if (getVisibility() != 0) {
             setAlpha(0.0f);
         }
-        xe2 xe2VarB2 = le2.b(this);
-        xe2VarB2.a(1.0f);
-        xe2VarB2.c(j);
-        dVar.c.h = xe2VarB2;
+        rf2 rf2VarB2 = ff2.b(this);
+        rf2VarB2.a(1.0f);
+        rf2VarB2.c(j);
+        dVar.c.h = rf2VarB2;
         dVar.b = i;
-        xe2VarB2.d(dVar);
-        return xe2VarB2;
+        rf2VarB2.d(dVar);
+        return rf2VarB2;
     }
 
     @Override // android.view.View
     public final void onConfigurationChanged(Configuration configuration) {
         int i;
         super.onConfigurationChanged(configuration);
-        TypedArray typedArrayObtainStyledAttributes = getContext().obtainStyledAttributes(null, do1.a, R.attr.actionBarStyle, 0);
+        TypedArray typedArrayObtainStyledAttributes = getContext().obtainStyledAttributes(null, jo1.a, R.attr.actionBarStyle, 0);
         setContentHeight(typedArrayObtainStyledAttributes.getLayoutDimension(13, 0));
         typedArrayObtainStyledAttributes.recycle();
         i iVar = this.f;
@@ -258,9 +258,9 @@ public class ActionBarContextView extends ViewGroup {
                 i = i2 >= 360 ? 3 : 2;
             }
             iVar.rr = i;
-            t21 t21Var = iVar.e;
-            if (t21Var != null) {
-                t21Var.pp(true);
+            y21 y21Var = iVar.e;
+            if (y21Var != null) {
+                y21Var.pp(true);
             }
         }
     }
@@ -302,7 +302,7 @@ public class ActionBarContextView extends ViewGroup {
     public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
         int i5;
         int i6;
-        boolean z2 = ff2.a;
+        boolean z2 = zf2.a;
         boolean z3 = getLayoutDirection() == 1;
         int paddingRight = z3 ? (i3 - i) - getPaddingRight() : getPaddingLeft();
         int paddingTop = getPaddingTop();
@@ -340,11 +340,11 @@ public class ActionBarContextView extends ViewGroup {
     @Override // android.view.View
     public final void onMeasure(int i, int i2) {
         if (View.MeasureSpec.getMode(i) != 1073741824) {
-            m40.f(getClass().getSimpleName().concat(" can only be used with android:layout_width=\"match_parent\" (or fill_parent)"));
+            n40.f(getClass().getSimpleName().concat(" can only be used with android:layout_width=\"match_parent\" (or fill_parent)"));
             return;
         }
         if (View.MeasureSpec.getMode(i2) == 0) {
-            m40.f(getClass().getSimpleName().concat(" can only be used with android:layout_height=\"wrap_content\""));
+            n40.f(getClass().getSimpleName().concat(" can only be used with android:layout_height=\"wrap_content\""));
             return;
         }
         int size = View.MeasureSpec.getSize(i);
@@ -458,7 +458,7 @@ public class ActionBarContextView extends ViewGroup {
     public void setTitle(CharSequence charSequence) {
         this.kk = charSequence;
         d();
-        le2.qq(this, charSequence);
+        ff2.qq(this, charSequence);
     }
 
     public void setTitleOptional(boolean z) {

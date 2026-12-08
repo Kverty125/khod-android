@@ -1,22 +1,34 @@
 package defpackage;
 
-import android.os.Handler;
-import android.os.Looper;
+import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public class dm2 extends Handler {
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public dm2(Looper looper, byte b) {
-        super(looper);
-        switch (b) {
-            case 2:
-                super(looper);
-                Looper.getMainLooper();
-                break;
-            default:
-                Looper.getMainLooper();
-                break;
+public final class dm2 {
+    public final c4 a;
+    public final ag0 b;
+
+    public /* synthetic */ dm2(c4 c4Var, ag0 ag0Var) {
+        this.a = c4Var;
+        this.b = ag0Var;
+    }
+
+    public final boolean equals(Object obj) {
+        if (obj == null || !(obj instanceof dm2)) {
+            return false;
         }
+        dm2 dm2Var = (dm2) obj;
+        return ao2.tt(this.a, dm2Var.a) && ao2.tt(this.b, dm2Var.b);
+    }
+
+    public final int hashCode() {
+        return Arrays.hashCode(new Object[]{this.a, this.b});
+    }
+
+    public final String toString() {
+        fk1 fk1Var = new fk1(this);
+        fk1Var.b(this.a, "key");
+        fk1Var.b(this.b, "feature");
+        return fk1Var.toString();
     }
 }

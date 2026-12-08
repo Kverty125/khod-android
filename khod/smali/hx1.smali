@@ -1,23 +1,14 @@
-.class public final synthetic Lhx1;
+.class public final Lhx1;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final synthetic a:Lcom/google/android/material/sidesheet/SideSheetBehavior;
-
-.field public final synthetic b:Landroid/view/ViewGroup$MarginLayoutParams;
-
-.field public final synthetic c:I
-
-.field public final synthetic d:Landroid/view/View;
+.field public final a:Landroid/content/SharedPreferences;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/google/android/material/sidesheet/SideSheetBehavior;Landroid/view/ViewGroup$MarginLayoutParams;ILandroid/view/View;)V
+.method public constructor <init>(Landroid/content/SharedPreferences;)V
     .locals 0
 
     .line 1
@@ -26,79 +17,208 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lhx1;->a:Lcom/google/android/material/sidesheet/SideSheetBehavior;
+    iput-object p1, p0, Lhx1;->a:Landroid/content/SharedPreferences;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lhx1;->b:Landroid/view/ViewGroup$MarginLayoutParams;
-
-    .line 7
-    .line 8
-    iput p3, p0, Lhx1;->c:I
-
-    .line 9
-    .line 10
-    iput-object p4, p0, Lhx1;->d:Landroid/view/View;
-
-    .line 11
-    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
+.method public final a(Ljava/util/LinkedHashMap;)V
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lhx1;->a:Lcom/google/android/material/sidesheet/SideSheetBehavior;
+    iget-object p0, p0, Lhx1;->a:Landroid/content/SharedPreferences;
 
     .line 2
     .line 3
-    iget-object v0, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lyz1;
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
     .line 4
     .line 5
-    const/4 v1, 0x0
-
     .line 6
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedFraction()F
+    move-result-object p0
 
     .line 7
+    invoke-virtual {p1}, Ljava/util/LinkedHashMap;->entrySet()Ljava/util/Set;
+
     .line 8
     .line 9
-    move-result p1
-
     .line 10
-    iget v2, p0, Lhx1;->c:I
+    move-result-object p1
 
     .line 11
-    .line 12
-    invoke-static {v2, v1, p1}, Lw3;->b(IIF)I
+    invoke-interface {p1}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
 
+    .line 12
     .line 13
     .line 14
+    move-result-object p1
+
     .line 15
-    move-result p1
+    :goto_0
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
 
     .line 16
-    iget-object v1, p0, Lhx1;->b:Landroid/view/ViewGroup$MarginLayoutParams;
-
     .line 17
     .line 18
-    invoke-virtual {v0, v1, p1}, Lyz1;->as(Landroid/view/ViewGroup$MarginLayoutParams;I)V
+    move-result v0
 
     .line 19
+    if-eqz v0, :cond_3
+
     .line 20
     .line 21
-    iget-object p0, p0, Lhx1;->d:Landroid/view/View;
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     .line 22
     .line 23
-    invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
-
     .line 24
+    move-result-object v0
+
     .line 25
+    check-cast v0, Ljava/util/Map$Entry;
+
     .line 26
+    .line 27
+    invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object v1
+
+    .line 31
+    check-cast v1, Ljava/lang/String;
+
+    .line 32
+    .line 33
+    invoke-interface {v0}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object v0
+
+    .line 37
+    instance-of v2, v0, Ljava/lang/Boolean;
+
+    .line 38
+    .line 39
+    if-eqz v2, :cond_0
+
+    .line 40
+    .line 41
+    check-cast v0, Ljava/lang/Boolean;
+
+    .line 42
+    .line 43
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 44
+    .line 45
+    .line 46
+    move-result v0
+
+    .line 47
+    invoke-interface {p0, v1, v0}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+
+    .line 48
+    .line 49
+    .line 50
+    goto :goto_0
+
+    .line 51
+    :cond_0
+    instance-of v2, v0, Ljava/lang/Integer;
+
+    .line 52
+    .line 53
+    if-eqz v2, :cond_1
+
+    .line 54
+    .line 55
+    check-cast v0, Ljava/lang/Number;
+
+    .line 56
+    .line 57
+    invoke-virtual {v0}, Ljava/lang/Number;->intValue()I
+
+    .line 58
+    .line 59
+    .line 60
+    move-result v0
+
+    .line 61
+    invoke-interface {p0, v1, v0}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+
+    .line 62
+    .line 63
+    .line 64
+    goto :goto_0
+
+    .line 65
+    :cond_1
+    instance-of v2, v0, Ljava/lang/String;
+
+    .line 66
+    .line 67
+    if-eqz v2, :cond_2
+
+    .line 68
+    .line 69
+    check-cast v0, Ljava/lang/String;
+
+    .line 70
+    .line 71
+    invoke-interface {p0, v1, v0}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    .line 72
+    .line 73
+    .line 74
+    goto :goto_0
+
+    .line 75
+    :cond_2
+    const-string p0, "Unsupported preference type"
+
+    .line 76
+    .line 77
+    invoke-static {p0}, Ln40;->f(Ljava/lang/String;)V
+
+    .line 78
+    .line 79
+    .line 80
+    return-void
+
+    .line 81
+    :cond_3
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->commit()Z
+
+    .line 82
+    .line 83
+    .line 84
+    move-result p0
+
+    .line 85
+    if-eqz p0, :cond_4
+
+    .line 86
+    .line 87
+    return-void
+
+    .line 88
+    :cond_4
+    const-string p0, "Preferences not written"
+
+    .line 89
+    .line 90
+    invoke-static {p0}, Ln40;->f(Ljava/lang/String;)V
+
+    .line 91
+    .line 92
+    .line 93
     return-void
 .end method

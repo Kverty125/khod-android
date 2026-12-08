@@ -1,19 +1,22 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
-/* JADX INFO: loaded from: classes.dex */
-public final class gy1 {
-    public final String a;
-    public final String b;
-    public final String c;
-    public final kt0 d;
-    public final boolean e;
+import android.graphics.Outline;
+import android.view.View;
+import android.view.ViewOutlineProvider;
 
-    public gy1(String str, String str2, String str3, kt0 kt0Var, boolean z) {
-        this.a = str;
-        this.b = str2;
-        this.c = str3;
-        this.d = kt0Var;
-        this.e = z;
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
+/* JADX INFO: loaded from: classes.dex */
+public final class gy1 extends ViewOutlineProvider {
+    public final /* synthetic */ iy1 a;
+
+    public gy1(iy1 iy1Var) {
+        this.a = iy1Var;
+    }
+
+    @Override // android.view.ViewOutlineProvider
+    public final void getOutline(View view, Outline outline) {
+        view.getClass();
+        outline.getClass();
+        outline.setRoundRect(0, 0, view.getWidth(), view.getHeight(), this.a.getResources().getDisplayMetrics().density * 30.0f);
     }
 }

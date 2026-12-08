@@ -1,40 +1,30 @@
 package defpackage;
 
-import java.util.List;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class iu1 {
-    public static final gq1 c = new gq1("^[a-h][1-8][a-h][1-8][qrbn]?$");
-    public final String a;
-    public final List b;
+public final class iu1 implements AutoCloseable {
+    public boolean c;
+    public du1 d;
 
-    public iu1(String str, List list) {
-        str.getClass();
-        this.a = str;
-        this.b = list;
-    }
-
-    public final String a() {
-        return fy1.nn("position fen ", this.a, " moves ", ty.as(this.b, " ", null, null, null, 62));
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    public final synchronized void a(du1 du1Var) {
+        if (this.c) {
+            du1 du1Var2 = this.d;
+            if (du1Var2 != null) {
+                vj0.tt(du1Var2);
+            }
+            this.d = du1Var;
+        } else if (du1Var != null) {
+            vj0.yy(du1Var);
         }
-        if (!(obj instanceof iu1)) {
-            return false;
+    }
+
+    @Override // java.lang.AutoCloseable
+    public final synchronized void close() {
+        this.c = false;
+        du1 du1Var = this.d;
+        if (du1Var != null) {
+            vj0.tt(du1Var);
         }
-        iu1 iu1Var = (iu1) obj;
-        return yq0.a(this.a, iu1Var.a) && this.b.equals(iu1Var.b);
-    }
-
-    public final int hashCode() {
-        return this.b.hashCode() + (this.a.hashCode() * 31);
-    }
-
-    public final String toString() {
-        return "SearchHistory(baseFen=" + this.a + ", moves=" + this.b + ")";
+        this.d = null;
     }
 }

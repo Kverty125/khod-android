@@ -1,36 +1,123 @@
 .class public final Lnh2;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Lmh2;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# instance fields
-.field public final a:Ljava/lang/String;
-
-.field public final b:Ljava/lang/String;
+# static fields
+.field public static final ss:Lrh2;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-static {}, Luv1;->g()Landroid/view/WindowInsets;
 
     .line 2
     .line 3
     .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    move-result-object v0
 
     .line 5
+    const/4 v1, 0x0
+
     .line 6
+    invoke-static {v0, v1}, Lrh2;->g(Landroid/view/WindowInsets;Landroid/view/View;)Lrh2;
+
     .line 7
-    iput-object p1, p0, Lnh2;->a:Ljava/lang/String;
+    .line 8
+    .line 9
+    move-result-object v0
+
+    .line 10
+    sput-object v0, Lnh2;->ss:Lrh2;
+
+    .line 11
+    .line 12
+    return-void
+.end method
+
+.method public constructor <init>(Lrh2;Landroid/view/WindowInsets;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1, p2}, Lmh2;-><init>(Lrh2;Landroid/view/WindowInsets;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public f(I)Lmq0;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lhh2;->c:Landroid/view/WindowInsets;
+
+    .line 2
+    .line 3
+    invoke-static {p1}, Lqh2;->a(I)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p1
+
+    .line 7
+    invoke-static {p0, p1}, Luv1;->e(Landroid/view/WindowInsets;I)Landroid/graphics/Insets;
 
     .line 8
     .line 9
-    iput-object p2, p0, Lnh2;->b:Ljava/lang/String;
-
     .line 10
+    move-result-object p0
+
     .line 11
-    return-void
+    invoke-static {p0}, Lmq0;->d(Landroid/graphics/Insets;)Lmq0;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p0
+
+    .line 15
+    return-object p0
+.end method
+
+.method public g(I)Lmq0;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lhh2;->c:Landroid/view/WindowInsets;
+
+    .line 2
+    .line 3
+    invoke-static {p1}, Lqh2;->a(I)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p1
+
+    .line 7
+    invoke-static {p0, p1}, Luv1;->tt(Landroid/view/WindowInsets;I)Landroid/graphics/Insets;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p0
+
+    .line 11
+    invoke-static {p0}, Lmq0;->d(Landroid/graphics/Insets;)Lmq0;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p0
+
+    .line 15
+    return-object p0
 .end method

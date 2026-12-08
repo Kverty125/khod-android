@@ -1,24 +1,126 @@
 package defpackage;
 
-import java.util.Iterator;
-import java.util.concurrent.atomic.AtomicReference;
+import java.util.ArrayList;
+import java.util.EnumMap;
+import java.util.HashMap;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class t00 implements fv1 {
-    public final AtomicReference a;
+public abstract class t00 {
+    public static final q41 a;
+    public static final q41 b;
+    public static final q41 c;
+    public static final q41 d;
+    public static final q41 e;
+    public static final q41 f;
+    public static final q41 g;
+    public static final q41 h;
+    public static final ArrayList ii;
+    public static final ArrayList jj;
+    public static final ArrayList kk;
+    public static final ArrayList ll;
+    public static final ArrayList mm;
+    public static final ArrayList nn;
+    public static final ArrayList oo;
+    public static final ArrayList pp;
+    public static final q41 qq;
 
-    public t00(fv1 fv1Var) {
-        this.a = new AtomicReference(fv1Var);
-    }
-
-    @Override // defpackage.fv1
-    public final Iterator iterator() {
-        fv1 fv1Var = (fv1) this.a.getAndSet(null);
-        if (fv1Var != null) {
-            return fv1Var.iterator();
-        }
-        m40.f("This sequence can be consumed only once.");
-        return null;
+    static {
+        dz1 dz1Var = dz1.g;
+        dz1 dz1Var2 = dz1.ii;
+        a = new q41(dz1Var, dz1Var2);
+        dz1 dz1Var3 = dz1.e;
+        b = new q41(dz1Var, dz1Var3);
+        dz1 dz1Var4 = dz1.j0;
+        dz1 dz1Var5 = dz1.j2;
+        c = new q41(dz1Var4, dz1Var5);
+        dz1 dz1Var6 = dz1.i2;
+        d = new q41(dz1Var4, dz1Var6);
+        dz1 dz1Var7 = dz1.jj;
+        dz1 dz1Var8 = dz1.h;
+        e = new q41(dz1Var7, dz1Var8);
+        dz1 dz1Var9 = dz1.c;
+        dz1 dz1Var10 = dz1.f;
+        f = new q41(dz1Var9, dz1Var10);
+        dz1 dz1Var11 = dz1.j3;
+        dz1 dz1Var12 = dz1.j1;
+        g = new q41(dz1Var11, dz1Var12);
+        dz1 dz1Var13 = dz1.i0;
+        dz1 dz1Var14 = dz1.i3;
+        h = new q41(dz1Var13, dz1Var14);
+        ArrayList arrayList = new ArrayList();
+        ii = arrayList;
+        ArrayList arrayList2 = new ArrayList();
+        jj = arrayList2;
+        ArrayList arrayList3 = new ArrayList();
+        kk = arrayList3;
+        ArrayList arrayList4 = new ArrayList();
+        ll = arrayList4;
+        ArrayList arrayList5 = new ArrayList();
+        mm = arrayList5;
+        ArrayList arrayList6 = new ArrayList();
+        nn = arrayList6;
+        ArrayList arrayList7 = new ArrayList();
+        oo = arrayList7;
+        ArrayList arrayList8 = new ArrayList();
+        pp = arrayList8;
+        EnumMap enumMap = new EnumMap(vh1.class);
+        HashMap map = new HashMap(12);
+        dz1 dz1Var15 = dz1.go;
+        qq = new q41(dz1Var15, dz1Var15);
+        arrayList.add(dz1Var8);
+        arrayList.add(dz1Var2);
+        arrayList2.add(dz1Var10);
+        arrayList2.add(dz1Var3);
+        arrayList3.add(dz1Var12);
+        arrayList3.add(dz1Var5);
+        arrayList4.add(dz1Var14);
+        arrayList4.add(dz1Var6);
+        arrayList5.add(dz1Var8);
+        arrayList5.add(dz1Var2);
+        arrayList6.add(dz1Var10);
+        arrayList6.add(dz1Var3);
+        arrayList6.add(dz1.d);
+        arrayList7.add(dz1Var12);
+        arrayList7.add(dz1Var5);
+        arrayList8.add(dz1Var14);
+        arrayList8.add(dz1Var6);
+        arrayList8.add(dz1.i1);
+        vh1 vh1Var = vh1.f;
+        enumMap.put(vh1Var, "P");
+        vh1 vh1Var2 = vh1.g;
+        enumMap.put(vh1Var2, "N");
+        vh1 vh1Var3 = vh1.h;
+        enumMap.put(vh1Var3, "B");
+        vh1 vh1Var4 = vh1.ii;
+        enumMap.put(vh1Var4, "R");
+        vh1 vh1Var5 = vh1.jj;
+        enumMap.put(vh1Var5, "Q");
+        vh1 vh1Var6 = vh1.kk;
+        enumMap.put(vh1Var6, "K");
+        vh1 vh1Var7 = vh1.ll;
+        enumMap.put(vh1Var7, "p");
+        vh1 vh1Var8 = vh1.mm;
+        enumMap.put(vh1Var8, "n");
+        vh1 vh1Var9 = vh1.nn;
+        enumMap.put(vh1Var9, "b");
+        vh1 vh1Var10 = vh1.oo;
+        enumMap.put(vh1Var10, "r");
+        vh1 vh1Var11 = vh1.pp;
+        enumMap.put(vh1Var11, "q");
+        vh1 vh1Var12 = vh1.qq;
+        enumMap.put(vh1Var12, "k");
+        map.put("P", vh1Var);
+        map.put("N", vh1Var2);
+        map.put("B", vh1Var3);
+        map.put("R", vh1Var4);
+        map.put("Q", vh1Var5);
+        map.put("K", vh1Var6);
+        map.put("p", vh1Var7);
+        map.put("n", vh1Var8);
+        map.put("b", vh1Var9);
+        map.put("r", vh1Var10);
+        map.put("q", vh1Var11);
+        map.put("k", vh1Var12);
     }
 }

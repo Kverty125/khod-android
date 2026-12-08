@@ -1,39 +1,28 @@
 package defpackage;
 
+import android.content.BroadcastReceiver;
 import android.content.Context;
-import java.util.LinkedHashSet;
+import android.content.Intent;
+import androidx.work.impl.background.systemalarm.SystemAlarmService;
+import java.util.Objects;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class y00 {
-    public final a42 a;
-    public final Context b;
-    public final Object c;
-    public final LinkedHashSet d;
-    public Object e;
+public abstract class y00 extends BroadcastReceiver {
+    public static final /* synthetic */ int a = 0;
 
-    public y00(Context context, a42 a42Var) {
-        this.a = a42Var;
-        Context applicationContext = context.getApplicationContext();
-        applicationContext.getClass();
-        this.b = applicationContext;
-        this.c = new Object();
-        this.d = new LinkedHashSet();
+    static {
+        by0.d("ConstraintProxy");
     }
 
-    public abstract Object a();
-
-    public final void b(Object obj) {
-        synchronized (this.c) {
-            Object obj2 = this.e;
-            if (obj2 == null || !obj2.equals(obj)) {
-                this.e = obj;
-                ((br1) this.a.f).execute(new v4(ty.K(this.d), this, (byte) 18));
-            }
-        }
+    @Override // android.content.BroadcastReceiver
+    public final void onReceive(Context context, Intent intent) {
+        by0 by0VarC = by0.c();
+        Objects.toString(intent);
+        by0VarC.getClass();
+        String str = lz.h;
+        Intent intent2 = new Intent(context, (Class<?>) SystemAlarmService.class);
+        intent2.setAction("ACTION_CONSTRAINTS_CHANGED");
+        context.startService(intent2);
     }
-
-    public abstract void c();
-
-    public abstract void d();
 }

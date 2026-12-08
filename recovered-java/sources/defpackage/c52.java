@@ -1,41 +1,32 @@
 package defpackage;
 
-import java.util.concurrent.TimeUnit;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class c52 {
-    public static final String a;
-    public static final long b;
-    public static final int c;
-    public static final int d;
-    public static final long e;
-    public static final z90 f;
-    public static final si1 g;
-    public static final si1 h;
+public final class c52 {
+    public final int a;
+    public final k2 b;
 
-    static {
-        String property;
-        int i = g42.a;
-        try {
-            property = System.getProperty("kotlinx.coroutines.scheduler.default.name");
-        } catch (SecurityException unused) {
-            property = null;
+    public c52(int i, k2 k2Var) {
+        this.a = i;
+        this.b = k2Var;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        if (property == null) {
-            property = "DefaultDispatcher";
+        if (!(obj instanceof c52)) {
+            return false;
         }
-        a = property;
-        b = v41.e2("kotlinx.coroutines.scheduler.resolution.ns", 100000L, 1L, Long.MAX_VALUE);
-        int i2 = g42.a;
-        if (i2 < 2) {
-            i2 = 2;
-        }
-        c = v41.e3(i2, 8, "kotlinx.coroutines.scheduler.core.pool.size");
-        d = v41.e3(2097150, 4, "kotlinx.coroutines.scheduler.max.pool.size");
-        e = TimeUnit.SECONDS.toNanos(v41.e2("kotlinx.coroutines.scheduler.keep.alive.sec", 60L, 1L, Long.MAX_VALUE));
-        f = z90.jj;
-        g = new si1(0);
-        h = new si1(1);
+        c52 c52Var = (c52) obj;
+        return this.a == c52Var.a && this.b == c52Var.b;
+    }
+
+    public final int hashCode() {
+        return this.b.hashCode() + (Integer.hashCode(this.a) * 31);
+    }
+
+    public final String toString() {
+        return "TacticalAlert(square=" + this.a + ", kind=" + this.b + ")";
     }
 }

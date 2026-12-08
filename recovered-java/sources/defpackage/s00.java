@@ -1,126 +1,26 @@
 package defpackage;
 
-import java.util.ArrayList;
-import java.util.EnumMap;
-import java.util.HashMap;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class s00 {
-    public static final l41 a;
-    public static final l41 b;
-    public static final l41 c;
-    public static final l41 d;
-    public static final l41 e;
-    public static final l41 f;
-    public static final l41 g;
-    public static final l41 h;
-    public static final ArrayList ii;
-    public static final ArrayList jj;
-    public static final ArrayList kk;
-    public static final ArrayList ll;
-    public static final ArrayList mm;
-    public static final ArrayList nn;
-    public static final ArrayList oo;
-    public static final ArrayList pp;
-    public static final l41 qq;
+public final class s00 extends zq0 {
+    public final int f;
 
-    static {
-        py1 py1Var = py1.g;
-        py1 py1Var2 = py1.ii;
-        a = new l41(py1Var, py1Var2);
-        py1 py1Var3 = py1.e;
-        b = new l41(py1Var, py1Var3);
-        py1 py1Var4 = py1.j0;
-        py1 py1Var5 = py1.j2;
-        c = new l41(py1Var4, py1Var5);
-        py1 py1Var6 = py1.i2;
-        d = new l41(py1Var4, py1Var6);
-        py1 py1Var7 = py1.jj;
-        py1 py1Var8 = py1.h;
-        e = new l41(py1Var7, py1Var8);
-        py1 py1Var9 = py1.c;
-        py1 py1Var10 = py1.f;
-        f = new l41(py1Var9, py1Var10);
-        py1 py1Var11 = py1.j3;
-        py1 py1Var12 = py1.j1;
-        g = new l41(py1Var11, py1Var12);
-        py1 py1Var13 = py1.i0;
-        py1 py1Var14 = py1.i3;
-        h = new l41(py1Var13, py1Var14);
-        ArrayList arrayList = new ArrayList();
-        ii = arrayList;
-        ArrayList arrayList2 = new ArrayList();
-        jj = arrayList2;
-        ArrayList arrayList3 = new ArrayList();
-        kk = arrayList3;
-        ArrayList arrayList4 = new ArrayList();
-        ll = arrayList4;
-        ArrayList arrayList5 = new ArrayList();
-        mm = arrayList5;
-        ArrayList arrayList6 = new ArrayList();
-        nn = arrayList6;
-        ArrayList arrayList7 = new ArrayList();
-        oo = arrayList7;
-        ArrayList arrayList8 = new ArrayList();
-        pp = arrayList8;
-        EnumMap enumMap = new EnumMap(qh1.class);
-        HashMap map = new HashMap(12);
-        py1 py1Var15 = py1.go;
-        qq = new l41(py1Var15, py1Var15);
-        arrayList.add(py1Var8);
-        arrayList.add(py1Var2);
-        arrayList2.add(py1Var10);
-        arrayList2.add(py1Var3);
-        arrayList3.add(py1Var12);
-        arrayList3.add(py1Var5);
-        arrayList4.add(py1Var14);
-        arrayList4.add(py1Var6);
-        arrayList5.add(py1Var8);
-        arrayList5.add(py1Var2);
-        arrayList6.add(py1Var10);
-        arrayList6.add(py1Var3);
-        arrayList6.add(py1.d);
-        arrayList7.add(py1Var12);
-        arrayList7.add(py1Var5);
-        arrayList8.add(py1Var14);
-        arrayList8.add(py1Var6);
-        arrayList8.add(py1.i1);
-        qh1 qh1Var = qh1.f;
-        enumMap.put(qh1Var, "P");
-        qh1 qh1Var2 = qh1.g;
-        enumMap.put(qh1Var2, "N");
-        qh1 qh1Var3 = qh1.h;
-        enumMap.put(qh1Var3, "B");
-        qh1 qh1Var4 = qh1.ii;
-        enumMap.put(qh1Var4, "R");
-        qh1 qh1Var5 = qh1.jj;
-        enumMap.put(qh1Var5, "Q");
-        qh1 qh1Var6 = qh1.kk;
-        enumMap.put(qh1Var6, "K");
-        qh1 qh1Var7 = qh1.ll;
-        enumMap.put(qh1Var7, "p");
-        qh1 qh1Var8 = qh1.mm;
-        enumMap.put(qh1Var8, "n");
-        qh1 qh1Var9 = qh1.nn;
-        enumMap.put(qh1Var9, "b");
-        qh1 qh1Var10 = qh1.oo;
-        enumMap.put(qh1Var10, "r");
-        qh1 qh1Var11 = qh1.pp;
-        enumMap.put(qh1Var11, "q");
-        qh1 qh1Var12 = qh1.qq;
-        enumMap.put(qh1Var12, "k");
-        map.put("P", qh1Var);
-        map.put("N", qh1Var2);
-        map.put("B", qh1Var3);
-        map.put("R", qh1Var4);
-        map.put("Q", qh1Var5);
-        map.put("K", qh1Var6);
-        map.put("p", qh1Var7);
-        map.put("n", qh1Var8);
-        map.put("b", qh1Var9);
-        map.put("r", qh1Var10);
-        map.put("q", qh1Var11);
-        map.put("k", qh1Var12);
+    public s00(int i) {
+        this.f = i;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        return (obj instanceof s00) && this.f == ((s00) obj).f;
+    }
+
+    public final int hashCode() {
+        return Integer.hashCode(this.f);
+    }
+
+    public final String toString() {
+        return ty1.kk(this.f, "ScoreLoss(centipawns=", ")");
     }
 }

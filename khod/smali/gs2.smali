@@ -1,30 +1,32 @@
-.class public final Lgs2;
-.super Lmq2;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public interface abstract Lgs2;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # virtual methods
-.method public final c(I)V
-    .locals 0
+.method public abstract a(Ljava/lang/Object;)V
+.end method
 
-    .line 1
-    invoke-virtual {p0}, Lmq2;->b()V
+.method public abstract b(Ljava/lang/Object;Ljava/lang/Object;)V
+.end method
 
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lmq2;->d:Lnq2;
+.method public abstract c(Lhr2;)I
+.end method
 
-    .line 5
-    .line 6
-    check-cast p0, Lhs2;
+.method public abstract d()Lhr2;
+.end method
 
-    .line 7
-    .line 8
-    invoke-static {p0, p1}, Lhs2;->tt(Lhs2;I)V
+.method public abstract e(Lhr2;)I
+.end method
 
-    .line 9
-    .line 10
-    .line 11
-    return-void
+.method public abstract f(Ljava/lang/Object;[BIILva;)V
+.end method
+
+.method public abstract g(Lhr2;Lhr2;)Z
+.end method
+
+.method public abstract h(Ljava/lang/Object;)Z
+.end method
+
+.method public abstract ii(Ljava/lang/Object;Ld71;)V
 .end method

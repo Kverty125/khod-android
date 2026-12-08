@@ -1,57 +1,44 @@
 package defpackage;
 
-import java.io.BufferedReader;
-import java.util.concurrent.LinkedBlockingQueue;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class pj implements Runnable {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ BufferedReader d;
-    public final /* synthetic */ LinkedBlockingQueue e;
+public final class pj {
+    public static final pj c;
+    public static final pj d;
+    public static final pj e;
+    public static final pj f;
+    public static final pj g;
+    public static final pj h;
+    public static final pj ii;
+    public static final /* synthetic */ pj[] jj;
 
-    public /* synthetic */ pj(BufferedReader bufferedReader, LinkedBlockingQueue linkedBlockingQueue, byte b) {
-        this.c = b;
-        this.d = bufferedReader;
-        this.e = linkedBlockingQueue;
+    static {
+        pj pjVar = new pj("STOCKFISH", 0);
+        c = pjVar;
+        pj pjVar2 = new pj("UCI_ELO", 1);
+        d = pjVar2;
+        pj pjVar3 = new pj("SKILL_LEVEL", 2);
+        e = pjVar3;
+        pj pjVar4 = new pj("MAIA", 3);
+        f = pjVar4;
+        pj pjVar5 = new pj("NODE_LEVELS", 4);
+        g = pjVar5;
+        pj pjVar6 = new pj("FIXED", 5);
+        h = pjVar6;
+        pj pjVar7 = new pj("WEAK", 6);
+        ii = pjVar7;
+        pj[] pjVarArr = {pjVar, pjVar2, pjVar3, pjVar4, pjVar5, pjVar6, pjVar7};
+        jj = pjVarArr;
+        s40.qq(pjVarArr);
     }
 
-    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.c;
-        LinkedBlockingQueue linkedBlockingQueue = this.e;
-        BufferedReader bufferedReader = this.d;
-        switch (b) {
-            case 0:
-                while (true) {
-                    try {
-                        String line = bufferedReader.readLine();
-                        if (line == null) {
-                            break;
-                        } else if (!linkedBlockingQueue.offer(line)) {
-                            linkedBlockingQueue.poll();
-                            linkedBlockingQueue.offer(line);
-                        }
-                    } catch (Exception unused) {
-                    }
-                }
-                break;
-            default:
-                while (true) {
-                    try {
-                        String line2 = bufferedReader.readLine();
-                        if (line2 == null) {
-                            break;
-                        } else if (!linkedBlockingQueue.offer(line2)) {
-                            linkedBlockingQueue.poll();
-                            linkedBlockingQueue.offer(line2);
-                        }
-                    } catch (Exception unused2) {
-                        return;
-                    }
-                }
-                break;
-        }
+    public static pj valueOf(String str) {
+        return (pj) Enum.valueOf(pj.class, str);
+    }
+
+    public static pj[] values() {
+        return (pj[]) jj.clone();
     }
 }

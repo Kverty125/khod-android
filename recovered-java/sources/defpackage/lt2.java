@@ -1,31 +1,37 @@
 package defpackage;
 
-import android.os.Bundle;
-import android.os.IInterface;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class lt2 extends hk2 implements IInterface {
-    public final on b;
-    public final z42 c;
-    public final /* synthetic */ rt2 d;
+public final class lt2 extends hr2 {
+    private static final lt2 zzb;
+    private int zzd;
+    private int zze;
+    private String zzf = "";
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public lt2(rt2 rt2Var, on onVar, z42 z42Var) {
-        super((byte) 4);
-        this.d = rt2Var;
-        attachInterface(this, "com.google.android.play.core.appupdate.protocol.IAppUpdateServiceCallback");
-        this.b = onVar;
-        this.c = z42Var;
+    static {
+        lt2 lt2Var = new lt2();
+        zzb = lt2Var;
+        hr2.f(lt2.class, lt2Var);
     }
 
-    public void h(Bundle bundle) {
-        this.d.a.c(this.c);
-        this.b.h("onCompleteUpdate", new Object[0]);
-    }
-
-    public void ii(Bundle bundle) {
-        this.d.a.c(this.c);
-        this.b.h("onRequestInfo", new Object[0]);
+    @Override // defpackage.hr2
+    public final Object jj(int i) {
+        int i2 = i - 1;
+        if (i2 == 0) {
+            return (byte) 1;
+        }
+        if (i2 == 2) {
+            return new fs2(zzb, "\u0004\u0002\u0000\u0001\u0001\u0002\u0002\u0000\u0000\u0000\u0001᠌\u0000\u0002ဈ\u0001", new Object[]{"zzd", "zze", qq2.h, "zzf"});
+        }
+        if (i2 == 3) {
+            return new lt2();
+        }
+        if (i2 == 4) {
+            return new gq2(zzb);
+        }
+        if (i2 == 5) {
+            return zzb;
+        }
+        throw null;
     }
 }

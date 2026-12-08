@@ -1,19 +1,82 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import android.content.res.AssetManager;
+import java.io.BufferedReader;
+import java.io.InputStream;
+import java.io.InputStreamReader;
+import java.util.HashMap;
+import java.util.Iterator;
+import java.util.List;
+import java.util.Map;
+import org.json.JSONException;
+import org.json.JSONObject;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class f22 {
-    public static final /* synthetic */ int a = 0;
+public abstract class f22 {
+    public static volatile Map a = kb0.c;
 
-    public final boolean equals(Object obj) {
-        return this == obj || (obj instanceof f22);
+    public static void a(AssetManager assetManager) {
+        Object ur1Var;
+        Object ur1Var2;
+        try {
+            String[] list = assetManager.list("styles");
+            ur1Var = list != null ? a9.i(list) : null;
+        } catch (Throwable th) {
+            ur1Var = new ur1(th);
+        }
+        if (ur1Var instanceof ur1) {
+            ur1Var = null;
+        }
+        List<String> list2 = (List) ur1Var;
+        if (list2 == null) {
+            list2 = jb0.c;
+        }
+        for (String str : list2) {
+            str.getClass();
+            if (c12.no(str, ".json", false)) {
+                try {
+                    InputStream inputStreamOpen = assetManager.open("styles/" + str);
+                    inputStreamOpen.getClass();
+                    BufferedReader bufferedReader = new BufferedReader(new InputStreamReader(inputStreamOpen, zr.a), 8192);
+                    try {
+                        String strA3 = no1.a3(bufferedReader);
+                        bufferedReader.close();
+                        ur1Var2 = b(strA3);
+                    } catch (Throwable th2) {
+                        try {
+                            throw th2;
+                        } catch (Throwable th3) {
+                            yr.h(bufferedReader, th2);
+                            throw th3;
+                        }
+                    }
+                } catch (Throwable th4) {
+                    ur1Var2 = new ur1(th4);
+                }
+                if (ur1Var2 instanceof ur1) {
+                    ur1Var2 = null;
+                }
+                e22 e22Var = (e22) ur1Var2;
+                if (e22Var != null) {
+                    a = b11.h3(a, new dh1(u02.t(str, ".json"), e22Var));
+                }
+            }
+        }
     }
 
-    public final int hashCode() {
-        return 453040131;
-    }
-
-    public final String toString() {
-        return "StyleTuning(defDropCp=25.0, defQualityWeight=0.9, defCastleBonus=70.0, defHoldBelowCp=-50.0, defHoldWindowCp=10.0, defThreatWeight=0.0, defThreatDepth=8, aggQuietDropCp=20.0, aggAttackDropCp=70.0, aggAttackDropDeepCp=45.0, aggVerifyUpToDepth=5, aggVerifyPlies=4, aggVerifiedDropCp=35.0, aggQualityWeight=0.55, aggBook=false, aggBookDropCp=30.0, aggCastleBonus=60.0, aggQueenTradePenalty=60.0, aggRankPoints=8.0, aggEnemyHalfPoints=12.0, aggStormPoints=30.0, aggLeverPoints=30.0, aggRetreatPenalty=30.0, aggKingZonePoints=16.0, crazyQuietDropCp=60.0, crazyAttackDropCp=250.0, crazyShallowAttackDropCp=150.0, crazyAttackFloorCp=-100.0, crazyBookDropCp=200.0, crazyFreeGapCp=25.0, crazyQuietGapWeight=1.2, crazyAttackGapWeight=0.25, crazyDrawPenalty=40.0, crazyF7OpeningPoints=35.0, crazyF7LaterPoints=10.0, crazyBatteryPoints=25.0, crazyStormPoints=30.0, crazyConvertAboveCp=500.0, crazyTortureAboveCp=300.0, crazyTortureFloorCp=200.0, crazyTortureMaxDropCp=100000.0, crazyTortureTradePenalty=60.0, crazyTortureShelterPoints=25.0, crazyTortureCheckPoints=0.0, crazyKingZonePoints=0.0, crazyMobilityPoints=0.0, crazyMateSlackMoves=2.0, crazyConvertWindowCp=40.0, crazyConvertGapWeight=0.0, crazyConvertSacPoints=0.0, crazyVerifyUpToDepth=5, crazyVerifiedAttackDropCp=120.0, crazyVerifiedQuietDropCp=40.0, crazyMateThreatPoints=0.0, crazyMateThreatIsAttack=false, crazyFlightPoints=0.0, crazyShortestMate=true)";
+    public static e22 b(String str) throws JSONException {
+        JSONObject jSONObject = new JSONObject(str);
+        JSONObject jSONObject2 = jSONObject.getJSONObject("weights_raw");
+        HashMap map = new HashMap();
+        Iterator<String> itKeys = jSONObject2.keys();
+        itKeys.getClass();
+        while (itKeys.hasNext()) {
+            String next = itKeys.next();
+            if (!zq0.a(next, "cp_gap_pawns")) {
+                map.put(next, Double.valueOf(jSONObject2.getDouble(next)));
+            }
+        }
+        return new e22(map, jSONObject.optDouble("weight_cp", 0.0d));
     }
 }

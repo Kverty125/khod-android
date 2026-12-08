@@ -1,32 +1,40 @@
 package defpackage;
 
-import android.content.res.ColorStateList;
-import android.graphics.drawable.Animatable2;
-import android.graphics.drawable.Drawable;
+import android.os.Build;
+import java.lang.reflect.Method;
+import java.lang.reflect.Modifier;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class o3 extends Animatable2.AnimationCallback {
-    public final /* synthetic */ d21 a;
+public final class o3 extends kk implements l20 {
+    private volatile Object _preHandler;
 
-    public o3(d21 d21Var) {
-        this.a = d21Var;
+    public o3() {
+        super(qs1.f);
+        this._preHandler = this;
     }
 
-    @Override // android.graphics.drawable.Animatable2.AnimationCallback
-    public final void onAnimationEnd(Drawable drawable) {
-        ColorStateList colorStateList = this.a.b.qq;
-        if (colorStateList != null) {
-            drawable.setTintList(colorStateList);
-        }
-    }
-
-    @Override // android.graphics.drawable.Animatable2.AnimationCallback
-    public final void onAnimationStart(Drawable drawable) {
-        f21 f21Var = this.a.b;
-        ColorStateList colorStateList = f21Var.qq;
-        if (colorStateList != null) {
-            drawable.setTint(colorStateList.getColorForState(f21Var.uu, colorStateList.getDefaultColor()));
+    public final void mm(Throwable th) {
+        Method declaredMethod;
+        if (Build.VERSION.SDK_INT < 28) {
+            Object obj = this._preHandler;
+            if (obj != this) {
+                declaredMethod = (Method) obj;
+            } else {
+                try {
+                    declaredMethod = Thread.class.getDeclaredMethod("getUncaughtExceptionPreHandler", null);
+                    if (!Modifier.isPublic(declaredMethod.getModifiers()) || !Modifier.isStatic(declaredMethod.getModifiers())) {
+                        declaredMethod = null;
+                    }
+                } catch (Throwable unused) {
+                }
+                this._preHandler = declaredMethod;
+            }
+            Object objInvoke = declaredMethod != null ? declaredMethod.invoke(null, null) : null;
+            Thread.UncaughtExceptionHandler uncaughtExceptionHandler = objInvoke instanceof Thread.UncaughtExceptionHandler ? (Thread.UncaughtExceptionHandler) objInvoke : null;
+            if (uncaughtExceptionHandler != null) {
+                uncaughtExceptionHandler.uncaughtException(Thread.currentThread(), th);
+            }
         }
     }
 }

@@ -1,90 +1,76 @@
-.class public final synthetic Lon1;
-.super Ldl0;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Lrk0;
+.class public final Lon1;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# static fields
-.field public static final jj:Lon1;
+# instance fields
+.field public final a:J
+
+.field public final b:Lx9;
+
+.field public final c:Ljava/lang/String;
+
+.field public final d:J
+
+.field public final e:Ljava/lang/String;
+
+.field public f:Ljava/lang/String;
+
+.field public g:Lyc2;
+
+.field public h:I
+
+.field public ii:Ljava/lang/String;
+
+.field public jj:Ljava/lang/String;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 6
-
-    .line 1
-    new-instance v0, Lon1;
-
-    .line 2
-    .line 3
-    const-string v4, "read$red(I)Z"
-
-    .line 4
-    .line 5
-    const/4 v5, 0x0
-
-    .line 6
-    const/4 v1, 0x1
-
-    .line 7
-    const-class v2, Lxq0;
-
-    .line 8
-    .line 9
-    const-string v3, "red"
-
-    .line 10
-    .line 11
-    invoke-direct/range {v0 .. v5}, Ldl0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
-
-    .line 12
-    .line 13
-    .line 14
-    sput-object v0, Lon1;->jj:Lon1;
-
-    .line 15
-    .line 16
-    return-void
-.end method
-
-
-# virtual methods
-.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
+.method public constructor <init>(JLx9;Ljava/lang/String;JLjava/lang/String;Ljava/lang/String;)V
     .locals 0
 
     .line 1
-    check-cast p1, Ljava/lang/Number;
+    invoke-virtual {p8}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
-
     .line 4
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 5
     .line 6
-    move-result p0
-
     .line 7
-    const/4 p1, 0x2
+    iput-wide p1, p0, Lon1;->a:J
 
     .line 8
-    invoke-static {p0, p1}, Lpq0;->d2(II)Z
-
     .line 9
+    iput-object p3, p0, Lon1;->b:Lx9;
+
     .line 10
     .line 11
-    move-result p0
+    iput-object p4, p0, Lon1;->c:Ljava/lang/String;
 
     .line 12
-    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
     .line 13
+    iput-wide p5, p0, Lon1;->d:J
+
     .line 14
     .line 15
-    move-result-object p0
+    iput-object p7, p0, Lon1;->e:Ljava/lang/String;
 
     .line 16
-    return-object p0
+    .line 17
+    iput-object p8, p0, Lon1;->f:Ljava/lang/String;
+
+    .line 18
+    .line 19
+    sget-object p1, Lyc2;->c:Lyc2;
+
+    .line 20
+    .line 21
+    iput-object p1, p0, Lon1;->g:Lyc2;
+
+    .line 22
+    .line 23
+    return-void
 .end method

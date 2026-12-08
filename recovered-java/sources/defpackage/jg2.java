@@ -1,52 +1,44 @@
 package defpackage;
 
-import android.view.WindowInsets;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public class jg2 extends mg2 {
-    public final WindowInsets.Builder c;
+public final class jg2 {
+    public final int a;
+    public final Integer b;
+    public final Long c;
+    public final int d;
 
-    public jg2(xg2 xg2Var) {
-        super(xg2Var);
-        WindowInsets windowInsetsF = xg2Var.f();
-        this.c = windowInsetsF != null ? ig2.c(windowInsetsF) : ig2.b();
+    public /* synthetic */ jg2(int i, int i2, Integer num) {
+        this(i, (i2 & 2) != 0 ? null : num, (i2 & 4) != 0 ? null : 30L, (i2 & 8) != 0 ? 18 : 1);
     }
 
-    @Override // defpackage.mg2
-    public xg2 b() {
-        a();
-        xg2 xg2VarG = xg2.g(this.c.build(), null);
-        xg2VarG.a.pp(this.b);
-        return xg2VarG;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof jg2)) {
+            return false;
+        }
+        jg2 jg2Var = (jg2) obj;
+        return this.a == jg2Var.a && zq0.a(this.b, jg2Var.b) && zq0.a(this.c, jg2Var.c) && this.d == jg2Var.d;
     }
 
-    @Override // defpackage.mg2
-    public void d(lq0 lq0Var) {
-        this.c.setMandatorySystemGestureInsets(lq0Var.e());
+    public final int hashCode() {
+        int iHashCode = Integer.hashCode(this.a) * 31;
+        Integer num = this.b;
+        int iHashCode2 = (iHashCode + (num == null ? 0 : num.hashCode())) * 31;
+        Long l = this.c;
+        return Integer.hashCode(this.d) + ((iHashCode2 + (l != null ? l.hashCode() : 0)) * 31);
     }
 
-    @Override // defpackage.mg2
-    public void e(lq0 lq0Var) {
-        this.c.setStableInsets(lq0Var.e());
+    public final String toString() {
+        return "Base(multiPv=" + this.a + ", depth=" + this.b + ", nodes=" + this.c + ", slider=" + this.d + ")";
     }
 
-    @Override // defpackage.mg2
-    public void f(lq0 lq0Var) {
-        this.c.setSystemGestureInsets(lq0Var.e());
-    }
-
-    @Override // defpackage.mg2
-    public void g(lq0 lq0Var) {
-        this.c.setSystemWindowInsets(lq0Var.e());
-    }
-
-    @Override // defpackage.mg2
-    public void h(lq0 lq0Var) {
-        this.c.setTappableElementInsets(lq0Var.e());
-    }
-
-    public jg2() {
-        this.c = ig2.b();
+    public jg2(int i, Integer num, Long l, int i2) {
+        this.a = i;
+        this.b = num;
+        this.c = l;
+        this.d = i2;
     }
 }

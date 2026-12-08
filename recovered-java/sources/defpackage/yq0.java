@@ -1,1477 +1,1371 @@
 package defpackage;
 
+import android.animation.TimeInterpolator;
+import android.app.ActionBar;
 import android.app.Activity;
+import android.app.Dialog;
 import android.content.Context;
-import android.graphics.drawable.Drawable;
+import android.content.DialogInterface;
+import android.net.Uri;
 import android.os.Build;
-import android.widget.ArrayAdapter;
-import android.widget.Button;
-import android.widget.CheckBox;
-import android.widget.EdgeEffect;
-import android.widget.EditText;
-import android.widget.ListAdapter;
-import android.widget.ListView;
-import android.widget.Spinner;
-import android.widget.SpinnerAdapter;
+import android.util.TypedValue;
+import android.view.KeyEvent;
+import android.view.View;
+import android.view.ViewParent;
+import android.view.Window;
+import android.view.animation.AnimationUtils;
+import android.view.animation.Interpolator;
+import android.view.animation.PathInterpolator;
+import android.view.inputmethod.EditorInfo;
+import android.view.inputmethod.InputConnection;
 import android.widget.TextView;
 import com.aero.khod.R;
-import com.chess.assistant.study.StudyActivity;
-import java.io.ByteArrayOutputStream;
+import java.io.BufferedReader;
+import java.io.ByteArrayInputStream;
+import java.io.File;
 import java.io.IOException;
+import java.io.InputStream;
+import java.io.InputStreamReader;
+import java.io.ObjectInputStream;
+import java.lang.reflect.Field;
+import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Method;
-import java.nio.ByteBuffer;
-import java.nio.ByteOrder;
-import java.security.MessageDigest;
+import java.text.Normalizer;
 import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.Collection;
-import java.util.HashMap;
-import java.util.HashSet;
+import java.util.Collections;
 import java.util.Iterator;
 import java.util.LinkedHashMap;
+import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 import java.util.Set;
-import java.util.concurrent.LinkedBlockingQueue;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
-import java.util.zip.CRC32;
-import java.util.zip.DataFormatException;
-import java.util.zip.Deflater;
-import java.util.zip.Inflater;
-import org.json.JSONArray;
-import org.json.JSONException;
-import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class yq0 {
-    public static final on a;
-    public static final on b;
-    public static final Object c = new Object();
-    public static Method d;
-    public static boolean e;
-
-    static {
-        byte b2 = 5;
-        boolean z = false;
-        a = new on("RESUME_TOKEN", b2, z);
-        b = new on("CONDITION_FALSE", b2, z);
-    }
-
-    public static boolean a(Object obj, Object obj2) {
-        if (obj == null) {
-            return obj2 == null;
-        }
-        return obj.equals(obj2);
-    }
-
-    /* JADX WARN: Code duplicated, block: B:25:0x00b1  */
-    public static ag a2(sm smVar, byte[] bArr, a42 a42Var, char[] cArr, float f, double d2) {
-        char c2;
-        int i;
-        char c3;
-        char c4;
-        float[] fArr = (float[]) a42Var.e;
-        float[] fArr2 = (float[]) a42Var.d;
-        int length = cArr.length;
-        int i2 = 0;
-        int i3 = 0;
-        while (i3 < length) {
-            if (cArr[i3] == '?') {
-                sq0 sq0VarG1 = v41.g1(i2, 64);
-                ArrayList arrayList = new ArrayList();
-                Iterator it = sq0VarG1.iterator();
-                while (true) {
-                    rq0 rq0Var = (rq0) it;
-                    c2 = '.';
-                    if (!rq0Var.e) {
-                        break;
-                    }
-                    Object next = rq0Var.next();
-                    int iIntValue = ((Number) next).intValue();
-                    if (((boolean[]) a42Var.f)[iIntValue] && (c4 = cArr[iIntValue]) != '.' && c4 != '?') {
-                        arrayList.add(next);
-                    }
-                }
-                if (arrayList.size() < 3) {
-                    return null;
-                }
-                float[] fArrH2 = yz1.h2(bArr);
-                HashMap map = new HashMap();
-                int size = arrayList.size();
-                int i4 = i2;
-                while (true) {
-                    i = 2;
-                    if (i4 >= size) {
-                        break;
-                    }
-                    Object obj = arrayList.get(i4);
-                    i4++;
-                    int iIntValue2 = ((Number) obj).intValue();
-                    char c5 = c2;
-                    int iJ = (((iIntValue2 % 8) + (iIntValue2 / 8)) % 2) + (e02.j(".PNBRQKpnbrqk", cArr[iIntValue2], i2, 6) << 1);
-                    Integer num = (Integer) map.get(Integer.valueOf(iJ));
-                    if (num != null) {
-                        float fMax = fArr2[iIntValue2] / Math.max(fArr[iIntValue2], 0.001f);
-                        int iIntValue3 = num.intValue();
-                        if (fMax < fArr2[iIntValue3] / Math.max(fArr[iIntValue3], 0.001f)) {
-                            map.put(Integer.valueOf(iJ), Integer.valueOf(iIntValue2));
-                        }
-                    } else {
-                        map.put(Integer.valueOf(iJ), Integer.valueOf(iIntValue2));
-                    }
-                    c2 = c5;
-                    i2 = 0;
-                }
-                char c6 = c2;
-                ArrayList arrayList2 = new ArrayList();
-                for (Map.Entry entry : map.entrySet()) {
-                    int iIntValue4 = ((Number) entry.getKey()).intValue();
-                    int iIntValue5 = ((Number) entry.getValue()).intValue();
-                    int i5 = i;
-                    g41 g41VarF0 = ks1.f0(smVar, fArrH2, iIntValue5 * 3072, uj0.e(iIntValue5, 8, iIntValue5 / 8, i), ".PNBRQKpnbrqk".charAt(iIntValue4 / i), "tmp");
-                    if (g41VarF0.b() >= 12.0d) {
-                        arrayList2.add(g41VarF0);
-                    }
-                    i = i5;
-                }
-                if (arrayList2.isEmpty()) {
-                    return null;
-                }
-                tl tlVarLl = xq0.ll(sm.a(smVar, new pu0(d2), ty.r(smVar.b, arrayList2), null, 0, null, 0, null, null, 1020));
-                a42 a42Var2 = (a42) tlVarLl.c(bArr, !tlVarLl.a, ((hc) tlVarLl.b).a).b;
-                char[] charArray = ((String) a42Var2.c).toCharArray();
-                charArray.getClass();
-                if (f > 0.0f) {
-                    float f2 = 0.4f * f;
-                    int length2 = charArray.length;
-                    for (int i6 = 0; i6 < length2; i6++) {
-                        if (charArray[i6] == '?') {
-                            float f3 = ((float[]) a42Var2.e)[i6];
-                            if (f3 < f2 && ((float[]) a42Var2.d)[i6] >= f3 * 0.75f) {
-                                charArray[i6] = c6;
-                            }
-                        }
-                    }
-                }
-                char[] cArrCopyOf = Arrays.copyOf(cArr, cArr.length);
-                ArrayList arrayList3 = new ArrayList();
-                for (int i7 = 0; i7 < 64; i7++) {
-                    if (cArr[i7] == '?' && (c3 = charArray[i7]) != '?') {
-                        cArrCopyOf[i7] = c3;
-                        arrayList3.add(Integer.valueOf(i7));
-                    }
-                }
-                if (arrayList3.isEmpty()) {
-                    return null;
-                }
-                return new ag(cArrCopyOf, ty.J(arrayList3), arrayList2);
-            }
-            i3++;
-            i2 = 0;
-        }
-        return null;
-    }
-
-    public static String a3(List list) {
-        l41 l41Var;
-        wg wgVar = new wg();
-        StringBuilder sb = new StringBuilder();
-        Iterator it = list.iterator();
-        int i = 0;
-        while (it.hasNext()) {
-            int i2 = i + 1;
-            String str = (String) it.next();
-            String strIi = wgVar.ii();
-            if (i % 2 == 0) {
-                sb.append((i / 2) + 1);
-                sb.append(". ");
-            }
-            strIi.getClass();
-            String strC = l62.a.c(strIi, str);
-            if (strC == null) {
-                strC = str;
-            }
-            sb.append(strC);
-            sb.append(' ');
-            Iterator it2 = v41.ss(wgVar).iterator();
-            do {
-                if (!it2.hasNext()) {
-                    m40.tt("Collection contains no element matching the predicate.");
-                    return null;
-                }
-                l41Var = (l41) it2.next();
-            } while (!l41Var.toString().equalsIgnoreCase(str));
-            wgVar.b(l41Var, false);
-            i = i2;
-        }
-        return e02.K(sb.toString()).toString();
-    }
-
-    public static void b0(RuntimeException runtimeException, String str) {
-        StackTraceElement[] stackTrace = runtimeException.getStackTrace();
-        int length = stackTrace.length;
-        int i = -1;
-        for (int i2 = 0; i2 < length; i2++) {
-            if (str.equals(stackTrace[i2].getClassName())) {
-                i = i2;
-            }
-        }
-        runtimeException.setStackTrace((StackTraceElement[]) Arrays.copyOfRange(stackTrace, i + 1, length));
-    }
-
-    public static byte[] b1(vl vlVar) throws yk, IOException {
-        int[] iArr = vlVar.b;
-        byte[] bytes = vlVar.a.getBytes(xr.a);
-        bytes.getClass();
-        ArrayList arrayList = vlVar.h;
-        int size = arrayList.size();
-        if (bytes.length < 3 || bytes.length > 100 || size < 1 || size > 24 || iArr.length != 6) {
-            throw new yk("shape");
-        }
-        short[] sArr = vlVar.ii;
-        if (sArr != null && sArr.length != 6144) {
-            throw new yk("shape");
-        }
-        String str = vlVar.g;
-        int length = str.length();
-        int i = 0;
-        for (int i2 = 0; i2 < length; i2++) {
-            int iJ = e02.j("PNBRQKpnbrqk", str.charAt(i2), 0, 6);
-            if (iJ < 0) {
-                throw new yk("absent");
-            }
-            i |= 1 << iJ;
-        }
-        ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream((size * 7168) + ((sArr != null ? sArr.length : 0) << 1));
-        int size2 = arrayList.size();
-        int i3 = 0;
-        while (i3 < size2) {
-            Object obj = arrayList.get(i3);
-            i3++;
-            jl jlVar = (jl) obj;
-            if (jlVar.e.length != 1024 || jlVar.f.length != 3072 || e02.j("PNBRQKpnbrqk", jlVar.a, 0, 6) < 0) {
-                throw new yk("shape");
-            }
-            byteArrayOutputStream.write(jlVar.e);
-        }
-        int size3 = arrayList.size();
-        int i4 = 0;
-        while (i4 < size3) {
-            Object obj2 = arrayList.get(i4);
-            i4++;
-            e2(byteArrayOutputStream, ((jl) obj2).f);
-        }
-        if (sArr != null) {
-            e2(byteArrayOutputStream, sArr);
-        }
-        byte[] byteArray = byteArrayOutputStream.toByteArray();
-        byteArray.getClass();
-        Deflater deflater = new Deflater(9);
-        try {
-            deflater.setInput(byteArray);
-            deflater.finish();
-            ByteArrayOutputStream byteArrayOutputStream2 = new ByteArrayOutputStream((byteArray.length / 4) + 64);
-            byte[] bArr = new byte[8192];
-            while (!deflater.finished()) {
-                byteArrayOutputStream2.write(bArr, 0, deflater.deflate(bArr));
-            }
-            byte[] byteArray2 = byteArrayOutputStream2.toByteArray();
-            byteArray2.getClass();
-            deflater.end();
-            ByteBuffer byteBufferOrder = ByteBuffer.allocate((size * 6) + bytes.length + 32 + 4 + byteArray2.length + 4).order(ByteOrder.LITTLE_ENDIAN);
-            byteBufferOrder.put(vl.kk);
-            byteBufferOrder.put((byte) 1);
-            byteBufferOrder.put((byte) ((sArr != null ? 1 : 0) | (vlVar.jj ? 2 : 0)));
-            byteBufferOrder.put((byte) bytes.length);
-            byteBufferOrder.put(bytes);
-            for (int i5 : iArr) {
-                byteBufferOrder.put((byte) (i5 & 255));
-            }
-            byteBufferOrder.putFloat(vlVar.c);
-            byteBufferOrder.putFloat(vlVar.d);
-            byteBufferOrder.putFloat(vlVar.e);
-            byteBufferOrder.putFloat(vlVar.f);
-            byteBufferOrder.putShort((short) i);
-            byteBufferOrder.put((byte) size);
-            int size4 = arrayList.size();
-            int i6 = 0;
-            while (i6 < size4) {
-                Object obj3 = arrayList.get(i6);
-                i6++;
-                jl jlVar2 = (jl) obj3;
-                byteBufferOrder.put((byte) e02.j("PNBRQKpnbrqk", jlVar2.a, 0, 6));
-                byteBufferOrder.put((byte) ((jlVar2.b & 1) | (jlVar2.c ? 2 : 0)));
-                byteBufferOrder.putFloat(jlVar2.d);
-            }
-            byteBufferOrder.putInt(byteArray2.length);
-            byteBufferOrder.put(byteArray2);
-            byte[] bArrArray = byteBufferOrder.array();
-            CRC32 crc32 = new CRC32();
-            crc32.update(bArrArray, 0, bArrArray.length - 4);
-            byteBufferOrder.putInt((int) (crc32.getValue() & 4294967295L));
-            yy(bArrArray);
-            return bArrArray;
-        } catch (Throwable th) {
-            deflater.end();
-            throw th;
-        }
-    }
+    public static final float[][] a = {new float[]{0.401288f, 0.650173f, -0.051461f}, new float[]{-0.250268f, 1.204414f, 0.045854f}, new float[]{-0.002079f, 0.048952f, 0.953127f}};
+    public static final float[][] b = {new float[]{1.8620678f, -1.0112547f, 0.14918678f}, new float[]{0.38752654f, 0.62144744f, -0.00897398f}, new float[]{-0.0158415f, -0.03412294f, 1.0499644f}};
+    public static final float[] c = {95.047f, 100.0f, 108.883f};
+    public static final float[][] d = {new float[]{0.41233894f, 0.35762063f, 0.18051042f}, new float[]{0.2126f, 0.7152f, 0.0722f}, new float[]{0.01932141f, 0.11916382f, 0.9503448f}};
+    public static final long[] e = {0, 30000, 120000};
+    public static final Object f = new Object();
+    public static boolean g;
+    public static int h;
+    public static boolean ii;
+    public static Method jj;
+    public static boolean kk;
+    public static Field ll;
 
     /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r3v14, types: [java.util.ArrayList] */
-    /* JADX WARN: Type inference failed for: r3v8 */
-    /* JADX WARN: Type inference failed for: r3v9, types: [java.lang.Iterable, java.lang.Object] */
-    public static final void b2(cq1 cq1Var, ge1 ge1Var, ListView listView, Activity activity, String str) {
-        List listB3;
-        Collection collectionE;
-        Object obj;
-        ?? arrayList;
-        String strYy;
-        int i = 0;
-        if (e02.m(str)) {
-            List listA = ge1Var.a();
-            LinkedHashMap linkedHashMap = new LinkedHashMap();
-            for (Object obj2 : listA) {
-                String strA = ((se1) obj2).a();
-                Object arrayList2 = linkedHashMap.get(strA);
-                if (arrayList2 == null) {
-                    arrayList2 = new ArrayList();
-                    linkedHashMap.put(strA, arrayList2);
-                }
-                ((List) arrayList2).add(obj2);
+    public static wl0 a(List list, wl0 wl0Var) {
+        ArrayList arrayList;
+        wl0Var.getClass();
+        sl0 sl0Var = wl0Var.oo;
+        if (sl0Var.g == null) {
+            Map map = sl0Var.a;
+            String str = sl0Var.e;
+            map.getClass();
+            String str2 = (String) map.get("Site");
+            if (str2 == null) {
+                str2 = "";
             }
-            ArrayList arrayList3 = new ArrayList(linkedHashMap.size());
-            for (Map.Entry entry : linkedHashMap.entrySet()) {
-                arrayList3.add(new yg1(entry.getKey(), Integer.valueOf(((List) entry.getValue()).size())));
+            String str3 = (String) map.get("Link");
+            String strMm = ty1.mm(str2, " ", str3 != null ? str3 : "");
+            if (!zq0.a(str, "lichess") && !zq0.a(str, "chesscom")) {
+                str = u02.or(strMm, "lichess", true) ? "lichess" : u02.or(strMm, "chess.com", true) ? "chesscom" : null;
             }
-            arrayList = new ArrayList(vy.j1(arrayList3, 10));
-            int size = arrayList3.size();
-            while (i < size) {
-                Object obj3 = arrayList3.get(i);
-                i++;
-                arrayList.add((se1) ty.or(ge1Var.b((String) ((yg1) obj3).c)));
-            }
-        } else {
-            gq1 gq1Var = ge1.e;
-            String string = e02.K(str).toString();
-            if (string.length() == 0) {
-                collectionE = ib0.c;
-            } else if (ge1.e.e(string)) {
-                List listA2 = ge1Var.a();
-                ArrayList arrayList4 = new ArrayList();
-                for (Object obj4 : listA2) {
-                    String str2 = ((se1) obj4).b;
-                    String upperCase = string.toUpperCase(Locale.ROOT);
-                    upperCase.getClass();
-                    if (m02.me(str2, upperCase)) {
-                        arrayList4.add(obj4);
-                    }
-                }
-                collectionE = ty.E(arrayList4, 200);
+            if (str == null) {
+                arrayList = list;
             } else {
-                String strKk = xq0.kk(string);
-                Pattern patternCompile = Pattern.compile("\\s+");
-                patternCompile.getClass();
-                e02.v(0);
-                Matcher matcher = patternCompile.matcher(strKk);
-                if (matcher.find()) {
-                    ArrayList arrayList5 = new ArrayList(10);
-                    int iF = 0;
-                    do {
-                        iF = fy1.f(matcher, strKk, iF, arrayList5);
-                    } while (matcher.find());
-                    fy1.ss(iF, strKk, arrayList5);
-                    listB3 = arrayList5;
-                } else {
-                    listB3 = r40.b3(strKk.toString());
-                }
-                ArrayList arrayList6 = new ArrayList();
-                for (Object obj5 : listB3) {
-                    if (((String) obj5).length() > 0) {
-                        arrayList6.add(obj5);
+                arrayList = new ArrayList();
+                for (Object obj : list) {
+                    zi1 zi1Var = (zi1) obj;
+                    if (zq0.a(zi1Var.a, str) || zq0.a(zi1Var.a, "other")) {
+                        arrayList.add(obj);
                     }
                 }
-                List listA3 = ge1Var.a();
-                ArrayList arrayList7 = new ArrayList();
-                for (Object obj6 : listA3) {
-                    String strKk2 = xq0.kk(((se1) obj6).c);
-                    if (!arrayList6.isEmpty()) {
-                        int size2 = arrayList6.size();
-                        int i2 = 0;
-                        do {
-                            if (i2 < size2) {
-                                obj = arrayList6.get(i2);
-                                i2++;
-                            }
-                        } while (e02.or(strKk2, (String) obj, false));
-                    }
-                    arrayList7.add(obj6);
-                }
-                collectionE = ty.E(arrayList7, 200);
             }
-            arrayList = collectionE;
-        }
-        cq1Var.c = arrayList;
-        ArrayList arrayList8 = new ArrayList(vy.j1(arrayList, 10));
-        for (se1 se1Var : arrayList) {
-            if (e02.m(str)) {
-                String str3 = se1Var.b;
-                ArrayList arrayList9 = w62.a;
-                strYy = str3 + " " + w62.a(activity, se1Var.a()) + " (" + ge1Var.b(se1Var.a()).size() + ")";
-            } else {
-                String str4 = se1Var.b;
-                ArrayList arrayList10 = w62.a;
-                strYy = fy1.yy(str4, " ", w62.a(activity, se1Var.c));
+            boolean zC3 = c3(map, arrayList, "White");
+            Integer num = zC3 != c3(map, arrayList, "Black") ? zC3 ? 0 : 1 : null;
+            if (num != null) {
+                return wl0.a(wl0Var, null, null, num.intValue(), 0, 0, null, null, 0L, null, null, null, sl0.a(wl0Var.oo, false, null, null, null, num, 63), null, 0L, null, null, null, null, 0, 4177887);
             }
-            arrayList8.add(strYy);
         }
-        boolean zIsEmpty = arrayList8.isEmpty();
-        List listB4 = arrayList8;
-        if (zIsEmpty) {
-            listB4 = r40.b3(activity.getString(R.string.study_no_results));
-        }
-        listView.setAdapter((ListAdapter) new ArrayAdapter(activity, android.R.layout.simple_list_item_1, listB4));
+        return wl0Var;
     }
 
-    public static final void b3(cq1 cq1Var, boolean z) {
-        Button buttonH;
-        Button buttonH2;
-        w1 w1Var = (w1) cq1Var.c;
-        if (w1Var != null && (buttonH2 = w1Var.h(-1)) != null) {
-            buttonH2.setEnabled(z);
-        }
-        w1 w1Var2 = (w1) cq1Var.c;
-        if (w1Var2 == null || (buttonH = w1Var2.h(-3)) == null) {
+    public static void a0(EditorInfo editorInfo, InputConnection inputConnection, TextView textView) {
+        if (inputConnection == null || editorInfo.hintText != null) {
             return;
         }
-        buttonH.setEnabled(z);
+        for (ViewParent parent = textView.getParent(); parent instanceof View; parent = parent.getParent()) {
+        }
     }
 
-    public static final TextView c0(bd1 bd1Var, z91 z91Var, int i) {
-        TextView textView = new TextView(bd1Var);
-        textView.setText(i);
-        textView.setPadding(0, ((Number) z91Var.h(8)).intValue(), 0, 0);
-        return textView;
-    }
-
-    /* JADX WARN: Code duplicated, block: B:21:0x00df  */
-    public static final void c1(yp1 yp1Var, Spinner spinner, cq1 cq1Var, List list, cq1 cq1Var2, Context context, cq1 cq1Var3, Spinner spinner2, EditText editText, EditText editText2, EditText editText3, TextView textView, int i, cq1 cq1Var4) {
-        int iIndexOf;
-        int i2;
-        boolean z = true;
-        yp1Var.c = true;
-        spinner.setSelection(!((jw) cq1Var.c).b ? 1 : 0);
-        String strD = ((jw) cq1Var.c).d();
-        Iterator it = list.iterator();
-        while (it.hasNext()) {
-            CheckBox checkBox = (CheckBox) it.next();
-            Object tag = checkBox.getTag();
-            tag.getClass();
-            char cCharValue = ((Character) tag).charValue();
-            checkBox.setEnabled(e02.an(strD, cCharValue));
-            checkBox.setChecked(e02.an(((jw) cq1Var.c).c, cCharValue));
-        }
-        cq1Var2.c = ((jw) cq1Var.c).e();
-        List listB3 = r40.b3(context.getString(R.string.editor_none));
-        Iterable iterable = (Iterable) cq1Var2.c;
-        ArrayList arrayList = new ArrayList(vy.j1(iterable, 10));
-        Iterator it2 = iterable.iterator();
-        while (it2.hasNext()) {
-            char cIntValue = (char) (((Number) it2.next()).intValue() + 97);
-            int i3 = ((jw) cq1Var.c).b ? 6 : 3;
-            StringBuilder sb = new StringBuilder();
-            sb.append(cIntValue);
-            sb.append(i3);
-            arrayList.add(sb.toString());
-        }
-        ArrayList arrayListR = ty.r(listB3, arrayList);
-        if (!arrayListR.equals(cq1Var3.c)) {
-            cq1Var3.c = arrayListR;
-            spinner2.setAdapter((SpinnerAdapter) new ArrayAdapter(context, android.R.layout.simple_spinner_dropdown_item, arrayListR));
-        }
-        Integer num = ((jw) cq1Var.c).d;
-        if (num != null) {
-            iIndexOf = ((List) cq1Var2.c).indexOf(Integer.valueOf(num.intValue())) + 1;
-            if (iIndexOf < 0) {
-                iIndexOf = 0;
-            }
-        } else {
-            iIndexOf = 0;
-        }
-        spinner2.setSelection(iIndexOf);
-        Integer num2 = l02.to(editText.getText().toString());
-        int iIntValue = num2 != null ? num2.intValue() : -1;
-        int i4 = ((jw) cq1Var.c).e;
-        if (iIntValue != i4) {
-            editText.setText(String.valueOf(i4));
-        }
-        Integer num3 = l02.to(editText2.getText().toString());
-        int iIntValue2 = num3 != null ? num3.intValue() : -1;
-        int i5 = ((jw) cq1Var.c).f;
-        if (iIntValue2 != i5) {
-            editText2.setText(String.valueOf(i5));
-        }
-        String strC = ((jw) cq1Var.c).c();
-        if (!editText3.hasFocus() && !a(editText3.getText().toString(), strC)) {
-            editText3.setText(strC);
-        }
-        yp1Var.c = false;
-        List listG = ((jw) cq1Var.c).g();
-        textView.setText(uu(8, context, "chess", listG));
-        if (!listG.isEmpty()) {
-            Iterator it3 = listG.iterator();
-            while (true) {
-                if (!it3.hasNext()) {
-                    i2 = i;
-                    break;
-                } else if (((sj1) it3.next()).e) {
-                    i2 = -4111306;
-                    break;
-                }
-            }
-        } else {
-            i2 = i;
-            break;
-        }
-        textView.setTextColor(i2);
-        if (!listG.isEmpty()) {
-            Iterator it4 = listG.iterator();
-            while (it4.hasNext()) {
-                if (((sj1) it4.next()).e) {
-                    z = false;
-                }
-            }
-        }
-        b3(cq1Var4, z);
-    }
-
-    public static final void c2(cq1 cq1Var, TextView textView, bd1 bd1Var, kw0 kw0Var, int i, cq1 cq1Var2) {
-        List listB = ((m80) cq1Var.c).b();
-        textView.setText(uu(((iw0) kw0Var).a.oo, bd1Var, "draughts", listB));
-        if (!listB.isEmpty()) {
-            Iterator it = listB.iterator();
-            while (it.hasNext()) {
-                if (((sj1) it.next()).e) {
-                    i = -4111306;
-                    break;
-                }
-            }
-        }
-        textView.setTextColor(i);
-        boolean z = true;
-        if (!listB.isEmpty()) {
-            Iterator it2 = listB.iterator();
-            while (it2.hasNext()) {
-                if (((sj1) it2.next()).e) {
-                    z = false;
-                    break;
-                }
-            }
-        }
-        b3(cq1Var2, z);
-    }
-
-    public static final Spinner c3(bd1 bd1Var, List list) {
-        Spinner spinner = new Spinner(bd1Var);
-        spinner.setAdapter((SpinnerAdapter) new ArrayAdapter(bd1Var, android.R.layout.simple_spinner_dropdown_item, list));
-        return spinner;
-    }
-
-    public static String d0(int i) {
-        return uj0.ll((char) ((i % 8) + 97), (i / 8) + 1);
-    }
-
-    public static List d1(int i, List list) {
-        ArrayList arrayList = new ArrayList();
-        for (Object obj : list) {
-            su suVar = (su) obj;
-            int iC = suVar.c.c();
-            int iB = suVar.c.b();
-            if (iC > 0 && iC <= i / 4 && iB * 5 >= (iC << 2) && (iB << 2) <= iC * 5) {
-                arrayList.add(obj);
-            }
-        }
-        if (arrayList.isEmpty()) {
-            return ib0.c;
-        }
-        ArrayList arrayList2 = new ArrayList(vy.j1(arrayList, 10));
-        int size = arrayList.size();
+    public static Float a1(String str) {
+        int length = str.length();
+        int i = 0;
         int i2 = 0;
         int i3 = 0;
-        while (i3 < size) {
-            Object obj2 = arrayList.get(i3);
-            i3++;
-            arrayList2.add(Double.valueOf(((su) obj2).c.c()));
-        }
-        double dVv = vv(arrayList2);
-        ArrayList arrayList3 = new ArrayList();
-        int size2 = arrayList.size();
-        while (i2 < size2) {
-            Object obj3 = arrayList.get(i2);
-            i2++;
-            su suVar2 = (su) obj3;
-            if (suVar2.c.c() >= 0.7d * dVv && suVar2.c.c() <= 1.3d * dVv) {
-                arrayList3.add(obj3);
-            }
-        }
-        return arrayList3;
-    }
-
-    public static void d2(String str) {
-        rz rzVar = new rz(fy1.mm("lateinit property ", str, " has not been initialized"));
-        b0(rzVar, yq0.class.getName());
-        throw rzVar;
-    }
-
-    public static ArrayList d3(ArrayList arrayList, Set set, Set set2, long j) {
-        ArrayList arrayList2 = new ArrayList();
-        int size = arrayList.size();
-        int i = 0;
-        int i2 = 0;
-        while (i2 < size) {
-            Object obj = arrayList.get(i2);
-            i2++;
-            yg1 yg1Var = (yg1) obj;
-            String str = (String) yg1Var.c;
-            long jLongValue = ((Number) yg1Var.d).longValue();
-            if (!set.contains(str) && !set2.contains(str) && jLongValue > 0 && j - jLongValue > 2592000000L) {
-                arrayList2.add(obj);
-            }
-        }
-        ArrayList arrayList3 = new ArrayList(vy.j1(arrayList2, 10));
-        int size2 = arrayList2.size();
-        while (i < size2) {
-            Object obj2 = arrayList2.get(i);
-            i++;
-            arrayList3.add((String) ((yg1) obj2).c);
-        }
-        return arrayList3;
-    }
-
-    public static xg e(int i, int i2, int i3, int i4, int i5) {
-        int iMin = Math.min(i4, i5);
-        if (100 <= iMin) {
-            iMin = 100;
-        }
-        int iJj = v41.jj(i3, iMin, Math.min(i4, i5));
-        int i6 = i4 - iJj;
-        if (i6 < 0) {
-            i6 = 0;
-        }
-        int iJj2 = v41.jj(i, 0, i6);
-        int i7 = i5 - iJj;
-        if (i7 < 0) {
-            i7 = 0;
-        }
-        return new xg(iJj2, v41.jj(i2, 0, i7), iJj);
-    }
-
-    public static long e0(int i, byte[] bArr) {
-        return (((long) bArr[i]) & 255) | ((((long) bArr[i + 1]) & 255) << 8) | ((((long) bArr[i + 2]) & 255) << 16) | ((((long) bArr[i + 3]) & 255) << 24);
-    }
-
-    public static double e1(double d2) {
-        return (((2.0d / (Math.exp(d2 * (-0.00368208d)) + 1.0d)) - 1.0d) * 50.0d) + 50.0d;
-    }
-
-    public static void e2(ByteArrayOutputStream byteArrayOutputStream, short[] sArr) throws IOException {
-        byte[] bArr = new byte[sArr.length << 1];
-        int length = sArr.length;
-        for (int i = 0; i < length; i++) {
-            short s = sArr[i];
-            bArr[i] = (byte) (s & 255);
-            bArr[sArr.length + i] = (byte) ((s >> 8) & 255);
-        }
-        byteArrayOutputStream.write(bArr);
-    }
-
-    public static double f(gc0 gc0Var) {
-        Double d2 = gc0Var.d;
-        if (d2 == null) {
-            return -1.0E9d;
-        }
-        double dDoubleValue = d2.doubleValue();
-        if (a(gc0Var.c, "mate")) {
-            return dDoubleValue > 0.0d ? 100000.0d - Math.abs(dDoubleValue) : Math.abs(dDoubleValue) - 100000.0d;
-        }
-        return dDoubleValue;
-    }
-
-    public static double g(vt1 vt1Var) {
-        vt1Var.getClass();
-        boolean zB = vt1Var.b();
-        double d2 = vt1Var.b;
-        if (zB) {
-            return d2 > 0.0d ? 100000.0d - Math.abs(d2) : Math.abs(d2) - 100000.0d;
-        }
-        return d2;
-    }
-
-    public static ue0 h(String str) throws JSONException {
-        Object or1Var;
-        JSONObject jSONObject = new JSONObject(str);
-        if (jSONObject.getInt("format") != 1) {
-            m40.qq("Failed requirement.");
-            return null;
-        }
-        JSONArray jSONArray = jSONObject.getJSONArray("entries");
-        if (jSONArray.length() > 20000) {
-            m40.qq("Failed requirement.");
-            return null;
-        }
-        LinkedHashMap linkedHashMap = new LinkedHashMap();
-        int length = jSONArray.length();
-        for (int i = 0; i < length; i++) {
-            JSONObject jSONObjectOptJSONObject = jSONArray.optJSONObject(i);
-            if (jSONObjectOptJSONObject != null) {
-                try {
-                    String string = jSONObjectOptJSONObject.getString("id");
-                    string.getClass();
-                    if (!zd0.mm.e(string)) {
-                        throw new IllegalArgumentException("Failed requirement.");
-                    }
-                    String string2 = jSONObjectOptJSONObject.getString("kind");
-                    if (!a(string2, "chess") && !a(string2, "draughts")) {
-                        throw new IllegalArgumentException("Failed requirement.");
-                    }
-                    string2.getClass();
-                    String string3 = jSONObjectOptJSONObject.getString("theme");
-                    string3.getClass();
-                    if (!zd0.nn.e(string3)) {
-                        throw new IllegalArgumentException("Failed requirement.");
-                    }
-                    String string4 = jSONObjectOptJSONObject.getString("category");
-                    string4.getClass();
-                    ae0 ae0VarValueOf = ae0.valueOf(string4);
-                    int i2 = jSONObjectOptJSONObject.getInt("attempts");
-                    if (i2 < 0) {
-                        throw new IllegalArgumentException("Failed requirement.");
-                    }
-                    int i3 = jSONObjectOptJSONObject.getInt("clean");
-                    if (i3 < 0) {
-                        throw new IllegalArgumentException("Failed requirement.");
-                    }
-                    int i4 = jSONObjectOptJSONObject.getInt("box");
-                    if (1 > i4 || i4 > 5) {
-                        throw new IllegalArgumentException("Failed requirement.");
-                    }
-                    or1Var = new se0(string, string2, string3, ae0VarValueOf, i2, i3, i4, jSONObjectOptJSONObject.getLong("due"), jSONObjectOptJSONObject.getLong("last"));
-                    if (!(or1Var instanceof or1)) {
-                        se0 se0Var = (se0) or1Var;
-                        linkedHashMap.put(se0Var.a, se0Var);
-                    }
-                } catch (Throwable th) {
-                    or1Var = new or1(th);
-                }
-            }
-        }
-        return new ue0(linkedHashMap);
-    }
-
-    public static final Object ii(long j, s10 s10Var) {
-        if (j > 0) {
-            fn fnVar = new fn(1, wr.oo(s10Var));
-            fnVar.vv();
-            if (j < Long.MAX_VALUE) {
-                nn(fnVar.g).a(j, fnVar);
-            }
-            Object objTt = fnVar.tt();
-            if (objTt == w20.c) {
-                return objTt;
-            }
-        }
-        return zb2.a;
-    }
-
-    public static void jj(se1 se1Var, Activity activity) {
-        l41 l41Var;
-        activity.getClass();
-        se1Var.getClass();
-        String str = se1Var.c;
-        qq1 qq1Var = StudyActivity.e3;
-        ge1 ge1VarC = qq1Var.c(activity);
-        ee1 ee1VarB = qq1Var.b(activity);
-        ArrayList arrayList = new ArrayList();
-        List<String> list = se1Var.d;
-        arrayList.add(activity.getString(R.string.study_line_moves, a3(list)));
-        String str2 = se1Var.e;
-        String strIs = e02.is(str2, 2);
-        char cN = e02.n(str2);
-        de1 de1VarD = ee1VarB.d(Character.valueOf(cN), strIs);
-        Iterable iterable = de1VarD != null ? de1VarD.b : ib0.c;
-        ArrayList arrayList2 = new ArrayList();
-        for (Object obj : iterable) {
-            if (!a(((ae1) obj).b, str)) {
-                arrayList2.add(obj);
-            }
-        }
-        if (!arrayList2.isEmpty()) {
-            arrayList.add(activity.getString(R.string.study_other_names, ty.as(arrayList2, "; ", null, null, new ii((Object) activity, (byte) 17), 30)));
-        }
-        fa2 fa2Var = (fa2) ((Map) ge1VarC.d.a()).get(str2);
-        if (fa2Var != null) {
-            ArrayList arrayList3 = fa2Var.c;
-            ArrayList arrayList4 = new ArrayList();
-            int size = arrayList3.size();
-            int i = 0;
-            while (i < size) {
-                Object obj2 = arrayList3.get(i);
+        int i4 = 8;
+        int i5 = 0;
+        for (int i6 = 0; i6 < length; i6++) {
+            char cCharAt = str.charAt(i6);
+            if (cCharAt == '/') {
+                i4--;
+            } else if (cCharAt == 'P') {
+                i2 += i4;
+                i5++;
+            } else if (cCharAt == 'p') {
+                i3 += i4;
                 i++;
-                if (!a((List) obj2, list)) {
-                    arrayList4.add(obj2);
-                }
-            }
-            if (!arrayList4.isEmpty()) {
-                arrayList.add(activity.getString(R.string.study_transpositions, ty.as(arrayList4, "\n", null, null, new y91((byte) 12), 30)));
             }
         }
-        bj1 bj1VarC = ee1VarB.c(strIs, cN);
-        if (bj1VarC != null) {
-            if (bj1VarC.a() == cj1.g) {
-                bj1VarC = null;
-            }
-            if (bj1VarC != null) {
-                wg wgVar = new wg();
-                for (String str3 : list) {
-                    Iterator it = v41.ss(wgVar).iterator();
-                    do {
-                        if (!it.hasNext()) {
-                            m40.tt("Collection contains no element matching the predicate.");
-                            return;
-                        }
-                        l41Var = (l41) it.next();
-                    } while (!l41Var.toString().equalsIgnoreCase(str3));
-                    wgVar.b(l41Var, false);
-                }
-                String strIi = wgVar.ii();
-                strIi.getClass();
-                arrayList.add(activity.getString(R.string.study_popular, Integer.valueOf(bj1VarC.a), ty.as(bj1VarC.b, ", ", null, null, new im(strIi, (byte) 1), 30)));
-            }
+        if (i5 < 3 || i < 3) {
+            return null;
         }
-        arrayList.add(activity.getString(R.string.study_theory_note));
-        v1 v1Var = new v1(activity);
-        r1 r1Var = (r1) v1Var.b;
-        r1Var.d = fy1.yy(se1Var.b, " ", w62.a(activity, str));
-        r1Var.f = ty.as(arrayList, "\n\n", null, null, null, 62);
-        v1Var.ll(R.string.study_play_line, new je1(se1Var, activity));
-        v1Var.kk(R.string.study_repertoire, new je1(activity, se1Var));
-        v1Var.jj(R.string.native_cancel, null);
-        v1Var.nn();
+        return Float.valueOf((7.0f - (i3 / i)) + ((i2 / i5) - 2.0f));
     }
 
-    public static void kk(LinkedBlockingQueue linkedBlockingQueue, String str) {
-        linkedBlockingQueue.getClass();
-        if (linkedBlockingQueue.size() >= 2000) {
-            String string = e02.K(str).toString();
-            if (!a(string, "uciok") && !a(string, "readyok") && !m02.me(string, "bestmove")) {
-                linkedBlockingQueue.removeIf(new u41(new jv1((byte) 13), (byte) 1));
-                if (linkedBlockingQueue.size() >= 2000) {
-                    return;
-                }
+    /* JADX WARN: Code duplicated, block: B:35:0x00e2  */
+    /* JADX WARN: Code duplicated, block: B:47:0x0102  */
+    /* JADX WARN: Code duplicated, block: B:74:0x0186  */
+    public static o62 a2(g22 g22Var, String str) {
+        p62 p62Var;
+        dz1 dz1VarD0;
+        g11 g11Var;
+        o62 o62Var;
+        String strC;
+        String strC2;
+        ez1 ez1Var;
+        dz1 dz1VarD1;
+        m22 m22Var = g22Var.e;
+        String str2 = g22Var.c;
+        String str3 = g22Var.ii;
+        dz1 dz1Var = g22Var.g;
+        dz1 dz1Var2 = g22Var.jj;
+        hc0 hc0Var = g22Var.b;
+        switch (m22Var.ordinal()) {
+            case 0:
+                p62Var = p62.A;
+                break;
+            case 1:
+                p62Var = p62.B;
+                break;
+            case 2:
+                p62Var = p62.C;
+                break;
+            case 3:
+                p62Var = p62.D;
+                break;
+            case 4:
+                p62Var = p62.E;
+                break;
+            case 5:
+                p62Var = p62.F;
+                break;
+            case 6:
+                p62Var = p62.G;
+                break;
+            case 7:
+                p62Var = p62.H;
+                break;
+            case 8:
+                p62Var = p62.I;
+                break;
+            case 9:
+                p62Var = p62.J;
+                break;
+            case 10:
+                p62Var = p62.K;
+                break;
+            case 11:
+                p62Var = p62.N;
+                break;
+            case 12:
+                return null;
+            default:
+                n40.oo();
+                return null;
+        }
+        p62 p62Var2 = p62Var;
+        String str4 = hc0Var.b;
+        String str5 = hc0Var.b;
+        b72 b72Var = b72.a;
+        String strC3 = b72Var.c(str, str4);
+        if (strC3 == null || (dz1VarD0 = d0(str5.substring(0, 2))) == null) {
+            return null;
+        }
+        g11 g11Var2 = g11.f;
+        e62 e62Var = new e62(dz1VarD0, dz1Var, g11Var2);
+        boolean zUp = c12.up(hc0Var.b, str2);
+        d72 d72Var = d72.g;
+        if (zUp) {
+            p62 p62Var3 = p62.O;
+            String str6 = hc0Var.b;
+            Map mapSingletonMap = Collections.singletonMap(d72Var, strC3);
+            mapSingletonMap.getClass();
+            g11Var = g11Var2;
+            o62Var = new o62(p62Var3, str6, mapSingletonMap, (List) null, e62Var, (o62) null, (String) null, (List) null, (List) null, 1000);
+        } else {
+            g11Var = g11Var2;
+            String strC4 = b72Var.c(str, str2);
+            if (strC4 == null) {
+                return null;
+            }
+            o62Var = new o62(p62.P, hc0Var.b, b11.h1(new dh1(d72Var, strC3), new dh1(d72.nn, strC4)), (List) null, e62Var, (o62) null, (String) null, (List) null, (List) null, 1000);
+        }
+        o62 o62Var2 = o62Var;
+        if (str3 != null) {
+            mq1 mq1Var = kh.a;
+            String strYy = kh.yy(str);
+            if (strYy != null) {
+                strC = b72Var.c(strYy, str3);
+            } else {
+                strC = null;
+            }
+        } else {
+            strC = null;
+        }
+        if (p62Var2 == p62.J && strC == null) {
+            return null;
+        }
+        if (p62Var2 == p62.K && dz1Var2 == null) {
+            return null;
+        }
+        String str7 = g22Var.kk;
+        if (str7 != null) {
+            str5.getClass();
+            String strOn = sn0.on(str, str5);
+            if (strOn != null) {
+                strC2 = b72Var.c(strOn, str7);
+            } else {
+                strC2 = null;
+            }
+        } else {
+            strC2 = null;
+        }
+        if (p62Var2 == p62.N && strC2 == null) {
+            return null;
+        }
+        y01 y01Var = new y01();
+        y01Var.put(d72.mm, g22Var.a);
+        List list = p62Var2.kk;
+        d72 d72Var2 = d72.c;
+        if (list.contains(d72Var2)) {
+            y01Var.put(d72Var2, g22Var.f.name());
+        }
+        if (strC != null) {
+            y01Var.put(d72Var, strC);
+        }
+        if (strC2 != null) {
+            y01Var.put(d72Var, strC2);
+        }
+        List list2 = p62Var2.kk;
+        d72 d72Var3 = d72.d;
+        if (list2.contains(d72Var3) && dz1Var2 != null) {
+            String strName = dz1Var2.name();
+            Locale locale = Locale.US;
+            locale.getClass();
+            String lowerCase = strName.toLowerCase(locale);
+            lowerCase.getClass();
+            y01Var.put(d72Var3, lowerCase);
+        }
+        y01 y01VarB = y01Var.b();
+        String str8 = hc0Var.b;
+        ez1 ez1Var2 = new ez1(dz1VarD0, g11Var);
+        ez1 ez1Var3 = (str3 == null || (dz1VarD1 = d0(str3.substring(2, 4))) == null) ? null : new ez1(dz1VarD1, g11.c);
+        if (dz1Var2 == null) {
+            ez1Var = null;
+        } else {
+            if (dz1Var2 == dz1Var) {
+                dz1Var2 = null;
+            }
+            if (dz1Var2 != null) {
+                ez1Var = new ez1(dz1Var2, g11.e);
+            } else {
+                ez1Var = null;
             }
         }
-        linkedBlockingQueue.offer(str);
+        return new o62(p62Var2, str8, y01VarB, a9.to(new ez1[]{ez1Var2, ez1Var3, ez1Var}), (e62) null, o62Var2, (String) null, (List) null, (List) null, 976);
     }
 
-    public static JSONArray ll(List list, long j, long j2) {
-        Object or1Var;
-        list.getClass();
-        JSONArray jSONArray = new JSONArray();
-        long j3 = j + j2;
-        long j4 = j3 - 2592000000L;
-        long j5 = j3 + 86400000;
-        if (j4 < j5) {
-            j5 -= 0 >= 0 ? 0L : 1L;
-        }
-        Iterator it = list.iterator();
-        while (it.hasNext()) {
-            try {
-                or1Var = new JSONObject((String) it.next());
-            } catch (Throwable th) {
-                or1Var = new or1(th);
-            }
-            if (or1Var instanceof or1) {
-                or1Var = null;
-            }
-            JSONObject jSONObject = (JSONObject) or1Var;
-            if (jSONObject != null) {
-                Object objOpt = jSONObject.opt("t");
-                if ((objOpt instanceof Long) || (objOpt instanceof Integer)) {
-                    long jLongValue = ((Number) objOpt).longValue();
-                    if (jLongValue <= j5 && j4 <= jLongValue) {
-                        jSONArray.put(jSONObject);
-                    } else if (j2 != 0) {
-                        long j6 = jLongValue + j2;
-                        if (j4 <= j6 && j6 <= j5) {
-                            jSONArray.put(jSONObject.put("t", j6));
-                        }
+    public static String a3(char[] cArr, boolean z) {
+        cArr.getClass();
+        StringBuilder sb = new StringBuilder();
+        for (int i = 7; -1 < i; i--) {
+            int i2 = 0;
+            for (int i3 = 0; i3 < 8; i3++) {
+                char c2 = cArr[c1(i, i3, z)];
+                if (c2 == '.') {
+                    i2++;
+                } else {
+                    if (!u02.an("KQRBNPkqrbnp", c2)) {
+                        return null;
                     }
+                    if (i2 > 0) {
+                        sb.append(i2);
+                    }
+                    sb.append(c2);
+                    i2 = 0;
                 }
             }
-        }
-        return jSONArray;
-    }
-
-    public static tu mm(List list) {
-        if (list.size() < 2) {
-            return null;
-        }
-        ArrayList arrayList = new ArrayList();
-        int size = list.size();
-        int i = 0;
-        int iSignum = 0;
-        int iSignum2 = 0;
-        while (i < size) {
-            int i2 = i + 1;
-            int size2 = list.size();
-            int i3 = i2;
-            while (i3 < size2) {
-                su suVar = (su) list.get(i);
-                su suVar2 = (su) list.get(i3);
-                int i4 = suVar.a;
-                int i5 = suVar.b;
-                int i6 = suVar2.a;
-                int i7 = suVar2.b;
-                if (i4 != i6) {
-                    arrayList.add(Double.valueOf(Math.abs(suVar.a() - suVar2.a()) / ((double) Math.abs(i4 - i6))));
-                    iSignum += (int) (Math.signum(i6 - i4) * Math.signum(suVar2.a() - suVar.a()));
-                }
-                if (i5 != i7) {
-                    arrayList.add(Double.valueOf(Math.abs(suVar.b() - suVar2.b()) / ((double) Math.abs(i5 - i7))));
-                    iSignum2 -= (int) (Math.signum(i7 - i5) * Math.signum(suVar2.b() - suVar.b()));
-                }
-                i3++;
-                size = size;
+            if (i2 > 0) {
+                sb.append(i2);
             }
-            i = i2;
-        }
-        if (arrayList.isEmpty()) {
-            return null;
-        }
-        double dVv = vv(arrayList);
-        if (dVv <= 0.0d) {
-            return null;
-        }
-        if (iSignum == 0) {
-            iSignum = iSignum2;
-        }
-        if (iSignum == 0) {
-            return null;
-        }
-        boolean z = iSignum < 0;
-        ArrayList arrayList2 = new ArrayList(vy.j1(list, 10));
-        Iterator it = list.iterator();
-        while (it.hasNext()) {
-            su suVar3 = (su) it.next();
-            double dA = suVar3.a();
-            int i8 = suVar3.a;
-            if (z) {
-                i8 = 7 - i8;
+            if (i > 0) {
+                sb.append('/');
             }
-            arrayList2.add(Double.valueOf(dA - ((((double) i8) - 3.5d) * dVv)));
-        }
-        double dVv2 = vv(arrayList2);
-        ArrayList arrayList3 = new ArrayList(vy.j1(list, 10));
-        Iterator it2 = list.iterator();
-        while (it2.hasNext()) {
-            su suVar4 = (su) it2.next();
-            double dB = suVar4.b();
-            int i9 = suVar4.b;
-            if (!z) {
-                i9 = 7 - i9;
-            }
-            arrayList3.add(Double.valueOf(dB - ((((double) i9) - 3.5d) * dVv)));
-        }
-        double dVv3 = vv(arrayList3);
-        double d2 = 4.0d * dVv;
-        return new tu(new kt0(wr.c0(dVv2 - d2), wr.c0(dVv3 - d2), wr.c0(dVv2 + d2), wr.c0(dVv3 + d2)), z);
-    }
-
-    public static final r50 nn(m20 m20Var) {
-        k20 k20VarH = m20Var.h(rn0.f);
-        r50 r50Var = k20VarH instanceof r50 ? (r50) k20VarH : null;
-        return r50Var == null ? v40.a : r50Var;
-    }
-
-    public static float oo(EdgeEffect edgeEffect) {
-        if (Build.VERSION.SDK_INT >= 31) {
-            return u90.b(edgeEffect);
-        }
-        return 0.0f;
-    }
-
-    public static Drawable pp(Context context, int i) {
-        return gr1.c().d(context, i);
-    }
-
-    public static String qq(byte[] bArr) {
-        bArr.getClass();
-        byte[] bArrDigest = MessageDigest.getInstance("SHA-256").digest(bArr);
-        StringBuilder sb = new StringBuilder(16);
-        for (int i = 0; i < 8; i++) {
-            byte b2 = bArrDigest[i];
-            sb.append("0123456789abcdef".charAt((b2 & 255) >>> 4));
-            sb.append("0123456789abcdef".charAt(b2 & 15));
         }
         return sb.toString();
     }
 
-    public static List rr(JSONArray jSONArray) {
-        if (jSONArray == null) {
-            return ib0.c;
-        }
-        ArrayList arrayList = new ArrayList();
-        int length = jSONArray.length();
-        for (int i = 0; i < length; i++) {
-            String strOptString = jSONArray.optString(i, "");
-            gq1 gq1Var = rm.a;
-            strOptString.getClass();
-            if (gq1Var.e(strOptString)) {
-                arrayList.add(strOptString);
+    public static boolean b(char[] cArr, String str, boolean z, char[] cArr2) {
+        char c2;
+        char c3;
+        cArr.getClass();
+        str.getClass();
+        cArr2.getClass();
+        if (cArr.length == 64 && cArr2.length == 64 && str.length() >= 4) {
+            int iC1 = c1(str.charAt(1) - '1', str.charAt(0) - 'a', z);
+            int iC2 = c1(str.charAt(3) - '1', str.charAt(2) - 'a', z);
+            if (iC1 >= 0 && iC1 < 64 && iC2 >= 0 && iC2 < 64) {
+                char c4 = cArr2[iC1];
+                if ((c4 == '?' || c4 == '#' || cArr[iC1] == '.' || c4 != '.') && ((c2 = cArr2[iC2]) == '?' || c2 == '#' || (c3 = cArr[iC1]) == '.' || c2 != c3)) {
+                    int i = 0;
+                    for (int i2 = 0; i2 < 64; i2++) {
+                        char c5 = cArr2[i2];
+                        if (c5 != '?' && c5 != '#' && c5 != cArr[i2]) {
+                            i++;
+                        }
+                    }
+                    if (i >= 2) {
+                    }
+                }
+                return true;
             }
         }
-        return ty.F(64, arrayList);
+        return false;
     }
 
-    public static boolean ss(String str) {
-        return str != null && str.length() <= 100 && vl.ll.e(str) && !e02.or(str, "..", false);
-    }
-
-    public static String tt(Context context, sj1 sj1Var, String str, int i) {
-        String string;
-        String strValueOf;
-        context.getClass();
-        sj1Var.getClass();
-        int i2 = sj1Var.c;
-        int i3 = sj1Var.b;
-        String str2 = "";
-        if (i3 < 0 || i3 >= 2) {
-            string = "";
-        } else {
-            string = context.getString(i3 == 0 ? R.string.native_light : R.string.native_dark);
+    public static o62 b0(j72 j72Var, i22 i22Var, String str) {
+        dz1 dz1VarD0;
+        String str2 = j72Var.a;
+        String str3 = j72Var.c;
+        str.getClass();
+        yg ygVar = new yg();
+        ygVar.vv(str);
+        kx1 kx1Var = ygVar.jj;
+        String str4 = j72Var.b;
+        dz1 dz1VarD1 = d0(str4);
+        if (dz1VarD1 == null || (dz1VarD0 = d0(str3)) == null || ygVar.g[dz1VarD1.ordinal()] != vh1.b(kx1Var, di1.e)) {
+            return null;
         }
-        string.getClass();
-        int i4 = sj1Var.d;
-        if (i4 >= 0) {
-            if (!str.equals("chess") && i == 10) {
-                strValueOf = String.valueOf(((i4 % 10) / 2) + ((i4 / 10) * 5) + 1);
-            } else {
-                char c2 = (char) ((i4 % 8) + 97);
-                int i5 = i4 / 8;
-                strValueOf = uj0.ll(c2, 8 - i5);
-            }
-            str2 = strValueOf;
-        }
-        switch (sj1Var.a.ordinal()) {
-            case 0:
-                String string2 = context.getString(R.string.editor_issue_unresolved, Integer.valueOf(i2));
-                string2.getClass();
-                return string2;
-            case 1:
-                String string3 = context.getString(R.string.editor_issue_no_king, string);
-                string3.getClass();
-                return string3;
-            case 2:
-                String string4 = context.getString(R.string.editor_issue_extra_king, string, Integer.valueOf(i2));
-                string4.getClass();
-                return string4;
-            case 3:
-                String string5 = context.getString(R.string.editor_issue_pawn_back, string, str2);
-                string5.getClass();
-                return string5;
-            case 4:
-                String string6 = context.getString(R.string.editor_issue_pawns, string, Integer.valueOf(i2));
-                string6.getClass();
-                return string6;
-            case 5:
-                String string7 = context.getString(R.string.editor_issue_promoted, string, Integer.valueOf(i2));
-                string7.getClass();
-                return string7;
-            case 6:
-                String string8 = context.getString(R.string.editor_issue_kings_touch);
-                string8.getClass();
-                return string8;
-            case 7:
-                String string9 = context.getString(R.string.editor_issue_check, string);
-                string9.getClass();
-                return string9;
-            case 8:
-                String string10 = context.getString(R.string.editor_issue_counters);
-                string10.getClass();
-                return string10;
-            case 9:
-                String string11 = context.getString(R.string.editor_issue_castling);
-                string11.getClass();
-                return string11;
-            case 10:
-                String string12 = context.getString(R.string.editor_issue_ep);
-                string12.getClass();
-                return string12;
-            case 11:
-                String string13 = context.getString(R.string.editor_issue_over);
-                string13.getClass();
-                return string13;
-            case 12:
-                String string14 = context.getString(R.string.editor_issue_square, str2);
-                string14.getClass();
-                return string14;
-            case 13:
-                String string15 = context.getString(R.string.editor_issue_crown, string, str2);
-                string15.getClass();
-                return string15;
-            case 14:
-                String string16 = context.getString(R.string.editor_issue_too_many, string, Integer.valueOf(i2));
-                string16.getClass();
-                return string16;
-            case 15:
-                String string17 = context.getString(R.string.editor_issue_no_pieces, string);
-                string17.getClass();
-                return string17;
-            case 16:
-                String string18 = context.getString(R.string.editor_issue_no_moves, string);
-                string18.getClass();
-                return string18;
-            default:
-                m40.oo();
+        boolean z = i22Var instanceof g22;
+        d72 d72Var = d72.d;
+        d72 d72Var2 = d72.mm;
+        if (z) {
+            g22 g22Var = (g22) i22Var;
+            if (g22Var.e == m22.mm && g22Var.jj == dz1VarD0 && c12.up(g22Var.b.b, str4.concat(str3))) {
+                o62 o62VarA2 = a2(g22Var, str);
+                if (o62VarA2 != null) {
+                    return o62.a(o62VarA2, p62.L, b11.h1(new dh1(d72Var2, str2), new dh1(d72Var, str3)), null, null, null, null, null, 1018);
+                }
                 return null;
+            }
+        }
+        if (sn0.b3(ygVar, dz1VarD0, kx1Var)) {
+            return null;
+        }
+        return new o62(p62.M, str3, b11.h1(new dh1(d72Var2, str2), new dh1(d72Var, str3)), s40.b3(new ez1(dz1VarD0, g11.c)), (e62) null, (o62) null, (String) null, (List) null, (List) null, 1008);
+    }
+
+    public static ArrayList b1(hk0 hk0Var, String str) throws IOException {
+        str.getClass();
+        ArrayList arrayList = new ArrayList();
+        BufferedReader bufferedReader = new BufferedReader(new InputStreamReader((InputStream) hk0Var.a(), zr.a), 8192);
+        try {
+            int i = 0;
+            for (Object obj : (u00) no1.tt(bufferedReader)) {
+                int i2 = i + 1;
+                if (i < 0) {
+                    vy.j0();
+                    throw null;
+                }
+                String strN = u02.N((String) obj, '\r');
+                if (strN.length() != 0 && !strN.startsWith("#")) {
+                    List listX = u02.x(strN, new char[]{'\t'}, 0, 6);
+                    if (listX.size() != 12) {
+                        throw new IllegalArgumentException((str + ":" + i2 + ": " + listX.size() + " fields instead of 12").toString());
+                    }
+                    try {
+                        ae0 ae0Var = new ae0((String) listX.get(0), (String) listX.get(1), (String) listX.get(2), be0.valueOf((String) listX.get(3)), (String) listX.get(4), Integer.parseInt((String) listX.get(5)), (String) listX.get(6), zq0.a(listX.get(7), "-") ? jb0.c : u02.x((CharSequence) listX.get(7), new char[]{' '}, 0, 6), u02.x((CharSequence) listX.get(8), new char[]{' '}, 0, 6), (String) listX.get(9), (String) listX.get(10), (String) listX.get(11));
+                        a51.e(ae0Var);
+                        arrayList.add(ae0Var);
+                    } catch (Exception e2) {
+                        throw new IllegalArgumentException(str + ":" + i2 + ": " + e2.getMessage(), e2);
+                    }
+                }
+                i = i2;
+            }
+            bufferedReader.close();
+            return arrayList;
+        } catch (Throwable th) {
+            try {
+                throw th;
+            } catch (Throwable th2) {
+                yr.h(bufferedReader, th);
+                throw th2;
+            }
         }
     }
 
-    public static String uu(int i, Context context, String str, List list) {
-        context.getClass();
-        StringBuilder sb = new StringBuilder();
+    public static final boolean b2(l80 l80Var, int i) {
+        int i2 = l80Var.b[i];
+        if (i2 != 0) {
+            if ((i2 > 0) == l80Var.c) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /* JADX WARN: Code duplicated, block: B:61:0x0160  */
+    public static l72 b3(k72 k72Var) {
+        o62 o62Var;
+        Object next;
+        Object next2;
+        k72Var.getClass();
+        LinkedHashMap linkedHashMap = k72Var.uu;
+        ArrayList arrayList = k72Var.jj;
+        int size = arrayList.size();
+        boolean z = k72Var.zz || k72Var.a0;
+        String str = null;
+        if (size == 0 || (size < 10 && !z)) {
+            o62Var = null;
+        } else {
+            int iD = uy.D(linkedHashMap.values());
+            d72 d72Var = d72.h;
+            if (iD == 0) {
+                String str2 = k72Var.xx;
+                if (str2 != null && k72Var.vv >= 3) {
+                    p62 p62Var = p62.C0;
+                    Map mapH1 = b11.h1(new dh1(d72.mm, str2), new dh1(d72Var, String.valueOf(k72Var.ww)), new dh1(d72.oo, String.valueOf(k72Var.vv)));
+                    Set setEntrySet = k72Var.a1.mm.entrySet();
+                    setEntrySet.getClass();
+                    Iterator it = setEntrySet.iterator();
+                    if (it.hasNext()) {
+                        next2 = it.next();
+                        if (it.hasNext()) {
+                            Integer num = (Integer) ((Map.Entry) next2).getValue();
+                            do {
+                                Object next3 = it.next();
+                                Integer num2 = (Integer) ((Map.Entry) next3).getValue();
+                                if (num.compareTo(num2) < 0) {
+                                    next2 = next3;
+                                    num = num2;
+                                }
+                            } while (it.hasNext());
+                        }
+                    } else {
+                        next2 = null;
+                    }
+                    Map.Entry entry = (Map.Entry) next2;
+                    String str3 = entry != null ? (String) entry.getKey() : null;
+                    o62Var = new o62(p62Var, "summary", mapH1, (List) null, (e62) null, (o62) null, (str3 == null || !tj2.b.contains(str3)) ? null : str3, (List) null, (List) null, 952);
+                } else if (k72Var.ss != 0 || k72Var.a0) {
+                    o62Var = null;
+                } else {
+                    o62Var = new o62(p62.W, "summary", (Map) null, (List) null, (e62) null, (o62) null, (String) null, (List) null, (List) null, 1020);
+                }
+            } else {
+                Iterator it2 = linkedHashMap.entrySet().iterator();
+                if (it2.hasNext()) {
+                    next = it2.next();
+                    if (it2.hasNext()) {
+                        int iIntValue = ((Number) ((Map.Entry) next).getValue()).intValue();
+                        do {
+                            Object next4 = it2.next();
+                            int iIntValue2 = ((Number) ((Map.Entry) next4).getValue()).intValue();
+                            if (iIntValue < iIntValue2) {
+                                next = next4;
+                                iIntValue = iIntValue2;
+                            }
+                        } while (it2.hasNext());
+                    }
+                } else {
+                    next = null;
+                }
+                Map.Entry entry2 = (Map.Entry) next;
+                String str4 = entry2 != null ? (String) entry2.getKey() : null;
+                p62 p62Var2 = p62.X;
+                Map mapSingletonMap = Collections.singletonMap(d72Var, String.valueOf(Math.max(iD, k72Var.ss)));
+                mapSingletonMap.getClass();
+                o62Var = new o62(p62Var2, "summary", mapSingletonMap, (List) null, (e62) null, (o62) null, str4, (List) null, (List) null, 952);
+            }
+        }
+        if (o62Var == null) {
+            return null;
+        }
+        int i = k72Var.b;
+        int size2 = arrayList.size();
+        int iMax = Math.max(uy.D(linkedHashMap.values()), k72Var.ss);
+        int i2 = k72Var.oo;
+        int i3 = k72Var.pp;
+        if (k72Var.zz) {
+            str = "won";
+        } else if (k72Var.a0) {
+            str = "lost";
+        }
+        return new l72(o62Var, i, size2, iMax, i2, i3, str);
+    }
+
+    public static dh1 c(ph0 ph0Var) {
+        dh1 dh1Var = ph0Var.b1;
+        byte[] bArr = ph0Var.a;
+        if (dh1Var != null) {
+            return dh1Var;
+        }
+        um umVarTt = ph0Var.c;
+        if (umVarTt == null) {
+            umVarTt = qs1.tt();
+        }
+        jc jcVar = qs1.h0(umVarTt, bArr).c;
+        if (jcVar == null) {
+            n40.f("Required value was null.");
+            return null;
+        }
+        dh1 dh1Var2 = new dh1(nn(bArr), Double.valueOf(Math.min(5.0d, (0.25d * jcVar.e) + 2.0d)));
+        ph0Var.b1 = dh1Var2;
+        return dh1Var2;
+    }
+
+    public static TimeInterpolator c0(Context context, Interpolator interpolator) {
+        TypedValue typedValue = new TypedValue();
+        if (!context.getTheme().resolveAttribute(R.attr.motionEasingEmphasizedInterpolator, typedValue, true)) {
+            return interpolator;
+        }
+        if (typedValue.type != 3) {
+            n40.qq("Motion easing theme attribute must be an @interpolator resource for ?attr/motionEasing*Interpolator attributes or a string for ?attr/motionEasing* attributes.");
+            return null;
+        }
+        String strValueOf = String.valueOf(typedValue.string);
+        if (!tt(strValueOf, "cubic-bezier") && !tt(strValueOf, "path")) {
+            return AnimationUtils.loadInterpolator(context, typedValue.resourceId);
+        }
+        if (!tt(strValueOf, "cubic-bezier")) {
+            if (tt(strValueOf, "path")) {
+                return new PathInterpolator(ao2.ll(strValueOf.substring(5, strValueOf.length() - 1)));
+            }
+            n40.qq("Invalid motion easing type: ".concat(strValueOf));
+            return null;
+        }
+        String[] strArrSplit = strValueOf.substring(13, strValueOf.length() - 1).split(",");
+        if (strArrSplit.length == 4) {
+            return new PathInterpolator(mm(strArrSplit, 0), mm(strArrSplit, 1), mm(strArrSplit, 2), mm(strArrSplit, 3));
+        }
+        throw new IllegalArgumentException("Motion easing theme attribute must have 4 control points if using bezier curve format; instead got: " + strArrSplit.length);
+    }
+
+    public static int c1(int i, int i2, boolean z) {
+        if (!z) {
+            return ((7 - i) << 3) + i2;
+        }
+        return (7 - i2) + (i << 3);
+    }
+
+    public static char[] c2(String str, boolean z) {
+        str.getClass();
+        char[] cArr = new char[64];
+        for (int i = 0; i < 64; i++) {
+            cArr[i] = '.';
+        }
+        int length = str.length();
+        int i2 = 7;
+        int i3 = 0;
+        for (int i4 = 0; i4 < length; i4++) {
+            char cCharAt = str.charAt(i4);
+            if (cCharAt == '/') {
+                i2--;
+                i3 = 0;
+            } else if (Character.isDigit(cCharAt)) {
+                i3 = (cCharAt - '0') + i3;
+            } else {
+                if (i2 >= 0 && i2 < 8 && i3 >= 0 && i3 < 8) {
+                    cArr[c1(i2, i3, z)] = cCharAt;
+                }
+                i3++;
+            }
+        }
+        return cArr;
+    }
+
+    public static final boolean c3(Map map, List list, String str) {
+        String string;
+        String str2 = (String) map.get(str);
+        if (str2 == null || (string = u02.K(str2).toString()) == null || list.isEmpty()) {
+            return false;
+        }
+        Iterator it = list.iterator();
+        while (it.hasNext()) {
+            if (c12.up(u02.K(((zi1) it.next()).b).toString(), string)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /* JADX WARN: Type inference failed for: r10v0, types: [float[], java.io.Serializable] */
+    /* JADX WARN: Type inference failed for: r12v0, types: [float[], java.io.Serializable] */
+    public static q5 d(jc jcVar, byte[] bArr) {
+        jc jcVar2 = jcVar;
+        jcVar2.getClass();
+        bArr.getClass();
+        float[] fArrH2 = o02.h2(bArr);
+        float[] fArr = new float[192];
+        int i = 64;
+        ?? r10 = new float[64];
+        boolean[] zArr = new boolean[64];
+        ?? r12 = new float[129792];
+        float[] fArr2 = new float[129792];
+        float[] fArr3 = new float[3072];
+        float f2 = (float) (jcVar2.e * 0.6d);
+        int i2 = 0;
+        while (i2 < i) {
+            int i3 = i2 * 3072;
+            int i4 = i2 * 3;
+            o02.kk(i3, i4, fArrH2, fArr);
+            int iE = vj0.e(i2, 8, i2 / 8, 2);
+            int i5 = 0;
+            while (i5 < 3072) {
+                fArr3[i5] = fArr[(i5 % 3) + i4] + jcVar2.b[(iE * 3072) + i5];
+                i5++;
+                jcVar2 = jcVar;
+                fArrH2 = fArrH2;
+            }
+            int i6 = i2;
+            float fC2 = o02.c2(fArrH2, i3, fArr3, 3, 29, 3, 29);
+            r10[i6] = fC2;
+            zArr[i6] = fC2 < f2;
+            int i7 = 3;
+            while (true) {
+                if (i7 < 29) {
+                    int i8 = 3;
+                    for (int i9 = 29; i8 < i9; i9 = 29) {
+                        int i10 = (((i8 - 3) + ((i7 - 3) * 26)) * 3) + (i6 * 2028);
+                        int i11 = ((i7 << 5) + i8) * 3;
+                        for (int i12 = 0; i12 < 3; i12++) {
+                            int i13 = i10 + i12;
+                            r12[i13] = fArrH2[i3 + i11 + i12];
+                            fArr2[i13] = fArr3[i11 + i12];
+                        }
+                        i8++;
+                    }
+                    i7++;
+                }
+            }
+            i2 = i6 + 1;
+            i = 64;
+            jcVar2 = jcVar;
+        }
+        return new q5(fArrH2, fArr, r10, zArr, r12, fArr2, (byte) 9);
+    }
+
+    public static dz1 d0(String str) {
+        Object ur1Var;
+        try {
+            Locale locale = Locale.US;
+            locale.getClass();
+            String upperCase = str.toUpperCase(locale);
+            upperCase.getClass();
+            ur1Var = dz1.valueOf(upperCase);
+        } catch (Throwable th) {
+            ur1Var = new ur1(th);
+        }
+        if (ur1Var instanceof ur1) {
+            ur1Var = null;
+        }
+        return (dz1) ur1Var;
+    }
+
+    /* JADX WARN: Code duplicated, block: B:53:0x00de  */
+    public static boolean d1(int[] iArr, boolean z, boolean z2) {
+        int i;
+        int i2 = iArr.length == 100 ? 10 : 8;
+        if (z2) {
+            i = 16;
+        } else {
+            i = i2 == 10 ? 20 : 12;
+        }
+        int i3 = z ? -1 : 1;
+        tq0 tq0VarNo = a9.no(iArr);
+        ArrayList arrayList = new ArrayList();
+        Iterator it = tq0VarNo.iterator();
+        while (true) {
+            sq0 sq0Var = (sq0) it;
+            if (!sq0Var.e) {
+                break;
+            }
+            Object next = sq0Var.next();
+            if (iArr[((Number) next).intValue()] * i3 > 0) {
+                arrayList.add(next);
+            }
+        }
+        tq0 tq0VarNo2 = a9.no(iArr);
+        ArrayList arrayList2 = new ArrayList();
+        Iterator it2 = tq0VarNo2.iterator();
+        while (true) {
+            sq0 sq0Var2 = (sq0) it2;
+            if (!sq0Var2.e) {
+                break;
+            }
+            Object next2 = sq0Var2.next();
+            if (iArr[((Number) next2).intValue()] * i3 < 0) {
+                arrayList2.add(next2);
+            }
+        }
+        if (arrayList.size() >= 8 && arrayList2.size() >= 8 && arrayList.size() <= i && arrayList2.size() <= i) {
+            Iterator it3 = arrayList.iterator();
+            if (it3.hasNext()) {
+                int iIntValue = ((Number) it3.next()).intValue() / i2;
+                while (it3.hasNext()) {
+                    int iIntValue2 = ((Number) it3.next()).intValue() / i2;
+                    if (iIntValue < iIntValue2) {
+                        iIntValue = iIntValue2;
+                    }
+                }
+                Iterator it4 = arrayList2.iterator();
+                if (it4.hasNext()) {
+                    int iIntValue3 = ((Number) it4.next()).intValue() / i2;
+                    while (it4.hasNext()) {
+                        int iIntValue4 = ((Number) it4.next()).intValue() / i2;
+                        if (iIntValue3 > iIntValue4) {
+                            iIntValue3 = iIntValue4;
+                        }
+                    }
+                    if (iIntValue < iIntValue3) {
+                        return true;
+                    }
+                } else {
+                    n40.kk();
+                }
+            } else {
+                n40.kk();
+            }
+        }
+        return false;
+    }
+
+    public static final int d2(int i) {
+        if (i == 0) {
+            throw null;
+        }
+        int iA0 = ty1.a0(i);
+        if (iA0 == 0) {
+            return 0;
+        }
+        int i2 = 1;
+        if (iA0 != 1) {
+            i2 = 2;
+            if (iA0 != 2) {
+                i2 = 3;
+                if (iA0 != 3) {
+                    i2 = 4;
+                    if (iA0 != 4) {
+                        if (iA0 == 5) {
+                            return 5;
+                        }
+                        n40.oo();
+                        return 0;
+                    }
+                }
+            }
+        }
+        return i2;
+    }
+
+    public static float d3() {
+        return ((float) Math.pow(0.5689655172413793d, 3.0d)) * 100.0f;
+    }
+
+    /* JADX WARN: Type inference failed for: r7v3, types: [float[], java.io.Serializable] */
+    /* JADX WARN: Type inference failed for: r9v1, types: [float[], java.io.Serializable] */
+    public static q5 e(jc jcVar, byte[] bArr, int i, boolean z) {
+        float[] fArr;
+        int i2;
+        int i3;
+        int i4;
+        jcVar.getClass();
+        float[] fArr2 = jcVar.b;
+        float[] fArr3 = new float[3072];
+        int i5 = 0;
+        o02.h3(bArr, i * 12288, fArr3, 0);
+        float[] fArr4 = new float[3];
+        o02.kk(0, 0, fArr3, fArr4);
+        int i6 = 2;
+        int iE = vj0.e(i, 8, i / 8, 2);
+        if (z) {
+            float[] fArr5 = new float[3];
+            int i7 = iE * 3072;
+            float[] fArr6 = new float[12];
+            int i8 = 0;
+            while (true) {
+                i3 = 4;
+                if (i8 >= 4) {
+                    break;
+                }
+                int i9 = i8 < i6 ? 5 : 23;
+                int i10 = i8 % 2 == 0 ? 5 : 23;
+                int i11 = i6;
+                for (int i12 = i5; i12 < 3; i12++) {
+                    int i13 = i9 + 4;
+                    float f2 = 0.0f;
+                    for (int i14 = i9; i14 < i13; i14++) {
+                        int i15 = i10 + 4;
+                        for (int i16 = i10; i16 < i15; i16++) {
+                            int i17 = (((i14 << 5) + i16) * 3) + i12;
+                            f2 = (fArr3[i17] - fArr2[i7 + i17]) + f2;
+                        }
+                    }
+                    fArr6[(i8 * 3) + i12] = f2 / 16.0f;
+                }
+                i8++;
+                i6 = i11;
+                i5 = 0;
+            }
+            float f3 = 1.0E18f;
+            int i18 = 0;
+            int i19 = 0;
+            int i20 = 1;
+            while (i18 < i3) {
+                int i21 = i18 + 1;
+                int i22 = i21;
+                while (i22 < i3) {
+                    int i23 = i18 * 3;
+                    int i24 = i22 * 3;
+                    float[] fArr7 = fArr2;
+                    float fC = ty1.c(fArr6[i23 + 2], fArr6[i24 + 2], ty1.c(fArr6[i23 + 1], fArr6[i24 + 1], Math.abs(fArr6[i23] - fArr6[i24])));
+                    if (fC < f3) {
+                        f3 = fC;
+                        i19 = i18;
+                        i20 = i22;
+                    }
+                    i22++;
+                    fArr2 = fArr7;
+                    i3 = 4;
+                }
+                i18 = i21;
+            }
+            fArr = fArr2;
+            int i25 = 0;
+            while (true) {
+                if (i25 >= 3) {
+                    break;
+                }
+                fArr5[i25] = (fArr6[(i19 * 3) + i25] + fArr6[(i20 * 3) + i25]) / 2.0f;
+                i25++;
+            }
+            int i26 = 0;
+            float fMax = 0.0f;
+            for (i4 = 3; i26 < i4; i4 = 3) {
+                fMax = Math.max(fMax, Math.abs(fArr5[i26] - fArr4[i26]));
+                i26++;
+            }
+            if (fMax < 2.0f) {
+                return null;
+            }
+            System.arraycopy(fArr5, 0, fArr4, 0, 3);
+            i2 = 3072;
+        } else {
+            fArr = fArr2;
+            i2 = 3072;
+        }
+        float[] fArr8 = new float[i2];
+        for (int i27 = 0; i27 < i2; i27++) {
+            fArr8[i27] = fArr4[i27 % 3] + fArr[(iE * 3072) + i27];
+        }
+        float fC2 = o02.c2(fArr3, 0, fArr8, 3, 29, 3, 29);
+        float f4 = (float) (jcVar.e * 0.6d);
+        ?? r9 = new float[2028];
+        float[] fArr9 = new float[2028];
+        for (int i28 = 3; i28 < 29; i28++) {
+            for (int i29 = 3; i29 < 29; i29++) {
+                int i30 = ((i29 - 3) + ((i28 - 3) * 26)) * 3;
+                int i31 = ((i28 << 5) + i29) * 3;
+                for (int i32 = 0; i32 < 3; i32++) {
+                    int i33 = i30 + i32;
+                    int i34 = i31 + i32;
+                    r9[i33] = fArr3[i34];
+                    fArr9[i33] = fArr8[i34];
+                }
+            }
+        }
+        return new q5(fArr3, fArr4, new float[]{fC2}, new boolean[]{fC2 < f4}, r9, fArr9, (byte) 9);
+    }
+
+    public static void e0(int i, Object[] objArr) {
+        for (int i2 = 0; i2 < i; i2++) {
+            if (objArr[i2] == null) {
+                n40.ss(vj0.nn("at index ", i2));
+                return;
+            }
+        }
+    }
+
+    public static final LinkedHashSet f(byte[] bArr) throws IOException {
+        bArr.getClass();
+        LinkedHashSet linkedHashSet = new LinkedHashSet();
+        if (bArr.length == 0) {
+            return linkedHashSet;
+        }
+        ByteArrayInputStream byteArrayInputStream = new ByteArrayInputStream(bArr);
+        try {
+            try {
+                ObjectInputStream objectInputStream = new ObjectInputStream(byteArrayInputStream);
+                try {
+                    int i = objectInputStream.readInt();
+                    for (int i2 = 0; i2 < i; i2++) {
+                        Uri uri = Uri.parse(objectInputStream.readUTF());
+                        boolean z = objectInputStream.readBoolean();
+                        uri.getClass();
+                        linkedHashSet.add(new c10(uri, z));
+                    }
+                    objectInputStream.close();
+                    byteArrayInputStream.close();
+                    return linkedHashSet;
+                } catch (Throwable th) {
+                    try {
+                        throw th;
+                    } catch (Throwable th2) {
+                        yr.h(objectInputStream, th);
+                        throw th2;
+                    }
+                }
+            } catch (IOException e2) {
+                e2.printStackTrace();
+            }
+        } catch (Throwable th3) {
+            try {
+                throw th3;
+            } catch (Throwable th4) {
+                yr.h(byteArrayInputStream, th3);
+                throw th4;
+            }
+        }
+    }
+
+    public static void g(fj fjVar) {
+        fjVar.c(null, false);
+    }
+
+    public static final ExecutorService h(boolean z) {
+        ExecutorService executorServiceNewFixedThreadPool = Executors.newFixedThreadPool(Math.max(2, Math.min(Runtime.getRuntime().availableProcessors() - 1, 4)), new i00(z));
+        executorServiceNewFixedThreadPool.getClass();
+        return executorServiceNewFixedThreadPool;
+    }
+
+    public static boolean ii(File file) {
+        if (!file.isDirectory()) {
+            file.delete();
+            return true;
+        }
+        File[] fileArrListFiles = file.listFiles();
+        if (fileArrListFiles == null) {
+            return false;
+        }
+        boolean z = true;
+        for (File file2 : fileArrListFiles) {
+            z = ii(file2) && z;
+        }
+        return z;
+    }
+
+    public static boolean jj(fs0 fs0Var, View view, Window.Callback callback, KeyEvent keyEvent) {
+        DialogInterface.OnKeyListener onKeyListener;
+        boolean zBooleanValue = false;
+        if (fs0Var != null) {
+            if (Build.VERSION.SDK_INT >= 28) {
+                return fs0Var.b(keyEvent);
+            }
+            if (callback instanceof Activity) {
+                Activity activity = (Activity) callback;
+                activity.onUserInteraction();
+                Window window = activity.getWindow();
+                if (window.hasFeature(8)) {
+                    ActionBar actionBar = activity.getActionBar();
+                    if (keyEvent.getKeyCode() == 82 && actionBar != null) {
+                        if (!ii) {
+                            try {
+                                jj = actionBar.getClass().getMethod("onMenuKeyEvent", KeyEvent.class);
+                            } catch (NoSuchMethodException unused) {
+                            }
+                            ii = true;
+                        }
+                        Method method = jj;
+                        if (method != null) {
+                            try {
+                                Object objInvoke = method.invoke(actionBar, keyEvent);
+                                if (objInvoke != null) {
+                                    zBooleanValue = ((Boolean) objInvoke).booleanValue();
+                                }
+                            } catch (IllegalAccessException | InvocationTargetException unused2) {
+                            }
+                        }
+                        if (zBooleanValue) {
+                            return true;
+                        }
+                    }
+                }
+                if (window.superDispatchKeyEvent(keyEvent)) {
+                    return true;
+                }
+                View decorView = window.getDecorView();
+                if (ff2.d(decorView, keyEvent)) {
+                    return true;
+                }
+                return keyEvent.dispatch(activity, decorView != null ? decorView.getKeyDispatcherState() : null, activity);
+            }
+            if (callback instanceof Dialog) {
+                Dialog dialog = (Dialog) callback;
+                if (!kk) {
+                    try {
+                        Field declaredField = Dialog.class.getDeclaredField("mOnKeyListener");
+                        ll = declaredField;
+                        declaredField.setAccessible(true);
+                    } catch (NoSuchFieldException unused3) {
+                    }
+                    kk = true;
+                }
+                Field field = ll;
+                if (field != null) {
+                    try {
+                        onKeyListener = (DialogInterface.OnKeyListener) field.get(dialog);
+                    } catch (IllegalAccessException unused4) {
+                        onKeyListener = null;
+                    }
+                } else {
+                    onKeyListener = null;
+                }
+                if (onKeyListener != null && onKeyListener.onKey(dialog, keyEvent.getKeyCode(), keyEvent)) {
+                    return true;
+                }
+                Window window2 = dialog.getWindow();
+                if (window2.superDispatchKeyEvent(keyEvent)) {
+                    return true;
+                }
+                View decorView2 = window2.getDecorView();
+                if (ff2.d(decorView2, keyEvent)) {
+                    return true;
+                }
+                return keyEvent.dispatch(dialog, decorView2 != null ? decorView2.getKeyDispatcherState() : null, dialog);
+            }
+            if ((view != null && ff2.d(view, keyEvent)) || fs0Var.b(keyEvent)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    public static String kk(String str) {
+        str.getClass();
+        String lowerCase = str.toLowerCase(Locale.ROOT);
+        lowerCase.getClass();
+        String strNormalize = Normalizer.normalize(lowerCase, Normalizer.Form.NFD);
+        strNormalize.getClass();
+        Pattern patternCompile = Pattern.compile("\\p{Mn}+");
+        patternCompile.getClass();
+        String strReplaceAll = patternCompile.matcher(strNormalize).replaceAll("");
+        strReplaceAll.getClass();
+        return strReplaceAll;
+    }
+
+    public static vl ll(um umVar) {
+        jc jcVar = umVar.c;
+        if (jcVar == null) {
+            n40.qq("the calibration has no background");
+            return null;
+        }
+        List list = umVar.b;
         ArrayList arrayList = new ArrayList();
         for (Object obj : list) {
-            if (((sj1) obj).e) {
+            l41 l41Var = (l41) obj;
+            if (l41Var.h && l41Var.c >= 0.5d) {
                 arrayList.add(obj);
             }
         }
-        ArrayList arrayList2 = new ArrayList();
-        for (Object obj2 : list) {
-            if (!((sj1) obj2).e) {
-                arrayList2.add(obj2);
+        boolean z = false;
+        l41[] l41VarArr = (l41[]) arrayList.toArray(new l41[0]);
+        for (l41 l41Var2 : l41VarArr) {
+            l41Var2.c();
+        }
+        int length = l41VarArr.length;
+        int[] iArr = new int[length];
+        for (int i = 0; i < length; i++) {
+            iArr[i] = u02.j(".PNBRQKpnbrqk", l41VarArr[i].a, 0, 6);
+        }
+        Double dUu = qs1.uu(umVar);
+        su0 su0Var = umVar.a;
+        for (l41 l41Var3 : l41VarArr) {
+            if (zq0.a(l41Var3.d, "v4")) {
+                z = true;
+                break;
             }
         }
-        int i2 = 0;
-        if (!arrayList.isEmpty()) {
-            sb.append(context.getString(R.string.editor_blocked));
-            int size = arrayList.size();
-            int i3 = 0;
-            while (i3 < size) {
-                Object obj3 = arrayList.get(i3);
-                i3++;
-                sb.append("\n• ");
-                sb.append(tt(context, (sj1) obj3, str, i));
-            }
-        }
-        if (!arrayList2.isEmpty()) {
-            if (sb.length() > 0) {
-                sb.append("\n\n");
-            }
-            sb.append(context.getString(R.string.editor_notes));
-            int size2 = arrayList2.size();
-            while (i2 < size2) {
-                Object obj4 = arrayList2.get(i2);
-                i2++;
-                sb.append("\n• ");
-                sb.append(tt(context, (sj1) obj4, str, i));
-            }
-        }
-        return sb.toString();
+        return new vl(jcVar, l41VarArr, iArr, dUu, su0Var, z, umVar);
     }
 
-    public static double vv(ArrayList arrayList) {
-        List listA = ty.A(arrayList);
-        int size = listA.size() / 2;
-        if (listA.size() % 2 == 1) {
-            return ((Number) listA.get(size)).doubleValue();
+    public static float mm(String[] strArr, int i) {
+        float f2 = Float.parseFloat(strArr[i]);
+        if (f2 >= 0.0f && f2 <= 1.0f) {
+            return f2;
         }
-        return (((Number) listA.get(size)).doubleValue() + ((Number) listA.get(size - 1)).doubleValue()) / 2.0d;
+        throw new IllegalArgumentException("Motion easing control point value must be between 0 and 1; instead got: " + f2);
     }
 
-    public static float ww(EdgeEffect edgeEffect, float f, float f2) {
-        if (Build.VERSION.SDK_INT >= 31) {
-            return u90.c(edgeEffect, f, f2);
+    public static float[] nn(byte[] bArr) {
+        float[] fArrH2 = o02.h2(bArr);
+        float[] fArr = new float[129792];
+        for (int i = 0; i < 64; i++) {
+            for (int i2 = 3; i2 < 29; i2++) {
+                for (int i3 = 3; i3 < 29; i3++) {
+                    int i4 = (((i2 << 5) + i3) * 3) + (i * 3072);
+                    int i5 = (((i3 - 3) + ((i2 - 3) * 26)) * 3) + (i * 2028);
+                    fArr[i5] = fArrH2[i4];
+                    fArr[i5 + 1] = fArrH2[i4 + 1];
+                    fArr[i5 + 2] = fArrH2[i4 + 2];
+                }
+            }
         }
-        t90.a(edgeEffect, f, f2);
-        return f;
+        return fArr;
     }
 
-    public static vl xx(byte[] bArr) {
-        if (bArr == null) {
+    public static int oo(float f2) {
+        if (f2 < 1.0f) {
+            return -16777216;
+        }
+        if (f2 > 99.0f) {
+            return -1;
+        }
+        float f3 = (f2 + 16.0f) / 116.0f;
+        float f4 = f2 > 8.0f ? f3 * f3 * f3 : f2 / 903.2963f;
+        float f5 = f3 * f3 * f3;
+        if (f5 <= 0.008856452f) {
+            f5 = ((f3 * 116.0f) - 16.0f) / 903.2963f;
+        }
+        float f6 = f5;
+        float[] fArr = c;
+        return ez.a(f6 * fArr[0], f4 * fArr[1], f5 * fArr[2]);
+    }
+
+    public static final int pp(int i) {
+        if (i == 0) {
+            return 1;
+        }
+        if (i == 1) {
+            return 2;
+        }
+        n40.qq(ty1.kk(i, "Could not convert ", " to BackoffPolicy"));
+        return 0;
+    }
+
+    public static final int qq(int i) {
+        if (i == 0) {
+            return 1;
+        }
+        if (i == 1) {
+            return 2;
+        }
+        if (i == 2) {
+            return 3;
+        }
+        if (i == 3) {
+            return 4;
+        }
+        if (i == 4) {
+            return 5;
+        }
+        if (Build.VERSION.SDK_INT >= 30 && i == 5) {
+            return 6;
+        }
+        n40.qq(ty1.kk(i, "Could not convert ", " to NetworkType"));
+        return 0;
+    }
+
+    public static final int rr(int i) {
+        if (i == 0) {
+            return 1;
+        }
+        if (i == 1) {
+            return 2;
+        }
+        n40.qq(ty1.kk(i, "Could not convert ", " to OutOfQuotaPolicy"));
+        return 0;
+    }
+
+    public static final int ss(int i) {
+        if (i == 0) {
+            return 1;
+        }
+        if (i == 1) {
+            return 2;
+        }
+        if (i == 2) {
+            return 3;
+        }
+        if (i == 3) {
+            return 4;
+        }
+        if (i == 4) {
+            return 5;
+        }
+        if (i == 5) {
+            return 6;
+        }
+        n40.qq(ty1.kk(i, "Could not convert ", " to State"));
+        return 0;
+    }
+
+    public static boolean tt(String str, String str2) {
+        return str.startsWith(str2.concat("(")) && str.endsWith(")");
+    }
+
+    public static String uu(ae0 ae0Var) {
+        ae0Var.getClass();
+        String str = ae0Var.a;
+        String str2 = ae0Var.b;
+        String str3 = ae0Var.c;
+        String strName = ae0Var.d.name();
+        String str4 = ae0Var.e;
+        String strValueOf = String.valueOf(ae0Var.f);
+        String str5 = ae0Var.g;
+        String strAs = uy.as(ae0Var.h, " ", null, null, null, 62);
+        if (strAs.length() == 0) {
+            strAs = "-";
+        }
+        List<String> listH3 = vy.h3(str, str2, str3, strName, str4, strValueOf, str5, strAs, uy.as(ae0Var.ii, " ", null, null, null, 62), ae0Var.jj, ae0Var.kk, ae0Var.ll);
+        for (String str6 : listH3) {
+            if (u02.an(str6, '\t') || u02.an(str6, '\n')) {
+                n40.qq("Failed requirement.");
+                return null;
+            }
+        }
+        return uy.as(listH3, "\t", null, null, null, 62);
+    }
+
+    public static float vv(int i) {
+        float f2 = i / 255.0f;
+        return (f2 <= 0.04045f ? f2 / 12.92f : (float) Math.pow((f2 + 0.055f) / 1.055f, 2.4000000953674316d)) * 100.0f;
+    }
+
+    public static ArrayList ww(gc2 gc2Var) {
+        String str;
+        List<cc2> list = gc2Var.b;
+        ArrayList arrayList = new ArrayList();
+        for (cc2 cc2Var : list) {
+            String str2 = (String) uy.an(cc2Var.f);
+            hc0 hc0Var = null;
+            if (str2 != null) {
+                String lowerCase = str2.toLowerCase(Locale.ROOT);
+                lowerCase.getClass();
+                Integer num = cc2Var.d;
+                if (num != null) {
+                    str = "mate";
+                } else {
+                    num = cc2Var.c;
+                    str = "cp";
+                }
+                String str3 = str;
+                if (num != null) {
+                    double dIntValue = num.intValue();
+                    int i = cc2Var.a;
+                    Double dValueOf = Double.valueOf(dIntValue);
+                    int i2 = cc2Var.b;
+                    List list2 = cc2Var.f;
+                    ArrayList arrayList2 = new ArrayList(wy.j1(list2, 10));
+                    Iterator it = list2.iterator();
+                    while (it.hasNext()) {
+                        String lowerCase2 = ((String) it.next()).toLowerCase(Locale.ROOT);
+                        lowerCase2.getClass();
+                        arrayList2.add(lowerCase2);
+                    }
+                    hc0Var = new hc0(i, lowerCase, str3, dValueOf, i2, 0, 0, 0, arrayList2, 224);
+                }
+            }
+            if (hc0Var != null) {
+                arrayList.add(hc0Var);
+            }
+        }
+        return arrayList;
+    }
+
+    public static float xx(float[] fArr, List list) {
+        int size = list.size();
+        float[] fArr2 = new float[size];
+        for (int i = 0; i < size; i++) {
+            fArr2[i] = fArr[((Number) list.get(i)).intValue()];
+        }
+        return o02.g0(fArr2, 0, size) / list.size();
+    }
+
+    public static yo1 yy(um umVar, byte[] bArr, int i, um umVar2, byte[] bArr2) {
+        bArr.getClass();
+        float[] fArr = new float[3072];
+        o02.h3(bArr, i * 12288, fArr, 0);
+        l41 l41VarF0 = qs1.f0(umVar, fArr, 0, vj0.e(i, 8, i / 8, 2), 'P', "tmp");
+        bArr2.getClass();
+        jc jcVar = umVar2.c;
+        if (jcVar == null) {
+            n40.f("call observeBoard first");
             return null;
         }
-        try {
-            return yy(bArr);
-        } catch (yk | Exception unused) {
+        q5 q5VarD = d(jcVar, bArr2);
+        float[] fArr2 = new float[64];
+        for (int i2 = 0; i2 < 64; i2++) {
+            fArr2[i2] = Float.POSITIVE_INFINITY;
+        }
+        qs1.yy(l41VarF0, q5VarD, qs1.G(umVar2, q5VarD, null), fArr2, 0);
+        return new yo1(fArr2, l41VarF0.b());
+    }
+
+    public static oo0 zz(String str) {
+        List listB3;
+        List listRr;
+        String str2;
+        str.getClass();
+        mq1 mq1Var = kh.a;
+        yg ygVarTt = kh.tt(str);
+        if (ygVarTt == null) {
             return null;
         }
-    }
-
-    public static vl yy(byte[] bArr) throws yk {
-        int i;
-        int i2;
-        if (bArr.length < 20 || bArr.length > 131072) {
-            throw new yk("size");
+        String string = u02.K(str).toString();
+        int iF = 0;
+        Matcher matcherRr = ty1.rr(0, "\\s+", string, string);
+        if (matcherRr.find()) {
+            ArrayList arrayList = new ArrayList(10);
+            do {
+                iF = ty1.f(matcherRr, string, iF, arrayList);
+            } while (matcherRr.find());
+            ty1.ss(iF, string, arrayList);
+            listB3 = arrayList;
+        } else {
+            listB3 = s40.b3(string.toString());
         }
-        for (int i3 = 0; i3 < 4; i3++) {
-            if (bArr[i3] != vl.kk[i3]) {
-                throw new yk("magic");
-            }
+        String strAs = uy.as(listB3, " ", null, null, null, 62);
+        String strYy = ygVarTt.qq() ? null : kh.yy(strAs);
+        yg ygVarTt2 = strYy != null ? kh.tt(strYy) : null;
+        List listRr2 = kh.rr(ygVarTt);
+        if (ygVarTt2 != null) {
+            str2 = strYy;
+            listRr = kh.rr(ygVarTt2);
+        } else {
+            listRr = jb0.c;
+            str2 = null;
         }
-        CRC32 crc32 = new CRC32();
-        crc32.update(bArr, 0, bArr.length - 4);
-        if (crc32.getValue() != e0(bArr.length - 4, bArr)) {
-            throw new yk("crc");
-        }
-        int i4 = bArr[4] & 255;
-        byte b2 = bArr[5];
-        if (i4 != 1) {
-            throw new yk("version");
-        }
-        if ((b2 & 252) != 0) {
-            throw new yk("flags");
-        }
-        int i5 = bArr[6] & 255;
-        if (i5 < 3 || i5 > 100 || (i = 7 + i5) > bArr.length) {
-            throw new yk("package");
-        }
-        String str = new String(bArr, 7, i5, xr.a);
-        if (!ss(str)) {
-            throw new yk("package");
-        }
-        int i6 = i5 + 32;
-        if (i6 > bArr.length) {
-            throw new yk("malformed");
-        }
-        int[] iArr = new int[6];
-        for (int i7 = 0; i7 < 6; i7++) {
-            iArr[i7] = bArr[i + i7] & 255;
-        }
-        float fIntBitsToFloat = Float.intBitsToFloat((int) e0(i5 + 13, bArr));
-        float fIntBitsToFloat2 = Float.intBitsToFloat((int) e0(i5 + 17, bArr));
-        float fIntBitsToFloat3 = Float.intBitsToFloat((int) e0(i5 + 21, bArr));
-        float fIntBitsToFloat4 = Float.intBitsToFloat((int) e0(i5 + 25, bArr));
-        int i8 = i5 + 29;
-        if (Math.abs(fIntBitsToFloat) > Float.MAX_VALUE || Math.abs(fIntBitsToFloat2) > Float.MAX_VALUE || Math.abs(fIntBitsToFloat3) > Float.MAX_VALUE || Math.abs(fIntBitsToFloat4) > Float.MAX_VALUE) {
-            throw new yk("stats");
-        }
-        int i9 = (bArr[i8] & 255) | ((bArr[i5 + 30] & 255) << 8);
-        int i10 = bArr[i5 + 31] & 255;
-        if (i9 >= 4096) {
-            throw new yk("absent");
-        }
-        if (i10 < 1 || i10 > 24) {
-            throw new yk("n_molds");
-        }
-        if ((i10 * 6) + i6 + 4 > bArr.length) {
-            throw new yk("malformed");
-        }
-        char[] cArr = new char[i10];
-        int[] iArr2 = new int[i10];
-        boolean[] zArr = new boolean[i10];
-        float[] fArr = new float[i10];
-        HashSet hashSet = new HashSet();
-        int i11 = 0;
-        while (i11 < i10) {
-            int i12 = bArr[i6] & 255;
-            int i13 = i9;
-            byte b3 = bArr[i6 + 1];
-            int i14 = i11;
-            int i15 = b3 & 255;
-            char[] cArr2 = cArr;
-            int[] iArr3 = iArr2;
-            float fIntBitsToFloat5 = Float.intBitsToFloat((int) e0(i6 + 2, bArr));
-            i6 += 6;
-            if (i12 >= 12 || i15 > 3) {
-                throw new yk("mold");
-            }
-            if (fIntBitsToFloat5 < 0.0f || fIntBitsToFloat5 >= 1000.0f) {
-                throw new yk("d0");
-            }
-            int i16 = b3 & 1;
-            if (!hashSet.add(Integer.valueOf((i12 << 1) + i16))) {
-                throw new yk("mold_duplicate");
-            }
-            cArr2[i14] = "PNBRQKpnbrqk".charAt(i12);
-            iArr3[i14] = i16;
-            zArr[i14] = (b3 & 2) != 0;
-            fArr[i14] = fIntBitsToFloat5;
-            if ((i13 & (1 << i12)) != 0) {
-                throw new yk("absent_with_mold");
-            }
-            i11 = i14 + 1;
-            i9 = i13;
-            cArr = cArr2;
-            iArr2 = iArr3;
-        }
-        int i17 = i9;
-        char[] cArr3 = cArr;
-        int[] iArr4 = iArr2;
-        long jE0 = e0(i6, bArr);
-        int i18 = i6 + 4;
-        if (((long) i18) + jE0 + 4 != bArr.length) {
-            throw new yk("block");
-        }
-        boolean z = (b2 & 1) != 0;
-        int i19 = i10 << 10;
-        int i20 = (i10 * 6144) + i19 + (z ? 12288 : 0);
-        if (i20 > 4000000) {
-            throw new yk("block_big");
-        }
-        int i21 = (int) jE0;
-        Inflater inflater = new Inflater();
-        try {
-            try {
-                inflater.setInput(bArr, i18, i21);
-                byte[] bArr2 = new byte[i20];
-                int i22 = 0;
-                while (i22 < i20) {
-                    int iInflate = inflater.inflate(bArr2, i22, i20 - i22);
-                    if (iInflate == 0) {
-                        throw new yk(inflater.finished() ? "block_size" : "block_inflate");
-                    }
-                    i22 += iInflate;
-                }
-                if (!inflater.finished() && (inflater.inflate(new byte[1]) > 0 || !inflater.finished())) {
-                    throw new yk("block_inflate");
-                }
-                inflater.end();
-                aq1 aq1Var = new aq1();
-                byte[][] bArr3 = new byte[i10][];
-                int i23 = 0;
-                while (true) {
-                    i2 = aq1Var.c;
-                    if (i23 >= i10) {
-                        break;
-                    }
-                    byte[][] bArr4 = bArr3;
-                    int i24 = i2 + (i23 << 10);
-                    int i25 = i23 + 1;
-                    int i26 = i2 + (i25 << 10);
-                    qj2.ll(i26, i20);
-                    byte[] bArrCopyOfRange = Arrays.copyOfRange(bArr2, i24, i26);
-                    bArrCopyOfRange.getClass();
-                    bArr4[i23] = bArrCopyOfRange;
-                    i23 = i25;
-                    bArr3 = bArr4;
-                }
-                byte[][] bArr5 = bArr3;
-                aq1Var.c = i2 + i19;
-                short[][] sArr = new short[i10][];
-                for (int i27 = 0; i27 < i10; i27++) {
-                    sArr[i27] = zz(bArr2, aq1Var, 3072);
-                }
-                short[] sArrZz = z ? zz(bArr2, aq1Var, 6144) : null;
-                for (int i28 = 0; i28 < i10; i28++) {
-                    int i29 = 0;
-                    for (byte b4 : bArr5[i28]) {
-                        i29 += b4 & 255;
-                    }
-                    if (i29 < 1530) {
-                        throw new yk("mask_empty");
-                    }
-                }
-                StringBuilder sb = new StringBuilder();
-                for (int i30 = 0; i30 < 12; i30++) {
-                    if ((i17 & (1 << i30)) != 0) {
-                        sb.append("PNBRQKpnbrqk".charAt(i30));
-                    }
-                }
-                ArrayList arrayList = new ArrayList(i10);
-                for (int i31 = 0; i31 < i10; i31++) {
-                    arrayList.add(new jl(cArr3[i31], iArr4[i31], zArr[i31], fArr[i31], bArr5[i31], sArr[i31]));
-                }
-                return new vl(str, iArr, fIntBitsToFloat, fIntBitsToFloat2, fIntBitsToFloat3, fIntBitsToFloat4, sb.toString(), arrayList, sArrZz, (b2 & 2) != 0);
-            } catch (DataFormatException unused) {
-                throw new yk("block_inflate");
-            }
-        } catch (Throwable th) {
-            inflater.end();
-            throw th;
-        }
-    }
-
-    public static final short[] zz(byte[] bArr, aq1 aq1Var, int i) {
-        short[] sArr = new short[i];
-        int i2 = 0;
-        while (true) {
-            int i3 = aq1Var.c;
-            if (i2 >= i) {
-                aq1Var.c = i3 + (i << 1);
-                return sArr;
-            }
-            sArr[i2] = (short) (((bArr[(i3 + i) + i2] & 255) << 8) | (bArr[i3 + i2] & 255));
-            i2++;
-        }
-    }
-
-    public void a0(ss ssVar, ss ssVar2) {
-        ssVar.b = ssVar2;
-    }
-
-    public void a1(ss ssVar, Thread thread) {
-        ssVar.a = thread;
-    }
-
-    public boolean b(tt ttVar, oo ooVar, oo ooVar2) {
-        synchronized (ttVar) {
-            if (ttVar.d != ooVar) {
-                return false;
-            }
-            ttVar.d = ooVar2;
-            return true;
-        }
-    }
-
-    public boolean c(tt ttVar, Object obj, Object obj2) {
-        synchronized (ttVar) {
-            if (ttVar.c != obj) {
-                return false;
-            }
-            ttVar.c = obj2;
-            return true;
-        }
-    }
-
-    public boolean d(tt ttVar, ss ssVar, ss ssVar2) {
-        synchronized (ttVar) {
-            if (ttVar.e != ssVar) {
-                return false;
-            }
-            ttVar.e = ssVar2;
-            return true;
-        }
-    }
-
-    public no2 e3(lp2 lp2Var) {
-        return (no2) po2.ii.getAndSet(lp2Var, no2.d);
-    }
-
-    public so2 f0(lp2 lp2Var) {
-        return (so2) po2.h.getAndSet(lp2Var, so2.c);
-    }
-
-    public void f1(so2 so2Var, so2 so2Var2) {
-        po2.g.lazySet(so2Var, so2Var2);
-    }
-
-    public void f2(so2 so2Var, Thread thread) {
-        po2.f.lazySet(so2Var, thread);
-    }
-
-    public boolean f3(lp2 lp2Var, no2 no2Var, no2 no2Var2) {
-        return v41.g3(po2.ii, lp2Var, no2Var, no2Var2);
-    }
-
-    public boolean g0(to2 to2Var, Object obj, Object obj2) {
-        return v41.g3(po2.jj, to2Var, obj, obj2);
-    }
-
-    public boolean g1(to2 to2Var, so2 so2Var, so2 so2Var2) {
-        return v41.g3(po2.h, to2Var, so2Var, so2Var2);
+        return new oo0(strAs, ygVarTt, listRr2, str2, listRr);
     }
 }

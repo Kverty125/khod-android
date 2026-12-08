@@ -1,248 +1,118 @@
 package defpackage;
 
-import android.graphics.Canvas;
-import android.graphics.Color;
-import android.graphics.Matrix;
-import android.graphics.Paint;
-import android.graphics.Path;
-import android.graphics.PathMeasure;
-import android.graphics.PorterDuff;
-import android.graphics.Shader;
-import java.util.ArrayList;
+import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ld2 {
-    public static final Matrix pp = new Matrix();
-    public final Path a;
-    public final Path b;
-    public final Matrix c;
-    public Paint d;
-    public Paint e;
-    public PathMeasure f;
-    public final id2 g;
-    public float h;
-    public float ii;
-    public float jj;
-    public float kk;
-    public int ll;
-    public String mm;
-    public Boolean nn;
-    public final w8 oo;
+    public final boolean a;
+    public final String b;
+    public final String c;
+    public final boolean d;
+    public final int e;
+    public final int f;
+    public final Map g;
+    public final boolean h;
+    public final long ii;
+    public final int jj;
+    public final int kk;
+    public final String ll;
+    public final String mm;
+    public final ia2 nn;
+    public final m02 oo;
+    public final String pp;
 
-    public ld2(ld2 ld2Var) {
-        this.c = new Matrix();
-        this.h = 0.0f;
-        this.ii = 0.0f;
-        this.jj = 0.0f;
-        this.kk = 0.0f;
-        this.ll = 255;
-        this.mm = null;
-        this.nn = null;
-        w8 w8Var = new w8(0);
-        this.oo = w8Var;
-        this.g = new id2(ld2Var.g, w8Var);
-        this.a = new Path(ld2Var.a);
-        this.b = new Path(ld2Var.b);
-        this.h = ld2Var.h;
-        this.ii = ld2Var.ii;
-        this.jj = ld2Var.jj;
-        this.kk = ld2Var.kk;
-        this.ll = ld2Var.ll;
-        this.mm = ld2Var.mm;
-        String str = ld2Var.mm;
-        if (str != null) {
-            w8Var.put(str, this);
+    public ld2(boolean z, String str, String str2, boolean z2, int i, int i2, Map map, boolean z3, long j, int i3, int i4, String str3, String str4, ia2 ia2Var, m02 m02Var, String str5, int i5) {
+        int i6 = (i5 & 16) != 0 ? 0 : i;
+        int i7 = (i5 & 32) != 0 ? 0 : i2;
+        Map map2 = (i5 & 64) != 0 ? kb0.c : map;
+        boolean z4 = (i5 & 128) != 0 ? false : z3;
+        long j2 = (i5 & 256) != 0 ? 0L : j;
+        int i8 = (i5 & 512) != 0 ? 0 : i3;
+        int i9 = (i5 & 1024) == 0 ? i4 : 0;
+        String str6 = (i5 & 2048) != 0 ? null : str3;
+        String str7 = (i5 & 4096) != 0 ? null : str4;
+        ia2 ia2Var2 = (i5 & 8192) != 0 ? null : ia2Var;
+        m02 m02Var2 = (i5 & 16384) != 0 ? null : m02Var;
+        String str8 = (i5 & 32768) == 0 ? str5 : null;
+        this.a = z;
+        this.b = str;
+        this.c = str2;
+        this.d = z2;
+        this.e = i6;
+        this.f = i7;
+        this.g = map2;
+        this.h = z4;
+        this.ii = j2;
+        this.jj = i8;
+        this.kk = i9;
+        this.ll = str6;
+        this.mm = str7;
+        this.nn = ia2Var2;
+        this.oo = m02Var2;
+        this.pp = str8;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        this.nn = ld2Var.nn;
-    }
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public final void a(id2 id2Var, Matrix matrix, Canvas canvas, int i, int i2) {
-        int i3;
-        float f;
-        int i4;
-        Matrix matrix2 = id2Var.a;
-        ArrayList arrayList = id2Var.b;
-        matrix2.set(matrix);
-        Matrix matrix3 = id2Var.a;
-        matrix3.preConcat(id2Var.jj);
-        canvas.save();
-        char c = 0;
-        int i5 = 0;
-        while (i5 < arrayList.size()) {
-            jd2 jd2Var = (jd2) arrayList.get(i5);
-            if (jd2Var instanceof id2) {
-                a((id2) jd2Var, matrix3, canvas, i, i2);
-            } else {
-                if (jd2Var instanceof kd2) {
-                    kd2 kd2Var = (kd2) jd2Var;
-                    float f2 = i / this.jj;
-                    float f3 = i2 / this.kk;
-                    float fMin = Math.min(f2, f3);
-                    Matrix matrix4 = this.c;
-                    matrix4.set(matrix3);
-                    matrix4.postScale(f2, f3);
-                    float[] fArr = {0.0f, 1.0f, 1.0f, 0.0f};
-                    matrix3.mapVectors(fArr);
-                    float fHypot = (float) Math.hypot(fArr[c], fArr[1]);
-                    boolean z = c;
-                    i3 = i5;
-                    float fHypot2 = (float) Math.hypot(fArr[2], fArr[3]);
-                    float f4 = (fArr[z ? 1 : 0] * fArr[3]) - (fArr[1] * fArr[2]);
-                    float fMax = Math.max(fHypot, fHypot2);
-                    float fAbs = fMax > 0.0f ? Math.abs(f4) / fMax : 0.0f;
-                    if (fAbs != 0.0f) {
-                        Path path = this.a;
-                        path.reset();
-                        zg1[] zg1VarArr = kd2Var.a;
-                        if (zg1VarArr != null) {
-                            gn2.b0(zg1VarArr, path);
-                        }
-                        Path path2 = this.b;
-                        path2.reset();
-                        if (kd2Var instanceof gd2) {
-                            path2.setFillType(kd2Var.c == 0 ? Path.FillType.WINDING : Path.FillType.EVEN_ODD);
-                            path2.addPath(path, matrix4);
-                            canvas.clipPath(path2);
-                        } else {
-                            hd2 hd2Var = (hd2) kd2Var;
-                            float f5 = hd2Var.ii;
-                            if (f5 != 0.0f || hd2Var.jj != 1.0f) {
-                                float f6 = hd2Var.kk;
-                                float f7 = (f5 + f6) % 1.0f;
-                                float f8 = (hd2Var.jj + f6) % 1.0f;
-                                PathMeasure pathMeasure = this.f;
-                                PathMeasure pathMeasure2 = pathMeasure;
-                                if (pathMeasure == null) {
-                                    PathMeasure pathMeasure3 = new PathMeasure();
-                                    this.f = pathMeasure3;
-                                    pathMeasure2 = pathMeasure3;
-                                }
-                                pathMeasure2.setPath(path, z);
-                                float length = this.f.getLength();
-                                float f9 = f7 * length;
-                                float f10 = f8 * length;
-                                path.reset();
-                                PathMeasure pathMeasure4 = this.f;
-                                if (f9 > f10) {
-                                    pathMeasure4.getSegment(f9, length, path, true);
-                                    f = 0.0f;
-                                    this.f.getSegment(0.0f, f10, path, true);
-                                } else {
-                                    f = 0.0f;
-                                    pathMeasure4.getSegment(f9, f10, path, true);
-                                }
-                                path.rLineTo(f, f);
-                            }
-                            path2.addPath(path, matrix4);
-                            v5 v5Var = hd2Var.f;
-                            float f11 = 255.0f;
-                            if (((Shader) v5Var.b) == null && v5Var.a == 0) {
-                                f11 = 255.0f;
-                                i4 = 16777215;
-                            } else {
-                                if (this.e == null) {
-                                    i4 = 16777215;
-                                    Paint paint = new Paint(1);
-                                    this.e = paint;
-                                    paint.setStyle(Paint.Style.FILL);
-                                } else {
-                                    i4 = 16777215;
-                                }
-                                Paint paint2 = this.e;
-                                Shader shader = (Shader) v5Var.b;
-                                if (shader != null) {
-                                    shader.setLocalMatrix(matrix4);
-                                    paint2.setShader(shader);
-                                    paint2.setAlpha(Math.round(hd2Var.h * 255.0f));
-                                } else {
-                                    paint2.setShader(null);
-                                    paint2.setAlpha(255);
-                                    int i6 = v5Var.a;
-                                    float f12 = hd2Var.h;
-                                    PorterDuff.Mode mode = od2.ll;
-                                    paint2.setColor((i6 & i4) | (((int) (Color.alpha(i6) * f12)) << 24));
-                                }
-                                paint2.setColorFilter(null);
-                                path2.setFillType(hd2Var.c == 0 ? Path.FillType.WINDING : Path.FillType.EVEN_ODD);
-                                canvas.drawPath(path2, paint2);
-                            }
-                            v5 v5Var2 = hd2Var.d;
-                            if (((Shader) v5Var2.b) != null || v5Var2.a != 0) {
-                                if (this.d == null) {
-                                    Paint paint3 = new Paint(1);
-                                    this.d = paint3;
-                                    paint3.setStyle(Paint.Style.STROKE);
-                                }
-                                Paint paint4 = this.d;
-                                Paint.Join join = hd2Var.mm;
-                                if (join != null) {
-                                    paint4.setStrokeJoin(join);
-                                }
-                                Paint.Cap cap = hd2Var.ll;
-                                if (cap != null) {
-                                    paint4.setStrokeCap(cap);
-                                }
-                                paint4.setStrokeMiter(hd2Var.nn);
-                                Shader shader2 = (Shader) v5Var2.b;
-                                if (shader2 != null) {
-                                    shader2.setLocalMatrix(matrix4);
-                                    paint4.setShader(shader2);
-                                    paint4.setAlpha(Math.round(hd2Var.g * f11));
-                                } else {
-                                    paint4.setShader(null);
-                                    paint4.setAlpha(255);
-                                    int i7 = v5Var2.a;
-                                    float f13 = hd2Var.g;
-                                    PorterDuff.Mode mode2 = od2.ll;
-                                    paint4.setColor((i7 & i4) | (((int) (Color.alpha(i7) * f13)) << 24));
-                                }
-                                paint4.setColorFilter(null);
-                                paint4.setStrokeWidth(hd2Var.e * fMin * fAbs);
-                                canvas.drawPath(path2, paint4);
-                            }
-                        }
-                    }
-                }
-                i5 = i3 + 1;
-                c = 0;
-            }
-            i3 = i5;
-            i5 = i3 + 1;
-            c = 0;
+        if (!(obj instanceof ld2)) {
+            return false;
         }
-        canvas.restore();
+        ld2 ld2Var = (ld2) obj;
+        return this.a == ld2Var.a && zq0.a(this.b, ld2Var.b) && zq0.a(this.c, ld2Var.c) && this.d == ld2Var.d && this.e == ld2Var.e && this.f == ld2Var.f && this.g.equals(ld2Var.g) && this.h == ld2Var.h && this.ii == ld2Var.ii && this.jj == ld2Var.jj && this.kk == ld2Var.kk && zq0.a(this.ll, ld2Var.ll) && zq0.a(this.mm, ld2Var.mm) && zq0.a(this.nn, ld2Var.nn) && this.oo == ld2Var.oo && zq0.a(this.pp, ld2Var.pp);
     }
 
-    public float getAlpha() {
-        return getRootAlpha() / 255.0f;
+    public final int hashCode() {
+        int iHashCode = Boolean.hashCode(this.a) * 31;
+        String str = this.b;
+        int iHashCode2 = (iHashCode + (str == null ? 0 : str.hashCode())) * 31;
+        String str2 = this.c;
+        int iD = vj0.d(this.kk, vj0.d(this.jj, vj0.h(this.ii, ty1.e((this.g.hashCode() + vj0.d(this.f, vj0.d(this.e, ty1.e((iHashCode2 + (str2 == null ? 0 : str2.hashCode())) * 31, 31, this.d), 31), 31)) * 31, 31, this.h), 31), 31), 31);
+        String str3 = this.ll;
+        int iHashCode3 = (iD + (str3 == null ? 0 : str3.hashCode())) * 31;
+        String str4 = this.mm;
+        int iHashCode4 = (iHashCode3 + (str4 == null ? 0 : str4.hashCode())) * 31;
+        ia2 ia2Var = this.nn;
+        int iHashCode5 = (iHashCode4 + (ia2Var == null ? 0 : ia2Var.hashCode())) * 31;
+        m02 m02Var = this.oo;
+        int iHashCode6 = (iHashCode5 + (m02Var == null ? 0 : m02Var.hashCode())) * 31;
+        String str5 = this.pp;
+        return iHashCode6 + (str5 != null ? str5.hashCode() : 0);
     }
 
-    public int getRootAlpha() {
-        return this.ll;
-    }
-
-    public void setAlpha(float f) {
-        setRootAlpha((int) (f * 255.0f));
-    }
-
-    public void setRootAlpha(int i) {
-        this.ll = i;
-    }
-
-    public ld2() {
-        this.c = new Matrix();
-        this.h = 0.0f;
-        this.ii = 0.0f;
-        this.jj = 0.0f;
-        this.kk = 0.0f;
-        this.ll = 255;
-        this.mm = null;
-        this.nn = null;
-        this.oo = new w8(0);
-        this.g = new id2();
-        this.a = new Path();
-        this.b = new Path();
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("Reply(blocked=");
+        sb.append(this.a);
+        sb.append(", day=");
+        sb.append(this.b);
+        sb.append(", reason=");
+        sb.append(this.c);
+        sb.append(", attest=");
+        sb.append(this.d);
+        sb.append(", limit=");
+        ty1.uu(sb, this.e, ", bonus=", this.f, ", flags=");
+        sb.append(this.g);
+        sb.append(", trial=");
+        sb.append(this.h);
+        sb.append(", trialUntil=");
+        sb.append(this.ii);
+        sb.append(", trialLimit=");
+        sb.append(this.jj);
+        sb.append(", trialDays=");
+        sb.append(this.kk);
+        sb.append(", trialVariant=");
+        sb.append(this.ll);
+        sb.append(", gift=");
+        sb.append(this.mm);
+        sb.append(", training=");
+        sb.append(this.nn);
+        sb.append(", untrusted=");
+        sb.append(this.oo);
+        sb.append(", raw=");
+        sb.append(this.pp);
+        sb.append(")");
+        return sb.toString();
     }
 }

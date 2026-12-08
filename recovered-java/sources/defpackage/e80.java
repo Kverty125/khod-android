@@ -1,83 +1,71 @@
 package defpackage;
 
-import java.util.ArrayList;
-import java.util.List;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX WARN: Enum visitor error
+jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r0v1 e80[], still in use, count: 1, list:
+  (r0v1 e80[]) from 0x00b1: CONSTRUCTOR (r0v1 e80[]) A[MD:(java.lang.Enum[]):void (m), WRAPPED] (LINE:178) call: id0.<init>(java.lang.Enum[]):void type: CONSTRUCTOR
+	at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
+	at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
+	at jadx.core.utils.InsnRemover.lambda$unbindInsns$1(InsnRemover.java:101)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at jadx.core.utils.InsnRemover.unbindInsns(InsnRemover.java:100)
+	at jadx.core.utils.InsnRemover.removeAllAndUnbind(InsnRemover.java:257)
+	at jadx.core.dex.visitors.EnumVisitor.convertToEnum(EnumVisitor.java:187)
+	at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:102)
+ */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class e80 extends r40 {
-    public final k80 e;
-    public final ArrayList f;
-    public final ArrayList g;
-    public final ru0 h;
+public final class e80 {
+    /* JADX INFO: Fake field, exist only in values array */
+    BEGINNER(30L, true, false, 300, false),
+    EASY(60L, true, false, 250, true),
+    MEDIUM(150, true, false, 180, true),
+    INTERMEDIATE(500L, true, false, 110, false),
+    /* JADX INFO: Fake field, exist only in values array */
+    HARD(2000L, true, true, 60, true),
+    /* JADX INFO: Fake field, exist only in values array */
+    ADVANCED(8000L, true, true, 30, false),
+    EXPERT(30000L, false, true, 15, true),
+    /* JADX INFO: Fake field, exist only in values array */
+    MASTER(120000L, false, true, 8, true),
+    GRANDMASTER(500000L, false, true, 3, true),
+    MAXIMUM(Long.MAX_VALUE, false, true, 0, true);
 
-    public e80(k80 k80Var, ArrayList arrayList, ArrayList arrayList2, ru0 ru0Var) {
-        this.e = k80Var;
-        this.f = arrayList;
-        this.g = arrayList2;
-        this.h = ru0Var;
+    public static final sn0 h;
+    public static final e80 ii;
+    public static final /* synthetic */ id0 qq;
+    public final long c;
+    public final boolean d;
+    public final boolean e;
+    public final short f;
+    public final boolean g;
+
+    static {
+        e80 e80Var = MEDIUM;
+        qq = new id0(e80VarArr);
+        h = new sn0();
+        ii = e80Var;
     }
 
-    @Override // defpackage.r40
-    public final yg1 c(int i) {
-        py1 py1VarE;
-        py1 py1VarE2;
-        i80 i80Var = (i80) ty.is(i, this.f);
-        if (i80Var != null && i80Var.c == 8) {
-            int i2 = i80Var.a[0];
-            if (i2 < 0 || i2 >= 64) {
-                py1VarE = null;
-            } else {
-                py1VarE = py1.e((i2 % 8) + ((7 - (i2 / 8)) << 3));
-            }
-            if (py1VarE != null) {
-                int iB = i80Var.b();
-                if (iB < 0 || iB >= 64) {
-                    py1VarE2 = null;
-                } else {
-                    py1VarE2 = py1.e((iB % 8) + ((7 - (iB / 8)) << 3));
-                }
-                if (py1VarE2 != null) {
-                    return new yg1(py1VarE, py1VarE2);
-                }
-            }
-        }
-        return null;
+    /* JADX WARN: Multi-variable type inference failed */
+    public e80(long j, boolean z, boolean z2, int i, boolean z3) {
+        super(str, i);
+        this.c = j;
+        this.d = z;
+        this.e = z2;
+        this.f = i;
+        this.g = z3;
     }
 
-    @Override // defpackage.r40
-    public final String c3() {
-        return ty.as(this.g, "  ", null, null, null, 62);
+    public static e80 valueOf(String str) {
+        return (e80) Enum.valueOf(e80.class, str);
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (obj instanceof e80) {
-            e80 e80Var = (e80) obj;
-            if (this.e == e80Var.e && this.f.equals(e80Var.f) && this.g.equals(e80Var.g) && this.h == e80Var.h) {
-                return true;
-            }
-        }
-        return false;
+    public static e80[] values() {
+        return (e80[]) pp.clone();
     }
 
-    public final int hashCode() {
-        return this.h.hashCode() + uj0.jj(this.g, uj0.jj(this.f, this.e.hashCode() * 31, 31), 31);
-    }
-
-    public final String toString() {
-        return "DraughtsLine(start=" + this.e + ", moves=" + this.f + ", labels=" + this.g + ", kind=" + this.h + ")";
-    }
-
-    @Override // defpackage.r40
-    public final ru0 xx() {
-        return this.h;
-    }
-
-    @Override // defpackage.r40
-    public final List yy() {
-        return this.g;
+    public final int a() {
+        return ordinal() + 1;
     }
 }

@@ -1,9 +1,9 @@
 .class public final synthetic Ljc0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Landroid/view/View$OnClickListener;
+.implements Lhk0;
 
 
 # instance fields
@@ -35,197 +35,141 @@
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 3
+.method public final a()Ljava/lang/Object;
+    .locals 2
 
     .line 1
-    iget-byte p1, p0, Ljc0;->c:B
+    iget-byte v0, p0, Ljc0;->c:B
 
     .line 2
     .line 3
-    const/4 v0, 0x1
-
-    .line 4
     iget-object p0, p0, Ljc0;->d:Lcom/chess/assistant/engines/EngineMatchActivity;
 
+    .line 4
     .line 5
-    .line 6
-    packed-switch p1, :pswitch_data_0
+    packed-switch v0, :pswitch_data_0
 
+    .line 6
     .line 7
     .line 8
+    sget v0, Lcom/chess/assistant/engines/EngineMatchActivity;->f0:I
+
     .line 9
-    iget-object p0, p0, Lcom/chess/assistant/engines/EngineMatchActivity;->b2:Le11;
-
     .line 10
+    new-instance v0, Lj61;
+
     .line 11
-    iget-object p1, p0, Le11;->c:Ljava/lang/Object;
-
     .line 12
+    invoke-direct {v0, p0}, Lj61;-><init>(Landroid/content/Context;)V
+
     .line 13
-    monitor-enter p1
-
     .line 14
-    :try_start_0
-    iput-boolean v0, p0, Le11;->b:Z
-
     .line 15
+    return-object v0
+
     .line 16
-    iget-object p0, p0, Le11;->c:Ljava/lang/Object;
+    :pswitch_0
+    sget v0, Lcom/chess/assistant/engines/EngineMatchActivity;->f0:I
 
     .line 17
     .line 18
-    invoke-virtual {p0}, Ljava/lang/Object;->notifyAll()V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    invoke-virtual {p0}, Lcom/chess/assistant/engines/EngineMatchActivity;->xx()Lnw0;
 
     .line 19
     .line 20
     .line 21
-    monitor-exit p1
+    move-result-object p0
 
     .line 22
-    return-void
+    return-object p0
 
     .line 23
-    :catchall_0
-    move-exception p0
+    :pswitch_1
+    sget v0, Lcom/chess/assistant/engines/EngineMatchActivity;->f0:I
 
     .line 24
-    monitor-exit p1
-
     .line 25
-    throw p0
+    iget-object p0, p0, Lcom/chess/assistant/engines/EngineMatchActivity;->c1:Le42;
 
     .line 26
-    :pswitch_0
-    sget p1, Lcom/chess/assistant/engines/EngineMatchActivity;->f0:I
-
     .line 27
-    .line 28
-    iget-object p1, p0, Lcom/chess/assistant/engines/EngineMatchActivity;->b2:Le11;
+    invoke-virtual {p0}, Le42;->a()Ljava/lang/Object;
 
+    .line 28
     .line 29
     .line 30
-    iget-boolean p1, p1, Le11;->a:Z
+    move-result-object p0
 
     .line 31
+    check-cast p0, Ljw0;
+
     .line 32
-    iget-object v1, p0, Lcom/chess/assistant/engines/EngineMatchActivity;->b2:Le11;
-
     .line 33
-    .line 34
-    const/4 v2, 0x0
+    iget-object p0, p0, Ljw0;->c:Lex0;
 
+    .line 34
     .line 35
-    if-eqz p1, :cond_0
+    return-object p0
 
     .line 36
+    :pswitch_2
+    sget v0, Lcom/chess/assistant/engines/EngineMatchActivity;->f0:I
+
     .line 37
-    iget-object p1, v1, Le11;->c:Ljava/lang/Object;
-
     .line 38
-    .line 39
-    monitor-enter p1
+    new-instance v0, Ljw0;
 
+    .line 39
     .line 40
-    const/4 v0, 0x0
+    invoke-virtual {p0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
 
     .line 41
-    :try_start_1
-    iput-boolean v0, v1, Le11;->a:Z
-
     .line 42
     .line 43
-    iget-object v0, v1, Le11;->c:Ljava/lang/Object;
+    move-result-object p0
 
     .line 44
-    .line 45
-    invoke-virtual {v0}, Ljava/lang/Object;->notifyAll()V
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 45
     .line 46
     .line 47
+    invoke-direct {v0, p0}, Ljw0;-><init>(Landroid/content/Context;)V
+
     .line 48
-    monitor-exit p1
-
     .line 49
-    iget-object p0, p0, Lcom/chess/assistant/engines/EngineMatchActivity;->b1:Landroid/widget/Button;
-
     .line 50
+    return-object v0
+
     .line 51
-    if-eqz p0, :cond_1
+    :pswitch_3
+    sget v0, Lcom/chess/assistant/engines/EngineMatchActivity;->f0:I
 
     .line 52
     .line 53
-    const p1, 0x7f1204e2
+    const-string v0, "engine_match"
 
     .line 54
     .line 55
+    const/4 v1, 0x0
+
     .line 56
-    :goto_0
-    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(I)V
+    invoke-virtual {p0, v0, v1}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
 
     .line 57
     .line 58
     .line 59
-    goto :goto_1
+    move-result-object p0
 
     .line 60
-    :catchall_1
-    move-exception p0
+    return-object p0
 
     .line 61
-    monitor-exit p1
-
-    .line 62
-    throw p0
-
-    .line 63
-    :cond_0
-    iput-boolean v0, v1, Le11;->a:Z
-
-    .line 64
-    .line 65
-    iget-object p0, p0, Lcom/chess/assistant/engines/EngineMatchActivity;->b1:Landroid/widget/Button;
-
-    .line 66
-    .line 67
-    if-eqz p0, :cond_1
-
-    .line 68
-    .line 69
-    const p1, 0x7f1204e3
-
-    .line 70
-    .line 71
-    .line 72
-    goto :goto_0
-
-    .line 73
-    :goto_1
-    return-void
-
-    .line 74
-    :cond_1
-    const-string p0, "pause"
-
-    .line 75
-    .line 76
-    invoke-static {p0}, Lyq0;->d2(Ljava/lang/String;)V
-
-    .line 77
-    .line 78
-    .line 79
-    throw v2
-
-    .line 80
-    nop
-
-    .line 81
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

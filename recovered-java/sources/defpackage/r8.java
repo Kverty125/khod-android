@@ -1,24 +1,117 @@
 package defpackage;
 
-import java.util.AbstractSet;
+import java.util.Arrays;
+import java.util.Collection;
 import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class r8 extends AbstractSet {
-    public final /* synthetic */ w8 c;
+public final class r8 implements Collection, es0 {
+    public final Object[] c;
 
-    public r8(w8 w8Var) {
-        this.c = w8Var;
+    public r8(Object[] objArr) {
+        this.c = objArr;
     }
 
-    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.Set
+    @Override // java.util.Collection
+    public final boolean add(Object obj) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.Collection
+    public final boolean addAll(Collection collection) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.Collection
+    public final void clear() {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.Collection
+    public final boolean contains(Object obj) {
+        int i;
+        Object[] objArr = this.c;
+        if (obj == null) {
+            int length = objArr.length;
+            i = 0;
+            while (i < length) {
+                if (objArr[i] != null) {
+                    i++;
+                }
+            }
+            i = -1;
+        } else {
+            int length2 = objArr.length;
+            for (int i2 = 0; i2 < length2; i2++) {
+                if (obj.equals(objArr[i2])) {
+                    i = i2;
+                }
+            }
+            i = -1;
+        }
+        return i >= 0;
+    }
+
+    @Override // java.util.Collection
+    public final boolean containsAll(Collection collection) {
+        collection.getClass();
+        if (collection.isEmpty()) {
+            return true;
+        }
+        Iterator it = collection.iterator();
+        while (it.hasNext()) {
+            if (!contains(it.next())) {
+                return false;
+            }
+        }
+        return true;
+    }
+
+    @Override // java.util.Collection
+    public final boolean isEmpty() {
+        return this.c.length == 0;
+    }
+
+    @Override // java.util.Collection, java.lang.Iterable
     public final Iterator iterator() {
-        return new u8(this.c);
+        return new vv(this.c, (byte) 1);
     }
 
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    @Override // java.util.Collection
+    public final boolean remove(Object obj) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.Collection
+    public final boolean removeAll(Collection collection) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.Collection
+    public final boolean retainAll(Collection collection) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.Collection
     public final int size() {
-        return this.c.e;
+        return this.c.length;
+    }
+
+    @Override // java.util.Collection
+    public final Object[] toArray() {
+        Object[] objArr = this.c;
+        if (objArr.getClass().equals(Object[].class)) {
+            return objArr;
+        }
+        Object[] objArrCopyOf = Arrays.copyOf(objArr, objArr.length, Object[].class);
+        objArrCopyOf.getClass();
+        return objArrCopyOf;
+    }
+
+    @Override // java.util.Collection
+    public final Object[] toArray(Object[] objArr) {
+        objArr.getClass();
+        return o02.be(this, objArr);
     }
 }

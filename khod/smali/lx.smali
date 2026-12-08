@@ -1,9 +1,9 @@
 .class public final synthetic Llx;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Lgk0;
+.implements Lhk0;
 
 
 # instance fields
@@ -11,13 +11,15 @@
 
 .field public final synthetic d:Lcom/chess/assistant/classroom/ClassroomActivity;
 
+.field public final synthetic e:Lj12;
+
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/chess/assistant/classroom/ClassroomActivity;B)V
+.method public synthetic constructor <init>(Lcom/chess/assistant/classroom/ClassroomActivity;Lj12;B)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Llx;->c:B
+    iput-byte p3, p0, Llx;->c:B
 
     .line 2
     .line 3
@@ -25,331 +27,470 @@
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p2, p0, Llx;->e:Lj12;
 
     .line 6
     .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
 .method public final a()Ljava/lang/Object;
-    .locals 5
+    .locals 11
 
     .line 1
     iget-byte v0, p0, Llx;->c:B
 
     .line 2
     .line 3
-    const-string v1, "area"
+    sget-object v1, Lqc2;->a:Lqc2;
 
     .line 4
     .line 5
-    const-string v2, "class_open"
+    iget-object v2, p0, Llx;->e:Lj12;
 
     .line 6
     .line 7
-    const-string v3, "*/*"
+    iget-object p0, p0, Llx;->d:Lcom/chess/assistant/classroom/ClassroomActivity;
 
     .line 8
     .line 9
-    sget-object v4, Lzb2;->a:Lzb2;
+    packed-switch v0, :pswitch_data_0
 
     .line 10
     .line 11
-    iget-object p0, p0, Llx;->d:Lcom/chess/assistant/classroom/ClassroomActivity;
-
     .line 12
-    .line 13
-    packed-switch v0, :pswitch_data_0
+    iget-object v0, p0, Lcom/chess/assistant/classroom/ClassroomActivity;->a3:La72;
 
+    .line 13
     .line 14
+    iget-object v2, v2, Lj12;->a:Ljava/lang/String;
+
     .line 15
     .line 16
-    sget v0, Lcom/chess/assistant/classroom/ClassroomActivity;->d0:I
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 17
     .line 18
-    invoke-virtual {p0}, Landroidx/activity/ComponentActivity;->g()Lod1;
-
     .line 19
+    invoke-virtual {v0, v2}, La72;->mm(Ljava/lang/String;)Lj12;
+
     .line 20
     .line 21
-    move-result-object p0
-
     .line 22
-    invoke-virtual {p0}, Lod1;->c()V
+    move-result-object v3
 
     .line 23
+    if-eqz v3, :cond_6
+
     .line 24
     .line 25
-    return-object v4
+    iget-object v3, v0, La72;->a:Ljava/util/List;
 
     .line 26
-    :pswitch_0
-    iget-object p0, p0, Lcom/chess/assistant/classroom/ClassroomActivity;->c3:Lz0;
-
     .line 27
-    .line 28
-    filled-new-array {v3}, [Ljava/lang/String;
+    new-instance v4, Ljava/util/ArrayList;
 
+    .line 28
     .line 29
+    invoke-direct {v4}, Ljava/util/ArrayList;-><init>()V
+
     .line 30
     .line 31
-    move-result-object v0
-
     .line 32
-    invoke-virtual {p0, v0}, Lz0;->go(Ljava/lang/Object;)V
+    invoke-interface {v3}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     .line 33
     .line 34
     .line 35
-    return-object v4
+    move-result-object v3
 
     .line 36
-    :pswitch_1
-    iget-object p0, p0, Lcom/chess/assistant/classroom/ClassroomActivity;->c3:Lz0;
+    :cond_0
+    :goto_0
+    invoke-interface {v3}, Ljava/util/Iterator;->hasNext()Z
 
     .line 37
     .line 38
-    filled-new-array {v3}, [Ljava/lang/String;
-
     .line 39
-    .line 40
-    .line 41
-    move-result-object v0
+    move-result v5
 
+    .line 40
+    if-eqz v5, :cond_1
+
+    .line 41
     .line 42
-    invoke-virtual {p0, v0}, Lz0;->go(Ljava/lang/Object;)V
+    invoke-interface {v3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     .line 43
     .line 44
     .line 45
-    return-object v4
+    move-result-object v5
 
     .line 46
-    :pswitch_2
-    sget v0, Lcom/chess/assistant/classroom/ClassroomActivity;->d0:I
+    move-object v6, v5
 
     .line 47
+    check-cast v6, Lj12;
+
     .line 48
-    sget-object v0, Lqx;->a:Lqx;
-
     .line 49
-    .line 50
-    invoke-virtual {p0, v0}, Lcom/chess/assistant/classroom/ClassroomActivity;->b3(Lzx;)V
+    iget-object v6, v6, Lj12;->a:Ljava/lang/String;
 
+    .line 50
     .line 51
+    invoke-virtual {v6, v2}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
     .line 52
     .line 53
-    return-object v4
-
     .line 54
-    :pswitch_3
-    sget v0, Lcom/chess/assistant/classroom/ClassroomActivity;->d0:I
+    move-result v6
 
     .line 55
+    if-nez v6, :cond_0
+
     .line 56
-    sget-object v0, Lqx;->b:Lqx;
-
     .line 57
-    .line 58
-    invoke-virtual {p0, v0}, Lcom/chess/assistant/classroom/ClassroomActivity;->b3(Lzx;)V
+    invoke-virtual {v4, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
+    .line 58
     .line 59
     .line 60
+    goto :goto_0
+
     .line 61
-    return-object v4
+    :cond_1
+    iget-object v3, v0, La72;->b:Ljava/util/List;
 
     .line 62
-    :pswitch_4
-    sget v0, Lcom/chess/assistant/classroom/ClassroomActivity;->d0:I
-
     .line 63
+    new-instance v5, Ljava/util/ArrayList;
+
     .line 64
-    sget-object v0, Lqx;->f:Lqx;
-
     .line 65
-    .line 66
-    invoke-virtual {p0, v0}, Lcom/chess/assistant/classroom/ClassroomActivity;->b3(Lzx;)V
+    const/16 v6, 0xa
 
+    .line 66
     .line 67
+    invoke-static {v3, v6}, Lwy;->j1(Ljava/lang/Iterable;I)I
+
     .line 68
     .line 69
-    return-object v4
-
     .line 70
-    :pswitch_5
-    sget v0, Lcom/chess/assistant/classroom/ClassroomActivity;->d0:I
+    move-result v7
 
     .line 71
-    .line 72
-    sget-object v0, Lqx;->d:Lqx;
+    invoke-direct {v5, v7}, Ljava/util/ArrayList;-><init>(I)V
 
+    .line 72
     .line 73
     .line 74
-    invoke-virtual {p0, v0}, Lcom/chess/assistant/classroom/ClassroomActivity;->b3(Lzx;)V
+    invoke-interface {v3}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     .line 75
     .line 76
     .line 77
-    return-object v4
+    move-result-object v3
 
     .line 78
-    :pswitch_6
-    iget-object p0, p0, Lcom/chess/assistant/classroom/ClassroomActivity;->c3:Lz0;
+    :goto_1
+    invoke-interface {v3}, Ljava/util/Iterator;->hasNext()Z
 
     .line 79
     .line 80
-    filled-new-array {v3}, [Ljava/lang/String;
-
     .line 81
-    .line 82
-    .line 83
-    move-result-object v0
+    move-result v7
 
+    .line 82
+    if-eqz v7, :cond_2
+
+    .line 83
     .line 84
-    invoke-virtual {p0, v0}, Lz0;->go(Ljava/lang/Object;)V
+    invoke-interface {v3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     .line 85
     .line 86
     .line 87
-    return-object v4
+    move-result-object v7
 
     .line 88
-    :pswitch_7
-    sget v0, Lcom/chess/assistant/classroom/ClassroomActivity;->d0:I
+    check-cast v7, Lfx;
 
     .line 89
     .line 90
-    invoke-static {p0}, Lbb2;->tt(Landroid/content/Context;)Z
+    iget-object v8, v7, Lfx;->c:Ljava/util/List;
 
     .line 91
     .line 92
-    .line 93
-    sget-object v0, Li41;->a:Li41;
+    invoke-static {v8, v2}, Luy;->p(Ljava/util/List;Ljava/lang/Object;)Ljava/util/ArrayList;
 
+    .line 93
     .line 94
     .line 95
-    new-instance v0, Lyg1;
+    move-result-object v8
 
     .line 96
-    .line 97
-    const-string v3, "student"
+    invoke-static {v7, v8}, Lfx;->a(Lfx;Ljava/util/ArrayList;)Lfx;
 
+    .line 97
     .line 98
     .line 99
-    invoke-direct {v0, v1, v3}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    move-result-object v7
 
     .line 100
+    invoke-virtual {v5, v7}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 101
     .line 102
-    filled-new-array {v0}, [Lyg1;
-
     .line 103
-    .line 104
-    .line 105
-    move-result-object v0
+    goto :goto_1
 
+    .line 104
+    :cond_2
+    iget-object v3, v0, La72;->c:Ljava/util/List;
+
+    .line 105
     .line 106
-    invoke-static {p0, v2, v0}, Li41;->a(Landroid/content/Context;Ljava/lang/String;[Lyg1;)V
+    new-instance v7, Ljava/util/ArrayList;
 
     .line 107
     .line 108
-    .line 109
-    sget-object v0, Lqx;->e:Lqx;
+    invoke-static {v3, v6}, Lwy;->j1(Ljava/lang/Iterable;I)I
 
+    .line 109
     .line 110
     .line 111
-    invoke-virtual {p0, v0}, Lcom/chess/assistant/classroom/ClassroomActivity;->b3(Lzx;)V
+    move-result v6
 
     .line 112
+    invoke-direct {v7, v6}, Ljava/util/ArrayList;-><init>(I)V
+
     .line 113
     .line 114
-    return-object v4
-
     .line 115
-    :pswitch_8
-    sget v0, Lcom/chess/assistant/classroom/ClassroomActivity;->d0:I
+    invoke-interface {v3}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     .line 116
     .line 117
-    invoke-static {p0}, Lbb2;->tt(Landroid/content/Context;)Z
-
     .line 118
+    move-result-object v3
+
     .line 119
+    :goto_2
+    invoke-interface {v3}, Ljava/util/Iterator;->hasNext()Z
+
     .line 120
-    move-result v0
-
     .line 121
-    if-eqz v0, :cond_0
-
     .line 122
+    move-result v6
+
     .line 123
-    sget-object v0, Li41;->a:Li41;
+    if-eqz v6, :cond_3
 
     .line 124
     .line 125
-    new-instance v0, Lyg1;
+    invoke-interface {v3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     .line 126
     .line 127
-    const-string v3, "teacher"
-
     .line 128
+    move-result-object v6
+
     .line 129
-    invoke-direct {v0, v1, v3}, Lyg1;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    check-cast v6, Ld62;
 
     .line 130
     .line 131
-    .line 132
-    filled-new-array {v0}, [Lyg1;
+    iget-object v8, v6, Ld62;->b:Ljava/util/Set;
 
+    .line 132
     .line 133
+    invoke-static {v8, v2}, Lzv1;->d1(Ljava/util/Set;Ljava/lang/Object;)Ljava/util/LinkedHashSet;
+
     .line 134
     .line 135
-    move-result-object v0
-
     .line 136
-    invoke-static {p0, v2, v0}, Li41;->a(Landroid/content/Context;Ljava/lang/String;[Lyg1;)V
+    move-result-object v8
 
     .line 137
+    const/16 v9, 0xd
+
     .line 138
     .line 139
-    sget-object v0, Lqx;->g:Lqx;
+    const/4 v10, 0x0
 
     .line 140
-    .line 141
-    invoke-virtual {p0, v0}, Lcom/chess/assistant/classroom/ClassroomActivity;->b3(Lzx;)V
+    invoke-static {v6, v8, v10, v10, v9}, Ld62;->a(Ld62;Ljava/util/LinkedHashSet;Ljava/util/List;Ljava/lang/Long;I)Ld62;
 
+    .line 141
     .line 142
     .line 143
+    move-result-object v6
+
     .line 144
-    goto :goto_0
+    invoke-virtual {v7, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 145
-    :cond_0
-    invoke-virtual {p0}, Lcom/chess/assistant/classroom/ClassroomActivity;->d0()V
-
     .line 146
     .line 147
+    goto :goto_2
+
     .line 148
-    :goto_0
-    return-object v4
+    :cond_3
+    iget-object v0, v0, La72;->d:Ljava/util/List;
 
     .line 149
+    .line 150
+    new-instance v3, Ljava/util/ArrayList;
+
+    .line 151
+    .line 152
+    invoke-direct {v3}, Ljava/util/ArrayList;-><init>()V
+
+    .line 153
+    .line 154
+    .line 155
+    invoke-interface {v0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    .line 156
+    .line 157
+    .line 158
+    move-result-object v0
+
+    .line 159
+    :cond_4
+    :goto_3
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 160
+    .line 161
+    .line 162
+    move-result v6
+
+    .line 163
+    if-eqz v6, :cond_5
+
+    .line 164
+    .line 165
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 166
+    .line 167
+    .line 168
+    move-result-object v6
+
+    .line 169
+    move-object v8, v6
+
+    .line 170
+    check-cast v8, Lp0;
+
+    .line 171
+    .line 172
+    iget-object v8, v8, Lp0;->d:Ljava/lang/String;
+
+    .line 173
+    .line 174
+    invoke-static {v8, v2}, Lzq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 175
+    .line 176
+    .line 177
+    move-result v8
+
+    .line 178
+    if-nez v8, :cond_4
+
+    .line 179
+    .line 180
+    invoke-virtual {v3, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 181
+    .line 182
+    .line 183
+    goto :goto_3
+
+    .line 184
+    :cond_5
+    new-instance v0, La72;
+
+    .line 185
+    .line 186
+    invoke-direct {v0, v4, v5, v7, v3}, La72;-><init>(Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;)V
+
+    .line 187
+    .line 188
+    .line 189
+    invoke-virtual {p0, v0}, Lcom/chess/assistant/classroom/ClassroomActivity;->f0(La72;)V
+
+    .line 190
+    .line 191
+    .line 192
+    invoke-virtual {p0}, Lcom/chess/assistant/classroom/ClassroomActivity;->e0()V
+
+    .line 193
+    .line 194
+    .line 195
+    return-object v1
+
+    .line 196
+    :cond_6
+    new-instance p0, Lss1;
+
+    .line 197
+    .line 198
+    sget-object v0, Lts1;->d:Lts1;
+
+    .line 199
+    .line 200
+    invoke-direct {p0, v0}, Lss1;-><init>(Lts1;)V
+
+    .line 201
+    .line 202
+    .line 203
+    throw p0
+
+    .line 204
+    :pswitch_0
+    sget v0, Lcom/chess/assistant/classroom/ClassroomActivity;->d0:I
+
+    .line 205
+    .line 206
+    iget-object v0, v2, Lj12;->b:Ljava/lang/String;
+
+    .line 207
+    .line 208
+    new-instance v3, Llx;
+
+    .line 209
+    .line 210
+    const/4 v4, 0x1
+
+    .line 211
+    invoke-direct {v3, p0, v2, v4}, Llx;-><init>(Lcom/chess/assistant/classroom/ClassroomActivity;Lj12;B)V
+
+    .line 212
+    .line 213
+    .line 214
+    invoke-virtual {p0, v3, v0}, Lcom/chess/assistant/classroom/ClassroomActivity;->a0(Lhk0;Ljava/lang/String;)V
+
+    .line 215
+    .line 216
+    .line 217
+    return-object v1
+
+    .line 218
+    nop
+
+    .line 219
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_8
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

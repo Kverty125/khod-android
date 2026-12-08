@@ -1,240 +1,177 @@
 package defpackage;
 
-import android.app.AlertDialog;
-import android.app.NotificationManager;
-import android.content.ContextWrapper;
-import android.content.DialogInterface;
+import android.content.Context;
 import android.content.SharedPreferences;
-import android.os.SystemClock;
-import android.view.View;
-import android.view.ViewGroup;
-import android.view.WindowManager;
-import android.widget.Button;
-import android.widget.ScrollView;
-import com.aero.khod.R;
+import android.widget.LinearLayout;
 import com.chess.assistant.CaptureService;
 import com.chess.assistant.MainActivity;
-import java.util.ArrayList;
-import java.util.Iterator;
 import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class yn implements Runnable {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ ContextWrapper d;
-    public final /* synthetic */ boolean e;
-    public final /* synthetic */ Object f;
+public final /* synthetic */ class yn implements SharedPreferences.OnSharedPreferenceChangeListener {
+    public final /* synthetic */ byte a;
+    public final /* synthetic */ Object b;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    public /* synthetic */ yn(CaptureService captureService, String str, int i) {
-        this.c = (byte) 0;
-        this.d = captureService;
-        this.f = str;
-        this.e = i;
+    public /* synthetic */ yn(Object obj, byte b) {
+        this.a = b;
+        this.b = obj;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        vf1 evalBar;
-        List<View> listK;
-        Object or1Var;
-        String str;
-        int i;
-        byte b = 0;
-        switch (this.c) {
+    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
+    /* JADX WARN: Code duplicated, block: B:42:0x00b3  */
+    /* JADX WARN: Code duplicated, block: B:43:0x00bc  */
+    /* JADX WARN: Code duplicated, block: B:55:0x00ef  */
+    /* JADX WARN: Code duplicated, block: B:57:0x00f5  */
+    /* JADX WARN: Code duplicated, block: B:59:0x00fb  */
+    /* JADX WARN: Code duplicated, block: B:61:0x0101  */
+    /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
+    @Override // android.content.SharedPreferences.OnSharedPreferenceChangeListener
+    public final void onSharedPreferenceChanged(SharedPreferences sharedPreferences, String str) {
+        String str2;
+        e80 e80Var;
+        byte b = this.a;
+        Object obj = this.b;
+        switch (b) {
             case 0:
-                CaptureService captureService = (CaptureService) this.d;
-                String str2 = (String) this.f;
-                boolean z = this.e;
-                sg1 sg1Var = captureService.u4;
-                if (sg1Var == null || (evalBar = sg1Var.getEvalBar()) == null) {
-                    return;
+                CaptureService captureService = (CaptureService) obj;
+                boolean z = CaptureService.M5;
+                if (str != null && str.hashCode() == -1405631877 && str.equals("calibResetAt")) {
+                    captureService.e5 = true;
                 }
-                evalBar.a(new nd0("draughts:".concat(str2), md0.e, !z ? 1.0f : 0.0f, Integer.valueOf(z ? 1 : 0), "#", ld0.e, true, 128, 0));
-                return;
+                if (str != null && CaptureService.N5.contains(str) && !captureService.y && !captureService.Q && captureService.c != null) {
+                    captureService.u.removeCallbacks(captureService.J4);
+                    captureService.u.postDelayed(captureService.J4, 100L);
+                }
+                if (str != null && CaptureService.O5.contains(str) && !captureService.y && !captureService.Q && captureService.c != null) {
+                    captureService.u.removeCallbacks(captureService.I4);
+                    captureService.u.postDelayed(captureService.I4, 150L);
+                    break;
+                }
+                break;
             case 1:
-                CaptureService captureService2 = (CaptureService) this.d;
-                i22 i22Var = (i22) this.f;
-                boolean z2 = this.e;
-                sg1 sg1Var2 = captureService2.u4;
-                if (sg1Var2 != null) {
-                    sg1Var2.a1(i22Var.pp, i22Var.qq, z2);
-                    return;
+                mc0 mc0Var = (mc0) obj;
+                if (str != null && str.hashCode() == 963380693 && str.equals("inboxUnread")) {
+                    ((LinearLayout) mc0Var.c).post(new z(mc0Var, (byte) 21));
+                    break;
                 }
-                return;
+                break;
             case 2:
-                CaptureService captureService3 = (CaptureService) this.d;
-                boolean z3 = this.e;
-                List<yg1> list = (List) this.f;
-                boolean z4 = CaptureService.M5;
-                q9 q9Var = q9.a;
-                p9 p9VarIi = q9.ii(captureService3);
-                if (z3) {
-                    ArrayList arrayList = y8.to(new View[]{captureService3.P, captureService3.G4, captureService3.R0});
-                    int size = arrayList.size();
-                    int i2 = 0;
-                    while (i2 < size) {
-                        Object obj = arrayList.get(i2);
-                        i2++;
-                        View view = (View) obj;
-                        if (!list.isEmpty()) {
-                            for (yg1 yg1Var : list) {
-                                if (captureService3.d0(view, ((Number) yg1Var.c).intValue(), ((Number) yg1Var.d).intValue())) {
-                                    view.setVisibility(8);
-                                    captureService3.w3.add(view);
-                                }
-                                break;
+                MainActivity mainActivity = (MainActivity) obj;
+                LinkedHashMap linkedHashMap = MainActivity.I;
+                if (zq0.a(str, "draughtsVision") && mainActivity.a1 != null) {
+                    mainActivity.s0();
+                    break;
+                }
+                break;
+            case 3:
+                Context context = (Context) obj;
+                if (str != null) {
+                    String str3 = (String) n41.d.get(str);
+                    Object objValueOf = null;
+                    if (str3 != null) {
+                        str2 = str3;
+                    } else if (str.startsWith("boardCrop.")) {
+                        str3 = "board_crop";
+                        str2 = str3;
+                    } else {
+                        str2 = null;
+                    }
+                    if (str2 != null) {
+                        if (n41.jj.add(str)) {
+                            Map map = n41.e;
+                            if (map.get(str) != null && zq0.a(map.get(str), sharedPreferences.getAll().get(str))) {
                             }
                         }
-                    }
-                } else {
-                    Iterator it = captureService3.w3.iterator();
-                    it.getClass();
-                    while (it.hasNext()) {
-                        Object next = it.next();
-                        next.getClass();
-                        ((View) next).setVisibility(0);
-                    }
-                    captureService3.w3.clear();
-                }
-                if (z3) {
-                    listK = y8.to(new View[]{captureService3.P, captureService3.G4, captureService3.R0});
-                } else {
-                    listK = ty.K(captureService3.v3);
-                    captureService3.v3.clear();
-                }
-                for (View view2 : listK) {
-                    if (view2.isAttachedToWindow()) {
-                        ViewGroup.LayoutParams layoutParams = view2.getLayoutParams();
-                        WindowManager.LayoutParams layoutParams2 = layoutParams instanceof WindowManager.LayoutParams ? (WindowManager.LayoutParams) layoutParams : null;
-                        if (layoutParams2 != null) {
-                            int i3 = layoutParams2.flags;
-                            if (z3 != ((i3 & 16) != 0)) {
-                                layoutParams2.flags = z3 ? i3 | 16 : i3 & (-17);
-                                try {
-                                    p9VarIi.updateViewLayout(view2, layoutParams2);
-                                    or1Var = zb2.a;
-                                } catch (Throwable th) {
-                                    or1Var = new or1(th);
-                                }
-                                if (!(or1Var instanceof or1) && z3) {
-                                    captureService3.v3.add(view2);
+                        sharedPreferences.getClass();
+                        switch (str.hashCode()) {
+                            case -1741406423:
+                                if (str.equals("styleModeIdx")) {
+                                    List list = si1.a;
+                                    objValueOf = si1.b(sharedPreferences.getInt(str, 0));
+                                } else if (!str.startsWith("boardCrop.")) {
+                                    objValueOf = sharedPreferences.getAll().get(str);
+                                } else {
+                                    objValueOf = Boolean.valueOf(sharedPreferences.getString(str, null) != null);
                                 }
                                 break;
-                            }
+                            case -1526084916:
+                                if (str.equals("uiArrowShape")) {
+                                    List list2 = yf1.oo;
+                                    int i = sharedPreferences.getInt(str, 0);
+                                    objValueOf = (i >= 0 && i < list2.size()) ? list2.get(i) : "classic";
+                                } else if (!str.startsWith("boardCrop.")) {
+                                    objValueOf = sharedPreferences.getAll().get(str);
+                                } else {
+                                    objValueOf = Boolean.valueOf(sharedPreferences.getString(str, null) != null);
+                                }
+                                break;
+                            case 1148474690:
+                                if (str.equals("draughtsLevel")) {
+                                    String string = sharedPreferences.getString(str, null);
+                                    if (string != null) {
+                                        id0 id0Var = e80.qq;
+                                        id0Var.getClass();
+                                        vv vvVar = new vv(id0Var, (byte) 0);
+                                        while (vvVar.hasNext()) {
+                                            Object next = vvVar.next();
+                                            if (zq0.a(((e80) next).name(), string)) {
+                                                objValueOf = next;
+                                                e80Var = (e80) objValueOf;
+                                                if (e80Var != null) {
+                                                    objValueOf = string;
+                                                } else {
+                                                    objValueOf = Integer.valueOf(e80Var.a());
+                                                }
+                                                break;
+                                            }
+                                        }
+                                        e80Var = (e80) objValueOf;
+                                        if (e80Var != null) {
+                                            objValueOf = string;
+                                        } else {
+                                            objValueOf = Integer.valueOf(e80Var.a());
+                                        }
+                                    }
+                                } else if (!str.startsWith("boardCrop.")) {
+                                    objValueOf = sharedPreferences.getAll().get(str);
+                                } else {
+                                    objValueOf = Boolean.valueOf(sharedPreferences.getString(str, null) != null);
+                                }
+                                break;
+                            case 1805080637:
+                                if (str.equals("styleMask")) {
+                                    objValueOf = uy.as(u22.g(sharedPreferences), "+", null, null, null, 62);
+                                } else if (!str.startsWith("boardCrop.")) {
+                                    objValueOf = sharedPreferences.getAll().get(str);
+                                } else {
+                                    objValueOf = Boolean.valueOf(sharedPreferences.getString(str, null) != null);
+                                }
+                                break;
+                            default:
+                                if (!str.startsWith("boardCrop.")) {
+                                    objValueOf = sharedPreferences.getAll().get(str);
+                                } else {
+                                    objValueOf = Boolean.valueOf(sharedPreferences.getString(str, null) != null);
+                                }
+                                break;
+                        }
+                        n41 n41Var = n41.a;
+                        Integer numA = n41.g.contains(str2) ? n41.f.a(str2 + "=" + objValueOf) : 0;
+                        if (numA != null) {
+                            n41.c(n41Var, context, str2, objValueOf, numA.intValue(), 8);
                         }
                     }
                 }
-                if (z3 || !captureService3.o5.b) {
-                    return;
-                }
-                captureService3.h();
-                return;
+                break;
             default:
-                MainActivity mainActivity = (MainActivity) this.d;
-                Integer num = (Integer) this.f;
-                boolean z5 = this.e;
-                LinkedHashMap linkedHashMap = MainActivity.J;
-                if (mainActivity.isFinishing() || mainActivity.isDestroyed()) {
-                    return;
+                ag1 ag1Var = (ag1) obj;
+                if (uy.so(ag1.h, str)) {
+                    ag1Var.a.invalidate();
                 }
-                if (mainActivity.s || mainActivity.f3 != null || mainActivity.c.c.compareTo(bu0.g) < 0) {
-                    str = "chess_prefs";
-                } else {
-                    boolean z6 = mainActivity.j0;
-                    boolean zF0 = mainActivity.f0();
-                    long jL1 = mainActivity.l1();
-                    boolean z7 = mainActivity.i3;
-                    h22 h22Var = mainActivity.a3;
-                    if (h22Var == null) {
-                        yq0.d2("subscriptionManager");
-                        throw null;
-                    }
-                    boolean zE = h22Var.e();
-                    final my0 my0Var = new my0(mainActivity, b);
-                    str = "chess_prefs";
-                    oq oqVar = new oq(0, mainActivity, MainActivity.class, "openingDialogsClosed", "openingDialogsClosed()V", 0, (byte) 2);
-                    if (!mainActivity.isFinishing() && !mainActivity.isDestroyed() && (i = mainActivity.getApplicationContext().getSharedPreferences("remote_flags", 0).getInt("value_demo", -1)) >= 0 && i == 1 && z6 && !zF0 && jL1 <= 0 && !z7 && !zE && !mainActivity.getSharedPreferences(str, 0).getBoolean("valueDemoShown", false)) {
-                        mainActivity.getSharedPreferences(str, 0).edit().putBoolean("valueDemoShown", true).remove("valueDemoFresh").apply();
-                        rn0 rn0Var = sh1.g;
-                        rn0.up(mainActivity);
-                        final ad2 ad2Var = new ad2(mainActivity);
-                        AlertDialog.Builder message = new AlertDialog.Builder(mainActivity).setTitle(R.string.value_demo_title).setMessage(R.string.value_demo_text);
-                        ScrollView scrollView = new ScrollView(mainActivity);
-                        scrollView.addView(ad2Var);
-                        final AlertDialog alertDialogCreate = message.setView(scrollView).setPositiveButton(R.string.value_demo_see, (DialogInterface.OnClickListener) null).setNegativeButton(R.string.accessibility_dialog_not_now, (DialogInterface.OnClickListener) null).create();
-                        alertDialogCreate.setOnShowListener(new DialogInterface.OnShowListener() { // from class: zc2
-                            @Override // android.content.DialogInterface.OnShowListener
-                            public final void onShow(DialogInterface dialogInterface) {
-                                AlertDialog alertDialog = alertDialogCreate;
-                                Button button = alertDialog.getButton(-1);
-                                button.setOnClickListener(new hp(ad2Var, button, alertDialog, my0Var, (byte) 4));
-                            }
-                        });
-                        alertDialogCreate.setOnDismissListener(new rx1(oqVar, (byte) 1));
-                        alertDialogCreate.setCanceledOnTouchOutside(true);
-                        alertDialogCreate.show();
-                        mainActivity.up = SystemClock.elapsedRealtime();
-                        return;
-                    }
-                }
-                oq oqVar2 = new oq(0, mainActivity, MainActivity.class, "openingDialogsClosed", "openingDialogsClosed()V", 0, (byte) 3);
-                SharedPreferences sharedPreferences = mainActivity.getApplicationContext().getSharedPreferences(str, 0);
-                if (num == null) {
-                    num = z5 ? 30 : null;
-                }
-                if (num == null || num.intValue() >= 31) {
-                    sharedPreferences.edit().putBoolean("newsUnlimitedShown", true).putBoolean("newsUnlimitedNotified", true).apply();
-                } else {
-                    h22 h22Var2 = new h22(mainActivity);
-                    int i4 = mainActivity.getApplicationContext().getSharedPreferences("remote_flags", 0).getInt("free_unlimited", -1);
-                    if (i4 >= 0 && i4 == 1 && !h22Var2.e() && !h22Var2.c() && !sharedPreferences.getBoolean("newsUnlimitedShown", false)) {
-                        sharedPreferences.edit().putBoolean("newsUnlimitedShown", true).putBoolean("newsUnlimitedNotified", true).apply();
-                        NotificationManager notificationManager = (NotificationManager) mainActivity.getSystemService(NotificationManager.class);
-                        if (notificationManager != null) {
-                            notificationManager.cancel(6);
-                        }
-                        new AlertDialog.Builder(mainActivity).setTitle(R.string.news_unlimited_title).setMessage(R.string.news_unlimited_text).setPositiveButton(android.R.string.ok, (DialogInterface.OnClickListener) null).setOnDismissListener(new rx1(oqVar2, (byte) 2)).show();
-                        i41 i41Var = i41.a;
-                        i41.a(mainActivity, "news", new yg1("id", "unlimited"));
-                        mainActivity.up = SystemClock.elapsedRealtime();
-                        return;
-                    }
-                }
-                if (!mainActivity.s) {
-                    List list2 = fh0.a;
-                    oq oqVar3 = new oq(0, mainActivity, MainActivity.class, "openingDialogsClosed", "openingDialogsClosed()V", 0, (byte) 4);
-                    SharedPreferences sharedPreferences2 = mainActivity.getSharedPreferences(str, 0);
-                    String string = sharedPreferences2.getString("firstUseIntro", null);
-                    eh0 eh0Var = yq0.a(string, "done") ? new eh0(false, "done") : (!yq0.a(string, "pending") && z5) ? new eh0(false, "done") : new eh0(true, "pending");
-                    String str3 = eh0Var.b;
-                    if (!str3.equals(sharedPreferences2.getString("firstUseIntro", null))) {
-                        sharedPreferences2.edit().putString("firstUseIntro", str3).apply();
-                    }
-                    if (eh0Var.a) {
-                        fh0.a(mainActivity, "first_open", oqVar3);
-                        mainActivity.up = SystemClock.elapsedRealtime();
-                        return;
-                    }
-                }
-                mainActivity.k();
-                return;
+                break;
         }
-    }
-
-    public /* synthetic */ yn(ContextWrapper contextWrapper, Object obj, boolean z, byte b) {
-        this.c = b;
-        this.d = contextWrapper;
-        this.f = obj;
-        this.e = z;
-    }
-
-    public /* synthetic */ yn(CaptureService captureService, boolean z, List list) {
-        this.c = (byte) 2;
-        this.d = captureService;
-        this.e = z;
-        this.f = list;
     }
 }

@@ -1,36 +1,58 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import android.content.ClipData;
+import android.content.Context;
+import android.text.Editable;
+import android.text.Selection;
+import android.text.Spanned;
+import android.util.Log;
+import android.view.View;
+import android.widget.TextView;
+import java.util.Objects;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class j82 implements l82 {
-    public final long a;
-    public final boolean b;
-    public final boolean c;
-    public final boolean d;
-
-    public j82(long j, boolean z, boolean z2, boolean z3) {
-        this.a = j;
-        this.b = z;
-        this.c = z2;
-        this.d = z3;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+public final class j82 {
+    public static p10 a(View view, p10 p10Var) {
+        CharSequence charSequenceCoerceToStyledText;
+        if (Log.isLoggable("ReceiveContent", 3)) {
+            Objects.toString(p10Var);
         }
-        if (!(obj instanceof j82)) {
-            return false;
+        o10 o10Var = p10Var.a;
+        if (o10Var.e() == 2) {
+            return p10Var;
         }
-        j82 j82Var = (j82) obj;
-        return this.a == j82Var.a && this.b == j82Var.b && this.c == j82Var.c && this.d == j82Var.d;
-    }
-
-    public final int hashCode() {
-        return Boolean.hashCode(this.d) + fy1.e(fy1.e(Long.hashCode(this.a) * 31, 31, this.b), 31, this.c);
-    }
-
-    public final String toString() {
-        return "Message(seq=" + this.a + ", mine=" + this.b + ", first=" + this.c + ", last=" + this.d + ")";
+        ClipData clipDataA = o10Var.a();
+        int iB = o10Var.b();
+        TextView textView = (TextView) view;
+        Editable editable = (Editable) textView.getText();
+        Context context = textView.getContext();
+        boolean z = false;
+        for (int i = 0; i < clipDataA.getItemCount(); i++) {
+            ClipData.Item itemAt = clipDataA.getItemAt(i);
+            if ((iB & 1) != 0) {
+                charSequenceCoerceToStyledText = itemAt.coerceToText(context);
+                if (charSequenceCoerceToStyledText instanceof Spanned) {
+                    charSequenceCoerceToStyledText = charSequenceCoerceToStyledText.toString();
+                }
+            } else {
+                charSequenceCoerceToStyledText = itemAt.coerceToStyledText(context);
+            }
+            if (charSequenceCoerceToStyledText != null) {
+                if (z) {
+                    editable.insert(Selection.getSelectionEnd(editable), "\n");
+                    editable.insert(Selection.getSelectionEnd(editable), charSequenceCoerceToStyledText);
+                } else {
+                    int selectionStart = Selection.getSelectionStart(editable);
+                    int selectionEnd = Selection.getSelectionEnd(editable);
+                    int iMax = Math.max(0, Math.min(selectionStart, selectionEnd));
+                    int iMax2 = Math.max(0, Math.max(selectionStart, selectionEnd));
+                    Selection.setSelection(editable, iMax2);
+                    editable.replace(iMax, iMax2, charSequenceCoerceToStyledText);
+                    z = true;
+                }
+            }
+        }
+        return null;
     }
 }

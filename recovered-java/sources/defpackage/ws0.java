@@ -1,96 +1,44 @@
 package defpackage;
 
-import android.graphics.drawable.GradientDrawable;
-import android.text.SpannableStringBuilder;
-import android.text.style.AbsoluteSizeSpan;
-import android.text.style.ForegroundColorSpan;
-import android.text.style.StyleSpan;
-import android.view.View;
-import android.view.ViewGroup;
-import android.widget.ArrayAdapter;
-import android.widget.FrameLayout;
-import android.widget.TextView;
 import com.aero.khod.R;
 import com.chess.assistant.play.LibraryActivity;
-import java.util.List;
+import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ws0 extends ArrayAdapter {
-    public final /* synthetic */ LibraryActivity a;
-    public final /* synthetic */ boolean b;
+public final /* synthetic */ class ws0 implements sk0 {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ LibraryActivity d;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ws0(LibraryActivity libraryActivity, List list, boolean z) {
-        super(libraryActivity, 0, list);
-        this.a = libraryActivity;
-        this.b = z;
+    public /* synthetic */ ws0(LibraryActivity libraryActivity, byte b) {
+        this.c = b;
+        this.d = libraryActivity;
     }
 
-    /* JADX WARN: Code duplicated, block: B:26:0x009c  */
-    /* JADX WARN: Code duplicated, block: B:35:0x00a4 A[SYNTHETIC] */
-    @Override // android.widget.ArrayAdapter, android.widget.Adapter
-    public final View getView(int i, View view, ViewGroup viewGroup) {
-        int i2;
-        viewGroup.getClass();
-        String str = (String) getItem(i);
-        if (str == null) {
-            str = "";
-        }
-        LibraryActivity libraryActivity = this.a;
-        TextView textView = new TextView(libraryActivity);
-        boolean z = this.b;
-        int i3 = R.color.text_secondary;
-        if (z) {
-            textView.setText(str);
-            textView.setTextSize(14.0f);
-            textView.setTextColor(libraryActivity.getColor(R.color.text_secondary));
-            textView.setPadding(libraryActivity.ww(4), libraryActivity.ww(16), libraryActivity.ww(4), libraryActivity.ww(16));
-            return textView;
-        }
-        SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder(str);
-        int i4 = 0;
-        int i5 = 0;
-        for (Object obj : e02.x(str, new char[]{'\n'}, 0, 6)) {
-            int i6 = i4 + 1;
-            if (i4 < 0) {
-                uy.j0();
-                throw null;
-            }
-            int length = ((String) obj).length() + i5;
-            spannableStringBuilder.setSpan(new AbsoluteSizeSpan(i4 == 0 ? 16 : 13, true), i5, length, 33);
-            if (i4 != 0) {
-                if (i4 != 1) {
-                    i2 = R.color.text_tertiary;
+    @Override // defpackage.sk0
+    public final Object h(Object obj) {
+        byte b = this.c;
+        LibraryActivity libraryActivity = this.d;
+        switch (b) {
+            case 0:
+                n61 n61Var = (n61) obj;
+                int i = LibraryActivity.f3;
+                n61Var.getClass();
+                o62 o62Var = n61Var.g;
+                if (o62Var == null) {
+                    return null;
                 }
-                spannableStringBuilder.setSpan(new ForegroundColorSpan(libraryActivity.getColor(i3)), i5, length, 33);
-                if (i4 == 0) {
-                    spannableStringBuilder.setSpan(new StyleSpan(1), i5, length, 33);
-                }
-                i5 = length + 1;
-                i4 = i6;
-                i3 = R.color.text_secondary;
-            } else {
-                i2 = R.color.text_primary;
-            }
-            i3 = i2;
-            spannableStringBuilder.setSpan(new ForegroundColorSpan(libraryActivity.getColor(i3)), i5, length, 33);
-            if (i4 == 0) {
-                spannableStringBuilder.setSpan(new StyleSpan(1), i5, length, 33);
-            }
-            i5 = length + 1;
-            i4 = i6;
-            i3 = R.color.text_secondary;
+                ArrayList arrayList = m72.a;
+                return m72.d(libraryActivity, o62Var, n61Var.a + 1);
+            case 1:
+                String str = (String) obj;
+                int i2 = LibraryActivity.f3;
+                str.getClass();
+                return yr.g(libraryActivity, str, str);
+            default:
+                String string = libraryActivity.getString(((Integer) obj).intValue() == 0 ? R.string.native_light : R.string.native_dark);
+                string.getClass();
+                return string;
         }
-        textView.setText(spannableStringBuilder);
-        GradientDrawable gradientDrawableH = fy1.h(libraryActivity.getColor(R.color.rb_card));
-        gradientDrawableH.setCornerRadius(z90.e1(libraryActivity, 14.0f));
-        textView.setBackground(gradientDrawableH);
-        int i7 = LibraryActivity.f3;
-        textView.setPadding(libraryActivity.ww(14), libraryActivity.ww(12), libraryActivity.ww(14), libraryActivity.ww(12));
-        FrameLayout frameLayout = new FrameLayout(libraryActivity);
-        frameLayout.setPadding(0, libraryActivity.ww(4), 0, libraryActivity.ww(4));
-        frameLayout.addView(textView);
-        return frameLayout;
     }
 }

@@ -1,29 +1,29 @@
-.class public final Lnf1;
+.class public final synthetic Lnf1;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Landroid/text/TextWatcher;
+.implements Landroid/content/DialogInterface$OnClickListener;
 
 
 # instance fields
-.field public final synthetic c:Lcq1;
+.field public final synthetic c:Leq1;
 
-.field public final synthetic d:Landroid/widget/EditText;
+.field public final synthetic d:Liq1;
 
-.field public final synthetic e:Lof1;
+.field public final synthetic e:Ljava/lang/String;
 
-.field public final synthetic f:Landroid/widget/TextView;
+.field public final synthetic f:Z
 
-.field public final synthetic g:Ljava/util/List;
+.field public final synthetic g:Landroid/content/SharedPreferences;
 
-.field public final synthetic h:Z
+.field public final synthetic h:Lcz0;
 
-.field public final synthetic ii:Lcom/chess/assistant/MainActivity;
+.field public final synthetic ii:Lm2;
 
 
 # direct methods
-.method public constructor <init>(Lcq1;Landroid/widget/EditText;Lof1;Landroid/widget/TextView;Ljava/util/List;ZLcom/chess/assistant/MainActivity;)V
+.method public synthetic constructor <init>(Leq1;Liq1;Ljava/lang/String;ZLandroid/content/SharedPreferences;Lcz0;Lm2;)V
     .locals 0
 
     .line 1
@@ -32,31 +32,31 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lnf1;->c:Lcq1;
+    iput-object p1, p0, Lnf1;->c:Leq1;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lnf1;->d:Landroid/widget/EditText;
+    iput-object p2, p0, Lnf1;->d:Liq1;
 
     .line 7
     .line 8
-    iput-object p3, p0, Lnf1;->e:Lof1;
+    iput-object p3, p0, Lnf1;->e:Ljava/lang/String;
 
     .line 9
     .line 10
-    iput-object p4, p0, Lnf1;->f:Landroid/widget/TextView;
+    iput-boolean p4, p0, Lnf1;->f:Z
 
     .line 11
     .line 12
-    iput-object p5, p0, Lnf1;->g:Ljava/util/List;
+    iput-object p5, p0, Lnf1;->g:Landroid/content/SharedPreferences;
 
     .line 13
     .line 14
-    iput-boolean p6, p0, Lnf1;->h:Z
+    iput-object p6, p0, Lnf1;->h:Lcz0;
 
     .line 15
     .line 16
-    iput-object p7, p0, Lnf1;->ii:Lcom/chess/assistant/MainActivity;
+    iput-object p7, p0, Lnf1;->ii:Lm2;
 
     .line 17
     .line 18
@@ -65,56 +65,162 @@
 
 
 # virtual methods
-.method public final afterTextChanged(Landroid/text/Editable;)V
-    .locals 7
+.method public final onClick(Landroid/content/DialogInterface;I)V
+    .locals 2
 
     .line 1
-    iget-boolean v5, p0, Lnf1;->h:Z
+    const/4 p1, 0x1
 
     .line 2
+    iget-object p2, p0, Lnf1;->c:Leq1;
+
     .line 3
-    iget-object v6, p0, Lnf1;->ii:Lcom/chess/assistant/MainActivity;
-
     .line 4
+    iput-boolean p1, p2, Leq1;->c:Z
+
     .line 5
-    iget-object v0, p0, Lnf1;->c:Lcq1;
-
     .line 6
+    sget-object p1, Ljl0;->a:Ljava/util/List;
+
     .line 7
-    iget-object v1, p0, Lnf1;->d:Landroid/widget/EditText;
-
     .line 8
+    iget-object p1, p0, Lnf1;->d:Liq1;
+
     .line 9
-    iget-object v2, p0, Lnf1;->e:Lof1;
-
     .line 10
+    iget-object p1, p1, Liq1;->c:Ljava/lang/Object;
+
     .line 11
-    iget-object v3, p0, Lnf1;->f:Landroid/widget/TextView;
-
     .line 12
+    check-cast p1, Ljava/lang/String;
+
     .line 13
-    iget-object v4, p0, Lnf1;->g:Ljava/util/List;
-
     .line 14
-    .line 15
-    invoke-static/range {v0 .. v6}, Lks1;->an(Lcq1;Landroid/widget/EditText;Lof1;Landroid/widget/TextView;Ljava/util/List;ZLcom/chess/assistant/MainActivity;)V
+    invoke-static {p1}, Ljl0;->f(Ljava/lang/String;)Lfl0;
 
+    .line 15
     .line 16
     .line 17
+    move-result-object p2
+
     .line 18
+    const/4 v0, 0x0
+
+    .line 19
+    if-nez p2, :cond_0
+
+    .line 20
+    .line 21
+    new-instance p2, Lil0;
+
+    .line 22
+    .line 23
+    invoke-direct {p2, v0, p1}, Lil0;-><init>(Lfl0;Ljava/lang/String;)V
+
+    .line 24
+    .line 25
+    .line 26
+    goto :goto_0
+
+    .line 27
+    :cond_0
+    iget-object p1, p0, Lnf1;->e:Ljava/lang/String;
+
+    .line 28
+    .line 29
+    if-eqz p1, :cond_1
+
+    .line 30
+    .line 31
+    invoke-static {p1}, Ljl0;->f(Ljava/lang/String;)Lfl0;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object v1
+
+    .line 35
+    if-nez v1, :cond_1
+
+    .line 36
+    .line 37
+    move-object v0, p1
+
+    .line 38
+    :cond_1
+    new-instance p1, Lil0;
+
+    .line 39
+    .line 40
+    invoke-direct {p1, p2, v0}, Lil0;-><init>(Lfl0;Ljava/lang/String;)V
+
+    .line 41
+    .line 42
+    .line 43
+    move-object p2, p1
+
+    .line 44
+    :goto_0
+    iget-boolean p1, p0, Lnf1;->f:Z
+
+    .line 45
+    .line 46
+    iget-object v0, p0, Lnf1;->g:Landroid/content/SharedPreferences;
+
+    .line 47
+    .line 48
+    iget-object v1, p2, Lil0;->b:Ljava/lang/String;
+
+    .line 49
+    .line 50
+    if-eqz p1, :cond_2
+
+    .line 51
+    .line 52
+    invoke-static {v0, v1}, Lwf1;->d(Landroid/content/SharedPreferences;Ljava/lang/String;)V
+
+    .line 53
+    .line 54
+    .line 55
+    goto :goto_1
+
+    .line 56
+    :cond_2
+    invoke-static {v0, v1}, Lvf1;->ii(Landroid/content/SharedPreferences;Ljava/lang/String;)V
+
+    .line 57
+    .line 58
+    .line 59
+    :goto_1
+    iget-object p1, p2, Lil0;->a:Lfl0;
+
+    .line 60
+    .line 61
+    if-nez p1, :cond_3
+
+    .line 62
+    .line 63
+    iget-object p0, p0, Lnf1;->h:Lcz0;
+
+    .line 64
+    .line 65
+    invoke-virtual {p0}, Lcz0;->a()Ljava/lang/Object;
+
+    .line 66
+    .line 67
+    .line 68
     return-void
-.end method
 
-.method public final beforeTextChanged(Ljava/lang/CharSequence;III)V
-    .locals 0
+    .line 69
+    :cond_3
+    iget-object p0, p0, Lnf1;->ii:Lm2;
 
-    .line 1
-    return-void
-.end method
+    .line 70
+    .line 71
+    invoke-virtual {p0, p1}, Lm2;->h(Ljava/lang/Object;)Ljava/lang/Object;
 
-.method public final onTextChanged(Ljava/lang/CharSequence;III)V
-    .locals 0
-
-    .line 1
+    .line 72
+    .line 73
+    .line 74
     return-void
 .end method

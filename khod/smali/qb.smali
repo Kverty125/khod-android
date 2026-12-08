@@ -1,14 +1,14 @@
 .class public final Lqb;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Lmy;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final a:Lus2;
+.field public final a:Lnb;
 
 
 # direct methods
-.method public constructor <init>(Lus2;)V
+.method public constructor <init>(Lnb;)V
     .locals 0
 
     .line 1
@@ -17,7 +17,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lqb;->a:Lus2;
+    iput-object p1, p0, Lqb;->a:Lnb;
 
     .line 5
     .line 6
@@ -34,7 +34,7 @@
 
     .line 2
     .line 3
-    instance-of v0, p1, Lqb;
+    instance-of v0, p1, Lmy;
 
     .line 4
     .line 5
@@ -42,57 +42,61 @@
 
     .line 6
     .line 7
-    check-cast p1, Lqb;
+    check-cast p1, Lmy;
 
     .line 8
     .line 9
-    iget-object p0, p0, Lqb;->a:Lus2;
+    sget-object v0, Lly;->c:Lly;
 
     .line 10
     .line 11
-    iget-object p1, p1, Lqb;->a:Lus2;
+    invoke-virtual {v0, v0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     .line 12
     .line 13
-    invoke-virtual {p0, p1}, Lnq2;->equals(Ljava/lang/Object;)Z
-
     .line 14
-    .line 15
-    .line 16
-    move-result p0
+    move-result v0
 
+    .line 15
+    if-eqz v0, :cond_1
+
+    .line 16
     .line 17
-    if-eqz p0, :cond_1
+    check-cast p1, Lqb;
 
     .line 18
     .line 19
-    sget-object p0, Lol1;->c:Lol1;
+    iget-object p1, p1, Lqb;->a:Lnb;
 
     .line 20
     .line 21
-    invoke-virtual {p0, p0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+    iget-object p0, p0, Lqb;->a:Lnb;
 
     .line 22
     .line 23
+    invoke-virtual {p0, p1}, Lnb;->equals(Ljava/lang/Object;)Z
+
     .line 24
+    .line 25
+    .line 26
     move-result p0
 
-    .line 25
+    .line 27
     if-eqz p0, :cond_1
 
-    .line 26
-    .line 27
+    .line 28
+    .line 29
     :cond_0
     const/4 p0, 0x1
 
-    .line 28
+    .line 30
     return p0
 
-    .line 29
+    .line 31
     :cond_1
     const/4 p0, 0x0
 
-    .line 30
+    .line 32
     return p0
 .end method
 
@@ -100,49 +104,45 @@
     .locals 2
 
     .line 1
-    const v0, 0xf4243
+    sget-object v0, Lly;->c:Lly;
 
     .line 2
     .line 3
-    .line 4
-    mul-int v1, v0, v0
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
 
+    .line 4
     .line 5
     .line 6
-    iget-object p0, p0, Lqb;->a:Lus2;
+    move-result v0
 
     .line 7
-    .line 8
-    invoke-virtual {p0}, Lnq2;->hashCode()I
+    const v1, 0xf4243
 
+    .line 8
     .line 9
     .line 10
+    xor-int/2addr v0, v1
+
     .line 11
-    move-result p0
+    mul-int/2addr v0, v1
 
     .line 12
-    xor-int/2addr v1, p0
+    iget-object p0, p0, Lqb;->a:Lnb;
 
     .line 13
-    mul-int/2addr v1, v0
-
     .line 14
-    sget-object p0, Lol1;->c:Lol1;
+    invoke-virtual {p0}, Lnb;->hashCode()I
 
     .line 15
     .line 16
-    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
-
     .line 17
-    .line 18
-    .line 19
     move-result p0
 
-    .line 20
-    xor-int/2addr v1, p0
+    .line 18
+    xor-int/2addr v0, p0
 
-    .line 21
-    return v1
+    .line 19
+    return v0
 .end method
 
 .method public final toString()Ljava/lang/String;
@@ -153,7 +153,7 @@
 
     .line 2
     .line 3
-    const-string v1, "Event{code=null, payload="
+    const-string v1, "ClientInfo{clientType="
 
     .line 4
     .line 5
@@ -162,25 +162,25 @@
     .line 6
     .line 7
     .line 8
-    iget-object p0, p0, Lqb;->a:Lus2;
+    sget-object v1, Lly;->c:Lly;
 
     .line 9
     .line 10
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     .line 11
     .line 12
     .line 13
-    const-string p0, ", priority="
+    const-string v1, ", androidClientInfo="
 
     .line 14
     .line 15
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 16
     .line 17
     .line 18
-    sget-object p0, Lol1;->c:Lol1;
+    iget-object p0, p0, Lqb;->a:Lnb;
 
     .line 19
     .line 20

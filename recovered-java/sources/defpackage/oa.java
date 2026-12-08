@@ -1,33 +1,37 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import android.content.DialogInterface;
+import com.chess.assistant.classroom.ClassroomActivity;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public enum oa {
-    d("service_unavailable"),
-    e("service_changed"),
-    f("stopped"),
-    g("paused"),
-    h("disabled"),
-    ii("attempt_ended"),
-    jj("app_changed"),
-    kk("orientation_changed"),
-    ll("board_moved"),
-    mm("position_changed"),
-    nn("state_changed"),
-    oo("invalid_target"),
-    pp("outside_screen"),
-    qq("dispatch_refused"),
-    rr("android_cancelled"),
-    ss("dispatch_exception"),
-    tt("target_missing"),
-    uu("focus_lost"),
-    vv("promotion_missing"),
-    ww("promotion_failed"),
-    xx("empty_path");
+public final /* synthetic */ class oa implements DialogInterface.OnClickListener {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ Object d;
 
-    public final String c;
+    public /* synthetic */ oa(Object obj, byte b) {
+        this.c = b;
+        this.d = obj;
+    }
 
-    oa(String str) {
-        this.c = str;
+    @Override // android.content.DialogInterface.OnClickListener
+    public final void onClick(DialogInterface dialogInterface, int i) {
+        byte b = this.c;
+        Object obj = this.d;
+        switch (b) {
+            case 0:
+                ((gq1) obj).c = i;
+                break;
+            case 1:
+                int i2 = ClassroomActivity.d0;
+                ((h9) obj).a();
+                break;
+            case 2:
+                ((eq1) obj).c = true;
+                break;
+            default:
+                ((ga1) obj).a();
+                break;
+        }
     }
 }

@@ -1,23 +1,17 @@
 package defpackage;
 
-import java.util.List;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class tk {
-    public final List a;
-    public final pl b;
-    public final rl c;
-    public final int d;
-    public final int e;
-    public final boolean f;
+    public final int a;
+    public boolean b;
+    public float c;
+    public float d;
+    public boolean e;
+    public boolean f;
+    public q42 g;
 
-    public tk(List list, pl plVar, rl rlVar, int i, int i2, boolean z) {
-        this.a = list;
-        this.b = plVar;
-        this.c = rlVar;
-        this.d = i;
-        this.e = i2;
-        this.f = z;
+    public tk(int i) {
+        this.a = i;
     }
 }

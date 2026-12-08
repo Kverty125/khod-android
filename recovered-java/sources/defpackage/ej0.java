@@ -1,23 +1,16 @@
 package defpackage;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ej0 implements Parcelable {
-    public static final Parcelable.Creator<ej0> CREATOR = new n0((byte) 4);
-    public String c;
-    public int d;
+public final class ej0 implements mj0 {
+    public final /* synthetic */ vi0 c;
 
-    @Override // android.os.Parcelable
-    public final int describeContents() {
-        return 0;
+    public ej0(vi0 vi0Var) {
+        this.c = vi0Var;
     }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        parcel.writeString(this.c);
-        parcel.writeInt(this.d);
+    @Override // defpackage.mj0
+    public final void b() {
+        this.c.getClass();
     }
 }

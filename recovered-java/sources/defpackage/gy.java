@@ -1,26 +1,34 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class gy implements hy {
-    public final o0 a;
+public final class gy implements iy {
+    public final y a;
+    public final m9 b;
 
-    public gy(o0 o0Var) {
-        this.a = o0Var;
+    public gy(y yVar, m9 m9Var) {
+        this.a = yVar;
+        this.b = m9Var;
     }
 
     public final boolean equals(Object obj) {
-        if (this != obj) {
-            return (obj instanceof gy) && this.a.equals(((gy) obj).a);
+        if (this == obj) {
+            return true;
         }
-        return true;
+        if (!(obj instanceof gy)) {
+            return false;
+        }
+        gy gyVar = (gy) obj;
+        return this.a.equals(gyVar.a) && zq0.a(this.b, gyVar.b);
     }
 
     public final int hashCode() {
-        return this.a.hashCode();
+        int iHashCode = this.a.hashCode() * 31;
+        m9 m9Var = this.b;
+        return iHashCode + (m9Var == null ? 0 : m9Var.hashCode());
     }
 
     public final String toString() {
-        return "ResultFile(result=" + this.a + ")";
+        return "ActivityFile(activity=" + this.a + ", assignee=" + this.b + ")";
     }
 }

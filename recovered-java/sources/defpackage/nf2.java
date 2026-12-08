@@ -1,26 +1,13 @@
 package defpackage;
 
-import android.content.Context;
-import android.os.PowerManager;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class nf2 {
-    public static final /* synthetic */ int a = 0;
-
-    static {
-        xx0.d("WakeLocks");
+public interface nf2 {
+    default lf2 a(Class cls) {
+        throw new UnsupportedOperationException("`Factory.create(String, CreationExtras)` is not implemented. You may need to override the method and provide a custom implementation. Note that using `Factory.create(String)` is not supported and considered an error.");
     }
 
-    public static final PowerManager.WakeLock a(Context context, String str) {
-        context.getClass();
-        Object systemService = context.getApplicationContext().getSystemService("power");
-        systemService.getClass();
-        String strConcat = "WorkManager: ".concat(str);
-        PowerManager.WakeLock wakeLockNewWakeLock = ((PowerManager) systemService).newWakeLock(1, strConcat);
-        synchronized (of2.a) {
-        }
-        wakeLockNewWakeLock.getClass();
-        return wakeLockNewWakeLock;
+    default lf2 b(Class cls, s51 s51Var) {
+        return a(cls);
     }
 }

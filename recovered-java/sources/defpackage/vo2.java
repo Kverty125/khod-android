@@ -1,33 +1,53 @@
 package defpackage;
 
-import java.util.concurrent.TimeoutException;
+import java.util.Iterator;
+import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class vo2 {
-    public final /* synthetic */ h10 a;
-    public final /* synthetic */ Runnable b;
-    public final /* synthetic */ yo2 c;
-    public final /* synthetic */ byte d;
+public abstract class vo2 extends io2 implements Set {
+    public transient no2 d;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    public vo2(yo2 yo2Var, int i, h10 h10Var, Runnable runnable) {
-        this.d = i;
-        this.a = h10Var;
-        this.b = runnable;
-        this.c = yo2Var;
+    @Override // defpackage.io2
+    public no2 e() {
+        no2 no2Var = this.d;
+        if (no2Var != null) {
+            return no2Var;
+        }
+        no2 no2VarH = h();
+        this.d = no2VarH;
+        return no2VarH;
     }
 
-    public final void a(Throwable th) {
-        boolean z = th instanceof TimeoutException;
-        yo2 yo2Var = this.c;
-        if (z) {
-            yo2Var.c3(102, 28, ip2.ss);
-            wn2.h("BillingClientTesting");
-        } else {
-            yo2Var.c3(95, 28, ip2.ss);
-            wn2.h("BillingClientTesting");
+    @Override // java.util.Collection, java.util.Set
+    public final boolean equals(Object obj) {
+        if (obj == this || obj == this) {
+            return true;
         }
-        this.b.run();
+        if (obj instanceof Set) {
+            Set set = (Set) obj;
+            try {
+                return size() == set.size() && containsAll(set);
+            } catch (ClassCastException | NullPointerException unused) {
+            }
+        }
+        return false;
+    }
+
+    public no2 h() {
+        Object[] array = toArray(io2.c);
+        ko2 ko2Var = no2.d;
+        return no2.ii(array.length, array);
+    }
+
+    @Override // java.util.Collection, java.util.Set
+    public final int hashCode() {
+        Iterator it = iterator();
+        int iHashCode = 0;
+        while (it.hasNext()) {
+            Object next = it.next();
+            iHashCode += next != null ? next.hashCode() : 0;
+        }
+        return iHashCode;
     }
 }

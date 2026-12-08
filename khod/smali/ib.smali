@@ -1,150 +1,203 @@
 .class public final Lib;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Lp91;
 
 
-# instance fields
-.field public a:S
+# static fields
+.field public static final a:Lib;
 
-.field public b:S
+.field public static final b:Lmg0;
 
-.field public c:F
-
-.field public d:J
-
-.field public e:J
-
-.field public f:J
-
-.field public g:F
-
-.field public h:I
+.field public static final c:Lmg0;
 
 
-# virtual methods
-.method public final a(J)F
-    .locals 8
+# direct methods
+.method static constructor <clinit>()V
+    .locals 4
 
     .line 1
-    iget-wide v0, p0, Lib;->d:J
+    new-instance v0, Lib;
 
     .line 2
     .line 3
-    cmp-long v2, p1, v0
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    const/4 v3, 0x0
-
     .line 6
-    if-gez v2, :cond_0
+    sput-object v0, Lib;->a:Lib;
 
     .line 7
     .line 8
-    return v3
+    new-instance v0, Lu9;
 
     .line 9
-    :cond_0
-    iget-wide v4, p0, Lib;->f:J
-
     .line 10
+    const/4 v1, 0x1
+
     .line 11
-    const-wide/16 v6, 0x0
+    invoke-direct {v0, v1}, Lu9;-><init>(I)V
 
     .line 12
     .line 13
-    cmp-long v2, v4, v6
-
     .line 14
+    new-instance v1, Ljava/util/HashMap;
+
     .line 15
-    const/high16 v6, 0x3f800000    # 1.0f
-
     .line 16
-    .line 17
-    if-ltz v2, :cond_1
+    invoke-direct {v1}, Ljava/util/HashMap;-><init>()V
 
+    .line 17
     .line 18
     .line 19
-    cmp-long v2, p1, v4
+    const-class v2, Lym1;
 
     .line 20
     .line 21
-    if-ltz v2, :cond_1
+    invoke-virtual {v1, v2, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 22
     .line 23
-    sub-long/2addr p1, v4
-
     .line 24
-    iget v0, p0, Lib;->g:F
+    new-instance v0, Lmg0;
 
     .line 25
     .line 26
-    sub-float v1, v6, v0
+    new-instance v3, Ljava/util/HashMap;
 
     .line 27
     .line 28
-    long-to-float p1, p1
+    invoke-direct {v3, v1}, Ljava/util/HashMap;-><init>(Ljava/util/Map;)V
 
     .line 29
-    iget p0, p0, Lib;->h:I
-
     .line 30
     .line 31
-    int-to-float p0, p0
+    invoke-static {v3}, Ljava/util/Collections;->unmodifiableMap(Ljava/util/Map;)Ljava/util/Map;
 
     .line 32
-    div-float/2addr p1, p0
-
     .line 33
-    invoke-static {p1, v3, v6}, Lnv0;->b(FFF)F
-
     .line 34
-    .line 35
-    .line 36
-    move-result p0
+    move-result-object v1
 
+    .line 35
+    const-string v3, "currentCacheSizeBytes"
+
+    .line 36
     .line 37
-    mul-float/2addr p0, v0
+    invoke-direct {v0, v3, v1}, Lmg0;-><init>(Ljava/lang/String;Ljava/util/Map;)V
 
     .line 38
-    add-float/2addr p0, v1
-
     .line 39
-    return p0
-
     .line 40
-    :cond_1
-    sub-long/2addr p1, v0
+    sput-object v0, Lib;->b:Lmg0;
 
     .line 41
-    long-to-float p1, p1
-
     .line 42
-    iget-short p0, p0, Lib;->a:S
+    new-instance v0, Lu9;
 
     .line 43
     .line 44
-    int-to-float p0, p0
+    const/4 v1, 0x2
 
     .line 45
-    div-float/2addr p1, p0
+    invoke-direct {v0, v1}, Lu9;-><init>(I)V
 
     .line 46
-    invoke-static {p1, v3, v6}, Lnv0;->b(FFF)F
-
     .line 47
     .line 48
-    .line 49
-    move-result p0
+    new-instance v1, Ljava/util/HashMap;
 
+    .line 49
     .line 50
-    const/high16 p1, 0x3f000000    # 0.5f
+    invoke-direct {v1}, Ljava/util/HashMap;-><init>()V
 
     .line 51
     .line 52
-    mul-float/2addr p0, p1
-
     .line 53
-    return p0
+    invoke-virtual {v1, v2, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 54
+    .line 55
+    .line 56
+    new-instance v0, Lmg0;
+
+    .line 57
+    .line 58
+    new-instance v2, Ljava/util/HashMap;
+
+    .line 59
+    .line 60
+    invoke-direct {v2, v1}, Ljava/util/HashMap;-><init>(Ljava/util/Map;)V
+
+    .line 61
+    .line 62
+    .line 63
+    invoke-static {v2}, Ljava/util/Collections;->unmodifiableMap(Ljava/util/Map;)Ljava/util/Map;
+
+    .line 64
+    .line 65
+    .line 66
+    move-result-object v1
+
+    .line 67
+    const-string v2, "maxCacheSizeBytes"
+
+    .line 68
+    .line 69
+    invoke-direct {v0, v2, v1}, Lmg0;-><init>(Ljava/lang/String;Ljava/util/Map;)V
+
+    .line 70
+    .line 71
+    .line 72
+    sput-object v0, Lib;->c:Lmg0;
+
+    .line 73
+    .line 74
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 2
+
+    .line 1
+    check-cast p1, Lr02;
+
+    .line 2
+    .line 3
+    check-cast p2, Lq91;
+
+    .line 4
+    .line 5
+    sget-object p0, Lib;->b:Lmg0;
+
+    .line 6
+    .line 7
+    iget-wide v0, p1, Lr02;->a:J
+
+    .line 8
+    .line 9
+    invoke-interface {p2, p0, v0, v1}, Lq91;->d(Lmg0;J)Lq91;
+
+    .line 10
+    .line 11
+    .line 12
+    sget-object p0, Lib;->c:Lmg0;
+
+    .line 13
+    .line 14
+    iget-wide v0, p1, Lr02;->b:J
+
+    .line 15
+    .line 16
+    invoke-interface {p2, p0, v0, v1}, Lq91;->d(Lmg0;J)Lq91;
+
+    .line 17
+    .line 18
+    .line 19
+    return-void
 .end method

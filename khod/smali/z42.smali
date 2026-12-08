@@ -1,15 +1,24 @@
 .class public final Lz42;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Ljava/lang/Comparable;
 
 
 # instance fields
-.field public final a:Lbu2;
+.field public final c:I
+
+.field public final d:I
+
+.field public final e:Ljava/lang/String;
+
+.field public final f:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 1
+.method public constructor <init>(IILjava/lang/String;Ljava/lang/String;)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -17,181 +26,69 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lbu2;
+    iput p1, p0, Lz42;->c:I
 
     .line 5
     .line 6
-    invoke-direct {v0}, Lbu2;-><init>()V
+    iput p2, p0, Lz42;->d:I
 
     .line 7
     .line 8
-    .line 9
-    iput-object v0, p0, Lz42;->a:Lbu2;
+    iput-object p3, p0, Lz42;->e:Ljava/lang/String;
 
+    .line 9
     .line 10
+    iput-object p4, p0, Lz42;->f:Ljava/lang/String;
+
     .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/Exception;)V
+.method public final compareTo(Ljava/lang/Object;)I
     .locals 2
 
     .line 1
-    iget-object p0, p0, Lz42;->a:Lbu2;
+    check-cast p1, Lz42;
 
     .line 2
     .line 3
-    const-string v0, "Exception must not be null"
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 4
     .line 5
-    invoke-static {p1, v0}, Lho1;->h(Ljava/lang/Object;Ljava/lang/String;)V
-
     .line 6
-    .line 7
-    .line 8
-    iget-object v0, p0, Lbu2;->a:Ljava/lang/Object;
-
-    .line 9
-    .line 10
-    monitor-enter v0
-
-    .line 11
-    :try_start_0
-    iget-boolean v1, p0, Lbu2;->c:Z
-
-    .line 12
-    .line 13
-    if-eqz v1, :cond_0
-
-    .line 14
-    .line 15
-    monitor-exit v0
-
-    .line 16
-    return-void
-
-    .line 17
-    :cond_0
-    const/4 v1, 0x1
-
-    .line 18
-    iput-boolean v1, p0, Lbu2;->c:Z
-
-    .line 19
-    .line 20
-    iput-object p1, p0, Lbu2;->f:Ljava/lang/Exception;
-
-    .line 21
-    .line 22
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 23
-    iget-object p1, p0, Lbu2;->b:Lv70;
-
-    .line 24
-    .line 25
-    invoke-virtual {p1, p0}, Lv70;->g(Lbu2;)V
-
-    .line 26
-    .line 27
-    .line 28
-    return-void
-
-    .line 29
-    :goto_0
-    :try_start_1
-    monitor-exit v0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 30
-    throw p0
-
-    .line 31
-    :catchall_0
-    move-exception p0
-
-    .line 32
-    goto :goto_0
-.end method
-
-.method public final b(Ljava/lang/Object;)V
-    .locals 2
-
-    .line 1
-    iget-object p0, p0, Lz42;->a:Lbu2;
-
-    .line 2
-    .line 3
-    iget-object v0, p0, Lbu2;->a:Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    monitor-enter v0
-
-    .line 6
-    :try_start_0
-    iget-boolean v1, p0, Lbu2;->c:Z
+    iget v0, p0, Lz42;->c:I
 
     .line 7
     .line 8
-    if-eqz v1, :cond_0
+    iget v1, p1, Lz42;->c:I
 
     .line 9
     .line 10
-    monitor-exit v0
+    sub-int/2addr v0, v1
 
     .line 11
-    return-void
+    if-nez v0, :cond_0
 
     .line 12
-    :cond_0
-    const/4 v1, 0x1
-
     .line 13
-    iput-boolean v1, p0, Lbu2;->c:Z
+    iget p0, p0, Lz42;->d:I
 
     .line 14
     .line 15
-    iput-object p1, p0, Lbu2;->e:Ljava/lang/Object;
+    iget p1, p1, Lz42;->d:I
 
     .line 16
     .line 17
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    sub-int/2addr p0, p1
 
     .line 18
-    iget-object p1, p0, Lbu2;->b:Lv70;
+    return p0
 
     .line 19
-    .line 20
-    invoke-virtual {p1, p0}, Lv70;->g(Lbu2;)V
-
-    .line 21
-    .line 22
-    .line 23
-    return-void
-
-    .line 24
-    :goto_0
-    :try_start_1
-    monitor-exit v0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 25
-    throw p0
-
-    .line 26
-    :catchall_0
-    move-exception p0
-
-    .line 27
-    goto :goto_0
+    :cond_0
+    return v0
 .end method

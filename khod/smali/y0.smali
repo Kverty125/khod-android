@@ -1,16 +1,16 @@
 .class public final Ly0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final a:Lku0;
+.field public final a:Lr0;
 
-.field public final b:Ljava/util/ArrayList;
+.field public final b:Ldl2;
 
 
 # direct methods
-.method public constructor <init>(Lku0;)V
+.method public constructor <init>(Lr0;Ldl2;)V
     .locals 0
 
     .line 1
@@ -19,22 +19,13 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Ly0;->a:Lku0;
+    iput-object p1, p0, Ly0;->a:Lr0;
 
     .line 5
     .line 6
-    new-instance p1, Ljava/util/ArrayList;
+    iput-object p2, p0, Ly0;->b:Ldl2;
 
     .line 7
     .line 8
-    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
-
-    .line 9
-    .line 10
-    .line 11
-    iput-object p1, p0, Ly0;->b:Ljava/util/ArrayList;
-
-    .line 12
-    .line 13
     return-void
 .end method

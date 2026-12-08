@@ -1,174 +1,213 @@
-.class public final synthetic Lgf0;
+.class public final Lgf0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Lwk0;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final synthetic c:B
+.field public final a:Low0;
+
+.field public final b:Lb90;
 
 
 # direct methods
-.method public synthetic constructor <init>(B)V
+.method public constructor <init>(Low0;Lb90;)V
     .locals 0
 
     .line 1
-    iput-byte p1, p0, Lgf0;->c:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    iput-object p1, p0, Lgf0;->a:Low0;
+
     .line 5
     .line 6
+    iput-object p2, p0, Lgf0;->b:Lb90;
+
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final f(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 3
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
 
     .line 1
-    iget-byte p0, p0, Lgf0;->c:B
+    if-eq p0, p1, :cond_1
 
     .line 2
     .line 3
-    const/4 v0, 0x0
+    instance-of v0, p1, Lgf0;
 
     .line 4
-    packed-switch p0, :pswitch_data_0
-
     .line 5
+    if-eqz v0, :cond_0
+
     .line 6
     .line 7
-    check-cast p1, Lgc0;
+    check-cast p1, Lgf0;
 
     .line 8
     .line 9
-    check-cast p2, Ljava/lang/Double;
+    iget-object v0, p0, Lgf0;->a:Low0;
 
     .line 10
     .line 11
-    invoke-virtual {p2}, Ljava/lang/Double;->doubleValue()D
+    iget-object v1, p1, Lgf0;->a:Low0;
 
     .line 12
     .line 13
+    invoke-virtual {v0, v1}, Low0;->equals(Ljava/lang/Object;)Z
+
     .line 14
-    move-result-wide v1
-
     .line 15
-    check-cast p3, Ljava/lang/Double;
-
     .line 16
+    move-result v0
+
     .line 17
-    invoke-virtual {p3}, Ljava/lang/Double;->doubleValue()D
+    if-eqz v0, :cond_0
 
     .line 18
     .line 19
-    .line 20
-    move-result-wide p2
+    iget-object p0, p0, Lgf0;->b:Lb90;
 
+    .line 20
     .line 21
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-object p1, p1, Lgf0;->b:Lb90;
 
     .line 22
     .line 23
+    invoke-virtual {p0, p1}, Lb90;->equals(Ljava/lang/Object;)Z
+
     .line 24
-    sub-double/2addr p2, v1
-
     .line 25
-    const-wide/high16 p0, 0x4044000000000000L    # 40.0
-
     .line 26
+    move-result p0
+
     .line 27
-    cmpg-double p0, p2, p0
+    if-nez p0, :cond_1
 
     .line 28
     .line 29
-    if-gtz p0, :cond_0
+    :cond_0
+    const/4 p0, 0x0
 
     .line 30
+    return p0
+
     .line 31
-    const/4 v0, 0x1
+    :cond_1
+    const/4 p0, 0x1
 
     .line 32
-    :cond_0
-    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    return p0
+.end method
 
-    .line 33
-    .line 34
-    .line 35
-    move-result-object p0
+.method public final hashCode()I
+    .locals 1
 
-    .line 36
-    return-object p0
+    .line 1
+    iget-object v0, p0, Lgf0;->a:Low0;
 
-    .line 37
-    :pswitch_0
-    check-cast p1, Ljava/lang/String;
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Low0;->hashCode()I
 
-    .line 38
-    .line 39
-    check-cast p2, Ljava/lang/Integer;
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
 
-    .line 40
-    .line 41
-    invoke-virtual {p2}, Ljava/lang/Integer;->intValue()I
+    .line 7
+    mul-int/lit8 v0, v0, 0x1f
 
-    .line 42
-    .line 43
-    .line 44
+    .line 8
+    .line 9
+    iget-object p0, p0, Lgf0;->b:Lb90;
+
+    .line 10
+    .line 11
+    iget-object p0, p0, Lb90;->a:La90;
+
+    .line 12
+    .line 13
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+
+    .line 14
+    .line 15
+    .line 16
     move-result p0
 
-    .line 45
-    check-cast p3, Lkl0;
+    .line 17
+    add-int/2addr p0, v0
 
-    .line 46
-    .line 47
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    .line 18
+    return p0
+.end method
 
-    .line 48
-    .line 49
-    .line 50
-    new-instance p2, Li2;
+.method public final toString()Ljava/lang/String;
+    .locals 2
 
-    .line 51
-    .line 52
-    const/16 v1, 0x16
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    .line 53
-    .line 54
-    invoke-direct {p2, v1}, Li2;-><init>(B)V
+    .line 2
+    .line 3
+    const-string v1, "Risk(move="
 
-    .line 55
-    .line 56
-    .line 57
-    new-instance v1, Lef0;
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    .line 58
-    .line 59
-    invoke-direct {v1, p0, v0}, Lef0;-><init>(IB)V
+    .line 6
+    .line 7
+    .line 8
+    iget-object v1, p0, Lgf0;->a:Low0;
 
-    .line 60
-    .line 61
-    .line 62
-    invoke-static {p1, p3, p2, v1}, Lho1;->mm(Ljava/lang/String;Lkl0;Lgk0;Lrk0;)Ljava/util/List;
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    .line 63
-    .line 64
-    .line 65
+    .line 11
+    .line 12
+    .line 13
+    const-string v1, ", risk="
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    iget-object p0, p0, Lgf0;->b:Lb90;
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 21
+    .line 22
+    .line 23
+    const-string p0, ")"
+
+    .line 24
+    .line 25
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    .line 28
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 29
+    .line 30
+    .line 31
     move-result-object p0
 
-    .line 66
+    .line 32
     return-object p0
-
-    .line 67
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

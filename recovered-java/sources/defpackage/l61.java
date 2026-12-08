@@ -1,51 +1,38 @@
 package defpackage;
 
-import android.content.Context;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class l61 {
-    public final gw0 a;
-    public final rk0 b;
-    public final gk0 c;
-    public final String d;
-    public final o32 e;
+    public final od0 a;
+    public final hw b;
+    public final dd0 c;
 
-    public l61(Context context, gw0 gw0Var, rk0 rk0Var, gk0 gk0Var) {
-        gw0Var.getClass();
-        this.a = gw0Var;
-        this.b = rk0Var;
-        this.c = gk0Var;
-        this.d = context.getApplicationInfo().nativeLibraryDir;
-        this.e = new o32(new w((Object) this, (byte) 21));
+    public l61(od0 od0Var, hw hwVar, dd0 dd0Var) {
+        this.a = od0Var;
+        this.b = hwVar;
+        this.c = dd0Var;
     }
 
-    public final String a(ib2 ib2Var) {
-        if (ib2Var == null) {
-            return (String) this.e.a();
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        String strReplace = ib2Var.b.replace(':', ' ');
-        strReplace.getClass();
-        return fy1.nn(strReplace, ":", ib2Var.a, ":native-review-v1");
+        if (!(obj instanceof l61)) {
+            return false;
+        }
+        l61 l61Var = (l61) obj;
+        return zq0.a(this.a, l61Var.a) && zq0.a(this.b, l61Var.b) && zq0.a(this.c, l61Var.c);
     }
 
-    /* JADX WARN: Code restructure failed: missing block: B:46:0x015c, code lost:
+    public final int hashCode() {
+        int iHashCode = this.a.hashCode() * 31;
+        hw hwVar = this.b;
+        int iHashCode2 = (iHashCode + (hwVar == null ? 0 : hwVar.hashCode())) * 31;
+        dd0 dd0Var = this.c;
+        return iHashCode2 + (dd0Var != null ? dd0Var.hashCode() : 0);
+    }
 
-        if ((r1 != null ? r1.intValue() : 0) >= r0) goto L115;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:93:0x0244, code lost:
-
-        if ((r1 != null ? r1.intValue() : 0) >= r0) goto L94;
-     */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
-    */
-    public final defpackage.i61 b(defpackage.vl0 r27, int r28, defpackage.yb1 r29) throws java.lang.Throwable {
-        /*
-            Method dump skipped, instruction units count: 742
-            To view this dump add '--comments-level debug' option
-        */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.l61.b(vl0, int, yb1):i61");
+    public final String toString() {
+        return "Reading(evaluation=" + this.a + ", mate=" + this.b + ", variation=" + this.c + ")";
     }
 }

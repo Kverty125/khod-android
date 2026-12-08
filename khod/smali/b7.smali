@@ -1,78 +1,146 @@
-.class public Lb7;
-.super Ld7;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public abstract Lb7;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ld7;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-
-# virtual methods
-.method public a(Landroid/text/StaticLayout$Builder;Landroid/widget/TextView;)V
+.method public static a(Ljava/lang/CharSequence;Landroid/text/Layout$Alignment;IILandroid/widget/TextView;Landroid/text/TextPaint;Le7;)Landroid/text/StaticLayout;
     .locals 2
 
     .line 1
-    const-string p0, "getTextDirectionHeuristic"
+    const/4 v0, 0x0
 
     .line 2
-    .line 3
-    sget-object v0, Landroid/text/TextDirectionHeuristics;->FIRSTSTRONG_LTR:Landroid/text/TextDirectionHeuristic;
+    invoke-interface {p0}, Ljava/lang/CharSequence;->length()I
 
+    .line 3
     .line 4
     .line 5
-    :try_start_0
-    invoke-static {p0}, Le7;->d(Ljava/lang/String;)Ljava/lang/reflect/Method;
+    move-result v1
 
     .line 6
+    invoke-static {p0, v0, v1, p5, p2}, Landroid/text/StaticLayout$Builder;->obtain(Ljava/lang/CharSequence;IILandroid/text/TextPaint;I)Landroid/text/StaticLayout$Builder;
+
     .line 7
     .line 8
+    .line 9
     move-result-object p0
 
-    .line 9
-    const/4 v1, 0x0
-
     .line 10
-    invoke-virtual {p0, p2, v1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p0, p1}, Landroid/text/StaticLayout$Builder;->setAlignment(Landroid/text/Layout$Alignment;)Landroid/text/StaticLayout$Builder;
 
     .line 11
     .line 12
     .line 13
-    move-result-object v0
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    move-result-object p1
 
     .line 14
-    goto :goto_0
+    invoke-virtual {p4}, Landroid/widget/TextView;->getLineSpacingExtra()F
 
     .line 15
-    :catchall_0
-    move-exception p0
-
     .line 16
-    throw p0
-
     .line 17
-    :catch_0
-    :goto_0
-    check-cast v0, Landroid/text/TextDirectionHeuristic;
+    move-result p2
 
     .line 18
-    .line 19
-    invoke-virtual {p1, v0}, Landroid/text/StaticLayout$Builder;->setTextDirection(Landroid/text/TextDirectionHeuristic;)Landroid/text/StaticLayout$Builder;
+    invoke-virtual {p4}, Landroid/widget/TextView;->getLineSpacingMultiplier()F
 
+    .line 19
     .line 20
     .line 21
+    move-result p5
+
     .line 22
-    return-void
+    invoke-virtual {p1, p2, p5}, Landroid/text/StaticLayout$Builder;->setLineSpacing(FF)Landroid/text/StaticLayout$Builder;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object p1
+
+    .line 26
+    invoke-virtual {p4}, Landroid/widget/TextView;->getIncludeFontPadding()Z
+
+    .line 27
+    .line 28
+    .line 29
+    move-result p2
+
+    .line 30
+    invoke-virtual {p1, p2}, Landroid/text/StaticLayout$Builder;->setIncludePad(Z)Landroid/text/StaticLayout$Builder;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object p1
+
+    .line 34
+    invoke-virtual {p4}, Landroid/widget/TextView;->getBreakStrategy()I
+
+    .line 35
+    .line 36
+    .line 37
+    move-result p2
+
+    .line 38
+    invoke-virtual {p1, p2}, Landroid/text/StaticLayout$Builder;->setBreakStrategy(I)Landroid/text/StaticLayout$Builder;
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-object p1
+
+    .line 42
+    invoke-virtual {p4}, Landroid/widget/TextView;->getHyphenationFrequency()I
+
+    .line 43
+    .line 44
+    .line 45
+    move-result p2
+
+    .line 46
+    invoke-virtual {p1, p2}, Landroid/text/StaticLayout$Builder;->setHyphenationFrequency(I)Landroid/text/StaticLayout$Builder;
+
+    .line 47
+    .line 48
+    .line 49
+    move-result-object p1
+
+    .line 50
+    const/4 p2, -0x1
+
+    .line 51
+    if-ne p3, p2, :cond_0
+
+    .line 52
+    .line 53
+    const p3, 0x7fffffff
+
+    .line 54
+    .line 55
+    .line 56
+    :cond_0
+    invoke-virtual {p1, p3}, Landroid/text/StaticLayout$Builder;->setMaxLines(I)Landroid/text/StaticLayout$Builder;
+
+    .line 57
+    .line 58
+    .line 59
+    :try_start_0
+    invoke-virtual {p6, p0, p4}, Le7;->a(Landroid/text/StaticLayout$Builder;Landroid/widget/TextView;)V
+    :try_end_0
+    .catch Ljava/lang/ClassCastException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 60
+    .line 61
+    .line 62
+    :catch_0
+    invoke-virtual {p0}, Landroid/text/StaticLayout$Builder;->build()Landroid/text/StaticLayout;
+
+    .line 63
+    .line 64
+    .line 65
+    move-result-object p0
+
+    .line 66
+    return-object p0
 .end method

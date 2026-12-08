@@ -2,9 +2,9 @@ package defpackage;
 
 import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public class vv implements Iterator, cs0 {
+public class vv implements Iterator, es0 {
     public final /* synthetic */ byte c;
     public int d;
     public final Object e;
@@ -35,7 +35,7 @@ public class vv implements Iterator, cs0 {
         switch (b) {
             case 0:
                 if (!hasNext()) {
-                    m40.kk();
+                    n40.kk();
                     return null;
                 }
                 int i = this.d;
@@ -48,7 +48,7 @@ public class vv implements Iterator, cs0 {
                     return ((Object[]) obj)[i2];
                 } catch (ArrayIndexOutOfBoundsException e) {
                     this.d--;
-                    m40.tt(e.getMessage());
+                    n40.tt(e.getMessage());
                     return null;
                 }
             default:

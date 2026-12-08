@@ -1,60 +1,51 @@
 package defpackage;
 
-import java.util.LinkedHashMap;
-import java.util.List;
-import java.util.Map;
-import java.util.Set;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class vc0 {
-    public static final LinkedHashMap a;
-    public static final Set b;
+    public final String a;
+    public final boolean b;
+    public final long c;
+    public final long d;
+    public final boolean e;
 
-    static {
-        List listH3 = uy.h3(new uc0("berserk", 2046), new uc0("koivisto", 2046), new uc0("clover", 2046), new uc0("rubichess", 2046), new uc0("caissa", 2046), new uc0("plentychess", 2046), new uc0("halogen", 2046), new uc0("stormphrax", 1854), new uc0("alexandria", 1854), new uc0("patricia", 1020));
-        int iG3 = x01.g3(vy.j1(listH3, 10));
-        if (iG3 < 16) {
-            iG3 = 16;
-        }
-        LinkedHashMap linkedHashMap = new LinkedHashMap(iG3);
-        for (Object obj : listH3) {
-            linkedHashMap.put(((uc0) obj).a, obj);
-        }
-        a = linkedHashMap;
-        b = sv1.e1("alexandria", "koivisto");
+    public vc0(String str, int i) {
+        boolean z = (i & 2) != 0;
+        long j = (i & 64) != 0 ? 12000L : 30000L;
+        long j2 = (i & 128) != 0 ? 40000L : 100000L;
+        boolean z2 = (i & 1024) != 0;
+        this.a = str;
+        this.b = z;
+        this.c = j;
+        this.d = j2;
+        this.e = z2;
     }
 
-    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
-    /* JADX WARN: Code duplicated, block: B:16:0x002d A[RETURN] */
-    public static boolean a(kj kjVar, int i) {
-        kjVar.getClass();
-        switch (kjVar.g.ordinal()) {
-            case 0:
-            case 3:
-            case 5:
-            case 6:
-                return false;
-            case 1:
-                if (i >= 18) {
-                    return true;
-                }
-                return false;
-            case 2:
-                List list = oj.a;
-                if (oj.rr(i) >= 21) {
-                    return true;
-                }
-                return false;
-            case 4:
-                Map map = f81.a;
-                if (f81.a(kjVar.a, i) == null) {
-                    return true;
-                }
-                return false;
-            default:
-                m40.oo();
-                return false;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (!(obj instanceof vc0)) {
+            return false;
+        }
+        vc0 vc0Var = (vc0) obj;
+        return this.a.equals(vc0Var.a) && this.b == vc0Var.b && this.c == vc0Var.c && this.d == vc0Var.d && this.e == vc0Var.e;
+    }
+
+    public final int hashCode() {
+        return Boolean.hashCode(this.e) + ((((((Long.hashCode(this.d) + vj0.h(this.c, (((((((((Boolean.hashCode(this.b) + (this.a.hashCode() * 31)) * 31) + 6000) * 31) + 4) * 31) + 25) * 31) + 40) * 31, 31)) * 31) + 500) * 31) + 5) * 31);
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("EngineProfile(engineId=");
+        sb.append(this.a);
+        sb.append(", nodeLimitHonored=");
+        sb.append(this.b);
+        sb.append(", minNodes=6000, stableUpdates=4, bandCp=25, dropCp=40, baseNodes=");
+        sb.append(this.c);
+        sb.append(", capNodes=");
+        sb.append(this.d);
+        sb.append(", capMs=500, hintUpdates=5, stability=");
+        return ty1.qq(sb, this.e, ")");
     }
 }

@@ -1,341 +1,220 @@
 .class public final Lrv1;
-.super La0;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Ljava/io/Serializable;
-
-
-# static fields
-.field public static final d:Lrv1;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final c:Lu01;
+.field public a:J
 
+.field public b:J
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Lrv1;
-
-    .line 2
-    .line 3
-    sget-object v1, Lu01;->pp:Lu01;
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Lrv1;-><init>(Lu01;)V
-
-    .line 6
-    .line 7
-    .line 8
-    sput-object v0, Lrv1;->d:Lrv1;
-
-    .line 9
-    .line 10
-    return-void
-.end method
-
-.method public constructor <init>()V
-    .locals 1
-
-    .line 1
-    new-instance v0, Lu01;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Lu01;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-direct {p0}, Ljava/util/AbstractSet;-><init>()V
-
-    .line 7
-    .line 8
-    .line 9
-    iput-object v0, p0, Lrv1;->c:Lu01;
-
-    .line 10
-    .line 11
-    return-void
-.end method
-
-.method public constructor <init>(Lu01;)V
-    .locals 0
-
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 12
-    invoke-direct {p0}, Ljava/util/AbstractSet;-><init>()V
-
-    .line 13
-    iput-object p1, p0, Lrv1;->c:Lu01;
-
-    return-void
-.end method
+.field public c:J
 
 
 # virtual methods
-.method public final add(Ljava/lang/Object;)Z
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lrv1;->c:Lu01;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1}, Lu01;->a(Ljava/lang/Object;)I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    if-ltz p0, :cond_0
-
-    .line 8
-    .line 9
-    const/4 p0, 0x1
-
-    .line 10
-    return p0
-
-    .line 11
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 12
-    return p0
-.end method
-
-.method public final addAll(Ljava/util/Collection;)Z
-    .locals 1
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object v0, p0, Lrv1;->c:Lu01;
-
-    .line 5
-    .line 6
-    invoke-virtual {v0}, Lu01;->c()V
-
-    .line 7
-    .line 8
-    .line 9
-    invoke-super {p0, p1}, Ljava/util/AbstractCollection;->addAll(Ljava/util/Collection;)Z
-
-    .line 10
-    .line 11
-    .line 12
-    move-result p0
-
-    .line 13
-    return p0
-.end method
-
-.method public final b()I
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lrv1;->c:Lu01;
-
-    .line 2
-    .line 3
-    iget p0, p0, Lu01;->kk:I
-
-    .line 4
-    .line 5
-    return p0
-.end method
-
-.method public final clear()V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lrv1;->c:Lu01;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Lu01;->clear()V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final contains(Ljava/lang/Object;)Z
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lrv1;->c:Lu01;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1}, Lu01;->containsKey(Ljava/lang/Object;)Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    return p0
-.end method
-
-.method public final isEmpty()Z
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lrv1;->c:Lu01;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Lu01;->isEmpty()Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    return p0
-.end method
-
-.method public final iterator()Ljava/util/Iterator;
+.method public final declared-synchronized a(JJJ)V
     .locals 2
 
     .line 1
-    iget-object p0, p0, Lrv1;->c:Lu01;
+    monitor-enter p0
 
     .line 2
-    .line 3
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    const-wide/16 v0, 0x0
 
+    .line 3
     .line 4
+    cmp-long v0, p1, v0
+
     .line 5
     .line 6
-    new-instance v0, Lr01;
+    if-gtz v0, :cond_0
 
     .line 7
     .line 8
-    const/4 v1, 0x1
+    monitor-exit p0
 
     .line 9
-    invoke-direct {v0, p0, v1}, Lr01;-><init>(Lu01;B)V
+    return-void
 
     .line 10
-    .line 11
-    .line 12
-    return-object v0
-.end method
-
-.method public final remove(Ljava/lang/Object;)Z
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lrv1;->c:Lu01;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Lu01;->c()V
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-virtual {p0, p1}, Lu01;->g(Ljava/lang/Object;)I
-
-    .line 7
-    .line 8
-    .line 9
-    move-result p1
-
-    .line 10
-    if-gez p1, :cond_0
+    :cond_0
+    sub-long/2addr p1, p3
 
     .line 11
-    .line 12
-    const/4 p0, 0x0
+    :try_start_0
+    iput-wide p1, p0, Lrv1;->a:J
 
+    .line 12
     .line 13
-    return p0
+    iput-wide p3, p0, Lrv1;->b:J
 
     .line 14
-    :cond_0
-    invoke-virtual {p0, p1}, Lu01;->kk(I)V
-
     .line 15
+    iput-wide p5, p0, Lrv1;->c:J
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
     .line 16
     .line 17
-    const/4 p0, 0x1
+    monitor-exit p0
 
     .line 18
-    return p0
+    return-void
+
+    .line 19
+    :goto_0
+    :try_start_1
+    monitor-exit p0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 20
+    throw p1
+
+    .line 21
+    :catchall_0
+    move-exception p1
+
+    .line 22
+    goto :goto_0
 .end method
 
-.method public final removeAll(Ljava/util/Collection;)Z
-    .locals 1
+.method public final declared-synchronized b(JJ)J
+    .locals 5
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    monitor-enter p0
 
     .line 2
+    :try_start_0
+    iget-wide v0, p0, Lrv1;->b:J
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
     .line 3
     .line 4
-    iget-object v0, p0, Lrv1;->c:Lu01;
+    const-wide/16 v2, 0x0
 
     .line 5
     .line 6
-    invoke-virtual {v0}, Lu01;->c()V
+    cmp-long v4, v0, v2
 
     .line 7
     .line 8
-    .line 9
-    invoke-super {p0, p1}, Ljava/util/AbstractCollection;->removeAll(Ljava/util/Collection;)Z
+    if-nez v4, :cond_0
 
+    .line 9
     .line 10
+    monitor-exit p0
+
     .line 11
+    return-wide v2
+
     .line 12
-    move-result p0
+    :cond_0
+    sub-long/2addr p1, v0
 
     .line 13
-    return p0
-.end method
+    :try_start_1
+    iget-wide v0, p0, Lrv1;->c:J
 
-.method public final retainAll(Ljava/util/Collection;)Z
-    .locals 1
+    .line 14
+    .line 15
+    sub-long/2addr p3, v0
 
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    .line 16
+    sub-long/2addr p1, p3
 
-    .line 2
-    .line 3
-    .line 4
-    iget-object v0, p0, Lrv1;->c:Lu01;
+    .line 17
+    invoke-static {p1, p2}, Ljava/lang/Math;->abs(J)J
 
-    .line 5
-    .line 6
-    invoke-virtual {v0}, Lu01;->c()V
+    .line 18
+    .line 19
+    .line 20
+    move-result-wide p1
 
-    .line 7
-    .line 8
-    .line 9
-    invoke-super {p0, p1}, Ljava/util/AbstractCollection;->retainAll(Ljava/util/Collection;)Z
+    .line 21
+    const-wide/32 p3, 0xea60
 
-    .line 10
-    .line 11
-    .line 12
-    move-result p0
+    .line 22
+    .line 23
+    .line 24
+    cmp-long p1, p1, p3
 
-    .line 13
-    return p0
+    .line 25
+    .line 26
+    if-lez p1, :cond_1
+
+    .line 27
+    .line 28
+    iput-wide v2, p0, Lrv1;->a:J
+
+    .line 29
+    .line 30
+    iput-wide v2, p0, Lrv1;->b:J
+
+    .line 31
+    .line 32
+    iput-wide v2, p0, Lrv1;->c:J
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 33
+    .line 34
+    monitor-exit p0
+
+    .line 35
+    return-wide v2
+
+    .line 36
+    :cond_1
+    :try_start_2
+    iget-wide p1, p0, Lrv1;->a:J
+
+    .line 37
+    .line 38
+    invoke-static {p1, p2}, Ljava/lang/Math;->abs(J)J
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-wide p1
+
+    .line 42
+    cmp-long p1, p1, p3
+
+    .line 43
+    .line 44
+    if-ltz p1, :cond_2
+
+    .line 45
+    .line 46
+    iget-wide v2, p0, Lrv1;->a:J
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+
+    .line 47
+    .line 48
+    :cond_2
+    monitor-exit p0
+
+    .line 49
+    return-wide v2
+
+    .line 50
+    :goto_0
+    :try_start_3
+    monitor-exit p0
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_0
+
+    .line 51
+    throw p1
+
+    .line 52
+    :catchall_0
+    move-exception p1
+
+    .line 53
+    goto :goto_0
 .end method

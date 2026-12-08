@@ -1,100 +1,182 @@
-.class public final Lki1;
+.class public abstract Lki1;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Lih0;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# instance fields
-.field public final synthetic a:Lmi1;
+# static fields
+.field public static final a:Ljava/lang/reflect/Method;
 
 
 # direct methods
-.method public constructor <init>(Lmi1;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 10
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-class v0, Ljava/lang/Throwable;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lki1;->a:Lmi1;
-
-    .line 5
-    .line 6
-    return-void
-.end method
-
-
-# virtual methods
-.method public final b(Ljava/lang/Object;Lt10;)Ljava/lang/Object;
-    .locals 0
-
-    .line 1
-    check-cast p1, Ljava/lang/Number;
-
-    .line 2
-    .line 3
-    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+    invoke-virtual {v0}, Ljava/lang/Class;->getMethods()[Ljava/lang/reflect/Method;
 
     .line 4
     .line 5
     .line 6
-    iget-object p0, p0, Lki1;->a:Lmi1;
+    move-result-object v1
 
     .line 7
-    .line 8
-    iget-object p1, p0, Lmi1;->c:Landroidx/core/widget/NestedScrollView;
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 8
     .line 9
     .line 10
-    invoke-virtual {p1}, Landroid/view/View;->isShown()Z
+    array-length v2, v1
 
     .line 11
+    const/4 v3, 0x0
+
     .line 12
+    move v4, v3
+
     .line 13
-    move-result p1
+    :goto_0
+    const/4 v5, 0x0
 
     .line 14
-    if-eqz p1, :cond_0
+    if-ge v4, v2, :cond_2
 
     .line 15
     .line 16
-    invoke-static {}, Lks1;->E()Ljava/time/LocalDate;
+    aget-object v6, v1, v4
 
     .line 17
     .line 18
+    invoke-virtual {v6}, Ljava/lang/reflect/Method;->getName()Ljava/lang/String;
+
     .line 19
-    move-result-object p1
-
     .line 20
-    iget-object p2, p0, Lmi1;->b:Lcom/chess/assistant/MainActivity;
-
     .line 21
+    move-result-object v7
+
     .line 22
-    invoke-static {p2, p1}, Lks1;->y(Landroid/content/Context;Ljava/time/LocalDate;)Ll40;
+    const-string v8, "addSuppressed"
 
     .line 23
     .line 24
+    invoke-static {v7, v8}, Lzq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
     .line 25
-    move-result-object p2
-
     .line 26
-    iget p2, p2, Ll40;->a:I
-
     .line 27
+    move-result v7
+
     .line 28
-    invoke-virtual {p0, p1, p2}, Lmi1;->d(Ljava/time/LocalDate;I)V
+    if-eqz v7, :cond_1
 
     .line 29
     .line 30
-    .line 31
-    :cond_0
-    sget-object p0, Lzb2;->a:Lzb2;
+    invoke-virtual {v6}, Ljava/lang/reflect/Method;->getParameterTypes()[Ljava/lang/Class;
 
+    .line 31
     .line 32
     .line 33
-    return-object p0
+    move-result-object v7
+
+    .line 34
+    invoke-virtual {v7}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 35
+    .line 36
+    .line 37
+    array-length v8, v7
+
+    .line 38
+    const/4 v9, 0x1
+
+    .line 39
+    if-ne v8, v9, :cond_0
+
+    .line 40
+    .line 41
+    aget-object v5, v7, v3
+
+    .line 42
+    .line 43
+    :cond_0
+    invoke-static {v5, v0}, Lzq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 44
+    .line 45
+    .line 46
+    move-result v5
+
+    .line 47
+    if-eqz v5, :cond_1
+
+    .line 48
+    .line 49
+    move-object v5, v6
+
+    .line 50
+    goto :goto_1
+
+    .line 51
+    :cond_1
+    add-int/lit8 v4, v4, 0x1
+
+    .line 52
+    .line 53
+    goto :goto_0
+
+    .line 54
+    :cond_2
+    :goto_1
+    sput-object v5, Lki1;->a:Ljava/lang/reflect/Method;
+
+    .line 55
+    .line 56
+    array-length v0, v1
+
+    .line 57
+    :goto_2
+    if-ge v3, v0, :cond_3
+
+    .line 58
+    .line 59
+    aget-object v2, v1, v3
+
+    .line 60
+    .line 61
+    invoke-virtual {v2}, Ljava/lang/reflect/Method;->getName()Ljava/lang/String;
+
+    .line 62
+    .line 63
+    .line 64
+    move-result-object v2
+
+    .line 65
+    const-string v4, "getSuppressed"
+
+    .line 66
+    .line 67
+    invoke-static {v2, v4}, Lzq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 68
+    .line 69
+    .line 70
+    move-result v2
+
+    .line 71
+    if-nez v2, :cond_3
+
+    .line 72
+    .line 73
+    add-int/lit8 v3, v3, 0x1
+
+    .line 74
+    .line 75
+    goto :goto_2
+
+    .line 76
+    :cond_3
+    return-void
 .end method

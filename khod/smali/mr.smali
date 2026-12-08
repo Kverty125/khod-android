@@ -1,145 +1,406 @@
-.class public final enum Lmr;
-.super Ljava/lang/Enum;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final Lmr;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# static fields
-.field public static final enum c:Lmr;
+# instance fields
+.field public final a:I
 
-.field public static final enum d:Lmr;
+.field public final b:I
 
-.field public static final enum e:Lmr;
+.field public final c:I
 
-.field public static final synthetic f:[Lmr;
+.field public final d:I
+
+.field public final e:I
+
+.field public final f:I
+
+.field public final g:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 5
+.method public constructor <init>(IIIIIII)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lmr;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const-string v1, "CLEAN"
-
     .line 4
-    .line 5
-    const/4 v2, 0x0
+    iput p1, p0, Lmr;->a:I
 
+    .line 5
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    iput p2, p0, Lmr;->b:I
 
     .line 7
     .line 8
+    iput p3, p0, Lmr;->c:I
+
     .line 9
-    sput-object v0, Lmr;->c:Lmr;
-
     .line 10
+    iput p4, p0, Lmr;->d:I
+
     .line 11
-    new-instance v1, Lmr;
-
     .line 12
+    iput p5, p0, Lmr;->e:I
+
     .line 13
-    const-string v2, "HELPED"
-
     .line 14
-    .line 15
-    const/4 v3, 0x1
+    iput p6, p0, Lmr;->f:I
 
+    .line 15
     .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    iput p7, p0, Lmr;->g:I
 
     .line 17
     .line 18
-    .line 19
-    sput-object v1, Lmr;->d:Lmr;
-
-    .line 20
-    .line 21
-    new-instance v2, Lmr;
-
-    .line 22
-    .line 23
-    const-string v3, "REVEALED"
-
-    .line 24
-    .line 25
-    const/4 v4, 0x2
-
-    .line 26
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 27
-    .line 28
-    .line 29
-    sput-object v2, Lmr;->e:Lmr;
-
-    .line 30
-    .line 31
-    filled-new-array {v0, v1, v2}, [Lmr;
-
-    .line 32
-    .line 33
-    .line 34
-    move-result-object v0
-
-    .line 35
-    sput-object v0, Lmr;->f:[Lmr;
-
-    .line 36
-    .line 37
-    invoke-static {v0}, Lr40;->qq([Ljava/lang/Enum;)Lhd0;
-
-    .line 38
-    .line 39
-    .line 40
     return-void
 .end method
 
-.method public static valueOf(Ljava/lang/String;)Lmr;
-    .locals 1
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
 
     .line 1
-    const-class v0, Lmr;
+    const/4 v0, 0x1
 
     .line 2
+    if-ne p0, p1, :cond_0
+
     .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
-
     .line 4
-    .line 5
-    .line 6
-    move-result-object p0
+    return v0
 
+    .line 5
+    :cond_0
+    instance-of v1, p1, Lmr;
+
+    .line 6
     .line 7
-    check-cast p0, Lmr;
+    const/4 v2, 0x0
 
     .line 8
+    if-nez v1, :cond_1
+
     .line 9
-    return-object p0
+    .line 10
+    return v2
+
+    .line 11
+    :cond_1
+    check-cast p1, Lmr;
+
+    .line 12
+    .line 13
+    iget v1, p0, Lmr;->a:I
+
+    .line 14
+    .line 15
+    iget v3, p1, Lmr;->a:I
+
+    .line 16
+    .line 17
+    if-eq v1, v3, :cond_2
+
+    .line 18
+    .line 19
+    return v2
+
+    .line 20
+    :cond_2
+    iget v1, p0, Lmr;->b:I
+
+    .line 21
+    .line 22
+    iget v3, p1, Lmr;->b:I
+
+    .line 23
+    .line 24
+    if-eq v1, v3, :cond_3
+
+    .line 25
+    .line 26
+    return v2
+
+    .line 27
+    :cond_3
+    iget v1, p0, Lmr;->c:I
+
+    .line 28
+    .line 29
+    iget v3, p1, Lmr;->c:I
+
+    .line 30
+    .line 31
+    if-eq v1, v3, :cond_4
+
+    .line 32
+    .line 33
+    return v2
+
+    .line 34
+    :cond_4
+    iget v1, p0, Lmr;->d:I
+
+    .line 35
+    .line 36
+    iget v3, p1, Lmr;->d:I
+
+    .line 37
+    .line 38
+    if-eq v1, v3, :cond_5
+
+    .line 39
+    .line 40
+    return v2
+
+    .line 41
+    :cond_5
+    iget v1, p0, Lmr;->e:I
+
+    .line 42
+    .line 43
+    iget v3, p1, Lmr;->e:I
+
+    .line 44
+    .line 45
+    if-eq v1, v3, :cond_6
+
+    .line 46
+    .line 47
+    return v2
+
+    .line 48
+    :cond_6
+    iget v1, p0, Lmr;->f:I
+
+    .line 49
+    .line 50
+    iget v3, p1, Lmr;->f:I
+
+    .line 51
+    .line 52
+    if-eq v1, v3, :cond_7
+
+    .line 53
+    .line 54
+    return v2
+
+    .line 55
+    :cond_7
+    iget p0, p0, Lmr;->g:I
+
+    .line 56
+    .line 57
+    iget p1, p1, Lmr;->g:I
+
+    .line 58
+    .line 59
+    if-eq p0, p1, :cond_8
+
+    .line 60
+    .line 61
+    return v2
+
+    .line 62
+    :cond_8
+    return v0
 .end method
 
-.method public static values()[Lmr;
-    .locals 1
+.method public final hashCode()I
+    .locals 3
 
     .line 1
-    sget-object v0, Lmr;->f:[Lmr;
+    iget v0, p0, Lmr;->a:I
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+    invoke-static {v0}, Ljava/lang/Integer;->hashCode(I)I
 
     .line 4
     .line 5
     .line 6
-    move-result-object v0
+    move-result v0
 
     .line 7
-    check-cast v0, [Lmr;
+    const/16 v1, 0x1f
 
     .line 8
     .line 9
-    return-object v0
+    mul-int/2addr v0, v1
+
+    .line 10
+    iget v2, p0, Lmr;->b:I
+
+    .line 11
+    .line 12
+    invoke-static {v2, v0, v1}, Lvj0;->d(III)I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v0
+
+    .line 16
+    iget v2, p0, Lmr;->c:I
+
+    .line 17
+    .line 18
+    invoke-static {v2, v0, v1}, Lvj0;->d(III)I
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v0
+
+    .line 22
+    iget v2, p0, Lmr;->d:I
+
+    .line 23
+    .line 24
+    invoke-static {v2, v0, v1}, Lvj0;->d(III)I
+
+    .line 25
+    .line 26
+    .line 27
+    move-result v0
+
+    .line 28
+    iget v2, p0, Lmr;->e:I
+
+    .line 29
+    .line 30
+    invoke-static {v2, v0, v1}, Lvj0;->d(III)I
+
+    .line 31
+    .line 32
+    .line 33
+    move-result v0
+
+    .line 34
+    iget v2, p0, Lmr;->f:I
+
+    .line 35
+    .line 36
+    invoke-static {v2, v0, v1}, Lvj0;->d(III)I
+
+    .line 37
+    .line 38
+    .line 39
+    move-result v0
+
+    .line 40
+    iget p0, p0, Lmr;->g:I
+
+    .line 41
+    .line 42
+    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
+
+    .line 43
+    .line 44
+    .line 45
+    move-result p0
+
+    .line 46
+    add-int/2addr p0, v0
+
+    .line 47
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 5
+
+    .line 1
+    const-string v0, ", ratingBefore="
+
+    .line 2
+    .line 3
+    const-string v1, ", ratingAfter="
+
+    .line 4
+    .line 5
+    const-string v2, "ChallengeOutcome(xp="
+
+    .line 6
+    .line 7
+    iget v3, p0, Lmr;->a:I
+
+    .line 8
+    .line 9
+    iget v4, p0, Lmr;->b:I
+
+    .line 10
+    .line 11
+    invoke-static {v2, v3, v0, v4, v1}, Lvj0;->rr(Ljava/lang/String;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v0
+
+    .line 15
+    const-string v1, ", levelBefore="
+
+    .line 16
+    .line 17
+    const-string v2, ", levelAfter="
+
+    .line 18
+    .line 19
+    iget v3, p0, Lmr;->c:I
+
+    .line 20
+    .line 21
+    iget v4, p0, Lmr;->d:I
+
+    .line 22
+    .line 23
+    invoke-static {v0, v3, v1, v4, v2}, Lty1;->uu(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
+
+    .line 24
+    .line 25
+    .line 26
+    const-string v1, ", totalLevelBefore="
+
+    .line 27
+    .line 28
+    const-string v2, ", totalLevelAfter="
+
+    .line 29
+    .line 30
+    iget v3, p0, Lmr;->e:I
+
+    .line 31
+    .line 32
+    iget v4, p0, Lmr;->f:I
+
+    .line 33
+    .line 34
+    invoke-static {v0, v3, v1, v4, v2}, Lty1;->uu(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
+
+    .line 35
+    .line 36
+    .line 37
+    const-string v1, ")"
+
+    .line 38
+    .line 39
+    iget p0, p0, Lmr;->g:I
+
+    .line 40
+    .line 41
+    invoke-static {v0, p0, v1}, Lvj0;->pp(Ljava/lang/StringBuilder;ILjava/lang/String;)Ljava/lang/String;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object p0
+
+    .line 45
+    return-object p0
 .end method

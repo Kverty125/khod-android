@@ -5,49 +5,73 @@ import android.animation.AnimatorListenerAdapter;
 import android.view.ViewGroup;
 import android.view.ViewPropertyAnimator;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class a50 extends AnimatorListenerAdapter {
-    public final /* synthetic */ vp1 a;
-    public final /* synthetic */ int b;
+    public final /* synthetic */ byte a = 1;
+    public final /* synthetic */ bq1 b;
     public final /* synthetic */ ViewGroup c;
-    public final /* synthetic */ int d;
-    public final /* synthetic */ ViewPropertyAnimator e;
-    public final /* synthetic */ e50 f;
+    public final /* synthetic */ ViewPropertyAnimator d;
+    public final /* synthetic */ f50 e;
 
-    public a50(e50 e50Var, vp1 vp1Var, int i, ViewGroup viewGroup, int i2, ViewPropertyAnimator viewPropertyAnimator) {
-        this.f = e50Var;
-        this.a = vp1Var;
-        this.b = i;
+    public a50(f50 f50Var, bq1 bq1Var, ViewPropertyAnimator viewPropertyAnimator, ViewGroup viewGroup) {
+        this.e = f50Var;
+        this.b = bq1Var;
+        this.d = viewPropertyAnimator;
         this.c = viewGroup;
-        this.d = i2;
-        this.e = viewPropertyAnimator;
     }
 
     @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
     public final void onAnimationCancel(Animator animator) {
-        int i = this.b;
-        ViewGroup viewGroup = this.c;
-        if (i != 0) {
-            viewGroup.setTranslationX(0.0f);
-        }
-        if (this.d != 0) {
-            viewGroup.setTranslationY(0.0f);
+        switch (this.a) {
+            case 1:
+                this.c.setAlpha(1.0f);
+                break;
+            default:
+                super.onAnimationCancel(animator);
+                break;
         }
     }
 
     @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
     public final void onAnimationEnd(Animator animator) {
-        this.e.setListener(null);
-        e50 e50Var = this.f;
-        vp1 vp1Var = this.a;
-        e50Var.c(vp1Var);
-        e50Var.pp.remove(vp1Var);
-        e50Var.ii();
+        byte b = this.a;
+        bq1 bq1Var = this.b;
+        f50 f50Var = this.e;
+        ViewPropertyAnimator viewPropertyAnimator = this.d;
+        switch (b) {
+            case 0:
+                viewPropertyAnimator.setListener(null);
+                this.c.setAlpha(1.0f);
+                f50Var.c(bq1Var);
+                f50Var.qq.remove(bq1Var);
+                f50Var.ii();
+                break;
+            default:
+                viewPropertyAnimator.setListener(null);
+                f50Var.c(bq1Var);
+                f50Var.oo.remove(bq1Var);
+                f50Var.ii();
+                break;
+        }
     }
 
     @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
     public final void onAnimationStart(Animator animator) {
-        this.f.getClass();
+        switch (this.a) {
+            case 0:
+                this.e.getClass();
+                break;
+            default:
+                this.e.getClass();
+                break;
+        }
+    }
+
+    public a50(f50 f50Var, bq1 bq1Var, ViewGroup viewGroup, ViewPropertyAnimator viewPropertyAnimator) {
+        this.e = f50Var;
+        this.b = bq1Var;
+        this.c = viewGroup;
+        this.d = viewPropertyAnimator;
     }
 }

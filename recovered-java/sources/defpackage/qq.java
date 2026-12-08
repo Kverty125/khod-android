@@ -1,14 +1,14 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class qq implements Runnable {
-    public final tv1 c;
-    public final pv0 d;
+    public final aw1 c;
+    public final sv0 d;
 
-    public qq(tv1 tv1Var, pv0 pv0Var) {
-        this.c = tv1Var;
-        this.d = pv0Var;
+    public qq(aw1 aw1Var, sv0 sv0Var) {
+        this.c = aw1Var;
+        this.d = sv0Var;
     }
 
     @Override // java.lang.Runnable

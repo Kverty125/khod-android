@@ -24,53 +24,53 @@ import android.view.ViewParent;
 import android.view.WindowInsets;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import com.aero.khod.R;
-import defpackage.aa0;
-import defpackage.c20;
-import defpackage.c60;
-import defpackage.co1;
-import defpackage.dc;
-import defpackage.de2;
-import defpackage.df2;
+import defpackage.ah2;
+import defpackage.ba0;
+import defpackage.d20;
+import defpackage.d60;
 import defpackage.e3;
-import defpackage.ee2;
-import defpackage.f20;
-import defpackage.fy1;
-import defpackage.gg2;
-import defpackage.k21;
-import defpackage.km2;
-import defpackage.le2;
-import defpackage.m21;
-import defpackage.m40;
-import defpackage.mq0;
-import defpackage.ne2;
-import defpackage.oi;
-import defpackage.oo2;
-import defpackage.pi;
-import defpackage.q11;
+import defpackage.en2;
+import defpackage.fc;
+import defpackage.ff2;
+import defpackage.g20;
+import defpackage.hf2;
+import defpackage.io1;
+import defpackage.ip2;
+import defpackage.n40;
+import defpackage.nq0;
+import defpackage.o21;
+import defpackage.q21;
 import defpackage.qi;
-import defpackage.qw1;
-import defpackage.r9;
+import defpackage.rh2;
 import defpackage.ri;
 import defpackage.si;
 import defpackage.so;
-import defpackage.tf0;
+import defpackage.t9;
 import defpackage.ti;
+import defpackage.ty1;
 import defpackage.u11;
-import defpackage.uj0;
-import defpackage.w3;
-import defpackage.xg;
-import defpackage.xg2;
+import defpackage.uf0;
+import defpackage.ui;
+import defpackage.vi;
+import defpackage.vj0;
+import defpackage.ww1;
+import defpackage.x3;
+import defpackage.xe2;
+import defpackage.xf2;
+import defpackage.y11;
+import defpackage.ye2;
+import defpackage.zg;
 import java.lang.ref.WeakReference;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.WeakHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
+public class BottomSheetBehavior<V extends View> extends d20 implements u11 {
     public final int a;
     public boolean a0;
-    public final ti a1;
+    public final vi a1;
     public final ValueAnimator a2;
     public final int a3;
     public boolean b;
@@ -89,7 +89,7 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
     public final boolean d2;
     public int d3;
     public final boolean e;
-    public ne2 e0;
+    public hf2 e0;
     public boolean e1;
     public int e2;
     public boolean e3;
@@ -104,7 +104,7 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
     public final ArrayList g2;
     public VelocityTracker g3;
     public int h;
-    public u11 h0;
+    public y11 h0;
     public int h1;
     public int h2;
     public WeakReference h3;
@@ -115,8 +115,8 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
     public final int ii;
     public final SparseIntArray j0;
     public final Rect j1;
-    public final qi j2;
-    public final m21 jj;
+    public final si j2;
+    public final q21 jj;
     public final ColorStateList kk;
     public final int ll;
     public int mm;
@@ -132,7 +132,7 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
     public int ww;
     public int xx;
     public final boolean yy;
-    public final qw1 zz;
+    public final ww1 zz;
 
     public BottomSheetBehavior(Context context, AttributeSet attributeSet) {
         int i;
@@ -141,7 +141,7 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
         this.b = true;
         this.ll = -1;
         this.mm = -1;
-        this.a1 = new ti(this);
+        this.a1 = new vi(this);
         this.b2 = 0.5f;
         this.c0 = -1.0f;
         this.c3 = true;
@@ -156,21 +156,21 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
         this.i3 = new SparseIntArray();
         this.j0 = new SparseIntArray();
         this.j1 = new Rect();
-        this.j2 = new qi(this, b);
+        this.j2 = new si(this, b);
         this.ii = context.getResources().getDimensionPixelSize(R.dimen.mtrl_min_touch_target_size);
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, co1.a);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, io1.a);
         if (typedArrayObtainStyledAttributes.hasValue(3)) {
-            this.kk = km2.ll(context, typedArrayObtainStyledAttributes, 3);
+            this.kk = en2.ll(context, typedArrayObtainStyledAttributes, 3);
         }
         if (typedArrayObtainStyledAttributes.hasValue(24)) {
-            this.zz = qw1.e(context, attributeSet, R.attr.bottomSheetStyle, R.style.Widget_Design_BottomSheet_Modal).a();
+            this.zz = ww1.e(context, attributeSet, R.attr.bottomSheetStyle, R.style.Widget_Design_BottomSheet_Modal).a();
         }
-        qw1 qw1Var = this.zz;
-        if (qw1Var != null) {
-            m21 m21Var = new m21(qw1Var);
-            this.jj = m21Var;
-            m21Var.d.b = new aa0(context);
-            m21Var.qq();
+        ww1 ww1Var = this.zz;
+        if (ww1Var != null) {
+            q21 q21Var = new q21(ww1Var);
+            this.jj = q21Var;
+            q21Var.d.b = new ba0(context);
+            q21Var.qq();
             ColorStateList colorStateList = this.kk;
             if (colorStateList != null) {
                 this.jj.ll(colorStateList);
@@ -183,7 +183,7 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
         ValueAnimator valueAnimatorOfFloat = ValueAnimator.ofFloat(xx(), 1.0f);
         this.a2 = valueAnimatorOfFloat;
         valueAnimatorOfFloat.setDuration(500L);
-        this.a2.addUpdateListener(new pi(this, b));
+        this.a2.addUpdateListener(new ri(this, b));
         this.c0 = typedArrayObtainStyledAttributes.getDimension(2, -1.0f);
         if (typedArrayObtainStyledAttributes.hasValue(0)) {
             this.ll = typedArrayObtainStyledAttributes.getDimensionPixelSize(0, -1);
@@ -215,7 +215,7 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
         this.a = typedArrayObtainStyledAttributes.getInt(13, 0);
         float f = typedArrayObtainStyledAttributes.getFloat(9, 0.5f);
         if (f <= 0.0f || f >= 1.0f) {
-            m40.qq("ratio must be a float value between 0 and 1");
+            n40.qq("ratio must be a float value between 0 and 1");
             throw null;
         }
         this.b2 = f;
@@ -226,7 +226,7 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
         if (typedValuePeekValue2 == null || typedValuePeekValue2.type != 16) {
             int dimensionPixelOffset = typedArrayObtainStyledAttributes.getDimensionPixelOffset(7, 0);
             if (dimensionPixelOffset < 0) {
-                m40.qq("offset must be greater than or equal to 0");
+                n40.qq("offset must be greater than or equal to 0");
                 throw null;
             }
             this.a3 = dimensionPixelOffset;
@@ -234,7 +234,7 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
         } else {
             int i2 = typedValuePeekValue2.data;
             if (i2 < 0) {
-                m40.qq("offset must be greater than or equal to 0");
+                n40.qq("offset must be greater than or equal to 0");
                 throw null;
             }
             this.a3 = i2;
@@ -278,15 +278,15 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
 
     public static BottomSheetBehavior a1(View view) {
         ViewGroup.LayoutParams layoutParams = view.getLayoutParams();
-        if (!(layoutParams instanceof f20)) {
-            m40.qq("The view is not a child of CoordinatorLayout");
+        if (!(layoutParams instanceof g20)) {
+            n40.qq("The view is not a child of CoordinatorLayout");
             return null;
         }
-        c20 c20Var = ((f20) layoutParams).a;
-        if (c20Var instanceof BottomSheetBehavior) {
-            return (BottomSheetBehavior) c20Var;
+        d20 d20Var = ((g20) layoutParams).a;
+        if (d20Var instanceof BottomSheetBehavior) {
+            return (BottomSheetBehavior) d20Var;
         }
-        m40.qq("The view is not associated with BottomSheetBehavior");
+        n40.qq("The view is not associated with BottomSheetBehavior");
         return null;
     }
 
@@ -306,32 +306,32 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
         return View.MeasureSpec.makeMeasureSpec(i3, Integer.MIN_VALUE);
     }
 
-    @Override // defpackage.q11
+    @Override // defpackage.u11
     public final void a() {
-        u11 u11Var = this.h0;
-        if (u11Var == null) {
+        y11 y11Var = this.h0;
+        if (y11Var == null) {
             return;
         }
-        int i = u11Var.d;
-        int i2 = u11Var.c;
-        dc dcVar = u11Var.f;
-        u11Var.f = null;
-        if (dcVar != null) {
-            float f = dcVar.c;
+        int i = y11Var.d;
+        int i2 = y11Var.c;
+        fc fcVar = y11Var.f;
+        y11Var.f = null;
+        if (fcVar != null) {
+            float f = fcVar.c;
             if (Build.VERSION.SDK_INT >= 34) {
                 if (!this.c1) {
-                    AnimatorSet animatorSetA = u11Var.a();
-                    animatorSetA.setDuration(w3.b(i2, i, f));
+                    AnimatorSet animatorSetA = y11Var.a();
+                    animatorSetA.setDuration(x3.b(i2, i, f));
                     animatorSetA.start();
                     c2(4);
                     return;
                 }
                 so soVar = new so(this, (byte) 2);
-                View view = u11Var.b;
+                View view = y11Var.b;
                 ObjectAnimator objectAnimatorOfFloat = ObjectAnimator.ofFloat(view, (Property<View, Float>) View.TRANSLATION_Y, view.getScaleY() * view.getHeight());
-                objectAnimatorOfFloat.setInterpolator(new tf0((byte) 1));
-                objectAnimatorOfFloat.setDuration(w3.b(i2, i, f));
-                objectAnimatorOfFloat.addListener(new so(u11Var, (byte) 4));
+                objectAnimatorOfFloat.setInterpolator(new uf0((byte) 1));
+                objectAnimatorOfFloat.setDuration(x3.b(i2, i, f));
+                objectAnimatorOfFloat.addListener(new so(y11Var, (byte) 4));
                 objectAnimatorOfFloat.addListener(soVar);
                 objectAnimatorOfFloat.start();
                 return;
@@ -347,16 +347,16 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
         return Math.max(this.a3, this.ss ? 0 : this.xx);
     }
 
-    @Override // defpackage.q11
-    public final void b(dc dcVar) {
-        u11 u11Var = this.h0;
-        if (u11Var != null) {
-            dc dcVar2 = u11Var.f;
-            u11Var.f = dcVar;
-            if (dcVar2 == null) {
+    @Override // defpackage.u11
+    public final void b(fc fcVar) {
+        y11 y11Var = this.h0;
+        if (y11Var != null) {
+            fc fcVar2 = y11Var.f;
+            y11Var.f = fcVar;
+            if (fcVar2 == null) {
                 return;
             }
-            u11Var.b(dcVar.c);
+            y11Var.b(fcVar.c);
         }
     }
 
@@ -373,7 +373,7 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
         if (i == 6) {
             return this.b1;
         }
-        m40.qq(uj0.nn("Invalid state to get top offset: ", i));
+        n40.qq(vj0.nn("Invalid state to get top offset: ", i));
         return 0;
     }
 
@@ -416,13 +416,13 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
         }
     }
 
-    @Override // defpackage.q11
-    public final void c(dc dcVar) {
-        u11 u11Var = this.h0;
-        if (u11Var == null) {
+    @Override // defpackage.u11
+    public final void c(fc fcVar) {
+        y11 y11Var = this.h0;
+        if (y11Var == null) {
             return;
         }
-        u11Var.f = dcVar;
+        y11Var.f = fcVar;
     }
 
     public final void c0(boolean z) {
@@ -455,7 +455,7 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
 
     public final void c2(int i) {
         if (i == 1 || i == 2) {
-            throw new IllegalArgumentException(fy1.pp(new StringBuilder("STATE_"), i == 1 ? "DRAGGING" : "SETTLING", " should not be set externally."));
+            throw new IllegalArgumentException(ty1.pp(new StringBuilder("STATE_"), i == 1 ? "DRAGGING" : "SETTLING", " should not be set externally."));
         }
         if (this.c1 || i != 5) {
             int i2 = (i == 6 && this.b && b0(i) <= this.b0) ? 3 : i;
@@ -465,12 +465,12 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
                 return;
             }
             View view = (View) this.g0.get();
-            oi oiVar = new oi(this, view, i2);
+            qi qiVar = new qi(this, view, i2);
             ViewParent parent = view.getParent();
             if (parent != null && parent.isLayoutRequested() && view.isAttachedToWindow()) {
-                view.post(oiVar);
+                view.post(qiVar);
             } else {
-                oiVar.run();
+                qiVar.run();
             }
         }
     }
@@ -498,23 +498,23 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
                 d2();
                 return;
             } else {
-                ((ri) arrayList.get(i2)).c(view, i);
+                ((ti) arrayList.get(i2)).c(view, i);
                 i2++;
             }
         }
     }
 
-    @Override // defpackage.q11
+    @Override // defpackage.u11
     public final void d() {
-        u11 u11Var = this.h0;
-        if (u11Var != null) {
-            dc dcVar = u11Var.f;
-            u11Var.f = null;
-            if (dcVar == null) {
+        y11 y11Var = this.h0;
+        if (y11Var != null) {
+            fc fcVar = y11Var.f;
+            y11Var.f = null;
+            if (fcVar == null) {
                 return;
             }
-            AnimatorSet animatorSetA = u11Var.a();
-            animatorSetA.setDuration(u11Var.e);
+            AnimatorSet animatorSetA = y11Var.a();
+            animatorSetA.setDuration(y11Var.e);
             animatorSetA.start();
         }
     }
@@ -530,21 +530,21 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:15:0x0030, code lost:
-
+    
         if (r3 != false) goto L16;
      */
     /* JADX WARN: Code restructure failed: missing block: B:16:0x0032, code lost:
-
+    
         c3(2);
         d3(r4, true);
         r2.a1.a(r4);
      */
     /* JADX WARN: Code restructure failed: missing block: B:17:0x003f, code lost:
-
+    
         return;
      */
     /* JADX WARN: Code restructure failed: missing block: B:6:0x0012, code lost:
-
+    
         if (r1.nn(r3.getLeft(), r0) != false) goto L16;
      */
     /*
@@ -555,7 +555,7 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
         /*
             r2 = this;
             int r0 = r2.b0(r4)
-            ne2 r1 = r2.e0
+            hf2 r1 = r2.e0
             if (r1 == 0) goto L40
             if (r5 == 0) goto L15
             int r3 = r3.getLeft()
@@ -583,7 +583,7 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
             r2.c3(r3)
             r3 = 1
             r2.d3(r4, r3)
-            ti r2 = r2.a1
+            vi r2 = r2.a1
             r2.a(r4)
             return
         L40:
@@ -599,31 +599,31 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
         if (weakReference == null || (view = (View) weakReference.get()) == null) {
             return;
         }
-        le2.ll(view, 1048576);
-        le2.jj(view, 0);
-        le2.ll(view, 524288);
-        le2.jj(view, 0);
-        le2.ll(view, 262144);
-        le2.jj(view, 0);
+        ff2.ll(view, 1048576);
+        ff2.jj(view, 0);
+        ff2.ll(view, 524288);
+        ff2.jj(view, 0);
+        ff2.ll(view, 262144);
+        ff2.jj(view, 0);
         SparseIntArray sparseIntArray = this.i3;
         int i = sparseIntArray.get(0, -1);
         if (i != -1) {
-            le2.ll(view, i);
-            le2.jj(view, 0);
+            ff2.ll(view, i);
+            ff2.jj(view, 0);
             sparseIntArray.delete(0);
         }
         SparseIntArray sparseIntArray2 = this.i2;
         int i2 = sparseIntArray2.get(0, -1);
         if (i2 != -1) {
-            le2.ll(view, i2);
-            le2.jj(view, 0);
+            ff2.ll(view, i2);
+            ff2.jj(view, 0);
             sparseIntArray2.delete(0);
         }
         SparseIntArray sparseIntArray3 = this.j0;
         int i3 = sparseIntArray3.get(0, -1);
         if (i3 != -1) {
-            le2.ll(view, i3);
-            le2.jj(view, 0);
+            ff2.ll(view, i3);
+            ff2.jj(view, 0);
             sparseIntArray3.delete(0);
         }
         if (!this.b && this.d3 != 6) {
@@ -632,7 +632,7 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
         if (this.c1) {
             int i4 = 5;
             if (this.d3 != 5) {
-                le2.mm(view, e3.h, new oo2(i4, this));
+                ff2.mm(view, e3.h, new ip2(i4, this));
             }
         }
         int i5 = this.d3;
@@ -654,10 +654,10 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
     }
 
     public final void d3(int i, boolean z) {
-        m21 m21Var;
+        q21 q21Var;
         if (i != 2) {
             boolean z2 = this.d3 == 3 && (this.yy || b1());
-            if (this.a0 == z2 || (m21Var = this.jj) == null) {
+            if (this.a0 == z2 || (q21Var = this.jj) == null) {
                 return;
             }
             this.a0 = z2;
@@ -667,7 +667,7 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
                     valueAnimator.reverse();
                     return;
                 } else {
-                    valueAnimator.setFloatValues(m21Var.d.ii, z2 ? xx() : 1.0f);
+                    valueAnimator.setFloatValues(q21Var.d.ii, z2 ? xx() : 1.0f);
                     valueAnimator.start();
                     return;
                 }
@@ -676,12 +676,12 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
                 valueAnimator.cancel();
             }
             float fXx = this.a0 ? xx() : 1.0f;
-            k21 k21Var = m21Var.d;
-            if (k21Var.ii != fXx) {
-                k21Var.ii = fXx;
-                m21Var.h = true;
-                m21Var.ii = true;
-                m21Var.invalidateSelf();
+            o21 o21Var = q21Var.d;
+            if (o21Var.ii != fXx) {
+                o21Var.ii = fXx;
+                q21Var.h = true;
+                q21Var.ii = true;
+                q21Var.invalidateSelf();
             }
         }
     }
@@ -725,14 +725,14 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
         }
     }
 
-    @Override // defpackage.c20
-    public final void g(f20 f20Var) {
+    @Override // defpackage.d20
+    public final void g(g20 g20Var) {
         this.g0 = null;
         this.e0 = null;
         this.h0 = null;
     }
 
-    @Override // defpackage.c20
+    @Override // defpackage.d20
     public final void ii() {
         this.g0 = null;
         this.e0 = null;
@@ -740,10 +740,10 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
     }
 
     /* JADX WARN: Code duplicated, block: B:74:0x011d  */
-    @Override // defpackage.c20
+    @Override // defpackage.d20
     public final boolean jj(CoordinatorLayout coordinatorLayout, View view, MotionEvent motionEvent) {
         int i;
-        ne2 ne2Var;
+        hf2 hf2Var;
         if (!view.isShown() || !this.c3) {
             this.e1 = true;
             return false;
@@ -804,7 +804,7 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
                 return false;
             }
         }
-        if (this.e1 || (ne2Var = this.e0) == null || !ne2Var.oo(motionEvent)) {
+        if (this.e1 || (hf2Var = this.e0) == null || !hf2Var.oo(motionEvent)) {
             if (actionMasked == 2) {
                 int size2 = arrayList.size();
                 int i3 = 0;
@@ -842,7 +842,7 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
         return true;
     }
 
-    @Override // defpackage.c20
+    @Override // defpackage.d20
     public final boolean kk(CoordinatorLayout coordinatorLayout, View view, int i) {
         if (coordinatorLayout.getFitsSystemWindows() && !view.getFitsSystemWindows()) {
             view.setFitsSystemWindows(true);
@@ -852,41 +852,41 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
             this.h = coordinatorLayout.getResources().getDimensionPixelSize(R.dimen.design_bottom_sheet_peek_height_min);
             boolean z = (Build.VERSION.SDK_INT < 29 || this.oo || this.g) ? false : true;
             if (this.pp || this.qq || this.rr || this.tt || this.uu || this.vv || z) {
-                r9 r9Var = new r9(this, z);
+                t9 t9Var = new t9(this, z);
                 int paddingStart = view.getPaddingStart();
                 view.getPaddingTop();
                 int paddingEnd = view.getPaddingEnd();
                 int paddingBottom = view.getPaddingBottom();
-                xg xgVar = new xg();
-                xgVar.a = paddingStart;
-                xgVar.b = paddingEnd;
-                xgVar.c = paddingBottom;
-                c60 c60Var = new c60(r9Var, xgVar);
-                WeakHashMap weakHashMap = le2.a;
-                de2.ii(view, c60Var);
+                zg zgVar = new zg();
+                zgVar.a = paddingStart;
+                zgVar.b = paddingEnd;
+                zgVar.c = paddingBottom;
+                d60 d60Var = new d60(t9Var, zgVar);
+                WeakHashMap weakHashMap = ff2.a;
+                xe2.ii(view, d60Var);
                 if (view.isAttachedToWindow()) {
                     view.requestApplyInsets();
                 } else {
-                    view.addOnAttachStateChangeListener(new df2());
+                    view.addOnAttachStateChangeListener(new xf2());
                 }
             }
-            mq0 mq0Var = new mq0(view);
-            WeakHashMap weakHashMap2 = le2.a;
-            gg2.a(view, mq0Var);
+            nq0 nq0Var = new nq0(view);
+            WeakHashMap weakHashMap2 = ff2.a;
+            ah2.a(view, nq0Var);
             this.g0 = new WeakReference(view);
-            this.h0 = new u11(view);
-            m21 m21Var = this.jj;
-            if (m21Var != null) {
-                view.setBackground(m21Var);
+            this.h0 = new y11(view);
+            q21 q21Var = this.jj;
+            if (q21Var != null) {
+                view.setBackground(q21Var);
                 float elevation = this.c0;
                 if (elevation == -1.0f) {
                     elevation = view.getElevation();
                 }
-                m21Var.kk(elevation);
+                q21Var.kk(elevation);
             } else {
                 ColorStateList colorStateList = this.kk;
                 if (colorStateList != null) {
-                    de2.f(view, colorStateList);
+                    xe2.f(view, colorStateList);
                 }
             }
             d2();
@@ -895,7 +895,7 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
             }
         }
         if (this.e0 == null) {
-            this.e0 = new ne2(coordinatorLayout.getContext(), coordinatorLayout, this.j2);
+            this.e0 = new hf2(coordinatorLayout.getContext(), coordinatorLayout, this.j2);
         }
         int top = view.getTop();
         coordinatorLayout.pp(view, i);
@@ -923,23 +923,23 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
         int i8 = this.d3;
         if (i8 == 3) {
             int iA3 = a3();
-            WeakHashMap weakHashMap3 = le2.a;
+            WeakHashMap weakHashMap3 = ff2.a;
             view.offsetTopAndBottom(iA3);
         } else if (i8 == 6) {
             int i9 = this.b1;
-            WeakHashMap weakHashMap4 = le2.a;
+            WeakHashMap weakHashMap4 = ff2.a;
             view.offsetTopAndBottom(i9);
         } else if (this.c1 && i8 == 5) {
             int i10 = this.f3;
-            WeakHashMap weakHashMap5 = le2.a;
+            WeakHashMap weakHashMap5 = ff2.a;
             view.offsetTopAndBottom(i10);
         } else if (i8 == 4) {
             int i11 = this.b3;
-            WeakHashMap weakHashMap6 = le2.a;
+            WeakHashMap weakHashMap6 = ff2.a;
             view.offsetTopAndBottom(i11);
         } else if (i8 == 1 || i8 == 2) {
             int top2 = top - view.getTop();
-            WeakHashMap weakHashMap7 = le2.a;
+            WeakHashMap weakHashMap7 = ff2.a;
             view.offsetTopAndBottom(top2);
         }
         d3(this.d3, false);
@@ -955,19 +955,19 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
             if (i2 >= arrayList2.size()) {
                 return true;
             }
-            ((ri) arrayList2.get(i2)).a(view);
+            ((ti) arrayList2.get(i2)).a(view);
             i2++;
         }
     }
 
-    @Override // defpackage.c20
+    @Override // defpackage.d20
     public final boolean ll(CoordinatorLayout coordinatorLayout, View view, int i, int i2, int i3) {
         ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) view.getLayoutParams();
         view.measure(a2(i, coordinatorLayout.getPaddingRight() + coordinatorLayout.getPaddingLeft() + marginLayoutParams.leftMargin + marginLayoutParams.rightMargin + i2, this.ll, marginLayoutParams.width), a2(i3, coordinatorLayout.getPaddingBottom() + coordinatorLayout.getPaddingTop() + marginLayoutParams.topMargin + marginLayoutParams.bottomMargin, this.mm, marginLayoutParams.height));
         return true;
     }
 
-    @Override // defpackage.c20
+    @Override // defpackage.d20
     public final boolean mm(View view) {
         ArrayList arrayList = this.g1;
         int size = arrayList.size();
@@ -985,7 +985,7 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
         return false;
     }
 
-    @Override // defpackage.c20
+    @Override // defpackage.d20
     public final void nn(View view, View view2, int i, int[] iArr, int i2) {
         boolean zB2;
         if (i2 == 1 || !(zB2 = b2(view2))) {
@@ -1003,7 +1003,7 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
             if (i3 < a3()) {
                 int iA3 = top - a3();
                 iArr[1] = iA3;
-                WeakHashMap weakHashMap = le2.a;
+                WeakHashMap weakHashMap = ff2.a;
                 view.offsetTopAndBottom(-iA3);
                 c3(3);
             } else {
@@ -1011,7 +1011,7 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
                     return;
                 }
                 iArr[1] = i;
-                WeakHashMap weakHashMap2 = le2.a;
+                WeakHashMap weakHashMap2 = ff2.a;
                 view.offsetTopAndBottom(-i);
                 c3(1);
             }
@@ -1026,7 +1026,7 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
                 if (i3 > i4 && !this.c1) {
                     int i5 = top - i4;
                     iArr[1] = i5;
-                    WeakHashMap weakHashMap3 = le2.a;
+                    WeakHashMap weakHashMap3 = ff2.a;
                     view.offsetTopAndBottom(-i5);
                     c3(4);
                 } else {
@@ -1034,7 +1034,7 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
                         return;
                     }
                     iArr[1] = i;
-                    WeakHashMap weakHashMap4 = le2.a;
+                    WeakHashMap weakHashMap4 = ff2.a;
                     view.offsetTopAndBottom(-i);
                     c3(1);
                 }
@@ -1046,11 +1046,11 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
         this.d1 = false;
     }
 
-    @Override // defpackage.c20
+    @Override // defpackage.d20
     public final void oo(CoordinatorLayout coordinatorLayout, View view, int i, int i2, int i3, int[] iArr) {
     }
 
-    @Override // defpackage.c20
+    @Override // defpackage.d20
     public final boolean pp(CoordinatorLayout coordinatorLayout, View view, Rect rect) {
         if (!this.d2 || view.isInTouchMode()) {
             return false;
@@ -1061,10 +1061,10 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
         }
         Rect rect2 = this.j1;
         if (view.getLocalVisibleRect(rect2)) {
-            WeakHashMap weakHashMap = le2.a;
-            xg2 xg2VarA = ee2.a(view);
-            if (xg2VarA != null) {
-                rect2.bottom -= xg2VarA.a.f(519).d;
+            WeakHashMap weakHashMap = ff2.a;
+            rh2 rh2VarA = ye2.a(view);
+            if (rh2VarA != null) {
+                rect2.bottom -= rh2VarA.a.f(519).d;
             }
             if (rect.top >= rect2.top && rect.bottom <= rect2.bottom) {
                 return false;
@@ -1074,25 +1074,25 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
         return true;
     }
 
-    @Override // defpackage.c20
+    @Override // defpackage.d20
     public final void qq(View view, Parcelable parcelable) {
-        si siVar = (si) parcelable;
+        ui uiVar = (ui) parcelable;
         int i = this.a;
         if (i != 0) {
             if (i == -1 || (i & 1) == 1) {
-                this.f = siVar.f;
+                this.f = uiVar.f;
             }
             if (i == -1 || (i & 2) == 2) {
-                this.b = siVar.g;
+                this.b = uiVar.g;
             }
             if (i == -1 || (i & 4) == 4) {
-                this.c1 = siVar.h;
+                this.c1 = uiVar.h;
             }
             if (i == -1 || (i & 8) == 8) {
-                this.c2 = siVar.ii;
+                this.c2 = uiVar.ii;
             }
         }
-        int i2 = siVar.e;
+        int i2 = uiVar.e;
         if (i2 == 1 || i2 == 2) {
             this.d3 = 4;
         } else {
@@ -1100,13 +1100,13 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
         }
     }
 
-    @Override // defpackage.c20
+    @Override // defpackage.d20
     public final Parcelable rr(View view) {
         AbsSavedState absSavedState = View.BaseSavedState.EMPTY_STATE;
-        return new si(this);
+        return new ui(this);
     }
 
-    @Override // defpackage.c20
+    @Override // defpackage.d20
     public final boolean ss(View view, int i, int i2) {
         this.e2 = 0;
         this.e3 = false;
@@ -1123,7 +1123,7 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
     /* JADX WARN: Code duplicated, block: B:43:0x008d  */
     /* JADX WARN: Code duplicated, block: B:45:0x00a2  */
     /* JADX WARN: Code duplicated, block: B:46:0x00a4  */
-    @Override // defpackage.c20
+    @Override // defpackage.d20
     public final void tt(View view, View view2, int i) {
         int top;
         int top2;
@@ -1203,7 +1203,7 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
         }
     }
 
-    @Override // defpackage.c20
+    @Override // defpackage.d20
     public final boolean uu(View view, MotionEvent motionEvent) {
         if (!view.isShown()) {
             return false;
@@ -1213,10 +1213,10 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
         if (i == 1 && actionMasked == 0) {
             return true;
         }
-        ne2 ne2Var = this.e0;
+        hf2 hf2Var = this.e0;
         boolean z = this.c3;
-        if (ne2Var != null && (z || i == 1)) {
-            ne2Var.ii(motionEvent);
+        if (hf2Var != null && (z || i == 1)) {
+            hf2Var.ii(motionEvent);
         }
         if (actionMasked == 0) {
             this.h1 = -1;
@@ -1236,16 +1236,16 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
         velocityTrackerObtain.addMovement(motionEvent);
         if (this.e0 != null && ((z || this.d3 == 1) && actionMasked == 2 && !this.e1)) {
             float fAbs = Math.abs(this.h2 - motionEvent.getY());
-            ne2 ne2Var2 = this.e0;
-            if (fAbs > ne2Var2.b) {
-                ne2Var2.b(view, motionEvent.getPointerId(motionEvent.getActionIndex()));
+            hf2 hf2Var2 = this.e0;
+            if (fAbs > hf2Var2.b) {
+                hf2Var2.b(view, motionEvent.getPointerId(motionEvent.getActionIndex()));
             }
         }
         return !this.e1;
     }
 
     public final int vv(View view, int i, int i2) {
-        return le2.a(view, view.getResources().getString(i), new oo2(i2, this));
+        return ff2.a(view, view.getResources().getString(i), new ip2(i2, this));
     }
 
     public final void ww() {
@@ -1265,12 +1265,12 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
         WindowInsets rootWindowInsets;
         float f;
         float f2 = 0.0f;
-        m21 m21Var = this.jj;
-        if (m21Var != null && (weakReference = this.g0) != null && weakReference.get() != null && Build.VERSION.SDK_INT >= 31) {
+        q21 q21Var = this.jj;
+        if (q21Var != null && (weakReference = this.g0) != null && weakReference.get() != null && Build.VERSION.SDK_INT >= 31) {
             View view = (View) this.g0.get();
             if (b1() && (rootWindowInsets = view.getRootWindowInsets()) != null) {
-                float[] fArr = m21Var.a3;
-                float fA = fArr != null ? fArr[3] : m21Var.d.a.c().e.a(m21Var.d());
+                float[] fArr = q21Var.a3;
+                float fA = fArr != null ? fArr[3] : q21Var.d.a.c().e.a(q21Var.d());
                 RoundedCorner roundedCorner = rootWindowInsets.getRoundedCorner(0);
                 if (roundedCorner != null) {
                     float radius = roundedCorner.getRadius();
@@ -1282,8 +1282,8 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
                 } else {
                     f = 0.0f;
                 }
-                float[] fArr2 = m21Var.a3;
-                float fA2 = fArr2 != null ? fArr2[0] : m21Var.d.a.c().f.a(m21Var.d());
+                float[] fArr2 = q21Var.a3;
+                float fA2 = fArr2 != null ? fArr2[0] : q21Var.d.a.c().f.a(q21Var.d());
                 RoundedCorner roundedCorner2 = rootWindowInsets.getRoundedCorner(1);
                 if (roundedCorner2 != null) {
                     float radius2 = roundedCorner2.getRadius();
@@ -1325,7 +1325,7 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
                 a3();
             }
             for (int i2 = 0; i2 < arrayList.size(); i2++) {
-                ((ri) arrayList.get(i2)).b(view);
+                ((ti) arrayList.get(i2)).b(view);
             }
         }
     }
@@ -1335,7 +1335,7 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
         this.b = true;
         this.ll = -1;
         this.mm = -1;
-        this.a1 = new ti(this);
+        this.a1 = new vi(this);
         this.b2 = 0.5f;
         this.c0 = -1.0f;
         this.c3 = true;
@@ -1350,6 +1350,6 @@ public class BottomSheetBehavior<V extends View> extends c20 implements q11 {
         this.i3 = new SparseIntArray();
         this.j0 = new SparseIntArray();
         this.j1 = new Rect();
-        this.j2 = new qi(this, (byte) 0);
+        this.j2 = new si(this, (byte) 0);
     }
 }

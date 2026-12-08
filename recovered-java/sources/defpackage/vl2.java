@@ -1,25 +1,42 @@
 package defpackage;
 
-import android.content.ActivityNotFoundException;
-import android.content.DialogInterface;
-import android.os.Build;
+import android.os.Process;
+import android.os.RemoteException;
+import android.text.TextUtils;
 import android.util.Log;
+import java.util.IllegalFormatException;
+import java.util.Locale;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class vl2 implements DialogInterface.OnClickListener {
-    public abstract void a();
+public final class vl2 {
+    public final String a;
 
-    @Override // android.content.DialogInterface.OnClickListener
-    public final void onClick(DialogInterface dialogInterface, int i) {
-        try {
+    public vl2(String str) {
+        this.a = vj0.oo("UID: [", Process.myUid(), "]  PID: [", Process.myPid(), "] ").concat(str);
+    }
+
+    public static String c(String str, String str2, Object... objArr) {
+        if (objArr.length > 0) {
             try {
-                a();
-            } catch (ActivityNotFoundException e) {
-                Log.e("DialogRedirect", true == Build.FINGERPRINT.contains("generic") ? "Failed to start resolution intent. This may occur when resolving Google Play services connection issues on emulators with Google APIs but not Google Play Store." : "Failed to start resolution intent.", e);
+                str2 = String.format(Locale.US, str2, objArr);
+            } catch (IllegalFormatException e) {
+                Log.e("PlayCore", "Unable to format ".concat(str2), e);
+                str2 = ty1.nn(str2, " [", TextUtils.join(", ", objArr), "]");
             }
-        } finally {
-            dialogInterface.dismiss();
+        }
+        return ty1.mm(str, " : ", str2);
+    }
+
+    public final void a(RemoteException remoteException, String str, Object... objArr) {
+        if (Log.isLoggable("PlayCore", 6)) {
+            Log.e("PlayCore", c(this.a, str, objArr), remoteException);
+        }
+    }
+
+    public final void b(String str, Object... objArr) {
+        if (Log.isLoggable("PlayCore", 4)) {
+            c(this.a, str, objArr);
         }
     }
 }

@@ -1,31 +1,76 @@
 .class public final Ln70;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Lu10;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public final a:D
+.field public f:Lff;
 
-.field public final b:Ljava/lang/Object;
+.field public g:Lav1;
+
+.field public synthetic h:Ljava/lang/Object;
+
+.field public final synthetic ii:Lcg;
+
+.field public jj:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;D)V
+.method public constructor <init>(Lcg;Lu10;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Ln70;->b:Ljava/lang/Object;
+    iput-object p1, p0, Ln70;->ii:Lcg;
 
     .line 2
     .line 3
-    iput-wide p2, p0, Ln70;->a:D
+    invoke-direct {p0, p2}, Lu10;-><init>(Lt10;)V
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final kk(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iput-object p1, p0, Ln70;->h:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    iget p1, p0, Ln70;->jj:I
+
+    .line 4
+    .line 5
+    const/high16 v0, -0x80000000
 
     .line 6
     .line 7
+    or-int/2addr p1, v0
+
     .line 8
-    return-void
+    iput p1, p0, Ln70;->jj:I
+
+    .line 9
+    .line 10
+    iget-object p1, p0, Ln70;->ii:Lcg;
+
+    .line 11
+    .line 12
+    const/4 v0, 0x0
+
+    .line 13
+    invoke-virtual {p1, v0, p0}, Lcg;->tt(Lff;Lu10;)Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p0
+
+    .line 17
+    return-object p0
 .end method

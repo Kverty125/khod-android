@@ -1,150 +1,153 @@
 package defpackage;
 
+import com.chess.assistant.ChessAccessibilityService;
 import java.util.ArrayList;
-import java.util.List;
-import java.util.Locale;
-import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class gw extends r40 {
-    public final String e;
-    public final ArrayList f;
-    public final List g;
-    public final ru0 h;
+public abstract class gw {
+    public static final mq1 a = new mq1("\\b(white|brancas|blancas|blancs|weiß|weiss|bianco|bianchi|beyaz|białe|wit|putih)\\b|бел", 0);
+    public static final mq1 b = new mq1("\\b(black|pretas|negras|noirs|schwarz|nero|neri|siyah|czarne|zwart|hitam)\\b|черн|чёрн", 0);
+    public static final mq1 c = new mq1("^(\\d+)\\.\\s*\\S+");
+    public static final mq1 d = new mq1("^\\S+\\s*\\.(\\d+)$");
 
-    public gw(String str, ArrayList arrayList, List list, ru0 ru0Var) {
+    public static boolean a(String str) {
         str.getClass();
-        this.e = str;
-        this.f = arrayList;
-        this.g = list;
-        this.h = ru0Var;
+        return str.equals("chessprince") || str.equals("gamovation") || str.equals("aifactory") || str.equals("splend") || str.equals("chessvision");
     }
 
-    @Override // defpackage.r40
-    public final yg1 c(int i) {
-        Object or1Var;
-        Object or1Var2;
-        String str = (String) ty.is(i, this.f);
-        if (str != null) {
-            try {
-                String strSubstring = str.substring(0, 2);
-                Locale locale = Locale.US;
-                locale.getClass();
-                String upperCase = strSubstring.toUpperCase(locale);
-                upperCase.getClass();
-                or1Var = py1.valueOf(upperCase);
-            } catch (Throwable th) {
-                or1Var = new or1(th);
-            }
-            if (or1Var instanceof or1) {
-                or1Var = null;
-            }
-            py1 py1Var = (py1) or1Var;
-            if (py1Var != null) {
-                try {
-                    String strSubstring2 = str.substring(2, 4);
-                    Locale locale2 = Locale.US;
-                    locale2.getClass();
-                    String upperCase2 = strSubstring2.toUpperCase(locale2);
-                    upperCase2.getClass();
-                    or1Var2 = py1.valueOf(upperCase2);
-                } catch (Throwable th2) {
-                    or1Var2 = new or1(th2);
+    public static boolean b(String str) {
+        str.getClass();
+        return a(str) || str.equals("chessforall");
+    }
+
+    public static String c(String str) {
+        str.getClass();
+        switch (str) {
+            case "chessprince":
+                return "com.jetstartgames.chess";
+            case "aifactory":
+                return "uk.co.aifactory.chessfree";
+            case "chessvision":
+                String str2 = vf1.a;
+                ChessAccessibilityService chessAccessibilityService = ChessAccessibilityService.d2;
+                String strC = qs1.c();
+                String str3 = vf1.a;
+                if (str3 == null || !str3.equals(strC) || vf1.c(str3)) {
+                    return null;
                 }
-                if (or1Var2 instanceof or1) {
-                    or1Var2 = null;
+                return str3;
+            case "splend":
+                return "com.splendapps.checkmate";
+            case "gamovation":
+                return "com.gamovation.chessclubpilot";
+            case "chessforall":
+                return "mkisly.chess";
+            default:
+                return null;
+        }
+    }
+
+    /* JADX WARN: Code duplicated, block: B:46:0x00d7  */
+    public static Character d(String str, ArrayList arrayList) {
+        Character ch;
+        str.getClass();
+        int iHashCode = str.hashCode();
+        if (iHashCode != -2072950711) {
+            if (iHashCode != -895862580) {
+                if (iHashCode == 1933210424 && str.equals("chessforall")) {
+                    Integer numE = e(arrayList, "scoresLeftView", c);
+                    Integer numE2 = e(arrayList, "scoresRightView", d);
+                    if (numE != null || numE2 != null) {
+                        if (numE2 == null) {
+                            if (numE != null && numE.intValue() == 1) {
+                                return 'b';
+                            }
+                        } else if (numE != null) {
+                            if (numE.intValue() != numE2.intValue() + 1) {
+                                if (numE.equals(numE2)) {
+                                    return 'w';
+                                }
+                            }
+                            return 'b';
+                        }
+                    }
                 }
-                py1 py1Var2 = (py1) or1Var2;
-                if (py1Var2 != null) {
-                    return new yg1(py1Var, py1Var2);
+            } else if (str.equals("splend")) {
+                return yy1.jj(arrayList);
+            }
+        } else if (str.equals("chessprince")) {
+            ArrayList arrayList2 = new ArrayList();
+            int size = arrayList.size();
+            int i = 0;
+            int i2 = 0;
+            while (i2 < size) {
+                Object obj = arrayList.get(i2);
+                i2++;
+                if (zq0.a(((dh1) obj).c, "com.jetstartgames.chess:id/textInfo")) {
+                    arrayList2.add(obj);
                 }
             }
+            ArrayList arrayList3 = new ArrayList();
+            int size2 = arrayList2.size();
+            while (i < size2) {
+                Object obj2 = arrayList2.get(i);
+                i++;
+                String str2 = (String) ((dh1) obj2).d;
+                boolean zA = a.a(str2);
+                if (zA != b.a(str2)) {
+                    Pattern patternCompile = Pattern.compile("^\\s*\\d+\\.");
+                    patternCompile.getClass();
+                    if (patternCompile.matcher(str2).find()) {
+                        ch = zA ? 'w' : 'b';
+                    } else {
+                        ch = null;
+                    }
+                } else {
+                    ch = null;
+                }
+                if (ch != null) {
+                    arrayList3.add(ch);
+                }
+            }
+            return (Character) uy.z(uy.K(uy.N(arrayList3)));
         }
         return null;
     }
 
-    @Override // defpackage.r40
-    public final String c3() {
-        List listB3;
-        Integer num;
-        int iIntValue;
-        String string = e02.K(this.e).toString();
+    public static final Integer e(ArrayList arrayList, String str, mq1 mq1Var) {
+        String str2;
+        ArrayList arrayList2 = new ArrayList();
+        int size = arrayList.size();
         int i = 0;
-        Matcher matcherRr = fy1.rr(0, "\\s+", string, string);
-        if (matcherRr.find()) {
-            ArrayList arrayList = new ArrayList(10);
-            int iF = 0;
-            do {
-                iF = fy1.f(matcherRr, string, iF, arrayList);
-            } while (matcherRr.find());
-            fy1.ss(iF, string, arrayList);
-            listB3 = arrayList;
-        } else {
-            listB3 = r40.b3(string.toString());
-        }
-        int i2 = 1;
-        boolean z = !yq0.a(ty.is(1, listB3), "b");
-        String str = (String) ty.is(5, listB3);
-        if (str != null && (num = l02.to(str)) != null && (iIntValue = num.intValue()) >= 1) {
-            i2 = iIntValue;
-        }
-        StringBuilder sb = new StringBuilder();
-        for (Object obj : this.g) {
-            int i3 = i + 1;
-            if (i < 0) {
-                uy.j0();
-                throw null;
+        int i2 = 0;
+        while (i2 < size) {
+            Object obj = arrayList.get(i2);
+            i2++;
+            if (zq0.a(((dh1) obj).c, "mkisly.chess:id/".concat(str))) {
+                arrayList2.add(obj);
             }
-            String str2 = (String) obj;
-            if (i > 0) {
-                sb.append(' ');
-            }
-            if (z) {
-                sb.append(i2);
-                sb.append('.');
-                sb.append(str2);
-            } else {
-                if (i == 0) {
-                    str2 = i2 + "..." + str2;
-                }
-                sb.append(str2);
-            }
-            if (!z) {
-                i2++;
-            }
-            z = !z;
-            i = i3;
         }
-        return sb.toString();
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+        ArrayList arrayList3 = new ArrayList();
+        int size2 = arrayList2.size();
+        int i3 = 0;
+        while (i3 < size2) {
+            Object obj2 = arrayList2.get(i3);
+            i3++;
+            bz.go(arrayList3, u02.p((CharSequence) ((dh1) obj2).d));
         }
-        if (!(obj instanceof gw)) {
-            return false;
+        ArrayList arrayList4 = new ArrayList();
+        int size3 = arrayList3.size();
+        while (i < size3) {
+            Object obj3 = arrayList3.get(i);
+            i++;
+            q11 q11VarB = mq1.b(mq1Var, u02.K((String) obj3).toString());
+            Integer num = (q11VarB == null || (str2 = (String) ((p11) q11VarB.a()).get(1)) == null) ? null : b12.to(str2);
+            if (num != null) {
+                arrayList4.add(num);
+            }
         }
-        gw gwVar = (gw) obj;
-        return yq0.a(this.e, gwVar.e) && this.f.equals(gwVar.f) && this.g.equals(gwVar.g) && this.h == gwVar.h;
-    }
-
-    public final int hashCode() {
-        return this.h.hashCode() + uj0.g(uj0.jj(this.f, this.e.hashCode() * 31, 31), 31, this.g);
-    }
-
-    public final String toString() {
-        return "ChessLine(fen=" + this.e + ", ucis=" + this.f + ", labels=" + this.g + ", kind=" + this.h + ")";
-    }
-
-    @Override // defpackage.r40
-    public final ru0 xx() {
-        return this.h;
-    }
-
-    @Override // defpackage.r40
-    public final List yy() {
-        return this.g;
+        return (Integer) uy.k(arrayList4);
     }
 }

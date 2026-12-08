@@ -1,41 +1,41 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class kk implements k20 {
-    public final l20 c;
+public abstract class kk implements l20 {
+    public final m20 c;
 
-    public kk(l20 l20Var) {
-        this.c = l20Var;
+    public kk(m20 m20Var) {
+        this.c = m20Var;
     }
 
-    @Override // defpackage.m20
-    public final Object f(Object obj, vk0 vk0Var) {
-        return vk0Var.g(obj, this);
+    @Override // defpackage.n20
+    public final Object f(Object obj, wk0 wk0Var) {
+        return wk0Var.g(obj, this);
     }
 
-    @Override // defpackage.m20
-    public final /* bridge */ m20 g(m20 m20Var) {
-        return bb2.zz(this, m20Var);
+    @Override // defpackage.n20
+    public final /* bridge */ n20 g(n20 n20Var) {
+        return sb2.zz(this, n20Var);
     }
 
-    @Override // defpackage.k20
-    public final l20 getKey() {
+    @Override // defpackage.l20
+    public final m20 getKey() {
         return this.c;
     }
 
-    @Override // defpackage.m20
-    public k20 h(l20 l20Var) {
-        l20Var.getClass();
-        if (yq0.a(getKey(), l20Var)) {
+    @Override // defpackage.n20
+    public l20 h(m20 m20Var) {
+        m20Var.getClass();
+        if (zq0.a(getKey(), m20Var)) {
             return this;
         }
         return null;
     }
 
-    @Override // defpackage.m20
-    public m20 ll(l20 l20Var) {
-        l20Var.getClass();
-        return yq0.a(getKey(), l20Var) ? gb0.c : this;
+    @Override // defpackage.n20
+    public n20 ll(m20 m20Var) {
+        m20Var.getClass();
+        return zq0.a(getKey(), m20Var) ? hb0.c : this;
     }
 }

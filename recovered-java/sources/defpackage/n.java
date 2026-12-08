@@ -2,18 +2,18 @@ package defpackage;
 
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class n {
-    public final g52 a;
+    public final w52 a;
     public final List b;
-    public final r40 c;
+    public final s40 c;
     public final boolean d;
 
-    public n(g52 g52Var, List list, r40 r40Var, boolean z) {
-        this.a = g52Var;
+    public n(w52 w52Var, List list, s40 s40Var, boolean z) {
+        this.a = w52Var;
         this.b = list;
-        this.c = r40Var;
+        this.c = s40Var;
         this.d = z;
     }
 
@@ -25,13 +25,13 @@ public final class n {
             return false;
         }
         n nVar = (n) obj;
-        return this.a == nVar.a && this.b.equals(nVar.b) && yq0.a(this.c, nVar.c) && this.d == nVar.d;
+        return this.a == nVar.a && this.b.equals(nVar.b) && zq0.a(this.c, nVar.c) && this.d == nVar.d;
     }
 
     public final int hashCode() {
-        int iG = uj0.g(this.a.hashCode() * 31, 31, this.b);
-        r40 r40Var = this.c;
-        return Boolean.hashCode(this.d) + ((iG + (r40Var == null ? 0 : r40Var.hashCode())) * 31);
+        int iG = vj0.g(this.a.hashCode() * 31, 31, this.b);
+        s40 s40Var = this.c;
+        return Boolean.hashCode(this.d) + ((iG + (s40Var == null ? 0 : s40Var.hashCode())) * 31);
     }
 
     public final String toString() {

@@ -12,19 +12,19 @@ import java.util.concurrent.locks.LockSupport;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class c0 implements pv0 {
+public abstract class c0 implements sv0 {
     public static final boolean f = Boolean.parseBoolean(System.getProperty("guava.concurrent.generate_cancellation_cause", "false"));
     public static final Logger g = Logger.getLogger(c0.class.getName());
-    public static final ho1 h;
+    public static final no1 h;
     public static final Object ii;
     public volatile Object c;
     public volatile b0 d;
     public volatile b3 e;
 
     static {
-        ho1 b2Var;
+        no1 b2Var;
         try {
             b2Var = new b1(AtomicReferenceFieldUpdater.newUpdater(b3.class, Thread.class, "a"), AtomicReferenceFieldUpdater.newUpdater(b3.class, b3.class, "b"), AtomicReferenceFieldUpdater.newUpdater(c0.class, b3.class, "e"), AtomicReferenceFieldUpdater.newUpdater(c0.class, b0.class, "d"), AtomicReferenceFieldUpdater.newUpdater(c0.class, Object.class, "c"));
             th = null;
@@ -124,7 +124,7 @@ public abstract class c0 implements pv0 {
         return obj;
     }
 
-    @Override // defpackage.pv0
+    @Override // defpackage.sv0
     public final void a(Runnable runnable, Executor executor) {
         executor.getClass();
         b0 b0Var = this.d;
@@ -198,9 +198,9 @@ public abstract class c0 implements pv0 {
             if (b3Var2 != b3Var) {
                 b3 b3Var3 = new b3();
                 while (true) {
-                    ho1 ho1Var = h;
-                    ho1Var.a0(b3Var3, b3Var2);
-                    if (ho1Var.e(this, b3Var2, b3Var3)) {
+                    no1 no1Var = h;
+                    no1Var.a0(b3Var3, b3Var2);
+                    if (no1Var.e(this, b3Var2, b3Var3)) {
                         do {
                             LockSupport.parkNanos(this, nanos);
                             if (Thread.interrupted()) {
@@ -259,7 +259,7 @@ public abstract class c0 implements pv0 {
         if (isDone()) {
             throw new TimeoutException(strConcat.concat(" but future completed as timeout expired"));
         }
-        throw new TimeoutException(fy1.mm(strConcat, " for ", string));
+        throw new TimeoutException(ty1.mm(strConcat, " for ", string));
     }
 
     public final void h(b3 b3Var) {
@@ -343,9 +343,9 @@ public abstract class c0 implements pv0 {
             if (b3Var2 != b3Var) {
                 b3 b3Var3 = new b3();
                 do {
-                    ho1 ho1Var = h;
-                    ho1Var.a0(b3Var3, b3Var2);
-                    if (ho1Var.e(this, b3Var2, b3Var3)) {
+                    no1 no1Var = h;
+                    no1Var.a0(b3Var3, b3Var2);
+                    if (no1Var.e(this, b3Var2, b3Var3)) {
                         do {
                             LockSupport.park(this);
                             if (!Thread.interrupted()) {

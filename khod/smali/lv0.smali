@@ -1,165 +1,177 @@
 .class public final Llv0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Landroid/view/View$OnTouchListener;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic c:Lmv0;
+.field public final synthetic c:B
+
+.field public final synthetic d:Lpv0;
 
 
 # direct methods
-.method public constructor <init>(Lmv0;)V
+.method public synthetic constructor <init>(Lpv0;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p2, p0, Llv0;->c:B
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Llv0;->c:Lmv0;
+    iput-object p1, p0, Llv0;->d:Lpv0;
 
+    .line 4
     .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 6
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final onTouch(Landroid/view/View;Landroid/view/MotionEvent;)Z
-    .locals 4
+.method public final run()V
+    .locals 2
 
     .line 1
-    iget-object p0, p0, Llv0;->c:Lmv0;
+    iget-byte v0, p0, Llv0;->c:B
 
     .line 2
     .line 3
-    iget-object p1, p0, Lmv0;->tt:Liv0;
+    iget-object p0, p0, Llv0;->d:Lpv0;
 
     .line 4
     .line 5
-    iget-object v0, p0, Lmv0;->xx:Landroid/os/Handler;
+    packed-switch v0, :pswitch_data_0
 
     .line 6
     .line 7
-    iget-object p0, p0, Lmv0;->a1:Ly5;
-
     .line 8
-    .line 9
-    invoke-virtual {p2}, Landroid/view/MotionEvent;->getAction()I
+    iget-object v0, p0, Lpv0;->e:Lo90;
 
+    .line 9
     .line 10
+    if-eqz v0, :cond_0
+
     .line 11
     .line 12
-    move-result v1
+    invoke-virtual {v0}, Landroid/view/View;->isAttachedToWindow()Z
 
     .line 13
-    invoke-virtual {p2}, Landroid/view/MotionEvent;->getX()F
-
     .line 14
     .line 15
+    move-result v0
+
     .line 16
-    move-result v2
+    if-eqz v0, :cond_0
 
     .line 17
-    float-to-int v2, v2
-
     .line 18
-    invoke-virtual {p2}, Landroid/view/MotionEvent;->getY()F
+    iget-object v0, p0, Lpv0;->e:Lo90;
 
     .line 19
     .line 20
+    invoke-virtual {v0}, Landroid/widget/AdapterView;->getCount()I
+
     .line 21
-    move-result p2
-
     .line 22
-    float-to-int p2, p2
-
     .line 23
-    if-nez v1, :cond_0
+    move-result v0
 
     .line 24
+    iget-object v1, p0, Lpv0;->e:Lo90;
+
     .line 25
-    if-eqz p0, :cond_0
-
     .line 26
-    .line 27
-    invoke-virtual {p0}, Landroid/widget/PopupWindow;->isShowing()Z
+    invoke-virtual {v1}, Landroid/view/ViewGroup;->getChildCount()I
 
+    .line 27
     .line 28
     .line 29
+    move-result v1
+
     .line 30
-    move-result v3
+    if-le v0, v1, :cond_0
 
     .line 31
-    if-eqz v3, :cond_0
-
     .line 32
+    iget-object v0, p0, Lpv0;->e:Lo90;
+
     .line 33
-    if-ltz v2, :cond_0
-
     .line 34
-    .line 35
-    invoke-virtual {p0}, Landroid/widget/PopupWindow;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/ViewGroup;->getChildCount()I
 
+    .line 35
     .line 36
     .line 37
+    move-result v0
+
     .line 38
-    move-result v3
+    iget v1, p0, Lpv0;->oo:I
 
     .line 39
-    if-ge v2, v3, :cond_0
-
     .line 40
+    if-gt v0, v1, :cond_0
+
     .line 41
-    if-ltz p2, :cond_0
-
     .line 42
+    iget-object v0, p0, Lpv0;->a1:Lz5;
+
     .line 43
-    invoke-virtual {p0}, Landroid/widget/PopupWindow;->getHeight()I
-
     .line 44
+    const/4 v1, 0x2
+
     .line 45
+    invoke-virtual {v0, v1}, Landroid/widget/PopupWindow;->setInputMethodMode(I)V
+
     .line 46
-    move-result p0
-
     .line 47
-    if-ge p2, p0, :cond_0
-
     .line 48
-    .line 49
-    const-wide/16 v1, 0xfa
+    invoke-virtual {p0}, Lpv0;->d()V
 
+    .line 49
     .line 50
     .line 51
-    invoke-virtual {v0, p1, v1, v2}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
+    :cond_0
+    return-void
 
     .line 52
+    :pswitch_0
+    iget-object p0, p0, Lpv0;->e:Lo90;
+
     .line 53
     .line 54
-    goto :goto_0
+    if-eqz p0, :cond_1
 
     .line 55
-    :cond_0
-    const/4 p0, 0x1
-
     .line 56
-    if-ne v1, p0, :cond_1
+    const/4 v0, 0x1
 
     .line 57
-    .line 58
-    invoke-virtual {v0, p1}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
+    invoke-virtual {p0, v0}, Lo90;->setListSelectionHidden(Z)V
 
+    .line 58
     .line 59
     .line 60
-    .line 61
-    :cond_1
-    :goto_0
-    const/4 p0, 0x0
+    invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
 
+    .line 61
     .line 62
-    return p0
+    .line 63
+    :cond_1
+    return-void
+
+    .line 64
+    nop
+
+    .line 65
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

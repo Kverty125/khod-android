@@ -1,10 +1,27 @@
 .class public final Lai2;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # static fields
-.field public static final a:Ljava/lang/String;
+.field public static final synthetic ii:I
+
+
+# instance fields
+.field public final c:Law1;
+
+.field public final d:Landroid/content/Context;
+
+.field public final e:Loi2;
+
+.field public final f:Lxv0;
+
+.field public final g:Lci2;
+
+.field public final h:Lq42;
 
 
 # direct methods
@@ -12,263 +29,168 @@
     .locals 1
 
     .line 1
-    const-string v0, "WorkerFactory"
+    const-string v0, "WorkForegroundRunnable"
 
     .line 2
     .line 3
-    invoke-static {v0}, Lxx0;->d(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0}, Lby0;->d(Ljava/lang/String;)Ljava/lang/String;
 
     .line 4
     .line 5
     .line 6
-    move-result-object v0
-
-    .line 7
-    sput-object v0, Lai2;->a:Ljava/lang/String;
-
-    .line 8
-    .line 9
     return-void
 .end method
 
-.method public static a(Landroid/content/Context;Ljava/lang/String;Landroidx/work/WorkerParameters;)Luv0;
-    .locals 6
+.method public constructor <init>(Landroid/content/Context;Loi2;Lxv0;Lci2;Lq42;)V
+    .locals 1
 
     .line 1
-    sget-object v0, Lai2;->a:Ljava/lang/String;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const/4 v1, 0x0
-
     .line 4
-    :try_start_0
-    invoke-static {p1}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+    new-instance v0, Law1;
 
     .line 5
     .line 6
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
     .line 7
-    move-result-object v2
-
     .line 8
-    const-class v3, Luv0;
-
     .line 9
-    .line 10
-    invoke-virtual {v2, v3}, Ljava/lang/Class;->asSubclass(Ljava/lang/Class;)Ljava/lang/Class;
+    iput-object v0, p0, Lai2;->c:Law1;
 
+    .line 10
     .line 11
+    iput-object p1, p0, Lai2;->d:Landroid/content/Context;
+
     .line 12
     .line 13
-    move-result-object v2
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    iput-object p2, p0, Lai2;->e:Loi2;
 
     .line 14
-    goto :goto_0
-
     .line 15
-    :catchall_0
-    move-exception v2
+    iput-object p3, p0, Lai2;->f:Lxv0;
 
     .line 16
-    invoke-static {}, Lxx0;->c()Lxx0;
-
     .line 17
+    iput-object p4, p0, Lai2;->g:Lci2;
+
     .line 18
     .line 19
-    move-result-object v3
+    iput-object p5, p0, Lai2;->h:Lq42;
 
     .line 20
-    new-instance v4, Ljava/lang/StringBuilder;
-
     .line 21
-    .line 22
-    const-string v5, "Invalid class: "
+    return-void
+.end method
 
+
+# virtual methods
+.method public final run()V
+    .locals 5
+
+    .line 1
+    iget-object v0, p0, Lai2;->h:Lq42;
+
+    .line 2
+    .line 3
+    iget-object v0, v0, Lq42;->f:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    check-cast v0, Lhr1;
+
+    .line 6
+    .line 7
+    iget-object v1, p0, Lai2;->e:Loi2;
+
+    .line 8
+    .line 9
+    iget-boolean v1, v1, Loi2;->qq:Z
+
+    .line 10
+    .line 11
+    if-eqz v1, :cond_0
+
+    .line 12
+    .line 13
+    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    .line 14
+    .line 15
+    const/16 v2, 0x1f
+
+    .line 16
+    .line 17
+    if-ge v1, v2, :cond_0
+
+    .line 18
+    .line 19
+    new-instance v1, Law1;
+
+    .line 20
+    .line 21
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    .line 22
     .line 23
     .line 24
-    invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    new-instance v2, Lub1;
 
     .line 25
     .line 26
-    .line 27
-    invoke-virtual {v4, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const/16 v3, 0xc
 
+    .line 27
     .line 28
+    invoke-direct {v2, p0, v1, v3}, Lub1;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+
     .line 29
     .line 30
-    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
     .line 31
+    invoke-virtual {v0, v2}, Lhr1;->execute(Ljava/lang/Runnable;)V
+
     .line 32
     .line 33
-    move-result-object v4
-
     .line 34
-    invoke-virtual {v3, v0, v4, v2}, Lxx0;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    new-instance v2, Ltp2;
 
     .line 35
     .line 36
-    .line 37
-    move-object v2, v1
+    const/16 v3, 0xe
 
+    .line 37
     .line 38
-    :goto_0
-    if-eqz v2, :cond_0
+    const/4 v4, 0x0
 
     .line 39
-    .line 40
-    :try_start_1
-    const-class v3, Landroid/content/Context;
+    invoke-direct {v2, p0, v1, v3, v4}, Ltp2;-><init>(Ljava/lang/Object;Ljava/lang/Object;BZ)V
 
+    .line 40
     .line 41
     .line 42
-    const-class v4, Landroidx/work/WorkerParameters;
+    invoke-virtual {v1, v2, v0}, Ltt;->a(Ljava/lang/Runnable;Ljava/util/concurrent/Executor;)V
 
     .line 43
     .line 44
-    filled-new-array {v3, v4}, [Ljava/lang/Class;
-
     .line 45
-    .line 46
-    .line 47
-    move-result-object v3
+    return-void
 
+    .line 46
+    :cond_0
+    iget-object p0, p0, Lai2;->c:Law1;
+
+    .line 47
     .line 48
-    invoke-virtual {v2, v3}, Ljava/lang/Class;->getDeclaredConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+    const/4 v0, 0x0
 
     .line 49
+    invoke-virtual {p0, v0}, Law1;->jj(Ljava/lang/Object;)Z
+
     .line 50
     .line 51
-    move-result-object v2
-
     .line 52
-    filled-new-array {p0, p2}, [Ljava/lang/Object;
-
-    .line 53
-    .line 54
-    .line 55
-    move-result-object p0
-
-    .line 56
-    invoke-virtual {v2, p0}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 57
-    .line 58
-    .line 59
-    move-result-object p0
-
-    .line 60
-    check-cast p0, Luv0;
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_1
-
-    .line 61
-    .line 62
-    goto :goto_1
-
-    .line 63
-    :catchall_1
-    move-exception p0
-
-    .line 64
-    invoke-static {}, Lxx0;->c()Lxx0;
-
-    .line 65
-    .line 66
-    .line 67
-    move-result-object p2
-
-    .line 68
-    new-instance v2, Ljava/lang/StringBuilder;
-
-    .line 69
-    .line 70
-    const-string v3, "Could not instantiate "
-
-    .line 71
-    .line 72
-    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 73
-    .line 74
-    .line 75
-    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 76
-    .line 77
-    .line 78
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 79
-    .line 80
-    .line 81
-    move-result-object v2
-
-    .line 82
-    invoke-virtual {p2, v0, v2, p0}, Lxx0;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    .line 83
-    .line 84
-    .line 85
-    :cond_0
-    move-object p0, v1
-
-    .line 86
-    :goto_1
-    if-eqz p0, :cond_1
-
-    .line 87
-    .line 88
-    iget-boolean p2, p0, Luv0;->f:Z
-
-    .line 89
-    .line 90
-    if-eqz p2, :cond_1
-
-    .line 91
-    .line 92
-    const-class p0, Lai2;
-
-    .line 93
-    .line 94
-    invoke-virtual {p0}, Ljava/lang/Class;->getName()Ljava/lang/String;
-
-    .line 95
-    .line 96
-    .line 97
-    move-result-object p0
-
-    .line 98
-    const-string p2, ") returned an instance of a ListenableWorker ("
-
-    .line 99
-    .line 100
-    const-string v0, ") which has already been invoked. createWorker() must always return a new instance of a ListenableWorker."
-
-    .line 101
-    .line 102
-    const-string v2, "WorkerFactory ("
-
-    .line 103
-    .line 104
-    invoke-static {v2, p0, p2, p1, v0}, Lfy1;->oo(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    .line 105
-    .line 106
-    .line 107
-    move-result-object p0
-
-    .line 108
-    invoke-static {p0}, Lm40;->f(Ljava/lang/String;)V
-
-    .line 109
-    .line 110
-    .line 111
-    return-object v1
-
-    .line 112
-    :cond_1
-    return-object p0
+    return-void
 .end method

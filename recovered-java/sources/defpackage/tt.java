@@ -12,19 +12,19 @@ import java.util.concurrent.locks.LockSupport;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class tt implements pv0 {
+public abstract class tt implements sv0 {
     public static final boolean f = Boolean.parseBoolean(System.getProperty("guava.concurrent.generate_cancellation_cause", "false"));
     public static final Logger g = Logger.getLogger(tt.class.getName());
-    public static final yq0 h;
+    public static final zq0 h;
     public static final Object ii;
     public volatile Object c;
     public volatile oo d;
     public volatile ss e;
 
     static {
-        yq0 rrVar;
+        zq0 rrVar;
         try {
             rrVar = new pp(AtomicReferenceFieldUpdater.newUpdater(ss.class, Thread.class, "a"), AtomicReferenceFieldUpdater.newUpdater(ss.class, ss.class, "b"), AtomicReferenceFieldUpdater.newUpdater(tt.class, ss.class, "e"), AtomicReferenceFieldUpdater.newUpdater(tt.class, oo.class, "d"), AtomicReferenceFieldUpdater.newUpdater(tt.class, Object.class, "c"));
             th = null;
@@ -112,10 +112,10 @@ public abstract class tt implements pv0 {
         return obj;
     }
 
-    public static Object g(pv0 pv0Var) {
+    public static Object g(sv0 sv0Var) {
         Object obj;
-        if (pv0Var instanceof tt) {
-            Object obj2 = ((tt) pv0Var).c;
+        if (sv0Var instanceof tt) {
+            Object obj2 = ((tt) sv0Var).c;
             if (!(obj2 instanceof ll)) {
                 return obj2;
             }
@@ -125,7 +125,7 @@ public abstract class tt implements pv0 {
             }
             return obj2;
         }
-        boolean zIsCancelled = pv0Var.isCancelled();
+        boolean zIsCancelled = sv0Var.isCancelled();
         boolean z = true;
         if ((!f) && zIsCancelled) {
             return ll.d;
@@ -134,7 +134,7 @@ public abstract class tt implements pv0 {
         while (true) {
             try {
                 try {
-                    obj = pv0Var.get();
+                    obj = sv0Var.get();
                     break;
                 } catch (InterruptedException unused) {
                     z2 = z;
@@ -148,7 +148,7 @@ public abstract class tt implements pv0 {
                 if (zIsCancelled) {
                     return new ll(false, e);
                 }
-                return new nn(new IllegalArgumentException("get() threw CancellationException, despite reporting isCancelled() == false: " + pv0Var, e));
+                return new nn(new IllegalArgumentException("get() threw CancellationException, despite reporting isCancelled() == false: " + sv0Var, e));
             } catch (ExecutionException e2) {
                 return new nn(e2.getCause());
             } catch (Throwable th2) {
@@ -161,7 +161,7 @@ public abstract class tt implements pv0 {
         return obj == null ? ii : obj;
     }
 
-    @Override // defpackage.pv0
+    @Override // defpackage.sv0
     public final void a(Runnable runnable, Executor executor) {
         executor.getClass();
         oo ooVar = this.d;
@@ -238,12 +238,12 @@ public abstract class tt implements pv0 {
                 if (!(obj instanceof qq)) {
                     break;
                 }
-                pv0 pv0Var = ((qq) obj).d;
-                if (!(pv0Var instanceof tt)) {
-                    pv0Var.cancel(z);
+                sv0 sv0Var = ((qq) obj).d;
+                if (!(sv0Var instanceof tt)) {
+                    sv0Var.cancel(z);
                     break;
                 }
-                this = (tt) pv0Var;
+                this = (tt) sv0Var;
                 obj = this.c;
                 if (!(obj == null) && !(obj instanceof qq)) {
                     break;
@@ -278,9 +278,9 @@ public abstract class tt implements pv0 {
                 ss ssVar3 = new ss();
                 z = true;
                 while (true) {
-                    yq0 yq0Var = h;
-                    yq0Var.a0(ssVar3, ssVar2);
-                    if (yq0Var.d(this, ssVar2, ssVar3)) {
+                    zq0 zq0Var = h;
+                    zq0Var.a0(ssVar3, ssVar2);
+                    if (zq0Var.d(this, ssVar2, ssVar3)) {
                         do {
                             LockSupport.parkNanos(this, nanos);
                             if (Thread.interrupted()) {
@@ -340,7 +340,7 @@ public abstract class tt implements pv0 {
         if (isDone()) {
             throw new TimeoutException(strConcat.concat(" but future completed as timeout expired"));
         }
-        throw new TimeoutException(fy1.mm(strConcat, " for ", string));
+        throw new TimeoutException(ty1.mm(strConcat, " for ", string));
     }
 
     /* JADX WARN: Multi-variable type inference failed */
@@ -348,8 +348,8 @@ public abstract class tt implements pv0 {
         Object obj = this.c;
         if (obj instanceof qq) {
             StringBuilder sb = new StringBuilder("setFuture=[");
-            pv0 pv0Var = ((qq) obj).d;
-            return fy1.pp(sb, pv0Var == this ? "this future" : String.valueOf(pv0Var), "]");
+            sv0 sv0Var = ((qq) obj).d;
+            return ty1.pp(sb, sv0Var == this ? "this future" : String.valueOf(sv0Var), "]");
         }
         if (!(this instanceof ScheduledFuture)) {
             return null;
@@ -434,9 +434,9 @@ public abstract class tt implements pv0 {
             if (ssVar2 != ssVar) {
                 ss ssVar3 = new ss();
                 do {
-                    yq0 yq0Var = h;
-                    yq0Var.a0(ssVar3, ssVar2);
-                    if (yq0Var.d(this, ssVar2, ssVar3)) {
+                    zq0 zq0Var = h;
+                    zq0Var.a0(ssVar3, ssVar2);
+                    if (zq0Var.d(this, ssVar2, ssVar3)) {
                         do {
                             LockSupport.park(this);
                             if (!Thread.interrupted()) {

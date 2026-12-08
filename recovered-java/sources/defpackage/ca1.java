@@ -1,94 +1,51 @@
 package defpackage;
 
-import android.widget.HorizontalScrollView;
-import android.widget.TextView;
-import com.aero.khod.R;
-import java.util.concurrent.TimeUnit;
+import android.content.SharedPreferences;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX WARN: Enum visitor error
+jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r0v1 ca1[], still in use, count: 1, list:
+  (r0v1 ca1[]) from 0x0050: CONSTRUCTOR (r0v1 ca1[]) A[MD:(java.lang.Enum[]):void (m), WRAPPED] (LINE:81) call: id0.<init>(java.lang.Enum[]):void type: CONSTRUCTOR
+	at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
+	at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
+	at jadx.core.utils.InsnRemover.lambda$unbindInsns$1(InsnRemover.java:101)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at jadx.core.utils.InsnRemover.unbindInsns(InsnRemover.java:100)
+	at jadx.core.utils.InsnRemover.removeAllAndUnbind(InsnRemover.java:257)
+	at jadx.core.dex.visitors.EnumVisitor.convertToEnum(EnumVisitor.java:187)
+	at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:102)
+ */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class ca1 implements Runnable {
-    public final /* synthetic */ byte c;
-    public final /* synthetic */ bd1 d;
+public final class ca1 {
+    d("offlineHintsOn"),
+    e("offlinePositionAnalysisOn"),
+    f("offlineMoveReviewOn"),
+    g("offlineEngineLines"),
+    h("offlineMoveMarks"),
+    ii("offlineTeacherOn");
 
-    public /* synthetic */ ca1(bd1 bd1Var, byte b) {
-        this.c = b;
-        this.d = bd1Var;
+    public static final /* synthetic */ id0 kk;
+    public final String c;
+
+    static {
+        kk = new id0(ca1VarArr);
     }
 
-    @Override // java.lang.Runnable
-    public final void run() throws Throwable {
-        byte b = this.c;
-        bd1 bd1Var = this.d;
-        switch (b) {
-            case 0:
-                l4 l4Var = bd1Var.a;
-                if (l4Var.isDestroyed() || l4Var.isFinishing()) {
-                    return;
-                }
-                bd1Var.Y(R.string.native_save_failed);
-                return;
-            case 1:
-                try {
-                    bd1Var.f1.awaitTermination(8L, TimeUnit.SECONDS);
-                    break;
-                } catch (Throwable unused) {
-                }
-                try {
-                    ((q2) bd1Var.e3.a()).b();
-                    break;
-                } catch (Throwable unused2) {
-                }
-                try {
-                    bd1Var.b3().c.mm();
-                    return;
-                } catch (Throwable unused3) {
-                    return;
-                }
-            case 2:
-                TextView textView = bd1Var.c2;
-                if (textView == null) {
-                    yq0.d2("successBanner");
-                    throw null;
-                }
-                textView.setVisibility(8);
-                TextView textView2 = bd1Var.c2;
-                if (textView2 != null) {
-                    textView2.setAlpha(1.0f);
-                    return;
-                } else {
-                    yq0.d2("successBanner");
-                    throw null;
-                }
-            case 3:
-                bd1Var.f2(new mz0((byte) 5));
-                return;
-            case 4:
-                HorizontalScrollView horizontalScrollView = bd1Var.zz;
-                if (horizontalScrollView != null) {
-                    horizontalScrollView.fullScroll(66);
-                    return;
-                } else {
-                    yq0.d2("moveScroll");
-                    throw null;
-                }
-            case 5:
-                TextView textView3 = bd1Var.c2;
-                if (textView3 != null) {
-                    textView3.animate().cancel();
-                    TextView textView4 = bd1Var.c2;
-                    if (textView4 != null) {
-                        textView4.animate().alpha(0.0f).setDuration(220L).withEndAction(new ca1(bd1Var, (byte) 2)).start();
-                        return;
-                    } else {
-                        yq0.d2("successBanner");
-                        throw null;
-                    }
-                }
-                return;
-            default:
-                ic1.setText$lambda$0(bd1Var);
-                return;
-        }
+    public ca1(String str) {
+        super(str, i);
+        this.c = str;
+    }
+
+    public static ca1 valueOf(String str) {
+        return (ca1) Enum.valueOf(ca1.class, str);
+    }
+
+    public static ca1[] values() {
+        return (ca1[]) jj.clone();
+    }
+
+    public final boolean a(SharedPreferences sharedPreferences) {
+        return sharedPreferences.getBoolean(this.c, this == h);
     }
 }

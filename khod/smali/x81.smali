@@ -1,14 +1,14 @@
 .class public abstract Lx81;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # direct methods
-.method public static a(Landroid/app/Notification$MessagingStyle;Landroid/app/Notification$MessagingStyle$Message;)Landroid/app/Notification$MessagingStyle;
+.method public static a(Landroid/app/Notification$Builder;Landroid/app/Person;)Landroid/app/Notification$Builder;
     .locals 0
 
     .line 1
-    invoke-virtual {p0, p1}, Landroid/app/Notification$MessagingStyle;->addMessage(Landroid/app/Notification$MessagingStyle$Message;)Landroid/app/Notification$MessagingStyle;
+    invoke-virtual {p0, p1}, Landroid/app/Notification$Builder;->addPerson(Landroid/app/Person;)Landroid/app/Notification$Builder;
 
     .line 2
     .line 3
@@ -19,33 +19,13 @@
     return-object p0
 .end method
 
-.method public static b(Ljava/lang/CharSequence;)Landroid/app/Notification$MessagingStyle;
-    .locals 1
-
-    .line 1
-    new-instance v0, Landroid/app/Notification$MessagingStyle;
-
-    .line 2
-    .line 3
-    invoke-direct {v0, p0}, Landroid/app/Notification$MessagingStyle;-><init>(Ljava/lang/CharSequence;)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-object v0
-.end method
-
-.method public static c(Landroid/app/Notification$MessagingStyle;Ljava/lang/CharSequence;)Landroid/app/Notification$MessagingStyle;
+.method public static b(Landroid/app/Person;)Landroid/os/Parcelable;
     .locals 0
 
     .line 1
-    invoke-virtual {p0, p1}, Landroid/app/Notification$MessagingStyle;->setConversationTitle(Ljava/lang/CharSequence;)Landroid/app/Notification$MessagingStyle;
+    check-cast p0, Landroid/os/Parcelable;
 
     .line 2
     .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
     return-object p0
 .end method

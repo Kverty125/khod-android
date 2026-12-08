@@ -1,127 +1,46 @@
 package defpackage;
 
-import java.util.Iterator;
+import android.content.SharedPreferences;
+import java.util.ArrayList;
 import java.util.List;
+import java.util.regex.Matcher;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class l51 {
-    public final List a;
-    public final int b;
-    public final boolean c;
-    public final long d;
-    public final boolean e;
-    public final short f;
-    public final dv0 g;
+public abstract class l51 {
+    public static final List a = vy.h3(5, 10, 20);
 
-    /* JADX WARN: Type inference failed for: r1v10, types: [int, short] */
-    public l51(List list) {
-        boolean z;
-        long j;
-        this.a = list;
-        Iterator it = list.iterator();
-        if (!it.hasNext()) {
-            m40.kk();
-            throw null;
-        }
-        int iA2 = v41.a2((String) it.next());
-        while (it.hasNext()) {
-            int iA3 = v41.a2((String) it.next());
-            if (iA2 < iA3) {
-                iA2 = iA3;
-            }
-        }
-        this.b = iA2;
-        List list2 = this.a;
-        int i = 0;
-        if (!list2.isEmpty()) {
-            Iterator it2 = list2.iterator();
-            while (true) {
-                if (!it2.hasNext()) {
-                    z = false;
-                    break;
-                }
-                String str = (String) it2.next();
-                str.getClass();
-                if (!str.equals("default") && !str.equals("trapper")) {
-                    z = true;
-                    break;
-                }
-            }
-        } else {
-            z = false;
-            break;
-        }
-        this.c = z;
-        Iterator it3 = this.a.iterator();
-        if (!it3.hasNext()) {
-            m40.kk();
-            throw null;
-        }
-        String str2 = (String) it3.next();
-        str2.getClass();
-        long j2 = 3000;
-        long j3 = str2.equals("crazy") ? 3000L : str2.equals("trapper") ? 1500L : 0L;
-        loop2: while (true) {
-            j = j3;
+    public static boolean a(SharedPreferences sharedPreferences, boolean z) {
+        sharedPreferences.getClass();
+        return z && sharedPreferences.getBoolean("varyMoves", false);
+    }
+
+    public static long b(long j, String str) {
+        List listB3;
+        String strLl = ty1.ll(str, str);
+        Matcher matcherRr = ty1.rr(0, "\\s+", strLl, strLl);
+        if (matcherRr.find()) {
+            ArrayList arrayList = new ArrayList(10);
+            int iF = 0;
             do {
-                if (!it3.hasNext()) {
-                    break loop2;
-                }
-                String str3 = (String) it3.next();
-                str3.getClass();
-                j3 = str3.equals("crazy") ? 3000L : str3.equals("trapper") ? 1500L : 0L;
-            } while (j >= j3);
+                iF = ty1.f(matcherRr, strLl, iF, arrayList);
+            } while (matcherRr.find());
+            ty1.ss(iF, strLl, arrayList);
+            listB3 = arrayList;
+        } else {
+            listB3 = s40.b3(strLl.toString());
         }
-        this.d = j;
-        this.e = this.a.contains("trader");
-        List list3 = this.a;
-        if (!list3.isEmpty()) {
-            Iterator it4 = list3.iterator();
-            while (it4.hasNext()) {
-                if (!yq0.a((String) it4.next(), "default") && (i = i + 1) < 0) {
-                    uy.i3();
-                    throw null;
-                }
-            }
+        String strAs = uy.as(uy.E(listB3, 4), " ", null, null, null, 62);
+        int length = strAs.length();
+        long jCharAt = -3750763034362895579L;
+        for (int i = 0; i < length; i++) {
+            jCharAt = (jCharAt ^ ((long) strAs.charAt(i))) * 1099511628211L;
         }
-        if (i == 0) {
-            j2 = 0;
-        } else if (i != 1) {
-            j2 = 4500;
+        for (int i2 = 0; i2 < 8; i2++) {
+            jCharAt = (jCharAt ^ ((j >>> (i2 << 3)) & 255)) * 1099511628211L;
         }
-        this.f = (int) j2;
-        dv0 dv0VarMm = r40.mm();
-        if (this.d > 0) {
-            dv0VarMm.add(k51.c);
-        }
-        if (this.a.contains("trapper")) {
-            dv0VarMm.add(k51.d);
-        }
-        if (this.e) {
-            dv0VarMm.add(k51.e);
-        }
-        if (this.c) {
-            dv0VarMm.add(k51.f);
-        }
-        List list4 = this.a;
-        if (!list4.isEmpty()) {
-            Iterator it5 = list4.iterator();
-            while (it5.hasNext()) {
-                if (!yq0.a((String) it5.next(), "trapper")) {
-                    dv0VarMm.add(k51.g);
-                    break;
-                }
-            }
-        }
-        this.g = r40.e(dv0VarMm);
-    }
-
-    public final String a() {
-        return (String) ty.or(this.a);
-    }
-
-    public final String toString() {
-        return ty.as(this.a, "+", null, null, null, 62);
+        long j2 = (jCharAt ^ (jCharAt >>> 33)) * (-49064778989728563L);
+        long j3 = (j2 ^ (j2 >>> 33)) * (-4265267296055464877L);
+        return j3 ^ (j3 >>> 33);
     }
 }

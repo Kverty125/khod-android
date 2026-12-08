@@ -1,29 +1,27 @@
 .class public final Lly0;
-.super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Lqq0;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# instance fields
-.field public final a:I
-
-.field public final b:Ljava/util/LinkedHashMap;
+# static fields
+.field public static final rr:Lly0;
 
 
 # direct methods
-.method public constructor <init>(ILjava/util/LinkedHashMap;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lly0;
 
     .line 2
     .line 3
-    .line 4
-    iput p1, p0, Lly0;->a:I
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
+    .line 4
     .line 5
     .line 6
-    iput-object p2, p0, Lly0;->b:Ljava/util/LinkedHashMap;
+    sput-object v0, Lly0;->rr:Lly0;
 
     .line 7
     .line 8

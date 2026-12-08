@@ -1,82 +1,227 @@
 .class public final Lde;
-.super Lt10;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+
+# static fields
+.field public static final e:[B
 
 
 # instance fields
-.field public f:Lrf;
+.field public final a:Ljava/lang/String;
 
-.field public g:Lsf;
+.field public final b:I
 
-.field public h:Lw;
+.field public c:I
 
-.field public ii:Lr51;
-
-.field public jj:J
-
-.field public synthetic kk:Ljava/lang/Object;
-
-.field public final synthetic ll:Lge;
-
-.field public mm:I
+.field public d:C
 
 
 # direct methods
-.method public constructor <init>(Lge;Lt10;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 4
 
     .line 1
-    iput-object p1, p0, Lde;->ll:Lge;
+    const/16 v0, 0x700
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, Lt10;-><init>(Ls10;)V
+    new-array v1, v0, [B
 
     .line 4
     .line 5
+    sput-object v1, Lde;->e:[B
+
     .line 6
+    .line 7
+    const/4 v1, 0x0
+
+    .line 8
+    :goto_0
+    if-ge v1, v0, :cond_0
+
+    .line 9
+    .line 10
+    sget-object v2, Lde;->e:[B
+
+    .line 11
+    .line 12
+    invoke-static {v1}, Ljava/lang/Character;->getDirectionality(I)B
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v3
+
+    .line 16
+    aput-byte v3, v2, v1
+
+    .line 17
+    .line 18
+    add-int/lit8 v1, v1, 0x1
+
+    .line 19
+    .line 20
+    goto :goto_0
+
+    .line 21
+    :cond_0
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lde;->a:Ljava/lang/String;
+
+    .line 5
+    .line 6
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
+    .line 7
+    .line 8
+    .line 9
+    move-result p1
+
+    .line 10
+    iput p1, p0, Lde;->b:I
+
+    .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final kk(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+.method public final a()B
+    .locals 3
 
     .line 1
-    iput-object p1, p0, Lde;->kk:Ljava/lang/Object;
+    iget v0, p0, Lde;->c:I
 
     .line 2
     .line 3
-    iget p1, p0, Lde;->mm:I
+    add-int/lit8 v0, v0, -0x1
 
     .line 4
     .line 5
-    const/high16 v0, -0x80000000
+    iget-object v1, p0, Lde;->a:Ljava/lang/String;
 
     .line 6
     .line 7
-    or-int/2addr p1, v0
+    invoke-virtual {v1, v0}, Ljava/lang/String;->charAt(I)C
 
     .line 8
-    iput p1, p0, Lde;->mm:I
-
     .line 9
     .line 10
-    iget-object p1, p0, Lde;->ll:Lge;
+    move-result v0
 
     .line 11
-    .line 12
-    const/4 v0, 0x0
+    iput-char v0, p0, Lde;->d:C
 
+    .line 12
     .line 13
-    invoke-virtual {p1, v0, v0, v0, p0}, Lge;->a(Lrf;Lsf;Lw;Lt10;)Ljava/lang/Object;
+    invoke-static {v0}, Ljava/lang/Character;->isLowSurrogate(C)Z
 
     .line 14
     .line 15
     .line 16
-    move-result-object p0
+    move-result v0
 
     .line 17
-    return-object p0
+    iget v2, p0, Lde;->c:I
+
+    .line 18
+    .line 19
+    if-eqz v0, :cond_0
+
+    .line 20
+    .line 21
+    invoke-static {v1, v2}, Ljava/lang/Character;->codePointBefore(Ljava/lang/CharSequence;I)I
+
+    .line 22
+    .line 23
+    .line 24
+    move-result v0
+
+    .line 25
+    iget v1, p0, Lde;->c:I
+
+    .line 26
+    .line 27
+    invoke-static {v0}, Ljava/lang/Character;->charCount(I)I
+
+    .line 28
+    .line 29
+    .line 30
+    move-result v2
+
+    .line 31
+    sub-int/2addr v1, v2
+
+    .line 32
+    iput v1, p0, Lde;->c:I
+
+    .line 33
+    .line 34
+    invoke-static {v0}, Ljava/lang/Character;->getDirectionality(I)B
+
+    .line 35
+    .line 36
+    .line 37
+    move-result p0
+
+    .line 38
+    return p0
+
+    .line 39
+    :cond_0
+    add-int/lit8 v2, v2, -0x1
+
+    .line 40
+    .line 41
+    iput v2, p0, Lde;->c:I
+
+    .line 42
+    .line 43
+    iget-char p0, p0, Lde;->d:C
+
+    .line 44
+    .line 45
+    const/16 v0, 0x700
+
+    .line 46
+    .line 47
+    if-ge p0, v0, :cond_1
+
+    .line 48
+    .line 49
+    sget-object v0, Lde;->e:[B
+
+    .line 50
+    .line 51
+    aget-byte p0, v0, p0
+
+    .line 52
+    .line 53
+    goto :goto_0
+
+    .line 54
+    :cond_1
+    invoke-static {p0}, Ljava/lang/Character;->getDirectionality(C)B
+
+    .line 55
+    .line 56
+    .line 57
+    move-result p0
+
+    .line 58
+    :goto_0
+    return p0
 .end method

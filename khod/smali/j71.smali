@@ -1,90 +1,56 @@
 .class public final Lj71;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Lk71;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# static fields
-.field public static final a:Lj71;
+# instance fields
+.field public a:I
 
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 1
-
-    .line 1
-    new-instance v0, Lj71;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    sput-object v0, Lj71;->a:Lj71;
-
-    .line 7
-    .line 8
-    return-void
-.end method
+.field public b:I
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
+.method public final a(Lbq1;)V
     .locals 1
 
     .line 1
-    const/4 v0, 0x1
+    iget-object p1, p1, Lbq1;->a:Landroid/view/ViewGroup;
 
     .line 2
-    if-ne p0, p1, :cond_0
-
     .line 3
+    invoke-virtual {p1}, Landroid/view/View;->getLeft()I
+
     .line 4
-    return v0
-
     .line 5
-    :cond_0
-    instance-of p0, p1, Lj71;
-
     .line 6
+    move-result v0
+
     .line 7
-    if-nez p0, :cond_1
+    iput v0, p0, Lj71;->a:I
 
     .line 8
     .line 9
-    const/4 p0, 0x0
+    invoke-virtual {p1}, Landroid/view/View;->getTop()I
 
     .line 10
-    return p0
-
     .line 11
-    :cond_1
-    return v0
-.end method
+    .line 12
+    move-result v0
 
-.method public final hashCode()I
-    .locals 0
+    .line 13
+    iput v0, p0, Lj71;->b:I
 
-    .line 1
-    const p0, 0x93781a9
+    .line 14
+    .line 15
+    invoke-virtual {p1}, Landroid/view/View;->getRight()I
 
-    .line 2
-    .line 3
-    .line 4
-    return p0
-.end method
+    .line 16
+    .line 17
+    .line 18
+    invoke-virtual {p1}, Landroid/view/View;->getBottom()I
 
-.method public final toString()Ljava/lang/String;
-    .locals 0
-
-    .line 1
-    const-string p0, "Unavailable"
-
-    .line 2
-    .line 3
-    return-object p0
+    .line 19
+    .line 20
+    .line 21
+    return-void
 .end method

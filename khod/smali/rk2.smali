@@ -1,25 +1,33 @@
-.class public final Lrk2;
+.class public abstract Lrk2;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# instance fields
-.field public final a:Ljava/lang/String;
+# static fields
+.field public static final a:Lvl2;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lvl2;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lrk2;->a:Ljava/lang/String;
+    const-string v1, "PhoneskyVerificationUtils"
 
+    .line 4
     .line 5
+    invoke-direct {v0, v1}, Lvl2;-><init>(Ljava/lang/String;)V
+
     .line 6
+    .line 7
+    .line 8
+    sput-object v0, Lrk2;->a:Lvl2;
+
+    .line 9
+    .line 10
     return-void
 .end method

@@ -1,6 +1,6 @@
 .class public Landroidx/startup/InitializationProvider;
 .super Landroid/content/ContentProvider;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # direct methods
@@ -106,7 +106,7 @@
 
     .line 12
     .line 13
-    invoke-static {p0}, Lph2;->b1(Landroid/content/Context;)Lph2;
+    invoke-static {p0}, Lji2;->b1(Landroid/content/Context;)Lji2;
 
     .line 14
     .line 15
@@ -114,7 +114,7 @@
     move-result-object p0
 
     .line 17
-    iget-object v0, p0, Lph2;->f:Ljava/lang/Object;
+    iget-object v0, p0, Lji2;->f:Ljava/lang/Object;
 
     .line 18
     .line 19
@@ -127,7 +127,7 @@
 
     .line 22
     .line 23
-    invoke-static {v1}, Ljk2;->h(Ljava/lang/String;)V
+    invoke-static {v1}, Ldl2;->h(Ljava/lang/String;)V
 
     .line 24
     .line 25
@@ -185,7 +185,7 @@
 
     .line 52
     .line 53
-    invoke-virtual {p0, v0}, Lph2;->uu(Landroid/os/Bundle;)V
+    invoke-virtual {p0, v0}, Lji2;->uu(Landroid/os/Bundle;)V
     :try_end_0
     .catch Landroid/content/pm/PackageManager$NameNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
@@ -206,7 +206,7 @@
 
     .line 61
     :try_start_1
-    new-instance v0, Lrz;
+    new-instance v0, Lsz;
 
     .line 62
     .line 63
@@ -241,7 +241,7 @@
 
     .line 74
     :cond_1
-    new-instance p0, Lrz;
+    new-instance p0, Lsz;
 
     .line 75
     .line 76

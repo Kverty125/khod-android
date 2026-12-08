@@ -1,104 +1,161 @@
 .class public final Lns0;
-.super Ljava/io/OutputStream;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
-.field public c:J
+.field public a:Z
+
+.field public b:I
+
+.field public c:I
+
+.field public d:I
+
+.field public e:I
+
+.field public f:I
+
+.field public g:I
+
+.field public h:Z
+
+.field public ii:Z
 
 
 # virtual methods
-.method public final write(I)V
-    .locals 4
-
-    .line 28
-    iget-wide v0, p0, Lns0;->c:J
-
-    const-wide/16 v2, 0x1
-
-    add-long/2addr v0, v2
-
-    iput-wide v0, p0, Lns0;->c:J
-
-    return-void
-.end method
-
-.method public final write([B)V
-    .locals 4
-
-    .line 27
-    iget-wide v0, p0, Lns0;->c:J
-
-    array-length p1, p1
-
-    int-to-long v2, p1
-
-    add-long/2addr v0, v2
-
-    iput-wide v0, p0, Lns0;->c:J
-
-    return-void
-.end method
-
-.method public final write([BII)V
+.method public final toString()Ljava/lang/String;
     .locals 2
 
     .line 1
-    if-ltz p2, :cond_0
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 2
     .line 3
-    array-length v0, p1
+    const-string v1, "LayoutState{mAvailable="
 
     .line 4
-    if-gt p2, v0, :cond_0
-
     .line 5
-    .line 6
-    if-ltz p3, :cond_0
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
+    .line 6
     .line 7
     .line 8
-    add-int/2addr p2, p3
+    iget v1, p0, Lns0;->b:I
 
     .line 9
-    array-length p1, p1
-
     .line 10
-    if-gt p2, p1, :cond_0
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     .line 11
     .line 12
-    if-ltz p2, :cond_0
-
     .line 13
+    const-string v1, ", mCurrentPosition="
+
     .line 14
-    iget-wide p1, p0, Lns0;->c:J
-
     .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 16
-    int-to-long v0, p3
-
     .line 17
-    add-long/2addr p1, v0
-
     .line 18
-    iput-wide p1, p0, Lns0;->c:J
+    iget v1, p0, Lns0;->c:I
 
     .line 19
     .line 20
-    return-void
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     .line 21
-    :cond_0
-    new-instance p0, Ljava/lang/IndexOutOfBoundsException;
-
     .line 22
     .line 23
-    invoke-direct {p0}, Ljava/lang/IndexOutOfBoundsException;-><init>()V
+    const-string v1, ", mItemDirection="
 
     .line 24
     .line 25
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 26
-    throw p0
+    .line 27
+    .line 28
+    iget v1, p0, Lns0;->d:I
+
+    .line 29
+    .line 30
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 31
+    .line 32
+    .line 33
+    const-string v1, ", mLayoutDirection="
+
+    .line 34
+    .line 35
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 36
+    .line 37
+    .line 38
+    iget v1, p0, Lns0;->e:I
+
+    .line 39
+    .line 40
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 41
+    .line 42
+    .line 43
+    const-string v1, ", mStartLine="
+
+    .line 44
+    .line 45
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 46
+    .line 47
+    .line 48
+    iget v1, p0, Lns0;->f:I
+
+    .line 49
+    .line 50
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 51
+    .line 52
+    .line 53
+    const-string v1, ", mEndLine="
+
+    .line 54
+    .line 55
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 56
+    .line 57
+    .line 58
+    iget p0, p0, Lns0;->g:I
+
+    .line 59
+    .line 60
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 61
+    .line 62
+    .line 63
+    const/16 p0, 0x7d
+
+    .line 64
+    .line 65
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 66
+    .line 67
+    .line 68
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 69
+    .line 70
+    .line 71
+    move-result-object p0
+
+    .line 72
+    return-object p0
 .end method

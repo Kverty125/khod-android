@@ -1,23 +1,44 @@
 package defpackage;
 
-import android.os.Bundle;
-import android.os.Parcel;
-import android.os.Parcelable;
+import android.app.PendingIntent;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class an2 {
-    public static final /* synthetic */ int a = 0;
+public final class an2 extends ds1 {
+    public final PendingIntent c;
+    public final boolean d;
 
-    static {
-        an2.class.getClassLoader();
+    public an2(PendingIntent pendingIntent, boolean z) {
+        if (pendingIntent == null) {
+            n40.ss("Null pendingIntent");
+            throw null;
+        }
+        this.c = pendingIntent;
+        this.d = z;
     }
 
-    public static Parcelable a(Parcel parcel) {
-        Parcelable.Creator creator = Bundle.CREATOR;
-        if (parcel.readInt() == 0) {
-            return null;
+    public final boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
         }
-        return (Parcelable) creator.createFromParcel(parcel);
+        if (obj instanceof ds1) {
+            an2 an2Var = (an2) ((ds1) obj);
+            if (this.c.equals(an2Var.c) && this.d == an2Var.d) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    public final int hashCode() {
+        return ((this.c.hashCode() ^ 1000003) * 1000003) ^ (true != this.d ? 1237 : 1231);
+    }
+
+    public final String toString() {
+        String string = this.c.toString();
+        StringBuilder sb = new StringBuilder("ReviewInfo{pendingIntent=");
+        sb.append(string);
+        sb.append(", isNoOp=");
+        return ty1.qq(sb, this.d, "}");
     }
 }

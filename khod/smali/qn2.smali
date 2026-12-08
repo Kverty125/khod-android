@@ -1,291 +1,627 @@
 .class public final Lqn2;
-.super Lek2;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Ltn2;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 # interfaces
-.implements Ljava/util/ListIterator;
-
-
-# instance fields
-.field public final d:I
-
-.field public e:I
-
-.field public final f:Ltn2;
-
-
-# direct methods
-.method public constructor <init>(Ltn2;I)V
-    .locals 2
-
-    .line 1
-    invoke-virtual {p1}, Ljava/util/AbstractCollection;->size()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
-
-    .line 5
-    const/4 v1, 0x2
-
-    .line 6
-    invoke-direct {p0, v1}, Lek2;-><init>(B)V
-
-    .line 7
-    .line 8
-    .line 9
-    invoke-static {p2, v0}, Lwr;->h0(II)V
-
-    .line 10
-    .line 11
-    .line 12
-    iput v0, p0, Lqn2;->d:I
-
-    .line 13
-    .line 14
-    iput p2, p0, Lqn2;->e:I
-
-    .line 15
-    .line 16
-    iput-object p1, p0, Lqn2;->f:Ltn2;
-
-    .line 17
-    .line 18
-    return-void
-.end method
+.implements Lsn2;
 
 
 # virtual methods
-.method public final a(I)Ljava/lang/Object;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lqn2;->f:Ltn2;
-
-    .line 2
-    .line 3
-    invoke-interface {p0, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    return-object p0
-.end method
-
-.method public final add(Ljava/lang/Object;)V
-    .locals 0
-
-    .line 1
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    .line 2
-    .line 3
-    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    throw p0
-.end method
-
-.method public final hasNext()Z
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lqn2;->e:I
-
-    .line 2
-    .line 3
-    iget p0, p0, Lqn2;->d:I
-
-    .line 4
-    .line 5
-    if-ge v0, p0, :cond_0
-
-    .line 6
-    .line 7
-    const/4 p0, 0x1
-
-    .line 8
-    return p0
-
-    .line 9
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 10
-    return p0
-.end method
-
-.method public final hasPrevious()Z
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lqn2;->e:I
-
-    .line 2
-    .line 3
-    if-lez p0, :cond_0
-
-    .line 4
-    .line 5
-    const/4 p0, 0x1
-
-    .line 6
-    return p0
-
-    .line 7
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 8
-    return p0
-.end method
-
-.method public final next()Ljava/lang/Object;
+.method public final d(Ljava/lang/String;Ljava/lang/String;Landroid/os/Bundle;)Landroid/os/Bundle;
     .locals 2
 
     .line 1
-    invoke-virtual {p0}, Lqn2;->hasNext()Z
+    invoke-virtual {p0}, Ltn2;->b()Landroid/os/Parcel;
 
     .line 2
     .line 3
     .line 4
-    move-result v0
+    move-result-object v0
 
     .line 5
-    if-eqz v0, :cond_0
+    const/16 v1, 0x9
 
     .line 6
     .line 7
-    iget v0, p0, Lqn2;->e:I
+    invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInt(I)V
 
     .line 8
     .line 9
-    add-int/lit8 v1, v0, 0x1
-
     .line 10
-    .line 11
-    iput v1, p0, Lqn2;->e:I
+    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
+    .line 11
     .line 12
     .line 13
-    invoke-virtual {p0, v0}, Lqn2;->a(I)Ljava/lang/Object;
+    invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
     .line 14
     .line 15
     .line 16
-    move-result-object p0
+    sget p1, Lun2;->a:I
 
     .line 17
-    return-object p0
-
     .line 18
-    :cond_0
-    invoke-static {}, Lm40;->kk()V
+    const/4 p1, 0x1
 
     .line 19
+    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
+
     .line 20
     .line 21
-    const/4 p0, 0x0
-
     .line 22
-    return-object p0
+    const/4 p1, 0x0
+
+    .line 23
+    invoke-virtual {p3, v0, p1}, Landroid/os/Bundle;->writeToParcel(Landroid/os/Parcel;I)V
+
+    .line 24
+    .line 25
+    .line 26
+    const/16 p1, 0x386
+
+    .line 27
+    .line 28
+    invoke-virtual {p0, v0, p1}, Ltn2;->c(Landroid/os/Parcel;I)Landroid/os/Parcel;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object p0
+
+    .line 32
+    sget-object p1, Landroid/os/Bundle;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 33
+    .line 34
+    invoke-static {p0}, Lun2;->a(Landroid/os/Parcel;)Landroid/os/Parcelable;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object p1
+
+    .line 38
+    check-cast p1, Landroid/os/Bundle;
+
+    .line 39
+    .line 40
+    invoke-virtual {p0}, Landroid/os/Parcel;->recycle()V
+
+    .line 41
+    .line 42
+    .line 43
+    return-object p1
 .end method
 
-.method public final nextIndex()I
-    .locals 0
+.method public final f(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/os/Bundle;
+    .locals 2
 
     .line 1
-    iget p0, p0, Lqn2;->e:I
+    invoke-virtual {p0}, Ltn2;->b()Landroid/os/Parcel;
 
     .line 2
     .line 3
-    return p0
+    .line 4
+    move-result-object v0
+
+    .line 5
+    const/4 v1, 0x3
+
+    .line 6
+    invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 7
+    .line 8
+    .line 9
+    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 13
+    .line 14
+    .line 15
+    invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 16
+    .line 17
+    .line 18
+    const/4 p1, 0x0
+
+    .line 19
+    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 20
+    .line 21
+    .line 22
+    invoke-virtual {p0, v0, v1}, Ltn2;->c(Landroid/os/Parcel;I)Landroid/os/Parcel;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object p0
+
+    .line 26
+    sget-object p1, Landroid/os/Bundle;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 27
+    .line 28
+    invoke-static {p0}, Lun2;->a(Landroid/os/Parcel;)Landroid/os/Parcelable;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object p1
+
+    .line 32
+    check-cast p1, Landroid/os/Bundle;
+
+    .line 33
+    .line 34
+    invoke-virtual {p0}, Landroid/os/Parcel;->recycle()V
+
+    .line 35
+    .line 36
+    .line 37
+    return-object p1
 .end method
 
-.method public final previous()Ljava/lang/Object;
+.method public final g(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Landroid/os/Bundle;)Landroid/os/Bundle;
     .locals 1
 
     .line 1
-    invoke-virtual {p0}, Lqn2;->hasPrevious()Z
+    invoke-virtual {p0}, Ltn2;->b()Landroid/os/Parcel;
 
     .line 2
     .line 3
     .line 4
-    move-result v0
+    move-result-object v0
 
     .line 5
-    if-eqz v0, :cond_0
+    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
     .line 6
     .line 7
-    iget v0, p0, Lqn2;->e:I
-
     .line 8
-    .line 9
-    add-int/lit8 v0, v0, -0x1
+    invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
+    .line 9
     .line 10
     .line 11
-    iput v0, p0, Lqn2;->e:I
+    invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
     .line 12
     .line 13
-    invoke-virtual {p0, v0}, Lqn2;->a(I)Ljava/lang/Object;
-
     .line 14
+    invoke-virtual {v0, p4}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
     .line 15
     .line 16
-    move-result-object p0
-
     .line 17
-    return-object p0
+    const/4 p1, 0x0
 
     .line 18
-    :cond_0
-    invoke-static {}, Lm40;->kk()V
+    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
     .line 19
     .line 20
     .line 21
-    const/4 p0, 0x0
+    sget p1, Lun2;->a:I
 
     .line 22
-    return-object p0
+    .line 23
+    const/4 p1, 0x1
+
+    .line 24
+    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 25
+    .line 26
+    .line 27
+    const/4 p1, 0x0
+
+    .line 28
+    invoke-virtual {p5, v0, p1}, Landroid/os/Bundle;->writeToParcel(Landroid/os/Parcel;I)V
+
+    .line 29
+    .line 30
+    .line 31
+    const/16 p1, 0x8
+
+    .line 32
+    .line 33
+    invoke-virtual {p0, v0, p1}, Ltn2;->c(Landroid/os/Parcel;I)Landroid/os/Parcel;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object p0
+
+    .line 37
+    sget-object p1, Landroid/os/Bundle;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 38
+    .line 39
+    invoke-static {p0}, Lun2;->a(Landroid/os/Parcel;)Landroid/os/Parcelable;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object p1
+
+    .line 43
+    check-cast p1, Landroid/os/Bundle;
+
+    .line 44
+    .line 45
+    invoke-virtual {p0}, Landroid/os/Parcel;->recycle()V
+
+    .line 46
+    .line 47
+    .line 48
+    return-object p1
 .end method
 
-.method public final previousIndex()I
-    .locals 0
+.method public final h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/os/Bundle;
+    .locals 2
 
     .line 1
-    iget p0, p0, Lqn2;->e:I
+    invoke-virtual {p0}, Ltn2;->b()Landroid/os/Parcel;
 
     .line 2
     .line 3
-    add-int/lit8 p0, p0, -0x1
-
     .line 4
+    move-result-object v0
+
     .line 5
-    return p0
-.end method
+    const/4 v1, 0x3
 
-.method public final set(Ljava/lang/Object;)V
-    .locals 0
-
-    .line 1
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    .line 2
-    .line 3
-    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
-
-    .line 4
-    .line 5
     .line 6
+    invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 7
+    .line 8
+    .line 9
+    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 13
+    .line 14
+    .line 15
+    invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 16
+    .line 17
+    .line 18
+    const/4 p1, 0x4
+
+    .line 19
+    invoke-virtual {p0, v0, p1}, Ltn2;->c(Landroid/os/Parcel;I)Landroid/os/Parcel;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object p0
+
+    .line 23
+    sget-object p1, Landroid/os/Bundle;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 24
+    .line 25
+    invoke-static {p0}, Lun2;->a(Landroid/os/Parcel;)Landroid/os/Parcelable;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object p1
+
+    .line 29
+    check-cast p1, Landroid/os/Bundle;
+
+    .line 30
+    .line 31
+    invoke-virtual {p0}, Landroid/os/Parcel;->recycle()V
+
+    .line 32
+    .line 33
+    .line 34
+    return-object p1
+.end method
+
+.method public final ii(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Landroid/os/Bundle;)Landroid/os/Bundle;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Ltn2;->b()Landroid/os/Parcel;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 9
+    .line 10
+    .line 11
+    invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    invoke-virtual {v0, p4}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 15
+    .line 16
+    .line 17
+    sget p1, Lun2;->a:I
+
+    .line 18
+    .line 19
+    const/4 p1, 0x1
+
+    .line 20
+    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 21
+    .line 22
+    .line 23
+    const/4 p1, 0x0
+
+    .line 24
+    invoke-virtual {p5, v0, p1}, Landroid/os/Bundle;->writeToParcel(Landroid/os/Parcel;I)V
+
+    .line 25
+    .line 26
+    .line 27
+    const/16 p1, 0xb
+
+    .line 28
+    .line 29
+    invoke-virtual {p0, v0, p1}, Ltn2;->c(Landroid/os/Parcel;I)Landroid/os/Parcel;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object p0
+
+    .line 33
+    sget-object p1, Landroid/os/Bundle;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 34
+    .line 35
+    invoke-static {p0}, Lun2;->a(Landroid/os/Parcel;)Landroid/os/Parcelable;
+
+    .line 36
+    .line 37
+    .line 38
+    move-result-object p1
+
+    .line 39
+    check-cast p1, Landroid/os/Bundle;
+
+    .line 40
+    .line 41
+    invoke-virtual {p0}, Landroid/os/Parcel;->recycle()V
+
+    .line 42
+    .line 43
+    .line 44
+    return-object p1
+.end method
+
+.method public final jj(ILjava/lang/String;Ljava/lang/String;Landroid/os/Bundle;Landroid/os/Bundle;)Landroid/os/Bundle;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Ltn2;->b()Landroid/os/Parcel;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 9
+    .line 10
+    .line 11
+    invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    sget p1, Lun2;->a:I
+
+    .line 15
+    .line 16
+    const/4 p1, 0x1
+
+    .line 17
+    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 18
+    .line 19
+    .line 20
+    const/4 p2, 0x0
+
+    .line 21
+    invoke-virtual {p4, v0, p2}, Landroid/os/Bundle;->writeToParcel(Landroid/os/Parcel;I)V
+
+    .line 22
+    .line 23
+    .line 24
+    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 25
+    .line 26
+    .line 27
+    invoke-virtual {p5, v0, p2}, Landroid/os/Bundle;->writeToParcel(Landroid/os/Parcel;I)V
+
+    .line 28
+    .line 29
+    .line 30
+    const/16 p1, 0x385
+
+    .line 31
+    .line 32
+    invoke-virtual {p0, v0, p1}, Ltn2;->c(Landroid/os/Parcel;I)Landroid/os/Parcel;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object p0
+
+    .line 36
+    sget-object p1, Landroid/os/Bundle;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 37
+    .line 38
+    invoke-static {p0}, Lun2;->a(Landroid/os/Parcel;)Landroid/os/Parcelable;
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-object p1
+
+    .line 42
+    check-cast p1, Landroid/os/Bundle;
+
+    .line 43
+    .line 44
+    invoke-virtual {p0}, Landroid/os/Parcel;->recycle()V
+
+    .line 45
+    .line 46
+    .line 47
+    return-object p1
+.end method
+
+.method public final kk(Ljava/lang/String;Landroid/os/Bundle;Lyo2;)V
+    .locals 2
+
+    .line 1
+    invoke-virtual {p0}, Ltn2;->b()Landroid/os/Parcel;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    const/16 v1, 0xc
+
+    .line 6
+    .line 7
+    invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    sget p1, Lun2;->a:I
+
+    .line 14
+    .line 15
+    const/4 p1, 0x1
+
+    .line 16
+    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 17
+    .line 18
+    .line 19
+    const/4 p1, 0x0
+
+    .line 20
+    invoke-virtual {p2, v0, p1}, Landroid/os/Bundle;->writeToParcel(Landroid/os/Parcel;I)V
+
+    .line 21
+    .line 22
+    .line 23
+    invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeStrongBinder(Landroid/os/IBinder;)V
+
+    .line 24
+    .line 25
+    .line 26
+    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object p2
+
+    .line 30
+    :try_start_0
+    iget-object p0, p0, Ltn2;->a:Landroid/os/IBinder;
+
+    .line 31
+    .line 32
+    const/16 p3, 0x4b1
+
+    .line 33
+    .line 34
+    invoke-interface {p0, p3, v0, p2, p1}, Landroid/os/IBinder;->transact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
+
+    .line 35
+    .line 36
+    .line 37
+    invoke-virtual {p2}, Landroid/os/Parcel;->readException()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 38
+    .line 39
+    .line 40
+    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
+
+    .line 41
+    .line 42
+    .line 43
+    invoke-virtual {p2}, Landroid/os/Parcel;->recycle()V
+
+    .line 44
+    .line 45
+    .line 46
+    return-void
+
+    .line 47
+    :catchall_0
+    move-exception p0
+
+    .line 48
+    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
+
+    .line 49
+    .line 50
+    .line 51
+    invoke-virtual {p2}, Landroid/os/Parcel;->recycle()V
+
+    .line 52
+    .line 53
+    .line 54
     throw p0
 .end method

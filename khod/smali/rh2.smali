@@ -1,171 +1,93 @@
 .class public final Lrh2;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # static fields
-.field public static final synthetic b:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
-
-.field public static final synthetic c:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
-
-.field public static final synthetic d:J
-
-.field public static final synthetic e:J
-
-.field public static final synthetic f:J
-
-.field public static final synthetic g:J
+.field public static final b:Lrh2;
 
 
 # instance fields
-.field public final a:Ljava/util/concurrent/atomic/AtomicReferenceArray;
-
-.field private volatile synthetic blockingTasksInBuffer$volatile:I
-
-.field private volatile synthetic consumerIndex$volatile:I
-
-.field private volatile synthetic lastScheduledTask$volatile:Ljava/lang/Object;
-
-.field private volatile synthetic producerIndex$volatile:I
+.field public final a:Loh2;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 4
+    .locals 2
 
     .line 1
-    sget-object v0, Lj9;->a:Lsun/misc/Unsafe;
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 2
     .line 3
-    const-class v1, Lrh2;
+    const/16 v1, 0x22
 
     .line 4
     .line 5
-    const-string v2, "lastScheduledTask$volatile"
+    if-lt v0, v1, :cond_0
 
     .line 6
     .line 7
-    invoke-virtual {v1, v2}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
+    sget-object v0, Lnh2;->ss:Lrh2;
 
     .line 8
     .line 9
-    .line 10
-    move-result-object v2
+    sput-object v0, Lrh2;->b:Lrh2;
 
+    .line 10
     .line 11
-    invoke-virtual {v0, v2}, Lsun/misc/Unsafe;->objectFieldOffset(Ljava/lang/reflect/Field;)J
+    return-void
 
     .line 12
+    :cond_0
+    const/16 v1, 0x1e
+
     .line 13
     .line 14
-    move-result-wide v2
+    if-lt v0, v1, :cond_1
 
     .line 15
-    sput-wide v2, Lrh2;->f:J
-
     .line 16
+    sget-object v0, Lmh2;->rr:Lrh2;
+
     .line 17
-    const-string v2, "producerIndex$volatile"
-
     .line 18
+    sput-object v0, Lrh2;->b:Lrh2;
+
     .line 19
-    invoke-static {v1, v2}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
-
     .line 20
-    .line 21
-    .line 22
-    move-result-object v3
+    return-void
 
+    .line 21
+    :cond_1
+    sget-object v0, Loh2;->b:Lrh2;
+
+    .line 22
     .line 23
-    sput-object v3, Lrh2;->b:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
+    sput-object v0, Lrh2;->b:Lrh2;
 
     .line 24
     .line 25
-    invoke-virtual {v1, v2}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
-
-    .line 26
-    .line 27
-    .line 28
-    move-result-object v2
-
-    .line 29
-    invoke-virtual {v0, v2}, Lsun/misc/Unsafe;->objectFieldOffset(Ljava/lang/reflect/Field;)J
-
-    .line 30
-    .line 31
-    .line 32
-    move-result-wide v2
-
-    .line 33
-    sput-wide v2, Lrh2;->g:J
-
-    .line 34
-    .line 35
-    const-string v2, "consumerIndex$volatile"
-
-    .line 36
-    .line 37
-    invoke-virtual {v1, v2}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
-
-    .line 38
-    .line 39
-    .line 40
-    move-result-object v2
-
-    .line 41
-    invoke-virtual {v0, v2}, Lsun/misc/Unsafe;->objectFieldOffset(Ljava/lang/reflect/Field;)J
-
-    .line 42
-    .line 43
-    .line 44
-    move-result-wide v2
-
-    .line 45
-    sput-wide v2, Lrh2;->e:J
-
-    .line 46
-    .line 47
-    const-string v2, "blockingTasksInBuffer$volatile"
-
-    .line 48
-    .line 49
-    invoke-static {v1, v2}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
-
-    .line 50
-    .line 51
-    .line 52
-    move-result-object v3
-
-    .line 53
-    sput-object v3, Lrh2;->c:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
-
-    .line 54
-    .line 55
-    invoke-virtual {v1, v2}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
-
-    .line 56
-    .line 57
-    .line 58
-    move-result-object v1
-
-    .line 59
-    invoke-virtual {v0, v1}, Lsun/misc/Unsafe;->objectFieldOffset(Ljava/lang/reflect/Field;)J
-
-    .line 60
-    .line 61
-    .line 62
-    move-result-wide v0
-
-    .line 63
-    sput-wide v0, Lrh2;->d:J
-
-    .line 64
-    .line 65
     return-void
 .end method
 
 .method public constructor <init>()V
+    .locals 1
+
+    .line 62
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 63
+    new-instance v0, Loh2;
+
+    invoke-direct {v0, p0}, Loh2;-><init>(Lrh2;)V
+
+    iput-object v0, p0, Lrh2;->a:Loh2;
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/view/WindowInsets;)V
     .locals 2
 
     .line 1
@@ -174,407 +96,516 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Ljava/util/concurrent/atomic/AtomicReferenceArray;
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 5
     .line 6
-    const/16 v1, 0x80
+    const/16 v1, 0x22
 
     .line 7
     .line 8
-    invoke-direct {v0, v1}, Ljava/util/concurrent/atomic/AtomicReferenceArray;-><init>(I)V
+    if-lt v0, v1, :cond_0
 
     .line 9
     .line 10
+    new-instance v0, Lnh2;
+
     .line 11
-    iput-object v0, p0, Lrh2;->a:Ljava/util/concurrent/atomic/AtomicReferenceArray;
+    .line 12
+    invoke-direct {v0, p0, p1}, Lnh2;-><init>(Lrh2;Landroid/view/WindowInsets;)V
+
+    .line 13
+    .line 14
+    .line 15
+    iput-object v0, p0, Lrh2;->a:Loh2;
+
+    .line 16
+    .line 17
+    return-void
+
+    .line 18
+    :cond_0
+    const/16 v1, 0x1e
+
+    .line 19
+    .line 20
+    if-lt v0, v1, :cond_1
+
+    .line 21
+    .line 22
+    new-instance v0, Lmh2;
+
+    .line 23
+    .line 24
+    invoke-direct {v0, p0, p1}, Lmh2;-><init>(Lrh2;Landroid/view/WindowInsets;)V
+
+    .line 25
+    .line 26
+    .line 27
+    iput-object v0, p0, Lrh2;->a:Loh2;
+
+    .line 28
+    .line 29
+    return-void
+
+    .line 30
+    :cond_1
+    const/16 v1, 0x1d
+
+    .line 31
+    .line 32
+    if-lt v0, v1, :cond_2
+
+    .line 33
+    .line 34
+    new-instance v0, Llh2;
+
+    .line 35
+    .line 36
+    invoke-direct {v0, p0, p1}, Llh2;-><init>(Lrh2;Landroid/view/WindowInsets;)V
+
+    .line 37
+    .line 38
+    .line 39
+    iput-object v0, p0, Lrh2;->a:Loh2;
+
+    .line 40
+    .line 41
+    return-void
+
+    .line 42
+    :cond_2
+    const/16 v1, 0x1c
+
+    .line 43
+    .line 44
+    if-lt v0, v1, :cond_3
+
+    .line 45
+    .line 46
+    new-instance v0, Lkh2;
+
+    .line 47
+    .line 48
+    invoke-direct {v0, p0, p1}, Lkh2;-><init>(Lrh2;Landroid/view/WindowInsets;)V
+
+    .line 49
+    .line 50
+    .line 51
+    iput-object v0, p0, Lrh2;->a:Loh2;
+
+    .line 52
+    .line 53
+    return-void
+
+    .line 54
+    :cond_3
+    new-instance v0, Lih2;
+
+    .line 55
+    .line 56
+    invoke-direct {v0, p0, p1}, Lih2;-><init>(Lrh2;Landroid/view/WindowInsets;)V
+
+    .line 57
+    .line 58
+    .line 59
+    iput-object v0, p0, Lrh2;->a:Loh2;
+
+    .line 60
+    .line 61
+    return-void
+.end method
+
+.method public static e(Lmq0;IIII)Lmq0;
+    .locals 5
+
+    .line 1
+    iget v0, p0, Lmq0;->a:I
+
+    .line 2
+    .line 3
+    sub-int/2addr v0, p1
+
+    .line 4
+    const/4 v1, 0x0
+
+    .line 5
+    invoke-static {v1, v0}, Ljava/lang/Math;->max(II)I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    iget v2, p0, Lmq0;->b:I
+
+    .line 10
+    .line 11
+    sub-int/2addr v2, p2
+
+    .line 12
+    invoke-static {v1, v2}, Ljava/lang/Math;->max(II)I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v2
+
+    .line 16
+    iget v3, p0, Lmq0;->c:I
+
+    .line 17
+    .line 18
+    sub-int/2addr v3, p3
+
+    .line 19
+    invoke-static {v1, v3}, Ljava/lang/Math;->max(II)I
+
+    .line 20
+    .line 21
+    .line 22
+    move-result v3
+
+    .line 23
+    iget v4, p0, Lmq0;->d:I
+
+    .line 24
+    .line 25
+    sub-int/2addr v4, p4
+
+    .line 26
+    invoke-static {v1, v4}, Ljava/lang/Math;->max(II)I
+
+    .line 27
+    .line 28
+    .line 29
+    move-result v1
+
+    .line 30
+    if-ne v0, p1, :cond_0
+
+    .line 31
+    .line 32
+    if-ne v2, p2, :cond_0
+
+    .line 33
+    .line 34
+    if-ne v3, p3, :cond_0
+
+    .line 35
+    .line 36
+    if-ne v1, p4, :cond_0
+
+    .line 37
+    .line 38
+    return-object p0
+
+    .line 39
+    :cond_0
+    invoke-static {v0, v2, v3, v1}, Lmq0;->c(IIII)Lmq0;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object p0
+
+    .line 43
+    return-object p0
+.end method
+
+.method public static g(Landroid/view/WindowInsets;Landroid/view/View;)Lrh2;
+    .locals 2
+
+    .line 1
+    new-instance v0, Lrh2;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-direct {v0, p0}, Lrh2;-><init>(Landroid/view/WindowInsets;)V
+
+    .line 7
+    .line 8
+    .line 9
+    if-eqz p1, :cond_0
+
+    .line 10
+    .line 11
+    invoke-virtual {p1}, Landroid/view/View;->isAttachedToWindow()Z
 
     .line 12
     .line 13
-    return-void
+    .line 14
+    move-result p0
+
+    .line 15
+    if-eqz p0, :cond_0
+
+    .line 16
+    .line 17
+    sget-object p0, Lff2;->a:Ljava/util/WeakHashMap;
+
+    .line 18
+    .line 19
+    invoke-static {p1}, Lye2;->a(Landroid/view/View;)Lrh2;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object p0
+
+    .line 23
+    iget-object v1, v0, Lrh2;->a:Loh2;
+
+    .line 24
+    .line 25
+    invoke-virtual {v1, p0}, Loh2;->qq(Lrh2;)V
+
+    .line 26
+    .line 27
+    .line 28
+    invoke-virtual {p1}, Landroid/view/View;->getRootView()Landroid/view/View;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object p0
+
+    .line 32
+    invoke-virtual {v1, p0}, Loh2;->d(Landroid/view/View;)V
+
+    .line 33
+    .line 34
+    .line 35
+    invoke-virtual {p1}, Landroid/view/View;->getWindowSystemUiVisibility()I
+
+    .line 36
+    .line 37
+    .line 38
+    move-result p0
+
+    .line 39
+    invoke-virtual {v1, p0}, Loh2;->ss(I)V
+
+    .line 40
+    .line 41
+    .line 42
+    :cond_0
+    return-object v0
 .end method
 
 
 # virtual methods
-.method public final a(Ly42;)Ly42;
-    .locals 4
+.method public final a()I
+    .locals 0
 
     .line 1
-    invoke-virtual {p0}, Lrh2;->b()I
+    iget-object p0, p0, Lrh2;->a:Loh2;
 
     .line 2
     .line 3
+    invoke-virtual {p0}, Loh2;->kk()Lmq0;
+
     .line 4
-    move-result v0
-
     .line 5
-    const/16 v1, 0x7f
-
     .line 6
+    move-result-object p0
+
     .line 7
-    if-ne v0, v1, :cond_0
+    iget p0, p0, Lmq0;->d:I
 
     .line 8
     .line 9
-    return-object p1
-
-    .line 10
-    :cond_0
-    iget-object v0, p1, Ly42;->d:Lsi1;
-
-    .line 11
-    .line 12
-    iget-boolean v0, v0, Lsi1;->a:Z
-
-    .line 13
-    .line 14
-    const/4 v2, 0x1
-
-    .line 15
-    if-ne v0, v2, :cond_1
-
-    .line 16
-    .line 17
-    sget-object v0, Lrh2;->c:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
-
-    .line 18
-    .line 19
-    invoke-virtual {v0, p0}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->incrementAndGet(Ljava/lang/Object;)I
-
-    .line 20
-    .line 21
-    .line 22
-    :cond_1
-    sget-object v0, Lj9;->a:Lsun/misc/Unsafe;
-
-    .line 23
-    .line 24
-    sget-wide v2, Lrh2;->g:J
-
-    .line 25
-    .line 26
-    invoke-virtual {v0, p0, v2, v3}, Lsun/misc/Unsafe;->getIntVolatile(Ljava/lang/Object;J)I
-
-    .line 27
-    .line 28
-    .line 29
-    move-result v0
-
-    .line 30
-    and-int/2addr v0, v1
-
-    .line 31
-    :goto_0
-    iget-object v1, p0, Lrh2;->a:Ljava/util/concurrent/atomic/AtomicReferenceArray;
-
-    .line 32
-    .line 33
-    invoke-virtual {v1, v0}, Ljava/util/concurrent/atomic/AtomicReferenceArray;->get(I)Ljava/lang/Object;
-
-    .line 34
-    .line 35
-    .line 36
-    move-result-object v2
-
-    .line 37
-    if-eqz v2, :cond_2
-
-    .line 38
-    .line 39
-    invoke-static {}, Ljava/lang/Thread;->yield()V
-
-    .line 40
-    .line 41
-    .line 42
-    goto :goto_0
-
-    .line 43
-    :cond_2
-    invoke-virtual {v1, v0, p1}, Ljava/util/concurrent/atomic/AtomicReferenceArray;->lazySet(ILjava/lang/Object;)V
-
-    .line 44
-    .line 45
-    .line 46
-    sget-object p1, Lrh2;->b:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
-
-    .line 47
-    .line 48
-    invoke-virtual {p1, p0}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->incrementAndGet(Ljava/lang/Object;)I
-
-    .line 49
-    .line 50
-    .line 51
-    const/4 p0, 0x0
-
-    .line 52
-    return-object p0
+    return p0
 .end method
 
 .method public final b()I
-    .locals 4
+    .locals 0
 
     .line 1
-    sget-object v0, Lj9;->a:Lsun/misc/Unsafe;
+    iget-object p0, p0, Lrh2;->a:Loh2;
 
     .line 2
     .line 3
-    sget-wide v1, Lrh2;->g:J
+    invoke-virtual {p0}, Loh2;->kk()Lmq0;
 
     .line 4
     .line 5
-    invoke-virtual {v0, p0, v1, v2}, Lsun/misc/Unsafe;->getIntVolatile(Ljava/lang/Object;J)I
-
     .line 6
-    .line 7
-    .line 8
-    move-result v0
-
-    .line 9
-    sget-object v1, Lj9;->a:Lsun/misc/Unsafe;
-
-    .line 10
-    .line 11
-    sget-wide v2, Lrh2;->e:J
-
-    .line 12
-    .line 13
-    invoke-virtual {v1, p0, v2, v3}, Lsun/misc/Unsafe;->getIntVolatile(Ljava/lang/Object;J)I
-
-    .line 14
-    .line 15
-    .line 16
-    move-result p0
-
-    .line 17
-    sub-int/2addr v0, p0
-
-    .line 18
-    return v0
-.end method
-
-.method public final c()Ly42;
-    .locals 8
-
-    .line 1
-    :goto_0
-    sget-object v0, Lj9;->a:Lsun/misc/Unsafe;
-
-    .line 2
-    .line 3
-    sget-wide v2, Lrh2;->e:J
-
-    .line 4
-    .line 5
-    invoke-virtual {v0, p0, v2, v3}, Lsun/misc/Unsafe;->getIntVolatile(Ljava/lang/Object;J)I
-
-    .line 6
-    .line 7
-    .line 8
-    move-result v4
-
-    .line 9
-    sget-wide v5, Lrh2;->g:J
-
-    .line 10
-    .line 11
-    invoke-virtual {v0, p0, v5, v6}, Lsun/misc/Unsafe;->getIntVolatile(Ljava/lang/Object;J)I
-
-    .line 12
-    .line 13
-    .line 14
-    move-result v1
-
-    .line 15
-    sub-int v1, v4, v1
-
-    .line 16
-    .line 17
-    const/4 v6, 0x0
-
-    .line 18
-    if-nez v1, :cond_0
-
-    .line 19
-    .line 20
-    return-object v6
-
-    .line 21
-    :cond_0
-    and-int/lit8 v7, v4, 0x7f
-
-    .line 22
-    .line 23
-    add-int/lit8 v5, v4, 0x1
-
-    .line 24
-    .line 25
-    move-object v1, p0
-
-    .line 26
-    invoke-virtual/range {v0 .. v5}, Lsun/misc/Unsafe;->compareAndSwapInt(Ljava/lang/Object;JII)Z
-
-    .line 27
-    .line 28
-    .line 29
-    move-result p0
-
-    .line 30
-    if-eqz p0, :cond_2
-
-    .line 31
-    .line 32
-    iget-object p0, v1, Lrh2;->a:Ljava/util/concurrent/atomic/AtomicReferenceArray;
-
-    .line 33
-    .line 34
-    invoke-virtual {p0, v7, v6}, Ljava/util/concurrent/atomic/AtomicReferenceArray;->getAndSet(ILjava/lang/Object;)Ljava/lang/Object;
-
-    .line 35
-    .line 36
-    .line 37
     move-result-object p0
 
-    .line 38
-    check-cast p0, Ly42;
+    .line 7
+    iget p0, p0, Lmq0;->a:I
 
-    .line 39
-    .line 40
-    if-eqz p0, :cond_2
-
-    .line 41
-    .line 42
-    iget-object v0, p0, Ly42;->d:Lsi1;
-
-    .line 43
-    .line 44
-    iget-boolean v0, v0, Lsi1;->a:Z
-
-    .line 45
-    .line 46
-    const/4 v2, 0x1
-
-    .line 47
-    if-ne v0, v2, :cond_1
-
-    .line 48
-    .line 49
-    sget-object v0, Lrh2;->c:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
-
-    .line 50
-    .line 51
-    invoke-virtual {v0, v1}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->decrementAndGet(Ljava/lang/Object;)I
-
-    .line 52
-    .line 53
-    .line 54
-    :cond_1
-    return-object p0
-
-    .line 55
-    :cond_2
-    move-object p0, v1
-
-    .line 56
-    goto :goto_0
+    .line 8
+    .line 9
+    return p0
 .end method
 
-.method public final d(IZ)Ly42;
-    .locals 5
+.method public final c()I
+    .locals 0
 
     .line 1
-    and-int/lit8 p1, p1, 0x7f
+    iget-object p0, p0, Lrh2;->a:Loh2;
 
     .line 2
     .line 3
-    iget-object v0, p0, Lrh2;->a:Ljava/util/concurrent/atomic/AtomicReferenceArray;
+    invoke-virtual {p0}, Loh2;->kk()Lmq0;
 
     .line 4
     .line 5
-    invoke-virtual {v0, p1}, Ljava/util/concurrent/atomic/AtomicReferenceArray;->get(I)Ljava/lang/Object;
+    .line 6
+    move-result-object p0
+
+    .line 7
+    iget p0, p0, Lmq0;->c:I
+
+    .line 8
+    .line 9
+    return p0
+.end method
+
+.method public final d()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lrh2;->a:Loh2;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Loh2;->kk()Lmq0;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    iget p0, p0, Lmq0;->b:I
+
+    .line 8
+    .line 9
+    return p0
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 1
+
+    .line 1
+    if-ne p0, p1, :cond_0
+
+    .line 2
+    .line 3
+    const/4 p0, 0x1
+
+    .line 4
+    return p0
+
+    .line 5
+    :cond_0
+    instance-of v0, p1, Lrh2;
 
     .line 6
     .line 7
-    .line 8
-    move-result-object v1
+    if-nez v0, :cond_1
 
+    .line 8
     .line 9
-    check-cast v1, Ly42;
+    const/4 p0, 0x0
+
+    .line 10
+    return p0
+
+    .line 11
+    :cond_1
+    check-cast p1, Lrh2;
+
+    .line 12
+    .line 13
+    iget-object p0, p0, Lrh2;->a:Loh2;
+
+    .line 14
+    .line 15
+    iget-object p1, p1, Lrh2;->a:Loh2;
+
+    .line 16
+    .line 17
+    invoke-static {p0, p1}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 18
+    .line 19
+    .line 20
+    move-result p0
+
+    .line 21
+    return p0
+.end method
+
+.method public final f()Landroid/view/WindowInsets;
+    .locals 1
+
+    .line 1
+    iget-object p0, p0, Lrh2;->a:Loh2;
+
+    .line 2
+    .line 3
+    instance-of v0, p0, Lhh2;
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    check-cast p0, Lhh2;
+
+    .line 8
+    .line 9
+    iget-object p0, p0, Lhh2;->c:Landroid/view/WindowInsets;
 
     .line 10
     .line 11
-    const/4 v2, 0x0
+    return-object p0
 
     .line 12
-    if-eqz v1, :cond_4
+    :cond_0
+    const/4 p0, 0x0
 
     .line 13
-    .line 14
-    iget-object v3, v1, Ly42;->d:Lsi1;
+    return-object p0
+.end method
 
-    .line 15
-    .line 16
-    iget-boolean v3, v3, Lsi1;->a:Z
+.method public final hashCode()I
+    .locals 0
 
-    .line 17
-    .line 18
-    const/4 v4, 0x1
+    .line 1
+    iget-object p0, p0, Lrh2;->a:Loh2;
 
-    .line 19
-    if-eq v3, v4, :cond_0
+    .line 2
+    .line 3
+    if-nez p0, :cond_0
 
-    .line 20
-    .line 21
-    const/4 v4, 0x0
+    .line 4
+    .line 5
+    const/4 p0, 0x0
 
-    .line 22
+    .line 6
+    return p0
+
+    .line 7
     :cond_0
-    if-ne v4, p2, :cond_4
+    invoke-virtual {p0}, Loh2;->hashCode()I
 
-    .line 23
-    .line 24
-    :cond_1
-    invoke-virtual {v0, p1, v1, v2}, Ljava/util/concurrent/atomic/AtomicReferenceArray;->compareAndSet(ILjava/lang/Object;Ljava/lang/Object;)Z
+    .line 8
+    .line 9
+    .line 10
+    move-result p0
 
-    .line 25
-    .line 26
-    .line 27
-    move-result v3
-
-    .line 28
-    if-eqz v3, :cond_3
-
-    .line 29
-    .line 30
-    if-eqz p2, :cond_2
-
-    .line 31
-    .line 32
-    sget-object p1, Lrh2;->c:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
-
-    .line 33
-    .line 34
-    invoke-virtual {p1, p0}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->decrementAndGet(Ljava/lang/Object;)I
-
-    .line 35
-    .line 36
-    .line 37
-    :cond_2
-    return-object v1
-
-    .line 38
-    :cond_3
-    invoke-virtual {v0, p1}, Ljava/util/concurrent/atomic/AtomicReferenceArray;->get(I)Ljava/lang/Object;
-
-    .line 39
-    .line 40
-    .line 41
-    move-result-object v3
-
-    .line 42
-    if-eq v3, v1, :cond_1
-
-    .line 43
-    .line 44
-    :cond_4
-    return-object v2
+    .line 11
+    return p0
 .end method

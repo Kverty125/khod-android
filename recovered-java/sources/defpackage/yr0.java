@@ -1,23 +1,29 @@
 package defpackage;
 
-import java.text.SimpleDateFormat;
-import java.util.Date;
-import java.util.Locale;
-import java.util.TimeZone;
+import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class yr0 implements bd2 {
-    public static final SimpleDateFormat a;
+public final /* synthetic */ class yr0 implements p91 {
+    public final /* synthetic */ byte a;
 
-    static {
-        SimpleDateFormat simpleDateFormat = new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss.SSS'Z'", Locale.US);
-        a = simpleDateFormat;
-        simpleDateFormat.setTimeZone(TimeZone.getTimeZone("UTC"));
+    public /* synthetic */ yr0(byte b) {
+        this.a = b;
     }
 
-    @Override // defpackage.nb0
+    @Override // defpackage.ob0
     public final void a(Object obj, Object obj2) {
-        ((cd2) obj2).b(a.format((Date) obj));
+        switch (this.a) {
+            case 0:
+                throw new rb0("Couldn't find encoder for type " + obj.getClass().getCanonicalName());
+            case 1:
+                Map.Entry entry = (Map.Entry) obj;
+                q91 q91Var = (q91) obj2;
+                q91Var.a(zm1.f, entry.getKey());
+                q91Var.a(zm1.g, entry.getValue());
+                return;
+            default:
+                throw new rb0("Couldn't find encoder for type " + obj.getClass().getCanonicalName());
+        }
     }
 }

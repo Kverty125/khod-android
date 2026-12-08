@@ -1,191 +1,206 @@
 package defpackage;
 
-import android.R;
 import android.content.Context;
 import android.content.res.ColorStateList;
-import android.content.res.TypedArray;
+import android.graphics.Bitmap;
 import android.graphics.PorterDuff;
 import android.graphics.drawable.Drawable;
-import android.text.method.KeyListener;
-import android.text.method.NumberKeyListener;
+import android.graphics.drawable.RippleDrawable;
+import android.net.Uri;
 import android.util.AttributeSet;
-import android.view.inputmethod.EditorInfo;
-import android.view.inputmethod.InputConnection;
-import android.widget.EditText;
-import android.widget.MultiAutoCompleteTextView;
+import android.widget.ImageView;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class x5 extends MultiAutoCompleteTextView {
-    public static final int[] f = {R.attr.popupBackground};
-    public final l1 c;
-    public final v6 d;
-    public final ak1 e;
+public class x5 extends ImageView {
+    public final m1 c;
+    public final w5 d;
+    public boolean e;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public x5(Context context, AttributeSet attributeSet) {
-        super(context, attributeSet, com.aero.khod.R.attr.autoCompleteTextViewStyle);
-        p82.a(context);
-        x72.a(this, getContext());
-        ph2 ph2VarE2 = ph2.e2(com.aero.khod.R.attr.autoCompleteTextViewStyle, 0, getContext(), attributeSet, f);
-        if (((TypedArray) ph2VarE2.e).hasValue(0)) {
-            setDropDownBackgroundDrawable(ph2VarE2.a2(0));
-        }
-        ph2VarE2.f3();
-        l1 l1Var = new l1(this);
-        this.c = l1Var;
-        l1Var.kk(attributeSet, com.aero.khod.R.attr.autoCompleteTextViewStyle);
-        v6 v6Var = new v6(this);
-        this.d = v6Var;
-        v6Var.f(attributeSet, com.aero.khod.R.attr.autoCompleteTextViewStyle);
-        v6Var.b();
-        ak1 ak1Var = new ak1((EditText) this);
-        this.e = ak1Var;
-        ak1Var.xx(attributeSet, com.aero.khod.R.attr.autoCompleteTextViewStyle);
-        KeyListener keyListener = getKeyListener();
-        if (keyListener instanceof NumberKeyListener) {
-            return;
-        }
-        boolean zIsFocusable = isFocusable();
-        boolean zIsClickable = isClickable();
-        boolean zIsLongClickable = isLongClickable();
-        int inputType = getInputType();
-        KeyListener keyListenerSs = ak1Var.ss(keyListener);
-        if (keyListenerSs != keyListener) {
-            super.setKeyListener(keyListenerSs);
-            setRawInputType(inputType);
-            setFocusable(zIsFocusable);
-            setClickable(zIsClickable);
-            setLongClickable(zIsLongClickable);
-        }
+    public x5(Context context, AttributeSet attributeSet, int i) {
+        super(context, attributeSet, i);
+        f92.a(context);
+        this.e = false;
+        n82.a(this, getContext());
+        m1 m1Var = new m1(this);
+        this.c = m1Var;
+        m1Var.kk(attributeSet, i);
+        w5 w5Var = new w5(this);
+        this.d = w5Var;
+        w5Var.e(attributeSet, i);
     }
 
-    @Override // android.widget.TextView, android.view.View
+    @Override // android.widget.ImageView, android.view.View
     public final void drawableStateChanged() {
         super.drawableStateChanged();
-        l1 l1Var = this.c;
-        if (l1Var != null) {
-            l1Var.a();
+        m1 m1Var = this.c;
+        if (m1Var != null) {
+            m1Var.a();
         }
-        v6 v6Var = this.d;
-        if (v6Var != null) {
-            v6Var.b();
+        w5 w5Var = this.d;
+        if (w5Var != null) {
+            w5Var.a();
         }
     }
 
     public ColorStateList getSupportBackgroundTintList() {
-        l1 l1Var = this.c;
-        if (l1Var != null) {
-            return l1Var.h();
+        m1 m1Var = this.c;
+        if (m1Var != null) {
+            return m1Var.h();
         }
         return null;
     }
 
     public PorterDuff.Mode getSupportBackgroundTintMode() {
-        l1 l1Var = this.c;
-        if (l1Var != null) {
-            return l1Var.ii();
+        m1 m1Var = this.c;
+        if (m1Var != null) {
+            return m1Var.ii();
         }
         return null;
     }
 
-    public ColorStateList getSupportCompoundDrawablesTintList() {
-        return this.d.d();
+    public ColorStateList getSupportImageTintList() {
+        g92 g92Var;
+        w5 w5Var = this.d;
+        if (w5Var == null || (g92Var = (g92) w5Var.c) == null) {
+            return null;
+        }
+        return g92Var.a;
     }
 
-    public PorterDuff.Mode getSupportCompoundDrawablesTintMode() {
-        return this.d.e();
+    public PorterDuff.Mode getSupportImageTintMode() {
+        g92 g92Var;
+        w5 w5Var = this.d;
+        if (w5Var == null || (g92Var = (g92) w5Var.c) == null) {
+            return null;
+        }
+        return g92Var.b;
     }
 
-    @Override // android.widget.TextView, android.view.View
-    public final InputConnection onCreateInputConnection(EditorInfo editorInfo) {
-        InputConnection inputConnectionOnCreateInputConnection = super.onCreateInputConnection(editorInfo);
-        xq0.a0(editorInfo, inputConnectionOnCreateInputConnection, this);
-        return this.e.yy(inputConnectionOnCreateInputConnection, editorInfo);
+    @Override // android.widget.ImageView, android.view.View
+    public final boolean hasOverlappingRendering() {
+        return !(((ImageView) this.d.b).getBackground() instanceof RippleDrawable) && super.hasOverlappingRendering();
     }
 
     @Override // android.view.View
     public void setBackgroundDrawable(Drawable drawable) {
         super.setBackgroundDrawable(drawable);
-        l1 l1Var = this.c;
-        if (l1Var != null) {
-            l1Var.nn();
+        m1 m1Var = this.c;
+        if (m1Var != null) {
+            m1Var.nn();
         }
     }
 
     @Override // android.view.View
     public void setBackgroundResource(int i) {
         super.setBackgroundResource(i);
-        l1 l1Var = this.c;
-        if (l1Var != null) {
-            l1Var.oo(i);
+        m1 m1Var = this.c;
+        if (m1Var != null) {
+            m1Var.oo(i);
         }
     }
 
-    @Override // android.widget.TextView
-    public final void setCompoundDrawables(Drawable drawable, Drawable drawable2, Drawable drawable3, Drawable drawable4) {
-        super.setCompoundDrawables(drawable, drawable2, drawable3, drawable4);
-        v6 v6Var = this.d;
-        if (v6Var != null) {
-            v6Var.b();
+    @Override // android.widget.ImageView
+    public void setImageBitmap(Bitmap bitmap) {
+        super.setImageBitmap(bitmap);
+        w5 w5Var = this.d;
+        if (w5Var != null) {
+            w5Var.a();
         }
     }
 
-    @Override // android.widget.TextView
-    public final void setCompoundDrawablesRelative(Drawable drawable, Drawable drawable2, Drawable drawable3, Drawable drawable4) {
-        super.setCompoundDrawablesRelative(drawable, drawable2, drawable3, drawable4);
-        v6 v6Var = this.d;
-        if (v6Var != null) {
-            v6Var.b();
+    @Override // android.widget.ImageView
+    public void setImageDrawable(Drawable drawable) {
+        w5 w5Var = this.d;
+        if (w5Var != null && drawable != null && !this.e) {
+            w5Var.a = drawable.getLevel();
+        }
+        super.setImageDrawable(drawable);
+        if (w5Var != null) {
+            w5Var.a();
+            if (this.e) {
+                return;
+            }
+            ImageView imageView = (ImageView) w5Var.b;
+            if (imageView.getDrawable() != null) {
+                imageView.getDrawable().setLevel(w5Var.a);
+            }
         }
     }
 
-    @Override // android.widget.AutoCompleteTextView
-    public void setDropDownBackgroundResource(int i) {
-        setDropDownBackgroundDrawable(yq0.pp(getContext(), i));
+    @Override // android.widget.ImageView
+    public void setImageLevel(int i) {
+        super.setImageLevel(i);
+        this.e = true;
     }
 
-    public void setEmojiCompatEnabled(boolean z) {
-        this.e.a2(z);
+    @Override // android.widget.ImageView
+    public void setImageResource(int i) {
+        w5 w5Var = this.d;
+        if (w5Var != null) {
+            ImageView imageView = (ImageView) w5Var.b;
+            if (i != 0) {
+                Drawable drawablePp = zq0.pp(imageView.getContext(), i);
+                if (drawablePp != null) {
+                    g90.a(drawablePp);
+                }
+                imageView.setImageDrawable(drawablePp);
+            } else {
+                imageView.setImageDrawable(null);
+            }
+            w5Var.a();
+        }
     }
 
-    @Override // android.widget.TextView
-    public void setKeyListener(KeyListener keyListener) {
-        super.setKeyListener(this.e.ss(keyListener));
+    @Override // android.widget.ImageView
+    public void setImageURI(Uri uri) {
+        super.setImageURI(uri);
+        w5 w5Var = this.d;
+        if (w5Var != null) {
+            w5Var.a();
+        }
     }
 
     public void setSupportBackgroundTintList(ColorStateList colorStateList) {
-        l1 l1Var = this.c;
-        if (l1Var != null) {
-            l1Var.tt(colorStateList);
+        m1 m1Var = this.c;
+        if (m1Var != null) {
+            m1Var.tt(colorStateList);
         }
     }
 
     public void setSupportBackgroundTintMode(PorterDuff.Mode mode) {
-        l1 l1Var = this.c;
-        if (l1Var != null) {
-            l1Var.uu(mode);
+        m1 m1Var = this.c;
+        if (m1Var != null) {
+            m1Var.uu(mode);
         }
     }
 
-    public void setSupportCompoundDrawablesTintList(ColorStateList colorStateList) {
-        v6 v6Var = this.d;
-        v6Var.ll(colorStateList);
-        v6Var.b();
+    public void setSupportImageTintList(ColorStateList colorStateList) {
+        w5 w5Var = this.d;
+        if (w5Var != null) {
+            g92 g92Var = (g92) w5Var.c;
+            if (g92Var == null) {
+                g92Var = new g92();
+                w5Var.c = g92Var;
+            }
+            g92Var.a = colorStateList;
+            g92Var.d = true;
+            w5Var.a();
+        }
     }
 
-    public void setSupportCompoundDrawablesTintMode(PorterDuff.Mode mode) {
-        v6 v6Var = this.d;
-        v6Var.mm(mode);
-        v6Var.b();
-    }
-
-    @Override // android.widget.TextView
-    public final void setTextAppearance(Context context, int i) {
-        super.setTextAppearance(context, i);
-        v6 v6Var = this.d;
-        if (v6Var != null) {
-            v6Var.g(context, i);
+    public void setSupportImageTintMode(PorterDuff.Mode mode) {
+        w5 w5Var = this.d;
+        if (w5Var != null) {
+            g92 g92Var = (g92) w5Var.c;
+            if (g92Var == null) {
+                g92Var = new g92();
+                w5Var.c = g92Var;
+            }
+            g92Var.b = mode;
+            g92Var.c = true;
+            w5Var.a();
         }
     }
 }

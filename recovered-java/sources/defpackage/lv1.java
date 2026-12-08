@@ -1,53 +1,62 @@
 package defpackage;
 
-import android.view.View;
-import com.google.android.material.behavior.SwipeDismissBehavior;
+import java.util.Iterator;
+import java.util.LinkedHashMap;
+import java.util.Map;
+import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class lv1 implements Runnable {
-    public final /* synthetic */ byte c = 1;
+public final class lv1 {
+    public final iv1 a;
+    public final LinkedHashMap b = new LinkedHashMap();
+    public long c;
     public boolean d;
-    public final Object e;
-    public final Object f;
+    public boolean e;
 
-    public lv1(ku0 ku0Var, au0 au0Var) {
-        au0Var.getClass();
-        this.e = ku0Var;
-        this.f = au0Var;
+    public lv1(iv1 iv1Var) {
+        this.a = iv1Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        nd ndVar;
-        byte b = this.c;
-        Object obj = this.f;
-        Object obj2 = this.e;
-        switch (b) {
-            case 0:
-                if (!this.d) {
-                    ((ku0) obj2).d((au0) obj);
-                    this.d = true;
-                }
-                break;
-            default:
-                View view = (View) obj2;
-                SwipeDismissBehavior swipeDismissBehavior = (SwipeDismissBehavior) obj;
-                ne2 ne2Var = swipeDismissBehavior.a;
-                if (ne2Var != null && ne2Var.f()) {
-                    view.postOnAnimation(this);
-                    break;
-                } else if (this.d && (ndVar = swipeDismissBehavior.b) != null) {
-                    ndVar.a(view);
-                    break;
-                }
-                break;
+    public final long a(boolean z) {
+        long j = this.c + 1;
+        this.c = j;
+        LinkedHashMap linkedHashMap = this.b;
+        boolean zIsEmpty = linkedHashMap.isEmpty();
+        linkedHashMap.put(Long.valueOf(j), new kv1(!this.d, z));
+        if (!zIsEmpty) {
+            return j;
+        }
+        try {
+            this.a.h(Boolean.TRUE);
+            return j;
+        } catch (Throwable th) {
+            linkedHashMap.remove(Long.valueOf(j));
+            throw th;
         }
     }
 
-    public lv1(SwipeDismissBehavior swipeDismissBehavior, View view, boolean z) {
-        this.f = swipeDismissBehavior;
-        this.e = view;
-        this.d = z;
+    public final void b(Set set) {
+        LinkedHashMap linkedHashMap = this.b;
+        boolean zIsEmpty = linkedHashMap.isEmpty();
+        Iterator it = set.iterator();
+        while (it.hasNext()) {
+            linkedHashMap.remove(Long.valueOf(((Number) it.next()).longValue()));
+        }
+        if (zIsEmpty || !linkedHashMap.isEmpty()) {
+            return;
+        }
+        this.a.h(Boolean.FALSE);
+    }
+
+    public final void c() {
+        LinkedHashMap linkedHashMap = new LinkedHashMap();
+        for (Map.Entry entry : this.b.entrySet()) {
+            kv1 kv1Var = (kv1) entry.getValue();
+            if (kv1Var.c || (kv1Var.a && !kv1Var.b)) {
+                linkedHashMap.put(entry.getKey(), entry.getValue());
+            }
+        }
+        b(uy.O(linkedHashMap.keySet()));
     }
 }

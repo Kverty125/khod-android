@@ -1,6 +1,6 @@
 .class public Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;
-.super Lc20;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.super Ld20;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # annotations
@@ -9,7 +9,7 @@
         "<V:",
         "Landroid/view/View;",
         ">",
-        "Lc20;"
+        "Ld20;"
     }
 .end annotation
 
@@ -32,7 +32,7 @@
 
 .field public g:Landroid/view/accessibility/AccessibilityManager;
 
-.field public h:Lfo0;
+.field public h:Lgo0;
 
 .field public final ii:Z
 
@@ -191,7 +191,7 @@
 
     .line 24
     .line 25
-    invoke-static {p1, p3, v0}, Lbb2;->b1(Landroid/content/Context;II)I
+    invoke-static {p1, p3, v0}, Lsb2;->b1(Landroid/content/Context;II)I
 
     .line 26
     .line 27
@@ -220,7 +220,7 @@
 
     .line 39
     .line 40
-    invoke-static {p1, p3, v0}, Lbb2;->b1(Landroid/content/Context;II)I
+    invoke-static {p1, p3, v0}, Lsb2;->b1(Landroid/content/Context;II)I
 
     .line 41
     .line 42
@@ -240,11 +240,11 @@
     move-result-object p1
 
     .line 50
-    sget-object p3, Lw3;->d:Ltf0;
+    sget-object p3, Lx3;->d:Luf0;
 
     .line 51
     .line 52
-    invoke-static {p1, p3}, Lxq0;->c0(Landroid/content/Context;Landroid/view/animation/Interpolator;)Landroid/animation/TimeInterpolator;
+    invoke-static {p1, p3}, Lyq0;->c0(Landroid/content/Context;Landroid/view/animation/Interpolator;)Landroid/animation/TimeInterpolator;
 
     .line 53
     .line 54
@@ -264,11 +264,11 @@
     move-result-object p1
 
     .line 62
-    sget-object p3, Lw3;->c:Ltf0;
+    sget-object p3, Lx3;->c:Luf0;
 
     .line 63
     .line 64
-    invoke-static {p1, p3}, Lxq0;->c0(Landroid/content/Context;Landroid/view/animation/Interpolator;)Landroid/animation/TimeInterpolator;
+    invoke-static {p1, p3}, Lyq0;->c0(Landroid/content/Context;Landroid/view/animation/Interpolator;)Landroid/animation/TimeInterpolator;
 
     .line 65
     .line 66
@@ -324,7 +324,7 @@
 
     .line 90
     .line 91
-    iget-object v0, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->h:Lfo0;
+    iget-object v0, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->h:Lgo0;
 
     .line 92
     .line 93
@@ -332,16 +332,16 @@
 
     .line 94
     .line 95
-    new-instance v0, Lfo0;
+    new-instance v0, Lgo0;
 
     .line 96
     .line 97
-    invoke-direct {v0, p0, p2, p3}, Lfo0;-><init>(Lc20;Landroid/view/View;B)V
+    invoke-direct {v0, p0, p2, p3}, Lgo0;-><init>(Ld20;Landroid/view/View;B)V
 
     .line 98
     .line 99
     .line 100
-    iput-object v0, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->h:Lfo0;
+    iput-object v0, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->h:Lgo0;
 
     .line 101
     .line 102
@@ -350,14 +350,14 @@
     .line 103
     .line 104
     .line 105
-    new-instance p1, Lbr;
+    new-instance p1, Ldr;
 
     .line 106
     .line 107
     const/4 v0, 0x2
 
     .line 108
-    invoke-direct {p1, p0, v0}, Lbr;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {p1, p0, v0}, Ldr;-><init>(Ljava/lang/Object;B)V
 
     .line 109
     .line 110
@@ -493,14 +493,14 @@
     move-result-object p1
 
     .line 59
-    new-instance p3, Lgo0;
+    new-instance p3, Lho0;
 
     .line 60
     .line 61
     const/4 p4, 0x0
 
     .line 62
-    invoke-direct {p3, p4, p2, p0}, Lgo0;-><init>(BLandroid/view/View;Ljava/lang/Object;)V
+    invoke-direct {p3, p4, p2, p0}, Lho0;-><init>(BLandroid/view/View;Ljava/lang/Object;)V
 
     .line 63
     .line 64
@@ -647,14 +647,14 @@
     move-result-object v0
 
     .line 42
-    new-instance v1, Lgo0;
+    new-instance v1, Lho0;
 
     .line 43
     .line 44
     const/4 v2, 0x0
 
     .line 45
-    invoke-direct {v1, v2, p1, p0}, Lgo0;-><init>(BLandroid/view/View;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p1, p0}, Lho0;-><init>(BLandroid/view/View;Ljava/lang/Object;)V
 
     .line 46
     .line 47
@@ -862,7 +862,7 @@
     .line 87
     .line 88
     .line 89
-    invoke-static {}, Lm40;->a()V
+    invoke-static {}, Ln40;->a()V
 
     .line 90
     .line 91

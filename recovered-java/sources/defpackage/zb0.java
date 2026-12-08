@@ -1,32 +1,26 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class zb0 extends ac0 {
-    public final long a;
-    public final long b;
+public final class zb0 extends bc0 {
+    public final String a;
 
-    public zb0(long j, long j2) {
-        this.a = j;
-        this.b = j2;
+    public zb0(String str) {
+        this.a = str;
     }
 
     public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+        if (this != obj) {
+            return (obj instanceof zb0) && this.a.equals(((zb0) obj).a);
         }
-        if (!(obj instanceof zb0)) {
-            return false;
-        }
-        zb0 zb0Var = (zb0) obj;
-        return this.a == zb0Var.a && this.b == zb0Var.b;
+        return true;
     }
 
     public final int hashCode() {
-        return Long.hashCode(this.b) + (Long.hashCode(this.a) * 31);
+        return this.a.hashCode();
     }
 
     public final String toString() {
-        return "Running(done=" + this.a + ", total=" + this.b + ")";
+        return ty1.mm("Failed(message=", this.a, ")");
     }
 }

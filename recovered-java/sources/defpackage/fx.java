@@ -2,49 +2,65 @@ package defpackage;
 
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class fx implements dx {
-    public static final Map b;
-    public final Class a;
+public final class fx {
+    public final String a;
+    public final String b;
+    public final List c;
 
-    static {
-        List listH3 = uy.h3(gk0.class, rk0.class, vk0.class, wk0.class, xk0.class, sc2.class, mh2.class, yk0.class, zk0.class, al0.class, hk0.class, ik0.class, jk0.class, kk0.class, lk0.class, mk0.class, nk0.class, ok0.class, pk0.class, qk0.class, sk0.class, tk0.class, uk0.class);
-        ArrayList arrayList = new ArrayList(vy.j1(listH3, 10));
-        int i = 0;
-        for (Object obj : listH3) {
-            int i2 = i + 1;
-            if (i < 0) {
-                uy.j0();
+    public fx(String str, String str2, List list) {
+        str2.getClass();
+        this.a = str;
+        this.b = str2;
+        this.c = list;
+        if (!fy.a.e(str)) {
+            n40.qq("Failed requirement.");
+            throw null;
+        }
+        int length = u02.K(str2).toString().length();
+        if (1 <= length && length < 41) {
+            for (int i = 0; i < str2.length(); i++) {
+                if (!Character.isISOControl(str2.charAt(i))) {
+                }
+            }
+            if (list.size() > 60 || uy.O(list).size() != list.size()) {
+                n40.qq("Failed requirement.");
                 throw null;
             }
-            arrayList.add(new yg1((Class) obj, Integer.valueOf(i)));
-            i = i2;
+            return;
         }
-        b = x01.i1(arrayList);
+        n40.qq("Bad name");
+        throw null;
     }
 
-    public fx(Class cls) {
-        cls.getClass();
-        this.a = cls;
-    }
-
-    @Override // defpackage.dx
-    public final Class a() {
-        return this.a;
+    public static fx a(fx fxVar, ArrayList arrayList) {
+        String str = fxVar.a;
+        String str2 = fxVar.b;
+        str2.getClass();
+        return new fx(str, str2, arrayList);
     }
 
     public final boolean equals(Object obj) {
-        return (obj instanceof fx) && pq0.qq(this).equals(pq0.qq((fx) obj));
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof fx)) {
+            return false;
+        }
+        fx fxVar = (fx) obj;
+        return this.a.equals(fxVar.a) && zq0.a(this.b, fxVar.b) && this.c.equals(fxVar.c);
     }
 
     public final int hashCode() {
-        return pq0.qq(this).hashCode();
+        return this.c.hashCode() + vj0.f(this.a.hashCode() * 31, 31, this.b);
     }
 
     public final String toString() {
-        return this.a.toString() + " (Kotlin reflection is not available)";
+        StringBuilder sbSs = vj0.ss("ClassGroup(id=", this.a, ", name=", this.b, ", studentIds=");
+        sbSs.append(this.c);
+        sbSs.append(")");
+        return sbSs.toString();
     }
 }

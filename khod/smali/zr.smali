@@ -1,79 +1,128 @@
-.class public final Lzr;
+.class public abstract Lzr;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
-# instance fields
-.field public final synthetic c:B
+# static fields
+.field public static final a:Ljava/nio/charset/Charset;
 
-.field public final synthetic d:Ljava/net/HttpURLConnection;
+.field public static final b:Ljava/nio/charset/Charset;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/net/HttpURLConnection;B)V
-    .locals 0
-
-    .line 1
-    iput-byte p2, p0, Lzr;->c:B
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Lzr;->d:Ljava/net/HttpURLConnection;
-
-    .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final run()V
+.method static constructor <clinit>()V
     .locals 1
 
     .line 1
-    iget-byte v0, p0, Lzr;->c:B
+    const-string v0, "UTF-8"
 
     .line 2
     .line 3
-    iget-object p0, p0, Lzr;->d:Ljava/net/HttpURLConnection;
+    invoke-static {v0}, Ljava/nio/charset/Charset;->forName(Ljava/lang/String;)Ljava/nio/charset/Charset;
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
-
     .line 6
-    .line 7
-    .line 8
-    invoke-virtual {p0}, Ljava/net/HttpURLConnection;->disconnect()V
+    move-result-object v0
 
+    .line 7
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
     .line 9
     .line 10
-    .line 11
-    return-void
+    sput-object v0, Lzr;->a:Ljava/nio/charset/Charset;
 
+    .line 11
     .line 12
-    :pswitch_0
-    invoke-virtual {p0}, Ljava/net/HttpURLConnection;->disconnect()V
+    const-string v0, "UTF-16"
 
     .line 13
     .line 14
+    invoke-static {v0}, Ljava/nio/charset/Charset;->forName(Ljava/lang/String;)Ljava/nio/charset/Charset;
+
     .line 15
-    return-void
-
     .line 16
-    nop
-
     .line 17
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    move-result-object v0
+
+    .line 18
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 19
+    .line 20
+    .line 21
+    const-string v0, "UTF-16BE"
+
+    .line 22
+    .line 23
+    invoke-static {v0}, Ljava/nio/charset/Charset;->forName(Ljava/lang/String;)Ljava/nio/charset/Charset;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object v0
+
+    .line 27
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 28
+    .line 29
+    .line 30
+    const-string v0, "UTF-16LE"
+
+    .line 31
+    .line 32
+    invoke-static {v0}, Ljava/nio/charset/Charset;->forName(Ljava/lang/String;)Ljava/nio/charset/Charset;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object v0
+
+    .line 36
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 37
+    .line 38
+    .line 39
+    const-string v0, "US-ASCII"
+
+    .line 40
+    .line 41
+    invoke-static {v0}, Ljava/nio/charset/Charset;->forName(Ljava/lang/String;)Ljava/nio/charset/Charset;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object v0
+
+    .line 45
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 46
+    .line 47
+    .line 48
+    sput-object v0, Lzr;->b:Ljava/nio/charset/Charset;
+
+    .line 49
+    .line 50
+    const-string v0, "ISO-8859-1"
+
+    .line 51
+    .line 52
+    invoke-static {v0}, Ljava/nio/charset/Charset;->forName(Ljava/lang/String;)Ljava/nio/charset/Charset;
+
+    .line 53
+    .line 54
+    .line 55
+    move-result-object v0
+
+    .line 56
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 57
+    .line 58
+    .line 59
+    return-void
 .end method

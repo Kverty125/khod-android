@@ -1,13 +1,11 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class gn extends pz {
-    public static final /* synthetic */ long c = j9.a.objectFieldOffset(gn.class.getDeclaredField("_resumed$volatile"));
-    private volatile /* synthetic */ int _resumed$volatile;
+public interface gn extends t10 {
+    void nn(Object obj);
 
-    public gn(fn fnVar, Throwable th, boolean z) {
-        super(th, z);
-        this._resumed$volatile = 0;
-    }
+    void oo(Object obj, sk0 sk0Var);
+
+    on pp(Object obj, sk0 sk0Var);
 }

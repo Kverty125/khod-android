@@ -1,32 +1,31 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import java.io.BufferedWriter;
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.concurrent.LinkedBlockingQueue;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class sj {
-    public static final sj c;
-    public static final sj d;
-    public static final sj e;
-    public static final /* synthetic */ sj[] f;
+    public final mj a;
+    public Process b;
+    public BufferedWriter c;
+    public final LinkedBlockingQueue d;
+    public final HashSet e;
+    public final HashMap f;
+    public boolean g;
 
-    static {
-        sj sjVar = new sj("PRIMARY", 0);
-        c = sjVar;
-        sj sjVar2 = new sj("NEUTRAL", 1);
-        d = sjVar2;
-        sj sjVar3 = new sj("TEXT", 2);
-        e = sjVar3;
-        sj[] sjVarArr = {sjVar, sjVar2, sjVar3};
-        f = sjVarArr;
-        r40.qq(sjVarArr);
+    public sj(mj mjVar) {
+        mjVar.getClass();
+        this.a = mjVar;
+        this.d = new LinkedBlockingQueue(4096);
+        this.e = new HashSet();
+        this.f = new HashMap();
     }
 
-    public static sj valueOf(String str) {
-        return (sj) Enum.valueOf(sj.class, str);
-    }
-
-    public static sj[] values() {
-        return (sj[]) f.clone();
+    public final boolean a() {
+        Process process = this.b;
+        return process != null && process.isAlive();
     }
 }

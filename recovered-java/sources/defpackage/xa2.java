@@ -1,43 +1,57 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import java.util.Map;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class xa2 {
-    public static xa2 d;
-    public long a;
-    public long b;
-    public boolean c;
+    public final za2 a;
+    public final Map b;
+    public final Double c;
+    public final Double d;
+    public final boolean e;
 
-    public final void a(double d2, double d3, long j) {
-        float f = (j - 946728000000L) / 8.64E7f;
-        float f2 = (0.01720197f * f) + 6.24006f;
-        double d4 = f2;
-        double dSin = (Math.sin(f2 * 3.0f) * 5.236000106378924E-6d) + (Math.sin(2.0f * f2) * 3.4906598739326E-4d) + (Math.sin(d4) * 0.03341960161924362d) + d4 + 1.796593063d + 3.141592653589793d;
-        double d5 = (-d3) / 360.0d;
-        double dSin2 = (Math.sin(2.0d * dSin) * (-0.0069d)) + (Math.sin(d4) * 0.0053d) + ((double) (Math.round(((double) (f - 9.0E-4f)) - d5) + 9.0E-4f)) + d5;
-        double dAsin = Math.asin(Math.sin(dSin) * 0.3979486262630266d);
-        double d6 = d2 * 0.01745329238474369d;
-        double dSin3 = ((-0.10452846616578243d) - (Math.sin(dAsin) * Math.sin(d6))) / (Math.cos(dAsin) * Math.cos(d6));
-        if (dSin3 >= 1.0d) {
-            this.c = true;
-            this.a = -1L;
-            this.b = -1L;
-        } else {
-            if (dSin3 <= -1.0d) {
-                this.c = false;
-                this.a = -1L;
-                this.b = -1L;
-                return;
-            }
-            double dAcos = (float) (Math.acos(dSin3) / 6.283185307179586d);
-            this.a = Math.round((dSin2 + dAcos) * 8.64E7d) + 946728000000L;
-            long jRound = Math.round((dSin2 - dAcos) * 8.64E7d) + 946728000000L;
-            this.b = jRound;
-            if (jRound >= j || this.a <= j) {
-                this.c = true;
-            } else {
-                this.c = false;
-            }
+    public /* synthetic */ xa2(za2 za2Var, Double d, Double d2, int i) {
+        this(za2Var, kb0.c, (i & 4) != 0 ? null : d, (i & 8) != 0 ? null : d2, false);
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (!(obj instanceof xa2)) {
+            return false;
+        }
+        xa2 xa2Var = (xa2) obj;
+        return zq0.a(this.a, xa2Var.a) && zq0.a(this.b, xa2Var.b) && zq0.a(this.c, xa2Var.c) && zq0.a(this.d, xa2Var.d) && this.e == xa2Var.e;
+    }
+
+    public final int hashCode() {
+        int iHashCode = (this.b.hashCode() + (this.a.hashCode() * 31)) * 31;
+        Double d = this.c;
+        int iHashCode2 = (iHashCode + (d == null ? 0 : d.hashCode())) * 31;
+        Double d2 = this.d;
+        return Boolean.hashCode(this.e) + ((iHashCode2 + (d2 != null ? d2.hashCode() : 0)) * 31);
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("TrapperCandidateResult(score=");
+        sb.append(this.a);
+        sb.append(", punishments=");
+        sb.append(this.b);
+        sb.append(", verifiedBestCp=");
+        sb.append(this.c);
+        sb.append(", effectiveLossCp=");
+        sb.append(this.d);
+        sb.append(", fullyVerified=");
+        return ty1.qq(sb, this.e, ")");
+    }
+
+    public xa2(za2 za2Var, Map map, Double d, Double d2, boolean z) {
+        this.a = za2Var;
+        this.b = map;
+        this.c = d;
+        this.d = d2;
+        this.e = z;
     }
 }

@@ -1,39 +1,7 @@
 package defpackage;
 
-import android.os.Bundle;
-import java.util.ArrayList;
-import java.util.LinkedHashSet;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class j4 implements lt1 {
-    public final /* synthetic */ byte a;
-    public final Object b;
-
-    public j4(r4 r4Var) {
-        this.a = (byte) 1;
-        this.b = new LinkedHashSet();
-        r4Var.e("androidx.savedstate.Restarter", this);
-    }
-
-    @Override // defpackage.lt1
-    public final Bundle a() {
-        byte b = this.a;
-        Object obj = this.b;
-        switch (b) {
-            case 0:
-                Bundle bundle = new Bundle();
-                ((l4) obj).mm();
-                return bundle;
-            default:
-                Bundle bundle2 = new Bundle();
-                bundle2.putStringArrayList("classes_to_restore", new ArrayList<>((LinkedHashSet) obj));
-                return bundle2;
-        }
-    }
-
-    public j4(l4 l4Var) {
-        this.a = (byte) 0;
-        this.b = l4Var;
-    }
+public final class j4 {
+    public static final j4 a = new j4();
 }

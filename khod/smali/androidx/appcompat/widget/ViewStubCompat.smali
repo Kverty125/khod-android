@@ -1,6 +1,6 @@
 .class public final Landroidx/appcompat/widget/ViewStubCompat;
 .super Landroid/view/View;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
@@ -30,7 +30,7 @@
 
     .line 6
     .line 7
-    sget-object v1, Ldo1;->a0:[I
+    sget-object v1, Ljo1;->a0:[I
 
     .line 8
     .line 9
@@ -265,7 +265,7 @@
 
     .line 72
     .line 73
-    invoke-static {p0}, Lm40;->qq(Ljava/lang/String;)V
+    invoke-static {p0}, Ln40;->qq(Ljava/lang/String;)V
 
     .line 74
     .line 75
@@ -278,7 +278,7 @@
 
     .line 78
     .line 79
-    invoke-static {p0}, Lm40;->f(Ljava/lang/String;)V
+    invoke-static {p0}, Ln40;->f(Ljava/lang/String;)V
 
     .line 80
     .line 81
@@ -381,7 +381,7 @@
     return-void
 .end method
 
-.method public setOnInflateListener(Lbf2;)V
+.method public setOnInflateListener(Lvf2;)V
     .locals 0
 
     .line 1
@@ -429,7 +429,7 @@
 
     .line 18
     .line 19
-    invoke-static {p0}, Lm40;->f(Ljava/lang/String;)V
+    invoke-static {p0}, Ln40;->f(Ljava/lang/String;)V
 
     .line 20
     .line 21

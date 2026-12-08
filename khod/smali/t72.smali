@@ -1,295 +1,532 @@
-.class public final Lt72;
+.class public final synthetic Lt72;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Lhk0;
+
+
+# instance fields
+.field public final synthetic c:B
+
+.field public final synthetic d:Lw72;
 
 
 # direct methods
-.method public static a(Landroid/view/View;Lo10;)Lo10;
-    .locals 9
+.method public synthetic constructor <init>(Lw72;B)V
+    .locals 0
 
     .line 1
-    const-string v0, "ReceiveContent"
+    iput-byte p2, p0, Lt72;->c:B
 
     .line 2
     .line 3
-    const/4 v1, 0x3
+    iput-object p1, p0, Lt72;->d:Lw72;
 
     .line 4
-    invoke-static {v0, v1}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
-
     .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 6
     .line 7
-    move-result v0
-
     .line 8
-    if-eqz v0, :cond_0
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Ljava/lang/Object;
+    .locals 15
+
+    .line 1
+    iget-byte v0, p0, Lt72;->c:B
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object p0, p0, Lt72;->d:Lw72;
+
+    .line 7
+    .line 8
+    sget-object v0, Lod2;->ww:Lwq1;
 
     .line 9
     .line 10
-    invoke-static {p1}, Ljava/util/Objects;->toString(Ljava/lang/Object;)Ljava/lang/String;
+    iget-object p0, p0, Lw72;->a:Landroid/content/Context;
 
     .line 11
     .line 12
-    .line 13
-    :cond_0
-    iget-object v0, p1, Lo10;->a:Ln10;
+    invoke-static {p0}, Lwq1;->kk(Landroid/content/Context;)Ldh1;
 
+    .line 13
     .line 14
     .line 15
-    invoke-interface {v0}, Ln10;->e()I
+    move-result-object p0
 
     .line 16
-    .line 17
-    .line 18
-    move-result v1
+    return-object p0
 
+    .line 17
+    :pswitch_0
+    iget-object v2, p0, Lt72;->d:Lw72;
+
+    .line 18
     .line 19
-    const/4 v2, 0x2
+    const-string p0, "https://chess.extension-bot.com"
 
     .line 20
-    if-ne v1, v2, :cond_1
-
     .line 21
+    invoke-static {p0}, Lu02;->m(Ljava/lang/CharSequence;)Z
+
     .line 22
-    return-object p1
-
     .line 23
-    :cond_1
-    invoke-interface {v0}, Ln10;->a()Landroid/content/ClipData;
-
     .line 24
-    .line 25
-    .line 26
-    move-result-object p1
+    move-result p0
 
+    .line 25
+    if-nez p0, :cond_7
+
+    .line 26
     .line 27
-    invoke-interface {v0}, Ln10;->b()I
+    iget-object p0, v2, Lw72;->h:Lz91;
 
     .line 28
     .line 29
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
     .line 30
-    move-result v0
-
     .line 31
-    check-cast p0, Landroid/widget/TextView;
-
     .line 32
+    move-result-wide v0
+
     .line 33
-    invoke-virtual {p0}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
+    monitor-enter p0
 
     .line 34
+    :try_start_0
+    iget-wide v3, p0, Lz91;->b:J
+
     .line 35
     .line 36
-    move-result-object v1
+    sub-long v5, v3, v0
 
     .line 37
-    check-cast v1, Landroid/text/Editable;
-
     .line 38
-    .line 39
-    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+    const-wide/32 v8, 0x1b7740
 
+    .line 39
     .line 40
     .line 41
-    .line 42
-    move-result-object p0
+    cmp-long v5, v5, v8
 
+    .line 42
     .line 43
-    const/4 v2, 0x0
+    const-wide/16 v10, 0x0
 
     .line 44
-    move v3, v2
-
     .line 45
-    move v4, v3
+    if-lez v5, :cond_0
 
     .line 46
-    :goto_0
-    invoke-virtual {p1}, Landroid/content/ClipData;->getItemCount()I
-
     .line 47
+    iput-wide v10, p0, Lz91;->b:J
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_2
+
     .line 48
     .line 49
-    move-result v5
+    move-wide v3, v10
 
     .line 50
-    if-ge v3, v5, :cond_6
+    :cond_0
+    cmp-long v0, v0, v3
 
     .line 51
     .line 52
-    invoke-virtual {p1, v3}, Landroid/content/ClipData;->getItemAt(I)Landroid/content/ClipData$Item;
+    const/4 v12, 0x1
 
     .line 53
-    .line 54
-    .line 55
-    move-result-object v5
+    const/4 v13, 0x0
 
+    .line 54
+    if-ltz v0, :cond_1
+
+    .line 55
     .line 56
-    const/4 v6, 0x1
+    move v0, v12
 
     .line 57
-    and-int/lit8 v7, v0, 0x1
+    goto :goto_0
 
     .line 58
+    :cond_1
+    move v0, v13
+
     .line 59
-    if-eqz v7, :cond_2
+    :goto_0
+    monitor-exit p0
 
     .line 60
-    .line 61
-    invoke-virtual {v5, p0}, Landroid/content/ClipData$Item;->coerceToText(Landroid/content/Context;)Ljava/lang/CharSequence;
+    if-eqz v0, :cond_7
 
+    .line 61
     .line 62
+    new-instance p0, Lz72;
+
     .line 63
     .line 64
-    move-result-object v5
+    iget-object v14, v2, Lw72;->g:Lrv1;
 
     .line 65
-    instance-of v7, v5, Landroid/text/Spanned;
-
     .line 66
+    sget-object v0, Lu72;->jj:Lu72;
+
     .line 67
-    if-eqz v7, :cond_3
-
     .line 68
-    .line 69
-    invoke-interface {v5}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
+    sget-object v0, Lv72;->jj:Lv72;
 
+    .line 69
     .line 70
+    new-instance v0, Liv1;
+
     .line 71
     .line 72
-    move-result-object v5
+    const-class v3, Lw72;
 
     .line 73
-    goto :goto_1
-
     .line 74
-    :cond_2
-    invoke-virtual {v5, p0}, Landroid/content/ClipData$Item;->coerceToStyledText(Landroid/content/Context;)Ljava/lang/CharSequence;
+    const-string v4, "post"
 
     .line 75
     .line 76
-    .line 77
-    move-result-object v5
+    const-string v5, "post(Lorg/json/JSONArray;)Lcom/chess/assistant/TelemetryDelivery$Reply;"
 
+    .line 77
     .line 78
-    :cond_3
-    :goto_1
-    if-eqz v5, :cond_5
+    const/4 v6, 0x0
 
     .line 79
+    const/4 v7, 0x3
+
     .line 80
-    if-nez v4, :cond_4
+    const/4 v1, 0x1
 
     .line 81
-    .line 82
-    invoke-static {v1}, Landroid/text/Selection;->getSelectionStart(Ljava/lang/CharSequence;)I
+    invoke-direct/range {v0 .. v7}, Liv1;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;IB)V
 
+    .line 82
     .line 83
     .line 84
+    invoke-direct {p0, v14, v0}, Lz72;-><init>(Lrv1;Liv1;)V
+
     .line 85
-    move-result v4
-
     .line 86
-    invoke-static {v1}, Landroid/text/Selection;->getSelectionEnd(Ljava/lang/CharSequence;)I
-
     .line 87
+    :cond_2
+    iget-object v0, v2, Lw72;->c:Lw1;
+
     .line 88
     .line 89
-    move-result v7
+    invoke-virtual {v0}, Lw1;->c()Ljava/util/List;
 
     .line 90
-    invoke-static {v4, v7}, Ljava/lang/Math;->min(II)I
-
     .line 91
     .line 92
+    move-result-object v0
+
     .line 93
-    move-result v8
+    const/16 v1, 0x32
 
     .line 94
-    invoke-static {v2, v8}, Ljava/lang/Math;->max(II)I
-
     .line 95
+    invoke-static {v0, v1}, Luy;->E(Ljava/lang/Iterable;I)Ljava/util/List;
+
     .line 96
     .line 97
-    move-result v8
-
     .line 98
-    invoke-static {v4, v7}, Ljava/lang/Math;->max(II)I
+    move-result-object v0
 
     .line 99
+    invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
+
     .line 100
     .line 101
-    move-result v4
-
     .line 102
-    invoke-static {v2, v4}, Ljava/lang/Math;->max(II)I
+    move-result v3
 
     .line 103
+    if-nez v3, :cond_7
+
     .line 104
     .line 105
-    move-result v4
+    invoke-virtual {p0, v0, v12}, Lz72;->a(Ljava/util/List;Z)Ljava/lang/Boolean;
 
     .line 106
-    invoke-static {v1, v4}, Landroid/text/Selection;->setSelection(Landroid/text/Spannable;I)V
-
     .line 107
     .line 108
+    move-result-object v3
+
     .line 109
-    invoke-interface {v1, v8, v4, v5}, Landroid/text/Editable;->replace(IILjava/lang/CharSequence;)Landroid/text/Editable;
+    if-eqz v3, :cond_3
 
     .line 110
     .line 111
+    invoke-virtual {v3}, Ljava/lang/Boolean;->booleanValue()Z
+
     .line 112
-    move v4, v6
-
     .line 113
-    goto :goto_2
-
     .line 114
-    :cond_4
-    invoke-static {v1}, Landroid/text/Selection;->getSelectionEnd(Ljava/lang/CharSequence;)I
+    move-result v3
 
     .line 115
+    goto :goto_1
+
     .line 116
+    :cond_3
+    move v3, v13
+
     .line 117
-    move-result v6
+    :goto_1
+    if-nez v3, :cond_6
 
     .line 118
-    const-string v7, "\n"
-
     .line 119
-    .line 120
-    invoke-interface {v1, v6, v7}, Landroid/text/Editable;->insert(ILjava/lang/CharSequence;)Landroid/text/Editable;
+    iget-boolean p0, p0, Lz72;->d:Z
 
+    .line 120
     .line 121
+    if-eqz p0, :cond_7
+
     .line 122
     .line 123
-    invoke-static {v1}, Landroid/text/Selection;->getSelectionEnd(Ljava/lang/CharSequence;)I
+    iget-object p0, v2, Lw72;->h:Lz91;
 
     .line 124
     .line 125
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
     .line 126
-    move-result v6
-
     .line 127
-    invoke-interface {v1, v6, v5}, Landroid/text/Editable;->insert(ILjava/lang/CharSequence;)Landroid/text/Editable;
-
     .line 128
+    move-result-wide v0
+
     .line 129
+    monitor-enter p0
+
     .line 130
-    :cond_5
-    :goto_2
-    add-int/lit8 v3, v3, 0x1
+    :try_start_1
+    iget v2, p0, Lz91;->a:I
 
     .line 131
     .line 132
-    goto :goto_0
+    add-int/2addr v2, v12
 
     .line 133
-    :cond_6
-    const/4 p0, 0x0
+    const/16 v3, 0x10
 
     .line 134
+    .line 135
+    if-le v2, v3, :cond_4
+
+    .line 136
+    .line 137
+    move v2, v3
+
+    .line 138
+    :cond_4
+    iput v2, p0, Lz91;->a:I
+
+    .line 139
+    .line 140
+    sub-int/2addr v2, v12
+
+    .line 141
+    const/16 v3, 0xa
+
+    .line 142
+    .line 143
+    invoke-static {v2, v13, v3}, La51;->jj(III)I
+
+    .line 144
+    .line 145
+    .line 146
+    move-result v2
+
+    .line 147
+    const-wide/32 v3, 0xea60
+
+    .line 148
+    .line 149
+    .line 150
+    shl-long/2addr v3, v2
+
+    .line 151
+    cmp-long v2, v3, v8
+
+    .line 152
+    .line 153
+    if-gtz v2, :cond_5
+
+    .line 154
+    .line 155
+    move-wide v8, v3
+
+    .line 156
+    :cond_5
+    add-long/2addr v0, v8
+
+    .line 157
+    iput-wide v0, p0, Lz91;->b:J
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 158
+    .line 159
+    monitor-exit p0
+
+    .line 160
+    goto :goto_3
+
+    .line 161
+    :goto_2
+    :try_start_2
+    monitor-exit p0
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+
+    .line 162
+    throw v0
+
+    .line 163
+    :catchall_0
+    move-exception v0
+
+    .line 164
+    goto :goto_2
+
+    .line 165
+    :cond_6
+    iget-object v3, v2, Lw72;->h:Lz91;
+
+    .line 166
+    .line 167
+    monitor-enter v3
+
+    .line 168
+    :try_start_3
+    iput v13, v3, Lz91;->a:I
+
+    .line 169
+    .line 170
+    iput-wide v10, v3, Lz91;->b:J
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_1
+
+    .line 171
+    .line 172
+    monitor-exit v3
+
+    .line 173
+    iget-object v3, v2, Lw72;->c:Lw1;
+
+    .line 174
+    .line 175
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    .line 176
+    .line 177
+    .line 178
+    move-result v4
+
+    .line 179
+    invoke-virtual {v3}, Lw1;->c()Ljava/util/List;
+
+    .line 180
+    .line 181
+    .line 182
+    move-result-object v5
+
+    .line 183
+    invoke-static {v5, v4}, Luy;->we(Ljava/lang/Iterable;I)Ljava/util/List;
+
+    .line 184
+    .line 185
+    .line 186
+    move-result-object v4
+
+    .line 187
+    invoke-virtual {v3, v4}, Lw1;->oo(Ljava/util/List;)V
+
+    .line 188
+    .line 189
+    .line 190
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    .line 191
+    .line 192
+    .line 193
+    move-result v0
+
+    .line 194
+    if-ge v0, v1, :cond_2
+
+    .line 195
+    .line 196
+    :cond_7
+    :goto_3
+    sget-object p0, Lqc2;->a:Lqc2;
+
+    .line 197
+    .line 198
     return-object p0
+
+    .line 199
+    :goto_4
+    :try_start_4
+    monitor-exit v3
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_1
+
+    .line 200
+    throw p0
+
+    .line 201
+    :catchall_1
+    move-exception v0
+
+    .line 202
+    move-object p0, v0
+
+    .line 203
+    goto :goto_4
+
+    .line 204
+    :goto_5
+    :try_start_5
+    monitor-exit p0
+    :try_end_5
+    .catchall {:try_start_5 .. :try_end_5} :catchall_2
+
+    .line 205
+    throw v0
+
+    .line 206
+    :catchall_2
+    move-exception v0
+
+    .line 207
+    goto :goto_5
+
+    .line 208
+    nop
+
+    .line 209
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

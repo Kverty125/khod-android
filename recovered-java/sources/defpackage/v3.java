@@ -1,29 +1,29 @@
 package defpackage;
 
-import java.util.ArrayList;
+import android.content.Context;
+import android.os.Build;
+import android.os.Handler;
+import android.os.Looper;
+import android.view.Choreographer;
+import java.util.Random;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class v3 {
-    public static final ThreadLocal ii = new ThreadLocal();
-    public final c60 e;
-    public xh2 h;
-    public final nx1 a = new nx1(0);
-    public final ArrayList b = new ArrayList();
-    public final ag c = new ag(this, (byte) 5);
-    public final y d = new y(this, (byte) 1);
-    public boolean f = false;
-    public float g = 1.0f;
+public final /* synthetic */ class v3 implements Choreographer.FrameCallback {
+    public final /* synthetic */ byte a = 1;
+    public final /* synthetic */ Object b;
 
-    public v3(c60 c60Var) {
-        this.e = c60Var;
-    }
-
-    public static v3 a() {
-        ThreadLocal threadLocal = ii;
-        if (threadLocal.get() == null) {
-            threadLocal.set(new v3(new c60((byte) 2)));
+    @Override // android.view.Choreographer.FrameCallback
+    public final void doFrame(long j) {
+        byte b = this.a;
+        Object obj = this.b;
+        switch (b) {
+            case 0:
+                ((z) obj).run();
+                break;
+            default:
+                (Build.VERSION.SDK_INT >= 28 ? Handler.createAsync(Looper.getMainLooper()) : new Handler(Looper.getMainLooper())).postDelayed(new t4((Context) obj, (byte) 2), new Random().nextInt(1000) + 5000);
+                break;
         }
-        return (v3) threadLocal.get();
     }
 }

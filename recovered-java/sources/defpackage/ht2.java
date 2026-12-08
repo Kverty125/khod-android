@@ -1,45 +1,37 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ht2 extends ds2 {
-    public final /* synthetic */ byte d;
-    public final /* synthetic */ Object e;
+public final class ht2 extends hr2 {
+    private static final ht2 zzb;
+    private int zzd;
+    private boolean zze;
+    private boolean zzf;
 
-    public /* synthetic */ ht2(Object obj, byte b) {
-        this.d = b;
-        this.e = obj;
+    static {
+        ht2 ht2Var = new ht2();
+        zzb = ht2Var;
+        hr2.f(ht2.class, ht2Var);
     }
 
-    @Override // defpackage.ds2
-    public final void a() {
-        switch (this.d) {
-            case 0:
-                synchronized (((xt2) this.e).f) {
-                    if (((xt2) this.e).kk.get() > 0 && ((xt2) this.e).kk.decrementAndGet() > 0) {
-                        ((xt2) this.e).b.g("Leaving the connection open for other ongoing calls.", new Object[0]);
-                        return;
-                    }
-                    xt2 xt2Var = (xt2) this.e;
-                    if (xt2Var.mm != null) {
-                        xt2Var.b.g("Unbind from service.", new Object[0]);
-                        xt2 xt2Var2 = (xt2) this.e;
-                        xt2Var2.a.unbindService(xt2Var2.ll);
-                        xt2Var = (xt2) this.e;
-                        xt2Var.g = false;
-                        xt2Var.mm = null;
-                        xt2Var.ll = null;
-                    }
-                    xt2Var.c();
-                    return;
-                }
-            default:
-                xt2 xt2Var3 = (xt2) ((tj2) this.e).b;
-                xt2Var3.b.g("unlinkToDeath", new Object[0]);
-                xt2Var3.mm.asBinder().unlinkToDeath(xt2Var3.jj, 0);
-                xt2Var3.mm = null;
-                xt2Var3.g = false;
-                return;
+    @Override // defpackage.hr2
+    public final Object jj(int i) {
+        int i2 = i - 1;
+        if (i2 == 0) {
+            return (byte) 1;
         }
+        if (i2 == 2) {
+            return new fs2(zzb, "\u0004\u0002\u0000\u0001\u0001\u0002\u0002\u0000\u0000\u0000\u0001ဇ\u0000\u0002ဇ\u0001", new Object[]{"zzd", "zze", "zzf"});
+        }
+        if (i2 == 3) {
+            return new ht2();
+        }
+        if (i2 == 4) {
+            return new gq2(zzb);
+        }
+        if (i2 == 5) {
+            return zzb;
+        }
+        throw null;
     }
 }

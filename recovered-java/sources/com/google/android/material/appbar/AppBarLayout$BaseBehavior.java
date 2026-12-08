@@ -8,12 +8,12 @@ import android.view.VelocityTracker;
 import android.view.View;
 import android.view.ViewConfiguration;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
-import defpackage.m40;
-import defpackage.we2;
+import defpackage.n40;
+import defpackage.qf2;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public class AppBarLayout$BaseBehavior<T> extends we2 {
+public class AppBarLayout$BaseBehavior<T> extends qf2 {
     public boolean b;
     public int d;
     public VelocityTracker f;
@@ -26,7 +26,7 @@ public class AppBarLayout$BaseBehavior<T> extends we2 {
     /* JADX WARN: Code duplicated, block: B:19:0x0044  */
     /* JADX WARN: Code duplicated, block: B:21:0x0048  */
     /* JADX WARN: Code duplicated, block: B:23:0x004c  */
-    @Override // defpackage.c20
+    @Override // defpackage.d20
     public final boolean jj(CoordinatorLayout coordinatorLayout, View view, MotionEvent motionEvent) {
         VelocityTracker velocityTracker;
         int iFindPointerIndex;
@@ -45,7 +45,7 @@ public class AppBarLayout$BaseBehavior<T> extends we2 {
                     this.c = -1;
                     motionEvent.getX();
                     motionEvent.getY();
-                    m40.a();
+                    n40.a();
                     return false;
                 }
                 velocityTracker = this.f;
@@ -58,7 +58,7 @@ public class AppBarLayout$BaseBehavior<T> extends we2 {
                 this.c = -1;
                 motionEvent.getX();
                 motionEvent.getY();
-                m40.a();
+                n40.a();
                 return false;
             }
             velocityTracker = this.f;
@@ -69,49 +69,49 @@ public class AppBarLayout$BaseBehavior<T> extends we2 {
         return false;
     }
 
-    @Override // defpackage.we2, defpackage.c20
+    @Override // defpackage.qf2, defpackage.d20
     public final boolean kk(CoordinatorLayout coordinatorLayout, View view, int i) {
         throw new ClassCastException();
     }
 
-    @Override // defpackage.c20
+    @Override // defpackage.d20
     public final boolean ll(CoordinatorLayout coordinatorLayout, View view, int i, int i2, int i3) {
         throw new ClassCastException();
     }
 
-    @Override // defpackage.c20
+    @Override // defpackage.d20
     public final void nn(View view, View view2, int i, int[] iArr, int i2) {
         throw new ClassCastException();
     }
 
-    @Override // defpackage.c20
+    @Override // defpackage.d20
     public final void oo(CoordinatorLayout coordinatorLayout, View view, int i, int i2, int i3, int[] iArr) {
         throw new ClassCastException();
     }
 
-    @Override // defpackage.c20
+    @Override // defpackage.d20
     public final void qq(View view, Parcelable parcelable) {
         throw new ClassCastException();
     }
 
-    @Override // defpackage.c20
+    @Override // defpackage.d20
     public final Parcelable rr(View view) {
         throw new ClassCastException();
     }
 
-    @Override // defpackage.c20
+    @Override // defpackage.d20
     public final boolean ss(View view, int i, int i2) {
         throw new ClassCastException();
     }
 
-    @Override // defpackage.c20
+    @Override // defpackage.d20
     public final void tt(View view, View view2, int i) {
         throw new ClassCastException();
     }
 
     /* JADX WARN: Code duplicated, block: B:26:0x0058  */
     /* JADX WARN: Code duplicated, block: B:30:0x0060 A[RETURN] */
-    @Override // defpackage.c20
+    @Override // defpackage.d20
     public final boolean uu(View view, MotionEvent motionEvent) {
         VelocityTracker velocityTracker;
         int actionMasked = motionEvent.getActionMasked();
@@ -136,7 +136,7 @@ public class AppBarLayout$BaseBehavior<T> extends we2 {
                 if (iFindPointerIndex != -1) {
                     this.d = (int) motionEvent.getY(iFindPointerIndex);
                     view.getClass();
-                    m40.a();
+                    n40.a();
                     return false;
                 }
             }
@@ -148,7 +148,7 @@ public class AppBarLayout$BaseBehavior<T> extends we2 {
             this.f.computeCurrentVelocity(1000);
             this.f.getYVelocity(this.c);
             view.getClass();
-            m40.a();
+            n40.a();
             return false;
         }
         this.b = false;

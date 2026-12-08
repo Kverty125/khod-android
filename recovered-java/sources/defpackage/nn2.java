@@ -1,54 +1,149 @@
 package defpackage;
 
-import android.os.Bundle;
-import android.os.Handler;
-import android.os.ResultReceiver;
+import java.util.Collection;
+import java.util.Iterator;
+import java.util.List;
+import java.util.ListIterator;
+import java.util.Objects;
+import java.util.RandomAccess;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class nn2 extends ResultReceiver {
-    public final /* synthetic */ byte c = 1;
-    public final /* synthetic */ Object d;
+public abstract class nn2 extends sk2 implements List, RandomAccess {
+    public static final gn2 f = new gn2(pn2.ii, 0);
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public nn2(je jeVar, Handler handler, v7 v7Var) {
-        super(handler);
-        this.d = v7Var;
+    @Override // java.util.List
+    public final void add(int i, Object obj) {
+        throw new UnsupportedOperationException();
     }
 
-    @Override // android.os.ResultReceiver
-    public final void onReceiveResult(int i, Bundle bundle) {
-        rp0 rp0Var;
-        byte b = this.c;
-        s10 s10Var = null;
-        Object obj = this.d;
-        switch (b) {
-            case 0:
-                v7 v7Var = (v7) obj;
-                int i2 = wn2.a;
-                if (bundle == null) {
-                    rp0Var = new rp0(0);
-                } else {
-                    int i3 = bundle.getInt("IN_APP_MESSAGE_RESPONSE_CODE", 0);
-                    bundle.getString("IN_APP_MESSAGE_PURCHASE_TOKEN");
-                    rp0Var = new rp0(i3);
-                }
-                xf xfVar = (xf) v7Var.d;
-                lg lgVar = lg.a;
-                if (rp0Var.a == 1) {
-                    xfVar.f.d("purchase_result", new yg1("result", "play_message_fixed"), new yg1("stage", "play_message"));
-                    wr.vv(xfVar.d, null, new mf(xfVar, s10Var, (byte) 4), 3);
-                }
-                break;
-            default:
-                ((z42) obj).b(null);
-                break;
+    @Override // java.util.List
+    public final boolean addAll(int i, Collection collection) {
+        throw new UnsupportedOperationException();
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
+    public boolean contains(Object obj) {
+        return indexOf(obj) >= 0;
+    }
+
+    @Override // java.util.Collection, java.util.List
+    public final boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
         }
+        if (obj instanceof List) {
+            List list = (List) obj;
+            int size = size();
+            if (size == list.size()) {
+                if (list instanceof RandomAccess) {
+                    for (int i = 0; i < size; i++) {
+                        if (Objects.equals(get(i), list.get(i))) {
+                        }
+                    }
+                    return true;
+                }
+                gn2 gn2VarListIterator = listIterator(0);
+                Iterator it = list.iterator();
+                while (gn2VarListIterator.hasNext()) {
+                    if (!it.hasNext() || !Objects.equals(gn2VarListIterator.next(), it.next())) {
+                    }
+                }
+                if (!it.hasNext()) {
+                    return true;
+                }
+            }
+        }
+        return false;
     }
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public nn2(Handler handler, z42 z42Var) {
-        super(handler);
-        this.d = z42Var;
+    @Override // java.util.Collection, java.util.List
+    public final int hashCode() {
+        int size = size();
+        int iHashCode = 1;
+        for (int i = 0; i < size; i++) {
+            iHashCode = (iHashCode * 31) + get(i).hashCode();
+        }
+        return iHashCode;
+    }
+
+    @Override // defpackage.sk2
+    public int ii(Object[] objArr) {
+        int size = size();
+        for (int i = 0; i < size; i++) {
+            objArr[i] = get(i);
+        }
+        return size;
+    }
+
+    public int indexOf(Object obj) {
+        if (obj == null) {
+            return -1;
+        }
+        int size = size();
+        for (int i = 0; i < size; i++) {
+            if (obj.equals(get(i))) {
+                return i;
+            }
+        }
+        return -1;
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.List
+    public final /* synthetic */ Iterator iterator() {
+        return listIterator(0);
+    }
+
+    public nn2 jj() {
+        return size() <= 1 ? this : new jn2(this);
+    }
+
+    @Override // java.util.List
+    /* JADX INFO: renamed from: kk, reason: merged with bridge method [inline-methods] */
+    public nn2 subList(int i, int i2) {
+        yr.i0(i, i2, size());
+        int i3 = i2 - i;
+        if (i3 == size()) {
+            return this;
+        }
+        return i3 == 0 ? pn2.ii : new mn2(this, i, i3);
+    }
+
+    public int lastIndexOf(Object obj) {
+        if (obj == null) {
+            return -1;
+        }
+        for (int size = size() - 1; size >= 0; size--) {
+            if (obj.equals(get(size))) {
+                return size;
+            }
+        }
+        return -1;
+    }
+
+    @Override // java.util.List
+    public final /* synthetic */ ListIterator listIterator() {
+        return listIterator(0);
+    }
+
+    @Override // java.util.List
+    /* JADX INFO: renamed from: ll, reason: merged with bridge method [inline-methods] */
+    public final gn2 listIterator(int i) {
+        int size = size();
+        if (i >= 0 && i <= size) {
+            return isEmpty() ? f : new gn2(this, i);
+        }
+        n40.mm(yr.i1(i, size, "index"));
+        return null;
+    }
+
+    @Override // java.util.List
+    public final Object remove(int i) {
+        throw new UnsupportedOperationException();
+    }
+
+    @Override // java.util.List
+    public final Object set(int i, Object obj) {
+        throw new UnsupportedOperationException();
     }
 }

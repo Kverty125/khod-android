@@ -1,197 +1,297 @@
-.class public final Lys2;
-.super Lnq2;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public abstract Lys2;
+.super Lbl2;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
-
-# static fields
-.field private static final zzb:Lys2;
+# interfaces
+.implements Landroid/os/IInterface;
 
 
 # instance fields
-.field private zzd:I
-
-.field private zze:I
+.field public final b:I
 
 
 # direct methods
-.method static constructor <clinit>()V
+.method public constructor <init>([B)V
     .locals 2
 
     .line 1
-    new-instance v0, Lys2;
+    const-string v0, "com.google.android.gms.common.internal.ICertData"
 
     .line 2
     .line 3
-    invoke-direct {v0}, Lnq2;-><init>()V
+    const/4 v1, 0x3
+
+    .line 4
+    invoke-direct {p0, v0, v1}, Lbl2;-><init>(Ljava/lang/String;B)V
+
+    .line 5
+    .line 6
+    .line 7
+    array-length v0, p1
+
+    .line 8
+    const/16 v1, 0x19
+
+    .line 9
+    .line 10
+    if-ne v0, v1, :cond_0
+
+    .line 11
+    .line 12
+    invoke-static {p1}, Ljava/util/Arrays;->hashCode([B)I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result p1
+
+    .line 16
+    iput p1, p0, Lys2;->b:I
+
+    .line 17
+    .line 18
+    return-void
+
+    .line 19
+    :cond_0
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    .line 20
+    .line 21
+    invoke-direct {p0}, Ljava/lang/IllegalArgumentException;-><init>()V
+
+    .line 22
+    .line 23
+    .line 24
+    throw p0
+.end method
+
+.method public static ii(Ljava/lang/String;)[B
+    .locals 1
+
+    .line 1
+    :try_start_0
+    const-string v0, "ISO-8859-1"
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, v0}, Ljava/lang/String;->getBytes(Ljava/lang/String;)[B
 
     .line 4
     .line 5
     .line 6
-    sput-object v0, Lys2;->zzb:Lys2;
+    move-result-object p0
+    :try_end_0
+    .catch Ljava/io/UnsupportedEncodingException; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 7
+    return-object p0
+
     .line 8
-    const-class v1, Lys2;
+    :catch_0
+    move-exception p0
 
     .line 9
-    .line 10
-    invoke-static {v1, v0}, Lnq2;->f(Ljava/lang/Class;Lnq2;)V
+    new-instance v0, Ljava/lang/AssertionError;
 
+    .line 10
     .line 11
+    invoke-direct {v0, p0}, Ljava/lang/AssertionError;-><init>(Ljava/lang/Object;)V
+
     .line 12
     .line 13
-    return-void
-.end method
-
-.method public static pp()Lys2;
-    .locals 1
-
-    .line 1
-    sget-object v0, Lys2;->zzb:Lys2;
-
-    .line 2
-    .line 3
-    return-object v0
+    .line 14
+    throw v0
 .end method
 
 
 # virtual methods
-.method public final jj(I)Ljava/lang/Object;
-    .locals 2
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 3
 
     .line 1
-    add-int/lit8 p1, p1, -0x1
+    instance-of v0, p1, Lys2;
 
     .line 2
     .line 3
-    if-eqz p1, :cond_4
+    const/4 v1, 0x0
 
     .line 4
-    .line 5
-    const/4 p0, 0x2
+    if-eqz v0, :cond_0
 
+    .line 5
     .line 6
-    if-eq p1, p0, :cond_3
+    :try_start_0
+    check-cast p1, Lys2;
 
     .line 7
     .line 8
-    const/4 p0, 0x3
+    iget v0, p1, Lys2;->b:I
 
     .line 9
-    if-eq p1, p0, :cond_2
-
     .line 10
-    .line 11
-    const/4 p0, 0x4
+    iget v2, p0, Lys2;->b:I
 
+    .line 11
     .line 12
-    if-eq p1, p0, :cond_1
+    if-eq v0, v2, :cond_1
 
     .line 13
     .line 14
-    const/4 p0, 0x5
+    :cond_0
+    return v1
 
     .line 15
-    if-ne p1, p0, :cond_0
+    :cond_1
+    invoke-virtual {p1}, Lys2;->h()[B
 
     .line 16
     .line 17
-    sget-object p0, Lys2;->zzb:Lys2;
-
     .line 18
+    move-result-object p1
+
     .line 19
-    return-object p0
+    new-instance v0, Lr91;
 
     .line 20
-    :cond_0
-    const/4 p0, 0x0
-
     .line 21
-    throw p0
+    invoke-direct {v0, p1}, Lr91;-><init>(Ljava/lang/Object;)V
 
     .line 22
-    :cond_1
-    new-instance p0, Lmp2;
-
     .line 23
     .line 24
-    sget-object p1, Lys2;->zzb:Lys2;
+    iget-object p1, v0, Lr91;->b:[B
 
     .line 25
     .line 26
-    invoke-direct {p0, p1}, Lmq2;-><init>(Lnq2;)V
+    invoke-virtual {p0}, Lys2;->h()[B
 
     .line 27
     .line 28
     .line 29
-    return-object p0
+    move-result-object p0
 
     .line 30
-    :cond_2
-    new-instance p0, Lys2;
+    invoke-static {p0, p1}, Ljava/util/Arrays;->equals([B[B)Z
 
     .line 31
     .line 32
-    invoke-direct {p0}, Lnq2;-><init>()V
+    .line 33
+    move-result p0
+    :try_end_0
+    .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 34
+    return p0
+
+    .line 35
+    :catch_0
+    move-exception p0
+
+    .line 36
+    const-string p1, "GoogleCertificates"
+
+    .line 37
+    .line 38
+    const-string v0, "Failed to get Google certificates from remote"
+
+    .line 39
+    .line 40
+    invoke-static {p1, v0, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    .line 41
+    .line 42
+    .line 43
+    return v1
+.end method
+
+.method public final g(ILandroid/os/Parcel;Landroid/os/Parcel;)Z
+    .locals 1
+
+    .line 1
+    const/4 p2, 0x1
+
+    .line 2
+    if-eq p1, p2, :cond_1
+
+    .line 3
+    .line 4
+    const/4 v0, 0x2
+
+    .line 5
+    if-eq p1, v0, :cond_0
+
+    .line 6
+    .line 7
+    const/4 p0, 0x0
+
+    .line 8
+    return p0
+
+    .line 9
+    :cond_0
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    .line 10
+    .line 11
+    .line 12
+    iget p0, p0, Lys2;->b:I
+
+    .line 13
+    .line 14
+    invoke-virtual {p3, p0}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 15
+    .line 16
+    .line 17
+    return p2
+
+    .line 18
+    :cond_1
+    invoke-virtual {p0}, Lys2;->h()[B
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object p0
+
+    .line 22
+    new-instance p1, Lr91;
+
+    .line 23
+    .line 24
+    invoke-direct {p1, p0}, Lr91;-><init>(Ljava/lang/Object;)V
+
+    .line 25
+    .line 26
+    .line 27
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    .line 28
+    .line 29
+    .line 30
+    sget p0, Lpo2;->a:I
+
+    .line 31
+    .line 32
+    invoke-virtual {p3, p1}, Landroid/os/Parcel;->writeStrongBinder(Landroid/os/IBinder;)V
 
     .line 33
     .line 34
     .line 35
-    return-object p0
+    return p2
+.end method
 
-    .line 36
-    :cond_3
-    const-string p0, "zze"
+.method public abstract h()[B
+.end method
 
-    .line 37
-    .line 38
-    sget-object p1, Lwp2;->ii:Lwp2;
+.method public final hashCode()I
+    .locals 0
 
-    .line 39
-    .line 40
-    const-string v0, "zzd"
+    .line 1
+    iget p0, p0, Lys2;->b:I
 
-    .line 41
-    .line 42
-    filled-new-array {v0, p0, p1}, [Ljava/lang/Object;
-
-    .line 43
-    .line 44
-    .line 45
-    move-result-object p0
-
-    .line 46
-    sget-object p1, Lys2;->zzb:Lys2;
-
-    .line 47
-    .line 48
-    new-instance v0, Llr2;
-
-    .line 49
-    .line 50
-    const-string v1, "\u0004\u0001\u0000\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0001\u180c\u0000"
-
-    .line 51
-    .line 52
-    invoke-direct {v0, p1, v1, p0}, Llr2;-><init>(Lxp2;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    .line 53
-    .line 54
-    .line 55
-    return-object v0
-
-    .line 56
-    :cond_4
-    const/4 p0, 0x1
-
-    .line 57
-    invoke-static {p0}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
-
-    .line 58
-    .line 59
-    .line 60
-    move-result-object p0
-
-    .line 61
-    return-object p0
+    .line 2
+    .line 3
+    return p0
 .end method

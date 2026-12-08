@@ -1,17 +1,50 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final class rk {
-    public final int a;
-    public boolean b;
-    public float c;
-    public float d;
-    public boolean e;
-    public boolean f;
-    public a42 g;
+public final /* synthetic */ class rk implements Runnable {
+    public final /* synthetic */ byte c;
+    public final /* synthetic */ int d;
+    public final /* synthetic */ yk e;
+    public final /* synthetic */ hk0 f;
 
-    public rk(int i) {
-        this.a = i;
+    public /* synthetic */ rk(int i, yk ykVar, hk0 hk0Var, byte b) {
+        this.c = b;
+        this.d = i;
+        this.e = ykVar;
+        this.f = hk0Var;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        switch (this.c) {
+            case 0:
+                int i = this.d;
+                yk ykVar = this.e;
+                hk0 hk0Var = this.f;
+                if (i == ykVar.c0 && !ykVar.rr) {
+                    try {
+                        hk0Var.a();
+                    } catch (Throwable th) {
+                        ykVar.nn(th);
+                        return;
+                    }
+                    break;
+                }
+                break;
+            default:
+                int i2 = this.d;
+                yk ykVar2 = this.e;
+                hk0 hk0Var2 = this.f;
+                if (i2 == ykVar2.c0 && !ykVar2.rr) {
+                    try {
+                        hk0Var2.a();
+                    } catch (Throwable th2) {
+                        ykVar2.nn(th2);
+                    }
+                    break;
+                }
+                break;
+        }
     }
 }

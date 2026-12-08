@@ -1,229 +1,277 @@
 package defpackage;
 
-import android.app.AlertDialog;
-import android.speech.tts.TextToSpeech;
-import android.view.View;
-import android.widget.FrameLayout;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 import com.aero.khod.R;
 import com.chess.assistant.CaptureService;
-import com.chess.assistant.MainActivity;
-import com.chess.assistant.play.LibraryActivity;
-import com.google.android.material.button.MaterialButton;
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.LinkedHashMap;
-import java.util.List;
-import java.util.Locale;
-import java.util.Set;
+import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class gp implements View.OnClickListener {
+public final /* synthetic */ class gp implements wk0 {
     public final /* synthetic */ byte c;
     public final /* synthetic */ Object d;
     public final /* synthetic */ Object e;
-    public final /* synthetic */ Object f;
 
-    public /* synthetic */ gp(qz0 qz0Var, MainActivity mainActivity, String str, ov0 ov0Var) {
-        this.c = (byte) 5;
-        this.e = mainActivity;
-        this.f = str;
-        this.d = ov0Var;
+    public /* synthetic */ gp(Object obj, Object obj2, byte b) {
+        this.c = b;
+        this.d = obj;
+        this.e = obj2;
     }
 
-    /* JADX WARN: Code duplicated, block: B:81:0x01ce  */
-    @Override // android.view.View.OnClickListener
-    public final void onClick(View view) throws Throwable {
-        String string;
-        String str;
-        TextToSpeech textToSpeech;
-        int i = 0;
+    /* JADX WARN: Code duplicated, block: B:31:0x00ef  */
+    /* JADX WARN: Code duplicated, block: B:48:0x018e  */
+    /* JADX WARN: Code duplicated, block: B:74:0x01a8 A[SYNTHETIC] */
+    @Override // defpackage.wk0
+    public final Object g(Object obj, Object obj2) {
+        boolean z;
+        float f;
+        final byte b = 1;
+        int i = 4;
+        final byte b2 = 0;
+        final byte b3 = 2;
         switch (this.c) {
             case 0:
-                CaptureService captureService = (CaptureService) this.e;
-                o32 o32Var = captureService.H5;
-                ArrayList arrayList = (ArrayList) this.f;
-                cq1 cq1Var = (cq1) this.d;
-                boolean z = CaptureService.M5;
-                View view2 = (View) cq1Var.c;
-                k52 k52Var = captureService.W0;
-                if (k52Var != null) {
-                    CharSequence text = k52Var.kk.getText();
-                    string = text != null ? text.toString() : null;
-                    if (string == null) {
-                        string = "";
-                    }
-                } else {
-                    string = null;
-                }
-                if (string == null) {
-                    string = "";
-                }
-                List list = q62.a;
-                o62 o62Var = (y1.b(captureService) && (view2 != null)) ? o62.d : o62.c;
-                if (o62Var == o62.c) {
-                    c72 c72Var = (c72) o32Var.a();
-                    if (c72Var.ii != null || c72Var.kk || ((textToSpeech = c72Var.g) != null && textToSpeech.isSpeaking())) {
-                        str = "stop";
-                    } else {
-                        str = "play";
-                    }
-                } else {
-                    str = "play";
-                }
-                i41 i41Var = i41.a;
-                yg1 yg1Var = new yg1("op", str);
-                String strName = o62Var.name();
-                Locale locale = Locale.US;
-                i41.b(captureService, "teacher_voice", yg1Var, new yg1("route", uj0.qq(locale, strName, locale)), new yg1("level", Integer.valueOf(captureService.q0)));
-                if (o62Var != o62.d) {
-                    if (!str.equals("stop")) {
-                        c72 c72Var2 = (c72) o32Var.a();
-                        ArrayList arrayList2 = new ArrayList(vy.j1(arrayList, 10));
-                        int size = arrayList.size();
-                        int i2 = 0;
-                        while (i2 < size) {
-                            Object obj = arrayList.get(i2);
-                            i2++;
-                            fq fqVar = (fq) obj;
-                            String str2 = fqVar.a;
-                            String str3 = fqVar.b;
-                            if (str3 == null) {
-                                str3 = "";
-                            }
-                            arrayList2.add(str2 + "\n" + str3);
-                        }
-                        ArrayList arrayListS = ty.s(arrayList2, string);
-                        ArrayList arrayList3 = new ArrayList();
-                        int size2 = arrayListS.size();
-                        while (i < size2) {
-                            Object obj2 = arrayListS.get(i);
-                            i++;
-                            if (!e02.m((String) obj2)) {
-                                arrayList3.add(obj2);
-                            }
-                        }
-                        c72Var2.e(ty.as(arrayList3, "\n", null, null, null, 62));
-                    } else {
-                        ((c72) o32Var.a()).f();
-                    }
-                    break;
-                } else if (!e02.m(string)) {
-                    k52 k52Var2 = captureService.W0;
-                    if (k52Var2 != null) {
-                        TextView textView = k52Var2.kk;
-                        textView.getClass();
-                        if (textView.getVisibility() == 0) {
-                            textView.performAccessibilityAction(128, null);
-                            textView.performAccessibilityAction(64, null);
-                        }
-                    }
-                    break;
-                } else if (view2 != null && view2.getVisibility() == 0) {
-                    view2.performAccessibilityAction(128, null);
-                    view2.performAccessibilityAction(64, null);
-                    break;
-                }
-                break;
+                CaptureService captureService = (CaptureService) this.d;
+                hd hdVar = (hd) this.e;
+                int iIntValue = ((Integer) obj).intValue();
+                int iIntValue2 = ((Integer) obj2).intValue();
+                boolean z2 = CaptureService.M5;
+                captureService.getSharedPreferences("chess_prefs", 0).edit().putInt("teacherBandX", iIntValue).putInt("teacherBandY", iIntValue2).apply();
+                captureService.n0(hdVar);
+                return qc2.a;
             case 1:
-                cq1 cq1Var2 = (cq1) this.d;
-                rk0 rk0Var = (rk0) this.e;
-                xl0 xl0Var = (xl0) this.f;
-                AlertDialog alertDialog = (AlertDialog) cq1Var2.c;
-                if (alertDialog != null) {
-                    alertDialog.dismiss();
+                b30 b30Var = (b30) this.d;
+                rh rhVar = (rh) this.e;
+                float fFloatValue = ((Float) obj).floatValue();
+                float fFloatValue2 = ((Float) obj2).floatValue();
+                float f2 = rhVar.c;
+                Iterator it = b30Var.a.iterator();
+                while (true) {
+                    if (!it.hasNext()) {
+                        Iterator it2 = b30Var.b.iterator();
+                        while (true) {
+                            if (it2.hasNext()) {
+                                float[] fArr = (float[]) it2.next();
+                                if (fArr.length >= 2) {
+                                    int i2 = 0;
+                                    while (true) {
+                                        int i3 = i2 + 3;
+                                        if (i3 < fArr.length) {
+                                            if (i2 == 0) {
+                                                float f3 = fArr[0];
+                                                float f4 = fArr[b];
+                                                if (((fArr[3] - f4) * (fFloatValue2 - f4)) + ((fArr[2] - f3) * (fFloatValue - f3)) < 0.0f) {
+                                                    f = 0.11f;
+                                                } else {
+                                                    f = 0.15f;
+                                                }
+                                            } else {
+                                                f = 0.15f;
+                                            }
+                                            float f5 = f;
+                                            int i4 = i2;
+                                            int i5 = i4 + 2;
+                                            if (b30.b(fFloatValue, fFloatValue2, fArr[i4], fArr[i4 + 1], fArr[i5], fArr[i3]) > f5 * f2) {
+                                                i2 = i5;
+                                            }
+                                        } else if (fArr.length >= i) {
+                                            float f6 = fArr[fArr.length - 2];
+                                            float f7 = fArr[fArr.length - b];
+                                            float f8 = fArr[fArr.length - i] - f6;
+                                            float f9 = fArr[fArr.length - 3] - f7;
+                                            float fHypot = (float) Math.hypot(f8, f9);
+                                            if (fHypot >= 1.0f) {
+                                                float f10 = fFloatValue - f6;
+                                                float f11 = fFloatValue2 - f7;
+                                                float f12 = ((f11 * f9) + (f10 * f8)) / fHypot;
+                                                float fAbs = Math.abs((f10 * f9) - (f11 * f8)) / fHypot;
+                                                float fMin = Math.min(0.3f * f2, fHypot * 0.5f);
+                                                if (f12 >= (-0.07f) * f2) {
+                                                    float f13 = 0.07f * f2;
+                                                    if (f12 <= fMin + f13) {
+                                                        if (fAbs > ((a51.ii(f12, 0.0f, fMin) / fMin) * f2 * 0.21f) + f13) {
+                                                            if (((float) Math.hypot(fFloatValue - ((f8 / 3.0f) + f6), fFloatValue2 - ((f9 / 3.0f) + f7))) <= 0.2f * f2) {
+                                                            }
+                                                        }
+                                                    } else if (((float) Math.hypot(fFloatValue - ((f8 / 3.0f) + f6), fFloatValue2 - ((f9 / 3.0f) + f7))) <= 0.2f * f2) {
+                                                    }
+                                                } else if (((float) Math.hypot(fFloatValue - ((f8 / 3.0f) + f6), fFloatValue2 - ((f9 / 3.0f) + f7))) <= 0.2f * f2) {
+                                                }
+                                            }
+                                            b = 1;
+                                            i = 4;
+                                        } else if (((float) Math.hypot(fFloatValue - fArr[0], fFloatValue2 - fArr[b])) <= 0.21f * f2) {
+                                        }
+                                    }
+                                }
+                            } else {
+                                z = false;
+                            }
+                        }
+                        return Boolean.valueOf(z);
+                    }
+                    float[] fArr2 = (float[]) it.next();
+                    if (fFloatValue < fArr2[0] || fFloatValue > fArr2[2] || fFloatValue2 < fArr2[1] || fFloatValue2 > fArr2[3]) {
+                    }
                 }
-                rk0Var.h(Integer.valueOf(xl0Var.a));
-                break;
-            case 2:
-                LinearLayout linearLayout = (LinearLayout) this.e;
-                MaterialButton materialButton = (MaterialButton) this.f;
-                LibraryActivity libraryActivity = (LibraryActivity) this.d;
-                int i3 = LibraryActivity.f3;
-                boolean z2 = linearLayout.getVisibility() != 0;
-                linearLayout.setVisibility(z2 ? 0 : 8);
-                materialButton.setText(libraryActivity.getString(z2 ? R.string.an_lib_hide_filters : R.string.an_lib_more_filters));
-                break;
-            case 3:
-                MainActivity mainActivity = (MainActivity) this.e;
-                AlertDialog alertDialog2 = (AlertDialog) this.f;
-                MaterialButton materialButton2 = (MaterialButton) this.d;
-                LinkedHashMap linkedHashMap = MainActivity.J;
-                mainActivity.getClass();
-                if (materialButton2.isEnabled()) {
-                    CharSequence text2 = materialButton2.getText();
-                    materialButton2.setEnabled(false);
-                    materialButton2.setText(mainActivity.getString(R.string.restore_checking));
-                    i41 i41Var2 = i41.a;
-                    i41.a(mainActivity, "restore_purchase", new yg1("state", "click"));
-                    wr.vv(bb2.ss(mainActivity), null, new b01(mainActivity, materialButton2, text2, alertDialog2, null), 3);
-                }
-                break;
-            case 4:
-                AlertDialog alertDialog3 = (AlertDialog) this.e;
-                MainActivity mainActivity2 = (MainActivity) this.f;
-                String str4 = (String) this.d;
-                LinkedHashMap linkedHashMap2 = MainActivity.J;
-                alertDialog3.dismiss();
-                mainActivity2.h3(str4);
-                break;
-            case 5:
-                MainActivity mainActivity3 = (MainActivity) this.e;
-                String str5 = (String) this.f;
-                ov0 ov0Var = (ov0) this.d;
-                try {
-                    g72 g72VarC = g72.ii.c(mainActivity3);
-                    List list2 = il0.a;
-                    String str6 = il0.jj(ov0Var.a) != null ? "other" : str5;
-                    str6.getClass();
-                    yg1[] yg1VarArr = (yg1[]) uy.h3(new yg1("target", "app_hide_undo"), new yg1("id", z90.a1(str6))).toArray(new yg1[0]);
-                    g72VarC.d("ui_action", (yg1[]) Arrays.copyOf(yg1VarArr, yg1VarArr.length));
-                    break;
-                } catch (Throwable unused) {
-                }
-                LinkedHashMap linkedHashMap3 = MainActivity.J;
-                Set setI0 = mainActivity3.i0();
-                if (str5 != null) {
-                    setI0 = sv1.d1(setI0, str5);
-                }
-                mainActivity3.E(setI0);
-                bp0 bp0Var = mainActivity3.n;
-                if (bp0Var != null) {
-                    bp0Var.kk();
-                }
-                break;
-            case 6:
-                i61 i61Var = (i61) this.e;
-                bd1 bd1Var = (bd1) this.f;
-                vl0 vl0Var = (vl0) this.d;
-                if (i61Var != null) {
-                    bd1Var.ii(vl0Var, i61Var);
-                }
-                break;
+                z = true;
+                return Boolean.valueOf(z);
             default:
-                gk0 gk0Var = (gk0) this.e;
-                FrameLayout frameLayout = (FrameLayout) this.f;
-                String str7 = (String) this.d;
-                CharSequence charSequence = (CharSequence) gk0Var.a();
-                frameLayout.setContentDescription((str7 == null || e02.m(str7)) ? charSequence : ((Object) str7) + ": " + ((Object) charSequence));
-                jk2.g2(frameLayout, charSequence);
-                break;
+                final gd1 gd1Var = (gd1) this.d;
+                final wl0 wl0Var = (wl0) this.e;
+                LinearLayout linearLayout = (LinearLayout) obj;
+                yi yiVar = (yi) obj2;
+                linearLayout.getClass();
+                yiVar.getClass();
+                TextView textViewY = aa0.Y(gd1Var, gd1Var.E(wl0Var), 17.0f, 0, true, 8);
+                textViewY.setPadding(gd1Var.pp(4), gd1Var.pp(6), gd1Var.pp(4), gd1Var.pp(2));
+                linearLayout.addView(textViewY);
+                gd1.C(linearLayout, gd1Var, yiVar, R.string.native_resume, new hk0() { // from class: wb1
+                    @Override // defpackage.hk0
+                    public final Object a() throws Throwable {
+                        byte b4 = b2;
+                        byte b5 = 1;
+                        qc2 qc2Var = qc2.a;
+                        t10 t10Var = null;
+                        wl0 wl0Var2 = wl0Var;
+                        gd1 gd1Var2 = gd1Var;
+                        switch (b4) {
+                            case 0:
+                                if (gd1Var2.b0().c()) {
+                                    gd1Var2.b0().f();
+                                }
+                                if (gd1Var2.c2().g) {
+                                    gd1Var2.c2().b();
+                                }
+                                gd1Var2.Y = null;
+                                gd1Var2.W = null;
+                                gd1Var2.X = null;
+                                gd1Var2.d3(wl0Var2, false, null, null);
+                                return qc2Var;
+                            case 1:
+                                gd1Var2.q();
+                                gd1Var2.go = true;
+                                gd1Var2.d3(wl0Var2, true, null, null);
+                                gd1Var2.W = bi.SAVED;
+                                gd1Var2.X = null;
+                                gd1Var2.w(wl0Var2.e.size());
+                                return qc2Var;
+                            default:
+                                j61 j61Var = gd1Var2.ss;
+                                if (j61Var == null) {
+                                    zq0.d2("store");
+                                    throw null;
+                                }
+                                String str = wl0Var2.a;
+                                j61Var.d(str);
+                                gd1Var2.me.add(str);
+                                if (zq0.a(gd1Var2.c0().getString("last", null), str)) {
+                                    gd1Var2.c0().edit().remove("last").apply();
+                                }
+                                gd1Var2.z();
+                                yr.vv(sb2.ss(gd1Var2.a), null, new fd1(gd1Var2, t10Var, b5), 3);
+                                return qc2Var;
+                        }
+                    }
+                });
+                gd1.C(linearLayout, gd1Var, yiVar, R.string.native_review, new hk0() { // from class: wb1
+                    @Override // defpackage.hk0
+                    public final Object a() throws Throwable {
+                        byte b4 = b;
+                        byte b5 = 1;
+                        qc2 qc2Var = qc2.a;
+                        t10 t10Var = null;
+                        wl0 wl0Var2 = wl0Var;
+                        gd1 gd1Var2 = gd1Var;
+                        switch (b4) {
+                            case 0:
+                                if (gd1Var2.b0().c()) {
+                                    gd1Var2.b0().f();
+                                }
+                                if (gd1Var2.c2().g) {
+                                    gd1Var2.c2().b();
+                                }
+                                gd1Var2.Y = null;
+                                gd1Var2.W = null;
+                                gd1Var2.X = null;
+                                gd1Var2.d3(wl0Var2, false, null, null);
+                                return qc2Var;
+                            case 1:
+                                gd1Var2.q();
+                                gd1Var2.go = true;
+                                gd1Var2.d3(wl0Var2, true, null, null);
+                                gd1Var2.W = bi.SAVED;
+                                gd1Var2.X = null;
+                                gd1Var2.w(wl0Var2.e.size());
+                                return qc2Var;
+                            default:
+                                j61 j61Var = gd1Var2.ss;
+                                if (j61Var == null) {
+                                    zq0.d2("store");
+                                    throw null;
+                                }
+                                String str = wl0Var2.a;
+                                j61Var.d(str);
+                                gd1Var2.me.add(str);
+                                if (zq0.a(gd1Var2.c0().getString("last", null), str)) {
+                                    gd1Var2.c0().edit().remove("last").apply();
+                                }
+                                gd1Var2.z();
+                                yr.vv(sb2.ss(gd1Var2.a), null, new fd1(gd1Var2, t10Var, b5), 3);
+                                return qc2Var;
+                        }
+                    }
+                });
+                gd1.C(linearLayout, gd1Var, yiVar, R.string.native_delete, new hk0() { // from class: wb1
+                    @Override // defpackage.hk0
+                    public final Object a() throws Throwable {
+                        byte b4 = b3;
+                        byte b5 = 1;
+                        qc2 qc2Var = qc2.a;
+                        t10 t10Var = null;
+                        wl0 wl0Var2 = wl0Var;
+                        gd1 gd1Var2 = gd1Var;
+                        switch (b4) {
+                            case 0:
+                                if (gd1Var2.b0().c()) {
+                                    gd1Var2.b0().f();
+                                }
+                                if (gd1Var2.c2().g) {
+                                    gd1Var2.c2().b();
+                                }
+                                gd1Var2.Y = null;
+                                gd1Var2.W = null;
+                                gd1Var2.X = null;
+                                gd1Var2.d3(wl0Var2, false, null, null);
+                                return qc2Var;
+                            case 1:
+                                gd1Var2.q();
+                                gd1Var2.go = true;
+                                gd1Var2.d3(wl0Var2, true, null, null);
+                                gd1Var2.W = bi.SAVED;
+                                gd1Var2.X = null;
+                                gd1Var2.w(wl0Var2.e.size());
+                                return qc2Var;
+                            default:
+                                j61 j61Var = gd1Var2.ss;
+                                if (j61Var == null) {
+                                    zq0.d2("store");
+                                    throw null;
+                                }
+                                String str = wl0Var2.a;
+                                j61Var.d(str);
+                                gd1Var2.me.add(str);
+                                if (zq0.a(gd1Var2.c0().getString("last", null), str)) {
+                                    gd1Var2.c0().edit().remove("last").apply();
+                                }
+                                gd1Var2.z();
+                                yr.vv(sb2.ss(gd1Var2.a), null, new fd1(gd1Var2, t10Var, b5), 3);
+                                return qc2Var;
+                        }
+                    }
+                });
+                return qc2.a;
         }
-    }
-
-    public /* synthetic */ gp(cq1 cq1Var, rk0 rk0Var, xl0 xl0Var) {
-        this.c = (byte) 1;
-        this.d = cq1Var;
-        this.e = rk0Var;
-        this.f = xl0Var;
-    }
-
-    public /* synthetic */ gp(Object obj, Object obj2, Object obj3, byte b) {
-        this.c = b;
-        this.e = obj;
-        this.f = obj2;
-        this.d = obj3;
     }
 }

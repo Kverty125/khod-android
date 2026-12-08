@@ -1,270 +1,185 @@
-.class public final Le82;
+.class public final synthetic Le82;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Lsk0;
 
 
 # instance fields
-.field public final a:I
+.field public final synthetic c:B
 
-.field public final b:Ld82;
+.field public final synthetic d:Lf82;
 
-.field public final c:Z
+.field public final synthetic e:Ljava/lang/String;
 
 
 # direct methods
-.method public synthetic constructor <init>(ILd82;)V
-    .locals 1
+.method public synthetic constructor <init>(Lf82;Ljava/lang/String;B)V
+    .locals 0
 
     .line 1
-    sget-object v0, Ld82;->c:Ld82;
+    iput-byte p3, p0, Le82;->c:B
 
     .line 2
     .line 3
-    if-eq p2, v0, :cond_0
+    iput-object p1, p0, Le82;->d:Lf82;
 
     .line 4
     .line 5
-    sget-object v0, Ld82;->e:Ld82;
+    iput-object p2, p0, Le82;->e:Ljava/lang/String;
 
     .line 6
     .line 7
-    if-eq p2, v0, :cond_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 8
     .line 9
-    const/4 v0, 0x0
-
     .line 10
-    goto :goto_0
-
-    .line 11
-    :cond_0
-    const/4 v0, 0x1
-
-    .line 12
-    :goto_0
-    invoke-direct {p0, p1, p2, v0}, Le82;-><init>(ILd82;Z)V
-
-    .line 13
-    .line 14
-    .line 15
-    return-void
-.end method
-
-.method public constructor <init>(ILd82;Z)V
-    .locals 0
-
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 16
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput p1, p0, Le82;->a:I
-
-    iput-object p2, p0, Le82;->b:Ld82;
-
-    iput-boolean p3, p0, Le82;->c:Z
-
     return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 2
+.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 5
 
     .line 1
-    if-eq p0, p1, :cond_1
+    iget-byte v0, p0, Le82;->c:B
 
     .line 2
     .line 3
-    instance-of v0, p1, Le82;
+    sget-object v1, Ljb0;->c:Ljb0;
 
     .line 4
     .line 5
-    if-eqz v0, :cond_0
+    const/4 v2, 0x1
 
     .line 6
+    iget-object v3, p0, Le82;->e:Ljava/lang/String;
+
     .line 7
-    check-cast p1, Le82;
-
     .line 8
-    .line 9
-    iget v0, p0, Le82;->a:I
+    iget-object p0, p0, Le82;->d:Lf82;
 
+    .line 9
     .line 10
+    const/4 v4, 0x0
+
     .line 11
-    iget v1, p1, Le82;->a:I
+    check-cast p1, Lk00;
 
     .line 12
     .line 13
-    if-ne v0, v1, :cond_0
+    packed-switch v0, :pswitch_data_0
 
     .line 14
     .line 15
-    iget-object v0, p0, Le82;->b:Ld82;
-
     .line 16
-    .line 17
-    iget-object v1, p1, Le82;->b:Ld82;
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 17
     .line 18
     .line 19
-    if-ne v0, v1, :cond_0
+    sget-object v0, Lk00;->d:Lk00;
 
     .line 20
     .line 21
-    iget-boolean p0, p0, Le82;->c:Z
+    if-ne p1, v0, :cond_0
 
     .line 22
     .line 23
-    iget-boolean p1, p1, Le82;->c:Z
+    invoke-virtual {p0, v4, v2, v3}, Lf82;->e(IILjava/lang/String;)Ltu1;
 
     .line 24
     .line 25
-    if-eq p0, p1, :cond_1
-
     .line 26
+    move-result-object p0
+
     .line 27
+    goto :goto_0
+
+    .line 28
     :cond_0
-    const/4 p0, 0x0
-
-    .line 28
-    return p0
-
-    .line 29
-    :cond_1
-    const/4 p0, 0x1
-
-    .line 30
-    return p0
-.end method
-
-.method public final hashCode()I
-    .locals 2
-
-    .line 1
-    iget v0, p0, Le82;->a:I
-
-    .line 2
-    .line 3
-    invoke-static {v0}, Ljava/lang/Integer;->hashCode(I)I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    mul-int/lit8 v0, v0, 0x1f
-
-    .line 8
-    .line 9
-    iget-object v1, p0, Le82;->b:Ld82;
-
-    .line 10
-    .line 11
-    invoke-virtual {v1}, Ljava/lang/Object;->hashCode()I
-
-    .line 12
-    .line 13
-    .line 14
-    move-result v1
-
-    .line 15
-    add-int/2addr v1, v0
-
-    .line 16
-    mul-int/lit8 v1, v1, 0x1f
-
-    .line 17
-    .line 18
-    iget-boolean p0, p0, Le82;->c:Z
-
-    .line 19
-    .line 20
-    invoke-static {p0}, Ljava/lang/Boolean;->hashCode(Z)I
-
-    .line 21
-    .line 22
-    .line 23
-    move-result p0
-
-    .line 24
-    add-int/2addr p0, v1
-
-    .line 25
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "ThreatMark(square="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget v1, p0, Le82;->a:I
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    const-string v1, ", kind="
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    iget-object v1, p0, Le82;->b:Ld82;
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 21
-    .line 22
-    .line 23
-    const-string v1, ", defended="
-
-    .line 24
-    .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 26
-    .line 27
-    .line 28
-    const-string v1, ")"
+    new-instance p1, Ltu1;
 
     .line 29
     .line 30
-    iget-boolean p0, p0, Le82;->c:Z
+    iget-object p0, p0, Lf82;->a:Ljava/lang/String;
 
     .line 31
     .line 32
-    invoke-static {v0, p0, v1}, Lfy1;->qq(Ljava/lang/StringBuilder;ZLjava/lang/String;)Ljava/lang/String;
+    invoke-direct {p1, p0, v4, v4, v1}, Ltu1;-><init>(Ljava/lang/String;IILjava/util/List;)V
 
     .line 33
     .line 34
     .line 35
-    move-result-object p0
+    move-object p0, p1
 
     .line 36
+    :goto_0
     return-object p0
+
+    .line 37
+    :pswitch_0
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 38
+    .line 39
+    .line 40
+    iget-object p1, p0, Lf82;->b:Lg4;
+
+    .line 41
+    .line 42
+    invoke-virtual {p1}, Lg4;->d()Ljava/lang/String;
+
+    .line 43
+    .line 44
+    .line 45
+    move-result-object p1
+
+    .line 46
+    if-nez p1, :cond_1
+
+    .line 47
+    .line 48
+    invoke-virtual {p0, v2, v4, v3}, Lf82;->e(IILjava/lang/String;)Ltu1;
+
+    .line 49
+    .line 50
+    .line 51
+    move-result-object p0
+
+    .line 52
+    goto :goto_1
+
+    .line 53
+    :cond_1
+    new-instance p1, Ltu1;
+
+    .line 54
+    .line 55
+    iget-object p0, p0, Lf82;->a:Ljava/lang/String;
+
+    .line 56
+    .line 57
+    invoke-direct {p1, p0, v4, v4, v1}, Ltu1;-><init>(Ljava/lang/String;IILjava/util/List;)V
+
+    .line 58
+    .line 59
+    .line 60
+    move-object p0, p1
+
+    .line 61
+    :goto_1
+    return-object p0
+
+    .line 62
+    nop
+
+    .line 63
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

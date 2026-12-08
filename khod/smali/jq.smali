@@ -1,167 +1,45 @@
-.class public final enum Ljq;
-.super Ljava/lang/Enum;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.class public final synthetic Ljq;
+.super Ljava/lang/Object;
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
+
+# interfaces
+.implements Ljava/lang/Thread$UncaughtExceptionHandler;
 
 
-# static fields
-.field public static final enum c:Ljq;
-
-.field public static final enum d:Ljq;
-
-.field public static final enum e:Ljq;
-
-.field public static final enum f:Ljq;
-
-.field public static final synthetic g:[Ljq;
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 6
+# virtual methods
+.method public final uncaughtException(Ljava/lang/Thread;Ljava/lang/Throwable;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Ljq;
+    instance-of p0, p2, Ljava/lang/InterruptedException;
 
     .line 2
     .line 3
-    const-string v1, "NONE"
+    if-eqz p0, :cond_0
 
     .line 4
     .line 5
-    const/4 v2, 0x0
+    return-void
 
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    :cond_0
+    invoke-static {}, Ljava/lang/Thread;->getDefaultUncaughtExceptionHandler()Ljava/lang/Thread$UncaughtExceptionHandler;
 
     .line 7
     .line 8
     .line 9
-    sput-object v0, Ljq;->c:Ljq;
-
-    .line 10
-    .line 11
-    new-instance v1, Ljq;
-
-    .line 12
-    .line 13
-    const-string v2, "NO_BOARD"
-
-    .line 14
-    .line 15
-    const/4 v3, 0x1
-
-    .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 17
-    .line 18
-    .line 19
-    sput-object v1, Ljq;->d:Ljq;
-
-    .line 20
-    .line 21
-    new-instance v2, Ljq;
-
-    .line 22
-    .line 23
-    const-string v3, "PAUSE"
-
-    .line 24
-    .line 25
-    const/4 v4, 0x2
-
-    .line 26
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 27
-    .line 28
-    .line 29
-    sput-object v2, Ljq;->e:Ljq;
-
-    .line 30
-    .line 31
-    new-instance v3, Ljq;
-
-    .line 32
-    .line 33
-    const-string v4, "DRAUGHTS_RULE"
-
-    .line 34
-    .line 35
-    const/4 v5, 0x3
-
-    .line 36
-    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 37
-    .line 38
-    .line 39
-    sput-object v3, Ljq;->f:Ljq;
-
-    .line 40
-    .line 41
-    filled-new-array {v0, v1, v2, v3}, [Ljq;
-
-    .line 42
-    .line 43
-    .line 44
-    move-result-object v0
-
-    .line 45
-    sput-object v0, Ljq;->g:[Ljq;
-
-    .line 46
-    .line 47
-    invoke-static {v0}, Lr40;->qq([Ljava/lang/Enum;)Lhd0;
-
-    .line 48
-    .line 49
-    .line 50
-    return-void
-.end method
-
-.method public static valueOf(Ljava/lang/String;)Ljq;
-    .locals 1
-
-    .line 1
-    const-class v0, Ljq;
-
-    .line 2
-    .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
-
-    .line 4
-    .line 5
-    .line 6
     move-result-object p0
 
-    .line 7
-    check-cast p0, Ljq;
+    .line 10
+    if-eqz p0, :cond_1
 
-    .line 8
-    .line 9
-    return-object p0
-.end method
+    .line 11
+    .line 12
+    invoke-interface {p0, p1, p2}, Ljava/lang/Thread$UncaughtExceptionHandler;->uncaughtException(Ljava/lang/Thread;Ljava/lang/Throwable;)V
 
-.method public static values()[Ljq;
-    .locals 1
-
-    .line 1
-    sget-object v0, Ljq;->g:[Ljq;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    check-cast v0, [Ljq;
-
-    .line 8
-    .line 9
-    return-object v0
+    .line 13
+    .line 14
+    .line 15
+    :cond_1
+    return-void
 .end method

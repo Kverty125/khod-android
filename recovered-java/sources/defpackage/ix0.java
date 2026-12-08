@@ -1,21 +1,25 @@
 package defpackage;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+import android.os.LocaleList;
+
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ix0 {
-    public final int a;
-    public final int b;
-    public final int c;
-    public final int d;
-    public final float[][] e;
-    public final int f;
+    public final LocaleList a;
 
-    public ix0(int i, int i2, int i3, int i4, float[][] fArr) {
-        this.a = i;
-        this.b = i2;
-        this.c = i3;
-        this.d = i4;
-        this.e = fArr;
-        this.f = i + 1;
+    public ix0(LocaleList localeList) {
+        this.a = localeList;
+    }
+
+    public final boolean equals(Object obj) {
+        return this.a.equals(((ix0) obj).a);
+    }
+
+    public final int hashCode() {
+        return this.a.hashCode();
+    }
+
+    public final String toString() {
+        return this.a.toString();
     }
 }

@@ -1,60 +1,75 @@
 package defpackage;
 
 import java.util.ArrayList;
-import java.util.Iterator;
+import java.util.LinkedHashSet;
 import java.util.List;
-import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
 public final class zu {
     public final String a;
-    public final ArrayList b;
-    public final ArrayList c;
-    public final ArrayList d;
-    public final Set e;
+    public final List b;
+    public final LinkedHashSet c;
 
-    public zu(String str, String str2, String str3, String str4, String str5) {
+    public zu(String str, List list, LinkedHashSet linkedHashSet) {
         this.a = str;
-        List listX = e02.x(str2, new char[]{'|'}, 0, 6);
-        ArrayList arrayList = new ArrayList(vy.j1(listX, 10));
-        Iterator it = listX.iterator();
-        while (it.hasNext()) {
-            arrayList.add(new wu((String) it.next()));
-        }
-        this.b = arrayList;
-        List listX2 = e02.x(str3, new char[]{'|'}, 0, 6);
-        ArrayList arrayList2 = new ArrayList(vy.j1(listX2, 10));
-        Iterator it2 = listX2.iterator();
-        while (it2.hasNext()) {
-            arrayList2.add(new wu((String) it2.next()));
-        }
-        this.c = arrayList2;
-        List listX3 = e02.x(str4, new char[]{';'}, 0, 6);
-        ArrayList arrayList3 = new ArrayList();
-        int i = 0;
-        for (Object obj : listX3) {
-            int i2 = i + 1;
-            if (i < 0) {
-                uy.j0();
-                throw null;
+        this.b = list;
+        this.c = linkedHashSet;
+    }
+
+    public final boolean a() {
+        if (this.c.isEmpty()) {
+            int i = 0;
+            while (true) {
+                String str = this.a;
+                if (i >= str.length()) {
+                    List<tu> list = this.b;
+                    ArrayList arrayList = new ArrayList(wy.j1(list, 10));
+                    for (tu tuVar : list) {
+                        arrayList.add(new dh1(Integer.valueOf(tuVar.a), Integer.valueOf(tuVar.b)));
+                    }
+                    if (uy.K(uy.N(arrayList)).size() == 64) {
+                        return true;
+                    }
+                } else {
+                    if (str.charAt(i) != '.') {
+                        break;
+                    }
+                    i++;
+                }
             }
-            List listX4 = e02.x((String) obj, new char[]{'|'}, 0, 6);
-            ArrayList arrayList4 = new ArrayList(vy.j1(listX4, 10));
-            Iterator it3 = listX4.iterator();
-            while (it3.hasNext()) {
-                arrayList4.add(new yg1(new wu((String) it3.next()), Character.valueOf("kqrbnp".charAt(i))));
-            }
-            az.go(arrayList3, arrayList4);
-            i = i2;
         }
-        this.d = arrayList3;
-        List listX5 = e02.x(str5, new char[]{'|'}, 0, 6);
-        ArrayList arrayList5 = new ArrayList(vy.j1(listX5, 10));
-        Iterator it4 = listX5.iterator();
-        while (it4.hasNext()) {
-            arrayList5.add(e02.K(av.c.f(av.b((String) it4.next()), " ")).toString());
+        return false;
+    }
+
+    public final boolean b() {
+        if (!this.c.isEmpty()) {
+            return false;
         }
-        this.e = ty.O(arrayList5);
+        List<tu> list = this.b;
+        ArrayList arrayList = new ArrayList(wy.j1(list, 10));
+        for (tu tuVar : list) {
+            arrayList.add(new dh1(Integer.valueOf(tuVar.a), Integer.valueOf(tuVar.b)));
+        }
+        return kk2.d1(this.a, uy.K(uy.N(arrayList)).size());
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof zu)) {
+            return false;
+        }
+        zu zuVar = (zu) obj;
+        return this.a.equals(zuVar.a) && this.b.equals(zuVar.b) && this.c.equals(zuVar.c);
+    }
+
+    public final int hashCode() {
+        return this.c.hashCode() + vj0.g(this.a.hashCode() * 31, 31, this.b);
+    }
+
+    public final String toString() {
+        return "Reading(pieces=" + this.a + ", cells=" + this.b + ", unread=" + this.c + ")";
     }
 }

@@ -1,142 +1,138 @@
 package defpackage;
 
-import android.app.Activity;
-import android.view.View;
-import android.widget.CompoundButton;
-import android.widget.LinearLayout;
-import android.widget.SeekBar;
-import android.widget.Spinner;
-import android.widget.TextView;
-import java.util.List;
-import java.util.concurrent.ConcurrentHashMap;
-
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class d8 implements gk0 {
-    public final /* synthetic */ byte c = 1;
+public final /* synthetic */ class d8 implements Runnable {
+    public final /* synthetic */ byte c;
     public final /* synthetic */ Object d;
     public final /* synthetic */ Object e;
     public final /* synthetic */ Object f;
     public final /* synthetic */ Object g;
-    public final /* synthetic */ Object h;
 
-    public /* synthetic */ d8(sg1 sg1Var, cq1 cq1Var, g8 g8Var, Spinner spinner, cq1 cq1Var2) {
-        this.f = sg1Var;
-        this.d = cq1Var;
-        this.g = g8Var;
-        this.h = spinner;
-        this.e = cq1Var2;
+    public /* synthetic */ d8(i8 i8Var, iq1 iq1Var, xg1 xg1Var, iq1 iq1Var2) {
+        this.c = (byte) 0;
+        this.d = i8Var;
+        this.e = iq1Var;
+        this.g = xg1Var;
+        this.f = iq1Var2;
     }
 
-    @Override // defpackage.gk0
-    public final Object a() {
-        byte b = this.c;
-        boolean z = false;
-        zb2 zb2Var = zb2.a;
-        Object obj = this.h;
-        Object obj2 = this.g;
-        Object obj3 = this.e;
-        Object obj4 = this.d;
-        Object obj5 = this.f;
-        switch (b) {
-            case 0:
-                yz1.go((sg1) obj5, (cq1) obj4, (g8) obj2, (Spinner) obj, (cq1) obj3);
-                return zb2Var;
-            case 1:
-                Activity activity = (Activity) obj5;
-                kj kjVar = (kj) obj2;
-                String str = kjVar.a;
-                cq1 cq1Var = (cq1) obj3;
-                gk0 gk0Var = (gk0) obj;
-                wi wiVar = (wi) ((cq1) obj4).c;
-                if (wiVar != null) {
-                    wiVar.dismiss();
-                }
-                List list = oj.a;
-                activity.getClass();
-                String string = activity.getSharedPreferences("engines", 0).getString("selected", "stockfish");
-                if (string == null) {
-                    string = "stockfish";
-                }
-                if (oj.pp(string).equals(str)) {
-                    activity.getSharedPreferences("engines", 0).edit().putString("selected", str.equals("stockfish") ? "patricia" : "stockfish").apply();
-                }
-                ConcurrentHashMap concurrentHashMap = bc0.a;
-                kj kjVarOo = oj.oo(kjVar);
-                if (kjVarOo.a.equals("stockfish")) {
-                    oj.tt(activity, true);
-                }
-                bc0.a(activity, kjVarOo.a);
-                Thread thread = new Thread(new v4(kjVarOo, activity, (byte) 20));
-                thread.setDaemon(true);
-                thread.start();
-                Object obj6 = cq1Var.c;
-                if (obj6 == null) {
-                    yq0.d2("build");
-                    throw null;
-                }
-                ((gk0) obj6).a();
-                gk0Var.a();
-                return zb2Var;
-            case 2:
-                mo1 mo1Var = (mo1) obj5;
-                CompoundButton compoundButton = (CompoundButton) obj4;
-                TextView textView = (TextView) obj3;
-                View view = (View) obj2;
-                View view2 = (View) obj;
-                j32 j32Var = mo1Var.d;
-                LinearLayout linearLayout = mo1Var.a;
-                if (j32Var != null) {
-                    if (j32Var.isChecked() != compoundButton.isChecked()) {
-                        j32Var.setChecked(compoundButton.isChecked());
-                    }
-                    if (j32Var.isEnabled() != compoundButton.isEnabled()) {
-                        j32Var.setEnabled(compoundButton.isEnabled());
-                    }
-                }
-                if (linearLayout.isEnabled() != compoundButton.isEnabled()) {
-                    linearLayout.setEnabled(compoundButton.isEnabled());
-                }
-                if (view != null && view.getVisibility() == 0) {
-                    z = true;
-                }
-                jw1.ll(textView, z);
-                float alpha = !compoundButton.isEnabled() ? 0.5f : view2.getAlpha();
-                if (linearLayout.getAlpha() != alpha) {
-                    linearLayout.setAlpha(alpha);
-                }
-                return zb2Var;
-            default:
-                CharSequence text = ((TextView) obj4).getText();
-                text.getClass();
-                jw1.kk((TextView) obj5, text);
-                jw1.kk(((mo1) obj3).c, (CharSequence) ((gk0) obj2).a());
-                jw1.ll((SeekBar) obj, true);
-                return zb2Var;
-        }
+    /* JADX WARN: Code restructure failed: missing block: B:201:?, code lost:
+    
+        return;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:202:?, code lost:
+    
+        return;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:203:?, code lost:
+    
+        return;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:205:?, code lost:
+    
+        return;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:207:?, code lost:
+    
+        return;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:209:?, code lost:
+    
+        return;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:42:0x00cf, code lost:
+    
+        r2 = (defpackage.xe1) r0.c;
+        r0 = ((java.lang.Number) r0.d).intValue();
+        r3 = r1.tt;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:43:0x00dd, code lost:
+    
+        if (r3 == null) goto L49;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:46:0x00e2, code lost:
+    
+        r3.setFlipped(r0 == 1);
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:47:0x00eb, code lost:
+    
+        if (r1.O(r2, r2.c) == true) goto L201;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:48:0x00ed, code lost:
+    
+        r1.Y(com.aero.khod.R.string.rb_drill_failed);
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:49:0x00f4, code lost:
+    
+        defpackage.zq0.d2("board");
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:50:0x00f9, code lost:
+    
+        throw null;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:52:0x0100, code lost:
+    
+        if (r2.equals("new") == true) goto L53;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:55:0x0113, code lost:
+    
+        if (r2.equals("exercises") == true) goto L56;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:58:0x0123, code lost:
+    
+        if (r2.equals("dailyChallenge") == true) goto L59;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:61:0x0153, code lost:
+    
+        if (r2.equals("mistakes") == true) goto L62;
+     */
+    /* JADX WARN: Failed to clean up code after switch over string restore
+    jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r2v52 xe1, still in use, count: 2, list:
+      (r2v52 xe1) from 0x00e5: IGET (r2v52 xe1) A[WRAPPED] (LINE:230) xe1.c java.lang.String
+      (r2v52 xe1) from 0x00e7: INVOKE (r1v29 gd1), (r2v52 xe1), (wrap java.lang.String:0x00e5: IGET (r2v52 xe1) A[WRAPPED] (LINE:230) xe1.c java.lang.String) VIRTUAL call: gd1.O(xe1, java.lang.String):boolean A[MD:(xe1, java.lang.String):boolean (m), WRAPPED] (LINE:232)
+    	at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
+    	at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
+    	at jadx.core.utils.InsnRemover.lambda$unbindInsns$1(InsnRemover.java:101)
+    	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+    	at jadx.core.utils.InsnRemover.unbindInsns(InsnRemover.java:100)
+    	at jadx.core.utils.InsnRemover.perform(InsnRemover.java:75)
+    	at jadx.core.utils.InsnRemover.removeAllMarked(InsnRemover.java:276)
+    	at jadx.core.dex.visitors.regions.SwitchOverStringVisitor.replaceWithMergedSwitch(SwitchOverStringVisitor.java:354)
+    	at jadx.core.dex.visitors.regions.SwitchOverStringVisitor.restoreSwitchOverString(SwitchOverStringVisitor.java:111)
+    	at jadx.core.dex.visitors.regions.SwitchOverStringVisitor.visitRegion(SwitchOverStringVisitor.java:72)
+    	at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverseIterativeStepInternal(DepthRegionTraversal.java:140)
+    	at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverseIterative(DepthRegionTraversal.java:47)
+    	at jadx.core.dex.visitors.regions.SwitchOverStringVisitor.visit(SwitchOverStringVisitor.java:66)
+     */
+    /* JADX WARN: Type inference fix 'apply assigned field type' failed
+    java.lang.UnsupportedOperationException: ArgType.getObject(), call class: class jadx.core.dex.instructions.args.ArgType$UnknownArg
+    	at jadx.core.dex.instructions.args.ArgType.getObject(ArgType.java:596)
+    	at jadx.core.dex.attributes.nodes.ClassTypeVarsAttr.getTypeVarsMapFor(ClassTypeVarsAttr.java:35)
+    	at jadx.core.dex.nodes.utils.TypeUtils.replaceClassGenerics(TypeUtils.java:177)
+    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.insertExplicitUseCast(FixTypesVisitor.java:397)
+    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryFieldTypeWithNewCasts(FixTypesVisitor.java:359)
+    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
+    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
+     */
+    @Override // java.lang.Runnable
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final void run() {
+        /*
+            Method dump skipped, instruction units count: 1300
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.d8.run():void");
     }
 
-    public /* synthetic */ d8(mo1 mo1Var, CompoundButton compoundButton, jw1 jw1Var, TextView textView, View view, View view2) {
-        this.f = mo1Var;
-        this.d = compoundButton;
-        this.e = textView;
-        this.g = view;
-        this.h = view2;
-    }
-
-    public /* synthetic */ d8(cq1 cq1Var, Activity activity, kj kjVar, cq1 cq1Var2, gk0 gk0Var) {
-        this.d = cq1Var;
-        this.f = activity;
-        this.g = kjVar;
-        this.e = cq1Var2;
-        this.h = gk0Var;
-    }
-
-    public /* synthetic */ d8(jw1 jw1Var, TextView textView, TextView textView2, mo1 mo1Var, gk0 gk0Var, SeekBar seekBar) {
-        this.f = textView;
-        this.d = textView2;
-        this.e = mo1Var;
-        this.g = gk0Var;
-        this.h = seekBar;
+    public /* synthetic */ d8(Object obj, Object obj2, Object obj3, Object obj4, byte b) {
+        this.c = b;
+        this.d = obj;
+        this.e = obj2;
+        this.f = obj3;
+        this.g = obj4;
     }
 }

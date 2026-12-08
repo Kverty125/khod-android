@@ -2,51 +2,51 @@ package androidx.emoji2.text;
 
 import android.content.Context;
 import androidx.lifecycle.ProcessLifecycleInitializer;
-import defpackage.gq0;
-import defpackage.iu0;
-import defpackage.ku0;
-import defpackage.ma0;
+import defpackage.hq0;
+import defpackage.ji2;
+import defpackage.lu0;
 import defpackage.na0;
-import defpackage.ph2;
-import defpackage.x30;
-import defpackage.xh0;
+import defpackage.nu0;
+import defpackage.oa0;
+import defpackage.y30;
+import defpackage.yh0;
 import java.util.Collections;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8 */
+/* JADX INFO: compiled from: r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1 */
 /* JADX INFO: loaded from: classes.dex */
-public class EmojiCompatInitializer implements gq0 {
-    @Override // defpackage.gq0
+public class EmojiCompatInitializer implements hq0 {
+    @Override // defpackage.hq0
     public final List a() {
         return Collections.singletonList(ProcessLifecycleInitializer.class);
     }
 
-    @Override // defpackage.gq0
+    @Override // defpackage.hq0
     public final Object b(Context context) {
         Object objVv;
-        x30 x30Var = new x30();
-        x30Var.a = context.getApplicationContext();
-        xh0 xh0Var = new xh0(x30Var);
-        xh0Var.b = true;
-        if (ma0.kk == null) {
-            synchronized (ma0.jj) {
-                if (ma0.kk == null) {
-                    ma0.kk = new ma0(xh0Var);
+        y30 y30Var = new y30();
+        y30Var.a = context.getApplicationContext();
+        yh0 yh0Var = new yh0(y30Var);
+        yh0Var.b = true;
+        if (na0.kk == null) {
+            synchronized (na0.jj) {
+                if (na0.kk == null) {
+                    na0.kk = new na0(yh0Var);
                 }
             }
         }
-        ph2 ph2VarB1 = ph2.b1(context);
-        ph2VarB1.getClass();
-        synchronized (ph2.h) {
-            objVv = ((HashMap) ph2VarB1.d).get(ProcessLifecycleInitializer.class);
+        ji2 ji2VarB1 = ji2.b1(context);
+        ji2VarB1.getClass();
+        synchronized (ji2.h) {
+            objVv = ((HashMap) ji2VarB1.d).get(ProcessLifecycleInitializer.class);
             if (objVv == null) {
-                objVv = ph2VarB1.vv(ProcessLifecycleInitializer.class, new HashSet());
+                objVv = ji2VarB1.vv(ProcessLifecycleInitializer.class, new HashSet());
             }
         }
-        ku0 ku0VarE = ((iu0) objVv).e();
-        ku0VarE.a(new na0(this, ku0VarE));
+        nu0 nu0VarE = ((lu0) objVv).e();
+        nu0VarE.a(new oa0(this, nu0VarE));
         return Boolean.TRUE;
     }
 }

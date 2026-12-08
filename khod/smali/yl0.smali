@@ -1,6 +1,6 @@
 .class public final Lyl0;
 .super Ljava/lang/Object;
-.source "r8-map-id-fd2efe6bdece9158bcf051bd0f277ba07e7eb36c52405e06b2d2dbd4e1618bb8"
+.source "r8-map-id-481d6f57d9b37d15c68ff7b6c05a751af505202710d401da3083c218b7424bc1"
 
 
 # instance fields
@@ -8,184 +8,156 @@
 
 .field public final b:I
 
-.field public final c:Lzl0;
+.field public final c:Lxl0;
 
-.field public final d:Lk3;
+.field public final d:Ljava/lang/Double;
 
-.field public final e:Lf80;
+.field public final e:Ljava/lang/Double;
 
 
 # direct methods
-.method public constructor <init>(IILzl0;Lk3;Lf80;)V
+.method public constructor <init>(IILxl0;Ljava/lang/Double;Ljava/lang/Double;)V
     .locals 0
 
     .line 1
-    invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p1, p0, Lyl0;->a:I
 
     .line 5
     .line 6
-    .line 7
-    iput p1, p0, Lyl0;->a:I
-
-    .line 8
-    .line 9
     iput p2, p0, Lyl0;->b:I
 
+    .line 7
+    .line 8
+    iput-object p3, p0, Lyl0;->c:Lxl0;
+
+    .line 9
     .line 10
+    iput-object p4, p0, Lyl0;->d:Ljava/lang/Double;
+
     .line 11
-    iput-object p3, p0, Lyl0;->c:Lzl0;
-
     .line 12
+    iput-object p5, p0, Lyl0;->e:Ljava/lang/Double;
+
     .line 13
-    iput-object p4, p0, Lyl0;->d:Lk3;
-
     .line 14
-    .line 15
-    iput-object p5, p0, Lyl0;->e:Lf80;
-
-    .line 16
-    .line 17
     return-void
 .end method
 
 
 # virtual methods
 .method public final equals(Ljava/lang/Object;)Z
-    .locals 4
+    .locals 2
 
     .line 1
-    const/4 v0, 0x1
+    if-eq p0, p1, :cond_1
 
     .line 2
-    if-ne p0, p1, :cond_0
-
     .line 3
-    .line 4
-    return v0
+    instance-of v0, p1, Lyl0;
 
+    .line 4
     .line 5
-    :cond_0
-    instance-of v1, p1, Lyl0;
+    if-eqz v0, :cond_0
 
     .line 6
     .line 7
-    const/4 v2, 0x0
+    check-cast p1, Lyl0;
 
     .line 8
-    if-nez v1, :cond_1
-
     .line 9
-    .line 10
-    return v2
+    iget v0, p0, Lyl0;->a:I
 
+    .line 10
     .line 11
-    :cond_1
-    check-cast p1, Lyl0;
+    iget v1, p1, Lyl0;->a:I
 
     .line 12
     .line 13
-    iget v1, p0, Lyl0;->a:I
+    if-ne v0, v1, :cond_0
 
     .line 14
     .line 15
-    iget v3, p1, Lyl0;->a:I
+    iget v0, p0, Lyl0;->b:I
 
     .line 16
     .line 17
-    if-eq v1, v3, :cond_2
+    iget v1, p1, Lyl0;->b:I
 
     .line 18
     .line 19
-    return v2
+    if-ne v0, v1, :cond_0
 
     .line 20
-    :cond_2
-    iget v1, p0, Lyl0;->b:I
-
     .line 21
+    iget-object v0, p0, Lyl0;->c:Lxl0;
+
     .line 22
-    iget v3, p1, Lyl0;->b:I
-
     .line 23
+    iget-object v1, p1, Lyl0;->c:Lxl0;
+
     .line 24
-    if-eq v1, v3, :cond_3
-
     .line 25
-    .line 26
-    return v2
+    if-ne v0, v1, :cond_0
 
+    .line 26
     .line 27
-    :cond_3
-    iget-object v1, p0, Lyl0;->c:Lzl0;
+    iget-object v0, p0, Lyl0;->d:Ljava/lang/Double;
 
     .line 28
     .line 29
-    iget-object v3, p1, Lyl0;->c:Lzl0;
+    iget-object v1, p1, Lyl0;->d:Ljava/lang/Double;
 
     .line 30
     .line 31
-    if-eq v1, v3, :cond_4
+    invoke-static {v0, v1}, Lzq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 32
     .line 33
-    return v2
-
     .line 34
-    :cond_4
-    iget-object v1, p0, Lyl0;->d:Lk3;
+    move-result v0
 
     .line 35
+    if-eqz v0, :cond_0
+
     .line 36
-    iget-object v3, p1, Lyl0;->d:Lk3;
-
     .line 37
-    .line 38
-    invoke-static {v1, v3}, Lyq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    iget-object p0, p0, Lyl0;->e:Ljava/lang/Double;
 
+    .line 38
     .line 39
+    iget-object p1, p1, Lyl0;->e:Ljava/lang/Double;
+
     .line 40
     .line 41
-    move-result v1
+    invoke-static {p0, p1}, Lzq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 42
-    if-nez v1, :cond_5
-
     .line 43
     .line 44
-    return v2
+    move-result p0
 
     .line 45
-    :cond_5
-    iget-object p0, p0, Lyl0;->e:Lf80;
+    if-nez p0, :cond_1
 
     .line 46
     .line 47
-    iget-object p1, p1, Lyl0;->e:Lf80;
+    :cond_0
+    const/4 p0, 0x0
 
     .line 48
+    return p0
+
     .line 49
-    invoke-static {p0, p1}, Lyq0;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    :cond_1
+    const/4 p0, 0x1
 
     .line 50
-    .line 51
-    .line 52
-    move-result p0
-
-    .line 53
-    if-nez p0, :cond_6
-
-    .line 54
-    .line 55
-    return v2
-
-    .line 56
-    :cond_6
-    return v0
+    return p0
 .end method
 
 .method public final hashCode()I
@@ -215,7 +187,7 @@
 
     .line 11
     .line 12
-    invoke-static {v2, v0, v1}, Luj0;->d(III)I
+    invoke-static {v2, v0, v1}, Lvj0;->d(III)I
 
     .line 13
     .line 14
@@ -223,7 +195,7 @@
     move-result v0
 
     .line 16
-    iget-object v2, p0, Lyl0;->c:Lzl0;
+    iget-object v2, p0, Lyl0;->c:Lxl0;
 
     .line 17
     .line 18
@@ -244,7 +216,7 @@
     const/4 v0, 0x0
 
     .line 25
-    iget-object v3, p0, Lyl0;->d:Lk3;
+    iget-object v3, p0, Lyl0;->d:Ljava/lang/Double;
 
     .line 26
     .line 27
@@ -259,7 +231,7 @@
 
     .line 31
     :cond_0
-    invoke-virtual {v3}, Lk3;->hashCode()I
+    invoke-virtual {v3}, Ljava/lang/Object;->hashCode()I
 
     .line 32
     .line 33
@@ -274,7 +246,7 @@
     mul-int/2addr v2, v1
 
     .line 37
-    iget-object p0, p0, Lyl0;->e:Lf80;
+    iget-object p0, p0, Lyl0;->e:Ljava/lang/Double;
 
     .line 38
     .line 39
@@ -282,7 +254,7 @@
 
     .line 40
     .line 41
-    invoke-virtual {p0}, Lf80;->hashCode()I
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
 
     .line 42
     .line 43
@@ -305,11 +277,11 @@
 
     .line 2
     .line 3
-    const-string v1, ", phase="
+    const-string v1, ", kind="
 
     .line 4
     .line 5
-    const-string v2, "Move(ply="
+    const-string v2, "Moment(ply="
 
     .line 6
     .line 7
@@ -321,7 +293,7 @@
 
     .line 10
     .line 11
-    invoke-static {v2, v3, v0, v4, v1}, Luj0;->rr(Ljava/lang/String;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v3, v0, v4, v1}, Lvj0;->rr(Ljava/lang/String;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 12
     .line 13
@@ -329,7 +301,7 @@
     move-result-object v0
 
     .line 15
-    iget-object v1, p0, Lyl0;->c:Lzl0;
+    iget-object v1, p0, Lyl0;->c:Lxl0;
 
     .line 16
     .line 17
@@ -338,7 +310,7 @@
     .line 18
     .line 19
     .line 20
-    const-string v1, ", chess="
+    const-string v1, ", swing="
 
     .line 21
     .line 22
@@ -347,7 +319,7 @@
     .line 23
     .line 24
     .line 25
-    iget-object v1, p0, Lyl0;->d:Lk3;
+    iget-object v1, p0, Lyl0;->d:Ljava/lang/Double;
 
     .line 26
     .line 27
@@ -356,7 +328,7 @@
     .line 28
     .line 29
     .line 30
-    const-string v1, ", draughts="
+    const-string v1, ", loss="
 
     .line 31
     .line 32
@@ -365,7 +337,7 @@
     .line 33
     .line 34
     .line 35
-    iget-object p0, p0, Lyl0;->e:Lf80;
+    iget-object p0, p0, Lyl0;->e:Ljava/lang/Double;
 
     .line 36
     .line 37
