@@ -1,6 +1,16 @@
-> **[Ход 1.3.0](variants/RELEASE.md)** · [Сборка двух вариантов](variants/README.md). Ниже описана исходная база 1.2.0.
+# Ход для Android
 
-# Ход — пересборка Chess & Checkers Assistant
+**[Скачать Ход 1.3.1](https://raw.githubusercontent.com/Kverty125/khod-android/v1.3.1/downloads/Khod.apk)** · [Изменения](classic/RELEASE.md) · [Сборка](classic/README.md)
+
+> Если установлен старый «Ход» 1.2.0 или более ранний, перед установкой любого варианта сохраните партии и настройки и удалите старое приложение. Удаление стирает локальные данные. Обычный «Ход» 1.3.0 можно обновить поверх существующей установки.
+
+[Ход Rust 1.3.0](https://raw.githubusercontent.com/Kverty125/khod-android/v1.3.0/downloads/Khod-Rust.apk) · [Описание вариантов 1.3.0](variants/RELEASE.md)
+
+## История проекта
+
+Ниже приведено описание базовой версии 1.2.0.
+
+### Ход — пересборка Chess & Checkers Assistant
 
 **Это пересборка APK Chess & Checkers Assistant (`com.chess.assistant`),
 версия 2.3.1, versionCode 91.** Новое приложение называется **«Ход»**, имеет

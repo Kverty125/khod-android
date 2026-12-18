@@ -1,0 +1,151 @@
+# Opening family names for display, by language. Key = the English family of assets/openings/openings.tsv (the name before ":" and ",", TeacherOpenings.family).
+# "=" keeps the English name (no established name known for sure in that language); pt-BR reads pt; fil keeps English (Filipino chess uses the English names). Maintained by hand; OpeningNamesTest checks it.
+family	pt	es	de	fr	it	nl	pl	ru	tr	ar	fil	in
+Alekhine Defense	Defesa Alekhine	Defensa Alekhine	Aljechin-Verteidigung	Défense Alekhine	Difesa Alekhine	Aljechin-verdediging	Obrona Alechina	Защита Алехина	Alekhine Savunması	دفاع أليخين	=	Pertahanan Alekhine
+Amar Opening	=	=	=	=	=	=	=	=	=	=	=	=
+Amazon Attack	=	=	=	=	=	=	=	=	=	=	=	=
+Amsterdam Attack	=	=	=	=	=	=	=	=	=	=	=	=
+Anderssen's Opening	Abertura Anderssen	Apertura Anderssen	Anderssen-Eröffnung	Ouverture Anderssen	Apertura Anderssen	Anderssen-opening	Debiut Andersena	Дебют Андерсена	Anderssen Açılışı	=	=	Pembukaan Anderssen
+Australian Defense	=	=	=	=	=	=	=	=	=	=	=	=
+Barnes Defense	=	=	=	=	=	=	=	=	=	=	=	=
+Barnes Opening	=	=	=	=	=	=	=	=	=	=	=	=
+Basque Opening	=	=	=	=	=	=	=	=	=	=	=	=
+Benko Gambit	Gambito Benko	Gambito Benko	Wolga-Gambit	Gambit Benko	Gambetto Benko	Benko-gambiet	Gambit Benko	Гамбит Бенко	Benko Gambiti	جامبيت بينكو	=	Gambit Benko
+Benko Gambit Accepted	Gambito Benko Aceito	Gambito Benko aceptado	Angenommenes Wolga-Gambit	Gambit Benko accepté	Gambetto Benko accettato	Aangenomen Benko-gambiet	Przyjęty gambit Benko	Принятый гамбит Бенко	Kabul Edilmiş Benko Gambiti	جامبيت بينكو المقبول	=	Gambit Benko Diterima
+Benko Gambit Declined	Gambito Benko Recusado	Gambito Benko declinado	Abgelehntes Wolga-Gambit	Gambit Benko refusé	Gambetto Benko rifiutato	Geweigerd Benko-gambiet	Odrzucony gambit Benko	Отказанный гамбит Бенко	Reddedilmiş Benko Gambiti	جامبيت بينكو المرفوض	=	Gambit Benko Ditolak
+Benoni Defense	Defesa Benoni	Defensa Benoni	Benoni-Verteidigung	Défense Benoni	Difesa Benoni	Benoni-verdediging	Obrona Benoni	Защита Бенони	Benoni Savunması	دفاع بينوني	=	Pertahanan Benoni
+Bird Opening	Abertura Bird	Apertura Bird	Bird-Eröffnung	Ouverture Bird	Apertura Bird	Bird-opening	Debiut Birda	Дебют Берда	Bird Açılışı	افتتاحية بيرد	=	Pembukaan Bird
+Bishop's Opening	Abertura do Bispo	Apertura de alfil	Läuferspiel	Partie du fou	Partita d’alfiere	Loperspel	Debiut gońca	Дебют слона	Fil Açılışı	افتتاحية الفيل	=	Pembukaan Gajah
+Blackmar-Diemer Gambit	Gambito Blackmar-Diemer	Gambito Blackmar-Diemer	Blackmar-Diemer-Gambit	Gambit Blackmar-Diemer	Gambetto Blackmar-Diemer	Blackmar-Diemer-gambiet	Gambit Blackmara-Diemera	Гамбит Блэкмара — Димера	Blackmar-Diemer Gambiti	جامبيت بلاكمار-ديمر	=	Gambit Blackmar-Diemer
+Blackmar-Diemer Gambit Accepted	Gambito Blackmar-Diemer Aceito	Gambito Blackmar-Diemer aceptado	Angenommenes Blackmar-Diemer-Gambit	Gambit Blackmar-Diemer accepté	Gambetto Blackmar-Diemer accettato	Aangenomen Blackmar-Diemer-gambiet	Przyjęty gambit Blackmara-Diemera	Принятый гамбит Блэкмара — Димера	Kabul Edilmiş Blackmar-Diemer Gambiti	جامبيت بلاكمار-ديمر المقبول	=	Gambit Blackmar-Diemer Diterima
+Blackmar-Diemer Gambit Declined	Gambito Blackmar-Diemer Recusado	Gambito Blackmar-Diemer declinado	Abgelehntes Blackmar-Diemer-Gambit	Gambit Blackmar-Diemer refusé	Gambetto Blackmar-Diemer rifiutato	Geweigerd Blackmar-Diemer-gambiet	Odrzucony gambit Blackmara-Diemera	Отказанный гамбит Блэкмара — Димера	Reddedilmiş Blackmar-Diemer Gambiti	جامبيت بلاكمار-ديمر المرفوض	=	Gambit Blackmar-Diemer Ditolak
+Blumenfeld Countergambit	Contragambito Blumenfeld	Contragambito Blumenfeld	Blumenfeld-Gegengambit	Contre-gambit Blumenfeld	Controgambetto Blumenfeld	Blumenfeld-tegengambiet	Kontrgambit Blumenfelda	Контргамбит Блюменфельда	Blumenfeld Karşı Gambiti	=	=	=
+Blumenfeld Countergambit Accepted	Contragambito Blumenfeld Aceito	Contragambito Blumenfeld aceptado	Angenommenes Blumenfeld-Gegengambit	Contre-gambit Blumenfeld accepté	Controgambetto Blumenfeld accettato	Aangenomen Blumenfeld-tegengambiet	Przyjęty kontrgambit Blumenfelda	Принятый контргамбит Блюменфельда	Kabul Edilmiş Blumenfeld Karşı Gambiti	=	=	=
+Bogo-Indian Defense	Defesa Bogo-Índia	Defensa bogoindia	Bogo-Indische Verteidigung	Défense bogo-indienne	Difesa bogo-indiana	Bogo-Indische verdediging	Obrona bogoindyjska	=	Bogo-Hint Savunması	=	=	Pertahanan Bogo-India
+Bongcloud Attack	=	=	=	=	=	=	=	=	=	=	=	=
+Borg Defense	=	=	=	=	=	=	=	=	=	=	=	=
+Canard Opening	=	=	=	=	=	=	=	=	=	=	=	=
+Caro-Kann Defense	Defesa Caro-Kann	Defensa Caro-Kann	Caro-Kann-Verteidigung	Défense Caro-Kann	Difesa Caro-Kann	Caro-Kann-verdediging	Obrona Caro-Kann	Защита Каро — Канн	Caro-Kann Savunması	دفاع كارو-كان	=	Pertahanan Caro-Kann
+Carr Defense	=	=	=	=	=	=	=	=	=	=	=	=
+Catalan Opening	Abertura Catalã	Apertura catalana	Katalanische Eröffnung	Ouverture catalane	Apertura catalana	Catalaanse opening	Debiut kataloński	Каталонское начало	Katalan Açılışı	الافتتاحية الكتالونية	=	Pembukaan Catalan
+Center Game	=	=	Zentrumspartie	Partie du centre	Partita del centro	=	=	Центральная партия	=	=	=	=
+Center Game Accepted	=	=	=	=	=	=	=	=	=	=	=	=
+Clemenz Opening	=	=	=	=	=	=	=	=	=	=	=	=
+Colle System	Sistema Colle	Sistema Colle	Colle-System	Système Colle	Sistema Colle	Colle-systeem	=	Система Колле	Colle Sistemi	=	=	Sistem Colle
+Creepy Crawly Formation	=	=	=	=	=	=	=	=	=	=	=	=
+Czech Defense	=	=	=	=	=	=	=	=	=	=	=	=
+Danish Gambit	Gambito Dinamarquês	Gambito danés	Dänisches Gambit	Gambit danois	Gambetto danese	Deens gambiet	Gambit duński	Датский гамбит	Danimarka Gambiti	جامبيت الدنمارك	=	Gambit Denmark
+Danish Gambit Accepted	Gambito Dinamarquês Aceito	Gambito danés aceptado	Angenommenes Dänisches Gambit	Gambit danois accepté	Gambetto danese accettato	Aangenomen Deens gambiet	Przyjęty gambit duński	Принятый датский гамбит	Kabul Edilmiş Danimarka Gambiti	جامبيت الدنمارك المقبول	=	Gambit Denmark Diterima
+Danish Gambit Declined	Gambito Dinamarquês Recusado	Gambito danés declinado	Abgelehntes Dänisches Gambit	Gambit danois refusé	Gambetto danese rifiutato	Geweigerd Deens gambiet	Odrzucony gambit duński	Отказанный датский гамбит	Reddedilmiş Danimarka Gambiti	جامبيت الدنمارك المرفوض	=	Gambit Denmark Ditolak
+Dresden Opening	=	=	=	=	=	=	=	=	=	=	=	=
+Duras Gambit	=	=	=	=	=	=	=	=	=	=	=	=
+Dutch Defense	Defesa Holandesa	Defensa holandesa	Holländische Verteidigung	Défense hollandaise	Difesa olandese	Hollandse verdediging	Obrona holenderska	Голландская защита	Hollanda Savunması	الدفاع الهولندي	=	Pertahanan Belanda
+Döry Defense	=	=	=	=	=	=	=	=	=	=	=	=
+East Indian Defense	=	=	=	=	=	=	=	=	=	=	=	=
+Elephant Gambit	Gambito do Elefante	Gambito del elefante	Elefantengambit	Gambit de l’éléphant	Gambetto dell’elefante	=	=	=	=	=	=	=
+English Defense	Defesa Inglesa	Defensa inglesa	Englische Verteidigung	Défense anglaise	Difesa inglese	Engelse verdediging	Obrona angielska	Английская защита	İngiliz Savunması	الدفاع الإنجليزي	=	Pertahanan Inggris
+English Opening	Abertura Inglesa	Apertura inglesa	Englische Eröffnung	Ouverture anglaise	Apertura inglese	Engelse opening	Debiut angielski	Английское начало	İngiliz Açılışı	الافتتاحية الإنجليزية	=	Pembukaan Inggris
+English Orangutan	=	=	=	=	=	=	=	=	=	=	=	=
+Englund Gambit	Gambito Englund	Gambito Englund	Englund-Gambit	Gambit Englund	Gambetto Englund	Englund-gambiet	Gambit Englunda	Гамбит Энглунда	Englund Gambiti	جامبيت إنجلوند	=	Gambit Englund
+Englund Gambit Declined	Gambito Englund Recusado	Gambito Englund declinado	Abgelehntes Englund-Gambit	Gambit Englund refusé	Gambetto Englund rifiutato	Geweigerd Englund-gambiet	Odrzucony gambit Englunda	Отказанный гамбит Энглунда	Reddedilmiş Englund Gambiti	جامبيت إنجلوند المرفوض	=	Gambit Englund Ditolak
+Formation	=	=	=	=	=	=	=	=	=	=	=	=
+Four Knights Game	Abertura dos Quatro Cavalos	Apertura de los cuatro caballos	Vierspringerspiel	Partie des quatre cavaliers	Partita dei quattro cavalli	Vierpaardenspel	Partia czterech skoczków	Дебют четырёх коней	Dört At Oyunu	افتتاحية الأحصنة الأربعة	=	Permainan Empat Kuda
+French Defense	Defesa Francesa	Defensa francesa	Französische Verteidigung	Défense française	Difesa francese	Franse verdediging	Obrona francuska	Французская защита	Fransız Savunması	الدفاع الفرنسي	=	Pertahanan Prancis
+Fried Fox Defense	=	=	=	=	=	=	=	=	=	=	=	=
+Global Opening	=	=	=	=	=	=	=	=	=	=	=	=
+Goldsmith Defense	=	=	=	=	=	=	=	=	=	=	=	=
+Grob Opening	Abertura Grob	Apertura Grob	Grob-Eröffnung	Ouverture Grob	Apertura Grob	Grob-opening	=	Дебют Гроба	Grob Açılışı	=	=	Pembukaan Grob
+Grünfeld Defense	Defesa Grünfeld	Defensa Grünfeld	Grünfeld-Indische Verteidigung	Défense Grünfeld	Difesa Grünfeld	Grünfeld-Indische verdediging	Obrona Grünfelda	Защита Грюнфельда	Grünfeld Savunması	دفاع غرونفيلد	=	Pertahanan Grünfeld
+Gunderam Defense	=	=	=	=	=	=	=	=	=	=	=	=
+Hippopotamus Defense	=	=	=	=	=	=	=	=	=	=	=	=
+Horwitz Defense	=	=	=	=	=	=	=	=	=	=	=	=
+Hungarian Opening	Abertura Húngara	Apertura húngara	Ungarische Eröffnung	Ouverture hongroise	Apertura ungherese	Hongaarse opening	Debiut węgierski	=	Macar Açılışı	الافتتاحية المجرية	=	Pembukaan Hungaria
+Indian Defense	Defesa Índia	Defensa india	Indische Verteidigung	Défense indienne	Difesa indiana	Indische verdediging	Obrona indyjska	Индийская защита	Hint Savunması	الدفاع الهندي	=	Pertahanan India
+Irish Gambit	=	=	=	=	=	=	=	=	=	=	=	=
+Italian Game	Abertura Italiana	Apertura italiana	Italienische Partie	Partie italienne	Partita italiana	Italiaanse partij	Partia włoska	Итальянская партия	İtalyan Oyunu	الافتتاحية الإيطالية	=	Permainan Italia
+Kangaroo Defense	=	=	=	=	=	=	=	=	=	=	=	=
+King's Gambit	Gambito do Rei	Gambito de rey	Königsgambit	Gambit du roi	Gambetto di re	Koningsgambiet	Gambit królewski	Королевский гамбит	Şah Gambiti	جامبيت الملك	=	Gambit Raja
+King's Gambit Accepted	Gambito do Rei Aceito	Gambito de rey aceptado	Angenommenes Königsgambit	Gambit du roi accepté	Gambetto di re accettato	Aangenomen koningsgambiet	Przyjęty gambit królewski	Принятый королевский гамбит	Kabul Edilmiş Şah Gambiti	جامبيت الملك المقبول	=	Gambit Raja Diterima
+King's Gambit Declined	Gambito do Rei Recusado	Gambito de rey declinado	Abgelehntes Königsgambit	Gambit du roi refusé	Gambetto di re rifiutato	Geweigerd koningsgambiet	Odrzucony gambit królewski	Отказанный королевский гамбит	Reddedilmiş Şah Gambiti	جامبيت الملك المرفوض	=	Gambit Raja Ditolak
+King's Indian Attack	Ataque Índia do Rei	Ataque índico de rey	Königsindischer Angriff	Attaque est-indienne	Attacco est-indiano	Koningsindische aanval	Atak królewsko-indyjski	Староиндийская атака	Şah Hint Saldırısı	الهجوم الهندي الملكي	=	Serangan India Raja
+King's Indian Defense	Defesa Índia do Rei	Defensa india de rey	Königsindische Verteidigung	Défense est-indienne	Difesa est-indiana	Koningsindische verdediging	Obrona królewsko-indyjska	Староиндийская защита	Şah Hint Savunması	الدفاع الهندي الملكي	=	Pertahanan India Raja
+King's Knight Opening	Abertura do Cavalo do Rei	Apertura de caballo de rey	Königsspringerspiel	Ouverture du cavalier roi	Apertura di cavallo di re	=	=	=	=	=	=	=
+King's Pawn Game	Abertura do Peão do Rei	Apertura de peón de rey	Königsbauernspiel	Ouverture du pion roi	Apertura di pedone di re	Koningspionopening	Debiut piona królewskiego	Дебют королевской пешки	Şah Piyonu Oyunu	افتتاحية بيدق الملك	=	Permainan Pion Raja
+King's Pawn Opening	Abertura do Peão do Rei	Apertura de peón de rey	Königsbauernspiel	Ouverture du pion roi	Apertura di pedone di re	Koningspionopening	Debiut piona królewskiego	Дебют королевской пешки	Şah Piyonu Oyunu	افتتاحية بيدق الملك	=	Permainan Pion Raja
+Kádas Opening	=	=	=	=	=	=	=	=	=	=	=	=
+Lasker Simul Special	=	=	=	=	=	=	=	=	=	=	=	=
+Latvian Gambit	Gambito Letão	Gambito letón	Lettisches Gambit	Gambit letton	Gambetto lettone	Lets gambiet	Gambit łotewski	Латвийский гамбит	Letonya Gambiti	جامبيت لاتفيا	=	Gambit Latvia
+Latvian Gambit Accepted	Gambito Letão Aceito	Gambito letón aceptado	Angenommenes Lettisches Gambit	Gambit letton accepté	Gambetto lettone accettato	Aangenomen Lets gambiet	Przyjęty gambit łotewski	Принятый латвийский гамбит	Kabul Edilmiş Letonya Gambiti	جامبيت لاتفيا المقبول	=	Gambit Latvia Diterima
+Lemming Defense	=	=	=	=	=	=	=	=	=	=	=	=
+Lion Defense	=	=	=	=	=	=	=	=	=	=	=	=
+London System	Sistema Londres	Sistema Londres	Londoner System	Système de Londres	Sistema Londra	Londen-systeem	System londyński	Лондонская система	Londra Sistemi	نظام لندن	=	Sistem London
+Marienbad System	=	=	=	=	=	=	=	=	=	=	=	=
+Mexican Defense	Defesa Mexicana	Defensa mexicana	Mexikanische Verteidigung	Défense mexicaine	Difesa messicana	Mexicaanse verdediging	Obrona meksykańska	Мексиканская защита	Meksika Savunması	الدفاع المكسيكي	=	Pertahanan Meksiko
+Mieses Opening	Abertura Mieses	Apertura Mieses	Mieses-Eröffnung	Ouverture Mieses	Apertura Mieses	Mieses-opening	Debiut Miesesa	Дебют Мизеса	Mieses Açılışı	=	=	Pembukaan Mieses
+Mikenas Defense	=	=	=	=	=	=	=	=	=	=	=	=
+Modern Defense	Defesa Moderna	Defensa moderna	Moderne Verteidigung	Défense moderne	Difesa moderna	Moderne verdediging	Obrona nowoczesna	Современная защита	Modern Savunma	الدفاع الحديث	=	Pertahanan Modern
+Montevideo Defense	=	=	=	=	=	=	=	=	=	=	=	=
+Neo-Grünfeld Defense	Defesa Neo-Grünfeld	Defensa neogrünfeld	Neo-Grünfeld-Verteidigung	Défense néo-Grünfeld	Difesa neo-Grünfeld	Neo-Grünfeld-verdediging	=	=	Neo-Grünfeld Savunması	=	=	Pertahanan Neo-Grünfeld
+Nimzo-Indian Defense	Defesa Nimzoíndia	Defensa nimzoindia	Nimzowitsch-Indische Verteidigung	Défense nimzo-indienne	Difesa nimzo-indiana	Nimzo-Indische verdediging	Obrona nimzoindyjska	Защита Нимцовича	Nimzo-Hint Savunması	دفاع نيمزو الهندي	=	Pertahanan Nimzo-India
+Nimzo-Larsen Attack	Ataque Nimzo-Larsen	Ataque Nimzo-Larsen	Nimzo-Larsen-Angriff	Attaque Nimzo-Larsen	Attacco Nimzo-Larsen	Nimzo-Larsen-aanval	=	=	Nimzo-Larsen Saldırısı	=	=	Serangan Nimzo-Larsen
+Nimzowitsch Defense	Defesa Nimzowitsch	Defensa Nimzowitsch	Nimzowitsch-Verteidigung	Défense Nimzowitsch	Difesa Nimzowitsch	Nimzowitsch-verdediging	Obrona Nimzowitscha	=	Nimzowitsch Savunması	=	=	Pertahanan Nimzowitsch
+Old Indian Defense	Defesa Índia Antiga	Defensa india antigua	Altindische Verteidigung	Défense vieille-indienne	Difesa vecchio-indiana	Oud-Indische verdediging	Obrona staroindyjska	=	Eski Hint Savunması	=	=	Pertahanan India Kuno
+Owen Defense	Defesa Owen	Defensa Owen	Owen-Verteidigung	Défense Owen	Difesa Owen	Owen-verdediging	Obrona Owena	Защита Оуэна	Owen Savunması	=	=	Pertahanan Owen
+Paleface Attack	=	=	=	=	=	=	=	=	=	=	=	=
+Petrov's Defense	Defesa Petrov	Defensa Petrov	Russische Verteidigung	Défense Petrov	Difesa Petrov	Russische verdediging	Obrona rosyjska	Русская партия	Petrov Savunması	دفاع بتروف	=	Pertahanan Petrov
+Philidor Defense	Defesa Philidor	Defensa Philidor	Philidor-Verteidigung	Défense Philidor	Difesa Philidor	Philidor-verdediging	Obrona Philidora	Защита Филидора	Philidor Savunması	دفاع فيليدور	=	Pertahanan Philidor
+Pirc Defense	Defesa Pirc	Defensa Pirc	Pirc-Verteidigung	Défense Pirc	Difesa Pirc	Pirc-verdediging	Obrona Pirca	Защита Пирца	Pirc Savunması	دفاع بيرتس	=	Pertahanan Pirc
+Polish Defense	Defesa Polaca	Defensa polaca	Polnische Verteidigung	Défense polonaise	Difesa polacca	Poolse verdediging	Obrona polska	Польская защита	Polonya Savunması	الدفاع البولندي	=	Pertahanan Polandia
+Polish Opening	Abertura Polaca	Apertura polaca	Polnische Eröffnung	Ouverture polonaise	Apertura polacca	Poolse opening	Debiut polski	Польский дебют	Polonya Açılışı	الافتتاحية البولندية	=	Pembukaan Polandia
+Ponziani Opening	Abertura Ponziani	Apertura Ponziani	Ponziani-Eröffnung	Ouverture Ponziani	Apertura Ponziani	Ponziani-opening	Debiut Ponzianiego	Дебют Понциани	Ponziani Açılışı	=	=	Pembukaan Ponziani
+Portuguese Opening	Abertura Portuguesa	Apertura portuguesa	Portugiesische Eröffnung	Ouverture portugaise	Apertura portoghese	Portugese opening	Debiut portugalski	Португальский дебют	Portekiz Açılışı	=	=	Pembukaan Portugis
+Pseudo Queen's Indian Defense	=	=	=	=	=	=	=	=	=	=	=	=
+Pterodactyl Defense	=	=	=	=	=	=	=	=	=	=	=	=
+Queen's Gambit	Gambito da Dama	Gambito de dama	Damengambit	Gambit dame	Gambetto di donna	Damegambiet	Gambit hetmański	Ферзевый гамбит	Vezir Gambiti	جامبيت الوزير	=	Gambit Menteri
+Queen's Gambit Accepted	Gambito da Dama Aceito	Gambito de dama aceptado	Angenommenes Damengambit	Gambit dame accepté	Gambetto di donna accettato	Aangenomen damegambiet	Przyjęty gambit hetmański	Принятый ферзевый гамбит	Kabul Edilmiş Vezir Gambiti	جامبيت الوزير المقبول	=	Gambit Menteri Diterima
+Queen's Gambit Declined	Gambito da Dama Recusado	Gambito de dama declinado	Abgelehntes Damengambit	Gambit dame refusé	Gambetto di donna rifiutato	Geweigerd damegambiet	Odrzucony gambit hetmański	Отказанный ферзевый гамбит	Reddedilmiş Vezir Gambiti	جامبيت الوزير المرفوض	=	Gambit Menteri Ditolak
+Queen's Indian Accelerated	=	=	=	=	=	=	=	=	=	=	=	=
+Queen's Indian Defense	Defesa Índia da Dama	Defensa india de dama	Damenindische Verteidigung	Défense ouest-indienne	Difesa ovest-indiana	Dame-Indische verdediging	Obrona hetmańsko-indyjska	Новоиндийская защита	Vezir Hint Savunması	دفاع الوزير الهندي	=	Pertahanan India Menteri
+Queen's Pawn	Abertura do Peão da Dama	Apertura de peón de dama	Damenbauernspiel	Ouverture du pion dame	Apertura di pedone di donna	Damepionopening	Debiut piona hetmańskiego	Дебют ферзевой пешки	Vezir Piyonu Oyunu	افتتاحية بيدق الوزير	=	Permainan Pion Menteri
+Queen's Pawn Game	Abertura do Peão da Dama	Apertura de peón de dama	Damenbauernspiel	Ouverture du pion dame	Apertura di pedone di donna	Damepionopening	Debiut piona hetmańskiego	Дебют ферзевой пешки	Vezir Piyonu Oyunu	افتتاحية بيدق الوزير	=	Permainan Pion Menteri
+Rapport-Jobava System	Sistema Rapport-Jobava	Sistema Rapport-Jobava	Rapport-Jobava-System	Système Rapport-Jobava	Sistema Rapport-Jobava	Rapport-Jobava-systeem	=	=	Rapport-Jobava Sistemi	=	=	Sistem Rapport-Jobava
+Rat Defense	=	=	=	=	=	=	=	=	=	=	=	=
+Richter-Veresov Attack	Ataque Richter-Veresov	Ataque Richter-Veresov	=	Attaque Richter-Veresov	Attacco Richter-Veresov	Richter-Veresov-aanval	=	Атака Рихтера — Вересова	Richter-Veresov Saldırısı	=	=	Serangan Richter-Veresov
+Robatsch Defense	=	=	=	=	=	=	=	=	=	=	=	=
+Rubinstein Opening	Abertura Rubinstein	Apertura Rubinstein	Rubinstein-Eröffnung	Ouverture Rubinstein	Apertura Rubinstein	Rubinstein-opening	Debiut Rubinsteina	Дебют Рубинштейна	Rubinstein Açılışı	=	=	Pembukaan Rubinstein
+Ruy Lopez	Abertura Espanhola	Apertura española	Spanische Partie	Partie espagnole	Partita spagnola	Spaanse partij	Partia hiszpańska	Испанская партия	İspanyol Açılışı	روي لوبيز	=	Ruy Lopez
+Réti Opening	Abertura Réti	Apertura Réti	Réti-Eröffnung	Ouverture Réti	Apertura Réti	Réti-opening	Debiut Rétiego	Дебют Рети	Réti Açılışı	افتتاحية ريتي	=	Pembukaan Réti
+Saragossa Opening	=	=	=	=	=	=	=	=	=	=	=	=
+Scandinavian Defense	Defesa Escandinava	Defensa escandinava	Skandinavische Verteidigung	Défense scandinave	Difesa scandinava	Scandinavische verdediging	Obrona skandynawska	Скандинавская защита	İskandinav Savunması	الدفاع الإسكندنافي	=	Pertahanan Skandinavia
+Scotch Game	Abertura Escocesa	Apertura escocesa	Schottische Partie	Partie écossaise	Partita scozzese	Schotse partij	Partia szkocka	Шотландская партия	İskoç Oyunu	الافتتاحية الإسكتلندية	=	Permainan Skotlandia
+Semi-Slav Defense	Defesa Semi-Eslava	Defensa semieslava	Halbslawische Verteidigung	Défense semi-slave	Difesa semi-slava	Semi-Slavische verdediging	Obrona półsłowiańska	Полуславянская защита	Yarı Slav Savunması	الدفاع شبه السلافي	=	Pertahanan Semi-Slav
+Semi-Slav Defense Accepted	Defesa Semi-Eslava Aceita	Defensa semieslava aceptada	Angenommene Halbslawische Verteidigung	Défense semi-slave acceptée	Difesa semi-slava accettata	Aangenomen Semi-Slavische verdediging	Przyjęta obrona półsłowiańska	Принятая полуславянская защита	Kabul Edilmiş Yarı Slav Savunması	الدفاع شبه السلافي المقبول	=	Pertahanan Semi-Slav Diterima
+Sicilian Defense	Defesa Siciliana	Defensa siciliana	Sizilianische Verteidigung	Défense sicilienne	Difesa siciliana	Siciliaanse verdediging	Obrona sycylijska	Сицилианская защита	Sicilya Savunması	الدفاع الصقلي	=	Pertahanan Sisilia
+Slav Defense	Defesa Eslava	Defensa eslava	Slawische Verteidigung	Défense slave	Difesa slava	Slavische verdediging	Obrona słowiańska	Славянская защита	Slav Savunması	الدفاع السلافي	=	Pertahanan Slav
+Slav Indian	=	=	=	=	=	=	=	=	=	=	=	=
+Sodium Attack	=	=	=	=	=	=	=	=	=	=	=	=
+St. George Defense	=	=	=	=	=	=	=	=	=	=	=	=
+Tarrasch Defense	Defesa Tarrasch	Defensa Tarrasch	Tarrasch-Verteidigung	Défense Tarrasch	Difesa Tarrasch	Tarrasch-verdediging	Obrona Tarrascha	Защита Тарраша	Tarrasch Savunması	دفاع تاراش	=	Pertahanan Tarrasch
+Three Knights Opening	Abertura dos Três Cavalos	Apertura de los tres caballos	Dreispringerspiel	Partie des trois cavaliers	Partita dei tre cavalli	Driepaardenspel	Partia trzech skoczków	Дебют трёх коней	Üç At Açılışı	افتتاحية الأحصنة الثلاثة	=	Pembukaan Tiga Kuda
+Torre Attack	Ataque Torre	Ataque Torre	Torre-Angriff	Attaque Torre	Attacco Torre	Torre-aanval	Atak Torre	Атака Торре	Torre Saldırısı	=	=	Serangan Torre
+Trompowsky Attack	Ataque Trompowsky	Ataque Trompowsky	Trompowsky-Angriff	Attaque Trompowsky	Attacco Trompowsky	Trompowsky-aanval	Atak Trompowskiego	Атака Тромповского	Trompowsky Saldırısı	=	=	Serangan Trompowsky
+Valencia Opening	=	=	=	=	=	=	=	=	=	=	=	=
+Van Geet Opening	=	=	=	=	=	=	=	=	=	=	=	=
+Van't Kruijs Opening	=	=	=	=	=	=	=	=	=	=	=	=
+Vienna Gambit	Gambito Vienense	Gambito vienés	Wiener Gambit	Gambit viennois	Gambetto viennese	Weens gambiet	Gambit wiedeński	Венский гамбит	Viyana Gambiti	جامبيت فيينا	=	Gambit Wina
+Vienna Game	Abertura Vienense	Apertura vienesa	Wiener Partie	Partie viennoise	Partita viennese	Weense partij	Partia wiedeńska	Венская партия	Viyana Oyunu	افتتاحية فيينا	=	Permainan Wina
+Vulture Defense	=	=	=	=	=	=	=	=	=	=	=	=
+Wade Defense	=	=	=	=	=	=	=	=	=	=	=	=
+Ware Defense	=	=	=	=	=	=	=	=	=	=	=	=
+Ware Opening	=	=	=	=	=	=	=	=	=	=	=	=
+Yusupov-Rubinstein System	=	=	=	=	=	=	=	=	=	=	=	=
+Zaire Defense	=	=	=	=	=	=	=	=	=	=	=	=
+Zukertort Defense	=	=	=	=	=	=	=	=	=	=	=	=
+Zukertort Opening	Abertura Zukertort	Apertura Zukertort	Zukertort-Eröffnung	Ouverture Zukertort	Apertura Zukertort	Zukertort-opening	Debiut Zukertorta	Дебют Цукерторта	Zukertort Açılışı	افتتاحية زوكرتورت	=	Pembukaan Zukertort
+# Gambits named inside the lines of other families (Italian Game: Evans Gambit, ...), not families of openings.tsv: the picker of OpeningFollow names them.
+Evans Gambit	Gambito Evans	Gambito Evans	Evans-Gambit	Gambit Evans	Gambetto Evans	Evans-gambiet	Gambit Evansa	Гамбит Эванса	Evans Gambiti	جامبيت إيفانز	=	Gambit Evans
+Smith-Morra Gambit	Gambito Smith-Morra	Gambito Smith-Morra	Smith-Morra-Gambit	Gambit Smith-Morra	Gambetto Smith-Morra	Smith-Morra-gambiet	Gambit Smitha-Morry	Гамбит Смита — Морры	Smith-Morra Gambiti	جامبيت سميث-مورا	=	Gambit Smith-Morra
+Budapest Gambit	Gambito Budapeste	Gambito Budapest	Budapester Gambit	Gambit de Budapest	Gambetto Budapest	Boedapester gambiet	Gambit budapeszteński	Будапештский гамбит	Budapeşte Gambiti	جامبيت بودابست	=	Gambit Budapest
+Busch-Gass Gambit	Gambito Busch-Gass	Gambito Busch-Gass	Busch-Gass-Gambit	Gambit Busch-Gass	Gambetto Busch-Gass	Busch-Gass-gambiet	Gambit Busch-Gass	Гамбит Буша — Гасса	Busch-Gass Gambiti	جامبيت بوش-غاس	=	Gambit Busch-Gass
+Alien Gambit	Gambito Alien	Gambito Alien	Alien-Gambit	Gambit Alien	Gambetto Alien	Alien-gambiet	Gambit Alien	Гамбит «Элиен»	Alien Gambiti	جامبيت أليين	=	Gambit Alien
+Alapin Gambit	Gambito Alapin	Gambito Alapin	Alapin-Gambit	Gambit Alapin	Gambetto Alapin	Alapin-gambiet	Gambit Alapina	Гамбит Алапина	Alapin Gambiti	جامبيت ألابين	=	Gambit Alapin
