@@ -1,3 +1,2 @@
-OK Khod-Rust.apk 5530
 OK Khod.apk 5530
 Signing SHA-256 25b65186a707318f154e3918d0d01abddfcb82fae77f2d957d9d46a46c54ff6f

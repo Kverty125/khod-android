@@ -7,8 +7,7 @@ public=json.loads((base/'provenance/resource-ids.json').read_text())
 def sha(data):return hashlib.sha256(data).hexdigest()
 certs=set()
 def check(f):
- rust='-Rust' in f.name
- pkg='com.aero.khod.'+('rust' if rust else 'classic')+'.'+'online'
+ pkg='com.aero.khod.classic.online'
  info=subprocess.check_output([tools/'aapt2','dump','badging',f],text=True)
  assert f"package: name='{pkg}' versionCode='6'" in info
  assert "launchable-activity: name='org.khod.entry.Start'" in info
@@ -33,10 +32,10 @@ def check(f):
    assert hashlib.sha1(data[32:]).digest()==data[12:32]
    assert zlib.adler32(data[12:])==struct.unpack_from('<I',data,8)[0]
    assert (b'Lorg/khod/entry/Start;' if name=='classes2.dex' else b'Lcom/chess/assistant/MainActivity;') in data
-  assert ('assets/analysis/engine.js' in z.namelist())==rust
+  assert 'assets/analysis/engine.js' not in z.namelist()
   assert len([n for n in z.namelist() if n.startswith('assets/weights/')])==0
  print('OK',f.name,len(ids),flush=True)
 files=sorted(Path('dist').glob('*.apk'))
 for f in files:check(f)
-assert len(certs)==1 and len(files)==2
+assert len(certs)==1 and len(files)==1
 print('Signing SHA-256',certs.pop())

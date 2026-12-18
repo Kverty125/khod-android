@@ -12,30 +12,18 @@ if [ ! -f signing/variants.p12 ];then
  openssl rand -hex 32 > signing/password.txt
  keytool -genkeypair -keystore signing/variants.p12 -alias khod -storepass:file signing/password.txt -keyalg RSA -keysize 3072 -validity 10000 -dname CN=Khod
 fi
-cargo test --locked
-(cd analysis; cargo test --locked; cargo build --locked --release --target wasm32-unknown-unknown; node smoke.cjs)
 work=$(mktemp -d)
 echo "$work"
-mkdir -p "$work"/{classes,assets/analysis}
+mkdir -p "$work/classes"
 javac --release 8 -cp "$A" -d "$work/classes" Start.java
 "$B/d8" --min-api 32 --lib "$A" --output "$work" "$work"/classes/org/khod/entry/*.class
 mv "$work/classes.dex" "$work/classes2.dex"
-cp analysis/index.html "$work/assets/analysis/"
-(echo -n "const binary='";base64 -w0 analysis/target/wasm32-unknown-unknown/release/chess_openings.wasm;echo "';") > "$work/assets/analysis/engine.js"
-mode=online
- for flavor in classic rust; do
-  name=Khod.apk; if [ "$flavor" = rust ];then name=Khod-Rust.apk;fi
-  echo "Building $name"
-  dir=$work/$flavor-$mode
-  python3 prepare.py "$ROOT" "$dir" "$flavor.$mode"
-  java -Xmx1500m -jar "$TOOL" b -p "$work/framework" "$dir" -o "$dir.apk"
-  (cd "$work"
-   zip -q -0 "$dir.apk" classes2.dex
-   if [ "$flavor" = rust ];then zip -q "$dir.apk" assets/analysis/*;fi
-  )
-  "$B/zipalign" -f -P 16 4 "$dir.apk" "$work/aligned.apk"
-  "$B/apksigner" sign --ks signing/variants.p12 --ks-pass file:signing/password.txt --out "dist/$name" "$work/aligned.apk"
-  "$B/apksigner" verify "dist/$name"
-  "$B/zipalign" -c -P 16 4 "dist/$name"
- done
-(cd dist; sha256sum *.apk > SHA256SUMS.txt)
+dir="$work/classic-online"
+python3 prepare.py "$ROOT" "$dir" classic.online
+java -Xmx1500m -jar "$TOOL" b -p "$work/framework" "$dir" -o "$dir.apk"
+(cd "$work"; zip -q -0 "$dir.apk" classes2.dex)
+"$B/zipalign" -f -P 16 4 "$dir.apk" "$work/aligned.apk"
+"$B/apksigner" sign --ks signing/variants.p12 --ks-pass file:signing/password.txt --out dist/Khod.apk "$work/aligned.apk"
+"$B/apksigner" verify dist/Khod.apk
+"$B/zipalign" -c -P 16 4 dist/Khod.apk
+(cd dist; sha256sum Khod.apk > SHA256SUMS.txt)
