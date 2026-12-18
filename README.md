@@ -1,4 +1,4 @@
-> **[Ход 1.3.0](variants/RELEASE.md)** · [Сборка четырёх вариантов](variants/README.md). Ниже описана исходная база 1.2.0.
+> **[Ход 1.3.0](variants/RELEASE.md)** · [Сборка двух вариантов](variants/README.md). Ниже описана исходная база 1.2.0.
 
 # Ход — пересборка Chess & Checkers Assistant
 
