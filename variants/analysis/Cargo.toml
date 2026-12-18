@@ -1,0 +1,15 @@
+[package]
+name = "chess-openings"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+cozy-chess = "0.3.4"
+khod-book = { path = ".." }
+
+[lib]
+crate-type = ["cdylib","rlib"]
+
+[profile.release]
+opt-level = 3
+lto = true

@@ -1,0 +1,63 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}body{background:#121c22;color:#eef6ef;margin:18px auto;padding:0 16px;max-width:560px;font:16px sans-serif}
+header,section{display:flex;align-items:center;justify-content:space-between;gap:7px;margin:12px 0}
+b{font-size:29px}small,#label{color:#abbbbe}#label{min-height:36px;font-size:14px}
+button,input{background:#25353e;color:inherit;border:0;border-radius:12px;padding:13px 10px;font:inherit;min-width:0}
+button:active{background:#55716a}input{flex:1}#board{display:grid;grid-template-columns:repeat(8,1fr);overflow:hidden;border-radius:12px}
+#board button{border-radius:0;aspect-ratio:1;padding:0;background:#e8e4d4;color:#15232b;font: min(9vw,50px)/1 serif}
+#board .dark{background:#709c8d}#board .light{color:white;text-shadow:0 1px 3px #162c32,-1px -1px 1px #162c32}
+#board .sel,.primary{background:#ffcf77;color:#1b282b}
+#board .to{box-shadow:inset 0 0 0 4px #edac3a}
+#status{background:none;color:#91cdbd;font-size:13px;padding:6px 0}
+</style>
+<header><b>Ход</b><small id="mode"></small><button onclick="reset()">С начала</button></header>
+<section><span id="side"></span><strong id="hint"></strong></section>
+<div id="board"></div>
+<section><button onclick="undo()">Назад</button><button onclick="flip=!flip;draw()">Развернуть</button><button class="primary" onclick="App.openClassic()">В приложение</button></section>
+<div id="label">Запуск анализа…</div>
+<section><input id="fen" placeholder="Вставьте FEN"><button onclick="play($('fen').value)">Открыть</button></section>
+<small>Анализ на 3 полухода. Оценка для стороны, которая ходит. Рокировка выполняется ходом короля.</small>
+<small id="status"></small>
+<script src="engine.js"></script>
+<script>
+const $=id=>document.getElementById(id),files='abcdefgh'
+let engine,flip=false,selected='',cells=[],legal=[],positions=[]
+function statusText(t){$('status').textContent=t}
+function play(f,m='',save=true){
+ let data=new TextEncoder().encode(f.trim()+'|'+m)
+ if(data.length>512)return
+ const buf=new Uint8Array(engine.memory.buffer,engine.BUFFER.value,4096)
+ buf.set(data)
+ let n=engine.analyze(data.length)
+ if(!n){$('label').textContent='Проверьте позицию и очередь хода в поле FEN';return}
+ let [pos,label,moves,hint]=new TextDecoder().decode(new Uint8Array(engine.memory.buffer,engine.BUFFER.value,n)).split('|')
+ if(save)positions.push(pos)
+ $('fen').value=pos;$('label').textContent=label||'Вне дебютной базы'
+ $('side').textContent=pos.split(' ')[1]=='w'?'Ход белых':'Ход чёрных'
+ $('hint').textContent=hint
+ legal=moves.trim().split(" ").filter(Boolean)
+ cells=[...pos.split(' ')[0].replaceAll('/','').replace(/\d/g,d=>'.'.repeat(+d))]
+ selected='';draw()
+}
+function reset(){positions=[];play('')}
+function undo(){if(positions.length>1){positions.pop();play(positions[positions.length-1],'',false)}}
+function draw(){
+ $('board').innerHTML=''
+ for(let i=0;i<64;i++){
+ let k=flip?63-i:i,p=cells[k],sq=files[k%8]+(8-(k>>3)),b=document.createElement('button')
+ b.textContent=p=='.'?'':'♚♛♜♝♞♟'['kqrbnp'.indexOf(p.toLowerCase())]
+ b.className=((k%8+(k>>3))%2?'dark ':'')+(/[A-Z]/.test(p)?'light ':'')+(sq==selected?'sel':selected&&legal.some(m=>m.startsWith(selected+sq))?'to':'')
+ b.onclick=()=>{
+ let opts=legal.filter(m=>m.startsWith(selected+sq))
+ if(selected&&opts.length){
+ let m=opts.length==1?opts[0]:selected+sq+(prompt('Превращение в q, r, b или n','q')||'q')
+ play(positions[positions.length-1],m)
+ }else{selected=sq==selected?'':sq;draw()}
+ }
+ $('board').appendChild(b)
+ }
+}
+$('mode').textContent=App.mode()+' · Rust'
+WebAssembly.instantiate(Uint8Array.from(atob(binary),c=>c.charCodeAt(0))).then(r=>{engine=r.instance.exports;reset()}).catch(e=>statusText(String(e)))
+</script></html>
