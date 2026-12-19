@@ -288,3 +288,45 @@ anchor='    invoke-direct {v0, v1}, Lw1;-><init>(Ljava/io/File;)V'
 assert text.count(anchor)==1
 text=text.replace(anchor,'    invoke-virtual {v1}, Ljava/io/File;->delete()Z\n'+anchor)
 path.write_text(text)
+
+# These presentation gates used diagnostic consent to advance the assistant wizard.
+# The gesture and Android accessibility permission checks remain in the wizard.
+wizard_targets = {
+    'com/chess/assistant/MainActivity.smali': {'r()V', 'yy()V'},
+    'i31.smali': {'a()Ljava/lang/Object;'},
+    'r31.smali': {'onClick(Landroid/view/View;)V'},
+    'm31.smali': {'onClick(Landroid/content/DialogInterface;I)V'},
+}
+wizard_check = re.compile(
+    r'^    invoke-static \{[vp]\d+\}, Lrh;->d\(Landroid/content/Context;\)Z\n'
+    r'((?:[ \t]*\n|    \.line \d+\n)*)    move-result ([vp]\d+)$',
+    re.MULTILINE,
+)
+for filename, methods in wizard_targets.items():
+    path = smali / filename
+    expected = set(methods)
+    def replace_wizard(method):
+        signature = method[1].split()[-1]
+        if signature not in expected:
+            return method[0]
+        body, count = wizard_check.subn(
+            lambda hit: f'{hit[1]}    const/16 {hit[2]}, 0x1', method[2])
+        assert count == 1, (filename, signature, count)
+        expected.remove(signature)
+        return f'.method {method[1]}\n{body}.end method'
+    new = re.sub(r'^\.method ([^\n]+)\n(.*?)^\.end method$',
+                 replace_wizard, path.read_text(), flags=re.MULTILINE|re.DOTALL)
+    assert not expected, (filename, expected)
+    path.write_text(new)
+
+# Disable the second, independent diagnostics disclosure trigger on resume.
+path = smali/'com/chess/assistant/MainActivity.smali'
+text = path.read_text()
+resume = text.index('.method public final onResume()V')
+end = text.index('.end method', resume)
+body = text[resume:end]
+start = body.index('    const-string v3, "disclosure"')
+branch = '    if-ge v2, v3, :cond_68'
+assert body.count(branch) == 1 and branch in body[start:]
+body = body.replace(branch, '    goto :cond_68')
+path.write_text(text[:resume] + body + text[end:])

@@ -107,7 +107,7 @@ for item in list(root):
      'android.hardware.camera', 'android.hardware.camera.any',
  }:
   root.remove(item)
-root.set('{'+android+'}versionCode','111')
-root.set('{'+android+'}versionName','2.5.3.5')
+root.set('{'+android+'}versionCode','112')
+root.set('{'+android+'}versionName','2.5.3.6')
 ET.indent(tree,space='  ')
 tree.write(manifest,encoding='utf-8',xml_declaration=True)

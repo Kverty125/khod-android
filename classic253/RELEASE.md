@@ -1,7 +1,8 @@
-# Ход 2.5.3.5 для Android ARM64
+# Ход 2.5.3.6 для Android ARM64
 
-[Скачать khod-2.5.3.5-arm64.apk](https://raw.githubusercontent.com/Kverty125/khod-android/v2.5.3.5/downloads/khod-2.5.3.5-arm64.apk) · [SHA-256](https://github.com/Kverty125/khod-android/blob/v2.5.3.5/downloads/SHA256SUMS.txt)
+[Скачать khod-2.5.3.6-arm64.apk](https://raw.githubusercontent.com/Kverty125/khod-android/v2.5.3.6/downloads/khod-2.5.3.6-arm64.apk) · [SHA-256](https://github.com/Kverty125/khod-android/blob/v2.5.3.6/downloads/SHA256SUMS.txt)
 
+- Исправлен повторный показ окна «Разрешите ассистенту видеть вашу игру». Мастер продолжает настройку через системное разрешение Android. Отключённая диагностика больше не заставляет повторять этот шаг.
 - Дневная и недельная цели сохраняют прогресс. Плашки и сообщения о бонусных анализах убраны. Синхронизация прогресса сохранена.
 - В чате поддержки есть кнопка Telegram для связи с [@zhunsksk](https://t.me/zhunsksk). Приложение больше не запрашивает email в этой строке и не включает ранее сохранённый email в новые сообщения чата.
 - Убраны разрешение на микрофон, запись голосовых сообщений и запуск камеры из редактора. Можно выбрать готовое изображение из галереи.
