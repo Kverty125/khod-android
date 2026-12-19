@@ -66,7 +66,7 @@ for item in list(root.find('queries')):
  }:
   root.find('queries').remove(item)
 assert root.get('{'+android+'}versionCode') == '106'
-root.set('{'+android+'}versionCode','107')
-root.set('{'+android+'}versionName','2.5.3.1')
+root.set('{'+android+'}versionCode','108')
+root.set('{'+android+'}versionName','2.5.3.2')
 ET.indent(tree,space='  ')
 tree.write(manifest,encoding='utf-8',xml_declaration=True)
