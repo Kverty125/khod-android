@@ -38,7 +38,7 @@ with zipfile.ZipFile(path) as apk:
     assert {name: digest(apk.read(name)) for name in apk.namelist() if name.startswith(("assets/", "lib/"))} == payload
 
 badging = dump("badging", path)
-for expected in ("name='com.aero.khod.classic.online' versionCode='108' versionName='2.5.3.2'",
+for expected in ("name='com.aero.khod.classic.online' versionCode='109' versionName='2.5.3.3'",
                  "application-label-ru:'Ход'",
                  "launchable-activity: name='com.chess.assistant.MainActivity'",
                  "native-code: 'arm64-v8a'"):

@@ -12,6 +12,12 @@ patches = [
      '.locals 0\n    return-void', 'premium_monthly_chess'),
     ('com/chess/assistant/MainActivity.smali', '.method public final h2(Ljava/lang/String;)V',
      '.locals 0\n    return-void', '"stripe"'),
+    ('db1.smali', '.method public final c()Z',
+     '.locals 1\n    const/4 v0, 0x1\n    return v0', 'Lhv0;->ww(Landroid/content/Context;)Z'),
+    ('db1.smali', '.method public final kk(Landroid/app/Activity;Ljava/lang/String;Z)Z',
+     '.locals 1\n    const/4 v0, 0x1\n    return v0', 'hint_blocked'),
+    ('gp1.smali', '.method public final a(Lmx1;)V',
+     '.locals 0\n    return-void', '"PRO"'),
     ('ig.smali', '.method public final ss(Z)V',
      '.locals 0\n    return-void', 'return-void'),
 ]
@@ -31,6 +37,8 @@ for filename, signature, code, marker in patches:
 # These call sites control on-device screens, settings, and engine choices.
 # Keep the general purchase and server checks for callers outside this list.
 local_gates = {
+    'br.smali': 1,  # Open the local mate trainer from the training tab.
+    'w92.smali': 1,  # Open the local mate trainer from the quick link.
     'ac2.smali': 1,  # Local analysis of a study tree.
     'aw1.smali': 2,  # Local training and engine choice.
     'e62.smali': 4,  # Analysis settings and previews.
@@ -101,3 +109,17 @@ text = path.read_text()
 flag = '    iput-boolean p3, p0, Lfk;->c:Z'
 assert text.count(flag) == 1
 path.write_text(text.replace(flag, '    const/4 p3, 0x0\n' + flag))
+
+# Keep the plan row object for existing refresh callbacks, but leave it out of settings.
+path = smali/'e62.smali'
+text = path.read_text()
+pattern = re.compile(
+    r'(    iput-object v3, v0, Le62;->kk:Lmx1;\n'
+    r'(?:\s*\.line \d+\n|\n)*'
+    r'    iget-object v3, v3, Lmx1;->a:Landroid/widget/LinearLayout;\n'
+    r'(?:\s*\.line \d+\n|\n)*)'
+    r'    invoke-virtual \{v15, v3\}, Landroid/view/ViewGroup;->addView\(Landroid/view/View;\)V'
+)
+text, count = pattern.subn(r'\1    nop', text)
+assert count == 1, count
+path.write_text(text)
