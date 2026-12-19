@@ -65,6 +65,8 @@ for item in list(root.find('queries')):
    'com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND',
  }:
   root.find('queries').remove(item)
-root.set('{'+android+'}versionName','2.5.3')
+assert root.get('{'+android+'}versionCode') == '106'
+root.set('{'+android+'}versionCode','107')
+root.set('{'+android+'}versionName','2.5.3.1')
 ET.indent(tree,space='  ')
 tree.write(manifest,encoding='utf-8',xml_declaration=True)
