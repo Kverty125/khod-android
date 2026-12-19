@@ -1,6 +1,8 @@
 # Ход для Android
 
-**[Скачать Ход 2.5.3.6](https://github.com/Kverty125/khod-android/releases/tag/v2.5.3.6)** · [Изменения](classic253/RELEASE.md) · [Сборка](classic253/README.md)
+**[Скачать Ход 2.6.0](https://github.com/Kverty125/khod-android/releases/tag/v2.6.0)** · [Изменения](performance/RELEASE.md) · [Сборка](performance/README.md)
+
+**Настройки → Общие → Скорость анализа** открывают четыре режима Stockfish 19 и быстрый захват с подтверждением Android. [Скачать APK](https://raw.githubusercontent.com/Kverty125/khod-android/v2.6.0/downloads/khod-2.6.0-arm64.apk)
 
 > Если установлен «Ход» 1.2.0 или старше, экспортируйте данные и удалите прежнее приложение. Для обновления с 1.3.1 APK использует тот же пакет и сертификат.
 
