@@ -66,7 +66,48 @@ for item in list(root.find('queries')):
  }:
   root.find('queries').remove(item)
 assert root.get('{'+android+'}versionCode') == '106'
-root.set('{'+android+'}versionCode','109')
-root.set('{'+android+'}versionName','2.5.3.3')
+root.set('{'+android+'}versionCode','110')
+root.set('{'+android+'}versionName','2.5.3.4')
+ET.indent(tree,space='  ')
+tree.write(manifest,encoding='utf-8',xml_declaration=True)
+
+# The floating control is clipped to a circle by Canvas already.
+# Use the bitmap in that slot so an adaptive mask is not applied twice.
+(res/'mipmap-anydpi/ic_launcher_round.xml').unlink()
+
+chat_layout=res/'layout/view_support_chat.xml'
+xml=chat_layout.read_text()
+assert xml.count('android:text="@string/rb_email_allow"') == 1
+chat_layout.write_text(xml.replace('android:text="@string/rb_email_allow"', 'android:text="Telegram"'))
+
+for path in res.glob('values*/strings.xml'):
+ text=path.read_text()
+ notices={
+  'values':'Write in your own language. Chat messages may use Google Translate or MyMemory for translation. The developer can see your name, region, language, device model and Android and app versions. You can also use Telegram to contact support.',
+  'values-ru':'Пишите на своём языке. Для перевода сообщений могут использоваться Google Translate и MyMemory. Разработчик может увидеть ваше имя, регион, язык, модель устройства и версии Android и приложения. В поддержку также можно написать в Telegram.',
+ }
+ edits={
+  'chat_notice':notices.get(path.parent.name),
+  'training_bonus_granted':'Цель дня выполнена!' if path.parent.name=='values-ru' else 'Daily goal completed!',
+  'training_bonus_pending':'Цель дня выполнена!' if path.parent.name=='values-ru' else 'Daily goal completed!',
+ }
+ for key,value in edits.items():
+  rx=rf'<string name="{key}">.*?</string>'
+  replacement='' if value is None else f'<string name="{key}">{value}</string>'
+  text=re.sub(rx,replacement,text,flags=re.DOTALL)
+ if text!=path.read_text():
+  path.write_text(text)
+
+# Retain overlay and network capabilities used by the local assistant.
+tree=ET.parse(manifest)
+root=tree.getroot()
+for item in list(root):
+ if item.get(name) in {
+     'android.permission.RECORD_AUDIO', 'android.permission.CAMERA', 'android.hardware.microphone',
+     'android.hardware.camera', 'android.hardware.camera.any',
+ }:
+  root.remove(item)
+root.set('{'+android+'}versionCode','111')
+root.set('{'+android+'}versionName','2.5.3.5')
 ET.indent(tree,space='  ')
 tree.write(manifest,encoding='utf-8',xml_declaration=True)

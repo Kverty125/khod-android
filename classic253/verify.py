@@ -38,7 +38,7 @@ with zipfile.ZipFile(path) as apk:
     assert {name: digest(apk.read(name)) for name in apk.namelist() if name.startswith(("assets/", "lib/"))} == payload
 
 badging = dump("badging", path)
-for expected in ("name='com.aero.khod.classic.online' versionCode='109' versionName='2.5.3.3'",
+for expected in ("name='com.aero.khod.classic.online' versionCode='111' versionName='2.5.3.5'",
                  "application-label-ru:'Ход'",
                  "launchable-activity: name='com.chess.assistant.MainActivity'",
                  "native-code: 'arm64-v8a'"):
@@ -47,6 +47,7 @@ manifest = dump("xmltree", path, "--file", "AndroidManifest.xml")
 assert '"com.chess.assistant.ChessApplication"' in manifest
 for excluded in ("com.android.vending.CHECK_LICENSE", "com.android.vending.BILLING",
                  "com.android.billingclient.api.ProxyBillingActivity",
+                 "android.permission.RECORD_AUDIO", "android.permission.CAMERA", "android.hardware.microphone",
                  "com.pairip.application.Application", "com.pairip.licensecheck.LicenseActivity"):
     assert excluded not in manifest, excluded
 print(f"{len(resources)} original resource IDs; {len(payload)} original asset and native library entries")

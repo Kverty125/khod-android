@@ -1,6 +1,6 @@
 # Ход для Android
 
-**[Скачать Ход 2.5.3.3](https://github.com/Kverty125/khod-android/releases/tag/v2.5.3.3)** · [Изменения](classic253/RELEASE.md) · [Сборка](classic253/README.md)
+**[Скачать Ход 2.5.3.5](https://github.com/Kverty125/khod-android/releases/tag/v2.5.3.5)** · [Изменения](classic253/RELEASE.md) · [Сборка](classic253/README.md)
 
 > Если установлен «Ход» 1.2.0 или старше, экспортируйте данные и удалите прежнее приложение. Для обновления с 1.3.1 APK использует тот же пакет и сертификат.
 

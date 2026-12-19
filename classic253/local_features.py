@@ -123,3 +123,168 @@ pattern = re.compile(
 text, count = pattern.subn(r'\1    nop', text)
 assert count == 1, count
 path.write_text(text)
+
+# Goals retain titles, progress, and completion indicators without a reward badge.
+path = smali/'s5.smali'
+text = path.read_text()
+start = text.index('    const v8, 0x7f1206b5')
+end = text.index('    invoke-virtual {v4, v7}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V',start)
+text = text[:end] + text[end:].replace('    invoke-virtual {v4, v7}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V','    nop',1)
+path.write_text(text)
+
+# Replace the email control in support chat with a direct developer contact.
+path = smali/'od2.smali'
+text = path.read_text()
+title = re.compile(r'    const v1, 0x7f120652\n(?:\s*\.line \d+\n|\n)*'
+                   r'    invoke-virtual \{v10, v1\}, Landroid/widget/TextView;->setText\(I\)V')
+text,count = title.subn('    const-string v1, "Telegram"\n'
+    '    invoke-virtual {v10, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V',text)
+assert count == 1
+text,count = re.subn(r'^\.method public final jj\(\)V\n.*?^\.end method$', '''.method public final jj()V
+    .locals 2
+    iget-object p0, p0, Lod2;->c:Lgq2;
+    iget-object v0, p0, Lgq2;->g:Landroid/widget/TextView;
+    const-string v1, "@zhunsksk"
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    iget-object v0, p0, Lgq2;->f:Landroid/widget/Button;
+    const/4 v1, 0x0
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+    return-void
+.end method''',text,flags=re.MULTILINE|re.DOTALL)
+assert count == 1
+
+# Preserve the chat protocol while withholding any previously saved email in new messages.
+email = re.compile(r'    invoke-static \{v1\}, Lhv1;->d\(Landroid/content/Context;\)Ljava/lang/String;\n'
+                   r'(?:\s*\.line \d+\n|\n)*    move-result-object v1')
+text,count = email.subn('    const-string v1, ""',text)
+assert count == 1
+path.write_text(text)
+
+path = smali/'id2.smali'
+text = path.read_text()
+start = text.index('    :pswitch_3\n')
+end = text.index('    :pswitch_data_0\n',start)
+assert 'Lxs0;->a()Ljava/lang/Object;' in text[start:end]
+text = text[:start]+'''    :pswitch_3
+    iget-object p0, p0, Lod2;->a:Lcom/chess/assistant/MainActivity;
+    const-string v0, "https://t.me/zhunsksk"
+    invoke-static {v0}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
+    move-result-object v0
+    new-instance p1, Landroid/content/Intent;
+    const-string v1, "android.intent.action.VIEW"
+    invoke-direct {p1, v1, v0}, Landroid/content/Intent;-><init>(Ljava/lang/String;Landroid/net/Uri;)V
+    :try_start_telegram
+    invoke-virtual {p0, p1}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
+    :try_end_telegram
+    .catch Landroid/content/ActivityNotFoundException; {:try_start_telegram .. :try_end_telegram} :catch_telegram
+    return-void
+    :catch_telegram
+    move-exception p1
+    const-string v0, "@zhunsksk"
+    const/4 v1, 0x0
+    invoke-static {p0, v0, v1}, Landroid/widget/Toast;->makeText(Landroid/content/Context;Ljava/lang/CharSequence;I)Landroid/widget/Toast;
+    move-result-object v0
+    invoke-virtual {v0}, Landroid/widget/Toast;->show()V
+    return-void
+
+'''+text[end:]
+path.write_text(text)
+
+def replace_method(filename, signature, code, marker):
+    path = smali / filename
+    text = path.read_text()
+    pattern = rf'^{re.escape(signature)}\n(.*?)^\.end method$'
+    match = re.search(pattern, text, re.MULTILINE | re.DOTALL)
+    assert match and marker in match[1], (filename, signature)
+    replacement = f'{signature}\n    {code}\n.end method'
+    path.write_text(text[:match.start()] + replacement + text[match.end():])
+
+# Shut down the existing event recorder, upload queue, and diagnostic transports.
+for sig, marker in [
+    ('.method public final b()V', 'Ljava/util/concurrent/Executor;->execute'),
+    ('.method public final varargs d(Ljava/lang/String;[Lin1;)V', 'Ldi2;->e'),
+    ('.method public final e(JLjava/lang/String;Ljava/lang/String;[Lin1;I)V', 'Ljava/lang/String;'),
+]:
+    replace_method('di2.smali', sig, '.locals 0\n    return-void', marker)
+replace_method('rh.smali', '.method public static kk(Ljava/lang/String;)Z',
+    '.locals 1\n    const/4 v0, 0x0\n    return v0', '/v1/diagnostics')
+replace_method('rh.smali', '.method public static ll([BLjava/util/LinkedHashMap;)Ljava/lang/Integer;',
+    '.locals 1\n    const/4 v0, 0x0\n    return-object v0', '/v1/diagnostics/image')
+replace_method('rh.smali', '.method public static d(Landroid/content/Context;)Z',
+    '.locals 1\n    const/4 v0, 0x0\n    return v0', 'Lrh;->c')
+replace_method('rh.smali', '.method public static oo(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Landroid/graphics/Bitmap;Lfi;)V',
+    '.locals 0\n    return-void', 'Landroid/graphics/Bitmap;')
+replace_method('hn.smali', '.method public final c()V',
+    '.locals 0\n    return-void', '/v1/calibration/confirm')
+
+path = smali/'ii1.smali'
+text = path.read_text()
+prefix='    packed-switch v0, :pswitch_data_0\n'
+assert text.count(prefix)==1
+start=text.index(prefix)+len(prefix)
+end=text.index('    :pswitch_0\n',start)
+assert '/v1/events' in text[start:end]
+text=text[:start]+'''
+    new-instance v0, Lfi2;
+    const-wide/16 v1, 0x0
+    const/4 v3, -0x1
+    invoke-direct {v0, v1, v2, v3}, Lfi2;-><init>(JI)V
+    return-object v0
+
+'''+text[end:]
+path.write_text(text)
+
+# Disable voice recording and keep the regular Send icon for text chat.
+replace_method('jv.smali', '.method public final d()Z',
+    '.locals 1\n    const/4 v0, 0x0\n    return v0', 'android.permission.RECORD_AUDIO')
+path=smali/'od2.smali'
+text=path.read_text()
+for old,new in [('const v2, 0x7f0800dd','const v2, 0x7f0800ea'),('const v0, 0x7f12020e','const v0, 0x7f1201fc')]:
+    assert text.count(old)==1
+    text=text.replace(old,new)
+path.write_text(text)
+
+# The position editor still supports importing an existing image.
+path=smali/'oi1.smali'
+text=path.read_text()
+start=text.index('.method public final V(Z)V')
+end=text.index('.end method',start)
+menu=text[start:end]
+assert '0x7f1202b2' in menu and menu.count('filled-new-array/range {v13 .. v18}, [Lin1;')==1
+menu=menu.replace('filled-new-array/range {v13 .. v18}, [Lin1;',
+                  'filled-new-array/range {v13 .. v17}, [Lin1;')
+path.write_text(text[:start]+menu+text[end:])
+path=smali/'lf1.smali'
+text=path.read_text()
+needle=text.index('    const v1, 0x7f1202ab')
+start=text.rindex('    :pswitch_2\n',0,needle)
+end=text.index('    :pswitch_3\n',needle)
+assert 'Lqb0;->e(Landroid/content/Context;Ljava/io/File;)Landroid/net/Uri;' in text[start:end]
+path.write_text(text[:start]+'''    :pswitch_2
+    sget-object v0, Lym2;->a:Lym2;
+    return-object v0
+
+'''+text[end:])
+
+# Leave an actual layout gap between the fixed assistant card and its scrolling list.
+path=smali/'at0.smali'
+text=path.read_text()
+position=text.index('    iget-object v4, v1, Lat0;->rr:Landroidx/core/widget/NestedScrollView;')
+anchor='    invoke-virtual {v2, v4, v7}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V'
+insertion=text.index(anchor,position)
+text=text[:insertion]+'''    const/16 v9, 0x8
+    invoke-static {v9}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    move-result-object v9
+    invoke-static {v8, v9}, Lrc0;->d1(Landroid/content/Context;Ljava/lang/Number;)I
+    move-result v9
+    iput v9, v7, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
+'''+text[insertion:]
+path.write_text(text)
+
+# Discard the telemetry spool left by previous versions during an in-place update.
+path=smali/'di2.smali'
+text=path.read_text()
+anchor='    invoke-direct {v0, v1}, Lw1;-><init>(Ljava/io/File;)V'
+assert text.count(anchor)==1
+text=text.replace(anchor,'    invoke-virtual {v1}, Ljava/io/File;->delete()Z\n'+anchor)
+path.write_text(text)
