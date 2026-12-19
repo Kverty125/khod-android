@@ -24,6 +24,17 @@ public final class Speed {
     private static PowerManager power;
     private static Context app;
 
+    private static native int armDotProduct();
+
+    public static int detectDotProduct() {
+        try {
+            System.loadLibrary("khodtiles");
+            return armDotProduct();
+        } catch (LinkageError unavailable) {
+            return -1;
+        }
+    }
+
     public static void initialize(Context application) {
         app = application;
     }

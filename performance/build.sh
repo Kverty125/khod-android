@@ -34,7 +34,7 @@ java -Xmx1500m -cp "$work:$APKTOOL" Assemble "$work/base/smali" "$work/patched.d
 java -jar "$EDITOR" b -i "$work/project" -o "$work/manifest.apk" -t xml
 python3 package.py "$base" "$work"
 "$bt/zipalign" -f -P 16 4 "$work/unsigned.apk" "$work/aligned.apk"
-result="$work/khod-2.6.0-arm64.apk"
+result="$work/khod-speed-2.6.1-arm64.apk"
 "$bt/apksigner" sign --ks "$KEYS/variants.p12" --ks-pass "file:$KEYS/password.txt" \
     --out "$result" "$work/aligned.apk"
 "$bt/apksigner" verify --verbose "$result"

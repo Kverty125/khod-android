@@ -74,7 +74,7 @@ public final class Projection extends Service {
             stopSelf();
             return START_NOT_STICKY;
         }
-        String title = ru ? "Ход · Захват экрана" : "Khod · Screen capture";
+        String title = ru ? "Ход Speed · Захват экрана" : "Khod Speed · Screen capture";
         getSystemService(NotificationManager.class).createNotificationChannel(
                 new NotificationChannel(CHANNEL, title, NotificationManager.IMPORTANCE_LOW));
         PendingIntent stop = PendingIntent.getService(this, 0,

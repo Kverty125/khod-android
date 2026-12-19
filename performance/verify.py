@@ -1,4 +1,4 @@
-"""Check the signed 2.6.0 APK against the signed distribution it replaces."""
+"""Check the signed 2.6.1 APK against the signed distribution it replaces."""
 import hashlib
 import os
 import re
@@ -36,18 +36,34 @@ def dex(data):
 
 assert certificate(result) == certificate(base) == [
     "25b65186a707318f154e3918d0d01abddfcb82fae77f2d957d9d46a46c54ff6f"]
-assert components(result) == components(base) | {
+original = "com.aero.khod.classic.online"
+standalone = "com.aero.khod.speed"
+assert components(result) == {s.replace(original, standalone) for s in components(base)} | {
     "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION",
     "org.khod.speed.Projection", "org.khod.speed.CaptureConsent"}
 badging = run("aapt2", "dump", "badging", result)
-assert "name='com.aero.khod.classic.online' versionCode='113' versionName='2.6.0'" in badging
-assert "application-label-ru:'Ход'" in badging
+assert "name='com.aero.khod.speed' versionCode='114' versionName='2.6.1'" in badging
+assert "application-label-ru:'Ход Speed'" in badging
 assert "launchable-activity: name='com.chess.assistant.MainActivity'" in badging
+def authorities(path):
+    report = run("aapt2", "dump", "xmltree", path, "--file", "AndroidManifest.xml")
+    return set(re.findall(r'android:authorities\(0x\w+\)="([^"]+)"', report))
+
+
+def ids(path):
+    report = run("aapt2", "dump", "resources", path)
+    return dict(re.findall(r"^\s*resource (0x[\da-f]+) (\S+)", report, re.M))
+
+
+assert len(authorities(base)) == 4
+assert not authorities(result).intersection(authorities(base))
+assert authorities(result) == {s.replace(original, standalone) for s in authorities(base)}
+assert len(ids(base)) > 5000 and ids(result) == ids(base)
 with zipfile.ZipFile(base) as old, zipfile.ZipFile(result) as apk:
     assert apk.testzip() is None
     assert len(apk.namelist()) == len(set(apk.namelist()))
     for name in old.namelist():
-        if name.startswith("META-INF/") or name in {"AndroidManifest.xml", "classes.dex"}:
+        if name.startswith("META-INF/") or name in {"AndroidManifest.xml", "classes.dex", "resources.arsc"}:
             continue
         if name in {"assets/dexopt/baseline.prof", "assets/dexopt/baseline.profm"}:
             assert apk.getinfo(name).compress_type == zipfile.ZIP_STORED
@@ -55,6 +71,7 @@ with zipfile.ZipFile(base) as old, zipfile.ZipFile(result) as apk:
         assert apk.read(name) == old.read(name), name
     lib = apk.read("lib/arm64-v8a/libkhodtiles.so")
     assert lib.startswith(b"\x7fELF\x02") and struct.unpack_from("<H", lib, 18)[0] == 183
+    assert b"Java_org_khod_speed_Speed_armDotProduct" in lib
     assert b"Java_org_khod_speed_Tiles_update" in lib
     assert b"Java_org_khod_speed_Projection_rgba" in lib
     primary, extra = apk.read("classes.dex"), apk.read("classes2.dex")

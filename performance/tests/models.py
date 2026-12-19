@@ -1,13 +1,14 @@
 """Exercise both actual TFLite models and the APK's ARM64 kernel on a host."""
 import io
 import sys
+import struct
 import zipfile
 from time import perf_counter
 import numpy as np
 from ai_edge_litert.interpreter import Interpreter
 from elftools.elf.elffile import ELFFile
-from unicorn import Uc, UC_ARCH_ARM64, UC_MODE_ARM
-from unicorn.arm64_const import UC_ARM64_REG_LR, UC_ARM64_REG_X0, UC_ARM64_REG_X1
+from unicorn import Uc, UC_ARCH_ARM64, UC_MODE_ARM, UC_HOOK_CODE
+from unicorn.arm64_const import UC_ARM64_REG_LR, UC_ARM64_REG_X0, UC_ARM64_REG_X1, UC_ARM64_REG_SP
 
 
 def classify(path, pixels):
@@ -53,6 +54,28 @@ def emulate(apk):
         assert cpu.reg_read(UC_ARM64_REG_X0) == mask
         assert cpu.mem_read(target, len(board)) == board.translate(bytes(i ^ 128 for i in range(256)))
     print("ARM64 NEON kernel from APK OK")
+
+    # Supply the operating system's hardware capabilities in the ARM64 emulator.
+    symbols = elf.get_section_by_name(".dynsym")
+    check = symbols.get_symbol_by_name("Java_org_khod_speed_Speed_armDotProduct")[0]
+    stub = base + 0x20000
+    cpu.mem_write(stub, bytes.fromhex("c0035fd6"))  # ret
+    cpu.reg_write(UC_ARM64_REG_SP, end - 1024)
+
+    def report(machine, address, size, data):
+        assert machine.reg_read(UC_ARM64_REG_X0) == 16
+        machine.reg_write(UC_ARM64_REG_X0, hwcap)
+
+    cpu.hook_add(UC_HOOK_CODE, report, begin=stub, end=stub)
+    for hwcap, expected in [(None, -1), (0, -1), (256, 0), (1 << 20, 0), (256 | (1 << 20), 1)]:
+        for section in (".rela.dyn", ".rela.plt"):
+            for rel in elf.get_section_by_name(section).iter_relocations():
+                if symbols.get_symbol(rel["r_info_sym"]).name == "getauxval":
+                    cpu.mem_write(base + rel["r_offset"], struct.pack("<Q", stub if hwcap is not None else 0))
+        cpu.reg_write(UC_ARM64_REG_LR, end)
+        cpu.emu_start(base + check["st_value"], end)
+        assert cpu.reg_read(UC_ARM64_REG_X0) & 0xffffffff == expected & 0xffffffff
+    print("Dot product and fallback detection OK")
 
 
 pixels = np.random.default_rng(42).integers(-128, 128, (2048, 64, 64, 3), dtype=np.int8)

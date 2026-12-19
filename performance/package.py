@@ -9,6 +9,7 @@ dex = (work / "patched.dex").read_bytes()
 optimized = profiles(dex)
 with zipfile.ZipFile(work / "manifest.apk") as rebuilt:
     manifest = rebuilt.read("AndroidManifest.xml")
+    resources = rebuilt.read("resources.arsc")
 with zipfile.ZipFile(base) as old, zipfile.ZipFile(work / "unsigned.apk", "w") as new:
     for info in old.infolist():
         name = info.filename
@@ -16,6 +17,8 @@ with zipfile.ZipFile(base) as old, zipfile.ZipFile(work / "unsigned.apk", "w") a
             continue
         if name == "AndroidManifest.xml":
             data = manifest
+        elif name == "resources.arsc":
+            data = resources
         elif name == "classes.dex":
             data = dex
         elif name in optimized:

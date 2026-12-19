@@ -23,8 +23,19 @@ def after(path, anchor, code):
 
 
 manifest = project / "AndroidManifest.xml"
-edit(manifest, 'android:versionCode="112"', 'android:versionCode="113"')
-edit(manifest, 'android:versionName="2.5.3.6"', 'android:versionName="2.6.0"')
+# Retain the original fully qualified activity classes, but give the standalone
+# app its own Android identity, provider authorities and signature permission.
+resources = project / "resources/package_1"
+for path in (manifest, resources / "package.json", resources / "res/values/public.xml"):
+    data = path.read_text()
+    if "com.aero.khod.classic.online" not in data:
+        raise ValueError(f"{path}: unexpected package")
+    path.write_text(data.replace("com.aero.khod.classic.online", "com.aero.khod.speed"))
+for locale in ("values", "values-ru"):
+    edit(resources / "res" / locale / "strings.xml",
+         '<string name="app_name">Ход</string>', '<string name="app_name">Ход Speed</string>')
+edit(manifest, 'android:versionCode="112"', 'android:versionCode="114"')
+edit(manifest, 'android:versionName="2.5.3.6"', 'android:versionName="2.6.1"')
 after(manifest, '<uses-permission android:name="android.permission.FOREGROUND_SERVICE" />',
       '  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" />')
 edit(manifest, '  </application>', '''    <activity android:name="org.khod.speed.CaptureConsent" android:exported="false"
@@ -71,6 +82,14 @@ after(capture, text[start:end],
     :standard_capture""")
 with capture.open("a") as out:
     out.write("\n" + Path("projected.smali").read_text())
+
+# Android reports features usable on all cores. Retain the existing file check,
+# startup trial and crash fallback for the optimized binary.
+after(root / "l11.smali", "\n    :pswitch_2", """
+    invoke-static {}, Lorg/khod/speed/Speed;->detectDotProduct()I
+    move-result v0
+    if-gtz v0, :cond_c
+    if-eqz v0, :cond_d""")
 
 # Forward only the main local engine stream. Other engines have separate queues.
 engine = root / "w11.smali"

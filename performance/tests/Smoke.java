@@ -78,7 +78,7 @@ public final class Smoke {
         String move = "bestmove d7d5 ponder c2c4";
         queue.offer(move);
         assert queue.remove().equals(move);
-        assert commands.toString().contains("position startpos moves d2d4 d7d5 c2c4\ngo movetime 250");
+        assert commands.toString().contains("position startpos moves d2d4 d7d5 c2c4\ngo depth 11 movetime 250");
         queue.send("position startpos moves e2e4");
         queue.send("go depth 10");
         assert commands.toString().contains("stop\nposition startpos moves e2e4");
@@ -97,6 +97,69 @@ public final class Smoke {
             assert Speed.profile(1, 16).threads == 1;
         }
         System.out.println("UCI prediction, cancellation, thermal limits and four profiles OK");
+    }
+
+    private static void reuse() throws IOException {
+        StringWriter log = new StringWriter();
+        SearchQueue queue = new SearchQueue(new BufferedWriter(log));
+        queue.send("setoption name Threads value 2");
+        queue.send("setoption name Hash value 48");
+        String board = "position startpos moves e2e4 e7e5";
+        String info = "info depth 11 multipv 1 score cp 28 nodes 11012 time 30 pv g1f3";
+        String best = "bestmove g1f3";
+        queue.send("position startpos");
+        queue.send("go depth 11");
+        queue.offer("bestmove e2e4 ponder e7e5");
+        queue.remove();
+        queue.offer(info);
+        queue.offer(best);
+        assert queue.isEmpty();
+        for (int i = 0; i < 2; i++) {
+            queue.send(board);
+            int sent = log.getBuffer().length();
+            queue.send("go depth 11");
+            assert sent == log.getBuffer().length();
+            assert info.equals(queue.poll()) && best.equals(queue.poll());
+        }
+
+        // Same piece placement, different repetition history.
+        queue.send("position startpos moves g1f3 g8f6 f3g1 f6g8 e2e4 e7e5");
+        queue.send("go depth 11");
+        assert queue.isEmpty();
+        queue.offer(best);
+        queue.remove();
+        for (String command : new String[]{"go depth 10", "go depth 11 nodes 1000",
+                "go depth 11 searchmoves b1c3"}) {
+            queue.send(board);
+            queue.send(command);
+            assert queue.isEmpty();
+            queue.offer(best);
+            queue.remove();
+        }
+        queue.send("ucinewgame");
+        for (String partial : new String[]{info.replace("11 ", "10 "),
+                info.replace("nodes", "lowerbound nodes"), info.replace("g1f3", "b1c3")}) {
+            queue.send(board);
+            queue.send("go depth 11");
+            assert queue.isEmpty();
+            queue.offer(partial);
+            queue.offer(best);
+            queue.clear();
+        }
+        queue.send(board);
+        queue.send("go depth 11");
+        assert queue.isEmpty();
+        queue.offer(info);
+        queue.offer(best);
+        queue.clear();
+        queue.send(board);
+        queue.send("go depth 11");
+        assert info.equals(queue.poll()) && best.equals(queue.poll());
+        queue.send("setoption name MultiPV value 3");
+        queue.send(board);
+        queue.send("go depth 11");
+        assert queue.isEmpty();
+        System.out.println("Exact prediction, repeat, history, depth, bound, option and game checks OK");
     }
 
     private static String until(SearchQueue queue, String prefix) throws Exception {
@@ -124,6 +187,7 @@ public final class Smoke {
             queue.send("isready");
             until(queue, "readyok");
             for (int i = 0; i < 32; ++i) {
+                if (i % 2 == 0) queue.send("ucinewgame");
                 boolean white = i % 2 == 0;
                 queue.send(white ? "position startpos" : "position startpos moves e2e4");
                 queue.send("go depth 10");
@@ -150,6 +214,7 @@ public final class Smoke {
         assert Arrays.equals(pixels, new int[]{0xffff0000, 0xff00ff00, 0xff0000ff, 0xffefcdab});
         System.out.println("RGBA conversion with row padding OK");
         checkQueue();
+        reuse();
         if (args.length > 2) stockfish(args[2]);
     }
 }

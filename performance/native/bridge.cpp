@@ -49,3 +49,21 @@ Java_org_khod_speed_Projection_rgba(JNIEnv* env, jclass, jobject plane, jint str
     }
     env->ReleasePrimitiveArrayCritical(argb, out, 0);
 }
+
+// Android's libc supplies getauxval. Keep the existing cpuinfo path on loaders
+// where the weak symbol isn't visible to this standalone JNI library.
+extern "C" unsigned long getauxval(unsigned long) __attribute__((weak));
+
+extern "C" JNIEXPORT jint JNICALL
+Java_org_khod_speed_Speed_armDotProduct(JNIEnv*, jclass) {
+#if defined(__aarch64__)
+    constexpr unsigned long AT_HWCAP = 16;
+    constexpr unsigned long ATOMICS = 1UL << 8;
+    constexpr unsigned long ASIMDDP = 1UL << 20;
+    if (getauxval) {
+        const auto hw = getauxval(AT_HWCAP);
+        if (hw) return (hw & (ATOMICS | ASIMDDP)) == (ATOMICS | ASIMDDP);
+    }
+#endif
+    return -1;
+}

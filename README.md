@@ -1,6 +1,10 @@
 # Ход для Android
 
-**[Скачать Ход 2.6.0](https://github.com/Kverty125/khod-android/releases/tag/v2.6.0)** · [Изменения](performance/RELEASE.md) · [Сборка](performance/README.md)
+**[Скачать Ход Speed 2.6.1](https://raw.githubusercontent.com/Kverty125/khod-android/v2.6.1-speed/downloads/khod-speed-2.6.1-arm64.apk)** · [Изменения](performance/RELEASE.md) · [Сборка](performance/README.md)
+
+«Ход Speed» устанавливается рядом с обычным «Ходом». Настройки, разрешения и загружаемые модели раздельные. При первом запуске скачайте NNUE для Stockfish 19 в самом Speed.
+
+**[Скачать Ход 2.6.0](https://github.com/Kverty125/khod-android/releases/tag/v2.6.0)** · [Изменения](https://github.com/Kverty125/khod-android/blob/v2.6.0/performance/RELEASE.md) · [Сборка](https://github.com/Kverty125/khod-android/blob/v2.6.0/performance/README.md)
 
 **Настройки → Общие → Скорость анализа** открывают четыре режима Stockfish 19 и быстрый захват с подтверждением Android. [Скачать APK](https://raw.githubusercontent.com/Kverty125/khod-android/v2.6.0/downloads/khod-2.6.0-arm64.apk)
 
